@@ -85,10 +85,10 @@ language_status: "official"
 § 2a. Soweit die Beurteilung der (weiteren) Dienstunfähigkeit nach § 2 Abs. 1, 2 und 4 oder § 2b Abs. 1 oder 2 von der Beantwortung von Fragen abhängt, die in das Gebiet ärztlichen oder berufskundlichen Fachwissens fallen, ist von der Pensionsversicherungsanstalt Befund und Gutachten einzuholen.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40043465","since":"2016-12-31","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 2b","id":"NOR40185819","since":"2017-09-02","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Übertritt und Versetzung in den dauernden Ruhestand**
-§ 2b. (1) Der Bundestheaterbedienstete scheidet mit Ablauf des Monats, in dem er sein 65. Lebensjahr vollendet, aus dem Dienstverhältnis aus. Bei Bundestheaterbediensteten des künstlerischen Personals tritt das Spieljahr, in dem sie ihr 65. Lebensjahr vollenden, an die Stelle des Monats. Erfüllt der Bundestheaterbedienstete zum Zeitpunkt des Ausscheidens aus dem Dienststand die Voraussetzungen des § 3, so tritt er in den dauernden Ruhestand.
+§ 2b. (1) Der Bundestheaterbedienstete scheidet mit Ablauf des Monats, in dem er sein 65. Lebensjahr vollendet, aus dem Dienstverhältnis aus („gesetzliches Pensionsalter“). Bei Bundestheaterbediensteten des künstlerischen Personals tritt das Spieljahr, in dem sie ihr 65. Lebensjahr vollenden, an die Stelle des Monats. Erfüllt der Bundestheaterbedienstete zum Zeitpunkt des Ausscheidens aus dem Dienststand die Voraussetzungen des § 3, so tritt er in den dauernden Ruhestand.
 (2) Aus künstlerischen oder betrieblichen Gründen kann der Fortbestand des Dienstverhältnisses über die Altersgrenze gemäß Abs. 1 hinaus auf jeweils ein Jahr, bei Schauspielern auch auf jeweils zwei Jahre, vertraglich vereinbart werden, wenn der Bedienstete zum Zeitpunkt des Ausscheidens aus dem Dienststand
 - 1. die für die Erlangung des Anspruches auf den vollen Ruhegenuss erforderliche Dienstzeit aufweist und
 - 2. bei den Bundestheatern eine tatsächliche Dienstzeit von mindestens zehn Jahren zurückgelegt hat.
@@ -110,20 +110,20 @@ language_status: "official"
 § 2d. Versetzungen in den Ruhestand haben so zu erfolgen, daß sie mit Ablauf eines Monatsletzten wirksam werden.
 
 ## § 2e
-<!-- {"label":"§ 2e","id":"NOR40089190","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 2e","id":"NOR40185820","since":"2017-09-02","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Versetzung in den dauernden Ruhestand bei Vorliegen von Schwerarbeitszeiten**
-§ 2e. (1) Der Bundestheaterbedienstete ist auf seinen schriftlichen Antrag in den dauernden Ruhestand zu versetzen, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine anrechenbare Dienstzeit nach § 7 von 504 Monaten, davon mindestens 120 Schwerarbeitsmonate innerhalb der letzten 240 Kalendermonate vor dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand, aufweist. Die Versetzung in den Ruhestand kann dabei frühestens mit dem der Vollendung des 60. Lebensjahres folgenden Monatsletzten in Anspruch genommen werden. Bundestheaterbediensteten, die die Anspruchsvoraussetzungen zum Zeitpunkt der Vollendung des 60. Lebensjahres oder danach erfüllen, bleiben diese auch bei einer späteren Ruhestandsversetzung gewahrt.
+§ 2e. (1) Der Bundestheaterbedienstete ist auf seinen schriftlichen Antrag in den dauernden Ruhestand zu versetzen, wenn er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine anrechenbare Dienstzeit nach § 7 (pensionswirksame Zeit) von 504 Monaten, davon mindestens 120 Schwerarbeitsmonate innerhalb der letzten 240 Kalendermonate vor dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand, aufweist. Die Versetzung in den Ruhestand kann dabei frühestens mit Ablauf des Monats in Anspruch genommen werden, in dem das 60. Lebensjahr vollendet wird. Bundestheaterbediensteten, die die Anspruchsvoraussetzungen zum Zeitpunkt der Vollendung des 60. Lebensjahres oder danach erfüllen, bleiben diese auch bei einer späteren Ruhestandsversetzung gewahrt.
 (2) Ein Schwerarbeitsmonat ist jeder Kalendermonat, in dem mindestens 15 Tage Schwerarbeit vorliegen. Die Bundesregierung hat mit Verordnung festzulegen, unter welchen psychisch oder physisch besonders belastenden Arbeitsbedingungen Schwerarbeit vorliegt.
 (3) Der Bundestheaterbedienstete des Dienststandes, der sein 57. Lebensjahr vollendet hat, kann eine einmalige Feststellung der Anzahl seiner Schwerarbeitsmonate zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen.
-(4) § 2b Abs. 1 zweiter und dritter Satz ist anzuwenden.
+(4) Der Antrag kann frühestens zwölf Monate vor dem beabsichtigten Wirksamkeitstermin der Ruhestandsversetzung gestellt werden. Die oder der Bundestheaterbedienstete kann ihn bis spätestens einen Monat vor seinem Wirksamwerden widerrufen.
 
 ## § 2f
-<!-- {"label":"§ 2f","id":"NOR40137723","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 2f","id":"NOR40185821","since":"2017-09-02","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Vorzeitige Versetzung in den dauernden Ruhestand auf Antrag**
-§ 2f. (1) Der Bundestheaterbedienstete ist auf seinen schriftlichen Antrag frühestens mit Ablauf des Monats, in dem er sein 62. Lebensjahr vollendet, in den dauernden Ruhestand zu versetzen, sofern er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine anrechenbare Dienstzeit nach § 7 von 480 Monaten aufweist.
-(2) § 2b Abs. 1 zweiter und dritter Satz ist anzuwenden.
+§ 2f. (1) Der Bundestheaterbedienstete ist auf seinen schriftlichen Antrag frühestens mit Ablauf des Monats, in dem er sein 62. Lebensjahr vollendet, in den dauernden Ruhestand zu versetzen, sofern er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine anrechenbare Dienstzeit nach § 7 (pensionswirksame Zeit) von 480 Monaten aufweist.
+(2) § 2e Abs. 4 ist sinngemäß anzuwenden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40134070","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
@@ -168,20 +168,20 @@ language_status: "official"
 (5) Die Beitragsgrundlage für Kalendermonate, in denen Pflegeteilzeit in Anspruch genommen wird, erhöht sich um die Beitragsgrundlage gemäß § 44 Abs. 1 Z 19 ASVG, sofern ein aliquotes Pflegekarenzgeld nach § 21c des Bundespflegegeldgesetzes – BPGG, BGBl. Nr. 110/1993, bezogen wird.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40160096","since":"2016-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 5b","id":"NOR40185822","since":"2017-09-02","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Ruhegenußbemessungsgrundlage**
 § 5b. (1) Die volle Ruhegenußbemessungsgrundlage beträgt 80% der Ruhegenußberechnungsgrundlage.
-(2) Für jeden Monat, der zwischen dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand und dem Ablauf des Monates liegt, zu dem der Bundestheaterbedienstete frühestens seine Ruhestandsversetzung auf Antrag nach § 2b Abs. 1 in Verbindung mit § 18h Abs. 1 bewirken hätte können, ist die Ruhegenussbemessungsgrundlage von 80% um 0,28 Prozentpunkte zu kürzen.
+(2) Für jeden Monat, der zwischen dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand und dem Ablauf des Monats liegt, in dem die oder der Bundestheaterbedienstete das 65. Lebensjahr vollendet, ist das Prozentausmaß der Ruhegenussbemessungsgrundlage um 0,28 Prozentpunkte zu kürzen.
 (2a) Bei einer Ruhestandsversetzung nach § 2e beträgt das Ausmaß der Kürzung abweichend von Abs. 2 0,12 Prozentpunkte pro Monat. Bei einer Ruhestandsversetzung nach § 2f ist der sich nach der Anwendung des Abs. 2 und der §§ 18k Abs. 1 und 18d bis 18f ergebende Ruhebezug zusätzlich um 0,175% für jeden Monat, der zwischen dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand und dem Ablauf des Monates liegt, in dem die oder der Bundestheaterbedienstete das 65. Lebensjahr vollendet, zu verringern.
-(2b) Abs. 2 ist im Falle einer Versetzung in den Ruhestand nach § 2b Abs. 1 in Verbindung mit § 18g nicht anzuwenden, wenn die Voraussetzungen für die Versetzung in den Ruhestand nach diesen Bestimmungen vor dem 1. Jänner 2014 erfüllt werden.
+(2b) Im Falle einer Versetzung in den Ruhestand nach § 18g ist Abs. 2 nicht anzuwenden, wenn die Voraussetzungen für die Versetzung in den Ruhestand nach dieser Bestimmung vor dem 1. Jänner 2014 erfüllt waren.
 (3) Dauert das Dienstverhältnis des Bundestheaterbediensteten über die Vollendung seines 65. Lebensjahres hinaus an, so ist die Ruhegenussbemessungsgrundlage für jeden vollen Monat, der zwischen dem auf die Vollendung des 65. Lebensjahres folgenden Monatsersten und dem Monatsersten nach dem Ausscheiden aus dem Dienstverhältnis liegt, um 0,28 Prozentpunkte zu erhöhen.
 (4) Eine Kürzung nach Abs. 2 findet nicht statt, wenn
 - 1. der Bundestheaterbedienstete im Dienststand verstorben ist oder
 - 2. wenn die Ruhestandsversetzung wegen Dienstunfähigkeit überwiegend auf einen Dienstunfall oder mehrere Dienstunfälle [§§ 90 und 91 des Beamten-Kranken- und Unfallversicherungsgesetzes (B-KUVG), BGBl. Nr. 200/1967] oder eine Berufskrankheit zurückzuführen ist und dem Bundestheaterbediensteten auf Grund dieses Dienstunfalls oder dieser Dienstunfälle oder dieser Berufskrankheit vom zuständigen Unfallversicherungsträger rechtskräftig eine Versehrtenrente oder die Anhebung einer bereits bestehenden Versehrtenrente nach dem B-KUVG zugesprochen wurde. Der rechtskräftig festgestellte Anspruch auf Versehrtenrente muss allenfalls auch auf Grund rückwirkender Zuerkennung zum Zeitpunkt des Anfalls des Ruhegenusses bestehen. Fällt der Anspruch auf Versehrtenrente (Anhebung der Versehrtenrente) spätestens mit Wirkung vom Zeitpunkt des Anfalls des Ruhebezuges rückwirkend weg, so ist die Kürzung nach Abs. 2 rückwirkend vorzunehmen und die sich daraus unter Bedachtnahme auf § 40 des Pensionsgesetzes 1965 ergebende Bundesforderung gegen künftige wiederkehrende Leistungen aufzurechnen. Gebührt dem Bundestheaterbediensteten deswegen keine (erhöhte) Versehrtenrente auf Grund des die Dienstunfähigkeit verursachenden Dienstunfalls (Dienstunfälle) oder der die Dienstunfähigkeit verursachenden Berufskrankheit, weil er bereits Anspruch auf Vollrente hat, so findet dennoch keine Kürzung nach Abs. 2 statt, wenn die Versicherungsanstalt öffentlich Bediensteter bescheinigt, dass dieser Dienstunfall (Dienstunfälle) oder diese Berufskrankheit für sich allein eine Minderung der Erwerbsfähigkeit im Ausmaß von mindestens 10% bewirkt hat. Arbeits- oder Dienstunfälle und Berufskrankheiten, die in einem sonstigen Dienst- oder Ausbildungsverhältnis zu einer Gebietskörperschaft oder zu den Österreichischen Bundestheatern oder deren Rechtsnachfolgern erlitten wurden, gelten als Dienstunfälle und Berufskrankheit nach den §§ 90 bis 92 B-KUVG und deshalb gebührende Unfallrenten oder Versehrtenrenten als Versehrtenrenten nach dem B-KUVG.
 (5) Die Ruhegenussbemessungsgrundlage darf 62% der Ruhegenussberechnungsgrundlage nicht unterschreiten und 90,08% der Ruhegenussberechnungsgrundlage nicht überschreiten.
-(6) Die Ruhegenussbemessungsgrundlage darf bei einer Ruhestandsversetzung nach § 2b Abs. 1 in Verbindung mit § 18g 68% der Ruhegenussberechnungsgrundlage nicht unterschreiten.
-(7) Bei Vorliegen einer als Ballettmitglied zurückgelegten Dienstzeit von mindestens 396 Monaten darf die Ruhegenussbemessungsgrundlage abweichend von Abs. 6 71% der Ruhegenussberechnungsgrundlage nicht unterschreiten. Dieser Prozentsatz vermindert sich für jeweils zwölf auf 396 fehlende Monate der als Ballettmitglied zurückgelegten Dienstzeit um einen Prozentpunkt, darf jedoch 62 nicht unterschreiten.
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 64/2016)
+(7) Bei Vorliegen einer als Ballettmitglied zurückgelegten Dienstzeit von mindestens 396 Monaten darf die Ruhegenussbemessungsgrundlage 71% der Ruhegenussberechnungsgrundlage nicht unterschreiten. Dieser Prozentsatz vermindert sich für jeweils zwölf auf 396 fehlende Monate der als Ballettmitglied zurückgelegten Dienstzeit um einen Prozentpunkt, darf jedoch 62 nicht unterschreiten.
 (8) Zur als Ballettmitglied zurückgelegten Dienstzeit im Sinne des Abs. 7 zählen
 - 1. jeder Monat des Dienstverhältnisses, für den das Ballettmitglied einen erhöhten Pensionsbeitrag nach § 10 Abs. 2 Z 1 oder Abs. 3 Z 1 geleistet hat, und
 - 2. Zeiten des Beschäftigungsverbotes nach dem MSchG oder einer Karenz (eines Karenzurlaubes) nach dem MSchG oder dem VKG oder entsprechenden Regelungen.
@@ -451,10 +451,10 @@ erforderliche Zeitraum bereits verstrichen, so sind der Bundestheaterbedienstete
 (5) Die in den Abs. 3 und 4 genannten Beträge sowie der Divisor in Abs. 4 Z 1 sind mit dem jeweiligen Anpassungsfaktor gemäß § 108 Abs. 5 und § 108f ASVG zu vervielfachen.
 
 ## § 18g
-<!-- {"label":"§ 18g","id":"NOR40172007","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 18g","id":"NOR40185823","since":"2017-09-02","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Versetzung in den Ruhestand von vor 1954 geborenen Bundestheaterbediensteten mit langer beitragsgedeckter Gesamtdienstzeit**
-§ 18g. (1) § 2b Abs. 1 und 2 Z 3 ist – auch nach seinem Außerkrafttreten – auf vor dem 1. Jänner 1954 geborene Bundestheaterbedienstete weiterhin mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand auf Antrag oder von Amts wegen frühestens mit Ablauf des Monats erfolgen kann, in dem die oder der Bundestheaterbedienstete ihr oder sein 60. Lebensjahr vollendet, wenn sie oder er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 40 Jahren aufweist.
+§ 18g. (1) Vor dem 1. Jänner 1954 geborene Bundestheaterbedienstete können eine vorzeitige Versetzung in den Ruhestand frühestens mit Ablauf des Monats beantragen, in dem sie das 60. Lebensjahr vollenden, wenn sie zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 40 Jahren aufweisen. § 2e Abs. 4 ist sinngemäß anzuwenden.
 (2) Zur beitragsgedeckten Gesamtdienstzeit im Sinne des Abs. 1 zählen
 - 1. die anrechenbare Dienstzeit nach § 7 Abs. 1 Z 1 und Abs. 2 bis 6,
 - 2. bedingt oder unbedingt angerechnete Ruhegenussvordienstzeiten, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die die oder der Bundestheaterbedienstete einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
@@ -479,7 +479,7 @@ Diese Beträge erhöhen sich für Bundestheaterbedienstete, die den Antrag auf N
 (7) Für den Nachkauf von Schul- und Studienzeiten gemäß § 18g Abs. 3 bis 5a in der vor der Kundmachung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, geltenden Fassung entrichtete besondere Pensionsbeiträge sind der oder dem Bundestheaterbediensteten auf Antrag im beantragten Ausmaß rückzuerstatten. Die zu erstattenden besonderen Pensionsbeiträge sind jeweils mit dem dem Zeitpunkt ihrer tatsächlichen Zahlung entsprechenden Aufwertungsfaktor nach den §§ 108 Abs. 4 und 108c ASVG aufzuwerten.
 
 ## § 18h
-<!-- {"label":"§ 18h","id":"NOR40160098","since":"2004-08-02"} -->
+<!-- {"label":"§ 18h","id":"NOR40205726","since":"2017-09-02","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 § 18h. (1) Für Bundestheaterbedienstete, die in den in der folgenden Tabelle angegebenen Zeiträumen geboren sind, tritt an die Stelle des in § 2b Abs. 1 und Abs. 2 Z 1 und 3 bis 5 angeführten
 - 738. Lebensmonats und an die Stelle des in § 4 Abs. 3 angeführten
@@ -566,12 +566,12 @@ beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfre
 (6) Die Anpassungen für die Jahre 2004 und 2005 haben entsprechend den Verordnungen des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz nach § 607 Abs. 3a ASVG zu erfolgen.
 
 ## § 18k
-<!-- {"label":"§ 18k","id":"NOR40058666","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 18k","id":"NOR40185824","since":"2017-09-02","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Erhöhung des Ruhebezuges**
 § 18k. (1) Anlässlich der Bemessung des Ruhebezuges ist allenfalls nach Anwendung der §§ 18d bis 18f ein weiterer Vergleichsruhebezug unter Anwendung aller am 31. Dezember 2003 geltenden Bemessungsvorschriften zu berechnen. Falls erforderlich ist der Ruhebezug durch einen Erhöhungsbetrag soweit zu erhöhen, dass er 90% des Vergleichsruhebezuges beträgt.
 (1a) Bei einer Ruhestandsversetzung nach § 2f ist der Ruhebezug – allenfalls unter Anwendung der §§ 18d bis 18f im Rahmen der Vergleichsberechnung nach Abs. 1 ohne Anwendung des § 5b Abs. 2 zu bemessen. Der sich aus dieser Vergleichsberechnung allenfalls ergebende Erhöhungsbetrag gebührt zum unter Anwendung des § 5b Abs. 2 und der §§ 18d bis 18f bemessenen Ruhebezug.
-(1b) An die Stelle des im Abs. 1 zweiter Satz genannten Prozentsatzes von 90% treten für die erstmalige Pensionsbemessung die in der folgenden Tabelle angeführten Prozentsätze, wobei jeweils der für dasjenige Jahr geltende Prozentsatz anzuwenden ist, in dem frühestens ein Pensionsanspruch aufgrund einer Ruhestandsversetzung nach § 2b Abs. 1 (in Verbindung mit § 18g oder § 18h Abs. 1), § 2e oder 2f bestanden hat:
+(1b) An die Stelle des im Abs. 1 zweiter Satz genannten Prozentsatzes von 90% treten für die erstmalige Pensionsbemessung die in der folgenden Tabelle angeführten Prozentsätze, wobei jeweils der für dasjenige Jahr geltende Prozentsatz anzuwenden ist, in dem frühestens ein Pensionsanspruch aufgrund einer Ruhestandsversetzung nach § 2e, § 2f, § 18g oder § 18n bestanden hat:
 | Jahr | Prozentsatz |
 | 2004 oder früher | 95% |
 | 2005 | 94,75% |
@@ -608,7 +608,7 @@ beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfre
 § 18m. § 5b Abs. 2a gilt auch für Personen, die am 30. Juni 2007 Anspruch auf wiederkehrende Leistungen nach diesem Bundesgesetz haben.
 
 ## § 18n
-<!-- {"label":"§ 18n","id":"NOR40220095","since":"2016-02-01","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 18n","id":"NOR40220096","since":"2017-09-02","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Versetzung in den Ruhestand von nach 1953 geborenen Bundestheaterbediensteten mit langer beitragsgedeckter Gesamtdienstzeit**
 § 18n. (1) § 2b Abs. 1 und 2 Z 3 ist – auch nach seinem Außerkrafttreten – auf nach dem 31. Dezember 1953 geborene Bundestheaterbedienstete weiterhin mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand auf Antrag oder von Amts wegen frühestens mit Ablauf des Monats erfolgen kann, in dem die oder der Bundestheaterbedienstete ihr oder sein 62. Lebensjahr vollendet, wenn sie oder er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 42 Jahren aufweist.
@@ -624,24 +624,6 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (3) Auf Antrag der oder des Bundestheaterbediensteten des Dienststandes ist für nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen erstattete Zeiten, die sich zeitlich mit beitragsfrei angerechneten Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h oder i des Pensionsgesetzes 1965 decken, der seinerzeit empfangene Erstattungsbetrag als besonderer Pensionsbeitrag an den Bund zu leisten. Für Resttage ist ein Dreißigstel des auf einen Monat entfallenden Erstattungsbetrages zu entrichten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage bzw. der Referenzbetrag gemäß § 3 Abs. 4 GehG seit dem Monat der Auszahlung des Erstattungsbetrages an die Bundestheaterbedienstete oder den Bundestheaterbediensteten bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist von der oder dem Bundestheaterbediensteten zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihr oder ihm glaubhaft zu machen. Als beitragsgedeckt werden dabei jene entfertigten Zeiten berücksichtigt, die als Ruhegenussvordienstzeit anzurechnen gewesen wären.
 (4) Bundestheaterbedienstete des Dienststandes können eine Feststellung ihrer beitragsgedeckten Gesamtdienstzeit zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen. Dieses Antragsrecht wird mit Rechtskraft der Feststellung konsumiert.
 (5) Von Bundestheaterbediensteten des Geburtsjahrganges 1954 für den Nachkauf von Schul- und Studienzeiten gemäß § 18g Abs. 3 bis 5a in der vor der Kundmachung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, geltenden Fassung entrichtete besondere Pensionsbeiträge sind der oder dem Bundestheaterbediensteten rückzuerstatten. Die zu erstattenden besonderen Pensionsbeiträge sind jeweils mit dem dem Zeitpunkt ihrer tatsächlichen Zahlung entsprechenden Aufwertungsfaktor nach den §§ 108 Abs. 4 und 108c ASVG aufzuwerten.
-
-## § 18o
-<!-- {"label":"§ 18o","id":"NOR40125528","since":"2010-12-31"} -->
-
-**Übergangsbestimmungen zur Novelle BGBl. I Nr. 111/2010**
-§ 18o. (1) § 5b Abs. 2a in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, ist auf nach dem 31. Dezember 1953 geborene Bundestheaterbedienstete anzuwenden. § 18k Abs. 1a ist auf diese Bundestheaterbediensteten nicht mehr anzuwenden. Auf vor dem 1. Jänner 1954 geborene Bundestheaterbedienstete ist § 5b Abs. 2a in der bis zur Kundmachung des Budgetbegleitgesetzes 2011 geltenden Fassung weiter anzuwenden.
-(2) Die Höhe des für den Nachkauf von Zeiten nach § 53 Abs. 2 lit. h und i PG 1965 zu entrichtenden besonderen Pensionsbeitrages richtet sich für vor dem 1. Jänner 1955 geborene Bundestheaterbedienstete nach § 18g Abs. 4 bis 7 und für nach dem 31. Dezember 1954 geborene Bundestheaterbedienstete nach § 21b Abs. 1 in der vor der Kundmachung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, geltenden Fassung, wenn der Nachkauf bzw. die nachträgliche Anrechnung spätestens bis zum Ablauf des Tages der Kundmachung dieses Bundesgesetzes beantragt wird.
-(3) Für Bundestheaterbedienstete, die die Voraussetzungen für die Versetzung in den Ruhestand nach § 2b Abs. 1 und 2 Z 3 in Verbindung mit § 18g vor dem 1. Februar 2011 erfüllen, entfällt die Verpflichtung zur Leistung eines besonderen Pensionsbeitrages für Zeiten gemäß § 18g Abs. 3 Z 2.
-
-## § 18p
-<!-- {"label":"§ 18p","id":"NOR40137728","since":"2013-01-01"} -->
-
-**Übergangsbestimmungen zur Novelle BGBl. I Nr. 35/2012**
-§ 18p. Die Zahl „480“ in § 2f Abs. 1 wird für Pensionsantritte, die in den in der linken Spalte angeführten Zeiträumen erfolgen, durch die in der rechten Spalte angeführte Zahl ersetzt:
-| 1. Jänner 2013 bis 31. Dezember 2013 | 456 |
-| 1. Jänner 2014 bis 31. Dezember 2014 | 462 |
-| 1. Jänner 2015 bis 31. Dezember 2015 | 468 |
-| 1. Jänner 2016 bis 31. Dezember 2016 | 474 |
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40172009","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
