@@ -1315,7 +1315,7 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 (2) Wurde der Richter mit Abfertigung in den zeitlichen Ruhestand versetzt und während des der Berechnung der Abfertigung zugrunde gelegten Zeitraumes reaktiviert, so ist der Mehrbezug binnen zwei Jahren im Wege der Aufrechnung hereinzubringen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40145668","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 87","id":"NOR12094648","since":"1962-05-01"} -->
 
 **Anspruch auf Versetzung in den Ruhestand**
 § 87. (1) Der Richter ist auf seinen Antrag in den Ruhestand zu versetzen, wenn er seinen 738. Lebensmonat vollendet hat.
@@ -1323,11 +1323,11 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 738. Lebensmonats abgegeben werden. Der Richter kann ihn bis spätestens einen Monat vor dem Wirksamwerden der Versetzung in den Ruhestand widerrufen. Der Widerruf ist nicht mehr zulässig, wenn die Planstelle des Richters bereits im „Amtsblatt zur Wiener Zeitung“ zur Besetzung ausgeschrieben worden ist.
 
 ## § 87a
-<!-- {"label":"§ 87a","id":"NOR40145669","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 87a","id":"NOR40185741","since":"2017-09-02","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Vorzeitige Versetzung in den Ruhestand auf Antrag**
-§ 87a. (1) Der Richter ist auf seinen Antrag in den Ruhestand zu versetzen, wenn er sein 62. Lebensjahr vollendet hat und er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit von 480 Monaten aufweist.
-(2) § 87 Abs. 2 ist sinngemäß anzuwenden.
+§ 87a. (1) Der Richter ist auf seinen Antrag in den Ruhestand zu versetzen, wenn er sein 62. Lebensjahr vollendet hat und er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit (pensionswirksame Zeit) von 480 Monaten aufweist.
+(2) Der Antrag nach Abs. 1 kann frühestens zwölf Monate vor dem beabsichtigten Wirksamkeitstermin der Ruhestandsversetzung abgegeben werden. Die Richterin oder der Richter kann ihn bis spätestens einen Monat vor dem Wirksamwerden der Versetzung in den Ruhestand widerrufen. Der Widerruf ist nicht mehr zulässig, wenn die Planstelle der Richterin oder des Richters bereits im „Amtsblatt zur Wiener Zeitung“ zur Besetzung ausgeschrieben worden ist.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40145670","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
@@ -1405,10 +1405,10 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 § 98. Gegen den Beschluß, mit dem das Oberlandesgericht als Dienstgericht die Enthebung verfügt hat, kann der betroffene Richter, gegen den Beschluß, mit dem es die Enthebung abgelehnt oder aufgehoben hat, die Oberstaatsanwaltschaft Beschwerde an den Obersten Gerichtshof als Dienstgericht erheben.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40146648","since":"2016-12-31","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 99","id":"NOR40185742","since":"2017-09-02","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Altersgrenze; Übertritt in den Ruhestand**
-§ 99. Der Richter tritt mit Ablauf des Monats, in dem er sein 65. Lebensjahr vollendet, in den Ruhestand.
+§ 99. Der Richter tritt mit Ablauf des Monats, in dem er sein 65. Lebensjahr vollendet, in den Ruhestand („gesetzliches Pensionsalter“).
 
 ## § 100
 <!-- {"label":"§ 100","id":"NOR40185743","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
@@ -1937,7 +1937,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 § 166c. Im Zeitpunkt des In-Kraft-Tretens dieser Bestimmung aufrechte Sonderurlaube, welche nach § 74 für eine drei Monate übersteigende Dauer gewährt wurden, enden spätestens mit Ablauf des 31. August 2002. Danach wirksam werdende, nach § 74 für eine drei Monate übersteigende Dauer gewährte Sonderurlaube enden jedenfalls mit Ablauf der Dauer von drei Monaten.
 
 ## § 166d
-<!-- {"label":"§ 166d","id":"NOR40185747","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 166d","id":"NOR40185748","since":"2017-09-02","amended_by":"BGBl. I Nr. 64/2016"} -->
 
 **Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001**
 **Versetzung in den Ruhestand von vor 1954 geborenen Richterinnen und Richtern mit langer beitragsgedeckter Gesamtdienstzeit**
@@ -1966,63 +1966,6 @@ Diese Beträge erhöhen sich für Richterinnen und Richter, die den Antrag auf N
 (7) Für den Nachkauf von Schul- und Studienzeiten gemäß § 236b Abs. 3 bis 5a BDG 1979 in der vor der Kundmachung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, geltenden Fassung entrichtete besondere Pensionsbeiträge sind der Richterin oder dem Richter auf Antrag im beantragten Ausmaß rückzuerstatten. Die zu erstattenden besonderen Pensionsbeiträge sind jeweils mit dem dem Zeitpunkt ihrer tatsächlichen Zahlung entsprechenden Aufwertungsfaktor nach den §§ 108 Abs. 4 und 108c ASVG aufzuwerten.
 (8) Bei vor dem 1. Jänner 1954 geborenen Richterinnen und Richtern ist in einem Bescheid nach § 83 Abs. 1 auf das Ausmaß der zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand vorliegenden beitragsgedeckten Gesamtdienstzeit hinzuweisen.
 
-## § 166e
-<!-- {"label":"§ 166e","id":"NOR40159754","since":"2004-08-02"} -->
-
-§ 166e. (1) Für Richter, die in den in der folgenden Tabelle angegebenen Zeiträumen geboren sind, tritt an die Stelle des in § 87 angeführten 738. Lebensmonats der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
-| bis einschließlich 1. Oktober 1940 | 720. |
-| 2. Oktober 1940 bis 1. Jänner 1941 | 722. |
-| 2. Jänner 1941 bis 1. April 1941 | 724. |
-| 2. April 1941 bis 1. Juli 1941 | 726. |
-| 2. Juli 1941 bis 1. Oktober 1941 | 728. |
-| 2. Oktober 1941 bis 1. Jänner 1942 | 730. |
-| 2. Jänner 1942 bis 1. April 1942 | 732. |
-| 2. April 1942 bis 1. Juli 1942 | 734. |
-| 2. Juli 1942 bis 1. Oktober 1942 | 736. |
-| 2. Oktober 1942 bis 1. Jänner 1943 | 738. |
-| 2. Jänner 1943 bis 1. April 1943 | 740. |
-| 2. April 1943 bis 1. Juli 1943 | 742. |
-| 2. Juli 1943 bis 1. Oktober 1943 | 743. |
-| 2. Oktober 1943 bis 1. Jänner 1944 | 744. |
-| 2. Jänner 1944 bis 1. April 1944 | 745. |
-| 2. April 1944 bis 1. Juli 1944 | 746. |
-| 2. Juli 1944 bis 1. Oktober 1944 | 747. |
-| 2. Oktober 1944 bis 1. Jänner 1945 | 748. |
-| 2. Jänner 1945 bis 1. April 1945 | 749. |
-| 2. April 1945 bis 1. Juli 1945 | 750. |
-| 2. Juli 1945 bis 1. Oktober 1945 | 751. |
-| 2. Oktober 1945 bis 1. Jänner 1946 | 752. |
-| 2. Jänner 1946 bis 1. April 1946 | 753. |
-| 2. April 1946 bis 1. Juli 1946 | 754. |
-| 2. Juli 1946 bis 1. Oktober 1946 | 755. |
-| 2. Oktober 1946 bis 1. Jänner 1947 | 756. |
-| 2. Jänner 1947 bis 1. April 1947 | 757. |
-| 2. April 1947 bis 1. Juli 1947 | 758. |
-| 2. Juli 1947 bis 1. Oktober 1947 | 759. |
-| 2. Oktober 1947 bis 1. Jänner 1948 | 760. |
-| 2. Jänner 1948 bis 1. April 1948 | 761. |
-| 2. April 1948 bis 1. Juli 1948 | 762. |
-| 2. Juli 1948 bis 1. Oktober 1948 | 763. |
-| 2. Oktober 1948 bis 1. Jänner 1949 | 764. |
-| 2. Jänner 1949 bis 1. April 1949 | 765. |
-| 2. April 1949 bis 1. Juli 1949 | 766. |
-| 2. Juli 1949 bis 1. Oktober 1949 | 767. |
-| 2. Oktober 1949 bis 1. Jänner 1950 | 768. |
-| 2. Jänner 1950 bis 1. April 1950 | 769. |
-| 2. April 1950 bis 1. Juli 1950 | 770. |
-| 2. Juli 1950 bis 1. Oktober 1950 | 771. |
-| 2. Oktober 1950 bis 1. Jänner 1951 | 772. |
-| 2. Jänner 1951 bis 1. April 1951 | 773. |
-| 2. April 1951 bis 1. Juli 1951 | 774. |
-| 2. Juli 1951 bis 1. Oktober 1951 | 775. |
-| 2. Oktober 1951 bis 1. Jänner 1952 | 776. |
-| 2. Jänner 1952 bis 1. April 1952 | 777. |
-| 2. April 1952 bis 1. Juli 1952 | 778. |
-| 2. Juli 1952 bis 1. Oktober 1952 | 779. |
-| ab 2. Oktober 1952 | 780. |
-Das in der Tabelle angeführte Mindestalter ist das gesetzliche Pensionsalter der Richterinnen und Richter sowie der Staatsanwältinnen und Staatsanwälte.
-(2) Auf Richter, die bis spätestens 30. Juni 2000 einen Antrag nach § 87 gestellt haben und zu diesem Zeitpunkt bereits ihr 59. Lebensjahr vollendet haben, ist § 87 in der am 30. September 2000 geltenden Fassung weiterhin anzuwenden.
-
 ## § 166f
 <!-- {"label":"§ 166f","id":"NOR40060473","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
@@ -2036,7 +1979,7 @@ Das in der Tabelle angeführte Mindestalter ist das gesetzliche Pensionsalter de
 § 166g. § 75a Abs. 2 Z 2 lit. e gilt nur für am 1. Jänner 2005 noch nicht beendete und nach dem 31. Dezember 2004 neu angetretene Karenzurlaube.
 
 ## § 166h
-<!-- {"label":"§ 166h","id":"NOR40220266","since":"2016-07-31","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 166h","id":"NOR40220265","since":"2017-09-02","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Versetzung in den Ruhestand von nach 1953 geborenen Richterinnen und Richtern mit langer beitragsgedeckter Gesamtdienstzeit**
 § 166h. (1) § 87 ist – auch nach seinem Außerkrafttreten – auf nach dem 31. Dezember 1953 geborene Richterinnen und Richter weiterhin mit der Maßgabe anzuwenden, dass eine Versetzung in den Ruhestand durch Erklärung frühestens mit Ablauf des Monats erfolgen kann, in dem die Richterin oder der Richter ihr oder sein 62. Lebensjahr vollendet, wenn sie oder er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 42 Jahren aufweist.
@@ -2052,23 +1995,6 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (3) Auf Antrag der Richterin oder des Richters des Dienststandes ist für nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen erstattete Zeiten, die sich zeitlich mit beitragsfrei angerechneten Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h oder i des Pensionsgesetzes 1965 decken, der seinerzeit empfangene Erstattungsbetrag als besonderer Pensionsbeitrag an den Bund zu leisten. Für Resttage ist ein Dreißigstel des auf einen Monat entfallenden Erstattungsbetrages zu entrichten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich der Referenzbetrag gemäß § 3 Abs. 4 GehG seit dem Monat der Auszahlung des Erstattungsbetrages an die Richterin oder den Richter bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist von der Richterin oder vom Richter zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihr oder ihm glaubhaft zu machen. Als beitragsgedeckt werden dabei jene entfertigten Zeiten berücksichtigt, die als Ruhegenussvordienstzeit anzurechnen gewesen wären.
 (4) Richterinnen und Richter des Dienststandes können eine bescheidmäßige Feststellung ihrer beitragsgedeckten Gesamtdienstzeit zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen. Dieses Antragsrecht wird mit Rechtskraft der Feststellung konsumiert.
 (5) Von Richterinnen und Richtern des Geburtsjahrganges 1954 für den Nachkauf von Schul- und Studienzeiten gemäß § 166d Abs. 3 bis 5a in der vor der Kundmachung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, geltenden Fassung entrichtete besondere Pensionsbeiträge sind der Richterin oder dem Richter rückzuerstatten. Die zu erstattenden besonderen Pensionsbeiträge sind jeweils mit dem dem Zeitpunkt ihrer tatsächlichen Zahlung entsprechenden Aufwertungsfaktor nach den §§ 108 Abs. 4 und 108c ASVG aufzuwerten.
-
-## § 166i
-<!-- {"label":"§ 166i","id":"NOR40125879","since":"2010-12-31"} -->
-
-**Übergangsbestimmungen zur Novelle BGBl. I Nr. 111/2010**
-§ 166i. (1) Die Höhe des für den Nachkauf von Zeiten nach § 53 Abs. 2 lit. h und i PG 1965 zu entrichtenden besonderen Pensionsbeitrages richtet sich für vor dem 1. Jänner 1955 geborene Richterinnen und Richter nach § 166d Abs. 4 bis 7 in der vor der Kundmachung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, geltenden Fassung, wenn der Nachkauf bzw. die nachträgliche Anrechnung spätestens bis zum Ablauf des Tages der Kundmachung dieses Bundesgesetzes beantragt wird.
-(2) Für Richterinnen und Richter, die die Voraussetzungen für die Versetzung in den Ruhestand nach § 87 in Verbindung mit § 166d vor dem 1. Februar 2011 erfüllen, entfällt die Verpflichtung zur Leistung eines besonderen Pensionsbeitrages für Zeiten gemäß § 166d Abs. 3 Z 2.
-
-## § 166j
-<!-- {"label":"§ 166j","id":"NOR40137685","since":"2013-01-01"} -->
-
-**Übergangsbestimmungen zur Novelle BGBl. I Nr. BGBl. I Nr. 35/2012**
-§ 166j. Die Zahl „480“ in § 87a Abs. 1 wird für Pensionsantritte, die in den in der linken Spalte angeführten Zeiträumen erfolgen, durch die in der rechten Spalte angeführte Zahl ersetzt:
-| 1. Jänner 2013 bis 31. Dezember 2013 | 456 |
-| 1. Jänner 2014 bis 31. Dezember 2014 | 462 |
-| 1. Jänner 2015 bis 31. Dezember 2015 | 468 |
-| 1. Jänner 2016 bis 31. Dezember 2016 | 474 |
 
 ## § 166k
 <!-- {"label":"§ 166k","id":"NOR40159763","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
