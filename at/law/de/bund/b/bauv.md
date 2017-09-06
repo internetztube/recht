@@ -1704,7 +1704,7 @@ nicht gefährdet werden.
 § 163. Gemäß § 33 Abs. 4 ANSchG wird festgestellt, daß die Verordnung vom 10. November 1954, BGBl. Nr. 267, über Vorschriften zum Schutz des Lebens und der Gesundheit von Dienstnehmern bei Ausführung von Bauarbeiten, Bauneben- und Bauhilfsarbeiten, in der Fassung der Verordnung BGBl. Nr. 501/1973 und BGBl. Nr. 39/1974, mit Ablauf des 31. Dezember 1994 außer Kraft tritt.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR40161962","since":"2014-04-12","amended_by":"BGBl. II Nr. 77/2014"} -->
+<!-- {"label":"§ 164","id":"NOR40196921","since":"2017-09-06","amended_by":"BGBl. II Nr. 241/2017"} -->
 
 **Inkrafttreten**
 § 164. (1) Diese Verordnung tritt mit 1. Jänner 1995 in Kraft.
@@ -1717,3 +1717,4 @@ nicht gefährdet werden.
 (8) Der Titel der Verordnung, § 1 Abs. 1 und 2, § 2 Abs. 1, § 6 Abs. 3, § 7 Abs. 3, § 8 Abs. 5, § 9 Abs. 5 und § 109 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 3/2011 treten mit 1. Februar 2011 in Kraft.
 (9) §§ 13 und 14, § 60 Abs. 5 und § 97 treten am 1. März 2012 außer Kraft.
 (10) Das Inhaltsverzeichnis zum 3. Abschnitt, § 6 Abs. 8 Z 2 und Z 5, § 7 Abs. 4 und 5, § 9 Abs. 4, § 17 Abs. 6, § 34 Abs. 3 zweiter Satz, § 70 Abs. 6, § 85 Abs. 1, 3 und 4 Z 1, § 87 Abs. 1, 5 und 6, § 89 Abs. 7, § 90 Abs. 5 Z 4, § 92 Abs. 5, § 95 Abs. 7 zweiter Satz, § 96 Abs. 8 letzter Halbsatz, § 106 Abs. 1 zweiter Satz, § 108 Abs. 4 erster Satz, § 109 Abs. 2, § 119 Abs. 3 Z 1, 2 und 4, § 122 Abs. 2 letzter Halbsatz, Abs. 3 zweiter und dritter Satz, Abs. 4 erster und letzter Satz und Abs. 5, § 125 Abs. 2 erster und letzter Satz und Abs. 3, § 126 Abs. 3, § 150, § 151 Abs. 1 und 2, § 153 Abs. 1, § 154 Abs. 2, § 155 Abs. 2, § 156 Abs. 6 und Abs. 7 Z 1, § 159 Abs. 4 Z 4 sowie § 164 Abs. 9 in der Fassung BGBl. II Nr. 77/2014, treten mit dem der Kundmachung der Verordnung folgenden Monatsersten in Kraft. Die § 5 Abs. 2, § 22 Abs. 1 erster Satz samt Absatzbezeichnung sowie Abs. 2 bis 6, §§ 23 bis 30, § 34 Abs. 3 dritter Satz und § 156 Abs. 7 Z 2 treten mit dem der Kundmachung folgenden Monatsletzten außer Kraft.
+11) § 159 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 241/2017 tritt am 1. Juli 2017 in Kraft.
