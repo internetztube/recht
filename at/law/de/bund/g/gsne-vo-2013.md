@@ -54,7 +54,7 @@ language_status: "official"
 (2) Im Übrigen gelten die Begriffsbestimmungen gemäß § 7 GWG 2011, § 2 GMMO-VO 2012 und Artikel 2 der Verordnung (EG) Nr. 715/2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005, ABl. Nr. L 211 vom 14.08.2009.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40189062","since":"2017-01-01","amended_by":"BGBl. II Nr. 425/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40197053","since":"2017-09-08","amended_by":"BGBl. II Nr. 243/2017"} -->
 
 **2. Teil**
 **Systemnutzungsentgelte im Fernleitungsnetz**
@@ -98,8 +98,9 @@ language_status: "official"
 - 4. Verteilergebiet (Oberkappel): 0,48.
 (7) Das Entgelt für unterbrechbare Kapazitäten entspricht grundsätzlich dem Entgelt für die gleiche Leistung auf fester Basis. Im Falle von Unterbrechungen ist dem Netzbenutzer eine Refundierung zu gewähren. Eine allfällige Refundierung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Das vom Fernleitungsnetzbetreiber zu refundierende Entgelt (ERm) errechnet sich anhand der Formel gemäß Anlage 1. Unterbrechbare Transportdienstleistungen auf Basis von dynamisch zuordenbaren Kapazitäten sind von der Refundierung ausgenommen.
 (8) Das Netznutzungsentgelt an Netzkopplungspunkten im Fernleitungsnetz, an denen mehrere maßgebliche Punkte gemäß § 39 GWG 2011 zusammentreffen, wird für den Transport auf fester Basis ausschließlich zwischen diesen maßgeblichen Punkten gemäß § 39 GWG 2011 für Verträge mit einer Laufzeit von einem Jahr oder länger für die folgenden Ein- und Ausspeisepunkte, bezogen auf die vertraglich vereinbarte Leistung, wie folgt bestimmt (der Ausspeisepunkt in Klammer bezeichnet jenen Ausspeisepunkt, in dessen Kombination der Transport angeboten wird):
-- 1. Überackern-SUDAL (Überackern-ABG): Einspeisung: 0,14 Ausspeisung: 0,14
-- 2. Überackern-ABG (Überackern- SUDAL): Einspeisung: 0,14 Ausspeisung: 0,14
+1. Überackern-SUDAL (Überackern-ABG): Einspeisung: 0,14 Ausspeisung: 0,14
+2. Überackern-ABG (Überackern- SUDAL): Einspeisung: 0,14 Ausspeisung: 0,14
+(8a) Als Entgelt für die Dienstleistung von Netzbetreibern, die Netzbenutzer zu Nominierungen zur Ausspeisung aus dem Marktgebiet Ost und zur gleichzeitigen unmittelbaren sowie übereinstimmenden Einspeisung in das tschechische Marktgebiet berechtigt, werden für Verträge mit einer Laufzeit von einem Jahr oder länger, bezogen auf die vertraglich vereinbarte Leistung, 7,27 Euro/kWh/h pro Jahr bestimmt. Abs. 9 gilt sinngemäß.
 (9) Das Netznutzungsentgelt für die Einspeisung in das Fernleitungsnetz für Verträge mit einer Laufzeit von weniger als einem Jahr errechnet sich auf Basis der Entgelte (E) gemäß Abs. 2, 5, 7 und 8 anhand der folgenden Formeln:
 - 1. für Quartalsprodukte: (E/365)*Tageszahl des jeweiligen Quartals*1,025;
 - 2. für Monatsprodukte: (E/365)* Tageszahl des jeweiligen Monats*1,05;
@@ -468,7 +469,7 @@ TIGAS-Erdgas Tirol GmbH zahlt an EVA-Erdgasversorgung Ausserfern GmbH: 217,6.
 (5) Die Multiplikatoren gemäß § 3 Abs. 9 Z 3 und Z 4 sind erstmals für day-ahead-Kapazitäten sowie für Rest of the Day- und Within Day-Produkte mit einem Laufzeitbeginn ab 1. Oktober 2017, 6 Uhr, anwendbar; bis zu diesem Zeitpunkt gilt der Multiplikator 1.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40189075","since":"2017-01-01","amended_by":"BGBl. II Nr. 425/2016"} -->
+<!-- {"label":"§ 21","id":"NOR40197054","since":"2017-09-08","amended_by":"BGBl. II Nr. 243/2017"} -->
 
 **Inkrafttreten**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
@@ -482,6 +483,7 @@ TIGAS-Erdgas Tirol GmbH zahlt an EVA-Erdgasversorgung Ausserfern GmbH: 217,6.
 (9) Die § 3 Abs. 2 Z 5, § 3 Abs. 4 Z 2, § 3 Abs. 6a, § 3 Abs. 9, § 4 Abs. 2a, § 4 Abs. 6 Z 1 und § 8 Abs. 4 in der Fassung der GSNE-VO 2013 – 2. Novelle 2015 treten mit 1. Februar 2015, 6 Uhr in Kraft.
 (10) Die § 2 Abs. 1 Z 13, § 3 Abs. 2 Z 6, § 3 Abs. 6a Z 1 und Z 2, § 8 Abs. 1 und Abs. 3, § 10 Abs. 3, § 10 Abs. 8 Z 1 und Z 2, § 11 Abs. 2 Z 2,§ 12 Abs.2, § 13 Abs. 2 Z 1 bis 3, § 14 Abs. 7, § 17 und § 19 in der Fassung der GSNE-VO 2013 – Novelle 2016, BGBl. II Nr. 427/2015, treten mit 1. Jänner 2016, 6 Uhr in Kraft. § 4 Abs. 6, Abs. 7, Abs. 9, Abs. 10 und Abs. 11 sowie § 10 Abs. 6 und 6b in der Fassung der GSNE-VO 2013 – Novelle 2016, BGBl. II Nr. 427/2015, treten mit 1. April 2016, 6 Uhr in Kraft, § 11 Abs. 3 Z 6 in der Fassung der GSNE-VO 2013 – Novelle 2016 tritt mit 1. Oktober 2016, BGBl. II Nr. 427/2015, 6 Uhr in Kraft. § 3 Abs. 4 Z 1, § 4 Abs. 2a, § 11 Abs. 2 Z 3 und Z 4 treten mit 1. Jänner 2016, 6 Uhr außer Kraft.
 (11) Die Bestimmungen der GSNE-VO 2013-Novelle 2017, BGBl. II Nr. 425/2016, treten mit 1. Jänner 2017, 6 Uhr, in Kraft.
+(12) Die Bestimmungen der GSNE-VO 2013 – 2. Novelle 2017, BGBl. II Nr. 243/2017, treten mit dem der Kundmachung folgenden Gastag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40142408","since":"2013-01-01"} -->
