@@ -72,6 +72,7 @@ language_status: "official"
 § 9. Durch diese Verordnung werden Durchführungsbestimmungen gemäß Art. 44 Abs. 1 lit. a und b und Abs. 2 der Verordnung (EU) Nr. 1169/2011 betreffend die Information der Verbraucher über Lebensmittel, ABl. Nr. L 304 vom 22. November 2011, geändert durch die delegierte Verordnung (EU) Nr. 78/2014, ABl. Nr. L 27 vom 30. Jänner 2014, erlassen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40163412","since":"2014-12-13"} -->
+<!-- {"label":"§ 10","id":"NOR40197260","since":"2017-09-14","amended_by":"BGBl. II Nr. 249/2017"} -->
 
-§ 10. Diese Verordnung tritt mit 13. Dezember 2014 in Kraft.
+§ 10. (1) Diese Verordnung tritt mit 13. Dezember 2014 in Kraft.
+(2) § 3 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 249/2017 tritt mit dem ihrer Kundmachung folgenden Monatsersten in Kraft.
