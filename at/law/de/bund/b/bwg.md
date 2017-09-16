@@ -3103,7 +3103,7 @@ Zu § 1 Abs. 1 Z 7a: Soweit – ohne Konzessionspflicht gemäß § 4 – der Han
 (3) § 99b, § 99d Abs. 5 und § 103 Z 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40195820","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 107","id":"NOR40196835","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3212,7 +3212,7 @@ Zu § 1 Abs. 1 Z 7a: Soweit – ohne Konzessionspflicht gemäß § 4 – der Han
 (92) § 43 Abs. 1, § 60a, § 61 Abs. 3, § 62 Z 6a, § 63 Abs. 8 sowie § 63b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 17. Juni 2016 in Kraft und sind erstmals auf die Abschlussprüfung von Geschäftsjahren anzuwenden, die nach dem 16. Juni 2016 beginnen. § 57 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 tritt mit 15. August 2015 in Kraft. § 63a Abs. 4 und § 103u in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 17. Juni 2016 in Kraft.
 (93) § 40b Abs. 1 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft.
 (94) Das Inhaltsverzeichnis hinsichtlich des X. Abschnitts samt Überschrift, § 3 Abs. 1 Z 3 und Abs. 9, § 11 Abs. 5 Z 2, § 13 Abs. 4 Z 2 und Abs. 5 Z 2, § 15 Abs. 1 und 5, § 17 Abs. 4, § 20b Abs. 1 Z 5, § 30a Abs. 7, § 31 Abs. 1, 3 und 5, § 32 Abs. 4, die Überschrift des X. Abschnitts, § 41, § 42 Abs. 4 Z 3, § 63 Abs. 4 Z 3, § 79 Abs. 3 Z 4 bis 6 und Abs. 4a, § 95 Abs. 1 und 1a, § 105 Abs. 7 und § 108 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft. § 98 Abs. 5b und 5c und § 99 Abs. 1 Z 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, frühestens jedoch mit 1. Jänner 2017 in Kraft. Das Inhaltsverzeichnis hinsichtlich des § 39e, sowie § 3 Abs. 7 lit. c, § 39e samt Überschrift und § 74 Abs. 6 Z 3 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 31. Dezember 2016 in Kraft. Das Inhaltsverzeichnis hinsichtlich der §§ 40 bis 40d, § 2 Z 72 bis 75, § 40 bis § 40d samt Überschriften, § 78 Abs. 8 und 9, § 98 Abs. 5a Z 3, § 99 Abs. 1 Z 9 und 19 und Abs. 2 sowie § 108 Z 3 und 3a treten mit Ablauf des 31. Dezember 2016 außer Kraft.
-(Anm.: Abs. 95 wurde nicht vergeben)
+(95) § 2 Z 46 und § 74 Abs. 6 Z 3 lit a in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2017 treten mit 1. August 2017 in Kraft. Das Inhaltsverzeichnis hinsichtlich des § 22b, § 22b samt Überschrift, § 98 Abs. 2 Z 12 und § 98 Abs. 5b in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2017 treten mit 1. Juli 2018 in Kraft.
 (96) § 1 Abs. 1 Z 7a, § 1 Abs. 3, § 2 Z 29, § 3 Abs. 1 Z 5, § 3 Abs. 3 Z 6, § 3 Abs. 4a Z 2 und Abs. 7 lit. d, § 9 Abs. 7, § 20 Abs. 3, § 20 Abs. 7, § 29, § 39 Abs. 5, § 39c Abs. 1, § 39d Abs. 1, § 63 Abs. 4 Z 9, § 63 Abs. 6 Z 2, § 63a Abs. 4, § 96, § 98 Abs. 1, 1a, 2, 3, 4, 5, 5a Z 2, 5b, 5c, § 99 Abs. 1, § 99d Abs. 1 und 2, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3230,18 +3230,15 @@ ______________
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40195757","since":"2017-07-27"} -->
+<!-- {"label":"Art. 1","id":"NOR40196839","since":"2017-09-16"} -->
 
 **Artikel 1**
-**Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 107/2017, zu den §§ 1, 2, 3, 4, 9, 11, 13, 15, 17, 20, 28a, 29, 30a, 38, 39, 39c, 39d, 63, 63a, 69b, 96, 98, 99, 99d, 103 und 108, BGBl. Nr. 532/1993)**
-Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
-- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
-- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
-Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
-- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
-- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
-- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 136/2017, zu den §§ 2, 22b, 74 und 98, BGBl. Nr. 532/1993)**
+Durch dieses Bundesgesetz werden
+- 1. Art. 30 und 31 der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015 S. 73, und
+- 2. Art. 1 der Richtlinie (EU) 2016/2258 zur Änderung der Richtlinie 2011/16/EU bezüglich des Zugangs von Steuerbehörden zu Informationen zur Bekämpfung der Geldwäsche, ABl. Nr. L 342 vom 16.12.2016 S. 1 im Hinblick auf den Zugang der Abgabenbehörden zu den Mechanismen, Verfahren, Dokumenten und Informationen gemäß Art. 30 und 31 der Richtlinie (EU) 2015/849
+umgesetzt.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160752","since":"1999-03-27"} -->
