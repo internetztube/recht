@@ -121,17 +121,20 @@ language_status: "official"
 - 4. der Erlaß des Staatsamtes für Volksaufklärung, für Unterricht und Erziehung und für Kultusangelegenheiten vom 7. Juni 1945, Z 505, betreffend die vorläufige Regelung des Religionsunterrichtes an öffentlichen Schulen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40138481","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 9","id":"NOR40197047","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 § 9. (1) Dieses Bundesgesetz tritt in jedem Bundesland mit dem 1. jenes Monates in Kraft, der der Kundmachung des mit diesem Bundesgesetze übereinstimmenden Landesgesetzes des betreffenden Bundeslandes nachfolgt, die Bestimmungen des § 3, Abs. (1) und Abs. (2), lit. a, sowie der §§ 4, 6 und 7 jedoch nicht vor dem 1. Jänner 1950.
 (2) § 7c Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 tritt mit 1. Juli 1993 in Kraft.
 (3) § 1 Abs. 1 lit. a und b in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2012 tritt mit 1. September 2012 in Kraft.
+(4) Für das Inkrafttreten der durch das Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, geänderten oder eingefügten Bestimmungen gilt Folgendes:
+- 1. § 10 Abs. 1 und 2 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 7c Abs. 4 tritt mit 1. Jänner 2019 in Kraft.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12118076","since":"1988-09-01","amended_by":"BGBl. Nr. 329/1988"} -->
+<!-- {"label":"§ 10","id":"NOR40197048","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-§ 10. (1) Mit der Vollziehung dieses Bundesgesetzes, soweit sie in den Wirkungsbereich des Bundes fällt, sowie mit der Wahrnehmung der Rechte des Bundes gemäß Art. 14 Abs. 8 und 14a Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 ist der Bundesminister für Unterricht, Kunst und Sport betraut, soweit Abs. 2 nicht anderes bestimmt.
-(2) Mit der die land- und forstwirtschaftlichen Schulen des Bundes betreffenden Vollziehung des § 2b Abs. 1 und der dienst- und besoldungsrechtlichen Bestimmungen dieses Bundesgesetzes für die Religionslehrer sowie mit der Wahrnehmung der Rechte des Bundes gemäß Art. 14a Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 hinsichtlich der dienst- und besoldungsrechtlichen Bestimmungen dieses Bundesgesetzes für Religionslehrer an sonstigen land- und forstwirtschaftlichen Schulen ist der Bundesminister für Land- und Forstwirtschaft betraut.
+§ 10. (1) Mit der Vollziehung dieses Bundesgesetzes, soweit sie in den Wirkungsbereich des Bundes fällt, sowie mit der Wahrnehmung der Rechte des Bundes gemäß Art. 14 Abs. 8 und 14a Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 ist der Bundesminister für Bildung betraut, soweit Abs. 2 nicht anderes bestimmt.
+(2) Mit der die land- und forstwirtschaftlichen Schulen des Bundes betreffenden Vollziehung des § 2b Abs. 1 und der dienst- und besoldungsrechtlichen Bestimmungen dieses Bundesgesetzes für die Religionslehrer sowie mit der Wahrnehmung der Rechte des Bundes gemäß Art. 14a Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 hinsichtlich der dienst- und besoldungsrechtlichen Bestimmungen dieses Bundesgesetzes für Religionslehrer an sonstigen land- und forstwirtschaftlichen Schulen ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 (3) Mit der Vollziehung des § 7c Abs. 4 ist der gemäß Abs. 1 und 2 zuständige Bundesminister, jeweils im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen, betraut.
 
 ## Art. 2
