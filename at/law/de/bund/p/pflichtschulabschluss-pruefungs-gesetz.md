@@ -151,17 +151,21 @@ gebührt eine Abgeltung gemäß dem Prüfungstaxengesetz – Schulen/Pädagogisc
 § 12. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40150802","since":"2013-05-24","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40197033","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Inkrafttreten**
 § 13. (1) Dieses Bundesgesetz sowie die Anlagen 1 und 2 zu diesem Bundesgesetz treten mit 1. September 2012 in Kraft.
 (2) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2013 tritt mit 1. Jänner 2014 in Kraft.
+(3) Für das Inkrafttreten der durch das Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, geänderten oder eingefügten Bestimmungen gilt Folgendes:
+- 1. § 14 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 4 Abs. 2 und § 5 Abs. 6 treten mit 1. September 2018 in Kraft;
+- 3. § 8 Abs. 4, § 9 Abs. 1 und 4 sowie § 11 Z 3 treten mit 1. Jänner 2019 in Kraft.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40141546","since":"2012-09-01"} -->
+<!-- {"label":"§ 14","id":"NOR40197034","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Vollziehung**
-§ 14. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister oder die Bundesministerin für Unterricht, Kunst und Kultur betraut.
+§ 14. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister oder die Bundesministerin für Bildung betraut.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40141547","since":"2012-09-01"} -->
