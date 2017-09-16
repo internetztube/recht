@@ -71,10 +71,10 @@ Dieses Bundesgesetz regelt die Errichtung und Führung von Privatschulen – mit
 (7) Die Bestimmungen des Abs. 6 gelten sinngemäß auch für den Schulerhalter in seiner Eigenschaft als Leiter der Schule (Abs. 2).
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12118587","since":"1962-11-01"} -->
+<!-- {"label":"§ 6","id":"NOR40197040","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-**§ 6. Schulräume und Lehrmittel.**
-Der Schulerhalter hat nachzuweisen, daß er über Schulräume verfügt, die baulich und einrichtungsmäßig dem Zweck und der Organisation der Privatschule sowie den Grundsätzen der Pädagogik und der Schulhygiene entsprechen. Ferner hat er nachzuweisen, daß die Privatschule die zur Durchführung des Lehrplanes notwendigen Lehrmittel und sonstigen Ausstattungen und Einrichtungen aufweist.
+**§ 6. Schulräume, Lehrmittel und Unterrichtsmittel**
+Der Schulerhalter hat nachzuweisen, daß er über Schulräume verfügt, die baulich und einrichtungsmäßig dem Zweck und der Organisation der Privatschule sowie den Grundsätzen der Pädagogik und der Schulhygiene entsprechen. Ferner hat er nachzuweisen, dass die Privatschule die zur Durchführung des Lehrplanes notwendigen Lehrmittel und sonstigen Ausstattungen und Einrichtungen aufweist und über für die Erfüllung der Aufgaben der österreichischen Schule im Sinne des § 2 des Schulorganisationsgesetzes geeignete Unterrichtsmittel verfügt.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12118588","since":"1962-11-01"} -->
@@ -308,7 +308,7 @@ ist vom Fortbestand der Schule auszugehen. Für diese privaten Schulen bestehend
 - c) die §§ 187 bis 203 der Verordnung des Ministeriums für Kultus und Unterricht vom 29. September 1905, RGBl. Nr. 159 (Schul- und Unterrichtsordnung für allgemeine Volksschulen und für Bürgerschulen).
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40182246","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 29","id":"NOR40197044","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **§ 29.**
 (1) Dieses Bundesgesetz tritt am 1. November 1962 in Kraft.
@@ -323,9 +323,13 @@ ist vom Fortbestand der Schule auszugehen. Für diese privaten Schulen bestehend
 - 1. § 14 Abs. 2 lit. b, § 23 Abs. 1 und 2 sowie § 30 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 23 Abs. 3 tritt mit 1. August 2014 in Kraft; gleichzeitig tritt § 23 Abs. 4 außer Kraft.
 (8) § 27 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016 tritt mit 1. September 2016 in Kraft.
+(9) Für das Inkrafttreten der durch das Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, geänderten oder eingefügten Bestimmungen gilt Folgendes:
+- 1. Die Überschrift des § 6, § 6 und § 30 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 5 Abs. 1 lit. c, d und e sowie Abs. 4, § 14 Abs. 2 lit. b, c und d sowie § 27 Abs. 5 treten mit 1. September 2018 in Kraft;
+- 3. § 23 Abs. 1 und 3 tritt mit 1. Jänner 2019 in Kraft.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40163039","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 30","id":"NOR40197045","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **§ 30.**
-Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Bildung und Frauen betraut.
+Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Bildung betraut.
