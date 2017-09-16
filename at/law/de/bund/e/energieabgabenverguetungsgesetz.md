@@ -47,10 +47,10 @@ Der Vergütungsbetrag wird abzüglich eines allgemeinen Selbstbehaltes von 400 �
 (4) Die Vergütung obliegt dem für die Erhebung der Umsatzsteuer zuständigen Finanzamt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40124268","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40196817","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->
 
 § 3. Kein Anspruch auf Vergütung besteht:
-- 1. insoweit die in § 1 Abs. 3 genannten Energieträger für die Erzeugung von Wärme, Dampf oder Warmwasser verwendet wird, ausgenommen unmittelbar für einen Produktionsprozess.
+- 1. insoweit die in § 1 Abs. 3 genannten Energieträger für die Erzeugung von Wärme, Dampf oder Warmwasser verwendet werden, ausgenommen unmittelbar für einen Produktionsprozess;
 - 2. insoweit Anspruch auf Vergütung der Erdgasabgabe gemäß § 3 Abs. 2 des Erdgasabgabegesetzes, auf Vergütung der Kohleabgabe gemäß § 3 Abs. 2 des Kohleabgabegesetzes oder auf Vergütung der Mineralölsteuer nach dem Mineralölsteuergesetz 1995 besteht oder der Energieträger als Treibstoff verwendet wird.
 
 ## § 4
@@ -66,3 +66,14 @@ Neben dem Selbstbehalt gemäß § 2 Abs. 2 wird ein Anteil von 0,00872 €/m3 ve
 (6) Für Betriebe, deren Schwerpunkt in der Herstellung körperlicher Wirtschaftsgüter besteht, gilt für die Jahre 2002 und 2003 folgende Regelung:
 Neben dem Selbstbehalt gemäß § 2 Abs. 2 wird ein Anteil von 0,00717 €/m3 verbrauchtes Erdgas bzw. von 0,0006 €/kWh verbrauchte elektrische Energie nicht vergütet.
 (7) Die §§ 2 und 3, jeweils in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, sind vorbehaltlich der Genehmigung durch die Europäische Kommission auf Vergütungsanträge anzuwenden, die sich auf einen Zeitraum nach dem 31. Dezember 2010 beziehen.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40196818","since":"2017-09-16"} -->
+
+**Artikel 1**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 136/2017, zu § 3, BGBl. Nr. 201/1996)**
+Durch dieses Bundesgesetz werden
+- 1. Art. 30 und 31 der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015 S. 73, und
+- 2. Art. 1 der Richtlinie (EU) 2016/2258 zur Änderung der Richtlinie 2011/16/EU bezüglich des Zugangs von Steuerbehörden zu Informationen zur Bekämpfung der Geldwäsche, ABl. Nr. L 342 vom 16.12.2016 S. 1 im Hinblick auf den Zugang der Abgabenbehörden zu den Mechanismen, Verfahren, Dokumenten und Informationen gemäß Art. 30 und 31 der Richtlinie (EU) 2015/849
+umgesetzt.
