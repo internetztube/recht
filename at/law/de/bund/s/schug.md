@@ -42,7 +42,7 @@ language_status: "official"
 (3) Im Sinne dieses Bundesgesetzes sind unter Freizeitpädagogen Erzieher für die Freizeit an ganztägigen Schulformen gemäß § 8 lit. n des Schulorganisationsgesetzes zu verstehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40185119","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40196934","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **2. ABSCHNITT**
 **AUFNAHME IN DIE SCHULE**
@@ -56,7 +56,7 @@ language_status: "official"
 - b) in eine in den §§ 3 und 8 des Minderheiten-Schulgesetzes für das Burgenland, BGBl. Nr. 641/1994, genannte Schule aufgenommen werden.
 (3) Die Erziehungsberechtigten haben dafür Sorge zu tragen, dass ihre Kinder zum Zeitpunkt der Schülereinschreibung die Unterrichtssprache im Sinne des Abs. 1 lit. b soweit beherrschen, dass sie dem Unterricht zu folgen vermögen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 767/1996)
-(5) Wenn der Aufnahmsbewerber vorher Schüler einer anderen Schule nach österreichischem Lehrplan war, darf eine Aufnahme als ordentlicher Schüler ausgenommen in Pflichtschulen nur erfolgen, wenn er ein Abschlußzeugnis oder ein Zeugnis bzw. eine Besuchsbestätigung mit Abgangsklausel der bisher besuchten Schule vorlegt.
+(Anm.: Abs. 5 aufgehoben durch Art. 16 Z 2, BGBl. I Nr. 138/2017)
 (6) Ein Aufnahmswerber, der die Aufnahme in die 4. Stufe der Grundschule oder in eine Schulstufe einer Sekundarschule anstrebt,
 - a) ohne durch das Zeugnis einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule zur Aufnahme in die betreffende Schulstufe berechtigt zu sein, ferner
 - b) nicht jünger ist, als der betreffenden Schulstufe entspricht und
@@ -71,15 +71,16 @@ handelt.
 (8) Die Aufnahme gilt ohne weitere Anmeldung für alle an der betreffenden Schule geführten Schulstufen derselben Schulart bis zur Beendigung des Schulbesuches im Sinne des § 33.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12126550","since":"1997-02-01","amended_by":"BGBl. Nr. 767/1996"} -->
+<!-- {"label":"§ 4","id":"NOR40196935","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Aufnahme als außerordentlicher Schüler**
 § 4. (1) Voraussetzung für die Aufnahme als außerordentlicher Schüler ist, daß der Aufnahmsbewerber nach Alter und geistiger Reife zur Teilnahme am Unterricht der betreffenden Schulstufe geeignet ist und wichtige in seiner Person liegende Gründe die Aufnahme rechtfertigen. In Berufsschulen können bei Erfüllung dieser Voraussetzungen auch Personen, die nicht schulpflichtig sind, als außerordentliche Schüler aufgenommen werden.
 (2) Der allgemeinen Schulpflicht unterliegende Kinder sind nur dann als außerordentliche Schüler aufzunehmen, wenn
 - a) ihre Aufnahme als ordentliche Schüler wegen mangelnder Kenntnis der Unterrichtssprache nicht zulässig ist (§ 3 Abs. 1 lit. b) oder
 - b) der Schüler zur Ablegung einer Einstufungsprüfung zugelassen wird (§ 3 Abs. 6).
+Zur Feststellung der Kenntnisse der Unterrichtssprache können standardisierte Testverfahren zur Verfügung gestellt werden, die vom Schulleiter oder auf Anordnung der Bildungsdirektion von dieser durchzuführen sind.
 (3) Die Aufnahme als außerordentlicher Schüler im Sinne des Abs. 2 ist höchstens für die Dauer von zwölf Monaten zulässig, wobei im Falle einer Aufnahme während des zweiten Semesters diese Frist erst mit dem folgenden 1. September zu laufen beginnt. Im Falle des Abs. 2 lit. a kann die Aufnahme als außerordentlicher Schüler für höchstens weitere zwölf Monate erfolgen, wenn die Voraussetzungen für die Aufnahme weiter vorliegen und die ausreichende Erlernung der Unterrichtssprache ohne Verschulden des Schülers nicht möglich war; nach Beendigung des außerordentlichen Schulbesuches ist der Schüler ohne Rücksicht auf § 3 Abs. 1 lit. b als ordentlicher Schüler aufzunehmen.
-(4) Gemäß Abs. 2 lit. a aufgenommene schulpflichtige außerordentliche Schüler haben alle Pflichtgegenstände der betreffenden Schulstufe zu besuchen. Das gleiche gilt für schulpflichtige außerordentliche Schüler, die nach Abs. 2 lit. b aufgenommen worden sind; auf ihr Ansuchen können sie jedoch vom Besuch einzelner Pflichtgegenstände befreit werden, wenn sie dem Unterricht in diesen Pflichtgegenständen mangels entsprechender Vorkenntnisse nicht zu folgen vermögen. Alle anderen außerordentlichen Schüler können zum Besuch aller oder einzelner Unterrichtsgegenstände einer oder mehrerer Schulstufen aufgenommen werden.
+(4) Gemäß Abs. 2 lit. a aufgenommene schulpflichtige außerordentliche Schüler haben – außer während des Besuchs einer Sprachstartgruppe – alle Pflichtgegenstände der betreffenden Schulstufe zu besuchen. Das gleiche gilt für schulpflichtige außerordentliche Schüler, die nach Abs. 2 lit. b aufgenommen worden sind; auf ihr Ansuchen können sie jedoch vom Besuch einzelner Pflichtgegenstände befreit werden, wenn sie dem Unterricht in diesen Pflichtgegenständen mangels entsprechender Vorkenntnisse nicht zu folgen vermögen. Alle anderen außerordentlichen Schüler können zum Besuch aller oder einzelner Unterrichtsgegenstände einer oder mehrerer Schulstufen aufgenommen werden.
 (5) Die Aufnahme eines nicht schulpflichtigen Aufnahmsbewerbers als außerordentlicher Schüler ist nur dann zulässig, wenn alle als ordentliche Schüler in Betracht kommenden Aufnahmsbewerber aufgenommen worden sind. Zum Besuch einzelner Unterrichtsgegenstände dürfen außerordentliche Schüler nur dann aufgenommen werden, wenn dadurch keine Klassenteilung erforderlich ist. Dieser Absatz gilt nicht für die Privatschulen.
 (6) Aufnahmsbewerber, die eine Schulstufe als ordentliche Schüler ohne Erfolg besucht haben, dürfen in eine höhere Schulstufe der gleichen Schulart nicht als außerordentliche Schüler aufgenommen werden.
 (7) Dieses Bundesgesetz ist auf schulpflichtige außerordentliche Schüler sinngemäß, auf die übrigen außerordentlichen Schüler nur insoweit anzuwenden, als dies darin ausdrücklich bestimmt ist.
@@ -104,21 +105,21 @@ handelt.
 (2) Eine für eine bestimmte Schulart abgelegte Aufnahms- oder Eignungsprüfung darf für dasselbe Schuljahr nicht wiederholt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40150772","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40196937","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Durchführung der Aufnahms- und Eignungsprüfungen**
-§ 7. (1) Die Prüfungsgebiete der Aufnahms- und Eignungsprüfungen hat der zuständige Bundesminister nach den Aufgaben der einzelnen Schularten durch Verordnung zu bestimmen, wobei auf den Lehrplan jener Schulstufe Bedacht zu nehmen ist, deren erfolgreicher Besuch Mindestvoraussetzung für die Aufnahme ist. Der zuständige Bundesminister hat ferner durch Verordnung je nach der Art des Prüfungsgebietes festzusetzen, ob die Prüfung schriftlich und mündlich, nur schriftlich oder nur mündlich oder auch praktisch abzulegen ist.
+§ 7. (1) Die Prüfungsform sowie die Prüfungsgebiete der Aufnahms- und Eignungsprüfungen hat der zuständige Bundesminister nach den Aufgaben der einzelnen Schularten durch Verordnung zu bestimmen, wobei auf den Lehrplan jener Schulstufe Bedacht zu nehmen ist, deren erfolgreicher Besuch Mindestvoraussetzung für die Aufnahme ist.
 (2) Zur Durchführung der Prüfung hat der Schulleiter die erforderliche Zahl von Lehrern als Prüfer zu bestellen.
-(3) Die Aufgabenstellungen in den einzelnen Prüfungsgebieten sind, soweit sie nicht von der zuständigen Schulbehörde für ein ganzes Bundesland oder vom zuständigen Bundesminister für das ganze Bundesgebiet einheitlich festgelegt werden, in einer Konferenz der Prüfer unter dem Vorsitz des Schulleiters festzusetzen.
-(4) Der zuständige Bundesminister kann anstelle oder in Verbindung mit der Prüfung aus bestimmten Prüfungsgebieten nach wissenschaftlichen Grundsätzen erstellte und erprobte Untersuchungsverfahren zur Feststellung der Eignung für die betreffende Schulart (Form oder Fachrichtung) einführen.
+(3) Die Aufgabenstellungen in den einzelnen Prüfungsgebieten sind in einer Konferenz der Prüfer unter dem Vorsitz des Schulleiters festzusetzen.
+(Anm.: Abs. 4 aufgehoben durch Art. 16 Z 8, BGBl. I Nr. 138/2017)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12121764","since":"1986-09-06"} -->
+<!-- {"label":"§ 8","id":"NOR40196938","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Prüfungsergebnis**
-§ 8. (1) Die Leistungen des Prüfungskandidaten in jedem Prüfungsgebiet sind vom Prüfer unter sinngemäßer Anwendung des § 18 Abs. 2 bis 4 zu beurteilen. Bei standardisierten Untersuchungsverfahren tritt an die Stelle der Beurteilung durch den Prüfer das Bewertungsergebnis der Eignungsuntersuchung.
+§ 8. (1) Die Leistungen des Prüfungskandidaten in jedem Prüfungsgebiet sind vom Prüfer unter sinngemäßer Anwendung des § 18 Abs. 2, 3, 4 und 6 zu beurteilen.
 (2) Auf Grund der Prüfungsergebnisse nach Abs. 1 ist unter Berücksichtigung der bisherigen Schulleistungen in einer Konferenz der Prüfer unter dem Vorsitz des Schulleiters mit unbedingter Mehrheit der abgegebenen Stimmen festzusetzen, ob der Prüfungskandidat die Prüfung „bestanden“ oder wegen mangelnder Eignung „nicht bestanden“ hat (Gesamtbeurteilung). Bei Stimmengleichheit entscheidet der Schulleiter.
-(3) Dem Prüfungskandidaten ist die Gesamtbeurteilung seiner Leistungen bei der Aufnahms- oder Eignungsprüfung (Abs. 2) bekanntzugeben. Kann der Aufnahmsbewerber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm auf sein Verlangen über die Einzelbeurteilungen durch die Prüfer bzw. das Bewertungsergebnis des standardisierten Untersuchungsverfahrens und die Gesamtbeurteilung (Abs. 1 und 2) ein Zeugnis auszustellen.
+(3) Dem Prüfungskandidaten ist die Gesamtbeurteilung seiner Leistungen bei der Aufnahms- oder Eignungsprüfung (Abs. 2) bekanntzugeben. Kann der Aufnahmsbewerber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm auf sein Verlangen über die Einzelbeurteilungen durch die Prüfer und die Gesamtbeurteilung (Abs. 1 und 2) ein Zeugnis auszustellen.
 (4) Die erfolgreiche Ablegung einer Aufnahms- oder Eignungsprüfung berechtigt bei Erfüllung der sonstigen Aufnahmsvoraussetzungen zur Aufnahme in alle Schulen derselben Schulart in jenem Schuljahr, für das sie abgelegt wurde, sowie in den beiden diesem folgenden Schuljahren; in gleicher Weise berechtigt die erfolgreiche Ablegung der Aufnahmsprüfung in eine berufsbildende höhere Schule auch zur Aufnahme in eine berufsbildende mittlere Schule. Die Berechtigungen im Sinne des ersten Satzes gelten in berufsbildenden Schulen nur insoweit, als es sich nicht um eine Fachrichtung handelt, für die neben der Aufnahmsprüfung für die betreffende Schulart eine zusätzliche Überprüfung der Eignung für die betreffende Fachrichtung stattfindet.
 (5) Unbeschadet des Abs. 4 ist der Aufnahmsbewerber zur nochmaligen Ablegung der Aufnahms- oder Eignungsprüfung in den beiden Schuljahren berechtigt, die jenem, für das die Prüfung abgelegt wurde, folgen; macht der Aufnahmsbewerber von diesem Recht Gebrauch, so ist dem Aufnahmsverfahren jeweils das bessere Prüfungsergebnis zugrunde zu legen.
 
@@ -164,15 +165,15 @@ handelt.
 (10) Macht ein Schüler glaubhaft, daß er ein vorgeschriebenes Pflichtpraktikum oder Praktikum nicht zurücklegen kann, weil keine derartige Praxismöglichkeit bestand, oder weist er nach, daß er an der Zurücklegung aus unvorhersehbaren oder unabwendbaren Gründen verhindert war, so entfällt für ihn die Verpflichtung zur Zurücklegung des Pflichtpraktikums bzw. Praktikums.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40185121","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 12","id":"NOR40196942","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Freigegenstände, unverbindliche Übungen und Förderunterricht**
 § 12. (1) Die Schüler können sich zur Teilnahme an Freigegenständen und unverbindlichen Übungen anmelden. Die Anmeldung hat (ausgenommen an Berufsschulen) anlässlich der Aufnahme in die Schule oder innerhalb einer vom Schulleiter zu Beginn des 2. Semesters der vorangehenden Schulstufe vorzusehenden Frist von mindestens drei Tagen und längstens einer Woche zu erfolgen und gilt nur für das nächstfolgende Unterrichtsjahr; nach dieser Frist ist eine Anmeldung zulässig, wenn sie keine Teilung der Unterrichtsveranstaltung zur Folge hat.
 (Anm.: Abs. 2 und 3 aufgehoben durch BGBl. I Nr. 20/2006)
-(4) Wenn ein Schüler in einem Freigegenstand im Jahreszeugnis mit Nichtgenügend beurteilt wird, kann er sich im darauffolgenden Unterrichtsjahr in diesem Freigegenstand nur zur Wiederholung desselben anmelden.
+(4) Wenn ein Schüler in einem Freigegenstand im Jahreszeugnis nicht oder mit Nichtgenügend beurteilt wird, kann er sich im darauffolgenden Unterrichtsjahr in diesem Freigegenstand nur zur Wiederholung desselben anmelden.
 (5) Für den Freigegenstand Religion an Berufsschulen ist Abs. 4 nicht anzuwenden.
-(6) Schüler an Haupt- und Berufsschulen sind verpflichtet, den Förderunterricht zu besuchen, sofern von Amts wegen oder auf Antrag des Schülers der den betreffenden Pflichtgegenstand unterrichtende Lehrer feststellt, daß der Schüler zur Vorbereitung auf den Übertritt in eine höhere Leistungsgruppe oder zur Vermeidung des Übertrittes in eine niedrigere Leistungsgruppe des Förderunterrichtes bedarf; dies gilt auch für den Förderunterricht in den Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache der Hauptschule während des Beobachtungszeitraumes und in der niedrigsten Leistungsgruppe, wenn der Schüler des Förderunterrichtes bedarf, weil er die Anforderungen in wesentlichen Bereichen nur mangelhaft erfüllt oder wegen eines Schulwechsels Umstellungsschwierigkeiten hat.
-(6a) Schüler der 5. und 6. Schulstufe der Neuen Mittelschule sind verpflichtet, in den Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache den Förderunterricht zu besuchen, sofern der Bedarf nach einer Förderung von Amts wegen oder auf Antrag des Schülers durch den unterrichtenden Lehrer festgestellt wird, auf der 7. und 8. Schulstufe dann, wenn der Schüler die Anforderungen im Bereich der grundlegenden Allgemeinbildung nur mangelhaft erfüllt.
+(6) Schüler an Haupt- und Berufsschulen sind verpflichtet, den Förderunterricht zu besuchen, sofern der den betreffenden Pflichtgegenstand unterrichtende Lehrer feststellt, daß der Schüler zur Vorbereitung auf den Übertritt in eine höhere Leistungsgruppe oder zur Vermeidung des Übertrittes in eine niedrigere Leistungsgruppe des Förderunterrichtes bedarf; dies gilt auch für den Förderunterricht in den Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache der Hauptschule während des Beobachtungszeitraumes und in der niedrigsten Leistungsgruppe, wenn der Schüler des Förderunterrichtes bedarf, weil er die Anforderungen in wesentlichen Bereichen nur mangelhaft erfüllt oder wegen eines Schulwechsels Umstellungsschwierigkeiten hat.
+(6a) Schüler der 5. und 6. Schulstufe der Neuen Mittelschule sind verpflichtet, in den Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache den Förderunterricht zu besuchen, sofern der Bedarf nach einer Förderung durch den unterrichtenden Lehrer festgestellt wird, auf der 7. und 8. Schulstufe dann, wenn der Schüler die Anforderungen im Bereich der grundlegenden Allgemeinbildung nur mangelhaft erfüllt.
 (7) Soweit nicht eine Verpflichtung zur Teilnahme am Förderunterricht gemäß Abs. 6 oder 6a besteht, können sich Schüler nach Feststellung der Förderungsbedürftigkeit durch den unterrichtenden Lehrer zur Teilnahme am Förderunterricht anmelden. Die Anmeldung gilt nur für den betreffenden Kurs des Förderunterrichtes oder sofern ein Kurs lehrplanmäßig nicht vorgesehen ist für die für den betreffenden Schüler vorgesehene Dauer des Förderunterrichtes.
 (8) Bei Wegfall der Förderungsbedürftigkeit kann sich der Schüler von der weiteren Teilnahme am Förderunterricht abmelden. Sofern nach Feststellung des Lehrers die Förderungsbedürftigkeit noch besteht, bedarf die Abmeldung der Zustimmung des Schulleiters.
 (8a) Die Abs. 1 bis 8 finden auch auf nicht schulpflichtige Schülerinnen und Schüler, die wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schülerinnen oder Schüler aufgenommen wurden, Anwendung.
@@ -273,7 +274,7 @@ Im Fall der Feststellung der Nichteignung eines Unterrichtsmittels im abgekürzt
 (3) Darüber hinaus kann die zuständige Schulbehörde auf Antrag des Schulleiters, bei Privatschulen auf Antrag des Schulerhalters, die Verwendung einer lebenden Fremdsprache als Unterrichtssprache (Arbeitssprache) anordnen, wenn dies wegen der Zahl von fremdsprachigen Personen, die sich in Österreich aufhalten, oder zur besseren Ausbildung in Fremdsprachen zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit der einzelnen Formen und Fachrichtungen der Schularten nicht beeinträchtigt wird. Diese Anordnung kann sich auch auf einzelne Klassen oder einzelne Unterrichtsgegenstände beziehen. Zwischenstaatliche Vereinbarungen bleiben davon unberührt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40185123","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 17","id":"NOR40196944","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **5. ABSCHNITT**
 **UNTERRICHTSARBEIT UND SCHÜLERBEURTEILUNG**
@@ -282,7 +283,7 @@ Im Fall der Feststellung der Nichteignung eines Unterrichtsmittels im abgekürzt
 (1a) Der zuständige Bundesminister hat für einzelne Schulstufen der in § 1 genannten Schularten (Formen, Fachrichtungen) Bildungsstandards zu verordnen, wenn dies für die Entwicklung und Evaluation des österreichischen Schulwesens notwendig ist. Bildungsstandards sind konkret formulierte Lernergebnisse, die sich gemäß dem Lehrplan der jeweiligen Schulart (Form, Fachrichtung) auf einzelne Pflichtgegenstände oder auf mehrere in fachlichem Zusammenhang stehende Pflichtgegenstände beziehen. Die individuellen Lernergebnisse zeigen das Ausmaß des Erreichens grundlegender, nachhaltig erworbener Kompetenzen auf. Der Lehrer hat bei der Planung und Gestaltung seiner Unterrichtsarbeit die Kompetenzen und die darauf bezogenen Bildungsstandards zu berücksichtigen sowie die Leistungen der Schüler in diesen Bereichen zu beobachten, zu fördern und bestmöglich zu sichern. Die Verordnung hat über die Festlegung von Schularten, Schulstufen und Pflichtgegenständen hinaus insbesondere die Ziele der nachhaltigen Ergebnisorientierung in der Planung und Durchführung von Unterricht, der bestmöglichen Diagnostik und individuellen Förderung durch konkrete Vergleichsmaßstäbe und der Unterstützung der Qualitätsentwicklung in der Schule sicher zu stellen. Es ist vorzusehen, dass die Ergebnisse von Standardüberprüfungen so auszuwerten und rückzumelden sind, dass sie für die langfristige systematische Qualitätsentwicklung in den Schulen nutzbringend verwertet werden können.
 (1b) Ab der 7. Schulstufe der Neuen Mittelschule sind die Schüler im Unterricht durch Maßnahmen der inneren Differenzierung sowie der Begabungs- und Begabtenförderung nach Möglichkeit zum Bildungsziel der vertieften, jedenfalls aber zu jenem der grundlegenden Allgemeinbildung zu führen.
 (2) Zur Ergänzung der Unterrichtsarbeit können den Schülern auch Hausübungen aufgetragen werden, die jedoch so vorzubereiten sind, daß sie von den Schülern ohne Hilfe anderer durchgeführt werden können. Bei der Bestimmung des Ausmaßes der Hausübungen ist auf die Belastbarkeit der Schüler, insbesondere auf die Zahl der Unterrichtsstunden an den betreffenden Schultagen, die in den übrigen Unterrichtsgegenständen gestellten Hausübungen und allfällige Schulveranstaltungen Bedacht zu nehmen. Hausübungen, die an Samstagen, Sonntagen oder Feiertagen oder während der Weihnachtsferien, der Semesterferien, der Osterferien, der Pfingstferien oder der Hauptferien erarbeitet werden müßten, dürfen ausgenommen an den lehrgangsmäßigen Berufsschulen nicht aufgetragen werden.
-(3) Der zuständige Bundesminister kann bestimmen, daß der Unterricht in allen oder einzelnen Schulstufen aller oder bestimmter Schulen an bestimmten Tagen oder in einem bestimmten Zeitraum unter Berücksichtigung eines Themas zu gestalten ist, das aus erzieherischen Gründen von besonderer Bedeutung ist. Solche Themen dürfen, von Einzelfällen abgesehen, nicht für alle Schularten jährlich wiederholt werden; die Zahl solcher Themen darf die Erfüllung des Lehrplanes nicht beeinträchtigen.
+(Anm.: Abs. 3 aufgehoben durch Art. 16 Z 23, BGBl. I Nr. 138/2017)
 (4) Für Kinder, bei denen gemäß § 8 Abs. 1 des Schulpflichtgesetzes 1985 ein sonderpädagogischer Förderbedarf festgestellt wurde, hat unter Bedachtnahme auf diese Feststellung
 - a) der Landesschulrat zu entscheiden, ob und in welchem Ausmaß der Schüler nach dem Lehrplan einer anderen Schulart zu unterrichten ist,
 - b) die Schulkonferenz zu entscheiden, ob und in welchen Unterrichtsgegenständen der Schüler nach dem Lehrplan einer anderen Schulstufe, als der seinem Alter entsprechenden, zu unterrichten ist.
@@ -874,10 +875,10 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 (3) Die §§ 35 bis 40 finden auf die Zusatzprüfungen zur Reifeprüfung sinngemäß Anwendung.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40185150","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 41a","id":"NOR40196954","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Bundes-Reifeprüfungskommission**
-§ 41a. (1) Der zuständige Bundesminister hat eine Bundes-Reifeprüfungskommission einzurichten. Diese hat die Aufgaben, alle zentralen Elemente der abschließenden Prüfung gemäß Abschnitt 8 auf Grundlage der vom BIFIE vorgelegten Auswertungs- und Evaluierungsergebnisse begleitend zu evaluieren und den zuständigen Bundesminister bezüglich der Abwicklung der Prüfung strategisch zu beraten.
+§ 41a. (1) Der zuständige Bundesminister hat eine Bundes-Reifeprüfungskommission einzurichten. Diese hat die Aufgaben, alle zentralen Elemente der abschließenden Prüfung gemäß Abschnitt 8 auf Grundlage von statistischen Auswertungen der Prüfungsergebnisse begleitend zu evaluieren und den zuständigen Bundesminister bezüglich der Abwicklung der Prüfung strategisch zu beraten.
 (2) Die Bundes-Reifeprüfungskommission besteht aus 13 Mitgliedern, die jährlich zu entsenden sind. Diese sind:
 - – der zuständige Bundesminister oder ein von ihm namhaft zu machender Vertreter als Vorsitzender,
 - – ein Mitglied, das vom zuständigen Bundesminister zu bestellen ist als stellvertretender Vorsitzender,
@@ -1362,6 +1363,13 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
 (3) Insoweit bei Lehrerkonferenzen oder Sitzungen des Klassen- und Schulforums bzw. des Schulgemeinschaftsausschusses Angelegenheiten des Gesundheitszustandes von Schülern oder Fragen der Gesundheitserziehung behandelt werden, sind die Schulärzte zur Teilnahme an den genannten Konferenzen bzw. Sitzungen mit beratender Stimme einzuladen.
 (4) Soweit Verordnungen auf Grund der Abs. 1 bis 3 nicht von den dem Bundesminister für Bildung und Frauen unterstehenden Schulbehörden des Bundes erlassen werden, sind sie vom Bundesminister für Bildung und Frauen im Einvernehmen mit dem Bundesminister für Gesundheit zu erlassen.
 
+## § 66b
+<!-- {"label":"§ 66b","id":"NOR40196976","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+**Ausübung ärztlicher Tätigkeiten nach § 50a Abs. 1 des Ärztegesetzes 1998 durch Lehrpersonen**
+§ 66b. (1) Die Ausübung einzelner gemäß § 50a Abs. 1 des Ärztegesetzes 1998 (ÄrzteG 1998), BGBl. I Nr. 169/1998, übertragener ärztlicher Tätigkeiten durch Lehrpersonen, in Bezug auf Schülerinnen und Schüler, die an einer Schule im Sinne dieses Bundesgesetzes in deren Obhut stehen, gilt als Ausübung von deren Dienstpflichten. Die Ausübung ärztlicher Tätigkeiten gemäß § 50a ÄrzteG 1998 durch Lehrpersonen erfolgt auf freiwilliger Basis und darf Lehrpersonen nicht angeordnet werden. Neben der Erfüllung sämtlicher Voraussetzungen gemäß § 50a ÄrzteG 1998 ist zusätzlich die Zustimmung der einsichts- und urteilsfähigen Schülerin bzw. des einsichts- und urteilsfähigen Schülers (§ 173 ABGB) oder bei einer nicht einsichts- und urteilsfähigen Schülerin bzw. einem nicht einsichts- und urteilsfähigen Schüler deren bzw. dessen Erziehungsberechtigten erforderlich.
+(2) Im Übrigen dürfen Lehrpersonen im Rahmen ihrer dienstlichen Tätigkeiten Schülerinnen und Schülern gegenüber nur dann medizinische Tätigkeiten erbringen, wenn es sich um Tätigkeiten, die jeder Laie erbringen darf, oder um einen Notfall handelt.
+
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12121794","since":"1986-09-06"} -->
 
@@ -1434,13 +1442,13 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
 - f) die Belehrung über die Widerspruchsmöglichkeit, wenn dem Ansuchen nicht vollinhaltlich stattgegeben wird.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40165202","since":"2017-09-01","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 71","id":"NOR40196966","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Provisorialverfahren (Widerspruch)**
 § 71. (1) Gegen Entscheidungen in den Angelegenheiten des § 70 Abs. 1 ist Widerspruch an die zuständige Schulbehörde zulässig. Der Widerspruch ist schriftlich (in jeder technisch möglichen Form, nicht jedoch mit E-Mail) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen.
 (2) Gegen die Entscheidung,
 - a) daß die Einstufungs-, Aufnahms- oder Eignungsprüfung nicht bestanden worden ist (§§ 3, 8, 28 bis 31),
-- b) betreffend den Wechsel von Schulstufen in der Grundstufe I der Volksschule (§ 17 Abs. 5),
+- b) betreffend den Wechsel von Schulstufen (§ 17 Abs. 5),
 - c) dass der Schüler zum Aufsteigen nicht berechtigt ist oder die letzte Stufe der besuchten Schulart nicht erfolgreich abgeschlossen hat (Entscheidung gemäß § 20 Abs. 6, 8 und 10, Entscheidung nach Ablegung von einer oder zwei Wiederholungsprüfungen, jeweils in Verbindung mit § 25) oder zum Übertritt in eine mindestens dreijährige mittlere oder in eine höhere Schule nicht berechtigt ist (Entscheidung gemäß § 20 Abs. 6a),
 - d) daß die Aufnahmsprüfung gemäß § 31b Abs. 4 nicht bestanden worden ist,
 - e) daß der Schüler auf der nächsten Schulstufe eine niedrigere Leistungsgruppe zu besuchen hat oder daß sein Antrag auf Umstufung in die höhere Leistungsgruppe für die nächste Schulstufe abgelehnt wird (§ 31c Abs. 6),
@@ -1456,9 +1464,9 @@ ist ein Widerspruch an die zuständige Schulbehörde zulässig. Der Widerspruch 
 - 2. der Vorsitzende den Lehrer, der den betreffenden Unterrichtsgegenstand in der betreffenden Klasse unterrichtet hat, oder einen anderen für den betreffenden Unterrichtsgegenstand (das Prüfungsgebiet) lehrbefähigten Lehrer als Prüfer und einen weiteren Lehrer als Beisitzer zu bestellen hat.
 Wenn eine Einigung über die Beurteilung des Ergebnisses dieser Prüfung nicht zu Stande kommt, entscheidet der Vorsitzende.
 (6) Der dem Widerspruch stattgebenden oder diesen abweisenden Entscheidung ist die Beurteilung zugrunde zu legen, die die Behörde nach der Überprüfung bzw. die Prüfungskommission nach der Durchführung der Prüfung für richtig hält. Sofern diese Beurteilung nicht auf „Nicht genügend“ lautet, ist ein Zeugnis auszustellen, das diese Beurteilung enthält.
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 75/2013)
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 75/2013)
 (7a) Im Falle des Abs. 2 lit. h hat die Schulbehörde erster Instanz die behauptete unrichtige Beurteilung der Semesterprüfung mit „Nicht genügend“ bzw. deren Nichtbeurteilung wegen vorgetäuschter Leistungen zu überprüfen. Wenn die Unterlagen zur Feststellung, dass eine Nichtbeurteilung oder eine auf „Nicht genügend“ lautende Beurteilung unrichtig oder richtig war, nicht ausreichen, ist das Verfahren zu unterbrechen und der Berufungswerber zu einer neuerlichen Semesterprüfung unter dem Vorsitz eines Vertreters der Schulbehörde erster Instanz zuzulassen.
-(8) (Anm.: aufgehoben durch BGBl. I Nr. 75/2013)
+(Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 75/2013)
 (9) Gegen andere als in Abs. 1 und 2 genannte Entscheidungen von schulischen Organen ist ein Widerspruch an die zuständige Schulbehörde nicht zulässig.
 
 ## § 72
@@ -1493,7 +1501,7 @@ Wenn eine Einigung über die Beurteilung des Ergebnisses dieser Prüfung nicht z
 (6) Durch dieses Bundesgesetz oder die auf Grund dieses Bundesgesetzes erlassenen Verordnungen festgesetzte Fristen können, wenn nicht ausdrücklich anderes bestimmt ist, nicht geändert werden.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40196967","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 75","id":"NOR40196984","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Nostrifikation ausländischer Zeugnisse**
 § 75. (1) Zeugnisse über einen im Ausland zurückgelegten Schulbesuch oder über im Ausland abgelegte Prüfungen sind auf Ansuchen vom zuständigen Bundesminister mit einem Zeugnis über einen Schulbesuch oder die Ablegung von Prüfungen im Sinne dieses Bundesgesetzes als gleichwertig anzuerkennen (Nostrifikation), wenn glaubhaft gemacht wird, daß die Nostrifikation für das Erlangen einer angestrebten Berechtigung oder eines angestrebten Anspruches erforderlich ist und die in den folgenden Bestimmungen festgelegten Voraussetzungen erfüllt sind. Eine Nostrifikation ist nicht erforderlich, wenn ein Schüler die Aufnahme in eine Schule anstrebt und die Ablegung von Einstufungsprüfungen (§ 3 Abs. 6) zulässig ist. Die Nostrifikation kann auch mit Zeugnissen von Schularten und mit Prüfungen, die nicht mehr bestehen, vorgenommen werden; ausgenommen davon ist eine Anerkennung als dem Zeugnis einer Lehrerbildungsanstalt gleichartig, soweit es sich um die Lehrbefähigung handelt.
@@ -1579,21 +1587,6 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 **Schulversuche**
 § 78. Der zuständige Bundesminister oder die zuständige Bundesministerin kann, wenn dies zur Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen erforderlich ist, an Schulen der im § 1 genannten Arten Schulversuche durchführen, bei denen von den Abschnitten 2 bis 9 (ausgenommen die §§ 48 und 49) abgewichen wird. § 7 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, ist anzuwenden.
 
-## § 78b
-<!-- {"label":"§ 78b","id":"NOR40141364","since":"2012-09-01"} -->
-
-**Schulversuche zur teilzentralen Reifeprüfung; gesetzliche Verankerung standardisierter Prüfungsformen**
-§ 78b. (1) An allgemein bildenden höheren Schulen (ausgenommen dem Werkschulheim und dem Realgymnasium sowie dem Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik) können in den Schuljahren 2012/13 und 2013/14 neue Formen der Reifeprüfung gemäß dem Abschnitt 8 in Verbindung mit § 23 Abs. 1a erprobt werden. § 7 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, findet mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht.
-(2) An berufsbildenden höheren Schulen, an höheren Anstalten der Lehrer- und Erzieherbildung, am Werkschulheim und am Realgymnasium sowie am Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik können in den Schuljahren 2012/13 bis 2014/15 neue Formen der Reife- und Diplomprüfung gemäß dem Abschnitt 8 in Verbindung mit § 23 Abs. 1a erprobt werden. Abs. 1 letzter Satz findet Anwendung.
-(3) Die Bestimmungen des Abschnitts 8 und deren Anwendung auf Teilprüfungen der Berufsreifeprüfung an anerkannten Lehrgängen gemäß § 8 des Bundesgesetzes über die Berufsreifeprüfung, BGBl. I Nr. 68/1997, welche ab 1. April 2016 abgelegt werden, sind der Anerkennung von Lehrgängen zur Vorbereitung auf die Berufsreifeprüfung zu Grunde zu legen.
-
-## § 78c
-<!-- {"label":"§ 78c","id":"NOR40136264","since":"2013-09-01"} -->
-
-**Schulversuche zur neuen Oberstufe**
-§ 78c. (1) An zumindest dreijährigen mittleren und höheren Schulen können in den Schuljahren 2013/14 bis 2016/17 im Wege von Schulversuchen nachstehende Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 probeweise angewendet werden: §§ 11, 19, 19a, 20, 22, 22a, 23 (in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2010), 23a, 23b, 25, 26b, 26c, 27, 29, 31e, 36, 36a (in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2010), 42, 43, 45, 51, 55c, 61, 64, 70, 71).
-(2) Auf Schulversuche gemäß Abs. 1 findet § 7 des Schulorganisationsgesetzes mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht.
-
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12121799","since":"1986-09-06"} -->
 
@@ -1631,7 +1624,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40185163","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 82","id":"NOR40196971","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1738,6 +1731,12 @@ Anwendung.
 - 3a. § 36 Abs. 3 tritt mit 1. Jänner 2017 in Kraft und ist abweichend vom Zeitpunkt des Inkrafttretens auf abschließende Prüfungen mit Haupttermin ab 2018 anzuwenden;
 - 4. § 25 Abs. 4 in der Fassung der Z 24 tritt mit 1. September 2021 in Kraft;
 - 5. § 19 Abs. 2 zweiter Satz und Abs. 3a letzter Satz sowie § 22 Abs. 1 letzter Satz treten hinsichtlich der 10. Schulstufen von zumindest dreijährigen mittleren und höheren Schulen mit 1. September 2017 und hinsichtlich der weiteren Schulstufen dieser Schularten jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend in Kraft.
+(9) Für das Inkrafttreten der durch das Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, geänderten oder eingefügten Bestimmungen und das Außerkrafttreten der durch dieses Bundesgesetz entfallenen Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. § 4 Abs. 4, § 7 Abs. 1 und 3, § 8 Abs. 1 und 3, § 12 Abs. 4, 6 und 6a, § 41a Abs. 1, § 66b samt Überschrift, § 71 Abs. 2 lit. b, § 75 Abs. 4a, § 82g samt Überschrift und § 83 Abs. 1 in der Fassung der Z 82 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig treten § 3 Abs. 5, § 7 Abs. 4, § 17 Abs. 3, § 78b samt Überschrift und § 78c samt Überschrift außer Kraft;
+- 2. § 5 Abs. 1, § 9 Abs. 2, § 10 Abs. 2, § 18a Abs. 4, § 19 Abs. 1a, § 24 Abs. 1, § 32 Abs. 2 und 2a, § 34 Abs. 4, § 42 Abs. 4, § 44a Abs. 1 Z 1 und 2, § 45 Abs. 7, § 59 Abs. 5, § 75 Abs. 1, § 77 Abs. 3, § 78 samt Überschrift und § 82f samt Überschrift treten mit 1. September 2017 in Kraft;
+- 3. § 2b Abs. 4, § 9 Abs. 1a, § 10 Abs. 1 und 3, § 11 Abs. 6, § 12 Abs. 9, § 13a Abs. 1, § 17 Abs. 4, § 23 Abs. 1c, § 55d samt Überschrift, die Überschrift des § 56 sowie § 56 Abs. 9, § 57 Abs. 2, § 63a Abs. 2, 4, 7, 10, 12, 13, 14 und 17, die Überschrift des § 64 sowie Abs. 1, 2, 2a, 2b, 2c, 2d, 4, 6, 7, 8, 11, 12, 13, 14, 16 und 17, § 64a samt Überschrift, § 66 samt Überschrift, § 66a samt Überschrift, § 83 Abs. 1 in der Fassung der Z 83 und § 83 Abs. 3 treten mit 1. September 2018 in Kraft;
+- 4. § 11 Abs. 7, § 33 Abs. 7, § 35 Abs. 2 Z 1, § 46 Abs. 1, § 70 Abs. 1 und § 76 Abs. 1 treten mit 1. Jänner 2019 in Kraft;
+- 5. § 30a tritt mit 1. September 2021 in Kraft.
 
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40185164","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
@@ -1777,11 +1776,17 @@ Anwendung.
 **Übergangsbestimmung betreffend Schulversuche**
 § 82f. Schulversuche auf der Grundlage des § 78 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 138/2017 enden zu dem in der Bewilligung des Schulversuches vorgesehenen Zeitpunkt, spätestens jedoch mit Ablauf des 31. August 2025 § 7 Abs. 4 des Schulorganisationsgesetzes ist anzuwenden.
 
+## § 82g
+<!-- {"label":"§ 82g","id":"NOR40196978","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+**Übergangsbestimmung betreffend Protokolle und Aufzeichnungen, die bis 31. August 2016 angefertigt wurden**
+§ 82g. § 77 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 56/2016 ist für Protokolle und Aufzeichnungen, die bis 31. August 2016 angefertigt wurden, weiter anzuwenden.
+
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40163298","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 83","id":"NOR40197243","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Vollziehung**
-§ 83. (1) Mit der Vollziehung dieses Bundesgesetzes ausgenommen des § 80 ist der Bundesminister für Bildung und Frauen, hinsichtlich des § 66 Abs. 4 jedoch im Einvernehmen mit dem Bundesminister für Gesundheit, betraut.
+§ 83. (1) Mit der Vollziehung dieses Bundesgesetzes – ausgenommen des § 80 – ist der Bundesminister für Bildung, hinsichtlich des § 66 Abs. 4 jedoch im Einvernehmen mit dem Bundesminister für Gesundheit und Frauen, betraut.
 (2) Mit der Vollziehung des § 80 ist der Bundesminister für Finanzen betraut.
 
 ## Art. 2
