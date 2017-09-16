@@ -5692,7 +5692,7 @@ mit 1. Jänner 2017 um 1,3 v.H. und werden sodann kaufmännisch auf ganze Cent g
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40215742","since":"2016-12-31","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 175","id":"NOR40215741","since":"2017-09-16","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -6113,6 +6113,10 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 3. § 13e Abs. 2 und 10, § 28 Abs. 1 und 3, § 29 Abs. 2, § 30 Abs. 1, § 31 Abs. 2, § 34 Abs. 1 und 1a, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 49 Abs. 2 und 2a, § 50 Abs. 3 und 4, § 52 Abs. 1, § 53b Abs. 1, § 54c Abs. 1 und 3, § 54d Abs. 2, § 55 Abs. 1, § 56, § 57 Abs. 2, § 58 Abs. 4 und 6, § 59 Abs. 2, § 59a Abs. 1 bis 3, § 59a Abs. 5a, § 59b Abs. 1 bis 6, § 60 Abs. 1a, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63b Abs. 3, 4 und 8, § 65 Abs. 1, § 72, § 73 Abs. 2, § 74 Abs. 1, § 74a Abs. 1, § 75 Abs. 1 und 1a, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 86 Abs. 2, § 87 Abs. 2, § 89 Abs. 1, § 90a Abs. 2 Z 1, § 91 Abs. 1, § 92 Abs. 1 und 1a, § 93 Abs. 2 Z 3, § 94 Abs. 11, § 95 Abs. 5, § 96 Abs. 3 Z 1, § 98 Abs. 2, § 99, § 100 Abs. 1, § 101 Abs. 2, § 101a Abs. 5, § 109, § 110, § 111 Abs. 2, § 112 Abs. 1, § 115 Abs. 1, § 117a Abs. 2, § 117b Abs. 2, § 117c Abs. 1 und 3, § 117e Abs. 1 und 1a, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 135 Z 2, § 138 Z 3, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 165 Abs. 1, 3 und 4, § 169c Abs. 6b Z 4 lit. c, § 169d Abs. 1a und § 170a Abs. 1 mit 1. Jänner 2017,
 - 4. § 59b Abs. 1a mit 1. September 2017,
 - 5. § 63 Abs. 2 mit 1. September 2019.
+(88) In der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 treten in Kraft:
+- 1. § 61 Abs. 16 Z 2 und Abs. 16a und § 116e samt Überschrift mit 1. Juli 2017 und
+- 2. § 57 Abs. 9, 9a, 11, 12 und 13, § 58 Abs. 9, § 59 Abs. 1, § 59c, § 61b Abs. 1, 3, 5 und 6 und § 61d samt Überschrift mit 1. September 2018. § 57 Abs. 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 ist auf Lehrpersonen anzuwenden, deren Betrauung mit der Leitung einer weiteren Schule nach dem 31. August 2018 wirksam wird.
+§ 61b Abs. 2 und die Anlagen 2 bis 5 treten mit Ablauf des 31. August 2018 außer Kraft.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
