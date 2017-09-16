@@ -385,9 +385,9 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 - 2. hinsichtlich § 6 Abs. 5, § 8a, § 8b Abs. 2 und 3, § 8c, § 15 und § 31c Abs. 4 der Bundesminister für Bildung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 79/2001)
 - 4. hinsichtlich § 4 Abs. 3, § 19 Abs. 1 und 2 sowie § 20 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen;
-- 5. hinsichtlich § 19 Abs. 3 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Bildung und Frauen und dem Bundesminister für Finanzen;
+- 5. hinsichtlich § 19 Abs. 3 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Bildung und dem Bundesminister für Finanzen;
 - 5a. hinsichtlich § 6 Abs. 4 die Bundesregierung;
-- 6. hinsichtlich der übrigen Bestimmungen der Bundesminister für Bildung und Frauen.
+- 6. hinsichtlich der übrigen Bestimmungen der Bundesminister für Bildung.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40136168","since":"2013-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
