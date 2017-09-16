@@ -274,13 +274,13 @@ Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, 
 § 31b. Andere als durch Schulraumüberlassung (§ 31a) oder für die Unterbringung und Betreuung in Schülerheimen (§ 4 Abs. 3 lit. a) vereinnahmte Drittmittel sind durch die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, im Sinne des § 36 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, in der geltenden Fassung, zweckgebunden im Sinne einer allfälligen speziellen Widmung, ansonsten für andere Zwecke der Schule oder des Schülerheimes zu verausgaben.
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR40182219","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 31c","id":"NOR40197250","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Teilrechtsfähigkeit**
 § 31c. (1) An den Schulen des Bundes können im Rahmen der Teilrechtsfähigkeit Einrichtungen mit eigener Rechtspersönlichkeit geschaffen werden. Diese Einrichtungen haben eine Bezeichnung zu führen, der die eigene Rechtspersönlichkeit zu entnehmen ist und die einen Hinweis auf die Schule zu enthalten hat, an der sie eingerichtet ist.
 (2) Die Einrichtung mit Rechtspersönlichkeit wird durch den Schulleiter oder im Einvernehmen mit diesem durch eine andere geeignete Person als Geschäftsführer nach außen vertreten.
 (3) Der Schulleiter hat nach Beratung mit dem Schulgemeinschaftsausschuß bei der zuständigen Schulbehörde die Kundmachung der beabsichtigten Gründung bzw. Auflassung einer Einrichtung mit Rechtspersönlichkeit im Verordnungsblatt zu beantragen.
-(4) Der Bundesminister für Bildung und Frauen hat im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Verordnungsblatt für den Dienstbereich des Bundesministeriums für Bildung und Frauen
+(4) Der Bundesminister für Bildung hat im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Verordnungsblatt für den Dienstbereich des Bundesministeriums für Bildung
 - 1. die Schulen, an denen Einrichtungen mit Rechtspersönlichkeit bestehen,
 - 2. die Namen der Geschäftsführer und
 - 3. die Zeitpunkte des Wirksamwerdens (frühestens mit der Kundmachung im Verordnungsblatt)
@@ -300,10 +300,10 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (11) Die Einrichtungen mit Rechtspersönlichkeit unterliegen der Aufsicht der Schulbehörden (§ 32 Abs. 1 und 2) und der Kontrolle durch den Rechnungshof.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40162990","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 32","id":"NOR40197251","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Behörden**
-§ 32. (1) Sachlich zuständige Schulbehörde für die Schulen und Schülerheime gemäß § 1 ist, sofern Abs. 2 nicht anderes bestimmt, der Bundesminister für Bildung und Frauen.
+§ 32. (1) Sachlich zuständige Schulbehörde für die Schulen und Schülerheime gemäß § 1 ist, sofern Abs. 2 nicht anderes bestimmt, der Bundesminister für Bildung.
 (2) Sachlich zuständige Schulbehörde für die Angelegenheiten der Schulerrichtung, erhaltung und auflassung sowie sachlich zuständige Behörde für das Lehrerdienstrecht ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
 
 ## § 33
@@ -319,7 +319,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40196270","since":"2017-08-02","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 35","id":"NOR40197252","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Inkrafttreten**
 § 35. (1) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 647/1994 treten in Kraft:
@@ -369,9 +369,14 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 - 4. § 11 Abs. 1 Z 9 tritt hinsichtlich der I. Jahrgänge mit 1. September 2017 und hinsichtlich der weiteren Jahrgänge jeweils mit 1. September der Folgejahre jahrgangsweise aufsteigend in Kraft;
 - 5. § 19 Abs. 1 Z 3 bis 5 tritt mit 1. September 2016 in Kraft.
 (9) § 13 Abs. 2 und § 36 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2017 treten mit 1. Oktober 2017 in Kraft.
+(10) Für das Inkrafttreten der durch das Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, geänderten oder eingefügten Bestimmungen gilt Folgendes:
+- 1. § 31c Abs. 4, § 32 Abs. 1, § 36 Z 5 und 6 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 5 Abs. 1, 1a, 1b und 3, § 6 samt Überschrift, § 36 Z 1, 2 und 5a sowie § 40 samt Überschrift treten mit 1. September 2017 in Kraft;
+- 3. § 8a samt Überschrift, § 8b samt Überschrift, § 8c Abs. 4 sowie § 15 samt Überschrift treten mit 1. September 2018 in Kraft.
+§ 8a Abs. 2 in der Fassung gemäß Z 3 ist auf Festlegungen, die gemäß diesem Bundesgesetz in der genannten Fassung zu treffen sind, bereits vor dem in Z 3 genannten Zeitpunkt anzuwenden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40197263","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 36","id":"NOR40197264","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Vollziehung**
 § 36. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
