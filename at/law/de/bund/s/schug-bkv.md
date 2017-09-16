@@ -378,7 +378,7 @@ Wenn für ein Prüfungsgebiet mehrere Lehrer oder Lehrerinnen als Prüfer oder P
 (3) Für einen Beschluss der Prüfungskommissionen gemäß Abs. 1 und 2 ist die Anwesenheit aller in den Abs. 1 und 2 genannten Kommissionsmitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Der oder die Vorsitzende der Prüfungskommissionen gemäß Abs. 2 stimmt nicht mit. Stimmenthaltungen sind unzulässig. Bei Prüfungsgebieten der mündlichen Prüfung sowie bei mündlichen Kompensationsprüfungen der Klausurprüfung kommt den Prüfern, dem Prüfer und der Prüferin oder den Prüferinnen bzw. dem Prüfer oder der Prüferin und dem Beisitzer oder der Beisitzerin jeweils gemeinsam eine Stimme zu. Im Falle der unvorhergesehenen Verhinderung des oder der Vorsitzenden gemäß Abs. 2 Z 1 und erforderlichenfalls bei standardisierten mündlichen Kompensationsprüfungen erfolgt die Vorsitzführung durch den Schulleiter oder die Schulleiterin oder einen oder eine von diesem oder von dieser zu bestellenden Lehrer oder Lehrerin. Wenn ein anderes Mitglied der jeweiligen Prüfungskommission verhindert ist oder wenn die Funktion des Prüfers oder der Prüferin mit der Funktion eines anderen Kommissionsmitgliedes zusammenfällt, hat der Schulleiter oder die Schulleiterin für das betreffende Mitglied einen Stellvertreter oder eine Stellvertreterin zu bestellen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40173239","since":"2015-09-01","amended_by":"BGBl. I Nr. 97/2015"} -->
+<!-- {"label":"§ 35","id":"NOR40196897","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Prüfungstermine**
 § 35. (1) Vorprüfungen haben nach den Aufgaben und dem Lehrplan der betreffenden Schulform für das erstmalige Antreten am Ende des dritten Semesters vor der erstmaligen Zulassung zur Klausurprüfung oder innerhalb der beiden der erstmaligen Zulassung zur Klausurprüfung vorangehenden Semester stattzufinden. Die konkreten Prüfungstermine für die einzelnen Prüfungsgebiete (Teilprüfungen) sind nach Maßgabe näherer Regelungen durch Verordnung des zuständigen Regierungsmitglieds sowie unter Bedachtnahme auf die lehrplanmäßigen Erfordernisse durch die zuständige Schulbehörde festzulegen.
@@ -395,7 +395,7 @@ Wenn es aus lehrplanmäßigen Gründen oder wegen der Dauer einer lehrplanmäßi
 - 2. in den betreffenden Unterrichtsgegenständen Modulprüfungen gemäß § 23a erfolgreich absolviert wurden.
 Prüfungstermin ist der Termin gemäß Abs. 2 Z 3 lit. a, b oder c jeweils nach erfolgreichem Abschluss des dem Prüfungsgebiet entsprechenden Unterrichtsgegenstandes.
 (4) Die konkreten Prüfungstermine im Rahmen der Hauptprüfung sind unter Bedachtnahme auf die lehrplanmäßigen Erfordernisse wie folgt festzulegen:
-- 1. für die Abgabe der abschließenden Arbeit gemäß § 33 Abs. 3 Z 1 durch das zuständige Regierungsmitglied,
+- 1. für die Abgabe der abschließenden Arbeit gemäß § 33 Abs. 3 Z 1 durch den Schulleiter oder die Schulleiterin nach Herstellen des Einvernehmens mit dem oder der Vorsitzenden,
 - 2. für die einzelnen standardisierten Klausurarbeiten der Klausurprüfung durch das zuständige Regierungsmitglied und für die übrigen Klausurarbeiten der Klausurprüfung durch den Schulleiter oder die Schulleiterin nach Herstellen des Einvernehmens mit dem oder der Vorsitzenden und
 - 3. für allfällige mündliche Kompensationsprüfungen von standardisierten Klausurarbeiten durch das zuständige Regierungsmitglied, für die mündliche Prüfung, allfällige mündliche Kompensationsprüfungen von nicht standardisierten Klausurarbeiten sowie die Präsentation und Diskussion der abschließenden Arbeit gemäß § 33 Abs. 3 Z 1 durch den Schulleiter oder die Schulleiterin nach Herstellen des Einvernehmens mit dem oder der Vorsitzenden.
 Die zuständige Schulbehörde und der Schulleiter oder die Schulleiterin haben bei der Festlegung von Prüfungsterminen gemäß Z 2 und 3 unter Bedachtnahme auf die durch das zuständige Regierungsmitglied festgelegten Prüfungstermine für die standardisierten Klausurarbeiten vorzusehen, dass zwischen der letzten Klausurarbeit und dem Beginn der mündlichen Prüfung ein angemessener, mindestens zwei Wochen umfassender Zeitraum liegt.
@@ -768,7 +768,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (2) Die Bestimmungen des Religionsunterrichtsgesetzes bleiben unberührt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40182210","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 69","id":"NOR40196904","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Inkrafttreten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft.
@@ -792,10 +792,21 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 Anwendung. Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmungen der §§ 33 bis 41 über die abschließende Prüfung zur Gänze oder – auch im Anwendungsfall der lit. b – hinsichtlich einzelner Prüfungsgebiete bereits ab dem Schuljahr 2015/16 zur Anwendung gelangen. Eine solche Zustimmungserklärung ist bis spätestens Ende September des betreffenden Schuljahres der zuständigen Schulbehörde gegenüber vorzulegen, welche die vorgezogene Anwendung der für die Durchführung der abschließenden Prüfung relevanten Bestimmungen gemäß § 66 kundzumachen hat. Die §§ 33 bis 41 in der Fassung vor der Novelle BGBl. I Nr. 97/2015 finden auf abschließende Prüfungen bis zum Wirksamwerden der korrespondierenden Bestimmungen sowie auf die Wiederholung von solchen abschließenden Prüfungen auch über den Zeitpunkt dieses Wirksamwerdens hinaus weiterhin Anwendung.
 (10) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016 treten wie folgt in Kraft:
 - 1. § 38 Abs. 4 und Abs. 6 Z 4 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
-- 2. § 4 Z 5 und 6, § 11 Abs. 2, § 27 Abs. 2, § 47 Abs. 2, § 48, § 49, § 51 Abs. 1 Z 2 und 3, § 55a samt Überschrift, § 65 samt Überschrift, § 65a samt Überschrift und § 58 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016 treten mit 1. September 2016 in Kraft.
+- 2. § 4 Z 5 und 6, § 11 Abs. 2, § 27 Abs. 2, § 47 Abs. 2, § 48, § 49, § 51 Abs. 1 Z 2 und 3, § 55a samt Überschrift, § 65 samt Überschrift, § 65a samt Überschrift und § 58 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016 treten mit 1. September 2016 in Kraft. § 65a gilt für Protokolle und Aufzeichnungen, die ab diesem Tag angefertigt wurden.
+(11) Für das Inkrafttreten der durch das Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, geänderten oder eingefügten Bestimmungen gilt Folgendes:
+- 1. Das Inhaltsverzeichnis betreffend die §§ 28, 33, 40, 41a, 55a, 62, 65, 65a und 71 sowie § 35 Abs. 4 Z 1, § 69 Abs. 10 Z 2, § 70 und § 71 samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 7 Abs. 2, § 33 Abs. 4, § 42 Abs. 6 Z 3 und § 65 Abs. 3 treten mit 1. September 2017 in Kraft;
+- 3. das Inhaltsverzeichnis betreffend die §§ 52a, 53 und 58a, § 4 Z 6 und 7, § 52a samt Überschrift, die Überschrift des § 53, § 53 Abs. 6, § 54 Abs. 2, § 58 Abs. 2 und 6 und § 58a samt Überschrift treten mit 1. September 2018 in Kraft;
+- 4. § 34 Abs. 2 Z 1 und § 61 Abs. 1 treten mit 1. Jänner 2019 in Kraft.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40173248","since":"2015-08-04","amended_by":"BGBl. I Nr. 97/2015"} -->
+<!-- {"label":"§ 70","id":"NOR40196905","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Vollziehung**
-§ 70. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 67 der Bundesminister für Finanzen, hinsichtlich des § 52 der Bundesminister für Bildung und Frauen im Einvernehmen mit dem Bundesminister für Finanzen, im übrigen der Bundesminister für Bildung und Frauen betraut.
+§ 70. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 67 der Bundesminister für Finanzen, hinsichtlich des § 52 der Bundesminister für Bildung im Einvernehmen mit dem Bundesminister für Finanzen, im übrigen der Bundesminister für Bildung betraut.
+
+## § 71
+<!-- {"label":"§ 71","id":"NOR40196908","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+**Übergangsbestimmung betreffend Protokolle und Aufzeichnungen, die bis 31. August 2016 angefertigt wurden**
+§ 71. § 65 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 56/2016 ist für Protokolle und Aufzeichnungen, die bis 31. August 2016 angefertigt wurden, weiter anzuwenden.

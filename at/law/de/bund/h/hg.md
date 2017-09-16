@@ -1042,7 +1042,7 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 - 2. im Übrigen die Bundesministerin bzw. der Bundesminister für Bildung und Frauen.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40196619","since":"2017-08-02","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 80","id":"NOR40196871","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **In-Kraft-Treten**
 § 80. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
@@ -1080,6 +1080,7 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 - 3. Das Inhaltsverzeichnis hinsichtlich der §§ 10a und 37, die §§ 10a und 37 jeweils samt Überschriften sowie § 38 Abs. 3a treten mit Ablauf des 30. September 2017 außer Kraft.
 - 4. § 71 Abs. 1 Z 3 tritt mit Ablauf des 30. Juni 2018 außer Kraft.
 Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 129/2017 können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Diese Verordnungen sind frühestens gleichzeitig mit dem Inkrafttreten dieses Bundesgesetzes in Kraft zu setzen. Änderungen von Curricula, Satzungen und anderen Verordnungen, die aufgrund des Bundesgesetzes BGBl. I Nr. 129/2017 erforderlich sind, sind bis spätestens 30. Juni 2019 zu erlassen und im Mitteilungsblatt der jeweiligen Pädagogischen Hochschule kundzumachen.
+(13) § 6 Abs. 2 und § 12 Abs. 1 Z 2 treten mit 1. Jänner 2019 in Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40075852","since":"2007-10-01"} -->
