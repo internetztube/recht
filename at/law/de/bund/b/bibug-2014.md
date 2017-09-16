@@ -26,7 +26,7 @@ language_status: "official"
 - 3. Personalverrechner.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40155919","since":"2014-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40194350","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **Berechtigungsumfang – Bilanzbuchhalter**
 § 2. (1) Den zur selbständigen Ausübung des Berufes Bilanzbuchhalter Berechtigten ist es vorbehalten, folgende Tätigkeiten auszuüben:
@@ -43,11 +43,14 @@ language_status: "official"
 - 2. die Beratung in Beitrags-, Versicherungs- und Leistungsangelegenheiten der Sozialversicherungen,
 - 3. die Beratung und Vertretung vor gesetzlich anerkannten Kirchen und Religionsgemeinschaften in Beitragsangelegenheiten,
 - 4. die Vertretung bei den Einrichtungen des Arbeitsmarktservice, der Berufsorganisationen, der Landesfremdenverkehrsverbände und bei anderen in Wirtschaftsangelegenheiten zuständigen Behörden und Ämtern, soweit diese mit den für den gleichen Auftraggeber durchzuführenden Tätigkeiten gemäß Abs. 1 unmittelbar zusammenhängen,
-- 5. die Vertretung in Angelegenheiten der Kammerumlagen gegenüber den gesetzlichen Interessenvertretungen und
-- 6. sämtliche Tätigkeiten gemäß § 32 der Gewerbeordnung 1994, BGBl. Nr. 194.
+- 5. die Vertretung in Angelegenheiten der Kammerumlagen gegenüber den gesetzlichen Interessenvertretungen,
+- 6. sämtliche Tätigkeiten gemäß § 32 der Gewerbeordnung 1994, BGBl. Nr. 194,
+- 7. die Vertretung in allen Angelegenheiten der An- und Abmeldung von Registrierkassen,
+- 8. die Beratung und Vertretung in Angelegenheiten des Registers der wirtschaftlichen Eigentümer einschließlich der Meldung des wirtschaftlichen Eigentümers auf der Basis der Angaben ihrer Mandanten und der Feststellung und Überprüfung des wirtschaftlichen Eigentümers im Auftrag ihrer Mandanten und
+- 9. die Tätigkeit als Mediator, wenn sie in die Liste der Mediatoren nach dem Zivilrechts-Mediations-Gesetz (ZivMediatG), BGBl. I Nr. 29/2003, eingetragen sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40155920","since":"2014-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40194351","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **Berechtigungsumfang – Buchhalter**
 § 3. (1) Den zur selbständigen Ausübung des Berufes Buchhalter Berechtigten ist es unbeschadet der Rechte der Bilanzbuchhalter vorbehalten, folgende Tätigkeiten auszuüben:
@@ -55,11 +58,13 @@ language_status: "official"
 - 2. die kalkulatorische Buchhaltung (Kalkulation).
 (2) Die zur selbständigen Ausübung des Berufes Buchhalter Berechtigten sind weiters berechtigt, folgende Tätigkeiten auszuüben:
 - 1. sämtliche Beratungsleistungen im Zusammenhang ihres Berechtigungsumfanges gemäß Abs. 1,
-- 2. sämtliche Tätigkeiten gemäß § 32 der Gewerbeordnung 1994, BGBl. Nr. 194, und
-- 3. die Vertretung und die Abgabe von Erklärungen in Angelegenheiten der unterjährigen Umsatzsteuervoranmeldungen einschließlich der zusammenfassenden Meldungen und zur Akteneinsicht auf elektronischem Wege.
+- 2. sämtliche Tätigkeiten gemäß § 32 der Gewerbeordnung 1994, BGBl. Nr. 194,
+- 3. die Vertretung und die Abgabe von Erklärungen in Angelegenheiten der unterjährigen Umsatzsteuervoranmeldungen einschließlich der zusammenfassenden Meldungen und zur Akteneinsicht auf elektronischem Wege,
+- 4. die Vertretung in allen Angelegenheiten der An- und Abmeldung von Registrierkassen und
+- 5. die Beratung und Vertretung in Angelegenheiten des Registers der wirtschaftlichen Eigentümer einschließlich der Meldung des wirtschaftlichen Eigentümers auf der Basis der Angaben ihrer Mandanten und der Feststellung und Überprüfung des wirtschaftlichen Eigentümers im Auftrag ihrer Mandanten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40155921","since":"2014-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40194352","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **Berechtigungsumfang – Personalverrechner**
 § 4. (1) Den zur selbständigen Ausübung des Berufes Personalverrechner Berechtigten ist es unbeschadet der Rechte der Bilanzbuchhalter vorbehalten, folgende Tätigkeiten auszuüben:
@@ -67,8 +72,9 @@ language_status: "official"
 - 2. die Vertretung einschließlich der Abgabe von Erklärungen in Angelegenheiten der Lohnverrechnung und der lohnabhängigen Abgaben, jedoch nicht die Vertretung im Rahmen der gemeinsamen Prüfung aller lohnabhängigen Abgaben und nicht die Vertretung im Rechtsmittelverfahren und
 - 3. die Beratung in Angelegenheiten der Arbeitnehmerveranlagung und die Abfassung und Übermittlung der Erklärung zur Arbeitnehmerveranlagung an die Abgabenbehörden des Bundes als Bote auch auf elektronischem Weg unter Ausschluss jeglicher Vertretung.
 (2) Die zur selbständigen Ausübung des Berufes Personalverrechner Berechtigten sind weiters berechtigt, folgende Tätigkeiten auszuüben:
-- 1. sämtliche Beratungsleistungen im Zusammenhang ihres Berechtigungsumfanges gemäß Abs. 1 und
-- 2. sämtliche Tätigkeiten gemäß § 32 der Gewerbeordnung 1994, BGBl. Nr. 194.
+- 1. sämtliche Beratungsleistungen im Zusammenhang ihres Berechtigungsumfanges gemäß Abs. 1,
+- 2. sämtliche Tätigkeiten gemäß § 32 der Gewerbeordnung 1994, BGBl. Nr. 194 und
+- 3. die Beratung und Vertretung in Angelegenheiten des Registers der wirtschaftlichen Eigentümer einschließlich der Meldung des wirtschaftlichen Eigentümers auf der Basis der Angaben ihrer Mandanten und der Feststellung und Überprüfung des wirtschaftlichen Eigentümers im Auftrag ihrer Mandanten.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40155922","since":"2014-01-01"} -->
@@ -96,7 +102,7 @@ language_status: "official"
 (3) Eine Gesellschaft ist berufsberechtigt und somit zur selbständigen Ausübung eines Bilanzbuchhaltungsberufes berechtigt, nachdem sie durch die Behörde anerkannt wurde.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40155924","since":"2014-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40194353","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **2. Hauptstück**
 **Natürliche Personen**
@@ -114,7 +120,7 @@ language_status: "official"
 - 2. Buchhalter ist die erfolgreich abgelegte Fachprüfung für Buchhalter und die Ausübung einer mindestens eineinhalbjährigen beruflichen fachlichen Tätigkeit im Rechnungswesen und
 - 3. Personalverrechner ist die erfolgreich abgelegte Fachprüfung für Personalverrechner und die Ausübung einer mindestens eineinhalbjährigen beruflichen fachlichen Tätigkeit im Rechnungswesen.
 (3) Die Voraussetzung einer erfolgreich abgelegten Fachprüfung gemäß Abs. 2 liegt nicht vor, wenn die Fachprüfung im Zeitpunkt der Antragstellung mehr als sieben Jahre zurückliegt, ausgenommen der Antragsteller weist nach, dass er seit Ablegung der Prüfung überwiegend beruflich fachlich tätig war.
-(4) Unter beruflichen fachlichen Tätigkeiten gemäß Abs. 2 sind Tätigkeiten zu verstehen, die geeignet sind, die Erfahrungen und Kenntnisse zu vermitteln, die zur selbständigen Ausübung des Berufes Bilanzbuchhalter, Buchhalter oder Personalverrechner erforderlich sind. Tätigkeiten, die die gesetzliche Normalarbeitszeit nicht erreichen, sind nur verhältnismäßig anzurechnen.
+(4) Unter beruflichen fachlichen Tätigkeiten gemäß Abs. 2 sind Tätigkeiten zu verstehen, die geeignet sind, die Erfahrungen und Kenntnisse zu vermitteln, die zur selbständigen Ausübung des Berufes Bilanzbuchhalter, Buchhalter oder Personalverrechner erforderlich sind. Tätigkeiten, die die bei Bilanzbuchhaltungsberufen festgesetzte Arbeitszeit nicht erreichen, sind nur verhältnismäßig anzurechnen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40155925","since":"2014-01-01"} -->
@@ -128,31 +134,31 @@ language_status: "official"
 - 2. diese Verurteilung oder Bestrafung noch nicht getilgt ist oder solange die Beschränkung der Auskunft gemäß § 6 Abs. 2 oder Abs. 3 des Tilgungsgesetzes 1972, BGBl. Nr. 68, noch nicht eingetreten ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40155926","since":"2014-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40194354","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **Geordnete wirtschaftliche Verhältnisse**
 § 9. Geordnete wirtschaftliche Verhältnisse liegen dann nicht vor, wenn
-- 1. über das Vermögen des Berufswerbers der Konkurs anhängig ist und der Zeitraum der Einsichtgewährung in die Insolvenzdatei nicht abgelaufen ist, sofern nicht der Konkurs durch vollständige Erfüllung eines Sanierungsplanes aufgehoben worden ist, oder
+- 1. über das Vermögen des Berufswerbers ein Insolvenzverfahren anhängig ist und der Zeitraum der Einsichtgewährung in die Insolvenzdatei nicht abgelaufen ist, sofern dieses nicht durch Bestätigung eines Sanierungs- oder eines Zahlungsplanes aufgehoben worden ist, oder
 - 2. über das Vermögen des Berufswerbers innerhalb der letzten zehn Jahre zweimal rechtskräftig ein Sanierungsverfahren eröffnet worden ist und mittlerweile nicht sämtliche diesem Verfahren zugrunde liegenden Verbindlichkeiten nachgelassen oder beglichen worden sind oder
 - 3. gegen den Berufswerber ein Insolvenzverfahren mangels kostendeckenden Vermögens nicht eröffnet oder aufgehoben worden ist und die Überschuldung nicht beseitigt wurde und der Zeitraum der Einsichtgewährung in die Insolvenzdatei nicht abgelaufen ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40155927","since":"2014-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40194355","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **Vermögensschaden-Haftpflichtversicherung**
-§ 10. (1) Bilanzbuchhalter, Buchhalter und Personalverrechner sind verpflichtet, für Schäden aus ihrer Tätigkeit eine Vermögensschaden-Haftpflichtversicherung bei einem zum Betrieb in Österreich berechtigten Versicherer abzuschließen und für die gesamte Dauer des Bestehens ihrer Berufsberechtigung aufrechtzuerhalten.
+§ 10. (1) Bilanzbuchhalter, Buchhalter und Personalverrechner sind verpflichtet, für Schäden aus ihrer Tätigkeit eine Vermögensschaden-Haftpflichtversicherung bei einem zum Betrieb nach den Bestimmungen des Versicherungsaufsichtsgesetzes 2016, BGBl. I Nr. 34/2015, berechtigten Versicherer abzuschließen und für die gesamte Dauer des Bestehens ihrer Berufsberechtigung aufrechtzuerhalten.
 (2) Die Versicherungspflicht gilt nicht für Tätigkeiten, wenn und insoweit für diese Tätigkeiten ein anderer Berufsberechtigter mit einer Vermögensschaden-Haftpflichtversicherung dem betreffenden Klienten gegenüber kraft gesetzlicher Schadenersatzbestimmung haftet und in dieser Versicherung die Haftung der betreffenden schadenstiftenden Person oder Gesellschaft für denselben Versicherungsfall mitgedeckt ist.
 (3) Die Versicherungssumme dieser Versicherung darf nicht geringer sein als 72 673 Euro für jeden einzelnen Versicherungsfall. Bei Vereinbarung einer betragsmäßigen Obergrenze für alle Versicherungsfälle eines Jahres und für allenfalls vereinbarte Selbstbehalte gilt § 158c des Versicherungsvertragsgesetzes 1958, BGBl. Nr. 2/1959.
 (4) Ist der Versicherungspflichtige Versicherter in einer Versicherung für fremde Rechnung, wird nur dann der Versicherungspflicht entsprochen, wenn nur er über die seinen Versicherungsschutz betreffenden Rechte aus dem Versicherungsvertrag verfügen kann und ihm für jeden Versicherungsfall zumindest die gesetzliche Mindestversicherungssumme zur Verfügung steht. Deckungsausschlussgründe, die nicht in seiner Person gelegen sind, können in diesem Fall nicht eingewendet werden.
 (5) Die Versicherer sind verpflichtet, der Behörde unaufgefordert und umgehend jeden Umstand zu melden, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, und auf Verlangen der Behörde über solche Umstände Auskunft zu erteilen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40155928","since":"2014-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40194356","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **Berufssitz**
 § 11. (1) Berufsberechtigte sind verpflichtet, einen in einem EU- oder EWR-Mitgliedstaat gelegenen Berufssitz zu haben.
 (2) Unter einem Berufssitz ist bei einem selbständig tätigen Berufsberechtigten eine feste Einrichtung zu verstehen, welche durch ihre personelle, sachliche und funktionelle Ausstattung die Erfüllung der an einen Berufsberechtigten gestellten fachlichen Anforderungen gewährleistet.
-(3) Berufsberechtigte dürfen in Österreich nur einen Berufssitz haben.
+(Anm.: Abs. 3 aufgehoben durch Z 7, BGBl. I Nr. 135/2017)
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40155929","since":"2014-01-01"} -->
@@ -164,14 +170,13 @@ language_status: "official"
 (2) Soweit dieses Bundesgesetz nichts Anderes bestimmt, sind die Bestimmungen der §§ 350 bis 352 der Gewerbeordnung 1994, BGBl. Nr. 194, betreffend die Organisation und das Verfahren sinngemäß anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40155930","since":"2014-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40194357","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **Prüfungsbefreiungen-Anerkennungen-Fachbeirat**
 § 13. (1) Personen, die die Ablegung einzelner Gegenstände des schriftlichen Prüfungsteils einer Fachprüfung inhaltlich vergleichbaren Prüfung nachweisen können, sind von der Ablegung dieser Gegenstände im Rahmen des schriftlichen Teils der Fachprüfung befreit. Die Behörde hat darüber mit Bescheid abzusprechen.
 (2) Personen, die bereits über eine Berechtigung als Buchhalter oder Personalverrechner verfügen, sind von jenen Gegenständen der Fachprüfung Bilanzbuchhalter befreit, die sie bereits aufgrund ihrer Befugnis ausüben dürfen. Die Behörde hat im Rahmen der Prüfungsordnung festzulegen, welche Gegenstände inhaltlich als gleichwertig anzusehen sind.
-(3) Ausbildungsinstitute, die einen durch Prüfung abgeschlossenen Lehrgang anbieten, können diese Prüfung für die Dauer von höchstens drei Jahren anerkennen lassen, wenn die Prüfung inhaltlich mit der Fachprüfung Bilanzbuchhalter oder Buchhalter oder Personalverrechner vergleichbar ist. Die Vergleichbarkeit ist insbesondere aufgrund des Ablaufes der Prüfung, der Prüfungsinhalte, der Dauer der Prüfung und der Qualifikation der Prüfer zu beurteilen. Eine Anerkennung hat durch die Behörde mit Bescheid zu erfolgen. Anerkannte Prüfungen gelten als erfolgreich abgelegte Fachprüfungen im Sinne dieses Bundesgesetzes.
-(4) Bei der Behörde ist ein Fachbeirat einzurichten. Der Fachbeirat hat aus mindestens drei Mitgliedern zu bestehen. Die Mitglieder des Fachbeirates sind vom Präsidenten der Wirtschaftskammer Österreich für die Dauer von fünf Jahren zu bestellen. Die Mitglieder des Fachbeirates haben über praktische Erfahrung oder theoretische Kenntnisse auf dem Gebiet der Bilanzbuchhaltung, Buchhaltung oder Personalverrechnung zu verfügen. Der Fachbeirat hat seine Entscheidungen mit einfacher Mehrheit zu treffen, wobei bei Stimmengleichstand die Stimme des Vorsitzenden entscheidet. Der Präsident der Wirtschaftskammer Österreich hat für die Geschäftsführung im Fachbeirat eine Geschäftsordnung zu erlassen.
-(5) Die Behörde kann vor einer Entscheidung gemäß Abs. 1 eine Stellungnahme des Fachbeirates einholen. Vor einer Entscheidung gemäß Abs. 3 ist die Behörde verpflichtet, eine Stellungnahme des Fachbeirates einzuholen.
+(3) Bei der Behörde ist ein Fachbeirat einzurichten. Der Fachbeirat hat aus mindestens drei Mitgliedern zu bestehen. Die Mitglieder des Fachbeirates sind vom Präsidenten der Wirtschaftskammer Österreich für die Dauer von fünf Jahren zu bestellen. Die Mitglieder des Fachbeirates haben über praktische Erfahrung oder theoretische Kenntnisse auf dem Gebiet der Bilanzbuchhaltung, Buchhaltung oder Personalverrechnung zu verfügen. Der Fachbeirat hat seine Entscheidungen mit einfacher Mehrheit zu treffen, wobei bei Stimmengleichstand die Stimme des Vorsitzenden entscheidet. Der Präsident der Wirtschaftskammer Österreich hat für die Geschäftsführung im Fachbeirat eine Geschäftsordnung zu erlassen.
+(4) Die Behörde hat vor einer Entscheidung gemäß Abs. 1 und bei der Beurteilung über das Vorliegen einer gleichwertigen Berufsqualifikation gemäß § 72 Abs. 2. Z 5 und 6 eine Stellungnahme des Fachbeirates einholen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40155931","since":"2014-01-01"} -->
@@ -287,16 +292,16 @@ language_status: "official"
 - 5. Grundlagen und Anwendung der Informationstechnologie in der Personalverrechnung.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40155940","since":"2014-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40194358","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **Prüfungsordnung**
-§ 23. (1) Die Behörde hat durch Verordnung eine Prüfungsordnung zu erlassen. Diese Verordnung ist durch die Behörde im Internet kundzumachen. Die im Internet kundgemachten Inhalte müssen jederzeit ohne Identitätsnachweis und gebührenfrei zugänglich sein und in ihrer kundgemachten Form vollständig und auf Dauer ermittelt werden können.
+§ 23. (1) Die Behörde hat durch Verordnung eine Prüfungsordnung zu erlassen.
 (2) Die Prüfungsordnung hat Bestimmungen über die nähere Ausgestaltung der Fachprüfungen zu enthalten, insbesondere über
 - 1. die Qualifikation der Prüfer,
 - 2. die Anmeldung zur Prüfung,
 - 3. das Prüfungsverfahren bei Multiple-Choice Prüfungen,
 - 4. die auszustellenden Zeugnisse,
-- 5. die vom Prüfling zu bezahlende Prüfungsgebühr,
+- 5. die vom Prüfling zu bezahlende Prüfungsgebühr und Kosten für Materialien und Einrichtungen bei Prüfungsverfahren gemäß Z 3,
 - 6. die aus den Prüfungsgebühren zu bezahlende Entschädigung der Mitglieder der Prüfungskommission,
 - 7. die Voraussetzungen für die Rückzahlung,
 - 8. die Pflichten der Mitglieder und des Vorsitzenden der Prüfungskommission, um unparteiische und sachgerechte Prüfungen zu gewährleisten,
@@ -304,7 +309,7 @@ language_status: "official"
 - 10. die Durchführung der Klausurarbeiten,
 - 11. die Durchführung der mündlichen Prüfungen, ihre Dauer und die Höchst- und Mindestdauer der einzelnen Gegenstände der schriftlichen Fachprüfungsteile im Falle einer Wiederholung oder Befreiung,
 - 12. das auszustellende Prüfungszeugnis und
-- 13. die Gleichwertigkeit der Gegenstände im Sinne des § 16 Abs. 2.
+- 13. die Gleichwertigkeit der Gegenstände im Sinne des § 13 Abs. 2.
 (3) Die Prüfungsgebühren gemäß Abs. 2 Z 5 sind so zu bemessen, dass der Personal- und Sachaufwand der Meisterprüfungsstelle und eine angemessene Entschädigung der Mitglieder der Prüfungskommission gedeckt ist. Auf die wirtschaftlichen Verhältnisse des Prüflings kann Bedacht genommen werden.
 
 ## § 24
@@ -341,7 +346,7 @@ language_status: "official"
 (2) Über die Versagung der öffentlichen Bestellung hat die Behörde einen schriftlichen Bescheid zu erlassen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40155945","since":"2014-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40194359","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **3. Hauptstück**
 **Gesellschaften**
@@ -353,6 +358,8 @@ language_status: "official"
 (3) Gewerberechtliche Geschäftsführer haben zu erfüllen:
 - 1. die allgemeinen Voraussetzungen für die öffentliche Bestellung gemäß § 7 Abs. 1 Z 1 bis 3 und
 - 2. die erfolgreich abgelegte Fachprüfung gemäß § 7 Abs. 2 und 3, welche den gesamten Berechtigungsumfang der Gesellschaft umfasst.
+(4) Scheidet der Geschäftsführer aus, so ist längstens innerhalb einer Frist von sechs Monaten ein neuer Geschäftsführer zu bestellen, widrigenfalls die Anerkennung von der Behörde zu wiederrufen ist. Die Frist verkürzt sich auf zwei Monate, wenn in den vorangegangenen zwei Jahren vor dem Ausscheiden des Geschäftsführers die selbstständige Ausübung eines Bilanzbuchhaltungsberufes insgesamt länger als sechs Monate ohne Geschäftsführer ausgeübt wurde.
+(5) Die vertretungsbefugten Organe der juristischen Person oder eingetragenen Personengesellschaft haben die Bestellung und das Ausscheiden des Geschäftsführers der Behörde unverzüglich längstens aber innerhalb eines Monats, anzuzeigen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40155946","since":"2014-01-01"} -->
@@ -446,14 +453,14 @@ language_status: "official"
 § 38. Berufsberechtigte sind berechtigt, auch andere Tätigkeiten selbständig oder unselbständig auszuüben.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40155956","since":"2014-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR40194360","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **Verschwiegenheitspflicht**
 § 39. (1) Berufsberechtigte sind zur Verschwiegenheit über die ihnen anvertrauten Angelegenheiten verpflichtet. Für diese Verschwiegenheitspflicht ist es ohne Bedeutung, ob die Kenntnis dieser Umstände und Tatsachen auch anderen Personen zugänglich ist oder nicht.
 (2) Die Verschwiegenheitspflicht der Berufsberechtigten erstreckt sich auch auf persönliche Umstände und Betriebs- oder Geschäftsgeheimnisse, die ihnen bei Durchführung erteilter Aufträge oder im Zuge eines behördlichen, nicht öffentlichen Verfahrens in Ausübung ihres Berufes als solche bekanntgeworden sind.
 (3) Hinsichtlich der Befreiung eines Berufsberechtigten zur Ablegung eines Zeugnisses, zur Einsichtgewährung in Geschäftspapiere oder zur Erteilung von Auskünften im Verwaltungs-, Abgaben-, Zivil- und Strafverfahren sind in Ansehung dessen, was dem Berufsberechtigten in Ausübung seines Bilanzbuchhaltungsberufes bekannt geworden ist, die für Wirtschaftstreuhänder geltenden Bestimmungen anzuwenden, jedoch mit der Maßgabe, dass im Abgabenverfahren vor den Finanzbehörden einem Berufsberechtigten die gleichen Rechte wie einem Rechtsanwalt zustehen.
 (4) Die Verschwiegenheitspflicht entfällt, wenn und insoweit
-- 1. Melde- und Auskunftspflichten im Rahmen der Bestimmungen der Richtlinie 91/308/EWG zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche, in der Fassung der Richtlinie 2001/97/EG, und den damit im Zusammenhang erlassenen Umsetzungsmaßnahmen bestehen oder
+- 1. Melde- und Auskunftspflichten im Rahmen der Bestimmungen Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015, S. 73 (im Folgenden: 4. Geldwäsche-RL), und den damit im Zusammenhang erlassenen Umsetzungsmaßnahmen bestehen oder
 - 2. der Auftraggeber den Berufsberechtigten ausdrücklich von dieser Pflicht entbunden hat.
 (5) Die Bestimmungen der Abs. 1 bis 4 gelten sinngemäß für die Erfüllungsgehilfen der Berufsberechtigten, Gesellschafter, Aufsichtsräte, Prokuristen.
 
@@ -481,11 +488,11 @@ language_status: "official"
 - 2. bei Nichtzustandekommen einer Vereinbarung nach der Festsetzung der Behörde in einem 65% nicht übersteigenden Anteil an der Betriebsleistung der betreuten Kanzlei.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40155958","since":"2014-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR40194361","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **Ruhen der Befugnis**
 § 41. (1) Berufsberechtigte sind berechtigt, auf ihre Befugnis zur selbständigen Ausübung ihres Bilanzbuchhaltungsberufes vorübergehend mit der Rechtsfolge zu verzichten, dass hierdurch Ruhen der Berufsbefugnis eintritt.
-(2) Der Eintritt des Ruhens ist der Behörde unverzüglich schriftlich anzuzeigen.
+(2) Der Eintritt des Ruhens ist der Behörde unverzüglich schriftlich anzuzeigen. Das Ruhen wird mit angegebenem Datum, frühestens jedoch mit dem Datum des Einlangens der Ruhenserklärung bei der Behörde wirksam.
 (3) Bilanzbuchhalter, Buchhalter und Personalverrechner sind nicht verpflichtet, während des Ruhens ihrer Berufsberechtigung die Vermögensschaden-Haftpflichtversicherung aufrecht zu halten.
 (4) Die Beendigung des Ruhens ist der Behörde unverzüglich schriftlich anzuzeigen. Der schriftlichen Anzeige auf Beendigung des Ruhens sind die Belege zum Nachweis der Erfüllung der allgemeinen Voraussetzungen gemäß § 7 Abs. 1 anzuschließen.
 (5) Die Behörde ist verpflichtet, umgehend den Eintritt und das Ende des Ruhens im Register zu veröffentlichen.
@@ -504,169 +511,304 @@ language_status: "official"
 § 42. Berufsberechtigte sind verpflichtet, der Behörde binnen einem Monat schriftlich sämtliche Änderungen, welche die Voraussetzungen für die öffentliche Bestellung oder die Anerkennung betreffen, zu melden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40155960","since":"2014-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR40194362","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **2. Abschnitt**
 **Maßnahmen zur Verhinderung der Geldwäsche und der Terrorismusfinanzierung**
-**Allgemeines**
-§ 43. (1) Die Bestimmungen dieses Abschnittes setzen für den Bereich der Bilanzbuchhaltungsberufe um:
-- 1. die 3. Geldwäsche-RL 2005/60/EG zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung ABl. Nr. L 309 vom 25.11.2009, S. 15 (im Folgenden: 3. Geldwäsche-RL) und
-- 2. die Empfehlungen der Arbeitsgruppe „Financial Action Task Force“ (FATF) auf dem Gebiet der Geldwäsche und der Terrorismusfinanzierung, insoweit diese über die 3. Geldwäsche-RL hinausgehende Anforderungen aufstellen.
-(2) Zuständige Behörde für Meldungen im Sinne dieses Abschnittes ist die Geldwäschemeldestelle (§ 4 Abs. 2 des Bundeskriminalamt-Gesetzes, BGBl. I Nr. 22/2002).
-(3) Berufsberechtigte sind verpflichtet, Sorgfaltspflichten gemäß den Bestimmungen dieses Abschnittes zu setzen:
-- 1. bei Begründung einer Geschäftsbeziehung oder
-- 2. bei Abwicklung gelegentlicher Transaktionen in Höhe von 15 000 Euro oder mehr, und zwar unabhängig davon, ob die Transaktion in einem einzigen Vorgang oder in mehreren Vorgängen, zwischen denen eine Verbindung zu bestehen scheint, getätigt wird, oder
-- 3. bei Verdacht auf Geldwäsche oder Terrorismusfinanzierung oder
-- 4. bei Zweifel an der Echtheit oder der Richtigkeit oder der Angemessenheit von Kundenidentifikationsdaten.
-(4) Von der Begründung einer Geschäftsbeziehung im Sinne dieses Abschnittes ist auszugehen, wenn über eine kostenlose Erstberatung hinaus weitere Dienste oder Aufträge erfolgen.
-(5) In den Fällen des Abs. 3 Z 3 und 4 sind die Sorgfaltspflichten ungeachtet etwaiger Ausnahmeregelungen, Befreiungen oder Schwellenwerte zu setzen.
+**Allgemeines und Begriffsbestimmungen**
+§ 43. (1) Die Bestimmungen dieses Abschnittes setzen für den Bereich der Bilanzbuchhaltungsberufe die 4. Geldwäsche-RL um.
+(2) Im Sinne dieses Abschnittes bedeutet
+- 1. „Geldwäsche“ die folgenden Handlungen, wenn sie vorsätzlich begangen werden:
+  - a) der Umtausch oder Transfer von Vermögensgegenständen in Kenntnis der Tatsache, dass diese Vermögensgegenstände aus einer kriminellen Tätigkeit stammen, zum Zwecke der Verheimlichung oder Verschleierung des illegalen Ursprungs der Vermögensgegenstände oder der Unterstützung von Personen, die an einer solchen Tätigkeit beteiligt sind, damit diese den Rechtsfolgen ihrer Tat entgehen oder
+  - b) die Verheimlichung oder Verschleierung der wahren Natur, Herkunft, Lage, Verfügung oder Bewegung von Vermögensgegenständen oder von Rechten oder Eigentum an Vermögensgegenständen in Kenntnis der Tatsache, dass diese Vermögensgegenstände aus einer kriminellen Tätigkeit oder aus der Teilnahme an einer solchen Tätigkeit stammen oder
+  - c) der Erwerb, der Besitz oder die Verwendung von Vermögensgegenständen, wenn dem Betreffenden bei der Übernahme dieser Vermögensgegenstände bekannt war, dass sie aus einer kriminellen Tätigkeit oder aus der Teilnahme an einer solchen Tätigkeit stammen oder
+  - d) die Beteiligung an einer der unter lit. a, b und c aufgeführten Handlungen, Zusammenschlüsse zur Ausführung einer solchen Handlung, Versuche einer solchen Handlung, Beihilfe, Anstiftung oder Beratung zur Ausführung einer solchen Handlung oder Erleichterung ihrer Ausführung,
+- 2. „Kriminelle Tätigkeit“ jede Form der strafbaren Beteiligung an der Begehung der folgenden Straftaten, unabhängig davon, ob ihr Tatort gemäß § 67 Abs. 2 des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974, innerhalb oder außerhalb Österreichs liegt:
+  - a) Urkundenfälschung gemäß § 223 StGB mit dem Ziel, eine terroristische Straftat gemäß § 278c StGB zu begehen oder sich an einer terroristischen Vereinigung gemäß § 278b Abs. 2 StGB zu beteiligen,
+  - b) gerichtlich strafbare Handlungen nach den §§ 27 oder 30 des Suchtmittelgesetzes (SMG), BGBl I Nr. 112/1997 und
+  - c) alle Straftaten, die mit Freiheitsstrafe von mehr als einem Jahr belegt werden können, jedoch in die Zuständigkeit der Gerichte fallende Finanzvergehen im Zusammenhang mit direkten und indirekten Steuern nach österreichischem Recht nur nach der Maßgabe, dass eine solche Freiheitsstrafe nach den §§ 33, 35 und 37 FinStrG im Fall der gewerbsmäßigen Tatbegehung oder bei Begehung als Mitglied einer Bande oder unter Gewaltanwendung (§§ 38 und 38a FinStrG) verhängt werden kann, sowie Finanzvergehen nach § 39 FinStrG.
+- 3. „Vermögensgegenstand“ Vermögenswerte aller Art, ob körperlich oder nichtkörperlich, beweglich oder unbeweglich, materiell oder immateriell, und Rechtstitel oder Urkunden in jeder — einschließlich elektronischer oder digitaler — Form, die das Eigentumsrecht oder Rechte an solchen Vermögenswerten belegen; dazu zählen auch unkörperliche Spekulationsobjekte wie Einheiten virtueller Währungen und die auf diese entfallenden Wertzuwächse, nicht aber bloße Ersparnisse wie etwa nicht eingetretene Wertverluste, Forderungsverzichte oder ersparte Aus- oder Abgaben,
+- 4. „Stammen“, dass der Täter der strafbaren Handlung den Vermögensgegenstand durch die Tat erlangt oder für ihre Begehung empfangen hat oder wenn sich in ihm der Wert des ursprünglich erlangten oder empfangenen Vermögensgegenstandes verkörpert,
+- 5. „Terrorismusfinanzierung“ die Bereitstellung oder Sammlung finanzieller Mittel, gleichviel auf welche Weise, unmittelbar oder mittelbar, mit dem Vorsatz, dass sie ganz oder teilweise dazu verwendet werden, eine der folgenden Straftaten zu begehen:
+  - a) Terroristische Vereinigung gemäß § 278b StGB,
+  - b) Terroristische Straftaten gemäß § 278c StGB,
+  - c) Terrorismusfinanzierung gemäß § 278d StGB,
+  - d) Ausbildung für terroristische Zwecke gemäß § 278e StGB,
+  - e) Anleitung zur Begehung einer terroristischen Straftat gemäß § 278f StGB,
+  - f) Schwerer Diebstahl gemäß § 128 StGB mit dem Ziel, eine terroristische Straftat gemäß § 278c StGB zu begehen,
+  - g) Erpressung gemäß § 144 StGB oder schwere Erpressung gemäß § 145 StGB mit dem Ziel, eine terroristische Straftat gemäß § 278c StGB zu begehen,
+  - h) Urkundenfälschung gemäß § 223 StGB oder Fälschung besonders geschützter Urkunden gemäß § 224 StGB mit dem Ziel, eine terroristische Straftat gemäß § 278c StGB zu begehen oder sich an einer terroristischen Vereinigung zu beteiligen gemäß § 278b Abs. 2 StGB,
+- 6. „Finanzielle Mittel“ Bar- und Buchgeld sowie Einheiten virtueller Währungen, ungeachtet der Herkunft aus legalen oder illegalen Quellen,
+- 7. „Verdacht“ einen begründeten Verdacht, die Annahme der Wahrscheinlichkeit des Vorliegens eines bestimmten Sachverhalts, die sich aufgrund der Kenntnis darauf hinweisender Tatsachen ergibt. Diese Annahme hat über eine bloße Vermutung hinauszugehen,
+- 8. „Geschäftsbeziehung“ jedes Handeln eines Berufsberechtigten in Ausübung seines Berufes für Dritte, wenn über eine kostenlose Erstberatung hinaus weitere Dienste oder Aufträge erfolgen und bei Zustandekommen des Kontakts davon ausgegangen wird, dass sie von einer gewissen Dauer sein soll,
+- 9. „Transaktion“ einen Vorgang, der auf den Übergang von Werten von der Einflusssphäre des Auftraggebers in jene einer anderen Person abzielt,
+- 10. „gelegentliche Transaktion“ Transaktion außerhalb einer Geschäftsbeziehung, die sich auf 15 000 Euro oder mehr beläuft, und zwar unabhängig davon, ob diese Transaktion in einem einzigen Vorgang oder in mehreren Vorgängen, zwischen denen eine Verbindung zu bestehen scheint, ausgeführt wird,
+- 11. „Geldwäschemeldestelle“ die Meldestelle für die Abgabe einer Geldwäscheverdachtsmeldung gemäß § 4 Abs. 2 Z 1 und 2 des Bundeskriminalamt-Gesetzes (BKA-G) BGBl I Nr. 22/2002,
+- 12. „Auftraggeber“ eine Person, die einen Berufsberechtigten rechtswirksam einen Auftrag erteilt hat und dieser Auftrag vom Berufsberechtigten verbindlich angenommen wurde,
+- 13. “Führungsebene“ Führungskräfte oder Mitarbeiter mit ausreichendem Wissen über die Risiken, die für den Berufsberechtigten in Bezug auf Geldwäsche oder Terrorismusfinanzierung bestehen, und ausreichendem Dienstalter, um Entscheidungen mit Auswirkungen auf die Risikolage treffen zu können, wobei es sich nicht in jedem Fall um ein Mitglied der gesetzlichen Vertretung des Berufsberechtigten handeln muss,
+- 14. „Politisch exponierte Person“ eine natürliche Person, die wichtige öffentliche Ämter ausübt oder ausgeübt hat; hierzu zählen insbesondere
+  - a) Staatschefs, Regierungschefs, Minister, stellvertretende Minister und Staatssekretäre,
+  - b) Parlamentsabgeordnete oder Mitglieder vergleichbarer Gesetzgebungsorgane,
+  - c) Mitglieder der Führungsgremien politischer Parteien,
+  - d) Mitglieder von obersten Gerichtshöfen, Verfassungsgerichtshöfen oder sonstigen hohen Gerichten, gegen deren Entscheidungen, von außergewöhnlichen Umständen abgesehen, kein Rechtsmittel mehr eingelegt werden kann,
+  - e) Mitglieder von Rechnungshöfen oder der Leitungsorgane von Zentralbanken,
+  - f) Botschafter, Geschäftsträger und hochrangige Offiziere der Streitkräfte,
+  - g) Mitglieder der Verwaltungs-, Leitungs- oder Aufsichtsorgane staatseigener Unternehmen und
+  - h) Direktoren, stellvertretende Direktoren und Mitglieder des Leitungsorgans oder eine vergleichbare Funktion bei internationalen Organisationen,
+  - i) Keine der unter lit. a bis h genannten öffentlichen Funktionen umfasst Funktionsträger mittleren oder niedrigeren Ranges,
+- 15. „Familienmitglieder“ insbesondere:
+  - a) den Ehepartner einer politisch exponierten Person oder eine dem Ehepartner einer politisch exponierten Person gleichgestellte Person,
+  - b) die Kinder einer politisch exponierten Person und deren Ehepartner oder dem Ehepartner gleichgestellte Personen und
+  - c) die Eltern einer politisch exponierten Person,
+- 16. „bekanntermaßen nahestehende Personen“
+  - a) natürliche Personen, die bekanntermaßen gemeinsam mit einer politisch exponierten Person wirtschaftliche Eigentümer von juristischen Personen oder Rechtsvereinbarungen sind oder sonstige enge Geschäftsbeziehungen zu einer solchen politisch exponierten Person unterhalten und
+  - b) natürliche Personen, die alleinige wirtschaftliche Eigentümer einer juristischen Person oder einer Rechtsvereinbarung sind, welche bekanntermaßen de facto zu Gunsten einer politisch exponierten Person errichtet wurde,
+- 17. „Gruppe“ eine Gruppe von Unternehmen, die aus einem Mutterunternehmen, seinen Tochterunternehmen und den Unternehmen, an denen das Mutterunternehmen oder seine Tochterunternehmen eine Beteiligung halten, besteht, sowie Unternehmen, die untereinander durch eine Beziehung im Sinne von Art. 22 der Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG des Rates, ABl. Nr. L 182 vom 29.06.2013 S. 19, zuletzt geändert durch die Richtlinie 2013/102/EU, ABl. Nr. L 334 vom 21.11.2014 S. 86, („Konzernaufstellungspflicht“) verbunden sind und
+- 18. „wirtschaftlicher Eigentümer“ ein wirtschaftlicher Eigentümer gemäß § 2 Wirtschaftliche Eigentümer Registergesetz (WiEReG), BGBl. I Nr. 136/2017, und natürliche Personen, in deren Auftrag eine Transaktion oder Tätigkeit ausgeführt wird.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40155961","since":"2014-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR40194363","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
-**Sorgfaltspflichten**
-§ 44. (1) Die Sorgfaltspflichten umfassen jedenfalls:
-- 1. die Feststellung und Überprüfung der Identität des Auftraggebers auf der Grundlage von Dokumenten, Daten und Informationen, die von einer glaubwürdigen und unabhängigen Quelle stammen, wobei die Vorlage eines aktuellen amtlichen Lichtbildausweises zur Identitätsfeststellung ausreicht,
-- 1a. bei Handeln des Auftraggebers als Vertreter eines Dritten die Überprüfung der Vertretungsbefugnis des Vertreters,
-- 2. die Identifizierungspflicht betreffend den wirtschaftlichen Eigentümer,
-- 3. die Vorlage beweiskräftiger aktueller Dokumente wie beispielsweise ein Firmenbuchauszug, wenn der Auftraggeber ein Unternehmen, eine Gesellschaft oder eine sonstige juristische Person ist, wobei jedenfalls amtliche Lichtbildausweise der vertretungsbefugten Personen der Gesellschaft in vertretungsbefugter Zusammensetzung vorzulegen sind,
-- 4. die Überprüfung der Identität des wirtschaftlichen Eigentümers unter Ergreifung risikobasierter und angemessener Maßnahmen, wobei die Maßnahmen insbesondere die Eigentums- und Kontrollstruktur des Auftraggebers verständlich machen sollen,
-- 5. die Einholung von Informationen über Zweck und angestrebte Art der Geschäftsbeziehung,
-- 6. das Ergreifen risikobasierter und angemessener Maßnahmen, um eine kontinuierliche Überwachung der Geschäftsbeziehung, einschließlich einer Überprüfung der im Verlauf der Geschäftsbeziehung abgewickelten Transaktionen, durchzuführen, um sicherzustellen, dass diese mit den Kenntnissen der über den Auftraggeber, seine Geschäftstätigkeit und sein Risikoprofil, einschließlich erforderlichenfalls der Herkunft der Geld- oder Finanzmittel, kohärent sind, und Gewähr zu leisten, dass die jeweiligen Dokumente, Daten oder Informationen stets aktualisiert werden,
-- 7. die Durchführung von Verfahren zur Feststellung, ob es sich bei dem Auftraggeber um eine politisch exponierte Person handelt und
-- 8. eine erhöhte und besondere Aufmerksamkeit insbesondere auf jenen Tätigkeiten und Transaktionen, deren Art es besonders nahe legen, dass sie mit Geldwäsche oder Terrorismusfinanzierung zusammenhängen könnten, insbesondere komplexe oder unüblich große Transaktionen sowie alle unüblichen Muster von Transaktionen ohne offensichtlichen wirtschaftlichen oder erkennbaren rechtmäßigen Zweck. In solchen Fällen ist soweit wie möglich der Hintergrund und der Zweck solcher Transaktionen zu prüfen und die Ergebnisse schriftlich aufzuzeichnen und für die zuständigen Behörden aufzubewahren.
-(2) Wirtschaftlicher Eigentümer sind die natürlichen Personen, in deren Eigentum oder unter deren Kontrolle der Auftraggeber steht, oder die natürliche Person, in deren Auftrag eine Transaktion oder Tätigkeit ausgeführt wird. Dies umfasst:
-- 1) bei Gesellschaften:
-  - a) natürliche Personen, in deren Eigentum oder unter deren Kontrolle eine Rechtsperson über das direkte oder indirekte Halten oder Kontrollieren eines Anteils von mindestens 25vH plus einer Aktie an Aktien oder Stimmrechten einschließlich Beteiligungen in Form von Inhaberaktien steht, sofern es sich nicht um eine auf einem geregelten Markt notierte Gesellschaft handelt, die dem Gemeinschaftsrecht entsprechenden Offenlegungsanforderungen bzw. gleichwertigen internationalen Standards unterliegt, oder
-  - b) natürliche Personen, die auf andere Weise die Kontrolle über die Geschäftsleitung einer Rechtsperson ausüben, oder
-- 2) bei Rechtspersonen, wie beispielsweise Stiftungen, und bei rechtsgeschäftlichen Vereinbarungen, wie beispielsweise Treuhandschaften, die Gelder verwalten oder verteilen:
-  - a) natürliche Personen – sofern die künftigen Begünstigten bereits bestimmt wurden – die Begünstigte von 25vH oder mehr des Vermögens einer Rechtsperson oder rechtsgeschäftlichen Vereinbarung sind, oder
-  - b) die Gruppe von Personen – sofern die Einzelpersonen, die Begünstigte der Rechtsperson oder rechtsgeschäftlichen Vereinbarung sind, noch nicht bestimmt wurden – in deren Interesse hauptsächlich die Rechtsperson oder rechtsgeschäftliche Vereinbarung wirksam ist oder errichtet wurde, oder
-  - c) natürliche Personen, die eine Kontrolle über 25vH oder mehr des Vermögens einer Rechtsperson oder rechtsgeschäftlichen Vereinbarung ausüben.
-(3) Der Umfang der in Abs. 1 Z 4 und 6 angeführten Sorgfaltspflichten hat auf einer dem gesamthaft erkennbaren Risiko der Geschäftsbeziehung entsprechenden Grundlage zu erfolgen. Hiebei sind Art des Auftraggebers, der Geschäftsbeziehung, der erbrachten Dienstleistung oder der Transaktion in Hinblick auf die Risiken der Geldwäsche und der Terrorismusfinanzierung in angemessener Weise zu berücksichtigen.
-(4) Eine Feststellung und Überprüfung der Identität des Auftraggebers gemäß Abs. 1 Z 1 und 2 hat vor der Begründung einer Geschäftsbeziehung oder der Abwicklung einer Transaktion zu erfolgen. Dies kann während der Begründung einer Geschäftsbeziehung abgeschlossen werden, wenn es
-- 1. zur Vermeidung einer Unterbrechung des normalen Geschäftsablaufes erforderlich ist und
-- 2. ein geringes Risiko der Geldwäsche oder der Terrorismusfinanzierung besteht. In diesem Fall sind die diesbezüglichen Verfahren unverzüglich nach dem ersten Kontakt abzuschließen.
-(5) Ist die Einhaltung der in Abs. 1 angeführten Sorgfaltspflichten nicht möglich, darf eine Geschäftsbeziehung nicht begründet bzw. eine Transaktion nicht abgewickelt werden. Bestehende Geschäftsbeziehungen sind in diesem Fall zu beenden. Zudem hat eine Meldung an die Behörde zu erfolgen.
+**Risikobasierter Ansatz**
+§ 44. (1) Berufsberechtigte sind bei Ausübung ihrer beruflichen Tätigkeit verpflichtet, die in diesem Abschnitt festgelegten Pflichten risikobasiert zu erfüllen. Risiko bedeutet in diesem Abschnitt dabei die Gefahr, dass Dienste eines Berufsberechtigten für Geldwäsche oder für Zwecke der Terrorismusfinanzierung missbraucht werden. Durch eine risikobasierte Ausgestaltung der innerorganisatorischen Maßnahmen, der Sorgfaltspflichten gegenüber Auftraggebern sowie der Meldepflichten ist diese missbräuchliche Inanspruchnahme von Diensten des Berufsberechtigten zu verhindern.
+(2) Die risikobasierte Erfüllung verlangt eine qualitative Risikobeurteilung des Berufsberechtigten. Dieser hat dabei vorliegende, für den Wirkungsbereich des Berufsberechtigten einschlägige Risikoanalysen der EU und der Republik Österreich ebenso einzubeziehen wie die in den Anhängen 1 bis 3 der 4. Geldwäsche-RL genannten Risikofaktoren, soweit sie für seine konkrete Tätigkeit einschlägig sind.
+(3) Die Dokumentation der im Rahmen der Risikobeurteilung gemäß Abs. 2 verwendeten Strategien, Kontrollen und Verfahren hat dabei Größe und Komplexität der Kanzlei, Dauer und Art der erbrachten Dienstleitungen, Person eines Auftraggebers oder wirtschaftlichen Eigentümers, Auftraggeberstruktur und Regionen, in denen der Berufsberechtigte seine Dienstleistungen erbringt, zu berücksichtigen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40155962","since":"2014-01-01"} -->
+<!-- {"label":"§ 45","id":"NOR40194364","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
-**Vereinfachte Sorgfaltspflichten**
-§ 45. Berufsberechtigte können geringere Maßnahmen als die in § 44 Abs. 1 Z 3, 4 und 5 festgelegten Pflichten in den folgenden Fällen vorbehaltlich einer Beurteilung als geringes Risiko der Geldwäsche und Terrorismusfinanzierung anwenden, wenn es sich bei dem Auftraggeber handelt um:
-- 1. ein Kredit- oder Finanzinstitut gemäß § 1 Abs. 1 und 2 des Bankwesengesetzes, BGBl. Nr. 532/1993 bzw. gemäß Art. 3 der 3. Geldwäsche-RL oder ein in einem Drittland ansässiges Kredit- oder Finanzinstitut handelt, das dort gleichwertigen Pflichten wie den in der 3. Geldwäsche-RL vorgesehenen Pflichten unterworfen ist und einer Aufsicht in Bezug auf deren Einhaltung unterliegt, oder
-- 2. eine börsennotierte Gesellschaft, deren Wertpapiere zum Handel auf einem geregelten Markt in einem oder mehreren Mitgliedstaaten zugelassen sind, oder börsennotierte Gesellschaften aus Drittländern, die gemäß einer auf Grund des § 85 Abs. 10 des Börsegesetzes 1989, BGBl. Nr. 555, durch die Finanzmarktaufsicht zu erlassenden Verordnung Offenlegungsanforderungen unterliegen, die dem Gemeinschaftsrecht entsprechen oder mit diesem vergleichbar sind, oder
-- 3. inländische Behörden oder
-- 4. Behörden oder öffentliche Einrichtungen,
-  - a) wenn diese auf der Grundlage des Vertrags über die Europäische Union, der Verträge zur Gründung der Europäischen Gemeinschaften oder des Sekundärrechts der Gemeinschaft mit öffentlichen Aufgaben betraut wurden,
-  - b) deren Identität öffentlich nachprüfbar und transparent ist und zweifelsfrei feststeht,
-  - c) deren Tätigkeiten und Rechnungslegungspraktiken transparent sind, und
-  - d) wenn diese entweder gegenüber einem Organ der Gemeinschaft oder den Behörden eines Mitgliedstaats rechenschaftspflichtig sind oder bei ihnen anderweitige Kontroll- und Gegenkontrollmechanismen zur Überprüfung ihrer Tätigkeit bestehen.
+**Sorgfaltspflichten gegenüber Auftraggebern auslösende Umstände**
+§ 45. Auftraggeberbezogene Sorgfaltspflichten sind auf risikobasierter Grundlage einzuhalten bei
+- 1. Begründung einer Geschäftsbeziehung oder
+- 2. Ausführung gelegentlicher Transaktionen oder
+- 3. Verdacht auf Geldwäsche oder Terrorismusfinanzierung, ungeachtet etwaiger Ausnahmeregelungen, Befreiungen oder Schwellenwerte oder
+- 4. Zweifel an der Richtigkeit oder Eignung erhaltener Auftraggeberidentifikationsdaten.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40182020","since":"2016-07-01","amended_by":"BGBl. I Nr. 50/2016"} -->
+<!-- {"label":"§ 46","id":"NOR40194365","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
-**Verstärkte Sorgfaltspflichten**
-§ 46. (1) Für Geschäftsbeziehungen, bei welchen ihrem Wesen nach ein erhöhtes Risiko der Geldwäsche oder der Terrorismusfinanzierung bestehen kann, sind zusätzlich zu den in den §§ 44 und 45 genannten Sorgfaltspflichten verstärkte Sorgfaltspflichten anzuwenden und die Geschäftsbeziehung einer verstärkten kontinuierlichen Überwachung zu unterziehen. Diese sind auf Grundlage einer risikoorientierten Beurteilung festzulegen. Insbesondere in den folgenden Fällen sind verstärkte Sorgfaltspflichten anzuwenden:
-- 1. War der Auftraggeber zur Feststellung der Identität nicht anwesend (Ferngeschäft), sind spezifische und angemessene Maßnahmen zu ergreifen, indem sie beispielsweise eine oder mehrere der folgenden Maßnahmen anwenden:
-  - a) Ein Auftragsschreiben wird an die angegebene Adresse des Auftraggebers mit eingeschriebener Briefsendung zugestellt. Der Auftraggeber ist aufzufordern,
-    - aa) dem rückzuübermittelnden Auftragsschreiben eine leserliche Kopie eines amtlichen Lichtbildausweises beizulegen, anhand derer die Daten des Auftraggebers überprüft werden können und
-    - bb) eine schriftliche Bestätigung einer verlässlichen Gewährspersonen über die Richtigkeit der übermittelten Kopie beizulegen. Verlässliche Gewährspersonen in diesem Sinn sind Gerichte und sonstige staatliche Behörden, Notare, Rechtsanwälte und Kreditinstitute, sofern sie nicht ihren amtlichen Wirkungsbereich, Sitz oder Wohnsitz in einem Nicht-Kooperationsstaat haben,
-  - b) anlässlich des Einleitens der Transaktion erfolgt die erste Zahlung über ein Konto, das im Namen des Auftraggebers bei einem Kreditinstitut im Sinne des § 40 Abs. 8 des Bankwesengesetzes, BGBl. Nr. 532/1993, eröffnet wurde; diesfalls müssen ihnen jedoch jedenfalls Name, Geburtsdatum und Adresse des Auftraggebers, bei juristischen Personen die Firma und der Sitz bekannt sein und ihnen Kopien von Dokumenten des Auftraggebers vorliegen, aufgrund derer die Angaben des Auftraggebers bzw. seiner vertretungsbefugten natürlichen Person glaubhaft nachvollzogen werden können. Anstelle dieser Kopien ist es ausreichend, wenn eine schriftliche Bestätigung des Kreditinstitutes vorliegt, über das die erste Zahlung abgewickelt werden soll, dass der Auftraggeber im Sinne des § 40 Abs. 1, 2, 2a und 2e des Bankwesengesetzes, BGBl. Nr. 532/1993, oder Art. 8 Abs. 1 lit. a bis c der 3. Geldwäsche-RL identifiziert wurde, oder
-  - c) die Identität wird durch eine qualifizierte elektronische Signatur gemäß Art. 3 Z 12 der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.08.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 257 vom 29.01.2015 S. 19, nachgewiesen.
-- 2. Hinsichtlich Transaktionen oder Geschäftsbeziehungen mit Bezug zu politisch exponierten Personen von anderen Mitgliedstaaten oder von Drittländern, wobei diesen Personen solche gleichzuhalten sind, die erst im Laufe der Geschäftsbeziehung politisch exponierte Personen werden, sind folgende Maßnahmen zu ergreifen:
-  - a) Einhaltung angemessener und risikobasierter Verfahren zur Bestimmung, ob es sich bei dem Auftraggeber um eine politisch exponierte Person handelt,
-  - b) Aufnahme der Geschäftsbeziehung durch den Berufsberechtigten selbst bzw. im Falle von Gesellschaften durch Berufsberechtigte in vertretungsbefugter Zusammensetzung,
-  - c) Ergreifung angemessener Maßnahmen zur Bestimmung der Herkunft – sowohl mittelbar als auch unmittelbar – des Vermögens und der Gelder, die im Rahmen der Geschäftsbeziehung oder der Transaktion eingesetzt werden,
-  - d) Unterziehen der Geschäftsbeziehung unter eine verstärkte laufende Überwachung und
-  - e) Einholung der Zustimmung der Führungsebene, bevor Geschäftsbeziehungen mit politisch exponierten Personen aufgenommen werden können.
-- 3. Politisch exponierte Personen sind diejenigen natürlichen Personen, die wichtige öffentliche Ämter ausüben und deren unmittelbare Familienmitglieder oder ihnen bekanntermaßen nahe stehende Personen; unbeschadet der im Rahmen der verstärkten Sorgfaltspflichten gegenüber Auftraggeber auf risikobezogener Grundlage getroffenen Maßnahmen sind die Berufsberechtigten jedoch nicht verpflichtet, eine Person, die seit mindestens einem Jahr keine wichtigen öffentlichen Ämter mehr ausübt, als politisch exponiert zu betrachten.
-  - a) „Wichtige öffentliche Ämter“ hiebei sind die folgenden Funktionen:
-    - aa) Staatschefs, Regierungschefs, Minister, stellvertretende Minister und Staatssekretäre;
-    - bb) Parlamentsmitglieder;
-    - cc) Mitglieder von obersten Gerichten, Verfassungsgerichten oder sonstigen hochrangigen Institutionen der Justiz, gegen deren Entscheidungen, von außergewöhnlichen Umständen abgesehen, kein Rechtsmittel eingelegt werden kann;
-    - dd) Mitglieder der Rechnungshöfe oder der Vorstände von Zentralbanken;
-    - ee) Botschafter, Geschäftsträger oder hochrangige Offiziere der Streitkräfte;
-    - ff) Mitglieder der Verwaltungs-, Leitungs- oder Aufsichtsorgane staatlicher Unternehmen.
-Sublit. aa bis ee gelten auch für Positionen auf Gemeinschaftsebene und für Positionen bei internationalen Organisationen.
-  - b) Als „unmittelbare Familienmitglieder“ gelten:
-    - aa) Ehepartner;
-    - bb) der Partner, der nach einzelstaatlichem Recht dem Ehepartner gleichgestellt ist;
-    - cc) die Kinder und deren Ehepartner oder Partner, die nach einzelstaatlichem Recht dem Ehepartner gleichgestellt sind;
-    - dd) die Eltern.
-  - c) Als „bekanntermaßen nahe stehende Personen“ gelten folgende Personen:
-    - aa) jede natürliche Person, die bekanntermaßen mit einem Inhaber eines wichtigen öffentlichen Amtes gemeinsame wirtschaftliche Eigentümerin von Rechtspersonen, wie beispielsweise Stiftungen, oder von Trusts ist oder sonstige enge Geschäftsbeziehungen zum Inhaber eines wichtigen öffentlichen Amtes unterhält;
-    - bb) jede natürliche Person, die alleinige wirtschaftliche Eigentümerin von Rechtspersonen, wie beispielsweise Stiftungen, oder von Trusts ist, die bekanntermaßen tatsächlich zum Nutzen des Inhabers eines wichtigen öffentlichen Amtes errichtet wurden.
-(2) Jenen Leistungen und Transaktionen, die die Anonymität begünstigen könnten, ist eine besondere Aufmerksamkeit zu widmen und sind in Bezug auf diese erforderlichenfalls Maßnahmen zu ergreifen.
+**Umfang der Sorgfaltspflichten gegenüber Auftraggebern**
+§ 46. Unter Berücksichtigung des risikobasierten Ansatzes umfassen die Sorgfaltspflichten gegenüber Auftraggebern:
+- 1. die Feststellung und die Überprüfung der Identität des Auftraggebers auf der Grundlage von Dokumenten, Daten oder Informationen, die von einer glaubwürdigen und unabhängigen Quelle stammen. Die Überprüfung der Auftraggeberidentität hat bei einer natürlichen Person durch die Vorlage eines aktuellen amtlichen Lichtbildausweises zu erfolgen. Der Pflicht zur Überprüfung der Auftraggeberidentität wird bei einer in einem öffentlichen Register eingetragenen juristischen Person oder Personengesellschaft dann entsprochen, wenn ein aktueller Auszug aus dem betreffenden Register sowie ein aktueller amtlicher Lichtbildausweis der vertretungsbefugten Personen dieser juristischen Person oder Personengesellschaft in vertretungsbefugter Zusammensetzung eingeholt worden ist,
+- 2. die Feststellung der Identität des wirtschaftlichen Eigentümers und die Ergreifung angemessener Maßnahmen zur Überprüfung seiner Identität. Im Falle von juristischen Personen, Trusts, Gesellschaften, Stiftungen und ähnlichen Rechtsvereinbarungen schließt dies angemessene Maßnahmen ein, um die Eigentums- und Kontrollstruktur des Auftraggebers zu verstehen,
+- 3. die Feststellung und die Überprüfung der Identität des Vertreters eines Auftraggebers sowie die Vergewisserung über das Vorliegen einer aufrechten Vertretungsbefugnis,
+- 4. die Bewertung – und gegebenenfalls Einholung – von Informationen über den Zweck und die angestrebte Art der Geschäftsbeziehung,
+- 5. die kontinuierliche Überwachung der Geschäftsbeziehung, einschließlich einer Überprüfung der im Verlauf der Geschäftsbeziehung ausgeführten Transaktionen, um sicherzustellen, dass diese mit den Kenntnissen über den Auftraggeber, seine Geschäftstätigkeit und sein Risikoprofil, einschließlich erforderlichenfalls der Herkunft der Mittel, übereinstimmen, und die Gewährleistung, dass die betreffenden Dokumente, Daten oder Informationen auf aktuellem Stand gehalten werden und
+- 6. die Einrichtung und Anwendung angemessener Risikomanagementsysteme einschließlich risikobasierter Verfahren, um feststellen zu können, ob es sich bei einem Auftraggeber oder einem wirtschaftlichen Eigentümer eines Auftraggebers um eine politisch exponierte Person handelt. Im Falle von Geschäftsbeziehungen zu politisch exponierten Personen ist die Zustimmung der Führungsebene einzuholen, bevor Geschäftsbeziehungen zu diesen Personen aufgenommen oder fortgeführt werden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40155964","since":"2014-01-01"} -->
+<!-- {"label":"§ 47","id":"NOR40194366","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
-**Erhöhtes Risiko – Nicht FATF konforme Länder**
-§ 47. (1) Der Bundesminister für Wirtschaft, Familie und Jugend hat durch Verordnung bezogen auf Arten von Kunden, Geschäftsbeziehungen oder Transaktionen weitere Fälle festlegen, bei denen ihrem Wesen nach ein erhöhtes Risiko der Geldwäsche oder Terrorismusfinanzierung besteht, insbesondere im Zusammenhang mit Staaten, in denen laut glaubwürdiger Quelle ein erhöhtes Risiko der Geldwäsche und der Terrorismusfinanzierung anzunehmen ist, und für diese den Berufsberechtigten zusätzlich zu den Pflichten dieses Abschnittes weitere angemessene Sorgfaltspflichten vorschreiben und die Berufsberechtigten verpflichten, diese Geschäftsbeziehung einer verstärkten kontinuierlichen Überwachung zu unterziehen.
-(2) Berufsberechtigte sind verpflichtet, auf Geschäftsbeziehungen und Transaktionen mit Personen aus und in Ländern, welche die FATF-Empfehlungen nur unzureichend umgesetzt haben, besonderes Augenmerk zu legen und jedenfalls die verstärkten Sorgfaltspflichten gemäß § 46 anzuwenden. Ist bei solchen Geschäftsbeziehungen oder Transaktionen kein offensichtlicher wirtschaftlicher oder erkennbarer rechtmäßiger Zweck feststellbar, haben die Berufsberechtigten soweit wie möglich den Hintergrund und den Zweck solcher Geschäftsbeziehungen und Transaktionen zu prüfen und die Ergebnisse schriftlich aufzuzeichnen. Die Aufzeichnungen sind im Sinne von § 51 für die zuständigen Behörden aufzubewahren.
+**Zeitliche Maßgaben für Sorgfaltspflichten gegenüber Auftraggebern**
+§ 47. (1) Die Überprüfung der Identität des Auftraggebers und das Ergreifen angemessener Maßnahmen zur Feststellung der Identität des wirtschaftlichen Eigentümers gemäß § 46 Z 1 und Z 2 hat vor Begründung einer Geschäftsbeziehung oder Ausführung einer Transaktion zu erfolgen.
+(2) Sofern ein geringes Risiko der Geldwäsche oder Terrorismusfinanzierung besteht, kann abweichend von Abs. 1 die Überprüfung der Identität des Auftraggebers und des wirtschaftlichen Eigentümers gemäß § 46 Z 1 und Z 2 erst während der Begründung einer Geschäftsbeziehung abgeschlossen werden, wenn dies notwendig ist, um den normalen Geschäftsablauf nicht zu unterbrechen. In diesem Fall sind die betreffenden Verfahren so bald wie möglich nach dem ersten Kontakt abzuschließen.
+(3) Die Sorgfaltspflichten gegenüber Auftraggebern sind nicht nur auf alle neuen Auftraggeber, sondern zu geeigneter Zeit auch auf die bestehenden Auftraggeber auf risikobasierter Grundlage anzuwenden. Wenn sich bei einem Auftraggeber maßgebliche Umstände ändern, sind die Sorgfaltspflichten umgehend zu erfüllen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40155965","since":"2014-01-01"} -->
+<!-- {"label":"§ 48","id":"NOR40194367","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
-**Ausführung durch Dritte**
-§ 48. (1) Hinsichtlich der in § 44 Abs. 1 Z 1 bis 3 aufgezählten Sorgfaltspflichten kann auf die Erfüllung dieser Pflichten durch Dritte zurückgegriffen werden. Die endgültige Verantwortung für die Erfüllung dieser Pflichten verbleibt jedoch bei jenem Berufsberechtigten, der auf einen oder mehrere Dritte zurückgreift.
-(2) Um auf eine Erfüllung der Sorgfaltspflichten durch Dritte zurückgreifen zu können, haben diese folgende Voraussetzungen zu erfüllen:
-- 1. Sie unterliegen einer gesetzlich anerkannten obligatorischen Registrierung ihres Berufes,
-- 2. sie sind verpflichtet, den in der 3. Gelwäsche-RL vorgeschriebenen Anforderungen zu entsprechen und
-- 3. der Berufsberechtigte erhält unverzüglich die zur Erfüllung der nach den §§ 44 bis 46 normierten Sorgfaltspflichten erforderlichen Informationen, zumindest in Form von Kopien der zugrunde liegenden Dokumente.
+**Nichterfüllbarkeit von Sorgfaltspflichten gegenüber Auftraggebern**
+§ 48. (1) Kann den Sorgfaltspflichten gegenüber Auftraggebern gemäß § 46 Z 1, Z 2 und Z 4 nicht nachgekommen werden, darf eine Geschäftsbeziehung nicht begründet oder eine Transaktion nicht ausgeführt werden. Bestehende Geschäftsbeziehungen sind in diesem Fall zu beenden. Der Berufsberechtigte hat zudem eine Verdachtsmeldung gemäß § 52a Abs. 3 an die Geldwäschemeldestelle unter Beachtung der Voraussetzungen der Meldeverpflichtungen in Erwägung zu ziehen.
+(2) Abs. 1 gilt nicht, wenn die Voraussetzung des § 52a Abs. 9 vorliegt.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40155966","since":"2014-01-01"} -->
+<!-- {"label":"§ 49","id":"NOR40194368","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
-**Meldepflichten**
-§ 49. (1) Berufsberechtigte sind verpflichtet, die Behörde von sich aus umgehend zu informieren, wenn
-- 1. sie wissen, den Verdacht oder berechtigten Grund zu der Annahme haben, dass eine versuchte, bevorstehende, laufende oder bereits erfolgte Transaktion im Zusammenhang mit Vermögensbestandteilen, die aus einer in § 165 des Strafgesetzbuches, BGBl. Nr. 60/1974, aufgezählten strafbaren Handlung unter Einbeziehung von Vermögensbestandteilen, die aus einer strafbaren Handlung des Täters selbst herrühren, steht, oder
-- 2. sie wissen, den Verdacht oder berechtigten Grund zu der Annahme haben, dass ein Vermögensbestandteil aus einer in § 165 des Strafgesetzbuches aufgezählten strafbaren Handlung unter Einbeziehung von Vermögensbestandteilen, die aus einer strafbaren Handlung des Täters selbst herrühren oder
-- 3. sie wissen, den Verdacht oder berechtigten Grund zu der Annahme haben, dass die versuchte, bevorstehende, laufende oder bereits erfolgte Transaktion oder der Vermögensbestandteil im Zusammenhang mit einer kriminellen Vereinigung gemäß § 278 des Strafgesetzbuches oder einer terroristischen Vereinigung gemäß § 278b des Strafgesetzbuches oder einer terroristischen Vereinigung gemäß § 278c des Strafgesetzbuches oder der Terrorismusfinanzierung gemäß § 278d des Strafgesetzbuches steht, oder
-- 4. ein Kunde einem Verlangen im Zusammenhang mit der Identifizierung des wirtschaftlich Berechtigten nicht entspricht.
-(2) Berufsberechtigte haben bis zur Klärung des Sachverhalts und Äußerung durch die Behörde jede weitere Abwicklung einer Transaktion oder die Durchführung von Aufträgen, von denen sie vermuten, wissen, den Verdacht haben oder den berechtigten Grund zur Annahme haben, dass sie mit einer Geldwäsche oder einer Terrorismusfinanzierung zusammenhängen oder einer solchen dienen, zu unterlassen und diesen Umstand der Behörde gemäß Abs.1 zu melden. Darüber sind in geeigneter Weise Aufzeichnungen zu erstellen und mindestens fünf Jahre nach der Prüfung aufzubewahren.
-(3) Die Berufsberechtigten sind berechtigt, von der Behörde zu verlangen, dass diese entscheidet, ob gegen die unverzügliche Durchführung von Aufträgen Bedenken bestehen. Äußert sich die zuständige Behörde bis zum Ende des folgenden Werktages nicht, so darf der Auftrag unverzüglich durchgeführt werden.
-(4) Falls der Verzicht auf die Durchführung des Geschäfts aber nicht möglich ist oder durch einen solchen Verzicht die Ermittlung des Sachverhalts oder die Sicherstellung der Vermögenswerte erschwert oder verhindert würde, so hat der Berufsberechtigte dem Bundeskriminalamt unmittelbar danach die nötige Information zu erteilen.
-(5) Die Berufsberechtigten sowie deren leitendes Personal und deren Angestellte haben der zuständigen Behörde in allen Fällen auf Verlangen Auskünfte zu erteilen, die dieser zur Verhinderung oder zur Verfolgung von Geldwäsche erforderlich scheinen. Die Übermittlung kann durch speziell vom Berufsberechtigten beauftragte Personen erfolgen. Zur Wahrnehmung dieser Aufgaben ist die zuständige Behörde ermächtigt, von natürlichen und juristischen Personen und sonstigen Einrichtungen mit Rechtspersönlichkeit die hierfür erforderlichen Daten zu ermitteln und zu verarbeiten. Die zuständige Behörde ist ferner ermächtigt, personenbezogene Daten über Auftraggeber, die sie bei Vollziehung von Bundes- oder Landesgesetzen ermittelt haben, zu verwenden und mit Stellen anderer Staaten auszutauschen, denen die Bekämpfung von Geldwäsche und Terrorismusfinanzierung obliegt.
-(6) Eine im guten Glauben erfolgte Meldung an die Behörde stellt keine Verletzung von vertraglich oder durch Rechts- oder Verwaltungsvorschriften, insbesondere der in § 39 geregelten Beschränkungen der Informationsweitergabe dar. Eine Haftung des Berufsberechtigten oder dessen leitendes Personal oder deren Angestellten kann darin nicht begründet werden.
+**Vereinfachte Sorgfaltspflichten gegenüber Auftraggebern**
+§ 49. (1) Stellt ein Berufsberechtigter im Rahmen seiner generellen Risikoüberprüfung fest, dass in bestimmten Bereichen nur ein geringeres Risiko besteht, so können für Geschäftsbeziehungen in diesen Bereichen prinzipiell vereinfachte Sorgfaltspflichten gegenüber Auftraggebern angewendet werden. Bevor die Berufsberechtigten vereinfachte Sorgfaltspflichten gegenüber Auftraggebern anwenden, vergewissern sie sich, dass die Geschäftsbeziehung oder die Transaktion tatsächlich mit einem geringeren Risiko verbunden ist.
+(2) Die Behörde hat im Rahmen der Ausübungsrichtlinie gemäß § 34 auf Grundlage folgender Risikoarten mögliche Faktoren für ein potenziell geringeres Risiko festzulegen:
+- 1. Faktoren bezüglich des Auftraggeberrisikos,
+- 2. Faktoren bezüglich des Produkt-, Dienstleistungs-, Transaktions- oder Vertriebskanalrisikos und
+- 3. Faktoren bezüglich des geografischen Risikos.
+(3) Die Behörde kann in ihrer Funktion als Aufsichtsbehörde darüber hinaus Arten von Geschäftsbeziehungen festlegen, die aufgrund des eingeschränkten Tätigkeitsumfangs und des damit verbundenen Risikos ebenfalls als Tätigkeiten mit einem geringen Geldwäscherisiko anzusehen sind.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40155967","since":"2014-01-01"} -->
+<!-- {"label":"§ 50","id":"NOR40194369","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
-**Verbot der Informationsweitergabe**
-§ 50. (1) Berufsberechtigte sowie deren leitendes Personal und deren Angestellte haben die Erstattung einer Meldung an die Behörde und alle damit im Zusammenhang stehenden Vorgänge gegenüber dem Auftraggeber und Dritten geheim zu halten.
-(2) Das Verbot gemäß Abs. 1 steht einer Informationsweitergabe an ausländische Berufsberechtigte in Mitgliedstaaten oder in Drittländern, in denen der 3. Geldwäsche-RL gleichwertige Anforderungen gelten, nicht entgegen, wenn diese in derselben Gesellschaft oder im Rahmen eines Netzwerkes tätig sind. Unter Netzwerk ist dabei eine umfassendere Struktur zu verstehen, der diese Berufsberechtigten angehören, die über gemeinsame Eigentümer oder eine gemeinsame Leitung oder über eine gemeinsame Kontrolle in Bezug auf die Einhaltung der Vorschriften zur Verhinderung der Geldwäsche und der Terrorismusfinanzierung verfügt.
-(3) Informationen dürfen ausschließlich zum Zwecke der Verhinderung der Geldwäsche und der Terrorismusfinanzierung an andere, auch ausländische, Berufsberechtigte weitergegeben werden, sofern es sich um denselben Auftraggeber und dieselbe Transaktion handelt, an der diese Berufsberechtigten beteiligt sind. Im Falle der Informationsweitergabe an einen ausländischen Berufsberechtigten darf dies nur unter der Voraussetzung erfolgen, dass dieser der 3. Geldwäsche-RL gleichwertigen Anforderungen unterliegt und dieser auch gleichwertigen Verpflichtungen in Bezug auf die berufliche Verschwiegenheitspflicht und den Schutz personenbezogener Daten unterliegt.
-(4) Das Bemühen, einen Auftraggeber davon abzuhalten, eine rechtswidrige Handlung zu begehen, gilt nicht als Informationsweitergabe im Sinne des Abs. 1.
+**Verstärkte Sorgfaltspflichten gegenüber Auftraggebern**
+§ 50. (1) In folgenden Fällen müssen die Berufsberechtigten verstärkte Sorgfaltspflichten anwenden, um die Risiken zu verstehen und angemessen beherrschen zu können:
+- 1. Bei allen ungewöhnlich großen oder komplexen Transaktionen oder ungewöhnlichen Transaktionen ohne offensichtlichen oder rechtmäßigen Zweck,
+- 2. bei natürlichen und juristischen Personen, die in Drittländern mit hohem Risiko gemäß § 51 niedergelassen sind,
+- 3. in allen von der Behörde gemäß Abs. 4 festgelegten Fällen und
+- 4. bei Transaktionen mit oder Geschäftsbeziehungen zu politisch exponierten Personen, ihren Familienangehörigen und politisch exponierten Personen bekanntermaßen nahestehenden Personen.
+(2) Derartige Auftraggeberbeziehungen sind jedenfalls einer verstärkten Überprüfung zu unterziehen. Bei komplexen oder ungewöhnlich großen Transaktionen sind insbesondere Hintergrund und Zweck mit angemessenen Mitteln zu erforschen.
+(3) Bei Transaktionen oder Geschäftsbeziehungen gemäß Abs. 1 Z 4 sind angemessene Maßnahmen zu ergreifen, um die Herkunft des Vermögens oder der im Rahmen der Transaktion verwendeten finanziellen Mittel zu bestimmen und die Geschäftsbeziehung einer verstärkten fortlaufenden Überwachung zu unterziehen. Ist eine politisch exponierte Person nicht mehr mit einem öffentlichen Amt in einem Mitgliedstaat oder Drittland oder mit einem wichtigen öffentlichen Amt bei einer internationalen Organisation betraut, so haben die Berufsberechtigten für mindestens zwölf Monate das von dieser Person weiterhin ausgehende Risiko zu berücksichtigen und so lange angemessene und risikobasierte Maßnahmen zu treffen, bis davon auszugehen ist, dass von dieser Person kein Risiko mehr ausgeht, das spezifisch für politisch exponierte Personen ist.
+(4) Die Behörde kann in ihrer Funktion als Aufsichtsbehörde darüber hinaus Arten von Geschäftsbeziehungen festlegen, die aufgrund des eingeschränkten Tätigkeitsumfangs und des damit verbundenen Risikos ebenfalls als Tätigkeiten mit einem höheren Geldwäscherisiko anzusehen sind. Dabei sind Leitlinien gemäß Art. 18 Abs. 4 der 4. Geldwäsche-RL zu beachten. Die Behörde legt im Rahmen der Ausübungsrichtlinie gemäß § 34 auf Grundlage folgender Risikoarten mögliche Faktoren für ein potenziell höheres Risiko fest:
+- 1. Faktoren bezüglich des Auftraggeberrisikos,
+- 2. Faktoren bezüglich des Produkt-, Dienstleistungs-, Transaktions- oder Vertriebskanalrisikos und
+- 3. Faktoren bezüglich des geografischen Risikos.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40155968","since":"2014-01-01"} -->
+<!-- {"label":"§ 51","id":"NOR40194370","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
-**Aufbewahrungspflichten**
-§ 51. Berufsberechtigte haben aufzubewahren:
-- 1. Unterlagen, die einer Identifizierung dienen, zumindest fünf Jahre nach dem letzten Geschäftsfall mit dem Auftraggeber und
-- 2. von sämtlichen Transaktionen und Geschäftsbeziehungen Belege und Aufzeichnungen, zumindest fünf Jahre nach deren Durchführung.
+**Erhöhtes Risiko – Nicht FATF konforme Länder**
+§ 51. Berufsberechtigte sind verpflichtet, auf Geschäftsbeziehungen und Transaktionen mit Personen aus und in Ländern, welche die international anerkannten Standards zur Prävention von Geldwäsche und Terrorismusfinanzierung nur unzureichend umgesetzt haben oder bei denen ihrem Wesen nach ein erhöhtes Risiko der Geldwäsche oder Terrorismusfinanzierung besteht, insbesondere im Zusammenhang mit Staaten, in denen laut glaubwürdiger Quelle ein erhöhtes Risiko der Geldwäsche und der Terrorismusfinanzierung anzunehmen ist, besonderes Augenmerk zu legen und jedenfalls die verstärkten Sorgfaltspflichten gemäß § 50 anzuwenden. Ist bei solchen Geschäftsbeziehungen oder Transaktionen kein offensichtlicher wirtschaftlicher oder erkennbarer rechtmäßiger Zweck feststellbar, haben die Berufsberechtigten soweit wie möglich den Hintergrund und den Zweck solcher Geschäftsbeziehungen und Transaktionen zu prüfen und die Ergebnisse schriftlich aufzuzeichnen. Für diese Aufzeichnungen gilt § 52c.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40155969","since":"2014-01-01"} -->
+<!-- {"label":"§ 52","id":"NOR40194371","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
+
+**Ausführung durch Dritte**
+§ 52. (1) Hinsichtlich der in § 46 Z 1 bis 3 aufgezählten Sorgfaltspflichten kann auf die Erfüllung dieser Pflichten durch Dritte zurückgegriffen werden. Die endgültige Verantwortung für die Erfüllung dieser Pflichten verbleibt jedoch bei jenem Berufsberechtigten, der auf einen oder mehrere Dritte zurückgreift. Der Berufsberechtigte holt die erforderlichen Informationen zur Erfüllung der nach § 46 Z 1 bis 3 normierten Sorgfaltspflichten ein und sorgt unter Anwendung angemessener Schritte dafür, dass der Dritte umgehend auf Ersuchen maßgebliche Kopien der Daten vorlegt.
+(2) Um auf eine Erfüllung der Sorgfaltspflichten durch Dritte zurückgreifen zu können, haben diese folgende Voraussetzungen zu erfüllen:
+- 1. Sie sind Verpflichtete im Sinne des Art. 2 der 4. Geldwäsche-RL und
+- 2. sie unterliegen Sorgfalts- und Aufbewahrungspflichten sowie einer Aufsicht, die der 4. Geldwäsche-RL entsprechen.
+(3) Bei Dritten, die ihren Sitz in einem Mitgliedstaat der EU haben, gelten die Voraussetzungen des Abs. 2 Z 2 als erfüllt. Personen mit Sitz in Ländern mit hohem Risiko erfüllen die Voraussetzungen nicht.
+
+## § 52a
+<!-- {"label":"§ 52a","id":"NOR40194380","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
+
+**Meldepflichten**
+§ 52a. (1) Der Berufsberechtigte hat die Geldwäschemeldestelle von sich aus mittels einer Meldung umgehend zu informieren, wenn er bei Ausübung seiner beruflichen Tätigkeit Kenntnis davon erhält oder den Verdacht hat, dass finanzielle Mittel unabhängig vom betreffenden Betrag aus kriminellen Tätigkeiten stammen oder mit Terrorismusfinanzierung in Verbindung stehen, und etwaigen Aufforderungen der Geldwäschemeldestelle zur Übermittlung zusätzlicher Auskünfte umgehend Folge leisten. Die Verdachtsmeldung ist in einem geläufigen elektronischen Format unter Verwendung der durch die Geldwäschemeldestelle festgelegten, sicheren Kommunikationskanäle zu übermitteln.
+(2) Der Berufsberechtigte hat der Geldwäschemeldestelle auf schriftliches Verlangen unmittelbar oder mittelbar alle erforderlichen Auskünfte zur Verfügung zu stellen, soweit dem nicht verfahrens- oder berufsrechtliche Verbote oder Aussageverweigerungsrechte entgegenstehen.
+(3) Der Berufsberechtigte muss in Erwägung ziehen, eine Verdachtsmeldung gemäß Abs. 1 an die Geldwäschemeldestelle zu erstatten, wenn er bei einem Auftraggeber seinen Sorgfaltspflichten in Bezug auf die Feststellung und Überprüfung der Identität des Auftraggebers, des wirtschaftlichen Eigentümers oder der Bewertung und angemessenen Informationseinholung über Zweck und angestrebte Art der Geschäftsbeziehung nicht nachkommen kann.
+(4) Berufsberechtigte dürfen Transaktionen, von denen sie wissen oder vermuten, dass sie mit finanziellen Mitteln aus kriminellen Tätigkeiten oder Terrorismusfinanzierung in Verbindung stehen, erst dann durchführen, wenn die in Abs. 1 vorgesehenen Maßnahmen abgeschlossen sind. Darüber sind in geeigneter Weise Aufzeichnungen zu erstellen und für die Dauer von fünf Jahren nach Beendigung der Geschäftsbeziehung mit den Auftraggebern oder nach dem Zeitpunkt einer gelegentlichen Transaktion aufzubewahren und vorbehaltlich anderer gesetzlicher Vorschriften dann zu löschen.
+(5) Die Abwicklung einer unter Abs. 4 fallenden Transaktion darf unter Beachtung anderer, insbesondere strafrechtlicher Rechtsvorschriften fortgeführt werden, wenn die Geldwäschemeldestelle dies ohne weitere Auflage gestattet oder die Berufsberechtigten alle besonderen Anweisungen der Geldwäschemeldestelle im Einklang mit dem österreichischen Recht befolgt haben. Die Geldwäschemeldestelle ist nicht berechtigt, Berufsberechtigten Anweisungen zu einem Verhalten zu geben, das einem strafrechtlichen Tatbestand entspricht.
+(6) Die Berufsberechtigten sind berechtigt, von der Geldwäschemeldestelle zu verlangen, dass diese entscheidet, ob gegen die unverzügliche Durchführung von Aufträgen oder Transaktionen Bedenken bestehen. Äußert sich die Geldwäschemeldestelle bis zum Ende des folgenden Werktages nicht, so darf der Auftrag unverzüglich durchgeführt werden.
+(7) Falls die Unterlassung der Abwicklung des Auftrages oder der Transaktion aber nicht möglich ist oder durch eine solche Unterlassung die Ermittlung des Sachverhalts erschwert oder verhindert würde, so hat der Berufsberechtigte der Geldwäschemeldestelle unmittelbar nach der Abwicklung die nötige Information zu erteilen.
+(8) Die Übermittlung aller Informationen nach Abs. 1, 2, 4 und 7 kann durch speziell vom Berufsberechtigten beauftragte Personen erfolgen.
+(9) Die Pflichten nach Abs. 1 bis 7 bleiben allerdings bestehen, wenn die Berufsberechtigten wissen, dass der Auftraggeber ihre Rechtsberatung bewusst für den Zweck der Geldwäsche oder Terrorismusfinanzierung in Anspruch nimmt.
+(10) Geben Berufsberechtigte, deren Angestellte oder leitendes Personal im guten Glauben Informationen gemäß den Abs. 1, 2, 4 oder 7 weiter oder wird in diesem Zusammenhang ein Auftrag nicht durchgeführt, so gilt dies nicht als Verletzung einer vertraglich oder durch Rechts- oder Verwaltungsvorschriften geregelten Beschränkung der Informationsweitergabe und zieht für den Berufsberechtigten oder sein leitendes Personal oder seine Angestellten keinerlei Haftung nach sich, und zwar auch nicht in Fällen, in denen ihnen die zugrunde liegende kriminelle Tätigkeit oder die in Verbindung stehende Terrorismusfinanzierung nicht genau bekannt war, und unabhängig davon, ob tatsächlich eine rechtswidrige Handlung begangen wurde.
+(11) Berufsberechtigte, ihr leitendes Personal, ihre Angestellten oder Vertreter, die innerhalb des Unternehmens des Berufsberechtigten, dessen Netzwerkes oder gegenüber der Geldwäschemeldestelle eine Meldung nach Abs. 1, 2, 4 oder 7 erstatten oder einen Verdacht auf Geldwäsche oder Terrorismusfinanzierung melden, haben Anspruch in ihrem Arbeitsverhältnis aufgrund einer Meldung nach Abs. 1, 2, 4 oder 7 oder der Meldung eines Verdachts auf Geldwäsche oder Terrorismusfinanzierung entsprechend den anzuwendenden arbeitsrechtlichen Bestimmungen vor Bedrohungen oder Anfeindungen und insbesondere vor nachteiligen oder diskriminierenden Maßnahmen im Beschäftigungsverhältnis geschützt zu werden.
+(12) Die Geldwäschemeldestelle ist ermächtigt anzuordnen, dass eine laufende oder bevorstehende Transaktion, die der Meldepflicht gemäß § 52a unterliegt, unterbleibt oder vorläufig aufgeschoben wird und dass Aufträge des Auftraggebers über Geldausgänge nur mit Zustimmung der Geldwäschemeldestelle durchgeführt werden dürfen. Die Geldwäschemeldestelle hat die Staatsanwaltschaft ohne unnötigen Aufschub von der Anordnung zu verständigen. Der Auftraggeber ist ebenfalls zu verständigen, wobei die Verständigung des Auftraggebers längstens für fünf Werktage aufgeschoben werden kann, wenn diese ansonsten die Verfolgung der Begünstigten einer verdächtigen Transaktion behindern könnte. Der Berufsberechtigte ist über den Aufschub der Verständigung des Auftraggebers zu informieren. Die Verständigung des Auftraggebers hat den Hinweis zu enthalten, dass er oder ein sonst Betroffener berechtigt sei, Beschwerde wegen Verletzung seiner Rechte an das zuständige Verwaltungsgericht zu erheben.
+(13) Die Geldwäschemeldestelle hat die Anordnung nach Abs. 12 aufzuheben, sobald die Voraussetzungen für die Erlassung weggefallen sind oder die Staatsanwaltschaft erklärt, dass die Voraussetzungen für eine Beschlagnahme gemäß § 109 Z 2 und § 115 Abs. 1 Z 3 StPO nicht bestehen. Die Anordnung tritt im Übrigen außer Kraft,
+- 1. wenn seit ihrer Erlassung sechs Monate vergangen sind oder
+- 2. sobald das Gericht über einen Antrag auf Beschlagnahme gemäß § 109 Z 2 und § 115 Abs. 1 Z 3 StPO rechtskräftig entschieden hat.
+(14) Zur Verhinderung oder zur Verfolgung von Geldwäscherei oder von Terrorismusfinanzierung ist die Geldwäschemeldestelle ermächtigt, die erforderlichen Daten von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit zu ermitteln und gemeinsam mit Daten, die sie in Vollziehung von Bundes- oder Landesgesetzen verarbeitet hat oder verarbeiten darf, in einer Datenanwendung zu verarbeiten, soweit diese den Betroffenenkreisen und Datenarten der Anlage 1, SA037 der Standard- und Muster-Verordnung 2004 – StMV, BGBl. II Nr. 312/2004, entsprechen. Die Daten sind zu löschen, sobald sie für die Erfüllung der Aufgaben nicht mehr benötigt werden, längstens jedoch nach fünf Jahren. Übermittlungen sind nach Maßgabe des § 4 Abs. 2 Z 1 und 2 BKA-G zulässig.
+
+## § 52b
+<!-- {"label":"§ 52b","id":"NOR40194381","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
+
+**Verbot der Informationsweitergabe**
+§ 52b. (1) Berufsberechtigte sowie deren leitendes Personal und deren Angestellte dürfen weder den betroffenen Auftraggeber noch Dritte davon in Kenntnis setzen, dass eine Übermittlung von Informationen an die Geldwäschemeldestelle gerade erfolgt, erfolgen wird oder erfolgt ist oder dass eine Analyse wegen Geldwäsche oder Terrorismusfinanzierung gerade stattfindet oder stattfinden könnte.
+(2) Das Verbot nach Abs. 1 bezieht sich nicht auf die Weitergabe von Informationen an die Geldwäschemeldestelle und die Aufsichtsbehörde gemäß § 52f Abs. 1 oder auf die Weitergabe von Informationen zu Strafverfolgungszwecken.
+(3) Das Verbot nach Abs. 1 steht einer Informationsweitergabe zwischen den Berufsberechtigten oder Einrichtungen aus Drittländern, in denen der 4. Geldwäsche-RL gleichwertige Anforderungen gelten, nicht entgegen, sofern sie ihre berufliche Tätigkeit, ob als Angestellte oder nicht, in derselben juristischen Person oder in einer umfassenderen Struktur ausüben, der die Person angehört und die gemeinsame Eigentümer oder eine gemeinsame Leitung hat oder über eine gemeinsame Kontrolle in Bezug auf die Einhaltung der einschlägigen Vorschriften verfügt.
+(4) Bei den Berufsberechtigten steht das Verbot nach Abs. 1 in Fällen, die sich auf denselben Auftraggeber oder dieselbe Transaktion beziehen und an denen zwei oder mehr Verpflichtete im Sinne der 4. Geldwäsche-RL beteiligt sind, einer Informationsweitergabe zwischen den betreffenden Verpflichteten nicht entgegen, sofern es sich bei diesen um Verpflichtete aus einem Mitgliedstaat oder um Einrichtungen in einem Drittland, in dem der 4. Geldwäsche-RL gleichwertige Anforderungen gelten, handelt und sofern sie derselben Berufskategorie im Sinne des Art. 2 Abs. 1 Z 3 der 4. Geldwäsche-RL angehören und Verpflichtungen in Bezug auf das Berufsgeheimnis und den Schutz personenbezogener Daten unterliegen.
+(5) Bemühen sich ein Berufsberechtigter, dessen leitendes Personal oder dessen Angestellte, einen Auftraggeber davon abzuhalten, eine rechtswidrige Handlung zu begehen, gilt dies nicht als Informationsweitergabe im Sinne des Abs. 1.
+(6) Berufsberechtigte haben, wenn sie Kenntnis davon erhalten, den Verdacht oder berechtigten Grund zu der Annahme haben, dass ein meldepflichtiger Sachverhalt gemäß § 52a vorliegt und sie vernünftigerweise davon ausgehen können, dass die Anwendung der Sorgfaltspflichten gegenüber Kunden die Verfolgung der Begünstigten einer verdächtigen Transaktion behindern könnte, die Anwendung der Sorgfaltspflichten gegenüber Kunden auszusetzen und haben stattdessen die Geldwäschemeldestelle umgehend mittels Verdachtsmeldung zu informieren.
+
+## § 52c
+<!-- {"label":"§ 52c","id":"NOR40194382","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
+
+**Dokumentations- und Aufbewahrungspflichten**
+§ 52c. (1) Berufsberechtigte haben zumindest fünf Jahre nach dem letzten Geschäftsfall bzw. nach der Durchführung einer Transaktion aufzubewahren:
+- 1. Unterlagen, die der Erfüllung von Sorgfaltspflichten gegenüber Auftraggebern dienen,
+- 2. Belege und Aufzeichnungen von Transaktionen,
+- 3. Unterlagen, die im Zusammenhang mit abgegebenen Verdachtsmeldungen erstellt wurden und
+- 4. Unterlagen im Zusammenhang mit der Risikoeinstufung des Auftraggebers.
+(2) Die Berufsberechtigten haben alle personenbezogenen Daten, die sie ausschließlich für die Zwecke dieses Bundesgesetzes verarbeitet haben, nach Ablauf der Aufbewahrungsfristen nach Abs. 1 zu löschen, es sei denn, Vorschriften anderer Bundesgesetze erfordern oder berechtigen zu einer längeren Aufbewahrungsfrist. Keine Löschung der Daten darf bis zur rechtskräftigen Beendigung eines anhängigen Ermittlungs-, Haupt- oder Rechtsmittelverfahrens wegen § 165, § 278a, § 278b, § 278c, § 278d oder § 278e StGB erfolgen, wenn der Berufsberechtigte davon nachweislich Kenntnis erlangt hat.
+
+## § 52d
+<!-- {"label":"§ 52d","id":"NOR40194383","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **Innerorganisatorische Maßnahmen**
-§ 52. (1) Berufsberechtigte müssen zur Verhinderung von Geldwäsche und Terrorismusfinanzierung geeignete Maßnahmen treffen. Sie haben insbesondere
+§ 52d. (1) Berufsberechtigte müssen zur Verhinderung von Geldwäsche und Terrorismusfinanzierung geeignete Maßnahmen treffen, die in einem angemessenen Verhältnis zu Art und Umfang ihrer Geschäftstätigkeit stehen. Sie haben auf risikobasierter Basis insbesondere
 - 1. angemessene und geeignete Strategien und Verfahren einzuführen für:
-  - a) Die Einhaltung der Sorgfaltspflichten gegenüber Kunden,
+  - a) Die Einhaltung der Sorgfaltspflichten gegenüber Auftraggebern, wobei auch dies Maßnahmen beinhaltet, in Bezug auf neue Produkte, Praktiken und Technologien, zum Ausgleich der damit im Zusammenhang stehenden Risiken,
   - b) Verdachtsmeldungen,
   - c) die Aufbewahrung von Aufzeichnungen,
   - d) die Risikobewertung und das Risikomanagement in Bezug auf Geschäftsbeziehungen und Transaktionen und
   - e) geeignete Kontroll- und Informationssysteme in ihren Kanzleien sowie
 - 2. das in ihrer Kanzlei befasste Personal
-  - a) mit den Bestimmungen, die der Verhinderung und der Bekämpfung der Geldwäsche und der Terrorismusfinanzierung dienen, nachweislich vertraut zu machen und
-  - b) in besonderen Fortbildungsprogrammen zu schulen.
-(2) In Gesellschaften ist ein gesetzlicher Vertreter als Beauftragter für Fragen der Geldwäsche und Terrorismusfinanzierung einzurichten. Dieser ist für die Einhaltung der Bestimmungen des Abs. 1 verantwortlich.
-(3) Bereits bei Einstellung von Personal ist dieses einer Überprüfung im Hinblick auf Geldwäsche und Terrorismusfinanzierung zu unterziehen.
+  - a) bereits bei Einstellung einer Überprüfung im Hinblick auf Geldwäsche und Terrorismusfinanzierung zu unterziehen,
+  - b) mit den Bestimmungen, die der Verhinderung und der Bekämpfung der Geldwäsche und der Terrorismusfinanzierung dienen, nachweislich vertraut zu machen und
+  - c) in besonderen Fortbildungsprogrammen zu schulen.
+(2) Berufsberechtigte haben einen besonderen Beauftragten zur Sicherstellung der Einhaltung der Bestimmungen dieses Bundesgesetzes zu bestellen, wenn dies nach Art und Umfang der Geschäftstätigkeit erforderlich ist. Die Position des besonderen Beauftragten ist so einzurichten, dass dieser lediglich dem Leitungsorgan gegenüber verantwortlich ist und dem Leitungsorgan direkt – ohne Zwischenebenen – zu berichten hat. Weiters ist ihm freier Zugang zu sämtlichen Informationen, Daten, Aufzeichnungen und Systemen, die in irgendeinem möglichen Zusammenhang mit Geldwäsche und Terrorismusfinanzierung stehen könnten, sowie ausreichende Befugnisse zur Durchsetzung der Einhaltung der Bestimmungen dieses Bundesgesetzes einzuräumen. Berufsberechtigte haben durch entsprechende organisatorische Vorkehrungen sicherzustellen, dass die Aufgaben des besonderen Beauftragten jederzeit vor Ort erfüllt werden können. Berufsberechtigte haben sicherzustellen, dass der besondere Beauftragte jederzeit über ausreichende Berufsqualifikationen, Kenntnisse und Erfahrungen verfügt (fachliche Qualifikation) und zuverlässig und integer ist (persönliche Zuverlässigkeit).
+(3) Berufsberechtigte haben, soweit angebracht, ein Mitglied des Leitungsorgans zu bestimmen, das für die Einhaltung der Bestimmungen, die der Verhinderung oder der Bekämpfung der Geldwäsche oder der Terrorismusfinanzierung dienen, zuständig ist.
+(4) Nähere Details zu den oben angeführten Pflichten kann die Behörde durch Verordnung festlegen.
+
+## § 52e
+<!-- {"label":"§ 52e","id":"NOR40194384","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
+
+**Hinweisgebersystem**
+§ 52e. (1) Bei der Behörde hat ein internetbasiertes Hinweisgebersystem zu bestehen, über welches Hinweise auf Verstöße gegen die in §§ 44 bis 52d genannten Pflichten auch anonym gemeldet werden können.
+(2) Die Behörde hat durch Verordnung festzulegen,
+- 1. wie Hinweise über das Hinweisgebersystem abgegeben werden können,
+- 2. welches Verfahren an die Abgabe eines solchen Hinweises anschließt,
+- 3. welcher Schutz vor rechtlichen und faktischen Sanktionierungen, Benachteiligungen und Diskriminierungen Hinweisgebern zukommt,
+- 4. welche Rechte dem durch einen Hinweis Beschuldigten zukommen,
+- 5. wie den notwendigen Erfordernissen des Datenschutzes in Bezug auf Hinweisgeber und Beschuldigte Rechnung zu tragen ist und
+- 6. in welchem Ausmaß aus verfahrensrechtlichen Gründen Ausnahmen von der Hinweisgebern ansonsten soweit wie möglich zu gewährenden Vertraulichkeit gegenüber ihren Arbeitgebern bestehen.
+(3) Die Behörde hat durch Verordnung festzulegen, in welchem Ausmaß Berufsberechtigte unternehmensinterne Hinweisgebersysteme einzurichten haben, über die ihre Angestellten oder Personen in einer vergleichbaren Position Verstöße gegen die in §§ 44 bis 52a genannten Pflichten anonym melden können.
+(4) Datenanwendungen gemäß Abs. 1 sind entsprechend Art. 18 Abs. 2 erster Teilstrich der Richtlinie 95/46/EG zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr, ABl. Nr. L 281 vom 23.11.1995 S. 31, von der Meldepflicht gemäß § 17 Abs. 1 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, ausgenommen. Datenanwendungen gemäß Abs. 1 erfüllen die Voraussetzungen des Art. 35 Abs. 10 für den Entfall der Datenschutz-Folgeabschätzung nach der Verordnung (EU) Nr. 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1.
+
+## § 52f
+<!-- {"label":"§ 52f","id":"NOR40194385","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
+
+**Aufsicht**
+§ 52f (1) Die Aufsicht über die Einhaltung der Bestimmungen dieses Abschnittes obliegt der Wirtschaftskammer Österreich. Die Wirtschaftskammer Österreich ist zuständige Behörde im Sinne des Art. 48 der 4. Geldwäsche-RL. Die Aufsicht umfasst die risikobasierte Prüfung der Vorkehrungen, die ein Berufsberechtigter zur Einhaltung der Bestimmungen dieses Abschnittes in seinem Betrieb getroffen hat, einschließlich einer Nachschau beim Berufsberechtigten.
+(2) Der Aufsicht nach den Bestimmungen dieses Abschnittes unterliegen alle Berufsberechtigten, die ihren Beruf selbständig im eigenen Namen und auf eigene Rechnung ausüben. Berufsberechtigte, deren Befugnis gemäß § 41 ruht, unterliegen nicht der Aufsicht.
+(3) Die der Aufsicht unterliegenden Berufsberechtigten haben der Behörde auf Verlangen alle Auskünfte zu erteilen und Unterlagen vorzulegen, die in Hinblick auf die Vorkehrungen zur Erfüllung der Sorgfaltspflichten von Bedeutung sind. Die Behörde kann, auch anlassunabhängig, prüfen, ob entsprechende Vorkehrungen zur Einhaltung der Sorgfaltspflichten nach den Bestimmungen dieses Abschnittes vorgesehen sind und eingehalten werden. Die mit der Prüfung befassten Personen sind berechtigt, die Geschäftsräume der Berufsberechtigten zu betreten. Innerhalb der üblichen Geschäftszeiten ist diesen für Zwecke einer Nachschau Zutritt zu gewähren.
+(4) Die Behörde hat die Geldwäschemeldestelle umgehend zu unterrichten, wenn sie im Rahmen von Prüfungen von Berufsberechtigten gemäß § 52g oder bei anderen Gelegenheiten Tatsachen aufdecken, die mit Geldwäsche oder Terrorismusfinanzierung zusammenhängen könnten.
+
+## § 52g
+<!-- {"label":"§ 52g","id":"NOR40194386","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
+
+**Prüfungen**
+§ 52g. (1) Die Behörde kann Prüfungen der Vorkehrungen zur Einhaltung der Bestimmungen dieses Abschnittes bei Berufsberechtigten vornehmen:
+- 1. Anlassunabhängig nach einem risikobasierten Ansatz oder
+- 2. anlassbezogen, insbesondere bei Eintritt wichtiger Ereignisse oder Entwicklungen in der Geschäftsleitung und Geschäftstätigkeit der Berufsberechtigten.
+(2) Eine Prüfung der Vorkehrungen kann erfolgen durch:
+- 1. Eine Bewertung anhand von durch den Betrieb des Berufsberechtigten zur Verfügung gestellten Unterlagen und
+- 2. eine Nachschau im Betrieb des Berufsberechtigten einschließlich einer stichprobenmäßigen Nachschau in Auftragsunterlagen.
+(3) Eine Nachschau im Betrieb eines Berufsberechtigten hat durch Experten gemäß § 52h zu erfolgen. Bei der Auswahl des für eine Nachschau zuständigen Experten sind die beruflichen Befangenheitsbestimmungen zu beachten. Wechselseitige Nachschauen sind unzulässig. Eine Nachschau ist dem Berufsberechtigten zumindest eine Woche im Vorhinein schriftlich anzukündigen. Nach erfolgter Nachschau hat der Experte einen Bericht zu erstellen und diesen mit einer abschließenden Beurteilung zu versehen. Der Bericht ist der Behörde zu übermitteln.
+(4) Die Kosten einer Prüfung gemäß Abs. 1 Z 2, insbesondere die Entlohnung des Experten gemäß § 52h Abs. 4, sind vom geprüften Berufsberechtigten zu tragen. Die Kosten einer Prüfung gemäß Abs. 1 Z 1 können dem geprüften Berufsberechtigten ganz oder teilweise übertragen werden. Nähere Bestimmungen dazu hat die Geschäftsordnung zu treffen.
+
+## § 52h
+<!-- {"label":"§ 52h","id":"NOR40194387","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
+
+**Experten**
+§ 52h. (1) Die Behörde hat eine Liste von Experten zu erstellen. Die Liste hat eine ausreichende Zahl an Experten zu enthalten, um die für die Aufsicht erforderlichen Nachschauen angemessen durchführen zu können.
+(2) Voraussetzung für die Bestellung als Experte ist der Nachweis einer einschlägigen Schulung in angemessenem Umfang auf dem Gebiet der Verhinderung der Geldwäsche und der Terrorismusfinanzierung längstens ein Jahr vor der erfolgten Bestellung.
+(3) Voraussetzung für die Bestellung einer Gesellschaft zum Experten ist die aufrechte Bestellung zumindest eines Vorstandsmitgliedes oder eines Geschäftsführers oder eines persönlich haftenden Gesellschafters als Experte.
+(4) Experten haben einen Anspruch auf Entlohnung. Diese hat sich insbesondere an den berufsüblichen Grundsätzen, der Größe des zu überprüfenden Betriebes und der dafür aufzuwendenden Zeit zu orientieren.
+
+## § 52i
+<!-- {"label":"§ 52i","id":"NOR40194388","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
+
+**Risikobasierter Ansatz der Aufsicht**
+§ 52i. (1) Prüfungen gemäß § 52g haben nach einem risikobasierten Ansatz zu erfolgen. Die Häufigkeit und Intensität der Prüfungen hat sich am jeweiligen Risikoprofil der Berufsberechtigten sowie an bestehenden Risiken von Geldwäsche und Terrorismusfinanzierung in Österreich zu orientieren. Dabei sind den Berufsberechtigten zustehende Ermessensspielräume und die auf diesen basierenden Risikobewertungen zu berücksichtigen.
+(2) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft sowie die Geldwäschemeldestelle sind verpflichtet, der Behörde die erforderlichen Informationen zu bestehenden Risiken von Geldwäsche und Terrorismusfinanzierung in Österreich zur Verfügung zu stellen und ein klares Verständnis über die vorhandenen Risiken zu vermitteln.
+(3) Die der Aufsicht nach diesem Abschnitt unterliegenden Berufsberechtigten sind verpflichtet, der Behörde auf Aufforderung die Bewertung ihres Risikos im Zusammenhang mit Geldwäsche und Terrorismusfinanzierung gemäß § 44 zu übermitteln. Eine neuerliche Bewertung hat in regelmäßigen Abständen und bei Eintritt wichtiger Ereignisse zu erfolgen. Als wichtige Ereignisse gelten insbesondere Änderungen in der Zusammensetzung der Geschäftsführung und Vertretung nach außen von Gesellschaften oder in der Geschäftstätigkeit des Berufsberechtigten.
+(4) Zur Durchführung der risikobasierten Aufsicht hat die Behörde durch Verordnung Parameter festzulegen. Die der Aufsicht unterliegenden Berufsberechtigten sind verpflichtet, der Behörde die in diesem Zusammenhang erforderlichen Informationen zur Verfügung zu stellen. Bei der Durchführung der Aufsicht auf Basis des risikobasierten Ansatzes sind von Europäischen Aufsichtsbehörden gemäß Art. 48 Abs. 10 der 4. Geldwäsche-RL veröffentlichte Leitlinien zu beachten.
+
+## § 52j
+<!-- {"label":"§ 52j","id":"NOR40194389","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
+
+**Maßnahmen**
+§ 52j. (1) (Verfassungsbestimmung) Ein Berufsberechtigter, der vorsätzlich gegen die in diesem Abschnitt festgelegten Pflichten verstößt, begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstrafe von 400 Euro bis zu 20 000 Euro zu bestrafen.
+(2) (Verfassungsbestimmung) Ein Berufsberechtigter, der schwerwiegend, wiederholt oder systematisch gegen die in §§ 45 bis 52a sowie §§ 52c und 52d festgelegten Pflichten vorsätzlich verstößt, kann, von der Behörde mit den folgenden Maßnahmen belegt werden:
+- 1. eine Aufforderung an den Berufsberechtigten, die als pflichtwidrig festgestellte Verhaltensweise einzustellen und von einer Wiederholung abzusehen,
+- 2. eine öffentliche Bekanntgabe des Berufsberechtigten und der Art des Verstoßes auf der Website der Behörde,
+- 3. eine Geldstrafe in zweifacher Höhe des infolge des Verstoßes erzielten Gewinnes, sofern sich dieser beziffern lässt, andernfalls in Höhe von zumindest 400 Euro und bis zu 1 000 000 Euro,
+- 4. ein vorübergehendes Verbot, die Geschäftsführung und Vertretung nach außen, einschließlich die Prokura, einer Bilanzbuchhaltungsgesellschaft auszuüben oder
+- 5. die Suspendierung der Berufsberechtigung gemäß § 53 Abs. 1 Z 7.
+(3) Grundlage für die Bemessung der Verwaltungsstrafe nach Abs. 1 und der Maßnahme nach Abs. 2 ist die Schuld des Berufsberechtigten. Bei der Bemessung hat die Behörde auch auf die Auswirkungen der Verwaltungsstrafe oder Maßnahme und anderer zu erwartender Folgen der Tat auf das künftige Leben des Berufsberechtigten Bedacht zu nehmen. Ebenso ist darauf Bedacht zu nehmen, welchen Strafmaßes es bedarf, um derartigen Verstößen durch andere Berufsberechtigte entgegenzuwirken. Die Behörde hat bei der Festsetzung von Art und Höhe der Verwaltungsstrafen oder Maßnahmen alle maßgeblichen Umstände zu berücksichtigen, insbesondere:
+- 1. die Schwere und die Dauer des Verstoßes,
+- 2. den Verschuldensgrad der verantwortlich gemachten Person,
+- 3. die Finanzkraft der verantwortlich gemachten Person, wie sie sich beispielsweise aus deren Gesamtumsatz oder Jahreseinkünften ableiten lässt,
+- 4. die von der verantwortlichen Person durch den Verstoß erzielten Gewinne, sofern sie sich beziffern lassen,
+- 5. die Verluste, die Dritten durch den Verstoß entstanden sind, sofern sie sich beziffern lassen,
+- 6. die Bereitwilligkeit der verantwortlichen Person mit der Behörde zusammenzuarbeiten,
+- 7. frühere Verstöße der verantwortlichen Person.
+(4) In dem in Abs. 2 genannten Fall können nach Maßgabe der Bemessung im Sinne des Abs. 3 die Maßnahmen nach Abs. 2 Z 1, 2 und 3 auch kombiniert werden. Die Maßnahmen nach Abs. 2 Z 4 oder 5 dürfen nur verhängt werden, wenn eine Maßnahme nach Abs. 2 Z 1, 2 und 3 oder eine Kombination aus den Maßnahmen nach Abs. 2 Z 1, 2 und 3 nicht ausreicht, um den Berufsberechtigten von einem weiteren Verstoß gegen die in diesem Abschnitt festgelegten Pflichten abzuhalten.
+(5) Über die nach dieser Bestimmung verhängten Verwaltungsstrafen oder Maßnahmen hat die Behörde einen Bescheid zu erlassen. Die für die Verhängung von Disziplinar- und Verwaltungsstrafen anzuwendenden Verfahrensbestimmungen bleiben unberührt.
+(6) Die Behörde hat alle nach dieser Bestimmung rechtskräftig verhängten Maßnahmen auf ihrer Website zu veröffentlichen. Die betroffene Person ist darüber vorab zu informieren. Eine Veröffentlichung der Identität oder personenbezogener Daten darf nicht unverhältnismäßig sein. Insbesondere bei Maßnahmen, die als geringfügig angesehen werden, ist bei der Bekanntmachung der Entscheidungen die Verhältnismäßigkeit zu wahren. Im Zweifel hat eine Veröffentlichung von Maßnahmen in anonymisierter Form zu erfolgen. Veröffentlichungen sind auf der Website der Behörde zumindest fünf Jahre öffentlich zugänglich zu halten.
+
+## § 52k
+<!-- {"label":"§ 52k","id":"NOR40194390","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
+
+**Strafbarkeit juristischer Personen**
+§ 52k. (1) (Verfassungsbestimmung) Die Behörde hat Geldstrafen gegen juristische Personen zu verhängen, wenn ein Verstoß gemäß § 52j Abs. 1 oder 2 zu ihren Gunsten von einer Person begangen wurde, die allein oder als Teil eines Organs der juristischen Person gehandelt hat und die aufgrund einer der folgenden Befugnisse eine Führungsposition innerhalb der juristischen Person innehat:
+- 1. Befugnis zur Vertretung der juristischen Person,
+- 2. Befugnis, Entscheidungen im Namen der juristischen Person zu treffen oder
+- 3. Kontrollbefugnis innerhalb der juristischen Person.
+(2) Juristische Personen können wegen Pflichtverletzungen gemäß § 52j Abs. 1 oder 2 auch dann verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine in Abs. 1 genannte Person die Begehung einer in § 52j Abs. 1 oder 2 genannten Pflichtverletzungen zugunsten der juristischen Person durch eine für sie tätige Person ermöglicht hat.
+(3) (Verfassungsbestimmung) Bei einem Verstoß der in Abs. 1 genannten Person gegen § 52j Abs. 1 kann gegen die juristische Person eine Geldstrafe von 400 Euro bis zu 20 000 Euro verhängt werden. Bei einem Verstoß der in Abs. 1 genannten Person gegen § 52j Abs. 2 kann eine Geldstrafe bis zur zweifachen Höhe des infolge des Verstoßes erzielten Gewinnes, sofern sich dieser beziffern lässt, andernfalls in Höhe von zumindest 400 Euro und höchstens bis zu 1 000 000 Euro festgesetzt werden. Zur Bemessung der Geldstrafe ist die Bestimmung des § 52j Abs. 3 sinngemäß heranzuziehen.
+(4) Über die nach dieser Bestimmung verhängten Verwaltungsstrafen oder Maßnahmen hat die Behörde einen Bescheid zu erlassen. Die für die Verhängung von Disziplinar- und Verwaltungsstrafen anzuwendenden Verfahrensbestimmungen bleiben unberührt.
+(5) Die Behörde kann von der Verhängung einer Geldstrafe gegen eine juristische Person absehen, wenn es sich um keinen schwerwiegenden, wiederholten oder systematischen Verstoß handelt und keine besonderen Umstände vorliegen, die einem Absehen von der Bestrafung entgegenstehen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40155970","since":"2014-01-01"} -->
+<!-- {"label":"§ 53","id":"NOR40194372","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **5. Hauptstück**
 **Suspendierung – Endigung – Verwertung**
@@ -682,9 +824,10 @@ Sublit. aa bis ee gelten auch für Positionen auf Gemeinschaftsebene und für Po
 - 3. Verhängung der Untersuchungshaft wegen des Verdachtes einer der in Z 2 lit. a bis c aufgezählten Handlungen oder
 - 4. rechtskräftiger Eröffnung eines Insolvenzverfahrens oder
 - 5. bei Nichteröffnung oder Aufhebung eines Insolvenzverfahrens mangels kostendeckenden Vermögens oder
-- 6. fehlender Vermögensschaden-Haftpflichtversicherung.
+- 6. fehlender Vermögensschaden-Haftpflichtversicherung oder
+- 7. wiederholten schwerwiegenden Verstößen gegen die Bestimmungen zur Verhinderung der Geldwäsche und der Terrorismusfinanzierung.
 (2) Von einer Suspendierung ist in den Fällen des Abs. 1 Z 2 abzusehen, wenn die ordnungsgemäße Berufsausübung nicht gefährdet ist.
-(3) Über die Suspendierung ist ein schriftlicher Bescheid zu erlassen. Der Bescheid über die Suspendierung ist dem Berufsberechtigten zu eigenen Handen zuzustellen. Im Fall des Abs. 1 Z 1 und bei Gesellschaften ist der Bescheid dem gesetzlichen Vertreter zuzustellen.
+(3) Über die Suspendierung ist ein schriftlicher Bescheid zu erlassen. Der Bescheid über die Suspendierung ist dem Berufsberechtigten zu eigenen Handen zuzustellen. Im Fall des Abs. 1 Z 1 und bei Gesellschaften ist der Bescheid dem gesetzlichen Vertreter zuzustellen. Einer Beschwerde gegen einen Bescheid, mit dem die Ausübung eines Bilanzbuchhaltungsberufes vorläufig untersagt wurde, kommt keine aufschiebende Wirkung zu.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40155971","since":"2014-01-01"} -->
@@ -744,7 +887,7 @@ Sublit. aa bis ee gelten auch für Positionen auf Gemeinschaftsebene und für Po
 § 60. Zur Fortführung der Kanzlei eines verstorbenen Berufsberechtigten gelten die Bestimmungen der §§ 41 bis 45 der Gewerbeordnung 1994, BGBl. Nr. 194, mit der Maßgabe, dass anstelle der Bezirksverwaltungsbehörde die Behörde tritt.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40155978","since":"2014-01-01"} -->
+<!-- {"label":"§ 61","id":"NOR40194373","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **6. Hauptstück**
 **Verwaltungsübertretungen**
@@ -752,11 +895,13 @@ Sublit. aa bis ee gelten auch für Positionen auf Gemeinschaftsebene und für Po
 § 61. (1) Eine mit einer Geldstrafe bis zu 20 000 Euro zu bestrafende Verwaltungsübertretung begeht, wer
 - 1. eine der in §§ 2 bis 4 angeführten Tätigkeiten selbständig ausübt oder anbietet, ohne die dafür erforderliche Berechtigung zu besitzen, oder
 - 2. der Verpflichtung zur Verschwiegenheit gemäß § 39, ohne davon entbunden zu sein, zuwiderhandelt oder
-- 4. eine in den §§ 44 bis 47 und in den §§ 50 bis 52 oder eine in der Ausübungsrichtlinie gemäß § 34 normierte Pflicht betreffend Maßnahmen zur Verhinderung von Geldwäsche und Terrorismusbekämpfung verletzt oder
+(Anm.: Z 3 wurde nicht vergeben)
+(Anm.: Z 4 aufgehoben durch Z 17, BGBl. I Nr. 135/2017)
 - 5. der Verpflichtung zur Führung der Berufsbezeichnung gemäß § 71 Abs. 3 zuwiderhandelt oder
 - 6. den Informationspflichten gemäß § 71 Abs. 4 nicht oder nicht vollständig nachkommt.
 (2) Wer es entgegen der Bestimmung des § 49 unterlässt, die Behörde umgehend zu informieren oder die erforderlichen Auskünfte zu erteilen oder Unterlagen herauszugeben, begeht eine mit einer Geldstrafe bis zu 30 000 Euro zu bestrafende Verwaltungsübertretung.
 (3) Wer die Verpflichtung zum Nachweis der Fortbildungspflicht gemäß § 33 Abs. 3 wiederholt verletzt, begeht eine mit einer Geldstrafe bis zu 5 000 Euro zu bestrafende Verwaltungsübertretung.
+(4) In Angelegenheiten des Abs. 1 und 2 sind die Bezirksverwaltungsbehörden Strafbehörden.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40155979","since":"2014-01-01"} -->
@@ -767,23 +912,25 @@ Sublit. aa bis ee gelten auch für Positionen auf Gemeinschaftsebene und für Po
 § 62. Berufsberechtigte unterliegen zusätzlich zu den Bestimmungen der Verordnung gemäß § 34 den Ausübungs- und Standesregeln gemäß § 69 der Gewerbeordnung 1994, BGBl. Nr. 194. Beruft sich ein Bilanzbuchhalter im beruflichen Verkehr gegenüber den Abgabenbehörden des Bundes fälschlich auf eine ihm erteilte Bevollmächtigung, sind die disziplinarrechtlichen Bestimmungen des 2. Teiles des Wirtschaftstreuhandberufsgesetzes, BGBl. I Nr. 158/1999, sinngemäß anzuwenden. Zuständig dafür ist die Behörde.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40155980","since":"2014-01-01"} -->
+<!-- {"label":"§ 63","id":"NOR40194374","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **3. Teil**
 **Vollzug**
 **Behörden – Verfahren – Register**
-§ 63. (1) Die in diesem Gesetz geregelten Aufgaben sind, sofern nicht anderes bestimmt ist, im übertragenen Wirkungsbereich von der Wirtschaftskammer Österreich wahrzunehmen. Bei ihrer Wahrnehmung ist der Präsident der Wirtschaftskammer Österreich Behörde im Sinne dieses Gesetzes und an die Weisungen des Bundesministers für Wirtschaft, Familie und Jugend gebunden. Der Präsident kann einen oder mehrere Mitarbeiter dazu ermächtigen, behördliche Erledigungen für ihn zu fertigen.
-(2) Die durch dieses Gesetz den Meisterprüfungsstellen zur Besorgung zugewiesenen Aufgaben sind solche des übertragenen Wirkungsbereiches der Wirtschaftskammern in den Ländern. Die Wirtschaftskammern und Meisterprüfungsstellen sind bei der Besorgung dieser Aufgaben an die Weisungen des Bundesministers für Wirtschaft, Familie und Jugend gebunden.
+§ 63. (1) Die in diesem Gesetz geregelten Aufgaben sind, sofern nicht anderes bestimmt ist, im übertragenen Wirkungsbereich von der Wirtschaftskammer Österreich wahrzunehmen. Bei ihrer Wahrnehmung ist der Präsident der Wirtschaftskammer Österreich Behörde im Sinne dieses Gesetzes und an die Weisungen des Bundesministers für Wissenschaft, Forschung und Wirtschaft gebunden. Der Präsident kann einen oder mehrere Mitarbeiter dazu ermächtigen, behördliche Erledigungen für ihn zu fertigen.
+(2) Die durch dieses Gesetz den Meisterprüfungsstellen zur Besorgung zugewiesenen Aufgaben sind solche des übertragenen Wirkungsbereiches der Wirtschaftskammern in den Ländern. Die Wirtschaftskammern und Meisterprüfungsstellen sind bei der Besorgung dieser Aufgaben an die Weisungen des Bundesministers für Wissenschaft, Forschung und Wirtschaft gebunden.
 (3) Die Behörde hat bei der Wahrnehmung ihrer Aufgaben das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, anzuwenden.
 (4) Die Behörde hat ein Register zu führen, in das natürliche Personen und andere Rechtsträger als natürliche Personen einzutragen sind. In dieses Register sind jene Daten zu erfassen, die nach § 365a und § 365b der Gewerbeordnung 1994, BGBl. Nr. 194, in die Gewerberegister einzutragen sind, soweit diese Daten zur Erfüllung der nach diesem Bundesgesetz übertragenen Aufgaben erforderlich sind. Ebenso sind sämtliche Vorgänge im Zusammenhang mit einer öffentlichen Bestellung, Ruhendmeldung, Wiederaufnahme, Suspendierung oder deren Aufhebung, Eröffnung und Schließung einer Zweigstelle, sowie jedes Erlöschen der Berufsberufsbefugnis oder sonst nach diesem Bundesgesetz geregelten Aufgabe einzutragen.
 (5) Die Behörde hat jede öffentliche Bestellung, Ruhendmeldung, Wiederaufnahme, Suspendierung oder deren Aufhebung, Eröffnung und Schließung einer Zweigstelle, sowie jedes Erlöschen der Berufsberufsbefugnis den Wirtschaftskammern sowie der Sozialversicherung der gewerblichen Wirtschaft einschließlich der mit dieser Mitteilung verbundenen Daten aus dem Register unaufgefordert und umgehend zu übermitteln, soweit dies zur Wahrnehmung der diesen Körperschaften gesetzlichen übertragenen Aufgaben eine wesentliche Voraussetzung bildet. Die Wirtschaftskammern sowie die Sozialversicherung der gewerblichen Wirtschaft sind befugt, diese Daten automationsunterstützt abzufragen.
+(6) Die Behörde hat zur Durchführung der Aufsicht gemäß § 52f einen Ausschuss einzurichten. Der Ausschuss hat aus einem Vorsitzenden, einem Stellvertreter sowie drei Mitgliedern und Ersatzmitgliedern zu bestehen. Der Ausschuss ist beschlussfähig, wenn der Vorsitzende oder sein Stellvertreter und mindestens zwei Mitglieder anwesend sind. Voraussetzungen für die Bestellung der Mitglieder dieses Ausschusses sind eine zumindest fünfjährige Tätigkeit in einem Bilanzbuchhaltungsberuf sowie der Nachweis einer einschlägigen Schulung in angemessenem Umfang auf dem Gebiet der Verhinderung der Geldwäsche und der Terrorismusfinanzierung. Nähere Bestimmungen hat eine Geschäftsordnung zu treffen.
+(7) Die Kundmachung einer von der Behörde beschlossenen Verordnung ist nur mit Zustimmung des Bundesministers für Wissenschaft, Forschung und Wirtschaft zulässig. Verordnungen der Behörde sind im Internet auf der Website der Behörde kundzumachen. Die dort kundgemachten Inhalte müssen jederzeit ohne Identitätsnachweis und gebührenfrei zugänglich sein und in ihrer kundgemachten Form vollständig und auf Dauer ermittelt werden können. Die jeweiligen Änderungen sind im Internet auf der Website der Behörde mit dem jeweiligen Kundmachungsdatum ersichtlich zu machen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40155981","since":"2014-01-01"} -->
+<!-- {"label":"§ 64","id":"NOR40194391","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **Verschwiegenheitspflicht**
 § 64. (1) Die Behörde ist verpflichtet, über persönliche Verhältnisse, Einrichtungen und Geschäfts- und Betriebsverhältnisse, die ihr in Wahrnehmung ihrer Aufgaben in der Behörde zur Kenntnis gelangen, Verschwiegenheit zu bewahren. Jede Verwertung von Geschäfts- und Betriebsgeheimnissen ist ihr untersagt.
-(2) Von der Verschwiegenheitspflicht kann auf Verlangen eines Gerichtes oder einer Behörde der Bundesminister für Wirtschaft, Familie und Jugend entbinden. Gegenüber dem Bundesminister für Wirtschaft, Familie und Jugend bestehen keine Verschwiegenheitspflichten.
+(2) Von der Verschwiegenheitspflicht kann auf Verlangen eines Gerichtes oder einer Behörde der Bundesminister für Wissenschaft, Forschung und Wirtschaft entbinden. Gegenüber dem Bundesminister für Wissenschaft, Forschung und Wirtschaft bestehen keine Verschwiegenheitspflichten.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40155982","since":"2014-01-01"} -->
@@ -823,13 +970,13 @@ Sublit. aa bis ee gelten auch für Positionen auf Gemeinschaftsebene und für Po
 § 68. Das Bilanzbuchhaltungsgesetz, BGBl. I Nr. 161/2006, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 32/2012, tritt mit 31. Dezember 2013 außer Kraft.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40155986","since":"2014-01-01"} -->
+<!-- {"label":"§ 69","id":"NOR40194375","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **Übergangsbestimmungen**
 § 69. (1) Bis 31.12.2013 anhängige Anträge auf öffentliche Bestellung bzw. Anerkennung einer Gesellschaft, sind von der Behörde nach den Vorschriften des Bilanzbuchhaltungsgesetz, BGBl. I Nr. 161/2006, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 32/2012, abzuschließen.
 (2) Im Prüfungsverfahren für Steuerberater stehende Bilanzbuchhalter sind berechtigt, diese unter den vor dem 31. Dezember 2012 geltenden rechtlichen Bestimmungen des Wirtschaftstreuhandberufsgesetzes fortzuführen.
 (3) Bereits bestandene Teilprüfungen nach dem Bilanzbuchhaltungsgesetz, BGBl. I Nr. 161/2006, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 32/2012, sind auf die Prüfungsteile der Fachprüfungen anzurechnen. Im Zweifel entscheidet die Behörde, welche Gegenstände anzurechnen sind.
-(4) Die durch die Paritätische Kommission beschlossenen ex ante Anrechnung von Prüfungen eines Ausbildungsinstituts gelten für die Dauer ihrer Anrechnung als anerkannte Prüfung gemäß § 13 Abs. 2.
+(Anm.: Abs. 4 aufgehoben durch Z 20, BGBl. I Nr. 135/2017)
 (5) Bei am 31.12.2013 bestehenden Vertragsbeziehungen der Paritätischen Kommission tritt anstelle der Paritätischen Kommission die Behörde.
 
 ## § 70
@@ -839,15 +986,15 @@ Sublit. aa bis ee gelten auch für Positionen auf Gemeinschaftsebene und für Po
 § 70. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40155988","since":"2014-01-01"} -->
+<!-- {"label":"§ 71","id":"NOR40194376","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **Dienstleistungen**
 § 71. (1) Staatsangehörige eines Mitgliedstaates der EU oder eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz sind berechtigt, vorübergehend und gelegentlich Dienstleistungen, die den Berechtigungsumfängen der Bilanzbuchhaltungsberufe gemäß den §§ 2 bis 4 zuzuordnen sind, nach Maßgabe des Abs. 2 zu erbringen.
 (2) Voraussetzungen für die Erbringung vorübergehender und gelegentlicher Dienstleistungen gemäß Abs. 1 sind:
 - 1. die Staatsangehörigkeit eines Mitgliedstaates der EU oder eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz,
 - 2. eine Niederlassung in einem anderen Mitgliedstaat der EU oder in einem Vertragsstaat des Europäischen Wirtschaftsraumes oder in der Schweiz,
-- 3. die aufrechte Berechtigung, im Niederlassungsstaat Tätigkeiten auszuüben, die den Berechtigungsumfängen der Bilanzbuchhaltungsberufe gemäß den §§ 2 bis 4 zuzuordnen sind, und sofern der Beruf im Niederlassungsstaat nicht reglementiert ist, eine mindestens zweijährige Berufsausübung während der vorangehenden zehn Jahre im Niederlassungsstaat, und
-- 4. bei Ausübung von Tätigkeiten, die ausschließlich dem Bilanzbuchhalter vorbehalten sind, eine Vermögensschaden-Haftpflichtversicherung im Sinne des § 10 in Verbindung mit § 36 Abs. 1 zweiter Satz.
+- 3. die aufrechte Berechtigung im Niederlassungsstaat Tätigkeiten auszuüben, die den Berechtigungsumfängen der Bilanzbuchhaltungsberufe gemäß den §§ 2 bis 4 zuzuordnen sind, und sofern der Beruf im Niederlassungsstaat nicht reglementiert ist, eine mindestens einjährige Berufsausübung während der vorangehenden zehn Jahre im Niederlassungsstaat, und
+- 4. bei Ausübung von Tätigkeiten, die ausschließlich dem Bilanzbuchhalter, Buchhalter oder Personalverrechner vorbehalten sind, eine Vermögensschaden-Haftpflichtversicherung im Sinne des § 10 in Verbindung mit § 36 Abs. 1 zweiter Satz.
 (3) Die Dienstleistungen gemäß Abs. 1 sind unter der Berufsbezeichnung des Niederlassungsstaates des Dienstleisters zu erbringen. Die Berufsbezeichnung ist in der Amtssprache des Niederlassungsstaates so zu führen, dass keine Verwechslungen mit den in diesem Bundesgesetz angeführten Berufsbezeichnungen möglich sind.
 (4) Der Dienstleister ist verpflichtet, den Dienstleistungsempfänger spätestens bei Vertragsabschluss nachweislich zu informieren über:
 - 1. das Register, in dem er eingetragen ist, sowie die Nummer der Eintragung oder gleichwertige, der Identifikation dienende Angaben aus diesem Register,
@@ -858,7 +1005,7 @@ Sublit. aa bis ee gelten auch für Positionen auf Gemeinschaftsebene und für Po
 - 6. Einzelheiten zu seinem Versicherungsschutz in Bezug auf die Vermögensschaden-Haftpflichtversicherung.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40155989","since":"2014-01-01"} -->
+<!-- {"label":"§ 72","id":"NOR40194377","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **Niederlassung**
 § 72. (1) Staatsangehörige eines Mitgliedstaates der EU oder eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz sind nach Maßgabe des Abs. 2 berechtigt, sich auf dem Gebiet der Republik Österreich zur Ausübung eines Bilanzbuchhaltungsberufes niederzulassen.
@@ -878,39 +1025,50 @@ Sublit. aa bis ee gelten auch für Positionen auf Gemeinschaftsebene und für Po
 (6) Die Inhalte und die Dauer des Anpassungslehrganges sind durch die Behörde entsprechend den Erfordernissen im Einzelfall zu bestimmen. Der Anpassungslehrgang hat bei einem Berufsberechtigten mit einer der vom Niederlassungswerber angestrebten Berufsberechtigung zu erfolgen. Nach Ablauf der festgelegten Dauer des Anpassungslehrganges unterliegen die in diesem Zusammenhang erbrachten Leistungen des Niederlassungswerbers der Bewertung durch den Berufsberechtigten.
 (7) Die Eignungsprüfung für Bilanzbuchhalter umfasst folgende Sachgebiete im Sinne des Art. 3 Abs. 1 lit. h der Richtlinie 2005/36/EG:
 - 1. die schriftliche Ausarbeitung einer Klausurarbeit gemäß § 15 Abs. 4 in Verbindung mit § 15 Abs. 5 und
-- 2. die mündliche Beantwortung von Prüfungsfragen aus den Gegenständen gemäß § 16 Z 1, 3, 4, 6 und 8.
+- 2. die mündliche Beantwortung von Prüfungsfragen aus den Gegenständen gemäß § 16 Z 1, 3, 4 und 8.
 (8) Die Eignungsprüfung für Buchhalter umfasst die mündliche Beantwortung von Prüfungsfragen aus den Gegenständen gemäß § 19 Z 1, 3 und 4 (Sachgebiete im Sinne des Art. 3 Abs. 1 lit. h der Richtlinie 2005/36/EG).
 (9) Die Eignungsprüfung für Personalverrechner umfasst folgende Sachgebiete im Sinne des Art. 3 Abs. 1 lit. h der Richtlinie 2005/36/EG:
 - 1. die schriftliche Ausarbeitung einer Klausurarbeit gemäß § 21 Abs. 2 in Verbindung mit § 21 Abs. 3 und
 - 2. die mündliche Beantwortung von Prüfungsfragen aus den Gegenständen gemäß § 22 Z 1, 2 und 4.
 (10) Für das Prüfungsverfahren betreffend die Ablegung von Eignungsprüfungen gilt die Bestimmung des § 23.
 (11) Die Behörde hat dem Niederlassungswerber binnen eines Monats den Empfang der Unterlagen mitzuteilen und ihm gegebenenfalls einen Verbesserungsauftrag zu erteilen. Die Behörde ist verpflichtet, über den Antrag ohne unnötigen Aufschub, spätestens aber drei Monate nach Einreichung der vollständigen Unterlagen des Niederlassungswerbers zu entscheiden.
-(12) Für Familienangehörige von Staatsangehörigen eines Mitgliedstaates der EU oder eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz, die das Recht auf Aufenthalt oder das Recht auf Daueraufenthalt in einem Mitgliedstaat genießen, gelten die Abs. 1 bis 11 ungeachtet ihrer Staatsangehörigkeit.
+(12) Für Familienangehörige von Staatsangehörigen eines Mitgliedstaates der EU oder eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz, die das Recht auf Aufenthalt oder das Recht auf Daueraufenthalt in einem Mitgliedstaat genießen, gelten die Abs. 1 bis 11 und die Abs. 14 und 15 ungeachtet ihrer Staatsangehörigkeit.
 (13) Im Sinne des Abs. 12 bezeichnet der Ausdruck „Familienangehöriger“
 - 1. den Ehegatten,
 - 2. den Lebenspartner, mit dem der Unionsbürger auf der Grundlage der Rechtsvorschriften eines Mitgliedstaats eine eingetragene Partnerschaft eingegangen ist, sofern nach den Rechtsvorschriften des Aufnahmemitgliedstaats die eingetragene Partnerschaft der Ehe gleichgestellt ist und die in den einschlägigen Rechtsvorschriften des Aufnahmemitgliedstaats vorgesehenen Bedingungen erfüllt sind,
 - 3. die Verwandten in gerader absteigender Linie des Unionsbürgers und des Ehegatten oder des Lebenspartners gemäß Z 2, die das 21. Lebensjahr noch nicht vollendet haben oder denen von diesen Unterhalt gewährt wird und
 - 4. die Verwandten in gerader aufsteigender Linie des Unionsbürgers und des Ehegatten oder des Lebenspartners gemäß Z 2, denen von diesem Unterhalt gewährt wird.
+(14) Die Behörde hat auf entsprechenden Antrag im Einzelfall Personen, die in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft einen Qualifikationsnachweis für eine berufliche Tätigkeit im Rahmen der Bilanzbuchhaltungsberufe erworben haben und in diesem Staat ohne Einschränkung zur Ausübung der beruflichen Tätigkeit qualifiziert sind unter Berücksichtigung, ob diese berufliche Tätigkeit im anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft eigenständig ausgeübt werden kann, einen partiellen Zugang zur entsprechenden berufliche Tätigkeit im Rahmen der Bilanzbuchhaltungsberufe zu gewähren, wenn
+- 1. die Unterschiede zwischen der rechtmäßig ausgeübten Berufstätigkeit im Herkunftsmitgliedstaat und dem reglementierten Beruf nach diesem Bundesgesetz so groß sind, dass die Anwendung von Ausgleichsmaßnahmen der Anforderung an den Antragsteller gleichkäme, das vollständige Ausbildungsprogramm in Österreich zu durchlaufen, um Zugang zum gesamten reglementierten Beruf nach diesem Bundesgesetz in Österreich zu erlangen,
+- 2. die von der erworbenen Qualifikation umfassten Tätigkeiten sich objektiv von anderen unter den reglementierten Beruf nach diesem Bundesgesetz fallenden Tätigkeiten trennen lassen und
+- 3. dem partiellen Zugang keine zwingenden Gründe des Allgemeininteresses entgegenstehen.
+(15) Personen, denen gemäß Abs. 11 ein partieller Zugang gewährt wurde, haben
+- 1. ihren Beruf unter der Berufsbezeichnung ihres Herkunftsmitgliedstaats sowie erforderlichenfalls zusätzlich unter der im Anerkennungsbescheid festgelegten deutschsprachigen Bezeichnung auszuüben und
+- 2. die Empfänger der Dienstleistung eindeutig über den Umfang ihrer beruflichen Tätigkeit zu informieren.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40155990","since":"2014-01-01"} -->
+<!-- {"label":"§ 73","id":"NOR40194378","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **Europäische Verwaltungszusammenarbeit**
-§ 73. (1) Die Behörde hat mit den zuständigen Behörden der anderen Mitgliedstaaten der EU oder eines Vertragsstaates des EWR und der Schweizerischen Eidgenossenschaft zur Anwendung der Richtlinie 2005/36/EG eng zusammenzuarbeiten und diesen Behörden Amtshilfe zu leisten. Die Vertraulichkeit der ausgetauschten Informationen ist sicherzustellen.
+§ 73. (1) Die Behörde hat mit den zuständigen Behörden der anderen Mitgliedstaaten der EU oder eines Vertragsstaates des EWR oder der Schweizerischen Eidgenossenschaft zur Anwendung folgender Richtlinien eng zusammenzuarbeiten und diesen Behörden Amtshilfe zu leisten:
+- 1. der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen (im Folgenden: Berufsqualifikationsanerkennungs-RL), ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch den Delegierten Beschluss (EU) 2016/790, ABl. Nr. L 134 vom 24.05.2016 S. 135 und
+- 2. der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36.
 (2) Die Verpflichtungen nach Abs. 1 umfassen insbesondere den Austausch folgender Informationen betreffend diesem Gesetz unterliegende Personen:
-- 1. Informationen über disziplinarische oder strafrechtliche Sanktionen oder sonstige schwerwiegende genau bestimmte Sachverhalte, die sich auf die ausgeübten Tätigkeiten auswirken könnten, vorliegen sowie
+- 1. Informationen über disziplinarische oder strafrechtliche Sanktionen oder sonstige schwerwiegende genau bestimmte Sachverhalte, die sich auf die ausgeübten Tätigkeiten auswirken könnten, sowie
 - 2. betreffend die Erbringung einer Dienstleistung
   - a) alle Informationen über die Rechtmäßigkeit der Niederlassung und die gute Führung des Dienstleisters,
   - b) alle Informationen, die im Falle von Beschwerden eines Dienstleistungsempfängers gegen einen Dienstleister für ein ordnungsgemäßes Beschwerdeverfahren erforderlich sind, wobei der Dienstleistungsempfänger über das Beschwerdeergebnis zu unterrichten ist und
   - c) Informationen darüber, dass keine berufsbezogenen disziplinarischen oder strafrechtlichen Sanktionen vorliegen.
-(3) Die Behörden haben die gemäß Abs. 1 und Abs. 2 mitzuteilenden Sachverhalte angemessen zu prüfen und den Aufnahmemitgliedstaat über gezogene Konsequenzen zu informieren.
+(3) Die Behörde hat im Rahmen der Europäischen Verwaltungszusammenarbeit das Internal Market Information System (IMI) entsprechend der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 200/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Verordnung (EU) 2016/1628, ABl. Nr. L 252 vom 16.09.2016 S. 53, zu verwenden.
+(4) Die Behörde hat die zuständigen Behörden der anderen Mitgliedstaaten der EU und Vertragsstaaten des EWR nach den Bestimmungen des Art. 56a der Berufsqualifikationsanerkennungs-RL im Wege des IMI binnen drei Tagen nach Rechtskraft einer entsprechenden gerichtlichen Feststellung über die Identität des Niederlassungswerbers zu informieren, sofern dieser im Rahmen eines Verfahrens gemäß § 7 gefälschte Berufsqualifikationsnachweise angeschlossen hat. Die Behörde hat den Niederlassungswerber zeitgleich mit der Vorwarnung schriftlich über die Vorwarnung zu informieren. Der Niederlassungswerber kann eine Überprüfung der Rechtmäßigkeit der Vorwarnung in einem bescheidmäßig zu erledigenden Verfahren bei der Behörde beantragen. Die Behörde hat die Vorwarnung im Wege des IMI unverzüglich richtig zu stellen oder zurückzuziehen, wenn im Rahmen der Überprüfung die Rechtswidrigkeit der Vorwarnung festgestellt wird.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40155991","since":"2014-01-01"} -->
+<!-- {"label":"§ 74","id":"NOR40194379","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
 
 **Vollziehung**
-§ 74. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft, Familie und Jugend betraut.
+§ 74. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft betraut.
 (2) Mit der Vollziehung des § 49 Abs. 5, 3. und 4. Satz ist der Bundesminister für Inneres betraut.
+(3) (Verfassungsbestimmung) Mit der Vollziehung des § 52j Abs. 1 und § 52k Abs. 1 und 3 ist die Bundesregierung betraut.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195156","since":"2017-07-27"} -->
