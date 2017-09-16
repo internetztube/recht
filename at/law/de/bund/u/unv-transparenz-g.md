@@ -147,6 +147,11 @@ Bei Aufnahme einer der in den Z 1 bis 3 genannten Tätigkeiten nach erfolgtem Ei
 (Anm.: Abs. 2 durch Art. 2 § 2 Abs. 2 Z 17, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (3) § 11 ist nicht anzuwenden, soweit ein Anrechnungsbetrag nach § 13 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997, oder ein Überweisungsbetrag gemäß § 49h Abs. 3 des Bezügegesetzes, BGBl. Nr. 273/1972, oder entsprechender landesgesetzlicher Regelungen zu leisten ist.
 
+## § 14
+<!-- {"label":"§ 14","id":"NOR40196830","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+§ 14. (Verfassungsbestimmung) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 tritt mit 1. Jänner 2019 in Kraft.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40140818","since":"2013-01-01"} -->
 
