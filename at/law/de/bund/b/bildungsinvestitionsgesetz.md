@@ -151,7 +151,8 @@ den Schulerhaltern bereitgestellt.
 § 12. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Bildung, im Hinblick auf die §§ 2 bis 4 im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen, betraut.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40190321","since":"2017-09-01"} -->
+<!-- {"label":"§ 13","id":"NOR40197241","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Inkrafttreten**
-§ 13. Dieses Bundesgesetz tritt mit 1. September 2017 in Kraft.
+§ 13. (1) Dieses Bundesgesetz tritt mit 1. September 2017 in Kraft.
+(2) § 4a samt Überschrift in der Fassung des Bildungsreformgesetzes 2017, BGBl. I Nr. 138/2017, tritt mit 1. Jänner 2019 in Kraft.
