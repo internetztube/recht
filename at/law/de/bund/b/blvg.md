@@ -268,7 +268,7 @@ erbracht werden, in die Lehrverpflichtung eingerechnet werden, hat der zuständi
 (3) Zeiten einer Ermäßigung der Lehrverpflichtung nach § 8 Abs. 8 in der bis zum 30. Juni 1997 geltenden Fassung sind auf die Höchstdauer der Herabsetzung der Wochendienstzeit nach § 50a Abs. 3 BDG 1979 nicht anzurechnen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40159113","since":"2013-12-28","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40197103","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 § 15. (1) Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft.
 (2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
@@ -334,6 +334,9 @@ mit 1. September 1996.
 (27) § 3 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2012 tritt mit 1. Oktober 2010 in Kraft. § 1 Abs. 1, § 2 Abs. 9, 12 und 13, die Aufhebung des bisherigen § 3 Abs. 7 und die Neubezeichnung des bisherigen § 3 Abs. 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2012 treten mit 1. September 2013 in Kraft; gleichzeitig tritt § 2 Abs. 3 außer Kraft.
 (28) § 3 Abs. 8 und 11 sowie der Entfall des § 3 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2012 treten mit 1. September 2013 in Kraft.
 (29) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 tritt mit 1. September 2015 in Kraft.
+(30) In der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 treten in Kraft:
+- 1. § 2a, § 3 Abs. 3b sowie § 9 Abs. 1a bis 1d mit 1. September 2018 und
+- 2. § 7 Abs. 2 Z 1 und Z 2 mit 1. Jänner 2019.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12108344","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
