@@ -818,9 +818,9 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (4) Soweit es zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist, dürfen die Abgabenbehörden Daten automationsunterstützt verarbeiten, die ihnen im Rahmen ihrer Zuständigkeit entweder aufgrund gesetzlicher Verpflichtungen oder freiwillig überlassen oder sonst bei Vollziehung von Abgabenvorschriften und der Wahrnehmung ihrer Aufgaben gewonnen werden. Die Verarbeitung von personenbezogenen Daten ist nach dem Grundsatz der Verhältnismäßigkeit nur dann erlaubt, wenn sie zur Verhinderung und zur Aufklärung abgabenrechtlicher Gesetzesverletzungen geeignet, erforderlich und angemessen ist.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR12043888","since":"1962-01-01"} -->
+<!-- {"label":"§ 115","id":"NOR40196812","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->
 
-§ 115. (1) Die Abgabenbehörden haben die abgabepflichtigen Fälle zu erforschen und von Amts wegen die tatsächlichen und rechtlichen Verhältnisse zu ermitteln die für die Abgabepflicht und die Erhebung der Abgaben wesentlich sind.
+§ 115. (1) Die Abgabenbehörden haben die abgabepflichtigen Fälle zu erforschen und von Amts wegen die tatsächlichen und rechtlichen Verhältnisse zu ermitteln die für die Abgabepflicht und die Erhebung der Abgaben wesentlich sind. Diese Verpflichtung wird durch eine erhöhte Mitwirkungspflicht des Abgabepflichtigen, wie beispielsweise bei Auslandssachverhalten, eingeschränkt.
 (2) Den Parteien ist Gelegenheit zur Geltendmachung ihrer Rechte und rechtlichen Interessen zu geben.
 (3) Die Abgabenbehörden haben Angaben der Abgabepflichtigen und amtsbekannte Umstände auch zugunsten der Abgabepflichtigen zu prüfen und zu würdigen.
 (4) Solange die Abgabenbehörde nicht entschieden hat, hat sie auch die nach Ablauf einer Frist vorgebrachten Angaben über tatsächliche oder rechtliche Verhältnisse zu prüfen und zu würdigen.
@@ -2873,6 +2873,17 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 <!-- {"label":"§ 324","id":"NOR40032057","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
 
 § 324. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen, und hinsichtlich der §§ 82, 158 Abs. 3, 160, 229 und 233 im Einvernehmen mit dem Bundesministerium für Justiz betraut.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40196813","since":"2017-09-16"} -->
+
+**Artikel 1**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 136/2017, zu § 115, BGBl. Nr. 194/1961)**
+Durch dieses Bundesgesetz werden
+- 1. Art. 30 und 31 der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015 S. 73, und
+- 2. Art. 1 der Richtlinie (EU) 2016/2258 zur Änderung der Richtlinie 2011/16/EU bezüglich des Zugangs von Steuerbehörden zu Informationen zur Bekämpfung der Geldwäsche, ABl. Nr. L 342 vom 16.12.2016 S. 1 im Hinblick auf den Zugang der Abgabenbehörden zu den Mechanismen, Verfahren, Dokumenten und Informationen gemäß Art. 30 und 31 der Richtlinie (EU) 2015/849
+umgesetzt.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160607","since":"1989-12-30"} -->
