@@ -50,14 +50,14 @@ Sonstige Bezüge gemäß § 67 Abs. 1 EStG 1972 in der Höhe bis zu 8 500 S sowi
 - 4. Flüchtlinge im Sinne des Artikels 1 des Abkommens über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955.
 
 ## Art. 2 § 1b
-<!-- {"label":"Art. 2 § 1b","id":"NOR40153545","since":"2013-09-01","amended_by":"BGBl. I Nr. 154/2013"} -->
+<!-- {"label":"Art. 2 § 1b","id":"NOR40197035","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Begriffsbestimmungen**
 § 1b. (1) Als Polytechnische Schulen, Sonderschulen, mittlere Schulen und höhere Schulen im Sinne dieses Bundesgesetzes gelten
 - 1. die entsprechenden öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen einer im Schulorganisationsgesetz, BGBl. Nr. 242/1962, oder im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, geregelten Schulart einschließlich der Sonderformen der mittleren und höheren Schulen,
 - 2. die öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten land- und forstwirtschaftlichen Fachschulen im Sinne des Art. 14a Abs. 2 lit. c des Bundes-Verfassungsgesetzes und des Bundesgesetzes betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen, BGBl. Nr. 320/1975,
 - 3. die Forstfachschulen im Sinne des Forstgesetzes 1975, BGBl. Nr. 440,
-- 4. die öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen im Sinne des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern, BGBl. Nr. 140/1974,
+- 4. die öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen im Sinne des Bundesgesetzes über Schulen zur Ausbildung von Bewegungserziehern und Sportlehrern, BGBl. Nr. 140/1974,
 - 5. die den mittleren und höheren Schulen vergleichbaren mit dem Öffentlichkeitsrecht ausgestatteten Privatschulen mit Organisationsstatut (§ 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962),
 jeweils unter der Voraussetzung, dass sie entweder in einem Unterrichtsjahr mindestens acht Monate mit mindestens 30 Wochenstunden oder in mehreren Unterrichtsjahren insgesamt mindestens 1 200 Unterrichtsstunden, hievon in jedem vollen Unterrichtsjahr jedoch mindestens 500 Unterrichtsstunden, in den Pflichtgegenständen umfassen.
 (2) Wenn für eine Privatschule
@@ -384,16 +384,16 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 - 2. Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG, 90/365/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004, S 77, in der Fassung der Berichtigung ABl. Nr. L 229 vom 29.06.2004, S. 35.
 
 ## Art. 2 § 25
-<!-- {"label":"Art. 2 § 25","id":"NOR40141395","since":"2013-01-01","amended_by":"BGBl. I Nr. 89/2012"} -->
+<!-- {"label":"Art. 2 § 25","id":"NOR40197037","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 § 25. Mit der Vollziehung sind betraut:
 - 1. des § 1 Abs. 2 und des § 21 Abs. 6 erster Satz der Bundesminister für Justiz,
 - 2. des § 15 Abs. 5, des § 21 Abs. 6 zweiter Satz und des § 22 der Bundesminister für Finanzen,
-- 3. hinsichtlich der Schulen für medizinische Assistenzberufe der Bundesminister für Gesundheit und
-- 4. im übrigen der Bundesminister für Unterricht, Kunst und Kultur.
+- 3. hinsichtlich der Schulen für medizinische Assistenzberufe der Bundesminister für Gesundheit und Frauen und
+- 4. im übrigen der Bundesminister für Bildung.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR40173384","since":"2015-08-14","amended_by":"BGBl. I Nr. 104/2015"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40197038","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 § 26. (1) § 1 Abs. 7, § 3 Abs. 2, § 8 Abs. 2, § 11 Abs. 1, § 12 Abs. 9 und 11, § 13, § 16 Abs. 2, § 18 Abs. 2 sowie § 25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 186/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *) in Kraft.
 (2) § 1 Abs. 7, § 3, § 4 Abs. 2, § 5 Z 2, § 6, § 9 Abs. 1, § 10, § 11 Abs. 2, § 12 Abs. 2 bis 6 und 8 bis 10, § 18 Abs. 2 und 3 sowie § 24a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 640/1994 treten mit 1. September 1994 in Kraft.
@@ -428,6 +428,9 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 (16) Der Einleitungssatz zu § 13 sowie § 13 Z 2, 3 und 4, § 14 Abs. 3 sowie § 16 Abs. 2 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2013 treten mit 1. Jänner 2014 in Kraft. Gleichzeitig tritt § 16 Abs. 4 außer Kraft.
 (17) § 1b Abs. 1, § 2 samt Überschrift, § 3 Abs. 6, § 10 Abs. 6, § 11 Abs. 1, § 12 Abs. 5 Z 1, § 12 Abs. 9, § 14 Abs. 3 und 6, § 15 Abs. 5 bis 10, § 16 Abs. 3 und 8 sowie § 17 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2013 treten mit 1. September 2013 in Kraft. Gleichzeitig treten § 1b Abs. 4 letzter Satz, § 8 und § 12 Abs. 4 außer Kraft.
 (18) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2015 tritt mit 1. September 2015 in Kraft. Gleichzeitig tritt § 3 Abs. 1a außer Kraft.
+(19) Für das Inkrafttreten der durch das Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, geänderten oder eingefügten Bestimmungen gilt Folgendes:
+- 1. § 1b Abs. 1 Z 4 sowie § 25 Z 3 und 4 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 13 Z 1 und 4 tritt mit 1. Jänner 2019 in Kraft.
 _____________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
