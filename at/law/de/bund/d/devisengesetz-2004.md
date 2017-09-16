@@ -84,7 +84,7 @@ juristische Personen, Personengesellschaften des Handelsrechts und Erwerbsgesell
 (4) Der Bundesminister für Finanzen ist im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten ermächtigt, die Oesterreichische Nationalbank durch Verordnung zu ermächtigen, die in Vollziehung der §§ 4 und 5 erhobenen personenbezogenen Daten auch an bestimmte internationale Organisationen zu übermitteln, soweit dies zur Erfüllung der völkerrechtlichen Verpflichtungen Österreichs erforderlich ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40118636","since":"2010-07-01","amended_by":"BGBl. I Nr. 36/2010"} -->
+<!-- {"label":"§ 6","id":"NOR40196811","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->
 
 **Zahlungsbilanz**
 § 6. (1) Die Oesterreichische Nationalbank hat die nationale Zahlungsbilanz, die Statistik betreffend die internationale Vermögensposition und die Direktinvestitionsstatistik sowie jene Statistiken, welche die Darstellung von Außenwirtschaftsbeziehungen im Rahmen der Zahlungsbilanzstatistik, der internationalen Vermögensposition und der Direktinvestitionsstatistik zum Gegenstand haben und auf Grund gemeinschaftsrechtlicher Vorgaben durchzuführen sind, zu erstellen und der Öffentlichkeit auf geeignete Weise zugänglich zu machen.
@@ -93,7 +93,7 @@ juristische Personen, Personengesellschaften des Handelsrechts und Erwerbsgesell
 - 2. über die Erbringung entgeltlicher und unentgeltlicher Dienstleistungen und Transfers durch Inländer für Ausländer und Ausländer für Inländer sowie
 - 3. über inländische Vermögensstatus, soweit deren Kenntnis zur Berechnung, Abschätzung oder Klärung von wirtschaftlichen Beziehungen zwischen Inländern und Ausländern oder deren Veränderungen zum Zwecke des Abs. 1 erforderlich ist.
 Dieses Recht umfasst auch die Befugnis, Unterlagen einzuholen, in Bücher, Schriftstücke und EDV-Datenträger vor Ort Einsicht zu nehmen und sich Auszüge davon herstellen zu lassen. Falls die erteilten Auskünfte oder Unterlagen keine ausreichenden Aufschlüsse zulassen, oder falls begründete Zweifel an der Richtigkeit oder Vollständigkeit der Auskünfte oder Unterlagen bestehen, ist die Oesterreichische Nationalbank berechtigt, entsprechende Erläuterungen oder Nachweise zu verlangen.
-(3) Die Oesterreichische Nationalbank hat unter Bedachtnahme auf die gemeinschaftsrechtlichen Vorgaben durch Verordnung Termine, Form und Gliederung der für die in Abs. 1 genannten Statistiken zu liefernden Daten vorzuschreiben.
+(3) Die Oesterreichische Nationalbank hat unter Bedachtnahme auf die gemeinschaftsrechtlichen Vorgaben durch Verordnung Termine, Form und Gliederung der für die in Abs. 1 genannten Statistiken zu liefernden Daten vorzuschreiben. Die von der OeNB eingeholten Meldungen gemäß Abs. 2 sind in standardisierter Form ausschließlich mittels elektronischer Übermittlung zu erstatten. Die Übermittlung hat bestimmten, von der OeNB bekannt zu gebenden Mindestanforderungen zu entsprechen.
 (4) Die von der Oesterreichischen Nationalbank eingeholten Daten dürfen nur zu statistischen Zwecken verwendet werden, ihre Übermittlung darf vorbehaltlich des Abs. 5 nur in einer Form erfolgen, die eine direkte Identifizierung des Betroffenen unmöglich macht. Mit Ausnahme für Zwecke der Registerpflege ist eine Aufbewahrung von Einzeldaten nur insoweit zulässig, als dies zur Durchführung von Maßnahmen der Qualitätskontrolle erforderlich ist.
 (5) Die eingeholten Daten dürfen von der Oesterreichischen Nationalbank an die Bundesanstalt „Statistik Österreich“ und, soweit auf Grund entsprechender gemeinschaftsrechtlicher Vorschriften erforderlich, auch an das Statistische Amt der EU (EUROSTAT) und an die Europäische Zentralbank (EZB) in personenbezogener Form übermittelt werden.
 (6) Stellen, die öffentliche Register gemäß § 3 Z 18 Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, führen, sowie die Inhaber von Verwaltungsdaten gemäß § 3 Z 17 Bundesstatistikgesetz 2000 und Statistikdaten gemäß § 3 Z 16 Bundesstatistikgesetz 2000 sind verpflichtet, der Oesterreichischen Nationalbank zum Zweck der Erstellung der in Abs. 1 genannten Statistiken auf Verlangen Daten zu übermitteln, soweit diese Daten
@@ -192,3 +192,14 @@ Dieses Recht umfasst auch die Befugnis, Unterlagen einzuholen, in Bücher, Schri
 (3) § 1 Abs. 1 Z 14, § 2, § 3 Abs. 1 bis 3, § 5 Abs. 1, § 6 Abs. 5, § 8 Abs. 1, § 9, § 11 Abs. 1, § 12 Abs. 1 und 3, § 13 Abs. 4, § 15 Abs. 3, § 17 Abs. 2 und 3, und § 19 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2010 treten mit 1. Juli 2010 in Kraft.
 (4) § 8 Abs. 1 sowie §§ 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 (5) § 11 Abs. 2 und § 15 Abs. 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2013 treten mit 1. Jänner 2014 in Kraft.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40196808","since":"2017-09-16"} -->
+
+**Artikel 1**
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 136/2017, zu § 6, BGBl. I Nr. 123/2003)**
+Durch dieses Bundesgesetz werden
+- 1. Art. 30 und 31 der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015 S. 73, und
+- 2. Art. 1 der Richtlinie (EU) 2016/2258 zur Änderung der Richtlinie 2011/16/EU bezüglich des Zugangs von Steuerbehörden zu Informationen zur Bekämpfung der Geldwäsche, ABl. Nr. L 342 vom 16.12.2016 S. 1 im Hinblick auf den Zugang der Abgabenbehörden zu den Mechanismen, Verfahren, Dokumenten und Informationen gemäß Art. 30 und 31 der Richtlinie (EU) 2015/849
+umgesetzt.
