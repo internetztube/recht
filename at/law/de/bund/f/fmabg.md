@@ -197,7 +197,7 @@ Der Bundesminister für Finanzen hat vor der Abberufung eines von der Oesterreic
 § 12. Der Aufsichtsrat hat sich eine Geschäftsordnung zu geben, die der Genehmigung des Bundesministers für Finanzen bedarf. Der Aufsichtsrat hat die Dienstverträge mit den Vorstandsmitgliedern abzuschließen und den Abschlussprüfer zu bestellen. Der Aufsichtsrat ist weiters für die Entlastung der Mitglieder des Vorstandes im Zusammenhang mit der Genehmigung des Jahresabschlusses (§ 10 Abs. 2 Z 4) zuständig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40178075","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+<!-- {"label":"§ 13","id":"NOR40196814","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->
 
 **Finanzmarktstabilitätsgremium**
 § 13. (1) Zur Stärkung der Finanzmarktstabilität und Reduzierung des systemischen und prozyklisch wirkenden Risikos wird beim Bundesministerium für Finanzen ein Finanzmarktstabilitätsgremium eingerichtet. Die Mitglieder und deren Stellvertreter sind durch die Bundesregierung auf Vorschlag des Bundesministers für Finanzen zu bestellen. Der Bundesminister für Finanzen hat dabei die Nominierungsrechte gemäß Abs. 4 zu beachten.
@@ -222,12 +222,12 @@ Für jeden Vertreter haben die genannten Institutionen einen im Sinne des Abs. 3
 (5) Der Vorsitzende des Finanzmarktstabilitätsgremiums hat das Finanzmarktstabilitätsgremium mindestens viermal im Kalenderjahr einzuberufen. Die Mitglieder des Finanzmarktstabilitätsgremiums können bei Vorliegen wichtiger Gründe die kurzfristige Einberufung des Ausschusses verlangen. Zu den Sitzungen kann der Vorsitzende auch externe Sachverständige nach Maßgabe des Verhandlungsgegenstandes oder der Tagesordnung als Berater hinzuziehen.
 (6) Beschlüsse des Finanzmarktstabilitätsgremiums erfolgen mit einfacher Stimmenmehrheit. Bei Stimmengleichheit entscheidet der Vorsitzführende. Beschlüsse über vorzulegende Berichte gemäß Abs. 10 sind einstimmig zu fassen.
 (7) Das Finanzmarktstabilitätsgremium hat sich nach seiner Konstituierung einstimmig eine Geschäftsordnung zu geben. Mitglieder des Finanzmarktstabilitätsgremiums werden für die Dauer von drei Jahren bestellt, die Wiederbestellung ist zulässig.
-(8) Die Mitglieder des Finanzmarktstabilitätsgremiums und die beigezogenen Sachverständigen
+(8) Die Mitglieder des Finanzmarktstabilitätsgremiums, die beigezogenen Sachverständigen und das dem Finanzmarktstabilitätsgremium gemäß Abs. 11 beigestellte Personal
 - 1. sind über alle ihnen ausschließlich aus ihrer Tätigkeit im Finanzmarktstabilitätsgremium bekannt gewordenen Tatsachen, deren Geheimhaltung im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, der auswärtigen Beziehungen, im wirtschaftlichen Interesse einer Körperschaft des öffentlichen Rechts, zur Vorbereitung einer Entscheidung oder im überwiegenden Interesse der Parteien eines Verwaltungsverfahrensgeboten ist, gegenüber jedermann zur Verschwiegenheit verpflichtet;
 - 2. unterliegen der Verpflichtung zur Wahrung des Bankgeheimnisses als Amtsgeheimnis gemäß § 38 Abs. 1 BWG. Die Entbindung von der Verschwiegenheitspflicht obliegt dem Bundesminister für Finanzen; § 46 Abs. 2, 3 und 4 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333/1979 sind anzuwenden.
 (9) Der Vertreter der FMA, einschließlich in ihrer Eigenschaft als Abwicklungsbehörde, unterrichtet das Finanzmarktstabilitätsgremium regelmäßig über Beschlüsse und sonstige Entscheidungen mit Relevanz für die Finanzmarktstabilität, die Identifizierung systemischer und prozyklisch wirkender Risiken und Hinweise auf erhebliche Auswirkungen auf die Finanzstabilität gemäß § 48 Abs. 2 Z 2 BaSAG oder Art. 14 Abs. 2 lit. b der Verordnung (EU) Nr. 806/2014 und stellt auf Verlangen die erforderlich erscheinenden sachlichen Aufklärungen, Daten und Unterlagen zur Verfügung.
 (10) Das Finanzmarktstabilitätsgremium hat dem Finanzausschuss des Nationalrats und dem Bundesminister für Finanzen binnen vier Monaten nach Ende jedes Kalenderjahres einen Bericht in aggregierter Form über die Lage und Entwicklung der Finanzmarktstabilität sowie über seine Tätigkeiten im abgelaufenen Kalenderjahr zu erstatten.
-(11) Die Kosten des Finanzmarktstabilitätsgremiums werden von der Oesterreichischen Nationalbank getragen, die auch das erforderliche Personal und den Sachaufwand zur Verfügung zu stellen hat. Für die Mitgliedschaft im Finanzmarktstabilitätsgremium erfolgt kein Aufwandersatz.
+(11) Die Kosten des Finanzmarktstabilitätsgremiums werden von der Oesterreichischen Nationalbank getragen, die auch das erforderliche Personal und den Sachaufwand zur organisatorischen Unterstützung und inhaltlichen Koordinierung des Finanzmarktstabilitätsgremiums (Sekretariat) zur Verfügung zu stellen hat. Für die Mitgliedschaft im Finanzmarktstabilitätsgremium erfolgt kein Aufwandersatz.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR40178076","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
@@ -586,15 +586,12 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40195825","since":"2017-07-27"} -->
+<!-- {"label":"Art. 1","id":"NOR40196815","since":"2017-09-16"} -->
 
 **Artikel 1**
-**Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 107/2017, zu den §§ 2, 19, 21 und 22 bis 22d, BGBl. I Nr. 97/2001)**
-Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
-- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
-- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
-Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
-- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
-- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
-- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 136/2017, zu § 13, BGBl. I Nr. 97/2001)**
+Durch dieses Bundesgesetz werden
+- 1. Art. 30 und 31 der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015 S. 73, und
+- 2. Art. 1 der Richtlinie (EU) 2016/2258 zur Änderung der Richtlinie 2011/16/EU bezüglich des Zugangs von Steuerbehörden zu Informationen zur Bekämpfung der Geldwäsche, ABl. Nr. L 342 vom 16.12.2016 S. 1 im Hinblick auf den Zugang der Abgabenbehörden zu den Mechanismen, Verfahren, Dokumenten und Informationen gemäß Art. 30 und 31 der Richtlinie (EU) 2015/849
+umgesetzt.
