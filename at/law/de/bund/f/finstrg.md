@@ -13,13 +13,15 @@ language_status: "official"
 # Finanzstrafgesetz
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40154150","since":"2013-08-01"} -->
+<!-- {"label":"Art. 1","id":"NOR40196810","since":"2017-09-16"} -->
 
 **Artikel 1**
-**Hinweis auf die Umsetzung von Richtlinien**
-**(Anm.: aus BGBl. I Nr. 155/2013, zu den §§ 57, 84, 85 und 127, BGBl. Nr. 129/1958)**
-(1) Mit den §§ 57 Abs. 4 und 4a, 84 Abs. 5 und 127 Abs. 1 dieses Bundesgesetzes wird die Richtlinie 2010/64/EU über das Recht auf Dolmetschleistungen und Übersetzungen in Strafverfahren, ABl. Nr. L 280 vom 26.10.2010 S. 1, umgesetzt.
-(2) Mit den §§ 57 Abs. 3 und 85 Abs. 3a dieses Bundesgesetzes wird die Richtlinie 2012/13/EU über das Recht auf Belehrung und Unterrichtung in Strafverfahren, ABl. Nr. L 142 vom 01.06.2012 S. 1, umgesetzt.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 136/2017, zu § 58, BGBl. Nr. 129/1958)**
+Durch dieses Bundesgesetz werden
+- 1. Art. 30 und 31 der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015 S. 73, und
+- 2. Art. 1 der Richtlinie (EU) 2016/2258 zur Änderung der Richtlinie 2011/16/EU bezüglich des Zugangs von Steuerbehörden zu Informationen zur Bekämpfung der Geldwäsche, ABl. Nr. L 342 vom 16.12.2016 S. 1 im Hinblick auf den Zugang der Abgabenbehörden zu den Mechanismen, Verfahren, Dokumenten und Informationen gemäß Art. 30 und 31 der Richtlinie (EU) 2015/849
+umgesetzt.
 
 ## Art. 1 § 1
 <!-- {"label":"Art. 1 § 1","id":"NOR40123205","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
@@ -647,7 +649,7 @@ und ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 (8) Nach rechtswirksamer Beendigung eines Finanzstrafverfahrens ist die neuerliche Verfolgung desselben Verdächtigen wegen derselben Tat unzulässig. Die Bestimmungen über die Wiederaufnahme des Verfahrens und die Wiedereinsetzung in den vorigen Stand sowie die Fortführung des Verfahrens nach § 170 bleiben hievon unberührt.
 
 ## Art. 1 § 58
-<!-- {"label":"Art. 1 § 58","id":"NOR40185968","since":"2016-08-02","amended_by":"BGBl. I Nr. 77/2016"} -->
+<!-- {"label":"Art. 1 § 58","id":"NOR40196809","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->
 
 **II. Hauptstück.**
 **Behörden des verwaltungsbehördlichen Finanzstrafverfahrens und organisatorische Bestimmungen zum Beschwerdeverfahren.**
@@ -658,7 +660,7 @@ und ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 - c) für Finanzvergehen nach § 49a jenes Finanzamt, in dessen Bereich dieses Finanzvergehen entdeckt worden ist.
 - d) in den Fällen des § 52 jenes Finanzamt oder Zollamt, das für die Verfolgung des dem Berauschten nicht zurechenbaren Finanzvergehens zuständig wäre;
 (Anm.: lit. e aufgehoben durch BGBl. I Nr. 104/2010)
-- f) bei allen übrigen Finanzvergehen die zur Erhebung der beeinträchtigten Abgaben oder zur Handhabung der verletzten Vorschriften zuständigen Finanzämter; eine Änderung der Zuständigkeit des Finanzamtes zur Erhebung der Abgaben bewirkt keine Änderung der Zuständigkeit zur Weiterführung des anhängigen Finanzstrafverfahrens;
+- f) bei allen übrigen Finanzvergehen die zur Erhebung der beeinträchtigten Abgaben oder zur Handhabung der verletzten Vorschriften zuständigen Finanzämter; sonst das Finanzamt, das für die Erhebung der Abgaben vom Einkommen des durch die verletzten Vorschriften Verpflichteten zuständig wäre; eine Änderung der Zuständigkeit des Finanzamtes zur Erhebung der Abgaben bewirkt keine Änderung der Zuständigkeit zur Weiterführung des anhängigen Finanzstrafverfahrens;
 - g) das Finanzamt Wien 9/18/19 Klosterneuburg, wenn in den Fällen der lit. c, d oder f ein Finanzamt mit allgemeinem Aufgabenkreis mit Sitz in Wien zuständig wäre.
 (2) Die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegt, soweit nicht gerichtliche Zuständigkeit gemäß § 53 gegeben ist, einem Spruchsenat (§ 65) als Organ der Finanzstrafbehörde,
 - a) wenn der strafbestimmende Wertbetrag bei den im § 53 Abs. 2 bezeichneten Finanzvergehen 15 000 Euro, bei allen übrigen Finanzvergehen 33 000 Euro übersteigt,
