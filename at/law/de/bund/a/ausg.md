@@ -1041,7 +1041,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40172028","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 90","id":"NOR40196856","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Inkrafttreten**
 § 90. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 28, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
@@ -1108,6 +1108,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 (10) In der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten in Kraft:
 - 1. § 4 Abs. 1a sowie der Entfall des § 3 Z 7 lit. a und des § 5 Abs. 1a mit 1. Juli 2015,
 - 2. § 3 Z 1, 2, 3, 5, 10 und 11 mit dem der Kundmachung folgenden Tag.
+(11) § 25 Z 2 tritt mit Ablauf des 31. Dezember 2018 außer Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12105113","since":"1991-07-11","amended_by":"BGBl. Nr. 366/1991"} -->
