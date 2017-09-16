@@ -1,0 +1,89 @@
+---
+title: "Wirtschaftliche Eigentümer Registergesetz"
+short: "WiEReG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 136/2017"
+source_id: "20009980"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Wirtschaftliche Eigentümer Registergesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40197265","since":"2017-09-16"} -->
+
+**Anwendungsbereich**
+§ 1. (1) Dieses Bundesgesetz ist auf die in Abs. 2 genannten Rechtsträger anzuwenden.
+(2) Rechtsträger im Sinne dieses Bundesgesetzes sind die folgenden Gesellschaften und sonstigen juristischen Personen mit Sitz im Inland sowie Trusts und trustähnliche Vereinbarungen nach Maßgabe von Z 17 und 18:
+- 1. offene Gesellschaften;
+- 2. Kommanditgesellschaften;
+- 3. Aktiengesellschaften;
+- 4. Gesellschaften mit beschränkter Haftung;
+- 5. Erwerbs- und Wirtschaftsgenossenschaften;
+- 6. Versicherungsvereine auf Gegenseitigkeit;
+- 7. kleine Versicherungsvereine;
+- 8. Sparkassen;
+- 9. Europäische wirtschaftliche Interessensvereinigungen;
+- 10. Europäische Gesellschaften (SE);
+- 11. Europäische Genossenschaften (SCE);
+- 12. Privatstiftungen gemäß § 1 PSG;
+- 13. sonstige Rechtsträger, deren Eintragung im Firmenbuch gemäß § 2 Z 13 FBG vorgesehen ist;
+- 14. Vereine gemäß § 1 VerG;
+- 15. Stiftungen und Fonds gemäß § 1 BStFG 2015;
+- 16. aufgrund eines Landesgesetzes eingerichtete Stiftungen und Fonds, sofern die Anwendung dieses Bundesgesetzes landesgesetzlich vorgesehen ist;
+- 17. Trusts gemäß Abs. 3, wenn sie vom Inland aus verwaltet werden. Eine Verwaltung im Inland liegt insbesondere dann vor, wenn der Trustee seinen Wohnsitz bzw. Sitz im Inland hat;
+- 18. trustähnliche Vereinbarungen; das sind andere Vereinbarungen, sofern diese in Funktion und Struktur mit einem Trust vergleichbar sind und vom Inland aus verwaltet werden. Eine Verwaltung im Inland liegt insbesondere dann vor, wenn der mit einem Trustee vergleichbare Gewalthaber (Treuhänder) seinen Wohnsitz bzw. Sitz im Inland hat.
+(3) Ein Trust im Sinne dieses Bundesgesetzes ist die von einer Person (dem Settlor/Trustor) durch Rechtsgeschäft unter Lebenden oder durch letztwillige Verfügung geschaffene Rechtsbeziehung, bei der Vermögen zugunsten eines Begünstigten oder für einen bestimmten Zweck der Aufsicht eines Trustees unterstellt wird, wobei der Trust selbst auch rechtsfähig sein kann. Ein Trust hat folgende Eigenschaften:
+- 1. Das Vermögen des Trusts stellt ein getrenntes Sondervermögen dar und ist nicht Bestandteil des persönlichen Vermögens des Trustees;
+- 2. die Rechte in Bezug auf das Vermögen des Trusts lauten auf den Namen des Trustees oder auf den einer anderen Person in Vertretung des Trustees;
+- 3. der Trustee hat die Befugnis und die Verpflichtung, über die er Rechenschaft abzulegen hat, das Vermögen in Übereinstimmung mit den Trustbestimmungen und den ihm durch das Recht auferlegten besonderen Verpflichtungen zu verwalten, zu verwenden oder darüber zu verfügen.
+Die Tatsache, dass sich der Settlor/Trustor bestimmte Rechte und Befugnisse vorbehält oder dass der Trustee selbst Rechte als Begünstigter hat, steht dem Bestehen eines Trusts nicht notwendigerweise entgegen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40197266","since":"2017-09-16"} -->
+
+**Definition des wirtschaftlichen Eigentümers**
+§ 2. Wirtschaftlicher Eigentümer sind alle natürlichen Personen, in deren Eigentum oder unter deren Kontrolle ein Rechtsträger letztlich steht, hierzu gehört zumindest folgender Personenkreis:
+- 1. bei Gesellschaften, insbesondere bei Rechtsträgern gemäß § 1 Abs. 2 Z 1 bis 11, 13 und 14:
+  - a) alle natürlichen Personen, die direkt oder indirekt einen ausreichenden Anteil von Aktien oder Stimmrechten (einschließlich in Form von Inhaberaktien) halten, ausreichend an der Gesellschaft beteiligt sind (einschließlich in Form eines Geschäfts- oder Kapitalanteils) oder die Kontrolle auf die Geschäftsführung der Gesellschaft ausüben:
+    - aa) Direkter wirtschaftlicher Eigentümer: wenn eine natürliche Person einen Aktienanteil von 25 vH zuzüglich einer Aktie oder eine Beteiligung von mehr als 25 vH an der Gesellschaft hält, so ist diese natürliche Person direkter wirtschaftlicher Eigentümer.
+    - bb) Indirekter wirtschaftlicher Eigentümer: wenn ein Rechtsträger einen Aktienanteil von 25 vH zuzüglich einer Aktie oder eine Beteiligung von mehr als 25 vH an der Gesellschaft hält und eine natürliche Person direkt oder indirekt Kontrolle auf diesen Rechtsträger ausübt, so ist diese natürliche Person indirekter wirtschaftlicher Eigentümer der Gesellschaft.
+Wenn mehrere Rechtsträger, die von derselben natürlichen Person oder denselben natürlichen Personen direkt oder indirekt kontrolliert werden, insgesamt einen Aktienanteil von 25 vH zuzüglich einer Aktie oder eine Beteiligung von mehr als 25 vH an der Gesellschaft halten, so ist diese natürliche Person oder sind diese natürlichen Personen wirtschaftliche Eigentümer.
+Ein von der oder den vorgenannten natürlichen Personen direkt gehaltener Aktienanteil oder eine direkt gehaltene Beteiligung ist jeweils hinzuzurechnen.
+Oberste Rechtsträger sind jene Rechtsträger in einer Beteiligungskette, die von indirekten wirtschaftlichen Eigentümern direkt kontrolliert werden sowie jene Rechtsträger an denen indirekte wirtschaftliche Eigentümer direkt Aktien oder eine Beteiligung halten, wenn diese zusammen mit dem oder den vorgenannten Rechtsträger(n) das wirtschaftliche Eigentum begründen. Wenn der wirtschaftliche Eigentümer eine Funktion gemäß Z 2 oder Z 3 ausübt, dann ist der betreffende Rechtsträger stets oberster Rechtsträger.
+Der Begriff Rechtsträger im Sinne dieser Ziffer umfasst auch vergleichbare Rechtsträger im Sinne des § 1 mit Sitz in einem anderen Mitgliedstaat oder in einem Drittland.
+Kontrolle liegt bei einem Aktienanteil von 50 vH zuzüglich einer Aktie oder einer Beteiligung von mehr als 50 vH, direkt oder indirekt gehalten, vor. Weiters ist Kontrolle auch bei Vorliegen der Kriterien gemäß § 244 Abs. 2 UGB oder bei Ausübung einer Funktion gemäß Z 2 oder Z 3 bei einem obersten Rechtsträger gegeben. Im Übrigen begründet ein Treugeber oder eine vergleichbare Person Kontrolle durch ein Treuhandschaftsverhältnis oder ein vergleichbares Rechtsverhältnis.
+  - b) die natürlichen Personen, die der obersten Führungsebene der Gesellschaft angehören, wenn nach Ausschöpfung aller Möglichkeiten und sofern keine Verdachtsmomente vorliegen, keine Person nach lit. a ermittelt werden kann. Für die nachfolgend genannten Gesellschaften gilt:
+    - aa) bei offenen Gesellschaften und Kommanditgesellschaften mit ausschließlich natürlichen Personen als Gesellschaftern gelten die geschäftsführenden Gesellschafter als wirtschaftliche Eigentümer, sofern keine Anhaltspunkte vorliegen, dass die Gesellschaft direkt oder indirekt unter der Kontrolle einer oder mehrerer anderer natürlichen Personen steht.
+    - bb) bei Erwerbs- und Wirtschaftsgenossenschaften bei denen kein Mitglied einen Geschäftsanteil von mehr als 25 vH hält und keine Anhaltspunkte vorliegen, dass die Erwerbs- und Wirtschaftsgenossenschaft direkt oder indirekt unter der Kontrolle einer oder mehrerer anderer natürlichen Personen steht, gelten die Mitglieder der obersten Führungsebene (Vorstand) als wirtschaftlicher Eigentümer.
+    - cc) bei eigentümerlosen Gesellschaften gelten die natürlichen Personen, die der obersten Führungsebene angehören als wirtschaftliche Eigentümer, sofern keine Anhaltspunkte vorliegen, dass die Gesellschaft direkt oder indirekt unter der Kontrolle einer oder mehrerer anderer natürlichen Personen steht.
+- 2. bei Trusts, insbesondere bei Rechtsträgern gemäß § 1 Abs. 2 Z 17:
+  - a) der Settlor/Trustor;
+  - b) der/die Trustee(s);
+  - c) der Protektor, sofern vorhanden;
+  - d) die Begünstigten oder sofern die Einzelpersonen, die Begünstigte des Trusts sind, noch bestimmt werden müssen die Gruppe von Personen, in deren Interesse der Trust errichtet oder betrieben wird (Begünstigtenkreis); erhalten Personen aus dieser Gruppe Zuwendungen von dem Trust, deren Wert 2 000 Euro in einem Kalenderjahr übersteigt, dann gelten sie in dem betreffenden Kalenderjahr als Begünstigte;
+  - e) jede sonstige natürliche Person, die den Trust auf andere Weise letztlich kontrolliert.
+- 3. bei Stiftungen, vergleichbaren juristischen Personen und trustähnlichen Rechtsvereinbarungen gemäß § 1 Abs. 2 Z 18, die natürlichen Personen, die gleichwertige oder ähnliche wie die unter Z 2 genannten Funktionen bekleiden; dies betrifft bei
+  - a) Privatstiftungen (§ 1 Abs. 2 Z 12):
+    - aa) die Stifter;
+    - bb) die Begünstigten, die Gruppe von Personen, aus der aufgrund einer gesonderten Feststellung (§ 5 PSG) die Begünstigten ausgewählt werden (Begünstigtenkreis) erhalten Personen aus dieser Gruppe Zuwendungen der Privatstiftung, deren Wert 2 000 Euro in einem Kalenderjahr übersteigt, dann gelten sie in dem betreffenden Kalenderjahr als Begünstigte oder bei Privatstiftungen gemäß § 66 VAG 2016, Sparkassenstiftungen gemäß § 27a SpG, Unternehmenszweckförderungsstiftungen gemäß § 4d Abs. 1 EStG 1988, Arbeitnehmerförderungsstiftungen gemäß § 4d Abs. 2 EStG 1988 und Belegschafts- und Mitarbeiterbeteiligungsstiftungen gemäß § 4d Abs. 3 und 4 EStG 1988 stets den Begünstigtenkreis;
+    - cc) die Mitglieder des Stiftungsvorstands;
+    - dd) sowie jede sonstige natürliche Person, die die Privatstiftung auf andere Weise letztlich kontrolliert.
+  - b) bei Stiftungen und Fonds (§ 1 Abs. 2 Z 15 und 16):
+    - aa) die Gründer;
+    - bb) die Mitglieder des Stiftungs- oder Fondsvorstands;
+    - cc) den Begünstigtenkreis;
+    - dd) sowie jede sonstige natürliche Person, die die Stiftung oder den Fonds auf andere Weise letztlich kontrolliert.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40197288","since":"2017-09-16"} -->
+
+**Artikel 1**
+**Umsetzung von Richtlinien der Europäischen Union**
+Durch dieses Bundesgesetz werden
+- 1. Art. 30 und 31 der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015 S. 73, und
+- 2. Art. 1 der Richtlinie (EU) 2016/2258 zur Änderung der Richtlinie 2011/16/EU bezüglich des Zugangs von Steuerbehörden zu Informationen zur Bekämpfung der Geldwäsche, ABl. Nr. L 342 vom 16.12.2016 S. 1 im Hinblick auf den Zugang der Abgabenbehörden zu den Mechanismen, Verfahren, Dokumenten und Informationen gemäß Art. 30 und 31 der Richtlinie (EU) 2015/849
+umgesetzt.
