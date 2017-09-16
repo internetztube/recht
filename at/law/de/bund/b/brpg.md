@@ -185,7 +185,7 @@ zu übermitteln.
 § 11c. Prüfungskandidaten, die zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 32/2011 bereits zur Berufsreifeprüfung zugelassen wurden, sind hinsichtlich des § 3 Abs. 1a berechtigt, die Berufsreifeprüfung nach der zum Zeitpunkt der Zulassung geltenden Rechtslage zu absolvieren oder im Wege über den Vorsitzenden der zulassenden Prüfungskommission eine neuerliche Zulassung nach Maßgabe der Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2011 zu begehren. Zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 32/2011 noch nicht zugelassene Prüfungskandidaten sind berechtigt, bis zum Ablauf des 31. Dezember 2011 den Antrag zu stellen, die Berufsreifeprüfung nach der am 1. Jänner 2011 geltenden Rechtslage zu absolvieren.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40192280","since":"2017-04-25","amended_by":"BGBl. I Nr. 47/2017"} -->
+<!-- {"label":"§ 12","id":"NOR40197026","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -204,6 +204,10 @@ zu übermitteln.
 (11) § 3 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2015 tritt mit 1. April 2017 in Kraft. § 1 Abs. 1 Z 1, 2, 6, 7 und 8, § 7 Abs. 4 sowie § 8a Abs. 5 in der genannten Fassung treten mit 1. September 2015 in Kraft; § 7 Abs. 4 und § 8a Abs. 5 gelten für Prüfungen, die ab diesem Zeitpunkt abgelegt wurden.
 (12) § 1 Abs. 1 Z 14 und 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2016 tritt mit 1. September 2016 in Kraft.
 (13) § 3 Abs. 1 Z 2 und Abs. 2, § 4 Abs. 3a, § 6 Abs. 1a und 2, § 7 Abs. 1 und 5, § 8a Abs. 2, 4a und 4b, § 9, § 10, § 12 Abs. 12 und § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2017 treten mit 2. April 2017 in Kraft.
+(14) Für das Inkrafttreten der durch das Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, geänderten oder eingefügten Bestimmungen gilt Folgendes:
+- 1. § 13 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 5 Abs. 2 und § 6 Abs. 4 treten mit 1. September 2018 in Kraft;
+- 3. § 8 Abs. 3, § 8a Abs. 1, Abs. 4 Z 2 und Abs. 4a sowie § 11 Abs. 1 treten mit 1. Jänner 2019 in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40192077","since":"2017-04-02","amended_by":"BGBl. I Nr. 47/2017"} -->
