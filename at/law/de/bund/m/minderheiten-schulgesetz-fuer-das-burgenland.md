@@ -48,9 +48,9 @@ language_status: "official"
 (3) Die Anmeldung gemäß Abs. 1 hat anläßlich der Aufnahme in die Volksschule zu erfolgen und ist zu Beginn der folgenden Schuljahre zulässig. Sie wirkt bis zum Austritt aus der Volksschule und kann vorher nur zum Ende eines Schuljahres widerrufen werden. Sie ist beim Schulleiter einzubringen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12125548","since":"1994-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40196873","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-§ 5. (1) Bei der Anmeldung zur Aufnahme (sofern eine Anmeldung nicht erforderlich ist, anläßlich der Aufnahme) in eine der in diesem Abschnitt genannten Schulen (Klassen) ist der Antrag zu stellen, ob die Jahreszeugnisse in Deutsch und Kroatisch bzw. Deutsch und Ungarisch oder nur in Deutsch auszustellen sind. Eine Änderung des Antrages ist jeweils bis vier Wochen vor der Ausgabe des Jahreszeugnisses zulässig.
+§ 5. (1) Bei der Anmeldung zur Aufnahme (sofern eine Anmeldung nicht erforderlich ist, anläßlich der Aufnahme) in eine der in diesem Abschnitt genannten Schulen (Klassen) ist der Antrag zu stellen, ob die Jahreszeugnisse bzw. die Semester- und Jahresinformationen in Deutsch und Kroatisch bzw. Deutsch und Ungarisch oder nur in Deutsch auszustellen sind. Eine Änderung des Antrages ist jeweils bis vier Wochen vor der Ausgabe des Jahreszeugnisses zulässig.
 (2) Abs. 1 gilt sinngemäß für Schulnachrichten gemäß § 19 Abs. 2 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der jeweils geltenden Fassung sowie für Schulbesuchsbestätigungen im Sinne des genannten Bundesgesetzes.
 
 ## § 6
@@ -116,14 +116,14 @@ Ferner sind die im Schuljahr 1993/94 im Rahmen von Schulversuchen zweisprachig g
 (5) § 5 ist anzuwenden und gilt auch für Reifeprüfungszeugnisse.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40138432","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 13","id":"NOR40196874","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **5. Abschnitt**
 **Anstalten der Lehrer- und Erzieherbildung**
-§ 13. (1) Zur Heranbildung von Kindergärtnern und Kindergärtnerinnen für zweisprachige Kindergärten ist an zumindest einer öffentlichen Bildungsanstalt für Kindergartenpädagogik ein ergänzender Unterricht in kroatischer und ungarischer Sprache und ein entsprechendes zusätzliches Angebot im Bereich der Kindergartenpraxis in einem Ausmaß anzubieten, daß den Anforderungen einer Kindergartenarbeit in einem zweisprachigen Kindergarten Rechnung getragen werden kann.
+§ 13. (1) Zur Heranbildung von Kindergärtnern und Kindergärtnerinnen für zweisprachige Kindergärten ist an zumindest einer öffentlichen Bildungsanstalt für Elementarpädagogik ein ergänzender Unterricht in kroatischer und ungarischer Sprache und ein entsprechendes zusätzliches Angebot im Bereich der Kindergartenpraxis in einem Ausmaß anzubieten, daß den Anforderungen einer Kindergartenarbeit in einem zweisprachigen Kindergarten Rechnung getragen werden kann.
 (2) Zur Heranbildung von Lehrern und Lehrerinnen für Volksschulen gemäß § 3 und für Hauptschulen sowie für Neue Mittelschulen gemäß § 8 sind an der Pädagogischen Akademie in Eisenstadt ein ergänzendes Studium in kroatischer und ungarischer Sprache und ein entsprechendes zusätzliches Angebot im Bereich der Unterrichtspraxis in einem Ausmaß anzubieten, daß den Anforderungen für die Erteilung des Unterrichtes in kroatischer bzw. ungarischer oder in deutscher und kroatischer bzw. deutscher und ungarischer Unterrichtssprache sowie für die Erteilung des Sprachunterrichtes in Kroatisch oder Ungarisch an allgemeinbildenden Pflichtschulen Rechnung getragen werden kann.
 (3) Die Teilnahme am zusätzlichen Angebot gemäß Abs. 1 und 2 bedarf einer Anmeldung. Hiebei sind angemessene Kenntnisse in Kroatisch bzw. Ungarisch nachzuweisen.
-(4) Personen, die die Reife- und Befähigungsprüfung an einer Bildungsanstalt für Kindergartenpädagogik oder die Befähigungsprüfung für Kindergärtnerinnen abgelegt haben, und Personen, die die Lehramtsprüfung an einer Pädagogischen Akademie abgelegt haben, können das zusätzliche Angebot gemäß Abs. 1 bzw. 2 als außerordentliche Schüler besuchen und ergänzende Prüfungen ablegen.
+(4) Personen, die die Reife- und Befähigungsprüfung an einer Bildungsanstalt für Elementarpädagogik oder die Befähigungsprüfung für Kindergärtnerinnen abgelegt haben, und Personen, die die Lehramtsprüfung an einer Pädagogischen Akademie abgelegt haben, können das zusätzliche Angebot gemäß Abs. 1 bzw. 2 als außerordentliche Schüler besuchen und ergänzende Prüfungen ablegen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12127957","since":"1998-08-19","amended_by":"BGBl. I Nr. 136/1998"} -->
@@ -168,7 +168,7 @@ einzurichten.
 (2) (Grundsatzbestimmung) Soweit § 7 des Burgenländischen Landesschulgesetzes 1937 Bestimmungen der äußeren Schulorganisation enthält, ist er außer Kraft zu setzen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40163019","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 19","id":"NOR40196876","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 § 19. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 53, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Der § 2 Abs. 1, die §§ 3 bis 5, 8, 9, 12 bis 17 und der § 18 Abs. 1 treten mit 1. September 1994 in Kraft.
@@ -182,10 +182,14 @@ einzurichten.
 (6) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2014 treten wie folgt in Kraft:
 - 1. § 20 Abs. 2 und 3 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 16 Abs. 3 tritt mit 1. August 2014 in Kraft.
+(7) Die nachstehend genannten Bestimmungen in der Fassung des Bildungsreformgesetzes 2017, BGBl. I Nr. 138/2017, treten wie folgt in Kraft:
+- 1. § 5 Abs. 1, § 13 Abs. 1 und 4 sowie § 20 Abs. 2 und 3 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. (Verfassungsbestimmung) § 2 Abs. 2 tritt mit 1. September 2018 in Kraft;
+- 3. § 15 tritt mit 1. Jänner 2019 in Kraft.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40163020","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 20","id":"NOR40196877","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 § 20. (1) (Verfassungsbestimmung) Mit der Vollziehung des § 1 und des § 19 Abs. 1 dieses Bundesgesetzes ist die Bundesregierung betraut.
-(2) Mit der Vollziehung des § 2 Abs. 1, der §§ 3 bis 5, 8, 9, 12 bis 17 und des § 18 Abs. 1 dieses Bundesgesetzes ist der Bundesminister für Bildung und Frauen betraut.
-(3) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes zustehenden Rechte ist der Bundesminister für Bildung und Frauen betraut.
+(2) Mit der Vollziehung des § 2 Abs. 1, der §§ 3 bis 5, 8, 9, 12 bis 17 und des § 18 Abs. 1 dieses Bundesgesetzes ist der Bundesminister für Bildung betraut.
+(3) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes zustehenden Rechte ist der Bundesminister für Bildung betraut.
