@@ -87,7 +87,7 @@ language_status: "official"
 § 7. Wenn sich Verordnungen nur auf einzelne Schulen beziehen, so sind sie abweichend von den sonst geltenden Bestimmungen über die Kundmachung solcher Verordnungen durch Anschlag in der betreffenden Schule kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Die Erziehungsberechtigten der Schüler sind in geeigneter Weise auf diese Kundmachung hinzuweisen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40138420","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 8","id":"NOR40197090","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **ABSCHNITT II**
 **(Grundsatzbestimmungen)**
@@ -98,10 +98,10 @@ Für die Ausführungsgesetzgebung der Länder über die Unterrichtszeit an den �
 (2) Die Hauptferien dauern mindestens sieben, und, sofern nicht Abs. 6 anzuwenden ist, höchstens neun zusammenhängende Wochen am Ende des Schuljahres. Wird die Dauer der Hauptferien mit weniger als neun Wochen bestimmt, so sind die auf neun Wochen fehlenden Tage in einem anderen Teil des Schuljahres zusammenhängend als schulfreie Zeit vorzusehen (Sonderferien).
 (3) Schulfrei sind außer den Hauptferien die Samstage, die Sonntage und die gesetzlichen Feiertage, der Allerseelentag, der 24. und 31. Dezember, die letzten drei Tage der Karwoche, in jedem Bundesland der Festtag des Landespatrons sowie der Landesfeiertag, wenn ein solcher in dem betreffenden Bundesland arbeitsfrei begangen wird.
 (4) Über die Abs. 2 und 3 hinaus können in der Zeit vom 23. Dezember bis einschließlich 7. Jänner, in der Zeit vom Samstag vor dem Palmsonntag bis einschließlich Dienstag nach Ostern und in der Zeit vom Samstag vor bis einschließlich Dienstag nach Pfingsten alle oder einzelne Tage sowie bis zu einer Woche aus Anlaß des Abschlusses des ersten Semesters schulfrei erklärt werden. Ferner kann der einem gemäß Abs. 3 schulfreien Freitag unmittelbar folgende Samstag schulfrei erklärt werden; dies gilt auch für Samstag, den 8. Jänner, wenn der vorangehende Freitag schulfrei erklärt ist.
-(5) Außerdem können in jedem Unterrichtsjahr bis zu vier Tage aus Anlässen des schulischen oder sonstigen öffentlichen Lebens und in besonderen Fällen bis zu zwei weitere Tage schulfrei erklärt werden.
+(5) Außerdem können in jedem Unterrichtsjahr bis zu vier Tage aus Anlässen des schulischen oder sonstigen öffentlichen Lebens und in besonderen Fällen bis zu zwei weitere Tage schulfrei erklärt werden. Die Landesausführungsgesetzgebung kann vorsehen, dass in besonderen Fällen bis zu zwei weitere Tage schulfrei erklärt werden können.
 (6) Das Ausmaß einer Verringerung der schulfreien Tage unter das sich aus den Abs. 4 und 5 ergebende Höchstausmaß kann der Höchstdauer der Hauptferien oder der Dauer von Sonderferien (Abs. 2) zugeschlagen werden.
 (7) Für die Ausführung der Abs. 1 bis 6 gelten folgende allgemeine Grundsätze:
-- 1. Die Landesgesetzgebung hat, insbesondere hinsichtlich des Beginns und des Endes der Ferien sowie der gemäß § 2 Abs. 5 dritter Satz für Bundesschulen durch Verordnung der Schulbehörden erster Instanz schulfrei erklärten Tage, die Übereinstimmung mit Abschnitt I bzw. mit den Schulfreierklärungen gemäß § 2 Abs. 5 dritter Satz anzustreben, soweit zwingende örtliche Notwendigkeiten nicht entgegenstehen.
+- 1. Die Landesgesetzgebung hat, insbesondere hinsichtlich des Beginns und des Endes der Ferien sowie der gemäß § 2 Abs. 5 dritter Satz für Bundesschulen durch Verordnung der Schulbehörden schulfrei erklärten Tage, die Übereinstimmung mit Abschnitt I bzw. mit den Schulfreierklärungen gemäß § 2 Abs. 5 dritter Satz anzustreben, soweit zwingende örtliche Notwendigkeiten nicht entgegenstehen.
 - 2. Wenn örtliche Gegebenheiten es zwingend erfordern, kann die Landesgesetzgebung auch für einzelne Teile eines Bundeslandes unterschiedliche Regelungen treffen.
 (8) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann die unumgänglich notwendige Zeit schulfrei erklärt werden. Die Landesgesetzgebung hat vorzusehen, daß in diesen Fällen die Einbringung der hiedurch entfallenen Schultage angeordnet werden kann und ab welchem Ausmaß die Einbringung anzuordnen ist. Die Einbringung kann durch Verringerung der im Sinne der Abs. 2, 4, 5, 9 und 10 schulfrei erklärten Tage geschehen; die Hauptferien dürfen jedoch um nicht mehr als zwei Wochen verkürzt werden.
 (9) Der Samstag kann auf Grund besonderer regionaler Erfordernisse zum Schultag erklärt werden. Dabei sind zumindest die Erziehungsberechtigten und Lehrer zu hören.
@@ -116,7 +116,7 @@ Für die Ausführungsgesetzgebung der Länder über die Unterrichtszeit an den �
 (4) An ganztägigen Schulformen ist der Betreuungsteil an allen Schultagen mit Ausnahme des Samstags bis mindestens 16.00 Uhr anzubieten; während der Unterrichtsstunden (einschließlich der dazugehörenden Pausen) für die zum Betreuungsteil angemeldeten Schüler entfällt die Betreuung. Eine Stunde des Betreuungsteiles darf 50 Minuten nicht unterschreiten, wobei eine Teilung der Stunde zulässig ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12125981","since":"1995-09-01","amended_by":"BGBl. Nr. 467/1995"} -->
+<!-- {"label":"§ 10","id":"NOR40197094","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Unterabschnitt B**
 **Grundsätze für Berufsschulen**
@@ -130,7 +130,7 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 (4) Schulfrei sind die Sonntage und die gesetzlichen Feiertage, der Allerseelentag, der 24. und 31. Dezember, die letzten drei Tage der Karwoche, in jedem Bundesland der Festtag des Landespatrons sowie der Landesfeiertag, wenn ein solcher in dem betreffenden Bundesland arbeitsfrei begangen wird.
 (5) Über den Abs. 4 hinaus können in der Zeit vom 23. Dezember bis einschließlich 7. Jänner, in der Zeit vom Samstag vor dem Palmsonntag bis einschließlich Dienstag nach Ostern und in der Zeit vom Samstag vor bis einschließlich Dienstag nach Pfingsten alle oder einzelne Tage schulfrei erklärt werden. Ferner können anläßlich des Abschlusses des ersten Semesters an ganzjährigen Berufsschulen an diesen sowie an saisonmäßigen und lehrgangsmäßigen Berufsschulen einzelne Tage bis zu einer Woche schulfrei erklärt werden. Außerdem kann der einem gemäß Abs. 4 schulfreien Freitag unmittelbar folgende Samstag schulfrei erklärt werden; dies gilt auch für Samstag, den 8. Jänner, wenn der vorangehende Freitag schulfrei erklärt ist.
 (5a) An lehrgangsmäßigen und saisonmäßigen Berufsschulen kann der Samstag schulfrei erklärt werden. Die Schulfreierklärung kann für den Bereich des Landes, für einzelne Schulen, einzelne Schulstufen oder einzelne Klassen erfolgen.
-(6) Außerdem können in jedem Unterrichtsjahr ein oder zwei Tage aus Anlässen des schulischen oder sonstigen öffentlichen Lebens, in besonderen Fällen bis zu zwei weitere Tage schulfrei erklärt werden.
+(6) Außerdem können in jedem Unterrichtsjahr ein oder zwei Tage aus Anlässen des schulischen oder sonstigen öffentlichen Lebens, in besonderen Fällen bis zu zwei weitere Tage schulfrei erklärt werden. Die Landesausführungsgesetzgebung kann vorsehen, dass in besonderen Fällen bis zu zwei weitere Tage schulfrei erklärt werden können.
 (7) Eine Unterrichtsstunde hat 50 Minuten zu dauern. In erforderlicher Anzahl sind ausreichende Pausen vorzusehen. Wenn es aus zwingenden Gründen erforderlich ist, kann die Dauer aller oder einzelner Unterrichtsstunden für einzelne Schulen mit 45 Minuten festgesetzt werden.
 (8) Die Zahl der Unterrichtsstunden an einem Tag ist unter Bedachtnahme auf die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für eine Schulstufe, die durchschnittliche Belastbarkeit der Schüler und die örtlichen Gegebenheiten festzusetzen. Die Zahl der Unterrichtsstunden in den Pflichtgegenständen an einem Tag darf neun (in Ländern mit dem Pflichtgegenstand Religion an den Tagen, an welchen Religion unterrichtet wird, zehn) nicht übersteigen.
 (9) Die Dauer der Haupt-, der Weihnachts-, der Semester-, der Oster- und der Pfingstferien ist so zu bestimmen, daß die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für eine Schulstufe durch Tage, die nach den Abs. 4 bis 6 schulfrei sind, um nicht mehr als ein Zehntel unterschritten wird. Bei lehrgangsmäßigen Berufsschulen sind Lehrgänge insoweit zu verlängern, als durch Ferien, allenfalls im Zusammenhang mit anderen schulfreien Tagen, die im Lehrplan vorgesehene Zahl an Unterrichtsstunden für die jeweilige Schulstufe um mehr als ein Zehntel unterschritten würde.
@@ -188,7 +188,7 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 gelten bezüglich der öffentlichen Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) als Grundsatzbestimmungen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40173382","since":"2015-08-14","amended_by":"BGBl. I Nr. 104/2015"} -->
+<!-- {"label":"§ 16a","id":"NOR40197098","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 § 16a. (1) Die folgenden Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 516/1993 treten wie folgt in Kraft:
 - 1. § 2 Abs. 5 und 7 bis 10, § 5 Abs. 1, 2 und 3, § 6, § 13 Abs. 3, § 15 Abs. 2 und § 17 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
@@ -220,12 +220,19 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 - 1. § 2 Abs. 7, § 6 und § 17 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. (Grundsatzbestimmung) § 12 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (11) § 5 Abs. 3 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2015 tritt mit 1. September 2015 in Kraft.
+(12) Für das Inkrafttreten der durch das Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, geänderten oder eingefügten Bestimmungen und das Außerkrafttreten der durch dieses Bundesgesetz entfallenen Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. § 16d und § 17 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 16b Abs. 1a außer Kraft;
+- 2. § 5 Abs. 1, § 6 samt Überschrift und § 15a samt Überschrift treten mit 1. September 2017 in Kraft;
+- 3. (Verfassungsbestimmung betreffend § 1 Abs. 2) § 1 Abs. 1 und 2, § 1a samt Überschrift, § 2 Abs. 5 und 8, § 3 Abs. 2, 3 und 4, § 4 Abs. 1 und 2, § 5 Abs. 6, § 8 Abs. 5 erster und zweiter Satz sowie Abs. 9, § 9 Abs. 1, 3, 3a, 4 und 5 sowie § 10 Abs. 5a, 6 erster und zweiter Satz sowie Abs. 7 und 11 treten mit 1. September 2018 in Kraft; § 4 Abs. 3 und 4 tritt mit Ablauf des 31. August 2018 außer Kraft;
+- 4. § 2 Abs. 2a und § 5 Abs. 3a treten mit 1. Jänner 2019 in Kraft;
+- 5. (Grundsatzbestimmung) § 8 Abs. 5 letzter Satz und Abs. 7 sowie § 10 Abs. 6 letzter Satz treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. Jänner 2019 in Kraft zu setzen;
+- 6. (Grundsatzbestimmung) § 8 Abs. 10 sowie § 15 Abs. 2 treten mit Ablauf des 31. August 2018 außer Kraft. § 12 tritt mit Ablauf des 31. Dezember 2018 außer Kraft.
 
 ## § 16b
-<!-- {"label":"§ 16b","id":"NOR40096114","since":"2008-01-01","amended_by":"BGBl. I Nr. 29/2008"} -->
+<!-- {"label":"§ 16b","id":"NOR40197099","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 § 16b. (1) Verordnungen auf Grund der Änderungen durch die in § 16a genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in § 16a genannten Zeitpunkt in Kraft.
-(1a) Verordnungen gemäß § 2 Abs. 5 dritter Satz dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2008 sind für das Schuljahr 2008/09 frühestmöglich, spätestens jedoch bis Ende des 1. Semesters des Schuljahres 2007/08 zu erlassen.
+(Anm.: Abs. 1a aufgehoben durch Art. 12 Z 31, BGBl. I Nr. 138/2017)
 (2) Ausführungsgesetze auf Grund der Änderungen von Grundsatzbestimmungen durch die in § 16a genannten Bundesgesetze sind innerhalb von einem Jahr zu erlassen.
 
 ## § 16c
@@ -233,10 +240,16 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 
 § 16c. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
-## § 17
-<!-- {"label":"§ 17","id":"NOR40163035","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+## § 16d
+<!-- {"label":"§ 16d","id":"NOR40204847","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-§ 17. Mit der Vollziehung dieses Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, sowie mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 B-VG zustehenden Rechte auf dem durch dieses Bundesgesetz geregelten Gebiet ist der Bundesminister für Bildung und Frauen betraut.
+**Übergangsrecht betreffend das Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017**
+§ 16d. Sofern in Bestimmungen gemäß dem Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, auf die Schulbehörde Bildungsdirektion abgestellt wird, tritt bis zum Ablauf des 31. Dezember 2018 der Landesschulrat bzw. der Stadtschulrat für Wien an die Stelle der Bildungsdirektion.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40204856","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+§ 17. Mit der Vollziehung dieses Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, sowie mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 B-VG zustehenden Rechte auf dem durch dieses Bundesgesetz geregelten Gebiet ist der Bundesminister für Bildung betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161663","since":"1991-06-12"} -->
