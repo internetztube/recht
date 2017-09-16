@@ -95,11 +95,11 @@ language_status: "official"
 (2) Für Schulen gemäß Abs. 1 sind Berechtigungssprengel so festzulegen, daß der gesamte über das durch § 10 Abs. 1 umschriebene Gebiet hinausgehende Bereich Kärntens durch diese Berechtigungssprengel erfaßt wird, wobei Berechtigungssprengel auch auf Schulen gemäß § 10 Abs. 1 bezogen werden können, an denen tatsächlich zweisprachiger Unterricht erteilt wird.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161638","since":"1990-07-14"} -->
+<!-- {"label":"Art. 3","id":"NOR40196889","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Artikel III**
 **(Anm.: aus BGBl. Nr. 420/1990, zu § 12, BGBl. Nr. 101/1959)**
-(1) An den im § 12 des Minderheiten-Schulgesetzes für Kärnten genannten Volks- und Hauptschulen (Klassen und Abteilungen), am Bundesgymnasium für Slowenen in Klagenfurt sowie an der zweisprachigen Handelsakademie ist bei der Anmeldung der Antrag zu stellen, ob die Jahreszeugnisse in Deutsch und Slowenisch oder nur in Deutsch auszustellen sind. Eine Änderung des Antrages ist jeweils bis vier Wochen vor der Ausgabe des Jahreszeugnisses zulässig.
+(1) An den im § 12 des Minderheiten-Schulgesetzes für Kärnten genannten Volks- und Hauptschulen (Klassen und Abteilungen), am Bundesgymnasium für Slowenen in Klagenfurt sowie an der zweisprachigen Handelsakademie ist bei der Anmeldung der Antrag zu stellen, ob die Jahreszeugnisse bzw. die Semester- und Jahresinformationen in Deutsch und Slowenisch oder nur in Deutsch auszustellen sind. Eine Änderung des Antrages ist jeweils bis vier Wochen vor der Ausgabe des Jahreszeugnisses zulässig.
 (2) Abs. 1 gilt sinngemäß für Schulnachrichten gemäß § 19 Abs. 2 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der jeweils geltenden Fassung sowie für Schulbesuchsbestätigungen im Sinne dieses Bundesgesetzes.
 
 ## Art. 3 § 12
@@ -265,7 +265,7 @@ einzurichten.
 § 33a. (Grundsatzbestimmung) Die Bestimmungen dieses Bundesgesetzes, in welchen auf die Hauptschule verwiesen wird, finden sinngemäß auf Neue Mittelschulen gemäß dem II. Hauptstück, Teil A, Abschnitt I, 2a. Unterabschnitt (§§ 21a bis h) des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, Anwendung.
 
 ## Art. 7 § 34
-<!-- {"label":"Art. 7 § 34","id":"NOR40163025","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"Art. 7 § 34","id":"NOR40196887","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Artikel VII.**
 **Schlußbestimmungen.**
@@ -280,10 +280,14 @@ einzurichten.
 (2d) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2014 treten wie folgt in Kraft:
 - 1. § 19, § 23, § 29 und § 36 Abs. 2 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. § 32 Abs. 1 tritt mit 1. August 2014 in Kraft.
+(2e) Die nachstehend genannten Bestimmungen in der Fassung des Bildungsreformgesetzes 2017, BGBl. I Nr. 138/2017, treten wie folgt in Kraft:
+- 1. § 36 Abs. 2 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. (Verfassungsbestimmung) § 14 Abs. 1 tritt mit 1. September 2018 in Kraft;
+- 3. § 19, § 23, § 29 und § 31 treten mit 1. Jänner 2019 in Kraft.
 (3) Verordnungen zur Durchführung dieses Bundesgesetzes können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie können jedoch frühestens mit dem Tage des Inkrafttretens jener Bestimmungen dieses Bundesgesetzes, auf Grund deren sie erlassen werden, in Kraft gesetzt werden.
 
 ## Art. 7 § 36
-<!-- {"label":"Art. 7 § 36","id":"NOR40163026","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"Art. 7 § 36","id":"NOR40196888","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 § 36. (1) (Verfassungsbestimmung.) Mit der Vollziehung des Artikels I und des § 34 Abs. 1 dieses Bundesgesetzes ist die Bundesregierung betraut.
-(2) Mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Bildung und Frauen betraut.
+(2) Mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Bildung betraut.
