@@ -858,7 +858,7 @@ ist.
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur, sofern aber Landeslehrerinnen oder Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, die Bundesministerin oder der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40189297","since":"2016-12-31","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 45","id":"NOR40197200","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -927,6 +927,11 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 - 1. § 42r samt Überschrift mit 1. September 2016,
 - 2. § 42o samt Überschriften und § 42p samt Überschrift mit 1. Jänner 2017,
 - 3. § 42q samt Überschrift mit 1. Mai 2017.
+(42) In der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 treten in Kraft:
+- 1. § 13 Abs. 1 Z 3 Einleitungsteil und lit. d, § 35 Abs. 4 Z 1 und § 36 Abs. 1 mit 1. Juli 2016,
+- 2. § 11 Abs. 1 Z 5 lit. c in der Fassung des Art. 9 Z 3 (Anm.: richtig: Art. 38 Z 4) des Bundesgesetzes BGBl. I Nr. 138/2017 und § 13 Abs. 1 Z 3 lit. b mit 1. September 2016,
+- 3. § 4 Abs. 1a, § 11 Abs. 1a, § 13 Abs. 1a, § 42 Z 1 und 4 bis 9 (Anm.: richtig wäre 2 bis 9) sowie § 42s samt Überschriften mit 1. September 2018,
+- 4. § 11 Abs. 1 Z 5 Einleitungsteil und lit. a bis c in der Fassung des Art. 9 Z 2 (Anm.: richtig: Art. 38 Z 3) des Bundesgesetzes BGBl. I Nr. 138/2017, § 35 Abs. 4 Z 2 und § 42 Z 2 und 3 mit 1. Jänner 2019.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40053727","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
