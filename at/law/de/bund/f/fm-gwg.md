@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz ist auf Kredit- und Finanzinstitute (Verpflichtete) anzuwenden. Davon ausgenommen sind die in anderen Mitgliedstaaten gelegenen Zweigstellen bzw. Zweigniederlassungen von Kredit- und Finanzinstituten mit Sitz im Inland.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40189663","since":"2017-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40196794","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->
 
 **Begriffsbestimmungen**
 § 2. Für die Zwecke dieses Bundesgesetzes bezeichnet der Ausdruck:
@@ -35,16 +35,7 @@ language_status: "official"
   - f) ein Zahlungsinstitut gemäß § 7 ZaDiG;
   - g) die Post hinsichtlich ihres Geldverkehrs;
   - h) Finanzinstitute gemäß Art. 3 Z 2 lit. a bis d der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat mit dem über im Inland gelegene Zweigstellen bzw. Zweigniederlassungen ausgeübten Geschäftsbetrieb sowie im Inland gelegene Zweigstellen bzw. Zweigniederlassungen von solchen Finanzinstituten, die in Drittländern zugelassen sind.
-- 3. wirtschaftlicher Eigentümer: die natürlichen Personen, in deren Eigentum oder unter deren Kontrolle der Kunde letztlich steht. Der Begriff des wirtschaftlichen Eigentümers umfasst insbesondere:
-  - a) bei Gesellschaften:
-    - aa) die natürlichen Personen, in deren Eigentum oder unter deren Kontrolle eine Rechtsperson über das direkte oder indirekte Halten oder Kontrollieren eines ausreichenden Anteils von Aktien oder Stimmrechten jener Rechtsperson, einschließlich über Beteiligungen in Form von Inhaberaktien, letztlich steht, bei der es sich nicht um eine auf einem geregelten Markt notierte Gesellschaft handelt, die dem Gemeinschaftsrecht entsprechenden Offenlegungsanforderungen oder gleichwertigen internationalen Standards unterliegt;
-ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriterium erfüllt wird;
-    - bb) die natürlichen Personen, die auf andere Weise die Kontrolle über die Geschäftsleitung einer Rechtsperson ausüben;
-  - b) bei Rechtspersonen, wie beispielsweise Stiftungen, und bei Trusts, die Gelder verwalten oder verteilen:
-    - aa) sofern die künftigen Begünstigten bereits bestimmt wurden, jene natürlichen Personen, die die Begünstigten von 25% oder mehr der Zuwendungen eines Trusts oder einer Rechtsperson sind;
-    - bb) sofern die Einzelpersonen, die Begünstigte des Trusts oder der Rechtsperson sind, noch nicht bestimmt wurden, die Gruppe von Personen, in deren Interesse hauptsächlich der Trust oder die Rechtsperson wirksam ist oder errichtet wurde;
-    - cc) die natürlichen Personen, die eine Kontrolle über 25% oder mehr des Vermögens eines Trusts oder einer Rechtsperson ausüben;
-- 4. Dienstleister für Trusts oder Gesellschaften: jede Person, die gewerbsmäßig eine der folgenden Dienstleistungen für Dritte erbringt:
+- 3. wirtschaftlicher Eigentümer: ein wirtschaftlicher Eigentümer gemäß § 2 WiEReG. § 2 Z 1 WiEReG ist nicht auf börsenotierte Gesellschaften anzuwenden, deren Wertpapiere zum Handel auf einem geregelten Markt in einem oder mehreren Mitgliedstaaten zugelassen sind, oder börsenotierte Gesellschaften aus Drittländern, die gemäß einer auf Grund des § 85 Abs. 10 BörseG durch die FMA zu erlassenden Verordnung Offenlegungsanforderungen unterliegen, die dem Unionsrecht entsprechen oder mit diesem vergleichbar sind. 4. Dienstleister für Trusts oder Gesellschaften: jede Person, die gewerbsmäßig eine der folgenden Dienstleistungen für Dritte erbringt:
   - a) Gründung von Gesellschaften oder anderen juristischen Personen;
   - b) Ausübung der Leitungs- oder Geschäftsführungsfunktion einer Gesellschaft, der Funktion eines Gesellschafters einer Personengesellschaft oder einer vergleichbaren Funktion bei einer anderen juristischen Person oder Bestellung einer anderen Person für die zuvor genannten Funktionen;
   - c) Bereitstellung eines Sitzes, einer Geschäfts-, Post- oder Verwaltungsadresse und anderer damit zusammenhängender Dienstleistungen für eine Gesellschaft, eine Personengesellschaft oder eine andere juristische Person oder Rechtsvereinbarung;
@@ -60,7 +51,7 @@ ein Anteil von 25 % plus einer Aktie gilt als ausreichend, damit dieses Kriteriu
   - d) Mitglieder von obersten Gerichtshöfen, Verfassungsgerichtshöfen oder sonstigen hohen Gerichten, gegen deren Entscheidungen, von außergewöhnlichen Umständen abgesehen, kein Rechtsmittel mehr eingelegt werden kann; im Inland betrifft dies insbesondere Richter des Obersten Gerichtshofs, des Verfassungsgerichtshofs und des Verwaltungsgerichtshofs;
   - e) Mitglieder von Rechnungshöfen oder der Leitungsorgane von Zentralbanken; im Inland betrifft dies insbesondere den Präsidenten des Bundesrechnungshofes sowie die Direktoren der Landesrechnungshöfe und Mitglieder des Direktoriums der Oesterreichischen Nationalbank;
   - f) Botschafter, Geschäftsträger und hochrangige Offiziere der Streitkräfte; im Inland sind hochrangige Offiziere der Streitkräfte insbesondere Militärpersonen ab dem Dienstgrad Generalleutnant;
-  - g) Mitglieder der Verwaltungs-, Leitungs- oder Aufsichtsorgane staatseigener Unternehmen; im Inland betrifft dies insbesondere Unternehmen bei denen der Bund oder ein Land mit mindestens 50% v.H. des Stamm-, Grund- oder Eigenkapitals beteiligt ist oder die der Bund oder ein Land alleine betreibt oder die der Bund oder ein Land durch finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen tatsächlich beherrscht;
+  - g) Mitglieder der Verwaltungs-, Leitungs- oder Aufsichtsorgane staatseigener Unternehmen; im Inland betrifft dies insbesondere Unternehmen bei denen der Bund mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt ist oder die der Bund alleine betreibt oder die der Bund durch finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen tatsächlich beherrscht; bei Unternehmen an denen ein Land mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt ist oder die ein Land alleine betreibt oder die ein Land durch finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen tatsächlich beherrscht – sofern der jährliche Gesamtumsatz eines solchen Unternehmens 1 000 000 Euro übersteigt – der Vorstand bzw. die Geschäftsführung. Der jährliche Gesamtumsatz bestimmt sich nach den jährlichen Umsatzerlösen aus dem letzten festgestellten Jahresabschluss.
   - h) Direktoren, stellvertretende Direktoren und Mitglieder des Leitungsorgans oder eine vergleichbare Funktion bei einer internationalen Organisation.
 Keine der unter lit. a bis h genannten öffentlichen Funktionen umfasst Funktionsträger mittleren oder niedrigeren Ranges.
 - 7. Familienmitglieder: insbesondere
@@ -215,7 +206,7 @@ die vor dem 1. August 1996 eröffnet oder eingegangen worden sind, sind nur dann
 - 5. sich im Falle von Durchlaufkonten („payable-through accounts“) zu vergewissern, dass das Respondenzinstitut die Identität der Kunden, die direkten Zugang zu den Konten des Respondenzinstituts haben, überprüft hat und diese Kunden ferner einer kontinuierlichen Überwachung unterzogen sind; sowie dass das Respondenzinstitut in der Lage ist, dem Verpflichteten auf dessen Ersuchen entsprechende Daten in Bezug auf diese Sorgfaltspflichten gegenüber Kunden vorzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40189672","since":"2017-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40196795","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->
 
 **Transaktionen und Geschäftsbeziehungen mit politisch exponierten Personen**
 § 11. (1) Die Verpflichteten haben zusätzlich zu den in § 6 festgelegten Sorgfaltspflichten gegenüber Kunden
@@ -224,6 +215,7 @@ die vor dem 1. August 1996 eröffnet oder eingegangen worden sind, sind nur dann
   - a) die Zustimmung ihrer Führungsebene einzuholen, bevor sie Geschäftsbeziehungen zu diesen Personen aufnehmen oder fortführen,
   - b) angemessene Maßnahmen zu ergreifen, um die Herkunft des Vermögens und der Gelder, die im Rahmen von Geschäftsbeziehungen oder Transaktionen mit diesen Personen eingesetzt werden, zu bestimmen und
   - c) die Geschäftsbeziehung einer verstärkten kontinuierlichen Überwachung zu unterziehen.
+Wenn die wirtschaftlichen Eigentümer des Kunden gemäß § 2 Z 1 lit. b sublit. cc WiEReG ermittelt wurden, ist Z 2 im Falle von inländischen politisch exponierten Personen nicht anzuwenden, wenn keine Risikofaktoren vorliegen, die ein erhöhtes Risiko indizieren.
 (2) Versicherungsunternehmen haben angemessene Maßnahmen zu treffen, um zu bestimmen, ob es sich bei dem Begünstigten aus einem Lebensversicherungsvertrag und/oder, sofern erforderlich, bei dem wirtschaftlichen Eigentümer des Begünstigten um eine politisch exponierte Personen handelt. Diese Maßnahmen sind spätestens vor der Auszahlung oder zum Zeitpunkt der vollständigen oder teilweisen Abtretung des Lebensversicherungsvertrages zu treffen. Falls erhöhte Risiken ermittelt wurden, haben die Verpflichteten zusätzlich zu den in § 6 festgelegten Sorgfaltspflichten gegenüber Kunden
 - 1. ihre Führungsebene vor der Auszahlung zu unterrichten und
 - 2. die gesamte Geschäftsbeziehung zu dem Versicherungsnehmer einer verstärkten Überprüfung zu unterziehen.
@@ -356,7 +348,7 @@ Auszahlungen von solchen Spareinlagen dürfen erst nach Ablauf von sieben Kalend
 § 22. Die Verpflichteten haben über Systeme zu verfügen, die es ihnen ermöglichen, über sichere Kommunikationskanäle und auf eine Art und Weise, die die vertrauliche Behandlung der Anfragen sicherstellt, auf Anfragen der Geldwäschemeldestelle oder der FMA, die diesen zur Verhinderung oder Verfolgung von Geldwäscherei oder Terrorismusfinanzierung erforderlich erscheinen, vollständig und rasch Auskunft darüber zu geben, ob sie mit bestimmten Personen eine Geschäftsbeziehung unterhalten oder während eines Zeitraums von fünf Jahren vor der Anfrage unterhalten haben, sowie über die Art dieser Geschäftsbeziehung.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40189684","since":"2017-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40196796","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->
 
 **Anforderungen an die interne Organisation und Schulungen**
 § 23. (1) Die Verpflichteten haben Strategien, Kontrollen und Verfahren zur wirksamen Minderung und Steuerung der auf Unionsebene, auf nationaler Ebene und auf Unternehmensebene ermittelten Risiken von Geldwäscherei und Terrorismusfinanzierung einzurichten, die in einem angemessenen Verhältnis zu Art und Größe des Verpflichteten zu stehen haben. Dabei haben sie den Bericht der Europäischen Kommission gemäß Art. 6 Abs. 1 der Richtlinie (EU) 2015/849, die nationale Risikoanalyse (§ 3) und die Risikoanalyse auf Unternehmensebene (§ 4) zu berücksichtigen. Die Strategien, Kontrollen und Verfahren haben insbesondere Folgendes zu umfassen:
@@ -367,7 +359,7 @@ Auszahlungen von solchen Spareinlagen dürfen erst nach Ablauf von sieben Kalend
 - 5. die Aufbewahrung von Unterlagen und
 - 6. die Vorkehrungen zur Einhaltung des Abs. 6
 (2) Die Strategien, Kontrollen und Verfahren (Abs. 1) sind in schriftlicher Form festzulegen und vom Leitungsorgan zu genehmigen; sie sind laufend anzuwenden und sofern erforderlich entsprechend anzupassen. Die laufende Einhaltung der internen Vorschriften, die Teil der Strategien, Kontrollen und Verfahren sind, durch die diesen unterworfenen Mitarbeiter, ist durch den besonderen Beauftragten (Abs. 3) zu überwachen. Dieser ist insbesondere auch für die Einhaltung der gruppenweiten Strategien und Verfahren gemäß § 24 verantwortlich. Darüber hinaus hat eine risikobasierte unabhängige Prüfung der Strategien, Verfahren und Kontrollen sowie deren laufenden Anwendung durch die interne Revision zu erfolgen. Sofern Verpflichtete zur Einrichtung einer internen Revision nicht verpflichtet sind und eine unabhängige Prüfung im Hinblick auf Art und Umfang der Geschäftstätigkeit erforderlich ist, hat die Prüfung durch eine unabhängige Stelle zu erfolgen.
-(3) Die Verpflichteten haben innerhalb ihres Unternehmens einen besonderen Beauftragten zur Sicherstellung der Einhaltung der Bestimmungen dieses Bundesgesetzes zu bestellen. Die Position des besonderen Beauftragten ist so einzurichten, dass dieser lediglich dem Leitungsorgan gegenüber verantwortlich ist und dem Leitungsorgan direkt – ohne Zwischenebenen – zu berichten hat. Weiters ist ihm freier Zugang zu sämtlichen Informationen, Daten, Aufzeichnungen und Systemen, die in irgendeinem möglichen Zusammenhang mit Geldwäscherei und Terrorismusfinanzierung stehen könnten, sowie ausreichende Befugnisse zur Durchsetzung der Einhaltung der Bestimmungen dieses Bundesgesetzes einzuräumen. Verpflichtete haben durch entsprechende organisatorische Vorkehrungen sicherzustellen, dass die Aufgaben des besonderen Beauftragten jederzeit vor Ort erfüllt werden können. Die Verpflichteten haben sicherzustellen, dass der besondere Beauftragte jederzeit über ausreichende Berufsqualifikationen, Kenntnisse und Erfahrungen verfügt (fachliche Qualifikation) und zuverlässig und integer ist (persönliche Zuverlässigkeit).
+(3) Die Verpflichteten haben einen besonderen Beauftragten zur Sicherstellung der Einhaltung der Bestimmungen dieses Bundesgesetzes zu bestellen. Die Position des besonderen Beauftragten ist so einzurichten, dass dieser lediglich dem Leitungsorgan gegenüber verantwortlich ist und dem Leitungsorgan direkt – ohne Zwischenebenen – zu berichten hat. Weiters ist ihm freier Zugang zu sämtlichen Informationen, Daten, Aufzeichnungen und Systemen, die in irgendeinem möglichen Zusammenhang mit Geldwäscherei und Terrorismusfinanzierung stehen könnten, sowie ausreichende Befugnisse zur Durchsetzung der Einhaltung der Bestimmungen dieses Bundesgesetzes einzuräumen. Verpflichtete haben durch entsprechende organisatorische Vorkehrungen sicherzustellen, dass die Aufgaben des besonderen Beauftragten jederzeit vor Ort erfüllt werden können. Die Verpflichteten haben sicherzustellen, dass der besondere Beauftragte jederzeit über ausreichende Berufsqualifikationen, Kenntnisse und Erfahrungen verfügt (fachliche Qualifikation) und zuverlässig und integer ist (persönliche Zuverlässigkeit).
 (4) Die Verpflichteten haben ein Mitglied des Leitungsorgans zu bestimmen, das für die Einhaltung der Bestimmungen, die der Verhinderung oder der Bekämpfung der Geldwäscherei oder der Terrorismusfinanzierung dienen, zuständig ist.
 (5) Die Verpflichteten haben durch Maßnahmen, die in angemessenem Verhältnis zu ihren Risiken, ihrer Art und ihrer Größe stehen, sicherzustellen, dass ihre Beschäftigten die Bestimmungen, die der Verhinderung oder der Bekämpfung der Geldwäscherei oder der Terrorismusfinanzierung dienen, in dem Ausmaß kennen, das für die Erfüllung ihrer Aufgaben erforderlich ist. Diese Maßnahmen haben unter anderem die Teilnahme der zuständigen Beschäftigten an besonderen fortlaufenden Fortbildungsprogrammen einzuschließen, bei denen sie lernen, möglicherweise mit Geldwäscherei oder Terrorismusfinanzierung zusammenhängende Transaktionen zu erkennen und sich in solchen Fällen richtig zu verhalten.
 (6) Im Übrigen haben die Verpflichteten bei der Auswahl ihrer Beschäftigten auf Zuverlässigkeit in Bezug auf deren Verbundenheit mit den rechtlichen Werten zu achten; ebenso ist vor der Wahl ihrer Aufsichtsräte auf deren Verbundenheit mit den rechtlichen Werten zu achten.
@@ -592,14 +584,15 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 (3) Die FMA kann Verordnungen auf Grund der Ermächtigungen in diesem Bundesgesetz bereits von dem seiner Kundmachung folgenden Tag an erlassen. Diese Verordnungen dürfen frühestens mit dem Inkrafttreten der entsprechenden Ermächtigungen in Kraft gesetzt werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40195218","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 43","id":"NOR40196797","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->
 
 **Inkrafttreten von Änderungen**
 § 43. (1) § 46 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 26. Juni 2017 in Kraft.
 (2) § 2 Z 2 lit. c, § 28 Abs. 4, § 31 Abs. 3 Z 2, § 35 Abs. 3 und § 44 Abs. 1 Z 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft. § 33 samt Überschrift, § 34 Abs. 4 und § 35 Abs. 4 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
+(3) § 2 Z 3, Z 6 lit. g, § 11 Abs. 1 Schlussteil, § 23 Abs. 3 und § 44 Abs. 1 Z 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40195219","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 44","id":"NOR40196798","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->
 
 **Verweisungen**
 § 44. (1) Soweit in diesem Bundesgesetz auf folgende Gesetze verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden:
@@ -624,7 +617,7 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 - 19. Investmentfondsgesetz 2011 (InvFG 2011), BGBl. I Nr. 77/2011;
 - 20. Alternative Investmentfonds Manager-Gesetz (AIFMG), BGBl. I Nr. 135/2013;
 - 21. Versicherungsaufsichtsgesetz 2016 (VAG 2016), BGBl. I Nr. 34/2015;
-- 22. Wirtschaftliche Eigentümer Registergesetz (WiEReG), BGBl. I Nr. xxx/2017.
+- 22. Wirtschaftliche Eigentümer Registergesetz (WiEReG), BGBl. I Nr. 136/2017.
 (2) Soweit in diesem Bundesgesetz auf Richtlinien der Europäischen Union verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in der nachfolgend genannten Fassung anzuwenden:
 - 1. Richtlinie 2007/64/EG über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 97/7/EG, 2002/65/EG, 2005/60/EG und 2006/48/EG sowie zur Aufhebung der Richtlinie 97/5/EG, ABl. Nr. L 319 vom 5.12.2007, S. 1, zuletzt geändert durch die Richtlinie 2009/111/EG ABl. Nr. L 302 vom 17.11.2009, S. 97;
 - 2. Richtlinie 2009/110/EG über die Aufnahme, Ausübung und Beaufsichtigung der Tätigkeit von E-Geld-Instituten, zur Änderung der Richtlinien 2005/60/EG und 2006/48/EG sowie zur Aufhebung der Richtlinie 2000/46/EG, ABl. Nr. L 267 vom 10.10.2009, S. 7;
@@ -665,18 +658,15 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 - 4. hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40195203","since":"2017-07-27"} -->
+<!-- {"label":"Art. 1","id":"NOR40196799","since":"2017-09-16"} -->
 
 **Artikel 1**
-**Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 107/2017, zu den §§ 2, 28, 31, 33, 34, 35, 44 und 46, BGBl. I Nr. 118/2016)**
-Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
-- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
-- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
-Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
-- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
-- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
-- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 136/2017 zu den §§ 2, 11, 23 und 44, BGBl. I Nr. 118/2016)**
+Durch dieses Bundesgesetz werden
+- 1. Art. 30 und 31 der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015 S. 73, und
+- 2. Art. 1 der Richtlinie (EU) 2016/2258 zur Änderung der Richtlinie 2011/16/EU bezüglich des Zugangs von Steuerbehörden zu Informationen zur Bekämpfung der Geldwäsche, ABl. Nr. L 342 vom 16.12.2016 S. 1 im Hinblick auf den Zugang der Abgabenbehörden zu den Mechanismen, Verfahren, Dokumenten und Informationen gemäß Art. 30 und 31 der Richtlinie (EU) 2015/849
+umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40189709","since":"2017-01-01"} -->
