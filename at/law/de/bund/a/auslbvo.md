@@ -34,7 +34,7 @@ language_status: "official"
 - 16. AusländerInnen, die seit mindestens drei Monaten zum Asylverfahren zugelassen sind, hinsichtlich der Erbringung von einfachen haushaltstypischen Dienstleistungen in Privathaushalten gemäß § 1 Abs. 1 des Dienstleistungsscheckgesetzes (DLSG), BGBl. I Nr. 45/2005.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40191868","since":"2017-04-01","amended_by":"BGBl. II Nr. 89/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40197830","since":"2017-09-22","amended_by":"BGBl. II Nr. 257/2017"} -->
 
 § 2. (1) Diese Verordnung tritt mit 1. Oktober 1990 in Kraft.
 (2) § 1 Z 4, 7 und 8 in der Fassung der Verordnung BGBl. Nr. 729/1993 treten mit 1. November 1993 in Kraft.
@@ -43,3 +43,4 @@ language_status: "official"
 (5) § 1 Z 14 in der Fassung der Verordnung BGBl. II Nr. 367/2014 tritt mit 1. Jänner 2015 in Kraft.
 (6) § 1 Z 2, 12,13,14 und 15 in der Fassung der Verordnung BGBl. II Nr. 178/2016 tritt mit 15. Juli 2016 in Kraft.
 (7) § 1 Z 15 und Z 16 in der Fassung der Verordnung BGBl. II Nr. 89/2017 tritt mit 1. April 2017 in Kraft.
+(8) § 1 Z 2 und 14 in der Fassung der Verordnung BGBl. II Nr. 257/2017 treten mit 26. September 2017 in Kraft.
