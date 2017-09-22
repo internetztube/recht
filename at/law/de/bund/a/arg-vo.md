@@ -32,7 +32,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40182333","since":"2016-06-28","amended_by":"BGBl. II Nr. 156/2016"} -->
+<!-- {"label":"Anl. 1","id":"NOR40197832","since":"2017-09-22","amended_by":"BGBl. II Nr. 258/2017"} -->
 
 **Anlage**
 **Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)**
@@ -201,6 +201,8 @@ sofern alle diese Arbeiten aus Gründen der Sicherheit der Allgemeinheit bzw. de
   - f) Einbauten und Montagen auf Baustellen von Kraftwerken, die nur während der Durchführung der Bauarbeiten im Sinne der lit. c bis e durchgeführt werden können.
 - 3. Transportbeton
 Belieferung von während der Wochenend- und Feiertagsruhe durchgeführten gesetzlich erlaubten öffentlichen Bauvorhaben, der Betrieb der Mischanlage und das Abfüllen in die Fahrmischer.
+- 4. Gleitbauarbeiten
+Gleitbauarbeiten (z. B. bei der Neuerrichtung von Silos), die aus bautechnischen Gründen einen kontinuierlichen Arbeitsablauf von mehr als 152 Stunden erfordern.
 **VI. Leder und Textil**
 - 1. Gerberei
   - a) Chrom- und pflanzliche Gerberei; Weiß- und Sämischgerberei
