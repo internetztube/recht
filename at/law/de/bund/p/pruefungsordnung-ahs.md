@@ -209,12 +209,12 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 (3) Die Verwendung eines (elektronischen) Wörterbuches ist zulässig. Der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40139974","since":"2012-09-01"} -->
+<!-- {"label":"§ 18","id":"NOR40197892","since":"2017-09-30","amended_by":"BGBl. II Nr. 264/2017"} -->
 
 **Inhalt und Umfang der Klausurarbeit im Prüfungsgebiet „Mathematik“**
 § 18. (1) Im Rahmen der Klausurarbeit im Prüfungsgebiet „Mathematik“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit zwei voneinander unabhängigen Aufgabenbereichen schriftlich vorzulegen. Ein Aufgabenbereich hat mehrere voneinander unabhängige Aufgaben in grundlegenden Kompetenzbereichen zu betreffen (Grundkompetenzen). Der zweite Aufgabenbereich hat voneinander unabhängige Aufgaben, die in Teilaufgaben gegliedert sein können, in vertieften Kompetenzbereichen mit kontextbezogenen oder innermathematischen Problemstellungen zur Vernetzung und eigenständigen Anwendung von Grundkompetenzen sowie deren weitergehenden Reflexionen zu beinhalten (Vernetzung von Grundkompetenzen). Die beiden Aufgabenbereiche sind in zeitlicher Abfolge voneinander getrennt vorzulegen und zu bearbeiten.
 (2) Die Arbeitszeit hat 270 Minuten zu betragen, wobei 120 Minuten auf den Aufgabenbereich „Grundkompetenzen“ und 150 Minuten auf den Aufgabenbereich „Vernetzung von Grundkompetenzen“ zu entfallen haben.
-(3) Bei der Bearbeitung beider Aufgabenbereiche sind der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von approbierten Formelsammlungen und elektronischen Hilfsmitteln zulässig. Die Minimalanforderungen an elektronische Hilfsmittel sind grundlegende Funktionen zur Darstellung von Funktionsgraphen, zum numerischen Lösen von Gleichungen und Gleichungssystemen, zur Ermittlung von Ableitungs- bzw. Stammfunktionen, zur numerischen Integration sowie zur Unterstützung bei Methoden und Verfahren in der Stochastik.
+(3) Bei der Bearbeitung beider Aufgabenbereiche sind der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von Formelsammlungen, die vom zuständigen Regierungsmitglied für die Klausurarbeit freigegeben oder zur Verfügung gestellt werden, und elektronischen Hilfsmitteln zulässig. Die Minimalanforderungen an elektronische Hilfsmittel sind grundlegende Funktionen zur Darstellung von Funktionsgraphen, zum numerischen Lösen von Gleichungen und Gleichungssystemen, zur Ermittlung von Ableitungs- bzw. Stammfunktionen, zur numerischen Integration sowie zur Unterstützung bei Methoden und Verfahren in der Stochastik.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40139975","since":"2012-09-01"} -->
@@ -277,7 +277,7 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 (3) Für die Durchführung gilt § 30 Abs. 2 bis 4 mit der Maßgabe, dass zur Vorbereitung eine angemessene, mindestens 30 Minuten umfassende Frist einzuräumen ist und die Prüfungsdauer 25 Minuten nicht überschreiten darf.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40180975","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
+<!-- {"label":"§ 27","id":"NOR40197893","since":"2017-09-30","amended_by":"BGBl. II Nr. 264/2017"} -->
 
 **3. Unterabschnitt**
 **Mündliche Prüfung**
@@ -309,42 +309,42 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 - 23. „Sportkunde“,
 - 24. Prüfungsgebiet entsprechend einem (schulautonomen) Pflicht-, Frei- oder Wahlpflichtgegenstand, welcher in der Oberstufe im Ausmaß von mindestens vier Stunden bis mindestens zur vorletzten Schulstufe besucht wurde,
 - 25. „Musikkunde“,
-- 26. „Instrumentalunterricht“,
+- 26. „Instrumentalmusik und Gesang“,
 - 27. „Bildnerisches Gestalten und Werkerziehung“.
 (2) Die mündliche Prüfung hat je nach gewählter Prüfungsform gemäß § 2 Abs. 3 letzter Satz nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten drei oder zwei mündliche Teilprüfungen aus inhaltlich und fachlich unterschiedlichen Prüfungsgebieten gemäß Abs. 1 Z 1 bis 27 zu umfassen. Es können nur solche Prüfungsgebiete gewählt werden, deren entsprechende Unterrichtsgegenstände bei drei mündlichen Teilprüfungen in der Oberstufe im Ausmaß von insgesamt mindestens 15 Wochenstunden und bei zwei mündlichen Teilprüfungen in der Oberstufe im Ausmaß von insgesamt mindestens zehn Wochenstunden besucht wurden. Dabei kann der einem Prüfungsgebiet entsprechende Unterrichtsgegenstand um einen von der Prüfungskandidatin oder vom Prüfungskandidaten besuchten „Wahlpflichtgegenstand zur Vertiefung und Erweiterung vom Schüler besuchter Pflichtgegenstände“ ergänzt werden.
 (3) Das Prüfungsgebiet „Religion“ oder ein einem Freigegenstand entsprechendes Prüfungsgebiet darf nur dann gewählt werden, wenn der dem Prüfungsgebiet entsprechende Unterrichtsgegenstand zumindest in der letzten lehrplanmäßig vorgesehenen Schulstufe besucht wurde und über allenfalls nicht besuchte Schulstufen die erfolgreiche Ablegung einer Externistenprüfung nachgewiesen wird.
 (4) Die Wahl der Prüfungsgebiete gemäß Abs. 1 bis 3 sowie deren Bekanntgabe durch die Prüfungskandidatin oder den Prüfungskandidat hat bis 15. Jänner der letzten Schulstufe zu erfolgen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40180976","since":"2016-09-01","amended_by":"BGBl. II Nr. 107/2016"} -->
+<!-- {"label":"§ 28","id":"NOR40197894","since":"2017-09-30","amended_by":"BGBl. II Nr. 264/2017"} -->
 
 **Themenbereiche der mündlichen Teilprüfungen**
-§ 28. (1) Die Schulleiterin oder der Schulleiter hat für jedes Prüfungsgebiet der mündlichen Prüfung die jeweiligen Fachlehrerinnen und -lehrer und erforderlichenfalls weitere fachkundige Lehrerinnen und Lehrer zu einer Konferenz einzuberufen. Diese Lehrerinnen- und Lehrerkonferenz hat für jede Abschlussklasse oder -gruppe für jedes Prüfungsgebiet gemäß § 27 Abs. 1 pro Wochenstunde in der Oberstufe drei, jedoch insgesamt höchstens 24 Themenbereiche festzulegen und bis spätestens Ende November der letzten Schulstufe gemäß § 79 des Schulunterrichtsgesetzes kund zu machen.
+§ 28. (1) Die Schulleiterin oder der Schulleiter hat für jedes Prüfungsgebiet der mündlichen Prüfung die jeweiligen Fachlehrerinnen und -lehrer und erforderlichenfalls weitere fachkundige Lehrerinnen und Lehrer zu einer Konferenz einzuberufen. Diese Lehrerinnen- und Lehrerkonferenz hat für jede Abschlussklasse oder -gruppe für jedes Prüfungsgebiet gemäß § 27 Abs. 1 pro Wochenstunde in der Oberstufe mindestens zwei und höchstens drei, jedoch insgesamt höchstens 18 Themenbereiche festzulegen und bis spätestens Ende November der letzten Schulstufe gemäß § 79 des Schulunterrichtsgesetzes kundzumachen..
 (2) Abweichend von Abs. 1 ist durch die Lehrerinnen- und Lehrerkonferenz für die angeführten Prüfungsgebiete folgende Anzahl an Themenbereichen festzulegen:
-- 1. für „Instrumentalunterricht“ (Pflicht- oder Wahlpflichtgegenstand) sowie „Bildnerisches Gestalten und Werkerziehung“ sechs Themenbereiche,
-- 2. für den „Zur Vertiefung und Erweiterung vom Schüler bzw. von der Schülerin besuchter Pflichtgegenstände“ Wahlpflichtgegenstand „Bildnerische Erziehung“ und „Musikerziehung“ zehn Themenbereiche,
+- 1. für „Instrumentalmusik und Gesang“ (Pflicht- oder Wahlpflichtgegenstand) sowie „Bildnerisches Gestalten und Werkerziehung“ sechs Themenbereiche,
+(Anm.: Z 2 aufgehoben durch Art. I Z 4, BGBl. I Nr. 264/2017)
 - 3. für „Lebende Fremdsprache (dreijährig)“, den (schulautonomen) Pflicht-, Frei- oder Wahlpflichtgegenstand Lebende Fremdsprache im Ausmaß von sechs bis neun Wochenstunden sowie den eigenständigen Wahlpflichtgegenstand „Informatik“ je zwölf Themenbereiche (bei schulautonomer Erhöhung der Wochenstundenzahl in Informatik zusätzlich zwei Themenbereiche für jede weitere Wochenstunde),
-- 3a. für „Religion“ je nach Lehrplan zwölf bis 18 Themenbereiche,
-- 4. für „Lebende Fremdsprache (vierjährig)“, „Latein“ (vierjährig), „Griechisch“ sowie „Musikerziehung“ (bei sieben Wochenstunden) und „Bildnerische Erziehung“ (bei sieben Wochenstunden) je 18 Themenbereiche und
-- 5. für „Musikerziehung“ und „Bildnerische Erziehung“ (bei je acht Wochenstunden) je 20 Themenbereiche.
+- 3a. für „Religion“ je nach Lehrplan zwölf bis 18 Themenbereiche und
+- 4. für „Lebende Fremdsprache (vierjährig)“, „Latein (vierjährig)“ sowie „Griechisch“ je 14 Themenbereiche.
+(Anm.: Z 5 aufgehoben durch Art. I Z 4, BGBl. I Nr. 264/2017)
 Wird ein einem Prüfungsgebiet entsprechender Unterrichtsgegenstand um einen von der Prüfungskandidatin oder vom Prüfungskandidaten besuchten „Wahlpflichtgegenstand zur Vertiefung und Erweiterung vom Schüler besuchter Pflichtgegenstände“ ergänzt, so ist die Anzahl der Themenbereiche aliquot zu den Stunden des Unterrichtsgegenstandes und des Wahlpflichtgegenstandes festzulegen.
 (3) Die Vorlage aller Themenbereiche zur Ziehung von zwei Themenbereichen durch die Prüfungskandidatin oder den Prüfungskandidaten hat durch die Vorsitzende oder den Vorsitzenden der Prüfungskommission so zu erfolgen, dass der Prüfungskandidatin oder dem Prüfungskandidaten bei der Ziehung nicht bekannt ist, welche beiden Themenbereiche sie oder er zieht. Einer der beiden gezogenen Themenbereiche ist von der Prüfungskandidatin oder vom Prüfungskandidaten für die mündliche Teilprüfung zu wählen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40180977","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
+<!-- {"label":"§ 29","id":"NOR40197895","since":"2017-09-30","amended_by":"BGBl. II Nr. 264/2017"} -->
 
 **Kompetenzorientierte Aufgabenstellungen der mündlichen Teilprüfungen**
 § 29. (1) Im Rahmen der mündlichen Teilprüfung ist jeder Prüfungskandidatin und jedem Prüfungskandidaten im gewählten Themenbereich eine kompetenzorientierte Aufgabenstellung, welche in voneinander unabhängige Aufgaben mit Anforderungen in den Bereichen der Reproduktions- und Transferleistungen sowie der Reflexion und Problemlösung gegliedert sein kann, schriftlich vorzulegen. Gleichzeitig mit der Aufgabenstellung sind die allenfalls zur Bearbeitung der Aufgaben erforderlichen Hilfsmittel vorzulegen.
 (2) Jede Prüferin und jeder Prüfer hat zu jedem Themenbereich bei mehr als einer Prüfungskandidatin oder einem Prüfungskandidaten mindestens zwei kompetenzorientierte Aufgabenstellungen auszuarbeiten.
 (3) In den Prüfungsgebieten „Deutsch“, „Slowenisch“, „Ungarisch“, „Kroatisch“, „Latein (sechsjährig)“, „Latein (vierjährig)“ und „Griechisch“ haben die Aufgabenstellungen von einem Text auszugehen.
 (4) In den Prüfungsgebieten „Lebende Fremdsprache (achtjährig)“, „Lebende Fremdsprache (sechsjährig)“, „Lebende Fremdsprache (vierjährig)“, „Lebende Fremdsprache (dreijährig)“ und „Wahlpflichtgegenstand Lebende Fremdsprache“ haben die Aufgabenstellungen je eine monologische und eine dialogische Aufgabe zu enthalten.
-(5) In den Prüfungsgebieten „Instrumentalunterricht“ und „Bildnerisches Gestalten und Werkerziehung“ ist im Zusammenhang mit der Aufgabenstellung eine Probe des praktischen Könnens abzulegen.
+(5) In den Prüfungsgebieten „Instrumentalmusik und Gesang“ und „Bildnerisches Gestalten und Werkerziehung“ ist im Zusammenhang mit der Aufgabenstellung eine Probe des praktischen Könnens abzulegen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40180978","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
+<!-- {"label":"§ 30","id":"NOR40197896","since":"2017-09-30","amended_by":"BGBl. II Nr. 264/2017"} -->
 
 **Durchführung der mündlichen Prüfung**
-§ 30. (1) In der unterrichtsfreien Zeit vor der mündlichen Prüfung können Arbeitsgruppen zur Vorbereitung auf die mündliche Prüfung eingerichtet werden. Die Vorbereitung in den Arbeitsgruppen hat bis zu vier Unterrichtseinheiten pro Prüfungsgebiet zu umfassen. In den Arbeitsgruppen sind die prüfungsrelevanten Kompetenzanforderungen im jeweiligen Prüfungsgebiet zu behandeln, Prüfungssituationen zu analysieren und lerntechnische Hinweise zur Bewältigung der Lerninhalte zu geben.
+§ 30. (1) In der unterrichtsfreien Zeit vor dem Prüfungstermin der mündlichen Prüfung gemäß § 36 Abs. 2 Z 2 des Schulunterrichtsgesetzes sowie außerhalb des lehrplanmäßigen Unterrichts vor dem Prüfungstermin der mündlichen Prüfung gemäß § 36 Abs. 2 Z 3 lit. a in Verbindung mit § 36 Abs. 3 des Schulunterrichtsgesetzes können für erstmalig zur Hauptprüfung antretende Prüfungskandidatinnen und Prüfungskandidaten Arbeitsgruppen zur Vorbereitung auf die mündliche Prüfung eingerichtet werden. Dies gilt nicht für vorgezogene Teilprüfungen auf der Grundlage des § 23b des Schulunterrichtsgesetzes. Die Vorbereitung in den Arbeitsgruppen hat bis zu vier Unterrichtseinheiten pro Prüfungsgebiet zu umfassen. In den Arbeitsgruppen sind die prüfungsrelevanten Kompetenzanforderungen im jeweiligen Prüfungsgebiet zu behandeln, Prüfungssituationen zu analysieren und lerntechnische Hinweise zur Bewältigung der Lerninhalte zu geben.
 (2) Die Schulleiterin oder der Schulleiter hat die für die ordnungsgemäße Durchführung der mündlichen Prüfung notwendigen Vorkehrungen zu treffen. Über den Verlauf der mündlichen Prüfung ist ein Prüfungsprotokoll zu führen.
 (3) Die oder der Vorsitzende hat für einen rechtskonformen Ablauf der Prüfung zu sorgen.
 (4) Zur Vorbereitung auf jede mündliche Teilprüfung ist eine im Hinblick auf das Prüfungsgebiet und die Aufgabenstellung angemessene Frist von mindestens 20 Minuten, in den Prüfungsgebieten „Lebende Fremdsprache (achtjährig)“, „Lebende Fremdsprache (sechsjährig)“, „Lebende Fremdsprache (vierjährig)“, „Lebende Fremdsprache (dreijährig)“ und „Wahlpflichtgegenstand Lebende Fremdsprache“ jedoch mindestens 15 Minuten, einzuräumen. Für jede mündliche Teilprüfung ist nicht mehr Zeit zu verwenden, als für die Gewinnung einer sicheren Beurteilung erforderlich ist. Die Prüfungsdauer darf dabei zehn Minuten nicht unterschreiten und 20 Minuten nicht überschreiten.
@@ -406,7 +406,7 @@ Wird ein einem Prüfungsgebiet entsprechender Unterrichtsgegenstand um einen von
 Bei vier Klausurarbeiten hat die Klausurprüfung eine weitere schriftliche Klausurarbeit nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten aus einem noch nicht gewählten Prüfungsgebiet gemäß Z 2 zu umfassen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40161448","since":"2014-03-08","amended_by":"BGBl. II Nr. 47/2014"} -->
+<!-- {"label":"§ 34","id":"NOR40197897","since":"2017-09-30","amended_by":"BGBl. II Nr. 264/2017"} -->
 
 **5. Abschnitt**
 **Schlussbestimmungen**
@@ -417,9 +417,10 @@ Bei vier Klausurarbeiten hat die Klausurprüfung eine weitere schriftliche Klaus
 - 2. an den übrigen Formen der allgemein bildenden höheren Schulen im Schuljahr 2014/15 die letzte Schulstufe wiederholen, bis Ende September 2014
 zu erfolgen.
 (3) Abweichend von § 18 Abs. 3 sind bei Klausurarbeiten im Prüfungsgebiet „Mathematik“ bis zum Haupttermin 2017 sowie bei allfälligen Wiederholungen dieser Klausurarbeit über diesen Termin hinaus bei der Bearbeitung beider Aufgabenbereiche der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von approbierten Formelsammlungen und elektronischen Hilfsmitteln zulässig.
+(4) § 27 Abs. 1 Z 26, § 28 Abs. 2 Z 1 und § 29 Abs. 5 in der Fassung vor der Verordnung BGBl. II Nr. 264/2017 sind auf Reifeprüfungen bis zum Wirksamwerden des § 35 Abs. 5 Z 2 sowie auf die Wiederholung von solchen Prüfungen auch über den Zeitpunkt dieses Wirksamwerdens hinaus weiterhin anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40180982","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
+<!-- {"label":"§ 35","id":"NOR40197898","since":"2017-09-30","amended_by":"BGBl. II Nr. 264/2017"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 35. (1) Diese Verordnung, die §§ 17 Abs. 1, 27 Abs. 1 Z 11, 28 Abs. 2 Z 3 und 4 sowie 34 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 264/2012, tritt mit 1. September 2012 in Kraft und ist abweichend von diesem Zeitpunkt
@@ -428,4 +429,8 @@ zu erfolgen.
 anzuwenden.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Unterricht, Kunst und Sport über die Reifeprüfung in den allgemein bildenden höheren Schulen, BGBl. Nr. 432/1990, in der Fassung der Verordnungen BGBl. Nr. 789/1992, BGBl. II Nr. 232/1998, BGBl. II Nr. 96/2000, BGBl. II Nr. 270/2004, BGBl. II Nr. 123/2007 und BGBl. II Nr. 211/2008, außer Kraft.
 (3) § 34 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 47/2014 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-(4) Das Inhaltsverzeichnis zu § 17, § 3 Abs. 1, 1a und 1b, § 4 Abs. 1, § 6 Abs. 2 und 4, § 8 Abs. 2, § 9 Abs. 1, § 10, § 12 Abs. 2 Z 2, 2a, 3 und 11, § 13 Abs. 2, § 14 Abs. 1 und 3, die Überschrift des § 17, § 17 Abs. 1 und 2, § 27 Abs. 1 Z 11, 11a, 21 und 22, § 29 Abs. 3, § 30 Abs. 1, § 31 Abs. 1 Z 2 lit. d sublit. bb, § 32 Abs. 1 Z 2 lit. d sowie § 33 Z 2 lit. a bis f in der Fassung der Verordnung BGBl. II Nr. 107/2016 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; § 8 Abs. 3, 4 und 5, der Einleitungsteil des § 12 Abs. 2, § 16 Abs. 4 sowie § 28 Abs. 2 Z 1, 3 und 4 (Anm.: richtig wäre Z 1, 3 und 3a) in der genannten Fassung treten mit 1. September 2016 in Kraft.
+(4) Das Inhaltsverzeichnis zu § 17, § 3 Abs. 1, 1a und 1b, § 4 Abs. 1, § 6 Abs. 2 und 4, § 8 Abs. 2, § 9 Abs. 1, § 10, § 12 Abs. 2 Z 2, 2a, 3 und 11, § 13 Abs. 2, § 14 Abs. 1 und 3, die Überschrift des § 17, § 17 Abs. 1 und 2, § 27 Abs. 1 Z 11, 11a, 21 und 22, § 29 Abs. 3, § 30 Abs. 1, § 31 Abs. 1 Z 2 lit. d sublit. bb, § 32 Abs. 1 Z 2 lit. d sowie § 33 Z 2 lit. a bis f in der Fassung der Verordnung BGBl. II Nr. 107/2016 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; § 8 Abs. 3, 4 und 5, der Einleitungsteil des § 12 Abs. 2, § 16 Abs. 4 sowie § 28 Abs. 2 Z 1, 3 und 3a in der genannten Fassung treten mit 1. September 2016 in Kraft.
+(5) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 264/2017 treten wie folgt in Kraft:
+- 1. § 18 Abs. 3, § 28 Abs. 1 und Abs. 2 Z 3a und 4, § 30 Abs. 1 sowie § 34 Abs. 4 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 27 Abs. 1 Z 26, § 28 Abs. 2 Z 1 und § 29 Abs. 5 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab 2020 Anwendung.
+§ 28 Abs. 2 Z 2 und 5 tritt mit Ablauf des Tages der Kundmachung der genannten Verordnung im Bundesgesetzblatt außer Kraft.
