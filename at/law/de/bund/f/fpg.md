@@ -23,7 +23,7 @@ language_status: "official"
 (3) Auf EWR-Bürger und Schweizer Bürger finden die §§ 39 Abs. 3, 43 und 45 keine Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40171308","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40194561","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Einreisetitel sind Visa gemäß dem Visakodex, nationale Visa (Visa D) gemäß § 20 Abs. 1 und die Besondere Bewilligung gemäß § 27a.
@@ -86,7 +86,7 @@ language_status: "official"
 § 4. Auf Antrag einer Gemeinde können die Angehörigen ihres Gemeindewachkörpers zur Besorgung der Fremdenpolizei durch Verordnung des Landespolizeidirektors der Landespolizeidirektion unterstellt werden. Sie schreiten bei der Vollziehung dieser Aufgaben für die Landespolizeidirektion ein und können sich der Befugnisse nach dem 3. bis 6. und 12. bis 15. Hauptstück dieses Bundesgesetzes bedienen. Die Unterstellung ist auf Antrag der Gemeinde oder bei Nichterfüllung der dem Gemeindewachkörper übertragenen Aufgaben durch Verordnung des Landespolizeidirektors aufzuheben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40171310","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40194562","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Sachliche Zuständigkeit im Inland**
 § 5. (1) Den Landespolizeidirektionen obliegt
@@ -106,7 +106,7 @@ language_status: "official"
 (6) Enthält eine der in Abs. 5 erwähnten Vereinbarungen keine Bestimmung über die sachliche Zuständigkeit, so obliegt die Ausstellung sowie die Gegenzeichnung der für die Einreise, den Aufenthalt und die Ausreise zugelassenen Dokumente den örtlich zuständigen Landespolizeidirektionen. Der Bundesminister für Inneres kann diese durch Verordnung ermächtigen, solche Dokumente für Personen, welche die Staatsangehörigkeit eines vertragsschließenden Staates besitzen, bei Grenzübergangsstellen auszustellen, wenn hiedurch den Fremden die Erlangung eines solchen Dokumentes zur Ausreise und Einreise wesentlich erleichtert wird.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40171311","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40194564","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Örtliche Zuständigkeit im Inland**
 § 6. (1) Die örtliche Zuständigkeit im Inland für das 3. bis 6. und 12. bis 15. Hauptstück dieses Bundesgesetzes richtet sich nach dem Hauptwohnsitz im Sinn des § 1 Abs. 7 des Bundesgesetzes über das polizeiliche Meldewesen (Meldegesetzes 1991 – MeldeG), BGBl. Nr. 9/1992, in Ermangelung eines solchen nach einem sonstigen Wohnsitz des Fremden im Bundesgebiet. Bei Vorliegen mehrerer sonstiger Wohnsitze ist jener maßgeblich, welcher zuletzt begründet wurde.
@@ -121,7 +121,7 @@ language_status: "official"
 (9) Die örtliche Zuständigkeit zur Durchführung von Verwaltungsstrafverfahren richtet sich in jenen Fällen des Abs. 7, in denen diese nach der Ausstiegsstelle bestimmt wird, nach dieser; in allen anderen Fällen nach dem Verwaltungsstrafgesetz 1991 – VStG, BGBl. Nr. 52.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40171312","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 7","id":"NOR40194565","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Sachliche Zuständigkeit im Ausland**
 § 7. Im Ausland obliegt
@@ -140,7 +140,7 @@ den Vertretungsbehörden.
 (2) Hat der Fremde einen Wohnsitz im Bundesgebiet, richtet sich die örtliche Zuständigkeit im Ausland nach dem Aufenthalt des Fremden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40148974","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40194575","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Beschwerden**
 § 9. (1) Über Beschwerden gegen Entscheidungen der Landespolizeidirektionen entscheiden, sofern nicht anderes bestimmt ist, die Verwaltungsgerichte der Länder.
@@ -156,7 +156,7 @@ den Vertretungsbehörden.
 § 10. Gegen Erkenntnisse der Verwaltungsgerichte der Länder über Beschwerden gegen Entscheidungen der Landespolizeidirektionen steht dem Bundesminister für Inneres das Recht zu, beim Verwaltungsgerichtshof nach Zustellung des Erkenntnisses an die Landespolizeidirektionen Revision zu erheben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40171313","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40194576","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **2. Abschnitt**
 **Besondere Verfahrensregeln für das 3. bis 6. und das 12. bis 15. Hauptstück**
@@ -216,7 +216,7 @@ den Vertretungsbehörden.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40148976","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40194602","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **4. Hauptstück**
 **Rechtmäßigkeit der Einreise, des Aufenthalts und der Ausreise Fremder**
@@ -285,7 +285,7 @@ den Vertretungsbehörden.
 (4) Sofern die Bundesregierung zum Abschluss von Regierungsübereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie unter der Voraussetzung, dass Gegenseitigkeit gewährt wird, vereinbaren, dass Personen, die vom Bundesgebiet aus unerlaubt in das Gebiet eines anderen Staates eingereist sind oder die dort die Voraussetzungen für die Einreise oder zum Aufenthalt nicht oder nicht mehr erfüllen, zur Wiedereinreise in das Bundesgebiet zugelassen werden (Rückübernahmeabkommen).
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40171316","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 20","id":"NOR40194603","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **3. Abschnitt**
 **Bestimmungen zur Visumpflicht**
@@ -305,7 +305,7 @@ den Vertretungsbehörden.
 (6) Visa gemäß Abs. 1 Z 1 sowie gemäß des Visakodex können unter den Voraussetzungen, unter denen für österreichische Staatsbürger österreichische Dienstpässe ausgestellt werden, als Dienstvisa gekennzeichnet werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40171317","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 21","id":"NOR40194604","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Allgemeine Voraussetzungen für die Erteilung von Visa D**
 § 21. (1) Visa gemäß § 20 Abs. 1 Z 1 und 3 bis 5 können einem Fremden auf Antrag erteilt werden, wenn
@@ -331,7 +331,7 @@ In den Fällen des § 20 Abs. 1 Z 4 und 5 hat die Vertretungsbehörde von der Vo
 (4) Wird einer Aufforderung zur Durchführung einer erkennungsdienstlichen Behandlung gemäß § 99 Abs. 1 Z 7 und Abs. 4 nicht Folge geleistet, ist der Antrag auf Erteilung eines Visums zurückzuweisen.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40149011","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 21a","id":"NOR40194606","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Visa für den längerfristigen Aufenthalt**
 § 21a. (1) Die Vertretungsbehörde kann einem Fremden ein Visum zum längerfristigen Aufenthalt im Bundesgebiet erteilen, wenn die Voraussetzungen gemäß § 21 Abs. 1 vorliegen.
@@ -358,7 +358,7 @@ und dadurch das Risiko der nachhaltigen und ernsthaften Gefährdung einer größ
 (3) Die Verordnung hat die Krankheit zu bezeichnen, für die die Voraussetzungen nach Abs. 1 gegeben sind, sowie den Inhalt und die Gültigkeitsdauer des Gesundheitszeugnisses festzulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40171318","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 24","id":"NOR40194607","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Sonderbestimmungen zur Erteilung von Visa zu Erwerbszwecken**
 § 24. (1) Die Aufnahme
@@ -413,7 +413,7 @@ im Bundesgebiet ist nur nach Erteilung eines Visums möglich. In diesem Fall ist
 (3) Das Visum kann im Interesse der Aufrechterhaltung der öffentlichen Ordnung oder Sicherheit mit Auflagen belegt werden; dabei ist auf den Zweck des Aufenthaltes Bedacht zu nehmen. Auflagen sind insbesondere die Vorschreibung bestimmter Grenzübergangsstellen und Reiserouten, die Beschränkung des Aufenthaltes auf den Sprengel einer Bezirksverwaltungsbehörde sowie die Verpflichtung, sich in periodischen Abständen bei einem Polizeikommando zu melden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40171319","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 27","id":"NOR40194610","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Annullierung und Gegenstandslosigkeit von Visa D**
 § 27. (1) Visa D sind zu annullieren, wenn nachträglich
@@ -470,7 +470,7 @@ die eine Nichterteilung rechtfertigen würden (§ 21 Abs. 1).
 (5) Fremde, denen in Österreich der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zukommt, benötigen für die Rechtmäßigkeit der Einreise kein Visum.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40148988","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 31","id":"NOR40194612","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **5. Abschnitt**
 **Voraussetzung für den rechtmäßigen Aufenthalt und die rechtmäßige Ausreise**
@@ -774,7 +774,7 @@ Der Fremde hat die Karte unverzüglich dem Bundesamt vorzulegen, wenn die Karte 
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40171328","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 52","id":"NOR40193315","since":"2017-10-01","amended_by":"BGBl. I Nr. 68/2017"} -->
 
 **8. Hauptstück**
 **Aufenthaltsbeendende Maßnahmen gegen Fremde**
@@ -797,7 +797,7 @@ und kein Fall der §§ 8 Abs. 3a oder 9 Abs. 2 AsylG 2005 vorliegt und ihm kein 
 - 2. ihm ein Aufenthaltstitel gemäß § 8 Abs. 1 Z 1 oder 2 NAG erteilt wurde, er der Arbeitsvermittlung zur Verfügung steht und im ersten Jahr seiner Niederlassung mehr als vier Monate keiner erlaubten unselbständigen Erwerbstätigkeit nachgegangen ist,
 - 3. ihm ein Aufenthaltstitel gemäß § 8 Abs. 1 Z 1 oder 2 NAG erteilt wurde, er länger als ein Jahr aber kürzer als fünf Jahre im Bundesgebiet niedergelassen ist und während der Dauer eines Jahres nahezu ununterbrochen keiner erlaubten Erwerbstätigkeit nachgegangen ist,
 - 4. der Erteilung eines weiteren Aufenthaltstitels ein Versagungsgrund (§ 11 Abs. 1 und 2 NAG) entgegensteht oder
-- 5. das Modul 1 der Integrationsvereinbarung gemäß § 14a NAG aus Gründen, die ausschließlich vom Drittstaatsangehörigen zu vertreten sind, nicht rechtzeitig erfüllt wurde.
+- 5. das Modul 1 der Integrationsvereinbarung gemäß § 9 Integrationsgesetz (IntG), BGBl. I Nr. 68/2017, aus Gründen, die ausschließlich vom Drittstaatsangehörigen zu vertreten sind, nicht rechtzeitig erfüllt wurde.
 Werden der Behörde nach dem NAG Tatsachen bekannt, die eine Rückkehrentscheidung rechtfertigen, so ist diese verpflichtet dem Bundesamt diese unter Anschluss der relevanten Unterlagen mitzuteilen. Im Fall des Verlängerungsverfahrens gemäß § 24 NAG hat das Bundesamt nur all jene Umstände zu würdigen, die der Drittstaatsangehörige im Rahmen eines solchen Verfahrens bei der Behörde nach dem NAG bereits hätte nachweisen können und müssen.
 (5) Gegen einen Drittstaatsangehörigen, der vor Verwirklichung des maßgeblichen Sachverhaltes auf Dauer rechtmäßig niedergelassen war und über einen Aufenthaltstitel „Daueraufenthalt – EU“ verfügt, hat das Bundesamt eine Rückkehrentscheidung zu erlassen, wenn die Voraussetzungen gemäß § 53 Abs. 3 die Annahme rechtfertigen, dass dessen weiterer Aufenthalt eine gegenwärtige, hinreichend schwere Gefahr für die öffentliche Ordnung oder Sicherheit darstellen würde.
 (6) Ist ein nicht rechtmäßig im Bundesgebiet aufhältiger Drittstaatsangehöriger im Besitz eines Aufenthaltstitels oder einer sonstigen Aufenthaltsberechtigung eines anderen Mitgliedstaates, hat er sich unverzüglich in das Hoheitsgebiet dieses Staates zu begeben. Dies hat der Drittstaatsangehörige nachzuweisen. Kommt er seiner Ausreiseverpflichtung nicht nach oder ist seine sofortige Ausreise aus dem Bundesgebiet aus Gründen der öffentlichen Ordnung oder Sicherheit erforderlich, ist eine Rückkehrentscheidung gemäß Abs. 1 zu erlassen.
@@ -1291,7 +1291,7 @@ Entzogene Identitätskarten sind dem Bundesamt unverzüglich vorzulegen. Sie ste
 (10) Die Führerscheinbehörden haben der zuständigen Landespolizeidirektion die Ausstellung eines Führerscheines an einen Fremden mitzuteilen.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40141287","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 106","id":"NOR40194632","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Mitwirkungspflichten**
 § 106. Die Behörden des Bundes, der Länder und Gemeinden, die Geschäftsstellen des Arbeitsmarktservice sowie die Träger der Sozialversicherung, die rechtmäßig über Daten verfügen, sind ermächtigt und auf Anfrage verpflichtet, diese Daten der Landespolizeidirektion zu übermitteln, sofern diese die Daten zur Durchführung einer Maßnahme nach dem 5. oder 6. Hauptstück benötigt. Eine Verweigerung der Auskunft ist nicht zulässig. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
@@ -1500,7 +1500,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 25
 § 123. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40067928","since":"2006-01-01"} -->
+<!-- {"label":"§ 124","id":"NOR40194636","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Verweisungen**
 § 124. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden. Verweise auf andere Rechtsnormen beziehen sich auf die Rechtsnorm zum Zeitpunkt der Kundmachung des Verweises nach diesem Bundesgesetz.
