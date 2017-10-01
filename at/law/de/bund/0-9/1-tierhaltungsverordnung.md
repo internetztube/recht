@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Diese Verordnung regelt die Mindestanforderungen für die Haltung von Pferden und Pferdeartigen, Schweinen, Rindern, Schafen, Ziegen, Schalenwild, Lamas, Kaninchen, Hausgeflügel, Straußen und Nutzfischen, die an diesen Tieren zulässigen Eingriffe sowie Art und Nachweis der Sachkunde von Betreuungspersonen und sonstigen sachkundigen Personen, die Eingriffe vornehmen dürfen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40137044","since":"2012-03-10","amended_by":"BGBl. II Nr. 61/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40193739","since":"2017-10-01","amended_by":"BGBl. II Nr. 151/2017"} -->
 
 **Mindestanforderungen an die Haltung**
 § 2. (1) Für die Haltung der in § 1 genannten Tierarten gelten die in den Anlagen 1 bis 11 festgelegten Mindestanforderungen. Für Quarantäne- sowie für sonstige aufgrund von tierseuchenrechtlichen Bestimmungen vorgeschriebenen Schutz und Überwachungsmaßnahmen oder für die Behandlung erkrankter Tiere sind fachlich begründete abweichende Haltungsbedingungen zulässig.
@@ -28,10 +28,25 @@ language_status: "official"
 - 2. das Wohlbefinden der jeweils betroffenen Tiere ist auch im Falle der Abweichung nicht eingeschränkt,
 - 3. der erforderliche bauliche Anpassungsbedarf ist unverhältnismäßig und
 - 4. die Abweichung wird der Behörde vor dem in § 44 Abs. 5 Z 4 TSchG jeweils festgelegten Zeitpunkt gemeldet.
+(2a) Anlagen, die vor 1. 1. 2005 errichtet wurden, jedoch geringfügig von den in den Anlagen festgelegten Mindestmaßen abweichen, können dann weiterbetrieben werden, wenn durch ein Gutachten der Fachstelle gemäß § 18a TSchG nachgewiesen wird, dass
+- 1. unionsrechtliche Bestimmungen nicht berührt werden,
+- 2. das Wohlbefinden der jeweils betroffenen Tiere auch im Falle der Abweichung nicht eingeschränkt ist und
+- 3. der erforderliche bauliche Anpassungsbedarf unverhältnismäßig ist
+und entsprechende Ausgleichsmaßnahmen getroffen werden. Das Ansuchen für die Erstellung des Gutachtens hat bis 31. 12. 2018 bei der Fachstelle einzulangen. Die Fachstelle hat die zuständigen Behörden über das Einlangen des Ansuchens sowie über das Ergebnis des Gutachtens zu informieren.
 (3) Werden im Zuge einer Kontrolle nicht gemäß Abs. 2 gemeldete Abweichungen festgestellt, so ist gemäß § 35 Abs. 6 und § 38 TSchG vorzugehen.
+(3a) Wurden bei Anlagen gemäß Abs. 2 die Abweichungen nicht bis zu dem in Abs. 2 Z 4 genannten Zeitpunkt gemeldet, so kann diese Meldung nachgeholt werden, wenn der Tierhalter glaubhaft machen kann, dass er auf Grund einer behördlichen Auskunft oder einer allgemeinen Information oder Interpretation der zuständigen Behörde, der zuständigen Landesregierung oder der Landwirtschaftskammer davon ausgehen konnte, dass seine Anlagen am 1. 1. 2005 den Anforderungen der Vereinbarung über den Schutz von Nutztieren in der Landwirtschaft oder den landesrechtlichen Anforderungen entsprochen haben. Die Meldung ist zum ehestmöglichen Zeitpunkt nachzuholen, spätestens jedoch vier Wochen nach Zustellung eines Erkenntnisses eines Landesverwaltungsgerichtes in einem Verfahren gemäß § 25 Abs. 6 oder § 38 TSchG, gegen welches eine ordentliche Revision nicht zugelassen wurde und in welchem festgestellt wurde, dass die Voraussetzungen des § 44 Abs. 5 TSchG letzter Satz am 1.1.2005 nicht erfüllt waren. Liegt zum Zeitpunkt des Inkrafttretens dieser Bestimmung bereits ein Erkenntnis eines Landesverwaltungsgerichtes oder eines UVS vor, so hat die Meldung bis längstens 31.12.2017 zu erfolgen.
 (4) Von den in den Anlagen 1 bis 11 genannten Mindestanforderungen kann dann abgewichen werden, wenn die Haltung projektgemäß in neuartigen serienmäßig hergestellten Aufstallungssystemen oder serienmäßig hergestellten Haltungssystemen und Stalleinrichtungen erfolgt, die von der gemäß § 18 Abs. 6 TSchG eingerichteten Fachstelle als tierschutzgesetzkonform befunden wurden und kein Widerspruch zu unionsrechtlichen Vorschriften vorliegt.
 (5) Bis 31.12.2017 ist vom Bundesministerium für Gesundheit und vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ein Projekt hinsichtlich der Evaluierung der Haltungssysteme im Bereich der Abferkelbuchten durchzuführen. Dieses Projekt hat alternative Verfahren zur Verbesserung sowie Adaptierung der bestehenden Abferkelbuchtsysteme im Sinne des Tierschutzes zu entwickeln. Insbesonders ist die Dauer der kritischen Lebensphase der Saugferkel zu untersuchen. Darüber hinaus sind auch die ökonomischen, arbeitstechnischen und ökologischen Auswirkungen der Abferkelsysteme unter Berücksichtigung der Entwicklung des europäischen Binnenmarktes zu berücksichtigen. Die auf Grund des Projekts als geeignet anzusehenden Haltungssysteme sind von den Auftraggebern des Projekts der gemäß § 18 Abs. 6 TSchG eingerichteten Fachstelle vorzulegen und von dieser zu begutachten.
 (6) Neue Mindestbestimmungen sind auf Grund des Projekts gemäß Abs. 5 durch Anpassungen dieser Verordnung unverzüglich festzulegen.
+
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40193748","since":"2017-10-01","amended_by":"BGBl. II Nr. 151/2017"} -->
+
+**Höhere Anforderungen im Rahmen eines Programmes**
+§ 2a. (1) Sind bestimmte Anforderungen an die Haltung oder Dokumentation nur im Rahmen eines Programmes im Sinne der Tiergesundheitsdienst-Verordnung 2009 (TGD-VO 2009), BGBl. II Nr. 434/2009, vorgesehen, so ist dieses Programm von einem Programmausschuss, der vom TGD-Beirat (Beirat „Tiergesundheitsdienst Österreich“ gemäß § 7 Abs. 3 Tierarzneimittelkontrollgesetz – TAKG, BGBl. I Nr. 28/2002) für das jeweilige Programm zu installieren ist, zu begleiten und im Hinblick auf die Optimierung der Tierschutzbestimmungen zu evaluieren. § 15 Abs. 2 erster Satz TGD-VO 2009 gilt mit der Maßgabe, dass Teilnehmer an solchen Programmen jedenfalls auch der zuständigen Bezirksverwaltungsbehörde bekannt zu geben sind.
+(2) In den Programmausschuss gemäß Abs. 1 müssen neben den Mitgliedern des TGD-Beirates Vertreterinnen bzw. Vertreter des Lebensmitteleinzelhandels, von Tierschutzorganisationen, Umweltschutzorganisationen sowie von Verbraucherschutzorganisationen eingebunden werden.
+(3) Die Tätigkeit der Mitglieder im Programmausschuss ist ehrenamtlich. Den Vorsitz im Programmausschuss führt der Vorsitzende des TGD-Beirates. Der Programmausschuss hat mindestens einmal pro Jahr zu tagen und kann sich bei Bedarf eine Geschäftsordnung geben.
+(4) Von jedem mit der Programmabwicklung betrauten Tiergesundheitsdienst ist dem Programmausschuss jährlich eine eingehende Darstellung der Entwicklungen vorzulegen. Alle drei Jahre hat der jeweils mit der Programmabwicklung betraute Tiergesundheitsdienst dem Ausschuss einen schriftlichen Evaluierungsbericht vorzulegen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40059893","since":"2005-01-01"} -->
@@ -69,7 +84,7 @@ language_status: "official"
 (5) § 2 Abs. 2a und 3a, § 2a sowie die Anlagen 1, 2, 3, 6 und 8, Punkt 2.11. der Anlage 4 und die Punkte 2.1., 2.2.2., 2.10. sowie Punkt 5.4. der Anlage 5 in der Fassung BGBl. II Nr. 151/2017 treten mit 1. Oktober 2017 in Kraft. Die Punkte 2.2. und 2.6. der Anlage 4 sowie der Punkt 2.7. der Anlage 5 in der Fassung BGBl. II Nr. 151/2017 treten mit 1. Jänner 2018 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40137045","since":"2012-03-10","amended_by":"BGBl. II Nr. 61/2012"} -->
+<!-- {"label":"Anl. 1","id":"NOR40193741","since":"2017-10-01","amended_by":"BGBl. II Nr. 151/2017"} -->
 
 **Anlage 1**
 **MINDESTANFORDERUNGEN FÜR DIE HALTUNG VON PFERDEN UND PFERDEARTIGEN (EQUIDEN)**
@@ -81,7 +96,7 @@ language_status: "official"
 | Die Böden müssen rutschfest sein und so gestaltet und unterhalten werden, dass die Tiere keine Verletzungen oder Schmerzen erleiden. Die Liegeflächen der Tiere müssen eingestreut, trocken und so gestaltet sein, dass alle Tiere gleichzeitig und ungehindert liegen können. Boxentrennwände müssen einen direkten Sichtkontakt mit Artgenossen ermöglichen. Bei Hengsten können Boxentrennwände geschlossen ausgeführt sein, wenn sonstiger Sichtkontakt zu anderen Pferden besteht. Die Höhe der Abtrennungen muss bei Hengsten mindestens 1,3 x STM und bei anderen Tieren mindestens 0,8 x STM betragen. |
 | 2.2. | BEWEGUNGSFREIHEIT |
 | 2.2.1. | Anbindehaltung |
-| Die Anbindehaltung ist verboten. Ein vorübergehendes Anbinden ist insbesondere zum Angewöhnen der Tiere, zum Zweck von Pflegemaßnahmen, während des Deckens, bei sportlichen Anlässen und bei sonstigen Veranstaltungen zulässig. |
+| Die Anbindehaltung ist verboten. Ein vorübergehendes Anbinden ist insbesondere zum Angewöhnen der Tiere, zum Zweck von Pflegemaßnahmen, während des Deckens und für die Dauer von sportlichen Anlässen, Tierschauen und sonstigen Veranstaltungen zulässig. |
 | 2.2.2. | Einzelboxenhaltung |
 | Für die Haltung in Einzelboxen betragen die Mindestmaße: |
 | Größe der Tiere | Boxenfläche 1 | Kürzeste Seite |
@@ -150,14 +165,14 @@ language_status: "official"
 | 2.11. | EINGRIFFE |
 | Zulässige Eingriffe dürfen nur durch einen Tierarzt oder eine sonstige sachkundige Person durchgeführt werden. |
 | Zulässige Eingriffe sind: |
-| 1. Die Kastration, wenn der Eingriff durch einen Tierarzt nach wirksamer Betäubung durchgeführt wird |
+| 1. Die Kastration, wenn der Eingriff durch einen Tierarzt nach wirksamer Betäubung und postoperativ wirksamer Schmerzbehandlung durchgeführt wird |
 | 2. Die Kennzeichnung durch Brand. |
 | 3. | ÜBERGANGSBESTIMMUNGEN |
 | Bei In-Kraft-Treten des Tierschutzgesetzes bestehende Anlagen und Haltungseinrichtungen zur Anbindehaltung dürfen bis zum Ablauf des 31. Dezember 2009 nach Maßgabe der folgenden Bestimmungen weiter betrieben werden: |
 | 1. Die Anbindehaltung ist jedenfalls verboten bei Tieren bis zu einem Alter von 30 Monaten, Stuten beim Abfohlen sowie Stuten mit Fohlen bei Fuß. 2. In Anbindung gehaltenen Tieren muss täglich freier Auslauf gewährt werden. Sportbetätigung, Training oder andere nicht freie Bewegungsmöglichkeiten gelten nicht als freier Auslauf. 3. Die Stände und Anbindevorrichtungen müssen dem Tier in der Längs- und Querrichtung sowie in der Vertikalen ausreichend Bewegungsfreiheit bieten, damit ein ungehindertes Stehen, Abliegen, Aufstehen, Liegen, Fressen und Zurücktreten möglich ist. |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40074589","since":"2006-01-28","amended_by":"BGBl. II Nr. 25/2006"} -->
+<!-- {"label":"Anl. 2","id":"NOR40193742","since":"2017-10-01","amended_by":"BGBl. II Nr. 151/2017"} -->
 
 **Anlage 2**
 | MINDESTANFORDERUNGEN FÜR DIE HALTUNG VON RINDERN |
@@ -177,12 +192,8 @@ language_status: "official"
 | Rinder über 200 kg | 35 mm |
 | Mutterkühe mit Kälbern | 30 mm |
 | 1 In Ställen mit Anbindehaltung sind Gülleroste mit einer maximalen Spaltenbreite von 40 mm und einer Mindeststegbreite von 25 mm zulässig. |
-| Die Auftrittsfläche von Betonspaltenböden, Kunststoff-, Holzlatten- oder Metallrosten muss eben und gratfrei, die Kanten müssen gebrochen sein. Spaltenböden aus Beton müssen aus Flächenelementen hergestellt und so ausgeführt sein, dass keine durchgehenden Schlitze entstehen. Die Auftrittsbreite dieser Böden muss mindestens 80 mm betragen. Holzlattenroste dürfen nicht mehr neu eingebaut werden. |
+| Die Auftrittsfläche von Betonspaltenböden, Kunststoff-, Holzlatten- oder Metallrosten muss eben und gratfrei, die Kanten müssen gebrochen sein. Spaltenböden aus Beton müssen aus Flächenelementen hergestellt sein, die keine durchgehenden Längsspalten in den Elementen aufweisen. Holzlattenroste dürfen nicht mehr neu eingebaut werden. |
 | 2.2. | BEWEGUNGSFREIHEIT |
-| Die dauernde Anbindehaltung ist zulässig, wenn und insoweit eine Unterbrechung der Anbindehaltung gemäß § 16 Abs. 4 TSchG für den Tierhalter aus technischen oder rechtlichen Gründen nicht möglich ist. Zwingende rechtliche oder technische Gründe, die der Gewährung von geeigneter Bewegungsfreiheit durch Auslauf oder Weidegang entgegenstehen können, sind folgende Gegebenheiten: |
-| 1. Nicht-Vorhandensein von geeigneten Weideflächen oder Auslaufflächen oder |
-| 2. bauliche Gegebenheiten am Betrieb oder |
-| 3. Sicherheitsaspekte für Menschen und Tiere, insbesondere beim Ein- und Austreiben der Tiere. |
 | Die Anbindevorrichtungen müssen dem Tier in der Längsrichtung mindestens 60,00 cm und in der Querrichtung mindestens 40,00 cm Bewegungsfreiheit bieten sowie genügend Spiel in der Vertikalen geben, damit ein ungehindertes Stehen, Abliegen, Aufstehen, Ruhen, Fressen und Zurücktreten möglich ist. |
 | 2.3. | STALLKLIMA |
 | In geschlossenen Ställen müssen natürliche oder mechanische Lüftungsanlagen vorhanden sein. Diese sind dauernd entsprechend zu bedienen oder zu regeln und so zu warten, dass ihre Funktion gewährleistet ist. In geschlossenen Ställen muss für einen dauernden und ausreichenden Luftwechsel gesorgt werden, ohne dass es im Tierbereich zu schädlichen Zuglufterscheinungen kommt. |
@@ -205,20 +216,18 @@ language_status: "official"
 | 2.7. | BETREUUNG |
 | Es ist sicherzustellen, dass die Anbindevorrichtungen die Tiere nicht verletzen können. Ketten, Seile, Halsbänder oder andere Anbindevorrichtungen sind regelmäßig auf ihren Sitz zu überprüfen und den Körpermaßen der Tiere anzupassen. Der Zustand der Klauen ist regelmäßig zu überprüfen und bei Bedarf ist eine Klauenpflege durchzuführen. Scharfkantige, spitze oder elektrisierende Vorrichtungen, die das Verhalten der Tiere im Stall steuern, sind verboten. Elektrische Abschrankungen in Laufställen sind nur vorübergehend zulässig. |
 | 2.8. | EINGRIFFE |
-| Zulässige Eingriffe dürfen nur durch einen Tierarzt oder eine sonstige sachkundige Person durchgeführt werden. |
 | Zulässige Eingriffe sind: |
 | 1. Die Enthornung oder das Zerstören der Hornanlage, wenn |
-| – der Eingriff bei bis zu zwei Wochen alten Tieren durch Ausbrennen mit einem Brennstab, der über eine exakte Zeitsteuerung sowie eine automatische Abschaltung des Brennvorganges verfügt, fachgerecht durchgeführt wird, oder |
-| – der Eingriff durch Ausbrennen mit einem sonstigen Brennstab nach wirksamer Betäubung vorgenommen wird, oder |
-| – der Eingriff durch einen Tierarzt nach wirksamer Betäubung durchgeführt wird. |
-| 2. Das Kupieren des Schwanzes von Kälbern im Ausmaß von höchstens 5,00 cm, wenn der Eingriff durch einen Tierarzt nach wirksamer Betäubung durchgeführt wird und eine betriebliche Notwendigkeit zur Minderung der Verletzungsgefahr für die Tiere gegeben ist. |
-| 3. Die Kastration männlicher Rinder, wenn der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe auf Grund der Gewerbeordnung 1994, BGBl. Nr. 194, zuletzt geändert durch BGBl. I Nr. 118/2004, rechtmäßig ausübt nach wirksamer Betäubung durchgeführt wird. |
-| 4. Das Einziehen von Nasenringen bei Zuchtstieren. |
+| – der Eingriff bei Kälbern unter 6 Wochen durch eine sachkundige Person und unter Einsatz von Sedierung, Lokalanästhesie und postoperativ wirksamer Schmerzmittel durchgeführt wird oder |
+| – der Eingriff durch einen Tierarzt unter Einsatz von Sedierung, Lokalanästhesie und postoperativ wirksamer Schmerzmittel durchgeführt wird. |
+| 2. Das Kupieren des Schwanzes von Kälbern im Ausmaß von höchstens 5,00 cm, wenn eine betriebliche Notwendigkeit zur Minderung der Verletzungsgefahr für die Tiere gegeben ist und der Eingriff durch einen Tierarzt nach wirksamer Betäubung und postoperativ wirksamer Schmerzbehandlung durchgeführt wird. |
+| 3. Die Kastration männlicher Rinder, wenn der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe nach gewerberechtlichen Vorschriften ausübt, nach wirksamer Betäubung und postoperativ wirksamer Schmerzbehandlung durchgeführt wird. |
+| 4. Das Einziehen von Nasenringen bei Zuchtstieren |
 | 3. | BESONDERE HALTUNGSVORSCHRIFTEN FÜR KÄLBER |
 | 3.1. | Für Kälber bis 150 kg muss eine trockene, weiche und verformbare Liegefläche vorhanden sein. Für Kälber unter zwei Wochen muss eine geeignete Einstreu zur Verfügung stehen. |
 | 3.2. | BEWEGUNGSFREIHEIT |
 | 3.2.1. | Anbindehaltung |
-| Die Anbindehaltung von Kälbern ist verboten. Von diesem Verbot ausgenommen ist eine höchstens einstündige Anbindung oder Fixierung während bzw. unmittelbar nach der Milchtränke oder Milchaustauschertränke. |
+| Die Anbindehaltung von Kälbern ist verboten. Keine Anbindehaltung ist das höchstens einstündige Anbinden oder Fixieren während oder unmittelbar nach der Milchtränke oder Milchaustauschertränke sowie das vorübergehende Anbinden insbesondere zum Zweck von Pflegemaßnahmen und für die Dauer von Tierschauen und sonstigen Veranstaltungen. |
 | 3.2.2. | Einzelbuchtenhaltung |
 | Seitliche Umschließungen von Einzelbuchten für Kälber müssen mit Ausnahme der Absonderung kranker Tiere einen direkten Sicht- und Berührungskontakt mit Artgenossen ermöglichen. |
 | Für Einzelbuchten für Kälber gelten folgende Mindestmaße: |
@@ -251,15 +260,15 @@ language_status: "official"
 | Die Haltung von Kühen, hochträchtigen Kalbinnen und Zuchtstieren in Buchten mit vollperforierten Böden ist verboten. |
 | 4.2. | BEWEGUNGSFREIHEIT |
 | 4.2.1. | Anbindehaltung |
-| Massive Barnsockel dürfen bei Kurzständen ab Standniveau höchstens 32,00 cm hoch und 12,00 cm stark sein. Bewegliche Barnabgrenzungen aus elastischem Material dürfen ab Standniveau höchstens 42,00 cm hoch sein. Starre Seitenbegrenzungen dürfen maximal 70,00 cm in den Stand hineinreichen. |
+| Massive Barnsockel dürfen bei Kurzständen ab Standniveau höchstens 32,00 cm hoch sein. Bewegliche Barnabgrenzungen aus elastischem Material dürfen ab Standniveau höchstens 42,00 cm hoch sein. Starre Seitenbegrenzungen sind so auszuführen, dass keine Verletzungsgefahr für die Tiere besteht. |
 | Bei Anbindehaltung betragen die Mindestmaße: |
-| Tiergewicht | Standlänge1 Kurzstand | Standlänge1 Mittellangstand | Standbreite |
+| Tiergewicht | Standlänge1) Kurzstand | Standlänge1) Mittellangstand | Standbreite |
 | bis 300 kg | 130,00 cm | 160,00 cm | 85,00 cm |
 | bis 400 kg | 150,00 cm | 185,00 cm | 100,00 cm |
 | bis 550 kg | 165,00 cm | 200,00 cm | 115,00 cm |
 | bis 700 kg | 175,00 cm | 210,00 cm | 120,00 cm |
 | über 700 kg | 185,00 cm | 220,00 cm | 125,00 cm |
-| 1 Gülleroste gelten nicht als Teil der Standlänge. |
+| 1) Gülleroste gelten nicht als Teil der Standlänge. |
 | 4.2.2. | Gruppenhaltung |
 | Für kalbende oder kranke Tiere in Gruppenhaltung müssen in ausreichendem Ausmaß Absonderungsbuchten zur Verfügung stehen. Bei Gruppenhaltung müssen Möglichkeiten zur Fixierung der Tiere für Zwecke tierärztlicher oder sonstiger Behandlungen vorhanden sein. |
 | 4.2.2.1. | Bei Gruppenhaltung in Liegeboxenlaufställen betragen die Mindestmaße: |
@@ -292,7 +301,7 @@ language_status: "official"
 | Auch im Falle der Notwendigkeit baulicher Maßnahmen gelten für alle zwischen dem 01. Jänner 1994 und dem 31. Dezember 1997 neugebauten, umgebauten oder erstmals in Betrieb genommenen Anlagen und Haltungseinrichtungen die Bestimmungen des Punktes 3.2.3. (Sätze 1 und 2) ab dem 01. Jänner 2007, für alle anderen Anlagen und Haltungseinrichtungen ab dem In-Kraft-Treten des Tierschutzgesetzes. Die Bestimmungen der Punkte 3.2.1. und 3.2.2. (mit Ausnahme des letzten Absatzes) gelten auch im Falle der Notwendigkeit baulicher Maßnahmen jedenfalls für alle Betriebe ab dem 01. Jänner 2005. In bei In-Kraft-Treten des Tierschutzgesetzes bestehenden Anlagen und Haltungseinrichtungen dürfen über dem Widerrist angebrachte Elektrobügel weiterverwendet werden, wenn sie auf das Einzeltier mit einem Mindestabstand von 5,00 cm zwischen Bügel und Widerrist eingestellt sind und höchstens einen Tag pro Woche eingeschaltet sind. Der Einsatz ist nur bei bereits trächtigen Kalbinnen und trächtigen Kühen und nur bis zu einem Monat vor der zu erwartenden Abkalbung gestattet. |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40059899","since":"2005-01-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40193743","since":"2017-10-01","amended_by":"BGBl. II Nr. 151/2017"} -->
 
 **Anlage 3**
 | MINDESTANFORDERUNGEN FÜR DIE HALTUNG VON SCHAFEN |
@@ -304,15 +313,19 @@ language_status: "official"
 | 2.1. | BODENBESCHAFFENHEIT |
 | Die Haltung von Schafen in Buchten mit durchgehend perforierten Böden ist verboten. Weisen gehschlossene Böden im Liegebereich der Tiere keine Beläge auf, die ihren Ansprüchen an Weichheit und Wärmedämmung genügen, sind sie ausreichend mit Stroh oder ähnlich strukturiertem Material einzustreuen. |
 | 2.2. | BEWEGUNGSFREIHEIT |
-| Die Anbindehaltung von Schafen ist verboten. Ein vorübergehendes Anbinden ist insbesondere zum Zweck von Pflegemaßnahmen, bei Tierschauen und sonstigen Veranstaltungen zulässig. Lämmer und Jungschafe dürfen nicht in Einzelbuchten gehalten werden. Bei der Haltung in Einzelbuchten muss Sichtkontakt zu anderen Tieren gewährleistet sein. In Anlagen zur Einzelbuchtenhaltung dürfen Schafe nur gehalten werden, wenn eine ausreichende Unterbrechung der Einzelbuchtenhaltung durch Weidegang oder Auslauf an mindestens 90 Tagen im Jahr gegeben ist. |
+| 2.2.1. | Anbindehaltung |
+| Die Anbindehaltung von Schafen ist verboten. Keine Anbindehaltung ist das Anbinden insbesondere zum Zweck von Pflegemaßnahmen und für die Dauer von Tierschauen und sonstigen Veranstaltungen. |
+| 2.2.2. | Einzelbuchtenhaltung |
+| Lämmer und Jungschafe dürfen nicht in Einzelbuchten gehalten werden. Bei der Haltung in Einzelbuchten muss Sichtkontakt zu anderen Tieren gewährleistet sein. In Anlagen zur Einzelbuchtenhaltung dürfen Schafe nur gehalten werden, wenn eine ausreichende Unterbrechung der Einzelbuchtenhaltung durch Weidegang oder Auslauf an mindestens 90 Tagen im Jahr gegeben ist. |
+| 2.2.3. | Gruppenhaltung |
 | Jedem Tier muss mindestens folgende Bodenfläche im Stall zur Verfügung stehen: |
 | Tierkategorie | Gruppenbucht | Einzelbucht |
-| Mutterschaf ohne Lamm | 0,80 m2/Tier | 1,20 m2/Tier |
-| Mutterschaf mit 1 Lamm | 1,20 m2/Tier | 2,00 m2/Tier |
-| Mutterschaf mit mehr als 1 Lamm | 1,50 m2/Tier | 2,30 m2/Tier |
-| Lämmer, Jungschafe bis 6 Monate | 0,50 m2/Tier | --- |
-| Jungschafe über 6 bis 12 Monate | 0,60 m2/Tier | --- |
-| Widder | 1,50 m2/Tier | 3,00 m2/Tier |
+| Mutterschaf ohne Lamm | 0,80 m²/Tier | 1,20 m²/Tier |
+| Mutterschaf mit 1 Lamm | 1,20 m²/Tier | 2,00 m²/Tier |
+| Mutterschaf mit mehr als 1 Lamm | 1,50 m²/Tier | 2,30 m²/Tier |
+| Lämmer, Jungschafe bis 6 Monate | 0,50 m²/Tier | --- |
+| Jungschafe über 6 bis 12 Monate | 0,60 m²/Tier | --- |
+| Widder | 1,50 m²/Tier | 3,00 m²/Tier“ |
 | 2.3. | STALLKLIMA |
 | In geschlossenen Ställen müssen natürliche oder mechanische Lüftungsanlagen vorhanden sein. Diese sind dauernd entsprechend zu bedienen oder zu regeln und so zu warten, dass ihre Funktion gewährleistet ist. In geschlossenen Ställen muss für einen dauernden und ausreichenden Luftwechsel gesorgt werden, ohne dass es im Tierbereich zu schädlichen Zuglufterscheinungen kommt. |
 | 2.4. | LICHT |
@@ -339,10 +352,10 @@ language_status: "official"
 | 2.11. | EINGRIFFE |
 | Zulässige Eingriffe dürfen nur durch einen Tierarzt oder eine sonstige sachkundige Person durchgeführt werden. |
 | Zulässige Eingriffe sind: |
-| 1. Das Kupieren des Schwanzes, wenn – die Lämmer nicht älter als drei Tage sind oder der Eingriff durch einen Tierarzt nach wirksamer Betäubung durchgeführt wird und – entweder höchstens ein Drittel oder im Falle einer tierärztlich bestätigten betrieblichen Notwendigkeit bei weiblichen Lämmern, die für die Zucht vorgesehen sind, höchstens die Hälfte des Schwanzes entfernt wird und – der Eingriff durch scharfes Abtrennen erfolgt. 2. Die Kastration, wenn der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe auf Grund der Gewerbeordnung 1994, BGBl. Nr. 194, zuletzt geändert durch BGBl. I Nr. 118/2004, rechtmäßig ausübt. nach wirksamer Betäubung durchgeführt wird. |
+| 1. Das Kupieren des Schwanzes, wenn – der Eingriff bei Lämmern, die nicht älter als sieben Tage sind, durch eine sachkundige Person mit wirksamer Schmerzbehandlung, welche auch postoperativ wirkt, durchgeführt wird oder – der Eingriff durch einen Tierarzt nach wirksamer Betäubung und anschließender Verwendung schmerzstillender Mittel durchgeführt wird und – ein Gerät verwendet wird, welches scharf schneidet und gleichzeitig verödet und – entweder höchstens ein Drittel oder im Falle einer tierärztlich bestätigten betrieblichen Notwendigkeit bei weiblichen Lämmern, die für die Zucht vorgesehen sind, höchstens die Hälfte des Schwanzes entfernt wird. 2. Die Kastration, wenn der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe nach gewerberechtlichen Vorschriften ausübt, nach wirksamer Betäubung und postoperativ wirksamer Schmerzbehandlung durchgeführt wird. |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40137046","since":"2012-03-10","amended_by":"BGBl. II Nr. 61/2012"} -->
+<!-- {"label":"Anl. 4","id":"NOR40193744","since":"2017-10-01","amended_by":"BGBl. II Nr. 151/2017"} -->
 
 **Anlage 4**
 | MINDESTANFORDERUNGEN FÜR DIE HALTUNG VON ZIEGEN |
@@ -387,12 +400,12 @@ language_status: "official"
 | Für die kurzfristige Haltung von Ziegen während der Dauer von Absatzveranstaltungen oder Tierschauen finden die Bestimmungen hinsichtlich der Anforderungen an Ställe keine Anwendung. |
 | 2.11. | EINGRIFFE |
 | Zulässige Eingriffe sind: |
-| 1. die Kastration, sofern der Eingriff von einem Tierarzt oder Viehschneider, der dieses Gewerbe auf Grund der Gewerbeordnung 1994, BGBl. Nr. 194, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 111/2010, rechtmäßig ausübt, nach wirksamer Betäubung durchgeführt wird; 2. die Enthornung von Kitzen, die für die Haltung in einem überwiegend auf Milchproduktion ausgerichteten Betrieb bestimmt sind, bis zu einem Alter von vier Wochen bis 31.12.2015, wenn der Eingriff von einem Tierarzt nach wirksamer Betäubung durchgeführt wird. |
+| 1. die Kastration, sofern der Eingriff von einem Tierarzt oder Viehschneider, der dieses Gewerbe nach gewerberechtlichen Vorschriften ausübt, nach wirksamer Betäubung und mit postoperativ wirksamer Schmerzbehandlung durchgeführt wird; 2. die Zerstörung der Hornanlage von Kitzen, die für die Haltung in einem überwiegend auf Milchproduktion ausgerichteten Betrieb bestimmt sind, bis zu einem Alter von vier Wochen, wenn der Eingriff von einem Tierarzt nach wirksamer Betäubung und mit postoperativ wirksamer Schmerzbehandlung durchgeführt wird. |
 | 3. | ÜBERGANGSBESTIMMUNGEN |
 | Bei In-Kraft-Treten des Tierschutzgesetzes bestehende Anlagen und Haltungseinrichtungen zur Anbindehaltung dürfen bis zum Ablauf des 31. Dezember 2009 nach Maßgabe der folgenden Bestimmungen weiterbetrieben werden: Die Stände und Anbindevorrichtungen müssen dem Tier in der Längs- und Querrichtung sowie in der Vertikalen ausreichend Bewegungsfreiheit bieten, damit ein ungehindertes Stehen, Abliegen, Aufstehen, Liegen, Fressen und Zurücktreten möglich ist. Es ist sicherzustellen, dass die Anbindevorrichtungen die Tiere nicht verletzten können. Ketten, Seile, Halsbänder oder andere Anbindevorrichtungen sind regelmäßig auf ihren Sitz zu überprüfen und den Körpermaßen der Tiere anzupassen. |
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40137047","since":"2012-03-10","amended_by":"BGBl. II Nr. 61/2012"} -->
+<!-- {"label":"Anl. 5","id":"NOR40193745","since":"2017-10-01","amended_by":"BGBl. II Nr. 151/2017"} -->
 
 **Anlage 5**
 | MINDESTANFORDERUNGEN FÜR DIE HALTUNG VON SCHWEINEN |
@@ -411,7 +424,7 @@ language_status: "official"
 | Miniaturschweine | Schweine, die rassebedingt als ausgewachsene Tiere ein Körpergewicht von 120 kg nicht überschreiten |
 | 2. | ALLGEMEINE HALTUNGSVORSCHRIFTEN FÜR ALLE SCHWEINE |
 | 2.1. | GRUNDLEGENDE ANFORDERUNGEN AN SCHWEINESTÄLLE |
-| Buchten müssen so gebaut sein, dass die Schweine – Zugang zu einem größen- und temperaturmäßig angemessenen Liegebereich haben, der mit einem angemessenen Ableitungssystem ausgestattet und sauber ist und so viel Platz bietet, dass alle Schweine gleichzeitig liegen können, – normal aufstehen und abliegen können, sowie – bei Einzelhaltung andere Schweine sehen können. |
+| Buchten müssen so gebaut sein, dass die Schweine – Zugang zu einem größen- und temperaturmäßig angenehmen Liegebereich haben, der mit einem angemessenen Ableitungssystem ausgestattet und sauber ist und so viel Platz bietet, dass alle Schweine gleichzeitig liegen können, – normal aufstehen und abliegen können, sowie – bei Einzelhaltung andere Schweine sehen können. |
 | 2.2. | BODENBESCHAFFENHEIT |
 | 2.2.1. | Grundlegende Anforderungen |
 | Die Böden müssen rutschfest sein und dürfen keine wesentlichen Unebenheiten aufweisen. Sie müssen so gestaltet und unterhalten werden, dass die Schweine keine Verletzungen oder Schmerzen erleiden. Sie müssen für die Größe und das Gewicht der Schweine geeignet sein und – wenn keine Einstreu zur Verfügung gestellt wird – eine starre, ebene und stabile Oberfläche aufweisen. Weisen geschlossene Böden im Liegebereich der Tiere keine Beläge auf, die ihren Ansprüchen auf Wärmedämmung ausreichend genügen, so sind sie ausreichend mit Stroh oder ähnlich strukturiertem Material einzustreuen. |
@@ -422,7 +435,7 @@ language_status: "official"
 | Absetzferkel | 13 mm | 50 mm |
 | Mastschweine, Zuchtläufer | 18 mm | 80 mm |
 | Jungsauen, Sauen und Eber | 20 mm | 80 mm |
-| Spaltenböden aus Beton müssen aus Flächenelementen hergestellt und so ausgeführt sein, dass keine durchgehenden Schlitze entstehen. Die Auftrittsfläche muss eben und gratfrei, die Kanten gebrochen sein. Kunststoff- und Metallroste dürfen bei Saugferkeln eine Spaltenbreite von 10 mm und bei Absetzferkeln eine Spaltenbreite von 12 mm nicht überschreiten. Bei Gussrosten gilt ein fertigungsbedingter Abweichungsspielraum von +/- 0,5 mm. |
+| Spaltenböden aus Beton müssen aus Flächenelementen hergestellt sein, die keine durchgehenden Längsspalten in den Elementen aufweisen. Die Auftrittsfläche muss eben und gratfrei, die Kanten müssen gebrochen sein. Kunststoff- und Metallroste dürfen bei Saugferkeln eine Spaltenbreite von 10 mm und bei Absetzferkeln eine Spaltenbreite von 12 mm nicht überschreiten. Bei Gussrosten gilt ein fertigungsbedingter Abweichungsspielraum von +/- 0,5 mm. |
 | 2.3. | BEWEGUNGSFREIHEIT |
 | Die Anbindehaltung von Schweinen ist verboten. |
 | 2.4. | STALLKLIMA |
@@ -450,9 +463,23 @@ language_status: "official"
 | 2.9. | BETREUUNG |
 | Bei Gruppenhaltung sind geeignete Maßnahmen zu treffen, um Aggressionen in der Gruppe auf ein Minimum zu beschränken. In Gruppen gehaltene Schweine, die besonders aggressiv sind oder die bereits von anderen Schweinen angegriffen wurden, sowie kranke oder verletzte Schweine dürfen vorübergehend von der Gruppe getrennt werden. Für diesen Fall müssen ausreichend Absonderungsbuchten vorhanden sein, die bei Verwendung als Einzelbucht zumindest so groß sind, dass sich das Schwein ungehindert umdrehen kann, sofern dies nicht besonderen tierärztlichen Empfehlungen zuwiderläuft. |
 | 2.10. | EINGRIFFE |
-| Zulässige Eingriffe dürfen nur durch einen Tierarzt oder eine sonstige sachkundige Person durchgeführt werden. |
 | Zulässige Eingriffe sind: |
-| 1. die Verkleinerung der Eckzähne, wenn – die Schweine nicht älter als sieben Tage sind, – durch Abschleifen eine glatte und intakte Oberfläche entsteht und – der Eingriff nicht routinemäßig, sondern nur zur Vermeidung von weiteren Verletzungen am Gesäuge der Sauen durchgeführt wird. 2. das Verkürzen der Eckzähne von Ebern. 3. das Kupieren des Schwanzes, wenn – die Schweine nicht älter als sieben Tage sind oder – der Eingriff durch einen Tierarzt nach wirksamer Betäubung und anschließender Verwendung schmerzstillender Mittel durchgeführt wird, – höchstens die Hälfte des Schwanzes entfernt wird und – der Eingriff zur Vermeidung von weiteren Verletzungen der Tiere notwendig ist. 4. das Kastrieren männlicher Schweine, wenn – die Schweine nicht älter als sieben Tage sind oder – der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe auf Grund der Gewerbeordnung 1994, BGBl. Nr. 194, zuletzt geändert durch BGBl. I Nr. 118/2004, rechtmäßig ausübt nach wirksamer Betäubung und anschließender Verwendung schmerzstillender Mittel durchgeführt wird, und – der Eingriff mit einer anderen Methode als dem Herausreißen von Gewebe erfolgt. |
+| 1. die Verkleinerung der Eckzähne, wenn |
+| – die Schweine nicht älter als sieben Tage sind, |
+| – durch Abschleifen eine glatte und intakte Oberfläche entsteht und |
+| – der Eingriff nicht routinemäßig, sondern nur zur Vermeidung von weiteren Verletzungen am Gesäuge der Sauen durchgeführt wird. |
+| 2. das Verkürzen der Eckzähne von Ebern, |
+| 3. das Kupieren des Schwanzes, wenn der Eingriff mit einem Gerät durchgeführt wird, welches scharf schneidet und gleichzeitig verödet und |
+| – der Eingriff bei Schweinen, die nicht älter als sieben Tage sind, durch eine sachkundige Person mit wirksamer Schmerzbehandlung, welche auch postoperativ wirkt, durchgeführt wird oder |
+| – der Eingriff durch einen Tierarzt nach wirksamer Betäubung und anschließender Verwendung schmerzstillender Mittel durchgeführt wird, |
+| – höchstens die Hälfte des Schwanzes entfernt wird und |
+| – der Eingriff zur Vermeidung von weiteren Verletzungen der Tiere notwendig ist, |
+| 4. das Kastrieren männlicher Schweine, wenn der Eingriff mit einer anderen Methode als dem Herausreißen von Gewebe erfolgt und |
+| a) der Eingriff bei Schweinen, die nicht älter als sieben Tage sind, durch eine sachkundige Person mit wirksamer Schmerzbehandlung, welche auch postoperativ wirkt, durchgeführt wird oder |
+| b) der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe nach gewerberechtlichen Vorschriften ausübt nach wirksamer Betäubung und postoperativ wirksamer Schmerzbehandlung durchgeführt wird. |
+| 5. Ist die Abgabe eines in Österreich zugelassenen Arzneimittels, das für die wirksame Betäubung oder Schmerzausschaltung geeignet ist, an den Tierhalter gemäß § 2 Veterinär-Arzneispezialitäten-Anwendungsverordnung 2010, BGBl. II Nr. 259/2010, zulässig und wird dies durch die Bundesministerin für Gesundheit und Frauen durch Kundmachung festgelegt, ist das Kastrieren männlicher Schweine abweichend von Z 4 nur zulässig, wenn der Eingriff mit einer anderen Methode als dem Herausreißen von Gewebe erfolgt und |
+| a) der Eingriff bei Schweinen, die nicht älter als sieben Tage sind, durch eine sachkundige Person nach wirksamer Betäubung oder Schmerzausschaltung und anschließender Verwendung schmerzstillender Mittel durchgeführt wird, oder |
+| b) der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe nach gewerberechtlichen Vorschriften ausübt, nach wirksamer Betäubung und postoperativ wirksamer Schmerzbehandlung durchgeführt wird. |
 | 3. | BESONDERE HALTUNGSVORSCHRIFTEN FÜR SAUEN UND JUNGSAUEN |
 | 3.1. | GRUPPENHALTUNG |
 | 3.1.1. | Verpflichtende Gruppenhaltung |
@@ -505,7 +532,8 @@ language_status: "official"
 | 5.3. | ZUSAMMENSTELLUNG VON GRUPPEN |
 | Die Zusammenstellung einander fremder Tiere zu Gruppen sollte nur im unbedingt notwendigen Ausmaß und so früh wie möglich erfolgen. Es sind vorbeugende Maßnahmen wie z. B. die Versorgung mit Beschäftigungsmaterial oder die Schaffung ausreichender Ausweichmöglichkeiten für die Tiere zu treffen. Bei Anzeichen von schweren Kämpfen nach einer Umgruppierung sind unverzüglich geeignete Maßnahmen zur Beruhigung der Tiere zu treffen (z. B. durch Versorgung mit zusätzlichem Beschäftigungsmaterial, Trennung besonders aggressiver oder gefährdeter Tiere von der Gruppe). |
 | 5.4. | DOKUMENTATION |
-| Die Haltung von Mastschweinen mit kupierten Schwänzen ist nur zulässig, wenn der Mastbetrieb buchtenweise Aufzeichnungen führt über – Art und Menge des angebotenen Beschäftigungsmaterials und – Art und Umfang des Auftretens von Schwanz- oder Ohrenbeißen. |
+| Bei der Haltung von Mastschweinen mit kupierten Schwänzen sind im Mastbetrieb Aufzeichnungen zu führen über – Art und Menge des angebotenen Beschäftigungsmaterials und – Platzangebot und – Art und Umfang des Auftretens von für das Tierwohl relevanten Ereignissen, wie z. B. Schwanzbeißen, Ohrenbeißen oder über das übliche Ausmaß hinausgehende Kämpfe. |
+| In Haltungsanlagen mit mehr als 200 Mastplätzen sind die Haltungsbedingungen der Schweine mindestens zweimal im Jahr durch einen Tierarzt beurteilen zu lassen und diese Beurteilungen (z. B. Betriebserhebungen im Rahmen des TGD) zu dokumentieren. Folgende Parameter sind zu überprüfen: Beschäftigungsmaterial, Platzangebot, Tiergesundheit, Hygiene, Fütterung, Management, Haltung, Stallklima. |
 | 6. | BESONDERE HALTUNGSVORSCHRIFTEN FÜR EBER |
 | Eberbuchten müssen so gestaltet sein, dass der Eber sich umdrehen und andere Schweine hören, riechen und sehen kann. Es muss eine geschlossene, weiche Liegefläche vorhanden sein. |
 | Einem ausgewachsenen Eber müssen – mindestens 6,00 m2 uneingeschränkt nutzbare Fläche zur Verfügung stehen oder – mindestens 10,00 m2 uneingeschränkt nutzbare Fläche ohne Hindernisse zur Verfügung stehen, wenn die Bucht auch zum Decken verwendet wird. |
@@ -515,39 +543,46 @@ language_status: "official"
 | Bei In-Kraft-Treten des Tierschutzgesetzes bestehende Anlagen und Haltungseinrichtungen zur Anbindehaltung von Jungsauen und Sauen dürfen bis zum Ablauf des 31. Dezember 2005 weiter betrieben werden. Die Halsanbindung ist verboten. Die Bestimmungen der Punkte 2.7. (für Anlagen zur Haltung von Jungsauen und Sauen), 2.9. (letzter Satz), und 3.1.1, 3.1.2. (letzter Satz) und 3.1.3 gelten für alle ab dem 01. Jänner 2003 neugebauten, umgebauten oder erstmals in Betrieb genommenen Anlagen und Haltungseinrichtungen, sowie ab dem 01. Jänner 2013 auch im Falle der Notwendigkeit baulicher Maßnahmen für alle Anlagen und Haltungseinrichtungen. Die Bestimmungen des Punktes 2.2.2. hinsichtlich der Spaltenbreiten und Auftrittsbreiten für Betonspaltenböden gelten für alle ab dem 01. Jänner 2003 neugebauten, umgebauten oder erstmals in Betrieb genommenen Anlagen und Haltungseinrichtungen, sowie ab dem 01. Jänner 2013 auch im Falle der Notwendigkeit baulicher Maßnahmen für alle Anlagen und Haltungseinrichtungen. Weisen jedoch in Anlagen und Haltungseinrichtungen, die zum Zeitpunkt des In-Kraft-Tretens des Tierschutzgesetzes den landesrechtlichen Vorschriften oder den Vorschriften der Vereinbarung gemäß Art. 15a B-VG über den Schutz von Nutztieren in der Landwirtschaft entsprochen haben, bestehende Betonspaltenböden Spaltenbreiten von maximal 11 mm für Saugferkel oder maximal 14 mm für Absetzferkel auf, so müssen diese Böden erst am 01. Jänner 2020 den diesbezüglichen Bestimmungen des Punktes 2.2.2. entsprechen. Die Bestimmungen des Punkt 6 gelten auch im Falle der Notwendigkeit baulicher Maßnahmen für alle Betriebe ab In-Kraft-Treten dieser Verordnung. Die Bestimmungen der Punkte 3.1.1., 3.2 und 3.3.1. in der Fassung BGBl. II Nr. 61/2012 gelten ab 1.1.2013 für alle neugebauten, umgebauten oder erstmals in Betrieb genommenen Anlagen und Haltungseinrichtungen, sowie für solche bestehenden Anlagen und Haltungseinrichtungen, bei denen die Anforderungen ohne bauliche Maßnahmen erfüllt werden können. Ab 1.1.2033 gelten die Bestimmungen der Punkte 3.1.1.und 3.2 in der Fassung BGBl. II Nr. 61/2012 für alle Betriebe. Mit Ablauf des 31.12.2032 treten die Bestimmungen des Punktes 3.3.1. in der Fassung BGBl. II Nr. 61/2012 außer Kraft. Ab 1.1.2033 gelten die Bestimmungen des Punktes 3.3.2. in der Fassung BGBl. II Nr. 61/2012. Neue Mindestbestimmungen für Abferkelsysteme, die aufgrund § 2 Abs. 6 in dieser Verordnung festgelegt werden, gelten für alle ab einem Jahr ab Veröffentlichung neugebauten, umgebauten oder erstmals in Betrieb genommenen Anlagen und Haltungseinrichtungen. |
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40059902","since":"2005-01-01"} -->
+<!-- {"label":"Anl. 6","id":"NOR40193746","since":"2017-10-01","amended_by":"BGBl. II Nr. 151/2017"} -->
 
 **Anlage 6**
 | MINDESTANFORDERUNGEN FÜR DIE HALTUNG VON HAUSGEFLÜGEL |
 | 1. | BEGRIFFSBESTIMMUNGEN |
+| Hausgeflügel | Domestiziertes Geflügel folgender Arten: Hühner der Art Gallus gallus, Truthühner, Gänse, Enten, Japanwachteln und Perlhühner. |
 | Legehennen | Hennen im legereifen Alter der Art Gallus gallus, die zur Erzeugung von Eiern, die nicht zum Ausbrüten bestimmt sind, gehalten werden. |
-| Zuchttiere | Hennen im legereifen Alter der Art Gallus gallus, die zur Erzeugung von Bruteiern gehalten werden sowie Hähne. |
+| Zuchttiere | Hennen im legereifen Alter der Art Gallus gallus, die zur Erzeugung von Bruteiern gehalten werden sowie Zuchthähne. |
 | Aufzucht von Küken und Junghennen | Haltung von Jungtieren der Art Gallus gallus, die zur späteren Eiererzeugung bestimmt sind. |
-| Masthühner | Männliche und weibliche Hühner der Art Gallus Gallus, die zur Fleischgewinnung gehalten werden. |
+| Masthühner | Männliche und weibliche Hühner der Art Gallus gallus, die zur Fleischgewinnung gehalten werden. |
 | Nest | Ein gesonderter Bereich zur Eiablage für einzelne Hennen oder Gruppen von Hennen (Gruppennest), für dessen Bodengestaltung Drahtgitter, das mit dem Geflügel in Berührung kommen könnte, nicht verwendet werden darf. |
 | Einstreu | Material mit lockerer Struktur, das es den Tieren ermöglicht, ihre ethologischen Bedürfnisse zu befriedigen (zB Staubbaden, Picken, Scharren). |
-| Nutzbare Fläche | Eine uneingeschränkt begehbare Fläche mit – mindestens 30 cm Breite und – mindestens 45 cm lichter Höhe und – höchstens 14% (= 8°)Neigung. Nicht als nutzbare Flächen gelten: – die Nestflächen, – Flächen, bei denen der Kot regelmäßig auf darunter liegende von den Hennen genutzte Flächen fällt, – Flächen in Außenscharrräumen. |
-| Außenscharrraum | Überdachter, eingestreuter Außenklimabereich, der an einer oder mehreren Seiten begrenzt wird (z. B. durch Gitter oder Windnetze) und nicht isoliert ist. |
+| Nutzbare Fläche für die Aufzucht von Küken und Junghennen, Legehennen und Zuchttiere | Eine uneingeschränkt begehbare Fläche mit – mindestens 30 cm Breite und – mindestens 45 cm lichter Höhe und – höchstens 14% (= 8°) Neigung. Nicht als nutzbare Flächen gelten: – die Nestflächen – Flächen, bei denen der Kot regelmäßig auf darunter liegende von den Hennen genutzte Flächen fällt, – Flächen in Außenscharrräumen. |
+| Nutzbare Fläche für sonstiges Hausgeflügel (Hühner der Art Gallus gallus – mit Ausnahme von Küken und Junghennen, Legehennen und Zuchttieren –, Truthühner, Gänse, Enten, Japanwachteln und Perlhühner) | Eine jederzeit zugängliche und uneingeschränkt begehbare eingestreute Fläche im Stall. |
+| Außenscharrraum (Außenklimabereich) | Ein befestigter, eingestreuter, überdachter und abgegrenzter Außenbereich, der auf mindestens einer Seite nur durch Gitter oder Windnetze begrenzt ist. |
 | Erhöhte Fütterungen | Fütterungsanlagen, die mindestens 35 cm über einer darunter liegenden nutzbaren Fläche angebracht sind. Stangen oder Laufstege, von denen aus die Hühner fressen, müssen eine problemlose Fortbewegung der Tiere gewährleisten. |
-| Ausgestalteter Käfig | Käfig, der mit einem Nest, Sitzstangen und geeignetem Material zum Scharren und Picken ausgestattet ist |
-| Alternativsysteme | Jedes Haltungssystem, das keine Käfighaltung ist. |
+| Besatzdichte (sonstiges Hausgeflügel) | Gesamtlebendgewicht eines Bestandes dividiert durch die nutzbare Fläche der Stalleinheit, angegeben in kg je m² nutzbarer Fläche. |
+| Bestand (sonstiges Hausgeflügel) | Gruppe von Tieren, die gleichzeitig in derselben Stalleinheit gehalten werden. |
+| Stalleinheit (sonstiges Hausgeflügel) | Abgegrenzter Bereich eines Stallgebäudes einschließlich eines ständig zugänglichen Außenklimabereiches, in dem sich die Tiere uneingeschränkt bewegen können. |
+| Ausgestalteter Käfig | Käfig, der mit einem Nest, Sitzstangen und geeignetem Material zum Scharren und Picken ausgestattet ist. |
+| Alternativsysteme | Jedes Haltungssystem, das keine Käfighaltung ist.“ |
 | 2. | ALLGEMEINE HALTUNGSVORSCHRIFTEN FÜR HAUSGEFLÜGEL |
 | 2.1. | GEBÄUDE, STALLEINRICHTUNGEN |
 | Die Haltungssysteme müssen so gestaltet sein, dass die Tiere nicht entweichen können. Stallungen mit mehreren Etagen müssen mit geeigneten Vorrichtungen oder Vorkehrungen versehen sein, die eine direkte und ungehinderte Kontrolle aller Etagen ermöglichen und das Entnehmen der Tiere erleichtern. Böden, Roste oder Gitter müssen so beschaffen sein, dass die Tiere mit beiden Beinen sicher fußen können. Sitzstangen dürfen keine scharfen Kanten aufweisen und müssen es den Tieren ermöglichen, sich ungehindert darauf fortzubewegen und zu ruhen. |
 | 2.2. | STALLKLIMA |
-| In geschlossenen Ställen müssen natürliche oder mechanische Lüftungsanlagen vorhanden sein. Diese sind dauernd entsprechend zu bedienen oder zu regeln und so zu warten, dass ihre Funktion gewährleistet ist. In geschlossenen Ställen muss für einen dauernden und ausreichenden Luftwechsel gesorgt werden, ohne dass es im Tierbereich zu schädlichen Zuglufterscheinungen kommt. |
+| In geschlossenen Ställen müssen natürliche oder mechanische Lüftungsanlagen vorhanden sein. Diese sind dauernd entsprechend zu bedienen oder zu regeln und so zu warten, dass ihre Funktion gewährleistet ist. In geschlossenen Ställen muss für einen dauernden und ausreichenden Luftwechsel gesorgt werden, ohne dass es im Tierbereich zu schädlichen Zuglufterscheinungen kommt. Bei Masthühnern und Truthühnern muss die Lüftung ausreichen, um ein Überhitzen des Stalles zu vermeiden und, erforderlichenfalls in Verbindung mit Heizsystemen, um überschüssige Feuchtigkeit zu entfernen. |
 | 2.3. | LICHT |
 | In Geflügelställen ist im Tierbereich in der Lichtphase eine Lichtstärke von mindestens 20 Lux zu erreichen. Mit Ausnahme der Kükenaufzucht in den ersten 48 Stunden muss eine ununterbrochene Dunkelphase von täglich mindestens 6 Stunden gegeben sein. In der Dunkelphase ist eine Lichtstärke von höchstens 5 Lux zulässig. Bei Lichtänderung sind gleitende oder gestaffelte Übergänge einzuhalten. Bei Beleuchtung ausschließlich durch natürliches Licht müssen die Lichtöffnungen eine gleichmäßige Verteilung des Lichts im Stallbereich sicherstellen. |
 | 2.4. | LÄRM |
 | Der Lärmpegel ist so gering wie möglich zu halten. Dauernder oder plötzlicher Lärm ist zu vermeiden. Die Konstruktion, die Aufstellung, die Wartung und der Betrieb der Belüftungsgebläse, Fütterungsmaschinen oder anderer Maschinen sind so zu gestalten, dass sie so wenig Lärm wie möglich verursachen. |
 | 2.5. | ERNÄHRUNG |
-| Jedes Haltungssystem muss mit einer insbesondere der Größe der Gruppe angemessenen Tränkvorrichtung ausgestattet sein. Bei Verwendung von Nippeltränken oder Trinknäpfen müssen für jede Haltungseinheit (Gruppe) mindestens zwei dieser Einrichtungen in Reichweite sein. Die Verteilung der Fütterungs- und Tränkanlagen muss sicherstellen, dass alle Tiere ungehinderten Zugang haben. |
+| Jedes Haltungssystem muss mit einer insbesondere der Größe der Gruppe angemessenen Tränkvorrichtung ausgestattet sein. Bei Verwendung von Nippeltränken oder Trinknäpfen müssen für jede Haltungseinheit (Gruppe) mindestens zwei dieser Einrichtungen in Reichweite sein. Die Verteilung der Fütterungs- und Tränkanlagen muss sicherstellen, dass alle Tiere ungehinderten Zugang haben. Die Tiere müssen entweder ständig Zugang zu Futter haben oder portionsweise gefüttert werden, und die Fütterung darf frühestens 12 Stunden vor dem voraussichtlichen Schlachttermin abgesetzt werden. |
 | 2.6. | BETREUUNG |
-| Sämtliche Gebäudeteile, Ausrüstungen und Geräte, mit denen die Tiere in Berührung kommen, sind regelmäßig, jedenfalls jedoch nach jeder kompletten Ausstallung und vor Aufstallung der nächsten Tierpartie gründlich zu reinigen und zu desinfizieren. Solange die Stallungen besetzt sind, müssen alle Oberflächen und sämtliche Anlagen in zufriedenstellender Weise sauber gehalten werden. Ausscheidungen sind so oft wie nötig und tote Tiere täglich zu entfernen. Alle Tiere müssen mindestens einmal täglich kontrolliert werden. |
+| Sämtliche Gebäudeteile, Ausrüstungen und Geräte, mit denen die Tiere in Berührung kommen, sind regelmäßig, jedenfalls jedoch nach jeder kompletten Ausstallung und vor Aufstallung der nächsten Tierpartie gründlich zu reinigen und zu desinfizieren. Solange die Stallungen besetzt sind, müssen alle Oberflächen und sämtliche Anlagen in zufriedenstellender Weise sauber gehalten werden. Ausscheidungen sind so oft wie nötig und tote Tiere täglich zu entfernen. Alle Tiere müssen mindestens einmal täglich, Masthühner zweimal täglich, kontrolliert werden. |
 | 2.7. | EINGRIFFE |
 | 2.7.1. | Zulässige Eingriffe dürfen nur durch einen Tierarzt oder eine sonstige sachkundige Person durchgeführt werden. |
 | 2.7.2. | Zulässige Eingriffe sind: |
 | – Das fachgerechte Kürzen von maximal einem Drittel des Schnabels gemessen vom distalen Rand der Nasenöffnungen bei weniger als 10 Tage alten Küken von Hühnern und Truthühnern. – Das Kürzen des nach innen gerichteten Zehenendgliedes bei Eintagesküken, die als Zuchthähne vorgesehen sind. |
+| 2.8. | DOKUMENTATION |
+| Zusätzlich zu den Aufzeichnungen gemäß § 21 TSchG sind in Betrieben mit über 500 Tieren vom Halter von Masthühnern für jede Stalleinheit seines Betriebs folgende Aufzeichnungen zu führen: – die Zahl der eingestallten Tiere – die nutzbare Fläche – die Bezeichnung der Hybride oder Rasse der Tiere, soweit bekannt – die Zahl der verendet aufgefundenen Tiere mit Angabe der Ursachen, soweit bekannt, sowie die Zahl der getöteten Tiere mit Angabe des Grundes, und zwar bei jeder Kontrolle – die Zahl der Tiere, die im Bestand verbleiben, nachdem Tiere zum Zweck des Verkaufs oder der Schlachtung entfernt wurden. Diese Aufzeichnungen sind mindestens fünf Jahre lang aufzubewahren und der zuständigen Behörde bei einer Kontrolle oder auf Verlangen vorzuweisen. |
 | 3. | BESONDERE HALTUNGSVORSCHRIFTEN FÜR DIE AUFZUCHT VON KÜKEN UND JUNGHENNEN |
 | 3.1. | STALLEINRICHTUNGEN |
 | Fütterungs- und Tränkvorrichtungen müssen bei über 6 Wochen alten Tieren mindestens in folgendem Ausmaß vorhanden sein: |
@@ -560,13 +595,16 @@ language_status: "official"
 | Tränkrinne an der Rundtränke1 | --- | 1,00 cm/Tier |
 | Trinknippel,Tränknäpfe | 1/15 Tiere, mindestens jedoch 2/Käfig | 1/15 Tiere |
 | 1 Tränken, die eine stehende Wasseroberfläche aufweisen und mehreren Tieren gleichzeitig ein Schöpftrinken ermöglichen, werden als Rundtränken behandelt. |
-| 3.2. | BEWEGUNGSFREIHEIT: |
+| 3.2. | BEWEGUNGSFREIHEIT |
 | Den Tieren müssen folgende Mindestflächen zur Verfügung stehen: |
-| Alter | Nutzbare Fläche |
-| Käfighaltung | Alternativsysteme | Alternativsysteme mit erhöhten Sitzstangen1 |
-| über 6 Wochen bis 10 Wochen | 1,00 m2/60 Tiere | 1,00 m2/24 Tiere | 1,00 m2/28 Tiere |
-| über 10 Wochen bis Legereife | 1,00 m2/30 | 1,00 m2/12 | 1,00 m2/14 |
-| 1 Erhöhte Sitzstangen müssen in einem Ausmaß von mindestens 7,00 cm/Tier angeboten werden. Erhöhte Sitzstangen müssen von Beginn an vorhanden und zugänglich sein. Sie müssen so hoch über einer darunter liegenden nutzbaren Fläche angebracht sein, dass die Tiere ungehindert darunter durchgehen können. |
+| Haltungssystem | Nutzbare Fläche bei Tieren über 6 Wochen bis 10 Wochen | Nutzbare Fläche bei Tieren über 10 Wochen bis Legereife |
+| Käfighaltung | 1m²/60 Tiere | 1 m²/30 Tiere |
+| Alternativsystem mit: |
+| einer nutzbaren Ebene | 1 m²/24 Tiere | 1 m²/12 Tiere |
+| – zusätzlich erhöhte Sitzstangen*1) | 1 m²/28 Tiere | 1 m²/14 Tiere |
+| mehrere nutzbare Ebenen | 1 m²/36 Tiere | 1 m²/18 Tiere |
+| – zusätzlich erhöhte Sitzstangen*1) | 1 m²/40 Tiere | 1 m²/20 Tiere |
+| *1) Erhöhte Sitzstangen müssen in einem Ausmaß von mindestens 7,00 cm/Tier angeboten werden. Erhöhte Sitzstangen müssen von Beginn an vorhanden und zugänglich sein. Sie müssen so hoch über einer darunter liegenden nutzbaren Fläche angebracht sein, dass die Tiere ungehindert darunter durchgehen können. |
 | 4. | BESONDERE HALTUNGSVORSCHRIFTEN FÜR LEGEHENNEN UND ZUCHTTIERE IN ALTERNATIVSYSTEMEN |
 | 4.1. | STALLEINRICHTUNGEN |
 | Stalleinrichtungen müssen mindestens in folgendem Ausmaß zur Verfügung stehen: |
@@ -584,12 +622,13 @@ language_status: "official"
 | 1 Tränken, die eine stehende Wasseroberfläche aufweisen und mehreren Tieren gleichzeitig ein Schöpftrinken ermöglichen, werden als Rundtränken behandelt. 2 Sitzstangen, die über dem Einstreubereich angebracht sind, sind auf die Mindestsitzstangenlänge nicht anrechenbar. Gitterroste, die es den Tieren ermöglichen, sich ungehindert darauf fortzubewegen und zu ruhen, können bei der Berechnung der Mindestsitzstangenlänge berücksichtigt werden. Die Haltung von Zuchttieren ist von diesen Erfordernissen ausgenommen. Der horizontale Abstand zur nächsten Sitzstange muss mindestens 30,00 cm und zur Wand mindestens 20,00 cm betragen. |
 | 4.2. | BEWEGUNGSFREIHEIT |
 | Den Tieren müssen folgende Mindestflächen zur Verfügung stehen: |
-| Alternativhaltungssystem mit | nutzbare Fläche |
-| einer nutzbaren Ebene | 1,00 m2/7 Tiere1 |
-| zusätzlich erhöhte Fütterungen2 oderAußenscharrraum | 1,00 m2/8 Tiere |
-| zusätzlich erhöhte Fütterungen2 und Außenscharrraum | 1,00 m2/9 Tiere |
-| mehreren nutzbaren Ebenen | 1,00 m2/9 Tiere |
-| 1 Werden erhöhte Sitzstangen im Ausmaß von mindestens 7cm/Tier angeboten, erhöht sich dieser Wert um 0,5 Tiere/m2. Erhöhte Sitzstangen müssen mindestens 35 cm über einer darunter gelegenen nutzbaren Fläche angebracht sein. 2 Erhöhte Fütterungen müssen in diesem Fall bei Trog- oder Bandfütterung mindestens zur Hälfte und bei Rundtrögen oder kombinierten Fütterungen mindestens zu zwei Dritteln erhöht ausgeführt sein. 3 Außenscharrräume müssen in diesem Fall mindestens eine Fläche von einem Drittel der nutzbaren Fläche umfassen und während des Lichttages uneingeschränkt zugänglich sein. |
+| Alternativhaltungssystem | nutzbare Fläche |
+| mit einer nutzbaren Ebene | 1,00 m²/7 Tiere *1) |
+| zusätzlich erhöhte Fütterungen *2) oder Außenscharrraum *3) | 1,00 m²/8 Tiere |
+| zusätzlich erhöhte Fütterungen *2) und Außenscharrraum *3) | 1,00 m²/9 Tiere |
+| mit mehreren nutzbaren Ebenen | 1,00 m²/9 Tiere |
+| Für Mast-Zuchttiere | 1,00 m²/30 kg |
+| *1) Werden erhöhte Sitzstangen im Ausmaß von mindestens 7 cm/Tier angeboten, erhöht sich dieser Wert um 0,5 Tiere/m2. Erhöhte Sitzstangen müssen mindestens 35 cm über einer darunter gelegenen nutzbaren Fläche angebracht sein. *2) Erhöhte Fütterungen müssen in diesem Fall bei Trog- oder Bandfütterung mindestens zur Hälfte und bei Rundtrögen oder kombinierten Fütterungen mindestens zu zwei Dritteln erhöht ausgeführt sein. *3) Außenscharrräume müssen in diesem Fall mindestens eine Fläche von einem Drittel der nutzbaren Fläche umfassen und während des Lichttages uneingeschränkt zugänglich sein. |
 | 4.3. | EINSTREU |
 | Die Einstreufläche muss mindestens 250,00 cm2 pro Tier betragen. Der Einstreubereich muss mindestens ein Drittel der Stallbodenfläche umfassen und mit Streumaterial bedeckt sein (wie z. B. Stroh, Holzspäne oder Sand). |
 | 4.4. | EBENEN |
@@ -601,48 +640,50 @@ language_status: "official"
 | – Die Auslauffläche beträgt mindestens 8,00 m²/Tier. – Eine gleichmäßige Koppelung (Aufteilung) der Auslauffläche zur Schonung des Bewuchses und zur Verminderung von Kontaminationen ist zulässig. – Die Auslauffläche muss über Unterschlupfmöglichkeiten zum Schutz vor widrigen Witterungsbedingungen und vor Raubtieren sowie bei Bedarf über geeignete Tränken verfügen. |
 | 4.6. | AUFZUCHTSYSTEM |
 | Legehennen und Zuchttiere sollen in Alternativsystemen nur gehalten werden, wenn die Aufzucht dieser Tiere ab der 6. Lebenswoche in Alternativsystemen erfolgte. |
-| 5. | BESONDERE HALTUNGSVORSCHRIFTEN FÜR MASTGEFLÜGEL |
+| 5. | BESONDERE HALTUNGSVORSCHRIFTEN FÜR MASTHÜHNER UND TRUTHÜHNER |
 | 5.1. | STALLEINRICHTUNGEN |
-| Stalleinrichtungen für Masthühner müssen mindestens im folgenden Ausmaß zur Verfügung stehen: |
+| Stalleinrichtungen für Masthühner müssen bei über 750g schweren Tieren mindestens im folgenden Ausmaß zur Verfügung stehen: |
 | Stalleinrichtung | Masthühner |
 | Fütterung |
-| Fressplatzlänge am Trog oder Band | 3,00 cm/Tier |
-| Futterrinne am Rundautomaten | 1,50 cm/Tier |
+| Fressplatzlänge am Trog oder Band | 2,50 cm/Tier |
+| Futterrinne am Rundautomaten | 1,20 cm/Tier |
 | Tränken |
 | Tränkrinnenseite | 2,50 cm/Tier |
-| Tränkrinne an der Rundtränke1 | 1,50 cm/Tier |
+| Tränkrinne an der Rundtränke | 1,20 cm/Tier |
 | Trinknippel, Tränknäpfe | 1/15 Tiere |
-| 1 Tränken, die eine stehende Wasseroberfläche aufweisen und mehreren Tieren gleichzeitig ein Schöpftrinken ermöglichen, gelten als Rundtränken. |
-| 5.2. | BEWEGUNGSFREIHEIT |
-| 5.2.1. | Folgende Grenzwerte sind einzuhalten: |
-| Mastgeflügelart | Höchstbesatz | Auslauffläche1 |
-| Masthühner | 30 kg/m2 | 2,00 m2/Tier |
-| Truthühner | 40 kg/m² | 10,00 m2/Tier |
-| Gänse | 15 kg/m2 | 10,00 m2/Tier |
-| Enten | 25 kg/m2 | 2,00 m2/Tier |
-| 1 Für Gänse und Enten ist der Auslauf verpflichtend. |
-| 5.2.2. | Bei Stallanlagen für Gänse und Enten ist eine Bade- oder Duschmöglichkeit vorzusehen. |
-| 5.3. | EINSTREU |
-| Die Haltung von Mastgeflügel im Stall ohne Einstreu ist verboten. |
-| 6. | ÜBERGANGSBESTIMMUNGEN |
-| 6.1. | Übergangsbestimmung für die Aufzucht von Küken und Junghennen |
+| Tränke-Cup | 1/60 Tiere |
+| Die Wasserversorgung muss über den ganzen Lichttag gewährleistet sein. Tränkanlagen sind so zu installieren und instand zu halten, dass die Gefahr des Überlaufens so gering wie möglich ist. Erhöhte Flächen dürfen in einem Ausmaß von maximal 10% der Grundfläche zur nutzbaren Fläche gerechnet werden. Um anrechenbare erhöhte Flächen handelt es sich dann, wenn die Tiere den Platz auf und unter diesen Flächen nutzen können und jedenfalls, wenn ein Gutachten der Fachstelle gemäß § 2 Abs. 4 vorliegt. Erhöhte Flächen können geschlossen oder perforiert ausgeführt sein. |
+| 5.2. | EINSTREU |
+| Masthühner und Truthühner müssen ständig Zugang zu trockener, lockerer Einstreu haben. |
+| 5.3. | BEWEGUNGSFREIHEIT |
+| Folgende Grenzwerte sind einzuhalten: |
+| Mastgeflügelart | Höchstbesatzdichte | Mindestauslauffläche(1) |
+| Masthühner | 30 kg/m² | 2 m²/Tier |
+| Truthühner | 40 kg/m² | 10 m²/Tier |
+| 1) Falls Auslauf gewährt wird. |
+| 5.4. | ÜBERWACHUNG UND FOLGEMASSNAHMEN IM SCHLACHTHOF FÜR MASTHÜHNER |
+| 5.4.1. | Mortalität |
+| Die Zahl der bei der Ankunft verendet vorgefundenen Masthühner ist unter der Überwachung des amtlichen Tierarztes unter Angabe des jeweiligen Betriebs und Stalls aufzuzeichnen. |
+| 5.4.2. | Tierschutzrelevante Ergebnisse bei der Schlacht- und Fleischtieruntersuchung: |
+| Im Rahmen der gemäß der Verordnung (EG) Nr. 854/2004 durchgeführten Kontrollen bewertet der amtliche Tierarzt die Ergebnisse der Fleischuntersuchung, um festzustellen, ob es in dem betreffenden Betrieb oder in dem betreffenden Stall des Ursprungsbetriebs weitere Anzeichen für unzulängliche Haltungsbedingungen gibt, wie z. B. von der Norm abweichende Werte von Kontaktdermatitis, Parasitosen oder Systemerkrankungen. Wenn die Ergebnisse gemäß Punkt 5.4.1. und die Ergebnisse der Fleischuntersuchung auf schlechte Tierschutzbedingungen schließen lassen, so teilt der amtliche Tierarzt dem Eigentümer oder Halter der Tiere und der zuständigen Behörde die Daten mit. |
+| 6. | BESONDERE HALTUNGSVORSCHRIFTEN FÜR GÄNSE UND ENTEN |
+| 6.1. | STALLEINRICHTUNGEN |
+| Bei Stallanlagen für Gänse und Enten ist eine Bade- oder Duschmöglichkeit vorzusehen. |
+| 6.2. | BEWEGUNGSFREIHEIT |
+| Folgende Grenzwerte sind einzuhalten: |
+| Mastgeflügelart | Höchstbesatzdichte1) | Mindestauslauffläche2) |
+| Gänse | 15kg/m² | 10m²/Tier |
+| Enten | 25kg/m² | 2m²/Tier |
+| 1) Zur nutzbaren Fläche zählen auch nicht eingestreute Flächen im Bereich der Bade- oder Duschmöglichkeit. 2) Für Gänse ist der Auslauf verpflichtend. Bei Enten kann der Auslauf auch durch einen Außenklimabereich im Ausmaß von 25% der nutzbaren Fläche ersetzt werden. |
+| 7. | ÜBERGANGSBESTIMMUNGEN |
+| 7.1. | Übergangsbestimmung für die Aufzucht von Küken und Junghennen |
 | Bei zum Zeitpunkt des In-Kraft-Tretens des Tierschutzgesetzes bestehenden Anlagen und Haltungseinrichtungen ist bei den Maßen gemäß Punkt 3.2. die lichte Höhe nicht zu berücksichtigen. |
-| 6.2. | Übergangsbestimmung für die Haltung von Legehennen in Alternativsystemen |
+| 7.2. | Übergangsbestimmung für die Haltung von Legehennen in Alternativsystemen |
 | Die Bestimmungen der Punkte 4.1., 4.4., 4.5.1. und 4.5.2. (letzter Anstrich) gelten für alle ab dem 01.01.2002 neugebauten oder umgebauten Anlagen und Haltungseinrichtungen, ab dem 01.01.2007 auch im Falle notwendiger baulicher Maßnahmen für alle Anlagen und Haltungseinrichtungen. |
-| 6.3. | Übergangsbestimmung für die Käfighaltung von Legehennen |
-| 6.3.1. | Übergangsfrist für bestehende nicht ausgestaltete Käfiganlagen |
-| Anlagen und Haltungseinrichtungen für die Haltung von Legehennen gemäß Artikel 5 der Richtlinie 1999/74/EG zur Festlegung von Mindestanforderungen zum Schutz von Legehennen, die vor dem 01.01.2003 gebaut und in Betrieb genommen wurden, dürfen bis zum 31.12.2008 weiter betrieben werden, wenn die folgenden Bestimmungen eingehalten werden. |
-| Stalleinrichtungen müssen mindestens in folgendem Ausmaß zur Verfügung stehen: |
-| Stalleinrichtung | Mindestausmaß/Mindestanzahl |
-| Fütterung |
-| Fressplatzlänge am Trog oder Band | 10,00 cm/Tier |
-| Tränken |
-| Tränkrinnenseite | 10,00 cm/Tier |
-| Trinknippel, Tränknäpfe | 1/15 Tiere, mindestens jedoch 2/Käfig |
-| Die Käfigfläche muss mindestens 550,00 cm2 horizontal bemessene zugängliche Fläche/Tier betragen. Hochgezogene Ränder (Ablenkplatten) zur Vermeidung von Futterverlusten werden, falls durch diese die Zugänglichkeit der darunter liegenden Fläche nicht mehr gegeben ist, nicht mitgerechnet. Die Käfighöhe muss mindestens 35,00 cm an jeder Stelle sowie 40,00 cm über mindestens 65% der erforderlichen zugänglichen Fläche betragen. Der Neigungswinkel des Käfigbodens darf höchstens 14% (= 8°) betragen. |
-| 6.3.2. | Übergangsfrist für bestehende ausgestaltete Käfiganlagen |
-| 6.3.2.1 | Anlagen und Haltungseinrichtungen für die Haltung von Legehennen gemäß Artikel 6 der Richtlinie 1999/74/EG zur Festlegung von Mindestanforderungen zum Schutz von Legehennen, die vor dem In-Kraft-Treten des Tierschutzgesetzes gebaut und in Betrieb genommen wurden, dürfen bis zum Ablauf von 15 Jahren ab der ersten Inbetriebnahme weiter betrieben werden, wenn die Bestimmungen des Punktes 6.3.2.2 eingehalten werden. Vor dem In-Kraft-Treten des Tierschutzgesetzes gebaute und in Betrieb genommene Anlagen und Haltungseinrichtungen zur Käfighaltung von Legehennen, die bei der dem In-Kraft-Treten des Tierschutzgesetzes folgenden nächstmöglichen Einstallung den Bestimmungen gemäß Artikel 6 der Richtlinie 1999/74/EG zur Festlegung von Mindestanforderungen zum Schutz von Legehennen entsprechen, gelten als bestehende ausgestaltete Käfiganlagen. |
-| 6.3.2.2 | Stalleinrichtungen müssen mindestens in folgendem Ausmaß zur Verfügung stehen: |
+| 7.3. | Übergangsbestimmung für die Käfighaltung von Legehennen |
+| 7.3.1. | Übergangsfrist für bestehende ausgestaltete Käfiganlagen |
+| 7.3.1.1. | Anlagen und Haltungseinrichtungen für die Haltung von Legehennen gemäß Artikel 6 der Richtlinie 1999/74/EG zur Festlegung von Mindestanforderungen zum Schutz von Legehennen, die vor dem In-Kraft-Treten des Tierschutzgesetzes gebaut und in Betrieb genommen wurden, dürfen bis zum Ablauf von 15 Jahren ab der ersten Inbetriebnahme weiter betrieben werden, wenn die Bestimmungen des Punktes 6.3.2.2 eingehalten werden. Vor dem In-Kraft-Treten des Tierschutzgesetzes gebaute und in Betrieb genommene Anlagen und Haltungseinrichtungen zur Käfighaltung von Legehennen, die bei der dem In-Kraft-Treten des Tierschutzgesetzes folgenden nächstmöglichen Einstallung den Bestimmungen gemäß Artikel 6 der Richtlinie 1999/74/EG zur Festlegung von Mindestanforderungen zum Schutz von Legehennen entsprechen, gelten als bestehende ausgestaltete Käfiganlagen. |
+| 7.3.1.2. | Stalleinrichtungen müssen mindestens in folgendem Ausmaß zur Verfügung stehen: |
 | Stalleinrichtung | Mindestausmaß/Mindestanzahl |
 | Fütterung |
 | Fressplatzlänge am Trog oder Band | 12,00 cm/Tier |
@@ -697,7 +738,7 @@ Zur Untersuchung oder Behandlung von Tieren ist eine Möglichkeit zur Separierun
 Das Abschneiden ausgereifter Schwanz- und Flügelfedern muss mindestens 2,50 cm über der Haut erfolgen und es müssen ausreichend Federn verbleiben, damit das normale Verhalten nicht beeinträchtigt wird.
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40059904","since":"2005-01-01"} -->
+<!-- {"label":"Anl. 8","id":"NOR40193747","since":"2017-10-01","amended_by":"BGBl. II Nr. 151/2017"} -->
 
 **Anlage 8**
 | MINDESTANFORDERUNGEN FÜR DIE HALTUNG VON ROT-, SIKA-, DAM-, MUFFEL- UND SCHWARZWILD SOWIE DAVIDSHIRSCHEN |
@@ -709,7 +750,7 @@ Das Abschneiden ausgereifter Schwanz- und Flügelfedern muss mindestens 2,50 cm 
 | 2.2. | BODENBESCHAFFENHEIT |
 | Der Gehegeboden für Muffelwild muss trocken sein und steinige Flächen aufweisen. Für Rot- und Schwarzwild ist eine Suhle anzulegen. Für Schwarzwild hat Streumaterial zur Verfügung zu stehen. |
 | 2.3. | GEHEGEEINRICHTUNG |
-| Ist die Gehegefläche nicht zu mindestens 5% mit Sträuchern oder Bäumen bewachsen oder beschirmt, muss ein zusätzlicher Witterungsschutz zur Verfügung stehen. Der zusätzliche Witterungsschutz muss aus mindestens zwei Seitenwänden und einer Überdachung bestehen und allen Tieren auch gleichzeitig Unterstand bieten. Einrichtungen zur Vorratsfütterung (z. B. Heuraufen) müssen überdacht sein. |
+| Ist die Gehegefläche nicht zu mindestens 5% mit Sträuchern oder Bäumen bewachsen oder beschirmt, muss ein zusätzlicher Witterungsschutz zur Verfügung stehen. Der zusätzliche Witterungsschutz muss aus mindestens zwei Seitenwänden und einer Überdachung bestehen und allen Tieren auch gleichzeitig Unterstand bieten. Vorratsfütterungen (z. B. Heuraufen) müssen überdacht sein. |
 | 3. | BEWEGUNGSFREIHEIT |
 | Durch die Wahl der Besatzdichte und die Zufütterung von Grund- und Kraftfutter ist die Erhaltung der Bodenvegetation sicherzustellen. Davon ausgenommen ist die Haltung in Zoos sowie die Haltung von Schwarzwild. |
 | Die folgenden Maße sind einzuhalten: |
