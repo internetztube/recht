@@ -133,10 +133,10 @@ Haben sie das 14. Lebensjahr bereits vollendet, so gelten die Abs. 2 und 3 sinng
 (7) Die Bundesregierung kann über Vorschlag des Bundesministers für Inneres eine Verordnung erlassen, mit der nähere Bestimmungen über das Verfahren zur Erlangung einer Bestätigung der Bundesregierung in Verfahren gemäß Abs. 6 festgelegt werden.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40154204","since":"2013-08-01","amended_by":"BGBl. I Nr. 136/2013"} -->
+<!-- {"label":"§ 10a","id":"NOR40193317","since":"2017-10-01","amended_by":"BGBl. I Nr. 68/2017"} -->
 
 § 10a. (1) Voraussetzung jeglicher Verleihung der Staatsbürgerschaft ist weiters der Nachweis
-- 1. über ausreichende Deutschkenntnisse gemäß § 14 Abs. 2 Z 2 NAG und
+- 1. über ausreichende Deutschkenntnisse gemäß § 7 Abs. 2 Z 2 Integrationsgesetz (IntG), BGBl. I Nr. 68/2017, und
 - 2. von Grundkenntnissen der demokratischen Ordnung und die sich daraus ableitbaren Grundprinzipien sowie der Geschichte Österreichs und des jeweiligen Bundeslandes.
 (2) Ausgenommen von den Nachweisen nach Abs. 1 sind:
 - 1. Fälle der §§ 10 Abs. 4 und 6, 11a Abs. 2, 13, 57, 58c sowie 59;
@@ -150,7 +150,7 @@ Haben sie das 14. Lebensjahr bereits vollendet, so gelten die Abs. 2 und 3 sinng
   - b) der Antragsteller bis zum Entscheidungszeitpunkt die positive Beurteilung im Unterrichtsgegenstand „Deutsch“ durch das zuletzt ausgestellte Jahreszeugnis oder die zuletzt ausgestellte Schulnachricht nachweist.
 (4) Der Nachweis nach Abs. 1 Z 1 gilt als erbracht, wenn
 - 1. die deutsche Sprache die Muttersprache des Fremden ist oder
-- 2. der Fremde das Modul 2 der Integrationsvereinbarung nach § 14b Abs. 2 NAG erfüllt hat, auch wenn er nach dem Niederlassungs- und Aufenthaltsgesetz dazu nicht verpflichtet ist, und einen entsprechenden Nachweis vorlegt.
+- 2. der Fremde das Modul 2 der Integrationsvereinbarung nach § 10 Abs. 2 IntG erfüllt hat, auch wenn er nach dem Integrationsgesetz dazu nicht verpflichtet ist, und einen entsprechenden Nachweis vorlegt.
 (4a) Der Nachweis nach Abs. 1 Z 2 gilt als erbracht, wenn der Fremde einen Schulabschluss im Unterrichtsgegenstand „Geschichte und Sozialkunde“ zumindest auf dem Niveau des Lehrplans der Hauptschule für den Unterrichtsgegenstand „Geschichte und Sozialkunde“ in der 4. Klasse gemäß Anlage 1 zu BGBl. II Nr. 134/2000, zuletzt geändert durch BGBl. II Nr. 290/2008, nachweist.
 (5) Der Nachweis nach Abs. 1 Z 2 ist, soweit dieser nicht nach Abs. 3 oder 4a als erbracht gilt, durch eine von der zuständigen Landesregierung durchzuführende Prüfung zu erbringen. Das Nähere über die Durchführung der Prüfung ist nach Maßgabe der folgenden Grundsätze durch Verordnung des Bundesministers für Inneres festzulegen:
 - 1. Die Prüfung ist schriftlich abzuhalten, wobei vom Prüfungsteilnehmer unter mehreren vorgegebenen Antworten die richtige oder die richtigen erkannt werden müssen;
