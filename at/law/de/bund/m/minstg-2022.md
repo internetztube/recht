@@ -118,11 +118,11 @@ ein zusätzlicher Verzicht auf die Anwendung der Mineralöl betreffenden Bestimm
 (4) Liter (l) im Sinne dieses Bundesgesetzes ist das Liter bei +15 °C. Das Gewicht der Umschließungen gehört nicht zum Gewicht des Mineralöls.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40178587","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40190040","since":"2017-10-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Steuerbefreiungen**
 § 4. (1) Von der Mineralölsteuer sind befreit:
-- 1. Mineralöl, das als Luftfahrtbetriebsstoff an Luftfahrtunternehmen für die gewerbsmäßige Beförderung von Personen oder Sachen oder für sonstige gewerbsmäßige Dienstleistungen, die mittels eines Luftfahrzeuges erbracht werden, aus Steuerlagern oder Zollagern abgegeben wird;
+- 1. Mineralöl, das als Luftfahrtbetriebsstoff an Luftfahrtunternehmen aus Steuerlagern oder Zolllagern abgegeben wird und unmittelbar der entgeltlichen Erbringung von Luftfahrt-Dienstleistungen dient; als Luftfahrt-Dienstleistungen gelten die gewerbsmäßige Beförderung von Personen oder Sachen und sonstige gewerbsmäßige Dienstleistungen, die mittels eines Luftfahrzeuges unmittelbar an den Kunden des Luftfahrtunternehmens erbracht werden;
 - 2. Mineralöl, das als Schiffsbetriebsstoff an Schiffahrtunternehmen für die gewerbsmäßige Beförderung von Personen oder Sachen (einschließlich Werksverkehr) auf der Donau, dem Bodensee oder auf dem Neusiedlersee aus Steuerlagern oder Zollagern abgegeben wird und Kraftstoffe, die an solche Unternehmen zum Einsatz zu diesen Zwecken auf diesen Gewässern abgegeben werden; wird als Schiffsbetriebsstoff Gasöl verwendet, ist eine steuerfreie Abgabe nur zulässig, wenn gekennzeichnetes Gasöl gemäß § 9 abgegeben wird;
 - 3. Mineralöl, das für Zwecke der amtlichen Aufsicht oder sonstigen behördlichen Aufsicht entnommen wird;
 - 4. Mineralöl, das für Zwecke des Steuerlagers (§ 25 Abs. 2) untersucht und dabei verbraucht wird;
@@ -144,27 +144,31 @@ wenn es auf Grund eines Freischeines (§ 12 Abs. 1) eingeführt, abgegeben oder 
 - 1. im Falle der Einfuhr von Mineralöl, Kraftstoffen oder Heizstoffen deren Steuerfreiheit unter den Voraussetzungen anzuordnen, unter denen sie nach der Verordnung (EG) Nr. 1186/2009 über das gemeinschaftliche System der Zollbefreiungen, ABl. Nr. L 324 vom 10.12.2009 S. 23, und anderen von der Europäischen Union erlassenen Rechtsvorschriften vom Zoll oder den Verbrauchsteuern befreit werden können,
 - 2. die steuerfreie Verbringung von Mineralöl, Kraftstoffen oder Heizstoffen aus anderen Mitgliedstaaten in das Steuergebiet unter den Voraussetzungen zu regeln, unter denen eine steuerfreie Einfuhr nach Z 1 erlaubt ist,
 - 3. den steuerfreien Bezug von Mineralöl, Kraftstoffen und Heizstoffen im Rahmen der diplomatischen und berufskonsularischen Beziehungen sowie zur Durchführung zwischenstaatlicher Verträge und den Bezug von Mineralöl unter Steueraussetzung durch nach Art. 12 Abs. 1 der Systemrichtlinie begünstigte Personen und Einrichtungen zu regeln sowie die dazu notwendigen Verfahrensvorschriften zu erlassen,
-- 4. die Mineralölsteuer von der Eingangsabgabenfreiheit nach § 2 Abs. 1 des Zollrechts-Durchführungsgesetzes auszunehmen, soweit dies zur Umsetzung der von der Europäischen Union erlassenen Rechtsvorschriften oder zur Gewährleistung der Gleichmäßigkeit der Besteuerung erforderlich ist.
+- 4. die Mineralölsteuer von der Eingangsabgabenfreiheit nach § 2 Abs. 1 des Zollrechts-Durchführungsgesetzes auszunehmen, soweit dies zur Umsetzung der von der Europäischen Union erlassenen Rechtsvorschriften oder zur Gewährleistung der Gleichmäßigkeit der Besteuerung erforderlich ist,
+- 5. die steuerfreie Verwendung von Luftfahrtbetriebsstoffen nach Abs. 1 Z 1 sowie die Vergütung der Mineralölsteuer nach § 5 Abs. 3a zu regeln und die dazu notwendigen Verfahrensvorschriften zu erlassen.
+(3) Gewerbsmäßigkeit im Sinne des Abs. 1 Z 1 und 2 liegt vor, wenn die mit Luft- oder Wasserfahrzeugen gegen Entgelt ausgeübte Tätigkeit mit Gewinnerzielungsabsicht betrieben wird und der Unternehmer auf eigenes Risiko und eigene Verantwortung handelt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40166793","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40190041","since":"2017-10-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Steuererstattung oder Steuervergütung im Steuergebiet**
 § 5. (1) Die entrichtete Steuer wird auf Antrag erstattet oder vergütet
 - 1. für nachweislich im Steuergebiet versteuertes, nicht gebrauchtes Mineralöl, das in ein Steuerlager aufgenommen worden ist,
 - 2. für nachweislich im Steuergebiet versteuerte Mineralöle der im § 2 Abs. 8 Z 5 lit. a bis c und Z 6 bezeichneten Art, Kraftstoffe oder Heizstoffe, die nachweislich auf andere Art als zum Antrieb von Motoren, zur Herstellung von Treibstoffen oder zum Verheizen im Steuergebiet verwendet worden sind;
 - 3. für nachweislich im Steuergebiet versteuerte Kraftstoffe, Heizstoffe, Heizöle oder Flüssiggase, die im Steuergebiet zu einem Zweck verwendet worden sind, für den ein niedrigerer als der der Besteuerung zugrunde gelegte Steuersatz vorgesehen ist. In diesen Fällen ist nur die Steuerdifferenz zu erstatten oder zu vergüten.
-- 4. und 5. (Anm.: aufgehoben durch BGBl. Nr. 297/1995)
+(Anm.: Z 4 und 5 aufgehoben durch BGBl. Nr. 297/1995)
 (2) Erstattungs- oder vergütungsberechtigt ist
 - 1. in den Fällen des Abs. 1 Z 1 der Inhaber des Steuerlagers,
 - 2. im übrigen derjenige, für dessen Rechnung die Mineralöle, Kraftstoffe oder Heizstoffe verwendet wurden.
-(3) Wurde für Mineralöle, Kraftstoffe oder Heizstoffe, die nach § 4 Abs. 1 Z 1 bis 9 steuerfrei sind, die Mineralölsteuer entrichtet, so ist sie, außer in den Fällen des § 4 Abs. 1 Z 5, 7 und 9, auf Antrag des Steuerschuldners zu erstatten.
+(3) Wurde für Mineralöle, Kraftstoffe oder Heizstoffe, die nach § 4 Abs. 1 Z 2 bis 8 steuerfrei sind, die Mineralölsteuer entrichtet, so ist sie, außer in den Fällen des § 4 Abs. 1 Z 5 und 7, auf Antrag des Steuerschuldners zu erstatten.
+(3a) Wurde für Mineralöle, die nach § 4 Abs. 1 Z 1 steuerfrei sind, die Mineralölsteuer entrichtet, so ist sie auf Antrag des Verwenders zu vergüten.
 (4) Wurde für Mineralöle, Kraftstoffe oder Heizstoffe, die nach § 4 Abs. 1 Z 5, 7 und 9 steuerfrei sind, die Mineralölsteuer entrichtet, so ist sie auf Antrag des Verwenders zu erstatten oder zu vergüten. Im Falle der nach § 4 Abs. 1 Z 5 steuerfreien Waren hat die Inanspruchnahme durch die betreffende Vertretung und im Falle einer Begünstigung des Personals einer internationalen Einrichtung durch diese Einrichtung unter Anschluss der Belege zu erfolgen.
 (5) Die Erstattung oder Vergütung der Mineralölsteuer obliegt
 - 1. in den Fällen des Abs. 1 Z 1 dem Zollamt, in dessen Bereich sich das Steuerlager befindet,
-- 1a. in den Fällen des Abs. 3 in Verbindung mit § 4 Abs. 1 Z 1 oder 2 dem Zollamt, in dessen Bereich sich das Steuerlager oder Zolllager befindet, aus welchem das Mineralöl abgegeben wurde,
+- 1a. in den Fällen des Abs. 3 in Verbindung mit § 4 Abs. 1 Z 2 dem Zollamt, in dessen Bereich sich das Steuerlager oder Zolllager befindet, aus welchem das Mineralöl oder der Kraftstoff abgegeben wurde,
+- 1b. in den Fällen des Abs. 3a dem Zollamt, in dessen Bereich sich der Geschäfts- oder Wohnsitz des Verwenders befindet, in Ermangelung eines solchen im Steuergebiet, dem Zollamt, in dessen Bereich sich der Betrieb befindet, sonst dem Zollamt Eisenstadt Flughafen Wien,
 - 2. in den Fällen des Abs. 4 in Verbindung mit § 4 Abs. 1 Z 5 dem Zollamt Wien,
-- 3. in den übrigen Fällen dem Zollamt, in dessen Bereich sich der Betrieb oder der Geschäfts- oder Wohnsitz des Verwenders befindet, in Ermangelung eines solchen, dem Zollamt Innsbruck.
+- 3. in den übrigen Fällen dem Zollamt, in dessen Bereich sich der Betrieb oder der Geschäfts- oder Wohnsitz des Verwenders befindet, in Ermangelung eines solchen im Steuergebiet, dem Zollamt Innsbruck.
 (6) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Aufnahme oder die Verwendung des Mineralöls, Kraftstoffs oder Heizstoffs folgenden Kalenderjahres zu stellen.
 (7) Soweit einem Vergütungsantrag nach Abs. 4 in Verbindung mit § 4 Abs. 1 Z 5 entsprochen wird, unterbleibt eine schriftliche Erledigung. Der Vergütungsbetrag ist an die betreffende Vertretung oder internationale Einrichtung zu leisten.
 
@@ -237,14 +241,17 @@ ist verboten.
 (4) Wird bei einer Nachschau gekennzeichnetes Gasöl oder Mineralöl der im § 9 Abs. 5 angeführten Art in einem Behälter vorgefunden, der mit der Antriebsmaschine eines Fahrzeuges in Verbindung steht, und ist das Entfernen des Mineralöls aus dem Behälter an Ort und Stelle nicht möglich oder nicht zumutbar, so darf davon jener Teil, der notwendig ist, um die nächste Gelegenheit für das Entfernen zu erreichen, innerhalb der nächsten 24 Stunden zu diesem Zweck verwendet werden. Dies gilt auch für im § 9 Abs. 10 bezeichnetes Mineralöl.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40014028","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 12","id":"NOR40190042","since":"2017-10-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **4. Verfahren der Steuerbefreiung**
 **Freischein, Ausstellung**
-§ 12. (1) Wer Mineralöl der im § 4 Abs. 1 Z 9 bezeichneten Art zu einem im § 4 Abs. 1 Z 9 angeführten Zweck außerhalb eines Steuerlagers steuerfrei verwenden will, bedarf einer Bewilligung (Freischein).
-(2) Freischeine sind auf Antrag des Inhabers des Betriebes, in dem das Mineralöl verwendet werden soll (Verwendungsbetrieb) auszustellen, wenn kein Ausschließungsgrund (Abs. 3) vorliegt.
+§ 12. (1) Wer Mineralöl
+- 1. der im § 4 Abs. 1 Z 1 bezeichneten Art oder
+- 2. der im § 4 Abs. 1 Z 9 bezeichneten Art zu einem im § 4 Abs. 1 Z 9 angeführten Zweck außerhalb eines Steuerlagers
+steuerfrei verwenden will, bedarf einer Bewilligung (Freischein).
+(2) Freischeine sind auf Antrag des Inhabers des Betriebes, in dem das Mineralöl verwendet werden soll (Verwendungsbetrieb) oder eines Unternehmens im Sinne des § 4 Abs. 1 Z 1 auszustellen, wenn kein Ausschließungsgrund (Abs. 3) vorliegt.
 (3) Freischeine dürfen nicht ausgestellt werden, wenn die bestimmungsgemäße Verwendung des Mineralöls durch Überwachungsmaßnahmen des Zollamtes nicht gesichert werden kann oder nur durch umfangreiche oder zeitraubende Maßnahmen gesichert werden könnte.
-(4) Der Antrag auf Ausstellung des Freischeins ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich sich der Verwendungsbetrieb befindet. Der Antrag muß alle Angaben über die für die Ausstellung des Freischeins erforderlichen Voraussetzungen enthalten; beizufügen sind die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben, eine Beschreibung des Verwendungsbetriebes und eine Beschreibung der Lagerung, der Verwendung und des Verbrauches von Mineralöl im Betrieb. Das Zollamt hat das Ergebnis der Überprüfung der eingereichten Beschreibungen in einer mit dem Betriebsinhaber aufzunehmenden Niederschrift (Befundprotokoll) festzuhalten. Auf diese Beschreibungen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind.
+(4) Der Antrag auf Ausstellung des Freischeins ist in den Fällen des § 4 Abs. 1 Z 9 bei dem Zollamt schriftlich einzubringen, in dessen Bereich sich der Verwendungsbetrieb befindet, in den Fällen des § 4 Abs. 1 Z 1 bei dem Zollamt, in dessen Bereich sich der Geschäfts- oder Wohnsitz des Verwenders befindet, in Ermangelung eines solchen im Steuergebiet, beim Zollamt Eisenstadt Flughafen Wien. Im Einzelfall (Einzelfreischein) ist das Zollamt zuständig, in dessen Zuständigkeitsbereich die Betankung erfolgen soll. Der Antrag muss alle Angaben über die für die Ausstellung des Freischeins erforderlichen Voraussetzungen enthalten; beizufügen sind die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben, eine Beschreibung des Verwendungsbetriebes und eine Beschreibung der Lagerung, der Verwendung und des Verbrauches von Mineralöl im Betrieb bzw. die Beschreibung der gewerbsmäßigen Luftfahrt-Dienstleistung im Sinne des § 4 Abs. 1 Z 1. Das Zollamt hat das Ergebnis der Überprüfung der eingereichten Beschreibungen in einer mit dem Betriebsinhaber aufzunehmenden Niederschrift (Befundprotokoll) festzuhalten. Auf diese Beschreibungen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind. Im Falle der Ausstellung eines Einzelfreischeins kann das Zollamt auf die Aufnahme eines Befundprotokolls verzichten.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12055271","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
@@ -267,13 +274,13 @@ ist verboten.
 (3) Dem Antrag ist stattzugeben, soweit die beabsichtigte Verwendung des Mineralöls nach § 4 Abs. 1 Z 9 begünstigt ist und Umstände der im § 12 Abs. 3 bezeichneten Art nicht vorliegen. Wenn dem Antrag stattgegeben wird, sind das Befundprotokoll und der Freischein entsprechend zu ergänzen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40143935","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 15","id":"NOR40190043","since":"2017-10-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **Freischein, Verpflichtungen**
 § 15. (1) Der Lieferant darf Mineralöl nur dann unversteuert abgeben, wenn im Zeitpunkt der Abgabe ein gültiger Freischein des Empfängers vorliegt.
 (2) Der Lieferant hat in seinen Aufzeichnungen die Art und die Menge des Mineralöls, den Tag der Abgabe, den Namen (Firma) und die Anschrift des Inhabers des Freischeins und die genaue Bezeichnung des Freischeins aufzunehmen.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 112/2012)
-(4) Der Inhaber des Freischeins hat das Mineralöl unverzüglich in seinen Betrieb aufzunehmen. Es darf nur zu dem im Freischein genannten Zweck verwendet werden.
+(3) In den Fällen des § 4 Abs. 1 Z 1 ist das Mineralöl unmittelbar als Luftfahrtbetriebsstoff in Luftfahrzeuge abzugeben und zu verwenden.
+(4) In den Fällen des § 4 Abs. 1 Z 9 hat der Inhaber des Freischeins das Mineralöl unverzüglich in seinen Betrieb aufzunehmen. Es darf nur zu dem im Freischein genannten Zweck verwendet werden.
 (5) Wird auf Grund eines Freischeins bezogenes Mineralöl zu einem im Freischein nicht angegebenen Zweck verwendet, liegt eine bestimmungswidrige Verwendung vor. Dies gilt nicht für Mineralöl, das in einem Verwendungsbetrieb bei Untersuchungen verbraucht wird, die mit einem begünstigten Verwendungszweck zusammenhängen.
 
 ## § 16
@@ -717,7 +724,7 @@ Der zweite Satz gilt auch, wenn die Mineralöle auf Rechnung der natürlichen Pe
 (4) Die Angaben (Abs. 2) über mehrere Wegbringungen von Mineralöl, die am selben Tag stattgefunden haben, können in einer Anzeige zusammengefasst werden, wenn das Mineralöl in denselben Betrieb aufgenommen werden soll. In berücksichtigungswürdigen Einzelfällen kann das Zollamt, in dessen Bereich sich das Steuerlager befindet auf Antrag des Steuerlagerinhabers oder das in § 33 Abs. 4 genannte Zollamt auf Antrag des registrierten Versenders weitere Vereinfachungsmaßnahmen zulassen, wenn durch diese Maßnahmen die amtliche Aufsicht nicht erschwert wird.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40014062","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 52","id":"NOR40190045","since":"2017-10-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **13. Aufzeichnungspflichten**
 § 52. (1) Der Inhaber eines Herstellungsbetriebes hat Aufzeichnungen zu führen, aus denen hervorgehen muß,
@@ -736,7 +743,8 @@ Der zweite Satz gilt auch, wenn die Mineralöle auf Rechnung der natürlichen Pe
 - 4. für das aus dem Betrieb weggebrachte Mineralöl die Art und die Menge sowie der Tag der Wegbringung; zusätzlich müssen entweder aus den Aufzeichnungen oder den Belegen der Name oder die Firma und die Anschrift des Abnehmers zu entnehmen sein und,
   - a) wenn das Mineralöl im Steuergebiet in ein Steuerlager oder einen Verwendungsbetrieb aufgenommen werden soll, die Bezeichnung und die Anschrift dieses Betriebes oder,
   - b) wenn das Mineralöl in einen anderen Mitgliedstaat unter Steueraussetzung verbracht werden soll, der Name oder die Firma und die Anschrift des Abnehmers im Mitgliedstaat, oder
-  - c) wenn das Mineralöl aus dem Steuergebiet ausgeführt wurde, der Tag des Ausgangs aus dem Zollgebiet;
+  - c) wenn das Mineralöl aus dem Steuergebiet ausgeführt wurde, der Tag des Ausgangs aus dem Zollgebiet, oder
+  - d) wenn das Mineralöl in den Fällen des § 4 Abs. 1 Z 1 aus dem Betrieb weggebracht wurde, die Art und die Menge pro Betankung, die Registrierung des Luftfahrzeuges und die Nummer des Betankungsscheines;
 - 5. für die im Betrieb verwendeten anderen Stoffe die Art und die Menge sowie der Tag der Verwendung.
 (3) Werden im Herstellungsbetrieb Mineralöle bearbeitet, auf die gemäß § 2 Abs. 8 die Bestimmungen über Kraftstoffe und Heizstoffe anzuwenden sind, besteht eine Aufzeichnungspflicht nur, wenn das Zollamt aus steuerlichen Gründen eine Aufzeichnung angeordnet hat.
 
@@ -750,7 +758,7 @@ Der zweite Satz gilt auch, wenn die Mineralöle auf Rechnung der natürlichen Pe
 (2) Die Aufzeichnungen müssen den Bestimmungen des § 52 Abs. 2 Z 2 bis 5 entsprechen. § 52 Abs. 3 gilt sinngemäß.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12053736","since":"1995-01-01"} -->
+<!-- {"label":"§ 54","id":"NOR40190046","since":"2017-10-01","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 § 54. (1) Der Inhaber eines Verwendungsbetriebes hat Aufzeichnungen zu führen, aus denen hervorgehen muß,
 - 1. wieviel Mineralöl
@@ -759,6 +767,7 @@ Der zweite Satz gilt auch, wenn die Mineralöle auf Rechnung der natürlichen Pe
   - c) aus dem Verwendungsbetrieb weggebracht wurde;
 - 2. welche Waren (Art und Menge) aus dem Mineralöl hergestellt wurden.
 (2) Die Aufzeichnungen über das in den Betrieb aufgenommene oder aus dem Betrieb weggebrachte Mineralöl müssen den Bestimmungen des § 52 Abs. 2 Z 2 und 4 entsprechen. Für das im Betrieb verwendete Mineralöl müssen aus den Aufzeichnungen die verwendete Menge, die Art sowie der Tag und die Art der Verwendung zu ersehen sein.
+(3) Der Inhaber eines Luftfahrtunternehmens nach § 4 Abs. 1 Z 1 hat Aufzeichnungen zu führen, aus denen die Art und Menge des unversteuert bezogenen Mineralöls und die gewerbsmäßig erbrachten Luftfahrt-Dienstleistungen hervorgehen.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40115223","since":"2009-12-31","amended_by":"BGBl. I Nr. 151/2009"} -->
