@@ -13,7 +13,7 @@ language_status: "official"
 # Niederlassungs- und Aufenthaltsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40128747","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40194432","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **1. TEIL**
 **ALLGEMEINER TEIL**
@@ -27,7 +27,7 @@ language_status: "official"
 - 3. nach § 24 FPG zur Ausübung einer bloß vorübergehenden Erwerbstätigkeit berechtigt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40171280","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40194433","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes ist
@@ -66,7 +66,7 @@ zu beurteilen.
 (7) Kurzfristige Inlands- und Auslandsaufenthalte, insbesondere zu Besuchszwecken, unterbrechen nicht die anspruchsbegründende oder anspruchsbeendende Dauer eines Aufenthalts oder einer Niederlassung. Gleiches gilt für den Fall, dass der Fremde das Bundesgebiet in Folge einer nachträglich behobenen Entscheidung nach dem FPG verlassen hat.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40171281","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40194434","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **2. Hauptstück**
 **Behördenzuständigkeiten**
@@ -125,7 +125,7 @@ In den Fällen der Z 1 und 2 ist die Nichtigerklärung nur binnen drei Jahren na
 betrauen und als dezentrale Informationszentren bezeichnen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40149021","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40194435","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **3. Hauptstück**
 **Aufenthalts- und Niederlassungsberechtigungen**
@@ -158,7 +158,7 @@ betrauen und als dezentrale Informationszentren bezeichnen.
 (3) Inhabern von Anmeldebescheinigungen (Abs. 1 Z 1) oder Bescheinigungen des Daueraufenthalts (Abs. 2 Z 1) kann auf Antrag ein „Lichtbildausweis für EWR-Bürger“ mit fünfjähriger Gültigkeitsdauer ausgestellt werden. Der Lichtbildausweis für EWR-Bürger, die Aufenthaltskarte und die Daueraufenthaltskarte gelten als Identitätsdokumente. Form und Inhalt der Anmeldebescheinigung, der Bescheinigung des Daueraufenthalts, des Lichtbildausweises für EWR-Bürger, der Aufenthaltskarte und der Daueraufenthaltskarte legt der Bundesminister für Inneres durch Verordnung fest.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40171284","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40194436","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Ungültigkeit und Gegenstandslosigkeit von Aufenthaltstiteln und Dokumentationen des unionsrechtlichen Aufenthaltsrechts**
 § 10. (1) Aufenthaltstitel und Dokumentationen des unionsrechtlichen Aufenthaltsrechts werden ungültig, wenn gegen Fremde eine Rückkehrentscheidung, ein Aufenthaltsverbot oder eine Ausweisung durchsetzbar oder rechtskräftig wird. Solche Fremde verlieren ihr Recht auf Aufenthalt. Ein Aufenthaltstitel oder eine Dokumentation des unionsrechtlichen Aufenthaltsrechts lebt von Gesetzes wegen wieder auf, sofern innerhalb ihrer ursprünglichen Geltungsdauer die Rückkehrentscheidung, das Aufenthaltsverbot oder die Ausweisung im Rechtsweg nachträglich behoben wird.
@@ -177,7 +177,7 @@ betrauen und als dezentrale Informationszentren bezeichnen.
 (5) Ungültige, gegenstandslose oder erloschene Dokumente sind der Behörde abzuliefern. Jede Behörde, die eine Amtshandlung nach einem Bundesgesetz führt, ist ermächtigt, abzuliefernde Dokumente einzuziehen; Staatsbürgerschaftsbehörden sind hiezu verpflichtet. Ebenso sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, abzuliefernde Dokumente einzuziehen; diese sind der Behörde unverzüglich vorzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40171285","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40194437","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **4. Hauptstück**
 **Allgemeine Voraussetzungen**
@@ -249,93 +249,8 @@ in dem Kalenderjahr, für das die Verordnung erlassen wird (Quotenjahr), höchst
 (7) Die Niederlassungsverordnung ist jeweils so rechtzeitig zu erlassen, dass sie mit Beginn des folgenden Kalenderjahres in Kraft treten kann. Wird sie nicht rechtzeitig erlassen, ist die im Vorjahr geltende Verordnung mit der Maßgabe anzuwenden, dass in jedem Monat höchstens ein Zwölftel der Anzahl der Aufenthaltstitel erteilt werden darf.
 (8) Sofern eine wesentliche Änderung der Umstände dies notwendig macht, hat die Bundesregierung die Niederlassungsverordnung auch während ihrer Geltungsdauer unter Beachtung der Abs. 2 und 6 abzuändern.
 
-## § 14
-<!-- {"label":"§ 14","id":"NOR40128757","since":"2011-07-01"} -->
-
-**Integrationsvereinbarung**
-§ 14. (1) Die Integrationsvereinbarung dient der Integration rechtmäßig im Bundesgebiet niedergelassener Drittstaatsangehöriger (§ 2 Abs. 2). Sie bezweckt den Erwerb von vertieften Kenntnissen der deutschen Sprache, um den Drittstaatsangehörigen zur Teilnahme am gesellschaftlichen, wirtschaftlichen und kulturellen Leben in Österreich zu befähigen.
-(2) Die Integrationsvereinbarung besteht aus zwei aufeinander aufbauenden Modulen:
-- 1. das Modul 1 dient dem Erwerb von Kenntnissen der deutschen Sprache zur vertieften elementaren Sprachverwendung;
-- 2. das Modul 2 dient dem Erwerb von Kenntnissen der deutschen Sprache zur selbständigen Sprachverwendung.
-(3) Die näheren Bestimmungen zu den Inhalten der Module 1 und 2 der Integrationsvereinbarung hat der Bundesminister für Inneres durch Verordnung festzulegen.
-
-## § 14a
-<!-- {"label":"§ 14a","id":"NOR40128804","since":"2011-07-01"} -->
-
-**Modul 1 der Integrationsvereinbarung**
-§ 14a. (1) Drittstaatsangehörige sind mit erstmaliger Erteilung eines Aufenthaltstitels gemäß § 8 Abs. 1 Z 1, 2, 4, 5, 6 oder 8 zur Erfüllung des Moduls 1 der Integrationsvereinbarung verpflichtet. Diese Pflicht ist dem Drittstaatsangehörigen nachweislich zur Kenntnis zu bringen.
-(2) Der Erfüllungspflicht gemäß Abs. 1 haben Drittstaatsangehörige binnen zwei Jahren ab erstmaliger Erteilung des Aufenthaltstitels gemäß § 8 Abs. 1 Z 1, 2, 4, 5, 6 oder 8 nachzukommen. Unter Bedachtnahme auf die persönlichen Lebensumstände des Drittstaatsangehörigen kann der Zeitraum der Erfüllungspflicht auf Antrag mit Bescheid verlängert werden. Diese Verlängerung darf die Dauer von jeweils zwölf Monaten nicht überschreiten; sie hemmt den Lauf der Fristen nach § 15.
-(3) Für die Dauer von fünf Jahren ab Ablauf der Gültigkeit des zuletzt erteilten Aufenthaltstitels gemäß § 8 Abs. 1 Z 1, 2, 4, 5, 6 oder 8 werden bereits konsumierte Zeiten der Erfüllungspflicht auf den Zeitraum der Erfüllungspflicht gemäß Abs. 2 angerechnet.
-(4) Das Modul 1 der Integrationsvereinbarung ist erfüllt, wenn der Drittstaatsangehörige
-- 1. einen Deutsch-Integrationskurs besucht und einen Nachweis des Österreichischen Integrationsfonds über den erfolgreichen Abschluss des Deutsch-Integrationskurses vorlegt,
-- 2. einen allgemein anerkannten Nachweis über ausreichende Deutschkenntnisse gemäß § 14 Abs. 2 Z 1 vorlegt,
-- 3. über einen Schulabschluss verfügt, der der allgemeinen Universitätsreife im Sinne des § 64 Abs. 1 des Universitätsgesetzes 2002, BGBl. I Nr. 120, oder einem Abschluss einer berufsbildenden mittleren Schule entspricht oder
-- 4. einen Aufenthaltstitel „Rot-Weiß-Rot – Karte“ gemäß § 41 Abs. 1 oder 2 besitzt.
-Die Erfüllung des Moduls 2 (§ 14b) beinhaltet das Modul 1.
-(5) Ausgenommen von der Erfüllungspflicht gemäß Abs. 1 sind Drittstaatsangehörige,
-- 1. die zum Ende des Zeitraumes der Erfüllungspflicht (Abs. 2) unmündig sein werden;
-- 2. denen auf Grund ihres physischen oder psychischen Gesundheitszustandes die Erfüllung nicht zugemutet werden kann; der Drittstaatsangehörige hat dies durch ein amtsärztliches Gutachten nachzuweisen;
-- 3. wenn sie schriftlich erklären, dass ihr Aufenthalt die Dauer von zwölf Monaten innerhalb von zwei Jahren nicht überschreiten soll; diese Erklärung beinhaltet den Verzicht auf die Stellung eines Verlängerungsantrages.
-(6) Nähere Bestimmungen über die Durchführung von Deutsch-Integrationskursen und den Nachweis des Österreichischen Integrationsfonds über den erfolgreichen Abschluss des Deutsch-Integrationskurses gemäß Abs. 4 Z 1 sowie über die Nachweise gemäß Abs. 4 Z 2 hat der Bundesminister für Inneres durch Verordnung festzulegen.
-(7) Die Behörde kann von Amts wegen mit Bescheid feststellen, dass trotz erfolgreichem Abschluss eines Deutsch-Integrationskurses gemäß Abs. 4 Z 1 oder trotz Vorliegen eines Nachweises gemäß Abs. 4 Z 2 der Drittstaatsangehörige das Modul 1 der Integrationsvereinbarung mangels erforderlicher Kenntnisse gemäß § 14 Abs. 2 Z 1 nicht erfüllt hat.
-
-## § 14b
-<!-- {"label":"§ 14b","id":"NOR40171288","since":"2015-07-20"} -->
-
-**Modul 2 der Integrationsvereinbarung**
-§ 14b. (1) Drittstaatsangehörige müssen mit der Stellung eines Antrages auf Erteilung eines Aufenthaltstitels gemäß § 45 das Modul 2 der Integrationsvereinbarung erfüllt haben.
-(2) Das Modul 2 der Integrationsvereinbarung ist erfüllt, wenn der Drittstaatsangehörige
-- 1. einen Nachweis des Österreichischen Integrationsfonds über ausreichende Deutschkenntnisse gemäß § 14 Abs. 2 Z 2 vorlegt,
-- 2. einen allgemein anerkannten Nachweis über ausreichende Deutschkenntnisse gemäß § 14 Abs. 2 Z 2 vorlegt,
-- 3. minderjährig ist und im Rahmen der allgemeinen Schulpflicht eine Primarschule (§ 3 Abs. 3 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962) besucht oder im vorangegangenen Semester besucht hat,
-- 4. minderjährig ist und im Rahmen der allgemeinen Schulpflicht eine Sekundarschule (§ 3 Abs. 4 des Schulorganisationsgesetzes) besucht und die positive Beurteilung im Unterrichtsgegenstand „Deutsch“ durch das zuletzt ausgestellte Jahreszeugnis oder die zuletzt ausgestellte Schulnachricht nachweist,
-- 5. einen mindestens fünfjährigen Besuch einer Pflichtschule in Österreich nachweist und das Unterrichtsfach „Deutsch“ positiv abgeschlossen hat oder das Unterrichtsfach „Deutsch“ auf dem Niveau der 9. Schulstufe positiv abgeschlossen hat,
-- 6. einen positiven Abschluss im Unterrichtsfach „Deutsch“ an einer ausländischen Schule nachweist, in der die deutsche Sprache als Unterrichtsfach zumindest auf dem Niveau der 9. Schulstufe einer österreichischen Pflichtschule gelehrt wird oder
-- 7. über eine Lehrabschlussprüfung gemäß dem Berufsausbildungsgesetz, BGBl. Nr. 142/1969, verfügt.
-(3) Abs. 1 gilt nicht für Drittstaatsangehörige,
-- 1. die zum Zeitpunkt der Antragstellung minderjährig sind und noch nicht der allgemeinen Schulpflicht unterliegen;
-- 2. denen auf Grund ihres physisch oder psychisch dauerhaft schlechten Gesundheitszustandes die Erfüllung nicht zugemutet werden kann; der Drittstaatsangehörige hat dies durch ein amtsärztliches Gutachten nachzuweisen.
-(4) Nähere Bestimmungen über die Nachweise gemäß Abs. 2 Z 1 und 2 hat der Bundesminister für Inneres durch Verordnung festzulegen.
-(5) Die Behörde kann von Amts wegen mit Bescheid feststellen, dass trotz Vorliegen eines Nachweises gemäß Abs. 2 Z 1, 2 oder 6 der Drittstaatsangehörige das Modul 2 der Integrationsvereinbarung mangels erforderlicher Kenntnisse gemäß § 14 Abs. 2 Z 2 nicht erfüllt hat.
-
-## § 15
-<!-- {"label":"§ 15","id":"NOR40128758","since":"2011-07-01"} -->
-
-**Kostenbeteiligung**
-§ 15. (1) Familienangehörigen nach § 47 Abs. 2 und Familienangehörigen von Drittstaatsangehörigen in den Fällen des § 46 Abs. 1, 3 und 4 ersetzt der Bund 50 v.H. der Kosten eines Deutsch-Integrationskurses gemäß § 14a Abs. 4 Z 1, sofern dieser spätestens binnen 18 Monaten, nachdem der Familienangehörige erfüllungspflichtig geworden ist, erfolgreich abgeschlossen wurde.
-(2) Der Bundesminister für Inneres ist im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, durch Verordnung den Höchstsatz festzulegen, den der Bund nach Abs. 1 ersetzt. Der Höchstsatz hat sich an den Kosten der zur Verfügung stehenden Deutsch-Integrationskurse zu orientieren.
-
-## § 16
-<!-- {"label":"§ 16","id":"NOR40174779","since":"2015-09-30"} -->
-
-**Kursangebot**
-§ 16. (1) Die angebotenen Deutsch-Integrationskurse haben jedenfalls vertiefte elementare Kenntnisse der deutschen Sprache zur Kommunikation und zum Lesen alltäglicher Texte sowie von Themen des Alltags mit staatsbürgerschaftlichen Elementen und Themen zur Vermittlung der europäischen und demokratischen Grundwerte zu enthalten, um den Drittstaatsangehörigen zur Teilnahme am gesellschaftlichen, wirtschaftlichen und kulturellen Leben in Österreich zu befähigen.
-(2) Die Zertifizierung der Kurse und die Evaluierung der vermittelten Lehrinhalte werden vom Österreichischen Integrationsfonds vorgenommen. Die Kurse werden mit einer Gültigkeitsdauer von bis zu drei Jahren zertifiziert; die Zertifizierung kann auf Antrag um jeweils bis zu drei Jahre verlängert werden.
-(3) Auf die Bereitschaft der Länder und Gemeinden, die schon vor In-Kraft-Treten dieses Bundesgesetzes Kurse im Sinne des Abs. 1 durchgeführt und finanziert haben und sich bereit erklären, diese weiterhin durchzuführen, ist bei der Zertifizierung Bedacht zu nehmen. Kostenbeteiligungen der Länder und Gemeinden vermindern Beiträge gemäß § 15 nicht.
-(4) Die Inhalte der Kurse in Bezug auf Lernziele, Lehrmethode und Qualifikation des Lehrpersonals, die Anzahl der Unterrichtseinheiten sowie Form und Inhalt der Kursbestätigung werden durch Verordnung des Bundesministers für Inneres festgelegt.
-(5) Der Österreichische Integrationsfonds kann die Zertifizierung während der Gültigkeit entziehen, wenn die Lernziele, die Lehrmethode oder die Qualifikationen des Lehrpersonals nicht Abs. 1 oder der nach Abs. 4 erlassenen Verordnung entsprechen. Nach einem Entzug der Zertifizierung ist eine neuerliche Zertifizierung frühestens nach Ablauf von sechs Monaten zulässig.
-(6) Der Österreichische Integrationsfonds ist in Wahrnehmung der ihm gemäß §§ 14 bis 16 übertragenen Aufgaben dem Bundesminister für Inneres gegenüber weisungsgebunden.
-
-## § 17
-<!-- {"label":"§ 17","id":"NOR40162436","since":"2014-06-13"} -->
-
-**5. Hauptstück**
-**Integrationsförderung und Integrationsbeirat**
-**Integrationsförderung**
-§ 17. (1) Fremden, die zur Niederlassung berechtigt sind, kann unbeschadet der Bestimmungen der §§ 14 bis 16 Integrationsförderung gewährt werden; damit sollen ihre Einbeziehung in das gesellschaftliche, wirtschaftliche und kulturelle Leben in Österreich und die Chancengleichheit mit österreichischen Staatsbürgern in diesen Bereichen herbeigeführt werden.
-(1a) Der Österreichische Integrationsfonds kann mit dem Fremden Orientierungsgespräche führen, spezielle Integrationserfordernisse identifizieren und konkrete Schritte zur Integrationsverbesserung empfehlen.
-(2) Maßnahmen der Integrationsförderung sind insbesondere
-- 1. Sprachkurse;
-- 2. Kurse zur Aus- und Weiterbildung;
-- 3. Veranstaltungen zur Einführung in die österreichische Kultur und Geschichte;
-- 4. gemeinsame Veranstaltungen mit österreichischen Staatsbürgern zur Förderung des gegenseitigen Verständnisses und
-- 5. Leistungen des Österreichischen Integrationsfonds.
-(3) Zur Durchführung der Integrationsförderung sind möglichst private, humanitäre und kirchliche Einrichtungen sowie Einrichtungen der freien Wohlfahrt oder der Gemeinden heranzuziehen. Die zu erbringenden Leistungen sind in einem privatrechtlichen Vertrag festzulegen, der auch den Kostenersatz zu regeln hat.
-(4) Soweit der Bundesminister für Europa, Integration und Äußeres zum Abschluss von Ressortübereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann er die Mitwirkung an internationalen Organisationen vereinbaren, deren Zweck die Bewältigung von Problemen der Integration Fremder in Europa ist.
-(5) Die Ermittlung und Verarbeitung personenbezogener Daten sowie deren Übermittlung für Zwecke der Integration an Einrichtungen des Bundes und der Länder zur Durchführung der Integrationsförderung ist nach Maßgabe des § 37 zulässig.
-
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40171289","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 19","id":"NOR40194440","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **6. Hauptstück**
 **Verfahren**
@@ -358,7 +273,7 @@ Die Stellung eines solchen Antrages ist nur bis zur Erlassung des Bescheides zul
 (12) Unbeschadet des § 24 VwGVG kann eine mündliche Verhandlung durch das Verwaltungsgericht des Landes unterbleiben, wenn der Sachverhalt abschließend feststeht und der Beschwerdeführer im Ausland aufhältig und nicht zur Einreise in das oder zum Aufenthalt im Bundesgebiet berechtigt ist.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40149028","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 20","id":"NOR40194441","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Gültigkeitsdauer von Aufenthaltstiteln**
 § 20. (1) Sofern nicht anderes bestimmt ist, sind befristete Aufenthaltstitel für die Dauer von zwölf Monaten beginnend mit dem Ausstellungsdatum auszustellen, es sei denn, es wurde eine kürzere Dauer der Aufenthaltstitel beantragt oder das Reisedokument weist nicht die entsprechende Gültigkeitsdauer auf.
@@ -376,7 +291,7 @@ es sei denn, es wurde eine kürzere Dauer des Aufenthaltstitels beantragt oder d
 er die beabsichtigte Aufgabe der Niederlassung (§ 2 Abs. 2) der Behörde vorher mitgeteilt hat. Das Vorliegen der Voraussetzungen gemäß Z 1 oder 2 hat der Fremde nachzuweisen. Der Aufenthaltstitel „Daueraufenthalt – EU“ ist auch nach Aufgabe der Niederlassung auf Antrag zu verlängern.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40171290","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 21","id":"NOR40194442","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Verfahren bei Erstanträgen**
 § 21. (1) Erstanträge sind vor der Einreise in das Bundesgebiet bei der örtlich zuständigen Berufsvertretungsbehörde im Ausland einzubringen. Die Entscheidung ist im Ausland abzuwarten.
@@ -400,7 +315,7 @@ Die Stellung eines solchen Antrages ist nur bis zur Erlassung des Bescheides zul
 (6) Eine Inlandsantragstellung nach Abs. 2 Z 1, Z 4 bis 10, Abs. 3 und 5 schafft kein über den erlaubten visumfreien oder visumpflichtigen Aufenthalt hinausgehendes Bleiberecht. Ebenso steht sie der Erlassung und Durchführung von Maßnahmen nach dem FPG nicht entgegen und kann daher in Verfahren nach dem FPG keine aufschiebende Wirkung entfalten.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40162438","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 21a","id":"NOR40194443","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Nachweis von Deutschkenntnissen**
 § 21a. (1) Drittstaatsangehörige haben mit der Stellung eines Erstantrages auf Erteilung eines Aufenthaltstitels gemäß § 8 Abs. 1 Z 2, 4, 5, 6 oder 8 Kenntnisse der deutschen Sprache nachzuweisen. Dieser Nachweis hat mittels eines allgemein anerkannten Sprachdiploms oder Kurszeugnisses einer durch Verordnung gemäß Abs. 6 oder 7 bestimmten Einrichtung zu erfolgen, in welchem diese schriftlich bestätigt, dass der Drittstaatsangehörige über Kenntnisse der deutschen Sprache zumindest zur elementaren Sprachverwendung auf einfachstem Niveau verfügt. Das Sprachdiplom oder das Kurszeugnis darf zum Zeitpunkt der Vorlage nicht älter als ein Jahr sein.
@@ -425,7 +340,7 @@ Die Stellung eines solchen Antrages ist nur bis zur Erlassung des Bescheides zul
 (2) Entspricht der Antrag nicht den Erfordernissen der §§ 19 Abs. 1 und 21a Abs. 1 oder einer mit Verordnung gemäß § 19 Abs. 3 festgelegten Form und Art der Antragstellung, einschließlich der Verwendung bestimmter Formulare, oder wurde die Eingabengebühr gemäß § 14 TP 6 Abs. 3 lit. a GebG nicht entrichtet, so hat die Berufsvertretungsbehörde dem Antragsteller die Behebung des Mangels mit der Wirkung aufzutragen, dass das Verfahren nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden, angemessenen Frist ohne weiteres eingestellt wird.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40171291","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 23","id":"NOR40194444","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Verfahren bei Inlandsbehörden**
 § 23. (1) Ergibt sich auf Grund des Antrages oder im Ermittlungsverfahren, dass der Fremde für seinen beabsichtigten Aufenthaltszweck einen anderen Aufenthaltstitel oder eine andere Dokumentation des unionsrechtlichen Aufenthaltsrechts benötigt, so ist er über diesen Umstand zu belehren; § 13 Abs. 3 AVG gilt.
@@ -434,7 +349,7 @@ Die Stellung eines solchen Antrages ist nur bis zur Erlassung des Bescheides zul
 (4) Handelt es sich um den erstmaligen Antrag eines Kindes (§ 2 Abs. 1 Z 9), richten sich die Art und die Dauer seines Aufenthaltstitels nach dem Aufenthaltstitel der Mutter oder eines anderen Fremden, sofern diesem die Pflege und Erziehung des Kindes zukommt, bei Ableitung vom Vater aber nur dann, wenn diesem aus einem anderen Grund als wegen Verzichts der Mutter allein das Recht zur Pflege und Erziehung zukommt. Ist ein Elternteil ein im Bundesgebiet wohnhafter Österreicher, so ist dem Kind jedenfalls ein Aufenthaltstitel „Familienangehöriger“ (§ 47 Abs. 2) zu erteilen; in allen anderen Fällen ist dem Kind ein Aufenthaltstitel mit dem Zweckumfang der Familienzusammenführung auszustellen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40149031","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 24","id":"NOR40194445","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Verlängerungsverfahren**
 § 24. (1) Verlängerungsanträge (§ 2 Abs. 1 Z 11) sind vor Ablauf der Gültigkeitsdauer des Aufenthaltstitels, frühestens jedoch drei Monate vor diesem Zeitpunkt, bei der örtlich zuständigen Behörde im Inland einzubringen; § 23 gilt. Danach gelten Anträge als Erstanträge. Nach Stellung eines Verlängerungsantrages ist der Antragsteller, unbeschadet der Bestimmungen nach dem FPG, bis zur rechtskräftigen Entscheidung über den Antrag weiterhin rechtmäßig im Bundesgebiet aufhältig. Über die rechtzeitige Antragstellung kann dem Fremden auf begründeten Antrag eine einmalige Bestätigung im Reisedokument angebracht werden, die keine längere Gültigkeitsdauer als drei Monate aufweisen darf. Diese Bestätigung berechtigt zur visumfreien Einreise in das Bundesgebiet. Der Bundesminister für Inneres ist ermächtigt, Form und Inhalt der Bestätigung durch Verordnung zu regeln.
@@ -475,7 +390,7 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 (4) Der Familienangehörige hat die Umstände nach Abs. 1 bis 3 der Behörde unverzüglich, längstens jedoch binnen einem Monat, bekannt zu geben.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40149033","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 28","id":"NOR40194452","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Rückstufung und Entziehung eines Aufenthaltstitels**
 § 28. (1) Liegen gegen einen Inhaber eines Aufenthaltstitels „Daueraufenthalt – EU“ (§ 45) die Voraussetzungen des § 52 Abs. 5 FPG für die Erlassung einer Rückkehrentscheidung vor, kann diese Maßnahme aber im Hinblick auf § 9 BFA-VG nicht verhängt werden, hat die Behörde das Ende des unbefristeten Niederlassungsrechts mit Bescheid festzustellen und von Amts wegen einen befristeten Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ auszustellen (Rückstufung).
@@ -498,7 +413,7 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 (4) Gelingt es dem Fremden nicht, eine behauptete und auf Grund der bisher vorliegenden Ergebnisse des Ermittlungsverfahrens zweifelhafte Minderjährigkeit, auf die er sich in einem Verfahren nach diesem Bundesgesetz beruft, durch unbedenkliche Urkunden oder sonstige geeignete und gleichwertige Bescheinigungsmittel nachzuweisen, kann die Behörde im Rahmen einer multifaktoriellen Untersuchungsmethodik zur Altersdiagnose (§ 2 Abs. 1 Z 25 AsylG 2005) auch die Vornahme radiologischer Untersuchungen, insbesondere Röntgenuntersuchungen, anordnen. Jede Untersuchungsmethode hat mit dem geringst möglichen Eingriff zu erfolgen. Die Mitwirkung des Fremden an einer radiologischen Untersuchung ist nicht mit Zwangsmittel durchsetzbar. Bestehen nach der Altersdiagnose weiterhin begründete Zweifel, so ist zu Gunsten des Fremden von seiner Minderjährigkeit auszugehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40128771","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 30","id":"NOR40194453","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Aufenthaltsehe, Aufenthaltspartnerschaft und Aufenthaltsadoption**
 § 30. (1) Ehegatten oder eingetragene Partner, die ein gemeinsames Familienleben im Sinne des Art. 8 EMRK nicht führen, dürfen sich für die Erteilung und Beibehaltung von Aufenthaltstiteln nicht auf die Ehe eingetragene Partnerschaft berufen.
@@ -524,14 +439,14 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 § 32. Mit Ausnahme der Fälle des § 2 Abs. 1 Z 7 bedarf die Aufnahme einer selbständigen Erwerbstätigkeit unbeschadet zusätzlicher Berechtigungen nach anderen Bundes- oder Landesgesetzen der Ausstellung eines Aufenthaltstitels mit entsprechendem Zweckumfang.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40171292","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 33","id":"NOR40194454","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Unselbständige Erwerbstätigkeit**
 § 33. (1) Die Berechtigung zur Ausübung einer unselbständigen Erwerbstätigkeit richtet sich – unbeschadet einer entsprechenden Aufenthalts- oder Niederlassungsberechtigung nach diesem Bundesgesetz – nach den Bestimmungen des Ausländerbeschäftigungsgesetzes.
 (2) Die Mitteilungen der regionalen Geschäftsstelle des Arbeitsmarktservice gemäß §§ 20d Abs. 2 oder 20e Abs. 1 AuslBG sind gegebenenfalls von der Behörde von Amts wegen einzuholen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40067965","since":"2006-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40194455","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **7. Hauptstück**
 **Verwenden personenbezogener Daten**
@@ -548,7 +463,7 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 (3) Die Behörde hat einen Fremden, den sie einer erkennungsdienstlichen Behandlung zu unterziehen hat, unter Bekanntgabe des maßgeblichen Grundes formlos hiezu aufzufordern. Kommt der Betroffene der Aufforderung nicht nach, ist er schriftlich, unter Hinweis auf die Folgen einer mangelnden Mitwirkung, ein weiteres Mal zur Vornahme der erkennungsdienstlichen Behandlung aufzufordern.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40141125","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 36","id":"NOR40194456","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Zentrale Verfahrensdatei; Informationsverbundsystem**
 § 36. (1) Die Behörden nach diesem Bundesgesetz sind ermächtigt, die von ihnen ermittelten Verfahrensdaten, das sind Verfahrensinformationen über Anträge, Entscheidungen und Rechtsmittel, gemeinsam zu verarbeiten und zu benützen. Der Bundesminister für Inneres übt dabei für die Behörden sowohl die Funktion des Betreibers gemäß § 50 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, als auch des Dienstleisters im Sinne des § 4 Z 5 DSG 2000 aus.
@@ -583,7 +498,7 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 § 39. Bei einer der nach diesem Bundesgesetz zuständigen Behörde nach dem Meldegesetz 1991, BGBl. Nr. 9/1992, eröffneten Abfrage im zentralen Melderegister kann die Auswählbarkeit aus der Gesamtmenge aller im zentralen Melderegister verarbeiteten Daten neben dem Namen auch nach der Wohnanschrift vorgesehen werden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40128774","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 40","id":"NOR40194457","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Niederlassungsregister**
 § 40. (1) Der Bundesminister für Inneres hat ein automationsunterstütztes Register zu führen, in das unverzüglich alle im betreffenden Jahr erteilten und beantragten Aufenthaltstitel (§ 8) und Dokumentationen von unionsrechtlichen Aufenthalts- und Niederlassungsrechten (§ 9) jeweils getrennt nach Art und mit Angabe des Geschlechts, des Alters, der Staatsangehörigkeit, des Herkunftsstaats, des Zielstaats, des Familienstandes, der Schul- und Berufsausbildung des betroffenen Fremden sowie des Zweckes seines Aufenthaltes einzutragen sind. Die Behörde ist unbeschadet anderer Ermittlungsermächtigungen ermächtigt, diese Daten zu ermitteln. Die Daten sind unmittelbar nach der Ermittlung zu anonymisieren und dem Bundesminister für Inneres in dieser Form zu übermitteln. Nach der Übermittlung hat die Behörde die Daten zu löschen.
@@ -592,7 +507,7 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 (3) Wurde die für dieses Jahr für ein Land oder das Bundesgebiet in der Niederlassungsverordnung (§ 12) festgelegte Anzahl von Aufenthaltstiteln erreicht, so hat der Bundesminister für Inneres hievon den Bundesminister für Wirtschaft und Arbeit zu verständigen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40149036","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 41","id":"NOR40194458","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **2. TEIL**
 **BESONDERER TEIL**
@@ -612,7 +527,7 @@ vorliegt.
 (4) Erwächst die negative Entscheidung der regionalen Geschäftsstelle des Arbeitsmarktservice über die Zulassung in den Fällen des § 20d AuslBG in Rechtskraft, ist das Verfahren ohne weiteres einzustellen. Ist das Gutachten der Landesgeschäftsstelle des Arbeitsmarktservice in einem Verfahren über den Antrag zur Zulassung im Fall des § 24 AuslBG negativ, ist der Antrag ohne weiteres abzuweisen.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40171294","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 41a","id":"NOR40194459","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“**
 § 41a. (1) Drittstaatsangehörigen kann in einem Verfahren gemäß § 24 Abs. 4 ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ erteilt werden, wenn
@@ -664,7 +579,7 @@ Erwächst die negative Entscheidung der regionalen Geschäftsstelle des Arbeitsm
 (4) Der Aufenthaltstitel „Blaue Karte EU“ ist für die Dauer von zwei Jahren auszustellen, es sei denn, der Arbeitsvertrag weist eine kürzere Dauer auf. In diesen Fällen ist der Aufenthaltstitel für einen um drei Monate über die Dauer des Arbeitsvertrages hinausgehenden Zeitraum auszustellen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40149039","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 43","id":"NOR40194460","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **„Niederlassungsbewilligung“**
 § 43. (1) Drittstaatsangehörigen mit einem Aufenthaltstitel gemäß § 41 Abs. 2 Z 4 kann eine „Niederlassungsbewilligung“ erteilt werden, wenn sie
@@ -684,7 +599,7 @@ verfügen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40128778","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 44","id":"NOR40194461","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **„Niederlassungsbewilligung – ausgenommen Erwerbstätigkeit“**
 § 44. (1) Drittstaatsangehörigen kann eine „Niederlassungsbewilligung – ausgenommen Erwerbstätigkeit“ erteilt werden, wenn
@@ -696,13 +611,13 @@ verfügen.
 - 2. in den Ruhestand versetzt worden sind.
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40141130","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 44a","id":"NOR40194462","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Besondere Verfahrensbestimmungen**
 § 44a. In einem Verfahren auf Erteilung eines Aufenthaltstitels gemäß § 41a Abs. 9 Z 1 oder 2 oder § 43 Abs. 3 ist § 24 Abs. 1 und 2 sinngemäß anzuwenden.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40171295","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 45","id":"NOR40194467","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Aufenthaltstitel „Daueraufenthalt – EU“**
 § 45. (1) Drittstaatsangehörigen, die in den letzten fünf Jahren ununterbrochen zur Niederlassung berechtigt waren, kann ein Aufenthaltstitel „Daueraufenthalt – EU“ erteilt werden, wenn sie
@@ -728,7 +643,7 @@ er die beabsichtigte Aufgabe der Niederlassung (§ 2 Abs. 2) der Behörde vorher
 Der Zeitraum zwischen Einbringung des Antrages auf internationalen Schutz (§ 17 Abs. 2 AsylG 2005) und Zuerkennung des Status des Asylberechtigten oder des subsidiär Schutzberechtigten ist zur Hälfte, sofern dieser Zeitraum 18 Monate übersteigt zur Gänze, auf die Fünfjahresfrist anzurechnen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40149041","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 46","id":"NOR40194468","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Bestimmungen über die Familienzusammenführung**
 § 46. (1) Familienangehörigen von Drittstaatsangehörigen ist ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ zu erteilen, wenn sie die Voraussetzungen des 1. Teiles erfüllen, und
@@ -880,7 +795,7 @@ Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstäti
 - 3. der überlebende Ehegatte oder eingetragene Partner die österreichische Staatsangehörigkeit nach Eheschließung oder Begründung der eingetragenen Partnerschaft mit dem EWR-Bürger verloren hat.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40128791","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 54","id":"NOR40194469","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Aufenthaltskarten für Angehörige eines EWR-Bürgers**
 § 54. (1) Drittstaatsangehörige, die Angehörige von unionsrechtlich aufenthaltsberechtigten EWR-Bürgern (§ 51) sind und die in § 52 Abs. 1 Z 1 bis 3 genannten Voraussetzungen erfüllen, sind zum Aufenthalt für mehr als drei Monate berechtigt. Ihnen ist auf Antrag eine Aufenthaltskarte für die Dauer von fünf Jahren oder für die geplante kürzere Aufenthaltsdauer auszustellen. Dieser Antrag ist innerhalb von vier Monaten ab Einreise zu stellen. § 1 Abs. 2 Z 1 gilt nicht.
@@ -907,7 +822,7 @@ Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstäti
 (3) Zum Daueraufenthalt berechtigten Angehörigen gemäß Abs. 1 und 2 ist auf Antrag bei Vorliegen der Voraussetzungen der Abs. 1 und 2 eine Daueraufenthaltskarte für die Dauer von zehn Jahren auszustellen. Dieser Antrag ist vor Ablauf der Gültigkeitsdauer der Aufenthaltskarte zu stellen. § 1 Abs. 2 Z 1 gilt nicht.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40171298","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 55","id":"NOR40194470","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Nichtbestehen, Fortbestand und Überprüfung des Aufenthaltsrechts für mehr als drei Monate**
 § 55. (1) EWR-Bürgern und ihren Angehörigen kommt das Aufenthaltsrecht gemäß §§ 51, 52, 53 und 54 zu, solange die dort genannten Voraussetzungen erfüllt sind.
@@ -938,7 +853,7 @@ Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstäti
 § 57. Die Bestimmungen der §§ 51 bis 56 finden auch auf Schweizer Bürger, die das ihnen auf Grund des Freizügigkeitsabkommens EG-Schweiz zukommende Aufenthaltsrecht von mehr als drei Monaten in Anspruch genommen haben, und deren Angehörige Anwendung. Für Angehörige von Österreichern gelten die Bestimmungen der §§ 52 bis 56 sinngemäß, sofern der Österreicher sein unionsrechtliches oder das ihm auf Grund des Freizügigkeitsabkommens EG-Schweiz zukommende Aufenthaltsrecht von mehr als drei Monaten in einem anderen EWR-Mitgliedstaat oder in der Schweiz in Anspruch genommen hat und im Anschluss an diesen Aufenthalt nach Österreich nicht bloß vorübergehend zurückkehrt.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40112609","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 58","id":"NOR40194471","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **5. Hauptstück**
 **Aufenthaltsbewilligungen**
@@ -948,7 +863,7 @@ Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstäti
 - 2. eine Sicherungsbescheinigung oder eine Berechtigung für Rotationsarbeitskräfte nach dem Ausländerbeschäftigungsgesetz oder ein Fall des § 18 Abs. 3 Z 2 AuslBG vorliegt.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40067990","since":"2006-01-01"} -->
+<!-- {"label":"§ 59","id":"NOR40194472","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Betriebsentsandte**
 § 59. Drittstaatsangehörigen kann eine Aufenthaltsbewilligung als Betriebsentsandter (§ 18 Abs. 4 AuslBG) ausgestellt werden, wenn
@@ -976,7 +891,7 @@ Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstäti
 (2) § 47 Abs. 5 gilt sinngemäß.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40149048","since":"2013-04-18","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 62","id":"NOR40194492","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Sonderfälle unselbständiger Erwerbstätigkeit**
 § 62. Drittstaatsangehörigen kann eine Aufenthaltsbewilligung zur Ausübung einer unselbständigen Erwerbstätigkeit bei einem bestimmten Arbeitgeber ausgestellt werden, wenn
@@ -985,7 +900,7 @@ Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstäti
 - 3. die zuständige regionale Geschäftsstelle des Arbeitsmarktservice bei begründeten Zweifeln auf Anfrage der Behörde das Vorliegen einer Tätigkeit gemäß Z 2 festgestellt hat.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40112610","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 63","id":"NOR40194493","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Schüler**
 § 63. (1) Drittstaatsangehörigen kann eine Aufenthaltsbewilligung für Schüler ausgestellt werden, wenn sie die Voraussetzungen des 1. Teiles erfüllen und
@@ -999,7 +914,7 @@ Eine Haftungserklärung ist zulässig.
 (3) Dient der Aufenthalt des Drittstaatsangehörigen dem Besuch einer Schule im Sinne des Abs. 1, ist die Verlängerung einer Aufenthaltsbewilligung für diesen Zweck nur zulässig, wenn der Drittstaatsangehörige einen Nachweis über den Schulerfolg und in den Fällen des Abs. 1 Z 5 darüber hinaus über die Aufnahme als ordentlicher Schüler erbringt. Liegen Gründe vor, die der Einflusssphäre des Drittstaatsangehörigen entzogen, unabwendbar oder unvorhersehbar sind, kann trotz Fehlens des Schulerfolges eine Aufenthaltsbewilligung verlängert werden.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40171299","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 64","id":"NOR40194494","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Studierende**
 § 64. (1) Drittstaatsangehörigen kann eine Aufenthaltsbewilligung für Studierende ausgestellt werden, wenn sie
@@ -1019,7 +934,7 @@ Eine Haftungserklärung ist zulässig.
 § 65. Drittstaatsangehörigen, die einen Aufenthaltstitel „Daueraufenthalt – EU“ eines anderen Mitgliedstaates besitzen, kann eine Aufenthaltsbewilligung zu Ausbildungszwecken (§§ 63 oder 64) erteilt werden, wenn sie die Voraussetzungen der §§ 63 bis 64 erfüllen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40112611","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 66","id":"NOR40194495","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Sozialdienstleistende**
 § 66. (1) Drittstaatsangehörigen kann eine Aufenthaltsbewilligung für Sozialdienstleistende ausgestellt werden, wenn
@@ -1050,7 +965,7 @@ Eine Haftungserklärung ist zulässig.
 - 3. Angaben über das monatliche Bruttoentgelt oder diesem gleichzusetzende Einkünfte.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40112613","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 69","id":"NOR40194496","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Familiengemeinschaft**
 § 69. (1) Familienangehörigen von Zusammenführenden (§ 2 Abs. 1 Z 10), die eine Aufenthaltsbewilligung besitzen, kann eine abgeleitete Aufenthaltsbewilligung erteilt werden, wenn sie die Voraussetzungen des 1. Teiles erfüllen. Die Geltungsdauer der Aufenthaltsbewilligung richtet sich nach der Geltungsdauer der Aufenthaltsbewilligung des Drittstaatsangehörigen.
@@ -1071,7 +986,7 @@ Eine Haftungserklärung ist zulässig.
 in Kenntnis zu setzen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40068002","since":"2006-01-01"} -->
+<!-- {"label":"§ 71","id":"NOR40194497","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Zertifizierte Forschungseinrichtung**
 § 71. (1) Der Bundesminister für Inneres hat auf begründeten Antrag mit Bescheid ein Zertifikat mit einer Gültigkeitsdauer von fünf Jahren auszustellen, wenn
@@ -1088,7 +1003,7 @@ Dem Antrag ist ein Gutachten der Österreichischen Forschungsförderungsgesellsc
 in Kenntnis zu setzen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40194904","since":"2017-07-15","amended_by":"BGBl. I Nr. 84/2017"} -->
+<!-- {"label":"§ 77","id":"NOR40194498","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **3. TEIL**
 **STRAF-, SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN**
@@ -1117,13 +1032,13 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 § 79. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40068011","since":"2006-01-01"} -->
+<!-- {"label":"§ 80","id":"NOR40194499","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Verweisungen**
 § 80. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40162439","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 81","id":"NOR40194500","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Übergangsbestimmungen**
 § 81. (1) Verfahren auf Erteilung von Aufenthalts- und Niederlassungsberechtigungen, die bei In-Kraft-Treten dieses Bundesgesetzes anhängig sind, sind nach den Bestimmungen dieses Bundesgesetzes zu Ende zu führen.
@@ -1197,15 +1112,13 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (25) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 84/2017 sind so zu verstehen, dass sie sich auf jene Fassung der Bestimmungen dieses Bundesgesetzes beziehen, die sie durch das Bundesgesetz, mit dem ein Integrationsgesetz und ein Anti-Gesichtsverhüllungsgesetz erlassen sowie das Niederlassungs- und Aufenthaltsgesetz, das Asylgesetz 2005, das Fremdenpolizeigesetz 2005, das Staatsbürgerschaftsgesetz 1985 und die Straßenverkehrsordnung 1960 geändert werden, BGBl. I Nr. 68/2017, erhalten.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40171304","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 83","id":"NOR40193329","since":"2017-10-01","amended_by":"BGBl. I Nr. 68/2017"} -->
 
 **Vollziehung**
 § 83. Mit der Vollziehung
 - 1. der §§ 13 und 38 Abs. 1 ist die Bundesregierung,
-- 2. der §§ 5 Abs. 2 und 7 ist der Bundesminister für Europa, Integration und Äußeres im Einvernehmen mit dem Bundesminister für Inneres,
-- 3. des § 15 Abs. 2 ist der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen,
-- 4. der §§ 17 und 18 ist der Bundesminister für Europa, Integration und Äußeres und
-- 5. der übrigen Bestimmungen ist der Bundesminister für Inneres
+- 2. der §§ 5 Abs. 2 und 7 ist der Bundesminister für Europa, Integration und Äußeres im Einvernehmen mit dem Bundesminister für Inneres und
+- 3. der übrigen Bestimmungen ist der Bundesminister für Inneres
 betraut.
 
 ## Art. 79
