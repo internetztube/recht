@@ -26,12 +26,12 @@ language_status: "official"
 (2) Stoffe oder Erzeugnisse, die Allergien oder Unverträglichkeiten auslösen können, sind jene in Anhang II der Verordnung (EU) Nr. 1169/2011 betreffend die Information der Verbraucher über Lebensmittel, ABl. Nr. L 304 vom 22. November 2011, geändert durch die delegierte Verordnung (EU) Nr. 78/2014, ABl. Nr. L 27 vom 30. Jänner 2014, genannten Stoffe und Erzeugnisse.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40163405","since":"2014-12-13"} -->
+<!-- {"label":"§ 3","id":"NOR40197259","since":"2017-10-01","amended_by":"BGBl. II Nr. 249/2017"} -->
 
 **Weitergabe der Information**
 § 3. (1) Lebensmittelunternehmer, die unverpackte Lebensmittel an Endverbraucher abgeben, haben sicherzustellen, dass die in § 2 genannten Informationen verfügbar und leicht zugänglich sind. Sie sind den Endverbrauchern unaufgefordert zur Verfügung zu stellen.
 (2) Die Verpflichtung des Abs. 1 gilt auch dann als erfüllt, wenn an einer gut sichtbaren Stelle deutlich und gut lesbar ein Hinweis angebracht ist, dass die in § 2 genannten Informationen auf Nachfrage mündlich erhältlich sind.
-(3) Die mündliche Weitergabe der Informationen gemäß § 2 hat durch dafür geschulte Personen zu erfolgen. Die Schulung ist mindestens alle 3 Jahre zu wiederholen und der Nachweis über die erfolgte Schulung zu dokumentieren. Der Nachweis der ersten Schulung hat ein Jahr nach Inkrafttreten dieser Verordnung zu erfolgen.
+(3) Die mündliche Weitergabe der Informationen gemäß § 2 hat durch dafür geschulte Personen zu erfolgen. Der Nachweis über die erfolgte Schulung ist zu dokumentieren.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40163406","since":"2014-12-13"} -->
