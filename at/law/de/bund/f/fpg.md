@@ -30,7 +30,7 @@ language_status: "official"
 (2) Fremdenpolizei ist
 - 1. die Verhinderung der rechtswidrigen Einreise von Fremden,
 - 2. die Überwachung des Aufenthalts Fremder im Bundesgebiet,
-- 3. die Ausstellung von Unbedenklichkeitsbescheinigungen,
+(Anm.: Z 3 aufgehoben durch Art. 2 Z 9, BGBl. I Nr. 84/2017)
 - 4. die Zurückschiebung und die Durchbeförderung von Fremden, und
 - 5. die Verhinderung und Beendigung von strafbaren Handlungen nach diesem Bundesgesetz.
 (3) Dokumente für Fremde sind Fremdenpässe (§ 88), Konventionsreisepässe (§ 94), Lichtbildausweise für Träger von Privilegien und Immunitäten (§ 95), Rückkehrausweise für Staatsbürger eines Mitgliedstaates der Europäischen Union (§ 96) und Reisedokumente für die Rückführung von Drittstaatsangehörigen (§ 97).
@@ -48,16 +48,18 @@ language_status: "official"
 - 10. Drittstaatsangehöriger: ein Fremder, der nicht EWR-Bürger oder Schweizer Bürger ist;
 - 11. begünstigter Drittstaatsangehöriger: der Ehegatte, eingetragene Partner, eigene Verwandte und Verwandte des Ehegatten oder eingetragenen Partners eines EWR-Bürgers oder Schweizer Bürgers oder Österreichers, die ihr unionsrechtliches oder das ihnen auf Grund des Freizügigkeitsabkommens EG-Schweiz zukommende Aufenthaltsrecht in Anspruch genommen haben, in gerader absteigender Linie bis zur Vollendung des 21. Lebensjahres, darüber hinaus, sofern ihnen Unterhalt tatsächlich gewährt wird, sowie eigene Verwandte und Verwandte des Ehegatten oder eingetragenen Partners in gerader aufsteigender Linie, sofern ihnen Unterhalt tatsächlich gewährt wird, insofern dieser Drittstaatsangehörige den unionsrechtlich aufenthaltsberechtigten EWR-Bürger oder Schweizer Bürger, von dem sich seine unionsrechtliche Begünstigung herleitet, begleitet oder ihm nachzieht;
 - 12. Familienangehöriger: wer Drittstaatsangehöriger und Ehegatte oder minderjähriges lediges Kind, einschließlich Adoptiv- oder Stiefkind, ist (Kernfamilie); dies gilt weiters auch für eingetragene Partner, die Drittstaatsagehörige sind.
-(Anm.: Z 13 aufgehoben durch BGBl. I Nr. 87/2012)
+- 13. Saisonier: ein Drittstaatsangehöriger, der im Bundesgebiet einer Tätigkeit nachgeht, zu deren Ausübung eine Beschäftigungsbewilligung nach § 5 Bundesgesetz vom 20. März 1975, mit dem die Beschäftigung von Ausländern geregelt wird (Ausländerbeschäftigungsgesetz – AuslBG), BGBl. Nr. 218/1975, für Saisonarbeitskräfte oder Erntehelfer Voraussetzung ist;
 - 14. Aufenthaltsberechtigung: ein Aufenthaltstitel im Sinn des Bundesgesetzes über die Niederlassung und den Aufenthalt in Österreich – NAG BGBl. I Nr. 100/2005 oder im Sinn des § 54 Abs. 1 AsylG 2005, oder ein von einem Vertragsstaat erteilter Aufenthaltstitel, der zur Niederlassung in dessen Hoheitsgebiet ermächtigt;
 - 15. unionsrechtliches Aufenthaltsrecht: das auf Grund der Freizügigkeitsrichtlinie gewährte Recht eines EWR-Bürgers und seiner Angehörigen sich im Bundesgebiet aufzuhalten;
 - 16. eine bloß vorübergehende selbständige Erwerbstätigkeit: eine solche, die innerhalb von zwölf Monaten nicht länger als sechs Monate ausgeübt wird, bei der ein Wohnsitz im Drittstaat aufrecht erhalten wird, der weiterhin den Mittelpunkt der Lebensinteressen bildet, und bei der es sich um keinen Fall der Pflichtversicherung des § 2 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, handelt;
-- 17. eine bloß vorübergehende unselbständige Tätigkeit: eine solche, bei der eine Berechtigung oder sonstige Bestätigung nach dem Ausländerbeschäftigungsgesetz mit einer sechs Monate nicht übersteigenden Gültigkeit vorhanden ist oder innerhalb von zwölf Monaten nicht länger als sechs Monate eine Tätigkeit aufgrund einer Ausnahme nach dem Bundesgesetz vom 20. März 1975 mit dem die Beschäftigung von Ausländern geregelt wird – AuslBG, BGBl. Nr. 218/1975, (§ 1 Abs. 2 und 4 AuslBG) ausgeübt wird;
+- 17. eine bloß vorübergehende unselbständige Tätigkeit: eine solche, bei der eine Berechtigung oder sonstige Bestätigung nach dem AuslBG mit einer sechs Monate nicht übersteigenden Gültigkeit vorhanden ist oder innerhalb von zwölf Monaten nicht länger als sechs Monate eine Tätigkeit auf Grund einer Ausnahme nach dem AuslBG (§ 1 Abs. 2 und 4 AuslBG) ausgeübt wird oder bei der eine Tätigkeit im Rahmen der vorgesehenen Dauer gemäß § 1 Z 14 der Verordnung des Bundesministers für Arbeit und Soziales vom 19. September 1990 über Ausnahmen vom Geltungsbereich des Ausländerbeschäftigungsgesetzes (Ausländerbeschäftigungsverordnung – AuslBVO), BGBl. Nr. 609/1990, ausgeübt wird;
+- 17a. Verlängerungsantrag: der Antrag eines Saisoniers auf Erteilung eines weiteren Visums für die Tätigkeit als Saisonier im Bundesgebiet, innerhalb der Gültigkeitsdauer eines für das Bundesgebiet ausgestellten Visums für die Tätigkeit als Saisonier;
 - 18. Freizügigkeitsrichtlinie: die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG, 90/365/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77 in der Fassung der Berichtigung ABl. Nr. L 229 vom 29.06.2004 S. 35;
 - 19. Freizügigkeitsabkommen EG-Schweiz: das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6 und BGBl. III Nr. 133/2002;
 - 20. Visumpflichtverordnung: die Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Außengrenzen im Besitz eines Visums sein müssen, sowie die Liste der Drittländer, deren Staatsangehörige von dieser Visumpflicht befreit sind, ABl. Nr. L 81 vom 21.03.2001 S. 1 in der geltenden Fassung;
 - 21. VIS-Verordnung: die Verordnung (EG) Nr. 767/2008 über das Visa-Informationssystem (VIS) und den Datenaustausch zwischen den Mitgliedstaaten über Visa für einen kurzfristigen Aufenthalt (VIS-Verordnung), ABl. Nr. L 218 vom 13.08.2008 S. 60 in der geltenden Fassung;
-- 22. Visakodex: die Verordnung (EG) Nr. 810/2009 über einen Visakodex der Gemeinschaft, Abl. Nr. L 243 vom 15.9.2009, S. 1 in der geltenden Fassung.
+- 22. Visakodex: die Verordnung (EG) Nr. 810/2009 über einen Visakodex der Gemeinschaft, Abl. Nr. L 243 vom 15.9.2009, S. 1 in der geltenden Fassung;
+- 23. ICT-Richtlinie: die Richtlinie 2014/66/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen im Rahmen eines unternehmensinternen Transfers, ABl. Nr. L 157 vom 27.05.2014 S. 1 in der geltenden Fassung.
 (5) Im Sinn dieses Bundesgesetzes sind
 - 1. Binnengrenzen: die Grenzen Österreichs mit anderen Vertragsstaaten (§ 2 Abs. 4 Z 7) sowie die österreichischen Flugplätze für Binnenflüge und die österreichischen Häfen für Binnenschifffahrt;
 - 2. Außengrenzen: die Grenzen Österreichs sowie die österreichischen Flugplätze und Häfen, soweit sie nicht Binnengrenzen sind;
@@ -91,7 +93,11 @@ language_status: "official"
 **Sachliche Zuständigkeit im Inland**
 § 5. (1) Den Landespolizeidirektionen obliegt
 - 1. die Besorgung der Fremdenpolizei (§ 2 Abs. 2);
-(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 87/2012)
+- 2. die Besorgung folgender Visaangelegenheiten:
+  - a. die Verlängerung von Visa gemäß § 11b Abs. 2 oder Art. 33 Visakodex;
+  - b. die Erteilung von Visa gemäß § 22a nur mit Zustimmung des Bundesministers für Inneres;
+  - c. die Erteilung von Visa an der Außengrenze gemäß Abs. 2 nur mit Zustimmung des Bundesministers für Inneres;
+  - d. die Annullierung von Visa; soweit es sich um nationale Visa handelt, nur jener, die von Österreich erteilt wurden;
 - 3. die Führung von Verwaltungsstrafverfahren nach diesem Bundesgesetz;
 - 4. die Verhängung von Verwaltungsstrafen nach § 112 und
 - 5. die Vorschreibung von Kosten nach § 113.
@@ -99,8 +105,8 @@ language_status: "official"
 - 1. die Anordnung der Abschiebung, die Feststellung der Duldung und die Vollstreckung von Rückführungsentscheidungen von EWR-Staaten gemäß dem 7. Hauptstück,
 - 2. die Erlassung von aufenthaltsbeendenden Maßnahmen gemäß dem 8. Hauptstück und
 - 3. die Ausstellung von österreichischen Dokumenten für Fremde gemäß dem 11. Hauptstück.
-(2) Der Bundesminister für Inneres hat zur Erleichterung des Reiseverkehrs oder im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit durch Verordnung die Landespolizeidirektionen zu ermächtigen, bei bestimmten Grenzübergangsstellen Visa zu erteilen und zu verlängern.
-(3) Die Erteilung von Visa mit Ausnahme von Flugtransitvisa sowie die Verlängerung von Visa obliegt ausschließlich jenen Landespolizeidirektionen auf die sich eine Ermächtigung gemäß Abs. 2 bezieht. Zur Annullierung von Visa, soweit es sich um nationale Visa handelt nur jener, die von Österreich erteilt wurden, ist jede Landespolizeidirektion ermächtigt. Die gemäß Art. 13 der VIS-Verordnung erforderliche Eingabe von Daten annullierter Visa im VIS ist von der zuständigen Behörde durchzuführen.
+(2) Der Bundesminister für Inneres hat zur Erleichterung des Reiseverkehrs oder im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit durch Verordnung die Landespolizeidirektionen zu ermächtigen, bei bestimmten Grenzübergangsstellen Visa zu erteilen.
+(3) Die gemäß Art. 13 der VIS-Verordnung erforderliche Eingabe von Daten annullierter Visa im VIS ist von der zuständigen Behörde durchzuführen.
 (4) Die Erteilung oder die Annullierung von Dienstvisa obliegt dem Bundesminister für Inneres.
 (5) Durch zwischenstaatliche Vereinbarungen, die Erleichterungen des Reiseverkehrs für Fremde in grenznahen Gebieten der Republik Österreich vorsehen (§ 17 Abs. 2), können auch andere Behörden als die Landespolizeidirektionen zur Ausstellung sowie Gegenzeichnung der im Rahmen einer solchen Vereinbarung für die Einreise, den Aufenthalt und die Ausreise zugelassenen Dokumente bestimmt werden.
 (6) Enthält eine der in Abs. 5 erwähnten Vereinbarungen keine Bestimmung über die sachliche Zuständigkeit, so obliegt die Ausstellung sowie die Gegenzeichnung der für die Einreise, den Aufenthalt und die Ausreise zugelassenen Dokumente den örtlich zuständigen Landespolizeidirektionen. Der Bundesminister für Inneres kann diese durch Verordnung ermächtigen, solche Dokumente für Personen, welche die Staatsangehörigkeit eines vertragsschließenden Staates besitzen, bei Grenzübergangsstellen auszustellen, wenn hiedurch den Fremden die Erlangung eines solchen Dokumentes zur Ausreise und Einreise wesentlich erleichtert wird.
@@ -112,7 +118,7 @@ language_status: "official"
 § 6. (1) Die örtliche Zuständigkeit im Inland für das 3. bis 6. und 12. bis 15. Hauptstück dieses Bundesgesetzes richtet sich nach dem Hauptwohnsitz im Sinn des § 1 Abs. 7 des Bundesgesetzes über das polizeiliche Meldewesen (Meldegesetzes 1991 – MeldeG), BGBl. Nr. 9/1992, in Ermangelung eines solchen nach einem sonstigen Wohnsitz des Fremden im Bundesgebiet. Bei Vorliegen mehrerer sonstiger Wohnsitze ist jener maßgeblich, welcher zuletzt begründet wurde.
 (1a) Behörde im Inland nach dem 7., 8. und 11. Hauptstück ist das Bundesamt mit bundesweiter Zuständigkeit.
 (2) Hat der Fremde keinen Wohnsitz im Bundesgebiet, richtet sich die Zuständigkeit nach seinem Aufenthalt zum Zeitpunkt des ersten behördlichen Einschreitens nach dem 3. bis 6. und 12. bis 15. Hauptstück dieses Bundesgesetzes.
-(3) Die örtliche Zuständigkeit zur Erteilung oder Verlängerung eines Visums bei einer Grenzübergangsstelle richtet sich nach dem Aufenthalt; ihr steht ein Wohnsitz im Inland nicht entgegen.
+(3) Die örtliche Zuständigkeit zur Erteilung eines Visums bei einer Grenzübergangsstelle gemäß § 5 Abs. 1 Z 2 lit. c richtet sich nach dem Aufenthalt; ihr steht ein Wohnsitz im Inland nicht entgegen.
 (4) Die örtliche Zuständigkeit zur Annullierung eines Visums, zum Widerruf einer Bewilligung zur Wiedereinreise während der Gültigkeitsdauer eines Einreiseverbotes oder Aufenthaltsverbotes und zum Widerruf einer besonderen Bewilligung während achtzehn Monaten nach einer Zurückweisung, einer Zurückschiebung oder nach Ausreise auf Grund einer Ausweisung richtet sich nach dem Aufenthalt.
 (Anm.: Abs. 4a und 5 aufgehoben durch BGBl. I Nr. 87/2012)
 (6) Für keinen Aufschub duldende Maßnahmen und Maßnahmen zur Kontrolle der Rechtmäßigkeit der Einreise, des Aufenthalts und der Ausreise ist die Landespolizeidirektion zuständig, in deren Sprengel sich der Fremde aufhält oder über deren Sprengel der Fremde nach Österreich ein- oder ausreisen will.
@@ -128,7 +134,7 @@ language_status: "official"
 - 1. die Erteilung, die Versagung, die Annullierung sowie die Aufhebung von Visa gemäß dem Visakodex,
 - 2. die Erteilung, die Versagung und die Annullierung von Visa D gemäß dem 3. Abschnitt des 4. Hauptstückes,
 - 3. die Erteilung von Visa gemäß Art. 25 Abs. 1 lit. a Visakodex nur mit Zustimmung des Bundesministers für Inneres,
-- 4. die Erteilung, die Versagung und die Annullierung von Visa D gemäß §§ 22 und 26a nur mit Zustimmung des Bundesministers für Inneres, und
+- 4. die Erteilung, die Versagung und die Annullierung von Visa D gemäß § 21a iVm § 20 Abs. 2 Z 3, §§ 22 und 26a nur mit Zustimmung des Bundesministers für Inneres, und
 - 5. die Erteilung, die Versagung und die Annullierung von Wiedereinreisebewilligungen gemäß § 27a nur mit Zustimmung des Bundesministers für Inneres
 den Vertretungsbehörden.
 
@@ -146,7 +152,7 @@ den Vertretungsbehörden.
 § 9. (1) Über Beschwerden gegen Entscheidungen der Landespolizeidirektionen entscheiden, sofern nicht anderes bestimmt ist, die Verwaltungsgerichte der Länder.
 (2) Über Beschwerden gegen Entscheidungen des Bundesamtes entscheidet das Bundesverwaltungsgericht.
 (3) Über Beschwerden gegen Entscheidungen der Vertretungsbehörden entscheidet das Bundesverwaltungsgericht.
-(4) Über Beschwerden gegen Entscheidungen gemäß § 5 Abs. 3 und 4 entscheidet das Bundesverwaltungsgericht.
+(4) Über Beschwerden gegen Entscheidungen gemäß § 5 Abs. 1 Z 2 entscheidet das Bundesverwaltungsgericht.
 (5) Ist der Beschwerdeführer nicht zur Einreise nach Österreich berechtigt, kann eine mündliche Verhandlung durch das Bundesverwaltungsgericht unterbleiben, wenn der Sachverhalt abschließend feststeht.
 
 ## § 10
@@ -161,14 +167,15 @@ den Vertretungsbehörden.
 **2. Abschnitt**
 **Besondere Verfahrensregeln für das 3. bis 6. und das 12. bis 15. Hauptstück**
 **Verfahren vor den österreichischen Vertretungsbehörden in Visaangelegenheiten**
-§ 11. (1) In Verfahren vor österreichischen Vertretungsbehörden haben Antragsteller unter Anleitung der Behörde die für die Feststellung des maßgeblichen Sachverhaltes erforderlichen Urkunden und Beweismittel selbst vorzulegen; in Verfahren zur Erteilung eines Visums D ist Art. 19 Visakodex sinngemäß anzuwenden. Der Antragssteller hat über Verlangen der Vertretungsbehörde vor dieser persönlich zu erscheinen, erforderlichenfalls in Begleitung eines Dolmetschers (§ 39a AVG). § 10 Abs. 1 letzter Satz AVG gilt nur für in Österreich zur berufsmäßigen Parteienvertretung befugte Personen. Die Vertretungsbehörde hat nach freier Überzeugung zu beurteilen, ob eine Tatsache als erwiesen anzunehmen ist oder nicht. Eine Entscheidung, die dem Standpunkt des Antragstellers nicht vollinhaltlich Rechnung trägt, darf erst ergehen, wenn die Partei Gelegenheit zur Behebung von Formgebrechen und zu einer abschließenden Stellungnahme hatte.
+§ 11. (1) In Verfahren vor österreichischen Vertretungsbehörden haben Antragsteller unter Anleitung der Behörde die für die Feststellung des maßgeblichen Sachverhaltes erforderlichen Urkunden und Beweismittel selbst vorzulegen; in Verfahren zur Erteilung eines Visums D ist Art. 19 Visakodex sinngemäß anzuwenden. In Verfahren zur Erteilung eines Visums gemäß § 20 Abs. 1 Z 9 sind Art. 9 Abs. 1 erster Satz und Art. 14 Abs. 6 Visakodex sinngemäß anzuwenden. Der Antragssteller hat über Verlangen der Vertretungsbehörde vor dieser persönlich zu erscheinen, erforderlichenfalls in Begleitung eines Dolmetschers (§ 39a AVG). § 10 Abs. 1 letzter Satz AVG gilt nur für in Österreich zur berufsmäßigen Parteienvertretung befugte Personen. Die Vertretungsbehörde hat nach freier Überzeugung zu beurteilen, ob eine Tatsache als erwiesen anzunehmen ist oder nicht. Eine Entscheidung, die dem Standpunkt des Antragstellers nicht vollinhaltlich Rechnung trägt, darf erst ergehen, wenn die Partei Gelegenheit zur Behebung von Formgebrechen und zu einer abschließenden Stellungnahme hatte.
 (2) Partei in Verfahren vor der Vertretungsbehörde ist ausschließlich der Antragssteller.
 (3) Die Ausfertigung bedarf der Bezeichnung der Behörde, des Datums der Entscheidung und der Unterschrift des Genehmigenden; an die Stelle der Unterschrift kann das Siegel der Republik Österreich gesetzt werden, sofern die Identität des Genehmigenden im Akt nachvollziehbar ist. Die Zustellung hat durch Übergabe in der Vertretungsbehörde oder, soweit die internationale Übung dies zulässt, auf postalischem oder elektronischem Wege zu erfolgen; ist dies nicht möglich, so ist die Zustellung durch Kundmachung an der Amtstafel der Vertretungsbehörde vorzunehmen.
-(4) Vollinhaltlich ablehnende Entscheidungen gemäß Abs. 1 betreffend Visa D sind schriftlich in einer Weise auszufertigen, dass der Betroffene deren Inhalt und Wirkung nachvollziehen kann. Dem Betroffenen sind die Gründe der öffentlichen Ordnung, Sicherheit oder Gesundheit, die der ihn betreffenden Entscheidung zugrunde liegen, genau und umfassend mitzuteilen, es sei denn, dass Gründe der Sicherheit der Republik Österreich dieser Mitteilung entgegenstehen. In der schriftlichen Ausfertigung der Begründung ist auch die Rechtsmittelinstanz anzugeben.
+(4) Vollinhaltlich ablehnende Entscheidungen gemäß Abs. 1 betreffend Visa D sind schriftlich in einer Weise auszufertigen, dass der Betroffene deren Inhalt und Wirkung nachvollziehen kann. Dem Betroffenen sind die Gründe der öffentlichen Ordnung, Sicherheit oder Gesundheit, die der ihn betreffenden Entscheidung zugrunde liegen, genau und umfassend mitzuteilen, es sei denn, dass Gründe der Sicherheit der Republik Österreich dieser Mitteilung entgegenstehen. In der schriftlichen Ausfertigung der Begründung sind auch die Rechtsmittelinstanz und die Rechtsmittelfrist anzugeben.
 (5) Für die Berechnung von Beginn, Lauf und Ende von Fristen (§ 33 AVG) gelten die Wochenend- und Feiertagsregelungen im Empfangsstaat.
 (6) Kann dem Antrag auf Erteilung eines Visums D auf Grund zwingender außenpolitischer Rücksichten oder aus Gründen der nationalen Sicherheit nicht stattgegeben werden, so ist die Vertretungsbehörde ermächtigt, sich auf den Hinweis des Vorliegens zwingender Versagungsgründe zu beschränken. Der maßgebliche Sachverhalt muss auch in diesen Fällen im Akt nachvollziehbar sein.
-(7) Der Fremde hat im Antrag auf Erteilung eines Visums D den jeweiligen Zweck und die beabsichtigte Dauer der Reise und des Aufenthaltes bekannt zu geben. Der Antrag ist zurückzuweisen, sofern der Antragsteller, ausgenommen die Fälle des § 22 Abs. 3 FPG, trotz Aufforderung und Setzung einer Nachfrist kein gültiges Reisedokument oder gegebenenfalls kein Gesundheitszeugnis vorlegt oder wenn der Antragsteller trotz entsprechenden Verlangens nicht persönlich vor der Behörde erschienen ist, obwohl in der Ladung auf diese Rechtsfolge hingewiesen wurde.
+(7) Der Fremde hat im Antrag auf Erteilung eines Visums D den jeweiligen Zweck und die beabsichtigte Dauer der Reise und des Aufenthaltes bekannt zu geben. Der Antrag ist zurückzuweisen, sofern der Antragsteller, ausgenommen die Fälle des § 22 Abs. 3, trotz Aufforderung und Setzung einer Nachfrist kein gültiges Reisedokument oder gegebenenfalls kein Gesundheitszeugnis vorlegt oder wenn der Antragsteller trotz entsprechenden Verlangens nicht persönlich vor der Behörde erschienen ist, obwohl in der Ladung auf diese Rechtsfolge hingewiesen wurde.
 (8) Minderjährige Fremde, die das 14. Lebensjahr vollendet haben, können bei Zustimmung des gesetzlichen Vertreters die Erteilung eines Visums selbst beantragen.
+(9) Für Entscheidungen über die Erteilung eines Visums für Saisoniers (§ 2 Abs. 4 Z 13) ist Art. 23 Abs. 1 bis 3 Visakodex sinngemäß anzuwenden.
 
 ## § 11a
 <!-- {"label":"§ 11a","id":"NOR40149010","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
@@ -178,6 +185,13 @@ den Vertretungsbehörden.
 (2) Beschwerdeverfahren sind ohne mündliche Verhandlung durchzuführen. Es dürfen dabei keine neuen Tatsachen oder Beweise vorgebracht werden.
 (3) Sämtliche Auslagen der belangten Vertretungsbehörde und des Bundesverwaltungsgerichtes für Dolmetscher und Übersetzer sowie für die Überprüfung von Verdolmetschungen und Übersetzungen sind Barauslagen im Sinn des § 76 AVG.
 (4) Die Zustellung der Entscheidung des Bundesverwaltungsgerichtes hat über die Vertretungsbehörde zu erfolgen. § 11 Abs. 3 gilt.
+
+## § 11b
+<!-- {"label":"§ 11b","id":"NOR40194577","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
+
+**Verfahren vor den Landespolizeidirektionen in Visaangelegenheiten gemäß § 5 Abs. 1 Z 2**
+§ 11b. (1) § 11 Abs. 1, 2, 4 und 6 bis 9 gelten sinngemäß in Verfahren vor den Landespolizeidirektionen in Visaangelegenheiten gemäß § 5 Abs. 1 Z 2 mit der Maßgabe, dass bei Erteilung oder Verlängerung eines Visums die Zustellung durch Übergabe an den Empfänger in der Landespolizeidirektion erfolgt.
+(2) Verlängerungsanträge (§ 2 Abs. 4 Z 17a) sind vor Ablauf der Gültigkeitsdauer des Visums für Saisoniers bei der örtlich zuständigen Landespolizeidirektion im Inland einzubringen. Dem Verlängerungsantrag ist bei Vorliegen der Voraussetzungen des § 24 stattzugeben.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40171314","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
@@ -229,8 +243,9 @@ den Vertretungsbehörden.
 (4) Die Einreise eines Fremden ist ferner dann rechtmäßig,
 - 1. wenn kein Vertragsstaat über ihn einen Zurückweisungsgrund mitgeteilt hat;
 - 2. wenn der Fremde, obwohl ein Vertragsstaat über ihn einen Zurückweisungsgrund mitgeteilt hat, einen Aufenthaltstitel eines Vertragsstaates oder einen Einreisetitel Österreichs besitzt;
-- 3. wenn die Einreise an der allenfalls zur Benützung vorgeschriebenen Grenzübergangsstelle erfolgt oder
-- 4. wenn der Fremde auf Grund eines Rückübernahmeabkommens (§ 19 Abs. 4) oder internationaler Gepflogenheiten rückgenommen werden musste, im Rahmen einer Durchbeförderung (§ 45b Abs. 1) oder auf Grund einer Durchlieferungsbewilligung gemäß § 67 des Bundesgesetzes vom 4. Dezember 1979 über die Auslieferung und die Rechtshilfe in Strafsachen (Auslieferungs- und Rechtshilfegesetzes – ARHG), BGBl. Nr. 529, eingereist ist.
+- 3. wenn die Einreise an der allenfalls zur Benützung vorgeschriebenen Grenzübergangsstelle erfolgt;
+- 4. wenn der Fremde auf Grund eines Rückübernahmeabkommens (§ 19 Abs. 4) oder internationaler Gepflogenheiten rückgenommen werden musste, im Rahmen einer Durchbeförderung (§ 45b Abs. 1) oder auf Grund einer Durchlieferungsbewilligung gemäß § 67 des Bundesgesetzes vom 4. Dezember 1979 über die Auslieferung und die Rechtshilfe in Strafsachen (Auslieferungs- und Rechtshilfegesetzes – ARHG), BGBl. Nr. 529, eingereist ist;
+- 5. wenn der Fremde Inhaber eines Aufenthaltstitels für unternehmensintern transferierte Arbeitnehmer gemäß ICT-Richtlinie eines Mitgliedstaates ist, der das SDÜ nicht vollständig anwendet.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR40141263","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
@@ -297,9 +312,16 @@ den Vertretungsbehörden.
 - 4. Visum zum Zweck der Arbeitssuche;
 - 5. Visum zur Erteilung eines Aufenthaltstitels;
 - 6. Visum zur Einbeziehung in das Familienverfahren nach dem AsylG 2005;
-- 7. Visum zur Wiedereinreise.
-(2) Visa gemäß Abs. 1 berechtigen zu einem Aufenthalt im Bundesgebiet von mehr als drei Monaten, längstens jedoch sechs Monaten und werden für die ein- oder mehrmalige Einreise ausgestellt. Die Ausübung einer Erwerbstätigkeit ist nur in den Fällen des § 24 zulässig.
+- 7. Visum zur Wiedereinreise;
+- 8. Visum aus besonders berücksichtigungswürdigen Gründen;
+- 9. Visum für Saisoniers.
+(2) Die Ausübung einer Erwerbstätigkeit ist nur in den Fällen des § 24 zulässig. Visa D werden für die ein- oder mehrmalige Einreise ausgestellt und berechtigen zu einem Aufenthalt im Bundesgebiet von mehr als 90 Tagen, und zwar von längstens
+- 1. sechs Monaten bei Ausstellung von Visa gemäß Abs. 1 Z 1 bis 8;
+- 2. neun Monaten innerhalb eines Zeitraumes von zwölf Monaten bei Ausstellung von Visa gemäß Abs. 1 Z 9;
+- 3. zwölf Monaten bei Ausstellung von Visa gemäß Abs. 1 Z 1, sofern dies aus Gründen des nationalen Interesses oder auf Grund internationaler Verpflichtungen notwendig ist; oder
+- 4. zwölf Monaten bei Ausstellung von Visa gemäß Abs. 1 Z 3, sofern dies auf Grund internationaler Vereinbarungen zur Ausübung einer Tätigkeit, die vom AuslBG gemäß § 1 Z 14 AuslBVO ausgenommen ist, notwendig ist.
 (3) Visa gemäß Abs. 1 sind befristet zu erteilen. Ihre Gültigkeitsdauer darf jene des Reisedokumentes nicht übersteigen. Die Gültigkeitsdauer des Reisedokumentes hat, ausgenommen in begründeten Notfällen, jene eines Visums um mindestens drei Monate zu übersteigen. Eine von der erlaubten Aufenthaltsdauer abweichende Gültigkeitsdauer der Visa ist unzulässig.
+(3a) Visa gemäß Abs. 1 Z 8 und 9 können mit einer Gültigkeitsdauer von weniger als 91 Tagen ausgestellt werden, sofern ein Verlängerungsantrag (§ 2 Abs. 4 Z 17a) oder ein Antrag gemäß § 22a gestellt wurde und der durchgehende Aufenthalt im Bundesgebiet insgesamt 90 Tage übersteigt.
 (4) Das Visum ist im Reisedokument des Fremden durch Anbringen ersichtlich zu machen.
 (5) Die nähere Gestaltung sowie die Form der Anbringung der Visa D im Reisedokument wird durch Verordnung des Bundesministers für Inneres festgelegt.
 (6) Visa gemäß Abs. 1 Z 1 sowie gemäß des Visakodex können unter den Voraussetzungen, unter denen für österreichische Staatsbürger österreichische Dienstpässe ausgestellt werden, als Dienstvisa gekennzeichnet werden.
@@ -308,7 +330,7 @@ den Vertretungsbehörden.
 <!-- {"label":"§ 21","id":"NOR40194604","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Allgemeine Voraussetzungen für die Erteilung von Visa D**
-§ 21. (1) Visa gemäß § 20 Abs. 1 Z 1 und 3 bis 5 können einem Fremden auf Antrag erteilt werden, wenn
+§ 21. (1) Visa gemäß § 20 Abs. 1 Z 1, 3 bis 5, 8 und 9 können einem Fremden auf Antrag erteilt werden, wenn
 - 1. dieser ein gültiges Reisedokument besitzt;
 - 2. kein Versagungsgrund (Abs. 2) vorliegt und
 - 3. die Wiederausreise des Fremden gesichert erscheint.
@@ -317,7 +339,7 @@ In den Fällen des § 20 Abs. 1 Z 4 und 5 hat die Vertretungsbehörde von der Vo
 - 1. der Fremde den Zweck und die Bedingungen des geplanten Aufenthalts nicht begründet;
 - 2. begründete Zweifel im Verfahren zur Erteilung eines Visums an der wahren Identität oder der Staatsangehörigkeit des Fremden, an der Echtheit der vorgelegten Dokumente oder am Wahrheitsgehalt ihres Inhaltes oder am Vorliegen weiterer Erteilungsvoraussetzungen bestehen;
 - 3. der Fremde nicht über einen alle Risiken abdeckenden Krankenversicherungsschutz verfügt oder er im Gesundheitszeugnis gemäß § 23 eine schwerwiegende Erkrankung aufweist;
-- 4. der Fremde nicht über ausreichende eigene Mittel für seinen Unterhalt und in den Fällen des § 20 Abs. 1 Z 1, 3 und 7 für die Wiederausreise verfügt;
+- 4. der Fremde nicht über ausreichende eigene Mittel für seinen Unterhalt und in den Fällen des § 20 Abs. 1 Z 1, 3 und 7 bis 9 für die Wiederausreise verfügt;
 - 5. der Aufenthalt des Fremden zu einer finanziellen Belastung einer Gebietskörperschaft führen könnte, es sei denn, diese Belastung ergäbe sich aus der Erfüllung eines vor der Einreise bestehenden gesetzlichen Anspruchs;
 - 6. der Fremde im SIS zur Einreiseverweigerung ausgeschrieben ist;
 - 7. der Aufenthalt des Fremden die öffentliche Ordnung oder Sicherheit gefährden würde;
@@ -335,7 +357,7 @@ In den Fällen des § 20 Abs. 1 Z 4 und 5 hat die Vertretungsbehörde von der Vo
 
 **Visa für den längerfristigen Aufenthalt**
 § 21a. (1) Die Vertretungsbehörde kann einem Fremden ein Visum zum längerfristigen Aufenthalt im Bundesgebiet erteilen, wenn die Voraussetzungen gemäß § 21 Abs. 1 vorliegen.
-(2) Die Ausübung einer Erwerbstätigkeit ist nicht zulässig.
+(Anm.: Abs. 2 aufgehoben durch Art. 2 Z 36, BGBl. I Nr. 84/2017)
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40148979","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
@@ -344,6 +366,16 @@ In den Fällen des § 20 Abs. 1 Z 4 und 5 hat die Vertretungsbehörde von der Vo
 § 22. (1) Die Vertretungsbehörde kann Fremden von Amts wegen trotz Vorliegens eines Versagungsgrundes nach § 21 Abs. 2 Z 6 in besonders berücksichtigungswürdigen Fällen aus humanitären Gründen oder Gründen des nationalen Interesses ein Visum D erteilen.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 68/2013)
 (3) Die Vertretungsbehörde kann Fremden trotz Vorliegens eines Versagungsgrundes nach § 21 Abs. 1 Z 1 in besonders berücksichtigungswürdigen Fällen aus humanitären Gründen oder Gründen des nationalen Interesses ein Visum auf einem Formblatt gemäß der Verordnung (EG) Nr. 333/2002 über die einheitliche Gestaltung des Formblatts für die Anbringung eines Visums, das die Mitgliedstaaten den Inhabern eines von dem betreffenden Mitgliedstaat nicht anerkannten Reisedokuments erteilen, ABl. Nr. L 53 vom 23.02.2002 S. 4, erteilen. Ein solches Visum ist räumlich auf das Bundesgebiet zu beschränken.
+
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR40194608","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
+
+**Visum aus besonders berücksichtigungswürdigen Gründen**
+§ 22a. Fremden, die sich rechtmäßig im Bundesgebiet aufhalten, kann vor Ablauf des rechtmäßigen Aufenthalts auf Antrag im Inland ein Visum aus besonders berücksichtigungswürdigen Gründen erteilt werden, wenn die Voraussetzungen gemäß § 21 Abs. 1 vorliegen und dies
+- 1. aus humanitären Gründen,
+- 2. aus Gründen des nationalen Interesses oder
+- 3. auf Grund internationaler Verpflichtungen
+notwendig ist.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40148980","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
@@ -364,10 +396,12 @@ und dadurch das Risiko der nachhaltigen und ernsthaften Gefährdung einer größ
 § 24. (1) Die Aufnahme
 - 1. einer bloß vorübergehenden selbständigen Erwerbstätigkeit (§ 2 Abs. 4 Z 16);
 - 2. einer bloß vorübergehenden unselbständigen Tätigkeit (§ 2 Abs. 4 Z 17) oder
-- 3. einer Tätigkeit, zu deren Ausübung eine Beschäftigungsbewilligung nach § 5 AuslBG Voraussetzung ist,
+- 3. einer Tätigkeit als Saisonier (§ 2 Abs. 4 Z 13), zu deren Ausübung eine Beschäftigungsbewilligung nach § 5 AuslBG Voraussetzung ist,
 im Bundesgebiet ist nur nach Erteilung eines Visums möglich. In diesem Fall ist dem Fremden, abhängig von der beabsichtigten Tätigkeitsdauer, ein Visum C oder ein Visum D zu erteilen, wenn im Fall der Anwendbarkeit des Ausländerbeschäftigungsgesetzes eine arbeitsmarktbehördliche Bewilligung oder Bescheinigung vorliegt und kein Visumversagungsgrund gegeben ist.
-(2) Abs. 1 findet auf Fremde, die zur visumfreien Einreise berechtigt sind, zur Aufnahme einer Tätigkeit gemäß Abs. 1 Z 3 keine Anwendung.
-(3) Abs. 1 findet auf Fremde während des Aufenthaltes zur Erbringung einer vorübergehenden Arbeitsleistung gemäß § 18 Abs. 12 AuslBG keine Anwendung, wenn sie die Voraussetzungen des Art. 21 SDÜ und die des § 18 Abs. 12 AuslBG erfüllen.
+(Anm.: Abs. 2 aufgehoben durch Art. 2 Z 39, BGBl. I Nr. 84/2017)
+(3) Abs. 1 findet auf Fremde während des Aufenthaltes zur Erbringung einer vorübergehenden Arbeitsleistung gemäß § 18 Abs. 12 oder 13 AuslBG keine Anwendung, wenn sie die Voraussetzungen des Art. 21 SDÜ und die des § 18 Abs. 12 oder 13 AuslBG erfüllen.
+(4) Abs. 1 findet ferner auf Fremde während des Aufenthaltes zur Erbringung einer vorübergehenden Arbeitsleistung gemäß § 18 Abs. 13 AuslBG keine Anwendung, wenn sie Inhaber eines Aufenthaltstitels für unternehmensintern transferierte Arbeitnehmer eines Mitgliedstaates gemäß ICT-Richtlinie sind, der das SDÜ nicht vollständig anwendet, und § 18 Abs. 13 AuslBG erfüllen.
+(5) Teilt die zuständige regionale Geschäftsstelle des Arbeitsmarktservice der örtlich zuständigen Landespolizeidirektion die erneute Beantragung einer Beschäftigungsbewilligung gemäß § 5 AuslBG auf Basis eines Visums C mit mehrjähriger Gültigkeitsdauer (Art. 24 Visakodex) mit, hat die Landespolizeidirektion unverzüglich zu prüfen, ob Annullierungs- oder Aufhebungsgründe oder eine Gegenstandslosigkeit des Visums vorliegen. Die zuständige regionale Geschäftsstelle des Arbeitsmarktservice ist über das Ergebnis der Prüfung und gegebenenfalls über die Annullierung, Aufhebung oder Gegenstandslosigkeit des Visums zu verständigen.
 
 ## § 24a
 <!-- {"label":"§ 24a","id":"NOR40148982","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
@@ -426,8 +460,10 @@ die eine Nichterteilung rechtfertigen würden (§ 21 Abs. 1).
 - 2. gegen den Fremden eine aufenthaltsbeendende Maßnahme gemäß dem 8. Hauptstück erlassen wird;
 - 3. der Fremde einen Antrag auf internationalen Schutz einbringt;
 - 4. ein Aufenthaltstitel gemäß dem NAG oder dem AsylG 2005 ausgestellt wird;
-- 5. der Fremde Österreicher, EWR-Bürger oder Schweizer Bürger wird.
+- 5. der Fremde Österreicher, EWR-Bürger oder Schweizer Bürger wird;
+- 6. eine Beschäftigungsbewilligung nach § 5 AuslBG des Fremden gemäß § 9 AuslBG rechtskräftig widerrufen wurde.
 (4) Wird das Visum D annulliert oder gegenstandslos, ist dies im Reisedokument kenntlich zu machen. Dazu ist jede Behörde ermächtigt, der ein Reisedokument anlässlich einer Amtshandlung nach diesem Bundesgesetz, dem BFA-VG, AsylG 2005 oder dem NAG vorliegt.
+(5) Abweichend von Abs. 3 sind Visa D für Saisoniers auf Grund des Abs. 3 Z 3 zu annullieren; diesfalls gelten Abs. 1 und 2 sinngemäß.
 
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR40171320","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
@@ -480,21 +516,15 @@ die eine Nichterteilung rechtfertigen würden (§ 21 Abs. 1).
 - 2. wenn sie auf Grund einer Aufenthaltsberechtigung oder einer Dokumentation des Aufenthaltsrechtes nach dem Niederlassungs- und Aufenthaltsgesetz zur Niederlassung oder zum Aufenthalt oder auf Grund einer Verordnung für Vertriebene zum Aufenthalt berechtigt sind;
 - 3. wenn sie Inhaber eines von einem Vertragsstaat ausgestellten Aufenthaltstitels sind bis zu drei Monaten (Artikel 21 SDÜ gilt), sofern sie während ihres Aufenthalts im Bundesgebiet keiner unerlaubten Erwerbstätigkeit nachgehen;
 - 4. solange ihnen ein Aufenthaltsrecht nach dem AsylG 2005 zukommt;
-(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 122/2009)
-- 6. wenn sie eine Beschäftigungsbewilligung nach dem Ausländerbeschäftigungsgesetz mit einer Gültigkeitsdauer bis zu sechs Monaten, eine Entsendebewilligung, eine EU-Entsendebestätigung, eine Anzeigebestätigung gemäß § 3 Abs. 5 AuslBG oder eine Anzeigebestätigung gemäß § 18 Abs. 3 AuslBG mit einer Gültigkeitsdauer bis zu sechs Monaten, innehaben oder
+- 5. bis zur Entscheidung über einen Verlängerungsantrag (§ 2 Abs. 4 Z 17a), solange der Aufenthalt als Saisonier in den vergangenen zwölf Monaten insgesamt die Dauer von neun Monaten nicht überschreitet;
+(Anm.: Z 6 aufgehoben durch Art. 2 Z 47, BGBl. I Nr. 84/2017)
 - 7. soweit sich dies aus anderen bundesgesetzlichen Vorschriften ergibt.
 (1a) Liegt kein Fall des Abs. 1 vor, halten sich Fremde nicht rechtmäßig im Bundesgebiet auf; dies insbesondere, wenn sie
 - 1. auf Grund eines Rückübernahmeabkommens (§ 19 Abs. 4) oder internationaler Gepflogenheiten rückgenommen werden mussten,
 - 2. auf Grund einer Durchbeförderungserklärung, sonstiger zwischenstaatlicher Abkommen oder auf Ersuchen eines Mitgliedstaates der Europäischen Union um Durchbeförderung (§ 45b Abs. 1) oder auf Grund einer Durchlieferungsbewilligung gemäß § 47 ARHG oder § 35 des Bundesgesetzes über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union (EU-JZG), BGBl. I Nr. 36/2004, eingereist sind,
 - 3. geduldet sind (§ 46a) oder
 - 4. eine Frist für die freiwillige Ausreise gemäß § 55 erhalten haben.
-(2) Beabsichtigt ein Arbeitgeber einen Fremden, der zur visumfreien Einreise berechtigt ist und dem kein unionsrechtliches Aufenthaltsrecht zukommt, gemäß § 5 AuslBG zu beschäftigen, so ist ihm auf Antrag mit Zustimmung des Fremden eine Unbedenklichkeitsbescheinigung auszustellen, wenn keine fremdenpolizeilichen Einwände gegen den Aufenthalt des Fremden bestehen. Die Unbedenklichkeitsbescheinigung ist vier Wochen gültig. Im Fall der Versagung der Ausstellung der Unbedenklichkeitsbescheinigung ist gemäß § 57 AVG vorzugehen.
-(3) Fremdenpolizeiliche Einwände im Sinne des Abs. 2 liegen vor, wenn
-- 1. gegen ihn eine aufrechte Rückkehrentscheidung gemäß § 52 besteht;
-- 2. ein Vertragsstaat einen Zurückweisungsgrund mitgeteilt hat;
-(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 87/2012)
-- 4. der Aufenthalt des Fremden die öffentliche Ordnung oder Sicherheit gefährden würde oder
-- 5. er in den letzten zwölf Monaten wegen Umgehung der Grenzkontrolle oder nicht rechtmäßiger Einreise in das Bundesgebiet rechtskräftig bestraft wurde.
+(Anm.: Abs. 2 und 3 aufgehoben durch Art. 2 Z 48, BGBl. I Nr. 84/2017)
 (4) Kinder, die nicht die österreichische Staatsbürgerschaft besitzen, halten sich während der ersten sechs Lebensmonate rechtmäßig im Bundesgebiet auf, sofern die Mutter oder ein anderer Fremder, dem Pflege und Erziehung des Kindes zukommt, rechtmäßig im Bundesgebiet niedergelassen ist; dies gilt, solange der Betreffende rechtmäßig niedergelassen bleibt, bei Ableitung vom Vater überdies nur, wenn diesem das Recht zur Pflege und Erziehung allein zukommt. Außerdem sind solche Kinder während der ersten sechs Lebensmonate rechtmäßig aufhältig, sofern und solange deren Pflege und Erziehung einem österreichischen Staatsbürger mit Hauptwohnsitz im Bundesgebiet allein zukommt.
 
 ## § 32
@@ -1294,7 +1324,7 @@ Entzogene Identitätskarten sind dem Bundesamt unverzüglich vorzulegen. Sie ste
 <!-- {"label":"§ 106","id":"NOR40194632","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Mitwirkungspflichten**
-§ 106. Die Behörden des Bundes, der Länder und Gemeinden, die Geschäftsstellen des Arbeitsmarktservice sowie die Träger der Sozialversicherung, die rechtmäßig über Daten verfügen, sind ermächtigt und auf Anfrage verpflichtet, diese Daten der Landespolizeidirektion zu übermitteln, sofern diese die Daten zur Durchführung einer Maßnahme nach dem 5. oder 6. Hauptstück benötigt. Eine Verweigerung der Auskunft ist nicht zulässig. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
+§ 106. Die Behörden des Bundes, der Länder und Gemeinden, die Geschäftsstellen des Arbeitsmarktservice sowie die Träger der Sozialversicherung, die rechtmäßig über Daten verfügen, sind ermächtigt und auf Anfrage verpflichtet, diese Daten der Landespolizeidirektion zu übermitteln, sofern diese die Daten zur Durchführung einer Maßnahme nach dem 4., 5. oder 6. Hauptstück benötigt. Eine Verweigerung der Auskunft ist nicht zulässig. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
 
 ## § 107
 <!-- {"label":"§ 107","id":"NOR40141288","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
@@ -1503,7 +1533,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 25
 <!-- {"label":"§ 124","id":"NOR40194636","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
 
 **Verweisungen**
-§ 124. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden. Verweise auf andere Rechtsnormen beziehen sich auf die Rechtsnorm zum Zeitpunkt der Kundmachung des Verweises nach diesem Bundesgesetz.
+§ 124. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden. Verweise auf andere Rechtsnormen beziehen sich auf die Rechtsnorm zum Zeitpunkt der Kundmachung des Verweises nach diesem Bundesgesetz. Soweit in diesem Bundesgesetz auf die AuslBVO verwiesen wird, bezieht sich dies auf die Rechtsnorm zum Zeitpunkt des Inkrafttretens des Verweises nach diesem Bundesgesetz.
 (2) Soweit in anderen Bundesgesetzen auf Bestimmungen des Fremdengesetzes 1997 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 125
