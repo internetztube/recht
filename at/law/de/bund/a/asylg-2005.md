@@ -650,22 +650,22 @@ Gegen den Entzug ist ein Rechtsmittel nicht zulässig.
 (5) Die Bestimmungen des 7. Hauptstückes gelten nicht für begünstigte Drittstaatsangehörige.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40141098","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 55","id":"NOR40193310","since":"2017-10-01","amended_by":"BGBl. I Nr. 68/2017"} -->
 
 **Aufenthaltstitel aus Gründen des Art. 8 EMRK**
 § 55. (1) Im Bundesgebiet aufhältigen Drittstaatsangehörigen ist von Amts wegen oder auf begründeten Antrag eine „Aufenthaltsberechtigung plus“ zu erteilen, wenn
 - 1. dies gemäß § 9 Abs. 2 BFA-VG zur Aufrechterhaltung des Privat- und Familienlebens im Sinne des Art. 8 EMRK geboten ist und
-- 2. der Drittstaatsangehörige das Modul 1 der Integrationsvereinbarung gemäß § 14a NAG erfüllt hat oder zum Entscheidungszeitpunkt eine erlaubte Erwerbstätigkeit ausübt, mit deren Einkommen die monatliche Geringfügigkeitsgrenze (§ 5 Abs. 2 Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. I Nr. 189/1955) erreicht wird.
+- 2. der Drittstaatsangehörige das Modul 1 der Integrationsvereinbarung gemäß § 9 Integrationsgesetz (IntG), BGBl. I Nr. 68/2017, erfüllt hat oder zum Entscheidungszeitpunkt eine erlaubte Erwerbstätigkeit ausübt, mit deren Einkommen die monatliche Geringfügigkeitsgrenze (§ 5 Abs. 2 Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. I Nr. 189/1955) erreicht wird.
 (2) Liegt nur die Voraussetzung des Abs. 1 Z 1 vor, ist eine „Aufenthaltsberechtigung“ zu erteilen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40141099","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 56","id":"NOR40193311","since":"2017-10-01","amended_by":"BGBl. I Nr. 68/2017"} -->
 
 **Aufenthaltstitel in besonders berücksichtigungswürdigen Fällen**
 § 56. (1) Im Bundesgebiet aufhältigen Drittstaatsangehörigen kann in besonders berücksichtigungswürdigen Fällen auf begründeten Antrag, auch wenn er sich in einem Verfahren zur Erlassung einer aufenthaltsbeendenden Maßnahme vor dem Bundesamt befindet, eine „Aufenthaltsberechtigung plus“ erteilt werden, wenn der Drittstaatsangehörige jedenfalls
 - 1. zum Zeitpunkt der Antragstellung nachweislich seit fünf Jahren durchgängig im Bundesgebiet aufhältig ist,
 - 2. davon mindestens die Hälfte, jedenfalls aber drei Jahre, seines festgestellten durchgängigen Aufenthaltes im Bundesgebiet rechtmäßig aufhältig gewesen ist und
-- 3. das Modul 1 der Integrationsvereinbarung gemäß § 14a NAG erfüllt hat oder zum Entscheidungszeitpunkt eine erlaubte Erwerbstätigkeit ausübt, mit deren Einkommen die monatliche Geringfügigkeitsgrenze (§ 5 Abs. 2 ASVG) erreicht wird.
+- 3. das Modul 1 der Integrationsvereinbarung gemäß § 9 IntG erfüllt hat oder zum Entscheidungszeitpunkt eine erlaubte Erwerbstätigkeit ausübt, mit deren Einkommen die monatliche Geringfügigkeitsgrenze (§ 5 Abs. 2 ASVG) erreicht wird.
 (2) Liegen nur die Voraussetzungen des Abs. 1 Z 1 und 2 vor, ist eine „Aufenthaltsberechtigung“ zu erteilen.
 (3) Die Behörde hat den Grad der Integration des Drittstaatsangehörigen, insbesondere die Selbsterhaltungsfähigkeit, die schulische und berufliche Ausbildung, die Beschäftigung und die Kenntnisse der deutschen Sprache zu berücksichtigen. Der Nachweis einer oder mehrerer Voraussetzungen des § 60 Abs. 2 Z 1 bis 3 kann auch durch Vorlage einer einzigen Patenschaftserklärung (§ 2 Abs. 1 Z 26) erbracht werden. Treten mehrere Personen als Verpflichtete in einer Erklärung auf, dann haftet jeder von ihnen für den vollen Haftungsbetrag zur ungeteilten Hand.
 
@@ -716,7 +716,7 @@ soweit dieses Bundesgesetz nicht anderes bestimmt. Dies gilt auch im Falle des g
 - 2. die Erteilung eines Aufenthaltstitels gemäß § 56 wahrscheinlich ist, wofür die Voraussetzungen des § 56 Abs. 1 Z 1, 2 und 3 jedenfalls vorzuliegen haben.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40171186","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 59","id":"NOR40193312","since":"2017-10-01","amended_by":"BGBl. I Nr. 68/2017"} -->
 
 **Verlängerungsverfahren des Aufenthaltstitels „Aufenthaltsberechtigung besonderer Schutz“**
 § 59. (1) Anträge auf Verlängerung eines Aufenthaltstitels gemäß § 57 sind vor Ablauf der Gültigkeitsdauer des Aufenthaltstitels, frühestens jedoch drei Monate vor diesem Zeitpunkt, beim Bundesamt einzubringen. Danach gelten Anträge als Erstanträge. Nach Stellung eines Verlängerungsantrages ist der Antragsteller, unbeschadet der Bestimmung nach dem FPG, bis zur rechtskräftigen Entscheidung über den Antrag weiterhin rechtmäßig im Bundesgebiet aufhältig. Über die rechtzeitige Antragstellung kann dem Drittstaatsangehörigen auf begründeten Antrag eine einmalige Bestätigung im Reisedokument angebracht werden, die keine längere Gültigkeitsdauer als drei Monate aufweisen darf. Diese Bestätigung berechtigt zur visumfreien Einreise in das Bundesgebiet. Der Bundesminister für Inneres ist ermächtigt, Form und Inhalt der Bestätigung durch Verordnung zu regeln.
@@ -727,7 +727,7 @@ soweit dieses Bundesgesetz nicht anderes bestimmt. Dies gilt auch im Falle des g
 Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels und der Stellung des Antrages, der die Voraussetzungen der Z 1 und 2 erfüllt, gilt nach Maßgabe des bisher innegehabten Aufenthaltstitels als rechtmäßiger und ununterbrochener Aufenthalt.
 (4) Das Bundesamt hat der örtlich zuständigen Behörde nach dem NAG unverzüglich mitzuteilen, dass
 - 1. die Voraussetzung des § 57 weiterhin vorliegen,
-- 2. der Antragsteller das Modul 1 der Integrationsvereinbarung gemäß § 14a NAG erfüllt hat, und
+- 2. der Antragsteller das Modul 1 der Integrationsvereinbarung gemäß § 9 IntG erfüllt hat, und
 - 3. die Voraussetzungen des § 60 Abs. 2 Z 1 bis 4 erfüllt sind.
 Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Aufenthaltstitel gemäß § 57 zu erteilen. Die Entscheidung über den Antrag auf Verlängerung des Aufenthaltstitels nach Abs. 1 ist unverzüglich, längstens jedoch binnen 4 Monaten ab Einbringung des Antrages zu treffen.
 (5) Im Falle einer Mitteilung gemäß Abs. 4 ist der Ablauf der Frist gemäß Abs. 4 letzter Satz gehemmt. Das Bundesamt hat den Antragsteller von der Mitteilung in Kenntnis zu setzen. Mit Ausfolgung des Aufenthaltstitels gemäß § 41a Abs. 3 NAG ist das Verlängerungsverfahren formlos einzustellen.
