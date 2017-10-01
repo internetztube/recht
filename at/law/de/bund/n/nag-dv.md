@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Aufenthaltstitel (§ 8 Abs. 1 NAG) werden als Karte entsprechend der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EG) Nr. 380/2008, ABl. Nr. L 115 vom 29.4.2008 S. 1, erteilt und sind nach dem Muster der Anlage A auszustellen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40196793","since":"2017-08-30","amended_by":"BGBl. II Nr. 231/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40196728","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
 
 **Aufenthaltstitel**
 § 2. (1) Ein Aufenthaltstitel zur Niederlassung kann erteilt werden als:
@@ -57,11 +57,11 @@ language_status: "official"
 abgeleitet wird, ist neben dem Hinweis auf den Aufenthaltszweck des Zusammenführenden auch eine Information über den Zugang zum Arbeitsmarkt beizufügen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40129628","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
+<!-- {"label":"§ 2a","id":"NOR40196729","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
 
 **Lichtbild**
 § 2a. (1) Das Lichtbild muss farbig sein und den Anforderungen der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EG) Nr. 380/2008, ABl. Nr. L 115 vom 29.4.2008 S. 1, insbesondere den geforderten Aufnahmemodalitäten und Qualitätsmerkmalen, entsprechen.
-(2) Das Lichtbild darf nicht älter als sechs Monate sein und muss den Antragsteller zweifelsfrei erkennen lassen. Es ist in der Größe von 45 Millimeter x 35 Millimeter im Hochformat abzugeben. Für das Lichtbild darf nur glattes und glänzendes Papier ohne Oberflächenstruktur verwendet werden. Das Lichtbild darf keine Beschädigung, Verunreinigungen oder unnatürliche Farben aufweisen.
+(2) Das Lichtbild darf zum Entscheidungszeitpunkt nicht älter als sechs Monate sein und muss den Antragsteller zweifelsfrei erkennen lassen. Es ist in der Größe von 45 Millimeter x 35 Millimeter im Hochformat abzugeben. Für das Lichtbild darf nur glattes und glänzendes Papier ohne Oberflächenstruktur verwendet werden. Das Lichtbild darf keine Beschädigung, Verunreinigungen oder unnatürliche Farben aufweisen.
 (3) Das Lichtbild darf ausschließlich die Person des Antragstellers zeigen, weitere Personen oder Gegenstände im Lichtbild sind unzulässig. Der Hintergrund muss einfärbig hell sein und darf keine Muster aufweisen.
 (4) Der Kopf der Person soll etwa zwei Drittel des Bildes einnehmen. Der Augenabstand muss zumindest 8 Millimeter betragen. Das Lichtbild muss die Person in einer Frontalaufnahme, mit unverdeckten Augen und neutralem Gesichtsausdruck zeigen, die Hauttöne sind möglichst natürlich wiederzugeben. Eine Darstellung der Person mit geneigtem oder gedrehtem Kopf ist unzulässig. Das Tragen von Kopfbedeckungen ist nur aus medizinischen oder religiösen Gründen zulässig.
 (5) Das Gesicht muss gleichmäßig ausgeleuchtet und in allen Bereichen scharf abgebildet, kontrastreich und klar sein. Schattenbildung im Gesicht und Reflexionen sind zu vermeiden. Bei Brillenträgern müssen die Augen klar und deutlich erkennbar sein.
@@ -112,7 +112,7 @@ abgeleitet wird, ist neben dem Hinweis auf den Aufenthaltszweck des Zusammenfüh
 (4) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40160270","since":"2014-01-01","amended_by":"BGBl. II Nr. 481/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40196730","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
 
 **Urkunden und Nachweise für alle Aufenthaltstitel**
 § 7. (1) Dem Antrag auf Ausstellung eines Aufenthaltstitels (§ 1) sind – unbeschadet weiterer Urkunden und Nachweise nach den §§ 8 und 9 – folgende Urkunden und Nachweise anzuschließen:
@@ -123,47 +123,52 @@ abgeleitet wird, ist neben dem Hinweis auf den Aufenthaltszweck des Zusammenfüh
 - 5. Nachweis des Rechtsanspruchs auf eine ortsübliche Unterkunft, insbesondere Miet- oder Untermietverträge, bestandrechtliche Vorverträge oder Eigentumsnachweise;
 - 6. Nachweis über einen in Österreich leistungspflichtigen und alle Risken abdeckenden Krankenversicherungsschutz, insbesondere durch eine entsprechende Versicherungspolizze, sofern kein Fall der gesetzlichen Pflichtversicherung bestehen wird oder besteht (§ 11 Abs. 2 Z 3 NAG);
 - 7. Nachweis des gesicherten Lebensunterhalts, insbesondere Lohnzettel, Lohnbestätigungen, Dienstverträge, arbeitsrechtliche Vorverträge, Bestätigungen über Pensions-, Renten- oder sonstige Versicherungsleistungen, Nachweise über das Investitionskapital, Nachweis eigenen Vermögens in ausreichender Höhe oder in den bundesgesetzlich vorgesehenen Fällen eine Haftungserklärung.
-(2) Beruft sich der Antragsteller betreffend Abs. 1 Z 5, 6 oder 7 auf Leistungen oder die Leistungsfähigkeit eines verpflichteten Dritten, so ist darüber jeweils ein Nachweis anzuschließen.
-(3) Im Fall des erstmaligen Antrags eines Kindes nach § 23 Abs. 4 NAG binnen sechs Monaten nach der Geburt (§ 21 Abs. 2 Z 4 NAG) entfällt, sofern das Kind noch nicht über ein gültiges Reisedokument verfügt (§ 2 Abs. 1 Z 2 und 3 NAG), das Erfordernis der Vorlage des gültigen Reisedokuments (Abs. 1 Z 1).
+(2) Beruft sich der Antragsteller betreffend Abs. 1 Z 5 oder 7 auf Leistungen oder die Leistungsfähigkeit eines verpflichteten Dritten, so ist darüber jeweils ein Nachweis anzuschließen.
+(3) Im Fall des erstmaligen Antrags eines Kindes binnen sechs Monaten nach der Geburt (§ 21 Abs. 2 Z 4 NAG) entfällt, sofern das Kind noch nicht über ein gültiges Reisedokument verfügt (§ 2 Abs. 1 Z 2 und 3 NAG), das Erfordernis der Vorlage des gültigen Reisedokuments (Abs. 1 Z 1).
 (4) Im Fall eines Verlängerungsantrages auf Ausstellung eines weiteren Aufenthaltstitels „Daueraufenthalt – EU“ entfällt das Erfordernis der Vorlage der Urkunden und Nachweise gemäß Abs. 1 Z 4 bis 7.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40160271","since":"2014-01-01","amended_by":"BGBl. II Nr. 481/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40196731","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
 
 **Weitere Urkunden und Nachweise für Aufenthaltsbewilligungen**
-§ 8. Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung einer Aufenthaltsbewilligung weitere Urkunden und Nachweise anzuschließen:
-- 1. für eine „Aufenthaltsbewilligung – Rotationsarbeitskraft“:
-Sicherungsbescheinigung oder Beschäftigungsbewilligung als Rotationsarbeitskraft oder Nachweis, dass ein Fall des § 18 Abs. 3 Z 2 Ausländerbeschäftigungsgesetz (AuslBG), BGBl. Nr. 218/1975 idF BGBl. I Nr. 135/2009 vorliegt;
-- 2. für eine „Aufenthaltsbewilligung – Betriebsentsandter“:
-Sicherungsbescheinigung oder Beschäftigungsbewilligung als Betriebsentsandter;
-- 3. für eine „Aufenthaltsbewilligung – Selbständiger“:
-schriftlicher Werkvertrag über die Leistung einer bestimmten selbständigen Tätigkeit, die länger als sechs Monate bestehen wird;
-- 4. für eine „Aufenthaltsbewilligung – Künstler“:
-  - a) im Fall einer unselbständigen künstlerischen Tätigkeit:
-Arbeitgebererklärung nach dem Ausländerbeschäftigungsgesetz;
-  - b) im Fall einer selbständigen künstlerischen Tätigkeit: der dieser Tätigkeit zugrunde liegende schriftliche Vertrag;
-  - c) Nachweis über die künstlerische Ausbildung oder Beschreibung der bisherigen künstlerischen Tätigkeit;
-- 5. für eine „Aufenthaltsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“:
+§ 8. Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung einer Aufenthaltsbewilligung folgende weitere Urkunden und Nachweise anzuschließen:
+- 1. für eine Aufenthaltsbewilligung „Unternehmensintern transferierte Arbeitnehmer („ICT“)“:
+  - a) Arbeitsvertrag und erforderlichenfalls Abordnungsschreiben des Arbeitgebers inklusive Erklärung, dass der Drittstaatsangehörige nach Beendigung seines unternehmensinternen Transfers in eine Niederlassung zurückkehren kann, die dem gleichen Unternehmen oder der gleichen Unternehmensgruppe angehört und in einem Drittstaat ansässig ist;
+  - b) Nachweis über ausreichende Vorbeschäftigungszeiten im Unternehmen oder der Unternehmensgruppe gemäß § 18a Abs. 1 Z 1 Ausländerbeschäftigungsgesetz (AuslBG);
+  - c) für Trainees ein Traineevertrag sowie der Nachweis eines Hochschulabschlusses;
+  - d) für Spezialisten der Nachweis der erforderlichen beruflichen Qualifikation und Erfahrung durch Nachweis des Abschlusses einer Hochschule, Fachhochschule oder sonstiger fachlich besonders anerkannten Ausbildung sowie Dienstzeugnis und Arbeitsbestätigung;
+  - e) für Führungskräfte der Nachweis der Leitungsfunktion durch den Arbeitsvertrag;
+  - f) gegebenenfalls Nachweis über die Zulassung zu einem in Österreich reglementierten Beruf;
+  - g) Firmenbuchauszug, der darlegt, dass der Arbeitgeber oder die aufnehmende Niederlassung eine echte Geschäftstätigkeit ausübt und sich nicht in Insolvenz befindet;
+- 2. für eine Aufenthaltsbewilligung „Mobiler unternehmensintern transferierter Arbeitnehmer („mobile ICT“)“:
+  - a) gültiger Aufenthaltstitel „ICT“ eines anderen Mitgliedstaats;
+  - b) Arbeitsvertrag und erforderlichenfalls Abordnungsschreiben des Arbeitgebers inklusive Erklärung, dass der Drittstaatsangehörige nach Beendigung seines unternehmensinternen Transfers in eine Niederlassung zurückkehren kann, die dem gleichen Unternehmen oder der gleichen Unternehmensgruppe angehört und in einem Drittstaat ansässig ist;
+  - c) für Trainees ein Traineevertrag;
+  - d) für Spezialisten der Nachweis der Funktion als Spezialist durch den Arbeitsvertrag;
+  - e) für Führungskräfte der Nachweis der Leitungsfunktion durch den Arbeitsvertrag;
+  - f) gegebenenfalls Nachweis über die Zulassung zu einem in Österreich reglementierten Beruf;
+  - g) Firmenbuchauszug, der darlegt, dass der Arbeitgeber oder die aufnehmende Niederlassung eine echte Geschäftstätigkeit ausübt und sich nicht in Insolvenz befindet;
+- 3. für eine Aufenthaltsbewilligung „Betriebsentsandter“: Sicherungsbescheinigung oder Beschäftigungsbewilligung als Betriebsentsandter oder Nachweis, dass ein Fall des § 18 Abs. 3 Z 2 oder 3, Abs. 3a oder Abs. 12 AuslBG vorliegt;
+- 4. für eine Aufenthaltsbewilligung„Selbständiger“: schriftlicher Werkvertrag über die Leistung einer bestimmten selbständigen Tätigkeit, die länger als sechs Monate bestehen wird;
+- 5. für eine Aufenthaltsbewilligung„Sonderfälle unselbständiger Erwerbstätigkeit“:
   - a) der dieser Tätigkeit zugrunde liegende Dienstvertrag;
   - b) erforderlichenfalls die Anzeigebestätigung des Arbeitsmarktservice nach dem Ausländerbeschäftigungsgesetz;
-- 6. für eine „Aufenthaltsbewilligung – Schüler“:
+- 6. für eine Aufenthaltsbewilligung„Schüler“:
   - a) schriftliche Bestätigung der Schule oder der nichtschulischen Bildungseinrichtung über die Aufnahme des Schülers, sofern der Schüler nicht eine Pflichtschule besucht;
   - b) bei minderjährigen Schülern ein Nachweis über die Pflege und Erziehung des Schülers durch eine volljährige, in Österreich wohnhafte natürliche Person;
   - c) im Fall eines Verlängerungsantrages ein schriftlicher Nachweis der Schule oder der nichtschulischen Bildungseinrichtung über den Schulerfolg im vorangegangenen Schuljahr und in den Fällen des § 63 Abs. 1 Z 5 NAG darüber hinaus über die Aufnahme als ordentlicher Schüler;
-- 7. für eine „Aufenthaltsbewilligung – Studierender“:
+- 7. für eine Aufenthaltsbewilligung„Studierender“:
   - a) Aufnahmebestätigung der Universität, der Fachhochschule, der akkreditierten Privatuniversität, der Pädagogischen Hochschule, der anerkannten privaten Pädagogischen Hochschule, des anerkannten privaten Studienganges oder des anerkannten privaten Hochschullehrganges;
-  - b) im Fall eines Verlängerungsantrages ein schriftlicher Nachweis der Universität, der Fachhochschule, der akkreditierten Privatuniversität, der Pädagogischen Hochschule, der anerkannten privaten Pädagogischen Hochschule, des anerkannten privaten Studienganges oder des anerkannten privaten Hochschullehrganges über den Studienerfolg im vorangegangenen Studienjahr, insbesondere ein Studienerfolgsnachweis gemäß § 75 Abs. 6 des Universitätsgesetzes 2002 (UG), BGBl. I Nr. 120 idF BGBl. I Nr. 13/2011 sowie ein aktuelles Studienblatt und eine Studienbestätigung gemäß § 62 Abs. 4 UG;
-- 8. für eine „Aufenthaltsbewilligung – Sozialdienstleistender“:
+  - b) im Fall eines Verlängerungsantrages ein schriftlicher Nachweis der Universität, der Fachhochschule, der akkreditierten Privatuniversität, der Pädagogischen Hochschule, der anerkannten privaten Pädagogischen Hochschule, des anerkannten privaten Studienganges oder des anerkannten privaten Hochschullehrganges über den Studienerfolg im vorangegangenen Studienjahr, insbesondere ein Studienerfolgsnachweis gemäß § 75 Abs. 6 des Universitätsgesetzes 2002 (UG), BGBl. I Nr. 120 idF BGBl. I Nr. 131/2015 sowie ein aktuelles Studienblatt und eine Studienbestätigung gemäß § 62 Abs. 4 UG;
+  - c) im Fall eines Verlängerungsantrages nach § 64 Abs. 4 NAG ein schriftlicher Nachweis über den erfolgreichen Abschluss eines Studiums gemäß § 64 Abs. 1 Z 2 NAG;
+- 8. für eine Aufenthaltsbewilligung„Sozialdienstleistender“:
   - a) schriftliche Erklärung der Organisation über ihre Überparteilichkeit und Gemeinnützigkeit;
-  - b) schriftliche Erklärung des Antragstellers, dass der zu erbringende Dienst nicht dem Ausländerbeschäftigungsgesetz unterliegt und bei einer überparteilichen und gemeinnützigen Organisation erbracht wird, die selbst keine Erwerbszwecke verfolgt;
+  - b) schriftliche Erklärung des Antragstellers, dass der zu erbringende Dienst nicht dem AuslBG unterliegt und bei einer überparteilichen und gemeinnützigen Organisation erbracht wird, die selbst keine Erwerbszwecke verfolgt;
   - c) Beschreibung der vom Antragsteller zu erbringenden Tätigkeit;
   - d) Haftungserklärung der Organisation.
-- 9. für eine „Aufenthaltsbewilligung – Forscher“:
-Aufnahmevereinbarung der zertifizierten Forschungseinrichtung.
-(Anm.: Z 10 aufgehoben durch BGBl. II Nr. 481/2013)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40160272","since":"2014-01-01","amended_by":"BGBl. II Nr. 481/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40196732","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
 
 **Weitere Urkunden und Nachweise für Aufenthaltstitel gemäß § 8 Abs. 1 Z 1 bis 3 NAG**
 § 9. (1) Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels „Rot-Weiß-Rot – Karte“ gemäß §§ 41 Abs. 1 oder 49 Abs. 2 NAG folgende weitere Urkunden und Nachweise anzuschließen, sofern diese nicht bereits vor der Erteilung eines Visums gemäß § 24a Abs. 2 FPG eingereicht wurden:
@@ -204,27 +209,46 @@ Aufnahmevereinbarung der zertifizierten Forschungseinrichtung.
   - a) Dienstzeugnis und
   - b) Arbeitsbestätigung;
 - 8. Arbeitgebererklärung nach dem Ausländerbeschäftigungsgesetz.
-Diese Bestimmung gilt auch für Fälle des § 49 Abs. 2 NAG, sofern gemäß § 49 Abs. 2 Z 3 NAG eine schriftliche Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservices gemäß § 20d Z 2 oder 3 AuslBG vorliegt.
+Diese Bestimmung gilt auch für Fälle des § 49 Abs. 2 NAG, sofern gemäß § 49 Abs. 2 Z 3 NAG eine schriftliche Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservices gemäß § 20d Abs. 1 Z 2 oder 3 AuslBG vorliegt.
 (3) Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels „Rot-Weiß-Rot – Karte“ gemäß § 41 Abs. 2 Z 3 NAG folgende weitere Urkunden und Nachweise anzuschließen:
-- 1. zum Nachweis eines Studiums in Österreich (zweiter Studienabschnitt oder Hälfte der ECTS-Anrechnungspunkte) das entsprechende Studienbuch und die entsprechenden Prüfungszeugnisse;
-- 2. zum Nachweis eines Diplomstudiums oder Bachelor- und Masterstudiums in Österreich eine Urkunde über den erfolgreichen Abschluss dieses Studiums;
+- 1. zum Nachweis eines Studiums in Österreich (zweiter Studienabschnitt) das entsprechende Studienbuch und die entsprechenden Prüfungszeugnisse;
+- 2. zum Nachweis eines Diplom-, Bachelor,- Master- oder (PhD-)Doktoratsstudiums in Österreich eine Urkunde über den erfolgreichen Abschluss dieses Studiums;
 - 3. Arbeitgebererklärung nach dem Ausländerbeschäftigungsgesetz.
-Diese Bestimmung gilt auch für Fälle des § 49 Abs. 2 NAG, sofern gemäß § 49 Abs. 2 Z 3 NAG eine schriftliche Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservices gemäß § 20d Z 4 AuslBG vorliegt.
+Diese Bestimmung gilt auch für Fälle des § 49 Abs. 2 NAG, sofern gemäß § 49 Abs. 2 Z 3 NAG eine schriftliche Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservices gemäß § 20d Abs. 1 Z 4 AuslBG vorliegt.
 (4) Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels „Rot-Weiß-Rot – Karte“ gemäß § 41 Abs. 2 Z 4 NAG folgende weitere Urkunden und Nachweise anzuschließen:
-- 1. Nachweis des Transfers von Investitionskapital oder der Schaffung und Sicherung von Arbeitsplätzen;
+- 1. Nachweis des Transfers von Investitionskapital oder der Schaffung oder Sicherung von Arbeitsplätzen;
 - 2. Beschreibung und Ziele der beabsichtigten unternehmerischen Tätigkeit („Businessplan“).
-(5) Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels „Blaue Karte EU“ gemäß § 42 oder § 50a Abs. 1 NAG folgende weitere Urkunden und Nachweise anzuschließen:
+(5) Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels „Rot-Weiß-Rot – Karte“ gemäß § 41 Abs. 2 Z 5 NAG folgende weitere Urkunden und Nachweise anzuschließen:
+- 1. zum Nachweis einer abgeschlossenen Berufsausbildung ein entsprechendes Zeugnis oder Diplom;
+- 2. zum Nachweis spezieller Kenntnisse und Fertigkeiten:
+  - a) Dienst- oder Ausbildungszeugnis und
+  - b) Arbeitsbestätigung;
+- 3. zum Nachweis eines Studienabschlusses an einer tertiären Bildungseinrichtung mit zumindest dreijähriger Mindestdauer:
+  - a) Urkunde über den erfolgreichen Abschluss des Studiums und
+  - b) Nachweis über den Status der Universität oder sonstigen tertiären Bildungseinrichtung;
+- 4. zum Nachweis eines Diplom-, Bachelor-, Master- oder Doktoratsstudiums oder einer Berufsausbildung in Österreich:
+  - a) Urkunde über den erfolgreichen Abschluss des Studiums oder
+  - b) Lehrabschlusszeugnis;
+- 5. zum Nachweis von Berufserfahrung:
+  - a) Dienstzeugnis und
+  - b) Arbeitsbestätigung;
+- 6. zum Nachweis von Kenntnissen der deutschen oder englischen Sprache ein diese Kenntnisse bestätigendes international anerkanntes Sprachdiplom oder Kurszeugnis;
+- 7. der Nachweis von Investitionskapital einschließlich des verfügbaren Eigenkapitals;
+- 8. zum Nachweis für die Aufnahme in ein Gründerzentrum oder Förderung durch eine Start-up-Förderstelle in Österreich ein Vertrag mit der entsprechenden Einrichtung;
+- 9. ein Businessplan und Dokumente zum Nachweis für die Innovation betreffend die Produkte, Dienstleistungen, Verfahren oder Technologien;
+- 10. zum Nachweis des wesentlichen Einflusses auf die Geschäftsordnung des geplanten Unternehmens der Gesellschaftsvertrag des Unternehmens, es sei denn, es handelt sich um ein Ein-Personen-Unternehmen.
+(6) Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels „Blaue Karte EU“ gemäß § 42 oder § 50a Abs. 1 NAG folgende weitere Urkunden und Nachweise anzuschließen:
 - 1. zum Nachweis eines Studienabschlusses an einer tertiären Bildungseinrichtung mit dreijähriger Mindestdauer:
   - a) Urkunde über den erfolgreichen Abschluss des Studiums;
   - b) Nachweis über den Status der Universität oder sonstigen tertiären Bildungseinrichtung;
 - 2. Arbeitgebererklärung nach dem Ausländerbeschäftigungsgesetz.
-(6) Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels „Rot-Weiß-Rot – Karte plus“ gemäß § 41a Abs. 10 NAG ein Nachweis, dass sich der Minderjährige auf Grund eines Gerichtsbeschlusses, kraft Gesetzes oder einer Vereinbarung nicht bloß vorübergehend in der Obhut von Pflegeeltern oder des Jugendwohlfahrtsträgers befindet, anzuschließen.
+(7) Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels „Rot-Weiß-Rot – Karte plus“ gemäß § 41a Abs. 10 NAG ein Nachweis, dass sich der Minderjährige auf Grund eines Gerichtsbeschlusses, kraft Gesetzes oder einer Vereinbarung nicht bloß vorübergehend in der Obhut von Pflegeeltern oder des Jugendwohlfahrtsträgers befindet, anzuschließen.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40129630","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
+<!-- {"label":"§ 9a","id":"NOR40196733","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
 
-**Weitere Urkunden und Nachweise für Aufenthaltstitel gemäß § 8 Abs. 1 Z 4 bis 6 NAG**
-§ 9a. Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels gemäß § 8 Abs. 1 Z 4 bis 6 NAG folgende weitere Urkunden und Nachweise anzuschließen:
+**Weitere Urkunden und Nachweise für Aufenthaltstitel gemäß § 8 Abs. 1 Z 4 bis 6 und 9 bis 11 NAG**
+§ 9a. Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels gemäß § 8 Abs. 1 Z 4 bis 6 und 9 bis 11 NAG folgende weitere Urkunden und Nachweise anzuschließen:
 - 1. für eine „Niederlassungsbewilligung – ausgenommen Erwerbstätigkeit“ im Fall des § 44 Abs. 2 NAG:
   - a) Nachweis über die frühere Eigenschaft als Träger von Privilegien und Immunitäten nach § 95 FPG;
   - b) Nachweis über die Versetzung in den Ruhestand;
@@ -238,20 +262,26 @@ Diese Bestimmung gilt auch für Fälle des § 49 Abs. 2 NAG, sofern gemäß § 4
   - d) im Fall des § 47 Abs. 3 Z 3 lit. a NAG: Nachweis über die Art und den Umfang sowie den Zeitraum des bereits geleisteten Unterhalts;
   - e) im Fall des § 47 Abs. 3 Z 3 lit. b NAG: Nachweis über die häusliche Gemeinschaft im Herkunftsstaat;
   - f) im Fall des § 47 Abs. 3 Z 3 lit. c NAG: Nachweis der schwerwiegenden gesundheitlichen Gründe und Nachweis über die zwingende Erforderlichkeit der persönlichen Pflege durch den Zusammenführenden.
+- 4. für eine „Niederlassungsbewilligung – Künstler“:
+  - a) im Fall einer unselbständigen künstlerischen Tätigkeit: Arbeitgebererklärung nach dem Ausländerbeschäftigungsgesetz;
+  - b) im Fall einer selbständigen künstlerischen Tätigkeit: der dieser Tätigkeit zugrunde liegende schriftliche Vertrag;
+  - c) Nachweis über die künstlerische Ausbildung oder Beschreibung der bisherigen künstlerischen Tätigkeit;
+- 5. für eine „Niederlassungsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“: der dieser Tätigkeit zugrunde liegende Dienstvertrag;
+- 6. für eine „Niederlassungsbewilligung – Forscher“: die Aufnahmevereinbarung der zertifizierten Forschungseinrichtung;
 
 ## § 9b
-<!-- {"label":"§ 9b","id":"NOR40129631","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
+<!-- {"label":"§ 9b","id":"NOR40196734","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
 
 **3a. Abschnitt**
 **Zu § 21a NAG**
 **Nachweis von Deutschkenntnissen**
 § 9b. (1) Kenntnisse der deutschen Sprache zur elementaren Sprachverwendung auf einfachstem Niveau im Sinne des § 21a Abs. 1 NAG entsprechen dem A1-Niveau des Gemeinsamen Europäischen Referenzrahmens für Sprachen (Gemeinsamer Europäischer Referenzrahmen für Sprachen: lernen, lehren, beurteilen, Berlin u.a., Langenscheidt 2001).
-(2) Als Nachweis über ausreichende Deutschkenntnisse im Sinne des § 21a Abs. 1 NAG gelten allgemein anerkannte Sprachdiplome oder Kurszeugnisse von folgenden Einrichtungen:
+(2) Als Nachweis über ausreichende Deutschkenntnisse im Sinne des § 21a Abs. 1 NAG gelten allgemein anerkannte Sprachdiplome von folgenden Einrichtungen:
 - 1. Österreichisches Sprachdiplom Deutsch;
 - 2. Goethe-Institut e.V.;
 - 3. Telc GmbH;
 - 4. Österreichischer Integrationsfonds.
-(3) Aus dem Sprachdiplom oder Kurszeugnis muss hervorgehen, dass der Fremde über Kenntnisse der deutschen Sprache zumindest auf A1-Niveau des Gemeinsamen Europäischen Referenzrahmens für Sprachen verfügt. Andernfalls gilt der Nachweis über ausreichende Deutschkenntnisse als nicht erbracht.
+(3) Aus dem Sprachdiplom muss hervorgehen, dass der Fremde über Kenntnisse der deutschen Sprache zumindest auf A1-Niveau des Gemeinsamen Europäischen Referenzrahmens für Sprachen verfügt. Andernfalls gilt der Nachweis über ausreichende Deutschkenntnisse als nicht erbracht.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40115155","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
@@ -278,15 +308,6 @@ Diese Bestimmung gilt auch für Fälle des § 49 Abs. 2 NAG, sofern gemäß § 4
 **Form der Urkunden und Nachweise für Dokumentationen**
 § 10b. (1) Die nach den §§ 51 bis 55 und 57 NAG bei der Antragstellung erforderlichen Urkunden und Nachweise, die nicht in deutscher Sprache verfasst sind, sind auf Verlangen der Behörde zusätzlich in einer Übersetzung ins Deutsche vorzulegen.
 (2) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
-
-## § 10c
-<!-- {"label":"§ 10c","id":"NOR40129633","since":"2011-07-01"} -->
-
-**4c. Abschnitt**
-**Zu § 64 Abs. 6 NAG**
-**Form und Inhalt der Bestätigung über den rechtmäßigen Aufenthalt gemäß § 64 Abs. 4 NAG**
-§ 10c. (1) Bestätigungen über den rechtmäßigen Aufenthalt gemäß § 64 Abs. 4 NAG sind nach dem Muster der Anlage J auszustellen.
-(2) Für die Ausfertigung der in Abs. 1 genannten Bestätigung dürfen nur von der Österreichischen Staatsdruckerei hergestellte Vordrucke auf Sicherheitspapier nach dem Muster der Anlage H verwendet werden. Die Vordrucke sind von den Behörden streng zu verrechnen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40073050","since":"2006-01-01"} -->
@@ -418,16 +439,16 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 /Dokumente/Bundesnormen/NOR40160275/image001.png
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40129623","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
+<!-- {"label":"Anl. 2","id":"NOR40196736","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
 
-**Anlage B**
-/Dokumente/Bundesnormen/NOR40129623/image001.png
+**Anlage B – Anmeldebescheinigung**
+/Dokumente/Bundesnormen/NOR40196736/image001.png
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40129624","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
+<!-- {"label":"Anl. 3","id":"NOR40196737","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
 
-**Anlage C**
-/Dokumente/Bundesnormen/NOR40129624/image001.png
+**Anlage C – Bescheinigung des Daueraufenthalts**
+/Dokumente/Bundesnormen/NOR40196737/image001.png
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40129625","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
@@ -459,16 +480,10 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 /Dokumente/Bundesnormen/NOR40115165/image001.png
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40129634","since":"2011-07-01","amended_by":"BGBl. II Nr. 201/2011"} -->
+<!-- {"label":"Anl. 9","id":"NOR40196738","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
 
-**Anlage I**
-/Dokumente/Bundesnormen/NOR40129634/image001.png
-
-## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR40129635","since":"2011-07-01"} -->
-
-**Anlage J**
-/Dokumente/Bundesnormen/NOR40129635/image001.png
+**Anlage I – Bestätigung über die Antragstellung gem § 50a Ab.s 3 NAG**
+/Dokumente/Bundesnormen/NOR40196738/image001.png
 
 ## Anl. 11
 <!-- {"label":"Anl. 11","id":"NOR40160277","since":"2014-01-01","amended_by":"BGBl. II Nr. 481/2013"} -->
