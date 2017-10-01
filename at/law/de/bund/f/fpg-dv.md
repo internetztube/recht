@@ -13,10 +13,10 @@ language_status: "official"
 # Fremdenpolizeigesetz-Durchführungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40114136","since":"2010-01-01","amended_by":"BGBl. II Nr. 497/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40196714","since":"2017-10-01","amended_by":"BGBl. II Nr. 229/2017"} -->
 
 **Ermächtigung zur Erteilung und Verlängerung von Visa bei bestimmten Grenzübergangsstellen**
-§ 1. Die jeweils örtlich zuständigen Behörden sind zur Erteilung und zur Verlängerung von Visa bei folgenden Grenzübergangsstellen ermächtigt:
+§ 1. Die jeweils örtlich zuständigen Behörden sind zur Erteilung von Visa bei folgenden Grenzübergangsstellen ermächtigt:
 - 1. Flughafen Graz;
 - 2. Flughafen Innsbruck;
 - 3. Flughafen Klagenfurt;
@@ -118,7 +118,7 @@ language_status: "official"
 § 8. Staatsangehörige von Syrien benötigen auf Grundlage des Art. 3 Abs. 2 Visakodex (§ 2 Abs. 4 Z 22 FPG) zur Durchreise durch die internationalen Transitzonen der im Hoheitsgebiet von Österreich gelegenen Flughäfen ein Visum für den Flughafentransit.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40172699","since":"2015-07-20","amended_by":"BGBl. II Nr. 201/2015"} -->
+<!-- {"label":"§ 9","id":"NOR40196715","since":"2017-10-01","amended_by":"BGBl. II Nr. 229/2017"} -->
 
 **Ausnahmen von der Visumspflicht im öffentlichen Interesse**
 § 9. (1) Von der Visumspflicht sind Drittstaatsangehörige, die Inhaber eines Diplomaten-, Dienst-, Amts- oder Sonderpasses im Sinne des Art. 4 Abs. 1 lit. a Visumpflichtverordnung (§ 2 Abs. 4 Z 20 FPG 2005) für die Dauer einer Reise ausgenommen,
@@ -136,6 +136,7 @@ language_status: "official"
 - 3. Inhaber von Ausweisen der Europäischen Gemeinschaften;
 - 4. Inhaber von türkischen Spezialpässen und
 - 5. Inhaber von Diplomatenpässen des Souveränen Malteser Ritterordens.
+(5) Vor dem 1. Oktober 2017 an zur visumfreien Einreise berechtigte Drittstaatsangehörige erteilte Beschäftigungsbewilligungen gemäß § 5 AuslBG in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 66/2017, gelten innerhalb des Bundesgebietes je nach ihrer Gültigkeitsdauer als Visum C oder D für Saisoniers gemäß § 24 Abs. 1 Z 3 FPG in der Fassung des Bundesgesetzes, BGBl. I Nr. 84/2017, bis zum Ablauf ihrer Gültigkeitsdauer weiter.
 
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR40172700","since":"2015-07-20","amended_by":"BGBl. II Nr. 201/2015"} -->
