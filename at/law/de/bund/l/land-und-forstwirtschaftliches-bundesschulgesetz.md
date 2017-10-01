@@ -383,7 +383,7 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 - 1. hinsichtlich § 4 Abs. 1, 2 und 4, § 5 Abs. 3 vorletzter Satz, § 7 Z 8 und 9, § 8, § 11 Abs. 2 letzter Satz, § 14, § 16 Abs. 2, § 31b und § 32 Abs. 2 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
 - 1a. hinsichtlich § 31a und § 31c Abs. 5, 8 und 11 der gemäß § 32 jeweils sachlich zuständige Bundesminister;
 - 2. hinsichtlich § 6 Abs. 5, § 8a, § 8b Abs. 2 und 3, § 8c, § 15 und § 31c Abs. 4 der Bundesminister für Bildung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
-(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 79/2001)
+- 3. hinsichtlich der Erlassung der Verordnung auf Grund des § 13 Abs. 2 die Bundesministerin oder der Bundesminister für Bildung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft;
 - 4. hinsichtlich § 4 Abs. 3, § 19 Abs. 1 und 2 sowie § 20 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen;
 - 5. hinsichtlich § 19 Abs. 3 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Bildung und dem Bundesminister für Finanzen;
 - 5a. hinsichtlich § 6 Abs. 4 die Bundesregierung;
