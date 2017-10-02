@@ -33,14 +33,16 @@ language_status: "official"
 (3) Der Gemeinderat hat die Verkehrsflächen des Stadtgebiets zu benennen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40004315","since":"2003-08-15"} -->
+<!-- {"label":"§ 3","id":"LBG40018606","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 3**
 **Farben, Wappen und Siegel der Stadt**
 (1) Die Farben der Stadt sind grün-gelb.
 (2) Das Wappen der Freistadt Rust zeigt einen zweimal der Quere nach geteilten Schild. Seine obere Feldung ist blau, die mittlere grün, die untere aber von einem natürlichen Gewässer ausgefüllt. Aus der zweiten Teilungslinie wachsen in der Mittelfeldung natürliche Schilfblätter und weiters, bis in die oberste Feldung hineinragend, drei fächerartig auseinanderstrebende natürliche Schilfkolben empor. Auf dem von einer ornamentierten goldenen Randeinfassung umgebenen Schild ruht oben eine goldene juwelenbesetzte Krone mit fünf sichtbaren Blattzinken, zwischen welchen vier Perlenzinken angebracht sind.
 (3) Das Stadtsiegel ist rund, trägt einfärbig das Stadtwappen und um das Stadtwappen die Aufschrift „Freistadt Rust, Burgenland“.
-(4) Das Stadtwappen darf nur im Zusammenhang mit der Besorgung der Geschäfte der Stadt geführt werden. Der Stadtsenat kann die Führung des Stadtwappens in der Stadt ansässigen physischen oder juristischen Personen sowie Personengesellschaften des Handelsrechts gegen jederzeitigen Widerruf gestatten, wenn dies auch im Interesse der Stadt gelegen und ein abträglicher Gebrauch nicht zu befürchten ist.
+(4) Das Stadtwappen darf nur im Zusammenhang mit der Besorgung der Geschäfte der Stadt geführt werden. Der Stadtsenat kann die Führung des Stadtwappens in der Stadt ansässigen physischen oder juristischen Personen sowie Personengesellschaften des Handelsrechts gegen jederzeitigen Widerruf gestatten, wenn dies auch im Interesse der Stadt gelegen und ein abträglicher Gebrauch nicht zu befürchten ist. Die Bewilligung zur Führung des Stadtwappens hat mittels Bescheid des Stadtsenats zu erfolgen.
+(5) Das Recht zur Führung des Stadtwappens erlischt bei einer physischen Person mit dem Tod, wenn Umstände eintreten, nach denen sie vom allgemeinen Wahlrecht ausgeschlossen wäre oder wenn über ihr Vermögen das Insolvenzverfahren eröffnet wird. Das Recht zur Führung des Stadtwappens erlischt bei einer juristischen Person mit ihrem Untergang, mit Sitzverlegung ins Ausland, wenn eine wesentliche Änderung ihres für die Verleihung maßgebend gewesenen Zweckes eintritt oder wenn über ihr Vermögen das Insolvenzverfahren eröffnet wird.
+(6) Berechtigungen zur Führung des Stadtwappens sind vom Stadtsenat mit Bescheid zu widerrufen, wenn die Voraussetzungen unter denen das Recht verliehen wurde, weggefallen sind, ein Missbrauch zu befürchten ist oder die tatsächliche Führung des Stadtwappens durch den Berechtigten der bescheidmäßigen Bewilligung nicht entspricht.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40004316","since":"2003-08-15"} -->
@@ -58,8 +60,54 @@ Gemeindemitglieder sind jene österreichischen Staatsbürger, die im Stadtgebiet
 (2) Insbesondere kann der Gemeinderat Personen, die sich besondere Verdienste um die Stadt erworben haben, zu Ehrenbürgern ernennen. Diese Beschlüsse bedürfen der Zweidrittelmehrheit.
 (3) Ehrungen begründen weder Sonderrechte noch Sonderpflichten. Sie können vom Gemeinderat widerrufen werden, falls sich der Ausgezeichnete dieser Ehre unwürdig erwiesen hat. Die Ehrung gilt als widerrufen, wenn der Ausgezeichnete wegen einer strafbaren Handlung, die nach der Gemeindewahlordnung ein Wahlausschließungsgrund ist, rechtskräftig verurteilt wurde.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"LBG40018650","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
+
+**§ 5a**
+**Gemeindeverbände**
+(1) Soweit nicht die Bundesgesetzgebung zuständig ist, kann durch Landesgesetz zur Besorgung von Angelegenheiten der Wirkungsbereiche der Stadt die Bildung von Gemeindeverbänden vorgesehen werden. Soweit solche Gemeindeverbände Angelegenheiten des eigenen Wirkungsbereichs der Stadt besorgen sollen, sind die Organe der Gemeindeverbände nach demokratischen Grundsätzen zu bilden. Bei der nach Maßgabe besonderer Gesetze zulässigen Bildung von Gemeindeverbänden im Wege der Vollziehung sind die beteiligten Gemeinden vorher zu hören.
+(2) Das Nähere wird durch Landesgesetz bestimmt.
+
+## § 5b
+<!-- {"label":"§ 5b","id":"LBG40018651","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
+
+**§ 5b**
+**Verwaltungsgemeinschaften**
+(1) Die Stadt kann sich mit anderen Gemeinden auf Grund übereinstimmender Gemeinderatsbeschlüsse in Angelegenheiten des eigenen und des vom Land übertragenen Wirkungsbereichs zu einer gemeinschaftlichen Geschäftsführung zusammenschließen. Ein solcher Zusammenschluss bedarf der Genehmigung der Landesregierung als Aufsichtsbehörde. Diese Genehmigung darf nicht verweigert werden, wenn die Satzung den Vorschriften des § 5c entspricht, die Errichtung der Verwaltungsgemeinschaft im Interesse der Vereinfachung und Verbilligung der Geschäftsführung der Gemeinden und der Stadt gelegen ist und die Erfüllung der gemeinsam zu führenden Aufgaben gewährleistet.
+(2) Durch Landesgesetz kann nach Anhörung der beteiligten Gemeinden und der Stadt auch gegen deren Willen eine Verwaltungsgemeinschaft errichtet werden, wenn dies zur Erfüllung bestimmter gemeinsamer Aufgaben (Abs. 1) oder zur Vereinfachung und Verbilligung der Geschäftsführung notwendig ist.
+(3) Die Selbständigkeit der Stadt sowie ihre Rechte und Pflichten werden durch den Zusammenschluss zu einer Verwaltungsgemeinschaft nicht berührt. Die Verwaltungsgemeinschaft hat das erforderliche Personal und die erforderlichen Sachmittel bereitzustellen. Sie besitzt insoweit Rechtspersönlichkeit. Die gemäß § 5c Abs. 1 Z 3 in der Satzung zu bezeichnenden Geschäfte sind im Namen der jeweils zuständigen Gemeinde unter der Leitung und Aufsicht des Bürgermeisters dieser Gemeinde zu führen.
+(4) Die Verwaltungsgemeinschaft wird, soweit sie Rechtspersönlichkeit besitzt, durch den Verwaltungsausschuss vertreten. Der Verwaltungsausschuss wird aus der Gesamtzahl aller Mitglieder des Gemeinderats jener Gemeinden gebildet, die zur Verwaltungsgemeinschaft zusammengeschlossen sind. Den Vorsitz im Verwaltungsausschuss hat der Bürgermeister der Sitzgemeinde zu führen. Der Verwaltungsausschuss fasst seine Beschlüsse mit einfacher Stimmenmehrheit.
+(5) Die mit der gemeinschaftlichen Geschäftsführung verbundenen Kosten (Personal- und Sachaufwand) sind von den beteiligten Gemeinden entsprechend dem in der Satzung festgelegten Beitragsverhältnis zu tragen.
+(6) Jede spätere Änderung oder Auflösung einer Verwaltungsgemeinschaft bedarf der Genehmigung der Landesregierung.
+(7) Der Zusammenschluss sowie jede spätere Änderung oder Auflösung ist tunlichst mit dem Beginn bzw. Ende eines Haushaltsjahres festzusetzen. Der Zusammenschluss sowie die Änderung und Auflösung ist im Landesamtsblatt zu verlautbaren.
+(8) Im Übrigen sind die Bestimmungen dieses Gesetzes über die Gemeindeaufsicht auf die Verwaltungsgemeinschaften sinngemäß anzuwenden.
+
+## § 5c
+<!-- {"label":"§ 5c","id":"LBG40018652","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
+
+**§ 5c**
+**Satzung**
+- (1) Bei Errichtung einer Verwaltungsgemeinschaft nach § 5b Abs. 1 ist durch die Gemeinderäte der beteiligten Gemeinden die Satzung der Verwaltungsgemeinschaft zu beschließen. Die Satzung hat zu enthalten:
+- 1. die Namen der beteiligten Gemeinden;
+- 2. Name, Sitz, Geschäftsführung und Vertretung der Verwaltungsgemeinschaft;
+- 3. die Bezeichnung der gemeinsam zu führenden Geschäfte;
+- 4. die Bestellung des gemeinsamen Personals;
+- 5. den Beitrag der beteiligten Gemeinden zur gemeinschaftlichen Geschäftsführung;
+- 6. das Verfahren bei Auflösung der Verwaltungsgemeinschaft und
+- 7. die Bedingungen der Aufnahme und des Ausscheidens von Gemeinden.
+(2) Die Satzung einer nach § 5b Abs. 2 gegen den Willen der beteiligten Gemeinden errichteten Verwaltungsgemeinschaft wird von der Landesregierung in sinngemäßer Anwendung des Abs. 1 nach Anhörung der beteiligten Gemeinden erlassen.
+
+## § 5d
+<!-- {"label":"§ 5d","id":"LBG40018653","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
+
+**§ 5d**
+**Gemeindekooperationen**
+(1) Die Stadt kann zum Zwecke der Kooperation mit anderen Gemeinden untereinander Vereinbarungen in Angelegenheiten ihres Wirkungsbereichs abschließen.
+(2) Vereinbarungen sind durch Anschlag an der Amtstafel kundzumachen und der Aufsichtsbehörde zur Kenntnis zu bringen.
+(3) Über Streitigkeiten zwischen den an der Gemeindekooperation beteiligten Gemeinden hat die Landesregierung mit Bescheid zu entscheiden. Bei der Entscheidung über vermögensrechtliche Streitigkeiten ist, wenn es die besonderen Umstände gebieten, auf die Billigkeit Bedacht zu nehmen.
+
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40004318","since":"2003-08-15"} -->
+<!-- {"label":"§ 6","id":"LBG40018607","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **2. Hauptstück**
 **Organe der Stadt**
@@ -68,8 +116,9 @@ Gemeindemitglieder sind jene österreichischen Staatsbürger, die im Stadtgebiet
 (1) Zur Besorgung der Aufgaben der Stadt sind als Organe berufen:
 - 1. der Gemeinderat;
 - 2. der Stadtsenat;
-- 3. der Bürgermeister und
-- 4. der Magistrat.
+- 3. der Bürgermeister;
+- 4. der Magistrat und
+- 5. der Kassenführer.
 (2) Gesetzliche Vorschriften, die neben den im Abs. 1 genannten Organen andere Organe der Stadt vorsehen, werden hiedurch nicht berührt.
 
 ## § 7
@@ -84,6 +133,14 @@ Gemeindemitglieder sind jene österreichischen Staatsbürger, die im Stadtgebiet
 (4) Wenn jedoch infolge vorzeitiger Auflösung des Gemeinderats (§ 90) in dem Jahr, in dem die allgemeinen Gemeinderatswahlen vorgenommen werden, oder im Vorjahr eine Neuwahl des Gemeinderats stattgefunden hat, so bleibt der neu gewählte Gemeinderat bis zur zweitnächsten allgemeinen Gemeinderatswahl im Amt. Hat eine Neuwahl vor diesem Zeitraum stattgefunden, bleibt der neu gewählte Gemeinderat nur bis zum Ende der laufenden Funktionsperiode im Amt.
 (5) Findet eine Gemeinderatswahl mangels Kundmachung eines Wahlvorschlags für die Wahl des Gemeinderats nicht statt, so endet die Funktionsperiode mit Ablauf des vorgesehenen Wahltags. In diesem Fall regelt die Landesregierung unter sinngemäßer Anwendung des § 90 die Fortführung der Geschäfte.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"LBG40018654","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
+
+**§ 7a**
+**Ersatzmitglieder**
+(1) Ist ein Mitglied des Gemeinderats an der Teilnahme an einer Gemeinderatssitzung verhindert, so kann anstelle des verhinderten Mitglieds mit dessen Rechten und Pflichten jener Wahlwerber, dem kein Gemeinderatsmandat zugewiesen wurde und in der Reihenfolge der Ersatzmitglieder die meisten Wahlpunkte erreicht hat (erstgereihtes Ersatzmitglied nach § 71 Abs. 6 GemWO 1992) der jeweiligen Gemeinderatspartei an dieser Sitzung des Gemeinderats teilnehmen. Jeder Gemeinderatspartei kommt nur ein Ersatzmitglied zu. Die Bestimmungen des Gemeinderats gelten sinngemäß auch für die Ersatzmitglieder.
+(2) In Sitzungen des Stadtsenats und der Ausschüsse besitzt das Ersatzmitglied keine Vertretungsbefugnis.
+
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40004320","since":"2003-08-15"} -->
 
@@ -97,37 +154,37 @@ Gemeindemitglieder sind jene österreichischen Staatsbürger, die im Stadtgebiet
 (6) Die näheren Bestimmungen über die Wahl des Bürgermeisters (einschließlich Regelungen über den Wohnsitz) und der sonstigen Mitglieder des Stadtsenats sind durch die Gemeindewahlordnung zu treffen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40004321","since":"2003-08-15"} -->
+<!-- {"label":"§ 9","id":"LBG40018608","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 9**
 **Angelobung**
 (1) Der Bürgermeister und die Vizebürgermeister sind nach der Wahl vor Antritt ihres Amts vom Landeshauptmann mit folgender Gelöbnisformel anzugeloben:
 „Ich gelobe, die Bundesverfassung und die Landesverfassung sowie die Gesetze der Republik Österreich und des Landes Burgenland gewissenhaft zu beachten, meine Aufgabe unparteiisch und uneigennützig zu erfüllen, die Amtsverschwiegenheit zu wahren und das Wohl der Stadt nach bestem Wissen und Gewissen zu fördern.“
 Das Gelöbnis ist durch die Worte „Ich gelobe“ abzulegen.
-(2) Das Gelöbnis nach Abs. 1 haben über Aufforderung des Bürgermeisters alle übrigen Mitglieder des Gemeinderats zu leisten.
-(3) Später eintretende Gemeinderatsmitglieder leisten die Angelobung in der ersten Gemeinderatssitzung, an der sie teilnehmen.
+(2) Das Gelöbnis nach Abs. 1 haben über Aufforderung des Bürgermeisters alle übrigen Mitglieder des Gemeinderats (Ersatzmitglieder nach § 7a) zu leisten.
+(3) Später eintretende Gemeinderatsmitglieder (Ersatzmitglieder nach § 7a) leisten die Angelobung in der ersten Gemeinderatssitzung, an der sie teilnehmen.
 (4) Ein Gelöbnis unter Bedingungen oder mit Zusätzen gilt als verweigert; die Beifügung einer religiösen Eidesformel ist zulässig.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40004322","since":"2003-08-15"} -->
+<!-- {"label":"§ 10","id":"LBG40018609","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 10**
 **Enden eines Mandats und Amts**
-(1) Ein Mitglied des Gemeinderats ist seines Mandats verlustig zu erklären, wenn
+(1) Ein Mitglied des Gemeinderats (Ersatzmitglied nach § 7a) ist seines Mandats verlustig zu erklären, wenn
 - 1. ein Umstand bekannt wird, der ursprünglich seine Wählbarkeit ausgeschlossen hätte;
 - 2. es nach erfolgter Wahl die Wählbarkeit verliert;
 - 3. es die Angelobung nicht in der im § 9 vorgeschriebenen Weise leistet;
 - 4. es zur konstituierenden Sitzung des Gemeinderats nicht erscheint oder sich aus dieser vor Beendigung der Wahl des Bürgermeisters und der sonstigen Mitglieder des Stadtsenats entfernt, ohne seine Abwesenheit oder seine Entfernung hinreichend zu rechtfertigen;
-- 5. es sich ohne triftigen Entschuldigungsgrund trotz Aufforderung weigert sein Mandat auszuüben. Als Weigerung das Mandat auszuüben, gilt ein dreimaliges, aufeinanderfolgendes, unentschuldigtes Fernbleiben von ordnungsgemäß einberufenen Sitzungen des Gemeinderats.
+- 5. es sich ohne triftigen Entschuldigungsgrund trotz Aufforderung weigert sein Mandat auszuüben. Als Weigerung das Mandat auszuüben, gilt ein dreimaliges, aufeinanderfolgendes, unentschuldigtes Fernbleiben von ordnungsgemäß einberufenen Sitzungen des Gemeinderats, des Stadtsenats oder des Prüfungsausschusses.
 (2) Der Mandatsverlust ist mit Bescheid der Landesregierung auszusprechen.
-(3) Die näheren Bestimmungen über das Enden des Mandats eines Mitglieds des Gemeinderats, das Enden des Amts eines Mitglieds des Stadtsenats und des Bürgermeisters sowie über die Neubesetzung frei gewordener Stellen enthält die Gemeindewahlordnung.
+(3) Die näheren Bestimmungen über das Enden des Mandats eines Mitglieds des Gemeinderats (Ersatzmitglieds nach § 7a), das Enden des Amts eines Mitglieds des Stadtsenats und des Bürgermeisters sowie über die Neubesetzung frei gewordener Stellen enthält die Gemeindewahlordnung.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40004323","since":"2003-08-15"} -->
+<!-- {"label":"§ 11","id":"LBG40018610","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 11**
 **Entbindung von der Amtsverschwiegenheit**
-Die Mitglieder des Gemeinderats können in Angelegenheiten des eigenen Wirkungsbereichs vom Gemeinderat von der Verpflichtung zur Amtsverschwiegenheit entbunden werden, wenn dies durch ein öffentliches Interesse, insbesondere durch Interessen der Rechtspflege, gerechtfertigt ist.
+Die Mitglieder des Gemeinderats (Ersatzmitglieder nach § 7a) können in Angelegenheiten des eigenen Wirkungsbereichs vom Gemeinderat von der Verpflichtung zur Amtsverschwiegenheit entbunden werden, wenn dies durch ein öffentliches Interesse, insbesondere durch Interessen der Rechtspflege, gerechtfertigt ist.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40004324","since":"2003-08-15"} -->
@@ -173,7 +230,7 @@ Die Mitglieder des Gemeinderats können in Angelegenheiten des eigenen Wirkungsb
 (5) Der Gemeinderat ist befugt einzelne in seine Zuständigkeit fallende Angelegenheiten der örtlichen Straßenpolizei mit Verordnung ganz oder nur zum Teil dem Magistrat zu übertragen, sofern dies im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit gelegen ist.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40004325","since":"2003-08-15"} -->
+<!-- {"label":"§ 13","id":"LBG40018611","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **2. Abschnitt**
 **Stadtsenat**
@@ -188,8 +245,8 @@ Die Mitglieder des Gemeinderats können in Angelegenheiten des eigenen Wirkungsb
 - 4. die Zuerkennung von Stipendien, Subventionen und anderen Zuwendungen im Rahmen des Voranschlags unter Berücksichtigung der vom Gemeinderat festgesetzten Richtlinien;
 - 5. die Ausübung der Vorschlags-, Ernennungs- und Bestätigungsrechte, die der Stadt zustehen;
 - 6. die Zustimmung zur Geschäftseinteilung des Magistrats;
-- 7. der Erwerb oder die Veräußerung von beweglichen und unbeweglichen Sachen im Rahmen des Voranschlags bis zu einem Betrag von 1 % der Einnahmen des ordentlichen Voranschlags des laufenden Haushaltsjahres;
-- 8. die Vergabe von Arbeiten und Lieferungen im Rahmen des Voranschlags, wenn das Entgelt den Gesamtbetrag oder bei regelmäßig wiederkehrenden Vergaben der Jahresbetrag 1 % der Einnahmen des ordentlichen Voranschlags des laufenden Haushaltsjahres nicht übersteigt;
+- 7. der Erwerb oder die Veräußerung von beweglichen und unbeweglichen Sachen im Rahmen des Voranschlags bis zu einem Betrag von 2 % der Einnahmen des ordentlichen Voranschlags des laufenden Haushaltsjahres;
+- 8. die Vergabe von Arbeiten, Lieferungen und Leistungen im Rahmen des Voranschlags, wenn das Entgelt den Gesamtbetrag oder bei regelmäßig wiederkehrenden Vergaben der Jahresbetrag 2 % der Einnahmen des ordentlichen Voranschlags des laufenden Haushaltsjahres nicht übersteigt;
 - 9. die Entscheidung über Berufungen gegen Bescheide des Magistrats in Angelegenheiten des eigenen Wirkungsbereichs.
 (4) Werden nach Abs. 3 Z 7 oder 8 Rechtsgeschäfte abgeschlossen, deren Gegenstände in einem wirtschaftlichen oder funktionellen Zusammenhang stehen, so sind die jährlichen Entgelte hinsichtlich der Wertgrenze zusammenzuzählen.
 (5) Der Bürgermeister hat das Recht in den Angelegenheiten des Abs. 3 die Entscheidung des Gemeinderats zu verlangen. Wird ein solches Begehren bis zum Schluss der Sitzung gestellt, so bewirkt es den Übergang der Zuständigkeit auf den Gemeinderat und hemmt die Durchführung eines allenfalls bereits gefassten Beschlusses. Mit gleicher Wirkung kann auch der Stadtsenat in einzelnen Angelegenheiten des Abs. 3 die Entscheidung des Gemeinderats verlangen.
@@ -204,18 +261,18 @@ Die Mitglieder des Gemeinderats können in Angelegenheiten des eigenen Wirkungsb
 (3) Bei der Vornahme der Abstimmung über den Misstrauensantrag gemäß Abs. 2 müssen mindestens drei Viertel der Zahl der Mitglieder des Gemeinderats von der betreffenden Partei anwesend sein.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40004327","since":"2003-08-15"} -->
+<!-- {"label":"§ 15","id":"LBG40018612","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 15**
 **Sitzungen des Stadtsenats**
-(1) Der Stadtsenat ist vom Bürgermeister nach Bedarf einzuberufen. Der Bürgermeister ist verpflichtet binnen zwei Wochen eine Sitzung einzuberufen, wenn dies von mindestens zwei Mitgliedern des Stadtsenats unter Bekanntgabe wenigstens eines Tagesordnungspunkts schriftlich verlangt wird.
+(1) Der Stadtsenat ist vom Bürgermeister zumindest einmal in jedem Vierteljahr einzuberufen. Der Bürgermeister ist verpflichtet binnen zwei Wochen eine Sitzung einzuberufen, wenn dies von mindestens zwei Mitgliedern des Stadtsenats unter Bekanntgabe wenigstens eines Tagesordnungspunkts schriftlich verlangt wird.
 (2) In den Sitzungen des Stadtsenats führt der Bürgermeister den Vorsitz. Der Magistratsdirektor (§ 27) hat an den Sitzungen des Stadtsenats mit beratender Stimme und dem Recht auf Antragstellung teilzunehmen.
 (3) Zur Beschlussfähigkeit des Stadtsenats ist die Anwesenheit von mindestens drei Mitgliedern erforderlich. Die Sitzungen sind nicht öffentlich.
 (4) Ist der Stadtsenat in zwei aufeinanderfolgenden Sitzungen in einem bestimmten Gegenstand beschlussunfähig, so geht seine Zuständigkeit für diesen Gegenstand auf den Gemeinderat über. Bei Beschlussunfähigkeit wegen Befangenheit gilt jedoch § 46 Abs. 4.
 (5) Im Übrigen gelten die Bestimmungen über die Grundsätze für die Geschäftsführung des Gemeinderats sinngemäß. Hinsichtlich des Abs. 3 sowie der sinngemäßen Anwendung der §§ 35 Abs. 4 und 38 Abs. 2 ist von der Anzahl der stimmberechtigten Stadtsenatsmitglieder auszugehen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40004328","since":"2003-08-15"} -->
+<!-- {"label":"§ 16","id":"LBG40018613","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **3. Abschnitt**
 **Bürgermeister**
@@ -224,6 +281,7 @@ Die Mitglieder des Gemeinderats können in Angelegenheiten des eigenen Wirkungsb
 (1) Der Bürgermeister steht an der Spitze der Stadtverwaltung; er vertritt die Stadt nach außen.
 (2) Der Bürgermeister ist der Vorstand des Magistrats und Vorgesetzter der Bediensteten der Stadt. Diese sind an seine Weisungen gebunden.
 (3) Der Bürgermeister ist verpflichtet jeden Beschluss eines Kollegialorgans zu vollziehen, sofern nicht § 18 anzuwenden ist.
+(4) Der Bürgermeister hat dem Gemeinderat jährlich über die in seine Zuständigkeit fallenden Angelegenheiten des eigenen Wirkungsbereichs, insbesondere über Stipendien, Subventionen und anderen Zuwendungen sowie Personalangelegenheiten zu berichten.
 
 ## § 17
 <!-- {"label":"§ 17","id":"LBG40004329","since":"2003-08-15"} -->
@@ -262,11 +320,11 @@ Die Mitglieder des Gemeinderats können in Angelegenheiten des eigenen Wirkungsb
 (2) Der Bürgermeister darf hiebei weder den Voranschlag noch den Dienstpostenplan, noch den Flächenwidmungsplan noch den Bebauungsplan ändern.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40004333","since":"2003-08-15"} -->
+<!-- {"label":"§ 21","id":"LBG40018614","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 21**
 **Verhinderung des Bürgermeisters**
-(1) Sind sowohl der Bürgermeister als auch alle Vizebürgermeister zur Ausübung ihres Amts nicht in der Lage und wird dadurch das Tätigwerden des Gemeinderats verhindert, so kommt dem an Jahren jeweils ältesten Stadtsenatsmitglied - mangels eines solchen dem an Jahren ältesten Gemeinderatsmitglied - jener Gemeinderatspartei, der der Bürgermeister angehört, in Ermangelung solcher dem an Jahren ältesten Gemeinderatsmitglied die Zuständigkeit zur Einberufung des Gemeinderats und die Funktion des Bürgermeisters im Gemeinderat zu.
+(1) Sind sowohl der Bürgermeister als auch alle Vizebürgermeister zur Ausübung ihres Amts nicht in der Lage, so kommt dem Stadtsenatsmitglied mit der längsten Funktionsdauer im Stadtsenat - mangels eines solchen dem Gemeinderat mit der längsten Funktionsdauer im Gemeinderat - jener Gemeinderatspartei, der der Bürgermeister angehört, die Funktion des Vertreters des Bürgermeisters zu. Bei gleicher Funktionsdauer ist das an Jahren älteste Stadtsenats- oder Gemeinderatsmitglied jener Gemeinderatspartei, der der Bürgermeister angehört, heranzuziehen.
 (2) Als Vorstand des Magistrats kann der Bürgermeister auch durch den Magistratsdirektor vertreten werden.
 
 ## § 22
@@ -286,12 +344,12 @@ Die Mitglieder des Stadtsenats haben den Bürgermeister in der Ausübung seiner 
 (3) Der Bürgermeister kann einzelne Gruppen von Angelegenheiten des übertragenen Wirkungsbereichs - unbeschadet seiner Verantwortlichkeit - wegen ihres sachlichen Zusammenhangs mit den Angelegenheiten des eigenen Wirkungsbereichs Mitgliedern des Stadtsenats zur Besorgung in seinem Namen übertragen. In diesen Angelegenheiten sind die betreffenden Mitlieder des Stadtsenats an die Weisungen des Bürgermeisters gebunden und nach § 45 Abs. 2 verantwortlich.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40004336","since":"2003-08-15"} -->
+<!-- {"label":"§ 24","id":"LBG40018615","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 24**
 **Stadtbezirksvorsteher und Stadtbezirksausschuss**
-(1) Für jeden Stadtbezirk (§ 2 Abs. 2) ist ein Stadtbezirksvorsteher zu bestellen. Von der Bestellung eines Stadtbezirksvorstehers kann für jene Stadtbezirke abgesehen werden, in denen der Bürgermeister oder ein Vizebürgermeister den Wohnsitz hat, wobei in diesem Falle der Bürgermeister oder der Vizebürgermeister die Funktion des Stadtbezirksvorstehers wahrzunehmen hat.
-(2) Der Stadtbezirksvorsteher wird vom Bürgermeister für die Dauer seiner Funktionsperiode bestellt. Zum Stadtbezirksvorsteher kann nur eine Person bestellt werden, die das passive Wahlrecht zum Gemeinderat besitzt und ihren Wohnsitz in dem Stadtbezirk hat, für den sie bestellt wird. Nach Möglichkeit ist ein im betreffenden Stadtbezirk (§ 2 Abs. 2) wohnhaftes Mitglied des Gemeinderats zu bestellen. Der Stadtbezirksvorsteher kann vom Bürgermeister jederzeit abberufen werden. Die Bestellung oder Abberufung wird mit der Kundmachung nach Abs. 7 wirksam. Der Bürgermeister hat die Bestellung oder Abberufung des Stadtbezirksvorstehers vor der Kundmachung dem Gemeinderat zur Kenntnis zu bringen.
+(1) Für jeden Stadtbezirk (§ 2 Abs. 2) kann ein Stadtbezirksvorsteher bestellt werden. In jenem Stadtbezirk, in dem der Bürgermeister seinen Wohnsitz hat, kann entweder der Bürgermeister die Funktion des Stadtbezirksvorstehers selbst wahrnehmen oder kann der Bürgermeister ein im Stadtbezirk wohnhaftes Mitglied des Stadtsenats zum Stadtbezirksvorsteher bestellen. In allen anderen Stadtbezirken kann der Bürgermeister ein im betreffenden Stadtbezirk (§ 2 Abs. 2) wohnhaftes Mitglied des Gemeinderats zum Stadtbezirksvorsteher bestellen. Für den Fall, dass sich kein im Stadtbezirk wohnhaftes Mitglied des Gemeinderats bereit erklärt, diese Funktion zu übernehmen, kann der Bürgermeister eine Person, die das passive Wahlrecht zum Gemeinderat besitzt und ihren Wohnsitz in dem Stadtbezirk hat, für den sie bestellt wird, zum Stadtbezirksvorsteher bestellen.
+(2) Der Stadtbezirksvorsteher wird vom Bürgermeister für die Dauer seiner Funktionsperiode bestellt. Der Stadtbezirksvorsteher kann vom Bürgermeister jederzeit abberufen werden. Die Bestellung oder Abberufung wird mit der Kundmachung nach Abs. 7 wirksam. Der Bürgermeister hat die Bestellung oder Abberufung des Stadtbezirksvorstehers vor der Kundmachung dem Gemeinderat zur Kenntnis zu bringen.
 (3) Zur Beratung und Unterstützung des Stadtbezirksvorstehers ist der Stadtbezirksausschuss berufen. Der Stadtbezirksausschuss besteht aus dem Stadtbezirksvorsteher als Vorsitzendem und weiteren vom Gemeinderat auf Grund eines Vorschlags der Gemeinderatsparteien zu bestellenden Mitgliedern. Die Zahl der Mitglieder des Stadtbezirksausschusses wird vom Gemeinderat bestimmt, wobei diese ungerade zu sein hat, drei nicht unterschreiten und die Hälfte der Zahl der Mitglieder des Gemeinderats nicht überschreiten darf. Der Stadtbezirksvorsteher und die weiteren Mitglieder des Stadtbezirksausschusses sind nach jeder Gemeinderatswahl neu zu bestellen. Die weiteren Mitglieder sind nach den Grundsätzen des Verhältniswahlrechts auf die Funktionsdauer des Gemeinderats zu bestellen, wobei das Ergebnis der letzten Gemeinderatswahl - in Stadtbezirken, die in einen oder in mehrere Wahlsprengel eingeteilt waren, das Wahlergebnis im betreffenden Stadtbezirk - maßgebend ist; dabei ist der Stadtbezirksvorsteher in die Zahl der der Gemeinderatspartei des Bürgermeisters zustehenden Mitglieder einzurechnen. Die Mitglieder des Stadtbezirksausschusses müssen ihren Wohnsitz im betreffenden Stadtbezirk haben. Die im Stadtbezirk wohnhaften Mitglieder des Gemeinderats können an den Sitzungen des Stadtbezirksausschusses mit beratender Stimme teilnehmen. Das Verfahren über die Einberufung und die Sitzungen des Stadtbezirksausschusses ist vom Gemeinderat festzulegen.
 (4) Der Stadtbezirksvorsteher hat den Bürgermeister bei seiner Amtsführung in jenen Angelegenheiten, die sich auf den Stadtbezirk beziehen, zu unterstützen. Er hat dem Bürgermeister über die kommunalen Erfordernisse des Stadtbezirks laufend zu berichten und ihm geeignet erscheinende Vorschläge zu erstatten.
 (5) Der Bürgermeister hat den Stadtbezirksvorsteher allgemein oder im Einzelfall mit der Besorgung von sich auf den Stadtbezirk beziehenden Angelegenheiten des eigenen Wirkungsbereichs der Stadt zu betrauen, wofür insbesondere eigenständige kulturelle Initiativen der im Stadtbezirk wohnhaften Gemeindemitglieder oder sonstige Erfordernisse dieser örtlichen Gemeinschaft, wie Straßen, Ortsbildgestaltung, Umweltschutzmaßnahmen und dergleichen in Betracht kommen.
@@ -299,15 +357,26 @@ Die Mitglieder des Stadtsenats haben den Bürgermeister in der Ausübung seiner 
 (7) Die Unterteilung des Stadtgebiets in Stadtbezirke (§ 2 Abs. 2), die Bestellung oder Abberufung des Stadtbezirksvorstehers, die Bestellung der weiteren Mitglieder des Stadtbezirksausschusses sowie die gemäß Abs. 5 übertragenen Aufgaben sind durch Anschlag an der Amtstafel kundzumachen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40004337","since":"2003-08-15"} -->
+<!-- {"label":"§ 25","id":"LBG40018616","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 25**
 **Umweltgemeinderat**
 (1) Der Gemeinderat hat aus seiner Mitte auf die Dauer seiner Funktionsperiode einen Umweltgemeinderat zu wählen. Bei der Wahl sind die Bestimmungen der Gemeindewahlordnung über die Wahl des Bürgermeisters durch den Gemeinderat sinngemäß anzuwenden.
 (2) Der Umweltgemeinderat hat den Bürgermeister bei seiner Amtsführung in den Angelegenheiten des örtlichen Umweltschutzes zu unterstützen. Er hat dem Bürgermeister über die kommunalen Erfordernisse des örtlichen Umweltschutzes laufend zu berichten und ihm geeignet erscheinende Vorschläge zu erstatten.
+(3) Wurde ein Umweltausschuss gemäß § 31 eingerichtet und gehört der Umweltgemeinderat einer Gemeinderatspartei an, die keinen Anspruch auf Vertretung im Umweltausschuss nach den Grundsätzen des Verhältniswahlrechts hat, so ist der Umweltgemeinderat bei den Sitzungen des Umweltausschusses teilnahme- und stimmberechtigt.
+
+## § 25a
+<!-- {"label":"§ 25a","id":"LBG40018655","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
+
+**§ 25a**
+**Jugendgemeinderat**
+(1) Der Gemeinderat kann aus seiner Mitte für die Dauer seiner Funktionsperiode einen Jugendgemeinderat wählen. Bei der Wahl sind die Bestimmungen der Gemeindewahlordnung über die Wahl des Bürgermeisters durch den Gemeinderat sinngemäß anzuwenden.
+(2) Der Jugendgemeinderat darf im Zeitpunkt seiner Wahl das 28. Lebensjahr noch nicht vollendet haben. Er hat den Bürgermeister bei der Jugendarbeit in der Gemeinde zu unterstützen.
+(3) Sofern vom Gemeinderat kein Jugendgemeinderat bestellt wird, muss der Bürgermeister einen Gemeindejugendreferenten bestellen. Zum Gemeindejugendreferenten darf nur eine Person bestellt werden, die in der Gemeinde das aktive Wahlrecht zum Gemeinderat besitzt und im Zeitpunkt seiner Bestellung das 28. Lebensjahr noch nicht vollendet hat. Der Gemeindejugendreferent hat den Bürgermeister bei der Jugendarbeit in der Gemeinde zu unterstützen.
+(4) Der Gemeindejugendreferent kann vom Bürgermeister jederzeit abberufen werden. Die Bestellung oder die Abberufung ist durch Anschlag an der Amtstafel kundzumachen und wird jeweils mit Beginn der Kundmachung wirksam. Der Bürgermeister hat die Bestellung und die Abberufung des Gemeindejugendreferenten vor der Kundmachung dem Gemeinderat zur Kenntnis zu bringen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40004338","since":"2003-08-15"} -->
+<!-- {"label":"§ 26","id":"LBG40018617","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **4. Abschnitt**
 **Magistrat**
@@ -317,11 +386,12 @@ Die Mitglieder des Stadtsenats haben den Bürgermeister in der Ausübung seiner 
 (2) Der Magistrat verfügt und entscheidet in allen behördlichen Angelegenheiten des eigenen Wirkungsbereichs in erster Instanz, soweit diese nicht ausdrücklich einem anderen Organ vorbehalten sind.
 (3) Dem Magistrat obliegt die laufende Verwaltung des Vermögens der Stadt, ihrer Fonds, Anstalten, Stiftungen, öffentlichen Einrichtungen und wirtschaftlichen Unternehmungen, soweit nicht eigene Verwaltungen eingerichtet sind.
 (4) Dem Magistrat sind außer jenen Aufgaben, die ihm durch dieses Verfassungsgesetz oder durch andere gesetzliche Bestimmungen zugewiesen sind, folgende Angelegenheiten des eigenen Wirkungsbereichs der Stadt zur selbständigen Erledigung vorbehalten:
-- 1. die Aufnahme nicht ständiger Bediensteter für nicht länger als sechs Monate, die einverständliche Lösung und die vorzeitige Auflösung ihres Dienstverhältnisses;
+- 1. die Aufnahme nicht ständiger Bediensteter für nicht länger als sieben Monate, die einverständliche Lösung und die vorzeitige Auflösung ihres Dienstverhältnisses;
 - 2. der Erwerb oder die Veräußerung von beweglichen Sachen im Rahmen des Voranschlags bis zu einem Betrag von 0,5 % der Einnahmen des ordentlichen Voranschlags des laufenden Haushaltsjahres;
-- 3. die Vergabe von Arbeiten und Lieferungen im Rahmen des Voranschlags bis zu einem Betrag von 0,5 % der Einnahmen des ordentlichen Voranschlags des laufenden Haushaltsjahres;
+- 3. die Vergabe von Arbeiten, Lieferungen und Leistungen im Rahmen des Voranschlags bis zu einem Betrag von 0,5 % der Einnahmen des ordentlichen Voranschlags des laufenden Haushaltsjahres;
 - 4. die widmungsgemäße Nutzung von beweglichem und unbeweglichem Gemeindevermögen;
-- 5. die Zuerkennung von Stipendien, Subventionen und anderen Zuwendungen bis höchstens 730 Euro im Einzelfall im Rahmen des Voranschlags unter Berücksichtigung der vom Gemeinderat festgelegten Richtlinien.
+- 5. die Zuerkennung von Stipendien, Subventionen und anderen Zuwendungen bis höchstens 730 Euro im Einzelfall im Rahmen des Voranschlags unter Berücksichtigung der vom Gemeinderat festgelegten Richtlinien;
+- 6. der Abschluss von befristeten Miet- und Pachtverträgen mit Dauer von maximal sechs Monaten.
 (5) Werden nach Abs. 4 Z 2 oder 3 Rechtsgeschäfte abgeschlossen, deren Gegenstände in einem wirtschaftlichen oder funktionellen Zusammenhang stehen, so sind die jährlichen Entgelte hinsichtlich der Wertgrenze zusammenzuzählen.
 
 ## § 27
@@ -359,7 +429,7 @@ Die Mitglieder des Stadtsenats haben den Bürgermeister in der Ausübung seiner 
 Zur Prüfung der Gebarung der Stadt einschließlich der Gebarung der wirtschaftlichen Unternehmungen kann ein Kontrollamt eingerichtet werden, wenn ein Bedürfnis dafür besteht und die Kosten in einem angemessenen Verhältnis zum Umfang der Verwaltung stehen. Im Falle der Errichtung eines Kontrollamts untersteht der Leiter desselben in Fachangelegenheiten unmittelbar dem Bürgermeister.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40004343","since":"2003-08-15"} -->
+<!-- {"label":"§ 31","id":"LBG40018618","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **5. Abschnitt**
 **Ausschüsse**
@@ -367,11 +437,11 @@ Zur Prüfung der Gebarung der Stadt einschließlich der Gebarung der wirtschaftl
 **Aufgaben**
 (1) Der Gemeinderat ist unbeschadet des § 75 berechtigt, zur Überwachung der gesamten Verwaltung und zur Abgabe von Gutachten und Anträgen Ausschüsse aus seiner Mitte nach den Grundsätzen des Verhältniswahlrechts zu bestellen. Die Mitglieder eines Ausschusses haben, sofern der Gemeinderat nicht selbst einen Obmann und Obmannstellvertreter bestellt, aus ihrer Mitte einen Obmann und Obmannstellvertreter zu wählen. Wurde der Obmann nicht vom Gemeinderat bestellt, hat der Bürgermeister den Ausschuss zur konstituierenden Sitzung einzuberufen und die Sitzung bis nach der Wahl des Obmanns zu leiten. Den Vorsitz im Ausschuss hat der Obmann oder bei dessen Verhinderung sein Stellvertreter zu führen. Der Obmann hat den Ausschuss nach Bedarf zu Sitzungen einzuberufen. Den Beratungen dieser Ausschüsse können Sachverständige und Auskunftspersonen beigezogen werden. Die Sitzungen der Ausschüsse sind nicht öffentlich.
 (2) Die Ausschüsse und die Zahl ihrer Mitglieder bestimmt der Gemeinderat. Jedem Ausschuss müssen mindestens drei Mitglieder angehören. Bei der Wahl der Ausschussmitglieder sind die Bestimmungen der Gemeindewahlordnung über die Wahl der Mitglieder des Stadtsenats sinngemäß anzuwenden.
-(3) Der Bürgermeister, die Mitglieder des Stadtsenats und die Stadtbezirksvorsteher sind berechtigt an den Sitzungen der Ausschüsse, denen sie nicht als Mitglieder angehören, mit beratender Stimme teilzunehmen. Der Obmann hat von jeder Sitzung den Bürgermeister, die Mitglieder des Stadtsenats und die Stadtbezirksvorsteher zu verständigen. Die Bestimmungen dieses Absatzes gelten nicht für den Prüfungsausschuss (§ 75).
+(3) Der Bürgermeister, die Mitglieder des Stadtsenats, die Stadtbezirksvorsteher und ein Vertreter jeder Gemeinderatspartei sind berechtigt an den Sitzungen der Ausschüsse, denen sie nicht als Mitglieder angehören, mit beratender Stimme teilzunehmen. Der Obmann hat von jeder Sitzung den Bürgermeister, die Mitglieder des Stadtsenats und die Stadtbezirksvorsteher zu verständigen. Die Bestimmungen dieses Absatzes gelten nicht für den Prüfungsausschuss (§ 75).
 (4) Die Ausschüsse werden für die Funktionsdauer des Gemeinderats bestellt, sofern sich nicht aus der gestellten Aufgabe eine kürzere Funktionsdauer ergibt. Die Ausschüsse können vom Gemeinderat vorzeitig abberufen werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40004344","since":"2003-08-15"} -->
+<!-- {"label":"§ 32","id":"LBG40018619","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **6. Abschnitt**
 **Geschäftsführung der Kollegialorgane**
@@ -379,18 +449,20 @@ Zur Prüfung der Gebarung der Stadt einschließlich der Gebarung der wirtschaftl
 **Beschlussfassung**
 (1) Der Gemeinderat, der Stadtsenat und die Ausschüsse fassen ihre Beschlüsse in Sitzungen.
 (2) Die Bestimmungen über die Geschäftsführung des Gemeinderats gelten, soweit nicht anderes bestimmt ist, sinngemäß auch für den Stadtsenat und die Ausschüsse.
+(3) Die Bestimmungen über die Geschäftsführung des Gemeinderats gelten in sinngemäßer Anwendung für die Ersatzmitglieder nach § 7a.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40004345","since":"2003-08-15"} -->
+<!-- {"label":"§ 33","id":"LBG40018620","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 33**
 **Einberufung des Gemeinderats**
-(1) Der Gemeinderat wird zu einer Sitzung durch den Bürgermeister oder bei dessen Verhinderung durch seinen Stellvertreter, sooft es die Geschäfte erfordern, einberufen.
+(1) Der Gemeinderat wird zu einer Sitzung durch den Bürgermeister oder bei dessen Verhinderung durch seinen Stellvertreter, sooft es die Geschäfte erfordern, jedenfalls aber einmal in jedem Vierteljahr, einberufen.
 (2) Der Bürgermeister hat den Gemeinderat innerhalb von acht Tagen einzuberufen, wenn es wenigstens von einem Viertel der Gemeinderatsmitglieder oder von der Aufsichtsbehörde unter Bekanntgabe wenigstens eines Tagesordnungspunkts schriftlich verlangt wird. Diese Sitzung ist spätestens innerhalb von weiteren acht Tagen abzuhalten.
-(3) Die Einberufung hat gegen Nachweis an die Mitglieder des Gemeinderats unter Bekanntgabe der Tagesordnung schriftlich und derart zu ergehen, dass sie spätestens am dritten Amtstag vor der Sitzung jedem Mitglied zukommt. Die Zustellung der Einberufung kann bei Abwesenheit eines Mitglieds des Gemeinderats auch an volljährige Hausangehörige (Familienmitglieder, Bedienstete) erfolgen.
-(4) Ist die Zustellung auf diesem Wege nicht möglich, so ist die Einberufung beim Magistrat zu hinterlegen. Diese Hinterlegung ist durch eine schriftliche Anzeige und nach Tunlichkeit auch durch mündliche Mitteilung an die Nachbarn bekanntzugeben. Die Anzeige ist in den Briefkasten einzuwerfen oder, wenn dies nicht möglich ist, an der Eingangstür zu befestigen.
+(3) Die Einberufung hat gegen Nachweis an die Mitglieder (Ersatzmitglieder nach § 7a) des Gemeinderats unter Bekanntgabe der Tagesordnung schriftlich und derart zu ergehen, dass sie spätestens am achten Tag vor der Sitzung jedem Mitglied (Ersatzmitglied nach § 7a) zukommt. Die Zustellung der Einberufung kann bei Abwesenheit des Mitglieds des Gemeinderats auch an jede volljährige Person, die im gleichen Haushalt lebt, erfolgen.
+(3a) Die Einberufung kann auch in jeder anderen technisch möglichen Weise, insbesondere elektronisch erfolgen, wenn das Mitglied (Ersatzmitglied nach § 7a) des Gemeinderats dieser Übertragungsart schriftlich zugestimmt hat. In diesem Fall genügt die Sendebestätigung als nachweisliche Zustellung.
+(4) Ist die Zustellung nach Abs. 3 nicht möglich, so ist die Einberufung beim Magistrat zu hinterlegen. Diese Hinterlegung ist durch schriftliche Mitteilung am Wohnsitz des Gemeinderatsmitglieds bekannt zu geben. Die Mitteilung ist in den Briefkasten einzuwerfen oder, wenn dies nicht möglich ist, an der Eingangstür zu befestigen.
 (5) Die vorschriftsmäßige Hinterlegung der Einberufung hat die Wirkung der Zustellung. Die Beschädigung oder das Abreißen der Anzeige hat auf die Gültigkeit der Zustellung keinen Einfluss.
-(6) Bei Festsetzung des Tags und der Stunde der Sitzung ist darauf Bedacht zu nehmen, dass möglichst alle Mitglieder des Gemeinderats an der Sitzung teilnehmen können.
+(6) Bei Festsetzung des Tags und der Stunde der Sitzung muss darauf Rücksicht genommen werden, dass möglichst alle Mitglieder des Gemeinderats an der Sitzung teilnehmen können. Die willkürliche Festsetzung des Tags und der Stunde der Sitzung zu Unzeiten ist nur mit Zustimmung aller Mitglieder des Gemeinderats zulässig.
 
 ## § 34
 <!-- {"label":"§ 34","id":"LBG40004346","since":"2003-08-15"} -->
@@ -401,14 +473,15 @@ Zur Prüfung der Gebarung der Stadt einschließlich der Gebarung der wirtschaftl
 (2) Der Vorsitzende eröffnet und schließt die Sitzungen, leitet die Verhandlungen und sorgt für die Aufrechterhaltung von Ruhe und Ordnung. Er ist jederzeit berechtigt die Sitzung für bestimmte Zeit zu unterbrechen, wobei jedoch die Sitzung spätestens am nächsten Tag zu schließen ist.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40004347","since":"2003-08-15"} -->
+<!-- {"label":"§ 35","id":"LBG40018621","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 35**
 **Tagesordnung**
 (1) Der Bürgermeister setzt die Tagesordnung fest. Die Tagesordnung ist mit dem Punkt „Allfälliges“ abzuschließen; eine Beschlussfassung unter diesem Punkt ist jedoch nur im Falle des Abs. 2 zulässig. Er ist berechtigt, einen auf der Tagesordnung stehenden Gegenstand, ausgenommen im Falle nach den §§ 14 Abs. 2, 17 Abs. 1 und 3, 33 Abs. 2, 35 Abs. 2 und 4, 38 Abs. 2 sowie 75 Abs. 8, vor Beginn der Sitzung abzusetzen. Die Reihenfolge der Verhandlung der Geschäftsstücke bestimmt der Vorsitzende.
+(1a) Der Bürgermeister hat dem Gemeinderat unter dem Tagesordnungspunkt „Allfälliges“ den voraussichtlichen Termin der nächsten Gemeinderatssitzung bekannt zu geben.
 (2) Gegenstände, die nicht auf der Tagesordnung stehen, können nur dann behandelt werden, wenn der Gemeinderat dies einstimmig beschließt. Solche Anträge kann jedes Mitglied des Gemeinderats stellen.
 (3) Die Tagesordnung für die Sitzung des Gemeinderats ist gleichzeitig mit der Zustellung der Einberufung an der Amtstafel der Stadt öffentlich kundzumachen.
-(4) Der Bürgermeister ist verpflichtet einen in den Wirkungsbereich des Gemeinderats fallenden Gegenstand in die Tagesordnung der nächsten Gemeinderatssitzung aufzunehmen, wenn dies von mindestens einem Viertel der Mitglieder des Gemeinderats oder einem Stadtbezirksvorsteher (§ 24) in einer den Stadtbezirk berührenden Angelegenheit schriftlich verlangt wird.
+(4) Der Bürgermeister ist verpflichtet einen in den Wirkungsbereich des Gemeinderats fallenden Gegenstand in die Tagesordnung der nächsten Gemeinderatssitzung aufzunehmen, wenn dies von mindestens einem Viertel der Mitglieder des Gemeinderats oder einem Stadtbezirksvorsteher (§ 24) in einer den Stadtbezirk berührenden Angelegenheit schriftlich verlangt wird. Zudem kann jede Gemeinderatspartei mit schriftlicher Zustimmung aller ihrer Mitglieder die Aufnahme eines Tagesordnungspunkts je Sitzung verlangen. Der Gegenstand dieses Tagesordnungspunkts muss in den Wirkungsbereich des Gemeinderats fallen. Der Bürgermeister ist verpflichtet diesen Tagesordnungspunkt in die nächste Gemeinderatssitzung aufzunehmen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"LBG40004348","since":"2003-08-15"} -->
@@ -419,13 +492,15 @@ Zur Prüfung der Gebarung der Stadt einschließlich der Gebarung der wirtschaftl
 (2) Ein Mitglied des Gemeinderats, welches voraussichtlich länger als drei Monate an der Teilnahme an Gemeinderatssitzungen aus triftigen Gründen verhindert ist, hat dies dem Bürgermeister mitzuteilen, damit dieser bei Zutreffen der Gründe auf eine bestimmte Zeit die Beurlaubung des verhinderten Mitglieds des Gemeinderats ausspricht und das nach den Bestimmungen der Gemeindewahlordnung vorgesehene Ersatzmitglied beruft.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40004349","since":"2003-08-15"} -->
+<!-- {"label":"§ 37","id":"LBG40018622","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 37**
 **Rechte der Mitglieder des Gemeinderats**
 (1) Die Mitglieder des Gemeinderats sind in Ausübung ihres Mandats frei und an keine Weisungen gebunden.
-(2) Die Mitglieder des Gemeinderats sind berechtigt in den Gemeinderatssitzungen zu den einzelnen Verhandlungsgegenständen das Wort zu ergreifen, Anträge zu stellen und das Stimmrecht auszuüben. Sie haben ferner das Recht nach Bekanntgabe der Tagesordnung während der Amtsstunden bis zur Sitzung und während der Sitzung in die Akten von Verhandlungsgegenständen Einsicht zu nehmen.
+(2) Die Mitglieder des Gemeinderats sind berechtigt in den Gemeinderatssitzungen zu den einzelnen Verhandlungsgegenständen das Wort zu ergreifen, Anträge zu stellen und das Stimmrecht auszuüben. Sie haben ferner das Recht nach Bekanntgabe der Tagesordnung während der Amtsstunden bis zur Sitzung und während der Sitzung in die Akten von Verhandlungsgegenständen Einsicht zu nehmen. Das Recht auf Akteneinsicht beinhaltet das Recht, nach Maßgabe der vorhandenen technischen Mittel Kopien anfertigen zu lassen oder an Ort und Stelle Abschriften selbst anzufertigen. Die Bestimmungen über die Amtsverschwiegenheit bleiben hiedurch unberührt.
 (3) In Angelegenheiten des eigenen Wirkungsbereichs der Stadt sind die Mitglieder des Gemeinderats berechtigt, in den Gemeinderatssitzungen Anfragen an den Bürgermeister und an die Mitglieder des Stadtsenats zu richten. Diese Anfragen sind spätestens in der nächsten Sitzung zu beantworten.
+(4) Anfragen nach Abs. 3 können auch schriftlich beim Magistrat eingebracht werden. Die Anfrage ist längstens innerhalb von acht Wochen nach dem Einlangen schriftlich zu beantworten. Findet innerhalb dieser Frist eine Sitzung des Gemeinderats statt, so kann die Anfrage auch mündlich beantwortet werden.
+(5) Anfragen nach Abs. 3 und 4 sind nur insoweit zu beantworten, als dadurch die Besorgung der übrigen Aufgaben der Stadtverwaltung nicht wesentlich beeinträchtigt wird. Anfragen sind nicht zu beantworten, wenn sie offenbar mutwillig verlangt werden, wenn umfangreiche Ausarbeitungen, die zu einer Lähmung des Amtsbetriebs führen würden, erforderlich wären, oder wenn die Informationen dem Anfragenden auf anderem Weg unmittelbar zugänglich sind.
 
 ## § 38
 <!-- {"label":"§ 38","id":"LBG40004350","since":"2003-08-15"} -->
@@ -460,15 +535,16 @@ Beschlüsse, die unter Nichtbeachtung der §§ 15 Abs. 2 und 3, 34, 35 Abs. 2 un
 (2) Der Bürgermeister kann auch andere Bedienstete der Stadt und in besonderen Fällen andere sachkundige Personen für bestimmte Tagesordnungspunkte der Gemeinderatssitzung beiziehen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40004354","since":"2003-08-15"} -->
+<!-- {"label":"§ 42","id":"LBG40018623","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 42**
 **Öffentlichkeit**
-(1) Die Gemeinderatssitzungen sind öffentlich. Aus Gründen der öffentlichen Ordnung kann auf Antrag des Vorsitzenden oder dreier Mitglieder des Gemeinderats die Ausschließung der Öffentlichkeit beschlossen werden, nicht jedoch für Sitzungen, in denen der Gemeindevoranschlag oder der Rechnungsabschluss behandelt wird. Gegenstände, die die Erlassung von Bescheiden zum Inhalt haben, dürfen nur in einer nicht öffentlichen Sitzung behandelt werden.
+(1) Die Gemeinderatssitzungen sind öffentlich. Aus Gründen der öffentlichen Ordnung kann auf Antrag des Vorsitzenden oder dreier Mitglieder des Gemeinderats die Ausschließung der Öffentlichkeit beschlossen werden, nicht jedoch für Sitzungen, in denen der Gemeindevoranschlag oder der Rechnungsabschluss behandelt wird. Gegenstände, die die Erlassung von Bescheiden oder individuelle Personal- und Abgabenangelegenheiten zum Inhalt haben, dürfen nur in einer nicht öffentlichen Sitzung behandelt werden.
 (2) Sollten Zuhörer die Beratungen des Gemeinderats stören, so ist der Vorsitzende berechtigt, nach vorangegangener fruchtloser Ermahnung die Ruhestörer entfernen zu lassen.
+(3) Eine akustische Aufzeichnung der öffentlichen Sitzung ist zulässig. Der Gemeinderat kann mit Beschluss im Einzelfall Einschränkungen verfügen, wenn dies im Interesse eines geordneten Ablaufs der Sitzung geboten erscheint.
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40004355","since":"2003-08-15"} -->
+<!-- {"label":"§ 43","id":"LBG40018624","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 43**
 **Verhandlungsschrift**
@@ -480,21 +556,21 @@ Beschlüsse, die unter Nichtbeachtung der §§ 15 Abs. 2 und 3, 34, 35 Abs. 2 un
 - 5. die Genehmigung bzw. Abänderung oder Nichtgenehmigung der Verhandlungsschrift der letzten Sitzung;
 - 6. alle in der Sitzung gestellten Anträge und gefassten Beschlüsse sowie das Abstimmungsergebnis; bei nicht geheimer Abstimmung die Anführung jener Gemeinderatsmitglieder, die für den Antrag und jener Gemeinderatsmitglieder, die gegen den Antrag gestimmt haben;
 - 7. die an den Bürgermeister oder an die Mitglieder des Stadtsenats gerichteten mündlichen Anfragen und mündliche Anfragebeantwortungen, sofern der Anfragesteller die Aufnahme verlangt.
-(2) Wenn es ein Mitglied des Gemeinderats unmittelbar nach der Abstimmung verlangt, so ist seine vor der Abstimmung zum Gegenstand geäußerte abweichende Meinung in die Verhandlungsschrift aufzunehmen.
+(2) Wenn es ein Mitglied des Gemeinderats bei der Behandlung eines Tagesordnungspunkts verlangt, so ist seine zu diesem Gegenstand geäußerte (abweichende) Meinung in die Verhandlungsschrift aufzunehmen. Das Aufnahmebegehren ist während der Behandlung des Tagesordnungspunkts zu stellen.
 (3) Mit der Abfassung der Verhandlungsschrift ist ein Gemeindebediensteter oder ein vom Gemeinderat aus seiner Mitte bestellter Schriftführer zu betrauen.
-(4) Die Verhandlungsschrift ist binnen acht Tagen nach der Sitzung in Reinschrift zu übertragen und vom Vorsitzenden, Schriftführer und von mindestens zwei Gemeinderäten, die nach Möglichkeit verschiedenen Gemeinderatsparteien angehören sollen, nach Kenntnisnahme zu unterfertigen. Jeder Gemeinderatspartei ist binnen acht Tagen nach Übertragung eine Ausfertigung der Verhandlungsschrift kostenlos zuzusenden.
-(5) Die Verhandlungsschrift ist mindestens drei Amtstage vor der nächsten Sitzung des Gemeinderats während der Amtsstunden im Magistrat zur Einsicht für die Mitglieder des Gemeinderats aufzulegen.
+(4) Die Verhandlungsschrift ist binnen acht Tagen nach der Sitzung in Reinschrift zu übertragen und vom Vorsitzenden, Schriftführer und von mindestens zwei Gemeinderäten, die nach Möglichkeit verschiedenen Gemeinderatsparteien angehören sollen, nach Kenntnisnahme zu unterfertigen. Jeder Gemeinderatspartei ist binnen weiterer acht Tage nach Übertragung eine Ausfertigung der Verhandlungsschrift kostenlos zuzusenden.
+(5) Die Verhandlungsschrift ist mindestens acht Tage vor der nächsten Sitzung des Gemeinderats während der Amtsstunden im Magistrat zur Einsicht für die Mitglieder des Gemeinderats aufzulegen.
 (6) Den Mitgliedern des Gemeinderats steht es frei, gegen den Inhalt der Verhandlungsschrift mündlich oder schriftlich spätestens in der nächsten Sitzung Einwendungen zu erheben, worüber in derselben Sitzung zu beschließen ist.
-(7) Die Einsichtnahme in die genehmigten Verhandlungsschriften, die in der Magistratsdirektion aufzubewahren sind, ist während der Amtsstunden im Magistrat jedem wahlberechtigten Gemeindemitglied erlaubt.
+(7) Die Einsichtnahme in die genehmigten Verhandlungsschriften, die in der Magistratsdirektion aufzubewahren sind, ist während der Amtsstunden im Magistrat jedermann erlaubt.
 (8) Über Angelegenheiten, die nicht öffentlich behandelt werden, ist eine gesonderte Verhandlungsschrift zu führen. Abs. 4 letzter Satz und Abs. 7 sind auf diese nicht anzuwenden.
 (9) Für die Verhandlungsschrift einer Sitzung des Stadtsenats und der Ausschüsse gilt Abs. 1 bis 3 sowie 5 und 6 sinngemäß. Die Verhandlungsschrift ist binnen acht Tagen nach der Sitzung in Reinschrift zu übertragen und vom Vorsitzenden, Schriftführer und einem weiteren Mitglied des Stadtsenats bzw. Ausschusses, das nach Möglichkeit einer vom Vorsitzenden verschiedenen Gemeinderatspartei angehören soll, nach Kenntnisnahme zu unterfertigen. Die Verhandlungsschrift ist in der Magistratsdirektion aufzubewahren. Jedem Mitglied des Gemeinderats steht die Einsichtnahme in die Verhandlungsschrift offen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"LBG40004356","since":"2003-08-15"} -->
+<!-- {"label":"§ 44","id":"LBG40018625","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 44**
 **Geschäftsordnung**
-(1) Der Gemeinderat hat eine Geschäftsordnung zu beschließen.
+(1) Der Gemeinderat hat zu Beginn jeder Funktionsperiode eine Geschäftsordnung zu beschließen.
 (2) Die Geschäftsordnung hat jedenfalls nähere Bestimmungen über die Stellung von Anträgen zu einem Gegenstand der Tagesordnung, über die Wortmeldungen, über Anträge zur Geschäftsordnung und über die Ausübung der Sitzungspolizei durch den Vorsitzenden zu enthalten.
 
 ## § 45
@@ -508,16 +584,22 @@ Beschlüsse, die unter Nichtbeachtung der §§ 15 Abs. 2 und 3, 34, 35 Abs. 2 un
 (2) In den Angelegenheiten des vom Land übertragenen Wirkungsbereichs sind der Bürgermeister sowie die mit der Vollziehung durch ihn beauftragten Organe oder deren Mitglieder wegen Gesetzesverletzung sowie wegen Nichtbefolgung einer Verordnung oder einer Weisung, soweit ihnen Vorsatz oder grobe Fahrlässigkeit zur Last fällt, der Landesregierung verantwortlich und können von dieser ihres Amts verlustig erklärt werden. Die allfällige Mitgliedschaft zum Gemeinderat wird hiedurch nicht berührt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"LBG40004358","since":"2003-08-15"} -->
+<!-- {"label":"§ 46","id":"LBG40018626","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 46**
 **Befangenheit**
 (1) Die Mitglieder der Kollegialorgane der Stadt sind von der Beratung und der Beschlussfassung über einen Verhandlungsgegenstand wegen Befangenheit ausgeschlossen:
-- 1. in Sachen, an denen sie selbst, der andere Eheteil, ein Verwandter oder Verschwägerter in auf- oder absteigender Linie, ein Geschwisterkind oder eine Person, die noch näher verwandt oder im gleichen Grad verschwägert ist, beteiligt sind;
+- 1. in Sachen, an denen
+  - a) sie selbst oder der Ehegatte,
+  - b) die Verwandten in gerader Linie und die Verwandten zweiten, dritten und vierten Grades in der Seitenlinie,
+  - c) die Verschwägerten in gerader Linie und die Verschwägerten zweiten Grades in der Seitenlinie,
+  - d) die Wahleltern und Wahlkinder und die Pflegeeltern und Pflegekinder,
+  - e) Personen, die miteinander in Lebensgemeinschaft leben, sowie Kinder und Enkel einer dieser Personen im Verhältnis zur anderen Person sowie
+  - f) der eingetragene Partner beteiligt sind;
 - 2. in Sachen ihrer Wahl- oder Pflegeeltern, Wahl- oder Pflegekinder, ihres Mündels oder Pflegebefohlenen;
 - 3. in Sachen, in denen sie als Bevollmächtigte einer Partei bestellt waren oder noch bestellt sind;
-- 4. in Berufungsverfahren, wenn sie an der Erlassung des angefochtenen Bescheids in unterer Instanz mitgewirkt haben;
-- 5. wenn sonstige wichtige Gründe vorliegen, die geeignet sind ihre volle Unbefangenheit in Zweifel zu setzen.
+- 4. im Berufungsverfahren, wenn sie an der Erlassung des angefochtenen Bescheids in unterer Instanz mitgewirkt haben;
+- 5. wenn sonstige wichtige Gründe vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu ziehen.
 (2) Auf besonderen Beschluss des Gemeinderats können sie jedoch der Beratung zwecks Erteilung von Auskünften beigezogen werden; auch in diesem Falle ist in ihrer Abwesenheit Beschluss zu fassen.
 (3) Eine Befangenheit liegt nicht vor, wenn die im Abs. 1 genannten Organe an einem Verhandlungsgegenstand lediglich als Angehörige einer Berufs- oder Bevölkerungsgruppe beteiligt sind.
 (4) Wird zufolge Befangenheit der Gemeinderat beschlussunfähig, so entscheidet über dessen Antrag die Landesregierung als Aufsichtsbehörde; bei Beschlussunfähigkeit eines anderen Kollegialorgans entscheidet der Gemeinderat.
@@ -527,6 +609,7 @@ Beschlüsse, die unter Nichtbeachtung der §§ 15 Abs. 2 und 3, 34, 35 Abs. 2 un
 - 3. im Falle des Verlangens einer Volksabstimmung über die Absetzung des Bürgermeisters und im Falle des Misstrauensvotums gegen den Bürgermeister oder ein sonstiges Mitglied des Stadtsenats;
 - 4. im Falle der Abberufung der Ausschüsse (§ 31) und der Stadtbezirksvorsteher.
 (6) Die Befangenheitsbestimmungen der Abs. 1 und 3 gelten auch für die nicht in kollegialer Beratung und Beschlussfassung durchzuführenden Tätigkeiten des Bürgermeisters und der sonstigen Mitglieder des Stadtsenats und des Gemeinderats. Bei Gefahr im Verzug hat jedoch das befangene Organ die unaufschiebbaren Amtshandlungen selbst vorzunehmen.
+(7) Die Befangenheitsbestimmungen gelten sinngemäß auch für die Ersatzmitglieder nach § 7a.
 
 ## § 47
 <!-- {"label":"§ 47","id":"LBG40004359","since":"2003-08-15"} -->
@@ -539,13 +622,13 @@ Beschlüsse, die unter Nichtbeachtung der §§ 15 Abs. 2 und 3, 34, 35 Abs. 2 un
 (4) Die Urkunden sind mit dem Stadtsiegel zu versehen. Aufsichtsbehördliche Genehmigungen sind auf der Urkunde ersichtlich zu machen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"LBG40004360","since":"2003-08-15"} -->
+<!-- {"label":"§ 48","id":"LBG40018627","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **8. Abschnitt**
 **Mitwirkung der Gemeindemitglieder an der Vollziehung**
 **§ 48**
 **Gemeindeversammlung**
-Zur Information und Kommunikation zwischen der Stadtverwaltung und den Gemeindemitgliedern hat der Bürgermeister mindestens einmal jährlich eine Gemeindeversammlung durchzuführen. Gemeindeversammlungen können auch für Stadtbezirke gesondert abgehalten werden.
+Zur Information und Kommunikation zwischen der Stadtverwaltung und den Gemeindemitgliedern kann der Bürgermeister eine Gemeindeversammlung durchzuführen. Gemeindeversammlungen können auch für Stadtbezirke gesondert abgehalten werden.
 
 ## § 49
 <!-- {"label":"§ 49","id":"LBG40004361","since":"2003-08-15"} -->
@@ -562,13 +645,14 @@ verlangt wird. Die Volksbefragung ist mit Verordnung des Gemeinderats anzuordnen
 (3) Das Ergebnis der Volksbefragung ist zum Gegenstand der Beratung und Entscheidung des zuständigen Stadtorgans zu machen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40004362","since":"2003-08-15"} -->
+<!-- {"label":"§ 50","id":"LBG40018628","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 50**
 **Bürgerinitiative**
 (1) Das Recht der Bürgerinitiative umfasst das Verlangen auf Erlassung, Änderung oder Aufhebung von Verordnungen und sonstigen Maßnahmen in Angelegenheiten des eigenen Wirkungsbereichs der Stadt. Bürgerinitiativen können für die ganze Stadt oder für Stadtbezirke durchgeführt werden.
 (2) Eine Bürgerinitiative kann sich sowohl auf den Bereich der Hoheitsverwaltung der Stadt beziehen als auch an die Stadt als Träger von Privatrechten richten.
 (3) Das zuständige Stadtorgan hat über die Bürgerinitiative innerhalb eines Jahres zu entscheiden, wenn die Initiative von mindestens 20 % der zum Gemeinderat Wahlberechtigten oder in Angelegenheiten, die sich ausschließlich auf einen Stadtbezirk beziehen, von mindestens 20 %, jedoch nicht weniger als 50 der in diesem Stadtbezirk zum Gemeinderat Wahlberechtigten unterstützt wird. Die Entscheidung des zuständigen Stadtorgans über die Bürgerinitiative ist vom Bürgermeister durch Anschlag an der Amtstafel kundzumachen.
+(4) Der Antragsteller einer Bürgerinitiative, die von mindestens 10 % der zum Gemeinderat Wahlberechtigten unterstützt wird, kann verlangen, dass der Bürgermeister über das Vorhaben, auf das sich die Initiative bezieht, Auskünfte erteilt. Einem solchen Verlangen ist innerhalb von sechs Wochen zu entsprechen, sofern nicht Gründe der Amtsverschwiegenheit entgegenstehen.
 
 ## § 51
 <!-- {"label":"§ 51","id":"LBG40004363","since":"2003-08-15"} -->
@@ -651,16 +735,23 @@ Soweit es sich hiebei um Angelegenheiten handelt, in denen die Gesetzgebung dem 
 Der übertragene Wirkungsbereich umfasst die Angelegenheiten, die die Stadt nach Maßgabe der Bundesgesetze im Auftrag und nach den Weisungen der Organe des Bundes oder nach Maßgabe der Landesgesetze im Auftrag und nach den Weisungen der Organe des Landes zu besorgen hat. Hiezu gehören auch jene Angelegenheiten, die von der Stadt auf dem Gebiet der Bezirksverwaltung zu besorgen sind.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40004370","since":"2003-08-15"} -->
+<!-- {"label":"§ 58","id":"LBG40018629","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
-**5. Hauptstück**
-**Gemeindewirtschaft und Haushaltsführung**
-**1. Abschnitt**
-**Gemeindewirtschaft**
 **§ 58**
 **Begriff des Gemeindeeigentums**
 (1) Alle der Stadt gehörigen beweglichen und unbeweglichen Sachen sowie die ihr zustehenden Rechte bilden das Gemeindeeigentum. Es besteht aus dem Gemeindevermögen, dem öffentlichen Gut und dem Gemeindegut.
-(2) Das Gemeindeeigentum ist in seinem Gesamtwert möglichst ungeschmälert zu erhalten.
+(2) Das Eigentum der Stadt ist in seinem Gesamtwert möglichst ungeschmälert zu erhalten und, soweit es ertragsfähig ist, derart zu verwalten, dass ein möglichst großer und dauernder Ertrag daraus erzielt wird. Ein großer und dauernder Ertrag kann auch in einem sozialen Wert bestehen.
+(3) Erlöse aus Vermögensveräußerungen sind zur Schaffung neuer Vermögenswerte oder zur vorzeitigen Tilgung bestehender Darlehensschulden außerhalb des Tilgungsplanes zu verwenden.
+(4) Bei allen Finanzgeschäften mit Ausnahme von
+- 1. Spareinlagen
+- 2. Festgeld
+- 3. Kassenkredite
+- 4. mündelsichere Veranlagungen
+- 5. Kontoüberziehung
+- 6. Darlehen, Schuldscheindarlehen und
+- 7. Leasingverträge oder leasingähnliche Finanzierungsformen, die wirtschaftlich einer Kreditverpflichtung gleichkommen,
+muss dem Gemeinderat vor Beschlussfassung eine schriftliche Risikoanalyse über das Finanzgeschäft vorliegen. Diese Risikoanalyse ist von einer auf derartige Beratungen spezialisierten Einrichtung zu erstellen, die Finanzprodukte weder anbietet noch vermittelt. Das Finanzgeschäft samt Risikoanalyse ist der Aufsichtsbehörde vor Beschlussfassung zur Kenntnis zu bringen. Finanzgeschäfte mit Fremdwährungsrisiko dürfen nicht getätigt oder abgeschlossen werden.
+(5) Die Landesregierung kann durch Verordnung nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit Richtlinien über den Abschluss von Finanzgeschäften festlegen.
 
 ## § 59
 <!-- {"label":"§ 59","id":"LBG40004371","since":"2003-08-15"} -->
@@ -671,13 +762,17 @@ Der übertragene Wirkungsbereich umfasst die Angelegenheiten, die die Stadt nach
 (2) Das Gemeindevermögen ist pfleglich und entsprechend seiner Zweckbestimmung nach wirtschaftlichen Grundsätzen zu verwalten, wobei beim ertragsfähigen Vermögen der größte dauernde Nutzen gezogen werden soll. Für Vermögensgegenstände, die einer Abnützung oder Wertminderung unterliegen oder aus diesen oder anderen Ursachen ersetzt oder wegen wachsenden Bedarfs erweitert werden müssen, sollen die Mittel zur Instandhaltung, zur Ersatzbeschaffung oder zur Erweiterung aus Mitteln des Voranschlags angesammelt werden (Instandhaltungs-, Erneuerungs- und Erweiterungsrücklagen).
 
 ## § 60
-<!-- {"label":"§ 60","id":"LBG40004372","since":"2003-08-15"} -->
+<!-- {"label":"§ 60","id":"LBG40018630","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 60**
 **Wirtschaftliche Unternehmungen**
-(1) Zum Gemeindevermögen gehören auch wirtschaftliche Unternehmungen der Stadt.
-(2) Die Stadt kann ein wirtschaftliches Unternehmen betreiben, wenn dieses der Sparsamkeit, Wirtschaftlichkeit, Zweckmäßigkeit und kaufmännischen Grundsätzen entspricht.
-(3) Für die Beteiligung der Stadt an wirtschaftlichen Unternehmungen gilt Abs. 2 sinngemäß.
+(1) Zum Gemeindevermögen gehören auch wirtschaftliche Unternehmungen der Stadt. Wirtschaftliche Unternehmungen der Stadt sind als Eigenunternehmungen ohne eigene Rechtspersönlichkeit, die von der Stadt im eigenen Namen in einer besonderen Organisationseinheit betrieben werden, zu führen.
+(2) Die Stadt kann weiters wirtschaftliche Unternehmungen errichten oder sich an solchen beteiligen, die in Form einer eigenen Rechtspersönlichkeit betrieben werden (ausgegliederte Unternehmungen).
+(3) Die Stadt darf wirtschaftliche Unternehmungen nur errichten, betreiben, erweitern oder sich an wirtschaftlichen Unternehmungen beteiligen, wenn
+- 1. die Unternehmungen der Sparsamkeit, Wirtschaftlichkeit, Zweckmäßigkeit und den kaufmännischen Grundsätzen entsprechen und
+- 2. die Art und der Umfang der Unternehmung in einem angemessenen Verhältnis zur voraussichtlichen Leistungsfähigkeit der Stadt steht und der Befriedigung des Bedarfes der Bevölkerung oder einem überörtlichen Interesse dient.
+(4) Für wirtschaftliche Unternehmungen gemäß Abs. 1, die marktbestimmte Tätigkeiten zum Gegenstand haben, hat der Gemeinderat durch Beschluss ein Betriebsstatut zu erlassen und einen Betriebsleiter zu bestimmen.
+(5) Bei Unternehmungen gemäß Abs. 2, die unter beherrschendem Einfluss der Stadt stehen, ist vorzusehen, dass dem Gemeinderat jährlich ein Bericht der Geschäftsführung über die wirtschaftliche Situation und die voraussichtliche Entwicklung der jeweiligen Unternehmungen vorzulegen ist.
 
 ## § 61
 <!-- {"label":"§ 61","id":"LBG40004373","since":"2003-08-15"} -->
@@ -701,21 +796,21 @@ Der übertragene Wirkungsbereich umfasst die Angelegenheiten, die die Stadt nach
 (7) Die gesetzlichen Bestimmungen auf dem Gebiet der Bodenreform werden durch Abs. 1 bis 6 nicht berührt.
 
 ## § 63
-<!-- {"label":"§ 63","id":"LBG40004375","since":"2003-08-15"} -->
+<!-- {"label":"§ 63","id":"LBG40018631","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 63**
-**Eigentumsverzeichnis**
-Das gesamte Gemeindeeigentum, die Rechte und Verpflichtungen sowie die Beteiligungen der Stadt sind laufend zu erfassen.
+**Vermögensverzeichnis**
+Das gesamte Vermögen der Stadt, ihre Rechte und Verpflichtungen sowie ihre Beteiligungen sind laufend zu erfassen. Der Stand des Vermögens zu Beginn des Haushaltsjahres, die Veränderungen (Zu- und Abgänge) während des Haushaltsjahres und der Stand des Vermögens am Ende des Haushaltsjahres sind auszuweisen.
 
 ## § 63a
-<!-- {"label":"§ 63a","id":"LBG40013335","since":"2012-01-01","amended_by":"LGBl. Nr. 35/2012"} -->
+<!-- {"label":"§ 63a","id":"LBG40018632","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **2. Abschnitt**
 **Haushaltsführung**
 **§ 63a**
 **Mittelfristiger Finanzplan**
 (1) Die Stadt hat für einen Zeitraum von fünf Haushaltsjahren einen mittelfristigen Finanzplan aufzustellen. Bei der Beschlussfassung über den Voranschlag hat sich die Stadt an den Vorgaben des mittelfristigen Finanzplans zu orientieren. Das erste Haushaltsjahr des mittelfristigen Finanzplans fällt mit dem Haushaltsjahr zusammen, für das jeweils der Voranschlag erstellt wird.
-(2) Die Erstellung des mittelfristigen Finanzplans hat unter Berücksichtigung jener Grundsätze und Empfehlungen zu erfolgen, die das nach Art. 6 der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden über eine Weiterführung der stabilitätsorientierten Budgetpolitik (Österreichischer Stabilitätspakt 2011), LGBl. Nr. 72/2011, eingerichtete Koordinationskomitee des Landes festlegt. Nähere Regelungen zur Erstellung des mittelfristigen Finanzplans entsprechend dem Österreichischen Stabilitätspakt 2011 werden durch Verordnung der Landesregierung festgelegt.
+(2) Die Erstellung des mittelfristigen Finanzplans hat unter Berücksichtigung jener Grundsätze und Empfehlungen zu erfolgen, die entsprechend der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden über einen Stabilitätspakt 2012 - ÖstP 2012, LGBl. Nr. 5/2013, vorgegeben werden.
 (3) Der mittelfristige Finanzplan ist jährlich zugleich mit dem Voranschlag für das nächste Haushaltsjahr der Entwicklung anzupassen und um ein weiteres Haushaltsjahr fortzuführen.
 
 ## § 64
@@ -737,18 +832,20 @@ Außerordentliche Einnahmen sind:
 (6) Wurde das Stadtgebiet gemäß § 2 Abs. 2 in Stadtbezirke unterteilt, müssen - unbeschadet der gemäß § 16 Abs. 1 des Finanz-Verfassungsgesetzes 1948 erfolgten Regelung der Voranschläge - Ausgaben den einzelnen Stadtbezirken zugeordnet werden.
 
 ## § 65
-<!-- {"label":"§ 65","id":"LBG40013336","since":"2012-01-01","amended_by":"LGBl. Nr. 35/2012"} -->
+<!-- {"label":"§ 65","id":"LBG40018633","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 65**
 **Beschlussfassung über den Voranschlag**
 (1) Der Bürgermeister hat nach Anhörung des Stadtsenats den Voranschlagsentwurf zu erstellen und im Magistrat zur öffentlichen Einsicht aufzulegen. Die Auflage ist in ortsüblicher Weise mit dem Hinweis kundzumachen, dass es jedem wahlberechtigten Gemeindemitglied freisteht, zum Voranschlagsentwurf innerhalb der Auflagefrist beim Magistrat schriftliche Einwendungen einzubringen. Eingebrachte Einwendungen sind dem Voranschlagsentwurf beizuschließen und bei den Beratungen des Gemeinderats über den Voranschlag auch in Erwägung zu ziehen. Jeder Gemeinderatspartei ist binnen drei Tagen nach Beginn der Auflagefrist eine Ausfertigung des Voranschlagsentwurfs kostenlos zuzusenden.
 (2) Bei der Beratung und Beschlussfassung über den Voranschlag hat der Gemeinderat gleichzeitig zu beschließen:
-- 1. die Abgaben, insbesondere die jährlich festzusetzenden Abgabensätze und die Entgelte für die Benützung von Gemeindeeinrichtungen und -anlagen;
+- 1. die Abgaben, insbesondere die festzusetzenden Abgabensätze und die Entgelte für die Benützung von Gemeindeeinrichtungen und -anlagen; bei bereits in der Stadt bestehenden Abgaben bedarf es lediglich eines Beschlusses des Gemeinderats, wenn Änderungen gegenüber dem vorangegangenen Haushaltsjahr beabsichtigt oder erforderlich sind;
 - 2. die Höhe der zur rechtzeitigen Leistung von Ausgaben des ordentlichen Haushalts erforderlichen Kassenkredite (§ 71);
 - 3. den Gesamtbetrag der Darlehen, die zur Deckung der Erfordernisse des außerordentlichen Voranschlags aufzunehmen sind;
 - 4. den Dienstpostenplan und
 - 5. den mittelfristigen Finanzplan (§ 63a).
-(3) Nach der Beschlussfassung sind zwei Ausfertigungen des Voranschlags und des mittelfristigen Finanzplans der Aufsichtsbehörde vorzulegen.
+(3) Bei der Beschlussfassung des Voranschlags sind die Grundsätze über die Haushaltskoordinierung, die das nach Art. 14 der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden über einen Stabilitätspakt 2012 - ÖstP 2012, LGBl. Nr. 5/2013, eingerichtete Koordinationskomitee des Landes festlegt, einzuhalten.
+(4) Nach Beschlussfassung hat der Bürgermeister den Voranschlag und den mittelfristigen Finanzplan unverzüglich der Aufsichtsbehörde vorzulegen. Sofern der Voranschlag nicht rechtzeitig beschlossen werden kann, hat der Bürgermeister bis spätestens 31. Jänner des Haushaltsjahres den Entwurf des Voranschlags der Aufsichtsbehörde vorzulegen. Gleiches gilt für den mittelfristigen Finanzplan.
+(5) Der Bürgermeister hat den Voranschlag oder den Entwurf des Voranschlags (Abs. 4) und den mittelfristigen Finanzplan oder den Entwurf des mittelfristigen Finanzplans (Abs. 4) der Aufsichtsbehörde im Wege der Datenfernverarbeitung zu übermitteln. Der Aufsichtsbehörde ist eine Ausfertigung des Voranschlags oder Voranschlagsentwurfes und des mittelfristigen Finanzplans oder Entwurfes des mittelfristigen Finanzplans auch in schriftlicher Form vorzulegen.
 
 ## § 66
 <!-- {"label":"§ 66","id":"LBG40004378","since":"2003-08-15"} -->
@@ -774,31 +871,35 @@ Verpflichtungen zu erfüllen sowie die laufenden Ausgaben zu leisten, die bei sp
 (4) Auf den Nachtragsvoranschlag sind die §§ 64 und 65 sinngemäß anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"LBG40004380","since":"2003-08-15"} -->
+<!-- {"label":"§ 68","id":"LBG40018634","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 68**
 **Durchführung des Voranschlags**
-(1) Das Anordnungsrecht übt - unbeschadet des Abs. 2 - der Bürgermeister aus. Er kann jedoch unter seiner Verantwortung einem Mitglied des Stadtsenats, dem Stadtbezirksvorsteher (§ 24) oder einem Bediensteten ein bestimmtes Anordnungsrecht übertragen, ausgenommen Personen, die bei der Führung der Kassen- oder Rechnungsgeschäfte der Stadt oder bei Gebarungsüberprüfungen mitzuwirken haben. Zahlungen, die den Bürgermeister betreffen, ordnet der Vizebürgermeister an.
+(1) Das Anordnungsrecht übt - unbeschadet des Abs. 2 - der Bürgermeister aus. Er kann jedoch unter seiner Verantwortung einem Mitglied des Stadtsenats, dem Stadtbezirksvorsteher (§ 24) oder einem Bediensteten ein bestimmtes Anordnungsrecht schriftlich übertragen, ausgenommen Personen, die bei der Führung der Kassen- oder Rechnungsgeschäfte der Stadt oder bei Gebarungsüberprüfungen mitzuwirken haben. Zahlungen, die den Bürgermeister betreffen, ordnet der Vizebürgermeister an.
 (2) In jenen Angelegenheiten, in denen Ausgaben im Voranschlag einem Stadtbezirk zugeordnet wurden (§ 64 Abs. 6), steht dem Stadtbezirksvorsteher das Anordnungsrecht hinsichtlich der zugeordneten Ausgaben zu.
 (3) Die anordnungsbefugten Organe der Stadt sind an den Voranschlag (Voranschlagsprovisorium, Nachtragsvoranschlag) gebunden. Die bewilligten Voranschlagsmittel sind nur insoweit und nicht früher in Anspruch zu nehmen, als es bei einer wirtschaftlichen, sparsamen und zweckmäßigen Verwaltung erforderlich ist. Über Ausgabenansätze darf nur bis zum Ablauf des Rechnungsjahres verfügt werden.
 (4) Wenn in Fällen äußerster Dringlichkeit bei Gefahr im Verzug die rechtzeitige Einholung eines Gemeinderatsbeschlusses ohne großen Schaden nicht möglich ist, darf der Bürgermeister nach Anhörung sämtlicher zur Verfügung stehender Mitglieder des Gemeinderats die dringend notwendigen außer- und überplanmäßigen Ausgaben unter eigener Verantwortlichkeit anordnen, muss jedoch unverzüglich die nachträgliche Genehmigung des Gemeinderats erwirken.
 
 ## § 69
-<!-- {"label":"§ 69","id":"LBG40004381","since":"2003-08-15"} -->
+<!-- {"label":"§ 69","id":"LBG40018635","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 69**
 **Aufnahme von Darlehen**
 (1) Darlehen dürfen nur im Rahmen des außerordentlichen Voranschlags zur Bestreitung eines außerordentlichen Bedarfs aufgenommen werden, wenn eine anderweitige Bedeckung fehlt und die Verzinsung und Tilgung des aufzunehmenden Darlehens die Erfüllung der der Stadt obliegenden gesetzlichen Aufgaben und der privatrechtlichen Verpflichtungen nicht gefährdet.
-(2) Wenn Darlehen aufgenommen werden, die mit dem Gesamtbetrag auf einmal zur Rückzahlung fällig werden, sind die Mittel zur Tilgung in einer Tilgungsrücklage anzusammeln.
+(2) Darlehen, die das nach dem Voranschlags- und Rechnungsquerschnitt zu ermittelnde Maastricht-Defizit (Finanzierungssaldo) nachteilig verändern, dürfen nur aufgenommen werden, wenn
+- 1. sie den Grundsätzen über die Haushaltskoordinierung entsprechen, die das nach der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden über einen Stabilitätspakt 2012 - ÖstP 2012, LGBl. Nr. 5/2013, eingerichtete Koordinationskomitee des Landes festlegt, und
+- 2. die Prüfung aller anderen Finanzierungsmöglichkeiten sie unumgänglich erscheinen lässt.
+(3) Darlehen, die für Zwecke einer wirtschaftlichen Unternehmung aufgenommen werden sollen, die in Form eines marktbestimmten Betriebs geführt werden könnte, dürfen unbeschadet anderer gesetzlicher Bestimmungen nur aufgenommen werden, wenn die Stadt für diesen Zweck einen marktbestimmten Betrieb einrichtet.
+(4) Wenn Darlehen aufgenommen werden, die mit dem Gesamtbetrag auf einmal zur Rückzahlung fällig werden, sind die Mittel zur Tilgung in einer Tilgungsrücklage anzusammeln.
 
 ## § 70
-<!-- {"label":"§ 70","id":"LBG40013337","since":"2012-01-01","amended_by":"LGBl. Nr. 35/2012"} -->
+<!-- {"label":"§ 70","id":"LBG40018636","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 70**
 **Gewährung von Darlehen und Übernahme von Haftungen**
 (1) Die Stadt darf Darlehen nur gewähren sowie Bürgschaften und sonstige Haftungen nur übernehmen, wenn hiefür ein besonderes Interesse der Stadt gegeben ist und der Schuldner den Nachweis erbringt, dass eine ordnungsgemäße Verzinsung und Tilgung gesichert ist.
 (2) Die Stadt darf Haftungen nur übernehmen, wenn sie befristet sind und der Betrag für den gehaftet wird, ziffernmäßig bestimmt ist. Sie hat sicherzustellen, dass Ausgliederungen, die dem Sektor Staat zuzuordnen sind und im Verantwortungsbereich der Stadt liegen, nur unter denselben Voraussetzungen Haftungen übernehmen.
-(3) Soweit dies zur Erfüllung der Verpflichtung aus der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden über eine Weiterführung der stabilitätsorientierten Budgetpolitik (Österreichischer Stabilitätspakt 2011, LGBl. Nr. 72/2011) erforderlich ist, hat die Landesregierung durch Verordnung weitere Voraussetzungen für die Übernahme von Haftungen, insbesondere eine Haftungsobergrenze festzulegen und zu bestimmen, welche Risikovorsorge für den Fall einer Inanspruchnahme zu bilden ist.
+(3) Soweit dies zur Erfüllung der Verpflichtung aus der Vereinbarung zwischen dem Bund, den Ländern und den Gemeinden über einen Stabilitätspakt 2012 - ÖstP 2012, LGBl. Nr. 5/2013, erforderlich ist, hat die Landesregierung durch Verordnung weitere Voraussetzungen für die Übernahme von Haftungen, insbesondere eine Haftungsobergrenze festzulegen und zu bestimmen, welche Risikovorsorge für den Fall einer Inanspruchnahme zu bilden ist.
 
 ## § 71
 <!-- {"label":"§ 71","id":"LBG40004383","since":"2003-08-15"} -->
@@ -808,7 +909,7 @@ Verpflichtungen zu erfüllen sowie die laufenden Ausgaben zu leisten, die bei sp
 Zur rechtzeitigen Leistung von Ausgaben des ordentlichen Haushalts kann die Stadt Kassenkredite aufnehmen. Diese sind aus ordentlichen Einnahmen innerhalb des Haushaltsjahres zurückzuzahlen und dürfen ein Sechstel der veranschlagten Einnahmen des ordentlichen Haushalts nicht überschreiten.
 
 ## § 72
-<!-- {"label":"§ 72","id":"LBG40013338","since":"2012-01-01","amended_by":"LGBl. Nr. 35/2012"} -->
+<!-- {"label":"§ 72","id":"LBG40018637","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 72**
 **Erstellung des Rechnungsabschlusses**
@@ -816,16 +917,17 @@ Zur rechtzeitigen Leistung von Ausgaben des ordentlichen Haushalts kann die Stad
 (2) Bei Erstellung des Rechnungsabschlusses sind die vom Bundesministerium für Finanzen im Einvernehmen mit dem Rechnungshof auf Grund des Finanz-Verfassungsgesetzes 1948 erlassenen Vorschriften und Richtlinien zu beachten.
 (3) Der Rechnungsabschluss ist vor der Vorlage an den Gemeinderat, die spätestens drei Monate nach Ablauf des Haushaltsjahres zu erfolgen hat, im Magistrat zur öffentlichen Einsicht aufzulegen. Die Auflage ist mit dem Hinweis kundzumachen, dass es jedem wahlberechtigten Gemeindemitglied freisteht, zum Rechnungsabschluss innerhalb der Auflagefrist (§ 78) beim Magistrat schriftliche Einwendungen einzubringen. Allfällig eingebrachte Einwendungen sind dem Rechnungsabschluss bei Vorlage an den Gemeinderat anzuschließen. Jeder Gemeinderatspartei ist binnen drei Tagen nach Beginn der Auflagefrist eine Ausfertigung des aufgelegten Rechnungsabschlusses kostenlos zuzusenden.
 (4) Falls sich bei der Beratung des Rechnungsabschlusses durch den Gemeinderat keine Anstände ergeben oder die Anstände behoben wurden, hat der Gemeinderat über den Rechnungsabschluss zu beschließen.
-(5) Der Rechnungsabschluss ist nach Genehmigung durch den Gemeinderat der Aufsichtsbehörde vorzulegen.
+(5) Der Gemeinderat hat den Rechnungsabschluss so zeitgerecht zu genehmigen, dass dieser spätestens vier Monate nach Ablauf des Haushaltsjahres der Aufsichtsbehörde vorgelegt werden kann.
+(6) Der Bürgermeister hat den Rechnungsabschluss (Abs. 5) der Aufsichtsbehörde im Wege der Datenfernverarbeitung zu übermitteln. Solange die Stadt über diese technische Möglichkeit nicht verfügt, kann die Datenübermittlung mittels maschinell lesbarer Datenträger erfolgen. Über Verlangen der Aufsichtsbehörde ist dieser eine Ausfertigung des Rechnungsabschlusses auch in schriftlicher Form vorzulegen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"LBG40004385","since":"2003-08-15"} -->
+<!-- {"label":"§ 73","id":"LBG40018638","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **3. Abschnitt**
 **Kassen-, Rechnungs- und Prüfungswesen**
 **§ 73**
 **Kassenführung**
-(1) Für die Abwicklung der Kassengebarung und Rechnungsführung in der Stadt ist der vom Gemeinderat zu bestellende Kassenführer zuständig.
+(1) Für die Abwicklung der Kassengebarung und Rechnungsführung in der Stadt ist der vom Gemeinderat zu bestellende Kassenführer zuständig. Ist die Funktion des Kassenführers unbesetzt oder steht fest, dass der Kassenführer voraussichtlich durch mehr als zwei Wochen seine Funktion nicht ausüben kann, hat der Bürgermeister für diese Zeit einen Gemeindebediensteten als Kassenführer zu bestellen.
 (2) Der Bürgermeister oder sonstige anordnungsbefugte Organe der Stadt dürfen weder die Stadtkasse führen noch Zahlungen leisten oder entgegennehmen.
 (3) Der Kassenführer darf Zahlungen aus der Stadtkasse nur auf schriftliche, eigenhändig unterfertigte Anweisung eines Anweisungsberechtigten (§ 68) leisten.
 
@@ -837,51 +939,65 @@ Zur rechtzeitigen Leistung von Ausgaben des ordentlichen Haushalts kann die Stad
 Alle Einnahmen und Ausgaben der Stadt sind in zeit- und sachgeordneter Reihenfolge in der dem Voranschlag entsprechenden Ordnung festzuhalten. Die Buchführung ist so einzurichten, dass sie als Grundlage für die Prüfung der Kassenbestände und für die Erstellung des Rechnungsabschlusses herangezogen werden kann.
 
 ## § 75
-<!-- {"label":"§ 75","id":"LBG40004387","since":"2003-08-15"} -->
+<!-- {"label":"§ 75","id":"LBG40018639","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 75**
 **Prüfungsausschuss**
-(1) Der Gemeinderat überwacht die gesamte Gebarung der Stadt einschließlich der öffentlichen Einrichtungen und wirtschaftlichen Unternehmungen. Zu diesem Zweck hat er aus seiner Mitte nach den Grundsätzen des § 31 Abs. 2 einen Prüfungsausschuss zu wählen, wobei diesem von jeder Gemeinderatspartei mindestens ein Mitglied anzugehören hat. Gehört der Bürgermeister der stärksten Gemeinderatspartei an, so ist der Obmann des Prüfungsausschusses auf Vorschlag der zweitstärksten Gemeinderatspartei, der Obmannstellvertreter auf Vorschlag der stärksten Gemeinderatspartei zu bestellen. Gehört der Bürgermeister nicht der stärksten Gemeinderatspartei an, so ist der Obmann auf Vorschlag dieser Gemeinderatspartei und der Obmannstellvertreter auf Vorschlag der zweitstärksten Gemeinderatspartei zu bestellen. Der Prüfungsausschuss hat die Aufgabe festzustellen, ob die Gebarung den Gesetzen und sonstigen Vorschriften entspricht und ob sie wirtschaftlich, zweckmäßig, sparsam und richtig geführt wird. Mitglieder des Stadtsenats, der Kassenführer und der Stadtbezirksvorsteher, dem ein Anordnungsrecht (§ 68 Abs. 1 und 2) zusteht, dürfen dem Prüfungsausschuss nicht angehören.
-(2) Die Überprüfung ist mindestens vierteljährlich und wenigstens einmal im Jahr unvermutet, außerdem bei jedem Wechsel in der Person des Bürgermeisters oder des Kassenführers vorzunehmen.
+(1) Der Gemeinderat überwacht die gesamte Gebarung der Stadt, einschließlich
+- 1. der öffentlichen Einrichtungen,
+- 2. der in der Verwaltung der Stadt stehenden selbständigen Fonds und Stiftungen,
+- 3. der wirtschaftlichen Unternehmungen gemäß § 60 Abs. 1 und
+- 4. der Unternehmungen gemäß § 60 Abs. 2, die unter beherrschendem Einfluss der Stadt stehen.
+Zu diesem Zweck hat er aus seiner Mitte nach den Grundsätzen des § 31 Abs. 2 einen Prüfungsausschuss zu wählen, wobei diesem von jeder Gemeinderatspartei mindestens ein Mitglied anzugehören hat. Die restlichen Mitglieder sind nach den Grundsätzen der Verhältniswahl (Methode nach d'Hondt) zu bestellen. Gehört der Bürgermeister der stärksten Gemeinderatspartei an, so ist der Obmann des Prüfungsausschusses auf Vorschlag der zweitstärksten Gemeinderatspartei, der Obmannstellvertreter auf Vorschlag der stärksten Gemeinderatspartei zu bestellen. Gehört der Bürgermeister nicht der stärksten Gemeinderatspartei an, so ist der Obmann auf Vorschlag dieser Gemeinderatspartei und der Obmannstellvertreter auf Vorschlag der zweitstärksten Gemeinderatspartei zu bestellen. Der Prüfungsausschuss hat die Aufgabe festzustellen, ob die Gebarung den Gesetzen und sonstigen Vorschriften entspricht und ob sie wirtschaftlich, zweckmäßig, sparsam und richtig geführt wird. Mitglieder des Stadtsenats, der Kassenführer, der Stadtbezirksvorsteher, dem ein Anordnungsrecht (§ 68 Abs. 1 und 2) zusteht, und Gemeindebedienstete dürfen dem Prüfungsausschuss nicht angehören.
+(2) Die Überprüfung ist - ausgenommen im Fall von Abs. 2a - mindestens vierteljährlich, außerdem bei jedem Wechsel in der Person des Bürgermeisters oder des Kassenführers vorzunehmen.
+(2a) Die Überprüfung von Unternehmungen gemäß § 60 Abs. 2, die unter beherrschendem Einfluss der Stadt stehen, durch den Prüfungsausschuss entfällt, wenn eine zumindest jährliche Überprüfung durch hiezu beruflich Befugte gesetzlich, vertraglich oder satzungsgemäß vorgesehen ist. In diesem Fall ist der Prüfbericht des beruflich Befugten nach dessen Erstellung dem Gemeinderat spätestens bei der Behandlung des Rechnungsabschlusses der Stadt vorzulegen.
 (3) Der Obmann des Prüfungsausschusses hat die Tagesordnung für die Prüfungsausschusssitzung festzusetzen, die Sitzung einzuberufen und den Vorsitz zu führen.
+(3a) Jedes Mitglied des Prüfungsausschusses hat das Recht, beim Obmann des Prüfungsausschusses schriftlich die Aufnahme eines Tagesordnungspunkts zu verlangen. Der Obmann des Prüfungsausschusses ist in diesem Fall verpflichtet, diesen Tagesordnungspunkt auf die Tagesordnung der nächstfolgenden Sitzung des Prüfungsausschusses zu setzen.
 (4) Die Mitglieder des Prüfungsausschusses haben das Recht, während der Sitzung in die verhandlungsgegenständlichen Akte Einsicht zu nehmen.
+(4a) War der ordnungsgemäß einberufene Prüfungsausschuss nicht beschlussfähig, kann unter Berufung hierauf für die gleichen Verhandlungsgegenstände eine neuerliche Sitzung einberufen werden. Eine solche Sitzung ist einzuberufen, wenn dies von einem Mitglied des Prüfungsausschusses verlangt wird. Diese Sitzung ist vom Obmann des Prüfungsausschusses innerhalb von acht Tagen einzuberufen und innerhalb weiterer acht Tage abzuhalten. Der Prüfungsausschuss ist bei diesen Sitzungen beschlussfähig, sofern mindestens ein Mitglied des Prüfungsausschusses anwesend ist.
 (5) Die mit der Führung der verhandlungsgegenständlichen Angelegenheiten betrauten Organe und Gemeindebediensteten sind verpflichtet den Prüfungsausschussmitgliedern jede gewünschte Auskunft zu geben.
-(6) Die Vertagung eines Tagesordnungspunkts bedarf der Dreiviertelmehrheit.
+(6) Ein Tagesordnungspunkt kann nur dann vertagt werden, wenn der Prüfungsausschuss dies einstimmig beschließt.
 (7) Über das Ergebnis der Prüfung hat der Prüfungsausschuss dem Gemeinderat einen schriftlichen Bericht vorzulegen. Der Minderheit bleibt es unbenommen, ihre von der Mehrheit des Ausschusses abweichende Anschauung als Minderheitsbericht dem Gemeinderat vorzulegen. Vor der Vorlage des Prüfungsausschussberichts bzw. des Minderheitsberichts an den Gemeinderat ist dem Bürgermeister und dem Kassenführer (Stadtkassier) Gelegenheit zu geben, innerhalb von zwei Wochen eine schriftliche Äußerung abzugeben. Die Äußerung ist dem Bericht anzuschließen.
 (8) Der Bürgermeister ist verpflichtet den Bericht des Prüfungsausschusses und allfällige Minderheitsberichte in die Tagesordnung der nächsten Gemeinderatssitzung aufzunehmen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"LBG40004388","since":"2003-08-15"} -->
+<!-- {"label":"§ 76","id":"LBG40018640","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 76**
 **Gebarungsprüfung der Aufsichtsbehörde**
-Die Aufsichtsbehörde hat das Recht die Gebarung der Stadt auf ihre Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu überprüfen. Das Ergebnis der Überprüfung ist dem Bürgermeister zur Vorlage an den Gemeinderat zu übermitteln. Der Bürgermeister hat die auf Grund des Überprüfungsergebnisses getroffenen Maßnahmen innerhalb von drei Monaten der Aufsichtsbehörde mitzuteilen.
+(1) Die Aufsichtsbehörde hat das Recht, die Gebarung der Stadt (des Gemeindeverbands), einschließlich
+- 1. der wirtschaftlichen Unternehmungen gemäß § 60 Abs. 1,
+- 2. der Beteiligungen an Unternehmungen gemäß § 60 Abs. 2, die unter beherrschendem Einfluss der Stadt stehen, und
+- 3. der in der Verwaltung der Stadt stehenden selbständigen Fonds und Stiftungen
+auf ihre Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu überprüfen.
+(2) Das Ergebnis der Überprüfung ist dem Bürgermeister zur Vorlage an den Gemeinderat zu übermitteln. Der Prüfbericht ist dem Gemeinderat unter einem eigenen Tagesordnungspunkt zur Kenntnis zu bringen. Der Bürgermeister hat die auf Grund des Überprüfungsergebnisses getroffenen Maßnahmen innerhalb von drei Monaten der Aufsichtsbehörde mitzuteilen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"LBG40004389","since":"2003-08-15"} -->
+<!-- {"label":"§ 77","id":"LBG40018641","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 77**
 **Haushaltsordnung**
-Die Landesregierung hat im Zusammenhang mit einer Regelung für die übrigen Gemeinden über die Haushaltsführung der Stadt, insbesondere über die Erstellung des Voranschlags sowie die Rechnungs- und Kassenführung im Verordnungswege nähere Vorschriften zu erlassen (Haushaltsordnung), wobei die auf Grund des § 16 Abs. 1 des Finanz-Verfassungsgesetzes 1948 im Einvernehmen mit dem Rechnungshof erlassenen Vorschriften und Richtlinien des Bundesministeriums für Finanzen zu beachten sind.
+(1) Die Landesregierung hat über die Haushaltsführung der Stadt, insbesondere über die Erstellung des Voranschlags, sowie die Rechnungs- und Kassenführung im Verordnungsweg nähere Vorschriften zu erlassen (Haushaltsordnung), wobei die auf Grund des § 16 Abs. 1 des Finanz-Verfassungsgesetzes 1948 im Einvernehmen mit dem Rechnungshof erlassenen Vorschriften und Richtlinien des Bundesministeriums für Finanzen zu beachten sind.
+(2) Die Landesregierung hat durch Verordnung nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit Richtlinien über den Einsatz von Finanzinstrumenten festzulegen.
 
 ## § 78
-<!-- {"label":"§ 78","id":"LBG40004390","since":"2003-08-15"} -->
+<!-- {"label":"§ 78","id":"LBG40018642","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **6. Hauptstück**
 **Verwaltungsakte und Verwaltungsverfahren**
 **§ 78**
 **Fristen**
-Kundmachungs- und Auflagefristen betragen, soweit im Gesetz nicht anderes bestimmt ist, zwei Wochen.
+Soweit in anderen Gesetzen nicht anderes bestimmt ist, betragen Kundmachungs- und Auflagefristen zwei Wochen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"LBG40004391","since":"2003-08-15"} -->
+<!-- {"label":"§ 79","id":"LBG40018643","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 79**
 **Verordnungen der Stadt**
 (1) Verordnungen der Stadt bedürfen zu ihrer Rechtswirksamkeit der öffentlichen Kundmachung. Aus der Verordnung muss erkennbar sein, von welchem Organ der Stadt sie erlassen wurde. Die Kundmachung ist vom Bürgermeister innerhalb von zwei Wochen nach der Beschlussfassung - bei Verordnungen, die der Genehmigung der Aufsichtsbehörde bedürfen, unverzüglich nach erfolgter Genehmigung - durch Anschlag an der Amtstafel durchzuführen. Bei Kundmachung von Verordnungen, die der aufsichtsbehördlichen Genehmigung bedürfen, ist auf die erfolgte aufsichtsbehördliche Genehmigung hinzuweisen. Neben der Kundmachung durch Anschlag an der Amtstafel und ohne Einfluss auf die Rechtswirksamkeit sind Verordnungen der Stadt vom Bürgermeister auch auf andere Art (Verlautbarung im Amtsblatt der Stadt und dergleichen) ortsüblich bekanntzumachen, wenn dies notwendig oder zweckmäßig ist. Die Rechtswirksamkeit von Verordnungen beginnt, wenn nicht gesetzlich oder auf Grund des Abs. 2 ausdrücklich anderes bestimmt ist, frühestens mit dem auf den Ablauf der Kundmachungsfrist (§ 78) folgenden Tag.
 (2) Bei Gefahr im Verzug kann, sofern die Gesetze nicht anderes bestimmen, in der Verordnung angeordnet werden, dass ihre Rechtswirksamkeit bereits vor dem im Abs. 1 bestimmten Tag beginnt, frühestens jedoch mit Ablauf des Kundmachungstags.
 (3) Verordnungen, deren Umfang oder Art den Anschlag an der Amtstafel nicht zulässt, können im Magistrat zur öffentlichen Einsicht während der Amtsstunden innerhalb der Kundmachungsfrist aufgelegt werden. Die Auflegung ist nach Abs. 1 kundzumachen.
-(4) Geltende Verordnungen sind im Magistrat während der Amtsstunden zur allgemeinen Einsichtnahme aufzulegen.
+(4) Geltende Verordnungen sind im Magistrat während der Amtsstunden zur allgemeinen Einsichtnahme aufzulegen. Auf Verlangen sind - gegebenenfalls gegen Ersatz der Kosten - Kopien auszufolgen.
 
 ## § 80
 <!-- {"label":"§ 80","id":"LBG40015904","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
@@ -921,8 +1037,23 @@ Kundmachungs- und Auflagefristen betragen, soweit im Gesetz nicht anderes bestim
 (3) Aufsichtsbehörde ist die Landesregierung.
 (4) Das Aufsichtsrecht ist unter möglichster Bedachtnahme auf die Eigenverantwortlichkeit der Stadt und unter möglichster Schonung erworbener Rechte Dritter auszuüben.
 
+## § 83a
+<!-- {"label":"§ 83a","id":"LBG40018656","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
+
+**§ 83a**
+**Aufsichtsbeschwerden**
+(1) Für Beschwerden über die Amtsführung von Gemeindeorganen (Aufsichtsbeschwerden) gilt vorbehaltlich Abs. 3:
+- 1. Aufsichtsbeschwerden sind schriftlich bei der Aufsichtsbehörde einzubringen.
+- 2. Die Aufsichtsbehörde hat von dem von der Aufsichtsbeschwerde betroffenen Organ eine schriftliche Stellungnahme einzuholen.
+- 3. Die Aufsichtsbehörde hat zu beurteilen, ob das Gemeindeorgan durch sein Verhalten Gesetze oder Verordnungen verletzt hat. Über das Ergebnis sind der Beschwerdeführer und das betroffene Organ schriftlich zu informieren.
+- 4. Die Erledigung einer Aufsichtsbeschwerde soll ohne Verzug, nach Möglichkeit innerhalb von sechs Monaten nach dem Einlangen bei der Aufsichtsbehörde, erfolgen.
+(2) Werden Aufsichtsbeschwerden von einem Mitglied des Gemeinderats eingebracht, gilt darüber hinaus:
+- 1. Die Stellungnahme gemäß Abs. 1 Z 2 ist dem Beschwerdeführer zu übermitteln.
+- 2. Der Beschwerdeführer hat das Recht, sich zur Stellungnahme gemäß Abs. 1 Z 2 innerhalb von zwei Wochen ab Zustellung der Mitteilung gemäß Z 1 zu äußern.
+(3) Aufsichtsbeschwerden in Angelegenheiten, die von der Aufsichtsbehörde auf Grund einer Aufsichtsbeschwerde der einschreitenden Person bereits erledigt wurden, oder solche, mit denen die Tätigkeit der Aufsichtsbehörde offenbar mutwillig in Anspruch genommen wird, sind nicht weiter zu behandeln.
+
 ## § 84
-<!-- {"label":"§ 84","id":"LBG40004396","since":"2003-08-15"} -->
+<!-- {"label":"§ 84","id":"LBG40018644","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 84**
 **Genehmigungsvorbehalte**
@@ -933,9 +1064,10 @@ Kundmachungs- und Auflagefristen betragen, soweit im Gesetz nicht anderes bestim
 - 3. die Verpfändung und sonstige Belastung einer unbeweglichen Sache, ausgenommen die Einräumung einer Dienstbarkeit der Errichtung, der Erhaltung und des Betriebs von Leitungen, die dem Fernmeldewesen oder der Energie- und Wasserversorgung bzw. der Abwasserentsorgung dienen sowie ausgenommen die Verpfändung und sonstige Belastung bei Darlehen des Landes oder eines von diesem eingerichteten Fonds;
 - 4. die entgeltliche Veräußerung von unbeweglichen Sachen, wenn ihr Wert fünf % der Einnahmen des ordentlichen Voranschlags des laufenden Haushaltsjahres übersteigt;
 - 5. die Aufnahme von Darlehen mit Ausnahme von Kassenkrediten und Darlehen, die vom Land oder Bund oder einem von diesen eingerichteten Fonds zu Förderungszwecken gewährt oder für Zwecke aufgenommen werden, für die nach dem Kindergarten- bzw. Schulbauprogramm des Landes eine Förderung gewährt wird;
-- 6. die Übernahme von Haftungen mit Ausnahme von Haftungen für Darlehen, die vom Bund oder Land oder einem von diesen eingerichteten Fonds zu Förderungszwecken gewährt werden;
-- 7. Leasingverträge, die eine unbewegliche Sache zum Gegenstand haben;
-- 8. die Errichtung von und den Beitritt zu wirtschaftlichen Unternehmungen sowie jede Änderung dieser Rechtsgeschäfte, soweit damit eine Erhöhung der finanziellen Verpflichtungen der Gemeinde verbunden ist, mit Ausnahme des Beitritts zu Energieversorgungs-, Wasserversorgungs- und Abwasserentsorgungsunternehmen.
+- 6. die Übernahme von Haftungen mit Ausnahme von Haftungen für Darlehen, die vom Bund oder Land oder einem von diesen eingerichteten Fonds zu Förderungszwecken gewährt werden, der Beitritt zu Schulden und die Übernahme von Schulden sowie das Eingehen von Wechselverbindlichkeiten;
+- 7. den Abschluss von Immobilien-Leasingverträgen und von leasingähnlichen Finanzierungsformen für Immobilien (zB Mietfinanzierungsverträge);
+- 8. die Errichtung, Übernahme, Umwandlung, Veräußerung oder Auflösung von wirtschaftlichen Unternehmungen gemäß § 60 Abs. 2 und die Beteiligung an wirtschaftlichen Unternehmungen gemäß § 60 Abs. 2 sowie jede Änderung dieser Rechtsgeschäfte, soweit damit eine Erhöhung der finanziellen Verpflichtungen der Stadt verbunden ist;
+- 9. der Abschluss von Finanzgeschäften, die der Veranlagung von Gemeindevermögen dienen sowie der Abschluss von derivativen Finanzinstrumenten.
 (3) Die Genehmigung darf in den Fällen des Abs. 2 nur versagt werden, wenn durch das beabsichtigte Rechtsgeschäft gesetzliche Vorschriften verletzt, die Aufrechterhaltung oder Wiederherstellung des Haushaltsgleichgewichts verhindert oder die ordnungsgemäße Erfüllung der der Stadt gesetzmäßig obliegenden Aufgaben oder ihrer privatrechtlichen Verpflichtungen gefährdet würden oder wenn das beabsichtigte Rechtsgeschäft für die Stadt mit einem finanziellen Nachteil oder Risiko verbunden ist.
 (4) Genehmigungspflichtige Rechtsgeschäfte der Stadt, die nach Gesetz oder Vereinbarung in Schriftform abgeschlossen werden, werden dritten Personen gegenüber erst durch die Beurkundung der aufsichtsbehördlichen Genehmigung auf dem Schriftstück rechtswirksam. Alle anderen genehmigungspflichtigen Rechtsgeschäfte der Stadt werden Dritten gegenüber mit der schriftlich erteilten Genehmigung dieses Rechtsgeschäfts durch die Landesregierung rechtswirksam.
 
@@ -956,12 +1088,12 @@ Die Aufsichtsbehörde ist berechtigt sich über jedwede Angelegenheit der Stadt 
 (3) Eine von der Aufsichtsbehörde nach Abs. 2 erlassene Verordnung ist überdies von der Stadt unverzüglich in gleicher Weise bekanntzumachen wie die durch sie aufgehobene Verordnung der Stadt.
 
 ## § 87
-<!-- {"label":"§ 87","id":"LBG40004399","since":"2003-08-15"} -->
+<!-- {"label":"§ 87","id":"LBG40018645","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 87**
 **Prüfung der Gesetzmäßigkeit von Beschlüssen**
 (1) Die Entscheidung über die Gesetzmäßigkeit von Beschlüssen steht unbeschadet der für Verordnungen und Bescheide geltenden Bestimmungen der Aufsichtsbehörde zu.
-(2) Beschlüsse, die Gesetze und Verordnungen verletzen, hat die Aufsichtsbehörde aufzuheben. Die Organe der Stadt sind verpflichtet den der Rechtsanschauung der Aufsichtsbehörde entsprechenden Rechtszustand herzustellen.
+(2) Beschlüsse, die Gesetze und Verordnungen verletzen, können von der Aufsichtsbehörde aufgehoben werden. Die Organe der Stadt sind verpflichtet den der Rechtsanschauung der Aufsichtsbehörde entsprechenden Rechtszustand herzustellen.
 (3) Ist eine alsbaldige Entscheidung über die Gesetzmäßigkeit nicht möglich und ist Gefahr im Verzug, so kann die Aufsichtsbehörde die vorläufige Entscheidung treffen, dass mit der Durchführung des Beschlusses innezuhalten ist.
 
 ## § 88
@@ -977,13 +1109,35 @@ Die Aufsichtsbehörde ist berechtigt sich über jedwede Angelegenheit der Stadt 
 (2) Nach Ablauf von drei Jahren nach Erlassung eines solchen Bescheids ist eine Aufhebung aus den Gründen des Abs. 1 Z 1 nicht mehr zulässig.
 
 ## § 89
-<!-- {"label":"§ 89","id":"LBG40004401","since":"2003-08-15"} -->
+<!-- {"label":"§ 89","id":"LBG40018646","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 89**
 **Ersatzvornahme**
-(1) Im Falle der Verletzung von Gesetzen oder Verordnungen bei der Führung der Verwaltung kann die Aufsichtsbehörde dem Bürgermeister, wenn er nicht aus Eigenem für eine Abhilfe sorgt, die erforderliche Belehrung unter Setzung einer angemessenen Erledigungsfrist erteilen.
-(2) Unterlässt es die Stadt eine Aufgabe zu erfüllen, zu der sie nach den Gesetzen verpflichtet ist, so kann ihr die Aufsichtsbehörde eine angemessene Frist setzen, innerhalb welcher die Stadt der ihr gesetzlich obliegenden Pflicht nachzukommen hat.
-(3) Nach fruchtlosem Ablauf der Frist (Abs. 1 und 2) kann die Aufsichtsbehörde im Falle unbedingter Notwendigkeit alle erforderlichen Maßnahmen an Stelle und auf Kosten der Stadt selbst treffen.
+(1) Erfüllt die Stadt eine ihr durch Gesetz oder Verordnung auferlegte Verpflichtung nicht, so kann ihr die Aufsichtsbehörde die Erfüllung durch Bescheid auftragen. Hiefür ist eine angemessene Frist zu setzen.
+(2) Nach fruchtlosem Ablauf der nach Abs. 1 festgesetzten Frist oder bei Gefahr im Verzug kann die Aufsichtsbehörde an Stelle und im Namen der Stadt sowie auf deren Kosten und Gefahr die erforderlichen Maßnahmen treffen.
+(3) Zur Erlassung von Bescheiden anstelle säumiger Gemeindeorgane ist die Aufsichtsbehörde nicht berufen.
+
+## § 89a
+<!-- {"label":"§ 89a","id":"LBG40018657","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
+
+**§ 89a**
+**Ordnungsstrafen**
+(1) Die Aufsichtsbehörde kann dem Bürgermeister bei wiederholten Ordnungswidrigkeiten im Verfahren, soweit nicht gerichtlich strafbar, Ordnungsstrafen bis zu 750 Euro auferlegen. Als Ordnungswidrigkeiten gelten
+- 1. die Nichteinberufung einer beantragten Gemeinderatssitzung (§ 33 Abs. 2),
+- 2. die Nichtaufnahme eines Tagesordnungspunkts (§ 35 Abs. 4),
+- 3. die Verweigerung der Akteneinsicht (§ 37 Abs. 2),
+- 4. die Nichtbeantwortung einer mündlichen oder schriftlichen Anfrage (§ 37 Abs. 3 und 4),
+- 5. die Nichtbeachtung der Befangenheitsbestimmung (§ 46),
+- 6. die nicht zeitgerechte Erstellung des Voranschlags (§ 65 Abs. 1), des Nachtragsvoranschlags (§ 67 Abs. 1) und des Rechnungsabschlusses (§ 72 Abs. 1),
+- 7. die Überschreitung des Kassenkredites (§ 71),
+- 8. die nicht rechtzeitige Rückzahlung des Kassenkredites (§ 71),
+- 9. die Leistung von Zahlungen aus der Gemeindekassa alleine durch den Bürgermeister (§ 73 Abs. 2),
+- 10. die Überschreitung der Kompetenzen des Magistrats im Rahmen seiner Zuständigkeit nach § 26 Abs. 4,
+- 11. die Nichtabgabe einer Stellungnahme zum Prüfbericht der Aufsichtsbehörde innerhalb von drei Monaten (§ 76 Abs. 2),
+- 12. der Vollzug von Rechtsgeschäften, die einem Genehmigungsvorbehalt gemäß § 84 Abs. 2 unterliegen, ohne Einholung der aufsichtsbehördlichen Genehmigung,
+- 13. die Verletzung der Auskunftspflicht gegenüber der Aufsichtsbehörde (§ 85) und
+- 14. die Nichtvorlage von Verordnungen, die der Aufsichtsbehörde zur Kenntnis zu bringen sind (§ 86 Abs. 1).
+(2) Die wiederholte Ordnungswidrigkeit ist von der Aufsichtsbehörde mit Bescheid festzustellen. Gegen diesen Bescheid besteht die Möglichkeit Beschwerde an das Landesverwaltungsgericht zu erheben. Nach Rechtskraft des Feststellungsbescheides kann die Aufsichtsbehörde eine Ordnungsstrafe mit Bescheid verhängen. Gegen diesen Bescheid kann wiederum Beschwerde an das Landesverwaltungsgericht erhoben werden.
 
 ## § 90
 <!-- {"label":"§ 90","id":"LBG40004402","since":"2003-08-15"} -->
@@ -998,23 +1152,23 @@ Die Aufsichtsbehörde ist berechtigt sich über jedwede Angelegenheit der Stadt 
 (6) Nach der Auflösung ist innerhalb von sechs Monaten die Neuwahl des Gemeinderats und des Bürgermeisters von der Landesregierung auszuschreiben. Die Bestimmungen über die Einberufung zur konstituierenden Sitzung und die Vorsitzführung bei dieser Sitzung enthält die Gemeindewahlordnung.
 
 ## § 91
-<!-- {"label":"§ 91","id":"LBG40016019","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
+<!-- {"label":"§ 91","id":"LBG40018647","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **2. Abschnitt**
 **Schutz der Selbstverwaltung**
 **§ 91**
 **Parteistellung, Verfahren**
-(1) Alle in Handhabung des Aufsichtsrechts des Landes ergehenden Maßnahmen mit Ausnahme jener gegen von der Stadt erlassene Verordnungen sind durch Bescheid zu treffen. Für das Verfahren vor der Aufsichtsbehörde sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 anzuwenden.
-(2) Im aufsichtsbehördlichen Verfahren, ausgenommen in jenem nach § 55 Abs. 4 und § 86, kommt jedenfalls der Stadt, im Verfahren nach den § 88 auch jenen Personen Parteistellung zu, die als Parteien an dem von der Stadt durchgeführten Verwaltungsverfahren beteiligt waren.
+(1) Die Stadt hat im aufsichtsbehördlichen Verfahren Parteistellung. Sie ist berechtigt, gegen Bescheide der Aufsichtsbehörde Beschwerde an das Landesverwaltungsgericht und gegen Erkenntnisse und Beschlüsse des Landesverwaltungsgerichts Revision an den Verwaltungsgerichtshof und Beschwerde an den Verfassungsgerichtshof zu erheben.
+(2) Im aufsichtsbehördlichen Genehmigungsverfahren kommt ausschließlich der Stadt Parteistellung zu.
 
 ## § 92
-<!-- {"label":"§ 92","id":"LBG40004404","since":"2003-08-15"} -->
+<!-- {"label":"§ 92","id":"LBG40018648","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **8. Hauptstück**
 **Schlussbestimmungen**
 **§ 92**
-**Personenbezogene Ausdrücke**
-Wenn Funktionen nach diesem Verfassungsgesetz von Frauen ausgeübt werden, so kann die weibliche Form der Bezeichnung, die für die jeweilige Funktion vorgesehen ist, verwendet werden.
+**Sprachliche Gleichbehandlung von Frau und Mann**
+Die in diesem Gesetz verwendeten geschlechtsspezifischen Begriffe und Bezeichnungen schließen jeweils die männliche und weibliche Form gleichermaßen ein.
 
 ## § 93
 <!-- {"label":"§ 93","id":"LBG40004405","since":"2003-08-15"} -->
@@ -1032,13 +1186,14 @@ Wenn Funktionen nach diesem Verfassungsgesetz von Frauen ausgeübt werden, so ka
 (2) Verordnungen aufgrund der § 63a Abs. 2 und § 70 Abs. 3 können ab dem der Kundmachung folgenden Tag erlassen werden; sie können rückwirkend in Kraft gesetzt werden, jedoch frühestens mit dem im § 95 genannten Zeitpunkt.
 
 ## § 95
-<!-- {"label":"§ 95","id":"LBG40016020","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
+<!-- {"label":"§ 95","id":"LBG40018649","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 95**
 **Inkrafttreten und Außerkrafttreten von Bestimmungen**
 (1) Die Änderungen des Inhaltsverzeichnisses, des § 63a, § 65 Abs. 2 und 3, § 70, § 72 Abs. 1 und § 94 in der Fassung des Verfassungsgesetzes LGBl. Nr. 35/2012 treten mit 1. Jänner 2012 in Kraft
 (2) Das Inhaltsverzeichnis, § 55 Abs. 2 bis 4, § 80 Abs. 4 und § 91 Abs. 2 in der Fassung des Art. 81 (Verfassungsbestimmung) des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 80 Abs. 3, §§ 81 und 88 Abs. 3.
 (3) § 91 Abs. 3 entfällt mit 1. Jänner 2014 auf Grund des Gesetzes LGBl. Nr. 1/2014.
+(4) Die Änderungen des Inhaltsverzeichnisses, § 3 Abs. 4 bis 6, §§ 5a bis 5d, 6 Abs. 1, §§ 7a, 9 Abs. 2 und 3, § 10 Abs. 1 und 3, §§ 11, 13 Abs. 3, § 15 Abs. 1, § 16 Abs. 4, § 21 Abs. 1, § 24 Abs. 1 und 2, § 25 Abs. 3, §§ 25a, 26 Abs. 4, § 31 Abs. 3, § 32 Abs. 3, § 33 Abs. 1, 3, 3a, 4 und 6, § 35 Abs. 1a und 4, § 37 Abs. 2, 4 und 5, § 42 Abs. 1 und 3, § 43 Abs. 2, 4, 5 und 7, § 44 Abs. 1, § 46 Abs. 1 und 7, §§ 48, 50 Abs. 4, § 58 Abs. 2 bis 5, § 60 Abs. 1 bis 5, §§ 63, 63a Abs. 2, § 65 Abs. 2 bis 5, § 68 Abs. 1, § 69 Abs. 2 bis 4, § 70 Abs. 3, § 72 Abs. 5 und 6, § 73 Abs. 1, § 75 Abs. 1, 2, 2a, 3a, 4a und 6, §§ 76 bis 78, 79 Abs. 4, §§ 83a, 84 Abs. 2, § 87 Abs. 2, §§ 89, 89a, 91 und 92 in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 83/2016 treten mit Ablauf des in der nächsten, im Landesgesetzblatt kundgemachten Verordnung der Landesregierung über die Ausschreibung der allgemeinen Wahlen des Gemeinderats und des Bürgermeisters im Land Burgenland festgelegten Wahltags in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"LBG40004305","since":"2003-08-15"} -->
