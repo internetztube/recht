@@ -113,15 +113,14 @@ language_status: "official"
 (3) Name und Adresse der registrierten Betriebe sind auf Verlangen von Personen, die ein berechtigtes Interesse (Art. 5 Abs. 6 der Verordnung (EG) Nr. 183/2005) nachweisen können, vom Landeshauptmann bekanntzugeben.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40122145","since":"2010-09-01"} -->
+<!-- {"label":"§ 10","id":"NOR40197903","since":"2017-10-04","amended_by":"BGBl. II Nr. 267/2017"} -->
 
 **3. Abschnitt**
 **Futtermittelkontrolle**
 **Kontrolle des Inverkehrbringens und der Herstellung**
 § 10. (1) Die Kontrolle hinsichtlich des Inverkehrbringens, einschließlich der vorgelagerten Herstellung obliegt dem Bundesamt für Ernährungssicherheit.
-(2) Die Kontrolle hinsichtlich des Inverkehrbringens von Futtermitteln für Heimtiere obliegt im Bundesland Wien dem Landeshauptmann.
-(3) Die Kontrolle hinsichtlich der Herstellung und Verfütterung am landwirtschaftlichen Betrieb obliegt dem Landeshauptmann.
-(4) Die Kontrollen sind in Übereinstimmung mit der Verordnung (EG) Nr. 882/2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz, ABl. Nr. L 165 vom 30.4.2004 S 1, durchzuführen.
+(2) Die Kontrolle hinsichtlich der Herstellung und Verfütterung am landwirtschaftlichen Betrieb obliegt dem Landeshauptmann.
+(3) Die Kontrollen sind in Übereinstimmung mit der Verordnung (EG) Nr. 882/2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz, ABl. Nr. L 165 vom 30.4.2004 S 1, durchzuführen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40122146","since":"2010-09-01"} -->
