@@ -13,9 +13,9 @@ language_status: "official"
 # DAC-Verordnung „Wiener Gemischter Satz“
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40154417","since":"2013-08-13"} -->
+<!-- {"label":"§ 1","id":"NOR40198115","since":"2017-10-12","amended_by":"BGBl. II Nr. 273/2017"} -->
 
-§ 1. Wein darf unter der Bezeichnung “Wiener Gemischter Satz DAC” oder “Wiener Gemischter Satz Districtus Austriae Controllatus” ohne kleinere geographische Angabe als „Wien“ in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein sowie folgenden Anforderungen entspricht:
+§ 1. Wein darf unter der Bezeichnung „Wiener Gemischter Satz DAC“ oder „Wiener Gemischter Satz Districtus Austriae Controllatus“ ohne kleinere geographische Angabe als „Wien“ in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein sowie folgenden Anforderungen entspricht:
 - 1. Er hat aus einem Wiener Weingarten zu stammen, der den Bedingungen des Anhangs entspricht, und mit zumindest drei Rebsorten bepflanzt ist, die gemeinsam gelesen und verarbeitet werden.
 - 2. Die Trauben haben aus Weingärten zu stammen, die sich zu 100 % innerhalb des Weinbaugebietes Wien befinden.
 - 3. Der größte Sortenanteil hat nicht höher als 50 % zu sein, der drittgrößte Sortenanteil hat zumindest 10 % zu umfassen.
@@ -24,6 +24,7 @@ language_status: "official"
 - 6. Er darf nur in Glasflaschen an den Endverbraucher abgegeben werden, es sei denn, dass er am Ort der Verabreichung sofort genossen werden soll. Bei der Abgabe in Glasflaschen sind Nennvolumina von 1,0 l und 2,0 l sowie ein Verschluss mit Kronenkork nicht zulässig. Ausnahmegenehmigungen dazu können auf Antrag an das Regionale Weinkomitee Wien durch dieses bewilligt werden.
 - 7. Er darf keinen stark wahrnehmbaren Holzeinsatz aufweisen.
 - 8. Er ist im Weinbaugebiet Wien herzustellen und abzufüllen. Eine Herstellung und Abfüllung außerhalb des Gebietes darf nur mit Genehmigung des Regionalen Weinkomitees Wien erfolgen. Eine solche Genehmigung ist jährlich einzuholen und kann insbesondere dann erteilt werden, wenn die Weingärten des Herstellers im Weinbaugebiet Wien gelegen sind und die Herstellung des Weines in einem Betrieb des Herstellers außerhalb des Gemeindegebietes erfolgt. Bei Trauben- und Weinzukauf sind auf bezughabenden Rechnungen, Lieferscheinen und Transportpapieren die Katastralgemeinde, die Grundstücknummer(n) und die Fläche(n) anzuführen.
+- 9. Er darf nicht vor dem 1. Dezember des Erntejahres an den Endverbraucher abgegeben werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40154418","since":"2013-08-13"} -->
@@ -31,9 +32,9 @@ language_status: "official"
 § 2. Wein darf unter der Bezeichnung „Wiener Gemischter Satz DAC“ oder „Wiener Gemischter Satz Districtus Austriae Controllatus“ mit einer kleineren geographischen Angabe als „Wien“ in Verkehr gebracht werden, wenn er den Bedingungen des § 1 entspricht. Abweichend davon ist der vorhandene Alkoholgehalt mit mindestens 12,5 % vol. am Etikett anzugeben und muss der Wein nicht der Geschmacksangabe „trocken“ entsprechen. Er darf nicht vor dem ersten März des auf die Ernte folgenden Jahres an den Endverbraucher abgegeben werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40154419","since":"2013-08-13"} -->
+<!-- {"label":"§ 3","id":"NOR40198116","since":"2017-10-12","amended_by":"BGBl. II Nr. 273/2017"} -->
 
-§ 3. Bei einem “Wiener Gemischtem Satz DAC” dürfen keine Marken oder Phantasiebezeichnungen und keine traditionellen Angaben gemäß § 1 der Weinbezeichnungsverordnung, BGBl. II Nr. 111/2011, sowie keine weiteren Verkehrsbezeichnungen verwendet werden.
+§ 3. Bei einem „Wiener Gemischtem Satz DAC“ dürfen keine Marken oder Phantasiebezeichnungen und keine traditionellen Angaben gemäß § 1 der Weinbezeichnungsverordnung, BGBl. II Nr. 111/2011, sowie keine weiteren Verkehrsbezeichnungen außer „Qualitätswein“ verwendet werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40154420","since":"2013-08-13"} -->
