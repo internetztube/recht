@@ -13,7 +13,7 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40165971","since":"2014-11-22","amended_by":"BGBl. II Nr. 301/2014"} -->
+<!-- {"label":"Art. 1","id":"NOR40198192","since":"2017-10-12","amended_by":"BGBl. II Nr. 271/2017"} -->
 
 - 1. im Burgenland:
 | Ambulantes Betreuungsangebot |
@@ -49,22 +49,26 @@ language_status: "official"
 - 2. in Kärnten:
 | Ambulantes Betreuungsangebot |
 | AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
+| Ambulatorium für Drogenkranke Klagenfurt |
+| Rudolfsbahngürtel 30 |
+| 9020 Klagenfurt am Wörthersee |
+| AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
 | Psychosoziales Beratungszentrum |
 | Fischlstraße 40 |
 | 9024 Klagenfurt am Wörthersee |
 | AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
 | Psychosozialer Dienst |
-| Bräuhausgasse 23 |
+| Personalstraße 2 |
 | 9300 St. Veit/Glan |
 | AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
-| Psychosozialer Dienst – Roots Spittal/Drau |
+| Roots Spittal/Drau |
 | Bahnhofstraße 6 |
 | 9800 Spittal/Drau |
 | AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
-| Psychosozialer Dienst – Roots Völkermarkt |
+| Roots Völkermarkt |
 | Herzog-Bernhard-Platz 6 |
 | 9100 Völkermarkt |
-| Drogenambulanz/Beratungsstelle Viva |
+| Beratungsstelle Viva |
 | Magistrat Klagenfurt |
 | Rudolfsbahngürtel 30 |
 | 9020 Klagenfurt am Wörthersee |
@@ -119,11 +123,11 @@ language_status: "official"
 | 2320 Schwechat |
 | Psychosoziale Zentren GmbH |
 | Suchtberatung Stockerau |
-| Kochplatz 7-9 |
+| Bahnhofstraße 16 |
 | 2000 Stockerau |
 | Psychosoziale Zentren GmbH |
 | Suchtberatung Tulln |
-| Königstetterstraße 1 |
+| Dr. Sigmund Freud Weg 3 |
 | 3430 Tulln |
 | Suchtberatung Baden des Anton-Proksch-Instituts |
 | Helenenstraße 40/4/41 |
@@ -137,32 +141,29 @@ language_status: "official"
 | Suchtberatung Wiener Neustadt des Anton-Proksch-Instituts |
 | Lange Gasse 18 |
 | 2700 Wiener Neustadt |
-| Suchtberatung der Caritas |
-| Psychosozialer Dienst Amstetten |
+| Suchtberatung Amstetten der Caritas Diözese St. Pölten |
 | Hauptplatz 37 |
 | 3300 Amstetten |
-| Suchtberatung der Caritas Psychosozialer Dienst Krems |
+| Suchtberatung Krems der Caritas Diözese St. Pölten |
 | Bahnzeile 1 |
 | 3500 Krems |
-| Suchtberatung der Caritas |
-| Psychosozialer Dienst Melk |
+| Suchtberatung Melk der Caritas Diözese St. Pölten |
 | Stadtgraben 10 |
 | 3390 Melk |
-| Suchtberatung der Caritas |
-| Psychosozialer Dienst St. Pölten |
+| Suchtberatung St. Pölten der Caritas Diözese St. Pölten |
 | Brunngasse 23 |
 | 3100 St. Pölten |
-| Suchtberatung der Caritas |
-| Psychosozialer Dienst Zwettl |
+| Suchtberatung Zwettl der Caritas Diözese St. Pölten |
 | Landstraße 29 |
 | 3910 Zwettl |
 | Stationäres Betreuungsangebot |
 | Anton-Proksch-Institut Therapiestation Mödling |
 | Husarentempelgasse 3 |
 | 2340 Mödling |
-| Landesklinikum Mostviertel Amstetten/Mauer |
-| Drogenstation Pavillon 9 |
-| Hausmeningerstraße 221 |
+| Landesklinikum Mauer |
+| Abteilung für Abhängigkeitserkrankungen |
+| Pavillon 52 |
+| Hausmeninger Straße 221 |
 | 3362 Mauer/Amstetten |
 | Verein Grüner Kreis – „Berghof“ |
 | Königsberg 10 |
@@ -204,58 +205,62 @@ language_status: "official"
 | Beratungsstelle für Suchtfragen |
 | Industriestraße 19 |
 | 4840 Vöcklabruck |
+| Kepler Universitätsklinikum GmbH |
+| Neuromed Campus |
+| Klinik für Psychiatrie mit Schwerpunkt Suchtmedizin |
+| Ambulanz für Drogenabhängigkeit |
+| Wagner-Jauregg-Weg 15 |
+| 4020 Linz |
 | Point |
 | Beratungsstelle für Suchtfragen |
 | Figulystraße 32 |
+| 4020 Linz |
+| Verein Grüner Kreis – Ambulantes Beratungs- und Betreuungszentrum Linz |
+| Sandgasse 11 |
 | 4020 Linz |
 | X-Dream |
 | Beratungsstelle für Suchtfragen |
 | Bahnhofstraße 8/2 |
 | 4400 Steyr |
-| Oberösterreichische Landesnervenklinik Wagner-Jauregg |
-| Wagner-Jauregg-Weg 15 |
-| 4020 Linz |
-| Verein Grüner Kreis – Ambulantes Beratungs- und Betreuungszentrum Linz |
-| Sandgasse 11 |
-| 4020 Linz |
 | Stationäres Betreuungsangebot |
 | Erlenhof |
 | Therapiestation |
 | Taubing 7 |
 | 4731 Prambachkirchen |
-| Oberösterreichische Landesnervenklinik Wagner-Jauregg |
+| Kepler Universitätsklinikum GmbH |
+| Neuromed Campus |
+| Klinik für Psychiatrie mit Schwerpunkt Suchtmedizin |
+| Station H201 |
 | Wagner-Jauregg-Weg 15 |
 | 4020 Linz |
 - 5. in Salzburg:
 | Ambulantes Betreuungsangebot |
-| Christian-Doppler-Klinik Salzburg |
-| Universitätsklinik für Psychiatrie und Psychotherapie II |
-| Drogenambulanz |
+| Uniklinikum Salzburg |
+| Christian-Doppler-Klinik |
+| Universitätsklinik für Psychiatrie und Psychotherapie der PMU |
+| Bereich Suchtmedizin |
+| Substitutionsambulanz |
 | Ignaz-Harrer-Straße 79 |
 | 5020 Salzburg |
-| Landesverband für Psychohygiene |
+| Suchthilfe Salzburg gGmbH |
 | Drogenberatung Salzburg |
 | St. Julien-Straße 9a |
 | 5020 Salzburg |
-| Psychosozialer Dienst – Drogenberatung des |
+| Psychosozialer Dienst – Suchtberatung des |
 | Amtes der Salzburger Landesregierung |
 | Fanny-von-Lehnert-Straße 1 |
 | 5020 Salzburg |
 - 6. in der Steiermark:
 | Ambulantes Betreuungsangebot |
-| Avalon – Verein für soziales Engagement |
-| Zentrum für soziale Integration und Wohnen |
-| Fronleichnamsweg 4 |
-| 8940 Liezen |
-| BAS – Betrifft Alkohol und Sucht |
-| Steirischer Verein für Suchtkrankenhilfe |
+| BAS – Betrifft Abhängigkeit und Sucht |
+| Beratungsstelle Graz |
 | Dreihackengasse 1 |
 | 8020 Graz |
-| BAS – Betrifft Alkohol und Sucht |
+| BAS – Betrifft Abhängigkeit und Sucht |
 | Beratungsstelle Hartberg |
 | Rotkreuzplatz 2 |
 | 8230 Hartberg |
-| BAS – Betrifft Alkohol und Sucht |
+| BAS – Betrifft Abhängigkeit und Sucht |
 | Beratungsstelle Mürzzuschlag |
 | Wienerstraße 3/3 |
 | 8680 Mürzzuschlag |
@@ -264,29 +269,33 @@ language_status: "official"
 | Friedrichgasse 7 |
 | 8010 Graz |
 | Hilfswerk Steiermark GmbH |
-| Psychosozialer Dienst |
-| Hauptplatz 22 |
-| 8490 Bad Radkersburg |
-| Hilfswerk Steiermark GmbH |
-| Psychosozialer Dienst |
-| Oedterstraße 3 |
+| Drogenberatungsstelle |
+| Psychosoziale Dienste Feldbach |
+| Bindergasse 5 |
 | 8330 Feldbach |
 | Hilfswerk Steiermark GmbH |
-| Psychosozialer Dienst |
+| Drogenberatungsstelle |
+| Psychosoziale Dienste Fürstenfeld |
 | Bahnhofstraße 13c |
 | 8280 Fürstenfeld |
 | Hilfswerk Steiermark GmbH |
 | Drogenberatungsstelle |
-| Psychosoziales Zentrum Graz Umgebung Süd |
-| Marktplatz 2-4 |
+| Psychosoziale Dienste Graz-Umgebung Süd |
+| Kirchweg 7 |
 | 8071 Hausmannstätten |
+| Hilfswerk Steiermark GmbH |
+| Drogenberatungsstelle |
+| Psychosoziale Dienste Radkersburg |
+| Hauptplatz 22 |
+| 8490 Bad Radkersburg |
 | I.K.A. „Papiermühlgasse“ |
 | Interdisziplinäre Kontakt- und Anlaufstelle |
-| Basismedizinische Suchtkrankenversorgung |
+| Medizinische und psychosoziale Suchtkrankenversorgung |
 | Papiermühlgasse 28 |
 | 8020 Graz |
-| Landesnervenklinik Sigmund Freud |
-| Abteilung für Abhängigkeitserkrankungen |
+| LKH Graz Süd-West, Standort Süd |
+| Zentrum für Suchtmedizin |
+| Substitutionsambulanz |
 | Wagner Jauregg – Platz 13 |
 | 8053 Graz |
 | PSN Psychosoziales Netzwerk gemeinnützige GmbH |
@@ -301,6 +310,10 @@ language_status: "official"
 | Drogen- und Suchtberatungsstelle Murau |
 | Anna Neumannstraße 16 |
 | 8850 Murau |
+| Sera Soziale Dienste gGmbH |
+| Zentrum für soziale Integration und Wohnen |
+| Fronleichnamsweg 4/1 |
+| 8940 Liezen |
 | Sozialmedizinisches Zentrum Liebenau |
 | Verein für praktische Sozialmedizin |
 | Liebenauer Hauptstraße 141 |
@@ -312,12 +325,8 @@ language_status: "official"
 | Sterngasse 12 |
 | 8020 Graz |
 | Stationäres Betreuungsangebot |
-| Landesnervenklinik Sigmund Freud |
-| Abteilung für Abhängigkeitserkrankungen |
-| Wagner Jauregg – Platz 13 |
-| 8053 Graz |
 | Therapiestation für Drogenkranke „Walkabout“ |
-| des Krankenhauses der Barmherzigen Brüder Graz-Eggenberg |
+| des Krankenhauses der Barmherzigen Brüder Graz |
 | Pirkenhofweg 10 |
 | 8047 Kaindorf bei Graz |
 | Verein Grüner Kreis – „Johnsdorf“ |
@@ -327,19 +336,17 @@ language_status: "official"
 | Ambulantes Betreuungsangebot |
 | Ambulante Suchtpräventionsstelle der |
 | Innsbrucker Soziale Dienste GmbH |
-| Bürgergarten |
-| Ing.-Etzel-Straße 5/3. St. |
+| Liebeneggstraße 2 |
 | 6020 Innsbruck |
 | Drogenambulanz Wörgl |
 | Ambulanz der Abteilung für Psychiatrie des A. ö. Bezirkskrankenhauses Kufstein |
 | Steinbacherstraße 1 |
 | 6300 Wörgl |
-| Drogenberatungsstelle des |
-| Jugendzentrums Z 6 |
+| Drogenberatung Z6 |
 | Dreiheiligenstraße 9 |
 | 6020 Innsbruck |
-| Universitätsklinik für Psychiatrie Innsbruck |
-| Ambulanz für Abhängigkeitserkrankungen |
+| Universitätsklinik für Allgemeine Psychiatrie und Sozialpsychiatrie |
+| Sprechstunde für Abhängigkeitserkrankungen |
 | (Drogenambulanz) |
 | Innrain 66a |
 | 6020 Innsbruck |
@@ -391,7 +398,7 @@ language_status: "official"
 | 6812 Meiningen |
 - 9. in Wien:
 | Ambulantes Betreuungsangebot |
-| Allgemeines Krankenhaus der Stadt Wien |
+| Allgemeines Krankenhaus der Stadt Wien - |
 | Universitätsklinik für Psychiatrie |
 | Klinische Abteilung für Allgemeine Psychiatrie |
 | Drogenambulanz |
@@ -400,10 +407,6 @@ language_status: "official"
 | B.A.S.I.S. – Verein zur Vernetzung psychosozialer Berufsgruppen |
 | Radetzkystraße 31/1/8b |
 | 1030 Wien |
-| Grüner Kreis – Ambulantes Beratungs- und |
-| Betreuungszentrum Wien |
-| Hermanngasse 12 |
-| 1070 Wien |
 | Kolping – Sucht- und Drogenberatung |
 | für Jugendliche und Angehörige |
 | Paulanergasse 11 |
@@ -425,21 +428,21 @@ language_status: "official"
 | Sucht- und Drogenkoordination Wien |
 | gemeinnützige GmbH |
 | Institut für Suchtdiagnostik |
-| Modecenterstraße 16 |
+| Modecenterstraße 14/Block A/3. OG |
 | 1030 Wien |
 | Sucht- und Drogenkoordination Wien |
 | gemeinnützige GmbH |
 | Spitalsverbindungsdienst Contact |
-| Modecenterstraße 16/Döblerhofstraße 10A |
-| 1030 Wien |
-| Verein Dialog |
-| Integrative Suchtberatung Döblerhofstraße |
-| Döblerhofstraße 10A |
+| Modecenterstraße 14/Block A/3. OG |
 | 1030 Wien |
 | Verein Dialog |
 | Integrative Suchtberatung Gudrunstraße |
 | Gudrunstraße 184/3 |
 | 1100 Wien |
+| Verein Dialog |
+| Integrative Suchtberatung Modecenterstraße |
+| Modecenterstraße 14/Block A/4. Stock |
+| 1030 Wien |
 | Verein Dialog |
 | Integrative Suchtberatung Wassermanngasse |
 | Wassermanngasse 7 |
@@ -448,10 +451,13 @@ language_status: "official"
 | Sucht und Beschäftigung |
 | Gudrunstraße 184/2 |
 | 1100 Wien |
+| Verein Grüner Kreis – Ambulantes Beratungs- und Betreuungszentrum Wien |
+| Simmeringer Hauptstraße 101 – 103 |
+| 1110 Wien |
 | Stationäres Betreuungsangebot |
 | Anton-Proksch-Institut Klinikum |
-| Abteilung II |
-| Station ZWEIeins für Entzug, Stabilisierung und Kurzzeittherapie |
+| Abteilung II : Illegaler Substanzkonsum, Entzug, Stabilisierung, |
+| Kombinationsbehandlung Lang- und Kurzzeittherapien |
 | Gräfin Zichy-Straße 6 (Eingang Hausnummer 4) |
 | 1230 Wien |
 | Drogeninstitut des Sozialmedizinischen Zentrums |
