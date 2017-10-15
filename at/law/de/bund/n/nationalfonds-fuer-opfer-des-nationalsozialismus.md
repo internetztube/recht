@@ -34,14 +34,21 @@ language_status: "official"
 (4) Der Fonds erbringt einmalige oder wiederkehrende Geldleistungen. Nähere Vorschriften über die Leistungen können in Richtlinien des Fonds erlassen werden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40134545","since":"2012-01-01","amended_by":"BGBl. I Nr. 128/2011"} -->
+<!-- {"label":"§ 2a","id":"NOR40197856","since":"2017-10-15","amended_by":"BGBl. I Nr. 143/2017"} -->
 
 § 2a. (1) Der Fonds hat weiters folgende Aufgaben:
 - 1. Die Verwertung der gemäß § 2 Abs. 1 Z 2 des Bundesgesetzes über die Rückgabe von Kunstgegenständen aus den österreichischen Bundesmuseen und Sammlungen, BGBl. I Nr. 181/1998, übereigneten Kunstgegenstände;
 - 2. die Erbringung von Leistungen aus dem Verwertungserlös gem. Z 1 an natürliche Personen, die als Folge von direkt gegen sie gerichteter nationalsozialistischer Verfolgung Schaden an Gesundheit oder Verlust von Freiheit, Vermögen oder Einkommen erlitten haben, sofern sie aus Österreich stammen oder vertrieben wurden oder einen vergleichbaren Bezug zu Österreich haben;
 - 3. die Erbringung von Leistungen aus Geldmitteln gemäß dem Bundesgesetz betreffend Zuwendungen an den Internationalen Fonds für Opfer des Nationalsozialismus, BGBl. I Nr. 182/1998, an Personen im Sinne der Z 2;
 - 4. die Besorgung der administrativen Aufgaben des Fonds zur Instandsetzung der jüdischen Friedhöfe in Österreich gemäß § 4 des Bundesgesetzes über die Einrichtung des Fonds zur Instandsetzung der jüdischen Friedhöfe in Österreich, BGBl. I Nr. 99/2010;
-- 5. den Abschluss und die Durchführung von Vereinbarungen gemäß § 2c Abs. 2 und 3.
+- 5. die Dotierung der Stiftung Auschwitz-Birkenau und die Sanierung des für die österreichische Ausstellung bestimmten Pavillons der Gedenkstätte Auschwitz-Birkenau (§ 2c), die Koordinierung der Neugestaltung dieser Ausstellung, die Gewährleistung ihres Betriebs sowie die Verwaltung der bisherigen Ausstellung. Der Bund leistet dem Fonds die für die Erfüllung dieser Aufgaben erforderliche administrative Unterstützung;
+- 6. die Unterstützung und Beratung für Opfer des Nationalsozialismus (insbesondere Personen gemäß § 2 Abs. 1) und ihre Angehörigen;
+- 7. die Förderung und Verbreitung von Wissen um den Nationalsozialismus, seine Folgen und das Schicksal seiner Opfer sowie die Wahrung des Andenkens an die Opfer, insbesondere durch
+  - a) die geordnete Erfassung und Bewahrung der von Nationalfonds und Allgemeinem Entschädigungsfonds erstellten Verfahrens- und Verfolgungsdokumentation;
+  - b) die Sammlung, wissenschaftliche Erforschung und Dokumentation von lebensgeschichtlichen Zeugnissen von Opfern des Nationalsozialismus;
+  - c) die Bereitstellung und Vermittlung von Informationen zu Nationalsozialismus und Entschädigungs- und Restitutionsmaßnahmen für die Öffentlichkeit und die Erleichterung des Zuganges zu den betreffenden Materialien;
+  - d) die Beantwortung von Anfragen in Zusammenhang mit dem Nationalsozialismus und dessen Folgen in Österreich;
+  - e) die Zusammenarbeit mit nationalen und internationalen Organisationen, Gedenk- und Forschungseinrichtungen.
 (2) Die Mittel gemäß Abs. 1 Z 1 bis 3 können auch für Projekte verwendet werden, die mit Hilfeleistungen und Unterstützungen an Opfer der nationalsozialistischen Verfolgung zusammenhängen, insbesondere solche Projekte, die der Hilfe an durch nationalsozialistische Verfolgung schwer betroffene Gemeinschaften dienen.
 (3) Die Mittel gemäß Abs. 1 Z 1 bis 3 sind nicht für Leistungen zu verwenden, die bereits gemäß § 2 erbracht werden.
 (4) Die Mittel gemäß Abs. 1 Z 4 sind im Rahmen eines eigenen Verrechnungskreises zu verwalten.
@@ -67,12 +74,12 @@ nicht oder nicht in voller Höhe benötigt, ist der verbleibende Rest ebenfalls 
 (9) Ansprüche auf Leistungen nach § 2b verjähren in fünf Jahren nach Ablauf des Tages ihrer Zuerkennung durch das Komitee, frühestens jedoch mit Ablauf des 31. Dezember 2017.
 
 ## § 2c
-<!-- {"label":"§ 2c","id":"NOR40134548","since":"2012-01-01","amended_by":"BGBl. I Nr. 128/2011"} -->
+<!-- {"label":"§ 2c","id":"NOR40197857","since":"2017-10-15","amended_by":"BGBl. I Nr. 143/2017"} -->
 
 § 2c. (1) Unbeschadet der Zuwendungen gemäß § 7 wendet der Bund dem Fonds einen Betrag von 6 Millionen Euro für die Renovierung und Instandhaltung der Gedenkstätte Auschwitz-Birkenau zu. Dieser Betrag ist für die Dotierung der Stiftung Auschwitz-Birkenau und für die Sanierung des Pavillons der Gedenkstätte, in dem sich die österreichische Dauerausstellung befindet, zu verwenden.
 (2) Der Fonds schließt mit der Stiftung Auschwitz-Birkenau eine Dotierungsvereinbarung, die insbesondere die Teilbeträge und Termine der Dotierung unter Bedachtnahme auf die Kosten der Sanierung des in Abs. 1 genannten Pavillons, die mit der Österreichischen Bundesfinanzierungsagentur GmbH abzustimmenden Grundsätze der Veranlagung der Gelder und eine angemessene Vertretung Österreichs in den Gremien der Stiftung regelt.
 (3) Der Fonds schließt Vereinbarungen über die Sanierung des in Abs. 1 genannten Pavillons, die insbesondere angemessene Kontrollrechte des Fonds im Rahmen der Sanierung regeln.
-(4) Der Bund leistet dem Fonds die zur Erfüllung der Aufgaben gemäß Abs. 1 erforderliche administrative Unterstützung.
+(Anm.: Abs. 4 aufgehoben durch Z 3, BGBl. I Nr. 143/2017)
 (5) Die Zuwendung des Bundes an den Fonds gemäß Abs. 1 erfolgt in Teilbeträgen entsprechend dem tatsächlichen Bedarf; sie ist vom Fonds in einem eigenen Verrechnungskreis zu verwalten.
 
 ## § 2d
