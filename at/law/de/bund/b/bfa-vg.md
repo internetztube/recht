@@ -180,12 +180,12 @@ Kommt der Empfänger im Falle der Z 2 seiner Meldeverpflichtung nach Veranlassun
 (5) Für die Berechnung von Beginn, Lauf und Ende von Fristen (§ 33 AVG) gelten die Wochenend- und Feiertagsregelungen des Empfangsstaates.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40180809","since":"2016-05-21","amended_by":"BGBl. I Nr. 24/2016"} -->
+<!-- {"label":"§ 16","id":"NOR40198331","since":"2017-10-17","amended_by":"BGBl. I Nr. 140/2017"} -->
 
 **5. Hauptstück**
 **Beschwerdeverfahren**
 **Beschwerdefrist und Wirkung von Beschwerden**
-§ 16. (1) Die Frist zur Erhebung einer Beschwerde gegen einen Bescheid des Bundesamtes beträgt in den Fällen des § 3 Abs. 2 Z 2, 4 und 7 zwei Wochen, sofern nichts anderes bestimmt ist. Dies gilt auch in den Fällen des § 3 Abs. 2 Z 1, sofern die Entscheidung mit der Erlassung einer aufenthaltsbeendenden Maßnahme verbunden ist. § 7 Abs. 4 erster Satz Bundesgesetz über das Verfahren der Verwaltungsgerichte (Verwaltungsgerichtsverfahrensgesetz – VwGVG), BGBl. I Nr. 33/2013 ist, sofern es sich bei dem Fremden im Zeitpunkt der Bescheiderlassung nicht um einen unbegleiteten Minderjährigen handelt, diesfalls nicht anwendbar.
+§ 16. (1) Die Frist zur Erhebung einer Beschwerde gegen einen Bescheid des Bundesamtes beträgt in den Fällen des § 3 Abs. 2 Z 7 zwei Wochen, sofern nichts anderes bestimmt ist. § 7 Abs. 4 erster Satz Bundesgesetz über das Verfahren der Verwaltungsgerichte (Verwaltungsgerichtsverfahrensgesetz – VwGVG), BGBl. I Nr. 33/2013 ist, sofern es sich bei dem Fremden im Zeitpunkt der Bescheiderlassung nicht um einen unbegleiteten Minderjährigen handelt, diesfalls nicht anwendbar.
 (2) Einer Beschwerde gegen eine Entscheidung, mit der
 - 1. ein Antrag auf internationalen Schutz zurückgewiesen wird und diese mit einer aufenthaltsbeendenden Maßnahme verbunden ist,
 - 2. ein Antrag auf internationalen Schutz zurückgewiesen wird und eine durchsetzbare Rückkehrentscheidung bereits besteht oder
