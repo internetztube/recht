@@ -23,14 +23,14 @@ language_status: "official"
 (3) Auf EWR-Bürger und Schweizer Bürger finden die §§ 39 Abs. 3, 43 und 45 keine Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40194561","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40198464","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Einreisetitel sind Visa gemäß dem Visakodex, nationale Visa (Visa D) gemäß § 20 Abs. 1 und die Besondere Bewilligung gemäß § 27a.
 (2) Fremdenpolizei ist
 - 1. die Verhinderung der rechtswidrigen Einreise von Fremden,
 - 2. die Überwachung des Aufenthalts Fremder im Bundesgebiet,
-(Anm.: Z 3 aufgehoben durch Art. 2 Z 9, BGBl. I Nr. 84/2017)
+(Anm.: Z 3 aufgehoben durch Art. 2 Z 9, BGBl. I Nr. 145/2017)
 - 4. die Zurückschiebung und die Durchbeförderung von Fremden, und
 - 5. die Verhinderung und Beendigung von strafbaren Handlungen nach diesem Bundesgesetz.
 (3) Dokumente für Fremde sind Fremdenpässe (§ 88), Konventionsreisepässe (§ 94), Lichtbildausweise für Träger von Privilegien und Immunitäten (§ 95), Rückkehrausweise für Staatsbürger eines Mitgliedstaates der Europäischen Union (§ 96) und Reisedokumente für die Rückführung von Drittstaatsangehörigen (§ 97).
@@ -88,7 +88,7 @@ language_status: "official"
 § 4. Auf Antrag einer Gemeinde können die Angehörigen ihres Gemeindewachkörpers zur Besorgung der Fremdenpolizei durch Verordnung des Landespolizeidirektors der Landespolizeidirektion unterstellt werden. Sie schreiten bei der Vollziehung dieser Aufgaben für die Landespolizeidirektion ein und können sich der Befugnisse nach dem 3. bis 6. und 12. bis 15. Hauptstück dieses Bundesgesetzes bedienen. Die Unterstellung ist auf Antrag der Gemeinde oder bei Nichterfüllung der dem Gemeindewachkörper übertragenen Aufgaben durch Verordnung des Landespolizeidirektors aufzuheben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40194562","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40198465","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Sachliche Zuständigkeit im Inland**
 § 5. (1) Den Landespolizeidirektionen obliegt
@@ -112,7 +112,7 @@ language_status: "official"
 (6) Enthält eine der in Abs. 5 erwähnten Vereinbarungen keine Bestimmung über die sachliche Zuständigkeit, so obliegt die Ausstellung sowie die Gegenzeichnung der für die Einreise, den Aufenthalt und die Ausreise zugelassenen Dokumente den örtlich zuständigen Landespolizeidirektionen. Der Bundesminister für Inneres kann diese durch Verordnung ermächtigen, solche Dokumente für Personen, welche die Staatsangehörigkeit eines vertragsschließenden Staates besitzen, bei Grenzübergangsstellen auszustellen, wenn hiedurch den Fremden die Erlangung eines solchen Dokumentes zur Ausreise und Einreise wesentlich erleichtert wird.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40194564","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40198466","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Örtliche Zuständigkeit im Inland**
 § 6. (1) Die örtliche Zuständigkeit im Inland für das 3. bis 6. und 12. bis 15. Hauptstück dieses Bundesgesetzes richtet sich nach dem Hauptwohnsitz im Sinn des § 1 Abs. 7 des Bundesgesetzes über das polizeiliche Meldewesen (Meldegesetzes 1991 – MeldeG), BGBl. Nr. 9/1992, in Ermangelung eines solchen nach einem sonstigen Wohnsitz des Fremden im Bundesgebiet. Bei Vorliegen mehrerer sonstiger Wohnsitze ist jener maßgeblich, welcher zuletzt begründet wurde.
@@ -127,7 +127,7 @@ language_status: "official"
 (9) Die örtliche Zuständigkeit zur Durchführung von Verwaltungsstrafverfahren richtet sich in jenen Fällen des Abs. 7, in denen diese nach der Ausstiegsstelle bestimmt wird, nach dieser; in allen anderen Fällen nach dem Verwaltungsstrafgesetz 1991 – VStG, BGBl. Nr. 52.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40194565","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
+<!-- {"label":"§ 7","id":"NOR40198467","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Sachliche Zuständigkeit im Ausland**
 § 7. Im Ausland obliegt
@@ -146,7 +146,7 @@ den Vertretungsbehörden.
 (2) Hat der Fremde einen Wohnsitz im Bundesgebiet, richtet sich die örtliche Zuständigkeit im Ausland nach dem Aufenthalt des Fremden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40194575","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
+<!-- {"label":"§ 9","id":"NOR40198469","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Beschwerden**
 § 9. (1) Über Beschwerden gegen Entscheidungen der Landespolizeidirektionen entscheiden, sofern nicht anderes bestimmt ist, die Verwaltungsgerichte der Länder.
@@ -162,7 +162,7 @@ den Vertretungsbehörden.
 § 10. Gegen Erkenntnisse der Verwaltungsgerichte der Länder über Beschwerden gegen Entscheidungen der Landespolizeidirektionen steht dem Bundesminister für Inneres das Recht zu, beim Verwaltungsgerichtshof nach Zustellung des Erkenntnisses an die Landespolizeidirektionen Revision zu erheben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40194576","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40198470","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **2. Abschnitt**
 **Besondere Verfahrensregeln für das 3. bis 6. und das 12. bis 15. Hauptstück**
@@ -187,7 +187,7 @@ den Vertretungsbehörden.
 (4) Die Zustellung der Entscheidung des Bundesverwaltungsgerichtes hat über die Vertretungsbehörde zu erfolgen. § 11 Abs. 3 gilt.
 
 ## § 11b
-<!-- {"label":"§ 11b","id":"NOR40194577","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
+<!-- {"label":"§ 11b","id":"NOR40198471","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Verfahren vor den Landespolizeidirektionen in Visaangelegenheiten gemäß § 5 Abs. 1 Z 2**
 § 11b. (1) § 11 Abs. 1, 2, 4 und 6 bis 9 gelten sinngemäß in Verfahren vor den Landespolizeidirektionen in Visaangelegenheiten gemäß § 5 Abs. 1 Z 2 mit der Maßgabe, dass bei Erteilung oder Verlängerung eines Visums die Zustellung durch Übergabe an den Empfänger in der Landespolizeidirektion erfolgt.
@@ -230,7 +230,7 @@ den Vertretungsbehörden.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40194602","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
+<!-- {"label":"§ 15","id":"NOR40198474","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **4. Hauptstück**
 **Rechtmäßigkeit der Einreise, des Aufenthalts und der Ausreise Fremder**
@@ -244,7 +244,7 @@ den Vertretungsbehörden.
 - 1. wenn kein Vertragsstaat über ihn einen Zurückweisungsgrund mitgeteilt hat;
 - 2. wenn der Fremde, obwohl ein Vertragsstaat über ihn einen Zurückweisungsgrund mitgeteilt hat, einen Aufenthaltstitel eines Vertragsstaates oder einen Einreisetitel Österreichs besitzt;
 - 3. wenn die Einreise an der allenfalls zur Benützung vorgeschriebenen Grenzübergangsstelle erfolgt;
-- 4. wenn der Fremde auf Grund eines Rückübernahmeabkommens (§ 19 Abs. 4) oder internationaler Gepflogenheiten rückgenommen werden musste, im Rahmen einer Durchbeförderung (§ 45b Abs. 1) oder auf Grund einer Durchlieferungsbewilligung gemäß § 67 des Bundesgesetzes vom 4. Dezember 1979 über die Auslieferung und die Rechtshilfe in Strafsachen (Auslieferungs- und Rechtshilfegesetzes – ARHG), BGBl. Nr. 529, eingereist ist;
+- 4. wenn der Fremde auf Grund eines Rückübernahmeabkommens (§ 19 Abs. 4) oder internationaler Gepflogenheiten rückgenommen werden musste, im Rahmen einer Durchbeförderung (§ 45b Abs. 1) oder auf Grund einer Durchlieferungsbewilligung gemäß § 67 des Bundesgesetzes vom 4. Dezember 1979 über die Auslieferung und die Rechtshilfe in Strafsachen (Auslieferungs- und Rechtshilfegesetzes – ARHG), BGBl. Nr. 529, eingereist ist; oder
 - 5. wenn der Fremde Inhaber eines Aufenthaltstitels für unternehmensintern transferierte Arbeitnehmer gemäß ICT-Richtlinie eines Mitgliedstaates ist, der das SDÜ nicht vollständig anwendet.
 
 ## § 15a
@@ -300,7 +300,7 @@ den Vertretungsbehörden.
 (4) Sofern die Bundesregierung zum Abschluss von Regierungsübereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie unter der Voraussetzung, dass Gegenseitigkeit gewährt wird, vereinbaren, dass Personen, die vom Bundesgebiet aus unerlaubt in das Gebiet eines anderen Staates eingereist sind oder die dort die Voraussetzungen für die Einreise oder zum Aufenthalt nicht oder nicht mehr erfüllen, zur Wiedereinreise in das Bundesgebiet zugelassen werden (Rückübernahmeabkommen).
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40194603","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
+<!-- {"label":"§ 20","id":"NOR40198477","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **3. Abschnitt**
 **Bestimmungen zur Visumpflicht**
@@ -327,7 +327,7 @@ den Vertretungsbehörden.
 (6) Visa gemäß Abs. 1 Z 1 sowie gemäß des Visakodex können unter den Voraussetzungen, unter denen für österreichische Staatsbürger österreichische Dienstpässe ausgestellt werden, als Dienstvisa gekennzeichnet werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40194604","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
+<!-- {"label":"§ 21","id":"NOR40198478","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Allgemeine Voraussetzungen für die Erteilung von Visa D**
 § 21. (1) Visa gemäß § 20 Abs. 1 Z 1, 3 bis 5, 8 und 9 können einem Fremden auf Antrag erteilt werden, wenn
@@ -353,11 +353,11 @@ In den Fällen des § 20 Abs. 1 Z 4 und 5 hat die Vertretungsbehörde von der Vo
 (4) Wird einer Aufforderung zur Durchführung einer erkennungsdienstlichen Behandlung gemäß § 99 Abs. 1 Z 7 und Abs. 4 nicht Folge geleistet, ist der Antrag auf Erteilung eines Visums zurückzuweisen.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40194606","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
+<!-- {"label":"§ 21a","id":"NOR40198479","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Visa für den längerfristigen Aufenthalt**
 § 21a. (1) Die Vertretungsbehörde kann einem Fremden ein Visum zum längerfristigen Aufenthalt im Bundesgebiet erteilen, wenn die Voraussetzungen gemäß § 21 Abs. 1 vorliegen.
-(Anm.: Abs. 2 aufgehoben durch Art. 2 Z 36, BGBl. I Nr. 84/2017)
+(Anm.: Abs. 2 aufgehoben durch Art. 2 Z 36, BGBl. I Nr. 145/2017)
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40148979","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
@@ -368,7 +368,7 @@ In den Fällen des § 20 Abs. 1 Z 4 und 5 hat die Vertretungsbehörde von der Vo
 (3) Die Vertretungsbehörde kann Fremden trotz Vorliegens eines Versagungsgrundes nach § 21 Abs. 1 Z 1 in besonders berücksichtigungswürdigen Fällen aus humanitären Gründen oder Gründen des nationalen Interesses ein Visum auf einem Formblatt gemäß der Verordnung (EG) Nr. 333/2002 über die einheitliche Gestaltung des Formblatts für die Anbringung eines Visums, das die Mitgliedstaaten den Inhabern eines von dem betreffenden Mitgliedstaat nicht anerkannten Reisedokuments erteilen, ABl. Nr. L 53 vom 23.02.2002 S. 4, erteilen. Ein solches Visum ist räumlich auf das Bundesgebiet zu beschränken.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40194608","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
+<!-- {"label":"§ 22a","id":"NOR40198480","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Visum aus besonders berücksichtigungswürdigen Gründen**
 § 22a. Fremden, die sich rechtmäßig im Bundesgebiet aufhalten, kann vor Ablauf des rechtmäßigen Aufenthalts auf Antrag im Inland ein Visum aus besonders berücksichtigungswürdigen Gründen erteilt werden, wenn die Voraussetzungen gemäß § 21 Abs. 1 vorliegen und dies
@@ -390,7 +390,7 @@ und dadurch das Risiko der nachhaltigen und ernsthaften Gefährdung einer größ
 (3) Die Verordnung hat die Krankheit zu bezeichnen, für die die Voraussetzungen nach Abs. 1 gegeben sind, sowie den Inhalt und die Gültigkeitsdauer des Gesundheitszeugnisses festzulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40194607","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
+<!-- {"label":"§ 24","id":"NOR40198481","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Sonderbestimmungen zur Erteilung von Visa zu Erwerbszwecken**
 § 24. (1) Die Aufnahme
@@ -398,7 +398,7 @@ und dadurch das Risiko der nachhaltigen und ernsthaften Gefährdung einer größ
 - 2. einer bloß vorübergehenden unselbständigen Tätigkeit (§ 2 Abs. 4 Z 17) oder
 - 3. einer Tätigkeit als Saisonier (§ 2 Abs. 4 Z 13), zu deren Ausübung eine Beschäftigungsbewilligung nach § 5 AuslBG Voraussetzung ist,
 im Bundesgebiet ist nur nach Erteilung eines Visums möglich. In diesem Fall ist dem Fremden, abhängig von der beabsichtigten Tätigkeitsdauer, ein Visum C oder ein Visum D zu erteilen, wenn im Fall der Anwendbarkeit des Ausländerbeschäftigungsgesetzes eine arbeitsmarktbehördliche Bewilligung oder Bescheinigung vorliegt und kein Visumversagungsgrund gegeben ist.
-(Anm.: Abs. 2 aufgehoben durch Art. 2 Z 39, BGBl. I Nr. 84/2017)
+(Anm.: Abs. 2 aufgehoben durch Art. 2 Z 39, BGBl. I Nr. 145/2017)
 (3) Abs. 1 findet auf Fremde während des Aufenthaltes zur Erbringung einer vorübergehenden Arbeitsleistung gemäß § 18 Abs. 12 oder 13 AuslBG keine Anwendung, wenn sie die Voraussetzungen des Art. 21 SDÜ und die des § 18 Abs. 12 oder 13 AuslBG erfüllen.
 (4) Abs. 1 findet ferner auf Fremde während des Aufenthaltes zur Erbringung einer vorübergehenden Arbeitsleistung gemäß § 18 Abs. 13 AuslBG keine Anwendung, wenn sie Inhaber eines Aufenthaltstitels für unternehmensintern transferierte Arbeitnehmer eines Mitgliedstaates gemäß ICT-Richtlinie sind, der das SDÜ nicht vollständig anwendet, und § 18 Abs. 13 AuslBG erfüllen.
 (5) Teilt die zuständige regionale Geschäftsstelle des Arbeitsmarktservice der örtlich zuständigen Landespolizeidirektion die erneute Beantragung einer Beschäftigungsbewilligung gemäß § 5 AuslBG auf Basis eines Visums C mit mehrjähriger Gültigkeitsdauer (Art. 24 Visakodex) mit, hat die Landespolizeidirektion unverzüglich zu prüfen, ob Annullierungs- oder Aufhebungsgründe oder eine Gegenstandslosigkeit des Visums vorliegen. Die zuständige regionale Geschäftsstelle des Arbeitsmarktservice ist über das Ergebnis der Prüfung und gegebenenfalls über die Annullierung, Aufhebung oder Gegenstandslosigkeit des Visums zu verständigen.
@@ -446,25 +446,6 @@ im Bundesgebiet ist nur nach Erteilung eines Visums möglich. In diesem Fall ist
 (2) Die sachlich gebotene Gültigkeitsdauer des Visums ist festzulegen.
 (3) Das Visum kann im Interesse der Aufrechterhaltung der öffentlichen Ordnung oder Sicherheit mit Auflagen belegt werden; dabei ist auf den Zweck des Aufenthaltes Bedacht zu nehmen. Auflagen sind insbesondere die Vorschreibung bestimmter Grenzübergangsstellen und Reiserouten, die Beschränkung des Aufenthaltes auf den Sprengel einer Bezirksverwaltungsbehörde sowie die Verpflichtung, sich in periodischen Abständen bei einem Polizeikommando zu melden.
 
-## § 27
-<!-- {"label":"§ 27","id":"NOR40194610","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
-
-**Annullierung und Gegenstandslosigkeit von Visa D**
-§ 27. (1) Visa D sind zu annullieren, wenn nachträglich
-- 1. Tatsachen bekannt werden oder
-- 2. Tatsachen eintreten,
-die eine Nichterteilung rechtfertigen würden (§ 21 Abs. 1).
-(2) Soll ein Visum D annulliert werden, so hat die Behörde nach Feststellung des maßgeblichen Sachverhalts dem Betroffenen Gelegenheit zur Stellungnahme zu geben. Der maßgebliche Sachverhalt ist nachvollziehbar festzuhalten.
-(3) Visa D werden gegenstandslos, wenn
-- 1. ein weiteres Visum D mit überschneidender Gültigkeit erteilt wird;
-- 2. gegen den Fremden eine aufenthaltsbeendende Maßnahme gemäß dem 8. Hauptstück erlassen wird;
-- 3. der Fremde einen Antrag auf internationalen Schutz einbringt;
-- 4. ein Aufenthaltstitel gemäß dem NAG oder dem AsylG 2005 ausgestellt wird;
-- 5. der Fremde Österreicher, EWR-Bürger oder Schweizer Bürger wird;
-- 6. eine Beschäftigungsbewilligung nach § 5 AuslBG des Fremden gemäß § 9 AuslBG rechtskräftig widerrufen wurde.
-(4) Wird das Visum D annulliert oder gegenstandslos, ist dies im Reisedokument kenntlich zu machen. Dazu ist jede Behörde ermächtigt, der ein Reisedokument anlässlich einer Amtshandlung nach diesem Bundesgesetz, dem BFA-VG, AsylG 2005 oder dem NAG vorliegt.
-(5) Abweichend von Abs. 3 sind Visa D für Saisoniers auf Grund des Abs. 3 Z 3 zu annullieren; diesfalls gelten Abs. 1 und 2 sinngemäß.
-
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR40171320","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
 
@@ -506,7 +487,7 @@ die eine Nichterteilung rechtfertigen würden (§ 21 Abs. 1).
 (5) Fremde, denen in Österreich der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zukommt, benötigen für die Rechtmäßigkeit der Einreise kein Visum.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40194612","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
+<!-- {"label":"§ 31","id":"NOR40198487","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **5. Abschnitt**
 **Voraussetzung für den rechtmäßigen Aufenthalt und die rechtmäßige Ausreise**
@@ -517,14 +498,14 @@ die eine Nichterteilung rechtfertigen würden (§ 21 Abs. 1).
 - 3. wenn sie Inhaber eines von einem Vertragsstaat ausgestellten Aufenthaltstitels sind bis zu drei Monaten (Artikel 21 SDÜ gilt), sofern sie während ihres Aufenthalts im Bundesgebiet keiner unerlaubten Erwerbstätigkeit nachgehen;
 - 4. solange ihnen ein Aufenthaltsrecht nach dem AsylG 2005 zukommt;
 - 5. bis zur Entscheidung über einen Verlängerungsantrag (§ 2 Abs. 4 Z 17a), solange der Aufenthalt als Saisonier in den vergangenen zwölf Monaten insgesamt die Dauer von neun Monaten nicht überschreitet;
-(Anm.: Z 6 aufgehoben durch Art. 2 Z 47, BGBl. I Nr. 84/2017)
+(Anm.: Z 6 aufgehoben durch Art. 2 Z 47, BGBl. I Nr. 145/2017)
 - 7. soweit sich dies aus anderen bundesgesetzlichen Vorschriften ergibt.
 (1a) Liegt kein Fall des Abs. 1 vor, halten sich Fremde nicht rechtmäßig im Bundesgebiet auf; dies insbesondere, wenn sie
 - 1. auf Grund eines Rückübernahmeabkommens (§ 19 Abs. 4) oder internationaler Gepflogenheiten rückgenommen werden mussten,
 - 2. auf Grund einer Durchbeförderungserklärung, sonstiger zwischenstaatlicher Abkommen oder auf Ersuchen eines Mitgliedstaates der Europäischen Union um Durchbeförderung (§ 45b Abs. 1) oder auf Grund einer Durchlieferungsbewilligung gemäß § 47 ARHG oder § 35 des Bundesgesetzes über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union (EU-JZG), BGBl. I Nr. 36/2004, eingereist sind,
 - 3. geduldet sind (§ 46a) oder
 - 4. eine Frist für die freiwillige Ausreise gemäß § 55 erhalten haben.
-(Anm.: Abs. 2 und 3 aufgehoben durch Art. 2 Z 48, BGBl. I Nr. 84/2017)
+(Anm.: Abs. 2 und 3 aufgehoben durch Art. 2 Z 48, BGBl. I Nr. 145/2017)
 (4) Kinder, die nicht die österreichische Staatsbürgerschaft besitzen, halten sich während der ersten sechs Lebensmonate rechtmäßig im Bundesgebiet auf, sofern die Mutter oder ein anderer Fremder, dem Pflege und Erziehung des Kindes zukommt, rechtmäßig im Bundesgebiet niedergelassen ist; dies gilt, solange der Betreffende rechtmäßig niedergelassen bleibt, bei Ableitung vom Vater überdies nur, wenn diesem das Recht zur Pflege und Erziehung allein zukommt. Außerdem sind solche Kinder während der ersten sechs Lebensmonate rechtmäßig aufhältig, sofern und solange deren Pflege und Erziehung einem österreichischen Staatsbürger mit Hauptwohnsitz im Bundesgebiet allein zukommt.
 
 ## § 32
@@ -1321,7 +1302,7 @@ Entzogene Identitätskarten sind dem Bundesamt unverzüglich vorzulegen. Sie ste
 (10) Die Führerscheinbehörden haben der zuständigen Landespolizeidirektion die Ausstellung eines Führerscheines an einen Fremden mitzuteilen.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40194632","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
+<!-- {"label":"§ 106","id":"NOR40198506","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Mitwirkungspflichten**
 § 106. Die Behörden des Bundes, der Länder und Gemeinden, die Geschäftsstellen des Arbeitsmarktservice sowie die Träger der Sozialversicherung, die rechtmäßig über Daten verfügen, sind ermächtigt und auf Anfrage verpflichtet, diese Daten der Landespolizeidirektion zu übermitteln, sofern diese die Daten zur Durchführung einer Maßnahme nach dem 4., 5. oder 6. Hauptstück benötigt. Eine Verweigerung der Auskunft ist nicht zulässig. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
@@ -1530,7 +1511,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 25
 § 123. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40194636","since":"2017-10-01","amended_by":"BGBl. I Nr. 84/2017"} -->
+<!-- {"label":"§ 124","id":"NOR40198511","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Verweisungen**
 § 124. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden. Verweise auf andere Rechtsnormen beziehen sich auf die Rechtsnorm zum Zeitpunkt der Kundmachung des Verweises nach diesem Bundesgesetz. Soweit in diesem Bundesgesetz auf die AuslBVO verwiesen wird, bezieht sich dies auf die Rechtsnorm zum Zeitpunkt des Inkrafttretens des Verweises nach diesem Bundesgesetz.
@@ -1574,31 +1555,6 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 25
 - 4. § 46a Abs. 1c als Duldung gemäß § 46a Abs. 1 Z 4
 in der Fassung des Bundesgesetzes BGBl I Nr. 70/2015.
 (29) Auf einen Fremden, dem der Status des Asylberechtigten gemäß § 3 AsylG 2005 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 24/2016 zuerkannt wurde, sind die §§ 94 Abs. 5 und 94a in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 24/2016 anzuwenden.
-
-## § 126
-<!-- {"label":"§ 126","id":"NOR40194638","since":"2017-07-15","amended_by":"BGBl. I Nr. 84/2017"} -->
-
-**In-Kraft-Treten**
-§ 126. (1) Dieses Bundesgesetz mit Ausnahme des § 9 Abs. 1 tritt mit 1. Jänner 2006 in Kraft.
-(Anm.: Abs. 2 durch Art. 2 § 2 Abs. 2 Z 84, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
-(3) Verordnungen oder Regierungsübereinkommen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen oder abgeschlossen werden; sie dürfen jedoch frühestens mit dem In-Kraft-Treten dieses Bundesgesetzes in Kraft treten.
-(4) § 2 Abs. 4 Z 2, 2a und 11 und die §§ 9 Abs. 2, 24 Abs. 2 und 3, 31, 46 Abs. 1, 56 Abs. 3, 62 Abs. 1, 65 Abs. 2 und 3, 74 Abs. 2 Z 2, 101, 102 Abs. 1 Z 12, die Überschrift zu § 112 sowie § 115 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2005 treten mit 1. Jänner 2006 in Kraft.
-(5) Die §§ 50 Abs. 5, 51 Abs. 1, 80 Abs. 5, 101 Abs. 1, 102 Abs. 1, 103 Abs. 1 und 2, 104 Abs. 2 sowie 119 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 treten mit 1. Juli 2008 in Kraft.
-(6) Die §§ 5 Abs. 4, 21 Abs. 9, 24 Abs. 1, 66 Abs. 2 und 3, 105 Abs. 7 sowie 125 Abs. 10 und 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2009 treten mit 1. April 2009 in Kraft.
-(7) Die §§ 2 Abs. 1 und 4 Z 11, 15 und 17 bis 21, 5 Abs. 4, 6 Abs. 4 und 4a, §§ 7 Z 3, 8 Abs. 1, 9 Abs. 2, 12 Abs. 4, 12a samt Überschrift, 15 Abs. 2, 16 Abs. 1, 17 Abs. 3, 21 Abs. 8, 24 Abs. 3 und 4, 26 Abs. 1, 28 Abs. 2, 30 Abs. 1 und 3, 31 Abs. 1 Z 3, Abs. 1a und 2, § 39 Abs. 5, die Überschrift des 6. Hauptstücks, §§ 46 Abs. 3, 46a samt Überschrift, 50, 51, 53 Abs. 2, 54 Abs. 5, 60 Abs. 2 Z 9 bis 11, 62 Abs. 4, 66 Abs. 3, 67 Abs. 3 bis 5, 73, 74 Abs. 2 Z 2 bis 4, 76 Abs. 2a, 83 Abs. 1, die Überschrift des 10. Hauptstücks, §§ 84, 85, 86 Abs. 1 und 2, die Überschrift des § 87, §§ 88, 94 Abs. 5, 94a samt Überschrift, 95, 98 Abs. 2, 105 Abs. 2, 8 und 9, 110, 111 Abs. 1 bis 3, 112 Abs. 1, 114, 115 samt Überschrift, 117 Abs. 1 bis 4, 118 Abs. 1 bis 4, 119 samt Überschrift, 120 samt Überschrift, 121 samt Überschrift, 125 Abs. 12 und 13, 127 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2009 treten mit 1. Jänner 2010 in Kraft. Die §§ 5 Abs. 2 und 3, 6 Abs. 3 und 21 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2009 treten mit 5. April 2010 in Kraft.
-(8) Die §§ 2 Abs. 4 Z 11 und 12, 55 Abs. 3 Z 1, 56 Abs. 2 Z 1, 60 Abs. 2 Z 9, die Überschrift des 13. Hauptstücks, die §§ 109 und 110, § 117 samt Überschrift, § 120 Abs. 9 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
-(9) Die §§ 1 Abs. 2 und 3, 2 Abs. 4, 5 Abs. 1 Z 4, 6 Abs. 4, 4a, 6 (Anm.: richtig wäre 5) und 8, §§ 9 Abs. 1a, 10, 13 Abs. 2, die Überschrift des 1. Abschnittes des 4. Hauptstückes, die Überschrift des § 15, § 15 Abs. 1 und 2, die Überschrift des 3. Abschnittes des 4. Hauptstückes, §§ 24 Abs. 1, 2 und 3, 24a samt Überschrift, die Überschrift des 4. Abschnittes des 4. Hauptstückes, § 28 Abs. 1 und 2, die Überschrift des § 30, §§ 30 Abs. 1, 3 und 4, 31 Abs. 1a und 2, 32 Abs. 1 und 2, 34 Abs. 2, 36 Abs. 1 Z 3 und Abs. 1a, 38, 41 Abs. 2 Z 2, 41a samt Überschrift, 45 Abs. 1, §§ 46 Abs. 1 bis 3 und 6, 46a, 46b samt Überschrift, 51 Abs. 1, die Überschrift des 1. Abschnittes des 8. Hauptstückes, §§ 52 bis 60 samt Überschriften, die Überschrift des 2. Abschnittes des 8. Hauptstückes, § 61, die Überschrift des 3. Abschnittes des 8. Hauptstückes, §§ 62 bis 64 samt Überschriften, die Überschrift des 4. Abschnittes des 8. Hauptstückes, §§ 65 bis 67 samt Überschriften, die Überschrift des 5. Abschnittes des 8. Hauptstückes, §§ 68 bis 71 samt Überschriften, § 72 samt Überschrift, 73 Abs. 1, 74 Abs. 1 und 2, 76, 77 Abs. 1, 3, 6 und 7, 78 Abs. 6, 79 Abs. 5, § 80, 94 Abs. 2, 97 Abs. 1, 99, 100 Abs. 2 bis 4, 102 Abs. 1 und 4, 103 Abs. 1, 104 Abs. 1, 105 Abs. 3, 6, 7, 8 und 10, §§ 106, 107 Abs. 2, 108, 112, 113, 117 Abs. 1 bis 3, 118 Abs. 1 bis 3, 120 Abs. 1, 1a und 5, 121 Abs. 1, 2, 3 Z 1 lit. a und Abs. 4, 5 und 7, 125 Abs. 14 bis 20 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2011 treten mit 1. Juli 2011 in Kraft. Die Überschrift des 10. Hauptstückes sowie die §§ 84 bis 86 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2011 treten mit 1. Dezember 2011 in Kraft. Die §§ 47, 84 bis 87 samt Überschriften und § 125 Abs. 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 38/2011 treten mit Ablauf des 30. Juni 2011 außer Kraft.
-(10) (Verfassungsbestimmung) § 9 Abs. 1 in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 49/2012 tritt mit 1. September 2012 in Kraft und mit Ablauf des 31. Dezember 2013 außer Kraft.
-(11) § 3 Abs. 2, § 4, § 10, § 14 Abs. 2 und § 121 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
-(12) Die §§ 1 Abs. 1 bis 3, 2 Abs. 1 und 2, §§ 3 und 4 samt Überschriften, 5 Abs. 1 bis 3, 5 und 6, 6 Abs. 1 bis 2, 4, 6 und 8, 7 Z 2, 8 Abs. 1, 9 und 10 samt Überschriften, die Überschrift des 2. Abschnittes des 2. Hauptstückes, die Überschriften der §§ 11 und 12, §§ 11 Abs. 4, 12 Abs. 1 bis 4, 12a, die Überschrift des 3. Hauptstückes, §§ 13 Abs. 1 und 3, 14 Abs. 1, 15 Abs. 1 und 4 Z 4, 15a und 15b samt Überschriften, 18 Abs. 1, 19 samt Überschrift, 21 Abs. 7 Z 1, 24 Abs. 4, 25 Abs. 7, 26 Abs. 2, 27 Abs. 1 und 3, die Überschrift des 3a. Abschnittes des 3. Hauptstückes, §§ 27a und 27b samt Überschriften, §§ 31 Abs. 1 Z 1 und 4, Abs. 1a Z 2 und 4, Abs. 3 Z 1 und Abs. 4, 32 Abs. 1, 3 und 4, die Überschrift des 5. Hauptstückes, §§ 37 Abs. 1 Z 1 und 2, 38 Abs. 1 und 3, 39 samt Überschrift, die Überschrift des 6. Hauptstückes, §§ 41 Abs. 2 Z 2 und Abs. 3, 43 Abs. 1 Z 3 und Abs. 3, 44, 45 Abs. 1 bis 4, 45a bis 45c samt Überschriften, die Überschrift des 7. Hauptstückes, §§ 46 Abs. 1 bis 5, 46a Abs. 1a bis 3, 46b Abs. 1 und 3, die Überschrift des § 50, § 50 Abs. 1 und 2, die Überschrift des 8. Hauptstückes, die Überschrift des 1. Abschnittes des 8. Hauptstückes, §§ 52, 53 Abs. 1 bis 2, 55 Abs. 1a, 2 und 4, 56 Abs. 1, 2, 4 und 6, 58 Abs. 1 und 2, 59 Abs. 3, 5 und 6, 60 Abs. 1 und 3 Z 2, § 61 samt Überschrift, die Überschrift des 4. Abschnittes des 8. Hauptstückes, §§ 66 Abs. 2, 67 Abs. 2, 69 Abs. 1 bis 3, 70 Abs. 1 und 4 Z 3, 71 Abs. 1, 2 Z 2 und 3 und Abs. 3, 4 und 6, §§ 72 Abs. 3, 76 Abs. 1 bis 3 und 5, 77 Abs. 1, 2, 3 Z 1 bis 3 und Abs. 4 bis 6, 8 und 9, §§ 78 Abs. 1 und 4 bis 8, 79 Abs. 1 und 4, 80 Abs. 1 und 5 bis 8, die Überschrift des § 81, §§ 81 Abs. 1 Z 2 und Abs. 2 bis 4, 93 Abs. 1 Z 3 und Abs. 2 und 3, 94 Abs. 3, 94a Abs. 1, 2 und 6, 98 Abs. 1 und 2, 99 Abs. 1, Abs. 2 und 3 Z 3 und 5 und Abs. 4 und 5, § 100 Abs. 1 bis 4, die Überschrift des § 102, §§ 102 Abs. 4, 104 Abs. 1 und 2, 105 Abs. 1, 2, 4, 5 und 10, 106, 107 Abs. 1 und 2, 108 Abs. 1 und 2, 109, 110 samt Überschrift, 112 Abs. 2, 113 Abs. 1 und Abs. 3, 4 und 6, 120 Abs. 2 Z 2 und Abs. 5 Z 5, 121 Abs. 1 bis 4 und 6 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2012 treten mit 1. Jänner 2014 in Kraft. Die §§ 2 Abs. 4 Z 13, 5 Abs. 1 Z 2, 6 Abs. 4a und 5, 14 Abs. 2, 30 Abs. 4, 31 Abs. 3 Z 3, 32 Abs. 2 Z 1, 34 Abs. 1 Z 2 und 3, 36 Abs. 1 Z 1, 38 Abs. 2, 39 Abs. 2 Z 1 und 2, die Überschrift des 6. Hauptstückes, §§ 48 und 49 samt Überschriften, die Überschrift des 7. Hauptstückes, §§ 50 Abs. 4, 51 Abs. 4 und 6, §§ 54 samt Überschrift, 55a samt Überschrift, 57 samt Überschriften, 59 Abs. 1 und 2, 60 Abs. 2, 4 und 5, die Überschrift des 2. und 3. Abschnittes des 8. Hauptstückes, §§ 62 bis 64 samt Überschriften, 65 bis 65b samt Überschriften, 66 Abs. 4, 67 Abs. 5, 68 samt Überschrift, 70 Abs. 2, die Überschrift des 6. Abschnittes des 8. Hauptstückes, §§ 72 und 73 samt Überschriften, die Überschrift des 7. Abschnittes des 8. Hauptstückes, §§ 74 und 75 samt Überschriften, 76 Abs. 4 und 7, 78 Abs. 2, die Überschrift des 9. Hauptstückes, §§ 82 und 83 samt Überschriften, die Überschrift des 10. Hauptstückes, §§ 84 bis 86 samt Überschriften, 99 Abs. 1 Z 1, 4 bis 6 sowie Abs. 3 Z 4, 6 und 7, §§ 101 samt Überschrift, 102 Abs. 1 bis 3 und 5, 103 samt Überschrift, 105 Abs. 3 und 6 bis 9, 113 Abs. 2 und 7 in der Fassung vor dem BGBl. I Nr. 87/2012 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
-(13) Die §§ 1 Abs. 1, 2 Abs. 1, 2 und 4 Z 11, 15 und 20 bis 22, die §§ 5 Abs. 3 und 4, 7, 9 Abs. 1, 4 und 5, 11 Abs. 1 bis 8, 11a samt Überschrift, 15 Abs. 2, 20 bis 21a samt Überschriften, die Überschrift des § 22, die §§ 22 Abs. 1 und 3, 23 Abs. 1, 24 Abs. 1, 24a Abs. 1 bis 3, 25 bis 27 samt Überschriften, 27a, 28 Abs. 2, 41a Abs. 1 Z 2, 43 Abs. 1 Z 3, 52 Abs. 5 und 8, 53 Abs. 1, 2 erster Satz und 3 Z 6, 55 Abs. 1a und 4, 59 Abs. 6 Z 1 und 2, 60 Abs. 1 und 2, 80 Abs. 5 und 6, das 9. Hauptstück samt Überschrift, 88 Abs. 1 Z 3, Abs. 2 und 2a, die §§ 97 Abs. 1, 99 Abs. 1 Z 7,100 Abs. 3, 104 Abs. 1, 113 Abs. 3, 121 Abs. 3 Z 1, 125 Abs. 21 bis 26 und § 127 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2013 treten mit 1. Jänner 2014 in Kraft. Die §§ 22 Abs. 2, 24 Abs. 3 und 4, 27b, 53 Abs. 1a und 78 Abs. 5 sowie 80 Abs. 7 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 68/2013 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
-(14) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 68/2013 sind so zu verstehen, dass sie sich auf jene Fassung der Bestimmungen dieses Bundesgesetzes beziehen, die sie durch das Fremdenbehördenneustrukturierungsgesetz – FNG, BGBl. I Nr. 87/2012, erhalten würden.
-(15) Die §§ 1 Abs. 2, 2 Abs. 4 Z 14, 3 Abs. 6, 5 Abs. 3 und 4, 6 Abs. 4, 7 Z 2, 4 und 5, 11 Abs. 8, 13 Abs. 3, 6 und 7, 20 Abs. 3, 21 Abs. 2 Z 8, 24 Abs. 3, 24b samt Überschrift, die Überschrift des § 27 sowie § 27 Abs. 1, 2 und 4, §§ 27a Abs. 2, 34 Abs. 1 Z 2, 36 Abs. 1 Z 1, 41 Abs. 2 Z 2, 46 Abs. 2 und Abs. 2a, 46a, 51 Abs. 1, 52 Abs. 4 Z 1, 1a bis 3, die Überschrift des § 56 sowie §§ 56 Abs. 3 Z 2 und Abs. 4, 61 Abs. 5, 69 Abs. 1, 71 Abs. 3 Z 2 und Abs. 4, 76, 77 Abs. 1 und 6, 78 Abs. 1, 6 und 8, 79 Abs. 1, 80 Abs. 2, 5 und 6, 92 Abs. 1a und 3, 93 Abs. 4, 94 Abs. 5, 94a Abs. 7, 99 Abs. 4, 104 Abs. 3, 120 Abs. 1 und 1a, 121 Abs. 1 und 2, 125 Abs. 25 und 28 sowie 126 Abs. 13 sowie die Einträge zu §§ 24b, 27 und 56 im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2015 treten mit 20. Juli 2015 in Kraft. §§ 12 Abs. 2 und 78 Abs. 3 treten mit Ablauf des 19. Juli 2015 außer Kraft.
-(16) § 114 Abs. 3 Z 2 in der Fassung BGBl. I Nr. 121/2015 tritt mit 1. Oktober 2015 in Kraft.
-(17) Die §§ 39 Abs. 3 Z 1 bis 3, 5a, 5b, 7 und 8, 45 Abs. 1 Z 1 bis 3, 61 Abs. 5, 82, 94a und 125 Abs. 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2016 treten mit 1. Juni 2016 in Kraft.
-(18) § 52 Abs. 4 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2017 tritt mit 1. Oktober 2017 in Kraft.
-(19) Die §§ 2 Abs. 4 Z 13, Z 17, Z 17a, Z 22 und Z 23, 5 Abs. 1 Z 2, Abs. 2 und 3, 6 Abs. 3, 7 Z 4, 9 Abs. 4, 11 Abs. 1, 4, 7 und 9, 11b samt Überschrift, 15 Abs. 4 Z 3, 4 und 5, 20 Abs. 1 Z 7 bis 9, Abs. 2 und 3a, 21 Abs. 1 und 2 Z 4, 22a samt Überschrift, 24 Abs. 1 Z 3, Abs. 3 bis 5, 27 Abs. 3 Z 5 und 6 sowie Abs. 5, 31 Abs. 1 Z 5, 106, 124 Abs. 1 sowie die Einträge im Inhaltsverzeichnis zu §§ 11b und 22a in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2017 treten mit 1. Oktober 2017 in Kraft. Die §§ 6 Abs. 9, 8 Abs. 1, 12 Abs. 3, 13 Abs. 2 und 3, 16 Abs. 1, 17 Abs. 3, 21 Abs. 2 Z 12, 13 und 14, 24a Abs. 6, 26, die Überschrift des Abschnittes 3a des 4. Hauptstückes, §§ 27a Abs. 1, 30 Abs. 3, 35a samt Überschrift, 36 Abs. 1 Z 2 bis 5, 39 Abs. 1, 39 Abs. 5b, die Überschriften des 6. und 7. Hauptstückes, 46 Abs. 2, 2a und 2b, 46 Abs. 3, 46a Abs. 1 und 3, 52 Abs. 2 und 9, 52a samt Überschrift, 53 Abs. 3, 56 Abs. 6, 57 samt Überschrift, 58 Abs. 2, 67 Abs. 4, 76 Abs. 2a und 3 Z 1a und Z 8, 80 Abs. 2, 4, 5 und 7, 95, 99 Abs. 3 Z 5, 102 Abs. 4, 104 Abs. 2, 114 Abs. 6, 120 Abs. 1b bis 1c, Abs. 2 Z 1, Abs. 5 bis 7, 10 und 11, 121 Abs. 1, 1a und 6, 122a samt Überschrift, 125 Abs. 30, 127 sowie die Einträge im Inhaltsverzeichnis zu §§ 12, 35a, dem 5. Abschnitt des 4. Hauptstückes, §§ 52a, 57 sowie 122a in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2017 treten mit 1. November 2017 in Kraft. Die §§ 2 Abs. 2 Z 3, 21a Abs. 2, 24 Abs. 2 sowie 31 Abs. 1 Z 6 und Abs. 2 bis 3 treten mit Ablauf des 30. September 2017 außer Kraft. Die §§ 5 Abs. 4 und 58 Abs. 2 treten mit Ablauf des 31. Oktober 2017 außer Kraft.
-(20) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 84/2017 sind so zu verstehen, dass sie sich auf jene Fassung der Bestimmungen dieses Bundesgesetzes beziehen, die sie durch das Bundesgesetz, mit dem ein Integrationsgesetz und ein Anti-Gesichtsverhüllungsgesetz erlassen sowie das Niederlassungs- und Aufenthaltsgesetz, das Asylgesetz 2005, das Fremdenpolizeigesetz 2005, das Staatsbürgerschaftsgesetz 1985 und die Straßenverkehrsordnung 1960 geändert werden, BGBl. I Nr. 68/2017, erhalten.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40149009","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
