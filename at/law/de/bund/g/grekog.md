@@ -13,13 +13,13 @@ language_status: "official"
 # Grenzkontrollgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40194560","since":"2017-07-15","amended_by":"BGBl. I Nr. 84/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40198564","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **1. ABSCHNITT**
 **Begriffsbestimmungen**
 § 1. (1) Grenzübertritt ist die Bewegung einer Person über die Bundesgrenze.
 (2) Grenzkontrolle ist die an einer Grenze unabhängig von jedem anderen Anlass ausschließlich aufgrund eines beabsichtigten oder bereits erfolgten Grenzübertritts vorgenommene Überprüfung der Einhaltung der die Sicherheitspolizei, das Passwesen, die Fremdenpolizei sowie das Waffen-, Schieß- und Sprengmittelwesen regelnden bundesgesetzlichen Vorschriften. Die Grenzkontrolle umfasst auch die Überwachung der Grenzen zwischen den Grenzübergangsstellen und die Überwachung der Grenzübergangsstellen außerhalb der festgesetzten Verkehrsstunden (Grenzüberwachung), um zu vermeiden, dass Personen die Grenzkontrollen umgehen.
-(3) Grenzübergangsstelle ist eine an der Außengrenze oder an der Binnengrenze im Falle der Wiedereinführung von Grenzkontrollen im Sinne der Artikel 25 ff der Verordnung (EU) 2016/399 über einen Gemeinschaftskodex für das Überschreiten der Grenzen durch Personen (Schengener Grenzkodex) (Kodifizierter Text), ABl. Nr. L 77 vom 09.03.2016, S. 1, in der geltenden Fassung, von den zuständigen Behörden zum Grenzübertritt bestimmte Stelle oder bestimmtes Gebiet während der Verkehrszeiten und im Umfang der Zweckbestimmung.
+(3) Grenzübergangsstelle ist eine an der Außengrenze oder an der Binnengrenze im Falle der Wiedereinführung von Grenzkontrollen im Sinne der Artikel 25 ff der Verordnung (EU) 2016/399 über einen Gemeinschaftskodex für das Überschreiten der Grenzen durch Personen (Schengener Grenzkodex) (Kodifizierter Text), ABl. Nr. L 77 vom 09.03.2016 S. 1, in der geltenden Fassung, von den zuständigen Behörden zum Grenzübertritt bestimmte Stelle oder bestimmtes Gebiet während der Verkehrszeiten und im Umfang der Zweckbestimmung.
 (4) Schengener Durchführungsübereinkommen (SDÜ) ist das Übereinkommen vom 19. Juni 1990 zur Durchführung des Übereinkommens von Schengen vom 14. Juni 1985 zwischen den Regierungen der Staaten der Benelux-Wirtschaftsunion, der Bundesrepublik Deutschland und der Französischen Republik betreffend den schrittweisen Abbau der Kontrollen an den gemeinsamen Grenzen, BGBl. III Nr. 90/1997.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 68/2013)
 (6) Vertragsstaat ist ein Staat, für den das Übereinkommen vom 28. April 1995 über den Beitritt Österreichs zum Schengener Durchführungsübereinkommen, BGBl. III Nr. 90/1997, in Kraft gesetzt ist.
