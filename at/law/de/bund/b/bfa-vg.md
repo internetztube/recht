@@ -735,7 +735,7 @@ Bei der Betrauung ist darauf zu achten, dass auszuwählende juristische Personen
 § 55. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40194547","since":"2017-07-15","amended_by":"BGBl. I Nr. 84/2017"} -->
+<!-- {"label":"§ 56","id":"NOR40198515","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Inkrafttreten**
 § 56. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
@@ -747,7 +747,7 @@ Bei der Betrauung ist darauf zu achten, dass auszuwählende juristische Personen
 (7) §§ 3 Abs. 2 Z 5 bis 7 und Abs. 3, 5, 6, 9 Abs. 3 und Abs. 4, 10 Abs. 3 und Abs. 6, 11 Abs. 1 und Abs. 6, 13 Abs. 2 und Abs. 4, 14, 16 Abs. 2 Z 1 bis 3, Abs. 4 und 6, 17 Abs. 1 bis 3, 18 Abs. 1 Z 2 und Z 5 bis 7, 21 Abs. 2a und 6a, 23 Abs. 3 Z 1 und 3, 28 Abs. 3, 29 Abs. 1 Z 3 und Z 15 bis 17, 30 Abs. 5, 34 Abs. 4 und Abs. 8 Z 1 und 2, 38 Abs. 1, 42 bis 45 samt Überschriften, 47 Abs. 2, 49 Abs. 3, 52 Abs. 1 und 2, 52a samt Überschrift, 53 Abs. 1 und 4, 58 Abs. 4 sowie die Einträge zu §§ 42 bis 45 und 52a im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2015 treten mit 20. Juli 2015 in Kraft. §§ 34 Abs. 8 Z 3, 38 Abs. 1 Z 3 und 40 Abs. 5 treten mit Ablauf des 19. Juli 2015 außer Kraft.
 (8) Die §§ 12a samt Überschrift, 29 Abs. 1 und Abs. 2 Z 3 bis 5, 30 Abs. 3 und 4 sowie der Eintrag im Inhaltsverzeichnis zu § 12a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2016 treten mit 1. Juni 2016 in Kraft. § 52 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2016 treten mit 1. Oktober 2016 in Kraft.
 (9) § 27 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2016 tritt mit 1. Juni 2016 in Kraft.
-(10) Die §§ 4 Abs. 2, 11 Abs. 1, 3 und 6, 17 Abs. 1, 18 Abs. 5, 21 Abs. 2a, 2b und 6, 27 Abs. 1, 28 Abs. 1 und 3, 29 Abs. 2, 30 Abs. 5, 33 Abs. 3 und 4, 34 Abs. 3 Z 4, 36 Abs. 2 sowie 52a Abs. 2 und 3, 57 Z 3 und 58 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2017 treten mit 1. November 2017 in Kraft. § 11 Abs. 4 tritt mit Ablauf des 31. Oktober 2017 außer Kraft. § 21 Abs. 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2017 tritt mit Ablauf des 31. Mai 2018 außer Kraft.
+(10) Die §§ 4 Abs. 2, 11 Abs. 1, 3 und 6, 17 Abs. 1, 18 Abs. 5, 21 Abs. 2a, 2b und 6, 27 Abs. 1, 28 Abs. 1 und 3, 29 Abs. 2, 30 Abs. 5, 33 Abs. 3 und 4, 34 Abs. 3 Z 4, 36 Abs. 2 sowie 52a Abs. 2 und 3, 57 Z 3 und 58 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2017 treten mit Ablauf des Tages der Kundmachung, frühestens jedoch mit 1. November 2017 in Kraft. § 11 Abs. 4 tritt mit Ablauf des Tages der Kundmachung, frühestens jedoch mit Ablauf des 31. Oktober 2017 außer Kraft. § 21 Abs. 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2017 tritt mit Ablauf des 31. Mai 2018 außer Kraft.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40141971","since":"2014-01-01"} -->
