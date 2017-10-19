@@ -157,9 +157,10 @@ language_status: "official"
 § 20. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40071142","since":"2005-12-20"} -->
+<!-- {"label":"§ 21","id":"NOR40197852","since":"2017-10-19","amended_by":"BGBl. I Nr. 141/2017"} -->
 
-§ 21. Dieses Bundesgesetz tritt mit Ablauf des Tages seiner Kundmachung in Kraft. Die operative Tätigkeit des Zukunftsfonds beginnt mit der Überweisung der Fondsmittel gemäß § 3 Abs. 1 bzw. Abs. 2.
+§ 21. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages seiner Kundmachung in Kraft. Die operative Tätigkeit des Zukunftsfonds beginnt mit der Überweisung der Fondsmittel gemäß § 3 Abs. 1 bzw. Abs. 2.
+(2) § 3 Abs. 3 sowie das Zitat „§ 3 Abs. 3, § 4 Abs. 2“ in § 22 Z 1 in der Fassung der Novelle BGBl. Nr. I 141/2017 (Anm.: richtig wäre: BGBl. I Nr. 141/2017) treten mit 1. Jänner 2018 in Kraft. § 6 Abs. 1 bis 3 in der Fassung der Novelle BGBl. Nr. I 141/2017 (Anm.: richtig wäre: BGBl. I Nr. 141/2017) und § 22 Z 2a (Anm.: richtig wäre: § 22 Z 2a sowie das Zitat „und § 6 Abs. 2 Z 3“ in § 22 Z 1) treten mit 1. Jänner 2021 in Kraft.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40071143","since":"2005-12-20"} -->
