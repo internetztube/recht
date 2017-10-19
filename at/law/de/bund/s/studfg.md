@@ -1017,7 +1017,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (2) Die Verordnungen des Bundesministers für Wissenschaft, Forschung und Kunst, BGBl. Nr. 686/1995, und der Bundesministerin für Unterricht und kulturelle Angelegenheiten, BGBl. Nr. 810/1995, treten mit Ablauf des 31. August 1996 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40193596","since":"2017-07-05","amended_by":"BGBl. I Nr. 77/2017"} -->
+<!-- {"label":"§ 78","id":"NOR40197836","since":"2017-10-19","amended_by":"BGBl. I Nr. 142/2017"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -1056,6 +1056,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (34) § 1 Abs. 1 und 2, § 26 Abs. 2, 3 und 4, § 35 Abs. 1 und 2, § 52b, § 52d sowie § 75 Abs. 34, 36 und 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2016 treten mit 1. September 2017 in Kraft.
 (35) § 39 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft.
 (36) § 4 Abs. 1a Z 1, § 26 Abs. 1 und Abs. 2, § 27 Abs. 1, § 30 Abs. 5a, § 31 Abs. 1, § 32, § 75 Abs. 38 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 77/2017 treten mit 1. September 2017 in Kraft.
+(37) § 75 Abs. 39 in der Fassung des Bundesgesetzesblattes BGBl. I Nr. 142/2017 tritt mit 1. September 2017 in Kraft.
 
 ## Art. 25
 <!-- {"label":"Art. 25","id":"NOR40182074","since":"2016-07-09"} -->
