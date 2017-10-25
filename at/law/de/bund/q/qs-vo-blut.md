@@ -189,10 +189,17 @@ language_status: "official"
 (3) Alle Fehler und Zwischenfälle sind zu dokumentieren und zu untersuchen, um Probleme des Qualitätssystems im Hinblick auf eine notwendige Korrektur festzustellen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40088570","since":"2007-07-04"} -->
+<!-- {"label":"§ 20","id":"NOR40198608","since":"2017-10-25","amended_by":"BGBl. II Nr. 281/2017"} -->
 
-**Bezugnahme auf Rechtsakte der Europäischen Gemeinschaft**
+**Bezugnahme auf Rechtsakte der Europäischen Union**
 § 20. Durch diese Verordnung werden
-- 1. die Richtlinie 2005/62/EG zur Durchführung der Richtlinie 2002/98/EG des Europäischen Parlaments und des Rates in Bezug auf gemeinschaftliche Standards und Spezifikationen für ein Qualitätssystem für Blutspendeeinrichtungen, ABl. Nr. L 256 vom 1.10.2005 S. 41,
-- 2. die Richtlinie 2005/61/EG zur Durchführung der Richtlinie 2002/98/EG des Europäischen Parlaments und des Rates in Bezug auf die Anforderungen an die Rückverfolgbarkeit und die Meldung ernster Zwischenfälle und ernster unerwünschter Reaktionen, ABl. Nr. 256 vom 1.10.2005, S. 32,
+- 1. die Richtlinie 2005/61/EG zur Durchführung der Richtlinie 2002/98/EG in Bezug auf die Anforderungen an die Rückverfolgbarkeit und die Meldung ernster Zwischenfälle und ernster unerwünschter Reaktionen, ABl. Nr. L 256 vom 01.10.2005 S. 32,
+- 2. die Richtlinie 2005/62/EG zur Durchführung der Richtlinie 2002/98/EG in Bezug auf gemeinschaftliche Standards und Spezifikationen für ein Qualitätssystem für Blutspendeeinrichtungen, ABl. Nr. L 256 vom 01.10.2005 S. 41 und
+- 3. die Richtlinie (EU) 2016/1214 zur Änderung der Richtlinie 2005/62/EG in Bezug auf Standards und Spezifikationen für ein Qualitätssystem für Blutspendeeinrichtungen, ABl. Nr. L 199 vom 26.07.2016 S. 14,
 umgesetzt.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40198609","since":"2017-10-25","amended_by":"BGBl. II Nr. 281/2017"} -->
+
+**Inkrafttreten**
+§ 21. § 2 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 281/2017 tritt mit 15. Februar 2018 in Kraft.
