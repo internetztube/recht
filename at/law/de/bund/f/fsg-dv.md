@@ -31,7 +31,7 @@ language_status: "official"
 Führerscheine dürfen nur von einem von der Bundesministerin für Verkehr, Innovation und Technologie bestimmten Dienstleister hergestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40191223","since":"2017-02-07","amended_by":"BGBl. II Nr. 46/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40198618","since":"2017-10-25","amended_by":"BGBl. II Nr. 282/2017"} -->
 
 **Eintragungen in den Führerschein**
 § 2. (1) Der Führerschein enthält:
@@ -191,6 +191,7 @@ Bei den Codes 01 und 44 sind Untercodes jedenfalls zu verwenden.
 - 114. Berechtigung zum Lenken von dreirädrigen Kraftfahrzeugen mit einer Lenkberechtigung für die Klasse B vor Vollendung des 21. Lebensjahres
 - 115. Berechtigung zum Lenken von (allen) Motorrädern mit einer Motorleistung von nicht mehr als 25 kW und einem Verhältnis von Leistung/Leergewicht von nicht mehr als 0,16 kW/kg mit einer Lenkberechtigung für die Klasse A2
 - 116. Berechtigung zum Lenken von vierrädrigen Kraftfahrzeugen mit einer Eigenmasse von nicht mehr als 400 kg mit einer Lenkberechtigung für die Klasse A
+- 120. Elektrofahrzeuge mit einer höchstzulässigen Gesamtmasse von nicht mehr als 4 250 kg gemäß § 2 Abs. 1a FSG
 (5) Wird die Lenkberechtigung unter einer Auflage, Befristung oder Beschränkung erteilt, sind die Zahlencodes 01 bis 69 sowie 73 bis 79 zu verwenden.
 (6) Wird einer Person ein Führerschein ausgehändigt, in dem ein oder mehrere der in Abs. 3 oder 4 genannten Zahlencodes vermerkt sind, so ist ihr deren Bedeutung in einem Merkblatt zur Kenntnis zu bringen.
 
@@ -289,6 +290,29 @@ Bei den Codes 01 und 44 sind Untercodes jedenfalls zu verwenden.
 - 5. in eine Kurve hineinbremsen bis zum Fahrzeugstillstand;
 - 6. eine enge Spurgasse so langsam wie möglich durchfahren.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40198622","since":"2017-10-25","amended_by":"BGBl. II Nr. 282/2017"} -->
+
+**Abweichender Umfang der Lenkberechtigungsklasse B für Elektrofahrzeuge**
+§ 7a. (1) Die in § 2 Abs. 1a Z 4 FSG genannte Ausbildung im Ausmaß von insgesamt fünf Unterrichtseinheiten hat einen theoretischen von mindestens drei und einen praktischen Teil von mindestens einer Unterrichtseinheit zu umfassen. Eine weitere Unterrichtseinheit kann wahlweise im Rahmen des theoretischen oder des praktischen Teils absolviert werden. Der praktische Teil hat mit Elektrofahrzeugen der angestrebten Berechtigung zu erfolgen und ist nicht auf Straßen mit öffentlichem Verkehr zu absolvieren. Die praktische Schulung darf auch in Gruppen, die nicht mehr als acht Personen umfasst, durchgeführt werden. Dabei sind folgende Inhalte zu vermitteln:
+- 1. die besonderen Fahreigenschaften der Fahrzeuge aufgrund des Antriebs und des zusätzlichen Gewichts sowohl bei Routine- als auch bei konkreten Gefahrensituationen mit unterschiedlichen Geschwindigkeiten, Sichtverhältnissen und Straßenzuständen sowie Bremsvorgängen insbesondere der Rekuperationsbremse,
+- 2. die antriebsbezogenen Gefahren,
+- 3. die Eigensicherung,
+- 4. das Verhalten bei Störungen (Unfall, Panne),
+- 5. die energiesparende Fahrweise bei elektrisch betriebenen Fahrzeugen,
+- 6. die Ladung der Fahrzeugbatterien und
+- 7. Partnerkunde insbesondere im Hinblick auf ungeschützte Verkehrsteilnehmer.
+Über die Teilnahme an der Ausbildung ist vom Leiter der Fahrzeugeinweisung eine Teilnahmebescheinigung auszustellen. Eine Unterrichtseinheit umfasst 50 Minuten.
+(2) Zur Durchführung der in Abs. 1 genannten Ausbildung sind berechtigt:
+- 1. Fahrschulen,
+- 2. Landesfeuerwehrverbände oder
+- 3. Kraftwagenhersteller oder Kraftwagenfuhrparkhalter.
+(3) Die Personen, die die in Abs. 1 genannte Ausbildung durchführen, müssen folgende Voraussetzungen erfüllen:
+- 1. Besitz der Lenkberechtigungsklasse C1 seit mindestens fünf Jahren,
+- 2. Glaubhaftmachen einer besonderen Erfahrung im Umgang mit Elektrofahrzeugen während der letzten zwei Jahre.
+Die in Z 1 und 2 genannten Voraussetzungen sind von der in Abs. 2 genannten jeweils durchführenden Stelle zu überprüfen.
+(4) Die Eintragung von Code 120 im Führerschein ist mit dem Ablaufdatum „28.2.2022“ zu versehen.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40146662","since":"2013-01-19","amended_by":"BGBl. II Nr. 472/2012"} -->
 
@@ -301,12 +325,12 @@ Bei den Codes 01 und 44 sind Untercodes jedenfalls zu verwenden.
 (4) Wurde einer Person mit Wohnsitz (§ 5 Abs. 1 Z 1 FSG) in Österreich vor In-Kraft-Treten des FSG auf Grund einer im EWR erteilten Lenkberechtigung ein österreichischer Führerschein ausgestellt, der jedoch nicht alle Klassen der ausländischen Lenkberechtigung umfasst, so kann diese Person beantragen, dass ihr ein neuer Führerschein ausgestellt wird, der auch diese im alten österreichischen Führerschein nicht eingetragenen Klassen des ausländischen Führerscheines umfasst, sofern die Gültigkeit dieser ausländischen Lenkberechtigung nicht bereits abgelaufen ist. Die Fristberechnung gemäß § 15 Abs. 3 zweiter Satz FSG ist zu beachten. Lenkberechtigungen der Klassen C(C1), CE(C1E), D(D1) und DE(D1E) sind jedoch auf fünf Jahre, ab dem vollendeten 60. Lebensjahr nur mehr auf zwei Jahre, gerechnet ab dem Datum der Erteilung, zu befristen. Für diese Neuausstellung eines Führerscheines sind sowohl der bisherige österreichische Führerschein als auch der nationale Führerschein, sofern er dem Antragsteller überlassen wurde, der Behörde abzuliefern.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40191227","since":"2017-02-07","amended_by":"BGBl. II Nr. 46/2017"} -->
+<!-- {"label":"§ 9","id":"NOR40198619","since":"2017-10-25","amended_by":"BGBl. II Nr. 282/2017"} -->
 
 **Gleichwertigkeit von Nicht-EWR-Führerscheinen**
 § 9. (1) Die Lenkberechtigung folgender Nicht-EWR-Staaten gilt gemäß § 23 Abs. 3 Z 5 FSG als unter den gleichen Voraussetzungen erteilt wie in Österreich:
 - 1. für alle Klassen: Andorra, Guernsey, Insel Man, Japan, Jersey, Monaco, San Marino, Schweiz, Serbien;
-- 2. für die Klasse B: Australien, Bosnien-Herzegowina, Hong Kong, Israel, Kanada, Makedonien, Republik Südafrika, Republik Südkorea (wenn sie nach dem 1. Jänner 1997 erteilt wurde), Vereinigte Arabische Emirate, Vereinigte Staaten von Amerika.
+- 2. für die Klasse B: Australien, Bosnien-Herzegowina, Hong Kong, Israel, Kanada, Makedonien, Neuseeland, Republik Südafrika, Republik Südkorea (wenn sie nach dem 1. Jänner 1997 erteilt wurde), Vereinigte Arabische Emirate, Vereinigte Staaten von Amerika.
 (2) Der umgeschriebene Führerschein ist von der Behörde einzubehalten und der Ausstellungsbehörde zu übermitteln. In besonders berücksichtigungswürdigen Fällen kann von der Übermittlung der Führerscheine abgesehen werden. Wird ein Führerschein nicht für alle darin eingetragenen Klassen umgeschrieben, so ist bei den umgeschriebenen Klassen der Vermerk „gilt nicht in Österreich“ anzubringen und der Führerschein dem Besitzer wieder auszuhändigen. Kann der Vermerk auf Grund der Beschaffenheit des Führerscheines nicht angebracht werden, so ist der Führerschein von der Behörde aufzubewahren und dem Besitzer bei einer etwaigen Wiederausreise oder Aufgabe des österreichischen Wohnsitzes (§ 5 Abs. 1 Z 1 FSG) diesem auf Antrag im Austausch gegen den österreichischen Führerschein wieder auszuhändigen.
 
 ## § 11
@@ -577,7 +601,7 @@ Die Kursbesuchsbestätigung hat Ort und Datum der Absolvierung des Verkehrscoach
 In diesen Preisen sind alle Zuschläge enthalten („Inklusivpreise“). Im Fall von fremdsprachigen Kursteilnehmern kann von der organisierenden Institution ein Dolmetscher beigezogen werden. Die Kosten dafür sind von dem oder den Kursteilnehmern zu tragen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40191230","since":"2017-02-07","amended_by":"BGBl. II Nr. 46/2017"} -->
+<!-- {"label":"§ 16","id":"NOR40198621","since":"2017-10-25","amended_by":"BGBl. II Nr. 282/2017"} -->
 
 **VIII. Abschnitt**
 **Inkrafttreten**
@@ -596,6 +620,7 @@ Führerscheine, die nicht dem § 1 und dem Muster der Anlage 1 in der Fassung BG
 (10) Anlage 1 in der Fassung BGBl. II Nr. 290/2013 tritt mit 1. November 2013 in Kraft. Führerscheine nach dem Muster der bisherigen Rechtslage dürfen bis 1. März 2014 ausgegeben (versendet) werden.
 (11) § 2 Abs. 1, § 6 Abs. 6, § 9 Abs. 1, § 13b Abs. 5 und 6, § 13c Abs. 3 und § 15 Abs. 3 jeweils in der Fassung BGBl. II Nr. 54/2015 treten mit Ablauf des Tages der Kundmachung in Kraft. § 13a Abs. 3a in der Fassung BGBl. II Nr. 54/2015 tritt mit 16. März 2015 in Kraft und gilt für alle Perfektionsfahrten, die ab diesem Zeitpunkt durchgeführt werden. Berechtigungen gemäß § 13b Abs. 6 über die vor dem Inkrafttreten des § 13b Abs. 6 in der Fassung der Verordnung BGBl II. Nr. 54/2015 entschieden wurde, bleiben nach dem Inkrafttreten für weitere 10 Jahre aufrecht.
 (12) § 2 Abs. 3 und 5, § 3 Abs. 2 und 3, § 4, § 6a Abs. 1 bis 5, § 9 Abs. 1 und 2, § 13a Abs. 3a und Abs. 4 bis 4b und § 13f Abs. 1 jeweils in der Fassung BGBl. II Nr. 46/2017 treten am Tag nach der Kundmachung der genannten Verordnung in Kraft.
+(13) § 2 Abs. 4, § 7a und§ 9 Abs. 1 jeweils in der Fassung BGBl. II Nr. 282/2017 treten mit Ablauf des Tages der Kundmachung dieser Verordnung in Kraft. § 11 Abs. 1, 4, 5 und 6 jeweils in der Fassung BGBl. II Nr. 282/2017 treten am 1. November 2017 in Kraft. § 11 Abs. 2 in der Fassung BGBl. II Nr. 282/2017 tritt am 1. März 2018 in Kraft. § 7a samt Überschrift tritt am 1. März 2022 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40156576","since":"2013-11-01","amended_by":"BGBl. II Nr. 290/2013"} -->
