@@ -138,25 +138,25 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (10) Bei Arbeitsstoffen, die in der Luft sowohl als Schwebstoff als auch teilweise als Dampf vorliegen, bezieht sich der Grenzwert auf die Gesamtkonzentration des Stoffes als Schwebstoff und als Dampf. Die Grenzwerte für Kühlschmierstoffe bleiben unberührt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40135098","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
+<!-- {"label":"§ 10","id":"NOR40198633","since":"2017-10-25","amended_by":"BGBl. II Nr. 288/2017"} -->
 
 **2. Abschnitt**
 **Krebserzeugende und fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe**
 **Einstufung und Unterteilung von krebserzeugenden Arbeitsstoffen**
 § 10. (1) Als krebserzeugend im Sinne des 4. Abschnittes des ASchG gelten jedenfalls Arbeitsstoffe, die
 - 1. in Anhang III (Liste krebserzeugender Arbeitsstoffe) oder Anhang V (Liste von Hölzern, deren Stäube als eindeutig krebserzeugend gelten) genannt sind oder
-- 2. nach den Bestimmungen des Chemikaliengesetzes 1996, der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 S. 1, in der Fassung der Berichtigung ABl. Nr. L 16 vom 20.01.2011 S. 1, oder des Pflanzenschutzmittelgesetzes 2011 als krebserzeugend einzustufen oder zu kennzeichnen sind.
+- 2. nach den Bestimmungen des Chemikaliengesetzes 1996 oder des Pflanzenschutzmittelgesetzes 2011 als krebserzeugend einzustufen oder zu kennzeichnen sind oder die in Anhang I der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 S. 1, in der jeweils geltenden Fassung, genannten Kriterien für die Einstufung als karzinogener Stoff der Kategorie 1A oder 1B erfüllen.
 (2) Krebserzeugende Arbeitsstoffe werden unterteilt in
 - 1. eindeutig krebserzeugende Arbeitsstoffe, das sind Arbeitsstoffe, die beim Menschen erfahrungsgemäß bösartige Geschwülste zu verursachen vermögen oder sich im Tierversuch als krebserzeugend erwiesen haben, und
 - 2. Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potenzial.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40135113","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
+<!-- {"label":"§ 10a","id":"NOR40198634","since":"2017-10-25","amended_by":"BGBl. II Nr. 288/2017"} -->
 
 **Einstufung und Unterteilung von fortpflanzungsgefährdenden (reproduktionstoxischen) Arbeitsstoffen**
 § 10a. (1) Als fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe im Sinne des 4. Abschnittes des ASchG gelten jedenfalls Arbeitsstoffe, die
 - 1. in Anhang VI (fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe) genannt sind oder
-- 2. nach den Bestimmungen des Chemikaliengesetzes 1996, der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 S. 1, in der Fassung der Berichtigung ABl. Nr. L 16 vom 20.01.2011 S. 1, oder des Pflanzenschutzmittelgesetzes 2011 als fortpflanzungsgefährdende Stoffe einzustufen und zu kennzeichnen sind.
+- 2. nach den Bestimmungen des Chemikaliengesetzes 1996 oder des Pflanzenschutzmittelgesetzes 2011 als fortpflanzungsgefährdende Stoffe einzustufen und zu kennzeichnen sind oder die in Anhang I der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 S. 1, in der jeweils geltenden Fassung, genannten Kriterien für die Einstufung als reproduktionstoxischer Stoff der Kategorie 1A oder 1B erfüllen.
 (2) Fortpflanzungsgefährdende Stoffe werden unterteilt in:
 - 1. kann die Fruchtbarkeit beeinträchtigen,
 - 2. kann vermutlich die Fruchtbarkeit beeinträchtigen,
@@ -206,7 +206,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (2) ArbeitgeberInnen müssen dafür sorgen, dass persönliche Schutzausrüstung nach jedem Gebrauch, erforderlichenfalls auch vor jedem Gebrauch, überprüft und gereinigt wird.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40135100","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
+<!-- {"label":"§ 15","id":"NOR40198635","since":"2017-10-25","amended_by":"BGBl. II Nr. 288/2017"} -->
 
 **Luftrückführung**
 § 15. (1) Bei Verwendung von eindeutig krebserzeugenden Arbeitsstoffen (Gasen, Dämpfen, Schwebstoffen) ist die Rückführung der Abluft von Klimaanlagen, Lüftungsanlagen oder Absaugeinrichtungen (Absauganlagen oder Absauggeräten), auch wenn diese gereinigt ist, in Räume verboten (Umluftverbot).
@@ -217,6 +217,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
   - b) die Konzentration des krebserzeugenden Schwebstoffes in der rückgeführten Luft darf ein Zehntel des TRK-Wertes nicht überschreiten und
   - c) die gesamte Staubbeladung in der rückgeführten Luft darf insgesamt 1 mg/m3 nicht überschreiten.
 (3) Für Absauganlagen und Absauggeräte ist die Luftrückführung bei Verwendung von eindeutig krebserzeugenden Schwebstoffen erlaubt, wenn die Voraussetzungen nach Abs. 2 Z 1 oder 2 erfüllt sind. Abweichend von Abs. 2 Z 1 und 2 können Industriestaubsauger zum Zwecke der Abreinigung oder zur Absaugung von Holzbearbeitungsmaschinen gemäß § 16a Abs. 5 eingesetzt werden, wenn die Konzentration des Schwebstoffes in der rückgeführten Luft ein Zehntel des TRK-Wertes nicht überschreitet.
+(4) Bei Verwendung von Formaldehyd gilt Abs. 1 nicht, wenn sichergestellt ist, dass die in Anhang 1 festgelegten Grenzwerte dauerhaft nicht überschritten werden. Dies ist insbesondere dann der Fall, wenn gemäß § 28 Abs. 5 keine Grenzwert-Vergleichsmessungen erforderlich sind, oder wenn gemäß § 29 Abs. 2 letzter Satz Kontrollmessungen entfallen können, oder wenn die Einhaltung des Grenzwertes durch eine kontinuierlich messende Einrichtung überwacht wird.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40135115","since":"2015-01-01","amended_by":"BGBl. II Nr. 429/2011"} -->
@@ -470,7 +471,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (3) Vor dem 1. Januar 2012 bereits genehmigte Absauganlagen dürfen bis 1. Januar 2020 weiterverwendet werden, auch wenn sie die Bedingungen des § 17 Abs. 1 Z 2, 3 und 5 nicht erfüllen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40172371","since":"2015-07-01","amended_by":"BGBl. II Nr. 186/2015"} -->
+<!-- {"label":"§ 34","id":"NOR40198636","since":"2017-10-25","amended_by":"BGBl. II Nr. 288/2017"} -->
 
 **Schlussbestimmungen**
 § 34. (1) Gemäß § 125 Abs. 8 ASchG wird festgestellt, dass mit In-Kraft-Treten dieser Verordnung außer Kraft treten:
@@ -488,9 +489,10 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (11) Der Titel der Verordnung „Grenzwerteverordnung 2007 – GKV 2007, das Inhaltsverzeichnis zu § 9, § 2 Abs. 1, § 3 Abs. 1, § 4 Abs. 1 Z 3 lit. b, § 4 Abs. 3, § 5 Abs. 2 und 3, § 8 Abs. 2 und 3, die Überschrift zu § 9, § 9 Abs. 1 und 3, § 9 Abs. 4, § 9 Abs. 4 Z 1, § 9 Abs. 5 bis 8, § 16 Abs. 1, § 33 Abs. 4, Anhang I/2007 (Stoffliste), in der Fassung BGBl. II Nr. 243/2007 treten mit 1. Oktober 2007 in Kraft.
 (12) Mit 1. Januar 2015 tritt § 16 Abs. 3 Z 9 außer Kraft.
 (13) § 5 Abs. 1 in der Fassung BGBl. II Nr. 186/2015 tritt mit dem seiner Kundmachung folgenden Tag in Kraft.
+(14) Mit dem ihrer Kundmachung folgenden Tag treten in Kraft: § 10 Abs. 1 Z 2, § 10a Abs. 1 Z 2, § 15 Abs. 4, weiters der Eintrag zu Formaldehyd in Anhang I/2011 sowie der Eintrag Formaldehyd im Abschnitt „A2 Stoffe“ des Anhangs III/2011, jeweils in der Fassung BGBl. II Nr. 288/2017. Gleichzeitig tritt der Eintrag Formaldehyd im Abschnitt „B-Stoffe“ des Anhangs III/2011, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40135110","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
+<!-- {"label":"Anl. 1","id":"NOR40198637","since":"2017-10-25","amended_by":"BGBl. II Nr. 288/2017"} -->
 
 **Anhang I/2011**
 **Stoffliste**
@@ -498,7 +500,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (Anm.: Anhang I/2011 als PDF dokumentiert)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40135111","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
+<!-- {"label":"Anl. 3","id":"NOR40198638","since":"2017-10-25","amended_by":"BGBl. II Nr. 288/2017"} -->
 
 **Anhang III/2011**
 **LISTE KREBSERZEUGENDER ARBEITSSTOFFE**
@@ -623,6 +625,7 @@ Ethylcarbamat
 Ethyl-1-(2,4-dichlorphenyl)-5-(trichlormethyl)-1H-1,2,4-triazol-3-carboxylat
 Ethylenimin
 Ethylenoxid
+Formaldehyd
 Furan
 Glycidyltrimethylammoniumchlorid
 Hexachlorbenzol
@@ -777,7 +780,6 @@ Fentin acetat (ISO)
 Fentin hydroxid (ISO)
 Flusilazol (ISO)
 Folpet (ISO)
-Formaldehyd
 Furfurylalkohol
 2-Furymethanal
 Heptachlor (ISO)
