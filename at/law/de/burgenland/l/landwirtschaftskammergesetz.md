@@ -599,24 +599,24 @@ In die Vollversammlung wählbar sind alle Wahlberechtigten gemäß § 47 Z 1 und
 (7) Die Landwirtschaftskammer hat auf Verlangen jeder Wählergruppe, die sich an der Wahlwerbung beteiligen will, eine Ausfertigung des Wählerverzeichnisses gegen Ersatz der Kosten unverzüglich auszufolgen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40005425","since":"2002-07-16"} -->
+<!-- {"label":"§ 50","id":"LBG40019551","since":"2017-10-26","amended_by":"LGBl. Nr. 58/2017"} -->
 
 **§ 50**
 **Auflegung der Wählerverzeichnisse**
 (1) Am 21. Tag nach dem Stichtag hat die Gemeinde das von der Landwirtschaftskammer übermittelte Wählerverzeichnis in einem allgemein zugänglichen Amtsraum durch acht Arbeitstage während der Amtsstunden zur allgemeinen Einsichtnahme aufzulegen.
 (2) Die Auflegung des Wählerverzeichnisses ist von der Gemeinde vor Beginn der Einsichtsfrist durch Anschlag an der Amtstafel kundzumachen. Die Kundmachung hat Beginn und Ende der Einsichtsfrist, die für die Einsichtnahme bestimmten Tage und Stunden, die Bezeichnung der Amtsräume, in denen das Wählerverzeichnis aufliegt und Einsprüche eingebracht werden können und die Bestimmungen des § 51 zu enthalten.
-(3) Vom ersten Tag der Auflage an dürfen im Wählerverzeichnis Änderungen nur mehr aufgrund des Einspruchs- und Berufungsverfahrens vorgenommen werden. Schreibfehler können jedoch jederzeit berichtigt werden.
+(3) Vom ersten Tag der Auflage an dürfen im Wählerverzeichnis Änderungen nur mehr aufgrund des Einspruchsverfahrens oder einer Entscheidung des Landesverwaltungsgerichtes vorgenommen werden. Schreibfehler können jedoch jederzeit berichtigt werden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"LBG40005426","since":"2002-07-16"} -->
+<!-- {"label":"§ 51","id":"LBG40019552","since":"2017-10-26","amended_by":"LGBl. Nr. 58/2017"} -->
 
 **§ 51**
 **Einsprüche**
 (1) Innerhalb des Einsichtszeitraumes kann eine Person, die in einer Gemeinde als Wähler eingetragen ist oder für sich dort das Wahlrecht in Anspruch nimmt, gegen das Wählerverzeichnis dieser Gemeinde wegen Aufnahme vermeintlich Nichtwahlberechtigter bzw. Nichtaufnahme vermeintlich Wahlberechtigter mündlich oder schriftlich Einspruch erheben.
-(2) Einsprüche gegen das Wählerverzeichnis sind, falls sie schriftlich eingebracht werden, für jeden Einzelfall gesondert einzubringen. Über mündlich erhobene Einsprüche ist eine Niederschrift aufzunehmen. Einsprüche müssen beim Gemeindeamt vor Ablauf des Einsichtszeitraumes einlangen.
+(2) Einsprüche gegen das Wählerverzeichnis sind, falls sie schriftlich eingebracht werden, für jeden Einzelfall gesondert einzubringen. Über mündlich erhobene Einsprüche ist eine Niederschrift aufzunehmen. Einsprüche müssen beim Gemeindeamt (Magistrat) vor Ablauf des Einsichtszeitraumes einlangen.
 (3) Hat der Einspruch das Aufnahmebegehren eines vermeintlich Wahlberechtigten zum Gegenstand, sind auch die zur Begründung notwendigen Belege anzuschließen. Wird die Streichung eines vermeintlich Nichtwahlberechtigten begehrt, ist der Grund hiefür anzugeben. Alle Einsprüche, auch mangelhaft belegte, sind von der Gemeinde entgegenzunehmen und weiterzuleiten.
 (4) Die Gemeinde hat Personen, deren Streichung aus dem Wählerverzeichnis begehrt wurde, spätestens am Tag nach dem Einlangen des Einspruches unter gleichzeitiger Bekanntgabe der Gründe nachweislich zu verständigen.
-(5) Der Betroffene kann binnen drei Tagen nach Zustellung der Verständigung mündlich oder schriftlich Einwendungen beim Gemeindeamt vorbringen.
+(5) Der Betroffene kann binnen drei Tagen nach Zustellung der Verständigung mündlich oder schriftlich Einwendungen beim Gemeindeamt (Magistrat) vorbringen.
 
 ## § 52
 <!-- {"label":"§ 52","id":"LBG40013135","since":"2012-01-01","amended_by":"LGBl. Nr. 8/2012"} -->
@@ -627,15 +627,14 @@ In die Vollversammlung wählbar sind alle Wahlberechtigten gemäß § 47 Z 1 und
 (2) Verspätet eingelangte Einsprüche sind von der Gemeindewahlbehörde zurückzuweisen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"LBG40005428","since":"2002-07-16"} -->
+<!-- {"label":"§ 53","id":"LBG40019553","since":"2017-10-26","amended_by":"LGBl. Nr. 58/2017"} -->
 
 **§ 53**
-**Berufungen**
-(1) Gegen die Entscheidung der Gemeindewahlbehörde kann der Einspruchswerber sowie der von der Entscheidung Betroffene binnen zwei Tagen nach Zustellung der Entscheidung schriftlich die Berufung beim Gemeindeamt einbringen.
-(2) Die Gemeinde hat den Berufungsgegner von der eingebrachten Berufung unverzüglich nachweislich mit dem Beifügen zu verständigen, dass es ihm freisteht, innerhalb von zwei Tagen nach Zustellung der Verständigung in die Berufung Einsicht und zu den Berufungsgründen Stellung zu nehmen.
-(3) Die Gemeinde hat die Berufung samt allen Unterlagen unverzüglich der Bezirkswahlbehörde vorzulegen; diese hat binnen einer Woche nach Einlangen der Berufung zu entscheiden. Die Entscheidung ist der Gemeindewahlbehörde, dem Berufungswerber und dem von der Entscheidung Betroffenen unverzüglich schriftlich mitzuteilen.
-(4) Gegen die Entscheidung der Bezirkswahlbehörde ist eine weitere Berufung nicht zulässig.
-(5) Die §§ 51 Abs. 2 und 3 und 52 Abs. 2 sind sinngemäß anzuwenden.
+**Beschwerden**
+(1) Gegen die Entscheidung der Gemeindewahlbehörde können Einspruchswerber sowie von der Entscheidung Betroffene binnen zwei Tagen nach Zustellung der Entscheidung schriftlich die Beschwerde beim Gemeindeamt (Magistrat) einbringen.
+(2) Die Gemeinde hat die Beschwerdegegnerin oder den Beschwerdegegner von der eingebrachten Beschwerde unverzüglich nachweislich mit dem Beifügen zu verständigen, dass es ihr oder ihm freisteht, innerhalb von zwei Tagen nach Zustellung der Verständigung in die Beschwerde Einsicht und zu den Beschwerdegründen Stellung zu nehmen.
+(3) Die Gemeinde hat die Beschwerde samt allen Unterlagen unverzüglich dem Landesverwaltungsgericht vorzulegen; dieses hat binnen elf Tagen nach Einlangen der Beschwerde zu entscheiden. Die Entscheidung ist der Gemeindewahlbehörde, der Beschwerdeführerin oder dem Beschwerdeführer und der oder dem von der Entscheidung Betroffenen unverzüglich schriftlich mitzuteilen.
+(4) Beschwerden gegen Entscheidungen der Gemeindewahlbehörden sind für jeden Einzelfall gesondert einzubringen. § 51 Abs. 3 ist sinngemäß anzuwenden.
 
 ## § 54
 <!-- {"label":"§ 54","id":"LBG40005429","since":"2002-07-16"} -->
@@ -1283,7 +1282,7 @@ Der Befragungstag kann mit dem Tag der Wahl der Mitglieder der Vollversammlung z
 (6) § 21 Abs. 7 und § 23 Abs. 6 gelten sinngemäß auch für solche Personen, die im Zeitpunkt des Inkrafttretens dieser Bestimmung bereits einen Anspruch auf Leistungen, etwa auch aufgrund einer Vereinbarung gemäß § 23 Abs. 5 oder § 110 Abs. 5, erworben oder solche Leistungen bereits bezogen haben oder daraus eine entsprechende Anwartschaft auf eine künftige Ruhegenussleistung erworben haben.
 
 ## § 111
-<!-- {"label":"§ 111","id":"LBG40016797","since":"2015-01-01","amended_by":"LGBl. Nr. 68/2014"} -->
+<!-- {"label":"§ 111","id":"LBG40019554","since":"2017-10-26","amended_by":"LGBl. Nr. 58/2017"} -->
 
 **§ 111**
 **Inkrafttreten, Außerkrafttreten**
@@ -1292,6 +1291,7 @@ Der Befragungstag kann mit dem Tag der Wahl der Mitglieder der Vollversammlung z
 (3) Die Änderungen des § 21 Abs. 2 dritter Satz, § 23 Abs. 5, § 25 Abs. 3 erster und dritter Satz, § 25 Abs. 4 Z 1 und letzter Halbsatz, § 47 Z 1, §§ 48, 52 Abs. 1 zweiter Satz, § 103 Abs. 2 und § 109 Abs. 1 und 2 in der Fassung des Gesetzes LGBl. Nr. 8/2012 treten mit 1. Jänner 2012 in Kraft.
 (4) § 3 Abs. 1, § 10 Abs. 4, § 25 Abs. 8 und 10 sowie § 26 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (5) § 21 Abs. 2 und 7 sowie § 23 Abs. 6 und § 110 Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 68/2014 treten mit 1. Jänner 2015 in Kraft.
+(6) Die Änderung des Inhaltsverzeichnisses, § 50 Abs. 3, § 51 Abs. 2 und 5 sowie § 53 in der Fassung des Gesetzes LGBl. Nr. 58/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40005486","since":"2002-07-16"} -->
