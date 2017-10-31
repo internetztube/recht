@@ -117,11 +117,11 @@ erteilt werden.
 (4) Bei Verschreibung von Arzneimitteln, die psychotrope Stoffe aus der Gruppe der Benzodiazepine enthalten, darf keine wiederholte Abgabe angeordnet werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40113842","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
+<!-- {"label":"§ 11","id":"NOR40198757","since":"2017-10-31","amended_by":"BGBl. II Nr. 291/2017"} -->
 
 **Abgabe durch Apotheken**
 § 11. (1) Unbeschadet der arzneimittelrechtlichen Bestimmungen ist den Apotheken die Abgabe von Arzneimitteln, die psychotrope Stoffe enthalten, verboten, soweit das Rezept nicht den Vorschriften des § 10 Abs. 2 entspricht.
-(2) Öffentliche Apotheken und Anstaltsapotheken haben einen begründeten Verdacht des Mißbrauchs von psychotropen Stoffen unverzüglich dem Bundesministerium für Gesundheit mitzuteilen.
+(Anm.: Abs. 2 aufgehoben durch Z 1, BGBl. II Nr. 291/2017)
 
 ## § 11a
 <!-- {"label":"§ 11a","id":"NOR40143148","since":"2012-10-31","amended_by":"BGBl. II Nr. 358/2012"} -->
@@ -267,14 +267,15 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 § 20. Für das Jahr 1998 sind Anträge auf Erteilung einer Bewilligung gemäß § 2 Abs. 2 oder 3 beim Bundesministerium für Arbeit, Gesundheit und Soziales mit dem hiefür aufgelegten Formblatt bis längstens 31. März 1998 zu stellen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40164912","since":"2014-09-30","amended_by":"BGBl. II Nr. 243/2014"} -->
+<!-- {"label":"§ 21","id":"NOR40198758","since":"2017-10-31","amended_by":"BGBl. II Nr. 291/2017"} -->
 
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) § 10 Abs. 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 358/2012 tritt mit 15. Dezember 2012 in Kraft und ist auf alle Verschreibungen anzuwenden, die nach dem 14. Dezember 2012 ausgestellt werden.
 (3) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 243/2014 tritt mit 1. Jänner 2015 in Kraft.
+(4) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 291/2017 tritt mit Ablauf des Tages der Kundmachung in Kraft. § 11 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 243/2014 tritt mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 291/2017 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40164913","since":"2015-01-01","amended_by":"BGBl. II Nr. 243/2014"} -->
+<!-- {"label":"Anl. 1","id":"NOR40198759","since":"2017-10-31","amended_by":"BGBl. II Nr. 291/2017"} -->
 
 **Anlage 1**
 **1. Stoffe und Zubereitungen des Anhanges III des Übereinkommens der Vereinten Nationen über Psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):**
@@ -336,6 +337,7 @@ Nordazepam
 Oxazepam
 Oxazolam
 Pemolin
+Phenazepam
 Phendimetrazin
 Phenobarbital
 Phentermin
