@@ -123,7 +123,7 @@ Die Liste ist auf einer vom Bundesministerium für Gesundheit dafür zur Verfüg
 (2) Der Arzt oder die Ärztin hat der Bezirksverwaltungsbehörde unverzüglich jede Änderung von Umständen, die seine/ihre Eintragung in die jeweilige Liste betreffen, mitzuteilen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40129183","since":"2011-06-16","amended_by":"BGBl. II Nr. 179/2011"} -->
+<!-- {"label":"§ 9","id":"NOR40198778","since":"2017-10-31","amended_by":"BGBl. II Nr. 293/2017"} -->
 
 **Übergangs- und In-Kraft-Tretensbestimmungen**
 § 9. (1) Diese Verordnung tritt mit 1. März 2007 in Kraft.
@@ -136,3 +136,4 @@ Die Liste ist auf einer vom Bundesministerium für Gesundheit dafür zur Verfüg
 (8) Die Österreichische Ärztekammer hat die Organisation der Weiterbildung für die eingeschränkte Qualifikation zur Weiterbehandlung von bereits auf ein Substitutionsmittel eingestellten Patienten österreichweit unverzüglich zu veranlassen; das Basismodul für die Weiterbehandlung ist so rechtzeitig zu veranlassen, dass die Möglichkeit der Absolvierung durch die in Betracht kommenden Ärzte und Ärztinnen längstens bis zum Ablauf des 31.3.2010 sichergestellt ist.
 (9) Bis zum Ablauf des 31.12.2010 ist der amtsärztlichen Weiterbildung gemäß § 1 Abs. 3 eine ununterbrochene amtsärztliche Tätigkeit im Bereich der Kontrolle der Substitutionsbehandlung in der Dauer von zumindest sechs Monaten gleichzuhalten, sofern deren Ende nicht länger als zwölf Monate zurückliegt.
 (10) Die Einräumung des Zugangs gemäß § 5 Abs. 3a Z 1 lit. g in der Fassung der Novelle BGBl. II Nr. 179/2011 wird für die in die Ärzteliste eingetragenen Ärzte und Ärztinnen und für die Krankenanstalten mit der in Betriebnahme des eHealth-Verzeichnisdienstes (eHVD) durch den Bundesminister für Gesundheit wirksam.
+(11) § 4 Abs. 2a, § 5 Abs. 3 und Abs. 3a (neu) sowie § 7a in der Fassung der Verordnung BGBl. II Nr. 293/2017 treten mit 01. Jänner 2018 in Kraft. § 5 Abs. 3a bis 3c in der Fassung der Verordung BGBl. II Nr. 179/2011 tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
