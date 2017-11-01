@@ -125,7 +125,7 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 (3) Ein Zusammenschluss ist ein Medienzusammenschluss auch dann, wenn nur eines der beteiligten Unternehmen zu den im Abs. 1 Z 1 bis 3 aufgezählten Unternehmen gehört und an mindestens einem weiteren am Zusammenschluss beteiligten Unternehmen ein oder mehrere Medienunternehmen, Mediendienste oder Medienhilfsunternehmen mittelbar oder unmittelbar insgesamt zu mindestens 25% beteiligt sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40065794","since":"2006-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40192498","since":"2017-11-01","amended_by":"BGBl. I Nr. 56/2017"} -->
 
 **Anmeldebedürftige Zusammenschlüsse**
 § 9. (1) Zusammenschlüsse bedürfen der Anmeldung bei der Bundeswettbewerbsbehörde, wenn die beteiligten Unternehmen im letzten Geschäftsjahr vor dem Zusammenschluss die folgenden Umsatzerlöse erzielten:
@@ -136,6 +136,11 @@ dann trifft die beteiligten Unternehmer die Beweislast, dass die Voraussetzungen
 - 1. nur eines der beteiligten Unternehmen im Inland mehr als fünf Millionen Euro und
 - 2. die übrigen beteiligten Unternehmen weltweit insgesamt nicht mehr als 30 Millionen Euro.
 (3) Bei der Anwendung der Abs. 1 Z 1 und 2 und des Abs. 2 Z 2 auf Medienzusammenschlüsse (§ 8) sind die Umsatzerlöse von Medienunternehmen und Mediendiensten mit 200, die Umsatzerlöse von Medienhilfsunternehmen mit 20 zu multiplizieren.
+(4) Zusammenschlüsse, auf die Abs. 1 nicht anwendbar ist, bedürfen auch der Anmeldung bei der Bundeswettbewerbsbehörde, wenn
+- 1. die beteiligten Unternehmen im letzten Geschäftsjahr vor dem Zusammenschluss Umsatzerlöse von weltweit insgesamt mehr als 300 Millionen Euro erzielten,
+- 2. die beteiligten Unternehmen im letzten Geschäftsjahr vor dem Zusammenschluss im Inland Umsatzerlöse von insgesamt mehr als 15 Millionen Euro erzielten,
+- 3. der Wert der Gegenleistung für den Zusammenschluss mehr als 200 Millionen Euro beträgt und
+- 4. das zu erwerbende Unternehmen in erheblichem Umfang im Inland tätig ist.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40065795","since":"2006-01-01"} -->
