@@ -84,10 +84,11 @@ language_status: "official"
 § 4. Soweit in dieser Verordnung geschlechtsspezifische Ausdrücke verwendet werden, beziehen sich diese auf Frauen wie Männer gleichermaßen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40187994","since":"2016-12-01","amended_by":"BGBl. II Nr. 353/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40198820","since":"2017-11-01","amended_by":"BGBl. II Nr. 297/2017"} -->
 
 § 5. (1) Diese Verordnung tritt am 2. Juli 2005 in Kraft.
 (2) § 1 Abs. 1a und 2a in der Fassung der Verordnung BGBl. II Nr. 458/2009 tritt mit 1. Jänner 2010 in Kraft.
 (3) § 2 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 315/2012 tritt mit 1. Oktober 2012 in Kraft.
 (4) § 1 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 122/2013 tritt mit dem der Kundmachung dieser Verordnung folgenden Tag in Kraft.
 (5) § 1 Abs. 1 lit. c und Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 353/2016 treten mit 2. Jänner 2017 in Kraft. Ein Beamter, der bis zum Zeitpunkt des Inkrafttretens dieser Verordnung, BGBl. II Nr. 353/2016, zur Führung des Dienstgrades „Gruppeninspektor“ berechtigt war, führt diesen Dienstgrad weiter.
+(6) § 2 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 297/2017 tritt mit 31. Oktober 2017 in Kraft.
