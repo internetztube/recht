@@ -433,7 +433,7 @@ im Bundesgebiet ist nur nach Erteilung eines Visums möglich. In diesem Fall ist
 <!-- {"label":"§ 26","id":"NOR40198483","since":"2017-11-01"} -->
 
 **Visa zur Einbeziehung in das Familienverfahren nach dem AsylG 2005**
-§ 26. Teilt das Bundesamt für Fremdenwesen und Asyl gemäß § 35 Abs. 4 AsylG 2005 mit, dass die Stattgebung eines Antrages auf internationalen Schutz durch Zuerkennung des Status des Asylberechtigten oder des subsidiär Schutzberechtigten wahrscheinlich ist, ist dem Fremden ohne Weiteres zur einmaligen Einreise ein Visum mit viermonatiger Gültigkeitsdauer zu erteilen.
+§ 26. Teilt das Bundesamt für Fremdenwesen und Asyl gemäß § 35 Abs. 4 AsylG 2005 mit, dass die Stattgebung eines Antrages auf internationalen Schutz durch Zuerkennung des Status des Asylberechtigten oder des subsidiär Schutzberechtigten wahrscheinlich ist, ist dem Familienangehörigen gemäß § 35 Abs. 5 AsylG 2005 ohne Weiteres zur einmaligen Einreise ein Visum mit viermonatiger Gültigkeitsdauer zu erteilen.
 
 ## § 26a
 <!-- {"label":"§ 26a","id":"NOR40149012","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
@@ -1259,7 +1259,7 @@ Entzogene Identitätskarten sind dem Bundesamt unverzüglich vorzulegen. Sie ste
 <!-- {"label":"§ 95","id":"NOR40198503","since":"2017-11-01"} -->
 
 **Lichtbildausweis für Träger von Privilegien und Immunitäten**
-§ 95. Der Bundesminister für europäische und internationale Angelegenheiten kann durch Verordnung für Angehörige jener Personengruppen, die in Österreich auf Grund eines völkerrechtlichen Vertrages oder auf Grund des Bundesgesetzes über die Einräumung von Privilegien und Immunitäten an internationale Organisationen, BGBl. Nr. 677/1977, Privilegien und Immunitäten genießen, zum Zwecke der Legitimation Lichtbildausweise vorsehen, aus denen die Identität, die Staatsangehörigkeit und die Funktion des Inhabers zu ersehen sind.
+§ 95. Der Bundesminister für Europa, Integration und Äußeres kann durch Verordnung für Angehörige jener Personengruppen, die in Österreich auf Grund eines völkerrechtlichen Vertrages oder auf Grund des Bundesgesetzes über die Einräumung von Privilegien und Immunitäten an internationale Organisationen, BGBl. Nr. 677/1977, Privilegien und Immunitäten genießen, zum Zwecke der Legitimation Lichtbildausweise vorsehen, aus denen die Identität, die Staatsangehörigkeit und die Funktion des Inhabers zu ersehen sind.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40067900","since":"2006-01-01"} -->
