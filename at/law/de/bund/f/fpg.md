@@ -88,7 +88,7 @@ language_status: "official"
 § 4. Auf Antrag einer Gemeinde können die Angehörigen ihres Gemeindewachkörpers zur Besorgung der Fremdenpolizei durch Verordnung des Landespolizeidirektors der Landespolizeidirektion unterstellt werden. Sie schreiten bei der Vollziehung dieser Aufgaben für die Landespolizeidirektion ein und können sich der Befugnisse nach dem 3. bis 6. und 12. bis 15. Hauptstück dieses Bundesgesetzes bedienen. Die Unterstellung ist auf Antrag der Gemeinde oder bei Nichterfüllung der dem Gemeindewachkörper übertragenen Aufgaben durch Verordnung des Landespolizeidirektors aufzuheben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40198465","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40198552","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Sachliche Zuständigkeit im Inland**
 § 5. (1) Den Landespolizeidirektionen obliegt
@@ -112,7 +112,7 @@ language_status: "official"
 (6) Enthält eine der in Abs. 5 erwähnten Vereinbarungen keine Bestimmung über die sachliche Zuständigkeit, so obliegt die Ausstellung sowie die Gegenzeichnung der für die Einreise, den Aufenthalt und die Ausreise zugelassenen Dokumente den örtlich zuständigen Landespolizeidirektionen. Der Bundesminister für Inneres kann diese durch Verordnung ermächtigen, solche Dokumente für Personen, welche die Staatsangehörigkeit eines vertragsschließenden Staates besitzen, bei Grenzübergangsstellen auszustellen, wenn hiedurch den Fremden die Erlangung eines solchen Dokumentes zur Ausreise und Einreise wesentlich erleichtert wird.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40198466","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40198553","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Örtliche Zuständigkeit im Inland**
 § 6. (1) Die örtliche Zuständigkeit im Inland für das 3. bis 6. und 12. bis 15. Hauptstück dieses Bundesgesetzes richtet sich nach dem Hauptwohnsitz im Sinn des § 1 Abs. 7 des Bundesgesetzes über das polizeiliche Meldewesen (Meldegesetzes 1991 – MeldeG), BGBl. Nr. 9/1992, in Ermangelung eines solchen nach einem sonstigen Wohnsitz des Fremden im Bundesgebiet. Bei Vorliegen mehrerer sonstiger Wohnsitze ist jener maßgeblich, welcher zuletzt begründet wurde.
@@ -139,7 +139,7 @@ language_status: "official"
 den Vertretungsbehörden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40141218","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 8","id":"NOR40198468","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Örtliche Zuständigkeit im Ausland**
 § 8. (1) Die örtliche Zuständigkeit zur Vornahme von Amtshandlungen nach dem 3. Abschnitt des 4. Hauptstückes dieses Bundesgesetzes richtet sich im Ausland, sofern nichts anderes bestimmt ist, nach dem Wohnsitz des Fremden. Auf Weisung des Bundesministers für europäische und internationale Angelegenheiten kann jede Vertretungsbehörde tätig werden.
@@ -194,7 +194,7 @@ den Vertretungsbehörden.
 (2) Verlängerungsanträge (§ 2 Abs. 4 Z 17a) sind vor Ablauf der Gültigkeitsdauer des Visums für Saisoniers bei der örtlich zuständigen Landespolizeidirektion im Inland einzubringen. Dem Verlängerungsantrag ist bei Vorliegen der Voraussetzungen des § 24 stattzugeben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40171314","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 12","id":"NOR40198472","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Sonderbestimmungen für Minderjährige für das 3. bis 6. und das 12. bis 15. Hauptstück**
 § 12. (1) Für den Eintritt der Handlungsfähigkeit nach dem 3. bis 6. und 12. bis 15. Hauptstück ist ungeachtet der Staatsangehörigkeit des Fremden österreichisches Recht maßgeblich, sofern nicht anderes bestimmt ist.
@@ -209,7 +209,7 @@ den Vertretungsbehörden.
 § 12a. Gelingt es einem Fremden nicht, ein behauptetes Verwandtschaftsverhältnis, auf das er sich in einem Verfahren nach dem 3. bis 6. und 12. bis 15. Hauptstück beruft, durch unbedenkliche Urkunden oder sonstige geeignete und gleichwertige Bescheinigungsmittel nachzuweisen, so hat ihm die Landespolizeidirektion auf sein Verlangen und auf seine Kosten die Vornahme einer DNA-Analyse zu ermöglichen. Der Fremde ist über diese Möglichkeit zu belehren. Das mangelnde Verlangen des Fremden auf Vornahme einer DNA-Analyse ist keine Weigerung des Fremden, an der Klärung des Sachverhaltes mitzuwirken. Im weiteren Verfahren darf nur die Information über das Verwandtschaftsverhältnis verarbeitet werden; allenfalls darüber hinaus gehende Daten sind zu löschen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40171315","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 13","id":"NOR40198473","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **3. Hauptstück**
 **Grundsätze bei der Vollziehung der Aufgaben und Befugnisse der Fremdenpolizei sowie der Zurückweisung**
@@ -262,7 +262,7 @@ den Vertretungsbehörden.
 (3) Über den dreimonatigen Zeitraum nach Abs. 1 hinaus besteht ein Aufenthaltsrecht nach Maßgabe des 4. Hauptstückes des 2. Teiles des Niederlassungs- und Aufenthaltsgesetzes. Inhaber von Aufenthaltskarten und Daueraufenthaltskarten (§§ 54 und 54a NAG) oder von Aufenthaltskarten und Daueraufenthaltskarten anderer Mitgliedstaaten sind zur visumfreien Einreise berechtigt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40112517","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 16","id":"NOR40198475","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **2. Abschnitt**
 **Bestimmungen zur Passpflicht**
@@ -272,7 +272,7 @@ den Vertretungsbehörden.
 (3) Fremde, denen ein Sammelreisepass ausgestellt wurde, genügen der Passpflicht, dürfen aber nur gemeinsam ein- und ausreisen. Hiebei braucht jeder Reiseteilnehmer einen von einer Behörde ausgestellten Ausweis, aus dem seine Identität zu erkennen ist. Dies gilt nicht für Maßnahmen zur Beendigung des Aufenthalts oder zur Beförderung ins Ausland nach dem 5. bis 10. Hauptstück.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40112518","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 17","id":"NOR40198476","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Einschränkung der Passpflicht**
 § 17. (1) Sofern die Bundesregierung zum Abschluss von Regierungsübereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie unter der Voraussetzung der Gegenseitigkeit vereinbaren, dass passpflichtige Fremde berechtigt sind, auch auf Grund anderer als der in §§ 15 Abs. 1 und 16 Abs. 3 erwähnten Reisedokumente einzureisen, sich im Bundesgebiet aufzuhalten und auszureisen. Diese Fremden genügen der Passpflicht.
@@ -327,7 +327,7 @@ den Vertretungsbehörden.
 (6) Visa gemäß Abs. 1 Z 1 sowie gemäß des Visakodex können unter den Voraussetzungen, unter denen für österreichische Staatsbürger österreichische Dienstpässe ausgestellt werden, als Dienstvisa gekennzeichnet werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40198478","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 21","id":"NOR40198554","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Allgemeine Voraussetzungen für die Erteilung von Visa D**
 § 21. (1) Visa gemäß § 20 Abs. 1 Z 1, 3 bis 5, 8 und 9 können einem Fremden auf Antrag erteilt werden, wenn
@@ -404,7 +404,7 @@ im Bundesgebiet ist nur nach Erteilung eines Visums möglich. In diesem Fall ist
 (5) Teilt die zuständige regionale Geschäftsstelle des Arbeitsmarktservice der örtlich zuständigen Landespolizeidirektion die erneute Beantragung einer Beschäftigungsbewilligung gemäß § 5 AuslBG auf Basis eines Visums C mit mehrjähriger Gültigkeitsdauer (Art. 24 Visakodex) mit, hat die Landespolizeidirektion unverzüglich zu prüfen, ob Annullierungs- oder Aufhebungsgründe oder eine Gegenstandslosigkeit des Visums vorliegen. Die zuständige regionale Geschäftsstelle des Arbeitsmarktservice ist über das Ergebnis der Prüfung und gegebenenfalls über die Annullierung, Aufhebung oder Gegenstandslosigkeit des Visums zu verständigen.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40148982","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 24a","id":"NOR40198482","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Sonderbestimmungen zur Erteilung von Visa zum Zweck der Arbeitssuche**
 § 24a. (1) Die Vertretungsbehörde kann einem Fremden auf Antrag ein Aufenthaltsvisum mit sechsmonatiger Gültigkeitsdauer zum Zweck der Arbeitssuche im Bundesgebiet erteilen, wenn
@@ -430,7 +430,7 @@ im Bundesgebiet ist nur nach Erteilung eines Visums möglich. In diesem Fall ist
 (2) Die Versagung des Visums wegen Vorliegens von Gründen gemäß § 21 Abs. 2 Z 3 bis 5 und 10 ist nicht zulässig. Wird das Visum nicht erteilt, hat dies die zuständige Vertretungsbehörde der Niederlassungs- und Aufenthaltsbehörde unter Angabe der Gründe mitzuteilen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40148984","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 26","id":"NOR40198483","since":"2017-11-01"} -->
 
 **Visa zur Einbeziehung in das Familienverfahren nach dem AsylG 2005**
 § 26. Teilt das Bundesamt für Fremdenwesen und Asyl gemäß § 35 Abs. 4 AsylG 2005 mit, dass die Stattgebung eines Antrages auf internationalen Schutz durch Zuerkennung des Status des Asylberechtigten oder des subsidiär Schutzberechtigten wahrscheinlich ist, ist dem Fremden ohne Weiteres zur einmaligen Einreise ein Visum mit viermonatiger Gültigkeitsdauer zu erteilen.
@@ -447,7 +447,7 @@ im Bundesgebiet ist nur nach Erteilung eines Visums möglich. In diesem Fall ist
 (3) Das Visum kann im Interesse der Aufrechterhaltung der öffentlichen Ordnung oder Sicherheit mit Auflagen belegt werden; dabei ist auf den Zweck des Aufenthaltes Bedacht zu nehmen. Auflagen sind insbesondere die Vorschreibung bestimmter Grenzübergangsstellen und Reiserouten, die Beschränkung des Aufenthaltes auf den Sprengel einer Bezirksverwaltungsbehörde sowie die Verpflichtung, sich in periodischen Abständen bei einem Polizeikommando zu melden.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40171320","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 27a","id":"NOR40198485","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **3a. Abschnitt:**
 **Besondere Bewilligungen**
@@ -477,7 +477,7 @@ im Bundesgebiet ist nur nach Erteilung eines Visums möglich. In diesem Fall ist
 § 29. Fremde, denen ein Lichtbildausweis gemäß § 95 ausgestellt worden ist, benötigen während der Gültigkeitsdauer dieses Lichtbildausweises zum Aufenthalt im Bundesgebiet und zur Wiedereinreise in dieses kein Visum.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40141234","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 30","id":"NOR40198486","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Sonstige Ausnahmen von der Visumpflicht**
 § 30. (1) Fremde, die auf Grund allgemein anerkannter Regeln des Völkerrechts, eines Staatsvertrages, eines Bundesgesetzes oder eines unmittelbar anwendbaren Rechtsaktes der Europäischen Union in Österreich Visumfreiheit genießen, benötigen zur Einreise in das Bundesgebiet kein Visum.
@@ -549,7 +549,7 @@ Auskunft erteilen.
 § 35. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, die Rechtmäßigkeit der Einreise und des Aufenthalts von Fremden zu überprüfen, wenn bestimmte Tatsachen die Annahme rechtfertigen, dass der Fremde rechtswidrig in das Bundesgebiet eingereist ist oder sich in diesem rechtswidrig aufhält, sofern dies nicht schon durch die Identitätsfeststellung mit der nötigen Sicherheit festgestellt werden kann.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40171322","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 36","id":"NOR40198489","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Betreten von Grundstücken, Betriebsstellen, Arbeitsstellen, Räumen und Fahrzeugen**
 § 36. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Grundstücke, Räume, Betriebsstätten, Arbeitsstellen sowie Fahrzeuge zu betreten, soweit
@@ -579,7 +579,7 @@ Auskunft erteilen.
 (3) Über die Sicherstellung von Beweismitteln ist dem Betroffenen eine schriftliche Bestätigung auszufolgen; die Beweismittel sind der Landespolizeidirektion zu übergeben und von dieser, sobald sie nicht mehr für Verfahren oder für eine Durchbeförderung, Zurückschiebung oder Zurückweisung nach dem 3. bis 6. und 12. bis 15. Hauptstück benötigt werden, dem Betroffenen zurückzustellen, es sei denn, sie wären nach einem anderen Bundesgesetz sicherzustellen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40180802","since":"2016-06-01","amended_by":"BGBl. I Nr. 24/2016"} -->
+<!-- {"label":"§ 39","id":"NOR40198490","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Festnahme und Anhaltung**
 § 39. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen Fremden zum Zwecke einer für die Sicherung des Verfahrens unerlässlichen Vorführung vor die Landespolizeidirektion festzunehmen und bis zu 24 Stunden anzuhalten, wenn
@@ -612,7 +612,7 @@ Auskunft erteilen.
 (2) Auf Verlangen eines solchen Festgenommenen ist die konsularische Vertretung seines Heimatstaates unverzüglich von seiner Anhaltung zu unterrichten. § 36 Abs. 4 VStG und § 47 SPG gelten.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40171323","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 41","id":"NOR40198491","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **6. Hauptstück:**
 **Zurückweisung, Transitsicherung, Zurückschiebung und Durchbeförderung**
@@ -711,7 +711,7 @@ Auskunft erteilen.
 - 3. die Durchbeförderung abgelehnt werden kann, wenn der Fremde wegen einer strafbaren Handlung verfolgt werden müsste.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40171324","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 46","id":"NOR40198492","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **7. Hauptstück:**
 **Abschiebung und Duldung**
@@ -729,7 +729,7 @@ Auskunft erteilen.
 (6) Abschiebungen sind systematisch zu überwachen. Nähere Bestimmungen über die Durchführung der Überwachung hat der Bundesminister für Inneres durch Verordnung festzulegen.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40171325","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 46a","id":"NOR40198493","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Duldung**
 § 46a. (1) Der Aufenthalt von Fremden im Bundesgebiet ist zu dulden, solange
@@ -785,7 +785,7 @@ Der Fremde hat die Karte unverzüglich dem Bundesamt vorzulegen, wenn die Karte 
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40193315","since":"2017-10-01","amended_by":"BGBl. I Nr. 68/2017"} -->
+<!-- {"label":"§ 52","id":"NOR40198494","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **8. Hauptstück**
 **Aufenthaltsbeendende Maßnahmen gegen Fremde**
@@ -819,7 +819,7 @@ Werden der Behörde nach dem NAG Tatsachen bekannt, die eine Rückkehrentscheidu
 (11) Der Umstand, dass in einem Verfahren zur Erlassung einer Rückkehrentscheidung deren Unzulässigkeit gemäß § 9 Abs. 3 BFA-VG festgestellt wurde, hindert nicht daran, im Rahmen eines weiteren Verfahrens zur Erlassung einer solchen Entscheidung neuerlich eine Abwägung gemäß § 9 Abs. 1 BFA-VG vorzunehmen, wenn der Fremde in der Zwischenzeit wieder ein Verhalten gesetzt hat, das die Erlassung einer Rückkehrentscheidung rechtfertigen würde.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40148993","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 53","id":"NOR40198496","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Einreiseverbot**
 § 53. (1) Mit einer Rückkehrentscheidung kann vom Bundesamt mit Bescheid ein Einreiseverbot erlassen werden. Das Einreiseverbot ist die Anweisung an den Drittstaatsangehörigen, für einen festgelegten Zeitraum nicht in das Hoheitsgebiet der Mitgliedstaaten einzureisen und sich dort nicht aufzuhalten.
@@ -859,7 +859,7 @@ Werden der Behörde nach dem NAG Tatsachen bekannt, die eine Rückkehrentscheidu
 (5) Die Einräumung einer Frist gemäß Abs. 1 ist mit Mandatsbescheid (§ 57 AVG) zu widerrufen, wenn bestimmte Tatsachen die Annahme rechtfertigen, dass der Aufenthalt des Drittstaatsangehörigen die öffentliche Ordnung oder Sicherheit gefährdet oder Fluchtgefahr besteht.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40171329","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 56","id":"NOR40198497","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Auflagen bei Gewährung einer Frist für die freiwillige Ausreise**
 § 56. (1) Hat das Bundesamt oder das Bundesverwaltungsgericht eine Frist für die freiwillige Ausreise gemäß § 55 festgelegt, so kann das Bundesamt die im Interesse der Aufrechterhaltung der öffentlichen Ordnung oder Sicherheit oder zur Vermeidung einer Fluchtgefahr gebotenen Auflagen gegen den Drittstaatsangehörigen mit Mandatsbescheid festsetzen.
@@ -878,7 +878,7 @@ Werden der Behörde nach dem NAG Tatsachen bekannt, die eine Rückkehrentscheidu
 (6) Die vom Bundesamt festgesetzten Auflagen sind vom Drittstaatsangehörigen bis zum Zeitpunkt seiner Ausreise aus dem Bundesgebiet zu erfüllen. Die Erfüllungspflicht der Auflagen ruht, soweit der Drittstaatsangehörige in Schub- Straf- oder Untersuchungshaft angehalten oder gegen ihn ein gelinderes Mittel angeordnet wird.“
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40141259","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 58","id":"NOR40198499","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Informationspflichten**
 § 58. (1) Das Bundesamt hat den Fremden, gegen den eine Rückkehrentscheidung erlassen wurde, über seine Pflicht zur unverzüglichen oder fristgerechten Ausreise zu informieren sowie auf Maßnahmen zur Durchsetzung der Ausreiseverpflichtung (§ 46) hinzuweisen.
@@ -933,7 +933,7 @@ Handelt es sich um einen Folgeantrag gemäß § 2 Abs. 1 Z 23 AsylG 2005 so gilt
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40141266","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 67","id":"NOR40198500","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Aufenthaltsverbot**
 § 67. (1) Die Erlassung eines Aufenthaltsverbotes gegen unionsrechtlich aufenthaltsberechtigte EWR-Bürger, Schweizer Bürger oder begünstigte Drittstaatsangehörige ist zulässig, wenn auf Grund ihres persönlichen Verhaltens die öffentliche Ordnung oder Sicherheit gefährdet ist. Das persönliche Verhalten muss eine tatsächliche, gegenwärtige und erhebliche Gefahr darstellen, die ein Grundinteresse der Gesellschaft berührt. Strafrechtliche Verurteilungen allein können nicht ohne weiteres diese Maßnahmen begründen. Vom Einzelfall losgelöste oder auf Generalprävention verweisende Begründungen sind nicht zulässig. Die Erlassung eines Aufenthaltsverbotes gegen EWR-Bürger, Schweizer Bürger oder begünstigte Drittstaatsangehörige, die ihren Aufenthalt seit zehn Jahren im Bundesgebiet hatten, ist dann zulässig, wenn aufgrund des persönlichen Verhaltens des Fremden davon ausgegangen werden kann, dass die öffentliche Sicherheit der Republik Österreich durch seinen Verbleib im Bundesgebiet nachhaltig und maßgeblich gefährdet würde. Dasselbe gilt für Minderjährige, es sei denn, das Aufenthaltsverbot wäre zum Wohl des Kindes notwendig, wie es im Übereinkommen der Vereinten Nationen vom 20. November 1989 über die Rechte des Kindes vorgesehen ist.
@@ -986,7 +986,7 @@ Handelt es sich um einen Folgeantrag gemäß § 2 Abs. 1 Z 23 AsylG 2005 so gilt
 (6) Die vom Bundesamt festgesetzten Auflagen sind vom EWR-Bürger, Schweizer Bürger oder begünstigten Drittstaatsangehörigen bis zum Zeitpunkt seiner Ausreise aus dem Bundesgebiet zu erfüllen. Die Erfüllungspflicht der Auflagen ruht, soweit der EWR-Bürger, Schweizer Bürger oder begünstigte Drittstaatsangehörige in Schub- Straf- oder Untersuchungshaft angehalten oder gegen ihn ein gelinderes Mittel angeordnet wird.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40171333","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 76","id":"NOR40198501","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **8. Abschnitt**
 **Schubhaft und gelinderes Mittel**
@@ -1053,7 +1053,7 @@ Handelt es sich um einen Folgeantrag gemäß § 2 Abs. 1 Z 23 AsylG 2005 so gilt
 (5) Sofern eine familien- und kindgerechte Unterbringung gewährleistet ist, ist Fremden, die zeitnah zu einer Abschiebung in Schubhaft angehalten sind, zu gestatten, dass sie von ihnen zur Obsorge anvertrauten Minderjährigen begleitet werden. Im Falle des Begleitens gelten die Schutznormen aus der Hausordnung sinngemäß für die Minderjährigen.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40171337","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 80","id":"NOR40198502","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Dauer der Schubhaft**
 § 80. (1) Das Bundesamt ist verpflichtet, darauf hinzuwirken, dass die Schubhaft so kurz wie möglich dauert. Die Schubhaft darf so lange aufrechterhalten werden, bis der Grund für ihre Anordnung weggefallen ist oder ihr Ziel nicht mehr erreicht werden kann.
@@ -1208,7 +1208,7 @@ Entzogene Identitätskarten sind dem Bundesamt unverzüglich vorzulegen. Sie ste
 (6) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, eine ihnen vorgelegte Identitätskarte abzunehmen, wenn diese entzogen worden ist. Die Identitätskarte ist unverzüglich dem Bundesamt vorzulegen.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40112545","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 95","id":"NOR40198503","since":"2017-11-01"} -->
 
 **Lichtbildausweis für Träger von Privilegien und Immunitäten**
 § 95. Der Bundesminister für europäische und internationale Angelegenheiten kann durch Verordnung für Angehörige jener Personengruppen, die in Österreich auf Grund eines völkerrechtlichen Vertrages oder auf Grund des Bundesgesetzes über die Einräumung von Privilegien und Immunitäten an internationale Organisationen, BGBl. Nr. 677/1977, Privilegien und Immunitäten genießen, zum Zwecke der Legitimation Lichtbildausweise vorsehen, aus denen die Identität, die Staatsangehörigkeit und die Funktion des Inhabers zu ersehen sind.
@@ -1241,7 +1241,7 @@ Entzogene Identitätskarten sind dem Bundesamt unverzüglich vorzulegen. Sie ste
 (2) Die Landespolizeidirektionen dürfen personenbezogene Daten Dritter nur verarbeiten, wenn deren Auswählbarkeit aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen ist. Dies gilt insofern nicht, als es für die Feststellung der Gesamtzahl der diesen Dritten betreffenden Datensätze erforderlich ist. Die Verfahrensdaten sind zu löschen, sobald sie nicht mehr benötigt werden, spätestens fünf Jahre nach Eintritt der Rechtskraft der Entscheidung.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40171342","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 99","id":"NOR40198504","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Verwenden erkennungsdienstlicher Daten**
 § 99. (1) Die Landespolizeidirektionen sind ermächtigt, einen Fremden erkennungsdienstlich zu behandeln, wenn
@@ -1281,7 +1281,7 @@ Entzogene Identitätskarten sind dem Bundesamt unverzüglich vorzulegen. Sie ste
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40149004","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 104","id":"NOR40198505","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Zentrale Verfahrensdatei; Informationsverbundsystem**
 § 104. (1) Die Landespolizeidirektionen und der Bundesminister für Inneres sind ermächtigt, die von ihnen ermittelten Verfahrensdaten, das sind Verfahrensinformationen über Anträge, Entscheidungen und Rechtsmittel, gemeinsam zu verarbeiten. Der Bundesminister für Inneres übt dabei für die Fremdenbehörden sowohl die Funktion des Betreibers gemäß § 50 DSG 2000 als auch des Dienstleisters im Sinne des § 4 Z 5 DSG 2000 aus.
@@ -1391,7 +1391,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 5 000 Euro bis zu
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40174971","since":"2015-10-01","amended_by":"BGBl. I Nr. 121/2015"} -->
+<!-- {"label":"§ 114","id":"NOR40198507","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **2. Abschnitt**
 **Strafbestimmungen**
@@ -1452,7 +1452,7 @@ begeht, ist vom Gericht mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahre
 § 119. Wer sich unter Berufung auf ein gemäß § 120 Abs. 2 erschlichenes Recht, soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung, Leistungen aus dem Titel der Sozialhilfe oder eines Bundes- oder Landesgesetzes, das die Grundversorgung nach Art. 15a B-VG, BGBl. I Nr. 80/2004 umsetzt, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40171343","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 120","id":"NOR40198508","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Rechtswidrige Einreise und rechtswidriger Aufenthalt**
 § 120. (1) Wer als Fremder nicht rechtmäßig in das Bundesgebiet einreist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 100 Euro bis zu 1 000 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen, zu bestrafen. Wer wegen einer solchen Tat bereits einmal rechtskräftig bestraft wurde, ist mit Geldstrafe von 1 000 Euro bis zu 5 000 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu drei Wochen, zu bestrafen. Als Tatort gilt der Ort der Betretung; bei Betretung in einem öffentlichen Beförderungsmittel die nächstgelegene Ausstiegsstelle, an der das Verlassen des öffentlichen Beförderungsmittels gemäß dem Fahrplan des Beförderungsunternehmers möglich ist. Die Verwaltungsübertretung gemäß erster Satz kann durch Organstrafverfügung gemäß § 50 VStG in der Höhe von bis zu 200 Euro geahndet werden.
@@ -1479,7 +1479,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (10) Der Versuch in den Fällen der Abs. 2 und 3 ist strafbar.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40171344","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 121","id":"NOR40198509","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Sonstige Übertretungen**
 § 121. (1) Wer Auflagen, die ihm das Bundesamt gemäß §§ 46a Abs. 2, 56 Abs. 2 Z 1 bis 4 oder 71 erteilt hat, missachtet, begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 100 Euro bis zu 1 000 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen, zu bestrafen. Wer wegen einer solchen Tat bereits einmal rechtskräftig bestraft wurde, ist mit Geldstrafe von 1 000 Euro bis zu 5 000 Euro, im Fall ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu drei Wochen, zu bestrafen. Dies gilt nicht, wenn ein Fall des §§ 56 Abs. 3 oder 71 Abs. 3 vorliegt. Die Verwaltungsübertretung gemäß erster Satz kann durch Organstrafverfügung gemäß § 50 VStG in der Höhe von bis zu 200 Euro geahndet werden.
@@ -1502,6 +1502,17 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 25
 **Subsidiarität**
 § 122. Eine Verwaltungsübertretung liegt nicht vor, wenn eine Tat nach den §§ 120 und 121 den Tatbestand einer in die Zuständigkeit der Gerichte fallende strafbare Handlung bildet.
 
+## § 122a
+<!-- {"label":"§ 122a","id":"NOR40194640","since":"2017-11-01","amended_by":"BGBl. I Nr. 84/2017"} -->
+
+**Unterbrechung des Vollzugs von Freiheitsstrafen oder Ersatzfreiheitsstrafen gemäß §§ 120 und 121 zur Ermöglichung der Ausreise**
+§ 122a. (1) Der Vollzug einer Freiheitsstrafe oder Ersatzfreiheitsstrafe gemäß §§ 120 und 121 kann unterbrochen werden, wenn
+- 1. gesichert erscheint, dass der Fremde seiner Ausreiseverpflichtung gemäß § 52 Abs. 8 binnen einer festgelegten Frist nachkommen wird oder die Abschiebung zeitnah erfolgen wird, und
+- 2. der Ausreise keine rechtlichen oder tatsächlichen Hindernisse entgegenstehen.
+(2) Die Zeit der Unterbrechung des Strafvollzugs ist nicht in die Strafzeit einzurechnen.
+(3) Die Unterbrechung des Strafvollzugs ist mit Aktenvermerk festzuhalten. Das Bundesamt ist von der Unterbrechung zu informieren.
+(4) Kommt der Fremde seiner Ausreiseverpflichtung nicht binnen der gemäß Abs. 1 Z 1 festgelegten Frist nach oder reist er nach Verlassen des Bundesgebiets unrechtmäßig ein, gilt die Unterbrechung des Strafvollzugs als widerrufen. Darüber ist der Fremde bei Unterbrechung des Strafvollzugs nachweislich zu informieren.
+
 ## § 123
 <!-- {"label":"§ 123","id":"NOR40067927","since":"2006-01-01"} -->
 
@@ -1518,7 +1529,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 25
 (2) Soweit in anderen Bundesgesetzen auf Bestimmungen des Fremdengesetzes 1997 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40180807","since":"2016-06-01","amended_by":"BGBl. I Nr. 24/2016"} -->
+<!-- {"label":"§ 125","id":"NOR40198512","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Übergangsbestimmungen**
 § 125. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 38/2011)
@@ -1557,7 +1568,7 @@ in der Fassung des Bundesgesetzes BGBl I Nr. 70/2015.
 (29) Auf einen Fremden, dem der Status des Asylberechtigten gemäß § 3 AsylG 2005 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 24/2016 zuerkannt wurde, sind die §§ 94 Abs. 5 und 94a in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 24/2016 anzuwenden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40149009","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 127","id":"NOR40198514","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Vollziehung**
 § 127. Mit der Vollziehung der §§ 17 Abs. 1 und 2, 19 Abs. 4, 30 Abs. 3, 49 Abs. 1 und 2, sowie 108 ist die Bundesregierung, mit der Vollziehung der §§ 11, 16 Abs. 1, 17 Abs. 3, 21, 28 Abs. 2 und 31 Abs. 4 ist der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten, mit der Vollziehung des § 23 ist der Bundesminister für Gesundheit und Frauen, mit der Vollziehung der §§ 5 Abs. 4 2. Halbsatz, 8 Abs. 1 2. Satz und 95 ist der Bundesminister für auswärtige Angelegenheiten, mit der Vollziehung der §§ 114, 115, 116, 117, 118 und 119 ist der Bundesminister für Justiz, und mit der Vollziehung der übrigen Bestimmungen der Bundesminister für Inneres betraut.
