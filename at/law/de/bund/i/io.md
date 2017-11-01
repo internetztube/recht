@@ -2236,23 +2236,22 @@ Der Vollzug jeder Verteilung ist dem Insolvenzgericht vom Insolvenzverwalter nac
 (2) Ist ein anderes als das angerufene Gericht sachlich zuständig, so hat letzteres seine Unzuständigkeit in jeder Lage des Verfahrens von Amts wegen oder auf Antrag durch Beschluss auszusprechen und die Sache an das sachlich zuständige Gericht zu überweisen.
 
 ## § 183
-<!-- {"label":"§ 183","id":"NOR40131988","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 183","id":"NOR40194007","since":"2017-11-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Antrag des Schuldners**
 § 183. (1) Wenn es an einem zur Deckung der Kosten des Insolvenzverfahrens voraussichtlich hinreichenden Vermögen fehlt, ist der Antrag auf Eröffnung eines Insolvenzverfahrens aus diesem Grund nicht abzuweisen, wenn der Schuldner
 - 1. ein genaues Vermögensverzeichnis vorlegt, das Vermögensverzeichnis eigenhändig unterschrieben hat und sich zugleich bereit erklärt, vor dem Insolvenzgericht zu unterfertigen, daß seine Angaben über den Aktiv- und Passivstand vollständig sind und daß er von seinem Vermögen nichts verschwiegen hat,
 - 2. einen zulässigen Zahlungsplan vorlegt, dessen Annahme beantragt und bescheinigt, daß er den Zahlungsplan erfüllen wird, und
 - 3. bescheinigt, dass seine Einkünfte die Kosten des Verfahrens voraussichtlich decken werden.
-(2) Betreibt der Schuldner kein Unternehmen, so muss er auch bescheinigen, dass ein außergerichtlicher Ausgleich, insbesondere vor einer anerkannten Schuldenberatungsstelle oder einem bevorrechteten Gläubigerschutzverband, gescheitert ist oder gescheitert wäre.
-(3) Die Bescheinigungen nach Abs. 1 und 2 müssen in urkundlicher Form erfolgen.
-(4) Das Gericht kann dem Schuldner eine Frist zur Vorlage des Vermögensverzeichnisses und des Zahlungsplans bewilligen.
-(5) Solange die Voraussetzungen nach Abs. 1 vorliegen, ist § 166 nicht anzuwenden.
+(2) Die Bescheinigungen nach Abs. 1 müssen in urkundlicher Form erfolgen.
+(3) Das Gericht kann dem Schuldner eine Frist zur Vorlage des Vermögensverzeichnisses und des Zahlungsplans bewilligen.
+(4) Solange die Voraussetzungen nach Abs. 1 vorliegen, ist § 123a nicht anzuwenden.
 
 ## § 184
-<!-- {"label":"§ 184","id":"NOR40118509","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 184","id":"NOR40194008","since":"2017-11-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Verfahrenskosten**
-§ 184. (1) Soweit die Kosten eines nach § 183 eröffneten Verfahrens, sobald sie feststehen und fällig sind, nicht aus der Masse bezahlt werden können, sind sie vorläufig aus Amtsgeldern zu zahlen. Gleiches gilt für die Kosten eines Verfahrens, bei dem das Vorliegen der Voraussetzungen nach § 183 festgestellt wird, und für die Kosten eines nach § 195a fortgesetzten Verfahrens.
+§ 184. (1) Soweit die Kosten eines nach § 183 eröffneten Verfahrens, sobald sie feststehen und fällig sind, nicht aus der Masse bezahlt werden können, sind sie vorläufig aus Amtsgeldern zu zahlen. Gleiches gilt für die Kosten eines Verfahrens, bei dem das Vorliegen der Voraussetzungen nach § 183 festgestellt wird.
 (2) Die aus Amtsgeldern gezahlten Beträge sind dem Bund unmittelbar
 - 1. aus der Insolvenzmasse und
 - 2. im Abschöpfungsverfahren aus den Beträgen, die der Treuhänder durch Abtretung der Forderungen des Schuldners auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion erlangt, und aus sonstigen Leistungen des Schuldners oder Dritter, die der Treuhänder erhält,
@@ -2328,19 +2327,19 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 § 192. Schuldner können sich im Schuldenregulierungsverfahren auch durch eine anerkannte Schuldenberatungsstelle vertreten lassen. Zur Stellung eines Antrags auf Eröffnung des Insolvenzverfahrens und im Verfahren erster Instanz kann sich die anerkannte Schuldenberatungsstelle, wenn sie nicht durch ein satzungsgemäß berufenes Organ vertreten ist, nur eines ihrer Bediensteten oder eines gesetzlich befugten Parteienvertreters als Bevollmächtigten bedienen. Lässt sich ein Schuldner zur Erhebung eines Rekurses durch eine anerkannte Schuldenberatungsstelle vertreten, so muss das Rechtsmittel mit der Unterschrift eines Rechtsanwalts versehen sein.
 
 ## § 193
-<!-- {"label":"§ 193","id":"NOR40118015","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 193","id":"NOR40194014","since":"2017-11-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Zweites Hauptstück**
 **Zahlungsplan**
 **Antrag**
-§ 193. (1) Der Schuldner kann im Lauf des Insolvenzverfahrens den Antrag auf Annahme eines Zahlungsplans stellen. Soweit nichts anderes angeordnet ist, gelten hiefür die Bestimmungen über den Sanierungsplan.
+§ 193. (1) Der Schuldner kann bereits zugleich mit dem Antrag auf Eröffnung des Insolvenzverfahrens oder danach bis zur Aufhebung des Insolvenzverfahrens den Abschluss eines Zahlungsplans beantragen. Soweit nichts anderes angeordnet ist, gelten hiefür die Bestimmungen über den Sanierungsplan.
 (2) Die Tagsatzung zur Verhandlung und Beschlussfassung über den Zahlungsplan darf nicht vor Verwertung des Vermögens des Schuldners stattfinden. Die in § 250 Abs. 1 Z 2 EO genannten Gegenstände sind erst nach Nichtannahme oder Versagung der Bestätigung des Zahlungsplans zu verwerten. Die Tagsatzung kann mit der Verteilungstagsatzung verbunden werden.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40118517","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 194","id":"NOR40194015","since":"2017-11-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Inhalt und Unzulässigkeit des Zahlungsplans**
-§ 194. (1) Der Schuldner muß den Insolvenzgläubigern mindestens eine Quote anbieten, die seiner Einkommenslage in den folgenden fünf Jahren entspricht. Die Zahlungsfrist darf sieben Jahre nicht übersteigen.
+§ 194. (1) Der Schuldner muß den Insolvenzgläubigern mindestens eine Quote anbieten, die seiner Einkommenslage in den folgenden fünf Jahren entspricht. Die Zahlungsfrist darf sieben Jahre nicht übersteigen. Bezieht der Schuldner in diesem Zeitraum voraussichtlich kein pfändbares Einkommen oder übersteigt dieses das Existenzminimum nur geringfügig, so braucht er keine Zahlungen anzubieten.
 (2) Der Antrag auf Annahme eines Zahlungsplans ist unzulässig, wenn
 - 1. der Schuldner flüchtig ist oder
 - 2. der Schuldner trotz Auftrag das Vermögensverzeichnis nicht vorgelegt oder vor dem Insolvenzgericht nicht unterfertigt hat oder
@@ -2355,15 +2354,6 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 - 1. ein Grund vorliegt, aus dem der Antrag auf Annahme des Zahlungsplans unzulässig ist (§ 194 Abs. 2), oder
 - 2. die für das Verfahren und die Annahme des Zahlungsplans geltenden Vorschriften nicht beachtet worden sind, es sei denn, daß diese Mängel nachträglich behoben werden können oder nach der Sachlage nicht erheblich sind, oder
 - 3. wenn der Zahlungsplan durch eine gegen § 150a verstoßende Begünstigung eines Gläubigers zustande gebracht worden ist.
-
-## § 195a
-<!-- {"label":"§ 195a","id":"NOR40118518","since":"2010-07-01"} -->
-
-**Verbesserter Zahlungsplan**
-§ 195a. (1) Das Insolvenzverfahren ist nach Ablehnung eines Zahlungsplans durch die Gläubiger auf Antrag des Schuldners mit Beschluss fortzusetzen, wenn er bescheinigt, dass
-- 1. seine Einkünfte die Kosten des Verfahrens voraussichtlich decken werden und
-- 2. innerhalb von zwei Jahren eine Verbesserung seiner Einkommenslage zu erwarten ist. Dies ist insbesondere anzunehmen, wenn der Schuldner derzeit auf Karenz ist oder den Präsenzdienst bzw. Zivildienst leistet, wenn der Abschluss einer beruflichen (Zusatz)Ausbildung durch den Schuldner bevorsteht oder ein arbeitsloser Schuldner die Voraussetzungen für einen Pensionsbezug erwirbt.
-(2) Der Schuldner hat einen solchen Antrag spätestens in der Zahlungsplantagsatzung zu stellen. Im Beschluss, mit dem die Fortsetzung des Insolvenzverfahrens ausgesprochen wird, ist auch eine angemessene, zwei Jahre nicht übersteigende Frist zur Vorlage eines geänderten oder neuen Zahlungsplans zu bestimmen. Der Beschluss ist öffentlich bekannt zu machen.
 
 ## § 196
 <!-- {"label":"§ 196","id":"NOR40118519","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -2381,22 +2371,22 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (3) Zu Gunsten eines Insolvenzgläubigers, der seine Forderung nicht angemeldet hat, kann die Exekution nur so weit stattfinden, als ein Beschluss nach Abs. 2 ergangen ist. Der Gläubiger hat dem Exekutionsantrag auch eine Ausfertigung des Beschlusses nach Abs. 2 samt Bestätigung der Vollstreckbarkeit anzuschließen oder darzulegen, dass er die Forderung angemeldet hat. Eine entgegen dem ersten Satz bewilligte Exekution ist von Amts wegen oder auf Antrag ohne Vernehmung der Parteien einzustellen.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR12037279","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 198","id":"NOR40195866","since":"2017-11-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Änderung des Zahlungsplans**
 § 198. (1) Ändert sich die Einkommens- und Vermögenslage des Schuldners ohne dessen Verschulden, sodaß er fällige Verbindlichkeiten des Zahlungsplans nicht erfüllen kann und ist im Zahlungsplan nicht darauf Bedacht genommen worden, so kann der Schuldner binnen 14 Tagen nach Mahnung durch den Gläubiger neuerlich die Abstimmung über einen Zahlungsplan und die Einleitung eines Abschöpfungsverfahrens beantragen. Hiebei gilt:
 - 1. Die in § 194 Abs. 1 vorgesehene Frist zur Beurteilung der Angemessenheit der Quote des Zahlungsplans ist um die Hälfte der Frist des Zahlungsplans, die abgelaufen ist, zu verkürzen;
-- 2. auf die Dauer des Abschöpfungsverfahrens ist die bisherige Frist des Zahlungsplans zur Hälfte anzurechnen.
+(Anm.: Z 2 entfällt gemäß den Inkrafttretens- und Übergangsbestimmungen zur Novelle BGBl. I Nr. 122/2017, vgl. § 279 Abs. 1. Der Entfall wurde nicht explizit angeordnet.)
 (2) Die Forderungen leben erst bei Versagung der Bestätigung des Zahlungsplans und Abweisung des Antrags auf Einleitung des Abschöpfungsverfahrens auf.
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR40118520","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 199","id":"NOR40194016","since":"2017-11-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Drittes Hauptstück**
 **Abschöpfungsverfahren mit Restschuldbefreiung**
 **Antrag des Schuldners**
 § 199. (1) Der Schuldner kann im Lauf des Insolvenzverfahrens, spätestens mit dem Antrag auf Annahme eines Zahlungsplans, die Durchführung des Abschöpfungsverfahrens mit Restschuldbefreiung beantragen.
-(2) Der Schuldner hat dem Antrag die Erklärung beizufügen, daß er den pfändbaren Teil seiner Forderungen auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion für die Zeit von sieben Jahren nach Eintritt der Rechtskraft des Beschlusses, mit dem das Abschöpfungsverfahren eingeleitet wird, an einen vom Gericht zu bestellenden Treuhänder abtritt. Hat der Schuldner diese Forderungen bereits vorher an einen Dritten abgetreten oder verpfändet, so ist in der Erklärung darauf hinzuweisen.
+(2) Der Schuldner hat dem Antrag die Erklärung beizufügen, daß er den pfändbaren Teil seiner Forderungen auf Einkünfte aus einem Arbeitsverhältnis oder auf sonstige wiederkehrende Leistungen mit Einkommensersatzfunktion für die Zeit von fünf Jahren nach Eintritt der Rechtskraft des Beschlusses, mit dem das Abschöpfungsverfahren eingeleitet wird, an einen vom Gericht zu bestellenden Treuhänder abtritt. Hat der Schuldner diese Forderungen bereits vorher an einen Dritten abgetreten oder verpfändet, so ist in der Erklärung darauf hinzuweisen.
 
 ## § 200
 <!-- {"label":"§ 200","id":"NOR40118521","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -2408,12 +2398,14 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (4) Das Insolvenzverfahren ist mit Eintritt der Rechtskraft des Beschlusses, mit dem das Abschöpfungsverfahren eingeleitet wird, aufgehoben. Dies ist gemeinsam mit dem Eintritt der Rechtskraft des Beschlusses, mit dem das Abschöpfungsverfahren eingeleitet wird, in der Insolvenzdatei anzumerken. Für die Aufhebung des Insolvenzverfahrens gilt im Übrigen § 79.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40118522","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 201","id":"NOR40194017","since":"2017-11-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Einleitungshindernisse**
 § 201. (1) Der Antrag auf Durchführung des Abschöpfungsverfahrens ist nur abzuweisen, wenn
 - 1. der Schuldner wegen einer Straftat nach den §§ 156, 158, 162 oder 292a StGB rechtskräftig verurteilt wurde und diese Verurteilung weder getilgt ist noch der beschränkten Auskunft aus dem Strafregister unterliegt oder
 - 2. der Schuldner während des Insolvenzverfahrens Auskunfts- oder Mitwirkungspflichten nach diesem Gesetz vorsätzlich oder grob fahrlässig verletzt hat oder
+- 2a. der Schuldner während des Insolvenzverfahrens nicht eine angemessene Erwerbstätigkeit ausgeübt oder, wenn er ohne Beschäftigung war, sich nicht um eine solche bemüht oder eine zumutbare Tätigkeit abgelehnt hat oder
+- 2b. der Schuldner dem Vertretungsorgan einer juristischen Person oder Personengesellschaft angehört oder in den letzten fünf Jahren vor Eröffnung des Insolvenzverfahrens angehört hat und im Insolvenzverfahren der juristischen Person oder Personengesellschaft die Auskunfts- oder Mitwirkungspflicht nach diesem Gesetz vorsätzlich oder grob fahrlässig verletzt hat oder
 - 3. der Schuldner innerhalb von drei Jahren vor dem Antrag auf Eröffnung des Insolvenzverfahrens vorsätzlich oder grob fahrlässig die Befriedigung der Insolvenzgläubiger dadurch vereitelt oder geschmälert hat, daß er unverhältnismäßig Verbindlichkeiten begründet oder Vermögen verschleudert hat, oder
 - 4. der Schuldner vorsätzlich oder grob fahrlässig schriftlich unrichtige oder unvollständige Angaben über seine wirtschaftlichen Verhältnisse oder die wirtschaftlichen Verhältnisse der von ihm als Organ vertretenen juristischen Person gemacht hat, um die einer Insolvenzforderung zugrundeliegende Leistung zu erhalten, und der Gläubiger daran nicht vorsätzlich mitgewirkt hat oder
 - 5. dem Zahlungsplan nach § 195 Z 3 die Bestätigung versagt wurde oder
@@ -2429,14 +2421,14 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (3) Zum Treuhänder kann auch ein bevorrechteter Gläubigerschutzverband bestellt werden.
 
 ## § 203
-<!-- {"label":"§ 203","id":"NOR40118523","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 203","id":"NOR40194018","since":"2017-11-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Rechtsstellung des Treuhänders**
-§ 203. (1) Der Treuhänder hat dem Drittschuldner die Abtretung mitzuteilen. Er hat die Beträge, die er durch die Abtretung erlangt, und sonstige Leistungen des Schuldners oder Dritter von seinem Vermögen getrennt zu halten, fruchtbringend anzulegen und am Ende des Kalenderjahres binnen acht Wochen an die Gläubiger zu verteilen. Hiebei sind
+§ 203. (1) Der Treuhänder hat dem Drittschuldner die Abtretung mitzuteilen. Er hat die Beträge, die er durch die Abtretung erlangt, und sonstige Leistungen des Schuldners oder Dritter von seinem Vermögen getrennt zu halten, fruchtbringend anzulegen und nach Ablauf der Abtretungserklärung binnen acht Wochen an die Gläubiger zu verteilen. Hiebei sind
 - 1. die Masseforderungen,
 - 2. die Kosten des Abschöpfungsverfahrens und hierauf
 - 3. die Forderungen der Insolvenzgläubiger
-nach den für das Insolvenzverfahren geltenden Bestimmungen zu befriedigen.
+nach den für das Insolvenzverfahren geltenden Bestimmungen zu befriedigen. Verteilungen haben bereits vorher stattzufinden, wenn hinreichendes zu verteilendes Vermögen vorhanden ist, jedenfalls wenn eine Quote von zumindest 10% verteilt werden kann.
 (2) Das Gericht kann auf Antrag der Gläubigerversammlung dem Treuhänder zusätzlich die Aufgabe übertragen, durch angemessene Erhebungen zu prüfen, ob der Schuldner seine Obliegenheiten erfüllt. Die dadurch entstehenden Kosten müssen voraussichtlich gedeckt sein oder bevorschußt werden. Der Treuhänder hat die Insolvenzgläubiger unverzüglich zu benachrichtigen, wenn er einen Verstoß gegen diese Obliegenheiten feststellt.
 (3) Der Treuhänder hat dem Gericht und auf Aufforderung des Schuldners auch diesem
 - 1. jährlich,
@@ -2534,23 +2526,11 @@ Der Antrag kann nur binnen eines Jahres nach dem Zeitpunkt gestellt werden, in d
 § 212. Wird das Abschöpfungsverfahren vorzeitig eingestellt und ist hinreichendes Vermögen vorhanden oder wird ein angemessener Kostenvorschuß geleistet, so ist das Insolvenzverfahren auf Antrag eines Insolvenzgläubigers wieder aufzunehmen.
 
 ## § 213
-<!-- {"label":"§ 213","id":"NOR40118533","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 213","id":"NOR40194020","since":"2017-11-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Beendigung des Abschöpfungsverfahrens Entscheidung über die Restschuldbefreiung**
-§ 213. (1) Das Gericht hat das Abschöpfungsverfahren für beendet zu erklären, wenn
-- 1. drei Jahre der Laufzeit der Abtretungserklärung verstrichen sind und die Insolvenzgläubiger während des Insolvenz- und Abschöpfungsverfahrens zumindest 50% der Forderungen erhalten haben oder
-- 2. die Laufzeit der Abtretungserklärung abgelaufen ist und die Insolvenzgläubiger während des Insolvenz- und Abschöpfungsverfahrens zumindest 10% der Forderungen erhalten haben.
-Es hat gleichzeitig auszusprechen, daß der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Insolvenzgläubigern befreit ist. Die Entscheidung ist, wenn ein Antrag eines Insolvenzgläubigers auf vorzeitige Einstellung vorliegt, bis zum Eintritt der Rechtskraft dieses Beschlusses ausgesetzt. Im Fall der Z 1 enden mit Eintritt der Rechtskraft der Entscheidung die Wirksamkeit der Abtretungserklärung und das Amt des Treuhänders.
-(2) Ist die Laufzeit der Abtretungserklärung abgelaufen, ohne daß die Insolvenzgläubiger während des Insolvenz- und Abschöpfungsverfahrens zumindest 10% der Forderungen erhalten haben, dann hat das Gericht auf Antrag des Schuldners nach Billigkeit zu entscheiden, ob das Abschöpfungsverfahren beendet und der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Insolvenzgläubigern befreit ist. Dies kann insbesondere ausgesprochen werden, wenn die Insolvenzgläubiger während des Insolvenz- und Abschöpfungsverfahrens nur geringfügig weniger als 10% der Forderungen erhalten haben oder diese Quote nur wegen der Verfahrenskosten unterschritten wurde.
-(3) Wenn es nicht der Billigkeit entspricht, daß der Schuldner nach Abs. 2 von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Insolvenzgläubigern befreit wird, kann das Gericht das Abschöpfungsverfahren für beendet erklären, die Entscheidung über die Restschuldbefreiung bis zu drei Jahren aussetzen und festlegen, inwieweit der Schuldner den sich auf die 10% Quote ergebenden offenen Forderungsbetrag einzelner oder aller Verbindlichkeiten noch erfüllen muß, damit er von den nicht erfüllten Verbindlichkeiten befreit ist. Bei der Entscheidung ist insbesondere zu berücksichtigen, ob
-- 1. der Insolvenzgläubiger vom Schuldner vor Eröffnung des Insolvenzverfahrens oder von einem Mitschuldner oder Bürgen bereits einen Teil seiner Forderung erhalten hat,
-- 2. die Zahlungen die Höhe des Kapitals ohne Zinsen und Kosten erreichen,
-- 3. die der Insolvenzforderung zugrunde liegende Leistung keinen Vermögensvorteil für den Schuldner oder die von ihm als Organ vertretene Gesellschaft brachte,
-- 4. der Insolvenzgläubiger bei Einräumung des Kredits oder Abschluß des Abzahlungsgeschäfts wußte oder wissen mußte, daß der Schuldner die Forderung bei Fälligkeit nicht zahlen kann.
-Exekutionen der Insolvenzgläubiger sind bis zur Entscheidung über die Restschuldbefreiung nur in diesem Umfang zulässig. Bei Nachweis der fristgerechten Zahlungen hat das Gericht auszusprechen, daß der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Insolvenzgläubigern befreit ist.
-(4) Wenn es nicht der Billigkeit entspricht, eine Entscheidung nach Abs. 3 zu treffen, kann das Gericht das Abschöpfungsverfahren um höchstens drei Jahre verlängern, wenn der Schuldner die Erklärung nach § 199 Abs. 2 für die Dauer der Verlängerung abgibt. Nach Ablauf der Frist hat das Gericht bei Vorliegen der Voraussetzungen des Abs. 1 das verlängerte Abschöpfungsverfahren für beendet zu erklären und gleichzeitig auszusprechen, daß der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Insolvenzgläubigern befreit ist.
-(5) Vor der Entscheidung nach Abs. 2 bis 4 sind der Treuhänder und die Insolvenzgläubiger zu vernehmen.
-(6) Der Beschluß über die Beendigung des Abschöpfungsverfahrens und über das Ausmaß der Restschuldbefreiung ist öffentlich bekanntzumachen.
+§ 213. (1) Nach Ende der Laufzeit der Abtretungserklärung hat das Gericht das Abschöpfungsverfahren, das nicht eingestellt wurde, für beendet zu erklären und gleichzeitig auszusprechen, dass der Schuldner von den im Verfahren nicht erfüllten Verbindlichkeiten gegenüber den Insolvenzgläubigern befreit ist (Restschuldbefreiung). Wenn ein Antrag eines Insolvenzgläubigers auf vorzeitige Einstellung vorliegt, hat das Gericht die Entscheidung bis zum Eintritt der Rechtskraft dieses Beschlusses auszusetzen und erst dann zu treffen, wenn der Antrag eines Insolvenzgläubigers auf vorzeitige Einstellung rechtskräftig abgewiesen wurde.
+(2) Der Beschluss über die Beendigung des Abschöpfungsverfahrens und über die Restschuldbefreiung ist öffentlich bekannt zu machen.
 
 ## § 214
 <!-- {"label":"§ 214","id":"NOR40118534","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
@@ -3002,12 +2982,12 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 409 bis
 (4) Die Einsicht in die Eintragung der mangels kostendeckenden Vermögens oder wegen Vermögenslosigkeit nach § 68 nicht eröffneten Insolvenzverfahren ist nach drei Jahren nach der Eintragung nicht mehr zu gewähren.
 
 ## § 257
-<!-- {"label":"§ 257","id":"NOR40118049","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 257","id":"NOR40194065","since":"2017-11-01","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **Verständigungen**
 § 257. (1) Die Verständigung einzelner Personen kann auch durch Umlaufschreiben stattfinden.
 (2) Ist neben der öffentlichen Bekanntmachung eine besondere Zustellung vorgeschrieben, so treten, auch wenn die Zustellung unterblieben ist, die Folgen der Zustellung schon durch die öffentliche Bekanntmachung ein.
-(3) Im Insolvenzverfahren von Unternehmen mit einer ungewöhnlich großen Anzahl von Gläubigern kann nach Ermessen des Gerichts die besondere Zustellung an die Gläubiger unterbleiben, wenn der wesentliche Inhalt des zuzustellenden Schriftstücks öffentlich bekanntgemacht wird; doch ist auch in diesem Fall, wenn es sich um Entscheidungen handelt, den Gläubigern, die es verlangen, eine Ausfertigung zuzustellen.
+(3) Im Insolvenzverfahren mit einer ungewöhnlich großen Anzahl von Gläubigern kann nach Ermessen des Gerichts die besondere Zustellung an die Gläubiger unterbleiben, wenn der wesentliche Inhalt des zuzustellenden Schriftstücks öffentlich bekanntgemacht wird; doch ist auch in diesem Fall, wenn es sich um Entscheidungen handelt, den Gläubigern, die es verlangen, eine Ausfertigung zuzustellen.
 
 ## § 258
 <!-- {"label":"§ 258","id":"NOR40118050","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
