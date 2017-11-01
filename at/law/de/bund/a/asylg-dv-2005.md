@@ -13,19 +13,19 @@ language_status: "official"
 # Asylgesetz-Durchführungsverordnung 2005
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40160336","since":"2014-01-01","amended_by":"BGBl. II Nr. 492/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40196720","since":"2017-11-01","amended_by":"BGBl. II Nr. 230/2017"} -->
 
 **1. Abschnitt**
 **Asylverfahren und Karten für Asylwerber und subsidiär Schutzberechtigte**
 **Befragungsformular im Familienverfahren bei Berufsvertretungsbehörden**
-§ 1. (1) Das Befragungsformular im Familienverfahren bei Berufsvertretungsbehörden hat hinsichtlich Gestaltung und Text der Anlage A zu entsprechen. Es ist jeweils zweisprachig, und zwar mit Ausfüllhilfe, Leittexten und Erklärungen in Deutsch und jedenfalls einer der in Abs. 2 genannten Sprachen, aufzulegen.
+§ 1. (1) Das Befragungsformular im Familienverfahren bei Berufsvertretungsbehörden hat hinsichtlich Gestaltung und Text der Anlage A zu entsprechen. Es ist jeweils zweisprachig, und zwar mit Ausfüllhilfe, Leittexten und Erklärungen in Deutsch und jedenfalls einer der in Abs. 2 genannten Sprachen, aufzulegen. Die Berufsvertretungsbehörde hat auf dem Befragungsformular das Datum der Antragstellung zu vermerken.
 (2) Das Befragungsformular ist jedenfalls in Albanisch, Arabisch, Armenisch, Englisch, Farsi, Französisch, Georgisch, Kurdisch, Pashtu, Portugiesisch, Punjabi, Russisch, Serbisch, Somalisch, Spanisch, Türkisch und Urdu bereitzuhalten.
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 492/2013)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40181555","since":"2016-06-04","amended_by":"BGBl. II Nr. 133/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40196721","since":"2017-11-01","amended_by":"BGBl. II Nr. 230/2017"} -->
 
-**Verfahrenskarte, Aufenthaltsberechtigungskarte und Karte für subsidiär Schutzberechtigte**
+**Verfahrenskarte, Aufenthaltsberechtigungskarte, Karte für subsidiär Schutzberechtigte und Karte für Asylberechtigte**
 § 2. (1) Verfahrenskarten werden als Karten auf Kunststoffbasis nach den Mustern der Anlage B ausgestellt. Die Verfahrenskarten enthalten neben den in § 50 AsylG 2005 bezeichneten Daten eine Kartennummer, die Staatsangehörigkeit sowie die Unterschrift des jeweiligen Inhabers. Ist der Inhaber nur örtlich beschränkt geduldet, ist das Gebiet, in dem er geduldet ist, auf der Karte zu vermerken.
 (2) Aufenthaltsberechtigungskarten werden als Karten auf Kunststoffbasis nach dem Muster der Anlage C ausgestellt. Die Aufenthaltsberechtigungskarten enthalten neben den in § 51 AsylG 2005 bezeichneten Daten eine Kartennummer.
 (3) Karten für subsidiär Schutzberechtigte werden als Karten auf Kunststoffbasis nach dem Muster der Anlage D ausgestellt. Die Karten für subsidiär Schutzberechtigte enthalten neben den in § 52 AsylG 2005 bezeichneten Daten eine Kartennummer.
@@ -33,12 +33,12 @@ language_status: "official"
 (4) Die Karten gemäß Abs. 1 bis 3a sind 86 x 54 mm groß. Auf der Vorderseite der Karten gemäß Abs. 1 bis 3a ist eine Kartennummer, die sich aus der Aktenzahl des Verfahrens (IFA-Zahl) und einer die jeweilige Karte individualisierenden Zahl zusammensetzt, anzubringen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40160338","since":"2014-01-01","amended_by":"BGBl. II Nr. 492/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40196722","since":"2017-11-01","amended_by":"BGBl. II Nr. 230/2017"} -->
 
 **2. Abschnitt**
 **Aufenthaltstitel aus berücksichtigungswürdigen Gründen**
 **Form und Inhalt der Aufenthaltstitel**
-§ 3. (1) Aufenthaltstitel (§ 54 Abs. 1 AsylG 2005) werden als Karte entsprechend der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EG) Nr. 380/2008, ABl. Nr. L 115 vom 29.4.2008 S. 1, erteilt und sind nach dem Muster der Anlage E auszustellen.
+§ 3. (1) Aufenthaltstitel (§ 54 Abs. 1 AsylG 2005) werden als Karte entsprechend der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EG) Nr. 380/2008, ABl. Nr. L 115 vom 29.04.2008 S. 1, erteilt und sind nach dem Muster der Anlage E auszustellen.
 (2) Ein Aufenthaltstitel aus berücksichtigungswürdigen Gründen kann erteilt werden als:
 - 1. „Aufenthaltsberechtigungskarte plus“,
 - 2. „Aufenthaltsberechtigung“ oder
@@ -56,10 +56,10 @@ language_status: "official"
 (2) Beabsichtigt die Behörde den Antrag nach Abs. 1 zurück- oder abzuweisen, so hat die Behörde darüber im verfahrensabschließenden Bescheid abzusprechen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40160342","since":"2014-01-01","amended_by":"BGBl. II Nr. 492/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40196723","since":"2017-11-01","amended_by":"BGBl. II Nr. 230/2017"} -->
 
 **Lichtbild**
-§ 5. (1) Das Lichtbild muss farbig sein und den Anforderungen der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EG) Nr. 380/2008, ABl. Nr. L 115 vom 29.4.2008 S. 1, insbesondere den geforderten Aufnahmemodalitäten und Qualitätsmerkmalen, entsprechen.
+§ 5. (1) Das Lichtbild muss farbig sein und den Anforderungen der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EG) Nr. 380/2008, ABl. Nr. L 115 vom 29.04.2008 S. 1, insbesondere den geforderten Aufnahmemodalitäten und Qualitätsmerkmalen, entsprechen.
 (2) Das Lichtbild darf nicht älter als sechs Monate sein und muss den Antragsteller zweifelsfrei erkennen lassen. Es ist in der Größe von 45 Millimeter x 35 Millimeter im Hochformat abzugeben. Für das Lichtbild darf nur glattes und glänzendes Papier ohne Oberflächenstruktur verwendet werden. Das Lichtbild darf keine Beschädigung, Verunreinigungen oder unnatürliche Farben aufweisen.
 (3) Das Lichtbild darf ausschließlich die Person des Antragstellers zeigen, weitere Personen oder Gegenstände im Lichtbild sind unzulässig. Der Hintergrund muss einfärbig hell sein und darf keine Muster aufweisen.
 (4) Der Kopf der Person soll etwa zwei Drittel des Bildes einnehmen. Der Augenabstand muss zumindest 8 Millimeter betragen. Das Lichtbild muss die Person in einer Frontalaufnahme, mit unverdeckten Augen und neutralem Gesichtsausdruck zeigen, die Hauttöne sind möglichst natürlich wiederzugeben. Eine Darstellung der Person mit geneigtem oder gedrehtem Kopf ist unzulässig. Das Tragen von Kopfbedeckungen ist nur aus medizinischen oder religiösen Gründen zulässig.
@@ -86,7 +86,7 @@ language_status: "official"
 (4) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40160345","since":"2014-01-01","amended_by":"BGBl. II Nr. 492/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40196724","since":"2017-11-01","amended_by":"BGBl. II Nr. 230/2017"} -->
 
 **Urkunden und Nachweise für Aufenthaltstitel**
 § 8. (1) Folgende Urkunden und Nachweise sind – unbeschadet weiterer Urkunden und Nachweise nach den Abs. 2 und 3 – im amtswegigen Verfahren zur Erteilung eines Aufenthaltstitels (§ 3) beizubringen oder dem Antrag auf Ausstellung eines Aufenthaltstitels (§ 3) anzuschließen:
@@ -95,7 +95,7 @@ language_status: "official"
 - 3. Lichtbild des Antragstellers gemäß § 5;
 - 4. erforderlichenfalls Heiratsurkunde, Urkunde über die Ehescheidung, Partnerschaftsurkunde, Urkunde über die Auflösung der eingetragenen Partnerschaft, Urkunde über die Annahme an Kindesstatt, Nachweis oder Urkunde über das Verwandtschaftsverhältnis, Sterbeurkunde.
 (2) Zusätzlich zu den in Abs. 1 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels gemäß § 56 AsylG 2005 weitere Urkunden und Nachweise anzuschließen:
-- 1. Nachweis des Rechtsanspruchs auf eine ortsübliche Unterkunft, insbesondere Miet- oder Untermietverträge, bestandrechtliche Vorverträge oder Eigentumsnachweise;
+- 1. Nachweis des Rechtsanspruchs auf eine ortsübliche Unterkunft, insbesondere Miet- oder Untermietverträge, bestandsrechtliche Vorverträge oder Eigentumsnachweise;
 - 2. Nachweis über einen in Österreich leistungspflichtigen und alle Risiken abdeckenden Krankenversicherungsschutz, insbesondere durch eine entsprechende Versicherungspolizze, sofern kein Fall der gesetzlichen Pflichtversicherung bestehen wird oder besteht;
 - 3. Nachweis des gesicherten Lebensunterhalts, insbesondere Lohnzettel, Lohnbestätigungen, Dienstverträge, arbeitsrechtliche Vorverträge, Bestätigungen über Pensions-, Renten- oder sonstige Versicherungsleistungen, Nachweise über das Investitionskapital, Nachweis eigenen Vermögens in ausreichender Höhe oder in den bundesgesetzlich vorgesehenen Fällen eine Haftungserklärung oder Patenschaftserklärung.
 (3) Ein Nachweis über die Duldung ist zusätzlich zu den in Abs. 1 genannten Urkunden und Nachweisen dem Antrag auf Ausstellung eines Aufenthaltstitels gemäß § 57 Abs. 1 Z 1 AsylG 2005 anzuschließen.
@@ -137,7 +137,7 @@ language_status: "official"
 (8) Die Promulgationsklausel, § 1 Abs. 1, die Überschrift des § 2, die §§ 3 Abs. 1, 5 Abs. 1, 8 Abs. 2 Z 1 sowie die Anlage A in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 230/2017, treten mit 1. November 2017 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40181557","since":"2016-06-04","amended_by":"BGBl. II Nr. 133/2016"} -->
+<!-- {"label":"Anl. 1","id":"NOR40196726","since":"2017-11-01"} -->
 
 **Anlage A**
 (Anm.: Anlage A ist als PDF dokumentiert.)
