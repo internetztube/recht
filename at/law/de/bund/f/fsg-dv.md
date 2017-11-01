@@ -334,7 +334,7 @@ Die in Z 1 und 2 genannten Voraussetzungen sind von der in Abs. 2 genannten jewe
 (2) Der umgeschriebene Führerschein ist von der Behörde einzubehalten und der Ausstellungsbehörde zu übermitteln. In besonders berücksichtigungswürdigen Fällen kann von der Übermittlung der Führerscheine abgesehen werden. Wird ein Führerschein nicht für alle darin eingetragenen Klassen umgeschrieben, so ist bei den umgeschriebenen Klassen der Vermerk „gilt nicht in Österreich“ anzubringen und der Führerschein dem Besitzer wieder auszuhändigen. Kann der Vermerk auf Grund der Beschaffenheit des Führerscheines nicht angebracht werden, so ist der Führerschein von der Behörde aufzubewahren und dem Besitzer bei einer etwaigen Wiederausreise oder Aufgabe des österreichischen Wohnsitzes (§ 5 Abs. 1 Z 1 FSG) diesem auf Antrag im Austausch gegen den österreichischen Führerschein wieder auszuhändigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40156573","since":"2013-10-03","amended_by":"BGBl. II Nr. 290/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40198620","since":"2017-11-01","amended_by":"BGBl. II Nr. 282/2017"} -->
 
 **4. Abschnitt**
 **Lenkberechtigung für die Klasse AM**
@@ -344,17 +344,19 @@ Die in Z 1 und 2 genannten Voraussetzungen sind von der in Abs. 2 genannten jewe
 - 1.1. Bedeutung der einzelnen Verkehrszeichen für den Lenker eines Motorfahrrades,
 - 1.2. Vorrangregeln,
 - 1.3. ausgewählte verkehrsrechtliche Vorschriften, wie insbesondere Vertrauensgrundsatz, Verkehrsunfälle, Fahrregeln, bevorzugte Straßenbenützer, Arm- und Lichtzeichen, Verkehrsleiteinrichtungen, allgemeine Vorschriften über den Fahrzeugverkehr, besondere Vorschriften über den Verkehr mit Motorfahrrädern, Fußgängerverkehr (Fußgängerzone, Wohnstraße), Eisenbahnkreuzungen, Berechtigung zum Lenken von Kraftfahrzeugen, Sondervorschriften für Krafträder, Pflichten des Lenkers, Verwendungspflicht für Sturzhelm, Fahrdynamik einspuriger Kraftfahrzeuge;
-- 2. Grundkenntnisse über Verhalten in konkreten Situationen, Erkennen und Vermeiden von Gefahren, Partnerkunde sowie
+- 2. Grundkenntnisse über Verhalten in konkreten Situationen, Erkennen und Vermeiden von Gefahren, Partnerkunde, Risikokompetenz gemäß Anlage 10a Z 2 Abschnitt 1.15 der KDV 1967 sowie
 - 3. spezifische Problemkreise der Altersgruppe der 15- und 16jährigen, wie Alkohol, Drogen, Freizeitverhalten mit Fahrzeugen (Gruppenverhalten), technische Manipulation am Fahrzeug und rechtliche Folgen, Unfallrisiko und Unfallverhalten von Jugendlichen, Umweltverhalten.
 (2) Die Kenntnisse sind im Rahmen einer Prüfung nachzuweisen. Die Prüfung hat an Hand der vom Bundesministerium für Wissenschaft und Verkehr genehmigten Prüfungsunterlagen zu erfolgen. Sie ist schriftlich oder EDV-unterstützt vorzunehmen; eine ergänzende mündliche Prüfung ist zulässig. Die Prüfung (Bewertung der schriftlichen Arbeiten, mündliche Prüfung) darf nur von einer qualifizierten Person (Abs. 4) abgenommen werden. Die Kenntnisse gelten als ausreichend, wenn 80 vH der Fragen richtig beantwortet werden; werden jedoch nur mehr als 60 vH der Fragen richtig beantwortet, so hat eine ergänzende mündliche Prüfung stattzufinden. Werden nur 60 vH der Fragen oder weniger richtig beantwortet, gelten die Kenntnisse nicht als ausreichend. Eine Wiederholung der Prüfung darf frühestens in zwei Wochen erfolgen.
 (3) Die Prüfung ist in Räumlichkeiten abzunehmen, die einen ordnungsgemäßen und störungsfreien Prüfungsablauf gewährleisten.
-(4) Die Prüfung dürfen nur abnehmen:
+(4) Die theoretische Ausbildung gemäß § 18 Abs. 1 Z 2 FSG und die Aufsicht im Rahmen der Prüfung darf nur von folgenden Personen vorgenommen werden:
 - 1. Sachverständige gemäß § 34a FSG,
 - 2. Besitzer einer Fahrschullehrerberechtigung,
+- 2a. Instruktoren gemäß § 4a Abs. 6 FSG,
 - 3. Lehrer, die das einwöchige Seminar für die unverbindliche Übung bzw. für den Schulversuch „Vorbereitung auf die motorisierte Teilnahme am Straßenverkehr in der 9. Schulstufe“ erfolgreich absolviert haben und den entsprechenden Unterricht erteilen,
 - 4. Personen mit mindestens dreijähriger Erfahrung in der Verkehrssicherheitsarbeit oder Jugendarbeit, die in den Bereichen Rechtskunde, Sicherheits- und Gefahrenlehre und psychologische Situationen des Jugendlichen besonders unterwiesen worden sind, wenn sie bei einer zur Abnahme der Prüfung befugten Stelle tätig sind oder
 - 5. Organe der Straßenaufsicht, insbesondere der Bundessicherheitswache und der Bundesgendarmerie, mit besonderen Erfahrungen bei der Vollziehung verkehrsrechtlicher Vorschriften sowie in der Verkehrssicherheitsarbeit oder Jugendarbeit.
-(5) Die ausbildende Stelle hat die Aufzeichnungen über die Ausbildung und Prüfung von Bewerbern um eine Lenkberechtigung für die Klasse AM drei Jahre lang aufzubewahren und auf Verlangen der Behörde zur Einsichtnahme vorzulegen.
+(5) Die ausbildende Stelle hat Aufzeichnungen über die praktische Ausbildung gemäß § 18 Abs. 1 Z 4 und 5 FSG mittels der in Anlage 10h und 10i KDV 1967 enthaltenen Formulare zu führen. Die ausbildende Stelle hat die Aufzeichnungen über die Ausbildung und Prüfung von Bewerbern um eine Lenkberechtigung für die Klasse AM drei Jahre lang aufzubewahren und auf Verlangen der Behörde zur Einsichtnahme vorzulegen.
+(6) Die in § 18 Abs. 1 Z 2 bis 4 FSG genannten Ausbildungsschritte sind vor der in Z 5 genannten Schulung zu absolvieren. Nach der in § 18 Abs. 1 Z 4 FSG genannten Ausbildung ist der in § 18 Abs. 1 Z 6 FSG genannte Nachweis der Fahrzeugbeherrschung dem Kandidaten schriftlich zu bestätigen, erst danach darf die in § 18 Abs. 1 Z 5 FSG genannte Ausbildung durchgeführt werden. Kann diese Bestätigung für den Kandidaten nicht ausgestellt werden, ist die in § 18 Abs.1 Z 4 FSG genannte Ausbildung erneut zu absolvieren. Jeder Kandidat muss während der gesamten Dauer der praktischen Ausbildung gemäß § 18 Abs. 1 Z 4 und 5 FSG über ein Fahrzeug der Fahrzeugkategorie verfügen, für das er die Berechtigung erwerben möchte.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR40191228","since":"2017-02-07","amended_by":"BGBl. II Nr. 46/2017"} -->
