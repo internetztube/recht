@@ -760,7 +760,7 @@ zB Mobiltelefone, GPS-Geräte, Taschenrechner, Router, PCs, Drucker, Telefone.
 | 41. | Blei in Loten und Anschlussbeschichtungen von elektrischen und elektronischen Bauteilen und Beschichtungen von Leiterplatten zur Verwendung in Zündungsmodulen und anderen elektrischen und elektronischen Motorsteuerungssystemen, die aus technischen Gründen direkt auf dem oder im Kurbelgehäuse oder Zylinder von handgeführten Verbrennungsmotoren (Klassen SH:1, SH:2, SH:3 der Richtlinie 97/68/EG des Europäischen Parlaments und des Rates) angebracht werden müssen | Läuft am 31. Dezember 2018 ab.“ |
 
 ## Anl. 2a
-<!-- {"label":"Anl. 2a","id":"NOR40191669","since":"2017-03-22","amended_by":"BGBl. II Nr. 81/2017"} -->
+<!-- {"label":"Anl. 2a","id":"NOR40191670","since":"2017-11-06"} -->
 
 **Anhang 2a**
 **Von der Beschränkung gemäß § 4 Abs. 1 ausgenommene Verwendungen in Bezug auf medizinische Geräte und Überwachungs- und Kontrollinstrumente**
@@ -814,7 +814,11 @@ Läuft am 30. Juni 2020 ab.
 - 28. Blei in Loten zur Befestigung digitaler Cadmiumtellurid- und Cadmiumzinktellurid-Arraydetektoren auf Leiterplatten. Läuft am 31. Dezember 2017 ab.
 - 29. Blei in Legierungen als Supraleiter und Wärmeleiter zur Verwendung in Kühlköpfen von Kryokühlern und/oder in kryogen gekühlten Kältesonden und/oder in kryogengekühlten Potentialausgleichssystemen, in medizinischen Geräten (Kategorie 8) und/oder in Überwachungs- und kontrollinstrumenten in der Industrie. Läuft am 30. Juni 2021 ab.
 - 30. sechswertiges Chrom in Alkali-Dispensern zur Verwendung von der Herstellung von Fotokatoden in Röntgenbildverstärkern bis zum 31. Dezember 2019 und in Ersatzteilen für vor dem 1. Januar 2020 in der EU in den Verkehr gebrachte Röntgenanlagen.
-- 31. Blei, Cadmium und sechswertiges Chrom in wiederverwendeten Ersatzteilen, die aus vor dem 22. Juli 2014 in den Verkehr gebrachten medizinischen Geräten ausgebaut werden und in vor dem 22. Juli 2021 in den Verkehr gebrachten Geräten der Kategorie 8 verwendet werden, sofern die Wiederverwendung in einem überprüfbaren geschlossenen zwischenbetrieblichen System erfolgt und den Verbrauchern mitgeteilt wird, dass Teile wiederverwendet wurden. Läuft am 21. Juli 2021 ab.
+(Anm.: Z 31 mit Ablauf des 5.11.2017 außer Kraft getreten, vgl. BGBl. II Nr. 81/2017))
+- 31a. Blei, Cadmium, sechswertiges Chrom und polybromierte Diphenylether (PBDE) in Ersatzteilen, die aus medizinischen Geräten ausgebaut und zur Reparatur oder Wiederinstandsetzung von medizinischen Geräten, einschließlich In-vitro-Diagnostika, oder von Elektronenmikroskopen und deren Zubehör, verwendet werden, sofern die Wiederverwendung im Rahmen eines überprüfbaren, in sich geschlossenen zwischenbetrieblichen Systems erfolgt und der Kunde über jede Wiederverwendung von Teilen informiert wird. Die Ausnahme läuft ab am:
+  - a) 21. Juli 2021 im Falle der Verwendung in anderen medizinischen Geräten als In-vitro-Diagnostika;
+  - b) 21. Juli 2023 im Falle der Verwendung in In-vitro-Diagnostika;
+  - c) 21. Juli 2024 im Falle der Verwendung in Elektronenmikroskopen und deren Zubehör.
 - 32. Blei in Loten und Leiterplatten von Detektoren und Datenerfassungseinheiten für in Magnetresonanztomographen integrierte Poitronenemissionstomographen. Läuft am 31. Dezember 2019 ab.
 - 33. Blei in Loten auf bestückten Leiterplatten zur Verwendung in mobilen Medizinprodukten der Klassen IIa und IIb der Richtlinie 93/43/EWG mit Ausnahme von tragbaren Notfalldefibrillatoren. Läuft für Klasse IIa am 30. Juni 2016 und für Klasse IIb am 31. Dezember 2020 ab.
 - 34. Blei als Aktivator in Leuchtstoffpulver von Gasentladungslampen, die als Bariumsilikat-Leuchtstoffe (BaSi2O5Pb) enthaltende Lampen zur extrakorporalen Photopherese verwendet werden. Läuft am 22. Juli 2021 ab.
