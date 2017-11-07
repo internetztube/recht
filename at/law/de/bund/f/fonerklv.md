@@ -13,7 +13,7 @@ language_status: "official"
 # FinanzOnline-Erklärungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40187529","since":"2016-11-12","amended_by":"BGBl. II Nr. 310/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40201452","since":"2017-11-07"} -->
 
 § 1. (1) Die elektronische Übermittlung der Umsatzsteuervoranmeldung, der Zusammenfassenden Meldung, der Einkommen-, Körperschaft- und Umsatzsteuererklärung, der Stiftungseingangssteuererklärung sowie der Steuererklärung zur Feststellung von Einkünften hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
 (2) Die elektronische Übermittlung der in § 44 Abs. 1 und 3 EStG 1988 genannten Unterlagen hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
@@ -34,6 +34,8 @@ hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://fin
 (7) Die im Rahmen einer Abgabenerklärung gemäß § 10 Abs. 1 des Grunderwerbsteuergesetzes 1987 einzureichende Abgabenerklärung nach § 30c EStG 1988 ist elektronisch zu übermitteln. Die elektronische Übermittlung hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden.
 (8) Die elektronische Anforderung eines Jahresgutachtens oder eines Projektgutachtens (§ 108c Abs. 8 EStG 1988 sowie § 118a BAO in Verbindung mit §§ 4 und 5 der Forschungsprämienverordnung, BGBl. II Nr. 515/2012) bei der Österreichischen Forschungsförderungsgesellschaft mbH (im Folgenden „FFG“) hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. Die FFG hat ein derartiges Gutachten im Verfahren FinanzOnline der zuständigen Abgabenbehörde zu übermitteln. Das Gutachten ist zur elektronischen Akteneinsicht (§ 90a BAO) zur Verfügung zu stellen. § 2 ist nicht anzuwenden.
 (9) Die elektronische Übermittlung der Meldung gemäß § 4 Abs. 1 des Gemeinsamer Meldestandard-Gesetzes, BGBl. I Nr. 116/2015 in der Fassung des Bundesgesetzes, BGBl. I Nr. 163/2015, hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden. Die Übermittlung der Meldung ist nur zulässig im Weg der Datenstromübermittlung und im Weg eines Webservices.
+(10) Die elektronische Übermittlung der Kapitalertragsteuer-Anmeldung gemäß § 96 Abs. 3 EStG 1988 hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden.
+(11) Die elektronische Übermittlung des länderbezogenen Berichts gemäß § 8 Abs. 1 des Verrechnungspreisdokumentationsgesetzes, BGBl. I Nr. 77/2016, geändert durch das Bundesgesetz, BGBl. I Nr. 117/2016, hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden. Die Übermittlung des Berichts ist nur zulässig im Weg der Datenstromübermittlung und im Weg eines Webservices.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40086047","since":"2006-12-28"} -->
