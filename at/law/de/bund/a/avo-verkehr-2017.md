@@ -224,3 +224,9 @@ language_status: "official"
 **Übergangs- und Schlussbestimmungen**
 **Außerkrafttreten**
 § 17. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Verkehr, Innovation und Technologie über die Berücksichtigung der Erfordernisse des Arbeitnehmerschutzes und über den Nachweis der Einhaltung in Genehmigungsverfahren des Verkehrswesens (Arbeitnehmerschutzverordnung Verkehr – AVO Verkehr), BGBl. II Nr. 422/2006, zuletzt geändert durch BGBl. II Nr. 302/2011, außer Kraft.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40198867","since":"2017-11-09","amended_by":"BGBl. II Nr. 307/2017"} -->
+
+**Inkrafttreten**
+§ 22. (1) Der Titel der Verordnung, das Inhaltsverzeichnis sowie die § 1 Abs. 3 und Abs. 5, § 11 Abs. 5, § 12 Abs. 5 sowie der 6. und 7. Teil in der Fassung BGBl. II Nr. 307/2017 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
