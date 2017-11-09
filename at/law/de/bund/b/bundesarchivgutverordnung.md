@@ -94,7 +94,7 @@ language_status: "official"
 § 8. Diese Verordnung tritt mit 1. Oktober 2002 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40035906","since":"2002-10-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40198844","since":"2017-11-09","amended_by":"BGBl. II Nr. 305/2017"} -->
 
 **Anlage**
 **zu § 2 Abs. 1**
@@ -114,4 +114,5 @@ language_status: "official"
 - 14. Schriftgut der Zentralstellen betreffend die grundsätzlichen Belange der Budgeterstellung, des Budgetvollzugs und des Finanzausgleichs;
 - 15. Schriftgut der Zentralstellen über Maßnahmen der Ausgliederung von Einrichtungen, die der Kontrolle des Rechnungshofes unterliegen oder unterlagen;
 - 16. Schriftgut zu Restitutions- und Entschädigungsangelegenheiten (insbesondere das der Historikerkommission und Provenienzenforschungskommission);
-- 17. Schriftgut des Ergänzungswesens des Bundesministeriums für Landesverteidigung.
+- 17. Schriftgut des Ergänzungswesens des Bundesministeriums für Landesverteidigung;
+- 18. Digital übermitteltes Schriftgut im Rahmen der Pilotphase des Digitalen Langzeitarchives.
