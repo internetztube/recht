@@ -815,13 +815,14 @@ Während der Übergangszeiträume gemäß lit. a bis c haben die Sicherungseinri
 § 60. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 16 der Bundesminister für Justiz, hinsichtlich des § 20 Abs. 5 der Bundesminister für Justiz gemeinsam mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40195182","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 61","id":"NOR40198681","since":"2017-11-11","amended_by":"BGBl. I Nr. 149/2017"} -->
 
 **Inkrafttreten**
 § 61. (1) § 1 Abs. 2 und § 59 Z 2 treten mit 1. Jänner 2018 in Kraft. § 1 Abs. 3, § 28 Abs. 1 Z 6, § 30 und § 34 Z 11 treten mit 1. Jänner 2019 in Kraft.
 (2) § 30 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2015 tritt mit 1. Jänner 2018 in Kraft. § 31 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2015 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. Auf Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, ist § 31 Abs. 5 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 159/2015 anzuwenden.
 (3) Das Inhaltsverzeichnis hinsichtlich der § 34a, § 59 und § 59a, sowie § 10 Abs. 1 Z 3 und 6, § 11 Abs. 2 Z 1, § 14 Abs. 3 erster Satz, § 34a samt Überschrift, § 46 Abs. 1 vierter Satz und § 58 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft. § 56 und § 59a in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 sind auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen.
 (4) § 7 Abs. 2 Z 1, § 44 Z 2, 3 und 5, § 45 Abs. 4 Z 5, § 47 Abs. 2 Z 5 lit. a, c, d, e, Z 7, 8 und 9, § 47 Abs. 2 Z 10, § 48 Abs. 3, § 55 und § 59 Z 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft. § 42 samt Überschrift tritt mit Ablauf des 2. Jänner 2018 außer Kraft.
+(5) § 6 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2017 tritt mit 3. Jänner 2018 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195172","since":"2017-07-27"} -->
