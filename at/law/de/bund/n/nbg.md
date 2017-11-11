@@ -13,17 +13,12 @@ language_status: "official"
 # Nationalbankgesetz 1984
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40178096","since":"2015-12-29"} -->
+<!-- {"label":"Art. 1","id":"NOR40198720","since":"2017-11-11"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 159/2015, zu § 44c, BGBl. Nr. 50/1984)**
-Dieses Bundesgesetz dient dem Wirksamwerden
-- 1. der Verordnung (EU) Nr. 806/2014 zur Festlegung einheitlicher Vorschriften und eines einheitlichen Verfahrens für die Abwicklung von Kreditinstituten und bestimmten Wertpapierfirmen im Rahmen eines einheitlichen Abwicklungsmechanismus und eines einheitlichen Abwicklungsfonds sowie zur Änderung der Verordnung (EU) 1093/2010, ABl. Nr. L 225 vom 30.07.2014, S. 1,
-- 2. der Durchführungsverordnung (EU) 2015/81 des Rates vom 19. Dezember 2014 zur Festlegung einheitlicher Modalitäten für die Anwendung der Verordnung (EU) Nr. 806/2014 des Europäischen Parlaments und des Rates im Hinblick auf im Voraus erhobene Beiträge zum einheitlichen Abwicklungsfonds, ABl. Nr. L 15 vom 22.01.2015, S. 8,
-- 3. der Delegierten Verordnung (EU) 2015/63 der Kommission vom 21. Oktober 2014 zur Ergänzung der Richtlinie 2014/59/EU im Hinblick auf im Voraus erhobene Beiträge zu Abwicklungsfinanzierungsmechanismen, ABl. Nr. L 11 vom 17.01.2015, S. 44,
-- 4. und des Übereinkommens über die Übertragung von Beiträgen auf den Einheitlichen Abwicklungsfonds und über die gemeinsame Nutzung dieser Beiträge,
-- 5. und der teilweisen Umsetzung der Richtlinie 2014/17/EU über Wohnimmobilienkreditverträge für Verbraucher und zur Änderung der Richtlinien 2008/48/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010, ABl. Nr. L 60 vom 28.02.2014 S. 34, zuletzt berichtigt durch ABl. Nr. L 246 vom 23.09.2015 S. 11, hinsichtlich der aufsichtsrechtlichen Vorschriften für Kreditinstitute.
+**(Anm.: aus BGBl. I Nr. 150/2017, zu den §§ 38, 44b und 44d, BGBl. Nr. 50/1984)**
+Mit diesem Bundesgesetz werden die erforderlichen Voraussetzungen zur Anwendung der Verordnung (EU) 2016/867 über die Erhebung granularer Kreditdaten und Kreditrisikodaten (EZB/2016/13), ABl. Nr. L 144 vom 01.06.2016 S. 44, geschaffen.
 
 ## Art. 1 § 1
 <!-- {"label":"Art. 1 § 1","id":"NOR40130219","since":"2011-08-01","amended_by":"BGBl. I Nr. 50/2011"} -->
@@ -612,7 +607,7 @@ Die Echtheitsprüfung der Euro-Banknoten hat gemäß Art. 6 Abs. 1 der Verordnun
 Die Bestimmung gelangt erstmalig für das Geschäftsjahr 2013 zur Anwendung.
 
 ## Art. 16 § 89
-<!-- {"label":"Art. 16 § 89","id":"NOR40171496","since":"2015-06-19","amended_by":"BGBl. I Nr. 68/2015"} -->
+<!-- {"label":"Art. 16 § 89","id":"NOR40198719","since":"2017-11-11","amended_by":"BGBl. I Nr. 150/2017"} -->
 
 **Inkrafttretensbestimmung**
 § 89. (1) § 67 Abs. 1 und 3, § 69 Abs. 1 Z 1, Abs. 3 und 4, die Überschrift vor § 88 und § 88 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 treten am 1. Jänner 1998 in Kraft. § 69 Abs. 1 Z 1, Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 sind erstmals auf den Jahresabschluß über das Geschäftsjahr 1997 anzuwenden.
@@ -625,3 +620,4 @@ Die Bestimmung gelangt erstmalig für das Geschäftsjahr 2013 zur Anwendung.
 (8) § 7 Abs. 1 und 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2013 treten mit 1. Jänner 2014 in Kraft.
 (9) § 38 Abs. 4 und § 44c in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 (10) § 67 Abs. 3 und § 68 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft.
+(11) § 38 Abs. 5 und 6 mit der Fassung des Bundesgesetzes BGBl. I Nr. 150/2017 treten mit 3. Jänner 2018 in Kraft. § 44b Abs. 2 und § 44d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2017 treten mit 1. September 2018 in Kraft.
