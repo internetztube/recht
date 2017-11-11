@@ -562,7 +562,7 @@ nicht übersteigen.
 (4) Aus berücksichtigungswürdigen Gründen kann die Rückzahlung gestundet werden. Von der Hereinbringung rückforderbarer Leistungen kann Abstand genommen werden, wenn die Hereinbringung eine besondere Härte bedeuten würde oder mit Kosten und Weiterungen verbunden wäre, die in keinem Verhältnis zum Rückforderungsbetrag stehen würden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40125529","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 37","id":"NOR40198587","since":"2017-11-11","amended_by":"BGBl. I Nr. 151/2017"} -->
 
 **Auswirkung künftiger Änderungen pensionsrechtlicher Bestimmungen, des Gehaltes und der ruhegenussfähigen Zulagen**
 § 37. (1) Änderungen dieses Bundesgesetzes, durch die weder die Höhe der Leistungen nach diesem Bundesgesetz geändert wird noch die Anspruchsvoraussetzungen auf diese Leistungen geändert werden, gelten auch für Personen, die zum Zeitpunkt ihres In-Kraft-Tretens Anspruch auf monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz haben. Änderungen von Bemessungsvorschriften oder von Anspruchsvoraussetzungen auf Leistungen gelten für Personen, die zum Zeitpunkt ihres In-Kraft-Tretens Anspruch auf Leistungen nach diesem Bundesgesetz haben, nur dann, wenn dies ausdrücklich bestimmt ist.
@@ -571,6 +571,7 @@ nicht übersteigen.
 - 2. sie von Ruhegenüssen abgeleitet werden, auf die vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat.
 Die erstmalige Anpassung eines Ruhebezuges ist abweichend vom ersten Satz erst mit Wirksamkeit ab 1. Jänner des dem Beginn des Anspruches auf den Ruhebezug zweitfolgenden Kalenderjahres vorzunehmen.
 (3) Die in § 634 Abs. 12 ASVG für das Kalenderjahr 2010 festgelegte Vorgangsweise bei der Pensionsanpassung ist bei vor dem 1. Jänner 1955 geborenen Beamten, die sich am 31. Dezember 2006 im Dienststand befunden haben, bei den ersten drei Anpassungen ihrer Ruhebezüge oder der von diesen abgeleiteten Versorgungsbezüge anzuwenden, sofern für das jeweilige Kalenderjahr keine von § 108h Abs. 1 ASVG abweichende Regelung gilt.
+(4) Die in § 711 ASVG für das Kalenderjahr 2018 festgelegte Vorgangsweise bei der Pensionsanpassung ist sinngemäß mit der Maßgabe anzuwenden, dass das Gesamtpensionseinkommen einer Person auch die Summe aller im Dezember 2017 nach diesem Bundesgesetz und nach dem Bundestheaterpensionsgesetz, BGBl. Nr. 159/1958, gebührenden und der Pensionsanpassung zum 1. Jänner 2018 unterliegenden Ruhe- und Versorgungsbezüge umfasst. Bei einer Erhöhung nach § 711 Abs. 1 Z 2 ASVG ist der gesamte Erhöhungsbetrag dem Ruhe- oder Versorgungsgenuss zuzurechnen.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR40089202","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
@@ -987,7 +988,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 § 59. Die im § 56 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40189104","since":"2017-01-18","amended_by":"BGBl. I Nr. 13/2017"} -->
+<!-- {"label":"§ 60","id":"NOR40198588","since":"2017-11-11","amended_by":"BGBl. I Nr. 151/2017"} -->
 
 **Übergangsbestimmungen**
 § 60. (1) Die §§ 55 bis 59 und die Abs. 2 und 3 sind nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
@@ -1003,7 +1004,7 @@ der Vollpension nicht überschreiten.
 (6) Folgende Bestimmungen sind auch auf Personen anzuwenden, die zum Zeitpunkt des In-Kraft-Tretens der jeweiligen Änderung Anspruch auf monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz hatten:
 - 1. § 16 Abs. 3 und 4 in der Fassung des Art. 9 Z 4 des Bundesgesetzes BGBl. I Nr. 130/2003,
 - 2. die §§ 14b und 14c in der Fassung des Art. 2 Z 2 des Bundesgesetzes BGBl. I Nr. 134/2004 und
-- 3. § 37 Abs. 2 und 3 in der jeweils geltenden Fassung,
+- 3. § 37 Abs. 2 bis 4 in der jeweils geltenden Fassung,
 - 4. § 14b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2009.
 (7) Die Aufhebung des § 38 Abs. 1 Z 3 durch Art. 9 Z 5 des Bundesgesetzes BGBl. I Nr. 71/2003 gilt für Todesfälle ab 1. Jänner 2004.
 (8) Die Aufhebung des § 37a gilt auch für Personen, die am 31. Dezember 2004 Anspruch auf monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz hatten.
