@@ -299,7 +299,7 @@ des sich nach § 5a Abs. 2 ergebenden Betrages für je 5,7 Tage der gemäß § 7
 § 10a. Die Bestimmungen über den Beitrag gemäß § 13a und § 91 Abs. 5 und 6 des Pensionsgesetzes 1965, BGBl. Nr. 340, sind auf die nach diesem Bundesgesetz gebührenden monatlich wiederkehrenden Leistungen anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40189103","since":"2017-01-18","amended_by":"BGBl. I Nr. 13/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40198586","since":"2017-11-11","amended_by":"BGBl. I Nr. 151/2017"} -->
 
 **Anpassung der Ruhe(Versorgungs)genüsse**
 § 11. (1) Die nach diesem Bundesgesetz gebührenden Ruhe- und Versorgungsbezüge sind zum selben Zeitpunkt und im selben Ausmaß wie die Pensionen in der gesetzlichen Pensionsversicherung anzupassen, wenn auf sie bereits
@@ -309,6 +309,7 @@ Die erstmalige Anpassung eines Ruhebezuges ist abweichend vom ersten Satz erst m
 (2) Die in § 634 Abs. 12 ASVG für das Kalenderjahr 2010 festgelegte Vorgangsweise bei der Pensionsanpassung ist bei vor dem 1. Jänner 1955 geborenen Bundestheaterbediensteten, die sich am 31. Dezember 2006 im Dienststand befunden haben, bei den ersten drei Anpassungen ihres Ruhebezuges oder der von diesem abgeleiteten Versorgungsbezüge anzuwenden, sofern für das jeweilige Kalenderjahr keine von § 108h Abs. 1 ASVG abweichende Regelung gilt.
 (3) § 667 ASVG ist sinngemäß anzuwenden.
 (4) § 700a ASVG ist sinngemäß mit der Maßgabe anzuwenden, dass die Einmalzahlung zum 30. Dezember 2016 zur höchsten monatlich wiederkehrenden Geldleistung nach diesem Bundesgesetz, auf die im Dezember 2016 Anspruch bestand, nachzuzahlen ist, sofern im Dezember 2016 kein Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung, aufgrund des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, oder des Bundesbahn-Pensionsgesetzes, BGBl. I Nr. 86/2001, besteht.
+(5) Die in § 711 ASVG für das Kalenderjahr 2018 festgelegte Vorgangsweise bei der Pensionsanpassung ist sinngemäß mit der Maßgabe anzuwenden, dass das Gesamtpensionseinkommen einer Person auch die Summe aller im Dezember 2017 nach diesem Bundesgesetz und nach dem Bundesbahn-Pensionsgesetz, BGBl. I Nr. 86/2001, gebührenden und der Pensionsanpassung zum 1. Jänner 2018 unterliegenden Ruhe- und Versorgungsbezüge umfasst. Bei einer Erhöhung nach § 711 Abs. 1 Z 2 ASVG ist der gesamte Erhöhungsbetrag dem Ruhe- oder Versorgungsgenuss zuzurechnen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12094449","since":"1977-01-01","amended_by":"BGBl. Nr. 688/1976"} -->
