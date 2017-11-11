@@ -2740,7 +2740,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40195278","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 200","id":"NOR40198694","since":"2017-11-11","amended_by":"BGBl. I Nr. 150/2017"} -->
 
 **Inkrafttreten**
 § 200. (1) Dieses Bundesgesetz tritt mit 1. September 2011 in Kraft.
@@ -2768,20 +2768,15 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 (20) § 190 Abs. 2 Z 13 und 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 tritt mit 13. Jänner 2017 in Kraft. § 190 Abs. 2 Z 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2016 tritt mit 13. Juli 2017 in Kraft.
 (21) § 10 Abs. 6, § 16 Abs. 4 Z 2, § 17c Abs. 1, § 36 Abs. 4, § 41 Abs. 3, § 157 Abs. 2 Z 3 und § 191 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft. § 11 Abs. 6 in der Fassung des Bundesgesetzes BGGl. I Nr. 118/2016 tritt mit 31. Dezember 2016 in Kraft. § 149 Abs. 2, § 196 Abs. 2 Z 12 und 15 treten mit Ablauf des 31. Dezember 2016 außer Kraft. § 71 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 ist auf Erwerbsvorgänge nach dem 31. Dezember 2016 anzuwenden.
 (22) § 164 Abs. 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 1. Jänner 2018 in Kraft. § 3 Abs. 2 Z 18, § 3 Abs. 2 Z 34, § 5 Abs. 2 Z 3, § 6 Abs. 2 Z 12 lit. a bis c, § 8 Abs. 2, § 10 Abs. 5, § 18 Abs. 1 Z 1, § 18 Abs. 1 Z 1 lit. c, § 18 Abs. 1 Z 2 und 3, § 18 Abs. 1 Z 3 lit. a, § 18 Abs. 2 Z 1 bis 3, § 18 Abs. 3, § 19 Abs. 3, § 42 Abs. 1 Z 2 und Z 3, § 42 Abs. 2 lit. b, § 46 Abs. 1, § 67 Abs. 2 Z 1, § 134 Abs. 4, § 145 Abs. 1 Z 9 und 10, § 145 Abs. 2 Z 3 lit. d, § 145 Abs. 4, § 147 Abs. 2, § 190 Abs. 2 Z 11, Abs. 3 Z 6 und Abs. 4 Z 6 und § 195 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft. § 190a Abs. 5 und § 193 Abs. 2 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
+(23) § 10 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2017 tritt mit 1. September 2018 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40195387","since":"2017-07-27"} -->
+<!-- {"label":"Art. 1","id":"NOR40198695","since":"2017-11-11"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 107/2017 zu den §§ 3, 5, 6, 8, 10, 18, 19, 42, 46, 67, 134, 145, 147, 164, 190, 190a, 193 und 195, BGBl. I Nr. 77/2011)**
-Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
-- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
-- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
-Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
-- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
-- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
-- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
+**(Anm.: aus BGBl. I Nr. 150/2017, zu § 10, BGBl. I Nr. 77/2011)**
+Mit diesem Bundesgesetz werden die erforderlichen Voraussetzungen zur Anwendung der Verordnung (EU) 2016/867 über die Erhebung granularer Kreditdaten und Kreditrisikodaten (EZB/2016/13), ABl. Nr. L 144 vom 01.06.2016 S. 44, geschaffen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40173485","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
