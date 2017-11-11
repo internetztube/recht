@@ -539,7 +539,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40195835","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 28","id":"NOR40198703","since":"2017-11-11","amended_by":"BGBl. I Nr. 149/2017"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -576,6 +576,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (33) § 2 Abs. 1 bis 3, § 22 Abs. 1, § 22b Abs. 1 und § 22c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft.
 (34) § 2 Abs. 3 Z 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2017 tritt mit dem auf die Kundmachung folgenden Tag in Kraft, § 22b Abs. 1 und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2017 treten mit 1. Jänner 2018 in Kraft.
 (35) § 2 Abs. 3 Z 1 und 2, § 19 Abs. 4 und 10, § 21 Abs. 2, § 22 Abs. 1, 5a, 6 bis 11, § 22a Z 1 lit. b und c, § 22a Z 2 lit. b, § 22b Abs. 1, § 22c Abs. 1 und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft. § 26a tritt mit Ablauf des 2. Jänner 2018 außer Kraft.
+(36) Die §§ 2 Abs. 6, 8 Abs. 1, 14 Abs. 1a und 1b, 16a samt Überschrift, 18 Abs. 1, 19 Abs. 1 und 5 bis 5d, 22 Abs. 2b, 2c, 3a und 12, 23 samt Überschrift sowie 26e in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2017 treten mit 3. Jänner 2018 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
