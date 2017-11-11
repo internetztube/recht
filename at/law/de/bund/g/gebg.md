@@ -541,7 +541,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40173439","since":"2016-01-09","amended_by":"BGBl. I Nr. 105/2015"} -->
+<!-- {"label":"§ 33","id":"NOR40205266","since":"2017-11-11","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost
@@ -562,9 +562,9 @@ Tarifpost 5
 - 1. im allgemeinen 1 v.H.;
 - 2. beim Jagdpachtvertrag 2 v.H.
 (2) Einmalige oder wiederkehrende Leistungen, die für die Überlassung des Gebrauches vereinbart werden, zählen auch dann zum Wert, wenn sie unter vertraglich bestimmten Voraussetzungen auf andere Leistungen angerechnet werden können.
-(3) Bei unbestimmter Vertragsdauer sind die wiederkehrenden Leistungen mit dem Dreifachen des Jahreswertes zu bewerten, bei bestimmter Vertragsdauer mit dem dieser Vertragsdauer entsprechend vervielfachten Jahreswert, höchstens jedoch dem Achtzehnfachen des Jahreswertes. Ist die Vertragsdauer bestimmt, aber der Vorbehalt des Rechtes einer früheren Aufkündigung gemacht, so bleibt dieser Vorbehalt für die Gebührenermittlung außer Betracht. Abweichend vom ersten Satz sind bei Bestandverträgen über Gebäude oder Gebäudeteile, die überwiegend Wohnzwecken dienen, einschließlich sonstiger selbständiger Räume und anderer Teile der Liegenschaft (wie Keller- und Dachbodenräume, Abstellplätze und Hausgärten, die typischerweise Wohnräumen zugeordnet sind) die wiederkehrenden Leistungen höchstens mit dem Dreifachen des Jahreswertes anzusetzen.
+(3) Bei unbestimmter Vertragsdauer sind die wiederkehrenden Leistungen mit dem Dreifachen des Jahreswertes zu bewerten, bei bestimmter Vertragsdauer mit dem dieser Vertragsdauer entsprechend vervielfachten Jahreswert, höchstens jedoch dem Achtzehnfachen des Jahreswertes. Ist die Vertragsdauer bestimmt, aber der Vorbehalt des Rechtes einer früheren Aufkündigung gemacht, so bleibt dieser Vorbehalt für die Gebührenermittlung außer Betracht.
 (4) Gebührenfrei sind
-- 1. Verträge über die Miete von Wohnräumen bis zu einer Dauer von drei Monaten. Wird ein Mietverhältnis über diesen Zeitraum hinaus fortgesetzt, so wird der Mietvertrag im Zeitpunkt der Fortsetzung gebührenpflichtig und gilt mangels anderer beurkundeter Parteienvereinbarung vertraglich als auf unbestimmte Zeit verlängert;
+- 1. Verträge über die Miete von Wohnräumen;
 - 2. Urheberrechtliche und leistungsschutzrechtliche Nutzungsverträge sowie Patent-, Marken- und Musterlizenzverträge;
 - 3. Bestandverträge, bei denen der für die Gebührenbemessung maßgebliche Wert 150 Euro nicht übersteigt;
 - 4. Aufforderungsschreiben, mit denen die Entrichtung eines Erhaltungsbeitrages gemäß § 45 MRG begehrt wird.
@@ -581,6 +581,7 @@ Tarifpost 7
 (2) Der Gebühr unterliegen nicht
 - 1. Bürgschaftserklärungen, die im Strafverfahren und überhaupt zur Sicherung allgemeiner Interessen außer dem öffentlichen Dienst oder einem Vertragsverhältnisse gegeben werden müssen.
 - 2. Bürgschaftserklärungen von Kreditinstituten an Körperschaften des öffentlichen Rechtes sowie an Eisenbahnunternehmungen, die dem öffentlichen Verkehre dienen.
+- 3. Bürgschaftserklärungen zu gemäß § 33 Tarifpost 5 Abs. 4 Z 1 befreiten Mietverträgen.
 (Anm.: Tarifpost 8 aufgehoben durch BGBl. I Nr. 111/2010)
 Tarifpost 9
 **Dienstbarkeiten**
