@@ -158,11 +158,16 @@ durchgeführt werden. Die Voraussetzungen für die Einbindung von Hilfspersonen 
 § 8. Es ist verboten, ein Tier, für das ein Weiterleben mit nicht behebbaren Qualen verbunden ist, zu einem anderen Zweck als zur unverzüglichen schmerzlosen Tötung weiterzugeben, zu veräußern oder zu erwerben. Der Erwerber hat ein solches Tier unverzüglich schmerzlos zu töten oder töten zu lassen.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40192430","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 8a","id":"NOR40198873","since":"2017-11-11","amended_by":"BGBl. I Nr. 148/2017"} -->
 
 **Verkaufsverbot von Tieren**
 § 8a. (1) Das Feilbieten und das Verkaufen von Tieren auf öffentlich zugänglichen Plätzen, soweit dies nicht im Rahmen einer Veranstaltung gemäß § 28 erfolgt, sowie das Feilbieten von Tieren im Umherziehen sind verboten.
-(2) Das öffentliche Feilhalten, Feil- oder Anbieten zum Kauf oder zur Abgabe (Inverkehrbringen) von Tieren ist nur im Rahmen einer gemäß § 31 Abs. 1 genehmigten Haltung oder durch Züchter, die gemäß § 31 Abs. 4 diese Tätigkeit gemeldet haben, sofern sie nicht auf Grund einer Verordnung von dieser Verpflichtung ausgenommen sind, gestattet. Dies gilt auch für derartige Aktivitäten im Internet. Ausgenommen davon ist die Vornahme solcher Tätigkeiten im Rahmen oder zum Zweck der Land- und Forstwirtschaft.
+(2) Das öffentliche Feilhalten, Feil- oder Anbieten zum Kauf oder zur Abgabe (Inverkehrbringen) von Tieren ist nur in folgenden Fällen gestattet:
+- 1. im Rahmen einer gemäß § 31 Abs. 1 genehmigten Haltung oder
+- 2. durch Züchter, die gemäß § 31 Abs. 4 diese Tätigkeit gemeldet haben, sofern sie nicht auf Grund einer Verordnung von dieser Verpflichtung ausgenommen sind, oder
+- 3. im Rahmen oder zum Zweck der Land- und Forstwirtschaft bzw. von in § 24 Abs. 1 Z 1 genannten Tieren oder
+- 4. die Suche von Interessenten für einzelne, individuell bestimmte Tiere mit einem Alter von mehr als sechs Monaten bzw. für Hunde und Katzen bei denen die bleibenden Eckzähne bereits ausgebildet sind, die nicht bei ihrem bisherigen Halter bleiben können oder dürfen, durch den Halter oder eine gemäß § 30 mit den Pflichten eines Halters betraute Person, Vereinigung oder Institution, wobei bei Hunden nachzuweisen ist, dass diese seit mindestens sechzehn Wochen in der Heimtierdatenbank gemeldet sind.
+Dies gilt auch für derartige Aktivitäten im Internet.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40055114","since":"2005-01-01"} -->
