@@ -566,6 +566,11 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 (2) Die Einmalzahlung ist im 1. Quartal 2017 auszuzahlen.
 (3) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
 
+## § 17l
+<!-- {"label":"§ 17l","id":"NOR40198273","since":"2017-11-14","amended_by":"BGBl. I Nr. 152/2017"} -->
+
+§ 17l. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung von Versorgungsleistungen und Beträgen für das Jahr 2018 mit dem Faktor 1,022 vorzunehmen.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40136932","since":"2012-04-01"} -->
 
