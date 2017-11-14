@@ -498,7 +498,7 @@ Die in Frage kommenden Datenarten sind:
 (3a) Die Datenanwendungen für die Besorgung der Aufgaben nach Abs. 3 haben Datenschutz und Datensicherheit zu gewährleisten. Insbesondere sind bei der Verwendung der Daten dem Stand der Technik entsprechende Datensicherungsmaßnahmen gemäß § 14 des Datenschutzgesetzes 2000 zu treffen. Die getroffenen Datensicherheitsmaßnahmen sind zu dokumentieren.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40190450","since":"2017-01-18","amended_by":"BGBl. I Nr. 18/2017"} -->
+<!-- {"label":"§ 54","id":"NOR40198312","since":"2017-11-14","amended_by":"BGBl. I Nr. 155/2017"} -->
 
 **Inkrafttreten**
 § 54. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft.
@@ -523,6 +523,8 @@ Die in Frage kommenden Datenarten sind:
 (17) Abschnitt Va samt Überschrift tritt mit 1. Jänner 2015 in Kraft.
 (18) § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015 tritt mit 1. Juli 2015 in Kraft.
 (19) § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2017 tritt mit 1. Jänner 2017 in Kraft.
+(20) § 8 Abs. 2 Z 4, § 13c samt Überschrift, Abschnitt IIc, § 39a und § 53 Abs. 4 in der Fassung des Bundesgesetzes BGBI. I Nr. 155/2017 (Anm.: richtig: BGBl. I Nr. 155/2017) treten mit 01. Jänner 2018 in Kraft. § 13 samt Überschrift tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
+(21) Organisatorische und personelle Maßnahmen im Zusammenhang mit der Neuorganisation des Monitoringausschusses können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an durchgeführt werden.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40157310","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
