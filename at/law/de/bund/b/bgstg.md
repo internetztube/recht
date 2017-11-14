@@ -172,7 +172,7 @@ language_status: "official"
 § 18. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40151320","since":"2013-06-21","amended_by":"BGBl. I Nr. 107/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40198298","since":"2017-11-14","amended_by":"BGBl. I Nr. 155/2017"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 19. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -192,13 +192,14 @@ language_status: "official"
 (8) Wird ein Bauwerk, eine Verkehrsanlage, eine Verkehrseinrichtung oder ein Schienenfahrzeug auf Grund einer nach dem In-Kraft-Treten dieses Bundesgesetzes erteilten Bewilligung generalsaniert, sind die Bestimmungen dieses Bundesgesetzes hinsichtlich baulicher Barrieren bzw. Barrieren betreffend Verkehrsanlagen, Verkehrseinrichtungen oder Schienenfahrzeuge ab dem Zeitpunkt des Abschlusses der Generalsanierung anzuwenden.
 (9) Wird ein Bauwerk auf Grund einer nach dem In-Kraft-Treten dieses Bundesgesetzes erteilten Baubewilligung unter Inanspruchnahme von Förderungen aus öffentlichen Mitteln umgebaut, sind die Bestimmungen dieses Bundesgesetzes hinsichtlich baulicher Barrieren auf die umgebauten Teile des Bauwerks ab 1. Jänner 2008 anzuwenden.
 (10) Betreiber von Verkehrseinrichtungen, Verkehrsanlagen oder öffentlichen Verkehrsmitteln sind verpflichtet, bis zum 31. Dezember 2006 nach Anhörung der Österreichischen Arbeitsgemeinschaft für Rehabilitation einen Plan zum Abbau von Barrieren für die von ihnen genutzten Einrichtungen, Anlagen und öffentlichen Verkehrsmittel zu erstellen und die etappenweise Umsetzung vorzusehen (Etappenplan Verkehr).
+(11) § 9 Abs. 2 und § 13 treten mit 01. Jänner 2018 in Kraft.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40151321","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
+<!-- {"label":"§ 20","id":"NOR40198299","since":"2017-11-14","amended_by":"BGBl. I Nr. 155/2017"} -->
 
 **Vollziehung**
 § 20. Mit der Vollziehung dieses Bundesgesetzes sind betraut
 - 1. hinsichtlich des § 8 Abs. 1 bis 3 und des § 10 Abs. 1 die Bundesregierung,
 - 2. hinsichtlich des § 17 die Bundeskanzlerin bzw. der Bundeskanzler,
 - 3. im Übrigen die Bundesministerin bzw. der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz,
-- 4. hinsichtlich des § 13 Abs. 3 die Bundesministerin bzw. der Bundesminister für Justiz.
+- 4. hinsichtlich des § 13 Abs. 2 die Bundesministerin bzw. der Bundesminister für Justiz.
