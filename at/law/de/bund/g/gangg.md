@@ -324,7 +324,7 @@ ihren vorzeitigen Austritt aus dem Arbeitsverhältnis erklären. Bei Inanspruchn
 (2) Die §§ 22 und 22a sind auf Dienstverhältnisse, deren vertraglich vereinbarter Beginn nach dem 31. Dezember 2002 liegt, nicht mehr anzuwenden, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, etwas anderes angeordnet wird. Sie sind jedoch weiterhin auf Dienstverhältnisse anzuwenden, deren vertraglich vereinbarter Beginn vor dem 1. Jänner 2003 oder dem durch Verordnung festgelegten Zeitpunkt liegt. Soweit eine Vereinbarung gemäß § 47 Abs. 1 und 3 BMVG erfolgt, sind diese Bestimmungen bis zum In-Kraft-Treten dieser Vereinbarung anzuwenden. § 16 Abs. 2 in der Fassung dieses Bundesgesetzes ist auf Dienstverhältnisse anzuwenden, die nach dem 30. Juni 2002 abgeschlossen werden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40177173","since":"2015-12-29","amended_by":"BGBl. I Nr. 152/2015"} -->
+<!-- {"label":"§ 42","id":"NOR40198613","since":"2017-11-14","amended_by":"BGBl. I Nr. 153/2017"} -->
 
 **Wirksamkeit des Gesetzes.**
 § 42. (1) Dieses Gesetz tritt am 1. November 1923 in Kraft. An diesem Tag erlischt die Wirksamkeit des Gesetzes vom 13. Jänner 1914, R. G. Bl. Nr. 9, über den Dienstvertrag der in land- und forstwirtschaftlichen Betrieben zu Diensten höherer Art angestellten Personen (Güterbeamtengesetz).
@@ -339,6 +339,9 @@ ihren vorzeitigen Austritt aus dem Arbeitsverhältnis erklären. Bei Inanspruchn
 (10) § 22a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2004 tritt mit 1. Jänner 2005 in Kraft.
 (11) Die §§ 30 Abs. 4 und 31 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
 (12) § 22a Abs. 1 Z 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2015 tritt mit 1. Jänner 2016 in Kraft.
+(13) § 8 Abs. 1 bis 2a und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017, treten mit 1. Juli 2018 in Kraft und sind auf Dienstverhinderungen anzuwenden, die in nach dem 30. Juni 2018 begonnenen Arbeitsjahren eingetreten sind. Für zu diesem Zeitpunkt laufende Dienstverhinderungen gilt § 8 Abs. 1 bis 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017 ab Beginn dieses Arbeitsjahres.
+(14) § 9 Abs. 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 153/2017, tritt mit 1. Juli 2018 in Kraft und ist auf einvernehmliche Beendigungen von Dienstverhältnissen während einer Dienstverhinderung gemäß § 8 Abs. 1 bis 2a oder im Hinblick auf eine Dienstverhinderung gemäß § 8 Abs. 1 bis 2a anzuwenden, die eine Auflösung des Dienstverhältnisses nach dem 30. Juni 2018 bewirken.
+(15) § 17 Abs. 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 153/2017, tritt mit 1. Jänner 2018 in Kraft und ist auf Beendigungen anzuwenden, die nach dem 31. Dezember 2017 ausgesprochen werden.
 _________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
