@@ -399,12 +399,13 @@ begeht eine Verwaltungsübertretung und ist von der FMA in den Fällen nach den 
 betraut.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40189951","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 36","id":"NOR40198294","since":"2017-11-14","amended_by":"BGBl. I Nr. 158/2017"} -->
 
 **Inkrafttreten**
 § 36. (1) Die §§ 6 und 8 bis 13 treten neun Monate nach dem Inkrafttreten des delegierten Rechtsaktes in Kraft, den die Europäische Kommission gemäß Art. 3 Abs. 4 der Richtlinie 2014/92/EU zu erlassen hat.
 (2) Im Übrigen tritt dieses Bundesgesetz mit 18. September 2016 in Kraft.
 (3) § 23 Abs. 6 und 7 sowie § 24 Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft.
+(4) Die §§ 4 Abs. 2 und 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2017 und die Änderung im Inhaltsverzeichnis treten mit 13. Jänner 2018 in Kraft.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40181613","since":"2016-09-18"} -->
