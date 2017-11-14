@@ -394,7 +394,8 @@ language_status: "official"
 § 46. Soweit in dieser Verordnung Aufgaben und Befugnisse der Kammern für Arbeiter und Angestellte (Arbeiterkammern) geregelt werden, kommen diese hinsichtlich der Betriebsrats(Zentralbetriebsrats)fonds in land- und forstwirtschaftlichen Betrieben des Bundes, der Länder, der Gemeindeverbände oder der Gemeinden (§ 33 Abs. 2 Z 1 ArbVG, BGBl. Nr. 22/1974, idF BGBl. Nr. 502/1993) der jeweils zuständigen gesetzlichen Interessenvertretung der Arbeitnehmer in der Land- und Forstwirtschaft zu.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40138942","since":"2012-04-27","amended_by":"BGBl. II Nr. 142/2012"} -->
+<!-- {"label":"§ 47","id":"NOR40198926","since":"2017-11-14","amended_by":"BGBl. II Nr. 312/2017"} -->
 
 § 47. (1) § 1 Abs. 1 und 3 Z 1 und § 38 Abs. 1 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 690/1990 treten mit 1. Dezember 1990 in Kraft.
 (2) § 1 Abs. 2 und 4, § 8 Abs. 6, § 10 Abs. 3, § 12 Abs. 2, § 13 Abs. 1, § 25 Abs. 2 und § 27 Abs. 4 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 142/2012 treten mit 1. Mai 2012 in Kraft.
+(3) § 26 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 312/2017 tritt mit 1. Jänner 2018 in Kraft.
