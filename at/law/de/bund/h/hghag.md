@@ -244,7 +244,7 @@ Das Entgelt der Dienstnehmer darf aus Anlaß der gemäß den vorstehenden Z 1 od
 (2) Das Bundesgesetz vom 26. Februar 1920, StGBl. Nr. 101, über den Dienstvertrag der Hausgehilfen (Hausgehilfengesetz) in der geltenden Fassung wird außer Kraft gesetzt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40033109","since":"2002-07-11","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 27","id":"NOR40198659","since":"2017-11-14","amended_by":"BGBl. I Nr. 153/2017"} -->
 
 **Inkraftsetzung und Vollziehung.**
 § 27. (1) Dieses Bundesgesetz tritt am 1. September 1962 in Kraft.
@@ -258,6 +258,8 @@ Das Entgelt der Dienstnehmer darf aus Anlaß der gemäß den vorstehenden Z 1 od
 (9) § 16 Abs. 1 und Abs. 3 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Jänner 2001 in Kraft.
 (10) § 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (11) § 25 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Juli 2002 in Kraft.
+(12) § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017 tritt mit 1. Juli 2018 in Kraft und ist auf Dienstverhinderungen anzuwenden, die in nach dem 30. Juni 2018 begonnenen Dienstjahren eingetreten sind. Für zu diesem Zeitpunkt laufende Dienstverhinderungen gilt § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017 ab Beginn dieses Arbeitsjahres.
+(13) § 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017, tritt mit 1. Juli 2018 in Kraft und ist auf einvernehmliche Beendigungen von Dienstverhältnissen während einer Dienstverhinderung oder im Hinblick auf eine Dienstverhinderung anzuwenden, die eine Auflösung des Dienstverhältnisses nach dem 30. Juni 2018 bewirken.
 _______________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
