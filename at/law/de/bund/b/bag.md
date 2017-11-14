@@ -1052,7 +1052,7 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 - 4. Dem Bundes-Berufsausbildungsbeirat gemäß § 31 gehören zwei vom Bundesminister für Gesundheit zu bestellende Mitglieder mit beratender Stimme an.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40149994","since":"2013-07-17","amended_by":"BGBl. I Nr. 129/2013"} -->
+<!-- {"label":"§ 36","id":"NOR40198280","since":"2017-11-14","amended_by":"BGBl. I Nr. 154/2017"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt hinsichtlich seiner Stammfassung, BGBl. Nr. 142/1969, und der Fassungen durch die Novellen durch die Bundesgesetze BGBl. Nr. 22/1974 (§ 162 Abs. 1 Z 5), 399/1974 (Art. IV), 475/1974, 232/1978, 381/1986, 536/1986 (Art. VII), 617/1987 (Art. I), 23/1993, 256/1993 (Art. 17), BGBl. I Nr. 67/1997 und BGBl. I Nr. 100/1998 zu den sich aus diesen Bundesgesetzen ergebenden Zeitpunkten in Kraft. § 8b, § 13 Abs. 2 lit. j und Abs. 6, § 15 Abs. 1 und 2, § 18 Abs. 1, § 27 Abs. 4 und § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2000 treten mit 1. September 2000 in Kraft. § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft. § 2 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2002 tritt mit dem auf die Kundmachung dieses Gesetzes folgenden Monatsersten in Kraft.
@@ -1066,6 +1066,8 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 (9) § 34 Abs. 3 Z 1 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Juli 2012 in Kraft; gleichzeitig tritt § 34 Abs. 3 Z 2 außer Kraft.
 (9) § 3 Abs. 3 (Anm.: richtig: § 3a Abs. 3), § 4 Abs. 6, § 8 Abs. 13 und 14, § 19 Abs. 6, 8 und 10, § 20 Abs. 6, § 23 Abs. 5 sowie § 29 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2013 treten mit 1. Jänner 2014 in Kraft.
 (10) § 30b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2013 tritt mit 1. September 2013 in Kraft.
+(11) § 17a Abs. 1 in der Fassung des Bundesgesetzes BGBI. I Nr. 153/2017 (Anm.: richtig: BGBl. I Nr. 153/2017) tritt mit 1. Juli 2018 in Kraft und ist auf Arbeitsverhinderungen anzuwenden, die in nach dem 30. Juni 2018 begonnenen Lehrjahren eingetreten sind.
+(11) § 9 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017 tritt mit 1. Jänner 2018 in Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160797","since":"1978-08-01"} -->
