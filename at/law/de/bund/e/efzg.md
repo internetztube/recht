@@ -43,7 +43,7 @@ sofern auf diese Arbeitsverhältnisse gesetzliche oder dienst- und besoldungsrec
 in der jeweils geltenden Fassung, unterliegt, sofern die Artikel II, III und IV nicht anderes bestimmen.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40009473","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40198614","since":"2017-11-14","amended_by":"BGBl. I Nr. 153/2017"} -->
 
 **Anspruch auf Entgeltfortzahlung**
 § 2. (1) Ist ein Arbeitnehmer nach Antritt des Dienstes durch Krankheit (Unglücksfall) an der Leistung seiner Arbeit verhindert, ohne dass er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er seinen Anspruch auf das Entgelt bis zur Dauer von sechs Wochen. Der Anspruch auf das Entgelt erhöht sich auf die Dauer von acht Wochen, wenn das Arbeitsverhältnis fünf Jahre, von zehn Wochen, wenn es 15 Jahre und von zwölf Wochen, wenn es 25 Jahre ununterbrochen gedauert hat. Durch jeweils weitere vier Wochen behält der Arbeitnehmer den Anspruch auf das halbe Entgelt.
@@ -60,7 +60,7 @@ in der jeweils geltenden Fassung, unterliegt, sofern die Artikel II, III und IV 
 (7) Die Leistungen für die in Abs. 2 genannten Aufenthalte gelten auch dann als auf Rechnung einer in Abs. 2 genannten Stelle erbracht, wenn hiezu ein Kostenzuschuß mindestens in der halben Höhe der gemäß § 45 Abs. 1 des ASVG geltenden Höchstbeitragsgrundlage für jeden Tag des Aufenthaltes gewährt wird.
 (8) Durch Kollektivvertrag oder durch Betriebsvereinbarung im Sinne des § 97 Abs. 1 Z. 21 Arbeitsverfassungsgesetz (ArbVG) kann vereinbart werden, daß sich der Anspruch auf Entgeltfortzahlung nicht nach dem Arbeitsjahr, sondern nach dem Kalenderjahr richtet. Solche Vereinbarungen können vorsehen, daß
 - a) Arbeitnehmer, die während des Kalenderjahres eintreten, Anspruch auf Entgeltfortzahlung nur bis zur Hälfte der in Abs. 1 und 5 genannten Dauer haben, sofern die Dauer des Arbeitsverhältnisses im Kalenderjahr des Eintritts weniger als sechs Monate beträgt;
-- b) der jeweils höhere Anspruch nach Abs. 1 letzter Satz und Abs. 5 zweiter Satz erstmals in jenem Kalenderjahr gebührt, in das der überwiegende Teil des Arbeitsjahres fällt;
+- b) der jeweils höhere Anspruch nach Abs. 1 zweiter Satz und Abs. 5 zweiter Satz erstmals in jenem Kalenderjahr gebührt, in das der überwiegende Teil des Arbeitsjahres fällt;
 - c) die Ansprüche der im Zeitpunkt der Umstellung im Betrieb beschäftigten Arbeitnehmer für den Umstellungszeitraum (Beginn des Arbeitsjahres bis Ende des folgenden Kalenderjahres) gesondert berechnet werden. Jedenfalls muß für den Umstellungszeitraum dem Arbeitnehmer ein voller Anspruch und ein zusätzlicher aliquoter Anspruch entsprechend der Dauer des Arbeitsjahres im Kalenderjahr vor der Umstellung abzüglich jener Zeiten für die bereits Entgeltfortzahlung wegen Arbeitsverhinderung wegen Krankheit (Unglücksfall) gewährt wurde, zustehen.
 
 ## Art. 1 § 3
@@ -244,7 +244,7 @@ Das Vermögen des Fonds ist getrennt vom sonstigen Vermögen zu verwalten. Der M
 (9) Nach Übertragung des gesamten Finanzvermögens sind der Erstattungsfonds beim Hauptverband sowie die Erstattungsausschüsse aufzulösen.
 
 ## Art. 1 § 20
-<!-- {"label":"Art. 1 § 20","id":"NOR40123064","since":"2010-12-15","amended_by":"BGBl. I Nr. 100/2010"} -->
+<!-- {"label":"Art. 1 § 20","id":"NOR40198616","since":"2017-11-14","amended_by":"BGBl. I Nr. 153/2017"} -->
 
 **Inkrafttreten**
 § 20. (1) § 8 Abs. 7 und § 19 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -256,6 +256,8 @@ Das Vermögen des Fonds ist getrennt vom sonstigen Vermögen zu verwalten. Der M
 (7) § 2 Abs. 1 und 3a und § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 treten mit 1. Jänner 2001 in Kraft und sind auf Arbeitsverhinderungen anzuwenden, die in nach dem 31. Dezember 2000 begonnenen Arbeitsjahren eingetreten sind. Die verlängerte Anspruchsdauer nach § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 bewirkt keine Verlängerung einer in Kollektivverträgen, Betriebsvereinbarungen oder Arbeitsverträgen vorgesehenen längeren Anspruchsdauer. Sehen Kollektivverträge, Betriebsvereinbarungen oder Arbeitsverträge einen zusätzlichen Anspruch im Anschluss an den Anspruch nach § 2 Abs. 1 vor, wird die Gesamtdauer der Ansprüche nicht verlängert.
 (8) § 19a Abs. 5 bis 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2001 in Kraft.
 (9) § 1 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2010 tritt mit 1. Jänner 2011 in Kraft.
+(10) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017 tritt mit 1. Juli 2018 in Kraft und ist auf Arbeitsverhinderungen anzuwenden, die in nach dem 30. Juni 2018 begonnenen Arbeitsjahren, im Falle des § 2 Abs. 8 nach dem 31. Dezember 2018 eingetreten sind. Für zu diesem Zeitpunkt laufende Arbeitsverhinderungen gilt § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017 ab Beginn dieses Arbeitsjahres bzw. Kalenderjahres.
+(11) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017 tritt mit 1. Juli 2018 in Kraft und ist auf einvernehmliche Beendigungen von Arbeitsverhältnissen während einer Arbeitsverhinderung gemäß § 2 oder im Hinblick auf eine Arbeitsverhinderung gemäß § 2 anzuwenden, die eine Auflösung des Arbeitsverhältnisses nach dem 30. Juni 2018 bewirken.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161247","since":"1990-06-01","amended_by":"BGBl. Nr. 408/1990"} -->

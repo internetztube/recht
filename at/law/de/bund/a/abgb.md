@@ -8062,7 +8062,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40193086","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 1503","id":"NOR40198686","since":"2017-11-14","amended_by":"BGBl. I Nr. 153/2017"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
@@ -8119,6 +8119,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 - 18. Die §§ 277 bis 284 in der Fassung des 2. ErwSchG sind anzuwenden, wenn ein Kurator nach dem 30. Juni 2018 bestellt wird.
 - 19. Kuratoren, die vor dem 1. Juli 2018 bestellt worden sind, bleiben wirksam bestellt. Auf ihre Rechte und Pflichten sind nach dem 30. Juni 2018 die §§ 281 bis 284 in der Fassung des 2. ErwSchG anzuwenden. Z 13 gilt sinngemäß.
 - 20. Die §§ 1494 und 1495 in der Fassung des 2. ErwSchG sind anzuwenden, wenn eine Ersitzungs- und Verjährungszeit am 1. Juli 2018 noch nicht geendet hat oder nach dem 30. Juni 2018 zu laufen beginnt.
+(10) § 1164 Abs. 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 153/2017, tritt mit 1. Juli 2018 in Kraft. Mit Ablauf des 30. Juni 2018 tritt § 1154b Abs. 6 außer Kraft. § 1159 in der Fassung des Bundesgesetzes, BGBl. I Nr. 153/2017, tritt mit 1. Jänner 2021 in Kraft und ist auf Beendigungen anzuwenden, die nach dem 31. Dezember 2020 ausgesprochen werden. Mit diesem Zeitpunkt treten auch § 1158 Abs. 4 und § 1159a bis § 1159c dieses Bundesgesetzes sowie § 77 der Gewerbeordnung 1859, RGBl. Nr. 227/1859, außer Kraft. Sie sind jedoch weiterhin auf Beendigungen anzuwenden, die vor dem 1. Jänner 2021 ausgesprochen wurden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->

@@ -419,7 +419,7 @@ Unberührt bleiben:
 - 2. Die Bestimmungen des Gesetzes vom 30. Juli 1919, St. G. Bl. Nr. 410, betreffend die Schaffung einer Gehaltskasse zur Sicherung von Dienstaltersbezügen der in den öffentlichen und Anstaltsapotheken angestellten Pharmazeuten.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR40177171","since":"2015-12-29","amended_by":"BGBl. I Nr. 152/2015"} -->
+<!-- {"label":"Art. 10","id":"NOR40198600","since":"2017-11-14","amended_by":"BGBl. I Nr. 153/2017"} -->
 
 **Artikel X.**
 (1) Dieses Gesetz tritt am 1. Juli 1921 in Wirksamkeit. Es findet auf die an diesem Tage bestehenden Dienstverhältnisse auch dann Anwendung, wenn die Kündigung nach Kundmachung des Gesetzes erfolgt ist.
@@ -436,6 +436,11 @@ Unberührt bleiben:
 - 11. Die §§ 30 Abs. 4 und 31 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2010 treten mit 1. August 2010 in Kraft.
 - 12. Die §§ 8 Abs. 4 und 23a Abs. 1 Z 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2015 treten mit 1. Jänner 2016 in Kraft.
 - 13. Die §§ 36 Abs. 2 und 37 Abs. 3 der Fassung des Bundesgesetzes BGBl. I Nr. 152/2015 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft und gelten für nach dem Inkrafttreten neu abgeschlossene Vereinbarungen über eine Konkurrenzklausel.
+- 14. § 8 Abs. 1 bis 2a und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017, treten mit 1. Juli 2018 in Kraft und sind auf Dienstverhinderungen anzuwenden, die in nach dem 30. Juni 2018 begonnenen Arbeitsjahren eingetreten sind. Für zu diesem Zeitpunkt laufende Dienstverhinderungen gilt § 8 Abs. 1 bis 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017 ab Beginn dieses Arbeitsjahres.
+- 15. § 9 Abs. 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 153/2017, tritt mit 1. Juli 2018 in Kraft und ist auf einvernehmliche Beendigungen von Dienstverhältnissen während einer Dienstverhinderung gemäß § 8 Abs. 1 bis 2a oder im Hinblick auf eine Dienstverhinderung gemäß § 8 Abs. 1 bis 2a anzuwenden, die eine Auflösung des Dienstverhältnisses nach dem 30. Juni 2018 bewirken.
+- 16. § 20 Abs. 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 153/2017, tritt mit 1. Jänner 2018 in Kraft und ist auf Beendigungen anzuwenden, die nach dem 31. Dezember 2017 ausgesprochen werden.
+- 17. Normen der kollektiven Rechtsgestaltung, die für Dienstnehmer günstigere Regelungen auf Entgeltfortzahlung als nach § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017 vorsehen, bleiben aufrecht.
+- 18. Sehen Normen der kollektiven Rechtsgestaltung für Dienstnehmer günstigere Regelungen zur Entgeltfortzahlung als nach § 8 Abs. 2 in der Fassung vor den Änderungen durch das BGBl. I Nr. 153/2017 vor, gilt für die erfassten Dienstnehmer § 8 Abs. 2 bis zu einer Neuregelung weiterhin in der Fassung vor den Änderungen durch das BGBl. I Nr. 153/2017.
 ______________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
