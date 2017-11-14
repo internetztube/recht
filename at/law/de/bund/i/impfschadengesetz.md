@@ -151,6 +151,11 @@ zu leisten.
 (2) Die Einmalzahlung ist im 1. Quartal 2017 auszuzahlen.
 (3) Die Einmalzahlung gilt nicht als Einkommen im Sinne der Sozialentschädigungsgesetze. Von der Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten.
 
+## § 8j
+<!-- {"label":"§ 8j","id":"NOR40198274","since":"2017-11-14","amended_by":"BGBl. I Nr. 152/2017"} -->
+
+§ 8j. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung von Versorgungsleistungen und Beträgen für das Jahr 2018 mit dem Faktor 1,022 vorzunehmen.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40149328","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
 
