@@ -1024,7 +1024,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 § 78. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40191794","since":"2017-03-30","amended_by":"BGBl. I Nr. 38/2017"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40198285","since":"2017-11-14","amended_by":"BGBl. I Nr. 157/2017"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1187,9 +1187,10 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (158) § 39b Abs. 1 erster Satz und Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2017 tritt rückwirkend mit 1. Jänner 2017 in Kraft.
 (159) § 24 Abs. 2 und § 25 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2017 treten mit 1. Mai 2017 in Kraft und gelten, soweit Anträge auf Berichtigung oder Nachzahlung betroffen sind, für nach Ablauf des 30. April 2017 gestellte Anträge; auf vor dem 1. Mai 2017 gestellte Anträge sind § 24 Abs. 2 und § 25 Abs. 6 weiterhin in der Fassung vor dem Bundesgesetz BGBl. I Nr. 38/2017 anzuwenden.
 (160) § 47 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2017 tritt mit 1. Mai 2017 in Kraft und gilt für Ansprüche, die nach Ablauf des 30. April 2017 mit Bescheid oder Mitteilung erledigt werden; auf vor dem 1. Mai 2017 mit Bescheid oder Mitteilung erledigte Ansprüche ist § 47 Abs. 1 weiterhin in der Fassung vor dem Bundesgesetz BGBl. I Nr. 38/2017 anzuwenden.
+(161) § 6 Abs. 2, § 36 Abs. 1, Abs. 2, Abs. 3, Abs. 5 und Abs. 6, § 42 sowie § 43 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2017 treten mit 1. Juli 2018 in Kraft und gelten für Zeiträume nach dem 31. Juni 2018. Für Zeiträume vor dem 1. Juli 2018 gelten § 6 Abs. 2, § 36 Abs. 1, Abs. 2, Abs. 3 und Abs. 5 bis 8, § 42 sowie § 43 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 157/2017 weiter.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR40150342","since":"2013-05-24","amended_by":"BGBl. I Nr. 81/2013"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR40198286","since":"2017-11-14","amended_by":"BGBl. I Nr. 157/2017"} -->
 
 **Außerkrafttreten**
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
@@ -1207,9 +1208,10 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (13) § 26a tritt mit Ablauf des 31. Dezember 2007 außer Kraft.
 (14) Die Verordnung des Bundesministers für Arbeit und Soziales über die Zulassung von Personen, die im Interesse Österreichs Hilfe im Ausland leisten, zur freiwilligen Selbstversicherung in der Arbeitslosenversicherung, BGBl. Nr. 519/1989, tritt mit Ablauf des 31. Dezember 2008 außer Kraft. Personen, die am 31. Dezember 2008 gemäß dieser Verordnung in der Arbeitslosenversicherung versichert sind, sind ab 1. Jänner 2009 gemäß § 3 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 in der Arbeitslosenversicherung versichert.
 (15) § 32 Abs. 6 und § 42 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten mit dem durch Verordnung des Bundesministers für Gesundheit gemäß § 675 Abs. 3 ASVG festgestellten Zeitpunkt außer Kraft.
+(16) § 34 samt Überschrift und § 42 Abs. 6 sowie die Notstandshilfeverordnung, BGBl. Nr. 352/1973, in der Fassung der Verordnung BGBl. II Nr. 490/2001, treten mit 1. Juli 2018 außer Kraft; sie gelten jedoch für Zeiträume vor dem 1. Juli 2018 weiter.
 
 ## Art. 7 § 81
-<!-- {"label":"Art. 7 § 81","id":"NOR40163674","since":"2014-07-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"Art. 7 § 81","id":"NOR40198287","since":"2017-11-14","amended_by":"BGBl. I Nr. 157/2017"} -->
 
 **Übergangsrecht**
 § 81. (1) Dienstnehmer, die ihren Anspruch auf Arbeitslosengeld nach Ablauf des 31. Juli 1993 geltend machen, haben Anspruch auf Arbeitslosengeld gemäß § 18 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 682/1991 und der auf Grund des § 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 232/1988 erlassenen Verordnung des Bundesministers für Arbeit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, wenn
@@ -1231,6 +1233,7 @@ nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bund
 (11) Für Personen, die die Voraussetzungen des § 3 Abs. 1 im Jahr 2009 erfüllen und deren Erwerbstätigkeit bereits vor dem 1. Jänner 2009 begonnen hat, endet die Frist gemäß § 3 Abs. 3 erster Satz mit Ablauf des Jahres 2009.
 (12) Die Voraussetzungen des § 26 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 gelten nicht für Personen, die sich auf Grund einer vor dem 1. Jänner 2017 erfolgten Geburt in einer Karenz nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, nach dem Väter-Karenzgesetz, BGBl. Nr. 651/1989, oder nach einer gleichartigen anderen Rechtsvorschrift befunden haben und binnen sechs Monaten nach dem Ende einer solchen Karenz eine Bildungskarenz antreten.
 (13) Für Personen, deren Arbeitsverhältnis im Zeitraum vom 1. Juli 2014 bis 31. Oktober 2014 endet, und denen durch die Urlaubs- und Abfertigungskasse auf einen bis 5. November 2014 eingebrachten Antrag eine Urlaubsersatzleistung ausbezahlt wird, beginnt abweichend von § 16 Abs. 4 der Ruhenszeitraum mit 1. November 2014.
+(14) Personen, die am 30. Juni 2018 einen Kranken- und Pensionsversicherungsanspruch gemäß § 34 haben, sind ab 1. Juli 2018 amtswegig auf Notstandshilfe umzustellen, wenn sie zu diesem Zeitpunkt die Voraussetzungen für den Anspruch auf Notstandshilfe erfüllen. Ruht der Anspruch auf Notstandshilfe zu diesem Zeitpunkt gemäß § 16, so gebührt die Notstandshilfe bei Vorliegen der Voraussetzungen ab dem Tag nach dem Wegfall des Ruhensgrundes.
 
 ## Art. 7 § 82
 <!-- {"label":"Art. 7 § 82","id":"NOR40138043","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
