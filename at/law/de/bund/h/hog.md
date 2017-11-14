@@ -179,6 +179,12 @@ soweit es sich um Fälle gemäß § 1 Abs. 2 handelt
 § 19. (1) Die Vollziehung dieses Bundesgesetzes obliegt dem Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 (2) Zur Bedeckung der für die Rentenkommission, des durch sie beauftragten Clearings und die Projektförderung im Jahr 2017 anfallenden Kosten ist vom Bundesminister für Finanzen ein Betrag von 1 Mio. € aus dem allgemeinen Bundeshaushalt zur Verfügung zu stellen.
 
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40198276","since":"2017-11-14","amended_by":"BGBl. I Nr. 152/2017"} -->
+
+**Anpassung 2018**
+§ 19a. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung der Rentenleistung für das Jahr 2018 mit dem Faktor 1,022 vorzunehmen.
+
 ## § 19b
 <!-- {"label":"§ 19b","id":"NOR40204779","since":"2017-07-01","amended_by":"BGBl. I Nr. 49/2018"} -->
 
