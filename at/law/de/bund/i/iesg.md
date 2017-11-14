@@ -564,6 +564,12 @@ Anm. 1: vgl. BGBl. II Nr. 216/2009)
 **Inkrafttreten der Novelle BGBl. I Nr. 123/2017**
 § 34. § 1 Abs. 4 Z 3, die Überschrift vor § 3a, § 3a Abs. 1, 2, 3 und 5 sowie § 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2017 treten mit 1. August 2017 in Kraft und sind auf Beschlüsse über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 oder einen anderen Insolvenztatbestand nach § 1 Abs. 1 Z 1 bis 6, die nach dem 31. Juli 2017 gefasst werden, anzuwenden. § 14 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2017 tritt mit 1. August 2017 in Kraft.
 
+## § 35
+<!-- {"label":"§ 35","id":"NOR40198278","since":"2017-11-14","amended_by":"BGBl. I Nr. 154/2017"} -->
+
+**Inkrafttreten der Novelle BGBl. I Nr. 154/2017**
+§ 35. § 13e Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2017 tritt mit 1. Jänner 2018 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168777","since":"2015-02-21"} -->
 
