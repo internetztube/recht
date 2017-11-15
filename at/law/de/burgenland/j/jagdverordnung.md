@@ -810,206 +810,76 @@ Zur Abfassung der nach Rechtswirksamkeit der Verpachtung einer Genossenschaftsja
 (Anm.: entfallen mit LGBl. Nr. 36/2017)
 
 ## § 99
-<!-- {"label":"§ 99","id":"LBG40007612","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+<!-- {"label":"§ 99","id":"LBG40019591","since":"2017-11-15","amended_by":"LGBl. Nr. 61/2017"} -->
 
 **14. Abschnitt**
 **Ermittlung von Wildschäden im Wald**
-**§ 99**
-**Bewertungsmethoden; Arten der Schäden**
-(1) Für die Ermittlung von Wildschäden im Wald sind nachfolgende Bewertungsmethoden anzuwenden:
-Wildschäden sind
-- 1. im Hochwald und an Kernwüchsen im Mittelwald gemäß §§ 100 bis 104,
-- 2. auf Flächen gemäß § 115 Bgld. Jagdgesetz 2004 gemäß § 105 zu bewerten.
-(2) Wildschäden an zum forstlichen Bewuchs gehörenden, aber forstwirtschaftlich nicht zur Nutzung bestimmten Sträuchern oder Bäumen des Nebenbestandes, sind nicht zu bewerten.
-(3) Bei der Ermittlung von Wildschäden im Wald ist zunächst festzustellen, ob
-- 1. Verbiss-, Schäl- oder Fegeschäden vorliegen und
-- 2. eine Einzelpflanzen- oder Einzelstammschädigung oder eine Bestandesschädigung eingetreten ist.
-(4) Eine Bestandesschädigung liegt vor, wenn eine Verminderung der Bestandesstabilität, zB durch Ausfall von Mischbaumarten oder eine Verminderung der Pflanzenanzahl oder Stammzahl unterhalb 70 % der in den §§ 101 und 103 angegebenen maximal notwendigen Pflanzenanzahl beziehungsweise maximal zu bewertenden Stammzahl, zu erwarten ist.
-(5) Kann die Bestandesschädigung (Abs. 4) durch forstliche Maßnahmen verhindert werden und werden diese forstlichen Maßnahmen als Teil der Wildschadensentschädigung bewertet, so ist keine Bestandesschädigung eingetreten.
-(6) Alle sonstigen Schäden sind als Einzelpflanzen- bzw. Einzelstammschädigungen anzusehen.
+(Anm.: entfallen mit LGBl. Nr. 61/2017)
 
 ## § 99a
-<!-- {"label":"§ 99a","id":"LBG40007621","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+<!-- {"label":"§ 99a","id":"LBG40019592","since":"2017-11-15","amended_by":"LGBl. Nr. 61/2017"} -->
 
 **§ 99a**
 **Grundsätze der Schadensaufnahme und Schadensbewertung**
-(1) Eine Vollaufnahme ist durchzuführen:
-- 1. bei Verbiss- und Fegeschäden auf einer Beurteilungsfläche bis zu 1 000 m²,
-- 2. bei Schälschäden auf einer Beurteilungsfläche bis zu 5 000 m².
-(2) Bei allen das Ausmaß nach Abs. 1 übersteigenden Schadensflächen kann eine Stichprobenaufnahme erfolgen.
-(3) Bei der Stichprobenerhebung beträgt:
-- 1. das Mindestausmaß einer Probefläche 100 m² und
-- 2. die Anzahl der beprobten Flächen mindestens vier Probeflächen pro Hektar. Für jede Schadensfläche sind mindestens acht Probeflächen anzulegen. Die Mittelpunkte oder die Eckpunkte der Probeflächen sind dauerhaft zu kennzeichnen.
-(4) Bei sehr ungleichmäßiger Schadensverteilung auf der Schadensfläche sind Teilflächen mit annähernd gleichartigem Schadbild auszuscheiden. Für diese sind jeweils die Stichprobenergebnisse hochzurechnen.
-(5) Sind der Bewertung von Wildschäden nach dieser Verordnung die Entgelte für Lieferungen (zB Preise für Forstpflanzen oder Holz) oder sonstige Leistungen (zB Fremdarbeiten) zugrunde zu legen, ist die auf das Entgelt entfallende Umsatzsteuer
-- 1. unberücksichtigt zu lassen, wenn der Geschädigte mit dem betroffenen land- und forstwirtschaftlichen Betrieb umsatzsteuerrechtlich der Regelbesteuerung unterliegt,
-- 2. in allen übrigen Fällen, insbesondere bei land- und forstwirtschaftlicher Umsatzsteuerpauschalierung, als Bestandteil des Entgeltes mitzuberücksichtigen.
-(6) Grundsätzlich sind bei der Bewertung von Wildschäden nach dieser Verordnung jene Arbeitskosten zu unterstellen, die bei Einsatz ortsüblicher familienfremder Arbeitskräfte anfallen.
-(7) Die Bewertung von Einzelpflanzen bzw. Einzelstammschädigungen hat nach den §§ 100 bis 105 zu erfolgen.
-(8) Bei einer Bestandesschädigung ist zu dem nach Abs. 7 ermittelten Schaden, mit Ausnahme der nach § 101 Abs. 7 hinzuzuzählenden Kosten, ein Zuschlag von 40 % zuzurechnen.
+(Anm.: entfallen mit LGBl. Nr. 61/2017)
 
 ## § 100
-<!-- {"label":"§ 100","id":"LBG40007613","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+<!-- {"label":"§ 100","id":"LBG40019593","since":"2017-11-15","amended_by":"LGBl. Nr. 61/2017"} -->
 
 **§ 100**
 **Verbissschäden**
-(1) Verbissschäden sind die durch das Abäsen der Höhentriebe oder Seitentriebe an Pflanzen des forstlichen Bewuchses verursachten Schäden. Als Abäsen des Triebes gilt bereits das Abäsen seiner Leitknospe.
-(2) Bei Verbissschäden ist zu erheben:
-- 1. die Anzahl der verbissenen Pflanzen je Baumart und der Schädigungsgrad;
-- 2. die gesamte Pflanzenanzahl, bei Mischbeständen die Flächenanteile der jeweiligen Baumarten in Zehntel;
-- 3. das Ausmaß der Schadensfläche;
-- 4. die Standortsgüte;
-- 5. das Wuchsalter der Pflanzen;
-- 6. der Zeitlohnindex;
-- 7. bei stark geschädigten Pflanzen die bisher durchgeführten Pflege- und Schutzmaßnahmen und deren Kosten;
-- 8. wenn eine Nachbesserung möglich ist, die Kosten der Nachbesserung, wenn eine Nachbesserung nicht möglich ist, der Jetztwert der vergangenen Aufforstungskosten.
-(3) Die gesamte Pflanzenanzahl pro ha ist die Summe aller geschädigten und ungeschädigten Pflanzen dividiert durch die Gesamtfläche des geschädigten Bestandes in ha.
-(4) Folgende Schädigungsgrade sind zu unterscheiden:
-- 1. Bei Nadelhölzern und Laubhölzern mit ausgeprägtem Leittrieb (alle außer Buche, Hainbuche, Eiche, Ulme und Linde):
-| Schädigungsgrad | Wipfelknospe und/oder Teil des Leittriebes | Verbiss der Seitentriebe |
-| I (schwach) | nicht verbissen | mehr als 90 % |
-| II (mittel) | fehlen | bis 90 % |
-| III (stark = Totalschaden) | fehlen | mehr als 90 % |
-Bei vier- und mehrjährigen Nadelbaumpflanzen ist die Einschätzung der Seitentriebverluste auf die obersten 3 Quirl zu beschränken.
-- 2. Bei Buche, Hainbuche, Eiche, Ulme und Linde:
-| Schädigungsgrad | Verbiss der Seitentriebe in der oberen Kronenhälfte |
-| I (schwach) | 30 bis 60 % |
-| II (mittel) | mehr als 60 bis 90 % |
-| III (stark = Totalschaden) | mehr als 90 % |
-Als Totalschaden im Sinne der Z 1 und 2 gilt weiters, wenn die geschädigte Pflanze den Wachstumsanschluss an schwach oder nicht verbissene Pflanzen nicht mehr erreichen kann.
-(5) Die Standortsgüte wird mit den Stufen „schlecht“, „mittel“ und „gut“ festgelegt. Zu ihrer Ermittlung sind vergleichbare Nachbarbestände heranzuziehen. Bei 40-jährigen und älteren Beständen von Fichten ist die Standortsgüte in Abhängigkeit von Alter und Oberhöhe aus der Tabelle Anlage 28 zu bestimmen. Als Oberhöhe gilt in einem gleichaltrigen Bestand die Mittelhöhe der vorherrschenden Bäume. Bei Beständen von Fichten die jünger als 40 Jahre sind, ist die Standortsgüte anhand des fünfjährigen Höhenzuwachses oberhalb der Brusthöhe herrschender Bäume aus der Tabelle Anlage 29 zu ermitteln. Sind vergleichbare Fichtenbestände nicht vorhanden, ist die Standortsgüte gutachtlich festzulegen.
-(6) Das Wuchsalter der Pflanzen ist gleich der Zahl der Jahre seit der Bestandesbegründung. Bei Naturverjüngungen ist ein wirtschaftliches Alter anzunehmen, das dem Alter einer vergleichbaren Kultur entspricht. Naturverjüngungen mit einem Alter von weniger als vier Jahren sind einer einjährigen Kultur gleichzuhalten. Bei annähernd gleichaltrigen Beständen ist mit einem mittleren Wuchsalter des Bestandes zu rechnen, bei besonders ungleichaltrigen Beständen können Altersgruppen gebildet werden.
-(7) Der Zeitlohnindex resultiert aus der Division des aktuellen Zeitlohnes in Euro für Forstfacharbeiter in der Privatwirtschaft durch den Betrag von 10 Euro.
+(Anm.: entfallen mit LGBl. Nr. 61/2017)
 
 ## § 101
-<!-- {"label":"§ 101","id":"LBG40007614","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+<!-- {"label":"§ 101","id":"LBG40019594","since":"2017-11-15","amended_by":"LGBl. Nr. 61/2017"} -->
 
 **§ 101**
 **Bewertung der Verbissschäden**
-(1) Der Schaden ist mit Null zu bewerten, wenn noch 90 % der Zielbestockung in nach waldbaulichen Grundsätzen maximal notwendiger Pflanzenzahl (Abs. 3), annähernd gleichmäßig über die Fläche verteilt, unbeschädigt geblieben sind. Bei Mischbeständen ist dabei von den Flächenanteilen der jeweiligen Baumarten auszugehen.
-(2) Der Bewertung sowie der Bestimmung der tatsächlich vorhandenen Pflanzenanzahl sind nur jene Pflanzen zugrunde zu legen, die mindestens ein Drittel der Oberhöhe der jeweiligen Baumart des Verjüngungsbestandes erreicht haben.
-(3) Die nach waldbaulichen Grundsätzen maximal notwendige Pflanzenanzahl je Hektar beträgt bei:
-- 1. Fichte und Tanne 2 500;
-- 2. Lärche und Douglasie 2 000;
-- 3. Kiefer und Laubholz 4 000.
-(4) Bei anderen Baumarten ist die maximal notwendige Pflanzenanzahl nach forstfachlichen Gesichtspunkten gutachtlich festzulegen.
-(5) Bei Überbestockung (höhere Pflanzenanzahl als die nach waldbaulichen Grundsätzen maximal notwendige) sind lineare Reduktionsfaktoren für die Pflanzen aller Schädigungsgrade in Anwendung zu bringen. Diese Reduktionsfaktoren ergeben sich für die einzelnen Baumarten aus der Division der maximal notwendigen Pflanzenanzahl durch die tatsächlich vorhandene. Bei Mischbeständen sind dabei die Flächenanteile der jeweiligen Baumarten zu berücksichtigen.
-(6) Die Schadenshöhe ist für die jeweiligen Schädigungsgrade durch Multiplikation des Grundwertes laut Tabellen der Anlagen 30 bis 32 mit der Anzahl der geschädigten Pflanzen sowie mit dem Zeitlohnindex zu ermitteln. Bei überbestockten Beständen sind die Schadensbeträge für die einzelnen Schädigungsgrade mit dem Reduktionsfaktor gemäß Abs. 4 zu reduzieren.
-(7) Bei Verbiss von Mischbaumarten mit dem Schädigungsgrad III (§ 100 Abs. 4) sind die nach Abs. 5 ermittelten Werte mit folgenden
-Faktoren zu vervielfachen:
-Fichte, Kiefer: 1,0
-Lärche, Douglasie, Buche, Ahorn, Esche,
-Erle, Vogelkirsche, Hainbuche: 1,5
-Tanne, Eiche, Ulme, Wildbirne, Wildapfel,
-Elsbeere, Eberesche, Speierling, Mehlbeere: 2,0
-Als Mischbaumart gilt eine Baumart, wenn ihr Anteil an der tatsächlichen Bestockung kleiner gleich 20 % ist.
-(8) Im Falle eines Totalschadens (Schädigungsgrad „stark“) sind die gesamten bis zum Bewertungstag für Pflege und Schutz der geschädigten Pflanzen getätigten Aufwendungen und bei erforderlicher Nachbesserung die Nachbesserungskosten, wenn die Nachbesserung nicht mehr aussichtsreich ist, der Jetztwert der auf die geschädigten Pflanzen entfallenden Aufforstungskosten zuzuzählen.
-(9) Wird eine geschädigte Pflanze nach dem Schädigungsgrad „stark“ bewertet, so ist diese dauerhaft zu markieren und bei Verbissschadensbewertungen in Folgejahren nicht mehr zu berücksichtigen.
+(Anm.: entfallen mit LGBl. Nr. 61/2017)
 
 ## § 101a
-<!-- {"label":"§ 101a","id":"LBG40007620","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+<!-- {"label":"§ 101a","id":"LBG40019595","since":"2017-11-15","amended_by":"LGBl. Nr. 61/2017"} -->
 
 **§ 101a**
 **Schadenersatz wegen ausbleibender Naturverjüngung**
-(1) Ein Naturverjüngungsbestand ist dann gegeben, wenn er das Hiebsunreifealter gemäß Forstgesetz 1975, BGBl. Nr. 440, in der Fassung des Gesetzes BGBl. I Nr. 87/2005, überschritten hat.
-(2) Die ausbleibende Naturverjüngung in Naturverjüngungsbeständen ist mittels geeigneter Kontrollzäune nachzuweisen. Kontrollzäune sind dann geeignet, wenn
-- 1. sie ein Mindestausmaß von 9 m² aufweisen,
-- 2. die dafür ausgewählte Fläche hinsichtlich der Verjüngungsbedingungen der Beurteilungsfläche entspricht und
-- 3. pro angefangene 10 ha Beurteilungsfläche mindestens ein Kontrollzaun vorhanden ist.
-(3) Ein Schadenersatzanspruch gebührt dann, wenn sich innerhalb des Kontrollzaunes eine Verjüngung eingestellt hat, die außerhalb des Zaunes eine bei wildschadensfreiem Wachstum ausreichende Verjüngung für die Schadensfläche erwarten ließe.
-(4) Die Schadenshöhe für die Schadensfläche ist in Abhängigkeit von der Standortsgüte (Tabelle Anlage 28 oder Tabelle Anlage 29) durch Multiplikation des Grundwertes laut Tabelle Anlage 33 mit dem Zeitlohnindex sowie mit der Schadensfläche in Hektar zu ermitteln.
-(5) Die Abgeltung eines Wildschadens wegen Ausbleiben der Naturverjüngung auf derselben Schadensfläche kann pro Vegetationsperiode nur einmal geltend gemacht werden.
+(Anm.: entfallen mit LGBl. Nr. 61/2017)
 
 ## § 102
-<!-- {"label":"§ 102","id":"LBG40007615","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+<!-- {"label":"§ 102","id":"LBG40019596","since":"2017-11-15","amended_by":"LGBl. Nr. 61/2017"} -->
 
 **§ 102**
 **Schälschäden**
-(1) Schälschäden sind die durch Abreißen der Rinde und Bloßlegen des Holzes oder Bastes an Stämmen oder Wurzeln des forstlichen Bewuchses verursachten Schäden. Nicht als Schälschäden gelten Kratzwunden bis zu 1 cm Breite, durch die das Holz nicht freigelegt wurde.
-(2) Hat die geschädigte Pflanze zur Zeit der Verursachung des Schälschadens das Alter von 15 Jahren noch nicht erreicht, ist der Schälschaden wie ein Fegeschaden zu bewerten.
-(3) In allen anderen Fällen ist der Schaden nach § 103 zu bewerten.
+(Anm.: entfallen mit LGBl. Nr. 61/2017)
 
 ## § 103
-<!-- {"label":"§ 103","id":"LBG40007616","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+<!-- {"label":"§ 103","id":"LBG40019597","since":"2017-11-15","amended_by":"LGBl. Nr. 61/2017"} -->
 
 **§ 103**
 **Erhebung, Einstufung und Bewertung von Schälschäden**
-(1) Es sind zu erheben:
-- 1. das Wuchsalter;
-- 2. die Standortsgüte;
-- 3. die Stammzahl je Hektar und die Fläche des zu bewertenden Bestandes oder Bestandesteiles; bei Nadel-Laub-Mischbeständen die Flächenanteile von Nadelholz und Laubholz in Zehntel;
-- 4. die Baumzahl je Schädigungsgrad nach ausscheidendem Bestand und Endbestand getrennt; beim ausscheidenden Bestand genügt die Unterscheidung, ob ungeschädigt oder geschädigt (keine Bestimmung des Schädigungsgrades);
-- 5. der Blochholzerlös für Fichte, Güteklasse B, Stärkeklasse 2b frei Forststraße als Durchschnittswert der letzten fünf Jahre.
-(2) Das Wuchsalter ist das tatsächliche Alter des Baumes. Dieses ist
-- 1. aus vorhandenen Unterlagen (Forsteinrichtung) oder
-- 2. mittels Zuwachsbohrer (Anzahl der gezählten Jahrringe zuzüglich des Wuchsalters bis zur Bohrhöhe) oder
-- 3. durch Zählung der Jahrringe an vergleichbaren Stockabschnitten
-zu ermitteln.
-(3) Hinsichtlich der Standortsgüte werden die Stufen schlecht, mittel und gut unterschieden.
-Bei 40-jährigen und älteren Beständen ist die Standortsgüte in Abhängigkeit von Alter und Oberhöhe aus der Tabelle Anlage 28 zu bestimmen.
-Als Oberhöhe gilt in einem gleichaltrigen Bestand die Mittelhöhe der vorherrschenden Bäume.
-Bei Beständen von Fichte, die jünger als 40 Jahre sind, ist die Standortsgüte anhand des fünfjährigen Höhenzuwachses oberhalb der Brusthöhe vorherrschender Bäume aus der Tabelle Anlage 29 zu ermitteln. Bei anderen Baumarten ist die Standortsgüte gutachtlich zu ermitteln.
-(4) Die Stammzahl je Hektar ergibt sich aus der Division der Stammzahl auf der Schadensfläche durch das Flächenausmaß in Hektar. Die maximal zu bewertende Stammzahl je Hektar ist für Nadelholz der Tabelle Anlage 34 und für Laubholz der Tabelle Anlage 35 zu entnehmen.
-(5) Jeder geschädigte Baum ist nach forstfachlichen Gesichtspunkten gutachtlich entweder dem Endbestand oder dem ausscheidenden Bestand zuzuordnen. Im Endbestand ist von folgender Stammzahl je Hektar in ausreichender räumlicher Verteilung auszugehen:
-Nadelholz: 600
-Laubholz: 300.
-Die Bestimmung des Schädigungsgrades richtet sich nach der maximalen Schälwundenbreite. Bei mehreren Schälwunden sind die Ausmaße der Schälwundenbreiten zu addieren, wobei überlappende Bereiche nicht addiert werden.
-Beim Nadelholz werden beim Endbestand folgende Schädigungsgradeunterschieden:
-schwach: Breite bis 5 cm
-mittel: Breite über 5 cm bis zum halben Stammumfang
-stark: Breite größer als der halbe Stammumfang
-Beim Laubholz werden beim Endbestand folgende Schädigungsgrade unterschieden:
-schwach: Breite bis 5 cm
-stark: Breite über 5 cm
-(6) Bei Nadel-Laub-Mischbeständen sind bei der
-- 1. maximal zu bewertenden Stammzahl je Hektar (Abs. 4),
-- 2. Bestimmung von Endbestand und ausscheidendem Bestand (Abs. 5) sowie
-- 3. Berücksichtigung einer Bestockung (Abs. 7)
-die Flächenanteile des Nadelholzes bzw. des Laubholzes zu berücksichtigen.
-(7) Je nach Höhe des Blochholzerlöses für Fichte, Güteklasse B, Stärkeklasse 2b und der Standortsgüte erfolgt die Bewertung der Schälschäden mit Hilfe der Tabellen der Anlagen 36 bis 41. Liegt eine Überbestockung vor (tatsächliche Stammzahl je Hektar größer als die maximal zu bewertende Stammzahl je Hektar), ist der Schadenswert des ausscheidenden Bestandes mit einem Faktor zu reduzieren, der sich aus der Division der maximal zu bewertenden Stämme je Hektar durch die tatsächliche Stammzahl je Hektar errechnet.
-(8) Treten neue Schälschäden auf bereits geschälten Stämmen des Endbestandes auf, ist der neue Schaden dann zu bewerten, wenn der alte Schaden einen geringeren Schälgrad als den Schälgrad „stark“ aufweist. Bei der Bestimmung des Schälgrades eines bereits geschälten Stammes ist der alte Schaden mit zu berücksichtigen. Bei der Bewertung des neuen Schadens ist der Tabellenwert des alten Schadens in Abzug zu bringen.
+(Anm.: entfallen mit LGBl. Nr. 61/2017)
 
 ## § 104
-<!-- {"label":"§ 104","id":"LBG40007617","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+<!-- {"label":"§ 104","id":"LBG40019598","since":"2017-11-15","amended_by":"LGBl. Nr. 61/2017"} -->
 
 **§ 104**
 **Fegeschäden**
-(1) Fegeschäden sind die durch Abschlagen oder Abreiben der Rinde mit dem Geweih und durch Bloßlegen des Holzes oder Bastes an Stämmen des forstlichen Bewuchses verursachten Schäden. Einem Fegeschaden ist das beim Fegen bewirkte Herausziehen von Pflanzen des forstlichen Bewuchses gleichzuhalten.
-(2) Fegeschäden an Bäumen bis zu 15 Jahren sind wie Verbissschäden im Schädigungsgrad „stark“ und an Bäumen von über 15 Jahren wie Schälschäden zu bewerten.
+(Anm.: entfallen mit LGBl. Nr. 61/2017)
 
 ## § 105
-<!-- {"label":"§ 105","id":"LBG40007618","since":"2007-02-01","amended_by":"LGBl. Nr. 7/2007"} -->
+<!-- {"label":"§ 105","id":"LBG40019599","since":"2017-11-15","amended_by":"LGBl. Nr. 61/2017"} -->
 
 **§ 105**
 **Schadensbewertung an forstlichen Spezialkulturen**
-(1) Bei forstlichen Spezialkulturen im Sinne des § 115 Bgld. Jagdgesetz 2004 sind die verursachten Wildschäden nach den nachgewiesenen oder glaubhaft gemachten tatsächlichen Aufwänden, Ertragserwartungen und Schadensauswirkungen unter Zugrundelegung der zur Zeit der Schadensverursachung zutreffenden Werte zu bewerten. Ein Trittschaden, eine Gefahrenerhöhung oder der Wert einer besonderen Vorliebe bleiben bei der Schadensbewertung außer Betracht.
-(2) Soweit der Wildschaden an forstlichen Spezialkulturen (Abs. 1) einen erwarteten Ertrag verzögert, ist er mit dem höheren der beiden Werte
-- 1. Differenz der diskontierten Ertragswerte oder
-- 2. Verzinsung des Kostenwertes auf die Dauer der Verzögerung zu bewerten.
-(3) Soweit der Wildschaden an forstlichen Spezialkulturen (Abs. 1) nicht behebbare Verschlechterungen bewirkt, ist er mit dem höheren der beiden Werte
-- 1. diskontierter Wert des entfallenden Ertrages oder
-- 2. Wert des verlorenen Aufwandes und Verzinsung des Kostenwertes ab dem Zeitraum des jeweiligen Aufwandes bis zum Zeitpunkt der Leistung des Wildschadenersatzes
-zu bewerten.
-(4) Bei der Bewertung von Wildschäden an Christbaumkulturen und Forstgärten sind solche Schäden nur dann zu ersetzen, wenn erwiesen ist, dass der Besitzer vergeblich solche Vorkehrungen getroffen hat, durch die solche Anpflanzungen bei ordentlicher Wirtschaftsführung geschützt zu werden pflegen (§ 115 Bgld. Jagdgesetz 2004).
+(Anm.: entfallen mit LGBl. Nr. 61/2017)
 
 ## § 106
-<!-- {"label":"§ 106","id":"LBG40010686","since":"2010-10-30","amended_by":"LGBl. Nr. 58/2010"} -->
+<!-- {"label":"§ 106","id":"LBG40019600","since":"2017-11-15","amended_by":"LGBl. Nr. 61/2017"} -->
 
 **15. Abschnitt**
 **Schlichtungsorgane und Bezirksschiedskommission**
 **§ 106**
 **Reisekosten; Aufwandsentschädigung**
-(1) Die Schlichtungsorgane, die Mitglieder der Bezirksschiedskommissionen sowie die beigezogenen Sachverständigen und Schriftführerinnen und Schriftführer dieser Kommissionen haben Anspruch auf Ersatz der Reisekosten, wie sie den Bediensteten des Landes Burgenland zustehen.
-(2) Dem Schlichtungsorgan steht als Aufwandsentschädigung zu:
-- 1. für Mühewaltung pro Stunde 75 Euro,
-- 2. für Zeitversäumnis pro Stunde 19 Euro.
-(3) Den Mitgliedern der Bezirksschiedskommission sowie den Schriftführerinnen und Schriftführern stehen folgende Aufwandsentschädigungen zu:
-- 1. bei einer Verhandlungsdauer bis zu zwei Stunden 14,5 Euro,
-- 2. bei einer Verhandlungsdauer über zwei Stunden 21,8 Euro.
-(4) Der oder dem Vorsitzenden (Stellvertreterin oder Stellvertreter) und den beigezogenen Sachverständigen der Bezirksschiedskommission stehen folgende Aufwandsentschädigungen zu:
-bei einer Verhandlungsdauer bis zu zwei Stunden 21,8 Euro,
-bei einer Verhandlungsdauer über zwei Stunden 32,7 Euro.
-(5) Als Amtskosten gemäß § 120 Abs. 2 Bgld. Jagdgesetz 2004 gelten die den Bezirksschiedskommissionen in einem Verfahren über Schadenersatzansprüche erwachsenen Kosten gemäß Abs. 1, 3 und 4 sowie allfällige Barauslagen einschließlich der gemäß § 120 Abs. 3 Bgld. Jagdgesetz 2004 vorschussweise ausbezahlten Kosten des Schlichtungsverfahrens.
+(Anm.: entfallen mit LGBl. Nr. 61/2017)
 
 ## § 107
 <!-- {"label":"§ 107","id":"LBG40005154","since":"2005-02-01"} -->
