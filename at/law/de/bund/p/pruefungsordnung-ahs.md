@@ -316,15 +316,15 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 (4) Die Wahl der Prüfungsgebiete gemäß Abs. 1 bis 3 sowie deren Bekanntgabe durch die Prüfungskandidatin oder den Prüfungskandidat hat bis 15. Jänner der letzten Schulstufe zu erfolgen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40197894","since":"2017-09-30","amended_by":"BGBl. II Nr. 264/2017"} -->
+<!-- {"label":"§ 28","id":"NOR40199102","since":"2017-11-25","amended_by":"BGBl. II Nr. 326/2017"} -->
 
 **Themenbereiche der mündlichen Teilprüfungen**
 § 28. (1) Die Schulleiterin oder der Schulleiter hat für jedes Prüfungsgebiet der mündlichen Prüfung die jeweiligen Fachlehrerinnen und -lehrer und erforderlichenfalls weitere fachkundige Lehrerinnen und Lehrer zu einer Konferenz einzuberufen. Diese Lehrerinnen- und Lehrerkonferenz hat für jede Abschlussklasse oder -gruppe für jedes Prüfungsgebiet gemäß § 27 Abs. 1 pro Wochenstunde in der Oberstufe mindestens zwei und höchstens drei, jedoch insgesamt höchstens 18 Themenbereiche festzulegen und bis spätestens Ende November der letzten Schulstufe gemäß § 79 des Schulunterrichtsgesetzes kundzumachen..
 (2) Abweichend von Abs. 1 ist durch die Lehrerinnen- und Lehrerkonferenz für die angeführten Prüfungsgebiete folgende Anzahl an Themenbereichen festzulegen:
 - 1. für „Instrumentalmusik und Gesang“ (Pflicht- oder Wahlpflichtgegenstand) sowie „Bildnerisches Gestalten und Werkerziehung“ sechs Themenbereiche,
 (Anm.: Z 2 aufgehoben durch Art. I Z 4, BGBl. I Nr. 264/2017)
-- 3. für „Lebende Fremdsprache (dreijährig)“, den (schulautonomen) Pflicht-, Frei- oder Wahlpflichtgegenstand Lebende Fremdsprache im Ausmaß von sechs bis neun Wochenstunden sowie den eigenständigen Wahlpflichtgegenstand „Informatik“ je zwölf Themenbereiche (bei schulautonomer Erhöhung der Wochenstundenzahl in Informatik zusätzlich zwei Themenbereiche für jede weitere Wochenstunde),
-- 3a. für „Religion“ je nach Lehrplan zwölf bis 18 Themenbereiche und
+- 3. für „Lebende Fremdsprache (dreijährig)“ und den (schulautonomen) Pflicht-, Frei- oder Wahlpflichtgegenstand Lebende Fremdsprache im Ausmaß von sechs bis neun Wochenstunden je acht bis zwölf Themenbereiche,
+- 3a. für „Religion“ je nach Lehrplan acht bis 18 Themenbereiche und
 - 4. für „Lebende Fremdsprache (vierjährig)“, „Latein (vierjährig)“ sowie „Griechisch“ je 14 Themenbereiche.
 (Anm.: Z 5 aufgehoben durch Art. I Z 4, BGBl. I Nr. 264/2017)
 Wird ein einem Prüfungsgebiet entsprechender Unterrichtsgegenstand um einen von der Prüfungskandidatin oder vom Prüfungskandidaten besuchten „Wahlpflichtgegenstand zur Vertiefung und Erweiterung vom Schüler besuchter Pflichtgegenstände“ ergänzt, so ist die Anzahl der Themenbereiche aliquot zu den Stunden des Unterrichtsgegenstandes und des Wahlpflichtgegenstandes festzulegen.
@@ -420,7 +420,7 @@ zu erfolgen.
 (4) § 27 Abs. 1 Z 26, § 28 Abs. 2 Z 1 und § 29 Abs. 5 in der Fassung vor der Verordnung BGBl. II Nr. 264/2017 sind auf Reifeprüfungen bis zum Wirksamwerden des § 35 Abs. 5 Z 2 sowie auf die Wiederholung von solchen Prüfungen auch über den Zeitpunkt dieses Wirksamwerdens hinaus weiterhin anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40197898","since":"2017-09-30","amended_by":"BGBl. II Nr. 264/2017"} -->
+<!-- {"label":"§ 35","id":"NOR40199103","since":"2017-11-25","amended_by":"BGBl. II Nr. 326/2017"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 35. (1) Diese Verordnung, die §§ 17 Abs. 1, 27 Abs. 1 Z 11, 28 Abs. 2 Z 3 und 4 sowie 34 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 264/2012, tritt mit 1. September 2012 in Kraft und ist abweichend von diesem Zeitpunkt
@@ -434,3 +434,4 @@ anzuwenden.
 - 1. § 18 Abs. 3, § 28 Abs. 1 und Abs. 2 Z 3a und 4, § 30 Abs. 1 sowie § 34 Abs. 4 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 27 Abs. 1 Z 26, § 28 Abs. 2 Z 1 und § 29 Abs. 5 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab 2020 Anwendung.
 § 28 Abs. 2 Z 2 und 5 tritt mit Ablauf des Tages der Kundmachung der genannten Verordnung im Bundesgesetzblatt außer Kraft.
+(6) § 28 Abs. 2 Z 3 und 3a in der Fassung der Verordnung BGBl. II Nr. 326/2017 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
