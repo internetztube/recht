@@ -25,7 +25,7 @@ language_status: "official"
 - 5. Lehrplan der Abteilungen für den Unterricht in slowenischer Sprache, die in Neuen Mittelschulen mit deutscher Unterrichtssprache eingerichtet sind (Anlage 5).
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40181120","since":"2016-05-19","amended_by":"BGBl. II Nr. 113/2016"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40199275","since":"2017-11-30","amended_by":"BGBl. II Nr. 337/2017"} -->
 
 § 2. (1) Diese Verordnung sowie die Anlagen zu dieser Verordnung (mit Ausnahme der Lehrpläne für den Religionsunterricht) treten mit 1. September 2012 in Kraft und finden auf
 - 1. die jeweils ersten Klassen der Hauptschulen, die gemäß § 130a Abs. 1 und 3 des Schulorganisationsgesetzes als Neue Mittelschulen geführt werden, schulstufenweise aufsteigend Anwendung,
@@ -34,6 +34,7 @@ language_status: "official"
 (3) Die nachstehenden Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 113/2016 treten wie folgt in Kraft:
 - 1. Die Überschrift des Lehrplans in Anlage 1 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 - 2. Anlage 1 Sechster Teil tritt hinsichtlich der 2. Klassen mit 1. September 2016 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft.
+(4) Anlage 1 Vierter und Sechster Teil, Anlage 2 Vierter Teil, Anlage 3 Vierter Teil, Anlage 4 Vierter und Sechster Teil und Anlage 5 Vierter Teil in der Fassung der Verordnung BGBl. II Nr. 337/2017 treten hinsichtlich der 1. Klassen mit 1. September 2018 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40140153","since":"2012-05-31"} -->
