@@ -54,7 +54,7 @@ Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr.
 (2) Soweit der Lehrstoff der im § 1 genannten Lehrpläne nicht auf bestimmte einzelne Klassen oder Kursjahre bezogen ist, sondern für die gesamte Dauer der Führung des betreffenden Unterrichtsgegenstandes gilt, treten die in diesen Lehrplänen enthaltenen Bestimmungen des betreffenden Unterrichtsgegenstandes für alle Klassen bzw. Kursjahre, für die dieser Unterrichtsgegenstand vorgesehen ist, mit 1. September 1985 in Kraft.
 
 ## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR40197913","since":"2017-09-30","amended_by":"BGBl. II Nr. 264/2017"} -->
+<!-- {"label":"Art. 3 § 2","id":"NOR40199323","since":"2017-11-30","amended_by":"BGBl. II Nr. 337/2017"} -->
 
 § 2. (1) Die Aufhebung des Artikel I § 2, Artikel II und die Änderungen der Anlagen dieser Verordnung durch die Verordnung BGBl. Nr. 555/1993 treten mit 1. September 1993 in Kraft.
 (2) Die Anlage A dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 699/1994 tritt wie folgt in Kraft:
@@ -110,6 +110,7 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 - 1. Anlage A Dritter Teil, Vierter Teil Z 1 und Sechster Teil Abschnitt C Z 1 sowie Anlage A/m2 Vierter Teil treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. Anlage B Sechster Teil Abschnitt A sowie Anlage C Sechster Teil treten hinsichtlich der Übergangsstufe mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 3. Anlage A Vierter Teil Z 2, Sechster Teil Abschnitt A Z 2 und Abschnitt C Z 2, Anlage B Vierter Teil und Sechster Teil Abschnitt A sowie Anlage C Sechster Teil treten hinsichtlich der 5. und 6. Klasse mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt, hinsichtlich der 7. Klasse mit 1. September 2018 und hinsichtlich der 8. Klasse mit 1. September 2019 in Kraft.
+(22) Die Anlagen A Vierter und Sechster Teil, A/m1 Vierter und Sechster Teil, A/m2 Vierter Teil, A/m3 Vierter Teil, A/sp Vierter und Sechster Teil und A/sl Vierter und Sechster Teil in der Fassung der Verordnung BGBl. II Nr. 337/2017 treten mit 1. September 2021 in Kraft.
 
 ## Art. 3 § 3
 <!-- {"label":"Art. 3 § 3","id":"NOR40070508","since":"1993-02-27","amended_by":"BGBl. Nr. 146/1993"} -->
