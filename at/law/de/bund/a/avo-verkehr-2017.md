@@ -13,15 +13,16 @@ language_status: "official"
 # ArbeitnehmerInnenschutzverordnung Verkehr 2017
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40135656","since":"2012-01-24"} -->
+<!-- {"label":"§ 1","id":"NOR40198859","since":"2017-12-01","amended_by":"BGBl. II Nr. 307/2017"} -->
 
 **1. Teil**
 **Allgemeines**
 **Geltungsbereich**
 § 1. (1) Die Bestimmungen der §§ 2 bis 7 dieser Verordnung gelten für Genehmigungsverfahren nach dem Bundesgesetz über Eisenbahnen, Schienenfahrzeuge auf Eisenbahnen und den Verkehr auf Eisenbahnen (Eisenbahngesetz 1957 – EisbG), BGBl. Nr. 60/1957.
 (2) Die Bestimmungen der §§ 8 bis 10 dieser Verordnung gelten für Genehmigungsverfahren nach dem Bundesgesetz über Seilbahnen (Seilbahngesetz 2003 – SeilbG 2003), BGBl. I Nr. 103/2003.
-(3) Die Bestimmungen der §§ 11 und 12 dieser Verordnung gelten für Genehmigungsverfahren nach dem Bundesgesetz über die Prüfung der Umweltverträglichkeit (Umweltverträglichkeitsprüfungsgesetz 2000 – UVP-G 2000), BGBl. Nr. 697/1993, soweit Genehmigungen nach dem Bundesgesetz über Eisenbahnen, Schienenfahrzeuge auf Eisenbahnen und den Verkehr auf Eisenbahnen (Eisenbahngesetz 1957 – EisbG), BGBl. Nr. 60/1957, nach dem Bundesgesetz über Seilbahnen (Seilbahngesetz 2003 – SeilbG 2003), BGBl. I Nr. 103/2003, oder nach dem Bundesgesetz über die Binnenschifffahrt (Schifffahrtsgesetz – SchFG), BGBl. I Nr. 62/1997, berührt sind.
+(3) Die Bestimmungen der §§ 11 und 12 dieser Verordnung gelten für Genehmigungsverfahren nach dem Bundesgesetz über die Prüfung der Umweltverträglichkeit (Umweltverträglichkeitsprüfungsgesetz 2000 – UVP-G 2000), BGBl. Nr. 697/1993, soweit Genehmigungen nach dem Bundesgesetz über Eisenbahnen, Schienenfahrzeuge auf Eisenbahnen und den Verkehr auf Eisenbahnen (Eisenbahngesetz 1957 – EisbG), BGBl. Nr. 60/1957, nach dem Bundesgesetz über Seilbahnen (Seilbahngesetz 2003 – SeilbG 2003), BGBl. I Nr. 103/2003, nach dem Bundesgesetz über die Binnenschifffahrt (Schifffahrtsgesetz – SchFG), BGBl. I Nr. 62/1997, nach dem Bundesgesetz vom 2. Dezember 1957 über die Luftfahrt (Luftfahrtgesetz – LFG), BGBl. Nr. 253/1957, oder nach dem Bundesgesetz über die Öffnung des Zugangs zum Markt der Bodenabfertigungsdienste auf Flughäfen (Flughafen-Bodenabfertigungsgesetz – FBG), BGBl. I Nr. 97/1998, berührt sind.
 (4) Die Bestimmungen der §§ 13 bis 16 dieser Verordnung gelten für Genehmigungsverfahren nach dem Bundesgesetz über die Binnenschifffahrt (Schifffahrtsgesetz – SchFG), BGBl. I Nr. 62/1997.
+(5) Die Bestimmungen der §§ 17 bis 20 dieser Verordnung gelten für Genehmigungsverfahren nach LFG sowie für Genehmigungsverfahren nach FBG.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40135657","since":"2012-01-24"} -->
@@ -141,7 +142,7 @@ language_status: "official"
 - 6. Prüfung der Prüfbefunde über Abnahmeprüfungen und wiederkehrenden Prüfungen, insbesondere gemäß §§ 7 bis 11 Arbeitsmittelverordnung (AM-VO), BGBl. II Nr. 164/2000.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40135666","since":"2012-01-24"} -->
+<!-- {"label":"§ 11","id":"NOR40198860","since":"2017-12-01","amended_by":"BGBl. II Nr. 307/2017"} -->
 
 **4. Teil**
 **Umweltverträglichkeitsprüfungsverfahren**
@@ -150,15 +151,17 @@ language_status: "official"
 (2) Soweit im Rahmen des Genehmigungsantrages gemäß Abs. 1 eisenbahnrechtliche Verwaltungsvorschriften berührt sind und daher Gutachten gemäß §§ 31a Abs. 1, 32a Abs. 3 und 33a Abs. 1 des Eisenbahngesetzes vorzulegen sind, ist zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmerschutzes § 5 Abs. 2 Z 1 bis Z 6 anzuwenden.
 (3) Soweit im Rahmen des Genehmigungsantrages gemäß Abs. 1 seilbahnrechtliche Verwaltungsvorschriften berührt sind und daher Sicherheitsberichte gemäß §§ 59 zweiter Satz und 60 des Seilbahngesetzes vorzulegen sind, ist zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmerschutzes § 8 Abs. 2 Z 1 bis Z 6 anzuwenden.
 (4) Soweit im Rahmen des Genehmigungsantrages gemäß Abs. 1 Verwaltungsvorschriften über die Binnenschifffahrt berührt sind und daher Nachweise gemäß § 48 des Schifffahrtsgesetzes vorzulegen sind, ist zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmerschutzes § 14 Abs. 2 Z 1 bis 6 anzuwenden.
+(5) Soweit im Rahmen des Genehmigungsantrages gemäß Abs. 1 Verwaltungsvorschriften über die Zivilluftfahrt berührt sind und daher Nachweise gemäß § 69 Abs. 1, § 78 Abs. 1, § 80b Abs. 1 und § 122 Abs. 1 LFG vorzulegen sind, ist zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmer/innenschutzes § 17 Abs. 2 Z 1 bis 6 anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40135667","since":"2012-01-24"} -->
+<!-- {"label":"§ 12","id":"NOR40198861","since":"2017-12-01","amended_by":"BGBl. II Nr. 307/2017"} -->
 
 **Fertigstellungsanzeige, Nachkontrolle**
 § 12. (1) Im Rahmen einer Fertigstellungsanzeige gemäß § 20 Abs. 1 oder § 24h Abs. 1 des Umweltverträglichkeitsprüfungsgesetzes 2000 sowie im Rahmen einer Nachkontrolle gemäß § 22 Abs. 1 oder § 26 Abs. 5 des Umweltverträglichkeitsprüfungsgesetzes 2000 ist auch die Einhaltung der Anforderungen des Arbeitnehmerschutzes nachzuweisen.
 (2) Soweit im Rahmen einer Abnahmeprüfung gemäß § 20 Abs. 2 oder einer Überprüfung gemäß § 24h Abs. 2 des Umweltverträglichkeitsprüfungsgesetzes 2000 eisenbahnrechtliche Verwaltungsvorschriften berührt sind und daher Prüfbescheinigungen oder Erklärungen gemäß § 34b des Eisenbahngesetzes vorzulegen sind, ist zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmerschutzes § 6 Abs. 2 Z 1 bis 6 anzuwenden. Im Rahmen einer Nachkontrolle gemäß § 22 Abs. 1 oder § 24h Abs. 5 des Umweltverträglichkeitsprüfungsgesetzes 2000 sind zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmerschutzes die Prüfungen gemäß § 6 Abs. 2 Z 1 bis 6 nachzuweisen.
 (3) Soweit im Rahmen einer Abnahmeprüfung gemäß § 20 Abs. 2 des Umweltverträglichkeitsprüfungsgesetzes seilbahnrechtliche Verwaltungsvorschriften berührt sind, ist zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmerschutzes § 9 Abs. 2 Z 1 bis 7 anzuwenden. Im Rahmen einer Nachkontrolle gemäß § 22 Abs. 1 des Umweltverträglichkeitsprüfungsgesetzes 2000 sind zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmerschutzes die Prüfungen gemäß § 9 Abs. 2 Z 1 bis 7 nachzuweisen.
 (4) Soweit im Rahmen einer Abnahmeprüfung gemäß § 20 Abs. 2 des Umweltverträglichkeitsprüfungsgesetzes Verwaltungsvorschriften über die Binnenschifffahrt berührt sind, ist zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmerschutzes § 15 Abs. 2 Z 1 bis 6 anzuwenden.
+(5) Soweit im Rahmen einer Abnahmeprüfung gemäß § 20 Abs. 2 UVP-G 2000 luftfahrtrechtliche Verwaltungsvorschriften berührt sind, ist zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmer/innenschutzes § 18 Abs. 2 Z 1 bis 6 anzuwenden. Im Rahmen einer Nachkontrolle gemäß § 22 Abs. 1 UVP-G 2000 sind zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmer/innenschutzes die Prüfungen gemäß § 18 Abs. 2 Z 1 bis 6 nachzuweisen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40135668","since":"2012-01-24"} -->
@@ -218,12 +221,80 @@ language_status: "official"
 - 7. Nachweis der Durchführung der Sicherheits- und Gesundheitsschutzkennzeichnung gemäß Kennzeichnungsverordnung (KennV), BGBl. II Nr. 101/1997 und gemäß Schifffahrt-ArbeitnehmerInnenschutzverordnung (SchiffAV), BGBl. II Nr. 260/2009.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40135672","since":"2012-01-24"} -->
+<!-- {"label":"§ 17","id":"NOR40198863","since":"2017-12-01","amended_by":"BGBl. II Nr. 307/2017"} -->
 
 **6. Teil**
+**Luftfahrtrechtliches Verfahren**
+**Bewilligung**
+§ 17. (1) Im Rahmen nachstehender Anträge ist auch die Einhaltung der Anforderungen des Arbeitnehmer/innenschutzes nachzuweisen:
+- 1. Antrag auf Erteilung der Zivilflugplatz-Bewilligung gemäß § 69 Abs. 1 LFG,
+- 2. Antrag auf Errichtung oder wesentliche Änderung einer Bodeneinrichtung auf einem Zivilflugplatz (zivile Bodeneinrichtung) gemäß § 78 Abs. 1 LFG,
+- 3. Antrag auf Erteilung einer Zivilflugplatz-Bewilligung für Hubschrauberlandeflächen bei Krankenhäusern gemäß § 80b Abs. 1 LFG,
+- 4. Antrag auf Errichtung oder wesentliche Änderung von ortsfesten Anlagen für Zwecke der Flugsicherung (Flugsicherungsanlagen) gemäß § 122 Abs. 1 LFG.
+(2) Nachweise gemäß Abs. 1 haben zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmer/innenschutzes insbesondere zu umfassen:
+- 1. Prüfung der Einhaltung der Sicherheits- und Gesundheitsschutzdokumente gemäß § 5 ASchG und der DOK-VO,
+- 2. Prüfung der Einhaltung der Unterlage für spätere Arbeiten gemäß § 8 BauKG,
+- 3. Prüfung der Einhaltung der Explosionsschutzdokumente gemäß VEXAT,
+- 4. Prüfung der Einhaltung der Rechtsvorschriften gemäß § 33 Abs. 3 Z 2 ASchG sowie gemäß Anhang A und Anhang B AM-VO,
+- 5. Prüfung der Einhaltung sonstiger Arbeitnehmer/innenschutzvorschriften, insbesondere des ASchG und der in Durchführung des ASchG erlassenen Verordnungen,
+- 6. Prüfung des Vorliegens der Voraussetzungen gemäß § 95 Abs. 3 Z 2 ASchG.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40198864","since":"2017-12-01","amended_by":"BGBl. II Nr. 307/2017"} -->
+
+**Betriebsaufnahmebewilligung und Bewilligung**
+§ 18. (1) Im Rahmen nachstehender Anträge ist auch die Einhaltung der Anforderungen des Arbeitnehmer/innenschutzes nachzuweisen:
+- 1. Antrag auf Erteilung der Betriebsaufnahmebewilligung gemäß § 73 Abs. 2 LFG,
+- 2. Antrag auf Benützung einer Bodeneinrichtung auf einem Zivilflugplatz (zivile Bodeneinrichtung) gemäß § 78 Abs. 1 LFG,
+- 3. Antrag auf Erteilung einer Betriebsaufnahmebewilligung für Hubschrauber-Landeflächen bei Krankenhäusern gemäß § 80b Abs. 1 in Verbindung mit § 73 LFG,
+- 4. Antrag auf den Betrieb von ortsfesten Anlagen für Zwecke der Flugsicherung (Flugsicherungsanlagen) gemäß § 122 Abs. 1 LFG.
+(2) Nachweise gemäß Abs. 1 haben zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmer/innenschutzes insbesondere zu umfassen:
+- 1. Prüfbefunde über die Abnahmeprüfungen, insbesondere gemäß § 7 AM-VO,
+- 2. Nachweis der Durchführung der Sicherheits- und Gesundheitsschutzkennzeichnung gemäß KennV,
+- 3. Nachweis der Aktualisierung der Dokumente gemäß § 17 Abs. 2 Z 1 bis 3,
+- 4. Nachweis der Einhaltung und Umsetzung der Rechtsvorschriften gemäß § 17 Abs. 2 Z 4,
+- 5. Nachweis der Einhaltung und Umsetzung sonstiger Arbeitnehmer/innenschutzvorschriften gemäß § 17 Abs. 2 Z 5,
+- 6. Nachweis der Einhaltung und Umsetzung der Voraussetzungen gemäß § 17 Abs. 2 Z 6.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40198865","since":"2017-12-01","amended_by":"BGBl. II Nr. 307/2017"} -->
+
+**Genehmigung**
+§ 19. (1) Im Rahmen nachstehender Anträge ist auch die Einhaltung der Anforderungen des Arbeitnehmer/innenschutzes nachzuweisen:
+- 1. Antrag auf Bewilligung der Ausübung der Tätigkeit einer Zivilluftfahrerschule gemäß § 46 Abs. 1 LFG,
+- 2. Antrag auf Erteilung einer Betriebsaufnahmebewilligung oder eines Luftverkehrsbetreiberzeugnisses gemäß § 108 LFG,
+- 3. Antrag auf Erteilung einer Bewilligung (Vermietungsbewilligung) gemäß § 116 Abs. 1 LFG,
+- 4. Antrag auf erstmalige Erbringung von Bodenabfertigungsdiensten gemäß § 7 Abs. 1 FBG.
+(2) Nachweise gemäß Abs. 1 haben zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmer/innenschutzes insbesondere zu umfassen:
+- 1. Nachweise über die Bestellung geeigneter Personen gemäß § 3 Abs. 6 ASchG, die auf die Durchführung und Einhaltung der notwendigen Schutzmaßnahmen zu achten haben,
+- 2. Nachweise über die Bestellung der Sicherheitsvertrauenspersonen gemäß § 10 ASchG und SVP-VO,
+- 3. Nachweise über die sicherheitstechnische Betreuung gemäß § 73 ASchG,
+- 4. Nachweise über die arbeitsmedizinische Betreuung gemäß § 79 ASchG,
+- 5. Nachweise über die organisatorische Einordnung der Präventivfachkräfte gemäß § 83 Abs. 7 ASchG,
+- 6. Nachweise über die Einrichtung der Arbeitsschutzausschüsse gemäß §§ 88 und 88a ASchG,
+- 7. Nachweise über die Erstellung der Sicherheits- und Gesundheitsschutzdokumente gemäß §§ 4 und 5 ASchG und der DOK-VO,
+- 8. Nachweise über die Durchführung der Koordination gemäß § 8 ASchG.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40198866","since":"2017-12-01","amended_by":"BGBl. II Nr. 307/2017"} -->
+
+**Sonstige Nachweise**
+§ 20. (1) Im Rahmen von Anträgen zur nochmaligen Erbringung von Bodenabfertigungsdiensten gemäß § 7 Abs. 1 FBG ist auch die Einhaltung der Anforderungen des Arbeitnehmer/innenschutzes nachzuweisen.
+(2) Nachweise gemäß Abs. 1 haben zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmer/innenschutzes insbesondere zu umfassen:
+- 1. Prüfung der Aktualisierung und Umsetzung der Sicherheits- und Gesundheitsschutzdokumente gemäß § 5 ASchG, der Unterlage für spätere Arbeiten gemäß § 8 BauKG und der Explosionsschutzdokumente gemäß VEXAT,
+- 2. Prüfung der Einhaltung und Umsetzung der Rechtsvorschriften gemäß § 33 Abs. 3 Z 2 ASchG sowie Anhang A und Anhang B AM-VO,
+- 3. Prüfung der Einhaltung und Umsetzung sonstiger Arbeitnehmer/innenschutzvorschriften, insbesondere des ASchG und der in Durchführung des ASchG erlassenen Verordnungen,
+- 4. Prüfung der Einhaltung der Maßnahmen gemäß § 95 Abs. 3 Z 2 ASchG bei erteilten Ausnahmegenehmigungen,
+- 5. Prüfung der Durchführung der Sicherheits- und Gesundheitsschutzkennzeichnung gemäß KennV sowie
+- 6. Prüfung der Prüfbefunde über Abnahmeprüfungen und wiederkehrende Prüfungen, insbesondere gemäß §§ 7 bis 11 AM-VO.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40198862","since":"2017-12-01","amended_by":"BGBl. II Nr. 307/2017"} -->
+
+**7. Teil**
 **Übergangs- und Schlussbestimmungen**
 **Außerkrafttreten**
-§ 17. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Verkehr, Innovation und Technologie über die Berücksichtigung der Erfordernisse des Arbeitnehmerschutzes und über den Nachweis der Einhaltung in Genehmigungsverfahren des Verkehrswesens (Arbeitnehmerschutzverordnung Verkehr – AVO Verkehr), BGBl. II Nr. 422/2006, zuletzt geändert durch BGBl. II Nr. 302/2011, außer Kraft.
+§ 21. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Verkehr, Innovation und Technologie über die Berücksichtigung der Erfordernisse des Arbeitnehmerschutzes und über den Nachweis der Einhaltung in Genehmigungsverfahren des Verkehrswesens (Arbeitnehmerschutzverordnung Verkehr – AVO Verkehr), BGBl. II Nr. 422/2006, zuletzt geändert durch BGBl. II Nr. 302/2011, außer Kraft.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40198867","since":"2017-11-09","amended_by":"BGBl. II Nr. 307/2017"} -->
