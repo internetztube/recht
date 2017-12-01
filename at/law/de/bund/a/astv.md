@@ -23,7 +23,7 @@ language_status: "official"
 (5) Der 6. Abschnitt dieser Verordnung gilt für Gebäude auf Baustellen, in denen ständige Arbeitsplätze eingerichtet sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12115124","since":"1999-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40198868","since":"2017-12-01","amended_by":"BGBl. II Nr. 309/2017"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen für Arbeitsstätten**
@@ -40,10 +40,10 @@ language_status: "official"
 (4) Verkehrswege sind so zu gestalten, daß sie auf ihrer tatsächlichen nutzbaren Gesamtbreite eine lichte Höhe von mindestens 2,0 m aufweisen.
 (5) Rampen mit Fußgängerverkehr sind so zu gestalten, daß sie keine größere Neigung als 1:10 aufweisen.
 (6) Der Abstand, in dem Verkehrswege mit Fahrzeugverkehr an Türen, Toren, Durchgängen oder Treppenaustritten vorbeiführen, ist so zu bemessen, daß diese gefahrlos benutzt werden können. Wenn dieser Abstand 1,0 m unterschreitet, sind geeignete Maßnahmen zu treffen, um eine Gefährdung zu vermeiden, wie Hinweise auf den Querverkehr, Abschrankungen oder Lichtsignale.
-(7) Es ist dafür zu sorgen, daß Verkehrswege
+(7) Es ist dafür zu sorgen, dass Verkehrswege
 - 1. möglichst eben, ausreichend tragfähig und sicher befestigt sind,
-- 2. so beleuchtbar sind, daß die Beleuchtungsstärke mindestens 30 Lux beträgt, und
-- 3. bei jeder Witterung gefahrlos benützbar sind.
+- 2. bei jeder Witterung gefahrlos benützbar sind und
+- 3. so beleuchtbar sind, dass die Beleuchtungsstärke innerhalb von Gebäuden mindestens 30 Lux beträgt und im Freien für eine sichere Benützung des Verkehrswegs ausreichend ist. Die Beleuchtungseinrichtungen müssen so angeordnet und ausgeführt sein, dass keine Blendung erfolgt und eine Verwechslung mit Signalen ausgeschlossen ist.
 (8) Auf Verkehrswegen sind Hindernisse, einzelne Stufen oder Vertiefungen zu vermeiden. Ist dies nicht möglich, sind
 - 1. Hindernisse oder einzelne Stufen so zu sichern oder zu kennzeichnen, daß eine Gefährdung vermieden wird,
 - 2. Vertiefungen tragsicher und unverschiebbar abzudecken oder, sofern auch dies nicht möglich ist, so zu sichern oder zu kennzeichnen, daß eine Gefährdung vermieden wird.
@@ -276,18 +276,25 @@ language_status: "official"
 (2) Werden sinnes- oder bewegungsbehinderte Arbeitnehmer/innen beschäftigt, ist durch geeignete technische oder organisatorische Maßnahmen sicherzustellen, daß diese den Eintritt einer Gefahr rechtzeitig wahrnehmen können und ihnen im Gefahrenfall das rasche und sichere Verlassen der Arbeitsstätte möglich ist.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12115139","since":"1999-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40198869","since":"2017-12-01","amended_by":"BGBl. II Nr. 309/2017"} -->
 
 **Fluchtwege, gesicherte Fluchtbereiche, Notausgänge**
 § 17. (1) Arbeitsstätten sind so zu gestalten, daß von jedem Punkt der Arbeitsstätte aus
 - 1. nach höchstens 10 m ein Verkehrsweg erreicht wird, der in seinem gesamten Verlauf bis zum Endausgang den Anforderungen der §§ 18 und 19 entspricht (Fluchtweg) und
 - 2. nach höchstens 40 m jene Bereiche, durch die der Fluchtweg führt (wie zB Gänge, Stiegenhäuser, Foyers), in ihrem gesamten Verlauf bis zum Endausgang den Anforderungen des § 21 entsprechen (gesicherte Fluchtbereiche).
+(1a) Liegen keine anderen Gefährdungen als durch Brandeinwirkung (insbesondere keine chemische oder mechanische Gefährdung) vor, und ist in jedem Geschoß ein weiterer und möglichst entgegengesetzt liegender Ausgang vorhanden, der direkt ins Freie, in einen gesicherten Fluchtbereich oder in einen anderen Brandabschnitt führt, so kann die Fluchtweglänge abweichend von Abs. 1 Z 2 betragen:
+- 1. höchstens 50 m bei Räumen mit einer lichten Raumhöhe von mindestens 10 m,
+- 2. höchstens 50 m bei Räumen mit einer lichten Raumhöhe von mindestens 5 m bei Vorhandensein einer automatischen Brandmeldeanlage mindestens im Schutzumfang „Brandabschnittsschutz“ mit Rauchmeldern,
+- 3. höchstens 70 m bei Räumen mit einer lichten Raumhöhe von mindestens 10 m bei Vorhandensein einer automatischen Brandmeldeanlage mindestens im Schutzumfang „Brandabschnittsschutz“, mit Rauchmeldern,
+- 4. höchstens 70 m bei Vorhandensein einer Rauch- und Wärmeabzugsanlage, welche durch eine automatische Brandmeldeanlage mindestens im Schutzumfang „Brandabschnittsschutz“ mit Rauchmeldern angesteuert wird.
+(1b) Ist die lichte Höhe nicht an allen Punkten des Raumes gleich, so ist zur Beurteilung die durchschnittliche Raumhöhe heranzuziehen.
+(1c) Sind überwiegend ortsunkundige Personen (z. B. Kund/innen) auf den Fluchtweg angewiesen, ist ergänzend zu Abs. 1a durch geeignete technische oder organisatorische Maßnahmen sicherzustellen, dass der Eintritt einer Gefahr rechtzeitig wahrgenommen werden kann und im Gefahrenfall das rasche und sichere Verlassen der Arbeitsstätte möglich ist (z. B. Sicherheitsüberwachungseinrichtungen, Ordnerdienste).
 (2) Weiters sind Arbeitsstätten so zu gestalten, daß
 - 1. aus jedem Arbeitsraum ein Ausgang direkt auf einen Fluchtweg führt und
 - 2. aus folgenden Arbeitsräumen mindestens zwei hinreichend weit voneinander entfernte und nach Möglichkeit auf verschiedenen Seiten des Raumes liegende Ausgänge direkt auf einen Fluchtweg führen:
   - a) Arbeitsräume mit einer Bodenfläche von mehr als 200 m2, in denen mehr als 20 Arbeitnehmer/innen beschäftigt werden oder
   - b) Arbeitsräume mit einer Bodenfläche von mehr als 500 m2.
-(3) Als Endausgänge im Sinne des Abs. 1 gelten jene Ausgänge, die in einen sicheren, öffentlich zugänglichen Bereich im Freien führen.
+(3) Als Endausgänge im Sinne des Abs. 1 gelten jene Ausgänge, die in einen sicheren, öffentlich zugänglichen Bereich im Freien führen sowie direkte Ausgänge zu einem sicheren Ort des angrenzenden Geländes im Freien.
 (4) Folgende Ausgänge sind entsprechend den Anforderungen der §§ 18 und 20 zu gestalten (Notausgänge):
 - 1. alle Ausgänge im Verlauf von Fluchtwegen,
 - 2. der Endausgang am Ende eines Fluchtweges.
@@ -298,7 +305,7 @@ language_status: "official"
 - 2. dem Abs. 2 Z 2 lit. b nicht entsprechende Arbeitsräume mit Stichtag 31. Dezember 1998.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12115140","since":"1999-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40198870","since":"2017-12-01","amended_by":"BGBl. II Nr. 309/2017"} -->
 
 **Abmessungen von Fluchtwegen und Notausgängen**
 § 18. (1) Fluchtwege müssen folgende nutzbare Mindestbreite aufweisen:
@@ -306,15 +313,14 @@ language_status: "official"
 - 2. für höchstens 120 Personen: 1,2 m;
 - 3. bei mehr als 120 Personen erhöht sich die Breite nach Z 2 für je weitere zehn Personen um jeweils 0,1 m.
 (2) Notausgänge müssen folgende nutzbare Mindestbreite aufweisen:
-- 1. für höchstens 20 Personen: 0,8 m;
-- 2. für höchstens 40 Personen: 0,9 m;
-- 3. für höchstens 60 Personen: 1,0 m;
-- 4. für höchstens 120 Personen: 1,2 m;
-- 5. bei mehr als 120 Personen erhöht sich die Breite nach Z 4 für je weitere zehn Personen um jeweils 0,1 m.
+- 1. für höchstens 40 Personen: 0,8 m;
+- 2. für höchstens 80 Personen: 0,9 m;
+- 3. für höchstens 120 Personen: 1,0 m;
+- 4. bei mehr als 120 Personen erhöht sich die Breite nach Z 3 für je weitere zehn Personen um jeweils 0,1 m.
 (3) Die Personenzahlen in Abs. 1 und 2 bezeichnen jeweils
 - 1. die höchstmögliche zu erwartende Anzahl gleichzeitig anwesender Personen, die im Gefahrenfall auf den Fluchtweg oder Notausgang angewiesen sein könnten oder
 - 2. sofern ein Fluchtweg mehr als drei Geschoße miteinander verbindet, nur die höchstmögliche zu erwartende Anzahl gleichzeitig in drei unmittelbar übereinanderliegenden Geschoßen anwesender Personen, die im Gefahrenfall auf den Fluchtweg oder Notausgang angewiesen sein könnten.
-(4) Die nach Abs. 2 erforderliche nutzbare Mindestbreite von Notausgängen darf auf unmittelbar nebeneinander liegende Ausgänge aufgeteilt werden, sofern die nutzbare Breite eines jeden Ausganges mindestens 0,8 m beträgt.
+(4) Die nach Abs. 2 erforderliche nutzbare Mindestbreite von Notausgängen darf auf unmittelbar nebeneinander liegende Ausgänge aufgeteilt werden, sofern die nutzbare Breite eines jeden Ausganges mindestens 0,8 m beträgt. Liegen zwei Notausgänge im Abstand von maximal 20 cm nebeneinander, gelten sie als ein Notausgang.
 (5) Fluchtwege dürfen in Fluchtrichtung für eine Länge von höchstens 2,0 m in unmittelbar nebeneinanderliegende Abschnitte unterteilt werden, sofern die nutzbare Breite jedes einzelnen Abschnittes mindestens 0,8 m beträgt.
 (6) Stehen mehrere Notausgänge zur Verfügung, so ist unter Berücksichtigung der zulässigen Fluchtweglängen, der baulichen Gegebenheiten (zB Raumaufteilung), der Lage der ortsgebundenen Arbeitsplätze und der Nutzungsart der Räume
 - 1. die Personenzahl nach Abs. 3 auf die Notausgänge aufzuteilen und
