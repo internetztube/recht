@@ -47,7 +47,9 @@ Beilagen zu den in sublit. aa bis cc genannten Prüfungen jedoch nur drei Jahre 
 § 4. Die Festlegung der Aufbewahrungsfristen für Erziehungsbögen, Gesundheitsblätter sowie in dieser Verordnung nicht genannte Aufzeichnungen, die bis zum Ablauf des 31. August 2016 angefertigt wurden, obliegt der zuständigen Schulbehörde.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40199381","since":"2016-09-01","amended_by":"BGBl. II Nr. 350/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40199382","since":"2017-12-05","amended_by":"BGBl. II Nr. 350/2017"} -->
 
 **In- und Außerkrafttreten**
-§ 5. Diese Verordnung tritt mit 1. September 1978 in Kraft.
+§ 5. (1) Diese Verordnung tritt mit 1. September 1978 in Kraft.
+(2) § 1 samt Überschrift, die Überschrift des § 2, die §§ 3 und 4 samt Überschriften sowie die Überschrift des § 5 in der Fassung der Verordnung BGBl. II Nr. 350/2017 treten mit 1. September 2016 in Kraft.
+(3) Diese Verordnung tritt mit Ablauf des 31. August 2076 außer Kraft.

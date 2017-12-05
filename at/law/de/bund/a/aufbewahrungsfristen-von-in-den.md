@@ -40,7 +40,9 @@ language_status: "official"
 § 4. Soweit eine im § 1 genannte Schule aufgelassen wird, sind die bis zum Ablauf des 31. August 2016 angefertigten Aufzeichnungen bzw. Protokolle vom Bundesministerium für Bildung zur Aufbewahrung bis zum Ablauf der Aufbewahrungsfrist zu übernehmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40199383","since":"2016-09-01","amended_by":"BGBl. II Nr. 350/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40199375","since":"2017-12-05","amended_by":"BGBl. II Nr. 350/2017"} -->
 
 **In- und Außerkrafttreten**
-§ 5. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+§ 5. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(2) Die §§ 1 und 2 jeweils samt Überschriften, die Überschrift des § 3 und § 4 samt Überschrift sowie die Überschrift des § 5 in der Fassung der Verordnung BGBl. II Nr. 350/2017 treten mit 1. September 2016 in Kraft.
+(3) Diese Verordnung tritt mit Ablauf des 31. August 2076 außer Kraft.
