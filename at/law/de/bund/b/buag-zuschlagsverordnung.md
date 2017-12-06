@@ -13,7 +13,7 @@ language_status: "official"
 # BUAG-Zuschlagsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40166699","since":"2015-01-01","amended_by":"BGBl. II Nr. 357/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40199384","since":"2017-12-06","amended_by":"BGBl. II Nr. 351/2017"} -->
 
 **Zuschlag – Urlaub**
 § 1. (1) Der Zuschlag zum Lohn, der gemäß § 21a in Verbindung mit § 21 Abs. 1 und 2 des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG) zur Bestreitung des Aufwandes für den Sachbereich der Urlaubsregelung einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für eine Anwartschaftswoche das 11,85fache des um 20% erhöhten kollektivvertraglichen Stundenlohnes gemäß § 21a Abs. 3 und 4 BUAG, soweit Abs. 2 nicht anderes bestimmt.
@@ -21,6 +21,7 @@ language_status: "official"
 - 1. für Arbeitnehmer, für die eine kollektivvertraglich geregelte wöchentliche Normalarbeitszeit von 39 Stunden gilt, das 11,55fache
 - 2. für Arbeitnehmer, für die eine kollektivvertraglich geregelte wöchentliche Normalarbeitszeit von weniger als 39 Stunden gilt, das 11,4fache
 des um 20% erhöhten kollektivvertraglichen Stundenlohnes gemäß § 21a Abs. 3 und 4 BUAG.
+(3) Für die Berechnung des für Lehrlinge zu leistenden Zuschlags ist der kollektivvertragliche Stundenlohn zu Grunde zu legen, der sich für den einzelnen Lehrling auf Grund der gesetzlichen oder kollektivvertraglich festgelegten wöchentlichen Arbeitszeit für die Arbeitsstunde ergibt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40123583","since":"2011-01-01"} -->
@@ -57,7 +58,7 @@ der in der Anwartschaftsperiode geleisteten Zuschläge (§ 1).
 § 5. Der Zuschlag zum Lohn, der gemäß § 21a in Verbindung mit § 21 Abs. 1 und 3 BUAG zur Bestreitung des Aufwandes für die Abfertigungsregelung (Abfertigungsbeiträge an die Betriebliche Vorsorgekasse gemäß § 33b BUAG und Abfertigungen nach Abschnitt III BUAG) einschließlich der anteiligen Verwaltungskosten zu entrichten ist, beträgt für die Zuschlagszeiträume 2017/1 bis 2017/12 für eine Kalenderwoche (Beschäftigungswoche) das 1,5fache des um 20% erhöhten kollektivvertraglichen Stundenlohnes gemäß § 21a Abs. 3 und 4 BUAG.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40187876","since":"2016-11-25","amended_by":"BGBl. II Nr. 344/2016"} -->
+<!-- {"label":"§ 6","id":"NOR40199386","since":"2017-12-06","amended_by":"BGBl. II Nr. 351/2017"} -->
 
 **Inkrafttreten**
 § 6. (1) Diese Verordnung tritt mit 1. Jänner 2011 in Kraft.
@@ -69,3 +70,4 @@ der in der Anwartschaftsperiode geleisteten Zuschläge (§ 1).
 (6) § 1, § 3a und § 5 in der Fassung der Verordnung BGBl. II Nr. 357/2014 treten mit 1. Jänner 2015 in Kraft. Für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Kalenderwochen (Beschäftigungswochen) oder Teile davon, die vor dem 1. Jänner 2015 liegen, ist § 5 in der bis dahin geltenden Fassung weiterhin anzuwenden.
 (7) § 5 in der Fassung der Verordnung BGBl. II Nr. 400/2015 tritt mit 1. Jänner 2016 in Kraft. Für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Kalenderwochen (Beschäftigungswochen) oder Teile davon, die vor dem 1. Jänner 2016 liegen, ist § 5 in der bis dahin geltenden Fassung weiterhin anzuwenden.
 (8) § 5 in der Fassung der Verordnung BGBl. II Nr. 344/2016 tritt mit 1. Jänner 2017 in Kraft. Für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Kalenderwochen (Beschäftigungswochen) oder Teile davon, die vor dem 1. Jänner 2017 liegen, ist § 5 in der bis dahin geltenden Fassung weiterhin anzuwenden.
+(9) § 5 in der Fassung der Verordnung BGBl. II Nr. 351/2017 tritt mit 1. Jänner 2018 in Kraft. Für die Berechnung, Vorschreibung und Eintreibung von Zuschlägen für Kalenderwochen (Beschäftigungswochen) oder Teile davon, die vor dem 1. Jänner 2018 liegen, ist § 5 in der bis dahin geltenden Fassung weiterhin anzuwenden.
