@@ -13,11 +13,12 @@ language_status: "official"
 # Trinkwasserverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40079601","since":"2006-07-07","amended_by":"BGBl. II Nr. 254/2006"} -->
+<!-- {"label":"§ 1","id":"NOR40199466","since":"2017-12-12","amended_by":"BGBl. II Nr. 362/2017"} -->
 
 **Geltungsbereich**
 § 1. (1) Diese Verordnung regelt die Anforderungen an die Qualität von Wasser für den menschlichen Gebrauch.
 (2) Diese Verordnung ist nicht anwendbar auf natürliche Mineralwässer gemäß der Mineralwasser- und Quellwasserverordnung, BGBl. II Nr. 309/1999, in der jeweils geltenden Fassung.
+(2a) Diese Verordnung ist nicht anwendbar auf Wasser für den menschlichen Gebrauch, welches im Rahmen von Auslandseinsätzen gemäß § 2 Abs. 1 lit. d des Wehrgesetzes 2001, BGBl. I Nr. 146/2001, zuletzt geändert durch BGBl. I Nr. 65/2015, verwendet wird. Die Anforderung, wonach das Wasser geeignet sein muss, ohne Gefährdung der menschlichen Gesundheit getrunken oder verwendet zu werden, bleibt bestehen.
 (3) Bei allen personenbezogenen Formulierungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 2
@@ -160,7 +161,7 @@ Wenn auf Grund der Anforderungen gemäß Anhang II keine Untersuchung auf Pestiz
 (2) Abs. 1 darf nicht angewendet werden, wenn ein Parameterwert während der vorangegangenen zwölf Monate über insgesamt mehr als 30 Tage nicht eingehalten worden ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40172723","since":"2015-08-01","amended_by":"BGBl. II Nr. 208/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40199474","since":"2017-12-12","amended_by":"BGBl. II Nr. 362/2017"} -->
 
 **Schlussbestimmungen**
 § 10. (1) Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Monatsersten in Kraft.
@@ -173,6 +174,7 @@ Wenn auf Grund der Anforderungen gemäß Anhang II keine Untersuchung auf Pestiz
 außer Kraft.
 (3) Befristete Bescheide gemäß der Trinkwasser-Ausnahmeverordnung, BGBl. Nr. 384/1993, in der Fassung der Verordnung BGBl. Nr. 287/1996 bleiben bis zum Ablauf ihrer Befristung, längstens jedoch bis zum 1. Dezember 2003, in Kraft.
 (4) Die Verordnung BGBl. II Nr. 208/2015 tritt mit dem ihrer Kundmachung folgenden Monatsersten in Kraft, ausgenommen § 5 Z 4 erster Satz, welcher mit 1. Juli 2016 in Kraft tritt. Die Indikatorparameter für die Radioaktivität gemäß Anhang I Teil C sind für Wasserversorgungsanlagen, die aufgrund der bisher geltenden Bestimmungen untersucht wurden, innerhalb einer Frist von fünf Jahren ab Inkrafttreten der Verordnung BGBl. II Nr. 208/2015 zu ermitteln.
+(5) § 5 Z 2, 3, 6 und 7, § 6 Abs. 2 Z 3 und 4, § 7, § 8 Abs. 6, § 11, Anhang I Teil B Anmerkung 1 und Teil C sowie Anhang II in der Fassung der Verordnung BGBl. II Nr. 362/2017 treten mit 1. Jänner 2018 in Kraft. Bestehende Ausnahmen gemäß § 7 Z 3 sowie gemäß Anhang II Teil B Anmerkung 2 der Verordnung in der bisher geltenden Fassung, bleiben bis zum Ablauf der Befristung, längstens jedoch fünf Jahre ab dem Inkrafttreten der Verordnung BGBl. II Nr. 362/2017, in Geltung.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40172724","since":"2015-08-01","amended_by":"BGBl. II Nr. 208/2015"} -->
@@ -475,45 +477,76 @@ Anmerkung 6: Wird weniger als 10 m³ Wasser pro Tag aus einer Wasserversorgungsa
 Anmerkung 1: Für die Berechnung der Mengen werden Durchschnittswerte – ermittelt über ein Kalenderjahr – zugrunde gelegt.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40172727","since":"2015-08-01","amended_by":"BGBl. II Nr. 208/2015"} -->
+<!-- {"label":"Anl. 3","id":"NOR40199475","since":"2017-12-12","amended_by":"BGBl. II Nr. 362/2017"} -->
 
 **Anhang III**
 Spezifikationen für die Analyse der Parameter
-1. Parameter, für die Analyseverfahren spezifiziert sind
-Die nachstehenden Verfahrensgrundsätze für mikrobiologische Parameter haben, sofern ein CEN/ISO-Verfahren angegeben ist, Referenzfunktion. Wird ein anderes als das angegebene Verfahren eingesetzt, ist nachzuweisen, dass das eingesetzte Verfahren vergleichbare Ergebnisse zum Referenzverfahren liefert.
-Coliforme Bakterien und Escherichia coli (E. coli) (ÖNORM ISO 9308-1)
-Enterokokken (ÖNORM ISO 7899-2)
-Pseudomonas aeruginosa (ÖNORM EN 12780)
-Bestimmung kultivierbarer Mikroorganismen Koloniezahl bei
-22°C (ÖNORM EN ISO 6222)
-Bestimmung kultivierbarer Mikroorganismen Koloniezahl bei 37°C (ÖNORM EN ISO 6222)
-Clostridium perfringens (einschließlich Sporen) Membranfiltration, dann anaerobe Bebrütung der Membran auf m-CP-Agar (siehe Anmerkung 1) bei 44 ± 1°C über 21 ± 3 Stunden. Auszählen aller dunkelgelben Kolonien, die nach einer Bedampfung mit Ammoniumhydroxid über eine Dauer von 20 bis 30 Sekunden rosafarben oder rot werden.
-Anmerkung 1: Zusammensetzung des m-CP-Agar:
-| Basismedium |
-| Tryptose | 30 g |
-| Hefeextrakt | 20 g |
-| Saccharose | 5 g |
-| L-Cysteinhydrochlorid | 1 g |
-| MgSO4•7H2O | 0,1 g |
-| Bromkresolpurpur | 40 mg |
-| Agar | 15 g |
-| Wasser | 1 000 ml |
-| Die Bestandteile des Basismediums auflösen und einen pH-Wert von 7,6 einstellen. Autoklavieren bei 121 °C für eine Dauer von 15 Minuten. Abkühlen lassen und Folgendes hinzufügen: |
-| D-Cycloserin | 400 mg |
-| Polymyxin-B-Sulfat | 25 mg |
-| Indoxyl-ß-D-Glukosid aufgelöst in 8 ml sterilem Wasser | 60 mg |
-| Filter-sterilisierte 0,5 %ige Phenolphtalein-Diphosphat-Lösung | 20 ml |
-| Filter-sterilisierte 4,5 %ige Lösung von FeCl3•6H2O | 2 ml |
-2. Parameter, für die Verfahrenskennwerte spezifiziert sind
-- 2.1. Für folgende Parameter sollen die spezifizierten Verfahrenskennwerte gewährleisten, dass das verwendete Analyseverfahren mindestens geeignet ist, dem Parameterwert entsprechende Konzentrationen mit den nachstehend genannten Spezifikationen für Richtigkeit, Präzision und Nachweisgrenze zu messen.
-Unabhängig von der Empfindlichkeit des verwendeten Analyseverfahrens ist das Ergebnis mindestens bis auf die gleiche Dezimalstelle wie bei dem jeweiligen Parameterwert in Anhang I Teile B und C anzugeben.
-| Parameter | Richtigkeit in % des Parameter- wertes (Anm. 1) | Präzision in % des Parameter- wertes (Anm. 2) | Nachweis- grenze in % des Para- meterwertes (Anm. 3) | Bedingungen | Anmerkungen |
-| Acrylamid | Anhand der Produkt- spezifikation zu kontrollieren |
+Die für die Zwecke der Überwachung und zum Nachweis der Einhaltung dieser Verordnung verwendeten Analyseverfahren müssen im Einklang mit der Norm EN ISO/IEC 17025 oder anderen gleichwertigen international anerkannten Normen validiert und dokumentiert werden. Diese Analyseverfahren müssen in einer gemäß dem Akkreditierungsgesetz 2012 akkreditierten Konformitätsbewertungsstelle oder in einer Konformitätsbewertungsstelle in einem anderen Mitglied- oder Vertragsstaat der EU oder EWR-Staat mit einer dieser gleichzuhaltenden Akkreditierung im Rahmen der gewährten Akkreditierung durchgeführt werden.
+**Teil A**
+**Mikrobiologische Parameter, für die Analyseverfahren spezifiziert sind**
+Die nachstehenden Verfahrensgrundsätze für mikrobiologische Parameter haben, sofern ein CEN/ISO-Verfahren angegeben ist, Referenzfunktion. Andere als die genannten Verfahren dürfen angewendet werden, wenn die erzielten Ergebnisse nachweislich mindestens genauso zuverlässig sind, wie die mit den vorgegebenen Verfahren ermittelten Ergebnisse.
+Folgende Methoden für mikrobiologische Parameter haben Referenzfunktion:
+- a) Escherichia coli (E. coli) und coliforme Bakterien (EN ISO 9308-1 oder EN ISO 9308-2; die Methode EN ISO 9308-2 beruht auf der Untersuchung einer Probenmenge von 100 ml und ist somit für die Untersuchung einer Probenmenge von 250 ml nur bedingt geeignet.)
+- b) Enterokokken (EN ISO 7899-2)
+- c) Pseudomonas aeruginosa (EN ISO 16266)
+- d) Bestimmung kultivierbarer Mikroorganismen – Koloniezahl bei 22°C (EN ISO 6222)
+- e) Bestimmung kultivierbarer Mikroorganismen – Koloniezahl bei 37°C (EN ISO 6222)
+- f) Clostridium perfringens einschließlich Sporen (EN ISO 14189)
+**Teil B**
+**Chemische Parameter und Indikatorparameter, für die Verfahrenskennwerte spezifiziert sind**
+1. Chemische Parameter und Indikatorparameter
+Für die Parameter in Tabelle 1 sollen die spezifizierten Verfahrenskennwerte gewährleisten, dass das verwendete Analyseverfahren mindestens geeignet ist, dem Parameterwert entsprechende Konzentrationen mit der in Artikel 2 Absatz 2 der Richtlinie 2009/90/EG zur Festlegung technischer Spezifikationen für die chemische Analyse und die Überwachung des Gewässerzustands gemäß der Richtlinie 2000/60/EG des Europäischen Parlaments und des Rates, ABl. L Nr. 201 vom 1. August 2009, S. 36, definierten Bestimmungsgrenze von 30 % oder weniger des betreffenden Parameterwerts und der in Tabelle 1 spezifizierten Messunsicherheit zu messen. Das Ergebnis ist mit mindestens derselben Anzahl signifikanter Stellen anzugeben wie bei dem jeweiligen Parameterwert in Anhang I Teile B und C.
+**Tabelle 1**
+**Mindestverfahrenskennwert „Messunsicherheit“ (Anmerkung 1)**
+| Parameter | Messunsicherheit (Anmerkung 2) % des Parameterwerts (ausgenommen pH-Wert) | Anmerkungen |
+| Acrylamid | 40 | Anmerkung 6 |
+| Aluminium | 25 |
+| Ammonium | 40 |
+| Antimon | 40 |
+| Arsen | 30 |
+| Benzo(a)pyren | 50 | Anmerkung 7 |
+| Benzol | 40 |
+| Bor | 25 |
+| Bromat | 40 |
+| Cadmium | 25 |
+| Chlorid | 15 |
+| Chrom | 30 |
+| Leitfähigkeit | 20 |
+| Kupfer | 25 |
+| Cyanid | 30 | Anmerkung 8 |
+| 1,2-Dichlorethan | 40 |
+| Epichlorhydrin | 40 | Anmerkung 6 |
+| Fluorid | 20 |
+| Wasserstoffionen-Konzentration pH (ausgedrückt in pH-Einheiten) | 0,2 | Anmerkung 9 |
+| Eisen | 30 |
+| Blei | 25 |
+| Mangan | 30 |
+| Quecksilber | 30 |
+| Nickel | 25 |
+| Nitrat | 15 |
+| Nitrit | 20 |
+| Oxidierbarkeit | 50 | Anmerkung 10 |
+| Pestizide | 30 | Anmerkung 11 |
+| Polyzyklische aromatische Kohlenwasserstoffe | 50 | Anmerkung 12 |
+| Selen | 40 |
+| Natrium | 15 |
+| Sulfat | 15 |
+| Tetrachlorethen | 30 | Anmerkung 13 |
+| Trichlorethen | 40 | Anmerkung 13 |
+| Trihalomethane – insgesamt | 40 | Anmerkung 12 |
+| Gesamter organischer Kohlenstoff (TOC) | 30 | Anmerkung 14 |
+| Trübung | 30 | Anmerkung 15 |
+| Uran | 30 |
+| Vinylchlorid | 40 | Anmerkung 6 |
+**Tabelle 2**
+**Mindestverfahrenskennwerte „Richtigkeit“, „Präzision“ und „Nachweisgrenze“ (Anmerkung 16)**
+| Parameter | Richtigkeit (Anmerkung 3) % des Parameterwerts (ausgenommen pH-Wert) | Präzision (Anmerkung 4) % des Parameterwerts (ausgenommen pH-Wert) | Nachweisgrenze (Anmerkung 5) % des Parameterwerts (ausgenommen pH-Wert) | Anmerkungen |
+| Acrylamid | 25 | 25 | 25 | Anmerkung 6 |
 | Aluminium | 10 | 10 | 10 |
 | Ammonium | 10 | 10 | 10 |
 | Antimon | 25 | 25 | 25 |
 | Arsen | 10 | 10 | 10 |
-| Benzo-(a)- pyren | 25 | 25 | 25 |
+| Benzo(a)pyren | 25 | 25 | 25 |
 | Benzol | 25 | 25 | 25 |
 | Bor | 10 | 10 | 10 |
 | Bromat | 25 | 25 | 25 |
@@ -522,65 +555,68 @@ Unabhängig von der Empfindlichkeit des verwendeten Analyseverfahrens ist das Er
 | Chrom | 10 | 10 | 10 |
 | Leitfähigkeit | 10 | 10 | 10 |
 | Kupfer | 10 | 10 | 10 |
-| Cyanid | 10 | 10 | 10 |
-| 1,2-Dichlor- ethan | 25 | 25 | 10 |
-| Epichlorhydrin | Anhand der Produkt- spezifikation zu kontrollieren |
+| Cyanid | 10 | 10 | 10 | Anmerkung 8 |
+| 1,2-Dichlorethan | 25 | 25 | 10 |
+| Epichlorhydrin | 25 | 25 | 25 | Anmerkung 6 |
 | Fluorid | 10 | 10 | 10 |
+| Wasserstoffionen-Konzentration pH (ausgedrückt in pH-Einheiten) | 0,2 | 0,2 | Anmerkung 9 |
 | Eisen | 10 | 10 | 10 |
 | Blei | 10 | 10 | 10 |
 | Mangan | 10 | 10 | 10 |
-| Quecksilber | 20 | 10 | 10 |
+| Quecksilber | 20 | 10 | 20 |
 | Nickel | 10 | 10 | 10 |
 | Nitrat | 10 | 10 | 10 |
 | Nitrit | 10 | 10 | 10 |
-| Oxidierbarkeit | 25 | 25 | 10 | Anm. 4 |
-| Pestizide | 25 | 25 | 25 | Anm. 5 |
-| Polyzyklische aromatische Kohlen- wasserstoffe | 25 | 25 | 25 | Anm. 6 |
+| Oxidierbarkeit | 25 | 25 | 10 | Anmerkung 10 |
+| Pestizide | 25 | 25 | 25 | Anmerkung 11 |
+| Polyzyklische aromatische Kohlenwasserstoffe | 25 | 25 | 25 | Anmerkung 12 |
 | Selen | 10 | 10 | 10 |
 | Natrium | 10 | 10 | 10 |
 | Sulfat | 10 | 10 | 10 |
-| Tetrachlor- ethen | 25 | 25 | 10 | Anm. 7 |
-| Trichlorethen | 25 | 25 | 10 | Anm. 7 |
-| Trihalo- methane insgesamt | 25 | 25 | 10 | Anm. 6 |
+| Tetrachlorethen | 25 | 25 | 10 | Anmerkung 13 |
+| Trichlorethen | 25 | 25 | 10 | Anmerkung 13 |
+| Trihalomethane – insgesamt | 25 | 25 | 10 | Anmerkung 12 |
+| Trübung | 25 | 25 | 25 |
 | Uran | 10 | 10 | 10 |
-| Vinylchlorid | Anhand der Produkt- spezifikation zu kontrollieren |
-- 2.2. Für die Wasserstoffionen-Konzentration sollen die spezifizierten Verfahrenskennwerte gewährleisten, dass das verwendete Analyseverfahren geeignet ist, dem Parameterwert entsprechende Konzentrationen mit einer Richtigkeit von 0,2 pH-Einheiten und einer Präzision von 0,2 pH-Einheiten zu messen.
-| Anmerkung 1: | Richtigkeit ist die systematische Messabweichung, die sich als Differenz zwischen dem Mittelwert aus einer großen Anzahl von wiederholten Messungen und dem wahren Wert ergibt. |
-| Anmerkung 2: | Präzision ist die zufällige Messabweichung, die in der Regel als die Standardabweichung (innerhalb einer Messwertreihe und zwischen Messwertreihen) der Streuung von Ergebnissen um den Mittelwert ausgedrückt wird. Als annehmbare Präzision gilt die zweifache relative Standardabweichung. |
-| Anmerkung 3: | Nachweisgrenze ist entweder |
-| - die dreifache relative Standardabweichung (innerhalb einer Messwertreihe) einer natürlichen Probe mit einer niedrigen Konzentration des Parameters; oder |
-| - die fünffache relative Standardabweichung (innerhalb einer Messwertreihe) einer Blindprobe. |
-| Anmerkung 4: | Die Oxidation ist über 10 Minuten bei 100 °C in saurem Milieu mittels Permanganat durchzuführen. |
-| Anmerkung 5: | Die Verfahrenskennwerte gelten für jedes einzelne Pestizid und hängen von dem betreffenden Pestizid ab. |
-| Anmerkung 6: | Die Verfahrenskennwerte gelten für die einzelnen spezifizierten Stoffe bei 25% des Parameterwerts in Anhang I. |
-| Anmerkung 7: | Die Verfahrenskennwerte gelten für die einzelnen spezifizierten Stoffe bei 50% des Parameterwerts in Anhang I. |
-3. Indikatorparameter, für die keine Verfahrenskenndaten
-Angegeben sind
-Färbung
-Geruch
-Geschmack
-Organisch gebundener Kohlenstoff
-Trübung (Anmerkung 1)
-| Anmerkung 1: | Für die Kontrolle der Trübung von aufbereitetem Oberflächenwasser sollen die spezifizierten Verfahrenskennwerte gewährleisten, dass das angewandte Analyseverfahren mindestens geeignet ist, dem Parameterwert entsprechende Konzentrationen mit einer Richtigkeit von 25%, einer Präzision von 25% und einer Nachweisgrenze von 25% zu messen. |
-4. Leistungsmerkmale der Analysemethoden für Radionuklide:
-| Radionuklide | Nachweisgrenze (Anm. 1, 2) | Anmerkungen |
-| Tritium | 10 Bq/l | Anm. 3 |
-| Radon | 10 Bq/l | Anm. 3 |
-| U-238 | 0,02 Bq/l |
-| U-234 | 0,02 Bq/l |
-| Ra-226 | 0,04 Bq/l |
-| Ra-228 | 0,02 Bq/l | Anm. 4 |
-| Pb-210 | 0,02 Bq/l |
-| Po-210 | 0,01 Bq/l |
-| C-14 | 20 Bq/l |
-| Sr-90 | 0,4 Bq/l |
-| Pu-239/Pu-240 | 0,04 Bq/l |
-| Am-241 | 0,06 Bq/l |
-| Co-60 | 0,5 Bq/l |
-| Cs-134 | 0,5 Bq/l |
-| Cs-137 | 0,5 Bq/l |
-| I-131 | 0,5 Bq/l |
+| Vinylchlorid | 25 | 25 | 25 | Anmerkung 6 |
+2. Anmerkungen zu den Tabellen 1 und 2:
+Anmerkung 1: Die spezifizierte Messunsicherheit ist nicht als zusätzliche Toleranz für die Parameterwerte gemäß Anhang I zu verwenden
+Anmerkung 2: „Messunsicherheit“ ist ein nicht negativer Parameter, der die Streuung derjenigen Werte beschreibt, die der Messgröße auf der Basis der verwendeten Informationen zugeordnet werden. Der Verfahrenskennwert für die Messunsicherheit (k = 2) ist der Prozentsatz des Parameterwertes in der Tabelle oder besser. Die Messunsicherheit wird auf der Ebene des Parameterwertes geschätzt, soweit nicht anders angegeben.
+Anmerkung 3: „Richtigkeit“ ist die systematische Messabweichung, d. h. die Differenz zwischen dem Mittelwert aus einer großen Anzahl von wiederholten Messungen und dem wahren Wert. Weitere Spezifikationen sind der Norm ISO 5725 zu entnehmen.
+Anmerkung 4: „Präzision“ ist die zufällige Messabweichung, die in der Regel als die Standardabweichung (innerhalb einer Messwertreihe und zwischen Messwertreihen) der Streuung von Ergebnissen um den Mittelwert ausgedrückt wird. Eine annehmbare Präzision bezieht sich auf die zweifache relative Standardabweichung. Dieser Begriff ist in ISO 5725 näher definiert.
+Anmerkung 5: „Nachweisgrenze“ ist entweder
+– die dreifache Standardabweichung (innerhalb einer Messwertreihe) einer natürlichen Probe mit einer niedrigen Konzentration des Parameters oder
+– die fünffache Standardabweichung einer Blindprobe (innerhalb einer Messwertreihe).
+Anmerkung 6: Die Verfahrenskennwerte sind nur anzuwenden, wenn der Nachweis durch die Analyse des Trinkwassers erbracht wird. Alternativ ist die Einhaltung anhand der Produktspezifikation zu kontrollieren.
+Anmerkung 7: Kann der Wert der Messunsicherheit nicht erreicht werden, so ist die beste verfügbare Technik zu wählen (bis zu 60 %).
+Anmerkung 8: Mit dem Verfahren kann der Gesamtcyanidgehalt in allen Formen bestimmt werden.
+Anmerkung 9: Werte für Richtigkeit, Präzision und Messunsicherheit werden in pH-Einheiten ausgedrückt.
+Anmerkung 10: Referenzverfahren: EN ISO 8467
+Anmerkung 11: Die Verfahrenskennwerte für einzelne Pestizide dienen als Hinweis. Messunsicherheitswerte von lediglich 30 % können bei mehreren Pestiziden erzielt werden, höhere Werte bis zu 80 % können für einige Pestizide zugelassen werden.
+Anmerkung 12: Die Verfahrenskennwerte gelten für einzelne spezifizierte Stoffe bei 25 % des Parameterwerts in Anhang I Teil B.
+Anmerkung 13: Die Verfahrenskennwerte gelten für einzelne spezifizierte Stoffe bei 50 % des Parameterwerts in Anhang I Teil B.
+Anmerkung 14: Die Messunsicherheit ist auf 3 mg/l des gesamten organischen Kohlenstoffs (TOC) zu schätzen. Zu verwenden ist die Norm CEN 1484 – Anleitungen zur Bestimmung des gesamten organischen Kohlenstoffs (TOC) und des gelösten organischen Kohlenstoffs (DOC).
+Anmerkung 15: Die Messunsicherheit ist im Einklang mit der Norm EN ISO 7027 auf 1,0 NTU (nephelometrische Trübungseinheit) zu schätzen.
+Anmerkung 16: Bis zum 31. Dezember 2019 ist die Verwendung der in Tabelle 2 spezifizierten Verfahrenskennwerte „Richtigkeit“, „Präzision“ und „Nachweisgrenze“ als Alternative zu „Bestimmungsgrenze“ und „Messunsicherheit“, wie in Z 1, einschließlich Tabelle 1, dargestellt, zulässig.
+3. Leistungsmerkmale der Analysemethoden für Radionuklide:
+| Radionuklide | Nachweisgrenze Bq/l (Anmerkung 1 und 2) | Anmerkungen |
+| Tritium | 10 | Anmerkung 3 |
+| Radon | 10 | Anmerkung 3 |
+| U-238 | 0,02 |
+| U-234 | 0,02 |
+| Ra-226 | 0,04 |
+| Ra-228 | 0,02 | Anmerkung 4 |
+| Pb-210 | 0,02 |
+| Po-210 | 0,01 |
+| C-14 | 20 |
+| Sr-90 | 0,4 |
+| Pu-239/Pu-240 | 0,04 |
+| Am-241 | 0,06 |
+| Co-60 | 0,5 |
+| Cs-134 | 0,5 |
+| Cs-137 | 0,5 |
+| I-131 | 0,5 |
 Anmerkung 1: Die Nachweisgrenze ist zu berechnen nach der Norm ISO 11929: „Determination of the characteristic limits (decision threshold, detection limit and limits of the confidence interval) for measurements of ionizing radiation – Fundamentals and application“ mit Abweichungswahrscheinlichkeiten der 1. und 2. Art von jeweils 0,05.
-Anmerkung 2: Messunsicherheiten sind zu berechnen und zu melden als vollständige Standardunsicherheiten oder als erweiterte Standardunsicherheiten mit einem Erweiterungsfaktor von 1,96 gemäß dem ISO-Leitfaden „Guide for the Expression of Uncertainty in Measurement“.
+Anmerkung 2: Messunsicherheiten sind zu berechnen und als vollständige Standardunsicherheiten anzugeben oder als erweiterte Standardunsicherheiten mit einem Erweiterungsfaktor von 1,96 gemäß dem ISO-Leitfaden „Guide for the Expression of Uncertainty in Measurement“.
 Anmerkung 3: Die Nachweisgrenze für Tritium und Radon liegt bei 10 % des Parameterwerts von 100 Bq/l.
 Anmerkung 4: Diese Nachweisgrenze gilt nur für die Erstprüfung im Hinblick auf die Richtdosis für eine neue Wasserquelle. Falls die Erstprüfung keinen plausiblen Grund dafür ergibt, dass Ra-228 20 % der abgeleiteten Konzentration überschreitet, kann die Nachweisgrenze auf 0,08 Bq/l für spezifische Routinemessungen für das Nuklid Ra-228 erhöht werden, bis eine anschließende erneute Kontrolle erforderlich ist.
