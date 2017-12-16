@@ -78,12 +78,12 @@ sicherstellen.
   - b) sich auf den gesamten Widerspruch oder einen Teil des Widerspruchs (§ 2 Z 5) bezieht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40170382","since":"2015-05-15"} -->
+<!-- {"label":"§ 3","id":"NOR40199712","since":"2017-12-16","amended_by":"BGBl. II Nr. 380/2017"} -->
 
 **2. Abschnitt**
 **Widerspruchstelle und Serviceline**
 **Widerspruchstelle und ihre Aufgaben**
-§ 3. (1) Gemäß § 28 Abs. 2 Z 7 GTelG 2012 wird festgelegt, dass der Hauptverband der österreichischen Sozialversicherungsträger zur Sicherstellung der Wahrnehmung der Teilnehmer/innen/rechte gemäß den §§°15 und 16 in Verbindung mit § 23 Abs. 2 Z 2 GTelG 2012 die Funktion der Widerspruchstelle im Wege des § 31d ASVG übernimmt.
+§ 3. (1) Gemäß § 28 Abs. 2 Z 7 GTelG 2012 wird festgelegt, dass der Hauptverband der österreichischen Sozialversicherungsträger zur Sicherstellung der Wahrnehmung der Teilnehmer/innen/rechte gemäß den §§ 15 und 16 in Verbindung mit § 23 Abs. 2 Z 2 GTelG 2012 die Funktion der Widerspruchstelle im Wege des § 31d ASVG übernimmt.
 (2) Die Aufgaben der Widerspruchstelle sind:
 - 1. Entgegennahme und Bearbeitung von schriftlichen Widersprüchen („Opt-Out“),
 - 2. Entgegennahme und Bearbeitung von schriftlichen Widerrufen gemäß § 15 Abs. 4 GTelG 2012 („Widerruf des Opt-Out“),
@@ -150,10 +150,10 @@ sicherstellen.
 (5) Über Eingaben, denen nicht entsprochen wird, hat der Hauptverband der österreichischen Sozialversicherungsträger mittels Bescheid zu entscheiden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40170387","since":"2015-05-15"} -->
+<!-- {"label":"§ 8","id":"NOR40199713","since":"2017-12-16","amended_by":"BGBl. II Nr. 380/2017"} -->
 
 **Serviceline**
-§ 8. (1) Gemäß § 28 Abs. 2 Z 9 GTelG 2012 wird festgelegt, dass der Hauptverband der österreichischen Sozialversicherungsträger zur Sicherstellung der Wahrnehmung der Teilnehmer/innen/rechte gemäß den §§°15 und 16 in Verbindung mit § 23 Abs. 2 Z 2 GTelG 2012 die Funktion der Serviceline („Service-Center“) im Wege des § 31d ASVG übernimmt.
+§ 8. (1) Gemäß § 28 Abs. 2 Z 9 GTelG 2012 wird festgelegt, dass der Hauptverband der österreichischen Sozialversicherungsträger zur Sicherstellung der Wahrnehmung der Teilnehmer/innen/rechte gemäß den §§ 15 und 16 in Verbindung mit § 23 Abs. 2 Z 2 GTelG 2012 die Funktion der Serviceline („Service-Center“) im Wege des § 31d ASVG übernimmt.
 (2) Die Aufgaben der Serviceline sind:
 - 1. Entgegennahme und Beantwortung allgemeiner Fragen zu ELGA, sowohl telefonisch, als auch schriftlich, insbesondere zu den Teilnehmer/innen/rechten (§ 16 GTelG 2012),
 - 2. Entgegennahme und Beantwortung allgemeiner Fragen zu ELGA, sowohl telefonisch, als auch schriftlich für Gesundheitsdiensteanbieter,
@@ -164,7 +164,7 @@ sicherstellen.
 - 7. Zusenden des Formulars zur Erklärung eines Widerspruchs bzw. Widerrufs des Widerspruchs,
 - 8. Auskunftserteilung über den Bearbeitungsstatus der Willenserklärung sowie
 - 9. Anfragen, die nicht in den Aufgabenbereich der Serviceline fallen, an die richtige Stelle im Sinne des § 6 Abs. 1 AVG zu verweisen.
-(3) Mitarbeiter/innen der Serviceline dürfen gemäß § 14 Abs. 3 Z 1 GTelG 2012 durch ELGA verfügbar gemachte ELGA-Gesundheitsdaten weder verlangen noch auf sie zugreifen noch diese verwenden.0
+(3) Mitarbeiter/innen der Serviceline dürfen gemäß § 14 Abs. 3 Z 1 GTelG 2012 durch ELGA verfügbar gemachte ELGA-Gesundheitsdaten weder verlangen noch auf sie zugreifen noch diese verwenden.
 (4) Der Hauptverband der österreichischen Sozialversicherungsträger hat sicherzustellen, dass der Zugriff der Mitarbeiter/innen der Serviceline auf ELGA-Gesundheitsdaten ausgeschlossen ist.
 
 ## § 9
@@ -440,12 +440,12 @@ gültig sein.
 (4) Auf Verfahren zur Untersagung gemäß Abs. 3 ist das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51/1991, anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40176236","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
+<!-- {"label":"§ 18","id":"NOR40199714","since":"2017-12-16","amended_by":"BGBl. II Nr. 380/2017"} -->
 
 **5. Abschnitt**
 **Sonstiges**
 **Aushang zu den Teilnehmer/innen/rechten**
-§ 18. (1) ELGA-Gesundheitsdiensteanbieter gemäß § 2 Z 10 GTelG 2012 haben in den Bereichen, in denen Patient/inn/en angemeldet bzw. identifiziert werden, über die gemäß § 16 GTelG 2012 gewährten Teilnehmer/innen/rechte in Form eines verständlichen, gut sichtbaren und leicht zugänglichen Aushanges zu informieren. Der Zeitpunkt, ab dem ELGA-Gesundheitsdiensteanbieter den Aushang zugänglich machen müssen, richtet sich nach den Bestimmungen des § 27 GTelG 2012 in Verbindung mit § 21.
+§ 18. (1) ELGA-Gesundheitsdiensteanbieter gemäß § 2 Z 10 GTelG 2012 haben in den Bereichen, in denen Patient/inn/en angemeldet bzw. identifiziert werden, über die gemäß § 16 GTelG 2012 gewährten Teilnehmer/innen/rechte in Form eines verständlichen, gut sichtbaren und leicht zugänglichen Aushanges zu informieren. Der Zeitpunkt, ab dem ELGA-Gesundheitsdiensteanbieter den Aushang zugänglich machen müssen, richtet sich nach den Bestimmungen des § 27 GTelG 2012 in Verbindung mit den §§ 21 und 21a.
 (2) Der Aushang hat die Überschrift „Patienteninformation“ sowie das ELGA-Logo zu enthalten. Sowohl die Überschrift als auch das ELGA-Logo müssen in der für andere Anschläge beim ELGA-Gesundheitsdiensteanbieter üblichen Schreibweise, Schriftgröße sowie Aufmachung gestaltet sein, um auch aus einiger Entfernung gut sichtbar zu sein. Höhe und Breite des Aushanges dürfen die durch das Format DIN A4 vorgegebene Höhe und Breite nicht unterschreiten. Anpassungen an den jeweiligen Außenauftritt („Corporate Design“) des ELGA-Gesundheitsdiensteanbieters sind zulässig.
 (3) Der Aushang hat über die Bestimmungen des § 16 Abs. 1 bis 3 GTelG 2012 zu informieren. Dieser umfasst insbesondere Informationen zur:
 - 1. Auskunftserteilung über die sie betreffenden ELGA-Gesundheits- und Protokolldaten über das Zugangsportal oder durch die ELGA-Ombudsstelle,
@@ -453,7 +453,7 @@ gültig sein.
 - 3. Option, einen ELGA-Gesundheitsdiensteanbieter des Vertrauens festzulegen, sowie
 - 4. der Aufnahme von ELGA-Gesundheitsdaten gegenüber dem jeweils behandelnden bzw. betreuenden ELGA-Gesundheitsdiensteanbieter im konkreten Anlassfall situativ zu widersprechen, wobei der situative Widerspruch im Aushang ebenfalls erklärt werden muss.
 (4) Gemäß § 16 Abs. 4 GTelG 2012 haben die gesetzlichen Interessenvertretungen für Angehörige von Gesundheitsberufen, die ihren Beruf als Gesundheitsdiensteanbieter freiberuflich ausüben, einen verständlichen, gut sichtbaren und leicht zugänglichen Aushang im Rahmen ihres übertragenen Wirkungsbereiches den jeweiligen ELGA-Gesundheitsdiensteanbietern zur Verfügung zu stellen, wobei die Mindestinhalte gemäß Abs. 3 jedenfalls einzuhalten sind. Dieser Aushang hat zu dem in § 27 Abs. 3 GTelG 2012 definierten Zeitpunkt fertig und verfügbar zu sein.
-(5) Die Bundesministerin für Gesundheit hat den ELGA-Gesundheitsdiensteanbietern sowie den gesetzlichen Interessenvertretungen gemäß Abs. 4 Muster für einen Aushang gemäß der Anlage zu dieser Verordnung zur Verfügung zu stellen.
+(5) Die Bundesministerin für Gesundheit hat den ELGA-Gesundheitsdiensteanbietern sowie den gesetzlichen Interessenvertretungen, ausgenommen Einrichtungen der Pflege sowie deren Interessenvertretungen, gemäß Abs. 4 Muster für Aushänge gemäß der Anlagen zu dieser Verordnung zur Verfügung zu stellen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40176237","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
@@ -468,9 +468,9 @@ gültig sein.
 § 20. Das Berechtigungssystem (§ 21 GTelG 2012) sowie das Protokollierungssystem (§ 22 GTelG 2012) sind von der Bundesrechenzentrum Gesellschaft mit beschränkter Haftung im Sinne des § 28 Abs. 2 Z 11 GTelG 2012 zu betreiben.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40176238","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
+<!-- {"label":"§ 21","id":"NOR40199715","since":"2017-12-16","amended_by":"BGBl. II Nr. 380/2017"} -->
 
-**Übergangsbestimmungen**
+**Beginn der Speicherverpflichtung für Krankenanstalten und weitere Übergangsbestimmungen**
 § 21. (1) Beginnend mit 1. Dezember 2015 haben gemäß § 27 Abs. 2 GTelG 2012 in Verbindung mit § 13 Abs. 3 GTelG 2012 Krankenanstalten gemäß § 3 Abs. 2b KAKuG, die über Landesgesundheitsfonds abgerechnet werden, die Allgemeine Unfallversicherungsanstalt, soweit sie gemäß § 24 Abs. 2 ASVG Krankenanstalten betreibt, sowie Einrichtungen der Pflege gemäß § 2 Z 10 lit. e GTelG 2012 ELGA zu verwenden, soweit die Nutzung der ELGA-Komponenten (§ 24 GTelG 2012) zur Verwendung von ELGA-Gesundheitsdaten technisch möglich ist.
 (1a) ELGA-Gesundheitsdaten gemäß § 16 Abs. 1 Z 8 sind nicht von der Pflicht gemäß Abs. 1 umfasst.
 (2) Der Beginn einer Verwendung von ELGA gemäß Abs. 1 kann regional und zeitlich, soweit die Nutzung der ELGA-Komponenten (§ 24 GTelG 2012) zur Verwendung von ELGA-Gesundheitsdaten technisch möglich ist, gestaffelt erfolgen. ELGA-Gesundheitsdiensteanbieter gemäß Abs. 1 dürfen nach den im Gesundheitstelematikgesetz 2012 geltenden Regeln ELGA regional erproben (Testphasen), bevor ELGA im Echtbetrieb eingesetzt wird.
@@ -482,16 +482,73 @@ gültig sein.
 - 2. EIS Enhanced ab 1. Jänner 2017 sowie
 - 3. EIS Full Support ab 1. Jänner 2018.
 (7) Gemäß § 28 Abs. 2 Z 1 lit. d GTelG 2012 wird für Medikationsdaten (§ 2 Z 9 lit. b GTelG 2012) die ELGA-Interoperabilitätsstufe EIS Full Support als Standard ab 1. Dezember 2015 festgelegt.
-(8) Bis zum Ablauf des 30. Juni°2016 gelten Meldungen gemäß § 17k Abs. 1 auch dann als vollständig, wenn sie die Voraussetzungen des § 17k Abs. 2 nicht erfüllen.
+(8) Bis zum Ablauf des 30. Juni 2016 gelten Meldungen gemäß § 17k Abs. 1 auch dann als vollständig, wenn sie die Voraussetzungen des § 17k Abs. 2 nicht erfüllen.
+
+## § 21a
+<!-- {"label":"§ 21a","id":"NOR40199718","since":"2017-12-16","amended_by":"BGBl. II Nr. 380/2017"} -->
+
+**Beginn der Speicherverpflichtung für den niedergelassenen Bereich, selbstständige Ambulatorien und Apotheken**
+§ 21a. (1) Gemäß § 27 Abs. 3 GTelG 2012 in Verbindung mit § 13 Abs. 3 Z 4 und 5 GTelG 2012 haben Apotheken gemäß § 1 des Apothekengesetzes, RGBl. Nr. 5/1907 und, sofern sie in einem Vertragsverhältnis zu einem Träger der gesetzlichen Sozialversicherung stehen, freiberuflich tätige Ärztinnen und Ärzte gemäß § 3 des Ärztegesetzes 1998 (ÄrzteG 1998), BGBl. I Nr. 169/1998, sowie Gruppenpraxen und selbstständige Ambulatorien gemäß § 3a KAKuG, deren Leistungsspektrum Aufgaben der ärztlichen Berufe im Sinne des § 2 Z 10 GTelG 2012 umfasst, Medikationsdaten (§ 2 Z 9 lit. b GTelG 2012) zu speichern
+- 1. ab dem 8. März 2018 im politischen Bezirk Deutschlandsberg;
+- 2. ab dem 29. März 2018 in den politischen Bezirken Hartberg-Fürstenfeld, Leibnitz, Südoststeiermark und Weiz;
+- 3. ab dem 19. April 2018 in den politischen Bezirken Bruck-Mürzzuschlag, Leoben, Liezen, Murau, Murtal und Voitsberg;
+- 4. ab dem 10. Mai 2018 in den politischen Bezirken Graz-Stadt und Graz-Umgebung;
+- 5. ab dem 31. Mai 2018 in den politischen Bezirken Klagenfurt, Klagenfurt-Land, St. Veit an der Glan, Völkermarkt und Wolfsberg;
+- 6. ab dem 14. Juni 2018 in den politischen Bezirken Feldkirchen, Hermagor, Spittal an der Drau, Villach und Villach Land;
+- 7. ab dem 27. September 2018 in den politischen Bezirken Lienz, Kitzbühel, Kufstein und Schwaz;
+- 8. ab dem 18. Oktober 2018 in den politischen Bezirken Imst, Innsbruck, Innsbruck-Land, Landeck und Reutte;
+- 9. ab dem 8. November 2018 in den politischen Bezirken Salzburg und Salzburg-Umgebung;
+- 10. ab dem 22. November 2018 in den politischen Bezirken Hallein, St. Johann im Pongau, Tamsweg und Zell am See;
+- 11. ab dem 13. Dezember 2018 in den politischen Bezirken Eferding, Freistadt, Grieskirchen, Perg, Rohrbach, Schärding und Urfahr-Umgebung;
+- 12. ab dem 31. Jänner 2019 in den politischen Bezirken Braunau, Ried, Vöcklabruck, Wels und Wels-Land;
+- 13. ab dem 14. Februar 2019 in den politischen Bezirken Gmunden, Kirchdorf, Steyr und Steyr-Land;
+- 14. ab dem 28. Februar 2019 in den politischen Bezirken Linz und Linz-Land;
+- 15. ab dem 21. März 2019 in den politischen Bezirken Bludenz, Bregenz, Dornbirn und Feldkirch;
+- 16. ab dem 4. April 2019 in den politischen Bezirken Baden und Mödling;
+- 17. ab dem 25. April 2019 in den politischen Bezirken Bruck/Leitha, Gänserndorf, Hollabrunn, Horn, Korneuburg, Mistelbach und Tulln;
+- 18. ab dem 16. Mai 2019 in den politischen Bezirken Amstetten, Gmünd, Krems an der Donau, Krems-Land, Melk, Waidhofen/Thaya, Waidhofen/Ybbs und Zwettl;
+- 19. ab dem 6. Juni 2019 in den politischen Bezirken Lilienfeld, Neunkirchen, Scheibbs, St. Pölten, St. Pölten Land, Wr. Neustadt und Wr. Neustadt Land;
+- 20. ab dem 20. Juni 2019 in den politischen Bezirken Eisenstadt, Eisenstadt-Umgebung, Güssing, Jennersdorf, Mattersburg, Neusiedl am See, Oberpullendorf, Oberwart und Rust;
+- 21. ab dem 11. Juli 2019 in den folgenden Wiener Gemeindebezirken: 21. Bezirk und 22. Bezirk;
+- 22. ab dem 25. Juli 2019 in den folgenden Wiener Gemeindebezirken: 2. Bezirk, 10. Bezirk und 11. Bezirk;
+- 23. ab dem 8. August 2019 in den folgenden Wiener Gemeindebezirken: 1. Bezirk, 3. Bezirk, 4. Bezirk, 5. Bezirk, 6. Bezirk, 7. Bezirk, 8. Bezirk, und 9. Bezirk;
+- 24. ab dem 29. August 2019 in den folgenden Wiener Gemeindebezirken: 16. Bezirk, 17. Bezirk, 18. Bezirk, 19. Bezirk und 20. Bezirk;
+- 25. ab dem 19. September 2019 in den folgenden Wiener Gemeindebezirken: 12. Bezirk, 13. Bezirk, 14. Bezirk, 15. Bezirk und 23. Bezirk.
+(2) Der Beginn der Verpflichtungen gemäß Abs. 1 ist im Einzelfall gehemmt, solange die Nutzung der ELGA-Komponenten (§ 24 GTelG 2012) zur Verwendung von ELGA-Gesundheitsdaten technisch nicht möglich ist.
+(3) Unbeschadet der Verpflichtung gemäß § 13 Abs. 3 Z 4 GTelG 2012 in Verbindung mit § 27 Abs. 3 Z 2 und 3 GTelG 2012, gelten die Verpflichtungstermine nach Abs. 1 ausschließlich für Vertragsärztinnen und Vertragsärzte (auch Vertragsgruppenpraxen), soweit sie
+- 1. Ärztinnen oder Ärzte der Allgemeinmedizin oder
+- 2. Fachärztinnen oder Fachärzte einer der internistischen Sonderfächer im Sinne des § 15 Abs. 1 Z 11 Ärztinnen-/Ärzte-Ausbildungsordnung 2015 oder
+- 3. Fachärztinnen oder Fachärzte einer der folgenden Sonderfächer sind:
+  - a) Augenheilkunde und Optometrie,
+  - b) Frauenheilkunde und Geburtshilfe,
+  - c) Hals-, Nasen- und Ohrenheilkunde,
+  - d) Haut- und Geschlechtskrankheiten,
+  - e) Kinder- und Jugendheilkunde,
+  - f) Kinder- und Jugendpsychiatrie,
+  - g) Kinder- und Jugendpsychiatrie und Psychotherapeutische Medizin,
+  - h) Lungenkrankheiten,
+  - i) Neurologie,
+  - j) Neurologie und Psychiatrie,
+  - k) Orthopädie und Orthopädische Chirurgie,
+  - l) Orthopädie und Traumatologie,
+  - m) Psychiatrie,
+  - n) Psychiatrie und Neurologie,
+  - o) Psychiatrie und Psychotherapeutische Medizin,
+  - p) Urologie.
+(4) Unbeschadet des Rechts aller ELGA-Gesundheitsanbieter, ELGA zu verwenden (§ 13 Abs. 2 GTelG 2012), erstrecken sich die Verpflichtungstermine nach Abs. 1 nicht auf Vertragsärztinnen und Vertragsärzte mit Ausnahme von Gruppenpraxen,
+- 1. deren Einzelvertrag aufgrund der im anzuwendenden Gesamtvertrag festgelegten Altersgrenze innerhalb von vier Jahren ab dem gemäß Abs. 1 Z 1 bis 25 anzuwendenden Verpflichtungszeitpunkt jedenfalls endet, oder
+- 2. deren Einzelvertrag aufgrund der im anzuwendenden Gesamtvertrag festgelegten Altersgrenze innerhalb von zehn Jahren ab dem gemäß Abs. 1 Z 1 bis 25 anzuwendenden Verpflichtungszeitpunkt jedenfalls endet, sofern sie sich bis zu dem gemäß Abs. 1 Z 1 bis 25 anzuwendenden Verpflichtungszeitpunkt schriftlich gegenüber dem jeweiligen Träger der Krankenversicherung verpflichten, ihren Einzelvertrag innerhalb eines Jahres ab dem gemäß Abs. 1 Z 1 bis 25 anzuwendenden Verpflichtungszeitpunkt zurückzulegen.
+Für Vertragsärztinnen und Vertragsärzte, die entgegen der schriftlichen Verpflichtungserklärung gemäß Z 2 nach Ablauf der einjährigen Frist in einem aufrechten Vertragsverhältnis zu einem Träger der Krankenversicherung stehen, gilt die Speicherpflicht nach Abs. 1 ab Ende der einjährigen Frist.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40176239","since":"2015-11-25","amended_by":"BGBl. II Nr. 373/2015"} -->
+<!-- {"label":"§ 22","id":"NOR40199716","since":"2017-12-16","amended_by":"BGBl. II Nr. 380/2017"} -->
 
 **6. Abschnitt**
 **Schlussbestimmungen**
 **In- und Außerkrafttreten**
 § 22. (1) Diese Verordnung tritt mit 15. Mai 2015 in Kraft.
 (1a) § 2 Z 2a, 3a, 3b und 6, § 4 Abs. 6 und 8, § 11 Abs. 3, § 13 Abs. 1 Z 3 und 4 sowie Abs 1a bis 1c, § 16, § 17 Abs. 3, die §§ 17a bis 17k samt Überschriften, § 18 Abs. 5, § 19, § 21 Abs. 1a und 8, § 23 sowie die Anlage, in der Fassung der ELGA-Verordnungsnovelle 2015, BGBl. II Nr. 373/2015, treten mit 27. November 2015 in Kraft.
+(1b) § 3 Abs. 1, § 8 Abs. 1 und 3, § 18 Abs. 5, § 21 Abs. 8, die Überschrift des § 21, § 21a sowie die Anlagen, in der Fassung der ELGA-Verordnungsnovelle 2017, BGBl. II Nr. 380/2017, treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 (2) Die ELGA-Verordnung (ELGA-VO), BGBl. II Nr. 505/2013, tritt mit Ablauf des 14. Mai 2015 außer Kraft.
 
 ## § 23
@@ -501,7 +558,21 @@ gültig sein.
 § 23. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, zuletzt geändert durch die Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, der Europäischen Kommission unter den Notifikationsnummern 2014/629/A und 2015/414/A, notifiziert.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40176252","since":"2015-11-27","amended_by":"BGBl. II Nr. 373/2015"} -->
+<!-- {"label":"Anl. 1","id":"NOR40199717","since":"2017-12-16","amended_by":"BGBl. II Nr. 380/2017"} -->
 
-**Anlage**
-/Dokumente/Bundesnormen/NOR40176252/image001.png
+/Dokumente/Bundesnormen/NOR40199717/hauptdokument.img1is.png
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40199719","since":"2017-12-16","amended_by":"BGBl. II Nr. 380/2017"} -->
+
+/Dokumente/Bundesnormen/NOR40199719/hauptdokument.img1is.png
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40199720","since":"2017-12-16","amended_by":"BGBl. II Nr. 380/2017"} -->
+
+/Dokumente/Bundesnormen/NOR40199720/hauptdokument.img1is.png
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40199721","since":"2017-12-16","amended_by":"BGBl. II Nr. 380/2017"} -->
+
+/Dokumente/Bundesnormen/NOR40199721/hauptdokument.img1is.png
