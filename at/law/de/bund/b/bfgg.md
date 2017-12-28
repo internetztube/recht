@@ -295,12 +295,12 @@ language_status: "official"
 (6) Die Bundesministerin oder der Bundesminister für Finanzen ist ermächtigt, durch Verordnung nähere Bestimmungen im Hinblick auf technische Standards der Entscheidungsdokumentation festzulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40189654","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 24","id":"NOR40199986","since":"2017-12-28","amended_by":"BGBl. I Nr. 162/2017"} -->
 
 **2. Teil**
 **Verfahren und Vollstreckung**
 **Verfahren**
-§ 24. (1) Das Verfahren vor dem Bundesfinanzgericht ist in der BAO, im Zollrechts-Durchführungsgesetz (ZollR-DG), BGBl. Nr. 659/1994, und im Finanzstrafgesetz (FinStrG), BGBl. Nr. 129/1958, geregelt. Für gemäß Art. 131 Abs. 5 B-VG dem Bundesfinanzgericht übertragene Rechtsmittel betreffend Verwaltungsübertretungen ist das Verfahren im Verwaltungsgerichtsverfahrensgesetz (VwGVG), BGBl. I Nr. 33/2013, geregelt, wobei jedoch die Frist gemäß § 43 Abs. 1 VwGVG 24 Monate beträgt. Die Vollstreckung diesbezüglicher Erkenntnisse und Beschlüsse hat nach den Bestimmungen des Verwaltungsvollstreckungsgesetzes 1991 zu erfolgen. Für Beschwerden nach § 1 Abs. 3 Z 2 ist das Verfahren im VwGVG geregelt.
+§ 24. (1) Das Verfahren vor dem Bundesfinanzgericht ist in der BAO, im Zollrechts-Durchführungsgesetz (ZollR-DG), BGBl. Nr. 659/1994, und im Finanzstrafgesetz (FinStrG), BGBl. Nr. 129/1958, geregelt. Für gemäß Art. 131 Abs. 5 B-VG dem Bundesfinanzgericht übertragene Rechtsmittel betreffend Verwaltungsübertretungen ist das Verfahren im Verwaltungsgerichtsverfahrensgesetz (VwGVG), BGBl. I Nr. 33/2013, geregelt. Die Vollstreckung diesbezüglicher Erkenntnisse und Beschlüsse hat nach den Bestimmungen des Verwaltungsvollstreckungsgesetzes 1991 zu erfolgen. Für Beschwerden nach § 1 Abs. 3 Z 2 ist das Verfahren im VwGVG geregelt.
 (2) Die von den Richterinnen und Richtern im Verfahren zu verwendenden elektronischen Formulare sind in der Geschäftsordnung zu regeln.
 (3) Wer im Senatsverfahren die Ausfertigung der Entscheidung auszuarbeiten hat, ist in der Geschäftsordnung zu regeln.
 (4) Die Erkenntnisse sind im Namen der Republik zu verkünden und auszufertigen.
