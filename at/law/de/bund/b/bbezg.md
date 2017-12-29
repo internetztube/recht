@@ -269,7 +269,7 @@ in die vom Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Ve
 - 2. hinsichtlich der übrigen Organe mit Ausnahme des Bundeskanzlers und deren Hinterbliebenen der Bundeskanzler, hinsichtlich des Bundeskanzlers und dessen Hinterbliebenen der Vizekanzler.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40172074","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 21","id":"NOR40199647","since":"2017-12-29","amended_by":"BGBl. I Nr. 166/2017"} -->
 
 **Inkrafttreten**
 § 21. (1) Dieses Bundesgesetz tritt mit 1. August 1997 in Kraft.
@@ -291,6 +291,7 @@ in die vom Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Ve
 (14) § 10 Abs. 1, 2, 8, 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2014 treten mit 1. August 2014 in Kraft.
 (15) Der Titel, das Inhaltsverzeichnis, § 6 Abs. 3 Z 1, § 7a samt Überschrift, § 10 Abs. 1, § 15 Abs. 1 und § 24 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2014 treten mit 1. Jänner 2015 in Kraft.
 (16) § 10 Abs. 1 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 65/2015 tritt mit 12. Februar 2015 in Kraft.
+(16) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrages gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, entfällt bis 31. Dezember 2018.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40060214","since":"2004-12-01","amended_by":"BGBl. I Nr. 142/2004"} -->
