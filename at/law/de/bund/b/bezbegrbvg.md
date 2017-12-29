@@ -139,7 +139,7 @@ zu treffen. Abs. 5 gilt sinngemäß.
 (7) Für Funktionäre und Bedienstete von Rechtsträgern, die der Kontrolle des Rechnungshofes unterliegen, sowie deren Angehörige und Hinterbliebene können, soweit sie nicht von Abs. 6 erfasst sind, den Bestimmungen des Dienstrechts der Bundesbeamten betreffend die Versetzung in den Ruhestand sowie die Bemessung und Anpassung der Ruhe- und Versorgungsbezüge vergleichbare Regelungen getroffen werden. Dies gilt nicht, wenn die genannten Personen auf Grund dieser Tätigkeit den Bestimmungen der gesetzlichen Pensionsversicherung oder Bestimmungen, die in ihren Grundsätzen jenen der gesetzlichen Pensionsversicherung entsprechen, unterliegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40196879","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40199646","since":"2017-12-29","amended_by":"BGBl. I Nr. 166/2017"} -->
 
 **Inkrafttreten**
 § 11. (1) Dieses Bundesverfassungsgesetz tritt mit 1. August 1997 in Kraft.
@@ -171,6 +171,7 @@ zu treffen. Abs. 5 gilt sinngemäß.
 - 2. bestehende und zukünftige Anwartschaften
 auf Leistungen gemäß § 10 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014, für die ein Beitrag im Sinne des § 10 Abs. 4 Z 2 oder des § 10 Abs. 4 Z 2 in Verbindung mit § 10 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 durch Bundes- oder Landesgesetz vorgesehen ist, auf eine Pensionskasse übertragen oder sonst in für die Berechtigten wirtschaftlich vergleichbare Ansprüche oder Anwartschaften umgewandelt werden, bedürfen der Genehmigung des zuständigen obersten Organs des Bundes beziehungsweise des Landes. Werden Vereinbarungen zu dem Zweck abgeschlossen, keinen Beitrag im Sinne des § 10 Abs. 4 Z 2 oder des § 10 Abs. 4 Z 2 in Verbindung mit § 10 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 zu entrichten, ist die Genehmigung zu versagen.
 (24) § 1 Abs. 1 und Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 treten mit 1. Jänner 2019 in Kraft.
+(25) Die in § 3 Abs. 1 vorgesehene Anpassung entfällt bis 31. Dezember 2018 für Bezüge, die 49 % des am 31. Dezember 2017 geltenden Ausgangsbetrages übersteigen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12016207","since":"1997-08-01"} -->
