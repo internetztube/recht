@@ -3931,6 +3931,18 @@ vorgesehene Wertsicherung.
 (4) Verordnungen über Nebengebühren, die auf Grund dieses Bundesgesetzes für Beamte der Allgemeinen Verwaltung, Beamte in handwerklicher Verwendung, Wachebeamte oder Berufsoffiziere erlassen worden sind, gelten bei Erfüllung aller übrigen Voraussetzungen auch für die Beamten jener Besoldungsgruppen, in die die von der jeweiligen Verordnung erfaßten Beamten gemäß den §§ 254, 262 oder 269 BDG 1979 auf Antrag überzuleiten wären. Soweit dabei Ansprüche von der Zugehörigkeit zu bestimmten Verwendungsgruppen abhängen, gebühren sie auch für die gemäß § 139 Abs. 2, § 144 Abs. 1 oder § 149 Abs. 2 BDG 1979 entsprechenden Verwendungsgruppen. Nebengebühren für zeit- oder mengenmäßige Mehrleistungen gebühren jedoch nicht, wenn der Beamte ein Fixgehalt oder eine Zulage bezieht, die den Anspruch auf Abgeltung zeit- und mengenmäßiger Mehrleistungen durch Nebengebühren ausschließt.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 119/2002)
 
+## § 113c
+<!-- {"label":"§ 113c","id":"NOR40200101","since":"2017-12-29","amended_by":"BGBl. I Nr. 167/2017"} -->
+
+§ 113c. (1) Einer Beamtin oder einem Beamten des Allgemeinen Verwaltungsdienstes, die oder der am 31. März 2017 auf einem Arbeitsplatz mit ADV-Aufgaben (Leiterin oder Leiter einer IT/ADV-Anlage, Cheforganisatorin oder Cheforganisator, Organisatorin oder Organisator, Organisationsassistentin oder Organisationsassistent, Datenerfasserin oder Datenerfasser) verwendet wurde und dafür eine Erschwerniszulage erhielt, gebührt für die Dauer der weiteren Verwendung auf einem dieser Arbeitsplätze ab 1. April 2017 für die mit der dienstlichen Tätigkeit auf diesem Arbeitsplatz verbundenen Anforderungen und Belastungen anstelle der in § 19a vorgesehenen Nebengebühr eine monatliche Vergütung.
+(2) Bei der Bemessung der Vergütung ist auf die Anforderungen und Belastungen angemessen Rücksicht zu nehmen. Die Bemessung der Vergütung bedarf der Zustimmung der Bundeskanzlerin oder des Bundeskanzlers.
+(3) Auf die Vergütung nach Abs. 1 sind anzuwenden:
+- 1. § 15 Abs. 1 letzter Satz,
+- 2. § 15 Abs. 4 und 5,
+- 3. § 15a Abs. 2.
+(4) Wird die anspruchsbegründende Verwendung auf einem Arbeitsplatz gemäß Abs. 1 beendet, entfällt die Vergütung mit dem auf den Wegfall der Verwendung folgenden Monatsersten oder, wenn der Wegfall der Verwendung an einem Monatsersten eintritt, mit diesem Tag.
+(5) Eine für die Verwendung auf einem Arbeitsplatz gemäß Abs. 1 nach dem 31. März 2017 ausbezahlte Erschwerniszulage gilt ab 1. April 2017 als Vergütung gemäß Abs. 1.
+
 ## § 113d
 <!-- {"label":"§ 113d","id":"NOR40034648","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
@@ -5692,7 +5704,7 @@ mit 1. Jänner 2017 um 1,3 v.H. und werden sodann kaufmännisch auf ganze Cent g
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40215741","since":"2017-09-16","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 175","id":"NOR40215740","since":"2017-12-29","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
