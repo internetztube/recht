@@ -209,7 +209,7 @@ language_status: "official"
 (3) § 9 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 tritt mit 1. Jänner 1995 in Kraft.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR40182024","since":"2016-07-01","amended_by":"BGBl. I Nr. 49/2016"} -->
+<!-- {"label":"§ 17b","id":"NOR40199810","since":"2017-12-29","amended_by":"BGBl. I Nr. 164/2017"} -->
 
 § 17b. (1) § 1 Abs. 1, §§ 16 und 16a, § 17b Abs. 3 sowie im Teil 2 der Anlage zu § 2 der sechste und siebente Tatbestand in Z 1 und die Z 13 im Abschnitt A, die Anfügung der Tatbestände im Abschnitt B, die Z 9, die Ersetzung eines Begriffes in Z 17 und die Z 25 im Abschnitt C, die Überschrift, der Entfall der Z 6 und die Neubezeichnung der bisherigen Z 7 im Abschnitt F, Abschnitt H, die Neubezeichnungen der bisherigen Abschnitte H bis J, die Neubezeichnung des bisherigen Abschnittes K einschließlich der Überschrift und der Entfall der Z 3 bis 7 und Z 9 bis 12, die Neubezeichnung des bisherigen Abschnittes L einschließlich der Überschrift und der Z 2 dieses Abschnittes, die Neubezeichnung des bisherigen Abschnittes M, die Z 10 sowie die Neubezeichnung des bisherigen Abschnittes N einschließlich der Überschrift, der Anfügung in Z 2 und Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 (2) Bescheide und Dienstgebererklärungen auf Grund des § 16 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 können bereits ab seiner Kundmachung erlassen oder abgegeben werden, sie dürfen jedoch frühestens mit 1. Jänner 1995 in Kraft gesetzt werden.
@@ -288,8 +288,16 @@ language_status: "official"
   - d) der aus dem Bundesministerium für Wirtschaft, Familie und Jugend in das Bundesministerium für Familien und Jugend
 übernommenen Bediensteten anzuwenden.
 (27) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 49/2016 neu gefassten Bestimmungen und für den Übergang zur neuen Rechtslage gelten die §§ 16 und 17 sowie die folgenden Bestimmungen:
-- 1. § 1 Abs. 1 Z 4 und 7 sowie die Abschnitte D und G des Teiles 2 der Anlage zu § 2 in der Fassung des Bundesgesetzes BGBl. I Nr.49/2016 treten mit 1. Juli 2016 in Kraft.
+- 1. § 1 Abs. 1 Z 4 und 7 sowie die Abschnitte D und G des Teiles 2 der Anlage zu § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2016 treten mit 1. Juli 2016 in Kraft.
 - 2. § 16 Z 6 ist bezüglich der aus dem Bundesministerium für Bildung und Frauen in das Bundesministerium für Gesundheit und Frauen übernommenen Bediensteten anzuwenden.
+(28) Für das Inkrafttreten durch die Bundesministeriengesetz-Novelle 2017, BGBl. I Nr. 164/2017, neu gefasster oder eingefügter Bestimmungen, für das Außerkrafttreten durch dasselbe Bundesgesetz aufgehobener Teile dieses Bundesgesetzes sowie für den Übergang zur neuen Rechtslage gelten §§ 16 und 17 sowie die folgenden Bestimmungen:
+- 1. § 1 Abs. 1, § 7 Abs. 10 und 11, § 9 Abs. 2, Abschnitt A Z 1 bis 3, 4a bis 6, 9, 10, 16 und 21 bis 32, Abschnitt B, Abschnitt C (neu), Abschnitt D (neu) Überschrift sowie Z 1, 10 und 11 bis 17, Abschnitt E, Abschnitt F (neu), Abschnitt G (neu) Z 6, 9b und 12, Abschnitt H Z1, Abschnitt I (neu), Abschnitt J (neu) Überschrift, Z 7, 16 und 21 bis 26, Abschnitt K (neu) sowie Abschnitt L Z 12 und 13 des Teiles 2 der Anlage zu § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2017 treten mit 8. Jänner 2018 in Kraft. Zugleich treten der bisherige Abschnitt D, der bisherige Abschnitt G, Abschnitt G (neu) Z 9 und Abschnitt M des Teiles 2 der Anlage zu § 2 außer Kraft.
+- 2. § 16 Z 1 bis 4 ist bezüglich der Bediensteten des Bundesministeriums für Gesundheit und Frauen, die ausschließlich oder überwiegend Präsidialaufgaben besorgen, mit der Maßgabe anzuwenden, dass das Bundesministerium für öffentlichen Dienst und Sport übernehmendes Bundesministerium im Sinne des § 16 Z 1 und 2 ist.
+- 3. § 16 Z 6 ist bezüglich
+  - a) der aus dem Bundeskanzleramt in das Bundesministerium für Digitalisierung und Wirtschaftsstandort oder das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz,
+  - b) der aus dem Bundesministerium für Familien und Jugend oder dem Bundesministerium für Gesundheit und Frauen in das Bundeskanzleramt sowie
+  - c) der aus dem Bundesministerium für Wissenschaft, Forschung und Wirtschaft in das Bundesministerium für Nachhaltigkeit und Tourismus
+übernommenen Bediensteten anzuwenden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40161092","since":"2014-03-01","amended_by":"BGBl. I Nr. 11/2014"} -->
