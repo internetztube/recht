@@ -1457,7 +1457,7 @@ an Dienstleistung entfallen.
 (6) Während der Dauer einer Ausbildungsphase gemäß § 40 Abs. 2 Z 2 lit. c gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40189316","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 46a","id":"NOR40200102","since":"2017-12-29","amended_by":"BGBl. I Nr. 167/2017"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 46a. (1) Einer Vertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
@@ -1474,7 +1474,7 @@ an Dienstleistung entfallen.
 (6) Eine Betrauung mit der Funktion Praxisschulunterricht liegt vor, wenn die Vertragslehrperson an einer der Pädagogischen Hochschule eingegliederten Praxisschule zur Erteilung praxisschulmäßigen Unterrichts herangezogen wird.
 (7) Die Anzahl der Vertragslehrpersonen, die an der Schule mit der Funktion Bildungsberatung (Abs. 2), Berufsorientierungskoordination (Abs. 3) und Lerndesign Neue Mittelschule (Abs. 4) betraut werden dürfen, ist unter Bedachtnahme auf die Zahl der zu betreuenden Schülerinnen und Schüler und auf mit entsprechenden Aufgaben betraute Lehrkräfte, die den Bestimmungen dieses Abschnittes nicht unterliegen, durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
 (Anm.: Abs. 8 tritt mit 1.9.2019 in Kraft)
-(9) Die Dienstzulage gemäß Abs. 1 Z 2 bis 6 beträgt jeweils 160,1 €.
+(9) Die Dienstzulage gemäß Abs. 1 Z 2 bis 6 beträgt jeweils 163,8 €.
 (10) Vertragslehrpersonen, auf die § 40a Abs. 17 Z 2 anzuwenden ist, gebührt eine Dienstzulage in Höhe von 320,2 €, ab einer Funktionsdauer von fünf Jahren in Höhe von 480,3 €.
 (11) Vertragslehrpersonen, die mit der verwaltungsmäßigen Unterstützung und Vertretung der Schulleitung betraut sind, gebührt eine Dienstzulage in der Höhe von
 - 1. im Fall des § 40a Abs. 18 Z 1: 426,9 €,
@@ -3921,7 +3921,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40216155","since":"2017-09-16","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 100","id":"NOR40216154","since":"2017-12-29","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
