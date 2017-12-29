@@ -4178,7 +4178,8 @@ Der bisherige § 92b tritt mit 1. September 2015 außer Kraft. Personen, die wä
 - 3. die §§ 19 und 26 samt Überschriften mit 12. Februar 2015,
 - 4. das Inhaltsverzeichnis, § 4b Abs. 3 Z 2, § 11, § 14 Abs. 1, § 15 samt Überschrift, § 22 Abs. 2, § 25 Abs. 5, § 30 Abs. 5 Z 3, § 39 Abs. 3, § 41 Abs. 1, § 42 Abs. 1, § 42e Abs. 1, § 47e, § 61, § 66 Abs. 3, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2 und § 94a samt Überschriften sowie der Entfall der § 3 Abs. 3, § 14 Abs. 2, § 15 Abs. 2 Z 1 und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013, § 26 Abs. 2 Z 5a, 6 und 8 lit b in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013, § 26 Abs. 2a Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013, § 71 Abs. 3, § 77 samt Überschrift, § 80a samt Überschrift, § 89 Abs. 5 dritter Satz und der Anlage zu § 26 Abs. 2a Z 6 mit dem der Kundmachung folgenden Tag.
 Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 angeführten Monatsentgelte sowie die in Eurobeträgen angeführten Zulagen und Vergütungen sind auf die nach § 94a übergeleiteten Vertragsbediensteten, auf die am 11. Februar 2015 im Dienstverhältnis befindlichen Vertragsbediensteten, deren Besoldungsdienstalter nach § 26 bemessen wird, sowie auf die am 11. Februar 2015 im Ausbildungsverhältnis befindlichen Verwaltungspraktikantinnen und Verwaltungspraktikanten erst ab 1. März 2015 anzuwenden.
-(Anm.: Abs. 70a und 70b aufgehoben durch Art. 3 Z 8, BGBl. I Nr. 58/2019)(71) § 73 Abs. 3a und 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 tritt mit 1. Jänner 2015 in Kraft und mit Ablauf des 31. Dezember 2015 außer Kraft.
+(Anm.: Abs. 70a und 70b aufgehoben durch Art. 3 Z 8, BGBl. I Nr. 58/2019)
+(71) § 73 Abs. 3a und 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2015 tritt mit 1. Jänner 2015 in Kraft und mit Ablauf des 31. Dezember 2015 außer Kraft.
 (72) In der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten in Kraft:
 - 1. § 84 Abs. 1 Z 2a mit 1. Oktober 2013,
 - 2. der den § 77 betreffende Eintrag des Inhaltsverzeichnisses, § 11, § 15 Abs. 2 Z 1, § 15 Abs. 3 bis 7, § 19 Abs. 2, § 26 Abs. 2 Z 4 und Abs. 3, § 41 Abs. 10 und 11, § 49v Abs. 7, § 54, § 56, § 56a Abs. 2 und 3, § 56b, § 77 samt Überschrift, § 94a Abs. 1 bis 6 und § 100 Abs. 70 sowie der Entfall des § 4b Abs. 3 Z 2 mit 12. Februar 2015,
@@ -4219,6 +4220,11 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 - 3. das Inhaltsverzeichnis, § 38 Abs. 3, 3a, 4, 6 und 8, § 38a Abs. 3, § 40 Abs. 1 und 2, § 40a Abs. 15a und Abs. 18a bis 18c, § 41 Abs. 1 und 4a, § 43a Abs. 1, § 43b samt Überschrift, § 44a Abs. 6 und 7, § 46a Abs. 11a, 11b und 12, die Überschrift zu § 46b, § 46b Abs. 1 und 5, § 46f samt Überschrift, § 48, § 90a Abs. 1 in der Fassung des Artikels 32 Z 30 des Bundesgesetzes BGBl. I Nr. 138/2017 und § 91b Abs. 2 mit 1. September 2018 und
 - 4. § 44 Abs. 1, 2, 3 und 5, § 90m Abs. 1 Z 1, § 91f und die Anlage 3 zu § 40a mit 1. Jänner 2019.
 § 29b Abs. 2 Z 2 tritt mit Ablauf des 30. Juni 2018 und § 48n Abs. 6 tritt mit Ablauf des 31. August 2018 außer Kraft.
+(79) In der Fassung des Bundesgesetzes BGBl. I Nr. 167/2017 treten in Kraft:
+- 1. § 11, § 14 Abs. 1, § 22 Abs. 2, § 46 Abs. 1, § 46a Abs. 10 und 11, § 46b Abs. 3, § 46c Abs. 2, § 46e Abs. 2, § 47 Abs. 4, § 47a Abs. 1 und 2, § 47b Abs. 2, § 48o Abs. 3 und 5, § 48p Abs. 2, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54a Abs. 4 und 4a, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2, § 90e Abs. 1, § 90o, § 90p Abs. 2 bis 9, § 90q, § 90r Abs. 1 und § 95 samt Überschrift mit 1. Jänner 2018,
+- 2. § 46a Abs. 11a und § 46f mit 1. September 2018,
+- 3. § 46a Abs. 8 mit 1. September 2019.
+(80) § 73 Abs. 3a und 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2017 tritt mit 1. Jänner 2018 in Kraft und mit Ablauf des 31. Dezember 2018 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
