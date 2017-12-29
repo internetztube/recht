@@ -428,7 +428,7 @@ sowie § 22 Abs. 2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienst
 § 30. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40197231","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 31","id":"NOR40199802","since":"2017-12-29","amended_by":"BGBl. I Nr. 167/2017"} -->
 
 § 31. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
@@ -465,6 +465,9 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 (16) In der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 treten in Kraft:
 - 1. § 4 Abs. 3 mit 1. September 2018.
 - 2. Z 2 der Anlage zu § 8 mit 1. Jänner 2019.
+(17) In der Fassung des Bundesgesetzes BGBl. I Nr. 167/2017 treten in Kraft:
+- 1. § 12 Abs. 6a, § 19 Abs. 1, § 20 Abs. 5 bis 7, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 4, § 25 Abs. 1 und 2 und § 27 Abs. 5 mit 1. Jänner 2018,
+- 2. § 20 Abs. 4 mit 1. September 2019.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40171988","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
