@@ -27,8 +27,9 @@ language_status: "official"
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40198565","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
 
-§ 2. (1) Der Vermögensausweis gemäß den Anlagen A1a und A1c ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum sechzehnten Bankarbeitstag des Folgemonats zu übermitteln.
-(2) Der Vermögensausweis gemäß der Anlage A1d ist unverzüglich nach Ablauf eines jeden Kalenderhalbjahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
+§ 2. (1) Der Vermögensausweis gemäß der Anlage A1a ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
+(2) Der Vermögensausweis gemäß der Anlage A1c ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum sechzehnten Bankarbeitstag des Folgemonats zu übermitteln.
+(3) Der Vermögensausweis gemäß der Anlage A1d ist unverzüglich nach Ablauf eines jeden Kalenderhalbjahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40085467","since":"2007-01-01"} -->
@@ -41,25 +42,37 @@ language_status: "official"
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40198566","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
 
-§ 4. Der Erfolgsausweis ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum sechzehnten Bankarbeitstag des Folgemonats zu übermitteln.
+§ 4. Der Erfolgsausweis gemäß der Anlage A2 ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40198567","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
 
 **Risikoausweis**
-§ 5. Kreditinstitute haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
+§ 5. (1) Kreditinstitute haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
 - 1. Anlage A3b, sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten;
 - 2. Anlage A3c, sofern
   - a) entweder die Summe der Marktpreise aller Aktien den Betrag von 10 Millionen Euro bzw. den entsprechenden Gegenwert in Euro erreicht oder
   - b) der Quotient aus der Summe der Marktpreise dividiert durch die Bilanzsumme größer als 5 vH ist (ausgenommen Kapitalanlagegesellschaften).
 Die Meldung gemäß der Anlage A3c hat ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres zu erfolgen;
-- 3. Anlage A3e und A3f, wobei die Meldung gemäß Anlage A3f entfallen kann, wenn das Kreditinstitut nachgeordnetes Institut ist und das übergeordnete Institut der Meldepflicht gemäß § 10a für die Kreditinstitutsgruppe nachkommt.
+- 3. Anlage A3e und A3f, wobei die Meldung gemäß Anlage A3f entfallen kann, wenn das Kreditinstitut nachgeordnetes Institut ist und das übergeordnete Institut der Meldepflicht gemäß § 10a für die Kreditinstitutsgruppe nachkommt;
+- 4. Anlage A3g, wobei Folgendes gilt:
+  - a) Beschwerde ist jede Äußerung der Unzufriedenheit, die eine natürliche oder juristische Person mit einem konkreten Begehr zu einem konkreten Geschäftsfall an ein Kreditinstitut richtet, ohne dass zu demselben Begehren bei einem Gericht oder einer Schlichtungsstelle ein Verfahren anhängig ist oder über dasselbe Begehren bereits rechtskräftig entschieden worden ist;
+  - b) Bankdienstleistung ist jede Tätigkeit im Sinne von § 1 BWG mit Ausnahme von § 1 Abs. 1 Z 21 BWG, die weder eine unter Abschnitt B der Anlage A3g fallende Wertpapierdienstleistung oder Anlagetätigkeit gemäß § 1 Z 2 WAG 2007 noch ein unter Abschnitt C der Anlage A3g fallendes Investmentgeschäft gemäß § 1 Abs. 1 Z 13 BWG oder Immobilienfondsgeschäft gemäß § 1 Abs. 1 Z 13a BWG ist;
+- 5. Abschnitte 1 bis 2D der Anlage G1, sofern:
+  - a) es sich bei dem Kreditinstitut um ein CRR-Kreditinstitut gemäß § 1a Abs. 1 Z 1 BWG handelt,
+  - b) seine Bilanzsumme zum 31. Dezember 2016 5 Milliarden Euro überstieg und
+  - c) es weder ein nachgeordnetes Kreditinstitut gemäß § 30 BWG oder ein einer Zentralorganisation ständig zugeordnetes Kreditinstitut gemäß § 30a BWG ist.
+CRR-Kreditinstitute, die ein übergeordnetes Kreditinstitut gemäß § 30 BWG oder eine Zentralorganisation gemäß § 30a BWG sind, haben ausschließlich den Risikoausweis gemäß § 10b zu übermitteln. Abschnitt 2D der Anlage G1 ist nur zu übermitteln, wenn eine substanzielle Bilanzrestrukturierung geplant ist.
+(2) Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben den Risikoausweis gemäß § 74 Abs. 1 BWG gemäß der Anlage A3g zu gliedern.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40198568","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
 
-§ 6. (1) Der Risikoausweis gemäß den Anlagen A3b und A3c ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
-(2) Der Risikoausweis gemäß den Anlagen A3e und A3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
+§ 6. (1) Der Risikoausweis gemäß der Anlage A3b ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zu den in Art. 3 der Durchführungsverordnung (EU) Nr. 680/2014 zur Festlegung technischer Durchführungsstandards für die aufsichtlichen Meldungen der Institute gemäß der Verordnung (EU) Nr. 575/2013, ABl. Nr. L 191 vom 28.06.2014 S. 1, festgelegten Einreichungsterminen für vierteljährliche Meldungen an die Oesterreichische Nationalbank zu übermitteln.
+(2) Der Risikoausweis gemäß der Anlage A3c ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
+(3) Der Risikoausweis gemäß den Anlagen A3e und A3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
+(4) Der Risikoausweis gemäß der Anlage A3g ist unverzüglich nach Ablauf eines jeden Kalenderjahres, spätestens aber bis zum zwanzigsten Bankarbeitstag nach dem Meldestichtag zu übermitteln.
+(5) Der Risikoausweis gemäß der Anlage G1 ist unverzüglich nach Ablauf eines jeden Kalenderjahres, spätestens aber drei Monate nach dem Meldestichtag zu übermitteln.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40162784","since":"2014-07-01","amended_by":"BGBl. II Nr. 144/2014"} -->
@@ -91,11 +104,20 @@ Die Meldung gemäß der Anlage A3c hat ab dem ersten Meldestichtag des auf den B
 
 § 10a. Übergeordnete Kreditinstitute haben den Risikoausweis für die Kreditinstitutsgruppe gemäß § 30 BWG entsprechend den Anlagen F3e und F3f zu gliedern.
 
+## § 10b
+<!-- {"label":"§ 10b","id":"NOR40198572","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
+
+§ 10b. (1) Übergeordnete Kreditinstitute haben den Risikoausweis gemäß § 74 Abs. 1 BWG für die Kreditinstitutsgruppe entsprechend der Abschnitte 1 bis 3 der Anlage G1 zu gliedern, sofern
+- 1. es sich bei dem übergeordneten Kreditinstitut um ein CRR-Kreditinstitut gemäß § 1a Abs. 1 Z 1 BWG handelt und
+- 2. die konsolidierte Bilanzsumme zum 31. Dezember 2016 5 Milliarden Euro überstieg.
+(2) Abschnitt 2D der Anlage G1 ist nur zu übermitteln, wenn eine substanzielle Bilanzrestrukturierung geplant ist. Soweit der Oesterreichischen Nationalbank bereits Meldeinhalte gemäß Abschnitt 3 der Anlage G1 vorliegen und diese Daten in den Meldesystemen der Oesterreichischen Nationalbank als vorliegend gekennzeichnet sind, kann von der Übermittlung dieser Daten abgesehen werden.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40198569","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
 
 § 11. (1) Der Risikoausweis gemäß den Anlagen B3b und C3b ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
 (2) Der Risikoausweis gemäß den Anlagen F3e und F3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
+(Anm.: (3)) Der Risikoausweis gemäß der Anlage G1 ist unverzüglich nach Ablauf eines jeden Kalenderjahres, spätestens aber drei Monate nach dem Meldestichtag zu übermitteln.
 
 ## § 11a
 <!-- {"label":"§ 11a","id":"NOR40140803","since":"2012-06-28","amended_by":"BGBl. II Nr. 218/2012"} -->
@@ -176,9 +198,8 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 <!-- {"label":"Anl. 1/1a","id":"NOR40198571","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
 
 **Anlage A1a**
-**Vermögensausweis**
-**unkonsolidiert**
-**gemäß § 1 Abs. 1 VERA-V**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
+**Vermögensausweis unkonsolidiert gemäß § 1 Abs. 1 VERA-V**
 (Anm.: Anlage A1a als PDF dokumentiert)
 
 ## Anl. 1/1c
@@ -310,3 +331,11 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 **konsolidiert**
 **gemäß § 10a VERA-V**
 (Anm.: Anlage F3f als PDF dokumentiert)
+
+## Anl. 7/1
+<!-- {"label":"Anl. 7/1","id":"NOR40198573","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
+
+**Anlage G1**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
+**Finanzierungspläne gemäß § 5 Abs. 1 Z 5 und § 10b VERA-V**
+(Anm.: Anlage G1 als PDF dokumentiert)
