@@ -246,6 +246,14 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 **gemäß § 5 Abs. 1 Z 3 VERA-V**
 (Anm.: Anlage A3f als PDF dokumentiert)
 
+## Anl. 1/3g
+<!-- {"label":"Anl. 1/3g","id":"NOR40192165","since":"2017-12-31","amended_by":"BGBl. II Nr. 100/2017"} -->
+
+**Anlage A3g**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
+**Beschwerdeabwicklung gemäß § 5 Abs. 1 Z 4 VERA-V**
+(Anm.: Anlage A3g als PDF dokumentiert)
+
 ## Anl. 2/1
 <!-- {"label":"Anl. 2/1","id":"NOR40188380","since":"2017-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
 
