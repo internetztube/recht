@@ -322,13 +322,6 @@ gemäß BGBl. II Nr. 188/2017 ab 13.7.2017 1,03 Euro
 gemäß BGBl. II Nr. 131/2022 ab 1.4.2022 1,15 Euro
 gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,28 Euro)
 
-## § 25a
-<!-- {"label":"§ 25a","id":"NOR40188306","since":"2016-12-08","amended_by":"BGBl. I Nr. 106/2016"} -->
-
-§ 25a. (1) Für die mit der Durchführung der Wiederholung des zweiten Wahlganges der Bundespräsidentenwahl 2016 verbundenen Kosten hat der Bund an die Gemeinden eine Pauschalentschädigung in der Höhe von 0,86 Euro pro wahlberechtigter Person zu leisten und hierzu an die Landeshauptmänner anzuweisen.
-(2) Für die mit der Verschiebung der Durchführung der Wiederholung des zweiten Wahlganges der Bundespräsidentenwahl 2016 verbundenen Kosten hat der Bund an die Gemeinden eine Pauschalentschädigung in der Höhe von 0,63 Euro pro wahlberechtigter Person zu leisten und hierzu an die Landeshauptmänner anzuweisen.
-(3) Zum Zeitpunkt, zu dem an einen Landeshauptmann Pauschalentschädigungen gemäß den Abs. 1 und 2 angewiesen werden, sind die Pauschalentschädigungen gemäß Abs. 1 durch das jeweilige Land vor Weiterleitung an die Gemeinden zu verdoppeln. Der Landeshauptmann hat die Pauschalentschädigungen sodann an die Gemeinden in seinem Land weiterzuleiten.
-
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12007277","since":"1971-02-25"} -->
 
