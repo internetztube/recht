@@ -25,7 +25,7 @@ language_status: "official"
 (3) Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben den Vermögensausweis gemäß § 74 Abs. 1 BWG entsprechend der Anlage A1a zu gliedern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40188544","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40198565","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
 
 § 2. (1) Der Vermögensausweis gemäß den Anlagen A1a und A1c ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum sechzehnten Bankarbeitstag des Folgemonats zu übermitteln.
 (2) Der Vermögensausweis gemäß der Anlage A1d ist unverzüglich nach Ablauf eines jeden Kalenderhalbjahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
@@ -39,12 +39,12 @@ language_status: "official"
 (3) Durchschnittsstände im Sinne der Anlage A2 sind auf Basis der Tagesendstände zu ermitteln.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40085468","since":"2007-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40198566","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
 
 § 4. Der Erfolgsausweis ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum sechzehnten Bankarbeitstag des Folgemonats zu übermitteln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40188364","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40198567","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
 
 **Risikoausweis**
 § 5. Kreditinstitute haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
@@ -56,7 +56,7 @@ Die Meldung gemäß der Anlage A3c hat ab dem ersten Meldestichtag des auf den B
 - 3. Anlage A3e und A3f, wobei die Meldung gemäß Anlage A3f entfallen kann, wenn das Kreditinstitut nachgeordnetes Institut ist und das übergeordnete Institut der Meldepflicht gemäß § 10a für die Kreditinstitutsgruppe nachkommt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40188365","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
+<!-- {"label":"§ 6","id":"NOR40198568","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
 
 § 6. (1) Der Risikoausweis gemäß den Anlagen A3b und A3c ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
 (2) Der Risikoausweis gemäß den Anlagen A3e und A3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
@@ -92,7 +92,7 @@ Die Meldung gemäß der Anlage A3c hat ab dem ersten Meldestichtag des auf den B
 § 10a. Übergeordnete Kreditinstitute haben den Risikoausweis für die Kreditinstitutsgruppe gemäß § 30 BWG entsprechend den Anlagen F3e und F3f zu gliedern.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40188367","since":"2016-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
+<!-- {"label":"§ 11","id":"NOR40198569","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
 
 § 11. (1) Der Risikoausweis gemäß den Anlagen B3b und C3b ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
 (2) Der Risikoausweis gemäß den Anlagen F3e und F3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
@@ -173,7 +173,7 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (16) § 2, § 4, § 5 Abs. 1 Z 5, § 6, § 10b und § 11 Abs. 3 sowie die Anlage A1a und die Anlage G1 in der Fassung der Verordnung BGBl. II Nr. 277/2017 treten mit 31. Dezember 2017 in Kraft und sind erstmalig auf Meldungen zum Meldestichtag 31. Dezember 2017 anzuwenden.
 
 ## Anl. 1/1a
-<!-- {"label":"Anl. 1/1a","id":"NOR40175150","since":"2016-03-31","amended_by":"BGBl. II Nr. 301/2015"} -->
+<!-- {"label":"Anl. 1/1a","id":"NOR40198571","since":"2017-12-31","amended_by":"BGBl. II Nr. 277/2017"} -->
 
 **Anlage A1a**
 **Vermögensausweis**
@@ -247,11 +247,11 @@ ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens abe
 (Anm.: Anlage A3f als PDF dokumentiert)
 
 ## Anl. 2/1
-<!-- {"label":"Anl. 2/1","id":"NOR40166543","since":"2015-01-01","amended_by":"BGBl. II Nr. 343/2014"} -->
+<!-- {"label":"Anl. 2/1","id":"NOR40188380","since":"2017-12-31","amended_by":"BGBl. II Nr. 372/2016"} -->
 
 **Anlage B1**
-**Vermögens- und Erfolgsausweis der Bankkonzerne nach § 59 BWG**
-**konsolidiert**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
+**Vermögens- und Erfolgsausweis der Bankkonzerne nach § 59 BWG konsolidiert**
 **gemäß § 7 Abs. 1 VERA-V**
 (Anm.: Anlage B1 als PDF dokumentiert)
 
