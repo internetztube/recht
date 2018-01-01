@@ -413,12 +413,12 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 § 44. Die Mitglieder des Verwaltungsrats und die geschäftsführenden Direktoren haben in der Weise zu zeichnen, dass sie zu der Firma der Gesellschaft oder zur Benennung des Verwaltungsrats oder der geschäftsführenden Direktoren ihre Namensunterschrift hinzufügen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40065375","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"§ 45","id":"NOR40194117","since":"2018-01-01","amended_by":"BGBl. I Nr. 104/2017"} -->
 
 **Zusammensetzung des Verwaltungsrats**
 § 45. (1) Der Verwaltungsrat besteht aus drei natürlichen Personen. Die Satzung kann eine höhere Zahl, höchstens jedoch zehn, festsetzen.
 (2) Eine Vereinbarung gemäß Art. 4 der Richtlinie 2001/86/EG oder gesetzliche Vorschriften über die Beteiligung der Arbeitnehmervertreter bleiben unberührt.
-(3) § 86 Abs. 2 Z 1 und 2 sowie Abs. 3 bis 6 AktG sind sinngemäß anzuwenden.
+(3) § 86 Abs. 2 Z 1 und 2 sowie Abs. 3 bis 9 AktG sind sinngemäß anzuwenden.
 (Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 59/2005)
 
 ## § 46
