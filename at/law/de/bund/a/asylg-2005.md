@@ -821,10 +821,11 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (2) Wird ein Verfahren zur Erlassung einer Rückkehrentscheidung gemäß § 10 Abs. 1 Z 4 oder 5 eingeleitet, können das Bundesamt und das Bundesverwaltungsgericht beim Österreichischen Integrationsfonds Auskunft über die Teilnahme des Fremden an Maßnahmen im Rahmen der Integrationsförderung des Österreichischen Integrationsfonds, insbesondere an Sprachkursen und Kursen über die Grundkenntnisse der demokratischen Ordnung der Republik Österreich und der sich daraus ableitbaren Grundprinzipien, sowie über allfällige Kursergebnisse verlangen. Die Auskunft kann bei der Beurteilung des Grades der Integration im Rahmen der Beurteilung des Privat- und Familienlebens im Sinne des Art. 8 EMRK (§ 9 Abs. 2 Z 4 BFA-VG) entsprechend berücksichtigt werden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40180796","since":"2016-06-01","amended_by":"BGBl. I Nr. 24/2016"} -->
+<!-- {"label":"§ 68","id":"NOR40193313","since":"2018-01-01","amended_by":"BGBl. I Nr. 68/2017"} -->
 
 **Integrationshilfe**
-§ 68. (1) Einem Fremden, dem der Status eines Asylberechtigten zuerkannt wurde, kann Integrationshilfe gewährt werden. Durch Integrationshilfe soll ihre volle Einbeziehung in das österreichische wirtschaftliche, kulturelle und gesellschaftliche Leben und eine möglichst weitgehende Chancengleichheit mit österreichischen Staatsbürgern in diesen Bereichen herbeigeführt werden. Maßnahmen der Integrationshilfe gemäß Abs. 2 sind nach Maßgabe vorhandener finanzieller und organisatorischer Ressourcen auch Asylwerbern zu gewähren, bei denen die Zuerkennung des internationalen Schutzes unter Berücksichtigung vorliegender Erfahrungswerte sehr wahrscheinlich ist. Darüber sind Asylwerber mit Zulassung des Verfahrens in Kenntnis zu setzen.
+§ 68. (1) Einem Fremden, dem der Status eines Asylberechtigten oder eines subsidiär Schutzberechtigten zuerkannt wurde, kann Integrationshilfe gewährt werden. Durch Integrationshilfe soll ihre volle Einbeziehung in das österreichische wirtschaftliche, kulturelle und gesellschaftliche Leben und eine möglichst weitgehende Chancengleichheit mit österreichischen Staatsbürgern in diesen Bereichen herbeigeführt werden. Maßnahmen der Integrationshilfe gemäß Abs. 2 Z 1 sind auch zum Verfahren zugelassenen Asylwerbern zu gewähren, bei denen die Zuerkennung des internationalen Schutzes unter Berücksichtigung vorliegender Erfahrungswerte sehr wahrscheinlich ist, sofern deren Identität bei der Durchführung der Integrationshilfe nachgewiesen wird. Darüber sind diese mit Zulassung des Verfahrens in Kenntnis zu setzen. Bei Asylwerbern aus sicheren Herkunftsstaaten sowie im Falle einer Zurück- oder Abweisung des Antrages auf internationalen Schutz ist jedenfalls nicht von einer sehr hohen Wahrscheinlichkeit hinsichtlich der Zuerkennung des internationalen Schutzes im Sinne des Satzes 3 auszugehen.
+(1a) Der Bundesminister für Inneres teilt dem Arbeitsmarktservice sowie dem Österreichischen Integrationsfonds bis zum 31. März jedes Jahres auf Grundlage der öffentlich zugänglichen Asylstatistiken des Bundesministeriums für Inneres aus den vorangegangenen Kalenderjahren mit, bei welchen zahlenmäßig relevanten Herkunftsstaaten die Wahrscheinlichkeit der Anerkennung besonders hoch ist. Die Gewährung einer Integrationshilfe sowie deren Inanspruchnahme stehen der Erlassung und Durchführung aufenthaltsbeendender Maßnahmen nicht entgegen.
 (2) Integrationshilfe sind insbesondere
 - 1. Sprachkurse;
 - 2. Kurse zur Aus- und Weiterbildung;
@@ -832,7 +833,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 - 4. gemeinsame Veranstaltungen mit österreichischen Staatsbürgern zur Förderung des gegenseitigen Verständnisses;
 - 5. Weitergabe von Informationen über den Wohnungsmarkt und
 - 6. Leistungen des Österreichischen Integrationsfonds – Fonds zur Integration von Flüchtlingen und Migranten.
-(3) Zur Durchführung der Integrationshilfe sind möglichst private, humanitäre und kirchliche Einrichtungen und Institutionen der freien Wohlfahrt oder der Gemeinden heranzuziehen. Die zu erbringenden Leistungen sind in einem privatrechtlichen Vertrag festzulegen, der auch den Kostenersatz zu regeln hat.
+(3) Zur Durchführung der Integrationshilfe sind möglichst private, humanitäre und kirchliche Einrichtungen und Institutionen der freien Wohlfahrt oder der Gebietskörperschaften heranzuziehen. Die zu erbringenden Leistungen sind in einem privatrechtlichen Vertrag festzulegen, der auch den Kostenersatz zu regeln hat.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40067771","since":"2006-01-01"} -->
@@ -843,7 +844,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 § 69. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40067772","since":"2006-01-01"} -->
+<!-- {"label":"§ 70","id":"NOR40205463","since":"2018-01-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Gebühren**
 § 70. Die in Verfahren nach diesem Bundesgesetz erforderlichen Eingaben, Vollmachtsurkunden, Niederschriften, Zeugnisse und ausländischen Personenstandsurkunden sowie die Verlängerung von Aufenthaltsberechtigungen sind von den Gebühren befreit. Weiters sind für Amtshandlungen auf Grund oder unmittelbar für Zwecke dieses Bundesgesetzes Verwaltungsabgaben des Bundes sowie Barauslagen nicht zu entrichten.
