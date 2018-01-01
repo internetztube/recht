@@ -112,10 +112,10 @@ erbringen. Als freiwilliges Engagement gelten auch Maßnahmen zur persönlichen 
 (7) Der/die Bundesminister/in für Arbeit, Soziales und Konsumentenschutz hat zur Information für mögliche Interessenten/innen ein Verzeichnis der zur Durchführung des Freiwilligen Sozialjahres anerkannten Träger im Internet zu veröffentlichen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40154360","since":"2013-10-01","amended_by":"BGBl. I Nr. 163/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40198300","since":"2018-01-01","amended_by":"BGBl. I Nr. 156/2017"} -->
 
 **Einsatzstelle**
-§ 9. (1) Eine geeignete Einsatzstelle ist eine gemeinwohlorientierte und nicht gewinnorientierte Einrichtung aus einem der folgenden Bereiche: Rettungswesen, Sozial- und Behindertenhilfe, Betreuung alter Menschen, Betreuung von Drogenabhängigen, Betreuung von von Gewalt betroffenen Menschen, Betreuung von Flüchtlingen und Vertriebenen, Betreuung von Obdachlosen, Kinderbetreuung, Arbeit mit Kindern, Jugendlichen und Senioren/innen. Ein Träger darf nicht zugleich Einsatzstelle sein.
+§ 9. (1) Eine geeignete Einsatzstelle ist eine gemeinwohlorientierte und nicht gewinnorientierte Einrichtung aus einem der folgenden Bereiche: Rettungswesen, Krankenanstalten, Sozial- und Behindertenhilfe, Betreuung alter Menschen, Betreuung von Drogenabhängigen, Betreuung von von Gewalt betroffenen Menschen, Betreuung von Flüchtlingen und Vertriebenen, Betreuung von Obdachlosen, Kinderbetreuung, Arbeit mit Kindern, Jugendlichen und Senioren/innen. Ein Träger darf nicht zugleich Einsatzstelle sein.
 (2) Der laufende Betrieb in der Einsatzstelle bzw. in zu dieser gehörenden örtlich dislozierten Einrichtungen muss auch ohne Teilnehmende am Freiwilligen Sozialjahr in vollem bisherigen Umfang aufrechterhalten werden können (Arbeitsmarktneutralität). Das heißt insbesondere, dass es durch die Teilnehmer/innen am Freiwilligen Sozialjahr nicht zu einer Verminderung der Zahl der Arbeitnehmer/innen in der Einsatzstelle kommen darf.
 (3) Zur Durchführung des Freiwilligen Sozialjahres schließen der anerkannte Träger und der Rechtsträger der Einsatzstelle eine schriftliche Vereinbarung. Die Vereinbarung legt fest, in welcher Weise Träger und Einsatzstellen die Ziele des Freiwilligen Sozialjahres (insbesondere soziale Kompetenz und Berufsorientierung der Teilnehmenden am Freiwilligen Sozialjahr) gemeinsam verfolgen.
 
@@ -277,17 +277,13 @@ zu bestrafen ist, sofern die Tat nicht nach anderen Vorschriften einer strengere
 - 8. für die Anerkennung als Träger nach diesem Abschnitt ist abweichend von § 8 Abs. 1 Z 2 das Vorhandensein von mindestens acht im Hinblick auf die Ziele des Gedenkdienstes, Friedens- und Sozialdienstes im Ausland geeigneten Einsatzstellen Voraussetzung.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40176582","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 27a","id":"NOR40198301","since":"2018-01-01","amended_by":"BGBl. I Nr. 156/2017"} -->
 
-**Förderverein**
-§ 27a. (1) Der/die Bundesminister/in für Arbeit, Soziales und Konsumentenschutz ist ermächtigt, namens des Bundes einen gemeinnützigen, nicht auf Gewinn gerichteten Verein zu gründen und zu unterstützen. Ziel dieses Vereins ist es, die nach diesem Abschnitt zugelassenen Träger insbesondere finanziell zu fördern. Mitglieder können ausschließlich Gebietskörperschaften, gesetzliche Interessenvertretungen sowie gesetzlich anerkannte Kirchen und Religionsgesellschaften werden.
-(2) Zur Durchführung seiner Aufgaben verfügt der Verein insbesondere über
-- 1. jährliche Zuwendungen durch den Bund in der Höhe von 720.000 €. Diese Zuwendungen sind in erster Linie für die Mehrkosten aufgrund des Auslandsaufenthaltes wie Reisekosten und Versicherungen der Teilnehmer/innen unter Beachtung der sozialen Bedürftigkeit der Teilnehmer/innen zu verwenden. Näheres wird in den von dem/von der Bundesminister/in für Arbeit, Soziales und Konsumentenschutz erlassenen Förderrichtlinien geregelt;
-- 2. Zuwendungen anderer Gebietskörperschaften und von gesetzlichen Interessenvertretungen nach Maßgabe der Beschlüsse ihrer zuständigen Organe und
-- 3. sonstige Zuwendungen.
-(3) Zuwendungen gemäß Abs. 2 Z 1 und 2 an den Verein sind mit der Auflage verbunden, dass Zuwendungen des Vereines an nach diesem Abschnitt zugelassene Träger ihrerseits mit der Auflage verbunden werden, die Förderrichtlinien einzuhalten und dem Verein Rechenschaftsberichte vorzulegen.
-(4) Die österreichischen Vertretungsbehörden im Ausland haben ihre Wahrnehmungen über den Dienst an Einsatzstellen im Ausland dem Verein mitzuteilen. Des Weiteren haben die Teilnehmer/innen den Verein über ihre Tätigkeiten zu informieren.
-(5) Der Verein hat dem/der Bundesminister/in für Arbeit, Soziales und Konsumentenschutz über seine Gebarung, seine Tätigkeiten und seine Wahrnehmungen jährlich zu berichten und entsprechende Vorschläge, insbesondere auch im Zusammenhang mit § 8 Abs. 5 Z 2 und 3 zu erstatten.
+**Förderung**
+§ 27a. (1) Zur Unterstützung der Durchführung eines Gedenk-, Friedens- und Sozialdienstes im Ausland durch die nach diesem Abschnitt zugelassenen Träger stellt der Bund jährliche Zuwendungen in der Höhe von 1.200.000 € zur Verfügung. Diese Zuwendungen sind insbesondere für die Kosten aufgrund des Auslandsaufenthaltes wie Reisekosten oder Versicherungen der Teilnehmer/innen zu verwenden.
+(2) Der/die Bundesminister/in für Arbeit, Soziales und Konsumentenschutz kann jährlich zusätzlich Mittel in der Höhe von maximal 100.000 € an anerkannte Träger für Aufwendungen für Informationsarbeit und für Bewusstseins- und Aufklärungsarbeit zur Aufarbeitung der Verbrechen des Nationalsozialismus gewähren. Ein Rechtsanspruch auf die Gewährung von Förderungen besteht nicht.
+(3) Nach diesem Abschnitt zugelassene Träger haben die für Teilnehmer/innen an einem Auslandsfreiwilligendienst vorgesehenen Zuwendungen mit deren Verpflichtung zur schriftlichen Berichterstattung an den/die Bundesminister/in für Europa, Integration und Äußeres zu verbinden.
+(4) Die österreichischen Vertretungsbehörden im Ausland haben ihre Wahrnehmungen über den Dienst an Einsatzstellen im Ausland dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz mitzuteilen.
 
 ## § 27b
 <!-- {"label":"§ 27b","id":"NOR40176583","since":"2016-01-01"} -->
@@ -345,13 +341,14 @@ zu bestrafen ist, sofern die Tat nicht nach anderen Vorschriften einer strengere
 - 4. Mitwirkung an der Konzeption und Schwerpunktsetzung des periodisch zu erstellenden Freiwilligenberichts.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40137462","since":"2012-06-01"} -->
+<!-- {"label":"§ 31","id":"NOR40198302","since":"2018-01-01","amended_by":"BGBl. I Nr. 156/2017"} -->
 
 **Mitglieder**
 § 31. Dem Österreichischen Freiwilligenrat gehören an:
 - 1. der/die Bundesminister/in für Arbeit, Soziales und Konsumentenschutz als Vorsitzende/r und je ein/eine Vertreter/in aller Bundesministerien;
 - 2. drei Vertretungen der Bundesländer, je eine Vertretung des Städte- und Gemeindebundes, der Interessenvertretungen der Arbeitgeber/innen, der Arbeitnehmer/innen, der Landwirt/innen, der Gemeinwirtschaft, der Senioren/Seniorinnen, der Jugend und die Freiwilligensprecher/innen der im Nationalrat vertretenen politischen Parteien;
-- 3. Vertreter/innen aus allen wesentlichen Bereichen der Freiwilligentätigkeiten, die aus folgenden Bereichen zu nominieren sind: Freie Wohlfahrt; gemeinnützige und soziale Dienste; Familien; Frauen; Bildung; Arbeit mit Kindern und Jugendlichen; Kultur; Umwelt-, Natur- und Tierschutz; Sport; Rettungs- und Katastrophendienste; Selbsthilfe; Behindertenarbeit; Migration, Freiwilligenzentren. Die Vorschläge für diese Nominierungen sind von jenen Organisationen einzubringen, die nach Zusammensetzung und Mitgliederzahl für den jeweiligen Bereich repräsentativ sind. Repräsentativ sind Organisationen, die entweder als Dachverbände eingerichtet sind oder – ohne solche zu sein – österreichweite Bedeutung haben. Die Anzahl der Vertreter/innen aus diesen Bereichen ist mit der Gesamtanzahl der nach Z 1 und Z 2 zu bestellenden Vertreter/innen begrenzt.
+- 3. Vertreter/innen aus allen wesentlichen Bereichen der Freiwilligentätigkeiten, die aus folgenden Bereichen zu nominieren sind: Freie Wohlfahrt; gemeinnützige und soziale Dienste; Familien; Frauen; Bildung; Arbeit mit Kindern und Jugendlichen; Kultur; Umwelt-, Natur- und Tierschutz; Sport; Rettungs- und Katastrophendienste; Selbsthilfe; Behindertenarbeit; Migration, Freiwilligenzentren. Die Vorschläge für diese Nominierungen sind von jenen Organisationen einzubringen, die nach Zusammensetzung und Mitgliederzahl für den jeweiligen Bereich repräsentativ sind. Repräsentativ sind Organisationen, die entweder als Dachverbände eingerichtet sind oder – ohne solche zu sein – österreichweite Bedeutung haben.
+- 4. je ein/eine Vertreter/in der gemäß dieses Bundesgesetzes anerkannten Träger der Inlandsfreiwilligendienste (FSJ und FUJ) und der Auslandsfreiwilligendienste (Gedenk-, Friedens- und Sozialdienst im Ausland).
 Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Die Tätigkeit im Freiwilligenrat ist unentgeltlich.
 
 ## § 32
@@ -468,13 +465,13 @@ sein.
 § 45. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40176581","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 46","id":"NOR40198303","since":"2018-01-01","amended_by":"BGBl. I Nr. 156/2017"} -->
 
 § 46. (1) Dieses Bundesgesetz tritt mit 1. Juni 2012 in Kraft.
 (2) § 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 tritt mit 1. Oktober 2013 in Kraft; der Ausdruck „Rettungswesen,“ in § 9 Abs. 1 tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
 (3) Das Inhaltsverzeichnis, § 1 Abs. 2 Z 2, § 2 Abs. 2 letzter Satz, § 25, § 26, § 27 Z 3 bis 8, § 27a samt Überschrift und Abschnitt 4a in der Fassung des Budgetbegleitgesetzes 2016,BGBl. I Nr. 144/2015, treten mit 1. Jänner 2016 in Kraft.
-(4) Bis zur Gründung eines Vereines gemäß § 27a gilt der aufgrund von § 12b Abs. 8 ZDG 1986 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 gegründete Verein als Verein nach § 27a.
-(5) Die am 31. Dezember 2015 gemäß § 12b Abs. 4 und 5 ZDG 1986 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 anerkannten Träger gelten bis zum 31. Dezember 2018 als Träger nach Abschnitt 4.
+(4) Die am 31. Dezember 2015 gemäß § 12b Abs. 4 und 5 ZDG 1986 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 anerkannten Träger gelten bis zum 31. Dezember 2018 als Träger nach Abschnitt 4.
+(5) Das Inhaltsverzeichnis, § 9 Abs. 1, § 27a, § 31 Z 3 und 4 und § 46 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 156/2017 treten mit 1. Jänner 2018 in Kraft.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40137478","since":"2012-06-01"} -->
