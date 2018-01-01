@@ -13,16 +13,18 @@ language_status: "official"
 # Bildung des Standesamtsverbandes Bezirk Neusiedl am See und Führung als zusammengeschlossenen Standesamts- und Staatsbürgerschaftsverband
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40018558","since":"2017-01-01"} -->
+<!-- {"label":"§ 1","id":"LBG40019729","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2017"} -->
 
 **§ 1**
 (1) Die Gemeinden
 Andau,
+Apetlon
 Bruckneudorf,
 Edelstal,
 Frauenkirchen,
 Gattendorf,
 Illmitz,
+Jois
 Mönchhof,
 Neudorf,
 Neusiedl am See,
@@ -38,7 +40,8 @@ werden zur besseren Führung der Verwaltungsgeschäfte bei der Besorgung der den
 (3) Der Standesamts- und Staatsbürgerschaftsverband führt die Bezeichnung „Standesamts- und Staatsbürgerschaftsverband Bezirk Neusiedl am See“ und hat seinen Sitz in Neusiedl am See.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40018559","since":"2017-01-01"} -->
+<!-- {"label":"§ 2","id":"LBG40019730","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2017"} -->
 
 **§ 2**
-Diese Verordnung tritt am 1. Jänner 2017 in Kraft.
+(1) Diese Verordnung tritt am 1. Jänner 2017 in Kraft.
+(2) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 74/2017 tritt mit 1. Jänner 2018 in Kraft.
