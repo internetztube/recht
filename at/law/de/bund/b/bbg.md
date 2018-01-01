@@ -82,7 +82,7 @@ language_status: "official"
 (3) Maßnahmen zur beruflichen Rehabilitation und damit zusammenhängende Maßnahmen der sozialen Rehabilitation sind unbeschadet der noch abzuschließenden Vereinbarungen gemäß Artikel 15a B-VG durch die Sozialversicherungsträger, das Bundesamt für Soziales und Behindertenwesen und das Arbeitsmarktservice einvernehmlich zu erbringen. Das Ausmaß der Kostentragung richtet sich nach den gemäß § 2 abgeschlossenen Vereinbarungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40163647","since":"2014-08-12","amended_by":"BGBl. I Nr. 66/2014"} -->
+<!-- {"label":"§ 8","id":"NOR40198308","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
 
 **ABSCHNITT II**
 **BUNDESBEHINDERTENBEIRAT**
@@ -91,7 +91,7 @@ language_status: "official"
 - 1. die Beratung des Bundesministers für Arbeit und Soziales in allen grundsätzlichen Fragen der Behindertenpolitik;
 - 2. die Abgabe von Gutachten und Stellungnahmen sowie die Erstattung von Empfehlungen in allen wichtigen, die Interessen behinderter Menschen berührenden Angelegenheiten;
 - 3. die Unterstützung des Bundesministers für Arbeit und Soziales bei der Koordinierung der gesetzlichen und sonstigen Maßnahmen auf dem Gebiete der Behindertenhilfe insbesondere im Zusammenhang mit dem Nationalen Aktionsplan Behinderung 2012-2020;
-- 4. die Überwachung der Einhaltung der UN-Konvention „Übereinkommen über die Rechte von Menschen mit Behinderungen“ vom 13. Dezember 2006 in Angelegenheiten, die in Gesetzgebung und Vollziehung Bundessache sind, durch einen unabhängigen und weisungsfreien Monitoringausschuss (§ 13).
+- 4. die Unterstützung des Bundesministers für Arbeit, Soziales und Konsumentenschutz bei der Koordinierung der Maßnahmen in Umsetzung des Übereinkommens der Vereinten Nationen über die Rechte von Menschen mit Behinderungen (BGBl. III Nr. 105/2016).
 (3) Der Bundesbehindertenbeirat ist in allen wichtigen Fragen der Behindertenhilfe vom Bundesminister für Arbeit und Soziales zu hören. Er kann zur Vorbereitung und Behandlung bestimmter Aufgaben Ausschüsse einsetzen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 60/2001)
 
@@ -146,29 +146,6 @@ language_status: "official"
 - 2. wenn jene Stelle, auf deren Vorschlag das Mitglied (Ersatzmitglied) bestellt wurde, die Enthebung beantragt;
 - 3. wenn das Mitglied (Ersatzmitglied) sich der Vernachlässigung seiner Pflichten schuldig gemacht hat.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR40121452","since":"2010-09-01"} -->
-
-**MONITORINGAUSSCHUSS**
-§ 13. (1) Zur Wahrnehmung der Aufgaben gemäß § 8 Abs. 2 Z 4 ist ein Ausschuss zur Überwachung der UN-Konvention „Übereinkommen über die Rechte von Menschen mit Behinderungen“ (Monitoringausschuss) zu bilden. Seine Mitglieder und Ersatzmitglieder werden vom Bundesminister für Soziales und Konsumentenschutz bestellt, die in den Z 1 bis 4 genannten Mitglieder (Ersatzmitglieder) unter Bedachtnahme auf die Vorschläge der in § 10 Abs. 1 Z 6 genannten Dachorganisation. Dem Ausschuss gehören an:
-- 1. vier Vertreter der organisierten Menschen mit Behinderung,
-- 2. ein Vertreter einer anerkannten im Bereich der Menschenrechte tätigen gemeinnützigen Nichtregierungsorganisation,
-- 3. ein Vertreter einer anerkannten im Bereich der Entwicklungszusammenarbeit tätigen gemeinnützigen Nichtregierungsorganisation,
-- 4. ein Experte aus dem Bereich der wissenschaftlichen Lehre
-als stimmberechtigte Mitglieder sowie je ein Vertreter des Bundesministeriums für Soziales und Konsumentenschutz sowie des jeweils betroffenen Ressorts oder obersten Organs der Vollziehung mit beratender Stimme.
-(2) Dem Ausschuss obliegt es,
-- 1. dem Bundesbehindertenbeirat regelmäßig über seine Beratungen zu berichten,
-- 2. im Einzelfall Stellungnahmen von Organen der Verwaltung einzuholen,
-- 3. Empfehlungen und Stellungnahmen betreffend die Rechte von Menschen mit Behinderungen im Zusammenhang mit Angelegenheiten im Sinne des § 8 Abs. 2 Z 4 gegenüber dem Bundesbehindertenbeirat abzugeben,
-(3) Die Mitglieder des Ausschusses sind in ihrer Tätigkeit unabhängig und an keine Weisungen gebunden.
-(4) Auf die Berufung der Mitglieder und Ersatzmitglieder ist § 11 sinngemäß anzuwenden. Für jedes Ausschussmitglied sind Ersatzmitglieder in der erforderlichen Anzahl zu bestellen. Der Bundesminister für Soziales und Konsumentenschutz hat einzelne Mitglieder auf deren Antrag hin zu entheben.
-(5) Die Mitglieder wählen für die Dauer der Funktionsperiode mit einfacher Mehrheit aus ihrer Mitte einen Vorsitzenden und dessen Stellvertreter. Der Vorsitzende und dessen Stellvertreter können mit Zweidrittelmehrheit abgewählt werden.
-(5a) Dem Vorsitzenden gebührt neben dem Ersatz der Reise- und Aufenthaltskosten unter sinngemäßer Anwendung der für Schöffen und Geschworene geltenden Bestimmungen des Gebührenanspruchsgesetzes 1975 eine Vergütung für seine Tätigkeit. Als Vergütung gebührt für jede, wenn auch nur begonnene Stunde ein Zehntel der Entschädigung eines Ersatzmitgliedes des Verfassungsgerichtshofes für einen Sitzungstag (§ 4 Abs. 3 des Verfassungsgerichtshofgesetzes, BGBl. Nr. 85/1953).
-(6) Für die Dauer der Funktionsperiode, die Weiterführung der Geschäfte nach deren Ablauf, die Beiziehung von Fachleuten sowie die Führung der Bürogeschäfte des Ausschusses ist § 9 Abs. 3 bis 5 sinngemäß anzuwenden. Für die Einberufung der Sitzungen, die Ladung der Mitglieder, die Beschlussfähigkeit und die Protokollführung ist § 12 Abs. 1 bis 4 sinngemäß anzuwenden.
-(7) Das Bundesamt für Soziales und Behindertenwesen hat den Monitoringausschuss bei der Erfüllung seiner Aufgaben nach Bedarf zu unterstützen. Die Landesstellen des Bundesamts für Soziales und Behindertenwesen dienen insbesondere auch als regionale Anlaufstellen für betroffene Personen in allen Angelegenheiten im Sinne des § 8 Abs. 2 Z 4.
-(8) (Grundsatzbestimmung) In Angelegenheiten, die in die Grundsatzgesetzgebungskompetenz des Bundes fallen, sind die Aufgaben gemäß Abs. 2 von zu schaffenden oder zu benennenden Einrichtungen der Länder wahrzunehmen, die den Anforderungen an einen unabhängigen Mechanismus gemäß Art. 33 der UN-Konvention entsprechen.
-(9) In Angelegenheiten, die in Gesetzgebung Bundessache und in Vollziehung Landessache sind, sind die Aufgaben gemäß Abs. 2 von den in Ausführung des Abs. 8 geschaffenen oder benannten Stellen wahrzunehmen.
-
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR40163649","since":"2014-08-12","amended_by":"BGBl. I Nr. 66/2014"} -->
 
@@ -190,12 +167,13 @@ als stimmberechtigte Mitglieder sowie je ein Vertreter des Bundesministeriums f�
 § 13b. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat einen Anwalt für Gleichbehandlungsfragen für Menschen mit Behinderungen (Behindertenanwalt) zu bestellen.
 
 ## § 13c
-<!-- {"label":"§ 13c","id":"NOR40100644","since":"2009-01-01","amended_by":"BGBl. I Nr. 109/2008"} -->
+<!-- {"label":"§ 13c","id":"NOR40198309","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
 
 **Aufgaben des Behindertenanwalts**
-§ 13c. (1) Der Behindertenanwalt ist zuständig für die Beratung und Unterstützung von Personen, die sich im Sinne des Bundes-Behindertengleichstellungsgesetzes (BGStG), BGBl. I Nr. 82/2005, oder der §§ 7a bis 7q des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, in der jeweils geltenden Fassung diskriminiert fühlen. Er kann zu diesem Zweck Sprechstunden und Sprechtage im gesamten Bundesgebiet abhalten. Der Behindertenanwalt ist in Ausübung seiner Tätigkeit selbständig, unabhängig und an keine Weisungen gebunden.
-(2) Der Behindertenanwalt kann, unbeschadet des § 19 Abs. 2 bis 10 BGStG, Untersuchungen zum Thema der Diskriminierung von Menschen mit Behinderungen durchführen sowie Berichte veröffentlichen und Empfehlungen zu allen die Diskriminierung von Menschen mit Behinderungen berührenden Fragen abgeben.
-(3) Der Behindertenanwalt hat jährlich einen Tätigkeitsbericht an den Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz zu legen sowie dem Bundesbehindertenbeirat (§ 8) mündlich zu berichten.
+§ 13c. (1) Der Behindertenanwalt ist zuständig für die Beratung und Unterstützung von Personen, die sich im Sinne des Bundes-Behindertengleichstellungsgesetzes (BGStG), BGBl. I Nr. 82/2005, oder der §§ 7a bis 7q des Behinderteneinstellungsgesetzes (BEinstG), BGBl. Nr. 22/1970, in der jeweils geltenden Fassung diskriminiert fühlen. Er kann zu diesem Zweck Sprechstunden und Sprechtage im gesamten Bundesgebiet abhalten. Der Behindertenanwalt ist in Ausübung seiner Tätigkeit selbständig, unabhängig und an keine Weisungen gebunden.
+(2) Der Behindertenanwalt kann Untersuchungen zum Thema der Diskriminierung von Menschen mit Behinderungen durchführen sowie Berichte veröffentlichen und Empfehlungen zu allen die Diskriminierung von Menschen mit Behinderungen berührenden Fragen abgeben.
+(3) Der Behindertenanwalt kann Verbandsklagen im Sinne des § 13 BGStG einbringen.
+(4) Der Behindertenanwalt hat jährlich einen Tätigkeitsbericht an den Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz zu legen sowie dem Bundesbehindertenbeirat (§ 8) mündlich zu berichten. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat diesen Bericht dem Nationalrat vorzulegen.
 
 ## § 13d
 <!-- {"label":"§ 13d","id":"NOR40163650","since":"2014-08-12","amended_by":"BGBl. I Nr. 66/2014"} -->
@@ -220,6 +198,80 @@ Bei gleicher sonstiger Eignung ist einem Menschen mit Behinderung bei der Bestel
 § 13e. (1) Zur Führung der laufenden Geschäfte ist beim Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz ein Büro einzurichten. Für die sachlichen und personellen Erfordernisse hat das Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz aufzukommen. Die Landesstellen des Bundesamtes für Soziales und Behindertenwesen haben den Behindertenanwalt bei der Erfüllung seiner Aufgaben, insbesondere bei der Abhaltung von Sprechtagen, nach Bedarf zu unterstützen.
 (2) Steht der Behindertenanwalt im aktiven Bundesdienst, steht ihm unter Fortzahlung seiner Dienstbezüge die zur Erfüllung seiner Aufgaben notwendige freie Zeit zu; die Inanspruchnahme ist dem Dienstvorgesetzten mitzuteilen. Er hat Anspruch auf den Ersatz der Reisegebühren nach den für ihn geltenden Vorschriften.
 (3) In allen anderen Fällen gebührt ihm neben dem Ersatz der Reise- und Aufenthaltskosten unter sinngemäßer Anwendung der für Schöffen und Geschworene geltenden Bestimmungen des Gebührenanspruchsgesetzes 1975, BGBl. Nr. 136, für seine Tätigkeit eine Aufwandsentschädigung in Höhe von 70% des Ausgangsbetrages gemäß § 2 des Bundesgesetzes über die Bezüge der obersten Organe des Bundes, der Mitglieder des Nationalrates und des Bundesrates und die von Österreich entsandten Mitglieder des Europäischen Parlaments (Bundesbezügegesetz-BBezG), BGBl. I Nr. 64/1997.
+
+## § 13f
+<!-- {"label":"§ 13f","id":"NOR40198313","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
+
+**ABSCHNITT IIc**
+**UN-BEHINDERTENRECHTSKONVENTION – DURCHFÜHRUNG UND ÜBERWACHUNG**
+**Koordinierung und Anlaufstelle**
+§ 13f. (1) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz ist die Anlaufstelle des Bundes (“Focal Point“) für Angelegenheiten im Zusammenhang mit der Durchführung des Übereinkommens der Vereinten Nationen über die Rechte von Menschen mit Behinderungen (UN-Behindertenrechtskonvention) vom 13. Dezember 2006 (BGBl. III Nr. 105/2016) in Österreich.
+(2) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz koordiniert die Umsetzung der UN-Behindertenrechtskonvention in Österreich.
+(3) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz hat die Verbreitung der Kenntnis der durch die UN-Behindertenrechtskonvention garantierten Rechte und der Möglichkeiten zu deren Umsetzung durch angemessene Maßnahmen zu fördern.
+
+## § 13g
+<!-- {"label":"§ 13g","id":"NOR40198314","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
+
+**Monitoringausschuss**
+§ 13g. (1) Zur Wahrnehmung der Aufgaben des Schutzes, der Überwachung und der Förderung der UN-Behindertenrechtskonvention ist beim Bundesministerium für Arbeit, Soziales und Konsumentenschutz ein Ausschuss einzurichten (Monitoringausschuss). Dem Ausschuss gehören an:
+- 1. vier Vertreter der organisierten Menschen mit Behinderung,
+- 2. ein Vertreter einer anerkannten, im Bereich der Menschenrechte tätigen, gemeinnützigen Nichtregierungsorganisation,
+- 3. ein Vertreter einer anerkannten, im Bereich der Entwicklungszusammenarbeit tätigen, gemeinnützigen Nichtregierungsorganisation,
+- 4. ein Experte aus dem Bereich der wissenschaftlichen Lehre
+als stimmberechtigte Mitglieder, darüber hinaus je ein Vertreter des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz sowie themenbezogen des jeweils betroffenen Ressorts oder obersten Organs der Vollziehung mit beratender Stimme.
+(2) Dem Ausschuss obliegt es, unbeschadet der Kompetenzen der Volksanwaltschaft, in Angelegenheiten, die in Gesetzgebung und Vollziehung Bundessache sind,
+- 1. Stellungnahmen von Organen der Verwaltung mit Bezug auf die Umsetzung der UN-Behindertenrechtskonvention einzuholen,
+- 2. Empfehlungen und Stellungnahmen betreffend die Umsetzung der UN-Behindertenrechtskonvention abzugeben,
+- 3. einen umfassenden Dialog mit der Zivilgesellschaft im Zusammenhang mit der UN-Behindertenrechtskonvention zu unterhalten,
+- 4. dem Bundesminister für Arbeit, Soziales und Konsumentenschutz jährlich über seine Wahrnehmungen und Tätigkeiten zu berichten und diesen Bericht in geeigneter Form zu veröffentlichen.
+(3) Die Mitglieder des Ausschusses sind in ihrer Tätigkeit unabhängig und an keine Weisungen gebunden.
+(4) Alle Organe des Bundes haben den Monitoringausschuss bei der Besorgung der Aufgaben des Abs. 2 Z 1 zu unterstützen, ihm Akteneinsicht zu gewähren und auf Verlangen die erforderlichen Auskünfte zu erteilen. Der Monitoringausschuss ist auch in Gesetzesbegutachtungen einzubeziehen.
+(5) Die Mitglieder des Ausschusses unterliegen der Amtsverschwiegenheit im selben Ausmaß wie das Organ, an das der Monitoringausschuss in Erfüllung seiner Aufgaben herangetreten ist.
+
+## § 13h
+<!-- {"label":"§ 13h","id":"NOR40198315","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
+
+§ 13h. (Grundsatzbestimmung) Zur Wahrnehmung der Aufgaben des Schutzes und der Überwachung der UN-Behindertenrechtskonvention in Angelegenheiten, die in die Grundsatzgesetzgebungskompetenz des Bundes fallen, haben die Länder Stellen zu schaffen oder zu benennen, die den Anforderungen an einen unabhängigen Mechanismus gemäß Art. 33 der UN-Behindertenrechtskonvention entsprechen.
+
+## § 13i
+<!-- {"label":"§ 13i","id":"NOR40198316","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
+
+§ 13i. In Angelegenheiten, die in Gesetzgebung Bundessache und in Vollziehung Landessache sind, sind die Aufgaben gemäß § 13g Abs. 1 und 2 von den in Ausführung des § 13h geschaffenen oder benannten Stellen wahrzunehmen.
+
+## § 13j
+<!-- {"label":"§ 13j","id":"NOR40198317","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
+
+**Bestellung der Mitglieder**
+§ 13j. (1) Die Mitglieder (Ersatzmitglieder) des Ausschusses werden vom Bundesminister für Arbeit, Soziales und Konsumentenschutz bestellt. Das Vorschlagsrecht für die Mitglieder (Ersatzmitglieder) gemäß § 13g Abs. 1 Z 1 bis 4 kommt der in § 10 Abs. 1 Z 6 genannten Dachorganisation zu. § 10 Abs. 2 ist dabei sinngemäß anzuwenden. Für jedes Ausschussmitglied sind Ersatzmitglieder in der erforderlichen Anzahl zu bestellen.
+(2) Im Vorfeld der Bestellung sind durch die in Abs. 1 genannte Organisation Konsultationen mit anderen im Behindertenbereich tätigen Organisationen, insbesondere auch der Selbstbestimmt-Leben-Bewegung, und dem amtierenden Monitoringausschuss zu führen. Die Auswahl der Mitglieder (Ersatzmitglieder) hat möglichst ausgewogen und nach objektiven, pluralistischen und partizipativen Kriterien zu erfolgen.
+(3) Mitglied (Ersatzmitglied) des Ausschusses kann nur sein, wer die Voraussetzungen für die Berufung in den Bundesbehindertenbeirat erfüllt (§ 11).
+(4) Die stimmberechtigten Mitglieder wählen für die Dauer der Funktionsperiode mit einfacher Mehrheit aus ihrer Mitte einen Vorsitzenden und mindestens einen Stellvertreter. Der Vorsitzende und dessen Stellvertreter können jeweils mit Zweidrittelmehrheit abgewählt werden.
+(5) Dem Vorsitzenden gebührt neben dem Ersatz der Reise- und Aufenthaltskosten unter sinngemäßer Anwendung der für Schöffen und Geschworene geltenden Bestimmungen des Gebührenanspruchsgesetzes 1975, BGBl. Nr. 136, eine Vergütung für seine Tätigkeit. Als Vergütung gebührt für jede, wenn auch nur begonnene Stunde, ein Zehntel der Entschädigung eines Ersatzmitgliedes des Verfassungsgerichtshofes für einen Sitzungstag (§ 4 Abs. 3 des Verfassungsgerichtshofgesetzes, BGBl. Nr. 85/1953). Die monatliche Gesamtvergütung darf 70% des Ausgangsbetrags gemäß § 2 des Bundesgesetzes über die Bezüge der obersten Organe des Bundes, der Mitglieder des Nationalrates und des Bundesrates und die von Österreich entsandten Mitglieder des Europäischen Parlaments (Bundesbezügegesetz – BbezG), BGBl. I Nr. 64/1997, nicht übersteigen. Steht der Vorsitzende im aktiven Bundesdienst, steht ihm unter Fortzahlung seiner Dienstbezüge die zur Erfüllung seiner Aufgaben notwendige freie Zeit zu; die Inanspruchnahme ist dem Dienstvorgesetzten mitzuteilen. Er hat Anspruch auf den Ersatz der Reisegebühren nach den für ihn geltenden Vorschriften.
+(6) Den Mitgliedern (Ersatzmitgliedern) gebührt der Ersatz der Reise- und Aufenthaltskosten unter sinngemäßer Anwendung der für Schöffen und Geschworene geltenden Bestimmungen des Gebührenanspruchsgesetzes 1975, BGBl. Nr. 136. Steht ein Mitglied (Ersatzmitglied) im aktiven Bundesdienst, steht ihm unter Fortzahlung seiner Dienstbezüge die zur Erfüllung seiner Aufgaben notwendige freie Zeit zu; die Inanspruchnahme ist dem Dienstvorgesetzten mitzuteilen. Das Mitglied (Ersatzmitglied) hat Anspruch auf den Ersatz der Reisegebühren nach den für es geltenden Vorschriften.
+(7) Die Funktionsperiode des Ausschusses beträgt vier Jahre. Nach Ablauf der Funktionsperiode hat der alte Ausschuss die Geschäfte so lange weiterzuführen, bis der neue Ausschuss zusammentritt. Die Zeit der Weiterführung der Geschäfte durch den alten Ausschuss zählt auf die vierjährige Funktionsperiode des neuen Ausschusses.
+(8) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat ein Mitglied (Ersatzmitglied) von seiner Funktion zu entheben, wenn
+  - a. das Mitglied (Ersatzmitglied) die Enthebung beantragt,
+  - b. das Mitglied (Ersatzmitglied) über längere Zeit an der Ausübung seiner Funktion verhindert ist, oder
+  - c. das Mitglied (Ersatzmitglied) sich der Vernachlässigung der Pflichten aus seiner Funktion schuldig gemacht hat.
+Vor der Enthebung eines Mitglieds (Ersatzmitglieds) ist der Monitoringausschuss anzuhören.
+
+## § 13k
+<!-- {"label":"§ 13k","id":"NOR40198318","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
+
+**Sitzungen des Ausschusses**
+§ 13k. (1) Die Sitzungen des Ausschusses werden vom Vorsitzenden nach Bedarf einberufen, mindestens aber achtmal im Jahr. Der Ausschuss ist auch dann einzuberufen, wenn mindestens ein Drittel seiner Mitglieder dies unter schriftlicher Bekanntgabe des Verhandlungsgegenstandes beantragt.
+(2) Die Einladungen an die Mitglieder sollen mit der Tagesordnung nach Möglichkeit eine Woche vor der Sitzung zugestellt werden.
+(3) Wenn alle Mitglieder ordnungsgemäß geladen sind, ist der Ausschuss bei Anwesenheit von mindestens der Hälfte seiner Mitglieder beschlussfähig. Wurden die Mitglieder ordnungsgemäß geladen, ist der Ausschuss auch dann beschlussfähig, wenn nach Ablauf von 30 Minuten ab dem anberaumten Sitzungsbeginn weniger als die Hälfte der geladenen Mitglieder anwesend ist. Er fasst seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
+(4) Der Ausschuss hat aus seiner Mitte einen Schriftführer und dessen Stellvertreter zu wählen. Über jede Sitzung ist ein Protokoll zu führen, das vom Schriftführer und vom Vorsitzenden zu genehmigen ist. Den Mitgliedern und Ersatzmitgliedern ist eine Protokollausfertigung zu übermitteln.
+(5) Der Ausschuss hat sich eine Geschäftsordnung zu geben.
+(6) Der Ausschuss kann Fachleute mit beratender Stimme beiziehen.
+
+## § 13l
+<!-- {"label":"§ 13l","id":"NOR40198319","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
+
+**Geschäftsführung**
+§ 13l. (1) Zur Führung der Bürogeschäfte richten das Bundesministerium für Arbeit, Soziales und Konsumentenschutz und die Mitglieder des Monitoringausschusses einen privaten gemeinnützigen Rechtsträger ein. Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz stellt diesem Rechtsträger insbesondere für dem Ausschuss zuzurechnende Gehalts- und Bürokosten jährlich einen Betrag von 320 000 Euro zur Verfügung. Dieser Betrag ist ausgehend vom Basisjahr 2018 jährlich nach dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. In diesen Betrag sind Vergütungen gemäß § 13 j Abs. 5 sowie Reisegebühren (§ 13j Abs. 5 und 6) einzurechnen.
+(2) Das Bundesamt für Soziales und Behindertenwesen hat den Monitoringausschuss bei der Erfüllung seiner Aufgaben nach Bedarf zu unterstützen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40035666","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
@@ -356,22 +408,22 @@ Bei gleicher sonstiger Eignung ist einem Menschen mit Behinderung bei der Bestel
 § 32. Der aus der Vollziehung der Bestimmungen über den Unterstützungsfonds für Menschen mit Behinderung erwachsende Verwaltungsaufwand ist vom Bund zu tragen.
 
 ## § 39a
-<!-- {"label":"§ 39a","id":"NOR40163652","since":"2015-01-01","amended_by":"BGBl. I Nr. 66/2014"} -->
+<!-- {"label":"§ 39a","id":"NOR40198310","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
 
 **Abschnitt Va**
-**Assistenzhunde, Therapiehunde**
+**Assistenzhunde, Therapiebegleithunde**
 § 39a. (1) Ein Assistenzhund ist ein Hund, der sich bei Nachweis der erforderlichen Gesundheit und seiner wesensmäßigen Eignung sowie nach Absolvierung einer speziellen Ausbildung – vor allem im Hinblick auf Sozial- und Umweltverhalten, Unterordnung und spezifische Hilfeleistungen – besonders zur Unterstützung eines Menschen mit Behinderung eignet.
 (2) Assistenzhunde sollen zum Zwecke der Erweiterung der Selbstbestimmung und Teilhabe von Menschen mit Behinderung in allen Lebensbereichen eingesetzt werden und dauernd bei der betroffenen Person leben. Darüber hinaus leisten sie einen wertvollen Beitrag zur Kommunikation und zum Abbau von einstellungsmäßigen Barrieren.
-(3) Als Assistenzhunde gelten Blindenführhunde, Servicehunde und Signalhunde nach Maßgabe der Absätze 4 bis 7.
+(3) Als Assistenzhunde gelten Blindenführhunde, Servicehunde und Signalhunde nach Maßgabe der Absätze 4 bis 6 und 7.
 (4) Der Blindenführhund soll den Menschen mit Behinderung im Bereich der Mobilität weitgehend unterstützen. Er soll die Wahrnehmungsprobleme blinder oder hochgradig sehbehinderter Menschen ausgleichen und ihnen eine gefahrlose Bewegung sowohl in vertrauter als auch in fremder Umgebung ermöglichen.
 (5) Der Servicehund soll Menschen mit Behinderung im Bereich der Mobilität unterstützen. Er soll für Menschen Hilfeleistungen bei jenen Verrichtungen des täglichen Lebens erbringen, die behinderungsbedingt ohne Unterstützung nur erschwert, unter gefährdenden Bedingungen oder gar nicht möglich wären. Neben den Basisfertigkeiten werden Servicehunde speziell im Hinblick auf den individuell erforderlichen Unterstützungsbedarf der betroffenen Person ausgebildet.
 (6) Der Signalhund soll dazu beitragen, die Wahrnehmungsprobleme gehörloser Personen und von Menschen mit schwerer Hörbehinderung auszugleichen. Signalhunde werden speziell dafür ausgebildet, Geräusche und Laute durch physische Berührung anzuzeigen. Als Signalhunde werden auch Hunde bezeichnet, die Menschen mit chronischen Erkrankungen bei damit verbundenen gefährdenden Zuständen unterstützen und Veränderungen des Stoffwechsels sowie der Körperhaltung, die auf eine bevorstehende gesundheitsgefährdende Situation hindeuten, frühzeitig wahrnehmen und anzeigen. Es handelt sich dabei insbesondere um Hunde, die speziell für Menschen mit Diabetes, Epilepsie oder einer anderen neurologischen Beeinträchtigung eingesetzt werden.
-(6a) Der Therapiehund ist ein mit seinem Halter und seiner Halterin für die therapeutische Arbeit ausgebildeter und geprüfter Hund, der durch gezielten Einsatz positive Auswirkungen auf das Erleben und Verhalten von Menschen mit Behinderung erzielen soll. Der Hund hilft durch seine Anwesenheit und ist Teil des therapeutischen Konzepts.
+(6a) Der Therapiebegleithund ist ein mit seinem Halter und seiner Halterin für die therapeutische Arbeit ausgebildeter und geprüfter Hund, der durch gezielten Einsatz positive Auswirkungen auf das Erleben und Verhalten von Menschen mit Behinderung erzielen soll. Der Hund hilft durch seine Anwesenheit und ist Teil des therapeutischen Konzepts.
 (7) Hunde, die Aufgaben aus mehreren Bereichen erfüllen, werden nach der Hauptfunktion bezeichnet.
-(8) Voraussetzung für die Bezeichnung als „Assistenzhund“ und für den Blindenführhund auch hinsichtlich der Gewährung einer finanziellen Unterstützung aus öffentlichen Mitteln zu dessen Anschaffung ist die positive Beurteilung durch ein gemeinsames Gutachten von Sachverständigen, zu denen jedenfalls eine Person mit Behinderung gehören muss, die selber einen Hund in dem jeweiligen bzw. in einem ähnlichen Einsatzbereich nutzt. Bei dieser Beurteilung ist vor allem auf Gesundheit, Sozial- und Umweltverhalten, Unterordnung, spezifische Hilfeleistungen im jeweiligen Einsatzbereich sowie auf das funktionierende Zusammenspiel des Menschen mit Behinderung mit dem Hund Bedacht zu nehmen.
-(8a) Voraussetzung für die Bezeichnung als „Therapiehund“ ist eine Ausbildung und die positive Beurteilung durch ein Gutachten von Sachverständigen. Bei dieser Beurteilung ist vor allem auf Gesundheit, Sozial- und Umweltverhalten, Unterordnung, Kontrollierbarkeit und auf das funktionierende Zusammenspiel mit Menschen mit Behinderung sowie mit dem eigenen Halter oder der eigenen Halterin Bedacht zu nehmen.
-(9) Die Halter/die Halterinnen von Assistenzhunden und Therapiehunden haben dafür Sorge zu tragen, den Hund artgerecht zu versorgen, die Fertigkeiten mit ihrem Hund zu trainieren, Vorsorge für Pausen und Freizeit des Hundes zu treffen, alles für die Gesundheiterhaltung des Hundes beizutragen, eine regelmäßige gesundheitliche Kontrolle des Hundes durchzuführen und die Unterordnung als Basisanforderung regelmäßig zu üben. Die Vergabe einer Förderung aus öffentlichen Mitteln beinhaltet daher auch die vertragliche Vereinbarung zwischen Ausbildungsstelle und Assistenzhundehalter zu regelmäßigen Maßnahmen der Qualitätssicherung.
-(10) Nähere Bestimmungen über die Kriterien zur Beurteilung sowie die Anforderungen an die die Beurteilung durchführende Stelle, die finanzielle Unterstützung von Blindenführhunden aus öffentlichen Mitteln sowie die Qualitätssicherungsmaßnahmen von Assistenzhunden und Therapiehunden sind vom Bundesminister für Arbeit, Soziales und Konsumentenschutz in Form von Richtlinien festzulegen. Diese Richtlinien haben im Bundesministerium für Arbeit, Soziales und Konsumentenschutz sowie bei allen Rehabilitationsträgern (§ 3) zur Einsichtnahme aufzuliegen.
+(8) Voraussetzung für die Bezeichnung als „Assistenzhund“ und hinsichtlich der Gewährung einer finanziellen Unterstützung aus öffentlichen Mitteln zu dessen Anschaffung ist die positive Beurteilung durch ein gemeinsames Gutachten von Sachverständigen, zu denen jedenfalls eine Person mit Behinderung gehören muss, die selber einen Hund in dem jeweiligen bzw. in einem ähnlichen Einsatzbereich nutzt. Bei dieser Beurteilung ist vor allem auf Gesundheit, Sozial- und Umweltverhalten, Unterordnung, spezifische Hilfeleistungen im jeweiligen Einsatzbereich sowie auf das funktionierende Zusammenspiel des Menschen mit Behinderung mit dem Hund Bedacht zu nehmen.
+(8a) Voraussetzung für die Bezeichnung als „Therapiebegleithund“ ist eine Ausbildung und die positive Beurteilung durch ein Gutachten von Sachverständigen. Bei dieser Beurteilung ist vor allem auf Gesundheit, Sozial- und Umweltverhalten, Unterordnung, Kontrollierbarkeit und auf das funktionierende Zusammenspiel mit Menschen mit Behinderung sowie mit dem eigenen Halter oder der eigenen Halterin Bedacht zu nehmen.
+(9) Die Halter/die Halterinnen von Assistenzhunden und Therapiebegleithunden haben dafür Sorge zu tragen, den Hund artgerecht zu versorgen, die Fertigkeiten mit ihrem Hund zu trainieren, Vorsorge für Pausen und Freizeit des Hundes zu treffen, alles für die Gesundheiterhaltung des Hundes beizutragen, eine regelmäßige gesundheitliche Kontrolle des Hundes durchzuführen und die Unterordnung als Basisanforderung regelmäßig zu üben. Die Vergabe einer Förderung aus öffentlichen Mitteln beinhaltet daher auch die vertragliche Vereinbarung zwischen Ausbildungsstelle und Assistenzhundehalter zu regelmäßigen Maßnahmen der Qualitätssicherung.
+(10) Mit der Beurteilung von Assistenzhunden und Therapiebegleithunden ist eine Institution zu beauftragen, die eigene wissenschaftliche Tätigkeit im Bereich Veterinärmedizin, Ethik in der Mensch-Tier-Beziehung und Kognitionsforschung betreibt. Nähere Bestimmungen über die Kriterien zur Beurteilung sowie die Anforderungen an die die Beurteilung durchführende Stelle sowie die Qualitätssicherungsmaßnahmen von Assistenzhunden und Therapiebegleithunden sind vom Bundesminister für Arbeit, Soziales und Konsumentenschutz in Form von Richtlinien festzulegen. Diese Richtlinien haben im Bundesministerium für Arbeit, Soziales und Konsumentenschutz sowie bei allen Rehabilitationsträgern (§ 3) zur Einsichtnahme aufzuliegen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40035675","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
@@ -470,7 +522,7 @@ Bei gleicher sonstiger Eignung ist einem Menschen mit Behinderung bei der Bestel
 (2) Die Träger der Sozialversicherung sind verpflichtet, auf Ersuchen des Bundesamtes für Soziales und Behindertenwesen in Ermittlungsverfahren im Sinne dieses Bundesgesetzes mitzuwirken. Im Rahmen dieser Mitwirkungspflicht haben sie für die im Folgenden genannten Zwecke die erforderlichen Daten im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, betreffend Generalien der Antragswerber, Versicherungsnummer, Minderung der Erwerbsfähigkeit/Grad der Behinderung, Gesundheitsschädigungen sowie Art und Höhe von Geldleistungen an das Bundesamt für Soziales und Behindertenwesen zum Zweck der Gewährung von Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung, der Ausstellung eines Behindertenpasses, Förder-, Beratungs- und Unterstützungsmaßnahmen oder der Einräumung einer Fahrpreisermäßigung zu übermitteln.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40190952","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 53","id":"NOR40198311","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
 
 **Ermittlung und Verarbeitung von Daten**
 § 53. (1) Die zur Durchführung des Behinderteneinstellungsgesetzes automationsunterstützt verarbeiteten Daten über begünstigte Personen und Förderungswerber betreffend Name, Adresse, Versicherungsnummer, Grad der Behinderung, Gesundheitsschädigungen und Einkommen dürfen vom Bundesamt für Soziales und Behindertenwesen zu den im § 52 Abs. 2 angeführten Zwecken verwendet werden.
@@ -496,6 +548,7 @@ Die in Frage kommenden Datenarten sind:
   - a) Funktionseinschränkungen,
   - b) Grad der Behinderung.
 (3a) Die Datenanwendungen für die Besorgung der Aufgaben nach Abs. 3 haben Datenschutz und Datensicherheit zu gewährleisten. Insbesondere sind bei der Verwendung der Daten dem Stand der Technik entsprechende Datensicherungsmaßnahmen gemäß § 14 des Datenschutzgesetzes 2000 zu treffen. Die getroffenen Datensicherheitsmaßnahmen sind zu dokumentieren.
+(4) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz, die Sozialversicherungsträger und das Arbeitsmarktservice dürfen nach gesetzlichen Vorschriften verarbeitete Daten des eigenen staatlichen Tätigkeitsbereichs, verknüpft mit dem verschlüsselten bereichspezifischen Personenkennzeichen „Amtliche Statistik“ der Bundesanstalt Statistik Österreich zum Zweck der Zusammenführung mit Daten betreffend Menschen mit Behinderungen und der nachfolgenden wissenschaftlichen oder statistischen Auswertung übermitteln. Eine Rückübermittlung zusammengeführter indirekt personenbezogener Daten oder die Rückführung auf einen direkten Personenbezug darf nicht erfolgen. Die Bundesanstalt erstellt die wissenschaftlichen oder statistischen Auswertungen nach Beauftragung durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz. Die Bundesanstalt erbringt ihre Leistungen nach diesem Bundesgesetz gegen Kostenersatz gemäß § 32 Abs. 4 Z 2 des Bundesstatistikgesetzes 2000. Die gemäß diesem Absatz übermittelten und für Zwecke wissenschaftlicher oder statistischer Auswertungen zusammengeführten indirekt personenbezogenen Daten sind nach drei Jahren jedenfalls zu löschen.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40198312","since":"2017-11-14","amended_by":"BGBl. I Nr. 155/2017"} -->
