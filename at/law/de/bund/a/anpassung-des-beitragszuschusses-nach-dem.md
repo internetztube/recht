@@ -13,9 +13,9 @@ language_status: "official"
 # Anpassung des Beitragszuschusses nach dem Künstler-Sozialversicherungsfondsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40145285","since":"2013-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40199562","since":"2018-01-01","amended_by":"BGBl. II Nr. 372/2017"} -->
 
-§ 1. Der Beitragszuschuss gemäß § 18 Abs. 1 Künstler-Sozialversicherungsfondsgesetz beträgt € 1.722,-- jährlich.
+§ 1. Der Beitragszuschuss gemäß § 18 Abs. 1 Künstler-Sozialversicherungsfondsgesetz beträgt € 1.896,-- jährlich.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40199563","since":"2017-12-15","amended_by":"BGBl. II Nr. 372/2017"} -->
