@@ -27,12 +27,12 @@ language_status: "official"
 - 2. Die Verwaltung von Restmitteln und die Restabwicklung der Leistungserbringung des Fonds für Versöhnung, Frieden und Zusammenarbeit (Versöhnungsfonds) gemäß dem Versöhnungsfonds-Gesetz, BGBl. I Nr. 74/2000, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 109/2004, nach dem Ende der Funktionsdauer des Versöhnungsfonds.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40071124","since":"2005-12-20"} -->
+<!-- {"label":"§ 3","id":"NOR40197850","since":"2018-01-01","amended_by":"BGBl. I Nr. 141/2017"} -->
 
 **II. Abschnitt: Mittel des Zukunftsfonds**
 § 3. (1) Zur Durchführung seiner Aufgaben gemäß § 2 Z 1 erhält der Zukunftsfonds vom Versöhnungsfonds die entsprechenden Mittel mit Ende der Funktionsdauer des Versöhnungsfonds gemäß den Beschlüssen des Kuratoriums des Versöhnungsfonds.
 (2) Zur Durchführung seiner Aufgaben gemäß § 2 Z 2 erhält der Zukunftsfonds vom Versöhnungsfonds die erforderlichen Restmittel mit Ende der Funktionsdauer des Versöhnungsfonds.
-(3) Mit den gemäß Abs. 1 und 2 zur Verfügung stehenden Mitteln ist der Zukunftsfonds abschließend dotiert. Es besteht keine Nachschusspflicht.
+(3) Zusätzlich zu den Mitteln gemäß Abs. 1 und 2 stellt der Bund dem Fonds beginnend mit 1. Jänner 2018 über einen Zeitraum von fünf Jahren zur Durchführung seiner Aufgaben gemäß § 2 Z 1 einen Betrag in Höhe von zwei Millionen Euro pro Kalenderjahr zur Verfügung. Der Jahresbetrag wird vom Bund in vier Teilbeträgen jeweils zu Beginn des Kalenderquartals an den Fonds überwiesen. Die Überweisung des ersten Teilbetrages erfolgt zu Beginn des ersten Quartals 2018.
 (4) Der Zukunftsfonds kann auch sonstige Zuwendungen erhalten.
 (5) Das Fondskapital ist ertragbringend anzulegen.
 
@@ -163,10 +163,10 @@ language_status: "official"
 (2) § 3 Abs. 3 sowie das Zitat „§ 3 Abs. 3, § 4 Abs. 2“ in § 22 Z 1 in der Fassung der Novelle BGBl. Nr. I 141/2017 (Anm.: richtig wäre: BGBl. I Nr. 141/2017) treten mit 1. Jänner 2018 in Kraft. § 6 Abs. 1 bis 3 in der Fassung der Novelle BGBl. Nr. I 141/2017 (Anm.: richtig wäre: BGBl. I Nr. 141/2017) und § 22 Z 2a (Anm.: richtig wäre: § 22 Z 2a sowie das Zitat „und § 6 Abs. 2 Z 3“ in § 22 Z 1) treten mit 1. Jänner 2021 in Kraft.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40071143","since":"2005-12-20"} -->
+<!-- {"label":"§ 22","id":"NOR40197854","since":"2018-01-01","amended_by":"BGBl. I Nr. 141/2017"} -->
 
 § 22. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich des § 4 Abs. 2 der Bundesminister für Finanzen,
+- 1. hinsichtlich des § 3 Abs. 3, § 4 Abs. 2 der Bundesminister für Finanzen,
 - 2. hinsichtlich des § 5 Abs. 3 und des § 6 Abs. 2 Z 2 die Bundesministerin für auswärtige Angelegenheiten,
 - 3. hinsichtlich des § 6 Abs. 2 Z 1 und Abs. 3 und des § 7 Abs. 1 Z 11 der Bundeskanzler und
 - 4. hinsichtlich der übrigen Bestimmungen die Bundesregierung.
