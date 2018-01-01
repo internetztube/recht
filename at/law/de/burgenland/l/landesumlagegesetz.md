@@ -19,10 +19,10 @@ language_status: "official"
 Von den Gemeinden (einschließlich der Städte mit eigenem Statut) des Landes Burgenland ist an das Land eine Umlage (Landesumlage) zu entrichten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40018743","since":"2017-01-01","amended_by":"LGBl. Nr. 8/2017"} -->
+<!-- {"label":"§ 2","id":"LBG40019757","since":"2018-01-01","amended_by":"LGBl. Nr. 4/2018"} -->
 
 **§ 2**
-Die Höhe der Landesumlage wird für das Jahr 2017 mit 7,6% der ungekürzten rechnungsmäßigen Ertragsanteile der Gemeinden an den gemeinschaftlichen Bundesabgaben festgesetzt.
+Die Höhe der Landesumlage wird für die Jahre 2018 bis 2020 mit 7,6 % der ungekürzten rechnungsmäßigen Ertragsanteile der Gemeinden an den gemeinschaftlichen Bundesabgaben festgesetzt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40018744","since":"2017-01-01","amended_by":"LGBl. Nr. 8/2017"} -->
@@ -40,7 +40,7 @@ Die Höhe der Landesumlage wird für das Jahr 2017 mit 7,6% der ungekürzten rec
 (2) Die endgültige Abrechnung der Landesumlage erfolgt anläßlich der Abrechnung der Ertragsanteile der Gemeinden auf Grund des Rechnungsabschlusses des Bundes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40018745","since":"2017-01-01","amended_by":"LGBl. Nr. 8/2017"} -->
+<!-- {"label":"§ 5","id":"LBG40019758","since":"2018-01-01","amended_by":"LGBl. Nr. 4/2018"} -->
 
 **§ 5**
 (1) Dieses Gesetz tritt am 1. Jänner 1993 in Kraft.
@@ -54,3 +54,4 @@ Die Höhe der Landesumlage wird für das Jahr 2017 mit 7,6% der ungekürzten rec
 (9) § 2 in der Fassung der Novelle LGBl. Nr. 4/2015 tritt mit 1. Jänner 2015 in Kraft.
 (10) § 2 in der Fassung der Novelle LGBl. Nr. 60/2015 tritt mit 1. Jänner 2016 in Kraft.
 (11) § 2 und § 3 Abs. 2 in der Fassung der Novelle LGBl. Nr. 8/2017 treten mit 1. Jänner 2017 in Kraft.
+(12) § 2 in der Fassung der Novelle LGBl. Nr. 4/2018 tritt mit 1. Jänner 2018 in Kraft.
