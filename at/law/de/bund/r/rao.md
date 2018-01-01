@@ -270,6 +270,19 @@ Keine der unter Z 1 bis 8 angeführten öffentlichen Funktionen umfasst Funktion
 (6) Liegen konkrete Anhaltspunkte dafür vor, dass der Rechtsanwalt der Verpflichtung zur Abwicklung von Treuhandschaften über die Treuhandeinrichtung nicht oder nicht hinreichend nachkommt, so kann bei ihm eine Überprüfung nach Abs. 5 auch losgelöst von einer konkreten Treuhandschaft erfolgen. Diesfalls bezieht sich das Auskunfts- und Einsichtnahmerecht der Rechtsanwaltskammer auf alle vom Rechtsanwalt abzuwickelnden oder bereits abgewickelten Treuhandschaften im Sinn des Abs. 2.
 (7) Der Rechtsanwalt ist verpflichtet, Beiträge zur Aufbringung der Prämien der von der Rechtsanwaltskammer zur Sicherung der Rechte der Treugeber abzuschließenden Versicherung (§ 23 Abs. 4) zu leisten, wobei die Beiträge unabhängig von der Anzahl der vom einzelnen Rechtsanwalt über die Treuhandeinrichtung abgewickelten Treuhandschaften für alle Kammermitglieder aus dem Kreis der Rechtsanwälte gleich hoch zu bemessen sind.
 
+## § 10b
+<!-- {"label":"§ 10b","id":"NOR40192918","since":"2018-01-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+§ 10b. (1) Erachtet sich ein Rechtsanwalt als zur Übernahme von Vorsorgevollmachten und gerichtlichen Erwachsenenvertretungen besonders geeignet, kann er sich in die Liste nach § 28 Abs. 1 lit. o eintragen lassen. Voraussetzung dafür ist, dass er
+- 1. oder zumindest ein Mitarbeiter über langjährige Erfahrung im Umgang mit Personen, die aufgrund einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung in ihrer Entscheidungsfähigkeit eingeschränkt sind, verfügt,
+- 2. über eine professionelle, an den Erfordernissen eines zeitgemäßen Qualitätsmanagements ausgerichtete Organisation, eine ausreichende Anzahl von Mitarbeitern und eine entsprechende Infrastruktur für diesen Aufgabenbereich verfügt,
+- 3. dafür Sorge trägt, dass die ihm übertragenen Aufgaben entsprechend den gesetzlichen Vorschriften und den allgemein anerkannten fachlichen Standards zum Wohl der vertretenen Person wahrgenommen werden,
+- 4. zur vertretenen Person ausreichend Kontakt halten kann, um über deren Wünsche, Bedürfnisse und Lebensverhältnisse informiert zu sein
+- 5. eine Schulung über den Umgang mit Personen, die aufgrund einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung in ihrer Entscheidungsfähigkeit eingeschränkt sind, besucht hat,
+- 6. gewährleistet, dass seine Mitarbeiter spezifisch fachlich aus- und fortgebildet sowie bei der Erfüllung der Aufgaben entsprechend angeleitet und beaufsichtigt werden.
+(2) Die von der Rechtsanwaltskammer nach § 28 Abs. 1 lit. o zu führende Liste ist auf der Website der Rechtsanwaltskammer allgemein zugänglich bereitzustellen.
+(3) Der Rechtsanwalt hat der Rechtsanwaltskammer jährlich die Anzahl der von ihm übernommenen Vorsorgevollmachten und gerichtlichen Erwachsenenvertretungen bekanntzugeben.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40012441","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
 
@@ -427,7 +440,7 @@ Keine der unter Z 1 bis 8 angeführten öffentlichen Funktionen umfasst Funktion
 (3) Zum Zweck der elektronischen Unterfertigung bei Führung der Geschäfte der Rechtsanwaltskammer hat sich der Präsident seiner elektronischen Anwaltssignatur unter Beisetzung einer bildlichen Darstellung des Amtssiegels der Rechtsanwaltskammer (§ 19 Abs. 3 E-GovG) und des Vermerks „als Präsident der Rechtsanwaltskammer“ zu bedienen; entsprechendes gilt sinngemäß auch für seine Stellvertreter.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40190410","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 23","id":"NOR40190411","since":"2018-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 23. (1) Der Wirkungsbereich der Rechtsanwaltskammer erstreckt sich auf das Bundesland, für das sie errichtet wurde, sowie auf alle Rechtsanwälte und Rechtsanwaltsanwärter, die in die Listen dieser Rechtsanwaltskammer eingetragen sind. Die Rechtsanwaltskammer besorgt ihre Geschäfte teils unmittelbar in Plenarversammlungen teils mittelbar durch ihren Ausschuss.
 (2) Die Rechtsanwaltskammer hat innerhalb ihres Wirkungsbereiches die beruflichen, sozialen und wirtschaftlichen Interessen der der Rechtsanwaltskammer angehörenden Rechtsanwälte und Rechtsanwaltsanwärter wahrzunehmen, zu fördern und zu vertreten. Dabei obliegt der Rechtsanwaltskammer insbesondere auch die Wahrung der Ehre, des Ansehens und der Unabhängigkeit des Rechtsanwaltsstandes sowie die Wahrung der Rechte und die Überwachung der Pflichten ihrer Mitglieder, dies einschließlich jener Bestimmungen, die der Verhinderung oder Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dienen. Im Rahmen der Aufsicht hat die Rechtsanwaltskammer die auf Unionsebene, innerstaatlicher Ebene und auf Ebene der Rechtsanwälte ermittelten Risiken von Geldwäscherei (§ 165 StGB) und Terrorismusfinanzierung (§ 278d StGB) besonders zu berücksichtigen. Stößt die Rechtsanwaltskammer bei der Wahrnehmung ihrer Aufgaben auf Tatsachen, die mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängen, so gilt insoweit § 8c Abs. 1 sinngemäß.
@@ -497,7 +510,7 @@ in den Ausschuss zu wählen sind.
 (6) In dringenden Fällen können Beschlüsse des Ausschusses oder der Abteilung auch schriftlich, mittels Telefax oder auf elektronischem Weg unter Verwendung der elektronischen Anwaltssignatur gefasst werden, ohne dass der Ausschuss oder die Abteilung zu einer Sitzung zusammentritt (Umlaufverfahren), wenn alle stimmberechtigten Mitglieder des Ausschusses oder der Abteilung der Beschlussfassung in dieser Form vorab zugestimmt haben.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40190393","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 27","id":"NOR40190412","since":"2018-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 **§ 27.**
 (1) Der Plenarversammlung sind folgende Angelegenheiten zugewiesen:
@@ -516,7 +529,7 @@ in den Ausschuss zu wählen sind.
 (6) Die Geschäftsordnungen der Rechtsanwaltskammern und der Ausschüsse sowie die Satzungen der Versorgungseinrichtungen bedürfen zu ihrer Rechtswirksamkeit der Genehmigung durch den Bundesminister für Justiz. Sie sind diesem innerhalb eines Monats nach der Beschlußfassung vorzulegen. Die Genehmigung ist zu erteilen, wenn die Geschäftsordnungen und die Satzungen dem Gesetz entsprechen. Wird die Genehmigung nicht innerhalb von drei Monaten versagt, so gilt sie als erteilt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40190394","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 28","id":"NOR40192916","since":"2018-01-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 28. (1) Zu dem Wirkungskreise des Ausschusses gehören:
 - a) die Führung der Rechtsanwaltsliste (§§ 1 und 5 ff), insbesondere die Entscheidung über die Eintragung in dieselbe, sowie über die Resignation eines Mitgliedes, die Ausstellung der Ausweiskarte für die elektronische Anwaltssignatur (amtliche Lichtbildausweise), die Überwachung der Rückstellungspflichten in Ansehung der Ausweiskarte und die Führung der Liste der Rechtsanwalts-Gesellschaften, insbesondere die Entscheidung über die Verweigerung der Eintragung oder die Streichung einer Gesellschaft;
@@ -531,7 +544,8 @@ in den Ausschuss zu wählen sind.
 - k) die Einberufung der ordentlichen und außerordentlicher Plenarversammlungen der Rechtsanwaltskammer;
 - l) bezogen auf das Bundesland, für das die Rechtsanwaltskammer errichtet wurde, die Erstattung von Gesetzvorschlägen und Gutachten über Gesetzentwürfe, von Berichten über den Zustand der Rechtspflege sowie von Mitteilungen über Mängel und Wünsche, die mit der Rechtspflege zusammenhängen; bezogen auf andere Bundesländer bzw. das ganze Bundesgebiet die Erstattung derartiger Äußerungen an den Österreichischen Rechtsanwaltskammertag;
 - m) die Durchführung, gegebenenfalls die Anerkennung von für Rechtsanwaltsanwärter verbindlichen Ausbildungsveranstaltungen gemäß den vom Österreichischen Rechtsanwaltskammertag erlassenen Richtlinien; bei im Ausland absolvierten Ausbildungsveranstaltungen ist der Ausschuss jener Rechtsanwaltskammer für die Entscheidung über die Anerkennung zuständig, in deren Liste der antragstellende Rechtsanwaltsanwärter eingetragen ist;
-- n) die Festsetzung einer angemessenen Vergütung für die Erstattung von Gutachten über die Angemessenheit des Honorars insbesondere in Gerichtsverfahren.
+- n) die Festsetzung einer angemessenen Vergütung für die Erstattung von Gutachten über die Angemessenheit des Honorars insbesondere in Gerichtsverfahren;
+- o) die Führung einer Liste von zur Übernahme von Vorsorgevollmachten und gerichtlichen Erwachsenenvertretungen besonders geeigneten Rechtsanwälten.
 (2) Dem Ausschuß obliegen außerdem alle Aufgaben, die nicht durch Gesetz einem anderen Organ zugewiesen sind.
 (3) Eine außerordentliche Plenarversammlung ist einzuberufen, wenn es der Ausschuß beschließt oder wenn es ein Zehntel der Kammermitglieder verlangt.
 
@@ -779,7 +793,7 @@ Anm. 1: gemäß BGBl. II Nr. 318/2026 für das Jahr 2021: 947 759,85 Euro)
 (2) Die Rechtsanwaltskammern haben die Pauschalvergütung nach § 47 Abs. 1 bis 3 für die Alters-, Berufsunfähigkeits- und Hinterbliebenenversorgung der Rechtsanwälte und Rechtsanwaltsanwärter zu verwenden.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40190401","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 49","id":"NOR40190416","since":"2018-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 § 49. (1) Die Rechtsanwaltskammern haben Einrichtungen zur Versorgung der Rechtsanwälte und Rechtsanwaltsanwärter für den Fall des Alters und der Berufsunfähigkeit sowie zur Versorgung der Hinterbliebenen für den Fall des Todes des Rechtsanwalts oder des Rechtsanwaltsanwärters mit einer zu beschließenden Satzung zu schaffen und aufrechtzuerhalten. Die Satzungen der auf dem Umlagesystem beruhenden Versorgungseinrichtungen haben – unter Wahrung bereits erworbener Rechtspositionen – vorzusehen, dass alle Leistungen aus der Versorgungseinrichtung in Abhängigkeit von der Anzahl der erworbenen Beitragsmonate festgesetzt werden, dass bei Erreichen einer bestimmten Anzahl von Beitragsmonaten (Normbeitragsmonate) der Anspruch auf eine in der Leistungsordnung betraglich festgesetzte Altersrente (Basisaltersrente) erworben wird und dass sich bei Über- oder Unterschreiten der Normbeitragsmonate die zuzuerkennende Altersrente gegenüber der Basisaltersrente erhöht oder reduziert. Die versicherungsmathematischen Grundlagen der dabei erfolgenden Festlegungen sind in regelmäßigen, einen Zeitraum von fünf Jahren nicht übersteigenden Abständen durch einen versicherungsmathematischen Sachverständigen zu überprüfen. Bei ihrer erstmaligen Festsetzung darf die Basisaltersrente die nach 35-jähriger Eintragung in die Liste der Rechtsanwälte nach der bis dahin gültigen Leistungsordnung vorgesehene Altersrente nicht unterschreiten. Bei der Erlassung der Satzung und bei der Vornahme von Änderungen daran sind wohlerworbene Rechte zu berücksichtigen und der Vertrauensschutz zu wahren.
 (1a) In den Satzungen kann auch vorgesehen werden, dass aus diesen Einrichtungen der Beitrag nach § 3 Abs. 5 Bundespflegegeldgesetz, BGBl. Nr. 110/1993 in der jeweils geltenden Fassung, geleistet wird. Dieser Beitrag ist von den Rechtsanwaltskammern nach der Anzahl der am vorangegangenen 31. Dezember in die Liste der Rechtsanwälte, die Liste der Rechtsanwaltsanwärter und die Liste der niedergelassenen europäischen Rechtsanwälte eingetragenen Rechtsanwälte und Rechtsanwaltsanwärter zu entrichten, wobei bei der Ermittlung der insoweit maßgeblichen Gesamtzahl die Anzahl der Rechtsanwaltsanwärter nur zur Hälfte zu berücksichtigen ist.
