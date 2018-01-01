@@ -403,10 +403,11 @@ für 2026: 512 Euro)
 (3) Die Prämie ist auf Forderungen des Ausgleichstaxfonds gegen den zum Empfang der Prämie berechtigten Dienstgeber anzurechnen.
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR40035629","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR40198288","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
 
 **Ausgleichstaxfonds**
 § 10. (1) Beim Bundesministerium für Arbeit, Gesundheit und Soziales wird der Ausgleichstaxfonds gebildet. Er hat Rechtspersönlichkeit und wird vom Bundesminister für Arbeit, Gesundheit und Soziales vertreten und unter Anhörung eines Beirates gemäß Abs. 2 verwaltet. Das Vermögen des Fonds besteht aus den rechtskräftig vorgeschriebenen Ausgleichstaxen, den Zinsen und sonstigen Zuwendungen.
+(1a) Aus allgemeinen Budgetmitteln sind jährlich 90 Mio. Euro für Maßnahmen der beruflichen Inklusion für Menschen mit Behinderungen zur Verfügung zu stellen. Dieser Betrag ist ausgehend vom Basisjahr 2018 jährlich ab dem Jahr 2019 nach dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. Dem Ausgleichstaxfonds fließen diese Mittel abzüglich jenes Betrages, der für Maßnahmen nach § 10a Abs. 1 lit. k zu verwenden ist, zu.
 (2) Der Beirat besteht aus dem Vorsitzenden, zwei Vertretern der organisierten Kriegsopfer, vier Vertretern der organisierten Behinderten und drei von den Ländern entsandten Vertretern sowie je drei Vertretern der Dienstnehmer und der Dienstgeber, einem Vertreter der Integrativen Betriebe (§ 11) und einem Vertreter des Bundesministeriums für Finanzen. Den Vorsitz führt der Bundesminister für soziale Sicherheit und Generationen oder ein von ihm bestimmter rechtskundiger Bediensteter aus dem Stande des Bundesministeriums für soziale Sicherheit und Generationen. Die Funktionsperiode des Beirates beträgt vier Jahre. Nach Ablauf der Funktionsperiode hat der Beirat die Geschäfte so lange weiterzuführen, bis der neue Beirat zusammentritt. Die Zeit der Weiterführung der Geschäfte zählt auf die Funktionsperiode des neuen Beirates.
 (3) Die im Abs. 2 genannten Mitglieder des Beirates sowie die erforderliche Anzahl von Ersatzmitgliedern werden vom Bundesminister für soziale Sicherheit und Generationen berufen. Die Vorschläge für die Bestellung der Dienstgebervertreter erstatten für je ein Mitglied und die erforderliche Anzahl von Ersatzmitgliedern die Wirtschaftskammer Österreich, die Präsidentenkonferenz der Landwirtschaftskammern Österreichs und die Vereinigung der Österreichischen Industrie. Die Vorschläge für die Bestellung der Dienstnehmervertreter erstatten für je ein Mitglied und die erforderliche Anzahl von Ersatzmitgliedern die Bundesarbeitskammer, der Österreichische Landarbeiterkammertag und der Österreichische Gewerkschaftsbund. Hinsichtlich der Erstattung der Vorschläge für die Bestellung der Vertreter der organisierten Kriegsopfer und der organisierten Behinderten sind die § 10 Abs. 1 Z 6 und § 10 Abs. 2 des Bundesbehindertengesetzes (BBG), BGBl. Nr. 283/1990, anzuwenden. Den Vorschlag für die Bestellung des Vertreters der Integrativen Betriebe erstatten diese. Die Vorschläge für die Bestellung der Vertreter der Länder erstatten die Länder gemeinsam.
 (4) Der Bundesminister für Arbeit, Gesundheit und Soziales hat die Mitglieder des Beirates von ihrer Funktion zu entheben, wenn sie darum ansuchen, wenn eine der für ihre Bestellung erforderlichen Voraussetzungen nicht mehr gegeben ist oder wenn sie die Pflichten ihres Amtes gröblich vernachlässigen, im letzteren Falle nach Anhörung der Interessenvertretung, auf deren Vorschlag das Mitglied bestellt worden ist. Die Mitgliedschaft im Beirat ist ein unbesoldetes Ehrenamt. Den Mitgliedern gebührt der Ersatz der Reise- und Aufenthaltskosten sowie eine allfällige Entschädigung für Zeitversäumnis unter sinngemäßer Anwendung der für Schöffen und Geschworene geltenden Bestimmungen des Gebührenanspruchsgesetzes 1975, BGBl. Nr. 136, wenn auf Grund anderer gesetzlicher Regelungen kein gleichartiger Anspruch besteht.
@@ -423,7 +424,7 @@ anzuhören.
 (9) Für die dem Bund aus der Verwaltung des Ausgleichstaxfonds entstehenden Kosten hat der Ausgleichstaxfonds dem Bund jährlich einen Pauschalbetrag von 0,75 vH der jeweils im Vorjahr eingegangenen Ausgleichstaxen zu ersetzen.
 
 ## Art. 2 § 10a
-<!-- {"label":"Art. 2 § 10a","id":"NOR40185389","since":"2016-07-31","amended_by":"BGBl. I Nr. 62/2016"} -->
+<!-- {"label":"Art. 2 § 10a","id":"NOR40198289","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
 
 **Verwendung der Mittel des Ausgleichstaxfonds**
 § 10a. (1) Die Mittel des Ausgleichstaxfonds sind insbesondere zu verwenden für
@@ -436,7 +437,8 @@ anzuhören.
 - g) den Ersatz von Reise- und Aufenthaltskosten sowie die Entschädigung für Zeitversäumnis (§§ 10 Abs. 4, 12 Abs. 8, 13d, 14 Abs. 8) und die Entschädigung für die in der Berufungskommission tätigen Richter (§ 13d) sowie den Ersatz von Barauslagen der Behindertenvertrauenspersonen (§ 22a);
 - h) Sonderprogramme zur Verbesserung der beruflichen Eingliederung Behinderter;
 - i) die Gewährung von Zuschüssen und Darlehen zur Errichtung, zum Ausbau, zur Ausstattung und zum laufenden Betrieb von sonstigen zur Vorbereitung von Behinderten auf eine berufliche Eingliederung in den offenen Arbeitsmarkt geeigneten Einrichtungen und von Ausbildungseinrichtungen (§ 11a) sowie die Gewährung von Zuschüssen für in solchen Einrichtungen tätige Behinderte;
-- j) nach Maßgabe von für solche Zwecke zur Verfügung stehenden Mitteln die Gewährung von Zuschüssen und Darlehen für von Betrieben durchgeführte investive Maßnahmen, die der Verbesserung der Zugänglichkeit für Menschen mit Behinderungen dienen.
+- j) nach Maßgabe von für solche Zwecke zur Verfügung stehenden Mitteln die Gewährung von Zuschüssen und Darlehen für von Betrieben durchgeführte investive Maßnahmen, die der Verbesserung der Zugänglichkeit für Menschen mit Behinderungen dienen;
+- k) höchstens 10 v.H. der gemäß § 10 Abs. 1a aus allgemeinen Budgetmitteln zur Verfügung gestellten Mittel sind insbesondere für Förderungen aus dem Unterstützungsfonds für Menschen mit Behinderung gemäß §§ 24 ff Bundesbehindertengesetz (BBG), für Zuwendungen zum Erwerb eines Assistenzhundes gemäß § 39a BBG und zur Finanzierung des Monitoringausschusses gemäß § 13l Abs. 1 BBG sowie für Förderungen an gemeinnützige Wohlfahrtsträger zu verwenden.
 (1a) Anstelle von Zuschüssen oder Darlehen können auch Sachleistungen gewährt werden.
 (2) Die im Abs. 1 aufgezählten Leistungen können nach Maßgabe der erlassenen Richtlinien (§ 6 Abs. 3) auch gewährt werden:
 - a) betreffend Abs. 1 lit. a, c, d, h und i Menschen mit Behinderung, die österreichische Staatsbürger oder diesen im Sinne des § 2 Abs. 1 gleichgestellt sind, deren Grad der Behinderung mindestens 30 vH beträgt, wenn diese ohne solche Leistungen einen Arbeits- oder Ausbildungsplatz nicht erlangen oder beibehalten können;
@@ -463,9 +465,10 @@ Wenn bei der Durchführung des zu fördernden Vorhabens Einrichtungen oder Gerä
 - 2. die Einziehung der Forderung nach der Lage des Falles, insbesondere unter Berücksichtigung der wirtschaftlichen Verhältnisse des Zahlungspflichtigen und des Ausmaßes seines allfälligen Verschuldens an der Entstehung der Forderung unbillig wäre oder
 - 3. die Einziehung mit Kosten verbunden wäre, die in keinem Verhältnis zur Höhe der Forderung stehen.
 Bei einem Verzicht auf eine Forderung ist jedenfalls auszubedingen, daß ein Widerruf zulässig ist, wenn der Verzicht durch Fälschung einer Urkunde, falsches Zeugnis oder eine andere gerichtlich strafbare Handlung oder sonstwie erschlichen worden ist.
+(8) Zuwendungen aus den Mitteln des Ausgleichstaxfonds auf der Grundlage von § 10a Abs. 1 gelten nicht als Entgelt im Sinne des Umsatzsteuergesetzes 1994, BGBl. I Nr. 663.
 
 ## Art. 2 § 11
-<!-- {"label":"Art. 2 § 11","id":"NOR40035631","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"Art. 2 § 11","id":"NOR40198290","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
 
 **Integrative Betriebe**
 § 11. (1) Integrative Betriebe im Sinne dieses Bundesgesetzes sind die von Gebietskörperschaften, Körperschaften des öffentlichen Rechtes, von Trägern der freien Wohlfahrtspflege oder sonstigen Rechtspersonen (Rechtsträgern) geführten Einrichtungen zur Beschäftigung begünstigter Behinderter, die wegen Art und Schwere der Behinderung noch nicht oder nicht wieder auf dem allgemeinen Arbeitsmarkt tätig sein können, bei denen aber eine wirtschaftlich verwertbare Mindestleistungsfähigkeit vorliegt.
@@ -479,7 +482,7 @@ Bei einem Verzicht auf eine Forderung ist jedenfalls auszubedingen, daß ein Wid
 - e) sich der Rechtsträger des Integrativen Betriebes verpflichtet, diese nach den Grundsätzen der Wirtschaftlichkeit und Sparsamkeit zu führen;
 - f) sich der Rechtsträger des Integrativen Betriebes ferner verpflichtet, im Falle einer Förderung durch den Ausgleichstaxfonds die von diesem Fonds zur Verfügung gestellten einheitlichen Grundlagen für Verrechnung und Buchführung anzuwenden, dem Fonds alljährlich die Bilanz sowie die Finanzierungspläne für das Folgejahr vorzulegen und den vom Fonds namhaft gemachten Vertretern Einsicht in alle Bücher und Unterlagen zu gewähren;
 - g) der Integrative Betrieb die in den Richtlinien (Abs. 3) festzulegende Mindestwertschöpfung nicht unterschreitet.
-(5) Vor Aufnahme in einen Integrativen Betrieb, die Förderungsmittel aus dem Ausgleichstaxfonds erhält oder in Anspruch zu nehmen beabsichtigt, ist ein Team anzuhören, dem als Mitglieder je ein Vertreter des Arbeitsmarktservice, des Bundesamtes für Soziales und Behindertenwesen, des Landes (Behindertenhilfe) und der Leiter jenes Integrativen Betriebes angehören, in der der begünstigte Behinderte untergebracht werden soll. Es tagt am Sitz jener Werkstätte, in der der begünstigte Behinderte untergebracht werden soll und ist je nach Bedarf von jenem Teammitglied einzuberufen, von dem der Vorschlag für die Unterbringung des begünstigten Behinderten in den Integrativen Betrieb ausgeht. Für die Beiziehung von weiteren Sachverständigen gilt § 6 Abs. 5 letzter Satz sinngemäß. Auf die Aufnahme eines begünstigten Behinderten in den Integrativen Betrieb besteht kein Rechtsanspruch.
+(5) Vor Aufnahme in einen Integrativen Betrieb, der Förderungsmittel aus dem Ausgleichstaxfonds erhält oder in Anspruch zu nehmen beabsichtigt, ist ein Team zu befassen, dem als Mitglieder je ein Vertreter des Arbeitsmarktservice, des Bundesamtes für Soziales und Behindertenwesen, des Landes (Behindertenhilfe) und der Leiter jenes Integrativen Betriebes angehören, in dem der begünstigte Behinderte beschäftigt werden soll. Es tagt am Sitz jener Werkstätte, in der der begünstigte Behinderte aufgenommen werden soll und ist je nach Bedarf von jenem Teammitglied einzuberufen, von dem der Vorschlag für die Aufnahme des begünstigten Behinderten in den Integrativen Betrieb ausgeht. Für die Beiziehung von weiteren Sachverständigen gilt § 6 Abs. 5 letzter Satz sinngemäß. Auf die Aufnahme eines begünstigten Behinderten in den Integrativen Betrieb besteht kein Rechtsanspruch. Die Befassung der Teammitglieder und Sachverständigen kann auch mittels elektronischer Medien erfolgen.
 (6) Beim Bundesministerium für Arbeit, Gesundheit und Soziales ist ein Verzeichnis über die im Sinne dieses Bundesgesetzes aus dem Ausgleichstaxfonds geförderten Integrativen Betriebe zu führen.
 (7) Bei Aufträgen im Bereich der Bundesverwaltung, die von Integrativen Betrieben im Sinne dieses Bundesgesetzes ausgeführt werden können, sind diese Integrativen Betriebe in jedem Fall zur Anbotstellung einzuladen bzw. von ihnen Angebote einzuholen.
 
@@ -536,10 +539,10 @@ Die Feststellung des Grades der Minderung der Erwerbsfähigkeit im Nachweis gilt
 (8) Reisekosten, die einem begünstigten Behinderten (§ 2) oder Antragwerber auf Feststellung (Abs. 2) oder auf Gewährung von Leistungen aus dem Ausgleichstaxfonds (§ 10a Abs. 1 bis 3a) dadurch erwachsen, daß er einer Ladung des Bundesamtes für Soziales und Behindertenwesen in Durchführung dieses Bundesgesetzes Folge leistet, sind in dem im § 49 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, angeführten Umfang aus den Mitteln des Ausgleichstaxfonds zu ersetzen. Die Reisekostenvergütung gebührt in gleicher Höhe auch Zeugen im Verfahren gemäß § 8 Abs. 2 und § 8a, wenn kein gleichartiger Anspruch nach einem anderen Bundesgesetz besteht. Der Ersatz der Reisekosten entfällt, wenn die Fahrtstrecke (Straßenkilometer) zwischen Wohnort und dem Ort der Untersuchung 50 km (einfache Strecke) nicht übersteigt.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR40036071","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR40198291","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
 
 **Arbeitsvermittlung**
-§ 15. (1) Die Durchführung der Arbeitsvermittlung für die Behinderten (§ 2) obliegt den regionalen Geschäftsstelllen des Arbeitsmarktservice. Diese haben im Einvernehmen mit dem Bundesamt für Soziales und Behindertenwesen dahin zu wirken, daß die Behinderten auf solchen Arbeitsplätzen eingestellt werden, auf denen sie trotz ihrer Behinderung vollwertige Arbeit zu leisten vermögen. Maßnahmen der Vermittlungsunterstützung (insbesondere Arbeitsassistenzprojekte), die im Rahmen dieses Bundesgesetzes aus öffentlichen Mitteln gefördert werden, unterliegen nicht den Bestimmungen des § 17 des Arbeitsmarktförderungsgesetzes (AMFG), BGBl. Nr. 31/1969.
+§ 15. (1) Die Durchführung der Arbeitsvermittlung für Menschen mit Behinderungen (§ 2) obliegt den in § 4 des Arbeitsmarktförderungsgesetzes (AMFG), BGBl. Nr. 31/1969, genannten Organisationen. Diese haben im Einvernehmen mit dem Bundesamt für Soziales und Behindertenwesen dahin zu wirken, dass Menschen mit Behinderungen auf solchen Arbeitsplätzen eingestellt werden, auf denen sie trotz ihrer Behinderungen vollwertige Arbeit zu leisten vermögen. Maßnahmen der beruflichen Assistenz (insbesondere Arbeitsassistenzprojekte), die im Rahmen dieses Bundesgesetzes aus öffentlichen Mitteln gefördert werden, unterliegen nicht den Bestimmungen des § 4 AMFG.
 (2) Endet das Dienstverhältnis eines begünstigten Behinderten, für den Sach- oder Geldleistungen zur Gänze oder anteilig aus den Mitteln des Ausgleichstaxfonds an den Dienstgeber erbracht wurden, ist dieser verpflichtet, die Beendigung dieses Dienstverhältnisses – ungeachtet der Vorschriften des § 8 – binnen zwei Wochen dem Bundesamt für Soziales und Behindertenwesen anzuzeigen, das unverzüglich mit der örtlich zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice wegen der Vermittlung eines Behinderten nach Abs. 1 das Einvernehmen herzustellen hat.
 
 ## Art. 2 § 16
@@ -786,7 +789,7 @@ Die in Frage kommenden Datenarten sind:
 (Anm.: Abs. 7 Vollziehungsklausel)
 
 ## Art. 3 § 25
-<!-- {"label":"Art. 3 § 25","id":"NOR40192258","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"Art. 3 § 25","id":"NOR40198292","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
 
 **Artikel III**
 **Übergangs- und Schlußbestimmungen**
@@ -813,7 +816,8 @@ Die in Frage kommenden Datenarten sind:
 (19) §§ 14 Abs. 1 und 2 sowie 19 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015 treten mit 1. Juli 2015 in Kraft.
 (20) § 6 Abs. 2 lit. d und § 10 Abs. 2 bis 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2016 treten mit 1. August 2016 in Kraft.
 (21) § 22a in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2017 tritt mit 1. Jänner 2017 in Kraft und gilt für Behindertenvertrauenspersonen, deren Konstituierung nach dem 31. Dezember 2016 erfolgt, sowie für Zentralbehindertenvertrauenspersonen und Konzernbehindertenvertrauenspersonen, die ihre Wahl nach dem 31. Dezember 2016 annehmen.
-(21) § 23a samt Überschrift tritt mit Ablauf des 30. Juni 2017 außer Kraft.
+(22) § 23a samt Überschrift tritt mit Ablauf des 30. Juni 2017 außer Kraft.
+(23) § 10 Abs. 1a, § 10a Abs. 1 lit. k, § 10a Abs. 8, § 11 Abs. 5, § 15 Abs. 1 sowie § 25 Abs. 21 bis 23 treten mit 01. Jänner 2018 in Kraft.
 
 ## Art. 3 § 25a
 <!-- {"label":"Art. 3 § 25a","id":"NOR40149382","since":"2013-04-18","amended_by":"BGBl. I Nr. 72/2013"} -->
