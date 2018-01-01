@@ -349,7 +349,7 @@ Artikel 23. (1) Der Bund, die Länder, die Gemeinden und die sonstigen Körpersc
 Artikel 23a. (1) Die Mitglieder des Europäischen Parlaments werden in Österreich auf Grund des gleichen, unmittelbaren, persönlichen, freien und geheimen Wahlrechtes der Männer und Frauen, die am Wahltag das 16. Lebensjahr vollendet haben und am Stichtag der Wahl entweder die österreichische Staatsbürgerschaft besitzen und nicht nach Maßgabe des Rechts der Europäischen Union vom Wahlrecht ausgeschlossen sind oder die Staatsangehörigkeit eines anderen Mitgliedstaates der Europäischen Union besitzen und nach Maßgabe des Rechts der Europäischen Union wahlberechtigt sind, nach den Grundsätzen der Verhältniswahl gewählt.
 (2) Das Bundesgebiet bildet für die Wahlen zum Europäischen Parlament einen einheitlichen Wahlkörper.
 (3) Wählbar sind die in Österreich zum Europäischen Parlament Wahlberechtigten, die am Wahltag das 18. Lebensjahr vollendet haben.
-(4) Art. 26 Abs. 5 bis 8 ist sinngemäß anzuwenden.
+(4) Art. 26 Abs. 5 bis 7 ist sinngemäß anzuwenden.
 (Anm.: Abs. 5 und 6 aufgehoben durch BGBl. I Nr. 27/2007)
 
 ## Art. 23b
@@ -459,13 +459,13 @@ Artikel 26. (1) Der Nationalrat wird vom Bundesvolk auf Grund des gleichen, unmi
 (4) Wählbar sind die zum Nationalrat Wahlberechtigten, die am Stichtag die österreichische Staatsbürgerschaft besitzen und am Wahltag das 18. Lebensjahr vollendet haben.
 (5) Ein Ausschluss vom Wahlrecht oder von der Wählbarkeit kann, auch in jeweils unterschiedlichem Umfang, nur durch Bundesgesetz als Folge rechtskräftiger gerichtlicher Verurteilung vorgesehen werden.
 (6) Wahlberechtigte, die voraussichtlich am Wahltag verhindert sein werden, ihre Stimme vor der Wahlbehörde abzugeben, etwa wegen Ortsabwesenheit, aus gesundheitlichen Gründen oder wegen Aufenthalts im Ausland, können ihr Wahlrecht auf Antrag unter Angabe des Grundes durch Briefwahl ausüben. Die Identität des Antragstellers ist glaubhaft zu machen. Der Wahlberechtigte hat durch Unterschrift an Eides statt zu erklären, dass die Stimmabgabe persönlich und geheim erfolgt ist.
-(7) Die Wählerverzeichnisse werden von den Gemeinden im übertragenen Wirkungsbereich angelegt.
-(8) Die näheren Bestimmungen über das Wahlverfahren werden durch Bundesgesetz getroffen.
+(7) Die näheren Bestimmungen über das Wahlverfahren werden durch Bundesgesetz getroffen.
 
 ## Art. 26a
 <!-- {"label":"Art. 26a","id":"NOR40188241","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
-Artikel 26a. Die Durchführung und Leitung der Wahlen zum Europäischen Parlament, der Wahlen zum Nationalrat, der Wahl des Bundespräsidenten, von Volksabstimmungen und Volksbefragungen, die Mitwirkung bei der Überprüfung von Volksbegehren sowie die Mitwirkung bei der Durchführung von Europäischen Bürgerinitiativen obliegt Wahlbehörden, die vor jeder Wahl zum Nationalrat neu gebildet werden. Diesen haben als stimmberechtigte Beisitzer Vertreter der wahlwerbenden Parteien anzugehören, der Bundeswahlbehörde auch Richter des Dienst- oder Ruhestandes; die Zahl der Beisitzer ist in der Wahlordnung zum Nationalrat festzusetzen. Die nichtrichterlichen Beisitzer werden auf Grund von Vorschlägen der wahlwerbenden Parteien entsprechend ihrer bei der letzten Wahl zum Nationalrat festgestellten Stärke berufen. Im zuletzt gewählten Nationalrat vertretene wahlwerbende Parteien, die danach keinen Anspruch auf Berufung von Beisitzern hätten, sind jedoch berechtigt, einen Beisitzer für die Bundeswahlbehörde vorzuschlagen.
+Artikel 26a. (1) Die Durchführung und Leitung der Wahlen zum Europäischen Parlament, der Wahlen zum Nationalrat, der Wahl des Bundespräsidenten, von Volksabstimmungen und Volksbefragungen, die Mitwirkung bei der Überprüfung von Volksbegehren sowie die Mitwirkung bei der Durchführung von Europäischen Bürgerinitiativen obliegt Wahlbehörden, die vor jeder Wahl zum Nationalrat neu gebildet werden. Diesen haben als stimmberechtigte Beisitzer Vertreter der wahlwerbenden Parteien anzugehören, der Bundeswahlbehörde auch Richter des Dienst- oder Ruhestandes; die Zahl der Beisitzer ist in der Wahlordnung zum Nationalrat festzusetzen. Die nichtrichterlichen Beisitzer werden auf Grund von Vorschlägen der wahlwerbenden Parteien entsprechend ihrer bei der letzten Wahl zum Nationalrat festgestellten Stärke berufen. Im zuletzt gewählten Nationalrat vertretene wahlwerbende Parteien, die danach keinen Anspruch auf Berufung von Beisitzern hätten, sind jedoch berechtigt, einen Beisitzer für die Bundeswahlbehörde vorzuschlagen.
+(2) Die Führung der Wählerevidenz und die Anlegung der entsprechenden Verzeichnisse bei einer Wahl zum Europäischen Parlament, einer Wahl zum Nationalrat, einer Wahl des Bundespräsidenten, einer Volksabstimmung und einer Volksbefragung obliegt der Gemeinde im übertragenen Wirkungsbereich. Die Speicherung der Daten der Wählerevidenzen erfolgt in einem zentralen Wählerregister, in dem auch Wählerevidenzen aufgrund der Landesgesetzgebung gespeichert werden können; die Länder und Gemeinden können diese Daten für solche Verzeichnisse in ihrem Zuständigkeitsbereich verwenden.
 
 ## Art. 27
 <!-- {"label":"Art. 27","id":"NOR40087977","since":"2008-10-28","amended_by":"BGBl. I Nr. 2/2008"} -->
@@ -576,7 +576,7 @@ Artikel 40. (1) Die Beschlüsse der Bundesversammlung werden von ihrem Vorsitzen
 
 **D. Der Weg der Bundesgesetzgebung**
 Artikel 41. (1) Gesetzesvorschläge gelangen an den Nationalrat als Anträge seiner Mitglieder, des Bundesrates oder eines Drittels der Mitglieder des Bundesrates sowie als Vorlagen der Bundesregierung.
-(2) Jeder von 100 000 Stimmberechtigten oder von je einem Sechstel der Stimmberechtigten dreier Länder gestellte Antrag (Volksbegehren) ist von der Bundeswahlbehörde dem Nationalrat zur Behandlung vorzulegen. Stimmberechtigt bei Volksbegehren ist, wer am letzten Tag des Eintragungszeitraums das Wahlrecht zum Nationalrat besitzt und in einer Gemeinde des Bundesgebietes den Hauptwohnsitz hat. Das Volksbegehren muss eine durch Bundesgesetz zu regelnde Angelegenheit betreffen und kann in Form eines Gesetzesantrages gestellt werden.
+(2) Jedes von 100 000 Stimmberechtigten oder von je einem Sechstel der Stimmberechtigten dreier Länder unterstützte Volksbegehren ist von der Bundeswahlbehörde dem Nationalrat zur Behandlung vorzulegen. Stimmberechtigt ist, wer am letzten Tag des Eintragungszeitraums das Wahlrecht zum Nationalrat besitzt. Das Volksbegehren muss eine durch Bundesgesetz zu regelnde Angelegenheit betreffen und kann in Form eines Gesetzesantrages gestellt werden. Bundesgesetzlich kann eine elektronische Unterstützung eines Volksbegehrens durch die Stimmberechtigten vorgesehen werden, wobei zu gewährleisten ist, dass sie nur persönlich und nur einmal erfolgt.
 (3) Die näheren Bestimmungen über das Verfahren für das Volksbegehren werden durch Bundesgesetz getroffen.
 
 ## Art. 42
