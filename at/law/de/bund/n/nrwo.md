@@ -316,6 +316,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 **Kundmachung in den Häusern**
 § 26. (1) In Gemeinden mit mehr als 10 000 Einwohnern ist vor dem Beginn des Einsichtszeitraums in jedem Haus an einer den Hausbewohnern zugänglichen Stelle (Hausflur) eine Kundmachung anzuschlagen, welche die Zahl der Wahlberechtigten, nach Lage und Türnummer der Wohnung geordnet, oder ihre Familiennamen und Vornamen sowie die Amtsstelle angibt, bei der Berichtigungsanträge gegen das Wählerverzeichnis eingebracht werden können.
 (2) Solche Kundmachungen können auch in anderen Gemeinden angeschlagen werden, sie sind jedenfalls anzuschlagen, wenn es die zuständige Bezirkshauptmannschaft, in Städten mit eigenem Statut der Landeshauptmann, anordnet.
+(3) Die von den Gemeinden für die Herstellung der Kundmachungen benötigten Daten können aus einer hierfür zur Verfügung gestellten Schnittstelle des ZeWaeR importiert werden.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40188359","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
