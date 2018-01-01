@@ -1447,7 +1447,7 @@ zu enthalten.
 (4) Für ein Mitglied aus dem Kandidatenstande, das durch Unterbrechung der Praxis ausscheidet, ist eine Ergänzungswahl vorzunehmen. Vor Ablauf der im § 130, Absatz 3, genannten Frist kann eine Ergänzungswahl nur vorgenommen werden, wenn dieses Mitglied sich einem anderen Berufe zuwendet.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40156010","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 134","id":"NOR40192897","since":"2018-01-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **§ 134.**
 (1) Der Notariatskammer obliegt die Wahrung der Ehre und Würde des Standes und die Vertretung der Standesinteressen. Die Notariatskammer hat die ihr nach diesem Bundesgesetz zukommenden Aufgaben im eigenen Wirkungsbereich zu besorgen. Dem Bundesminister für Justiz kommt ein Aufsichtsrecht (§ 153 NO) zu, in dessen Rahmen ihm die Notariatskammer die zur Wahrnehmung der Aufsicht erforderlichen Auskünfte zu erteilen hat.
@@ -1468,9 +1468,23 @@ zu enthalten.
 - 13. die Entscheidung über die Teilnahme der Kandidaten am Notariatskollegium (§ 124) und über ihre Wählbarkeit (§ 130, Absatz 1);
 - 14. die Vorbereitung von Kollektivverträgen;
 - 15. die Durchführung und die Anerkennung der für Notariatskandidaten verbindlichen Ausbildungsveranstaltungen gemäß den von der Österreichischen Notariatskammer erlassenen Richtlinien (§ 140a Abs. 2 Z 8);
-- 15a. die Förderung der wirtschaftlichen Interessen des Notariats, seiner Standesmitglieder und ehemaligen Standesmitglieder.
-(Anm.: Z 16 aufgehoben durch BGBl. I Nr. 141/2009)
+- 15a. die Förderung der wirtschaftlichen Interessen des Notariats, seiner Standesmitglieder und ehemaligen Standesmitglieder,
+- 16. die Führung einer Liste von zur Übernahme von Vorsorgevollmachten und gerichtlichen Erwachsenenvertretungen besonders geeigneten Notaren.
 (3) Die von der Notariatskammer gegen Kostenersatz auszustellenden Ausweiskarten müssen amtliche Lichtbildausweise im Sinn des § 36b Abs. 2 sein und sind mit qualifizierten Zertifikaten für die elektronische Beurkundungssignatur beziehungsweise über Antrag auch für die elektronische Notarsignatur zu versehen. Ob für die Signaturerstellungsdaten und die qualifizierten Zertifikate für die elektronische Beurkundungssignatur und die elektronische Notarsignatur eine oder zwei Ausweiskarten auszustellen sind, ist in den Richtlinien nach § 140a Z 12 festzulegen.
+
+## § 134a
+<!-- {"label":"§ 134a","id":"NOR40192902","since":"2018-01-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Besondere Eignung zur Übernahme von Vorsorgevollmachten und Erwachsenenvertretungen**
+§ 134a. (1) Erachtet sich ein Notar als zur Übernahme von Vorsorgevollmachten und gerichtlichen Erwachsenenvertretungen besonders geeignet, kann er sich in die Liste nach § 134 Abs. 2 Z 16 eintragen lassen. Voraussetzung dafür ist, dass er
+- 1. oder zumindest ein Mitarbeiter über langjährige Erfahrung im Umgang mit Personen, die aufgrund einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung in ihrer Entscheidungsfähigkeit eingeschränkt sind, verfügt,
+- 2. über eine professionelle, an den Erfordernissen eines zeitgemäßen Qualitätsmanagements ausgerichtete Organisation, eine ausreichende Anzahl von Mitarbeitern und eine entsprechende Infrastruktur für diesen Aufgabenbereich verfügt,
+- 3. dafür Sorge trägt, dass die ihm übertragenen Aufgaben entsprechend den gesetzlichen Vorschriften und den allgemein anerkannten fachlichen Standards zum Wohl der vertretenen Person wahrgenommen werden,
+- 4. zur vertretenen Person ausreichend Kontakt halten kann, um über deren Wünsche, Bedürfnisse und Lebensverhältnisse informiert zu sein,
+- 5. eine Schulung über den Umgang mit Personen, die aufgrund einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung in ihrer Entscheidungsfähigkeit eingeschränkt sind, besucht hat und
+- 6. gewährleistet, dass seine Mitarbeiter spezifisch fachlich aus- und fortgebildet sowie bei der Erfüllung der Aufgaben entsprechend angeleitet und beaufsichtigt werden.
+(2) Die von den Notariatskammern nach § 134 Abs. 2 Z 16 zu führenden Listen sind auf der Website der Österreichischen Notariatskammer allgemein zugänglich bereitzustellen.
+(3) Der Notar hat der Notariatskammer jährlich – jeweils am Stichtag seiner erstmaligen Eintragung in der Liste – die Anzahl der von ihm ausgeübten Vorsorgevollmachten und Erwachsenenvertretungen bekanntzugeben.
 
 ## § 135
 <!-- {"label":"§ 135","id":"NOR40072221","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
