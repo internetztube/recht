@@ -13,15 +13,17 @@ language_status: "official"
 # Bildung des Standesamtsverbandes Mittelburgenland / Oberpullendorf
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40015402","since":"2014-01-01"} -->
+<!-- {"label":"§ 1","id":"LBG40019731","since":"2018-01-01","amended_by":"LGBl. Nr. 75/2017"} -->
 
 **§ 1**
 (1) Die Gemeinden
 Draßmarkt,
 Frankenau-Unterpullendorf,
+Großwarasdorf
 Kaisersdorf,
 Lackenbach,
 Lackendorf,
+Lockenhaus
 Lutzmannsburg,
 Mannersdorf an der Rabnitz,
 Markt Sankt Martin,
@@ -32,6 +34,7 @@ Oberpullendorf,
 Pilgersdorf,
 Piringsdorf,
 Raiding,
+Ritzing
 Steinberg-Dörfl,
 Stoob,
 Unterfrauenhaid,
@@ -43,7 +46,8 @@ werden zur besseren Führung der Verwaltungsgeschäfte bei der Besorgung der den
 (3) Der Standesamts- und Staatsbürgerschaftsverband führt die Bezeichnung „Standesamts- und Staatsbürgerschaftsverband Mittelburgenland / Oberpullendorf“ und hat seinen Sitz in Oberpullendorf.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40015403","since":"2014-01-01"} -->
+<!-- {"label":"§ 2","id":"LBG40019732","since":"2018-01-01","amended_by":"LGBl. Nr. 75/2017"} -->
 
 **§ 2**
-Diese Verordnung tritt am 1. Jänner 2014 in Kraft.
+(1) Diese Verordnung tritt am 1. Jänner 2014 in Kraft.
+(2) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 75/2017 tritt mit 1. Jänner 2018 in Kraft.
