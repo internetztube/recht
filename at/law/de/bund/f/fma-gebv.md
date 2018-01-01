@@ -61,7 +61,7 @@ language_status: "official"
 (14) 1. Teil § 1 Abs. 3, 2. Teil 1. Abschnitt TP 6. sowie 2. Abschnitt TP I.B.3. bis I.B.5., I.B.9., I.B.88., I.B.90. und I.B.91, I.C.1. bis I.C.3., I.D.1., I.E.1., III.B.2. sowie 3. Teil samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 388/2017 treten mit 3. Jänner 2018 in Kraft. 2. Teil 2. Abschnitt TP III.E.12. in der Fassung der Verordnung BGBl. II Nr. 388/2017 tritt mit dem Tag in Kraft, der auf den Tag folgt, welcher als Zeitpunkt des Inkrafttretens von Vorschriften des AIFMG in der Fassung des Mittelstandsfinanzierungsgesellschaftengesetzes 2017 – MiFiGG 2017, BGBl. I Nr. 106/2017, gemäß § 74 Abs. 9 AIFMG kundgemacht worden ist.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40196287","since":"2017-08-16","amended_by":"BGBl. II Nr. 206/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40196288","since":"2018-01-01","amended_by":"BGBl. II Nr. 206/2017"} -->
 
 | 2. Teil Gebühren 1. Abschnitt Allgemeine Gebühren |
 | Euro |
@@ -360,6 +360,27 @@ language_status: "official"
 | III.J.12. | Genehmigung einer Änderung im Hinblick auf die Kontrolle über einen Zentralverwahrer gemäß Art. 27 Abs. 8 der Verordnung (EU) Nr. 909/2014 | 1 500 |
 | III.J.13. | Genehmigung der Erbringung der bankartigen Nebendienstleistungen des gesamten Wertpapierliefer- und –abrechnungssystems (Geldseite) eines Zentralverwahrers durch denselben gemäß Art. 54 Abs. 2 lit. a in Verbindung mit Abs. 3 der Verordnung (EU) Nr. 909/2014 | 2 000 |
 | III.J.14. | Genehmigung der Erbringung der bankartigen Nebendienstleistungen des gesamten Wertpapierliefer- und –abrechnungssystems (Geldseite) eines Zentralverwahrers durch ein benanntes Kreditinstitut gemäß Art. 54 Abs. 2 lit. b in Verbindung mit Abs. 4 der Verordnung (EU) Nr. 909/2014 | 2 000 |
+| Referenzwerte-Verordnung (EU) 2016/1011 | Euro |
+| III.K.1. | Bewilligung der Übertragung eines kritischen Referenzwertes auf einen neuen Administrator oder der Einstellung der Bereitstellung des Referenzwertes gemäß Art. 21 Abs. 2 der Verordnung (EU) 2016/1011, ABl. Nr. L 171 vom 29.06.2016 S. 1 | 1 000 |
+| III.K.2. | Anzeige der Nichtanwendung von spezifischen Anforderungen für signifikante Referenzwerte gemäß Art. 25 der Verordnung (EU) 2016/1011 | 2 000 |
+| III.K.3. | Anerkennung eines in einem Drittland angesiedelten Administrators gemäß Art. 32 Abs. 5 der Verordnung (EU) 2016/1011 | 10 000 |
+| III.K.4. | Bewilligung der Übernahme von einem in einem Drittland bereitgestellten Referenzwert gemäß Art. 33 Abs. 1 der Verordnung (EU) 2016/1011 | 2 000 |
+| III.K.5. | Im Rahmen einer Konzession als Administrator gemäß Art. 34 Abs. 1 Buchstabe a der Verordnung (EU) 2016/1011 |
+| a) | Erteilung der Konzession unbeschadet lit. b bis d | 10 000 |
+| b) | Berücksichtigung von Referenzwerten im Sinne des Art. 20 der Verordnung (EU) 2016/1011 je Referenzwert | 500 |
+| c) | Berücksichtigung von Referenzwerten im Sinne des Art. 24 der Verordnung (EU) 2016/1011 je Referenzwert | 300 |
+| d) | Berücksichtigung von Referenzwerten im Sinne des Art. 26 der Verordnung (EU) 2016/1011 je Referenzwert | 200 |
+| III.K.6. | Im Rahmen einer Registrierung als Administrator gemäß Art. 34 Abs. 1 Buchstabe b der Verordnung (EU) 2016/1011 |
+| a) | Bearbeitung der Registrierung unbeschadet lit. b und c | 2 500 |
+| b) | Berücksichtigung von Referenzwerten im Sinne von Art. 24 der Verordnung (EU) 2016/1011 je Referenzwert | 300 |
+| c) | Berücksichtigung von Referenzwerten im Sinne von Art. 26 der Verordnung (EU) 2016/1011 je Referenzwert | 200 |
+| III.K.7. | Im Rahmen einer Registrierung als Administrator gemäß Art. 34 Abs. 1 Buchstabe c der Verordnung (EU) 2016/1011 |
+| a) | Bearbeitung der Registrierung unbeschadet lit. b | 2 000 |
+| b) | Berücksichtigung von Referenzwerten im Sinne von Art. 26 der Verordnung (EU) 2016/101 je Referenzwert | 200 |
+| III.K.8. | Bearbeitung der Anzeige betreffend die Bereitstellung eines neuen Referenzwertes gemäß Art. 34 Abs. 2 der Verordnung (EU) 2016/1011 |
+| a) | je Referenzwert im Sinne des Art. 20 der Verordnung (EU) 2016/1011 | 500 |
+| b) | je Referenzwert im Sinne des Art. 24 der Verordnung (EU) 2016/1011 | 300 |
+| c) | je Referenzwert im Sinne des Art. 26 der Verordnung (EU) 2016/1011 | 200 |
 | Rechnungskreis 4 (Pensionskassenaufsicht) |
 | Pensionskassengesetz | Euro |
 | IV.A.1. | Erteilung der Konzession zum Betrieb einer Pensionskasse (§ 8 Abs. 1 des Pensionskassengesetzes – PKG, BGBl. Nr. 281/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015) | 10 000 |
