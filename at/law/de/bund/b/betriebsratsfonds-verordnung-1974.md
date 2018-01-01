@@ -237,10 +237,10 @@ language_status: "official"
 (11) § 25 gilt sinngemäß mit der Maßgabe, daß der Wahlvorstand die Gewählten von ihrer Wahl zu verständigen und das Ergebnis der Wahl kundzumachen hat.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12097445","since":"1987-08-01","amended_by":"BGBl. Nr. 366/1987"} -->
+<!-- {"label":"§ 26","id":"NOR40198925","since":"2018-01-01","amended_by":"BGBl. II Nr. 312/2017"} -->
 
 **Tätigkeitsdauer**
-§ 26. Die Tätigkeit der Rechnungsprüfer (Stellvertreter) dauert vier Jahre. Sie beginnt mit der Feststellung des Wahlergebnisses oder mit Ablauf der Tätigkeitsdauer der früheren Rechnungsprüfer (Stellvertreter), wenn die Wahl vor diesem Zeitpunkt erfolgte. Die Wiederwahl ist zulässig.
+§ 26. Die Tätigkeitsdauer der Rechnungsprüfer (Stellvertreter) dauert fünf Jahre. Sie beginnt mit der Feststellung des Wahlergebnisses oder mit Ablauf der Tätigkeitsdauer der früheren Rechnungsprüfer (Stellvertreter), wenn die Wahl vor diesem Zeitpunkt erfolgte. Die Wiederwahl ist zulässig.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40138941","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
