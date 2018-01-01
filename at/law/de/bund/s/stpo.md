@@ -1787,11 +1787,11 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (2) Eine Verpflichtung zur Verschwiegenheit nach Abs. 1 Z 2 besteht jedenfalls nicht, soweit der Zeuge im Dienste der Strafrechtspflege Wahrnehmungen zum Gegenstand des Verfahrens gemacht hat oder Anzeigepflicht (§ 78) besteht.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR40181041","since":"2016-06-01","amended_by":"BGBl. I Nr. 26/2016"} -->
+<!-- {"label":"§ 156","id":"NOR40187509","since":"2018-01-01","amended_by":"BGBl. I Nr. 92/2016"} -->
 
 **Aussagebefreiung**
 § 156. (1) Von der Pflicht zur Aussage sind befreit:
-- 1. Personen, die im Verfahren gegen einen Angehörigen (§ 72 StGB) aussagen sollen, wobei die durch eine Ehe oder eingetragene Partnerschaft begründete Eigenschaft einer Person als Angehöriger für die Beurteilung der Berechtigung zur Aussageverweigerung aufrecht bleibt, auch wenn die Ehe oder eingetragene Partnerschaft nicht mehr besteht;
+- 1. Personen, die im Verfahren gegen einen Angehörigen (§ 72 StGB) aussagen sollen;
 - 2. Besonders schutzbedürftige Opfer (§ 66a), wenn die Parteien Gelegenheit hatten, sich an einer vorausgegangenen kontradiktorischen Vernehmung zu beteiligen (§§ 165, 247).
 (2) Nach Abs. 1 Z 1 ist eine erwachsene Person, die als Privatbeteiligte am Verfahren mitwirkt (§ 67), von der Aussage nicht befreit.
 (3) Besteht die Befreiung von der Aussage im Verfahren gegen mehrere Beschuldigte nur gegenüber einem von ihnen, so ist der Zeuge hinsichtlich der anderen nur dann befreit, wenn eine Trennung der Aussagen nicht möglich ist. Gleiches gilt, wenn sich der Befreiungsgrund nur auf einen von mehreren Sachverhalten bezieht.
