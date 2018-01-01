@@ -1443,10 +1443,10 @@ laufend zu beobachten.
 (2) Die Ausführungsgesetze haben Personen, die an einem auf Grund eines Ausführungsgesetzes durchgeführten Verfahren teilnehmen, zur Verschwiegenheit zu verpflichten.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40154994","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 92","id":"NOR40194935","since":"2018-01-01","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **Anordnung und Durchführung statistischer Erhebungen**
-§ 92. (1) Der Bundesminister für Wirtschaft, Familie und Jugend wird ermächtigt, statistische Erhebungen, einschließlich Preiserhebungen und Erhebungen sonstiger Marktdaten, insbesondere Wechselzahlen und Neukundenzahlen nach Kundengruppen und sonstige statistische Arbeiten über Elektrizität anzuordnen. Die Durchführung der statistischen Erhebungen und sonstigen statistischen Arbeiten hat durch die Regulierungsbehörde zu erfolgen.
+§ 92. (1) Der Bundesminister für Wirtschaft, Familie und Jugend wird ermächtigt, auf Grundlage eines Vorschlags der Regulierungsbehörde statistische Erhebungen, einschließlich Preiserhebungen und Erhebungen sonstiger Marktdaten, insbesondere Wechselzahlen und Neukundenzahlen nach Kundengruppen und sonstige statistische Arbeiten über Elektrizität anzuordnen. Die Durchführung der statistischen Erhebungen und sonstigen statistischen Arbeiten hat durch die Regulierungsbehörde zu erfolgen.
 (2) Der Bundesminister für Wirtschaft, Familie und Jugend hat durch Verordnung statistische Erhebungen anzuordnen. Die Verordnung hat neben der Anordnung von statistischen Erhebungen insbesondere zu enthalten:
 - 1. die Erhebungsmasse;
 - 2. statistische Einheiten;
