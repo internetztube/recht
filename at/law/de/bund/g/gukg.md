@@ -939,10 +939,10 @@ haben, sind berechtigt, eine verkürzte Ausbildung in der allgemeinen Gesundheit
 (3) Die Ausbildung beinhaltet die für die Ausübung der allgemeinen Gesundheits- und Krankenpflege erforderlichen Sachgebiete unter Berücksichtigung der im Rahmen des Medizinstudiums erworbenen Kenntnisse und hat die für die Erreichung des Ausbildungszieles erforderlichen Mindestpraktika zu enthalten.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12140620","since":"1997-09-01"} -->
+<!-- {"label":"§ 49","id":"NOR40185033","since":"2018-01-01"} -->
 
 **Schulen für Gesundheits- und Krankenpflege**
-§ 49. (1) Die Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege hat an Schulen für Gesundheits- und Krankenpflege (Schulen für allgemeine Gesundheits- und Krankenpflege, Schulen für Kinder- und Jugendlichenpflege, Schulen für psychiatrische Gesundheits- und Krankenpflege) zu erfolgen.
+§ 49. (1) Die Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege hat an Schulen für Gesundheits- und Krankenpflege zu erfolgen.
 (2) Schulen für Gesundheits- und Krankenpflege dürfen nur an oder in Verbindung mit Krankenanstalten errichtet werden, welche
 - 1. die zur praktischen Unterweisung notwendigen Fachabteilungen oder sonstigen Organisationseinheiten besitzen,
 - 2. mit den für die Erreichung des Ausbildungszweckes erforderlichen Lehr- und Fachkräften sowie Lehrmitteln ausgestattet sind und
@@ -1331,60 +1331,6 @@ umfassen eine gemeinsame Basisausbildung und eine darauf aufbauende spezielle Zu
 - 3. die Form und den Inhalt der auszustellenden Zeugnisse und Diplome und
 - 4. einheitliche Zusatzbezeichnungen gemäß § 11 Abs. 2 Z 4
 zu erlassen.
-
-## § 74
-<!-- {"label":"§ 74","id":"NOR12140645","since":"1997-09-01"} -->
-
-**6. Abschnitt**
-**Spezielle Grundausbildungen**
-§ 74. (1) Die Ausbildungen in der Kinder- und Jugendlichenpflege und in der psychiatrischen Gesundheits- und Krankenpflege können auch im Rahmen einer speziellen Grundausbildung absolviert werden.
-(2) Eine spezielle Grundausbildung gemäß Abs. 1 dauert drei Jahre und umfaßt mindestens 4 600 Stunden theoretische und praktische Ausbildung, wobei mindestens die Hälfte auf die praktische Ausbildung und mindestens ein Drittel auf die theoretische Ausbildung zu entfallen hat.
-
-## § 75
-<!-- {"label":"§ 75","id":"NOR12140646","since":"1997-09-01"} -->
-
-**Grundausbildung in der Kinder- und Jugendlichenpflege**
-§ 75. (1) Die spezielle Grundausbildung in der Kinder- und Jugendlichenpflege erfolgt an Schulen für Kinder- und Jugendlichenpflege.
-(2) Hinsichtlich der Errichtung und Organisation der Schulen für Kinder- und Jugendlichenpflege, der Aufnahme in und des Ausschlusses aus der Schule sowie der Prüfungen gelten die §§ 49 bis 56 und 58 bis 60.
-
-## § 76
-<!-- {"label":"§ 76","id":"NOR12140647","since":"1997-09-01"} -->
-
-§ 76. (1) Die Ausbildung in der Kinder- und Jugendlichenpflege beinhaltet neben den in § 42 insbesondere die in § 66 Abs. 2 angeführten Sachgebiete.
-(2) Hinsichtlich der praktischen Ausbildung gilt § 43 mit der Maßgabe, daß auch Tätigkeiten gemäß § 18 unter Anleitung und Aufsicht der Lehr- und Fachkräfte durchgeführt werden dürfen.
-
-## § 77
-<!-- {"label":"§ 77","id":"NOR40193112","since":"2017-04-25"} -->
-
-§ 77. Personen, die die Diplomprüfung mit Erfolg abgelegt haben, ist ein Diplom, in dem die Berufsbezeichnung „Diplomierte Gesundheits- und Krankenpflegerin (Kinder- und Jugendlichenpflege)“/„Diplomierter Gesundheits- und Krankenpfleger (Kinder- und Jugendlichenpflege)“ anzuführen ist, auszustellen.
-
-## § 78
-<!-- {"label":"§ 78","id":"NOR12140649","since":"1997-09-01"} -->
-
-**Grundausbildung in der psychiatrischen Gesundheits- und Krankenpflege**
-§ 78. (1) Die spezielle Grundausbildung in der psychiatrischen Gesundheits- und Krankenpflege erfolgt an Schulen für psychiatrische Gesundheits- und Krankenpflege.
-(2) Hinsichtlich der Errichtung und Organisation der Schulen für die psychiatrische Gesundheits- und Krankenpflege, der Aufnahme in und des Ausschlusses aus der Schule sowie der Prüfungen gelten die §§ 49 bis 56 und 58 bis 60.
-(3) Personen, die sich um die Aufnahme in eine Schule für die psychiatrische Gesundheits- und Krankenpflege bewerben, haben zusätzlich zu den in § 54 Abs. 1 genannten Voraussetzungen ein Lebensalter von mindestens 18 Jahren nachzuweisen.
-
-## § 79
-<!-- {"label":"§ 79","id":"NOR12140650","since":"1997-09-01"} -->
-
-§ 79. (1) Die Ausbildung in der psychiatrischen Gesundheits- und Krankenpflege beinhaltet neben den in § 42 insbesondere die in § 67 Abs. 2 angeführten Sachgebiete.
-(2) Hinsichtlich der praktischen Ausbildung gilt § 43 mit der Maßgabe, daß auch Tätigkeiten gemäß § 19 unter Anleitung und Aufsicht der Lehr- und Fachkräfte durchgeführt werden dürfen.
-
-## § 80
-<!-- {"label":"§ 80","id":"NOR40193113","since":"2017-04-25"} -->
-
-§ 80. Personen, die die Diplomprüfung mit Erfolg abgelegt haben, ist ein Diplom, in dem die Berufsbezeichnung „Diplomierte Gesundheits- und Krankenpflegerin (Psychiatrische Gesundheits- und Krankenpflege)“/„Diplomierter Gesundheits- und Krankenpfleger (Psychiatrische Gesundheits- und Krankenpflege)“ anzuführen ist, auszustellen.
-
-## § 81
-<!-- {"label":"§ 81","id":"NOR12140652","since":"1997-09-01"} -->
-
-**Ausbildungs- und Prüfungsverordnung**
-§ 81. Der Bundesminister für Arbeit, Gesundheit und Soziales hat durch Verordnung nähere Bestimmungen die speziellen Grundausbildungen, insbesondere über
-- 1. den Lehrbetrieb, den Lehrplan, den Mindestumfang des theoretischen und praktischen Unterrichts und die fachlichen Voraussetzungen der Leitung und der Lehr- und Fachkräfte und
-- 2. die Art und Durchführung der Prüfungen, die Wertung der Prüfungsergebnisse, die Voraussetzungen, unter denen eine Prüfung wiederholt werden kann, die Anzahl der Wiederholungsmöglichkeiten und über die Form und den Inhalt des auszustellenden Zeugnisses
-festzulegen.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40185041","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
