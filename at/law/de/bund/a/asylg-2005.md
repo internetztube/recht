@@ -847,7 +847,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 <!-- {"label":"§ 70","id":"NOR40205463","since":"2018-01-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Gebühren**
-§ 70. Die in Verfahren nach diesem Bundesgesetz erforderlichen Eingaben, Vollmachtsurkunden, Niederschriften, Zeugnisse und ausländischen Personenstandsurkunden sowie die Verlängerung von Aufenthaltsberechtigungen sind von den Gebühren befreit. Weiters sind für Amtshandlungen auf Grund oder unmittelbar für Zwecke dieses Bundesgesetzes Verwaltungsabgaben des Bundes sowie Barauslagen nicht zu entrichten.
+§ 70. Die in Verfahren nach diesem Bundesgesetz erforderlichen Eingaben, Vollmachtsurkunden, Niederschriften, Zeugnisse und ausländischen Personenstandsurkunden sowie die Verlängerung von Aufenthaltsberechtigungen sind von den Gebühren befreit. Weiters sind für Amtshandlungen auf Grund oder unmittelbar für Zwecke dieses Bundesgesetzes Verwaltungsabgaben des Bundes sowie Barauslagen nicht zu entrichten. Die Befreiung von Gebühren, Verwaltungsabgaben und Barauslagen gilt auch im Beschwerdeverfahren vor dem Bundesverwaltungsgericht.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40067773","since":"2006-01-01"} -->
