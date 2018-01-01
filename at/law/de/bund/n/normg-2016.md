@@ -50,7 +50,7 @@ language_status: "official"
 (7) Die Befugnis gemäß Abs. 1 kann nur erteilt werden, wenn der Verein in seinem Antrag unwiderruflich erklärt, bei Beendigung seiner Befugnis alle seine Rechte an nationalen Normen und an der Datenbank gemäß § 8 Abs. 3 bis 5 gegen Ersatz der durch die Übertragung entstehenden Kosten auf die nachfolgende Normungsorganisation zu übertragen. Sofern zum Zeitpunkt der Beendigung der Befugnis oder der Auflösung des Vereins noch keine nachfolgende Normungsorganisation designiert ist, sind diese Rechte an den Bundesminister für Wissenschaft, Forschung und Wirtschaft zu übertragen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40177390","since":"2016-04-01"} -->
+<!-- {"label":"§ 4","id":"NOR40177323","since":"2018-01-01"} -->
 
 **Aufgaben und Pflichten der Normungsorganisation**
 § 4. (1) Die Normungsorganisation hat folgende Aufgaben und Pflichten zur Schaffung von nationalen Normen und zur Teilnahme und Mitwirkung auf europäischer und internationaler Ebene im Rahmen der Mitgliedschaft bei CEN und ISO wahrzunehmen:
@@ -108,7 +108,7 @@ language_status: "official"
 (2) Der Entwurf und das verabschiedete Arbeitsprogramm sind auf der Homepage der Normungsorganisation kostenfrei zugänglich zu machen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40177391","since":"2016-04-01"} -->
+<!-- {"label":"§ 8","id":"NOR40177327","since":"2018-01-01"} -->
 
 **Zugang zu Normen und deren Veröffentlichung**
 § 8. (1) Sofern der Normungsorganisation, unbeschadet des § 9, an nationalen Normen Urheberrechte zustehen, richtet sich deren Umfang nach den Bestimmungen des Urheberrechtsgesetzes, BGBl. Nr. 111/1936.
@@ -147,6 +147,74 @@ angeführt sind.
 - 2. die Normungsorganisation ihre Mitgliedschaft bei CEN oder ISO verliert;
 - 3. die Normungsorganisation den mit der Befugnis verbundenen Aufgaben und Pflichten entgegen einer Anordnung (§ 10 Abs. 2 Z 1) innerhalb angemessener Frist nicht nachgekommen ist.
 (2) Der Widerruf der Befugnis erfolgt mit Bescheid und ist auf der Homepage des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft zu veröffentlichen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40177331","since":"2018-01-01"} -->
+
+**Schlichtungsstelle**
+§ 12. (1) Die Normungsorganisation hat eine Schlichtungsstelle einzurichten, die auf Antrag angerufen werden kann.
+(2) Der Schlichtungsstelle obliegt es, Entscheidungen der Normungsorganisation in folgenden Angelegenheiten zu überprüfen:
+- 1. Ablehnung oder Aufnahme eines Normungsantrags;
+- 2. Ablehnung der Aufnahme eines Teilnehmenden;
+- 3. Ablehnung der Berücksichtigung einer Stellungnahme;
+- 4. Enthebung eines Teilnehmenden oder eines Vorsitzenden eines Komitees;
+- 5. Gründung oder Auflösung eines Komitees auf Antrag interessierter Kreise;
+- 6. Ausgewogenheit der Zusammensetzung eines Komitees.
+(3) Die Anträge sind bei der Schlichtungsstelle der Normungsorganisation schriftlich einzubringen. Der Antrag hat ein bestimmtes Begehren zu enthalten und die Gründe darzulegen, aufgrund derer der Antragsteller seine Interessen in Angelegenheiten gemäß Abs. 2 Z 1 bis 6 als beeinträchtigt erachtet. Der Vorsitzende der Schlichtungsstelle kann einem Antrag im Einzelfall aufschiebende Wirkung gewähren, wenn mit der unmittelbaren Umsetzung der gemäß Abs. 2 Z 1 bis 6 getroffenen Entscheidungen durch die Normungsorganisation ein schwerer und nicht wieder gut zu machender Schaden oder sonstige nachteilige Folgen verbunden wären.
+(4) Die Schlichtungsstelle hat nach Möglichkeit eine gütliche Einigung herbeizuführen und entscheidet durch Beschlüsse, die zu begründen sind.
+(5) Eine Ausfertigung des Beschlusses der Schlichtungsstelle ist dem Antragsteller zu übermitteln und eine weitere ist der Aufsichtsbehörde zur Kenntnis zu bringen.
+(6) Gegen den Beschluss der Schlichtungsstelle ist kein Rechtsmittel zulässig.
+(7) Die Normungsorganisation hat für die Schlichtungsstelle eine Verfahrensordnung festzulegen, die der Genehmigung der Aufsichtsbehörde bedarf.
+(8) Die Verfahrensordnung ist auf der Homepage der Normungsorganisation zu veröffentlichen.
+(9) Die Bestimmungen der Streitschlichtung im Sinne des § 8 des Vereinsgesetzes 2002, BGBl. I Nr. 66/2002, bleiben hiervon unberührt.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40177332","since":"2018-01-01"} -->
+
+§ 13. (1) Die Schlichtungsstelle besteht aus 7 Mitgliedern (einem Vorsitzenden, einem Stellvertreter und fünf Beisitzern). Sie fällt ihre Beschlüsse in Dreiersenaten bestehend aus dem Vorsitzenden (im Falle seiner Verhinderung seinem Stellvertreter) und zwei Beisitzern. Der Vorsitzende und der Antragsteller haben jeweils einen Beisitzer namhaft zu machen.
+(2) Der Vorsitzende und der Stellvertreter werden vom Bundesminister für Wissenschaft, Forschung und Wirtschaft bestellt. Für die Beisitzenden erstellt die Normungsorganisation eine Liste von Personen, die nach Prüfung und Einholung einer Stellungnahme des Normungsbeirates sowie nach Zustimmung der Aufsichtsbehörde von der Normungsorganisation bestellt werden. Die Funktionsperiode der Mitglieder der Schlichtungsstelle beträgt drei Jahre.
+(3) Die Bestellung bedarf der Zustimmung des zu Bestellenden. Die Funktionsausübung erfolgt ehrenamtlich.
+(4) Die Mitglieder der Schlichtungsstelle haben die ihnen übertragene Aufgabe unparteiisch wahrzunehmen. Die Mitglieder der Schlichtungsstelle haben sich der Ausübung zu enthalten, wenn Gründe der in § 7 AVG angeführten Art vorliegen. Das Vorliegen der Gründe ist der Normungsorganisation unverzüglich mitzuteilen.
+(5) Die Mitglieder der Schlichtungsstelle müssen über rechtliche und wirtschaftliche Kenntnisse des Normenwesens verfügen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40177333","since":"2018-01-01"} -->
+
+**Normungsbeirat**
+§ 14. (1) Im Bundesministerium für Wissenschaft, Forschung und Wirtschaft ist ein Normungsbeirat einzurichten.
+(2) Aufgabe des Normungsbeirates ist es, die Normungsorganisation, die österreichische Bundesregierung und die Bundesländer in allen Angelegenheiten des Normenwesens zu beraten und zu unterstützen.
+(3) Die Aufgaben umfassen insbesondere folgende Belange:
+- 1. Beratung in sämtlichen Bereichen des Normenwesens, insbesondere dahingehend als der Normungsbeirat strategische Prioritäten der Normung aufzeigt und Empfehlungen für die Weiterentwicklung des österreichischen Normungssystems abgibt;
+- 2. Abgabe von Stellungnahmen zu dem von der Normungsorganisation jährlich vorzulegenden Arbeitsprogramm sowie zu nachträglich eingebrachten Normungsvorhaben gemäß § 7 Abs.1;
+- 3. regelmäßige Evaluierung der österreichischen Normungsstrategie im Hinblick auf aktuelle nationale und internationale Anforderungen sowie deren Berücksichtigung durch die Normungsorganisation;
+- 4. Beratung des Bundesministers für Wissenschaft, Forschung und Wirtschaft in aufsichtsrechtlichen Belangen im Bedarfsfall nach Aufforderung;
+- 5. Monitoring der Tätigkeiten der Normungsorganisation, insbesondere auf Grundlage des vorzulegenden Tätigkeitsberichtes gemäß § 4 Abs. 5;
+- 6. Koordinierung der öffentlichen Interessen.
+(4) Dem Normungsbeirat gehören folgende Mitglieder an:
+- 1. ein Vertreter des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft, der den Vorsitz führt;
+- 2. drei Mitglieder auf Vorschlag der Bundesregierung, davon je ein Vertreter aus dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz, dem Bundesministerium für Gesundheit und dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
+- 3. drei Mitglieder auf Vorschlag der Landeshauptleute;
+- 4. ein Mitglied auf Vorschlag der Wirtschaftskammer Österreich;
+- 5. ein Mitglied auf Vorschlag der Bundesarbeitskammer;
+- 6. ein Mitglied auf Vorschlag des Österreichischen Gewerkschaftsbundes;
+- 7. ein Mitglied auf Vorschlag des Österreichischen Städtebundes;
+- 8. ein Mitglied auf Vorschlag des Österreichischen Gemeindebundes;
+- 9. ein Mitglied auf Vorschlag der Normungsorganisation;
+- 10. ein Mitglied auf Vorschlag des Österreichischen Verbandes für Elektrotechnik;
+- 11. je ein Mitglied einer repräsentativen Behindertenorganisation und einer repräsentativen Verbraucherschutzorganisation jeweils auf Vorschlag des Bundesministers für Arbeit, Soziales und Konsumentenschutz;
+- 12. ein Mitglied aus dem Bereich der Universitäten auf Vorschlag des Bundesministers für Wissenschaft, Forschung und Wirtschaft;
+- 13. ein Mitglied auf Vorschlag der Vereinigung der Österreichischen Industrie;
+- 14. ein Mitglied auf Vorschlag der Bundeskammer der Architekten und Ingenieurkonsulenten;
+- 15. ein Mitglied auf Vorschlag der österreichischen Allgemeinen Unfallversicherungsanstalt (AUVA);
+- 16. ein Mitglied auf Vorschlag der Präsidentenkonferenz der Landwirtschaftskammern Österreichs;
+- 17. je ein Mitglied auf Vorschlag der im Hauptausschuss des Nationalrates vertretenen Parteien.
+(5) Bei Bedarf kann der Normungsbeirat weitere Fachexperten oder Fachexpertinnen beiziehen.
+(6) Zur Wahrnehmung seiner Aufgaben gemäß Abs. 3 Z 3 und Z 5 hat die Normungsorganisation dem Normungsbeirat auf dessen Verlangen innerhalb angemessener Frist alle Anfragen schriftlich zu beantworten und alle erforderlichen Auskünfte zu erteilen.
+(7) Für jedes Mitglied des Normungsbeirates ist ein Ersatzmitglied zu bestellen.
+(8) Die Mitglieder (Ersatzmitglieder) des Normungsbeirates werden vom Bundesminister für Wissenschaft, Forschung und Wirtschaft bestellt.
+(9) Die Mitglieder (Ersatzmitglieder) des Normungsbeirates üben ihre Funktion ehrenamtlich aus. Die Funktionsperiode des Normungsbeirates beträgt fünf Jahre; die Wiederbestellung ist zulässig.
+(10) Der Normungsbeirat hat seine Geschäftsordnung mit einfacher Mehrheit zu beschließen. Die Geschäftsordnung hat nähere Bestimmungen, insbesondere über Ablauf, Vertretung und Beschlussfassung zu enthalten. Die Geschäftsordnung hat in Belangen gemäß Abs. 3 Z 4 und Z 5 vorzusehen, dass der Normungsorganisation kein Stimmrecht, aber ein Anhörungsrecht zukommt.
+(11) Die Geschäftsordnung bedarf der Zustimmung des Bundesministers für Wissenschaft, Forschung und Wirtschaft.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40177334","since":"2016-04-01"} -->
