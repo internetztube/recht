@@ -13,12 +13,12 @@ language_status: "official"
 # Innovationsstiftung-Bildung-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40190535","since":"2017-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40201588","since":"2018-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Gegenstand**
-§ 1. (1) Zur Förderung von Innovation im Bildungsbereich wird eine Stiftung mit dem Namen „Innovationsstiftung für Bildung“ (nachfolgend: Stiftung) mit Sitz in Wien und einem Vermögen von 50 Millionen Euro errichtet.
+§ 1. (1) Zur Förderung von Innovation im Bildungsbereich wird eine Stiftung mit dem Namen „Innovationsstiftung für Bildung“ (nachfolgend: Stiftung) mit Sitz in Wien errichtet. Das seitens des Bundes bereitgestellte Vermögen der Stiftung beträgt maximal 50 Millionen Euro.
 (2) Die Stiftung hat eigene Rechtspersönlichkeit und entsteht mit Inkrafttreten dieses Bundesgesetzes. Sie ist insbesondere berechtigt, ihrem Namen oder der Abkürzung ihres Namens (einschließlich Logo) das Bundeswappen beizusetzen.
 (3) Sofern in der Folge nicht anderes bestimmt wird, sind auf die Stiftung § 2 Abs. 1 zweiter Satz, § 5 Abs. 2 bis 5, § 17 Abs. 1 zweiter Satz, Abs. 2 und 3, § 19 Abs. 5 und 6, § 20, § 21 Abs. 9 Z 1 bis 3, 5, 6, 9, 10 und 13 sowie § 27 Abs. 7 des Bundes-Stiftungs- und Fondsgesetzes 2015 (BStFG 2015), BGBl. I Nr. 160/2015, mit den folgenden Maßgaben anzuwenden:
 - 1. Hinsichtlich des § 2 Abs. 1 zweiter Satz, des § 5 Abs. 2 bis 4, des § 17 Abs. 2 zweiter Satz, des § 20 Abs. 2 und 3 sowie des § 21 Abs. 9 Z 2 BStFG 2015 treten an die Stelle der Gründungs- bzw. Stiftungserklärung bzw. Satzung der Stiftung die Bestimmungen dieses Bundesgesetzes.
@@ -46,7 +46,7 @@ für jedes Mitglied eines Organs der Stiftung dem Stiftungs- und Fondsregister z
 ein besonderer Stellenwert einzuräumen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40190537","since":"2017-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40201589","since":"2018-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Zielerreichung**
 § 3. (1) Zur Erreichung des Stiftungszweckes hat die Stiftung insbesondere
@@ -60,15 +60,17 @@ ein besonderer Stellenwert einzuräumen.
   - a) Bildung und Forschung,
   - b) Wirtschaft und Bildung,
   - c) Erschließung des Bildungsmarktes sowie
-  - d) Integrierende Entwicklungsprojekte im Bereich „Forschung – Bildung – Innovation“ sowie
-- 3. Bewusstseinsbildung.
+  - d) Integrierende Entwicklungsprojekte im Bereich „Forschung – Bildung – Innovation“,
+- 3. Bewusstseinsbildung,
+- 4. Pilotprojekte zur Förderung der Zusammenarbeit zwischen Einrichtungen gemäß Abs. 3 sowie
+- 5. Vergabe von Stipendien zur Anhebung des Bildungsniveaus und der Innovationskompetenz in Österreich.
 (3) Förderungen dürfen ausschließlich beantragt werden von
 - 1. Forschungseinrichtungen,
 - 2. öffentlichen Schulen oder privaten Schulen mit Öffentlichkeitsrecht, elementarpädagogischen Einrichtungen, jeweils im Einvernehmen mit ihrem Erhalter, außerschulischen Bildungseinrichtungen und gemeinnützigen Institutionen der Erwachsenenbildung,
 - 3. Unternehmen sowie
 - 4. gemeinnützigen Einrichtungen,
 wobei Anträge nur zulässig sind, wenn Schulen, elementarpädagogische Einrichtungen, außerschulische Bildungseinrichtungen oder gemeinnützige Institutionen der Erwachsenenbildung (Z 2) beteiligt sind und im Falle der Beteiligung von außerschulischen Bildungseinrichtungen sichergestellt ist, dass diese im Rahmen des beantragten Projektes auch in der Lehre tätig werden.
-(4) Die Aktionslinien sind durch Dreijahresprogramme und darauf basierende Ausschreibungen zu operationalisieren. Ausschreibungen haben insbesondere zur Einhaltung der Kriterien gemäß Abs. 5 und der wettbewerbsrechtlichen Regeln der Europäischen Union die näheren Bestimmungen, unter denen Förderungen gewährt werden können, wie insbesondere
+(4) Die Aktionslinien gemäß Abs. 2 Z 1 bis 3 sind gegebenenfalls durch Dreijahresprogramme und darauf basierende Ausschreibungen zu operationalisieren. Ausschreibungen haben insbesondere zur Einhaltung der Kriterien gemäß Abs. 5 und der wettbewerbsrechtlichen Regeln der Europäischen Union die näheren Bestimmungen, unter denen Förderungen gewährt werden können, wie insbesondere
 - 1. den Gegenstand der Förderungen,
 - 2. die förderbaren Kosten,
 - 3. die persönlichen und sachlichen Voraussetzungen für das Erlangen der Förderungen,
@@ -89,17 +91,14 @@ zu enthalten und sind im Internet zu veröffentlichen.
 - 8. Nachhaltigkeitsorientierung,
 - 9. Chancengerechtigkeit und soziale Durchlässigkeit sowie
 - 10. Ausmaß der Vernetzung.
-(6) Doppelförderungen sind zu vermeiden, wobei die Förderung von Projekten, die inhaltlich auf bestehenden Projekten aufbauen oder diese ergänzen, jedenfalls zulässig ist.
+(6) Doppelförderungen sind zu vermeiden, wobei die Förderung von Projekten, die inhaltlich auf bestehenden Projekten aufbauen, diese abändern, ergänzen oder erweitern, jedenfalls zulässig ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40190538","since":"2017-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40201590","since":"2018-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Stiftungsvermögen und Fördermittelaufbringung**
-§ 4. (1) Das Vermögen gemäß § 1 Abs. 1 ist aus den von der Bundesministerin oder dem Bundesminister für Finanzen zur Verfügung gestellten Mitteln zu bilden.
-(2) Zusätzlich zu den in Abs. 1 vorgesehenen Mitteln kann die Stiftung mit
-- 1. Zuwendungen Privater oder
-- 2. Zuwendungen öffentlicher Stellen
-dotiert werden.
+§ 4. (1) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat der Stiftung jährlich einen Betrag von mindestens 2 Millionen Euro zur Verfügung zu stellen.
+(2) Zusätzlich zu den in Abs. 1 vorgesehenen Mitteln darf die Stiftung mit Zuwendungen Dritter dotiert werden.
 (3) Die Vermögensanlage hat in einer dem § 446 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, entsprechenden Art und Weise stattzufinden.
 (4) Als Fördermittel können
 - 1. die Erträgnisse aus dem Vermögen der Stiftung,
@@ -109,7 +108,9 @@ ausgeschüttet werden.
 (5) Zur Erreichung des Stiftungszweckes darf die Stiftung gemeinsam mit Dritten Substiftungen nach den Bestimmungen des BStFG 2015 gründen und mit Vermögen ausstatten, wenn sichergestellt ist, dass das Vermögen jeder einzelnen Substiftung zu mindestens 70 Prozent von den Dritten bereitgestellt wird.
 (6) Auf die Substiftungen gemäß Abs. 5 sind die §§ 2 und 3, § 4 Abs. 2 bis 7, die §§ 5 und 6 sowie § 14 Abs. 1 Z 1, 2, 4 und 5 sowie Abs. 2 mit den folgenden Maßgaben anzuwenden:
 - 1. Substiftungen sind berechtigt, ihrem Namen oder der Abkürzung ihres Namens (einschließlich Logo) das Bundeswappen beizusetzen.
+- 1a. Substiftungen erfüllen den Zweck gemäß § 2 auch durch Förderung einer bestimmten Altersgruppe.
 - 2. Substiftungen haben die im Zeitpunkt ihrer Gründung bestehenden Aktionslinien gemäß § 3 Abs. 2 anzuwenden. Entscheidungen des Stiftungsrates über die Annahme neuer sowie die Aufhebung oder Abänderung bestehender Aktionslinien gemäß § 10 Abs. 10 Z 4, die nach ihrer Gründung getroffen werden, dürfen übernommen werden.
+- 2a. Dem über die Vergabe von Stipendien entscheidenden Organ von Substiftungen, die Stipendien gemäß § 3 Abs. 2 Z 5 vergeben, hat ein Mitglied eines Organs der Stiftung anzugehören.
 - 3. Substiftungen haben die im Zeitpunkt ihrer Gründung bestehenden Kriterien gemäß § 3 Abs. 5 anzuwenden. Entscheidungen des Stiftungsrates über die Annahme neuer sowie die Aufhebung oder Abänderung bestehender Kriterien gemäß § 10 Abs. 10 Z 7, die nach ihrer Gründung getroffen werden, dürfen übernommen werden.
 - 4. Die Anforderungen des Abs. 3 gelten nur für die von der Stiftung bereitgestellten Mittel.
 - 5. Die Verschwiegenheitsverpflichtung des § 6 ist von den Organen der Substiftungen sowie allen sonst für die Substiftungen tätigen Personen einzuhalten.
@@ -171,7 +172,7 @@ ausgeschüttet werden.
 eine angemessene Entschädigung zu leisten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40190543","since":"2017-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40201591","since":"2018-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Stiftungsvorstand**
 § 9. (1) Der Stiftungsvorstand besteht aus der Geschäftsführerin oder dem Geschäftsführer der OeAD-GmbH. Der Stiftungsvorstand unterliegt nur den Weisungen des Stiftungsrates.
@@ -181,10 +182,11 @@ eine angemessene Entschädigung zu leisten.
 besonderer Wert zu legen ist.
 (3) Die Aufgaben des Stiftungsvorstandes sind
 - 1. die Aufgaben des Stiftungsvorstandes nach dem BStFG 2015,
+- 1a. die Unterbreitung von Vorschlägen ob bzw. in welchem Umfang Aktionslinien gemäß § 3 Abs. 4 zu operationalisieren sind,
 - 2. die Entgegennahme von Absichtserklärungen zur Gründung von Substiftungen gemäß § 4 Abs. 5 sowie Betreuung der Angelegenheiten von Substiftungen gemäß § 4 Abs. 5 entsprechend den Beschlüssen des Stiftungsrates gemäß § 10 Abs. 10 Z 8,
 - 3. die Einberufung des Innovationsdialoges für Bildung gemäß § 14 Abs. 1 Z 3,
 - 4. die Veröffentlichung
-  - a) der Aktionslinien gemäß § 3 Abs. 2 und § 10 Abs. 10 Z 4 sowie der darauf basierenden Dreijahresprogramme und Ausschreibungen,
+  - a) der Aktionslinien gemäß § 3 Abs. 2 und § 10 Abs. 10 Z 4 sowie von darauf basierenden Dreijahresprogrammen und Ausschreibungen,
   - b) der Förderkriterien gemäß § 3 Abs. 5 und § 10 Abs. 10 Z 7,
   - c) der Landkarte der Bildungsinnovationen gemäß § 15,
   - d) der Liste von Einrichtungen und Unternehmen, die mit Gütesiegeln für Bildungsinnovationen gemäß § 16 ausgezeichnet wurden und der Veröffentlichung nicht widersprochen haben,
@@ -208,7 +210,7 @@ besonderer Wert zu legen ist.
 (4) Dem Stiftungsvorstand gebührt eine angemessene Aufwandsentschädigung, deren Höhe unter Berücksichtigung des regelmäßig zu erwartenden Arbeitsanfalls vom Aufsichtsorgan gemäß § 13 Abs. 4 Z 3 lit. e im Ausmaß von bis zu acht 630stel des Jahresbezuges pro Kalendermonat festzusetzen ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40190544","since":"2017-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40201592","since":"2018-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Stiftungsrat**
 § 10. (1) Der Stiftungsrat besteht aus sechs Mitgliedern, wobei
@@ -247,12 +249,17 @@ wobei die erste Vorsitzführung einem Mitglied gemäß Z 1 zukommt.
 (8) Die oder der Vorsitzende des Stiftungsrates bzw. im Verhinderungsfall die Stellvertreterin oder der Stellvertreter hat unter Angabe der Tagesordnung mindestens einmal in jedem Kalendervierteljahr sowie bei wichtigem Anlass unverzüglich eine Sitzung des Stiftungsrates einzuberufen. Die Sitzung muss binnen zwei Wochen nach der Einberufung stattfinden.
 (9) Jedes Mitglied des Stiftungsrates sowie der Stiftungsvorstand können aus wichtigem Anlass die unverzügliche Einberufung einer Sitzung des Stiftungsrates verlangen.
 (10) Die Aufgaben des Stiftungsrates sind
-- 1. die Entscheidung über die Förderung von Anträgen gemäß § 3 Abs. 3,
+- 1. die Entscheidung über
+  - a) die Förderung von Anträgen gemäß § 3 Abs. 3 sowie
+  - b) die Vergabe von Stipendien gemäß § 3 Abs. 2 Z 5 auf Vorschlag des wissenschaftlichen Beirates,
+- 1a. die Beschlussfassung über die Operationalisierung von Aktionslinien gemäß § 3 Abs. 4 auf Vorschlag des Stiftungsvorstandes,
 - 2. die Beschlussfassung über die Landkarte der Bildungsinnovationen gemäß § 15 auf Vorschlag des wissenschaftlichen Beirates,
 - 3. die Entscheidung über die Verleihung von Gütesiegeln für Bildungsinnovationen gemäß § 16 auf Vorschlag des wissenschaftlichen Beirates,
 - 4. die Entscheidung über die Annahme neuer sowie die Aufhebung oder Abänderung bestehender Aktionslinien der Stiftung gemäß § 3 Abs. 2 nach Anhörung des wissenschaftlichen Beirates,
-- 5. die Entscheidung über die vom wissenschaftlichen Beirat ausgearbeiteten Dreijahresprogramme zur Operationalisierung der Aktionslinien gemäß § 3 Abs. 4,
-- 6. die Entscheidung über die Ausschreibungen im Rahmen der Aktionslinien und Dreijahresprogramme gemäß § 3 Abs. 4 sowie der jeweils zuständigen Agenturen gemäß § 14 Abs. 1 Z 1 lit. a bis d nach Kenntnisnahme der Empfehlungen des wissenschaftlichen Beirates,
+- 5. die Entscheidung über die vom wissenschaftlichen Beirat ausgearbeiteten Dreijahresprogramme zur Operationalisierung von Aktionslinien gemäß § 3 Abs. 4,
+- 6. die Entscheidung über
+  - a) die Ausschreibungen im Rahmen von Aktionslinien und Dreijahresprogrammen gemäß § 3 Abs. 4 sowie
+  - b) die jeweils zuständigen Agenturen gemäß § 14 Abs. 1 Z 1 lit. a bis d nach Kenntnisnahme der Empfehlungen des wissenschaftlichen Beirates,
 - 7. die Entscheidung über die Aufnahme neuer sowie die Aufhebung oder Abänderung bestehender Kriterien gemäß § 3 Abs. 5 nach Anhörung des wissenschaftlichen Beirates,
 - 8. die Entscheidung in Angelegenheiten von Substiftungen gemäß § 4 Abs. 5 nach Anhörung des wissenschaftlichen Beirates und Zustimmung des Aufsichtsorganes sowie
 - 9. die Beschlussfassung über den Bericht des Stiftungsvorstandes gemäß § 9 Abs. 3 Z 8.
@@ -262,7 +269,7 @@ wobei die erste Vorsitzführung einem Mitglied gemäß Z 1 zukommt.
 (14) Über die Sitzungen des Stiftungsrates ist ein Protokoll zu führen, das den Mitgliedern des Stiftungsrates zu übermitteln ist. Das Protokoll ist von der oder dem Vorsitzführenden zu unterzeichnen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40190545","since":"2017-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40201593","since":"2018-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Wissenschaftlicher Beirat**
 § 11. (1) Der wissenschaftliche Beirat besteht aus zehn Expertinnen und Experten, die einen Beitrag zur Erreichung des Stiftungszweckes (§ 2) leisten können, wobei jeweils fünf Expertinnen und Experten von
@@ -277,12 +284,13 @@ für die Dauer von fünf Jahren zu bestellen sind. Wiederbestellungen sind zulä
 (3) Bei der Bestellung gemäß Abs. 1 ist darauf Bedacht zu nehmen, dass mindestens die Hälfte der bestellten Expertinnen und Experten über internationale Erfahrung verfügt.
 (4) Die Aufgabe des wissenschaftlichen Beirates sind
 - 1. die Unterbreitung von Vorschlägen
-  - a) zur Aufnahme in die Landkarte der Bildungsinnovationen gemäß § 15 sowie
-  - b) zur Verleihung von Gütesiegeln für Bildungsinnovationen gemäß § 16,
+  - a) zur Vergabe von Stipendien gemäß § 3 Abs. 2 Z 5 sowie
+  - b) zur Aufnahme in die Landkarte der Bildungsinnovationen gemäß § 15 sowie
+  - c) zur Verleihung von Gütesiegeln für Bildungsinnovationen gemäß § 16,
 - 2. die Abgabe von Empfehlungen
   - a) zu den strategischen Entscheidungen des Stiftungsrates gemäß § 10 Abs. 10 Z 4 und 7 sowie
-  - b) zur Operationalisierung der Aktionslinien und Dreijahresprogramme durch Ausschreibungen gemäß § 10 Abs. 10 Z 6,
-- 3. die Ausarbeitung von Dreijahresprogrammen zur Operationalisierung der Aktionslinien gemäß § 3 Abs. 4 sowie
+  - b) zur Operationalisierung von Aktionslinien und Dreijahresprogrammen durch Ausschreibungen gemäß § 10 Abs. 10 Z 6,
+- 3. die Ausarbeitung von Dreijahresprogrammen zur Operationalisierung von Aktionslinien gemäß § 3 Abs. 4 sowie
 - 4. die Stellungnahme
   - a) in Angelegenheiten von Substiftungen gemäß § 4 Abs. 5,
   - b) zu den Ausschreibungsvorschlägen der Agenturen und Substiftungen gemäß § 14 Abs. 1 Z 1 sowie
