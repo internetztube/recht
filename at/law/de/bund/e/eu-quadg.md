@@ -36,10 +36,10 @@ language_status: "official"
 (2) Im Übrigen gelten die in den unmittelbar anwendbaren, den Geltungsbereich dieses Gesetzes betreffenden, Rechtsakten der Europäischen Union angeführten Definitionen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40175757","since":"2016-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40193559","since":"2018-01-01","amended_by":"BGBl. I Nr. 78/2017"} -->
 
 **Kontrollsystem**
-§ 3. (1) Der Landeshauptmann ist die für die amtlichen Kontrollen zuständige Behörde gemäß Art. 4 Abs.1 der Verordnung (EG) Nr. 882/2004.
+§ 3. (1) Der Landeshauptmann ist, sofern in den folgenden Absätzen nicht anderes geregelt ist, die für die amtlichen Kontrollen zuständige Behörde gemäß Art. 4 Abs. 1 der Verordnung (EG) Nr. 882/2004.
 (2) Die Kontrolle der Einhaltung der
 - 1. Produktspezifikation gemäß Art. 36 Abs. 3 lit. a der Verordnung (EU) Nr. 1151/2012,
 - 2. technischen Unterlage gemäß Art. 22 der Verordnung (EG) Nr. 110/2008,
@@ -48,9 +48,10 @@ und der damit in Zusammenhang stehenden Bestimmungen dieses Bundesgesetzes sowie
 (3) Die Kontrollstellen unterliegen der Aufsicht durch den Landeshauptmann und sind an dessen Weisungen und Anordnungen gebunden. Die Kontrollstelle hat dem Landeshauptmann unaufgefordert den von der Akkreditierungsstelle aktuell ausgestellten Bescheid und die jeweils aktuellen Begutachtungsberichte über die regelmäßige Evaluierung vor Ort, die Überwachung und die mehrjährige Wiederbewertung ihrer Tätigkeiten durch die Akkreditierungsstelle gemäß Bundesgesetz über die Akkreditierung von Konformitätsbewertungsstellen (Akkreditierungsgesetz 2012 – AkkG 2012), BGBl. I Nr. 28/2012, vorzulegen. Der Landeshauptmann hat die erforderlichen Weisungen und Anordnungen zu erteilen, um eine vorschriftsgemäße Ausübung der Kontrollaufgaben sicherzustellen.
 (4) Der Landeshauptmann hat die Tätigkeit der Kontrollstellen gemäß Art. 5 Abs. 3 der Verordnung (EG) Nr. 882/2004 zu überprüfen. Über jeden Prüfvorgang ist ein Bericht zu erstellen. Sachverständige anderer Behörden können die Aufsichtsorgane des Landeshauptmannes bei Überprüfungen begleiten.
 (5) Futtermittel, Düngemittel, Pflanzenschutzmittel, Saat- und Pflanzgut sowie Wein, die als „biologisch/ökologisch“ bezeichnet werden oder einen Hinweis auf ihre Eignung für die biologische Produktion gemäß Verordnung (EG) Nr. 834/2007 enthalten oder im geschäftlichen Verkehr auf diese Weise beworben oder Dritten überlassen werden, haben den allgemeinen gesetzlichen Anforderungen zu entsprechen. Die Beurteilung der Verkehrsfähigkeit obliegt den zuständigen Bundesbehörden nach den einschlägigen Bundesgesetzen.
+(6) Die Kontrolle von Sendungen bei der Einfuhr von Erzeugnissen aus biologischer Produktion aus Drittstaaten ist durch von der Bundesministerin für Gesundheit und Frauen bestellte Organe gemäß § 47 Abs. 3 LMSVG durchzuführen. Mit der Kontrolle von Sendungen können weitere Stellen beauftragt werden. Beauftragungen sind vom Bundesministerium für Gesundheit und Frauen in geeigneter Weise auf seiner Homepage zu veröffentlichen. Beauftragte Stellen unterliegen der Aufsicht durch die Organe gemäß § 47 Abs. 3 LMSVG und sind an deren Weisungen und Anordnungen gebunden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40175758","since":"2016-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40193560","since":"2018-01-01","amended_by":"BGBl. I Nr. 78/2017"} -->
 
 **Zulassung von Kontrollstellen**
 § 4. (1) Die Zulassung als Kontrollstelle hat nach deren schriftlichen Antrag an den Landeshauptmann durch diesen mit Bescheid zu erfolgen, sofern die folgenden Voraussetzungen erfüllt sind und die Aufgabenwahrnehmung nicht mit der Durchführung von Verwaltungsverfahren verbunden ist:
@@ -63,7 +64,7 @@ und der damit in Zusammenhang stehenden Bestimmungen dieses Bundesgesetzes sowie
 Die Zulassung wird für das gesamte Bundesgebiet erteilt.
 (2) Bei geschützten Ursprungsbezeichnungen und geschützten geografischen Angaben gemäß Verordnung (EU) Nr. 1151/2012 ist dem Antrag eine von einer Vereinigung ausgestellte Absichtserklärung über die Zusammenarbeit mit der Vereinigung vorzulegen. Sofern die in der Spezifikation genannte antragstellende Vereinigung oder ihre Rechtsnachfolgerin die in § 15 genannten Anforderungen erfüllt, gilt nur diese als Vereinigung im Sinne dieses Absatzes. Die Zulassung von mehr als einer Kontrollstelle darf nur erfolgen, wenn die Kontrollstellen nach einem einheitlichen Kontrollprogramm vorgehen.
 (3) Im Falle einer Kontrollstelle mit Sitz in einem anderen Mitgliedstaat der EU oder Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder in der Schweizerischen Eidgenossenschaft hat die Kontrollstelle einen Zustellungsbevollmächtigten gemäß § 9 des Zustellgesetzes, BGBl. I Nr. 200/1982, zu benennen. Im Falle des Abs. 1 Z 1 ist die Zulassung als Kontrollstelle für die biologische Produktion im Sitzstaat nachzuweisen.
-(4) Eine Kontrollstelle, die nicht als Zertifizierungsstelle für Produkte gemäß AkkG 2012 akkreditiert ist, kann abweichend von Abs. 1 vorläufig befristet oder unter Ausspruch von Bedingungen oder Auflagen zugelassen werden, sofern die Akkreditierung bereits beantragt wurde.
+(4) Eine Kontrollstelle, die nicht als Zertifizierungsstelle für Produkte gemäß AkkG 2012 akkreditiert ist, kann abweichend von Abs. 1 vorläufig befristet oder unter Ausspruch von Bedingungen oder Auflagen zugelassen werden, sofern die Akkreditierung bereits beantragt wurde. Eine Kontrollstelle, die einen Zulassungsantrag in Verbindung mit einem Erzeugnis stellt, das noch nicht im Register gemäß Art. 11 oder 22 der Verordnung (EU) Nr. 1151/2012 oder in Anhang III der Verordnung (EG) Nr. 110/2008 eingetragen ist, kann abweichend von Abs. 1 aufschiebend bedingt und unter Ausspruch von Auflagen zugelassen werden, sofern der Antrag auf Eintragung des Namens gemäß Art. 49 der Verordnung (EU) Nr. 1151/2012 der Europäischen Kommission bereits vorgelegt wurde.
 (5) Auf dem Gebiet der biologischen Produktion kann die Zulassung auf Teilgebiete des Anwendungsbereichs gemäß Art. 1 der Verordnung (EG) Nr. 834/2007 eingeschränkt werden.
 (6) In Bezug auf die Verordnung (EU) Nr. 1151/2012 ist der Landeshauptmann des Bundeslandes zuständige Behörde, in dem die Vereinigung, die einen Eintragungsantrag gestellt hat, ihren Sitz hat.
 (7) Die Zulassung gemäß Abs. 1 ist in folgenden Fällen vom Landeshauptmann zu widerrufen oder einzuschränken:
@@ -75,7 +76,7 @@ Die Zulassung wird für das gesamte Bundesgebiet erteilt.
 (9) Der Landeshauptmann hat das Bundesministerium für Gesundheit über Bescheide gemäß Abs. 1 und 7 zu informieren. Das Bundesministerium für Gesundheit veröffentlicht die Kontrollstellen auf seiner Homepage.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40175759","since":"2016-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40193561","since":"2018-01-01","amended_by":"BGBl. I Nr. 78/2017"} -->
 
 **Koordinierung der amtlichen Kontrolle**
 § 5. (1) Die Kontrolle hat in Übereinstimmung mit der Verordnung (EG) Nr. 882/2004 unter Berücksichtigung der fachspezifischen Kontrollvorschriften sowie entsprechend dem Stand der Wissenschaft und Technologie zu erfolgen.
@@ -83,9 +84,9 @@ Die Zulassung wird für das gesamte Bundesgebiet erteilt.
 - 1. die Ausarbeitung und Genehmigung von Richtlinien und Handbüchern,
 - 2. die Ausarbeitung und Genehmigung von Kontrollplänen als Teil des mehrjährigen integrierten Kontrollplanes gemäß § 30 LMSVG für die Durchführung der amtlichen Kontrolle,
 - 3. die Abstimmung der Behörden bei der Zulassung von Kontrollstellen,
-- 4. die Klärung von Auslegungsfragen im Zusammenhang mit der Kontrolle sowie
-- 5. der Informationsaustausch über den Vollzug der laufenden Kontrollen, sowie
-- 6. die Ausarbeitung und Genehmigung von Maßnahmenkatalogen in Bezug auf Vorschriften gemäß § 1 sowie bei Verdacht einer offensichtlichen oder groben Übertretung von lebensmittel-, tierschutz-, futtermittel-, wein-, pflanzenschutzmittel-, düngemittel- oder saatgutrechtlichen Vorschriften.
+- 4. die Klärung von Auslegungsfragen im Zusammenhang mit der Kontrolle,
+- 5. der Informationsaustausch über den Vollzug der laufenden Kontrollen,
+- 6. die Ausarbeitung und Genehmigung von Maßnahmenkatalogen in Bezug auf Vorschriften gemäß § 1 sowie bei Verdacht einer offensichtlichen, groben Übertretung von lebensmittel-, tierschutz-, futtermittel-, wein-, pflanzenschutzmittel-, düngemittel- oder saatgutrechtlichen Vorschriften.
 Richtlinien, Handbücher, Kontrollpläne und Maßnahmenkataloge sind vom Bundesministerium für Gesundheit auf seiner Homepage zu veröffentlichen, soweit es dem Kontrollzweck nicht entgegensteht.
 (3) Dem Kontrollausschuss haben als Mitglieder
 - 1. je eine Vertreterin oder ein Vertreter
@@ -101,9 +102,12 @@ anzugehören.
 - 3. der Bundeskellereiinspektion,
 - 4. der Organe gemäß 47 Abs. 3 LMSVG,
 - 5. der Interessensgemeinschaft der Biokontrollstellen Österreichs.
-(5) Für jedes unter Abs. 3 und 4 genannte Mitglied ist ein Ersatzmitglied zu bestellen. Die Unterlassung einer Namhaftmachung hindert nicht die Konstituierung des Kontrollausschusses.
+(4a) Dem Kontrollausschuss gehören für den Bereich der biologischen Produktion, soweit es dem amtlichen Kontrollzweck, insbesondere dem Zweck von Inspektionen, Untersuchungen oder Audits nicht entgegensteht, je eine Vertreterin oder ein Vertreter der folgenden Stellen an:
+- 1. Landwirtschaftskammer Österreich,
+- 2. Bio Austria – Verein zur Förderung des Biologischen Landbaus.
+(5) Für jedes unter Abs. 3, 4 und 4a genannte Mitglied ist ein Ersatzmitglied zu bestellen. Die Unterlassung einer Namhaftmachung hindert nicht die Konstituierung des Kontrollausschusses.
 (6) Die Bundesministerin für Gesundheit bestellt die Vorsitzende oder den Vorsitzenden aus dem Bundesministerium für Gesundheit.
-(7) Alle Mitglieder einschließlich die oder der Vorsitzende und gegebenenfalls deren oder dessen Stellvertreterin oder Stellvertreter haben beschließende Stimme. Eine Stellvertreterin oder ein Stellvertreter hat ein solches Stimmrecht nur bei Verhinderung jenes Mitglieds, welches es zu vertreten befugt ist.
+(7) Über den Verlauf der Verhandlungen der Sitzungen des Kontrollausschusses ist von allen Sitzungsteilnehmern Verschwiegenheit zu wahren. Alle Mitglieder gemäß Abs. 3 und 4 einschließlich die oder der Vorsitzende und gegebenenfalls deren oder dessen Stellvertreterin oder Stellvertreter haben beschließende Stimme. Eine Stellvertreterin oder ein Stellvertreter hat ein solches Stimmrecht nur bei Verhinderung jenes Mitglieds, welches es zu vertreten befugt ist.
 (8) Der Kontrollausschuss kann zur Bearbeitung einzelner Schwerpunkte des Bereichs fallweise Sachverständige beiziehen.
 (9) Der Kontrollausschuss hat sich eine Geschäftsordnung zu geben, die der Genehmigung der Bundesministerin für Gesundheit bedarf.
 (10) Die in der Agentur eingerichtete Geschäftsstelle des Kontrollausschusses dient der Unterstützung des Vorsitzenden und hat folgende Aufgaben:
@@ -114,7 +118,7 @@ anzugehören.
 - 5. Teilnahme an Expertengruppensitzungen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40175760","since":"2016-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40193562","since":"2018-01-01","amended_by":"BGBl. I Nr. 78/2017"} -->
 
 **Durchführung der amtlichen Kontrolle**
 § 6. (1) Die Bundesministerin für Gesundheit hat im Rahmen des mehrjährigen integrierten Kontrollplans gemäß § 30 LMSVG unter dem Gesichtspunkt einer zweckmäßigen und wirksamen Kontrolle jährlich einen nationalen Kontrollplan für die amtliche Kontrolle von Unternehmen und Waren auf Basis von Risikobewertungen und statistischen Daten zu erlassen. Er ist in seinen Grundzügen der Öffentlichkeit zugänglich zu machen.
@@ -124,16 +128,19 @@ anzugehören.
 - 1. die entsprechenden Grundstücke, Gebäude und Transportmittel zu betreten,
 - 2. die erforderlichen Auskünfte zu verlangen und Personen zu befragen,
 - 3. Geschäftsunterlagen auf Schrift- und Datenträgern einzusehen und gegebenenfalls davon Kopien oder Ausdrucke anzufertigen oder anfertigen oder sich elektronisch geben zu lassen,
-- 4. Proben nach den für die Probenahme geltenden einschlägigen Bestimmungen gegen Empfangsbestätigung ohne Entschädigung zu entnehmen und
+- 4. Proben nach den für die jeweilige Warengruppe einschlägigen geltenden Bestimmungen gegen Empfangsbestätigung ohne Entschädigung zu entnehmen und
 - 5. Hilfestellung bei der Durchführung der Untersuchungen und der Kontrolle zu verlangen.
 (5) Die Durchführung einer Kontrolle kann erzwungen werden, wenn deren Duldung verweigert wird. In diesem Fall haben die Organe des öffentlichen Sicherheitsdienstes den Aufsichtsorganen und dem Personal der Kontrollstellen über deren Ersuchen zur Sicherung der Ausübung der Kontrollbefugnisse im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 (6) Die Kontrolle hat während der Geschäfts- oder Betriebszeit stattzufinden, ausgenommen bei Gefahr im Verzug.
 (7) Bei der amtlichen Kontrolle sind die Störung des Geschäftsbetriebes und jedes Aufsehen tunlichst zu vermeiden sowie die jeweiligen Hygienebestimmungen einzuhalten.
-(8) Der Landeshauptmann hat im Falle eines Verstoßes die nach Art des Vertoßes erforderlichen Maßnahmen gemäß Art. 54 der Verordnung (EG) Nr. 882/2004 zu ergreifen.
+(8) Der Landeshauptmann hat im Falle eines Verstoßes die nach Art des Verstoßes erforderlichen Maßnahmen gemäß Art. 54 der Verordnung (EG) Nr. 882/2004 zu ergreifen.
 (9) Sachverständige der Europäischen Kommission und des Bundesministeriums für Gesundheit und Amtsorgane einer zuständigen Behörde eines anderen Mitgliedstaates auf Grund von Art. 36 der Verordnung (EG) Nr. 882/2004 dürfen die Aufsichtsorgane und das Personal der Kontrollstellen bei der Durchführung von Tätigkeiten im Rahmen dieses Bundesgesetzes begleiten. Sachverständige der Europäischen Kommission sind befugt, alle für die amtliche Kontrolle maßgeblichen Nachforschungen anzustellen und dabei insbesondere
 - 1. die entsprechenden Grundstücke, Gebäude und Transportmittel zu betreten,
 - 2. die erforderlichen Auskünfte zu verlangen und Personen zu befragen.
 Organe der Geschäftsstelle des Kontrollausschusses in der Agentur können gleichfalls die Aufsichtsorgane und das Personal der Kontrollstellen begleiten.
+(10) Untersuchungs- und Sachverständigentätigkeiten nach diesem Bundesgesetz obliegen der Agentur, den Untersuchungsanstalten der Länder gemäß § 72 LMSVG und den gemäß § 73 LMSVG autorisierten Personen in sinngemäßer Anwendung des 3. Hauptstückes des LMSVG.
+(11) Die Aufsichtsorgane können bei der Wahrnehmung von Verstößen gegen Vorschriften dieses Bundesgesetzes und der auf Grund dieses Gesetzes erlassenen Verordnungen sowie der im Rahmen dieses Bundesgesetzes zu vollziehenden unmittelbar anwendbaren Rechtsakte der Europäischen Union eine Organstrafverfügung gemäß § 50 Abs. 1 Verwaltungsstrafgesetz 1991 – VStG, BGBl. Nr. 52, in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013, erlassen oder gemäß § 50 Abs. 5a VStG vorgehen. Sie können auch von der Erstattung einer Anzeige absehen, wenn das Verschulden des Beschuldigten geringfügig ist und die Folgen der Übertretung unbedeutend sind. Sie können den Beschuldigten in solchen Fällen in geeigneter Weise auf die Rechtswidrigkeit seines Verhaltens aufmerksam machen.
+(12) Gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte der Länder, die auf der Grundlage von Bescheiden gemäß Abs. 8 erlassenen worden sind, steht dem Landeshauptmann zu, Revision beim Verwaltungsgerichtshof zu erheben.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40175761","since":"2016-01-01"} -->
@@ -145,7 +152,7 @@ Organe der Geschäftsstelle des Kontrollausschusses in der Agentur können gleic
 (4) Kontrollstellen sind bei Kontrollstellenwechsel eines Unternehmers an die verhängten Maßnahmen oder Auflagen der bisher beauftragten Kontrollstellen gebunden, soweit im Einvernehmen mit dem Landeshauptmann nicht anderes festgelegt wird.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40175762","since":"2016-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40193563","since":"2018-01-01","amended_by":"BGBl. I Nr. 78/2017"} -->
 
 **Unternehmerpflichten**
 § 8. (1) Unternehmer gemäß Art. 28 der Verordnung (EG) Nr. 834/2007 und Unternehmer, die geschützte eingetragene Erzeugnisse gemäß den Verordnungen (EG) Nr. 110/2008 oder (EU) Nr. 1151/2012 herstellen, sind verpflichtet, ihre Tätigkeit vor dem Inverkehrbringen der Kontrolle gemäß § 3 Abs. 2 zu unterstellen, wobei der Landeshauptmann darüber zu informieren ist. Diese Meldung kann von der Kontrollstelle vorgenommen werden.
@@ -159,9 +166,10 @@ Organe der Geschäftsstelle des Kontrollausschusses in der Agentur können gleic
 (5) Jede Vereinigung, die einen Eintragungsantrag gemäß der Verordnung (EU) Nr. 1151/2012 gestellt hat, hat dem Landeshauptmann eine Kontrollstelle zu nennen. Ein Kontrollstellenwechsel ist unverzüglich mitzuteilen. Diese Mitteilung ist von den Gebühren im Sinne des Gebührengesetzes 1957 befreit. Ein Unternehmer oder eine Vereinigung, die im Rahmen eines Eigenkontrollsystems an der Kontrolle der Einhaltung der Spezifikation mitwirkt, darf nur von einer Kontrollstelle kontrolliert werden.
 (6) Erkennt ein Unternehmer oder hat er Grund zu der Annahme, dass ein von ihm in Verkehr gebrachtes Erzeugnis möglicherweise diesem Bundesgesetz oder einer der in § 1 genannten EU-Verordnungen nicht entspricht, hat er dies unverzüglich der Kontrollstelle mitzuteilen.
 (7) Die Unternehmer haben bei Maßnahmen, die getroffen werden, um die Risiken für ein Erzeugnis, das sie liefern oder geliefert haben, zu vermeiden oder zu verringern, mit den Kontrollstellen oder dem Landeshauptmann zusammenzuarbeiten.
+(8) Unternehmer oder Vereinigungen haben auf jeweiliges Ersuchen die für die Einhaltung der in § 1 genannten Verordnungen erforderlichen Informationen auszutauschen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40175763","since":"2016-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40193564","since":"2018-01-01","amended_by":"BGBl. I Nr. 78/2017"} -->
 
 **Verordnungsermächtigungen**
 § 9. (1) Zur Gewährleistung der in den Verordnungen (EG) Nr. 178/2002 und Nr. 882/2004 genannten Ziele und Grundsätze und zur Durchführung der in § 1 genannten Vorschriften kann die Bundesministerin für Gesundheit – soweit es die Verordnung (EG) Nr. 834/2007 und Titel II der Verordnung (EU) Nr. 1151/2012 betrifft im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft – mit Verordnung unter Bedachtnahme auf den anerkannten Stand der Wissenschaft und Technologie und nach Anhörung des Kontrollausschusses nähere Vorschriften zur Durchführung der amtlichen Kontrolle, insbesondere über
@@ -176,11 +184,11 @@ Organe der Geschäftsstelle des Kontrollausschusses in der Agentur können gleic
 erlassen.
 (2) Die Bundesministerin für Gesundheit kann zum Schutz der Verbraucher vor Täuschung mit Verordnung nähere Bestimmungen im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft in Bezug auf Arbeitsgänge in gemeinschaftlichen Verpflegungseinrichtungen, daraus gewonnene Erzeugnisse und spezifische Aufbereitungsschritte unter Bedachtnahme auf den jeweiligen Stand der Wissenschaft und Technologie und nach Anhörung des Beirates für die biologische Produktion (§ 13) erlassen.
 (3) Die Bundesministerin für Gesundheit kann zum Schutz der Verbraucher vor Täuschung mit Ver-ordnung nähere Bestimmungen in Bezug auf kosmetische Mittel sowie nationale Produktionsvorschriften gemäß Art. 42 der Verordnung (EG) Nr. 834/2007 unter Bedachtnahme auf den jeweiligen Stand der Wissenschaft und Technologie und nach Anhörung des Kontrollausschusses und des Beirates für die biologische Produktion erlassen.
-(4) Die Bundesministerin für Gesundheit kann Richtlinien des Kontrollausschusses oder des Beirates für die biologische Produktion oder Teile des Österreichischen Lebensmittelbuches (§ 76 LMSVG), Kapi-tel A 8 „Landwirtschaftliche Produkte aus biologischem Landbau und daraus hergestellte Folgeprodukte“, durch Verordnung für verbindlich erklären.
+(4) Die Bundesministerin für Gesundheit und Frauen kann Richtlinien des Kontrollausschusses oder Richtlinien gemäß § 13 Abs. 10 durch Verordnung für verbindlich erklären.
 (5) Die Bundesministerin für Gesundheit kann mit Verordnung nähere Vorschriften zur Durchführung hinsichtlich Eintragungsverfahren und die Erzeugung, Bezeichnung, Aufmachung und Etikettierung von garantiert traditionellen Spezialitäten und Spirituosen (geografische Angabe) erlassen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40175764","since":"2016-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40193565","since":"2018-01-01","amended_by":"BGBl. I Nr. 78/2017"} -->
 
 **Informationsaustausch, Außenverkehr**
 § 10. (1) Der Landeshauptmann, die Kontrollstellen und die Akkreditierung Austria erteilen einander die für die Vollziehung dieses Bundesgesetzes notwendigen Auskünfte. Ist ein Unternehmen mit Sitz im Ausland betroffen, so ist jedenfalls das Bundesministerium für Gesundheit zu informieren.
@@ -197,13 +205,14 @@ weiterzuleiten,
   - a) Mitteilungen gemäß Art. 35 lit. b der Verordnung (EG) Nr. 834/2007 iVm Art. 94 der Verordnung (EG) Nr. 889/2008 und
   - b) zusammenfassender Bericht gemäß Art. 55 der Verordnung (EG) Nr. 889/2008 bis zum 31. März des Folgejahres.
 (3) Die Bundesanstalt Statistik Österreich hat der Europäischen Kommission (Eurostat) im Wege des elektronischen Datenaustauschsystems für Dokumente eDAMIS (electronic Dataflow Administration and Management Information System) die statistischen Informationen gemäß Art. 36 der Verordnung (EG) Nr. 834/2007 i.V.m. Art. 93 der Verordnung (EG) Nr. 889/2008 bis 1. Juli jeden Jahres zu übermitteln. Die Agentur hat diese Informationen der Bundesanstalt Statistik Österreich spätestens bis 31. Mai jeden Jahres elektronisch und in der für die Übermittlung benötigten Form zu übermitteln.
+(4) Alle Bundes- und Landesorgane sind, ungeachtet einer gesetzlichen Verschwiegenheitspflicht, verpflichtet, den Landeshauptmann über die im Zuge ihrer Kontrollen wahrgenommenen Unregelmäßigkeiten und Verstöße, insbesondere entsprechend dem Maßnahmenkatalog gemäß § 5 Abs. 2 Z 6, zu informieren.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40175765","since":"2016-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40193713","since":"2018-01-01","amended_by":"BGBl. I Nr. 78/2017"} -->
 
 **Gebühren**
 § 11. (1) Für Antragsverfahren nach diesem Bundesgesetz hat die Bundesministerin für Gesundheit im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung kostendeckende Gebühren und Auslagen festzusetzen.
-(2) Für Tätigkeiten des Landeshauptmannes anlässlich der Vollziehung ist eine Gebühr nach Maßgabe eines Tarifes (§ 57 AVG) zu entrichten, den die Bundesministerin für Gesundheit im Einvernehmen mit dem Bundesminister für Finanzen kostendeckend festzusetzen hat. In diesem Tarif können Vorschriften über die Einhebung der Gebühr, insbesondere über den Zeitpunkt der Entrichtung, vorgesehen werden.
+(2) Für Tätigkeiten des Landeshauptmannes und der Organe oder beauftragten Stellen gemäß § 3 Abs. 6 anlässlich der Vollziehung ist eine Gebühr nach Maßgabe eines Tarifes (§ 57 AVG) zu entrichten, den die Bundesministerin für Gesundheit im Einvernehmen mit dem Bundesminister für Finanzen kostendeckend festzusetzen hat. In diesem Tarif können Vorschriften über die Einhebung der Gebühr, insbesondere über den Zeitpunkt der Entrichtung, vorgesehen werden.
 (3) Die Gebühren und Auslagen gemäß Abs. 2 sind vom Landeshauptmann einzuheben. Sie sind zur Finanzierung der Tätigkeiten der Organe zweckgebunden zu verwenden.
 
 ## § 12
@@ -214,7 +223,7 @@ weiterzuleiten,
 (2) Die AMA hat den Landeshauptmann über Verstöße gegen die Verordnung (EG) Nr. 834/2007, die im Rahmen der Abwicklung der Förderverwaltung gemäß § 3 Abs. 2 Z 3 des AMA-Gesetzes 1992 festgestellt wurden, zu unterrichten. Der Landeshauptmann hat die Informationen an die betreffende Kontrollstelle weiterzuleiten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40175767","since":"2016-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40193566","since":"2018-01-01","amended_by":"BGBl. I Nr. 78/2017"} -->
 
 **Beirat für die biologische Produktion**
 § 13. (1) Beim Bundesministerium für Gesundheit wird ein Beirat für die biologische Produktion (im Folgenden: Beirat) eingerichtet.
@@ -246,6 +255,7 @@ weiterzuleiten,
 - 3. Erarbeitung von Richtlinienvorschlägen,
 - 4. Stellungnahmen zu Anträgen nach der Verordnung (EG) Nr. 834/2007,
 - 5. Beantwortung von Anfragen des Bundesministeriums für Gesundheit und Formulierung von Empfehlungen, die sich aus dem Vollzug dieses Bundesgesetzes ergeben.
+(10) Den auf Vorschlag des Beirats von der Bundesministerin für Gesundheit und Frauen herausgegebenen Richtlinien kommt die Wirkung eines objektivierten Sachverständigengutachtens zu. Diese werden auf der Homepage des Bundesministeriums für Gesundheit und Frauen veröffentlicht.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40175768","since":"2016-01-01"} -->
@@ -290,7 +300,7 @@ weiterzuleiten,
 § 17. Bescheide, die den Bestimmungen dieses Bundesgesetzes oder der Verordnung (EG) Nr. 834/2007 widersprechen, leiden an einem mit Nichtigkeit bedrohten Fehler gemäß § 68 Abs. 4 Z 4 AVG.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40175772","since":"2016-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40193567","since":"2018-01-01","amended_by":"BGBl. I Nr. 78/2017"} -->
 
 **Verwaltungsstrafbestimmungen**
 § 18. (1) Es begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
@@ -313,25 +323,27 @@ zuwiderhandelt.
 (3) Der Versuch ist strafbar.
 (4) Die Frist für die Verfolgungsverjährung beträgt zwei Jahre.
 (5) Der Landeshauptmann ist über den Ausgang der auf Grund dieses Bundesgesetzes durchgeführten Strafverfahren zu unterrichten. Dieser hat die zuständige Kontrollstelle, die den Verstoß gemeldet hat, zu unterrichten.
+(6) Gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte der Länder, die in Verwaltungsstrafverfahren auf Grund dieses Bundesgesetzes erlassen worden sind, steht dem Landeshauptmann zu, Revision beim Verwaltungsgerichtshof zu erheben.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40175773","since":"2016-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40193568","since":"2018-01-01","amended_by":"BGBl. I Nr. 78/2017"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme § 11 Abs. 4 mit 1. Jänner 2016 in Kraft.
 (2) § 11 Abs. 4 tritt zwei Jahre nach Inkrafttreten einer Verordnung gemäß § 11 Abs. 1 oder 2 in Kraft.
-(3) Das LMG 1975 sowie § 24 Abs. 1 Z 1, § 45, § 90 Abs. 4 Z 4 und § 103 LMSVG treten mit Ablauf des 31. Dezember 2015 außer Kraft.
+(3) Das Lebensmittelgesetz 1975 – LMG 1975, BGBl. Nr. 86, sowie § 24 Abs. 1 Z 1, § 45, § 90 Abs. 4 Z 4 und § 103 LMSVG treten mit Ablauf des 31. Dezember 2015 außer Kraft.
+(4) Das Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2017 tritt am 1. Jänner 2018 in Kraft.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40175774","since":"2016-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40193569","since":"2018-01-01","amended_by":"BGBl. I Nr. 78/2017"} -->
 
 **Übergangs- und Vollzugsbestimmungen**
 § 20. (1) Gemäß § 10 Abs. 4 LMG 1975 zugelassene Kontrollstellen gelten als gemäß § 4 Abs. 1 zugelassen. Kontrollstellen, die vor Kundmachung dieses Bundesgesetzes gemäß § 45 Abs. 4 LMSVG einen Antrag gestellt haben oder befristet oder unbefristet zugelassen sind und die Einhaltung einer Produktspezifikation gemäß Verordnung (EU) Nr. 1151/2012 kontrollieren, haben innerhalb von sechs Monaten ab Inkrafttreten dieses Bundesgesetzes einen Antrag gemäß § 4 Abs. 1 zu stellen. Bis zur Entscheidung über diesen Antrag gelten sie als vorläufig nach diesem Bundesgesetz zugelassen.
-(2) Die Verordnung, die auf Grund von § 62 LMSVG erlassen wurde, gilt im Anwendungsbereich dieses Bundesgesetzes auch als auf Grund von § 11 Abs. 1 und 2 erlassen.
+(2) Die Verordnung, die auf Grund von § 61a und § 62 LMSVG erlassen wurde, gilt im Anwendungsbereich dieses Bundesgesetzes auch als auf Grund von § 11 Abs. 1 und 2 erlassen.
 (3) Zum Zeitpunkt des Inkrafttretens (§ 18) anhängige Verfahren sind vom Landeshauptmann nach den bisher geltenden Bestimmungen zu Ende zu führen.
 (4) Kapitel A 8 des Österreichischen Lebensmittelbuches, IV. Auflage, „Landwirtschaftliche Produkte aus biologischer Produktion und daraus hergestellte Folgeprodukte“, kommt bis zur Erlassung von den jeweiligen Gegenstand regelnden Richtlinien auf Grund dieses Bundesgesetzes oder bis zu dessen teilweisen oder vollständigen Aufhebung weiterhin die Wirkung eines objektivierten Sachverständigengutachtens zu.
 (5) Mitglieder und deren Stellvertreterinnen (Stellvertreter), die (der) amtierende Vorsitzende und bestellte Experten der Codex-Unterkommission „Bio“ der Codexkommission gemäß § 77 LMSVG bleiben bis zur Ernennung der Mitglieder und deren Stellvertreterinnen (Stellvertreter) gemäß § 13 Abs. 3, des Vorsitzenden und dessen Stellvertreter gemäß § 13 Abs. 4 und der Experten gemäß § 13 Abs. 5 im Amt.
-(6) Im Falle einer auf Grundlage des Lebensmittelgesetzes 1975 – LMG 1975, BGBl. Nr. 86, erfolgten Zulassung von Kontrollstellen treten bei Widerruf oder Einschränkung der Zulassung zeitlich nach der ersten Zulassung erlassene und inhaltlich gleichlautende Bescheide ab Rechtskraft eines Bescheides gemäß § 4 Abs. 7 außer Kraft.
+(6) Im Falle einer auf Grundlage des LMG 1975 erfolgten Zulassung von Kontrollstellen treten bei Widerruf oder Einschränkung der Zulassung zeitlich nach der ersten Zulassung erlassene und inhaltlich gleichlautende Bescheide ab Rechtskraft eines Bescheides gemäß § 4 Abs. 7 außer Kraft.
 (7) Für die Überwachung der Kontrollstellen und damit in Zusammenhang stehende Maßnahmen auf dem Gebiet der geschützten Ursprungsbezeichnungen und geschützten geografischen Angaben ist jener Landeshauptmann zuständig, in dessen Bundesland die Vereinigung, die einen Eintragungsantrag gestellt hat, ihren Sitz hat.
 (8) Verordnungen auf Grund dieses Bundesgesetzes dürfen bereits ab dem der Kundmachung dieses Bundesgesetzes folgenden Tag erlassen werden, sie dürfen jedoch nicht vor dem 1.1.2016 in Kraft treten.
 
@@ -342,13 +354,14 @@ zuwiderhandelt.
 § 21. Soweit in diesem Bundesgesetz auf andere Rechtsvorschriften verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40175776","since":"2016-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40193570","since":"2018-01-01","amended_by":"BGBl. I Nr. 78/2017"} -->
 
 **Vollziehung**
 § 22. Mit der Vollziehung dieses Bundesgesetzes sind
 - 1. hinsichtlich des § 6 Abs. 5 die Bundesministerin für Gesundheit im Einvernehmen mit dem Bundesminister für Inneres,
 - 2. hinsichtlich des § 9 Abs. 2 die Bundesministerin für Gesundheit im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft,
 - 3. hinsichtlich des § 11 Abs. 1 und 2 die Bundesministerin für Gesundheit im Einvernehmen mit dem Bundesminister für Finanzen,
-- 4. hinsichtlich § 3 Abs. 5, § 12, § 15 und § 16 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft,
+- 4. hinsichtlich § 3 Abs. 5, § 12 Abs. 2, § 15 und § 16 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft,
 - 5. hinsichtlich des § 9 Abs. 1 die Bundesministerin für Gesundheit im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft,
+- 6. hinsichtlich § 12 Abs. 1, soweit die Übermittlung von Daten vom Bundesministerium für Gesundheit und Frauen an die AMA betroffen ist, die Bundesministerin für Gesundheit und Frauen, im Übrigen der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft,
 im Übrigen die Bundesministerin für Gesundheit betraut.
