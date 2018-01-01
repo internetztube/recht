@@ -108,14 +108,13 @@ language_status: "official"
 § 10. Wahlberechtigt sind alle Männer und Frauen, die am Stichtag die Voraussetzungen für eine Eintragung in die Europa-Wählerevidenz (§ 2 des Europa-Wählerevidenzgesetzes – EuWEG, BGBl. Nr. 118/1996) erfüllen und am Tag der Wahl das 16. Lebensjahr vollendet haben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12015665","since":"1996-03-15"} -->
+<!-- {"label":"§ 11","id":"NOR40188388","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Wählerverzeichnisse**
-§ 11. (1) Die Wahlberechtigten sind in Wählerverzeichnisse einzutragen, die vor jeder Wahl neu anzulegen sind.
-(2) Für die Wählerverzeichnisse ist das Muster in Anlage 1 zu verwenden. Insoweit die Handhabung der Wählerverzeichnisse automationsunterstützt erfolgt, können diese den besonderen Erfordernissen, die sich daraus ergeben, angepaßt werden.
-(3) Die Anlegung der Wählerverzeichnisse obliegt den Gemeinden im übertragenen Wirkungsbereich des Bundes.
-(4) Die Wählerverzeichnisse sind von den Gemeinden auf Grund der Europa-Wählerevidenz anzulegen.
-(5) Die Wählerverzeichnisse sind in Gemeinden, die nicht in Wahlsprengel eingeteilt sind, nach dem Namensalphabet der Wahl- und Stimmberechtigten, wenn aber eine Gemeinde in Wahlsprengel eingeteilt ist, nach Wahlsprengeln und gegebenenfalls nach Ortschaften, Straßen und Hausnummern anzulegen.
+§ 11. (1) Die Wahlberechtigten (§ 10) sind in Wählerverzeichnisse einzutragen. Die Wählerverzeichnisse werden mit Hilfe des Zentralen Wählerregisters – ZeWaeR (§ 4 Abs. 1 des Wählerevidenzgesetzes 2015 – WEviG, BGBl. I Nr. 106/2016) oder in einer lokalen EDV-Applikation durch Import der Daten aus einer hierfür zur Verfügung gestellten Schnittstelle des ZeWaeR erstellt und gegebenenfalls richtiggestellt oder in Papierform erstellt.
+(2) Für Wählerverzeichnisse in Papierform ist das Muster in Anlage 1 zu verwenden. Bei elektronisch erstellten Wählerverzeichnissen hat der Aufbau der Ausdrucke diesem Muster zu entsprechen.
+(3) Die Anlegung der Wählerverzeichnisse obliegt den Gemeinden im übertragenen Wirkungsbereich.
+(4) Werden die Wählerverzeichnisse nicht mit Hilfe des ZeWaeR automationsunterstützt erstellt, so haben die Gemeinden die Wählerverzeichnisse unter Zugrundelegung der Europa-Wählerevidenz anzulegen. In diesem Fall sind die Wählerverzeichnisse in Gemeinden, die nicht in Wahlsprengel eingeteilt sind, nach dem Namensalphabet der Wahl- und Stimmberechtigten, wenn aber eine Gemeinde in Wahlsprengel eingeteilt ist, nach Wahlsprengeln und gegebenenfalls nach Ortschaften, Straßen und Hausnummern anzulegen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12015666","since":"1996-03-15"} -->
@@ -135,19 +134,20 @@ language_status: "official"
 (5) Der Gemeindewahlleiter hat Wahlbeobachtern (§ 9a Abs. 1) auch nach Ende des Einsichtszeitraumes zu den Amtsstunden Einsicht in die Wählerverzeichnisse sowie in Akten über Berichtigungsanträge (§ 16) und Beschwerdeverfahren (§ 20) zu gewähren.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40190979","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 14","id":"NOR40190985","since":"2018-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Kundmachung in den Häusern**
 § 14. (1) In Gemeinden mit mehr als 10 000 Einwohnern ist vor dem Beginn des Einsichtszeitraums in jedem Haus an einer den Hausbewohnern zugänglichen Stelle (zB im Hausflur) eine Kundmachung anzuschlagen, welche die Zahl der Wahlberechtigten, nach Lage oder Türnummer der Wohnung geordnet, oder ihre Familiennamen und Vornamen sowie die Amtsstelle angibt, bei der Berichtigungsanträge gegen das Wählerverzeichnis eingebracht werden können.
 (2) Solche Kundmachungen können auch in anderen Gemeinden angeschlagen werden; sie sind jedenfalls anzuschlagen, wenn es die zuständige Bezirkshauptmannschaft, in Städten mit eigenem Statut der Landeshauptmann, anordnet.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40161128","since":"2014-02-18","amended_by":"BGBl. I Nr. 9/2014"} -->
+<!-- {"label":"§ 15","id":"NOR40188390","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
-**Ausfolgung von Abschriften an die Parteien**
-§ 15. (1) Die Gemeinden haben den Parteien, die sich an der Wahlwerbung beteiligen wollen, auf Antrag spätestens am ersten Tag der Auflegung des Wählerverzeichnisses Abschriften desselben gegen Ersatz der Kosten auszufolgen.
+**Ausfolgung von Ausdrucke des Wählerverzeichnisses an die Parteien**
+§ 15. (1) Die Gemeinden haben den Parteien, die sich an der Wahlwerbung beteiligen wollen, auf Antrag spätestens am ersten Tag der Auflegung des Wählerverzeichnisses Ausdrucke desselben gegen Ersatz der Kosten auszufolgen.
 (2) Der Antrag ist spätestens zwei Tage vor der Auflegung des Wählerverzeichnisses zu stellen und verpflichtet zur Bezahlung von 50% der beiläufigen Herstellungskosten. Die restlichen Kosten sind beim Bezug der Abschriften zu entrichten.
 (3) Unter denselben Voraussetzungen sind auch allfällige Nachträge zum Wählerverzeichnis auszufolgen.
+(4) Die Ausdrucke können mit Hilfe des ZeWaeR hergestellt werden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40152888","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
@@ -173,10 +173,10 @@ language_status: "official"
 (2) Die Gemeinde hat die Entscheidung dem Antragsteller sowie dem von der Entscheidung Betroffenen unverzüglich schriftlich mitzuteilen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12015673","since":"1996-03-15"} -->
+<!-- {"label":"§ 19","id":"NOR40188391","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Richtigstellung des Wählerverzeichnisses**
-§ 19. Erfordert die Entscheidung eine Richtigstellung des Wählerverzeichnisses, so hat die Gemeinde nach Eintritt der Rechtskraft der Entscheidung sofort die Richtigstellung des Wählerverzeichnisses unter Anführung der Entscheidungsdaten durchzuführen. Handelt es sich hierbei um die Eintragung einer vorher im Wählerverzeichnis nicht verzeichneten Person, so ist ihr Name am Schluß des Wählerverzeichnisses mit der dort folgenden fortlaufenden Zahl anzuführen und an jener Stelle des Wählerverzeichnisses, an der sie ursprünglich einzutragen gewesen wäre, auf die fortlaufende Zahl der neuen Eintragung hinzuweisen.
+§ 19. Erfordert die Entscheidung eine Richtigstellung des Wählerverzeichnisses, so hat die Gemeinde nach Eintritt der Rechtskraft der Entscheidung sofort die Richtigstellung des Wählerverzeichnisses unter Anführung der Entscheidungsdaten durchzuführen. Handelt es sich hierbei um die Eintragung einer vorher im Wählerverzeichnis nicht verzeichneten Person, so ist ihr Name am Schluss des Wählerverzeichnisses mit der dort folgenden fortlaufenden Zahl anzuführen und an jener Stelle des Wählerverzeichnisses, an der sie ursprünglich einzutragen gewesen wäre, auf die fortlaufende Zahl der neuen Eintragung hinzuweisen, sofern die Wählerverzeichnisse nicht entsprechend § 11 Abs. 1 elektronisch erstellt und richtiggestellt werden.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40152891","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
@@ -193,11 +193,11 @@ language_status: "official"
 § 21. Auf die zu Beginn des Einsichtszeitraumes nach den Vorschriften des Europa-Wählerevidenzgesetzes noch nicht entschiedenen Berichtigungsanträge und Beschwerden gegen die Europa-Wählerevidenz sind die §§ 16 bis 20 anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40152893","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 22","id":"NOR40188392","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Abschluß des Wählerverzeichnisses**
 § 22. (1) Nach Beendigung des Berichtigungs- und Beschwerdeverfahrens hat die Gemeinde das Wählerverzeichnis abzuschließen.
-(2) Das abgeschlossene Wählerverzeichnis ist der Wahl zugrunde zu legen.
+(2) Das abgeschlossene Wählerverzeichnis ist der Wahl unter Beifügung der gemäß § 28 Abs. 1 vorgenommenen Vermerke zugrunde zu legen. Zu diesem Zweck ist nach Ablauf der im § 27 Abs. 1 vorgesehenen Frist ein aktualisierter Ausdruck des Wählerverzeichnisses herzustellen, bei dem in der Rubrik „Anmerkung“ bei den Namen jener Wähler, für die eine Wahlkarte ausgestellt worden ist, das Wort „Wahlkarte“ aufzuscheinen hat und überdies die Zeilen, in denen dieses Wort aufscheint, z. B. durch Kursivschrift, Fettdruck oder Farbdruck besonders hervorgehoben sind.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40152894","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
@@ -207,7 +207,7 @@ language_status: "official"
 (2) Desgleichen sind auch die Änderungen der Zahl der wahlberechtigten Personen, die sich durch das Berichtigungs- und Beschwerdeverfahren ergeben, nach Abschluß des Wählerverzeichnisses der Landeswahlbehörde, und von dieser unverzüglich der Bundeswahlbehörde zu berichten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40190980","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 24","id":"NOR40190986","since":"2018-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Teilnahme an der Wahl**
 § 24. (1) An der Wahl nehmen nur Wahlberechtigte teil, deren Namen im abgeschlossenen Wählerverzeichnis enthalten sind.
@@ -251,12 +251,12 @@ language_status: "official"
 (9) Ein Wahlberechtigter ist von der Gemeinde ehest möglich in Kenntnis zu setzen, wenn seinem Antrag auf Ausstellung einer Wahlkarte nicht Folge gegeben wurde.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40129401","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 28","id":"NOR40188395","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Vorgang nach Ausstellung der Wahlkarte**
-§ 28. (1) Die Ausstellung der Wahlkarte ist im Wählerverzeichnis in der Rubrik „Anmerkung“ bei dem betreffenden Wähler mit dem Wort „Wahlkarte“ in auffälliger Weise zu vermerken. Bis zum neunundzwanzigsten Tag nach dem Wahltag haben die Gemeinden gegenüber jedem im Wählerverzeichnis eingetragenen Wahlberechtigten auf mündliche oder schriftliche Anfrage Auskunft zu erteilen, ob für ihn eine Wahlkarte ausgestellt worden ist. Zu diesem Zweck haben Gemeinden nach Weitergabe der Wählerverzeichnisse an die Gemeindewahlbehörde bis zum angeführten Zeitpunkt Kopien der Wählerverzeichnisse bereit zu halten, sofern sie nicht über andere Aufzeichnungen, z. B. in einer EDV-Applikation, über die ausgestellten Wahlkarten verfügen. Bei einer Anfrage hat der Wahlberechtigte seine Identität glaubhaft zu machen.
+§ 28. (1) Die Gemeinde hat die Ausstellung einer Wahlkarte in der Europa-Wählerevidenz zu vermerken. Bis zum neunundzwanzigsten Tag nach dem Wahltag haben die Gemeinden gegenüber jedem im Wählerverzeichnis eingetragenen Wahlberechtigten auf mündliche oder schriftliche Anfrage Auskunft zu erteilen, ob für ihn eine Wahlkarte ausgestellt worden ist. Bei einer Anfrage hat der Wahlberechtigte seine Identität glaubhaft zu machen.
 (2) Im Fall der Ausstellung einer Wahlkarte gemäß § 26 Abs. 2 an einen Wahlberechtigten, der sich außerhalb des Ortes seiner Eintragung in das Wählerverzeichnis aufhält, hat die ausstellende Gemeinde diejenige Gemeinde, in deren Bereich sich der Wahlberechtigte aufhält, von der Ausstellung der Wahlkarte mit dem Hinweis zu verständigen, daß dieser von einer besonderen Wahlbehörde aufzusuchen ist.
-(3) Die Zahl der ausgestellten Wahlkarten ist am zweiten Tag vor dem Wahltag im Weg der Bezirkswahlbehörde unverzüglich der Landeswahlbehörde bekannt zu geben (Sofortmeldung). Die Landeswahlbehörde hat die Zahl der in ihrem Bereich ausgestellten Wahlkarten ebenfalls unverzüglich, spätestens jedoch am Tag vor dem Wahltag, der Bundeswahlbehörde mitzuteilen. Bei der Bekanntgabe der Zahl der ausgestellten Wahlkarten ist jeweils die Zahl der an im Ausland lebende Wahlberechtigte ausgestellten Wahlkarten getrennt auszuweisen.
+(3) Die Zahl der ausgestellten Wahlkarten ist nach Ablauf der im § 27 Abs. 1 vorgesehenen Frist anhand der aufgrund von Abs. 1 im ZeWaeR gespeicherten Vermerke, gegliedert nach Ländern und Stimmbezirken, zu veröffentlichen. Bei der Bekanntgabe der Zahl der ausgestellten Wahlkarten ist jeweils die Zahl der an im Ausland lebende Wahlberechtigte ausgestellten Wahlkarten getrennt auszuweisen. Die in den Europa-Wählerevidenzen der Gemeinden gespeicherten Vermerke sind aus dem ZeWaeR zu löschen, wenn das Ergebnis der Wahl unanfechtbar feststeht, frühestens jedoch am dreißigsten Tag nach dem Wahltag.
 (4) In welcher Weise für Wahlkartenwähler besondere Wahllokale zu bestimmen sind, ist in den §§ 43, 58 und 59 angeordnet. Über die Ausübung des Wahlrechts durch Wahlkartenwähler enthalten die §§ 46, 54 und 56 die näheren Vorschriften.
 
 ## § 29
@@ -267,7 +267,7 @@ language_status: "official"
 (2) Ist nach anderen gesetzlichen Bestimmungen der Eintritt von Rechtsfolgen ausgeschlossen, sind die Rechtsfolgen erloschen oder sind dem Verurteilten alle Rechtsfolgen nachgesehen worden, so ist er auch von der Wählbarkeit nicht ausgeschlossen. Wird die bedingte Nachsicht widerrufen, so tritt mit dem Tag der Rechtskraft dieses Beschlusses der Ausschluss von der Wählbarkeit ein.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40190981","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 30","id":"NOR40190987","since":"2018-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Einbringung, erste Überprüfung und Unterstützung der Wahlvorschläge**
 § 30. (1) Eine wahlwerbende Partei hat ihren Wahlvorschlag spätestens am vierundvierzigsten Tag vor dem Wahltag bis 17 Uhr der Bundeswahlbehörde vorzulegen. Der Bundeswahlleiter hat nach sofortiger Überprüfung des Wahlvorschlags auf offensichtliche Mängel auf diesem den Tag und die Uhrzeit seines Einlangens zu vermerken. Fallen dem Bundeswahlleiter an einem rechtzeitig vorgelegten Wahlvorschlag offensichtliche Mängel auf, so hat der Bundeswahlleiter der wahlwerbenden Partei über ihr Verlangen die Möglichkeit zur Verbesserung einzuräumen, wobei die Wiedervorlage des verbesserten Wahlvorschlags gleichfalls innerhalb der für die Einbringung von Wahlvorschlägen vorgeschriebenen Frist erfolgen muß, und erst danach den Eingangsvermerk anzubringen.
@@ -800,10 +800,10 @@ language_status: "official"
 (2) Es sind jeweils eigene Drucksorten und Wahlurnen zu verwenden.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40137015","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"§ 83","id":"NOR40188400","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Schriftliche Anbringen und Sofortmeldungen**
-§ 83. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, können schriftliche Anbringen nach Maßgabe der zur Verfügung stehenden technischen Mittel auch telegraphisch, im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingebracht werden.
+§ 83. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, können schriftliche Anbringen nach Maßgabe der zur Verfügung stehenden technischen Mittel eingebracht werden.
 (2) Gleiches gilt für Sofortmeldungen, wenn hierdurch die schnellste Art der Übermittlung gewährleistet ist.
 
 ## § 84
@@ -875,10 +875,10 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 (14) Die Wortfolge „Ausdrucke des Wählerverzeichnisses“ und die Wortfolge „Abgabenfreiheit“ im Inhaltsverzeichnis, § 11, § 13 Abs. 3, § 14 Abs. 3, die Wortfolge „Ausdrucke des Wählerverzeichnisses“ in der Überschrift zu § 15, § 15 Abs. 1 und 4, § 19, § 22 Abs. 2, § 24 Abs. 4, § 28 Abs. 1 und 3, § 30 Abs. 4, § 83 Abs. 1 sowie die Anlage 1 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2018 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40129420","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"Anl. 1","id":"NOR40188402","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Anlage 1**
-/Dokumente/Bundesnormen/NOR40129420/image001.jpg
+/Dokumente/Bundesnormen/NOR40188402/hauptdokument.img1is.png
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40188403","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->

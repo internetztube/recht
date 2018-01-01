@@ -13,7 +13,7 @@ language_status: "official"
 # Europa-Wählerevidenzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40190974","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40190975","since":"2018-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Führung der Europa-Wählerevidenz**
 § 1. (1) In jeder Gemeinde ist eine ständige Evidenz zu führen, die als Grundlage für die vor einer Wahl zum Europäischen Parlament anzulegenden Wählerverzeichnisse dient (Europa-Wählerevidenz). Die Führung der Europa-Wählerevidenz obliegt den Gemeinden im übertragenen Wirkungsbereich. Die Europa-Wählerevidenz ist in Karteiform oder mittels elektronischer Datenverarbeitung zu führen. Sofern sie in Karteiform geführt wird, hat dies getrennt von der Wählerevidenz zu erfolgen.
@@ -21,19 +21,20 @@ language_status: "official"
 (3) Die Europa-Wählerevidenz ist innerhalb der Gemeinden gegebenenfalls nach Regionalwahlkreisen, Ortschaften, Straßen und Hausnummern, wenn aber eine Gemeinde in Wahlsprengel eingeteilt ist, auch nach Wahlsprengeln anzulegen. Die Wahlberechtigten sind nach dem Namensalphabet, in Gemeinden, die in Wahlsprengel eingeteilt sind, auch nach dem Hauptwohnsitz (Wohnung, Wahlsprengel) zu erfassen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40152906","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40188410","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Voraussetzungen für die Eintragung**
 § 2. (1) In die Europa-Wählerevidenz sind aufgrund der im Melderegister enthaltenen Angaben Unionsbürger einzutragen, die vor dem 1. Jänner des Jahres der Eintragung das 14. Lebensjahr vollendet haben, vom Wahlrecht zum Europäischen Parlament nicht ausgeschlossen (§ 3) sind und
 - 1. die österreichische Staatsbürgerschaft besitzen und ihren Hauptwohnsitz in Österreich haben oder die Voraussetzungen des § 4 erfüllen oder
 - 2. die Voraussetzungen des § 5 erfüllen.
 Für Personen, die auf Grund der Entscheidung eines Gerichts oder einer Verwaltungsbehörde festgenommen oder angehalten werden, gilt für die Dauer einer Festnahme oder Anhaltung in wahlrechtlichen Angelegenheiten der vor dieser Festnahme oder Anhaltung zuletzt begründete, außerhalb des Ortes einer Anhaltung gelegene Hauptwohnsitz, als Hauptwohnsitz. Sollte in landesgesetzlichen Bestimmungen das Wahlrecht an den Wohnsitz, nicht aber den Hauptwohnsitz, geknüpft sein, so gilt für die festgenommenen oder angehaltenen Personen für die Dauer ihrer Festnahme oder Anhaltung in wahlrechtlichen Angelegenheiten der vor dieser Festnahme oder Anhaltung zuletzt begründete, außerhalb des Ortes einer Anhaltung gelegene Wohnsitz, als Wohnsitz.
-(2) Erfasste Personen, die ihren Hauptwohnsitz innerhalb Österreichs in eine andere Gemeinde verlegen, sind bei Vorliegen der sonstigen Voraussetzungen für die Eintragung in die Europa-Wählerevidenz dieser Gemeinde einzutragen. In der Europa-Wählerevidenz der Gemeinde, in der sie ihren Hauptwohnsitz aufgegeben haben, sind sie zu streichen. Zu diesem Zweck hat die Gemeinde, in der die Eintragung in die Europa-Wählerevidenz erfolgt, die Gemeinde, in deren Europa-Wählerevidenz die Streichung vorzunehmen ist, unter Angabe der früheren Wohnadresse von der neuen Eintragung unverzüglich und nachweislich zu verständigen. Verlegt eine erfasste Person, die aufgrund der Entscheidung eines Gerichts oder einer Verwaltungsbehörde festgenommen oder angehalten wird, ihren Hauptwohnsitz an den Ort ihrer Festnahme oder Anhaltung, so hat die Gemeinde des Ortes der Festnahme oder Anhaltung jene Gemeinde, in der die erfasste Person bisher ihren Hauptwohnsitz hatte, unverzüglich und nachweislich zu verständigen, dass die erfasste Person aufgrund Abs. 1 letzter Satz weiterhin in der Europa-Wählerevidenz dieser Gemeinde eingetragen zu bleiben hat. Die Verständigungen können entfallen, wenn der jeweils zugrundeliegende Vorgang durch einen Vorgang im Zentralen Melderegister belegt ist.
+(2) Erfasste Personen, die ihren Hauptwohnsitz innerhalb Österreichs in eine andere Gemeinde verlegen, sind bei Vorliegen der sonstigen Voraussetzungen für die Eintragung in die Europa-Wählerevidenz dieser Gemeinde einzutragen. In der Europa-Wählerevidenz der Gemeinde, in der sie ihren Hauptwohnsitz aufgegeben haben, werden sie durch einen automationsunterstützten Vorgang im ZeWaeR unter einem gestrichen. Die Gemeinde, in deren Europa-Wählerevidenz die Streichung vorgenommen worden ist, wird durch einen automationsunterstützten Vorgang im ZeWaeR verständigt. Wird eine erfasste Person, die aufgrund der Entscheidung eines Gerichts oder einer Verwaltungsbehörde festgenommen oder angehalten wird, vom bisherigen Hauptwohnsitz abgemeldet, so bleibt sie in der Europa-Wählerevidenz jener Gemeinde, in der sie bisher ihren Hauptwohnsitz hatte, weiterhin in der Europa-Wählerevidenz dieser Gemeinde eingetragen. Die Beibehaltung der Eintragung durch einen automationsunterstützten Vorgang im ZeWaeR ist zulässig.
 (3) Erfasste Österreicher, die ihren Hauptwohnsitz in das Ausland verlegen und diesen Umstand der Gemeinde, in der sie ihren Hauptwohnsitz aufgeben, schriftlich anzeigen, sind für die Dauer ihres Auslandsaufenthalts, längstens jedoch über einen Zeitraum von zehn Jahren, in der Europa-Wählerevidenz dieser Gemeinde zu führen. Zum Zweck der Verständigung über die Durchführung von Europawahlen (§ 27 Abs. 2 der Europawahlordnung – EuWO, BGBl. Nr. 117/1996), zum Zweck der amtswegigen Zusendung einer Wahlkarte (§ 4 Abs. 6) oder zum Zweck der Übermittlung einer Information durch die Gemeinden gemäß § 4 Abs. 3 vorletzter und letzter Satz haben die erfassten Personen der Gemeinde auch die Wohnadresse im Ausland (§ 1 Abs. 2) mitzuteilen. Nach Möglichkeit haben sie auch eine E-Mail-Adresse bekannt zu geben. Für deren Wiedereintragung gilt § 4 Abs. 4.
 (4) Erfasste Österreicher, die ihren Hauptwohnsitz von Österreich in einen anderen Mitgliedstaat der Europäischen Union verlegen, haben bei der schriftlichen Bekanntgabe der Verlegung ihres Hauptwohnsitzes darüber hinaus eine Erklärung abzugeben, dass sie auch in dem in Abs. 3 angegebenen Zeitraum bei Wahlen zum Europäischen Parlament die Mitglieder im Sinne des Art. 23a B-VG wählen wollen.
 (5) Eine Erklärung gemäß Abs. 4 haben auch Österreicher mit Hauptwohnsitz im Ausland abzugeben, die ihren Hauptwohnsitz von einem Staat außerhalb der Europäischen Union in einen Mitgliedstaat der Europäischen Union verlegen.
 (6) Erfasste Österreicher, die eine Erklärung gemäß Abs. 4 oder gemäß § 4 Abs. 4 oder 5 schriftlich widerrufen, sind aus der Europa-Wählerevidenz zu streichen.
 (7) Für erfasste Personen, denen die persönliche Freiheit entzogen wurde (Art. 2 bis 4 des Bundesverfassungsgesetzes über den Schutz der persönlichen Freiheit, BGBl. Nr. 684/1988), gilt in wahlrechtlichen Angelegenheiten der vor der Festnahme oder Anhaltung zuletzt begründete Wohnsitz oder Hauptwohnsitz als Wohnsitz oder Hauptwohnsitz, sofern diese Personen über keinen anderen Wohnsitz oder Hauptwohnsitz außerhalb des Ortes der Freiheitsentziehung verfügen.
+(8) Jede Person darf nur einmal in den Europa-Wählerevidenzen eingetragen sein. Datensätze von Personen, die aus der Europa-Wählerevidenz gestrichen werden, verbleiben mit entsprechendem Streichungsvermerk für die Dauer von zehn Jahren im ZeWaeR.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40129432","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
@@ -48,10 +49,10 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Der Ausschluss vom Wahlrecht beginnt mit Rechtskraft des Urteils und endet, sobald die Strafe vollstreckt ist und mit Freiheitsentziehung verbundene vorbeugende Maßnahmen vollzogen oder weggefallen sind; ist die Strafe nur durch Anrechnung einer Vorhaft verbüßt worden, so endet der Ausschluss mit Rechtskraft des Urteils. Fällt das Ende des Ausschlusses vom Wahlrecht in die Zeit nach dem Stichtag, so kann bis zum Ende des Einsichtszeitraums (§ 13 Abs. 1 EuWO) die Aufnahme in das Wählerverzeichnis begehrt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40152907","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40188411","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Voraussetzungen für die Eintragung von Österreichern, die ihren Hauptwohnsitz im Ausland haben**
-§ 4. (1) Österreicher mit Hauptwohnsitz im Ausland, die das 15. Lebensjahr im Jahr der Eintragung vollenden oder vor dem 1. Jänner des Jahres der Eintragung vollendet haben und vom Wahlrecht nicht gemäß § 3 ausgeschlossen sind, werden auf Antrag für die Dauer ihres Auslandsaufenthaltes in die Europa-Wählerevidenz der Gemeinde eingetragen, in der sie in die Wählerevidenz gemäß dem Wählerevidenzgesetz 1973, BGBl. Nr. 601, eingetragen sind, sofern eine solche Eintragung nicht existiert, in die Europa-Wählerevidenz der Gemeinde, in der sie den letzten Hauptwohnsitz im Inland hatten; sonst in die Europa-Wählerevidenz der Gemeinde, in der zumindest ein Elternteil seinen Hauptwohnsitz im Inland hat oder zuletzt hatte. Dem Antrag sind die zur Begründung notwendigen Belege anzuschließen.
+§ 4. (1) Österreicher mit Hauptwohnsitz im Ausland, die das 15. Lebensjahr im Jahr der Eintragung vollenden oder vor dem 1. Jänner des Jahres der Eintragung vollendet haben und vom Wahlrecht nicht gemäß § 3 ausgeschlossen sind, werden auf Antrag für die Dauer ihres Auslandsaufenthaltes in die Europa-Wählerevidenz der Gemeinde eingetragen, in der sie in die Wählerevidenz gemäß WEviG eingetragen sind, sofern eine solche Eintragung nicht existiert, in die Europa-Wählerevidenz der Gemeinde, in der sie den letzten Hauptwohnsitz im Inland hatten; sonst in die Europa-Wählerevidenz der Gemeinde, in der zumindest ein Elternteil seinen Hauptwohnsitz im Inland hat oder zuletzt hatte. Dem Antrag sind die zur Begründung notwendigen Belege anzuschließen.
 (2) Kann eine solche Zuordnung nicht vorgenommen werden, so richtet sich der Ort der Eintragung in die Europa-Wählerevidenz nach folgenden, im Antrag (Abs. 1) glaubhaft gemachten, zum Inland bestehenden Lebensbeziehungen, die in der nachstehenden Reihenfolge heranzuziehen sind:
 - 1. Ort der Geburt,
 - 2. Hauptwohnsitz des Ehegatten,
@@ -78,11 +79,11 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (5) Unionsbürger, die die förmliche Erklärung, wonach sie bei Wahlen zum Europäischen Parlament die Mitglieder im Sinne des Art. 23a B-VG wählen wollen, schriftlich widerrufen, sind aus der Europa-Wählerevidenz zu streichen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40177112","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40188412","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Einsichtnahme in die Europa-Wählerevidenz**
-§ 6. (1) In die Europa-Wählerevidenz kann jeder Unionsbürger Einsicht nehmen. Die in allgemeinen Vertretungskörpern der Europäischen Union vertretenen Parteien können sich überdies aus der Europa-Wählerevidenz an Ort und Stelle Abschriften selbst anfertigen oder nach Maßgabe der vorhandenen technischen Möglichkeiten auf ihre Kosten Kopien anfertigen lassen.
-(2) Die für die Einsichtnahme bestimmten Tagesstunden und die Bezeichnung der Amtsstelle, bei der Berichtigungsanträge gegen die Europa-Wählerevidenz eingebracht werden können, sowie den Wortlaut des Abs. 1 und des § 7 hat der Bürgermeister an der Amtstafel zu verlautbaren.
+§ 6. (1) In die Europa-Wählerevidenz einer Gemeinde kann jeder Unionsbürger, der sich von der Vollständigkeit und der Richtigkeit der Europa-Wählerevidenz überzeugen will, bei der jeweiligen Gemeinde Einsicht nehmen. Die Möglichkeit der Einsichtnahme hat sich auf die in § 1 Abs. 3 angeführten Angaben, ausgenommen das bereichsspezifische Personenkennzeichen, zu beschränken. Die Einsichtnahme kann mit Hilfe des ZeWaeR erstellten Papierausdrucken oder im Weg eines Computerbildschirmes erfolgen. Im letzteren Fall darf die Einsichtnahme ausschließlich in Auflistungen in der Gliederung von § 1 Abs. 2 erfolgen. Suchanfragen im Rahmen der Einsichtnahme sind unzulässig.
+(2) Die in allgemeinen Vertretungskörpern der Europäischen Union vertretenen Parteien können sich überdies aus der Europa-Wählerevidenz Abschriften herstellen. Die Gemeinde kann, wenn eine solche Partei die Absicht äußert, Abschriften herzustellen oder das Verlangen auf Herstellung von Abschriften stellt, gegen Ersatz der Kosten Abschriften der Europa-Wählerevidenz ausfolgen; in diesem Falle hat die Gemeinde eine Abschrift der Europa-Wählerevidenz auf Verlangen auch den anderen Parteien unter den gleichen Bedingungen zu übergeben. Die Übermittlung der Abschriften in Form einer grafischen Datei (z. B. PDF-Datei) ist zulässig.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40152910","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
@@ -134,17 +135,15 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (Anm.: Abs. 5 bis 10 aufgehoben durch BGBl. I Nr. 28/2007)
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40177114","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
+<!-- {"label":"§ 13","id":"NOR40188413","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Zentrale Europa-Wählerevidenz**
-§ 13. (1) Der Bundesminister für Inneres ist ermächtigt, zum Zweck des Austausches von Informationen mit den nach den nationalen Rechtsordnungen der Mitgliedstaaten der Europäischen Union für den Informationsaustausch jeweils zuständigen Behörden eine zentrale Europa-Wählerevidenz zu führen. Der Informationsaustausch betrifft
-- 1. die Ausübung des Wahlrechts durch Österreicher mit Hauptwohnsitz in anderen Mitgliedstaaten der Europäischen Union,
-- 2. die Ausübung des Wahlrechts durch Unionsbürger mit Hauptwohnsitz in Österreich, die nicht die österreichische Staatsbürgerschaft haben.
-(2) Zu diesem Zweck haben die Gemeinden die Informationen gemäß Abs. 1 einmal jährlich zum Stichtag 31. Dezember, spätestens am 15. Jänner, zusätzlich unmittelbar nach dem Stichtag einer Wahl zum Europäischen Parlament dem Bundesminister für Inneres mittels Datenfernverarbeitung zu übermitteln. Sollten sich nach Abschluss der Wählerverzeichnisse (§ 22 EuWO) Änderungen in der Europa-Wählerevidenz ergeben, sind diese dem Bundesminister für Inneres unverzüglich bekanntzugeben. Hierbei sind Informationen gemäß Abs. 1 als solche zu kennzeichnen.
-(3) Zur Überprüfung der Plausibilität und der Richtigkeit der Eintragungen dürfen die Gemeinden ihre Europa-Wählerevidenzen dem Bundesminister für Inneres überlassen, der als Dienstleister diese Daten für die jeweilige Gemeinde mit dem Zentralen Melderegister abgleichen darf, um über fehlerhafte oder nicht plausible Eintragungen zu verständigen. Der Bundesminister für Inneres ist überdies ermächtigt, die übermittelten Daten der Europa-Wählerevidenzen zur Überprüfung von Wahlvorschlägen zu verwenden.
-(4) Der Datensatz einer erfassten Person in der zentralen Europa-Wählerevidenz hat sämtliche in § 1 Abs. 2 aufgezählten Daten zu enthalten. Die Auswählbarkeit dieser Daten aus der Gesamtmenge der gespeicherten Daten darf nur nach Namen oder Staatsangehörigkeit vorgesehen sein.
-(5) Der Bundesminister für Inneres hat allen nach den nationalen Rechtsordnungen der Mitgliedstaaten der Europäischen Union für den Informationsaustausch jeweils zuständigen Behörden rechtzeitig vor jeder Wahl zum Europäischen Parlament die in der Europa-Wählerevidenz gespeicherten Daten ihrer Staatsangehörigen im Weg des Bundesministeriums für europäische und internationale Angelegenheiten zu übermitteln. Darüber hinaus ist die Übermittlung von Daten einschließlich solcher an andere Mitgliedstaaten nur zum Zweck des Informationsaustausches gemäß Abs. 1 zulässig.
-(6) Die Daten der zentralen Europa-Wählerevidenz dürfen mit den Daten des zentralen Wählerevidenzregisters (§ 3 Abs. 4 des Wählerevidenzgesetzes 1973) verknüpft werden.
+§ 13. (1) Zum Zweck des Austausches von Informationen mit den nach den nationalen Rechtsordnungen der Mitgliedstaaten der Europäischen Union für den Informationsaustausch jeweils zuständigen Behörden werden Daten unter Heranziehung des ZeWaeR entsprechend der Richtlinie 93/109/EG des Rates über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechts bei den Wahlen zum europäischen Parlament für Unionsbürger mit Wohnsitz in einem Mitgliedstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. Nr. L 329 vom 30. 12. 1993 S. 76, nach den einzelnen Mitgliedstaaten der Europäischen Union aufgeteilt. Die Daten betreffen folgenden Personenkreis:
+- 1. Österreicher mit Hauptwohnsitz in anderen Mitgliedstaaten der Europäischen Union,
+- 2. Unionsbürger mit Hauptwohnsitz in Österreich, die nicht die österreichische Staatsbürgerschaft haben.
+(2) Der Datensatz einer erfassten Person hat sämtliche in § 1 Abs. 2 aufgezählten Daten zu enthalten. Die Auswählbarkeit dieser Daten aus der Gesamtmenge der gespeicherten Daten darf nur nach Namen oder Staatsangehörigkeit vorgesehen sein.
+(3) Der Bundesminister für Inneres hat allen nach den nationalen Rechtsordnungen der Mitgliedstaaten der Europäischen Union für den Informationsaustausch jeweils zuständigen Behörden rechtzeitig vor jeder Wahl zum Europäischen Parlament in den Europa-Wählerevidenzen der Gemeinden gespeicherten Daten ihrer Staatsangehörigen im Weg des Bundesministeriums für europäische und internationale Angelegenheiten zu übermitteln. Darüber hinaus ist die Übermittlung von Daten einschließlich solcher an andere Mitgliedstaaten nur zum Zweck des Informationsaustausches gemäß Abs. 1 zulässig.
+(4) Zur Überprüfung der Richtigkeit und Vollständigkeit der Daten der Europa-Wählerevidenzen dürfen die Daten des ZeWaeR verwendet werden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12015772","since":"1996-03-15"} -->
@@ -153,20 +152,24 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 § 14. Für die in diesem Bundesgesetz vorgesehenen Fristen gelten die §§ 32 und 33 AVG.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40177115","since":"2015-12-29","amended_by":"BGBl. I Nr. 158/2015"} -->
+<!-- {"label":"§ 15","id":"NOR40188414","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Kosten**
-§ 15. (1) Die durch die Führung der Europa-Wählerevidenz und durch die Übermittlung der Daten an die Länder verursachten Kosten sind von den Gemeinden zu tragen. Der Bund hat an die Gemeinden jedoch hierfür jährlich eine Pauschalentschädigung in der Höhe von 0,50 Euro pro zum 31. Dezember des vorangegangenen Jahres erfasstem Unionsbürger, der nicht die österreichische Staatsangehörigkeit besitzt, zu leisten.
-(2) Der in Abs. 1 festgesetzte Vergütungssatz vermindert oder erhöht sich, beginnend mit dem 1. Jänner 2004, jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index gegenüber der für Jänner 2003 verlautbarten Indexzahl ergibt, wobei Änderungen der Indexzahlen solange nicht zu berücksichtigen sind, als sie zehn Prozent der für Jänner 2002 verlautbarten Indexzahl oder der in der Folge als Bemessungsgrundlage für eine Änderung des Vergütungssatzes herangezogenen Indexzahl nicht übersteigen. Ändert sich der Vergütungssatz, so ist er auf einen ganzen Eurocent-Betrag zu runden und im Bundesgesetzblatt kundzumachen.
+§ 15. (1) Die durch die Führung der Europa-Wählerevidenz verursachten Kosten sind von den Gemeinden zu tragen. Der Bund hat an die Gemeinden jedoch hierfür jährlich eine Pauschalentschädigung in der Höhe von 0,40 Euro (Anm. 1) pro zum 31. Dezember des vorangegangenen Jahres erfasstem Unionsbürger, der nicht die österreichische Staatsangehörigkeit besitzt, zu leisten.
+(2) Der in Abs. 1 festgesetzte Vergütungssatz vermindert oder erhöht sich, beginnend mit dem 1. Jänner 2019, jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2015 oder des an seine Stelle tretenden Index gegenüber der für Jänner 2018 verlautbarten Indexzahl ergibt, wobei Änderungen der Indexzahlen solange nicht zu berücksichtigen sind, als sie zehn Prozent der für Jänner 2018 verlautbarten Indexzahl oder der in der Folge als Bemessungsgrundlage für eine Änderung des Vergütungssatzes herangezogenen Indexzahl nicht übersteigen. Ändert sich der Vergütungssatz, so ist er auf einen ganzen Eurocent-Betrag zu runden und im Bundesgesetzblatt kundzumachen.
 (3) Die Pauschalentschädigungen sind innerhalb von zwei Jahren nach dem in Abs. 1 genannten Zeitpunkt an die Landeshauptmänner anzuweisen. Die Landeshauptmänner haben die Pauschalentschädigungen unverzüglich an die Gemeinden weiterzuleiten. Hat eine Anpassung nach Abs. 2 stattgefunden, so ist für ein Kalenderjahr dennoch der am 31. Dezember dieses Jahres in Geltung gewesene Vergütungssatz anzuwenden.
 (4) Die Pauschalentschädigung für die Stadt Wien ist innerhalb der in Abs. 3 bezeichneten Frist vom Bundesminister für Inneres anzuweisen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 158/2015)
+(___________________
+Anm. 1:
+gemäß BGBl. II Nr. 80/2023 ab 1.4.2023: 0,49 Euro
+gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,54 Euro)
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40137041","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"§ 16","id":"NOR40188415","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Schriftliche Anbringen**
-§ 16. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, können schriftliche Anbringen nach Maßgabe der zur Verfügung stehenden technischen Mittel auch telegraphisch, im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingebracht werden.
+§ 16. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, können schriftliche Anbringen nach Maßgabe der zur Verfügung stehenden technischen Mittel eingebracht werden.
 (2) Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben und sonstigen Schriften sind von den Verwaltungsabgaben des Bundes befreit.
 
 ## § 17
@@ -174,6 +177,12 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 
 **Verweisungen**
 § 17. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40188417","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
+
+§ 18. (1) Beginnend mit dem 1. Jänner 2017 können Daten der Europa-Wählerevidenzen von Gemeinden zum Zweck der Einrichtung des ZeWaeR dem Bundesministerium für Inneres überlassen werden. Ab diesem Zeitpunkt ist das Testen der Applikation im Einvernehmen mit vom Bundesministerium für Inneres hierzu ausgewählten Gemeinden zulässig.
+(2) Am 2. Jänner 2018 haben die Gemeinden die Daten ihrer Europa-Wählerevidenzen mit dem Stand 31. Dezember 2017 in das ZeWaeR zu übertragen und dort weiter zu führen; die bisherigen Wählerevidenzen sind spätestens am 2. März 2018 zu löschen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40088152","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->

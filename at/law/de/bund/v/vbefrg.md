@@ -49,16 +49,17 @@ language_status: "official"
 (2) Für die Teilnahme an der Volksbefragung und die Ausübung des Stimmrechts mittels Stimmkarte sind im Übrigen die Bestimmungen der §§ 36 bis 40 NRWO sinngemäß anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40152921","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40188310","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
-§ 6. (1) Nach Anordnung der Volksbefragung haben die Gemeinden gemäß den folgenden Vorschriften Stimmlisten (Muster Anlage 1) herzustellen.
-(2) Zunächst ist über allfällige, nach den Bestimmungen des Wählerevidenzgesetzes 1973 am Stichtag (§ 2 Abs. 1) anhängige Berichtigungsanträge und Beschwerden unter Beachtung der in den §§ 29 bis 32 NRWO für das Berichtigungs- und Beschwerdeverfahren festgesetzten Fristen zu entscheiden. Nach dem Stichtag einlangende Berichtigungsanträge sind nicht mehr zu berücksichtigen.
-(3) In die Stimmlisten sind sodann die Namen aller Personen aufzunehmen,
-- a) die am Stichtag in der Wählerevidenz der Gemeinde eingetragen waren;
-- b) die spätestens am Tag der Befragung das 16. Lebensjahr vollendet haben;
-- c) deren Stimmberechtigung auf Grund eines nach Abs. 2 durchgeführten Berichtigungs- oder Beschwerdeverfahrens festgestellt wurde.
-(4) Die Stimmlisten müssen spätestens am 21. Tag nach dem Stichtag fertiggestellt sein.
-(5) Die Gemeinden haben den im Nationalrat vertretenen Parteien auf ihr Verlangen Abschriften der Stimmlisten gegen Ersatz der Kosten auszufolgen.
+§ 6. (1) Nach Anordnung der Volksbefragung haben die Gemeinden gemäß den folgenden Vorschriften Stimmlisten herzustellen.
+(2) Zunächst ist über allfällige, nach den Bestimmungen des Wählerevidenzgesetzes 2018 – WEviG, BGBl. I Nr. 106/2016, am Stichtag (§ 2 Abs. 1) anhängige Berichtigungsanträge und Beschwerden unter Beachtung der in den §§ 29 bis 32 NRWO für das Berichtigungs- und Beschwerdeverfahren festgesetzten Fristen zu entscheiden. Nach dem Stichtag einlangende Berichtigungsanträge sind nicht mehr zu berücksichtigen.
+(3) Die Stimmlisten werden mit Hilfe des Zentralen Wählerregisters – ZeWaeR (§ 4 Abs. 1 WEviG) oder in einer lokalen EDV-Applikation durch Import der Daten aus einer hierfür zur Verfügung gestellten Schnittstelle des ZeWaeR erstellt und gegebenenfalls richtiggestellt oder in Papierform erstellt. Für Stimmlisten in Papierform ist das Muster in Anlage 1 zu verwenden. Bei elektronisch erstellten Wählerverzeichnissen hat der Aufbau der Ausdrucke diesem Muster zu entsprechen.
+(4) In die Stimmlisten sind sodann die Namen aller Personen aufzunehmen,
+  - a) die am Stichtag in der Wählerevidenz der Gemeinde eingetragen waren;
+  - b) die spätestens am Tag der Befragung das 16. Lebensjahr vollendet haben;
+  - c) deren Stimmberechtigung auf Grund eines nach Abs. 2 durchgeführten Berichtigungs- oder Beschwerdeverfahrens festgestellt wurde.
+(5) Die Stimmlisten müssen spätestens am einundzwanzigsten Tag nach dem Stichtag fertiggestellt sein.
+(6) Die Gemeinden haben den im Nationalrat vertretenen Parteien über Verlangen Ausdrucke der Stimmlisten gegen Ersatz der Kosten auszufolgen. Die Ausdrucke können mit Hilfe des ZeWaeR hergestellt werden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40143420","since":"2012-12-14","amended_by":"BGBl. I Nr. 106/2012"} -->
@@ -159,9 +160,9 @@ gemäß BGBl. II Nr. 131/2022 ab 1.4.2022 0,77 Euro
 gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 0,86 Euro)
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40137030","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"§ 20","id":"NOR40188311","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
-§ 20. (1) Sofortmeldungen können nach Maßgabe der zur Verfügung stehenden technischen Mittel auch telegraphisch, im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise erfolgen, wenn hierdurch die schnellste Art der Übermittlung gewährleistet ist.
+§ 20. (1) Sofortmeldungen können nach Maßgabe der zur Verfügung stehenden technischen Mittel erfolgen, wenn hierdurch die schnellste Art der Übermittlung gewährleistet ist.
 (2) Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben und sonstigen Schriften sind von den Verwaltungsabgaben des Bundes befreit.
 (3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
