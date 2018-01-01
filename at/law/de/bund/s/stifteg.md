@@ -13,7 +13,7 @@ language_status: "official"
 # Stiftungseingangssteuergesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40178356","since":"2016-01-01","amended_by":"BGBl. I Nr. 160/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40195859","since":"2018-01-01","amended_by":"BGBl. I Nr. 105/2017"} -->
 
 § 1. (1) Der Stiftungseingangssteuer nach diesem Bundesgesetz unterliegen unentgeltliche Zuwendungen an eine privatrechtliche Stiftung oder an damit vergleichbare Vermögensmassen.
 (2) Die Steuerpflicht ist gegeben, wenn
@@ -30,7 +30,7 @@ im Zeitpunkt der Zuwendung einen Wohnsitz, den gewöhnlichen Aufenthalt, den Sit
   - – vergleichbare ausländische juristische Personen aus dem EU/EWR-Raum, die die Verfolgung gemeinnütziger, mildtätiger oder kirchlicher Zwecke durch Vorlage eines jährlichen Tätigkeitsberichts und eines Jahresabschlusses nachweisen;
 - 2. Zuwendungen öffentlich-rechtlicher Körperschaften;
 - 3. Zuwendungen von Todes wegen von Kapitalvermögen im Sinne des § 27 Abs. 3 und 4 des Einkommensteuergesetzes 1988, ausgenommen Anteile an in- und ausländischen Kapitalgesellschaften, wenn auf die daraus bezogenen Einkünfte ein besonderer Steuersatz gemäß § 27a Abs. 1 des Einkommensteuergesetzes 1988 anwendbar ist.
-- 4. Zuwendungen an Privatstiftungen im Sinne des § 4 Abs. 11 Z 1 Einkommensteuergesetz 1988.
+- 4. Zuwendungen an betriebliche Privatstiftungen im Sinne des § 4d Z 1 Einkommensteuergesetz 1988.
 - 5. Zuwendungen von Grundstücken im Sinne des § 2 des Grunderwerbsteuergesetzes 1987.
 
 ## § 2
