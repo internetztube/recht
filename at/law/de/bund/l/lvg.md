@@ -209,7 +209,7 @@ an Dienstleistung entfallen.
 - 3. Diese Zahl vermindert sich entsprechend, wenn die Landesvertragslehrperson nicht vollbeschäftigt ist. Die Zahl erhöht sich entsprechend, wenn das Ausmaß der Unterrichtsverpflichtung überschritten wird.
 - 4. Bei der Anwendung des § 29f Abs. 6 erster Satz VBG tritt an die Stelle des Kalenderjahres das Schuljahr.
 - 5. § 29f Abs. 6 zweiter Satz, Abs. 7 und 8 VBG sind nicht anzuwenden.
-(7) Verwendungen als Lehrkraft in Vollbeschäftigung an einer Schule im Ausland im Rahmen eines Lehrervermittlungs- und -austauschprogrammes aufgrund einer zwischenstaatlichen Vereinbarung sind Fällen des § 29c Abs. 4 Z 2 VBG gleichzuhalten.
+(7) Eine Landesvertragslehrperson, die zur Bildungsdirektorin oder zum Bildungsdirektor gemäß § 7 des Bundesgesetzes über die Einrichtung von Bildungsdirektionen in den Ländern (Bildungsdirektionen-Einrichtungsgesetz – BD-EG), BGBl. I Nr. 138/2017, bestellt wird, ist für die Dauer der Funktion gegen Entfall des Monatsentgelts beurlaubt; diese Beurlaubung gilt als Beurlaubung im Sinne des § 29b Abs. 2 VBG. Verwendungen als Lehrkraft in Vollbeschäftigung an einer Schule im Ausland im Rahmen eines Lehrervermittlungs- und -austauschprogrammes aufgrund einer zwischenstaatlichen Vereinbarung sind Fällen des § 29c Abs. 4 Z 2 VBG gleichzuhalten.
 (8) § 13e GehG ist auf Landesvertragslehrpersonen mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle des gesetzlichen Pensionsalters das Regelpensionsalter nach § 253 ASVG tritt.
 
 ## § 13
@@ -270,14 +270,14 @@ an Dienstleistung entfallen.
 
 **Entgelt**
 § 18. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
-| in der Entlohnungs-stufe | Euro |
-| 1 | 2 578,8 |
-| 2 | 2 937,9 |
-| 3 | 3 298,1 |
-| 4 | 3 658,2 |
-| 5 | 4 018,5 |
-| 6 | 4 378,7 |
-| 7 | 4 601,3 |
+| in der Entlohnungsstufe | Euro |
+| 1 | 2 638,9 |
+| 2 | 3 006,4 |
+| 3 | 3 374,9 |
+| 4 | 3 743,4 |
+| 5 | 4 112,1 |
+| 6 | 4 480,7 |
+| 7 | 4 708,5 |
 (2) Bei der Anwendung des § 15 Abs. 4 und 5 VBG gelten
 - 1. Vertragsbedienstete im Pädagogischen Dienst, die einen Bachelor of Education im Ausmaß von 180 oder 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 erworben haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
 - 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen.
@@ -309,8 +309,8 @@ an Dienstleistung entfallen.
 (6) Eine Betrauung mit der Funktion Praxisschulunterricht liegt vor, wenn die Vertragslehrperson an einer Praxisschule (außerhalb von Blockpraktika) zur Erteilung praxisschulmäßigen Unterrichts im Umfang von mindestens zwei Halbtagen je Woche herangezogen wird. Sollten zu wenige Vertragslehrpersonen zur Verfügung stehen, kann diese Dienstzulage auch für einen Halbtag je Woche gewährt werden, wobei der zustehende Betrag gemäß Abs. 9 in diesen Fällen zu halbieren ist.
 (7) Die Anzahl der Vertragslehrpersonen, die an der Schule mit der Funktion Schülerberatung (Abs. 2), Berufsorientierungskoordination (Abs. 3) und Lerndesign Neue Mittelschule (Abs. 4) betraut werden dürfen, ist unter Bedachtnahme auf die Zahl der zu betreuenden Schülerinnen und Schüler und auf mit entsprechenden Aufgaben betraute Lehrkräfte, die den Bestimmungen dieses Abschnittes nicht unterliegen, durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
 (Anm.: Abs. 8 tritt mit 1.9.2019 in Kraft)
-(9) Die Dienstzulage gemäß Abs. 1 Z 2 bis 6 beträgt jeweils 160,1 €.
-(10) Landesvertragslehrpersonen, auf die § 8 Abs. 17 Z 2 anzuwenden ist, gebührt eine Dienstzulage in Höhe von 320,2 €, ab einer Funktionsdauer von fünf Jahren in Höhe von 480,3 €.
+(9) Die Dienstzulage gemäß Abs. 1 Z 2 bis 6 beträgt jeweils 163,8 €.
+(10) Landesvertragslehrpersonen, auf die § 8 Abs. 17 Z 2 anzuwenden ist, gebührt eine Dienstzulage in Höhe von 327,7 €, ab einer Funktionsdauer von fünf Jahren in Höhe von 491,5 €.
 (11) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 bis 4 und gemäß Abs. 10 ist § 21 Abs. 1 VBG nicht anzuwenden.
 
 ## § 20
@@ -322,8 +322,8 @@ an Dienstleistung entfallen.
 | Funktionsdauer | bei Zuordnung der Schule/Leitungsfunktion zur Kategorie |
 | A | B | C | D |
 | Euro |
-| bis zu 5 Jahre | 639,3 | 1 119,6 | 1 332,0 | 1 545,4 |
-| mehr als 5 Jahre | 746,1 | 1 332,0 | 1 545,4 | 1 758,9 |
+| bis zu 5 Jahre | 654,2 | 1 145,7 | 1 363,0 | 1 581,4 |
+| mehr als 5 Jahre | 763,5 | 1 363,0 | 1 581,4 | 1 799,9 |
 (3) Bei Leitung mehrerer Schulen ist die Dienstzulage nach der den Schulen insgesamt zugewiesenen Lehrkräften in Vollbeschäftigungsäquivalenten und der Komplexität der Struktur der Schulen zu bemessen.
 
 ## § 21
@@ -332,8 +332,8 @@ an Dienstleistung entfallen.
 **Dienstzulage für die Funktion Stellvertretung der Leitung an Berufsschulen**
 § 21. (1) Landesvertragslehrpersonen, die mit der Funktion Stellvertretung der Leitung an Berufsschulen betraut sind, gebührt eine Dienstzulage.
 (2) Die Dienstzulage gemäß Abs. 1 beträgt
-- 1. wenn die Minderung der Unterrichtsverpflichtung zwölf Wochenstunden beträgt: 533,6 €,
-- 2. wenn die Minderung der Unterrichtsverpflichtung 24 Wochenstunden beträgt: 639,3 €.
+- 1. wenn die Minderung der Unterrichtsverpflichtung zwölf Wochenstunden beträgt: 546,0 €,
+- 2. wenn die Minderung der Unterrichtsverpflichtung 24 Wochenstunden beträgt: 654,2 €.
 
 ## § 21a
 <!-- {"label":"§ 21a","id":"NOR40159352","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -361,7 +361,7 @@ an Dienstleistung entfallen.
 § 23. (1) Überschreitet die Landesvertragslehrperson durch dauernde Unterrichtserteilung oder qualifizierte Betreuung von Lernzeiten gemäß § 8 Abs. 2 Z 1 das Ausmaß von 24 Wochenstunden gemäß § 8 Abs. 3, so gebührt ihr hiefür an Stelle der in § 22 Abs. 1 VBG in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren eine besondere Vergütung. Aus Tätigkeiten gemäß § 8 Abs. 3 dritter Satz besteht weder Anspruch auf eine besondere Vergütung noch auf die in § 22 Abs. 1 VBG in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren. Im Vertretungsfall ist die Lehrfächerverteilung entsprechend abzuändern, sobald feststeht, dass die Vertretungsdauer zwei Wochen übersteigen wird.
 (2) Die Vergütung beträgt für jede Unterrichts- oder Betreuungsstunde, mit der das Ausmaß von 24 Wochenstunden in der betreffenden Kalenderwoche (Montag bis Sonntag) überschritten wird, 1,3% des Monatsentgelts gemäß § 18; für die Bemessung sind Dienstzulagen, Vergütungen und Abgeltungen dem Monatsentgelt nicht zuzuzählen. Fällt die betreffende Kalenderwoche in zwei Kalendermonate und steht für diese Monate das Monatsentgelt in unterschiedlicher Höhe zu, sind die unterschiedlichen Bemessungsgrundlagen in dem Ausmaß anteilig heranzuziehen, der den Anteilen der auf die beiden Monate entfallenden Teile der Kalenderwoche entspricht.
 (3) Die Vergütung für dauernde Mehrdienstleistungen ist nach Maßgabe des § 61 Abs. 5 bis 7 GehG einzustellen.
-(4) Einer Landesvertragslehrperson, die außerhalb ihrer laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung einer vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderten Lehrkraft herangezogen wird, gebührt für jede Vertretungsstunde, die im jeweiligen Unterrichtsjahr über 24 Vertretungsstunden hinausgeht, eine Vergütung von 36,0 €. Auf Landesvertragslehrpersonen in Teilbeschäftigung tritt an die Stelle von 24 Vertretungsstunden die ihrem Beschäftigungsausmaß entsprechende anteilige Zahl von Vertretungsstunden. Auf Landesvertragslehrpersonen an Berufsschulen gebührt die Vergütung bereits ab der ersten Vertretungsstunde pro Woche.
+(4) Einer Landesvertragslehrperson, die außerhalb ihrer laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung einer vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderten Lehrkraft herangezogen wird, gebührt für jede Vertretungsstunde, die im jeweiligen Unterrichtsjahr über 24 Vertretungsstunden hinausgeht, eine Vergütung von 36,8 €. Auf Landesvertragslehrpersonen in Teilbeschäftigung tritt an die Stelle von 24 Vertretungsstunden die ihrem Beschäftigungsausmaß entsprechende anteilige Zahl von Vertretungsstunden. Auf Landesvertragslehrpersonen an Berufsschulen gebührt die Vergütung bereits ab der ersten Vertretungsstunde pro Woche.
 (5) Auf Landesvertragslehrpersonen, deren Beschäftigungsausmaß herabgesetzt ist, die in Teilbeschäftigung stehen oder eine Teilzeitbeschäftigung nach dem Mutterschutzgesetz 1979 – MSchG, BGBl. Nr. 409/1980, oder nach dem Väter-Karenzgesetz – VKG, BGBl. Nr. 299/1990, in Anspruch nehmen, sind die Abs. 1 und 2 mit folgenden Abweichungen anzuwenden:
 - 1. Das dem Beschäftigungsausmaß entsprechende Unterrichtsausmaß der Landesvertragslehrperson gilt als Unterrichtsausmaß im Sinne des Abs. 1.
 - 2. Für Zeiten, mit denen die Landesvertragslehrperson lediglich das Ausmaß des herabgesetzten – und nicht des vollen – Unterrichtsausmaßes überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,2% des Monatsentgeltes gemäß § 18.
@@ -370,8 +370,8 @@ an Dienstleistung entfallen.
 <!-- {"label":"§ 24","id":"NOR40199691","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
 
 **Abgeltung für mehrtägige Schulveranstaltungen**
-§ 24. (1) Der Vertragslehrperson gebührt für die Teilnahme an mindestens zweitägigen Schulveranstaltungen, sofern sie die pädagogisch-inhaltliche Betreuung einer Schülergruppe innehat, eine Abgeltung in Höhe von 39,0 € pro Tag.
-(2) Der Vertragslehrperson gebührt für die Leitung einer mehrtägigen Schulveranstaltung mit einer mindestens viertägigen Dauer eine Abgeltung von 191,9 €.
+§ 24. (1) Der Vertragslehrperson gebührt für die Teilnahme an mindestens zweitägigen Schulveranstaltungen, sofern sie die pädagogisch-inhaltliche Betreuung einer Schülergruppe innehat, eine Abgeltung in Höhe von 39,9 € pro Tag.
+(2) Der Vertragslehrperson gebührt für die Leitung einer mehrtägigen Schulveranstaltung mit einer mindestens viertägigen Dauer eine Abgeltung von 196,4 €.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40159356","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -431,6 +431,7 @@ des Landeslehrer-Dienstrechtsgesetzes anzuwenden sind,
 - 2. in den Entlohnungsgruppen l 2 bei Erfüllung der für die Verwendung als Lehrer an einer Volksschule, Neuen Mittelschule, Hauptschule, Sonderschule, Polytechnischen Schule oder Berufsschule erforderlichen Ernennungserfordernisse die der absolvierten Lehramtsausbildung entsprechende Verwendungsbezeichnung „Volksschullehrerin“ oder „Volksschullehrer“, „Lehrerin an der Neuen Mittelschule“ oder „Lehrer an der Neuen Mittelschule“, „Hauptschullehrerin“ oder „Hauptschullehrer“, „Sonderschullehrerin“ oder „Sonderschullehrer“, „Lehrerin der Polytechnischen Schule“ oder „Lehrer der Polytechnischen Schule“ oder „Berufsschullehrerin“ oder „Berufsschullehrer“ sowie
 - 3. als Lehrperson für einzelne Gegenstände die Verwendungsbezeichnung mit einem den betreffenden Unterrichtsgegenstand bezeichnenden Zusatz: zB „Religionslehrerin“ oder „Religionslehrer“, „Sprachlehrerin“ oder „Sprachlehrer“, „Lehrerin für Leibesübungen“ oder „Lehrer für Leibesübungen“, „Lehrerin für Musikerziehung“ oder „Lehrer für Musikerziehung“ sowie „Lehrerin für Werkerziehung“ oder „Lehrer für Werkerziehung“.
 (7) Abweichend von Abs. 6 führt die Leiterin oder der Leiter einer Schule die Verwendungsbezeichnung „Direktorin“ oder „Direktor“ sowie die an einer Berufsschule gemäß § 52 Abs. 11 zur Stellvertreterin oder zum Stellvertreter der Leiterin oder des Leiters bestellte Landeslehrperson die Verwendungsbezeichnung „Berufsschuldirektorin-Stellvertreterin“ oder „Berufsschuldirektorin-Stellvertreter“ oder „Berufsschuldirektor-Stellvertreterin“ oder „Berufsschuldirektor-Stellvertreter“.
+(8) Eine Landesvertragslehrperson, die zur Bildungsdirektorin oder zum Bildungsdirektor gemäß § 7 des Bundesgesetzes über die Einrichtung von Bildungsdirektionen in den Ländern (Bildungsdirektionen-Einrichtungsgesetz – BD-EG), BGBl. I Nr. 138/2017, bestellt wird, ist für die Dauer der Funktion gegen Entfall des Monatsentgelts beurlaubt; diese Beurlaubung gilt als Beurlaubung im Sinne des § 29b Abs. 2 VBG.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40159359","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
