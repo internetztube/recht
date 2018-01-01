@@ -217,13 +217,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 11. Die Dienstgeber (§ 13) haben jeden von ihnen beschäftigten, in der Kranken- oder Unfallversicherung Versicherten binnen einer Woche nach Beginn der Versicherung bei der Versicherungsanstalt anzumelden und binnen einer Woche nach dem Ende der Versicherung bei dieser abzumelden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40110469","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 12","id":"NOR40172683","since":"2018-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
 **Meldung von Änderungen**
-§ 12. (1) Die Dienstgeber (§ 13) haben während des Bestandes der Versicherung jede für diese bedeutsame Änderung im Dienstverhältnis, wie Änderung der Beitragsgrundlage, Unterbrechung und Wiedereintritt des Gehaltsanspruches, Antritt und Dauer eines Urlaubes gegen Einstellung der Bezüge, binnen einer Woche der Versicherungsanstalt zu melden.
-(2) Die Versicherungsanstalt kann mit dem Dienstgeber (§ 13) ein schriftliches Übereinkommen treffen, wonach er an Stelle der in Abs. 1 vorgeschriebenen Meldungen Listen an den Zahltagen oder nach Ablauf eines jeden Kalendermonates vorlegt. Die Versicherungsanstalt kann für diese Listen Vordrucke auflegen.
-(3) Der/Die Dienstgeber/in hat vor der Einzahlung der Beiträge mittels elektronischer Datenfernübertragung (§ 15a) die Gesamtsumme der im Beitragszeitraum anfallenden Beitragsgrundlagen und Beiträge zu melden (Beitragsnachweisung). Die Frist für die Vorlage der Beitragsnachweisung endet mit dem letzten Tag der Einzahlungsfrist.
-(4) Der/Die Dienstgeber/in hat die Summe der allgemeinen Beitragsgrundlagen sowie der Sonderzahlungen und die Adresse der Arbeitsstätte am 31. Dezember bzw. am letzten Beschäftigungstag des Jahres zu melden (Beitragsgrundlagennachweis). Die Meldung hat mittels elektronischer Datenfernübertragung bis Ende Februar des folgenden Kalenderjahres zu erfolgen. Wird das Dienstverhältnis beendet, so hat die Übermittlung des Beitragsgrundlagennachweises bis zum Ende des Folgemonates zu erfolgen.
+§ 12. (1) Die Dienstgeber (§ 13) haben während des Bestandes der Pflichtversicherung jede bedeutsame Änderung im Beschäftigungsverhältnis, die nicht von der Meldung nach Abs. 2 umfasst ist, innerhalb von sieben Tagen der Versicherungsanstalt zu melden. Jedenfalls zu melden ist der Wechsel des Abfertigungssystems nach § 47 BMSVG oder nach vergleichbaren österreichischen Rechtsvorschriften.
+(2) Die Dienstgeber haben vor der Einzahlung der Beiträge die monatlichen Beitragsgrundlagen und Beiträge für jede versicherte Person zu melden. Die Frist für die Vorlage der monatlichen Beitragsgrundlagenmeldung endet mit dem letzten Tag der Einzahlungsfrist.
+(3) Die Dienstgeber haben die Adresse der Arbeitsstätte am 31. Dezember oder am letzten Beschäftigungstag des Jahres zu melden. Die Meldung hat mittels elektronischer Datenfernübertragung bis Ende Februar des folgenden Kalenderjahres zu erfolgen.
 
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR12095474","since":"1996-01-01","amended_by":"BGBl. Nr. 832/1995"} -->
@@ -264,10 +263,10 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 15. Die Leistungsempfänger sind verpflichtet, jede Änderung in den für den Fortbestand ihrer Bezugsberechtigung maßgebenden Verhältnissen sowie jede Änderung ihres Wohnsitzes binnen zwei Wochen der Versicherungsanstalt zu melden.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR40110471","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 15a","id":"NOR40172684","since":"2018-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
 **Form der Meldungen**
-§ 15a. (1) Die Meldungen nach § 11 sowie nach § 12 Abs. 1 sind mittels elektronischer Datenfernübertragung zu erstatten. Sie gelten dann als ordnungsgemäß erstattet, wenn sie alle wesentlichen Angaben enthalten, die für die Durchführung der Versicherung notwendig sind.
+§ 15a. (1) Die Meldungen nach den §§ 11 und 12 sind mittels elektronischer Datenfernübertragung zu erstatten. Sie gelten dann als ordnungsgemäß erstattet, wenn sie alle wesentlichen Angaben enthalten, die für die Durchführung der Versicherung notwendig sind.
 (2) Das Einlangen der Meldungen ist mittels elektronischer Datenfernübertragung zu bestätigen.
 (3) Meldungen dürfen nur dann außerhalb elektronischer Datenfernübertragung ordnungsgemäß erstattet werden, wenn die Meldung nachweisbar durch unverschuldeten Ausfall eines wesentlichen Teiles der Datenfernübertragungseinrichtung technisch ausgeschlossen war.
 
@@ -767,7 +766,7 @@ gewährt werden.
 Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit und der Mutterschaft werden auch die notwendigen Reise(Fahrt)- und Transportkosten (§§ 82 und 83) gewährt.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40120570","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 53","id":"NOR40196078","since":"2018-01-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **Eintritt des Versicherungsfalles**
 § 53. Der Versicherungsfall gilt als eingetreten:
