@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Zur Herbeiführung eines Lastenausgleiches im Interesse der Familie werden die nach diesem Bundesgesetz vorgesehenen Leistungen gewährt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40176587","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40198305","since":"2018-01-01","amended_by":"BGBl. I Nr. 156/2017"} -->
 
 **ABSCHNITT I**
 **Familienbeihilfe**
@@ -97,7 +97,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (4) Kein Anspruch auf Familienbeihilfe besteht für Kinder, für die Anspruch auf eine gleichartige ausländische Beihilfe besteht. Die Gewährung einer Ausgleichszahlung (§ 4 Abs. 2) wird dadurch nicht ausgeschlossen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40209076","since":"2016-01-01","amended_by":"BGBl. I Nr. 77/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40209075","since":"2018-01-01","amended_by":"BGBl. I Nr. 77/2018"} -->
 
 § 6. (1) Anspruch auf Familienbeihilfe haben auch minderjährige Vollwaisen, wenn
 - a) sie im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben,
@@ -136,7 +136,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40163692","since":"2016-01-01","amended_by":"BGBl. I Nr. 53/2014"} -->
+<!-- {"label":"§ 8","id":"NOR40163693","since":"2018-01-01","amended_by":"BGBl. I Nr. 53/2014"} -->
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
 (2) Die Familienbeihilfe beträgt monatlich
@@ -226,9 +226,9 @@ gemäß BGBl. II Nr. 314/2024 für 2025: 24,4 €)
 § 12a. Die Familienbeihilfe gilt nicht als eigenes Einkommen des Kindes.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12111645","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 13","id":"NOR40192179","since":"2018-01-01","amended_by":"BGBl. I Nr. 40/2017"} -->
 
-§ 13. Über Anträge auf Gewährung der Familienbeihilfe hat das nach dem Wohnsitz oder dem gewöhnlichen Aufenthalt der antragstellenden Person zuständige Finanzamt zu entscheiden. Insoweit einem Antrag nicht oder nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
+§ 13. Über Anträge auf Gewährung der Familienbeihilfe hat das Wohnsitzfinanzamt der antragstellenden Person zu entscheiden. Insoweit einem Antrag nicht oder nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40148906","since":"2013-09-01","amended_by":"BGBl. I Nr. 60/2013"} -->
