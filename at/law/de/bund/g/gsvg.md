@@ -846,7 +846,7 @@ Soweit aus diesem Grund Beiträge zur Pflichtversicherung in der Kranken-, Pensi
 § 43a. Der Versicherungsträger und das Bundesministerium für soziale Sicherheit und Generationen sowie das Bundesministerium für Gesundheit und Frauen haben die Versicherten (LeistungsbezieherInnen) über ihre Rechte und Pflichten nach diesem Bundesgesetz zu informieren und aufzuklären.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40167791","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 44","id":"NOR40167797","since":"2018-01-01"} -->
 
 **Unterstützungsfonds**
 § 44. (1) Der Versicherungsträger kann einen Unterstützungsfonds anlegen.
@@ -860,7 +860,7 @@ Soweit aus diesem Grund Beiträge zur Pflichtversicherung in der Kranken-, Pensi
 nicht übersteigen.
 (4) Die Mittel des Unterstützungsfonds können in besonders berücksichtigungswürdigen Fällen, insbesondere in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse der zu unterstützenden Person, verwendet werden
 - 1. für Unterstützungen nach Maßgabe der hiefür vom Vorstand zu erlassenden Richtlinien;
-- 2. für Überbrückungshilfe in Form von Zuschüssen zu den Beiträgen zur Pensions- und Krankenversicherung nach Maßgabe der hiefür vom Vorstand zu erlassenden Richtlinien, die zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Gesundheit bedürfen.
+(Anm.: Z 2 tritt mit Ablauf des 31.12.2017 außer Kraft.)
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12098520","since":"1990-07-01"} -->
