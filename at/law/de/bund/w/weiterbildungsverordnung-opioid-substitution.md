@@ -50,19 +50,19 @@ language_status: "official"
 (2) Der Bundesminister für Gesundheit kann in Fragen der Weiterbildung auf dem Gebiet der Substitutionsbehandlung den Ausschuss für die Qualität und Sicherheit in der Substitutionsbehandlung (§ 23k der Suchtgiftverordnung) befassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40114122","since":"2009-12-24","amended_by":"BGBl. II Nr. 487/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40198776","since":"2018-01-01","amended_by":"BGBl. II Nr. 293/2017"} -->
 
 **Organisation der Weiterbildung**
 § 4. (1) Die Österreichische Ärztekammer hat im Zusammenwirken mit den Ärztekammern in den Bundesländern, den Medizinischen Universitäten, den medizinischen Fachgesellschaften sowie den Ämtern der Landesregierungen die Organisation und Durchführung eines unter Bedachtnahme auf die zur Sicherstellung der Patientenversorgung erforderliche Zahl qualifizierter Ärzte und Ärztinnen ausreichenden Weiterbildungsangebotes sicherzustellen.
 (2) Das Weiterbildungsangebot hat dem Stand der Wissenschaft zu entsprechen, die Multidisziplinarität der Behandlung von Suchterkrankungen zu berücksichtigen und den bewährten Methoden der berufsbegleitenden Erwachsenenbildung Rechnung zu tragen.
-(2a) Basismodul sowie vertiefende Weiterbildungsmodule für die umfassende Qualifikation zur Substitutionsbehandlung (§ 3 Abs. 1) haben bundesweit einheitlich spezifische Kenntnisse auf allen im Rahmen der Substitutionsbehandlung maßgeblichen Gebieten zu vermitteln, einschließlich des erforderlichen Wissens über Sucht und Substanzabhängigkeit, klinische Syndrome und Entzugssyndrome aller relevanten Suchtmittel und Substanzen, klinisch-pharmakologische und psychiatrische Grundlagen, Behandlungsansätze und -möglichkeiten bei Substanzabhängigkeit, die praktische Durchführung der Substitutionsbehandlung unter Beachtung von Begleiterkrankungen sowie die einschlägigen Rechtsgrundlagen. 20 Einheiten des Basismoduls können im Wege des E-Learnings absolviert werden. Für die vertiefende Weiterbildung sind Veranstaltungen vorzusehen, die unter Berücksichtigung der Interdisziplinarität der Behandlung von Suchterkrankungen Gelegenheit zum kollegialen Austausch bieten.
+(2a) Basismodul sowie vertiefende Weiterbildungsmodule für die umfassende Qualifikation zur Substitutionsbehandlung (§ 3 Abs. 1) haben bundesweit einheitlich spezifische Kenntnisse auf allen im Rahmen der Substitutionsbehandlung maßgeblichen Gebieten zu vermitteln, einschließlich des erforderlichen Wissens über Sucht und Substanzabhängigkeit, klinische Syndrome und Entzugssyndrome aller relevanten Suchtmittel und Substanzen, klinisch-pharmakologische und psychiatrische Grundlagen, Behandlungsansätze und -möglichkeiten bei Substanzabhängigkeit, die praktische Durchführung der Substitutionsbehandlung unter Beachtung von Begleiterkrankungen sowie die einschlägigen Rechtsgrundlagen. 20 Einheiten des Basismoduls sind im Wege des E-Learnings zu absolvieren. Das Basismodul wird mit einem Multiple Choice Test abgeschlossen, in dem die auf allen maßgeblichen Gebieten erworbenen Kenntnisse nachzuweisen sind. Für die vertiefende Weiterbildung sind Veranstaltungen vorzusehen, die unter Berücksichtigung der Interdisziplinarität der Behandlung von Suchterkrankungen Gelegenheit zum kollegialen Austausch bieten.
 (2b) Basismodul und vertiefende Weiterbildungsmodule für die eingeschränkte Qualifikation zur Weiterbehandlung (§ 3 Abs. 1a) haben bundesweit einheitlich jene Kenntnisse aus den im Abs. 2a genannten Gebieten zu vermitteln, die für die Weiterbehandlung von bereits auf ein Substitutionsmittel eingestellten Patienten erforderlich sind. Abs. 2a letzter Satz ist anzuwenden.
 (3) Die Österreichische Ärztekammer hat als Lehrbeauftragte Personen heranzuziehen, die hinsichtlich des jeweiligen Weiterbildungsinhalts über die entsprechende Qualifikation und Erfahrung verfügen und deren fachliche Unabhängigkeit sichergestellt ist. Die Qualifikation und Erfahrung kann sich auf eine universitäre Lehrbefugnis, auf einschlägige wissenschaftliche Forschungstätigkeit oder auf mehrjährige einschlägige Berufserfahrung gründen. Zum Nachweis der fachlichen Unabhängigkeit sind der Österreichischen Ärztekammer die Beziehungen zu Interessenvertretungen, zu Auftraggebern, insbesondere der pharmazeutischen Industrie sowie der Medizinprodukteindustrie, einschließlich der Art und Höhe allfälliger Zuwendungen offen zu legen. Lehrbeauftragte haben alle Umstände, die eine sachliche Wahrnehmung ihrer Lehrtätigkeit beeinträchtigen könnten, von sich aus aufzuzeigen.
 (4) Die Ärztekammer jenes Bundeslandes, in deren Wirkungsbereich die betreffende Weiterbildungsveranstaltung besucht wurde, hat die erfolgreiche Absolvierung des Basismoduls sowie der jeweiligen vertiefenden Weiterbildung zu bestätigen.
 (5) Die Österreichische Ärztekammer hat dem Bundesminister für Gesundheit jährlich bis längstens 31. Jänner schriftlich über die Entwicklungen bei der Organisation und Durchführung der Weiterbildung in den Bundesländern im vorangegangenen Kalenderjahr zu berichten. Der Bericht hat jeweils auch die Zahl jener Ärzte/Ärztinnen und Amtsärzte/Amtsärztinnen mit einzuschließen, die im Berichtsjahr die Weiterbildung im Rahmen der Basismodule begonnen, fortgesetzt oder abgeschlossen haben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40129181","since":"2011-06-16","amended_by":"BGBl. II Nr. 179/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40198777","since":"2018-01-01","amended_by":"BGBl. II Nr. 293/2017"} -->
 
 **Liste der zur Substitutionsbehandlung qualifizierten Ärzte und Ärztinnen**
 § 5. (1) Ärzte und Ärztinnen, die beabsichtigen, sich im Rahmen ihrer Berufsausübung der Substitutionsbehandlung zuzuwenden, haben der Bezirksverwaltungsbehörde das Vorliegen der entsprechenden Qualifikation nachzuweisen. Die Zuständigkeit der Bezirksverwaltungsbehörde richtet sich nach dem Berufssitz oder Dienstort, an dem sich der Arzt oder die Ärztin der Durchführung der Substitutionsbehandlung zuwenden will.
@@ -78,25 +78,8 @@ language_status: "official"
 - 5. Berufssitz oder Dienstort, an dem der Arzt oder die Ärztin die Substitutionsbehandlung durchführt,
 - 6. Art der Qualifikation (Indikation und Einstellung, ausschließlich Weiterbehandlung),
 - 7. Datum der Eintragung in die Liste sowie jeder Änderung.
-Die Liste ist auf einer vom Bundesministerium für Gesundheit dafür zur Verfügung gestellten und entsprechend dem Stand der Technik gesicherten, nach Bundesländern und Bezirken gegliederten Datenbank zu führen. Sie ist nicht öffentlich. Der Zugang zur Datenbank nach Abs. 3a und 3b darf daher nur über eine technische Schnittstelle, die einen autorisierten Zugang sicherstellt, eingeräumt werden. Mit Ausnahme der listenführenden Bezirksverwaltungsbehörde darf der Zugang zur Datenbank nur zum Zweck der Einsichtnahme eingeräumt werden.
-(3a) Den Zugang zur Datenbank haben einzuräumen:
-- 1. das Bundesministerium für Gesundheit
-  - a. den Ämtern der Landesregierungen,
-  - b. dem Hauptverband der österreichischen Sozialversicherungsträger,
-  - c. den nicht an der zentralen Datenspeicherung des Hauptverbandes der österreichischen Sozialversicherungsträger teilnehmenden Krankenfürsorgeeinrichtungen,
-  - d. der Österreichischen Ärztekammer,
-  - e. der Österreichischen Apothekerkammer,
-  - f. den vom Bundesministerium für Gesundheit gemäß § 15 des Suchtmittelgesetzes im Bundesgesetzblatt kundgemachten Einrichtungen,
-  - g. den in die Ärzteliste eingetragenen Ärzten und Ärztinnen und den Krankenanstalten,
-- 2. die Ämter der Landesregierungen den Bezirksverwaltungsbehörden als Gesundheitsbehörden, soweit diese den Zugang zur Datenbank zur Listenführung oder zur Einsicht in die Liste im Rahmen der Wahrnehmung ihrer Aufgaben benötigen,
-- 3. der Hauptverband der österreichischen Sozialversicherungsträger den sozialen Krankenversicherungsträgern sowie den an der zentralen Datenspeicherung des Hauptverbandes der österreichischen Sozialversicherungsträger teilnehmenden Krankenfürsorgeeinrichtungen, soweit diese die Einsicht in die Liste zur Wahrnehmung ihrer Aufgaben benötigen,
-- 4. die Österreichische Ärztekammer den Ärztekammern in den Bundesländern,
-- 5. die Österreichische Apothekerkammer ihren Geschäftsstellen in den Bundesländern und den Apotheken.
-(3b) Den Zugang zur Datenbank zwecks Einsicht in die Liste dürfen ferner einräumen:
-- 1. die Ämter der Landesregierungen den mit den Aufgaben der Drogenkoordination beauftragten Stellen,
-- 2. die Österreichische Ärztekammer und die Ärztekammern in den Bundesländern den in die Ärzteliste eingetragenen Ärzten und Ärztinnen.
-(3c) Die gemäß Abs. 3 bis 3b zur Liste Zugangsberechtigten sind ermächtigt, im Einzelfall über Anfrage Auskunft über die in der Liste eingetragenen Ärzte und Ärztinnen zu erteilen. Die Auskunft darf auch durch Gewährung der Einsicht in die Liste erteilt werden.
-(3d) Das Bundesministerium für Gesundheit darf die Daten gemäß Abs. 3 Z 1, 3 und 5 für den online-Betrieb des bundesweiten Substitutionsregisters gemäß § 25 Abs. 2 in Verbindung mit § 24b Abs. 1 Z 2 des Suchtmittelgesetzes verwenden.
+Die Liste ist auf einer vom Bundesministerium für Gesundheit und Frauen dafür zur Verfügung gestellten und entsprechend dem Stand der Technik gesicherten, nach Bundesländern und Bezirken gegliederten Datenbank zu führen und vom Bundesministerium für Gesundheit und Frauen hinsichtlich der Daten gemäß Z 1 und 3 bis 6 der Öffentlichkeit in der jeweils aktuellen Fassung in elektronischer Form zugänglich zu machen.
+(3a) Das Bundesministerium für Gesundheit und Frauen darf die Daten gemäß Abs. 3 Z 1, 3 und 5 für den online-Betrieb des bundesweiten Substitutionsregisters gemäß § 25 Abs. 2 in Verbindung mit § 24b Abs. 1 Z 2 des Suchtmittelgesetzes verwenden.
 (4) Die Bezirksverwaltungsbehörde hat im In- oder Ausland absolvierte Weiterbildungszeiten nach Anhörung der Österreichischen Ärztekammer unter der Voraussetzung der Gleichwertigkeit auf die für die Basisweiterbildung vorgesehene Dauer anzurechnen. Als gleichwertig gilt eine im In- oder Ausland absolvierte Weiterbildung, wenn sie die umfassende Qualifikation für Indikationstellung und Einstellung (§ 3 Abs. 1) oder die für die Weiterbehandlung (§ 3 Abs. 1a) erforderlichen Kenntnisse vermittelt hat.
 
 ## § 6
@@ -114,6 +97,20 @@ Die Liste ist auf einer vom Bundesministerium für Gesundheit dafür zur Verfüg
 § 7. (1) Die Bezirksverwaltungsbehörde hat nach Anhörung der Österreichischen Ärztekammer mit Bescheid unverzüglich die Streichung von der Liste vorzunehmen, wenn ihr zur Kenntnis gelangt, dass eine Voraussetzung für die Eintragung weggefallen ist oder nicht vorgelegen hat, der Arzt oder die Ärztin ärztlichen Berufspflichten nicht nachkommt oder sonst gröblich oder wiederholt gegen diese Berufspflichten verstoßen hat. Darüber hinaus ist der Arzt oder die Ärztin wegen Ablaufs der Frist von der Liste unverzüglich zu streichen, sofern sich aus § 6 nicht anderes ergibt. Die Österreichische Ärztekammer hat der Bezirksverwaltungsbehörde alle ihr zur Kenntnis gelangenden Umstände, die einer weiteren Eintragung in der Liste entgegenstehen, unverzüglich mitzuteilen.
 (2) Im Fall der Streichung ist die bisherige Eintragung in Evidenz zu halten.
 (3) Die Bezirksverwaltungsbehörde kann nach Anhörung der Österreichischen Ärztekammer anstelle der Streichung die Eintragung unter der Bedingung des Nachweises der erforderlichen Qualifikationsmaßnahmen aufrecht erhalten, wenn sich erweist, dass bei einem Arzt oder einer Ärztin in einzelnen Bereichen die für die Durchführung der Substitutionsbehandlung nach Maßgabe des Standes der ärztlichen Wissenschaft und Erfahrung erforderlichen Kenntnisse nicht vorliegen.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40198779","since":"2018-01-01","amended_by":"BGBl. II Nr. 293/2017"} -->
+
+**Wiedereintragung in die Liste**
+§ 7a. (1) Erfolgte die Streichung von der Liste, weil die Ärztin/der Arzt ärztlichen Berufspflichten nicht nachgekommen ist oder sonst gröblich oder wiederholt gegen diese Berufspflichten verstoßen hat, so hat die Ärztin/der Arzt, wenn sie/er eine Wiedereintragung in die Liste anstrebt, der zuständigen Bezirksverwaltungsbehörde neben dem Qualifikationsnachweis gemäß § 5 Abs. 2 Z 1 die folgenden Nachweise vorzulegen:
+- 1. für die umfassende Qualifikation zur Substitutionsbehandlung gemäß § 1 Abs. 1 Z 1 Nachweise über die
+  - a. nochmalige erfolgreiche Absolvierung der Basisweiterbildung gemäß § 3 Abs. 1 Z 1 in Verbindung mit § 4 Abs. 2a,
+  - b. Absolvierung eines Praktikums in einer Einrichtung gemäß § 15 SMG im Ausmaß von zumindest acht Stunden;
+- 2. für die eingeschränkte Qualifikation zur Weiterbehandlung gemäß § 1 Abs. 1 Z 2 Nachweise über die
+  - a. nochmalige erfolgreiche Absolvierung der Basisweiterbildung gemäß § 3 Abs. 1a Z 1 in Verbindung mit § 4 Abs. 2b,
+  - b. Absolvierung eines Praktikums in einer Einrichtung gemäß § 15 SMG im Ausmaß von zumindest acht Stunden.
+(2) Die Ärztekammer jenes Bundeslandes, in deren Wirkungsbereich die betreffende Weiterbildungsveranstaltung besucht wurde, hat die erfolgreiche Erfüllung der in Abs. 1 genannten fachlichen Voraussetzungen zu bestätigen.
+(3) Die Bezirksverwaltungsbehörde hat aufgrund der vorgelegten Qualifikationsnachweise zu entscheiden, ob die Voraussetzungen für eine Wiedereintragung in die Liste gegeben sind. Bei Wiedereintragung in die Liste ist § 5 Abs. 3 anzuwenden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40085066","since":"2007-03-01"} -->
