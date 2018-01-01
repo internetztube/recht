@@ -34,7 +34,7 @@ language_status: "official"
 (5) Die Verwaltung der Anteilsrechte des Bundes an der Gesellschaft obliegt dem Bundeskanzler.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12127976","since":"1998-08-21"} -->
+<!-- {"label":"§ 2","id":"NOR40194523","since":"2018-01-01","amended_by":"BGBl. I Nr. 100/2017"} -->
 
 **Unternehmensgegenstand, Tochtergesellschaften**
 § 2. (1) In der Erklärung gemäß § 3 Abs. 2 GmbHG ist als Unternehmensgegenstand insbesondere der Betrieb von Bundessporteinrichtungen vorzusehen. Zum Betrieb zählen insbesondere:
@@ -42,19 +42,19 @@ language_status: "official"
 - 2. die Vermietung von Unterkünften,
 - 3. die Bereitstellung von Verpflegung und
 - 4. die sportliche Betreuung der Gäste.
-(2) In der Erklärung gemäß § 3 Abs. 2 GmbHG ist weiters vorzusehen, daß der Betrieb nach Abs. 1 dem Ziel der Förderung des Spitzen- und Leistungssportes sowie der Förderung der Sportaus- und -weiterbildung, insbesondere der Schulen, Bildungsanstalten und Universitäten, und der Förderung des Breitensports zu dienen hat.
+(2) In der Erklärung gemäß § 3 Abs. 2 GmbHG ist weiters vorzusehen, daß der Betrieb nach Abs. 1 dem Ziel der Förderung des Spitzen- und Leistungssportes sowie der Förderung der Sportaus- und weiterbildung, insbesondere der Schulen, Bildungsanstalten und Universitäten, und der Förderung des Breitensports zu dienen hat.
 (3) In allfälligen künftigen Gesellschaftsverträgen ist der Unternehmensgegenstand gemäß Abs. 1 vorzusehen.
 (4) Die Gesellschaft ist, wenn dadurch die Wahrnehmung der Aufgaben gemäß Abs. 1 und die Ziele gemäß Abs. 2 nicht gefährdet sind, berechtigt,
-- 1. für Bundessporteinrichtungen gemäß § 1 Abs. 2 oder zur Wahrnehmung von Aufgaben gemäß Abs. 1 Tochtergesellschaften zu gründen;
-- 2. die Betriebsführung von Bundessporteinrichtungen gemäß § 1 Abs. 2 einem Sportverband im Sinne des Bundes-Sportförderungsgesetzes, BGBl. Nr. 2/1970, zu übertragen.
+- 1. für Bundessporteinrichtungen oder zur Wahrnehmung von Aufgaben gemäß Abs. 1 Tochtergesellschaften zu gründen;
+- 2. die Betriebsführung von Bundessporteinrichtungen einem Sportverband im Sinne des Bundes-Sportförderungsgesetzes 2017 (BSFG 2017), BGBl. I Nr. 100/2017, zu übertragen;
+- 3. Bundessporteinrichtungen oder Teile von ihnen zu veräußern oder zu belasten;
+- 4. für den Leistungs- und Spitzensport geeignete spezifische Einrichtungen zu errichten und zu erwerben und als Bundessporteinrichtungen zu betreiben, soweit dies zur Verbesserung des strukturellen sportspezifischen österreichweiten Angebots zweckmäßig ist, wobei beim Erwerb § 14 Anwendung findet.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12127977","since":"1998-08-21"} -->
+<!-- {"label":"§ 3","id":"NOR40194524","since":"2018-01-01","amended_by":"BGBl. I Nr. 100/2017"} -->
 
 **Verfügungen über Geschäftsanteile**
-§ 3. (1) Der Bundeskanzler ist ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen den Geschäftsanteil des Bundes an der Gesellschaft zur Gänze oder zum Teil der Österreichischen Bundes-Sportorganisation oder an eine von der Österreichischen Bundes-Sportorganisation zu diesem Zweck gegründete juristische Person unentgeltlich zu übertragen.
-(2) Der Bundeskanzler ist ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen Teile des Geschäftsanteils des Bundes an der Gesellschaft bestmöglich zu veräußern, wenn durch die Veräußerung die Ziele der Gesellschaft gemäß § 2 Abs. 2 nicht gefährdet werden.
-(3) Die Übertragung gemäß Abs. 1 und die Veräußerung gemäß Abs. 2 bedürfen der Zustimmung der Bundesregierung.
+§ 3. Mit 1. Jänner 2018 gehen alle Anteilsrechte des Bundes an der Gesellschaft unentgeltlich auf die Bundes-Sport GmbH über; dabei findet § 14 Anwendung.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12127978","since":"1998-08-21"} -->
@@ -64,21 +64,22 @@ language_status: "official"
 (2) Die Geschäftsführung der Gesellschaft hat weiters für die Einrichtung eines Planungs- und Berichterstattungssystems zu sorgen, das die Erfüllung der Berichterstattungspflichten durch die Unternehmensleitung nach den gesetzlichen Vorschriften und den Vorgaben des Bundesministers für Finanzen hinsichtlich der Einrichtung eines Beteiligungs- und Finanz-Controllings gewährleistet und dieses System solange aufrecht zu erhalten, als ein Geschäftsanteil an der Gesellschaft im Eigentum des Bundes steht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40087619","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 5","id":"NOR40194525","since":"2018-01-01","amended_by":"BGBl. I Nr. 100/2017"} -->
 
 **Bundeshaftung und Bundeszuschüsse**
 § 5. (1) Für die Befriedigung der bezugsrechtlichen Ansprüche der Bediensteten gemäß § 12 hat der Bund wie ein Ausfallsbürge (§ 1356 des Allgemeinen Bürgerlichen Gesetzbuches) zu haften. Die Höhe der Haftung ist mit jenem Betrag begrenzt, der sich zum Tag der Gesamtrechtsnachfolge gemäß § 1 Abs. 2 aus der für die genannten Bediensteten maßgeblich gewesenen besoldungsrechtlichen Stellung unter Berücksichtigung ihrer Verwendung zu diesem Zeitpunkt ergibt, zuzüglich der nach diesem Zeitpunkt zurückgelegten Dienstzeit, der vorgesehenen regelmäßigen Vorrückungen und allgemeinen Gehaltserhöhungen.
-(2) Der Bund finanziert entsprechend dem Bedarf Investitionen der Gesellschaft zur Erweiterung und Verbesserung der den Sportanlagen angeschlossenen Unterkünfte und Einrichtungen der Verpflegung im Gesamtausmaß von 55 Millionen Schilling innerhalb der ersten drei Jahre ab der Gesamtrechtsnachfolge gemäß § 1 Abs. 2.
-(3) Der Bund finanziert entsprechend dem Bedarf Investitionen der Gesellschaft, die unter Berücksichtigung der internationalen Entwicklung des Sportwesens der Erhaltung, Erweiterung und Verbesserung der den Bundessporteinrichtungen gemäß § 1 Abs. 2 angeschlossenen Sportanlagen im Sinne des § 1 Abs. 3 Z 4 und Abs. 4 des Bundes-Sportförderungsgesetzes 2005 – BSFG, BGBl. I Nr. 143, dienen.
-(4) Die Finanzierung gemäß Abs. 3 erfolgt nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel.
+(2) Die Bundes-Sport GmbH finanziert nach Maßgabe der vom Bund hierfür zur Verfügung gestellten Mittel entsprechend des Bedarfs die Errichtung und den Erwerb von Einrichtungen gemäß § 2 Abs. 4 Z 4 sowie Investitionen durch die Bundessporteinrichtungen Gesellschaft mbH
+- 1. in ihre Sportstätten, die unter Berücksichtigung der internationalen Entwicklung des Sportwesens der Erhaltung, Erweiterung und Verbesserung dienen, und
+- 2. in die Erweiterung und Verbesserung der den Sportstätten angeschlossenen Unterkünfte und Einrichtungen der Verpflegung.
+(Anm.: Abs. 3 und 4 aufgehoben durch Art. 2 Z 4, BGBl. I Nr. 100/2017)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12127980","since":"1998-08-21"} -->
+<!-- {"label":"§ 6","id":"NOR40194526","since":"2018-01-01","amended_by":"BGBl. I Nr. 100/2017"} -->
 
 **2. Abschnitt**
 **Organisation der Gesellschaft**
 **Vertretung der Gesellschaft**
-§ 6. Die Gesellschaft hat bis zu zwei Geschäftsführer. Sie sind jeweils auf die Dauer bis zu fünf Jahren zu bestellen.
+§ 6. Die Gesellschaft hat eine/einen Geschäftsführerin/Geschäftsführer. Diese Funktion wird von der Geschäftsführerin/vom Geschäftsführer für kaufmännische Angelegenheiten der Bundes-Sport GmbH wahrgenommen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40087620","since":"2007-03-01","amended_by":"BGBl. I Nr. 24/2007"} -->
@@ -109,24 +110,24 @@ language_status: "official"
 § 8. Der Jahresabschluß und der Lagebericht der Gesellschaft sind unter sinngemäßer Anwendung der §§ 268 bis 276 des Handelsgesetzbuches dRGBl. S 219/1897, jährlich durch einen Abschlußprüfer zu prüfen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12127983","since":"1998-08-21"} -->
+<!-- {"label":"§ 9","id":"NOR40194527","since":"2018-01-01","amended_by":"BGBl. I Nr. 100/2017"} -->
 
 **3. Abschnitt**
 **Sportpolitische Maßnahmen**
 **Richtlinien für die Benützung der Bundessporteinrichtungen durch förderungswürdige Personen**
-§ 9. (1) Die Gesellschaft hat Richtlinien für die Nutzung der Sporteinrichtungen gemäß § 1 Abs. 2 durch Personen und Institutionen, die im Interesse des Spitzen- und Leistungssports, der Sportaus- und -weiterbildung, insbesondere der Schulen, Bildungsanstalten und Universitäten und des Breitensports förderungswürdig sind, zu erlassen. Diese Richtlinien haben zu enthalten:
+§ 9. (1) Die Gesellschaft hat Richtlinien für die Nutzung der Bundessporteinrichtungen durch Personen und Institutionen, die im Interesse des Spitzen- und Leistungssports, der Sportaus- und weiterbildung, insbesondere der Schulen, Bildungsanstalten und Universitäten und des Breitensports förderungswürdig sind, zu erlassen. Diese Richtlinien haben zu enthalten:
 - 1. die Grundsätze für die Vergabe von Unterkünften (Prioritätenliste) und die konkrete Festlegung des Personenkreises, dem die ermäßigten Entgelte gemäß Z 3 zu verrechnen sind,
-- 2. den Normaltarif, der für jede Sporteinrichtung gemäß § 1 Abs. 2 gesondert festzustellen ist, und der die Basis für die Berechnung der Zuschüsse gemäß § 10 Abs. 1 bildet,
+- 2. den Normaltarif, der für jede Bundessporteinrichtung gesondert festzustellen ist, und der die Basis für die Berechnung der Zuschüsse gemäß § 10 Abs. 1 bildet,
 - 3. die Höhe der ermäßigten Entgelte für die Inanspruchnahme der Leistungen der Gesellschaft entsprechend der besonderen Förderungswürdigkeit des Benützers.
 (2) Der Normaltarif gemäß Abs. 1 Z 2 ist nach betriebswirtschaftlichen Grundsätzen kostendeckend zu bestimmen. Der Normaltarif ist entsprechend den geänderten Verhältnissen jeweils mit Beginn eines Kalenderjahres festzulegen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40087621","since":"2008-01-01","amended_by":"BGBl. I Nr. 24/2007"} -->
+<!-- {"label":"§ 10","id":"NOR40194528","since":"2018-01-01","amended_by":"BGBl. I Nr. 100/2017"} -->
 
 **Zuschuß, Leistungsmodell**
-§ 10. (1) Der Bund hat für den jeweiligen Nutzer, dem gemäß § 9 ermäßigte Entgelte verrechnet wurden, der Gesellschaft die Differenz zum Normaltarif zu zahlen (Zuschuß). Die Höhe der Zuschüsse ist im Kalenderjahr mit 2,885 Millionen Euro begrenzt.
-(2) Bis zum Ende des jeweiligen Quartals hat der Bund der Gesellschaft eine Akontierung auf die im folgenden Quartal voraussichtlich anfallenden Zuschüsse zu leisten. Bis spätestens 31. März des folgenden Kalenderjahres hat die Gesellschaft dem Bundeskanzler die Abrechnung der im vorangegangenen Kalenderjahr akontierten Zuschüsse vorzulegen. Rückzahlungen der Gesellschaft oder Nachzahlungen des Bundes haben innerhalb von sechs Wochen ab ordnungsgemäßer Abrechnung der Akontierung zu erfolgen.
-(3) Auf Beamte gemäß § 11 Abs. 2, die am Tag vor dem Zeitpunkt der Gesamtrechtsnachfolge gemäß § 1 Abs. 2 im Bundessportzentrum Südstadt ausschließlich im Rahmen des Leistungsmodells oder im „Nordischen Zentrum Eisenerz“ beschäftigt waren, ist auf die Dauer dieser Verwendung § 11 Abs. 5 nicht anzuwenden. Für Vertragsbedienstete gemäß § 12 Abs. 1, die derartig verwendet werden, hat der Bund auf die Dauer dieser Verwendung der Gesellschaft die Lohnkosten zu ersetzen. Außerdem hat der Bund der Gesellschaft die übrigen im Zusammenhang mit dem Leistungsmodell ihr nachweislich erwachsenen Kosten zu vergüten.
+§ 10. (1) Die Bundes-Sport GmbH hat nach Maßgabe der vom Bund hierfür zur Verfügung gestellten Mittel für den jeweiligen Nutzer, dem gemäß § 9 ermäßigte Entgelte verrechnet wurden, der Gesellschaft die Differenz zum Normaltarif zu zahlen (Zuschuß). Die Höhe der Zuschüsse ist im Kalenderjahr mit 2,885 Millionen Euro begrenzt. Dieser Betrag ist bei Erwerb oder Errichtung neuer Bundessporteinrichtungen durch die Gesellschaft entsprechend den Notwendigkeiten zu erhöhen.
+(2) Bis zum Ende des jeweiligen Quartals hat die Bundes-Sport GmbH der Gesellschaft eine Akontierung auf die im folgenden Quartal voraussichtlich anfallenden Zuschüsse zu leisten. Bis spätestens 31. März des folgenden Kalenderjahres hat die Gesellschaft der Bundes-Sport GmbH die Abrechnung der im vorangegangenen Kalenderjahr akontierten Zuschüsse vorzulegen. Rückzahlungen der Gesellschaft oder Nachzahlungen der Bundes-Sport GmbH haben innerhalb von sechs Wochen ab ordnungsgemäßer Abrechnung der Akontierung zu erfolgen.
+(3) Auf Beamte gemäß § 11 Abs. 2, die am Tag vor dem Zeitpunkt der Gesamtrechtsnachfolge gemäß § 1 Abs. 2 im Bundessportzentrum Südstadt ausschließlich im Rahmen des Leistungsmodells oder im „Nordischen Zentrum Eisenerz“ beschäftigt waren, ist auf die Dauer dieser Verwendung § 11 Abs. 5 nicht anzuwenden. Für Vertragsbedienstete gemäß § 12 Abs. 1, die derartig verwendet werden, hat die Bundes-Sport GmbH nach Maßgabe der vom Bund hierfür zur Verfügung gestellten Mittel auf die Dauer dieser Verwendung der Gesellschaft die Lohnkosten zu ersetzen. Außerdem hat die Bundes-Sport GmbH nach Maßgabe der vom Bund hierfür zur Verfügung gestellten Mittel der Gesellschaft die übrigen im Zusammenhang mit dem Leistungsmodell ihr nachweislich erwachsenen Kosten zu vergüten.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12127985","since":"1998-08-21"} -->
@@ -195,11 +196,12 @@ language_status: "official"
 **Vorbereitende Maßnahmen**
 § 19. Von dem der Kundmachung dieses Bundesgesetzes folgenden Tag sind, soweit nicht bereits erfolgt, alle Maßnahmen zu setzen, die für eine unverzügliche Aufnahme der Tätigkeit der Gesellschaft erforderlich sind.
 
-## § 20a
-<!-- {"label":"§ 20a","id":"NOR40087622","since":"2007-05-24","amended_by":"BGBl. I Nr. 24/2007"} -->
+## § 20
+<!-- {"label":"§ 20","id":"NOR40194530","since":"2018-01-01","amended_by":"BGBl. I Nr. 100/2017"} -->
 
 **In-Kraft-Treten, Übergangsbestimmungen**
-§ 20a. Es treten mit 1. März 2007 § 7 Abs. 2 und § 21 Z 4 und mit 1. Jänner 2008 § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2007 in Kraft. Für den Zeitraum vom 1. August 2007 bis 31. Dezember 2007 hat der Bund der „Bundessporteinrichtungen Gesellschaft mbH“ zusätzlich zum Zuschuss gemäß § 10 Abs. 1 in der Fassung BGBl. I Nr. 149/1998 einen Zuschuss in der Höhe von 80 000 Euro zu leisten.
+§ 20. (1) Es treten mit 1. März 2007 § 7 Abs. 2 und § 21 Z 4 und mit 1. Jänner 2008 § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2007 in Kraft. Für den Zeitraum vom 1. August 2007 bis 31. Dezember 2007 hat der Bund der „Bundessporteinrichtungen Gesellschaft mbH“ zusätzlich zum Zuschuss gemäß § 10 Abs. 1 in der Fassung BGBl. I Nr. 149/1998 einen Zuschuss in der Höhe von 80 000 Euro zu leisten.
+(2) §§ 2, 3, 5, 6, 9, 10 und „20 neu“ in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2017 treten mit 1. Jänner 2018 in Kraft.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40087623","since":"2007-03-01","amended_by":"BGBl. I Nr. 24/2007"} -->
