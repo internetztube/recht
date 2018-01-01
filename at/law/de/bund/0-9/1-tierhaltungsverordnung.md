@@ -355,7 +355,7 @@ und entsprechende Ausgleichsmaßnahmen getroffen werden. Das Ansuchen für die E
 | 1. Das Kupieren des Schwanzes, wenn – der Eingriff bei Lämmern, die nicht älter als sieben Tage sind, durch eine sachkundige Person mit wirksamer Schmerzbehandlung, welche auch postoperativ wirkt, durchgeführt wird oder – der Eingriff durch einen Tierarzt nach wirksamer Betäubung und anschließender Verwendung schmerzstillender Mittel durchgeführt wird und – ein Gerät verwendet wird, welches scharf schneidet und gleichzeitig verödet und – entweder höchstens ein Drittel oder im Falle einer tierärztlich bestätigten betrieblichen Notwendigkeit bei weiblichen Lämmern, die für die Zucht vorgesehen sind, höchstens die Hälfte des Schwanzes entfernt wird. 2. Die Kastration, wenn der Eingriff durch einen Tierarzt oder einen Viehschneider, der dieses Gewerbe nach gewerberechtlichen Vorschriften ausübt, nach wirksamer Betäubung und postoperativ wirksamer Schmerzbehandlung durchgeführt wird. |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40193744","since":"2017-10-01","amended_by":"BGBl. II Nr. 151/2017"} -->
+<!-- {"label":"Anl. 4","id":"NOR40193749","since":"2018-01-01","amended_by":"BGBl. II Nr. 151/2017"} -->
 
 **Anlage 4**
 | MINDESTANFORDERUNGEN FÜR DIE HALTUNG VON ZIEGEN |
@@ -367,29 +367,35 @@ und entsprechende Ausgleichsmaßnahmen getroffen werden. Das Ansuchen für die E
 | 2.1. | BODENBESCHAFFENHEIT |
 | Die Haltung von Ziegen in Buchten mit durchgehend perforierten Böden ist verboten. Weisen geschlossene Böden im Liegebereich der Tiere keine Beläge auf, die ihren Ansprüchen an Weichheit und Wärmedämmung genügen, sind sie ausreichend mit Stroh oder ähnlich strukturiertem Material einzustreuen. |
 | 2.2. | BEWEGUNGSFREIHEIT |
-| Die Anbindehaltung ist verboten. Kitze und Jungziegen dürfen nicht in Einzelbuchten gehalten werden. Ein vorübergehendes Anbinden ist insbesondere zum Angewöhnen der Tiere, zum Zweck von Pflegemaßnahmen, bei Tierschauen und sonstigen Veranstaltungen zulässig. Bei der Haltung in Einzelbuchten muss Sichtkontakt zu anderen Tieren gewährleistet sein. Die Einzelbuchtenhaltung ist zulässig, wenn eine Unterbrechung der Einzelbuchtenhaltung an mindestens 90 Tagen im Jahr durch Weidegang oder regelmäßigen Auslauf erfolgt. |
-| Jedem Tier muss mindestens folgende Bodenfläche im Stall zur Verfügung stehen: |
-| Tierkategorie | Gruppenbucht | Einzelbucht |
-| Mutterziege ohne Kitz | 0,70 m2/Tier | 1,10 m2/Tier |
-| Mutterziege mit 1 Kitz | 1,10 m2/Tier | 1,80 m2/Tier |
-| Mutterziege mit mehr als 1 Kitz | 1,40 m2/Tier | 2,10 m2/Tier |
-| Kitze, Jungziegen bis 6 Monate | 0,50 m2/Tier | --- |
-| Jungziegen über 6 bis 12 Monate | 0,60 m2/Tier | --- |
-| Böcke | 1,50 m2/Tier | 3,00 m2/Tier |
+| 2.2.1. | Anbindehaltung |
+| Die Anbindehaltung von Ziegen ist verboten. Keine Anbindehaltung ist insbesondere das Anbinden zum Angewöhnen der Tiere, zum Zweck von Pflegemaßnahmen und für die Dauer von Tierschauen und sonstigen Veranstaltungen. |
+| 2.2.2. | Einzelbuchtenhaltung |
+| Kitze und Jungziegen dürfen nicht in Einzelbuchten gehalten werden. Bei der Haltung in Einzelbuchten muss Sichtkontakt zu anderen Tieren gewährleistet sein. In Anlagen zur Haltung in Einzelbuchten dürfen Ziegen nur gehalten werden, wenn eine ausreichende Unterbrechung der Haltung in Einzelbuchten durch Weidegang oder regelmäßigen Auslauf an mindestens 90 Tagen im Jahr gegeben ist. |
+| 2.2.3. | Gruppenhaltung |
+| Die Ställe müssen so gebaut sein, dass keine Sackgassen vorhanden sind. Etwaige Engstellen müssen so gestaltet sein, dass auch rangniedrigen Tieren jederzeit das Durchgehen ermöglicht ist. Das Herdenmanagement ist so zu betreiben, dass Umgruppierungen möglichst selten stattfinden, um die Stabilität der Herde aufrechtzuerhalten. |
+| Jedem Tier muss mindestens folgende Bodenfläche1 im Stall zur Verfügung stehen: |
+| Tierkategorie | Gruppenbucht bis 20 Tiere | Gruppenbucht ab 21 Tiere | Einzelbucht |
+| Mutterziege ohne Kitz | 1,40 m² | 1,20m² | 1,40 m² |
+| Mutterziege mit 1 Kitz | 1,75 m² | 1,55m² | 1,80 m² |
+| Mutterziege mit mehr als 1 Kitz | 2,10 m² | 1,90m² | 2,10 m² |
+| Kitze, Jungziegen bis 6 Monate | 0,50 m² | 0,50 m² | --- |
+| Jungziegen über 6 bis 12 Monate | 0,60 m² | 0,60 m² | --- |
+| Böcke | 3,00 m² | 3,00 m² | 3,00 m² |
+| 1 Erhöhte Flächen in Gruppenbuchten können bis zu einem Ausmaß von max. 30 % der Bodenfläche eingerechnet werden, wenn sie jederzeit zugänglich und zum Stehen und Liegen geeignet sind und eine Mindesthöhe über einer darunterliegenden Ebene von 60 cm sowie eine Maximaltiefe von 150 cm und eine Minimaltiefe von 30 cm gegeben ist. |
 | 2.3. | STALLKLIMA |
 | In geschlossenen Ställen müssen natürliche oder mechanische Lüftungsanlagen vorhanden sein. Diese sind dauernd entsprechend zu bedienen oder zu regeln und so zu warten, dass ihre Funktion gewährleistet ist. In geschlossenen Ställen muss für einen dauernden und ausreichenden Luftwechsel gesorgt werden, ohne dass es im Tierbereich zu schädlichen Zuglufterscheinungen kommt. |
 | 2.4. | LICHT |
 | Steht den Tieren kein ständiger Zugang ins Freie zur Verfügung, müssen die Ställe offene oder transparente Flächen, durch die Tageslicht einfallen kann, im Ausmaß von mindestens 3% der Stallbodenfläche aufweisen. Im Tierbereich des Stalles ist über mindestens 8 Stunden pro Tag eine Lichtstärke von mindestens 40 Lux zu gewährleisten. |
 | 2.5. | LÄRM |
 | Der Lärmpegel ist so gering wie möglich zu halten. Dauernder oder plötzlicher Lärm ist zu vermeiden. Die Konstruktion, die Aufstellung, die Wartung und der Betrieb der Belüftungsgebläse, Fütterungsmaschinen oder anderer Maschinen sind so zu gestalten, dass sie so wenig Lärm wie möglich verursachen. |
-| 2.6. | ERNÄHRUNG |
-| Bei der Fütterung von Ziegen in Gruppenhaltung ist sicherzustellen, dass jedes einzelne Tier ausreichend Nahrung aufnehmen kann. Werden Ziegen in Gruppen rationiert oder unter zeitlich begrenzter Futtervorlage gefüttert, muss für jedes Tier ein Fressplatz zur Verfügung stehen. Werden Ziegen in Gruppenhaltung ad libitum bei ganztägiger Futtervorlage gefüttert, darf ein Tier-Fressplatz-Verhältnis von 2,5 : 1 nicht überschritten werden. |
+| 2.6. | 2.6. ERNÄHRUNG |
+| Bei der Fütterung von Ziegen in Gruppenhaltung ist sicherzustellen, dass jedes einzelne Tier ausreichend Nahrung aufnehmen kann, beispielsweise durch geeignete Palisaden-Fressgitter/Sichtblenden. In Abhängigkeit von der Anzahl der gehaltenen Tiere muss eine ausreichende Menge an Tränken zur Verfügung stehen um Konflikte zu vermeiden. Werden Ziegen in Gruppen rationiert oder unter zeitlich begrenzter Futtervorlage gefüttert, muss für jedes Tier ein Fressplatz zur Verfügung stehen. Werden Ziegen in Gruppenhaltung ad libitum bei ganztägiger Futtervorlage gefüttert, darf ein Tier-Fressplatz-Verhältnis von 1,5 : 1 nicht überschritten werden. |
 | Die Mindestmaße für Fressplätze in Gruppenhaltungssystemen betragen: |
 | Tierkategorie | Fressplatzbreite |
 | Mutterziege auch mit Kitzen | 40,00 cm/Tier |
 | Kitze, Jungziegen bis 6 Monate (ohne Mutterziege) | 20,00 cm/Tier |
 | Jungziegen über 6 Monate bis 12 Monate | 30,00 cm/Tier |
-| Bock | 50,00 cm/Tier |
+| Bock | 60,00 cm/Tier“ |
 | 2.7. | BETREUUNG |
 | Der Zustand der Klauen ist regelmäßig zu überprüfen und bei Bedarf ist eine Klauenpflege durchzuführen. |
 | 2.8. | ÜBERWIEGENDE HALTUNG IM FREIEN |
@@ -405,7 +411,7 @@ und entsprechende Ausgleichsmaßnahmen getroffen werden. Das Ansuchen für die E
 | Bei In-Kraft-Treten des Tierschutzgesetzes bestehende Anlagen und Haltungseinrichtungen zur Anbindehaltung dürfen bis zum Ablauf des 31. Dezember 2009 nach Maßgabe der folgenden Bestimmungen weiterbetrieben werden: Die Stände und Anbindevorrichtungen müssen dem Tier in der Längs- und Querrichtung sowie in der Vertikalen ausreichend Bewegungsfreiheit bieten, damit ein ungehindertes Stehen, Abliegen, Aufstehen, Liegen, Fressen und Zurücktreten möglich ist. Es ist sicherzustellen, dass die Anbindevorrichtungen die Tiere nicht verletzten können. Ketten, Seile, Halsbänder oder andere Anbindevorrichtungen sind regelmäßig auf ihren Sitz zu überprüfen und den Körpermaßen der Tiere anzupassen. |
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40193745","since":"2017-10-01","amended_by":"BGBl. II Nr. 151/2017"} -->
+<!-- {"label":"Anl. 5","id":"NOR40193750","since":"2018-01-01","amended_by":"BGBl. II Nr. 151/2017"} -->
 
 **Anlage 5**
 | MINDESTANFORDERUNGEN FÜR DIE HALTUNG VON SCHWEINEN |
@@ -445,7 +451,7 @@ und entsprechende Ausgleichsmaßnahmen getroffen werden. Das Ansuchen für die E
 | 2.6. | LÄRM |
 | Der Lärmpegel darf 85 dBA nicht überschreiten. Dauernder oder plötzlicher Lärm ist zu vermeiden. Die Konstruktion, die Aufstellung, die Wartung und der Betrieb der Belüftungsgebläse, Fütterungsmaschinen oder anderer Maschinen sind so zu gestalten, dass sie so wenig Lärm wie möglich verursachen. |
 | 2.7. | BESCHÄFTIGUNGSMATERIAL |
-| Schweine müssen ständigen Zugang zu ausreichenden Mengen an Materialien haben, die sie untersuchen und bewegen können, wie z. B. Stroh, Heu, Holz, Sägemehl, Pilzkompost, Torf oder eine Mischung dieser Materialien, durch die die Gesundheit der Tiere nicht gefährdet werden kann. |
+| Schweine müssen ständigen Zugang zu ausreichenden Mengen an Materialien haben, die sie bekauen, untersuchen und bewegen können, wie z. B. Raufutter (Stroh, Heu, Maissilage etc.), Hanfseile, Holz, Sägemehl, Pilzkompost, Torf oder eine Mischung dieser Materialien. Es ist sicherzustellen, dass mindestens einmal am Tag eines dieser Materialien zur Verfügung gestellt wird, wenn bekaubare Spielmaterialien aus Plastik bzw. Gummi verwendet werden. Diese Materialien dürfen die Gesundheit der Tiere nicht gefährden, auch wenn sie gefressen werden. Die Materialien müssen erforderlichenfalls ersetzt und aufgefüllt werden und so angebracht sein, dass sie mit dem Maul bewegt und bearbeitet werden können. Ketten können als zusätzliche Beschäftigung bzw. zur Befestigung der oben genannten Materialien verwendet werden. Nicht als Beschäftigungsmaterial geeignet sind Materialien oder Gegenstände, die schnell stark verschmutzen wie z. B. am Boden liegende Reifen, Zeitungsschnitzel oder Spielbälle. |
 | 2.8. | ERNÄHRUNG |
 | Alle Schweine müssen ständig Zugang zu ausreichend Frischwasser haben. Das Angebot an Tränkevorrichtungen ist an die Gruppengröße anzupassen. Schweine müssen mindestens ein Mal pro Tag gefüttert werden. Bei der Fütterung von Schweinen in Gruppenhaltung ist sicherzustellen, dass jedes einzelne Tier ausreichend Nahrung aufnehmen kann. Bei rationierter oder restriktiver Fütterung muss für jedes Tier ein Fressplatz zur Verfügung stehen. Bei Vorratsfütterung durch Trockenfutterautomaten muss für je vier Tiere ein Fressplatz zur Verfügung stehen. Bei Vorratsfütterung durch Feucht- oder Breifutterautomaten muss für je acht Tiere zumindest ein Fressplatz zur Verfügung stehen. |
 | Die Mindestmaße für Fressplätze in Gruppenhaltungssystemen betragen: |
