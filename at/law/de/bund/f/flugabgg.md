@@ -55,15 +55,15 @@ befasst sind.
 § 4. Die Flugabgabe bemisst sich nach der Lage des Zielflugplatzes und der Anzahl der beförderten Passagiere.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40143660","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40191827","since":"2018-01-01","amended_by":"BGBl. I Nr. 44/2017"} -->
 
 **Tarif**
 § 5. (1) Die Flugabgabe beträgt je Passagier für Abflüge mit einem Zielflugplatz innerhalb der
-| Kurzstrecke gemäß Anlage 1 | 7 Euro |
-| Mittelstrecke gemäß Anlage 2 | 15 Euro |
-| Langstrecke | 35 Euro. |
+| Kurzstrecke gemäß Anlage 1 | 3,50 Euro |
+| Mittelstrecke gemäß Anlage 2 | 7,50 Euro |
+| Langstrecke | 17,50 Euro. |
 (2) Ein Zielflugplatz liegt innerhalb der Langstrecke, wenn er in einem Staatsgebiet oder Gebiet liegt, das weder in der Anlage 1 noch in der Anlage 2 angeführt ist.
-(3) Die Abgabe für Kurzstreckenflüge in Höhe von 7 Euro versteht sich einschließlich einer allenfalls anfallenden Umsatzsteuer.
+(3) Die Abgabe für Kurzstreckenflüge versteht sich einschließlich einer allenfalls anfallenden Umsatzsteuer.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40124222","since":"2011-01-01"} -->
