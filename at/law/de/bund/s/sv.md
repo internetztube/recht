@@ -304,40 +304,28 @@ als Substitutions-Einzelverschreibung zu kennzeichnen ist.
 § 23. Die Abgabe eines suchtgifthaltigen Arzneimittels auf Grund eines Rezeptes, das nicht den Vorschriften der §§ 18 bis 22 entspricht oder dessen Gültigkeit abgelaufen ist, ist verboten.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40113820","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
+<!-- {"label":"§ 23a","id":"NOR40198764","since":"2018-01-01","amended_by":"BGBl. II Nr. 292/2017"} -->
 
-**Substitutionsbehandlung**
-§ 23a. (1) Substitutionsbehandlung im Sinne dieser Verordnung ist die ärztliche Behandlung von opioidabhängigen Personen mit oral zu verabreichenden opioidhaltigen Arzneimitteln als Ersatz für missbräuchlich zugeführte Opioide mit dem Ziel,
-- 1. das Risikoverhalten des Abhängigen zu reduzieren und sein Leben in gesundheitlicher und sozialer Hinsicht zu stabilisieren und zu bessern,
-- 2. die Abstinenz von Suchtmitteln schrittweise wiederherzustellen,
-- 3. die Behandlung einer neben der Opioidabhängigkeit bestehenden schweren Erkrankung zu unterstützen oder
-- 4. die Risiken einer Opioidabhängigkeit während einer Schwangerschaft oder unmittelbar nach der Geburt zu verringern.
+**Opioid-Substitutionsbehandlung**
+§ 23a. (1) Opioid-Substitutionsbehandlung im Sinne dieser Verordnung ist die ärztliche Behandlung der Opioidabhängigkeit mit oral zu verabreichenden opioidhaltigen Arzneimitteln nach Maßgabe der ärztlichen Wissenschaft und Erfahrung.
 (2) Die Substitutionsbehandlung kann als Überbrückungs-, Reduktions- oder Erhaltungstherapie zum Einsatz kommen.
-(3) Wenn es aus Gründen der Qualitätssicherung der Behandlung oder der Behandlungssicherheit erforderlich ist, hat der Bundesminister für Gesundheit unter Bedachtnahme auf den Stand der medizinischen Wissenschaft und ärztlichen Erfahrung nähere Leitlinien zur Durchführung der Substitutionsbehandlung zu erlassen.
-(4) Die Beurteilung des Vorliegens einer Indikation zur Substitutionsbehandlung ist auf Grundlage umfassender diagnostischer Abklärung nach Maßgabe der medizinischen Wissenschaft und Erfahrung sowie unter Bedachtnahme auf das Behandlungsziel, auf allfällige unmittelbar abstinenzorientierte Behandlungsalternativen sowie auf allfällige im konkreten Einzelfall mit der Verschreibung suchtgifthaltiger Arzneimittel verbundene Sicherheitsrisiken vorzunehmen.
-(5) Bei kürzer als zwei Jahre bestehender Opioidabhängigkeit sowie bei Personen, die das 20. Lebensjahr noch nicht vollendet haben, ist die Indikation zur Substitutionsbehandlung in der für diese Altersgruppe besonders gebotenen Sorgfalt zu stellen und die Indikation für eine Abstinenzbehandlung besonders sorgfältig zu prüfen. Bei Personen, die das 20. Lebensjahr noch nicht vollendet haben, ist vom Arzt, wenn ihm dies zur Abklärung allfälliger Behandlungsalternativen geboten erscheint, im Verlauf der diagnostischen Abklärung die Meinung eines nach Maßgabe der Weiterbildungsverordnung orale Substitution, BGBl. II Nr. 449/2006, zur Indikationsstellung und Einstellung von Patienten auf ein Substitutionsmittel qualifizierten, auf dem Gebiet der Kinder- und Jugend(neuro)psychiatrie oder Psychiatrie berechtigten Facharztes einzuholen. Soweit dies nicht möglich ist, ist der Patient dem Arzt einer geeigneten Einrichtung oder Vereinigung gemäß § 15 des Suchtmittelgesetzes zuzuführen; dieser hat auf die Einholung der psychiatrischen Fachmeinung hinzuwirken.
-(6) Bei Personen, die das 18. Lebensjahr noch nicht vollendet haben, ist in jedem Fall im Verlauf der Indikationsstellung die Einholung der Meinung eines nach Maßgabe der Weiterbildungsverordnung orale Substitution, BGBl. II Nr. 449/2006, zur Indikationsstellung und Einstellung von Patienten auf ein Substitutionsmittel qualifizierten, auf dem Gebiet der Kinder- und Jugend(neuro)psychiatrie oder Psychiatrie berechtigten Facharztes einzuholen. Bei dieser Altersgruppe dürfen Morphinpräparate in Retardform nur verordnet werden, sofern nur dadurch weitere abhängigkeitsbedingte Schäden hintan gehalten werden können.
+(3) Wenn es aus Gründen der Qualitätssicherung der Behandlung oder der Behandlungssicherheit erforderlich ist, hat die Bundesministerin/der Bundesminister für Gesundheit und Frauen unter Bedachtnahme auf den Stand der medizinischen Wissenschaft und ärztlichen Erfahrung Leitlinien zur Durchführung der Substitutionsbehandlung zu erlassen. Die Bundesministerin/Der Bundesminister für Gesundheit und Frauen kann stattdessen auf geeignete Leitlinien medizinischer Fachgesellschaften referenzieren, sofern diese Standards einschließen, die geeignet sind, im Interesse des öffentlichen Gesundheitsschutzes den unkontrollierten Umgang mit den verschriebenen Substitutionsmedikamenten möglichst gering zu halten. Die Leitlinien müssen
+- 1. für die bei der Verschreibung zur Opioid-Substitution zum Einsatz kommenden Wirkstoffe Tages-Dosismengen festlegen, bei deren Überschreiten besondere Anforderungen an die ärztliche Sorgfalts- und Dokumentationspflicht zu stellen sind (§ 23c), sowie
+- 2. Stabilitätskriterien nach medizinischen und psychosozialen Gesichtspunkten als Voraussetzung für die ärztliche Anordnung einer längerfristigen Mitgabe des Substitutionsmedikamentes (§ 23e Abs. 4) festlegen.
+(Anm.: Abs. 4 bis 6 aufgehoben durch Z 6, BGBl. II Nr. 292/2017)
 
 ## § 23b
-<!-- {"label":"§ 23b","id":"NOR40103161","since":"2008-12-20","amended_by":"BGBl. II Nr. 480/2008"} -->
+<!-- {"label":"§ 23b","id":"NOR40198765","since":"2018-01-01","amended_by":"BGBl. II Nr. 292/2017"} -->
 
-§ 23b. (1) Eine Substitutionsbehandlung darf nur begonnen werden, wenn
-- 1. der Patient von keinem anderen Arzt ein Substitutionsmittel erhält,
-- 2. der Patient über die möglichen Risiken und Rahmenbedingungen der Behandlung einschließlich möglicher Nebenwirkungen des Substitutionsmittels aufgeklärt wurde,
-- 3. der Patient sich mit den Rahmenbedingungen der Behandlung nachweislich einverstanden erklärt hat, und
-- 4. zwischen Arzt und Patient ein schriftlicher Behandlungsvertrag nach Anhang VI abgeschlossen wurde. Auf das Erfordernis des schriftlichen Vertragsabschlusses kann nur ausnahmsweise aus besonderen Gründen, die zu dokumentieren sind, verzichtet werden.
-(2) Rahmenbedingungen der Behandlung im Sinne des Abs. 1 Z 2 sind
-- 1. die Einhaltung der vorgesehenen Einnahmemodalitäten (Abgabemodus) durch den Patienten (§ 23e),
-- 2. die Absolvierung der regelmäßigen ärztlichen Kontrollen einschließlich Harnkontrollen (§ 23f Abs. 2),
-- 3. die Behandlung des Beikonsums von Substanzen, die die Substitutionsbehandlung oder den Gesundheitszustand des Patienten gefährden,
-- 4. die Unterlassung der Weitergabe von Substitutionsmitteln durch den Patienten,
-- 5. die ärztliche Aufklärung des Patienten über Kriterien für den Abbruch der Behandlung.
-(Anm.: Z 6 bis 8 aufgehoben durch BGBl. II Nr. 480/2008)
+§ 23b. (1) Erlangt eine Ärztin/ein Arzt Kenntnis, dass sich die Patientin/der Patient auch bei einer anderen Ärztin/einem anderen Arzt einer Opioid-Substitutionsbehandlung unterzieht, hat sie/er mit dieser/diesem das Einvernehmen über die Behandlungsfortführung herzustellen und die zuständige Bezirksverwaltungsbehörde als Gesundheitsbehörde darüber zu informieren.
+(2) Die Ärztin/Der Arzt hat die Patientin/den Patienten nachweislich aufzuklären
+- 1. über die mit einer nicht verschreibungskonformen Einnahme des Substitutionsmedikaments bzw. Interaktion des Substitutionsmedikamentes mit weiteren psychoaktiven Substanzen verbundenen Risiken sowie
+- 2. darüber, dass die Weitergabe von Substitutionsmedikamenten an Personen, denen sie nicht verschrieben wurden, für diese mit Risiken verbunden und gesetzlich verboten ist.
 
 ## § 23c
-<!-- {"label":"§ 23c","id":"NOR40085085","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+<!-- {"label":"§ 23c","id":"NOR40198766","since":"2018-01-01","amended_by":"BGBl. II Nr. 292/2017"} -->
 
-§ 23c. Bei der Substitutionsbehandlung sind Methadon sowie auch Buprenorphin, jeweils in einer für die perorale Einnahme geeigneten und die i.v. Verwendung dieser Suchtmittel erschwerenden Zubereitung, Mittel der ersten Wahl. Nur bei Unverträglichkeit dieser Arzneimittel dürfen andere Substitutionsmittel verschrieben werden.
+§ 23c. Die Ärztin/Der Arzt hat das Überschreiten der gemäß § 23a Abs. 3 Z 1 festgelegten Dosismenge, wenn sie/er dies aus fachlichen Gründen bei der Behandlung einer Patientin/eines Patienten im Einzelfall für erforderlich hält, unter Anführung der Gründe, die sie/ihn zur Beurteilung des Dosisbedarfs bewogen haben, nachvollziehbar zu dokumentieren und der Amtsärztin/dem Amtsarzt nach Aufforderung darüber Auskunft zu erteilen, auf Verlangen auch schriftlich.
 
 ## § 23d
 <!-- {"label":"§ 23d","id":"NOR40085086","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
@@ -355,42 +343,63 @@ als Substitutions-Einzelverschreibung zu kennzeichnen ist.
 (3) Dem Nachweis nach Abs. 1 ist die Kopie einer gültigen Substitutions-Dauerverschreibung (§ 21) gleichzuhalten. Soweit ein Substitutionsnachweis nicht ausgestellt wird, ist dem Patienten eine Kopie der Substitutions-Dauerverschreibung auszuhändigen.
 
 ## § 23e
-<!-- {"label":"§ 23e","id":"NOR40113821","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
+<!-- {"label":"§ 23e","id":"NOR40198767","since":"2018-01-01","amended_by":"BGBl. II Nr. 292/2017"} -->
 
-§ 23e. (1) Bei Ausstellung der Substitutionsverschreibung hat der Arzt einen Abgabemodus anzuordnen, der die tägliche kontrollierte Einnahme des Substitutionsmittels unter Sicht in der Apotheke, Ordinationsstätte, Krankenanstalt oder in der den Patienten betreuenden Drogenhilfeeinrichtung sicherstellt. Ausnahmen von der täglichen kontrollierten Einnahme sind nur an Wochenenden und Feiertagen zulässig; dabei dürfen dem Patienten nicht mehr als eine Tagesdosis für den Sonntag bzw. eine Tagesdosis pro Feiertag ausgefolgt werden. Bei Buprenorphin kann von der täglichen kontrollierten Einnahme abgesehen werden, es dürfen dem Patienten bis zu sieben Tagesdosen auf einmal ausgefolgt werden.
-(2) Unbeschadet des Abs. 1 sind weitere Ausnahmen von der täglich kontrollierten Einnahme nur zulässig, wenn im Einzelfall keine Hinweise auf eine nicht bestimmungsgemäße Verwendung des Substitutionsmittels oder einen Beigebrauch anderer Substanzen, die die Substitutionsbehandlung oder den Gesundheitszustand des Patienten gefährden, vorliegen. Die Mitgabe des Substitutionsmittels zur eigenverantwortlichen Einnahme ist nur zulässig, wenn dem Patienten nachweislich
-- 1. auf Grund des zeitlichen Umfanges einer beruflichen Tätigkeit oder einer vom Arbeitsmarktservice geförderten Aus- oder Weiterbildungsmaßnahme oder
+§ 23e. (1) Bei Ausstellung der Substitutionsverschreibung hat der Arzt einen Abgabemodus anzuordnen, der die tägliche kontrollierte Einnahme des Substitutionsmittels unter Sicht in der Apotheke, Ordinationsstätte, Krankenanstalt oder in der den Patienten betreuenden Drogenhilfeeinrichtung sicherstellt. Ausnahmen von der täglichen kontrollierten Einnahme sind nur an Wochenenden und Feiertagen zulässig; dabei dürfen dem Patienten nicht mehr als eine Tagesdosis für den Sonntag bzw. eine Tagesdosis pro Feiertag ausgefolgt werden.
+(2) Zur Sicherstellung der Behandlungskontinuität sind weitere Ausnahmen von der täglich kontrollierten Einnahme zulässig, wenn der Patientin/dem Patienten nachweislich die tägliche Einnahme an der Abgabestelle
+- 1. auf Grund des zeitlichen Umfanges einer beruflichen Tätigkeit oder einer vom Arbeitsmarktservice geförderten Aus- oder Weiterbildungsmaßnahme, oder
 - 2. aus anderen zeitlich begrenzten (wie insbesondere vorübergehende Erkrankung, Urlaub, vorübergehender Aufenthaltswechsel) oder zeitlich unbegrenzten, besonders berücksichtigungswürdigen Gründen
-die tägliche Einnahme an der Abgabestelle nicht möglich ist oder dem Patienten nicht zugemutet werden kann. Sofern es sich bei dem Substitutionsmittel um ein Morphinpräparat in Retardform handelt, ist die Mitgabe nur zulässig, wenn keine andere, die kontrollierte Einnahme sicherstellende Versorgung des Patienten mit dem Substitutionsmittel möglich ist.
-(3) Im Fall einer beruflichen Tätigkeit oder Maßnahme gemäß Abs. 2 Z 1 dürfen dem Patienten nicht mehr als sieben Tagesdosen ausgefolgt werden. Voraussetzung für die Mitgabe des Substitutionsmittels ist überdies, dass sich der Arzt davon überzeugt hat, dass der Patient sich bereits über einen Zeitraum von zumindest zwölf Wochen, sofern es sich um ein Morphinpräparat in Retardform handelt, über einen Zeitraum von zumindest sechs Monaten bei einem gemäß § 1 Abs. 1 Z 1 oder 2 der Weiterbildungsverordnung orale Substitution zur Weiterbehandlung von bereits auf ein Substitutionsmittel eingestellten Patienten qualifizierten Arzt in Behandlung befindet und während zumindest dieser Zeit die Voraussetzungen gemäß Abs. 2 erster Satz erfüllt hat.
-(4) Im Fall eines vorübergehenden Aufenthaltswechsels (Abs. 2 Z 2), insbesondere zu Urlaubszwecken, ist die Mitgabe des Substitutionsmittels nur zulässig, wenn glaubhaft gemacht wird, dass keine andere, die kontrollierte Einnahme sicherstellende Versorgung des Patienten mit dem Substitutionsmittel möglich ist. Voraussetzung ist überdies, dass sich der Arzt davon überzeugt hat, dass der Patient sich bereits über einen Zeitraum von zumindest sechs Monaten bei einem gemäß § 1 Abs. 1 Z 1 oder 2 der Weiterbildungsverordnung orale Substitution zur Weiterbehandlung von bereits auf ein Substitutionsmittel eingestellten Patienten qualifizierten Arzt in Behandlung befindet und während zumindest dieser Zeit die Voraussetzungen gemäß Abs. 2 erster Satz erfüllt hat. Die Mitgabe darf pro Kalenderjahr 35 Tagesdosen nicht überschreiten. Als Tagesdosis gilt die Dosis für einen Kalendertag, unabhängig davon, ob es sich um einen Werktag, Sonntag oder Feiertag handelt.
+nicht möglich ist oder nicht zugemutet werden kann. In diesen Fällen ist die Mitgabe nach Maßgabe des Abs. 3 zeitlich zu begrenzen. Im Einzelfall ist bei der Festlegung der Dauer der Mitgabe auf die Stabilität der Patientin/des Patienten im Hinblick auf einen potenziell selbst- oder fremdschädigenden Umgang mit dem Substitutionsmedikament Bedacht zu nehmen. Die Ärztin/Der Arzt hat die Gründe für die Anordnung und die Dauer der Mitgabe sowie die Gründe, die sie/ihn zur Annahme der Stabilität bewogen haben, nachvollziehbar zu dokumentieren. Der Amtsärztin/Dem Amtsarzt ist nach Aufforderung darüber Auskunft zu erteilen, auf Verlangen auch schriftlich.
+(3) Im Fall des
+- 1. Abs. 2 Z 1 darf die Mitgabe von bis zu sieben Tagesdosen angeordnet werden,
+- 2. Abs. 2 Z 2 darf die Mitgabe, wenn diese aus Anlass von Urlaub angeordnet wird, pro Kalenderjahr 35 Tagesdosen nicht überschreiten.
+Als Tagesdosis gilt die Dosis für einen Kalendertag, unabhängig davon, ob es sich um einen Werktag, Sonntag oder Feiertag handelt.
+(4) Unabhängig vom Vorliegen der Gründe gemäß Abs. 2 darf die Mitgabe von bis zu dreißig Tagesdosen angeordnet werden, wenn und solange die Ärztin/der Arzt bei der Prüfung gemäß Abs. 6 Z 1 erster und zweiter Satz zu der Schlussfolgerung gelangt, dass die Patientin/der Patient die für die Mitgabe des Arzneimittels vorauszusetzende Stabilität aufweist und insbesondere die folgenden Stabilitätskriterien erfüllt:
+- 1. medizinische und psychosoziale Stabilität im Sinne der gemäß § 23a Abs. 3 Z 2 festgelegten Kriterien,
+- 2. ununterbrochene Dauer der Opioid-Substitutionsbehandlung über zumindest sechs aufeinander folgende Monate,
+- 3. innerhalb der unmittelbar vorangegangenen sechs Monate
+  - a) keine Mitteilung
+    - aa) einer Apotheke (§ 8a Abs. 4 SMG) oder
+    - bb) der Kriminalpolizei (§ 8a Abs. 5 SMG)
+die nach ärztlicher Beurteilung geeignet ist, die für eine längerfristige Mitgabe des Substitutionsmedikamentes vorauszusetzende Stabilität der Patientin/des Patienten in Frage zu stellen,
+  - b) kein Verlust der für die Patientin/den Patienten ausgestellten Substitutionsverschreibung, von abgegebenen Tagesdosen des Substitutionsmedikamentes und kein sonstiges Vorkommnis, das den Ersatz der Substitutionsverschreibung oder abgegebener Substitutionsmedikamente notwendig macht, jedenfalls aber nicht mehrmalige diesbezügliche Vorkommnisse.
 (5) Andere Ausnahmen von der täglich kontrollierten Einnahme sind nur zulässig, wenn dies im Einzelfall aus besonders berücksichtigungswürdigen, insbesondere auch aus therapeutischen Gründen, geboten ist und hierüber das Einvernehmen zwischen dem behandelnden Arzt und dem Amtsarzt hergestellt worden ist. Der besonders berücksichtigungswürdige Grund und das hergestellte Einvernehmen sind zu dokumentieren. Der besonders berücksichtigungswürdige Grund ist durch einen Vermerk auf der Verschreibung kenntlich zu machen.
-(6) Im Falle einer Ausnahme von der täglich kontrollierten Einnahme ist die Anordnung der Mitgabe des Substitutionsmittels samt Begründung auf der Substitutionsverschreibung zu vermerken. Das Vorliegen der die Anordnung der Ausnahme von der täglich kontrollierten Einnahme rechtfertigenden Gründe (Abs. 2) und Voraussetzungen (Abs. 3, 4, 5) ist vom Amtsarzt zu prüfen. Der Amtsarzt hat bei Vidierung der Substitutions-Dauerverschreibung sicherzustellen, dass die zulässige Dauer der Mitgabe des Substitutionsmittels nicht überschritten wird.
+(6) Die Ärztin/Der Arzt hat
+- 1. vor Anordnung einer Mitgabe gemäß Abs. 4 zu prüfen, ob die Patientin/der Patient die Stabilitätskriterien gemäß Abs. 4 Z 1 erfüllt. Liegen ihr/ihm Informationen zur Beurteilung der Kriterien gemäß Abs. 4 Z 2 und 3 vor, so sind auch diese in die Beurteilung des Vorliegens der Stabilitätskriterien einzubeziehen. Die Ärztin/Der Arzt hat unter Einbeziehung der Kriterien gemäß Abs. 4 die Gründe, die sie/ihn zu der Annahme bewogen haben, dass die Patientin/der Patient die für die Mitgabe des Arzneimittels vorauszusetzende Stabilität erfüllt, nachvollziehbar zu dokumentieren. Der Amtsärztin/Dem Amtsarzt ist nach Aufforderung darüber Auskunft zu erteilen, auf Verlangen auch schriftlich;
+- 2. auf der Substitutionsverschreibung
+  - a) die Anordnung der Mitgabe und die Tage/den Zeitraum, für die/den das Substitutionsmedikament mitgegeben werden soll, zu vermerken,
+  - b) zur Information für die Amtsärztin/den Amtsarzt einen Hinweis anzubringen, der
+    - aa) den Grund (Abs. 1 bis 3) oder den besonders berücksichtigungswürdigen Grund (Abs. 5) für die Mitgabe ausweist, oder
+    - bb) im Falle einer Mitgabe gemäß Abs. 4 kenntlich macht, dass von der Erfüllung der Stabilitätskriterien gemäß Abs. 4 ausgegangen worden ist.
 (7) Die Änderung des auf einer bereits vidierten Suchtgift-Dauerverschreibung verordneten Abgabemodus ist nur dann zulässig, wenn dies kurzfristig aus unvorhersehbaren Gründen (zB Erkrankung des Patienten, unvorhergesehener Reisebedarf) unerlässlich ist; sie bedarf der schriftlichen Begründung und Fertigung des behandelnden Arztes sowie der Vidierung durch den zuständigen Amtsarzt. In allen anderen Fällen hat der Arzt die bereits gültige Dauerverschreibung nachweislich zu stornieren und durch eine neue Dauerverschreibung mit dem geänderten Abgabemodus zu ersetzen.
 (8) Ist der Patient aus zwingenden Gründen (zB Erkrankung) an der auf der Verschreibung vermerkten täglich kontrollierten Einnahme gehindert, so hat der behandelnde Arzt durch geeignete Vorkehrungen, wie zB Mitgabe des Substitutionsmittels an eine vertrauenswürdige Person, welche sich durch einen amtlichen Lichtbildausweis auszuweisen hat, vorzusorgen. Der Arzt hat die abgebende Stelle (§ 23e Abs. 1), sofern er das Substitutionsmittel nicht selbst abgibt, rechtzeitig von der getroffenen Regelung in Kenntnis zu setzen. Die Mitgabe des Substitutionsmittels an eine vertrauenswürdige Person ist von der abgebenden Stelle zu dokumentieren.
 (9) Im Fall, dass die Laufzeit der Dauerverschreibung während einer urlaubsbedingten oder sonstigen vorhersehbaren Abwesenheit des verschreibenden Arztes endet, hat dieser seinen Vertreter hievon zeitgerecht in Kenntnis zu setzen.
 
 ## § 23f
-<!-- {"label":"§ 23f","id":"NOR40113822","since":"2009-12-24","amended_by":"BGBl. II Nr. 485/2009"} -->
+<!-- {"label":"§ 23f","id":"NOR40198768","since":"2018-01-01","amended_by":"BGBl. II Nr. 292/2017"} -->
 
 § 23f. (1) Jeder weiterbehandelnde Arzt hat den Substitutionsnachweis des Patienten (§ 23d Abs. 1) zu kontrollieren. Er hat
 - 1. den Beginn seiner Behandlung, seinen Namen samt Berufsbezeichnung und Anschrift (Telefonnummer) zu vermerken,
 - 2. bestehende Einträge bei Änderung zu aktualisieren, und
 - 3. seine Einträge mit Datum und seiner Unterschrift zu fertigen.
 Soweit kein Substitutionsnachweis ausgestellt wird (§ 23d Abs. 3), ist dem Patienten eine Kopie der Substitutions-Dauerverschreibung auszuhändigen.
-(2) Während der Behandlung hat der Arzt, insbesondere im Hinblick auf medizinisch indizierte Dosisanpassungen, regelmäßige, anfänglich häufigere Behandlungskontrollen durchzuführen. Zur Überprüfung, ob neben dem Substitutionsmittel noch andere, vom behandelnden Arzt nicht verordnete Suchtmittel missbräuchlich verwendet werden, sind ferner verlässliche Harnkontrollen zu veranlassen.
-(3) Bei Umstellung des Patienten von Methadon oder Buprenorphin auf ein anderes Substitutionsmittel sowie bei Änderung der Dosis oder Signatur ist vom behandelnden Arzt, soweit dies möglich und tunlich ist, mit dem einstellenden Arzt bzw. dem Arzt, der bisher die Substitutionsbehandlung durchgeführt hat, Rücksprache zu halten.
-(4) Die Einrichtung, bei der der Patient gegebenenfalls eine psychosoziale Begleitbetreuung wahrnimmt, ist von Rückfällen des Patienten in den Suchtgiftmissbrauch, insbesondere auch von positiven Harnbefunden, nach Maßgabe des § 8a Abs. 2 des Suchtmittelgesetzes in Kenntnis zu setzen, damit sie den Rückfall mit dem Patienten bearbeiten kann.
+(2) Bei Umstellung des Patienten auf ein anderes Substitutionsmittel sowie bei Änderung der Dosis oder Signatur ist vom behandelnden Arzt, soweit dies möglich und tunlich ist, mit dem einstellenden Arzt bzw. dem Arzt, der bisher die Substitutionsbehandlung durchgeführt hat, Rücksprache zu halten.
 
 ## § 23g
-<!-- {"label":"§ 23g","id":"NOR40085089","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
+<!-- {"label":"§ 23g","id":"NOR40198769","since":"2018-01-01","amended_by":"BGBl. II Nr. 292/2017"} -->
 
-§ 23g. (1) Die Behandlung unterliegt der Kontrolle durch den zuständigen Amtsarzt. Dieser hat die Qualifikation des Arztes (Weiterbildungsverordnung orale Substitution) zu prüfen und bei Bedenken hinsichtlich der Verordnungskonformität der Indikationsstellung oder Behandlung Rücksprache mit dem behandelnden Arzt zu halten. Die Rücksprache ist zu dokumentieren. Der behandelnde Arzt hat dem Amtsarzt die erforderlichen Auskünfte zu erteilen und in den von diesem als erforderlich erachteten Fällen den Behandlungsvertrag (§ 23b Abs. 1 Z 4) vorzulegen. Führt die Rücksprache zu keinem Einvernehmen, so hat der Amtsarzt die Fertigung der Dauerverschreibung (§ 21 Abs. 2) zu verweigern. Der Amtsarzt hat die Verweigerung der Vidierung zu dokumentieren und dem behandelnden Arzt gegenüber zu begründen. Er hat erforderlichenfalls den Patienten bei der Auffindung einer geeigneten Behandlungsalternative zu unterstützen.
+§ 23g. (1) Die Amtsärztin/Der Amtsarzt hat die substituierende Ärztin/den substituierenden Arzt bei der Durchführung der Behandlung durch Information über Hinweise auf selbst- und fremdgefährdenden Umgang mit Suchtmitteln (§ 8a Abs. 4 und 5 SMG) zu unterstützen. Die therapeutische Verantwortung verbleibt bei der behandelnden Ärztin/beim behandelnden Arzt.
+(1a) Die Amtsärztin/Der Amtsarzt hat vor Vidierung der Dauerverschreibung zu prüfen:
+- 1. die Qualifikation der Ärztin/des Arztes (Weiterbildungsverordnung orale Substitution, BGBl. II Nr. 449/2006 in der geltenden Fassung),
+- 2. die Plausibilität von im Einzelfall ungewöhnlich hohen Dosen (§ 23c),
+- 3. die Konformität angeordneter Mitgaben mit den Voraussetzungen gemäß § 23e Abs. 1 bis 5.
+(1b) Die Amtsärztin/Der Amtsarzt hat sich, wenn die Dauerverschreibung einen Vermerk aufweist, wonach aus ärztlicher Sicht die Stabilitätskriterien gemäß § 23e Abs. 4 Z 2 und 3 als erfüllt beurteilt worden sind, zu vergewissern, dass der Bezirksverwaltungsbehörde als Gesundheitsbehörde nicht Umstände zur Kenntnis gelangt sind, die Anlass geben, die Frage der Stabilität einer neuerlichen Prüfung und Beurteilung zu unterziehen. Dabei ist Bedacht zu nehmen hinsichtlich
+- 1. des Stabilitätskriteriums der ununterbrochenen Behandlungsdauer gemäß § 23e Abs. 4 Z 2 auf Meldungen, die gemäß § 8a Abs. 1 SMG an die Bezirksverwaltungsbehörde als Gesundheitsbehörde oder gemäß § 24b SMG an das bundesweite Substitutionsregister erstattet worden sind,
+- 2. der Stabilitätskriterien gemäß § 23e Abs. 4 Z 3 lit. a auf das Vorliegen von Mitteilungen gemäß § 8a Abs. 4 SMG aus Apotheken und gemäß §§ 13 Abs. 2b oder 14 Abs. 2 SMG der Kriminalpolizei, soweit diese geeignet sind, die für eine längerfristige Mitgabe des Substitutionsmedikamentes vorauszusetzende Stabilität der Patientin/des Patienten in Frage zu stellen,
+- 3. des Stabilitätskriteriums gemäß § 23e Abs. 4 Z 3 lit. b auf Vorkommnisse, die den Ersatz von Substitutionsmedikamenten notwendig gemacht haben.
+(1c) Die Amtsärztin/Der Amtsarzt hat bei Bedenken, die sich aus der Prüfung gemäß Abs. 1a oder 1b ergeben, Rücksprache mit der behandelnden Ärztin/dem behandelnden Arzt zu halten. Die Rücksprache ist zu dokumentieren. Die behandelnde Ärztin/Der behandelnde Arzt hat der Amtsärztin/dem Amtsarzt die erforderlichen Auskünfte zu erteilen. Führt die Rücksprache zu keinem Einvernehmen, so hat die Amtsärztin/der Amtsarzt, wenn erhebliche Bedenken nicht entkräftet worden sind und mit der behandelnden Ärztin/dem behandelnden Arzt keine Lösung, wie die Verschreibung in einer die Vidierung ermöglichenden Weise geändert werden kann, gefunden wird, die Fertigung der vorgelegten Dauerverschreibung (§ 21 Abs. 2) zu verweigern. Die Amtsärztin/Der Amtsarzt hat die Verweigerung der Vidierung zu dokumentieren und der behandelnden Ärztin/dem behandelnden Arzt gegenüber zu begründen.
 (2) Stellt der Amtsarzt auf der Verschreibung offensichtliche Formalfehler (zB Schreibfehler, Datierungsmängel) oder sonstige offenbare Irrtümer, Mängel oder Ungereimtheiten fest, so hat er diese zu beheben oder fehlende Angaben zu ergänzen, die vorgenommenen Änderungen zu dokumentieren sowie diese dem behandelnden Arzt zur Kenntnis zu bringen.
-(3) Der Amtsarzt hat
-- 1. sich auch davon zu überzeugen, dass sich der Patient erforderlichenfalls weiteren gesundheitsbezogenen Maßnahmen (§ 12 Suchtmittelgesetz) unterzieht, und
-- 2. erforderlichenfalls motivierend auf den Patienten hinzuwirken.
-(4) Der Amtsarzt hat die Anschrift und Telefonnummer der für die Kontrolle der Behandlung zuständigen Bezirksverwaltungsbehörde auf dem Substitutionsnachweis (§ 23d) zu vermerken und den Eintrag mit seiner Unterschrift zu fertigen.
+(3) Der Amtsarzt hat die Anschrift und Telefonnummer der für die Kontrolle der Behandlung zuständigen Bezirksverwaltungsbehörde auf dem Substitutionsnachweis (§ 23d) zu vermerken und den Eintrag mit seiner Unterschrift zu fertigen.
 
 ## § 23h
 <!-- {"label":"§ 23h","id":"NOR40198770","since":"2017-10-31","amended_by":"BGBl. II Nr. 292/2017"} -->
@@ -883,34 +892,6 @@ die Isomere der unter V.2. angeführten Suchtgifte
 die Ester, Äther und Molekülverbindungen der unter V.2. angeführten Suchtgifte
 die Salze der unter V.2. angeführten Suchtgifte einschließlich der möglichen Salze der Ester, Äther und Molekülverbindungen sowie Salze der Isomere
 sämtliche Zubereitungen der in diesem Anhang angeführten Suchtgifte, wenn sie nicht, ohne am menschlichen oder tierischen Körper angewendet zu werden, ausschließlich diagnostischen oder analytischen Zwecken dienen und ihr Gehalt an einem oder mehreren den Suchtgiftbestimmungen unterliegenden Stoffen jeweils den Prozentsatz von 0,001 nicht übersteigt.
-
-## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40113833","since":"2009-12-24"} -->
-
-**Anhang VI**
-BEHANDLUNGSVERTRAG SUBSTITUTION
-Name des Patienten/der Patientin ……………………………………………….........................
-Geburtsdatum ……………………………………………………................................................
-Anschrift …………………………………………………………...............................................
-Hiermit nehme ich die folgenden Bedingungen für meine Substitutionsbehandlung zur Kenntnis und erkläre mich bereit, diese einzuhalten.
-1. Art der Substitutionsbehandlung: Dauer-, Reduktions-, Überbrückungsbehandlung.
-2. Ich erhalte mittels Substitutions-Dauerverschreibung meine tägliche Dosis in der Höhe von ...................................... mg des Substitutionsmittels .......................................................................... in der Apotheke oder an der Abgabestelle .............................................................................................................., wo ich es unter Sicht oral einnehme.
-Verlorene Rationen werden, außer in medizinisch begründeten Fällen, nicht ersetzt: Ich wurde darüber aufgeklärt, dass das Substitutionsmittel Abhängigkeit verursacht und dass beim Absetzen Entzugssymptome auftreten.
-3. Ich werde mich den angeordneten Harnkontrollen unterziehen (Harnabgabe unter Sicht) und nehme zur Kenntnis, dass ein Beigebrauch anderer Substanzen, die die Substitutionsbehandlung oder meinen Gesundheitszustand gefährden, zum Ausschluss aus der Substitutionsbehandlung führen kann. Zum Abbruch der Substitutionsbehandlung kann ferner führen:
-3.1. die Weitergabe oder i.v.-Anwendung des Substitutionsmittels,
-3.2. widerrechtlicher Handel mit Suchtgiften oder suchtmittelhaltigen Arzneimitteln,
-3.3. missbräuchliche Verwendung von Rezepten,
-3.4. unentschuldigtes Fernbleiben zu den vereinbarten Terminen beim Arzt oder bei der Ärztin bzw. beim Betreuer oder der Betreuerin,
-3.5. Gewaltausübung bzw. –androhung.
-4. Ich wurde darüber informiert, dass die Weitergabe des Substitutionsmittels nach dem Suchtmittelgesetz gerichtlich strafbar ist.
-5. Ich verpflichte mich, mich den notwendigen medizinischen Untersuchungen und Behandlungen zu unterziehen und erforderlichenfalls regelmäßig an den mit der Beratungsstelle vereinbarten Einzel- und/oder Gruppensitzungen aktiv teilzunehmen.
-6. Ich bestätige, dass ich über die mit der Substitutionstherapie verbundenen Risiken, insbesondere im Hinblick auf die Gefährdung, die durch eine zusätzliche Einnahme von Drogen, Medikamenten und/oder Alkohol für mich bzw. durch illegale Weitergabe des Substitutionsmittels für Dritte entstehen kann, informiert wurde.
-7. Ich wurde davon in Kenntnis gesetzt, dass der Beginn und die Beendigung meiner Substitutionsbehandlung der Bezirksverwaltungsbehörde (Amtsarzt/Amtsärztin) gemeldet werden. Meine Behandlung wird ferner dem Amtsarzt/der Amtsärztin im Wege der Vidierung der Dauerverschreibung oder Vorlage der Einzelverschreibung bekannt gegeben. Weiters wird die Einstellung auf das Substitutionsmittel, der Beginn und die Beendigung der Behandlung zur Registrierung dem Bundesministerium für Gesundheit gemeldet. Es ist ein Ausschlussgrund für die Behandlung, wenn ich bereits von einem anderen Arzt substituiert werde. Mehrfachsubstitution ist über das im Bundesministerium für Gesundheit geführte Substitutionsregister zu erkennen.
-8. Ich wurde darauf aufmerksam gemacht, dass mir nach Maßgabe der einschlägigen Bestimmungen der Suchtgiftverordnung nur in besonders begründeten Ausnahmefällen mehrere Tagesdosen ausgefolgt werden dürfen und dass ich mit nach Hause genommene Substitutionsmittel für Kinder unerreichbar aufzubewahren habe.
-(Anm.: 9 aufgehoben durch BGBl. II Nr. 485/2009)
-| Zusätzliche Vereinbarungen: |
-| Ort: | Datum: |
-| Unterschrift des Patienten/der Patientin: | Unterschrift des Arztes/der Ärztin: |
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR40085096","since":"2007-03-01","amended_by":"BGBl. II Nr. 451/2006"} -->
