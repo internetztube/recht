@@ -71,14 +71,18 @@ zu erfolgen.
 (2) Ist eine Änderung der Arbeitsbedingungen aus objektiven Gründen nicht möglich oder dem Dienstgeber oder der Dienstnehmerin nicht zumutbar, so ist die Dienstnehmerin auf einem anderen Arbeitsplatz zu beschäftigen. Besteht kein geeigneter Arbeitsplatz, so ist die Dienstnehmerin von der Arbeit freizustellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40170213","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40196032","since":"2018-01-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **Abschnitt 3**
 **Beschäftigungsverbote**
 **Beschäftigungsverbote für werdende Mütter**
 § 3. (1) Werdende Mütter dürfen in den letzten acht Wochen vor der voraussichtlichen Entbindung (Achtwochenfrist) nicht beschäftigt werden.
 (2) Die Achtwochenfrist (Abs. 1) ist auf Grund eines ärztlichen Zeugnisses zu berechnen. Erfolgt die Entbindung früher oder später als im Zeugnis angegeben, so verkürzt oder verlängert sich diese Frist entsprechend.
-(3) Über die Achtwochenfrist (Abs. 1) hinaus darf eine werdende Mutter auch dann nicht beschäftigt werden, wenn nach einem von ihr vorgelegten Zeugnis eines Arbeitsinspektionsarztes oder eines Amtsarztes Leben oder Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung gefährdet wäre.
+(3) Über die Achtwochenfrist (Abs. 1) hinaus darf eine werdende Mutter auch dann nicht beschäftigt werden, wenn nach einem von ihr vorgelegten fachärztlichen Zeugnis Leben oder Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung gefährdet wäre. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat durch Verordnung festzulegen,
+- 1. bei welchen medizinischen Indikationen ein Freistellungszeugnis auszustellen ist,
+- 2. welche Fachärzte ein Freistellungszeugnis ausstellen können,
+- 3. nähere Bestimmungen über Ausstellung, Form und Inhalt des Freistellungszeugnisses.
+Eine Freistellung wegen anderer als der in dieser Verordnung genannter medizinischer Indikationen ist im Einzelfall auf Grund eines Zeugnisses eines Arbeitsinspektionsarztes oder eines Amtsarztes vorzunehmen.
 (4) Werdende Mütter haben, sobald ihnen ihre Schwangerschaft bekannt ist, dem Dienstgeber hievon unter Bekanntgabe des voraussichtlichen Geburtstermines Mitteilung zu machen. Darüber hinaus sind sie verpflichtet, innerhalb der vierten Woche vor dem Beginn der Achtwochenfrist (Abs. 1) den Dienstgeber auf deren Beginn aufmerksam zu machen. Auf Verlangen des Dienstgebers haben werdende Mütter eine ärztliche Bescheinigung über das Bestehen der Schwangerschaft und den voraussichtlichen Zeitpunkt ihrer Entbindung vorzulegen. Bei einem vorzeitigen Ende der Schwangerschaft ist der Dienstgeber zu verständigen.
 (5) Allfällige Kosten für einen weiteren Nachweis der Schwangerschaft und des voraussichtlichen Zeitpunktes der Entbindung, der vom Dienstgeber verlangt wird, hat der Dienstgeber zu tragen.
 (6) Der Dienstgeber ist verpflichtet, unverzüglich nach Kenntnis von der Schwangerschaft einer Dienstnehmerin (Heimarbeiterin) oder, wenn er eine ärztliche Bescheinigung darüber verlangt hat (Abs. 4), unverzüglich nach Vorlage dieser Bescheinigung dem zuständigen Arbeitsinspektorat schriftlich Mitteilung zu machen. Hiebei sind Name, Alter, Tätigkeit und der Arbeitsplatz der werdenden Mutter sowie der voraussichtliche Geburtstermin anzugeben. Ist der Betrieb vom Wirkungsbereich der Arbeitsinspektion ausgenommen, so hat der Dienstgeber die Mitteilung über die Schwangerschaft einer Dienstnehmerin an die gemäß § 35 Abs. 1 berufene Behörde zu richten. Eine Abschrift der Meldung an die Arbeitsinspektion oder die sonst zuständige Behörde ist der Dienstnehmerin (Heimarbeiterin) vom Dienstgeber zu übergeben. Ist in einem Betrieb eine eigene arbeitsmedizinische Betreuung eingerichtet, so hat der Dienstgeber auch den Leiter der arbeitsmedizinischen Betreuung über die Schwangerschaft einer Dienstnehmerin zu informieren.
