@@ -177,7 +177,7 @@ tätig sind, gebührt für je acht Wochen Schichtarbeit innerhalb der Anwartscha
 (3) Der Arbeitnehmer hat dem Arbeitgeber nach dreitägiger Krankheitsdauer die Erkrankung unverzüglich mitzuteilen. Ist dies aus Gründen, die nicht vom Arbeitnehmer zu vertreten sind, nicht möglich, so gilt die Mitteilung als rechtzeitig erfolgt, wenn sie unmittelbar nach Wegfall des Hinderungsgrundes nachgeholt wird. Bei Wiederantritt des Dienstes hat der Arbeitnehmer ohne schuldhafte Verzögerung ein ärztliches Zeugnis oder eine Bestätigung des zuständigen Krankenversicherungsträgers über Beginn, Dauer und Ursache der Arbeitsunfähigkeit vorzulegen. Erkrankt der Arbeitnehmer während eines Urlaubes im Ausland, so muß dem ärztlichen Zeugnis eine behördliche Bestätigung darüber beigefügt sein, daß es von einem zur Ausübung des Arztberufes zugelassenen Arzt ausgestellt wurde. Eine solche behördliche Bestätigung ist nicht erforderlich, wenn die ärztliche Behandlung stationär oder ambulant in einer Krankenanstalt erfolgte und hierüber eine Bestätigung dieser Anstalt vorgelegt wird. Kommt der Arbeitnehmer diesen Verpflichtungen nicht nach, so ist Abs. 1 nicht anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40163620","since":"2015-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"§ 8","id":"NOR40194412","since":"2018-01-01","amended_by":"BGBl. I Nr. 114/2017"} -->
 
 **Urlaubsentgelt**
 § 8. (1) Dem Arbeitnehmer gebührt bei Antritt des Urlaubs ein Urlaubsentgelt (Urlaubsgeld zuzüglich Urlaubszuschuss), das den in der Anwartschaftsperiode erworbenen Anwartschaften (§§ 4 Abs. 2 in Verbindung mit 4a Abs. 2) und der Dauer des Urlaubs (§§ 4 Abs. 1 in Verbindung mit 4a Abs. 1 sowie § 4b) entspricht. Dies gilt sinngemäß bei Antritt eines Urlaubs nach § 4 Abs. 1a. Fällt in die Anwartschaftsperiode eine kollektivvertragliche Lohnerhöhung, so sind für die Berechnung aller Anwartschaften dieser Anwartschaftsperiode jene Zuschlagswerte heranzuziehen, die sich auf Grund der Lohnerhöhung ergeben. Der Anspruch auf das Urlaubsentgelt richtet sich gegen die Urlaubs- und Abfertigungskasse.
@@ -403,7 +403,7 @@ Dies gilt auch für Arbeitnehmer im Sinne des § 33d Abs. 2.
 (4) Der Antrag auf Gewährung einer Überbrückungsabgeltung bei Nichtinanspruchnahme von Überbrückungsgeld gemäß § 13m kann vom Arbeitnehmer oder vom Arbeitgeber nur binnen sechs Monaten nach Antritt der Alterspension (Alters-, Korridor- oder Schwerarbeitspension) des Arbeitnehmers gestellt werden. Der Arbeitnehmer hat die Erfüllung der Voraussetzungen für dessen Bezug, der Arbeitgeber die Beschäftigung eines solchen Arbeitnehmers nachzuweisen. Stellt nur einer der beiden einen Antrag, so hat die Urlaubs- und Abfertigungskasse dem jeweils anderen, den ihm gebührenden Anspruch auf Überbrückungsabgeltung unabhängig von einer Antragstellung zu gewähren.
 
 ## § 13o
-<!-- {"label":"§ 13o","id":"NOR40173983","since":"2015-08-14","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 13o","id":"NOR40194418","since":"2018-01-01","amended_by":"BGBl. I Nr. 114/2017"} -->
 
 **Zuschlag**
 § 13o. (1) Der Arbeitgeber hat für jeden Arbeitnehmer für alle Beschäftigungswochen ausgenommen Zeiten des Urlaubs einen Zuschlag zum Lohn zur Bestreitung des Aufwandes für das Überbrückungsgeld einschließlich der anteiligen Verwaltungskosten zu entrichten. Dieser beträgt für eine Kalenderwoche (Beschäftigungswoche) das 1,5fache des kollektivvertraglichen Stundenlohns. Unterschreitet die vereinbarte Wochenarbeitszeit im Durchschnitt die gesetzliche Normalarbeitszeit oder eine durch Normen der kollektiven Rechtsgestaltung festgelegte kürzere Normalarbeitszeit (Teilzeitarbeit), so ist das 1,5fache des kollektivvertraglichen Stundenlohns mit der Anzahl der für den Arbeitnehmer auf Grund der Vereinbarung geltenden wöchentlichen Arbeitsstunden zu multiplizieren und das Produkt durch die Anzahl der für die übrigen Arbeitnehmer des Betriebes geltenden regelmäßigen wöchentlichen Arbeitsstunden zu dividieren. Der Zuschlag ist bargeldlos zu entrichten.
@@ -496,7 +496,7 @@ Dies gilt auch für die Sonderzahlungen.
 - 2. die Leistungen des Fonds nach § 22c AÜG nach Maßgabe der Bestimmungen des Dienstleistungsvertrages abzuwickeln.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40163636","since":"2014-07-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"§ 19","id":"NOR40194419","since":"2018-01-01","amended_by":"BGBl. I Nr. 114/2017"} -->
 
 **Gebarung**
 § 19. (1) Der Ausschuss hat auf Grund eines Entwurfes des Vorstandes jährlich für das kommende Jahr jeweils einen Voranschlag für die Sachbereiche über die finanziellen Erfordernisse und deren Bedeckung zu beschließen.
@@ -537,7 +537,7 @@ zu fördern.
 (4) Die Urlaubs- und Abfertigungskasse hat der Betrieblichen Vorsorgekasse nach § 33b von den eingehobenen Zuschlägen nach Abs. 3 binnen zwei Wochen nach deren Fälligkeit die Abfertigungsbeiträge zu überweisen.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40185925","since":"2017-01-01","amended_by":"BGBl. I Nr. 72/2016"} -->
+<!-- {"label":"§ 21a","id":"NOR40194420","since":"2018-01-01","amended_by":"BGBl. I Nr. 114/2017"} -->
 
 **Zuschlagsentrichtung**
 § 21a. (1) Der Arbeitgeber hat für jeden Arbeitnehmer die gemäß § 21 festgesetzten Zuschläge nach Maßgabe der Abs. 2 bis 8 bargeldlos zu entrichten.
@@ -562,7 +562,7 @@ erhöhte kollektivvertragliche Stundenlohn zu Grunde zu legen, der sich für den
 § 21b. Der gesamte Verwaltungsaufwand der Urlaubs- und Abfertigungskasse mit Ausnahme des Sachbereichs Schlechtwetter, ist, soweit er nicht auf Grund von vertraglichen Verpflichtungen von dritter Seite erstattet wird, im Verhältnis des jeweiligen Leistungsvolumens auf die Sachbereiche gemäß den §§ 13k, 13p und 21 aufzuteilen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40185926","since":"2016-08-02","amended_by":"BGBl. I Nr. 72/2016"} -->
+<!-- {"label":"§ 22","id":"NOR40194421","since":"2018-01-01","amended_by":"BGBl. I Nr. 114/2017"} -->
 
 **ABSCHNITT V**
 **VERFAHRENSVORSCHRIFTEN**
@@ -611,7 +611,7 @@ erhöhte kollektivvertragliche Stundenlohn zu Grunde zu legen, der sich für den
 § 23d. Zur Erfüllung ihrer Aufgaben ist die Urlaubs- und Abfertigungskasse ermächtigt, die Angaben nach den §§ 22 Abs. 1 bis 3, 23b, 23c sowie Angaben über zu korrigierende Beschäftigungszeiten zu überprüfen und durch eigene Erhebungen abzuändern oder zu ergänzen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40166371","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 24","id":"NOR40185927","since":"2018-01-01","amended_by":"BGBl. I Nr. 72/2016"} -->
 
 **Arbeitnehmerinformation**
 § 24. Die Urlaubs- und Abfertigungskasse hat jeden Arbeitnehmer insbesondere über folgende Punkte vierteljährlich zu informieren:
@@ -620,9 +620,10 @@ erhöhte kollektivvertragliche Stundenlohn zu Grunde zu legen, der sich für den
 - 3. sein Arbeitsverhältnis betreffende Anzeigen im abgeschlossenen Quartal betreffend Unterschreitung des Entgelts gemäß § 7h Arbeitsvertragsrechts-Anpassungsgesetz (AVRAG), BGBl. Nr. 459/1993,
 - 4. Ansprüche und Anwartschaften, die innerhalb der nächsten 12 Monate verfallen würden;
 - 5. Beschäftigungswochen gemäß § 13l Abs. 1 Z 1, die für den Bezug von Überbrückungsgeld anspruchsbegründend wirken können.
+Stimmt der Arbeitnehmer zu, hat die Arbeitnehmerinformation auf elektronischem Weg zu erfolgen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40163637","since":"2014-07-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"§ 25","id":"NOR40194422","since":"2018-01-01","amended_by":"BGBl. I Nr. 114/2017"} -->
 
 **Entrichtung der Zuschlagsleistung**
 § 25. (1) Die Urlaubs- und Abfertigungskasse schreibt dem Arbeitgeber auf Grund seiner Meldung oder auf Grund der Errechnung nach § 22 Abs. 5 den Betrag vor, der als Summe der Zuschläge für die in einem Zuschlagszeitraum beschäftigten Arbeitnehmer zu leisten ist. Dieser Betrag ist am 15. des auf den Zuschlagszeitraum zweitfolgenden Monats fällig. Erfolgt die Vorschreibung aus Gründen, die nicht beim Arbeitgeber liegen, später als einen Monat nach Ende des Zuschlagszeitraumes, so wird der auf diesen Zeitraum entfallende Betrag der Zuschläge erst zwei Wochen nach dieser Vorschreibung fällig. Erfolgt die Vorschreibung auf Grund einer Verletzung der Meldepflicht des Arbeitgebers später als einen Monat nach Ende des Zuschlagszeitraumes, so wird der auf diesen Zeitraum entfallende Betrag der Zuschläge sofort fällig.
