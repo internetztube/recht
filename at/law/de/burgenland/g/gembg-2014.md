@@ -707,46 +707,46 @@ der Verwendungsgruppe P4 die Entlohnungsgruppe gh4,
 der Verwendungsgruppe P5 die Entlohnungsgruppe gh5.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40019166","since":"2017-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
+<!-- {"label":"§ 57","id":"LBG40020492","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2018"} -->
 
 **§ 57**
 **Monatsentgelt des Entlohnungsschemas I**
 Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas I beträgt:
 | Entlohnungs- stufe | Entlohnungsgruppe |
 | gv1 | gv2 | gv3 | gv4 | gv5 |
-| 1 | 3.313,80 | 2.515,70 | 2.040,40 | 1.904,10 | 1.838,90 |
-| 2 | 3.483,10 | 2.628,10 | 2.094,70 | 1.937,00 | 1.865,40 |
-| 3 | 3.652,50 | 2.740,60 | 2.149,00 | 1.969,90 | 1.892,10 |
-| 4 | 3.821,70 | 2.853,00 | 2.203,30 | 2.002,70 | 1.918,60 |
-| 5 | 3.991,10 | 2.965,60 | 2.257,70 | 2.035,50 | 1.945,20 |
-| 6 | 4.160,40 | 3.078,10 | 2.312,10 | 2.068,30 | 1.971,80 |
-| 7 | 4.329,90 | 3.190,50 | 2.366,40 | 2.101,20 | 1.998,30 |
-| 8 | 4.499,10 | 3.302,90 | 2.420,70 | 2.133,90 | 2.025,00 |
-| 9 | 4.668,30 | 3.415,40 | 2.475,00 | 2.166,90 | 2.051,50 |
-| 10 | 4.837,80 | 3.527,90 | 2.529,30 | 2.199,60 | 2.078,10 |
-| 11 | 4.901,30 | 3.640,30 | 2.583,70 | 2.232,40 | 2.104,70 |
-| 12 | - | 3.710,60 | 2.624,40 | 2.257,20 | 2.124,60 |
+| 1 | 3.391,00 | 2.574,30 | 2.087,90 | 1.948,50 | 1.881,70 |
+| 2 | 3.564,30 | 2.689,30 | 2.143,50 | 1.982,10 | 1.908,90 |
+| 3 | 3.737,60 | 2.804,50 | 2.199,10 | 2.015,80 | 1.936,20 |
+| 4 | 3.910,70 | 2.919,50 | 2.254,60 | 2.049,40 | 1.963,30 |
+| 5 | 4.084,10 | 3.034,70 | 2.310,30 | 2.082,90 | 1.990,50 |
+| 6 | 4.257,30 | 3.149,80 | 2.366,00 | 2.116,50 | 2.017,70 |
+| 7 | 4.430,80 | 3.264,80 | 2.421,50 | 2.150,20 | 2.044,90 |
+| 8 | 4.603,90 | 3.379,90 | 2.477,10 | 2.183,60 | 2.072,20 |
+| 9 | 4.777,10 | 3.495,00 | 2.532,70 | 2.217,40 | 2.099,30 |
+| 10 | 4.950,50 | 3.610,10 | 2.588,20 | 2.250,90 | 2.126,50 |
+| 11 | 5.015,50 | 3.725,10 | 2.643,90 | 2.284,40 | 2.153,70 |
+| 12 | - | 3.797,10 | 2.685,50 | 2.309,80 | 2.174,10 |
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40019167","since":"2017-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
+<!-- {"label":"§ 58","id":"LBG40020493","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2018"} -->
 
 **§ 58**
 **Monatsentgelt des Entlohnungsschemas II**
 (1) Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas II beträgt:
 | Entlohnungs- stufe | Entlohnungsgruppe |
 | gh1 | gh2 | gh3 | gh4 | gh5 |
-| 1 | 1.994,60 | 1.911,00 | 1.875,60 | 1.838,90 | 1.799,80 |
-| 2 | 2.043,30 | 1.951,30 | 1.909,80 | 1.865,40 | 1.814,60 |
-| 3 | 2.091,90 | 1.991,70 | 1.944,10 | 1.892,10 | 1.829,30 |
-| 4 | 2.140,70 | 2.032,10 | 1.978,50 | 1.918,60 | 1.844,10 |
-| 5 | 2.189,40 | 2.072,50 | 2.012,70 | 1.945,20 | 1.858,70 |
-| 6 | 2.238,10 | 2.112,70 | 2.047,00 | 1.971,80 | 1.873,40 |
-| 7 | 2.286,90 | 2.153,10 | 2.081,40 | 1.998,30 | 1.888,10 |
-| 8 | 2.335,60 | 2.193,40 | 2.115,80 | 2.025,00 | 1.902,90 |
-| 9 | 2.384,30 | 2.233,80 | 2.150,00 | 2.051,50 | 1.917,60 |
-| 10 | 2.432,90 | 2.274,20 | 2.184,40 | 2.078,10 | 1.932,40 |
-| 11 | 2.481,60 | 2.314,50 | 2.218,70 | 2.104,70 | 1.947,10 |
-| 12 | 2.518,20 | 2.344,70 | 2.244,30 | 2.124,60 | 1.958,10 |
+| 1 | 2.041,10 | 1.955,50 | 1.919,30 | 1.881,70 | 1.841,70 |
+| 2 | 2.090,90 | 1.996,80 | 1.954,00 | 1.908,90 | 1.856,90 |
+| 3 | 2.140,60 | 2.038,10 | 1.989,40 | 1.936,20 | 1.871,90 |
+| 4 | 2.190,60 | 2.079,40 | 2.024,60 | 1.963,30 | 1.887,10 |
+| 5 | 2.240,40 | 2.120,80 | 2.059,60 | 1.990,50 | 1.902,00 |
+| 6 | 2.290,20 | 2.161,90 | 2.094,70 | 2.017,70 | 1.917,10 |
+| 7 | 2.340,20 | 2.203,30 | 2.129,90 | 2.044,90 | 1.932,10 |
+| 8 | 2.390,00 | 2.244,50 | 2.165,10 | 2.072,20 | 1.947,20 |
+| 9 | 2.439,90 | 2.285,80 | 2.200,10 | 2.099,30 | 1.962,30 |
+| 10 | 2.489,60 | 2.327,20 | 2.235,30 | 2.126,50 | 1.977,40 |
+| 11 | 2.539,40 | 2.368,40 | 2.270,40 | 2.153,70 | 1.992,50 |
+| 12 | 2.576,90 | 2.399,30 | 2.296,60 | 2.174,10 | 2.003,70 |
 (2) Ergibt sich die Notwendigkeit, Gemeindebedienstete des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Gemeindebediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihnen für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das sie in der höheren Entlohnungsgruppe Anspruch hätten, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 59
@@ -784,16 +784,16 @@ Nicht vollbeschäftigte Gemeindebedienstete erhalten den ihrer Arbeitszeit entsp
 (5) Die Gemeindebediensteten sind verpflichtet, alle Tatsachen, die für den Anfall, die Änderung oder die Einstellung der Kinderzulage von Bedeutung sind, binnen einem Monat nach dem Eintritt der Tatsache, wenn sie aber nachweisen, dass sie von dieser Tatsache erst später Kenntnis erlangt haben, binnen einem Monat nach Kenntnis, ihrer Gemeinde zu melden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"LBG40019168","since":"2017-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
+<!-- {"label":"§ 62","id":"LBG40020494","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2018"} -->
 
 **§ 62**
 **Funktionszulage**
 (1) Die Leiterinnen und Leiter der Gemeindeämter beziehen ab dem dem Zeitpunkt des Wirksamwerdens ihrer Bestellung folgenden Monatsersten, wird die Bestellung mit einem Monatsersten wirksam, ab diesem Tag, für die Dauer der Ausübung dieser Funktion eine Funktionszulage; sie beträgt in Euro monatlich:
 | in der Funktionszulagen- gruppe | in Gemeinden | Euro |
-| 1 | bis 2000 Einwohner | 470,00 |
-| 2 | von 2001 bis 3500 Einwohner | 574,40 |
-| 3 | von 3501 bis 5000 Einwohner | 678,80 |
-| 4 | über 5000 Einwohner | 783,30 |
+| 1 | bis 2000 Einwohner | 481,00 |
+| 2 | von 2001 bis 3500 Einwohner | 587,80 |
+| 3 | von 3501 bis 5000 Einwohner | 694,60 |
+| 4 | über 5000 Einwohner | 801,60 |
 Die Ermittlung der Einwohnerzahl richtet sich nach § 25 des Burgenländischen Gemeindebezügegesetzes.
 (2) Eine Zulage gemäß der der Einwohnerzahl der Gemeinde nach nächsthöheren Funktionszulagengruppe beziehen Leiterinnen und Leiter von Gemeindeämtern, die auf Grund des Umfangs der Gemeindegeschäfte im Hinblick auf die wirtschaftliche, touristische oder kulturelle Bedeutung der Gemeinde ein besonderes Maß an Verantwortung für die Führung der Gemeindegeschäfte zu tragen haben und diese Verantwortung über dem Maß an Verantwortung liegt, das Leiterinnen und Leiter von Gemeindeämtern in Gemeinden der gleichen Funktionszulagengruppe zu tragen haben. Dies trifft auf folgende Leiterinnen und Leiter von Gemeindeämtern zu:
 - 1. Leiterinnen und Leiter von Gemeindeämtern jener Gemeinden, die nach der Anlage A zur Verordnung der Burgenländischen Landesregierung, mit der ein Landesentwicklungsprogramm 2011 erlassen wird (LEP 2011), LGBl. Nr. 71/2011, als
@@ -1135,7 +1135,7 @@ Nach Maßgabe der vorhandenen Mittel können Gemeindebediensteten für besondere
 (5) Die Abs. 1 bis 4 sind auf Gemeindebedienstete, die eine Dienstzulage gemäß § 151e Abs. 1 beziehen, und auf Gemeindebedienstete, die die Sprache einer Volksgruppe im Sinne des Abs. 1 ausschließlich in ihrer Eigenschaft als hiefür bestellte Dolmetscherinnen oder Dolmetscher oder Übersetzerinnen oder Übersetzer verwenden, nicht anzuwenden.
 
 ## § 88
-<!-- {"label":"§ 88","id":"LBG40019172","since":"2017-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
+<!-- {"label":"§ 88","id":"LBG40020496","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2018"} -->
 
 **3. Abschnitt**
 **Sonstige Zuwendungen**
@@ -1144,7 +1144,7 @@ Nach Maßgabe der vorhandenen Mittel können Gemeindebediensteten für besondere
 (1) Gemeindebediensteten gebührt ein Fahrtkostenzuschuss, wenn
 - 1. die kürzeste einfache Wegstrecke zwischen der Dienststelle und der nächstgelegenen Wohnung mindestens elf Kilometer beträgt und
 - 2. sie diese Wegstrecke an den Arbeitstagen regelmäßig zurücklegen.
-(2) Der Fahrtkostenzuschuss beträgt für jeden vollen Kalendermonat 1,29 Euro pro Kilometer der kürzesten einfachen Wegstrecke nach Abs. 1 Z 1 und darf jenen Betrag nicht übersteigen, der für eine Wegstrecke nach Abs. 1 Z 1 von 80 km gebührt.
+(2) Der Fahrtkostenzuschuss beträgt für jeden vollen Kalendermonat 1,32 Euro pro Kilometer der kürzesten einfachen Wegstrecke nach Abs. 1 Z 1 und darf jenen Betrag nicht übersteigen, der für eine Wegstrecke nach Abs. 1 Z 1 von 80 km gebührt.
 (3) Für die Ermittlung der Kilometerzahl ist die Wegstrecke im Sinne des Abs. 1 Z 1 - mit Ausnahme einer Wegstrecke von weniger als elf Kilometern - auf volle Kilometer kaufmännisch zu runden.
 (4) Der Betrag nach Abs. 2 ändert sich um den Prozentsatz, um den sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 ändert. Der geänderte Betrag ist nötigenfalls auf ganze Cent kaufmännisch zu runden.
 (5) Auf den Anspruch und das Ruhen des Fahrtkostenzuschusses ist § 74 Abs. 1, 5, 6 und 7 sinngemäß anzuwenden.
@@ -2037,7 +2037,7 @@ Bei Betreuungspersonen mit einer Gesamtverwendungsdauer von weniger als fünf Ja
 Unbeschadet des § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist dieser Abschnitt auf jene Betreuungspersonen anzuwenden, die bereits am 31. August 2016 als Betreuungsperson oder als pädagogische Fachkraft (§ 151a Abs. 1) in einem Dienstverhältnis zu einer burgenländischen Gemeinde gestanden sind und keine Erklärung nach § 157g abgegeben haben.
 
 ## § 150c
-<!-- {"label":"§ 150c","id":"LBG40019180","since":"2017-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
+<!-- {"label":"§ 150c","id":"LBG40020500","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2018"} -->
 
 **§ 150c**
 **Monatsentgelt**
@@ -2045,25 +2045,25 @@ Unbeschadet des § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist dieser Ab
 | in der Entlohnungsstufe | in der Entlohnungsgruppe |
 | l2b1 | l3 |
 | Euro |
-| 1 | 1.877,70 | 1.686,30 |
-| 2 | 1.911,50 | 1.713,40 |
-| 3 | 1.946,10 | 1.740,40 |
-| 4 | 1.982,50 | 1.767,70 |
-| 5 | 2.063,30 | 1.802,20 |
-| 6 | 2.160,00 | 1.856,10 |
-| 7 | 2.257,20 | 1.924,00 |
-| 8 | 2.353,50 | 1.995,50 |
-| 9 | 2.450,10 | 2.069,20 |
-| 10 | 2.546,80 | 2.144,00 |
-| 11 | 2.671,10 | 2.218,50 |
-| 12 | 2.804,80 | 2.293,00 |
-| 13 | 2.938,20 | 2.368,50 |
-| 14 | 3.071,30 | 2.457,70 |
-| 15 | 3.193,20 | 2.561,10 |
-| 16 | 3.315,10 | 2.664,20 |
-| 17 | 3.445,70 | 2.766,90 |
-| 18 | 3.569,60 | 2.869,80 |
-| 19 | 3.599,90 | 2.921,20 |
+| 1 | 1.921,50 | 1.725,60 |
+| 2 | 1.956,00 | 1.753,30 |
+| 3 | 1.991,40 | 1.781,00 |
+| 4 | 2.028,70 | 1.808,90 |
+| 5 | 2.111,40 | 1.844,20 |
+| 6 | 2.210,30 | 1.899,30 |
+| 7 | 2.309,80 | 1.968,80 |
+| 8 | 2.408,30 | 2.042,00 |
+| 9 | 2.507,20 | 2.117,40 |
+| 10 | 2.606,10 | 2.194,00 |
+| 11 | 2.733,30 | 2.270,20 |
+| 12 | 2.870,20 | 2.346,40 |
+| 13 | 3.006,70 | 2.423,70 |
+| 14 | 3.142,90 | 2.515,00 |
+| 15 | 3.267,60 | 2.620,80 |
+| 16 | 3.392,30 | 2.726,30 |
+| 17 | 3.526,00 | 2.831,40 |
+| 18 | 3.652,80 | 2.936,70 |
+| 19 | 3.683,80 | 2.989,30 |
 (2) Abweichend von § 66 Abs. 2 beträgt der Vorrückungszeitraum zwei Jahre.
 
 ## § 150d
@@ -2083,7 +2083,7 @@ Dieser Abschnitt ist auf jene Betreuungspersonen anzuwenden, die ab dem 1. Septe
 Mindestens die Hälfte der Vor- und Nachbereitungszeit (§ 148 Abs. 2 und 4) ist in der Schule abzuleisten. Die in der Schule abzuleistende Vor- und Nachbereitungszeit ist unter Berücksichtigung der dienstlichen Erfordernisse durch einen Dienstplan möglichst gleichmäßig bleibend aufzuteilen. § 151o Abs. 2 und 3 ist mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle einer wöchentlichen Aufsichtspflicht von zwei Stunden eine solche von einer Stunde tritt.
 
 ## § 151
-<!-- {"label":"§ 151","id":"LBG40019181","since":"2017-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
+<!-- {"label":"§ 151","id":"LBG40020501","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2018"} -->
 
 **§ 151**
 **Monatsentgelt**
@@ -2091,18 +2091,18 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 | in der Entlohnungsstufe | in der Entlohnungsgruppe |
 | gb1 | gb2 |
 | Euro |
-| 1 | 2.364,70 | 2.122,00 |
-| 2 | 2.470,40 | 2.178,50 |
-| 3 | 2.576,20 | 2.235,00 |
-| 4 | 2.681,80 | 2.291,40 |
-| 5 | 2.787,70 | 2.347,90 |
-| 6 | 2.893,40 | 2.404,60 |
-| 7 | 2.999,10 | 2.461,00 |
-| 8 | 3.104,70 | 2.517,50 |
-| 9 | 3.210,50 | 2.573,90 |
-| 10 | 3.316,20 | 2.630,50 |
-| 11 | 3.421,90 | 2.687,00 |
-| 12 | 3.488,00 | 2.729,30 |
+| 1 | 2.419,80 | 2.171,40 |
+| 2 | 2.528,00 | 2.229,30 |
+| 3 | 2.636,20 | 2.287,10 |
+| 4 | 2.744,30 | 2.344,80 |
+| 5 | 2.852,70 | 2.402,60 |
+| 6 | 2.960,80 | 2.460,60 |
+| 7 | 3.069,00 | 2.518,30 |
+| 8 | 3.177,00 | 2.576,20 |
+| 9 | 3.285,30 | 2.633,90 |
+| 10 | 3.393,50 | 2.691,80 |
+| 11 | 3.501,60 | 2.749,60 |
+| 12 | 3.569,30 | 2.792,90 |
 
 ## § 151a
 <!-- {"label":"§ 151a","id":"LBG40018069","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
@@ -2125,7 +2125,7 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 (2) Auf Helferinnen und Helfer sind die Aufnahmevoraussetzungen des § 14 Abs. 2 Bgld. KBBG 2009 anzuwenden.
 
 ## § 151c
-<!-- {"label":"§ 151c","id":"LBG40019182","since":"2017-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
+<!-- {"label":"§ 151c","id":"LBG40020502","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2018"} -->
 
 **§ 151c**
 **Einstufung**
@@ -2133,18 +2133,18 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 (1a) Helferinnen und Helfer sind in das Entlohnungsschema gb, Entlohnungsgruppe gb3, einzustufen. Das Monatsentgelt in der Entlohnungsgruppe gb3 beträgt:
 | in der Entlohnungsstufe | in der Entlohnungsgruppe gb3 |
 | Euro |
-| 1 | 1.904,10 |
-| 2 | 1.937,00 |
-| 3 | 1.969,90 |
-| 4 | 2.002,70 |
-| 5 | 2.035,50 |
-| 6 | 2.068,30 |
-| 7 | 2.101,20 |
-| 8 | 2.133,90 |
-| 9 | 2.166,90 |
-| 10 | 2.199,60 |
-| 11 | 2.232,40 |
-| 12 | 2.257,20 |
+| 1 | 1.948,50 |
+| 2 | 1.982,10 |
+| 3 | 2.015,80 |
+| 4 | 2.049,40 |
+| 5 | 2.082,90 |
+| 6 | 2.116,50 |
+| 7 | 2.150,20 |
+| 8 | 2.183,60 |
+| 9 | 2.217,40 |
+| 10 | 2.250,90 |
+| 11 | 2.284,40 |
+| 12 | 2.309,80 |
 (2) Im Dienstvertrag ist die Anzahl der Stunden
 - 1. der gesicherten Verwendung und
 - 2. der nicht gesicherten Verwendung
@@ -2166,20 +2166,20 @@ getrennt festzulegen.
 (2) Der Dienstvertrag hat den Namen der vertretenen Person (die Namen der vertretenen Personen) zu enthalten.
 
 ## § 151e
-<!-- {"label":"§ 151e","id":"LBG40019193","since":"2017-01-01","amended_by":"LGBl. Nr. 32/2017"} -->
+<!-- {"label":"§ 151e","id":"LBG40020503","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2018"} -->
 
 **§ 151e**
 **Dienstzulagen**
-(1) Pädagogischen Fachkräften der Entlohnungsgruppe l2b1 oder der Entlohnungsgruppe gb1 an gemischtsprachigen Kinderbetreuungseinrichtungen, die ihre Gruppe auch in kroatischer oder ungarischer Sprache führen oder die die Kinder sonst in einer dieser Volksgruppensprachen betreuen, gebührt anstelle der Vergütung gemäß § 87 eine Dienstzulage in der Höhe von 80,80 Euro.
+(1) Pädagogischen Fachkräften der Entlohnungsgruppe l2b1 oder der Entlohnungsgruppe gb1 an gemischtsprachigen Kinderbetreuungseinrichtungen, die ihre Gruppe auch in kroatischer oder ungarischer Sprache führen oder die die Kinder sonst in einer dieser Volksgruppensprachen betreuen, gebührt anstelle der Vergütung gemäß § 87 eine Dienstzulage in der Höhe von 82,70 Euro.
 (2) Bis zur Erbringung des Nachweises der ausreichenden Kenntnisse der betreffenden Volksgruppensprache (§ 1 Abs. 2 des Gesetzes über die fachlichen Anstellungserfordernisse für Kindergärtner(innen) und Erzieher(innen)) gebührt die Dienstzulage nach Abs. 1 in der Höhe von 50%.
 (3) Den Leiterinnen und Leitern von Kinderbetreuungseinrichtungen (§ 18 Abs. 2 Bgld. KBBG 2009) der Entlohnungsgruppe l2b1 oder gb1 gebührt eine Dienstzulage (Leiterinnen- und Leiterzulage). Diese beträgt monatlich
-- 1. bei mehr als drei Gruppen 250,90 Euro,
-- 2. bei drei Gruppen 186,50 Euro,
-- 3. bei zwei Gruppen 126,00 Euro,
-- 4. bei einer Gruppe 81,50 Euro.
+- 1. bei mehr als drei Gruppen 256,70 Euro,
+- 2. bei drei Gruppen 190,80 Euro,
+- 3. bei zwei Gruppen 128,90 Euro,
+- 4. bei einer Gruppe 83,40 Euro.
 (4) Leitet die pädagogische Fachkraft mehrere Kinderbetreuungseinrichtungen (§ 18 Abs. 2 letzter Satz Bgld. KBBG 2009), so gebührt nur eine Dienstzulage, deren Höhe sich nach der Anzahl der Gruppen in allen geleiteten Kinderbetreuungseinrichtungen richtet.
 (5) Wenn eine pädagogische Fachkraft die Leiterin oder den Leiter der Kinderbetreuungseinrichtung durch mindestens 12 Kalendertage vertritt, so gebührt der Vertreterin oder dem Vertreter eine Dienstzulage (Vertretungszulage) von 1/30 der Leitungszulage pro Tag für die Dauer der tatsächlichen Vertretung.
-(6) Sonderkindergärtnerinnen und Sonderkindergärtnern sowie Erzieherinnen und Erziehern an Sonderhorten der Entlohnungsgruppe l2b1 oder der Entlohnungsgruppe gb1 gebührt eine Dienstzulage in der Höhe von 206,40 Euro.
+(6) Sonderkindergärtnerinnen und Sonderkindergärtnern sowie Erzieherinnen und Erziehern an Sonderhorten der Entlohnungsgruppe l2b1 oder der Entlohnungsgruppe gb1 gebührt eine Dienstzulage in der Höhe von 211,20 Euro.
 
 ## § 151f
 <!-- {"label":"§ 151f","id":"LBG40017482","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
@@ -2478,6 +2478,13 @@ Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach �
 (1) Auf pädagogische Fachkräfte und Betreuungspersonen, die nach dem 31. Mai 2016 aus dem Dienstverhältnis zu einer burgenländischen Gemeinde ausgeschieden und nach dem 31. August 2016, jedoch vor dem Tag der Kundmachung des Gesetzes LGBl. Nr. 32/2017 in ein Dienstverhältnis zu einer anderen burgenländischen Gemeinde aufgenommen worden sind, sind weiterhin die §§ 151n bis 151p bzw. die §§ 150d bis 151 anzuwenden.
 (2) Die in Abs. 1 angeführten pädagogischen Fachkräfte und Betreuungspersonen können gegenüber dem Dienstgeber schriftlich erklären, dass auf sie die §§ 151l und 151m statt der §§ 151n bis 151p bzw. die §§ 150b und 150c statt der §§ 150d bis 151 anzuwenden sind.
 (3) Auf die Erklärung ist § 157g Abs. 1 bis 3 mit der Maßgabe anzuwenden, dass die Erklärung bis spätestens 30. September 2017 abgegeben werden kann und mit Beginn des neuen Dienstverhältnisses wirksam wird.
+
+## § 157m
+<!-- {"label":"§ 157m","id":"LBG40020524","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2018"} -->
+
+**§ 157m**
+**Anpassung der Wahrungszulagen für das Jahr 2018**
+Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 157a Abs. 6 oder 8 erhöhen sich bei übergeleiteten Gemeindebediensteten mit 1. Jänner 2018 um 2,33% und werden sodann kaufmännisch auf ganze Cent gerundet. Die bereits erfolgte Überleitung bleibt davon unberührt.
 
 ## § 158
 <!-- {"label":"§ 158","id":"LBG40019188","since":"2017-05-25","amended_by":"LGBl. Nr. 32/2017"} -->
