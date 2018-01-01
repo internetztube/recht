@@ -318,7 +318,7 @@ Die für die Geschäftsführer gegebenen Vorschriften gelten auch für die Stell
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40194115","since":"2018-01-01","amended_by":"BGBl. I Nr. 104/2017"} -->
 
-§ 30. Der Aufsichtsrat besteht aus drei Mitgliedern. Es können auch mehr Mitglieder bestellt werden, soweit dies nicht einer Regelung der Mitgliederzahl im Gesellschaftsvertrag widerspricht.
+§ 30. Der Aufsichtsrat besteht aus drei Mitgliedern. Es können auch mehr Mitglieder bestellt werden, soweit dies nicht einer Regelung der Mitgliederzahl im Gesellschaftsvertrag widerspricht. § 86 Abs. 7 bis 9 AktG ist sinngemäß anzuwenden.
 
 ## § 30a
 <!-- {"label":"§ 30a","id":"NOR40167760","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
