@@ -125,10 +125,10 @@ language_status: "official"
 (2) Ein Dienstverhältnis auf Probe kann nur für die Höchstdauer eines Monats vereinbart und während dieser Zeit von jedem Vertragsteil jederzeit gelöst werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12092520","since":"1994-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 17","id":"NOR40198612","since":"2018-01-01","amended_by":"BGBl. I Nr. 153/2017"} -->
 
 **Kündigung.**
-§ 17. (1) Ist das Dienstverhältnis ohne Zeitbestimmung eingegangen oder fortgesetzt worden und beträgt die vereinbarte oder tatsächlich geleistete Arbeitszeit bezogen auf den Monat mindestens ein Fünftel des 4,3fachen der durch Gesetz oder Kollektivvertrag vorgesehenen wöchentlichen Normalarbeitszeit, so kann es durch Kündigung nach folgenden Bestimmungen gelöst werden.
+§ 17. (1) Ist das Dienstverhältnis ohne Zeitbestimmung eingegangen oder fortgesetzt worden, so kann es durch Kündigung nach folgenden Bestimmungen gelöst werden.
 (2) Mangels einer für den Dienstnehmer günstigeren Vereinbarung kann der Dienstgeber das Dienstverhältnis mit Ablauf eines jeden Kalendervierteljahres durch vorgängige Kündigung lösen. Die Kündigungsfrist beträgt sechs Wochen und erhöht sich nach dem vollendeten zweiten Dienstjahr auf zwei Monate, nach dem vollendeten fünften Dienstjahr auf drei, nach dem vollendeten fünfzehnten Dienstjahr auf vier, nach dem vollendeten fünfundzwanzigsten Dienstjahr auf fünf Monate.
 (3) Die Kündigungsfrist kann durch Vereinbarung nicht unter die in Abs. 2 bestimmte Dauer herabgesetzt werden; jedoch kann vereinbart werden, daß die Kündigungsfrist am Fünfzehnten oder am Letzten eines Kalendermonats endigt.
 (4) Mangels einer für ihn günstigeren Vereinbarung kann der Dienstnehmer das Dienstverhältnis mit dem letzten Tage eines Kalendermonats unter Einhaltung einer einmonatigen Kündigungsfrist lösen. Diese Kündigungsfrist kann durch Vereinbarung bis zu einem halben Jahr ausgedehnt werden; doch darf die vom Dienstgeber einzuhaltende Frist nicht kürzer sein als die mit dem Dienstnehmer vereinbarte Kündigungsfrist.
