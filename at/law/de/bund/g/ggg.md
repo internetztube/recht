@@ -396,7 +396,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40195967","since":"2017-09-01","amended_by":"BGBl. I Nr. 130/2017"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40195988","since":"2018-01-01","amended_by":"BGBl. I Nr. 130/2017"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -904,11 +904,12 @@ Zu Z IV:
 | b) von Lehrgängen | 647 Euro |
 | 10. für Anträge auf Aufrechterhaltung der Eintragung in die Liste der Ausbildungseinrichtungen und Lehrgänge für Mediation in Zivilrechtssachen (§ 25 Abs. 1 des Zivilrechts-Mediations-Gesetzes) | 1 293 Euro |
 | 11. für Anträge auf Erteilung einer Registerauskunft für einen Verband (§ 2 Abs. 1 Verbandsverantwortlichkeitsgesetz) über strafgerichtliche Verurteilungen und Strafverfahren (§ 89m Abs. 1 Z 1 und 2 GOG) | je angefragtem Rechtsträger 59 Euro |
-| 12. für gesellschafts- und firmenbuchrechtliche Veröffentlichungen, die ein Rechtsträger aufgrund gesetzlicher Ermächtigung in der Ediktsdatei selbst vornimmt | 117 Euro pro Kalenderjahr |
+| 12. für gesellschafts- und firmenbuchrechtliche Veröffentlichungen, die ein Rechtsträger aufgrund gesetzlicher Ermächtigung in der Ediktsdatei selbst vornimmt | 123 Euro pro Kalenderjahr |
 | 13. für Eingaben zur Ersteintragung von Lobbying-Unternehmen in das Lobbying-und Interessenvertretungs-Register Abteilung A1 | 662 Euro |
 | 14. für Eingaben zur Ersteintragung von Unternehmen in das Lobbying- und Interessenvertretungs-Register Abteilung B | 221 Euro |
 | 15. für Eingaben zur Ersteintragung in das Lobbying- und Interessenvertretungs-Register Abteilung C und D | 110 Euro |
 | 16. für die elektronische Einsicht in die Geschäftsregister der Verfahrensautomation Justiz je abgefragtem Geschäftsfall | 22 Cent |
+| 17. für die elektronische Abfrage von Daten über Exekutionsverfahren (§§ 427 f EO) je Abfrage | 10 Euro |
 **Anmerkungen**
 1. Die in der Tarifpost 14 Z 2 und 11 angeführten Amtshandlungen werden erst vorgenommen, wenn die Gebühr hierfür beigebracht oder die Ermächtigung zum Gebühreneinzug erteilt ist.
 2. Die Gebühr nach Tarifpost 14 Z 2 ist nur einmal zu entrichten, auch wenn eine weitere Beglaubigung durch eine vorgesetzte Behörde erforderlich ist.
@@ -918,7 +919,7 @@ Zu Z IV:
 5. Neben den Gebühren nach Tarifpost 14 sind keine weiteren Justizverwaltungsgebühren zu entrichten.
 6. Die Gebühr nach Tarifpost 14 Z 12 ist für die erste Veröffentlichung eines Rechtsträgers im Kalenderjahr zu entrichten. Bei jeder weiteren Veröffentlichung hat der Rechtsträger darauf hinzuweisen, dass in diesem Kalenderjahr bereits eine Veröffentlichung vorgenommen und dafür die Gebühr entrichtet wurde, und dabei die für die Zuordnung dieser Zahlung maßgeblichen Angaben anzuführen.
 7. Die Einsicht in die Ediktsdatei sowie kurze Mitteilungen daraus (§ 89k Abs. 1, 3 und 4 GOG) sind gebührenfrei.
-8. Wird zur Abfrage nach Tarifpost 14 Z 16 eine Übermittlungs- oder Verrechnungsstelle in Anspruch genommen, so kann diese dem Abfragenden einen vom Bundesminister für Justiz zu genehmigenden für die eigene Tätigkeit angemessenen Zuschlag zu den von ihr zu entrichtenden Pauschalgebühren in Rechnung stellen.
+8. Wird zur Abfrage nach Tarifpost 14 Z 16 und 17 eine Übermittlungs- oder Verrechnungsstelle in Anspruch genommen, so kann diese dem Abfragenden einen vom Bundesminister für Justiz zu genehmigenden für die eigene Tätigkeit angemessenen Zuschlag zu den von ihr zu entrichtenden Pauschalgebühren in Rechnung stellen.
 **VII. Gemeinsame Bestimmungen zu I bis VI**
 | Tarifpost | Gegenstand | Maßstab für die Gebührenbemessung | Höhe der Gebühren |
 | 15 | Pauschalgebühren |
