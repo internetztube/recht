@@ -133,6 +133,67 @@ die Arbeitnehmervertreter in den Aufsichtsrat. Das gleiche gilt auch für die Ab
 - 4. Genossenschaften, die dauernd mindestens 40 Arbeitnehmer beschäftigen, sowie
 - 5. Sparkassen im Sinne des Sparkassengesetzes, BGBl. Nr. 64/1979, in der jeweils geltenden Fassung.
 
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR40198914","since":"2018-01-01","amended_by":"BGBl. II Nr. 312/2017"} -->
+
+**2a. ABSCHNITT**
+**Arbeitnehmervertreter im Aufsichtsrat von Unternehmen gemäß § 110 Abs. 2a ArbVG**
+**Geltungsbereich; Zuständigkeit zur Entsendung und Abberufung der Arbeitnehmervertreter**
+§ 15a. (1) Die Bestimmungen dieses Abschnittes gelten für börsenorientierte Unternehmen sowie Unternehmen, in denen dauernd mehr als 1 000 Arbeitnehmer beschäftigt sind, sofern mindestens drei Arbeitnehmervertreter in den Aufsichtsrat zu entsenden sind und die Belegschaft zu mindestens 20 Prozent aus Arbeitnehmerinnen bzw. Arbeitnehmern besteht.
+(2) In Unternehmen gemäß Abs. 1 muss unter den in den Aufsichtsrat entsandten Arbeitnehmervertretern jedes der beiden Geschlechter mit einem Anteil von mindestens 30 Prozent vertreten sein, sofern dieser Mindestanteil nicht bereits gemäß § 86 Abs. 9 erster Satz Aktiengesetz, BGBl. Nr. 98/1965, in der jeweils geltenden Fassung erfüllt ist (Gesamtbetrachtung).
+(3) Die Entsendung der Arbeitnehmervertreter in den Aufsichtsrat sowie Abberufung hat gemäß § 1 durch den Zentralbetriebsrat (Betriebsrat, Betriebsausschuss) zu erfolgen.
+
+## § 15b
+<!-- {"label":"§ 15b","id":"NOR40198915","since":"2018-01-01","amended_by":"BGBl. II Nr. 312/2017"} -->
+
+**Auskunftspflicht der Gesellschaft**
+§ 15b. Der Vorstand der Gesellschaft sowie der Vorsitzende des Aufsichtsrates sind verpflichtet, dem Zentralbetriebsrat (Betriebsrat, Betriebsausschuss) alle zur Durchführung der Entsendung oder Abberufung der Arbeitnehmervertreter erforderlichen Auskünfte zu geben. Der Vorstand sowie der Vorsitzende des Aufsichtsrates haben neben den gemäß § 14 bestehenden Auskunftspflichten insbesondere auch schriftlich mitzuteilen, wie viele Sitze im Aufsichtsrat mindestens von Arbeitnehmervertretern eines Geschlechts zu besetzen sind, um das Mindestanteilsgebot gemäß § 86 Abs. 7 Aktiengesetz zu erfüllen, sowie ob ein Widerspruch gemäß § 86 Abs. 9 Aktiengesetz erhoben wurde.
+
+## § 15c
+<!-- {"label":"§ 15c","id":"NOR40198916","since":"2018-01-01","amended_by":"BGBl. II Nr. 312/2017"} -->
+
+**Vorschlagsrecht; Vorbereitung der Entsendung**
+§ 15c. (1) Das Vorschlagsrecht für die Entsendung von Arbeitnehmervertretern in den Aufsichtsrat sowie das Verlangen auf deren Abberufung ist gemäß § 2 auszuüben.
+(2) Die Vorbereitung der Entsendung in den Aufsichtsrat sowie die Berechnung der Zahl der von den auf einem Vorschlag gewählten Mitgliedern des Zentralbetriebsrates (Betriebsrates, Betriebsausschusses) jeweils zu nominierenden Arbeitnehmervertreter hat gemäß § 3 zu erfolgen.
+(3) Nach Berechnung der Wahlzahl gemäß § 3 Abs. 3 sind die zu besetzenden Sitze im Aufsichtsrat den zur Nominierung berechtigten einzelnen Mitgliedergruppen des Zentralbetriebsrates (Betriebsrates, Betriebsausschusses) zuzuordnen. Dazu sind die bei der Berechnung der Wahlzahl ermittelten Zahlen der jeweils auf einen Wahlvorschlag gewählten Mitglieder des Zentralbetriebsrates (Betriebsrates, Betriebsausschusses) sowie deren Hälfte, deren Drittel, deren Viertel usw. heranzuziehen. Aus diesen Zahlen, nach ihrer Größe geordnet, ergibt sich die Reihenfolge, in der die einzelnen Mitgliedergruppen des Zentralbetriebsrates (Betriebsrates, Betriebsausschusses) zur Erstattung ihrer Nominierungsvorschläge zur Entsendung von Arbeitnehmervertretern in den Aufsichtsrat berechtigt sind.
+(4) Die zur Nominierung berechtigten Mitgliedergruppen des Zentralbetriebsrates (Betriebsrates, Betriebsausschusses) haben ihre Vorschläge in der gemäß Abs. 3 bestimmten Reihenfolge durch Mehrheitsbeschlüsse zu erstatten, wobei über jeden einzelnen Nominierungsvorschlag ein gesonderter Beschluss zu fassen ist.
+(5) Die Bekanntgabe der Nominierungsvorschläge hat gemäß § 4 Abs. 3 zu erfolgen.
+(6) Listenkoppelung gemäß § 5 ist zulässig.
+
+## § 15d
+<!-- {"label":"§ 15d","id":"NOR40198917","since":"2018-01-01","amended_by":"BGBl. II Nr. 312/2017"} -->
+
+**Prüfung der Nominierungsvorschläge**
+§ 15d. (1) Die Prüfung der Nominierungsvorschläge hat, unbeschadet der Abs. 2 und 3, gemäß § 6 zu erfolgen.
+(2) Wenn die zur Nominierung der Arbeitnehmervertreter vorschlagsberechtigten Mitgliedergruppen ihr Vorschlagsrecht nicht in der Weise ausüben, dass dadurch die Entsendung von Vertretern beider Geschlechter im Ausmaß von mindestens 30 Prozent gewährleistet ist, so sind die nach der gemäß § 15c Abs. 3 bestimmten Reihenfolge zunächst zu fassenden Nominierungsbeschlüsse nichtig, sofern diese zu einer Verletzung des Mindestanteils an zu entsendenden Arbeitnehmerinnen und Arbeitnehmern gemäß § 15a Abs. 2 führen würden.
+(3) Der Vorsitzende des Zentralbetriebsrates (Betriebsrates, Betriebsausschusses) hat jede gemäß Abs. 2 festgestellte Nichtigkeit eines Nominierungsbeschlusses dem Listenführer der betreffenden vorschlagsberechtigten Mitgliedergruppe unverzüglich schriftlich mitzuteilen. In diesem Fall kann die betreffende vorschlagsberechtigte Mitgliedergruppe binnen einer Woche nach Zugang dieser Mitteilung einen neuen Nominierungsbeschluss fassen.
+(4) Die Sitze im Aufsichtsrat, für die kein wirksamer Nominierungsbeschluss gefasst wurde, bleiben unbesetzt. Nach Ablauf der Frist des Abs. 3 kann der Zentralbetriebsrat (Betriebsrat, Betriebsausschuss) unter Wahrung des Mindestanteils gemäß § 15a Abs. 2 jederzeit über die Entsendung von Arbeitnehmervertretern auf die unbesetzt gebliebenen Sitze im Aufsichtsrat beschließen.
+(5) Die Verständigung der auf den geprüften Nominierungsvorschlägen aufscheinenden Kandidaten hat gemäß § 7 zu erfolgen.
+
+## § 15e
+<!-- {"label":"§ 15e","id":"NOR40198918","since":"2018-01-01","amended_by":"BGBl. II Nr. 312/2017"} -->
+
+**Durchführung der Entsendung**
+§ 15e. Die Durchführung der Entsendung hat gemäß § 8 Abs. 1 zu erfolgen. Die Mitteilungspflicht des Zentralbetriebsrates (Betriebsrates, Betriebsausschusses) gemäß § 13 erstreckt sich dabei auch auf gemäß § 15d Abs. 2 allenfalls unbesetzt bleibende Sitze im Aufsichtsrat.
+
+## § 15f
+<!-- {"label":"§ 15f","id":"NOR40198919","since":"2018-01-01","amended_by":"BGBl. II Nr. 312/2017"} -->
+
+**Abweichendes Verfahren**
+§ 15f. Die Entsendung kann abweichend von dem Verfahren gemäß § 15c Abs. 1 bis 4 erfolgen, sofern der Zentralbetriebsrat (Betriebsrat, Betriebsausschuss) einen entsprechenden einhelligen Beschluss fasst und dabei der Mindestanteil der entsendeten Arbeitnehmerinnen und Arbeitnehmer gemäß § 15a Abs. 2 gewahrt wird. Dies gilt auch für die Abberufung und Neuentsendung von Arbeitnehmervertretern, sofern der Zentralbetriebsrat (Betriebsrat, Betriebssausschuss) nicht einhellig einen anders lautenden Beschluss fasst oder im Beschluss anderes festgelegt ist.
+
+## § 15g
+<!-- {"label":"§ 15g","id":"NOR40198920","since":"2018-01-01","amended_by":"BGBl. II Nr. 312/2017"} -->
+
+**Beginn und Beendigung der Mitgliedschaft im Aufsichtsrat**
+§ 15g. Auf Beginn und Beendigung der Mitgliedschaft im Aufsichtsrat sind die §§ 8a bis 12 mit der Maßgabe anzuwenden, dass neu vorzulegende Nominierungsvorschläge nur dann als gesetzmäßig anzusehen sind, wenn ihre Erstattung gemäß § 15c Abs. 1 bis 4 oder § 15f erfolgt ist und dadurch der Mindestanteil der entsendeten Arbeitnehmerinnen und Arbeitnehmer gemäß § 15a Abs. 2 gewahrt bleibt. Andernfalls sind die entsprechenden Nominierungsbeschlüsse nichtig (§ 15d Abs. 2).
+
+## § 15h
+<!-- {"label":"§ 15h","id":"NOR40198921","since":"2018-01-01","amended_by":"BGBl. II Nr. 312/2017"} -->
+
+**Mitteilungspflicht des Zentralbetriebsrates**
+§ 15h. Der Vorsitzende des Zentralbetriebsrates (Betriebsrates, Betriebsausschusses) hat seine Mitteilungspflicht gemäß § 13 wahrzunehmen; diese erstreckt sich über die in dieser Bestimmung angeführten Gegenstände hinaus auch auf gemäß § 15d Abs. 2 allenfalls unbesetzt bleibende Sitze im Aufsichtsrat.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12097258","since":"1993-12-01","amended_by":"BGBl. Nr. 814/1993"} -->
 
@@ -178,10 +239,10 @@ die Arbeitnehmervertreter in den Aufsichtsrat. Das gleiche gilt auch für die Ab
 § 20a. Besteht in einem herrschenden Unternehmen kein Zentralbetriebsrat (Betriebsrat, Betriebsausschuß), obwohl ein solcher zu errichten wäre, so kann die Gesamtheit der Mitglieder aller in den beherrschten Unternehmen bestellten Betriebsräte Arbeitnehmervertreter gemäß § 20 entsenden. Die Aufgaben des Zentralbetriebsrates (Betriebsausschusses, Betriebsrats) des herrschenden Unternehmens oder dessen Vorsitzenden nach §§ 16 bis 18 nimmt der Zentralbetriebsrat (Betriebsrat, Betriebsausschuß), der nach der Zahl der Arbeitnehmer bei der jeweils letzten (Zentral)Betriebsratswahl die meisten Arbeitnehmer vertritt, oder dessen Vorsitzender wahr.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12097264","since":"1987-08-01","amended_by":"BGBl. Nr. 367/1987"} -->
+<!-- {"label":"§ 21","id":"NOR40198909","since":"2018-01-01","amended_by":"BGBl. II Nr. 312/2017"} -->
 
 **Tätigkeitsdauer der gewählten Arbeitnehmervertreter**
-§ 21. (1) Die Arbeitnehmervertreter und die Ersatzmitglieder sind für die Dauer von vier Jahren zu wählen. Die Wiederwahl ist zulässig.
+§ 21. (1) Die Arbeitnehmervertreter und die Ersatzmitglieder sind für die Dauer von fünf Jahren zu wählen. Die Wiederwahl ist zulässig.
 (2) Die Tätigkeitsdauer beginnt mit der Feststellung des Wahlergebnisses durch den Wahlvorstand oder mit Ablauf der Tätigkeitsdauer der früheren Arbeitnehmervertreter, wenn die Wahl vor diesem Zeitpunkt erfolgte.
 
 ## § 22
@@ -271,16 +332,36 @@ sind von der Gesamtheit der in den beherrschten Unternehmen bestellten Betriebsr
 (3) Abs. 1 und 2 gelten nicht für Banken und Versicherungsunternehmungen.
 
 ## § 31b
-<!-- {"label":"§ 31b","id":"NOR40139023","since":"2012-05-01","amended_by":"BGBl. II Nr. 142/2012"} -->
+<!-- {"label":"§ 31b","id":"NOR40198922","since":"2018-01-01","amended_by":"BGBl. II Nr. 312/2017"} -->
+
+**Arbeitnehmervertreter im Aufsichtsrat von Unternehmen gemäß § 110 Abs. 6 ArbVG**
+§ 31b. (1) Die Bestimmungen des 2a. Abschnittes gelten für jene Unternehmen gemäß § 110 Abs. 6 ArbVG, BGBl. Nr. 22/1974, idF BGBl. I Nr. 104/2017, die börsenorientiert sind oder in denen dauernd mehr als 1 000 Arbeitnehmer beschäftigt sind, sofern mindestens drei Arbeitnehmervertreter in den Aufsichtsrat zu entsenden sind und die Gesamtheit der Belegschaft im herrschenden sowie in allen beherrschten Unternehmen insgesamt zu mindestens 20 Prozent aus Arbeitnehmerinnen bzw. Arbeitnehmern besteht.
+(2) In Unternehmen gemäß Abs. 1 haben der Zentralbetriebsrat (Betriebsrat, Betriebsausschuss) des herrschenden Unternehmens sowie die Gesamtheit der Mitglieder aller in den beherrschten Unternehmen bestellten Betriebsräte ihr Recht zur Entsendung von Arbeitnehmervertretern unter Wahrung des Mindestanteils gemäß § 15a Abs. 2 auszuüben, sofern dieser nicht bereits gemäß § 86 Abs. 9 erster Satz Aktiengesetz, BGBl. Nr. 98/1965, in der jeweils geltenden Fassung erfüllt ist (Gesamtbetrachtung).
+(3) Die Vorbereitung der Entsendung in den Aufsichtsrat sowie die Berechnung der Zahlen der vom Zentralbetriebsrat (Betriebsrat, Betriebsausschuss) des herrschenden Unternehmens einerseits und von der Gesamtheit der Mitglieder aller in den beherrschten Unternehmen bestellten Betriebsräte andererseits in den Aufsichtsrat des herrschenden Unternehmens zu entsendenden Arbeitnehmervertreter hat gemäß den §§ 16 bis 18 zu erfolgen. Aus den bei der Berechnung gemäß § 17 ermittelten Zahlen, nach ihrer Größe geordnet, ergibt sich unter Anwendung des § 15c Abs. 3 die Reihenfolge, in der der Zentralbetriebsrat (Betriebsrat, Betriebsausschuss) des herrschenden Unternehmens einerseits und die Gesamtheit der Mitglieder aller in den beherrschten Unternehmen bestellten Betriebsräte andererseits zur Entsendung von Arbeitnehmervertretern in den Aufsichtsrat berechtigt sind.
+(4) Unter Berücksichtigung der nach Abs. 3 ermittelten Reihenfolge und der sich daraus ergebenden Erfordernisse in Bezug auf die Wahrung des Mindestanteils gemäß § 15a Abs. 2 ist die Reihenfolge, in der die einzelnen Mitgliedergruppen des Zentralbetriebsrates (Betriebsrates, Betriebsausschusses) des herrschenden Unternehmens zur Erstattung ihrer Nominierungsvorschläge zur Entsendung von Arbeitnehmervertretern in den Aufsichtsrat berechtigt sind, sinngemäß nach § 15c Abs. 3 zu bestimmen. Die Entsendung durch den Zentralbetriebsrat (Betriebsrat, Betriebsausschuss) des herrschenden Unternehmens hat gemäß § 19 in Verbindung mit § 15d Abs. 2 bis 5 zu erfolgen.
+(5) Auf die Wahl der Arbeitnehmervertreter der Betriebsräte der beherrschten Unternehmen ist § 20 mit der Maßgabe anzuwenden, dass im Fall eines Wahlergebnisses, das zur Verletzung des Mindestanteils an zu entsendenden Arbeitnehmerinnen und Arbeitnehmern gemäß § 15a Abs. 2 führen würde, anstelle jener Arbeitnehmervertreter, die nach der gemäß Abs. 3 bestimmten Reihenfolge auf die zuletzt zu besetzenden Sitze im Aufsichtsrat gewählt wurden, Ersatzmitglieder des jeweils unterrepräsentierten Geschlechts zu entsenden sind, sofern diese auf demselben Wahlvorschlag wie die ursprünglich gewählten Arbeitnehmervertreter aufscheinen.
+(6) Die Entsendung kann abweichend von dem Verfahren gemäß Abs. 3 bis 5 erfolgen, sofern der Zentralbetriebsrat (Betriebsrat) des herrschenden Unternehmens sowie die Gesamtheit der Mitglieder aller in den beherrschten Unternehmen bestellten Betriebsräte einen entsprechenden einhelligen Beschluss fassen und der Mindestanteil der entsendeten Arbeitnehmerinnen und Arbeitnehmer gemäß Abs. 2 gewahrt bleibt. Dieser Beschluss kann auch die Nominierung von Ersatzmitgliedern unter Wahrung des Mindestanteils gemäß § 15a Abs. 2 oder ein Verfahren zu deren Nominierung im Bedarfsfall umfassen.
+
+## § 31c
+<!-- {"label":"§ 31c","id":"NOR40198910","since":"2018-01-01","amended_by":"BGBl. II Nr. 312/2017"} -->
 
 **Entsendung der Arbeitnehmervertreter durch die Konzernvertretung**
-§ 31b. (1) Ist in einem Konzern, in dem nach den Bestimmungen der §§ 16 ff. oder des § 31a Arbeitnehmervertreter in den Aufsichtsrat des herrschenden Unternehmens zu entsenden sind, eine Konzernvertretung errichtet, so hat diese die Arbeitnehmervertretung in den Aufsichtsrat zu entsenden.
+§ 31c. (1) Ist in einem Konzern, in dem nach den Bestimmungen der §§ 16 ff. oder des § 31a Arbeitnehmervertreter in den Aufsichtsrat des herrschenden Unternehmens zu entsenden sind, eine Konzernvertretung errichtet, so hat diese die Arbeitnehmervertretung in den Aufsichtsrat zu entsenden.
 (2) Der Vorsitzende der Konzernvertretung hat die Zahl der im herrschenden Unternehmen beschäftigten Arbeitnehmer und die Zahl der in den beherrschten Unternehmen beschäftigten Arbeitnehmer zu ermitteln. Die Leitungen der Konzernunternehmen sind zu entsprechenden Auskünften verpflichtet.
 (3) Der Vorsitzende hat eine Sitzung der Konzernvertretung zur Beschlußfassung über die Entsendung der Arbeitnehmervertreter einzuberufen.
 (4) Die aus dem Zentralbetriebsrat (Betriebsausschuss, Betriebsrat) des herrschenden Unternehmens stammenden Konzernvertretungsmitglieder haben das Recht, so viele Arbeitnehmervertreter vorzuschlagen, wie dem Verhältnis der Zahl der im herrschenden Unternehmen beschäftigten Arbeitnehmer zur Zahl der in den beherrschten Unternehmen beschäftigten Arbeitnehmer entspricht, mindestens jedoch einen Arbeitnehmervertreter. § 19 Abs. 3 ist sinngemäß anzuwenden. Die übrigen Arbeitnehmervertreter werden von der Kurie der aus den Zentralbetriebsräten (Betriebsausschüssen, Betriebsräten) der beherrschten Unternehmen stammenden Konzernvertretungsmitglieder vorgeschlagen. Die Konzernvertretung ist an die Vorschläge der Kurie gebunden. Kommt die Kurie ihrem Vorschlagsrecht nicht nach, so entscheidet die Konzernvertretung mit einfacher Mehrheit. Die Konzernvertretung kann eine Frist für die Ausübung des Vorschlagsrechtes beschließen.
 (5) Die Beschlußfassung innerhalb der Kurien hat unter sinngemäßer Anwendung der Bestimmungen der §§ 2 bis 7 zu erfolgen, wobei die Sitzungen der Kurien zur Vorbereitung und Beschlußfassung über die Entsendung jeweils von dem an Lebensjahren ältesten Kurienmitglied zu leiten sind. Kommen die innerhalb der Kurie vorschlagsberechtigten wahlwerbenden Gruppen ihrem Vorschlagsrecht innerhalb einer unter Bedachtnahme auf Abs. 4 letzter Satz angemessenen Frist nicht nach, so entscheidet die Kurie.
 (6) Für die Durchführung der Entsendung durch die Konzernvertretung, für die Aufsichtsratsmitgliedschaft und die Abberufung von Arbeitnehmervertretern gelten die §§ 8 bis 12 sinngemäß mit der Maßgabe, daß die Abberufung über Vorschlag der jeweils entsendungsberechtigten Kurie, die ihrerseits wiederum an ein entsprechendes Verlangen der jeweiligen vorschlagsberechtigten wahlwerbenden Gruppen gebunden ist, zu erfolgen hat.
 (7) Im übrigen gelten die §§ 13 und 14.
+
+## § 31d
+<!-- {"label":"§ 31d","id":"NOR40198923","since":"2018-01-01","amended_by":"BGBl. II Nr. 312/2017"} -->
+
+§ 31d. (1) Die Bestimmungen des 2a. Abschnittes gelten für jene Konzerne gemäß § 31c, die börsenorientiert sind oder in denen dauernd mehr als 1 000 Arbeitnehmer beschäftigt sind, sofern mindestens drei Arbeitnehmervertreter in den Aufsichtsrat zu entsenden sind und die Gesamtheit der Belegschaft im herrschenden sowie in allen beherrschten Unternehmen insgesamt zu mindestens 20 Prozent aus Arbeitnehmerinnen bzw. Arbeitnehmern besteht.
+(2) In Konzernen gemäß Abs. 1 haben die aus dem Zentralbetriebsrat (Betriebssausschuss, Betriebsrat) des herrschenden Unternehmes stammenden Konzernvertretungsmitglieder sowie die Kurie der aus den Zentralbetriebsräten (Betriebssausschüssen, Betriebsräten) der beherrschten Unternehmen stammenden Konzernvertretungsmitglieder ihr Recht zur Entsendung von Arbeitnehmervertretern unter Wahrung des Mindestanteils gemäß § 15a Abs. 2 auszuüben, sofern dieser nicht bereits gemäß § 86 Abs. 9 erster Satz Aktiengesetz, BGBl. Nr. 98/1965, in der jeweils geltenden Fassung erfüllt ist (Gesamtbetrachtung).
+(3) Die Vorbereitung der Entsendung in den Aufsichtsrat sowie die Berechnung der Zahlen der von den aus dem Zentralbetriebsrat (Betriebsrat, Betriebsausschuss) des herrschenden Unternehmens stammenden Konzernvertretungsmitglieder einerseits und von der Kurie der aus den Zentralbetriebsräten (Betriebssausschüssen, Betriebsräten) der beherrschten Unternehmen stammenden Konzernvertretungsmitglieder andererseits in den Aufsichtsrat des herrschenden Unternehmens zu entsendenden Arbeitnehmervertreter hat gemäß § 31c Abs. 4 zu erfolgen, wobei die Reihenfolge, in der die Arbeitnehmervertreter von den aus dem Zentralbetriebsrat (Betriebsrat, Betriebsausschuss) des herrschenden Unternehmens stammenden Konzernvertretungsmitgliedern einerseits und von der Kurie der aus den Zentralbetriebsräten (Betriebssausschüssen, Betriebsräten) der beherrschten Unternehmen stammenden Konzernvertretungsmitgliedern andererseits in den Aufsichtsrat zu entsenden sind, gemäß § 15c Abs. 3 zu bestimmen ist.
+(4) Die Entsendung durch die aus dem Zentralbetriebsrat (Betriebsrat, Betriebsausschuss) des herrschenden Unternehmens stammenden Konzernvertretungsmitglieder einerseits und der Kurie der aus den Zentralbetriebsräten (Betriebssausschüssen, Betriebsräten) stammenden Konzernvertretungsmitglieder andererseits hat gemäß § 31c in Verbindung mit § 15d Abs. 2 bis 5 zu erfolgen.
+(5) Die Entsendung kann abweichend von dem Verfahren gemäß Abs. 4 erfolgen, sofern die aus dem Zentralbetriebsrat (Betriebsrat, Betriebsausschuss) des herrschenden Unternehmens stammenden Konzernvertretungsmitglieder sowie die Kurie der aus den Zentralbetriebsräten (Betriebssausschüssen, Betriebsräten) stammenden Konzernvertretungsmitglieder einen entsprechenden einhelligen Beschluss fassen und dabei der Mindestanteil der entsendeten Arbeitnehmerinnen und Arbeitnehmer gemäß Abs. 2 gewahrt bleibt. § 15d Abs. 2 bis 5 ist anzuwenden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12097277","since":"1987-08-01","amended_by":"BGBl. Nr. 367/1987"} -->
@@ -290,20 +371,28 @@ sind von der Gesamtheit der in den beherrschten Unternehmen bestellten Betriebsr
 § 32. Auf die Wahl der Arbeitnehmervertreter durch die Mitglieder aller in den Unternehmen der Gesellschaft mit beschränkter Haftung und der Kommanditgesellschaft errichteten Betriebsräte finden die §§ 20 bis 31 sinngemäß mit der Maßgabe Anwendung, daß das Verfahren zur Bestellung des Wahlvorstandes vom Vorsitzenden des größten Betriebsrates des nach der Zahl der Arbeitnehmer größten Betriebes einzuleiten ist.
 
 ## § 32a
-<!-- {"label":"§ 32a","id":"NOR12097278","since":"1993-12-01","amended_by":"BGBl. Nr. 814/1993"} -->
+<!-- {"label":"§ 32a","id":"NOR40198924","since":"2018-01-01","amended_by":"BGBl. II Nr. 312/2017"} -->
+
+§ 32a. (1) Die Bestimmungen des 2a. Abschnittes gelten für jene Unternehmen gemäß § 110 Abs. 7 ArbVG, BGBl. Nr. 22/1974, idF BGBl. I Nr. 104/2017, die börsenorientiert sind oder in denen dauernd mehr als 1 000 Arbeitnehmer beschäftigt sind, sofern mindestens drei Arbeitnehmervertreter in den Aufsichtsrat zu entsenden sind und die Gesamtheit der Belegschaft aller Unternehmen der Gesellschaft mit beschränkter Haftung und der Kommanditgesellschaft insgesamt zu mindestens 20 Prozent aus Arbeitnehmerinnen bzw. Arbeitnehmern besteht.
+(2) In Unternehmen gemäß Abs. 1 muss unter den in den Aufsichtsrat entsandten Arbeitnehmervertretern jedes der beiden Geschlechter mit einem Anteil von mindestens 30 Prozent vertreten sein, sofern dieser Mindestanteil nicht bereits gemäß § 86 Abs. 9 erster Satz Aktiengesetz, BGBl. Nr. 98/1965, in der jeweils geltenden Fassung erfüllt ist (Gesamtbetrachtung).
+(3) Die Betriebsräte in den Unternehmen der Gesellschaft mit beschränkter Haftung und der Kommanditgesellschaft haben ihr Recht zur Entsendung von Arbeitnehmervertretern in der Weise auszuüben, dass aus jenen Unternehmen mit dem höchsten Anteil an Arbeitnehmern des jeweils unterepräsentierten Geschlechts Arbeitnehmer dieses Geschlechts zu entsenden sind, soweit dies zur Wahrung des Mindestanteils gemäß Abs. 2 erforderlich ist. Auf das Wahlverfahren ist § 31b Abs. 3 bis 5 anzuwenden, soweit sich diese Bestimmung auf das Wahlverfahren in den beherrschten Unternehmen bezieht.
+(4) Die Entsendung kann abweichend von dem Verfahren gemäß Abs. 3 erfolgen, sofern die Betriebsräte in den Unternehmen der Gesellschaft mit beschränkter Haftung und der Kommanditgesellschaft einen entsprechenden einhelligen Beschluss fassen und dabei der Mindestanteil der entsendeten Arbeitnehmerinnen und Arbeitnehmer gemäß Abs. 2 gewahrt bleibt. Im Übrigen gilt auch § 31b Abs. 6 letzter Satz.
+
+## § 32b
+<!-- {"label":"§ 32b","id":"NOR40198911","since":"2018-01-01","amended_by":"BGBl. II Nr. 312/2017"} -->
 
 **5. ABSCHNITT**
 **Arbeitnehmervertreter in Ausschüssen des Aufsichtsrats**
-§ 32a. (1) Die gemäß § 110 Abs. 4 ArbVG, BGBl. Nr. 22/1974, idF BGBl. Nr. 502/1993 zu bestellenden Ausschußmitglieder werden von der Gesamtheit der Arbeitnehmervertreter im Aufsichtsrat aus ihrer Mitte mit einfacher Mehrheit namhaft gemacht. Bei mehreren Ausschüssen ist zugleich festzulegen, für welchen Ausschuß die Bestellung erfolgt. Die Bestellung desselben Arbeitnehmervertreters für mehrere Ausschüsse ist zulässig.
+§ 32b. (1) Die gemäß § 110 Abs. 4 ArbVG, BGBl. Nr. 22/1974, idF BGBl. Nr. 502/1993 zu bestellenden Ausschußmitglieder werden von der Gesamtheit der Arbeitnehmervertreter im Aufsichtsrat aus ihrer Mitte mit einfacher Mehrheit namhaft gemacht. Bei mehreren Ausschüssen ist zugleich festzulegen, für welchen Ausschuß die Bestellung erfolgt. Die Bestellung desselben Arbeitnehmervertreters für mehrere Ausschüsse ist zulässig.
 (2) Die Bestellung der Ausschußmitglieder ist dem Vorsitzenden des Aufsichtsrats unter Angabe, für welchen Ausschuß die Bestellung erfolgt, unverzüglich bekanntzugeben.
 (3) Die Abs. 1 und 2 gelten sinngemäß auch für die Abberufung eines von den Arbeitnehmervertretern namhaft gemachten Ausschußmitglieds.
 
-## § 32b
-<!-- {"label":"§ 32b","id":"NOR12097279","since":"1987-08-01","amended_by":"BGBl. Nr. 367/1987"} -->
+## § 32c
+<!-- {"label":"§ 32c","id":"NOR40198912","since":"2018-01-01","amended_by":"BGBl. II Nr. 312/2017"} -->
 
 **6. ABSCHNITT**
 **Bezeichnung weiblicher Funktionäre von Organen der Arbeitnehmerschaft**
-§ 32b. Wird eine Frau in die Funktion des Vorsitzenden eines in dieser Verordnung genannten Organes der Arbeitnehmerschaft gewählt, so trägt sie die Bezeichnung „Vorsitzende“.
+§ 32c. Wird eine Frau in die Funktion des Vorsitzenden eines in dieser Verordnung genannten Organes der Arbeitnehmerschaft gewählt, so trägt sie die Bezeichnung „Vorsitzende“.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12097280","since":"1987-08-01","amended_by":"BGBl. Nr. 367/1987"} -->
