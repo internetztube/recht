@@ -163,6 +163,16 @@ mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizer
 (2) Die Gesundheit Österreich GmbH hat dem/der Bundesminister/in für Gesundheit und Frauen auf dessen/deren Aufforderung Auswertungen und Berichte über die Registrierung in nicht personenbezogener bzw. in anonymisierter Form zu übermitteln.
 (3) Die Gesundheit Österreich GmbH hat Angehörige von Gesundheitsberufen gemäß § 1 Abs. 2 in den eHealth-Verzeichnisdienst (§§ 9, 10 Gesundheitstelematikgesetz 2012 – GTelG 2012, BGBl. I Nr. 111/2012) einzutragen. Die Eintragung sowie die Berichtigung der Eintragungen erfolgt durch laufende elektronische Übermittlung der Daten aus dem Gesundheitsberuferegister an den/die Bundesminister/in für Gesundheit und Frauen.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR40192679","since":"2018-01-01","amended_by":"BGBl. I Nr. 54/2017"} -->
+
+**Meldungen**
+§ 12. (1) Gemeinsam mit den Meldungen zur Sozialversicherung (§ 41 Allgemeines Sozialversicherungsgesetz [ASVG], BGBl. Nr. 189/1955, § 15a Beamten-Kranken- und Unfallversicherungsgesetz [B-KUVG], BGBl. Nr. 200/1967) haben die Dienstgeber/innen die für die Eintragung in das Gesundheitsberuferegister erforderlichen Daten (§ 6 Abs. 2 Z 2 bis 5, 7, 10 und 13) der als Angehörige der Gesundheitsberufe gemäß § 1 Abs. 2 beschäftigten (freien) Dienstnehmern/-innen unter Angabe der Sozialversicherungsnummer bekannt zu geben.
+(2) Der Hauptverband der österreichischen Sozialversicherungsträger hat hiefür in den von ihm festzulegenden Datensätzen Vorsorge zu treffen und aus den bei ihm einlangenden Meldungen die Daten gemäß Abs. 1 unter Angabe der Sozialversicherungsnummer unverzüglich elektronisch der Bundesarbeitskammer für Zwecke der Datenaufbereitung zu übermitteln. Diese von der Bundesarbeitskammer aufbereiteten Daten sind an die Gesundheit Österreich GmbH zur Erleichterung der Registrierung durch die Übernahme bereits vorhandener Daten zu übermitteln. Eine Verwendung der Daten durch die Bundesarbeitskammer und die Gesundheit Österreich GmbH zu einem anderen Zweck ist nicht zulässig.
+(3) Der Hauptverband der österreichischen Sozialversicherungsträger kann zur Erfüllung dieser Aufgaben bestehende elektronische Register heranziehen.
+(4) Die Meldung betreffend ein Mitglied einer Krankenfürsorgeanstalt kann im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger oder direkt an die Bundesarbeitskammer erfolgen. Die Daten sind von der Bundesarbeitskammer aufzubereiten und ohne Angabe der Sozialversicherungsnummer der Gesundheit Österreich GmbH zur Erleichterung der Registrierung durch die Übernahme bereits vorhandener Datenzu übermitteln.
+(5) Die Daten gemäß Abs. 2 und 4 sind nach Antragstellung durch den/die Berufsangehörige/n, spätestens jedoch zwei Jahre nach Übermittlung zu löschen.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40192680","since":"2017-01-01","amended_by":"BGBl. I Nr. 54/2017"} -->
 
