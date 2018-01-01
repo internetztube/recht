@@ -136,7 +136,7 @@ language_status: "official"
 (2) Der Gerichtsbeamte hat die Urkunde, mit der ihm die Befugnis zur Besorgung von Geschäften der Gerichtsbarkeit übertragen wurde, binnen drei Tagen nach Zustellung des Bescheides im Dienstweg dem Bundesministerium für Justiz zurückzustellen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40105090","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 16","id":"NOR40187855","since":"2018-01-01","amended_by":"BGBl. I Nr. 98/2016"} -->
 
 **II. ABSCHNITT**
 **Wirkungskreis des Rechtspflegers**
@@ -149,7 +149,7 @@ language_status: "official"
 - 3. die Aufhebung einer von einem Rechtspfleger erteilten Bestätigung der Rechtskraft und der Vollstreckbarkeit;
 - 4. die Entscheidung über Anträge auf Bewilligung der Verfahrenshilfe, wenn sie für ein Verfahren vor dem Rechtspfleger begehrt wird;
 - 5. die Vornahme von Amtshandlungen auf Grund eines Rechtshilfeersuchens eines inländischen Gerichtes oder einer inländischen Behörde;
-- 6. die Verhängung von Ordnungsstrafen bis zum Betrag von 200 Euro;
+- 6. die Verhängung von Ordnungsstrafen;
 - 7. die Ausstellung der Bestätigung als Europäischer Vollstreckungstitel im jeweiligen Wirkungskreis sowie die Berichtigung und der Widerruf der von einem Rechtspfleger erteilten solchen Bestätigung.
 (2) Dem Richter bleiben stets vorbehalten:
 - 1. die Berichte an vorgesetzte Behörden;
@@ -179,33 +179,30 @@ language_status: "official"
 - 3. die Festsetzung des Schadens und die Auferlegung einer Mutwillensstrafe nach § 54g EO.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40118721","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 17a","id":"NOR40187857","since":"2018-01-01","amended_by":"BGBl. I Nr. 98/2016"} -->
 
 **Wirkungskreis in Insolvenzsachen**
-§ 17a. (1) Der Wirkungskreis in Insolvenzsachen umfaßt die Geschäfte in Konkurssachen vor dem Bezirksgericht.
-(2) Dem Richter bleiben vorbehalten:
-- 1. Konkursverfahren, in denen die Aktiven den Betrag von 50 000 Euro voraussichtlich übersteigen,
-- 2. Beschlüsse nach dem § 213 Abs. 2 bis 4 IO,
-- 3. Entscheidungen, inwieweit für eine Forderung ein Stimmrecht zu gewähren ist.
+§ 17a. (1) Der Wirkungskreis in Insolvenzsachen umfasst die Geschäfte vor dem Bezirksgericht.
+(2) Dem Richter bleiben Entscheidungen nach § 213 Abs. 2 bis 4 IO vorbehalten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40173228","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 18","id":"NOR40187858","since":"2018-01-01","amended_by":"BGBl. I Nr. 98/2016"} -->
 
 **Wirkungskreis in Verlassenschaftssachen**
 § 18. (1) Der Wirkungskreis in Verlassenschaftssachen umfasst alle mit ihrer Führung zusammenhängenden Geschäfte.
 (2) Dem Richter bleiben vorbehalten:
 - 1. die Erledigung von Verlassenschaftssachen, wenn
-  - a) die Aktiven der Verlassenschaft voraussichtlich den Wert von 150 000 Euro übersteigen,
+  - a) die Aktiven der Verlassenschaft voraussichtlich den Wert von 200 000 Euro übersteigen,
   - b) es sich um die Verlassenschaft eines protokollierten Einzelunternehmers oder eines persönlich haftenden Gesellschafters einer eingetragenen Personengesellschaft handelt,
   - c) bei der Abhandlung besondere Erbteilungsvorschriften hinsichtlich bäuerlicher Liegenschaften anzuwenden sind,
-  - d) eine Nacherbschaft angeordnet ist;
+(Anm.: lit. d aufgehoben durch BGBl. I Nr. 98/2016)
 - 2. die Entscheidung über
   - a) die Absonderung der Verlassenschaft vom Vermögen des Erben,
   - b) widersprechende Erbantrittserklärungen.
 (3) Die Ermittlung des Wertes nach Abs. 2 Z 1 lit. a hat nach § 167 AußStrG zu erfolgen. Wird eine Bewertung zum Verkehrswert (§ 167 Abs. 1 AußStrG) oder nach dem Liegenschaftsbewertungsgesetz (§ 167 Abs. 2 AußStrG) vorgenommen, ist der so ermittelte Wert zu Grunde zu legen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40163894","since":"2015-01-01","amended_by":"BGBl. I Nr. 69/2014"} -->
+<!-- {"label":"§ 19","id":"NOR40187859","since":"2018-01-01","amended_by":"BGBl. I Nr. 98/2016"} -->
 
 **Wirkungskreis in Kindschafts- und Sachwalterschaftsangelegenheiten**
 § 19. (1) Der Wirkungskreis in Kindschafts- und Sachwalterschaftsangelegenheiten umfasst:
@@ -218,7 +215,7 @@ language_status: "official"
 - 1. Verfahren über die Abstammung, Ehelicherklärung, Erklärung der Ehemündigkeit, Entscheidung über das Vorliegen der notwendigen Einsichts- und Urteilsfähigkeit oder Geschäftsfähigkeit, Genehmigung eines Pflegevertrages, Bewilligung der Annahme an Kindes statt sowie deren Widerruf oder Aufhebung;
 - 2. Verfahren zur Regelung und zur Entziehung einzelner oder aller aus den familienrechtlichen Beziehungen erfließenden rein persönlichen Rechte und Pflichten, insbesondere über die Obsorge und die persönlichen Kontakte, sowie Verfahren zur Ersetzung von Einwilligungen und Zustimmungen.
 - 3. die Genehmigung von Vertretungshandlungen oder Einwilligungserklärungen gesetzlicher Vertreter, ausgenommen die Genehmigung von Unterhaltsvereinbarungen;
-- 4. die Überwachung der Anlegung, der Verwaltung und der Veränderung am Stand des Vermögens eines Minderjährigen oder sonstigen Pflegebefohlenen, wenn der in sinngemäßer Anwendung des § 18 Abs. 3 ermittelte Wert des Vermögens 100 000 Euro übersteigt;
+- 4. die Überwachung der Anlegung, der Verwaltung und der Veränderung am Stand des Vermögens eines Minderjährigen oder sonstigen Pflegebefohlenen, wenn der in sinngemäßer Anwendung des § 18 Abs. 3 ermittelte Wert des Vermögens 150 000 Euro übersteigt;
 - 5. Verfahren zur Bestellung oder Enthebung
   - a) eines Sachwalters für behinderte Personen einschließlich der Beendigung, Einschränkung oder Erweiterung der Sachwalterschaft,
   - b) eines Kurators für Ungeborene nach § 274 ABGB,
@@ -245,29 +242,30 @@ language_status: "official"
 (2) Der Wirkungskreis in Schiffsregistersachen umfaßt die Geschäfte des Seeschiffahrts-, Binnenschiffahrts- und Schiffbauregisters.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40168814","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 22","id":"NOR40187860","since":"2018-01-01","amended_by":"BGBl. I Nr. 98/2016"} -->
 
 **Wirkungskreis in Sachen des Firmenbuchs**
-§ 22. (1) Der Wirkungskreis in Sachen des Firmenbuchs umfaßt alle mit seiner Führung zusammenhängenden Geschäfte.
+§ 22. (1) Der Wirkungskreis in Sachen des Firmenbuchs umfaßt alle mit seiner Führung zusammenhängenden Geschäfte, einschließlich der Verfahren nach § 280a UGB, wenn der Rechtsträger seinen Sitz in einem EU-Mitgliedstaat hat.
 (2) Dem Richter bleiben vorbehalten:
 - 1. der Beschluß über die erste Eintragung
   - a) der im § 2 Z 4, 6, 7, 8 und 9 FBG genannten Rechtsträger, soweit sich die Eintragung nicht auf die Zweigniederlassung des Rechtsträgers bezieht;
-  - b) einer Gesellschaft mit beschränkter Haftung mit einem Stammkapital ab 70 000 Euro;
-  - c) einer Zweigniederlassung einer ausländischen Gesellschaft mit beschränkter Haftung;
+  - b) einer Gesellschaft mit beschränkter Haftung mit einem Stammkapital ab 100 000 Euro;
+  - c) einer Zweigniederlassung eines ausländischen Rechtsträgers, ausgenommen solche mit Sitz in einem EU-Mitgliedstaat;
 (Anm.: lit. d aufgehoben durch BGBl. I Nr. 72/2007)
 - 2. Beschlüsse über die Eintragungen
-  - a) von Änderungen einer Satzung, eines Gesellschaftsvertrags, eines Genossenschaftsvertrags und einer Stiftungsurkunde, mit Ausnahme von Änderungen eines Gesellschaftsvertrags einer Gesellschaft mit beschränkter Haftung mit einem Stammkapital von weniger als 70 000 Euro,
+  - a) von Änderungen einer Satzung, eines Gesellschaftsvertrags, eines Genossenschaftsvertrags und einer Stiftungsurkunde, mit Ausnahme von Änderungen eines Gesellschaftsvertrags einer Gesellschaft mit beschränkter Haftung mit einem Stammkapital von weniger als 100 000 Euro,
   - b) der Auflösung von Kapitalgesellschaften, Genossenschaften, Versicherungsvereinen auf Gegenseitigkeit und Privatstiftungen, ausgenommen die Fälle, in denen die Auflösung schon auf Grund gesetzlicher Vorschriften erfolgt ist,
   - c) der Nichtigkeit von Hauptversammlungs-, Generalversammlungs- und Gesellschafterbeschlüssen sowie von Beschlüssen des obersten Organs eines Versicherungsvereins auf Gegenseitigkeit;
 - 3. die Entscheidung über die gerichtliche Bestellung und Abberufung von
   - a) gesetzlichen Vertretern, besonderen Vertretern und Aufsichtsratsmitgliedern;
-  - b) Gründungs-, Stiftungs-, Sonder- oder Abschlußprüfern, Stiftungskuratoren, Revisoren und Abwicklern (Liquidatoren), wenn die Entscheidung nicht ausschließlich die Auswahl einer bestimmten Person betrifft;
+  - b) Gründungs-, Stiftungs-, Sonder- oder Abschlußprüfern, Stiftungskuratoren, Revisoren und Abwicklern (Liquidatoren);
 - 4. Maßnahmen auf Grund von Anmeldungen auf Eintragung in das Firmenbuch im Zusammenhang mit
-  - a) Verschmelzungen und Vermögensübertragungen nach dem neunten und zehnten Teil des AktG, nach § 96 GmbHG, nach dem Genossenschaftsverschmelzungsgesetz, nach § 60 und § 66 des Versicherungsaufsichtsgesetzes 2016 (VAG 2016), BGBl. I Nr. 34/2015,, nach § 27c SpG und nach dem EU-VerschG,
+  - a) Verschmelzungen und Vermögensübertragungen nach dem neunten und zehnten Teil des AktG, nach § 96 GmbHG, nach dem Genossenschaftsverschmelzungsgesetz, nach § 60 und § 66 des Versicherungsaufsichtsgesetzes 2016 (VAG 2016), BGBl. I Nr. 34/2015, nach § 27c SpG und nach dem EU-VerschG,
   - b) Umwandlungen nach dem elften Teil des AktG, nach dem Bundesgesetz über die Umwandlung von Handelsgesellschaften, nach § 61 und § 66 VAG 2016 und nach § 27a SpG,
-  - c) Angelegenheiten nach dem Artikel I (SpaltG) und Artikel V Z 1 lit. b (§ 3 Z 15 FBG) des GesRÄG 1993;
+  - c) Vorgänge, durch die ein Betrieb oder Teilbetrieb übertragen wird (§ 3 Abs. 1 Z 15 FBG),
+  - d) Angelegenheiten nach dem SpaltG;
 - 5. Angelegenheiten nach dem EWIVG;
-- 6. Angelegenheiten nach dem SEG und dem SCEG, ausgenommen Beschlüsse über Eintragungen nach § 3 Z 8 und § 5a Z 3 FBG;
+- 6. Angelegenheiten nach dem SEG und dem SCEG, ausgenommen Beschlüsse über Eintragungen nach § 3 Abs. 1 Z 8, 9, 12, 13 und 14 sowie § 5a Z 3 FBG;
 - 7. Angelegenheiten nach dem GesAusG.
 
 ## § 23
