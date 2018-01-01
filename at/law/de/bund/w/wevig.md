@@ -163,7 +163,7 @@ gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,54 Euro)
 
 **Übergangsbestimmung**
 § 17. (1) Beginnend mit dem 1. Jänner 2017 können Daten der Wählerevidenzen von Gemeinden zum Zweck des Testens des ZeWaeR an das Bundesministerium für Inneres überlassen werden. Ab diesem Zeitpunkt ist das Testen der Applikation im Einvernehmen mit vom Bundesministerium für Inneres hierzu ausgewählten Gemeinden zulässig.
-(Anm.: Abs. 2 tritt mit 1.1.2018 in Kraft)
+(2) Am 2. Jänner 2018 haben die Gemeinden die Daten ihrer Wählerevidenzen mit dem Stand 31. Dezember 2017 in das ZeWaeR zu übertragen und dort weiter zu führen. Die Gemeinden haben die Daten der lokal gespeicherten Wählerevidenzen spätestens am 2. Mai 2018 zu löschen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40188295","since":"2018-01-01"} -->
