@@ -105,8 +105,8 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 - c) für sie keiner anderen Person Familienbeihilfe zu gewähren ist.
 (2) Volljährige Vollwaisen haben Anspruch auf Familienbeihilfe, wenn auf sie die Voraussetzungen des Abs. 1 lit. a bis c zutreffen und wenn sie
 - a) das 24. Lebensjahr noch nicht vollendet haben und für einen Beruf ausgebildet werden oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist. § 2 Abs. 1 lit. b zweiter bis letzter Satz sind anzuwenden; oder
-- b) das 24. Lebensjahr noch nicht vollendet haben, für die Zeit zwischen dem Abschluss der Schulausbildung und dem Beginn einer weiteren Berufsausbildung, wenn die weitere Berufsausbildung zum frühestmöglichen Zeitpunkt nach Abschluss der Schulausbildung begonnen wird, oder
-- c) das 24. Lebensjahr noch nicht vollendet haben, für die Zeit zwischen Beendigung des Präsenz- oder Zivildienstes und dem Beginn oder der Fortsetzung der Berufsausbildung, wenn die Berufsausbildung zum frühestmöglichen Zeitpunkt nach dem Ende des Präsenz- oder Ausbildungs- oder Zivildienstes begonnen oder fortgesetzt wird, oder
+- b) das 24. Lebensjahr noch nicht vollendet haben, für die Zeit zwischen dem Abschluss der Schulausbildung und dem Beginn einer weiteren Berufsausbildung, wenn die weitere Berufsausbildung zum frühestmöglichen Zeitpunkt nach Abschluss der Schulausbildung begonnen wird, oder das 24. Lebensjahr noch nicht vollendet haben, für die Zeit zwischen dem Abschluss der Schulausbildung und dem ehestmöglichen Beginn eines Freiwilligen Dienstes nach § 6 Abs. 2 lit. k sublit. aa bis dd für längstens drei Monate, oder
+- c) das 24. Lebensjahr noch nicht vollendet haben, für die Zeit zwischen der Beendigung des Präsenz- oder Ausbildungs- oder Zivildienstes oder eines Freiwilligen Dienstes nach § 6 Abs. 2 lit. k sublit. aa bis dd und dem Beginn oder der Fortsetzung der Berufsausbildung, wenn die Berufsausbildung zum frühestmöglichen Zeitpunkt nach dem Ende des Präsenz- oder Ausbildungs- oder Zivildienstes oder Freiwilligen Dienstes nach § 6 Abs. 2 lit. k sublit. aa bis dd begonnen oder fortgesetzt wird, oder
 - d) wegen einer vor Vollendung des 21. Lebensjahres oder während einer späteren Berufsausbildung, jedoch spätestens vor Vollendung des 25. Lebensjahres, eingetretenen körperlichen oder geistigen Behinderung voraussichtlich dauernd außerstande sind, sich selbst den Unterhalt zu verschaffen, und deren Unterhalt nicht zur Gänze aus Mitteln der Kinder- und Jugendhilfe oder nicht zur Gänze aus öffentlichen Mitteln zur Sicherung des Lebensunterhaltes und des Wohnbedarfes getragen wird, sofern die Vollwaise nicht einen eigenständigen Haushalt führt; dies gilt nicht für Vollwaisen, die Personen im Sinne des § 1 Z 3 und Z 4 des Strafvollzugsgesetzes, BGBl. Nr. 144/1969, sind, sofern die Bestimmungen des Strafvollzugsgesetzes, BGBl. Nr. 144/1969, auf sie Anwendung finden, oder
 (Anm.: lit. e aufgehoben durch BGBl. I Nr. 111/2010)
 - f) In dem Monat, in dem sie das 24. Lebensjahr vollenden, den Präsenz- oder Ausbildungsdienst oder Zivildienst leisten oder davor geleistet haben, bis längstens zur Vollendung des 25. Lebensjahres, sofern sie nach Ableistung des Präsenz- oder Ausbildungsdienstes oder Zivildienstes für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist; Vollwaisen die eine in § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, jedoch nur im Rahmen der in § 2 Abs. 1 lit. b vorgesehenen Studiendauer. Diese Regelung findet in Bezug auf jene Vollwaisen keine Anwendung, für die vor Vollendung des 24. Lebensjahres Familienbeihilfe nach lit. k gewährt wurde und die nach § 12c des Zivildienstgesetzes nicht zum Antritt des ordentlichen Zivildienstes herangezogen werden,
@@ -140,27 +140,27 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
 (2) Die Familienbeihilfe beträgt monatlich
-- 1. (Anm.: tritt mit 31.12.2015 außer Kraft)
-- 2. ab 1. Jänner 2016
-  - a) 111,8 € für jedes Kind ab Beginn des Kalendermonats der Geburt,
-  - b) 119,6 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 3. Lebensjahr vollendet,
-  - c) 138,8 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 10. Lebensjahr vollendet,
-  - d) 162 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 19. Lebensjahr vollendet;
-- 3. (Anm.: tritt mit 1.1.2018 in Kraft)
+(Anm.: Z 1 mit Ablauf des 31.12.2015 außer Kraft getreten)
+(Anm.: Z 2 mit Ablauf des 31.12.2017 außer Kraft getreten)
+- 3. ab 1. Jänner 2018
+  - a) 114 € für jedes Kind ab Beginn des Kalendermonats der Geburt,
+  - b) 121,9 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 3. Lebensjahr vollendet,
+  - c) 141,5 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 10. Lebensjahr vollendet,
+  - d) 165,1 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 19. Lebensjahr vollendet.
 (3) Die Familienbeihilfe erhöht sich monatlich für jedes Kind
-- 1. (Anm.: tritt mit 31.12.2015 außer Kraft)
-- 2. ab 1. Jänner 2016, wenn sie
-  - a) für zwei Kinder gewährt wird, um 6,9 €,
-  - b) für drei Kinder gewährt wird, um 17 €,
-  - c) für vier Kinder gewährt wird, um 26 €,
-  - d) für fünf Kinder gewährt wird, um 31,4 €,
-  - e) für sechs Kinder gewährt wird, um 35 €,
-  - f) für sieben und mehr Kinder gewährt wird, um 51 €;
-- 3. (Anm.: tritt mit 1.1.2018 in Kraft)
+(Anm.: Z 1 mit Ablauf des 31.12.2015 außer Kraft getreten)
+(Anm.: Z 2 mit Ablauf des 31.12.2017 außer Kraft getreten)
+- 3. ab 1. Jänner 2018, wenn sie
+  - a) für zwei Kinder gewährt wird, um 7,1 €,
+  - b) für drei Kinder gewährt wird, um 17,4 €,
+  - c) für vier Kinder gewährt wird, um 26,5 €,
+  - d) für fünf Kinder gewährt wird, um 32 €,
+  - e) für sechs Kinder gewährt wird, um 35,7 €,
+  - f) für sieben und mehr Kinder gewährt wird, um 52 €.
 (4) Die Familienbeihilfe erhöht sich monatlich für jedes Kind, das erheblich behindert ist,
-- 1. (Anm.: tritt mit 31.12.2015 außer Kraft)
-- 2. ab 1. Jänner 2016 um 152,9 €;
-- 3. (Anm.: tritt mit 1.1.2018 in Kraft)
+(Anm.: Z 1 mit Ablauf des 31.12.2015 außer Kraft getreten)
+(Anm.: Z 2 mit Ablauf des 31.12.2017 außer Kraft getreten)
+- 3. ab 1. Jänner 2018 um 155,9 €.
 (5) Als erheblich behindert gilt ein Kind, bei dem eine nicht nur vorübergehende Funktionsbeeinträchtigung im körperlichen, geistigen oder psychischen Bereich oder in der Sinneswahrnehmung besteht. Als nicht nur vorübergehend gilt ein Zeitraum von voraussichtlich mehr als drei Jahren. Der Grad der Behinderung muß mindestens 50 vH betragen, soweit es sich nicht um ein Kind handelt, das voraussichtlich dauernd außerstande ist, sich selbst den Unterhalt zu verschaffen. Für die Einschätzung des Grades der Behinderung sind § 14 Abs. 3 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, in der jeweils geltenden Fassung, und die Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz betreffend nähere Bestimmungen über die Feststellung des Grades der Behinderung (Einschätzungsverordnung) vom 18. August 2010, BGBl. II Nr. 261/2010, in der jeweils geltenden Fassung anzuwenden. Die erhebliche Behinderung ist spätestens nach fünf Jahren neu festzustellen, soweit nicht Art und Umfang eine Änderung ausschließen.
 (6) Der Grad der Behinderung oder die voraussichtlich dauernde Unfähigkeit, sich selbst den Unterhalt zu verschaffen, ist durch eine Bescheinigung des Bundesamtes für Soziales und Behindertenwesen auf Grund eines ärztlichen Sachverständigengutachtens nachzuweisen. Die diesbezüglichen Kosten sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu ersetzen.
 (6a) Für eine Person, bei der eine dauernde Erwerbsunfähigkeit nach § 2 Abs. 1 lit. c festgestellt wurde, besteht kein Anspruch auf die erhöhte Familienbeihilfe, wenn sie in einem Kalenderjahr ein Einkommen bezieht, das die in § 5 Abs. 1 festgelegte Grenze übersteigt. Wenn das Einkommen in einem nachfolgenden Kalenderjahr unter der in § 5 Abs. 1 festgelegten Grenze liegt, lebt der Anspruch auf die erhöhte Familienbeihilfe wieder auf. Wenn die Erwerbsunfähigkeit nach § 2 Abs. 1 lit. c als Dauerzustand festgestellt wurde, ist kein weiteres Sachverständigengutachten erforderlich.
