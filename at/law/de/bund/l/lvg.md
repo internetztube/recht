@@ -67,6 +67,33 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (11) Solange geeignete Personen, die die für ihre Verwendung vorgeschriebenen Zuordnungsvoraussetzungen erfüllen, trotz Ausschreibung der Planstelle nicht gefunden werden, dürfen auch Personen aufgenommen werden, die den Nachweis der Zuordnungsvoraussetzungen nicht zur Gänze erbringen, wenn zu erwarten ist, dass sie die Zuordnungsvoraussetzungen erfüllen werden.
 (12) Das zur Aufnahme in die Entlohnungsgruppe pd erforderliche Lehramtsstudium hat die in Anlage 2 zum VBG festgelegten Wissensgebiete zu enthalten.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40197223","since":"2018-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+**Ausschreibungspflicht**
+§ 3a. (1) Der Besetzung einer freien Planstelle hat, soweit nicht eine Besetzung mit einer im Dienststand stehenden Landesvertragslehrperson in Aussicht genommen ist, ein Ausschreibungs- und Bewerbungsverfahren voranzugehen.
+(2) Die Schulleitung ist von einer in Aussicht genommenen Besetzung der Planstelle mit einer im Dienststand stehenden Landesvertragslehrperson in Kenntnis zu setzen. Sie hat das Recht, sich begründet gegen die in Aussicht genommene Maßnahme auszusprechen. Nimmt die Bildungsdirektion die Maßnahme dennoch vor, so ist diese gegenüber der Schulleitung zu begründen.
+(3) Die Ausschreibung hat zu enthalten:
+- 1. die mit dem Arbeitsplatz verbundenen Aufgaben (insbesondere den Unterrichtsgegenstand oder die Unterrichtsgegenstände),
+- 2. die Zuordnungserfordernisse,
+- 3. den Dienstort,
+- 4. die Schule oder die Schulen (den Schulcluster),
+- 5. die Bewerbungsfrist und
+- 6. die Einreichungsstelle für die Bewerbungsgesuche.
+(4) Wenn es sich für die Erfüllung der Aufgaben des Arbeitsplatzes als erforderlich erweist, sind in der Ausschreibung zusätzliche fachspezifische Kenntnisse und Fähigkeiten anzuführen.
+(5) Die ausschreibende Stelle kann vorsehen, dass Bewerbungen ausschließlich online auf einer Bewerbungsplattform einzubringen sind.
+(6) Die Bewerbungsgesuche haben sich auf eine oder auf mehrere in der Ausschreibung angeführte Planstellen zu beziehen und sind innerhalb der Bewerbungsfrist bei der in der Ausschreibung bezeichneten Stelle einzureichen.
+
+## § 3b
+<!-- {"label":"§ 3b","id":"NOR40197224","since":"2018-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+**Auswahl der Bewerberinnen und Bewerber**
+§ 3b. (1) Für die Aufnahme als Landesvertragslehrpersonen sind ausschließlich Bewerberinnen oder Bewerber mit gültiger Bewerbung heranzuziehen.
+(2) Die Eignung der Bewerberinnen und Bewerber für die vorgesehene Verwendung richtet sich nach der entsprechenden Ausbildung und allenfalls in der Ausschreibung angeführten zusätzlichen Kenntnissen und Fähigkeiten (§ 3a Abs. 4) sowie sonstigen aufgewiesenen einschlägigen Kenntnissen, Fähigkeiten und Erfahrungen.
+(3) Die Schulleitung hat bezüglich der an der Schule zu besetzenden Planstellen innerhalb der von der Bildungsdirektion gesetzten Frist eine begründete Auswahl aus den (auch) für ihre Schule wirksamen Bewerbungen zu treffen. Die ausgewählten Bewerberinnen und Bewerber sind im Hinblick auf ihre Eignung zu reihen. Bei konkurrierenden Anforderungen hat die Bildungsdirektion eine Entscheidung zu treffen.
+(4) Bei Vorliegen eines wichtigen dienstlichen Interesses kann die Bildungsdirektion eine nicht der Auswahlentscheidung der Schulleitung entsprechende Zuweisung vornehmen. Beabsichtigt die Bildungsdirektion der Auswahlentscheidung der Schulleitung nicht zu entsprechen, so hat diese das Recht, sich begründet gegen die in Aussicht genommene Zuweisung einer Bewerberin oder eines Bewerbers auszusprechen. Nimmt die Bildungsdirektion die Zuweisung dennoch vor, so ist sie gegenüber der Schulleitung zu begründen.
+(5) Vor der Zuweisung von Landesvertragslehrpersonen für den Unterrichtsgegenstand Religion ist – ungeachtet der Zuständigkeit der Kirchen und Religionsgemeinschaften für die Zuweisung der Religionslehrpersonen – bei erstmals am Schulstandort tätigen Landesvertragslehrpersonen (ausgenommen nur vorrübergehende Zuweisungen) der Schulleitung Gelegenheit zur Stellungnahme einzuräumen.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40159333","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
 
@@ -165,7 +192,7 @@ Eine volle Lehrverpflichtung (§ 8 Abs. 3; § 43, §§ 52 und 53 LDG 1984) entsp
 - 3. Während der Freistellung gebühren die in Z 2 angeführten Zulagen nicht.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40185797","since":"2015-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 12","id":"NOR40199675","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
 
 **Ferien und Urlaub, Pflegefreistellung, Karenzurlaub**
 § 12. (1) An Stelle der §§ 27 bis 28b VBG sind auf die Ferien und den Urlaub der Landesvertragslehrpersonen die folgenden Abs. 2 bis 5 anzuwenden.
@@ -239,7 +266,7 @@ an Dienstleistung entfallen.
 (3) Soweit für den Bereich der Berufsschulen eine Stellvertretung für die Leiterin oder den Leiter bestellt ist, übt diese oder dieser die teilweise Vertretung gemäß Abs. 1 aus. Sofern durch die Maßnahme die Stellvertreterin oder der Stellvertreter mehr als eine volle Freistellung aufweisen würde, ist für die aus Anlass der Vertretung anfallenden zusätzlichen Abzugsstunden eine Landesvertragslehrperson mit der zusätzlichen Unterstützung zu betrauen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40189250","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 18","id":"NOR40199676","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
 
 **Entgelt**
 § 18. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
@@ -265,7 +292,7 @@ an Dienstleistung entfallen.
 (5) Während der Dauer einer Ausbildungsphase gemäß § 7 Abs. 2 Z 2 lit. c gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40189252","since":"2017-09-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40199678","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 19. (1) Einer Landesvertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
@@ -287,7 +314,7 @@ an Dienstleistung entfallen.
 (11) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 bis 4 und gemäß Abs. 10 ist § 21 Abs. 1 VBG nicht anzuwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40189254","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 20","id":"NOR40199679","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
 
 **Dienstzulage für Schulleitung**
 § 20. (1) Landesvertragslehrpersonen, die zur Schulleiterin oder zum Schulleiter bestellt oder mit der Schulleitungsfunktion provisorisch betraut sind (§ 14 Abs. 1 erster Satz), gebührt eine Dienstzulage. Die Schulen (Leitungsfunktionen) sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers den Kategorien A bis D zuzuweisen; dabei ist auf die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte in Vollbeschäftigungsäquivalenten und die Komplexität der Struktur der Schule (der Schulen) Bedacht zu nehmen.
@@ -300,7 +327,7 @@ an Dienstleistung entfallen.
 (3) Bei Leitung mehrerer Schulen ist die Dienstzulage nach der den Schulen insgesamt zugewiesenen Lehrkräften in Vollbeschäftigungsäquivalenten und der Komplexität der Struktur der Schulen zu bemessen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40189255","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 21","id":"NOR40199681","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
 
 **Dienstzulage für die Funktion Stellvertretung der Leitung an Berufsschulen**
 § 21. (1) Landesvertragslehrpersonen, die mit der Funktion Stellvertretung der Leitung an Berufsschulen betraut sind, gebührt eine Dienstzulage.
@@ -315,7 +342,7 @@ an Dienstleistung entfallen.
 § 21a. Der mit Leitungsaufgaben teilbetrauten Landesvertragslehrperson (§ 17a Abs. 1) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 19 Abs. 10 oder § 20 und dem Ausmaß der Teilbetrauung zu bemessen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40205844","since":"2017-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 22","id":"NOR40205845","since":"2018-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Fächervergütung**
 § 22. (1) Vertragsbediensteten im Pädagogischen Dienst gebührt eine monatliche Vergütung, wenn sie im Rahmen der Lehrfächerverteilung
@@ -328,7 +355,7 @@ an Dienstleistung entfallen.
 (4) Auf die Vergütung ist § 15 Abs. 5 GehG sinngemäß mit der Maßgabe anzuwenden, dass an die Stelle der Monatsfrist ein Zeitraum von zwei Wochen tritt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40189257","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 23","id":"NOR40199690","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
 
 **Vergütung für Mehrdienstleistung**
 § 23. (1) Überschreitet die Landesvertragslehrperson durch dauernde Unterrichtserteilung oder qualifizierte Betreuung von Lernzeiten gemäß § 8 Abs. 2 Z 1 das Ausmaß von 24 Wochenstunden gemäß § 8 Abs. 3, so gebührt ihr hiefür an Stelle der in § 22 Abs. 1 VBG in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren eine besondere Vergütung. Aus Tätigkeiten gemäß § 8 Abs. 3 dritter Satz besteht weder Anspruch auf eine besondere Vergütung noch auf die in § 22 Abs. 1 VBG in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren. Im Vertretungsfall ist die Lehrfächerverteilung entsprechend abzuändern, sobald feststeht, dass die Vertretungsdauer zwei Wochen übersteigen wird.
@@ -340,7 +367,7 @@ an Dienstleistung entfallen.
 - 2. Für Zeiten, mit denen die Landesvertragslehrperson lediglich das Ausmaß des herabgesetzten – und nicht des vollen – Unterrichtsausmaßes überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,2% des Monatsentgeltes gemäß § 18.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40189258","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 24","id":"NOR40199691","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
 
 **Abgeltung für mehrtägige Schulveranstaltungen**
 § 24. (1) Der Vertragslehrperson gebührt für die Teilnahme an mindestens zweitägigen Schulveranstaltungen, sofern sie die pädagogisch-inhaltliche Betreuung einer Schülergruppe innehat, eine Abgeltung in Höhe von 39,0 € pro Tag.
@@ -358,7 +385,7 @@ an Dienstleistung entfallen.
 Auf die Fünfjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40179051","since":"2015-09-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 26","id":"NOR40199692","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
 
 **3. Abschnitt**
 **Übergangsbestimmungen**
