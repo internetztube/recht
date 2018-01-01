@@ -5932,6 +5932,19 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 21,947 769 98 Mio. €)
 - 2. der Anspruch auf Ersatz spätestens innerhalb von zwei Monaten nach dem Tag geltend gemacht wird, an dem der Träger der Sozialhilfe vom Anfall der Geldleistung aus der Sozialversicherung durch den Versicherungsträger benachrichtigt worden ist.
 (3) Der Ersatzanspruch des Trägers der Sozialhilfe für Geldleistungen ist für eine Zeit ausgeschlossen, für die eine Geldleistung aus der Sozialversicherung fällig geworden ist, wenn der Träger der Sozialhilfe nach einer gemäß Abs. 2 Z. 1 erstatteten Anzeige vom Anfall der Geldleistung aus der Sozialversicherung durch den Versicherungsträger benachrichtigt worden ist.
 
+## § 330a
+<!-- {"label":"§ 330a","id":"NOR40196124","since":"2018-01-01","amended_by":"BGBl. I Nr. 125/2017"} -->
+
+**ABSCHNITT IIa**
+**Verbot des Pflegeregresses**
+§ 330a. (Verfassungsbestimmung) Ein Zugriff auf das Vermögen von in stationären Pflegeeinrichtungen aufgenommenen Personen, deren Angehörigen, Erben/Erbinnen und Geschenknehmer/inne/n im Rahmen der Sozialhilfe zur Abdeckung der Pflegekosten ist unzulässig.
+
+## § 330b
+<!-- {"label":"§ 330b","id":"NOR40196125","since":"2018-01-01","amended_by":"BGBl. I Nr. 125/2017"} -->
+
+**Bereitstellung von Mitteln zur Abschaffung des Pflegeregresses**
+§ 330b. Zur Abdeckung der Einnahmen, die den Ländern durch das Verbot des Pflegeregresses nach § 330a entgehen, sind vom Bundesminister für Finanzen aus dem allgemeinen Bundeshaushalt der Untergliederung 21 im Ausmaß von 100 Millionen Euro jährlich im jeweiligen Bundesfinanzgesetz und Bundesfinanzrahmengesetz zusätzlich zur Verfügung zu stellen und den Ländern nach dem gemäß dem Finanzausgleichsgesetz 2017, BGBl. I Nr. 116/2016, für das jeweilige Kalenderjahr ermittelten Schlüssel der Wohnbevölkerung aus dem Pflegefonds zuzuweisen.
+
 ## § 331
 <!-- {"label":"§ 331","id":"NOR12113227","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
 
@@ -11107,7 +11120,7 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 - 3. mit 1. Jänner 2016 § 79c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013;
 - 4. rückwirkend mit 1. Juni 2012 die §§ 252 Abs. 2 Z 3 und 292 Abs. 4 lit. r in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013.
 (2) Die §§ 253e, 256, 270a und 276e treten mit Ablauf des 31. Dezember 2013 außer Kraft.
-(3) Die Selbstversicherung in der Pensionsversicherung nach § 18a kann auf Antrag von Personen, die irgendwann in der Zeit zwischen dem 1. Jänner 1988 und dem 31. Dezember 2012 die Voraussetzungen für diese Selbstversicherung erfüllt haben, nachträglich beansprucht werden, und zwar – zurückgerechnet vom Tag der Antragstellung – für alle oder einzelne Monate, längstens jedoch für 120 Monate, in denen die genannten Voraussetzungen vorlagen. § 18 Abs. 2 ist sinngemäß anzuwenden.
+(3) Die Selbstversicherung in der Pensionsversicherung nach § 18a kann auf Antrag von Personen, die irgendwann in der Zeit seit dem 1. Jänner 1988 die zum Zeitpunkt der Antragstellung geltenden Voraussetzungen für diese Selbstversicherung erfüllt haben, nachträglich beansprucht werden, und zwar für alle oder einzelne Monate, längstens jedoch für 120 Monate, in denen die genannten Voraussetzungen vorlagen. § 18 Abs. 2 ist sinngemäß anzuwenden.
 (4) Die Krankenversicherungsträger haben die Aufwendungen, die durch die Einführung des Rehabilitationsgeldes nach § 143a bis zum 31. Dezember 2015 entstanden sind, gemeinsam mit den Pensionsversicherungsträgern bis zum 31. März 2016 zu evaluieren. Der Evaluierungsbericht ist dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundeministerium für Gesundheit vorzulegen.
 (5) Auf Personen, die das 50. Lebensjahr bereits vor dem 1. Jänner 2014 vollendet haben, sind die §§ 222 Abs. 1 und 2, 251a Abs. 1, 253e, 254 Abs. 1 Z 1 und 2, 256, 270a, 271 Abs. 1 Z 1 und 2 sowie Abs. 3, 276e, 277 Abs. 2, 279 Abs. 1 Z 1 und 2 sowie Abs. 3, 301 Abs. 1, 306 Abs. 1, 362 Abs. 2 und 367 Abs. 1 in der am 31. Dezember 2013 geltenden Fassung weiterhin anzuwenden.
 (6) Auf Personen, die am 31. Dezember 2013 eine zeitlich befristet zuerkannte Pension aus dem Versicherungsfall der geminderten Arbeitsfähigkeit beziehen, ist § 256 in der am 31. Dezember 2013 geltenden Fassung bis zum Ablauf der jeweiligen Befristung weiterhin anzuwenden.
