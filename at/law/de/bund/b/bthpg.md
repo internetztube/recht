@@ -51,13 +51,14 @@ language_status: "official"
 (4) Als Angehörige, Hinterbliebene, frühere Ehegattinnen und frühere Ehegatten und überlebende Ehegattinnen und überlebende Ehegatten sowie frühere eingetragene Partnerinnen oder frühere eingetragene Partner und überlebende eingetragene Partnerinnen oder überlebende eingetragene Partner gelten Angehörige, Hinterbliebene, frühere Ehegattinnen und frühere Ehegatten und überlebende Ehegattinnen und überlebende Ehegatten sowie frühere eingetragene Partnerinnen oder frühere eingetragene Partner und überlebende eingetragene Partnerinnen oder überlebende eingetragene Partner im Sinne des Pensionsgesetzes 1965, BGBl. Nr. 340.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40058653","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
+<!-- {"label":"§ 1a","id":"NOR40205721","since":"2018-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Übermittlung personenbezogener Daten über Einkünfte**
 § 1a. (1) Die Behörden des Bundes und der Länder, die Träger der Kranken-, Unfall- und Pensionsversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, den dieses Bundesgesetz vollziehenden Einrichtungen auf Verlangen diejenigen personenbezogenen Daten über Einkünfte zu übermitteln, von deren Höhe die Höhe wiederkehrender Leistungen nach diesem Bundesgesetz abhängig ist.
 (2) Nach Abs. 1 zu übermitteln sind Daten über
 - 1. die Höhe von Einkünften im Sinne des § 17a in Verbindung mit den §§ 15 Abs. 4 und 17 Abs. 5 des Pensionsgesetzes 1965, BGBl. Nr. 340, und,
-- 2. die Höhe des Erwerbseinkommens im Sinne des § 1 Z 4 des Teilpensionsgesetzes, BGBl. I Nr. 138/1997.
+- 2. die Höhe des Erwerbseinkommens im Sinne des § 1 Z 4 des Teilpensionsgesetzes, BGBl. I Nr. 138/1997 und
+- 3. die Höhe der für die Vollziehung des § 11 maßgeblichen Pensionen.
 (3) Die Übermittlung von Daten nach Abs. 1 hat nach Möglichkeit automatisationsunterstützt zu erfolgen.
 (4) Sobald sie nicht mehr benötigt werden, sind nach Abs. 1 übermittelte Daten zu löschen oder zu vernichten.
 
