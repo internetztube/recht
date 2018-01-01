@@ -13,20 +13,20 @@ language_status: "official"
 # Landes-Auslandsverwendungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40007856","since":"2007-01-01","amended_by":"LGBl. Nr. 39/2007"} -->
+<!-- {"label":"§ 1","id":"LBG40019887","since":"2018-01-01","amended_by":"LGBl. Nr. 26/2018"} -->
 
 **§ 1**
 **Werteinheiten**
-Die Auslandsverwendungszulage und die Zuschüsse, die gemäß § 34 g Abs. 4 Z 1 LBBG 2001 in Pauschalbeträgen festzusetzen sind, werden - soweit im Folgenden nichts anderes bestimmt ist - in Werteinheiten festgesetzt. Eine Werteinheit (WE) entspricht dem Betrag von 60,90 Euro.
+Die Auslandsverwendungszulage und die Zuschüsse, die gemäß § 34 g Abs. 4 Z 1 LBBG 2001 in Pauschalbeträgen festzusetzen sind, werden - soweit im Folgenden nichts anderes bestimmt ist - in Werteinheiten festgesetzt. Eine Werteinheit (WE) entspricht dem Betrag von 75,25 Euro.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40007857","since":"2007-01-01","amended_by":"LGBl. Nr. 39/2007"} -->
+<!-- {"label":"§ 2","id":"LBG40019888","since":"2018-01-01","amended_by":"LGBl. Nr. 26/2018"} -->
 
 **§ 2**
 **Auslandsverwendungszulage**
 (1) Die Auslandsverwendungszulage setzt sich aus dem Grundbetrag und allfälligen Zuschlägen zusammen.
 (2) Der Grundbetrag beträgt 8 WE.
-(3) Der Funktionszuschlag beträgt 850,50 Euro.
+(3) Der Funktionszuschlag beträgt 1 051,07 Euro.
 (4) Der Zonenzuschlag beträgt bei einer Verwendung in Brüssel 3 WE.
 (5) Der Ehegattenzuschlag beträgt
 - 1. für den an den ausländischen Dienstort mit- oder nachübersiedelten Ehegatten: 2,8 WE zuzüglich 35 % des Zuschlages nach Abs. 4;
@@ -37,12 +37,11 @@ den ausländischen Dienstort den Mittelpunkt seiner Lebensinteressen im Empfangs
 - 2. ab dem vollendeten 10. Lebensjahr: 1,6 WE zuzüglich 20 % des Zuschlages nach Abs. 4.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40006164","since":"2006-04-01"} -->
+<!-- {"label":"§ 3","id":"LBG40019889","since":"2018-01-01","amended_by":"LGBl. Nr. 26/2018"} -->
 
 **§ 3**
 **Kaufkraftausgleichszulage**
-(1) Das Verhältnis der Kaufkraft des Euro am ausländischen Dienstort des Beamten zur Kaufkraft des Euro im Inland (Parität) ist in regelmäßigen Zeitabständen zu erheben und zwischendurch monatlich fortzurechnen.
-(2) Anhand dieses Kaufkraftverhältnisses ist der Hundertsatz gemäß § 34 g Abs. 4 Z 2 LBBG 2001 jeweils kaufmännisch auf volle fünf Prozent gerundet für jeden Dienstort monatlich festzusetzen.
+Die Kaufkraftausgleichszulage ist nach dem Verhältnis der Kaufkraft des Euro im Inland zur Kaufkraft des Euro im Gebiet des ausländischen Dienstortes zu bemessen und jeweils für ein Kalenderjahr in einem Prozentsatz des Monatsbezuges, der Sonderzahlung und der Auslandsverwendungszulage festzulegen. Der für das jeweilige Kalenderjahr maßgebliche Prozentsatz der Kaufkraftausgleichszulage ergibt sich aus dem auf zwei Nachkommastellen gerundeten Durchschnitt der im Vorjahr für den jeweiligen ausländischen Dienstort geltenden Hundertsätzen für Kaufkraftausgleichszulagen für Bundesbedienstete. Dieser Durchschnitt ist jeweils zu Beginn eines Kalenderjahres zu ermitteln.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40006165","since":"2006-04-01"} -->
@@ -105,6 +104,13 @@ zwingend erforderlich ist;
 **Ehegattenzuschuss**
 Der Ehegattenzuschuss beträgt monatlich 2,8 WE.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"LBG40019886","since":"2018-01-01","amended_by":"LGBl. Nr. 26/2018"} -->
+
+**§ 7a**
+**Ausstattungszuschuss**
+Der Ausstattungszuschuss beträgt 35,0 WE zuzüglich 12,3 WE für den Ehegatten und 2,6 WE für jedes Kind.
+
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40006169","since":"2006-04-01"} -->
 
@@ -121,12 +127,13 @@ Der Ehegattenzuschuss beträgt monatlich 2,8 WE.
 Nebenkosten jeder Art (zB für außerlehrplanmäßigen Zusatzunterricht, Schulveranstaltungen, Verpflegung, Versicherungen, Überweisungsgebühren) stellen keinen anspruchsbegründenden Aufwand dar.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40007858","since":"2007-01-01","amended_by":"LGBl. Nr. 39/2007"} -->
+<!-- {"label":"§ 9","id":"LBG40019890","since":"2018-01-01","amended_by":"LGBl. Nr. 26/2018"} -->
 
 **§ 9**
 **In-Kraft-Treten**
 (1) Diese Verordnung tritt mit dem auf ihre Verlautbarung im Landesgesetzblatt folgenden Monatsersten in Kraft.
 (2) In der Fassung der Verordnung LGBl. Nr. 39/2007 treten § 1 sowie § 2 Abs. 3 mit 1. Jänner 2007 in Kraft.
+(3) Die §§ 1, 2 Abs. 3, §§ 3 und 7a in der Fassung der Verordnung LGBl. Nr. 26/2018 treten mit 1. Jänner 2018 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40012678","since":"2006-04-01"} -->
