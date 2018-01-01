@@ -870,7 +870,7 @@ Die Mitglieder gemäß Z 3 bis 5 sind vom Bundespräsidenten zu ernennen, wobei 
 **Vollziehung des Bundes**
 **A. Verwaltung**
 **1. Bundespräsident**
-Artikel 60. (1) Der Bundespräsident wird vom Bundesvolk auf Grund des gleichen, unmittelbaren, persönlichen, freien und geheimen Wahlrechtes der zum Nationalrat wahlberechtigten Männer und Frauen gewählt; stellt sich nur ein Wahlwerber der Wahl, so ist die Wahl in Form einer Abstimmung durchzuführen. Art. 26 Abs. 5 bis 8 ist sinngemäß anzuwenden.
+Artikel 60. (1) Der Bundespräsident wird vom Bundesvolk auf Grund des gleichen, unmittelbaren, persönlichen, freien und geheimen Wahlrechtes der zum Nationalrat wahlberechtigten Männer und Frauen gewählt; stellt sich nur ein Wahlwerber der Wahl, so ist die Wahl in Form einer Abstimmung durchzuführen. Art. 26 Abs. 5 bis 7 ist sinngemäß anzuwenden.
 (2) Gewählt ist, wer mehr als die Hälfte aller gültigen Stimmen für sich hat. Ergibt sich keine solche Mehrheit, so findet ein zweiter Wahlgang statt. Bei diesem können gültigerweise nur für einen der beiden Wahlwerber, die im ersten Wahlgang die meisten Stimmen erhalten haben, Stimmen abgegeben werden.
 (3) Zum Bundespräsidenten kann nur gewählt werden, wer zum Nationalrat wählbar ist und am Wahltag das 35. Lebensjahr vollendet hat.
 (4) Das Ergebnis der Wahl des Bundespräsidenten ist vom Bundeskanzler amtlich kundzumachen.
