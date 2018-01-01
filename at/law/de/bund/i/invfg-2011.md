@@ -2316,7 +2316,7 @@ Die Informationen gemäß Z 2 sind auch dem ESRB im Einklang mit Art. 15 der Ver
 (2) Im Falle des Erwerbes von Anteilscheinen durch eine natürliche Person beträgt die Mindestinvestitionssumme 250 000 Euro. Als ein solcher Anteilinhaber gilt auch eine Gruppe von Anteilinhabern, sofern sämtliche Rechte dieser Anteilinhaber im Verhältnis zur Verwaltungsgesellschaft einheitlich durch einen gemeinsamen Vertreter ausgeübt werden. Die Mindestinvestitionssumme muss von jeder natürlichen Person in einer Gruppe von Anteilinhabern erreicht werden. Die Fondsbestimmungen haben eine Regelung darüber zu enthalten, dass eine Übertragung der Anteilscheine von den Anteilinhabern nur mit Zustimmung der Verwaltungsgesellschaft erfolgen darf. Spezialfonds sind keine OGAWs gemäß Art. 1 Abs. 2 der Richtlinie 2009/65/EG. Bei Spezialfonds genügen die Verwaltungsgesellschaften den Veröffentlichungspflichten nach diesem Bundesgesetz dadurch, dass sie alle Anteilinhaber jeweils nachweislich schriftlich oder auf eine andere mit den jeweiligen Anteilinhabern ausgehandelte Art informieren.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR40173475","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
+<!-- {"label":"§ 164","id":"NOR40195273","since":"2018-01-01","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Anwendbare Bestimmungen**
 § 164. (1) Ein Spezialfonds darf nur von einer Verwaltungsgesellschaft gemäß § 5 Abs. 1 verwaltet werden. Die Bestimmungen des 2. Teiles 1. Hauptstück 1. und 2. Abschnitt sind dabei anzuwenden, wobei § 28 Abs. 1 Z 1 bis 8 und Z 10 sowie Abs. 2 mit der Maßgabe anzuwenden ist, dass von der Anwendung des Abs. 1 Z 3 und 5 abgesehen werden kann, sofern dazu ein schriftlicher Auftrag der Anleger vorliegt.
@@ -2334,6 +2334,7 @@ Die Informationen gemäß Z 2 sind auch dem ESRB im Einklang mit Art. 15 der Ver
 (5) Die Bestimmungen über Master-Feeder-Strukturen (§§ 93 bis 113) finden mit der Maßgabe Anwendung, dass anstelle des Wortteiles „OGAW“ der Wortteil „Spezialfonds“ tritt und die Pflicht zur Bewilligung der FMA in den §§ 95, 101 bis 106 entfällt; stattdessen haben die Anteilinhaber zuvor nachweislich zuzustimmen und muss die Verwaltungsgesellschaft dies der FMA unverzüglich vor Wirksamwerden der Änderung anzeigen. Die Zustimmung der Anteilinhaber ist für die Wirksamkeit der Maßnahmen erforderlich.
 (6) Die Bestimmungen der §§ 114 bis 127 sind mit der Maßgabe anzuwenden, dass grenzüberschreitende Verschmelzungen nicht zulässig sind und die Verschmelzung eines Spezialfonds mit einem anderen Kapitalanlagefonds, der kein Spezialfonds ist, nicht zulässig ist. Weiters entfällt für Spezialfonds das Erfordernis der Bewilligung durch die FMA; stattdessen sind die Anteilinhaber nachweislich zu informieren. Die Information der Anteilinhaber ist für die Wirksamkeit der Verschmelzung erforderlich.
 (7) Die Bestimmungen der §§ 128, 132, 133, 137 und 138 sind mit der Maßgabe anzuwenden, dass die Bestimmungen betreffend Prospekt und KID keine Anwendung finden.
+(7a) Abweichend von Abs. 7 sind für Spezialfonds, die der FMA gemäß § 48 Abs. 10 AIFMG zum Vertrieb an Privatkunden angezeigt wurden, die Bestimmungen der §§ 128, 132, 133, 137, und 138 mit der Maßgabe anzuwenden, dass die Bestimmungen betreffend den Prospekt keine Anwendung finden.
 (8) Spezialfonds sind von der FMA gemäß den §§ 143 bis 154 zu beaufsichtigen.
 
 ## § 165
