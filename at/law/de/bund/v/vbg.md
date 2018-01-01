@@ -1476,11 +1476,11 @@ an Dienstleistung entfallen.
 (7) Die Anzahl der Vertragslehrpersonen, die an der Schule mit der Funktion Bildungsberatung (Abs. 2), Berufsorientierungskoordination (Abs. 3) und Lerndesign Neue Mittelschule (Abs. 4) betraut werden dürfen, ist unter Bedachtnahme auf die Zahl der zu betreuenden Schülerinnen und Schüler und auf mit entsprechenden Aufgaben betraute Lehrkräfte, die den Bestimmungen dieses Abschnittes nicht unterliegen, durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
 (Anm.: Abs. 8 tritt mit 1.9.2019 in Kraft)
 (9) Die Dienstzulage gemäß Abs. 1 Z 2 bis 6 beträgt jeweils 163,8 €.
-(10) Vertragslehrpersonen, auf die § 40a Abs. 17 Z 2 anzuwenden ist, gebührt eine Dienstzulage in Höhe von 320,2 €, ab einer Funktionsdauer von fünf Jahren in Höhe von 480,3 €.
+(10) Vertragslehrpersonen, auf die § 40a Abs. 17 Z 2 anzuwenden ist, gebührt eine Dienstzulage in Höhe von 327,7 €, ab einer Funktionsdauer von fünf Jahren in Höhe von 491,5 €.
 (11) Vertragslehrpersonen, die mit der verwaltungsmäßigen Unterstützung und Vertretung der Schulleitung betraut sind, gebührt eine Dienstzulage in der Höhe von
-- 1. im Fall des § 40a Abs. 18 Z 1: 426,9 €,
-- 2. im Fall des § 40a Abs. 18 Z 2: 639,3 €,
-- 3. im Fall des § 40a Abs. 18 Z 3: 767,6 €.
+- 1. im Fall des § 40a Abs. 18 Z 1: 436,8 €,
+- 2. im Fall des § 40a Abs. 18 Z 2: 654,2 €,
+- 3. im Fall des § 40a Abs. 18 Z 3: 785,5 €.
 (12) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 bis 4 und gemäß Abs. 10 und 11 ist § 21 Abs. 1 nicht anzuwenden.
 
 ## § 46b
@@ -1504,17 +1504,17 @@ an Dienstleistung entfallen.
 § 46c. (1) Vertragslehrpersonen, die in die Funktion Abteilungs- oder Fachvorstehung bestellt oder mit einer solchen Funktion provisorisch betraut sind, gebührt eine Dienstzulage.
 (2) Die Dienstzulage gemäß Abs. 1 beträgt:
 - 1. für die Abteilungsvorstehung an berufsbildenden mittleren und höheren Schulen mit Ausnahme der Bildungsanstalten für Elementarpädagogik und der Bildungsanstalten für Sozialpädagogik:
-  - a) 746,1 €, wenn die Minderung der Unterrichtsverpflichtung bis sechs Wochenstunden beträgt,
-  - b) 906,1 €, wenn die Minderung der Unterrichtsverpflichtung mehr als sechs Wochenstunden beträgt;
+  - a) 763,5 €, wenn die Minderung der Unterrichtsverpflichtung bis sechs Wochenstunden beträgt,
+  - b) 927,2 €, wenn die Minderung der Unterrichtsverpflichtung mehr als sechs Wochenstunden beträgt;
 - 2. für die Abteilungsvorstehung an Bildungsanstalten für Elementarpädagogik und für Sozialpädagogik:
-  - a) 746,1 €, wenn die Minderung der Unterrichtsverpflichtung zwölf Wochenstunden beträgt,
-  - b) 906,1 €, wenn die Minderung der Unterrichtsverpflichtung achtzehn Wochenstunden beträgt;
+  - a) 763,5 €, wenn die Minderung der Unterrichtsverpflichtung zwölf Wochenstunden beträgt,
+  - b) 927,2 €, wenn die Minderung der Unterrichtsverpflichtung achtzehn Wochenstunden beträgt;
 - 3. für die Abteilungsvorstehung an Bundessportakademien:
-  - a) 746,1 €, wenn die Minderung der Unterrichtsverpflichtung zwölf Wochenstunden beträgt,
-  - b) 906,1 €, wenn die Minderung der Unterrichtsverpflichtung achtzehn Wochenstunden beträgt.
+  - a) 763,5 €, wenn die Minderung der Unterrichtsverpflichtung zwölf Wochenstunden beträgt,
+  - b) 927,2 €, wenn die Minderung der Unterrichtsverpflichtung achtzehn Wochenstunden beträgt.
 - 4. für die Fachvorstehung:
-  - a) 320,2 €, wenn die Minderung der Unterrichtsverpflichtung sechs Wochenstunden beträgt,
-  - b) 480,3 €, wenn die Minderung der Unterrichtsverpflichtung zwölf oder achtzehn Wochenstunden beträgt.
+  - a) 327,7 €, wenn die Minderung der Unterrichtsverpflichtung sechs Wochenstunden beträgt,
+  - b) 491,5 €, wenn die Minderung der Unterrichtsverpflichtung zwölf oder achtzehn Wochenstunden beträgt.
 
 ## § 46d
 <!-- {"label":"§ 46d","id":"NOR40160614","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -1740,11 +1740,11 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 - 3. in der Entlohnungsgruppe ph 3 die Bestimmungen des § 90e Abs. 1 über das Monatsentgelt der Entlohnungsgruppe l 2a 2.
 (2) Vertragshochschullehrpersonen in der Funktion Assistenz gebührt abweichend von Abs. 1 ein Fixentgelt im Ausmaß von 80% des Monatsentgelts der Entlohnungsgruppe l 1, Entlohnungsstufe 1. Mit dem Fixentgelt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Die § 16 bis 18 GehG sind nicht anzuwenden.
 (3) Der Vertragshochschullehrperson, auf die Abs. 2 nicht anzuwenden ist, gebührt eine Dienstzulage. Sie beträgt
-- 1. in der Entlohnungsgruppe ph 1: 480,3 €,
-- 2. in den übrigen Entlohnungsgruppen: 266,8 €.
+- 1. in der Entlohnungsgruppe ph 1: 491,5 €,
+- 2. in den übrigen Entlohnungsgruppen: 273,0 €.
 71,35% der Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (4) Durch das Monatsentgelt und die Dienstzulage gemäß Abs. 3 sind alle Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht abgegolten. Auf Vertragshochschullehrpersonen sind die §§ 16 bis 18 GehG nicht anzuwenden.
-(5) Der Vertragshochschullehrperson, die mit der Leitung eines Instituts einer Pädagogischen Hochschule betraut ist, gebührt eine Dienstzulage in der Höhe von 595,1 €.
+(5) Der Vertragshochschullehrperson, die mit der Leitung eines Instituts einer Pädagogischen Hochschule betraut ist, gebührt eine Dienstzulage in der Höhe von 609,0 €.
 (6) Vertragshochschullehrpersonen der Entlohnungsgruppe ph 3, die die Anstellungserfordernisse für die Entlohnungsgruppe ph 2 gemäß Anlage 1 Z 22b BDG 1979 erfüllen, gebührt eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Monatsentgelt und dem Entgelt der Entlohnungsgruppe ph 2 in der Entlohnungsstufe, die sich im Falle einer Überstellung in diese Entlohnungsgruppe ergeben würde. § 59e GehG ist für die Bemessung der Differenzzulagen sinngemäß anzuwenden.
 (7) Während der Dauer einer Dienstzuteilung gemäß § 48f Abs. 2 ruht der Anspruch auf Dienstzulage gemäß Abs. 3 und sind die für Lehrpersonen geltenden besoldungsrechtlichen Bestimmungen (Abschnitt II) anzuwenden.
 (8) Bei der erstmaligen Einreihung in die Entlohnungsgruppen ph 2 und ph 3 gelten Vertragshochschullehrpersonen, die
