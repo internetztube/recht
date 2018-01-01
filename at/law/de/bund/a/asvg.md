@@ -1280,7 +1280,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40178753","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 49","id":"NOR40195861","since":"2018-01-01","amended_by":"BGBl. I Nr. 105/2017"} -->
 
 **Entgelt.**
 § 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling) aus dem Dienst(Lehr)verhältnis Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses vom Dienstgeber oder von einem Dritten erhält.
@@ -1455,7 +1455,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 7,35 €)
 (4) Im Falle des § 47 lit. c hat der Dienstgeber den Beitrag zur Gänze zu entrichten. Er ist berechtigt, unbeschadet der Bestimmungen des § 60 Abs. 1 auch den Unterschiedsbetrag zwischen dem Beitrag, der sich auf Grund der Beitragsgrundlage nach § 47 lit. c und der allgemeinen Beitragsgrundlage nach § 44 ergibt, vom Entgelt in barem abzuziehen.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR40190810","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
+<!-- {"label":"§ 53a","id":"NOR40190829","since":"2018-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
 
 **Beiträge für Versicherte, die in geringfügigen Beschäftigungsverhältnissen stehen**
 § 53a. (1) Der Dienstgeber hat für alle bei ihm nach § 5 Abs. 2 beschäftigten Personen einen Beitrag zur Unfallversicherung in der Höhe von 1,3 % der allgemeinen Beitragsgrundlage zu leisten.
@@ -1561,11 +1561,11 @@ für 2026: 7,68 €)
 (2) Für Versicherte ohne Entgelt, die nach § 138 Abs. 2 vom Anspruch auf Krankengeld ausgeschlossen sind, sind die allgemeinen Beiträge auch für die Dauer einer durch Krankheit hervorgerufenen Arbeitsunfähigkeit weiter zu entrichten.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40123292","since":"2011-07-01","amended_by":"BGBl. I Nr. 102/2010"} -->
+<!-- {"label":"§ 58","id":"NOR40193173","since":"2018-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
 
 **Fälligkeit und Einzahlung der Beiträge; Beitragsvorauszahlung**
 § 58. (1) Die allgemeinen Beiträge sind am letzten Tag des Kalendermonates fällig, in den das Ende des Beitragszeitraumes fällt, sofern die Beiträge nicht gemäß Abs. 4 vom Träger der Krankenversicherung dem Beitragsschuldner vorgeschrieben werden. Die gemäß Abs. 4 vorgeschriebenen Beiträge sind mit Ablauf des zweiten Werktages nach der Aufgabe der Beitragsvorschreibung zur Post bzw. mit dem Zeitpunkt der Zustellung durch Organe des Trägers der Krankenversicherung fällig. Die Satzung kann, sofern sie einen anderen als den im § 44 Abs. 2 erster Satz bezeichneten Beitragszeitraum bestimmt und für den Fall, daß durch Vereinbarung mit dem Dienstgeber ein abweichender Beitragszeitraum festgelegt wird, vorsehen, daß die Beiträge am letzten Tag des Beitragszeitraumes fällig werden. Die Fälligkeit der Sonderbeiträge wird durch die Satzung des Versicherungsträgers geregelt.
-(2) Die auf den Versicherten und den Dienstgeber, bei Heimarbeitern auf den Auftraggeber entfallenden Beiträge schuldet der Dienstgeber (Auftraggeber). Er hat diese Beiträge auf seine Gefahr und Kosten zur Gänze einzuzahlen. Die den Heimarbeitern gleichgestellten Personen (§ 4 Abs. 1 Z 7) schulden die Beiträge selbst und haben die Beiträge auf ihre Gefahr und Kosten zur Gänze selbst einzuzahlen. Bezieher/innen einer beitragspflichtigen ausländischen Rente (§ 73a) schulden die von dieser Rente nach § 73a Abs. 4 und 5 zu entrichtenden Beiträge selbst und haben diese auf ihre Gefahr und Kosten zur Gänze selbst einzuzahlen. Gleiches gilt für Dienstnehmer hinsichtlich eines Beschäftigungsverhältnisses gemäß § 5 Abs. 2 für den auf sie entfallenden Beitragsteil.
+(2) Die auf den Versicherten und den Dienstgeber, bei Heimarbeitern auf den Auftraggeber entfallenden Beiträge schuldet der Dienstgeber (Auftraggeber). Er hat diese Beiträge auf seine Gefahr und Kosten zur Gänze einzuzahlen. Die den Heimarbeitern gleichgestellten Personen (§ 4 Abs. 1 Z 7) schulden die Beiträge selbst und haben die Beiträge auf ihre Gefahr und Kosten zur Gänze selbst einzuzahlen. Bezieher/innen einer beitragspflichtigen ausländischen Rente (§ 73a) schulden die von dieser Rente nach § 73a Abs. 4 und 5 zu entrichtenden Beiträge selbst und haben diese auf ihre Gefahr und Kosten zur Gänze selbst einzuzahlen. Gleiches gilt für Dienstnehmer hinsichtlich eines Beschäftigungsverhältnisses gemäß § 5 Abs. 2 für den auf sie entfallenden Beitragsteil, wenn nicht § 53a Abs. 3b anzuwenden ist.
 (3) Abweichend von Abs. 2 schulden
 - 1. der Dienstgeber (die Gebietskörperschaft),
 - 2. der Dienstnehmer
@@ -2747,7 +2747,7 @@ gewährt werden.
 § 119. Die Leistungen der Krankenversicherung werden auch gewährt, wenn es sich um die Folgen eines Arbeitsunfalles (§§ 175 und 176) oder um eine Berufskrankheit (§ 177) handelt.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40190882","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
+<!-- {"label":"§ 120","id":"NOR40196105","since":"2018-01-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
 **Eintritt des Versicherungsfalles.**
 § 120. Der Versicherungsfall gilt als eingetreten:
@@ -3457,7 +3457,7 @@ für 2019: 20,31 €)
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 13/1962)
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40229974","since":"2017-07-01","amended_by":"BGBl. I Nr. 158/2020"} -->
+<!-- {"label":"§ 162","id":"NOR40229973","since":"2018-01-01","amended_by":"BGBl. I Nr. 158/2020"} -->
 
 **Wochengeld.**
 § 162. (1) Weiblichen Versicherten gebührt für die letzten acht Wochen vor der voraussichtlichen Entbindung, für den Tag der Entbindung und für die ersten acht Wochen nach der Entbindung ein tägliches Wochengeld. Weibliche Versicherte nach Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen erhalten das Wochengeld nach der Entbindung durch zwölf Wochen. Über die vorstehenden Fristen vor und nach der Entbindung hinaus gebührt das Wochengeld ferner für jenen Zeitraum, während dessen Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem AlVG oder KBGG im Einzelfall bei Dienstnehmerinnen nach § 4 Abs. 2 auf Grund eines arbeitsinspektions- oder amtsärztlichen, bei Dienstnehmerinnen nach § 4 Abs. 4 auf Grund eines amtsärztlichen Zeugnisses nachgewiesen wird, dass das Leben oder die Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre. Dienstnehmerinnen nach § 4 Abs. 2 und 4 haben weiters für den Zeitraum eines Beschäftigungsverbotes für werdende Mütter nach § 13a Abs. 5 Tabakgesetz Anspruch auf Wochengeld.
@@ -6437,7 +6437,7 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (4) Zur Abgeltung der Ersatzansprüche nach Abs. 3 kann unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der medizinischen Gutachten die Zahlung von Pauschalbeträgen vereinbart werden.
 
 ## § 351c
-<!-- {"label":"§ 351c","id":"NOR40192725","since":"2017-05-01","amended_by":"BGBl. I Nr. 49/2017"} -->
+<!-- {"label":"§ 351c","id":"NOR40192731","since":"2018-01-01","amended_by":"BGBl. I Nr. 49/2017"} -->
 
 **Abschnitt V**
 **Erstattungskodex**
@@ -11097,7 +11097,7 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (2) Bis 31. Dezember 2016 ist § 4 Abs. 1 Z 5 auch auf Schülerinnen und Schüler, die in Ausbildung zum medizinisch-technischen Fachdienst im Sinne des Bundesgesetzes über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, BGBl. Nr. 102/1961, stehen, anzuwenden.
 
 ## § 669
-<!-- {"label":"§ 669","id":"NOR40167734","since":"2016-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 669","id":"NOR40196122","since":"2018-01-01","amended_by":"BGBl. I Nr. 125/2017"} -->
 
 **Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 3/2013 (78. Novelle)**
 § 669. (1) Es treten in Kraft:
