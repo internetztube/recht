@@ -36,14 +36,14 @@ language_status: "official"
 § 4. Wahlberechtigt sind alle Männer und Frauen, die am Tag der Wahl das Wahlrecht zum Nationalrat besitzen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40152819","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40188299","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 § 5. (1) Die Wahlberechtigten sind in Wählerverzeichnisse einzutragen, die vor jeder Wahl des Bundespräsidenten neu anzulegen sind.
-(2) Für die Eintragung der Wahlberechtigten in das Wählerverzeichnis, das Berichtigungs- und Beschwerdeverfahren, die Teilnahme an der Wahl und den Ort der Ausübung des Wahlrechts gelten im Übrigen die §§ 22 Abs. 2 letzter Satz, 23 bis 37 NRWO mit der Maßgabe, dass Abschriften des Wählerverzeichnisses auch von zustellungsbevollmächtigten Vertretern verlangt werden können, die Wahlvorschläge einzubringen beabsichtigten (§ 7).
+(2) Für die Eintragung der Wahlberechtigten in das Wählerverzeichnis, das Berichtigungs- und Beschwerdeverfahren, die Teilnahme an der Wahl und den Ort der Ausübung des Wahlrechts gelten im Übrigen die §§ 22 Abs. 2 letzter Satz, 23 bis 37 NRWO mit den Maßgaben, dass Ausdrucke des Wählerverzeichnisses auch von zustellungsbevollmächtigten Vertretern verlangt werden können, die Wahlvorschläge einzubringen beabsichtigten (§ 7), und dass im Fall der Ausstellung einer Wahlkarte für den zweiten Wahlgang im Wählerverzeichnis in der Rubrik „Anmerkung“ der Ausdruck „Wahlkarte 2“ aufzuscheinen hat.
 (Anm.: Abs. 3 aufgehoben durch BG BGBl. Nr. 355/1982)
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40188300","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 5a","id":"NOR40188305","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 § 5a. (1) Wahlberechtigte, die voraussichtlich am Wahltag verhindert sein werden, ihre Stimme vor der zuständigen Wahlbehörde abzugeben, etwa wegen Ortsabwesenheit, aus gesundheitlichen Gründen oder wegen Aufenthalts im Ausland, haben Anspruch auf Ausstellung einer Wahlkarte.
 (2) Anspruch auf Ausstellung einer Wahlkarte für die Ausübung des Wahlrechts haben ferner Personen, denen der Besuch des zuständigen Wahllokals am Wahltag infolge mangelnder Geh- und Transportfähigkeit oder Bettlägerigkeit, sei es aus Krankheits-, Alters- oder sonstigen Gründen, oder wegen ihrer Unterbringung in gerichtlichen Gefangenenhäusern, Strafvollzugsanstalten, im Maßnahmenvollzug oder in Hafträumen unmöglich ist, und sie die Möglichkeit der Stimmabgabe vor einer besonderen Wahlbehörde (§ 73 Abs. 1 NRWO) in Anspruch nehmen wollen, sofern nicht die Ausübung des Wahlrechts gemäß den §§ 72 oder 74 NRWO in Betracht kommt.
@@ -75,7 +75,7 @@ language_status: "official"
 (2) Eine Wiederwahl für die unmittelbar folgende Funktionsperiode ist nur einmal zulässig.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40190962","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 7","id":"NOR40190966","since":"2018-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 § 7. (1) Wahlvorschläge für die Wahl des Bundespräsidenten müssen der Bundeswahlbehörde spätestens am siebenunddreißigsten Tag vor dem Wahltag bis 17 Uhr vorgelegt werden; § 42 Abs. 1 NRWO ist sinngemäß anzuwenden. Den Wahlvorschlägen sind insgesamt 6 000 Unterstützungserklärungen nach Muster der Anlage 1 und Auslands-Unterstützungserklärungen nach Muster der Anlage 7 anzuschließen.
 (2) Die Unterstützungserklärung hat die Bestätigung der Gemeinde zu enthalten, dass die in der Erklärung genannte Person am Stichtag in der Wählerevidenz eingetragen und wahlberechtigt (§ 21 Abs. 1 NRWO) war. Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Erklärung genannte Person vor der zur Führung der Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zB Personalausweise, Pässe und Führerscheine) nachgewiesen hat, die Unterstützungserklärung die Angaben über Vornamen, Familiennamen, Geburtsdatum und Wohnadresse sowie den Namen des zu unterstützenden Wahlwerbers enthält und die eigenhändige Unterschrift der die Unterstützungserklärung abgebenden Person entweder vor der Gemeindebehörde geleistet wurde oder gerichtlich oder notariell beglaubigt ist. Die Gemeinden sind verpflichtet, Unterstützungswilligen Drucksorten nach Muster der Anlage 1 ohne Einhebung von Verwaltungsabgaben, sonstigen Abgaben und Gebühren zur Verfügung zu stellen; hiebei haben sie ihnen allenfalls zur Verfügung stehende, auf den vom Unterstützungswilligen bezeichneten Wahlwerber lautende Drucksorten zu verwenden. Die Bestätigung auf einer Unterstützungserklärung ist unverzüglich auszufertigen.

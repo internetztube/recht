@@ -281,7 +281,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Der Ausschluss vom Wahlrecht beginnt mit Rechtskraft des Urteils und endet, sobald die Strafe vollstreckt ist und mit Freiheitsentziehung verbundene vorbeugende Maßnahmen vollzogen oder weggefallen sind; ist die Strafe nur durch Anrechnung einer Vorhaft verbüßt worden, so endet der Ausschluss mit Rechtskraft des Urteils. Fällt das Ende des Ausschlusses vom Wahlrecht in die Zeit nach dem Stichtag, so kann bis zum Ende des Einsichtszeitraums (§ 25 Abs. 1) die Aufnahme in das Wählerverzeichnis begehrt werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40188337","since":"2016-12-08","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 23","id":"NOR40188358","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **3. Abschnitt**
 **Erfassung der Wahlberechtigten**
@@ -311,14 +311,14 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (5) Der Gemeindewahlleiter hat Wahlbeobachtern (§ 20a Abs. 1) auch nach Ende des Einsichtszeitraumes zu den Amtsstunden Einsicht in die Wählerverzeichnisse sowie in Akten über Berichtigungsanträge (§ 28) und Beschwerdeverfahren (§ 32) zu gewähren.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40191131","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 26","id":"NOR40191132","since":"2018-01-01","amended_by":"BGBl. I Nr. 120/2017"} -->
 
 **Kundmachung in den Häusern**
 § 26. (1) In Gemeinden mit mehr als 10 000 Einwohnern ist vor dem Beginn des Einsichtszeitraums in jedem Haus an einer den Hausbewohnern zugänglichen Stelle (Hausflur) eine Kundmachung anzuschlagen, welche die Zahl der Wahlberechtigten, nach Lage und Türnummer der Wohnung geordnet, oder ihre Familiennamen und Vornamen sowie die Amtsstelle angibt, bei der Berichtigungsanträge gegen das Wählerverzeichnis eingebracht werden können.
 (2) Solche Kundmachungen können auch in anderen Gemeinden angeschlagen werden, sie sind jedenfalls anzuschlagen, wenn es die zuständige Bezirkshauptmannschaft, in Städten mit eigenem Statut der Landeshauptmann, anordnet.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40188339","since":"2016-12-08","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 27","id":"NOR40188359","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Ausfolgung von Ausdrucken des Wählerverzeichnisses an die Parteien**
 § 27. (1) Die Gemeinden haben den im Nationalrat vertretenen Parteien sowie anderen Parteien, die sich an der Wahlbewerbung beteiligen wollen, über Verlangen spätestens am ersten Tag der Auflegung des Wählerverzeichnisses Abschriften desselben gegen Ersatz der Kosten auszufolgen.
@@ -326,12 +326,12 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (3) Unter denselben Voraussetzungen sind auch allfällige Nachträge zum Wählerverzeichnis auszufolgen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40152561","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 28","id":"NOR40188340","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Berichtigungsanträge**
 § 28. (1) Innerhalb des Einsichtszeitraums kann jeder Staatsbürger unter Angabe seines Namens und der Wohnadresse gegen das Wählerverzeichnis bei der zur Entgegennahme von Berichtigungsanträgen bezeichneten Amtsstelle (§ 25 Abs. 2) schriftlich oder mündlich Berichtigungsanträge stellen. Der Antragsteller kann die Aufnahme eines Wahlberechtigten in das Wählerverzeichnis oder die Streichung eines nicht Wahlberechtigten aus dem Wählerverzeichnis begehren.
 (2) Die Berichtigungsanträge müssen bei der Amtsstelle, bei der sie einzubringen sind, noch vor Ablauf des Einsichtszeitraums einlangen.
-(3) Der Berichtigungsantrag ist, falls er schriftlich eingebracht wird, für jeden Berichtigungsfall gesondert zu stellen. Hat der Berichtigungsantrag die Aufnahme eines Wahlberechtigten zum Gegenstand, so sind auch die zur Begründung des Berichtigungsantrages notwendigen Belege, insbesondere ein vom vermeintlich Wahlberechtigten, soweit es sich nicht um einen im Ausland lebenden Staatsbürger handelt, ausgefülltes Wähleranlageblatt (Muster Anlage 1 des Wählerevidenzgesetzes 1973) anzuschließen. Wird im Berichtigungsantrag die Streichung eines nicht Wahlberechtigten begehrt, so ist der Grund hierfür anzugeben. Alle Berichtigungsanträge, auch mangelhaft belegte, sind von den hierzu berufenen Stellen entgegenzunehmen und weiterzuleiten. Ist ein Berichtigungsantrag von mehreren Antragstellern unterzeichnet, so gilt, wenn kein Zustellungsbevollmächtigter genannt ist, der an erster Stelle Unterzeichnete als zustellungsbevollmächtigt.
+(3) Der Berichtigungsantrag ist, falls er schriftlich eingebracht wird, für jeden Berichtigungsfall gesondert zu stellen. Hat der Berichtigungsantrag die Aufnahme eines Wahlberechtigten zum Gegenstand, so sind auch die zur Begründung des Berichtigungsantrages notwendigen Belege, insbesondere ein vom vermeintlich Wahlberechtigten, soweit es sich nicht um einen im Ausland lebenden Staatsbürger handelt, ausgefülltes Wähleranlageblatt (Muster Anlage 1 WEviG) anzuschließen. Wird im Berichtigungsantrag die Streichung eines nicht Wahlberechtigten begehrt, so ist der Grund hierfür anzugeben. Alle Berichtigungsanträge, auch mangelhaft belegte, sind von den hierzu berufenen Stellen entgegenzunehmen und weiterzuleiten. Ist ein Berichtigungsantrag von mehreren Antragstellern unterzeichnet, so gilt, wenn kein Zustellungsbevollmächtigter genannt ist, der an erster Stelle Unterzeichnete als zustellungsbevollmächtigt.
 (4) Wer offensichtlich mutwillig Berichtigungsanträge stellt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 29
@@ -349,10 +349,10 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Die Gemeinde hat die Entscheidung dem Antragsteller sowie dem von der Entscheidung Betroffenen unverzüglich schriftlich mitzuteilen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12013928","since":"1993-05-01"} -->
+<!-- {"label":"§ 31","id":"NOR40188341","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Richtigstellung des Wählerverzeichnisses**
-§ 31. Erfordert die Entscheidung eine Richtigstellung des Wählerverzeichnisses, so hat die Gemeinde nach Eintritt der Rechtskraft der Entscheidung sofort die Richtigstellung des Wählerverzeichnisses unter Anführung der Entscheidungsdaten durchzuführen. Handelt es sich hierbei um die Aufnahme einer vorher im Wählerverzeichnis nicht verzeichneten Person, so ist ihr Name am Schluß des Wählerverzeichnisses mit der dort folgenden fortlaufenden Zahl anzuführen und an jener Stelle des Wählerverzeichnisses, an der sie ursprünglich einzutragen gewesen wäre, auf die fortlaufende Zahl der neuen Eintragung hinzuweisen.
+§ 31. Erfordert die Entscheidung eine Richtigstellung des Wählerverzeichnisses, so hat die Gemeinde nach Eintritt der Rechtskraft der Entscheidung sofort die Richtigstellung des Wählerverzeichnisses unter Anführung der Entscheidungsdaten durchzuführen. Handelt es sich hierbei um die Aufnahme einer vorher im Wählerverzeichnis nicht verzeichneten Person, so ist ihr Name am Schluss des Wählerverzeichnisses mit der dort folgenden fortlaufenden Zahl anzuführen und an jener Stelle des Wählerverzeichnisses, an der sie ursprünglich einzutragen gewesen wäre, auf die fortlaufende Zahl der neuen Eintragung hinzuweisen, sofern die Wählerverzeichnisse nicht entsprechend § 23 Abs. 1 elektronisch erstellt und richtiggestellt werden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40152564","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
@@ -369,11 +369,11 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 § 33. Auf die zu Beginn des Einsichtszeitraums nach den Vorschriften des Wählerevidenzgesetzes 1973 in der geltenden Fassung (§§ 4 bis 8) noch nicht entschiedenen Berichtigungsanträge und Beschwerden gegen die Wählerevidenz sind die §§ 28 bis 32 anzuwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40152566","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 34","id":"NOR40188342","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Abschluß des Wählerverzeichnisses**
 § 34. (1) Nach Beendigung des Berichtigungs- und Beschwerdeverfahrens hat die Gemeinde das Wählerverzeichnis abzuschließen.
-(2) Das abgeschlossene Wählerverzeichnis ist der Wahl zugrunde zu legen.
+(2) Das abgeschlossene Wählerverzeichnis ist der Wahl unter Beifügung der gemäß § 40 Abs. 1 vorgenommenen Vermerke zugrunde zu legen. Zu diesem Zweck ist nach Ablauf der im § 39 Abs. 1 vorgesehenen Frist ein aktualisierter Ausdruck des Wählerverzeichnisses herzustellen, bei dem in der Rubrik „Anmerkung“ bei den Namen jener Wähler, für die eine Wahlkarte ausgestellt worden ist, das Wort „Wahlkarte“ aufzuscheinen hat und überdies die Zeilen, in denen dieses Wort aufscheint, z. B. durch Kursivschrift, Fettdruck oder Farbdruck besonders hervorgehoben sind.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40152567","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
@@ -383,7 +383,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Desgleichen sind auch die Änderungen der Zahl der wahlberechtigten Personen, die sich durch das Berichtigungs- und Beschwerdeverfahren ergeben, nach Abschluß des Wählerverzeichnisses der Landeswahlbehörde und von dieser unverzüglich der Bundeswahlbehörde zu berichten.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40191133","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 36","id":"NOR40191134","since":"2018-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Teilnahme an der Wahl**
 § 36. (1) An der Wahl nehmen nur Wahlberechtigte teil, deren Namen im abgeschlossenen Wählerverzeichnis enthalten sind.
@@ -408,7 +408,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (3) Fallen bei einem Wahlberechtigten nachträglich die Voraussetzungen für die Inanspruchnahme einer Wahlkarte aus Gründen des Abs. 2 weg, so hat er die Gemeinde, in deren Bereich er sich aufgehalten hat, rechtzeitig vor dem Wahltag zu verständigen, daß er auf einen Besuch durch eine gemäß § 73 eingerichtete besondere Wahlbehörde verzichtet.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40188344","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 39","id":"NOR40188360","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Ausstellung der Wahlkarte**
 § 39. (1) Die Ausstellung der Wahlkarte ist bei der Gemeinde, von der der Wahlberechtigte in das Wählerverzeichnis eingetragen wurde, beginnend mit dem Tag der Wahlausschreibung schriftlich oder mündlich unter Angabe des Grundes gemäß § 38 Abs. 1 zu beantragen. Eine telefonische Beantragung ist nicht zulässig. Der Antrag muss spätestens am vierten Tag vor dem Wahltag bei der zuständigen Behörde einlangen. Mündlich kann der Antrag bis spätestens am zweiten Tag vor dem Wahltag, 12.00 Uhr, gestellt werden. Ebenfalls bis zum letztgenannten Zeitpunkt kann ein Antrag schriftlich gestellt werden, wenn eine persönliche Übergabe der Wahlkarte an eine vom Antragsteller bevollmächtigte Person möglich ist. Im Ausland kann die Ausstellung und Ausfolgung der Wahlkarte auch im Weg einer österreichischen Vertretungsbehörde beantragt werden. Beim mündlich gestellten Antrag ist die Identität, sofern der Antragsteller nicht amtsbekannt ist, durch ein Dokument glaubhaft zu machen. Beim schriftlich gestellten Antrag kann die Identität, sofern der Antragsteller nicht amtsbekannt ist oder der Antrag im Fall einer elektronischen Einbringung nicht mit einer qualifizierten elektronischen Signatur versehen ist, auch auf andere Weise, insbesondere durch Angabe der Passnummer, durch Vorlage der Ablichtung eines amtlichen Lichtbildausweises oder einer anderen Urkunde glaubhaft gemacht werden. Die Gemeinde ist ermächtigt, die Passnummer im Weg einer Passbehörde und Lichtbildausweise oder andere Urkunden im Weg der für die Ausstellung dieser Dokumente zuständigen Behörde zu überprüfen. Sofern die technischen Voraussetzungen gegeben sind, ist die Gemeinde auch ermächtigt, die Passnummer selbstständig anhand der zentralen Evidenz gemäß § 22b des Passgesetzes 1992, BGBl. Nr. 839/1992, zu überprüfen. Im Fall des § 38 Abs. 2 hat der Antrag das ausdrückliche Ersuchen um den Besuch durch eine besondere Wahlbehörde gemäß § 73 Abs. 1 und die genaue Angabe der Räumlichkeiten, wo der Antragsteller den Besuch durch eine besondere Wahlbehörde erwartet, zu enthalten. Bei Personen, die sich in öffentlichem Gewahrsam befinden, hat der Antrag eine behördliche Bestätigung über die Unterbringung aufzuweisen.
@@ -429,12 +429,12 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (9) Ein Wahlberechtigter ist von der Gemeinde ehest möglich in Kenntnis zu setzen, wenn seinem Antrag auf Ausstellung einer Wahlkarte nicht Folge gegeben wurde.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40129348","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 40","id":"NOR40188345","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Vorgang nach Ausstellung der Wahlkarten**
-§ 40. (1) Die Ausstellung der Wahlkarte ist im Wählerverzeichnis in der Rubrik „Anmerkung“ bei dem betreffenden Wähler mit dem Wort „Wahlkarte“ in auffälliger Weise zu vermerken. Bis zum neunundzwanzigsten Tag nach dem Wahltag haben die Gemeinden gegenüber jedem im Wählerverzeichnis eingetragenen Wahlberechtigten auf mündliche oder schriftliche Anfrage Auskunft zu erteilen, ob für ihn eine Wahlkarte ausgestellt worden ist. Zu diesem Zweck haben Gemeinden nach Weitergabe der Wählerverzeichnisse an die Gemeindewahlbehörde bis zum angeführten Zeitpunkt Kopien der Wählerverzeichnisse bereit zu halten, sofern sie nicht über andere Aufzeichnungen, z. B. in einer EDV-Applikation, über die ausgestellten Wahlkarten verfügen. Bei einer Anfrage hat der Wahlberechtigte seine Identität glaubhaft zu machen.
+§ 40. (1) Die Gemeinde hat die Ausstellung einer Wahlkarte in der Wählerevidenz zu vermerken. Bis zum neunundzwanzigsten Tag nach dem Wahltag haben die Gemeinden gegenüber jedem im Wählerverzeichnis eingetragenen Wahlberechtigten auf mündliche oder schriftliche Anfrage Auskunft zu erteilen, ob für ihn eine Wahlkarte ausgestellt worden ist. Bei einer Anfrage hat der Wahlberechtigte seine Identität glaubhaft zu machen.
 (2) Im Fall der Ausstellung einer Wahlkarte gemäß § 38 Abs. 2 an einen Wahlberechtigten, der sich außerhalb des Ortes seiner Eintragung in das Wählerverzeichnis aufhält, hat die ausstellende Gemeinde diejenige Gemeinde, in deren Bereich sich der Wahlberechtigte aufhält, von der Ausstellung der Wahlkarte mit dem Hinweis zu verständigen, daß dieser von einer besonderen Wahlbehörde aufzusuchen ist.
-(3) Die Zahl der ausgestellten Wahlkarten ist nach Ablauf der im § 39 Abs. 1 vorgesehenen Frist im Weg der Bezirkswahlbehörde unverzüglich der Landeswahlbehörde bekanntzugeben (Sofortmeldung). Die Landeswahlbehörde hat die Zahl der in ihrem Bereich ausgestellten Wahlkarten ebenfalls unverzüglich, spätestens jedoch am Tag vor dem Wahltag, der Bundeswahlbehörde mitzuteilen. Bei der Bekanntgabe der Zahl der ausgestellten Wahlkarten ist jeweils die Zahl der an im Ausland lebende Wahlberechtigte ausgestellten Wahlkarten getrennt auszuweisen.
+(3) Die Zahl der ausgestellten Wahlkarten ist nach Ablauf der im § 39 Abs. 1 vorgesehenen Frist anhand der aufgrund von Abs. 1 im ZeWaeR gespeicherten Vermerke, gegliedert nach Ländern und Stimmbezirken, zu veröffentlichen. Bei der Bekanntgabe der Zahl der ausgestellten Wahlkarten ist jeweils die Zahl der an im Ausland lebende Wahlberechtigte ausgestellten Wahlkarten getrennt auszuweisen. Die in den Wählerevidenzen der Gemeinden gespeicherten Vermerke sind aus dem ZeWaeR zu löschen, wenn das Ergebnis der Wahl unanfechtbar feststeht.
 (4) Ob und in welcher Weise für Wahlkartenwähler besondere Wahllokale zu bestimmen sind, ist in den §§ 56, 72 und 73 angeordnet. Über die Ausübung der Wahl durch Wahlkartenwähler enthalten die §§ 60, 68, 70 und 82 die näheren Vorschriften.
 
 ## § 41
@@ -448,7 +448,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Ist nach anderen gesetzlichen Bestimmungen der Eintritt von Rechtsfolgen ausgeschlossen, sind die Rechtsfolgen erloschen oder sind dem Verurteilten alle Rechtsfolgen nachgesehen worden, so ist er auch von der Wählbarkeit nicht ausgeschlossen. Wird die bedingte Nachsicht widerrufen, so tritt mit dem Tag der Rechtskraft dieses Beschlusses der Ausschluss von der Wählbarkeit ein.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40191135","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 42","id":"NOR40191136","since":"2018-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **2. Abschnitt**
 **Wahlbewerbung**
@@ -1215,11 +1215,11 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Bei der Wiederholung des Wahlverfahrens sind die Wahlbehörden an die tatsächlichen Feststellungen und an die Rechtsanschauung gebunden, von denen der Verfassungsgerichtshof bei seinem Erkenntnis ausgegangen ist (§ 70 Abs. 4 des Verfassungsgerichtshofgesetzes 1953).
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40136998","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"§ 116","id":"NOR40188352","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Ausschreibung der Wiederholungswahl**
 § 116. (1) Ist das Abstimmungsverfahren einer Nationalratswahl ganz oder teilweise zu wiederholen, so hat die Bundesregierung die Wiederholungswahl unverzüglich durch Verordnung auszuschreiben.
-(2) Die Verordnung hat den Wahltag zu enthalten, der von der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates auf einen Sonntag oder einen gesetzlichen Feiertag festzusetzen ist. Ein Stichtag ist nur dann zu bestimmen, wenn auf Grund der Aufhebung des Wahlverfahrens bei der Wiederholungswahl die Wahlbehörden neu zu bestellen oder die Wählerverzeichnisse neu anzulegen oder aufzulegen sind. Ist dies nicht der Fall, so hat als Stichtag für die Wiederholungswahl der Stichtag der aufgehobenen Wahl zu gelten. In der Verordnung ist auch festzustellen, in welchen Wahlkreisen das Abstimmungsverfahren durchzuführen ist.
+(2) Die Verordnung hat den Wahltag zu enthalten, der von der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates auf einen Sonntag oder einen gesetzlichen Feiertag festzusetzen ist. Ein Stichtag ist nur dann zu bestimmen, wenn auf Grund der Aufhebung des Wahlverfahrens bei der Wiederholungswahl die Wahlbehörden neu zu bestellen oder die Wählerverzeichnisse neu zu erstellen oder aufzulegen sind. Ist dies nicht der Fall, so hat als Stichtag für die Wiederholungswahl der Stichtag der aufgehobenen Wahl zu gelten. In der Verordnung ist auch festzustellen, in welchen Wahlkreisen das Abstimmungsverfahren durchzuführen ist.
 (3) Ist das Abstimmungsverfahren nicht in allen Wahlkreisen zu wiederholen, so können Wahlkartenwähler dennoch im gesamten Bundesgebiet und nach Maßgabe der Bestimmungen des § 60 im Ausland ihr Wahlrecht mittels Wahlkarte ausüben.
 
 ## § 117
@@ -1404,10 +1404,10 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 | 9 G | Wien Nord | die Gemeindebezirke: Floridsdorf, Donaustadt |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40129375","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"Anl. 2","id":"NOR40188356","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
 
 **Anlage 2**
-/Dokumente/Bundesnormen/NOR40129375/image001.jpg
+/Dokumente/Bundesnormen/NOR40188356/hauptdokument.img1is.png
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40188357","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
