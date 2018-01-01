@@ -50,45 +50,44 @@ der Landeshauptmann (§ 24 LMSVG).
 - 4. bei Wasser aus Tankfahrzeugen an der Entnahmestelle am Tankfahrzeug.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40172728","since":"2016-07-01","amended_by":"BGBl. II Nr. 208/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40199467","since":"2018-01-01","amended_by":"BGBl. II Nr. 362/2017"} -->
 
 **Eigenkontrolle**
 § 5. Der Betreiber einer Wasserversorgungsanlage hat
 - 1. die Wasserversorgungsanlage dem Stand der Technik entsprechend zu errichten, in ordnungsgemäßem Zustand zu halten und vorzusorgen, dass eine negative Beeinflussung des Wassers hintangehalten wird;
-- a) zu diesem Zweck ist die Anlage fachgerecht von geschulten Personen zu errichten, zu warten und instand zu halten;
-- b) über Maßnahmen gemäß lit. a sind Aufzeichnungen zu führen, insbesondere über
-  - – Baupläne und Planungsunterlagen,
-  - – Wartungsarbeiten und
-  - – Schulungen der für die Instandhaltung und Wartung eingesetzten Personen oder
-  - – gegebenenfalls Nachweise über die durchgeführten Tätigkeiten einschlägiger Betriebe.
+  - a) zu diesem Zweck ist die Anlage fachgerecht von geschulten Personen zu errichten, zu warten und instand zu halten;
+  - b) über Maßnahmen gemäß lit. a sind Aufzeichnungen zu führen, insbesondere über
+    - – Baupläne und Planungsunterlagen,
+    - – Wartungsarbeiten und
+    - – Schulungen der für die Instandhaltung und Wartung eingesetzten Personen oder
+    - – gegebenenfalls Nachweise über die durchgeführten Tätigkeiten einschlägiger Betriebe.
 Diese Aufzeichnungen sind solange aufzubewahren, dass der Betreiber einer Wasserversorgungsanlage jederzeit die Erfüllung der Aufgaben nach lit. a nachweisen kann. Sie sind jedenfalls fünf Jahre aufzubewahren und jederzeit auf Verlangen der zuständigen Behörde vorzuweisen. Baupläne und Planungsunterlagen sind unbegrenzt aufzubewahren;
-- 2. Untersuchungen des Wassers gemäß dem Untersuchungsumfang und den Untersuchungshäufigkeiten nach Anhang II von der Agentur gemäß § 65 LMSVG, den Untersuchungsanstalten der Länder gemäß § 72 LMSVG oder von einer gemäß § 73 LMSVG hiezu berechtigten Person durchführen zu lassen;
-diese haben
-- – bei der Probenahme auch die Überprüfung der Wasserversorgungsanlage (Lokalaugenschein; einschließlich der Wasserspende mit Fassungszone) vorzunehmen,
-- – Proben zu entnehmen und
-- – die in Anhang III aufgeführten Spezifikationen für die Analysen anzuwenden.
-Andere als die in Anhang III Z 1 genannten Verfahren dürfen angewendet werden, wenn die erzielten Ergebnisse nachweislich mindestens genauso zuverlässig sind, wie die mit den vorgegebenen Verfahren ermittelten Ergebnisse;
+- 2. Untersuchungen und Begutachtungen des Wassers gemäß dem Parameterumfang und den Probenahmehäufigkeiten nach Anhang II von der Agentur gemäß § 65 LMSVG, den Untersuchungsanstalten der Länder gemäß § 72 LMSVG oder von einer gemäß § 73 LMSVG hiezu berechtigten Person durchführen zu lassen; diese haben im Rahmen einer gemäß dem Akkreditierungsgesetz 2012 akkreditierten Konformitätsbewertungsstelle oder im Rahmen einer Konformitätsbewertungsstelle in einem anderen Mitglied- oder Vertragsstaat der EU oder EWR-Staat mit einer dieser gleichzuhaltenden Akkreditierung sicherzustellen, dass
+  - – Proben an den vorgesehenen Probenahmestellen entnommen werden,
+  - – bei der Probenahme auch ein Lokalaugenschein und eine hygienische Beurteilung der Wasserversorgungsanlage (einschließlich der Wasserspende mit Fassungszone, allfälligen Aufbereitungsanlagen und der Wasserspeicherung) vorgenommen wird,
+  - – Analysen durchgeführt und die in Anhang III angeführten Spezifikationen für die Analyse der Parameter eingehalten werden;
 - 3. die Proben
-- – im Falle einer Wasserversorgungsanlage, die ≤ 10 m3 Wasser pro Tag (siehe Anhang II Teil B Anmerkung 1) liefert, an der Stelle oder an den Stellen entnehmen zu lassen, die eine Beurteilung der Qualität des Wassers an den in § 4 genannten Stellen ermöglichen. Werden Desinfektionsverfahren angewandt, sind zur Überprüfung der Wirksamkeit einer Desinfektionsmaßnahme über die in Anhang II Teil B festgelegte Mindestprobenzahl hinaus, weitere Proben entnehmen zu lassen.
-- – im Falle einer Wasserversorgungsanlage, die 10 m3 Wasser pro Tag (siehe Anhang II Teil B Anmerkung 2) liefert, für die Untersuchungen gemäß Z 2 zumindest an den von der zuständigen Behörde gemäß § 7 Z 1 festgelegten Probenahmestellen entnehmen zu lassen;
-Sind aus Gründen der Sicherung der einwandfreien Beschaffenheit des Wassers an weiteren Stellen oder zusätzliche Probenahmen erforderlich, oder besteht Grund zur Annahme, dass Stoffe oder Mikroorganismen, für die keine Parameterwerte festgesetzt wurden, in einer Menge oder Anzahl vorhanden sind, die eine potentielle Gefährdung der menschlichen Gesundheit darstellen, sind entsprechende zusätzliche Proben entnehmen zu lassen oder zusätzliche Untersuchungen durchführen zu lassen;
+  - – im Falle einer Wasserversorgungsanlage, die ≤ 10 m3 Wasser pro Tag (siehe Anhang II Teil A Z 3 Tabelle 1 Anmerkung 1) liefert, an der Stelle oder an den Stellen entnehmen zu lassen, die eine Beurteilung der Qualität des Wassers an den in § 4 genannten Stellen ermöglichen. Werden Desinfektionsverfahren angewandt, sind zur Überprüfung der Wirksamkeit einer Desinfektionsmaßnahme über die in Anhang II Teil A Z 3 Tabelle 1 festgelegte Mindestprobenzahl hinaus weitere Proben entnehmen zu lassen.
+  - – im Falle einer Wasserversorgungsanlage, die 10 m3 Wasser pro Tag liefert, für die Untersuchung und Begutachtung gemäß Z 2 zumindest an den von der zuständigen Behörde gemäß § 7 Z 1 festgelegten Probenahmestellen entnehmen zu lassen.
+Sind aus Gründen der Sicherung der einwandfreien Beschaffenheit des Wassers an weiteren Stellen oder zusätzliche Probenahmen erforderlich oder besteht Grund zur Annahme, dass Stoffe oder Mikroorganismen, für die keine Parameterwerte festgesetzt wurden, in einer Menge oder Anzahl vorhanden sind, die eine potentielle Gefährdung der menschlichen Gesundheit darstellen, sind entsprechende zusätzliche Proben entnehmen zu lassen oder zusätzliche Untersuchungen durchführen zu lassen;
 - 4. sicherzustellen, dass die Ergebnisse aus Befund und Gutachten über die gemäß Anhang II durchgeführten Untersuchungen, nachdem er davon Kenntnis erlangt hat, unverzüglich in das von der zuständigen Behörde dafür zur Verfügung gestellte Datensystem durch die gemäß Z 2 beauftragte Untersuchungsstelle elektronisch übermittelt werden. Befund und Gutachten sind fünf Jahre lang zur Kontrolle aufzubewahren, ausgenommen die Befunde und Gutachten der Vollanalyse, die zehn Jahre aufzubewahren sind. Das Ergebnis des einmalig zu ermittelnden Indikatorparameters für die Radioaktivität ist bis zu einer neuerlichen Untersuchung zu dokumentieren;
 - 5. soweit bei Untersuchungen gemäß den Z 2 und 3 die Nichteinhaltung der mikrobiologischen oder chemischen Anforderungen gemäß Anhang I Teil A und B festgestellt wurde, unverzüglich
-- – Maßnahmen zur Wiederherstellung der einwandfreien Qualität Des abgegebenen Wassers zu ergreifen, um spätestens innerhalb von 30 Tagen den Parameterwerten zu entsprechen;
-- – die Abnehmer über den (die) betreffenden Parameter sowie den
-dazugehörigen Parameterwert gemäß Anhang I Teil A und B zu informieren und auf etwaige Vorsichtsmaßnahmen (zB Nutzungsbeschränkungen für das Wasser oder bestimmte Behandlungsverfahren wie zB bei Nichteinhaltung der mikrobiologischen Anforderungen das Kochen bei Siedetemperatur, die zumindest drei Minuten gehalten werden muss) hinzuweisen. Weiters sind die Abnehmer darauf hinzuweisen, dass diese Informationen allen Verbrauchern (zB durch Aushang im Gebäude) in geeigneter Weise zur Kenntnis zu bringen sind.
-- – die zuständige Behörde zu informieren und ihr alle erforderlichen Informationen zur Verfügung zu stellen;
-- 6. soweit bei Untersuchungen gemäß den Z 2 und 3 die 10-fache Überschreitung eines Indikatorparameters für die Radioaktivität gemäß Anhang I Teil C festgestellt wird, unverzüglich die erforderlichen Abhilfemaßnahmen zu treffen, insbesondere die Abnehmer zu informieren und auf etwaige Vorsichtsmaßnahmen in Bezug auf radioaktive Stoffe hinzuweisen. Die zuständige Behörde ist darüber zu informieren und ihr alle erforderlichen Informationen zur Verfügung zu stellen.
+  - – Maßnahmen zur Wiederherstellung der einwandfreien Qualität Des abgegebenen Wassers zu ergreifen, um spätestens innerhalb von 30 Tagen den Parameterwerten zu entsprechen;
+  - – die Abnehmer über den (die) betreffenden Parameter sowie den dazugehörigen Parameterwert gemäß Anhang I Teil A und B zu informieren und auf etwaige Vorsichtsmaßnahmen (zB Nutzungsbeschränkungen für das Wasser oder bestimmte Behandlungsverfahren wie zB bei Nichteinhaltung der mikrobiologischen Anforderungen das Kochen bei Siedetemperatur, die zumindest drei Minuten gehalten werden muss) hinzuweisen. Weiters sind die Abnehmer darauf hinzuweisen, dass diese Informationen allen Verbrauchern (zB durch Aushang im Gebäude) in geeigneter Weise zur Kenntnis zu bringen sind.
+  - – die zuständige Behörde zu informieren und ihr alle erforderlichen Informationen zur Verfügung zu stellen;
+- 6. soweit bei Untersuchungen gemäß den Z 2 und 3 die 10-fache Überschreitung eines Indikatorparameters für die Radioaktivität gemäß Anhang I Teil C festgestellt wird, unverzüglich die erforderlichen Abhilfemaßnahmen zu treffen, insbesondere die Abnehmer zu informieren und auf etwaige Vorsichtsmaßnahmen in Bezug auf radioaktive Stoffe hinzuweisen. Die zuständige Behörde ist darüber zu informieren und ihr alle erforderlichen Informationen zur Verfügung zu stellen;
+- 7. Änderungen, die einen grundlegenden Einfluss auf die Ergebnisse der mit dem Antrag nach § 7 Z 4 vorgelegten Risikobewertung haben können, unverzüglich der zuständigen Behörde zu melden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40143159","since":"2012-10-31","amended_by":"BGBl. II Nr. 359/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40199468","since":"2018-01-01","amended_by":"BGBl. II Nr. 362/2017"} -->
 
 **Information**
 § 6. (1) Der Betreiber einer Wasserversorgungsanlage hat die Abnehmer über die aktuelle Qualität des Wassers zu informieren. Die Information hat auf Basis der aktuellen Untersuchungsergebnisse gemäß § 5 zu erfolgen.
 (2) Die Abnehmer sind einmal jährlich entweder
 - 1. mit der Wasserrechnung oder
 - 2. über Informationsblätter der Gemeinden (zB Gemeindezeitung) oder
-- 3. auf eine andere geeignete Weise
+- 3. auf elektronische Weise durch Veröffentlichung auf der Internetseite des Infoportals Trinkwasser oder
+- 4. auf eine andere geeignete Weise
 zumindest über die Analysenergebnisse folgender Parameter in der in Klammer angeführten Einheit zu informieren:
   - a) „Nitrat“ (mg NO3/l)
   - b) „Pestizide“ (µg/l) unter Angabe der Stoffe, die quantitativ erfasst wurden; liegt der Gehalt aller untersuchten Pestizide unter der Bestimmungsgrenze, so hat die Angabe „Pestizide im untersuchten Umfang nicht bestimmbar“ zu erfolgen.
@@ -103,34 +102,28 @@ Wenn auf Grund der Anforderungen gemäß Anhang II keine Untersuchung auf Pestiz
 (6) Die Information über weitere Parameter erfolgt auf schriftliche Anfrage des Verbrauchers gemäß Abs. 1. Die Bekanntgabe erfolgt durch schriftliche Information.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40143160","since":"2012-10-31","amended_by":"BGBl. II Nr. 359/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40199469","since":"2018-01-01","amended_by":"BGBl. II Nr. 362/2017"} -->
 
 **Überwachung**
 § 7. Die zuständige Behörde
-- 1. hat die Probenahmestellen für jede Wasserversorgungsanlage, die 10 m3 Wasser pro Tag liefert (siehe Anhang II Teil B Anmerkung 1), nach Anhörung des Betreibers der Wasserversorgungsanlage festzulegen. Dabei sind auch solche Probenahmestellen aus dem Verteilungsnetz festzulegen, die einen Rückschluss auf die Wasserbeschaffenheit beim Verbraucher zulassen. Werden Desinfektionsverfahren angewandt, sind zur Überprüfung der Wirksamkeit von Desinfektionsmaßnahmen und zur Sicherung der einwandfreien Beschaffenheit Probenahmestellen auf verschiedenen Stufen der Wasserversorgungsanlage festzulegen;
-- 2. kann bei ihrer Überwachungstätigkeit Untersuchungen folgender Parameter durch hierfür besonders geschulte Organe selbst durchführen:
-- a) Aussehen,
-- b) Geruch,
-- c) Geschmack,
-- d) Temperatur,
-- e) pH-Wert,
-- f) Leitfähigkeit,
-- g) Nitrit,
-- h) Messungen im Zusammenhang mit Desinfektionsmaßnahmen (zB Chlor, Chlordioxid, Ozon, UV-Durchlässigkeit);
-- 3. kann für einen von ihr festzulegenden Zeitraum feststellen, dass das Vorhandensein eines Parameters gemäß Anhang I in einer bestimmten Wasserversorgung nicht in Konzentrationen zu erwarten ist, die die Einhaltung des entsprechenden Parameterwertes gefährden könnte. Dementsprechend kann der Untersuchungsumfang auf Antrag des Betreibers der Wasserversorgungsanlage um diese(n) Parameter reduziert werden. Für die Festlegung des Untersuchungsumfanges für Pestizide (siehe Anhang I Teil B Anmerkung 6) gilt Folgendes:
-- a) Bei der Festlegung des Untersuchungsumfanges sind
-- – die Nutzungen der Flächen im Wassereinzugsgebiet,
-- – mögliche Anwendungen von Pestiziden in der Vergangenheit, die noch Auswirkungen auf die gegenwärtige Wasserqualität haben könnten,
-- – die örtliche Situation der Wasserspende sowie
-- – alle weiteren Informationen, die einen Hinweis auf den Eintrag oder auf das Vorhandensein von Pestiziden geben, zu berücksichtigen.
-- b) Bei der Festlegung des Untersuchungsumfanges
-- – kann die Liste gemäß Anhang I Teil B Anmerkung 6 um jene Pestizide reduziert werden, deren Auftreten bei der konkreten Wasserversorgungsanlage nicht anzunehmen ist,
-- – hat die Liste gemäß Anhang I Teil B Anmerkung 6 um jene Pestizide erweitert zu werden, deren Auftreten bei der konkreten Wasserversorgungsanlage anzunehmen ist.
-- 4. kann den Untersuchungsumfang und die Untersuchungshäufigkeit gemäß Anhang II für eine Wasserversorgungsanlage erforderlichenfalls erhöhen oder gegebenenfalls einzelne Parameter zusätzlich vorschreiben, um die Erhaltung oder Wiederherstellung der einwandfreien Wasserqualität zu überwachen;
-(Anm.:Z 5 aufgehoben durch BGBl. II Nr. 254/2006)
+  - 1. hat die Probenahmestellen für jede Wasserversorgungsanlage, die 10 m3 Wasser pro Tag liefert (siehe Anhang II Teil A Z 3 Tabelle 1 Anmerkung 1), nach Anhörung des Betreibers der Wasserversorgungsanlage festzulegen. Dabei sind auch solche Probenahmestellen aus dem Verteilungsnetz festzulegen, die einen Rückschluss auf die Wasserbeschaffenheit beim Verbraucher zulassen. Zur Sicherung der einwandfreien Beschaffenheit des Wassers werden Probenahmestellen auf verschiedenen Stufen der Wasserversorgungsanlage festgelegt. Werden Desinfektionsverfahren angewandt, sind zur Überprüfung der Wirksamkeit von Desinfektionsmaßnahmen Probenahmestellen vor und nach der Anlage einzubeziehen;
+  - 2. kann bei ihrer Überwachungstätigkeit Untersuchungen folgender Parameter durch hiefür besonders geschulte Organe selbst durchführen:
+    - a) Aussehen,
+    - b) Geruch,
+    - c) Geschmack,
+    - d) Temperatur,
+    - e) pH-Wert,
+    - f) Leitfähigkeit,
+    - g) Nitrit,
+    - h) Messungen im Zusammenhang mit Desinfektionsmaßnahmen (zB Chlor, Chlordioxid, Ozon, UV-Durchlässigkeit);
+  - 3. kann vom Betreiber einer Wasserversorgungsanlage eingerichtete kontinuierliche Messverfahren zur Überwachung einzelner Parameter des Anhangs I zulassen;
+  - 4. kann auf Antrag des Betreibers einer Wasserversorgungsanlage die Verkürzung der Parameterliste gemäß Anhang II Teil A Z 2 oder die Verringerung der Probenahmehäufigkeiten gemäß Anhang II Teil A Z 3 auf Basis der Ergebnisse einer vom Betreiber vorgelegten Risikobewertung genehmigen, wenn die Bedingungen gemäß Anhang II Teil B Z 4 erfüllt sind. Die Genehmigung erfolgt auf Basis einer Risikobewertung gemäß Anhang II Teil B, die vom Betreiber mit einer Zusammenfassung der Ergebnisse vorzulegen ist, und kann für maximal zehn Jahre erteilt werden. Im Falle einer Verlängerung ist mit dem Antrag das Ergebnis einer aktuellen Überprüfung der Risikobewertung vorzulegen;
+  - 5. kann bei der Festlegung der zu überwachenden Pestizide unter Berücksichtigung der in Anhang II Teil B Z 4 lit. h genannten Kriterien die Liste gemäß Anhang I Teil B Anmerkung 6 um jene Pestizide reduzieren, deren Auftreten bei der konkreten Wasserversorgungsanlage nicht anzunehmen ist, oder hat bei der Festlegung der zu überwachenden Pestizide die Liste gemäß Anhang I Teil B Anmerkung 6 um jene Pestizide zu erweitern, deren Auftreten bei der konkreten Wasserversorgungsanlage anzunehmen ist. Die von der zuständigen Behörde festgelegten und vom Betreiber der Wasserversorgungsanlage zu überwachenden Pestizide sind mindestens alle zehn Jahre zu überprüfen;
+  - 6. kann die Parameterliste oder die Probenahmehäufigkeit gemäß Anhang II für eine Wasserversorgungsanlage erweitern bzw. erhöhen, wenn es die Überwachung der Einhaltung der einwandfreien Wasserqualität erfordert;
+  - 7. kann Wasserversorgungsanlagen, die ≤ 10 m³ Wasser pro Tag abgeben und nicht öffentliche Einrichtungen, wie Kindergärten, Schulen oder Krankenhäuser, versorgen, auf Antrag von der Untersuchungspflicht gemäß Anhang II ausnehmen, wenn sie in ihrer Beurteilung zu dem Schluss kommt, dass der Schutz der menschlichen Gesundheit vor nachteiligen Einflüssen gewährleistet ist. Die Möglichkeit eine solche Ausnahme zu beantragen besteht auch für Lebensmittelbetriebe, die der Herstellung von Hartkäse innerhalb eines saisonal eingeschränkten Zeitraumes dienen. Ausnahmen, welche von der zuständigen Behörde gewährt wurden, sind in Abständen von fünf Jahren einer Prüfung zu unterziehen und allenfalls neu zu entscheiden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40087767","since":"2007-06-13","amended_by":"BGBl. II Nr. 121/2007"} -->
+<!-- {"label":"§ 8","id":"NOR40199470","since":"2018-01-01","amended_by":"BGBl. II Nr. 362/2017"} -->
 
 **Ausnahmen**
 § 8. (1) Gelangt die zuständige Behörde auf Grund von Messergebnissen zu der Auffassung, dass die Parameterwerte des Anhanges I Teil B in einer bestimmten Wasserversorgungsanlage nicht entsprechen, so kann sie über Antrag des durch diese Belastung betroffenen Betreibers der Wasserversorgungsanlage die Anwendung dieser Parameterwerte befristet aussetzen, sofern die ortsübliche Wasserversorgung nicht auf andere zumutbare Weise sichergestellt werden kann. Mit dem Antrag sind vom Betreiber der Wasserversorgungsanlage alle zur Verfügung stehenden Informationen gemäß Abs. 5 vorzulegen.
@@ -148,8 +141,8 @@ Wenn auf Grund der Anforderungen gemäß Anhang II keine Untersuchung auf Pestiz
 - 8. Zusammenfassung der Maßnahmen, die zur Einhaltung der Parameterwerte ergriffen werden, mit einem Zeitplan für die Arbeiten, einer Vorausschätzung der Kosten und Bestimmungen zur Überprüfung der Maßnahmen;
 - 9. erforderliche Dauer der Abweichung.
 (6) Betrifft ein Bescheid gemäß Abs. 1
-- 1. eine Wasserversorgungsanlage, die 1 000 m3 Wasser pro Tag (siehe Anhang II Teil B Anmerkung 2) liefert, sind die in Abs. 5 genannten Informationen von der zuständigen Behörde unverzüglich an das Bundesministerium für Gesundheit, Familie und Jugend weiterzuleiten;
-- 2. eine Wasserversorgungsanlage, die ≤ 1 000 m3 Wasser pro Tag (siehe Anhang II Teil B Anmerkung 2) liefert, sind die in Abs. 5 genannten Informationen zumindest für die Dauer der im Bescheid vorgesehenen Frist von der zuständigen Behörde aufzubewahren und auf Anfrage an das Bundesministerium für Gesundheit, Familie und Jugend weiterzuleiten.
+- 1. eine Wasserversorgungsanlage, die 1 000 m3 Wasser pro Tag liefert, sind die in Abs. 5 genannten Informationen von der zuständigen Behörde unverzüglich an das Bundesministerium für Gesundheit, Familie und Jugend weiterzuleiten;
+- 2. eine Wasserversorgungsanlage, die ≤ 1 000 m3 Wasser pro Tag liefert, sind die in Abs. 5 genannten Informationen zumindest für die Dauer der im Bescheid vorgesehenen Frist von der zuständigen Behörde aufzubewahren und auf Anfrage an das Bundesministerium für Gesundheit, Familie und Jugend weiterzuleiten.
 (7) Vor Ablauf der Frist des Bescheides gemäß Abs. 1 überprüft die zuständige Behörde, ob entsprechende Fortschritte insbesondere in Hinblick auf die von der Wasserrechtsbehörde getroffenen oder sonstigen Maßnahmen erzielt worden sind.
 (8) Gelangt die zuständige Behörde auf Grund der Überprüfung gemäß Abs. 7 zu der Auffassung, dass die Parameterwerte des Anhanges I Teil B bei diesem Wasser nicht eingehalten werden können, jedoch innerhalb einer Frist von drei Jahren zu erwarten ist, dass die Parameterwerte insbesondere im Hinblick auf die von der Wasserrechtsbehörde getroffenen Maßnahmen oder sonstige Maßnahmen eingehalten werden können, so kann sie über Antrag des durch diese Belastung betroffenen Betreibers einer Wasserversorgungsanlage die Anwendung dieser Parameterwerte ein zweites Mal gemäß den in den Abs. 2 bis 5 genannten Voraussetzungen aussetzen, sofern die ortsübliche Wasserversorgung nicht auf andere zumutbare Weise sichergestellt werden kann. Mit dem Antrag sind vom Betreiber einer Wasserversorgungsanlage alle zur Verfügung stehenden Informationen gemäß Abs. 5 vorzulegen.
 (9) Die in Abs. 5 genannten Informationen sind betreffend Bescheide gemäß Abs. 8 von der zuständigen Behörde unverzüglich an das Bundesministerium für Gesundheit, Familie und Jugend weiterzuleiten.
@@ -177,12 +170,12 @@ außer Kraft.
 (5) § 5 Z 2, 3, 6 und 7, § 6 Abs. 2 Z 3 und 4, § 7, § 8 Abs. 6, § 11, Anhang I Teil B Anmerkung 1 und Teil C sowie Anhang II in der Fassung der Verordnung BGBl. II Nr. 362/2017 treten mit 1. Jänner 2018 in Kraft. Bestehende Ausnahmen gemäß § 7 Z 3 sowie gemäß Anhang II Teil B Anmerkung 2 der Verordnung in der bisher geltenden Fassung, bleiben bis zum Ablauf der Befristung, längstens jedoch fünf Jahre ab dem Inkrafttreten der Verordnung BGBl. II Nr. 362/2017, in Geltung.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40172724","since":"2015-08-01","amended_by":"BGBl. II Nr. 208/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40199471","since":"2018-01-01","amended_by":"BGBl. II Nr. 362/2017"} -->
 
-§ 11. Durch diese Verordnung werden die Richtlinie 98/83/EG, ABl. Nr. L 330 vom 5. Dezember 1998, und die Richtlinie 2013/51/Euratom, ABl. Nr. L 296 vom 7. November 2013, in österreichisches Recht umgesetzt.
+§ 11. Durch diese Verordnung werden die Richtlinie 98/83/EG, ABl. Nr. L 330 vom 5. Dezember 1998, in der Fassung der Richtlinie (EU) 2015/1787, ABl. Nr. L 260 vom 7. Oktober 2015, und die Richtlinie 2013/51/Euratom, ABl. Nr. L 296 vom 7. November 2013, in österreichisches Recht umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40172725","since":"2015-08-01","amended_by":"BGBl. II Nr. 208/2015"} -->
+<!-- {"label":"Anl. 1","id":"NOR40199472","since":"2018-01-01","amended_by":"BGBl. II Nr. 362/2017"} -->
 
 **Anhang I**
 **Parameter und Parameterwerte**
@@ -192,12 +185,10 @@ Für nicht desinfiziertes Wasser:
 | Parameter | Wert | Einheit |
 | Escherichia coli | 0 | Anzahl/100 ml |
 | Enterokokken | 0 | Anzahl/100 ml |
-| Pseudomonas aeruginosa | 0 | Anzahl/100 ml |
 Für desinfiziertes Wasser, unmittelbar nach Abschluss der Desinfektion (Die Probenahme erfolgt unmittelbar nach Abschluss der Desinfektionsmaßnahme. Diese Untersuchung dient zur Überprüfung der Wirksamkeit der Desinfektionsmaßnahme.):
 | Parameter | Wert | Einheit |
 | Escherichia coli | 0 | Anzahl/250 ml |
 | Enterokokken | 0 | Anzahl/250 ml |
-| Pseudomonas aeruginosa | 0 | Anzahl/250 ml |
 Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wird, gilt am Punkt der Abfüllung Folgendes:
 | Parameter | Wert | Einheit |
 | KBE 22 (koloniebildende Einheiten bei 22 °C Bebrütungstemperatur) | 100 | Anzahl/ml |
@@ -235,7 +226,7 @@ Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wi
 | Trihalomethane insgesamt | 30 | µg/l | Summe der Konzentrationen der spezifizierten Verbindungen; Anm. 10 |
 | Uran | 15 | µg/l |
 | Vinylchlorid | 0,50 | µg/l | Anm. 1 |
-| Anmerkung 1: | Der Parameter bezieht sich auf die Restmonomerkonzentration im Wasser, berechnet aus den Spezifikationen der maximalen Freisetzung aus dem entsprechenden Polymer in Berührung mit dem Wasser. |
+| Anmerkung 1: | Der Parameter bezieht sich auf die Restmonomerkonzentration im Wasser, berechnet aus den Spezifikationen der maximalen Freisetzung aus dem entsprechenden Polymer in Berührung mit dem Wasser. Der Nachweis der Einhaltung des Grenzwertes kann auch durch die Analyse des Trinkwassers erbracht werden. |
 | Anmerkung 2: | Im Fall von Wasser gemäß § 4 Z 1, 3 und 4 ist der Wert spätestens am 1. Dezember 2008 einzuhalten. Der Parameterwert für Bromat beträgt für den Zeitraum zwischen 1. Dezember 2003 und 1. Dezember 2008 25 µg/l. |
 | Anmerkung 3: | Der Wert gilt für eine Probe von Wasser für den menschlichen Gebrauch, die mit einem geeigneten Probenahmeverfahren an der Wasserentnahmestelle in der Weise entnommen wird, dass sich eine für die durchschnittliche wöchentliche Wasseraufnahme durch Verbraucher repräsentative Probe ergibt. |
 | Anmerkung 4: | Im Fall von Wasser gemäß § 4 Z 1 und 3 ist der Wert spätestens ab 1. Dezember 2013 einzuhalten. Der Parameterwert für Blei beträgt bis 1. Dezember 2003 50 µg/l und für den Zeitraum zwischen 1. Dezember 2003 und 1. Dezember 2013 25 µg/l. |
@@ -342,12 +333,14 @@ Für nicht desinfiziertes Wasser:
 | KBE 37 (koloniebildende Einheiten bei 37 °C Bebrütungstemperatur) | 20 | Anzahl/ml |
 | coliforme Bakterien | 0 | Anzahl/100 ml |
 | Clostridium perfringens (einschließlich Sporen) (Anmerkung 1) | 0 | Anzahl/100 ml |
+| Pseudomonas aeruginosa | 0 | Anzahl/100 ml |
 Für desinfiziertes Wasser, unmittelbar nach Abschluss der Desinfektion (Die Probenahme erfolgt unmittelbar nach Abschluss der Desinfektionsmaßnahme. Diese Untersuchung dient zur Überprüfung der Wirksamkeit der Desinfektionsmaßnahme.):
 | Indikatorparameter | Wert | Einheit |
 | KBE 22 (koloniebildende Einheiten bei 22 °C Bebrütungstemperatur) | 10 | Anzahl/ml |
 | KBE 37 (koloniebildende Einheiten bei 37 °C Bebrütungstemperatur) | 10 | Anzahl/ml |
 | coliforme Bakterien | 0 | Anzahl/250 ml |
 | Clostridium perfringens (einschließlich Sporen) | 0 | Anzahl/250 ml |
+| Pseudomonas aeruginosa | 0 | Anzahl/250 ml |
 Für Wasser, das in Flaschen oder sonstigen Behältnissen in Verkehr gebracht wird, gilt am Punkt der Abfüllung Folgendes:
 | Indikatorparameter | Wert | Einheit |
 | coliforme Bakterien | 0 | Anzahl/250 ml |
@@ -361,13 +354,16 @@ Radioaktivität (Indikatorparameter)
 *) alle Radon-Zerfallsprodukte außer Blei-210 und Polonium-210.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40172726","since":"2015-08-01","amended_by":"BGBl. II Nr. 208/2015"} -->
+<!-- {"label":"Anl. 2","id":"NOR40199473","since":"2018-01-01","amended_by":"BGBl. II Nr. 362/2017"} -->
 
 **Anhang II**
 **Überwachung**
 **Teil A**
-Zu analysierende Parameter
-**1. Routinemäßige Kontrollen**
+**Parameterumfang und Häufigkeiten**
+1. Allgemeiner Rahmen
+Bei der Wahl der geeigneten Parameter für die Überwachung müssen die lokalen Gegebenheiten für jedes Wasserverteilungssystem berücksichtigt werden.
+2. Liste der Parameter
+2.1. Routinemäßige Kontrollen
 KBE 22
 KBE 37
 Escherichia coli
@@ -381,33 +377,34 @@ Trübung
 Geschmack
 Temperatur
 Leitfähigkeit
-Ammonium
+Ammonium (Anmerkung 3)
 Nitrit (Anmerkung 3)
 Wasserstoffionenkonzentration (pH-Wert)
 Aluminium (Anmerkung 4)
 Eisen (Anmerkung 5)
-Je nach Art des eingesetzten Desinfektionsverfahrens:
+Bei desinfiziertem Wasser (je nach Art des eingesetzten Desinfektionsverfahrens):
 Chlorung:
 – Konzentration an Chlorverbindungen
 Ozonung:
 – Konzentration an Ozon
 UV-Bestrahlung:
 – UV-Durchlässigkeit des Wassers (253,7 nm; 100 mm Schichtdicke)
-– Durchfluss des Wassers
+– Durchfluss des Wassers, Ablesung am Durchflussmessgerät
 – Referenzbestrahlungsstärke (W/m2), Ablesung an der Anzeige des Anlagenradiometers (Sensor)
-**2. Umfassende Kontrollen (Volluntersuchung)**
+Es werden auch sonstige Parameter gemäß § 3 Abs. 1 Z 1 berücksichtigt, die für die Überwachung als relevant ausgewiesen sind und erforderlichenfalls durch eine Risikobewertung gemäß Teil B ermittelt werden.
+2.2. Umfassende Kontrollen (Volluntersuchung)
 Alle Parameter des Anhangs I
-Je nach Art des eingesetzten Desinfektionsverfahrens:
+Bei desinfiziertem Wasser (je nach Art des eingesetzten Desinfektionsverfahrens):
 Chlorung:
 – Konzentration an Chlorverbindungen
 Ozonung:
 – Konzentration an Ozon
 UV-Bestrahlung:
 – UV-Durchlässigkeit des Wassers (253,7 nm; 100 mm Schichtdicke)
-– Durchfluss des Wassers
+– Durchfluss des Wassers, Ablesung am Durchflussmessgerät
 – Referenzbestrahlungsstärke (W/m2), Ablesung an der Anzeige des Anlagenradiometers (Sensor)
 Weiters werden solche Parameter bestimmt, welche die Berechnung der Ionenbilanz und die Charakterisierung des Wassers ermöglichen (Gesamthärte °dH, Carbonathärte °dH (Säurekapazität bis pH 4,3), Kalzium, Kalium, Magnesium).
-**3. Kontrollen für kleine Wasserversorgungsanlagen (Abgabe von ≤ 100 m3 Wasser pro Tag bzw. Versorgung von ≤ 500 Personen) (Mindestuntersuchung)**
+2.3. Kontrollen für kleine Wasserversorgungsanlagen (Abgabe von ≤ 100 m3 Wasser pro Tag bzw. Versorgung von ≤ 500 Personen) (Mindestuntersuchung)
 KBE 22
 KBE 37
 Escherichia coli
@@ -433,48 +430,74 @@ Sulfat
 Eisen
 Mangan
 Aluminium (Anmerkung 4)
-Je nach Art des eingesetzten Desinfektionsverfahrens:
+Bei desinfiziertem Wasser (je nach Art des eingesetzten Desinfektionsverfahrens):
 Chlorung:
 – Konzentration an Chlorverbindungen
 Ozonung:
 – Konzentration an Ozon
 UV-Bestrahlung:
 – UV-Durchlässigkeit des Wassers (253,7 nm; 100 mm Schichtdicke)
-– Durchfluss des Wassers
+– Durchfluss des Wassers, Ablesung am Durchflussmessgerät
 – Referenzbestrahlungsstärke (W/m2), Ablesung an der Anzeige des Anlagenradiometers (Sensor)
-Zusätzlich werden jene Parameter aufgenommen, deren regelmäßige Untersuchung erforderlich ist, um eine mögliche Nichteinhaltung eines Parameterwertes rechtzeitig zu erkennen. Insbesondere werden solche Parameter einbezogen, die nachteiligen Einfluss auf die Beschaffenheit des dem Verbraucher gelieferten Wassers haben können. Weiters werden solche Parameter bestimmt, welche die Berechnung der Ionenbilanz und die Charakterisierung des Wassers ermöglichen (Gesamthärte °dH, Carbonathärte °dH (Säurekapazität bis pH 4,3), Kalzium, Kalium, Magnesium, Natrium). Die Probenahme erfolgt an ausgewählten – in § 5 Z 3 festgelegten – Probenahmestellen und in solchen Zeitabständen, die erforderlich sind, um die Erhaltung oder Wiederherstellung der einwandfreien Wasserqualität zu überwachen.
+Zusätzlich werden jene Parameter aufgenommen, deren regelmäßige Untersuchung erforderlich ist, um eine mögliche Nichteinhaltung eines Parameterwertes rechtzeitig zu erkennen. Insbesondere werden solche Parameter einbezogen, die nachteiligen Einfluss auf die Beschaffenheit des dem Verbraucher gelieferten Wassers haben können.
+Weiters werden solche Parameter bestimmt, welche die Berechnung der Ionenbilanz und die Charakterisierung des Wassers ermöglichen (Gesamthärte °dH, Carbonathärte °dH (Säurekapazität bis pH 4,3), Kalzium, Kalium, Magnesium, Natrium). Die Probenahme erfolgt an ausgewählten, in § 5 Z 3 festgelegten Probenahmestellen und in solchen Zeitabständen, die erforderlich sind, um die Erhaltung oder Wiederherstellung der einwandfreien Wasserqualität zu überwachen.
 Anmerkung 1: Dieser Parameter muss nur bei Wässern, die in Flaschen oder anderen Behältnissen in Verkehr gebracht werden (am Punkt der Abfüllung) und bei Wässern, welche chemischtechnisch (zB Ionenaustausch, Aktivkohlefilter) aufbereitet wurden, untersucht werden. Weiters ist dieser Parameter im Rahmen der Wirksamkeitskontrolle von Desinfektionsverfahren bei Proben vor und unmittelbar nach Abschluss der Desinfektion zu untersuchen.
 Anmerkung 2: Dieser Parameter braucht nur bestimmt zu werden, wenn das Wasser von Oberflächenwasser stammt oder von Oberflächenwasser beeinflusst wird. Weiters ist dieser Parameter im Rahmen der Wirksamkeitskontrolle von Desinfektionsverfahren bei Proben vor und unmittelbar nach Abschluss der Desinfektion zu untersuchen.
 Anmerkung 3: Nur erforderlich, wenn Chloraminierung als Desinfektionsmethode verwendet wird.
 Anmerkung 4: Bei Verwendung von Aluminiumverbindungen in der Wasseraufbereitung.
 Anmerkung 5: Bei Verwendung von Eisenverbindungen in der Wasseraufbereitung.
-**Teil B**
-Untersuchungshäufigkeit
-**1. Mindesthäufigkeit der Probenahmen und Analysen bei Wasser, das aus einem Verteilungsnetz oder einem Tankfahrzeug bereitgestellt oder in einem Lebensmittelbetrieb verwendet wird.**
+3. Probenahmehäufigkeit
+**Tabelle 1**
+**Mindesthäufigkeit der Probenahme und Analyse für die Überwachung der Einhaltung bei Wasser, das aus einem Verteilungsnetz oder einem Tankfahrzeug bereitgestellt oder in einem Lebensmittelbetrieb verwendet wird.**
 Bei der Probenahme und der Beurteilung der Probe sind die verschiedenen Stufen der Wasserversorgungsanlage (zB Aufbereitung) zu berücksichtigen. Die Anzahl der Proben ist im Hinblick auf Zeit und Ort gleichmäßig zu verteilen.
 | Menge des abgegebenen Wassers in m3 pro Tag (Anmerkung 1) | Routinemäßige Kontrollen Anzahl der Proben pro Jahr (Anmerkung 2) | Umfassende Kontrollen (Volluntersuchung) Anzahl der Proben pro Jahr |
-| ≤ 10 | – | 1 (Anmerkung 3, 4 und 6) |
-| 10 bis ≤ 100 | 1 | 1 (Anmerkung 4) |
-| 100 bis ≤ 1 000 | 4 | 1 (Anmerkung 5) |
-| 1 000 bis ≤ 10 000 | 4 + 3 pro 1 000 m3 pro Tag und Teile davon bezogen auf die Gesamtmenge | 1 + 1 pro 3 300 m3 pro Tag und Teile davon bezogen auf die Gesamtmenge (Anmerkung 5) |
-| 10 000 bis ≤ 100 000 | 3 + 1 pro 10 000 m3 pro Tag und Teile davon bezogen auf die Gesamtmenge (Anmerkung 5) |
-| 100 000 | 10 + 1 pro 25 000 m3 pro Tag und Teile davon bezogen auf die Gesamtmenge (Anmerkung 5) |
+| ≤ 10 | – | 1 (Anmerkung 3, 4 und 7) |
+| 10 bis ≤ 100 | 1 | 1 (Anmerkung 5 und 6) |
+| 100 bis ≤ 1 000 | 4 | 1 (Anmerkung 6) |
+| 1 000 bis ≤ 10 000 | 4 + 3 pro 1 000 m3 pro Tag und Teile davon bezogen auf die Gesamtmenge | 1 + 1 pro 4 500 m3 pro Tag und Teile davon bezogen auf die Gesamtmenge (Anmerkung 6) |
+| 10 000 bis ≤ 100 000 | 3 + 1 pro 10 000 m3 pro Tag und Teile davon bezogen auf die Gesamtmenge (Anmerkung 6) |
+| 100 000 | 12 + 1 pro 25 000 m3 pro Tag und Teile davon bezogen auf die Gesamtmenge (Anmerkung 6) |
 Die erforderliche Probenanzahl ist bei Vorliegen mehrerer Wasserspender bzw. mehrerer Objekte der Wasserversorgungsanlage (zB Aufbereitungs- und Desinfektionsanlagen, Behälter, Versorgungsnetz) entsprechend zu erweitern.
-Bei einer Überschreitung einer Nitratkonzentration von 25 mg/l und wenn ein Anstieg zu befürchten ist, hat eine zumindest vierteljährige Untersuchung des Wassers auf Nitrat zu erfolgen, wenn nicht gemäß obiger Tabelle eine häufigere Untersuchung vorgeschrieben ist.
-Anmerkung 1: Die Mengen werden als Mittelwerte über ein Jahr hinweg berechnet. An Stelle der Menge des abgegebenen Wassers kann zur Bestimmung der Mindesthäufigkeit auch die Einwohnerzahl eines Versorgungsgebietes herangezogen werden, wobei ein täglicher Pro-Kopf-Verbrauch von 200 l zur Umrechnung angesetzt wird.
-Anmerkung 2: Die Anzahl der Proben in der Tabelle kann für die verschiedenen Parameter in Anhang I – ausgenommen Wasserversorgungsanlagen, die ≤ 100 m3 Wasser pro Tag abgeben – von der zuständigen Behörde verringert werden, wenn
-– die Werte der in einem Zeitraum von mindestens zwei aufeinander folgenden Jahren durchgeführten Probenahmen konstant und erheblich besser als die in Anhang I angeführten Parameterwerte sind und – sich voraussichtlich kein Faktor negativ auf die Wasserqualität auswirken wird.
-Die Mindesthäufigkeit darf nicht weniger als 50% der in der Tabelle genannten Anzahl der Proben betragen.
+Bei einer Überschreitung einer Nitratkonzentration von 25 mg/l und wenn ein Anstieg zu befürchten ist, hat eine zumindest vierteljährliche Untersuchung des Wassers auf Nitrat zu erfolgen, wenn nicht gemäß obiger Tabelle eine häufigere Untersuchung vorgeschrieben ist.
+Anmerkung 1: Die Mengen werden als Mittelwerte über ein Kalenderjahr hinweg berechnet. An Stelle der Menge des abgegebenen Wassers kann zur Bestimmung der Mindesthäufigkeit auch die Einwohnerzahl eines Versorgungsgebietes herangezogen und ein täglicher Pro-Kopf-Wasserverbrauch von 200 l angesetzt werden.
+Anmerkung 2: Die angegebene Häufigkeit wird wie folgt errechnet: zB 4 300 m3 pro Tag = 16 Proben (vier für die ersten 1 000 m3 pro Tag + 12 für die zusätzlichen 3 300 m3 pro Tag).
 Anmerkung 3: Für nicht desinfiziertes Wasser, das nicht von Oberflächenwasser stammt oder von Oberflächenwasser beeinflusst wird und entsprechend den Bestimmungen des § 3 Abs. 2 dieser Verordnung ausschließlich zur Reinigung oder im Zuge von Desinfektionsverfahren (zB Nachspülung) verwendet wird, gilt ein auf die mikrobiologischen Parameter des Anhangs II Teil A reduzierter Untersuchungsumfang.
-Anmerkung 4: Es gilt der Untersuchungsumfang gemäß Teil A Z 3. Bei Neuerschließung sind vom Betreiber zusätzlich jene Parameter einzubeziehen, die nachteiligen Einfluss auf die Beschaffenheit des Wassers haben können.
-Anmerkung 5: Die Indikatorparameter für die Radioaktivität sind nur einmalig zu ermitteln. Bei Änderungen an der Wasserversorgungsanlage, die eine relevante Erhöhung der Radioaktivität bewirken können (jedenfalls bei Neuerschließungen von Wasserspendern), ist eine neuerliche Untersuchung durchzuführen. Im Fall einer Überschreitung von Indikatorparameterwerten kann die zuständige Behörde im Einzelfall weitere Untersuchungen auf Radioaktivität vorschreiben.
-Anmerkung 6: Wird weniger als 10 m³ Wasser pro Tag aus einer Wasserversorgungsanlage gemäß den Bestimmungen des § 3 Abs. 2 entnommen und wird aufgrund einer Untersuchung gemäß § 5 Z 2 festgestellt, dass das Wasser den Anforderungen dieser Verordnung entspricht, gilt ein Untersuchungsintervall von drei Jahren.
-**2. Mindesthäufigkeit der Probenahmen und Analysen bei Wasser, das dazu bestimmt ist, in Flaschen oder anderen Behältnissen in Verkehr gebracht zu werden, am Punkt der Abfüllung.**
+Anmerkung 4: Es gilt der Untersuchungsumfang gemäß Teil A Z 2.3. Bei Neuerschließung sind vom Betreiber zusätzlich jene Parameter einzubeziehen, die nachteiligen Einfluss auf die Beschaffenheit des Wassers haben können.
+Anmerkung 5: Es gilt der Untersuchungsumfang gemäß Teil A Z 2.3. Alle zehn Jahre sowie bei Neuerschließungen von Wasserspendern und bei Änderungen an der Wasserversorgungsanlage – sofern ein nachteiliger Einfluss auf die Beschaffenheit des Wassers zu erwarten ist – gilt der Untersuchungsumfang gemäß Teil A Z 2.2.
+Anmerkung 6: Die Indikatorparameter für die Radioaktivität sind nur einmalig zu ermitteln. Bei Änderungen an der Wasserversorgungsanlage, die eine relevante Erhöhung der Radioaktivität bewirken können (jedenfalls bei Neuerschließungen von Wasserspendern), ist eine neuerliche Untersuchung durchzuführen. Im Fall einer Überschreitung von Indikatorparameterwerten kann die zuständige Behörde im Einzelfall weitere Untersuchungen auf Radioaktivität vorschreiben.
+Anmerkung 7: Wird ≤ 10 m³ Wasser pro Tag aus einer Wasserversorgungsanlage gemäß den Bestimmungen des § 3 Abs. 2 entnommen und wird aufgrund einer Untersuchung und Begutachtung gemäß § 5 Z 2 festgestellt, dass das Wasser den Anforderungen dieser Verordnung entspricht, gilt ein Untersuchungsintervall von drei Jahren.
+**Tabelle 2**
+**Mindesthäufigkeit der Probenahmen und Analysen bei Wasser, das dazu bestimmt ist, in Flaschen oder anderen Behältnissen in Verkehr gebracht zu werden, am Punkt der Abfüllung.**
 | Menge des pro Tag produzierten Wassers in m3 (Anmerkung 1) | Routinemäßige Kontrollen Anzahl der Proben pro Jahr | Umfassende Kontrollen (Volluntersuchung) Anzahl der Proben pro Jahr |
 | ≤ 10 | 1 | 1 |
 | 10 bis ≤ 60 | 12 | 1 |
 | 60 | 1 pro 5 m3 und Teile davon bezogen auf die Gesamtmenge | 1 pro 100 m3 und Teile davon bezogen auf die Gesamtmenge |
-Anmerkung 1: Für die Berechnung der Mengen werden Durchschnittswerte – ermittelt über ein Kalenderjahr – zugrunde gelegt.
+Anmerkung: Für die Berechnung der Mengen werden Durchschnittswerte – ermittelt über ein Kalenderjahr – zugrunde gelegt.
+**Teil B**
+**Risikobewertung**
+1. Von den Parametern und Probenahmehäufigkeiten gemäß Teil A kann abgewichen werden, wenn eine Risikobewertung durchgeführt wird.
+2. Die Risikobewertung gemäß Z 1 muss sich auf die allgemeinen Grundsätze der Risikobewertung stützen, die in Verbindung mit internationalen Normen wie der Norm EN 15975-2 „Sicherheit der Trinkwasserversorgung – Leitlinien für das Risiko- und Krisenmanagement“ aufgestellt wurden.
+3. Bei der Risikobewertung werden die Ergebnisse aus den Überwachungsprogrammen gemäß den §§ 55c bis 55f des Wasserrechtsgesetzes 1959 berücksichtigt.
+4. Auf Basis der vom Betreiber einer Wasserversorgungsanlage vorgelegten Ergebnisse der Risikobewertung kann die Parameterliste verkürzt oder Probenahmehäufigkeit verringert werden, sofern folgende Bedingungen erfüllt sind:
+- a) Ort und Häufigkeit der Probenahmen werden, unter Berücksichtigung von § 4, in Abhängigkeit vom Ursprung des Parameters und den Schwankungen und langfristigen Trends seiner Konzentration bestimmt.
+- b) Bei der Reduzierung des Parameterumfangs müssen die Anforderungen an den Mindestuntersuchungsumfang gemäß Anhang II Teil A Z 2.3 jedenfalls eingehalten werden.
+- c) Die Häufigkeit der Probenahmen zum Nachweis der mikrobiologischen Parameter darf in keinem Fall geringer sein als in Anhang II Teil A Z 3 Tabelle 1 vorgesehen.
+- d) Die in Anhang II Teil A Z 3 Tabelle 1 genannte Mindesthäufigkeit der Probenahmen zum Nachweis eines Parameters darf dann verringert werden, wenn die Ergebnisse aus Proben, die regelmäßig über einen Zeitraum von mindestens drei Jahren an für das gesamte Versorgungsgebiet repräsentativen Probenahmestellen genommen werden, weniger als 60 % des Parameterwerts betragen.
+- e) Ein Parameter darf dann von der Liste der zu überwachenden Parameter gemäß Anhang II Teil A Z 2 gestrichen werden, wenn die Ergebnisse aus Proben, die regelmäßig über einen Zeitraum von mindestens drei Jahren an für das gesamte Versorgungsgebiet repräsentativen Probenahmestellen genommen werden, weniger als 30 % des Parameterwerts betragen.
+- f) Die Streichung eines bestimmten, in Anhang II Teil A Z 2 genannten Parameters aus der Liste der zu überwachenden Parameter beruht auf dem Ergebnis der Risikobewertung, in das die Ergebnisse der Überwachung der Ressourcen eingeflossen sind, aus denen das für den menschlichen Gebrauch bestimmte Wasser gewonnen wird, und das bestätigt, dass im Einklang mit § 3 die menschliche Gesundheit vor nachteiligen Einflüssen geschützt ist, die sich aus einer etwaigen Verunreinigung des für den menschlichen Gebrauch bestimmten Wassers ergeben;
+- g) Die Verringerung der Probenahmehäufigkeit oder die Streichung eines Parameters aus der Liste der zu überwachenden Parameter gemäß lit. d und e ist nur zulässig, wenn die Risikobewertung bestätigt, dass kein Umstand abzusehen ist, der eine Verschlechterung der Qualität des für den menschlichen Gebrauch bestimmten Wassers verursachen würde.
+- h) Die Verringerung der Probenahmehäufigkeit oder die Streichung eines Pestizids aus der Liste der anzunehmenden und zu überwachenden Pestizide (siehe Anhang I Teil B Anmerkung 6) ist nur zulässig, wenn
+- – die Nutzungen der Flächen im Wassereinzugsgebiet,
+- – mögliche Anwendungen von Pestiziden in der Vergangenheit, die noch Auswirkungen auf die gegenwärtige Wasserqualität haben könnten,
+- – die örtliche Situation der Wasserspende sowie
+- – alle weiteren Informationen, die einen Hinweis auf den Eintrag oder auf das Vorhandensein von Pestiziden geben,
+berücksichtigt wurden.
+**Teil C**
+**Probenahmeverfahren**
+Das Probenahmeverfahren richtet sich nach der Fragestellung und hat den folgenden Anforderungen zu entsprechen:
+- 1. Die Probenahme im Rahmen der Eigenkontrolle gemäß § 5 hat im Hinblick auf die physikalischen und chemischen Parameter der Norm ISO 5667-5 zu entsprechen. Im Hinblick auf die mikrobiologischen Parameter hat die Probenahme nach EN ISO 19458, Zweck A, zu erfolgen.
+- 2. Proben zur Kontrolle der Einhaltung der chemischen Parameter Kupfer, Blei und Nickel in Wasser aus Gebäudeinstallationen werden ohne Vorlauf an der Entnahmestelle des Verbrauchers gezogen (Tageszufallsprobe). Zu einer zufälligen Tageszeit wird eine Probe von einem Liter Probenmenge entnommen. Bei Überschreitung eines Parameterwertes in der Tageszufallsprobe wird eine gestaffelte Probenahme durchgeführt.
+- 3. Die Probe zur Kontrolle der Einhaltung von mikrobiologischen Parametern mit Parameterwerten (E. coli und Enterokokken) im Wasser aus Gebäudeinstallationen wird nach EN ISO 19458, Zweck B, entnommen.
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40199475","since":"2017-12-12","amended_by":"BGBl. II Nr. 362/2017"} -->
