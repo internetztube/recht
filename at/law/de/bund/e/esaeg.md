@@ -13,7 +13,7 @@ language_status: "official"
 # Einlagensicherungs- und Anlegerentschädigungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40174628","since":"2015-08-15"} -->
+<!-- {"label":"§ 1","id":"NOR40174629","since":"2018-01-01"} -->
 
 **1. Teil**
 **Allgemeine Bestimmungen**
@@ -23,7 +23,13 @@ language_status: "official"
 § 1. (1) Sicherungseinrichtungen im Sinne dieses Bundesgesetzes sind:
 - 1. die einheitliche Sicherungseinrichtung gemäß Abs. 2 und
 - 2. Sicherungseinrichtungen gemäß § 3 Abs. 1 Z 2.
-(Anm.: Abs. 2 tritt mit 1.1.2018 in Kraft)
+(2) Die Wirtschaftskammer Österreich hat eine Sicherungseinrichtung in der Form einer Haftungsgesellschaft als juristische Person einzurichten. Gesellschafter der Haftungsgesellschaft können sein:
+- 1. die Wirtschaftskammer Österreich,
+- 2. Kreditinstitute gemäß § 8 Abs. 1 oder gemäß § 45 Abs. 1,
+- 3. Kreditinstitute gemäß § 48 Abs. 2,
+- 4. Wertpapierfirmen gemäß § 48 Abs. 3 und
+- 5. Fachverbände.
+Gesellschafter der Haftungsgesellschaft haben neben der Wirtschaftskammer Österreich jedenfalls jene Fachverbände zu sein, deren Mitglieder der einheitlichen Sicherungseinrichtung überwiegend angehören. Die Satzung der Haftungsgesellschaft kann weitere Regelungen über die Ausübung von Gesellschafterrechten vorsehen, soweit dies einer ausgewogenen Vertretung der Mitgliedsinstitute der einheitlichen Sicherungseinrichtung dient.
 (Anm.: Abs. 3 tritt mit 1.1.2019 in Kraft)
 (4) Alle Sicherungseinrichtungen haben im Rahmen eines Frühwarnsystems zusammenzuarbeiten und die hierfür erforderlichen Informationen untereinander auszutauschen. Die Sicherungseinrichtungen haben Informationen, die sie für die Wahrnehmung ihrer Aufgaben im Rahmen des Frühwarnsystems benötigen, von ihren Mitgliedsinstituten nach Maßgabe des § 93 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, einzuholen.
 
@@ -418,7 +424,7 @@ haben abweichend von § 24 alle Sicherungseinrichtungen unverzüglich der Sicher
 - 4. im Einlagensicherungsfonds der kreditgebenden Sicherungseinrichtung sind nach Kreditgewährung verfügbare Finanzmittel in einer Höhe von mindestens 0,8 vH der gedeckten Einlagen der Mitgliedsinstitute vorhanden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40178083","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+<!-- {"label":"§ 30","id":"NOR40178088","since":"2018-01-01","amended_by":"BGBl. I Nr. 159/2015"} -->
 
 **Stützungsmaßnahmen innerhalb eines institutsbezogenen Sicherungssystems**
 § 30. (1) Die Sicherungseinrichtung eines als Einlagensicherungs- und Anlegerentschädigungssystem anerkannten institutsbezogenenen Sicherungssystem kann ihre verfügbaren Finanzmittel für Stützungsmaßnahmen verwenden, wenn dies den Ausfall eines Mitgliedsinstituts verhindert und folgende Voraussetzungen vorliegen:
@@ -434,7 +440,7 @@ Die FMA hat hiezu ein Gutachten der Oesterreichischen Nationalbank einzuholen. V
 (3) Werden verfügbare Finanzmittel gemäß Abs. 1 verwendet, so haben die Mitgliedsinstitute des als Sicherungseinrichtung anerkannten institutsbezogenen Sicherungssystems unverzüglich Finanzmittel in der Höhe des Betrages, der für Stützungsmaßnahmen verwendet wurde, erforderlichenfalls in Form von Sonderbeiträgen, zur Verfügung zu stellen, falls zumindest eine der folgenden Voraussetzungen zutrifft:
 - 1. Einleger sind zu entschädigen und die verfügbaren Finanzmittel im Einlagensicherungsfonds betragen weniger als 0,54 vH der gedeckten Einlagen aller Mitgliedsinstitute der Sicherungseinrichtung oder
 - 2. die verfügbaren Finanzmittel im Einlagensicherungsfonds sinken aufgrund der Stützungsmaßnahmen auf weniger als 0,5 vH der gedeckten Einlagen aller Mitgliedsinstitute der Sicherungseinrichtung.
-(Anm.: Abs. 4 tritt mit 1.1.2018 in Kraft)
+(4) Die Sicherungseinrichtung eines als Einlagensicherungs- und Anlegerentschädigungssystem anerkannten institutsbezogenen Sicherungssystems hat die Absicht einer Verwendung von verfügbaren Finanzmitteln für Stützungsmaßnahmen der FMA anzuzeigen. Weiters hat sie sich mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft, soweit beihilfenrechtliche Erfordernisse gegeben sind, hinsichtlich dieser Erfordernisse abzustimmen. Die Sicherungseinrichtung hat hiefür dem Bundesminister für Wissenschaft, Forschung und Wirtschaft sämtliche für die Beurteilung der beihilfenrechtlichen Erfordernisse notwendigen Informationen zur Verfügung zu stellen. Die Sicherungseinrichtung hat weiters die FMA und den Bundesminister für Finanzen über die Einleitung und das Ergebnis eines allenfalls erforderlichen Verfahrens über die Genehmigung staatlicher Beihilfen bei der Europäischen Kommission zu unterrichten. Soweit beihilfenrechtliche Erfordernisse gegeben sind, ist eine Auszahlung verfügbarer Finanzmittel für Stützungsmaßnahmen nur dann zulässig, wenn von der Europäischen Kommission keine Einwände gegen die beabsichtigten Stützungsmaßnahmen erhoben oder eine Genehmigung für die Durchführung der beabsichtigten Stützungsmaßnahmen erteilt wurde. Bei der Durchführung von Stützungsmaßnahmen hat die Sicherungseinrichtung die Einhaltung allfälliger Vorgaben im Rahmen einer beihilferechtlichen Genehmigung der Europäischen Kommission sicherzustellen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40178084","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
@@ -757,12 +763,12 @@ haben alle Sicherungseinrichtungen unverzüglich anteilsmäßige Beiträge zu le
 (9) Soweit in diesem Bundesgesetz auf die Verordnung (EU) Nr. 806/2014 verwiesen wird, so ist, sofern nichts Anderes angeordnet ist, die Verordnung (EU) Nr. 806/2014 zur Festlegung einheitlicher Vorschriften und eines einheitlichen Verfahrens für die Abwicklung von Kreditinstituten und bestimmten Wertpapierfirmen im Rahmen eines einheitlichen Abwicklungsmechanismus sowie zur Änderung der Verordnung (EU) Nr. 1093/2010, ABl. Nr. L 225 vom 30.07.2014 S. 1, anzuwenden.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40174633","since":"2015-08-15"} -->
+<!-- {"label":"§ 59","id":"NOR40174354","since":"2018-01-01"} -->
 
 **Übergangsbestimmungen**
 § 59. Nach Kundmachung des Bundesgesetzes BGBl. I Nr. 117/2015 gelten die folgenden Übergangsbestimmungen:
 - 1. (Zu § 1 Abs. 1): Abweichend von § 1 Abs. 1 Z 1 und 2 sind bis zum 31. Dezember 2018 Sicherungseinrichtungen im Sinne dieses Bundesgesetzes die Sicherungseinrichtungen gemäß § 59 Z 3.
-(Anm.: Z 2 tritt mit 1.1.2018 in Kraft)
+- 2. (zu § 1 Abs. 2): Zwischen dem 1. Jänner 2018 und dem 31. Dezember 2018 gilt die gemäß § 1 Abs. 2 zu gründende Haftungsgesellschaft nicht als Sicherungseinrichtung im Sinne dieses Bundesgesetzes.
 - 3. Bis zum 31. Dezember 2018 hat jeder Fachverband eine Sicherungseinrichtung zu unterhalten, die diesem Fachverband angehörende Kreditinstitute, die gemäß § 8 Abs. 1 oder gemäß § 45 Abs. 1 seiner Sicherungseinrichtung angehören müssen, sowie Kreditinstitute gemäß § 48 Abs. 2 und Wertpapierfirmen gemäß § 48 Abs. 3 aufzunehmen hat. Die Sicherungseinrichtungen sind in der Form von Haftungsgesellschaften als juristische Personen zu betreiben. Die Sicherungseinrichtungen haben sich vorzubereiten, um die Gründung der Haftungsgesellschaft gemäß § 1 Abs. 2 rechtzeitig bis zum 1. Jänner 2018 sowie die Erfüllung der Anforderungen dieses Bundesgesetzes durch die Sicherungseinrichtung gemäß § 1 Abs. 1 Z 1 ab dem 1. Jänner 2019 sicherzustellen. Die Sicherungseinrichtungen haben im Rahmen dieser Vorbereitung untereinander, mit der Haftungsgesellschaft gemäß § 1 Abs. 2 und mit der FMA zusammenzuarbeiten. Die FMA ist berechtigt, von den Sicherungseinrichtungen und der Haftungsgesellschaft gemäß § 1 Abs. 2 Informationen über den Stand der Vorbereitung einzuholen. Im Rahmen der Zusammenarbeit gemäß dieser Ziffer können, ausgenommen durch die FMA, zahlenförmige Daten nur in aggregierter Form verlangt werden. Die Haftungsgesellschaft gemäß § 1 Abs. 2 hat Informationen, die ihr aufgrund ihrer Tätigkeit im Rahmen der Vorbereitung anvertraut oder zugänglich gemacht worden sind, vertraulich zu behandeln.
 - 4. Die bei den Fachverbänden gemäß § 59 Z 3 eingerichteten Sicherungseinrichtungen haben am 1. Jänner 2019 die verfügbaren Finanzmittel ihrer Einlagensicherungsfonds der einheitlichen Sicherungseinrichtung (§ 1 Abs. 1 Z 1) und gegebenenfalls der Sicherungseinrichtung eines anerkannten institutsbezogenen Sicherungssystem (§ 1 Abs. 1 Z 2) zu übertragen. Bestehen am 1. Jänner 2019 mehrere Sicherungseinrichtungen, so hat die Übertragung der verfügbaren Finanzmittel anteilig zu den bis zu diesem Zeitpunkt durch jedes Mitgliedsinstitut gemäß § 21 geleisteten Beiträgen an jene Sicherungseinrichtungen zu erfolgen, der die Mitgliedsinstitute ab 1. Jänner 2019 angehören. Bestehen zum Stichtag 1. Jänner 2019 noch aufrechte Forderungen von zweitbetroffenen Sicherungseinrichtungen gegen eine erstbetroffene Sicherungseinrichtung eines Fachverbands, so treten mit Ablauf des 1. Jänner 2019 die Mitgliedsinstitute der zweitbetroffenen Sicherungseinrichtungen in die Rechte der zweitbetroffenen Sicherungseinrichtung und die Mitgliedsinstitute der erstbetroffenen Sicherungseinrichtung in die Verpflichtungen der erstbetroffenen Sicherungseinrichtung, jeweils anteilig zu den bis zu diesem Zeitpunkt durch jedes Mitgliedsinstitut gemäß § 21 geleisteten Beiträgen, ein. Die Sicherungseinrichtungen, denen derartig verpflichtete Mitgliedsinstitute nach dem 1. Jänner 2019 zugeordnet sind, haben diese offenen Forderungen durch Sonderbeiträge bei den ehemaligen Mitgliedsinstituten der erstbetroffenen Sicherungseinrichtung einzuheben und den Sicherungseinrichtungen, denen die ehemaligen Mitgliedsinstitute der zweitbetroffenen Sicherungseinrichtungen angehören, zu übertragen.
 - 5. (zu § 3): Ab Kundmachung dieses Bundesgesetzes können Anträge auf Anerkennung gemäß § 3 gestellt und Anerkennungen gemäß § 3 erteilt werden; eine Anerkennung eines institutsbezogenen Sicherungssystems als Einlagensicherungs- und Anlegerentschädigungssystem durch die FMA gemäß § 3 ist jedoch frühestens ab dem 1. Jänner 2019 wirksam.
