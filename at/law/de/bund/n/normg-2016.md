@@ -69,7 +69,16 @@ language_status: "official"
 - 6. Inhalt und Verfahren zur Erstellung, Überarbeitung und Annahme des jährlichen Arbeitsprogrammes gemäß § 7;
 - 7. Regelungen über die Veröffentlichung der Teilnehmenden in den Normungsgremien.
 (3) Die Geschäftsordnung ist von der Normungsorganisation regelmäßig auf ihre Aktualität zu prüfen und bedarf der Genehmigung der Aufsichtsbehörde. Die Geschäftsordnung ist auf der Homepage der Normungsorganisation zu veröffentlichen.
-(Anm.: Abs. 4 tritt mit 1.1.2018 in Kraft)
+(4) Die Satzung des gemäß § 3 Abs. 1 befugten Vereins hat vorzusehen:
+- 1. Die Einrichtung einer Schlichtungsstelle gemäß den §§ 12 und 13;
+- 2. einen stimmberechtigten Vertreter des Bundes und einen stimmberechtigten Vertreter der Länder im Leitungsorgan;
+- 3. das Einstimmigkeitserfordernis des Leitungsorgans bei folgenden Beschlussfassungen:
+  - a) Bestellung, Laufzeit und Abberufung eines Vereinsgeschäftsführers;
+  - b) auf denselben Verwendungszweck gerichtete Ausgaben, die einen Gesamtbetrag von 100.000 Euro pro Jahr übersteigen;
+  - c) Gründung und Betrauung einer Tochtergesellschaft gemäß § 10 Abs. 4;
+  - d) Festlegung geeigneter Maßnahmen zur unmittelbaren und vollständigen Umsetzung von Anordnungen gemäß § 10 Abs. 2 Z 1;
+- 4. das Einsichtsrecht in Unterlagen und Dokumente betreffend die Gebarung der Normungsorganisation und gegebenenfalls einer Tochtergesellschaft gemäß § 10 Abs. 4 durch die Mitglieder des Leitungsorgans;
+- 5. für den Fall der Auflösung des Vereins oder der Beendigung seiner Befugnis eine Regelung betreffend die Übertragung gemäß § 3 Abs. 7.
 (5) Die Normungsorganisation hat jährlich einen Tätigkeitsbericht, insbesondere im Hinblick auf die Erfüllung ihrer Aufgaben im Rahmen des nationalen, europäischen und internationalen Normungsprozesses sowie hinsichtlich der Umsetzung der Zielsetzungen und vorgeschlagenen Maßnahmen der österreichischen Normungsstrategie, dem Nationalrat, dem Bundesrat, der Aufsichtsbehörde sowie dem Normungsbeirat zu übermitteln.
 
 ## § 5
@@ -117,7 +126,17 @@ language_status: "official"
 - 1. alle nationalen Normen sowie
 - 2. alle durch österreichische Gesetze oder Verordnungen verbindlich erklärten Normen
 angeführt sind.
-(Anm.: Abs. 4 und 5 treten mit 1.1.2018 in Kraft)
+(4) In der Datenbank sind bei allen Normen jedenfalls folgende Merkmale anzuführen:
+- 1. Der vollständige Titel;
+- 2. die Nummer;
+- 3. eine Zusammenfassung des Inhalts;
+- 4. der Status der Norm;
+- 5. die Information, ob es sich bei der Norm um ein rein österreichisches, europäisches oder internationales Normungsvorhaben handelt und bei rein österreichischen Normungsvorhaben zusätzlich der Antragsteller;
+- 6. bei einer aktuellen Norm, ob sie neu herausgegeben, in einer bestimmten Fassung überarbeitet oder gerade in Überarbeitung befindlich ist;
+- 7. welchem Fachkomitee das Normungsvorhaben zugeordnet ist;
+- 8. das Datum des Inkrafttretens und das Datum der Veröffentlichung der Norm.
+Alle neu in Arbeit befindlichen Normen unterliegen den gleichen Anforderungen hinsichtlich der oben angeführten Informationen und sind in die Datenbank aufzunehmen.
+(5) Diese Datenbank ist auf dem aktuellen Stand zu halten und über das Internet kostenfrei zugänglich zu machen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40177328","since":"2016-01-01"} -->
