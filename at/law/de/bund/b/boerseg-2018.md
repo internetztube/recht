@@ -2232,6 +2232,13 @@ Die §§ 48b und 48c des Börsegesetzes 1989 in der Fassung vor Inkrafttreten de
 **Sprachliche Gleichbehandlung**
 § 180. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
+## § 181
+<!-- {"label":"§ 181","id":"NOR40198675","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
+
+**Inkrafttreten**
+§ 181. (1) Dieses Bundesgesetz tritt am 3. Jänner 2018 in Kraft. § 94 ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2017 beginnen.
+(2) § 47 Abs. 1 Z 1 tritt am 3. Jänner 2018 außer Kraft.
+
 ## § 182
 <!-- {"label":"§ 182","id":"NOR40195704","since":"2018-01-03"} -->
 
