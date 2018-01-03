@@ -70,11 +70,11 @@ language_status: "official"
 (9) Soweit Vorgänge im Sinne von Abs. 1 und 2 gemäß § 8 Abs. 1 bewilligungspflichtig sind, sind die Abs. 1 bis 4 und 5 erster Satz nicht anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40013084","since":"2000-12-02"} -->
+<!-- {"label":"§ 8","id":"NOR40195315","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Besondere Bewilligung**
 § 8. (1) Eine besondere Bewilligung des Bundesministers für Wirtschaft und Arbeit ist erforderlich:
-- 1. für die Verschmelzung eines Bilanzgruppenkoordinators mit einem Börseunternehmen im Sinne des § 2 Abs. 1 Börsegesetz, BGBl. Nr. 555/1989;
+- 1. für die Verschmelzung eines Bilanzgruppenkoordinators mit einem Börseunternehmen im Sinne des § 3 Abs. 1 Börsegesetz 2018 – BörseG 2018, BGBl. I Nr. 107/2017;
 - 2. für jedes Erreichen, Überschreiten bzw. Unterschreiten der Grenzen von 10 vH (qualifizierte Beteiligung), 20 vH, 33 vH und 50 vH der Stimmrechte oder des Kapitals eines Bilanzgruppenkoordinators, sofern ein anderer Bilanzgruppenkoordinator oder ein Börseunternehmen diese Stimmrechte oder das Kapital direkt oder indirekt hält, erwirbt oder abgibt;
 - 3. für die Errichtung von Zweigstellen in einem Drittland.
 (2) Bei der Erteilung von Bewilligungen nach Abs. 1 gelten § 3 bis § 5 sinngemäß.
