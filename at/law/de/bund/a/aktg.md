@@ -28,10 +28,10 @@ language_status: "official"
 (2) An der Feststellung der Satzung müssen sich eine oder mehrere Personen beteiligen, die Aktien übernehmen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40171421","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40194642","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Börsenotierung**
-§ 3. Eine Aktiengesellschaft ist börsenotiert, wenn Aktien der Gesellschaft zum Handel an einer anerkannten Börse gemäß Art. 4 Abs. 1 Nummer 72 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2015/62, ABl. Nr. L 11 vom 17.01.2015 S. 37, oder einem gleichwertigen Markt mit Sitz in einem Drittland zugelassen sind.
+§ 3. Eine Aktiengesellschaft ist börsenotiert, wenn Aktien der Gesellschaft zum Handel an einer anerkannten Börse gemäß Art. 4 Abs. 1 Nummer 72 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2015/62, ABl. Nr. L 11 vom 17.01.2015 S. 37, oder einem gleichwertigen Markt mit Sitz in einem Drittland zugelassen sind. Die Satzung kann vorsehen, dass eine solche Börsenotierung besteht oder beabsichtigt ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40070135","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -849,7 +849,7 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 (3) Der Aufsichtsrat muß mindestens viermal im Geschäftsjahr eine Sitzung abhalten. Die Sitzungen haben vierteljährlich stattzufinden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40167753","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 95","id":"NOR40194643","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Aufgaben und Rechte des Aufsichtsrats**
 § 95. (1) Der Aufsichtsrat hat die Geschäftsführung zu überwachen.
@@ -870,7 +870,8 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 - 11. die Erteilung der Prokura;
 - 12. der Abschluss von Verträgen mit Mitgliedern des Aufsichtsrats, durch die sich diese außerhalb ihrer Tätigkeit im Aufsichtsrat gegenüber der Gesellschaft oder einem Tochterunternehmen (§ 189a Z 7 UGB) zu einer Leistung gegen ein nicht bloß geringfügiges Entgelt verpflichten. Dies gilt auch für Verträge mit Unternehmen, an denen ein Aufsichtsratsmitglied ein erhebliches wirtschaftliches Interesse hat;
 - 13. die Übernahme einer leitenden Stellung (§ 80) in der Gesellschaft innerhalb von zwei Jahren nach Zeichnung des Bestätigungsvermerks durch den Abschlussprüfer, durch den Konzernabschlussprüfer, durch den Abschlussprüfer eines bedeutenden verbundenen Unternehmens oder durch den den jeweiligen Bestätigungsvermerk unterzeichnenden Wirtschaftsprüfer sowie eine für ihn tätige Person, die eine maßgeblich leitende Funktion bei der Prüfung ausgeübt hat, soweit dies nicht gemäß § 271c UGB untersagt ist;
-- 14. Maßnahmen, mit denen der Vorstand von einer ihm gemäß § 102 Abs. 3 oder 4 erteilten Ermächtigung Gebrauch macht.
+- 14. Maßnahmen, mit denen der Vorstand von einer ihm gemäß § 102 Abs. 3 oder 4 erteilten Ermächtigung Gebrauch macht;
+- 15. der Antrag auf Zulassung von Aktien der Gesellschaft zum Handel an einer anerkannten Börse im Sinn des § 3 sowie der Antrag auf Widerruf einer solchen Zulassung.
 Zu den in den Z 1 und 2 genannten Geschäften kann die Satzung oder der Aufsichtsrat Betragsgrenzen festsetzen, zu den in den Z 4, 5 und 6 genannten Geschäften haben die Satzung oder der Aufsichtsrat eine Betragsgrenze festzusetzen. Die Satzung oder der Aufsichtsrat kann auch anordnen, daß bestimmte Arten von Geschäften nur mit Zustimmung des Aufsichtsrats vorgenommen werden sollen.
 (6) Sollen Optionen, die mit eigenen Aktien oder mit Aktien von dritten nicht unter § 66 fallenden Personen bedient werden, Arbeitnehmern oder leitenden Angestellten der Gesellschaft oder eines mit ihr verbundenen Unternehmens eingeräumt werden, so hat der Vorstand, sollen sie Vorstandsmitgliedern der Gesellschaft oder eines verbundenen Unternehmens eingeräumt werden, so hat der Aufsichtsrat spätestens zwei Wochen vor Zustandekommen des Aufsichtsratsbeschlusses einen Bericht gemäß § 159 Abs. 2 Z 3 zu veröffentlichen.
 (7) Die Aufsichtsratsmitglieder können ihre Obliegenheiten nicht durch andere ausüben lassen. Die Satzung kann aber zulassen, daß ein Aufsichtsratsmitglied ein anderes schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betraut; ein so vertretenes Mitglied ist bei der Feststellung der Beschlußfähigkeit einer Sitzung (§ 92 Abs. 5) nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
@@ -995,12 +996,12 @@ Die Verhandlung über diese Gegenstände ist unter einem durchzuführen. Der Abs
 - 9. bei einer börsenotierten Gesellschaft die Gesamtzahl der Aktien und der Stimmrechte zum Zeitpunkt der Einberufung; falls das Kapital der Gesellschaft in mehrere Aktiengattungen eingeteilt ist, auch die gesonderte Angabe für jede Aktiengattung.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40130141","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"§ 107","id":"NOR40194644","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Bekanntmachung, Frist**
 § 107. (1) Die Einberufung ist spätestens am 28. Tag vor einer ordentlichen Hauptversammlung (§ 104), ansonsten spätestens am 21. Tag vor der Hauptversammlung bekannt zu machen, sofern die Satzung keine längeren Fristen vorsieht.
 (2) Die Bekanntmachung der Einberufung hat durch Veröffentlichung gemäß § 18 zu erfolgen. Sind die Aktionäre der Gesellschaft namentlich bekannt, so kann die Hauptversammlung stattdessen mit eingeschriebenem Brief an die der Gesellschaft bekannt gegebene Adresse jedes Aktionärs einberufen werden, wenn dies in der Satzung nicht ausgeschlossen ist; der Tag der Absendung gilt als Tag der Bekanntmachung. Ein Aktionär kann der Gesellschaft stattdessen eine elektronische Postadresse bekannt geben und in die Mitteilung der Einberufung auf diesem Weg einwilligen.
-(3) Eine börsenotierte Gesellschaft hat die Einberufung auch in einer Form bekannt zu machen, die in nicht diskriminierender Weise einen schnellen Zugang zu ihr gewährleistet. Die Gesellschaft muss sich dafür zumindest eines Mediums bedienen, bei dem davon auszugehen ist, dass es die Informationen in der gesamten Europäischen Union öffentlich verbreitet. Diese Erfordernisse gelten jedenfalls als erfüllt, wenn die Gesellschaft die Einberufung in derselben Weise bekannt macht, wie sie für eine vorgeschriebene Information gemäß § 86 Abs. 3 BörseG vorgesehen ist. Diese Verpflichtung gilt nicht für eine börsenotierte Gesellschaft, die ausschließlich Namensaktien ausgegeben hat und die Einberufung gemäß Abs. 2 zweiter oder dritter Satz vornimmt.
+(3) Eine börsenotierte Gesellschaft hat die Einberufung auch in einer Form bekannt zu machen, die in nicht diskriminierender Weise einen schnellen Zugang zu ihr gewährleistet. Die Gesellschaft muss sich dafür zumindest eines Mediums bedienen, bei dem davon auszugehen ist, dass es die Informationen in der gesamten Europäischen Union öffentlich verbreitet. Diese Erfordernisse gelten jedenfalls als erfüllt, wenn die Gesellschaft die Einberufung in derselben Weise bekannt macht, wie sie für eine vorgeschriebene Information gemäß § 123 Abs. 4 BörseG 2018 vorgesehen ist. Diese Verpflichtung gilt nicht für eine börsenotierte Gesellschaft, die ausschließlich Namensaktien ausgegeben hat und die Einberufung gemäß Abs. 2 zweiter oder dritter Satz vornimmt.
 (4) Wenn die Einberufung nicht vom Vorstand oder vom Aufsichtsrat ausgeht, ist sie auch der Gesellschaft zur Kenntnis zu bringen.
 
 ## § 108
@@ -1297,11 +1298,12 @@ und stellt den Inhalt des gefassten Beschlusses fest.
 § 147. Ein Beschluß, der Aktionären Nebenverpflichtungen (§ 50) auferlegt, bedarf zu seiner Wirksamkeit der Zustimmung aller betroffenen Aktionäre.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR40109269","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 148","id":"NOR40194645","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Eintragung der Satzungsänderung**
 § 148. (1) Der Vorstand hat die Satzungsänderung zur Eintragung in das Firmenbuch anzumelden. Der Anmeldung ist der vollständige Wortlaut der Satzung beizufügen; er muß mit der Beurkundung eines Notars versehen sein, daß die geänderten Bestimmungen der Satzung mit dem Beschluß über die Satzungsänderung und die unveränderten Bestimmungen mit dem zuletzt zum Firmenbuch eingereichten vollständigen Wortlaut der Satzung übereinstimmen. Bedarf die Satzungsänderung behördlicher Genehmigung, so ist der Anmeldung die Genehmigungsurkunde beizufügen.
 (2) Soweit nicht die Änderung Angaben nach § 32 betrifft, genügt bei der Eintragung die Bezugnahme auf die beim Gericht eingereichten Urkunden. Betrifft eine Änderung Bestimmungen, die ihrem Inhalt nach zu veröffentlichen sind, so ist auch die Änderung ihrem Inhalt nach zu veröffentlichen.
+(2a) Eine Satzungsänderung, die zur Beendigung einer Börsenotierung der Gesellschaft im Inland führt, darf erst zur Eintragung angemeldet werden, nachdem unter Hinweis auf die geplante Satzungsänderung innerhalb der letzten sechs Monate vor der Anmeldung oder unter Hinweis auf den gefassten Beschluss der Hauptversammlung (§ 146) eine Angebotsunterlage nach dem 5. Teil des ÜbG veröffentlicht wurde. Ein solches Angebot ist jedoch dann nicht erforderlich, wenn die Zulassung und der Handel der Beteiligungspapiere an zumindest einem geregelten Markt in einem EWR-Vertragsstaat weiterhin gewährleistet sind, an dem für einen Widerruf der Zulassung zum Handel an diesem Markt mit § 38 Abs. 6 bis 8 BörseG 2018 gleichwertige Voraussetzungen gelten.
 (3) Die Änderung hat keine Wirkung, bevor sie in das Firmenbuch des Sitzes der Gesellschaft eingetragen worden ist.
 
 ## § 149
@@ -1986,7 +1988,7 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 (4) Der Verschmelzungsvertrag (dessen Entwurf) ist in die Niederschrift über den Beschluß aufzunehmen oder dieser als Anlage beizufügen.
 
 ## § 221a
-<!-- {"label":"§ 221a","id":"NOR40130155","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"§ 221a","id":"NOR40194646","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Vorbereitung und Durchführung der Hauptversammlung**
 § 221a. (1) Die Vorstände der beteiligten Gesellschaften haben mindestens einen Monat vor dem Tag der Hauptversammlung, die über die Zustimmung zur Verschmelzung beschließen soll, den Verschmelzungsvertrag oder dessen Entwurf nach Prüfung durch den jeweiligen Aufsichtsrat bei den Gerichten, in deren Sprengel die beteiligten Gesellschaften ihren Sitz haben, einzureichen und einen Hinweis auf diese Einreichung gemäß § 18 zu veröffentlichen. In dieser Veröffentlichung sind die Aktionäre auf ihre Rechte gemäß Abs. 2 hinzuweisen.
@@ -1999,7 +2001,7 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 - 5. die Prüfungsberichte (§ 220b);
 - 6. die Berichte der Aufsichtsräte (§ 220c).
 (3) Die Zwischenbilanz (Abs. 2 Z 3) ist nach den Vorschriften aufzustellen, die auf die letzte Jahresbilanz der Gesellschaft angewendet worden sind. Eine körperliche Bestandsaufnahme ist nicht erforderlich. Die Wertansätze der letzten Jahresbilanz dürfen übernommen werden. Abschreibungen, Wertberichtigungen und Rückstellungen sowie wesentliche, aus den Büchern nicht ersichtliche Veränderungen der wirklichen Werte von Vermögensgegenständen bis zum Stichtag der Zwischenbilanz sind jedoch zu berücksichtigen.
-(4) Die Zwischenbilanz (Abs. 2 Z 3) muss nicht aufgestellt werden, wenn die Gesellschaft seit dem letzten Jahresabschluss einen Halbjahresfinanzbericht nach § 87 BörseG oder nach den vom Aufnahmemitgliedstaat gemäß Art. 5 der Transparenz-Richtlinie 2004/109/EG erlassenen Vorschriften veröffentlicht hat. In diesem Fall tritt der Halbjahresfinanzbericht bei der Vorbereitung der Hauptversammlung an die Stelle der Zwischenbilanz.
+(4) Die Zwischenbilanz (Abs. 2 Z 3) muss nicht aufgestellt werden, wenn die Gesellschaft seit dem letzten Jahresabschluss einen Halbjahresfinanzbericht nach §§ 125 und 126 BörseG 2018 oder nach den vom Aufnahmemitgliedstaat gemäß Art. 5 der Transparenz-Richtlinie 2004/109/EG erlassenen Vorschriften veröffentlicht hat. In diesem Fall tritt der Halbjahresfinanzbericht bei der Vorbereitung der Hauptversammlung an die Stelle der Zwischenbilanz.
 (5) In der Hauptversammlung sind die in Abs. 2 bezeichneten Unterlagen aufzulegen. Der Vorstand hat den Verschmelzungsvertrag oder dessen Entwurf zu Beginn der Verhandlung mündlich zu erläutern. Der Vorstand hat die Aktionäre vor der Beschlussfassung über jede wesentliche Veränderung der Vermögens- oder Ertragslage einer der an der Verschmelzung beteiligten Gesellschaften, die zwischen der Aufstellung des Verschmelzungsvertrags oder dessen Entwurf und dem Zeitpunkt der Beschlussfassung eingetreten ist, zu unterrichten; dies gilt insbesondere, wenn die Veränderung ein anderes Umtauschverhältnis rechtfertigen würde. Zu diesem Zweck hat der Vorstand der Gesellschaft, bei der es zu einer solchen Veränderung der Vermögens- oder Ertragslage gekommen ist, den Vorstand der anderen beteiligten Gesellschaft(en) darüber unverzüglich zu unterrichten.
 (6) Jedem Aktionär ist auf Verlangen in der Hauptversammlung Auskunft auch über alle für die Verschmelzung wesentlichen Angelegenheiten der anderen beteiligten Gesellschaften zu geben. § 118 Abs. 3 ist sinngemäß anzuwenden.
 
@@ -2031,7 +2033,7 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 (5) Leistet die übernehmende Gesellschaft bare Zuzahlungen, so dürfen diese zehn vom Hundert des auf die gewährten Aktien der übernehmenden Gesellschaft entfallenden anteiligen Betrages ihres Grundkapitals nicht übersteigen.
 
 ## § 225
-<!-- {"label":"§ 225","id":"NOR40130157","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"§ 225","id":"NOR40194647","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Anmeldung der Verschmelzung**
 § 225. (1) Der Vorstand jeder Gesellschaft hat die Verschmelzung zur Eintragung beim Gericht, in dessen Sprengel seine Gesellschaft ihren Sitz hat, anzumelden. Der Anmeldung der übernehmenden Gesellschaft sind in Urschrift, Ausfertigung oder beglaubigter Abschrift beizufügen:
@@ -2043,6 +2045,7 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 - 6. die Schlußbilanz der übertragenden Gesellschaft (§ 220 Abs. 3);
 - 7. den Nachweis der Veröffentlichung gemäß § 221a Abs. 1 oder 1a, es sei denn, daß bei den Hauptversammlungen alle Aktionäre erschienen oder vertreten waren und der Beschlußfassung nicht widersprochen haben.
 (2) Weiters sind dem Gericht, in dessen Sprengel die übernehmende Gesellschaft ihren Sitz hat, eine Erklärung des Vorstands jeder beteiligten Gesellschaft vorzulegen, daß eine Klage auf Anfechtung oder Feststellung der Nichtigkeit des Verschmelzungsbeschlusses innerhalb eines Monats nach der Beschlußfassung nicht erhoben oder zurückgezogen worden ist oder daß alle Aktionäre durch notariell beurkundete Erklärung auf eine solche Klage verzichtet haben. Können diese Erklärungen nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG vorzugehen. Verzichtet der Vorstand der übernehmenden Gesellschaft gemäß § 231 Abs. 1 auf die Einholung der Zustimmung der Hauptversammlung, so hat er überdies eine Erklärung abzugeben, daß die Aktionäre der übernehmenden Gesellschaft von ihrem Recht gemäß § 231 Abs. 3, die Einberufung einer Hauptversammlung zu verlangen, nicht Gebrauch gemacht oder auf dieses Recht schriftlich verzichtet haben.
+(2a) Ist die übertragende Gesellschaft im Inland börsenotiert, so darf die Verschmelzung erst zur Eintragung angemeldet werden, nachdem unter Hinweis auf die geplante Verschmelzung innerhalb der letzten sechs Monate vor der Anmeldung oder unter Hinweis auf die gefassten Verschmelzungsbeschlüsse eine Angebotsunterlage nach dem 5. Teil des ÜbG veröffentlicht wurde. Ein solches Angebot ist jedoch dann nicht erforderlich, wenn für die zu gewährenden Beteiligungspapiere der übernehmenden Gesellschaft die Zulassung und der Handel an zumindest einem geregelten Markt in einem EWR-Vertragsstaat gewährleistet sind, an dem für einen Widerruf der Zulassung zum Handel an diesem Markt mit § 38 Abs. 6 bis 8 BörseG 2018 gleichwertige Voraussetzungen gelten.
 (3) Wenn die übertragende und die übernehmende Gesellschaft ihren Sitz nicht im selben Sprengel haben, hat das Gericht, in dessen Sprengel die übertragende Gesellschaft ihren Sitz hat, die Beendigung seiner Zuständigkeit auszusprechen und dies dem Gericht, in dessen Sprengel die übernehmende Gesellschaft ihren Sitz hat, mitzuteilen. Weiters hat es diesem Gericht von Amts wegen die bei ihm aufbewahrten Urkunden und sonstigen Schriftstücke zu übersenden.
 
 ## § 225a
@@ -2319,11 +2322,12 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 (4) Der Nennbetrag der Geschäftsanteile kann abweichend von dem Betrag festgesetzt werden, der auf die Aktien als anteiliger Betrag des Grundkapitals entfällt. Der abweichenden Festsetzung muß jeder Aktionär zustimmen, der durch sie gehindert wird, sich mit seinem gesamten Anteil zu beteiligen.
 
 ## § 240
-<!-- {"label":"§ 240","id":"NOR40109401","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 240","id":"NOR40194648","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Anmeldung des Umwandlungsbeschlusses**
 § 240. (1) Zugleich mit dem Umwandlungsbeschluss sind die Geschäftsführer und die Gesellschafter zur Eintragung in das Firmenbuch anzumelden. Soweit Aktionäre unbekannt sind, ist dies unter Bezeichnung der Aktienurkunde und des auf die Aktie entfallenden Geschäftsanteils anzugeben.
 (2) Der Anmeldung ist die Bilanz beizufügen, die der Umwandlung zugrunde gelegt ist. § 220 Abs. 3 gilt sinngemäß.
+(3) Ist die übertragende Aktiengesellschaft im Inland börsenotiert, so darf die Umwandlung erst zur Eintragung angemeldet werden, nachdem unter Hinweis auf die geplante Umwandlung innerhalb der letzten sechs Monate vor der Anmeldung oder unter Hinweis auf den gefassten Umwandlungsbeschluss eine Angebotsunterlage nach dem 5. Teil des ÜbG veröffentlicht wurde.
 
 ## § 241
 <!-- {"label":"§ 241","id":"NOR40109402","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->

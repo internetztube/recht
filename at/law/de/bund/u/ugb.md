@@ -1711,10 +1711,10 @@ Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn d
 (5) Für große Kapitalgesellschaften, die nicht der Pflicht nach § 243b unterliegen, umfasst die Analyse nach Abs. 2 letzter Satz auch die wichtigsten nichtfinanziellen Leistungsindikatoren, einschließlich Informationen über Umwelt- und Arbeitnehmerbelange. Abs. 3 bleibt unberührt.
 
 ## § 243a
-<!-- {"label":"§ 243a","id":"NOR40167671","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 243a","id":"NOR40195731","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
-§ 243a. (1) Eine Aktiengesellschaft, deren Aktien zum Handel auf einem geregelten Markt im Sinn des § 1 Abs. 2 BörseG zugelassen sind oder die ausschließlich andere Wertpapiere als Aktien auf einem solchen Markt emittiert und deren Aktien mit Wissen der Gesellschaft über ein multilaterales Handelssystem im Sinn des § 1 Z 9 WAG 2007 gehandelt werden, hat im Lagebericht überdies anzugeben:
-- 1. die Zusammensetzung des Kapitals einschließlich der Aktien, die nicht auf einem geregelten Markt im Sinne des § 1 Abs. 2 BörseG gehandelt werden, sowie gegebenenfalls die Angabe der verschiedenen Aktiengattungen und zu jeder Aktiengattung die Angabe der mit dieser Gattung verbundenen Rechte und Pflichten sowie des Anteils dieser Gattung am Gesellschaftskapital;
+§ 243a. (1) Eine Aktiengesellschaft, deren Aktien zum Handel auf einem geregelten Markt im Sinn des § 1 Z 2 Börsegesetz 2018 – BörseG 2018, BGBl. I Nr. 107/2017, zugelassen sind oder die ausschließlich andere Wertpapiere als Aktien auf einem solchen Markt emittiert und deren Aktien mit Wissen der Gesellschaft über ein multilaterales Handelssystem im Sinn des § 1 Z 24 Wertpapieraufsichtsgesetz 2018 – WAG 2018, BGBl. I Nr. 107/2017, gehandelt werden, hat im Lagebericht überdies anzugeben:
+- 1. die Zusammensetzung des Kapitals einschließlich der Aktien, die nicht auf einem geregelten Markt im Sinne des § 1 Z 2 Börsegesetz 2018 – BörseG 2018, BGBl. I Nr. 107/2017, gehandelt werden, sowie gegebenenfalls die Angabe der verschiedenen Aktiengattungen und zu jeder Aktiengattung die Angabe der mit dieser Gattung verbundenen Rechte und Pflichten sowie des Anteils dieser Gattung am Gesellschaftskapital;
 - 2. alle Beschränkungen, die Stimmrechte oder die Übertragung von Aktien betreffen, auch wenn sie in Vereinbarungen zwischen Gesellschaftern enthalten sind, soweit sie dem Vorstand der Gesellschaft bekannt sind;
 - 3. direkte oder indirekte Beteiligungen am Kapital, die zumindest 10 vom Hundert betragen;
 - 4. die Inhaber von Aktien mit besonderen Kontrollrechten und eine Beschreibung dieser Rechte;
@@ -1749,7 +1749,7 @@ Verfolgt die Gesellschaft in Bezug auf einen oder mehrere der in Abs. 2 genannte
 (7) Eine Gesellschaft ist auch dann von der Pflicht zur Erstellung einer nichtfinanziellen Erklärung befreit, wenn sie und ihre Tochterunternehmen in den Konzernlagebericht oder gesonderten konsolidierten nichtfinanziellen Bericht eines Mutterunternehmens mit Sitz in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum einbezogen sind, der nach den Anforderungen der Bilanz-Richtlinie erstellt und offengelegt wurde, und wenn sie im Anhang des Jahresabschlusses angibt, bei welchem Unternehmen sie in den Konzernlagebericht oder gesonderten konsolidierten nichtfinanziellen Bericht einbezogen ist und wo dieser erhältlich ist.
 
 ## § 243c
-<!-- {"label":"§ 243c","id":"NOR40188997","since":"2016-12-06","amended_by":"BGBl. I Nr. 20/2017"} -->
+<!-- {"label":"§ 243c","id":"NOR40200915","since":"2018-01-03","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **Corporate Governance-Bericht**
 § 243c. (1) Eine Aktiengesellschaft, deren Aktien zum Handel auf einem geregelten Markt im Sinn des § 1 Abs. 2 BörseG zugelassen sind oder die ausschließlich andere Wertpapiere als Aktien auf einem solchen Markt emittiert und deren Aktien mit Wissen der Gesellschaft über ein multilaterales Handelssystem im Sinn des § 1 Z 9 WAG 2007 gehandelt werden, hat einen Corporate Governance-Bericht aufzustellen, der zumindest die folgenden Angaben enthält:
@@ -2042,7 +2042,7 @@ Anm. 4: gemäß BGBl. II Nr. 318/2024 ab 2024: 50 Millionen Euro)
 - 6. die Angaben nach § 238 Abs. 1 Z 15 bis 17 und 19 bis 21, § 239 Abs. 1 Z 2 und Z 5 und § 241 Z 2, 4, 5 und 6 können unterbleiben.
 
 ## § 267
-<!-- {"label":"§ 267","id":"NOR40181530","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
+<!-- {"label":"§ 267","id":"NOR40195733","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **NEUNTER TITEL**
 **Konzernlagebericht, konsolidierter Corporate Governance-Bericht**
@@ -2057,7 +2057,7 @@ Anm. 4: gemäß BGBl. II Nr. 318/2024 ab 2024: 50 Millionen Euro)
 - 5. die Verwendung von Finanzinstrumenten, sofern dies für die Beurteilung der Vermögens-, Finanz- und Ertragslage wesentlich (§ 189a Z 10) ist; diesfalls sind anzugeben
   - a) die Risikomanagementziele und methoden, einschließlich der Methoden zur Absicherung aller wichtigen Arten geplanter Transaktionen, die im Rahmen der Bilanzierung von Sicherungsgeschäften angewandt werden, und
   - b) bestehende Preisänderungs-, Ausfall-, Liquiditäts- und Cashflow-Risiken.
-(3a) Bei einem Mutterunternehmen, dessen Aktien zum Handel auf einem geregelten Markt im Sinn des § 1 Abs. 2 BörseG zugelassen sind oder das ausschließlich andere Wertpapiere als Aktien auf einem solchen Markt emittiert und dessen Aktien mit Wissen der Gesellschaft über ein multilaterales Handelssystem im Sinne des § 1 Z 9 WAG 2007 gehandelt werden, hat der Konzernlagebericht auch die Angaben nach § 243a Abs. 1 zu enthalten.
+(3a) Bei einem Mutterunternehmen, dessen Aktien zum Handel auf einem geregelten Markt im Sinn des § 1 Z 2 BörseG 2018 zugelassen sind oder das ausschließlich andere Wertpapiere als Aktien auf einem solchen Markt emittiert und dessen Aktien mit Wissen der Gesellschaft über ein multilaterales Handelssystem im Sinne des § 1 Z 24 WAG 2018 gehandelt werden, hat der Konzernlagebericht auch die Angaben nach § 243a Abs. 1 zu enthalten.
 (3b) Bei einem Mutterunternehmen nach § 189a Z 1 lit. a hat der Konzernlagebericht auch die Angaben nach § 243a Abs. 2 zu enthalten. Diese haben sich auf das interne Kontroll- und das Risikomanagementsystem des Konzerns im Zusammenhang mit der Aufstellung des Konzernabschlusses zu beziehen.
 (4) § 251 Abs. 3 über die Zusammenfassung von Konzernanhang und Anhang ist entsprechend anzuwenden.
 
@@ -2085,10 +2085,10 @@ Verfolgt der Konzern in Bezug auf einen oder mehrere dieser Belange kein Konzept
 (7) Ein Mutterunternehmen (§ 189a Z 6), das österreichischem Recht unterliegt, ist von der Verpflichtung zur Aufstellung einer konsolidierten nichtfinanziellen Erklärung befreit, wenn dieses Mutterunternehmen (befreites Unternehmen) und seine Tochterunternehmen in den Konzernlagebericht oder gesonderten konsolidierten nichtfinanziellen Bericht eines anderen Unternehmens einbezogen sind, der im Einklang mit der Bilanz-Richtlinie aufgestellt wurde. Ist das Mutterunternehmen zwar nach § 245 von der Aufstellung eines Teilkonzernabschlusses und Teilkonzernlageberichts befreit, nicht aber von der konsolidierten nichtfinanziellen Erklärung, hat es einen gesonderten konsolidierten nichtfinanziellen Bericht nach Abs. 6 aufzustellen.
 
 ## § 267b
-<!-- {"label":"§ 267b","id":"NOR40189000","since":"2016-12-06","amended_by":"BGBl. I Nr. 20/2017"} -->
+<!-- {"label":"§ 267b","id":"NOR40195734","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Konsolidierter Corporate-Governance Bericht**
-§ 267b. Ein Mutterunternehmen, dessen Aktien zum Handel auf einem geregelten Markt im Sinn des § 1 Abs. 2 BörseG zugelassen sind oder das ausschließlich andere Wertpapiere als Aktien auf einem solchen Markt emittiert und dessen Aktien mit Wissen des Unternehmens über ein multilaterales Handelssystem im Sinn des § 1 Z 9 WAG 2007 gehandelt werden, hat einen konsolidierten Corporate Governance-Bericht aufzustellen, der die in § 243c vorgeschriebenen Angaben enthält, wobei die erforderlichen Anpassungen vorzunehmen sind, um die Lage der insgesamt in die Konsolidierung einbezogenen Unternehmen bewerten zu können. § 251 Abs. 3 ist entsprechend anzuwenden.
+§ 267b. Ein Mutterunternehmen, dessen Aktien zum Handel auf einem geregelten Markt im Sinn des § 1 Z 2 BörseG 2018 zugelassen sind oder das ausschließlich andere Wertpapiere als Aktien auf einem solchen Markt emittiert und dessen Aktien mit Wissen des Unternehmens über ein multilaterales Handelssystem im Sinn des § 1 Z 24 WAG 2018 gehandelt werden, hat einen konsolidierten Corporate Governance-Bericht aufzustellen, der die in § 243c vorgeschriebenen Angaben enthält, wobei die erforderlichen Anpassungen vorzunehmen sind, um die Lage der insgesamt in die Konsolidierung einbezogenen Unternehmen bewerten zu können. § 251 Abs. 3 ist entsprechend anzuwenden.
 
 ## § 267c
 <!-- {"label":"§ 267c","id":"NOR40189001","since":"2016-12-06","amended_by":"BGBl. I Nr. 20/2017"} -->
