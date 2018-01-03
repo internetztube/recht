@@ -1752,7 +1752,7 @@ Verfolgt die Gesellschaft in Bezug auf einen oder mehrere der in Abs. 2 genannte
 <!-- {"label":"§ 243c","id":"NOR40200915","since":"2018-01-03","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **Corporate Governance-Bericht**
-§ 243c. (1) Eine Aktiengesellschaft, deren Aktien zum Handel auf einem geregelten Markt im Sinn des § 1 Abs. 2 BörseG zugelassen sind oder die ausschließlich andere Wertpapiere als Aktien auf einem solchen Markt emittiert und deren Aktien mit Wissen der Gesellschaft über ein multilaterales Handelssystem im Sinn des § 1 Z 9 WAG 2007 gehandelt werden, hat einen Corporate Governance-Bericht aufzustellen, der zumindest die folgenden Angaben enthält:
+§ 243c. (1) Eine Aktiengesellschaft, deren Aktien zum Handel auf einem geregelten Markt im Sinn des § 1 Z 2 BörseG 2018 zugelassen sind oder die ausschließlich andere Wertpapiere als Aktien auf einem solchen Markt emittiert und deren Aktien mit Wissen der Gesellschaft über ein multilaterales Handelssystem im Sinn des § 1 Z 24 WAG 2018 gehandelt werden, hat einen Corporate Governance-Bericht aufzustellen, der zumindest die folgenden Angaben enthält:
 - 1. die Nennung eines in Österreich oder am jeweiligen Börseplatz allgemein anerkannten Corporate Governance Kodex;
 - 2. die Angabe, wo dieser öffentlich zugänglich ist;
 - 3. soweit sie von diesem abweicht, eine Erklärung, in welchen Punkten und aus welchen Gründen diese Abweichung erfolgt;
