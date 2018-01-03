@@ -400,11 +400,11 @@ bei Mitgliedern des Prüfungsverbandes (Abs. 1) und bei von Privatstiftungen gem
 § 30. Der Vorstand hat die Änderung jeder in das Firmenbuch eingetragenen Tatsache und jede Änderung der Satzung dem Firmenbuchgericht unverzüglich bekanntzugeben; die FMA hat diesbezügliche Bescheide dem Firmenbuchgericht abschriftlich zu übermitteln. § 204 zweiter Satz des Aktiengesetzes 1965 gilt sinngemäß.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40174406","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
+<!-- {"label":"§ 31","id":"NOR40195738","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Zwangsstrafe**
 § 31. (1) Erfüllt eine Sparkasse eine in diesem Bundesgesetz begründete Verpflichtung nicht, so ist sie mit Bescheid aufzufordern, ihrer Verpflichtung innerhalb einer angemessenen Frist nachzukommen.
-(2) Für die Vollstreckung eines Bescheides nach Abs. 1 tritt an die Stelle des im § 5 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1991 – VVG, BGBl. Nr. 53/1991, vorgesehenen Betrags der Betrag von 30 000 Euro.
+(Anm.: Abs. 2 aufgehoben durch Art. 41 Z 1, BGBl. I Nr. 107/2017)
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40020792","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
