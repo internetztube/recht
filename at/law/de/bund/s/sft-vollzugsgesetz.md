@@ -36,7 +36,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 
 (2) Zur Verfolgung der in Abs. 1 genannten Übertretungen kann die FMA unbeschadet der Anwendung des § 2 die in § 22b des Finanzmarktaufsichtbehördengesetzes (FMABG), BGBl. I Nr. 97/2001, angeführten Befugnisse ausüben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40185892","since":"2016-08-02"} -->
+<!-- {"label":"§ 4","id":"NOR40195741","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Strafbestimmungen betreffend juristische Personen**
 § 4. (1) Die FMA kann Geldstrafen gegen juristische Personen verhängen, wenn natürliche Personen, die entweder allein oder als Teil eines Organs der juristischen Person gehandelt haben und eine Führungsposition innerhalb der juristischen Person aufgrund
@@ -49,7 +49,7 @@ innehaben, gegen die in § 3 Abs. 1 angeführten Verpflichtungen verstoßen habe
 - 1. bei einem Verstoß gemäß § 3 Abs. 1 Z 1 oder 2 bis zu 5 Millionen Euro oder
 - 2. bei einem Verstoß gemäß § 3 Abs. 1 Z 3 bis zu 15 Millionen Euro
 oder bis zum Dreifachen des aus dem Verstoß erzielten Vermögensvorteiles oder vermiedenen Verlustes, soweit sich dieser beziffern lässt, oder bis zu 10 vH des jährlichen Gesamtumsatzes, der im letzten verfügbaren vom Leitungsorgan gebilligten Abschluss ausgewiesen ist. Handelt es sich bei der juristischen Person um eine Muttergesellschaft oder eine Tochtergesellschaft der Muttergesellschaft, die einen konsolidierten Abschluss nach der Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S. 19, in der Fassung der Richtlinie 2014/102/EU ABl. Nr. L 334 vom 21.11.2014 S. 86 aufzustellen hat, so ist der maßgebliche jährliche Gesamtumsatz der jährliche Gesamtumsatz oder die entsprechende Einkunftsart gemäß den einschlägigen Rechnungslegungsvorschriften, der oder die im letzten verfügbaren konsolidierten Abschluss ausgewiesen ist, der vom zuständigen Organ der Muttergesellschaft an der Spitze gebilligt wurde. Soweit die FMA die Grundlagen für den jährlichen Gesamtumsatz nicht ermitteln oder berechnen kann, hat sie diese zu schätzen. Dabei sind alle Umstände zu berücksichtigen, die für die Schätzung von Bedeutung sind.
-(4) Die FMA kann von der Bestrafung eines Verantwortlichen gemäß § 9 VStG absehen, wenn für denselben Verstoß bereits eine Verwaltungsstrafe gegen die juristische Person verhängt wird und keine besonderen Umstände vorliegen, die einem Absehen von der Bestrafung entgegenstehen.
+(Anm.: Abs. 4 aufgehoben durch Art. 39 Z 1, BGBl. I Nr. 107/2017)
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40185893","since":"2016-08-02"} -->
@@ -94,11 +94,11 @@ es sei denn, die Meldung ist vorsätzlich unwahr abgegeben worden. Dem Arbeitgeb
 (2) Die FMA hat die ESMA über jede Veröffentlichung gemäß § 6 Abs. 1 gleichzeitig mit der Veröffentlichung zu unterrichten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40185897","since":"2016-08-02"} -->
+<!-- {"label":"§ 9","id":"NOR40195742","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Besondere Verfahrensbestimmungen**
-§ 9. (1) Bei Verwaltungsstrafverfahren gemäß § 3 Abs. 1 und § 4 Abs. 1 und 2 gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
-(2) Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz oder der Verordnung (EU) 2015/2365 tritt an die Stelle des in § 5 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1991 (VVG), BGBl. Nr. 53/1991, vorgesehenen Betrags der Betrag von 30 000 Euro.
+§ 9.
+(Anm.: Abs. 1 und 2 aufgehoben durch Art. 39 Z 2, BGBl. I Nr. 107/2017)
 (3) Die von der FMA gemäß diesem Bundesgesetz verhängten Geldstrafen fließen dem Bund zu.
 
 ## § 10
