@@ -953,13 +953,13 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (10) Bei der Zusammenarbeit mit den zuständigen Stellen anderer Mitgliedstaaten der Europäischen Union oder anderen EWR-Vertragsstaaten sind die Verschwiegenheitsbestimmungen des Art. 34 der Verordnung (EU) Nr. 537/2014 einzuhalten.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40186152","since":"2016-10-01"} -->
+<!-- {"label":"§ 73","id":"NOR40195140","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Gegenseitige Anerkennung der mitgliedstaatlichen oder EWR-vertragsstaatlichen Regelungen**
 § 73. (1) Bei der Anwendung der Rechtsvorschriften und Aufsichtsregeln ist das Herkunftslandprinzip anzuwenden. Es gelten die Rechtsvorschriften und Aufsichtsregeln des Herkunftsstaats.
 (2) Unbeschadet Abs. 1 unterliegen gemäß § 70 anerkannte Prüfungsgesellschaften in Bezug auf in Österreich durchgeführte Abschlussprüfungen der Qualitätssicherungsprüfung im Herkunftsstaat und der Aufsicht der APAB.
 (3) Bei der Prüfung konsolidierter Abschlüsse dürfen dem Abschlussprüfer oder der Prüfungsgesellschaft, der bzw. die die Abschlussprüfung einer in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen EWR-Vertragsstaat niedergelassenen Tochtergesellschaft durchführt, für diese Abschlussprüfung in Bezug auf Registrierung, Qualitätssicherungsprüfung, Prüfungsstandards, Berufsgrundsätze und Unabhängigkeit keine zusätzlichen Anforderungen auferlegt werden.
-(4) Werden die Wertpapiere eines Unternehmens, das seinen eingetragenen Sitz in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen EWR-Vertragsstaat hat, auf einem geregelten Markt gemäß § 1 Abs. 2 Börsegesetz 1989 (BörseG), BGBl Nr. 555/1989, in Österreich gehandelt, dürfen dem Abschlussprüfer oder der Prüfungsgesellschaft, der oder die die Prüfung des Jahresabschlusses oder des konsolidierten Abschlusses dieses Unternehmens durchführt, in Bezug auf Registrierung, Qualitätssicherung, Prüfungsstandards, Berufsgrundsätze und Unabhängigkeit keine zusätzlichen Anforderungen auferlegt werden.
+(4) Werden die Wertpapiere eines Unternehmens, das seinen eingetragenen Sitz in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen EWR-Vertragsstaat hat, auf einem geregelten Markt gemäß § 1 Z 2 Börsegesetz 2018 (BörseG 2018), BGBl Nr. 107/2017, in Österreich gehandelt, dürfen dem Abschlussprüfer oder der Prüfungsgesellschaft, der oder die die Prüfung des Jahresabschlusses oder des konsolidierten Abschlusses dieses Unternehmens durchführt, in Bezug auf Registrierung, Qualitätssicherung, Prüfungsstandards, Berufsgrundsätze und Unabhängigkeit keine zusätzlichen Anforderungen auferlegt werden.
 (5) Ist ein Abschlussprüfer oder eine Prüfungsgesellschaft infolge einer Zulassung gemäß § 2 Z 2 oder 3 oder § 74 registriert und erteilt dieser Abschlussprüfer oder diese Prüfungsgesellschaft Bestätigungsvermerke in Bezug auf Jahresabschlüsse oder konsolidierte Abschlüsse gemäß § 75 Abs. 1, unterliegt der Abschlussprüfer oder die Prüfungsgesellschaft hinsichtlich der Aufsicht, der Qualitätssicherungsprüfungen, Inspektionen, Untersuchungen und Sanktionen der APAB.
 
 ## § 74
@@ -973,13 +973,13 @@ neuerlich eine Bescheinigung erteilt, ist diese auf einen Zeitraum von höchsten
 (3) Über die Zulassung von Abschlussprüfern, die in einem Drittstaat zugelassen sind, entscheidet die APAB mit Bescheid.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40186154","since":"2016-10-01"} -->
+<!-- {"label":"§ 75","id":"NOR40195141","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Registrierung von Abschlussprüfern**
-§ 75. (1) Abschlussprüfer aus Drittstaaten sind verpflichtet, sich nach den Bestimmungen des § 52 und § 53 registrieren zu lassen, wenn sie beabsichtigen, den Bestätigungsvermerk für einen gesetzlich vorgeschriebenen Jahresabschluss oder konsolidierten Abschluss eines Unternehmens mit Sitz außerhalb der Europäischen Union oder dem EWR, dessen übertragbare Wertpapiere oder andere von ihm ausgegebene Wertpapiere auf einem geregelten Markt im Sinne des § 1 Abs. 2 BörseG, in Österreich zum Handel zugelassen sind, zu erteilen, es sei denn, das Unternehmen gibt ausschließlich Schuldtitel aus, die eines der folgenden Merkmale aufweisen:
-- 1. sie wurden vor dem 31. Dezember 2010 zum Handel an einem geregelten Markt im Sinne des § 1 Abs. 2 BörseG in einem Mitgliedstaat der Europäischen Union oder einem anderen EWR-Vertragsstaat mit einer Mindeststückelung von 50 000 Euro oder, wenn es sich um Schuldtitel handelt, die auf eine andere Währung als Euro lauten, mit einer Mindeststückelung, deren Wert am Ausgabetag mindestens 50 000 Euro entspricht, zugelassen oder
-- 2. sie wurden ab dem 31. Dezember 2010 zum Handel an einem geregelten Markt im Sinne des § 1 Abs. 2 BörseG in einem Mitgliedstaat der Europäischen Union oder einem anderen EWR-Vertragsstaat mit einer Mindeststückelung von 100 000 Euro am Ausgabetag oder, wenn es sich um Schuldtitel handelt, die auf eine andere Währung als Euro lauten, mit einer Mindeststückelung, deren Wert am Ausgabetag mindestens 100 000 Euro entspricht, zugelassen.
-(2) Kein Erfordernis der Registrierung im öffentlichen Register gemäß § 52 und § 53 besteht für Abschlussprüfer, die Bestätigungsvermerke für Jahresabschlüsse oder Konzernabschlüsse von Emittenten gemäß § 90 Abs. 1 Z 2 BörseG erteilen.
+§ 75. (1) Abschlussprüfer aus Drittstaaten sind verpflichtet, sich nach den Bestimmungen des § 52 und § 53 registrieren zu lassen, wenn sie beabsichtigen, den Bestätigungsvermerk für einen gesetzlich vorgeschriebenen Jahresabschluss oder konsolidierten Abschluss eines Unternehmens mit Sitz außerhalb der Europäischen Union oder dem EWR, dessen übertragbare Wertpapiere oder andere von ihm ausgegebene Wertpapiere auf einem geregelten Markt im Sinne des § 1 Z 2 BörseG 2018, in Österreich zum Handel zugelassen sind, zu erteilen, es sei denn, das Unternehmen gibt ausschließlich Schuldtitel aus, die eines der folgenden Merkmale aufweisen:
+- 1. sie wurden vor dem 31. Dezember 2010 zum Handel an einem geregelten Markt im Sinne des § 1 Z 2 BörseG 2018 in einem Mitgliedstaat der Europäischen Union oder einem anderen EWR-Vertragsstaat mit einer Mindeststückelung von 50 000 Euro oder, wenn es sich um Schuldtitel handelt, die auf eine andere Währung als Euro lauten, mit einer Mindeststückelung, deren Wert am Ausgabetag mindestens 50 000 Euro entspricht, zugelassen oder
+- 2. sie wurden ab dem 31. Dezember 2010 zum Handel an einem geregelten Markt im Sinne des § 1 Z 2 BörseG 2018 in einem Mitgliedstaat der Europäischen Union oder einem anderen EWR-Vertragsstaat mit einer Mindeststückelung von 100 000 Euro am Ausgabetag oder, wenn es sich um Schuldtitel handelt, die auf eine andere Währung als Euro lauten, mit einer Mindeststückelung, deren Wert am Ausgabetag mindestens 100 000 Euro entspricht, zugelassen.
+(2) Kein Erfordernis der Registrierung im öffentlichen Register gemäß § 52 und § 53 besteht für Abschlussprüfer, die Bestätigungsvermerke für Jahresabschlüsse oder Konzernabschlüsse von Emittenten gemäß § 129 Abs. 1 Z 2 BörseG 2018 erteilen.
 (3) Bestätigungsvermerke gemäß Abs. 1 und 2 für Jahresabschlüsse oder Konzernabschlüsse, die von Abschlussprüfern aus Drittstaaten erteilt worden sind, die nicht im öffentlichen Register gemäß § 52 und § 53 eingetragen sind, haben in Österreich keine Rechtswirkung.
 (4) Der Abschlussprüfer hat die Prüfungen des Jahres- und Konzernabschlusses in Übereinstimmung mit
 - 1. den internationalen Prüfungsstandards gemäß § 269a UGB,
@@ -1000,13 +1000,13 @@ durchzuführen.
 (10) Mit dem Erlöschen oder dem Wegfall der Zulassung im Drittstaat ist die Eintragung im öffentlichen Register in Österreich zu löschen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40186155","since":"2016-10-01"} -->
+<!-- {"label":"§ 76","id":"NOR40195142","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Registrierung von Prüfungsgesellschaften**
-§ 76. (1) Prüfungsgesellschaften aus Drittstaaten sind verpflichtet, sich nach den Bestimmungen des § 52 und § 54 registrieren zu lassen, wenn sie beabsichtigen, den Bestätigungsvermerk für einen gesetzlich vorgeschriebenen Jahresabschluss oder konsolidierten Abschluss einer Gesellschaft mit Sitz außerhalb der Europäischen Union oder dem EWR, deren übertragbare Wertpapiere oder andere von ihr ausgegebene Wertpapiere auf einem geregelten Markt im Sinne des § 1 Abs. 2 BörseG in Österreich zum Handel zugelassen sind, zu erteilen, es sei denn, das Unternehmen gibt ausschließlich Schuldtitel aus, die eines der folgenden Merkmale aufweisen:
-- 1. sie wurden vor dem 31. Dezember 2010 zum Handel an einem geregelten Markt im Sinne des § 1 Abs. 2 BörseG in einem Mitgliedstaat der Europäischen Union oder einem anderen EWR-Vertragsstaat mit einer Mindeststückelung von 50 000 Euro oder, wenn es sich um Schuldtitel handelt, die auf eine andere Währung als Euro lauten, mit einer Mindeststückelung, deren Wert am Ausgabetag mindestens 50 000 Euro entspricht, zugelassen oder
-- 2. sie wurden ab dem 31. Dezember 2010 zum Handel an einem geregelten Markt im Sinne des § 1 Abs. 2 BörseG in einem Mitgliedstaat der Europäischen Union oder einem anderen EWR-Vertragsstaat mit einer Mindeststückelung von 100 000 Euro am Ausgabetag oder, wenn es sich um Schuldtitel handelt, die auf eine andere Währung als Euro lauten, mit einer Mindeststückelung, deren Wert am Ausgabetag mindestens 100 000 Euro entspricht, zugelassen.
-(2) Kein Erfordernis der Registrierung im öffentlichen Register gemäß § 52 und § 54 besteht für Prüfungsgesellschaften, die Bestätigungsvermerke für Jahresabschlüsse oder Konzernabschlüsse von Emittenten gemäß § 90 Abs. 1 Z 2 BörseG erteilen.
+§ 76. (1) Prüfungsgesellschaften aus Drittstaaten sind verpflichtet, sich nach den Bestimmungen des § 52 und § 54 registrieren zu lassen, wenn sie beabsichtigen, den Bestätigungsvermerk für einen gesetzlich vorgeschriebenen Jahresabschluss oder konsolidierten Abschluss einer Gesellschaft mit Sitz außerhalb der Europäischen Union oder dem EWR, deren übertragbare Wertpapiere oder andere von ihr ausgegebene Wertpapiere auf einem geregelten Markt im Sinne des § 1 Z 2 BörseG 2018 in Österreich zum Handel zugelassen sind, zu erteilen, es sei denn, das Unternehmen gibt ausschließlich Schuldtitel aus, die eines der folgenden Merkmale aufweisen:
+- 1. sie wurden vor dem 31. Dezember 2010 zum Handel an einem geregelten Markt im Sinne des § 1 Z 2 BörseG 2018 in einem Mitgliedstaat der Europäischen Union oder einem anderen EWR-Vertragsstaat mit einer Mindeststückelung von 50 000 Euro oder, wenn es sich um Schuldtitel handelt, die auf eine andere Währung als Euro lauten, mit einer Mindeststückelung, deren Wert am Ausgabetag mindestens 50 000 Euro entspricht, zugelassen oder
+- 2. sie wurden ab dem 31. Dezember 2010 zum Handel an einem geregelten Markt im Sinne des § 1 Z 2 BörseG 2018 in einem Mitgliedstaat der Europäischen Union oder einem anderen EWR-Vertragsstaat mit einer Mindeststückelung von 100 000 Euro am Ausgabetag oder, wenn es sich um Schuldtitel handelt, die auf eine andere Währung als Euro lauten, mit einer Mindeststückelung, deren Wert am Ausgabetag mindestens 100 000 Euro entspricht, zugelassen.
+(2) Kein Erfordernis der Registrierung im öffentlichen Register gemäß § 52 und § 54 besteht für Prüfungsgesellschaften, die Bestätigungsvermerke für Jahresabschlüsse oder Konzernabschlüsse von Emittenten gemäß § 129 Abs. 1 Z 2 BörseG 2018 erteilen.
 (3) Bestätigungsvermerke gemäß Abs. 1 und 2 für Jahresabschlüsse oder Konzernabschlüsse, die von Prüfungsgesellschaften aus Drittstaaten erteilt worden sind, die zu diesem Zeitpunkt nicht im öffentlichen Register gemäß § 52 und § 54 eingetragen sind, haben in Österreich keine Rechtswirkung.
 (4) Die Prüfungsgesellschaft hat die Prüfungen des Jahres- und Konzernabschlusses in Übereinstimmung mit
 - 1. den internationalen Prüfungsstandards gemäß § 269a UGB,
@@ -1077,7 +1077,7 @@ ausnehmen.
 (7) Bei der Offenlegung von Informationen aus Drittstaaten oder gegenüber Drittstaaten sind Art. 37 und Art. 38 der Verordnung (EU) Nr. 537/2014 anzuwenden.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40186158","since":"2016-08-12"} -->
+<!-- {"label":"§ 79","id":"NOR40195143","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **4. Teil**
 **Schluss- und Übergangsbestimmungen**
@@ -1087,7 +1087,7 @@ ausnehmen.
 - 2. jede nachfolgende Änderung der in Z 1 genannten Vorschriften,
 - 3. den ersten Marktüberwachungsbericht gemäß Art. 27 Abs. 2 der Verordnung (EU) Nr. 537/2014,
 - 4. die in § 78 Abs. 2 und 5 genannten Vereinbarungen zur Zusammenarbeit,
-- 5. die Nichtanwendung der Bestimmungen der Verordnung (EU) Nr. 537/2014 betreffend die Aufsicht und Qualitätssicherung, soweit Unternehmen im Sinne des Art. 2 Abs. 3 der Verordnung (EU) Nr. 537/2014 nicht an einem geregelten Markt im Sinne des § 1 Abs. 2 BörseG zugelassen sind.
+- 5. die Nichtanwendung der Bestimmungen der Verordnung (EU) Nr. 537/2014 betreffend die Aufsicht und Qualitätssicherung, soweit Unternehmen im Sinne des Art. 2 Abs. 3 der Verordnung (EU) Nr. 537/2014 nicht an einem geregelten Markt im Sinne des § 1 Z 2 BörseG 2018 zugelassen sind.
 (2) Der Bundesminister für Finanzen hat folgende Mitteilungen an die Europäische Kommission zu übermitteln:
 - 1. die Benennung der APAB als zuständige Behörde im Sinne des Art. 32 Abs. 4a der Richtlinie 2006/43/EG und des Art. 20 Abs. 1 lit. c der Verordnung (EU) Nr. 537/2014,
 - 2. die Nichtanwendung der Bestimmungen der Verordnung (EU) Nr. 537/2014 auf Unternehmen im Sinne des Art. 2 Abs. 3 der Verordnung (EU) Nr. 537/2014, außer diese Unternehmen haben Wertpapiere begeben, welche an einem geregelten Markt eines Mitgliedstaats der Europäischen Union oder eines anderen EWR- Vertragsstaats im Sinn des Art. 4 Abs. 1 Nr. 21 der Richtlinie 2014/65/EU gehandelt werden.

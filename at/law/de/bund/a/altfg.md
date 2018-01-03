@@ -13,11 +13,11 @@ language_status: "official"
 # Alternativfinanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40173573","since":"2015-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40195727","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz regelt die Zulässigkeit der Finanzierung durch alternative Finanzinstrumente.
-(2) Vom Anwendungsbereich dieses Bundesgesetzes ausgenommen sind Emittenten, die über eine Konzession nach dem Bankwesengesetz – BWG, BGBl. Nr. 532/1993, dem Wertpapieraufsichtsgesetz 2007 – WAG 2007, BGBl. I Nr. 60/2007, dem Alternativen Investmentfonds-Manager-Gesetz – AIFMG, BGBl. I Nr. 135/2013, dem Zahlungsdienstegesetz – ZaDiG, BGBl. I Nr. 66/2009, dem Versicherungsaufsichtsgesetz – VAG, BGBl. Nr. 569/1978, oder dem E-Geldgesetz 2010, BGBl. I Nr. 107/2010, verfügen.
+(2) Vom Anwendungsbereich dieses Bundesgesetzes ausgenommen sind Emittenten, die über eine Konzession nach dem Bankwesengesetz – BWG, BGBl. Nr. 532/1993, dem Wertpapieraufsichtsgesetz 2018 – WAG 2018, BGBl. I Nr. 107/2017, dem Alternativen Investmentfonds-Manager-Gesetz – AIFMG, BGBl. I Nr. 135/2013, dem Zahlungsdienstegesetz – ZaDiG, BGBl. I Nr. 66/2009, dem Versicherungsaufsichtsgesetz – VAG, BGBl. Nr. 569/1978, oder dem E-Geldgesetz 2010, BGBl. I Nr. 107/2010, verfügen.
 (3) Auf Emittenten, die nicht vom Geltungsbereich dieses Bundesgesetzes erfasst sind oder die freiwillig einen Prospekt gemäß § 7 Abs. 8 des Kapitalmarktgesetzes – KMG, BGBl. Nr. 625/1991, erstellen, sowie auf Emissionen, deren Gesamtwerte die in § 4 Abs. 1 und 2 festgelegten Obergrenzen übersteigen, ist das KMG anzuwenden. Die in § 3 Abs. 1 Z 1 bis 9 sowie Z 11 bis 14 KMG genannten Ausnahmen von der Prospektpflicht gelten auch für den Anwendungsbereich dieses Bundesgesetzes.
 
 ## § 2
@@ -61,12 +61,12 @@ Die Vereinbarung über den Erwerb eines alternativen Finanzinstruments darf kein
 (9) Die vom Emittenten gemäß Abs. 1 bereitgestellten Informationen sind von einem Wirtschaftstreuhänder, einem in die Liste einer Rechtsanwaltskammer eingetragenen Rechtsanwalt, einem Notar, einer Wirtschaftskammer, einem Unternehmensberater, einem Vermögensberater oder im Fall von Geschäftsanteilen an einer Genossenschaft vom zuständigen Revisionsverband hinsichtlich ihrer Kohärenz, Vollständigkeit und Verständlichkeit zu prüfen. Diese Prüfung beinhaltet auch die Kohärenz der Vertragsbedingungen mit den Informationen gemäß Abs. 1. Sofern diese Kriterien erfüllt sind, ist über die erfolgte Prüfung eine Bestätigung auszustellen. Dieser Prüfer darf keinem Interessenkonflikt unterliegen, insbesondere in Bezug auf Auftragsverhältnisse zu Plattformbetreiber und Emittent. Alternativ zu einer Prüfung kann der Emittent eine Versicherung über die Prüfungsinhalte abschließen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40173577","since":"2015-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40195728","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Besondere Anforderungen an Betreiber einer Internetplattform**
-§ 5. (1) Betreiber einer Internetplattform sind zur Vermittlung von alternativen Finanzinstrumenten zwischen Anlegern und Emittenten berechtigt, sofern sie im Fall der Vermittlung von Veranlagungen über eine Berechtigung nach § 94 Z 75 GewO 1994 oder im Fall der Vermittlung solcher alternativer Finanzinstrumente, welche von § 1 Z 6 WAG 2007 erfasst werden, über eine Konzession nach § 4 Abs. 1 WAG 2007 verfügen. Betreiber einer Internetplattform dürfen nicht gleichzeitig über eine Konzession nach dem BWG, dem AIFMG, dem ZaDiG, dem VAG, oder dem E-Geldgesetz 2010 verfügen. Die Einhaltung der Pflichten der Abs. 2 bis 7 ersetzt nicht die Einhaltung der Vorschriften der GewO 1994 oder des WAG 2007.
+§ 5. (1) Betreiber einer Internetplattform sind zur Vermittlung von alternativen Finanzinstrumenten zwischen Anlegern und Emittenten berechtigt, sofern sie im Fall der Vermittlung von Veranlagungen über eine Berechtigung nach § 94 Z 75 GewO 1994 oder im Fall der Vermittlung solcher alternativer Finanzinstrumente, welche von § 1 Z 7 WAG 2018 erfasst werden, über eine Konzession nach § 4 Abs. 1 WAG 2018 verfügen. Betreiber einer Internetplattform dürfen nicht gleichzeitig über eine Konzession nach dem BWG, dem AIFMG, dem ZaDiG, dem VAG, oder dem E-Geldgesetz 2010 verfügen. Die Einhaltung der Pflichten der Abs. 2 bis 7 ersetzt nicht die Einhaltung der Vorschriften der GewO 1994 oder des WAG 2018.
 (2) Betreiber einer Internetplattform haben,
-- 1. sofern auf sie nicht die Bestimmungen des WAG 2007 anwendbar sind, die Bestimmungen über Maßnahmen zur Verhinderung der Geldwäsche und der Terrorismusfinanzierung gemäß §§ 365m bis 365z GewO 1994 in Bezug auf Emittenten und Anleger einzuhalten, und
+- 1. sofern auf sie nicht die Bestimmungen des WAG 2018 anwendbar sind, die Bestimmungen über Maßnahmen zur Verhinderung der Geldwäsche und der Terrorismusfinanzierung gemäß §§ 365m bis 365z GewO 1994 in Bezug auf Emittenten und Anleger einzuhalten, und
 - 2. die Identitäten der Emittenten, welche ihre Internetplattform nutzen, sowie bei Abschluss eines Vertrages über den Erwerb von alternativen Finanzinstrumenten über die Internetplattform des Betreibers, jene des Anlegers, festzustellen.
 (3) Betreiber einer Internetplattform haben zumindest folgende Informationen auf ihrer Internetplattform zur Verfügung zu stellen:
 - 1. Angaben über den Betreiber der Internetplattform: Rechtsform, Firma, Sitz, Angabe der Organwalter, Angabe der Eigentümer sowie Offenlegung aller mit wenigstens 25% beteiligten wirtschaftlichen Eigentümer, im Fall von juristischen Personen mit Firmenbuchauszug, Unternehmensgegenstand, aktueller Jahresabschluss im Sinne der §§ 277 bis 279 UGB oder Eröffnungsbilanz;
