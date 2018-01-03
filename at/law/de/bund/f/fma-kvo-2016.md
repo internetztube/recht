@@ -72,13 +72,16 @@ verfügen; ferner die
   - e) Privatstiftungen gemäß § 1 Abs. 1 Z 8 VAG 2016 sind;
   - f) Zweckgesellschaften gemäß § 1 Abs. 1 Z 9 VAG 2016 sind;
 - 3. Kostenpflichtige gemäß den in § 1 Z 3 genannten Bestimmungen,
-  - a) die Geschäfte mit meldepflichtigen Instrumenten gemäß § 64 WAG 2007 getätigt haben (meldepflichtige Institute);
-  - b) deren meldepflichtige Instrumente an einem geregelten Markt oder einer sonstigen Wertpapierbörse gemäß § 2 BörseG zugelassen waren, jedoch mit Ausnahme des Bundes (Emittenten);
-  - c) die über eine Konzession als Wertpapierfirma gemäß § 3 Abs. 1 WAG 2007 oder als Wertpapierdienstleistungsunternehmen gemäß § 4 Abs. 1 WAG 2007 verfügen, ferner Unternehmen der Vertragsversicherung, die Vermittlungsgeschäfte im Sinne von § 6 Abs. 3 VAG 2016 und fallweise in Verbindung mit § 69 Abs. 2 oder § 83 Abs. 1 VAG 2016 durchgeführt haben, Verwaltungsgesellschaften gemäß § 5 Abs. 1 InvFG 2011, die Dienstleistungen gemäß § 5 Abs. 2 Z 3 oder 4 InvFG 2011 erbracht haben, AIFM gemäß § 4 AIFMG, die Dienstleistungen gemäß § 4 Abs. 4 Z 1 oder Z 2 lit. a oder c AIFMG erbracht haben, und Zentralverwahrer, die Dienstleistungen erlaubterweise gemäß Art. 17 Abs. 5 in Verbindung mit Art. 18 CSDR erbracht haben (Erbringer von Wertpapierdienstleistungen);
-  - d) die als zentrale Gegenpartei gemäß Art. 2 Nr. 1 EMIR im Inland niedergelassen sind (zentrale Gegenpartei);
+  - a) die Geschäfte mit gegenüber der FMA meldepflichtigen Instrumenten gemäß Art. 26 Abs. 1 und 2 MiFIR getätigt haben (meldepflichtige Institute);
+  - b) deren meldepflichtige Instrumente gemäß Art. 26 Abs. 2 MiFIR an einem geregelten Markt oder einer sonstigen Wertpapierbörse gemäß § 3 Abs. 2 BörseG 2018 zugelassen oder mit Zustimmung des Emittenten in den Handel an einem multilateralen Handelssystem (MTF) oder einem organisierten Handelssystem (OTF) einbezogen waren, jedoch mit Ausnahme des Bundes (Emittenten);
+  - c) die über eine Konzession als Wertpapierfirma gemäß § 3 Abs. 1 WAG 2018 oder als Wertpapierdienstleistungsunternehmen gemäß § 4 Abs. 1 WAG 2018 verfügen, oder über eine Zweigstelle gemäß § 19 WAG 2018 im Inland tätige Wertpapierfirmen, ferner Unternehmen der Vertragsversicherung, die Vermittlungsgeschäfte im Sinne von § 6 Abs. 3 VAG 2016 und fallweise in Verbindung mit § 69 Abs. 2 oder § 83 Abs. 1 VAG 2016 durchgeführt haben, Verwaltungsgesellschaften gemäß § 5 Abs. 1 InvFG 2011, die Dienstleistungen gemäß § 5 Abs. 2 Z 3 oder 4 InvFG 2011 erbracht haben, AIFM gemäß § 4 AIFMG, die Dienstleistungen gemäß § 4 Abs. 4 Z 1 oder Z 2 lit. a oder c AIFMG erbracht haben, und Zentralverwahrer, die Dienstleistungen erlaubterweise gemäß Art. 17 Abs. 5 in Verbindung mit Art. 18 CSDR erbracht haben (Erbringer von Wertpapierdienstleistungen);
+  - d) die als Betreiber von Marktinfrastrukturen
+    - aa) eine von der FMA beaufsichtigte Wertpapierbörse gemäß § 1 Z 1 BörseG 2018 betreiben, insbesondere Börseunternehmen, die über eine Konzession zum Betrieb einer Wertpapierbörse gemäß § 3 Abs. 1 BörseG 2018 oder den Vorgängerbestimmungen verfügen (Wertpapierbörsen);
+    - bb) als zentrale Gegenpartei gemäß Art. 2 Nr. 1 EMIR im Inland niedergelassen sind (zentrale Gegenpartei);
+    - cc) als Zentralverwahrer gemäß Art. 2 Abs. 1 Nr. 1 CSDR im Inland niedergelassen sind (Zentralverwahrer);
   - e) die als Clearingmitglied gemäß Art. 2 Nr. 14 EMIR an einer in lit. d genannten zentralen Gegenpartei teilnehmen (Clearingmitglieder);
   - f) die über eine Konzession als Betriebliche Vorsorgekasse gemäß § 18 Abs. 1 BMSVG, als Verwaltungsgesellschaft gemäß § 5 Abs. 1 InvFG 2011, als Kapitalanlagegesellschaft für Immobilien gemäß § 2 Abs. 1 ImmoInvFG oder als AIFM gemäß § 4 Abs. 1 AIFMG verfügen oder als AIFM gemäß § 1 Abs. 5 Z 1 AIFMG registriert sind, ferner gemäß § 36 Abs. 2 InvFG 2011 oder gemäß § 33 AIFMG errichtete Zweigstellen und Nicht-EU-AIFM gemäß § 39 Abs. 3 AIFMG (Verwalter kollektiver Portfolios);
-  - g) die als Zentralverwahrer gemäß Art. 2 Abs. 1 Nr. 1 CSDR im Inland niedergelassen sind (Zentralverwahrer);
+  - g) die im Inland über eine Zulassung als Administrator gemäß Art. 34 der BMR verfügen oder als Administrator gemäß Art. 34 der BMR registriert sind (Administratoren);
 - 4. Kostenpflichtige gemäß § 35 PKG, die über eine Konzession zum Betrieb einer Pensionskasse gemäß § 8 PKG verfügen.
 (2) Die Erstattungspflicht besteht auch dann, wenn die Voraussetzungen nach Abs. 1 nicht während des ganzen FMA-Geschäftsjahres vorlagen.
 (3) Fehlbeträge und Forderungen aus der Ist-Kostenverrechnung vorangegangener FMA-Geschäftsjahre, die auf Grund teilweiser oder vollständiger Uneinbringlichkeit im Jahresabschluss der FMA abgeschrieben werden müssen, sind den Kosten des jeweiligen Rechnungskreises (§ 19 Abs. 1 Z 1 bis 4 FMABG) bzw. des jeweiligen Subrechnungskreises (§ 10 Z 1 bis 3, § 13 Z 1 bis 7) für das Folgejahr hinzuzurechnen.
@@ -111,10 +114,11 @@ verfügen; ferner die
   - a) § 248 Abs. 2, 4 und 8 VAG 2016 in Verbindung mit § 1 Z 1 der Versicherungsunternehmen Meldeverordnung – VU-MV, BGBl. II Nr. 217/2015,
   - b) § 79 Abs. 3 VAG 2016 in Verbindung mit § 1 der kleine Versicherungsvereine Rechnungslegungsverordnung – kV-RLV, BGBl. II Nr. 168/2015,
 - 3. für den Rechnungskreis 3:
-  - a) §§ 2 Abs. 2 und 3, 64, 73, 74 und 90 WAG 2007 in Verbindung mit § 16 Abs. 2 und § 17 Abs. 1 und 2,
-  - b) § 5 Abs. 2 ZGVG in Verbindung mit § 18 Abs. 2,
+  - a) Art. 26 und 27 MiFIR, §§ 2 Abs. 2 und 3, 71, 72 und 89 WAG 2018 in Verbindung mit § 15 Abs. 3, § 16 Abs. 2 und § 17 Abs. 1 und 2,
+  - b) § 5 Abs. 2 ZGVG in Verbindung mit § 19 Abs. 2,
   - c) § 56 Abs. 6 AIFMG, § 45a Abs. 2 BMSVG, § 144 Abs. 2 InvFG 2011 und § 2 Abs. 13 ImmoInvFG jeweils in Verbindung mit § 20 Abs. 2,
   - d) § 11 Abs. 3 ZvVG in Verbindung mit § 21 Abs. 3 sowie
+  - e) § 12 Abs. 2 RW-VG in Verbindung mit § 21 Abs. 2 sowie
 - 4. für den Rechnungskreis 4: § 35 Abs. 1 in Verbindung mit § 30a Abs. 1 PKG.
 (2) Die von den Kostenpflichtigen gemäß § 3 Abs. 1 Z 1 bis 4 zu erstattenden Datenmeldungen gemäß Abs. 1 oder den entsprechenden Vorgängerbestimmungen für das vorangegangene Geschäftsjahr zur Berechnung der Kosten gemäß § 4 und der Vorauszahlungsbeträge gemäß § 9 sind der FMA spätestens bis zum 30. Juni des Folgejahres zu übermitteln. Im Übrigen gelten die Fristen für die in Abs. 1 aufgeführten Meldungen.
 (3) Weicht das Geschäftsjahr des Kostenpflichtigen vom Kalenderjahr ab, so ist jenes Geschäftsjahr des Kostenpflichtigen das vorangegangene Geschäftsjahr, das bis zum 31. Dezember jenes FMA-Geschäftsjahres, für das die Ist-Kostenverrechnung durchgeführt wird, endet; enden mehrere Geschäftsjahre des Kostenpflichtigen bis zum 31. Dezember jenes FMA-Geschäftsjahres, für das die Ist-Kostenverrechnung durchgeführt wird, so gelten diese als vorangegangenes Geschäftsjahr im Sinne des Abs. 2.
@@ -131,7 +135,7 @@ verfügen; ferner die
 - 1. eine Berechnung des Kostenanteils auf Basis der letztvorliegenden Datenmeldung gemäß § 6 oder den entsprechenden Vorgängerbestimmungen zuzüglich eines Zuschlages vorzunehmen oder
 - 2. hilfsweise den Kostenanteil in Höhe der Beträge gemäß Abs. 4 oder § 14 Abs. 3 Z 3 festzusetzen.
 (3) Der Zuschlag gemäß Abs. 2 Z 1 berechnet sich wie folgt:
-/Dokumente/Bundesnormen/NOR40196659/image001.png
+/Dokumente/Bundesnormen/NOR40196675/image001.png
 wobei Folgendes gilt:
 - 1. n ist die Anzahl der lückenlos aufeinander folgenden Jahre, für die die FMA die Basis der Berechnung der Kosten auf Basis der letztvorliegenden Datenmeldung festzusetzen hat;
 - 2. b ist die für die letzte Vorperiode für den jeweiligen Kostenpflichtigen errechenbare Bemessungsgrundlage.
@@ -147,8 +151,9 @@ wobei Folgendes gilt:
 - 9. eines Clearingmitgliedes mit der Mindestpauschale gemäß § 14 Abs. 3 Z 5,
 - 10. eines der in § 3 Abs. 1 Z 3 lit. f genannten Kostenpflichtigen mit der Mindestpauschale gemäß § 14 Abs. 3 Z 6 oder 7,
 - 11. eines Zentralverwahrers mit der Mindestpauschale gemäß § 14 Abs. 3 Z 8
+- 12. eines Administrators mit der Mindestpauschale gemäß § 14 Abs. 3 Z 9
 festzusetzen.
-(5) Im Falle des Abs. 4 ist die FMA berechtigt, den Kostenanteil eines Kostenpflichtigen, dem eine Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 WAG 2007 erteilt wurde, auf Grundlage der im Rahmen der Konzessionierung gemäß § 3 Abs. 8 WAG 2007 in Verbindung mit § 4 Abs. 3 Z 3 BWG vorzulegenden Budgetrechnung festzusetzen. § 17 bleibt hierbei unberührt.
+(5) Im Falle des Abs. 4 ist die FMA berechtigt, den Kostenanteil eines Kostenpflichtigen, dem eine Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 WAG 2018 erteilt wurde, auf Grundlage der im Rahmen der Konzessionierung gemäß § 3 Abs. 8 WAG 2018 in Verbindung mit § 4 Abs. 3 Z 3 BWG vorzulegenden Budgetrechnung festzusetzen. § 17 bleibt hierbei unberührt.
 (6) Liegen für ein Mitgliedinstitut einer Sicherungseinrichtung (§ 3 Abs. 1 Z 1 lit. c) keine Datenmeldungen vor, so wird dieses Mitgliedinstitut bei der gemäß § 56 Abs. 2 ESAEG vorgesehenen Bildung der Summe der nach § 69a Abs. 2 BWG festgestellten Kostenzahlen der dieser Sicherungseinrichtung zugehörigen Mitgliedsinstitute unter Anwendung der Bestimmungen über die behördliche Kostenfestsetzung gemäß Abs. 1 bis 3 berücksichtigt.
 
 ## § 8
