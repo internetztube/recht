@@ -154,13 +154,13 @@ Provisionsberechtigt ist der Makler, dessen Verdienstlichkeit an der Vermittlung
 § 18. Von § 4 Abs. 2, § 6, § 7 und § 13 kann nicht zum Nachteil des Auftraggebers abgegangen werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12038531","since":"1996-07-01"} -->
+<!-- {"label":"§ 19","id":"NOR40195287","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **3. Teil: HANDELSMAKLER**
 **Allgemeine Bestimmungen**
 **Begriff**
 § 19. (1) Handelsmakler ist, wer als Makler gewerbsmäßig Geschäfte über Gegenstände des Handelsverkehrs vermittelt.
-(2) Die für Freie Makler im Sinn des § 57 BörseG, BGBl. Nr. 555/1989, geltenden Vorschriften und Handelsbräuche bleiben unberührt.
+(Anm.: Abs. 2 aufgehoben durch Art. 31 Z 1, BGBl. I Nr. 107/2017)
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12038532","since":"1996-07-01"} -->
