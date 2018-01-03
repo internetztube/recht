@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40194852","since":"2017-07-18","amended_by":"BGBl. I Nr. 93/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40198697","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
 
 § 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I,
@@ -142,7 +142,7 @@ Die Einbringung des Antrags zur Beschlussfassung der Bundesregierung über die v
 Der Bundesminister für Finanzen hat die Oesterreichische Nationalbank vor der Abberufung eines von ihr namhaft gemachten Mitglieds anzuhören; bei Gefahr in Verzug ist jedoch unter gleichzeitiger Verständigung der Oesterreichischen Nationalbank das betreffende Mitglied des Vorstandes sofort abzuberufen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40020493","since":"2001-08-08"} -->
+<!-- {"label":"§ 8","id":"NOR40198698","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
 
 **Aufsichtsrat**
 § 8. (1) Der Aufsichtsrat der FMA besteht aus dem Vorsitzenden, dem Stellvertreter des Vorsitzenden, vier weiteren Mitgliedern sowie zwei kooptierten Mitgliedern. Der Vorsitzende, der Stellvertreter und die weiteren Mitglieder des Aufsichtsrates, ausgenommen die kooptierten Mitglieder, sind vom Bundesminister für Finanzen zu bestellen. Für die Funktion des Stellvertreters des Vorsitzenden sowie zweier weiterer Mitglieder des Aufsichtsrates sind von der Oesterreichischen Nationalbank Personen namhaft zu machen. Der Aufsichtsrat hat zusätzlich zwei von der Wirtschaftskammer Österreich namhaft gemachte Mitglieder zu kooptieren, denen jedoch kein Stimmrecht zukommt. Zu Mitgliedern des Aufsichtsrates dürfen nur geeignete und zuverlässige Personen bestellt oder kooptiert werden, die nicht vom Wahlrecht in den Nationalrat ausgeschlossen sind.
@@ -249,7 +249,7 @@ Für jeden Vertreter haben die genannten Institutionen einen im Sinne des Abs. 3
 (3) Die Meldungen gemäß Abs. 2 sind in standardisierter Form mittels elektronischer Übermittlung zu erstatten. Die Übermittlung hat bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt zu gebenden Mindestanforderungen, zu entsprechen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40155645","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 14","id":"NOR40198699","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
 
 **Personal**
 § 14. (1) Der Vorstand der FMA ist berechtigt, Arbeitnehmer in der erforderlichen Anzahl durch Dienstvertrag einzustellen. Auf das Dienstverhältnis der Arbeitnehmer sind, soweit sich aus § 15 nicht anderes ergibt, das Angestelltengesetz, BGBl. Nr. 292/1921, und die für Arbeitnehmer in der privaten Wirtschaft geltenden sonstigen Rechtsvorschriften anzuwenden. Der Vorstand ist weiters berechtigt, Dienstverhältnisse nach den arbeitsrechtlichen Bestimmungen, insbesondere durch Kündigung, zu beenden. Die Kündigung und Funktionsenthebung von Funktionsträgern der zweiten Führungsebene bedarf der Genehmigung des Aufsichtsrates. Bei Entlassung von Funktionsträgern der zweiten Führungsebene ist gleichzeitig der Vorsitzende des Aufsichtsrates zu verständigen.
@@ -297,7 +297,7 @@ Für jeden Vertreter haben die genannten Institutionen einen im Sinne des Abs. 3
 (7) Der Vorstand hat den Mitgliedern des Aufsichtsrates und den kostenpflichtigen Institutionen im Wege von deren gesetzlicher Interessensvertretung aussagekräftige Informationen über die wesentlichen Positionen des Finanzplans und des Investitions- und Stellenplans ehestmöglich, in der Regel zwei Wochen vor der betreffenden Sitzung des Aufsichtsrates, zu übermitteln. Der Vorstand hat hierbei erforderlichenfalls jene Informationen zu bezeichnen, über die die Amtsverschwiegenheit zu wahren ist. Die kostenpflichtigen Institutionen sind berechtigt, zu den übermittelten Informationen im Wege ihrer gesetzlichen Interessensvertretung sowie durch innerhalb dieser Interessensvertretung bestehende Fachorganisationen Stellung zu nehmen. Der Vorstand ist verpflichtet, solche Stellungnahmen dem Aufsichtsrat unverzüglich zur Kenntnis zu bringen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40185913","since":"2016-08-02","amended_by":"BGBl. I Nr. 73/2016"} -->
+<!-- {"label":"§ 18","id":"NOR40198700","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
 
 **Jahresabschluss**
 § 18. (1) Die FMA hat für das vergangene Geschäftsjahr den Jahresabschluss in Form der Jahresbilanz und der Gewinn- und Verlustrechnung unter Beachtung der Fristen gemäß Abs. 3 aufzustellen. Im Übrigen sind die Bestimmungen des dritten Buches des Unternehmensgesetzbuches – UGB, DRGBl. 1897 S 219, auf den Jahresabschluss anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt ist. Die von der Oesterreichischen Nationalbank mitgeteilten direkten Kosten der Bankenaufsicht gemäß § 79 Abs. 4b BWG, soweit sie acht Millionen Euro nicht übersteigen, sowie gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 Abs. 4b BWG, soweit sie zwei Millionen Euro nicht übersteigen, sowie gemäß § 6 Abs. 6 ESAEG, soweit sie 500 000 Euro nicht übersteigen, und der Versicherungsaufsicht gemäß § 182 Abs. 7 VAG 2016, soweit sie 500 000 Euro nicht übersteigen, sind in der Gewinn- und Verlustrechnung der FMA unter den sonstigen betrieblichen Aufwendungen gesondert auszuweisen.
@@ -308,7 +308,7 @@ Für jeden Vertreter haben die genannten Institutionen einen im Sinne des Abs. 3
 (6) Der Vorstand hat den geprüften und vom Aufsichtsrat genehmigten Jahresabschluss in der Internet-Homepage der FMA zu veröffentlichen und eine Hinweisbekanntmachung mit Angabe der Internet-Adresse der FMA in der Wiener Zeitung oder einem anderen im gesamten Bundesgebiet erhältlichen Bekanntmachungsblatt zu veranlassen. Der Jahresabschluss ist jeweils bis zur Veröffentlichung des nächstfolgenden Jahresabschlusses zur Einsicht im Internet bereit zu halten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40185914","since":"2016-08-02","amended_by":"BGBl. I Nr. 73/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40198701","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
 
 **Kosten der Aufsicht**
 § 19. (1) Die FMA hat für jeden der in § 2 Abs. 1 bis 4 genannten Aufsichtsbereiche einen eigenen Rechnungskreis zu bilden. Sie hat bei der internen Organisation für die weitestmögliche direkte Zuordnung der Aufsichtskosten (Personal- und Sachaufwand, Abschreibungen und sonstige Aufwendungen) zu diesen Rechnungskreisen Vorsorge zu treffen. Jene Kosten, die einem bestimmten Rechnungskreis nicht direkt zugeordnet werden können, sind gemäß Abs. 2 auf die einzelnen Rechnungskreise aufzuteilen. Diese Rechnungskreise sind:
@@ -344,11 +344,11 @@ Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Koste
 (4) Im Finanzplan ist die Rücklage und deren Dotierung entsprechend vorzusehen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40104878","since":"2009-04-01","amended_by":"BGBl. I Nr. 22/2009"} -->
+<!-- {"label":"§ 21","id":"NOR40195829","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Amtshilfe**
 § 21. (1) Alle Organe des Bundes, der Länder und der Gemeinden sind im Rahmen ihres gesetzlichen Wirkungsbereiches zur Hilfeleistung an die FMA verpflichtet. Dies gilt auch für den Hauptverband der Sozialversicherungsträger, soweit die von diesem erteilten Auskünfte für die von der FMA zu führenden Verwaltungsverfahren und Verwaltungsstrafverfahren erforderlich sind.
-(2) Die Gerichte, der Bundesminister für Finanzen im Rahmen seiner Aufgaben nach den in § 2 genannten Bundesgesetzen, die Oesterreichische Nationalbank im Rahmen ihrer bundesgesetzlichen Aufgaben sowie ihrer Aufgaben im Rahmen des Europäischen Systems der Zentralbanken (ESZB), die Übernahmekommission, die E-Control GmbH, die Bundeswettbewerbsbehörde sowie das zuständige Börseunternehmen nach dem BörseG arbeiten mit der FMA in wechselseitiger Hilfeleistung zusammen.
+(2) Die Gerichte, der Bundesminister für Finanzen im Rahmen seiner Aufgaben nach den in § 2 genannten Bundesgesetzen, die Oesterreichische Nationalbank im Rahmen ihrer bundesgesetzlichen Aufgaben sowie ihrer Aufgaben im Rahmen des Europäischen Systems der Zentralbanken (ESZB), die Übernahmekommission, die E-Control GmbH, die Bundeswettbewerbsbehörde sowie das zuständige Börseunternehmen nach dem BörseG 2018 arbeiten mit der FMA in wechselseitiger Hilfeleistung zusammen.
 (3) Eine Amtshilfeleistung der FMA an Organe der Finanzverwaltung, insbesondere gemäß § 158 Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, findet nicht statt.
 (4) Die Organe des öffentlichen Sicherheitsdienstes haben der FMA über deren Ersuchen zur Sicherung der Aufsichtsbefugnisse gemäß § 2 im Rahmen ihres gesetzlichen Wirkungsbereiches Hilfe zu leisten, wenn ansonsten die Vereitelung der angeordneten Maßnahmen droht.
 (5) Die Finanzprokuratur kann die FMA über deren Ersuchen entgeltlich vertreten.
@@ -374,7 +374,7 @@ berechtigt und verpflichtet.
 (2) Insofern die FMA eine Empfehlung, eine Aufforderung oder einen Beschluss der Europäischen Aufsichtsbehörde oder der Europäischen Kommission gemäß Art. 17, 18 oder 19 der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 oder (EU) Nr. 1095/2010 befolgt, kann sie den Bescheid abweichend von § 68 Abs. 3 AVG unter den in Art. 17, 18 oder 19 vorgesehenen Voraussetzungen auch zum Nachteil der Partei oder von Beteiligten abändern.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40189921","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 22","id":"NOR40198702","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
 
 **Verfahrensbestimmungen**
 § 22. (1) Die FMA ist zur Vollstreckung der von ihr erlassenen Bescheide, mit Ausnahme der Verwaltungsstrafbescheide, zuständig. Weiters ist die FMA zur Vollstreckung sämtlicher Entscheidungen, ausgenommen Verwaltungsstrafen, der Teilnehmer des ESFS im Rahmen jeweils des Art. 28 der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 oder (EU) Nr. 1095/2010 befugt. Das Verwaltungsvollstreckungsgesetz 1991 – VVG, BGBl. Nr. 53, ist, soweit sich aus Abs. 2 nichts anderes ergibt, anzuwenden. An die Stelle der Behörde in § 53 Abs. 1 erster Satz VStG und § 53a erster Satz VStG tritt die gemäß dem VVG zuständige Vollstreckungsbehörde.
@@ -387,14 +387,14 @@ berechtigt und verpflichtet.
 (5) Abweichend von § 9 Abs. 2 VStG wird die Bestellung von verantwortlichen Beauftragten für die Einhaltung der Bestimmungen der in § 2 genannten Gesetze, die mit Verwaltungsstrafe bedroht sind, erst rechtswirksam, nachdem bei der FMA eine schriftliche Mitteilung über die Bestellung samt einem Nachweis der Zustimmung des Bestellten eingelangt ist. Dies gilt nicht für die Bestellung von verantwortlichen Beauftragten auf Verlangen der Behörde gemäß § 9 Abs. 2 VStG.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40168730","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 22a","id":"NOR40195831","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Säumnisgebühr**
 § 22a. Kommt ein der Aufsicht der FMA gemäß § 1 unterliegendes Unternehmen oder eine sonstige Person oder Einrichtung
 - 1. den Pflichten oder Anordnungen gemäß
   - a) § 44 BWG,
-  - b) § 73 Abs. 2 und 4 WAG 2007,
-  - c) § 74 Abs. 2 und 4 WAG 2007,
+  - b) § 71 Abs. 2 und 4 WAG 2018,
+  - c) § 72 Abs. 2 und 4 WAG 2018,
   - d) § 21 Abs. 8 PKG,
   - e) § 30a Abs. 1 PKG,
   - f) § 36 Abs. 2 und 3 PKG,
@@ -403,7 +403,7 @@ berechtigt und verpflichtet.
   - i) § 249 Abs. 1 zweiter Satz VAG 2016,
 - 2. den Vorlagepflichten auf Grund einer Anordnung gemäß
   - a) § 70 Abs. 1 Z 1 und 2 BWG,
-  - b) § 91 Abs. 3 Z 1 bis 4 und 8 WAG 2007,
+  - b) § 90 Abs. 3 Z 1 bis 4 und 9 WAG 2018,
   - c) § 33 Abs. 3 Z 1 und 2 PKG,
   - d) § 79 Abs. 3 Z 3 VAG 2016,
   - e) § 248 Abs. 8 VAG 2016 oder
@@ -441,9 +441,9 @@ ______________
 (2) Der von der Veröffentlichung oder Beauskunftung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung oder Beauskunftung gemäß Abs. 1 in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung oder Beauskunftung festgestellt, so hat die FMA die Veröffentlichung oder Beauskunftung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wird einer Beschwerde gegen einen Bescheid, der gemäß Abs. 1 bekannt gemacht worden ist, in einem Verfahren vor den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung oder Beauskunftung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn der Bescheid aufgehoben wird.
 
 ## § 22d
-<!-- {"label":"§ 22d","id":"NOR40194854","since":"2018-01-01","amended_by":"BGBl. I Nr. 93/2017"} -->
+<!-- {"label":"§ 22d","id":"NOR40195834","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
-§ 22d. (1) Besteht der Verdacht einer Übertretung gemäß § 98 Abs. 1 und 1a BWG, § 66 Abs. 1 ZaDiG, § 29 Abs. 1 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 Abs. 1 WAG 2007, § 48 Abs. 1 Z 1 BörseG, § 4 Abs. 1 Z 1 ZvVG, § 47 PKG, § 4 Abs. 1 RW-VG oder § 329 VAG 2016, so hat die FMA unabhängig von der Einleitung eines Strafverfahrens die den verdächtigen Geschäftsbetrieb ausübenden Unternehmen mit Verfahrensanordnung zur Herstellung des der Rechtsordnung entsprechenden Zustandes innerhalb einer angemessenen, von der FMA zu bestimmenden Frist aufzufordern. Kommt ein aufgefordertes Unternehmen dieser Aufforderung innerhalb der gesetzten Frist nicht nach, so hat die FMA mit Bescheid die zur Herstellung des der Rechtsordnung entsprechenden Zustandes jeweils notwendigen Maßnahmen, wie die Schließung von Teilen des Betriebes oder die Schließung des gesamten Betriebes zu verfügen.
+§ 22d. (1) Besteht der Verdacht einer Übertretung gemäß § 98 Abs. 1 und 1a BWG, § 66 Abs. 1 ZaDiG, § 29 Abs. 1 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 WAG 2018, § 105 Abs. 1 Z 1 und 2 BörseG 2018, § 4 Abs. 1 Z 1 ZvVG, § 47 PKG, § 4 Abs. 1 RW-VG oder § 329 VAG 2016, so hat die FMA unabhängig von der Einleitung eines Strafverfahrens die den verdächtigen Geschäftsbetrieb ausübenden Unternehmen mit Verfahrensanordnung zur Herstellung des der Rechtsordnung entsprechenden Zustandes innerhalb einer angemessenen, von der FMA zu bestimmenden Frist aufzufordern. Kommt ein aufgefordertes Unternehmen dieser Aufforderung innerhalb der gesetzten Frist nicht nach, so hat die FMA mit Bescheid die zur Herstellung des der Rechtsordnung entsprechenden Zustandes jeweils notwendigen Maßnahmen, wie die Schließung von Teilen des Betriebes oder die Schließung des gesamten Betriebes zu verfügen.
 (2) Liegen die Voraussetzungen für die Erlassung eines Bescheides gemäß Abs. 1 zweiter Satz nicht mehr vor und ist zu erwarten, dass in Hinkunft jene konzessionsrechtlichen Vorschriften, deren Nichteinhaltung für die Maßnahmen nach Abs. 1 zweiter Satz bestimmend waren, von dem Unternehmen eingehalten werden, das die Tätigkeit ausüben will, so hat die FMA auf Antrag dieses Unternehmens die mit Bescheid gemäß Abs. 1 zweiter Satz getroffenen Maßnahmen ehestens zu widerrufen.
 
 ## § 22e
@@ -507,11 +507,6 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (9) Bei der Berechnung der Vorauszahlungsbeträge für das Geschäftsjahr 2004 sind die Kosten der FMA im Rumpfgeschäftsjahr 2002 (1. April bis 31. Dezember 2002) um ein Drittel zu erhöhen.
 (10) Die FMA ist verpflichtet, den sich auf der Grundlage eines jeden Jahresabschlusses aus der Abschreibung des von der Bundes-Wertpapieraufsicht übernommenen abnutzbaren Anlagevermögens errechnenden Betrag bis zum 31. Juli des darauf folgenden Jahres auf das vom Bundesministerium für Finanzen bekannt zu gebende Konto dem Bund zu überweisen.
 (11) Die FMA kann ab Kundmachung des Bundesgesetzes BGBl. I Nr. 141/2006 für die in diesem Bundesgesetz enthaltenen bewilligungspflichtigen Tatbestände in der Gebührenverordnung angemessene Gebühren festsetzen.
-
-## § 26a
-<!-- {"label":"§ 26a","id":"NOR40076171","since":"2006-03-31"} -->
-
-§ 26a. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG vorgesehenen Betrages von 726 Euro der Betrag von 30 000 Euro.
 
 ## § 26b
 <!-- {"label":"§ 26b","id":"NOR40094694","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
