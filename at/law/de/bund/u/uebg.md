@@ -13,7 +13,7 @@ language_status: "official"
 # Übernahmegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40171504","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40195745","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **1. Teil**
 **Allgemeines**
@@ -26,7 +26,7 @@ language_status: "official"
 - 5. Börsetag: ein Tag, an dem das Handelssystem der Wiener Börse zum Geschäftsabschluß zur Verfügung steht.
 - 6. Gemeinsam vorgehende Rechtsträger: natürliche oder juristische Personen, die mit dem Bieter auf der Grundlage einer Absprache zusammenarbeiten, um die Kontrolle über die Zielgesellschaft zu erlangen oder auszuüben, insbesondere durch Koordination der Stimmrechte, oder die aufgrund einer Absprache mit der Zielgesellschaft zusammenarbeiten, um den Erfolg des Übernahmeangebots zu verhindern. Hält ein Rechtsträger eine unmittelbare oder mittelbare kontrollierende Beteiligung (§ 22 Abs. 2 und 3) an einem oder mehreren anderen Rechtsträgern, so wird vermutet, dass alle diese Rechtsträger gemeinsam vorgehen; dasselbe gilt, wenn mehrere Rechtsträger eine Absprache über die Ausübung ihrer Stimmrechte bei der Wahl der Mitglieder des Aufsichtsrats getroffen haben.
 - 7. Betriebsrat: ein Betriebsrat im Sinn des § 50 Abs. 1 ArbVG oder eine vergleichbare Arbeitnehmervertretung. Falls der Bieter oder die Zielgesellschaft über keine Arbeitnehmervertreter verfügt, bestehen die Pflichten gegenüber den Arbeitnehmern selbst.
-- 8. Geregelter Markt: ein Markt gemäß § 1 Abs. 2 BörseG.
+- 8. Geregelter Markt: ein Markt gemäß § 1 Z 2 Börsegesetz 2018 – BörseG 2018, BGBl. I Nr. 107/2017,.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40078249","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
@@ -77,12 +77,12 @@ language_status: "official"
 (3) Zur Geheimhaltung sind auch Aktionäre der Zielgesellschaft verpflichtet, mit denen der Bieter unter Hinweis auf die Vertraulichkeit über den Erwerb von Anteilsrechten verhandelt oder die sonst vom Bieter oder von der Zielgesellschaft Kenntnis von geheimzuhaltenden Tatsachen erlangen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40078253","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
+<!-- {"label":"§ 7","id":"NOR40195746","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Angebotsunterlage**
 § 7. Der Bieter hat eine Angebotsunterlage zu erstellen, die mindestens folgende Angaben enthalten muß:
 - 1. den Inhalt des Angebots;
-- 2. Angaben zum Bieter, insbesondere, wenn es sich um eine Gesellschaft handelt, Rechtsform, Firma und Sitz der Gesellschaft; weiters Angaben über mittelbare und unmittelbare Beteiligungen am Bieter im Sinn der §§ 91f BörseG und seine Zugehörigkeit zu einem Konzern;
+- 2. Angaben zum Bieter, insbesondere, wenn es sich um eine Gesellschaft handelt, Rechtsform, Firma und Sitz der Gesellschaft; weiters Angaben über mittelbare und unmittelbare Beteiligungen am Bieter im Sinn der §§ 130f BörseG 2018 und seine Zugehörigkeit zu einem Konzern;
 - 3. die Beteiligungspapiere, die Gegenstand des Angebots sind;
 - 4. die für jedes Beteiligungspapier gebotene Gegenleistung sowie die bei der Bestimmung der Gegenleistung angewandte Bewertungsmethode, in den Fällen des § 26 die Grundlagen der Berechnung; weiters Angaben über die Durchführung des Angebots, insbesondere über die zur Entgegennahme von Annahmeerklärungen und zur Erbringung der Gegenleistung beauftragten Stellen;
 - 5. gegebenenfalls den prozentuellen Mindest- und Höchstanteil oder die Mindest- und Höchstzahl der Beteiligungspapiere, zu deren Erwerb sich der Bieter verpflichtet, sowie eine Darstellung der Zuteilungsregelung im Sinn des § 20;
@@ -90,7 +90,7 @@ language_status: "official"
 - 7. die Bedingungen und Rücktrittsvorbehalte, an die das Angebot gebunden ist;
 - 8. die Absichten des Bieters in Bezug auf die künftige Geschäftstätigkeit der Zielgesellschaft und, soweit vom Angebot betroffen, des Bieters, sowie in Bezug auf die Weiterbeschäftigung ihrer Arbeitnehmer und ihrer Geschäftsleitung einschließlich etwaiger wesentlicher Änderungen der Beschäftigungsbedingungen; dies betrifft insbesondere die strategische Planung des Bieters für diese Gesellschaften und deren voraussichtliche Auswirkungen auf Arbeitsplätze und Standorte;
 - 9. die Frist für die Annahme des Angebots und für die Erbringung der Gegenleistung;
-- 10. im Fall einer Gegenleistung in Form von Wertpapieren Angaben zu diesen Wertpapieren gemäß § 7 KMG und §§ 74 ff BörseG;
+- 10. im Fall einer Gegenleistung in Form von Wertpapieren Angaben zu diesen Wertpapieren gemäß § 7 KMG und §§ 46 ff BörseG 2018;
 - 11. die Bedingungen der Finanzierung des Angebots durch den Bieter;
 - 12. Angaben zu den Rechtsträgern, die gemeinsam mit dem Bieter oder, soweit diesem bekannt, gemeinsam mit der Zielgesellschaft vorgehen, im Fall von Gesellschaften auch deren Rechtsform, Firma und Sitz sowie deren Verhältnis zum Bieter beziehungsweise zur Zielgesellschaft; Angaben über vom Bieter kontrollierte Rechtsträger (§ 1 Z 6 zweiter Satz) können entfallen, wenn die kontrollierten Rechtsträger für die Entscheidung der Angebotsadressaten nicht von Bedeutung sind;
 - 13. Angaben über die gebotene Entschädigung, wenn Rechte aufgrund der Durchbrechung von Beschränkungen gemäß § 27a entzogen werden, sowie Einzelheiten über die Art, in der die Entschädigung zu zahlen ist, und die Methode, nach der sie bestimmt wird;
@@ -160,7 +160,7 @@ language_status: "official"
 (3) Verbesserungen der Gegenleistung gelten auch für zu diesem Zeitpunkt bereits erklärte Annahmen, ebenso sonstige Änderungen zugunsten des Beteiligungspapierinhabers, es sei denn, dass dieser widerspricht.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40171505","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
+<!-- {"label":"§ 16","id":"NOR40195747","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Transaktionen in Beteiligungspapieren der Zielgesellschaft**
 § 16. (1) Sobald eine Bekanntmachung betreffend ein Angebot (§ 5 Abs. 2 und 3, § 6 Abs. 2) oder eine Anzeige (§ 10 Abs. 1) erfolgt ist, dürfen der Bieter und die mit ihm gemeinsam vorgehenden Rechtsträger (§ 1 Z 6) keine rechtsgeschäftlichen Erklärungen, die auf den Erwerb von Beteiligungspapieren der Zielgesellschaft zu besseren Bedingungen als im Angebot gerichtet sind, abgeben, es sei denn, der Bieter verbessert das öffentliche Angebot (§ 15) oder die Übernahmekommission gestattet aus wichtigem Grund eine Ausnahme; solche Erklärungen sind jedenfalls unverzüglich zu veröffentlichen (§ 11 Abs. 1a).
@@ -169,7 +169,7 @@ language_status: "official"
 (4) Ist der Bieter oder ein mit ihm gemeinsam vorgehender Rechtsträger (§ 1 Z 6) ein Kreditinstitut, so ist dieses vom Verbot betreffend Transaktionen in Beteiligungspapieren der Zielgesellschaft gemäß Abs. 1 bis 3 ausgenommen, soweit die folgenden Bedingungen erfüllt werden:
 - 1. Es muss sich um Transaktionen handeln, die folgende Bestände beziehungsweise Bankgeschäfte zum Gegenstand haben:
   - a) Positionen des Handelsbuchs (§ 2 Z 35 BWG) einschließlich aus Verpflichtungen als Market Maker oder Specialist an einer österreichischen Wertpapierbörse oder einer vergleichbaren Funktion an einer ausländischen Wertpapierbörse;
-  - b) Vermögensverwaltung für Einzelkunden (§ 3 Abs. 2 Z 2 WAG);
+  - b) Vermögensverwaltung für Einzelkunden (§ 3 Abs. 2 Z 2 Wertpapieraufsichtsgesetz 2018 – WAG 2018, BGBl. I Nr. 107/2017);
   - c) das Investmentfonds- und Beteiligungsfondsgeschäft (§ 1 Abs. 1 Z 13 und 14 BWG);
   - d) das Effektenkommissionsgeschäft und Depotgeschäft (§ 1 Abs. 1 Z 5 und 7 BWG).
 - 2. Die Transaktionen entsprechen nach Art und Umfang dem Geschäftsbetrieb vergleichbarer Kreditinstitute, es sei denn, dass es sich in den Fällen der Z 1 lit. b und d um ein Geschäft handelt, das über eine auf Initiative des Kunden von diesem abgegebene Weisung abgeschlossen wird.
@@ -194,10 +194,10 @@ language_status: "official"
 § 18. Die Übernahmekommission kann in einer Stellungnahme empfehlen oder durch Bescheid anordnen, daß der Bieter oder die Zielgesellschaft ergänzende Äußerungen oder Berichtigungen gemäß § 11 Abs. 1a zu veröffentlichen oder in anderer geeigneter Weise bekanntzumachen oder bestimmte Maßnahmen zur Beeinflussung der öffentlichen Meinung zu unterlassen hat. Sie kann die Anzeige von Äußerungen vor ihrer Veröffentlichung verlangen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40078261","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
+<!-- {"label":"§ 19","id":"NOR40195748","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Frist für die Annahme des Angebots, Veröffentlichung des Ergebnisses**
-§ 19. (1) Die Frist zur Annahme des Angebots darf nicht weniger als zwei Wochen und nicht mehr als zehn Wochen ab der Veröffentlichung der Angebotsunterlage betragen.
+§ 19. (1) Die Frist zur Annahme des Angebots darf nicht weniger als vier Wochen und nicht mehr als zehn Wochen ab der Veröffentlichung der Angebotsunterlage betragen.
 (1a) Macht die Zielgesellschaft glaubhaft, dass sie durch die vom Bieter vorgesehene Annahmefrist in ihrer Geschäftstätigkeit ungebührlich behindert würde, so kann die Übernahmekommission für das Angebot eine kürzere Annahmefrist festlegen; eine Verkürzung auf unter sechs Wochen ist nur mit Zustimmung des Bieters zulässig. Macht der Vorstand oder der Aufsichtsrat der Zielgesellschaft glaubhaft, dass ihm bei einer Annahmefrist von weniger als drei Wochen eine angemessene Beurteilung des Angebots nicht zeitgerecht möglich ist, so kann die Übernahmekommission eine Annahmefrist von drei Wochen festlegen.
 (1b) Der Bieter darf sein ursprüngliches Angebot verlängern. Eine Verlängerung ist unzulässig, wenn der Bieter erklärt hat, das Angebot keinesfalls zu verlängern; dies gilt nicht, wenn ein konkurrierendes Angebot vorliegt. Der Bieter hat die Verlängerung frühestens am zweiten Börsetag nach Einlangen der Anzeige bei der Übernahmekommission und spätestens drei Börsetage vor Ablauf der ursprünglichen Annahmefrist zu veröffentlichen; die §§ 9 bis 11 gelten sinngemäß. Macht die Zielgesellschaft glaubhaft, dass sie durch die verlängerte Annahmefrist in ihrer Geschäftstätigkeit ungebührlich behindert würde, kann die Übernahmekommission eine kürzere Frist festlegen oder die Verlängerung untersagen.
 (1c) Wird ein konkurrierendes Angebot gemacht, so hat dessen Annahmefrist mindestens zwei Wochen zu umfassen und darf nicht vor Ablauf der Annahmefrist des ursprünglichen Angebots enden. Durch die Abgabe eines konkurrierenden Angebots verlängern sich die Annahmefristen für alle bereits gestellten Angebote bis zum Ende der Annahmefrist für das konkurrierende Angebot, sofern der ursprüngliche Bieter nicht den Rücktritt auf Grund eines Vorbehalts für den Fall der Abgabe eines günstigeren konkurrierenden Angebots erklärt.
@@ -376,7 +376,7 @@ Die Anzeige hat unverzüglich, spätestens aber innerhalb von 20 Börsetagen ab 
 (6) Erwirbt der Bieter Aktien, bei denen vertragliche Übertragungsbeschränkungen durchbrochen sind, so hat der Vertragspartner des veräußernden Aktionärs gegen den Bieter einen vor den ordentlichen Gerichten geltend zu machenden Anspruch auf angemessene Entschädigung in Geld. Die Entschädigungspflicht gilt in Fällen der Durchbrechung vertraglicher Stimmrechtsbeschränkungen sinngemäß. Konventionalstrafen für die Verletzung von Übertragungs- und Stimmrechtsbeschränkungen finden in solchen Fällen keine Anwendung.
 
 ## § 27b
-<!-- {"label":"§ 27b","id":"NOR40078276","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
+<!-- {"label":"§ 27b","id":"NOR40195749","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **4. Teil**
 **Internationaler Anwendungsbereich**
@@ -384,18 +384,18 @@ Die Anzeige hat unverzüglich, spätestens aber innerhalb von 20 Börsetagen ab 
 § 27b. (1) Die in Abs. 2 genannten Bestimmungen finden auf öffentliche Angebote zum Erwerb von stimmberechtigten Aktien Anwendung, die von einer Aktiengesellschaft mit Sitz im Inland ausgegeben wurden, wenn die folgenden Bedingungen erfüllt sind:
 - 1. Die Aktien sind nicht zum Handel auf einem geregelten Markt in Österreich, aber auf einem geregelten Markt eines anderen Mitgliedstaats der Europäischen Gemeinschaft oder eines Vertragsstaats des EWR zugelassen.
 - 2. Das Angebot würde dem 3. Teil dieses Bundesgesetzes unterliegen, sofern die Aktien zum Handel auf einem geregelten Markt in Österreich zugelassen wären.
-(2) Für solche Angebote gelten neben dem 1. und 5. Teil dieses Bundesgesetzes die Bestimmungen über die Unterrichtung der Arbeitnehmer der Zielgesellschaft (§ 11 Abs. 3 und § 14 Abs. 3, soweit sich diese Normen auf die Unterrichtung der Arbeitnehmer der Zielgesellschaft beziehen), über das Verhinderungsverbot und Objektivitätsgebot (§ 12), über die Verpflichtung zur Stellung eines Angebots (§§ 22 bis 23), über die Ausnahmen von der Angebotspflicht (§ 24), über die Anzeigepflicht bei kontrollierender Beteiligung (§ 25), über das Überschreiten der gesicherten Sperrminorität (§ 26a), über das Feststellungsverfahren (§ 26b), über die Änderung der Satzung (§ 27 mit Ausnahme von Abs. 1 Z 3) sowie über die Durchbrechung von Beschränkungen (§ 27a).
+(2) Für solche Angebote gelten neben dem 1. und 6. Teil dieses Bundesgesetzes die Bestimmungen über die Unterrichtung der Arbeitnehmer der Zielgesellschaft (§ 11 Abs. 3 und § 14 Abs. 3, soweit sich diese Normen auf die Unterrichtung der Arbeitnehmer der Zielgesellschaft beziehen), über das Verhinderungsverbot und Objektivitätsgebot (§ 12), über die Verpflichtung zur Stellung eines Angebots (§§ 22 bis 23), über die Ausnahmen von der Angebotspflicht (§ 24), über die Anzeigepflicht bei kontrollierender Beteiligung (§ 25), über das Überschreiten der gesicherten Sperrminorität (§ 26a), über das Feststellungsverfahren (§ 26b), über die Änderung der Satzung (§ 27 mit Ausnahme von Abs. 1 Z 3) sowie über die Durchbrechung von Beschränkungen (§ 27a).
 
 ## § 27c
-<!-- {"label":"§ 27c","id":"NOR40078277","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
+<!-- {"label":"§ 27c","id":"NOR40195750","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Aktiengesellschaften mit Sitz im Ausland und Notierung im Inland**
 § 27c. (1) Die in Abs. 2 genannten Bestimmungen finden auf öffentliche Angebote zum Erwerb von Wertpapieren mit Stimmrecht Anwendung, die von einer Aktiengesellschaft mit Sitz in einem anderen Mitgliedstaat der Europäischen Gemeinschaft oder in einem Vertragsstaat des EWR ausgegeben wurden, wenn die folgenden Bedingungen erfüllt sind:
 - 1. Die Wertpapiere sind zum Handel auf einem geregelten Markt in Österreich, aber nicht auf einem geregelten Markt des Sitzstaates der Aktiengesellschaft zugelassen.
 - 2. Die Wertpapiere wurden nicht bereits vor ihrer Zulassung in Österreich zum Handel auf einem geregelten Markt in einem dritten Mitgliedstaat der Europäischen Gemeinschaft oder in einem Vertragsstaat des EWR zugelassen und sind dort immer noch zugelassen.
-- 3. Die Aktiengesellschaft hat gemäß § 82 Abs. 11 BörseG mitgeteilt, dass Österreich für die Beaufsichtigung von öffentlichen Angeboten zuständig sein soll, wenn die Wertpapiere gleichzeitig erstmals zum Handel auf geregelten Märkten in Österreich und in einem dritten Mitgliedstaat der Europäischen Gemeinschaft oder in einem Vertragsstaat des EWR zugelassen wurden.
+- 3. Die Aktiengesellschaft hat gemäß § 119 Abs. 11 BörseG 2018 mitgeteilt, dass Österreich für die Beaufsichtigung von öffentlichen Angeboten zuständig sein soll, wenn die Wertpapiere gleichzeitig erstmals zum Handel auf geregelten Märkten in Österreich und in einem dritten Mitgliedstaat der Europäischen Gemeinschaft oder in einem Vertragsstaat des EWR zugelassen wurden.
 - 4. Das Angebot würde dem 3. Teil dieses Bundesgesetzes unterliegen, sofern die Aktiengesellschaft ihren Sitz im Inland hätte.
-(2) Für solche Angebote gelten neben dem 1. und 5. Teil dieses Bundesgesetzes die Bestimmungen über den Inhalt des Angebots und das Angebotsverfahren; das sind insbesondere §§ 4 bis 11, §§ 13 bis 21 (mit Ausnahme von § 11 Abs. 3 und § 14 Abs. 3, soweit sich diese Normen auf die Unterrichtung der Arbeitnehmer der Zielgesellschaft beziehen) sowie §§ 25a bis 26.
+(2) Für solche Angebote gelten neben dem 1. und 6. Teil dieses Bundesgesetzes die Bestimmungen über den Inhalt des Angebots und das Angebotsverfahren; das sind insbesondere §§ 4 bis 11, §§ 13 bis 21 (mit Ausnahme von § 11 Abs. 3 und § 14 Abs. 3, soweit sich diese Normen auf die Unterrichtung der Arbeitnehmer der Zielgesellschaft beziehen) sowie §§ 25a bis 26.
 (3) Sind die Wertpapiere einer Aktiengesellschaft mit Sitz in einem anderen Mitgliedstaat der Europäischen Gemeinschaft oder in einem Vertragsstaat des EWR zwar zum Handel auf einem geregelten Markt in Österreich zugelassen, findet Abs. 2 aber keine Anwendung, so kann die Übernahmekommission die Veröffentlichung der Angebotsunterlage nur untersagen, wenn die Veröffentlichung im Staat der zuständigen Aufsichtsstelle unzulässig ist. Die Übernahmekommission kann die Aufnahme zusätzlicher Angaben in die Angebotsunterlage verlangen, wenn diese Angaben für den inländischen Wertpapiermarkt spezifisch sind und wenn sie sich auf Förmlichkeiten, die bei der Annahme des Angebots und für den Erhalt der bei Schließung des Angebots fälligen Gegenleistung zu beachten sind, oder auf die steuerliche Behandlung der den Inhabern von Beteiligungspapieren angebotenen Gegenleistung beziehen; ebenso kann die Übernahmekommission die Übersetzung der Angebotsunterlage in die deutsche oder englische Sprache verlangen.
 
 ## § 27d
@@ -404,10 +404,42 @@ Die Anzeige hat unverzüglich, spätestens aber innerhalb von 20 Börsetagen ab 
 **Internationale Zusammenarbeit der Aufsichtsstellen**
 § 27d. Die Übernahmekommission und die Finanzmarktaufsichtsbehörde haben mit den Aufsichtsstellen und anderen Stellen zur Beaufsichtigung der Kapitalmärkte der anderen Mitgliedstaaten der Europäischen Gemeinschaft und Vertragsstaaten des EWR, insbesondere mit den zuständigen Stellen gemäß den Richtlinien 2001/34/EG, 2003/6/EG, 2003/71/EG und 2004/39/EG, zusammenzuarbeiten und ihnen Auskünfte zu erteilen, wenn dies zur Anwendung dieses Bundesgesetzes oder anderer auf Grund der Richtlinie 2004/25/EG erlassener Vorschriften, insbesondere in den in § 27b und § 27c genannten Fällen, erforderlich ist. Die Zusammenarbeit umfasst die Zustellung der von den zuständigen Stellen verfassten Schriftstücke sowie angemessene Unterstützung in anderer Form.
 
-## § 28
-<!-- {"label":"§ 28","id":"NOR40115344","since":"2010-01-14","amended_by":"BGBl. I Nr. 1/2010"} -->
+## § 27e
+<!-- {"label":"§ 27e","id":"NOR40195754","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **5. Teil**
+**Angebote zur Beendigung der Handelszulassung und bei bestimmten gesellschaftsrechtlichen Maßnahmen**
+**Angebote zur Beendigung der Handelszulassung**
+§ 27e. (1) Für Angebote im Sinn des § 38 Abs. 6 bis 8 BörseG 2018 gelten die Bestimmungen für Pflichtangebote nach Maßgabe der folgenden Absätze.
+(2) Der Emittent der Beteiligungspapiere, deren Handelszulassung an der Wiener Börse beendet werden soll, gilt als Zielgesellschaft.
+(3) Als gemeinsam vorgehende Rechtsträger gelten natürliche oder juristische Personen, die mit dem Bieter auf der Grundlage einer Absprache zusammenarbeiten, um die Beendigung der Handelszulassung der Zielgesellschaft zu bewirken. § 1 Z 6 zweiter Satz erster Halbsatz gilt sinngemäß.
+(4) Die Angebotsunterlage hat auch die Angabe zu enthalten, dass eine Beendigung der Handelszulassung der Zielgesellschaft beabsichtigt wird.
+(5) Das Angebot muss auf den Erwerb aller Beteiligungspapiere gerichtet sein, deren Handelszulassung widerrufen werden soll und die nicht vom Bieter oder von mit ihm gemeinsam vorgehenden Rechtsträgern (Abs. 3) gehalten werden.
+(6) Abweichend von § 25b Abs. 3 genügt es, wenn das Angebot im Zeitpunkt der Antragstellung gemäß § 38 Abs. 6 BörseG 2018 von keinen Bedingungen mehr abhängig ist.
+(7) Für den Preis des Angebots gilt § 26 mit der Maßgabe, dass der Preis weiters mindestens dem durchschnittlichen nach den jeweiligen Handelsvolumina gewichteten Börsenkurs des jeweiligen Beteiligungspapiers während der letzten fünf Börsetage vor demjenigen Tag entsprechen muss, an dem die Absicht, die Beendigung der Handelszulassung zu bewirken, bekannt gemacht wurde. Liegt der so ermittelte Preis jedoch offensichtlich unter dem tatsächlichen Wert des Unternehmens, so ist der Preis des Angebots angemessen festzulegen.
+(8) Sind dem Bieter im Rahmen des Angebots Annahmeerklärungen zugegangen, die mehr als 50 vom Hundert der Beteiligungspapiere umfassen, die Gegenstand des Angebots waren (Abs. 5), so kann ein Antrag auf Überprüfung der Gesetzmäßigkeit des angebotenen Preises (§ 26 Abs. 5) nicht auf eine angebliche Unangemessenheit des Preises gestützt werden.
+
+## § 27f
+<!-- {"label":"§ 27f","id":"NOR40195755","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+
+**Angebote bei bestimmten gesellschaftsrechtlichen Maßnahmen**
+§ 27f. (1) Auf Angebote im Sinn der §§ 148 Abs. 2a, 225 Abs. 2a und 240 Abs. 3 AktG, des § 14 Abs. 2a EU-VerschG sowie des § 12 Abs. 3 SpaltG ist § 27e nach Maßgabe der folgenden Absätze anzuwenden.
+(2) Die ihre Satzung ändernde, übertragende oder sich umwandelnde Gesellschaft gilt als Zielgesellschaft.
+(3) Als gemeinsam vorgehende Rechtsträger gelten natürliche oder juristische Personen, die mit dem Bieter auf der Grundlage einer Absprache zusammenarbeiten, um die betreffende gesellschaftsrechtliche Maßnahme (Satzungsänderung, Verschmelzung, Umwandlung oder Spaltung) zu bewirken. § 1 Z 6 zweiter Satz erster Halbsatz gilt sinngemäß.
+(4) Die Angebotsunterlage hat auch die Angabe zu enthalten, dass das Angebot aufgrund der betreffenden gesellschaftsrechtlichen Maßnahme gestellt wird und welche Auswirkungen diese Maßnahme auf die Handelszulassung der Zielgesellschaft haben wird.
+(5) Das Angebot muss auf den Erwerb aller Beteiligungspapiere gerichtet sein, die nicht vom Bieter oder von mit ihm gemeinsam vorgehenden Rechtsträgern (Abs. 3) gehalten werden.
+(6) Abweichend von § 25b Abs. 3 genügt es, wenn das Angebot im Zeitpunkt der Anmeldung der betreffenden gesellschaftsrechtlichen Maßnahme zum Firmenbuch von keinen Bedingungen mehr abhängig ist.
+
+## § 27g
+<!-- {"label":"§ 27g","id":"NOR40195756","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+
+**Anwendung auf ausländische Aktiengesellschaften**
+§ 27g. § 27e ist auch auf Emittenten von Beteiligungspapieren mit Sitz im Ausland anzuwenden, deren Handelszulassung an der Wiener Börse beendet werden soll.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40195751","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+
+**6. Teil**
 **Verfahren und Sanktionen**
 **Übernahmekommission**
 § 28. (1) Bei dem die Wiener Börse leitenden und verwaltenden Börseunternehmen wird eine Übernahmekommission eingerichtet.
@@ -484,11 +516,11 @@ In den Fällen der Z 4 bis 6 erlischt die Mitgliedschaft erst mit der Feststellu
 § 32. Der Vorsitzende der Übernahmekommission hat allgemeine Stellungnahmen (§ 28 Abs. 7 letzter Satz), die einer im Einzelfall ergangenen Stellungnahme zugrundeliegende Rechtsauffassung sowie Entscheidungen (§ 29 Abs. 1) in geeigneter Weise zu veröffentlichen, soweit diese über den Einzelfall hinausgehende Bedeutung haben; hiebei sind berechtigte Interessen des Bieters, der Zielgesellschaft und sonstiger Beteiligter an der Wahrung von Geschäftsgeheimnissen tunlichst zu berücksichtigen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40078291","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
+<!-- {"label":"§ 33","id":"NOR40195752","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Besondere Vorschriften über das Pflichtangebot, die Preisbildung und zivilrechtliche Sanktionen**
 § 33. (1) Die Übernahmekommission kann von Amts wegen oder auf Antrag einer Partei mit Wirkung für und gegen den Bieter, die gemeinsam mit ihm vorgehenden Rechtsträger (§ 1 Z 6), die Zielgesellschaft und die Inhaber von Beteiligungspapieren der Zielgesellschaft feststellen, ob
-- 1. ein Angebot unter Verletzung der Bestimmungen des 2. oder 3. Teils dieses Bundesgesetzes durchgeführt wurde, inbesondere (Anm.: richtig: insbesondere) ob bei einem Pflichtangebot der angebotene Preis den gesetzlichen Vorschriften (§ 26) nicht entsprochen hat;
+- 1. ein Angebot unter Verletzung der Bestimmungen des 2., 3. oder 5. Teils dieses Bundesgesetzes durchgeführt wurde, insbesondere ob bei einem Pflichtangebot der angebotene Preis den gesetzlichen Vorschriften (§ 26) nicht entsprochen hat;
 - 2. ein Pflichtangebot zu Unrecht nicht gestellt oder nicht angeordnet wurde oder eine gebotene Mitteilung unterlassen wurde (§§ 22 bis 25);
 - 3. zivilrechtliche Sanktionen nach § 34 eingetreten sind.
 Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
@@ -535,7 +567,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 § 36. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40195766","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 37","id":"NOR40195753","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **6. Teil**
 **In-Kraft-Treten, Schluss- und Übergangsbestimmungen**
