@@ -29,13 +29,14 @@ language_status: "official"
 - 2. Finanzinstitut:
   - a) ein Finanzinstitut gemäß § 1 Abs. 2 Z 1 bis 6 BWG;
   - b) ein Versicherungsunternehmen gemäß § 1 Abs. 1 Z 1 VAG 2016 und ein kleines Versicherungsunternehmen gemäß § 1 Abs. 1 Z 2 VAG 2016 jeweils im Rahmen des Betriebes der Lebensversicherung (Zweige 19 bis 22 gemäß Anlage A zum VAG 2016);
-  - c) eine Wertpapierfirma gemäß § 3 Abs. 1 WAG 2007 und ein Wertpapierdienstleistungsunternehmen gemäß § 4 Abs. 1 WAG 2007;
+  - c) eine Wertpapierfirma gemäß § 3 Abs. 1 WAG 2018 und ein Wertpapierdienstleistungsunternehmen gemäß § 4 Abs. 1 WAG 2018;
   - d) einen AIFM gemäß § 1 Abs. 5 und § 4 Abs. 1 AIFMG und einen Nicht-EU-AIFM gemäß § 39 Abs. 3 AIFMG;
   - e) ein E-Geldinstitut gemäß § 3 Abs. 2 E-Geldgesetz 2010;
   - f) ein Zahlungsinstitut gemäß § 7 ZaDiG;
   - g) die Post hinsichtlich ihres Geldverkehrs;
   - h) Finanzinstitute gemäß Art. 3 Z 2 lit. a bis d der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat mit dem über im Inland gelegene Zweigstellen bzw. Zweigniederlassungen ausgeübten Geschäftsbetrieb sowie im Inland gelegene Zweigstellen bzw. Zweigniederlassungen von solchen Finanzinstituten, die in Drittländern zugelassen sind.
-- 3. wirtschaftlicher Eigentümer: ein wirtschaftlicher Eigentümer gemäß § 2 WiEReG. § 2 Z 1 WiEReG ist nicht auf börsenotierte Gesellschaften anzuwenden, deren Wertpapiere zum Handel auf einem geregelten Markt in einem oder mehreren Mitgliedstaaten zugelassen sind, oder börsenotierte Gesellschaften aus Drittländern, die gemäß einer auf Grund des § 85 Abs. 10 BörseG durch die FMA zu erlassenden Verordnung Offenlegungsanforderungen unterliegen, die dem Unionsrecht entsprechen oder mit diesem vergleichbar sind. 4. Dienstleister für Trusts oder Gesellschaften: jede Person, die gewerbsmäßig eine der folgenden Dienstleistungen für Dritte erbringt:
+- 3. wirtschaftlicher Eigentümer: ein wirtschaftlicher Eigentümer gemäß § 2 WiEReG. § 2 Z 1 WiEReG ist nicht auf börsenotierte Gesellschaften anzuwenden, deren Wertpapiere zum Handel auf einem geregelten Markt in einem oder mehreren Mitgliedstaaten zugelassen sind, oder börsenotierte Gesellschaften aus Drittländern, die gemäß einer auf Grund des § 85 Abs. 10 BörseG durch die FMA zu erlassenden Verordnung Offenlegungsanforderungen unterliegen, die dem Unionsrecht entsprechen oder mit diesem vergleichbar sind.
+- 4. Dienstleister für Trusts oder Gesellschaften: jede Person, die gewerbsmäßig eine der folgenden Dienstleistungen für Dritte erbringt:
   - a) Gründung von Gesellschaften oder anderen juristischen Personen;
   - b) Ausübung der Leitungs- oder Geschäftsführungsfunktion einer Gesellschaft, der Funktion eines Gesellschafters einer Personengesellschaft oder einer vergleichbaren Funktion bei einer anderen juristischen Person oder Bestellung einer anderen Person für die zuvor genannten Funktionen;
   - c) Bereitstellung eines Sitzes, einer Geschäfts-, Post- oder Verwaltungsadresse und anderer damit zusammenhängender Dienstleistungen für eine Gesellschaft, eine Personengesellschaft oder eine andere juristische Person oder Rechtsvereinbarung;
@@ -605,7 +606,7 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 - 13. Vereinsgesetz 2002 (VerG), BGBl. I Nr. 66/2002;
 - 14. Betriebliches Mitarbeiter- und Selbständigenvorsorgegesetz (BMSVG), BGBl. I Nr. 100/2002;
 - 15. Immobilien-Investmentfondsgesetz (ImmoInvFG), BGBl. I Nr. 80/2003;
-- 16. Wertpapieraufsichtsgesetz 2007 (WAG 2007), BGBl. I Nr. 60/2007;
+- 16. Wertpapieraufsichtsgesetz 2018 – WAG 2018, BGBl. I Nr. 107/2017;
 - 17. Zahlungsdienstegesetz (ZaDiG), BGBl. I Nr. 66/2009;
 - 18. E-Geldgesetz 2010, BGBl. I Nr. 107/2010;
 - 19. Investmentfondsgesetz 2011 (InvFG 2011), BGBl. I Nr. 77/2011;
