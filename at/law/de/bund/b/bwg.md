@@ -110,7 +110,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt;
 - 26. Interner Ansatz: Ansatz oder Modell, das in den Art. 143 Abs. 1, 221, 225, 312 Abs. 2, 283, 363 und 259 Abs. 3 der Verordnung (EU) Nr. 575/2013 geregelt wird und dessen Anwendung durch ein Kreditinstitut eine Bewilligung voraussetzt;
 - 27. Risiko einer übermäßigen Verschuldung: Risiko, das aus einer faktischen oder möglichen Verschuldung eines Kreditinstitutes für dessen Stabilität entsteht und das unvorhergesehene Korrekturen seines Geschäftsplanes erfordert, einschließlich der Veräußerung von Aktivposten aus einer Notlage heraus, was zu Verlusten oder Bewertungsanpassungen der verbleibenden Aktivposten führen könnte;
 - 28. Modellrisiko: Möglicher Verlust aus den Konsequenzen von Entscheidungen, die auf den Ergebnissen von internen Ansätzen basieren und die auf Fehler in der Entwicklung, Umsetzung und Anwendung solcher Ansätze zurückgehen;
-- 29. Wertpapierdienstleistung: eine Wertpapierdienstleistung oder Anlagetätigkeit gemäß § 1 Z 2 WAG 2007;
+- 29. Wertpapierdienstleistung: eine Wertpapierdienstleistung oder Anlagetätigkeit gemäß § 1 Z 3 WAG 2018
 (Anm.: Z 30 bis 32 aufgehoben durch BGBl. I Nr. 184/2013)
 - 33. anerkannte Clearingstelle: eine Einrichtung, die
   - a) von einer staatlichen Stelle oder einer staatlich anerkannten Stelle geregelt und überwacht wird,
@@ -337,7 +337,7 @@ Zulassungen von Zweigstellen, die Kreditinstituten mit Sitz in einem Drittland e
 (4) Nach der Mitteilung gemäß Abs. 3, spätestens aber nach Ablauf einer zweimonatigen Frist, darf das Kreditinstitut gemäß Abs. 1 die Zweigstelle errichten und den Geschäftsbetrieb aufnehmen.
 (5) Das Kreditinstitut gemäß Abs. 1 hat der FMA jede Änderung der Angaben nach § 10 Abs. 2 Z 2 bis 4 und Abs. 4 Z 2 mindestens einen Monat vor der Durchführung dieser Änderung schriftlich anzuzeigen. Die FMA kann sich hierzu gemäß Abs. 3 Z 1 oder 2 äußern.
 (6) Das erstmalige Tätigwerden in Österreich im Wege des freien Dienstleistungsverkehrs erfordert eine Mitteilung der zuständigen Behörde des Herkunftsmitgliedstaates an die FMA, welche der Tätigkeiten nach Anhang I der Richtlinie 2013/36/EU ausgeübt werden sollen.
-(7) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich über eine Zweigstelle ausüben, haben die §§ 31 bis 41, 44 Abs. 3 bis 6, 60 bis 63, 65 Abs. 3a, 66 bis 68, 74 bis 75, 93 Abs. 1, 94, 95 Abs. 3 und 4 sowie je nach ihrem Geschäftsgegenstand die §§ 36, 38 bis 59, 61 bis 66 und 69 bis 71 WAG 2007, die §§ 4 und 26 bis 48 ZaDiG und die übrigen in § 69 genannten Bundesgesetze und EU-Verordnungen und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
+(7) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich über eine Zweigstelle ausüben, haben die §§ 31 bis 39a, 39e, 41, 44 Abs. 3 bis 6, 60 bis 63, 65 Abs. 3a, 66 bis 68, 74 bis 75, 93 Abs. 1, 94, 95 Abs. 3 und 4 sowie je nach ihrem Geschäftsgegenstand die §§ 47 bis 67, 69 und 70 WAG 2018 sowie Art. 14 bis 26 der Verordnung (EU) Nr. 600/2014, die §§ 4 und 26 bis 48 ZaDiG und die übrigen in § 69 genannten Bundesgesetze und EU-Verordnungen und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
 (7a) Die FMA kann verlangen, dass jedes Kreditinstitut gemäß Abs. 1 mit einer Zweigstelle in Österreich gemäß Art. 4 Abs. 1 Nummer 17 der Verordnung (EU) Nr. 575/2013 in regelmäßigen Abständen Bericht über seine Tätigkeiten in Österreich erstattet. Diese Berichte dürfen nur für statistische Zwecke oder für Informations- oder Aufsichtszwecke angefordert werden. Die FMA kann von den Kreditinstituten insbesondere jene Informationen verlangen, um beurteilen zu können, ob es sich bei der Zweigstelle um eine bedeutende Zweigstelle gemäß § 18 handelt.
 (8) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich im Wege des freien Dienstleistungsverkehrs erbringen, haben die §§ 31 bis 39a, 39e, 66 bis 68, 93 Abs. 1, 94, 95 Abs. 3 und 4 BWG sowie je nach ihrem Geschäftsgegenstand die §§ 4 und 26 bis 48 ZaDiG, die übrigen in § 69 genannten Bundesgesetze und EU-Verordnungen und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
 
@@ -782,7 +782,6 @@ Die FMA kann Maßnahmen nach Z 1 und 2 auch kumulativ anwenden.
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40282035","since":"2018-01-03","amended_by":"BGBl. I Nr. 184/2013"} -->
 
-**VI. Abschnitt: Ordnungsnormen**
 **2. Unterabschnitt: Gesellschaftsrecht**
 **Bedingte Pflichtwandelschuldverschreibungen**
 § 26. (1) Kreditinstitute in der Rechtsform einer Aktiengesellschaft dürfen Schuldverschreibungen ausgeben, die in ihren vertraglichen Bedingungen die Wandlung in harte Kernkapitalinstrumente bei einem im Vorhinein bestimmten Auslöseereignis vorsehen und deren Wandlungsverhältnis bei Begebung bestimmt oder bestimmbar ist (bedingte Pflichtwandelschuldverschreibungen). Im Übrigen sind auf diese bedingten Pflichtwandelschuldverschreibungen die Bestimmungen der §§ 159 und 174 AktG anzuwenden.
