@@ -228,7 +228,7 @@ Einverleibungen und Vormerkungen in den öffentlichen Büchern über unbeweglich
 (2) Die Aufrechnung wird dadurch nicht ausgeschlossen, daß die Forderung des Gläubigers oder des Schuldners zur Zeit der Eröffnung des Insolvenzverfahrens noch bedingt oder betagt, oder daß die Forderung des Gläubigers nicht auf eine Geldleistung gerichtet war. Die Forderung des Gläubigers ist zum Zwecke der Aufrechnung nach §§ 14 und 15 zu berechnen. Ist die Forderung des Gläubigers bedingt, so kann das Gericht die Zulässigkeit der Aufrechnung von einer Sicherheitsleistung abhängig machen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40195869","since":"2017-08-01","amended_by":"BGBl. I Nr. 122/2017"} -->
+<!-- {"label":"§ 20","id":"NOR40193969","since":"2018-01-03","amended_by":"BGBl. I Nr. 122/2017"} -->
 
 **§ 20.**
 (1) Die Aufrechnung ist unzulässig, wenn ein Insolvenzgläubiger erst nach der Eröffnung des Insolvenzverfahrens Schuldner der Insolvenzmasse geworden oder wenn die Forderung gegen den Schuldner, über dessen Vermögen das Insolvenzverfahren eröffnet wurde, erst nach der Eröffnung des Insolvenzverfahrens erworben worden ist. Das Gleiche gilt, wenn der Schuldner der Insolvenzmasse die Gegenforderung zwar vor der Eröffnung des Insolvenzverfahrens erworben hat, jedoch zur Zeit des Erwerbes von der Zahlungsunfähigkeit des Schuldners, über dessen Vermögen in der Folge das Insolvenzverfahren eröffnet wurde, Kenntnis hatte oder Kenntnis haben musste.
@@ -237,7 +237,7 @@ Einverleibungen und Vormerkungen in den öffentlichen Büchern über unbeweglich
 (4) Aufrechenbar sind auch Forderungen aus Verträgen, die auf Grund der Eröffnung des Insolvenzverfahrens aufgelöst worden sind, über
 - 1. im Anhang II der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012 genannte besondere außerbilanzmäßige Finanzgeschäfte, einschließlich derivativer Instrumente für den Transfer von Kreditrisiken,
 - 2. verkaufte Zinssatz-, Währungs-, Edelmetall-, Rohstoff-, Aktien- und sonstige Wertpapieroptionen sowie Optionen auf Indices,
-- 2a. Handelsgeschäfte mit börsennotierten Waren und Rohstoffen im Sinne des § 1 Abs. 4 Börsegesetz, BGBl. Nr. 555/1989, soweit sie nicht der Deckung des Eigenbedarfs dienen, sondern reine Handelsgeschäfte sind,
+- 2a. Handelsgeschäfte mit börsennotierten Waren und Rohstoffen im Sinne des § 1 Z 3 Börsegesetz 2018, BGBl. I Nr. 107/2017, soweit sie nicht der Deckung des Eigenbedarfs dienen, sondern reine Handelsgeschäfte sind,
 - 3. Pensionsgeschäfte (§ 50 Abs. 1 BWG und Art. 4 Abs. 1 Nr. 83 der Verordnung (EU) Nr. 575/2013) und
 - 4. Wertpapierverleih- und Wertpapierleihgeschäfte,
 wenn vereinbart wurde, daß diese Verträge bei Eröffnung des Insolvenzverfahrens über das Vermögen eines Vertragspartners aufgelöst werden oder vom anderen Teil aufgelöst werden können und daß alle wechselseitigen Forderungen daraus aufzurechnen sind.
