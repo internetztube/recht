@@ -355,10 +355,10 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 § 36. Jedes Mitglied des Aufsichtsrats kann vom Vorstand jegliche Information nach Art. 41 Abs. 3 erster Satz der Verordnung, jedoch nur an den Aufsichtsrat, verlangen. Lehnt der Vorstand die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn ein anderes Aufsichtsratsmitglied das Verlangen unterstützt. Der Vorsitzende des Aufsichtsrats kann einen Bericht auch ohne die Unterstützung eines anderen Aufsichtsratsmitglieds verlangen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40108903","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 37","id":"NOR40195371","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Festlegung zustimmungspflichtiger Geschäfte durch den Aufsichtsrat**
-§ 37. Die Satzung der Gesellschaft hat die in § 95 Abs. 5 Z 1 bis 14 AktG angeführten Geschäfte als zustimmungspflichtige Geschäfte gemäß Art. 48 Abs. 2 der Verordnung festzulegen. Ergänzend dazu kann der Aufsichtsrat bestimmte Arten von Geschäften von seiner Zustimmung abhängig machen.
+§ 37. Die Satzung der Gesellschaft hat die in § 95 Abs. 5 Z 1 bis 15 AktG angeführten Geschäfte als zustimmungspflichtige Geschäfte gemäß Art. 48 Abs. 2 der Verordnung festzulegen. Ergänzend dazu kann der Aufsichtsrat bestimmte Arten von Geschäften von seiner Zustimmung abhängig machen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40053078","since":"2004-10-08"} -->
@@ -381,11 +381,11 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 (5) Sollen Optionen, die mit eigenen Aktien oder mit Aktien von dritten nicht unter § 66 AktG fallenden Personen bedient werden, Arbeitnehmern oder leitenden Angestellten der Gesellschaft oder eines mit ihr verbundenen Unternehmens eingeräumt werden, so haben die geschäftsführenden Direktoren spätestens zwei Wochen vor Zustandekommen des Verwaltungsratsbeschlusses einen Bericht gemäß § 159 Abs. 2 Z 3 AktG zu veröffentlichen. Sollen solche Optionen den geschäftsführenden Direktoren der Gesellschaft oder eines verbundenen Unternehmens, dem Verwaltungsrat oder Vorstand eines verbundenen Unternehmens eingeräumt werden, so trifft diese Verpflichtung den Verwaltungsrat.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40108904","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 40","id":"NOR40195372","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Geschäftsführung**
 § 40. (1) Die Mitglieder des Verwaltungsrats sind gemeinschaftlich zur Geschäftsführung befugt, soweit diese nicht den geschäftsführenden Direktoren übertragen ist.
-(2) Die Satzung der Gesellschaft hat die Arten von Geschäften festzulegen, für die ein Beschluss des Verwaltungsrats erforderlich ist. Jedenfalls sind die in § 95 Abs. 5 Z 1 bis 14 AktG genannten Geschäfte in die Satzung aufzunehmen. § 95 Abs. 5 vorletzter und letzter Satz AktG gilt sinngemäß.
+(2) Die Satzung der Gesellschaft hat die Arten von Geschäften festzulegen, für die ein Beschluss des Verwaltungsrats erforderlich ist. Jedenfalls sind die in § 95 Abs. 5 Z 1 bis 15 AktG genannten Geschäfte in die Satzung aufzunehmen. § 95 Abs. 5 vorletzter und letzter Satz AktG gilt sinngemäß.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40108905","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
