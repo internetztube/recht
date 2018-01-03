@@ -45,7 +45,7 @@ language_status: "official"
 Übersteigen die Vermögenswerte der Portfolios der verwalteten AIF eines gemäß dieses Abs. registrierten AIFM zu einem späteren Zeitpunkt eine der genannten Schwellen, hat der AIFM die gemäß diesem Bundesgesetz erforderliche Konzession gemäß § 4 binnen 30 Kalendertagen zu beantragen. Unbeschadet der Schwellenwerte kann ein AIFM beschließen, eine Konzession gemäß § 4 zu beantragen. Diesfalls findet mit Erteilung der Konzession dieses Bundesgesetz in seiner Gesamtheit Anwendung. Sind von einem AIFM verwaltete AIF für den Vertrieb an Privatkunden bestimmt, ist unter Vorbehalt der Erteilung der Konzession gemäß § 4 dieses Bundesgesetz jedenfalls in seiner Gesamtheit anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40171353","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40195149","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
@@ -115,18 +115,18 @@ Eine Situation, in der zwei oder mehr natürliche oder juristische Personen durc
 - 33. „Professioneller Anleger“ ist jeder Anleger, der im Sinne von Anhang II der Richtlinie 2004/39/EG als ein professioneller Kunde angesehen wird oder auf Antrag als ein professioneller Kunde behandelt werden kann.
 - 34. „Qualifizierte Beteiligung“ ist das direkte oder indirekte Halten von mindestens 10 vH des Kapitals oder der Stimmrechte eines AIFM nach den Art. 9 und 10 der Richtlinie 2004/109/EG, unter Berücksichtigung der Bedingungen für das Zusammenrechnen der Beteiligungen nach Art. 12 Absätze 4 und 5 der genannten Richtlinie oder die Möglichkeit zur Ausübung eines maßgeblichen Einflusses auf die Geschäftsführung des AIFM, an dem diese Beteiligung gehalten wird.
 - 35. „Arbeitnehmervertreter“ sind Vertreter der Arbeitnehmer im Sinne von Art. 2 lit. e der Richtlinie 2002/14/EG.
-- 36. „Privatkunde“ ist ein Anleger gemäß § 1 Z 14 Wertpapieraufsichtsgesetz 2007 – WAG 2007 (BGBl. I Nr. 60/2007).
+- 36. „Privatkunde“ ist ein Anleger gemäß § 1 Z 36 Wertpapieraufsichtsgesetz 2018 – WAG 2018, BGBl. I Nr. 107/2017.
 - 37. „Tochterunternehmen“ ist ein Tochterunternehmen gemäß der Definition in Art. 22 Abs. 1 bis 5 der Richtlinie 2013/34/EU.
 - 38. „Aufsichtsbehörden“ in Bezug auf Nicht-EU-AIF sind die nationalen Behörden eines Drittlands, die aufgrund von Rechts- oder Verwaltungsvorschriften zur Beaufsichtigung von AIF befugt sind.
 - 39. „Aufsichtsbehörden“ in Bezug auf Nicht-EU-AIFM sind die nationalen Behörden eines Drittlands, die aufgrund von Rechts- oder Verwaltungsvorschriften zur Beaufsichtigung von AIFM befugt sind.
 - 40. „Verbriefungszweckgesellschaften“ sind Gesellschaften, deren einziger Zweck darin besteht, eine oder mehrere Verbriefungen im Sinne von Art. 1 Abs. 2 der Verordnung (EG) Nr. 24/2009, die Verbriefungsgeschäfte betreiben, und weitere zur Erfüllung dieses Zwecks geeignete Tätigkeiten durchzuführen.
 - 41. „OGAW“ sind Organismen für gemeinsame Anlagen in Wertpapieren gemäß § 2 Abs. 1 Z 3 Investmentfondsgesetz 2011 – InvFG 2011 (BGBl. I Nr. 77/2011).
 - 42. „Qualifizierter Privatkunde“ ist ein Anleger,
-  - a) der in einem vom Vertrag über die Investitionsverpflichtung getrennten Dokument bestätigt, dass er sich der Risiken im Zusammenhang mit der beabsichtigten Investition bewusst ist und über unbelastete Bankguthaben und Finanzinstrumente gemäß § 1 Z 6 WAG 2007 im Wert von mehr als 500 000 Euro verfügt;
+  - a) der in einem vom Vertrag über die Investitionsverpflichtung getrennten Dokument bestätigt, dass er sich der Risiken im Zusammenhang mit der beabsichtigten Investition bewusst ist und über unbelastete Bankguthaben und Finanzinstrumente gemäß § 1 Z 7 WAG 2018 im Wert von mehr als 500 000 Euro verfügt;
   - b) bei dem die AIF-Verwaltungsgesellschaft oder sofern der Vertrieb nicht direkt erfolgt, die den Vertrieb durchführende natürliche oder juristische Person seinen Sachverstand, Erfahrungen und Kenntnisse bewertet hat;
   - c) bei dem die AIF-Verwaltungsgesellschaft oder sofern der Vertrieb nicht direkt erfolgt, die den Vertrieb durchführende natürliche oder juristische Person davon hinreichend überzeugt ist, dass der Anleger in der Lage ist, seine Anlageentscheidungen selbst zu treffen und die mit der Investition einhergehenden Risiken zu verstehen und dass eine solche Verpflichtung für den Anleger angemessen ist;
   - d) der sich verpflichtet, mindestens 100 000 Euro in einen AIF zu investieren;
-  - e) der die Investition zum Zwecke der Diversifizierung und Risikostreuung seiner bestehenden Vermögensveranlagung vornehmen wird und der AIF-Verwaltungsgesellschaft oder sofern der Vertrieb nicht direkt erfolgt, der den Vertrieb durchführende natürliche oder juristische Person nachweist, dass zum Zeitpunkt der Investition in einen AIF diese nicht mehr als 20 vH seines aus Finanzinstrumenten gemäß § 1 Z 6 WAG 2007 bestehenden Vermögens beträgt.
+  - e) der die Investition zum Zwecke der Diversifizierung und Risikostreuung seiner bestehenden Vermögensveranlagung vornehmen wird und der AIF-Verwaltungsgesellschaft oder sofern der Vertrieb nicht direkt erfolgt, der den Vertrieb durchführende natürliche oder juristische Person nachweist, dass zum Zeitpunkt der Investition in einen AIF diese nicht mehr als 20 vH seines aus Finanzinstrumenten gemäß § 1 Z 7 WAG 2018 bestehenden Vermögens beträgt.
 (2) Für die Zwecke von Abs. 1 Z 30 finden die Art. 13 bis 16 der Richtlinie 2006/49/EG entsprechend Anwendung.
 (3) Die FMA kann mittels Verordnung unter Bedachtnahme auf die europäischen Gepflogenheiten verschiedene Arten von AIF sowie deren Kriterien festlegen.
 (4) Soweit in diesem Bundesgesetz nicht eigene Begriffsbestimmungen festgelegt sind, sind die Begriffsbestimmungen des Bankwesengesetzes – BWG (BGBl. Nr. 532/1993) und des Kapitalmarktgesetzes – KMG (BGBl. Nr. 625/1991) anzuwenden.
@@ -140,7 +140,7 @@ Eine Situation, in der zwei oder mehr natürliche oder juristische Personen durc
 - 2. der AIF selbst, wenn die Rechtsform des AIF eine interne Verwaltung zulässt und das Leitungsgremium des AIF entscheidet, keinen externen AIFM zu bestellen; in diesem Fall wird der AIF als AIFM zugelassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40177449","since":"2015-12-29","amended_by":"BGBl. I Nr. 150/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40195150","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **2. Teil**
 **Konzessionierung von AIFM**
@@ -159,9 +159,9 @@ Eine Situation, in der zwei oder mehr natürliche oder juristische Personen durc
 - 2. die unter Abs. 4 Z 2 genannten Nebendienstleistungen zu erbringen, ohne auch für die Erbringung der Dienstleistungen gemäß Abs. 4 Z 1 zugelassen zu sein,
 - 3. ausschließlich die in Anlage 1 Z 2 genannten Tätigkeiten zu erbringen, oder
 - 4. die in Anlage 1 Z 1 lit. a genannten Dienstleistungen zu erbringen, ohne auch die in Anlage 1 Z 1 lit. b genannten zu erbringen; dasselbe gilt im umgekehrten Fall.
-(6) Für die Erteilung und Rücknahme einer Konzession gemäß Abs. 4 gelten § 3 Abs. 5 Z 3 und 4, Abs. 8 und 9, §§ 5, 9 und 75 bis 78 WAG 2007 sinngemäß. AIFM, die auch zur Erbringung von Dienstleistungen gemäß Abs. 4 berechtigt sind, haben weiters hinsichtlich dieser Tätigkeiten die Bestimmungen gemäß §§ 16 bis 26 und 29 bis 51, 52 Abs. 2 bis 4, 54 Abs. 1 und 94 bis 96 WAG 2007 einzuhalten. Eine OGAW Verwaltungsgesellschaft, deren Konzession sich auch auf Abs. 4 erstreckt, unterliegt in Bezug auf jene Dienstleistungen den Vorschriften gemäß § 45 Abs. 1 des Einlagensicherungs- und Anlegerentschädigungsgesetzes (ESAEG), BGBl. I Nr. 117/2015.
+(6) Für die Erteilung und Rücknahme einer Konzession gemäß Abs. 4 gelten § 3 Abs. 5 Z 3 und 4, Abs. 8 und 9, §§ 6, 10 und 73 bis 76 WAG 2018 sinngemäß. AIFM, die auch zur Erbringung von Dienstleistungen gemäß Abs. 4 berechtigt sind, haben weiters hinsichtlich dieser Tätigkeiten die in Art. 1 Abs. 1 der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, genannten Bestimmungen sowie die §§ 33, 38 bis 60, § 62 Abs. 1 bis 3 und §§ 94 bis 96 WAG 2018 einzuhalten. Eine OGAW Verwaltungsgesellschaft, deren Konzession sich auch auf Abs. 4 erstreckt, unterliegt in Bezug auf jene Dienstleistungen den Vorschriften gemäß § 45 Abs. 1 des Einlagensicherungs- und Anlegerentschädigungsgesetzes (ESAEG), BGBl. I Nr. 117/2015.
 (7) Die AIFM haben der FMA die erforderlichen Angaben vorzulegen, damit sie die Einhaltung der in diesem Bundesgesetz genannten Voraussetzungen zu jeder Zeit überwachen kann.
-(8) Wertpapierfirmen gemäß § 1 Z 1 WAG 2007 und Kreditinstitute gemäß § 1 Abs. 1 und § 9 Abs. 1 BWG sind im Rahmen ihrer Berechtigung für die Erbringung von Wertpapierdienstleistungen gemäß Anhang I der Richtlinie 2004/39/EG nicht dazu verpflichtet, eine Konzession nach diesem Bundesgesetz zu erhalten. Wertpapierfirmen und Kreditinstitute sind entsprechend dem jeweiligen Konzessionsumfang ihrer Bankgeschäfte oder Wertpapierdienstleistungen berechtigt, Anteile an AIF direkt oder indirekt Anlegern in der Union anzubieten oder bei ihnen zu platzieren, soweit diese Anteile gemäß diesem Bundesgesetz vertrieben werden dürfen.
+(8) Wertpapierfirmen gemäß § 1 Z 1 WAG 2018 und Kreditinstitute gemäß § 1 Abs. 1 und § 9 Abs. 1 BWG sind im Rahmen ihrer Berechtigung für die Erbringung von Wertpapierdienstleistungen gemäß Anhang I der Richtlinie 2004/39/EG nicht dazu verpflichtet, eine Konzession nach diesem Bundesgesetz zu erhalten. Wertpapierfirmen und Kreditinstitute sind entsprechend dem jeweiligen Konzessionsumfang ihrer Bankgeschäfte oder Wertpapierdienstleistungen berechtigt, Anteile an AIF direkt oder indirekt Anlegern in der Union anzubieten oder bei ihnen zu platzieren, soweit diese Anteile gemäß diesem Bundesgesetz vertrieben werden dürfen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40153850","since":"2013-07-22"} -->
@@ -205,22 +205,6 @@ kontrolliert.
 - 3. durch Schwierigkeiten bei der Durchsetzung dieser Rechts- und Verwaltungsvorschriften.
 (5) Die FMA hat dem Antragsteller binnen drei Monaten nach Eingang des Antrages oder, wenn dieser unvollständig ist, binnen drei Monaten nach Übermittlung aller für den Bescheid erforderlichen Angaben entweder die Konzession zu erteilen oder die Ablehnung des Antrages mittels Bescheids schriftlich mitzuteilen. Die FMA kann diesen Zeitraum um bis zu drei zusätzliche Monate verlängern, wenn sie dies aufgrund der besonderen Umstände des Einzelfalls und nach einer entsprechenden Benachrichtigung des AIFM für notwendig erachtet. § 13 Abs. 3 letzter Satz AVG findet keine Anwendung. Für die Zwecke dieses Absatzes gilt ein Antrag als vollständig, wenn der AIFM mindestens die in § 5 Abs. 2 Z 1 bis 4 und § 5 Abs. 3 Z 1 und 2 genannten Angaben vorgelegt hat. AIFM können mit der Verwaltung von AIF mit den gemäß § 5 Abs. 3 Z 1 in dem Antrag beschriebenen Anlagestrategien im Inland beginnen, sobald die Konzession erteilt ist, frühestens jedoch einen Monat nachdem sie etwaige fehlende, in § 5 Abs. 2 Z 5 und § 5 Abs. 3 Z 3 bis 5 genannte Angaben, nachgereicht haben. Die Konzession ist bei sonstiger Nichtigkeit schriftlich zu erteilen. Die Konzession kann insbesondere im Hinblick auf die Anlagestrategien der AIF, welche der AIFM zulässigerweise verwalten darf, mit Bedingungen, Befristungen und Auflagen versehen werden.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR40163804","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
-
-**Anfangskapital und Eigenmittel**
-§ 7. (1) Ein AIFM, der ein intern verwalteter AIF ist, hat über ein Anfangskapital von mindestens 300 000 Euro zu verfügen.
-(2) Ein AIFM, der zum externen Verwalter von AIF bestellt wird, hat über ein Anfangskapital von mindestens 125 000 Euro zu verfügen.
-(3) Übersteigt der Wert der von dem AIFM verwalteten AIF-Portfolios 250 Mio. Euro, hat der AIFM zusätzliche Eigenmittel einzubringen; diese zusätzlichen Eigenmittel haben 0,02 vH des Betrags zu entsprechen, um den der Wert der Portfolios des AIFM 250 Mio. Euro übersteigt; die erforderliche Gesamtsumme aus Anfangskapital und zusätzlichem Betrag übersteigt jedoch nicht 10 Mio. Euro.
-(4) Für die Zwecke des Abs. 3 gelten die vom AIFM verwalteten AIF, einschließlich AIF, für die der AIFM gemäß § 18 Funktionen an Dritte übertragen hat, jedoch mit Ausnahme von AIF-Portfolios, die der AIFM im Auftrag Dritter verwaltet, als die Portfolios des AIFM.
-(5) Ungeachtet des Abs. 3 haben AIFM stets über Eigenmittel in Höhe von mindestens dem in § 9 Abs. 5 Z 1 WAG 2007 genannten Betrag zu verfügen.
-(6) Um die potenziellen Berufshaftungsrisiken aus den Geschäftstätigkeiten, denen die AIFM nach diesem Bundesgesetz und der Richtlinie 2011/61/EU nachgehen können, abzudecken, haben sowohl intern verwaltete AIF als auch externe AIFM über
-- 1. zusätzliche Eigenmittel, um potenzielle Haftungsrisiken aus beruflicher Fahrlässigkeit angemessen abzudecken, oder
-- 2. eine Berufshaftpflichtversicherung für die sich aus beruflicher Fahrlässigkeit ergebende Haftung, die den abgedeckten Risiken entspricht,
-zu verfügen.
-(7) Eigenmittel, einschließlich der zusätzlichen Eigenmittel gemäß Abs. 6 Z 1, dürfen nur in liquide Vermögenswerte oder Vermögenswerte investiert werden, die kurzfristig unmittelbar in Bargeld umgewandelt werden können und keine spekulativen Positionen enthalten. Ein AIFM, der zugleich auch OGAW-Verwaltungsgesellschaft ist, hat dies nur in Bezug auf die zusätzlichen Eigenmittel gemäß Abs. 6 Z 1 einzuhalten.
-(8) Mit Ausnahme der Abs. 6 und 7 und mit Ausnahme von gemäß Art. 9 der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakten gilt diese Bestimmung nicht für AIFM, die zugleich auch OGAW-Verwaltungsgesellschaften sind.
-
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40153853","since":"2013-07-22"} -->
 
@@ -241,7 +225,7 @@ zu verfügen.
 (3) Wird die Konzession des AIFM von der FMA entzogen, so geht das Recht zur Verwaltung des AIF auf die Verwahrstelle über. Mit dem Übergang des Rechts zur Verwaltung des AIF auf die Verwahrstelle ist die Auszahlung von Anteilen unzulässig. Die Verwahrstelle hat den AIF unverzüglich abzuwickeln und das Vermögen an die Anleger zu verteilen. Die für den AIF gehaltenen Vermögenswerte sind so rasch, als dies bei Wahrung der Interessen der Anteilinhaber möglich ist, in Geld umzusetzen. Die Verteilung des Vermögens auf die Anteilinhaber ist erst nach Erfüllung der Verbindlichkeiten des AIF sowie der nach den Fondsbestimmungen zulässigen Zahlungen an den AIFM und die Verwahrstelle vorzunehmen. Während der Abwicklung gilt § 22 Abs. 1 bis 4 für die Verwahrstelle sinngemäß. Mit Bewilligung der FMA kann die Verwahrstelle von der Abwicklung des AIF und der Verteilung des Vermögens absehen und binnen eines Monats nach dem Übergang des Rechts zur Verwaltung des AIF auf die Verwahrstelle einem anderen AIFM die Verwaltung des AIF nach Maßgabe der Anlagebedingungen übertragen. Die FMA kann die Bewilligung mit entsprechenden Bedingungen und Auflagen versehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40189789","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 10","id":"NOR40195152","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **3. Teil**
 **Bedingungen für die Ausübung der Tätigkeit des AIFM**
@@ -256,8 +240,10 @@ zu verfügen.
 - 5. alle auf die Ausübung ihrer Geschäftstätigkeit anwendbaren regulatorischen Anforderungen zu erfüllen, um das beste Interesse der von ihm verwalteten AIF oder der Anleger dieser AIF und die Integrität des Marktes zu fördern;
 - 6. alle Anleger der AIF fair zu behandeln.
 Der AIFM hat Anleger der von ihm verwalteten AIF gleich zu behandeln und die Interessen einer bestimmten Gruppe von Anlegern nicht über die Interessen einer anderen Gruppe von Anlegern zu stellen, es sei denn, eine solche Vorzugsbehandlung ist in den Vertragsbedingungen oder in der Satzung des entsprechenden AIF vorgesehen.
-(2) Ein AIFM, dessen Konzession sich auch auf die individuelle Portfolioverwaltung mit Ermessensspielraum gemäß § 4 Abs. 4 Z 1 erstreckt, darf das Portfolio des Kunden weder ganz noch teilweise in Anteilen der von ihm verwalteten AIF anlegen, es sei denn, er hat zuvor eine allgemeine Zustimmung des Kunden erhalten und unterliegt in Bezug auf die Dienstleistungen gemäß § 4 Abs. 4 den Vorschriften der §§ 75 bis 78 WAG 2007. Hält der AIFM zusätzlich eine Konzession gemäß § 1 Abs. 1 Z 13 BWG in Verbindung mit § 6 Abs. 2 InvFG 2011, so ist stattdessen § 45 Abs. 1 ESAEG beachtlich.
+(2) Ein AIFM, dessen Konzession sich auch auf die individuelle Portfolioverwaltung mit Ermessensspielraum gemäß § 4 Abs. 4 Z 1 erstreckt, darf das Portfolio des Kunden weder ganz noch teilweise in Anteilen der von ihm verwalteten AIF anlegen, es sei denn, er hat zuvor eine allgemeine Zustimmung des Kunden erhalten und unterliegt in Bezug auf die Dienstleistungen gemäß § 4 Abs. 4 den Vorschriften der §§ 73 bis 76 WAG 2018. (Anm. 1) Hält der AIFM zusätzlich eine Konzession gemäß § 1 Abs. 1 Z 13 BWG in Verbindung mit § 6 Abs. 2 InvFG 2011, so ist stattdessen § 45 Abs. 1 ESAEG beachtlich.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 118/2016)
+(__________
+Anm. 1: Die Novellierungsanweisung in Art. 1, BGBl. I Nr. 49/2025 lautet: „In § 10 Abs. 2 wird die Wortfolge „der § 10 Abs. 5 Z 1 WAG 2018“ durch die Wortfolge „des Art. 13 Abs. 1 der Verordnung (EU) 2019/2033“ ersetzt.“. Diese Anordnung konnte nicht eingearbeitet werden.)
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40153856","since":"2013-07-22"} -->
@@ -775,7 +761,7 @@ Darüber hinaus hat der AIFM, der den betreffenden AIF verwaltet, den Vorstand d
 (11) Die FMA kann bei Umbrella-Konstruktionen auch den Vertrieb von Anteilen eines AIF, die im Geltungsbereich dieses Bundesgesetzes vertrieben werden dürfen, unter Beachtung des Abs. 9 untersagen, wenn weitere Anteile von Teilfonds derselben Umbrella-Konstruktion im Geltungsbereich dieses Bundesgesetzes vertrieben werden, die das Anzeigeverfahren nach Abs. 3 nicht ordnungsgemäß durchlaufen haben.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40195391","since":"2017-07-27","amended_by":"BGBl. I Nr. 106/2017"} -->
+<!-- {"label":"§ 48","id":"NOR40195153","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **8.Teil**
 **Vertrieb an Privatkunden**
@@ -840,7 +826,7 @@ Darüber hinaus hat der AIFM, der den betreffenden AIF verwaltet, den Vorstand d
 - 5. ein Halbjahresbericht spätestens zwei Monate nach Ablauf des Halbjahres erstellt wird;
 - 6. ein Kundeninformationsdokument in deutscher Sprache, das die wesentlichen Anlegerinformationen enthält und dem KID gemäß § 134 InvFG 2011 sowie der dazu erlassenen Verordnung gleichwertig ist, vorliegt;
 - 7. die Investitionssumme je Privatkunde mindestens 100 000 Euro beträgt;
-- 8. der Privatkunde der AIF-Verwaltungsgesellschaft oder, sofern der Vertrieb nicht direkt erfolgt, der den Vertrieb durchführenden natürlichen oder juristischen Person nachweisen kann, dass er seit mehr als vier Jahren Veranlagungen in Finanzinstrumente gemäß § 1 Z 4 lit. a WAG 2007 vorgenommen hat.
+- 8. der Privatkunde der AIF-Verwaltungsgesellschaft oder, sofern der Vertrieb nicht direkt erfolgt, der den Vertrieb durchführenden natürlichen oder juristischen Person nachweisen kann, dass er seit mehr als vier Jahren Veranlagungen in Finanzinstrumente gemäß § 1 Z 5 lit. a WAG 2018 vorgenommen hat.
 (8b) Dem Antrag auf Bewilligung eines Private-Equity-Dachfonds gemäß Abs. 8a sind beizufügen:
 - 1. Im Falle, dass der Private-Equity-Dachfonds einen Prospekt gemäß KMG zu erstellen hat, der gemäß § 8 oder 8a KMG geprüfte bzw. gebilligte Prospekt. Die gemäß § 21 Abs. 3 erforderlichen ergänzenden Angaben gemäß § 21 Abs. 1 und 2 sind gesondert vorzulegen, wobei im Prospekt die bereits enthaltenen Angaben gemäß § 21 deutlich gekennzeichnet sein müssen. Die gemäß § 8 oder § 8a KMG vorgesehene Prospektprüfung und billigung erstreckt sich nicht auf diese ergänzenden Angaben;
 - 2. im Falle, dass der Private-Equity-Dachfonds keinen Prospekt gemäß KMG zu erstellen hat, die Informationen gemäß § 21;
@@ -858,7 +844,7 @@ Darüber hinaus hat der AIFM, der den betreffenden AIF verwaltet, den Vorstand d
 - 9. ein Halbjahresbericht spätestens zwei Monate nach Ablauf des Halbjahres erstellt wird;
 - 10. ein Kundeninformationsdokument in deutscher Sprache, das die wesentlichen Anlegerinformationen enthält und dem KID gemäß § 134 InvFG 2011 sowie der dazu erlassenen Verordnung gleichwertig ist, vorliegt;
 - 11. die Investitionssumme je Privatkunde mindestens 100 000 Euro beträgt;
-- 12. der Privatkunde der AIF-Verwaltungsgesellschaft oder, sofern der Vertrieb nicht direkt erfolgt, der den Vertrieb durchführenden natürlichen oder juristischen Person nachweisen kann, dass er seit mehr als vier Jahren Veranlagungen in Finanzinstrumente gemäß § 1 Z 4 lit. a WAG 2007 vorgenommen hat.
+- 12. der Privatkunde der AIF-Verwaltungsgesellschaft oder, sofern der Vertrieb nicht direkt erfolgt, der den Vertrieb durchführenden natürlichen oder juristischen Person nachweisen kann, dass er seit mehr als vier Jahren Veranlagungen in Finanzinstrumente gemäß § 1 Z 5 lit. a WAG 2018 vorgenommen hat.
 (8d) Dem Antrag auf Bewilligung eines AIF in Unternehmensbeteiligungen gemäß Abs. 8c sind beizufügen:
 - 1. Im Falle, dass der AIF in Unternehmensbeteiligungen einen Prospekt gemäß KMG zu erstellen hat, der gemäß § 8 oder 8a KMG geprüfte bzw. gebilligte Prospekt. Die gemäß § 21 Abs. 3 erforderlichen ergänzenden Angaben gemäß § 21 Abs. 1 und 2 sind gesondert vorzulegen, wobei im Prospekt die bereits enthaltenen Angaben gemäß § 21 deutlich gekennzeichnet sein müssen. Die gemäß § 8 oder § 8a KMG vorgesehene Prospektprüfung und billigung erstreckt sich nicht auf diese ergänzenden Angaben;
 - 2. im Falle, dass der AIF in Unternehmensbeteiligungen keinen Prospekt gemäß KMG zu erstellen hat, die Informationen gemäß § 21;
@@ -1027,7 +1013,7 @@ Die AIFM haben der FMA alle erforderlichen Auskünfte über die Grundlagen der K
 (4) Die FMA als zuständige Behörde des Referenzmitgliedstaats des betreffenden Nicht-EU-AIFM kann ESMA auffordern, einen Beschluss gemäß Art. 47 Abs. 5 ff der Richtlinie 2011/61/EU zu überprüfen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40189800","since":"2017-07-13","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 60","id":"NOR40195154","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Verwaltungsstrafen und Veröffentlichungen**
 § 60. (1) Wer
@@ -1064,7 +1050,7 @@ begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldst
 (5) Sofern die Tat nicht den Tatbestand einer unter Abs. 1 fallenden Verwaltungsübertretung bildet, begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen, wer gegen die Bestimmungen der Verordnung (EU) Nr. 345/2013, der Verordnung (EU) Nr. 346/2013 oder der Verordnung (EU) 2015/760 verstößt.
 (6) Die FMA als zuständige Behörde kann jede Maßnahme oder Sanktion, die bei einem Verstoß gegen die nach diesem Bundesgesetz oder der Richtlinie 2011/61/EU erlassenen Vorschriften oder gegen die Verordnung (EU) Nr. 345/2013, die Verordnung (EU) Nr. 346/2013 oder die Verordnung (EU) 2015/760 verhängt wird, öffentlich bekannt machen, sofern eine solche Bekanntgabe die Stabilität der Finanzmärkte nicht ernstlich gefährdet, die Interessen der Anleger nicht beeinträchtigt oder den Beteiligten keinen unverhältnismäßig hohen Schaden zufügt.
 (7) Der von der Veröffentlichung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung gemäß Abs. 6 in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die FMA die Veröffentlichung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wird einer Beschwerde gegen einen Bescheid, der gemäß Abs. 6 bekannt gemacht worden ist, in einem Verfahren vor den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn der Bescheid aufgehoben wird.
-(8) Bei Verwaltungsübertretungen nach dieser Bestimmung gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
+(Anm.: Abs. 8 aufgehoben durch Art. 7 Z 8, BGBl. I Nr. 107/2017)
 (9) Die von der FMA gemäß diesem Bundesgesetz verhängten Geldstrafen fließen dem Bund zu.
 
 ## § 61
