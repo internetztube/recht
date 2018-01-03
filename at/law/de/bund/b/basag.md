@@ -38,7 +38,7 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
 (3) Bei jenen Instituten und gruppenangehörigen Unternehmen, die gemäß Art. 2 der Verordnung (EU) Nr. 806/2014 zur Festlegung einheitlicher Vorschriften und eines einheitlichen Verfahrens für die Abwicklung von Kreditinstituten und bestimmten Wertpapierfirmen im Rahmen eines einheitlichen Abwicklungsmechanismus und eines einheitlichen Abwicklungsfonds sowie zur Änderung der Verordnung (EU) 1093/2010, ABl. Nr. L 225 vom 30.07.2014, S. 1, in den Anwendungsbereich dieser Verordnung fallen, sind die Vorschriften dieses Gesetzes nur insoweit anzuwenden, als die Vorschriften dieser Verordnung nicht anzuwenden sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40177858","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40195709","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
@@ -46,7 +46,7 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
 - 1a. Einheitlicher Abwicklungsmechanismus: Der durch die Verordnung (EU) Nr. 806/2014 geschaffene einheitliche Abwicklungsmechanismus, der einheitliche Vorschriften und ein einheitliches Verfahren für die Abwicklung von Unternehmen gemäß Art. 2 der Verordnung (EU) Nr. 806/2014 vorsieht und durch einen einheitlichen Abwicklungsfonds unterstützt wird;
 - 1b. Einheitlicher Abwicklungsfonds: Der Fonds, der gemäß Art. 67 Abs. 1 der Verordnung (EU) Nr. 806/2014 errichtet wird, und im Übergangszeitraum gemäß den im Übereinkommen verankerten Regelungen über die Übertragung der auf nationaler Ebene erhobenen Mittel gemäß Art. 8 der Durchführungsverordnung (EU) Nr. 2015/81, ABl. Nr. L 15 vom 22.01.2015, S. 1, befüllt wird;
 - 2. CRR-Kreditinstitute: Kreditinstitute gemäß Art. 4 Abs. 1 Nr. 1 der Verordnung (EU) Nr. 575/2013, mit Ausnahme der Unternehmen gemäß Art. 2 Abs. 5 der Richtlinie 2013/36 über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG des Europäischen Parlaments und des Rates, ABl. Nr. L 176 vom 27.6.2013 S. 338;
-- 3. CRR-Wertpapierfirmen: Wertpapierfirmen gemäß Art. 4 Abs. 1 Nr. 2 der Verordnung (EU) Nr. 575/2013, die den in § 3 Abs. 6 Z 3 Wertpapieraufsichtsgesetzes 2007 – WAG 2007, BGBl. I Nr. 60/2007, festgelegten Anforderungen bezüglich des Anfangskapitals unterliegen;
+- 3. CRR-Wertpapierfirmen: Wertpapierfirmen gemäß Art. 4 Abs. 1 Nr. 2 der Verordnung (EU) Nr. 575/2013, die den in § 3 Abs. 6 Z 2 Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, festgelegten Anforderungen bezüglich des Anfangskapitals unterliegen;
 - 3a. Bestimmte Wertpapierfirmen: CRR-Wertpapierfirmen, die nicht in den Anwendungsbereich der Verordnung (EU) Nr. 806/2014 fallen;
 - 4. CRR-Finanzinstitut: ein Finanzinstitut gemäß Art. 4 Abs. 1 Nr. 26 der Verordnung (EU) Nr. 575/2013;
 - 5. Tochterunternehmen: ein Tochterunternehmen gemäß Art. 4 Abs. 1 Nr. 16 der Verordnung (EU) Nr. 575/2013;
@@ -169,7 +169,7 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
 - 104. Anleger: ein Anleger gemäß § 44 Z 3 ESAEG;
 - 105. benannte nationale makroprudenzielle Behörde: die Behörde, die mit der Durchführung der makroprudenziellen Politik nach Empfehlung B Nr. 1 der Empfehlung des Europäischen Ausschusses für Systemrisiken vom 22. Dezember 2011 zum makroprudenziellen Mandat der nationalen Behörden (ESRB/2011/3) betraut ist;
 - 106. Kleinstunternehmen sowie kleine und mittlere Unternehmen: Kleinstunternehmen sowie kleine und mittlere Unternehmen in der Definition anhand des Jahresumsatzkriteriums gemäß Art. 2 Abs. 1 des Anhangs der Empfehlung 2003/361/EG der Europäischen Kommission betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen; ABl. Nr. L 124 vom 20.5.2003 S. 36;
-- 107. geregelter Markt: ein geregelter Markt gemäß § 1 Z 8 WAG 2007;
+- 107. geregelter Markt: ein geregelter Markt gemäß § 1 Z 21 WAG 2018;
 - 108. EBA: die Europäische Bankenaufsichtsbehörde im Sinne der Verordnung (EU) Nr. 1093/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/78/EG der Kommission des Europäischen Parlaments und des Rates, ABl. Nr. L 331 vom 15.12.2010 S. 12;
 - 109. Stabilisierungsmaßnahmen: Das Instrument der staatlichen Eigenkapitalunterstützung (§ 99 Abs. 3) und das Instrument der vorübergehenden staatlichen Übernahme (§ 99 Abs. 4);
 - 110. Übereinkommen: Das Übereinkommen über die Übertragung von Beiträgen auf den einheitlichen Abwicklungsfonds und über die gemeinsame Nutzung dieser Beiträge, auf dessen Grundlage die auf nationaler Ebene erhobenen Beiträge auf den Einheitlichen Abwicklungsfonds übertragen werden;
@@ -845,11 +845,11 @@ Sofern es die Umstände notwendig machen, kann die FMA die Aufgaben, Befugnisse 
 (5) Wenn es für die effiziente Anwendung der Abwicklungsmaßnahmen oder des Instruments der Beteiligung von Inhabern relevanter Kapitalinstrumente förderlich ist, kann die Abwicklungsbehörde gemäß § 69 bei einem in Abwicklung befindlichen Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 eine Umwandlung der Rechtsform anordnen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40166999","since":"2015-01-01"} -->
+<!-- {"label":"§ 51","id":"NOR40195710","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Ausfall eines Instituts**
 § 51. (1) Der Ausfall oder wahrscheinliche Ausfall eines Instituts liegt vor, wenn eine oder mehrere der nachstehenden Voraussetzungen erfüllt sind:
-- 1. Die Voraussetzungen für eine Konzessionsrücknahme gemäß § 6 BWG oder § 5 WAG 2007 liegen vor oder es liegen objektive Anhaltspunkte dafür vor, dass dies in naher Zukunft der Fall sein wird, beispielsweise aufgrund der Tatsache, dass das Institut Verluste erlitten hat oder voraussichtlich erleiden wird, durch die seine gesamten Eigenmittel oder ein wesentlicher Teil seiner Eigenmittel aufgebraucht wird oder
+- 1. Die Voraussetzungen für eine Konzessionsrücknahme gemäß § 6 BWG oder § 6 WAG 2018 liegen vor oder es liegen objektive Anhaltspunkte dafür vor, dass dies in naher Zukunft der Fall sein wird, beispielsweise aufgrund der Tatsache, dass das Institut Verluste erlitten hat oder voraussichtlich erleiden wird, durch die seine gesamten Eigenmittel oder ein wesentlicher Teil seiner Eigenmittel aufgebraucht wird oder
 - 2. die Vermögenswerte des Instituts unterschreiten die Höhe seiner Verbindlichkeiten oder es liegen objektive Anhaltspunkte dafür vor, dass dies in naher Zukunft der Fall sein wird oder
 - 3. das Institut ist nicht in der Lage, seine Schulden oder sonstigen Verbindlichkeiten bei Fälligkeit zu begleichen oder es liegen objektive Anhaltspunkte dafür vor, dass dies in naher Zukunft der Fall sein wird oder
 - 4. eine außerordentliche finanzielle Unterstützung aus öffentlichen Mitteln wird benötigt, es sei denn, die außerordentliche finanzielle Unterstützung aus öffentlichen Mitteln nach dem Rechtsrahmen der Union zu staatlichen Beihilfen erfolgt zur Abwendung einer schweren Störung der Volkswirtschaft und zur Wahrung der Finanzstabilität in Form
@@ -947,7 +947,7 @@ Fällt die im Rahmen der abschließenden Bewertung durchgeführte Schätzung des
 (5) Die Abwicklungsbehörde haftet nicht für die Richtigkeit und Vollständigkeit der vorläufigen Bewertung.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40177865","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+<!-- {"label":"§ 58","id":"NOR40195711","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **3. Hauptstück**
 **Abwicklungsbefugnisse**
@@ -965,14 +965,14 @@ Fällt die im Rahmen der abschließenden Bewertung durchgeführte Schätzung des
 - 10. die Befugnis, die Fälligkeit der von einem in Abwicklung befindlichen Institut ausgegebenen Schuldtitel und anderen berücksichtigungsfähigen Verbindlichkeiten oder den aufgrund der entsprechenden Schuldtitel und anderen berücksichtigungsfähigen Verbindlichkeiten zahlbaren Zinsbetrag oder den Zeitpunkt, zu dem die Zinsen zu zahlen sind, zu ändern, und zwar auch durch eine zeitlich befristete Aussetzung der Zahlungen, außer im Fall von besicherten Verbindlichkeiten gemäß § 86 Abs. 2;
 - 11. die Befugnis, Finanzkontrakte oder Derivatkontrakte für die Zwecke gemäß § 91 glattzustellen oder zu kündigen;
 - 12. die Befugnis, einzelne oder alle Mitglieder des Aufsichtsrates oder der Geschäftsleitung eines in Abwicklung befindlichen Instituts abzuberufen oder zu ersetzen und
-- 13. die Befugnis, die FMA aufzufordern, den Käufer einer qualifizierten Beteiligung in Abweichung von den in § 20a BWG oder § 11a WAG 2007 genannten Fristen zügig zu bewerten.
+- 13. die Befugnis, die FMA aufzufordern, den Käufer einer qualifizierten Beteiligung in Abweichung von den in § 20a BWG oder § 15 WAG 2018 genannten Fristen zügig zu bewerten.
 (2) Sofern dieses Bundesgesetz nichts anderes bestimmt, ist die Abwicklungsbehörde bei der Anwendung der Abwicklungsinstrumente und der Ausübung der Abwicklungsbefugnisse an folgende Anforderungen nicht gebunden, ungeachtet dessen, ob ansonsten eine derartige Pflicht aus Gesetz oder Vertrag erwächst:
 - 1. Die Auflage, die Genehmigung oder Zustimmung bestimmter öffentlicher oder privater Personen, unter anderem der Anteilseigner oder Gläubiger des in Abwicklung befindlichen Instituts, einzuholen und
 - 2. Verfahrensvorschriften, die vor der Ausübung der Befugnisse die Unterrichtung bestimmter Personen vorsehen, einschließlich von Vorschriften zur Veröffentlichung von Bekanntmachungen oder Prospekten oder zur Hinterlegung oder Registrierung von Dokumenten bei einer anderen Behörde.
 (3) Bei der Anwendung der Abwicklungsbefugnisse gemäß Abs. 1 ist die Abwicklungsbehörde weiters dazu befugt
 - 1. vorbehaltlich der Bestimmungen gemäß § 111 Maßnahmen zu ergreifen, um übertragene Finanzinstrumente, Rechte, Vermögenswerte oder Verbindlichkeiten von jeglicher Verpflichtung oder Belastung zu befreien, wobei Entschädigungsansprüche nach diesem Bundesgesetz nicht als Verpflichtung oder Belastung gelten;
 - 2. Rechte zum Erwerb weiterer Anteile oder anderer Eigentumstitel aufzuheben;
-- 3. einem Börseunternehmen gemäß § 2 des Börsegesetzes – BörseG, BGBl. Nr. 555/1989 anzuordnen, die Zulassung zum Handel an einem geregelten Markt oder die amtliche Notierung von Finanzinstrumenten aufzuheben oder auszusetzen;
+- 3. einem Börseunternehmen gemäß § 3 des Börsegesetzes 2018 – BörseG 2018, BGBl. Nr. 107/2017 (Anm.: richtig: BGBl. I Nr. 107/2017) anzuordnen, die Zulassung zum Handel an einem geregelten Markt oder die amtliche Notierung von Finanzinstrumenten aufzuheben oder auszusetzen;
 - 4. Maßnahmen zu ergreifen, damit der übernehmende Rechtsträger so behandelt wird, als wäre er das in Abwicklung befindliche Institut, wenn es um die Rechte oder Verpflichtungen des in Abwicklung befindlichen Instituts oder um von ihm ergriffene Maßnahmen geht, vorbehaltlich der §§ 75 und 78 einschließlich von Rechten oder Verpflichtungen im Zusammenhang mit der Beteiligung an einer Marktinfrastruktur;
 - 5. dem in Abwicklung befindlichen Institut oder dem übernehmenden Rechtsträger vorzuschreiben, einander Informationen zuzuleiten und Unterstützung zu gewähren und
 - 6. die Bedingungen eines Vertrags, bei dem das in Abwicklung befindliche Institut Vertragspartei ist, aufzuheben oder zu ändern oder einen übernehmenden Rechtsträger an dessen Stelle als Vertragspartei einzusetzen.
@@ -1233,7 +1233,7 @@ Als Alternativen kommen insbesondere Frühinterventionsmaßnahmen gemäß § 44,
 - 2. die Finanzierung steht unter dem Vorbehalt der vorherigen und abschließenden Genehmigung nach dem Rechtsrahmen der Union für staatliche Beihilfen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40167023","since":"2015-01-01"} -->
+<!-- {"label":"§ 75","id":"NOR40195712","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **2. Abschnitt**
 **Instrument der Unternehmensveräußerung**
@@ -1251,7 +1251,7 @@ Als Alternativen kommen insbesondere Frühinterventionsmaßnahmen gemäß § 44,
 (4) Bei Anwendung des Instruments der Unternehmensveräußerung kann die Abwicklungsbehörde die Übertragungsbefugnis mehrmals ausüben, um ergänzende Übertragungen von Anteilen oder anderen Eigentumstiteln, die von einem in Abwicklung befindlichen Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 ausgegeben wurden, oder von Vermögenswerten, Rechten oder Verbindlichkeiten des in Abwicklung befindlichen Instituts oder Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 vorzunehmen.
 (5) Nach Anwendung des Instruments der Unternehmensveräußerung kann die Abwicklungsbehörde mit Zustimmung des Erwerbers die Übertragungsbefugnisse in Bezug auf Vermögenswerte, Rechte oder Verbindlichkeiten, die auf den Erwerber übertragen wurden, ausüben, um eine Rückübertragung der Vermögenswerte, Rechte oder Verbindlichkeiten auf das in Abwicklung befindliche Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 oder der Anteile oder anderen Eigentumstitel auf ihre ursprünglichen Eigentümer vorzunehmen, und das in Abwicklung befindliche Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 oder die ursprünglichen Eigentümer sind verpflichtet, diese Vermögenswerte, Rechte oder Verbindlichkeiten, Anteile oder anderen Eigentumstitel zurückzunehmen.
 (6) Ein Erwerber muss über die erforderlichen Konzessionen, Erlaubnisse und Genehmigungen verfügen, um das erworbene Unternehmen fortführen zu dürfen, wenn eine Übertragung erfolgt. Die FMA hat sicherzustellen, dass die entsprechenden Anträge im Zusammenhang mit der Übertragung rechtzeitig geprüft werden.
-(7) Wenn eine Übertragung zum Erwerb oder der Erhöhung einer qualifizierten Beteiligung gemäß § 20 BWG oder gemäß § 11 WAG 2007 führt, hat die FMA abweichend von § 20a Abs. 2 BWG oder § 11a WAG 2007 ihre Beurteilung so rechtzeitig vorzunehmen, dass die Anwendung des Instruments der Unternehmensveräußerung nicht verzögert und die Erreichung der mit der Abwicklungsmaßnahme angestrebten Abwicklungsziele nicht verhindert wird.
+(7) Wenn eine Übertragung zum Erwerb oder der Erhöhung einer qualifizierten Beteiligung gemäß § 20 BWG oder gemäß den §§ 13 und 14 WAG 2018 führt, hat die FMA abweichend von § 20a Abs. 2 BWG oder § 15 WAG 2018 ihre Beurteilung so rechtzeitig vorzunehmen, dass die Anwendung des Instruments der Unternehmensveräußerung nicht verzögert und die Erreichung der mit der Abwicklungsmaßnahme angestrebten Abwicklungsziele nicht verhindert wird.
 (8) Hat die FMA die Beurteilung gemäß Abs. 7 ausnahmsweise bis zum Zeitpunkt des Eintritts der Rechtskraft eines erlassenen Bescheides, der eine Übertragung anordnet, nicht abgeschlossen, gilt Folgendes:
 - 1. Die Übertragung der Anteile oder anderen Eigentumstitel an den Erwerber hat unmittelbare Rechtswirkung;
 - 2. während des Beurteilungszeitraums und während einer Veräußerungsfrist gemäß Z 6 hat die Abwicklungsbehörde das mit solchen Anteilen oder Eigentumstiteln verbundene Stimmrecht des Erwerbers auszusetzen und auf sich zu übertragen, wobei die Abwicklungsbehörde nicht verpflichtet ist, die Stimmrechte auszuüben, und in keiner Weise für die Ausübung oder den Verzicht auf die Ausübung der Stimmrechte haftet;
@@ -1337,15 +1337,15 @@ In der Übertragungsanordnung ist die Möglichkeit einer Rückübertragung angem
 (5) Die Abwicklungsbehörde bestellt den ersten Aufsichtsrat des Brückeninstituts. Die Bestellung und Abberufung der Geschäftsleiter sowie die Vereinbarung über deren Vergütung bedarf zu ihrer Wirksamkeit einer Genehmigung der Abwicklungsbehörde. Die Genehmigung der Vereinbarung über die Vergütung hat zu erfolgen, wenn diese nach den Kriterien des § 78 Abs. 1 AktG und unter Berücksichtigung der besonderen Schwierigkeiten der Abwicklungssituation angemessen ist.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40177868","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+<!-- {"label":"§ 80","id":"NOR40195713","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Betrieb des Brückeninstituts**
 § 80. (1) Beim Betrieb des Brückeninstituts sind folgende Anforderungen einzuhalten:
 - 1. Die Strategie und das Risikoprofil des Brückeninstituts sind von der Abwicklungsbehörde zu genehmigen;
 - 2. das Brückeninstitut verfügt über die zum Betrieb von Bankgeschäften oder zur Erbringung von Wertpapierdienstleistungen erforderlichen Konzessionen, die von den Geschäftsleitern des Brückeninstituts unverzüglich zu beantragen sind;
-- 3. das Brückeninstitut hat den Anforderungen der Verordnung (EU) Nr. 575/2013, des BWG und des WAG 2007 zu genügen und unterliegt einer Beaufsichtigung im Einklang mit diesen Rechtsvorschriften;
+- 3. das Brückeninstitut hat den Anforderungen der Verordnung (EU) Nr. 575/2013, des BWG und des WAG 2018 zu genügen und unterliegt einer Beaufsichtigung im Einklang mit diesen Rechtsvorschriften;
 - 4. der Betrieb des Brückeninstituts muss mit dem Rechtsrahmen der Union für staatliche Beihilfen in Einklang stehen, wozu die Abwicklungsbehörde Einschränkungen ihres Betriebs festlegen kann.
-Falls es zur Verwirklichung der Abwicklungsziele erforderlich ist, kann das Brückeninstitut eingerichtet werden, auch wenn es zum Zeitpunkt der Aufnahme seines Betriebs nicht den Anforderungen des BWG oder des WAG 2007 genügt. Die Abwicklungsbehörde hat der FMA unverzüglich die Gründe für die Nichteinhaltung darzulegen. Die FMA kann bei der Erteilung der erforderlichen Konzessionen von einzelnen oder mehreren Anforderungen absehen. Sie hat im Bescheid den Zeitraum der Freistellung des Brückeninstituts von der Erfüllung der Anforderungen anzugeben.
+Falls es zur Verwirklichung der Abwicklungsziele erforderlich ist, kann das Brückeninstitut eingerichtet werden, auch wenn es zum Zeitpunkt der Aufnahme seines Betriebs nicht den Anforderungen des BWG oder des WAG 2018 genügt. Die Abwicklungsbehörde hat der FMA unverzüglich die Gründe für die Nichteinhaltung darzulegen. Die FMA kann bei der Erteilung der erforderlichen Konzessionen von einzelnen oder mehreren Anforderungen absehen. Sie hat im Bescheid den Zeitraum der Freistellung des Brückeninstituts von der Erfüllung der Anforderungen anzugeben.
 (2) Die Geschäftsleiter haben das Brückeninstitut im Bestreben zu betreiben,
 - 1. den Zugang zu kritischen Funktionen zu erhalten und
 - 2. das Institut, seine Vermögenswerte, Rechte oder Verbindlichkeiten unter angemessenen Bedingungen und innerhalb des in Abs. 5 genannten Zeitraums an einen oder mehrere private Erwerber zu veräußern.
@@ -1369,10 +1369,10 @@ Die Abwicklungsbehörde hat jede Verlängerung zu begründen. Die Begründung mu
 (9) Jede Satzungsänderung des Brückeninstituts bedarf zu ihrer Wirksamkeit einer Genehmigung der Abwicklungsbehörde.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40167029","since":"2015-01-01"} -->
+<!-- {"label":"§ 81","id":"NOR40195714","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Sonstige Bestimmungen für das Brückeninstitut**
-§ 81. (1) Im Hinblick auf die Ausübung des Rechts, im Einklang mit dem III. Abschnitt des BWG (Niederlassungs- und Dienstleistungsfreiheit) oder dem 2. Abschnitt des WAG 2007 (Niederlassungs- und Dienstleistungsfreiheit) Dienstleistungen in einem anderen Mitgliedstaat zu erbringen oder sich in einem anderen Mitgliedstaat niederzulassen, ist ein Brückeninstitut als Fortführung des in Abwicklung befindlichen Instituts anzusehen und kann alle Rechte, die zuvor von dem in Abwicklung befindlichen Institut in Bezug auf die übertragenen Vermögenswerte, Rechte oder Verbindlichkeiten ausgeübt wurden, weiter ausüben.
+§ 81. (1) Im Hinblick auf die Ausübung des Rechts, im Einklang mit dem III. Abschnitt des BWG (Niederlassungs- und Dienstleistungsfreiheit) oder dem 2. Abschnitt des WAG 2018 (Niederlassungs- und Dienstleistungsfreiheit) Dienstleistungen in einem anderen Mitgliedstaat zu erbringen oder sich in einem anderen Mitgliedstaat niederzulassen, ist ein Brückeninstitut als Fortführung des in Abwicklung befindlichen Instituts anzusehen und kann alle Rechte, die zuvor von dem in Abwicklung befindlichen Institut in Bezug auf die übertragenen Vermögenswerte, Rechte oder Verbindlichkeiten ausgeübt wurden, weiter ausüben.
 (2) Das Brückeninstitut tritt in die Mitglieds- und Zugangsrechte des in Abwicklung befindlichen Instituts für Zahlungs-, Clearing- und Abrechnungssysteme, Wertpapierbörsen sowie Systeme für die Anlegerentschädigung und Einlagensicherung ein, vorausgesetzt, es erfüllt die Mitglieds- und Teilnahmebedingungen dieser Systeme. Dies gilt unter folgender Maßgabe:
 - 1. Der Zugang darf nicht aus dem Grund verweigert werden, dass das Brückeninstitut kein von einer Ratingagentur erteiltes Rating besitzt oder dass dieses Rating nicht dem Ratingniveau entspricht, das für die Gewährung des Zugangs zu den genannten Systemen sonst erforderlich ist;
 - 2. erfüllt das Brückeninstitut die Mitgliedschafts- oder Teilnahmebedingungen der genannten Systeme nicht, kann die Abwicklungsbehörde anordnen, dass das Brückeninstitut die Mitgliedschafts- und Zugangsrechte für eine festgelegte Frist von höchstens 24 Monaten weiter ausüben darf; auf Antrag des Brückeninstituts kann die Abwicklungsbehörde diese Frist verlängern.
@@ -1415,13 +1415,13 @@ In der Übertragungsanordnung ist die Möglichkeit einer Rückübertragung angem
 (6) Die Abwicklungsbehörde bestellt den ersten Aufsichtsrat der Abbaueinheit. Die Bestellung und Abberufung der Geschäftsleiter sowie die Vereinbarung über deren Vergütung bedarf zu ihrer Wirksamkeit einer Genehmigung der Abwicklungsbehörde. Die Genehmigung der Vereinbarung über die Vergütung hat zu erfolgen, wenn diese nach den Kriterien des § 78 Abs. 1 AktG und unter Berücksichtigung der besonderen Schwierigkeiten der Abwicklungssituation angemessen ist.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40190077","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 84","id":"NOR40195715","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Betrieb der Abbaueinheit**
-§ 84. (1) Die Abbaueinheit hat die Aufgabe, auf sie übertragenen Vermögenswert mit dem Ziel zu verwalten, eine geordnete, aktive und bestmögliche Verwertung sicherzustellen (Portfolioabbau). Sie darf ausschließlich solche Geschäfte betreiben, die der Erfüllung ihrer Aufgabe dienen. Die Strategie und das Risikoprofil der Abbaueinheit sind von der Abwicklungsbehörde zu genehmigen. Der Portfolioabbau hat nach einem Abbauplan gemäß Abs. 6 zu erfolgen und ist im Rahmen einer bestmöglichen Verwertung so rasch wie möglich zu bewerkstelligen. Die Abbaueinheit hat auf die Einhaltung der Abs. 2 bis 9 durch die Rechtsträger, an denen sie direkt oder indirekt mit der Mehrheit der Stimmrechte beteiligt ist, hinzuwirken.
+§ 84. (1) Die Abbaueinheit hat die Aufgabe, auf sie übertragenen Vermögenswert mit dem Ziel zu verwalten, eine geordnete, aktive und bestmögliche Verwertung sicherzustellen (Portfolioabbau). Sie darf ausschließlich solche Geschäfte betreiben, die der Erfüllung ihrer Aufgabe dienen. Die Strategie und das Risikoprofil der Abbaueinheit sind von der Abwicklungsbehörde zu genehmigen. Der Portfolioabbau hat nach einem Abbauplan gemäß Abs. 6 zu erfolgen und ist im Rahmen einer bestmöglichen Verwertung so rasch wie möglich zu bewerkstelligen. Die Abbaueinheit hat auf die Einhaltung der Abs. 2 bis 11 durch die Rechtsträger, an denen sie direkt oder indirekt mit der Mehrheit der Stimmrechte beteiligt ist, hinzuwirken.
 (2) Zur Erfüllung ihrer Aufgabe kann die Abbaueinheit Bank- und Leasinggeschäfte betreiben, Beteiligungsankäufe- und verkäufe vornehmen sowie Hilfsgeschäfte erbringen, sofern die Erbringung dieser Geschäfte der Aufgabenerfüllung unmittelbar oder mittelbar dient. Die Bestimmungen des BWG, mit Ausnahme von § 3 Abs. 9, § 5 Abs. 1 Z 6 bis 13, § 28a, § 38, § 41, § 42 Abs. 1 bis 5, §§ 43 bis 59a, § 65, §§ 66 und 67, § 70 Abs. 1, § 70 Abs. 4 Z 1 und 2 und § 70 Abs. 7 bis 9, § 73 Abs. 1 Z 2, 3, 6 und 8, § 73a, § 75, § 76, §§ 77 und 77a, § 79, §§ 98 bis 99e, § 99g und §§ 101 und 101a BWG, sind auf die Abbaueinheit nicht anzuwenden. Die Bestimmungen des Pfandbriefgesetzes – PfandbriefG, dRGBl. I 492/1927, sind gegebenenfalls anzuwenden. Die Bestimmungen des Finanzmarkt-Geldwäschegesetzes – FM-GwG, BGBl. I Nr. 118/2016, sind auf die Abbaueinheit mit der Maßgabe anzuwenden, dass die Abbaueinheit als Verpflichtete gemäß § 1 FM-GwG gilt.
-(3) Soweit Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 1 bis 3 WAG 2007 erbracht werden, sind diese unverzüglich auf Abbau zu stellen. Bestehende Kundenkonten sind innerhalb einer angemessenen Frist auf ein Brückeninstitut oder ein anderes Kreditinstitut zu übertragen, das zum Betrieb des Einlagengeschäftes gemäß § 1 Abs. 1 Z 1 und des Depotgeschäfts gemäß § 1 Abs. 1 Z 5 BWG berechtigt ist, sofern nicht der Kunde die Übertragung auf ein anderes Kreditinstitut vornimmt. Die Bestimmungen des WAG 2007, mit Ausnahme des zweiten Hauptstücks, der §§ 64 bis 66 und der §§ 94 bis 96, sind auf die Abbaueinheit nicht anzuwenden.
-(4) Die Aufnahme von Geldern vom Publikum durch die Abbaueinheit sowie die Erbringung von Wertpapierdienstleistungen und von Anlagetätigkeiten gemäß § 1 Z 2 WAG 2007 sind unzulässig. Geschäfte in Finanzinstrumenten für eigene Rechnung der Abbaueinheit zwecks Steuerung von Zins-, Währungs-, Kredit- und Liquiditätsrisiken im Rahmen der Abbautätigkeit sind zulässig, sofern damit keine Marketmaking-Tätigkeiten und keine Einräumung von Zugängen zu Handelssystemen für Dritte verbunden sind.
+(3) Soweit Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 1 bis 3 WAG 2018 erbracht werden, sind diese unverzüglich auf Abbau zu stellen. Bestehende Kundenkonten sind innerhalb einer angemessenen Frist auf ein Brückeninstitut oder ein anderes Kreditinstitut zu übertragen, das zum Betrieb des Einlagengeschäftes gemäß § 1 Abs. 1 Z 1 und des Depotgeschäfts gemäß § 1 Abs. 1 Z 5 BWG berechtigt ist, sofern nicht der Kunde die Übertragung auf ein anderes Kreditinstitut vornimmt. Die Bestimmungen des WAG 2018, mit Ausnahme des zweiten Hauptstücks und der §§ 94 bis 96, sind auf die Abbaueinheit nicht anzuwenden.
+(4) Die Aufnahme von Geldern vom Publikum durch die Abbaueinheit sowie die Erbringung von Wertpapierdienstleistungen und von Anlagetätigkeiten gemäß § 1 Z 3 WAG 2018 sind unzulässig. Geschäfte in Finanzinstrumenten für eigene Rechnung der Abbaueinheit zwecks Steuerung von Zins-, Währungs-, Kredit- und Liquiditätsrisiken im Rahmen der Abbautätigkeit sind zulässig, sofern damit keine Marketmaking-Tätigkeiten und keine Einräumung von Zugängen zu Handelssystemen für Dritte verbunden sind.
 (5) Die Geschäftsleiter der Abbaueinheit müssen zuverlässig und fachlich geeignet sein. Es darf kein Umstand vorliegen, der geeignet scheint, ihre volle Unbefangenheit in Zweifel zu ziehen oder der das Entstehen von Interessenkonflikten befürchten lässt. Sie haben beim Portfolioabbau ehrlich, redlich und professionell im Interesse einer bestmöglichen Vermögensverwertung vorzugehen. Interessenkonflikte im Rahmen der Maßnahmen der Geschäftsführung sind zu vermeiden. Ist ein Interessenkonflikt unvermeidbar, ist dies unverzüglich an den Aufsichtsrat zu berichten. Eine Maßnahme der Geschäftsleitung, die mit einem Interessenkonflikt behaftet ist, darf nur mit Zustimmung des Aufsichtsrats erfolgen.
 (6) Der Portfolioabbau hat nach Maßgabe eines Abbauplans zu erfolgen, der von den Geschäftsleitern der Abbaueinheit zu erstellen und vom Aufsichtsrat zu genehmigen ist. Ein genehmigter Abbauplan ist der Abwicklungsbehörde unverzüglich zu übermitteln. Der Abbauplan hat folgendes in umfassender Weise zu enthalten:
 - 1. Eine Darstellung der Geschäfte und Verwertungsmaßnahmen, die zum Portfolioabbau geplant sind,
@@ -1431,7 +1431,15 @@ In der Übertragungsanordnung ist die Möglichkeit einer Rückübertragung angem
 (7) Die Abwicklungsbehörde hat das Recht, an Sitzungen des Aufsichtsrates der Abbaueinheit oder seiner Ausschüsse teilzunehmen. Sie ist zu diesem Zweck möglichst frühzeitig von den Sitzungsterminen und der Tagesordnung in Kenntnis zu setzen. Umlaufbeschlüsse sind der Abwicklungsbehörde zu übermitteln.
 (8) Jede Satzungsänderung oder Änderung des Gesellschaftsvertrags der Abbaueinheit bedarf zu ihrer Wirksamkeit einer Genehmigung der Abwicklungsbehörde.
 (8a) Ein Antrag auf Eröffnung eines Insolvenzverfahrens kann nur von der Abwicklungsbehörde gestellt werden. Ihr steht im Sanierungs- oder Konkursverfahren Parteistellung zu. Die Geschäftsleiter der Abbaueinheit sind gegenüber der Abwicklungsbehörde zur Vorbereitung und Mitwirkung bei der Stellung des Insolvenzantrags verpflichtet.
-(9) Sobald die Abbaueinheit den Portfolioabbau bewerkstelligt hat, ist ein Auflösungsbeschluss zu fassen.
+(9) Der Betrieb der Abbaueinheit endet, sobald
+- 1. über das Vermögen der Abbaueinheit aufgrund eines Antrags gemäß Abs. 8a das Konkursverfahren eröffnet worden ist;
+- 2. das Insolvenzverfahren durch einen rechtskräftigen Beschluss, der aufgrund eines Antrags gemäß Abs. 8a ergangen ist, mangels kostendeckenden Vermögens nicht eröffnet oder aufgehoben worden ist oder
+- 3. der Portfolioabbau gemäß Abs. 10 bewerkstelligt ist und ein Auflösungsbeschluss gefasst wurde.
+(10) Der Portfolioabbau ist bewerkstelligt, wenn
+- 1. die Abbaueinheit alle Bankgeschäfte und Wertpapierdienstleistungen zuvor abgewickelt hat und
+- 2. die liquiden Mittel ausreichen, um die bestehenden und erwarteten zukünftigen Verbindlichkeiten zu befriedigen.
+(11) Sobald die Abbaueinheit den Portfolioabbau gemäß Abs. 10 bewerkstelligt hat, ist ein Auflösungsbeschluss zu fassen. Die Abbaueinheit hat der Abwicklungsbehörde diesen Umstand unverzüglich schriftlich anzuzeigen. Der Anzeige ist eine Bestätigung eines Wirtschaftsprüfers über die Erfüllung der Voraussetzungen des Abs. 10 Z 1 bis 2 anzuschließen.
+(12) Die Abwicklungsbehörde hat die Beendigung des Betriebs der Abbaueinheit gemäß Abs. 9 mit Bescheid festzustellen. Sobald dieser Bescheid erlassen wurde, ist die Gesellschaft keine Abbaueinheit im Sinne dieses Bundesgesetzes mehr. Der Bescheid ist bis zur Löschung der Gesellschaft im Firmenbuch, längstens aber für die Dauer von fünf Jahren, auf der Website der Abwicklungsbehörde zu veröffentlichen.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40167033","since":"2015-01-01"} -->
@@ -1505,19 +1513,19 @@ Alternativ oder zusätzlich kann der Abwicklungsfinanzierungsmechanismus – sof
 - 3. das betroffene Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 auf konsolidierter Basis über Vermögenswerte von unter 900 Mrd. Euro verfügt.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40177869","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+<!-- {"label":"§ 88","id":"NOR40195716","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Bewertung des Betrags der Gläubigerbeteiligung**
 § 88. (1) Bei Anwendung des Instruments der Gläubigerbeteiligung hat die Abwicklungsbehörde entsprechend den Anforderungen gemäß den §§ 54 bis 57 folgende aggregierten Beträge zu bewerten:
 - 1. Den Betrag, um den die berücksichtigungsfähigen Verbindlichkeiten herabzuschreiben sind, damit der Nettovermögenswert des in Abwicklung befindlichen Instituts gleich null ist, und
 - 2. den Betrag, in dessen Höhe die berücksichtigungsfähigen Verbindlichkeiten in Anteile oder andere Arten von Kapitalinstrumenten umzuwandeln sind, um die Quote für das harte Kernkapital eines in Abwicklung befindlichen Instituts oder Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 oder eines Brückeninstituts wiederherzustellen.
-(2) Bei der Bewertung gemäß Abs. 1 ist der Betrag festzulegen, um den die berücksichtigungsfähigen Verbindlichkeiten herabgeschrieben oder umgewandelt werden müssen, um bei dem in Abwicklung befindlichen Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 die erforderliche Quote für das harte Kernkapital wiederherzustellen oder die erforderliche Quote für das Brückeninstitut festzulegen, wobei etwaige Kapitalzuführungen durch den Abwicklungsfinanzierungsmechanismus gemäß § 124 Abs. 1 Z 4 zu berücksichtigen sind, und um ausreichendes Vertrauen des Marktes in das in Abwicklung befindliche Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 oder das Brückeninstitut sicherzustellen und es in die Lage zu versetzen, für mindestens ein Jahr die Zulassungsvoraussetzungen weiterhin zu erfüllen und die Tätigkeiten, für die es gemäß BWG oder WAG 2007 konzessioniert ist, fortzuführen. Beabsichtigt die Abwicklungsbehörde, das Instrument der Ausgliederung von Vermögenswerten gemäß § 82 anzuwenden, ist bei der Bestimmung des Betrags, um den die berücksichtigungsfähigen Verbindlichkeiten gesenkt werden müssen, eine vorsichtige Schätzung des Kapitalbedarfs der Abbaueinheit zu berücksichtigen.
+(2) Bei der Bewertung gemäß Abs. 1 ist der Betrag festzulegen, um den die berücksichtigungsfähigen Verbindlichkeiten herabgeschrieben oder umgewandelt werden müssen, um bei dem in Abwicklung befindlichen Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 die erforderliche Quote für das harte Kernkapital wiederherzustellen oder die erforderliche Quote für das Brückeninstitut festzulegen, wobei etwaige Kapitalzuführungen durch den Abwicklungsfinanzierungsmechanismus gemäß § 124 Abs. 1 Z 4 zu berücksichtigen sind, und um ausreichendes Vertrauen des Marktes in das in Abwicklung befindliche Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 oder das Brückeninstitut sicherzustellen und es in die Lage zu versetzen, für mindestens ein Jahr die Zulassungsvoraussetzungen weiterhin zu erfüllen und die Tätigkeiten, für die es gemäß BWG oder WAG 2018 konzessioniert ist, fortzuführen. Beabsichtigt die Abwicklungsbehörde, das Instrument der Ausgliederung von Vermögenswerten gemäß § 82 anzuwenden, ist bei der Bestimmung des Betrags, um den die berücksichtigungsfähigen Verbindlichkeiten gesenkt werden müssen, eine vorsichtige Schätzung des Kapitalbedarfs der Abbaueinheit zu berücksichtigen.
 (3) Wenn die Abwicklungsbehörde, nachdem sie Kapital gemäß den §§ 70 bis 73 herabgeschrieben und das Instrument der Gläubigerbeteiligung gemäß § 85 angewandt hat, feststellt, dass die Höhe der Herabschreibungen auf der Grundlage der vorläufigen Bewertung gemäß § 57 im Vergleich mit der endgültigen Bewertung gemäß den §§ 54 bis 56 über das erforderliche Ausmaß hinausgeht, kann sie Aufwertungsmechanismen anwenden, um die Ansprüche der Gläubiger und anschließend der Anteilseigner im erforderlichen Umfang zu befriedigen.
 (3a) Sofern ein Sicherungsgeber einen Gläubiger im Zusammenhang mit der Anwendung des Instruments der Gläubigerbeteiligung schadlos gehalten hat, gehen Ansprüche, die bei der Anwendung eines Aufwertungsmechanismus entstehen, auf den Sicherungsgeber über. Die Abwicklungsbehörde hat dieses Regressrecht des Sicherungsgebers im Rahmen der Anwendung eines Aufwertungsmechanismus zu berücksichtigen, sofern der Sicherungsgeber der Abwicklungsbehörde glaubhaft macht, dass Gläubiger schadlos gehalten wurden.
 (4) Die Abwicklungsbehörde hat Verfahren festzulegen, um dafür zu sorgen, dass die Angaben über die Vermögenswerte und Verbindlichkeiten des in Abwicklung befindlichen Instituts oder Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4, auf die sich die Bewertung stützt, so aktuell und umfassend wie möglich sind.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40167037","since":"2015-01-01"} -->
+<!-- {"label":"§ 89","id":"NOR40195717","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Behandlung der Anteilseigner**
 § 89. (1) Wendet die Abwicklungsbehörde das Instrument der Gläubigerbeteiligung oder das Instrument der Beteiligung von Inhabern relevanter Kapitalinstrumente an, hat sie in Bezug auf die Anteilseigner und Inhaber anderer Eigentumstitel eine oder beide der folgenden Maßnahmen zu treffen:
@@ -1533,7 +1541,7 @@ Kommt die Umwandlung gemäß Z 2 lit. b zur Anwendung, hat die Abwicklungsbehör
 - 1. Die Bewertung gemäß den §§ 54 bis 57,
 - 2. den Betrag, um den nach Feststellung der Abwicklungsbehörde Posten des harten Kernkapitals reduziert und die relevanten Kapitalinstrumente gemäß § 73 Abs. 2 herabgeschrieben oder umgewandelt werden müssen und
 - 3. den gemäß § 88 bewerteten aggregierten Betrag.
-(4) Wenn die Anwendung des Instruments der Gläubigerbeteiligung oder des Instruments der Beteiligung von Inhabern relevanter Kapitalinstrumente zum Erwerb oder zur Erhöhung einer qualifizierten Beteiligung an dem Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 gemäß § 20 Abs. 1 BWG oder gemäß § 11 Abs. 2 WAG 2007 führen würde, hat die FMA abweichend von den §§ 20 bis 20b BWG und den §§ 11 bis 11b WAG 2007 die in § 20a BWG oder § 11a WAG 2007 vorgesehene Prüfung so frühzeitig vorzunehmen, dass die Anwendung des Instruments der Gläubigerbeteiligung oder des Instruments der Beteiligung von Inhabern relevanter Kapitalinstrumente nicht verzögert und die Erreichung der mit der Abwicklungsmaßnahme jeweils angestrebten Abwicklungsziele nicht verhindert wird.
+(4) Wenn die Anwendung des Instruments der Gläubigerbeteiligung oder des Instruments der Beteiligung von Inhabern relevanter Kapitalinstrumente zum Erwerb oder zur Erhöhung einer qualifizierten Beteiligung an dem Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 gemäß § 20 Abs. 1 BWG oder gemäß § 14 Abs. 1 WAG 2018 führen würde, hat die FMA abweichend von den §§ 20 bis 20b BWG und den §§ 13 bis 16 WAG 2018 die in § 20a BWG oder § 15 WAG 2018 vorgesehene Prüfung so frühzeitig vorzunehmen, dass die Anwendung des Instruments der Gläubigerbeteiligung oder des Instruments der Beteiligung von Inhabern relevanter Kapitalinstrumente nicht verzögert und die Erreichung der mit der Abwicklungsmaßnahme jeweils angestrebten Abwicklungsziele nicht verhindert wird.
 (5) Hat die FMA die Prüfung nach Maßgabe des Abs. 4 zum Zeitpunkt der Anwendung des Instruments der Gläubigerbeteiligung oder des Instruments der Beteiligung von Inhabern relevanter Kapitalinstrumente nicht abgeschlossen, ist § 75 Abs. 8 auf jeglichen Erwerb und jegliche Erhöhung einer qualifizierten Beteiligung durch einen Erwerber, die sich aufgrund der Anwendung des Instruments der Gläubigerbeteiligung oder der Umwandlung der Kapitalinstrumente ergeben, anzuwenden.
 
 ## § 90
@@ -1610,17 +1618,17 @@ zu bestimmen.
 (3) Die Rechte der Gläubiger berücksichtigungsfähiger Verbindlichkeiten gegen Mitschuldner, Bürgen und sonstige Dritte, die für Verbindlichkeiten des abzuwickelnden Rechtsträgers haften, werden durch die Anwendung des Instruments der Gläubigerbeteiligung oder des Instruments der Beteiligung von Inhabern relevanter Kapitalinstrumente nicht berührt. Der abzuwickelnde Rechtsträger wird jedoch durch die Anwendung dieser Instrumente gegenüber Mitschuldnern, Bürgen, sonstigen Dritten oder anderen Regressberechtigten in gleicher Weise befreit wie gegenüber den Gläubigern berücksichtigungsfähiger Verbindlichkeiten.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40167044","since":"2015-01-01"} -->
+<!-- {"label":"§ 96","id":"NOR40195718","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Widerruf der Zulassung zum Handel**
 § 96. (1) Die Abwicklungsbehörde hat, wenn dies im Rahmen der Anwendung des Instruments der Beteiligung von Inhabern relevanter Kapitalinstrumente oder des Instruments der Gläubigerbeteiligung erforderlich ist, den Widerruf der Zulassung von Wertpapieren zum Handel an einem geregelten Markt des in Abwicklung befindlichen Instituts oder des Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 anzuordnen. Das betreffende Börseunternehmen hat dieser Anordnung unverzüglich zu entsprechen.
-(2) Die Abwicklungsbehörde hat die gemäß Richtlinie 2004/39/EG über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/611/EWG und 93/6/EWG des Rates und der Richtlinie 2000/12/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 93/22/EWG des Rates des Europäischen Parlaments und des Rates, ABl. Nr. L 145 vom 30.4.2004 S. 1, zuständigen Behörden unverzüglich über eine Anordnung gemäß Abs. 1 in Kenntnis zu setzen, wenn Wertpapiere zum Handel an einem geregelten Markt eines anderen Mitgliedstaats oder an einem vergleichbaren Markt eines Drittlandes zugelassen sind. Auf Ersuchen der Abwicklungsbehörde kann die Information durch die FMA an die zuständigen Behörden der Mitgliedstaaten oder Drittländer gemäß § 66 Abs. 8 BörseG erfolgen. Das Börseunternehmen hat die Betreiber anderer geregelter Märkte oder vergleichbarer Märkte eines Drittlandes unverzüglich zu informieren, wenn eine Anordnung gemäß Abs. 1 erlassen wird.
+(2) Die Abwicklungsbehörde hat die gemäß Richtlinie 2004/39/EG über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/611/EWG und 93/6/EWG des Rates und der Richtlinie 2000/12/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 93/22/EWG des Rates des Europäischen Parlaments und des Rates, ABl. Nr. L 145 vom 30.4.2004 S. 1, zuständigen Behörden unverzüglich über eine Anordnung gemäß Abs. 1 in Kenntnis zu setzen, wenn Wertpapiere zum Handel an einem geregelten Markt eines anderen Mitgliedstaats oder an einem vergleichbaren Markt eines Drittlandes zugelassen sind. Auf Ersuchen der Abwicklungsbehörde kann die Information durch die FMA an die zuständigen Behörden der Mitgliedstaaten oder Drittländer gemäß § 39 Abs. 8 BörseG 2018 erfolgen. Das Börseunternehmen hat die Betreiber anderer geregelter Märkte oder vergleichbarer Märkte eines Drittlandes unverzüglich zu informieren, wenn eine Anordnung gemäß Abs. 1 erlassen wird.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40167045","since":"2015-01-01"} -->
+<!-- {"label":"§ 97","id":"NOR40195719","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Zulassung zum Handel von neu ausgegebenen Wertpapieren**
-§ 97. (1) Wertpapiere, die im Rahmen der Anwendung des Instruments der Beteiligung von Inhabern relevanter Kapitalinstrumente oder des Instruments der Gläubigerbeteiligung emittiert werden, sind auf Anordnung der Abwicklungsbehörde an jeder inländischen Wertpapierbörse gemäß § 1 Abs. 1 BörseG zum Handel im geregelten Markt zuzulassen. Bei ihrer Entscheidung hat die Abwicklungsbehörde auf die Erreichung der Abwicklungsziele sowie darauf Bedacht zu nehmen, ob Wertpapiere des in Abwicklung befindlichen Instituts oder des Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 bereits an einem oder mehreren geregelten Märkten gehandelt wurden. Die Prospektpflicht für die Börsezulassung gemäß § 74 BörseG und jene für ein öffentliches Angebot gemäß § 2 KMG entfällt.
+§ 97. (1) Wertpapiere, die im Rahmen der Anwendung des Instruments der Beteiligung von Inhabern relevanter Kapitalinstrumente oder des Instruments der Gläubigerbeteiligung emittiert werden, sind auf Anordnung der Abwicklungsbehörde an jeder inländischen Wertpapierbörse gemäß § 1 Z 1 BörseG 2018 zum Handel im geregelten Markt zuzulassen. Bei ihrer Entscheidung hat die Abwicklungsbehörde auf die Erreichung der Abwicklungsziele sowie darauf Bedacht zu nehmen, ob Wertpapiere des in Abwicklung befindlichen Instituts oder des Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 bereits an einem oder mehreren geregelten Märkten gehandelt wurden. Die Prospektpflicht für die Börsezulassung gemäß § 46 BörseG 2018 und jene für ein öffentliches Angebot gemäß § 2 KMG entfällt.
 (2) Die Abwicklungsbehörde hat den Geschäftsleitern des Börseunternehmens die Merkmale des Wertpapiers mitzuteilen, die gemäß Abs. 1 zum Handel zugelassen werden.
 (3) Die mit der Zulassung zum Handel an einem geregelten Markt verbundenen Pflichten sind durch das Institut oder das Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 zu erfüllen.
 
@@ -1883,7 +1891,7 @@ Die Abwicklungsbehörde kann abweichend von § 3 Abs. 5 zur Auswahl der gemäß 
 (3) Die Abwicklungsbehörde dokumentiert das Ergebnis und die wesentlichen Erwägungen zur Prüfung gemäß Abs. 1 und 2 sowie das geplante weitere Vorgehen.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40177877","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+<!-- {"label":"§ 116","id":"NOR40195720","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Verfahren vor der Abwicklungsbehörde**
 § 116. (1) Die Anordnung von Abwicklungsmaßnahmen gemäß § 50 erfolgt durch Bescheid ohne vorausgegangenes Ermittlungsverfahren (Mandatsbescheid).
@@ -1919,7 +1927,7 @@ wobei eine gattungsmäßige Bezeichnung jeweils ausreicht;
 - 1. Auf einer Website der Abwicklungsbehörde;
 - 2. auf der Website der EBA;
 - 3. auf der Website des in Abwicklung befindlichen Instituts oder Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4;
-- 4. wenn die Anteile oder andere Eigentumstitel oder Schuldtitel des in Abwicklung befindlichen Instituts oder Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 zum Handel an einem geregelten Markt zugelassen sind, unter Nutzung der Mittel für die Bekanntgabe der vorgeschriebenen Informationen über das in Abwicklung befindliche Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 gemäß § 86 Abs. 3 BörseG.
+- 4. wenn die Anteile oder andere Eigentumstitel oder Schuldtitel des in Abwicklung befindlichen Instituts oder Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 zum Handel an einem geregelten Markt zugelassen sind, unter Nutzung der Mittel für die Bekanntgabe der vorgeschriebenen Informationen über das in Abwicklung befindliche Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 gemäß § 123 Abs. 4 BörseG 2018.
 (7) Wenn die Anteile, Eigentumstitel oder Schuldtitel nicht zum Handel auf einem geregelten Markt zugelassen sind, hat sich die Abwicklungsbehörde darum zu bemühen, dass die Unterlagen zum Nachweis der in Abs. 6 genannten Instrumente den Anteilseignern und Gläubigern des in Abwicklung befindlichen Instituts oder Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4 übermittelt werden, die aufgrund der Unterlagen des in Abwicklung befindlichen Instituts oder Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4, auf die die Abwicklungsbehörde Zugriff hat, bekannt sind.
 (8) Gegen einen nach Abs. 1 bis 4 erlassenen Bescheid können Rechtsträger gemäß Abs. 2 Z 1 sowie sonstige von den Abwicklungsmaßnahmen in ihren Rechten Betroffene, insbesondere Anteilsinhaber und Gläubiger des abzuwickelnden Instituts oder Unternehmens gemäß § 1 Abs. 1 Z 2 bis 4, bei der Abwicklungsbehörde abweichend von § 57 Abs. 2 AVG binnen 3 Monate ab Kundmachung des Maßnahmenedikts schriftlich Vorstellung erheben. Die Vorstellung hat keine aufschiebende Wirkung. Rechtsträger gemäß Abs. 2 Z 1 sind in dem Verfahren gemäß Abs. 9 jedenfalls Partei. Sonstige von den Abwicklungsmaßnahmen Betroffene verlieren ihre Stellung als Partei, soweit sie nicht binnen vorstehender Frist Vorstellung erheben. § 42 Abs. 3 AVG ist sinngemäß anzuwenden. § 57 Abs. 3 AVG findet keine Anwendung.
 (9) Nach Ablauf der Frist gemäß Abs. 8 hat die Abwicklungsbehörde von Amts wegen ein Ermittlungsverfahren einzuleiten. Von einer Akteneinsicht einer Partei innerhalb offener Frist sind die Schriftsätze anderer Parteien ausgenommen. Die Abwicklungsbehörde kann eine mündliche Verhandlung anberaumen. Die Anberaumung ist durch Edikt kundzumachen (Tagsedikt). § 44d Abs. 2 sowie § 44e Abs. 1 und 2 AVG sind anzuwenden.
@@ -1971,7 +1979,7 @@ wobei eine gattungsmäßige Bezeichnung jeweils ausreicht;
 § 119a. Sobald der Ausschuss gemäß Art. 29 Abs. 2 der Verordnung (EU) Nr. 806/2014 einen direkt an ein in Abwicklung befindliches Institut gemäß Art. 3 Abs. 1 Nr. 14 der Verordnung (EU) Nr. 806/2014 gerichteten Beschluss erlässt, treten in der gleichen Sache erlassene Bescheide der Abwicklungsbehörde außer Kraft.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40174409","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
+<!-- {"label":"§ 120","id":"NOR40195721","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **8. Hauptstück**
 **Geheimhaltung und Informationsaustausch**
@@ -1985,7 +1993,7 @@ wobei eine gattungsmäßige Bezeichnung jeweils ausreicht;
 - 6. potenziellen Erwerbern, die von den zuständigen Behörden kontaktiert oder von den Abwicklungsbehörden angesprochen wurden, unabhängig davon, ob die Kontaktaufnahme in Vorbereitung der Anwendung des Instruments der Unternehmensveräußerung erfolgt ist, und unabhängig davon, ob die Kontaktaufnahme zu einem Erwerb geführt hat;
 - 7. Rechnungsprüfern, Wirtschaftsprüfern, Rechtsberatern, sonstigen professionellen Berater, Bewertern und anderen von Abwicklungsbehörden, zuständigen Behörden, zuständigen Ministerien oder den unter Z 6 genannten potenziellen Erwerbern unmittelbar oder mittelbar hinzugezogenen Experten;
 - 8. Sicherungseinrichtungen gemäß ESAEG;
-- 9. der Entschädigungseinrichtung gemäß § 75 WAG 2007;
+- 9. der Entschädigungseinrichtung gemäß § 73 WAG 2018;
 - 10. der für die Finanzierungsmechanismen im Rahmen der Abwicklung zuständige Stelle;
 - 11. anderen am Abwicklungsprozess beteiligte Behörden;
 - 12. einem Brückeninstitut oder einer Abbaueinheit;
@@ -2496,7 +2504,7 @@ Falls ein europäisches Abwicklungsgremium gemäß § 5 Abs. 1 besteht, hat die 
 (2) Ergreift die Abwicklungsbehörde Abwicklungsmaßnahmen in Bezug auf eine in Österreich gelegene EU-Zweigstelle, so hat sie dabei den Abwicklungszielen Rechnung zu tragen und im Einklang mit den in § 53 festgelegten Grundsätzen sowie den Voraussetzungen gemäß den §§ 54 bis 57 betreffend die Anwendung von Abwicklungsinstrumenten vorzugehen, soweit diese Grundsätze oder Voraussetzungen für die Ausübung des entsprechender Abwicklungsbefugnis einschlägig sind.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40167100","since":"2015-01-01"} -->
+<!-- {"label":"§ 152","id":"NOR40195722","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **8. Teil**
 **Strafbestimmungen und sonstige Maßnahmen**
@@ -2511,30 +2519,24 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 
 (2) Wer
 - 1. als Verantwortlicher (§ 9 VStG) eines Instituts in einem Sanierungsplan unrichtige Angaben macht;
 - 2. es als Verantwortlicher (§ 9 VStG) eines Instituts unterlässt, der FMA gemäß § 10 Abs. 4 unverzüglich die Entscheidung schriftlich anzuzeigen, eine Maßnahme des Sanierungsplans zu ergreifen oder von einer Maßnahme des Sanierungsplans abzusehen;
-- 3. es als Verantwortlicher (§ 9 VStG) eines Instituts unterlässt, der FMA gemäß § 19 Abs. 2 unverzüglich eine sich wesentlich auf die Wirkungsweise des Abwicklungsplans auswirkende Änderung schriftlich anzuzeigen, die eine Überarbeitung oder Aktualisierung des Abwicklungsplans erforderlich macht,
+- 3. es als Verantwortlicher (§ 9 VStG) eines Instituts unterlässt, der FMA gemäß § 19 Abs. 2 unverzüglich eine sich wesentlich auf die Wirkungsweise des Abwicklungsplans auswirkende Änderung schriftlich anzuzeigen, die eine Überarbeitung oder Aktualisierung des Abwicklungsplans erforderlich macht;
+- 4. es als Verantwortlicher (§ 9 VStG) einer Abbaueinheit unterlässt, gemäß § 84 Abs. 11 der Abwicklungsbehörde die Fassung eines Auflösungsbeschlusses unverzüglich schriftlich anzuzeigen,
 begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
 (3) Bei Verletzung einer Anzeigeverpflichtung gemäß § 10 Abs. 4 oder § 19 Abs. 2 hat die FMA von der Einleitung und Durchführung eines Verwaltungsstrafverfahrens abzusehen, wenn die nicht ordnungsgemäß erstattete Anzeige nachgeholt wurde, bevor die FMA Kenntnis von dieser Übertretung erlangt hat. Dies gilt auch für Verfahren nach § 153 Abs. 1 und 2.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR40167101","since":"2015-01-01"} -->
+<!-- {"label":"§ 153","id":"NOR40195723","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Strafbestimmungen betreffend juristische Personen**
 § 153. (1) Die FMA kann Geldstrafen gegen juristische Personen verhängen, wenn Personen, die entweder allein oder als Teil eines Organs der juristischen Person gehandelt haben und eine Führungsposition innerhalb der juristischen Person aufgrund
 - 1. der Befugnis zur Vertretung der juristischen Person,
 - 2. der Befugnis, Entscheidungen im Namen der juristischen Person zu treffen, oder
 - 3. einer Kontrollbefugnis innerhalb der juristischen Person
-innehaben, gegen die in § 152 Abs. 1 Z 1, 2 oder 5 oder § 152 Abs. 2 angeführten Verpflichtungen verstoßen haben, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
-(2) Juristische Personen können wegen Verstößen gegen die in § 152 Abs. 1 Z 1, 2 oder 5 oder § 152 Abs. 2 angeführten Pflichten auch verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine in Abs. 1 genannte Person die Begehung dieser Verstöße durch eine für die juristische Person tätige Person ermöglicht hat.
+innehaben, gegen die in § 152 Abs. 1 Z 1, 2 oder 5 oder § 152 Abs. 2 Z 1 bis 3 angeführten Verpflichtungen verstoßen haben.
+(2) Juristische Personen können wegen Verstößen gegen die in § 152 Abs. 1 Z 1, 2 oder 5 oder § 152 Abs. 2 Z 1 bis 3 angeführten Pflichten auch verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine in Abs. 1 genannte Person die Begehung dieser Verstöße durch eine für die juristische Person tätige Person ermöglicht hat.
 (3) Die Geldstrafe gemäß Abs. 1 oder 2 beträgt bis zu 10 vH des jährlichen Gesamtnettoumsatzes gemäß Abs. 4 oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt.
 (4) Der jährliche Gesamtnettoumsatz gemäß Abs. 3 ist bei Kreditinstituten gemäß § 1 Abs. 1 BWG der Gesamtbetrag aller in Z 1 bis 7 der Anlage 2 zu § 43 BWG angeführten Erträge abzüglich der dort angeführten Aufwendungen; handelt es sich bei dem Unternehmen um eine Tochtergesellschaft, ist auf den jährlichen Gesamtnettoumsatz abzustellen, der im vorangegangenen Geschäftsjahr im konsolidierten Abschluss der Muttergesellschaft an der Spitze der Gruppe ausgewiesen ist. Bei sonstigen juristischen Personen ist der jährliche Gesamtumsatz maßgeblich. Soweit die FMA die Grundlagen für den Gesamtumsatz nicht ermitteln oder berechnen kann, hat sie diese zu schätzen. Dabei sind alle Umstände zu berücksichtigen, die für die Schätzung von Bedeutung sind.
-(5) Die FMA kann von der Bestrafung eines Verantwortlichen gemäß § 9 VStG absehen, wenn für denselben Verstoß bereits eine Verwaltungsstrafe gegen die juristische Person verhängt wird und keine besonderen Umstände vorliegen, die einem Absehen von der Bestrafung entgegenstehen.
-
-## § 154
-<!-- {"label":"§ 154","id":"NOR40167102","since":"2015-01-01"} -->
-
-**Verlängerung der Verjährungsfrist und Vollstreckung von Bescheiden**
-§ 154. (1) Bei Verwaltungsübertretungen gemäß § 152 gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
-(2) Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des in § 5 Abs. 3 VVG vorgesehenen Betrags der Betrag von 30 000 Euro.
+(Anm.: Abs. 5 aufgehoben durch Art. 37 Z 23, BGBl. I Nr. 107/2017)
 
 ## § 155
 <!-- {"label":"§ 155","id":"NOR40167103","since":"2015-01-01"} -->
@@ -2587,12 +2589,12 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 § 158a. Die Abwicklungsbehörde hat Empfehlungen des Ausschusses gemäß Art. 38 Abs. 8 der Verordnung (EU) Nr. 806/2014 zu prüfen und bei Vorliegen der gesetzlichen Voraussetzungen Verwaltungssanktionen und andere Maßnahmen nach Maßgabe der §§ 152 bis 158 zu verhängen.
 
 ## § 158b
-<!-- {"label":"§ 158b","id":"NOR40177904","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+<!-- {"label":"§ 158b","id":"NOR40195724","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Vollstreckung von Geldbußen und Zwangsgeldern des Ausschusses**
 § 158b. (1) Die vom Ausschuss gemäß den Art. 38 und 39 der Verordnung (EU) Nr. 806/2014 mittels Beschluss verhängten Geldbußen und Zwangsgelder sind, sofern ein Bescheid gemäß Abs. 2 erlassen wurde, von den Bezirksverwaltungsbehörden in Anwendung des Verwaltungsvollstreckungsgesetzes 1991 – VVG, BGBl. Nr. 53/1991, zu vollstrecken.
 (2) Die FMA hat im Zuge einer Vollstreckung einen Beschluss des Ausschusses gemäß den Art. 38 und 39 der Verordnung (EU) Nr. 806/2014 auf seine Echtheit hin zu prüfen. Ist der Beschluss echt, hat die FMA dies mit Bescheid festzustellen. Dieser Bescheid bildet den Vollstreckungstitel gemäß Art. 41 Abs. 3 der Verordnung (EU) Nr. 806/2014.
-(3) Für die Vollstreckung eines Bescheides gemäß Abs. 2 tritt an die Stelle des in § 5 Abs. 3 VVG vorgesehenen Betrags der Betrag von 30 000 Euro.
+(Anm.: Abs. 3 aufgehoben durch Art. 37 Z 25, BGBl. I Nr. 107/2017)
 
 ## § 159
 <!-- {"label":"§ 159","id":"NOR40177888","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->

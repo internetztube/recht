@@ -275,14 +275,16 @@ Die nicht konsolidierten Unternehmen des Finanzkonglomerates sind auf Grund eine
 (3) Beabsichtigt die für die zusätzliche Beaufsichtigung zuständige Behörde eines anderen Vertragsstaates die Informationen über ein in die zusätzliche Aufsicht einbezogenes Unternehmen mit Sitz im Inland zu prüfen, so hat die FMA diese Prüfung durchzuführen oder die Prüfung durch von ihr bestellte Prüfungsorgane durchführen zu lassen oder die Aufsichtsbehörde des betroffenen Vertragsstaates oder von dieser beauftragte Personen zur Durchführung der Prüfung zu ermächtigen. Die ersuchende Behörde kann auf Wunsch bei der Prüfung zugegen sein, wenn sie diese nicht selbst vornimmt. Die FMA kann sich an einer nicht von ihr selbst vorgenommenen Prüfung beteiligen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40137636","since":"2012-05-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 16","id":"NOR40195201","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Verfahrens- und Strafbestimmungen**
 § 16. (1) Erfüllt ein zusätzlich beaufsichtigtes Unternehmen die Anforderungen des § 4 und der §§ 6 bis 11 nicht, ist die Solvabilität trotz Erfüllung aller Anforderungen gefährdet oder gefährden gruppeninterne Transaktionen oder Risikokonzentrationen die Finanzlage der beaufsichtigten Unternehmen, so hat die FMA auf Grundlage der für das zusätzlich beaufsichtigte Unternehmen geltenden Branchenvorschriften Maßnahmen zu setzen, die geeignet erscheinen, der Situation so schnell wie möglich abzuhelfen.
-(2) Wer einer auf Abs. 1 gestützten Anordnung der FMA zuwiderhandelt, begeht, sofern die Tat nicht eine in die Zuständigkeit der Gerichte fallende strafbare Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
-(3) Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle eines in § 5 Abs. 3 VVG angeführten niedrigeren Betrages der Betrag von 30 000 Euro.
+(2) Wer einer auf Abs. 1 gestützten Anordnung der FMA zuwiderhandelt, begeht, sofern die Tat nicht eine in die Zuständigkeit der Gerichte fallende strafbare Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen (Anm. 1).
+(Anm.: Abs. 3 aufgehoben durch Art. 19 Z 2, BGBl. I Nr. 107/2017)
 (4) Kommt ein Finanzunternehmen den in diesem Bundesgesetz festgesetzten Vorlagepflichten, den Vorlagepflichten auf Grund einer nach diesem Bundesgesetz erlassenen Anordnung oder einer mit einer Fristsetzung verbundenen Anordnung gemäß Abs. 1 nicht rechtzeitig nach, so kann die FMA dem Finanzunternehmen gleichzeitig mit der Aufforderung zur Nachholung für den Fall, dass sie erfolglos bleibt, oder nach vorangegangener erfolgloser Aufforderung die Zahlung eines Betrages bis zu 7 000 Euro an den Bund vorschreiben. Hiebei ist auf das Ausmaß der Verspätung sowie auf die Behinderung der Überwachung der Geschäftsgebarung und die Mehrkosten Bedacht zu nehmen, die durch die verspätete Vorlage verursacht werden. Die Gebühr kann, solange die Vorlagepflicht nicht erfüllt ist, mehrmals vorgeschrieben werden.
-(5) Bei Verwaltungsübertretungen nach diesem Bundesgesetz gilt anstelle der Verjährungsfrist des § 31 Abs. 2 VStG von sechs Monaten eine Verjährungsfrist von 18 Monaten.
+(Anm.: Abs. 5 aufgehoben durch Art. 19 Z 2, BGBl. I Nr. 107/2017)
+(________________________
+Anm. 1: Art. 19 Z 1 der Novelle BGBl. I Nr. 107/2017 lautet: „In § 16 Abs. 2 entfällt die Wortfolge „ , sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet,“.“. Die Anweisung konnte nicht durchgeführt werden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40053605","since":"2005-01-01"} -->
