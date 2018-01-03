@@ -13,19 +13,19 @@ language_status: "official"
 # Rechnungslegungs-Kontrollgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40173270","since":"2015-11-26","amended_by":"BGBl. I Nr. 98/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40195310","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **1. Abschnitt: Kontrollbehörde**
 **FMA**
-§ 1. (1) Die FMA ist Kontrollbehörde für die Einhaltung von Rechnungslegungsvorschriften durch Unternehmen, deren Herkunftsmitgliedstaat gemäß § 81a Abs. 1 Z 7 BörseG Österreich ist. Sie hat nach Maßgabe des öffentlichen Interesses an der Richtigkeit der Finanzberichterstattung eine Prüfung der Rechnungslegung eines Unternehmens selbst vorzunehmen oder durch die Prüfstelle gemäß § 3 Abs. 3 anzuordnen. Der Prüfungsumfang für die Prüfstelle ist in der Prüfungsanordnung festzulegen.
+§ 1. (1) Die FMA ist Kontrollbehörde für die Einhaltung von Rechnungslegungsvorschriften durch Unternehmen, deren Herkunftsmitgliedstaat gemäß § 1 Z 14 Börsegesetz 2018 – BörseG 2018, BGBl. Nr.107/2017 (Anm.: richtig: BGBl. I Nr. 107/2017), Österreich ist. Sie hat nach Maßgabe des öffentlichen Interesses an der Richtigkeit der Finanzberichterstattung eine Prüfung der Rechnungslegung eines Unternehmens selbst vorzunehmen oder durch die Prüfstelle gemäß § 3 Abs. 3 anzuordnen. Der Prüfungsumfang für die Prüfstelle ist in der Prüfungsanordnung festzulegen.
 (2) Die FMA hat einen jährlichen Prüfplan für Prüfungen gemäß § 2 Abs. 1 Z 2 zu erstellen. Sie hat jährliche Prüfungsschwerpunkte festzulegen und diese zu veröffentlichen. Die Prüfstelle hat der FMA hierfür Vorschläge zu erstatten.
 (3) Die FMA hat die Vollziehung dieses Bundesgesetzes in der Geschäftsordnung gemäß § 6 FMABG zu berücksichtigen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40177447","since":"2015-12-29","amended_by":"BGBl. I Nr. 150/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40195311","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Prüfungsgegenstand**
-§ 2. (1) Die FMA hat zu prüfen, ob die Jahresabschlüsse, Lageberichte, Konzernabschlüsse und Konzernlageberichte sowie die sonstigen vorgeschriebenen Informationen gemäß § 81a Abs. 1 Z 9 Börsegesetz 1989 – BörseG, BGBl. Nr. 555/1989, von Unternehmen den nationalen und internationalen Rechnungslegungsvorschriften entsprechen. Sie wird tätig
+§ 2. (1) Die FMA hat zu prüfen, ob die Jahresabschlüsse, Lageberichte, Konzernabschlüsse und Konzernlageberichte sowie die sonstigen vorgeschriebenen Informationen gemäß § 1 Z 22 BörseG 2018 von Unternehmen den nationalen und internationalen Rechnungslegungsvorschriften entsprechen. Sie wird tätig
 - 1. bei konkreten Anhaltspunkten für einen Verstoß gegen die Rechnungslegungsvorschriften nach Maßgabe des öffentlichen Interesses;
 - 2. ohne besonderen Anlass.
 Die FMA kann sich bei der Durchführung ihrer Aufgaben geeigneter dritter Personen bedienen.
@@ -75,11 +75,11 @@ Die FMA kann sich bei der Durchführung ihrer Aufgaben geeigneter dritter Person
 (3) Die FMA hat die Prüfstelle über die internationale Zusammenarbeit der FMA gemäß den Abs. 1 und 2 zu informieren. Die Prüfstelle ihrerseits ist zur Unterstützung der FMA bei der internationalen Zusammenarbeit verpflichtet.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40177448","since":"2015-12-29","amended_by":"BGBl. I Nr. 150/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40195312","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **2. Abschnitt: Prüfstelle**
 **Rechtsform, Anerkennung und Prüfungsgegenstand**
-§ 8. (1) Der Bundesminister für Finanzen kann nach Anhörung des Bundesministers für Justiz durch Bescheid einen unabhängigen, nicht auf Gewinn gerichteten Verein auf dessen Antrag als Prüfstelle für die Einhaltung von Rechnungslegungsvorschriften durch Unternehmen, deren Herkunftsland gemäß § 81a Abs. 1 Z 7 BörseG Österreich ist, anerkennen. Ein solcher Verein hat den Namen „Österreichische Prüfstelle für Rechnungslegung“ zu führen und darf in Ausübung seiner Tätigkeit an keine Weisungen gebunden sein.
+§ 8. (1) Der Bundesminister für Finanzen kann nach Anhörung des Bundesministers für Justiz durch Bescheid einen unabhängigen, nicht auf Gewinn gerichteten Verein auf dessen Antrag als Prüfstelle für die Einhaltung von Rechnungslegungsvorschriften durch Unternehmen, deren Herkunftsland gemäß § 1 Z 14 BörseG 2018 Österreich ist, anerkennen. Ein solcher Verein hat den Namen „Österreichische Prüfstelle für Rechnungslegung“ zu führen und darf in Ausübung seiner Tätigkeit an keine Weisungen gebunden sein.
 (2) Ein Verein darf nur dann als Prüfstelle anerkannt werden, wenn die Statuten dieses Vereins eine ausreichende Gewähr für eine sachverständige, unabhängige und vertrauliche Erfüllung der Aufgaben des Vereins bieten und geeignete organisatorische Vorkehrungen für die Prüfungstätigkeit in einer Verfahrensordnung festgelegt sind. Jede Änderung der Statuten oder der Verfahrensordnung ist vom Bundesminister für Finanzen nach Anhörung des Bundesministers für Justiz zu genehmigen. Die bescheidmäßige Anerkennung kann auf eine Dauer von fünf Jahren befristet werden; eine wiederholte Anerkennung ist zulässig.
 (3) An der Durchführung der Prüfung dürfen Personen nicht mitwirken, bei denen Gründe, insbesondere Beziehungen geschäftlicher, finanzieller oder persönlicher Art, vorliegen, nach denen die Besorgnis der Befangenheit besteht. Von der Mitwirkung jedenfalls ausgeschlossen sind Personen, bei denen einer der in § 271 Abs. 2 Z 1, 2, 4, 5 oder 7 des Unternehmensgesetzbuchs – UGB, BGBl. I Nr. 120/2005, genannten Umstände in den letzten drei Jahren vorgelegen ist.
 (4) Die Prüfstelle hat die FMA von der Durchführung von Prüfungen gemäß § 2 Abs. 1 Z 1 zu informieren.
