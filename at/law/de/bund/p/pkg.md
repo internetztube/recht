@@ -101,7 +101,7 @@ Eine unbeschränkte Nachschusspflicht liegt vor, wenn jede Deckungslücke gemä�
 (2) Auf Pensionskassen sind die für Aktiengesellschaften allgemein geltenden gesetzlichen Bestimmungen anzuwenden, soweit sich aus diesem Bundesgesetz nicht anderes ergibt.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40020969","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 6a","id":"NOR40195290","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Eigentümerbestimmungen**
 § 6a. (1) Wer beabsichtigt, wenigstens 10 vH des Grundkapitals einer Pensionskasse direkt oder indirekt zu halten, hat dies zuvor der FMA unter Angabe des Betrages dieser Beteiligung schriftlich anzuzeigen.
@@ -119,7 +119,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 - 1. bis zur Feststellung der FMA, daß der Erwerb der Beteiligung gemäß Abs. 3 nicht untersagt wird oder
 - 2. bis zur Feststellung der FMA, daß der Grund für die erfolgte Untersagung nicht mehr besteht.
 (7) Verfügt ein Gerichtshof das Ruhen der Stimmrechte gemäß Abs. 5, so hat er gleichzeitig einen Treuhänder zu bestellen, der den Anforderungen des § 9 Z 2 zu entsprechen hat, und ihm die Ausübung der Stimmrechte zu übertragen. Im Fall des Abs. 6 hat die FMA unverzüglich beim gemäß Abs. 5 zuständigen Gerichtshof die Bestellung eines Treuhänders zu beantragen, sobald ihr bekannt wird, dass die Stimmrechte ruhen. Der Treuhänder hat Anspruch auf Ersatz seiner Auslagen und auf Vergütung für seine Tätigkeit, deren Höhe vom Gericht festzusetzen ist. Die Pensionskasse und die betreffenden Aktionäre haften dafür zur ungeteilten Hand. Gegen Beschlüsse, mit denen die Höhe der Vergütung des Treuhänders und der ihm zu ersetzenden Auslagen bestimmt wird, steht den Verpflichteten der Rekurs offen. Gegen die Entscheidung des Oberlandesgerichtes findet ein weiterer Rechtszug nicht statt.
-(8) Bei der Feststellung der Stimmrechte gemäß Abs. 1, 2 und 4 ist § 92 Börsegesetz anzuwenden.
+(8) Bei der Feststellung der Stimmrechte gemäß Abs. 1, 2 und 4 ist § 133 Börsegesetz 2018 – BörseG 2018, BGBl. I Nr. 107/2017, anzuwenden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40139476","since":"2013-01-01","amended_by":"BGBl. I Nr. 54/2012"} -->
@@ -434,7 +434,7 @@ das Ausscheiden aus der Funktion im Sinne des § 5 Z 1 lit. b oder c ist einer B
 § 18. Die Pensionskasse hat für jeden Anwartschafts- und Leistungsberechtigten ein Konto, aufgeteilt nach Arbeitgeber- und Arbeitnehmerbeiträgen, zu führen. Dieses Konto muss alle wesentlichen Daten für jeden Anwartschafts- und Leistungsberechtigten enthalten und dient der Berechnung der Deckungsrückstellung und der Pensions- und Unverfallbarkeitsbeträge.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40139483","since":"2013-01-01","amended_by":"BGBl. I Nr. 54/2012"} -->
+<!-- {"label":"§ 19","id":"NOR40195291","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Informationspflichten**
 § 19. (1) Der Arbeitgeber, die Anwartschafts- und die Leistungsberechtigten haben der Pensionskasse sämtliche für die Beiträge, Anwartschaften und Pensionsleistungen und deren Änderung maßgeblichen Umstände in dem im Pensionskassenvertrag festgelegten Ausmaß unverzüglich schriftlich mitzuteilen. Erfolgt diese Mitteilung nicht oder nicht zeitgerecht, so haben sie allfällige Nachteile daraus selbst zu tragen. Einzelheiten sind im Pensionskassenvertrag festzulegen.
@@ -449,7 +449,7 @@ anzugeben.
 (5b) Die Pensionskasse hat die Leistungsberechtigten bei einer Veränderung der Pensionsleistung auf deren Verlangen binnen angemessener Frist in Papierform in einer schematischen Darstellung über die einzelnen Ursachen und Ergebnisquellen zu informieren.
 (5c) Die Pensionskasse hat einer kollektivvertragsfähigen Interessenvertretung der Arbeitnehmer auf Anfrage jene leistungsrelevanten Teile des Geschäftsplanes zur Verfügung zu stellen, die im Einzelfall und auf Antrag eines Anwartschafts- oder Leistungsberechtigten für die Überprüfung der Angaben gemäß Abs. 3 bis 5 und 5b erforderlich sind.
 (6) Die FMA kann den Mindestinhalt und die Gliederung der Information gemäß Abs. 3 bis 5 durch Verordnung festlegen, wenn dies im Interesse der Anwartschafts- und Leistungsberechtigten, einer besseren Vergleichbarkeit und Transparenz sowie unter Bedachtnahme auf das volkswirtschaftliche Interesse an einem funktionierenden Pensionskassenwesen erforderlich ist.
-(7) Nach Maßgabe der vorhandenen technischen Möglichkeiten kann nach ausdrücklicher Zustimmung des Anwartschafts- oder Leistungsberechtigten anstelle der schriftlichen Information gemäß Abs. 2 bis 5b auch eine gesicherte elektronische Zugriffsmöglichkeit auf diese Information bei der Pensionskasse ermöglicht werden. Informationen gemäß Abs. 2, 5a und 5b können nach Zustimmung des Anwartschafts- oder Leistungsberechtigten auch auf einem anderen dauerhaften Datenträger gemäß § 16 Abs. 1 des Wertpapieraufsichtsgesetzes 2007 (WAG 2007), BGBl. I Nr. 60/2007, zur Verfügung gestellt werden.
+(7) Nach Maßgabe der vorhandenen technischen Möglichkeiten kann nach ausdrücklicher Zustimmung des Anwartschafts- oder Leistungsberechtigten anstelle der schriftlichen Information gemäß Abs. 2 bis 5b auch eine gesicherte elektronische Zugriffsmöglichkeit auf diese Information bei der Pensionskasse ermöglicht werden. Informationen gemäß Abs. 2, 5a und 5b können nach Zustimmung des Anwartschafts- oder Leistungsberechtigten auch auf einem anderen dauerhaften Datenträger gemäß Art. 3 Abs. 1 der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, zur Verfügung gestellt werden.
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR40010117","since":"2000-09-01","amended_by":"BGBl. I Nr. 73/2000"} -->
@@ -457,9 +457,9 @@ anzugeben.
 § 19a. Die Gebietskrankenkassen sind verpflichtet, die Todesmeldungen gemäß § 360 Abs. 5 ASVG in automationsunterstützter Form im Wege des Hauptverbandes der Sozialversicherungsträger gegen Ersatz der Kosten an die Pensionskassen weiterzuleiten.
 
 ## § 19b
-<!-- {"label":"§ 19b","id":"NOR40168811","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 19b","id":"NOR40195292","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
-§ 19b. (1) Die Pensionskasse hat einem Anwartschaftsberechtigten, Hinterbliebenen oder Versicherten (§ 93 VAG 2016) auf Anfrage vor einer Entscheidung gemäß § 12 Abs. 7 oder § 12a Abs. 2 dieses Bundesgesetzes oder § 5 Abs. 5, § 5a Abs. 1, § 6c Abs. 5 oder § 6e Abs. 1 BPG auf einem dauerhaften Datenträger gemäß § 16 Abs. 1 WAG 2007 zu informieren. Die Pensionskasse hat über die Information und Entscheidung des Anwartschaftsberechtigten Aufzeichnungen zu führen und diese mindestens sieben Jahre aufzubewahren. Die Aufzeichnungen sind auf einem Datenträger aufzubewahren, damit diese der FMA auch in Zukunft unverzüglich zugänglich gemacht werden können.
+§ 19b. (1) Die Pensionskasse hat einem Anwartschaftsberechtigten, Hinterbliebenen oder Versicherten (§ 93 VAG 2016) auf Anfrage vor einer Entscheidung gemäß § 12 Abs. 7 oder § 12a Abs. 2 dieses Bundesgesetzes oder § 5 Abs. 5, § 5a Abs. 1, § 6c Abs. 5 oder § 6e Abs. 1 BPG auf einem dauerhaften Datenträger gemäß Art. 3 Abs. 1 der delegierten Verordnung (EU) 2017/565 zu informieren. Die Pensionskasse hat über die Information und Entscheidung des Anwartschaftsberechtigten Aufzeichnungen zu führen und diese mindestens sieben Jahre aufzubewahren. Die Aufzeichnungen sind auf einem Datenträger aufzubewahren, damit diese der FMA auch in Zukunft unverzüglich zugänglich gemacht werden können.
 (2) Die Information gemäß Abs. 1 hat abhängig von der Art der beabsichtigten Entscheidung
 - 1. für den Anwartschaftsberechtigten die Höhe des Unverfallbarkeitsbetrages gemäß § 5 Abs. 1 BPG;
 - 2. die im Geschäftsplan festgelegten relevanten Parameter jener VRG, Sub-VG oder Sicherheits-VRG, der der Anwartschaftsberechtigte zugeordnet ist;
@@ -1053,16 +1053,12 @@ entsprechend der in der Verordnung gemäß Abs. 4 vorgesehenen Gliederung elektr
 **Erwerbsverbote**
 § 44. Mitglieder des Vorstandes oder des Aufsichtsrates einer Pensionskasse dürfen Vermögenswerte weder aus dem einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögen, das von dieser Pensionskasse verwaltet wird, erwerben, noch an ein solches Vermögen verkaufen.
 
-## § 45
-<!-- {"label":"§ 45","id":"NOR40076242","since":"2006-03-31"} -->
-
-**Verfahrens- und Strafbestimmungen**
-§ 45. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG 1950 vorgesehenen Betrages von 10 000 S der Betrag von 30 000 Euro.
-
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40137914","since":"2012-05-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 46","id":"NOR40195293","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
-§ 46. (1) Wer den Bestimmungen der §§ 43 und 44 zuwider handelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 60 000 Euro, bei fahrlässiger Begehung mit einer Geldstrafe bis zu 30 000 Euro zu bestrafen.
+§ 46. (1) Wer den Bestimmungen der §§ 43 und 44 zuwider handelt, begeht(Anm. 1) eine Verwaltungsübertretung und ist von der FMA bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 60 000 Euro, bei fahrlässiger Begehung mit einer Geldstrafe bis zu 30 000 Euro zu bestrafen.
+___________
+(Anm. 1: Art. 32 Z 5 der Novelle BGBl. I Nr. 107/2017 lautet: „In § 46 Abs. 1 entfällt die Wortfolge „, soferne die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet,“.“. Die zu enfallende Wortfolge lautet richtig: „, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet,“.)
 (2) Dem Zuwiderhandelnden ist aufzutragen, seine gesetzwidrige Handlung unverzüglich einzustellen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 8/2005)
 
@@ -1098,11 +1094,6 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 <!-- {"label":"§ 47","id":"NOR40137916","since":"2012-05-01","amended_by":"BGBl. I Nr. 35/2012"} -->
 
 § 47. Wer eine Pensionskasse ohne die hiefür erforderliche Berechtigung errichtet oder betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 100 000 Euro zu bestrafen.
-
-## § 47a
-<!-- {"label":"§ 47a","id":"NOR40149166","since":"2014-01-01"} -->
-
-§ 47a. Bei Verwaltungsübertretungen gemäß den §§ 46, 46a und 47 gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40118732","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
