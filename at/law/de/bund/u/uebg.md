@@ -569,7 +569,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40195753","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
-**6. Teil**
+**7. Teil**
 **In-Kraft-Treten, Schluss- und Übergangsbestimmungen**
 **In-Kraft-Treten**
 § 37. (1) § 1 Z 6 bis 8, § 2, § 3 Z 1, 1a und 4, § 4 Z 1 und 2, § 5 Abs. 1 bis 4, § 7 Z 6, 8 und 12 bis 14, § 11 Abs. 1, 1a und 3, § 12, § 14 bis § 19, § 21 Abs. 1, § 22 bis § 27d, § 28 Abs. 7 und 8, § 30 Abs. 3 und 4, § 31 Abs. 3, § 33 Abs. 1 bis 3 und 7, § 34, § 35 Abs. 1 und 2 und § 37 bis § 39 in der Fassung des Übernahmerechts-Änderungsgesetzes 2006, BGBl. I Nr. 75/2006, treten mit 20. Mai 2006 in Kraft.
