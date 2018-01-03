@@ -13,7 +13,7 @@ language_status: "official"
 # FMA-Kostenverordnung 2016
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40176930","since":"2016-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40196656","since":"2018-01-03","amended_by":"BGBl. II Nr. 223/2017"} -->
 
 **1. Hauptstück**
 **Allgemeiner Teil**
@@ -23,7 +23,7 @@ language_status: "official"
 § 1. Diese Verordnung regelt
 - 1. die Durchführung der Vorauszahlungen und der Erstattung der Kosten der Finanzmarktaufsichtsbehörde (FMA),
 - 2. einzelne weitere Aspekte zur Ist-Kostenverrechnung und zur Verrechnung von Vorauszahlungen im Rechnungskreis 1 (Bankenaufsicht) und im Rechnungskreis 2 (Versicherungsaufsicht) sowie
-- 3. die Aufteilung der Kosten des Rechnungskreises 3 (Wertpapieraufsicht) auf die Kostenpflichtigen gemäß § 90 Abs. 1 WAG 2007, § 5 Abs. 1 ZGVG, § 11 Abs. 1 ZvVG, § 144 Abs. 1 InvFG 2011, § 56 Abs. 5 AIFMG, § 2 Abs. 12 ImmoInvFG und § 45a Abs. 1 BMSVG.
+- 3. die Aufteilung der Kosten des Rechnungskreises 3 (Wertpapieraufsicht) auf die Kostenpflichtigen gemäß § 94 Abs. 2 BörseG 2018, § 89 Abs. 1 WAG 2018, § 5 Abs. 2 und 3 ZGVG, § 11 Abs. 2 ZvVG, § 144 Abs. 1 InvFG 2011, § 56 Abs. 5 AIFMG, § 2 Abs. 12 ImmoInvFG, § 45a Abs. 1 BMSVG und § 12 Abs. 1 RW-VG.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40176931","since":"2016-01-01"} -->
@@ -36,7 +36,7 @@ language_status: "official"
 - 4. Vorauszahlungspflichtige: Jene natürlichen oder juristischen Personen, die die Voraussetzungen des § 9 Abs. 1 erfüllen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40196657","since":"2017-09-01","amended_by":"BGBl. II Nr. 223/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40196673","since":"2018-01-03","amended_by":"BGBl. II Nr. 223/2017"} -->
 
 **2. Abschnitt**
 **Ist-Kostenverrechnung**
@@ -97,7 +97,7 @@ verfügen; ferner die
 § 5. Die vorzuschreibenden Kostenbeträge sind auf einen vollen Eurobetrag ab- oder aufzurunden. Hierbei werden Beträge bis einschließlich 49 Cent abgerundet und Beträge ab 50 Cent aufgerundet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40196658","since":"2017-09-01","amended_by":"BGBl. II Nr. 223/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40196674","since":"2018-01-03","amended_by":"BGBl. II Nr. 223/2017"} -->
 
 **Datenmeldungen**
 § 6. (1) Grundlage der Kostenberechnung sind die an die FMA nach den anzuwendenden Aufsichtsgesetzen zu erstattenden Datenmeldungen; das sind:
@@ -121,7 +121,7 @@ verfügen; ferner die
 (4) Korrekturmeldungen von meldepflichtigen Instituten betreffend Daten des vorangegangenen Geschäftsjahres hat die FMA zu berücksichtigen, sofern sie bis längstens 10. Juni des Folgejahres bei der FMA einlangen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40196659","since":"2017-09-01","amended_by":"BGBl. II Nr. 223/2017"} -->
+<!-- {"label":"§ 7","id":"NOR40196675","since":"2018-01-03","amended_by":"BGBl. II Nr. 223/2017"} -->
 
 **Behördliche Festsetzung der Datenbasis**
 § 7. (1) Die FMA hat die Basis der Berechnung der Kosten festzusetzen, wenn die für die Kostenbemessung erforderlichen Datenmeldungen gemäß § 6
@@ -159,12 +159,12 @@ festzusetzen.
 (2) Die FMA hat Guthaben gemäß § 19 Abs. 5 FMABG binnen eines Monats nach Rechtskraft des Kostenbescheids und nach schriftlicher Bekanntgabe der Bankverbindung durch den Kostenpflichtigen zurückzuzahlen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40176938","since":"2016-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40196660","since":"2018-01-03","amended_by":"BGBl. II Nr. 223/2017"} -->
 
 **3. Abschnitt**
 **Verrechnung von Vorauszahlungen**
 **Vorauszahlungspflicht**
-§ 9. (1) Zur Leistung von Vorauszahlungsbeträgen für ein FMA-Geschäftsjahr sind jene Kostenpflichtigen verpflichtet, die die Voraussetzungen gemäß § 3 Abs. 1 Z 1 bis 4 am 30. September des vorangehenden FMA-Geschäftsjahres erfüllen.
+§ 9. (1) Zur Leistung von Vorauszahlungsbeträgen für ein FMA-Geschäftsjahr sind jene Kostenpflichtigen verpflichtet, die die Voraussetzungen gemäß § 3 Abs. 1 Z 1 bis 4 am 30. September des vorangehenden FMA-Geschäftsjahres erfüllen. Kostenpflichtige gemäß § 3 Abs. 1 Z 3 lit. d sind nicht vorauszahlungspflichtig.
 (2) Die FMA hat den gemäß Abs. 1 Vorauszahlungspflichtigen den auf sie jeweils entfallenden Vorauszahlungsbetrag mit Bescheid vorzuschreiben. Die in § 4 Abs. 1 und 2 festgesetzten Termine sowie die in § 5 festgesetzte Regelung zur Rundung des vorgeschriebenen Kostenbeitrags sind hierbei anzuwenden.
 (3) § 7 gilt bei der Vorschreibung von Vorauszahlungsbeträgen, sofern für die Berechnung des Vorauszahlungsbetrages für einen jeweiligen Kostenpflichtigen keine Ist-Kostenbeträge für das vorangegangene FMA-Geschäftsjahr verrechnet wurden.
 
@@ -198,7 +198,7 @@ festzusetzen.
 (3) Die Pauschale gemäß § 271 Abs. 4 in Verbindung mit Abs. 2 VAG 2016 beträgt für Kostenpflichtige gemäß § 3 Abs. 1 Z 2 lit. b 250 Euro.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40176942","since":"2016-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40196663","since":"2018-01-03","amended_by":"BGBl. II Nr. 223/2017"} -->
 
 **3. Abschnitt**
 **Rechnungskreis 3**
@@ -207,10 +207,10 @@ festzusetzen.
 - 1. Subrechnungskreis 1, dem die meldepflichtigen Institute gemäß § 3 Abs. 1 Z 3 lit. a zugeordnet sind;
 - 2. Subrechnungskreis 2, dem die Emittenten mit Ausnahme des Bundes gemäß § 3 Abs. 1 Z 3 lit. b zugeordnet sind;
 - 3. Subrechnungskreis 3, dem die Erbringer von Wertpapierdienstleistungen gemäß § 3 Abs. 1 Z 3 lit. c zugeordnet sind;
-- 4. Subrechnungskreis 4, dem die zentralen Gegenparteien gemäß § 3 Abs. 1 Z 3 lit. d zugeordnet sind;
+- 4. Subrechnungskreis 4, dem die Betreiber von Marktinfrastrukturen gemäß § 3 Abs. 1 Z 3 lit. d zugeordnet sind;
 - 5. Subrechnungskreis 5, dem die Clearingmitglieder gemäß § 3 Abs. 1 Z 3 lit. e zugeordnet sind;
 - 6. Subrechnungskreis 6, dem die Verwalter kollektiver Portfolios gemäß § 3 Abs. 1 Z 3 lit. f zugeordnet sind;
-- 7. Subrechnungskreis 7, dem die Zentralverwahrer gemäß § 3 Abs. 1 Z 3 lit. g zugeordnet sind.
+- 7. Subrechnungskreis 7, dem die Administratoren gemäß § 3 Abs. 1 Z 3 lit. g zugeordnet sind.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40196664","since":"2017-08-24","amended_by":"BGBl. II Nr. 223/2017"} -->
@@ -230,45 +230,45 @@ festzusetzen.
 - 9. Administratoren gemäß § 13Z 7 500 Euro.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40176944","since":"2016-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40196665","since":"2018-01-03","amended_by":"BGBl. II Nr. 223/2017"} -->
 
 **Subrechnungskreis 1 (Meldepflichtige Institute)**
-§ 15. (1) Gemeldete Geschäfte und Stornomeldungen sind für die Zwecke der Kostenbemessung zu gewichten. Den gemeldeten Geschäften und den Stornomeldungen ist ein Gewicht von 100 vH zuzuordnen, soweit für einzelne Geschäftsarten nicht besondere Gewichtungsfaktoren nach Abs. 2 und 3 gelten. Stornomeldungen und die ihnen zugrunde liegenden Meldungen sind gesondert als kostenpflichtige Geschäfte zu behandeln.
-(2) Bei Kreditinstituten, die einem Zentralinstitut angeschlossen sind und die nicht gemäß § 27a BWG zur Lösung des Anschlusses an das Zentralinstitut berechtigt sind, gilt anstelle des in Abs. 1 genannten Gewichtes eine Gewichtung von 6,9 vH, sofern der unmittelbare Auftraggeber ein Kunde gemäß § 6 Abs. 3 der Wertpapier-Meldeverordnung 2007 – WPMV 2007, BGBl. II Nr. 217/2007, in Verbindung mit Art. 13 Abs. 4 MiFID-DVO ist und als Gegenpartei gemäß § 5 WPMV 2007 in Verbindung mit Anhang I Tabelle 1 Nummer 20 MiFID-DVO das zuständige Zentralinstitut oder ein anderes demselben zuständigen Zentralinstitut angeschlossenes Kreditinstitut angegeben ist. Für innersektorale Geschäfte zwischen angeschlossenen Kreditinstituten gilt jedoch die Gewichtung nach Abs. 1 und 3. Für Zwecke der Kostenbemessung gelten die innersektoralen Geschäfte mit Ausnahme der Geschäfte zwischen den angeschlossenen Kreditinstituten als ein kostenpflichtiges Geschäft, dessen Kosten jenem Sektorinstitut vorzuschreiben sind, das das meldepflichtige Geschäft innersektoral nicht mehr weiterleitet. Das zuständige Zentralinstitut und die angeschlossenen Kreditinstitute haben der FMA bis zum 30. Juni des Folgejahres die erforderlichen Referenzdaten zur Verfügung zu stellen.
-(3) Wird das gemeldete Geschäft vom meldepflichtigen Institut im Rahmen seiner Tätigkeit als Market Maker gemäß § 56 Abs. 1 BörseG abgeschlossen, so verringert sich das Gewicht gemäß Abs. 1 auf 2,9 vH.
+§ 15. (1) Geschäftsmeldungen gemäß Art. 26 MiFIR sind für die Zwecke der Kostenbemessung zu gewichten. Den neu gemeldeten Geschäften sowie den diesbezüglichen Stornomeldungen, die jeweils gesondert als kostenpflichtige Geschäfte zu behandeln sind, ist hiefür ein Gewicht von 100 vH zuzuordnen, soweit für einzelne Geschäftsarten nicht besondere Gewichtungsfaktoren gemäß Abs. 2 oder 3 gelten.
+(2) Bei Kreditinstituten, die einem Zentralinstitut angeschlossen sind und die nicht gemäß § 27a BWG zur Lösung des Anschlusses an das Zentralinstitut berechtigt sind, gilt anstelle des in Abs. 1 genannten Gewichtes eine Gewichtung von 6,9 vH, sofern der unmittelbare Auftraggeber ein Kunde gemäß Art. 2 Abs. 1 Nummer 7 MiFIR in Verbindung mit Art. 4 Abs. 1 Nummer 9 MiFID II ist und der als Gegenpartei gemeldete Käufer oder Verkäufer gemäß Anhang I Tabelle 2 Felder 7 bis 11 und 16 bis 20 Melde-RTS das zuständige Zentralinstitut oder ein anderes demselben zuständigen Zentralinstitut angeschlossenes Kreditinstitut ist. Für innersektorale Geschäfte zwischen angeschlossenen Kreditinstituten, bei denen der unmittelbare Auftraggeber kein Kunde gemäß Art. 2 Abs. 1 Nummer 7 MiFIR in Verbindung mit Art. 4 Abs. 1 Nummer 9 MiFID II ist, gilt jedoch die Gewichtung gemäß Abs. 1 und 3. Für Zwecke der Kostenbemessung gelten die innersektoralen Geschäfte mit Ausnahme der Geschäfte zwischen den angeschlossenen Kreditinstituten als ein kostenpflichtiges Geschäft, dessen Kosten jenem Sektorinstitut vorzuschreiben sind, das das meldepflichtige Geschäft innersektoral nicht mehr weiterleitet. Das zuständige Zentralinstitut und die angeschlossenen Kreditinstitute haben der FMA bis zum 30. Juni des Folgejahres die erforderlichen Referenzdaten zur Verfügung zu stellen.
+(3) Börseunternehmen gemäß § 3 BörseG 2018 haben der FMA ihre Handelsdaten zum Zwecke der Kostenbemessung zu übermitteln. Für gemeldete Geschäfte, die nach Maßgabe der übermittelten Handelsdaten im Rahmen einer Tätigkeit als Market Maker gemäß § 52 BörseG 2018 abgeschlossen wurden, verringert sich das Gewicht gemäß Abs. 1 auf 2,9 vH.
 (4) Eine kumulative Anwendung der Abs. 2 und 3 findet nicht statt, auch wenn das gemeldete Geschäft die Voraussetzungen beider vorgenannter Absätze erfüllt.
 (5) Die FMA hat die auf die Kostenpflichtigen gemäß § 13 Z 1 im Einzelnen entfallenden Beträge, gerechnet nach ihrem Anteil der gemeldeten Geschäfte an der Gesamtzahl der gemeldeten Geschäfte, zu ermitteln, wobei die Geschäfte im Verhältnis der Relationen gemäß Abs. 1 bis 3 zu gewichten sind.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40176945","since":"2016-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40196666","since":"2018-01-03","amended_by":"BGBl. II Nr. 223/2017"} -->
 
 **Subrechnungskreis 2 (Emittenten)**
-§ 16. (1) Die FMA hat die auf die Kostenpflichtigen gemäß § 13 Z 2 im Einzelnen entfallenden Beträge, gerechnet nach ihrem Anteil an den inländischen börslichen Geldumsätzen der meldepflichtigen Instrumente, zu ermitteln, die im betreffenden Kalenderjahr an einem geregelten Markt oder einer sonstigen Wertpapierbörse gemäß § 2 BörseG zugelassen waren. Die FMA ist berechtigt, zur Ermittlung der Beiträge Angaben des gemäß § 2 BörseG zum Betrieb eines geregelten Marktes oder einer sonstigen Wertpapierbörse konzessionierten Börseunternehmens über die zugelassenen Instrumente einzuholen und der Kostenberechnung zugrunde zu legen, wobei Geschäfte in meldepflichtigen Finanzinstrumenten, bei denen es sich um Aktien und aktienähnliche Wertpapiere handelt, mit 100 vH, Geschäfte in allen anderen meldepflichtigen Finanzinstrumenten mit 1,2 vH zu gewichten sind.
-(2) Das gemäß § 2 BörseG zum Betrieb eines geregelten Marktes oder einer sonstigen Wertpapierbörse konzessionierte Börseunternehmen hat der FMA die entsprechenden Referenzdaten bis zum 30. Juni des Folgejahres unter Berücksichtigung von neuen erstmaligen öffentlichen Zulassungen zum amtlichen Handel oder geregelten Freiverkehr (Initial Public Offerings, IPOs) sowie allfälligen zwischenzeitlich eingetretenen Veränderungen, insbesondere Änderungen der ISI-Nummern, Delistings, Kapitalmaßnahmen (insbesondere Bezugsrechte) und Umreihungen von und in den amtlichen Handel oder geregelten Freiverkehr, zur Verfügung zu stellen.
+§ 16. (1) Die FMA hat die auf die Kostenpflichtigen gemäß § 13 Z 2 im Einzelnen entfallenden Beträge, gerechnet nach ihrem Anteil an den Geldumsätzen an inländischen Handelsplätzen in den meldepflichtigen Instrumente, zu ermitteln, die im betreffenden Kalenderjahr an einem geregelten Markt oder einer sonstigen Wertpapierbörse gemäß § 3 BörseG 2018 zugelassen oder mit Zustimmung des Emittenten in den Handel an einem MTF oder OTF einbezogen waren. Die FMA ist berechtigt, zur Ermittlung der Beiträge Angaben des gemäß § 3 BörseG 2018 zum Betrieb eines geregelten Marktes oder einer sonstigen Wertpapierbörse konzessionierten Börseunternehmens über die zugelassenen Instrumente einzuholen und der Kostenberechnung zugrunde zu legen, wobei Geschäfte in meldepflichtigen Finanzinstrumenten, bei denen es sich um Aktien und aktienähnliche Wertpapiere handelt, mit 100 vH, Geschäfte in allen anderen meldepflichtigen Finanzinstrumenten mit 1,2 vH zu gewichten sind.
+(2) Das Börseunternehmen hat der FMA im Hinblick sowohl auf den konzessionierten Betrieb eines geregelten Marktes oder einer sonstigen Wertpapierbörse gemäß § 3 Abs. 2 BörseG 2018 als auch den bewilligten Betrieb eines MTF oder OTF gemäß § 3 Abs. 3 BörseG 2018 die entsprechenden Referenzdaten bis zum 30. Juni des Folgejahres unter Berücksichtigung von neuen erstmaligen öffentlichen Zulassungen zum amtlichen Handel (Initial Public Offerings, IPOs) sowie allfälligen zwischenzeitlich eingetretenen Veränderungen, insbesondere Änderungen der ISI-Nummern, Delistings und Kapitalmaßnahmen (insbesondere Bezugsrechte), zur Verfügung zu stellen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40176946","since":"2016-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40196667","since":"2018-01-03","amended_by":"BGBl. II Nr. 223/2017"} -->
 
 **Subrechnungskreis 3 (Erbringer von Wertpapierdienstleistungen)**
 § 17. (1) Die Kostenpflichtigen gemäß § 13 Z 3 haben der FMA die von Abschlussprüfern geprüften Referenzdaten des vorangegangenen Geschäftsjahres bis zum 30. Juni des Folgejahres zu übermitteln. Bei Wertpapierdienstleistungsunternehmen gemäß § 4 WAG 2007 entfällt das Erfordernis der Prüfung der Referenzdaten.
 (2) Als Referenzdaten gemäß Abs. 1 gelten Umsatzerlöse aus Wertpapierdienstleistungen für das betreffende FMA-Geschäftsjahr. Von diesen Umsatzerlösen sind jene Erlöse nicht umfasst, welche von einem Kostenpflichtigen gemäß § 13 Z 3 an andere Kostenpflichtige gemäß § 13 Z 3 weitergeleitet wurden und von letzteren als Referenzdaten gemäß Abs. 1 zu melden sind. Etwaige Fremdwährungsbeträge sind zum Wechselkurs, der im Zeitpunkt der Einhebung der Erlöse gültig gewesen ist, in Euro umzurechnen.
-(3) Der Kostenanteil einer Wertpapierfirma oder eines Wertpapierdienstleistungsunternehmens für ein FMA-Geschäftsjahr ergibt sich aus dem Verhältnis der Umsatzerlöse aus Wertpapierdienstleistungsgeschäften der einzelnen Wertpapierfirma oder des einzelnen Wertpapierdienstleistungsunternehmens zu den gesamten Umsatzerlösen aller Wertpapierfirmen und Wertpapierdienstleistungsunternehmen. Bei Unternehmen der Vertragsversicherung sind hierbei nur 67 vH der Erlöse aus Vermittlungsgeschäften gemäß § 6 Abs. 3 VAG 2016 zu berücksichtigen. Bei Verwaltungsgesellschaften sind hierbei nur 67 vH der Erlöse aus Dienstleistungen gemäß § 5 Abs. 2 Z 3 und 4 InvFG 2011 und bei AIFM nur 67 vH der Erlöse aus Dienstleistungen gemäß § 4 Abs. 4 Z 1 und 2 lit. a und c AIFMG zu berücksichtigen. Bei Zentralverwahrern sind die Erlöse aus Dienstleistungen zu berücksichtigen, die erlaubterweise gemäß Art. 17 Abs. 5 in Verbindung mit Art. 18 CSDR erbracht worden sind.
+(3) Der Kostenanteil einer Wertpapierfirma, eines Wertpapierdienstleistungsunternehmens oder eines sonstigen Kostenpflichtigen gemäß § 13 Z 3 für ein FMA-Geschäftsjahr ergibt sich aus dem Verhältnis der Umsatzerlöse aus Wertpapierdienstleistungsgeschäften des jeweiligen Kostenpflichtigen zu den gesamten Umsatzerlösen aller Kostenpflichtiger gemäß § 13 Z 3. Bei Unternehmen der Vertragsversicherung sind hierbei nur 67 vH der Erlöse aus Vermittlungsgeschäften gemäß § 6 Abs. 3 VAG 2016 zu berücksichtigen. Bei Verwaltungsgesellschaften sind hierbei nur 67 vH der Erlöse aus Dienstleistungen gemäß § 5 Abs. 2 Z 3 und 4 InvFG 2011 und bei AIFM nur 67 vH der Erlöse aus Dienstleistungen gemäß § 4 Abs. 4 Z 1 und 2 lit. a und c AIFMG zu berücksichtigen. Bei Zentralverwahrern sind die Erlöse aus Dienstleistungen zu berücksichtigen, die erlaubterweise gemäß Art. 17 Abs. 5 in Verbindung mit Art. 18 CSDR erbracht worden sind.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40176947","since":"2016-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40196668","since":"2018-01-03","amended_by":"BGBl. II Nr. 223/2017"} -->
 
-**Subrechnungskreis 4 (Zentrale Gegenparteien)**
-§ 18. (1) Die FMA hat die auf die Kostenpflichtigen gemäß § 13 Z 4 im Einzelnen entfallenden Beträge, gerechnet nach ihrem Anteil an den im Inland erbrachten Clearingdienstleistungen, zu ermitteln. Der Anteil bemisst sich nach dem Verhältnis des Gesamtvolumens aller Transaktionen in Finanzinstrumenten gemäß § 1 Z 6 WAG 2007, die der einzelne Kostenpflichtige gemäß § 13 Z 4 im betreffenden FMA-Geschäftsjahr abgewickelt hat, zum Gesamtvolumen aller Transaktionen in Finanzinstrumenten gemäß § 1 Z 6 WAG 2007, die alle Kostenpflichtigen gemäß § 13 Z 4 im betreffenden FMA-Geschäftsjahr abgewickelt haben.
-(2) Die Kostenpflichtigen gemäß § 13 Z 4 haben der FMA jeweils die Referenzdaten
-- 1. zu dem von ihnen abgewickelten Gesamtvolumen aller Transaktionen in Finanzinstrumenten gemäß § 1 Z 6 WAG 2007 und
-- 2. zum absoluten Anteil jedes ihrer Clearingmitglieder an dem von ihnen gemäß Z 1 gemeldeten Gesamtvolumen aller Transaktionen in Finanzinstrumenten gemäß § 1 Z 6 WAG 2007
-bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge sind zum Wechselkurs, der im Zeitpunkt des Abschlusses der Transaktion gültig gewesen ist, in Euro umzurechnen.
+**Subrechnungskreis 4 (Marktinfrastruktur)**
+§ 18. Ein Fehlbetrag, der gemäß § 94 Abs. 2 BörseG 2018, § 5 Abs. 3 ZGVG und § 11 Abs. 2 ZvVG im Subrechnungskreis 4 verbleibt, ist auf die einzelnen Rechnungskreise gemäß § 19 Abs. 1 FMABG unter Berücksichtigung der Subrechnungskreise im Verhältnis ihrer direkt zuordenbaren Kosten zueinander aufzuteilen, wobei der Subrechnungskreis 4 unberücksichtigt bleibt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40176948","since":"2016-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40196669","since":"2018-01-03","amended_by":"BGBl. II Nr. 223/2017"} -->
 
 **Subrechnungskreis 5 (Clearingmitglieder)**
-§ 19. Die FMA hat die auf die Kostenpflichtigen gemäß § 13 Z 5 im Einzelnen entfallenden Beträge, gerechnet nach ihrem Anteil der von ihnen als Clearingmitglied bei einer oder mehreren im Inland niedergelassenen zentralen Gegenparteien in Anspruch genommenen Clearingdienstleistungen am Gesamtvolumen der von diesen zentralen Gegenparteien erbrachten Clearingdienstleistungen, zu ermitteln. Dabei werden dem Gesamtvolumen der erbrachten Clearingdienstleistungen die gemäß § 18 Abs. 2 übermittelten Referenzdaten für das betreffende FMA-Geschäftsjahr zugrunde gelegt. Für die Berechnung des Anteils am Gesamtvolumen der erbrachten Clearingdienstleistungen gilt § 18 Abs. 1 zweiter Satz entsprechend.
+§ 19. (1) Die FMA hat die auf die Kostenpflichtigen gemäß § 13 Z 5 im Einzelnen entfallenden Beträge, gerechnet nach ihrem Anteil der von ihnen als Clearingmitglied bei einer oder mehreren im Inland niedergelassenen zentralen Gegenparteien in Anspruch genommenen Clearingdienstleistungen am Gesamtvolumen der von diesen zentralen Gegenparteien erbrachten Clearingdienstleistungen zu ermitteln. Der Anteil bemisst sich nach dem Verhältnis des Gesamtvolumens aller Transaktionen in Finanzinstrumenten gemäß § 1 Z 7 WAG 2018, die der einzelne Kostenpflichtige gemäß § 13 Z 5 im betreffenden FMA-Geschäftsjahr von einer im Inland niedergelassenen zentralen Gegenpartei abwickeln ließ, zum Gesamtvolumen aller Transaktionen in Finanzinstrumenten gemäß § 1 Z 7 WAG 2018, die alle Kostenpflichtigen gemäß § 13 Z 5 im betreffenden FMA-Geschäftsjahr von den im Inland niedergelassenen zentralen Gegenparteien abwickeln ließen.
+(2) Die im Inland niedergelassenen zentralen Gegenparteien haben der FMA jeweils die Referenzdaten für jedes FMA-Geschäftsjahr
+- 1. zu dem von ihnen abgewickelten Gesamtvolumen aller Transaktionen in Finanzinstrumenten gemäß § 1 Z 7 WAG 2018 und
+- 2. zum absoluten Anteil jedes ihrer Clearingmitglieder an dem von ihnen gemäß Z 1 gemeldeten Gesamtvolumen aller Transaktionen in Finanzinstrumenten gemäß § 1 Z 7 WAG 2018
+bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge sind zum Wechselkurs, der im Zeitpunkt des Abschlusses der Transaktion gültig gewesen ist, in Euro umzurechnen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40176949","since":"2016-01-01"} -->
@@ -279,12 +279,11 @@ bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge
 (3) Die FMA hat die auf die Kostenpflichtigen gemäß § 13 Z 6 im Einzelnen entfallenden Beträge, gerechnet nach ihrem Anteil am Gesamtvolumen der eingehobenen Verwaltungskosten der Betrieblichen Vorsorgekassen, der eingehobenen Provisionserträge der Verwaltungsgesellschaften und Kapitalanlagegesellschaften für Immobilien und der Umsatzerlöse der AIFM aus der Verwaltung von AIF zu ermitteln. Der Anteil bemisst sich nach dem Verhältnis des Gesamtvolumens aller Verwaltungskosten, Provisionserträge oder Umsatzerlöse, die der einzelne Kostenpflichtige gemäß § 13 Z 6 im betreffenden FMA-Geschäftsjahr eingehoben hat, abzüglich jener Erlöse, die nach § 17 Abs. 1 zu melden sind, zum Gesamtvolumen aller eingehobenen Verwaltungskosten, Provisionserträge und Umsatzerlöse, die alle Kostenpflichtigen gemäß § 13 Z 6 im betreffenden FMA-Geschäftsjahr eingehoben haben. Bei registrierten AIFM sind hierbei nur 50 vH der eingehobenen Umsatzerträge zu berücksichtigen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40176950","since":"2016-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40196670","since":"2018-01-03","amended_by":"BGBl. II Nr. 223/2017"} -->
 
-**Subrechnungskreis 7 (Zentralverwahrer)**
-§ 21. (1) Die FMA hat die auf die Kostenpflichtigen gemäß § 13 Z 7 im Einzelnen entfallenden Beträge für 50 vH der von allen Kostenpflichtigen gemäß § 13 Z 7 zu tragenden Kosten, gerechnet nach ihrem Anteil an der Anzahl aller verwahrter Wertpapiere, und für weitere 50 vH der von allen Kostenpflichtigen gemäß § 13 Z 7 zu tragenden Kosten, gerechnet nach ihrem Anteil am Volumen aller abgewickelter Geschäfte, zu ermitteln. Die Anzahl der verwahrten Wertpapiere ist nach Stück zum 31. Dezember des betreffenden FMA-Geschäftsjahres zu bestimmen. Das Volumen der abgewickelten Geschäfte bestimmt sich in Summe nach den Werten der einzelnen abgewickelten Geschäfte im Zeitpunkt der Abwicklung einschließlich aller Stornierungen, die auf das betreffende FMA-Geschäftsjahr entfallen. Lieferungen, die frei von einer Zahlung abgewickelt werden, sind zu Marktpreisen zu bewerten. Etwaige Fremdwährungsbeträge sind zum Wechselkurs, der im Zeitpunkt der Abwicklung der jeweiligen Transaktion gültig gewesen ist, in Euro umzurechnen.
-(2) Stellt die FMA in der Kostenvorschreibung gemäß § 4 Abs. 1 fest, dass dem Subrechnungskreis 7 gemäß § 13 Z 7 für das betreffende FMA-Geschäftsjahr nur ein einziger Zentralverwahrer zugeordnet war, kann allein darauf die Zuordnung aller Kosten dieses Subrechnungskreises zu diesem Zentralverwahrer im Umfang von 100 vH gestützt werden.
-(3) Die Kostenpflichtigen gemäß § 13 Z 7 haben der FMA die Referenzdaten zur Anzahl der verwahrten Wertpapiere und zum Volumen der abgewickelten Geschäfte bis zum 30. Juni des Folgejahres zu übermitteln.
+**Subrechnungskreis 7 (Administratoren)**
+§ 21. Die FMA hat die auf die Kostenpflichtigen gemäß § 13 Z 7 im Einzelnen entfallenden Beträge gerechnet nach ihrem Anteil an der Gesamtanzahl der von allen Kostenpflichtigen gemäß § 13 Z 7 bereitgestellten Referenzwerte zu ermitteln, wobei die Anzahl nach der Art der bereitgestellten Referenzwerte zu gewichten ist. Ein nicht signifikanter Referenzwert ist mit dem Faktor 1,0 zu gewichten, ein signifikanter Referenzwert mit dem Faktor 1,1 und ein kritischer Referenzwert mit dem Faktor 2,0.
+(2) Maßgeblich für die Gewichtung gemäß Abs. 1 sind die Referenzwerte nach der Art, wie sie die FMA ihrer Aufsicht am 30. September des jeweiligen FMA-Geschäftsjahres auf Grund einer Nennung in einen Durchführungsrechtsakt gemäß Art. 20 Abs. 1 BMR, hilfsweise auf Grund einer Benachrichtigung gemäß Art. 24 Abs. 3 oder Art. 26 Abs. 2 BMR und wiederum hilfsweise auf Grund einer Einbeziehung in ein Zulassungs- oder Registrierungsverfahren gemäß Art. 34 BMR zugrunde zu legen hat.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40196671","since":"2017-08-24","amended_by":"BGBl. II Nr. 223/2017"} -->
