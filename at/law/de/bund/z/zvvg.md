@@ -98,18 +98,18 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 15
 (4) Die von der FMA gemäß diesem Bundesgesetz verhängten Geldstrafen fließen dem Bund zu.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40171383","since":"2015-06-19"} -->
+<!-- {"label":"§ 5","id":"NOR40195783","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Strafbestimmungen betreffend juristische Personen**
 § 5. (1) Die FMA kann Geldstrafen gegen juristische Personen verhängen, wenn natürliche Personen, die entweder allein oder als Teil eines Organs der juristischen Person gehandelt haben und eine Führungsposition innerhalb der juristischen Person aufgrund
 - 1. der Befugnis zur Vertretung der juristischen Person,
 - 2. der Befugnis, Entscheidungen im Namen der juristischen Person zu treffen, oder
 - 3. einer Kontrollbefugnis innerhalb der juristischen Person
-innehaben, gegen die in § 4 angeführten Verpflichtungen verstoßen haben, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
+innehaben, gegen die in § 4 angeführten Verpflichtungen verstoßen haben.
 (2) Juristische Personen können wegen Verstößen gegen die in § 4 angeführten Pflichten auch verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine in Abs. 1 genannte Person die Begehung dieser Verstöße durch eine für die juristische Person tätige Person ermöglicht hat.
 (3) Die Geldstrafe gemäß Abs. 1 oder 2 beträgt bis zu 20 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, oder bis zu 10 vH des jährlichen Gesamtumsatzes gemäß Abs. 4.
 (4) Der jährliche Gesamtumsatz gemäß Abs. 3 bestimmt sich im Falle einer juristischen Person gemäß Art. 63 Abs. 2 lit. g der Verordnung (EU) Nr. 909/2014. Soweit die FMA die Grundlagen für den jährlichen Gesamtumsatz nicht ermitteln oder berechnen kann, hat sie diese zu schätzen. Dabei sind alle Umstände zu berücksichtigen, die für die Schätzung von Bedeutung sind.
-(5) Die FMA kann von der Bestrafung eines Verantwortlichen gemäß § 9 VStG absehen, wenn für denselben Verstoß bereits eine Verwaltungsstrafe gegen die juristische Person verhängt wird und keine besonderen Umstände vorliegen, die einem Absehen von der Bestrafung entgegenstehen.
+(Anm.: Abs. 5 aufgehoben durch Art. 47 Z 5, BGBl. I Nr. 107/2017)
 (6) Die von der FMA gemäß diesem Bundesgesetz verhängten Geldstrafen fließen dem Bund zu.
 
 ## § 6
@@ -132,11 +132,10 @@ innehaben, gegen die in § 4 angeführten Verpflichtungen verstoßen haben, sofe
 § 8. Die FMA hat der ESMA jährlich eine zusammenfassende Information über alle gemäß § 4 Abs. 1 verhängten Verwaltungssanktionen und andere Maßnahmen zu übermitteln.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40171387","since":"2015-06-19"} -->
+<!-- {"label":"§ 9","id":"NOR40195784","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Besondere Verfahrensbestimmungen**
-§ 9. (1) Bei Verwaltungsstrafverfahren gemäß § 4 Abs. 1, § 4 Abs. 2 und § 13 Abs. 1 gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
-(2) Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz oder der Verordnung (EU) Nr. 909/2014 tritt an die Stelle des in § 5 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1991 (VVG), BGBl. Nr. 53/1991, vorgesehenen Betrags der Betrag von 30 000 Euro.
+§ 9. (Anm.: Abs. 1 und 2 aufgehoben durch Art. 47 Z 6, BGBl. I Nr. 107/2017)
 (3) Bescheide in Verfahren gemäß §§ 1, 2 und 3 in Verbindung mit Titel III Kapitel I Abschnitte 2 und 3 der Verordnung (EU) Nr. 909/2014 gelten mit Hinterlegung bei der FMA ohne vorhergehenden Zustellversuch als im Sinne der Verordnung (EU) Nr. 909/2014 erlassen. Gegenüber den Bescheidadressaten bleiben die an die Zustellung gebundenen Fristen nach den allgemeinen Verwaltungsverfahrensvorschriften und die Regeln des Zustellgesetzes – ZustG, BGBl. Nr. 200/1982, unberührt.
 
 ## § 10
@@ -192,18 +191,18 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 
 (2) Zur Verfolgung der in Abs. 1 Z 1 genannten Übertretung kann die FMA die in § 22b FMABG angeführten Befugnisse ausüben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40171392","since":"2015-06-19"} -->
+<!-- {"label":"§ 14","id":"NOR40195786","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Strafbestimmungen betreffend juristische Personen**
 § 14. (1) Die FMA kann Geldstrafen gegen juristische Personen verhängen, wenn natürliche Personen, die entweder allein oder als Teil eines Organs der juristischen Person gehandelt haben und eine Führungsposition innerhalb der juristischen Person aufgrund
 - 1. der Befugnis zur Vertretung der juristischen Person,
 - 2. der Befugnis, Entscheidungen im Namen der juristischen Person zu treffen, oder
 - 3. einer Kontrollbefugnis innerhalb der juristischen Person
-innehaben, gegen die in § 13 angeführten Verpflichtungen verstoßen haben, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
+innehaben, gegen die in § 13 angeführten Verpflichtungen verstoßen haben.
 (2) Juristische Personen können wegen Verstößen gegen die in § 13 angeführten Pflichten auch verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine in Abs. 1 genannte Person die Begehung dieser Verstöße durch eine für die juristische Person tätige Person ermöglicht hat.
 (3) Die Geldstrafe gemäß Abs. 1 oder 2 beträgt bis zu 20 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, oder bis zu 10 vH des jährlichen Gesamtumsatzes gemäß Abs. 4.
 (4) Der jährliche Gesamtumsatz bestimmt sich im Falle einer juristischen Person gemäß Art. 63 Abs. 2 lit. g der Verordnung (EU) Nr. 909/2014. Soweit die FMA die Grundlagen für den jährlichen Gesamtumsatz nicht ermitteln oder berechnen kann, hat sie diese zu schätzen. Dabei sind alle Umstände zu berücksichtigen, die für die Schätzung von Bedeutung sind.
-(5) Die FMA kann von der Bestrafung eines Verantwortlichen gemäß § 9 VStG absehen, wenn für denselben Verstoß bereits eine Verwaltungsstrafe gegen die juristische Person verhängt wird und keine besonderen Umstände vorliegen, die einem Absehen von der Bestrafung entgegenstehen.
+(Anm.: Abs. 5 aufgehoben durch Art. 47 Z 9, BGBl. I Nr. 107/2017)
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40171393","since":"2015-06-19"} -->
