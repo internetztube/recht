@@ -156,7 +156,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt;
 - 2. Zentrale Gegenparteien (CCP) gemäß Art. 2 Z 1 der Verordnung (EU) Nr. 648/2012, soweit sie die ihnen gemäß Art. 14 und 15 der Verordnung (EU) Nr. 648/2012 erlaubten Tätigkeiten betreiben;
 - 3. die Post hinsichtlich ihres Geldverkehrs;
 - 4. Gebietskörperschaften, soweit sie auf Grund bundes- oder landesgesetzlicher Ermächtigung Kredite oder Darlehen mit Förderungscharakter vergeben oder Kredite und Darlehen für Gebietskörperschaften abwickeln;
-- 5. Börsesensale, soweit sie die ihnen gemäß § 35 BörseG erlaubten Geschäfte betreiben;
+- 5. Börsesensale, soweit sie die ihnen gemäß § 64 BörseG 2018 erlaubten Geschäfte betreiben;
 - 6. Unternehmen, die Fördergesellschaften sind, die keine Gelder vom Publikum aufnehmen und die die geförderte Finanzierung durch Betreiben des Kapitalfinanzierungsgeschäftes, oder des Garantiegeschäftes oder die Vergabe von Krediten und Darlehen (Kreditgeschäft) für Gebietskörperschaften abwickeln und
   - a) an denen Gebietskörperschaften oder andere öffentlich-rechtliche Körperschaften zu mindestens 20 vH beteiligt sind,
   - b) an denen neben den öffentlich-rechtlichen Körperschaften nur Kreditinstitute und Versicherungsunternehmungen beteiligt sind und
@@ -188,19 +188,19 @@ und für die nicht auf deren Antrag mit Bescheid der FMA festgestellt wurde, das
 - 3. Unternehmen, die als gemeinnützige Bauvereinigungen anerkannt sind;
 - 4. Sozialversicherungsträger;
 - 5. Unternehmen, die das Pfandleihgewerbe betreiben;
-- 6. anerkannte Drittland-Wertpapierfirmen gemäß Art. 4 Abs. 1 Nummer 25 der Verordnung (EU) Nr. 575/2013, lokale Firmen gemäß Art. 4 Abs. 1 Nummer 4 der Verordnung (EU) Nr. 575/2013 und Unternehmen mit Sitz in einem Drittland gemäß § 15 Abs. 1 Z 3, 4 und 6 Börsegesetz 1989, jeweils hinsichtlich der Geschäfte gemäß § 1 Abs. 1 Z 7 lit. b bis f und Z 7a, die sie im Rahmen ihrer Mitgliedschaft bei einer Wertpapierbörse gewerblich betreiben, soweit sie sich im Inland ausschließlich auf die gewerbliche Durchführung der von der Zulassung als Börsemitglied erfassten Geschäfte beschränken;
+- 6. anerkannte Drittland-Wertpapierfirmen gemäß Art. 4 Abs. 1 Nummer 25 der Verordnung (EU) Nr. 575/2013, lokale Firmen gemäß Art. 4 Abs. 1 Nummer 4 der Verordnung (EU) Nr. 575/2013 und Unternehmen mit Sitz in einem Drittland gemäß § 29 Abs. 1 Z 3, 4 und 6 Börsegesetz 2018, jeweils hinsichtlich der Geschäfte gemäß § 1 Abs. 1 Z 7 lit. b bis f und Z 7a, die sie im Rahmen ihrer Mitgliedschaft bei einer Wertpapierbörse gewerblich betreiben, soweit sie sich im Inland ausschließlich auf die gewerbliche Durchführung der von der Zulassung als Börsemitglied erfassten Geschäfte beschränken;
 - 7. AIFM gemäß Art. 2 Abs. 1 Buchstaben a bis c der Richtlinie 2011/61/EU, soweit sie den Umfang ihrer Zulassung gemäß dieser Richtlinie nicht überschreiten.
 (4) Auf Kreditinstitute, die zum Betrieb des Investmentgeschäftes berechtigt sind, sind die §§ 4 und 5 sowie die übrigen Bestimmungen dieses Bundesgesetzes nur soweit anzuwenden, wie das InvFG 2011 dies anordnet; Abs. 8 ist anzuwenden.
 (4a) Für Kreditinstitute, die zum Betrieb des Immobilienfondsgeschäfts gemäß § 1 Abs. 1 Z 13a berechtigt sind, gilt, dass
-- 1. die §§ 22a bis 24a, 27a, 39 Abs. 3 und Abs. 4, 39a, 43 Abs. 1a, 57 Abs. 5 sowie 74 Abs. 1 in Verbindung mit 74 Abs. 6 Z 3 lit. a dieses Bundesgesetzes und die Teile 3, 5, 6, 7 und 8 der Verordnung (EU) Nr. 575/2013 nicht anwendbar sind;
-- 2. die Eigenmittel unabhängig von der Eigenmittelanforderung zu keiner Zeit unter den gemäß § 9 Abs. 5 Z 1 WAG 2007 zu ermittelnden Betrag absinken dürfen.
+- 1. die §§ 22a bis 24a, 25, 27a, 39 Abs. 3 und Abs. 4, 39a, 43 Abs. 1a, 57 Abs. 5 sowie 74 Abs. 1 in Verbindung mit 74 Abs. 6 Z 3 lit. a dieses Bundesgesetzes und die Teile 3, 5, 6, 7 und 8 der Verordnung (EU) Nr. 575/2013 nicht anwendbar sind;
+- 2. die Eigenmittel unabhängig von der Eigenmittelanforderung zu keiner Zeit unter den gemäß § 10 Abs. 5 Z 1 WAG 2018 zu ermittelnden Betrag absinken dürfen.
 (5) Soweit die ausschließliche Geschäftstätigkeit einer Verbriefungsspezialgesellschaft in der Ausgabe von Schuldverschreibungen, in der Aufnahme von Krediten, im Abschluss von Sicherungsgeschäften sowie im Abschluss auf diese Geschäftstätigkeit bezogener Hilfsgeschäfte besteht, um Forderungen gemäß Art. 5 Nummer 1 der Verordnung (EU) Nr. 575/2013 eines Originators zu erwerben oder mit solchen Forderungen verbundene Risiken zu übernehmen, stellt diese Geschäftstätigkeit kein Bankgeschäft dar; jedoch hat die Verbriefungsspezialgesellschaft hinsichtlich Forderungen gemäß Art. 5 Nummer 1 der Verordnung (EU) Nr. 575/2013, deren Originator ein Kreditinstitut ist, § 38 in gleicher Weise einzuhalten wie das als Originator fungierende Kreditinstitut und das Kreditinstitut, dem die Verwaltung der Forderungen übertragen ist.
 (6) Auf Kreditinstitute, die aufgrund ihrer Satzung ausschließlich Schuldverschreibungen treuhändig für Rechnung anderer Kreditinstitute ausgeben, wobei das emittierende Kreditinstitut nur das Gestionsrisiko trägt, sind § 1a Abs. 2 und die §§ 23 bis 24a nicht anzuwenden.
 (7) Für Kreditinstitute, die zum Betrieb des Betrieblichen Vorsorgekassengeschäfts berechtigt sind, gilt, dass
 - a) § 5 Abs. 1 Z 5 mit der Maßgabe anzuwenden ist, dass an die Stelle von 5 Millionen Euro Anfangskapital 1,5 Millionen Euro treten;
 - b) § 69a Abs. 2 mit der Maßgabe anzuwenden ist, dass bei der Berechnung der Kostenzahl das im Quartalsausweis gemäß § 39 BMSVG für das letztvorangegangene vierte Quartal eines Kalenderjahres ausgewiesene Eigenmittelerfordernis gemäß § 20 BMSVG mitheranzuziehen ist;
 - c) § 1 Abs. 3, §§ 22a bis 24a, § 27a, § 39a, § 39e, § 43 Abs. 1a, § 57 Abs. 5, § 74 Abs. 1 in Verbindung mit Abs. 6 Z 3 lit. a dieses Bundesgesetzes und Art. 89 bis 91 sowie Teil 3, 5, 6, 7 und 8 der Verordnung (EU) Nr. 575/2013 nicht anzuwenden sind sowie Teil 4 der Verordnung (EU) Nr. 575/2013 nicht auf die Aktiva der Veranlagungsgemeinschaft anzuwenden ist;
-- d) unabhängig von den Eigenmittelanforderungen gemäß lit. a und § 20 BMSVG die Eigenmittel der BV-Kasse zu keiner Zeit unter den gemäß § 9 Abs. 5 Z 1 WAG 2007 zu ermittelnden Betrag absinken dürfen, wobei zur Ermittlung der Betriebsaufwendungen Anlage 1 zu § 40 BMSVG, Formblatt B, Position B.2. heranzuziehen ist;
+- d) unabhängig von den Eigenmittelanforderungen gemäß lit. a und § 20 BMSVG die Eigenmittel der BV-Kasse zu keiner Zeit unter den gemäß § 10 Abs. 5 Z 1 WAG 2018 zu ermittelnden Betrag absinken dürfen, wobei zur Ermittlung der Betriebsaufwendungen Anlage 1 zu § 40 BMSVG, Formblatt B, Position B.2. heranzuziehen ist;
 - e) § 5 Abs. 1 Z 9a, § 28a Abs. 5 Z 5, § 29 und § 42 Abs. 6 mit der Maßgabe anzuwenden sind, dass bei der Ermittlung der Bilanzsumme das der Veranlagungsgemeinschaft zugeordnete Vermögen nicht einzurechnen ist.
 (8) Für Kreditinstitute, die zum Betrieb des Investmentgeschäfts, des Immobilienfondsgeschäfts oder des Betrieblichen Vorsorgekassengeschäfts berechtigt sind, findet § 70 Abs. 1 Z 3 derart Anwendung, dass Vor-Ort-Prüfungen von der FMA durchzuführen sind; die Vor-Ort-Prüfung umfasst auch die jeweiligen Depotbanken im Hinblick auf die Einhaltung der Bestimmungen des InvFG 2011, ImmoInvFG oder BMSVG. § 70 Abs. 1a und 1b und § 79 Abs. 4 sind für diese Kreditinstitute nicht anwendbar. § 79 Abs. 4a ist mit der Maßgabe anwendbar, dass nur Satz eins bis drei und der letzte Satz gelten.
 (9) In Bezug auf die Einhaltung der § 39 Abs. 2b Z 11 und § 41 findet § 70 Abs. 1 Z 3 derart Anwendung, dass Vor-Ort-Prüfungen von der FMA durchzuführen sind. § 70 Abs. 1a und 1b sowie § 79 Abs. 4 sind diesbezüglich nicht anwendbar.
@@ -268,7 +268,7 @@ als nur eine Tätigkeit. Tätigkeiten in geschäftsführender Funktion oder als 
 - 14. der Sitz und die Hauptverwaltung im Inland liegen.
 (2) Ein Kreditinstitut und jede gemäß § 94 geschützte Bezeichnung dürfen als Firma oder Geschäftszweig nur dann in das Firmenbuch eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder beglaubigter Abschrift (Kopie) vorliegen. Die Vorlage der Bescheide entfällt, soweit der Betrieb von Bankgeschäften nach § 9, § 11, § 13 oder § 103 Z 5 zulässig ist. Das zuständige Gericht hat Beschlüsse über solche Firmenbucheintragungen auch der FMA und der Oesterreichischen Nationalbank zuzustellen. Die FMA hat dem zuständigen Gericht die gemäß § 9 Abs. 2 und 5, § 11 Abs. 3 und § 13 Abs. 3 erhaltenen Angaben zu übermitteln.
 (3) Im Falle der Konzessionserteilung zum Betrieb einer Zweigstelle eines ausländischen Kreditinstitutes in Österreich hat die FMA eine Ausfertigung des Bescheides der Aufsichtsbehörde der Hauptniederlassung zu übermitteln.
-(4) Ein Kreditinstitut ist von erheblicher Bedeutung gemäß Abs. 1 Z 9a oder § 28a Abs. 5 Z 5, wenn seine Bilanzsumme im Durchschnitt zu den jeweiligen Stichtagen der letzten drei abgeschlossenen Geschäftsjahre 5 Milliarden Euro erreicht oder überschritten hat; als Kreditinstitute von erheblicher Bedeutung gelten jedenfalls:
+(4) Ein Kreditinstitut ist von erheblicher Bedeutung, wenn seine Bilanzsumme im Durchschnitt zu den jeweiligen Stichtagen der letzten drei abgeschlossenen Geschäftsjahre 5 Milliarden Euro erreicht oder überschritten hat; als Kreditinstitute von erheblicher Bedeutung gelten jedenfalls:
 - 1. Kreditinstitute, die gemäß Art. 6 Abs. 4 der Verordnung (EU) Nr. 1024/2013 nicht als weniger bedeutend gelten, beziehungsweise im Falle einer bedeutenden beaufsichtigten Gruppe gemäß Art. 2 Nr. 22 der Verordnung (EU) Nr. 468/2014 nur das gemäß Teil 1 der Verordnung (EU) Nr. 575/2013 konsolidierende Kreditinstitut, oder
 - 2. Kreditinstitute, die durch die FMA gemäß § 23b als Globales Systemrelevantes Institut oder gemäß § 23c als Systemrelevantes Institut eingestuft werden.
 
@@ -763,6 +763,22 @@ Die FMA kann Maßnahmen nach Z 1 und 2 auch kumulativ anwenden.
 (2) Informiert die Europäische Zentralbank gemäß Art. 5 Abs. 4 der Verordnung (EU) Nr. 1024/2013 die FMA in ihrer Funktion als zuständige Behörde gemäß §§ 22a Abs. 2, 23a Abs. 2, 23b Abs. 2, 23c Abs. 2 und 23d Abs. 2 dieses Bundesgesetzes über eine geplante Beschlussfassung gemäß Art. 5 Abs. 2 der Verordnung (EU) Nr. 1024/2013, so hat die FMA das Finanzmarktstabilitätsgremium und den Bundesminister für Finanzen davon umgehend unter Beilage der maßgeblichen Unterlagen zu informieren. Das Finanzmarktstabilitätsgremium kann unter Beachtung der Frist gemäß Art. 5 Abs. 4 der Verordnung (EU) Nr. 1024/2013 der FMA empfehlen, Einwände gegen den geplanten Beschluss der EZB zu erheben. Eine solche Empfehlung ist durch das Finanzmarktstabilitätsgremium zu begründen. Kommt die FMA dieser Empfehlung nicht nach, hat sie dies dem Finanzmarktstabilitätsgremium unter Beilage der maßgeblichen Unterlagen zu begründen.
 (3) Erhebt die Europäische Zentralbank Einwände gemäß Art. 5 Abs. 1 der Verordnung (EU) Nr. 1024/2013 gegen geplante Entscheidungen der FMA gemäß §§ 22a, 23a, 23b, 23c oder 23d dieses Bundesgesetzes, so hat die FMA das Finanzmarktstabilitätsgremium davon umgehend unter Beilage der maßgeblichen Unterlagen zu informieren.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR40198751","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
+
+**VI. Abschnitt: Ordnungsnormen**
+**1. Unterabschnitt: Auslagerung**
+**Auslagerung**
+§ 25. (1) Kreditinstitute haben jederzeit über angemessene Personalressourcen zu verfügen. Beim Rückgriff auf Dritte (Dienstleister) zur Wahrnehmung wesentlicher bankbetrieblicher Aufgaben sind angemessene Vorkehrungen gemäß der Anlage zu § 25 zu treffen. Die Auslagerung wesentlicher bankbetrieblicher Aufgaben darf weder die Qualität der internen Kontrolle des Kreditinstituts noch die Beaufsichtigung des Kreditinstituts durch die FMA im Hinblick auf die Erfüllung der Anforderungen der in § 69 genannten Bestimmungen beeinträchtigen. Bei Abschluss, Durchführung oder Kündigung einer Vereinbarung über die Auslagerung von wesentlichen bankbetrieblichen Aufgaben ist mit der gebotenen Professionalität und Sorgfalt zu verfahren. Insbesondere ist eine klare Aufteilung der Rechte und Pflichten zwischen dem Kreditinstitut und dem Dienstleister in Form einer schriftlichen Vereinbarung vorzunehmen. Ein besonders hoher Sorgfaltsmaßstab ist bei Auslagerungen an einen Dienstleister mit Sitz in einem Drittland anzulegen.
+(2) Eine bankbetriebliche Aufgabe gilt als wesentlich im Sinne des Abs. 1, wenn deren unzureichende oder unterlassene Wahrnehmung die kontinuierliche Einhaltung der Verpflichtungen des Kreditinstituts gemäß diesem Bundesgesetz oder anderer in § 69 genannten anwendbaren Bestimmungen, seine Solvabilität, Liquidität oder die Solidität oder Kontinuität der betriebenen Bankgeschäfte beeinträchtigen würde.
+(3) Die Auslagerung wesentlicher bankbetrieblicher Aufgaben darf nicht
+- 1. zu einer Delegation der Aufgaben der Geschäftsleitung führen;
+- 2. das Verhältnis und die Pflichten des Kreditinstituts gegenüber seinen Geschäftspartnern und Kunden gemäß diesem Bundesgesetz verändern;
+- 3. die Einhaltung der in § 69 genannten Bestimmungen behindern oder erschweren und
+- 4. zu einem Entfall oder einer Veränderung der übrigen Voraussetzungen, unter denen dem Kreditinstitut die Konzession erteilt wurde, führen.
+(4) Sofern das Kreditinstitut und der Dienstleister derselben Kreditinstitutsgruppe, demselben institutsbezogenen Sicherungssystem gemäß Art. 113 Abs. 7 der Verordnung (EU) Nr. 575/2013 oder demselben Kreditinstitute-Verbund angehören, kann berücksichtigt werden, in welchem Umfang der Dienstleister kontrolliert oder sein Handeln beeinflusst werden kann.
+(5) Kreditinstitute haben der FMA die beabsichtigte Auslagerung wesentlicher bankbetrieblicher Aufgaben vor Abschluss einer Vereinbarung gemäß Abs. 1 schriftlich anzuzeigen. Die FMA kann von Kreditinstituten alle erforderlichen Auskünfte über Dienstleister, mit denen Auslagerungsverträge geschlossen werden sollen oder bereits wurden, verlangen. Solche Auskünfte dürfen nicht unter Berufung auf eine nach anderen Vorschriften bestehende Verschwiegenheitspflicht verweigert werden. Kreditinstitute haben die jederzeitige Verfügbarkeit der notwendigen Informationen sicherzustellen, auch wenn der Dienstleister seinen Sitz in einem Drittland hat.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40282035","since":"2018-01-03","amended_by":"BGBl. I Nr. 184/2013"} -->
 
@@ -881,7 +897,7 @@ als nur eine Tätigkeit. Tätigkeiten in geschäftsführender Funktion oder als 
 <!-- {"label":"§ 29","id":"NOR40198732","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
 
 **Nominierungsausschuss**
-§ 29. In Kreditinstituten jedweder Rechtsform, deren Bilanzsumme eine Milliarde Euro übersteigt oder die übertragbare Wertpapiere ausgegeben haben, die zum Handel an einem geregelten Markt gemäß § 1 Abs. 2 des Börsegesetzes 1989 zugelassen sind, ist vom Aufsichtsrat oder dem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan des Kreditinstitutes ein Nominierungsausschuss einzurichten. Bei Kreditgenossenschaften kann auch der nichthauptamtliche Vorstand den Nominierungsausschuss einrichten. Der Nominierungsausschuss hat:
+§ 29. In Kreditinstituten jedweder Rechtsform, die von erheblicher Bedeutung im Sinne des § 5 Abs. 4 sind, ist vom Aufsichtsrat oder dem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan des Kreditinstitutes ein Nominierungsausschuss einzurichten. Bei Kreditgenossenschaften kann auch der nichthauptamtliche Vorstand den Nominierungsausschuss einrichten. Der Nominierungsausschuss hat:
 - 1. Bewerber für die Besetzung frei werdender Stellen in der Geschäftsleitung zu ermitteln und dem Aufsichtsrat entsprechende Vorschläge zu unterbreiten;
 - 2. falls für die jeweilige Rechtsform des Kreditinstitutes gesetzlich vorgesehen, den Aufsichtsrat bei der Erstellung von Vorschlägen an die Hauptversammlung für die Besetzung frei werdender Stellen im Aufsichtsrat zu unterstützen;
 - 3. im Rahmen seiner Aufgaben gemäß Z 1 und 2 die Ausgewogenheit und Unterschiedlichkeit der Kenntnisse, Fähigkeiten und Erfahrung aller Mitglieder des betroffenen Organs zu berücksichtigen, eine Aufgabenbeschreibung mit Bewerberprofil zu erstellen und den mit der Aufgabe verbundenen Zeitaufwand anzugeben;
@@ -1183,12 +1199,12 @@ zu informieren, es sei denn, die FMA stimmt aus Gründen des Geschäftsgeheimnis
 - 8. des Zinsrisikos hinsichtlich sämtlicher Geschäfte, die nicht bereits unter Z 3 erfasst werden Art. 84 der Richtlinie 2013/36/EU und hinsichtlich
 - 9. des Restrisikos aus kreditrisikomindernden Techniken Art. 80 der Richtlinie 2013/36/EU
 zu entsprechen. Hinsichtlich jener Aspekte dieser Verordnung, die von den genannten Bestimmungen abweichen oder zusätzliche Anforderungen festlegen, ist die Zustimmung des Bundesministers für Finanzen einzuholen.
-(5) In Kreditinstituten jedweder Rechtsform, deren Bilanzsumme eine Milliarde Euro übersteigt oder die übertragbare Wertpapiere ausgegeben haben, die zum Handel an einem geregelten Markt gemäß § 1 Abs. 2 des Börsegesetzes 1989 zugelassen sind, ist eine vom operativen Geschäft unabhängige Risikomanagementabteilung mit direktem Zugang zu den Geschäftsleitern einzurichten, deren Kompetenzen und Ressourcen die Erfüllung folgender Aufgaben sicherstellen:
+(5) In Kreditinstituten jedweder Rechtsform, die von erheblicher Bedeutung im Sinne des § 5 Abs. 4 sind, ist eine vom operativen Geschäft unabhängige Risikomanagementabteilung mit direktem Zugang zu den Geschäftsleitern einzurichten, deren Kompetenzen und Ressourcen die Erfüllung folgender Aufgaben sicherstellen:
 - 1. Erkennung und Messung der Ausprägung von Risiken gemäß Abs. 2b,
 - 2. Meldung von Risiken gemäß Abs. 2b und der Risikolage an die Geschäftsleiter,
 - 3. Beteiligung an der Ausarbeitung der Risikostrategie des Kreditinstituts und allen wesentlichen Entscheidungen zum Risikomanagement,
 - 4. vollständiger Überblick über die Ausprägung der vorhandenen Risikoarten und die Risikolage des Kreditinstituts.
-An der Spitze der Risikomanagementabteilung steht eine Führungskraft, die eigens für diese Funktion zuständig ist. Wenn Art, Umfang und Komplexität der Geschäfte des Instituts es nicht rechtfertigen, ausschließlich für diesen Zweck eine Person zu benennen, kann eine andere Führungskraft des Instituts diese Funktion wahrnehmen, sofern kein Interessenskonflikt besteht. Der Leiter der Risikomanagementabteilung kann seines Amtes nicht ohne die vorherige Information des Aufsichtsrates enthoben werden.
+An der Spitze der Risikomanagementabteilung steht eine Führungskraft, die eigens für diese Funktion zuständig ist. Die FMA kann auf Antrag eines Kreditinstitutes bewilligen, dass eine andere Führungskraft des Instituts diese Funktion wahrnimmt, wenn Art, Umfang und Komplexität der Geschäfte des Instituts es nicht rechtfertigen würden, ausschließlich für diesen Zweck eine Person zu benennen und kein Interessenkonflikt besteht. Der Leiter der Risikomanagementabteilung kann seines Amtes nicht ohne die vorherige Information des Aufsichtsrates enthoben werden.
 
 ## § 39a
 <!-- {"label":"§ 39a","id":"NOR40178012","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
@@ -1210,7 +1226,7 @@ An der Spitze der Risikomanagementabteilung steht eine Führungskraft, die eigen
 <!-- {"label":"§ 39c","id":"NOR40198736","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
 
 **Vergütungsausschuss**
-§ 39c. (1) In Kreditinstituten jedweder Rechtsform, deren Bilanzsumme eine Milliarde Euro übersteigt oder die übertragbare Wertpapiere ausgegeben haben, die zum Handel an einem geregelten Markt gemäß § 1 Abs. 2 des Börsegesetzes 1989 zugelassen sind, ist vom Aufsichtsrat oder dem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan des Kreditinstitutes ein Vergütungsausschuss einzurichten.
+§ 39c. (1) In Kreditinstituten jedweder Rechtsform, die von erheblicher Bedeutung im Sinne des § 5 Abs. 4 sind, ist vom Aufsichtsrat oder dem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan des Kreditinstitutes ein Vergütungsausschuss einzurichten.
 (2) Zu den Aufgaben des Vergütungsausschusses gehört die Vorbereitung von Beschlüssen zum Thema Vergütung, einschließlich solcher, die sich auf Risiko und Risikomanagement des betreffenden Kreditinstitutes auswirken und vom Aufsichtsrat oder dem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan zu fassen sind, sowie die Überwachung der Vergütungspolitik, der Vergütungspraktiken und der vergütungsbezogenen Anreizstrukturen, jeweils im Zusammenhang mit der Steuerung, Überwachung und Begrenzung von Risiken gemäß § 39 Abs. 2b Z 1 bis 10, der Eigenmittelausstattung und Liquidität, wobei auch die langfristigen Interessen von Aktionären, Investoren und Mitarbeitern des Kreditinstitutes sowie das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen und an der Finanzmarktstabilität zu berücksichtigen sind.
 (3) Die Zusammensetzung des Vergütungsausschusses hat eine unabhängige und integre Beurteilung dieser Themen zu ermöglichen. Der Vergütungsausschuss besteht aus mindestens drei Mitgliedern des Aufsichtsrates, wobei zumindest eine Person über Fachkenntnis und praktische Erfahrung im Bereich der Vergütungspolitik zu verfügen hat (Vergütungsexperte). Für den Fall, dass gemäß § 110 Arbeitsverfassungsgesetz (ArbVG), BGBl. Nr. 22/1974, ein oder mehrere Arbeitnehmervertreter im Aufsichtsrat des Kreditinstitutes mitzuwirken haben, so hat dem Vergütungsausschuss zumindest ein Mitglied aus dem Kreis der Arbeitnehmervertreter anzugehören. Bei Kreditinstituten, deren Bilanzsumme weniger als fünf Milliarden Euro beträgt, kann die Funktion des Vergütungsexperten von einem nicht dem Aufsichtsrat angehörenden Experten ausgeübt werden. Vorsitzender des Vergütungsausschusses oder Vergütungsexperte darf nicht sein, wer in den letzten drei Jahren Geschäftsleiter oder leitender Angestellter (§ 80 AktG) des betreffenden Kreditinstitutes war oder aus anderen Gründen nicht unabhängig und unbefangen ist.
 (4) Der Vergütungsausschuss hat zumindest eine Sitzung im Jahr abzuhalten.
@@ -1219,7 +1235,7 @@ An der Spitze der Risikomanagementabteilung steht eine Führungskraft, die eigen
 <!-- {"label":"§ 39d","id":"NOR40198737","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
 
 **Risikoausschuss**
-§ 39d. (1) In Kreditinstituten jedweder Rechtsform, deren Bilanzsumme eine Milliarde Euro übersteigt oder die übertragbare Wertpapiere ausgegeben haben, die zum Handel an einem geregelten Markt gemäß § 1 Abs. 2 des Börsegesetzes 1989 zugelassen sind, ist vom Aufsichtsrat oder dem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan des Kreditinstitutes ein Risikoausschuss einzurichten.
+§ 39d. (1) In Kreditinstituten jedweder Rechtsform, die von erheblicher Bedeutung im Sinne des § 5 Abs. 4 sind, ist vom Aufsichtsrat oder dem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan des Kreditinstitutes ein Risikoausschuss einzurichten.
 (2) Zu den Aufgaben des Risikoausschusses zählt
 - 1. die Beratung der Geschäftsleitung hinsichtlich der aktuellen und zukünftigen Risikobereitschaft und Risikostrategie des Kreditinstitutes,
 - 2. die Überwachung der Umsetzung dieser Risikostrategie im Zusammenhang mit der Steuerung, Überwachung und Begrenzung von Risiken gemäß § 39 Abs. 2b Z 1 bis 14, der Eigenmittelausstattung und der Liquidität,
@@ -1263,10 +1279,11 @@ An der Spitze der Risikomanagementabteilung steht eine Führungskraft, die eigen
 (Anm.: Z 6 aufgehoben durch BGBl. I Nr. 184/2013)
 (5) Die interne Revision hat einen jährlichen Revisionsplan aufzustellen und die Prüfungen danach durchzuführen. Sie hat weiters anlaßbezogen ungeplante Prüfungen vorzunehmen.
 (6) Mit den Aufgaben der internen Revision ist eine eigene Organisationseinheit im Kreditinstitut zu betrauen. Dies gilt jedoch nicht für Kreditinstitute,
-- 1. deren Bilanzsumme 150 Millionen Euro nicht übersteigt oder
-- 2. deren Mitarbeiterstand im Jahresdurchschnitt 30 vollbeschäftigte Mitarbeiter nicht übersteigt oder
+- 1. deren Bilanzsumme 300 Millionen Euro nicht übersteigt oder
+- 2. deren Mitarbeiterstand im Jahresdurchschnitt 50 vollbeschäftigte Mitarbeiter nicht übersteigt oder
 - 3. deren Bilanzsumme eine Milliarde Euro nicht übersteigt und die einem Zentralinstitut angeschlossen sind oder einer Kreditinstitutsgruppe angehören, wenn im Rahmen des Sektorverbundes oder der Gruppe eine eigene Organisationseinheit für die interne Revision besteht, die unter jederzeitiger Beachtung von Abs. 2 ausgestattet und organisiert ist;
 - 4. deren Bilanzsumme eine Milliarde Euro nicht übersteigt und die einem EU-Mutterkreditinstitut oder einem Mutterkreditinstitut in einem Mitgliedstaat gemäß § 30 Abs. 1 Z 1 bis 6 nachgeordnet sind, wenn im EU-Mutterkreditinstitut oder in einem Mutterkreditinstitut in einem Mitgliedstaat eine eigene Organisationseinheit für die interne Revision besteht, die unter jederzeitiger Beachtung von Abs. 2 ausgestattet und organisiert ist und die Aufsichts- und Kontrollmöglichkeiten von FMA und Oesterreichischer Nationalbank hierdurch nicht beeinträchtigt werden.
+Die FMA kann auf Antrag eines Kreditinstitutes, das einem Zentralinstitut angeschlossen ist oder einer Kreditinstitutsgruppe angehört, bewilligen, dass vom Erfordernis der Einrichtung einer eigenen Organisationseinheit auch bei Überschreitung der in Z 3 und 4 genannten Grenzen abgesehen werden kann, sofern im Rahmen der Kreditinstitutsgruppe oder des Sektorverbundes eine eigene Organisationseinheit für die interne Revision besteht und die Voraussetzungen der Abs. 1 und 2 eingehalten werden.
 (7) Bei Kreditinstitutsgruppen hat die interne Revision des übergeordneten Kreditinstitutes die Aufgaben der internen Konzernrevision wahrzunehmen.
 
 ## § 43
@@ -1455,6 +1472,7 @@ An der Spitze der Risikomanagementabteilung steht eine Führungskraft, die eigen
 § 60. (1) Der Jahresabschluß jedes Kreditinstitutes und jedes Kreditinstitute-Verbundes und der Konzernabschluß jeder Kreditinstitutsgruppe nach § 59 Abs. 1 sowie jedes Kreditinstitutskonzerns nach § 59a sind unter Einbeziehung der Buchführung, des Lageberichtes und des Konzernlageberichtes nach § 59 und § 59a durch Bankprüfer zu prüfen.
 (2) Bei einem Kreditinstitut in der Rechtsform einer Genossenschaft hat das nach den genossenschaftsrechtlichen Regeln bestellte Prüfungsorgan (Revisor) seiner gesetzlichen Prüfungseinrichtung die Aufgaben des Bankprüfers nach § 60 wahrzunehmen. Dies gilt auch für Aktiengesellschaften, in die der Bankbetrieb oder der bankgeschäftliche Teilbetrieb einer Genossenschaft gemäß § 92 Abs. 7 eingebracht wurde, mit Ausnahme von Zentralorganisationen gemäß § 30a. Der Bankprüfer einer Zentralorganisation gemäß dem zweiten Satz dieses Absatzes und die Bankprüfer der einer solchen Zentralorganisation zugeordneten Kreditinstitute haben bei der Ausübung ihrer Aufgaben als Bankprüfer zusammenzuarbeiten und die für die Ausübung ihrer Aufgaben als Bankprüfer notwendigen Informationen untereinander auszutauschen.
 (3) Die Auskunfts-, Vorlage- und Einschaurechte (§ 272 UGB) des Bankprüfers erstrecken sich auf alle Unterlagen und Datenträger auch dann, wenn diese von einem Dritten geführt oder bei diesem verwahrt werden oder wenn sie im Ausland geführt oder verwahrt werden. Werden zu prüfende Unterlagen, insbesondere die Buchhaltung, im Ausland geführt oder verwahrt, so hat das Kreditinstitut unbeschadet der vorstehenden Einschaurechte des Bankprüfers für die jederzeitige Verfügbarkeit der Unterlagen des laufenden Geschäftsjahres und mindestens dreier vorhergehender Geschäftsjahre im Inland zu sorgen. Das Kreditinstitut hat dem Bankprüfer die Prüfungspläne und Prüfungsberichte der internen Revision zur Verfügung zu stellen.
+(4) Das Kreditinstitut hat dem Bankprüfer auf dessen Anfrage über Aufsichtsmaßnahmen, einschließlich den Stand laufender Verwaltungsverfahren zu informieren und in diesem Zusammenhang relevante Unterlagen zur Verfügung zu stellen.
 
 ## § 60a
 <!-- {"label":"§ 60a","id":"NOR40181473","since":"2016-06-17","amended_by":"BGBl. I Nr. 43/2016"} -->
@@ -1529,7 +1547,7 @@ erkennen lassen, hat er begründete Zweifel an der Richtigkeit von Unterlagen od
 (4) Der Bankprüfer hat die Gesetzmäßigkeit des Jahresabschlusses zu prüfen. Die Prüfung hat auch zu umfassen:
 - 1. Die Beachtung der Art. 18, 19, 92, 395, 412 und 413 der Verordnung (EU) Nr. 575/2013;
 - 2. die Beachtung der §§ 27a und 30 bis 30c dieses Bundesgesetzes;
-- 3. die Beachtung der §§ 39, 39a, 41 und 42 dieses Bundesgesetzes und der §§ 4 bis 17, 19 Abs. 2, 20 bis 24, 29 und 40 Abs. 1 FM-GwG;
+- 3. die Beachtung der §§ 25, 39, 39a, 41 und 42 dieses Bundesgesetzes und der §§ 4 bis 17, 19 Abs. 2, 20 bis 24, 29 und 40 Abs. 1 FM-GwG;
 - 4. die Beachtung der Art. 89 bis 91 und 405 der Verordnung (EU) Nr. 575/2013;
 - 5. die Beachtung des § 10 Abs. 1, 2 und 4 BaSAG;
 - 6. die Zuordnung von Positionen zum Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kriterien für ihre Einbeziehung in das Handelsbuch;
@@ -1539,7 +1557,7 @@ erkennen lassen, hat er begründete Zweifel an der Richtigkeit von Unterlagen od
   - c) den Ansatz zur Bewertung von Optionen, insbesondere die Festlegung der Volatilitäten und der sonstigen Parameter für die Ermittlung des Delta-Faktors gemäß Art. 377 der Verordnung (EU) Nr. 575/2013;
   - d) die Ermittlung der sonstigen, mit Optionen verbundenen Risiken gemäß Teil 3 Titel IV der Verordnung (EU) Nr. 575/2013;
 - 8. bei Kreditinstituten, die das Mindesteigenmittelerfordernis für das operationelle Risiko gemäß Teil 3 Titel III Kapitel 3 der Verordnung (EU) Nr. 575/2013 ermitteln: die Einhaltung der Bedingungen gemäß Art. 320 der Verordnung (EU) Nr. 575/2013;
-- 9. die Beachtung des 2. und 3. Hauptstücks WAG 2007;
+- 9. die Beachtung des 3. und 4. Abschnittes des 1. Hauptstücks BörseG 2018, des 2. Hauptstücks WAG 2018, der Titel II, III und IV der Verordnung (EU) Nr. 600/2014 und des Abschnittes 3 des Kapitels II sowie des Kapitels III der delegierten Verordnung (EU) 2017/565;
 - 10. die Beachtung der Anforderungen gemäß Art. 49 Abs. 3 lit. a sublit. v der Verordnung (EU) Nr. 575/2013 bei institutsbezogenen Sicherungssystemen, die Art. 49 Abs. 3 der Verordnung (EU) Nr. 575/2013 anwenden;
 - 11. die Zulässigkeit und Richtigkeit von Nettingvereinbarungen sowie die Erfüllung der Voraussetzungen gemäß Art. 296 Abs. 3 der Verordnung (EU) Nr. 575/2013;
 - 11a. die Qualität der Zahlungsverpflichtungen gemäß § 7 Abs. 1 Z 13 ESAEG;
@@ -1556,7 +1574,7 @@ erkennen lassen, hat er begründete Zweifel an der Richtigkeit von Unterlagen od
 zumindest mit einer negativen Zusicherung zu verbinden. Zu Abs. 4 Z 13 und 14 hat der Bankprüfer wesentliche Wahrnehmungen zu berichten, die er im Rahmen seiner Tätigkeit festgestellt hat, auch wenn diese zu keiner Berichtspflicht nach Abs. 3 führen. Diese Anlage ist mit dem Prüfungsbericht über den Jahresabschluss den Geschäftsleitern und den nach Gesetz oder Satzung bestehenden Aufsichtsorganen der Kreditinstitute so zeitgerecht zu übermitteln, dass die Vorlagefrist des § 44 Abs. 1 eingehalten werden kann. Die FMA hat Form und Gliederung dieser Anlage sowie der in Abs. 7 genannten Anlage durch Verordnung festzusetzen.
 (6) Die Angaben gemäß § 44 Abs. 4 sind auch von Zweigstellen von Kreditinstituten gemäß § 9 Abs. 1 und Finanzinstituten gemäß § 11 Abs. 1 und § 13 Abs. 1, die Tätigkeiten gemäß § 1 Abs. 1 Z 2 bis 8, 11 und 15 bis 17 in Österreich erbringen, prüfen zu lassen. Die Prüfung hat zu umfassen:
 - 1. Die Richtigkeit und Übereinstimmung mit dem Jahresabschluss (§ 44 Abs. 3);
-- 2. die Beachtung der in den §§ 9 Abs. 7, 11 Abs. 5 sowie 13 Abs. 4 genannten Vorschriften und die Beachtung der §§ 36, 38 bis 59, 61 bis 66 und 69 bis 71 WAG 2007.
+- 2. die Beachtung der in den §§ 9 Abs. 7, 11 Abs. 5 sowie 13 Abs. 4 genannten Vorschriften und die Beachtung der §§ 47 bis 67, 69 und 70 WAG 2018 sowie Art. 14 bis 26 der Verordnung (EU) Nr. 600/2014.
 (Anm.: Abs. 6a aufgehoben durch BGBl. I Nr. 60/2007)
 (7) Das Ergebnis der Prüfung gemäß Abs. 6 ist in einer Anlage zum Prüfungsbericht gemäß § 44 Abs. 4 darzustellen. Der Prüfungsbericht ist einschließlich der Anlage den Geschäftsleitern der Zweigstellen von Kreditinstituten und Finanzinstituten aus Mitgliedstaaten in Österreich so zeitgerecht zu übermitteln, dass die Vorlagefristen des § 44 Abs. 3 bis 5 eingehalten werden können.
 (8) Anzeigen des Bankprüfers gemäß Art. 7 Unterabsatz 2 der Verordnung (EU) Nr. 537/2014 sind an die FMA zu richten und den Geschäftsleitern sowie dem Aufsichtsrat oder dem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan des geprüften Unternehmens unverzüglich zur Kenntnis zu bringen und haben die dem Bankprüfer bekannten Tatsachen für die in Art. 7 Unterabsatz 1 genannten Unregelmäßigkeiten darzustellen.
@@ -1567,7 +1585,7 @@ zumindest mit einer negativen Zusicherung zu verbinden. Zu Abs. 4 Z 13 und 14 ha
 § 63a. (1) Der Aufsichtsrat oder das sonst nach Gesetz oder Satzung zuständige Aufsichtsorgan eines Kreditinstituts kann Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften mit der Durchführung von Prüfungen der Gesetzmäßigkeit und Ordnungsmäßigkeit des gesamten Unternehmens beauftragen oder zu diesem Zweck gesetzlich zuständige Prüfungseinrichtungen um die Bestellung eines Prüfers ersuchen. Sie sind mit einem entsprechenden Prüfungsauftrag zu versehen. Auf die im Auftrag des Aufsichtsorgans tätigen Prüfer ist § 61 Abs. 2 anzuwenden. Der im Auftrag des Aufsichtsorgans tätige Prüfer hat hierüber gemäß Abs. 3 an den Vorsitzenden des Aufsichtsorgans zu berichten. Der Prüfer hat den Vorsitzenden des Aufsichtsorgans unverzüglich zu verständigen, wenn hierbei gravierende Mängel in Bezug auf die Ordnungsmäßigkeit oder Gesetzmäßigkeit des Unternehmens festgestellt werden. Im Übrigen unterliegen die vom Aufsichtsorgan bestellten Prüfer der Verpflichtung zur Wahrung des Bankgeheimnisses gemäß § 38.
 (2) Die Kreditinstitute sind verpflichtet, den vom Aufsichtsorgan bestellten Prüfern Prüfungshandlungen gemäß § 71 Abs. 2 und Abs. 3 Z 1 bis 3 zu ermöglichen.
 (3) Der gemäß § 61 bestellte Bankprüfer ist bei der Wahrnehmung seiner Aufgaben auch außerhalb von Prüfungsaufträgen des Aufsichtsorgans zur Verständigung von dessen Vorsitzenden verpflichtet, wenn eine Berichterstattung an die Geschäftsleiter wegen der Art und Umstände der festgestellten Ordnungswidrigkeiten den Zweck der Beseitigung der Mängel nicht erreichen würde und diese schwerwiegend sind.
-(4) In Kreditinstituten jedweder Rechtsform, deren Bilanzsumme eine Milliarde Euro übersteigt oder die übertragbare Wertpapiere ausgegeben haben, die zum Handel an einem geregelten Markt gemäß § 1 Abs. 2 Börsegesetz 1989 zugelassen sind, ist vom Aufsichtsrat oder dem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan des Kreditinstitutes ein Prüfungsausschuss zu bestellen, der sich aus mindestens drei Mitgliedern des Aufsichtsorgans zusammensetzt. Der Prüfungsausschuss hat zumindest zwei Sitzungen im Geschäftsjahr abzuhalten. Der Bankprüfer ist den Sitzungen des Prüfungsausschusses jedenfalls zuzuziehen und hat zumindest einmal jährlich über die wichtigsten bei der Abschlussprüfung gewonnenen Erkenntnisse schriftlich zu berichten und diesen Bericht auf Verlangen eines Mitglieds mündlich zu erläutern. Dem Prüfungsausschuss muss eine Person angehören, die über besondere Kenntnisse und praktische Erfahrung im bankbetrieblichen Finanz- und Rechnungswesen und in der Berichterstattung in für das betreffende Kreditinstitut angemessener Weise verfügt (Finanzexperte). Weiters hat der Abschlussprüfer spätestens mit dem Bestätigungsvermerk einen zusätzlichen Bericht an den Prüfungsausschuss nach Art. 11 der Verordnung (EU) Nr. 537/2014 zu erstatten. Die Mitglieder des Prüfungsausschusses, insbesondere der Vorsitzende des Prüfungsausschusses und der Finanzexperte, müssen mehrheitlich unabhängig und unbefangen sein. Sie dürfen in den letzten drei Jahren nicht Geschäftsleiter, leitender Angestellter (§ 80 Aktiengesetz) oder Bankprüfer der Gesellschaft gewesen sein oder den Bestätigungsvermerk unterfertigt haben. Die Ausschussmitglieder müssen in ihrer Gesamtheit mit dem Sektor, in dem das geprüfte Unternehmen tätig ist, vertraut sein. Zu den Aufgaben des Prüfungsausschusses gehören:
+(4) In Kreditinstituten jedweder Rechtsform, deren Bilanzsumme eine Milliarde Euro übersteigt oder die übertragbare Wertpapiere ausgegeben haben, die zum Handel an einem geregelten Markt gemäß § 1 Z 2 BörseG 2018(Anm. 1) zugelassen sind, ist vom Aufsichtsrat oder dem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan des Kreditinstitutes ein Prüfungsausschuss zu bestellen, der sich aus mindestens drei Mitgliedern des Aufsichtsorgans zusammensetzt. Bei Kreditinstituten mit einer Bilanzsumme von über 5 Milliarden Euro hat der Prüfungsausschuss zumindest zwei Sitzungen im Geschäftsjahr, ansonsten zumindest eine Sitzung im Geschäftsjahr abzuhalten. Der Bankprüfer ist den Sitzungen des Prüfungsausschusses jedenfalls zuzuziehen und hat zumindest einmal jährlich über die wichtigsten bei der Abschlussprüfung gewonnenen Erkenntnisse schriftlich zu berichten und diesen Bericht auf Verlangen eines Mitglieds mündlich zu erläutern. Dem Prüfungsausschuss muss eine Person angehören, die über besondere Kenntnisse und praktische Erfahrung im bankbetrieblichen Finanz- und Rechnungswesen und in der Berichterstattung in für das betreffende Kreditinstitut angemessener Weise verfügt (Finanzexperte). Weiters hat der Abschlussprüfer spätestens mit dem Bestätigungsvermerk einen zusätzlichen Bericht an den Prüfungsausschuss nach Art. 11 der Verordnung (EU) Nr. 537/2014 zu erstatten. Die Mitglieder des Prüfungsausschusses, insbesondere der Vorsitzende des Prüfungsausschusses und der Finanzexperte, müssen mehrheitlich unabhängig und unbefangen sein. Sie dürfen in den letzten drei Jahren nicht Geschäftsleiter, leitender Angestellter (§ 80 Aktiengesetz) oder Bankprüfer der Gesellschaft gewesen sein oder den Bestätigungsvermerk unterfertigt haben. Die Ausschussmitglieder müssen in ihrer Gesamtheit mit dem Sektor, in dem das geprüfte Unternehmen tätig ist, vertraut sein. Zu den Aufgaben des Prüfungsausschusses gehören:
 - 1. die Überwachung des Rechnungslegungsprozesses sowie die Erteilung von Empfehlungen oder Vorschlägen zur Gewährleistung seiner Zuverlässigkeit;
 - 2. die Überwachung der Wirksamkeit des internen Kontrollsystems, des internen Revisionssystems, und des Risikomanagementsystems der Gesellschaft;
 - 3. die Überwachung der Abschlussprüfung und der Konzernabschlussprüfung unter Einbeziehung von Erkenntnissen und Schlussfolgerungen in Berichten, die von der Abschlussprüferaufsichtsbehörde nach § 4 Abs. 2 Z 12 APAG veröffentlicht werden;
@@ -1577,6 +1595,8 @@ zumindest mit einer negativen Zusicherung zu verbinden. Zu Abs. 4 Z 13 und 14 ha
 - 7. gegebenenfalls die Prüfung des Konzernabschlusses und des Konzernlageberichts, des konsolidierten Corporate Governance-Berichts sowie die Erstattung des Berichts über die Prüfungsergebnisse an den Aufsichtsrat;
 - 8. die Durchführung des Verfahrens zur Auswahl des Abschlussprüfers (Konzernabschlussprüfers) unter Bedachtnahme auf die Angemessenheit des Honorars sowie die Empfehlung für die Bestellung des Abschlussprüfers (Konzernabschlussprüfers) an den Aufsichtsrat gemäß Art. 16 der Verordnung (EU) Nr. 537/2014.
 Z 4 und Z 8 finden keine Anwendung auf Institute, deren Bankprüfer gesetzlich zuständige Prüfungseinrichtungen sind.
+___________________
+(Anm. 1: Art. 9 Z 30 der Novelle BGBl. I Nr. 107/2017 lautet: „In § 63a Abs. 4 wird die Wortfolge „§ 1 Abs. 2 des Börsegesetzes 1989“ durch die Wortfolge „§ 1 Z 2 BörseG 2018“ ersetzt.“. Die zu ersetzende Wortfolge lautet richtig: „§ 1 Abs. 2 Börsegesetz 1989“.)
 
 ## § 63b
 <!-- {"label":"§ 63b","id":"NOR40181471","since":"2016-06-17","amended_by":"BGBl. I Nr. 43/2016"} -->
@@ -1694,7 +1714,7 @@ Z 4 und Z 8 finden keine Anwendung auf Institute, deren Bankprüfer gesetzlich z
 - 5. Repräsentanzen von Kreditinstituten mit Sitz in einem Mitgliedstaat oder einem Drittland nach Maßgabe des § 73, und gegebenenfalls
 - 6. Finanzholdinggesellschaften gemäß Art. 4 Abs. 1 Nummer 20 der Verordnung (EU) Nr. 575/2013 oder
 - 7. gemischte Finanzholdinggesellschaften gemäß § 2 Z 15 FKG
-zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen und an der Finanzmarktstabilität Bedacht zu nehmen.
+im Rahmen eines risikobasierten Aufsichtsansatzes zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen und an der Finanzmarktstabilität Bedacht zu nehmen.
 (2) Die FMA hat zu beaufsichtigen:
 - 1. Unter Berücksichtigung der Art, des Umfangs und der Komplexität der betriebenen Bankgeschäfte der Kreditinstitute und Kreditinstitutsgruppen die Angemessenheit des Kapitals und der Liquidität, welches zur quantitativen und qualitativen Absicherung aller wesentlichen bankgeschäftlichen und bankbetrieblichen Risiken zur Verfügung steht, sowie die Angemessenheit der Verfahren gemäß § 39 Abs. 1 und 2 und § 39a, insbesondere unter Berücksichtigung der in § 39 Abs. 2b angeführten Risiken;
 - 2. das systemische Risiko (§ 2 Z 41), die von einem Kreditinstitut für die Stabilität des Finanzsystems unter Berücksichtigung des systemischen Risikos oder gegebenenfalls der Empfehlung des Europäischen Ausschusses für Systemrisiken (ESRB) ausgeht;
@@ -1856,7 +1876,7 @@ zu berücksichtigen.
 verlangen.
 (4) Zur Durchführung der Prüfung sind den Prüfungsorganen vom Kreditinstitut geeignete Räumlichkeiten und Hilfsmittel zur Verfügung zu stellen. Sind Eintragungen oder Aufbewahrungen unter Verwendung von Datenträgern vorgenommen worden, so sind vom Kreditinstitut auf dessen Kosten innerhalb einer angemessenen Frist diejenigen Hilfsmittel zur Verfügung zu stellen, die notwendig sind, um die Unterlagen lesbar zu machen, und, soweit erforderlich, ohne Hilfsmittel lesbare dauerhafte Wiedergaben in der benötigten Anzahl beizubringen.
 (5) Die Prüfungsorgane haben bei Prüfungen gemäß § 70 Abs. 1 Z 3 darauf Bedacht zu nehmen, daß jede nicht unbedingt erforderliche Störung oder Behinderung des Betriebes vermieden wird.
-(6) Die in der Prüfung getroffenen Feststellungen sind schriftlich festzuhalten. Dem Kreditinstitut ist Gelegenheit zur Stellungnahme zu geben.
+(6) Die in der Prüfung getroffenen Feststellungen sind schriftlich festzuhalten (Prüfbericht) und dem Kreditinstitut zu übermitteln. Das Kreditinstitut hat dem Bankprüfer, dem Aufsichtsrat, dem Staatskommissär und dessen Stellvertreter sowie der Sicherungseinrichtung den Prüfbericht unverzüglich nach dessen Erhalt zu übermitteln. Dem Kreditinstitut ist von den Prüfungsorganen Gelegenheit zur Stellungnahme zum Prüfbericht zu geben. Sofern es aus Risikogesichtspunkten geboten ist, kann dies im behördlichen Verfahren durch die FMA erfolgen. Das Kreditinstitut hat unverzüglich einen Plan zur Adressierung der im Prüfbericht getroffenen Feststellungen einschließlich eines Zeitplans mit angemessenen Fristen zu erstellen und der FMA vorzulegen, wobei die Adressierung der im Prüfbericht getroffenen Feststellungen ohne unnötigen Aufschub zu erfolgen hat. Ebenso hat das Kreditinstitut dem Aufsichtsrat über den Inhalt des Plans zur Adressierung der getroffenen Feststellungen spätestens in der der Fertigstellung des Plans nächstfolgenden Sitzung des Aufsichtsrates zu berichten. Die FMA hat nach Vorlage des Plans dessen Inhalt im Hinblick auf seine grundsätzliche Eignung zur Adressierung der Feststellungen zu würdigen und das Kreditinstitut in angemessener Frist über das unverbindliche Ergebnis dieser Würdigung zu informieren. Das Kreditinstitut hat den Plan zur Adressierung der im Prüfbericht getroffenen Feststellungen laufend zu aktualisieren und auf Anfrage der FMA unverzüglich über die Einhaltung des Plans zu berichten. Das Kreditinstitut hat die Erfüllung des Plans der FMA mitzuteilen. Das Kreditinstitut hat das Ergebnis eines von der FMA auf Grundlage der getroffenen Feststellungen eingeleiteten Verwaltungsverfahrens dem Bankprüfer, dem Aufsichtsrat, der Sicherungseinrichtung sowie dem Staatskommissär und dessen Stellvertreter mitzuteilen.
 (7) Prüfungen von Zweigstellen, Repräsentanzen und Unternehmen der Kreditinstitutsgruppe außerhalb von Mitgliedstaaten (§ 70 Abs. 1 Z 3) dürfen nur mit Zustimmung des betroffenen Staates vorgenommen werden. Bei Prüfungen im Rahmen der Zusammenarbeit mit Drittländern gemäß § 77 Abs. 5 Z 2 und 3 ist die Zustimmung der zuständigen Behörde des betreffenden Drittlandes ausreichend, wobei diese Zustimmung auch in Form von Abkommen über die Zusammenarbeit zwischen den Aufsichtsbehörden gemäß § 77a erteilt werden kann.
 (8) Die Bestimmungen der vorstehenden Abs. 1 bis 7 für die Durchführung der Prüfung von Kreditinstituten gelten in gleicher Weise für die Prüfung von Unternehmen der Kreditinstitutsgruppe.
 
@@ -1920,7 +1940,7 @@ Repräsentanzen von Kreditinstituten aus Drittländern haben darüber hinaus der
 <!-- {"label":"§ 73a","id":"NOR40198744","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
 
 **Elektronische Übermittlung**
-§ 73a. Die FMA kann nach Anhörung der Oesterreichischen Nationalbank durch Verordnung vorschreiben, dass die Anzeigen, Übermittlungen, Unterrichtungen, das Zur-Kenntnis-Bringen und das Vorlegen gemäß § 9 Abs. 5, § 10 Abs. 2, 5 und 6, § 11 Abs. 3 letzter Satz, § 13 Abs. 3, § 20 Abs. 3, § 28a Abs. 4, § 63 Abs. 1, § 70a Abs. 5, § 73 Abs. 1 Z 1 bis 18, Abs. 1a, Abs. 2, Abs. 3, Abs. 4, Abs. 4a und Abs. 5 dieses Bundesgesetzes, gemäß § 12 Abs. 1 und § 21 Abs. 1 des Bundesgesetzes über die Sanierung und Abwicklung von Banken – BaSAG, BGBl. I Nr. 98/2014, gemäß § 2 Abs. 2 der Mündelsicherheitsverordnung, BGBl. Nr. 650/1993 in der Fassung der Verordnung BGBl. II Nr. 219/2003 sowie gemäß Art. 143 Abs. 4, Art. 312 Abs. 1 und 3, Art. 363 Abs. 3, Art. 366 Abs. 5 und Art. 396 Abs. 1 der Verordnung (EU) Nr. 575/2013, ausschließlich in elektronischer Form zu erfolgen sowie bestimmten Gliederungen, technischen Mindestanforderungen und Übermittlungsmodalitäten zu entsprechen haben. Die FMA hat sich dabei an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren und dafür zu sorgen, dass die jederzeitige elektronische Verfügbarkeit der Daten für die FMA und die OeNB gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Weiters kann die FMA in dieser Verordnung Bankprüfern für Bescheinigungen und Berichte gemäß § 63 Abs. 1c und § 63 Abs. 3 eine fakultative Teilnahme an dem elektronischen System der Übermittlung gemäß dem ersten Satz ermöglichen. Die FMA hat geeignete Vorkehrungen dafür zu treffen, dass sich die Meldepflichtigen oder gegebenenfalls ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
+§ 73a. Die FMA kann nach Anhörung der Oesterreichischen Nationalbank durch Verordnung vorschreiben, dass die Anzeigen, Übermittlungen, Unterrichtungen, das Zur-Kenntnis-Bringen und das Vorlegen gemäß § 9 Abs. 5, § 10 Abs. 2, 5 und 6, § 11 Abs. 3 letzter Satz, § 13 Abs. 3, § 20 Abs. 3, § 25 Abs. 5, § 28a Abs. 4, § 63 Abs. 1, § 70a Abs. 5, § 73 Abs. 1 Z 1 bis 18, Abs. 1a, Abs. 2, Abs. 3, Abs. 4, Abs. 4a und Abs. 5 dieses Bundesgesetzes, gemäß § 12 Abs. 1 und § 21 Abs. 1 des Bundesgesetzes über die Sanierung und Abwicklung von Banken – BaSAG, BGBl. I Nr. 98/2014, gemäß § 2 Abs. 2 der Mündelsicherheitsverordnung, BGBl. Nr. 650/1993 in der Fassung der Verordnung BGBl. II Nr. 219/2003 sowie gemäß Art. 143 Abs. 4, Art. 312 Abs. 1 und 3, Art. 363 Abs. 3, Art. 366 Abs. 5 und Art. 396 Abs. 1 der Verordnung (EU) Nr. 575/2013, ausschließlich in elektronischer Form zu erfolgen sowie bestimmten Gliederungen, technischen Mindestanforderungen und Übermittlungsmodalitäten zu entsprechen haben. Die FMA hat sich dabei an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren und dafür zu sorgen, dass die jederzeitige elektronische Verfügbarkeit der Daten für die FMA und die OeNB gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Weiters kann die FMA in dieser Verordnung Bankprüfern für Bescheinigungen und Berichte gemäß § 63 Abs. 1c und § 63 Abs. 3 eine fakultative Teilnahme an dem elektronischen System der Übermittlung gemäß dem ersten Satz ermöglichen. Die FMA hat geeignete Vorkehrungen dafür zu treffen, dass sich die Meldepflichtigen oder gegebenenfalls ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40196833","since":"2017-08-01","amended_by":"BGBl. I Nr. 136/2017"} -->
@@ -2011,8 +2031,10 @@ Die Weiterleitung dieser Auskünfte kann auch über die Europäische Zentralbank
 (5) Der Staatskommissär oder im Falle von dessen Verhinderung dessen Stellvertreter haben gegen Beschlüsse der im Abs. 4 genannten Organe, durch die sie gesetzliche oder sonstige Vorschriften oder Bescheide des Bundesministers für Finanzen oder der FMA für verletzt erachten, unverzüglich Einspruch zu erheben und hievon der FMA zu berichten. Im Einspruch haben sie anzugeben, gegen welche Vorschriften nach ihrer Ansicht der Beschluss verstößt. Durch den Einspruch wird die Wirksamkeit des Beschlusses bis zur aufsichtsbehördlichen Entscheidung aufgeschoben. Das Kreditinstitut kann binnen einer Woche, gerechnet vom Zeitpunkt des Einspruches, die Entscheidung der FMA beantragen. Wird nicht binnen einer Woche nach Einlangen des Antrages entschieden, tritt der Einspruch außer Kraft. Wird der Einspruch bestätigt, so ist die Vollziehung des Beschlusses unzulässig.
 (6) Beschlüsse eines im Abs. 4 genannten Organs, die außerhalb einer Sitzung oder im Ausland gefasst werden, sind sogleich dem Staatskommissär und dessen Stellvertreter mitzuteilen. In einem solchen Fall können der Staatskommissär oder im Falle von dessen Verhinderung sein Stellvertreter Einspruch nur schriftlich binnen zwei Bankarbeitstagen nach Zustellung des Beschlusses erheben.
 (7) Dem Staatskommissär und dessen Stellvertreter steht das Recht zu, in die Schriftstücke und Datenträger des Kreditinstituts Einsicht zu nehmen, soweit es für die Erfüllung der im Abs. 5 genannten Aufgaben erforderlich ist. Unterlagen, die den Sitzungsteilnehmern der in Abs. 4 genannten Organe zur Verfügung stehen, sind ihnen spätestens zwei Bankarbeitstage vor der Sitzung zu übermitteln.
-(8) Der Staatskommissär und dessen Stellvertreter haben ihnen bekannt gewordene Tatsachen, auf Grund derer die Erfüllung der Verpflichtungen des Kreditinstituts gegenüber dessen Gläubigern und insbesondere die Sicherheit der ihm anvertrauten Vermögenswerte nicht mehr gewährleistet ist, unverzüglich der FMA mitzuteilen und jährlich einen schriftlichen Bericht über ihre Tätigkeit zu übermitteln.
+(8) Der Staatskommissär und dessen Stellvertreter haben ihnen bekannt gewordene Tatsachen, auf Grund derer die Erfüllung der Verpflichtungen des Kreditinstituts gegenüber dessen Gläubigern und insbesondere die Sicherheit der ihm anvertrauten Vermögenswerte nicht mehr gewährleistet ist, unverzüglich der FMA mitzuteilen. Der Staatskommissär und dessen Stellvertreter haben der FMA jeweils nach Ende eines jeden Quartals des Geschäftsjahres sowie einmal jährlich über das gesamte Geschäftsjahr einen schriftlichen Bericht über ihre Tätigkeit zu übermitteln.
 (9) Dem Staatskommissär und dessen Stellvertreter ist vom Bundesministerium für Finanzen eine Vergütung (Funktionsgebühr) zu leisten, die in einem angemessenen Verhältnis zu der mit der Aufsicht verbundenen Arbeit und zu den Aufwendungen hiefür steht. Jedem Kreditinstitut, bei dem ein Staatskommissär und dessen Stellvertreter bestellt sind, ist ein vom Bundesministerium für Finanzen zu bestimmender und an das Bundesministerium für Finanzen zu entrichtender jährlicher Pauschalbetrag (Aufsichtsgebühr) vorzuschreiben. Die Aufsichtsgebühr hat in einem angemessenen Verhältnis zu den mit der Aufsicht verbundenen Aufwendungen zu stehen.
+(10) Ist der Staatskommissär oder der Stellvertreter des Staatskommissärs durch Unfall (ausgenommen Dienstunfall) oder durch Krankheit an der Ausübung seiner Funktion verhindert, gebührt dem Staatskommissär oder dem Stellvertreter des Staatskommissärs ab einer Dauer der Verhinderung von 182 Kalendertagen die Funktionszulage in der Höhe von 50% des Ausmaßes, das dem Staatskommissär oder dem Stellvertreter des Staatskommissärs ohne diese Verhinderung gebührt hätte. Tritt innerhalb von sechs Monaten nach Wiederaufnahme der Funktion abermals eine Verhinderung durch Krankheit oder infolge desselben Unfalls ein, gilt sie als Fortsetzung der früheren Verhinderung. Die Verringerung der Funktionszulage wird mit dem Tag des Beginns der jeweiligen Verhinderung, frühestens aber mit dem auf den Ablauf der Frist von 182 Kalendertagen folgenden Tag, bis einschließlich zu dem Tag wirksam, der dem Tag des Wiederaufnahme der Funktion unmittelbar vorangeht. Ergeben sich daraus innerhalb desselben Kalendermonats Tage mit unterschiedlichen Ansprüchen auf Funktionszulage, ist für jeden Tag der Kürzung der verhältnismäßige Teil des Kürzungsbetrages für die Bemessung der Funktionszulage zu berücksichtigen. Für den Zeitraum, in dem die Kürzung der Funktionszulage des Staatskommissärs wirksam ist, ist dem Stellvertreter des Staatskommissärs eine Funktionszulage in der Höhe der ungekürzten Funktionszulage des Staatskommissärs zu leisten.
+(11) Während ihrer Funktionsperiode haben der Staatskommissär und dessen Stellvertreter die für die fachkundige Ausübung ihrer Aufsichtstätigkeit erforderlichen Fortbildungen nachweislich zu absolvieren.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40163740","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
@@ -2178,10 +2200,11 @@ Die Oesterreichische Nationalbank und die FMA sind bezüglich dieser Datenbank, 
 (4) Die Oesterreichische Nationalbank hat ihr übertragene Prüfungen gemäß § 70 Abs. 1 Z 3 und § 70a Abs. 2, Gutachten im Rahmen der Bankaufsicht und Analysen gemäß Abs. 4a in eigener Verantwortung und im eigenen Namen durchzuführen. Die FMA hat sich weitestmöglich auf die Prüfungen, Gutachten und Analysen der Oesterreichischen Nationalbank sowie die in die Datenbank nach Abs. 3 eingestellten Daten zu stützen und kann sich auf deren Richtigkeit und Vollständigkeit verlassen, es sei denn, sie hat begründete Zweifel an deren Richtigkeit oder Vollständigkeit. Die Oesterreichische Nationalbank hat die Ergebnisse der Prüfungen der FMA unverzüglich mitzuteilen; weiters hat sie Stellungnahmen des betroffenen Kreditinstitutes unverzüglich der FMA zu übermitteln. Die Prüfungsfeststellungen der Oesterreichischen Nationalbank gelten im Verfahren als Sachverständigengutachten; die Beauftragung der Oesterreichischen Nationalbank gemäß § 70 Abs. 1 Z 3 und § 70a Abs. 2 steht jedoch einer allenfalls erforderlichen ergänzenden Beweisaufnahme durch eigene Erhebungen der FMA oder durch Wirtschaftsprüfer und sonstige Sachverständige nicht entgegen. Die Oesterreichische Nationalbank ist ermächtigt, dem Bankprüfer des betreffenden Kreditinstituts die erforderlichen Auskünfte über das Ergebnis von ihr durchgeführter Prüfungen zu erteilen.
 (4a) Die FMA hat alle relevanten Informationen aus ihrer bankaufsichtlichen Tätigkeit in die gemeinsame Datenbank einzustellen. Relevante Informationen in diesem Sinn sind Daten gemäß § 77 Abs. 4, bankaufsichtliche Daten gemäß § 14 FKG, Berichte der Staatskommissäre, institutsbezogene Informationen aus ihrer Aufsichtstätigkeit nach dem FM-GwG, Ermittlungsergebnisse und sonstige institutsbezogene Wahrnehmungen, soweit sie den Zuständigkeitsbereich der FMA betreffen. Informationen, über die beide Institutionen verfügen, sind von der Oesterreichischen Nationalbank in die gemeinsame Datenbank einzustellen. Die Oesterreichische Nationalbank hat die Daten gemäß Abs. 3 und die sonstigen von ihr oder von der FMA eingestellten aufsichtlichen Informationen einer laufenden gesamthaften Auswertung für Zwecke der Bankaufsicht und zur Vorbereitung aufsichtsbehördlicher Ermittlungsverfahren zu unterziehen (Einzelbankanalyse). Alle Analyseergebnisse und relevanten Informationen sind der FMA von der Oesterreichischen Nationalbank zur Verfügung zu stellen und haben deutliche Aussagen dahingehend zu enthalten, ob eine wesentliche Veränderung der Risikolage vorliegt oder ob ein Verdacht auf Verletzung von bankaufsichtsrechtlichen Bestimmungen besteht. Das Vorliegen einer wesentlichen Veränderung der Risikolage oder eines Verdachts auf Verletzung von bankaufsichtsrechtlichen Bestimmungen ist der FMA unverzüglich mitzuteilen. Die Oesterreichische Nationalbank hat auf Ersuchen der FMA zusätzlich bestimmte Einzelbankanalysen zu erstellen und zu übermitteln sowie weitere Erläuterungen zu den Analyseergebnissen zu geben. Die Oesterreichische Nationalbank ist zur Auswertung der Einzelbankanalysedaten in einzel- und gesamtwirtschaftlicher Hinsicht insbesondere im Hinblick auf ihre Aufgaben im Rahmen der Finanzmarktstabilität berechtigt. Alle von ihr durchgeführten Einzelbankanalysen sind jedenfalls der FMA zur Verfügung zu stellen. Eine statistische Auswertung der Daten, die keine personenbezogenen Ergebnisse zum Ziel hat, durch die Oesterreichische Nationalbank ist zulässig.
 (4b) Die Oesterreichische Nationalbank hat
-- 1. eine Aufstellung der ihr im jeweiligen Geschäftsjahr aus Vor-Ort-Prüfungen und aus der Einzelbankanalyse erwachsenden direkten Kosten zu erstellen und vom Rechnungsprüfer gemäß § 37 NBG prüfen zu lassen;
-- 2. die geprüfte Aufstellung der FMA bis zum 30. April des jeweils folgenden Geschäftsjahres zu übermitteln;
-- 3. die geschätzten direkten Kosten aus Vor-Ort-Prüfungen und aus der Einzelbankanalyse für das jeweils folgende Geschäftsjahr der FMA bis zum 30. September jeden Jahres mitzuteilen;
-- 4. den Bundesminister für Finanzen und die FMA einmal jährlich über die Anzahl der mit Aufgaben der Vor-Ort-Prüfungen und Einzelbankanalysen im Jahresdurchschnitt beschäftigten Bediensteten zu informieren; diese Information kann auch im Wege einer Veröffentlichung erfolgen.
+- 1. eine Aufstellung der ihr im jeweiligen Geschäftsjahr aus ihren Aufgaben und Tätigkeiten nach diesem Bundesgesetz sowie der Verordnung (EU) Nr. 1024/2013 erwachsenden Kosten zu erstellen und vom Rechnungsprüfer gemäß § 37 NBG prüfen zu lassen;
+- 2. die geprüfte Aufstellung dem Bundesminister für Finanzen und der FMA bis zum 30. April des jeweils folgenden Geschäftsjahres zu übermitteln;
+- 3. die geprüfte Aufstellung nach der Übermittlung gemäß Z 2 auf ihrer Internetseite zu veröffentlichen;
+- 4. die geschätzten Kosten aus ihren Aufgaben und Tätigkeiten nach diesem Bundesgesetz sowie der Verordnung (EU) Nr. 1024/2013, sowie die geschätzte Anzahl der im Jahresdurchschnitt mit Aufgaben und Tätigkeiten nach diesem Bundesgesetz sowie der Verordnung (EU) Nr. 1024/2013 beschäftigten Bediensteten, jeweils für das folgende Geschäftsjahr dem Bundesminister für Finanzen und der FMA bis zum 30. September jeden Jahres mitzuteilen;
+- 5. den Bundesminister für Finanzen und die FMA einmal jährlich über die Anzahl der mit Aufgaben und Tätigkeiten nach diesem Bundesgesetz sowie der Verordnung (EU) Nr. 1024/2013 im Jahresdurchschnitt beschäftigten Bediensteten zu informieren; diese Information kann auch im Wege einer Veröffentlichung erfolgen.
 (5) (Verfassungsbestimmung) Bei Durchführung von Prüfungen gemäß § 70 Abs. 1c und der Zahlungssystemaufsicht nach § 44a NBG ist die Oesterreichische Nationalbank an keine Weisungen gebunden.
 (6) Die Oesterreichische Nationalbank hat der FMA auf deren Verlangen gutachtliche Äußerungen über die Zulässigkeit und Richtigkeit von Netting-Vereinbarungen zu erstatten. Die Oesterreichische Nationalbank ist berechtigt, hierüber erforderliche Informationen und Unterlagen von den zuständigen Behörden im Ausland einzuholen. Bestehen für die FMA auf Grund der gutachtlichen Äußerungen sowie der eingeholten Informationen oder anderer Umstände Zweifel an der Rechtswirksamkeit der Netting-Vereinbarung, so hat sie dies dem Kreditinstitut mitzuteilen. Das Kreditinstitut hat eine Abschrift dieser Mitteilung dem Kontrahenten zur Verfügung zu stellen.
 (7) Ein auf bundesgesetzlicher Regelung beruhender Ersatzanspruch aus Handlungen der Oesterreichischen Nationalbank, ihrer Bediensteten oder ihrer Organe, die im Rahmen der Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, tätig werden, ist in folgenden Fällen ausgeschlossen:
@@ -2196,7 +2219,7 @@ Die Oesterreichische Nationalbank und die FMA sind bezüglich dieser Datenbank, 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40198747","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
 
-§ 80. (1) Die FMA hat dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank Beobachtungen grundsätzlicher Art oder besonderer Bedeutung auf dem Gebiete des Bankwesens mitzuteilen. Darüber hinaus hat sie der Oesterreichischen Nationalbank jene Bescheide zu übermitteln, deren Kenntnis zur Erfüllung der gesetzlichen Aufgaben der Oesterreichischen Nationalbank erforderlich ist.
+§ 80. (Anm.: Abs. 1 aufgehoben durch Art. 1 Z 19, BGBl. I Nr. 149/2017)
 (2) Vor der Erlassung von Verordnungen der FMA und des Bundesministers für Finanzen auf Grund dieses Bundesgesetzes ist die Oesterreichische Nationalbank anzuhören.
 
 ## § 81
@@ -2458,8 +2481,8 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 ## § 98
 <!-- {"label":"§ 98","id":"NOR40198749","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
 
-§ 98. (1) Wer Bankgeschäfte gemäß Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 ohne die erforderliche Berechtigung betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
-(1a) Wer andere als die in Abs. 1 angeführten Bankgeschäfte ohne die erforderliche Berechtigung betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 100 000 Euro zu bestrafen.
+§ 98. (1) Wer Bankgeschäfte gemäß Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 ohne die erforderliche Berechtigung betreibt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
+(1a) Wer andere als die in Abs. 1 angeführten Bankgeschäfte ohne die erforderliche Berechtigung betreibt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 100 000 Euro zu bestrafen.
 (2) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstituts oder, bei einem Kreditinstitute-Verbund im Falle der Z 1, 2, 4b, 7, 7a, 8 und 11 als Verantwortlicher (§ 9 VStG) der Zentralorganisation
 - 1. die schriftliche Anzeige nach § 10 Abs. 5 über Änderungen der Bedingungen der Angaben nach § 10 Abs. 2 Z 2 bis 4 und Abs. 4 Z 2 bis 6 an die FMA unterlässt;
 - 2. die Anzeige der Tätigkeiten nach den Nummern 1 bis 15 des Anhangs I zur Richtlinie 2013/36/EU gemäß § 10 Abs. 6 an die FMA unterlässt;
@@ -2475,30 +2498,31 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (Anm.: Z 9 aufgehoben durch BGBl. I Nr. 184/2013)
 (Anm.: Z 10 aufgehoben durch BGBl. I Nr. 117/2015)
 - 11. die in § 73 Abs. 4 und 4a oder die gemäß einer Verordnung der FMA gemäß § 21a vorgesehenen Anzeigepflichten oder die in § 44 Abs. 1 bis 6 vorgesehenen Vorlage- und Übermittlungspflichten verletzt;
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
+begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
 (3) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes
 - 1. den für eine Spareinlage geltenden Jahreszinssatz nicht gemäß § 32 Abs. 6 in der Sparurkunde an auffälliger Stelle ersichtlich macht;
 - 2. Änderungen des Jahreszinssatzes nicht unter Angabe des Tages, von dem an sie gelten, gemäß § 32 Abs. 6 bei der nächsten Vorlage der Sparurkunde in dieser vermerkt;
 - 3. die unverzügliche schriftliche Anzeige gemäß § 73 Abs. 3 unterlässt;
-(Anm.: Z 4 bis 7 aufgehoben durch BGBl. I Nr. 28/2010)
+- 4. die schriftliche Anzeige gemäß § 25 Abs. 5 unterlässt;
+(Anm.: Z 5 bis 7 aufgehoben durch BGBl. I Nr. 28/2010)
 - 8. Verbrauchergirokontoverträge abschließt, die nicht die gemäß § 34 Abs. 2 erforderlichen Angaben enthalten;
 - 9. die vierteljährliche Bekanntgabe des Kontostandes gemäß § 34 Abs. 3 unterläßt;
 - 10. die in § 35 Abs. 1 und § 103 Z 32 geforderten Angaben im Kassensaal nicht aushängt oder die Information der Einleger unterläßt;
 (Anm.: Z 11 aufgehoben durch BGBl. I Nr. 28/2010)
 - 11a. der Preisauszeichnungspflicht gemäß § 35 Abs. 3 nicht oder nicht vollständig entspricht;
 - 12. die Sorgfaltspflichten des § 36 verletzt,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
-(4) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes, wenn auch nur fahrlässig, dem Verbot der Verfügung über Konten gemäß § 78 Abs. 7 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 100 000 Euro zu bestrafen.
+begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
+(4) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes, wenn auch nur fahrlässig, dem Verbot der Verfügung über Konten gemäß § 78 Abs. 7 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der FMA mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 100 000 Euro zu bestrafen.
 (5) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes
 - 1. zulässt, dass das Kreditinstitut wiederholt oder kontinuierlich nicht über liquide Aktiva gemäß Art. 412 der Verordnung (EU) Nr. 575/2013 verfügt;
 - 2. Forderungen eingeht, die über die in Art. 395 der Verordnung (EU) Nr. 575/2013 festgelegten Obergrenzen hinausgehen;
 - 3. entgegen den Vorschriften des § 24 Zahlungen an Inhaber von Instrumenten leistet, die Teil der Eigenmittel des Kreditinstitutes sind, oder wenn solche Zahlungen gemäß den Art. 28, 52 oder 63 der Verordnung (EU) Nr. 575/2013 an Inhaber von Eigenmittelinstrumenten nicht zulässig sind;
 - 4. die Pflichten des § 39 oder einer aufgrund § 39 Abs. 4 erlassenen Verordnung der FMA verletzt;
 - 5. die Konzessionserteilung nach § 4 Abs. 1 durch unrichtige Angaben oder durch täuschende Handlungen herbeigeführt oder anderweitig erschlichen hat,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
+begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
 (5a) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes
 - 1. die schriftliche Anzeige eines jeden Erwerbes und jeder Abtretung gemäß § 20 Abs. 1 und 2 gemäß § 20 Abs. 3 an die FMA unterlässt;
-- 2. die schriftliche Anzeige der Identität der Aktionäre oder sonstiger Gesellschafter, die qualifizierte Beteiligungen halten, sowie den Betrag, wie er sich insbesondere aus den anlässlich der jährlichen Hauptversammlung der Aktionäre oder sonstigen Gesellschafter oder auf Grund der §§ 91 bis 94 Börsegesetz 1989 erhaltenen Informationen ergibt, gemäß § 20 Abs. 3 an die FMA unterlässt;
+- 2. die schriftliche Anzeige der Identität der Aktionäre oder sonstiger Gesellschafter, die qualifizierte Beteiligungen halten, sowie den Betrag, wie er sich insbesondere aus den anlässlich der jährlichen Hauptversammlung der Aktionäre oder sonstigen Gesellschafter oder auf Grund der §§ 130 bis 136, 138 und 139 Börsegesetz 2018 erhaltenen Informationen ergibt, gemäß § 20 Abs. 3 an die FMA unterlässt;
 (Anm.: Z 3 aufgehoben durch Art. 4 Z 52, BGBl. I Nr. 118/2016)
 - 4. die Meldungen über die Erfüllung der Eigenmittelanforderungen nach Art. 92 der Verordnung (EU) Nr. 575/2013 an die FMA gemäß Art. 99 Abs. 1 der Verordnung (EU) Nr. 575/2013 unterlässt, unvollständig oder unrichtig durchführt;
 - 5. die gemäß Art. 101 der Verordnung (EU) Nr. 575/2013 festgelegten Daten zu Verlusten aus Immobiliensicherheiten nicht oder unvollständig oder unrichtig an die FMA übermittelt;
@@ -2521,7 +2545,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 9. die Sorgfaltspflichten des § 36 verletzt;
 - 10. die Pflichten des § 39 verletzt;
 - 11. die Bestimmungen über den Deckungsstock gemäß § 216 ABGB (§§ 66 bis 68) verletzt;
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1, 2 und 11 mit Geldstrafe bis zu 60 000 Euro, hinsichtlich der Z 3 bis 9 mit Geldstrafe bis zu 10 000 Euro und hinsichtlich der Z 10 mit Geldstrafe bis zu 5 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
+begeht eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1, 2 und 11 mit Geldstrafe bis zu 60 000 Euro, hinsichtlich der Z 3 bis 9 mit Geldstrafe bis zu 10 000 Euro und hinsichtlich der Z 10 mit Geldstrafe bis zu 5 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
 (5c) Wer als Verantwortlicher (§ 9 VStG) einer Zweigstelle eines Finanzinstituts gemäß § 11 oder § 13
 - 1. die in §§ 74, 74a und 75 vorgesehenen Meldungen der FMA oder der Oesterreichischen Nationalbank wiederholt nicht innerhalb der vorgesehenen Fristen oder wiederholt nicht den gesetzlichen oder durch Verordnung festgelegten Formvorschriften entsprechend oder wiederholt unrichtig oder wiederholt unvollständig vorlegt;
 - 2. die in § 44 Abs. 3 bis 6 vorgesehenen Vorlage- und Übermittlungspflichten verletzt;
@@ -2531,7 +2555,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 6. der Preisauszeichnungspflicht gemäß § 35 Abs. 3 nicht oder nicht vollständig entspricht;
 - 7. die Sorgfaltspflichten des § 36 verletzt;
 - 8. die Pflichten des § 39 verletzt;
-begeht, soweit die genannten Bestimmungen gemäß § 11 Abs. 5 oder § 13 Abs. 4 vom Finanzinstitut für die von ihm erbrachten Tätigkeiten einzuhalten sind und sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1 und 2 mit Geldstrafe bis zu 60 000 Euro, hinsichtlich der Z 3 bis 7 mit Geldstrafe bis zu 10 000 Euro und hinsichtlich der Z 8 mit Geldstrafe bis zu 5 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
+begeht, soweit die genannten Bestimmungen gemäß § 11 Abs. 5 oder § 13 Abs. 4 vom Finanzinstitut für die von ihm erbrachten Tätigkeiten einzuhalten sind und eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1 und 2 mit Geldstrafe bis zu 60 000 Euro, hinsichtlich der Z 3 bis 7 mit Geldstrafe bis zu 10 000 Euro und hinsichtlich der Z 8 mit Geldstrafe bis zu 5 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
 (6) Bei Verletzung einer Verpflichtung gemäß § 10 Abs. 5 über die Anzeige von Änderungen der Bedingungen der Angaben nach § 10 Abs. 2 Z 2 bis 4 und Abs. 4 Z 2, § 10 Abs. 6, § 20 Abs. 3, § 73 Abs. 1 Z 1 hinsichtlich Satzungsänderungen, § 73 Abs. 1 Z 4 und 7, § 73 Abs. 1 Z 11 und 14 sowie § 73 Abs. 2 hat die FMA von der Einleitung und Durchführung eines Verwaltungsstrafverfahrens abzusehen, wenn die nicht ordnungsgemäß erstattete Anzeige nachgeholt wurde, bevor die FMA oder die Oesterreichische Nationalbank Kenntnis von dieser Übertretung erlangt hat. Dies gilt auch für Verfahren nach § 99d Abs. 1 und 2.
 
 ## § 99
@@ -3038,6 +3062,11 @@ Haben die zuständigen Behörden eines Mitgliedstaats eine mit diesem Absatz ver
 § 103u. Nach Kundmachung des Bundesgesetzes BGBl. I Nr. 107/2017 gelten folgende Übergangsbestimmungen:
 Zu § 1 Abs. 1 Z 7a: Soweit – ohne Konzessionspflicht gemäß § 4 – der Handel auf eigene oder fremde Rechnung mit Finanzinstrumenten gemäß § 1 Abs. 1 Z 6 lit. e bis g und j Wertpapieraufsichtsgesetz 2007 – WAG 2007, BGBl. I Nr. 60/2007, vor dem Zeitpunkt des Inkrafttretens dieses nunmehrigen Bundesgesetzes durch Personen gemäß § 2 Abs. 1 Z 11 und 13 WAG 2007 durchgeführt wurde, gilt für solche Personen die Konzession zum Handel auf eigene oder fremde Rechnung mit Finanzinstrumenten gemäß § 1 Z 7 lit. e bis g und j WAG 2018, als zu diesem Zeitpunkt vorläufig erteilt, wenn sie bis zum 2.7.2018 einen vollständigen, bewilligungsfähigen Antrag auf Konzession zur Durchführung der von ihnen durchgeführten Geschäfte gestellt haben und die Konzession danach auch erteilt wird. Anträge gemäß § 4 sind ab Kundmachung des Bundesgesetzes BGBl. I Nr. 107/2017 zulässig.
 
+## § 103v
+<!-- {"label":"§ 103v","id":"NOR40198752","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
+
+§ 103v. Die Funktionsperiode von Staatskommissären und deren Stellvertretern, die zum Zeitpunkt der Kundmachung des Bundesgesetzes BGBl. I Nr. 149/2017 ohne Befristung in ihre Funktionen bei Kreditinstituten bestellt sind, endet mit Ablauf des 31. Dezember 2019; eine befristete Wiederbestellung der betroffenen Personen gemäß den Vorgaben des § 76 Abs. 1 ist zulässig.
+
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12052478","since":"1994-01-01"} -->
 
@@ -3337,103 +3366,20 @@ Malus- oder Rückforderungsübereinkommen können bis zur Höhe des Gesamtbetrag
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR40198753","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
 
-**Anlage 2**
-**zu Artikel I § 43, Teil 1**
-Gliederung der Bilanz
-Aktiva
-- 1. Kassenbestand, Guthaben bei Zentralnotenbanken und Postgiroämtern
-- 2. Schuldtitel öffentlicher Stellen und Wechsel, die zur Refinanzierung bei der Zentralnotenbank zugelassen sind:
-  - a) Schuldtitel öffentlicher Stellen und ähnliche Wertpapiere
-  - b) zur Refinanzierung bei Zentralnotenbanken zugelassene Wechsel
-- 3. Forderungen an Kreditinstitute:
-  - a) täglich fällig
-  - b) sonstige Forderungen
-- 4. Forderungen an Kunden
-- 5. Schuldverschreibungen und andere festverzinsliche Wertpapiere
-  - a) von öffentlichen Emittenten
-  - b) von anderen Emittenten
-darunter:
-eigene Schuldverschreibungen
-- 6. Aktien und andere nicht festverzinsliche Wertpapiere
-- 7. Beteiligungen
-darunter:
-an Kreditinstituten
-- 8. Anteile an verbundenen Unternehmen
-darunter:
-an Kreditinstituten
-- 9. Immaterielle Vermögensgegenstände des Anlagevermögens
-- 10. Sachanlagen
-darunter:
-Grundstücke und Bauten, die vom Kreditinstitut im Rahmen seiner eigenen Tätigkeit genutzt werden
-- 11. Anteile an einer herrschenden oder an einer mit Mehrheit beteiligten Gesellschaft
-darunter:
-Nennwert
-- 12. Sonstige Vermögensgegenstände
-- 13. Gezeichnetes Kapital, das eingefordert, aber noch nicht eingezahlt ist
-- 14. Rechnungsabgrenzungsposten
-- 15. Aktive latente Steuern
----------------------------------------------------------------------
-Summe der Aktiva
-=====================================================================
-Posten unter der Bilanz
-- 1. Auslandsaktiva
-Passiva
-- 1. Verbindlichkeiten gegenüber Kreditinstituten
-  - a) täglich fällig
-  - b) mit vereinbarter Laufzeit oder Kündigungsfrist
-- 2. Verbindlichkeiten gegenüber Kunden
-  - a) Spareinlagen
-darunter:
-    - aa) täglich fällig
-    - bb) mit vereinbarter Laufzeit oder Kündigungsfrist
-  - b) sonstige Verbindlichkeiten
-darunter:
-    - aa) täglich fällig
-    - bb) mit vereinbarter Laufzeit oder Kündigungsfrist
-- 3. Verbriefte Verbindlichkeiten
-  - a) begebene Schuldverschreibungen
-  - b) andere verbriefte Verbindlichkeiten
-- 4. Sonstige Verbindlichkeiten
-- 5. Rechnungsabgrenzungsposten
-- 6. Rückstellungen
-  - a) Rückstellungen für Abfertigungen
-  - b) Rückstellungen für Pensionen
-  - c) Steuerrückstellungen
-  - d) sonstige
-- 6a. Fonds für allgemeine Bankrisiken
-- 7. Ergänzungskapital gemäß Teil 2 Titel I Kapitel 4 der Verordnung (EU) Nr. 575/2013
-- 8. Zusätzliches Kernkapital gemäß Teil 2 Titel I Kapitel 3 der Verordnung (EU) Nr. 575/2013
-darunter:
-Pflichtwandelschuldverschreibungen gemäß § 26a BWG
-(Anm.: Z 8a aufgehoben durch Art. 4 Z 63, BGBl. I Nr. 118/2016)
-- 8b. Instrumente ohne Stimmrecht gemäß § 26a BWG
-- 9. Gezeichnetes Kapital
-- 10. Kapitalrücklagen
-  - a) gebundene
-  - b) nicht gebundene
-- 11. Gewinnrücklagen
-  - a) gesetzliche Rücklage
-  - b) satzungsmäßige Rücklagen
-  - c) andere Rücklagen
-- 12. Haftrücklage gemäß § 57 Abs. 5 BWG
-- 13. Bilanzgewinn/Bilanzverlust
-(Anm.: Z 14 aufgehoben durch Art. 4 Z 64, BGBl. I Nr. 118/2016)
----------------------------------------------------------------------
-Summe der Passiva
-=====================================================================
-Posten unter der Bilanz
-- 1. Eventualverbindlichkeiten
-darunter:
-  - a) Akzepte und Indossamentverbindlichkeiten aus weitergegebenen Wechseln
-  - b) Verbindlichkeiten aus Bürgschaften und Haftung aus der Bestellung von Sicherheiten
-- 2. Kreditrisiken
-darunter:
-Verbindlichkeiten aus Pensionsgeschäften
-- 3. Verbindlichkeiten aus Treuhandgeschäften
-- 4. Anrechenbare Eigenmittel gemäß Teil 2 der Verordnung (EU) Nr. 575/2013, darunter Ergänzungskapital gemäß Teil 2 Titel I Kapitel 4 der Verordnung (EU) Nr. 575/2013
-- 5. Eigenmittelanforderungen gemäß Art. 92 der Verordnung (EU) Nr. 575/2013 darunter: Eigenmittelanforderungen gemäß Art. 92 Abs. 1 lit. a bis c der Verordnung (EU) Nr. 575/2013
-- 6. Auslandspassiva
-(Anm.: Z 7 aufgehoben durch BGBl. I Nr. 184/2013)
+**Anlage zu § 25**
+**Auslagerungsbedingungen**
+- 1. Der Dienstleister hat über die Eignung, die Kapazität sowie alle gesetzlich vorgeschriebenen Zulassungen zu verfügen, um die ausgelagerten Aufgaben, Dienstleistungen oder Tätigkeiten zuverlässig und professionell auszuführen;
+- 2. der Dienstleister hat die ausgelagerten Dienstleistungen wirkungsvoll auszuführen, das Kreditinstitut hat zu diesem Zweck Methoden für die Bewertung seiner Leistungen festzulegen;
+- 3. der Dienstleister hat die Ausführung der ausgelagerten Aufgaben ordnungsgemäß zu überwachen und die mit der Auslagerung verbundenen Risiken angemessen zu steuern;
+- 4. falls Zweifel bestehen, dass der Dienstleister seine Aufgaben wirkungsvoll und unter Einhaltung aller geltenden Rechts- und Verwaltungsvorschriften ausführt, haben angemessene Schritte eingeleitet zu werden;
+- 5. das Kreditinstitut hat weiterhin mittels der hiefür notwendigen Fachkenntnisse die ausgelagerten Aufgaben wirkungsvoll zu überwachen und die mit der Auslagerung verbundenen Risiken zu steuern;
+- 6. der Dienstleister hat dem Kreditinstitut unverzüglich jede Entwicklung zur Kenntnis zu bringen, die seine Fähigkeit, die ausgelagerten Aufgaben wirkungsvoll und unter Einhaltung aller geltenden Rechts- und Verwaltungsvorschriften auszuführen, wesentlich beeinträchtigen könnte;
+- 7. das Kreditinstitut muss die Auslagerungsvereinbarung erforderlichenfalls kündigen können, ohne dass dies die Kontinuität und Qualität der für seine Kunden erbrachten Dienstleistungen beeinträchtigt;
+- 8. der Dienstleister hat in Bezug auf die ausgelagerten Tätigkeiten mit der FMA und der Oesterreichischen Nationalbank zusammenzuarbeiten;
+- 9. das Kreditinstitut, seine Bankprüfer, die FMA und die Oesterreichische Nationalbank müssen tatsächlich Zugang zu den mit den ausgelagerten Tätigkeiten zusammenhängenden Daten und zu den Geschäftsräumen des Dienstleisters haben. Die FMA und die Oesterreichische Nationalbank müssen von diesen Zugangsrechten Gebrauch machen können;
+- 10. der Dienstleister hat alle vertraulichen Informationen, die das Kreditinstitut und seine Kunden betreffen, zu schützen;
+- 11. das Kreditinstitut und der Dienstleister haben einen Notfallplan festzulegen und dessen kontinuierliche Einhaltung sicherzustellen, der bei einem Systemausfall die Speicherung der Daten gewährleistet und regelmäßige Tests der Backup Systeme vorsieht, sollte dies angesichts der ausgelagerten Funktion, Dienstleistung oder Tätigkeit erforderlich sein;
+- 12. bei Auslagerungen an einen Dienstleister mit Sitz im Drittland hat das Kreditinstitut die politischen, rechtlichen und wirtschaftlichen Entwicklungen im Drittland laufend zu überwachen und rechtzeitig sicherzustellen, dass allfällige negative Entwicklungen die Wahrnehmung der behördlichen Aufgaben der FMA nicht beeinträchtigen oder, sofern dies nicht möglich ist, der FMA diesen Umstand unverzüglich anzuzeigen und ohne schuldhafte Verzögerung die Auslagerung zu widerrufen.
 
 ## Anl. 6
 <!-- {"label":"Anl. 6","id":"NOR40178022","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
