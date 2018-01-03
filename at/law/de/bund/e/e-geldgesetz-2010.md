@@ -388,7 +388,7 @@ Stellt der Abschlussprüfer sonstige Mängel, nicht besorgniserregende Veränder
 § 28. Wer vertrauliche Tatsachen entgegen § 13 Abs. 2 offenbart oder verwertet, um sich oder einem anderen einen Vermögensvorteil zu verschaffen oder um einem anderen einen Nachteil zuzufügen, ist vom Gericht mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Der Täter ist nur mit Ermächtigung des in seinem Interesse an der Geheimhaltung Verletzten zu verfolgen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40189891","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 29","id":"NOR40195168","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 § 29. (1) Wer E-Geld gemäß § 1 Abs. 1 ohne die erforderliche Berechtigung ausgibt, begeht, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 100 000 Euro zu bestrafen.
 (2) Wer E-Geld entgegen § 17 über dem Nennwert des entgegengenommenen Geldbetrages ausgibt, begeht, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
@@ -417,13 +417,13 @@ begeht, eine Verwaltungsübertretung und ist von der FMA in Fällen nach Z 1 mit
 - 2. die Pflichten der §§ 18 bis 20 dieses Bundesgesetzes verletzt,
 begeht, eine Verwaltungsübertretung und ist von der FMA in den Fällen nach Z 1 mit Geldstrafe bis zu 60 000 Euro und in Fällen nach Z 2 mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
 (Anm.: Abs. 11 aufgehoben durch BGBl. I Nr. 118/2016)
-(13) Eine Verwaltungsübertretung nach den Abs. 1 bis 11 wird nur dann verwirklicht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
+(Anm.: Abs. 13 aufgehoben durch Art. 15 Z 1, BGBl. I Nr. 107/2017)
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40163765","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 30","id":"NOR40195169","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 § 30. (1) Für die Verhängung von Verwaltungsstrafen gemäß § 29 ist in erster Instanz die FMA zuständig.
-(2) Bei Verwaltungsübertretungen gemäß § 29 gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
+(Anm.: Abs. 2 aufgehoben durch Art. 15 Z 2, BGBl. I Nr. 107/2017)
 (3) Bei der Ermittlung in Verwaltungsstrafverfahren gemäß § 29 Abs. 1 bis 11 kommen der FMA alle Kompetenzen gemäß § 25 Abs. 2 zu.
 (4) Die FMA hat E-Geld-Inhaber, die eine Beschwerde gegen einen Verstoß eines E-Geld-Institutes gegen § 12 oder eines E-Geld-Emittenten gegen das 3. Hauptstück zur Anzeige bringen, auf die Möglichkeit einer Beschwerde bei der außergerichtlichen FIN-NET Schlichtungsstelle (§ 3 Z 9 ZaDiG) unter Angabe von deren Sitz und Adresse zu verweisen.
 
