@@ -544,19 +544,19 @@ mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bes
 unverzüglich bekannt zu geben.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40153741","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 44","id":"NOR40195790","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
 
-§ 44. (1) Wer als Verantwortlicher (§ 9 Verwaltungsstrafgesetz 1991 VStG, BGBl. Nr. 52) einer BV-Kasse seinen Meldepflichten gegenüber der FMA und der Oesterreichischen Nationalbank gemäß § 39 nicht nachkommt oder die in § 31 Abs. 1 Z 3a festgelegten Grenzen verletzt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
-(2) Bei Verwaltungsübertretungen nach dieser Bestimmung gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
+§ 44. (1) Wer als Verantwortlicher (§ 9 Verwaltungsstrafgesetz 1991 VStG, BGBl. Nr. 52) einer BV-Kasse seinen Meldepflichten gegenüber der FMA und der Oesterreichischen Nationalbank gemäß § 39 nicht nachkommt oder die in § 31 Abs. 1 Z 3a festgelegten Grenzen verletzt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
+(Anm.: Abs. 2 aufgehoben durch Art. 11 Z 4, BGBl. I Nr. 107/2017)
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40153742","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 45","id":"NOR40195791","since":"2018-01-03"} -->
 
-§ 45. (1) Wer den Bestimmungen der §§ 22 und 23 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA bei vorsätzlicher
+§ 45. (1) Wer den Bestimmungen der §§ 22 und 23 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der FMA bei vorsätzlicher
 Begehung mit einer Geldstrafe bis zu 60 000 Euro, bei fahrlässiger
 Begehung mit einer Geldstrafe bis zu 30 000 Euro zu bestrafen.
 (2) Dem Zuwiderhandelnden ist aufzutragen, seine gesetzwidrige Handlung unverzüglich einzustellen.
-(3) Bei Verwaltungsübertretungen nach dieser Bestimmung gilt anstelle der Verjährungsfrist des § 31 Abs. 1 VStG eine Verjährungsfrist von 18 Monaten.
+(Anm.: Abs. 3 aufgehoben durch Art. 11 Z 6, BGBl. I Nr. 107/2017)
 
 ## § 45a
 <!-- {"label":"§ 45a","id":"NOR40153744","since":"2014-01-01","amended_by":"BGBl. I Nr. 135/2013"} -->
