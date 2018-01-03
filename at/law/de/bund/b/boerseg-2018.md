@@ -224,6 +224,12 @@ die Begriffsbestimmung „Herkunftsmitgliedstaat“ gilt für Schuldtitel, die a
 - 2. Sie müssen die Tick-Größe für jedes Finanzinstrument in geeigneter Weise anpassen.
 (2) Bei der Festlegung der Mindestgröße ist insbesondere zu berücksichtigen, dass diese den Preisfindungsmechanismus und das Ziel eines angemessenen Order-Transaktions-Verhältnisses gemäß § 12 nicht beeinträchtigt.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR40195538","since":"2018-01-03"} -->
+
+**Synchronisierung von im Geschäftsverkehr verwendeten Uhren**
+§ 16. Das Börseunternehmen, alle Börsemitglieder und –besucher sind verpflichtet, die im Geschäftsverkehr verwendeten Uhren, die sie benutzen, um das Datum und die Uhrzeit von Ereignissen aufzuzeichnen, die gemeldet werden müssen, zu synchronisieren.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40195539","since":"2018-01-03"} -->
 
@@ -646,6 +652,28 @@ Das Börseunternehmen hat dabei den jeweiligen Emittenten und die FMA von der Zu
 **Prospekt für die Börsezulassung**
 § 46. Der Prospekt ist unbeschadet § 8b KMG gemäß den §§ 2 ff KMG zu erstellen und von der FMA gemäß § 8a KMG zu billigen. Ein gemäß § 7 Abs. 8a erster Satz KMG erstellter und von der FMA gebilligter Prospekt berechtigt nicht zur Börsezulassung.
 
+## § 47
+<!-- {"label":"§ 47","id":"NOR40198674","since":"2018-01-03"} -->
+
+**Ausnahmen von der Prospektpflicht**
+§ 47. (1) Die Prospektpflicht gemäß § 46 gilt nicht für
+(Anm.: Z 1 aufgehoben durch Art. 2 Z 1, BGBl. I Nr. 149/2017)
+- 2. Aktien, die im Austausch für bereits an demselben geregelten Markt zum Handel zugelassene Aktien derselben Gattung ausgegeben werden, sofern mit der Emission dieser Aktien keine Kapitalerhöhung des Emittenten verbunden ist;
+- 3. Wertpapiere, die anlässlich einer Übernahme im Wege eines Tauschangebots angeboten werden, sofern ein Dokument veröffentlicht wurde, dessen Angaben nach Ansicht der FMA denen des Prospekts gleichwertig sind;
+- 4. Wertpapiere, die anlässlich einer Verschmelzung oder Spaltung angeboten oder zugeteilt werden oder zugeteilt werden sollen, sofern ein Dokument veröffentlicht wurde, dessen Angaben nach Ansicht der FMA denen des Prospekts gleichwertig sind; hierbei sind die Anforderungen der Rechtsvorschriften der Europäischen Union zu beachten;
+- 5. Aktien, die den vorhandenen Aktieninhabern unentgeltlich angeboten oder zugeteilt werden bzw. zugeteilt werden sollen, sowie Dividenden in Form von Aktien derselben Gattung wie die Aktien, für die solche Dividenden ausgeschüttet werden, sofern es sich dabei um Aktien derselben Gattung handelt wie die Aktien, die bereits zum Handel an demselben geregelten Markt zugelassen sind, und sofern ein Dokument veröffentlicht wurde, das Informationen über die Anzahl und die Art der Aktien enthält und in dem die Gründe und Einzelheiten zu dem Angebot dargelegt werden;
+- 6. Wertpapiere, die derzeitigen oder ehemaligen Führungskräften oder Beschäftigten von ihrem Arbeitgeber oder von einem verbundenen Unternehmen angeboten oder zugeteilt werden bzw. zugeteilt werden sollen, sofern es sich dabei um Wertpapiere derselben Gattung handelt wie die Wertpapiere, die bereits zum Handel an demselben geregelten Markt zugelassen sind, und ein Dokument veröffentlicht wurde, das Informationen über die Anzahl und den Typ der Wertpapiere enthält und in dem die Gründe und Einzelheiten zu dem Angebot dargelegt werden;
+- 7. Aktien, die bei der Umwandlung oder beim Tausch von anderen Wertpapieren oder infolge der Ausübung von mit anderen Wertpapieren verbundenen Rechten ausgegeben werden, sofern es sich dabei um Aktien derselben Gattung handelt wie die Aktien, die bereits zum Handel an demselben geregelten Markt zugelassen sind;
+- 8. Wertpapiere, die bereits zum Handel an einem anderen geregelten Markt zugelassen sind, sofern sie folgende Bedingungen erfüllen:
+  - a) Diese Wertpapiere oder Wertpapiere derselben Gattung sind bereits länger als 18 Monate zum Handel an dem anderen geregelten Markt zugelassen;
+  - b) für Wertpapiere, die nach dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes erstmals zum Handel an einem geregelten Markt zugelassen wurden, ging die Zulassung zum Handel an dem anderen geregelten Markt mit der Billigung eines Prospekts einher, der dem Publikum gemäß den Bestimmungen des Art. 14 der Richtlinie 2001/34/EG zur Verfügung gestellt wurde;
+  - c) mit Ausnahme der unter lit. b geregelten Fälle: für Wertpapiere, die nach dem 30. Juni 1983 erstmalig zur Börsenotierung zugelassen wurden, wurden Prospekte entsprechend den Vorschriften der Richtlinie 80/390/EWG oder der Richtlinie 2001/34/EG gebilligt;
+  - d) die laufenden Pflichten betreffend den Handel an dem anderen geregelten Markt sind eingehalten worden;
+  - e) die Person, die die Zulassung eines Wertpapiers zum Handel an einem geregelten Markt nach dieser Ausnahmeregelung beantragt, hat ein zusammenfassendes Dokument erstellt, das in einer Sprache veröffentlicht wurde, die von der zuständigen Behörde des Mitgliedstaats anerkannt wird, in dem sich der geregelte Markt befindet, für den die Zulassung angestrebt wird;
+  - f) der Inhalt des zusammenfassenden Dokuments gemäß lit. e dem § 7 Abs. 2 KMG entspricht, dieses Dokument nach § 10 Abs. 3 KMG veröffentlicht und darin angegeben wird, wo der neueste Prospekt sowie Finanzinformationen, die vom Emittenten entsprechend den für ihn geltenden Publizitätsvorschriften offen gelegt werden, erhältlich sind.
+(2) Die Prospektpflicht gemäß § 46 gilt ferner nicht in den Fällen des § 3 Abs. 1 Z 1, 1a, 1b, 2 und 3 KMG.
+(3) Die FMA kann mittels Verordnung Mindestinhalte für die Dokumente gemäß Abs. 1 Z 3 bis 6 und 8 festlegen. Für Art der Veröffentlichung ist § 10 KMG anzuwenden.
+
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40195570","since":"2018-01-03"} -->
 
@@ -907,6 +935,12 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (7) Die FMA hat jede Erteilung einer Konzession oder Bewilligung zum Betrieb eines MTF oder OTF an eine Wertpapierfirma oder einen Marktbetreiber ESMA mitzuteilen.
 (8) Bei der Entscheidung von Rechtsstreitigkeiten aus Geschäften, die über ein MTF abgeschlossen werden, ist der Einwand, dass dem Anspruch ein als Spiel oder Wette zu beurteilendes Differenzgeschäft zugrunde liegt, unstatthaft.
 
+## § 76
+<!-- {"label":"§ 76","id":"NOR40195598","since":"2018-01-03"} -->
+
+**Synchronisierung von im Geschäftsverkehr verwendeten Uhren**
+§ 76. Die Betreiber eines MTF und OTF sowie deren Handelsteilnehmer sind verpflichtet, die im Geschäftsverkehr verwendeten Uhren, die sie benutzen, um das Datum und die Uhrzeit von Ereignissen aufzuzeichnen, die gemeldet werden müssen, zu synchronisieren.
+
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40195599","since":"2018-01-03"} -->
 
@@ -1010,6 +1044,115 @@ zu erkennen;
 **Systematische Internalisierung**
 **Meldepflicht systematischer Internalisierer**
 § 83. Kreditinstitute und im Rahmen der Dienstleistungsfreiheit gemäß § 17 oder über eine Zweigstelle gemäß § 19 im Inland tätige Wertpapierfirmen, die die Voraussetzungen eines systematischen Internalisierers im Sinne des § 1 Z 28 WAG 2018 erfüllen, haben diesen Umstand der FMA unverzüglich anzuzeigen. Die FMA hat die Information an die ESMA zu übermitteln.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR40195606","since":"2018-01-03"} -->
+
+**5. Abschnitt**
+**Datenbereitstellungsdienste**
+**1. Unterabschnitt**
+**Zulassungsverfahren für Datenbereitstellungsdienste**
+**Zulassungspflicht**
+§ 84. (1) Die Erbringung eines genehmigten Veröffentlichungssystems (APA), eines Bereitstellens konsolidierter Datenticker (CTP) oder eines genehmigten Meldemechanismus (ARM) bedarf als übliche berufliche oder gewerbliche Tätigkeit der vorherigen Zulassung durch die FMA, sofern Österreich Herkunftsmitgliedstaat des Datenbereitstellungdienstes ist.
+(2) Abweichend von Abs. 1 ist es Wertpapierfirmen oder Betreibern eines Handelsplatzes, gestattet, die Datenbereitstellungsdienstleistungen eines APA, eines CTP und eines ARM zu erbringen, sofern die FMA vorher festgestellt hat, dass sie den Bestimmungen für Datenbereitstellungdiensten gemäß diesem Bundesgesetz genügen. Derlei Dienstleistungen sind in ihrer Zulassung eingeschlossen.
+(3) Die FMA hat sämtliche Datenbereitstellungsdienste zu registrieren. Das entsprechende Register ist öffentlich zugänglich und hat Informationen über die Dienstleistungen zu enthalten, für die der Datenbereitstellungsdienst zugelassen ist. Es hat regelmäßig aktualisiert zu werden. Jede Zulassung ist von der FMA ESMA mitzuteilen. Hat die FMA eine Zulassung gemäß § 87 entzogen, so hat sie dies für einen Zeitraum von fünf Jahren im Verzeichnis (Register) zu veröffentlichen.
+(4) Die von Datenbereitstellungsdiensten erbrachten Dienstleistungen unterliegen der Beaufsichtigung durch die FMA. Die FMA hat die Datenbereitstellungsdienste regelmäßig auf die Einhaltung dieses Bundesgesetzes hin zu überprüfen. Die FMA hat zu überwachen, ob die Datenbereitstellungsdienste jederzeit die Voraussetzungen für die Erstzulassung nach diesem Bundesgesetz erfüllen.
+(5) Auf den Abschlussprüfer des Datenbereitstellungsdienstes ist § 93 WAG 2018 anzuwenden.
+
+## § 85
+<!-- {"label":"§ 85","id":"NOR40195607","since":"2018-01-03"} -->
+
+**Umfang der Zulassung**
+§ 85. (1) In der Zulassung sind die Datenbereitstellungsdienstleistungen zu nennen, die der Datenbereitstellungsdienst erbringen darf. Ein Datenbereitstellungsdienst, der seine Tätigkeit um zusätzliche Datenbereitstellungsdienstleistungen erweitern will, hat an die FMA einen Antrag auf Ausweitung seiner Zulassung zu stellen.
+(2) Die von der zuständigen Behörde eines anderen EU-Mitgliedstaates erteilte Zulassung ist in Österreich gültig und gestattet einem Datenbereitstellungsdienst, die Dienstleistungen, für die ihm eine Zulassung erteilt wurde, in Österreich zu erbringen.
+
+## § 86
+<!-- {"label":"§ 86","id":"NOR40195608","since":"2018-01-03"} -->
+
+**Verfahren für die Erteilung der Zulassung und die Ablehnung von Anträgen auf Zulassung**
+§ 86. (1) Die FMA erteilt eine Zulassung erst dann, wenn ihr hinreichend nachgewiesen wurde, dass der Antragsteller sämtliche Anforderungen dieses Bundesgesetzes erfüllt.
+(2) Der Datenbereitstellungsdienst hat an die FMA sämtliche Informationen zu übermitteln, einschließlich eines Geschäftsplans, aus dem unter anderem die Art der geplanten Dienstleistungen und der organisatorische Aufbau hervorgehen, die erforderlich sind, damit sich die FMA davon überzeugen kann, dass der Datenbereitstellungsdienst bei der Erstzulassung alle erforderlichen Vorkehrungen getroffen hat, um seinen Verpflichtungen gemäß diesem Bundesgesetz nachzukommen. Die zu übermittelnde Information umfassen auch das Gutachten eines Sachverständigen, wonach der Datenbereitstellungsdienst über alle technischen Vorkehrungen verfügt, um die diesbezüglichen Anforderungen dieses Bundesgesetzes und der delegierten Verordnung (EU) 2017/571 zur Ergänzung der Richtlinie 2014/65/EU durch technische Regulierungsstandards für die Zulassung, die organisatorischen Anforderungen und die Veröffentlichung von Geschäften für Datenbereitstellungsdienste, ABl. Nr. L 87 vom 31.03.2017 S. 126, zu erfüllen.
+(3) Dem Antragsteller ist binnen sechs Monaten nach Einreichung eines vollständigen Antrags mitzuteilen, ob eine Zulassung erteilt wird oder nicht.
+
+## § 87
+<!-- {"label":"§ 87","id":"NOR40195609","since":"2018-01-03"} -->
+
+**Entzug der Zulassung**
+§ 87. (1) Die FMA kann einem Datenbereitstellungsdienst die Zulassung entziehen, wenn dieser nicht binnen zwölf Monaten von der Zulassung Gebrauch macht oder in den sechs vorhergehenden Monaten keine Datenbereitstellungsdienstleistungen erbracht hat.
+(2) Die FMA hat einem Datenbereitstellungsdienst die Zulassung entziehen, wenn
+- 1. dieser ausdrücklich auf die Zulassung verzichtet,
+- 2. die Zulassung aufgrund falscher Angaben oder auf sonstige rechtswidrige Weise erhalten hat,
+- 3. die Voraussetzungen, auf denen die Zulassung beruhte, nicht mehr erfüllt,
+- 4. in schwerwiegender Weise systematisch gegen die Bestimmungen dieses Bundesgesetzes, der Richtlinie 2014/65/EU oder der Verordnung (EU) Nr. 600/2014 verstoßen hat.
+
+## § 88
+<!-- {"label":"§ 88","id":"NOR40195610","since":"2018-01-03"} -->
+
+**Anforderungen an das Leitungsorgan des Datenbereitstellungsdienstes**
+§ 88. (1) Sämtliche Mitglieder des Leitungsorgans eines Datenbereitstellungsdienstes haben zu jeder Zeit ausreichend gut beleumundet zu sein, ausreichende Kenntnisse, Fähigkeiten und Erfahrungen zu besitzen und der Wahrnehmung ihrer Aufgaben ausreichend Zeit zu widmen. Das Leitungsorgan hat kollektiv über die zum Verständnis der Tätigkeiten des Datenbereitstellungsdienstes notwendigen Kenntnisse, Fähigkeiten und Erfahrungen zu verfügen. Jedes Mitglied des Leitungsorgans hat aufrichtig, integer und unvoreingenommen zu handeln, um die Entscheidungen des höheren Managements erforderlichenfalls wirksam in Frage zu stellen und die Entscheidungsfindung, wenn nötig, wirksam zu kontrollieren und zu überwachen.
+(2) Beantragt ein Marktbetreiber die Zulassung für den Betrieb eines APA, eines CTP oder eines ARM und handelt es sich bei den Mitgliedern des Leitungsorgans des APA, des CTP oder des ARM um dieselben Personen wie die Mitglieder des Leitungsorgans des geregelten Marktes, so ist davon auszugehen, dass diese Personen die Anforderungen dieses Absatzes erfüllen.
+(3) Der Datenbereitstellungsdienst hat der FMA sämtliche Mitglieder seines Leitungsorgans und jede Veränderung in dessen Zusammensetzung sowie alle anderen Informationen mitzuteilen, die erforderlich sind, um zu beurteilen, ob das Unternehmen den in Abs. 1 genannten Anforderungen entspricht.
+(4) Das Leitungsorgan eines Datenbereitstellungsdienstes hat die Umsetzung der Unternehmensführungsregelungen, die die wirksame und umsichtige Führung der Organisation sicherstellen und unter anderem eine Aufgabentrennung in der Organisation und die Vorbeugung von Interessenkonflikten vorsehen, auf eine Weise festzulegen und zu überwachen, durch die die Integrität des Markts und die Interessen seiner Kunden gefördert werden.
+(5) Die FMA hat die Zulassung zu verweigern, wenn sie nicht davon überzeugt ist, dass die Person oder die Personen, die die Geschäfte des Datenbereitstellungsdienstes tatsächlich leiten, gut beleumundet sind, oder wenn objektive und nachweisbare Gründe für die Vermutung vorliegen, dass die vorgeschlagenen Veränderungen in der Geschäftsleitung des Dienstes dessen solide und umsichtige Führung sowie die angemessene Berücksichtigung der Kundeninteressen und der Marktintegrität gefährden könnten.
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR40195611","since":"2018-01-03"} -->
+
+**2. Unterabschnitt**
+**Organisatorische Anforderungen**
+**Bedingungen für genehmigte Veröffentlichungsdienste (APA)**
+§ 89. (1) Ein APA hat über angemessene Grundsätze und Vorkehrungen zu verfügen, um die nach den Artikeln 20 und 21 der Verordnung (EU) Nr. 600/2014 vorgeschriebenen Informationen zu angemessenen kaufmännischen Bedingungen und soweit wie technisch möglich auf Echtzeitbasis veröffentlichen zu können. Die Informationen haben 15 Minuten nach ihrer Veröffentlichung durch das APA kostenlos zur Verfügung gestellt zu werden. Das APA hat in der Lage zu sein, derartige Informationen effizient und kohärent in einer Weise zu verbreiten, die einen raschen diskriminierungsfreien Zugang zu den betreffenden Informationen in einem Format sicherstellt, das die Konsolidierung der Daten mit vergleichbaren Daten aus anderen Quellen gewährleistet.
+(2) Die durch ein APA nach Abs. 1 veröffentlichten Informationen haben zumindest die folgenden Punkte zu umfassen:
+- 1. Kennung des Finanzinstruments,
+- 2. Kurs, zu dem das Geschäft abgeschlossen wurde,
+- 3. Volumen des Geschäfts,
+- 4. Zeitpunkt des Geschäfts,
+- 5. Zeitpunkt, zu dem das Geschäft gemeldet wurde,
+- 6. Kurszusatz des Geschäfts,
+- 7. Code für den Handelsplatz, an dem das Geschäfts ausgeführt wurde, oder, wenn das Geschäft über einen systematischen Internalisierer ausgeführt wurde, den Code „SI“ oder andernfalls den Code „OTC“,
+- 8. sofern anwendbar, einen Hinweis, dass das Geschäft besonderen Bedingungen unterlag.
+(3) Das APA hat wirksame administrative Vorkehrungen zu treffen und beizubehalten, um Interessenkonflikte mit seinen Kunden zu vermeiden. Insbesondere hat ein APA, das auch Marktbetreiber oder Wertpapierfirma ist, alle erhobenen Informationen auf diskriminierungsfreie Weise zu behandeln und auf Dauer geeignete Vorkehrungen zu treffen, um unterschiedliche Unternehmensfunktionen voneinander zu trennen.
+(4) Das APA hat solide Sicherheitsmechanismen einzurichten, die darauf ausgelegt sind, die Sicherheit der Informationsübermittlungswege zu gewährleisten, das Risiko der Datenkorruption und des unberechtigten Zugriffs zu minimieren und ein Durchsickern noch nicht veröffentlichter Informationen zu verhindern. Das APA hat jederzeit über ausreichende Mittel und über Notfallsysteme zu verfügen, um seine Dienste jederzeit anbieten und aufrechterhalten zu können.
+(5) Das APA hat über Systeme zu verfügen, die effektiv imstande sind, Handelsauskünfte auf Vollständigkeit zu prüfen, Lücken und offensichtliche Fehler zu erkennen und bei derlei fehlerhaften Auskünften eine Neuübermittlung anzufordern.
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR40195612","since":"2018-01-03"} -->
+
+**Bedingungen für Anbieter konsolidierter Datenticker (CTP)**
+§ 90. (1) Ein CTP hat über angemessene Grundsätze und Vorkehrungen zu verfügen, um die gemäß den Artikeln 6 und 20 der Verordnung (EU) Nr. 600/2014 veröffentlichten Informationen zu erheben, sie zu einem kontinuierlichen elektronischen Datenstrom zu konsolidieren und die Informationen der Öffentlichkeit zu angemessenen kaufmännischen Bedingungen und soweit wie technisch möglich auf Echtzeitbasis zur Verfügung zu stellen. Diese Informationen haben zumindest folgende Einzelheiten zu umfassen:
+- 1. Kennung des Finanzinstruments,
+- 2. Kurs, zu dem das Geschäft abgeschlossen wurde,
+- 3. Volumen des Geschäfts,
+- 4. Zeitpunkt des Geschäfts,
+- 5. Zeitpunkt, zu dem das Geschäft gemeldet wurde,
+- 6. Kurszusatz des Geschäfts,
+- 7. Code für den Handelsplatz, an dem das Geschäfts ausgeführt wurde, oder, wenn das Geschäft über einen systematischen Internalisierer ausgeführt wurde, der Code „SI“ oder andernfalls der Code „OTC“,
+- 8. sofern anwendbar, die Tatsache, dass die Anlageentscheidung und Ausführung des Geschäfts durch die Wertpapierfirma auf einem Computeralgorithmus beruhte,
+- 9. sofern anwendbar, ein Hinweis, dass das Geschäft besonderen Bedingungen unterlag,
+- 10. Kennzeichnung bezüglich der Ausnahme, der das Geschäft unterlag, falls für die Pflicht zur Veröffentlichung der Informationen gemäß Artikel 3 Absatz 1 der Verordnung (EU) Nr. 600/2014 eine Ausnahme nach Artikel 4 Absatz 1 Buchstabe a oder b dieser Verordnung gewährt wurde.
+Die Informationen haben 15 Minuten nach ihrer Veröffentlichung durch den CTP kostenlos zur Verfügung gestellt zu werden. Der CTP hat in der Lage zu sein, derartige Informationen effizient und kohärent in einer Weise zu verbreiten, die einen raschen diskriminierungsfreien Zugang zu den betreffenden Informationen in einem Format sicherstellt, das für die Marktteilnehmer leicht zugänglich und nutzbar ist.
+(2) Ein CTP hat über angemessene Grundsätze und Vorkehrungen zu verfügen, um die gemäß den Artikeln 10 und 21 der Verordnung (EU) Nr. 600/2014 veröffentlichten Informationen zu erheben, sie zu einem kontinuierlichen elektronischen Datenstrom zu konsolidieren und die folgenden Informationen der Öffentlichkeit zu angemessenen kaufmännischen Bedingungen und soweit wie technisch möglich auf Echtzeitbasis zur Verfügung zu stellen, wobei zumindest folgende Einzelheiten zur Verfügung zu stellen sind:
+- 1. Kennung oder kennzeichnende Merkmale des Finanzinstruments,
+- 2. Kurs, zu dem das Geschäft abgeschlossen wurde,
+- 3. Volumen des Geschäfts,
+- 4. Zeitpunkt des Geschäfts,
+- 5. Zeitpunkt, zu dem das Geschäft gemeldet wurde,
+- 6. Kurszusatz des Geschäfts,
+- 7. Code für den Handelsplatz, an dem das Geschäfts ausgeführt wurde, oder, wenn das Geschäft über einen systematischen Internalisierer ausgeführt wurde, der Code „SI“ oder andernfalls der Code „OTC“,
+- 8. sofern anwendbar, ein Hinweis, dass das Geschäft besonderen Bedingungen unterlag.
+Die Informationen haben 15 Minuten nach ihrer Veröffentlichung durch den CTP kostenlos zur Verfügung gestellt zu werden. Der CTP hat in der Lage zu sein, derartige Informationen effizient und kohärent in einer Weise zu verbreiten, die einen raschen diskriminierungsfreien Zugang zu den betreffenden Informationen in allgemein anerkannten Formaten sicherstellt, die interoperabel und für die Marktteilnehmer leicht zugänglich und nutzbar sind.
+(3) Der CTP hat sicherzustellen, dass die bereitgestellten Daten von allen geregelten Märkten, MTF, OTF und APA und für die in der delegierten Verordnung (EU) 2017/571 festgelegten Finanzinstrumente konsolidiert werden.
+(4) Der CTP hat wirksame administrative Vorkehrungen zu treffen und beizubehalten, um Interessenkonflikte zu vermeiden. Insbesondere hat ein Marktbetreiber oder ein APA, der bzw. das auch einen konsolidierten Datenticker anbietet, alle erhobenen Informationen auf diskriminierungsfreie Weise zu behandeln und auf Dauer geeignete Vorkehrungen zu treffen, um unterschiedliche Unternehmensfunktionen voneinander zu trennen.
+(5) Der CTP hat solide Sicherheitsmechanismen einzurichten, die darauf ausgelegt sind, die Sicherheit der Informationsübermittlungswege zu gewährleisten und das Risiko der Datenkorruption und des unberechtigten Zugriffs zu minimieren. Der Herkunftsmitgliedstaat verpflichtet den CTP, jederzeit ausreichende Mittel vorzuhalten und Notfallsysteme einzurichten, um seine Dienste jederzeit anbieten und aufrechterhalten zu können.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR40195613","since":"2018-01-03"} -->
+
+**Bedingungen für genehmigte Meldemechanismen (ARM)**
+§ 91. (1) Ein ARM hat über angemessene Grundsätze und Vorkehrungen zu verfügen, um die nach Artikel 26 der Verordnung (EU) Nr. 600/2014 vorgeschriebenen Informationen so schnell wie möglich, spätestens jedoch bei Geschäftsschluss des auf den Geschäftsabschluss folgenden Arbeitstages zu melden. Diese Informationen haben gemäß den Anforderungen des Artikels 26 der Verordnung (EU) Nr. 600/2014 gemeldet zu werden.
+(2) Der ARM hat wirksame administrative Vorkehrungen zu treffen und beizubehalten, um Interessenkonflikte mit seinen Kunden zu verhindern. Insbesondere hat ein ARM, der auch Marktbetreiber oder Wertpapierfirma ist, alle erhobenen Informationen auf diskriminierungsfreie Weise zu behandeln und auf Dauer geeignete Vorkehrungen zu treffen, um unterschiedliche Unternehmensfunktionen voneinander zu trennen.
+(3) Der ARM hat solide Sicherheitsmechanismen einzurichten, die darauf ausgelegt sind, die Sicherheit und Authentifizierung der Informationsübermittlungswege zu gewährleisten, das Risiko der Datenkorruption und des unberechtigten Zugriffs zu minimieren und ein Durchsickern von Informationen zu verhindern, so dass die Vertraulichkeit der Daten jederzeit gewährleistet ist. Der ARM hat jederzeit ausreichende Ressourcen vorzuhalten und Notfallsysteme einzurichten, um seine Dienste jederzeit anbieten und aufrechterhalten zu können.
+(4) Der ARM hat Systeme einzurichten, die effektiv imstande sind, Geschäftsmeldungen auf Vollständigkeit zu prüfen, durch die Wertpapierfirma verschuldete Lücken und offensichtliche Fehler zu erkennen und — sofern solche Fehler oder Lücken auftreten — der Wertpapierfirma genaue Angaben hierzu zu übermitteln sowie bei derlei fehlerhaften Meldungen eine Neuübermittlung anzufordern. Der ARM hat ferner Systeme einzurichten, die den ARM in die Lage versetzen, selbst verschuldete Fehler oder Lücken zu erkennen, diese zu berichtigen und der zuständigen Behörde korrigierte und vollständige Meldungen der Geschäfte zu übermitteln oder gegebenenfalls erneut zu übermitteln.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40195614","since":"2018-01-03"} -->
@@ -1118,6 +1261,16 @@ es sei denn, die Meldung ist vorsätzlich unwahr abgegeben worden. Dem Arbeitgeb
 **Schutz von Bezeichnungen**
 § 99. (1) Das Wort „Börse“ oder eine entsprechende Wortverbindung im Zusammenhang mit Verkehrsgegenständen im Sinne des § 1 darf öffentlich nicht in einer solchen Weise verwendet werden, dass fälschlich der Eindruck erweckt wird, dass es sich um eine Börse im Sinne dieses Bundesgesetzes handelt.
 (2) Die Bezeichnung „Börsesensal“ darf nur von Personen geführt werden, die nach den Bestimmungen dieses Bundesgesetzes zum Börsesensal bestellt wurden.
+
+## § 100
+<!-- {"label":"§ 100","id":"NOR40195622","since":"2018-01-03"} -->
+
+**Strafzinsen**
+§ 100. (1) Die FMA hat den Börsemitgliedern folgende Zinsen vorzuschreiben:
+- 1. 1 vH des Fehlbetrags, der sich durch Unterschreitung der gemäß § 33 Z 4 im Rahmen des Handels- oder Abwicklungssystems zu stellenden Kaution ergibt, pro Tag, mindestens jedoch 70 Euro;
+- 2. 0,3 vH des Kurswertes jener Wertpapiere, die entgegen den Regeln für die Abwicklung von Börsegeschäften (§ 9 Abs. 3) nicht rechtzeitig in das Abwicklungssystem eingeliefert wurden, pro Tag mindestens jedoch 250 Euro; ab dem sechsten Tag der Nichteinlieferung erhöht sich dieser Hundertsatz auf 0,6 vH pro Tag.
+(2) Das Börseunternehmen und Abwicklungstellen gemäß § 9 Abs. 3 sind verpflichtet, der FMA die nach Abs. 1 maßgeblichen Sachverhalte unaufgefordert, vollständig und unverzüglich bekanntzugeben.
+(3) Die gemäß Abs. 1 vorzuschreibenden Zinsen fließen dem Bund zu.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR40195623","since":"2018-01-03"} -->
@@ -1336,6 +1489,16 @@ Liegen Gründe für eine anonyme Veröffentlichung gemäß Z 1 bis 3 vor und ist
 - 3. des § 74 zweiter Satz ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz;
 - 4. der übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für Finanzen;
 betraut.
+
+## § 115
+<!-- {"label":"§ 115","id":"NOR40195637","since":"2018-01-03"} -->
+
+§ 115. Unbeschadet Art. XIII ff EGZPO treten, soweit in anderen Rechtsvorschriften auf das „Statut“ einer Börse Bezug genommen wird, an dessen Stelle die „Allgemeinen Geschäftsbedingungen“ des betreffenden Börseunternehmens.
+
+## § 116
+<!-- {"label":"§ 116","id":"NOR40195638","since":"2018-01-03"} -->
+
+§ 116. Das Börseunternehmen hat auf Antrag eines Emittenten mit Bescheid die Umreihung von Wertpapieren vom Amtlichen Handel an jener Wertpapierbörse, an der nach seiner Satzung bestimmte Wertpapiere nicht (mehr) gehandelt werden dürfen, in den Amtlichen Handel einer anderen inländischen Wertpapierbörse, an der ein weiterer Handel nach der Satzung des die andere Börse leitenden und verwaltenden Börseunternehmens zulässig ist, auszusprechen. Der Umreihungsbescheid löst für sich allein keine Prospekt- oder sonstigen Publizitätspflichten des Emittenten aus.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR40195639","since":"2018-01-03"} -->
