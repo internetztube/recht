@@ -59,11 +59,11 @@ language_status: "official"
 (6) Der Dienstleistungsscheck ist auch gültig, wenn der Arbeitnehmer nicht arbeitsberechtigt im Sinne des § 1 Abs. 2 ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40069464","since":"2006-01-01","amended_by":"BGBl. I Nr. 114/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40210868","since":"2018-01-08","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Zuständigkeit**
 § 5. (1) Für die Schaffung und Aufrechterhaltung der organisatorischen Voraussetzungen für den Einsatz und die Einlösung von Dienstleistungsschecks sind die Gebietskrankenkassen sowie der gemäß § 7 Abs. 2 als Kompetenzzentrum bestimmte Versicherungsträger zuständig.
-(2) Die Gebietskrankenkassen sowie der gemäß § 7 Abs. 2 als Kompetenzzentrum bestimmte Versicherungsträger und der Hauptverband der österreichischen Sozialversicherungsträger haben die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich auf Weisung des Bundesministers für Wirtschaft und Arbeit zu vollziehen.
+(2) Die Gebietskrankenkassen sowie der gemäß § 7 Abs. 2 als Kompetenzzentrum bestimmte Versicherungsträger und der Hauptverband der österreichischen Sozialversicherungsträger haben die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich auf Weisung der Bundesministerin oder des Bundesministers für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu vollziehen.
 (3) Die örtliche Zuständigkeit einer Gebietskrankenkasse für Dienstleistungsschecks, die Arbeitnehmer von Arbeitgebern zur Entlohnung auf Grund von Arbeitsverhältnissen gemäß § 1 Abs. 1 erhalten haben, richtet sich nach dem Wohnsitz des Arbeitnehmers.
 
 ## § 6
