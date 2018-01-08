@@ -887,14 +887,14 @@ gekennzeichnet oder deklariert ist, kann der Dienstgeber davon ausgehen, dass di
 (Anm. Abs. 7 aufgehoben durch Art. 21 Z 9, BGBl. I Nr. 60/2018)
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40138017","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 63","id":"NOR40206020","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Nachweis der Fachkenntnisse**
 § 63. (1) Der Nachweis der Fachkenntnisse gemäß § 62 ist
 - 1. durch ein Zeugnis einer hiefür in Betracht kommenden Unterrichtsanstalt,
-- 2. durch ein Zeugnis einer anderen Einrichtung, die hiezu vom Bundesminister für Arbeit, Soziales und Konsumentenschutz oder gemäß § 63 Abs. 2 ASchG ermächtigt wurde,
+- 2. durch ein Zeugnis einer anderen Einrichtung, die hiezu von der Bundesministerin oder vom Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz oder gemäß § 63 Abs. 2 ASchG ermächtigt wurde,
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 35/2012)
-- 4. im Bereich der Bundesministerien für Landesverteidigung und Sport und für Inneres durch erfolgreiche Absolvierung einer ressortinternen Ausbildung, die der Ausbildung einer der Einrichtungen nach Z 1 und 2 gleichwertig ist.
+- 4. im Bereich des Bundesministeriums für Landesverteidigung und des Bundesministeriums für Inneres durch erfolgreiche Absolvierung einer ressortinternen Ausbildung, die der Ausbildung einer der Einrichtungen nach Z 1 und 2 gleichwertig ist.
 zu erbringen.
 (2) Bei der Beurteilung der Verläßlichkeit nach diesem Bundesgesetz ist § 8 des Waffengesetzes 1996, BGBl. I Nr. 12/1997, anzuwenden, wobei auch entsprechend schwerwiegende Verwaltungsübertretungen zu berücksichtigen sind.
 (3) Der Nachweis der Fachkenntnisse ist vom Leiter der Zentralstelle mit Bescheid zu entziehen, wenn die betreffende Person zur Durchführung der betreffenden Arbeiten nicht mehr geeignet ist. Gleiches gilt, wenn auf Grund besonderer Vorkommnisse, zB eines Fehlverhaltens, das zu einem Unfall geführt hat, eine sichere Durchführung der Arbeiten durch die betreffende Person nicht mehr gewährleistet ist. Der Entzug des Nachweises ist dem zuständigen Arbeitsinspektorat sowie jener Unterrichtsanstalt oder Einrichtung, die den Nachweis ausgestellt hat, bekanntzugeben.
@@ -1021,7 +1021,7 @@ zu erbringen.
 - 6. die Tätigkeiten und Bedingungen, bei denen Arbeitskleidung zur Verfügung gestellt werden muß.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40160239","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 73","id":"NOR40206021","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **7. Abschnitt**
 **Präventivdienste**
@@ -1029,8 +1029,8 @@ zu erbringen.
 § 73. (1) Der Dienstgeber hat für die unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen Sicherheitsfachkräfte (Fachkräfte für Arbeitssicherheit) zu bestellen. Diese Verpflichtung ist gemäß folgender Z 1 oder – wenn der Dienstgeber an der betreffenden Dienststelle nicht über entsprechend fachkundiges Personal verfügt – gemäß folgender Z 2 oder 3 zu erfüllen:
 - 1. durch Beschäftigung von Sicherheitsfachkräften im Rahmen eines Dienstverhältnisses (eigene Sicherheitsfachkräfte) oder
 - 2. durch Inanspruchnahme externer Sicherheitsfachkräfte oder
-- 3. durch Inanspruchnahme eines sicherheitstechnischen Zentrums gemäß § 75 ASchG, das in der aktuellen Liste der sicherheitstechnischen Zentren des Bundesministers für Arbeit, Soziales und Konsumentenschutz enthalten ist.
-(2) Als Sicherheitsfachkräfte dürfen nur Personen bestellt werden, die die erforderlichen Fachkenntnisse in Form einer vom Bundesminister für Arbeit, Soziales und Konsumentenschutz gemäß § 74 ASchG anerkannten Fachausbildung nachweisen.
+- 3. durch Inanspruchnahme eines sicherheitstechnischen Zentrums gemäß § 75 ASchG, das in der aktuellen Liste der sicherheitstechnischen Zentren der Bundesministerin oder des Bundesministers für Arbeit, Soziales, Gesundheit und Konsumentenschutz enthalten ist.
+(2) Als Sicherheitsfachkräfte dürfen nur Personen bestellt werden, die die erforderlichen Fachkenntnisse in Form einer von der Bundesministerin oder vom Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz gemäß § 74 ASchG anerkannten Fachausbildung nachweisen.
 (3) Sicherheitsfachkräfte sind bei Anwendung ihrer Fachkunde weisungsfrei.
 (4) Der Dienstgeber ist verpflichtet, den Sicherheitsfachkräften das für die Durchführung ihrer Aufgaben notwendige Hilfspersonal sowie die erforderlichen Räume, Ausstattung und Mittel zur Verfügung zu stellen.
 (5) Bei Inanspruchnahme eines sicherheitstechnischen Zentrums nach § 75 ASchG entfällt die Verpflichtung des Dienstgebers zur Beistellung des Hilfspersonals, der Ausstattung und der Mittel. Bei Inanspruchnahme externer Sicherheitsfachkräfte entfällt diese Verpflichtung des Dienstgebers insoweit, als die externen Sicherheitsfachkräfte nachweislich das erforderliche Hilfspersonal, die erforderliche Ausstattung und die erforderlichen Mittel beistellen.
@@ -1080,7 +1080,7 @@ Stunden.
 - 9. die Koordination der Tätigkeit mehrerer Sicherheitsfachkräfte.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40160240","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 76","id":"NOR40206023","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Arbeitsmedizinische Betreuung**
 § 76. (1) Der Dienstgeber hat für die unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienststellen eine arbeitsmedizinische Betreuung einzurichten.
@@ -1088,7 +1088,7 @@ Stunden.
 - 1. durch Beschäftigung von geeigneten Ärzten im Rahmen eines Dienstverhältnisses (eigene Arbeitsmediziner) oder
 - 2. durch Inanspruchnahme externer Arbeitsmediziner oder
 - 3. durch Inanspruchnahme eines arbeitsmedizinischen Zentrums gemäß § 80 ASchG.
-(3) Als Arbeitsmediziner dürfen nur Personen bestellt werden, die zur selbständigen Ausübung des ärztlichen Berufes im Sinne des Ärztegesetzes 1998, BGBl. I Nr. 169/1998, berechtigt sind und eine vom Bundesminister für Gesundheit anerkannte arbeitsmedizinische Ausbildung gemäß § 38 des Ärztegesetzes 1998 absolviert haben.
+(3) Als Arbeitsmediziner dürfen nur Personen bestellt werden, die zur selbständigen Ausübung des ärztlichen Berufes im Sinne des Ärztegesetzes 1998, BGBl. I Nr. 169/1998, berechtigt sind und eine von der Bundesministerin oder vom Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz anerkannte arbeitsmedizinische Ausbildung gemäß § 38 des Ärztegesetzes 1998 absolviert haben.
 (4) Die Bestimmungen des Ärztegesetzes 1998 bleiben unberührt.
 (5) Der Dienstgeber ist verpflichtet, das für die arbeitsmedizinische Betreuung notwendige Fach- und Hilfspersonal zu beschäftigen.
 (6) Der Dienstgeber ist verpflichtet, für die notwendige Fortbildung des von ihm beschäftigten Fachpersonals während der Dienstzeit zu sorgen.
@@ -1305,26 +1305,26 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 (7) Die Erzeuger, Vertreiber und akkreditierten Stellen sind verpflichtet, den Verlangen im Sinne des Abs. 6 zu entsprechen. Für die Ablichtung und Übermittlung der Unterlagen gebührt kein Ersatz der Aufwendungen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40115512","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 90","id":"NOR40206026","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Sofortmaßnahmen bei offenbar gefährdenden Mißständen**
-§ 90. (1) In Fällen unmittelbar drohender Gefahr für Leben oder Gesundheit von Bediensteten hat das Arbeitsinspektorat den Dienststellenleiter oder dessen Bevollmächtigten aufzufordern, unverzüglich die Herstellung des Zustandes zu veranlassen, der den Bestimmungen dieses Bundesgesetzes und der dazu erlassenen Verordnungen entspricht und erforderlichenfalls die Unterlassung der Beschäftigung von Bediensteten oder die gänzliche oder teilweise Schließung der Dienststelle, Arbeitsstätte oder auswärtigen Arbeitsstelle, die Stillegung von Maschinen oder sonstige Sicherheitsmaßnahmen zu verlangen. Fällt die Beseitigung des Mißstandes in den Aufgabenbereich des staatlichen Hochbaues, so ist diese Aufforderung (dieses Verlangen) auch an die für diese Aufgabe zuständige nachgeordnete Dienststelle des Bundesministeriums für Wirtschaft, Familie und Jugend zu richten.
-(2) Wird dieser Aufforderung (diesem Verlangen) nicht entsprochen, so hat das Arbeitsinspektorat den Mißstand jener Dienststelle, die der überprüften Dienststelle unmittelbar übergeordnet ist, und dem zuständigen Leiter der Zentralstelle schriftlich bekanntzugeben. Eine Ausfertigung dieser Bekanntgabe ist dem bei der überprüften Dienststelle eingerichteten zuständigen Organ der Personalvertretung und – sofern es sich um Mißstände handelt, deren Beseitigung in den Wirkungsbereich des Bundesministeriums für Wirtschaft, Familie und Jugend fällt – dem Bundesministerium für Wirtschaft, Familie und Jugend zu übermitteln.
+§ 90. (1) In Fällen unmittelbar drohender Gefahr für Leben oder Gesundheit von Bediensteten hat das Arbeitsinspektorat den Dienststellenleiter oder dessen Bevollmächtigten aufzufordern, unverzüglich die Herstellung des Zustandes zu veranlassen, der den Bestimmungen dieses Bundesgesetzes und der dazu erlassenen Verordnungen entspricht und erforderlichenfalls die Unterlassung der Beschäftigung von Bediensteten oder die gänzliche oder teilweise Schließung der Dienststelle, Arbeitsstätte oder auswärtigen Arbeitsstelle, die Stillegung von Maschinen oder sonstige Sicherheitsmaßnahmen zu verlangen. Fällt die Beseitigung des Mißstandes in den Aufgabenbereich des staatlichen Hochbaues, so ist diese Aufforderung (dieses Verlangen) auch an die für diese Aufgabe zuständige nachgeordnete Dienststelle des Bundesministeriums für Digitalisierung und Wirtschaftsstandort zu richten.
+(2) Wird dieser Aufforderung (diesem Verlangen) nicht entsprochen, so hat das Arbeitsinspektorat den Mißstand jener Dienststelle, die der überprüften Dienststelle unmittelbar übergeordnet ist, und dem zuständigen Leiter der Zentralstelle schriftlich bekanntzugeben. Eine Ausfertigung dieser Bekanntgabe ist dem bei der überprüften Dienststelle eingerichteten zuständigen Organ der Personalvertretung und – sofern es sich um Mißstände handelt, deren Beseitigung in den Wirkungsbereich des Bundesministeriums für Digitalisierung und Wirtschaftsstandort fällt – dem Bundesministerium für Digitalisierung und Wirtschaftsstandort zu übermitteln.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40115513","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 91","id":"NOR40206027","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Bekanntgabe von Beanstandungen und Maßnahmen, Empfehlungen**
 § 91. (1) Stellt die Arbeitsinspektion eine Verletzung der Bestimmungen dieses Bundesgesetzes oder einer der dazu erlassenen Verordnung fest, so ist der Dienststellenleiter oder sein Bevollmächtigter nach Möglichkeit im erforderlichen Umfang mit dem Ziel einer möglichst wirksamen Umsetzung des Bundesbedienstetenschutzes zu beraten und hat das Arbeitsinspektorat den Dienststellenleiter schriftlich aufzufordern, innerhalb einer angemessenen Frist den den Rechtsvorschriften und den empfohlenen Maßnahmen entsprechenden Zustand herzustellen. Eine Ablichtung der Aufforderung ist dem zuständigen Organ der Personalvertretung zur Kenntnis zu übermitteln. Den Sicherheitsvertrauenspersonen sowie den Sicherheitsfachkräften und den Arbeitsmedizinern ist eine Ablichtung der Aufforderung zur Kenntnis zu übermitteln, soweit deren Aufgabenbereich berührt ist.
 (2) Wird der Aufforderung nach Abs. 1 innerhalb der festgelegten Frist nicht entsprochen, so hat das Arbeitsinspektorat die Beanstandungen und die empfohlenen Maßnahmen dem zuständigen Leiter der Zentralstelle bekanntzugeben und hierüber den Leiter der überprüften Dienststelle, das zuständige Organ der Personalvertretung und, soweit deren Aufgabenbereich berührt ist, die Sicherheitsvertrauenspersonen, die Sicherheitsfachkräfte und die Arbeitsmediziner zu verständigen.
 (3) Der zuständige Leiter der Zentralstelle hat zu den mitgeteilten Beanstandungen und empfohlenen Maßnahmen ehestmöglich unter Bekanntgabe der allenfalls bereits getroffenen Maßnahmen Stellung zu nehmen.
-(4) Handelt es sich bei den Beanstandungen um Mißstände, deren Beseitigung in den Wirkungsbereich des Bundesministeriums für Wirtschaft, Familie und Jugend fällt, so hat der Dienststellenleiter eine Stellungnahme der für die Aufgaben des staatlichen Hochbaues in dieser Dienststelle zuständigen nachgeordneten Dienststelle des Bundesministeriums für Wirtschaft, Familie und Jugend einzuholen und diese Stellungnahme dem zuständigen Leiter der Zentralstelle bekanntzugeben und darüber das zuständige Arbeitsinspektorat zu verständigen.
+(4) Handelt es sich bei den Beanstandungen um Mißstände, deren Beseitigung in den Wirkungsbereich des Bundesministeriums für Digitalisierung und Wirtschaftsstandort fällt, so hat der Dienststellenleiter eine Stellungnahme der für die Aufgaben des staatlichen Hochbaues in dieser Dienststelle zuständigen nachgeordneten Dienststelle des Bundesministeriums für Digitalisierung und Wirtschaftsstandort einzuholen und diese Stellungnahme dem zuständigen Leiter der Zentralstelle bekanntzugeben und darüber das zuständige Arbeitsinspektorat zu verständigen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40173526","since":"2015-09-01","amended_by":"BGBl. I Nr. 101/2015"} -->
+<!-- {"label":"§ 92","id":"NOR40206028","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Berichte**
-§ 92. Die Arbeitsinspektorate haben zu Jahresbeginn der Bundesministerin oder dem Bundesminister für Arbeit, Soziales und Konsumentenschutz Bericht über ihre Tätigkeit und ihre Wahrnehmungen im vorangegangenen Jahr auf dem Gebiete des Bundesbedienstetenschutzes zu erstatten. Diese Berichte sind von der Bundesministerin oder dem Bundesminister für Arbeit, Soziales und Konsumentenschutz in zusammenfassender Darstellung alle zwei Jahre dem Nationalrat vorzulegen.
+§ 92. Die Arbeitsinspektorate haben zu Jahresbeginn der Bundesministerin oder dem Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz Bericht über ihre Tätigkeit und ihre Wahrnehmungen im vorangegangenen Jahr auf dem Gebiete des Bundesbedienstetenschutzes zu erstatten. Diese Berichte sind von der Bundesministerin oder dem Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz in zusammenfassender Darstellung alle zwei Jahre dem Nationalrat vorzulegen.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12117127","since":"1999-06-01"} -->
@@ -1393,7 +1393,7 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 (4) Die Verordnung der Bundesregierung über den Schutz von Bundesbediensteten in Dienststellen des Bundes in Tropenländern (Tropentauglichkeitsverordnung), BGBl. Nr. 630/1983, gilt als Verordnung zu § 59 dieses Bundesgesetzes.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40179131","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 101","id":"NOR40206293","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Arbeitsvorgänge und Arbeitsplätze**
 § 101. (1) Auf den Nachweis der erforderlichen Fachkenntnisse gemäß § 62 Abs. 1 Z 2 ist § 113 ASchG anzuwenden.
@@ -1408,7 +1408,7 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 - 5. § 16 Abs. 1 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die § 66 Abs. 2 näher durchführt,
 - 6. § 66, 67 Abs. 3 sowie §§ 68 bis 72 AAV mit der Maßgabe, dass in §§ 70 Abs. 1 erster Halbsatz und 71 Abs. 1 erster Halbsatz jeweils die Wortfolge „infektiöse,“ entfällt, bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz über persönliche Schutzausrüstungen,
 - 7. § 73 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 71 Abs. 1 die Arbeitskleidung regelt.
-(6) Die vom Bundesminister für Verkehr, Innovation und Technologie gemäß § 63 Abs. 1 Z 3 dieses Bundesgesetzes vor dem 1. Juli 2012 erteilten Ermächtigungen zur Ausstellung von Zeugnissen zum Nachweis der Fachkenntnisse bleiben bis zu einem allfälligen Widerruf gemäß § 14 Abs. 4 der Fachkenntnisnachweis-Verordnung – FKV, BGBl. II Nr. 13/2007, durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz unberührt.
+(6) Die von der Bundesministerin oder vom Bundesminister für Verkehr, Innovation und Technologie gemäß § 63 Abs. 1 Z 3 dieses Bundesgesetzes vor dem 1. Juli 2012 erteilten Ermächtigungen zur Ausstellung von Zeugnissen zum Nachweis der Fachkenntnisse bleiben bis zu einem allfälligen Widerruf gemäß § 14 Abs. 4 der Fachkenntnisnachweis-Verordnung – FKV, BGBl. II Nr. 13/2007, durch die Bundesministerin oder den Bundesminister für Arbeit, Soziales und Konsumentenschutz unberührt.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR40160248","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
@@ -1474,8 +1474,8 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 - 2. § 40 Abs. 2a, 3a und 4a mit Ablauf des 31. Mai 2027 außer Kraft.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40115515","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 108","id":"NOR40206032","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Vollziehung**
 § 108. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit im folgenden nicht anderes bestimmt ist, die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministeriums betreffen, dieser Bundesminister betraut.
-(2) Mit der Vollziehung der die Tätigkeit der Organe der Arbeitsinspektion regelnden Bestimmungen dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
+(2) Mit der Vollziehung der die Tätigkeit der Organe der Arbeitsinspektion regelnden Bestimmungen dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
