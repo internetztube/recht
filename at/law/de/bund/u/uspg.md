@@ -38,22 +38,22 @@ language_status: "official"
 - 9. Melde- und Kommunikationsinfrastruktur: eine Funktion des Unternehmensserviceportals und des Bürgerserviceportals, die es Teilnehmern ermöglicht Anträge und Mitteilungen abzusenden und zu empfangen, und die das Anzeigemodul gemäß § 37b des Zustellgesetzes einbindet.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40192176","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40211670","since":"2018-01-08","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Einrichtung und Betrieb des Unternehmensserviceportals und Betrieb des Bürgerserviceportals**
-§ 3. (1) Die Bundesministerin/der Bundesminister für Finanzen hat die Bundesrechenzentrum GmbH zu beauftragen, ein Unternehmensserviceportal einzurichten und zu betreiben. Die Bundesministerin/der Bundesminister für Finanzen hat nähere Bedingungen für die Nutzung des Unternehmensserviceportals durch Verordnung festzulegen. Diese hat insbesondere die nähere Ausgestaltung der Registrierung von Teilnehmern gemäß § 5 Abs. 1 am Unternehmensserviceportal sowie der Rechte und Pflichten der Benutzerinnen/Benutzer und der USP-Administratorin/des USP-Administrators, der Nutzung der Melde- und Kommunikationsinfrastruktur und des Vertretungsmanagements des Unternehmensserviceportals zu enthalten.
-(2) Die Bundeskanzlerin/der Bundeskanzler hat das Internetserviceportal für Bürgerinnen und Bürger (Bürgerserviceportal) zu führen.
+§ 3. (1) Die Bundesministerin/der Bundesminister für Digitalisierung und Wirtschaftsstandort hat die Bundesrechenzentrum GmbH zu beauftragen, ein Unternehmensserviceportal einzurichten und zu betreiben. Die Bundesministerin/der Bundesminister für Digitalisierung und Wirtschaftsstandort hat nähere Bedingungen für die Nutzung des Unternehmensserviceportals durch Verordnung festzulegen. Diese hat insbesondere die nähere Ausgestaltung der Registrierung von Teilnehmern gemäß § 5 Abs. 1 am Unternehmensserviceportal sowie der Rechte und Pflichten der Benutzerinnen/Benutzer und der USP-Administratorin/des USP-Administrators, der Nutzung der Melde- und Kommunikationsinfrastruktur und des Vertretungsmanagements des Unternehmensserviceportals zu enthalten.
+(2) Die Bundesministerin/der Bundesminister für Digitalisierung und Wirtschaftsstandort hat das Internetserviceportal für Bürgerinnen und Bürger (Bürgerserviceportal) zu führen.
 (3) Jede Bundesministerin/jeder Bundesminister ist verpflichtet, innerhalb ihres/seines jeweiligen Wirkungsbereiches an der Einrichtung und am Betrieb des Unternehmensserviceportals durch Bereitstellung von Informationen und Unterstützung bei Transaktionen im Sinne des § 1 Abs. 1 sowie am Betrieb des Bürgerserviceportals (§ 1 Abs. 2) durch Bereitstellung von Information mitzuwirken.
 (3a) Teilnehmer gemäß § 5 Abs. 2 Z 1 und 2 können innerhalb ihres jeweiligen Wirkungsbereiches am Unternehmensserviceportal durch Bereitstellung von Informationen und Unterstützung bei Transaktionen mitwirken.
-(4) Die Bundesministerin/der Bundesminister für Finanzen kann zur Sicherstellung einer einheitlichen Vorgangsweise bei der Mitwirkung am Unternehmensserviceportal gemäß Abs. 3 im Einvernehmen mit der Bundeskanzlerin/dem Bundeskanzler durch Verordnung die näheren Bestimmungen insbesondere über Vorkehrungen zur Datensicherheit, zu Schnittstellen, zu Datenformaten sowie zur Informationsaufbereitung und -übermittlung regeln.
-(5) Die Bundeskanzlerin/der Bundeskanzler kann zur Sicherstellung einer einheitlichen Vorgangsweise bei der Mitwirkung am Bürgerserviceportal gemäß Abs. 3 im Einvernehmen mit der Bundesministerin/dem Bundesminister für Finanzen durch Verordnung die näheren Bestimmungen insbesondere zur Informationsaufbereitung und -übermittlung regeln.
+(4) Die Bundesministerin/der Bundesminister für Digitalisierung und Wirtschaftsstandort kann zur Sicherstellung einer einheitlichen Vorgangsweise bei der Mitwirkung am Unternehmensserviceportal gemäß Abs. 3 durch Verordnung die näheren Bestimmungen insbesondere über Vorkehrungen zur Datensicherheit, zu Schnittstellen, zu Datenformaten sowie zur Informationsaufbereitung und -übermittlung regeln.
+(5) Die Bundesministerin/der Bundesminister für Digitalisierung und Wirtschaftsstandort kann zur Sicherstellung einer einheitlichen Vorgangsweise bei der Mitwirkung am Bürgerserviceportal gemäß Abs. 3 durch Verordnung die näheren Bestimmungen insbesondere zur Informationsaufbereitung und -übermittlung regeln.
 (6) Bei der Einrichtung des Unternehmensserviceportals sind technische Voraussetzungen zu schaffen, die auch eine Einbeziehung von Anwendungen der Länder, Gemeinden und Sozialversicherungsträger ermöglichen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40192177","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40211671","since":"2018-01-08","amended_by":"BGBl. I Nr. 104/2018"} -->
 
-**Dienstleisterstellung des Betreibers des Unternehmensserviceportals**
-§ 4. (1) Der Betreiber des Unternehmensserviceportals ist hinsichtlich der für die Authentifizierung und Identifikation der Benutzerinnen/Benutzer von im Unternehmensserviceportal eingebundenen Anwendungen gesetzlicher Dienstleister im Sinne des § 4 Z 5 und des § 10 Abs. 2 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, in der jeweils geltenden Fassung, für Teilnehmer gemäß § 5 Abs. 2 Z 1 und 2 und kann sich dabei eines weiteren Dienstleisters oder FinanzOnline als Authentifizierungsprovider bedienen. Die im Unternehmensserviceportal eingebundenen Anwendungen und die für diese zuständigen Teilnehmer gemäß § 5 Abs. 2 Z 1 und 2 sind gemäß § 10 des Datenschutzgesetzes 2000 festzulegen und von der Bundesministerin/vom Bundesminister für Finanzen im Internet kundzumachen.
+**Auftragsverarbeiterstellung des Betreibers des Unternehmensserviceportals**
+§ 4. (1) Der Betreiber des Unternehmensserviceportals ist hinsichtlich der für die Authentifizierung und Identifikation der Benutzerinnen/Benutzer von im Unternehmensserviceportal eingebundenen Anwendungen gesetzlicher Auftragsverarbeiter im Sinne des Art. 4 Z 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, und des Datenschutzgesetzes – DSG, BGBl. I Nr. 165/1999, in der jeweils geltenden Fassung, für Teilnehmer gemäß § 5 Abs. 2 Z 1 und 2 und kann sich dabei eines weiteren Auftragsverarbeiters oder FinanzOnline als Authentifizierungsprovider bedienen. Die im Unternehmensserviceportal eingebundenen Anwendungen und die für diese zuständigen Teilnehmer gemäß § 5 Abs. 2 Z 1 und 2 sind von der Bundesministerin/vom Bundesminister für Digitalisierung und Wirtschaftsstandort im Internet kundzumachen.
 (2) Für Teilnehmer gemäß § 5 Abs. 2 Z 1 und 2 hat, insoweit sie gemäß § 3 Abs. 3a mitwirken, im Rahmen des Unternehmensserviceportals die Authentifizierung und Identifikation der Benutzerinnen und Benutzer unentgeltlich zu erfolgen sowie diesen Benutzerinnen und Benutzern direkter Zugang auf das Unternehmensserviceportal gewährt zu werden.
 (3) Teilnehmern gemäß § 5 Abs. 1 kann technisch ermöglicht werden, nach Maßgabe der anzuwendenden Rechtsvorschriften elektronisch Anträge und Mitteilungen über die Melde- und Kommunikationsinfrastruktur des Unternehmensserviceportals an jene Teilnehmer gemäß § 5 Abs. 2 abzusenden und zu empfangen, die diese nutzen. Weitere Bestimmungen sind in der Verordnung gemäß § 3 Abs. 1 zu regeln.
 
@@ -76,12 +76,12 @@ language_status: "official"
 können von der Teilnahme am Unternehmensserviceportal ausgeschlossen werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40106272","since":"2010-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40211672","since":"2018-01-08","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Errichtung einer Informationsverpflichtungsdatenbank**
 § 6. (1) Die Bundesanstalt Statistik Österreich hat eine Informationsverpflichtungsdatenbank einzurichten und zu führen.
 (2) Die Bundesministerinnen/Bundesminister und Leiterinnen/Leiter anderer Institutionen (§ 2 Z 1), in deren Wirkungs- oder Zuständigkeitsbereich Informationsverpflichtungen für Bürgerinnen und Bürger oder Unternehmen bestehen, sind verpflichtet, diese nach einheitlichen Vorgaben an den Betreiber der Informationsverpflichtungsdatenbank zu melden.
-(3) Die Bundeskanzlerin/der Bundeskanzler kann im Einvernehmen mit der Bundesministerin/dem Bundesminister für Finanzen durch Verordnung die näheren Bestimmungen zur Sicherstellung einer einheitlichen Vorgangsweise regeln.
+(3) Die Bundesministerin/der Bundesminister für Digitalisierung und Wirtschaftsstandort kann durch Verordnung die näheren Bestimmungen zur Sicherstellung einer einheitlichen Vorgangsweise regeln.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40106273","since":"2010-01-01"} -->
@@ -100,11 +100,11 @@ können von der Teilnahme am Unternehmensserviceportal ausgeschlossen werden.
 (5) § 2 Z 9, § 3 Abs. 1 letzter Satz und § 4 Abs. 3 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40106275","since":"2010-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40211674","since":"2018-01-08","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Vollziehung**
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist
 - 1. hinsichtlich der § 3 Abs. 3, § 6 Abs. 2 und § 7 die jeweils zuständige Bundesministerin/der jeweils zuständige Bundesminister,
-- 2. hinsichtlich der § 3 Abs. 2 und 5 und § 6 Abs. 1 und 3 die Bundeskanzlerin/der Bundeskanzler,
-- 3. im Übrigen die Bundesministerin/der Bundesminister für Finanzen
+(Anm.: Z 2 aufgehoben durch Art. 4 Z 8, BGBl. I Nr. 104/2018)
+- 3. im Übrigen die Bundesministerin/der Bundesminister für Digitalisierung und Wirtschaftsstandort
 betraut.
