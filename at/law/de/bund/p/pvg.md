@@ -212,22 +212,26 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
   - a) die beim Landesschulrat und den nachgeordneten Dienststellen verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrerinnen oder Bundeslehrer und,Bundeserzieherinnen oder Bundeserzieher
   - b) die Bundeslehrerinnen oder Bundeslehrer an den dem Landesschulrat unterstehenden allgemeinbildenden Schulen und die Bundeserzieherinnen oder Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schülerinnen oder Schüler dieser Schulen bestimmt sind,
   - c) die Bundeslehrerinnen oder Bundeslehrer an den dem Landesschulrat unterstehenden berufsbildenden Schulen und die Bundeserzieherinnen oder Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
-- 6. beim Bundesministerium für Gesundheit für die der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH zur dauernden Dienstleistung zugewiesenen Bundesbediensteten,
-- 7. beim Bundesministerium für Finanzen fünf, und zwar je einer für die Bediensteten der der Steuer- und Zollkoordination unterstehenden Dienststellen in der
-  - a) Region Wien,
-  - b) Region Ost (Burgenland und Niederösterreich),
-  - c) Region Süd (Kärnten und Steiermark),
-  - d) Region Mitte (Salzburg und Oberösterreich),
-  - e) Region West (Vorarlberg und Tirol).
-- 8. beim Bundesministerium für Wissenschaft, Forschung und Wirtschaft im Bereich der Angelegenheiten der Wirtschaft zwei, und zwar je einer für
-  - a) die Bediensteten des Amtes der Bundesimmobilien, der Burghauptmannschaft Österreich und der Bundesmobilienverwaltung und
-  - b) die Bediensteten des Bundesamtes für Eich- und Vermessungswesen,
-- 9. beim Bundesministerium für Arbeit, Soziales und Konsumentenschutz für die Bediensteten der Arbeitsinspektorate,
+- 6. beim Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz je einer
+  - a) für die der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH zur dauernden Dienstleistung zugewiesenen Bundesbediensteten,
+  - b) für die Bediensteten der Arbeitsinspektorate und
+  - c) beim Bundesamt für Soziales und Behindertenwesen,
+- 7. beim Bundesministerium für Finanzen sechs, und zwar je einer für die Bediensteten
+  - a) der der Steuer- und Zollkoordination unterstehenden Dienststellen in der Region Wien,
+  - b) der der Steuer- und Zollkoordination unterstehenden Dienststellen in der Region Ost (Burgenland und Niederösterreich),
+  - c) der der Steuer- und Zollkoordination unterstehenden Dienststellen in der Region Süd (Kärnten und Steiermark),
+  - d) der der Steuer- und Zollkoordination unterstehenden Dienststellen in der Region Mitte (Salzburg und Oberösterreich),
+  - e) der der Steuer- und Zollkoordination unterstehenden Dienststellen in der Region West (Vorarlberg und Tirol) und
+  - f) des Amtes der Bundesimmobilien,
+- 8. beim Bundesministerium für Digitalisierung und Wirtschaftsstandort je einer
+  - a) für die Bediensteten der Burghauptmannschaft Österreich und der Bundesmobilienverwaltung sowie
+  - b) für die Bediensteten des Bundesamtes für Eich- und Vermessungswesen,
+(Anm.: Z 9 aufgehoben durch Art. 15 Z 3, BGBl. I Nr. 102/2018)
 - 10. beim Streitkräfteführungskommando je einer für dessen Bedienstete im örtlichen Wirkungsbereich eines jeden Militärkommandos, ausgenommen die Bediensteten des Kommandos Luftraumüberwachung und der diesem nachgeordneten Dienststellen und des Kommandos Luftunterstützung und der diesem nachgeordneten Dienststellen,
 - 11. beim Streitkräfteführungskommando einer und zwar für die Bediensteten des Kommandos Luftunterstützung und der diesem nachgeordneten Dienststellen, des Kommandos Luftraumüberwachung und der diesem nachgeordneten Dienststellen, des Materialstabes Luft und der Flieger- und Fliegerabwehrtruppenschule,
 - 12. beim Kommando Einsatzunterstützung,
 - 13. beim Militärischen Immobilien Management Zentrum,
-- 14. beim Bundesamt für Soziales und Behindertenwesen.
+(Anm.: Z 14 aufgehoben durch Art. 15 Z 3, BGBl. I Nr. 102/2018)
 (2) Der Fachausschuss wird von der Gesamtheit der wahlberechtigten Dienstnehmerinnen oder Dienstnehmer der im Abs. 1 genannten Dienststelle sowie der dieser Dienststelle nachgeordneten Dienststellen jeweils gemeinsam mit den Vertrauenspersonen und den Dienststellenausschüssen gewählt. Soweit der Fachausschuss für einzelne Dienstnehmerinnen- oder Dienstnehmergruppen errichtet ist, steht das Wahlrecht jenen wahlberechtigten Dienstnehmerinnen oder Dienstnehmern der im Abs. 1 genannten Dienststelle sowie der dieser Dienststelle nachgeordneten Dienststellen zu, die den Dienstnehmerinnen- oder Dienstnehmergruppen angehören, für die der Fachausschuss errichtet ist.
 (3) Gehören am Stichtag gemäß § 15 Abs. 2 dem Fachausschussbereich weniger als 500 Bedienstete an, so besteht der Fachausschuss aus vier Mitgliedern. Die Zahl der Mitglieder des Fachausschusses erhöht sich für je 500 Bedienstete um je ein Mitglied, höchstens jedoch auf acht Mitglieder. § 8 Abs. 2 letzter Satz, Abs. 3 und Abs. 4 ist anzuwenden.
 (4) Auf die Berufung der Mitglieder des Fachausschusses sind die Bestimmungen des § 15 mit der Maßgabe sinngemäß anzuwenden, dass eine Bedienstete oder ein Bediensteter, die oder der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Fachausschusses nur ein Stimmrecht besitzt; auf die Geschäftsführung des Fachausschusses sind die Bestimmungen des § 22 sinngemäß anzuwenden.
@@ -251,25 +255,23 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 - 1. beim Bundesministerium für Inneres zwei, und zwar je einer für
   - a) die Bediensteten der Landespolizeidirektionen einschließlich der ihnen nachgeordneten Dienststellen, soweit diese nicht unter lit. b fallen, des Bundeskriminalamtes, der Sondereinheit Einsatzkommando Cobra/Direktion für Spezialeinheiten, des Bundesamts für Verfassungsschutz und Terrorismusbekämpfung, der Sicherheitsakademie einschließlich der ihr nachgeordneten Bildungszentren sowie die den Besoldungsgruppen Exekutivdienst oder Wachebeamte angehörenden bzw. in vertraglicher Verwendung als Exekutivbedienstete stehenden Bediensteten der Zentralleitung (Zentralausschuss für die Bediensteten des öffentlichen Sicherheitswesens),
   - b) die sonstigen Bediensteten bei der Zentralleitung des Bundesministeriums für Inneres, soweit diese nicht unter lit. a fallen, die Bediensteten der dem Geschäftsbereich B zugeordneten Büros, der sicherheits- und verwaltungspolizeilichen Abteilungen, der Polizeikommissariate der Landespolizeidirektionen, der Personalabteilung und der nicht der Besoldungsgruppen Exekutivdienst oder Wachebeamte angehörenden oder nicht in vertraglicher Verwendung als Exekutivbedienstete stehenden Bediensteten der Logistikabteilung der Landespolizeidirektion Wien, sowie die Bediensteten des Bundesamts für Fremdenwesen und Asyl (Zentralausschuss für die Bediensteten der Sicherheitsverwaltung),
-- 2. beim Bundesministerium für Justiz vier, und zwar je einer für
+- 2. beim Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz vier, und zwar je einer für
   - a) die Staatsanwältinnen oder Staatsanwälte,
   - b) die Beamtinnen oder Beamten des Allgemeinen Verwaltungsdienstes und des Exekutivdienstes sowie die Vertragsbediensteten der Planstellenbereiche Justizbehörden in den Ländern und Zentralleitung,
   - c) die Bediensteten des Exekutivdienstes der Justizanstalten,
   - d) die nicht dem Exekutivdienst zugeordneten Bediensteten des Planstellenbereiches Justizanstalten und die Beamtinnen oder Beamten der Bewährungshilfe,
-- 3. beim Bundesministerium für Bildung vier, und zwar je einer für
+- 3. beim Bundesministerium für Bildung, Wissenschaft und Forschung sechs, und zwar je einer für
   - a) die Bundeslehrerinnen oder Bundeslehrer an allgemein bildenden Schulen und die Bundeserzieherinnen oder Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schülerinnen oder Schüler dieser Schulen bestimmt sind,
   - b) die Bundeslehrerinnen oder Bundeslehrer an berufsbildenden Schulen und die Bundeserzieherinnen oder Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schülerinnen oder Schüler dieser Schulen bestimmt sind,
   - c) die Bundeslehrerinnen oder Hochschullehrpersonen an Pädagogischen Hochschulen gemäß § 1 Abs. 1 Hochschulgesetz 2005 sowie an Einrichtungen gemäß § 4 Hochschulgesetz 2005,
-  - d) die beim Bundesministerium für Bildung und den nachgeordneten Dienststellen verwendeten Bundesbediensteten (ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrerinnen oder Bundeslehrer und Bundeserzieherinnen oder Bundeserzieher und die an Pädagogischen Hochschulen und Einrichtungen gemäß § 4 des Hochschulgesetzes 2005 verwendeten Hochschullehrpersonen),
-- 4. beim Bundesministerium für Wissenschaft, Forschung und Wirtschaft drei, und zwar je einer für
-  - a) die Universitätslehrerinnen und Universitätslehrer der Ämter der Universitäten,
-  - b) die Bediensteten im Bereich der Angelegenheiten der Wissenschaft und Forschung, an den zugehörigen nachgeordneten Dienststellen und an den wissenschaftlichen Anstalten, Bedienstete der Ämter der Universitäten mit Ausnahme der Universitätslehrerinnen und Universitätslehrer,
-  - c) die Bediensteten im Bereich der Angelegenheiten der Wirtschaft und der zugehörigen beigeordneten und nachgeordneten Dienststellen sowie Ämter,
-- 5. beim Bundesministerium für Verkehr, Innovation und Technologie zwei, und zwar je einer für
+  - d) die beim Bundesministerium für Bildung, Wissenschaft und Forschung und den nachgeordneten Dienststellen verwendeten Bundesbediensteten (ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrerinnen oder Bundeslehrer und Bundeserzieherinnen oder Bundeserzieher und die an Pädagogischen Hochschulen und Einrichtungen gemäß § 4 des Hochschulgesetzes 2005 verwendeten Hochschullehrpersonen),
+  - e) die Universitätslehrerinnen und Universitätslehrer der Ämter der Universitäten,
+  - f) die Bediensteten im Bereich der Angelegenheiten der Wissenschaft und Forschung, an den zugehörigen nachgeordneten Dienststellen und an den wissenschaftlichen Anstalten, Bedienstete der Ämter der Universitäten mit Ausnahme der Universitätslehrerinnen und Universitätslehrer,
+- 4. beim Bundesministerium für Verkehr, Innovation und Technologie zwei, und zwar je einer für
   - a) die Bediensteten mit Ausnahme der Post- und Fernmeldehoheitsverwaltung und
   - b) die Bediensteten der Post- und Fernmeldehoheitsverwaltung,
-- 6. bei den übrigen Bundesministerien je einer.
-(2) Bei der Präsidentschaftskanzlei, bei der Parlamentsdirektion, bei der Volksanwaltschaft, beim Rechnungshof, beim Verfassungsgerichtshof, beim Verwaltungsgerichtshof, beim Obersten Gerichtshof, beim Bundesministerium für Familien und Jugend und bei der Datenschutzbehörde sind lediglich Dienststellenvertretungen mit der Maßgabe zu bilden, dass dem Dienststellenausschuss auch die Aufgaben des Zentralausschusses und dem Dienststellenwahlausschuss auch die Aufgaben des Zentralwahlausschusses zukommen.
+- 5. bei den übrigen Bundesministerien je einer.
+(2) Bei der Präsidentschaftskanzlei, bei der Parlamentsdirektion, bei der Volksanwaltschaft, beim Rechnungshof, beim Verfassungsgerichtshof, beim Verwaltungsgerichtshof, beim Obersten Gerichtshof und bei der Datenschutzbehörde sind lediglich Dienststellenvertretungen mit der Maßgabe zu bilden, dass dem Dienststellenausschuss auch die Aufgaben des Zentralausschusses und dem Dienststellenwahlausschuss auch die Aufgaben des Zentralwahlausschusses zukommen.
 (3) Der Zentralausschuss wird von der Gesamtheit der wahlberechtigten Dienstnehmerinnen oder Dienstnehmer des Ressorts, für die der Zentralausschuss errichtet ist, jeweils gemeinsam mit den Vertrauenspersonen und den Dienststellenausschüssen gewählt.
 (4) Gehören am Stichtag gemäß § 15 Abs. 2 dem Zentralausschussbereich weniger als 2 000 Bedienstete an, so besteht der Zentralausschuss aus vier Mitgliedern. Die Zahl der Mitglieder des Zentralausschusses erhöht sich bis zu 4 000 Bediensteten für je 1 000 Bedienstete und ab 4 000 Bedienstete für je 2 000 Bedienstete jeweils um ein Mitglied, höchstens jedoch auf 12 Mitglieder. § 8 Abs. 2 letzter Satz, Abs. 3 und Abs. 4 ist anzuwenden.
 (5) Auf die Berufung der Mitglieder des Zentralausschusses sind die Bestimmungen des § 15 mit der Maßgabe sinngemäß anzuwenden, dass eine Bedienstete oder ein Bediensteter, die oder der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Zentralausschusses nur ein Stimmrecht besitzt; auf die Geschäftsführung des Zentralausschusses sind die Bestimmungen des § 22 sinngemäß anzuwenden.
