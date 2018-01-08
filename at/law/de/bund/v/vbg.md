@@ -13,7 +13,7 @@ language_status: "official"
 # Vertragsbedienstetengesetz 1948
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40172460","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40206079","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **ABSCHNITT I**
 **Allgemeine Bestimmungen**
@@ -60,7 +60,7 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 (2) Werden Gruppen von Vertragsbediensteten nach § 1 Abs. 4 durch Verordnung der Bundesregierung der Anwendung dieses Bundesgesetzes unterstellt, so erlöschen die Rechtswirkungen eines für sie geltenden oder nach § 13 des Arbeitsverfassungsgesetzes weiterwirkenden Kollektivvertrages, einer für sie geltenden Satzung (§ 18 des Arbeitsverfassungsgesetzes) oder der sonst für sie geltenden Bestimmungen in dem Zeitpunkt, in dem für sie die Bestimmungen dieses Bundesgesetzes wirksam werden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40047657","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 2a","id":"NOR40206080","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Besetzung von Planstellen**
 § 2a. (1) Die für die Bundesbeamten geltenden gesetzlichen Bestimmungen über die Mitwirkung des Bundeskanzlers an der Besetzung einer Planstelle und die Antragstellung hiefür sind auch auf Vertragsbedienstete anzuwenden.
@@ -68,7 +68,7 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 (3) Durch die Abs. 1 und 2 werden die wechselseitigen Rechtsbeziehungen zwischen Dienstgeber und Dienstnehmer nicht berührt.
 
 ## § 2e
-<!-- {"label":"§ 2e","id":"NOR40189308","since":"2016-07-31","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 2e","id":"NOR40206081","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Wahrnehmung der Dienstgeberzuständigkeit**
 § 2e. (1) Die obersten Verwaltungsorgane des Bundes sind innerhalb ihres Wirkungsbereiches als oberste Personalstellen zuständig.
@@ -134,13 +134,14 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 (7) Der Dienstgeber hat Vertragsbedienstete mit einem auf bestimmte Zeit eingegangenen Dienstverhältnis über im Bereich der Dienststelle frei werdende Dienstverhältnisse auf unbestimmte Zeit zu informieren. Die Information kann durch allgemeine Bekanntgabe an einer geeigneten, für den Vertragsbediensteten leicht zugänglichen Stelle im Bereich der Dienststelle erfolgen.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40047660","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 4a","id":"NOR40201506","since":"2018-01-08","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Befristung von Dienstverhältnissen in besonderen Fällen**
 § 4a. (1) Im Falle eines befristeten Dienstverhältnisses, das im Zusammenhang mit
 - 1. Tätigkeiten im Rahmen des Kabinetts eines Bundesministers oder des Büros eines Staatssekretärs oder eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes, BGBl. Nr. 273/1972, angeführten obersten Organes oder
 - 2. einer Zuweisung gemäß Art. 30 Abs. 5 B-VG nach dem 1. Mai 1995 oder
-- 3. einer Betrauung mit der Funktion eines Generalsekretärs gemäß § 7 Abs. 11 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, durch Dienstvertrag
+- 3. einer Betrauung mit der Funktion eines Generalsekretärs gemäß § 7 Abs. 11 des Bundesministeriengesetzes 1986 – BMG, BGBl. Nr. 76/1986, durch Dienstvertrag oder
+- 4. einer Betrauung mit der Funktion der Sprecherin der Bundesregierung oder des Sprechers der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG
 eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nicht als eine Verlängerung der Dienstverhältnisse nach § 4 Abs. 4 oder gleichartiger Rechtsvorschriften.
 (2) § 4 Abs. 4 gilt ferner nicht, wenn
 - 1. der Vertragsbedienstete nur zur Vertretung aufgenommen wurde oder
@@ -154,7 +155,7 @@ eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nic
 (5) Die Abs. 1 bis 4 sind abweichend vom § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
 ## § 4b
-<!-- {"label":"§ 4b","id":"NOR40172461","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 4b","id":"NOR40206083","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Personalverzeichnis**
 § 4b. (1) Jede Personalstelle hat über alle ihr angehörenden Vertragsbediensteten ein aktuelles Personalverzeichnis zu führen, welches mit dem Personalverzeichnis für Beamtinnen und Beamte zusammengefasst und den der Personalstelle angehörenden Vertragsbediensteten möglichst in elektronischer Form zur Einsicht zur Verfügung zu stellen ist. Aus Gründen der Übersichtlichkeit können für Teilbereiche getrennte Personalverzeichnisse geführt werden.
@@ -1089,7 +1090,7 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 (5) Ein wichtiger Grund, der den Dienstnehmer zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Vertragsbedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40212479","since":"2009-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 35","id":"NOR40212495","since":"2018-01-08","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Anwendung des BMSVG**
 § 35. (1) Das Betriebliche Mitarbeiter- und Selbständigenvorsorgegesetz (BMSVG), BGBl. I Nr. 100/2002, ist mit folgenden Maßgaben anzuwenden:
@@ -1099,7 +1100,7 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 (2) Abs. 1 ist abweichend von den Bestimmungen des § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40047678","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 36","id":"NOR40206101","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Sonderverträge**
 § 36. (1) In Ausnahmefällen können im Dienstvertrag Regelungen getroffen werden, die von diesem Bundesgesetz abweichen. Solche Dienstverträge sind als Sonderverträge zu bezeichnen und bedürfen der Genehmigung des Bundeskanzlers.
@@ -1201,7 +1202,7 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 (2) Ist eine Planstelle unvorhergesehen frei geworden und ist sie so rasch zu besetzen, dass zuvor ein Ausschreibungs- und Bewerbungsverfahren nicht mehr durchführbar ist, kann sie bis zum Ende des laufenden Unterrichtsjahres auch ohne Durchführung eines solchen Verfahrens mit einer Vertragslehrperson besetzt werden. Solche Vertragslehrpersonen dürfen jedoch über das Ende des laufenden Unterrichtsjahres hinaus nur aufgrund des Ergebnisses eines Ausschreibungs- und Bewerbungsverfahrens gemäß Abs. 1 verwendet werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40185714","since":"2016-01-18","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 38","id":"NOR40206107","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Zuordnung**
 § 38. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Vertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
@@ -1253,7 +1254,7 @@ zu absolvieren.
 (6) Die Zeit der Freistellungen ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"NOR40206112","since":"2016-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 40a","id":"NOR40206113","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Dienstpflichten**
 § 40a. (1) Die Vertragslehrperson ist zur gewissenhaften und engagierten Wahrnehmung der pädagogischen Kernaufgaben und zur sorgfältigen Erfüllung der sonstigen sich aus der lehramtlichen Stellung ergebenden Aufgaben verpflichtet.
@@ -1841,7 +1842,7 @@ Für Lehrveranstaltungsstunden, mit denen kein ganzzahliges Vielfaches von 32 er
 (7) Der Anspruch auf diese Freistellung ist bis zum dritten auf die Beendigung der Ausübung der akademischen Funktion folgenden Studienjahr geltend zu machen und möglichst ein Jahr vor dem beabsichtigten Antritt anzumelden.
 
 ## § 49f
-<!-- {"label":"§ 49f","id":"NOR40103760","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 49f","id":"NOR40206312","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **2. Unterabschnitt**
 **Professoren**
@@ -2429,7 +2430,7 @@ einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben auß
 (3) Soweit nicht Abs. 2 anzuwenden ist, ist bei einer einverständlichen Lösung des Dienstverhältnisses eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den in § 84 Abs. 3 angeführten Voraussetzungen aufgelöst worden ist und wenigstens drei Jahre gedauert hat.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40047751","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 59","id":"NOR40206394","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **ABSCHNITT V**
 **Sonderbestimmungen für Vertragsbedienstete des Krankenpflegedienstes**
@@ -2639,10 +2640,13 @@ An die Stelle der Verwendungsbezeichnungen „Hofrätin“ oder „Hofrat“ tre
 (3) Vertragsbedienstete, die bei den österreichischen Vertretungsbehörden im Ausland oder im höheren auswärtigen Dienst im Inland Dienst versehen, haben für die Dauer dieser Verwendung die ihrer Verwendung entsprechende, gemäß § 140 Abs. 4 BDG 1979 von der Bundesministerin oder vom Bundesminister für Europa, Integration und Äußeres durch Verordnung bestimmte Verwendungsbezeichnung zu führen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40093699","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 68","id":"NOR40201507","since":"2018-01-08","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Zeitlich begrenzte Funktionen**
 § 68. (1) Die Arbeitsplätze der Bewertungsgruppen v1/5 bis v1/7, ausgenommen die Fälle des § 4a Abs. 1, sind befristet für einen Zeitraum von jeweils fünf Jahren zu besetzen. Befristete Weiterbestellungen in der angegebenen Dauer sind zulässig.
+(1a) Arbeitsplätze
+- 1. gemäß § 4a Abs. 1 Z 3 sind befristet auf die Dauer der Funktionsausübung der jeweiligen Bundesministerin oder des jeweiligen Bundesministers
+- 2. gemäß § 4a Abs. 1 Z 4 sind befristet auf die Dauer der Funktionsausübung der jeweiligen Bundeskanzlerin oder des jeweiligen Bundeskanzlers zu besetzen.
 (2) Endet der Zeitraum der befristeten Funktionsausübung ohne Weiterbestellung oder wird der Vertragsbedienstete von seinem Arbeitsplatz der Bewertungsgruppe v1/5, v1/6 oder v1/7 abberufen und verbleibt er im Dienstverhältnis, ist ihm, sofern ihm nicht bereits ein anderer Arbeitsplatz dauernd oder gemäß Abs. 1 zugewiesen ist, ein solcher zuzuweisen. Eine Einstufung in die im § 73 angeführte Bewertungsgruppe, der er zuletzt vor der Betrauung mit einer zeitlich begrenzten Funktion angehört hat, darf dabei nur mit schriftlicher Zustimmung des Vertragsbediensteten unterschritten werden. Unterbleibt eine solche Zuweisung des Arbeitsplatzes, ist der Vertragsbedienstete kraft Gesetzes auf eine Planstelle jener Einstufung übergeleitet, der er zuletzt vor der Betrauung mit einer zeitlich begrenzten Funktion angehört hat.
 (3) Die erstmalige Übertragung eines Arbeitsplatzes an den Vertragsbediensteten der Entlohnungsgruppe v1 in der nach Abs. 2 anfallenden Bewertungsgruppe ausgenommen die Bewertungsgruppen v1/5 bis v1/7 ist abweichend von einer allfälligen Ausschreibungspflicht nach dem Ausschreibungsgesetz 1989 ohne Ausschreibung zulässig.
 (4) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Vertragsbediensteten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt an die Stelle einer auf fünf Jahre befristeten Betrauung eine befristete Betrauung. Befristete Weiterbestellungen sind in diesen Dienstbereichen nicht zulässig. Abs. 3 ist in diesen Dienstbereichen nicht anzuwenden.
@@ -2651,10 +2655,10 @@ An die Stelle der Verwendungsbezeichnungen „Hofrätin“ oder „Hofrat“ tre
 - 2. nach § 4a Abs. 1 Z 2 sind befristet für die Dauer der jeweiligen Legislaturperiode
 zu besetzen.
 (6) Wird ein Vertragsbediensteter mit einem im Abs. 5 angeführten Arbeitsplatz betraut, verbleibt er in seiner bisherigen Einstufung. Verbleibt der Vertragsbedienstete im Fall der Betrauung mit einem im Abs. 5 angeführten Arbeitsplatz weiterhin im Personalstand einer anderen Dienststelle, gilt er mit der Betrauung als an die Dienststelle dienstzugeteilt, in der sich dieser Arbeitsplatz befindet.
-(7) Der Vertragsbedienstete kann von einem im Abs. 5 angeführten Arbeitsplatz jederzeit ohne Angabe von Gründen abberufen werden.
+(7) Der Vertragsbedienstete kann von einem im Abs. 1a oder 5 angeführten Arbeitsplatz jederzeit ohne Angabe von Gründen abberufen werden.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40093700","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 69","id":"NOR40201508","since":"2018-01-08","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Einstufungsänderung als Folge einer Verwendungsänderung**
 § 69. (1) Ändert sich die Verwendung des Vertragsbediensteten in einem von § 68 oder von Abs. 9 nicht erfassten Fall und ist die neue Verwendung
@@ -2667,7 +2671,7 @@ zu besetzen.
 (5) In Dienstbereichen, in denen es nach der Natur des Dienstes notwendig ist, die Vertragsbediensteten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, bedarf eine Verwendungsänderung, mit der die bisherige Einstufung in eine andere Bewertungsgruppe derselben Entlohnungsgruppe geändert wird, nicht des Einverständnisses des Vertragsbediensteten. An die Stelle der bisherigen Einstufung tritt von Gesetzes wegen die Einstufung in jene Bewertungsgruppe, der der neue Arbeitsplatz zugeordnet ist. Abs. 3 ist in diesen Fällen nicht anzuwenden.
 (6) Eine Einstufungsänderung nach den Abs. 1 bis 5 oder 9 oder nach § 68 bewirkt unmittelbar eine entsprechende Änderung der Entlohnung. Für die Anwendung dieser Bestimmungen ist es unmaßgeblich, ob die Verwendungsänderung im Zuge einer Versetzung erfolgt oder nicht.
 (7) Ein Vertragsbediensteter bleibt in seiner bisherigen Einstufung, wenn er
-- 1. mit einem Arbeitsplatz in einem Kabinett eines Bundesministers oder in einem Büro eines Staatssekretärs oder in einem Büro eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes angeführten obersten Organs des Bundes betraut wird, der nicht einer der Bewertungsgruppen v1/5 bis v1/7 angehört, und
+- 1. mit einem Arbeitsplatz in einem Kabinett eines Bundesministers oder in einem Büro eines Staatssekretärs oder in einem Büro eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes angeführten obersten Organs des Bundes oder im Büro der Sprecherin der Bundesregierung oder des Sprechers der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG oder mit dem Arbeitsplatz des Leiters des Büros einer Generalsekretärin oder eines Generalsekretärs gemäß § 7 Abs. 11 BMG betraut wird, der nicht einer der Bewertungsgruppen v1/5 bis v1/7 angehört, und
 - 2. während dieser Zeit mit keinem anderen Arbeitsplatz dauernd oder gemäß § 68 Abs. 1 betraut ist.
 Verbleibt der Vertragsbedienstete im Fall einer Betrauung nach Z 1 weiterhin im Personalstand einer anderen Dienststelle, gilt er mit der Betrauung als an die Dienststelle dienstzugeteilt, in der sich der neue Arbeitsplatz befindet.
 (8) Eine Betrauung gemäß Abs. 7 Z 1 gilt während der ersten drei Jahre solcher Verwendungen nicht als dauernde Betrauung im Sinne der dienst- und besoldungsrechtlichen Bestimmungen. Nach Ablauf dieser Frist ist eine dauernde Betrauung mit dem Arbeitsplatz zulässig, wenn der Vertragsbedienstete nicht mit einem anderen Arbeitsplatz dauernd oder gemäß § 68 Abs. 1 betraut ist.
@@ -2825,7 +2829,7 @@ Verbleibt der Vertragsbedienstete im Fall einer Betrauung nach Z 1 weiterhin im 
 (6) Während der Ausbildungsphase am Beginn des Dienstverhältnisses nach § 66 besteht kein Anspruch auf Funktionszulage.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40199976","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 74","id":"NOR40201509","since":"2018-01-08","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Fixes Monatsentgelt**
 § 74. (1) Dem Vertragsbediensteten der Bewertungsgruppen v1/5, v1/6 und v1/7 gebührt anstelle des Monatsentgelts nach den §§ 71 oder 72 und einer Funktionszulage ein fixes Monatsentgelt nach Abs. 2.
@@ -2839,6 +2843,7 @@ Verbleibt der Vertragsbedienstete im Fall einer Betrauung nach Z 1 weiterhin im 
 - 3. in der Bewertungsgruppe v1/7
   - a) für die ersten fünf Jahre 9 348,8 €,
   - b) ab dem sechsten Jahr 9 994,6 €.
+Abweichend davon gebührt der oder dem Vertragsbediensteten bei Verwendung als Generalsekretärin oder Generalsekretär gemäß § 7 Abs. 11 BMG oder als Sprecherin der Bundesregierung oder Sprecher der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG ein fixes Monatsentgelt in der Höhe des Fixgehalts nach § 31 Abs. 2 Z 3 lit. b GehG.
 (3) Auf die Vorrückung in das höhere Fixgehalt der betreffenden Bewertungsgruppe sind
 - 1. § 29c, § 29e Abs. 5 und § 29h Abs. 2 anzuwenden und
 - 2. Zeiten einzurechnen, die
@@ -2848,10 +2853,10 @@ Verbleibt der Vertragsbedienstete im Fall einer Betrauung nach Z 1 weiterhin im 
 (5) Wird ein Vertragsbediensteter der Bewertungsgruppe v1/5, v1/6 oder v1/7 in eine andere Entlohnungsgruppe eingestuft, kommt für ihn eine allfällige Ergänzungszulage nach § 15a nicht in Betracht.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40089038","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 75","id":"NOR40201510","since":"2018-01-08","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Ergänzungszulage aus Anlaß einer Einstufungsänderung**
-§ 75. (1) Wird ein Vertragsbediensteter in eine niedrigere Bewertungsgruppe seiner Entlohnungsgruppe eingestuft, gebührt ihm eine Ergänzungszulage, wenn das jeweilige Monatsentgelt in der neuen Verwendung niedriger ist als das Monatsentgelt, auf das der Vertragsbedienstete bisher Anspruch gehabt hat.
+§ 75. (1) Wird ein Vertragsbediensteter in eine niedrigere Bewertungsgruppe seiner Entlohnungsgruppe eingestuft oder von einem Arbeitsplatz gemäß § 68 Abs. 1a abberufen, gebührt ihm eine Ergänzungszulage, wenn das jeweilige Monatsentgelt in der neuen Verwendung niedriger ist als das Monatsentgelt, auf das der Vertragsbedienstete bisher Anspruch gehabt hat.
 (2) Die Höhe der Ergänzungszulage ergibt sich aus der Differenz zwischen
 - 1. dem jeweiligen Monatsentgelt, auf das der Vertragsbedienstete nach seiner Abberufung Anspruch hat, und
 - 2. dem Monatsentgelt, das dem Vertragsbediensteten auf seinem bisherigen Arbeitsplatz zukommen würde.
@@ -2861,6 +2866,7 @@ Spätere Vorrückungen sind nur bei dem in Z 1 angeführten Monatsentgelt zu ber
 - 2. der Vertragsbedienstete neuerlich in dieselbe oder in eine höhere Bewertungsgruppe eingestuft wird als jene, der er vor der Abberufung, die den Anspruch auf Ergänzungszulage begründete, angehörte, oder
 - 3. der Vertragsbedienstete der Aufforderung des Dienstgebers, sich um eine bestimmte ausgeschriebene Funktion zu bewerben, nicht nachkommt, oder
 - 4. der Zeitraum der befristeten Bestellung des Vertragsbediensteten gemäß § 68 bei Beibehalten des Arbeitsplatzes enden würde.
+Im Falle einer Abberufung von einem Arbeitsplatz gemäß § 68 Abs. 1a ist Z 2 nur anzuwenden, wenn eine weitere Betrauung als Generalsekretärin oder Generalsekretär gemäß § 7 Abs. 11 BMG oder als Sprecherin der Bundesregierung oder Sprecher der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG erfolgt, und Z 3 nicht anzuwenden.
 (4) Voraussetzung für das Erlöschen nach Abs. 3 Z 3 ist, daß
 - 1. die ausgeschriebene Funktion derselben Bewertungsgruppe zugeordnet ist wie die Funktion, von der der Vertragsbedienstete abberufen worden ist,
 - 2. der Vertragsbedienstete die Ernennungserfordernisse und sonstigen ausbildungsbezogenen Ausschreibungsbedingungen für den ausgeschriebenen Arbeitsplatz erfüllt, und
@@ -2878,11 +2884,17 @@ sind 86,35% des bisherigen fixen Monatsentgelts der Bemessung der Ergänzungszul
 (8) Eine Ergänzungszulage nach den Abs. 1 bis 7 gebührt nicht, wenn
 - 1. der Vertragsbedienstete in ein anderes Entlohnungsschema oder in eine andere Entlohnungsgruppe überstellt wird oder
 - 2. der neue Arbeitsplatz einer höheren Entlohnungsgruppe zugeordnet ist als die bisherige Funktion oder
-- 3. die nach § 68 Abs. 1 oder 4 vorgesehene Dauer einer zeitlich begrenzten Funktion ohne Weiterbestellung endet oder im Falle einer vorzeitigen Abberufung aus einer zeitlich begrenzten Funktion die nach § 68 Abs. 1 oder 4 ursprünglich vorgesehene Funktionsdauer abläuft oder
-- 4. der Vertragsbedienstete von einem Arbeitsplatz im Kabinett eines Bundesministers oder im Büro eines Staatssekretärs oder im Büro eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes angeführten obersten Organs des Bundes abberufen wird, wenn er nicht am Tag der Wirksamkeit der Abberufung Verwendungszeiten nach Abs. 9 von mindestens drei Jahren aufweist.
+- 3. die nach § 68 Abs. 1, 1a oder 4 vorgesehene Dauer einer zeitlich begrenzten Funktion ohne Weiterbestellung endet oder im Falle einer vorzeitigen Abberufung aus einer zeitlich begrenzten Funktion die nach § 68 Abs. 1, 1a oder 4 ursprünglich vorgesehene Funktionsdauer abläuft oder
+- 4. die oder der Vertragsbedienstete von
+  - a) einer Funktion gemäß § 68 Abs. 1a oder
+  - b) dem Arbeitsplatz der Leiterin oder des Leiters des Büros einer Generalsekretärin oder eines Generalsekretärs gemäß § 7 Abs. 11 BMG oder
+  - c) einem Arbeitsplatz im Kabinett einer Bundesministerin oder eines Bundesministers oder im Büro einer Staatssekretärin oder eines Staatssekretärs oder im Büro eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes angeführten obersten Organs des Bundes oder im Büro der Sprecherin der Bundesregierung oder des Sprechers der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG
+abberufen wird, wenn sie oder er nicht am Tag der Wirksamkeit der Abberufung Verwendungszeiten nach Abs. 9 von mindestens drei Jahren aufweist oder
+- 5. eine oder ein Vertragsbediensteter von einer Funktion gemäß § 68 Abs. 1a abberufen wird, wenn sie oder er die vor der Betrauung mit dieser Funktion ausgeübte Funktion während dieser Betrauung weiterhin ausgeübt oder weiterhin dem Personalstand einer anderen Dienststelle angehört hat.
 (9) Verwendungszeiten im Sinne des Abs. 8 Z 4 sind bei Abberufung von einem
-- 1. im § 68 Abs. 5 angeführten Arbeitsplatz alle Verwendungen auf Arbeitsplätzen der Bewertungsgruppen v1/5, v1/6 oder v1/7 oder auf zumindest gleichwertigen Arbeitsplätzen im Dienst einer inländischen Gebietskörperschaft,
-- 2. im § 69 Abs. 7 Z 1 angeführten Arbeitsplatz alle Verwendungen auf Arbeitsplätzen im Kabinett eines Bundesministers oder im Büro eines Staatssekretärs oder im Büro eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes angeführten obersten Organs des Bundes.
+- 1. im § 68 Abs. 1a oder 5 angeführten Arbeitsplatz alle Verwendungen auf Arbeitsplätzen der Bewertungsgruppen v1/5, v1/6 oder v1/7 oder auf zumindest gleichwertigen Arbeitsplätzen im Dienst einer inländischen Gebietskörperschaft,
+- 2. im § 69 Abs. 7 Z 1 angeführten Arbeitsplatz alle Verwendungen auf Arbeitsplätzen im Kabinett eines Bundesministers oder im Büro eines Staatssekretärs oder im Büro eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes angeführten obersten Organs des Bundes oder im Büro der Sprecherin der Bundesregierung oder des Sprechers der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG,
+- 3. im Abs. 8 Z 4 lit. b angeführten Arbeitsplatz alle Verwendungen auf Arbeitsplätzen als Leiterin oder Leiter des Büros einer Generalsekretärin oder eines Generalsekretärs nach § 7 Abs. 11 BMG.
 (10) Ist ein Anspruch auf Ergänzungszulage nach den Abs. 1 bis 7 in einem befristeten Dienstverhältnis entstanden, endet dieser Anspruch spätestens mit der Umwandlung dieses Dienstverhältnisses in ein unbefristetes.
 (11) Ist ein Vertragsbediensteter des Entlohnungsschemas v dauernd mit einem im § 254 Abs. 16 BDG 1979 angeführten Arbeitsplatz betraut, gebührt ihm eine Ergänzungszulage. Diese Ergänzungszulage ist unter Berücksichtigung der ausgeübten Funktion und des Unterschiedes der hiefür gemäß § 36a des Gehaltsgesetzes 1956 gebührenden Vergleichsbezüge zu bemessen. Sie darf die durchschnittliche Höhe nicht übersteigen, in der sie einem Beamten einer der Entlohnungsgruppe des Vertragsbediensteten gleichwertigen Verwendungsgruppe in der betreffenden Verwendung für die Dauer des Zeitraumes gebühren würde, in dem der Bezug dieses Beamten gemäß § 36a des Gehaltsgesetzes 1956 mit dem alten Bezug im Laufbahndurchschnitt zu vergleichen ist.
 
@@ -2910,7 +2922,7 @@ sind 86,35% des bisherigen fixen Monatsentgelts der Bemessung der Ergänzungszul
 § 78. § 40a Abs. 1 und 3 bis 5, § 40b Abs. 1 bis 5 und § 40c Abs. 1 bis 4 und 6 des Gehaltsgesetzes 1956 sind auf entsprechend verwendete Vertragsbedienstete der Entlohnungsschemata v und h mit der Maßgabe anzuwenden, dass an die Stelle der im § 40b Abs. 5 und im § 40c Abs. 4 des Gehaltsgesetzes 1956 angeführten Arten von Teilbeschäftigungen eine Teilbeschäftigung oder Teilzeitbeschäftigung des Vertragsbediensteten tritt. § 40c Abs. 6 des Gehaltsgesetzes 1956 ist auf entsprechend verwendete Vertragsbedienstete des Entlohnungsschemas v mit der Maßgabe anzuwenden, dass an die Stelle der Zugehörigkeit zum Dienststand das Bestehen des Dienstverhältnisses des Vertragsbediensteten tritt.
 
 ## § 78a
-<!-- {"label":"§ 78a","id":"NOR40160478","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 78a","id":"NOR40206395","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Pensionskassenvorsorge**
 § 78a. (1) Der Bund hat allen
@@ -2955,7 +2967,7 @@ Die Aufhebung der Verordnung kann in den Fällen der lit. a und lit. b nur erfol
 § 79. Für Organe, die mit Aufgaben der Bundesverwaltung betraut sind und für die keine dienstrechtliche Regelung über die Amtsverschwiegenheit besteht, gilt § 46 Abs. 1 bis 4 BDG 1979.
 
 ## § 79a
-<!-- {"label":"§ 79a","id":"NOR40189349","since":"2016-07-31","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 79a","id":"NOR40206397","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Abschnitt VIII**
 **Übergangsbestimmungen**
@@ -3118,7 +3130,7 @@ einschließlich unmittelbar daran anschließender dienstfreier Tage bleiben auß
 (4) Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil der Vergütung.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40115587","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 87","id":"NOR40206427","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Vertragsbedienstete in Unteroffiziersfunktion in einer Verwendung des Krankenpflegedienstes**
 § 87. (1) Einem Vertragsbediensteten, der
@@ -3814,7 +3826,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 § 96a. Zum Zweck der eindeutigen Identifikation in dienstlichen Belangen darf eine aus der ZMR-Zahl (§ 16 Abs. 4 des Meldegesetzes 1991, BGBl. Nr. 9/1992) durch bereichsspezifische Verschlüsselung abgeleitete Personenkennzeichnung abweichend vom § 1 Abs. 1 bei allen Bundesbediensteten, die nicht Beamte sind, verwendet werden.
 
 ## § 96b
-<!-- {"label":"§ 96b","id":"NOR40047779","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 96b","id":"NOR40206426","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Ausgleichstaxe nach dem Behinderteneinstellungsgesetz**
 § 96b. Die dem Dienstgeber Republik Österreich zentral zu verrechnende Ausgleichstaxe nach § 9 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, ist vom Bundeskanzler nach dem Verursacherprinzip je Kalenderjahr im Nachhinein den einzelnen Bundesministerien weiterzuverrechnen. Diese Bestimmung ist abweichend von § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
