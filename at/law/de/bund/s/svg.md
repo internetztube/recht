@@ -70,7 +70,7 @@ language_status: "official"
 (4) Ein qualifizierter VDA hat die Dauer der Aussetzung in seiner Zertifikatsdatenbank gemäß Art. 24 Abs. 2 lit. k eIDAS-VO zu registrieren und den Status der Aussetzung während der Dauer der Aussetzung elektronisch jederzeit allgemein zugänglich zu veröffentlichen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40184736","since":"2016-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR40211751","since":"2018-01-08","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Bestätigungsstelle**
 § 7. (1) Die Konformität qualifizierter elektronischer Signatur- und Siegelerstellungseinheiten mit den Anforderungen des Anhangs II der eIDAS-VO wird durch eine Bestätigungsstelle oder eine in einem anderen Mitgliedstaat der Europäischen Union gemäß Art. 30 Abs. 1 eIDASVO benannte Stelle zertifiziert. Sofern eine Zertifizierung gemäß Art. 30 Abs. 3 lit. b eIDAS-VO vorgenommen wird, ist die Gleichwertigkeit des Sicherheitsniveaus von der Bestätigungsstelle oder benannten Stelle nach dem Stand der Technik zu beurteilen. Eine Einrichtung ist zur Wahrnehmung der einer Bestätigungsstelle zugewiesenen Aufgaben geeignet, wenn sie
@@ -80,7 +80,7 @@ language_status: "official"
 - 4. die erforderliche Unabhängigkeit, Unparteilichkeit und Unbefangenheit sicherstellt.
 Darüber hinaus sind die von der EU-Kommission gemäß Art. 30 Abs. 4 eIDAS-VO zu erlassenden besonderen Kriterien maßgeblich.
 (2) Eine Bestätigungsstelle kann zur Erfüllung der ihr nach Abs. 1 zugewiesenen Aufgaben von anderen Einrichtungen oder Stellen Prüfberichte zu technischen Komponenten und Verfahren einholen.
-(3) Der Bundeskanzler hat mit Verordnung festzustellen, dass eine Einrichtung als Bestätigungsstelle geeignet ist. Die Eignung ist festzustellen, wenn die Einrichtung nach ihren Statuten oder Satzungen oder nach ihrem Gesellschaftsvertrag, nach ihrer Organisation und nach ihrem Sicherheits- und Finanzierungskonzept die in Abs. 1 genannten Anforderungen erfüllt. Eine solche Verordnung darf nur erlassen werden, wenn die Bereitschaft der betreffenden Einrichtung zur Wahrnehmung der Aufgaben besteht.
+(3) Der Bundesminister für Digitalisierung und Wirtschaftsstandort hat mit Verordnung festzustellen, dass eine Einrichtung als Bestätigungsstelle geeignet ist. Die Eignung ist festzustellen, wenn die Einrichtung nach ihren Statuten oder Satzungen oder nach ihrem Gesellschaftsvertrag, nach ihrer Organisation und nach ihrem Sicherheits- und Finanzierungskonzept die in Abs. 1 genannten Anforderungen erfüllt. Eine solche Verordnung darf nur erlassen werden, wenn die Bereitschaft der betreffenden Einrichtung zur Wahrnehmung der Aufgaben besteht.
 (4) Die organisatorische Aufsicht über die Bestätigungsstelle obliegt der Aufsichtsstelle (§ 12).
 (5) Die Aufsichtsstelle (§ 12) hat die Notifizierung gemäß Art. 31 Abs. 1 eIDASVO durchzuführen.
 
@@ -94,12 +94,12 @@ Darüber hinaus sind die von der EU-Kommission gemäß Art. 30 Abs. 4 eIDAS-VO z
 (2) Erfolgt die Ausstellung nicht in persönlicher Anwesenheit, können auch sonstige Identifizierungsmethoden, die eine gleichwertige Sicherheit hinsichtlich der Verlässlichkeit bei der persönlichen Anwesenheit bieten, angewendet werden (Art. 24 Abs. 1 lit. d eIDAS-VO). Dabei ist insbesondere auf eine erfolgte Identifizierung anhand eines Nachweises iSd Abs. 1, die von einer vertrauenswürdigen Stelle durchgeführt wurde, zurückzugreifen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40184738","since":"2016-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR40211752","since":"2018-01-08","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Beendigungsplan und Vertrauensinfrastruktur**
 § 9. (1) Ein qualifizierter VDA hat der Aufsichtsstelle zumindest drei Wochen im Vorhinein die geplante Einstellung seiner Tätigkeit anzuzeigen.
 (2) Sofern der qualifizierte VDA qualifizierte Zertifikate ausstellt, hat er die im Zeitpunkt der Einstellung seiner Tätigkeit gültigen qualifizierten Zertifikate zu widerrufen oder dafür Sorge zu tragen, dass zumindest seine Zertifikatsdatenbank von einem anderen qualifizierten VDA übernommen werden kann und wird. Auch im Fall des Widerrufs der qualifizierten Zertifikate hat der qualifizierte VDA sicherzustellen, dass die Zertifikatsdatenbank weitergeführt wird; kommt er dieser Verpflichtung nicht nach, so hat die Aufsichtsstelle als Teil ihrer Vertrauensinfrastruktur (§ 14 Abs. 3) für die Weiterführung der Zertifikatsdatenbank auf Kosten des qualifizierten VDA Sorge zu tragen.
-(3) Ein Widerruf der gültigen qualifizierten Zertifikate gemäß Abs. 2 ist nur dann zulässig, wenn die Aufsichtsstelle auf Antrag des Bundeskanzlers feststellt, dass deren Weiterführung nicht im öffentlichen Interesse gelegen ist. Ist der Widerruf unzulässig, hat der Bund für deren Weiterführung Sorge zu tragen. Der qualifizierte VDA hat zu diesem Zweck dem Bund alle notwendigen Mittel und Informationen zu übergeben.
+(3) Ein Widerruf der gültigen qualifizierten Zertifikate gemäß Abs. 2 ist nur dann zulässig, wenn die Aufsichtsstelle auf Antrag des Bundesministers für Digitalisierung und Wirtschaftsstandort feststellt, dass deren Weiterführung nicht im öffentlichen Interesse gelegen ist. Ist der Widerruf unzulässig, hat der Bund für deren Weiterführung Sorge zu tragen. Der qualifizierte VDA hat zu diesem Zweck dem Bund alle notwendigen Mittel und Informationen zu übergeben.
 (4) Die Signatoren und Siegelersteller sind von der Einstellung der Tätigkeit sowie vom Widerruf, der Übernahme oder der Weiterführung unverzüglich zu verständigen.
 
 ## § 10
@@ -175,28 +175,28 @@ Darüber hinaus sind die von der EU-Kommission gemäß Art. 30 Abs. 4 eIDAS-VO z
 (7) Im Straferkenntnis können die Gegenstände, mit denen die strafbare Handlung begangen wurde, für verfallen erklärt werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40184746","since":"2016-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR40211753","since":"2018-01-08","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **6. Abschnitt**
 **Schlussbestimmungen**
 **Verordnung über Elektronische Signaturen und Vertrauensdienste für elektronische Transaktionen**
-§ 17. (1) Der Bundeskanzler hat mit Verordnung die nach dem jeweiligen Stand der Wissenschaft und Technik zur Durchführung dieses Bundesgesetzes erforderlichen Rechtsvorschriften zu erlassen über
+§ 17. (1) Der Bundesminister für Digitalisierung und Wirtschaftsstandort hat mit Verordnung die nach dem jeweiligen Stand der Wissenschaft und Technik zur Durchführung dieses Bundesgesetzes erforderlichen Rechtsvorschriften zu erlassen über
 - 1. die Festsetzung pauschaler kostendeckender Gebühren für die Leistungen der Aufsichtsstelle und der RTR-GmbH sowie die Vorschreibung dieser Gebühren und
 - 2. die Zuverlässigkeit eines qualifizierten VDA und seines Personals.
-(2) Der Bundeskanzler hat im Einvernehmen mit dem Bundesminister für Justiz mit Verordnung die nach dem jeweiligen Stand der Wissenschaft und Technik zur Durchführung dieses Bundesgesetzes erforderlichen Rechtsvorschriften zu erlassen über
+(2) Der Bundesminister für Digitalisierung und Wirtschaftsstandort hat im Einvernehmen mit dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz mit Verordnung die nach dem jeweiligen Stand der Wissenschaft und Technik zur Durchführung dieses Bundesgesetzes erforderlichen Rechtsvorschriften zu erlassen über
 - 1. nähere Anforderungen an qualifizierte Zertifikate und den Antrag auf deren Ausstellung und
 - 2. nähere Anforderungen an die Zertifikatsdatenbank und deren Weiterführung durch die Aufsichtsstelle.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40184747","since":"2016-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR40211754","since":"2018-01-08","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Vollziehung**
 § 18. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich der §§ 4 und 11 der Bundesminister für Justiz,
+- 1. hinsichtlich der §§ 4 und 11 der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz,
 - 2. hinsichtlich der §§ 12 bis 15 der Bundesminister für Verkehr, Innovation und Technologie,
-- 3. hinsichtlich der §§ 10 Abs. 2 und 16 der Bundeskanzler,
-- 4. hinsichtlich des § 12 Abs. 2 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Justiz und dem Bundesminister für Finanzen und
-- 5. hinsichtlich der übrigen Bestimmungen der Bundeskanzler im Einvernehmen mit dem Bundesminister für Justiz.
+- 3. hinsichtlich der §§ 10 Abs. 2 und 16 der Bundesminister für Digitalisierung und Wirtschaftsstandort,
+- 4. hinsichtlich des § 12 Abs. 2 der Bundesminister für Digitalisierung und Wirtschaftsstandort im Einvernehmen mit dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz und dem Bundesminister für Finanzen und
+- 5. hinsichtlich der übrigen Bestimmungen der Bundesminister für Digitalisierung und Wirtschaftsstandort im Einvernehmen mit dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40184748","since":"2016-07-01"} -->
