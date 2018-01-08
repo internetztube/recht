@@ -74,11 +74,11 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, dass die P
 (4) Abweichend von Abs. 1 Z 2 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2007 7,5 vH und ab dem Jahr 2008 7,65 vH.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40114694","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 8","id":"NOR40210888","since":"2018-01-08","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Verfahren**
 § 8. (1) Über Anträge auf Zuerkennung der Sonderunterstützung entscheidet die Versicherungsanstalt für Eisenbahnen und Bergbau.
-(2) Die Versicherungsanstalt für Eisenbahnen und Bergbau hat die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz zu vollziehen.
+(2) Die Versicherungsanstalt für Eisenbahnen und Bergbau hat die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich nach den Weisungen der Bundesministerin oder des Bundesministers für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu vollziehen.
 (3) Bei Streit über den Anspruch auf Sonderunterstützung oder ihre Höhe sind die Bestimmungen über das Verfahren in Leistungssachen nach dem siebenten Teil Abschnitt II des Allgemeinen Sozialversicherungsgesetzes sinngemäß anzuwenden.
 
 ## § 9
@@ -99,9 +99,9 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, dass die P
 § 11. Personen, die Sonderunterstützung beantragt haben und hiefür mit Ausnahme der Wartezeit gemäß § 1 Abs. 1 die Voraussetzungen erfüllen, ist von der Versicherungsanstalt für Eisenbahnen und Bergbau bis zur Leistungsfeststellung ein Vorschuß gemäß § 368 Abs. 2 ASVG zu gewähren. Dieser Vorschuß ist auf die später gewährte Sonderunterstützung anzurechnen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40059398","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+<!-- {"label":"§ 12","id":"NOR40210892","since":"2018-01-08","amended_by":"BGBl. I Nr. 100/2018"} -->
 
-§ 12. (1) Der Bund hat der Versicherungsanstalt für Eisenbahnen und Bergbau aus der Gebarung Arbeitsmarktpolitik (§ 1 des Arbeitsmarktpolitik-Finanzierungsgesetzes, BGBl. Nr. 315/1994) die in der nach den Rechnungsvorschriften für die Sozialversicherungsträger zu erstellenden gesonderten Erfolgsrechnung nachgewiesenen Aufwendungen für die Sonderunterstützung, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen nach diesem Bundesgesetz zu ersetzen. Die anteiligen Verwaltungsaufwendungen können pauschal ermittelt und vom Bund in der Höhe des festgesetzten Pauschalbetrages ersetzt werden. Der Bundesminister für Arbeit und Soziales hat den Pauschalbetrag im Einvernehmen mit dem Bundesminister für Finanzen und nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger festzusetzen.
+§ 12. (1) Der Bund hat der Versicherungsanstalt für Eisenbahnen und Bergbau aus der Gebarung Arbeitsmarktpolitik (§ 1 des Arbeitsmarktpolitik-Finanzierungsgesetzes, BGBl. Nr. 315/1994) die in der nach den Rechnungsvorschriften für die Sozialversicherungsträger zu erstellenden gesonderten Erfolgsrechnung nachgewiesenen Aufwendungen für die Sonderunterstützung, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen nach diesem Bundesgesetz zu ersetzen. Die anteiligen Verwaltungsaufwendungen können pauschal ermittelt und vom Bund in der Höhe des festgesetzten Pauschalbetrages ersetzt werden. Die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat den Pauschalbetrag im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen und nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger festzusetzen.
 (2) Der Bund hat der Versicherungsanstalt für Eisenbahnen und Bergbau den gemäß Abs. 1 gebührenden Kostenersatz jeweils monatlich in der Höhe der zu erwartenden anteiligen Aufwendungen zu bevorschussen.
 
 ## § 13
@@ -146,6 +146,12 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, dass die P
 
 **Verweisungen**
 § 19. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40210894","since":"2018-01-08","amended_by":"BGBl. I Nr. 100/2018"} -->
+
+**Vollziehung**
+§ 20. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12112118","since":"1996-05-01","amended_by":"BGBl. Nr. 411/1996"} -->
