@@ -43,7 +43,7 @@ beinhalten.
 (4) Soll die Leitung einer Gruppe in einer Zentralstelle mit der Leitung einer der ihr zugeordneten Abteilungen verbunden sein, findet auf die Ausschreibung der Gruppenleitung anstelle der Abschnitte III bis V der Abschnitt Va sinngemäß Anwendung, wenn der Arbeitsplatz der Funktionsgruppe 7 der Verwendungsgruppe A 1 oder M BO 1 oder der Funktionsgruppe 12 der Verwendungsgruppe E 1 zugeordnet ist. § 15b Abs. 2 zweiter Satz gilt mit der Maßgabe, dass an die Stelle der betreffenden Sektion die betreffende Gruppe tritt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40172025","since":"2015-07-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40205772","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Leitung von nachgeordneten Dienststellen**
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
@@ -84,7 +84,7 @@ beinhalten.
 Leitung einer in den Z 1 bis 10 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung und Sport, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40172026","since":"2015-07-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40205773","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Sonstige auszuschreibende Arbeitsplätze**
 § 4. (1) Vor der Betrauung einer Person mit einem Arbeitsplatz bei einer nachgeordneten Dienststelle, der nicht unter § 3 fällt, ist dieser auszuschreiben, wenn dieser Arbeitsplatz
@@ -104,7 +104,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 § 4a. Eine Ausschreibung nach den §§ 2 bis 4 hat auch dann stattzufinden, wenn sich mehr als die Hälfte der Aufgaben des von einer Organisationsänderung betroffenen Arbeitsplatzes (Funktion) ändert.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40172027","since":"2015-07-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40205774","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Abschnitt III**
 **Ausschreibung und Bewerbung**
@@ -130,7 +130,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 (3) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke, wie zB „Bewerber“, „Beamter“, „Inhaber der Funktion“, „Leiter“, „Vorsitzender“, umfassen Frauen und Männer gleichermaßen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40229842","since":"2015-07-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 7","id":"NOR40229885","since":"2018-01-08","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Abschnitt IV**
 **Arten und Zusammensetzung der Begutachtungskommissionen**
@@ -176,7 +176,7 @@ einzurichten.
 (4) Die Eignung ist insbesondere auf Grund der bisherigen Berufserfahrung und einschlägigen Verwendung der Bewerber, ihrer Fähigkeit zur Menschenführung, ihrer organisatorischen Fähigkeiten und wenn der Bewerber bereits in einem öffentlichen Dienstverhältnis steht auf Grund der bisher erbrachten Leistungen festzustellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40115481","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 10","id":"NOR40205776","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Gutachten**
 § 10. (1) Die Begutachtungskommission hat nach den erforderlichen Erhebungen und unter Berücksichtigung ihrer Ergebnisse der ausschreibenden Stelle ein begründetes Gutachten zu erstatten. Das Gutachten hat zu enthalten:
@@ -304,7 +304,7 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 (2) Macht der Inhaber der Funktion im Fall des § 17 Abs. 1 von seinem Antragsrecht innerhalb der Frist von zwei Wochen keinen Gebrauch, lehnt er eine neuerliche Betrauung mit der Funktion schriftlich ab oder entscheidet der Leiter der zuständigen Zentralstelle nach Abgabe des Gutachtens der Weiterbestellungskommission neuerdings auf Nichtweiterbestellung, so ist ein Ausschreibungsverfahren nach Abschnitt III durchzuführen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40146281","since":"2013-04-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 20","id":"NOR40205777","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Abschnitt VII**
 **Aufnahme in den Bundesdienst**
@@ -342,7 +342,7 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 (6) Betrifft die Ausschreibung einen Arbeitsplatz einer in Funktionsgruppen gegliederten Verwendungsgruppe des Allgemeinen Verwaltungsdienstes, des Exekutivdienstes oder des Militärischen Dienstes und soll dieser Arbeitsplatz von Beginn an im Rahmen eines öffentlich-rechtlichen Dienstverhältnisses besetzt werden, so ist in der Ausschreibung auch bekanntzugeben, welcher Funktionsgruppe der Arbeitsplatz zugeordnet ist oder ob es sich um einen der Grundlaufbahn zugeordneten Arbeitsplatz handelt. Ebenso ist in der Ausschreibung auf Art und Dauer der abweichenden Einstufung des Beamten in der Ausbildungsphase hinzuweisen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40146278","since":"2013-04-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 23","id":"NOR40205778","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Verlautbarung**
 § 23. (1) Die Ausschreibung ist auf der beim Bundeskanzleramt eingerichteten Website „Karriere Öffentlicher Dienst“ zu veröffentlichen.
@@ -548,7 +548,7 @@ keine Parteistellung.
 (3) Die Bewerber und Bewerberinnen haben für die Teilnahme an der Eignungsprüfung keinen Kostenersatz zu leisten.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40048706","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 41","id":"NOR40205857","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Erstellung der Tests**
 § 41. (1) Die Tests sind vom Bundeskanzleramt auszuarbeiten. Das Bundeskanzleramt hat die speziellen Anforderungen für einzelne Verwendungen im Einvernehmen mit den zuständigen Zentralstellen festzulegen.
@@ -559,7 +559,7 @@ keine Parteistellung.
 (4) Die für die Durchführung der Tests und für die wissenschaftliche Neu- und Weiterentwicklung von Testverfahren erforderlichen Daten dürfen automationsunterstützt verarbeitet werden. Diese Daten dürfen nur von den mit diesen Aufgaben betrauten Bediensteten und nur für die angeführten Zwecke verwendet werden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40048707","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 42","id":"NOR40205780","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Auswertung der Tests**
 § 42. (1) Soweit dies möglich ist, sind die Tests für die Auswertung zu anonymisieren.
@@ -574,7 +574,7 @@ keine Parteistellung.
 § 43. Die näheren Bestimmungen über die Durchführung der Eignungsprüfung und die Erstellung und Auswertung der Tests sind durch Verordnung der Bundesregierung festzusetzen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40048708","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 44","id":"NOR40205781","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Ergebnis der Eignungsprüfung**
 § 44. (1) Vor dem Test ist vom Bundeskanzleramt eine Mindestpunktezahl festzusetzen. Bewerber und Bewerberinnen, die diese Mindestpunktezahl nicht erreichen, scheiden aus dem weiteren Aufnahmeverfahren aus.
@@ -632,7 +632,7 @@ keine Parteistellung.
 - 2. alle Kommissionsmitglieder dem vom Vorsitzenden oder von der Vorsitzenden vorgeschlagenen Entwurf des Gutachtens ihre schriftliche Zustimmung erteilen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40048709","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 49","id":"NOR40205782","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Aufnahmegespräch**
 § 49. (1) Im Falle des § 48 Abs. 2 Z 1 sind
@@ -953,18 +953,19 @@ ab dem Tag der Befassung zu übermitteln.
 § 81. Widerspricht die nach § 80 getroffene Entscheidung dem Gutachten der Aufnahmekommission, so sind der Aufnahmekommission die Gründe mitzuteilen, die für diese Entscheidung maßgebend waren.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12105104","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 82","id":"NOR40201498","since":"2018-01-08","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Abschnitt VIII**
 **Übergangs- und Schlußbestimmungen**
 **Andere Ausschreibungs- und Aufnahmeverfahren**
-§ 82. In anderen Bundesgesetzen enthaltene Bestimmungen über
+§ 82. (1) In anderen Bundesgesetzen enthaltene Bestimmungen über
 - 1. die Ausschreibung von Funktionen oder Planstellen oder
 - 2. Betrauungen mit Arbeitsplätzen
 sind anstelle dieses Bundesgesetzes anzuwenden.
+(2) Hinsichtlich der Betrauung als Generalsekretärin oder Generalsekretär im Sinne des § 7 Abs. 11 BMG, als Sprecherin der Bundesregierung oder Sprecher der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG, als Leiterin oder Leiter des Büros des Generalsekretariats oder als Leiterin oder Leiter des Büros der Sprecherin der Bundesregierung oder des Sprechers der Bundesregierung findet dieses Bundesgesetz keine Anwendung.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40115495","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 83","id":"NOR40205784","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Ausnahmen von der Anwendung des Abschnittes VII**
 § 83. (1) Abschnitt VII ist auf die Besetzung von Planstellen für folgende Verwendungen nicht anzuwenden:
