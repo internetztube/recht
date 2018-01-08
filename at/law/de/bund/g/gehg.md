@@ -294,7 +294,7 @@ entspricht.
 Spätere Vorrückungen sind sowohl beim Monatsbezug gemäß Z 1 als auch bei demjenigen gemäß Z 2 zu berücksichtigen.
 
 ## § 12i
-<!-- {"label":"§ 12i","id":"NOR40185638","since":"2015-03-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 12i","id":"NOR40206469","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Bezüge während einer Betrauung gemäß § 141 Abs. 2 Z 1 oder gemäß § 141a Abs. 9 BDG 1979**
 § 12i. (1) Der Beamtin oder dem Beamten gebührt für die Dauer einer Betrauung gemäß § 141 Abs. 2 Z 1 oder gemäß § 141a Abs. 9 BDG 1979 an Stelle des für ihre oder seine Besoldungs- und Verwendungsgruppe vorgesehenen Monatsbezugs jener Monatsbezug, der ihr oder ihm bei Ernennung und dauernder Betrauung mit einem entsprechenden Arbeitsplatz des Allgemeinen Verwaltungsdienstes gebührt hätte.
@@ -389,7 +389,7 @@ Samstage sind nur dann abzuziehen, wenn in der Schule oder den Schulen, an der o
 § 14. Wird ein Beamter des Ruhestandes wieder in den Dienststand aufgenommen und ist damit keine Beförderung verbunden, so gebührt ihm die besoldungsrechtliche Stellung, die er im Zeitpunkt seiner Versetzung in den Ruhestand innegehabt hat. In diesem Fall ist dem Beamten in der Gehaltsstufe, die er anläßlich der Wiederaufnahme in den Dienststand erhält, die Zeit, die er vor seiner Versetzung in den Ruhestand in dieser Gehaltsstufe verbracht hat, soweit für die Vorrückung anzurechnen, als sie nach den damals geltenden Vorschriften für die Vorrückung wirksam gewesen ist.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40185641","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 15","id":"NOR40206470","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Nebengebühren**
 § 15. (1) Nebengebühren sind
@@ -466,7 +466,7 @@ der Grundvergütung.
 (9) Der Zuschlag nach Abs. 4 Z 2 gebührt nicht, wenn bei gleitender Dienstzeit die Wochendienstzeit innerhalb des Kalendervierteljahres im Durchschnitt nicht überschritten wird.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40137656","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 16a","id":"NOR40206471","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Pauschalvergütung für verlängerten Dienstplan**
 § 16a. (1) Beamten, für die ein Dienstplan gemäß § 48 Abs. 6 des Beamten-Dienstrechtsgesetz 1979 gilt, gebührt für die über die im § 48 Abs. 2 des Beamten-Dienstrechtsgesetzes 1979 angeführte Wochendienstzeit hinausgehende, in den Dienstplan fallende Zeit, eine monatliche Pauschalvergütung. Dies gilt nicht für Beamtinnen und Beamte, deren Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht durch ein Fixgehalt oder eine Zulage als abgegolten gelten.
@@ -488,14 +488,14 @@ der Grundvergütung.
 (6) § 16 Abs. 7 bis 9 ist anzuwenden.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40047521","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 17a","id":"NOR40206472","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Journaldienstzulage**
 § 17a. (1) Dem Beamten, der außerhalb der im Dienstplan vorgeschriebenen Dienststunden zu einem Journaldienst herangezogen wird, gebührt für die im Journaldienst enthaltene Bereitschaftszeit und Dienstleistung an Stelle der Vergütungen nach den §§ 16 und 17 eine Journaldienstzulage.
 (2) Die Höhe der Journaldienstzulage ist unter Bedachtnahme auf die Dauer des Dienstes und die durchschnittliche Inanspruchnahme während dieses Dienstes festzusetzen; ihre Bemessung bedarf der Zustimmung des Bundeskanzlers.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR40047522","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 17b","id":"NOR40206473","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Bereitschaftsentschädigung**
 § 17b. (1) Dem Beamten, der sich außerhalb der im Dienstplan vorgeschriebenen Dienststunden auf Anordnung in einer Dienststelle oder an einem bestimmten anderen Ort aufzuhalten hat, um bei Bedarf auf der Stelle seine dienstliche Tätigkeit aufnehmen zu können, gebührt hiefür an Stelle der in den §§ 16 bis 17a bestimmten Nebengebühren eine Bereitschaftsentschädigung, bei deren Bemessung auf die Dauer der Bereitschaft Bedacht zu nehmen ist.
@@ -504,7 +504,7 @@ der Grundvergütung.
 (4) Die Bemessung der Bereitschaftsentschädigungen nach den Abs. 1 bis 3 bedarf der Zustimmung des Bundeskanzlers.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40047523","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 18","id":"NOR40206474","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Mehrleistungszulagen**
 § 18. (1) Dem Beamten, der eine in fachlicher Hinsicht zumindest gute Leistung erbringt, die bezogen auf eine Zeiteinheit in mengenmäßiger Hinsicht erheblich über der Normalleistung liegt, gebührt eine Mehrleistungszulage.
@@ -517,14 +517,14 @@ der Grundvergütung.
 § 19. Nach Maßgabe der vorhandenen Mittel können dem Beamten für besondere Leistungen, die nicht nach anderen Vorschriften abzugelten sind, Belohnungen gewährt werden.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40047525","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 19a","id":"NOR40206475","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Erschwerniszulage**
 § 19a. (1) Dem Beamten, der seinen Dienst unter besonderen körperlichen Anstrengungen oder sonstigen besonders erschwerten Umständen verrichten muß, gebührt eine Erschwerniszulage.
 (2) Bei der Bemessung der Erschwerniszulage ist auf die Art und das Ausmaß der Erschwernis angemessen Rücksicht zu nehmen. Die Bemessung der Erschwerniszulage und ihre Pauschalierung bedürfen der Zustimmung des Bundeskanzlers.
 
 ## § 19b
-<!-- {"label":"§ 19b","id":"NOR40047526","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 19b","id":"NOR40206476","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Gefahrenzulage**
 § 19b. (1) Dem Beamten, der Dienste verrichtet, die mit besonderen Gefahren für Gesundheit und Leben verbunden sind, gebührt eine Gefahrenzulage.
@@ -538,14 +538,14 @@ der Grundvergütung.
 (2) Der Ersatz des Mehraufwandes, der einem Beamten durch eine auswärtige Dienstverrichtung oder eine Versetzung entsteht, wird, soweit es sich nicht um den Ersatz eines Schadens handelt, durch ein besonderes Bundesgesetz geregelt.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR40047527","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 20a","id":"NOR40206477","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Fehlgeldentschädigung**
 § 20a. (1) Dem Beamten, der in erheblichem Ausmaß mit der Annahme oder Auszahlung von Bargeld, mit dem Verschleiß von Wertzeichen oder mit der Einlösung von Wertpapieren und Zinsscheinen beschäftigt ist, gebührt zum Ausgleich von Verlusten, die ihm durch entschuldbare Fehlleistungen im Verkehr mit Parteien und im inneren Amtsverkehr entstehen können, eine Fehlgeldentschädigung.
 (2) Die Fehlgeldentschädigung ist unter Zugrundelegung von Erfahrungswerten nach Billigkeit zu bemessen. Die Bemessung der Fehlgeldentschädigung und ihre Pauschalierung bedürfen der Zustimmung des Bundeskanzlers.
 
 ## § 20b
-<!-- {"label":"§ 20b","id":"NOR40159144","since":"2013-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 20b","id":"NOR40206478","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Fahrtkostenzuschuss**
 § 20b. (1) Dem Beamten, der durch Erklärung beim Arbeitgeber einen Pauschbetrag gemäß § 16 Abs. 1 Z 6 lit. c, d oder e EStG 1988 in Anspruch nimmt, gebührt ab dem Tag der Abgabe dieser Erklärung bei seiner Dienstbehörde, frühestens ab 1. Jänner 2008, ein Fahrtkostenzuschuss.
@@ -595,7 +595,7 @@ als nächster folgt. Scheidet jedoch die Beamtin oder der Beamte aus dem Dienstv
 (6) Wird das Dienstverhältnis der Beamtin oder des Beamten durch den Tod gelöst, so gebührt den Hinterbliebenen eine Zuwendung im Ausmaß von 1,5 Referenzbeträgen gemäß § 3 Abs. 4. Mehreren Hinterbliebenen gebührt die Zuwendung zur ungeteilten Hand.
 
 ## § 20d
-<!-- {"label":"§ 20d","id":"NOR40185643","since":"2011-07-27","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 20d","id":"NOR40206479","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Vergütung nach § 23 des Volksgruppengesetzes**
 § 20d. (1) Der Beamtin oder dem Beamten, die oder der bei einer in der Anlage 2 zum Volksgruppengesetz – VoGrG, BGBl. Nr. 396/1976, bezeichneten Behörde oder Dienststelle beschäftigt ist, die dort zugelassene Sprache einer Volksgruppe im Sinne des § 1 Abs. 2 VoGrG beherrscht und diese Sprache in Vollziehung des VoGrG tatsächlich verwendet, gebührt auf Antrag eine monatliche Vergütung.
@@ -625,7 +625,7 @@ als nächster folgt. Scheidet jedoch die Beamtin oder der Beamte aus dem Dienstv
 - 8. einem Kinderzuschlag für jedes Kind, Wahl-, Pflege- oder Stiefkind des Beamten, für das er gemäß § 4 Anspruch auf Kinderzuschuss hat, solange es sich ständig am ausländischen Dienst- und Wohnort des Beamten aufhält.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40088993","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 21b","id":"NOR40206480","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Kaufkraftausgleichszulage**
 § 21b. (1) Dem Beamten gebührt, solange für seinen ausländischen Dienstort ein Hundertsatz nach Abs. 2 festgesetzt ist, eine Kaufkraftausgleichszulage im Ausmaß dieses Hundertsatzes seines Monatsbezuges, seiner Sonderzahlung und seiner Auslandsverwendungszulage.
@@ -674,7 +674,7 @@ Der Anspruch für einen Familienangehörigen auf einen Zuschuss nach Z 2 und 3 i
 entstanden sind, deren Ursache zwingend in der früheren Verwendung im Ausland liegt und die der Beamte nicht selbst zu vertreten hat.
 
 ## § 21g
-<!-- {"label":"§ 21g","id":"NOR40133921","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 21g","id":"NOR40206481","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Gemeinsame Bestimmungen zu den §§ 21a bis 21f**
 § 21g. (1) Der Anspruch auf Zulagen und Zuschüsse gemäß den §§ 21a bis 21e kann immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Gehalt besteht.
@@ -699,7 +699,7 @@ bleiben außer Betracht. Liegen die Voraussetzungen der Z 1 für einen länger a
 - 2. wenn der Beamte nachweist, dass er von dieser Tatsache erst später Kenntnis erlangt hat, binnen einem Monat nach Kenntnis.
 
 ## § 21h
-<!-- {"label":"§ 21h","id":"NOR40103628","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
+<!-- {"label":"§ 21h","id":"NOR40206482","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Besondere Auszahlungsbestimmungen**
 § 21h. (1) Wenn es die Verhältnisse erfordern oder wenn es zweckmäßig ist, können mit Zustimmung des Bundeskanzlers sämtliche Bezüge ganz oder teilweise in einer ausländischen Währung ausgezahlt werden.
@@ -772,7 +772,7 @@ keinen Anspruch auf Bezüge hat, entfällt die Verpflichtung zur Leistung des Pe
 weiter anzuwenden. Dies gilt auch für Verweise auf die in Z 1 und 2 angeführten Bestimmungen.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40145389","since":"2012-12-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 22a","id":"NOR40206483","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Pensionskassenvorsorge**
 § 22a. (1) Der Bund hat allen nach dem 31. Dezember 1954 geborenen Beamten eine betriebliche Pensionskassenzusage im Sinne des § 2 Z 1 des Betriebspensionsgesetzes (BPG), BGBl. Nr. 282/1990, und des § 3 Abs. 1 des Pensionskassengesetzes (PKG), BGBl. Nr. 281/1990, zu erteilen. Zu diesem Zweck kann der Bund einen Kollektivvertrag nach Abs. 2 in Verbindung mit § 3 BPG mit dem Österreichischen Gewerkschaftsbund – Gewerkschaft Öffentlicher Dienst sowie einen Pensionskassenvertrag nach § 15 PKG abschließen. Das BPG ist unbeschadet dessen § 1 Abs. 1 auf die im ersten Satz angeführten Beamten anzuwenden.
@@ -827,7 +827,7 @@ Die Gewährung eines Vorschusses kann von Sicherstellungen abhängig gemacht wer
 worden ist.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40047534","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 24","id":"NOR40206485","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Sachleistungen**
 § 24. (1) Werden einem Beamten neben seinem Monatsbezug Sachleistungen gewährt, so hat er hiefür eine angemessene Vergütung zu leisten, die im Wege der Aufrechnung hereingebracht werden kann. Bei der Festsetzung der Höhe der Vergütung ist auf die örtlichen Verhältnisse sowie auf die dem Bund erwachsenden Gestehungskosten Bedacht zu nehmen. Die Höhe der Vergütung wird allgemein von der Bundesregierung durch Verordnung oder im Einzelfall vom zuständigen Bundesministerium im Einvernehmen mit dem Bundeskanzler festgesetzt.
@@ -835,7 +835,7 @@ worden ist.
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. Nr. 387/1986 Art. I Z 3)
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40047535","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 24a","id":"NOR40206486","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Vergütung für Dienst- und Naturalwohnungen**
 § 24a. (1) Der Beamte hat für eine Wohnung oder eine sonstige Räumlichkeit, die ihm nach § 80 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen überlassen oder zugewiesen worden ist, eine monatliche Vergütung zu leisten. Die Vergütung besteht aus der Grundvergütung und den auf die Wohnung oder die sonstige Räumlichkeit entfallenden Anteilen an den Betriebskosten und den öffentlichen Abgaben sowie an den Nebenkosten.
@@ -861,7 +861,7 @@ vermindern oder erhöhen sich jeweils im Ausmaß der Änderung des Hauptmietzins
 jenes Betrages festzusetzen, der vom Bundesminister für Justiz im Bundesgesetzblatt jeweils als Kategoriebetrag für einen Quadratmeter Nutzfläche einer Wohnung erster Qualität verlautbart wird. Ist die Garage nicht beheizt oder der Abstellplatz nicht überdacht, ist ein Benützungsentgelt nur in der Höhe von 80 vH dieser Größe vorzuschreiben.
 
 ## § 24b
-<!-- {"label":"§ 24b","id":"NOR40047536","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 24b","id":"NOR40206487","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 § 24b. (1) Die auf die Wohnung oder die sonstige Räumlichkeit entfallenden Anteile an den Betriebskosten und den öffentlichen Abgaben sowie an den Nebenkosten hat der Beamte in voller Höhe zu tragen.
 (2) Die auf die Wohnung oder die sonstige Räumlichkeit entfallenden Anteile an den Betriebskosten und den öffentlichen Abgaben richten sich nach dem Verhältnis der Nutzfläche der Wohnung oder sonstigen Räumlichkeit zur Gesamtnutzfläche der Baulichkeit.
@@ -881,7 +881,7 @@ zu erfolgen hat.
 (2) Die im Laufe des Kalenderjahres fällig gewordenen Betriebskosten und öffentlichen Abgaben sowie Heiz- und Warmwasserkosten sind bis spätestens 30. Juni des folgenden Kalenderjahres abzurechnen. Ergibt sich aus der Abrechnung ein Überschuß zugunsten des Beamten, so ist der Überschußbetrag in dem der Abrechnung folgenden Kalendermonat zu erstatten. Ergibt sich aus der Abrechnung ein Fehlbetrag zu Lasten des Beamten, so hat dieser den Fehlbetrag in dem der Abrechnung folgenden Kalendermonat zu entrichten; aus Billigkeitsgründen kann diese Frist erstreckt werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40047537","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 25","id":"NOR40206488","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Vergütung für Nebentätigkeit**
 § 25. (1) Soweit die Nebentätigkeit eines Beamten nicht nach anderen bundesgesetzlichen Vorschriften oder den Bestimmungen eines privatrechtlichen Vertrages zu entlohnen ist, gebührt dem Beamten eine angemessene Nebentätigkeitsvergütung. Ihre Bemessung bedarf der Zustimmung des Bundeskanzlers.
@@ -1058,7 +1058,7 @@ Es gebührt die jeweils höchste Funktionsstufe, zumindest aber die Funktionsstu
 (6) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Beamten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt bei der Anwendung der Abs. 1 bis 5 an die Stelle der dauernden Betrauung mit einer Funktion die Übertragung einer Funktion für einen Zeitraum, der nach Bestätigung der Dienstbehörde ein Jahr übersteigen soll.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40200019","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 31","id":"NOR40201500","since":"2018-01-08","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Fixgehalt**
 § 31. (1) Dem Beamten der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe A 1 gebührt anstelle des Gehaltes nach § 28, einer allfälligen Dienstalterszulage nach § 29 und einer Funktionszulage ein Gehalt (Fixgehalt) nach Abs. 2.
@@ -1072,6 +1072,7 @@ Es gebührt die jeweils höchste Funktionsstufe, zumindest aber die Funktionsstu
 - 3. in der Funktionsgruppe 9
   - a) für die ersten fünf Jahre 9 960,0 €,
   - b) ab dem sechsten Jahr 10 690,9 €.
+Abweichend von lit. a und b gebührt der Beamtin oder dem Beamten der Funktionsgruppe 9 bei Verwendung als Generalsekretärin oder Generalsekretär gemäß § 7 Abs. 11 des Bundesministeriengesetzes 1986 – BMG, BGBl. Nr. 76/1986 oder als Sprecherin der Bundesregierung oder Sprecher der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG ein Fixgehalt nach lit. b.
 (3) Für die Vorrückung in das höhere Fixgehalt der betreffenden Funktionsgruppe sind
 - 1. § 10 anzuwenden und
 - 2. Zeiten einzurechnen, die
@@ -1168,7 +1169,7 @@ angehört hat,
 (8) Wird der Bescheid, mit dem die Versetzung oder Verwendungsänderung nach Abs. 1 oder 6 verfügt worden ist, im Zuge des betreffenden Verfahrens aufgehoben, so gebührt dem Beamten für die Zeit, in der er wegen dieser Versetzung oder Verwendungsänderung wegen Anwendung der Abs. 1 bis 7 einen geringeren Monatsbezug erhalten hat, anstelle dieses Monatsbezuges jener Monatsbezug, der ihm gebührt hätte, wenn er auf dem bisherigen Arbeitsplatz verblieben wäre.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40133927","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 36","id":"NOR40201501","since":"2018-01-08","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Ergänzungszulage**
 § 36. (1) Sind für die Abberufung von einem Arbeitsplatz Gründe maßgebend, die vom Beamten nicht zu vertreten sind, gebührt ihm bei Anwendung des § 35 Abs. 1 bis 7 zusätzlich eine ruhegenußfähige Ergänzungszulage. Diese beträgt
@@ -1184,6 +1185,7 @@ und dem für die bisherige Funktion vorgesehenen, insgesamt höheren Fixgehalt z
 (5) Der Anspruch auf Ergänzungszulage nach den Abs. 1 oder 2 erlischt spätestens drei Jahre nach der Abberufung. Er erlischt schon vorher, wenn
 - 1. der Beamte in dieselbe Funktionsgruppe eingestuft wird wie jene, der die Funktion zugeordnet war, aus der er gemäß § 35 abberufen worden ist, oder in eine höhere Funktionsgruppe eingestuft wird oder
 - 2. der Beamte der Aufforderung der Dienstbehörde, sich um eine bestimmte ausgeschriebene Funktion zu bewerben, nicht nachkommt.
+Im Falle einer Abberufung von einem Arbeitsplatz gemäß § 141 Abs. 1a BDG 1979 ist Z 1 nur anzuwenden, wenn eine weitere Betrauung als Generalsekretärin oder Generalsekretär gemäß § 7 Abs. 11 BMG oder als Sprecherin der Bundesregierung oder Sprecher der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG erfolgt, und Z 2 nicht anzuwenden.
 (6) Voraussetzung für das Erlöschen nach Abs. 5 Z 2 ist, daß
 - 1. die ausgeschriebene Funktion derselben Verwendungs- und Funktionsgruppe zugeordnet ist wie die Funktion, von der der Beamte gemäß § 35 abberufen worden ist,
 - 2. der Beamte die Ernennungserfordernisse und sonstigen ausbildungsbezogenen Ausschreibungsbedingungen für den ausgeschriebenen Arbeitsplatz erfüllt, und
@@ -1200,7 +1202,8 @@ so sind 86,35% des bisherigen Fixgehaltes der Bemessung der Ergänzungszulage na
 (10) Eine Ergänzungszulage nach den Abs. 1 bis 9 gebührt nicht,
 - 1. wenn der Beamte in eine andere Besoldungs- oder Verwendungsgruppe überstellt wird oder
 - 2. wenn der neue Arbeitsplatz einer höheren Verwendungsgruppe zugeordnet ist als die bisherige Funktion oder
-- 3. aus Anlass einer früheren Tätigkeit auf einem höher bewerteten Arbeitsplatz, wenn der Beamte während der gesamten Dauer dieser Tätigkeit an Stelle des für diese Funktionsgruppe vorgesehenen Fixgehaltes oder der für diese Funktionsgruppe vorgesehenen Funktionszulage eine Ergänzungszulage nach § 36b erhalten hat.
+- 2a. aus Anlass einer Tätigkeit nach § 141 Abs. 1a BDG 1979, wenn die Beamtin oder der Beamte am Tag der Wirksamkeit des Endens der Funktion nicht Verwendungszeiten im Gesamtausmaß von mindestens drei Jahren auf Arbeitsplätzen der Funktionsgruppen 7, 8 oder 9 der Verwendungsgruppe A 1 oder auf zumindest gleichwertigen Arbeitsplätzen im Dienst einer inländischen Gebietskörperschaft aufweist, oder
+- 3. aus Anlass einer früheren Tätigkeit auf einem höher bewerteten Arbeitsplatz, wenn der Beamte während der gesamten Dauer dieser Tätigkeit an Stelle des für diese Funktionsgruppe vorgesehenen Fixgehaltes oder der für diese Funktionsgruppe vorgesehenen Funktionszulage eine Ergänzungszulage nach § 36b erhalten hat oder § 12i anwendbar war.
 Die Ausschlussbestimmung der Z 3 ist in den Fällen des § 141 Abs. 2 Z 2 und Abs. 8 BDG 1979 nicht anzuwenden.
 
 ## § 36a
@@ -1212,7 +1215,7 @@ Die Ausschlussbestimmung der Z 3 ist in den Fällen des § 141 Abs. 2 Z 2 und Ab
 (2) Abs. 1 gilt auch für Beamte von Dienststellen gemäß § 254 Abs. 16 BDG, auf die § 31 Abs. 4 anzuwenden ist, sowie diesen Dienststellen dienstzugeteilte Beamte.
 
 ## § 36b
-<!-- {"label":"§ 36b","id":"NOR40185662","since":"2015-03-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 36b","id":"NOR40206490","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Ergänzungszulage für bestimmte vorübergehende Verwendungen**
 § 36b. (1) Der Beamtin oder dem Beamten gebührt eine ruhegenussfähige Ergänzungszulage, wenn sie oder er für einen sechs Monate überschreitenden Zeitraum mit einer Tätigkeit auf einem Arbeitsplatz betraut ist, ohne damit dauernd oder gemäß § 141 Abs. 1 oder 2 oder § 141a Abs. 9 BDG 1979 betraut zu sein, und ihr oder ihm für den Fall einer dauernden Betrauung oder einer Betrauung gemäß § 141 Abs. 1 BDG 1979 mit dieser Verwendung ein Monatsbezug gebühren würde, der den Monatsbezug der Beamtin oder des Beamten übersteigt.
@@ -2143,7 +2146,7 @@ als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichar
 (2) Der mit Leitungsaufgaben teilbetrauten Lehrperson (§ 213a Abs. 1 oder 2 BDG 1979) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 57 und dem Ausmaß der Teilbetrauung zu bemessen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40200043","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 61","id":"NOR40206499","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Vergütung für Mehrdienstleistung**
 § 61. (1) Überschreitet der Lehrer durch
@@ -2226,7 +2229,7 @@ gemäß Abs. 2 unter Zugrundelegung der besoldungsrechtlichen Stellung im Zeitpu
 (5) Bei Schularten mit einem gemäß Schulzeitgesetz abweichendem Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
 
 ## § 61b
-<!-- {"label":"§ 61b","id":"NOR40200046","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 61b","id":"NOR40206501","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Vergütung für Kustodiate und Nebenleistungen**
 § 61b. (1) Einem Lehrer, der für ein Schuljahr eine der angeführten organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlungen (Kustodiate) verwaltet oder eine der angeführten Nebenleistungen erbringt, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
@@ -2638,7 +2641,7 @@ ruhegenussfähig ist. Zeiten, in denen der Beamte des Exekutivdienstes Anspruch 
 so sind 86,35% des bisherigen Fixgehaltes der Bemessung der Ergänzungszulage nach Abs. 2 zugrunde zu legen.
 
 ## § 77a
-<!-- {"label":"§ 77a","id":"NOR40133960","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 77a","id":"NOR40206506","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Ergänzungszulage für bestimmte vorübergehende Verwendungen**
 § 77a. (1) Dem Beamten des Exekutivdienstes gebührt eine ruhegenussfähige Ergänzungszulage, wenn
@@ -2739,7 +2742,7 @@ eine ruhegenußfähige Wachdienstzulage.
 (4) Von der Wachdienstzulage und dem der Wachdienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40168454","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
+<!-- {"label":"§ 82","id":"NOR40206507","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Vergütung für besondere Gefährdung**
 § 82. (1) Dem exekutivdienstfähigen Beamten des Exekutivdienstes gebührt für die mit seiner dienstplanmäßigen Tätigkeit verbundene besondere Gefährdung an Stelle der im § 19b vorgesehenen Nebengebühr eine monatliche Vergütung von 7,30% des Referenzbetrages gemäß § 3 Abs. 4, soweit nicht für seine Verwendung gemäß Abs. 3 ein höheres Ausmaß festgesetzt ist.
@@ -3126,7 +3129,7 @@ Die Ausschlussbestimmung der Z 3 ist in den Fällen des § 152b Abs. 2 Z 2 und A
 (11) Mit Überleitung von Militärpersonen der Verwendungsgruppen M BUO 2 und M ZUO 2 in die Verwendungsgruppen M BUO und M ZUO erlischt der Anspruch auf Ergänzungszulage gemäß Abs. 1.
 
 ## § 94a
-<!-- {"label":"§ 94a","id":"NOR40172416","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 94a","id":"NOR40206509","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Ergänzungszulage für bestimmte vorübergehende Verwendungen**
 § 94a. (1) Der Militärperson gebührt eine ruhegenussfähige Ergänzungszulage, wenn
@@ -3272,7 +3275,7 @@ entsprechen. Die Worte „der Dienstklasse III“ im § 123 Abs. 2 Z 3 lit. a un
 (3) § 40b Abs. 3 bis 5 ist auf die im Abs. 1 angeführten Militärpersonen anzuwenden.
 
 ## § 101a
-<!-- {"label":"§ 101a","id":"NOR40200071","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 101a","id":"NOR40206510","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Vergütung für Kräfte für internationale Operationen**
 § 101a. (1) Die Bundesministerin oder der Bundesminister für Landesverteidigung und Sport hat Organisationseinheiten des Bundesheeres mit hohem Bereitschaftsgrad für die Entsendung zu Auslandseinsätzen festzulegen.
@@ -3819,13 +3822,13 @@ vorgesehene Wertsicherung.
 (8) Ist dem Beamten zur Reinigung und Pflege seiner Dienstwohnung im Ausland oder für die Ausübung seiner Funktion die Aufnahme von Hausangestellten aufgetragen worden, so gebührt ihm der Ersatz der hiefür notwendigen Kosten unter Aufrechnung eines vom Beamten zu tragenden Eigenanteiles. Dieser Eigenanteil ist mit 40% des Entgeltes für einen Hausangestellten in Österreich und unter Anwendung des § 21b zu bemessen.
 
 ## § 112f
-<!-- {"label":"§ 112f","id":"NOR40047616","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 112f","id":"NOR40206511","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 § 112f. (1) Wurde die tatsächliche Benützung der Naturalwohnung nach § 80 Abs. 9 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen vor dem 1. Juli 1998 Beamten des Ruhestandes oder Hinterbliebenen des Beamten, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, gestattet, so ist die Grundvergütung nach § 24a Abs. 4 mit Wirksamkeit vom 1. Juli 1998 neu zu bemessen.
 (2) Übersteigt bei einer Neubemessung nach Abs. 1 die Höhe der Grundvergütung 25 vH des Haushaltseinkommens des Naturalwohnungsbenützers und der mit ihm im gemeinsamen Haushalt lebenden Personen, so kann mit Zustimmung des Bundeskanzlers die Grundvergütung mit einem niedrigeren Hundertsatz bemessen werden.
 
 ## § 112h
-<!-- {"label":"§ 112h","id":"NOR40047617","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 112h","id":"NOR40206512","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 § 112h. Für die Zeit vom 1. Juli 1998 bis 31. März 2005 ist § 24a auf Beamte des Ruhestandes oder Hinterbliebene des Beamten, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, mit folgender Abweichung anzuwenden: Übersteigt die Grundvergütung für eine Naturalwohnung, deren tatsächliche Benützung nach § 80 Abs. 9 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen Beamten des Ruhestandes oder Hinterbliebenen des Beamten, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, ab dem 1. Juli 1998, aber noch vor dem 1. April 2005, gestattet worden ist, 25 vH des Haushaltseinkommens des Naturalwohnungsbenützers und der mit ihm im gemeinsamen Haushalt lebenden Personen, kann mit Zustimmung des Bundeskanzlers die Grundvergütung bis längstens 31. März 2005 mit einem niedrigeren Hundertsatz bemessen werden.
 
@@ -3844,7 +3847,7 @@ vorgesehene Wertsicherung.
 (3) An Stelle oder neben der im Abs. 2 angeführten Leistungsprämie können auch Belohnungen in Form von nichtmonetären, aber geldwerten Leistungen gewährt werden. Solche Leistungen können insbesondere darin bestehen, dem Beamten eine von ihm angestrebte, nicht im Rahmen des allgemeinen Fortbildungsplanes vorgesehene berufliche Fortbildung zu ermöglichen, oder Freizeit einzuräumen. Der Gegenwert solcher Belohnungen ist auf die im Abs. 2 angeführte Untergrenze anzurechnen.
 
 ## § 113b
-<!-- {"label":"§ 113b","id":"NOR40060396","since":"2004-05-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 113b","id":"NOR40206513","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Nebengebühren**
 § 113b. (1) Die Verordnung des Bundesministers für Justiz über die Pauschalierung der Überstunden- und der Sonn- und Feiertagsvergütung für die in der Bewährungshilfe tätigen Bediensteten der Dienstzweige „Höherer Dienst in Justizanstalten und in der Bewährungshilfe“ und „Gehobener sozialer Betreuungsdienst“, BGBl. Nr. 49/1976, gilt als Bundesgesetz weiter, bis eine auf Grund des § 15 Abs. 2 erlassene, ihren Gegenstand regelnde Pauschalierungsverordnung in Kraft tritt.
@@ -3874,7 +3877,7 @@ vorgesehene Wertsicherung.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 119/2002)
 
 ## § 113c
-<!-- {"label":"§ 113c","id":"NOR40200101","since":"2017-12-29","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 113c","id":"NOR40206514","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 § 113c. (1) Einer Beamtin oder einem Beamten des Allgemeinen Verwaltungsdienstes, die oder der am 31. März 2017 auf einem Arbeitsplatz mit ADV-Aufgaben (Leiterin oder Leiter einer IT/ADV-Anlage, Cheforganisatorin oder Cheforganisator, Organisatorin oder Organisator, Organisationsassistentin oder Organisationsassistent, Datenerfasserin oder Datenerfasser) verwendet wurde und dafür eine Erschwerniszulage erhielt, gebührt für die Dauer der weiteren Verwendung auf einem dieser Arbeitsplätze ab 1. April 2017 für die mit der dienstlichen Tätigkeit auf diesem Arbeitsplatz verbundenen Anforderungen und Belastungen anstelle der in § 19a vorgesehenen Nebengebühr eine monatliche Vergütung.
 (2) Bei der Bemessung der Vergütung ist auf die Anforderungen und Belastungen angemessen Rücksicht zu nehmen. Die Bemessung der Vergütung bedarf der Zustimmung der Bundeskanzlerin oder des Bundeskanzlers.
@@ -5336,7 +5339,7 @@ Werden unterschiedliche Zeiten zusammengezählt, sind zunächst die Zeiten mit d
 § 166. Dem Beamten des Schulaufsichtsdienstes, der vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage in der Höhe von eineinhalb Vorrückungsbeträgen. Die §§ 8 und 10 sind auf das Erreichen der Dienstalterszulage anzuwenden.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40189575","since":"2016-07-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 167","id":"NOR40206516","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Dienstzulagen**
 § 167. Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2, die mit der Schulaufsicht für ein ganzes Bundesland betraut sind, ohne einem Landesschulinspektor unterstellt zu sein, gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage, deren Höhe vom Bundesminister für Bildung nach Maßgabe ihres Aufgabenkreises festgesetzt wird. Diese Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Beamten und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), der dem Beamten gebühren würde, wenn er zum Beamten der Verwendungsgruppe S 1 ernannt worden wäre, nicht übersteigen.
@@ -5621,7 +5624,7 @@ mit 1. Jänner 2018 um 2,33 v.H. und werden sodann kaufmännisch auf ganze Cent 
 (2) Der Bundeskanzler ist weiters ermächtigt, Daten aus den von § 280 Abs. 1 BDG 1979 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
 
 ## § 171a
-<!-- {"label":"§ 171a","id":"NOR40047651","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 171a","id":"NOR40206520","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Ausgleichstaxe nach dem Behinderteneinstellungsgesetz**
 § 171a. Die dem Dienstgeber Republik Österreich zentral zu verrechnende Ausgleichstaxe nach § 9 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, ist vom Bundeskanzler nach dem Verursacherprinzip je Kalenderjahr im Nachhinein den einzelnen Bundesministerien weiterzuverrechnen.
