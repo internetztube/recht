@@ -51,37 +51,37 @@ beinhalten.
   - a) Österreichisches Staatsarchiv,
   - b) Bundesdenkmalamt,
 - 2. im Bereich des Bundesministeriums für Europa, Integration und Äußeres: Kulturforen,
-- 3. im Bereich des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft:
-  - a) Bundesamt für Eich- und Vermessungswesen,
-  - b) Burghauptmannschaft Österreich,
-  - c) Zentralanstalt für Meteorologie und Geodynamik,
-  - d) Geologische Bundesanstalt,
-- 4. im Bereich des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz:
+- 3. im Bereich des Bundesministeriums für Bildung, Wissenschaft und Forschung:
+  - a) Zentralanstalt für Meteorologie und Geodynamik,
+  - b) Geologische Bundesanstalt,
+- 4. im Bereich des Bundesministeriums für Arbeit, Soziales, Gesundheit und Konsumentenschutz:
   - a) Sozialministeriumservice,
   - b) Landesstellen des Sozialministeriumservice,
   - c) Arbeitsinspektorate,
 - 5. im Bereich des Bundesministeriums für Finanzen: Finanzprokuratur,
 - 6. im Bereich des Bundesministeriums für Inneres:
   - a) Landespolizeidirektionen,
-  - b) Bildungszentrum Traiskirchen,
-  - c) das Bundesamt für Fremdenwesen und Asyl,
-- 7. im Bereich des Bundesministeriums für Justiz:
-(Anm.: lit. a aufgehoben durch BGBl. I Nr. 65/2015)
-  - b) Justizanstalten;
-- 8. im Bereich des Bundesministeriums für Landesverteidigung und Sport:
-  - a) Streitkräfteführungskommando,
-  - b) Kommando Einsatzunterstützung,
+  - b) das Bundesamt für Fremdenwesen und Asyl,
+- 7. im Bereich des Bundesministeriums für Verfassung, Reformen, Deregulierung und Justiz: Justizanstalten;
+- 8. im Bereich des Bundesministeriums für Landesverteidigung:
+  - a) Kommando Landstreitkräfte,
+  - b) Kommando Luftstreitkräfte,
   - c) Brigadekommanden,
   - d) Landesverteidigungsakademie,
   - e) Theresianische Militärakademie,
   - f) Militärkommanden,
   - g) Heeresgeschichtliches Museum,
-- 9. im Bereich des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft: alle dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unmittelbar unterstellten Dienststellen,
+  - h) Kommando Logistik,
+  - i) Kommando Führungsunterstützung und Cyber Defence,
+- 9. im Bereich des Bundesministeriums für Nachhaltigkeit und Tourismus: alle dem Bundesministerium für Nachhaltigkeit und Tourismus unmittelbar unterstellten Dienststellen,
 - 10. im Bereich des Bundesministeriums für Verkehr, Innovation und Technologie:
   - a) Österreichisches Patentamt,
-  - b) Bundesanstalt für Verkehr,
-- 11. im Bereich sämtlicher Ressorts:
-Leitung einer in den Z 1 bis 10 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung und Sport, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
+  - b) Sicherheitsuntersuchungsstelle des Bundes,
+- 11. im Bereich des Bundesministeriums für Digitalisierung und Wirtschaftsstandort:
+  - a) Bundesamt für Eich- und Vermessungswesen,
+  - b) Burghauptmannschaft Österreich,
+- 12. im Bereich sämtlicher Ressorts:
+Leitung einer in den Z 1 bis 11 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40205773","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
@@ -91,7 +91,7 @@ Leitung einer in den Z 1 bis 10 nicht angeführten Dienststelle mit mehr als 50 
 - 1. der Funktionsgruppe 5 der Verwendungsgruppen A 1, M BO 1 oder M ZO 1 oder
 - 2. der Funktionsgruppe 8 der Verwendungsgruppen A 2, E 1, M BO 2 oder M ZO 2
 oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordnet ist.
-(1a) Im Bereich des Bundesministeriums für Justiz sind auch die Funktionen der Stellvertretungen der Leitungen der Justizanstalten auszuschreiben.
+(1a) Im Bereich des Bundesministeriums für Verfassung, Reformen, Deregulierung und Justiz sind auch die Funktionen der Stellvertretungen der Leitungen der Justizanstalten auszuschreiben.
 (2) Arbeitsplätze der Verwendungsgruppen A, H 1 oder PT 1 sind den in Abs. 1 Z 1 angeführten Arbeitsplätzen und Arbeitsplätze der Verwendungsgruppen B, W 1, H 2 oder PT 2 (in dieser Verwendungsgruppe für Beamte ohne Universitätsausbildung) sind den in Abs. 1 Z 2 angeführten Arbeitsplätzen gleichzuhalten, wenn:
 - 1. ihnen zumindest gleiche dienstliche Bedeutung zukommt und
 - 2. die mit ihrer Ausübung verbundene Verantwortung zumindest jenes Maß an Verantwortung erreicht, das für die Ausübung eines entsprechenden Arbeitsplatzes nach Abs. 1 erforderlich ist.
@@ -111,11 +111,11 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 **Ausschreibung**
 § 5. (1) Die Ausschreibung nach den §§ 2 und 3 hat jene Zentralstelle zu veranlassen, in deren Bereich die Betrauung mit einer Funktion wirksam werden soll. In den Fällen des § 4 haben die Ausschreibungen von jenen Dienststellen zu erfolgen, die Dienstbehörden erster Instanz sind und in deren Bereich die Betrauung mit dem Arbeitsplatz wirksam werden soll.
 (Anm.: Abs. 1a aufgehoben durch BGBl. I Nr. 65/2015)
-(2) Die Ausschreibung hat neben den allgemeinen Voraussetzungen jene besonderen Kenntnisse und Fähigkeiten zu enthalten, die für die Erfüllung der mit der ausgeschriebenen Funktion oder dem Arbeitsplatz verbundenen Anforderungen von den Bewerberinnen und Bewerbern erwartet werden. Diese besonderen Kenntnisse und Fähigkeiten sind in Übereinstimmung mit den in der Geschäftseinteilung vorgesehenen Aufgaben der jeweiligen Organisationseinheit festzulegen. In der Ausschreibung ist anzuführen, mit welcher Gewichtung die besonderen Kenntnisse und Fähigkeiten bei der Beurteilung der Eignung jeweils berücksichtigt werden; dabei kann eine systematische Zusammenfassung von einzelnen Kompetenzen zu Kompetenzbereichen erfolgen. Im Bundesministerium für europäische und internationale Angelegenheiten ist zusätzlich anzuführen, dass bei Beurteilung der Eignung (§ 10) neben den besonderen Kenntnissen und Fähigkeiten die in § 15 des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes (Statut), BGBl. I Nr. 129/1999, normierten Prinzipien der Mobilität und der Rotation zu berücksichtigen sind. Die Ausschreibung hat darüber hinaus über die Aufgaben der Inhaberin oder des Inhabers der ausgeschriebenen Funktion oder des Arbeitsplatzes Aufschluss zu geben. Handelt es sich bei der Funktion oder dem Arbeitsplatz um eine gemäß § 1 Abs. 3 Inländerinnen und Inländern vorbehaltene Verwendung, ist in der Ausschreibung darauf hinzuweisen.
+(2) Die Ausschreibung hat neben den allgemeinen Voraussetzungen jene besonderen Kenntnisse und Fähigkeiten zu enthalten, die für die Erfüllung der mit der ausgeschriebenen Funktion oder dem Arbeitsplatz verbundenen Anforderungen von den Bewerberinnen und Bewerbern erwartet werden. Diese besonderen Kenntnisse und Fähigkeiten sind in Übereinstimmung mit den in der Geschäftseinteilung vorgesehenen Aufgaben der jeweiligen Organisationseinheit festzulegen. In der Ausschreibung ist anzuführen, mit welcher Gewichtung die besonderen Kenntnisse und Fähigkeiten bei der Beurteilung der Eignung jeweils berücksichtigt werden; dabei kann eine systematische Zusammenfassung von einzelnen Kompetenzen zu Kompetenzbereichen erfolgen. Im Bundesministerium für Europa, Integration und Äußeres ist zusätzlich anzuführen, dass bei Beurteilung der Eignung (§ 10) neben den besonderen Kenntnissen und Fähigkeiten die in § 15 des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes (Statut), BGBl. I Nr. 129/1999, normierten Prinzipien der Mobilität und der Rotation zu berücksichtigen sind. Die Ausschreibung hat darüber hinaus über die Aufgaben der Inhaberin oder des Inhabers der ausgeschriebenen Funktion oder des Arbeitsplatzes Aufschluss zu geben. Handelt es sich bei der Funktion oder dem Arbeitsplatz um eine gemäß § 1 Abs. 3 Inländerinnen und Inländern vorbehaltene Verwendung, ist in der Ausschreibung darauf hinzuweisen.
 (2a) Jede Ausschreibung hat den Hinweis zu enthalten, dass auch Erfahrungen aus qualifizierten Tätigkeiten oder Praktika in einem Tätigkeitsbereich außerhalb der Dienststelle, in deren Bereich die Betrauung mit dem ausgeschriebenen Arbeitsplatz (Funktion) wirksam werden soll, erwünscht sind.
 (2b) Liegt in einer bestimmten Funktion oder Verwendung gemäß § 4 der Anteil der Frauen im Wirkungsbereich der jeweiligen Dienstbehörde unter 50%, ist in der Ausschreibung darauf hinzuweisen, daß Bewerbungen von Frauen für die zu besetzende Funktion (Arbeitsplatz) besonders erwünscht sind. Dies gilt nicht für Funktionen (Arbeitsplätze), für die ausschließlich Männer aufgenommen werden können.
 (3) Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monates nach Freiwerden der Funktion oder des Arbeitsplatzes zu erfolgen. Die Frist von einem Monat verlängert sich auf drei Monate, wenn noch nicht feststeht, ob diese Funktion oder dieser Arbeitsplatz bestehenbleiben oder aufgelassen werden soll. Wird eine Funktion neu begründet oder ein Arbeitsplatz neu geschaffen, so sind diese innerhalb eines Monates ab dem Tag der diesbezüglichen organisatorischen Maßnahme auszuschreiben.
-(4) Die in den §§ 2 bis 4 genannten Funktionen und Arbeitsplätze sind auf der beim Bundeskanzleramt eingerichteten Website „Karriere Öffentlicher Dienst“ auszuschreiben. Die in den §§ 2 und 3 genannten Funktionen sowie die im § 4 Abs. 1 Z 1 umschriebenen und die diesen gemäß § 4 Abs. 2 gleichzuhaltenden Arbeitsplätze sind zusätzlich im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen.
+(4) Die in den §§ 2 bis 4 genannten Funktionen und Arbeitsplätze sind auf der beim Bundesministerium für öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ auszuschreiben. Die in den §§ 2 und 3 genannten Funktionen sowie die im § 4 Abs. 1 Z 1 umschriebenen und die diesen gemäß § 4 Abs. 2 gleichzuhaltenden Arbeitsplätze sind zusätzlich im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen.
 (5) Für Funktionen nach § 3 sowie Arbeitsplätze nach § 4 Abs. 1 Z 1 und die diesen gemäß § 4 Abs. 2 gleichzuhaltenden Arbeitsplätze kann eine Bekanntgabe nach Abs. 2 im „Amtsblatt zur Wiener Zeitung“ aus Kostengründen entfallen, wenn diese Bekanntgabe auf geeignete Weise behördenintern erfolgt und für alle Bewerber die Kenntnisnahme ermöglicht wird.
 (6) Abweichend von den Abs. 4 und 5 sind in Dienstbereichen, in denen es nach der Natur des Dienstes notwendig ist, die Beamten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, jene Arbeitsplätze, die den im § 4 Abs. 1 Z 1 umschriebenen und gemäß § 4 Abs. 2 gleichzuhaltenden Arbeitsplätzen zugeordnet sind, nur behördenintern auf geeignete Weise auszuschreiben.
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 120/2012)
@@ -181,7 +181,7 @@ einzurichten.
 **Gutachten**
 § 10. (1) Die Begutachtungskommission hat nach den erforderlichen Erhebungen und unter Berücksichtigung ihrer Ergebnisse der ausschreibenden Stelle ein begründetes Gutachten zu erstatten. Das Gutachten hat zu enthalten:
 - 1. die Angabe, welche der Bewerberinnen und Bewerber als nicht geeignet und welche Bewerberinnen und Bewerber als geeignet anzusehen sind und
-- 2. welche von den geeigneten Bewerberinnen und Bewerbern bezogen auf die in der Ausschreibung gewichteten besonderen Kenntnisse und Fähigkeiten und die gemäß § 5 Abs. 2 bei Ausschreibungen des Bundesministeriums für europäische und internationale Angelegenheiten weiters zu berücksichtigenden Prinzipien der Mobilität und Rotation in höchstem, welche in hohem und welche in geringerem Ausmaß geeignet sind.
+- 2. welche von den geeigneten Bewerberinnen und Bewerbern bezogen auf die in der Ausschreibung gewichteten besonderen Kenntnisse und Fähigkeiten und die gemäß § 5 Abs. 2 bei Ausschreibungen des Bundesministeriums für Europa, Integration und Äußeres weiters zu berücksichtigenden Prinzipien der Mobilität und Rotation in höchstem, welche in hohem und welche in geringerem Ausmaß geeignet sind.
 (2) Die Begutachtungskommission hat auf der Internethomepage der Zentralstelle, in deren (Ressort)Bereich sie eingerichtet ist, zu veröffentlichen:
 - 1. geschlechterweise aufgeschlüsselt die Anzahl der in ihrem Gutachten für die Ausübung der ausgeschriebenen Funktion oder die Erfüllung der Aufgaben des ausgeschriebenen Arbeitsplatzes als geeignet angesehenen Bewerberinnen und Bewerber gegliedert nach dem Ausmaß ihrer Eignung nach Abs. 1 Z 2,
 - 2. die Namen der Mitglieder der Begutachtungskommission.
@@ -311,7 +311,7 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 **Unterabschnitt A**
 **Allgemeine Bestimmungen**
 **Bekanntmachung und Ausschreibungspflicht**
-§ 20. (1) Vor der Besetzung einer freigewordenen oder neu geschaffenen Planstelle hat die für die Aufnahme zuständige Dienststelle festzustellen, ob die Planstelle mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann. Zu diesem Zweck ist die Besetzung der Planstelle in geeigneter Weise ressortintern und gleichzeitig auf der beim Bundeskanzleramt eingerichteten Website „Karriere Öffentlicher Dienst“ bekannt zu machen. Diese Bekanntmachung (Interessentinnen- und Interessentensuche) kann entfallen, wenn die Besetzung durch Vermittlung der bundesinternen Karrieredatenbank erfolgt.
+§ 20. (1) Vor der Besetzung einer freigewordenen oder neu geschaffenen Planstelle hat die für die Aufnahme zuständige Dienststelle festzustellen, ob die Planstelle mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann. Zu diesem Zweck ist die Besetzung der Planstelle in geeigneter Weise ressortintern und gleichzeitig auf der beim Bundesministerium für öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ bekannt zu machen. Diese Bekanntmachung (Interessentinnen- und Interessentensuche) kann entfallen, wenn die Besetzung durch Vermittlung der bundesinternen Karrieredatenbank erfolgt.
 (1a) Jede Bekanntmachung hat den Hinweis zu enthalten, dass auch Erfahrungen aus qualifizierten Tätigkeiten oder Praktika in einem Tätigkeitsbereich außerhalb der Dienststelle, in deren Bereich die Betrauung mit dem ausgeschriebenen Arbeitsplatz wirksam werden soll, erwünscht sind.
 (2) Gelangt die für die Aufnahme zuständige Dienststelle nach Durchführung ihrer Feststellungen nach Abs. 1 zur Auffassung, daß die Planstelle nicht mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann, ist eine öffentliche Ausschreibung durchzuführen.
 
@@ -345,7 +345,7 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 <!-- {"label":"§ 23","id":"NOR40205778","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Verlautbarung**
-§ 23. (1) Die Ausschreibung ist auf der beim Bundeskanzleramt eingerichteten Website „Karriere Öffentlicher Dienst“ zu veröffentlichen.
+§ 23. (1) Die Ausschreibung ist auf der beim Bundesministerium für öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ zu veröffentlichen.
 (2) Die Ausschreibung kann daneben auch auf andere geeignete Weise verlautbart werden (zum Beispiel an der Amtstafel der das Aufnahmeverfahren durchführenden Dienststelle).
 (3) Jede Ausschreibung ist gleichzeitig der zuständigen Landesgeschäftsstelle des Arbeitsmarktservice mitzuteilen. Nach Möglichkeit ist sicherzustellen, daß den Arbeitsuchenden der gesamte Ausschreibungstext bekanntgegeben werden kann.
 
@@ -551,7 +551,7 @@ keine Parteistellung.
 <!-- {"label":"§ 41","id":"NOR40205857","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Erstellung der Tests**
-§ 41. (1) Die Tests sind vom Bundeskanzleramt auszuarbeiten. Das Bundeskanzleramt hat die speziellen Anforderungen für einzelne Verwendungen im Einvernehmen mit den zuständigen Zentralstellen festzulegen.
+§ 41. (1) Die Tests sind vom Bundesministerium für öffentlichen Dienst und Sport auszuarbeiten. Das Bundeskanzleramt hat die speziellen Anforderungen für einzelne Verwendungen im Einvernehmen mit den zuständigen Zentralstellen festzulegen.
 (2) Die Anforderungen sind so zu gestalten, daß sie
 - 1. auf die Vorbildung Bedacht nehmen, die für die betreffende Besoldungs-, Verwendungs- oder Entlohnungsgruppe oder sonstige vergleichbare Einstufungskategorie erforderlich ist, und
 - 2. durch spezielle Fragenprogramme für einzelne Verwendungen ergänzt werden können.
@@ -563,8 +563,8 @@ keine Parteistellung.
 
 **Auswertung der Tests**
 § 42. (1) Soweit dies möglich ist, sind die Tests für die Auswertung zu anonymisieren.
-(2) Das Bundeskanzleramt hat für die Auswertung der Tests ein Punktesystem auszuarbeiten und die Punktewerte nach den spezifischen Anforderungen der angestrebten Verwendung zu gewichten.
-(3) Die für die Durchführung und Auswertung der Tests erforderliche Schulung ist vom Bundeskanzleramt anzubieten.
+(2) Das Bundesministerium für öffentlichen Dienst und Sport hat für die Auswertung der Tests ein Punktesystem auszuarbeiten und die Punktewerte nach den spezifischen Anforderungen der angestrebten Verwendung zu gewichten.
+(3) Die für die Durchführung und Auswertung der Tests erforderliche Schulung ist vom Bundesministerium für öffentlichen Dienst und Sport anzubieten.
 (4) Den zuständigen Organen der Personalvertretung ist Gelegenheit zu geben, eines ihrer Mitglieder zur Beobachtung der Auswertung jener Tests zu entsenden, die eine in ihren Vertretungsbereich fallende Verwendung betreffen.
 
 ## § 43
@@ -577,7 +577,7 @@ keine Parteistellung.
 <!-- {"label":"§ 44","id":"NOR40205781","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Ergebnis der Eignungsprüfung**
-§ 44. (1) Vor dem Test ist vom Bundeskanzleramt eine Mindestpunktezahl festzusetzen. Bewerber und Bewerberinnen, die diese Mindestpunktezahl nicht erreichen, scheiden aus dem weiteren Aufnahmeverfahren aus.
+§ 44. (1) Vor dem Test ist vom Bundesministerium für öffentlichen Dienst und Sport eine Mindestpunktezahl festzusetzen. Bewerber und Bewerberinnen, die diese Mindestpunktezahl nicht erreichen, scheiden aus dem weiteren Aufnahmeverfahren aus.
 (2) Jedem Bewerber und jeder Bewerberin sind nach der Eignungsprüfung umgehend mitzuteilen:
 - 1. die von ihm oder ihr tatsächlich erreichte Punktezahl,
 - 2. die bei dieser Eignungsprüfung erreichbare Höchstpunktezahl und
@@ -647,7 +647,7 @@ zu einer Sitzung der Aufnahmekommission einzuladen.
 - 2. von der das Aufnahmeverfahren durchführenden Dienststelle statt dessen im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis dazu bestimmt wird.
 Diese Person ist von der Aufnahmekommission vor Ausarbeitung ihres Gutachtens anzuhören.
 (4) Der Inhalt und die Auswertung der Aufnahmegespräche sind vertraulich zu behandeln. Über sie ist gegen alle Personen Stillschweigen zu bewahren, denen gegenüber keine Verpflichtung zu einer amtlichen Mitteilung besteht.
-(5) Die für die Führung von Aufnahmegesprächen erforderliche Schulung ist vom Bundeskanzleramt anzubieten. Bei der Bestellung zum Mitglied einer Aufnahmekommission ist darauf zu achten, daß nach Möglichkeit nur Personen herangezogen werden, die für die Führung von Aufnahmegesprächen geschult sind.
+(5) Die für die Führung von Aufnahmegesprächen erforderliche Schulung ist vom Bundesministerium für öffentlichen Dienst und Sport anzubieten. Bei der Bestellung zum Mitglied einer Aufnahmekommission ist darauf zu achten, daß nach Möglichkeit nur Personen herangezogen werden, die für die Führung von Aufnahmegesprächen geschult sind.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40031498","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -971,7 +971,7 @@ sind anstelle dieses Bundesgesetzes anzuwenden.
 § 83. (1) Abschnitt VII ist auf die Besetzung von Planstellen für folgende Verwendungen nicht anzuwenden:
 - 1. Funktionen, die dem Abschnitt II unterliegen,
 - 2. Höherer und Gehobener Dienst im Verwaltungsgerichtshof, im Rechnungshof und in der Volksanwaltschaft,
-- 3. Höherer, Gehobener und Mittlerer Dienst im Bundesministerium für europäische und internationale Angelegenheiten sowie Hilfsdienst und handwerklicher Dienst an österreichischen Dienststellen im Ausland,
+- 3. Höherer, Gehobener und Mittlerer Dienst im Bundesministerium für Europa, Integration und Äußeres sowie Hilfsdienst und handwerklicher Dienst an österreichischen Dienststellen im Ausland,
 - 4. Seelsorger,
 - 5. Tätigkeiten im Sinne des § 3 Abs. 1 und 2 des Ärztegesetzes 1998, BGBl. I Nr. 169 und
 - 6. Piloten und Pilotinnen sowie Flugverkehrsleiter und Flugverkehrsleiterinnen.
@@ -987,7 +987,7 @@ sind anstelle dieses Bundesgesetzes anzuwenden.
   - b) bei einer Fliegerwerft, wenn hiefür eine Person herangezogen wird, auf die die Voraussetzungen des Abs. 5 zutreffen.
 (4) Streben die im Abs. 3 Z 1 angeführten Bediensteten, die ohne Ausschreibung in den Bundesdienst aufgenommen wurden, innerhalb ihres Ressorts eine Verwendung der Verwendungsgruppe A 1 oder eine Verwendung in einem anderen Ressort an, für die ein Ausschreibungs- und Aufnahmeverfahren vorgesehen ist und durchgeführt wird, haben sie sich diesem Ausschreibungs- und Aufnahmeverfahren zu unterziehen.
 (5) Für die Anwendung des Abs. 3 Z 2 kommen nur Personen in Betracht, die
-- 1. einen mindestens vierjährigen Wehrdienst als Zeitsoldat geleistet haben, wenn dieser Wehrdienst noch aufrecht ist oder ausgehend vom Tag der Aufnahme vor nicht mehr als drei Monaten geendet hat, und
+- 1. einen mindestens vierjährigen Wehrdienst als Zeitsoldat geleistet haben, wenn dieser Wehrdienst noch aufrecht ist oder – ausgehend vom Tag der Aufnahme – vor nicht mehr als drei Monaten geendet hat, und
 - 2. die für die vorgesehene Tätigkeit erforderliche Ausbildung aufweisen.
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 153/2009)
 

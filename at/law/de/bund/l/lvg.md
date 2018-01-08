@@ -45,7 +45,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (13) § 6 ist auch auf Landeslehrer gemäß § 1 LDG 1984 und auf Landesvertragslehrpersonen im Sinne des § 26 Abs. 1a anzuwenden, wenn sie der Bestellung zur Mentorin oder zum Mentor zustimmen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40185794","since":"2016-01-18","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40205836","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Zuordnung**
 § 3. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Vertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
@@ -59,7 +59,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 - 3. eine für die Verwendung erforderliche universitäre oder hochschulische ergänzende Lehramtsausbildung im Ausmaß von mindestens 60 ECTS-Anrechnungspunkten; dieses Erfordernis entfällt, wenn die der Verwendung entsprechende abgeschlossene Hochschulbildung (Z 1 lit. b) durch den Abschluss eines polyvalenten Diplom- oder Masterstudiums, das für pädagogische und außerpädagogische Berufsfelder qualifiziert, im Ausmaß von mindestens 270 ECTS-Anrechnungspunkten erworben worden ist.
 (4) Die Nichterfüllung der Voraussetzungen gemäß Abs. 3 Z 3 steht einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Landesvertragslehrperson sich verpflichtet, die ergänzende Lehramtsausbildung innerhalb von fünf Jahren berufsbegleitend zu absolvieren.
 (5) Bei einer Verwendung an Berufsschulen kann die erforderliche Berufspraxis gemäß Abs. 3 Z 2 auch vor dem Studium zurückgelegt werden und das Erfordernis gemäß Abs. 3 Z 1 lit. a berufsbegleitend absolviert werden.
-(6) Die zuständige Bundesministerin oder der zuständige Bundesminister hat im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler Art und Ausmaß der im Hinblick auf die Anforderungen des Lehrplans erforderlichen Lehr- oder Berufspraxis gemäß Abs. 3 Z 2 in einem Rahmen von einem Jahr bis zu vier Jahren durch Verordnung festzulegen sowie jene Verwendungen zu bezeichnen, bei denen die ergänzende Lehramtsausbildung gemäß Abs. 3 Z 3 entfallen kann.
+(6) Die zuständige Bundesministerin oder der zuständige Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport Art und Ausmaß der im Hinblick auf die Anforderungen des Lehrplans erforderlichen Lehr- oder Berufspraxis gemäß Abs. 3 Z 2 in einem Rahmen von einem Jahr bis zu vier Jahren durch Verordnung festzulegen sowie jene Verwendungen zu bezeichnen, bei denen die ergänzende Lehramtsausbildung gemäß Abs. 3 Z 3 entfallen kann.
 (7) Landesvertragslehrpersonen, die nach den am 31. August 2015 in Geltung stehenden Bestimmungen die für ihre Verwendung vorgesehenen Einreihungsvoraussetzungen in die Entlohnungsgruppe l 1 oder in die Entlohnungsgruppe l 2a 2 (Anlage Art. II zum LDG 1984) erfüllen, erfüllen auch die Zuordnungserfordernisse zur Entlohnungsgruppe pd.
 (8) Zuordnungsvoraussetzung für Landesvertragslehrpersonen für Religion ist ergänzend zu Abs. 2 oder 3 die kirchlich oder religionsgesellschaftlich erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen oder religionsgesellschaftlichen Vorschriften.
 (9) Landesvertragslehrpersonen an zweisprachigen Schulen oder Klassen sowie an Schulen oder Klassen mit einer anderen als der deutschen Sprache als Unterrichtssprache haben die der Schulart entsprechende Befähigung zur Erteilung des Unterrichtes auch in der betreffenden Unterrichtssprache nachzuweisen, sofern sie in dieser Unterrichtssprache tatsächlich Unterricht zu erteilen haben. Dies gilt auch für von der Unterrichtsverpflichtung befreite Landesvertragslehrpersonen in der Funktion Schulleitung.
@@ -519,10 +519,10 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 3. § 19 Abs. 8 mit 1. September 2019.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40172153","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 33","id":"NOR40205841","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
-§ 33. (1) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist der Bundesminister für Bildung, Wissenschaft und Kultur betraut.
-(2) Verordnungen auf Grund dieses Bundesgesetzes sind vom Bundesminister für Bildung, Wissenschaft und Kultur zu erlassen. Sofern der Bundesminister für Bildung, Wissenschaft und Kultur für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die auf Bundesvertragslehrpersonen anwendbar sind, das Einvernehmen mit dem Bundeskanzler herzustellen hat, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes. Sofern für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die gemäß § 26 auf Landesvertragslehrpersonen anwendbar sind, die Bundesregierung oder die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates zuständig ist, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes.
+§ 33. (1) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung betraut.
+(2) Verordnungen auf Grund dieses Bundesgesetzes sind von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zu erlassen. Sofern die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die auf Bundesvertragslehrpersonen anwendbar sind, das Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport herzustellen hat, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes. Sofern für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die gemäß § 26 auf Landesvertragslehrpersonen anwendbar sind, die Bundesregierung oder die Bundesregierung im Einvernehmen mit dem Hauptausschuss des Nationalrates zuständig ist, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40172154","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
