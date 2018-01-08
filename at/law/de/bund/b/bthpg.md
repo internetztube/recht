@@ -743,10 +743,10 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (44) § 2b Abs. 1 erster Satz, § 2e Abs. 1 und 4, § 2f Abs. 1 und 2, § 5b Abs. 2, 2b und 7, § 18g Abs. 1, § 18k Abs. 1b und § 18n Abs. 1 sowie der Entfall der § 5b Abs. 6, § 18h, § 18o und § 18p samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2016 treten mit 2. September 2017 in Kraft.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 23","id":"NOR40205725","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Vollziehung.**
-§ 23. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut, soweit jedoch in diesem Bundesgesetz die Mitwirkung des Bundesministers für Finanzen vorgesehen ist, im Einvernehmen mit diesem.
+§ 23. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für öffentlichen Dienst und Sport betraut, soweit jedoch in diesem Bundesgesetz die Mitwirkung des Bundesministers für Finanzen vorgesehen ist, im Einvernehmen mit diesem.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161130","since":"1977-01-01"} -->
