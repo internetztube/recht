@@ -95,16 +95,16 @@ eine weniger günstige Behandlung erfährt.
 § 6. Bei der Einreihung von Verwendungen und Arbeitsplätzen in für den Monatsbezug oder das Monatsentgelt bedeutsame Kategorien, wie Besoldungs-, Verwendungs- und Funktionsgruppen oder Dienstklassen, sind keine Kriterien für die Beurteilung der Tätigkeit der Frauen einerseits und der Männer andererseits zu verwenden, die zu einer Diskriminierung führen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40134204","since":"2013-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 6a","id":"NOR40205687","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Einkommensberichte des Bundes**
-§ 6a. (1) Die Bundeskanzlerin oder der Bundeskanzler ist verpflichtet, jährlich bis zum 1. Oktober einen Bericht zur Einkommensanalyse der Dienstnehmerinnen und Dienstnehmer des Bundes zu erstellen. Berichtszeitraum ist das jeweilige vorangegangene Kalenderjahr. Dieser Bericht hat Angaben über
+§ 6a. (1) Die Bundesministerin oder der Bundesminister für öffentlichen Dienst und Sport ist verpflichtet, jährlich bis zum 1. Oktober einen Bericht zur Einkommensanalyse der Dienstnehmerinnen und Dienstnehmer des Bundes zu erstellen. Berichtszeitraum ist das jeweilige vorangegangene Kalenderjahr. Dieser Bericht hat Angaben über
 - 1. die Anzahl der Frauen und die Anzahl der Männer in der jeweiligen Verwendungs-, Entlohnungs- oder Gehaltsgruppe und
 - 2. das Medianeinkommen von vollbeschäftigten Frauen und Männern in der jeweiligen Verwendungs-, Entlohnungs- oder Gehaltsgruppe
 zu enthalten.
 Das Einkommen von Teilzeitbeschäftigten ist auf Vollzeitbeschäftigung und jenes von unterjährig beschäftigten Dienstnehmerinnen und Dienstnehmern auf Jahresbeschäftigung hochzurechnen.
 (2) Der Bericht ist derart zu anonymisieren, dass keine Rückschlüsse auf Einzelpersonen möglich sind.
-(3) Der Bericht ist unverzüglich nach seiner Fertigstellung von der Bundeskanzlerin oder vom Bundeskanzler auf der Website des Bundeskanzleramtes zu veröffentlichen und den Leiterinnen und Leitern der Zentralstellen zu übermitteln. Von den Leiterinnen und Leitern der Zentralstelle ist der Bericht an die zuständigen Zentralausschüsse weiterzuleiten.
+(3) Der Bericht ist unverzüglich nach seiner Fertigstellung von der Bundesministerin oder vom Bundesminister für öffentlichen Dienst und Sport auf der Website des Bundesministeriums für öffentlichen Dienst und Sport zu veröffentlichen und den Leiterinnen und Leitern der Zentralstellen zu übermitteln. Von den Leiterinnen und Leitern der Zentralstelle ist der Bericht an die zuständigen Zentralausschüsse weiterzuleiten.
 (4) Für Dienstnehmerinnen und Dienstnehmer, für die es kein anzuwendendes Verwendungs-, Entlohnungs- oder Gehaltsgruppenschema gibt, gilt abweichend von Abs. 1 und 3, dass
 - 1. ein Bericht nur zu erstatten ist, wenn die Anzahl dieser Dienstnehmerinnen und Dienstnehmer in der jeweiligen Dienststelle mehr als 150 beträgt,
 - 2. der Bericht entsprechend der für sie zur Anwendung gelangenden Besoldungsstruktur zu erstellen ist,
@@ -227,14 +227,14 @@ im Wirkungsbereich der jeweiligen Dienstbehörde 50% beträgt. § 11 Abs. 2 zwei
 § 11d. Frauen sind zur Teilnahme an Aus- und Weiterbildungsmaßnahmen, die zur Übernahme höherwertiger Verwendungen (Funktionen) qualifizieren, entsprechend den Vorgaben des Frauenförderungsplanes vorrangig zuzulassen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40172123","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 12","id":"NOR40205719","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **3. Abschnitt**
 **Berichtswesen**
-**Bericht an die Bundesministerin oder den Bundesminister für Bildung und Frauen**
-§ 12. (1) Jede Leiterin oder jeder Leiter einer Zentralstelle hat bis zum 31. März des auf den Ablauf jedes zweijährigen Geltungszeitraumes der Frauenförderungspläne folgenden Jahres der Bundesministerin oder dem Bundesminister für Bildung und Frauen über den Stand der Verwirklichung der Gleichbehandlung und Frauenförderung in ihrem oder seinem Ressort im jeweils letzten Geltungszeitraum des Frauenförderungsplanes für das Ressort zu berichten.
-(2) Diese Berichte haben nach dienst- und besoldungsrechtlichen Kriterien gegliederte statistische und anonymisierte Daten sowie Vorschläge zum Abbau der Benachteiligungen von Frauen im Ressort zu enthalten. Die Bundesministerin oder der Bundesminister für Bildung und Frauen hat durch Verordnung festzulegen, welche statistische und anonymisierte Daten in diese Berichte aufzunehmen sind und welche dieser Daten automationsunterstützt ermittelt, verarbeitet, übermittelt sowie veröffentlicht werden dürfen.
-(3) Der von der Bundesministerin oder vom Bundesminister für Bildung und Frauen der Bundesregierung vorzulegende Bericht hat auch anonymisierte Angaben über die das 1. Hauptstück des I. Teiles dieses Bundesgesetzes betreffende Tätigkeit der Gleichbehandlungskommission, insbesondere über die Verfahren vor der Kommission und die sonstige Tätigkeit der Kommission, gegliedert nach Ressorts, sowie Vorschläge zur Verwirklichung der Gleichbehandlung nach dem 1. Hauptstück des I. Teiles dieses Bundesgesetzes im Bundesdienst zu enthalten.
+**Bericht an die Bundeskanzlerin oder den Bundeskanzler**
+§ 12. (1) Jede Leiterin oder jeder Leiter einer Zentralstelle hat bis zum 31. März des auf den Ablauf jedes zweijährigen Geltungszeitraumes der Frauenförderungspläne folgenden Jahres der Bundeskanzlerin oder dem Bundeskanzler über den Stand der Verwirklichung der Gleichbehandlung und Frauenförderung in ihrem oder seinem Ressort im jeweils letzten Geltungszeitraum des Frauenförderungsplanes für das Ressort zu berichten.
+(2) Diese Berichte haben nach dienst- und besoldungsrechtlichen Kriterien gegliederte statistische und anonymisierte Daten sowie Vorschläge zum Abbau der Benachteiligungen von Frauen im Ressort zu enthalten. Die Bundeskanzlerin oder der Bundeskanzler hat durch Verordnung festzulegen, welche statistische und anonymisierte Daten in diese Berichte aufzunehmen sind und welche dieser Daten automationsunterstützt ermittelt, verarbeitet, übermittelt sowie veröffentlicht werden dürfen.
+(3) Der von der Bundeskanzlerin oder dem Bundeskanzler der Bundesregierung vorzulegende Bericht hat auch anonymisierte Angaben über die das 1. Hauptstück des I. Teiles dieses Bundesgesetzes betreffende Tätigkeit der Gleichbehandlungskommission, insbesondere über die Verfahren vor der Kommission und die sonstige Tätigkeit der Kommission, gegliedert nach Ressorts, sowie Vorschläge zur Verwirklichung der Gleichbehandlung nach dem 1. Hauptstück des I. Teiles dieses Bundesgesetzes im Bundesdienst zu enthalten.
 
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR40052830","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -317,10 +317,10 @@ im Wirkungsbereich der jeweiligen Dienstbehörde 50% beträgt. § 11 Abs. 2 zwei
 § 16a. Jede unmittelbare oder mittelbare Diskriminierung sowie jede Anweisung zur Diskriminierung nach den §§ 13 Abs. 1 und 14 bis 16 durch eine Bedienstete oder einen Bediensteten verletzt die Verpflichtungen, die sich aus dem Dienstverhältnis ergeben, und ist nach den dienst- und disziplinarrechtlichen Vorschriften zu verfolgen.
 
 ## § 16b
-<!-- {"label":"§ 16b","id":"NOR40172124","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 16b","id":"NOR40205690","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Berichtswesen**
-§ 16b. § 12 Abs. 3 ist mit der Maßgabe anzuwenden, dass der von der Bundesministerin oder vom Bundesminister für Bildung und Frauen der Bundesregierung vorzulegende Bericht auch anonymisierte Angaben über die dieses Hauptstück betreffende Tätigkeit der Gleichbehandlungskommission zu enthalten hat.
+§ 16b. § 12 Abs. 3 ist mit der Maßgabe anzuwenden, dass der von der Bundeskanzlerin oder dem Bundeskanzler der Bundesregierung vorzulegende Bericht auch anonymisierte Angaben über die dieses Hauptstück betreffende Tätigkeit der Gleichbehandlungskommission zu enthalten hat.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40052838","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -436,19 +436,19 @@ zwischen dem Monatsbezug, den die Beamtin oder der Beamte bei erfolgter Betrauun
 § 20b. Die Dienstnehmerinnen oder die Dienstnehmer dürfen durch die Vertreterin oder den Vertreter des Dienstgebers als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht entlassen, gekündigt oder anders benachteiligt werden. Auch eine andere Dienstnehmerin oder ein anderer Dienstnehmer, die als Zeugin oder Zeuge oder Auskunftsperson in einem Verfahren auftritt oder eine Beschwerde einer Dienstnehmerin oder eines Dienstnehmers unterstützt, darf als Reaktion auf eine Beschwerde oder auf die Einleitung eines Verfahrens zur Durchsetzung des Gleichbehandlungsgebotes nicht entlassen, gekündigt oder anders benachteiligt werden. § 20a ist anzuwenden.
 
 ## § 20c
-<!-- {"label":"§ 20c","id":"NOR40172126","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 20c","id":"NOR40205692","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Informationspflicht**
-§ 20c. Jede Leiterin oder jeder Leiter einer Zentralstelle hat bis zum 31. März jedes zweiten Jahres, erstmalig bis zum 31. März 2016, der Bundesministerin oder dem Bundesminister für Bildung und Frauen in anonymisierter Form über die bei den Dienstbehörden und Gerichten innerhalb der diesem Datum vorangegangenen zwei Kalenderjahren wegen der Verletzung des Gleichbehandlungsgebotes geltend gemachten Ansprüche zu informieren. Die Information hat Angaben über
+§ 20c. Jede Leiterin oder jeder Leiter einer Zentralstelle hat bis zum 31. März jedes zweiten Jahres, erstmalig bis zum 31. März 2016, der Bundeskanzlerin oder dem Bundeskanzler in anonymisierter Form über die bei den Dienstbehörden und Gerichten innerhalb der diesem Datum vorangegangenen zwei Kalenderjahren wegen der Verletzung des Gleichbehandlungsgebotes geltend gemachten Ansprüche zu informieren. Die Information hat Angaben über
 - 1. die Art der Verletzung des Gleichbehandlungsgebotes und deren Anzahl sowie
 - 2. die durch die Verletzung des Gleichbehandlungsgebotes eingetretenen Rechtsfolgen
-zu enthalten und ist unverzüglich von der Bundesministerin oder vom Bundesminister für Bildung und Frauen auf der Website des Bundesministeriums für Bildung und Frauen zu veröffentlichen.
+zu enthalten und ist unverzüglich von der Bundeskanzlerin oder dem Bundeskanzler auf der Website des Bundeskanzleramtes zu veröffentlichen.
 
 ## § 20d
-<!-- {"label":"§ 20d","id":"NOR40172127","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 20d","id":"NOR40205693","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Dialog mit Nichtregierungsorganisationen**
-§ 20d. Die Bundesministerin oder der Bundesminister für Bildung und Frauen hat mindestens ein Mal pro Jahr einen Dialog mit Nichtregierungsorganisationen zu führen, deren Zielsetzung es ist, Diskriminierungen im Sinne dieses Bundesgesetzes zu bekämpfen und die Einhaltung des Gleichbehandlungsgebotes zu fördern.
+§ 20d. Die Bundeskanzlerin oder der Bundeskanzler hat mindestens ein Mal pro Jahr einen Dialog mit Nichtregierungsorganisationen zu führen, deren Zielsetzung es ist, Diskriminierungen im Sinne dieses Bundesgesetzes zu bekämpfen und die Einhaltung des Gleichbehandlungsgebotes zu fördern.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40115749","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
@@ -467,24 +467,24 @@ zu enthalten und ist unverzüglich von der Bundesministerin oder vom Bundesminis
 - 6. Arbeitskreise für Gleichbehandlungsfragen gemäß § 21 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40172128","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 22","id":"NOR40205694","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **1. Abschnitt**
 **Gleichbehandlungskommission**
 **Einrichtung**
-§ 22. (1) Beim Bundesministerium für Bildung und Frauen ist die Gleichbehandlungskommission des Bundes (in der Folge „Kommission“ genannt) einzurichten.
+§ 22. (1) Beim Bundeskanzleramt ist die Gleichbehandlungskommission des Bundes (in der Folge „Kommission“ genannt) einzurichten.
 (2) Der Kommission gehören als Mitglieder an:
-- 1. eine Vertreterin oder ein Vertreter des Bundesministeriums für Bildung und Frauen, die oder der über eine mindestens dreijährige Erfahrung in der Vollziehung des Bundes-Gleichbehandlungsgesetzes verfügt,
+- 1. eine Vertreterin oder ein Vertreter des Bundeskanzleramtes, die oder der über eine mindestens dreijährige Erfahrung in der Vollziehung des Bundes-Gleichbehandlungsgesetzes verfügt,
 - 2. zwei Personen, die eine mindestens dreijährige Erfahrung im Bereich des Arbeits- und Sozialrechts oder des Dienstrechts des Bundes erworben haben,
-- 3. eine auf Vorschlag der Bundeskanzlerin oder des Bundeskanzlers bestellte Person, die eine mindestens dreijährige Erfahrung im Bereich des Dienstrechts des Bundes erworben hat,
+- 3. eine auf Vorschlag der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport bestellte Person, die eine mindestens dreijährige Erfahrung im Bereich des Dienstrechts des Bundes erworben hat,
 - 4. zwei Vertreterinnen oder Vertreter der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen,
 - 5. je vier Vertreterinnen oder Vertreter der
   - a) Gewerkschaft Öffentlicher Dienst oder
   - b) in Angelegenheiten von Post- und Fernmeldebediensteten der Gewerkschaft der Post- und Fernmeldebediensteten.
 Die Mitglieder (Ersatzmitglieder) nach Z 1 bis 3 müssen den Abschluss der rechtswissenschaftlichen Studien aufweisen.
 (3) Für jedes der in Abs. 2 Z 1 bis 5 genannten Mitglieder ist mindestens ein Ersatzmitglied zu bestellen.
-(4) Die in Abs. 2 Z 1 bis 3 genannten Mitglieder (Ersatzmitglieder) werden von der Bundesministerin oder vom Bundesminister für Bildung und Frauen, die weiteren Mitglieder (Ersatzmitglieder) von den in Abs. 2 Z 4 und 5 genannten Institutionen für eine Funktionsdauer von fünf Jahren bestellt. Vor der Bestellung von Bediensteten anderer Ressorts (Zentralstellen) ist das Einvernehmen mit der Leiterin oder dem Leiter der betreffenden Zentralstelle herzustellen.
-(5) Üben die in Abs. 2 Z 4 und 5 genannten Institutionen ihr Bestellungsrecht nicht binnen vier Wochen nach Aufforderung aus, so hat die Bundesministerin oder der Bundesminister für Bildung und Frauen die erforderlichen Mitglieder (Ersatzmitglieder) selbst zu bestellen.
+(4) Die in Abs. 2 Z 1 bis 3 genannten Mitglieder (Ersatzmitglieder) werden von der Bundeskanzlerin oder dem Bundeskanzler, die weiteren Mitglieder (Ersatzmitglieder) von den in Abs. 2 Z 4 und 5 genannten Institutionen für eine Funktionsdauer von fünf Jahren bestellt. Vor der Bestellung von Bediensteten anderer Ressorts (Zentralstellen) ist das Einvernehmen mit der Leiterin oder dem Leiter der betreffenden Zentralstelle herzustellen.
+(5) Üben die in Abs. 2 Z 4 und 5 genannten Institutionen ihr Bestellungsrecht nicht binnen vier Wochen nach Aufforderung aus, so hat die Bundeskanzlerin oder der Bundeskanzler die erforderlichen Mitglieder (Ersatzmitglieder) selbst zu bestellen.
 Wiederbestellungen sind zulässig.
 (6) Im Bedarfsfall ist die Kommission durch Neubestellung von Mitgliedern für den Rest der Funktionsdauer zu ergänzen.
 (7) Die oder der Vorsitzende des Senates I hat die Tätigkeit der Kommission zu koordinieren und insbesondere die Senate zu bilden.
@@ -499,19 +499,19 @@ Wiederbestellungen sind zulässig.
 (2) Betrifft ein von der Kommission zu behandelnder Fall sowohl die Gleichbehandlung von Frauen und Männern als auch die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung, so ist Senat I zuständig. Er hat dabei auch die Bestimmungen über die Gleichbehandlung ohne Unterschied der Rasse oder ethnischen Herkunft, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung (I. Teil, 2. Hauptstück) anzuwenden.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40172129","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 22b","id":"NOR40205695","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Zusammensetzung der Senate**
 § 22b. (1) Jeder Senat hat aus der oder dem Vorsitzenden oder deren oder dessen Stellvertreterin oder Stellvertreter und weiteren Mitgliedern zu bestehen. Ein Mitglied kann auch beiden Senaten angehören.
 (2) Jedem Senat gehören als Mitglieder an:
-- 1. eine Vertreterin oder ein Vertreter des Bundesministeriums für Bildung und Frauen, die oder der über eine mindestens dreijährige Erfahrung in der Vollziehung des Bundes-Gleichbehandlungsgesetzes verfügt,
+- 1. eine Vertreterin oder ein Vertreter des Bundeskanzleramtes, die oder der über eine mindestens dreijährige Erfahrung in der Vollziehung des Bundes-Gleichbehandlungsgesetzes verfügt,
 - 2. eine Person, die eine mindestens dreijährige Erfahrung im Bereich des Arbeits- und Sozialrechts oder des Dienstrechts des Bundes erworben hat,
-- 3. eine auf Vorschlag der Bundeskanzlerin oder des Bundeskanzlers bestellte Person, die eine mindestens dreijährige Erfahrung im Bereich des Dienstrechts des Bundes erworben hat,
+- 3. eine auf Vorschlag der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport bestellte Person, die eine mindestens dreijährige Erfahrung im Bereich des Dienstrechts des Bundes erworben hat,
 - 4. eine Vertreterin oder ein Vertreter der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen,
 - 5. zwei Vertreterinnen oder Vertreter der
   - a) Gewerkschaft Öffentlicher Dienst oder
   - b) in Angelegenheiten von Post- und Fernmeldebediensteten der Gewerkschaft der Post- und Fernmeldebediensteten.
-(3) Die Bundesministerin oder der Bundesminister für Bildung und Frauen hat je ein Mitglied jedes Senates
+(3) Die Bundeskanzlerin oder der Bundeskanzler hat je ein Mitglied jedes Senates
 - 1. zur Vorsitzenden oder zum Vorsitzenden und
 - 2. zu deren oder dessen Stellvertreterin oder Stellvertreter zu bestellen.
 
@@ -523,7 +523,7 @@ Wiederbestellungen sind zulässig.
 (2) Entwürfe von Gesetzen und Verordnungen einer Zentralstelle des Bundes, die Angelegenheiten der Gleichbehandlung von Frauen und Männern, der Frauenförderung und der Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung im Bundesdienst unmittelbar berühren, sind der Kommission im Begutachtungsverfahren zur Erstellung eines Gutachtens zuzuleiten.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40172130","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 23a","id":"NOR40205696","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Gutachten**
 § 23a. (1) Auf Antrag einer der in Abs. 2 genannten Personen oder Institutionen oder von Amts wegen hat der dafür zuständige Senat der Kommission ein Gutachten zu erstatten,
@@ -554,10 +554,10 @@ behauptet,
   - b) die für die Verletzung des Gebotes verantwortliche Bundesbedienstete oder den für die Verletzung des Gebotes verantwortlichen Bundesbediensteten nach den dienst- oder disziplinarrechtlichen Vorschriften zu verfolgen.
 (9) Betreffen die Vorschläge nach Abs. 8 eine Verletzung des Gleichbehandlungsgebotes oder des Frauenförderungsgebotes nach dem
 1. Hauptstück des I. Teiles dieses Bundesgesetzes und kommt die Leiterin oder der Leiter des Ressorts diesen Vorschlägen nicht innerhalb von zwei Monaten nach, ist dieser Umstand in den dem Nationalrat vorzulegenden Bericht über die Tätigkeit der Kommission nach § 12a aufzunehmen.
-(10) Der befasste Senat hat Gutachten im Sinne des Abs. 1, sofern keine Rückschlüsse auf Einzelfälle gezogen werden können, im vollen Wortlaut, jedoch in anonymisierter Form, auf der Website des Bundesministeriums für Bildung und Frauen kostenlos zu veröffentlichen.
+(10) Der befasste Senat hat Gutachten im Sinne des Abs. 1, sofern keine Rückschlüsse auf Einzelfälle gezogen werden können, im vollen Wortlaut, jedoch in anonymisierter Form, auf der Website des Bundeskanzleramtes kostenlos zu veröffentlichen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40172131","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 24","id":"NOR40205697","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Geschäftsführung der Gleichbehandlungskommission**
 § 24. (1) Die oder der Senatsvorsitzende und im Falle ihrer oder seiner Verhinderung ihre oder seine Stellvertreterin oder ihr oder sein Stellvertreter hat den Senat nach Bedarf einzuberufen.
@@ -568,8 +568,8 @@ behauptet,
 (4a) Die oder der Senatsvorsitzende kann den Sitzungen des Senates auch sonstige Fachleute mit beratender Stimme beiziehen. Dem Verlangen von mehr als einem Drittel der Mitglieder, der Arbeitsgruppe für Gleichbehandlungsfragen oder der oder des Gleichbehandlungsbeauftragten nach Beiziehung bestimmter Fachleute hat die oder der Vorsitzende zu entsprechen.
 (5) Die Mitglieder der Gleichbehandlungskommission sind in Ausübung dieses Amtes selbständig und unabhängig. Die Bundesregierung hat das Recht, sich über alle Gegenstände der Geschäftsführung der Kommission zu unterrichten.
 (Anm.: Abs. 5a aufgehoben durch BGBl. I Nr. 6/2011)
-(6) Die Geschäftsordnung der Senate der Kommission ist durch Verordnung der Bundesministerin oder des Bundesministers für Bildung und Frauen näher zu regeln.
-(7) Für die Sacherfordernisse der Kommission und für die Besorgung ihrer Kanzleigeschäfte hat das Bundesministerium für Bildung und Frauen aufzukommen.
+(6) Die Geschäftsordnung der Senate der Kommission ist durch Verordnung der Bundeskanzlerin oder des Bundeskanzlers näher zu regeln.
+(7) Für die Sacherfordernisse der Kommission und für die Besorgung ihrer Kanzleigeschäfte hat das Bundeskanzleramt aufzukommen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40134211","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
@@ -636,11 +636,11 @@ behauptet,
 (3) Die Arbeitsgruppen können bei Bedarf der Leiterin oder dem Leiter der Zentralstelle bis Ende Jänner eines jeden Jahres einen schriftlichen Bericht über die Verwirklichung der Gleichbehandlung und Frauenförderung im Ressort im vorangegangenen Kalenderjahr vorlegen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40172132","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 30","id":"NOR40205698","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Geschäftsführung der Arbeitsgruppen**
 § 30. (1) Auf die Geschäftsführung der Arbeitsgruppen ist § 24 Abs. 1 bis 4 anzuwenden.
-(2) Die Geschäftsordnung der Arbeitsgruppen ist durch Verordnung der Bundesministerin oder des Bundesministers für Bildung und Frauen näher zu regeln.
+(2) Die Geschäftsordnung der Arbeitsgruppen ist durch Verordnung der Bundeskanzlerin oder des Bundeskanzlers näher zu regeln.
 (3) Für die Sacherfordernisse der Arbeitsgruppen und für die Besorgung ihrer Kanzleigeschäfte hat die jeweils zuständige Zentralstelle aufzukommen.
 
 ## § 31
@@ -651,12 +651,12 @@ behauptet,
 (2) Jede Vertreterin und jeder Vertreter des Dienstgebers im Ressort ist verpflichtet, der Arbeitsgruppe die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40172133","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 32","id":"NOR40205699","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **4. Abschnitt**
 **Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen**
 **Einrichtung und Mitgliedschaft**
-§ 32. (1) Beim Bundesministerium für Bildung und Frauen ist eine Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen (in der Folge „Interministerielle Arbeitsgruppe“ genannt) einzurichten.
+§ 32. (1) Beim Bundeskanzleramt ist eine Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen (in der Folge „Interministerielle Arbeitsgruppe“ genannt) einzurichten.
 (2) Der Interministeriellen Arbeitsgruppe gehören als Mitglieder an:
 - 1. die Vorsitzenden der bei den Zentralstellen eingerichteten Arbeitsgruppen sowie
 - 2. je zwei Vertreterinnen oder Vertreter der Gewerkschaft Öffentlicher Dienst und der Gewerkschaft der Post- und Fernmeldebediensteten.
@@ -751,7 +751,7 @@ behauptet,
 - 2. die mit ihrer oder seiner Funktion verbundenen Pflichten grob verletzt oder dauernd vernachlässigt hat.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40172134","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 40","id":"NOR40205700","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **III. Teil**
 **Sonderbestimmungen**
@@ -769,10 +769,10 @@ behauptet,
 - 8. an die Stelle der „Kommission“ bzw. ihrer Senate das landesgesetzlich zur Wahrnehmung der Aufgaben der Gleichbehandlungskommission berufene Organ tritt,
 - 9. die Aufgaben der Gleichbehandlungsbeauftragten von jener Person oder jenen Personen wahrzunehmen sind, die dafür von den landesgesetzlich hiezu berufenen Organen bestellt werden,
 - 10. die Aufgaben der Arbeitsgruppen und deren Vorsitzenden von Organisationseinheiten, die aus den gemäß Z 9 bestellten Personen gebildet werden, oder, sofern nur eine solche Person bestellt worden ist, von dieser wahrzunehmen sind,
-- 11. an Stelle der Veröffentlichung auf der Website des Bundesministeriums für Bildung und Frauen die Veröffentlichung auf einer entsprechenden Website des Landes zu erfolgen hat,
+- 11. an Stelle der Veröffentlichung auf der Website des Bundeskanzleramtes die Veröffentlichung auf einer entsprechenden Website des Landes zu erfolgen hat,
 - 12. soweit gemäß den §§ 17 bis 20b Ersatzansprüche an den Bund eingeräumt sind, diese vom Land zu tragen sind,
-- 13. an die Stelle der Bundesministerin oder des Bundesministers für Bildung und Frauen jene Behörde tritt, die durch die gemäß Art. 14 Abs. 4 lit. a und Art. 14a Abs. 3 B-VG erlassenen Landesgesetze zur Ausübung der Diensthoheit berufen ist,
-- 14. an die Stelle der Veröffentlichung des Einkommensberichts auf der Website des Bundeskanzleramtes die Veröffentlichung auf der Website jene Behörde tritt, die durch die gemäß Art. 14 Abs. 4 lit. a und Art. 14a Abs. 3 B-VG erlassenen Landesgesetze zur Ausübung der Diensthoheit berufen ist und
+- 13. an die Stelle der Bundeskanzlerin oder des Bundeskanzlers jene Behörde tritt, die durch die gemäß Art. 14 Abs. 4 lit. a und Art. 14a Abs. 3 B-VG erlassenen Landesgesetze zur Ausübung der Diensthoheit berufen ist,
+- 14. an die Stelle der Veröffentlichung des Einkommensberichts auf der Website des Bundesministeriums für öffentlichen Dienst und Sport die Veröffentlichung auf der Website jene Behörde tritt, die durch die gemäß Art. 14 Abs. 4 lit. a und Art. 14a Abs. 3 B-VG erlassenen Landesgesetze zur Ausübung der Diensthoheit berufen ist und
 - 15. an die Stelle der Übermittlung des Einkommensberichts an die Leiterin oder den Leiter der Zentralstelle die Übermittlung an das gemäß § 42 lit. b des Bundes-Personalvertretungsgesetzes-PVG, BGBl. Nr. 133/1967, zuständige Personalvertretungsorgan zu erfolgen hat.
 
 ## § 41
