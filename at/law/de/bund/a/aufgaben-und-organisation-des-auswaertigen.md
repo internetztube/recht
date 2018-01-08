@@ -21,13 +21,13 @@ language_status: "official"
 (2) In diesem Rahmen hat der auswärtige Dienst die dem Bundesministerium für auswärtige Angelegenheiten und den ihm nachgeordneten Dienststellen gemäß dem Bundesministeriengesetz 1986, BGBl. Nr. 76, und anderen Rechtsvorschriften jeweils obliegenden Aufgaben wahrzunehmen und das Ansehen der Republik Österreich im Ausland sowie gegenüber zwischenstaatlichen Einrichtungen, internationalen Organisationen und anderen Völkerrechtssubjekten zu fördern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12017248","since":"1999-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40201582","since":"2018-01-08","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **2. Abschnitt**
 **Organisations- und dienstrechtliche Bestimmungen**
 **Generalsekretär**
-§ 2. (1) Der Bundesminister für auswärtige Angelegenheiten hat jeweils einen geeigneten Beamten oder Vertragsbediensteten des höheren Dienstes mit der Leitung der für „Zentrale Angelegenheiten“ im Bundesministerium für auswärtige Angelegenheiten zuständigen Sektion und zugleich als Generalsekretär für auswärtige Angelegenheiten mit der zusammenfassenden Behandlung aller zum Wirkungsbereich des Bundesministeriums für auswärtige Angelegenheiten gehörenden Geschäfte zu betrauen.
-(2) Der Generalsekretär für auswärtige Angelegenheiten ist unbeschadet seiner Stellung als Leiter der Sektion „Zentrale Angelegenheiten“ auch der unmittelbare Vorgesetzte aller anderen Sektionsleiter im Bundesministerium für auswärtige Angelegenheiten sowie der Leiter aller diesem Bundesministerium nachgeordneten Dienststellen (einschließlich der Honorarfunktionäre).
+§ 2. (1) Der Bundesminister für Europa, Integration und Äußeres hat jeweils einen geeigneten Beamten oder Vertragsbediensteten des höheren Dienstes gemäß § 7 Abs. 11 des Bundesministeriengesetzes 1986 – BMG, BGBl. Nr. 76/1986, als Generalsekretär mit der zusammenfassenden Behandlung aller zum Wirkungsbereich des Bundesministeriums für Europa, Integration und Äußeres gehörenden Geschäfte zu betrauen.
+(2) Der Generalsekretär ist auch der unmittelbare Vorgesetzte aller anderen Sektionsleiter im Bundesministerium für Europa, Integration und Äußeres sowie der Leiter aller diesem Bundesministerium nachgeordneten Dienststellen (einschließlich der Honorarfunktionäre).
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12017249","since":"1999-07-01"} -->
