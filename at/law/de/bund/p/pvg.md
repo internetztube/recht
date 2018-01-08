@@ -53,14 +53,14 @@ language_status: "official"
 (6) Personalvertreterinnen oder Personalvertreter im Sinne dieses Bundesgesetzes sind die Mitglieder der Dienststellenausschüsse, der Fachausschüsse und der Zentralausschüsse sowie die Vertrauenspersonen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40115497","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40205951","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Personalvertretung bei den Dienststellen**
 § 4. (1) Bei jeder Dienststelle ist eine Personalvertretung zu bilden. Für zwei oder mehrere Dienststellen kann eine gemeinsame Personalvertretung, für besonders große und organisatorisch trennbare und für örtlich getrennt untergebrachte Dienststellen sowie für Dienststellen, in denen Bedienstete verschiedener Besoldungsgruppen oder Verwendungen tätig sind, können mehrere Personalvertretungen gebildet werden, wenn dies unter Berücksichtigung der personalmäßigen Struktur der Dienststellen der Wahrung der Interessen der Bediensteten am besten entspricht; hiebei ist dafür zu sorgen, dass für Dienststellen mit weniger als fünf Bediensteten gemeinsam mit anderen Dienststellen eine Personalvertretung geschaffen wird. Unter der gleichen Voraussetzung kann auch für Teile mehrerer Dienststellen, denen Bedienstete gleicher Besoldungsgruppen angehören, eine gemeinsame Personalvertretung gebildet werden. Sind in einem Ressort mehrere Zentralausschüsse eingerichtet (§ 13 Abs. 1), so sind in den Dienststellen für jene Bediensteten, für die die Zentralausschüsse errichtet sind, eigene Dienststellenausschüsse zu bilden.
 (2) Für welche Dienststellen oder Dienststellenteile eine gemeinsame und für welche Dienststellen mehrere Personalvertretungen gebildet werden, hat der zuständige Zentralausschuss nach Anhörung der betroffenen Dienststellenausschüsse im Einvernehmen mit der oder dem für den Zentralausschuss zuständigen Leiterin oder Leiter der Zentralstelle zu bestimmen. Hiebei ist der Sitz der gemeinsamen Personalvertretung zu bestimmen. Nach Maßgabe der im Abs. 1 festgelegten Grundsätze über die Interessenwahrung der Bediensteten können abweichend von Abs. 1 letzter Satz auch in einem Ressort, in dem mehrere Zentralausschüsse eingerichtet sind, gemeinsame Dienststellenausschüsse gebildet werden, wenn dies von den betroffenen Zentralausschüssen einvernehmlich mit der Leiterin oder dem Leiter der Zentralstelle nach Anhörung der betroffenen Dienststellenausschüsse bestimmt wird. Dabei ist auch festzulegen, welchem Fachausschuss bzw. Zentralausschuss die Zuständigkeit im Falle der Anwendung des § 10 Abs. 5 zukommt.
 (3) Wird für zwei oder mehrere Dienststellen (Dienststellenteile) eine gemeinsame Personalvertretung oder werden für eine Dienststelle mehrere Personalvertretungen gebildet, so gelten die zusammengefassten beziehungsweise jede der getrennten Dienststellen im Sinne dieses Bundesgesetzes als eine Dienststelle.
 Wer im Sinne dieses Bundesgesetzes als Leiterin oder Leiter der zusammengefassten Dienststelle (Dienststellenteile) gilt, hat der zuständige Zentralausschuss nach Anhörung der betroffenen Dienststellenausschüsse im Einvernehmen mit der oder dem für den Zentralausschuss zuständigen Leiterin oder Leiter der Zentralstelle zu bestimmen.
-(4) Die Zusammenfassung oder Trennung von Dienststellen ist im „Amtsblatt zur Wiener Zeitung“ und an den Amtstafeln der betroffenen Dienststellen, im Wirkungsbereich des Bundesministeriums für Landesverteidigung und Sport jedoch nur an der Amtstafel dieses Bundesministeriums, kundzumachen.
+(4) Die Zusammenfassung oder Trennung von Dienststellen ist im „Amtsblatt zur Wiener Zeitung“ und an den Amtstafeln der betroffenen Dienststellen, im Wirkungsbereich des Bundesministeriums für Landesverteidigung jedoch nur an der Amtstafel dieses Bundesministeriums, kundzumachen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40109084","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
@@ -200,7 +200,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (3) Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Dienstnehmerdaten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung des betroffenen Bediensteten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40197165","since":"2016-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40211836","since":"2018-01-08","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Fachausschüsse**
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
@@ -244,7 +244,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (2) Im Falle des Abs. 1 lit. a und e ist § 10 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40197169","since":"2016-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 13","id":"NOR40211837","since":"2018-01-08","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Zentralausschüsse**
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -512,7 +512,7 @@ Als Inlandsreisen im Sinne des ersten Satzes gelten auch Reisen vom Inland zu vo
 (2) Anlässlich der erstmaligen Wahl der Personalvertretungen obliegt die Bestellung der Wahlausschüsse den Leiterinnen oder den Leitern der Dienststellen, bei denen diese Ausschüsse zu bilden sind. Bei der erstmaligen Zusammensetzung der Wahlausschüsse ist davon auszugehen, dass jede für den betreffenden Ausschuss wahlwerbende Gruppe mindestens eine Vertreterin oder einen Vertreter entsenden kann, und zwar auch dann, wenn dadurch die in den §§ 16 Abs. 2, 17 Abs. 1 und 18 Abs. 1 festgelegten Zahlen der Mitglieder der Wahlausschüsse überschritten werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40197171","since":"2016-07-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 35","id":"NOR40205953","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **ABSCHNITT II**
 **Sonderbestimmungen für Bundeslehrerinnen oder Bundeslehrer**
@@ -522,13 +522,13 @@ Als Inlandsreisen im Sinne des ersten Satzes gelten auch Reisen vom Inland zu vo
 - 2. für den nach ihrem Dienstort zuständigen Fachausschuss, wenn ein solcher für Bundeslehrerinnen oder Bundeslehrer an vergleichbaren Bundesschulen besteht.
 (3) Wenn der betreffende Rechtsträger zustimmt, können diese Bundeslehrerinnen oder Bundeslehrer oder Hochschullehrpersonen auch Vertrauenspersonen an der Schule oder der Einrichtung gemäß § 4 Hochschulgesetz 2005 wählen, der sie zur Dienstleistung zugeteilt sind. Für die Anzahl und die Aufgaben der Vertrauenspersonen gelten die Bestimmungen über den Dienststellenausschuss, für die Wahl der Vertrauenspersonen die Bestimmungen über den Dienststellenwahlausschuss.
 (4) Hat der Rechtsträger der Wahl von Vertrauenspersonen nicht zugestimmt und besteht daher kein Wahlausschuss nach Abs. 3, so obliegen die Aufgaben des Dienststellenwahlausschusses
-- 1. für die Hochschullehrpersonen an Einrichtungen gemäß § 4 Hochschulgesetz 2005 dem entsprechenden Zentralwahlausschuss beim Bundesministerium für Bildung und
+- 1. für die Hochschullehrpersonen an Einrichtungen gemäß § 4 Hochschulgesetz 2005 dem entsprechenden Zentralwahlausschuss beim Bundesministerium für Bildung, Wissenschaft und Forschung und
 - 2. für die Bundeslehrerinnen oder Bundeslehrer an Privatschulen dem zuständigen Fachwahlausschuss beim Landesschulrat.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40197172","since":"2016-07-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 36","id":"NOR40205962","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
-§ 36. (1) Der Wirkungsbereich des Zentralausschusses beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erstreckt sich hinsichtlich jener Bundeslehrerinnen oder Bundeslehrer an den diesem Bundesministerium unterstellten Schulen insoweit auf das Bundesministerium für Bildung, als letzteres Bundesministerium für Angelegenheiten dieser Bundeslehrerinnen oder Bundeslehrer zuständig ist.
+§ 36. (1) Der Wirkungsbereich des Zentralausschusses beim Bundesministerium für Nachhaltigkeit und Tourismus erstreckt sich hinsichtlich jener Bundeslehrerinnen oder Bundeslehrer an den diesem Bundesministerium unterstellten Schulen insoweit auf das Bundesministerium für Bildung, Wissenschaft und Forschung, als letzteres Bundesministerium für Angelegenheiten dieser Bundeslehrerinnen oder Bundeslehrer zuständig ist.
 (2) § 9 Abs. 1 lit. h findet auf Lehrerinnen oder Lehrer keine Anwendung, wenn es sich um Mehrdienstleistungen handelt, zu deren Übernahme sie auf Grund dienstrechtlicher Vorschriften verpflichtet sind.
 
 ## § 37
@@ -558,16 +558,16 @@ sind für jene Organe der Personalvertretung wahlberechtigt, für die sie im Fal
 im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder seiner Auslandsverwendung. Dies gilt nicht für die Personalvertreterin oder den Personalvertreter, die oder der in ein bei einer österreichischen Dienststelle im Ausland errichtetes Personalvertretungsorgan gewählt wurde, für die Dauer der Verwendung bei dieser Dienststelle.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40149949","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
+<!-- {"label":"§ 39","id":"NOR40205954","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **ABSCHNITT IV**
 **Aufsicht über die Personalvertretung**
 **Personalvertretungsaufsichtsbehörde**
-§ 39. (1) Beim Bundeskanzleramt ist die Personalvertretungsaufsichtsbehörde (in der Folge „Aufsichtsbehörde“ genannt) einzurichten.
+§ 39. (1) Beim Bundesministerium für öffentlichen Dienst und Sport ist die Personalvertretungsaufsichtsbehörde (in der Folge „Aufsichtsbehörde“ genannt) einzurichten.
 (2) Die Aufsichtsbehörde besteht aus einer oder einem rechtskundigen Vorsitzenden, einer oder einem rechtskundigen Bundesbediensteten des Aktivstands als Vertreterin oder Vertreter des Dienstgebers und einer oder einem rechtskundigen Bundesbediensteten des Aktivstands als Vertreterin oder Vertreter der Dienstnehmerinnen und Dienstnehmer.
 (3) Zur oder zum Vorsitzenden kann nur eine Persönlichkeit von hoher allgemeiner Anerkennung sowie persönlicher Integrität bestellt werden, die besondere Kenntnisse der staatlichen Verwaltung und des Bundesdiensts aufweist.
 (4) Die Mitglieder der Aufsichtsbehörde sind von der Bundespräsidentin oder vom Bundespräsidenten auf Vorschlag der Bundesregierung mit Wirkung vom 1. Jänner eines Kalenderjahres für die Dauer von fünf Jahren zu bestellen. Für jedes Mitglied sind zwei Ersatzmitglieder zu bestellen, die in der Reihenfolge, in der sie bestellt werden, das Mitglied im Verhinderungsfalle vertreten. Auf die Ersatzmitglieder finden die für die Aufsichtsbehördenmitglieder geltenden Bestimmungen sinngemäß Anwendung. Eine neuerliche Bestellung ist zulässig.
-(5) Die Gewerkschaft Öffentlicher Dienst hat die Vertreterin oder den Vertreter der Dienstnehmerinnen und Dienstnehmer der Bundesregierung namhaft zu machen. Macht die Gewerkschaft Öffentlicher Dienst innerhalb von vier Wochen nach Aufforderung durch die Bundeskanzlerin oder den Bundeskanzler die Dienstnehmervertreterin oder den Dienstnehmervertreter nicht namhaft, so obliegt die Namhaftmachung der Bundeskanzlerin oder dem Bundeskanzler.
+(5) Die Gewerkschaft Öffentlicher Dienst hat die Vertreterin oder den Vertreter der Dienstnehmerinnen und Dienstnehmer der Bundesregierung namhaft zu machen. Macht die Gewerkschaft Öffentlicher Dienst innerhalb von vier Wochen nach Aufforderung durch die Bundesministerin oder dem Bundesminster für öffentlichen Dienst und Sport die Dienstnehmervertreterin oder den Dienstnehmervertreter nicht namhaft, so obliegt die Namhaftmachung der Bundesministerin oder den Bundesminister für öffentlichen Dienst und Sport.
 (6) (Verfassungsbestimmung) Die Mitglieder der Aufsichtsbehörde sind in Ausübung dieses Amtes weisungsfrei.
 
 ## § 40
@@ -600,18 +600,18 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 (8) Die Stellungnahme hat innerhalb von sechs Wochen, nachdem sie der Zentralausschuss verlangt hat, zu erfolgen. Der Zentralausschuss ist berechtigt, bei begründetem Verdacht einer Pflichtverletzung durch die von der Prüfung betroffene Beamtin oder den von der Prüfung betroffenen Beamten binnen sechs Wochen nach Ablauf der der Leiterin oder dem Leiter der zuständigen Dienstbehörde zur Stellungnahme zur Verfügung stehenden Frist Disziplinaranzeige an die Dienstbehörde zu erstatten. Eine solche Disziplinaranzeige des Zentralausschusses ist nicht zulässig, wenn bei einer Durchschnittsbetrachtung eine Belehrung oder Ermahnung ausreicht und diese von der Dienstvorgesetzten oder vom Dienstvorgesetzten der Beamtin oder des Beamten bereits nachweislich erteilt worden ist. Die Dienstbehörde hat die Disziplinaranzeige des Zentralausschusses in jedem Fall – auch wenn sie sie für nicht zulässig hält – an die Vorsitzende oder den Vorsitzenden der Disziplinarkommission, die Disziplinaranwältin oder den Disziplinaranwalt und die Beschuldigte oder den Beschuldigten weiterzuleiten.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40149952","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
+<!-- {"label":"§ 41a","id":"NOR40205956","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Kanzleigeschäfte**
-§ 41a. Die Kanzleigeschäfte der Aufsichtsbehörde sind vom Bundeskanzleramt zu führen.
+§ 41a. Die Kanzleigeschäfte der Aufsichtsbehörde sind vom Bundesministerium für öffentlichen Dienst und Sport zu führen.
 
 ## § 41b
-<!-- {"label":"§ 41b","id":"NOR40172050","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 41b","id":"NOR40205963","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Personal- und Sachaufwand**
-§ 41b. (1) Für die Sacherfordernisse der Aufsichtsbehörde hat das Bundeskanzleramt aufzukommen.
-(2) Die Bundeskanzlerin oder der Bundeskanzler hat für die Verhandlungen und Einvernahmen vor der Aufsichtsbehörde geeignete, rechtskundige Schriftführerinnen oder Schriftführer beizustellen.
-(3) Die Mitglieder der Aufsichtsbehörde haben Anspruch auf Ersatz der Reise(Fahrt)auslagen nach Maßgabe der Reisegebührenvorschriften des Bundes. Sie haben ferner Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die von der Bundeskanzlerin oder vom Bundeskanzler festzusetzen ist.
+§ 41b. (1) Für die Sacherfordernisse der Aufsichtsbehörde hat das Bundesministerium für öffentlichen Dienst und Sport aufzukommen.
+(2) Die Bundesministerin oder der Bundesminister für öffentlichen Dienst und Sport hat für die Verhandlungen und Einvernahmen vor der Aufsichtsbehörde geeignete, rechtskundige Schriftführerinnen oder Schriftführer beizustellen.
+(3) Die Mitglieder der Aufsichtsbehörde haben Anspruch auf Ersatz der Reise(Fahrt)auslagen nach Maßgabe der Reisegebührenvorschriften des Bundes. Sie haben ferner Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die von der Bundesministerin oder vom Bundesminister für öffentlichen Dienst und Sport festzusetzen ist.
 (4) Für die Teilnahme an Verhandlungen oder Einvernahmen vor der Aufsichtsbehörde haben Bundesbedienstete Anspruch auf Ersatz der Reise(Fahrt)auslagen nach Maßgabe der Reisegebührenvorschriften des Bundes.
 
 ## § 41c
@@ -626,13 +626,13 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 (6) Die Aufsichtsbehörde kann im Fall einer Beschwerde an das Bundesverwaltungsgericht, einer Revision an den Verwaltungsgerichtshof oder einer Beschwerde an den Verfassungsgerichtshof in einer Personalvertretungsaufsichtssache durch Beschluss festlegen, wer die Aufsichtsbehörde im jeweiligen Gerichtsverfahren vertritt. Dies kann auch ein Ersatzmitglied eines der Mitglieder sein.
 
 ## § 41d
-<!-- {"label":"§ 41d","id":"NOR40149955","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
+<!-- {"label":"§ 41d","id":"NOR40205957","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Senatsentscheidungen beim Bundesverwaltungsgericht**
 § 41d. (1) Wird gegen einen Bescheid der Aufsichtsbehörde Beschwerde vor dem Bundesverwaltungsgericht erhoben, so hat die Entscheidung des Bundesverwaltungsgerichts durch einen Senat zu erfolgen.
 (2) Bei Senatsentscheidungen gemäß Abs. 1 haben je eine Vertreterin oder ein Vertreter des Dienstgebers und je eine Vertreterin oder ein Vertreter der Dienstnehmerinnen und Dienstnehmer als fachkundige Laienrichterinnen oder Laienrichter mitzuwirken.
-(3) Die Vertreterinnen oder Vertreter des Dienstgebers werden von der Bundeskanzlerin oder dem Bundeskanzler nominiert.
-(4) Die Vertreterinnen oder Vertreter der Dienstnehmerinnen und Dienstnehmer werden von der Gewerkschaft Öffentlicher Dienst nominiert. Erfolgt eine Nominierung durch die Gewerkschaft Öffentlicher Dienst nicht rechtzeitig, so obliegt die Nominierung der Bundeskanzlerin oder dem Bundeskanzler.
+(3) Die Vertreterinnen oder Vertreter des Dienstgebers werden von der Bundesministerin oder dem Bundesminster für öffentlichen Dienst und Sport nominiert.
+(4) Die Vertreterinnen oder Vertreter der Dienstnehmerinnen und Dienstnehmer werden von der Gewerkschaft Öffentlicher Dienst nominiert. Erfolgt eine Nominierung durch die Gewerkschaft Öffentlicher Dienst nicht rechtzeitig, so obliegt die Nominierung der Bundesministerin oder dem Bundesminster für öffentlichen Dienst und Sport.
 (5) Als personalvertretungsrechtliche Laienrichterinnen und Laienrichter dürfen lediglich rechtskundige Bundesbedienstete mit einer mindestens fünfjährigen Berufserfahrung im Bundesdienst nominiert werden. Gegen sie darf kein Disziplinarverfahren oder Verfahren gemäß § 30 Abs. 1 Z 5 oder 9 des Vertragsbedienstetengesetzes 1948 anhängig sein. Beamtinnen und Beamte des Ruhestandes dürfen nicht als personalvertretungsrechtliche Laienrichterinnen oder Laienrichter nominiert werden.
 (6) Das Amt ruht vom Zeitpunkt der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss, während der Zeit der (vorläufigen) Suspendierung, der Außerdienststellung und der Erteilung eines Urlaubs von mehr als einem Jahr. Das Amt endet mit der rechtskräftigen Verhängung einer Disziplinarstrafe, mit der Versetzung ins Ausland, mit dem Ausscheiden aus dem Bundesdienst und mit der Versetzung oder dem Übertritt in den Ruhestand.
 
@@ -643,13 +643,13 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 § 41e. Rechtskräftige Bescheide, Beschlüsse, die nicht bloß verfahrensleitend sind, und Ergebnisse von Prüfungen gemäß § 41 Abs. 4 sind von der oder dem Vorsitzenden der Aufsichtsbehörde unverzüglich in anonymisierter Form im Rechtsinformationssystem des Bundes (RIS) zu veröffentlichen.
 
 ## § 41f
-<!-- {"label":"§ 41f","id":"NOR40149959","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
+<!-- {"label":"§ 41f","id":"NOR40205958","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Berichte**
-§ 41f. Die Aufsichtsbehörde hat zu Jahresbeginn der Bundeskanzlerin oder dem Bundeskanzler Bericht über ihre Tätigkeit und ihre Wahrnehmungen im vorangegangenen Jahr betreffend
+§ 41f. Die Aufsichtsbehörde hat zu Jahresbeginn der Bundesministerin oder dem Bundesminster für öffentlichen Dienst und Sport Bericht über ihre Tätigkeit und ihre Wahrnehmungen im vorangegangenen Jahr betreffend
 - 1. die Gesetzmäßigkeit der Geschäftsführung der Organe der Personalvertretung und
 - 2. die Einhaltung der Bestimmungen dieses Bundesgesetzes durch die Organe des Dienstgebers
-zu erstatten. Dieser Bericht ist von der Bundeskanzlerin oder dem Bundeskanzler im Wege der Bundesregierung dem Nationalrat vorzulegen.
+zu erstatten. Dieser Bericht ist von der Bundesministerin oder dem Bundesminster für öffentlichen Dienst und Sport im Wege der Bundesregierung dem Nationalrat vorzulegen.
 
 ## § 41g
 <!-- {"label":"§ 41g","id":"NOR40164089","since":"2014-08-02","amended_by":"BGBl. I Nr. 58/2014"} -->
@@ -844,6 +844,13 @@ ist.
 **Weiterführung der Geschäfte anlässlich der Errichtung der „Höheren Bundeslehr- und Forschungsanstalt für Landwirtschaft und Ernährung sowie Lebensmittel- und Biotechnologie in Tirol“**
 § 42r. Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben die bis zum Zeitpunkt des Inkrafttretens der mit der Novelle BGBl. I Nr. 52/2016 erfolgten Zusammenführung der Bundesanstalt für Milchwirtschaft in Rotholz mit der Höheren Bundeslehranstalt für Ernährung und Landwirtschaft in Kematen zur Höheren Bundeslehr- und Forschungsanstalt für Landwirtschaft und Ernährung sowie Lebensmittel- und Biotechnologie in Tirol an den beiden betreffenden Bundesdienststellen eingerichteten Dienststellenausschüsse in ihrem bisherigen Wirkungsbereich aufrecht.
 
+## § 42t
+<!-- {"label":"§ 42t","id":"NOR40205961","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+
+**Übergangsbestimmung zur Novelle BGBl. I Nr. 60/2018**
+**Weiterbestand der Mitgliedschaft zu Personalvertretungsorganen hinsichtlich der mit der Bundesministeriengesetz-Novelle 2017 erfolgten Änderungen in der Verwaltung der Anteilsrechte des Bundes an der Bundesimmobilien Ges.m.b.H**
+§ 42t. Die Mitgliedschaft zu Personalvertretungsorganen bleibt von den durch die Bundesministeriengesetz-Novelle 2017, BGBl. I Nr. 164/2017, hinsichtlich der Verwaltung der Anteilsrechte des Bundes an der Bundesimmobilien Ges.m.b.H (nunmehriger Abschnitt G (neu) Z 6 des Teiles 2 der Anlage zu § 2 BMG) vorgenommenen Änderungen unberührt. Vor dem Ablauf des Tages der Kundmachung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, gefasste Beschlüsse von Personalvertretungsorganen bleiben unberührt.
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40164091","since":"2014-09-01","amended_by":"BGBl. I Nr. 58/2014"} -->
 
@@ -852,10 +859,10 @@ ist.
 § 43. Auf Soldatinnen oder Soldaten, die den Bestimmungen dieses Bundesgesetzes unterliegen, ist § 44 des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, nicht anzuwenden. Eine Mitwirkung im Disziplinarverfahren nach dem Heeresdisziplinargesetz 2014 – HDG 2014, BGBl. I Nr. 2/2014, obliegt dem Mitglied des für den Beschuldigten zuständigen Dienststellenausschusses, das von diesem Ausschuss dafür bestimmt wurde.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40109126","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
+<!-- {"label":"§ 44","id":"NOR40205959","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 § 44. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit im folgenden nichts anderes bestimmt ist, die Bundesregierung betraut.
-(2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur, sofern aber Landeslehrerinnen oder Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, die Bundesministerin oder der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
+(2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung, sofern aber Landeslehrerinnen oder Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, die Bundesministerin oder der Bundesminister für Nachhaltigkeit und Tourismus betraut.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40199674","since":"2017-12-29","amended_by":"BGBl. I Nr. 167/2017"} -->
