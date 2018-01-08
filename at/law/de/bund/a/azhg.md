@@ -171,10 +171,10 @@ anzusetzen.
 - 6. mit Aufgaben und Tätigkeiten der Militärpolizei beauftragt sind 2 Werteinheiten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40048745","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 11","id":"NOR40205830","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Unterkunfts- und Verpflegszuschlag**
-§ 11. Die Höhe des Unterkunfts- und Verpflegszuschlages ist nach Maßgabe des § 4 Z 7 durch den jeweils zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler festzusetzen.
+§ 11. Die Höhe des Unterkunfts- und Verpflegszuschlages ist nach Maßgabe des § 4 Z 7 durch die jeweils zuständige Bundesministerin oder den jeweils zuständigen Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport festzusetzen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40134223","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
