@@ -651,7 +651,7 @@ behauptet,
 (2) Jede Vertreterin und jeder Vertreter des Dienstgebers im Ressort ist verpflichtet, der Arbeitsgruppe die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40205699","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 32","id":"NOR40205704","since":"2018-01-09","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **4. Abschnitt**
 **Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen**
@@ -661,7 +661,7 @@ behauptet,
 - 1. die Vorsitzenden der bei den Zentralstellen eingerichteten Arbeitsgruppen sowie
 - 2. je zwei Vertreterinnen oder Vertreter der Gewerkschaft Öffentlicher Dienst und der Gewerkschaft der Post- und Fernmeldebediensteten.
 (3) Die im Abs. 2 Z 2 genannten Mitglieder werden von den genannten Institutionen für die Dauer von fünf Jahren bestellt. Wiederbestellungen sind zulässig.
-(4) Den Vorsitz in der Interministeriellen Arbeitsgruppe hat die Bundesministerin oder der Bundesminister für Bildung und Frauen zu führen.
+(4) Den Vorsitz in der Interministeriellen Arbeitsgruppe hat die Bundesministerin oder der Bundesminister im Bundeskanzleramt für Frauen, Familien und Jugend zu führen
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40052865","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
