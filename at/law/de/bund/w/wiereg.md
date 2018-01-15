@@ -78,11 +78,42 @@ Kontrolle liegt bei einem Aktienanteil von 50 vH zuzüglich einer Aktie oder ein
     - cc) den Begünstigtenkreis;
     - dd) sowie jede sonstige natürliche Person, die die Stiftung oder den Fonds auf andere Weise letztlich kontrolliert.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR40197267","since":"2018-01-15"} -->
+
+**Sorgfaltspflichten der Rechtsträger in Bezug auf ihre wirtschaftlichen Eigentümer**
+§ 3. (1) Die Rechtsträger haben die Identität ihres wirtschaftlichen Eigentümers festzustellen und angemessene Maßnahmen zur Überprüfung seiner Identität zu ergreifen, so dass sie davon überzeugt sind zu wissen, wer ihr wirtschaftlicher Eigentümer ist; dies schließt die Ergreifung angemessener Maßnahmen mit ein, um die Eigentums- und Kontrollstruktur zu verstehen. Zudem haben sie den Verpflichteten (§ 9 Abs. 1), wenn diese Sorgfaltspflichten gegenüber Kunden anwenden, zusätzlich zu den Informationen über ihren rechtlichen Eigentümer auch beweiskräftige Unterlagen zu ihren wirtschaftlichen Eigentümern vorzulegen.
+(2) Die Rechtsträger haben Kopien der Dokumente und Informationen, die für die Erfüllung der Sorgfaltspflichten gemäß Abs. 1 erforderlich sind, bis mindestens fünf Jahre nach dem Ende des wirtschaftlichen Eigentums der natürlichen Person aufzubewahren.
+(3) Die Rechtsträger haben die Sorgfaltspflichten gemäß Abs. 1 zumindest jährlich durchzuführen und zu prüfen, ob die an das Register gemeldeten wirtschaftlichen Eigentümer noch aktuell sind.
+(4) Bei Trusts und trustähnlichen Vereinbarungen treffen die Rechte und Pflichten gemäß diesem Bundesgesetz den Trustee (§ 2 Z 2 lit. b) oder eine mit dem Trustee vergleichbare Person. Dieser oder diese hat insbesondere dafür zu sorgen, dass der Trust oder die trustähnliche Vereinbarung in das Ergänzungsregister für sonstige Betroffene eingetragen ist und gegebenenfalls einen Antrag auf Eintragung in das Ergänzungsregister für sonstige Betroffene zu stellen. Für diesen Antrag gilt folgendes:
+- 1. Als rechtsgültige Bezeichnung des Trusts bzw. der trustähnlichen Vereinbarung gilt die von den Parteien vertraglich festgelegte Bezeichnung. In Ermangelung einer solchen ist der Vor- und Nachname des Settlors unter Nachstellung der Bezeichnung „Trust“ zu verwenden. Bei trustähnlichen Vereinbarungen ist der Vor- und Nachname der mit dem Settlor vergleichbaren Person (Treugeber) unter Nachstellung der Bezeichnung „trustähnliche Vereinbarung“ zu verwenden;
+- 2. Die Angabe über die Rechts- oder Organisationsform lautet entweder „Trust“ oder „trustähnliche Vereinbarung“;
+- 3. Als Anschrift und Sitz ist der Ort von dem aus der Trust oder die trustähnliche Vereinbarung verwaltet wird anzugeben;
+- 4. Als Angabe über den Bestandszeitraum, ist der Zeitpunkt anzugeben ab dem der Trust oder die trustähnliche Vereinbarung rechtswirksam geworden ist.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40197268","since":"2018-01-15"} -->
+
+**Pflichten der rechtlichen und wirtschaftlichen Eigentümer**
+§ 4. Eigentümer und wirtschaftliche Eigentümer von Rechtsträgern haben diesen alle für die Erfüllung der Sorgfaltspflichten (§ 3) erforderlichen Dokumente und Informationen zur Verfügung zu stellen.
+
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40198840","since":"2017-11-11","amended_by":"BGBl. I Nr. 150/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40198724","since":"2018-01-15","amended_by":"BGBl. I Nr. 150/2017"} -->
 
 (Anm.: § 5 Abs. 1, 2 und 4 samt Überschrift treten mit 15.1.2018 in Kraft)
 (3) Zum Zwecke der eindeutigen Identifikation von wirtschaftlichen Eigentümern hat die Bundesanstalt Statistik Österreich über das Stammzahlenregister automatisationsunterstützt das verschlüsselte bereichsspezifische Personenkennzeichen des Bereichs „Steuern und Abgaben – SA“ zu ermitteln. Die Registerbehörde und die Bundesanstalt Statistik Österreich haben die im Zentralen Melderegister verarbeiteten Daten abzufragen, um die Daten über die wirtschaftlichen Eigentümer zu übernehmen, zu ergänzen und aktuell zu halten und können zu diesem Zweck auch das Ergänzungsregister für natürliche Personen abfragen. Der Bundesminister für Inneres ist ermächtigt, der Bundesanstalt Statistik Österreich auf deren Verlangen zum Zweck der Ergänzung und der Überprüfung der Daten der wirtschaftlichen Eigentümer eine Abfrage gemäß § 16a Abs. 4 MeldeG auf das Zentrale Melderegister zu eröffnen. Danach ist der Änderungsdienst gemäß § 16c MeldeG zu verwenden. Zum Zwecke der eindeutigen Identifikation von obersten Rechtsträgern mit Sitz im Inland hat die Bundesanstalt Statistik Österreich deren Daten mit dem Stammzahlenregister automationsunterstützt abzugleichen. Wenn kein automationsunterstützter Abgleich im Hinblick auf die vorgenannten Rechtsträger möglich ist, dann dürfen diese nicht gemeldet werden. Insoweit einzelne, der in Abs. 1 genannten Daten durch die Bundesanstalt Statistik Österreich automatisationsunterstützt ergänzt werden, ist keine Meldung der betreffenden Daten durch den Rechtsträger erforderlich.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40197270","since":"2018-01-15"} -->
+
+**Befreiung von der Meldepflicht**
+§ 6. (1) Offene Gesellschaften gemäß § 1 Abs. 2 Z 1 und Kommanditgesellschaften gemäß § 1 Abs. 2 Z 2 sind von der Meldung gemäß § 5 befreit, wenn alle persönlich haftenden Gesellschafter natürliche Personen sind. Diesfalls sind die im Firmenbuch eingetragenen persönlich haftenden Gesellschafter von der Bundesanstalt Statistik Österreich als wirtschaftliche Eigentümer zu übernehmen. Wenn eine andere natürliche Person direkt oder indirekt Kontrolle auf die Geschäftsführung der offenen Gesellschaft oder der Kommanditgesellschaft ausübt, dann hat die offene Gesellschaft oder die Kommanditgesellschaft eine Meldung gemäß § 5 Abs. 1 vorzunehmen.
+(2) Gesellschaften mit beschränkter Haftung gemäß § 1 Abs. 2 Z 4 sind von der Meldung gemäß § 5 befreit, wenn alle Gesellschafter natürliche Personen sind. Diesfalls sind die im Firmenbuch eingetragenen Gesellschafter von der Bundesanstalt Statistik Österreich als wirtschaftliche Eigentümer zu übernehmen, wenn diese eine Beteiligung von mehr als 25 vH halten. Hält kein Gesellschafter eine Beteiligung von mehr als 25 vH, so sind die im Firmenbuch eingetragenen Geschäftsführer von der Bundesanstalt Statistik Österreich als wirtschaftliche Eigentümer zu übernehmen. Wenn eine andere natürliche Person direkt oder indirekt Kontrolle auf die Geschäftsführung der Gesellschaft mit beschränkter Haftung ausübt, dann hat die Gesellschaft mit beschränkter Haftung eine Meldung gemäß § 5 Abs. 1 vorzunehmen.
+(3) Erwerbs- und Wirtschaftsgenossenschaften gemäß § 1 Abs. 2 Z 5 sind von der Meldung gemäß § 5 befreit. Diesfalls sind die im Firmenbuch eingetragenen Mitglieder des Vorstands oder, sofern auch Geschäftsleiter eingetragen sind, nur die Geschäftsleiter von der Bundesanstalt Statistik Österreich als wirtschaftliche Eigentümer zu übernehmen. Wenn ein Mitglied einen Geschäftsanteil von mehr als 25 vH hält oder eine andere natürliche Person direkt oder indirekt Kontrolle auf die Geschäftsführung der Erwerbs- und Wirtschaftsgenossenschaft ausübt, dann hat die Erwerbs- und Wirtschaftsgenossenschaft eine Meldung gemäß § 5 Abs. 1 vorzunehmen.
+(4) Versicherungsvereine auf Gegenseitigkeit gemäß § 1 Abs. 2 Z 6, kleine Versicherungsvereine gemäß § 1 Abs. 2 Z 7 und Sparkassen gemäß § 1 Abs. 2 Z 8 sind von der Meldung gemäß § 5 befreit. Diesfalls sind die im Firmenbuch oder im Ergänzungsregister für sonstige Betroffene eingetragenen Mitglieder des Vorstands von der Bundesanstalt Statistik Österreich als wirtschaftliche Eigentümer zu übernehmen. Wenn eine andere natürliche Person direkt oder indirekt Kontrolle auf die Geschäftsführung einer der vorgenannten Gesellschaften ausübt, dann hat diese Gesellschaft eine Meldung gemäß § 5 Abs. 1 vorzunehmen.
+(5) Vereine gemäß § 1 Abs. 2 Z 14 sind von der Meldung gemäß § 5 befreit. Diesfalls sind die im Vereinsregister eingetragenen organschaftlichen Vertreter des Vereins von der Bundesanstalt Statistik Österreich als wirtschaftliche Eigentümer zu übernehmen. Wenn eine andere natürliche Person direkt oder indirekt Kontrolle auf die Geschäftsführung des Vereins ausübt, dann hat der Verein eine Meldung gemäß § 5 Abs. 1 vorzunehmen.
+(6) Wenn ein Rechtsträger eine Meldung gemäß den vorgenannten Absätzen vornimmt, dann hat keine Übernahme der Daten durch die Bundesanstalt Statistik Österreich für diesen Rechtsträger zu erfolgen. Wenn die Voraussetzungen für die Befreiung in späterer Folge wieder zutreffen, kann der Rechtsträger dies im elektronischen Weg über das Unternehmensserviceportal an die Bundesanstalt Statistik Österreich als Dienstleisterin der Registerbehörde melden.
+(7) Die Bundesanstalt Statistik Österreich hat die gemäß diesem Paragraph übernommenen Daten laufend aktuell zu halten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40198725","since":"2017-11-11","amended_by":"BGBl. I Nr. 150/2017"} -->
@@ -98,6 +129,144 @@ von den jeweils zuständigen Behörden in den Fällen gemäß Z 1 bis 3 unverzü
 (3) Die Bundesanstalt Statistik Österreich hat geeignete Maßnahmen zu treffen, dass die Daten über einen wirtschaftlichen Eigentümer einer Gesellschaft nach Ablauf von 10 Jahren ab dem Ende seines wirtschaftlichen Eigentums an dieser Gesellschaft nicht mehr zugänglich sind.
 (4) Die Daten über die wirtschaftlichen Eigentümer sind an die Bundesanstalt Statistik Österreich zu übermitteln, die diese Daten für statistische Zwecke verarbeiten darf.
 (5) Die Registerbehörde ist datenschutzrechtlicher Auftraggeber für das Register. Die Bundesanstalt Statistik Österreich und die Bundesrechenzentrum Gesellschaft mit beschränkter Haftung (Bundesrechenzentrum GmbH) sind für das Register gesetzliche Dienstleisterinnen, sofern nicht ausdrücklich etwas anderes bestimmt ist.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40197275","since":"2018-01-15"} -->
+
+**Sorgfaltspflichten der Verpflichteten gegenüber Kunden**
+§ 11. (1) Verpflichtete dürfen sich bei der Anwendung ihrer Sorgfaltspflichten gegenüber Kunden nicht ausschließlich auf die im Register enthaltenen Angaben über die wirtschaftlichen Eigentümer eines Rechtsträgers verlassen, sondern haben bei der Erfüllung ihrer Sorgfaltspflichten nach einem risikobasierten Ansatz vorzugehen. Der Auszug aus dem Register gemäß § 9 Abs. 4 kann zur Feststellung des wirtschaftlichen Eigentümers, nicht aber zur Überprüfung des wirtschaftlichen Eigentümers herangezogen werden. Vor Begründung einer Geschäftsbeziehung mit einem Trust oder einer trustähnlichen Vereinbarung haben sich die Verpflichteten nachweislich zu vergewissern, dass der Trust bzw. die trustähnliche Vereinbarung im Register eingetragen ist.
+(2) Die Überprüfung der Identität des wirtschaftlichen Eigentümers kann auf Basis eines vollständigen erweiterten Auszuges aus dem Register gemäß § 9 Abs. 5 erfolgen, sofern keine Faktoren für ein erhöhtes Risiko vorliegen und sich der Verpflichtete durch Rückfrage bei seinem Kunden vergewissert hat, dass keine von dem erweiterten Auszug abweichenden Kontrollverhältnisse oder Treuhandbeziehungen bestehen und er daher überzeugt ist zu wissen, wer der wirtschaftliche Eigentümer ist. In allen übrigen Fällen ist auf risikobasierter Grundlage zu beurteilen, welche zusätzlichen Maßnahmen zur Überprüfung der Identität des wirtschaftlichen Eigentümers zu setzen sind.
+(3) Stellt ein Verpflichteter bei Anwendung seiner Sorgfaltspflichten gegenüber Kunden fest, dass für einen Kunden, der ein Rechtsträger im Sinne dieses Bundesgesetzes ist, ein anderer wirtschaftlicher Eigentümer eingetragen ist, als er im Rahmen seiner Sorgfaltspflichten gegenüber Kunden festgestellt hat und ist er überzeugt zu wissen, dass die Eintragung unrichtig oder unvollständig ist, dann kann er im elektronischen Weg über das Unternehmensserviceportal an die Bundesanstalt Statistik Österreich als Dienstleisterin der Registerbehörde melden, dass der eingetragene wirtschaftliche Eigentümer nicht verifiziert werden konnte (Setzung eines Vermerkes). Dies gilt nicht, wenn ein Sachverhalt vorliegt, der mittels Verdachtsmeldung an die Geldwäschemeldestelle zu melden ist und die Verpflichteten vernünftigerweise davon ausgehen können, dass die Setzung eines Vermerkes und die damit verbundene Information des Kunden die Verfolgung der Begünstigten einer verdächtigen Transaktion behindern könnte. Diesfalls dürfen die Verpflichteten keinen Vermerk setzen und haben stattdessen die Geldwäschemeldestelle umgehend mittels Verdachtsmeldung zu informieren.
+(4) Wenn ein Verpflichteter gemäß Abs. 3 gemeldet hat, dass der eingetragene wirtschaftliche Eigentümer nicht verifiziert werden konnte, dann hat die Bundesanstalt Statistik Österreich unter Angabe des Datums im Register zu vermerken, dass die Eintragung nicht verifiziert werden konnte. Verpflichtete haben bei Vorliegen eines Vermerkes bei der Feststellung und Überprüfung der Identität des wirtschaftlichen Eigentümers zusätzliche angemessene Maßnahmen zu setzen, sodass sie überzeugt sind zu wissen, wer der wirtschaftliche Eigentümer ist. Eine Einstufung des Kunden in eine höhere Risikokategorie ist alleine aufgrund dieses Vermerkes nicht erforderlich.
+(5) Die Bundesanstalt Statistik Österreich als Dienstleisterin der Registerbehörde hat das Unternehmensserviceportal im elektronischen Weg von dem Umstand, dass ein Vermerk gesetzt wurde, zu verständigen. Der Rechtsträger ist von der Registerbehörde über das Unternehmensserviceportal über den Umstand, dass ein Vermerk gesetzt wurde zu informieren. Wenn der Rechtsträger eine neuerliche Meldung gemäß § 5 vornimmt, ist der Vermerk von der Bundesanstalt Statistik Österreich nur unter den historischen Daten zu führen. Der Verpflichtete, der den Vermerk gesetzt hat, ist auf elektronischem Wege über das Unternehmensserviceportal von der Meldung des Rechtsträgers zu verständigen.
+(6) Die Verpflichteten haben Aufzeichnungen über die getroffenen Maßnahmen zur Ermittlung des wirtschaftlichen Eigentümers zu führen.
+(7) Schadenersatzansprüche können aus dem Umstand, dass Verpflichtete bzw. deren Beschäftigte in fahrlässiger Unkenntnis, dass der Verdacht im Hinblick auf die Unrichtigkeit oder Unvollständigkeit einer Eintragung im Register falsch war, einen Vermerk gesetzt haben, nicht erhoben werden.
+(8) Dieser Paragraph ist nicht auf Bewilligte für Glücksspielautomaten und Wettunternehmer, die aufgrund einer landesgesetzlichen Bewilligung eingerichtet sind, anzuwenden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40197276","since":"2018-01-15"} -->
+
+**Behördliche Einsicht in das Register**
+§ 12. (1) Die folgenden Behörden sind zu einer Einsicht in das Register berechtigt:
+- 1. die Registerbehörde im Rahmen der ihr nach diesem Bundesgesetz zustehenden Befugnisse;
+- 2. die Geldwäschemeldestelle (§ 4 Abs. 2 BKA-G) im Rahmen der ihr nach dem BKA-G zustehenden Befugnisse;
+- 3. die folgenden Aufsichtsbehörden im Rahmen ihrer Aufgaben zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäscherei und Terrorismusfinanzierung:
+  - a) die FMA im Rahmen der Aufsicht über Kredit- und Finanzinstitute gemäß § 25 FM-GwG;
+  - b) der Bundesminister für Finanzen im Rahmen der Aufsicht über Bundeskonzessionäre gemäß § 14 und § 21 GSpG;
+  - c) die zuständigen Landesbehörden im Rahmen der Aufsicht über Landesbewilligte für Glücksspielautomaten und Wettunternehmer gemäß § 9 Abs. 1 Z 5 nach Maßgabe landesrechtlicher Vorschriften;
+  - d) die Rechtsanwaltskammer im Rahmen der Aufsicht über Rechtsanwälte;
+  - e) die Notariatskammer im Rahmen der Aufsicht über Notare;
+  - f) die Kammer der Wirtschaftstreuhänder im Rahmen der Aufsicht über Wirtschaftsprüfer und Steuerberater;
+  - g) der Präsident der Wirtschaftskammer Österreich im Rahmen der Aufsicht über Bilanzbuchhalter, Buchhalter und Personalverrechner gemäß § 1 BiBuG 2014;
+  - h) die Bezirksverwaltungsbehörden im Rahmen der Aufsicht über Finanzinstitute gemäß § 9 Abs. 1 Z 3, Handelsgewerbetreibende einschließlich Versteigerer, soweit sie Zahlungen von mindestens 10 000 Euro in bar annehmen gemäß § 365m1 Abs. 2 Z 1 GewO, Immobilienmakler gemäß § 365m1 Abs. 2 Z 2 GewO, Unternehmensberater gemäß § 365m1 Abs. 2 Z 3 GewO, Versicherungsvermittler gemäß § 365m1 Abs. 2 Z 4 GewO;
+- 4. die Bezirksverwaltungsbehörden für die Zwecke der Einleitung und Führung von Verwaltungsstrafverfahren;
+- 5. die Strafverfolgungsbehörden, die Staatsanwaltschaften und Gerichte für strafrechtliche Zwecke;
+- 6. die Finanzstrafbehörden und das Bundesfinanzgericht für finanzstrafrechtliche Zwecke;
+- 7. die Abgabenbehörden des Bundes und das Bundesfinanzgericht für abgabenrechtliche Zwecke, wenn dies im Interesse der Abgabenerhebung zweckmäßig und angemessen ist;
+- 8. die Oesterreichische Nationalbank für die Zwecke der Wahrnehmung ihrer Aufgaben gemäß § 8 SanktG und § 5 des Devisengesetzes 2004;
+- 9. der Bundesminister für Inneres für die Zwecke der Wahrnehmung seiner Aufgaben gemäß § 8 SanktG;
+- 10. die Sicherheitsbehörden für Zwecke der Sicherheitspolizei.
+(2) Die Einsicht gemäß Abs. 1 hat im elektronischen Wege zu erfolgen. § 9 Abs. 2, 4, 5 und 8 sind sinngemäß anzuwenden. Eine Einsicht gemäß Abs. 1 ist für jeden Stichtag möglich, zu dem Daten im Register erfasst sind. Sofern dies beantragt wird, sind in einen einfachen oder erweiterten Auszug auch historische Daten gemäß § 9 Abs. 4 Z 1 bis 4, 5 lit. a bis d bis g, 6 lit. a bis d, f bis h, 7 und 8 sowie Abs. 5 Z 2 aufzunehmen. Zudem kann auch beantragt werden, dass auch alle Rechtsträger angezeigt werden, bei dem ein bestimmter Rechtsträger als oberster Rechtsträger gemeldet wurde. § 9 Abs. 4 Schlussteil ist nur auf Behörden gemäß Abs. 1 Z 3 lit. d bis g sinngemäß anzuwenden.
+(3) Die Registerbehörde, die Geldwäschemeldestelle und die Strafverfolgungsbehörden für strafrechtliche Zwecke können zu jeder natürlichen Person, die neben ihrem Vor- und Zunamen durch die Eingabe eines oder mehrerer zusätzlicher Identifikatoren eindeutig bestimmt werden kann, einen Auszug anfordern, der sämtliche in dem Register über diese Person gespeicherten Daten enthält. Dieser Auszug wird mit einer Amtssignatur der Registerbehörde versehen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40197277","since":"2018-01-15"} -->
+
+**Behördliche Meldung des wirtschaftlichen Eigentümers und behördlicher Vermerk**
+§ 13. (1) Wenn die Registerbehörde zu der Überzeugung gelangt, dass die Daten über die wirtschaftlichen Eigentümer eines Rechtsträgers unrichtig sind oder wenn keine Daten über die wirtschaftlichen Eigentümer eines Rechtsträgers eingetragen sind und ist die Behörde überzeugt zu wissen, wer der oder die wirtschaftlichen Eigentümer eines Rechtsträgers sind, dann kann sie im elektronischen Weg eine Meldung unter sinngemäßer Anwendung des § 5 Abs. 1 und 4 vornehmen. Die Bundesanstalt Statistik Österreich hat die behördlich gemeldeten Daten über den wirtschaftlichen Eigentümer mit dem Vermerk zu übernehmen, dass es sich um eine behördliche Meldung des wirtschaftlichen Eigentümers gemäß § 13 Abs. 1 handelt.
+(2) Die Bundesanstalt Statistik Österreich als Dienstleisterin der Registerbehörde hat das Unternehmensserviceportal im elektronischen Weg über die behördliche Meldung zu verständigen. Der Rechtsträger ist von der Registerbehörde über das Unternehmensserviceportal von der behördlichen Meldung zu verständigen. Diese Verständigung hat den Hinweis zu enthalten, dass es sich um keine rechtswirksame Feststellung handelt und der Rechtsträger jederzeit eine Meldung gemäß § 5 Abs. 1 vornehmen kann.
+(3) Wenn eine der in § 12 Abs. 1 genannten Behörden im Zuge ihrer Tätigkeit zu der Überzeugung gelangt, dass die Daten über die wirtschaftlichen Eigentümer eines Rechtsträgers unrichtig sind und ihr der wirtschaftliche Eigentümer nicht bekannt ist, dann kann sie im elektronischen Weg an die Bundesanstalt Statistik Österreich als Dienstleisterin der Registerbehörde melden, dass der eingetragene wirtschaftliche Eigentümer nicht verifiziert werden konnte. Die Bundesanstalt Statistik Österreich hat unter Angabe des Datums im Register anzumerken, dass die Eintragung nicht verifiziert werden konnte. Verpflichtete haben bei Vorliegen eines Vermerkes bei der Feststellung und Überprüfung der Identität des wirtschaftlichen Eigentümers zusätzliche geeignete Maßnahmen zu setzen, sodass sie überzeugt sind zu wissen, wer der wirtschaftliche Eigentümer ist. Eine Einstufung des Kunden in eine höhere Risikokategorie ist alleine aufgrund dieses Vermerkes nicht erforderlich.
+(4) Die Bundesanstalt Statistik Österreich als Dienstleisterin der Registerbehörde hat das Unternehmensserviceportal im elektronischen Weg von dem Umstand, dass ein Vermerk gesetzt wurde, zu verständigen. Der Rechtsträger ist von der Registerbehörde über das Unternehmensserviceportal über den Umstand, dass ein Vermerk gesetzt wurde zu informieren. Wenn der Rechtsträger eine neuerliche Meldung gemäß § 5 Abs. 1 vornimmt, ist der Vermerk von der Bundesanstalt Statistik Österreich nur unter den historischen Daten zu führen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40197278","since":"2018-01-15"} -->
+
+**Behördliche Aufsicht**
+§ 14. (1) Die Registerbehörde ist der Bundesminister für Finanzen.
+(2) Die Registerbehörde ist berechtigt im Rahmen der Führung des Registers Daten zu verarbeiten und Analysen zur Gewährleistung der Richtigkeit und Vollständigkeit der Daten sowie zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung vorzunehmen. Zu diesem Zweck hat die Bundesanstalt Statistik Österreich nach Maßgabe der technischen Möglichkeiten der Registerbehörde Analysen und Auswertungen zu allen im Register gespeicherten Merkmalen zur Verfügung zu stellen. Diese haben insbesondere Folgendes zu umfassen:
+- 1. Vermerke gemäß § 11 Abs. 4 und § 13 Abs. 3;
+- 2. behördliche Meldungen gemäß § 13 Abs. 1;
+- 3. Befreiungen von der Meldepflicht und Meldungen gemäß § 6 Abs. 6;
+- 4. Rechtsträger, bei denen keine wirtschaftlichen Eigentümer eingetragen sind und
+- 5. Auswertungen von Datenfeldern.
+(3) Die Verhängung von Zwangsstrafen gemäß § 16 sowie deren Einhebung, Sicherung und Einbringung obliegt den Abgabenbehörden des Bundes. Zuständig für die Verhängung von Zwangsstrafen gemäß § 16 ist das zur Erhebung der Abgaben vom Einkommen des Rechtsträgers örtlich zuständige Finanzamt.
+(4) Die in § 12 Abs. 1 Z 3 mit Ausnahme der lit. c genannten Behörden haben im Zuge ihrer Aufsichtstätigkeit anlassfallbezogen zu überprüfen, ob die Verpflichteten Abfragen aus dem Register nur im Rahmen der Ausübung der Sorgfaltspflichten gegenüber ihren Kunden tätigen. Die Bundesanstalt Statistik Österreich hat den vorgenannten Behörden auf Anfrage entsprechende Auszüge aus den Logfiles zur Verfügung zu stellen.
+(5) Die Registerbehörde ist überdies berechtigt aufgrund datenschutzrechtlicher Verpflichtungen Daten zu löschen. Die Registerbehörde hat den betroffenen Rechtsträger hierüber zu informieren und einen Vermerk gemäß § 13 Abs. 3 zu setzen.
+(6) Die Registerbehörde kann von Rechtsträgern und deren wirtschaftlichen Eigentümern jederzeit Auskünfte über die wirtschaftlichen Eigentümer von Rechtsträgern und die Vorlage entsprechender Urkunden und anderer schriftlichen Unterlagen verlangen.
+(7) Die Registerbehörde hat Meldungen und Vermerke für zehn Jahre in elektronischer Form aufzubewahren.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40197279","since":"2018-01-15"} -->
+
+**Strafbestimmungen**
+§ 15. (1) Wer die Meldeverpflichtung gemäß § 5 vorsätzlich verletzt, macht sich eines Finanzvergehens schuldig und ist mit einer Geldstrafe bis zu 200 000 Euro zu bestrafen.
+(2) Wer die Tat nach Abs. 1 grob fahrlässig begeht, ist mit einer Geldstrafe bis zu 100 000 Euro zu bestrafen.
+(3) Eines Finanzvergehens macht sich weiters schuldig, wer vorsätzlich unbefugt im Sinne des § 9 Abs. 2 in das Register Einsicht nimmt und ist mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen.
+(4) Eines Finanzvergehens macht sich weiters schuldig, wer Datensätze, die mit einer Auskunftssperre gekennzeichnet sind, an Dritte weitergibt und ist mit einer Geldstrafe von bis zu 30 000 Euro zu bestrafen.
+(5) Die Finanzvergehen nach Abs. 1 bis 3 hat das Gericht niemals zu ahnden.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40197280","since":"2018-01-15"} -->
+
+**Zwangsstrafen**
+§ 16. (1) Wird die Meldung gemäß § 5 nicht oder nicht vollständig erstattet, kann die Abgabenbehörde deren Vornahme durch Verhängung einer Zwangsstrafe gemäß § 111 BAO erzwingen.
+(2) Zwangsstrafen gemäß Abs. 1 gelten als Abgaben im Sinne des § 213 Abs. 2 BAO.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40197281","since":"2018-01-15"} -->
+
+**Nutzungsentgelte**
+§ 17. (1) Der Bundesminister für Finanzen hat für die Nutzung des Registers mit Verordnung ein Nutzungsentgelt für die folgenden Nutzungsarten des Registers vorzusehen:
+- 1. Einsicht bei berechtigtem Interesse gemäß § 10;
+- 2. Einsicht der Verpflichteten mittels einfacher Auszüge gemäß § 9 Abs. 4;
+- 3. Einsicht der Verpflichteten mittels erweiterter Auszüge gemäß § 9 Abs. 5;
+- 4. Einsicht der Verpflichteten unter Verrechnung eines jährlichen pauschalen Nutzungsentgeltes. Das jährliche pauschale Nutzungsentgelt berechtigt zu einfachen Auszügen gemäß § 9 Abs. 4 und erweiterten Auszügen gemäß § 9 Abs. 5 sowie zur Vornahme von Meldungen als Parteienvertreter für Rechtsträger. Ein bereits entrichtetes jährliches Nutzungsentgelt kann nicht rückerstattet werden. Das pauschale Nutzungsentgelt kann entsprechend der erwarteten Nutzung des Registers festgelegt werden.
+(2) Die Registerbehörde hat das Nutzungsentgelt vor der Nutzung des Registers im Wege eines elektronischen Zahlungsverfahrens zu verrechnen. Wenn Verpflichtete bereits die Einsicht gemäß Abs. 1 Z 4 nutzen, so hat die Registerbehörde im elektronischen Wege über das Unternehmensserviceportal diese vier Wochen vor Beginn des neuen Nutzungszeitraumes zur Zahlung des Nutzungsentgeltes für den folgenden Nutzungszeitraum aufzufordern. Sollte der Verpflichtete bis zum Beginn des neuen Nutzungszeitraums keine Zahlung durchführen, so endet die Nutzung gemäß Abs. 1 Z 4 mit dem Ende des Nutzungszeitraums.
+(3) Das Nutzungsentgelt ist von der Bundesrechenzentrum GmbH für die Registerbehörde zu vereinnahmen und laufend auf einem für diesen Zweck eingerichteten Konto gutzuschreiben. Hierbei ist die Bundesrechenzentrum GmbH lediglich eine Zahlstelle. Die vereinnahmten Nutzungsentgelte sind monatlich bis zum 15. des folgenden Kalendermonats in voller Höhe an den Bundesminister für Finanzen abzuführen. Gleichzeitig sind der Bundesrechenzentrum GmbH die Betriebs- und die Weiterentwicklungskosten des Registers gemäß § 8 zu ersetzen.
+(4) Die Nutzungsentgelte gemäß Abs. 1 dürfen nicht über die dadurch verursachten Verwaltungskosten hinausgehen. Verwaltungskosten sind:
+- 1. sämtliche Aufwendungen für die Errichtung des Registers,
+- 2. sämtliche Aufwendungen für den Betrieb des Registers,
+- 3. ein Zuschlag von 50 vH von Z 2 für die behördliche Aufsicht und
+- 4. Aufwendungen für zukünftige Weiterentwicklungen des Registers, wenn diese schon hinreichend feststehen und innerhalb der nächsten drei Jahre eintreten.
+Der Bundesminister für Finanzen hat jährlich zu prüfen, ob die Summe der vereinnahmten Nutzungsentgelte geringer als die Summe der Verwaltungskosten ist. Maßgeblich hiefür sind jeweils die letzten zehn Kalenderjahre, beginnend mit dem Kalenderjahr 2016. Wenn die Summe der vereinnahmten Nutzungsentgelte die Summe der Verwaltungskosten übersteigt, dann hat der Bundesminister für Finanzen die Nutzungsentgelte im nächsten Kalenderjahr entsprechend herabzusetzen. Der Bundesminister für Finanzen kann die Nutzungsentgelte erhöhen, wenn nicht zu erwarten ist, dass die Summe der vereinnahmten Nutzungsentgelte die Verwaltungskosten im nächsten Kalenderjahr übersteigt.
+(5) Der Bundesminister für Finanzen kann mit Verordnung die technischen Vorkehrungen für die gemäß der Richtlinie (EU) 2015/849 vorgesehene Vernetzung der Register auf europäischer Ebene treffen und zusätzliche technische Möglichkeiten für die Einsicht in das Register vorsehen und hiefür ein gesondertes Nutzungsentgelt festlegen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40197282","since":"2018-01-15"} -->
+
+**Übergangsvorschriften**
+§ 18. (1) Die Rechtsträger haben die Meldungen gemäß § 5 Abs. 1 erstmalig bis zum 1. Juni 2018 zu erstatten.
+(2) Die Möglichkeiten zur Einsicht gemäß § 9, § 10 und § 12 sind ab dem 2. Mai 2018 bereitzustellen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40197284","since":"2018-01-15"} -->
+
+**Verweisungen**
+§ 20. (1) Soweit in diesem Bundesgesetz auf folgende Gesetze verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden:
+- 1. Unternehmensgesetzbuch, dRGBl. S 219/1897;
+- 2. Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961;
+- 3. Sparkassengesetz (SpG), BGBl. Nr. 64/1979;
+- 4. Einkommensteuergesetz 1988 (EStG 1988), BGBl. Nr. 400/1988;
+- 5. Glücksspielgesetz (GSpG), BGBl. Nr. 620/1989;
+- 6. Firmenbuchgesetz (FBG), BGBl. Nr. 10/1991;
+- 7. Meldegesetz 1991 (MeldeG), BGBl. Nr. 9/1992;
+- 8. Gewerbeordnung 1994 (GewO), BGBl. Nr. 194/1994;
+- 9. Bundesgesetz über die Bundesrechenzentrum GmbH (BRZ GmbH), BGBl. Nr. 757/1996;
+- 10. Wirtschaftstreuhandberufsgesetz 2017 (WTBG 2017), BGBl. I Nr. 137/2017;
+- 11. Bundesgesetz über die Bundesstatistik (Bundesstatistikgesetz 2000), BGBl I Nr. 163/1999;
+- 12. Bundeskriminalamt-Gesetz (BKA-G), BGBl. I Nr. 22/2002;
+- 13. Vereinsgesetz 2002 (VerG), BGBl. I Nr. 66/2002;
+- 14. Devisengesetz 2004, BGBl. I Nr. 123/2003;
+- 15. Unternehmensserviceportalgesetz (USPG), BGBl. I Nr. 52/2009;
+- 16. Sanktionengesetz 2010 (SanktG), BGBl. I Nr. 36/2010;
+- 17. Bilanzbuchhaltungsgesetz 2014 (BiBuG 2014), BGBl. I Nr. 191/2013;
+- 18. Versicherungsaufsichtsgesetz 2016 (VAG 2016), BGBl. I Nr. 34/2015;
+- 19. Gemeinsamer Meldestandard-Gesetz (GMSG), BGBl. I Nr. 116/2015;
+- 20. Bundes-Stiftungs- und Fondsgesetz 2015 (BStFG 2015), BGBl. I Nr. 160/2015;
+- 21. Finanzmarkt-Geldwäschegesetz (FM-GwG), BGBl. I Nr. 118/2016.
+(2) Soweit in diesem Bundesgesetz auf Richtlinien der Europäischen Union verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in der nachfolgend genannten Fassung anzuwenden:
+- 1. Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S.19, zuletzt geändert durch die Richtlinie 2014/102/EU, ABl. Nr. L 334 vom 21.11.2014 S. 86;
+- 2. Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015 S. 73.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40198729","since":"2017-11-11"} -->
