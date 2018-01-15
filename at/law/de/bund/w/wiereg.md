@@ -130,6 +130,79 @@ von den jeweils zuständigen Behörden in den Fällen gemäß Z 1 bis 3 unverzü
 (4) Die Daten über die wirtschaftlichen Eigentümer sind an die Bundesanstalt Statistik Österreich zu übermitteln, die diese Daten für statistische Zwecke verarbeiten darf.
 (5) Die Registerbehörde ist datenschutzrechtlicher Auftraggeber für das Register. Die Bundesanstalt Statistik Österreich und die Bundesrechenzentrum Gesellschaft mit beschränkter Haftung (Bundesrechenzentrum GmbH) sind für das Register gesetzliche Dienstleisterinnen, sofern nicht ausdrücklich etwas anderes bestimmt ist.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR40198726","since":"2018-01-15","amended_by":"BGBl. I Nr. 150/2017"} -->
+
+**Einsicht der Verpflichteten in das Register**
+§ 9. (1) Die nachfolgend Genannten gelten als Verpflichtete im Sinne dieses Bundesgesetzes und sind nach Maßgabe des Abs. 2 zur Einsicht in das Register berechtigt:
+- 1. Kreditinstitute gemäß § 2 Z 1 FM-GwG und Versicherungsunternehmen gemäß § 2 Z 2 lit. b FM-GwG;
+- 2. Kredit- und Finanzinstitute gemäß § 2 Z 1 und Z 2 FM-GwG, die der Aufsicht der FMA gemäß § 25 Abs. 1 FM-GwG unterliegen, soweit diese nicht unter Z 1 erfasst sind;
+- 3. Finanzinstitute gemäß § 2 Z 2 FM-GwG, die nicht der Aufsicht der FMA gemäß § 25 Abs. 1 FM-GwG unterliegen;
+- 4. Bundeskonzessionäre gemäß § 14 und § 21 GSpG;
+- 5. Bewilligte für Glücksspielautomaten und Wettunternehmer, die aufgrund einer landesgesetzlichen Bewilligung eingerichtet sind, nach Maßgabe landesrechtlicher Vorschriften;
+- 6. Rechtsanwälte;
+- 7. Notare;
+- 8. Wirtschaftsprüfer gemäß § 1 Abs. 1 Z 1 WTBG 2017;
+- 9. Steuerberater gemäß § 1 Abs. 1 Z 2 WTBG 2017;
+- 10. Bilanzbuchhalter, Buchhalter und Personalverrechner gemäß § 1 BiBuG 2014;
+- 11. Handelsgewerbetreibende einschließlich Versteigerer, soweit sie Zahlungen in bar von mindestens 10 000 Euro annehmen gemäß § 365m1 Abs. 2 Z 1 GewO 1994;
+- 12. Immobilienmakler gemäß § 365m1 Abs. 2 Z 2 GewO 1994;
+- 13. Unternehmensberater gemäß § 365m1 Abs. 2 Z 3 GewO 1994;
+- 14. Versicherungsvermittler gemäß § 365m1 Abs. 2 Z 4 GewO 1994;
+- 15. die Österreichische Bundesfinanzierungsagentur.
+(2) Verpflichtete dürfen nur im Rahmen der Anwendung der Sorgfaltspflichten zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung gegenüber ihren Kunden Einsicht in das Register nehmen. Darüber hinaus dürfen Verpflichtete gemäß Abs. 1 Z 6 bis 10 Einsicht für die Zwecke der Beratung ihrer Mandanten im Hinblick auf die Feststellung, Überprüfung und Meldung der wirtschaftlichen Eigentümer ihrer Mandanten nehmen.
+(3) Die Einsicht in das Register hat über das Unternehmensserviceportal zu erfolgen und ist durch einen mit einer Amtssignatur der Registerbehörde versehenen Auszug gemäß Abs. 4 oder einen erweiterten Auszug gemäß Abs. 5 zu gewährleisten. Suchbegriffe dürfen nur konkrete Rechtsträger oder konkrete natürliche Personen sein. Eine Suche nach einer natürlichen Person ist nur für Verpflichtete gemäß § 9 Abs. 1 Z 1, 4 und 6 bis 10 zulässig. Zudem ist es erforderlich, dass die natürliche Person neben ihrem Namen durch die Eingabe eines oder mehrerer zusätzlicher Identifikatoren eindeutig bestimmt werden kann. Sämtliche Zugangsdaten sind geheim zu halten. Seitens der Verpflichteten ist sicherzustellen, dass unbefugte Dritte keinen Zugriff auf die Zugangsdaten und etwaige erforderliche Hilfsmittel haben. Die Einsicht in die gemäß § 5 Abs. 2 übermittelten Dokumente ist über das Unternehmensserviceportal zu gewährleisten. Sofern dies beantragt wird, sind in einen einfachen oder erweiterten Auszug auch historische Daten gemäß Abs. 4 Z 1 bis 4, 5 lit. a bis d, f und g, 6 lit. a bis d, f bis h, 7 und 8 sowie Abs. 5 Z 2 aufzunehmen.
+(4) Die Verpflichteten können über das Unternehmensserviceportal einen mit einer Amtssignatur der Registerbehörde versehenen Auszug aus dem Register anfordern, der ihnen im Wege einer automatisationsunterstützen Datenübertragung über das Unternehmensserviceportal zur Verfügung gestellt wird. Dieser Auszug enthält die folgenden Angaben:
+- 1. Name des Rechtsträgers und Adressmerkmale;
+- 2. Stammzahl und Stammregister des Rechtsträgers;
+- 3. Rechtsform und eine Information über den Bestandszeitraum des Rechtsträgers;
+- 4. ÖNACE-Code für Haupttätigkeiten des Rechtsträgers, soweit dieser gemäß § 21 des Bundesstatistikgesetzes 2000 festgestellt wurde;
+- 5. die folgenden Informationen über direkte wirtschaftliche Eigentümer:
+  - a) Vor- und Zuname;
+  - b) Geburtsdatum;
+  - c) Staatsangehörigkeit;
+  - d) Geburtsort
+  - e) Wohnsitz;
+  - f) Art und Umfang des wirtschaftlichen Interesses;
+  - g) soweit verfügbar, die Angabe, dass ein wirtschaftlicher Eigentümer verstorben ist;
+- 6. die folgenden Informationen über alle indirekten wirtschaftlichen Eigentümer:
+  - a) Vor- und Zuname;
+  - b) Geburtsdatum;
+  - c) Staatsangehörigkeit;
+  - d) Geburtsort;
+  - e) Wohnsitz;
+  - f) die Angaben gemäß Z 1 bis 4 über die jeweiligen obersten Rechtsträger, soweit verfügbar;
+  - g) Art und Umfang des wirtschaftlichen Interesses;
+  - h) soweit verfügbar, die Angabe, dass ein wirtschaftlicher Eigentümer verstorben ist;
+- 7. den Zeitpunkt der letzten Meldung und die Angabe, ob eine Befreiung von der Meldepflicht gemäß § 6 zur Anwendung gelangt;
+- 8. den Umstand, dass ein aufrechter Vermerk gemäß § 11 Abs. 4 und § 13 Abs. 3 vorliegt;
+- 9. die Angabe, ob und aus welcher Quelle die Daten von der Bundesanstalt Statistik Österreich übernommen wurden und bei den gemeldeten Daten den Hinweis, dass es sich um Daten handelt, die vom Rechtsträger gemeldet wurden;
+- 10. den Hinweis, dass keine Gewähr für die Richtigkeit und Vollständigkeit der Daten übernommen werden kann.
+Bei Vorliegen einer Auskunftssperre gemäß VerG enthält der Auszug anstelle der Angaben gemäß Z 1, 2, 5 und 6 nur den Namen des Vereins, die Stammzahl und die Angabe, dass sich der Sitz des Vereins im Inland befindet, sowie den Hinweis, dass eine Auskunftssperre vorliegt. Dies gilt nicht für Verpflichtete gemäß Abs. 1 Z 1, 2, 7 und 14. Bei diesen hat der Auszug anstelle der Wohnsitze der direkten und indirekten wirtschaftlichen Eigentümer gemäß Z 5 lit. e und Z 6 lit. e nur das Wohnsitzland sowie den Hinweis, dass eine Auskunftssperre vorliegt, zu enthalten. Wenn nach natürlichen Personen gesucht wird, die wirtschaftliche Eigentümer eines Vereins sind, für den eine Auskunftssperre besteht, darf dieser Verein nicht in der Trefferliste angezeigt werden. Bei Vorliegen einer Auskunftssperre gemäß MeldeG enthält der Auszug anstelle der Angaben gemäß Z 5 lit. e und Z 6 lit. e nur die Angabe, dass sich der Wohnsitz im Inland befindet, sowie den Hinweis, dass eine Auskunftssperre vorliegt.
+(5) Die Verpflichteten können über das Unternehmensserviceportal einen mit einer Amtssignatur der Registerbehörde versehenen erweiterten Auszug aus dem Register anfordern, der ihnen im Wege einer automatisationsunterstützen Datenübertragung über das Unternehmensserviceportal zur Verfügung gestellt wird. Dieser Auszug enthält über die in Abs. 4 genannten Angaben hinaus die folgenden Angaben:
+- 1. eine auf Basis der Eintragungen im Register automationsunterstützt generierte Darstellung aller bekannten Beteiligungsebenen, sofern diese für die Ermittlung des wirtschaftlichen Eigentümers relevant sind und über die jeweiligen Rechtsträger Daten im Register verfügbar sind; sofern keine ausreichenden Daten zu einzelnen Ebenen vorhanden sind, ist darauf hinzuweisen, dass keine Daten verfügbar sind; die Darstellung ist auf 20 Ebenen zu beschränken;
+- 2. die Angabe der vertretungsbefugten Personen des Rechtsträgers, soweit diese im Register gespeichert sind und die Angabe der errechneten wirtschaftlichen Eigentümer und obersten Rechtsträger;
+- 3. die Angabe, ob und aus welcher Quelle die Daten von der Bundesanstalt Statistik Österreich übernommen wurden und den Hinweis, dass es sich um eine automatisationsunterstütze Darstellung handelt;
+- 4. die Angabe, ob es sich um einen vollständigen erweiterten Auszug handelt; dies ist dann der Fall, wenn alle Daten vollständig vorhanden sind, die gemeldeten Daten mit den automationsunterstützt generierten Daten übereinstimmen und kein aufrechter Vermerk vorliegt;
+- 5. den Hinweis, dass keine Gewähr für die Richtigkeit der Daten übernommen werden kann.
+(6) Sofern Daten zur genauen Feststellung der Einstufung der Verpflichteten gemäß Abs. 1 Z 1 bis 10 und 12 bis 14 nicht aus dem Unternehmensregister übermittelt werden können oder bereits dem Unternehmensserviceportal zur Verfügung stehen, haben die Aufsichtsbehörden, die für die in Abs. 1 Z 1 bis 4 und 6 bis 14 genannten Verpflichteten zuständig sind, den Namen und die Stammzahl der ihrer Aufsicht unterliegenden Verpflichteten auf elektronischem Wege, soweit möglich über eine Schnittstelle oder über eine Online-Applikation, unentgeltlich an die Registerbehörde zu übermitteln. Änderungen bei den für die Teilnahme erforderlichen Daten sind tunlichst innerhalb einer Woche ab der Änderung zu übermitteln. Ein Verpflichteter gemäß Abs. 1 Z 1 bis 10 und 12 bis 14 kann bei der für ihn zuständigen Aufsichtsbehörde eine Einsichtsberechtigung beantragen, sofern diese nicht bereits automatisationsunterstützt eingeräumt wurde. Die Aufsichtsbehörde hat bei Gewährung der Einsichtsberechtigung den Namen und die Stammzahl des betreffenden Verpflichteten auf elektronischem Wege, soweit möglich über eine Schnittstelle oder über eine Online-Applikation, der Registerbehörde zu übermitteln. Dieser Absatz ist nach Maßgabe landesrechtlicher Vorschriften auch auf die Aufsichtsbehörden anzuwenden, die für die in Abs. 1 Z 5 genannten Verpflichteten zuständig sind.
+(7) Handelsgewerbetreibende können gegenüber der zuständigen Gewerbebehörde erklären, dass sie den Vorschriften der GewO zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung unterliegen und eine Einsichtsberechtigung in das Register beantragen. Finanzinstitute gemäß § 2 Z 2 lit. a FM-GwG, die gemäß § 25 Abs. 1 FM-GwG nicht der Aufsicht der FMA unterliegen, können bei der zuständigen Gewerbebehörde eine Einsichtsberechtigung in das Register beantragen. Die Gewerbebehörde hat bei Gewährung der Einsichtsberechtigung den Namen und die Stammzahl der betreffenden Verpflichteten auf elektronischem Wege, soweit möglich über eine Schnittstelle oder über eine Online-Applikation, der Registerbehörde zu übermitteln.
+(8) Die Bundesanstalt Statistik Österreich hat in geeigneter Weise Daten über Verwendungsvorgänge, wie insbesondere Abfragen, Vermerke und Änderungen aufzuzeichnen, sodass die Einhaltung der Bestimmungen dieses Bundesgesetzes sowie der datenschutzrechtlichen Vorschriften überprüft werden kann.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40198727","since":"2018-01-15","amended_by":"BGBl. I Nr. 150/2017"} -->
+
+**Einsicht bei Vorliegen eines berechtigten Interesses**
+§ 10. (1) Natürliche Personen und Organisationen können bei der Registerbehörde schriftlich einen Antrag auf Einsicht betreffend die wirtschaftlichen Eigentümer eines bestimmten Rechtsträgers unter Angabe von dessen Stammzahl stellen. In dem Antrag ist ein berechtigtes Interesse im Zusammenhang mit der Verhinderung der Geldwäscherei und Terrorismusfinanzierung im Hinblick auf diesen Rechtsträger nachzuweisen. Die Registerbehörde hat dem Antragsteller bei Vorliegen eines berechtigten Interesses einen Auszug gemäß Abs. 2 zu übermitteln. Eine Ablehnung des Antrages durch die Registerbehörde hat mit Bescheid zu erfolgen. Über Beschwerden gegen Entscheidungen der Registerbehörde erkennt das Bundesfinanzgericht.
+(2) Die Einsicht ist durch einen mit einer Amtssignatur der Registerbehörde versehenen Auszug aus dem Register zu gewähren; § 9 Abs. 4 Schlussteil erster Satz ist sinngemäß anzuwenden. Dieser Auszug enthält die folgenden Angaben:
+- 1. die Angaben gemäß § 9 Abs. 4 Z 1 bis 3 über den Rechtsträger und gemäß § 9 Abs. 4 Z 5 lit. a und b über direkte wirtschaftliche Eigentümer und die Angaben gemäß § 9 Abs. 4 Z 6 lit. a und b über indirekte wirtschaftliche Eigentümer sowie jeweils das Wohnsitzland und
+- 2. im Hinblick auf Art und Umfang des wirtschaftlichen Interesses die Angabe, ob dieses durch
+  - a) eine Kapitalbeteiligung begründet wird, wenn ein Fall des § 2 Z 1 lit. a aufgrund des Vorliegens von Eigentum gegeben ist,
+  - b) die Zugehörigkeit zur Führungsebene begründet wird, wenn ein Fall des § 2 Z 1 lit. b vorliegt,
+  - c) die Ausübung einer Funktion vermittelt wird, wenn ein Fall des § 2 Z 2 lit. a bis d, des § 2 Z 3 lit. a sublit. aa bis cc oder des § 2 Z 3 lit. b sublit. aa bis cc vorliegt oder
+  - d) Kontrolle vermittelt wird, wenn ein Fall des § 2 Z 1 lit. a aufgrund des Vorliegens von Kontrolle gegeben ist, ein Fall des § 2 Z 2 lit. e, des § 2 Z 3 lit. a sublit. dd oder des § 2 Z 3 lit. b sublit. dd vorliegt.
+(3) Voraussetzung für das Vorliegen eines berechtigten Interesses im Zusammenhang mit der Verhinderung der Geldwäscherei und Terrorismusfinanzierung ist jedenfalls, dass sich der Antragsteller im Statut oder im Mission-Statement zu Tätigkeiten zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung verpflichtet hat, konkrete erfolgreiche Aktivitäten zur Verhinderung der Geldwäscherei oder Terrorismusfinanzierung nachweisen kann oder er selbst Verpflichteter gemäß der Richtlinie (EU) 2015/849 ist. Zusätzlich ist nachzuweisen, welchen konkreten Beitrag der beantragte Auszug zur Verhinderung der Geldwäscherei oder Terrorismusfinanzierung leisten kann.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40197275","since":"2018-01-15"} -->
 
@@ -237,6 +310,13 @@ Der Bundesminister für Finanzen hat jährlich zu prüfen, ob die Summe der vere
 **Übergangsvorschriften**
 § 18. (1) Die Rechtsträger haben die Meldungen gemäß § 5 Abs. 1 erstmalig bis zum 1. Juni 2018 zu erstatten.
 (2) Die Möglichkeiten zur Einsicht gemäß § 9, § 10 und § 12 sind ab dem 2. Mai 2018 bereitzustellen.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40198728","since":"2018-01-15","amended_by":"BGBl. I Nr. 150/2017"} -->
+
+**Inkrafttreten**
+§ 19. (1) Dieses Bundesgesetz tritt mit Ausnahme der § 1 und § 2 am 15. Jänner 2018 in Kraft. § 1 und § 2 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 5 Abs. 3 und § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2017 treten mit dem der Kundmachung folgenden Tag in Kraft. § 9 Abs. 3 und § 10 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2017 treten mit 15. Jänner 2018 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40197284","since":"2018-01-15"} -->
