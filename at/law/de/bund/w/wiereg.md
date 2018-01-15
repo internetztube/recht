@@ -130,6 +130,12 @@ von den jeweils zuständigen Behörden in den Fällen gemäß Z 1 bis 3 unverzü
 (4) Die Daten über die wirtschaftlichen Eigentümer sind an die Bundesanstalt Statistik Österreich zu übermitteln, die diese Daten für statistische Zwecke verarbeiten darf.
 (5) Die Registerbehörde ist datenschutzrechtlicher Auftraggeber für das Register. Die Bundesanstalt Statistik Österreich und die Bundesrechenzentrum Gesellschaft mit beschränkter Haftung (Bundesrechenzentrum GmbH) sind für das Register gesetzliche Dienstleisterinnen, sofern nicht ausdrücklich etwas anderes bestimmt ist.
 
+## § 8
+<!-- {"label":"§ 8","id":"NOR40197272","since":"2018-01-15"} -->
+
+**Beauftragung der Bundesrechenzentrum GmbH und der Bundesanstalt Statistik Österreich**
+§ 8. Der Bundesminister für Finanzen hat die Bundesanstalt Statistik Österreich und die Bundesrechenzentrum GmbH mit der Errichtung, inklusive der Herstellung der erforderlichen Anbindungen, dem Betrieb und der Weiterentwicklung des Registers zu beauftragen. Die Kooperation zwischen Bundesanstalt Statistik Österreich und der Bundesrechenzentrum GmbH hat in Abstimmung mit dem Bundesminister für Finanzen zu erfolgen. Die Leistungen der Bundesanstalt Statistik Österreich sind gemäß § 32 des Bundesstatistikgesetzes 2000 und die Leistungen der Bundesrechenzentrum GmbH sind gemäß § 5 BRZ GmbH zu erbringen.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40198726","since":"2018-01-15","amended_by":"BGBl. I Nr. 150/2017"} -->
 
@@ -347,6 +353,18 @@ Der Bundesminister für Finanzen hat jährlich zu prüfen, ob die Summe der vere
 (2) Soweit in diesem Bundesgesetz auf Richtlinien der Europäischen Union verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in der nachfolgend genannten Fassung anzuwenden:
 - 1. Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S.19, zuletzt geändert durch die Richtlinie 2014/102/EU, ABl. Nr. L 334 vom 21.11.2014 S. 86;
 - 2. Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015 S. 73.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40197285","since":"2018-01-15"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 21. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40197286","since":"2018-01-15"} -->
+
+**Vollzugsklausel**
+§ 22. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40198729","since":"2017-11-11"} -->
