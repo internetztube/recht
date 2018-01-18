@@ -414,7 +414,7 @@ Im Vertrag mit der Verwertungsgesellschaft sind die näheren Regelungen über di
 § 29. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40168067","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
+<!-- {"label":"§ 30","id":"NOR40201902","since":"2018-01-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 30. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
@@ -425,6 +425,7 @@ Im Vertrag mit der Verwertungsgesellschaft sind die näheren Regelungen über di
 (6) § 17 Abs. 7 tritt mit Beginn des 1. Jänner 2008 außer Kraft.
 (7) § 20 Abs. 1, § 22a Abs. 2 und § 23 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2013 treten mit 1. Jänner 2014 in Kraft.
 (8) § 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2015 tritt mit 1. Jänner 2014 in Kraft und gilt für die Kalenderjahre ab 2014. Abweichend davon gilt § 17 Abs. 8 in dieser Fassung für Zeiträume vor dem 1. Jänner 2014, in denen die Mindesteinkünfte gemäß § 17 Abs. 1 Z 2 in der Fassung zum 31. Dezember 2013 nicht erreicht und die hiefür erhaltenen Zuschüsse dem Fonds noch nicht zurückgezahlt wurden, wobei § 23 Abs. 4 Z 2 in der Fassung zum 31. Dezember 2013 auf diese Fälle anzuwenden ist. Diese Zeiträume und die Zeiträume, für die der Fonds auf Rückzahlung des Zuschusses wegen Nichterreichen der Mindesteinkünfte verzichtet hat, sind den fünf Kalenderjahren gemäß § 17 Abs. 8 anzurechnen.
+(9) § 13 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40168068","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
