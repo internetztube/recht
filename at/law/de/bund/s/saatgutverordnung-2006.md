@@ -13,22 +13,22 @@ language_status: "official"
 # Saatgutverordnung 2006
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40183849","since":"2017-04-01","amended_by":"BGBl. II Nr. 174/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40200205","since":"2018-01-19","amended_by":"BGBl. II Nr. 15/2018"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Gegenstand**
 § 1. (1) Mit dieser Verordnung werden Durchführungsbestimmungen zum SaatG 1997 erlassen.
 (2) Neben den Bestimmungen dieser Verordnung und anderer auf Grund des SaatG 1997 erlassener Verordnungen sind im Rahmen der Vollziehung des SaatG 1997 folgende Rechtsvorschriften anzuwenden:
-- 1. Richtlinie 66/401/EWG über den Verkehr mit Futterpflanzensaatgut, ABl. Nr. 125 vom 11.7.1966 S. 2298, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2016/317, ABl. Nr. L 60 vom 5.3.2016 S. 72;
+- 1. Richtlinie 66/401/EWG über den Verkehr mit Futterpflanzensaatgut, ABl. Nr. 125 vom 11.7.1966 S. 2298, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2016/2109, ABl. Nr. L 327 vom 2.12.2016 S. 59;
 - 2. Richtlinie 66/402/EWG über den Verkehr mit Getreidesaatgut, ABl. Nr. 125 vom 11.7.1966 S. 2309, zuletzt geändert durch die Richtlinie 2015/1955/EU, ABl. Nr. L 284 vom 30.10.2015 S. 142 und durch die Durchführungsrichtlinie (EU) 2016/317, ABl. Nr. L 60 vom 5.3.2016 S. 72;
 - 3. Richtlinie 2002/53/EG über einen gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten, ABl. Nr. L vom 20.7.2002 S. 1, zuletzt geändert durch die Verordnung 2003/1829, ABl. Nr. L 268 vom 18.10.2003 S.1;
 - 4. Richtlinie 2002/54/EG über den Verkehr mit Betarübensaat, ABl. Nr. L 193 vom 20.7.2002 S. 7, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2016/317, ABl. Nr. L 60 vom 5.3.2016 S. 72;
 - 5. Richtlinie 2002/55/EG über den Verkehr mit Gemüsesaatgut, ABl. Nr. L 193 vom 20.7.2002 S. 33, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2016/317, ABl. Nr. L 60 vom 5.3.2016 S. 72;
 - 6. Richtlinie 2002/56/EG über den Verkehr mit Pflanzkartoffeln, ABl. Nr. L 193 vom 20.7.2002 S. 60, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2016/11, ABl. Nr. L 3 vom 6.1.2016 S. 48 und durch die Durchführungsrichtlinie (EU) 2016/317, ABl. Nr. L 60 vom 5.3.2016 S. 72;
 - 7. Richtlinie 2002/57/EG über den Verkehr mit Saatgut von Öl- und Faserpflanzen, ABl. Nr. L 193 vom 20.7.2002 S. 74, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2016/317, ABl. Nr. L 60 vom 5.3.2016 S. 72;
-- 8. Richtlinie 2003/90/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/53/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten landwirtschaftlicher Pflanzenarten, ABl. Nr. L 254 vom 8.10.2003 S. 7, zuletzt geändert durch die Richtlinie 2015/1168/EU, ABl. Nr. L 188 vom 16.7.2015 S. 39;
-- 9. Richtlinie 2003/91/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/55/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten von Gemüsearten, ABl. Nr. L 254 vom 8.10.2003 S. 11, zuletzt geändert durch die Richtlinie 2015/1168/EU, ABl. Nr. L 188 vom 16.7.2015 S. 39;
+- 8. Richtlinie 2003/90/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/53/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten landwirtschaftlicher Pflanzenarten, ABl. Nr. L 254 vom 8.10.2003 S. 7, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2016/1914, ABl. Nr. L 296 vom 1.11.2016 S. 7;
+- 9. Richtlinie 2003/91/EG mit Durchführungsbestimmungen zu Artikel 7 der Richtlinie 2002/55/EG des Rates hinsichtlich der Merkmale, auf welche sich die Prüfungen mindestens zu erstrecken haben, und der Mindestanforderungen für die Prüfung bestimmter Sorten von Gemüsearten, ABl. Nr. L 254 vom 8.10.2003 S. 11, zuletzt geändert durch die Durchführungsrichtlinie (EU) 2016/1914, ABl. Nr. L 296 vom 1.11.2016 S. 7;
 - 10. Entscheidung 2004/371/EG der Kommission über die Bedingungen für das Inverkehrbringen von Saatgutmischungen für Futterpflanzen, ABl. Nr. L 116 vom 22.4.2004 S. 39;
 - 11. Entscheidung 2004/842/EG der Kommission über Durchführungsbestimmungen, nach denen die Mitgliedstaaten das Inverkehrbringen von Saatgut der Sorten genehmigen können, für die die Aufnahme in den einzelstaatlichen Sortenkatalog für landwirtschaftliche Pflanzenarten oder für Gemüsearten beantragt wurde, ABl. Nr. L 362 vom 9.12.2004 S. 21, zuletzt geändert durch den Durchführungsbeschluss (EU) 2016/320, ABl. Nr. L 60 vom 5.3.2016 S. 88;
 - 12. Verordnung 2006/217/EG mit Regeln für die Anwendung der Richtlinien 66/401/EWG, 66/402/EG, 2002/55/EG und 2002/57/EG des Rates hinsichtlich der Ermächtigung der Mitgliedstaaten, den Anforderungen in Bezug auf die Mindestkeimfähigkeit nicht entsprechendes Saatgut vorübergehend zum Verkehr zuzulassen, ABl. Nr. L 38 vom 9.2.2006 S. 17;
@@ -296,7 +296,7 @@ Das Bundesamt für Ernährungssicherheit hat den Verfügungsberechtigten auf die
 (7) § 1 Abs. 2 Z 1, Z 4, Z 5, Z 7 und Z 11 in der Fassung der Verordnung BGBl. II Nr. 174/2016 treten am 1. April 2017 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40160527","since":"2014-01-08","amended_by":"BGBl. II Nr. 3/2014"} -->
+<!-- {"label":"Anl. 1","id":"NOR40200206","since":"2018-01-19","amended_by":"BGBl. II Nr. 15/2018"} -->
 
 **Anlage zu § 2 und § 4**
 | 1. | Landwirtschaftliche Arten |
@@ -315,7 +315,7 @@ Das Bundesamt für Ernährungssicherheit hat den Verfügungsberechtigten auf die
 | Spalte 4 | Menge für amtliche oder amtlich beauftragte Prüfungen in kg gemäß § 4 (Die Menge gilt pro Person (Firma), Jahr und Sorte/Herkunft/Ökotyp/pflanzengenetischer Ressource) |
 | Spalte 5 | Menge für Züchtungs-, Forschungs- und Ausstellungszwecke und für den persönlichen Gebrauch in kg gemäß § 4 (Die Menge gilt pro Person (Firma), Jahr und Sorte/Herkunft/Ökotyp/pflanzengenetischer Ressource) |
 | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 | Spalte 5 |
-| Arten- Code | Art | Saatgut- kategorie | Amtliche/-amtlich beauftragte Prüfungen kg | Züch-tung, For-schung, Ausstel-lungen, persönl. Ge-brauch kg |
+| Arten- Code | Art | Saatgutkategorie | Amtliche/-amtlich beauftragte Prüfungen kg | Züchtung, Forschung, Ausstellungen, persönl. Gebrauch kg |
 | 1. | Landwirtschaftliche Arten |
 | 1.1. | Getreide (inklusive Mais und Hirsearten) |
 | 1.1.1. | Nackthafer | Avena nuda L., Avena nuda | Vm, Z1, Z2 | 200 | 2,00 |
@@ -360,7 +360,7 @@ Das Bundesamt für Ernährungssicherheit hat den Verfügungsberechtigten auf die
 | 1.2.1.17. | Italienisches Raygras, Welsches Weidelgras | Lolium mulitflorum Lam. ssp. non alternativum, Lolium multiflorum ssp. non alternativum | Vm, Z | 15,0 | 0,15 |
 | 1.2.1.17.1. | Westerwoldisches Raygras, Einjähriges Weidelgras | Lolium multiflorum Lam. ssp. alternativum, Lolium multiflorum ssp. alternativum | Vm, Z | 15,0 | 0,15 |
 | 1.2.1.18. | Englisches Raygras, Deutsches Weidelgras | Lolium perenne L., Lolium perenne | Vm, Z | 15,0 | 0,15 |
-| 1.2.1.19. | Bastardraygras, Bastardweidelgras | Lolium x boucheanum Kunth, Lolium x boucheanum | Vm, Z | 15,0 | 0,15 |
+| 1.2.1.19. | Bastardraygras, Bastardweidelgras | Lolium x hybridum Hausskn., Lolium hybridum | Vm, Z | 15,0 | 0,15 |
 | 1.2.1.20. | Glanzgras, Knolliges Glanzgras | Phalaris stenoptera Hackel, included in Phalaris aquatica, Phalaris aquatica | Vm, Z | 10,0 | 0,10 |
 | 1.2.1.21. | Knollentimothe, Zwiebellieschgras | Phleum nodosum L., Phleum nodosum | Vm, Z | 10,0 | 0,10 |
 | 1.2.1.22. | Timothe, Wiesenlieschgras | Phleum pratense L., Phleum pratense | Vm, Z | 10,0 | 0,10 |
@@ -372,35 +372,57 @@ Das Bundesamt für Ernährungssicherheit hat den Verfügungsberechtigten auf die
 | 1.2.1.28. | Goldhafer | Trisetum flavescens (L.) P. Beauv., Trisetum flavescens | Vm, Z | 10,0 | 0,10 |
 | 1.2.1.29. | x Festulolium, oder Festuca spp. x Lolium spp. | x Festulolium Asch. Graebn., oder Festuca spp. x Lolium spp. x Festulolium | Vm, Z | 15,0 | 0,15 |
 | 1.2.2. | Leguminosen (Groß- und kleinsamige Leguminosen) |
-| 1.2.2.1. | Geißraute | Galega orientalis L., Galega orientails | Vm, Z | 15,0 | 0,15 |
-| 1.2.2.2. | Spanische Esparsette | Hedysarum coronarium L., Hedysarum coronarium | Vm, Z | 15,0 | 0,15 |
-| 1.2.2.3. | Hornklee | Lotus corniculatus L., Lotus corniculatus | Vm, Z | 15,0 | 0,15 |
-| 1.2.2.4. | Weiße Lupine | Lupinus albus L., Lupinus albus | Vm, Z1, Z2 | 250 | 2,00 |
-| 1.2.2.5. | Blaue Lupine, Schmalblättrige Lupine | Lupinus angustifolius L., Lupinus angustifolius | Vm, Z1, Z2 | 250 | 2,00 |
-| 1.2.2.6. | Gelbe Lupine | Lupinus luteus L., Lupinus luteus | Vm, Z1, Z2 | 250 | 2,00 |
-| 1.2.2.7. | Hopfenklee, Gelbklee | Medicago lupulina L., Medicago lupulina | Vm, Z | 15,0 | 0,15 |
-| 1.2.2.8. | Luzerne, Blaue Luzerne | Medicago sativa L., Medicago sativa | Vm, Z1, Z2 | 15,0 | 0,15 |
-| 1.2.2.9. | Bastardluzerne, Sandluzerne | Medicago x varia T. Martyn, Medicago x varia | Vm, Z | 15,0 | 0,15 |
-| 1.2.2.10. | Esparsette | Onobrychis viciifolia Scop., Onobrychis viciifolia | Vm, Z, H | 15,0 | 0,15 |
-| 1.2.2.11. | Erbse | Pisum sativum L. sensu lato, Pisum sativum | Vm, Z1, Z2 | 250 | 2,00 |
-| 1.2.2.11.1. | Körnererbse | Pisum sativum L., Pisum sativum | Vm, Z1, Z2 | 250 | 2,00 |
-| 1.2.2.11.2. | Futtererbse | Pisum sativum convar. speciosum (Dierb.) Alef., Pisum sativum convar. speciosum | Vm, Zl, Z2 | 250 | 2,00 |
-| 1.2.2.12. | Alexandrineklee | Trifolium alexandrinum L., Trifolium alexandrinum | Vm, Z | 15,0 | 0,15 |
-| 1.2.2.13. | Schwedenklee | Trifolium hybridum L., Trifolium hybridum | Vm, Z | 15,0 | 0,15 |
-| 1.2.2.14. | Inkarnatklee | Trifolium incarnatum L., Trifolium incarnatum | Vm, Z | 15,0 | 0,15 |
-| 1.2.2.15. | Rotklee | Trifolium pratense L., Trifolium pratense | Vm, Z | 15,0 | 0,15 |
-| 1.2.2.16. | Weißklee | Trifolium repens L., Trifolium repens | Vm, Z | 15,0 | 0,15 |
-| 1.2.2.17. | Persischer Klee | Trifolium resupinatum L., Trifolium resupinatum | Vm, Z | 15,0 | 0,15 |
-| 1.2.2.18. | Bockshornklee | Trigonella foenum-graecum L., Trigonella foenum-graecum | Vm, Z | 15,0 | 0,15 |
-| 1.2.2.19. | Ackerbohne | Vicia faba L. (partim), Vicia faba | Vm, Z1, Z2 | 250 | 2,00 |
-| 1.2.2.20. | Pannonische Wicke | Vicia pannonica Crantz, Vicia pannonica | Vm, Z1, Z2, H | 250 | 2,00 |
-| 1.2.2.21. | Saatwicke | Vicia sativa L., Vicia sativa | Vm, Z1, Z2 | 100 | 2,00 |
-| 1.2.2.22. | Zottelwicke | Vicia villosa Roth, Vicia villosa | Vm, Z1, Z2 | 100 | 2,00 |
+| 1.2.2.1. | - | Biserrula pelecinus L., Biserrula pelecinus | H | 15,0 | 0,15 |
+| 1.2.2.2. | Geißraute | Galega orientalis Lam., Galega orientalis | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.3. | Spanische Esparsette | Hedysarum coronarium L., Hedysarum coronarium | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.4. | Kicher-Platterbse, Rotblühende Platterbse, Rote Platterbse | Lathyrus cicera L., Lathyrus cicera | H | 250 | 2,00 |
+| 1.2.2.5. | Hornklee | Lotus corniculatus L., Lotus corniculatus | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.6. | Weiße Lupine | Lupinus albus L., Lupinus albus | Vm, Z1, Z2 | 250 | 2,00 |
+| 1.2.2.7. | Blaue Lupine, Schmalblättrige Lupine | Lupinus angustifolius L., Lupinus angustifolius | Vm, Z1, Z2 | 250 | 2,00 |
+| 1.2.2.8. | Gelbe Lupine | Lupinus luteus L., Lupinus luteus | Vm, Z1, Z2 | 250 | 2,00 |
+| 1.2.2.9. | - | Medicago doliata Carmign., Medicago doliata | H | 15,0 | 0,15 |
+| 1.2.2.10. | - | Medicago italica (Mill.) Fiori, Medicago italica | H | 15,0 | 0,15 |
+| 1.2.2.11 | - | Medicago littoralis Rohde ex Loisel., Medicago littoralis | H | 15,0 | 0,15 |
+| 1.2.2.12. | Hopfenklee, Gelbklee | Medicago lupulina L., Medicago lupulina | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.13. | Stachel-Schneckenklee, Kurzstacheliger Schneckenklee | Medicago murex Willd., Medicago murex | H | 15,0 | 0,15 |
+| 1.2.2.14. | Rauer Schneckenklee | Medicago polymorpha L., Medicago polymorpha | H | 15,0 | 0,15 |
+| 1.2.2.15. | Rippen- Schneckenklee | Medicago rugosa Desr., Medicago rugosa | H | 15,0 | 0,15 |
+| 1.2.2.16. | Luzerne, Blaue Luzerne | Medicago sativa L., Medicago sativa | Vm, Z1, Z2 | 15,0 | 0,15 |
+| 1.2.2.17. | Schild-Schneckenklee | Medicago scutellata (L.) Mill., Medicago scutellata | H | 15,0 | 0,15 |
+| 1.2.2.18 | Gestutzter Schneckenklee | Medicago truncatula Gaertn., Medicago truncatula | H | 15,0 | 0,15 |
+| 1.2.2.19. | Bastardluzerne, Sandluzerne | Medicago x varia T. Martyn, Medicago x varia | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.20. | Esparsette | Onobrychis viciifolia Scop., Onobrychis viciifolia | Vm, Z, H | 15,0 | 0,15 |
+| 1.2.2.21. | Gelber Vogelfuß, Gelbe Serradella | Ornithopus compressus L., Ornithopus compressus | H | 15,0 | 0,15 |
+| 1.2.2.22. | Serradella | Ornithopus sativus Brot., Ornithopus sativus | H | 15,0 | 0,15 |
+| 1.2.2.23. | Erbse | Pisum sativum L. sensu lato, Pisum sativum | Vm, Z1, Z2 | 250 | 2,00 |
+| 1.2.2.23.1. | Körnererbse | Pisum sativum L., Pisum sativum | Vm, Z1, Z2 | 250 | 2,00 |
+| 1.2.2.23.2. | Futtererbse | Pisum sativum convar. speciosum (Dierb.) Alef., Pisum sativum convar. speciosum | Vm, Zl, Z2 | 250 | 2,00 |
+| 1.2.2.24. | Alexandrinerklee | Trifolium alexandrinum L., Trifolium alexandrinum | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.25. | Erdbeerklee | Trifolium fragiferum L., Trifolium fragiferum | H | 15,0 | 0,15 |
+| 1.2.2.26. | - | Trifolium glanduliferum Boiss., Trifolium glanduliferum | H | 15,0 | 0,15 |
+| 1.2.2.27. | - | Trifolium hirtum All., Trifolium hirtum | H | 15,0 | 0,15 |
+| 1.2.2.28. | Schwedenklee | Trifolium hybridum L., Trifolium hybridum | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.29. | Inkarnatklee | Trifolium incarnatum L., Trifolium incarnatum | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.30. | - | Trifolium isthmocarpum Brot., Trifolium isthmocarpum | H | 15,0 | 0,15 |
+| 1.2.2.31 | Michelis-Klee | Trifolium michelianum Savi, Trifolium michelianum | H | 15,0 | 0,15 |
+| 1.2.2.32. | Rotklee | Trifolium pratense L., Trifolium pratense | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.33. | Weißklee | Trifolium repens L., Trifolium repens | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.34. | Persischer Klee | Trifolium resupinatum L., Trifolium resupinatum | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.35. | Sparriger Klee | Trifolium squarrosum L., Trifolium squarrosum | H | 15,0 | 0,15 |
+| 1.2.2.36. | Bodenfrüchtiger Klee | Trifolium subterraneum L., Trifolium subterraneum | H | 15,0 | 0,15 |
+| 1.2.2.37. | Blasenfrüchtiger Klee | Trifolium vesiculosum Savi, Trifolium vesiculosum | H | 15,0 | 0,15 |
+| 1.2.2.38. | Bockshornklee | Trigonella foenum-graecum L., Trigonella foenum-graecum | Vm, Z | 15,0 | 0,15 |
+| 1.2.2.39. | Purpurwicke | Vicia benghalensis L., Vicia benghalensis | H | 250 | 2,00 |
+| 1.2.2.40. | Ackerbohne | Vicia faba L. (partim), Vicia faba | Vm, Z1, Z2 | 250 | 2,00 |
+| 1.2.2.41. | Pannonische Wicke | Vicia pannonica Crantz, Vicia pannonica | Vm, Z1, Z2, H | 250 | 2,00 |
+| 1.2.2.42. | Saatwicke | Vicia sativa L., Vicia sativa | Vm, Z1, Z2 | 100 | 2,00 |
+| 1.2.2.43. | Zottelwicke | Vicia villosa Roth, Vicia villosa | Vm, Z1, Z2 | 100 | 2,00 |
 | 1.2.3. | Sonstige Futterpflanzen |
 | 1.2.3.1. | Kohlrübe | Brassica napus L. var napobrassica (L.) Rchb., Brassica napus L. var. napobrassica | Vm, Z | 5,00 | 0,15 |
 | 1.2.3.2. | Futterkohl | Brassica oleracea L. convar. acephala (DC.) Alef. var. medullosa Thell. und var. viridis L., Brassica oleracea convar. acephala | Vm, Z | 5,00 | 0,15 |
 | 1.2.3.3. | Phazelie | Phacelia tanacetifolia Benth., Phacelia tanacetifolia | Vm, Z | 15,0 | 0,15 |
-| 1.2.3.4. | Ölrettich | Raphanus sativus L. var. oleiformis Pers., Raphanus sativus var. oleiformis | Vm, Z | 30,0 | 0,15 |
+| 1.2.3.4. | Spitzwegerich | Plantago lanceolata L., Plantago lanceolata | H | 5,00 | 0,15 |
+| 1.2.3.5. | Ölrettich | Raphanus sativus L. var. oleiformis Pers., Raphanus sativus var. oleiformis | Vm, Z | 30,0 | 0,15 |
 | 1.3. | Öl- und Faserpflanzen (inklusive Handelspflanzen) |
 | 1.3.1. | Erdnuss | Arachis hypogaea L., Arachis hypogaea | Vm, Z1, Z2 | 15,0 | 0,15 |
 | 1.3.2. | Sareptasenf | Brassica juncea (L.) Czern., Brassica juncea | Vm, Z | 15,0 | 0,15 |
@@ -411,7 +433,7 @@ Das Bundesamt für Ernährungssicherheit hat den Verfügungsberechtigten auf die
 | 1.3.5. | Rübsen | Brassica rapa L. var. silvestris (Lam.) Briggs, Brassica rapa var. silvestris | Vm, Z | 10,0 | 0,15 |
 | 1.3.5.1. | Körnerrübsen | Brassica rapa L. var. silvestris (Lam.) Briggs, Brassica rapa var. silvestris | Vm, Z | 15,0 | 0,15 |
 | 1.3.5.2. | Futterrübsen | Brassica rapa L. var. silvestris (Lam.) Briggs, Brassica rapa var. silvestris | Vm, Z | 15,0 | 0,15 |
-| 1.3.6. | Hanf | Cannabis sativa L., Cannabis sativa | Vm, Z1, Z2 | 15,0 | For-schung, Züch-tung 0,15 Ausstel-lungen, persönl. Ge-brauch 0,00 |
+| 1.3.6. | Hanf | Cannabis sativa L., Cannabis sativa | Vm, Z1, Z2 | 15,0 | Forschung, Züchtung 0,15 Ausstellungen, persönl. Gebrauch 0,00 |
 | 1.3.7. | Saflor | Carthamus tinctorius L., Carthamus tinctorius | Vm, Z | 15,0 | 0,15 |
 | 1.3.8. | Kümmel | Carum carvi L., Carum carvi | Vm, Z | 10,0 | 0,15 |
 | 1.3.9. | Buchweizen | Fagopyrum esculentum Moench, Fagopyrum esculentum | Vm, Z1, Z2, H | 50,0 | 1,00 |
