@@ -230,8 +230,20 @@ Die Organe dürfen auf Geldleistungen nach diesem Gesetz nicht verzichten.
 **Verfahren**
 Auf das Verfahren nach diesem Gesetz ist das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden.
 
+## § 17
+<!-- {"label":"§ 17","id":"LBG40019827","since":"2018-02-01","amended_by":"LGBl. Nr. 14/2018"} -->
+
+**§ 17**
+**Verweisungen auf andere Gesetze**
+Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nachstehend angeführten Fassung und mit dem nachstehend angeführten Titel anzuwenden:
+- 1. Bundesverfassungsgesetz über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 166/2017,
+- 2. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2017,
+- 3. Allgemeines Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013,
+- 4. Unvereinbarkeits- und Transparenz-Gesetz, BGBl. Nr. 330, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017,
+- 5. Gewerbliches Sozialversicherungsgesetz - GSVG, BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2017.
+
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40017229","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
+<!-- {"label":"§ 18","id":"LBG40019828","since":"2018-02-01","amended_by":"LGBl. Nr. 14/2018"} -->
 
 **§ 18**
 **Inkrafttreten**
@@ -246,6 +258,8 @@ Auf das Verfahren nach diesem Gesetz ist das Allgemeine Verwaltungsverfahrensges
 (7) § 17 Z 1 bis 5 und § 18 Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 6/2014 treten mit 1. Jänner 2014 in Kraft.
 (8) § 1 Abs. 1 und 3 und § 11 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 64/2014 treten mit Beginn der XXI. Gesetzgebungsperiode des Landtages in Kraft.
 (9) § 1 Abs. 1, § 4 Abs. 1 und § 10 Abs. 1 Z 3 in der Fassung des Gesetzes LGBl. Nr. 38/2015 treten mit dem der Kundmachung folgenden Tag in Kraft; § 3 Abs. 1 Z 11 und Z 13 tritt auf Grund des Gesetzes LGBl. Nr. 38/2015 mit dem der Kundmachung folgenden Tag außer Kraft.
+(10) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrags gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre entfällt bis 31. Dezember 2018.
+(11) § 17 Z 1 bis 5 und § 18 Abs. 10 in der Fassung des Gesetzes LGBl. Nr. 14/2018 treten mit 1. Jänner 2018 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40015016","since":"2013-11-30","amended_by":"LGBl. Nr. 66/2013"} -->
