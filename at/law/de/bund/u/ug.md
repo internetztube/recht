@@ -145,27 +145,72 @@ language_status: "official"
 § 11. Die Bundesministerin oder der Bundesminister hat dem Nationalrat ab dem Jahr 2005 auf der Grundlage der Wissensbilanzen der Universitäten mindestens alle drei Jahre einen Bericht über die bisherige Entwicklung und die künftige Ausrichtung der Universitäten vorzulegen. Dabei ist unter anderem auch auf die Nachwuchsförderung, auf die Entwicklung der Personalstruktur der Universitäten und auf die Lage der Studierenden einzugehen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40138083","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 12","id":"NOR40200463","since":"2018-02-01","amended_by":"BGBl. I Nr. 8/2018"} -->
 
 **2. Unterabschnitt**
 **Finanzierung, Leistungsvereinbarung und Qualitätssicherung**
 **Universitätsfinanzierung aus Bundesmitteln**
 § 12. (1) Die Universitäten sind vom Bund zu finanzieren. Dabei sind die finanziellen Leistungsmöglichkeiten des Bundes, seine Anforderungen an die Universitäten und die Aufgabenerfüllung der Universitäten zu berücksichtigen.
-(2) Die Bundesministerin oder der Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen bis spätestens Ende des zweiten Jahres jeder Leistungsvereinbarungsperiode gemäß § 13 den für die nächste Leistungsvereinbarungsperiode zur Finanzierung der Universitäten zur Verfügung stehenden Gesamtbetrag und dessen Aufteilung auf einen Teilbetrag für die Grundbudgets und einen Teilbetrag für die Hochschulraum-Strukturmittel festzusetzen und darüber das Einvernehmen gemäß § 60 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. I Nr. 139/2009, herzustellen.
-(3) Der Teilbetrag für die Grundbudgets gemäß Abs. 2 erhöht sich um die in den einzelnen Jahren der jeweiligen Leistungsvereinbarungsperiode anfallenden Aufwendungen der Universitäten aus den allgemeinen Bezugserhöhungen für das am Tag vor dem vollen Wirksamwerden dieses Bundesgesetzes an den Universitäten vorhandene Bundespersonal, soweit es in diesem Zeitraum in einem Arbeitsverhältnis zur Universität oder in einem Bundesdienstverhältnis, in einem besonderen öffentlich-rechtlichen Rechtsverhältnis als wissenschaftliche (künstlerische) Mitarbeiterin oder als wissenschaftlicher (künstlerischer) Mitarbeiter (in Ausbildung) (§ 132) steht und der Universität zugewiesen ist. Die Erhöhung darf jenen Hundertsatz nicht überschreiten, um den die veranschlagten Personalausgaben des Bundes gegenüber dem Bundesvoranschlag für das vorhergehende Kalenderjahr gestiegen sind.
-(4) Die Erhöhung gemäß Abs. 3 ist mit jenem Betrag begrenzt, der erforderlich wäre, wenn das von dieser Bestimmung erfasste Universitätspersonal noch in einem Dienst- oder besonderen öffentlich-rechtlichen Rechtsverhältnis als wissenschaftliche (künstlerische) Mitarbeiterin oder als wissenschaftlicher (künstlerischer) Mitarbeiter (in Ausbildung) (§ 132) zum Bund stünde.
-(5) Die Bundesministerin oder der Bundesminister kann 2 vH des jährlichen Teilbetrags für die Grundbudgets für besondere Finanzierungserfordernisse, zur Ergänzung von Leistungsvereinbarungen gemäß § 13 sowie für Gestaltungsvereinbarungen gemäß Abs. 12 einbehalten. Die zurückbehaltenen Mittel müssen den Universitäten in voller Höhe zur Verfügung gestellt werden.
-(6) Die Universitäten erhalten jeweils ein Globalbudget, das sich aus dem jeweiligen Grundbudget und den jeweiligen Hochschulraum-Strukturmitteln zusammensetzt. Das Grundbudget wird für die dreijährige Periode im Voraus festgelegt. Die Hochschulraum-Strukturmittel werden entsprechend den Bestimmungen der Verordnung gemäß Abs. 9 ermittelt. Die Universitäten können im Rahmen ihrer Aufgaben und der Leistungsvereinbarungen frei über den Einsatz der Globalbudgets verfügen.
-(7) Der gesamte Teilbetrag für die Grundbudgets als Absolutwert darf in der jeweils nachfolgenden Leistungsvereinbarungsperiode nicht zu Gunsten der Hochschulraum-Strukturmittel gekürzt werden. Eine allfällige Reduktion des Grundbudgets einer Universität beträgt im ersten Jahr der dreijährigen Periode höchstens 2 vH, im zweiten Jahr höchstens 4 vH und im dritten Jahr höchstens 6 vH eines Drittels des für die vorangegangene dreijährige Periode festgesetzten Grundbudgets.
-(8) Die auf die einzelnen Universitäten entfallenden Anteile der Hochschulraum-Strukturmittel werden anhand von qualitäts-, quantitäts- und leistungsbezogenen Indikatoren bemessen. Diese beziehen sich auf die Bereiche Lehre, Forschung oder Entwicklung und Erschließung der Künste sowie gesellschaftliche Zielsetzungen.
-(9) Die Bundesministerin oder der Bundesminister hat die Indikatoren gemäß Abs. 8 sowie die konkreten Abwicklungs- und Auszahlungsmodalitäten der Hochschulraum-Strukturmittel im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen durch Verordnung festzusetzen.
-(10) Einnahmen aus Drittmitteln und Erträge, die Universitäten aus Veranlagungen erzielen, sind auszuweisen. Sie verbleiben in der Verfügung der Universitäten und reduzieren nicht die Höhe der staatlichen Zuweisungen.
-(11) Die Zuteilungen der Mittel erfolgen monatlich aliquot. Die monatlichen Zuweisungen können entsprechend den universitären Erfordernissen im Rahmen der zur Verfügung stehenden Globalbudgets verändert werden.
-(12) Für besondere Finanzierungserfordernisse, zB für bestimmte Vorhaben zur Schaffung oder Unterstützung eines nationalen Hochschulraumes, kann die Bundesministerin oder der Bundesminister nach Möglichkeit zu Beginn des jeweiligen Jahres mit den einzelnen Universitäten jährliche Gestaltungsvereinbarungen abschließen. Bei Erreichung der in der jeweiligen Gestaltungsvereinbarung festgelegten Ziele stehen der Universität die in der Gestaltungsvereinbarung in Aussicht gestellten finanziellen Mittel zur Verfügung. Die Erreichung der Ziele wird anhand von festgelegten Kenngrößen bewertet. Die Gestaltungsvereinbarung ist im Mitteilungsblatt zu veröffentlichen.
+(2) Die Bundesministerin oder der Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen bis spätestens 31. Oktober des zweiten Jahres jeder Leistungsvereinbarungsperiode gemäß § 13 unter Berücksichtigung der zu erwartenden Studierendenzahlen und der Betreuungsverhältnisse den für die nächste Leistungsvereinbarungsperiode zur Finanzierung der Universitäten zur Verfügung stehenden Gesamtbetrag und dessen Aufteilung auf Budgetsäulen für die universitären Leistungsbereiche
+- 1. Lehre („Budgetsäule Lehre“),
+- 2. Forschung bzw. Entwicklung und Erschließung der Künste („Budgetsäule Forschung bzw. EEK“) und
+- 3. Infrastruktur und strategische Entwicklung („Budgetsäule Infrastruktur und strategische Entwicklung“)
+festzusetzen und darüber das Einvernehmen gemäß § 60 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. I Nr. 139/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2017, herzustellen.
+(3) Im Zusammenhang mit den Verhandlungen zu den Leistungsvereinbarungen kann eine Verschiebung zwischen den Budgetsäulen gemäß Abs. 2 erfolgen. Von den Budgetsäulen Lehre und Forschung bzw. EEK darf jedoch nur ein Anteil von jeweils bis zu 2 vH der Budgetsäule Infrastruktur und strategische Entwicklung zugeschlagen werden. Im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen kann auch ein höherer Anteil der Budgetsäule Infrastruktur und strategische Entwicklung zugeschlagen werden.
+(4) Die Budgetsäulen Lehre, Forschung bzw. EEK sowie Infrastruktur und strategische Entwicklung gemäß Abs. 2 setzen sich jeweils aus den folgenden Beträgen zusammen:
+- 1. Budgetsäule Lehre gemäß Abs. 2 Z 1:
+  - a) Betrag für alle österreichweit in den einzelnen Fächergruppen mindestens anzubietenden Studienplätze. Die Festlegung der Anzahl der Studienplätze in den einzelnen Fächergruppen erfolgt anhand des Basisindikators 1 „Ordentliche Bachelor-, Master- und Diplomstudien, die mit mindestens 16 ECTS-Anrechnungspunkten oder 8 positiv beurteilten Semesterstunden pro Studienjahr prüfungsaktiv betrieben werden“;
+  - b) Betrag, welcher anhand von mindestens einem wettbewerbsorientierten Indikator berechnet wird und höchstens 20 vH der Budgetsäule Lehre betragen darf.
+- 2. Budgetsäule Forschung bzw. EEK gemäß Abs. 2 Z 2:
+  - a) Betrag für die österreichweit in den einzelnen Fächergruppen mindestens zu beschäftigenden Personen (in Vollzeitäquivalenten) in ausgewählten Verwendungsgruppen. Die Festlegung der Anzahl der zu beschäftigenden Personen (Vollzeitäquivalente) in den einzelnen Fächergruppen erfolgt anhand des Basisindikators 2 „Personal in ausgewählten Verwendungen in Vollzeitäquivalenten pro Kalenderjahr“;
+  - b) Betrag für die Universitäten gemäß § 6 Abs. 1 Z 1 bis 15 („wissenschaftliche Universitäten“), welcher anhand von mindestens einem wettbewerbsorientierten Indikator berechnet wird;
+  - c) Betrag für die Universitäten gemäß § 6 Abs. 1 Z 16 bis 21 („künstlerische Universitäten“), welcher anhand von mindestens einem wettbewerbsorientierten Indikator berechnet wird,
+wobei die Beträge gemäß lit. b und c gemeinsam höchstens 20 vH der Säule Forschung bzw. EEK betragen dürfen.
+- 3. Die Budgetsäule Infrastruktur und strategische Entwicklung gemäß Abs. 2 Z 3 umfasst die Beträge für die von den Universitäten genutzten Gebäude, für den Klinischen Mehraufwand gemäß § 55 Z 2 des Bundesgesetzes über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2017 (Medizinische Universitäten), einen strategischen Betrag für Lehre, Forschung bzw. Entwicklung und Erschließung der Künste sowie für sonstige Maßnahmen. Seine Höhe wird insbesondere nach Maßgabe des sachlich gerechtfertigten Bedarfs gemäß § 13 Abs. 2 Z 1 ermittelt und dient auch der wirtschaftlichen Absicherung der Universitäten unter Berücksichtigung der aktuellen Entwicklungen im Universitätsbereich, der hochschulpolitischen Schwerpunktsetzungen und der erforderlichen strukturellen Veränderungen.
+(5) Die einzelnen Fächergruppen in den Budgetsäulen Lehre und Forschung bzw. EEK werden gewichtet, wobei insbesondere folgende Kriterien zu berücksichtigen sind:
+- 1. der Gesamtbetrag gemäß Abs. 2 und dessen Aufteilung auf die Budgetsäulen Lehre und Forschung bzw. EEK,
+- 2. die unterschiedlichen Ausstattungsnotwendigkeiten der einzelnen Fächergruppen sowie
+- 3. die tatsächlichen Kostenstrukturen.
+(6) Für die Verteilung der Mittel gemäß Abs. 4 Z 1 lit. a und Z 2 lit. a werden Finanzierungssätze ermittelt. Die Ermittlung der Finanzierungssätze Lehre erfolgt auf Basis der Budgetsäule Lehre sowie unter Berücksichtigung der Anzahl der österreichweit in den einzelnen Fächergruppen mindestens anzubietenden Studienplätze und den entsprechenden Fächergruppengewichtungen. Die Ermittlung der Finanzierungssätze Forschung bzw. Entwicklung und Erschließung der Künste erfolgt auf Basis der Budgetsäule Forschung bzw. EEK sowie unter Berücksichtigung der Anzahl der österreichweit in ausgewählten Verwendungsgruppen in den einzelnen Fächergruppen mindestens zu beschäftigenden Personen (Vollzeitäquivalente) und den entsprechenden Fächergruppengewichtungen.
+(7) Durch Verordnung der Bundesministerin oder des Bundesministers ist im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen Folgendes festzulegen:
+- 1. Anteilige Aufteilung der Budgetsäulen Lehre und Forschung bzw. EEK in die Beträge gemäß Abs. 4 Z 1 lit. a und b und Z 2 lit. a bis c,
+- 2. Definition und Datengrundlage der Basisindikatoren 1 und 2 und der wettbewerbsorientierten Indikatoren gemäß Abs. 4 Z 1 lit. b und Z 2 lit. b und c und deren Gewichtung gemäß Abs. 5,
+- 3. Ermittlung der Finanzierungssätze für die Budgetsäulen Lehre sowie Forschung bzw. EEK gemäß Abs. 6 sowie
+- 4. Zuordnung der von den Universitäten angebotenen Studienfelder zu den Fächergruppen.
+(8) Der Gesamtbetrag gemäß Abs. 2 erhöht sich um die in den einzelnen Jahren der jeweiligen Leistungsvereinbarungsperiode anfallenden Aufwendungen der Universitäten aus den allgemeinen Bezugserhöhungen für das am Tag vor dem vollen Wirksamwerden dieses Bundesgesetzes an den Universitäten vorhandene Bundespersonal, soweit es in diesem Zeitraum in einem Arbeitsverhältnis zur Universität oder in einem Bundesdienstverhältnis, in einem besonderen öffentlich-rechtlichen Rechtsverhältnis als wissenschaftliche (künstlerische) Mitarbeiterin oder als wissenschaftlicher (künstlerischer) Mitarbeiter (in Ausbildung) (§ 132) steht und der Universität zugewiesen ist. Die Erhöhung darf jenen Hundertsatz nicht überschreiten, um den die veranschlagten Personalausgaben des Bundes gegenüber dem Bundesvoranschlag für das vorhergehende Kalenderjahr gestiegen sind.
+(9) Die Erhöhung gemäß Abs. 8 ist mit jenem Betrag begrenzt, der erforderlich wäre, wenn das von dieser Bestimmung erfasste Universitätspersonal noch in einem Dienst- oder besonderen öffentlich-rechtlichen Rechtsverhältnis als wissenschaftliche (künstlerische) Mitarbeiterin oder als wissenschaftlicher (künstlerischer) Mitarbeiter (in Ausbildung) (§ 132) zum Bund stünde.
+(10) Die Bundesministerin oder der Bundesminister kann bis zu 2 vH des Gesamtbetrags gemäß Abs. 2 für besondere Finanzierungserfordernisse sowie zur Ergänzung von Leistungsvereinbarungen gemäß § 13 einbehalten. Die einbehaltenen Mittel müssen den Universitäten in voller Höhe zur Verfügung gestellt werden.
+(11) Erlöse aus Drittmitteln und Erträge, die Universitäten aus Veranlagungen erzielen, sind auszuweisen. Sie verbleiben in der Verfügung der Universitäten und reduzieren nicht die Höhe der staatlichen Zuweisungen.
+(12) Die Zuteilungen der Mittel erfolgen monatlich aliquot. Die monatlichen Zuweisungen können entsprechend den universitären Erfordernissen im Rahmen der zur Verfügung stehenden Globalbudgets verändert werden.
 (13) Die Bundesministerin oder der Bundesminister kann im Falle der drohenden oder eingetretenen Zahlungsunfähigkeit der Universität ein Sanierungskonzept als verbindlichen Rahmen für ihre Wirtschaftsführung vorgeben, welches dem Ziel dient, im Rahmen einer geordneten Gebarung die künftige, dauerhafte Leistungsfähigkeit der Universität zu erreichen. Das Sanierungskonzept kann die Bestellung einer Universitätskuratorin, eines Universitätskurators oder von mehreren Universitätskuratorinnen oder Universitätskuratoren beinhalten.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40200469","since":"2018-02-01","amended_by":"BGBl. I Nr. 8/2018"} -->
+
+**Festlegung der Globalbudgets der Universitäten**
+§ 12a. (1) Die Universitäten erhalten jeweils ein in der Leistungsvereinbarung festgelegtes Globalbudget. Die Universitäten können im Rahmen ihrer Aufgaben und der Leistungsvereinbarungen frei über den Einsatz der Globalbudgets verfügen.
+(2) Das in der Leistungsvereinbarung festgelegte Globalbudget setzt sich aus folgenden Teilbeträgen, deren Höhe unter Berücksichtigung des in § 12 Abs. 2 genannten Gesamtbetrags sowie der Budgetsäulen Lehre, Forschung bzw. EEK und Infrastruktur und strategische Entwicklung festgelegt wird, sowie unter Berücksichtigung der §§ 2 und 3 zusammen:
+- 1. Teilbetrag für Lehre:
+  - a) Die Universität erhält für jeden in der Leistungsvereinbarung vereinbarten von der Universität mindestens anzubietenden Studienplatz für Bachelor-, Master- und Diplomstudien einen nach Fächergruppen gewichteten Finanzierungssatz Lehre.
+  - b) Dazu kommt ein Betrag, welcher anhand von mindestens einem wettbewerbsorientierten Indikator berechnet wird. Jede Universität erhält jenen Anteil aus diesem Betrag, der ihrem Anteil am Indikatorwert aller Universitäten entspricht.
+- 2. Teilbetrag für Forschung bzw. EEK:
+  - a) Die Universität erhält für jede in der Leistungsvereinbarung vereinbarte von der Universität mindestens zu beschäftigende Person (in Vollzeitäquivalenten) in ausgewählten Verwendungen nach Fächergruppen einen Finanzierungssatz Forschung bzw. Entwicklung und Erschließung der Künste.
+  - b) Dazu kommt jeweils ein Betrag für die Universitäten gemäß § 6 Abs. 1 Z 1 bis 15 („wissenschaftliche Universitäten“) sowie für die Universitäten gemäß § 6 Abs. 1 Z 16 bis 21 („künstlerische Universitäten“), welcher anhand von mindestens einem wettbewerbsorientierten Indikator berechnet wird. Jede Universität gemäß § 6 Abs. 1 Z 1 bis 15 erhält jenen Anteil aus diesem Betrag, der ihrem Anteil am Indikatorwert aller Universitäten gemäß § 6 Abs. 1 Z 1 bis 15 entspricht. Jede Universität gemäß § 6 Abs. 1 Z 16 bis 21 erhält jenen Anteil aus diesem Betrag, der ihrem Anteil am Indikatorwert aller Universitäten gemäß § 6 Abs. 1 Z 16 bis 21 entspricht.
+- 3. Teilbetrag für Infrastruktur und strategische Entwicklung:
+Der Teilbetrag umfasst die Beträge für die von den Universitäten genutzten Gebäude, für den Klinischen Mehraufwand gemäß § 55 Z 2 KAKuG (Medizinische Universitäten) sowie einen Betrag für strategische Maßnahmen für Lehre, Forschung bzw. Entwicklung und Erschließung der Künste sowie für sonstige Maßnahmen. Dieser Teilbetrag dient auch der wirtschaftlichen Absicherung der Universität unter Berücksichtigung der aktuellen Entwicklungen im Universitätsbereich, der hochschulpolitischen Schwerpunktsetzungen und der erforderlichen strukturellen Veränderungen. Jede Universität erhält den auf sie entfallenden Anteil nach Maßgabe des sachlich gerechtfertigten Bedarfs.
+(3) Die Höhe des Globalbudgets sowie die Höhe der Teilbeträge wird mit Ausnahme jener Beträge, die aufgrund der wettbewerbsorientierten Indikatoren vergeben werden, im Voraus für die dreijährige Leistungsvereinbarungsperiode festgelegt. Die Höhe jener Beträge, die aufgrund der wettbewerbsorientierten Indikatoren vergeben werden, wird jährlich ermittelt und auf die einzelnen Universitäten aufgeteilt. Eine allfällige Reduktion des Globalbudgets einer Universität beträgt im ersten Jahr der dreijährigen Leistungsvereinbarungsperiode höchstens 2 vH, im zweiten Jahr höchstens 4 vH und im dritten Jahr höchstens 6 vH eines Drittels des für die vorangegangene dreijährige Periode festgesetzten Globalbudgets.
+(4) Zur Sicherstellung der Umsetzung der Maßnahmen zur sozialen Dimension in der Lehre sowie zur Einbeziehung von unterrepräsentierten Gruppen in die Hochschulbildung gemäß § 13 Abs. 2 Z 1 lit. g kann die Bundesministerin oder der Bundesminister bis zu 0,5 vH des Globalbudgets einbehalten. Der einbehaltene Betrag wird bei Nachweis der Umsetzung der in der Leistungsvereinbarung vereinbarten Maßnahmen ausbezahlt.
+
+## § 12b
+<!-- {"label":"§ 12b","id":"NOR40200470","since":"2018-02-01","amended_by":"BGBl. I Nr. 8/2018"} -->
+
+**Gesamtösterreichischer Universitätsentwicklungsplan**
+§ 12b. (1) Die Entwicklungsplanung für das öffentliche Universitätswesen ist eine Aufgabe, die von der Bundesministerin oder dem Bundesminister und von den Universitäten in der Gesamtverantwortung des Bundes gemeinsam wahrgenommen wird. Hierbei dient der gesamtösterreichische Universitätsentwicklungsplan als Planungsinstrument für die Entwicklung eines überregional abgestimmten und regional ausgewogenen Leistungsangebots, einer für das österreichische Wissenschaftssystem adäquaten und ausgewogenen Fächervielfalt, der Lenkung von Studienangebot bzw. Studiennachfrage, der Auslastung der Kapazitäten sowie der Forschung. Dabei werden auf allen Stufen des Entwicklungsprozesses die Belange der Universitäten, insbesondere die universitätseigenen Entwicklungspläne, berücksichtigt („Gegenstromprinzip“).
+(2) Die Entwicklungspläne der Universitäten gemäß § 13b haben sich inhaltlich an den Zielsetzungen des gesamtösterreichischen Universitätsentwicklungsplans zu orientieren.
+(3) Der gesamtösterreichische Universitätsentwicklungsplan wird nach vorheriger Anhörung des Wissenschaftsrats bis spätestens Ende des ersten Jahres jeder Leistungsvereinbarungsperiode für die zwei kommenden Leistungsvereinbarungsperioden erstellt und bis spätestens 31. Oktober des zweiten Jahres jeder Leistungsvereinbarungsperiode, insbesondere hinsichtlich der Statistiken zu Entwicklungen und Prognosen in der Lehre, Forschung bzw. Entwicklung und Erschließung der Künste sowie zum Universitätspersonal, aktualisiert.
+
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40196440","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 13","id":"NOR40200464","since":"2018-02-01","amended_by":"BGBl. I Nr. 8/2018"} -->
 
 **Leistungsvereinbarung**
 § 13. (1) Die Leistungsvereinbarung ist ein öffentlich-rechtlicher Vertrag. Sie ist zwischen den einzelnen Universitäten und dem Bund im Rahmen der Gesetze für jeweils drei Jahre abzuschließen.
@@ -174,35 +219,30 @@ language_status: "official"
   - a) strategische Ziele, Profilbildung, Universitäts- und Personalentwicklung:
 Die langfristigen und die innerhalb der Leistungsvereinbarungsperiode zu erreichenden Ziele sind festzulegen. Die Universität hat ihre besonderen Schwerpunkte und Stärken und den daraus abgeleiteten und zur Zielerreichung vorgesehenen Ressourceneinsatz bekannt zu geben. Es ist anzugeben, welche Fördermaßnahmen und Anreize zur Erreichung der Ziele in der Personalentwicklung erforderlich sind und welche Beiträge die Angehörigen der Universität leisten sollen. Im Rahmen der Personalentwicklung sind jedenfalls Maßnahmen zur Verbesserung der Vereinbarkeit von Kinderbetreuung und wissenschaftlicher Karriere zu berücksichtigen.
   - b) Forschung sowie Entwicklung und Erschließung der Künste:
-Die Universität hat insbesondere die geplanten und die weiterzuführenden Forschungsprojekte und Forschungsprogramme sowie die Vorhaben zur Entwicklung und Erschließung der Künste bekannt zu geben.
+Die Universität hat insbesondere die geplanten und die weiterzuführenden Forschungsprojekte und Forschungsprogramme sowie die Vorhaben zur Entwicklung und Erschließung der Künste bekannt zu geben. Weiters ist die mindestens zu erbringende Forschungsbasis-leistung/Basisleistung in der Entwicklung und Erschließung der Künste in den einzelnen Fächergruppen anhand der Anzahl von Vollzeitäquivalenten des Personals in ausgewählten Verwendungen nach Fächergruppen pro Kalenderjahr festzulegen.
   - c) Studien und Weiterbildung:
-Die Angaben zum Studienbetrieb und zu den Weiterbildungsaktivitäten sind durch entsprechende Statistiken über die quantitative Entwicklung in diesen Bereichen und mittels der Ergebnisse der Auswertung der Lehrveranstaltungsbeurteilungen nach Studien zu belegen. Auf dieser Basis sind die Vorhaben im Studien- und Weiterbildungsbereich sowie bei der Heranbildung von besonders qualifizierten Doktoranden und Postgraduierten zu bezeichnen und allfällige Änderungen der Lehr- und Lernorganisation zu definieren, mit denen den anzustrebenden Qualifikationsprofilen der Studierenden und der Forscherinnen und Forscher entsprochen werden soll.
+Die Angaben zum Studienbetrieb und zu den Weiterbildungsaktivitäten sind durch entsprechende Statistiken über die quantitative Entwicklung in diesen Bereichen und mittels der Ergebnisse der Auswertung der Lehrveranstaltungsbeurteilungen nach Studien zu belegen. Auf dieser Basis sind die Vorhaben im Studien- und Weiterbildungsbereich zu bezeichnen und allfällige Änderungen der Lehr- und Lernorganisation zu definieren, mit denen den anzustrebenden Qualifikationsprofilen der Studierenden und der Forscherinnen und Forscher entsprochen werden soll. Weiters ist die Anzahl der in den einzelnen Fächergruppen mindestens anzubietenden Studienplätze für ordentliche Bachelor-, Master- und Diplomstudien pro Studienjahr sowie die Anzahl der Studienplätze für Studienanfängerinnen und -anfänger für Bachelor- und Diplomstudien gemäß § 71b pro Studienjahr festzulegen.
   - d) Maßnahmen zur Verringerung der Zahl der Studienabbrecherinnen und Studienabbrecher:
 Die Universität hat Erhebungen über die Ursachen von Studienabbrüchen vorzunehmen und Aktivitäten zur Verbesserung der Abschlussquoten bekanntzugeben. Weiters hat die Universität Maßnahmen zum Ausbau der Studierendenberatung, zum Coaching und Mentoring in der Studieneingangs- und Orientierungsphase sowie zum Ausbau der Betreuungsangebote für Studierende mit Kindern zu entwickeln.
-- e) Verbesserung der Betreuungsrelationen:
+  - e) Verbesserung der Betreuungsrelationen:
 Es ist insbesondere unter Berücksichtigung der Bedürfnisse des jeweiligen wissenschaftlichen oder künstlerischen Faches eine Verbesserung der Betreuungsrelation mit dem Ziel anzustreben, internationale Standards in der Betreuung von Studierenden zu erreichen.
   - f) Angebote für berufstätige Studierende:
 Dazu zählt jedenfalls die Schaffung von berufsbegleitend organisierten Studienangeboten sowie von Teilzeitstudienangeboten auch unter Berücksichtigung von blended learning.
   - g) gesellschaftliche Zielsetzungen:
-Die Universität hat ihren Beitrag zur Entwicklung der Gesellschaft zu formulieren. Dazu zählen jedenfalls Maßnahmen zur besseren sozialen Durchlässigkeit, zur Erhöhung des Frauenanteils in leitenden Funktionen der Universität sowie zur gezielten Förderung von Nachwuchsforscherinnen, der Ausbau von gesellschaftlich relevanten Kunst-, Kultur- und Forschungsbereichen sowie der Wissens- und Technologietransfer.
+Die Universität hat ihren Beitrag zur Entwicklung der Gesellschaft zu formulieren. Dazu zählen jedenfalls Maßnahmen zur besseren sozialen Durchlässigkeit, zur Erhöhung des Frauenanteils in leitenden Funktionen der Universität sowie zur gezielten Förderung von Nachwuchsforscherinnen, der Ausbau von gesellschaftlich relevanten Kunst-, Kultur- und Forschungsbereichen sowie der Wissens- und Technologietransfer. Weiters hat die Universität Maßnahmen zur sozialen Dimension in der Lehre sowie zur Einbeziehung von unterrepräsentierten Gruppen in die Hochschulbildung zu entwickeln.
   - h) Erhöhung der Internationalität und Mobilität:
 Aktivitäten und Vorhaben in diesem Bereich beziehen sich insbesondere auf mehrjährige internationale Kooperationen mit Universitäten, mit anderen Forschungseinrichtungen und Institutionen aus dem Kunst- und Kulturbereich, auf gemeinsame Studien- und Austauschprogramme für Studierende, für das wissenschaftliche und künstlerische Personal sowie auf die Erhöhung des Anteils der ausländischen Studierenden und Postgraduierten.
   - i) interuniversitäre Kooperationen und Kooperationen mit anderen postsekundären Bildungseinrichtungen: Dabei hat die Universität insbesondere ihre Aktivitäten zur gemeinsamen Nutzung von Organisationseinheiten und Leistungsangeboten mit anderen postsekundären Bildungseinrichtungen zu bestimmen. Es sind Informationen über die Bereiche, das Ausmaß und die Auswirkungen der Kooperationen zu liefern.
   - j) Festlegung von Indikatoren:
 Es sind Indikatoren festzulegen, anhand derer die Erreichung von bestimmten Leistungsvereinbarungszielen gemessen werden kann; die betreffenden Indikatoren sind in die Wissensbilanz der Universität aufzunehmen.
   - k) in Bezug auf Studien für das Lehramt an Schulen bzw. Berufstätigkeiten an elementarpädagogischen Bildungseinrichtungen: Grundlage der Leistungsvereinbarung ist bei neu eingerichteten Studien eine positive Stellungnahme des Qualitätssicherungsrates für Pädagoginnen- und Pädagogenbildung.
-- 2. die Leistungsverpflichtung des Bundes: Zuteilung des Grundbudgets, unter Berücksichtigung der Kriterien für das Grundbudget;
+- 2. die Leistungsverpflichtung des Bundes: Zuteilung des Globalbudgets aufgegliedert in die Teilbeträge gemäß § 12a Abs. 2 Z 1 bis 3 mit Ausnahme jener Beträge, die aufgrund der wettbewerbsorientierten Indikatoren vergeben werden. Letztere werden für die jeweilige Leistungsvereinbarungsperiode vorabgeschätzt, die Zuteilung der endgültigen Beträge erfolgt jährlich im Nachhinein;
 - 3. Inhalt, Ausmaß und Umfang der Ziele sowie Zeitpunkt der Zielerreichung;
 - 4. Aufteilung der Zuweisung des Grundbudgets auf das Budgetjahr;
 - 5. Maßnahmen im Falle der Nichterfüllung der Leistungsvereinbarung;
 - 6. Berichtswesen und Rechenschaftslegung.
-(3) Die Leistungsvereinbarung kann bei gravierenden Veränderungen der ihr zugrunde liegenden Rahmenbedingungen einvernehmlich abgeändert werden. Kommt es zu keiner einvernehmlichen Abänderung kann die Schlichtungskommission (§ 13a) angerufen werden. Liegt eine gravierende Veränderung der zugrunde liegenden Rahmenbedingungen vor, hat die Schlichtungskommission unter sinngemäßer Anwendung des Abs. 8 eine abgeänderte Leistungsvereinbarung zu erlassen.
-(4) Das Grundbudget wird als Grundfinanzierung auf Grund der Leistungsvereinbarung festgelegt. Folgende Kategorien bilden die Basis für die Verhandlung und sind für die Bemessung des Grundbudgets maßgebend:
-- a) Bedarf,
-- b) Nachfrage,
-- c) Leistung,
-- d) gesellschaftliche Zielsetzungen.
-Die vier Kriterien sind unter Bedachtnahme auf die §§ 2 und 3 in der Leistungsvereinbarung zu konkretisieren.
+(3) Die Leistungsvereinbarung kann bei gravierenden Veränderungen der ihr zugrunde liegenden Rahmenbedingungen sowie für besondere Finanzierungserfordernisse, zB für bestimmte Vorhaben zur Schaffung oder Unterstützung eines nationalen Hochschulraumes, einvernehmlich abgeändert werden. Kommt es zu keiner einvernehmlichen Abänderung, kann die Schlichtungskommission (§ 13a) angerufen werden. Liegt eine gravierende Veränderung der zugrunde liegenden Rahmenbedingungen vor, hat die Schlichtungskommission unter sinngemäßer Anwendung des Abs. 8 eine abgeänderte Leistungsvereinbarung zu erlassen.
+(Anm.: Abs. 4 aufgehoben BGBl. I Nr. 8/2018)
 (Anm.: Abs. 5 aufgehoben BGBl. I Nr. 81/2009)
 (6) Das Rektorat hat dem Universitätsrat bis 30. April jeden Jahres eine Wissensbilanz über das abgelaufene Kalenderjahr vorzulegen. Der Universitätsrat hat die Wissensbilanz innerhalb von vier Wochen zu genehmigen und an die Bundesministerin oder den Bundesminister weiterzuleiten. Erfolgt bis zu diesem Zeitpunkt keine Genehmigung, ist die Wissensbilanz mit einer entsprechenden Stellungnahme dennoch weiterzuleiten. In der Wissensbilanz sind zumindest gesondert darzustellen:
 - 1. der Wirkungsbereich, gesellschaftliche Zielsetzungen sowie selbst definierte Ziele und Strategien;
@@ -316,7 +356,7 @@ durchzuführen.
 (3) Wahlen sind geheim durchzuführen, das Wahlrecht ist persönlich und unmittelbar auszuüben.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40168170","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
+<!-- {"label":"§ 20","id":"NOR40200465","since":"2018-02-01","amended_by":"BGBl. I Nr. 8/2018"} -->
 
 **Leitung und innere Organisation**
 § 20. (1) Die obersten Organe der Universität sind der Universitätsrat, das Rektorat, die Rektorin
@@ -341,8 +381,7 @@ oder der Rektor und der Senat.
 - 12. Verleihung von Lehrbefugnissen;
 - 13. Berechtigungen und erteilte Bevollmächtigungen;
 - 14. Verwendung der Studienbeiträge;
-- 15. Gestaltungsvereinbarung unverzüglich nach deren Abschluss;
-- 16. Vergütung für die Mitglieder des Universitätsrats.
+- 15. Vergütung für die Mitglieder des Universitätsrats.
 (7) Personen ohne österreichische Staatsbürgerschaft können – unbeschadet anderer in diesem Bundesgesetz geregelter Voraussetzungen – Organfunktionen im Rahmen von monokratischen und kollegialen Universitätsorganen übernehmen.
 
 ## § 20a
@@ -362,11 +401,11 @@ oder der Rektor und der Senat.
 (2) Der Frauenförderungsplan und der Gleichstellungsplan dienen der Umsetzung der verfassungsrechtlichen Vorgaben zur tatsächlichen Gleichstellung gemäß Art. 7 Abs. 2 und 3 B-VG sowie des Bundesgesetzes über die Gleichbehandlung im Bereich des Bundes (B-GlBG), im Hinblick auf die Universitäten und die Bestimmungen dieses Bundesgesetzes zur Gleichstellung und Gleichbehandlung von Frauen und Männern. Zusätzlich zum Frauenförderungsplan gemäß § 11a B-GlBG sind in einem eigenen Gleichstellungsplan insbesondere die Bereiche Vereinbarkeit (§ 2 Z 13) sowie Antidiskriminierung (2. Hauptstück des I. Teils B-GlBG) zu regeln.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40175796","since":"2016-01-01","amended_by":"BGBl. I Nr. 131/2015"} -->
+<!-- {"label":"§ 21","id":"NOR40200466","since":"2018-02-01","amended_by":"BGBl. I Nr. 8/2018"} -->
 
 **Universitätsrat**
 § 21. (1) Der Universitätsrat hat in seiner Funktion als begleitend und vorausschauend tätiges Aufsichtsorgan folgende Aufgaben:
-- 1. Genehmigung des Entwicklungsplans, des Organisationsplans, des Entwurfs der Leistungsvereinbarung und der Gestaltungsvereinbarung sowie der Geschäftsordnung des Rektorats;
+- 1. Genehmigung des Entwicklungsplans, des Organisationsplans, des Entwurfs der Leistungsvereinbarung sowie der Geschäftsordnung des Rektorats;
 - 2. Ausschreibung der Funktion der Rektorin oder des Rektors spätestens acht Monate vor dem voraussichtlichen Freiwerden dieser Funktion bzw. innerhalb von drei Monaten ab dem Zeitpunkt der Abberufung oder des Rücktritts;
 - 3. Erlassung der Bestimmungen für die Wahl der Rektorin oder des Rektors nach Einholung einer Stellungnahme des Senates, die dieser innerhalb von vier Wochen nach Vorlage abzugeben hat;
 - 4. Wahl der Rektorin oder des Rektors aus dem Dreiervorschlag des Senats innerhalb von vier Wochen ab Vorlage des Vorschlags;
@@ -410,14 +449,14 @@ Der Senat und die Bundesregierung haben gleich viele Mitglieder zu bestellen, di
 (16) Das Rektorat hat dem Universitätsrat die für die Erfüllung seiner Aufgaben entsprechenden Personal- und Sachressourcen sowie die erforderlichen Räume zur Verfügung zu stellen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40196442","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 22","id":"NOR40200467","since":"2018-02-01","amended_by":"BGBl. I Nr. 8/2018"} -->
 
 **Rektorat**
 § 22. (1) Das Rektorat leitet die Universität und vertritt diese nach außen. Es hat alle Aufgaben wahrzunehmen, die durch dieses Bundesgesetz nicht einem anderen Organ zugewiesen sind. Zu seinen Aufgaben zählen insbesondere:
 - 1. Erstellung eines Entwurfs der Satzung sowie von Entwürfen von Satzungsänderungen zur Vorlage an den Senat;
 - 2. Erstellung eines Entwicklungsplans der Universität zur Vorlage an den Senat und an den Universitätsrat;
 - 3. Erstellung eines Organisationsplans der Universität zur Vorlage an den Senat und an den Universitätsrat;
-- 4. Erstellung eines Entwurfs der Leistungsvereinbarung und der Gestaltungsvereinbarung zur Vorlage an den Universitätsrat;
+- 4. Erstellung eines Entwurfs der Leistungsvereinbarung zur Vorlage an den Universitätsrat;
 - 5. Bestellung und Abberufung der Leiterinnen und Leiter von Organisationseinheiten;
 - 6. Abschluss von Zielvereinbarungen mit den Leiterinnen und Leitern der Organisationseinheiten;
 - 7. Zuordnung der Universitätsangehörigen (§ 94 Abs. 1 Z 2 bis 6) zu den einzelnen Organisationseinheiten;
@@ -442,16 +481,16 @@ Der Senat und die Bundesregierung haben gleich viele Mitglieder zu bestellen, di
 (7) Die Mitglieder des Rektorats sind in dieser Funktion an keine Weisungen oder Aufträge gebunden (Art. 81c Abs. 1 B-VG); die Vizerektorinnen und Vizerektoren sind in dieser Funktion auch an keine Weisungen oder Aufträge der Rektorin oder des Rektors gebunden. Die Mitglieder des Rektorats sind bei ihrer Tätigkeit zu entsprechender Sorgfalt verpflichtet.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40109710","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 23","id":"NOR40200468","since":"2018-02-01","amended_by":"BGBl. I Nr. 8/2018"} -->
 
 **Rektorin oder Rektor**
 § 23. (1) Die Rektorin oder der Rektor hat folgende Aufgaben:
 - 1. Vorsitzende oder Vorsitzender sowie Sprecherin oder Sprecher des Rektorats;
 - 2. Erstellung eines Vorschlags für die Wahl der Vizerektorinnen und Vizerektoren;
 - 3. Leitung des Amts der Universität;
-- 4. Verhandlung und Abschluss der Leistungsvereinbarungen und der Gestaltungsvereinbarungen mit der Bundesministerin oder dem Bundesminister und unverzügliche Information über das Ergebnis an den Universitätsrat;
+- 4. Verhandlung und Abschluss der Leistungsvereinbarungen mit der Bundesministerin oder dem Bundesminister und unverzügliche Information über das Ergebnis an den Universitätsrat;
 - 5. Ausübung der Funktion der oder des obersten Vorgesetzten des gesamten Universitätspersonals;
-- 6. (Anm.: aufgehoben durch BGBl. I Nr. 81/2009)
+(Anm.: Z 6 aufgehoben durch BGBl. I Nr. 81/2009)
 - 7. Auswahlentscheidung aus Besetzungsvorschlägen der Berufungskommissionen für Universitätsprofessorinnen und Universitätsprofessoren;
 - 8. Führung von Berufungsverhandlungen;
 - 9. Abschluss von Arbeits- und Werkverträgen;
@@ -852,7 +891,7 @@ erhebt.
 § 50. Die Universität sowie Gesellschaften, deren Geschäftsanteile die Universität mittelbar oder unmittelbar zu mehr als 50 vH hält, sind berechtigt, sich von der Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945, gegen Entgelt rechtlich beraten und vertreten zu lassen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40196447","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 51","id":"NOR40200472","since":"2018-02-01","amended_by":"BGBl. I Nr. 8/2018"} -->
 
 **II. Teil**
 **Studienrecht**
@@ -884,6 +923,10 @@ erhebt.
 - 14a. Studienwerberinnen und -werber sind jene Personen, die an der betreffenden Universität die Zulassung zu einem bestimmten Studium beantragen.
 - 14b. Studienanfängerinnen und -anfänger sind jene Studienwerberinnen und -werber, die nach allfälliger Absolvierung eines Aufnahme- oder Auswahlverfahrens tatsächlich zum Studium zugelassen werden.
 - 14c. Studierende sind die nach den Bestimmungen dieses Bundesgesetzes durch das Rektorat zum Studium an der Universität zugelassenen Personen.
+- 14d. Studienplätze für Studienanfängerinnen und -anfänger sind jene Studienplätze, welche von den Universitäten österreichweit bzw. von einer Universität für Studienanfängerinnen und -anfänger pro Studienjahr und Studienfeld bzw. pro Studienjahr und Studium zur Verfügung gestellt werden.
+- 14e. Nicht-traditionelle Studienwerberinnen und -werber umfassen: Studienwerberinnen und -werber mit Behinderung, berufstätige Personen, Personen mit Betreuungsverpflichtungen, Personen mit verzögertem Studienbeginn, Personen mit alternativem Universitätszugang sowie Personen im Ruhestand oder in Pension.
+- 14f. Betreuungsrichtwert ist ein aus Verhältniszahlen von Studierenden zu Lehrpersonal abgeleiteter Maßstab für die zumutbare Inanspruchnahme des wissenschaftlichen und künstlerischen Personals durch Lehre. Die Festlegung des Betreuungsrichtwerts erfolgt in der Verordnung gemäß § 71d Abs. 1.
+- 14g. Studienfeld entspricht grundsätzlich dem Kriterium „detailed field“ der ISCED Fields of Education and Training 2013 der UNESCO. Studienfelder im Sinne der kapazitätsorientierten, studierendenbezogenen Universitätsfinanzierung sind fachliche Zuordnungen der Studien nach der ISCED Fields of Education and Training 1999.
 - 15. Ordentliche Studierende sind die Studierenden, die zu den ordentlichen Studien zugelassen sind.
 - 16. Allgemeine Universitätsreife ist jener Ausbildungsstand, der einer Person die Fähigkeit und das Recht vermittelt, bei Erfüllung allfälliger ergänzender studienspezifischer Erfordernisse zu einem ordentlichen Studium an einer Universität zugelassen zu werden.
 - 17. Besondere Universitätsreife ist die Erfüllung ergänzender studienspezifischer Voraussetzungen für die Zulassung zu einem bestimmten ordentlichen Studium.
@@ -1101,7 +1144,7 @@ Es ist zulässig, die Orientierungsveranstaltungen oder die Orientierungsinforma
 (6) Universitäten gemäß § 6 Abs. 1 Z 1 bis 15 haben ausländischen Studienwerberinnen und Studienwerbern, die zur sichtvermerksfreien Einreise berechtigt sind oder über einen gültigen Aufenthaltstitel verfügen, den Zulassungsbescheid direkt zuzustellen. Langen an österreichischen Berufsvertretungsbehörden Anträge anderer ausländischer Studienwerberinnen und Studienwerber auf Zulassung zum Studium zur Weiterleitung an die zuständige Universität ein, können die Berufsvertretungsbehörden auf die Vollständigkeit und Schlüssigkeit des Antrags sowie darauf hinwirken, dass die Zulassung zum Studium und der Erstaufenthaltstitel zeitgleich zugestellt werden können. Hierbei ist der Studienwerberin oder dem Studienwerber Gelegenheit zu geben, auf ihre oder seine Kosten Ergänzungen und Klarstellungen vorzunehmen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40196457","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 61","id":"NOR40200473","since":"2018-02-01","amended_by":"BGBl. I Nr. 8/2018"} -->
 
 **Zulassungsfristen**
 § 61. (1) Das Rektorat hat nach Anhörung des Senates für jedes Semester die allgemeine Zulassungsfrist festzulegen. Dies ist der Zeitraum, in dem die in Abs. 3 bezeichneten Personen ihre Anträge auf Zulassung einzubringen und Studierende weiters den Studienbeitrag zu entrichten haben. Die allgemeine Zulassungsfrist hat für das Wintersemester mindestens acht Wochen zu betragen und endet am 5. September, für das Sommersemester mindestens vier Wochen zu betragen und endet am 5. Februar. Die Zulassung zu Doktoratsstudien kann auch außerhalb der allgemeinen Zulassungsfrist und der Nachfrist erfolgen. Für Zulassungen zu Studien, für die besondere Zulassungs- oder Aufnahmeverfahren vorgesehen sind, können abweichende allgemeine Zulassungsfristen festgelegt werden. In der Satzung können abweichende Regelungen festgelegt werden, die die Zulassung zu Masterstudien auch außerhalb der allgemeinen Zulassungsfrist und der Nachfrist vorsehen, wenn die Zulassung aufgrund eines Bachelorstudiums erfolgt, das an der jeweiligen Universität oder bei gemeinsam eingerichteten Studien an einer der beteiligten Bildungseinrichtungen abgeschlossen wurde.
@@ -1119,7 +1162,8 @@ Weitere Gründe können in der Satzung festgelegt werden.
 - 3. andere ausländische Staatsangehörige und Staatenlose, die eine auf höchstens zwei Semester befristete Zulassung zum Studium in Österreich entweder auf Grund transnationaler EU-, staatlicher oder universitärer Mobilitätsprogramme, einschließlich gemeinsamer Studienprogramme, oder nach Absolvierung ausländischer Studien in einem der ersten Diplomprüfung des gewählten Diplomstudiums oder einem Bachelorstudium entsprechenden Umfang anstreben;
 - 4. Personengruppen aufgrund der Personengruppenverordnung;
 - 5. alle Studienwerberinnen und Studienwerber an den Universitäten gemäß § 6 Abs. 1 Z 16 bis 21.
-(4) Das Rektorat ist unter Berücksichtigung der Dauer und des Durchführungszeitraumes berechtigt, für die Zulassung zu Universitätslehrgängen und für die Zulassung zu ordentlichen Studien im Rahmen transnationaler EU-, staatlicher oder universitärer Mobilitätsprogramme, einschließlich gemeinsamer Studienprogramme, eine abweichende Regelung für die allgemeine Zulassungsfrist zu treffen.
+(4) Für alle anderen ausländischen Staatsangehörigen und Staatenlosen kann die Universität im Rahmen der Satzung eine abweichende besondere Zulassungsfrist festsetzen.
+(5) Das Rektorat ist unter Berücksichtigung der Dauer und des Durchführungszeitraumes berechtigt, für die Zulassung zu Universitätslehrgängen und für die Zulassung zu ordentlichen Studien im Rahmen transnationaler EU-, staatlicher oder universitärer Mobilitätsprogramme, einschließlich gemeinsamer Studienprogramme, eine abweichende Regelung für die allgemeine Zulassungsfrist zu treffen.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40196458","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
@@ -1132,15 +1176,16 @@ Weitere Gründe können in der Satzung festgelegt werden.
 (5) Die Meldung der Fortsetzung des Studiums ist im Studierendenausweis (§ 60 Abs. 4) zu vermerken.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40196459","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 63","id":"NOR40200474","since":"2018-02-01","amended_by":"BGBl. I Nr. 8/2018"} -->
 
 **Zulassung zu ordentlichen Studien**
 § 63. (1) Die Zulassung zu einem ordentlichen Studium setzt voraus:
 - 1. die allgemeine Universitätsreife,
 - 2. die besondere Universitätsreife für das gewählte Studium,
 - 3. die Kenntnis der deutschen Sprache sofern und soweit diese für einen erfolgreichen Studienfortgang erforderlich ist,
-- 4. die künstlerische Eignung für die Studien an den Universitäten gemäß § 6 Abs. 1 Z 16 bis 21 und
-- 5. die sportliche Eignung für sportwissenschaftliche Studien.
+- 4. die künstlerische Eignung für die Studien an den Universitäten gemäß § 6 Abs. 1 Z 16 bis 21,
+- 5. die sportliche Eignung für sportwissenschaftliche Studien und
+- 6. für die Zulassung zu einem Bachelor- oder Diplomstudium, nach Maßgabe des Vorliegens einer Verordnung des Rektorats für einzelne oder sämtliche Bachelor- oder Diplomstudien, zu deren Zulassung keine besonderen Zugangsregelungen bestehen, den Nachweis, dass die Studienwerberin oder der Studienwerber ein Verfahren zur Eignungsüberprüfung durchlaufen hat. Im Rahmen dieses Verfahrens sind Maßnahmen im Sinne des § 13 Abs. 2 Z 1 lit. g zu treffen, um die Zulassung zum Studium von nicht-traditionellen Studienwerberinnen und -werbern sowie Studienwerberinnen und -werbern aus beim Zugang zur Hochschulbildung unterrepräsentierten Gruppen besonders zu fördern. Vor der Erlassung der Verordnung ist dem Senat die Möglichkeit zur Stellungnahme innerhalb von sechs Wochen zu geben.
 (1a) Die Zulassung zu einem Lehramtsstudium oder einem Studium für Berufstätigkeiten an elementarpädagogischen Bildungseinrichtungen setzt abweichend von Abs. 1 voraus:
 - 1. die allgemeine Universitätsreife,
 - 2. die besondere Universitätsreife für das gewählte Studium,
@@ -1748,6 +1793,13 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 § 27 Abs. 5 des gemäß § 108 Abs. 3 abgeschlossenen Kollektivvertrages in der am 1. Oktober 2015 geltenden Fassung entsprechend der getroffenen Vereinbarung erreicht haben (Assoziierte Professorinnen und Professoren), gehören dem wissenschaftlichen und künstlerischen Universitätspersonal gemäß § 94 Abs. 2 Z 1 an.
 (7) Die gemäß Abs. 4 und 5 durchgeführten Verfahren sind im Abstand von fünf Jahren einer Evaluierung zu unterziehen. Diese Evaluierung ist durch die Bundesministerin oder den Bundesminister zu veranlassen.
 
+## § 99a
+<!-- {"label":"§ 99a","id":"NOR40200481","since":"2018-02-01","amended_by":"BGBl. I Nr. 8/2018"} -->
+
+§ 99a. (1) Im Entwicklungsplan kann eine Anzahl von höchstens 5 vH der Stellen für Universitätsprofessorinnen und Universitätsprofessoren gemäß § 98 ohne fachliche Widmung festgelegt werden, die im internationalen Wettbewerb um die besten Wissenschaftlerinnen und Wissenschaftler zwecks proaktiver Gewinnung wissenschaftlich herausragender Persönlichkeiten besetzt werden können.
+(2) § 98 Abs. 1 bis 8 ist nicht anzuwenden. Die Rektorin oder der Rektor hat mit der Kandidatin oder dem Kandidaten für die zu besetzende Stelle nach Anhörung der Universitätsprofessorinnen und Universitätsprofessoren des fachlichen Bereichs, dem die Stelle zugeordnet wird, Berufungsverhandlungen zu führen und einen zunächst auf höchstens sechs Jahre befristeten Arbeitsvertrag abzuschließen. Nähere Bestimmungen über die Besetzungen gemäß Abs. 1 und die Voraussetzungen für die Anhörung der Universitätsprofessorinnen und Universitätsprofessoren sind in der Satzung festzulegen.
+(3) Eine unbefristete Verlängerung der Bestellung durch die Rektorin oder den Rektor ist nur nach Durchführung einer Qualifikationsprüfung zulässig. Inhalt der Qualifikationsprüfung ist die Qualität der wissenschaftlichen Leistungen sowie der Leistungen in der Lehre der letzten fünf Jahre. Die Durchführung der Qualifikationsprüfung hat internationalen Standards zu entsprechen, wobei die näheren Bestimmungen dafür in der Satzung festzulegen sind. Der Antrag auf unbefristete Verlängerung kann nach dem vollendeten fünften Jahr gestellt werden. Im Verlängerungsverfahren kommen die Anhörungsrechte gemäß Abs. 2 zur Anwendung.
+
 ## § 100
 <!-- {"label":"§ 100","id":"NOR40110376","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
 
@@ -1823,7 +1875,7 @@ Die vorgelegten künstlerischen Arbeiten müssen die Fähigkeit zur Vertretung d
 (3) Jede Diensterfindung ist dem Rektorat unverzüglich zur Kenntnis zu bringen. Will die Universität die Diensterfindung zur Gänze oder ein Benützungsrecht daran für sich in Anspruch nehmen, hat das Rektorat dies der Erfinderin oder dem Erfinder innerhalb von drei Monaten mitzuteilen. Andernfalls steht dieses Recht der Erfinderin oder dem Erfinder zu.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40110378","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
+<!-- {"label":"§ 107","id":"NOR40200480","since":"2018-02-01","amended_by":"BGBl. I Nr. 8/2018"} -->
 
 **IV. Teil**
 **Personalrecht**
@@ -1831,7 +1883,8 @@ Die vorgelegten künstlerischen Arbeiten müssen die Fähigkeit zur Vertretung d
 § 107. (1) Alle zur Besetzung offen stehenden Stellen sind vom Rektorat öffentlich auszuschreiben. Stellen für das wissenschaftliche und künstlerische Personal gemäß § 94 Abs. 1 Z 4 sind international, zumindest EU-weit auszuschreiben. Die Ausschreibungsfrist hat zumindest drei Wochen zu betragen.
 (2) In folgenden Fällen kann von einer Ausschreibung abgesehen werden:
 - 1. bei der Besetzung von Stellen, die ausschließlich für Aufgaben in der Lehre und mit geringem Stundenausmaß (Lehrauftrag) vorgesehen sind, und
-- 2. bei Stellen für zeitlich befristete Drittmittelprojekte, denen ein qualifiziertes Auswahlverfahren vorausgegangen ist, wenn die Bestimmungen des Geldgebers dem nicht entgegenstehen.
+- 2. bei Stellen für zeitlich befristete Drittmittelprojekte, denen ein qualifiziertes Auswahlverfahren vorausgegangen ist, wenn die Bestimmungen des Geldgebers dem nicht entgegenstehen;
+- 3. bei Stellen, die gemäß § 99a besetzt werden.
 (3) Arbeitsverträge sind von der Rektorin oder vom Rektor auf Vorschlag oder nach Anhörung der Leiterin oder des Leiters der Organisationseinheit und der oder des unmittelbaren Vorgesetzten, der oder dem die zu besetzende Stelle zugeordnet ist, abzuschließen.
 (4) Arbeitsverträge für Mitarbeiterinnen und Mitarbeiter an Vorhaben gemäß § 27 Abs. 1 Z 3 sowie für Mitarbeiterinnen und Mitarbeiter, die aus zweckgebundenen Mitteln der Forschungsförderung finanziert werden, sind von der Rektorin oder vom Rektor auf Vorschlag der oder des unmittelbaren Vorgesetzten, der oder dem die zu besetzende Stelle zugeordnet ist, abzuschließen.
 (5) Arbeitsverträge von Universitätsprofessorinnen und Universitätsprofessoren sind von der Rektorin oder vom Rektor nach Durchführung des Berufungsverfahrens gemäß §§ 98 oder 99 abzuschließen.
@@ -2349,7 +2402,7 @@ oder dem Bundesminister nicht rechtzeitig vor, beträgt das Budget für das betr
 § 140h. Zivilrechtliche Vertragsverhältnisse zwischen der rechtsnachfolgenden Universität und den beteiligten Universitäten erlöschen mit dem Wirksamwerden der Vereinigung (§ 1445 Abs. 1 ABGB).
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40138084","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 141","id":"NOR40201585","since":"2018-02-01","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **6. Abschnitt**
 **Budget**
@@ -2377,34 +2430,18 @@ oder dem Bundesminister nicht rechtzeitig vor, beträgt das Budget für das betr
 (10) Ab Beginn des Jahres 2014 hat die Bundesministerin oder der Bundesminister den als Ersatz für den Entfall der Studienbeiträge jährlich zur Verfügung stehenden Betrag einvernehmlich mit der Bundesministerin oder dem Bundesminister für Finanzen bis spätestens Ende des zweiten Jahres jeder Leistungsvereinbarungsperiode gemäß § 13 festzusetzen. Die Festsetzung dieses Betrages erfolgt unter Berücksichtigung der in der jeweils vorangegangenen Leistungsvereinbarungsperiode eingetretenen Veränderung der Studierendenzahlen. Die Aufteilung dieses Betrages erfolgt unter sinngemäßer Anwendung des Abs. 8. Für das zweite und dritte Jahr der Leistungsvereinbarungsperiode 2013 bis 2015 erfolgt die Festlegung bis zum 31. Dezember 2011.
 (11) Für die Leistungsvereinbarungsperiode 2013 bis 2015 gilt § 12 Abs. 7 letzter Satz mit der Maßgabe, dass anstelle des Grundbudgets das bisherige Grund- und formelgebundene Budget für die Leistungsvereinbarungsperiode 2010 bis 2012 heranzuziehen ist.
 
-## § 141a
-<!-- {"label":"§ 141a","id":"NOR40196511","since":"2017-08-01"} -->
-
-**6a. Abschnitt**
-**Zukünftige kapazitätsorientierte, studierendenbezogene Universitätsfinanzierung**
-**Grundsätze**
-§ 141a. Ab 2019 (erstmals mit Leistungsvereinbarungsperiode 2019 bis 2021) erfolgt die Finanzierung der Universitäten (§ 12) nach kapazitätsorientierten, studierendenbezogenen Kriterien, die folgende Ziele verfolgt:
-- 1. Qualitätsverbesserung in Lehre und Forschung/Entwicklung sowie Erschließung der Künste,
-- 2. Erhöhung der Transparenz durch Teilung des den Universitäten zur Verfügung stehenden Globalbudgets in Beträge jeweils für die Teilbereiche Lehre, Forschung/Entwicklung bzw. Erschließung der Künste und Infrastruktur einschließlich strategischer Entwicklung,
-- 3. Erhöhung der Studienqualität, vor allem durch Verbesserung der Betreuungsrelationen und der Studienbedingungen, insbesondere in stark nachgefragten Studien,
-- 4. Ausbau von Studienplätzen im Einklang mit dem österreichweiten Bedarf, insbesondere in den Fächern der Mathematik, Informatik, Naturwissenschaften und Technik („MINT-Fächer“),
-- 5. Möglichkeit der konkreten Planung der Kapazitäten unter Nutzung der österreichweit zur Verfügung stehenden Kapazitäten durch Lenkungsmaßnahmen, insbesondere durch Information, Anreizsysteme und Maßnahmen zur Erhöhung der Verbindlichkeit der Studienwahl,
-- 6. Verbesserung der sozialen Durchmischung und Verwirklichung der Geschlechtergerechtigkeit,
-- 7. Steigerung der Anzahl der prüfungsaktiven Studien und der Anzahl der abgeschlossenen Studien;
-
 ## § 141b
-<!-- {"label":"§ 141b","id":"NOR40196512","since":"2017-08-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 141b","id":"NOR40201586","since":"2018-02-01","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Leistungsvereinbarungen für den Zeitraum 2019 bis 2021**
 § 141b. Der Gesamtbetrag zur Finanzierung der Universitäten (§ 12 Abs. 2) beträgt für die Leistungsvereinbarungsperiode 2019 bis 2021 11,07 Milliarden €. Die Verteilung auf die einzelnen Universitäten hat gem. § 141c zu erfolgen.
 
 ## § 141c
-<!-- {"label":"§ 141c","id":"NOR40196513","since":"2017-08-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 141c","id":"NOR40200484","since":"2018-02-01","amended_by":"BGBl. I Nr. 8/2018"} -->
 
 **Implementierung der kapazitätsorientierten, studierendenbezogenen Universitätsfinanzierung**
-§ 141c. (1) Die Bundesregierung hat dem Nationalrat bis zum 31. Jänner 2018 eine Regierungsvorlage zur Neuregelung der Finanzierung der Universitäten im Sinne des § 141a zuzuleiten.
-(2) Die Mitteilung des Gesamtbetrages für die Finanzierung der Universitäten für die Leistungsvereinbarungsperiode 2019 bis 2021 nach den Grundsätzen dieses Abschnittes erfolgt durch die Bundesministerin oder den Bundesminister abweichend von § 12 Abs. 2 bis 31. März 2018.
-(3) Den Entwurf der Leistungsvereinbarung für die Periode 2019 bis 2021 hat die Universität abweichend von § 13 Abs. 7 bis 30. Juni 2018 vorzulegen, die Stellungnahme der Bundesministerin oder des Bundesministers dazu hat bis 30. September 2018 zu erfolgen.
+§ 141c. Die Bundesregierung hat dem Nationalrat bis zum 31. Jänner 2018 eine Regierungsvorlage zur Neuregelung der Finanzierung der Universitäten im Sinne des § 141a zuzuleiten.
+(Anm.: Abs. 2 und 3 aufgehoben durch BGBl. I Nr 8/2018)
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40034036","since":"2002-10-01"} -->
