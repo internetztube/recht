@@ -205,6 +205,22 @@ kontrolliert.
 - 3. durch Schwierigkeiten bei der Durchsetzung dieser Rechts- und Verwaltungsvorschriften.
 (5) Die FMA hat dem Antragsteller binnen drei Monaten nach Eingang des Antrages oder, wenn dieser unvollständig ist, binnen drei Monaten nach Übermittlung aller für den Bescheid erforderlichen Angaben entweder die Konzession zu erteilen oder die Ablehnung des Antrages mittels Bescheids schriftlich mitzuteilen. Die FMA kann diesen Zeitraum um bis zu drei zusätzliche Monate verlängern, wenn sie dies aufgrund der besonderen Umstände des Einzelfalls und nach einer entsprechenden Benachrichtigung des AIFM für notwendig erachtet. § 13 Abs. 3 letzter Satz AVG findet keine Anwendung. Für die Zwecke dieses Absatzes gilt ein Antrag als vollständig, wenn der AIFM mindestens die in § 5 Abs. 2 Z 1 bis 4 und § 5 Abs. 3 Z 1 und 2 genannten Angaben vorgelegt hat. AIFM können mit der Verwaltung von AIF mit den gemäß § 5 Abs. 3 Z 1 in dem Antrag beschriebenen Anlagestrategien im Inland beginnen, sobald die Konzession erteilt ist, frühestens jedoch einen Monat nachdem sie etwaige fehlende, in § 5 Abs. 2 Z 5 und § 5 Abs. 3 Z 3 bis 5 genannte Angaben, nachgereicht haben. Die Konzession ist bei sonstiger Nichtigkeit schriftlich zu erteilen. Die Konzession kann insbesondere im Hinblick auf die Anlagestrategien der AIF, welche der AIFM zulässigerweise verwalten darf, mit Bedingungen, Befristungen und Auflagen versehen werden.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR40195151","since":"2018-02-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+
+**Anfangskapital und Eigenmittel**
+§ 7. (1) Ein AIFM, der ein intern verwalteter AIF ist, hat über ein Anfangskapital von mindestens 300 000 Euro zu verfügen.
+(2) Ein AIFM, der zum externen Verwalter von AIF bestellt wird, hat über ein Anfangskapital von mindestens 125 000 Euro zu verfügen.
+(3) Übersteigt der Wert der von dem AIFM verwalteten AIF-Portfolios 250 Mio. Euro, hat der AIFM zusätzliche Eigenmittel einzubringen; diese zusätzlichen Eigenmittel haben 0,02 vH des Betrags zu entsprechen, um den der Wert der Portfolios des AIFM 250 Mio. Euro übersteigt; die erforderliche Gesamtsumme aus Anfangskapital und zusätzlichem Betrag übersteigt jedoch nicht 10 Mio. Euro.
+(4) Für die Zwecke des Abs. 3 gelten die vom AIFM verwalteten AIF, einschließlich AIF, für die der AIFM gemäß § 18 Funktionen an Dritte übertragen hat, jedoch mit Ausnahme von AIF-Portfolios, die der AIFM im Auftrag Dritter verwaltet, als die Portfolios des AIFM.
+(5) Ungeachtet des Abs. 3 haben AIFM stets über Eigenmittel in Höhe von mindestens dem in § 10 Abs. 5 Z 1 WAG 2018 genannten Betrag zu verfügen.
+(6) Um die potenziellen Berufshaftungsrisiken aus den Geschäftstätigkeiten, denen die AIFM nach diesem Bundesgesetz und der Richtlinie 2011/61/EU nachgehen können, abzudecken, haben sowohl intern verwaltete AIF als auch externe AIFM über
+- 1. zusätzliche Eigenmittel, um potenzielle Haftungsrisiken aus beruflicher Fahrlässigkeit angemessen abzudecken, oder
+- 2. eine Berufshaftpflichtversicherung für die sich aus beruflicher Fahrlässigkeit ergebende Haftung, die den abgedeckten Risiken entspricht,
+zu verfügen.
+(7) Eigenmittel, einschließlich der zusätzlichen Eigenmittel gemäß Abs. 6 Z 1, dürfen nur in liquide Vermögenswerte oder Vermögenswerte investiert werden, die kurzfristig unmittelbar in Bargeld umgewandelt werden können und keine spekulativen Positionen enthalten. Ein AIFM, der zugleich auch OGAW-Verwaltungsgesellschaft ist, hat dies nur in Bezug auf die zusätzlichen Eigenmittel gemäß Abs. 6 Z 1 einzuhalten.
+(8) Mit Ausnahme der Abs. 6 und 7 und mit Ausnahme von gemäß Art. 9 der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakten gilt diese Bestimmung nicht für AIFM, die zugleich auch OGAW-Verwaltungsgesellschaften sind.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40153853","since":"2013-07-22"} -->
 
