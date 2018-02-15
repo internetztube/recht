@@ -21,13 +21,13 @@ language_status: "official"
 (3) Die Allgemeine Arbeitnehmerschutzverordnung, BGBl. Nr. 218/1983, zuletzt geändert durch BGBl. II Nr. 77/2007, und die Verordnung biologische Arbeitsstoffe, BGBl. II Nr. 237/1998, werden durch diese Verordnung nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40088552","since":"2007-07-04"} -->
+<!-- {"label":"§ 2","id":"NOR40198607","since":"2018-02-15","amended_by":"BGBl. II Nr. 281/2017"} -->
 
 **Qualitätssystem**
 § 2. (1) Das Qualitätssystem von Betrieben umfasst die Organisationsstruktur, Verantwortlichkeiten, Verfahren, Prozesse und Ressourcen zur Durchführung des Qualitätsmanagements. Qualitätsmanagement bedeutet alle koordinierten Tätigkeiten zur Leitung und Kontrolle des Betriebes in Bezug auf Qualität auf allen Ebenen.
 (2) Qualität ist von allen an den Arbeitsabläufen beteiligten Personen anzustreben, wobei der ärztliche Leiter bzw. die verantwortliche Person und die Geschäftsführung einen systematischen Qualitätsanspruch und die Einführung und Aufrechterhaltung eines Qualitätssystems gewährleisten.
 (3) Das Qualitätssystem hat sicherzustellen, dass alle kritischen Arbeitsabläufe in geeigneten schriftlichen Anweisungen festgelegt und nach den in dieser Verordnung festgelegten Standards und Spezifikationen durchgeführt werden. Der ärztliche Leiter bzw. die verantwortliche Person und die Geschäftsführung haben das System regelmäßig auf Effizienz zu prüfen und gegebenenfalls entsprechende Korrekturmaßnahmen durchzuführen.
-(4) Das Qualitätssystem hat dem Stand der Wissenschaft und Technik zu entsprechen, welcher in dem von der Kommission erlassenen Leitfaden für die Gute Praxis nach Artikel 29 lit. h der Richtlinie 2002/98/EG niedergelegt ist.
+(4) Das Qualitätssystem hat dem Stand der Wissenschaft und Technik zu entsprechen. Das Bundesamt für Sicherheit im Gesundheitswesen hat dazu auf seiner Homepage einen Leitfaden für die Gute Praxis zur Verfügung zu stellen, der die ausführlichen Grundsätze und Leitlinien guter Herstellungspraktiken gemäß Artikel 47 Unterabsatz 1 der Richtlinie 2001/83/EG zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel, ABl. Nr. L 311 vom 28.11.20001 S. 67 in vollem Umfang berücksichtigt, soweit diese für Blutspendeinrichtungen relevant sind. Dabei sind auch die Leitlinien für bewährte Verfahren, die gemeinsam von der Kommission und der Europäischen Direktion für die Qualität von Medikamenten und Gesundheitsvorsorge des Europarates ausgearbeitet und vom Europarat veröffentlicht wurden, zu beachten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40088553","since":"2007-07-04"} -->
