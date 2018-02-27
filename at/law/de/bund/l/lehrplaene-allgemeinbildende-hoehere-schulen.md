@@ -53,8 +53,46 @@ Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr.
 § 1. (1) Diese Verordnung tritt hinsichtlich der 1. Klasse (bei Freigegenständen auch des 1. Kursjahres) mit 1. September 1985 und für die jeweils nächstfolgende Klasse (bzw. Kursjahr) mit dem 1. September des jeweils nächstfolgenden Kalenderjahres in Kraft.
 (2) Soweit der Lehrstoff der im § 1 genannten Lehrpläne nicht auf bestimmte einzelne Klassen oder Kursjahre bezogen ist, sondern für die gesamte Dauer der Führung des betreffenden Unterrichtsgegenstandes gilt, treten die in diesen Lehrplänen enthaltenen Bestimmungen des betreffenden Unterrichtsgegenstandes für alle Klassen bzw. Kursjahre, für die dieser Unterrichtsgegenstand vorgesehen ist, mit 1. September 1985 in Kraft.
 
+## Art. 3 § 1a
+<!-- {"label":"Art. 3 § 1a","id":"NOR40200440","since":"2018-02-27","amended_by":"BGBl. II Nr. 30/2018"} -->
+
+§ 1a. Bis zum Inkrafttreten des Dritten Teils der Anlage A gemäß Art. III § 2 Abs. 20 oder nach Maßgabe einer Verordnung der Schulleiterin oder des Schulleiters gemäß § 132a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, (SchOG) zu den in § 132a Abs. 2 Z 1 oder 2 SchOG genannten Zeitpunkten lautet Anlage A Dritter Teil Z 4 (Leistungsfeststellung):
+**„4. Leistungsfeststellung**
+Die Lehrerinnen und Lehrer haben ihr Gesamtkonzept der Rückmeldung und Leistungsfeststellung den Schülerinnen und Schülern sowie deren Erziehungsberechtigten zu Beginn jedes Unterrichtsjahres in geeigneter Weise bekannt zu geben.
+In jenen Unterrichtsgegenständen, für welche im Sechsten Teil Schularbeiten vorgesehen sind und keine näheren Festlegungen über Anzahl und Dauer getroffen werden, betragen die Anzahl und der Zeitrahmen für deren Durchführung pro Unterrichtsjahr:
+**Unterstufe**
+| Dauer insgesamt pro Unterrichtsjahr | Anzahl der Schularbeiten pro Unterrichtsjahr |
+| 1. bis 4. Klasse | 200 bis 250 Minuten | 4 bis 6 |
+| erstes Lernjahr einer Fremdsprache | 150 bis 200 Minuten | 3 bis 4 |
+**Oberstufe**
+**In Deutsch und in allen Fremdsprachen**
+| Klasse | Gesamtdauer pro Unterrichtsjahr in Minuten | Anzahl der Schularbeiten pro Unterrichtsjahr | Dauer pro Schularbeit in Minuten |
+| 5. und 6. | 150 bis 300 | 2 bis 4 mindestens eine pro Semester | 50 bis 100 |
+| 7.1 | 250 bis 400 | 2 bis 4 mindestens eine pro Semester | 50 bis 150 eine mindestens 100-minütig |
+| 8.2 | 250 bis 400 | 2 bis 3 mindestens eine im 1. Semester | mindestens 50 eine mindestens 150-minütig |
+**In Mathematik**
+| Klasse | Gesamtdauer pro Unterrichtsjahr in Minuten | Anzahl der Schularbeiten pro Unterrichtsjahr | Dauer pro Schularbeit in Minuten |
+| 5. bis 7.3 | 200 bis 400 | 3 bis 5 mindestens eine pro Semester | 50 bis 100 mindestens eine 100-minütig |
+| 8.2 | 250 bis 350 | 2 bis 3 mindestens eine im 1. Semester | mindestens 50 eine mindestens 150-minütig |
+**In Darstellende Geometrie**
+| Klasse | Gesamtdauer pro Unterrichtsjahr in Minuten | Anzahl der Schularbeiten pro Unterrichtsjahr | Dauer pro Schularbeit in Minuten |
+| 7. | 200 bis 300 | 2 bis 3 mindestens eine pro Semester | 50 bis 100 mindestens eine 100-minütig |
+| 8.2 | 250 bis 350 | 2 bis 3 mindestens eine im 1.Semester | mindestens 50 eine mindestens 150-minütig |
+**In Physik und in Biologie und Umweltkunde**
+| Klasse | Gesamtdauer pro Unterrichtsjahr in Minuten | Anzahl der Schularbeiten pro Unterrichtsjahr | Dauer pro Schularbeit in Minuten |
+| 7. | 150 bis 200 | 2 bis 3 mindestens eine pro Semester | 50 bis 100 mindestens eine 100-minütig |
+| 8.2 | 250 bis 350 | 2 bis 3 mindestens eine im 1.Semester | mindestens 50 eine mindestens 150-minütig |
+In den übrigen Unterrichtsgegenständen, für welche im Sechsten Teil Schularbeiten vorgesehen sind, erfolgt die Festlegung der Anzahl der Schularbeiten – vorbehaltlich einer Regelung durch schulautonome Lehrplanbestimmungen – durch die jeweilige Lehrerin oder den jeweiligen Lehrer, wobei Folgendes zu beachten ist:
+- – in allen Klassen mindestens eine Schularbeit je Semester,
+- – in der 5. bis 7. Klasse mindestens 50 bis höchstens 100 Minuten pro Schularbeit,
+- – in der 8. Klasse eine mindestens 150-minütige Schularbeit.“
+___________________________
+1 Im Schuljahr 2017/18 kann durch die unterrichtende Lehrerin oder den unterrichtenden Lehrer auch folgende Regelung festgelegt werden: „Gesamtdauer pro Unterrichtsjahr: 150 bis 350 Minuten; Anzahl der Schularbeiten pro Unterrichtsjahr: 2 bis 4, mindestens eine Schularbeit je Semester; Dauer pro Schularbeit: 50 bis 150 Minuten, mindestens eine 100-minütige“
+2 Im Schuljahr 2017/18 kann durch die unterrichtende Lehrerin oder den unterrichtenden Lehrer auch folgende Regelung festgelegt werden: „Gesamtdauer pro Unterrichtsjahr: 250 bis 350 Minuten; Anzahl der Schularbeiten pro Unterrichtsjahr: 2 bis 3, mindestens eine Schularbeit je Semester; Dauer pro Schularbeit: mindestens 50 Minuten, eine mindestens 150-minütige“
+3 Im Schuljahr 2017/18 kann durch die unterrichtende Lehrerin oder den unterrichtenden Lehrer für die 5. und 6. Klasse auch folgende Regelung festgelegt werden: „Gesamtdauer pro Unterrichtsjahr: 200 bis 400 Minuten; Anzahl der Schularbeiten pro Unterrichtsjahr: 3 bis 5, mindestens eine Schularbeit pro Semester; Dauer pro Schularbeit: 50 bis 100 Minuten“
+
 ## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR40199323","since":"2017-11-30","amended_by":"BGBl. II Nr. 337/2017"} -->
+<!-- {"label":"Art. 3 § 2","id":"NOR40200441","since":"2018-02-27","amended_by":"BGBl. II Nr. 30/2018"} -->
 
 § 2. (1) Die Aufhebung des Artikel I § 2, Artikel II und die Änderungen der Anlagen dieser Verordnung durch die Verordnung BGBl. Nr. 555/1993 treten mit 1. September 1993 in Kraft.
 (2) Die Anlage A dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 699/1994 tritt wie folgt in Kraft:
@@ -111,6 +149,7 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 - 2. Anlage B Sechster Teil Abschnitt A sowie Anlage C Sechster Teil treten hinsichtlich der Übergangsstufe mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 3. Anlage A Vierter Teil Z 2, Sechster Teil Abschnitt A Z 2 und Abschnitt C Z 2, Anlage B Vierter Teil und Sechster Teil Abschnitt A sowie Anlage C Sechster Teil treten hinsichtlich der 5. und 6. Klasse mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt, hinsichtlich der 7. Klasse mit 1. September 2018 und hinsichtlich der 8. Klasse mit 1. September 2019 in Kraft.
 (22) Die Anlagen A Vierter und Sechster Teil, A/m1 Vierter und Sechster Teil, A/m2 Vierter Teil, A/m3 Vierter Teil, A/sp Vierter und Sechster Teil und A/sl Vierter und Sechster Teil in der Fassung der Verordnung BGBl. II Nr. 337/2017 treten mit 1. September 2021 in Kraft.
+(23) Art. III § 1a in der Fassung der Verordnung BGBl. II Nr. 30/2018 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und mit Ablauf des 31. August 2022 außer Kraft.
 
 ## Art. 3 § 3
 <!-- {"label":"Art. 3 § 3","id":"NOR40070508","since":"1993-02-27","amended_by":"BGBl. Nr. 146/1993"} -->
