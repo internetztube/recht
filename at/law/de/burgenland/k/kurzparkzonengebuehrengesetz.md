@@ -134,7 +134,7 @@ Soweit in diesem Gesetz die StVO 1960 zitiert wird, ist darunter die Straßenver
 Die in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigenen Wirkungsbereiches.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40002083","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 13","id":"LBG40019801","since":"2018-02-28","amended_by":"LGBl. Nr. 7/2018"} -->
 
 **§ 13**
 **Strafen**
@@ -145,6 +145,10 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigenen Wi
 begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 220 Euro zu bestrafen.
 (2) Bei allen Übertretungen gemäß Abs. 1 können mit Organstrafverfügung Geldstrafen bis zu 22 Euro eingehoben werden.
 (3) Die Geldstrafen fließen der Gemeinde zu, in deren Gebiet die Abgabepflicht entstanden ist.
+(4) Bei den nach diesem Gesetz mit Strafe bedrohten Verwaltungsübertretungen können, wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass
+- 1. die Strafverfolgung des Lenkers aus in seiner Person gelegenen Gründen offenbar unmöglich oder wesentlich erschwert sein werde und
+- 2. es sich um mehrfache und ein einem zeitlichen Zusammenhang stehende Übertretungen handelt,
+die Organe der Straßenaufsicht technische Sperren an das Fahrzeug anlegen, um den Lenker am Wegfahren zu hindern. Der Lenker ist mit einer an jeder Tür, die zum Lenkersitz Zugang gewährt - wenn dies nicht möglich ist, sonst auf geeignete Weise -, anzubringenden Verständigung auf die Unmöglichkeit, das Fahrzeug ohne Beschädigung in Betrieb zu nehmen, hinzuweisen. Diese Verständigung hat in deutscher Sprache sowie in jener Sprache zu erfolgen, die der Lenker vermutlich versteht, und einen Hinweis auf die zur Durchführung des Strafverfahrens zuständige Behörde zu enthalten. Eine solche Sperre ist unverzüglich aufzuheben, sobald das gegen den Lenker des Fahrzeuges einzuleitende Verfahren abgeschlossen und die verhängte Strafe vollzogen ist oder eine Sicherheit gemäß §§ 37, 37a VStG, BGBl. Nr. 52/1991, in der Fassung BGBl. I Nr. 120/2016 geleistet wurde.
 
 ## § 14
 <!-- {"label":"§ 14","id":"LBG40012805","since":"2011-12-22","amended_by":"LGBl. Nr. 73/2011"} -->
