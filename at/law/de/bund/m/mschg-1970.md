@@ -161,6 +161,12 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 
 § 19. Das Markenrecht entsteht mit dem Tag der Eintragung in das Markenregister (Registrierung). Die Schutzdauer endet zehn Jahre nach dem Ende des Monates, in dem die Marke registriert worden ist. Sie kann durch rechtzeitige Zahlung einer Erneuerungsgebühr immer wieder um zehn Jahre verlängert werden. Die neue Schutzdauer ist ohne Rücksicht auf den Tag der Erneuerung vom Ende der unmittelbar vorangegangenen Schutzdauer an zu berechnen.
 
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40194829","since":"2018-03-01","amended_by":"BGBl. I Nr. 124/2017"} -->
+
+§ 19a. (1) Das Patentamt informiert den Markeninhaber spätestens sechs Monate im Voraus über das Ende der Schutzdauer. Dieses Informationsschreiben bedarf weder einer Unterschrift noch einer Beglaubigung der Behörde.
+(2) Die Information gemäß Abs. 1 oder ihr Unterbleiben ist für die Schutzdauer oder Erneuerung ohne Belang und begründet keine Ansprüche.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40152721","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
 
