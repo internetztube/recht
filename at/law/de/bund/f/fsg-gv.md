@@ -155,16 +155,51 @@ Lochbrillen (stenopäische Brillen) dürfen nicht verwendet werden und Zylinderg
 Wird das in Z 1 oder 2 angeführte Hörvermögen nicht erreicht, so ist eine fachärztliche Stellungnahme erforderlich, die nur nach einer tonaudiometrischen Untersuchung und einer Prüfung der Gleichgewichtsfunktion, wie etwa durch Steh- und Tretversuch sowie Blindgang, erstellt werden darf. Bei eventuellen Anzeichen auf Erkrankungen im Bereich der Hör- und Gleichgewichtsorgane ist deren Auswirkung auf die Eignung zum sicheren Beherrschen eines Kraftfahrzeuges zu beurteilen. Erforderlichenfalls muß durch eine Beobachtungsfahrt oder eine Untersuchung der kraftfahrspezifischen Leistungsfähigkeit festgestellt werden, ob das mangelnde oder fehlende Hörvermögen ausreichend kompensiert werden kann.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12158012","since":"1997-11-01"} -->
+<!-- {"label":"§ 10","id":"NOR40200968","since":"2018-03-01","amended_by":"BGBl. II Nr. 64/2018"} -->
 
-**Herz- und Gefäßkrankheiten**
-§ 10. (1) Personen mit Herzrhythmusstörungen, die zu unvorhergesehenen Bewußtseinstrübungen oder -störungen führen können, darf eine Lenkberechtigung weder erteilt noch belassen werden.
-(2) Personen mit Herzschrittmacher darf eine Lenkberechtigung nur vorbehaltlich einer befürwortenden fachärztlichen Stellungnahme erteilt oder belassen werden.
-(3) Ob einer Person, die unter Blutdruckanomalien leidet, eine Lenkberechtigung erteilt oder belassen werden kann, ist nach den übrigen Ergebnissen der ärztlichen Untersuchung, den möglichen Komplikationen und der daraus gegebenenfalls für die Sicherheit im Straßenverkehr erwachsenden Gefahr zu beurteilen.
-(4) Personen, bei denen es im Ruhe- oder Erregungszustand zu Angina-pectoris-Anfällen kommt, darf eine Lenkberechtigung der Gruppe 2 weder erteilt noch belassen werden; für die Gruppe 1 kann eine Lenkberechtigung nur nach einer befürwortenden fachärztlichen Stellungnahme erteilt oder belassen werden. Personen, die einen Herzinfarkt erlitten haben, darf eine Lenkberechtigung nur vorbehaltlich einer befürwortenden fachärztlichen Stellungnahme erteilt oder belassen werden.
+**Herz-Kreislauf-Erkrankungen**
+§ 10. (1) Personen mit nachfolgend genannten Herz-Kreislauf-Erkrankungen darf eine Lenkberechtigung der jeweils genannten Gruppe(n) nur erteilt oder belassen werden, wenn die Erkrankung wirksam behandelt wurde und eine befürwortende fachärztliche Stellungnahme beigebracht wurde; erforderlichenfalls ist die Lenkberechtigung unter der Auflage amtsärztlicher Kontrolluntersuchungen und amtsärztlicher Nachuntersuchungen zu erteilen oder zu belassen:
+- 1. bradykarde Herzrhythmusstörungen (Sinusknotenerkrankungen und Störungen des Reizleitungssystems) und tachykarde Herzrhythmusstörungen (supraventrikuläre und ventrikuläre Herzrhythmusstörungen) mit Anamnese von Synkopen oder synkopalen Episoden aufgrund von Herzrhythmusstörungen (gilt für Gruppe 1 und Gruppe 2);
+- 2. bradykarde Herzrhythmusstörungen: Sinusknotenerkrankungen und Störungen des Reizleitungssystems mit AV-Block zweiten Grades Mobitz Typ II, AV-Block dritten Grades oder alternierendem Schenkelblock (gilt nur für Gruppe 2);
+- 3. tachykarde Herzrhythmusstörungen (supraventrikuläre und ventrikuläre Herzrhythmusstörungen) mit
+  - a. strukturellen Herzerkrankungen und anhaltenden ventrikulären Tachykardien (VT) (gilt für Gruppe 1 und 2), oder
+  - b. polymorphen nichtanhaltenden VT, anhaltenden ventrikulären Tachykardien oder mit Indikation für einen Defibrillator (gilt nur für Gruppe 2);
+- 4. Angina-Symptomatik (gilt für Gruppe 1 und Gruppe 2);
+- 5. Implantation oder Austausch eines permanenten Schrittmachers (gilt nur für Gruppe 2);
+- 6. Implantation oder Austausch eines Defibrillators oder angemessene oder nicht angemessene Schockabgabe (gilt nur für Gruppe 1);
+- 7. Synkope (vorübergehender Verlust des Bewusstseins und Tonusverlust, gekennzeichnet durch plötzliches Einsetzen, kurze Dauer und spontane Erholung, zurückzuführen auf eine globale Minderdurchblutung des Gehirns, vermutlich reflexvermittelt, Ursache unbekannt, ohne Anzeichen einer bestehenden Herzerkrankung) (gilt für Gruppe 1 und Gruppe 2);
+- 8. akutes Koronarsyndrom (gilt für Gruppe 1 und Gruppe 2);
+- 9. stabile Angina, wenn Symptome bei leichter körperlicher Beanspruchung nicht auftreten (gilt für Gruppe 1 und Gruppe 2);
+- 10. perkutane Koronarintervention (PCI) (gilt für Gruppe 1 und Gruppe 2);
+- 11. Koronararterien-Bypass (CABG) (gilt für Gruppe 1 und Gruppe 2);
+- 12. Schlaganfall/vorübergehende Durchblutungsstörung (TIA) (gilt für Gruppe 1 und Gruppe 2);
+- 13. signifikante Verengung der Halsschlagader (gilt nur für Gruppe 2);
+- 14. maximaler Aortendurchmesser übersteigt 5,5 cm (gilt nur für Gruppe 2);
+- 15. Herzversagen: — New York Heart Association (NYHA) Stadien I, II, III (gilt nur für Gruppe 1), — NYHA Stadien I und II, vorausgesetzt, die linksventrikuläre Ejektionsfraktion beträgt mindestens 35 % (gilt nur für Gruppe 2);
+- 16. Herztransplantation (gilt für Gruppe 1 und Gruppe 2);
+- 17. herzunterstützendes Gerät (gilt nur für Gruppe 1);
+- 18. Herzklappenchirurgie (gilt für Gruppe 1 und Gruppe 2);
+- 19. maligne Hypertonie (Erhöhung des systolischen Blutdrucks ≥ 180 mmHg oder des diastolischen Blutdrucks ≥ 110 mmHg, verbunden mit drohender oder progressiver Organschädigung) (gilt für Gruppe 1 und Gruppe 2);
+- 20. Blutdruck Stadium III (diastolischer Blutdruck ≥ 110 mmHg und/oder systolischer Blutdruck ≥ 180 mmHg) (gilt nur für Gruppe 2);
+- 21. angeborene Herzerkrankung (gilt für Gruppe 1 und Gruppe 2);
+- 22. hypertrophe Kardiomyopathie, wenn keine Synkope auftritt (gilt nur für Gruppe 1);
+- 23. Long-QT-Syndrom mit Synkope, Torsade des Pointes oder QTc 500 ms (gilt nur für Gruppe 1).
+(2) Bei folgenden Herz-Kreislauf-Erkrankungen darf die Lenkberechtigung für die jeweils genannte(n) Gruppe(n) nur in besonderen Ausnahmefällen nach Beibringung einer befürwortenden fachärztlichen Stellungnahme und unter der Auflage amtsärztlicher Kontrolluntersuchungen und amtsärztlicher Nachuntersuchungen erteilt oder belassen werden:
+- 1. Implantation eines Defibrillators (gilt nur für Gruppe 2);
+- 2. periphere Gefäßerkrankung — thorakales und abdominales Aortenaneurysma, wenn der maximale Aortendurchmesser zu einer Prädisposition für ein signifikantes Risiko einer plötzlichen Ruptur und folglich einer unvermittelten Fahrunfähigkeit führt (gilt für Gruppe 1 und Gruppe 2);
+- 3. Herzversagen:
+  - a. NYHA Stadium IV (gilt nur für Gruppe 1),
+  - b. NYHA Stadium III und IV (gilt nur für Gruppe 2),
+- 4. herzunterstützende Geräte (gilt nur für Gruppe 2);
+- 5. Herzklappenerkrankung mit Aorteninsuffizienz, Aortenstenose, Mitralinsuffizienz oder Mitralstenose, wenn die funktionelle Fähigkeit als NYHA Stadium IV eingeschätzt wird oder wenn synkopale Episoden aufgetreten sind (gilt nur für Gruppe 1);
+- 6. Herzklappenerkrankung im NYHA Stadium III oder IV oder mit Ejektionsfraktion (EF) unter 35 %, Mitralstenose und schwerer pulmonaler Hypertonie oder mit schwerer echokardiographischer Aortenstenose oder Aortenstenose, die Synkopen auslöst; außer für vollständig asymptomatische schwere Aortenstenose, wenn die Anforderungen des Belastungstests erfüllt sind (gilt nur für Gruppe 2);
+- 7. strukturelle und elektrische Kardiomyopathien — hypertrophe Kardiomyopathie mit Anamnese von Synkopen oder wenn zwei oder mehr der folgenden Probleme bestehen: Wanddicke der linken Herzkammer (LV) 3 cm, nichtanhaltende ventrikuläre Tachykardie, Familienanamnese von plötzlichem Tod (bei Verwandten ersten Grades), keine Erhöhung des Blutdrucks unter Belastung (gilt nur für Gruppe 2);
+- 8. Long-QT-Syndrom mit Synkope, Torsade des Pointes und QTc 500 ms (gilt nur für Gruppe 2);
+- 9. Brugada-Syndrom mit Synkope oder Zustand nach erfolgreicher Reanimation (gilt für Gruppe 1 und 2).
+(3) Beim Vorliegen von anderen als die in Abs. 1 und 2 genannten Kardiomyopathien (z. B. arrhythmogene rechtsventrikuläre Kardiomyopathie, Non-Compaction-Kardiomyopathie, katecholaminerge polymorphe ventrikuläre Tachykardie und Short-QT-Syndrom) die das Risiko plötzlich eintretender Ereignisse umfassen, die zum Verlust der Fahrtüchtigkeit führen, kann eine Lenkberechtigung für die Gruppe 1 oder 2 nur erteilt oder belassen werden wenn dies durch eine befürwortende fachärztliche Stellungnahme begründet ist. Gegebenenfalls kann auch die Auflage von Kontrolluntersuchungen mit amtsärztlichen Nachuntersuchungen vorgeschrieben werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40131379","since":"2011-10-01","amended_by":"BGBl. II Nr. 280/2011"} -->
+<!-- {"label":"§ 11","id":"NOR40200969","since":"2018-03-01","amended_by":"BGBl. II Nr. 64/2018"} -->
 
 **Zuckerkrankheit**
 § 11. (1) Zuckerkranken darf eine Lenkberechtigung nur nach einer befürwortenden fachärztlichen Stellungnahme erteilt oder belassen werden, aus der insbesondere auch hervorgeht, dass der Zuckerkranke die mit Hypoglykämie verbundenen Risiken versteht und seinen Zustand angemessen beherrscht.
@@ -175,7 +210,7 @@ Wird das in Z 1 oder 2 angeführte Hörvermögen nicht erreicht, so ist eine fac
 - 3. der Lenker weist eine angemessene Überwachung der Krankheit durch regelmäßige Blutzuckertests nach, die mindestens zweimal täglich sowie zu jenen Zeiten vorgenommen werden, zu denen die Person üblicherweise Kraftfahrzeuge lenkt;
 - 4. der Lenker zeigt, dass er die mit Hypoglykämie verbundenen Risiken versteht;
 - 5. es liegen keine anderen Komplikationen der Zuckerkrankheit vor, die das Lenken von Fahrzeugen ausschließen.
-(4) Zuckerkranken, bei denen innerhalb von 12 Monaten zwei Mal eine Hypoglykämie aufgetreten ist, die eine Hilfe durch eine andere Person erforderlich macht (wiederholte schwere Hypoglykämie) sowie Zuckerkranken, die an Hypoglykämie-Wahrnehmungsstörung leiden, darf eine Lenkberechtigung weder erteilt noch belassen werden. Dies gilt nicht, wenn durch geeignete Maßnahmen, Schulung, Therapieumstellung und Blutzuckerkontrollen die Vermeidung von Hypoglykämien erreicht wird.
+(4) Zuckerkranken, bei denen innerhalb von 12 Monaten zwei Mal eine Hypoglykämie aufgetreten ist, die eine Hilfe durch eine andere Person erforderlich macht (wiederholte schwere Hypoglykämie) sowie Zuckerkranken, die an Hypoglykämie-Wahrnehmungsstörung leiden, darf eine Lenkberechtigung nur nach einer befürwortenden fachärztlichen Stellungnahme sowie unter der Auflage von Kontrolluntersuchungen und Nachuntersuchungen erteilt oder belassen werden. Bei wiederholten schweren Hypoglykämien im Wachzustand darf eine Lenkberechtigung erst drei Monate nach der letzten Episode erteilt oder verlängert werden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40131380","since":"2011-10-01","amended_by":"BGBl. II Nr. 280/2011"} -->
@@ -197,16 +232,16 @@ Wird das in Z 1 oder 2 angeführte Hörvermögen nicht erreicht, so ist eine fac
 (6) Personen, bei denen zwar noch keine Anfälle aufgetreten sind, die aber unter Gesundheitsstörungen (etwa arteriovenöse Fehlbildungen oder intrazerebrale Blutungen) leiden, die mit einem erhöhten Anfallsrisiko einhergehen, kann eine Lenkberechtigung der Gruppe 2 nur aufgrund einer befürwortenden fachärztlichen Stellungnahme erteilt oder belassen werden.
 
 ## § 12b
-<!-- {"label":"§ 12b","id":"NOR40186041","since":"2016-09-01","amended_by":"BGBl. II Nr. 206/2016"} -->
+<!-- {"label":"§ 12b","id":"NOR40200970","since":"2018-03-01","amended_by":"BGBl. II Nr. 64/2018"} -->
 
 **Obstruktives Schlafapnoe-Syndrom**
 § 12b. (1) Personen, bei denen der Verdacht auf ein mittelschweres oder schweres obstruktives Schlafapnoe-Syndrom gemäß Abs. 4 besteht, darf eine Lenkberechtigung nur nach Einholung einer fachärztlichen Stellungnahme erteilt oder belassen werden. Besitzer von Lenkberechtigungen sind auf die besonderen Risiken beim Lenken von Kraftfahrzeugen hinzuweisen.
-(2) Personen, die ein mittelschweres oder schweres Schlafapnoe-Syndrom aufweisen, kann eine Lenkberechtigung erteilt oder belassen werden, wenn
+(2) Personen, die ein mittelschweres oder schweres obstruktives Schlafapnoe-Syndrom aufweisen, kann eine Lenkberechtigung erteilt oder belassen werden, wenn
 - 1. sie ihren Zustand angemessen unter Kontrolle haben,
-- 2. eine geeignete regelmäßige Behandlung (gute Adhärenz) einhalten und
-- 3. sich deren übermäßige Tagesmüdigkeit, sofern eine solche vorhanden war, verbessert hat.
-(3) Personen, die ein mittelschweres oder schweres Schlafapnoe-Syndrom aufweisen, ist die Lenkberechtigung unter der Auflage von ärztlichen Kontrolluntersuchungen im Abstand von drei Jahren für eine Lenkberechtigung der Gruppe 1 und einem Jahr für eine Lenkberechtigung der Gruppe 2 zu erteilen oder zu belassen. Dabei sind die in Abs. 2 genannten Kriterien sowie die Notwendigkeit der Fortsetzung der medizinischen Behandlung und eine weiterhin hohe Vigilanz zu beurteilen.
-(4) Ein mittelschweres obstruktives Schlafapnoe-Syndrom liegt vor, wenn eine Anzahl von Apnoen und Hypnoen zwischen 15 und 29 pro Stunde vorliegen, ein schweres obstruktives Schlafapnoe-Syndrom, wenn mindestens 30 Apnoen und Hypnoen pro Stunde vorliegen, jeweils im Zusammenhang mit übermäßiger Tagesmüdigkeit.
+- 2. eine geeignete regelmäßige Behandlung (gute Compliance) einhalten und
+- 3. sich deren übermäßige Tagesmüdigkeit oder -schläfrigkeit, sofern eine solche vorhanden war, verbessert hat.
+(3) Personen, die ein mittelschweres oder schweres obstruktives Schlafapnoe-Syndrom aufweisen, ist die Lenkberechtigung unter der Auflage von ärztlichen Kontrolluntersuchungen im Abstand von höchstens drei Jahren für eine Lenkberechtigung der Gruppe 1 und höchstens einem Jahr für eine Lenkberechtigung der Gruppe 2 zu erteilen oder zu belassen. Dabei sind die in Abs. 2 genannten Kriterien sowie die Notwendigkeit der Fortsetzung der medizinischen Behandlung und eine weiterhin hohe Vigilanz zu beurteilen.
+(4) Ein mittelschweres obstruktives Schlafapnoe-Syndrom liegt vor, wenn eine Anzahl von Apnoen und Hypopnoen zwischen 15 und 29 pro Stunde vorliegen, ein schweres obstruktives Schlafapnoe-Syndrom, wenn mindestens 30 Apnoen und Hypopnoen pro Stunde vorliegen, jeweils im Zusammenhang mit übermäßiger Tagesmüdigkeit oder -schläfrigkeit.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40037067","since":"2002-11-20","amended_by":"BGBl. II Nr. 427/2002"} -->
@@ -259,7 +294,7 @@ besteht, darf eine Lenkberechtigung nur dann erteilt oder belassen werden, wenn 
 - 4. Bewerbern um eine Lenkberechtigung, die viermal den praktischen Teil der Fahrprüfung nicht bestanden haben und bei denen auf Grund einer ergänzenden amtsärztlichen Untersuchung Zweifel an deren kraftfahrspezifischer Leistungsfähigkeit, insbesondere an der Intelligenz und am Erinnerungsvermögen bestehen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40186035","since":"2016-09-01","amended_by":"BGBl. II Nr. 206/2016"} -->
+<!-- {"label":"§ 18","id":"NOR40200971","since":"2018-03-01","amended_by":"BGBl. II Nr. 64/2018"} -->
 
 **Verkehrspsychologische Untersuchung**
 § 18. (1) Die Überprüfung der einzelnen Merkmale ist nach dem jeweiligen Stand der verkehrspsychologischen Wissenschaft mit entsprechenden Verfahren vorzunehmen. Die Relevanz dieser Verfahren für das Verkehrsverhalten muß durch Validierungsstudien wissenschaftlich nachgewiesen werden.
@@ -270,7 +305,7 @@ besteht, darf eine Lenkberechtigung nur dann erteilt oder belassen werden, wenn 
 - 4. Sensomotorik und
 - 5. Intelligenz und Erinnerungsvermögen.
 (3) Für die Erfassung der Bereitschaft zur Verkehrsanpassung ist insbesondere das soziale Verantwortungsbewußtsein, die Selbstkontrolle, die psychische Stabilität und die Risikobereitschaft des zu Untersuchenden zu untersuchen sowie zu prüfen, ob eine Tendenz zu aggressiver Interaktion im Straßenverkehr besteht und ob sein Bezug zum Autofahren kritisch von der Norm abweicht. Zur Überprüfung der Bereitschaft zur Verkehrsanpassung ist neben einem verkehrsbezogenen Persönlichkeitstest auch ein ausführliches Explorationsgespräch durchzuführen. Dieses darf nur von einem gemäß § 20 für Verkehrspsychologie qualifizierten Psychologen geführt werden oder, unter seiner Verantwortung und in seinem Beisein, von einem in Ausbildung zum Verkehrspsychologen befindlichen Psychologen.
-(4) Bewerber um eine Lenkberechtigung, die gemäß § 17 Abs. 3 Z 1 und 2 eine verkehrspsychologische Stellungnahme zu erbringen haben, sind einem verkehrspsychologischen Screening zu unterziehen, bei dem jedenfalls Beobachtungs- und Konzentrationsfähigkeit, Belastbarkeit und Koordination sowie in einem verkürzten Explorationsgespräch unter anderem die Motivation für den Erwerb der Lenkberechtigung zu untersuchen sind. Ergibt das Screening einen Verdacht auf Mängel in der kraftfahrspezifischen Leistungsfähigkeit oder auf mangelnde Bereitschaft zur Verkehrsanpassung, ist die volle verkehrspsychologische Untersuchung durchzuführen.
+(4) Bewerber um eine Lenkberechtigung, die gemäß § 17 Abs. 3 Z 1 eine verkehrspsychologische Stellungnahme zu erbringen haben, sind einem verkehrspsychologischen Screening zu unterziehen, bei dem jedenfalls Beobachtungs- und Konzentrationsfähigkeit, Belastbarkeit und Koordination sowie in einem verkürzten Explorationsgespräch unter anderem die Motivation für den Erwerb der Lenkberechtigung zu untersuchen sind. Ergibt das Screening einen Verdacht auf Mängel in der kraftfahrspezifischen Leistungsfähigkeit oder auf mangelnde Bereitschaft zur Verkehrsanpassung, ist die volle verkehrspsychologische Untersuchung durchzuführen.
 (Anm.: Abs. 4a aufgehoben durch BGBl. II Nr. 64/2006)
 (5) Jede durchgeführte verkehrspsychologische Untersuchung ist unverzüglich der das Verfahren führenden Behörde zu melden, die Übermittlung der verkehrspsychologischen Stellungnahme hat jedoch erst nach vollständiger Bezahlung des in § 23 Abs. 3 genannten Untersuchungsentgeltes zu erfolgen. Eine weitere verkehrspsychologische Untersuchung derselben Person innerhalb eines Zeitraumes von zwölf Monaten nach der erstmaligen Untersuchung darf nur auf ausdrückliche Anordnung der Behörde erfolgen.
 (5a) Ist eine verkehrspsychologische Stellungnahme nicht schlüssig oder ist sie aus anderen Gründen mangelhaft, so ist sie an die jeweilige Untersuchungsstelle mit dem Auftrag zur Verbesserung zurückzustellen. Diesem Auftrag ist nachzukommen, ohne dass weitere Beträge gemäß § 23 Abs. 3 in Rechnung gestellt werden.
@@ -324,7 +359,7 @@ Vor Abgabe dieser Stellungnahme ist seitens des Verbandes ein Experte aus dem un
 (7) Die Höhe des Kostenersatzes für die Überprüfung der Standorte der ermächtigten Stellen gemäß § 36 Abs. 2 FSG beträgt 60 Euro.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40174991","since":"2015-10-01","amended_by":"BGBl. II Nr. 285/2015"} -->
+<!-- {"label":"§ 22","id":"NOR40200972","since":"2018-03-01","amended_by":"BGBl. II Nr. 64/2018"} -->
 
 **Sachverständige Ärzte für Allgemeinmedizin**
 § 22. (1) Ärzte für Allgemeinmedizin, die
@@ -336,9 +371,7 @@ sind auf Antrag als sachverständige Ärzte gemäß § 34 FSG zu bestellen.
 (3) Jeder sachverständige Arzt hat sich vor Beginn der Untersuchung von der Identität des zu Untersuchenden zu überzeugen. Ein sachverständiger Arzt darf keine Person untersuchen, die er, ausgenommen im Vertretungsfall, in den letzten fünf Jahren vor der Untersuchung regelmäßig betreut hat. Ein sachverständiger Arzt ist verpflichtet, im Zeitraum des dritten bis fünften Jahres nach seiner Bestellung oder Wiederbestellung an verkehrsmedizinischen Fortbildungskursen im Ausmaß von mindestens vier Stunden teilzunehmen.
 (4) Ergibt die ärztliche Untersuchung, daß fachärztliche Stellungnahmen, eine Beobachtungsfahrt oder eine verkehrspsychologische Stellungnahme notwendig sind, so ist die zu untersuchende Person dem zuständigen Amtsarzt zuzuweisen und das Gutachten von diesem zu erstellen. Ausgenommen hievon sind positive Screenings gemäß § 18 Abs. 4. Der sachverständige Arzt hat jede Zuweisung zum Amtsarzt unverzüglich der zuständigen Behörde zu melden und die von ihm bisher erstellten Untersuchungsergebnisse dem Amtsarzt zu übermitteln.
 (5) Bei nachgewiesenen Mißständen in der Gutachtenerstellung eines sachverständigen Arztes gemäß Abs. 1 oder 2 hat die Behörde die Bestellung zu widerrufen.
-(6) Der Arzt hat in seinem Antrag
-- 1. den oder die Berufssitze zu benennen, an denen er gemäß § 45 Ärztegesetz 1998, BGBl. I Nr. 169/1998 in der Fassung BGBl. I Nr. 156/2005, als sachverständiger Arzt tätig werden will oder
-- 2. seinen Wohnsitz zu benennen, an dem er gemäß § 47 Ärztegesetz 1998, BGBl. I Nr. 169/1998 in der Fassung BGBl. I Nr. 62/2009 als sachverständiger Arzt tätig werden will.
+(6) Der Arzt hat in seinem Antrag den oder die Berufssitze zu benennen, an denen er gemäß § 45 Ärztegesetz 1998, BGBl. I Nr. 169/1998, in der Fassung BGBl. I Nr. 26/2017, als sachverständiger Arzt tätig werden will.
 (7) Die Behörde hat eine Liste der sachverständigen Ärzte für Allgemeinmedizin in ihrem örtlichen Wirkungsbereich zur Einsicht aufzulegen. Personen, die auf Grund der voranstehenden Bestimmungen jedenfalls eine fachärztliche oder verkehrspsychologische Stellungnahme beizubringen haben, können von der Behörde unmittelbar eine Zuweisung zum Amtsarzt verlangen.
 
 ## § 23
@@ -364,7 +397,7 @@ Wird eine Person gemäß § 22 Abs. 4 dem Amtsarzt zugewiesen, so gebühren dem 
 (4) Für die Bestellung als sachverständiger Arzt gemäß § 34 Abs. 1 FSG ist eine Bundesverwaltungsabgabe in der Höhe von 145 Euro zu entrichten. Für die Ermächtigung als verkehrspsychologische Untersuchungsstelle gemäß § 36 Abs. 2 Z 2 FSG ist eine Bundesverwaltungsabgabe in der Höhe von 363 Euro zu entrichten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40186039","since":"2016-09-01","amended_by":"BGBl. II Nr. 206/2016"} -->
+<!-- {"label":"§ 24","id":"NOR40200973","since":"2018-03-01","amended_by":"BGBl. II Nr. 64/2018"} -->
 
 **Übergangsbestimmungen**
 § 24. (Anm.: Abs. 1 aufgehoben durch BGBl. II Nr. 64/2006)
@@ -375,6 +408,7 @@ Wird eine Person gemäß § 22 Abs. 4 dem Amtsarzt zugewiesen, so gebühren dem 
 darf entgegen den Bestimmungen des § 8 Abs. 4 die Lenkberechtigung für die Klasse C oder C+E oder die Unterklasse C1 oder C1+E verlängert werden, wenn beim sehenden Auge keine weiteren Beeinträchtigungen entstanden sind und sie nachweislich in den letzten zwei Jahren vor der Wiederholungsuntersuchung Kraftfahrzeuge der Klasse C oder der Unterklasse C1 gelenkt haben.
 (4) Sachverständige Ärzte, die im letzten fünfjährigen Bestellungszeitraum einmal einen verkehrsmedizinischen Fortbildungskurs absolviert haben, müssen für die Wiederbestellung als sachverständiger Arzt nicht neuerlich einen solchen besuchen, auch wenn dieser Kurs abweichend von § 22 Abs. 3 letzter Satz nicht zwischen dem dritten und fünften Jahr nach der Bestellung absolviert wurde.
 (5) Die am 1. September 2016 anhängigen Verfahren auf Ermächtigung als verkehrspsychologische Untersuchungsstelle sind nach der bis dahin geltenden Rechtslage zu Ende zu führen.
+(6) Sachverständige Ärzte die bis zum 1. März 2018 ihre Sachverständigentätigkeit ausschließlich aufgrund der Benennung eines Wohnsitzes ausgeübt haben, dürfen diese Tätigkeit bis zum Ende des Bestellungszeitraumes weiterhin ausüben.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40186040","since":"2016-08-02","amended_by":"BGBl. II Nr. 206/2016"} -->
