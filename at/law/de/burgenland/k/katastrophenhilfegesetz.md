@@ -32,7 +32,7 @@ language_status: "official"
 (3) Die Katastrophenvorsorge umfaßt alle Maßnahmen, die zur Vorbereitung der Abwehr einer Katastrophe dienen (II. Abschnitt).
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40017932","since":"2016-05-01","amended_by":"LGBl. Nr. 29/2016"} -->
+<!-- {"label":"§ 3","id":"LBG40019752","since":"2018-03-01","amended_by":"LGBl. Nr. 3/2018"} -->
 
 **§ 3**
 **Pflichten der Gemeinden, Gemeindeverbände und des Landes**
@@ -51,9 +51,8 @@ language_status: "official"
 Nähere Bestimmungen über Umfang und Qualität der Daten hat die Landesregierung durch Verordnung festzulegen.
 (5) Andere, als die in Abs. 4 Z 1 bis 8 genannten Daten dürfen in der Datenbank nur dann erfasst und verarbeitet werden, wenn sie nicht personenbezogen sind.
 (6) Die Verwendung dieser Daten kann in Form eines Informationsverbundsystems im Sinne des § 50 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, zuletzt geändert durch das Gesetz BGBl. I Nr. 132/2015, erfolgen. Teilnehmerinnen an diesem Informationsverbundsystem - und zugleich auch dessen Auftraggeberinnen - sind die Landesregierung, die Bezirksverwaltungsbehörden und die Gemeinden im Rahmen ihrer Zuständigkeit als Katastrophenhilfebehörden.
-(7) Daten aus dem Informationsverbundsystem dürfen nach Maßgabe des § 7 Abs. 2 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, zuletzt geändert durch das Gesetz BGBl. I Nr. 132/2015, nur zur Abwehr und Bekämpfung von Katastrophen sowie im Rahmen von Einsatzübungen gemäß § 15 Abs. 2 verwendet und an Katastrophenhilfsdienste übermittelt werden. Die Übermittlung von Daten aus dem Informationsverbundsystem ist zu dokumentieren.
+(7) Daten aus dem Informationsverbundsystem dürfen nach Maßgabe des § 7 Abs. 2 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, in der Fassung des Gesetzes BGBl. I Nr. 132/2015, nur zum Zweck der Einsatzvorbereitung und Einsatzplanung und zur Abwehr und Bekämpfung von Katastrophen sowie im Rahmen von Einsatzübungen und Einsätzen verwendet werden. Der Datenzugriff steht für diese Zwecke auch den Katastrophenhilfsdienstorganisationen zu. Darüber hinaus dürfen diese Daten aus den gleichen Gründen auch an Katastrophenhilfsdienstorganisationen übermittelt werden. Jede Übermittlung von Daten und jeder Datenzugriff aus dem Informationsverbundsystem ist zu dokumentieren.
 (8) Die Landesregierung, die Bezirksverwaltungsbehörden und die Gemeinden haben organisatorische Vorkehrungen zu treffen, die den Schutz der Geheimhaltungsinteressen der Betroffenen im Sinne des § 1 Abs. 2 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, zuletzt geändert durch das Gesetz BGBl. I Nr. 132/2015, garantieren. Als Vorkehrungen sind insbesondere der Schutz der Daten vor unbefugtem Zugriff und die Verschlüsselung der Daten bei deren Übermittlung in öffentlichen Netzen vorzusehen.
-(9) Neben den zuständigen Behörden ist den Katastrophenhilfsdiensten zur Einsatzvorbereitung und Einsatzplanung ein Zugriffsrecht auf die gemäß Abs. 4 Z 1 bis 4 sowie Z 8 erfassten Daten einzuräumen.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"LBG40009850","since":"2009-12-18","amended_by":"LGBl. Nr. 83/2009"} -->
@@ -452,7 +451,7 @@ dieses Gesetzes betrauten Organen die zur Katastrophenbekämpfung erforderlichen
 (3) Bei erschwerenden Umständen kann eine Geldstrafe bis zu 7.300 Euro verhängt werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40017941","since":"2016-05-01","amended_by":"LGBl. Nr. 29/2016"} -->
+<!-- {"label":"§ 36","id":"LBG40019753","since":"2018-03-01","amended_by":"LGBl. Nr. 3/2018"} -->
 
 **§ 36**
 **Inkrafttreten**
@@ -462,6 +461,7 @@ dieses Gesetzes betrauten Organen die zur Katastrophenbekämpfung erforderlichen
 (4) § 25 Abs. 4, § 26 Abs. 2, § 29 Abs. 3 und § 35 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (5) § 3 Abs. 9 in der Fassung des Gesetzes LGBl. Nr. 47/2014 tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (6) § 3 Abs. 1, 6, 7 und 8, § 9 Abs. 3, §§ 11b und 11c Abs. 2, § 16 Abs. 5, § 27 Abs. 3, § 33 Abs. 2, § 35 Abs. 1 Z 2a sowie § 37 in der Fassung des Gesetzes LGBl. Nr. 29/2016 treten mit dem der Kundmachung folgenden Monatsersten in Kraft; gleichzeitig § 11a tritt außer Kraft.
+(7) § 3 Abs. 7 in der Fassung des Gesetzes LGBl. Nr. 3/2018 tritt mit dem der Kundmachung folgenden Monatsersten in Kraft; gleichzeitig entfällt § 3 Abs. 9.
 
 ## § 37
 <!-- {"label":"§ 37","id":"LBG40017942","since":"2016-05-01","amended_by":"LGBl. Nr. 29/2016"} -->
