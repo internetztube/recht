@@ -13,9 +13,9 @@ language_status: "official"
 # Section Control-Messstreckenverordnung Kaisermühlentunnel
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40088854","since":"2007-07-17"} -->
+<!-- {"label":"§ 1","id":"NOR40200486","since":"2018-03-05","amended_by":"BGBl. II Nr. 32/2018"} -->
 
-§ 1. Als Wegstrecke, auf der die Einhaltung der erlaubten Höchstgeschwindigkeit mit einem automatischen Geschwindigkeitsmesssystem, mit dem die durchschnittliche Fahrgeschwindigkeit eines Fahrzeugs auf dieser Wegstrecke gemessen wird, zu überwachen ist (Messstrecke), wird der Bereich zwischen km 1,450 und km 3,750 auf beiden Richtungsfahrbahnen der A 22 Donauufer Autobahn festgelegt.
+§ 1. Als Wegstrecke, auf der die Einhaltung der erlaubten Höchstgeschwindigkeit mit einem automatischen Geschwindigkeitsmesssystem, mit dem die durchschnittliche Fahrgeschwindigkeit eines Fahrzeugs auf dieser Wegstrecke gemessen wird, zu überwachen ist (Messstrecke), wird der Bereich zwischen km 1,53 und km 3,84 auf beiden Richtungsfahrbahnen der A 22 Donauufer Autobahn festgelegt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40088855","since":"2007-07-17"} -->
