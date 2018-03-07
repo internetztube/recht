@@ -58,7 +58,7 @@ language_status: "official"
 - 3. Von den für die Formulare 1 und 9 bestehenden technischen Spezifikationen gemäß Z 1 und 2 der Anlage darf nicht abgewichen werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40176870","since":"2015-12-11","amended_by":"BGBl. II Nr. 406/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40200498","since":"2018-03-07","amended_by":"BGBl. II Nr. 34/2018"} -->
 
 § 4. (1) Diese Verordnung tritt mit 1. März 1983 in Kraft.
 (2) Die §§ 1, 3 und 5 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 493/1999 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft.
@@ -68,6 +68,7 @@ language_status: "official"
 (6) Die neue Paragraphenbezeichnung des bisherigen § 3a (§ 3 neu) und § 3a in der Fassung der Verordnung BGBl. II Nr. 238/2011 treten mit 1. November 2011 in Kraft. Gleichzeitig treten § 3 und § 3a Abs. 3 und 4 außer Kraft und entfällt § 5.
 (7) Der Titel, die Promulgationsklausel, § 1, § 2 Abs. 2 und die in der Anlage angeschlossenen Formulare in der Fassung der Verordnung BGBl. II Nr. 399/2013 treten mit Ablauf des Monats der Kundmachung dieser Verordnung in Kraft. Die der Anlage in der bisherigen Fassung angeschlossenen Formulare können aufbrauchend weiterverwendet werden.
 (8) § 1 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 406/2015 treten mit Ablauf des Monats der Kundmachung dieser Verordnung in Kraft.
+(9) § 1 Abs. 2, § 2 Abs. 2, § 3, § 3a Abs. 2 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 34/2018 treten mit Ablauf des Monats der Kundmachung dieser Verordnung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40176871","since":"2016-01-01","amended_by":"BGBl. II Nr. 406/2015"} -->
