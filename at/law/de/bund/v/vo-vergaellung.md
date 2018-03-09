@@ -18,9 +18,9 @@ language_status: "official"
 § 1. Alkohol, der gemäß § 4 des Alkoholsteuergesetzes zur Herstellung steuerfreier Erzeugnisse oder zu steuerbefreiten Zwecken verwendet werden soll, ist nach Maßgabe dieser Verordnung zu vergällen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40157616","since":"2013-10-30","amended_by":"BGBl. II Nr. 326/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40200505","since":"2018-03-09","amended_by":"BGBl. II Nr. 38/2018"} -->
 
-§ 2. (1) Alkohol ist im Sinne des § 17 Abs. 4 des Alkoholsteuergesetzes vollständig vergällt, wenn er nach den Vorschriften der Verordnung (EG) Nr. 3199/93 der Kommission vom 22. November 1993 über die gegenseitige Anerkennung der Verfahren zur vollständigen Denaturierung von Alkohol für Zwecke der Verbrauchsteuerbefreiung (ABl. L 288 vom 23.11.1993, S. 12), zuletzt geändert durch die Durchführungsverordnung (EU) Nr. 162/2013 der Kommission vom 21. Februar 2013 (ABl. L 49 vom 22.2.2013, S. 55) vergällt worden ist, wobei für Österreich das in Abschnitt I des Anhanges in allen Mitgliedstaaten verwendete Denaturierungsmittel oder das in Abschnitt II des Anhanges zusätzlich für Österreich angeführte Denaturierungsmittel zugelassen ist.
+§ 2. (1) Alkohol ist im Sinne des § 17 Abs. 4 des Alkoholsteuergesetzes vollständig vergällt, wenn er nach den Vorschriften der Verordnung (EG) Nr. 3199/93 der Kommission vom 22. November 1993 über die gegenseitige Anerkennung der Verfahren zur vollständigen Denaturierung von Alkohol für Zwecke der Verbrauchsteuerbefreiung (ABl. Nr. L 288 vom 23.11.1993, S. 12), zuletzt geändert durch die Durchführungsverordnung (EU) 2017/2236 der Kommission vom 5. Dezember 2017 (ABl. Nr. L 320 vom 6.12.2017, S. 6) vergällt worden ist. Für Österreich und andere Mitgliedstaaten der Europäischen Union ist das in Abschnitt I des Anhanges zu dieser Durchführungsverordnung beschriebene gemeinsame Denaturierungsverfahren zugelassen, wobei in einzelnen, in Abschnitt II dieses Anhanges aufgelisteten Mitgliedstaaten eine erhöhte Konzentration des gemeinsamen Denaturierungsverfahrens und in den in Abschnitt III dieses Anhanges aufgelisteten Mitgliedstaaten zusätzliche Denaturierungsverfahren angewandt werden.
 (2) Für Vergällungen gemäß § 17 Abs. 5 und 6 des Alkoholsteuergesetzes sind Vergällungsmittel, die den Voraussetzungen des § 6 entsprechen, einzusetzen.
 
 ## § 3
@@ -103,7 +103,7 @@ Verhalten gegen Eisenchlorid: Werden einige Tropfen Karbolsäure in Wasser gelö
 Essigsäure, entsprechend den lebensmittelrechtlichen Bestimmungen oder Speiseessig entsprechender Konzentration an wasserfreier Essigsäure.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40131362","since":"2011-08-19","amended_by":"BGBl. II Nr. 279/2011"} -->
+<!-- {"label":"§ 7","id":"NOR40200506","since":"2018-03-09","amended_by":"BGBl. II Nr. 38/2018"} -->
 
 **Durchführung der Vergällung**
 § 7. (1) Die Durchführung der Vergällung ist ausschließlich in Verwendungsbetrieben, Steuerlagern oder Betrieben von registrierten Empfängern zulässig.
@@ -113,7 +113,7 @@ Essigsäure, entsprechend den lebensmittelrechtlichen Bestimmungen oder Speisees
 - 3. das Zollamt, allenfalls nach Entfernen von angebrachten Sicherungen, Proben entnehmen kann.
 (3) In Gefäßen oder Behältern, die für unvergällten Alkohol bestimmt sind, darf keine Vergällung vorgenommen werden
 (4) Nach Feststellung der Alkoholmenge sind für alle Gefäße und Behälter die zuzusetzenden Vergällungsmittelmengen zu ermitteln. Feste oder zähflüssige Vergällungsmittel sind vor dem Zusetzen mit kleinen Mengen des zu vergällenden Alkohols aufzulösen.
-(5) Der Bundesminister für Finanzen kann in begründeten Einzelfällen die Durchführung von Vergällungen in anderer Weise mittels Bescheid zulassen, wenn dies auf Grund der Art und Beschaffenheit des eingesetzten Vergällungsmittels oder der aus vergälltem Alkohol herzustellenden Ware erforderlich ist.
+(5) Das Zollamt kann in begründeten Einzelfällen die Durchführung von Vergällungen in anderer Weise mit Bescheid zulassen, wenn dies auf Grund der Art und Beschaffenheit des eingesetzten Vergällungsmittels oder der aus vergälltem Alkohol herzustellenden Ware erforderlich ist.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12054341","since":"1995-01-01"} -->
@@ -121,10 +121,10 @@ Essigsäure, entsprechend den lebensmittelrechtlichen Bestimmungen oder Speisees
 § 8. Bei einer Vergällung von Alkohol, der zur Herstellung von Essig verwendet wird, darf der Alkoholgehalt des vergällten Alkohols höchstens 50% vol. betragen. Zur Vergällung können Essig entsprechender Konzentration und an Stelle von Wasser Wein, Obstwein oder andere der Ernährung der Essigsäurebakterien dienende Flüssigkeiten verwendet werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12054342","since":"1995-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40200507","since":"2018-03-09","amended_by":"BGBl. II Nr. 38/2018"} -->
 
 **Prüfung des vergällten Alkohols**
-§ 9. Nach Zusetzen des Vergällungsmittels ist der Alkohol gründlich zu durchmischen. Aus dem oberen und unteren Bereich, bei größeren Behältern auch aus der Mitte, sind zum Nachweis der gleichmäßigen Vergällung Proben zu ziehen. Die ausreichende Durchmischung kann während der Durchführung der Vergällung durch Ermittlung der Volumenkonzentration in regelmäßigen Zeitabständen und durch Geruchskontrollen der entnommenen Proben geprüft werden.
+§ 9. Nach Zusetzen des Vergällungsmittels ist der Alkohol gründlich zu durchmischen. Zum Nachweis der gleichmäßigen Vergällung sind Proben zu ziehen. Die für die Feststellung der ausreichenden Vergällung entnommenen Proben müssen der durchschnittlichen Beschaffenheit des gesamten vergällten Alkohols je Behältnis entsprechen. Vor Entnahme einer Probe ist daher die Flüssigkeit im Behälter gut durchzumischen. Die Probe ist aus verschiedenen Höhen des Behälters mit geeigneten Vorrichtungen zu entnehmen. Die ausreichende Durchmischung kann während der Durchführung der Vergällung durch Ermittlung der Volumenkonzentration in regelmäßigen Zeitabständen und durch Geruchskontrollen der entnommenen Proben geprüft werden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12054343","since":"1995-01-01"} -->
@@ -132,6 +132,10 @@ Essigsäure, entsprechend den lebensmittelrechtlichen Bestimmungen oder Speisees
 § 10. Über die Durchführung der Vergällungen sind unverzüglich Aufzeichnungen zu führen, die gemeinsam mit dem Betriebsbuch aufzubewahren sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12054344","since":"1995-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40200508","since":"2018-03-09","amended_by":"BGBl. II Nr. 38/2018"} -->
 
-§ 11. Diese Verordnung tritt gleichzeitig mit dem Inkrafttreten des Alkohol - Steuer und Monopolgesetzes 1995 in Kraft.
+§ 11. (1) Diese Verordnung tritt gleichzeitig mit dem Inkrafttreten des Alkohol – Steuer und Monopolgesetzes 1995 in Kraft.
+(2) § 2 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 38/2018 ist auf Vergällungen anzuwenden, die nach dem 31. Juli 2017 vorgenommen werden.
+(3) Alkohol, der nach § 2 Abs. 1 dieser Verordnung in der Fassung BGBl. II Nr. 326/2013 vollständig vergällt worden ist, kann bis Ablauf des 31. Juli 2018 entsprechend den vor dem 1. August 2017 anwendbaren Bestimmungen im Steuergebiet verwendet werden.
+(4) Auf Alkohol, der nach den vor dem 1. August 2017 anwendbaren Bestimmungen vollständig vergällt worden ist und der nach diesem Zeitpunkt unter Steueraussetzung aus dem Steuergebiet in andere Mitgliedstaaten versandt oder aus anderen Mitgliedstaaten im Steuergebiet empfangen werden soll, sind die Bestimmungen über den Verkehr unter Steueraussetzung mit anderen Mitgliedstaaten, insbesondere die §§ 37a und 39 Alkoholsteuergesetz anzuwenden.
+(5) Auf Alkohol, der nach den vor dem 1. August 2017 anwendbaren Bestimmungen vollständig vergällt, vor diesem Zeitpunkt aus anderen Mitgliedstaaten versandt worden ist und nach diesem Zeitpunkt im Steuergebiet in Empfang genommen wird, sind die vor dem 1. August 2017 anwendbaren Bestimmungen anzuwenden.
