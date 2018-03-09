@@ -12,6 +12,17 @@ language_status: "official"
 
 # Mitwirkungs-V Stadtgemeinden Bludenz, Dornbirn, Feldkirch, Marktgemeinden Lustenau, Rankweil und Gemeinde Zwischenwasser
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40200515","since":"2018-03-09"} -->
+
+§ 1. Bei der Ermittlung und Feststellung von Einheitswerten (einschließlich der Bewertungsgrundlagen) des Grundvermögens und der Betriebsgrundstücke gemäß § 60 Abs. 1 Z 1 des Bewertungsgesetzes 1955 sowie der davon abgeleiteten Grundsteuermessbetragsbescheide werden Bedienstete der Stadtgemeinden Bludenz, Dornbirn und Feldkirch, der Marktgemeinden Lustenau und Rankweil sowie der Gemeinde Zwischenwasser als Organe des Finanzamtes Feldkirch tätig.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40200516","since":"2018-03-09"} -->
+
+§ 2. (1) Die Mitwirkung ist eingeschränkt auf wirtschaftliche Einheiten gemäß § 2 des Bewertungsgesetzes 1955 oder Betriebsgrundstücke, die jeweils zur Gänze auf dem Gebiet der zuständigen Gemeinde liegen.
+(2) Ausgenommen von der Anwendung dieser Verordnung sind übersteigende Wohnungswerte im Sinne des § 33 des Bewertungsgesetzes 1955 und Grundbesitz, der bisher als land- und forstwirtschaftliches Vermögen oder als Betriebsgrundstück gemäß § 60 Abs. 1 Z 2 des Bewertungsgesetzes 1955 bewertet ist.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40200510","since":"2018-03-09","amended_by":"BGBl. II Nr. 40/2018"} -->
 
