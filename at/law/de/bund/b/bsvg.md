@@ -438,7 +438,7 @@ von 29 100 € bis 36 300 € 3,70588
 von 36 400 € bis 43 600 € 2,77940
 ab 43 700 € 2,13087. (Anm. 1)
 Diese Hundertsätze sind mit Wirksamkeit ab 1. Jänner eines jeden Jahres, mit Ausnahme der Jahre 2000 und 2001, unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) mit der Maßgabe zu vervielfachen, daß die sich ergebenden Hundertsätze auf fünf Dezimalstellen zu runden sind.
-(3) Bei Bildung des Versicherungswertes gemäß Abs. 2 sind in den nachstehenden Fällen folgende Werte als Einheitswerte zugrunde zu legen:
+(3) Bei Bildung des Versicherungswertes gemäß Abs. 2 sind in den nachstehenden Fällen unter Berücksichtigung des § 23c folgende Werte als Einheitswerte zugrunde zu legen:
 - a) wenn der Pflichtversicherte mehrere land(forst)wirtschaftliche Betriebe führt, die Summe der Einheitswerte aller Betriebe;
 - b) wenn der Pflichtversicherte Miteigentümer eines auf gemeinsame Rechnung und Gefahr geführten land(forst)wirtschaftlichen Betriebes ist, der im Verhältnis seines Eigentumsanteiles geteilte Einheitswert;
 - c) bei Verpachtung einer land(forst)wirtschaftlichen Fläche ein um den anteilsmäßigen Ertragswert der verpachteten Fläche verminderter Einheitswert;
@@ -485,13 +485,13 @@ Liegt für eine der in den Z 1 bis 4 genannten Personen ein rechtsgültiger Antr
 Weist eine nach § 2 Abs. 1 Z 2 oder 3 pflichtversicherte Person auch Beitragsgrundlagen aus einer oder mehreren die Pflichtversicherung nach § 2 Abs. 1 Z 1 oder 1a begründenden Erwerbstätigkeiten auf, so ist bei der Bemessung der Beiträge die Höchstbeitragsgrundlage für das Beschäftigungsverhältnis (§ 2 Abs. 1 Z 2 oder 3) sowie für die Erwerbstätigkeit(en) nach § 2 Abs. 1 Z 1 oder 1a gesondert in Ansatz zu bringen.
 (10) Die Beitragsgrundlage beträgt mindestens
 - a) für die nach § 2 Abs. 1 Z 1 und 1a oder 3 Pflichtversicherten mit Ausnahme der in lit. c genannten Versicherten monatlich
-  - aa) in der Pensionsversicherung den Betrag nach § 5 Abs. 2 Z 2 ASVG (Mindestbeitragsgrundlage),
+  - aa) in der Pensionsversicherung den Betrag nach § 5 Abs. 2 ASVG (Mindestbeitragsgrundlage),
   - ab) in der Kranken- und Unfallversicherung 583,48 € (Anm. 2) (Mindestbeitragsgrundlage);
 im Fall der Option nach Abs. 1a für die Beitragsgrundlage nach Abs. 4
   - ba) in der Pensionsversicherung 694,33 € (Anm. 2) (Mindestbeitragsgrundlage),
   - bb) in der Kranken- und Unfallversicherung 1 096,42 € (Anm. 3) (Mindestbeitragsgrundlage).
 An die Stelle der in den sublit. aa und ba genannten Beträge treten ab 1. Jänner 2006 die mit den für die Jahre 2005 und 2006 geltenden Aufwertungszahlen (§ 45) vervielfachten Beträge sowie ab 1. Jänner eines jeden weiteren Jahres die unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachten Beträge. An die Stelle der in den sublit. ab und bb genannten Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachten Beträge.
-- b) für die gemäß § 2 Abs. 1 Z 2 Pflichtversicherten mit Ausnahme der in lit. d genannten Versicherten den Betrag nach § 5 Abs. 2 Z 2 ASVG (Mindestbeitragsgrundlage);
+- b) für die gemäß § 2 Abs. 1 Z 2 Pflichtversicherten mit Ausnahme der in lit. d genannten Versicherten den Betrag nach § 5 Abs. 2 ASVG (Mindestbeitragsgrundlage);
 - c) für die gemäß §§ 2a Abs. 1 und 2b Abs. 1 gemeinsam mit ihrem/ihrer Ehegatten/Ehegattin oder ihrem/ihrer eingetragene PartnerIn Pflichtversicherten in der Pensionsversicherung und Krankenversicherung jeweils die Hälfte des in lit. a genannten Betrages gerundet auf Cent;
 - d) für die gemäß §§ 2a Abs. 2 und 2b Abs. 2 gemeinsam als Ehegatten oder eingetragene PartnerInnen auf Grund einer Beschäftigung im selben land(forst)wirtschaftlichen Betrieb Pflichtversicherten in der Pensionsversicherung und Krankenversicherung jeweils die Hälfte des in lit. b genannten Betrages gerundet auf Cent;
 - e) für die gemäß § 2 Abs. 1 Z 4 Pflichtversicherten die Hälfte des in lit. a genannten Betrages, gerundet auf Cent (Mindestbeitragsgrundlage).
@@ -500,9 +500,15 @@ Weist eine pflichtversicherte Person mit Beitragsgrundlagenoption nach Abs. 1a w
 (11) Als Beitragsmonat gilt jeweils der Kalendermonat, für den Beiträge zu entrichten sind.
 (12) Die vorläufigen Beitragsgrundlagen nach den Abs. 4a und 4d, die zum Stichtag (§ 104 Abs. 2) noch nicht nachbemessen sind, gelten als endgültig.
 (______________________
-Anm. 1: zu den Prozentsätzen vgl. BGBl. II Nr. 417/2015
-Anm. 2: gemäß BGBl. II Nr. 417/2015 für 2016: 767,15 €
-Anm. 3: für 2016: 1 441,56 €)
+Anm. 1: zu den Prozentsätzen vgl. BGBl. II Nr. 391/2016, BGBl. II Nr. 339/2017, BGBl. II Nr. 329/2018 und BGBl. II Nr. 348/2019
+Anm. 2: gemäß BGBl. II Nr. 391/2016 für 2017: 785,56 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 808,34 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 824,51 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 850,07 €
+Anm. 3: für 2017: 1 476,16 €
+für 2018: 1 518,97 €
+für 2019: 1 549,35 €
+für 2020: 1 597,38 €)
 
 ## § 23a
 <!-- {"label":"§ 23a","id":"NOR40182394","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
