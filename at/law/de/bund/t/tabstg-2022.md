@@ -62,21 +62,17 @@ language_status: "official"
   - b) beim Eingang aus Drittgebieten der Ort, an dem die Tabakwaren in sinngemäßer Anwendung von Art. 139 des Zollkodex zu gestellen sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40161337","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 4","id":"NOR40194198","since":"2018-04-01","amended_by":"BGBl. I Nr. 90/2017"} -->
 
 **Steuersätze**
 § 4. (1) Die Tabaksteuer beträgt:
 - 1. für Zigaretten
-  - a) wenn die Tabaksteuerschuld nach dem 28. Februar 2014 und vor dem 1. April 2015 entsteht, 41% des Kleinverkaufspreises (§ 5) und 40 Euro je 1 000 Stück;
-  - b) wenn die Tabaksteuerschuld nach dem 31. März 2015 und vor dem 1. April 2016 entsteht, 40% des Kleinverkaufspreises und 45 Euro je 1 000 Stück;
-  - c) wenn die Tabaksteuerschuld nach dem 31. März 2016 und vor dem 1. April 2017 entsteht, 39% des Kleinverkaufspreises und 50 Euro je 1 000 Stück;
-  - d) wenn die Tabaksteuerschuld nach dem 31. März 2017 entsteht, 39% des Kleinverkaufspreises und 53 Euro je 1 000 Stück;
+  - a) wenn die Tabaksteuerschuld nach dem 31. März 2017 und vor dem 1. April 2018 entsteht, 39% des Kleinverkaufspreises (§ 5) und 53 Euro je 1 000 Stück;
+  - b) wenn die Tabaksteuerschuld nach dem 31. März 2018 entsteht, 37,5% des Kleinverkaufspreises und 58 Euro je 1 000 Stück;
 - 2. für Zigarren und Zigarillos 13% des Kleinverkaufspreises, mindestens aber 100 Euro je 1 000 Stück;
 - 3. für Feinschnitt
-  - a) wenn die Tabaksteuerschuld nach dem 28. Februar 2014 und vor dem 1. April 2015 entsteht, 55% des Kleinverkaufspreises (§ 5), mindestens aber 70 Euro je Kilogramm;
-  - b) wenn die Tabaksteuerschuld nach dem 31. März 2015 und vor dem 1. April 2016 entsteht, 56% des Kleinverkaufspreises, mindestens aber 80 Euro je Kilogramm;
-  - c) wenn die Tabaksteuerschuld nach dem 31. März 2016 und vor dem 1. April 2017 entsteht, 56% des Kleinverkaufspreises, mindestens aber 90 Euro je Kilogramm;
-  - d) wenn die Tabaksteuerschuld nach dem 31. März 2017 entsteht, 56% des Kleinverkaufspreises, mindestens aber 100 Euro je Kilogramm;
+  - a) wenn die Tabaksteuerschuld nach dem 31. März 2017 und vor dem 1. April 2018 entsteht, 56% des Kleinverkaufspreises, mindestens aber 100 Euro je Kilogramm;
+  - b) wenn die Tabaksteuerschuld nach dem 31. März 2018 entsteht, 56% des Kleinverkaufspreises, mindestens aber 110 Euro je Kilogramm;
 - 4. für anderen Rauchtabak 34% des Kleinverkaufspreises.
 (2) Für Zigaretten wird der stückbezogene Steueranteil für zwei Zigaretten erhoben, wenn der Tabakstrang, Filter und Mundstück nicht inbegriffen, eine Länge von mehr als 8 cm, jedoch höchstens 11 cm hat. Wenn der Tabakstrang, Filter und Mundstück nicht inbegriffen, eine Länge von mehr als 11 cm hat, wird darüber hinaus der stückbezogene Steueranteil je weitere begonnene 3 cm Länge erhoben.
 (3) Liegt die Tabaksteuerbelastung je 1 000 Stück Zigaretten einer Preisklasse unter 98% der gesamten Tabaksteuerbelastung der Zigaretten des gewichteten Durchschnittspreises (Abs. 4) oder unter 123 Euro je 1 000 Stück Zigaretten, so beträgt die Tabaksteuer für diese Preisklasse 98% der gesamten Tabaksteuerbelastung der Zigaretten des gewichteten Durchschnittspreises, mindestens jedoch 123 Euro je 1 000 Stück. Abs. 6 letzter Satz ist anzuwenden.
