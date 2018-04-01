@@ -413,7 +413,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 aufzubringen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40178512","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 23","id":"NOR40178511","since":"2018-04-01","amended_by":"BGBl. I Nr. 162/2015"} -->
 
 **Beitragsgrundlage**
 § 23. (1) Grundlage für die Bemessung der Beiträge in der Kranken- und Pensionsversicherung ist für die gemäß § 2 Abs. 1 Z 1 und 1a Pflichtversicherten nach Maßgabe der folgenden Bestimmungen
@@ -531,6 +531,20 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 - 2. nach § 2 Abs. 1 Z 3 bis zum Höchstausmaß von 100 %
 - 3. nach § 2 Abs. 1 Z 4 bis zum Höchstausmaß von 50 % des auf die Nebentätigkeit entfallenden Beitragsgrundlagenteiles zulässig. Die Zurechnung ist hinsichtlich jeder betrieblichen Tätigkeit nur auf jeweils eine Person bis zu deren jeweils maßgeblicher Höchstbeitragsgrundlage zulässig.
 
+## § 23c
+<!-- {"label":"§ 23c","id":"NOR40178532","since":"2018-04-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+
+**Berücksichtigung von Zu- und Abschlägen vom Einheitswert**
+§ 23c. (1) Bei Bildung des Versicherungswertes nach § 23 Abs. 2 und 3 sind in einem Einheitswertbescheid bewertete Zuschläge für öffentliche Gelder nach § 35 BewG 1955, Zu- und Abschläge nach § 40 BewG 1955 sowie Zuschläge nach § 48 Abs. 4 Z 3 BewG 1955
+- 1. bei der Person/den Personen zu berücksichtigen, für die der Einheitswertbescheid ausgestellt wurde, und werden bei Verpachtung der bewerteten Flächen nicht mitübertragen;
+- 2. beim Rechtsnachfolger/der Rechtsnachfolgerin zu berücksichtigen, wenn das Eigentum an einem land(forst)wirtschaftlichen Betrieb zur Gänze übertragen wird (§ 191 Abs. 4 BAO);
+- 3. nicht zu berücksichtigen, wenn keine land(forst)wirtschaftlichen Flächen auf eigene Rechnung und Gefahr bewirtschaftet werden;
+- 4. nicht zu berücksichtigen, wenn zum Zeitpunkt der Betriebsaufgabe oder einer wesentlichen Betriebsverringerung die Versicherungsgrenze nach § 2 Abs. 2 oder nach § 3 Abs. 2 dieses Bundesgesetzes oder die für einen Anspruch auf Alterspensionen maßgebliche Grenze nach § 4 Abs. 6 Z 2 APG ausschließlich auf Grund der Anrechnung derartiger Zuschläge erreicht oder überschritten würde.
+(2) Abweichend von Abs. 1 Z 1 sind auf eine konkrete Fläche bezogene Zuschläge nach § 40 BewG 1955 (insbesondere Zuschläge für Sonder- und Obstkulturen in der Form von Dauerkulturen nach § 32 Abs. 4 in Verbindung mit § 40 BewG 1955) für die Dauer der Verpachtung (anteilsmäßig) beim Pächter/bei der Pächterin zu berücksichtigen.
+(3) Die Berücksichtigung der Zuschläge hat bei Vorliegen der Voraussetzungen nach Abs. 1 Z 4 ab dem Zeitpunkt der Betriebsaufgabe oder der wesentlichen Betriebsverringerung längstens bis zur Erlassung eines Einheitswertbescheides mit einem finanzrechtlichen Stichtag nach der Betriebsaufgabe oder wesentlichen Betriebsverringerung zu unterbleiben, wenn ab dem Zeitpunkt der Betriebsaufgabe oder der wesentlichen Betriebsverringerung keine Antragstellung bei der „Agrarmarkt-Austria“ bzw. keine von den regelmäßigen Verhältnissen abweichende Bewirtschaftung nach § 40 BewG 1955 oder nach § 48 Abs. 4 Z 3 BewG 1955 erfolgt. Die betriebsführende Person hat diese Sachverhaltsänderung (Betriebsaufgabe oder wesentliche Betriebsverringerung) dem Versicherungsträger zu melden.
+(4) Abweichend von Abs. 1 Z 4 sind auf eine konkrete Fläche bezogene Zuschläge nach § 40 BewG 1955 (insbesondere Zuschläge für Dauerkulturen wie Sonder- und Obstkulturen nach § 32 Abs. 4 in Verbindung mit § 40 BewG 1955) zu berücksichtigen.
+(5) Wird im Rahmen der Datenübermittlung nach § 217 Abs. 2c eine Antragstellung bei der „Agrarmarkt-Austria“ festgestellt oder sind in einer Mitteilung nach § 217 Abs. 2 Z 6 Zuschläge enthalten, so sind diese Zuschläge abweichend von Abs. 1 Z 4 rückwirkend (ab dem Zeitpunkt des Wegfalls) zu berücksichtigen.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40190617","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
 
@@ -572,7 +586,7 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 (2) Alle für die Beiträge zur Pflichtversicherung geltenden Rechtsvorschriften sind auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
 ## § 24d
-<!-- {"label":"§ 24d","id":"NOR40174420","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 24d","id":"NOR40200488","since":"2018-04-01"} -->
 
 **Rückerstattung von Beiträgen**
 § 24d. (1) BetriebsführerInnen, die der Vollversicherung nach diesem Bundesgesetz unterliegen, haben unter folgenden Voraussetzungen Anspruch auf teilweise Rückerstattung der von ihnen für die nach § 2 Abs. 1 pflichtversicherten Personen zu leistenden Sozialversicherungsbeiträge, wenn deren Einheitswert infolge der sozialversicherungsrechtlichen Wirksamkeit der Hauptfeststellung 2014/2015 (1. Jänner 2017) im Vergleich zum Monat Dezember 2016 eine Steigerung von mehr als 10% erfährt. Der Anspruch auf Beitragsrückerstattung besteht nur dann, wenn dem Versicherungsträger dafür gewidmete Bundesmittel zur Verfügung gestellt werden. Eine Rückerstattung ist für land(forst)wirtschaftliche Betriebe ausgeschlossen,
@@ -5672,7 +5686,7 @@ vermindert wird.
 Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die aus einer bereits zuerkannten Leistung abgeleitet sind, der Stichtag dieser Leistung maßgebend.
 
 ## § 337
-<!-- {"label":"§ 337","id":"NOR40191783","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
+<!-- {"label":"§ 337","id":"NOR40200489","since":"2018-04-01","amended_by":"BGBl. I Nr. 7/2018"} -->
 
 **Übergangsbestimmungen zur Hauptfeststellung 2014**
 § 337. (1) Personen, die am 31. Dezember 2016 nicht der Pflichtversicherung in der Kranken- und Pensionsversicherung nach diesem Bundesgesetz unterliegen und nur durch das sozialversicherungsrechtliche Wirksamwerden der Hauptfeststellung der Einheitswerte für wirtschaftliche Einheiten des land- und forstwirtschaftlichen Vermögens zum 1. Jänner 2014 gemäß § 20c des Bewertungsgesetzes 1955 die Versicherungsgrenze von 1 500 Euro gemäß § 2 Abs. 2 dieses Bundesgesetzes erreichen oder überschreiten, bleiben weiterhin aus der Kranken- und Pensionsversicherung ausgenommen, solange nicht eine flächenmäßige Vergrößerung der am 31. Dezember 2016 bewirtschafteten Betriebsfläche erfolgt. Gleiches gilt für Personen, die zum 31. Dezember 2016 eine Korridorpension, eine Schwerarbeitspension oder eine vorzeitige Alterspension nach diesem oder einem anderen Bundesgesetz beziehen, hinsichtlich der für diese Pensionen maßgeblichen Grenze (§ 4 Abs. 6 Z 2 APG). Als flächenmäßige Vergrößerung ist dabei nur jener Sachverhalt anzusehen, bei dem die nach dem 31. Dezember 2016 eingetretene Vergrößerung einen Ertragswert von zumindest 100 Euro erreicht oder übersteigt. Einer solchen flächenmäßigen Vergrößerung ist die Erhöhung des ideellen Anteils an einer bewirtschafteten Fläche gleichzuhalten.
@@ -5680,7 +5694,7 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (2) Personen, die am 31. Dezember 2016 der Pflichtversicherung in der Kranken- und Pensionsversicherung nach diesem Bundesgesetz unterliegen und nur durch das sozialversicherungsrechtliche Wirksamwerden der Hauptfeststellung der Einheitswerte für wirtschaftliche Einheiten des land- und forstwirtschaftlichen Vermögens zum 1. Jänner 2014 gemäß § 20c des Bewertungsgesetzes 1955 die Versicherungsgrenze von 1 500 Euro gemäß § 2 Abs. 2 dieses Bundesgesetzes unterschreiten, können bis zum 31. Dezember 2018 bei der Sozialversicherungsanstalt der Bauern beantragen, dass ihre Pflichtversicherung aufrecht bleibt, solange nicht eine flächenmäßige Verringerung der am 31. Dezember 2016 bewirtschafteten Betriebsfläche erfolgt. Als flächenmäßige Verringerung ist dabei nur jener Sachverhalt anzusehen, bei dem die nach dem 31. Dezember 2016 eingetretene Verringerung einen Ertragswert von zumindest 100 Euro erreicht oder übersteigt. Einer solchen flächenmäßigen Verringerung ist die Verringerung des ideellen Anteils an einer bewirtschafteten Fläche gleichzuhalten.
 
 ## § 338
-<!-- {"label":"§ 338","id":"NOR40191784","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
+<!-- {"label":"§ 338","id":"NOR40200490","since":"2018-04-01","amended_by":"BGBl. I Nr. 7/2018"} -->
 
 § 338. (1) Personen, die am 31. Dezember 2016 nicht der Pflichtversicherung in der Unfallversicherung nach diesem Bundesgesetz unterliegen und nur durch das sozialversicherungsrechtliche Wirksamwerden der Hauptfeststellung der Einheitswerte für wirtschaftliche Einheiten des land- und forstwirtschaftlichen Vermögens zum 1. Jänner 2014 gemäß § 20c des Bewertungsgesetzes 1955 die Versicherungsgrenze von 150 Euro gemäß § 3 Abs. 2 dieses Bundesgesetzes erreichen oder überschreiten, bleiben weiterhin aus der Unfallversicherung ausgenommen, solange nicht eine flächenmäßige Vergrößerung der am 31. Dezember 2016 bewirtschafteten Betriebsfläche erfolgt. Als flächenmäßige Vergrößerung ist dabei nur jener Sachverhalt anzusehen, bei dem die nach dem 31. Dezember 2016 eingetretene Vergrößerung einen Ertragswert von zumindest 100 Euro erreicht oder übersteigt.
 (2) Personen, die am 31. Dezember 2016 der Pflichtversicherung in der Unfallversicherung nach diesem Bundesgesetz unterliegen und nur durch das sozialversicherungsrechtliche Wirksamwerden der Hauptfeststellung der Einheitswerte für wirtschaftliche Einheiten des land- und forstwirtschaftlichen Vermögens zum 1. Jänner 2014 gemäß § 20c des Bewertungsgesetzes 1955 die Versicherungsgrenze von 150 Euro gemäß § 3 Abs. 2 dieses Bundesgesetzes unterschreiten, können bis zum 31. Dezember 2018 bei der Sozialversicherungsanstalt der Bauern beantragen, dass ihre Pflichtversicherung aufrecht bleibt, solange nicht eine flächenmäßige Verringerung der am 31. Dezember 2016 bewirtschafteten Betriebsfläche erfolgt. Als flächenmäßige Verringerung ist dabei nur jener Sachverhalt anzusehen, bei dem die nach dem 31. Dezember 2016 eingetretene Verringerung einen Ertragswert von zumindest 100 Euro erreicht oder übersteigt.
@@ -5802,7 +5816,7 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (3) § 81 Abs. 4 tritt mit Ablauf des 31. Dezember 2015 außer Kraft. Der Kostenersatz nach § 81 Abs. 4 für das Kalenderjahr 2015 ist nicht zu entrichten.
 
 ## § 354
-<!-- {"label":"§ 354","id":"NOR40191785","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
+<!-- {"label":"§ 354","id":"NOR40200491","since":"2018-04-01","amended_by":"BGBl. I Nr. 7/2018"} -->
 
 **Schlussbestimmungen zu Art. 3 Teil 1 des Bundesgesetzes BGBI. I Nr. 162/2015 (44. Novelle)**
 § 354. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 in Kraft:
