@@ -5799,14 +5799,6 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 - 3. mit dem nach § 675 Abs. 3 ASVG durch Verordnung der Bundesministerin für Gesundheit festgestellten Zeitpunkt, jedoch jedenfalls nicht vor 1. Jänner 2016, die §§ 24 Abs. 1 in der Fassung der Z 2 sowie 26 Abs. 1 und 2 in der Fassung der Z 5 und 8.
 (2) Die §§ 24a und 24d samt Überschriften, 26 Abs. 1a sowie 309 Abs. 1 Z 2 treten mit Ablauf des 31. Dezember 2015 außer Kraft.
 
-## § 351
-<!-- {"label":"§ 351","id":"NOR40174422","since":"2015-08-15"} -->
-
-**Schlussbestimmungen zu Art. 16 Teil 2 des Bundesgesetzes BGBl. I Nr. 118/2015**
-§ 351. (1) Der § 24d in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 tritt mit 1. Jänner 2017 in Kraft.
-(2) Der Zuschuss nach § 24d in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 ist erstmals bei der Beitragsvorschreibung für das vierte Quartal 2018 für die Jahre 2016 bis 2018 gemeinsam durch Gegenverrechnung flüssig zu machen.
-(3) Je Kalenderjahr werden die Aufwendungen für die Rückerstattung von Beiträgen nach § 24d in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 in der Höhe von 15 Mio. Euro aus dem Aufkommen an veranlagter Einkommensteuer getragen. Darüber hinaus sind diese Aufwendungen aus Mitteln der Krankenversicherung nach diesem Bundesgesetz zu tragen.
-
 ## § 352
 <!-- {"label":"§ 352","id":"NOR40174423","since":"2015-08-14","amended_by":"BGBl. I Nr. 113/2015"} -->
 
@@ -5914,6 +5906,17 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 (3) Bezieht eine Person zwei oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, die zum Gesamtpensionseinkommen nach Abs. 2 zählen, so ist der Erhöhungsbetrag nach Abs. 1 auf die einzelne Pension im Verhältnis der Pensionen zueinander aufzuteilen.
 (4) Abweichend von den §§ 141 Abs. 2 und 357 Abs. 2 sind die Ausgleichszulagenrichtsätze für das Kalenderjahr 2018 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,022 zu vervielfachen.
 (5) Rechtsträger, die Leistungen nach Abs. 2 dritter Satz auszahlen, haben die Höhe dieser Leistungen dem Versicherungsträger mitzuteilen, wenn dieser für die gesetzliche Pension leistungszuständig ist. Der Versicherungsträger hat sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
+
+## § 363
+<!-- {"label":"§ 363","id":"NOR40200493","since":"2018-04-05","amended_by":"BGBl. I Nr. 7/2018"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 7/2018**
+§ 363. (1) Soweit nach sozialversicherungsrechtlichen Vorschriften Einheitswerte land- und forstwirtschaftlicher Betriebe heranzuziehen sind, sind in Verbindung mit § 86 Abs. 13 BewG. 1955 in der Fassung BGBl. I Nr. 112/2012, Änderungen dieser Einheitswerte anlässlich der Hauptfeststellung zum 1. Jänner 2014 für die Zeit vor dem 1. April 2018 nicht zu berücksichtigen. Dies gilt ebenso für nachfolgende Fortschreibungen dieser Einheitswerte und Nachfeststellungen (§§ 21 und 22 BewG. 1955) jeweils zum 1. Jänner 2015, 1. Jänner 2016, 1. Jänner 2017 und 1. Jänner 2018.
+(2) Die §§ 24d, 337, 338 und 354 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2018 sowie § 23 Abs. 3 und § 23c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 treten mit 1. April 2018 in Kraft.
+(3) Der Zuschuss nach § 24d in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2018 ist erstmals bei der Beitragsvorschreibung für das vierte Quartal 2018 für die Jahre 2016 bis 2018 gemeinsam durch Gegenverrechnung flüssig zu machen.
+(4) Je Kalenderjahr werden die Aufwendungen für die Rückerstattung von Beiträgen nach § 24d in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2018 in der Höhe von 15 Mio. Euro aus dem Aufwand an veranlagter Einkommenssteuer getragen. Der auf den einzelnen Betrieb entfallende Rückerstattungsbetrag ist gemäß § 24d Abs. 2 rechnerisch zu ermitteln, sobald die Anzahl der in Betracht kommenden Betriebe endgültig feststeht. Ist dies zum Zeitpunkt der erstmaligen Flüssigmachung (Abs. 2) noch nicht möglich, ist der Rückerstattungsbetrag vorerst so anzusetzen, dass sich nötigenfalls eine Nach- jedoch keine Überzahlung ergibt.
+(5) Personen, die sich vor Verlautbarung dieses Bundesgesetzblattes aufgrund der geltenden Rechtslage (sozialversicherungsrechtliche Wirksamkeit der Hauptfeststellung 2014/2015 mit 1. Jänner 2017) von der Pflichtversicherung nach diesem Bundesgesetz abgemeldet haben und die Unterschreitung der Versicherungsgrenze lediglich durch das Wirksamwerden der Hauptfeststellung bedingt war, bleiben weiterhin ausgenommen, solange sich der maßgebliche Sachverhalt für die Ausscheidung aus der Pflichtversicherung nicht ändert. Ebenso bleiben Personen, die sich vor Verlautbarung dieses Bundesgesetzblattes aufgrund der geltenden Rechtslage (sozialversicherungsrechtlichen Wirksamkeit der Hauptfeststellung 2014/2015 mit 1. Jänner 2017) zur Pflichtversicherung nach diesem Bundesgesetz angemeldet haben und das Erreichen oder Überschreiten der Versicherungsgrenze lediglich durch das Wirksamwerden der Hauptfeststellung bedingt war, weiterhin pflichtversichert, solange sich der maßgebliche Sachverhalt für die Einbeziehung in die Pflichtversicherung nicht ändert.
+6) § 2 Abs. 1 Z 1 und Anlage 2 Z 1.1 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2018 treten rückwirkend am 18. Juli 2017 in Kraft. Im Zeitraum von 18. Juli 2017 bis 31. März 2018 besteht keine Beitragspflicht für diese Tätigkeiten.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
