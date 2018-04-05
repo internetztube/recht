@@ -238,7 +238,7 @@ Es sind Indikatoren festzulegen, anhand derer die Erreichung von bestimmten Leis
   - k) in Bezug auf Studien für das Lehramt an Schulen bzw. Berufstätigkeiten an elementarpädagogischen Bildungseinrichtungen: Grundlage der Leistungsvereinbarung ist bei neu eingerichteten Studien eine positive Stellungnahme des Qualitätssicherungsrates für Pädagoginnen- und Pädagogenbildung.
 - 2. die Leistungsverpflichtung des Bundes: Zuteilung des Globalbudgets aufgegliedert in die Teilbeträge gemäß § 12a Abs. 2 Z 1 bis 3 mit Ausnahme jener Beträge, die aufgrund der wettbewerbsorientierten Indikatoren vergeben werden. Letztere werden für die jeweilige Leistungsvereinbarungsperiode vorabgeschätzt, die Zuteilung der endgültigen Beträge erfolgt jährlich im Nachhinein;
 - 3. Inhalt, Ausmaß und Umfang der Ziele sowie Zeitpunkt der Zielerreichung;
-- 4. Aufteilung der Zuweisung des Grundbudgets auf das Budgetjahr;
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 8/2018)
 - 5. Maßnahmen im Falle der Nichterfüllung der Leistungsvereinbarung;
 - 6. Berichtswesen und Rechenschaftslegung.
 (3) Die Leistungsvereinbarung kann bei gravierenden Veränderungen der ihr zugrunde liegenden Rahmenbedingungen sowie für besondere Finanzierungserfordernisse, zB für bestimmte Vorhaben zur Schaffung oder Unterstützung eines nationalen Hochschulraumes, einvernehmlich abgeändert werden. Kommt es zu keiner einvernehmlichen Abänderung, kann die Schlichtungskommission (§ 13a) angerufen werden. Liegt eine gravierende Veränderung der zugrunde liegenden Rahmenbedingungen vor, hat die Schlichtungskommission unter sinngemäßer Anwendung des Abs. 8 eine abgeänderte Leistungsvereinbarung zu erlassen.
