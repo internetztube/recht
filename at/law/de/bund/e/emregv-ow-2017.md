@@ -104,10 +104,11 @@ zu messen.
 § 7. Für registerpflichtige Personen, die in den Jahren 2015 oder 2016 Jahresfrachten prioritärer Stoffe nach der EmRegV-OW durch Einzelmessungen ermittelt und ins EMREG-OW gemeldet haben, sind bis zum Berichtsjahr 2022 die Frachten jener Stoffe zu berechnen und zu melden, die zuletzt als Stoffe der Kategorie B nach der EmRegV-OW zu messen waren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40196195","since":"2018-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40200958","since":"2018-04-07","amended_by":"BGBl. II Nr. 63/2018"} -->
 
 **Inkrafttreten; Außerkrafttreten**
-§ 8. Diese Verordnung tritt mit 1. Jänner 2018 in Kraft. Gleichzeitig tritt die EmRegV-OW, BGBl. II Nr. 29/2009, außer Kraft.
+§ 8. (1) Diese Verordnung tritt mit 1. Jänner 2018 in Kraft. Gleichzeitig tritt die EmRegV-OW, BGBl. II Nr. 29/2009, außer Kraft.
+(2) Anlage C in der Fassung der Verordnung BGBl. II Nr. 63/2018 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40196196","since":"2018-01-01"} -->
@@ -382,14 +383,14 @@ Wasserwirtschaftliche Bewegungsdaten:
 - 2) Summe aus Acenaphthen, Acenaphthylen, Anthracen, Benzo[a]anthracen, Benzo[a]pyren, Benzo[b]fluoranthen, Benzo[g,h,i]perylen, Benzo[k]fluoranthen, Chrysen, Dibenzo[a,h]anthracen, Fluoranthen, Fluoren, Indeno[1,2,3-cd]pyren, Naphthalin, Phenanthren, Pyren; nicht alle Einzelsubstanzen sind als PS eingestuft
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40196198","since":"2018-01-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40200959","since":"2018-04-07","amended_by":"BGBl. II Nr. 63/2018"} -->
 
 **Anlage C**
 **Zuordnung der prioritären Stoffe zu (Ab)Wasserherkunftsbereichen gemäß AAEV in Kombination mit Kategorien von Tätigkeiten entsprechend Anhang 1 der IE-RL 2010/75/EU**
 | AAEV-Code | Herkunftsbereich des Abwassers (§ 4 Abs. 2 AAEV) | IE-RL Code | Kategorien von Tätigkeiten (Anhang I IE-RL) | relevante prioritäre Stoffe |
-| 1.1 | Abwasser aus Abwasserreinigungsan-lagen für Siedlungsge-biete sowie für Einzel-objekte mit einem Bemessungswert größer 10 000 EW₆₀ | -- | Nickel, Nonylphenole, Quecksilber |
-| 2.1 | Abwasser aus der Erzeugung von gebleichtem Zellstoff | 6.1.a) | Herstellung von folgenden Produkten in Industrieanlagen: a) Zellstoff aus Holz oder anderen Faserstoffen | Blei, Cadmium, Dioxine und dioxinähnliche Verbindungen, Nickel, Nonylphenole, Quecksilber |
-| 2.2 | Abwasser aus der Erzeugung von Papier und Pappe | 6.1.b) | b) Papier oder Pappe mit einer Produktionskapazität von über 20 t pro Tag; | Blei, Cadmium, C10-C13-Chloralkane, DEHP, Nickel, Nonylphenole, Octylphenole, Pentachlorphenol, Quecksilber, Tributylzinnverbindungen, Trichlormethan |
+| 1.1 | Abwasser aus Abwasserreinigungsan-lagen für Siedlungsge-biete sowie für Einzel-objekte mit einem Bemessungswert größer 10 000 EW60 | -- | Nickel, Nonylphenole, Quecksilber |
+| 2.1 | Abwasser aus der Herstellung von Zellstoff und Papier | 6.1.a) | Herstellung von folgenden Produkten in Industrieanlagen: a) Zellstoff aus Holz oder anderen Faserstoffen | Blei, Cadmium, Dioxine und dioxinähnliche Verbindungen, Nickel, Nonylphenole, Quecksilber |
+| 6.1.b) | b) Papier oder Pappe mit einer Produktionskapazität von über 20 t pro Tag; | Blei, Cadmium, C10-C13-Chloralkane, DEHP, Nickel, Nonylphenole, Octylphenole, Pentachlorphenol, Quecksilber, Tributylzinnverbindungen, Trichlormethan |
 | 3.1 | Abwasser aus Gerbereien, Lederfabriken und Pelzzurichtereien | 6.3 | Gerben von Häuten oder Fellen mit einer Verarbeitungskapazität von mehr als 12 t Fertigerzeugnissen pro Tag | Blei, Cypermethrin, Naphthalin, Nickel, Quecksilber, Tributylzinnverbindungen |
 | 3.2 | Abwasser aus Textilveredelungs- und -behandlungsbetrieben | 6.2 | Vorbehandlung (Waschen, Bleichen, Mercerisieren) oder Färben von Textilfasern oder Textilien mit einer Verarbeitungskapazität von über 10 t pro Tag | Blei, DEHP, Naphthalin, Nickel, Nonylphenole, Octylphenole |
 | 4.1 | Abwasser aus Kühlsystemen und Dampferzeugern | 1.1 | Verbrennung von Brennstoffen in Anlagen mit einer Feuerungswärmeleistung von 50 MW oder mehr | Benzol, Dioxine und dioxinähnliche Verbindungen, Naphthalin, Nickel, Nonylphenole, Quecksilber, Tributylzinnverbindungen, Trichlormethan |
