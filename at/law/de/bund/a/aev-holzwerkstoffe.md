@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus der Herstellung von Holzwerkstoffen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40041306","since":"2004-05-28"} -->
+<!-- {"label":"§ 1","id":"NOR40200956","since":"2018-04-07","amended_by":"BGBl. II Nr. 63/2018"} -->
 
 § 1. (1) Im Sinne dieser Verordnung ist
 - 1. Holzwerkstoff: Aus Holzteilen oder Bestandteilen des Holzes hergestelltes plattenförmiges Halbzeug.
@@ -27,7 +27,7 @@ language_status: "official"
 - 2. Herstellen von Holzfaserplatten im Nass- oder Trockenverfahren;
 - 3. Reinigen von Abluft und wässrigen Kondensaten aus Tätigkeiten der Z 1 und 2.
 (4) Abs. 2 gilt nicht für die Einleitung von
-- 1. Abwasser aus der Herstellung von Papier und Pappe (§ 4 Abs. 2 Z 2.2 AAEV);
+- 1. Abwasser aus der Herstellung von Zellstoff und Papier (§ 4 Abs. 2 Z 2.1 AAEV);
 - 2. Abwasser aus Kühlsystemen und Dampferzeugern (§ 4 Abs. 2 Z 4.1 AAEV);
 - 3. Abwasser aus der Wasseraufbereitung (§ 4 Abs. 2 Z 4.4 AAEV);
 - 4. häuslichem Abwasser aus Betrieben gemäß Abs. 3.
@@ -82,10 +82,11 @@ Toxizität (Nr. 2), Ammonium (Nr. 5), AOX (Nr. 11), Summe der Kohlenwasserstoffe
 (4) Probenahme und Analyse für einen Parameter des Anhangs A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den in Anhang B enthaltenen Methodenvorschriften durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40041310","since":"2004-05-28"} -->
+<!-- {"label":"§ 5","id":"NOR40200957","since":"2018-04-07","amended_by":"BGBl. II Nr. 63/2018"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 2, die nach dem 3. Dezember 1997 erstmalig wasserrechtlich bewilligt wurde, hat innerhalb von fünf Jahren den Emissionsbegrenzungen des § 1 sowie des Anhangs A zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach Ablauf des Tages der Kundmachung in Kraft. Die Verordnung über die Begrenzung von Abwasseremissionen aus der Herstellung von Holzfaserplatten (AEV Holzfaserplatten), BGBl. Nr. 671/1996, tritt mit In-Kraft-Treten dieser Verordnung außer Kraft.
+(3) § 1 Abs. 4 Z 1 in der Fassung der Verordnung BGBl. II Nr. 63/2018 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40041311","since":"2004-05-28"} -->
