@@ -127,7 +127,7 @@ Bei der Kondensation von Wasserdampf entstehendes Wasser ausgenommen Niederschla
 (14) Die Stellen, an denen Abwasser in ein Fließgewässer eingeleitet wird, sollen so ausgewählt werden, daß die Auswirkungen auf das Fließgewässer im unmittelbaren Bereich der Einleitungen möglichst gering gehalten werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12139518","since":"1996-04-20"} -->
+<!-- {"label":"§ 4","id":"NOR40200954","since":"2018-04-07","amended_by":"BGBl. II Nr. 63/2018"} -->
 
 **Allgemeine Begrenzung von Abwasseremissionen und deren Anwendungsbereich**
 § 4. (1) Die Wasserrechtsbehörde hat auf Grund der Herkunft eines Abwassers sowie auf Grund der für seine Beschaffenheit maßgeblichen Inhaltsstoffe und Eigenschaften jene Parameter auszuwählen, welche zur Überwachung der Abwasserbeschaffenheit eingesetzt werden. Maßgeblich für die Parameterauswahl ist ein Inhaltsstoff oder eine Eigenschaft, wenn er (sie) für das Abwasser typisch und kennzeichnend ist, er (sie) im Abwasser tatsächlich auftritt und bei ihm (ihr) die Gefahr der Überschreitung einer verordneten Emissionsbegrenzung besteht. Bei der wasserrechtlichen Bewilligung einer Einleitung eines Abwassers in ein Fließgewässer oder in eine öffentliche Kanalisation (§ 32 Abs. 4 WRG 1959) sind für diese ausgewählten maßgeblichen Parameter die in Anlage A festgelegten Emissionsbegrenzungen vorzuschreiben. Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser in eine öffentliche Abwasserreinigungsanlage sind für diese Parameter ebenfalls die in Anlage A Spalte II festgelegten Emissionsbegrenzungen vorzuschreiben, sofern nicht das Abwasser vom Ort des Anfalles mittels eines ausschließlich dafür bestimmten Kanales eingeleitet und laufend überwacht wird und bei der wasserrechtlichen Bewilligung für die betroffene öffentliche Abwasserreinigungsanlage auf diese Einleitung mit einer gesonderten Festlegung hinsichtlich der Mitreinigung dieses Abwassers Bedacht genommen wurde.
@@ -136,9 +136,9 @@ Bei der Kondensation von Wasserdampf entstehendes Wasser ausgenommen Niederschla
 - 1.2 Abwasser aus Abwasserreinigungsanlagen für Siedlungsgebiete sowie für Einzelobjekte mit Anschlußgrößen kleiner oder gleich 50 EW tief 60
 - 1.3 Abwasser aus Abwasserreinigungsanlagen für Einzelobjekte in Extremlage
 - 1.4 Abwasser aus Krankenanstalten, Pflegeanstalten, Kuranstalten und Heilbädern
-- 2.1 Abwasser aus der Erzeugung von gebleichtem Zellstoff
-- 2.2 Abwasser aus der Erzeugung von Papier und Pappe
-- 2.3 Abwasser aus der Herstellung von Holzfaserplatten
+- 2.1 Abwasser aus der Herstellung von Zellstoff und Papier
+- 2.2 Abwasser aus der Herstellung von Holzfaserplatten
+(Anm.: Z 2.3 aufgehoben durch Art. I Z 1, BGBl. Nr. 63/2018)
 - 3.1 Abwasser aus Gerbereien, Lederfabriken und Pelzzurichtereien
 - 3.2 Abwasser aus Textilveredelungs- und -behandlungsbetrieben
 - 4.1 Abwasser aus Kühlsystemen und Dampferzeugern
@@ -286,10 +286,11 @@ bezieht sich auf die Beschaffenheit des Abwassers im Ablauf der Teilstromreinigu
 (4) Für eine rechtmäßig bestehende Einleitung einer Abwassermischung, die gemäß § 4 Abs. 5 Z 1 (Zuordnung) beurteilt werden kann, gilt je nach Zuordnung entweder Anlage D oder die in der maßgeblichen Verordnung nach § 4 Abs. 3 vorgesehene Anpassungsregelung. Muß die Abwassermischung gemäß § 4 Abs. 5 Z 2 oder 3 (Mischungsrechnung oder individuelle Festlegung) beurteilt werden, so beginnt die Anpassung mit der kürzesten in den maßgeblichen Verordnungen nach § 4 Abs. 3 festgelegten Frist oder der in Anlage D festgelegten Frist, wenn alle für die Abwassermischung maßgeblichen Verordnungen nach § 4 Abs. 3 in Kraft getreten sind. Wird bei einem Teilstrom einer Abwassermischung die Emissionsbegrenzung für einen maßgeblichen gefährlichen Abwasserinhaltsstoff nach § 4 Abs. 7 Z 1 festgelegt, so ist auch die Anpassungsregelung der für den Teilstrom geltenden Verordnung nach § 4 Abs. 3 anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12139523","since":"1996-04-20"} -->
+<!-- {"label":"§ 9","id":"NOR40200955","since":"2018-04-07","amended_by":"BGBl. II Nr. 63/2018"} -->
 
 **Inkrafttreten**
-§ 9. Die Verordnung über die Allgemeine Begrenzung von Abwasseremissionen in Fließgewässer und öffentliche Kanalisationen, BGBl. Nr. 179/1991, sowie der Abschnitt I des BGBl. Nr. 537/1993 treten mit Inkrafttreten dieser Verordnung außer Kraft.
+§ 9. (1) Die Verordnung über die Allgemeine Begrenzung von Abwasseremissionen in Fließgewässer und öffentliche Kanalisationen, BGBl. Nr. 179/1991, sowie der Abschnitt I des BGBl. Nr. 537/1993 treten mit Inkrafttreten dieser Verordnung außer Kraft.
+(2) § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 63/2018 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12139524","since":"1996-04-20"} -->
