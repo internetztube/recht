@@ -13,10 +13,10 @@ language_status: "official"
 # Prüf- und Begutachtungsstellenverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40100074","since":"2008-07-09","amended_by":"BGBl. II Nr. 240/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40200979","since":"2018-04-10","amended_by":"BGBl. II Nr. 65/2018"} -->
 
 **1. Abschnitt**
-**Besondere Überprüfung**
+**Besondere Überprüfung, Kostenersatz**
 **Einrichtungen für die Überprüfung**
 § 1. (1) Sachverständige gemäß § 125 des Kraftfahrgesetzes 1967 (KFG 1967), bei denen ein Gutachten gemäß § 57 Abs. 2 KFG 1967 eingeholt wird, und gemäß § 57 Abs. 4 KFG 1967 ermächtigte Stellen müssen über die in Anlage 2a für die jeweiligen Fahrzeugkategorien vorgesehenen Einrichtungen verfügen. Diese sind bei besonderen Überprüfungen zu verwenden.
 (2) Das gemäß § 57 Abs. 1 KFG 1967 abzugebende Gutachten ist automatisationsunterstützt zu erstellen. Die Inhalte der Prüfpositionen müssen zumindest dem Muster der Anlage 1 entsprechen. Solcherart erstellte Gutachten müssen EDV-mäßig verarbeitbar sein. Das Programm zur Erstellung des Gutachtens und die Form des Datensatzes bedürfen der Genehmigung durch den Bundesminister für Verkehr, Innovation und Technologie.
@@ -115,19 +115,20 @@ Die Grundausbildung gemäß Z 1, die Schulung gemäß Z 2 sowie die Erweiterungs
 Die Weiterbildung gemäß Z 1 wird von der Bundeskammer der Architekten und Ingenieurkonsulenten, den gemäß § 57a Abs. 2 KFG 1967 ermächtigten Vereinen und den einschlägigen Fachorganisationen der Wirtschaftskammer Österreich in Abstimmung mit dem zuständigen Landeshauptmann durchgeführt. Über den erfolgreichen Besuch der in Z 1 und 2 genannten Kurse ist der Behörde im Zuge der Revisionen gemäß § 15, sonst auf Verlangen ein Nachweis vorzulegen. Als Stichtag für die Weiterbildung gilt das Datum der Absolvierung der Grundschulung bzw. der letzten absolvierten Weiterbildung. Wird bis zum Ablauf der Frist für die nächste fällige Weiterbildung diese nicht absolviert, so darf diese Person bis zur Nachholung der Weiterbildung noch für einen Zeitraum von vier Monaten als geeignete Person zur Durchführung von Begutachtungen eingesetzt werden. Wird die erforderliche Weiterbildung nicht innerhalb von weiteren drei Jahren ab dem Zeitpunkt durchgeführt, bis zu dem die Person noch als geeignete Person tätig sein durfte, so ist die Grundschulung gemäß Abs. 3 Z 1 bis 3 (Grundausbildung gemäß Z 1, Schulung gemäß Z 2, Erweiterungsschulung gemäß Z 3) zu absolvieren.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40100076","since":"2008-07-09","amended_by":"BGBl. II Nr. 240/2008"} -->
+<!-- {"label":"§ 4","id":"NOR40200980","since":"2018-04-10","amended_by":"BGBl. II Nr. 65/2018"} -->
 
 **Einrichtungen für die Begutachtung**
-§ 4. (1) Ziviltechniker oder Ingenieurbüros des einschlägigen Fachgebietes, Vereine oder zur Reparatur von Kraftfahrzeugen oder Anhängern berechtigte Gewerbetreibende müssen für jede Begutachtungsstelle wenigstens über die in Anlage 2a für die Begutachtung der jeweiligen Fahrzeugkategorien vorgesehenen Einrichtungen verfügen. Diese sind bei der Durchführung von wiederkehrenden Begutachtungen zu verwenden.
+§ 4. (1) Ziviltechniker oder Ingenieurbüros des einschlägigen Fachgebietes, Vereine oder zur Reparatur von Kraftfahrzeugen oder Anhängern berechtigte Gewerbetreibende müssen für jede Begutachtungsstelle wenigstens über die in Anlage 2a für die Begutachtung der jeweiligen Fahrzeugkategorien vorgesehenen Einrichtungen verfügen. Diese sind bei der Durchführung von wiederkehrenden Begutachtungen zu verwenden. Die jeweils technisch niederwertige Einrichtung kann bei Vorhandensein einer technisch höherwertigen Einrichtung durch diese ersetzt werden (etwa Bremsverzögerungsmessgerät durch geeigneten Rollenbremsprüfstand).
 (2) Bei Verwendung von Geräten, bei denen ein Ausdruck von Messergebnissen vorgeschrieben ist, ist der Messschrieb mit den Ergebnissen dem Prüfgutachten zuordenbar aufzubewahren. Die Aufbewahrung kann auch in elektronischer Form erfolgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40148738","since":"2013-03-08","amended_by":"BGBl. II Nr. 70/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40200981","since":"2018-04-10","amended_by":"BGBl. II Nr. 65/2018"} -->
 
 **Begutachtungsformblatt**
-§ 5. (1) Das auf Grund der wiederkehrenden Begutachtung gemäß § 57a Abs. 4 KFG 1967 auszustellende Gutachten ist auf einem Begutachtungsformblatt auszustellen. Die Inhalte der Prüfpositionen müssen zumindest dem Muster der Anlage 1 entsprechen, wobei nur die jeweils festgestellten Mängel aufgedruckt werden müssen. Die komplette Liste der möglichen Mängel ist in der ermächtigten Stelle an gut einsehbarer Stelle auszuhängen oder als Info-Blatt aufzulegen. Auf dem Begutachtungsformblatt muss die ermächtigte Stelle nachvollziehbar erkennbar sein. Dies hat jedenfalls durch Verwendung des Begutachtungsstellenstempels (Abs. 3) zu erfolgen. Das Layout der Begutachtungsformblätter bedarf der Genehmigung durch die Bundesministerin für Verkehr, Innovation und Technologie.
+§ 5. (1) Das auf Grund der wiederkehrenden Begutachtung gemäß § 57a Abs. 4 KFG 1967 auszustellende Gutachten ist auf einem Begutachtungsformblatt auszustellen. Die Inhalte der Prüfpositionen müssen zumindest dem Muster der Anlage 1 entsprechen, wobei nur die jeweils festgestellten Mängel aufgedruckt werden müssen. Die komplette Liste der möglichen Mängel ist in der ermächtigten Stelle an gut einsehbarer Stelle auszuhängen oder als Info-Blatt aufzulegen. Auf dem Begutachtungsformblatt muss die ermächtigte Stelle nachvollziehbar erkennbar sein. Das Layout der Begutachtungsformblätter bedarf der Genehmigung durch den Bundesminister für Verkehr, Innovation und Technologie.
 (2) Zur Begutachtung von Fahrzeugen ermächtigte Stellen müssen sicherstellen, dass die Erstellung des Begutachtungsformblattes automationsunterstützt erfolgt und dass die solcherart erstellten und ausgefüllten Formblätter EDV-mäßig verarbeitbar sind. Der Begutachtungsdatensatz ist von den ermächtigten Stellen regelmäßig zu sichern und den Organen des Landeshauptmannes bei Revisionen zugänglich zu machen. Das Programm zur Erstellung des Begutachtungsformblattes und die Form des Datensatzes bedürfen der Genehmigung durch den Bundesminister für Verkehr, Innovation und Technologie. Die ermächtigten Stellen haben stets eine solche Programmversion zu verwenden, mit der alle relevanten Daten erfasst und übergeben werden können. Im Falle von up-date-Versionen muss diese spätestens ein Jahr nach Genehmigung dieser Version durch den Bundesminister für Verkehr, Innovation und Technologie verwendet werden.
-(3) Der Landeshauptmann hat den zur wiederkehrenden Begutachtung ermächtigten Stellen eine Begutachtungsstellennummer zuzuweisen. Die Begutachtungsstellenstempel müssen dem Muster der Anlage 3 entsprechen und dürfen ausschließlich auf dem im Begutachtungsformblatt dafür vorgesehenen Raum oder in Fällen ausdrücklicher gesetzlicher oder verordnungsmäßiger Ermächtigung verwendet werden. Der Ermächtigte hat dem Landeshauptmann unverzüglich ein Muster des Abdruckes des Begutachtungsstellenstempels zu übermitteln und die Anzahl der in der Begutachtungsstelle verwendeten Begutachtungsstellenstempel bekanntzugeben. Im Falle der Zurücklegung, des Widerrufes oder bei Erlöschen der Ermächtigung sind sämtliche Begutachtungsstellenstempel unverzüglich dem Landeshauptmann abzuliefern oder auf dessen Anordnung auszufolgen. Die Ablieferung begründet keinen Anspruch auf Entschädigung.
+(2a) Die Felddefinitionen der eingesetzten Begutachtungsprogramme müssen für die Übermittlung der Dateneinlieferung in die Begutachtungsplakettendatenbank (ZBD) den vom Bundesminister für Verkehr, Innovation und Technologie für die ZBD erstellten Vorgaben entsprechen und diese Kompatibilität muss im Vorfeld der Genehmigung des Programmes geprüft werden.
+(3) Der Landeshauptmann hat den zur wiederkehrenden Begutachtung ermächtigten Stellen eine Begutachtungsstellennummer zuzuweisen. Auf Antrag hat der Landeshauptmann auch den in § 57a Abs. 1b KFG 1967 genannten Stellen eine Begutachtungsstellennummer zuzuweisen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40100079","since":"2008-07-09","amended_by":"BGBl. II Nr. 240/2008"} -->
@@ -194,7 +195,7 @@ _____________________________________________________________________
 (3) Das Anbringen mehrerer Begutachtungsplaketten an einem Fahrzeug nebeneinander oder aufeinander ist unzulässig.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40172667","since":"2016-02-01","amended_by":"BGBl. II Nr. 200/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40200984","since":"2018-04-10","amended_by":"BGBl. II Nr. 65/2018"} -->
 
 **3. Abschnitt**
 **Durchführung der Überprüfung und Begutachtung von Fahrzeugen**
@@ -204,15 +205,15 @@ _____________________________________________________________________
 - 1. Ohne Mängel:
 Fahrzeuge, die keine Mängel aufweisen, die nicht übermäßigen Lärm, Rauch, üblen Geruch oder schädliche Luftverunreinigungen verursachen und die den gesetzlichen Vorschriften entsprechen.
 - 2. Leichte Mängel (LM):
-Fahrzeuge mit Mängeln, die keinen nennenswerten Einfluß auf die Verkehrs- und Betriebssicherheit des Fahrzeuges haben, nicht übermäßigen Lärm, Rauch, üblen Geruch oder schädliche Luftverunreinigungen verursachen und bei denen eine kurzzeitige Abweichung von den gesetzlichen Vorschriften hingenommen werden kann. Diese Fahrzeuge weisen dann die Voraussetzung zur Erlangung einer Begutachtungsplakette gemäß § 57a Abs. 5 KFG 1967 bzw. der Bestätigung gemäß § 57 Abs. 6 KFG 1967 auf. Bei Fahrzeugen mit leichten Mängeln ist der Fahrzeuglenker oder Zulassungsbesitzer darauf hinzuweisen, daß diese Mängel behoben werden müssen.
+Fahrzeuge mit Mängeln, die keinen nennenswerten Einfluß auf die Verkehrs- und Betriebssicherheit des Fahrzeuges haben, nicht übermäßigen Lärm, Rauch, üblen Geruch oder schädliche Luftverunreinigungen verursachen und bei denen eine kurzzeitige Abweichung von den gesetzlichen Vorschriften hingenommen werden kann. Diese Fahrzeuge weisen dann die Voraussetzung zur Erlangung einer Begutachtungsplakette gemäß § 57a Abs. 5 KFG 1967 bzw. der Bestätigung gemäß § 57 Abs. 6 KFG 1967 auf. Bei Fahrzeugen mit leichten Mängeln ist der Fahrzeuglenker oder Zulassungsbesitzer darauf hinzuweisen, daß diese Mängel behoben werden sollten.
 - 3. Schwere Mängel (SM):
 Fahrzeuge mit Mängeln, die die Verkehrs- und Betriebssicherheit des Fahrzeuges beeinträchtigen oder Fahrzeuge, die übermäßigen Lärm, Rauch, üblen Geruch oder schädliche Luftverunreinigungen verursachen. Diese Fahrzeuge weisen nicht die Voraussetzung zur Erlangung einer Begutachtungsplakette gemäß § 57a Abs. 5 KFG 1967 bzw. der Bestätigung gemäß § 57 Abs. 6 KFG 1967 auf. Bei Fahrzeugen mit schweren Mängeln ist der Fahrzeuglenker oder Zulassungsbesitzer darauf hinzuweisen, dass das Fahrzeug auf Grund des festgestellten Mangels nicht verkehrs- und betriebssicher ist und diese Mängel bei der nächsten in Betracht kommenden Werkstätte behoben werden müssen.
 - 4. Mängel mit Gefahr im Verzug (GV):
 Fahrzeuge mit Mängeln, die zu einer direkten und unmittelbaren Gefährdung der Verkehrssicherheit führen oder mit denen eine unzumutbare Belästigung durch Lärm, Rauch, üblem Geruch oder schädliche Luftverunreinigungen verursacht werden. Der Lenker des Fahrzeuges ist darauf hinzuweisen, dass das Fahrzeug auf Grund des festgestellten Mangels nicht verkehrs- und betriebssicher ist und eine weitere Verwendung des Fahrzeuges eine direkte und unmittelbare Gefährdung der Verkehrssicherheit darstellt. Solche Mängel sind umgehend zu beheben. Wird ein solcher Mangel im Zuge einer Prüfung an Ort und Stelle gemäß § 58 KFG 1967 festgestellt, so sind im Sinne des § 58 Abs. 2 letzter Satz KFG 1967 Zulassungsschein und Kennzeichentafeln abzunehmen.
 - 5. Vorschriftsmangel (VM):
 Diese Position ist nicht vorschriftsmäßig bzw. entspricht nicht dem genehmigten Zustand. Diese Fahrzeuge weisen nicht die Voraussetzungen zur Erlangung einer Begutachtungsplakette gemäß § 57a KFG 1967 oder der Bestätigung gemäß § 57 Abs. 6 KFG 1967 auf. Bei Fahrzeugen mit Vorschriftsmängeln ist der Fahrzeuglenker bzw. Zulassungsbesitzer darauf hinzuweisen, daß das Fahrzeug umgehend in einen vorschriftskonformen Zustand zu versetzen ist. Gegebenenfalls hat der Zulassungsbesitzer die Änderung am Fahrzeug dem zuständigen Landeshauptmann gemäß § 33 KFG 1967 anzuzeigen.
-(3) Die Überprüfung oder Begutachtung des Fahrzeuges und die Zuordnung der festgestellten Mängel in die einzelnen Mängelgruppen haben nach Anlage 6 zu erfolgen. Der in der Anlage 6 enthaltene Katalog der Prüfpositionen beinhaltet die häufigsten Mängel und ihre Zuordnung in eine der Mängelgruppen. Abweichungen hinsichtlich der Mängelbeurteilung sind, wenn es die Bauvorschriften zum Zeitpunkt der erstmaligen Zulassung und unter Berücksichtigung allfälliger gesetzlicher Nachrüstpflichten erfordern, zulässig. Nicht in der Anlage 6 explizit aufgelistete Mängel sind nach dem Stand der Technik zu beurteilen. Fahrzeuge, die aufgrund ihrer Bauart vom technischen Standard abweichen und auf die daher einige Prüfverfahren möglicherweise nicht anwendbar sind, sind nach Herstellerangaben zu beurteilen. Werden mehrere Mängel festgestellt, richtet sich die Einstufung des Fahrzeuges in eine der Mängelgruppen nach dem schwersten Mangel. Bei mehreren Mängeln derselben Mängelgruppe kann das Fahrzeug in die nächst höhere Mängelgruppe eingestuft werden, wenn die zu erwartenden Auswirkungen auf Grund des Zusammenwirkens dieser Mängel sich verstärken. Die Einstufung des Fahrzeuges in eine der Mängelgruppen liegt in der pflichtgemäßen Entscheidung des für die Prüfung oder Begutachtung verantwortlichen Organs.
-(3a) Werden im Zuge der Überprüfung oder Begutachtung eines Fahrzeuges Mängel festgestellt, die ein positives Gutachten und die Ausfolgung einer Begutachtungsplakette verhindern, so ist ein negatives Gutachten auszustellen. Im Falle einer Wiedervorführung des Fahrzeugs in derselben Prüf- oder Begutachtungsstelle innerhalb eines Zeitraumes von vier Wochen müssen nur die Prüfpositionen neuerlich geprüft werden, bei denen diese Mängel festgestellt worden sind, sofern seither nicht mehr als 1 000 km zurückgelegt worden sind und das Fahrzeug keine offensichtlichen neuen Mängel, die ein positives Gutachten verhindern, aufweist (Nachprüfung). Für das positive Gutachten ist das Datum der Nachprüfung maßgeblich.
+(3) Die Überprüfung oder Begutachtung des Fahrzeuges und die Zuordnung der festgestellten Mängel in die einzelnen Mängelgruppen haben nach Anlage 6 mit den aktuell verfügbaren Methoden und Geräten und ohne Zuhilfenahme von Werkzeugen zur Demontage oder Entfernung irgendwelcher Fahrzeugteile zu erfolgen, ausgenommen solcher Zerlegungsarbeiten, die für den Zugang zu Prüfanschluss- oder Entnahmepunkten notwendig sind. Der in der Anlage 6 enthaltene Katalog der Prüfpositionen beinhaltet die häufigsten Mängel und ihre Zuordnung in eine der Mängelgruppen. Abweichungen hinsichtlich der Mängelbeurteilung sind, wenn es die Bauvorschriften zum Zeitpunkt der erstmaligen Zulassung und unter Berücksichtigung allfälliger gesetzlicher Nachrüstpflichten erfordern, zulässig. Nicht in der Anlage 6 explizit aufgelistete Mängel sind nach dem Stand der Technik zu beurteilen. Fahrzeuge, die aufgrund ihrer Bauart vom technischen Standard abweichen und auf die daher einige Prüfverfahren möglicherweise nicht anwendbar sind, sind nach Herstellerangaben zu beurteilen. Werden mehrere Mängel festgestellt, richtet sich die Einstufung des Fahrzeuges in eine der Mängelgruppen nach dem schwersten Mangel. Bei mehreren Mängeln derselben Mängelgruppe kann das Fahrzeug in die nächst höhere Mängelgruppe eingestuft werden, wenn die zu erwartenden Auswirkungen auf Grund des Zusammenwirkens dieser Mängel sich verstärken. Die Einstufung des Fahrzeuges in eine der Mängelgruppen liegt in der pflichtgemäßen Entscheidung des für die Prüfung oder Begutachtung verantwortlichen Organs.
+(3a) Werden im Zuge der Überprüfung oder Begutachtung eines Fahrzeuges Mängel festgestellt, die ein positives Gutachten und die Ausfolgung einer Begutachtungsplakette verhindern, so ist ein negatives Gutachten auszustellen. Im Falle einer Wiedervorführung des Fahrzeugs in derselben Prüf- oder Begutachtungsstelle innerhalb eines Zeitraumes von vier Wochen gerechnet ab dem Tag nach der seinerzeitigen Begutachtung müssen nur die Prüfpositionen neuerlich geprüft werden, bei denen diese Mängel festgestellt worden sind, sofern seither nicht mehr als 1 000 km zurückgelegt worden sind und das Fahrzeug keine offensichtlichen neuen Mängel, die ein positives Gutachten verhindern, aufweist (Nachprüfung). Für das positive Gutachten ist das Datum der Nachprüfung maßgeblich.
 (4) Die Fahrzeugbegutachtung hat entsprechend einem vom Bundesminister für Verkehr, Innovation und Technologie genehmigten Mängelkatalog zu erfolgen. Dieser Mängelkatalog ist entsprechend dem jeweiligen Stand der Technik zu ergänzen. Die Beurteilung der festgestellten Mängel hat jedoch nach Anlage 6 zu erfolgen.
 (5) Bei Prüfungen an Ort und Stelle gemäß § 58 KFG 1967 ist bezüglich der Mängelbeurteilung nach Abs. 2 und 3 sowie Anlage 6 vorzugehen. Im darüber ausgestellten Gutachten ist bei den festgestellten Mängeln jeweils anzugeben, ob der Mangel für den Lenker vor Antritt bzw. während der Fahrt erkennbar war und ob der Mangel in die Verantwortung des Zulassungsbesitzers fällt.
 
@@ -368,7 +369,7 @@ Die für die ordnungsgemäße Durchführung der Prüfungen geeigneten Personen m
 (3) Der Landeshauptmann hat über alle Revisionen Aufzeichnungen zu führen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40172669","since":"2015-07-17","amended_by":"BGBl. II Nr. 200/2015"} -->
+<!-- {"label":"§ 16","id":"NOR40200986","since":"2018-04-10","amended_by":"BGBl. II Nr. 65/2018"} -->
 
 **6. Abschnitt**
 **Schlußbestimmungen**
@@ -399,11 +400,11 @@ Die für die ordnungsgemäße Durchführung der Prüfungen geeigneten Personen m
 Ab 1. Jänner 2010 ermächtigte Stellen dürfen Geräte gemäß Anlage 2a Z 5 nicht mehr verwenden. Ab 1. Jänner 2020 ist die Verwendung solcher Geräte gemäß Anlage 2a Z 5 generell nicht mehr zulässig.
 (10) § 11 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 83/2010 gilt nicht für Einbauschilder, die bereits vor Inkrafttreten dieser Bestimmung am Fahrzeug angebracht worden sind.
 (11) Bis 30. September 2013 dürfen noch Begutachtungsformblätter ausgestellt werden, in denen die Reihenfolge und Bezeichnung der Prüfpositionen der Anlage 6 in der Fassung BGBl. II Nr. 207/2011 entspricht.
-(12) Bei den Plakettenherstellern am 20. Juli 2015 vorhandene Folien, die nicht § 7 Abs. 2 Z 3 in der Fassung der Verordnung BGBl. II Nr. 200/2015 entsprechen, dürfen noch bis spätestens 1. Jänner 2016 zur Herstellung von Begutachtungsplaketten verwendet werden. Diese Begutachtungsplaketten dürfen noch bis spätestens 1. Juni 2016 vertrieben, ausgefolgt und an Fahrzeugen angebracht werden.
+(12) Bei den Plakettenherstellern am 20. Juli 2015 vorhandene Folien, die nicht § 7 Abs. 2 Z 3 in der Fassung der Verordnung BGBl. II Nr. 200/2015 entsprechen, dürfen noch bis spätestens 1. Jänner 2016 zur Herstellung von Begutachtungsplaketten verwendet werden. Diese Begutachtungsplaketten dürfen auch weiterhin vertrieben, ausgefolgt und an Fahrzeugen angebracht werden.
 (13) Die ermächtigten Stellen müssen bis spätestens 1. August 2016 eine solche Programmversion im Sinne des § 5 Abs. 2 verwenden, die einen Zugriff auf das letzte abgeschlossene Gutachten im Zuge einer Nachprüfung gem. § 10 Abs. 3a ermöglicht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40172670","since":"2015-07-17","amended_by":"BGBl. II Nr. 200/2015"} -->
+<!-- {"label":"§ 17","id":"NOR40200987","since":"2018-04-10","amended_by":"BGBl. II Nr. 65/2018"} -->
 
 **Inkrafttreten**
 § 17. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung, frühestens jedoch mit 1. März 1998 in Kraft.
@@ -421,6 +422,10 @@ Ab 1. Jänner 2010 ermächtigte Stellen dürfen Geräte gemäß Anlage 2a Z 5 ni
 - 1. § 3 Abs. 2 Z 4 und Z 5 lit. c und d, § 11 Abs. 1 Z 1, 2a, 3a, 3a Z 5.2, 4, 6 und 7 und Anlage 7 jeweils in der Fassung der Verordnung BGBl. II Nr. 200/2015 mit Ablauf des Tages der Kundmachung;
 - 2. § 7 Abs. 2 Z 3, § 8 Abs. 4 und Anlage 6 jeweils in der Fassung der Verordnung BGBl. II Nr. 200/2015 mit 20. Juli 2015;
 - 3. § 10 Abs. 3a in der Fassung der Verordnung BGBl. II Nr. 200/2015 mit 1. Februar 2016.
+(9) Die Änderungen durch die Verordnung, BGBl. II Nr. 65/2018 treten wie folgt in Kraft:
+- 1. § 4 Abs. 1, § 5 Abs. 1, 2a und 3, § 10 Abs. 3 und § 16 Abs. 12 jeweils in der Fassung der Verordnung BGBl. II Nr. 65/2018 mit Ablauf des Tages der Kundmachung dieser Verordnung; gleichzeitig entfällt die Anlage 3;
+- 2. § 6 Abs. 1, § 8 Abs. 4, § 10 Abs. 2 Z 3 und Z 4, § 10a, § 16 Abs. 14 und 15, Anlage 2a, Anlage 4, Anlage 4a und Anlage 6 jeweils in der Fassung der Verordnung BGBl. II Nr. 65/2018 mit 20. Mai 2018; gleichzeitig tritt § 6 Abs. 2 außer Kraft;
+- 3. die elektronische Umsetzung der Prüfpositionen der Anlage 6 in der Fassung der Verordnung BGBl. II Nr. 65/2018 in der Begutachtungsplakettendatenbank hat bis 1. Juni 2018 zu erfolgen, die elektronische Umsetzung der Anlage 6 in der Fassung der Verordnung BGBl. II Nr. 65/2018 in den Begutachtungsprogrammen bis 1. Oktober 2018.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40100088","since":"2008-10-01","amended_by":"BGBl. II Nr. 240/2008"} -->
@@ -478,12 +483,6 @@ Ab 1. Jänner 2010 ermächtigte Stellen dürfen Geräte gemäß Anlage 2a Z 5 ni
 1 FZ = Fremdzündung SZ = Selbstzündung
 2 Alternativ zu Rollenbremsprüfstand nach Zi. 4
 3 nicht für T5
-
-## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12158742","since":"1998-03-13"} -->
-
-**Anlage 3**
-(Anm.: Anlage 3 ist als PDF dokumentiert.)
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR12158743","since":"1998-03-13"} -->
