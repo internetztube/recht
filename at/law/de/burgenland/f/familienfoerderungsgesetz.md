@@ -66,14 +66,14 @@ Alle Amtshandlungen und schriftlichen Ausfertigungen in Angelegenheiten dieses G
 (3) Über die Förderung nach diesem Gesetz kann weder durch Abtretung, Anweisung oder Verpfändung, noch auf irgendeine andere Weise unter Lebenden verfügt werden. Die Förderung darf von Dritten nicht gepfändet und nicht in das pfändbare Einkommen eingerechnet werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40009313","since":"2009-09-01","amended_by":"LGBl. Nr. 44/2009"} -->
+<!-- {"label":"§ 6","id":"LBG40019857","since":"2018-04-13","amended_by":"LGBl. Nr. 21/2018"} -->
 
 **§ 6**
 **Förderungswerberin, Förderungswerber**
 Förderungen gemäß § 2 Abs. 1 Z 1 bis 4 können einer Person gewährt werden, die
 - 1. in einer Ehe oder in einer Lebensgemeinschaft mit einer Partnerin oder einem Partner zusammenlebt und mindestens ein unversorgtes Kind im gemeinsamen Haushalt versorgt, oder
 - 2. als Alleinerzieherin oder Alleinerzieher ein im gemeinsamen Haushalt lebendes unversorgtes Kind versorgt,
-sofern sie für das Kind Anspruch auf Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, zuletzt geändert durch das Gesetz BGBl. I Nr. 3/2006, hat.
+sofern sie für das Kind Anspruch auf Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, zuletzt geändert durch das Gesetz BGBl. I Nr. 156/2017, hat.
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG40009314","since":"2009-09-01","amended_by":"LGBl. Nr. 44/2009"} -->
@@ -143,29 +143,29 @@ und erhöht sich für jedes weitere Mehrlingskind um 300 Euro.
 - 5. ab dem Zeitpunkt der Erstzulassung nicht mehr als fünf Jahre vergangen sind.
 
 ## § 8d
-<!-- {"label":"§ 8d","id":"LBG40009315","since":"2009-09-01","amended_by":"LGBl. Nr. 44/2009"} -->
+<!-- {"label":"§ 8d","id":"LBG40019858","since":"2018-04-13","amended_by":"LGBl. Nr. 21/2018"} -->
 
 **§ 8d**
 **Kinderbetreuungsförderung**
 (1) Für Kinder, die
-- 1. Kinderbetreuungseinrichtungen im Sinne des Burgenländischen Kinderbildungs- und -betreuungsgesetzes 2009, LGBl. Nr. 4, in der jeweils geltenden Fassung, besuchen und
+- 1. eine österreichische Kinderbildungs- und -betreuungseinrichtung im Sinne des Burgenländischen Kinderbildungs- und -betreuungsgesetzes 2009, LGBl. Nr. 4, in der jeweils geltenden Fassung, besuchen und
 - 2. das Pflichtschulalter noch nicht erreicht haben, wird der oder dem Erziehungsberechtigten unabhängig vom Familieneinkommen auf Antrag eine Kinderbetreuungsförderung gewährt.
 (2) Die Kinderbetreuungsförderung beläuft sich auf die Höhe jenes Tarifs, der jeweils zu Beginn des Arbeitsjahres im Sinne des § 16 Abs. 1 des Burgenländischen Kinderbildungs- und -betreuungsgesetzes 2009, LGBl. Nr. 4, vom Rechtsträger der Kinderbetreuungseinrichtung für den Besuch der Kinderbetreuungseinrichtung festgesetzt ist (Elternbeitrag), höchstens jedoch auf den sich aus der folgenden Staffelung ergebenden Betrag:
-| Anmeldung für Wochenstunden | Förderungsbetrag pro Monat |
-| 20 bis 30 | 30 Euro |
+| Besuchsdauer in Wochenstunden | Förderungsbetrag pro Monat |
+| bis 30 | 30 Euro |
 | 30 bis 40 | 40 Euro |
 | über 40 | 45 Euro |
 (3) Im Fall des Besuchs einer Kinderkrippengruppe im Sinne des § 2 Abs. 1 Z 2 des Burgenländischen Kinderbildungs- und - betreuungsgesetzes 2009, LGBl. Nr. 4, erhöhen sich die sich aus Abs. 2 ergebenden Höchstbeträge pro Monat für Kinder bis zum vollendeten 36. Lebensmonat auf den jeweils doppelten Betrag.
-(4) Die Förderungsbeträge gemäß Abs. 2 können für jeden Monat, für den das Kind in einer Kinderbetreuungseinrichtung im Sinne des Abs. 1 angemeldet ist und für den ein Elternbeitrag zu leisten ist, jedoch maximal für 11 Monate pro Arbeitsjahr im Sinne des Abs. 2 gewährt werden.
-(5) Die Kinderbetreuungsförderung kann nur für das jeweils laufende Arbeitsjahr im Sinne des Abs. 2 beantragt werden. Die Antragstellung hat während des jeweils laufenden Arbeitsjahres zu erfolgen.
+(4) Die Förderungsbeträge gemäß Abs. 2 können für jeden Monat, für den das Kind in einer Kinderbetreuungseinrichtung im Sinne des Abs. 1 angemeldet ist und für den ein Elternbeitrag geleistet wird, jedoch maximal für 11 Monate pro Arbeitsjahr im Sinne des Abs. 2 gewährt werden.
+(5) Die Kinderbetreuungsförderung kann im jeweils laufenden Arbeitsjahr sowie bis spätestens 31. Oktober des nachfolgenden Arbeitsjahres beantragt werden. Abweichend von § 5 Abs. 3 ist in begründeten Fällen eine Anweisung der Förderung an eine Stelle der öffentlichen Kinder- und Jugendhilfe oder Sozialhilfe möglich.
 (6) Die Kinderbetreuungsförderung wird in zwei Teilbeträgen pro Arbeitsjahr im Sinne des Abs. 2 - jeweils für die Zeiträume September bis Jänner sowie Februar bis August - ausbezahlt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40009316","since":"2009-09-01","amended_by":"LGBl. Nr. 44/2009"} -->
+<!-- {"label":"§ 9","id":"LBG40019859","since":"2018-04-13","amended_by":"LGBl. Nr. 21/2018"} -->
 
 **§ 9**
 **Anrechenbares Familieneinkommen**
-(1) Als Einkommen unselbständig Erwerbstätiger und Pensions-, Renten-, Versorgungs- und Ruhegenußbezieher gilt das Einkommen gemäß § 2 Abs. 3 Z 4 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, zuletzt geändert durch das Gesetz, BGBl. I Nr. 134/2006, abzüglich der Sozialversicherungsbeiträge und der Lohnsteuer. Dem Einkommen sind die Familienbeihilfen und die für besondere Verwendungszwecke bestimmten Zuwendungen und Beihilfen, die entweder zur Abdeckung des Mehraufwandes wegen körperlicher und geistiger Behinderung oder wegen Vorliegens von Hilflosigkeit und Pflegebedürftigkeit gewährt werden, Studienbeihilfen oder diesen gleichartige Leistungen nicht anzurechnen.
+(1) Als Einkommen unselbständig Erwerbstätiger und Pensions-, Renten-, Versorgungs- und Ruhegenußbezieher gilt das Einkommen gemäß § 2 Abs. 3 Z 4 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, zuletzt geändert durch das Gesetz, BGBl. I Nr. 4/2018, abzüglich der Sozialversicherungsbeiträge und der Lohnsteuer. Dem Einkommen sind die Familienbeihilfen und die für besondere Verwendungszwecke bestimmten Zuwendungen und Beihilfen, die entweder zur Abdeckung des Mehraufwandes wegen körperlicher und geistiger Behinderung oder wegen Vorliegens von Hilflosigkeit und Pflegebedürftigkeit gewährt werden, Studienbeihilfen oder diesen gleichartige Leistungen nicht anzurechnen.
 (2) Als Einkommen gilt bei den Beziehern sonstiger Einkommen das gemäß § 2 Abs. 4 EStG 1988 zu ermittelnde Einkommen laut Einkommensteuerbescheid - abzüglich der ausgewiesenen Einkommensteuer - des der Antragstellung vorangegangenen Kalenderjahres.
 (3) Als Einkommen sind bei nicht buchführungspflichtigen Land- und Forstwirten 4,16 % des Einheitswertes monatlich, zuzüglich des Monatsanteils von außerlandwirtschaftlichen Einkommen, anzunehmen.
 (4) Bei der Ermittlung des Einkommens gemäß Abs. 1 bis 3 sind das Arbeitslosengeld, die Notstandshilfe, das Wochengeld, das Kinderbetreuungsgeld, ferner Teilzeitbeihilfen, Pflegegeld für Pflegekinder und eine gerichtlich oder vertraglich festgesetzte, in Geld bezogene Unterhaltsleistung einzubeziehen. Unter gleichen Voraussetzungen ist eine solche Unterhaltsleistung bei Zahlungspflichtigen einkommensmindernd zu berücksichtigen. In besonders berücksichtigungswürdigen Fällen kann von einer Heranziehung der Unterhaltsleistung abgesehen werden. Bei inzwischen eingetretener Einkommensminderung ist unbeschadet des Abs. 2 das Einkommen der letzten drei Monate vor Antragstellung zu Grunde zu legen.
@@ -185,11 +185,11 @@ Der Gewichtungsfaktor wird durch das Zusammenzählen der Gewichtungseinheiten de
 | 4. | für Alleinerzieherinnen oder Alleinerzieher | 1,2. |
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40007760","since":"2007-04-27","amended_by":"LGBl. Nr. 29/2007"} -->
+<!-- {"label":"§ 11","id":"LBG40019860","since":"2018-04-13","amended_by":"LGBl. Nr. 21/2018"} -->
 
 **§ 11**
 **Antragstellung**
-(1) Anträge auf Gewährung von Förderungen gemäß § 2 Abs. 1 Z 1 bis 5 sind schriftlich unter Verwendung der dafür bestimmten Formulare beim Amt der Landesregierung einzubringen, wobei die erforderlichen Daten vollständig einzutragen und die notwendigen Unterlagen anzuschließen sind. § 13 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51, zuletzt geändert durch das Gesetz BGBl. I Nr. 10/2004, gilt sinngemäß.
+(1) Anträge auf Gewährung von Förderungen gemäß § 2 Abs. 1 Z 1 bis 5 sind schriftlich unter Verwendung der dafür bestimmten Formulare beim Amt der Landesregierung einzubringen, wobei die erforderlichen Daten vollständig einzutragen und die notwendigen Unterlagen anzuschließen sind. § 13 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51, zuletzt geändert durch das Gesetz BGBl. I Nr. 161/2013, gilt sinngemäß.
 (2) Sind zur Beurteilung des Antrags weitere Angaben oder Nachweise erforderlich, so sind auch diese beizubringen. Anträge gelten erst dann als eingebracht, wenn alle zur Beurteilung erforderlichen Nachweise angeschlossen wurden.
 (3) Die Landesregierung ist ermächtigt, in Vollziehung dieses Gesetzes nachstehend angeführte Daten zum Zweck der Feststellung der Förderungswürdigkeit zu ermitteln und automationsunterstützt zu verarbeiten:
 - 1. Name und Titel
@@ -263,13 +263,13 @@ zu beraten.
 (3) Die oder der Vorsitzende eröffnet die Sitzung, stellt die Beschlussfähigkeit fest und leitet die Sitzung. Eine Ergänzung oder Abänderung der Tagesordnung ist über begründeten Antrag eines Mitglieds oder eines Ersatzmitglieds möglich und bedarf der Zustimmung der Mehrheit der anwesenden Mitglieder oder Ersatzmitglieder.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40007772","since":"2007-04-27","amended_by":"LGBl. Nr. 29/2007"} -->
+<!-- {"label":"§ 17","id":"LBG40019861","since":"2018-04-13","amended_by":"LGBl. Nr. 21/2018"} -->
 
 **§ 17**
 **Beratung und Beschlussfassung**
 (1) Der Familienbeirat ist beschlussfähig, wenn zur Sitzung sämtliche Mitglieder ordnungsgemäß geladen wurden und an der Sitzung mindestens zwei Drittel der Mitglieder oder deren Ersatzmitglieder teilnimmt. Ist zu Beginn einer Sitzung die erforderliche Zahl der Mitglieder oder deren Ersatzmitglieder nicht anwesend, so hat der Familienbeirat eine halbe Stunde nach dem in der Einladung genannten Termin neuerlich zusammenzutreten und die Tagesordnung ohne Rücksicht auf die Zahl der anwesenden Mitglieder oder deren Ersatzmitglieder zu behandeln.
 (2) Der Familienbeirat fasst seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit entscheidet die oder der Vorsitzende. Die Abstimmung erfolgt durch Erheben einer Hand. Stimmenthaltung gilt als Ablehnung. Wenn es der Familienbeirat beschließt, hat die Abstimmung geheim oder namentlich zu erfolgen.
-(3) Ist ein Mitglied oder Ersatzmitglied in einer Angelegenheit, die der Beschlussfassung des Familienbeirats unterliegt, befangen (§ 7 Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51, zuletzt geändert durch das Gesetz BGBl. I Nr. 10/2004), so ist es von der Beratung und Beschlussfassung ausgeschlossen. Im Zweifelsfall entscheidet die oder der Vorsitzende endgültig.
+(3) Ist ein Mitglied oder Ersatzmitglied in einer Angelegenheit, die der Beschlussfassung des Familienbeirats unterliegt, befangen (§ 7 Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51, zuletzt geändert durch das Gesetz BGBl. I Nr. 161/2013), so ist es von der Beratung und Beschlussfassung ausgeschlossen. Im Zweifelsfall entscheidet die oder der Vorsitzende endgültig.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG40007763","since":"2007-04-27","amended_by":"LGBl. Nr. 29/2007"} -->
@@ -289,7 +289,7 @@ zu beraten.
 (3) Jedem Mitglied und Ersatzmitglied des Familienbeirats ist eine Ausfertigung des Sitzungsprotokolls zu übermitteln.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40017250","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
+<!-- {"label":"§ 20","id":"LBG40019862","since":"2018-04-13","amended_by":"LGBl. Nr. 21/2018"} -->
 
 **4. Abschnitt**
 **Schlußbestimmungen**
@@ -301,6 +301,7 @@ zu beraten.
 (4) Im Schuljahr 2006/2007 können Anträge auf Förderungen gemäß § 8a bis spätestens 30. Juni 2007 gestellt werden.
 (5) Die Neufassung des § 2 Abs. 1 Z 5, der §§ 6, 7, 8d, 9 Abs. 5 bis 7 und des § 20 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 44/2009 tritt am 1. September 2009 in Kraft.
 (6) § 14 Abs. 1 Z 3 in der Fassung des Gesetzes LGBl. Nr. 38/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(7) §§ 6, 8d Abs. 1, 2, 4 und 5, § 9 Abs. 1, § 11 Abs. 1 und § 17 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 21/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 21
 <!-- {"label":"§ 21","id":"LBG40007768","since":"2007-04-27","amended_by":"LGBl. Nr. 29/2007"} -->
