@@ -59,13 +59,10 @@ Expatriates sind Arbeitnehmer,
 § 3. Wird eine Tätigkeit teils nichtselbständig, teils selbständig ausgeübt und werden bei der selbständig ausgeübten Tätigkeit Betriebsausgaben geltend gemacht, können Pauschbeträge im Sinne dieser Verordnung nicht in Anspruch genommen werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40176368","since":"2015-11-27","amended_by":"BGBl. II Nr. 382/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40201012","since":"2018-04-17","amended_by":"BGBl. II Nr. 68/2018"} -->
 
-§ 4. (1) Kostenersätze gemäß § 26 EStG 1988 kürzen die jeweiligen Pauschbeträge, ausgenommen jene nach § 1 Z 9 (Vertreter).(Anm. 1)
+§ 4. (1) Kostenersätze gemäß § 26 EStG 1988 kürzen die jeweiligen Pauschbeträge.
 (2) Bei Expatriates gemäß § 1 Z 11 kürzen Kostenersätze gemäß § 26 Z 4 EStG 1988 nicht den Pauschbetrag.
-__________________
-(Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 24. September 2018, V 60/2018-4, dem Bundesminister für Finanzen zugestellt am 11. Oktober 2018, zu Recht erkannt:
-Die Wortfolge „,ausgenommen jene nach § 1 Z 9 (Vertreter)“ in Abs. 1 wird als gesetzwidrig aufgehoben.)
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40024655","since":"2001-11-01"} -->
@@ -73,7 +70,7 @@ Die Wortfolge „,ausgenommen jene nach § 1 Z 9 (Vertreter)“ in Abs. 1 wird a
 § 5. Werden die Pauschbeträge in Anspruch genommen, dann können daneben keine anderen Werbungskosten aus dieser Tätigkeit geltend gemacht werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40176369","since":"2015-11-27","amended_by":"BGBl. II Nr. 382/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40201013","since":"2018-04-17","amended_by":"BGBl. II Nr. 68/2018"} -->
 
 § 6. (1) Diese Verordnung ist anzuwenden,
 - 1. wenn die Einkommensteuer im Wege des Abzugs vom Arbeitslohn erhoben wird, erstmalig für Lohnzahlungszeiträume, die nach dem 31. Dezember 2001 enden,
@@ -83,3 +80,4 @@ Die Wortfolge „,ausgenommen jene nach § 1 Z 9 (Vertreter)“ in Abs. 1 wird a
 § 1 Z 11 und § 4 Abs. 2, jeweils in der Fassung der Verordnung BGBl. II Nr. 382/2015, sind anzuwenden, wenn
 - 1. die Einkommensteuer veranlagt wird, erstmalig bei der Veranlagung 2016,
 - 2. die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben oder durch Veranlagung festgesetzt wird, erstmalig für Lohnzahlungszeiträume, die nach dem 31. Dezember 2015 enden.
+(4) § 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 68/2018 ist erstmalig bei der Veranlagung für das Kalenderjahr 2018 anzuwenden.
