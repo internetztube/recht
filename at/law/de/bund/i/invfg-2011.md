@@ -2740,7 +2740,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40198694","since":"2017-11-11","amended_by":"BGBl. I Nr. 150/2017"} -->
+<!-- {"label":"§ 200","id":"NOR40200807","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **Inkrafttreten**
 § 200. (1) Dieses Bundesgesetz tritt mit 1. September 2011 in Kraft.
@@ -2769,14 +2769,15 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 (21) § 10 Abs. 6, § 16 Abs. 4 Z 2, § 17c Abs. 1, § 36 Abs. 4, § 41 Abs. 3, § 157 Abs. 2 Z 3 und § 191 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft. § 11 Abs. 6 in der Fassung des Bundesgesetzes BGGl. I Nr. 118/2016 tritt mit 31. Dezember 2016 in Kraft. § 149 Abs. 2, § 196 Abs. 2 Z 12 und 15 treten mit Ablauf des 31. Dezember 2016 außer Kraft. § 71 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 ist auf Erwerbsvorgänge nach dem 31. Dezember 2016 anzuwenden.
 (22) § 164 Abs. 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 1. Jänner 2018 in Kraft. § 3 Abs. 2 Z 18, § 3 Abs. 2 Z 34, § 5 Abs. 2 Z 3, § 6 Abs. 2 Z 12 lit. a bis c, § 8 Abs. 2, § 10 Abs. 5, § 18 Abs. 1 Z 1, § 18 Abs. 1 Z 1 lit. c, § 18 Abs. 1 Z 2 und 3, § 18 Abs. 1 Z 3 lit. a, § 18 Abs. 2 Z 1 bis 3, § 18 Abs. 3, § 19 Abs. 3, § 42 Abs. 1 Z 2 und Z 3, § 42 Abs. 2 lit. b, § 46 Abs. 1, § 67 Abs. 2 Z 1, § 134 Abs. 4, § 145 Abs. 1 Z 9 und 10, § 145 Abs. 2 Z 3 lit. d, § 145 Abs. 4, § 147 Abs. 2, § 190 Abs. 2 Z 11, Abs. 3 Z 6 und Abs. 4 Z 6 und § 195 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft. § 190a Abs. 5 und § 193 Abs. 2 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 (23) § 10 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2017 tritt mit 1. September 2018 in Kraft.
+(24) § 193 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 tritt mit 1. Juni 2018 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40198695","since":"2017-11-11"} -->
+<!-- {"label":"Art. 1","id":"NOR40200808","since":"2018-04-25"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 150/2017, zu § 10, BGBl. I Nr. 77/2011)**
-Mit diesem Bundesgesetz werden die erforderlichen Voraussetzungen zur Anwendung der Verordnung (EU) 2016/867 über die Erhebung granularer Kreditdaten und Kreditrisikodaten (EZB/2016/13), ABl. Nr. L 144 vom 01.06.2016 S. 44, geschaffen.
+**(Anm.: aus BGBl. I Nr. 17/2018, zu § 193, BGBl. I Nr. 77/2011)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40173485","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
