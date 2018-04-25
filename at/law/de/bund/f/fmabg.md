@@ -650,6 +650,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (34) § 2 Abs. 3 Z 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2017 tritt mit dem auf die Kundmachung folgenden Tag in Kraft, § 22b Abs. 1 und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2017 treten mit 1. Jänner 2018 in Kraft.
 (35) § 2 Abs. 3 Z 1 und 2, § 19 Abs. 4 und 10, § 21 Abs. 2, § 22 Abs. 1, 5a, 6 bis 11, § 22a Z 1 lit. b und c, § 22a Z 2 lit. b, § 22b Abs. 1, § 22c Abs. 1 und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft. § 26a tritt mit Ablauf des 2. Jänner 2018 außer Kraft.
 (36) Die §§ 2 Abs. 6, 8 Abs. 1, 14 Abs. 1a und 1b, 16a samt Überschrift, 18 Abs. 1, 19 Abs. 1 und 5 bis 5d, 22 Abs. 2b, 2c, 3a und 12, 23 samt Überschrift sowie 26e in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2017 treten mit 3. Jänner 2018 in Kraft.
+(37) § 2 Abs. 1 Z 10, § 22b Abs. 1, § 22c Abs. 1 und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 treten mit 1. Juni 2018 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
@@ -663,9 +664,6 @@ betraut.
 <!-- {"label":"Art. 1","id":"NOR40200889","since":"2018-04-25"} -->
 
 **Artikel 1**
-**Umsetzung von Richtlinien der Europäischen Union**
-**(Anm.: aus BGBl. I Nr. 136/2017, zu § 13, BGBl. I Nr. 97/2001)**
-Durch dieses Bundesgesetz werden
-- 1. Art. 30 und 31 der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015 S. 73, und
-- 2. Art. 1 der Richtlinie (EU) 2016/2258 zur Änderung der Richtlinie 2011/16/EU bezüglich des Zugangs von Steuerbehörden zu Informationen zur Bekämpfung der Geldwäsche, ABl. Nr. L 342 vom 16.12.2016 S. 1 im Hinblick auf den Zugang der Abgabenbehörden zu den Mechanismen, Verfahren, Dokumenten und Informationen gemäß Art. 30 und 31 der Richtlinie (EU) 2015/849
-umgesetzt.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 17/2018, zu den §§ 2, 22b, 22c und 22d, BGBl. I Nr. 97/2001)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, umgesetzt.
