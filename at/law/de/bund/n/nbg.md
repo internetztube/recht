@@ -13,12 +13,12 @@ language_status: "official"
 # Nationalbankgesetz 1984
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40198720","since":"2017-11-11"} -->
+<!-- {"label":"Art. 1","id":"NOR40200901","since":"2018-04-25"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 150/2017, zu den §§ 38, 44b und 44d, BGBl. Nr. 50/1984)**
-Mit diesem Bundesgesetz werden die erforderlichen Voraussetzungen zur Anwendung der Verordnung (EU) 2016/867 über die Erhebung granularer Kreditdaten und Kreditrisikodaten (EZB/2016/13), ABl. Nr. L 144 vom 01.06.2016 S. 44, geschaffen.
+**(Anm.: aus BGBl. I Nr. 17/2018, zu § 79, BGBl. Nr. 50/1984)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, umgesetzt.
 
 ## Art. 1 § 1
 <!-- {"label":"Art. 1 § 1","id":"NOR40130219","since":"2011-08-01","amended_by":"BGBl. I Nr. 50/2011"} -->
@@ -612,7 +612,7 @@ Die Echtheitsprüfung der Euro-Banknoten hat gemäß Art. 6 Abs. 1 der Verordnun
 Die Bestimmung gelangt erstmalig für das Geschäftsjahr 2013 zur Anwendung.
 
 ## Art. 16 § 89
-<!-- {"label":"Art. 16 § 89","id":"NOR40198719","since":"2017-11-11","amended_by":"BGBl. I Nr. 150/2017"} -->
+<!-- {"label":"Art. 16 § 89","id":"NOR40200903","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **Inkrafttretensbestimmung**
 § 89. (1) § 67 Abs. 1 und 3, § 69 Abs. 1 Z 1, Abs. 3 und 4, die Überschrift vor § 88 und § 88 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 treten am 1. Jänner 1998 in Kraft. § 69 Abs. 1 Z 1, Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/1998 sind erstmals auf den Jahresabschluß über das Geschäftsjahr 1997 anzuwenden.
@@ -626,3 +626,4 @@ Die Bestimmung gelangt erstmalig für das Geschäftsjahr 2013 zur Anwendung.
 (9) § 38 Abs. 4 und § 44c in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 (10) § 67 Abs. 3 und § 68 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft.
 (11) § 38 Abs. 5 und 6 mit der Fassung des Bundesgesetzes BGBl. I Nr. 150/2017 treten mit 3. Jänner 2018 in Kraft. § 44b Abs. 2 und § 44d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2017 treten mit 1. September 2018 in Kraft.
+(12) § 79 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 tritt mit 1. Juni 2018 in Kraft.
