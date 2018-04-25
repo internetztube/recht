@@ -184,3 +184,17 @@ BAO, BGBl Nr. 194/1961 gilt sinngemäß.
 
 **Vollziehung**
 § 17. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40200812","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
+
+**Inkrafttreten**
+§ 18. § 1 Abs. 2, § 1 Z 3 lit. b und § 1 Z 4 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 treten mit 1. Juni 2018 in Kraft.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40200810","since":"2018-04-25"} -->
+
+**Artikel 1**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 17/2018, zu § 1, BGBl. I Nr. 116/2015)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, umgesetzt.
