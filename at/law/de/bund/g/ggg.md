@@ -12,6 +12,14 @@ language_status: "official"
 
 # Gerichtsgebührengesetz
 
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40200805","since":"2018-04-25"} -->
+
+**Artikel 1**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 17/2018, zu § 4, BGBl. Nr. 501/1984).**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, umgesetzt.
+
 ## Art. 1 § 1
 <!-- {"label":"Art. 1 § 1","id":"NOR40144778","since":"2013-01-01","amended_by":"BGBl. I Nr. 1/2013"} -->
 
@@ -985,7 +993,7 @@ Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtli
 § 1. Verordnungen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Gleiches gilt für Richtlinien und sonstige organisatorische und technische Maßnahmen zur Vorbereitung der zeitgerechten Umsetzung dieses Bundesgesetzes. Die Verordnungen und Richtlinien dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Wirksamkeit gesetzt werden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40195991","since":"2017-08-02","amended_by":"BGBl. I Nr. 130/2017"} -->
+<!-- {"label":"Art. 6","id":"NOR40200804","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **ARTIKEL VI**
 **In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen**
@@ -1087,6 +1095,7 @@ Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtli
 - 68. In der Fassung des KindRückG 2017, BGBl. Nr. 130/2017 treten in Kraft:
   - a) Tarifpost 12 lit. j und die Anmerkung 11 zu Tarifpost 12 in der Fassung der Z 1 und 2 mit 1. September 2017;
   - b) die Anmerkung 11 lit. g zu Tarifpost 12 in der Fassung der Z 3 mit 1. Juli 2018.
+- 69. § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 tritt mit 1. Juni 2018 in Kraft.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40137632","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
