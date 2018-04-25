@@ -367,6 +367,14 @@ Die FMA hat den zuständigen Behörden des Aufnahmemitgliedstaates ferner mitzut
 (7) Die FMA hat die Anzeige nach Abs. 6 der zuständigen Behörde des Aufnahmemitgliedstaates binnen eines Monats nach deren Einlangen zu übermitteln.
 (8) Die FMA hat der Europäischen Kommission und der EBA Anzahl und Art jener Fälle mitzuteilen, in denen sie die Übermittlung von Angaben gemäß Abs. 3 an die zuständige Behörde des Aufnahmemitgliedstaates verweigert hat.
 
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40200742","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
+
+**Grenzüberschreitende Spaltung**
+§ 10a. (1) Kreditinstitute können ihr Vermögen im Sinne des § 1 des Bundesgesetzes über die Spaltung von Kapitalgesellschaften – SpaltG, BGBl. Nr. 304/1996 grenzüberschreitend auf ein CRR-Kreditinstitut, das nach dem Recht eines anderen Mitgliedstaats gegründet worden ist und ihren satzungsmäßigen Sitz, ihre Hauptverwaltung oder ihre Hauptniederlassung in der Gemeinschaft hat, abspalten oder Vermögensteile im Wege der Spaltung von einem solchen CRR-Kreditinstitut übernehmen.
+(2) Es sind auf an einer grenzüberschreitenden Spaltung beteiligte Kreditinstitute in der Rechtsform einer Aktiengesellschaft die Bestimmungen des Bundesgesetzes über die grenzüberschreitende Verschmelzung von Kapitalgesellschaften in der Europäischen Union – EU-VerschG, BGBl. I Nr. 72/2007 in Verbindung mit den §§ 219 bis 233 AktG und auf an einer grenzüberschreitenden Spaltung beteiligte Kreditinstitute in der Rechtsform einer Gesellschaft mit beschränkter Haftung die Bestimmungen des EU-VerschG in Verbindung mit den §§ 96 bis 101 GmbHG sinngemäß anzuwenden.
+(3) Der Zeitpunkt, an dem die grenzüberschreitende Spaltung wirksam wird, ist nach dem Personalstatut der übernehmenden Gesellschaft zu beurteilen. Die Vorstände der an der Spaltung beteiligten Gesellschaften haben die Spaltung zur Eintragung bei dem Gericht, in dessen Sprengel die übernehmende Gesellschaft ihren Sitz hat, anzumelden.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40195799","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
 
@@ -540,16 +548,16 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (4) Werden der FMA zwei oder mehrere Vorhaben betreffend den Erwerb oder die Erhöhung von qualifizierten Beteiligungen an ein und demselben Kreditinstitut angezeigt, so hat die FMA alle interessierten Erwerber auf nicht diskriminierende Art und Weise zu behandeln.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40168085","since":"2015-03-27","amended_by":"BGBl. I Nr. 18/2015"} -->
+<!-- {"label":"§ 21","id":"NOR40200731","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **Bewilligungen**
 § 21. (1) Eine besondere Bewilligung der FMA ist erforderlich:
 - 1. Für jede Verschmelzung oder Vereinigung von Kreditinstituten oder in einem Mitgliedstaat oder Drittland zugelassenen CRR-Kreditinstituten, bei denen zumindest eines der beteiligten Kreditinstitute oder CRR-Kreditinstitute ein Kreditinstitut gemäß § 1 Abs. 1 ist;
 - 2. für jedes Erreichen, Überschreiten bzw. Unterschreiten der Grenzen von 10 vH (qualifizierte Beteiligung), 20 vH, 33 vH und 50 vH der Stimmrechte oder des Kapitals eines Kreditinstitutes oder CRR-Kreditinstitutes mit Sitz in einem Drittland;
 - 3. für jede Änderung der Rechtsform eines Kreditinstitutes;
-- 4. (Anm.: aufgehoben durch BGBl. I Nr. 124/2005)
+(Anm.: Z 4 aufgehoben durch BGBl. I Nr. 124/2005)
 - 5. für die Errichtung von Zweigstellen in einem Drittland;
-- 6. für die Spaltung von Kreditinstituten gemäß § 1 des Bundesgesetzes über die Spaltung von Kapitalgesellschaften SpaltG, BGBl. Nr. 304/1996;
+- 6. für die Spaltung von Kreditinstituten gemäß § 1 des Bundesgesetzes über die Spaltung von Kapitalgesellschaften – SpaltG, BGBl. Nr. 304/1996 und für die grenzüberschreitende Spaltung von Kreditinstituten und in einem Mitgliedstaat zugelassenen CRR-Kreditinstituten, bei denen zumindest eines der beteiligten Kreditinstitute oder CRR-Kreditinstitute ein Kreditinstitut gemäß § 1 Abs. 1 ist;
 - 7. für jede Verschmelzung oder Vereinigung von Kreditinstituten mit Nichtbanken, ausgenommen Tochterunternehmen gemäß § 59 Abs. 3;
 - 8. für jede Erweiterung des Geschäftsgegenstandes um Tätigkeiten der Versicherungsvermittlung gemäß § 137 GewO;
 - 9. für jede Erweiterung des Geschäftsgegenstandes durch in Österreich zugelassene Kreditinstitute im Sinne des Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 um die Tätigkeit der Einstellung von Geboten im Sinne von Art. 3 Z 5 der Verordnung (EU) Nr. 1031/2010 im Namen von Kunden.
@@ -2478,7 +2486,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40198749","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
+<!-- {"label":"§ 98","id":"NOR40200739","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 § 98. (1) Wer Bankgeschäfte gemäß Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 ohne die erforderliche Berechtigung betreibt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
 (1a) Wer andere als die in Abs. 1 angeführten Bankgeschäfte ohne die erforderliche Berechtigung betreibt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 100 000 Euro zu bestrafen.
@@ -2531,7 +2539,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 
 - 9. im Falle, dass das Kreditinstitut dem Kreditrisiko einer Verbriefungsposition ausgesetzt ist, die in Art. 405 der Verordnung (EU) Nr. 575/2013 festgelegten Bedingungen nicht erfüllt;
 - 10. die gemäß Art. 431 Abs. 1 bis 3 oder Art. 451 Abs. 1 der Verordnung (EU) Nr. 575/2013 vorgeschriebenen Informationen nicht offenlegt oder unvollständige oder falsche Angaben macht;
 - 11. die Pflichten zur Informationsweitergabe an Sicherungseinrichtungen gemäß § 93 verletzt;
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 150 000 Euro, im Falle einer Verwaltungsübertretung gemäß Z 3 mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 150 000 Euro zu bestrafen.
+begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 150 000 Euro, im Falle einer Verwaltungsübertretung gemäß Z 3 mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 150 000 Euro zu bestrafen.
 (5b) Wer als Verantwortlicher (§ 9 VStG) einer Zweigstelle eines Kreditinstituts gemäß § 9 Abs. 1
 - 1. die in §§ 74, 74a und 75 vorgesehenen Meldungen der FMA oder der Oesterreichischen Nationalbank wiederholt nicht innerhalb der vorgesehenen Fristen oder wiederholt nicht den gesetzlichen oder durch Verordnung festgelegten Formvorschriften entsprechend oder wiederholt unrichtig oder wiederholt unvollständig vorlegt;
 - 2. die in § 44 Abs. 3 bis 6 vorgesehenen Vorlage- und Übermittlungspflichten verletzt;
@@ -2554,7 +2562,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1, 2 
 - 6. der Preisauszeichnungspflicht gemäß § 35 Abs. 3 nicht oder nicht vollständig entspricht;
 - 7. die Sorgfaltspflichten des § 36 verletzt;
 - 8. die Pflichten des § 39 verletzt;
-begeht, soweit die genannten Bestimmungen gemäß § 11 Abs. 5 oder § 13 Abs. 4 vom Finanzinstitut für die von ihm erbrachten Tätigkeiten einzuhalten sind und eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1 und 2 mit Geldstrafe bis zu 60 000 Euro, hinsichtlich der Z 3 bis 7 mit Geldstrafe bis zu 10 000 Euro und hinsichtlich der Z 8 mit Geldstrafe bis zu 5 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
+begeht, soweit die genannten Bestimmungen gemäß § 11 Abs. 5 oder § 13 Abs. 4 vom Finanzinstitut für die von ihm erbrachten Tätigkeiten einzuhalten sind, eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1 und 2 mit Geldstrafe bis zu 60 000 Euro, hinsichtlich der Z 3 bis 7 mit Geldstrafe bis zu 10 000 Euro und hinsichtlich der Z 8 mit Geldstrafe bis zu 5 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
 (6) Bei Verletzung einer Verpflichtung gemäß § 10 Abs. 5 über die Anzeige von Änderungen der Bedingungen der Angaben nach § 10 Abs. 2 Z 2 bis 4 und Abs. 4 Z 2, § 10 Abs. 6, § 20 Abs. 3, § 73 Abs. 1 Z 1 hinsichtlich Satzungsänderungen, § 73 Abs. 1 Z 4 und 7, § 73 Abs. 1 Z 11 und 14 sowie § 73 Abs. 2 hat die FMA von der Einleitung und Durchführung eines Verwaltungsstrafverfahrens abzusehen, wenn die nicht ordnungsgemäß erstattete Anzeige nachgeholt wurde, bevor die FMA oder die Oesterreichische Nationalbank Kenntnis von dieser Übertretung erlangt hat. Dies gilt auch für Verfahren nach § 99d Abs. 1 und 2.
 
 ## § 99
@@ -3124,7 +3132,7 @@ Zu § 1 Abs. 1 Z 7a: Soweit – ohne Konzessionspflicht gemäß § 4 – der Han
 (3) § 99b, § 99d Abs. 5 und § 103 Z 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40198879","since":"2017-11-11","amended_by":"BGBl. I Nr. 150/2017"} -->
+<!-- {"label":"§ 107","id":"NOR40200741","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3236,6 +3244,7 @@ Zu § 1 Abs. 1 Z 7a: Soweit – ohne Konzessionspflicht gemäß § 4 – der Han
 (95) § 2 Z 46 und § 74 Abs. 6 Z 3 lit a in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2017 treten mit 1. August 2017 in Kraft. Das Inhaltsverzeichnis hinsichtlich des § 22b, § 22b samt Überschrift, § 98 Abs. 2 Z 12 und § 98 Abs. 5b in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2017 treten mit 1. Juli 2018 in Kraft.
 (96) § 1 Abs. 1 Z 7a, § 1 Abs. 3, § 2 Z 29, § 3 Abs. 1 Z 5, § 3 Abs. 3 Z 6, § 3 Abs. 4a Z 2 und Abs. 7 lit. d, § 9 Abs. 7, § 20 Abs. 3, § 20 Abs. 7, § 29, § 39 Abs. 5, § 39c Abs. 1, § 39d Abs. 1, § 63 Abs. 4 Z 9, § 63 Abs. 6 Z 2, § 63a Abs. 4, § 96, § 98 Abs. 1, 1a, 2, 3, 4, 5, 5a Z 2, 5b, 5c, § 99 Abs. 1, § 99d Abs. 1 und 2, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
 (97) Das Inhaltsverzeichnis hinsichtlich des VI. Abschnitts 1. Unterabschnitts samt Überschrift, § 3 Abs. 4a Z 1, § 5 Abs. 4, der VI. Abschnitt 1. Unterabschnitt, § 29, § 39 Abs. 5, § 39c Abs. 1, § 39d Abs. 1, § 42 Abs. 6, § 60 Abs. 4, § 63 Abs. 4 Z 3, § 63a Abs. 4, § 69 Abs. 1, § 71 Abs. 6, § 73a, § 76 Abs. 8, 10 und 11, § 79 Abs. 4b, § 98 Abs. 3 Z 4, § 103v sowie die Anlage zu § 25 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2017 treten mit 3. Jänner 2018 in Kraft. § 80 Abs. 1 tritt mit Ablauf des 2. Jänner 2018 außer Kraft.
+(97a) § 1 Abs. 2 Z 7 und Abs. 3, § 9 Abs. 7 und 8, § 34 Abs. 2, Einleitungsteil des § 37 Abs. 1, § 37 Abs. 1 Z 2 und Abs. 2, § 38 Abs. 6, § 69a Abs. 8, § 75 Abs. 1 Z 1 sowie § 103j Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 treten mit 1. Juni 2018 in Kraft.
 (98) Das Inhaltsverzeichnis, § 3 Abs. 3 Z 1, § 3 Abs. 4a Z 1, § 3 Abs. 7 lit. c, § 75 samt Überschrift und § 105 Abs. 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2017 treten mit 1. September 2018 in Kraft. § 74a samt Überschrift tritt mit Ablauf des 31. August 2018 außer Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3253,15 +3262,12 @@ ______________
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40196839","since":"2017-09-16"} -->
+<!-- {"label":"Art. 1","id":"NOR40200720","since":"2018-04-25"} -->
 
 **Artikel 1**
-**Umsetzung von Richtlinien der Europäischen Union**
-**(Anm.: aus BGBl. I Nr. 136/2017, zu den §§ 2, 22b, 74 und 98, BGBl. Nr. 532/1993)**
-Durch dieses Bundesgesetz werden
-- 1. Art. 30 und 31 der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015 S. 73, und
-- 2. Art. 1 der Richtlinie (EU) 2016/2258 zur Änderung der Richtlinie 2011/16/EU bezüglich des Zugangs von Steuerbehörden zu Informationen zur Bekämpfung der Geldwäsche, ABl. Nr. L 342 vom 16.12.2016 S. 1 im Hinblick auf den Zugang der Abgabenbehörden zu den Mechanismen, Verfahren, Dokumenten und Informationen gemäß Art. 30 und 31 der Richtlinie (EU) 2015/849
-umgesetzt.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 17/2018, zu den §§ 1, 9, 10a, 21, 34, 37, 38, 69a, 75, 98 und 103j, BGBl. Nr. 532/1993)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, umgesetzt.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160752","since":"1999-03-27"} -->
