@@ -29,7 +29,7 @@ language_status: "official"
 (3) Auf den Inhalt der in diesem Bundesgesetz verwendeten Begriffe sind, soweit in diesem Bundesgesetz nicht ausdrücklich anderes festgelegt wird, die Begriffsbestimmungen des ZaDiG anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40189885","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40200779","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **Ausnahmen**
 § 2. (1) Dieses Bundesgesetz ist auf die Europäische Zentralbank und Zentralbanken anderer Mitgliedstaaten des Europäischen Wirtschaftsraumes, wenn sie in ihrer Eigenschaft als Währungsbehörde oder sonst als Behörde handeln, und auf die Oesterreichische Nationalbank, wenn sie in ihrer Eigenschaft als Währungsbehörde oder im Rahmen der ihr durch dieses Bundesgesetz, das BWG, das Nationalbankgesetz 1984 – NBG, BGBl. Nr. 50/1984, das Devisengesetz 2004, BGBl. I Nr. 123/2003, das Finalitätsgesetz, BGBl. I Nr. 123/1999, das Scheidemünzengesetz 1988, BGBl. Nr. 597/1988, das Sanktionengesetz, BGBl. I Nr. 36/2010, das ZaDiG oder das Finanzmarktaufsichtsbehördengesetz – FMABG, BGBl. I Nr. 97/2001, übertragenen Aufgaben handelt, nicht anzuwenden.
@@ -42,7 +42,7 @@ language_status: "official"
 (3) Kein E-Geld im Sinne dieses Bundesgesetz ist:
 - 1. Ein monetärer Wert, der auf Instrumenten gespeichert ist, die für den Erwerb von Waren oder Dienstleistungen nur in den Geschäftsräumen des Ausstellers oder im Rahmen einer Geschäftsvereinbarung mit dem Aussteller entweder nur für den Erwerb innerhalb eines begrenzten Netzes von Dienstleistern oder nur für den Erwerb einer begrenzten Auswahl von Waren oder Dienstleistungen verwendet werden können (§ 2 Abs. 3 Z 11 ZaDiG);
 - 2. ein monetärer Wert, der für Zahlungsvorgänge verwendet wird, die über ein Telekommunikations-, ein Digital- oder IT-Gerät ausgeführt werden, wenn die Waren oder Dienstleistungen an ein Telekommunikations-, ein Digital- oder ein IT-Gerät geliefert werden und mittels eines solchen genutzt werden sollen, vorausgesetzt, dass der Betreiber des Telekommunikations-, Digital- oder IT-Systems oder -Netzes nicht ausschließlich als zwischengeschaltete Stelle zwischen dem Zahlungsdienstnutzer und dem Lieferanten der Waren und Dienstleistungen fungiert (§ 2 Abs. 3 Z 12 ZaDiG).
-(4) § 25 Abs. 2 Z 4 findet in Bezug auf die Einhaltung des § 19 Abs. 3 Z 6 ZaDiG einschließlich der mit dieser Bestimmung im Zusammenhang stehenden Verfahren und Datenverarbeitungssysteme im Sinne des § 19 Abs. 3 Z 4 ZaDiG derart Anwendung, dass Vor-Ort-Prüfungen von der FMA durchzuführen sind. Abweichend von § 22 Abs. 3 und § 25 Abs. 3 dieses Bundesgesetzes sind die §§ 70 Abs. 1a und 1b sowie 79 Abs. 4 BWG diesbezüglich nicht anwendbar.
+(4) § 25 Abs. 2 Z 4 findet in Bezug auf die Einhaltung des § 20 Abs. 3 Z 6 ZaDiG 2018 einschließlich der mit dieser Bestimmung im Zusammenhang stehenden Verfahren und Datenverarbeitungssysteme im Sinne des § 20 Abs. 3 Z 4 ZaDiG 2018 derart Anwendung, dass Vor-Ort-Prüfungen von der FMA durchzuführen sind. Abweichend von § 22 Abs. 3 und § 25 Abs. 3 dieses Bundesgesetzes sind die §§ 70 Abs. 1a und 1b sowie 79 Abs. 4 BWG diesbezüglich nicht anwendbar.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40123742","since":"2011-04-30"} -->
@@ -519,7 +519,7 @@ begeht, eine Verwaltungsübertretung und ist von der FMA in den Fällen nach Z 1
 - 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40195170","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 41","id":"NOR40200777","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **Inkrafttreten**
 § 41. (1) Dieses Bundesgesetz tritt mit 30. April 2011 in Kraft. § 36 tritt jedoch mit dem der Kundmachung folgenden Tag in Kraft.
@@ -530,17 +530,12 @@ begeht, eine Verwaltungsübertretung und ist von der FMA in den Fällen nach Z 1
 (6) § 14 Abs. 1 und 3 und § 27 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft. Bei Unterlagen der Rechnungslegung für Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, ist § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 mit der Maßgabe anzuwenden, dass die Bestimmungen des BWG gemäß den Vorgaben des § 107 Abs. 87 BWG anzuwenden sind. § 14 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 ist erstmals bei Jahresabschlussprüfungen für das Geschäftsjahr 2015 anzuwenden; bei Jahresabschlussprüfungen für das Geschäftsjahr 2014 ist § 14 Abs. 3 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 68/2015 anzuwenden.
 (7) § 2 Abs. 2 Z 2, Abs. 4, § 9 Abs. 2, § 13 Abs. 1, § 14 Abs. 3, § 22 Abs. 1, § 32 Abs. 2, § 35 Abs. 1, § 36 und § 37 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft. § 13 Abs. 1 letzter Satz, § 26 Abs. 11, § 29 Abs. 3, Abs. 4 Z 3 und Abs. 11 treten mit Ablauf des 31. Dezember 2016 außer Kraft.
 (8) § 29 Abs. 13 und § 30 Abs. 2 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
+(9) § 1 Abs. 1 und 3, § 2 Abs. 3 Z 1 und 2, § 3 Abs. 3 Z 1, 2 und 4, Einleitungsteil des § 4 Abs. 1, § 4 Abs. 1 Z 1, 3 und 4, § 4 Abs. 1 Z 3 lit. b, § 4 Abs. 2, Einleitungsteil des § 4 Abs. 3, § 4 Abs. 3 Z 1 bis 6, § 4 Abs. 3 Z 3 lit. b, § 4 Abs. 4, Einleitungsteil des § 5 Abs. 1, § 5 Abs. 1 Z 1 und 2, § 5 Abs. 2, § 6 Abs. 2, § 7 Abs. 1 Z 2 und 3, § 7 Abs. 2, § 9 Abs. 1 und 2, § 10, § 11 Abs. 3 Z 1, Schlussteil des § 12 Abs. 1, § 12 Abs. 2, § 13 Abs. 1, Einleitungsteil des § 13 Abs. 2, § 14 Abs. 3, § 15 Abs. 1 bis 3, § 19 Abs. 1, § 21, § 22 Abs. 2 und 3, § 23 Abs. 2 und 3, § 26 Abs. 9 und 12, § 29 Abs. 4 Z 1 und 2, § 29 Abs. 5, § 29 Abs. 8 Z 4, § 30 Abs. 4, § 31, § 32 Abs. 1 und 2, § 33 Abs. 2, § 33 Abs. 3 Z 1 und 2 sowie § 37 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 treten mit 1. Juni 2018 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40195171","since":"2017-07-27"} -->
+<!-- {"label":"Art. 1","id":"NOR40200780","since":"2018-04-25"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 107/2017, zu den §§ 29 und 30, BGBl. I Nr. 45/2002)**
-Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
-- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
-- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
-Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
-- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
-- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
-- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
+**(Anm.: aus BGBl. I Nr. 17/2018, zu den §§ 1 bis 7, 9 bis 15, 19, 21 bis 23, 26, 29 bis 33 und 37, BGBl. I Nr. 107/2010)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, umgesetzt.
