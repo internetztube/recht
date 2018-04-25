@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40198697","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40200884","since":"2018-04-25","amended_by":"BGBl. I Nr. 15/2018"} -->
 
 § 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I,
@@ -43,6 +43,7 @@ language_status: "official"
 - 17. im Verbraucherzahlungskontogesetz – VZKG, BGBl. I Nr. 35/2016,
 - 18. im SFT-Vollzugsgesetz, BGBl. I Nr. 73/2016,
 - 19. im Finanzmarkt-Geldwäschegesetz – FM-GwG, BGBl. I Nr. 118/2016,
+- 20. im PRIIP-Vollzugsgesetz, BGBl. I Nr. 15/2018,
 geregelt und der FMA zugewiesen sind.
 (2) Zur Versicherungsaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Versicherungsaufsichtsgesetz 2016 (VAG 2016), BGBl. I Nr. 34/2015,
@@ -53,6 +54,7 @@ geregelt und der FMA zugewiesen sind.
 - 6. im Ratingagenturenvollzugsgesetz – RAVG, BGBl. I Nr. 68/2010,
 - 7. im SFT-Vollzugsgesetz, BGBl. I Nr. 73/2016,
 - 8. im FM-GwG,
+- 9. im PRIIP-Vollzugsgesetz,
 geregelt und der FMA zugewiesen sind.
 (3) Zur Wertpapieraufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Wertpapieraufsichtsgesetz 2018 – WAG 2018, BGBl. I Nr. 107/2017,
@@ -70,6 +72,7 @@ geregelt und der FMA zugewiesen sind.
 - 13. im SFT-Vollzugsgesetz, BGBl. I Nr. 73/2016,
 - 14. im FM-GwG,
 - 15. im Referenzwerte-Vollzugsgesetz – RW-VG, BGBl. I Nr. 93/2017,
+- 16. im PRIIP-Vollzugsgesetz,
 geregelt und der FMA zugewiesen sind.
 (4) Zur Pensionskassenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Pensionskassengesetz – PKG, BGBl. Nr. 281/1990,
@@ -609,7 +612,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40198703","since":"2017-11-11","amended_by":"BGBl. I Nr. 149/2017"} -->
+<!-- {"label":"§ 28","id":"NOR40200888","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -657,7 +660,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40196815","since":"2017-09-16"} -->
+<!-- {"label":"Art. 1","id":"NOR40200889","since":"2018-04-25"} -->
 
 **Artikel 1**
 **Umsetzung von Richtlinien der Europäischen Union**
