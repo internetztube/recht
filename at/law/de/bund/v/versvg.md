@@ -78,8 +78,9 @@ language_status: "official"
 (4) Eine Vereinbarung, durch welche der Versicherungsnehmer darauf verzichtet, den Vertrag wegen Irrtums anzufechten, ist unwirksam.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40168840","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 5a","id":"NOR40200781","since":"2018-04-25","amended_by":"BGBl. I Nr. 16/2018"} -->
 
+**Elektronische Kommunikation**
 § 5a. (1) Die Vereinbarung der elektronischen Kommunikation bedarf der ausdrücklichen Zustimmung des Versicherungsnehmers, die gesondert erklärt werden muss. Sie kann von jeder der Vertragsparteien jederzeit widerrufen werden. Auf dieses Recht ist der Versicherungsnehmer vor Einholung seiner Zustimmung hinzuweisen.
 (2) Bei Vereinbarung der elektronischen Kommunikation können sich die Vertragsparteien die Schriftform nur für Erklärungen, die Bestand oder Inhalt des Versicherungsverhältnisses betreffen, ausbedingen, sofern dies aus Gründen der Rechtssicherheit sachlich gerechtfertigt und für den Versicherungsnehmer nicht gröblich benachteiligend ist. Eine solche Vereinbarung der Schriftform bedarf der ausdrücklichen Zustimmung des Versicherungsnehmers, die gesondert erklärt werden muss.
 (3) Bei Vereinbarung der elektronischen Kommunikation kann der Versicherer Versicherungsbedingungen, Versicherungsscheine nach Maßgabe des § 3 Abs. 1, Erklärungen und andere Informationen, der Versicherungsnehmer Erklärungen und andere Informationen elektronisch übermitteln.
@@ -440,10 +441,10 @@ unerläßlich ist. Das Verbot der Verwendung von Daten aus genetischen Analysen 
 § 42. Auf eine Vereinbarung, die von den Vorschriften der §§ 37 bis 41a zum Nachteil des Versicherungsnehmers abweicht, kann sich der Versicherer nicht berufen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40138461","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
+<!-- {"label":"§ 43","id":"NOR40200813","since":"2018-04-25","amended_by":"BGBl. I Nr. 16/2018"} -->
 
 **Viertes Kapitel.**
-**Versicherungsagenten.**
+**Versicherungsvertreter**
 § 43. (1) Versicherungsagent ist, wer von einem Versicherer ständig damit betraut ist, für diesen Versicherungsverträge zu vermitteln oder zu schließen. Die Bestimmungen dieses Bundesgesetzes gelten überdies für den, der auch nur im Einzelfall vom Versicherer betraut ist, sowie für den, der mit nach den Umständen anzunehmender Billigung des Versicherers als Versicherungsagent auftritt.
 (2) Ein Versicherungsagent gilt, auch wenn er nur mit der Vermittlung von Versicherungsgeschäften betraut ist, als bevollmächtigt in dem Versicherungszweig, für den er bestellt ist:
 - 1. Anträge auf Abschluß, Verlängerung oder Änderung eines Versicherungsvertrages sowie den Widerruf solcher Anträge entgegenzunehmen;
@@ -465,8 +466,9 @@ unerläßlich ist. Das Verbot der Verwendung von Daten aus genetischen Analysen 
 § 44. Soweit nach den Vorschriften dieses Bundesgesetzes die Kenntnis des Versicherers erheblich ist, steht die Kenntnis eines nur mit der Vermittlung von Versicherungsgeschäften betrauten Agenten der Kenntnis des Versicherers nicht gleich. Dies gilt nicht für Erklärungen des Versicherungsnehmers, zu deren Entgegennahme für den Versicherer er gemäß § 43 bevollmächtigt ist.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12026464","since":"1959-04-06"} -->
+<!-- {"label":"§ 45","id":"NOR40200814","since":"2018-04-25","amended_by":"BGBl. I Nr. 16/2018"} -->
 
+**Gesetzliche Vollmacht**
 § 45. Ist ein Versicherungsagent zum Abschluß von Versicherungsverträgen bevollmächtigt, so ist er auch befugt, die Änderung oder Verlängerung solcher Verträge zu vereinbaren sowie Kündigungs- und Rücktrittserklärungen abzugeben.
 
 ## § 46
@@ -1321,11 +1323,11 @@ unerläßlich ist. Das Verbot der Verwendung von Daten aus genetischen Analysen 
 (2) Ein als bezugsberechtigt bezeichneter Dritter erwirbt, wenn der Versicherungsnehmer nichts Abweichendes bestimmt, das Recht auf die Leistung des Versicherers erst mit dem Eintritt des Versicherungsfalles.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR12026605","since":"1959-04-06"} -->
+<!-- {"label":"§ 167","id":"NOR40200795","since":"2018-04-25","amended_by":"BGBl. I Nr. 16/2018"} -->
 
 § 167. (1) Sind bei einer Kapitalversicherung mehrere Personen ohne Bestimmung ihrer Anteile als Bezugsberechtigte bezeichnet, so sind sie zu gleichen Teilen bezugsberechtigt; der von einem Bezugsberechtigten nicht erworbene Anteil wächst den übrigen Bezugsberechtigten zu.
 (2) Soll bei einer Kapitalversicherung die Leistung des Versicherers nach dem Tod des Versicherungsnehmers erfolgen und ist die Zahlung an die Erben ohne nähere Bestimmung ausbedungen, so sind im Zweifel diejenigen, welche zur Zeit des Todes als Erben berufen sind, nach dem Verhältnis ihrer Erbteile bezugsberechtigt. Eine Ausschlagung der Erbschaft hat auf die Berechtigung keinen Einfluß.
-(3) Ist der Staat als Erbe berufen oder fällt die Verlassenschaft als ein erbloses Gut dem Staate anheim (§ 760 ABGB.), so steht ihm ein Bezugsrecht im Sinne des Abs. 2 Satz 1 nicht zu.
+(3) Ist der Staat als Erbe berufen oder eignet sich der Bund die Verlassenschaft an (§ 750 ABGB), so steht ihm ein Bezugsrecht nicht zu.
 
 ## § 168
 <!-- {"label":"§ 168","id":"NOR12026606","since":"1959-04-06"} -->
@@ -1613,7 +1615,7 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 - 2. Auf Gruppenversicherte, die vor dem 1. Jänner 1995 in eine Gruppenversicherung eingetreten sind, ist er mit der Maßgabe anzuwenden, daß bei der Berechnung der Einzelversicherungsprämie die Versicherungsdauer im Gruppenversicherungsvertrag nur im Ausmaß der in der Prämienkalkulation der Gruppenversicherung enthaltenen Alterungsrückstellung zu berücksichtigen ist. Diese Versicherten haben überdies nach dem 31. Dezember 1994 das Recht, die volle Anwendung des § 178m gegen Zahlung einer höheren Prämie zu verlangen, die für diese Fälle vom Versicherer in seinem Tarif angemessen festzusetzen ist.
 
 ## § 191c
-<!-- {"label":"§ 191c","id":"NOR40189182","since":"2016-12-31","amended_by":"BGBl. I Nr. 112/2016"} -->
+<!-- {"label":"§ 191c","id":"NOR40200800","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 § 191c. (1) § 178c Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 447/1996 tritt mit 1. September 1996 in Kraft.
 (2) Die Aufhebung des § 5a und die §§ 5b, 165a sowie 191b Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1997 treten mit 1. Jänner 1997 in Kraft.
@@ -1634,9 +1636,11 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 (17) § 11a Abs. 1 in der Fassung BGBl. I Nr. 112/2016 tritt mit 1. Jänner 2017 in Kraft.
 
 ## § 191d
-<!-- {"label":"§ 191d","id":"NOR12041199","since":"1999-08-14","amended_by":"BGBl. I Nr. 150/1999"} -->
+<!-- {"label":"§ 191d","id":"NOR40200798","since":"2018-04-25","amended_by":"BGBl. I Nr. 16/2018"} -->
 
-§ 191d. § 11a in der Fassung des Bundesgesetzes BGBl. I Nr. 150/1999 tritt mit 1. Jänner 2000 in Kraft.
+**Verhältnis zum Recht der Europäischen Union**
+§ 191d. (1) § 5a, § 44, § 45 Abs. 2 und § 176 Abs. 2a und 2b sind Rechtsvorschriften, die in den Anwendungsbereich der Richtlinie 2016/97/EU über Versicherungsvertrieb, ABl. Nr. L 26 vom 2. 2. 2016 S. 19, in der Fassung der Berichtigung ABl. Nr. L 222 vom 17. 8. 2016 S. 114 fallen.
+(2) §§ 158j bis 158l und § 165a sind Rechtsvorschriften, die in den Anwendungsbereich der Richtlinie 2009/138/EG betreffend die Aufnahme der Versicherungs- und Rückversicherungstätigkeit (Solvabilität II) ABl. Nr. L 335 vom 17. 12. 2009 S. 1 fallen.
 
 ## § 192
 <!-- {"label":"§ 192","id":"NOR12026632","since":"1959-04-06"} -->
@@ -1644,7 +1648,7 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 § 192. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für Finanzen betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40168838","since":"2015-02-21"} -->
+<!-- {"label":"Art. 1","id":"NOR40200725","since":"2018-04-25"} -->
 
 **Artikel 1**
 **Umsetzung von Richtlinien der Europäischen Union**
