@@ -108,23 +108,18 @@ Für die inhaltliche Richtigkeit der Informationen gemäß § 4 Abs. 1 sind auss
 (2) Im Übrigen ist mit der Vollziehung dieses Bundesgesetzes der Bundesminister für Wissenschaft, Forschung und Wirtschaft betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40195729","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 10","id":"NOR40200711","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt mit dem ersten Tag des der Kundmachung folgenden Monats in Kraft.
 (2) Eine Verordnung auf der Grundlage des § 4 Abs. 1 kann bereits vor Inkrafttreten dieses Bundesgesetzes erlassen werden, sie tritt jedoch frühestens zu dem in Abs. 1 genannten Zeitpunkt in Kraft.
 (3) § 1 Abs. 2, § 5 Abs. 1 und § 5 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
+(4) § 1 Abs. 2 und § 5 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 treten mit 1. Juni 2018 in Kraft.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40195730","since":"2017-07-27"} -->
+<!-- {"label":"Art. 1","id":"NOR40200697","since":"2018-04-25"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 107/2017, zu den §§ 1 und 5, BGBl. I Nr. 114/2015)**
-Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
-- 1. die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116 und
-- 2. die delegierte Richtlinie (EU) 2017/593 zur Ergänzung der Richtlinie 2014/65/EU im Hinblick auf den Schutz der Finanzinstrumente und Gelder von Kunden, Produktüberwachungspflichten und Vorschriften für die Entrichtung beziehungsweise Gewährung oder Entgegennahme von Gebühren, Provisionen oder anderen monetären oder nicht-monetären Vorteilen, ABl. Nr. L 87 S. 500.
-Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der Europäischen Union:
-- 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
-- 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen unEG/d die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
-- 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
+**(Anm.: aus BGBl. I Nr. 17/2018, zu den §§ 1 und 5, BGBl. I Nr. 114/2015)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, umgesetzt.
