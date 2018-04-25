@@ -569,7 +569,7 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 § 41. Die FMA hat alle wegen Pflichtverletzungen gemäß den § 34 Abs. 2 und 3 und § 35 in Verbindung mit § 34 Abs. 2 und 3 verhängten Geldstrafen sowie gemäß § 31 Abs. 3 festgesetzten Aufsichtsmaßnahmen an die Europäischen Aufsichtsbehörden zu melden. Wurde ein Rechtsmittelverfahren eingeleitet, so ist sowohl diese Tatsache als auch der Ausgang des Rechtsmittelverfahrens ebenfalls an die Europäischen Aufsichtsbehörden zu melden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40189703","since":"2017-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR40200751","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **9. Abschnitt**
 **Schlussbestimmungen**
@@ -577,6 +577,7 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 § 42. (1) Dieses Bundesgesetz tritt mit Ausnahme von § 8 Abs. 6 und § 34 bis § 38 mit 1. Jänner 2017 in Kraft. § 34 Abs. 1, 2, 4 und 5 sowie § 35 bis § 38 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt, frühestens jedoch mit 1. Jänner 2017 in Kraft. § 8 Abs. 6 und § 34 Abs. 3 treten mit 26. Juni 2017 in Kraft.
 (2) § 46 mitsamt Überschrift tritt mit Ablauf des 25. Juni 2017 außer Kraft.
 (3) Die FMA kann Verordnungen auf Grund der Ermächtigungen in diesem Bundesgesetz bereits von dem seiner Kundmachung folgenden Tag an erlassen. Diese Verordnungen dürfen frühestens mit dem Inkrafttreten der entsprechenden Ermächtigungen in Kraft gesetzt werden.
+(4) § 2 Abs. 1 lit. f, § 28 Abs. 2, § 31 Abs. 3 Z 2, § 35 Abs. 3 und § 44 Abs. 1 Z 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 treten mit 1. Juni 2018 in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40196797","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->
@@ -653,15 +654,12 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 - 4. hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40196799","since":"2017-09-16"} -->
+<!-- {"label":"Art. 1","id":"NOR40200746","since":"2018-04-25"} -->
 
 **Artikel 1**
-**Umsetzung von Richtlinien der Europäischen Union**
-**(Anm.: aus BGBl. I Nr. 136/2017 zu den §§ 2, 11, 23 und 44, BGBl. I Nr. 118/2016)**
-Durch dieses Bundesgesetz werden
-- 1. Art. 30 und 31 der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015 S. 73, und
-- 2. Art. 1 der Richtlinie (EU) 2016/2258 zur Änderung der Richtlinie 2011/16/EU bezüglich des Zugangs von Steuerbehörden zu Informationen zur Bekämpfung der Geldwäsche, ABl. Nr. L 342 vom 16.12.2016 S. 1 im Hinblick auf den Zugang der Abgabenbehörden zu den Mechanismen, Verfahren, Dokumenten und Informationen gemäß Art. 30 und 31 der Richtlinie (EU) 2015/849
-umgesetzt.
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 17/2018, zu den §§ 2, 28, 31, 35 und 44, BGBl. I Nr. 118/2016)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40189709","since":"2017-01-01"} -->
