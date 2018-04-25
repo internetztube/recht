@@ -565,10 +565,10 @@ begeht, sofern die Tat nicht nach anderen Verwaltungsbestimmungen mit strengerer
 (5) Wer an einem Ort, an dem gemäß den §§ 12 Abs. 1 oder 2, 13 Abs. 1 oder 13a Abs. 1 Rauchverbot besteht oder an dem das Rauchen vom Inhaber nicht gestattet wird, raucht, begeht, sofern der Ort gemäß § 13b Abs. 1 bis 4 oder einer gemäß § 13b Abs. 4 erlassenen Verordnung gekennzeichnet ist und die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach einer anderen Verwaltungsstrafbestimmung mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 100 Euro, im Wiederholungsfall bis zu 1 000 Euro zu bestrafen.
 
 ## § 14b
-<!-- {"label":"§ 14b","id":"NOR40181104","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 14b","id":"NOR40200910","since":"2018-04-25","amended_by":"BGBl. I Nr. 13/2018"} -->
 
 **Mitwirkung der Organe des öffentlichen Sicherheitsdienstes**
-§ 14b. Die Organe des öffentlichen Sicherheitsdienstes haben dem Bundesministerium für Gesundheit und den von diesen beauftragten Kontrollorganen über deren Ersuchen zur Sicherung der Ausübung der Befugnisse gemäß §§ 10d, 10e und 14 Abs. 2 im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
+§ 14b. Die Organe des öffentlichen Sicherheitsdienstes haben dem Bundesministerium für Gesundheit und den von diesen beauftragten Kontrollorganen über deren Ersuchen zur Sicherung der Ausübung der Befugnisse gemäß §§ 10d, 10e und 14 Abs. 2 im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten. Weiters führen die Organe des öffentlichen Sicherheitsdienstes im Auftrag der zuständigen Bundesminister Kontrollen der Einhaltung des Verbots gemäß § 12 Abs. 4, zweiter Satz, durch.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12138757","since":"1995-07-01"} -->
@@ -582,7 +582,7 @@ begeht, sofern die Tat nicht nach anderen Verwaltungsbestimmungen mit strengerer
 § 16. Soweit dieses Bundesgesetz auf andere Bundesgesetze oder Rechtsakte der Europäischen Union verweist, sind deren Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40181068","since":"2016-05-21","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 17","id":"NOR40200911","since":"2018-04-25","amended_by":"BGBl. I Nr. 13/2018"} -->
 
 § 17. (1) Die Bestimmungen der § 1 Z 11, § 2 Abs. 2 und 3, § 13 und § 13a treten mit 1. Jänner 2005 in Kraft.
 (2) Die Bestimmungen der § 1 Z 7 und 7a sowie § 11 treten mit 31. Juli 2005 in Kraft.
@@ -591,13 +591,14 @@ begeht, sofern die Tat nicht nach anderen Verwaltungsbestimmungen mit strengerer
 (5) § 5 Abs. 2 Z 10 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 105/2007 tritt mit 1. Juli 2008 in Kraft.
 (6) § 7a und § 14 Abs. 1 Z 1a dieses Bundesgesetzes in der Fassung BGBl. I Nr. 105/2007 treten mit 1. Jänner 2008 in Kraft und mit Ablauf des 31. Dezember 2010 außer Kraft.
 (7) Die §§ 13 Abs. 1 und 4, 13a, 13b, 13c sowie 14 Abs. 4 und 5 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 120/2008 treten mit 1. Januar 2009 in Kraft. Die §§ 13a und 14a dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 120/2008 treten mit Ablauf des 31. Dezember 2008 außer Kraft.
-(8) § 12 samt Überschrift, § 13 samt Überschrift, § 13c, § 14 Abs. 4 und 5 sowie § 14a in der Fassung BGBl. I Nr. 101/2015 treten mit 1. Mai 2018 in Kraft. § 13a samt Überschrift und § 13b Abs. 4 in der Fassung vor der Novelle BGBl. I Nr. 101/2015 treten mit Ablauf des 30. April 2018 außer Kraft. § 13d in der Fassung BGBl. I Nr. 101/2015 tritt mit 20. Mai 2016 in Kraft und mit Ablauf des 30. April 2018 außer Kraft.
+(8) § 12 samt Überschrift, § 13 samt Überschrift, § 13c, § 14 Abs. 4 und 5 sowie § 14a in der Fassung BGBl. I Nr. 101/2015 treten mit 1. Mai 2018 in Kraft. § 13d in der Fassung BGBl. I Nr. 101/2015 tritt mit 20. Mai 2016 in Kraft und mit Ablauf des 30. April 2018 außer Kraft.
 (9) § 2 Abs. 2 und § 2a, §§ 4 bis 6, § 7 Abs. 12, § 7a Abs. 2, § 8 Abs. 1, 1a, 2, 4 bis 4c, 7 bis 10, §§ 8a bis 11, § 14 Abs. 1 bis 3, § 14b, § 19 sowie der Anhang dieses Bundesgesetzes in der Fassung BGBl. I Nr. 22/2016 treten mit 20. Mai 2016 in Kraft. Die § 2 Abs. 4, § 3, § 4a und § 8 Abs. 5 in der Fassung vor der Novelle BGBl. I Nr. 22/2016 treten mit Ablauf des 19. Mai 2016 außer Kraft. § 2 Abs. 1 in der Fassung BGBl. I Nr. 22/2016 tritt mit 20. Mai 2017 in Kraft. Auf Sachverhalte, die den Tatbestand einer Verwaltungsübertretung erfüllen, ist dieses Bundesgesetz erst ab dem seiner Kundmachung folgenden Tag anzuwenden.
 (10) Verordnungen aufgrund der Bestimmungen dieses Bundesgesetzes in der Fassung des BGBl. I Nr. 22/2016 können bereits ab dem auf die Kundmachung dieses Gesetzes folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit 20. Mai 2016 in Kraft treten.
 (11) Die § 7 Abs. 1 bis 11 und § 7a Abs. 1 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 22/2016 gelten für Zigaretten und Tabak zum Selbstdrehen ab 20. Mai 2019 und für Tabakerzeugnisse außer Zigaretten und Tabak zum Selbstdrehen ab 20. Mai 2024.
+(12) § 2a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2018 tritt am 1. Jänner 2019 in Kraft. § 12 Abs. 1 Z 4, § 12 Abs. 4, § 14 Abs. 1 Z 7 in der Fassung BGBl. I Nr. 13/2018 treten am 1. Mai 2018 in Kraft. In § 17 Abs. 8 entfällt der zweite Satz, sodass § 13a (einschließlich der authentischen Interpretation zu § 13a Abs. 2 in BGBl. I Nr. 12/2014) sowie § 13b Abs. 4, jeweils in der am 30. April 2018 geltenden Fassung, mit Ablauf des 30. April 2018 nicht außer Kraft treten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40181081","since":"2016-05-21","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 18","id":"NOR40200912","since":"2018-04-25","amended_by":"BGBl. I Nr. 13/2018"} -->
 
 § 18. (1) Tabakerzeugnisse, die den Bestimmungen der §§ 4a bis 8 und den auf Grund dieser erlassenen Verordnungen nicht entsprechen, dürfen bis 30. September 2003 vermarktet werden.
 (2) In Abweichung zu Abs. 1 dürfen von Zigaretten verschiedene Tabakerzeugnisse, die den Bestimmungen der §§ 4a bis 8 und den auf Grund dieser erlassenen Verordnungen nicht entsprechen, bis 30. September 2004 vermarktet werden.
@@ -625,11 +626,12 @@ sind die §§ 13a, 13b, 13c sowie 14 Abs. 4 und 5 dieses Bundesgesetzes in der F
 - 2. pflanzlichen Raucherzeugnissen, die vor dem 20. Mai 2016 hergestellt oder in Verkehr gebracht wurden,
 ist bis zum 20. Mai 2017 zulässig.
 (14) Bei neuartigen Tabakerzeugnissen hat die Meldung zur Zulassung gemäß § 10a spätestens sechs Monate vor dem beabsichtigten Inverkehrbringen zu erfolgen.
+(15) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz kann durch Verordnung gemäß § 23 Abs. 2 des Kinder- und Jugendlichen-Beschäftigungsgesetz 1987, BGBl. Nr. 599/1987, die über die Bestimmungen des § 13a Abs. 4 Z 4 hinausgehenden erforderlichen Vorschriften für den besonderen Gesundheitsschutz von Personen, die das 18. Lebensjahr nicht vollendet haben und in Betrieben mit Raucherräumen gemäß § 13a arbeiten oder ausgebildet werden, erlassen. Diese Verordnung kann insbesondere weitere Beschäftigungsbeschränkungen oder Beschäftigungsverbote enthalten, auf kollektivvertragliche Regelungen Bedacht nehmen und Übergangsbestimmungen für bereits beschäftigte oder in Ausbildung befindliche Personen vorsehen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40181082","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40200913","since":"2018-04-25","amended_by":"BGBl. I Nr. 13/2018"} -->
 
-§ 19. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Gesundheit, hinsichtlich der §§ 5 Abs. 8, 5a Abs. 4 und 5 und 7a im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen, betraut. Mit der Vollziehung der §§ 2a und 7 ist die Bundesministerin bzw. der Bundesminister für Finanzen betraut. Hinsichtlich der Bestimmungen des § 4 Abs. 2 und 3 hat die Bundesministerin bzw. der Bundesminister für Gesundheit die Zustimmung des Hauptausschusses des Nationalrates einzuholen.
+§ 19. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Gesundheit, hinsichtlich der §§ 5 Abs. 8, 5a Abs. 4 und 5 und 7a im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen, betraut. Mit der Vollziehung der §§ 2a und 7 ist die Bundesministerin bzw. der Bundesminister für Finanzen betraut. Hinsichtlich der Bestimmungen des § 4 Abs. 2 und 3 hat die Bundesministerin bzw. der Bundesminister für Gesundheit die Zustimmung des Hauptausschusses des Nationalrates einzuholen. Mit der Vollziehung des § 12 Abs. 4 ist die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie betraut.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40181105","since":"2016-05-21","amended_by":"BGBl. I Nr. 22/2016"} -->
