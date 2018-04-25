@@ -1620,6 +1620,7 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 § 191c. (1) § 178c Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 447/1996 tritt mit 1. September 1996 in Kraft.
 (2) Die Aufhebung des § 5a und die §§ 5b, 165a sowie 191b Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1997 treten mit 1. Jänner 1997 in Kraft.
 (3) Die §§ 5b und 165a in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1997 sind auf Verträge, die vor dem 1. Jänner 1997 geschlossen worden sind, nicht anzuwenden.
+(3a) § 11a in der Fassung des Bundesgesetzes BGBl. I Nr. 150/1999 tritt mit 1. Jänner 2000 in Kraft.
 (4) § 178g Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2001 tritt mit 1. September 2001 in Kraft.
 (5) Die §§ 39a, 178g und 191c in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
 (6) § 165a in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2004 tritt mit 1. Oktober 2004 in Kraft. Die Bestimmung ist in dieser Fassung auf Verträge, die vor diesem Zeitpunkt abgeschlossen wurden, nicht anzuwenden.
@@ -1634,6 +1635,10 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 (15) § 1c, § 5a Abs. 6, § 5b Abs. 2 Z 3, § 5c Abs. 2 Z 2, § 11d, § 158j Abs. 2 und § 165a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 treten mit 1. Jänner 2016 in Kraft.
 (16) § 1b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft und ist auf Erklärungen anzuwenden, die nach diesem Zeitpunkt abgegeben werden.
 (17) § 11a Abs. 1 in der Fassung BGBl. I Nr. 112/2016 tritt mit 1. Jänner 2017 in Kraft.
+(18) § 41b in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 tritt mit 1. Juni 2018 in Kraft.
+(19) § 5a Abs. 3, 5, 9, 10 und 11, § 5b Abs. 2 Z 3, § 5c Abs. 2 Z 2, § 43, § 44, § 45, § 47 und § 48, § 165a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2018 treten mit 1. Oktober 2018 in Kraft. § 5a Abs. 6 und 8, § 43a und § 46 treten mit Ablauf des 30. September 2018 außer Kraft.
+(20) § 11a Abs. 1 und 2, § 11b Abs. 2 und § 11c in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2018 treten mit 25. Mai 2018 in Kraft.
+(21) § 159 Abs. 2 und § 179 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2018 treten mit 1. Juli 2018 in Kraft.
 
 ## § 191d
 <!-- {"label":"§ 191d","id":"NOR40200798","since":"2018-04-25","amended_by":"BGBl. I Nr. 16/2018"} -->
@@ -1651,9 +1656,9 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 <!-- {"label":"Art. 1","id":"NOR40200725","since":"2018-04-25"} -->
 
 **Artikel 1**
-**Umsetzung von Richtlinien der Europäischen Union**
-**(Anm.: aus BGBl. I Nr. 34/2015, zu den §§ 1c, 5a, 5b, 5c, 11d, 158j und 165a, BGBl. Nr. 2/1959)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1
+**Umsetzungshinweis**
+**(Anm.: aus BGBl I Nr. 17/2018, zu § 41b, BGBl. Nr. 2/1959)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, umgesetzt.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40078527","since":"2006-06-24"} -->
