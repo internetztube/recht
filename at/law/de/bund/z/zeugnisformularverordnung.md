@@ -37,7 +37,7 @@ language_status: "official"
 (11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40189017","since":"2017-09-01","amended_by":"BGBl. II Nr. 424/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40201458","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
 
 **2. Abschnitt**
 **Zeugnisse, Schulbesuchsbestätigungen**
@@ -55,6 +55,8 @@ language_status: "official"
   - b) nicht berechtigt ist:
 „Er/Sie ist gemäß § 25 des Schulunterrichtsgesetzes zum Aufsteigen in die/den ... Klasse/Jahrgang (... Schulstufe) nicht berechtigt.“; sofern der Schüler gemäß § 25 Abs. 8 des Schulunterrichtsgesetzes wegen Nichtzurücklegung eines Praktikums zum Aufsteigen in die nächsthöhere Schulstufe nicht berechtigt ist:
 „Er/Sie ist gemäß § 25 Abs. 8 des Schulunterrichtsgesetzes zum Aufsteigen in die/den ... Klasse/Jahrgang nicht berechtigt.“;
+- 2a. wenn der Schüler einer zumindest dreijährigen mittleren oder höheren Schule aufgrund eines Beschlusses der Klassenkonferenz gemäß § 25 Abs. 10 dritter Satz des Schulunterrichtsgesetzes trotz dreier Nichtbeurteilungen oder Beurteilungen mit „Nicht genügend“ in Pflichtgegenständen zum Aufsteigen in die nächsthöhere Schulstufe berechtigt ist oder war:
+„Er/Sie ist/war gemäß § 25 Abs. 10 dritter Satz des Schulunterrichtsgesetzes trotz dreier Nichtbeurteilungen oder Beurteilungen mit „Nicht genügend“ in Pflichtgegenständen zum Aufsteigen in die/den … Klasse/Jahrgang (… Schulstufe) berechtigt. Ein Aufsteigen mit insgesamt drei Nichtbeurteilungen oder Beurteilungen mit „Nicht genügend“ in Pflichtgegenständen ist daher kein weiteres Mal zulässig.“;
 - 3. wenn der Schüler gemäß § 25 des Schulunterrichtsgesetzes die letzte Schulstufe der besuchten Schulart nicht erfolgreich abgeschlossen hat:
 „Er/Sie hat gemäß § 25 des Schulunterrichtsgesetzes die/den ... Klasse/Jahrgang (... Schulstufe) nicht erfolgreich abgeschlossen.“; sofern der Schüler gemäß § 25 Abs. 8 des Schulunterrichtsgesetzes wegen Nichtzurücklegung eines Praktikums die letzte Schulstufe der besuchten Schulart nicht erfolgreich abgeschlossen hat:
 „Er/Sie hat gemäß § 25 Abs. 8 des Schulunterrichtsgesetzes die/den ... Klasse/Jahrgang nicht erfolgreich abgeschlossen.“;
@@ -72,6 +74,8 @@ language_status: "official"
 „Er/Sie ist gemäß § 23 Abs. 4 des Schulunterrichtsgesetzes zur Ablegung einer Wiederholungsprüfung aus dem/den Freigegenstand/Freigegenständen ...................................... berechtigt.“;
 - 6a. wenn der Schüler gemäß § 23a des Schulunterrichtsgesetzes zur Ablegung einer Semesterprüfung berechtigt ist:
 „Er/Sie ist gemäß § 23a des Schulunterrichtsgesetzes zur Ablegung einer Semesterprüfung aus dem Unterrichtsgegenstand/den Unterrichtsgegenständen ................................................... berechtigt.“;
+- 6b. wenn der Schüler zur Ablegung einer Semesterprüfung gemäß § 23a Abs. 3 dritter Satz des Schulunterrichtsgesetzes berechtigt ist:
+„Im Pflichtgegenstand/In den Pflichtgegenständen ................................................... ist/sind eine Semesterprüfung/…..Semesterprüfungen gemäß § 23a Abs. 3 dritter Satz des Schulunterrichtsgesetzes vorgemerkt.“;
 - 7. wenn der Schüler die gemäß § 32 des Schulunterrichtsgesetzes zulässige Höchstdauer des Schulbesuches überschreitet (§ 33 Abs. 2 lit. d des Schulunterrichtsgesetzes):
 „Er/Sie hat mit Ende dieses Schuljahres infolge Überschreitens der gemäß § 32 des Schulunterrichtsgesetzes zulässigen Höchstdauer gemäß § 33 Abs. 2 lit. d des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin dieser Schule zu sein.“;
 - 8. wenn die Schulkonferenz der Volksschule gemäß § 40 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, feststellt, daß der Schüler trotz einer Beurteilung in Deutsch, Lesen und (oder) Mathematik mit Befriedigend den Anforderungen der allgemeinbildenden höheren Schulen genügen wird:
@@ -108,8 +112,8 @@ language_status: "official"
 „Er/Sie hat mit Rechtskraft des Ausschlußbescheides gemäß § 49 des Schulunterrichtsgesetzes mit ......................................... gemäß § 33 Abs. 2 lit. e des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin dieser Schule zu sein.“;
 - 15a. wenn ein Schüler die erste Stufe einer berufsbildenden mittleren oder höheren Schule mit vier oder mehr „Nicht genügend“ in Pflichtgegenständen abgeschlossen hat (§ 33 Abs. 2 lit. f und § 82a des Schulunterrichtsgesetzes):
 „Er/Sie ist zum einmaligen Wiederholen der 1. Klasse/des I. Jahrganges/des 1. Semesters (... Schulstufe) berechtigt, sofern alle Aufnahmsbewerber für diese erste Stufe an der betreffenden Schule gemäß § 5 des Schulunterrichtsgesetzes aufgenommen werden können; andernfalls hört er/sie in Folge des Abschlusses in ................ Pflichtgegenständen mit ,Nicht genügend‘ gemäß § 33 Abs. 2 lit. f des Schulunterrichtsgesetzes auf, Schüler/Schülerin dieser Schule zu sein.“;
-- 15b. wenn der Schüler einer zumindest dreijährigen mittleren oder höheren Schule in mehr als drei Pflichtgegenständen der 10. bis einschließlich der vorletzten Schulstufe gemäß § 23a Abs. 3 zweiter Satz des Schulunterrichtsgesetzes eine Semesterprüfung (bis zu dritte Wiederholung) zwischen der Beurteilungskonferenz der letzten Schulstufe und dem Beginn der Klausurprüfung oder an den für die Durchführung der Wiederholungsprüfungen vorgesehenen Tagen abzulegen hätte:
-„Er/Sie hat infolge Überschreitens der nach § 23a Abs. 3 zweiter Satz des Schulunterrichtsgesetzes höchstzulässigen Zahl an abzulegenden Semesterprüfungen (Wiederholungen) gemäß § 33 Abs. 2 lit. g des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin dieser Schule zu sein.“;
+- 15b. wenn der Schüler einer zumindest dreijährigen mittleren oder höheren Schule in zumindest einem Pflichtgegenstand der 10. bis einschließlich der vorletzten Schulstufe gemäß § 23a des Schulunterrichtsgesetzes zu keinem (weiteren) Antritt zu einer Semesterprüfung berechtigt ist und Z 4b nicht zur Anwendung kommt:
+„Er/Sie hat aufgrund des Fehlens einer (weiteren) Antrittsmöglichkeit zu Semesterprüfungen in Pflichtgegenständen nach § 23a bzw. § 33 Abs. 2 lit. g des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin dieser Schule zu sein.“;
 - 16. wenn der Schüler von der Teilnahme an einer verbindlichen Übung gemäß § 11 Abs. 6 oder 6a des Schulunterrichtsgesetzes oder gemäß § 23 des Schulpflichtgesetzes 1985 befreit wurde:
 „Er/Sie wurde von der Teilnahme an der verbindlichen Übung ........................................ gemäß § 11 Abs. 6/Abs. 6a des Schulunterrichtsgesetzes/gemäß § 23 des Schulpflichtgesetzes 1985 befreit.“;
 - 17. wenn der Schüler auf Grund der Beurteilung über die zuletzt besuchte Schulstufe im ablaufenden Schuljahr zum Aufsteigen in die nächsthöhere Schulstufe nicht berechtigt wäre, die Berechtigung jedoch gemäß § 27 Abs. 2 letzter Satz des Schulunterrichtsgesetzes gegeben ist:
@@ -149,7 +153,7 @@ language_status: "official"
 (7a) Auf einem gemäß der Anlage 7 zu gestaltenden Beiblatt zum Semesterzeugnis sind hinsichtlich des letzten Semesters von berufsbildenden Schulen die mit dem Abschluss der Schule verbundenen gewerblichen Berechtigungen anzuführen.
 (8) Im Falle schulautonomer Lehrplanbestimmungen sowie an Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung kann im Zeugnisformular oder im Anhang zu diesem die jeweilige Stundentafel oder in anderer geeigneter Weise ein Hinweis auf die schulautonome Lehrplanbestimmung vermerkt werden.
 (9) Im Falle schulautonomer Schwerpunktsetzung an der Oberstufe der allgemein bildenden höheren Schulen ist im Zeugnisformular in der die Schulart (Schulform) betreffenden Zeile die Bezeichnung des gewählten Schwerpunktes entsprechend der Verordnung über die Lehrpläne der allgemein bildenden höheren Schulen, BGBl. Nr. 88/1985, in der jeweils geltenden Fassung, als Klammerausdruck anzuführen.
-(10) In das Jahreszeugnis der letzten Schulstufe bzw. das Jahres- und Abschlusszeugnis der Berufsschule oder in einen Anhang zu diesen Zeugnissen ist die jeweilige von der Schulbehörde erster Instanz verordnete Stundentafel oder, im Falle von Lehrplänen gemäß § 3a der Verordnung über die Lehrpläne für Berufsschulen, BGBl. Nr. 430/1976 in der jeweils geltenden Fassung, ein geeigneter Hinweis auf den individuellen oder generellen Lehrplan aufzunehmen.
+(10) In das Jahreszeugnis der letzten Schulstufe bzw. das Jahres- und Abschlusszeugnis der Berufsschule oder in einen Anhang zu diesen Zeugnissen ist die jeweilige von der zuständigen Schulbehörde verordnete Stundentafel oder, im Falle von Lehrplänen gemäß § 3a der Verordnung über die Lehrpläne für Berufsschulen, BGBl. Nr. 430/1976 in der jeweils geltenden Fassung, sowie im Falle von Lehrplänen gemäß § 4 der Verordnung über die Lehrpläne für Berufsschulen (Lehrplan 2016), BGBl. II Nr. 211/2016 in der jeweils geltenden Fassung, ein geeigneter Hinweis auf den individuellen oder generellen Lehrplan aufzunehmen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40000148","since":"1999-09-01","amended_by":"BGBl. II Nr. 320/1999"} -->
@@ -172,7 +176,7 @@ language_status: "official"
 „Er/Sie hat das Bildungsziel der Berufsschule für die Lehrberufe …………………..…. erreicht und damit die Berufsschulpflicht in diesen Lehrberufen erfüllt.“ .
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40180987","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
+<!-- {"label":"§ 6","id":"NOR40201459","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
 
 **Zeugnisse über abschließende Prüfungen**
 § 6. (1) Die Leistungen des Prüfungskandidaten bei einer allfälligen Vorprüfung sind in einem Vorprüfungszeugnis (Anlage 8) zu beurkunden. In das Vorprüfungszeugnis ist gegebenenfalls folgender Vermerk mit der erforderlichen Ergänzung aufzunehmen:
@@ -188,7 +192,7 @@ language_status: "official"
 - 4. bei lebenden Fremdsprachen der Vermerk über das im Lehrplan vorgesehene Niveau gemäß GER (Empfehlung des Ministerkomitees des Europarates an die Mitgliedstaaten Nr. R (98) 6 vom 17. März 1989 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen);
 - 5. im Falle des Besuchs von Freigegenständen, die für die Berechtigung zum Besuch von Universitäten von Bedeutung sind:
 „Er/Sie hat in der/im ..... Klasse/Jahrgang den Freigegenstand ......... im Gesamtausmaß von ... Wochenstunden erfolgreich besucht.“;
-- 6. Vermerke über allfällige Berechtigungen neben der Berechtigung zum Besuch von Universitäten (zB über die Berechtigung zur Führung der Standesbezeichnung „Ingenieur“);
+- 6. Vermerke über allfällige Berechtigungen neben der Berechtigung zum Besuch von Universitäten (zB über die Berechtigung zur Erlangung der Qualifikationsbezeichnung „Ingenieur“);
 - 7. wenn die Beurteilung in einem oder mehreren Prüfungsgebieten mit „Nicht genügend“ festgesetzt wurde:
 „Er/Sie ist gemäß § 40 des Schulunterrichtsgesetzes zur Wiederholung folgender Prüfungsgebiete der Hauptprüfung berechtigt: ...............................................“;
 - 8. der Vermerk über die allfällige Ablegung von mündlichen Teilprüfungen in einer lebenden Fremdsprache;
@@ -226,12 +230,12 @@ Weiters sind im Anschluss an die Stundentafel die vom Schüler an der betreffend
 § 6c. Über den Besuch eines Unterrichtsgegenstandes oder mehrerer Unterrichtsgegenstände in einem höheren Semester gemäß § 26b des Schulunterrichtsgesetzes ist ein gemäß der Anlage 14 zu gestaltendes Zeugnis auszustellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40170043","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"§ 7","id":"NOR40201460","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
 
 **Schulbesuchsbestätigung**
 § 7. (1) Hinsichtlich der aufzunehmenden Vermerke ist § 3 Abs. 1 für folgende Schulbesuchsbestätigungen anzuwenden:
-- 1. für die gemäß § 22 Abs. 10 und § 22a Abs. 7 des Schulunterrichtsgesetzes an Stelle des Jahreszeugnisses bzw. des Semesterzeugnisses auszustellenden Schulbesuchsbestätigungen sowie für die gemäß § 22 Abs. 11 und § 24 Abs. 2 des Schulunterrichtsgesetzes auszustellenden Schulbesuchsbestätigungen (Anlage 13) und
-- 2. für die gemäß § 24 Abs. 1 des Schulunterrichtsgesetzes auszustellenden Schulbesuchsbestätigungen (Anlage 14).
+- 1. für die gemäß § 22 Abs. 10 und § 22a Abs. 7 des Schulunterrichtsgesetzes an Stelle des Jahreszeugnisses bzw. des Semesterzeugnisses auszustellenden Schulbesuchsbestätigungen sowie für die gemäß § 22 Abs. 11 und § 24 Abs. 2 des Schulunterrichtsgesetzes auszustellenden Schulbesuchsbestätigungen (Anlage 15) und
+- 2. für die gemäß § 24 Abs. 1 des Schulunterrichtsgesetzes auszustellenden Schulbesuchsbestätigungen (Anlage 16).
 (2) Im Falle des § 22 Abs. 11 zweiter Satz des Schulunterrichtsgesetzes ist in die Schulbesuchsbestätigung folgender Vermerk aufzunehmen:
 „Er/Sie wurde im Pflichtgegenstand/in den Pflichtgegenständen .............. gemäß § 22 Abs. 11 des Schulunterrichtsgesetzes nicht beurteilt.“.
 
@@ -260,7 +264,7 @@ Weiters sind im Anschluss an die Stundentafel die vom Schüler an der betreffend
 § 11. In den Zeugnissen über abschließende Prüfungen sind in den Schuljahren 2014/15 bis längstens 2019/20 die vom Schüler in den vorangegangenen Schuljahren besuchten Wahlpflichtgegenstände, Freigegenstände und Unverbindlichen Übungen gemäß § 6 Abs. 5 letzter Satz in der Fassung der Verordnung BGBl. II Nr. 77/2015 nur nach Maßgabe programmtechnischer Möglichkeiten anzuführen; wo dies nicht möglich ist, ist in einer Fußnote zum betreffenden Schuljahr der Hinweis „Elektronisch nicht erfasst.“ aufzunehmen. In diesen Schuljahren ist bei erfolgreicher Ablegung der Reife- und Diplomprüfung sowie der Diplomprüfung an den Bildungsanstalten für Elementarpädagogik und den Bildungsanstalten für Sozialpädagogik das Reife- und Diplomprüfungszeugnis bzw. das Diplomprüfungszeugnis mit dem Jahreszeugnis über die letzte Schulstufe physisch zu verbinden.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40189023","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
+<!-- {"label":"§ 11a","id":"NOR40201461","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
 
 **3. Abschnitt**
 **Leistungsinformation**
@@ -270,7 +274,7 @@ Weiters sind im Anschluss an die Stundentafel die vom Schüler an der betreffend
 (3) In die Jahresinformationen der 1. bis 3. Schulstufe ist folgender Vermerk aufzunehmen:
 „Sie/Er ist gemäß § 25 Abs. 3 Schulunterrichtsgesetz jedenfalls berechtigt, in die nächsthöhere Schulstufe aufzusteigen.“
 Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür kein Platz zur Verfügung, kann er auch nach der Unterschrift gesetzt werden, ist jedoch ebenfalls mit Datum, Unterschriften und Rundsiegel zu fertigen.
-(4) Für die erste Seite der Semester- und Jahresinformationen (Anlage 17) ist Papier mit hellgrünem Unterdruck gemäß Anlage 1 zu verwenden. Sofern mehrere Seiten benötigt werden, sind diese zu verbinden.
+(4) Für die erste Seite der Jahresinformationen ist Papier mit hellgrünem Unterdruck gemäß Anlage 1 zu verwenden. Sofern für Semester- und Jahresinformationen mehrere Seiten benötigt werden, sind diese zu verbinden.
 (5) § 1 Abs. 1 und 2, § 2 Abs. 2 bis 5, 9 und 11 sowie § 3 Abs. 2 sind sinngemäß anzuwenden.
 
 ## § 11b
@@ -282,7 +286,7 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 § 11b. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40189022","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
+<!-- {"label":"§ 12","id":"NOR40201462","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
 
 **In- und Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -313,6 +317,7 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 (17) Die nachstehend genannten Bestimmungen treten wie folgt in bzw. außer Kraft:
 - 1. Die Abschnittsüberschrift des 1. Abschnitts, die Überschrift des § 1, die Abschnittsüberschrift des 2. Abschnitts, § 3 Abs. 1 Z 2 lit. a, Z 10, 11a, 15a, 23 und 24, § 6a Z 2, § 11, der 3. Abschnitt sowie die Abschnittsüberschrift des 4. Abschnitts und die Paragraphenbezeichnungen der §§ 11b und 12 in der Fassung der Verordnung BGBl. II Nr. 424/2016 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 - 2. § 3 Abs. 1 Z 8c und 8g tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
+(18) § 3 Abs. 1 Z 2a, 6b und 15b, § 3 Abs. 10, § 6 Abs. 4 Z 6, § 7 Abs. 1 Z 1 und 2, § 11a Abs. 4 sowie die Anlagen 2, 5 bis 15 und 17 in der Fassung der Verordnung BGBl. II Nr. 78/2018 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
@@ -321,10 +326,11 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 (Anm.: Anlage 1 ist als PDF dokumentiert.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40170008","since":"2015-04-14","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"Anl. 2","id":"NOR40201463","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
 
 **Anlage 2**
-(Anm.: Das Jahreszeugnis ist als PDF dokumentiert.)
+(Anm.: Jahreszeugnis als PDF dokumentiert
+Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40084818","since":"2006-11-22","amended_by":"BGBl. II Nr. 439/2006"} -->
@@ -340,70 +346,86 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 Z 4 der Novelle BGBl. II Nr. 261/2015 konnte nicht eingearbeitet werden und lautet: „In Anlage 4 wird in der Überschrift die Wendung „der Sonderschule für mehrfach behinderte/schwerstbehinderte Kinder“durch die Wendung „der Sonderschule für mehrfach behinderte Kinder/Kinder mit erhöhtem Förderbedarf“ ersetzt.“)
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40170009","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"Anl. 5","id":"NOR40201464","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
 
 **Anlage 5**
-(Anm.: Das Semesterzeugnis über das Wintersemester/Sommersemester ist als PDF dokumentiert.)
+(Anm.: Semesterzeugnis über das Wintersemester/Sommersemester als PDF dokumentiert
+Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40170010","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"Anl. 6","id":"NOR40201465","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
 
 **Anlage 6**
 (Anm.: Das Beiblatt zum Semesterzeugnis ist als PDF dokumentiert.)
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40170011","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"Anl. 7","id":"NOR40201466","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
 
 **Anlage 7**
-(Anm.: Das Beiblatt zum Semesterzeugnis ist als PDF dokumentiert.)
+(Anm.: Beiblatt zum Semesterzeugnis als PDF dokumentiert
+Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40170012","since":"2015-04-14","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"Anl. 8","id":"NOR40201467","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
 
 **Anlage 8**
-(Anm.: Das Vorprüfungszeugnis ist als PDF dokumentiert.)
+(Anm.: Das Vorprüfungszeugnis ist als PDF dokumentiert.
+Z 9 und 10 der Novelle BGBl. II Nr. 78/2018 konnten nicht eingearbeitet werden und lauten:
+„9. In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.
+10. In Anlage 8 wird die Wendung „Prüfer/Prüferin“ durch die Wendung „Prüfer/Prüferin/Prüferinnen“ ersetzt.“.)
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40170038","since":"2015-04-14","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"Anl. 9","id":"NOR40201468","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
 
 **Anlage 9**
-(Anm.: Das Zeugnis über die Ablegung einer vorgezogenen Teilprüfung der Hauptprüfung der Reifeprüfung/Reife- und Diplomprüfung/Diplomprüfung/Abschlussprüfung ist als PDF dokumentiert.)
+(Anm.: Zeugnis über die Ablegung einer vorgezogenen Teilprüfung der Hauptprüfung der Reifeprüfung/Reife- und Diplomprüfung/Diplomprüfung/Abschlussprüfung als PDF dokumentiert
+Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
 
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR40170013","since":"2015-04-14","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"Anl. 10","id":"NOR40201469","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
 
 **Anlage 10**
-(Anm.: Das Zeugnis über die Ablegung der abschließenden Arbeit ist als PDF dokumentiert.)
+(Anm.: Zeugnis über die Ablegung der abschließenden Arbeit als PDF dokumentiert
+Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
 
 ## Anl. 11
-<!-- {"label":"Anl. 11","id":"NOR40170014","since":"2015-04-14","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"Anl. 11","id":"NOR40201470","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
 
 **Anlage 11**
-(Anm.: Das Reifeprüfungszeugnis/Reife- und Diplomprüfungszeugnis/Diplomprüfungszeugnis/Abschlussprüfungszeugnis ist als PDF dokumentiert.)
+(Anm.: Reifeprüfungszeugnis/Reife- und Diplomprüfungszeugnis/Diplomprüfungszeugnis/Abschlussprüfungszeugnis als PDF dokumentiert
+Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
 
 ## Anl. 12
-<!-- {"label":"Anl. 12","id":"NOR40170015","since":"2015-04-14","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"Anl. 12","id":"NOR40201471","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
 
 **Anlage 12**
-(Anm.: Das Zeugnis über die Ablegung einer Zusatzprüfung zur Reifeprüfung ist als PDF dokumentiert.)
+(Anm.: Zeugnis über die Ablegung einer Zusatzprüfung zur Reifeprüfung als PDF dokumentiert
+Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
 
 ## Anl. 13
-<!-- {"label":"Anl. 13","id":"NOR40170016","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"Anl. 13","id":"NOR40201472","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
 
 **Anlage 13**
-(Anm.: Das Zeugnis über die Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände ist als PDF dokumentiert.)
+(Anm.: Zeugnis über die Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände als PDF dokumentiert
+Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.)
 
 ## Anl. 14
-<!-- {"label":"Anl. 14","id":"NOR40170017","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"Anl. 14","id":"NOR40201473","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
 
 **Anlage 14**
-(Anm.: Das Zeugnis über den Besuch eines Unterrichtsgegenstandes oder mehrerer Unterrichtsgegenstände in einem höheren Semeser ist als PDF dokumentiert.)
+(Anm.: Zeugnis über den Besuch eines Unterrichtsgegenstandes oder mehrerer Unterrichtsgegenstände in einem höheren Semeser als PDF dokumentiert
+Z 9 und 11 der Novelle BGBl. II Nr. 78/2018 konnten nicht eingearbeitet werden und lauten:
+„9. In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.
+11. In Anlage 14 wird die das Unterschriftsfeld betreffende Wendung „Lehrer/Lehrerin“ durch die Wendung „Lehrer/Lehrerin/Lehrerinnen“ ersetzt.“.)
 
 ## Anl. 15
-<!-- {"label":"Anl. 15","id":"NOR40170041","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"Anl. 15","id":"NOR40201474","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
 
 **Anlage 15**
-(Anm.: Die Schulbesuchsbestätigung und die Änderung, BGBl. Nr. 272/1993, sind als PDF dokumentiert.)
+(Anm.: Schulbesuchsbestätigung und die Änderung, BGBl. Nr. 272/1993, als PDF dokumentiert
+Z 9 und 12 der Novelle BGBl. II Nr. 78/2018 konnten nicht eingearbeitet werden und lauten:
+„9. In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.
+12. In Anlage 15 werden die Wendungen „Pflichtgegenstände/Beurteilung“ und „Freigegenstände/ Beurteilung“ durch die Wendungen „Pflichtgegenstände/Beurteilung/Leistungsinformation“ und „Freigegenstände/Beurteilung/Leistungsinformation“ ersetzt.“.)
 
 ## Anl. 16
 <!-- {"label":"Anl. 16","id":"NOR40170042","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
@@ -412,7 +434,7 @@ Z 4 der Novelle BGBl. II Nr. 261/2015 konnte nicht eingearbeitet werden und laut
 (Anm.: Schulbesuchsbestätigung als PDF dokumentiert)
 
 ## Anl. 17
-<!-- {"label":"Anl. 17","id":"NOR40189024","since":"2016-12-23","amended_by":"BGBl. II Nr. 424/2016"} -->
+<!-- {"label":"Anl. 17","id":"NOR40201475","since":"2018-04-27","amended_by":"BGBl. II Nr. 78/2018"} -->
 
 **Anlage 17**
-(Anm.: Die Semesterinformation/Jahresinformation ist als PDF dokumentiert.)
+(Anm.: Semesterinformation/Jahresinformation als PDF dokumentiert)
