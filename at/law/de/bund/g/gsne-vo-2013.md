@@ -54,7 +54,7 @@ language_status: "official"
 (2) Im Übrigen gelten die Begriffsbestimmungen gemäß § 7 GWG 2011, § 2 GMMO-VO 2012 und Artikel 2 der Verordnung (EG) Nr. 715/2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005, ABl. Nr. L 211 vom 14.08.2009.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40197053","since":"2017-09-08","amended_by":"BGBl. II Nr. 243/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40201455","since":"2018-04-28","amended_by":"BGBl. II Nr. 85/2018"} -->
 
 **2. Teil**
 **Systemnutzungsentgelte im Fernleitungsnetz**
@@ -68,7 +68,7 @@ language_status: "official"
 - 5. Mosonmagyaróvár: 0,77
 - 6. Murfeld: 1,10
 - 7. Petrzalka: 0,77
-- 8. Reintal: 0,77.
+- 8. Reintal: 0,83.
 (3) Das Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz für Verträge mit einer Laufzeit von einem Jahr oder länger wird für die folgenden Ausspeisepunkte, bezogen auf die vertraglich vereinbarte Ausspeiseleistung für feste, frei zuordenbare Ausspeisekapazitäten, wie folgt bestimmt:
 - 1. Baumgarten: 1,12
 - 2. Oberkappel: 3,44
@@ -77,15 +77,14 @@ language_status: "official"
 - 5. Mosonmagyaróvár: 1,12
 - 6. Murfeld: 3,33
 - 7. Petrzalka: 1,12
-- 8. Reintal: 1,12
+- 8. Reintal: 1,38.
 - 9. Verteilergebiet: 0,53
 - 10. Verteilergebiet Kärnten: 4,20.
-(4) Die Vergabe von neuen oder zusätzlichen Kapazitäten für die Einspeisung in das Fernleitungsnetz für Verträge mit einer Laufzeit von einem Jahr oder länger erfolgt bis zu dem Zeitpunkt, an dem diese Kapazität erstmals zur Verfügung steht, inklusive eines Zuschlags zum Netznutzungsentgelt gemäß Abs. 2. Dieser Zuschlag wird für die folgenden Einspeisepunkte, bezogen auf die vertraglich vereinbarte Einspeiseleistung für feste, frei zuordenbare Einspeisekapazitäten, wie folgt bestimmt:
-- 1. Mosonmagyaróvár: 3,31
-- 2. Murfeld: 0,88
-- 3. Reintal: 0,52
-- 4. Oberkappel: 4,11
-- 5. Überackern: 4,11.
+(4) Die Vergabe von neuen oder zusätzlichen Ein- bzw. Ausspeisekapazitäten für die Ein- bzw. Ausspeisepunkte im Fernleitungsnetz erfolgt bis zu dem Zeitpunkt, an dem diese Kapazität erstmals zur Verfügung steht, inklusive eines obligatorischen Mindestaufschlags zum Netznutzungsentgelt gemäß § 3 Abs. 2 bzw. Abs. 3. Der obligatorische Mindestaufschlag bezieht sich auf ein Mindestmengengerüst und reduziert sich im Falle von Buchungen über diesem Mindestmengengerüst proportional. Allfällige Auktionsaufschläge sowie der obligatorische Mindestaufschlag sind zusätzlich zum Netznutzungsentgelt gemäß § 3 Abs. 2 bzw. Abs. 3 für die jeweilige Dauer des Vertrages vom Netzbenutzer zu bezahlen. Ändern sich die Netznutzungsentgelte gemäß § 3 Abs. 2 bzw. Abs. 3 während der Vertragslaufzeit, ist der Gesamtpreis bestehend aus dem Startpreis, dem obligatorischen Mindestaufschlag und einem allfälligen Auktionsaufschlag um die Differenz zwischen ursprünglichem und neuem Startpreis anzupassen. Der obligatorische Mindestaufschlag wird für Verträge mit einer Laufzeit von einem Jahr oder länger für die folgenden Ein- bzw. Ausspeisepunkte, bezogen auf die vertraglich vereinbarte Leistung für feste, frei zuordenbare Kapazitäten, wie folgt bestimmt:
+- 1. Einspeisepunkt Überackern (Projekt GCA 2015/02a, Mindestmengengerüst: 1.375.001 kWh/h) 4,46;
+- 2. Einspeisepunkt Mosonmagyaróvár (Projekt GCA 2015/05, Mindestmengengerüst: 1.913.490 kWh/h) 1,40;
+- 3. Einspeisepunkt Murfeld (Projekt GCA 2015/08, Mindestmengengerüst: 2.775.120 kWh/h) 1,34;
+- 4. Einspeisepunkt Mosonmagyaróvár (Projekt GCA 2017/01, Mindestmengengerüst: 6.714.000 kWh/h) 1,27.
 (5) Das Netznutzungsentgelt für die Einspeisung in das Fernleitungsnetz wird für die folgenden Einspeisepunkte für Verträge mit einer Laufzeit von einem Jahr oder länger, bezogen auf die vertraglich vereinbarte Einspeiseleistung für dynamisch zuordenbare Einspeisekapazitäten, wie folgt bestimmt (die Ausspeisepunkte in Klammer bezeichnen jene Ausspeisepunkte, in deren Kombination der Transport garantiert angeboten wird):
 - 1. Überackern (Oberkappel): 1,17
 - 2. Oberkappel (Überackern): 0,21
@@ -98,8 +97,8 @@ language_status: "official"
 - 4. Verteilergebiet (Oberkappel): 0,48.
 (7) Das Entgelt für unterbrechbare Kapazitäten entspricht grundsätzlich dem Entgelt für die gleiche Leistung auf fester Basis. Im Falle von Unterbrechungen ist dem Netzbenutzer eine Refundierung zu gewähren. Eine allfällige Refundierung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Das vom Fernleitungsnetzbetreiber zu refundierende Entgelt (ERm) errechnet sich anhand der Formel gemäß Anlage 1. Unterbrechbare Transportdienstleistungen auf Basis von dynamisch zuordenbaren Kapazitäten sind von der Refundierung ausgenommen.
 (8) Das Netznutzungsentgelt an Netzkopplungspunkten im Fernleitungsnetz, an denen mehrere maßgebliche Punkte gemäß § 39 GWG 2011 zusammentreffen, wird für den Transport auf fester Basis ausschließlich zwischen diesen maßgeblichen Punkten gemäß § 39 GWG 2011 für Verträge mit einer Laufzeit von einem Jahr oder länger für die folgenden Ein- und Ausspeisepunkte, bezogen auf die vertraglich vereinbarte Leistung, wie folgt bestimmt (der Ausspeisepunkt in Klammer bezeichnet jenen Ausspeisepunkt, in dessen Kombination der Transport angeboten wird):
-1. Überackern-SUDAL (Überackern-ABG): Einspeisung: 0,14 Ausspeisung: 0,14
-2. Überackern-ABG (Überackern- SUDAL): Einspeisung: 0,14 Ausspeisung: 0,14
+- 1. Überackern-SUDAL (Überackern-ABG): Einspeisung: 0,14 Ausspeisung: 0,14
+- 2. Überackern-ABG (Überackern- SUDAL): Einspeisung: 0,14 Ausspeisung: 0,14
 (8a) Als Entgelt für die Dienstleistung von Netzbetreibern, die Netzbenutzer zu Nominierungen zur Ausspeisung aus dem Marktgebiet Ost und zur gleichzeitigen unmittelbaren sowie übereinstimmenden Einspeisung in das tschechische Marktgebiet berechtigt, werden für Verträge mit einer Laufzeit von einem Jahr oder länger, bezogen auf die vertraglich vereinbarte Leistung, 7,27 Euro/kWh/h pro Jahr bestimmt. Abs. 9 gilt sinngemäß.
 (9) Das Netznutzungsentgelt für die Einspeisung in das Fernleitungsnetz für Verträge mit einer Laufzeit von weniger als einem Jahr errechnet sich auf Basis der Entgelte (E) gemäß Abs. 2, 5, 7 und 8 anhand der folgenden Formeln:
 - 1. für Quartalsprodukte: (E/365)*Tageszahl des jeweiligen Quartals*1,025;
@@ -167,13 +166,13 @@ Die Fernleitungs- und Verteilernetzbetreiber sind verpflichtet sich wechselseiti
 (2) Die Gas Connect Austria GmbH ist verpflichtet, an die TAG GmbH EUR 9.751.000,-- an Ausgleichszahlung zu bezahlen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40199938","since":"2018-01-01","amended_by":"BGBl. II Nr. 399/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40201456","since":"2018-04-28","amended_by":"BGBl. II Nr. 85/2018"} -->
 
 **Bestimmungen zu Auktionen**
 § 8. (1) Für Kapazitäten, die gemäß § 6 GMMO-VO 2012 per Auktion vergeben werden, gelten die jeweiligen Entgelte gemäß § 3 als Startpreis für die Auktion.
 (2) Für Kapazitäten, die gemäß § 6 Abs. 1 GMMO-VO 2012 per Auktion vergeben werden, ist die Differenz zwischen dem Startpreis und dem in der Auktion erzielten Preis (Aufpreis) zusätzlich zum Startpreis für die jeweilige Dauer des Vertrages vom Netzbenutzer zu bezahlen. Ändern sich die Entgelte gemäß § 3 während der Vertragslaufzeit, ist der Gesamtpreis bestehend aus dem Startpreis und dem Aufpreis um die Differenz zwischen ursprünglichem und neuem Startpreis anzupassen.
 (3) Im Falle von impliziten Allokationen gemäß Art. 2 Abs. 4 der Verordnung (EU) Nr. 2017/459 zur Festlegung eines Netzkodex über Mechanismen für die Kapazitätszuweisung in Fernleitungsnetzen und zur Aufhebung der Verordnung (EU) Nr. 984/2013 können niedrigere Faktoren als in § 3 Abs. 9 oder Abs. 9a angewendet werden.
-(4) Bei der Vergabe neuer oder zusätzlicher Kapazitäten ist der Zuschlag gemäß § 3 Abs. 4 bis zu dem Zeitpunkt, an dem die Kapazität erstmals zur Verfügung steht, dem Startpreis gemäß § 3 Abs. 2 oder Abs. 3 hinzuzurechnen. Der Aufpreis sowie der Zuschlag gemäß § 3 Abs. 4 sind zusätzlich zum Netznutzungsentgelt gemäß § 3 Abs. 2 oder Abs. 3 für die jeweilige Dauer des Vertrages vom Netzbenutzer zu bezahlen. Ändern sich die Entgelte gemäß § 3 Abs. 2 oder Abs. 3 während der Vertragslaufzeit, ist der Gesamtpreis entsprechend anzupassen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 85/2018)
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40199939","since":"2018-01-01","amended_by":"BGBl. II Nr. 399/2017"} -->
@@ -451,7 +450,7 @@ Die Stadtwerke Bregenz GmbH zahlt an Vorarlberger Energienetze GmbH: 288,9.
 (5) Die Multiplikatoren gemäß § 3 Abs. 9 Z 3 und Z 4 sind erstmals für day-ahead-Kapazitäten sowie für Rest of the Day- und Within Day-Produkte mit einem Laufzeitbeginn ab 1. Oktober 2017, 6 Uhr, anwendbar; bis zu diesem Zeitpunkt gilt der Multiplikator 1.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40199948","since":"2018-01-01","amended_by":"BGBl. II Nr. 399/2017"} -->
+<!-- {"label":"§ 21","id":"NOR40201457","since":"2018-04-28","amended_by":"BGBl. II Nr. 85/2018"} -->
 
 **Inkrafttreten**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
@@ -467,6 +466,7 @@ Die Stadtwerke Bregenz GmbH zahlt an Vorarlberger Energienetze GmbH: 288,9.
 (11) Die Bestimmungen der GSNE-VO 2013-Novelle 2017, BGBl. II Nr. 425/2016, treten mit 1. Jänner 2017, 6 Uhr, in Kraft.
 (12) Die Bestimmungen der GSNE-VO 2013 – 2. Novelle 2017, BGBl. II Nr. 243/2017, treten mit dem der Kundmachung folgenden Gastag in Kraft.
 (13) Die Bestimmungen der GSNE-VO 2013 – Novelle 2018, BGBl. II Nr. 399/2017, treten mit Beginn des Gastages 1. Jänner 2018 in Kraft.
+(14) Die Bestimmungen der GSNE-VO 2013 – 2. Novelle 2018, BGBl. II Nr. 85/2018, treten mit dem der Kundmachung folgenden Gastag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40142408","since":"2013-01-01"} -->
