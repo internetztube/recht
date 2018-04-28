@@ -94,6 +94,6 @@ language_status: "official"
 - 13. Beiträge zur Pflichtversicherung in der gesetzlichen Kranken-, Unfall- und Pensionsversicherung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12050698","since":"1990-02-01"} -->
+<!-- {"label":"§ 3","id":"NOR40201446","since":"2018-04-28","amended_by":"BGBl. II Nr. 81/2018"} -->
 
-§ 3. Die Verordnung ist erstmalig bei der Veranlagung für das Kalenderjahr 1989 anzuwenden.
+§ 3. Die Verordnung ist erstmalig bei der Veranlagung für das Kalenderjahr 1989 anzuwenden. § 1 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 81/2018 tritt mit 1. Jänner 2018 in Kraft und ist bereits auf alle zum Zeitpunkt der Kundmachung der Verordnung noch nicht rechtskräftig veranlagten Fälle anzuwenden.
