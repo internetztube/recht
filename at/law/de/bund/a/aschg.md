@@ -414,13 +414,13 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (3) Der Verpflichtung zur Einrichtung von Waschräumen, Toiletten, Aufenthaltsräumen und Unterkünften kann auch in der Weise entsprochen werden, daß mehrere Arbeitgeber gemeinsam für ihre Arbeitnehmer solche Einrichtungen zur Verfügung stellen. In diesem Fall müssen diese Einrichtungen hinsichtlich ihrer Lage, ihrer Anzahl, ihrer Bemessung und ihrer Ausstattung der Gesamtzahl aller Arbeitnehmer entsprechen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40026123","since":"2001-12-29","amended_by":"BGBl. I Nr. 159/2001"} -->
+<!-- {"label":"§ 30","id":"NOR40196056","since":"2018-05-01","amended_by":"BGBl. I Nr. 126/2017"} -->
 
-**Nichtraucherschutz**
-§ 30. (1) Arbeitgeber haben dafür zu sorgen, daß Nichtraucher vor den Einwirkungen von Tabakrauch am Arbeitsplatz geschützt sind, soweit dies nach der Art des Betriebes möglich ist.
-(2) Wenn aus betrieblichen Gründen Raucher und Nichtraucher gemeinsam in einem Büroraum oder einem vergleichbaren Arbeitsraum arbeiten müssen, der nur durch Betriebsangehörige genutzt wird, ist das Rauchen am Arbeitsplatz verboten.
-(3) Durch geeignete technische oder organisatorische Maßnahmen ist dafür zu sorgen, daß in den Aufenthaltsräumen und Bereitschaftsräumen Nichtraucher vor den Einwirkungen von Tabakrauch geschützt sind.
-(4) In Sanitätsräumen und Umkleideräumen ist das Rauchen verboten.
+**Nichtraucher/innenschutz**
+§ 30. (1) Arbeitgeber/innen haben dafür zu sorgen, dass nicht rauchende Arbeitnehmer/innen vor den Einwirkungen von Tabakrauch am Arbeitsplatz geschützt sind, soweit dies nach der Art des Betriebes möglich ist.
+(2) In Arbeitsstätten in Gebäuden ist das Rauchen für Arbeitgeber/innen und Arbeitnehmer/innen verboten, sofern Nichtraucher/innen in der Arbeitsstätte beschäftigt werden.
+(3) Ist eine ausreichende Zahl von Räumlichkeiten in der Arbeitsstätte vorhanden, kann der/die Arbeitgeber/in abweichend von Abs. 2 einzelne Räume einrichten, in denen das Rauchen gestattet ist, sofern es sich nicht um Arbeitsräume handelt und gewährleistet ist, dass der Tabakrauch nicht in die mit Rauchverbot belegten Bereiche der Arbeitsstätte dringt und das Rauchverbot dadurch nicht umgangen wird. Aufenthalts-, Bereitschafts-, Sanitäts- und Umkleideräume dürfen nicht als Raucher/innenräume eingerichtet werden.
+(4) Abs. 1 bis 3 gelten auch für die Verwendung von verwandten Erzeugnissen und Wasserpfeifen im Sinn des Tabak- und Nichtraucherinnen- bzw. Nichtraucherschutzgesetzes – TNRSG, BGBl. Nr. 431/1995.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40026124","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
