@@ -476,7 +476,7 @@ zu erlassen.
 (8) Ausgenommen vom Verbot des Abs. 7 ist die stückweise Gratisabgabe von Tabakerzeugnissen an Raucherinnen bzw. Raucher, die das 18. Lebensjahr vollendet haben, in Tabaktrafiken anlässlich der Neueinführung einer Marke innerhalb eines Zeitraums von sechs Monaten nach erstmaligem Inverkehrbringen dieser Marke.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40100927","since":"2008-08-12","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 12","id":"NOR40200908","since":"2018-05-01","amended_by":"BGBl. I Nr. 13/2018"} -->
 
 **Nichtraucherschutz in Räumen für Unterrichts- und Fortbildungszwecke sowie für schulsportliche Betätigung**
 § 12. (1) Rauchverbot gilt in Räumen für
@@ -487,13 +487,13 @@ zu erlassen.
 (3) Abs. 1 und 2 gelten nicht für ausschließlich privaten Zwecken dienende Räume.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40100929","since":"2009-01-01","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 13","id":"NOR40173514","since":"2018-05-01","amended_by":"BGBl. I Nr. 101/2015"} -->
 
-**Nichtraucherschutz in Räumen öffentlicher Orte**
-§ 13. (1) Unbeschadet arbeitsrechtlicher Bestimmungen und der Regelung des § 12 gilt, soweit Abs. 2 und § 13a nicht anderes bestimmen, Rauchverbot in Räumen öffentlicher Orte.
-(2) Als Ausnahme vom Verbot des Abs. 1 können in jenen von Abs. 1 umfassten Einrichtungen, die über eine ausreichende Anzahl von Räumlichkeiten verfügen, Räume bezeichnet werden, in denen das Rauchen gestattet ist, wenn gewährleistet ist, dass der Tabakrauch nicht in den mit Rauchverbot belegten Bereich dringt und das Rauchverbot dadurch nicht umgangen wird.
-(3) Die Ausnahme des Abs. 2 gilt nicht für schulische oder andere Einrichtungen, in denen Kinder oder Jugendliche beaufsichtigt, aufgenommen oder beherbergt werden.
-(4) Abs. 1 gilt nicht für Tabaktrafiken.
+**Nichtraucherinnen- und Nichtraucherschutz in sonstigen Räumen öffentlicher Orte**
+§ 13. (1) Sofern nicht arbeitsrechtliche Bestimmungen ein Rauchverbot vorsehen oder Räume von § 12 erfasst sind, gilt ein Rauchverbot auch in sonstigen Räumen öffentlicher Orte, doch kann in den allgemein zugänglichen Bereichen ein Nebenraum als Raucherraum eingerichtet werden, sofern gewährleistet ist, dass aus diesem Nebenraum weder Tabakrauch in den mit Rauchverbot belegten Bereich dringt, noch das Rauchverbot dadurch umgangen wird.
+(2) In Hotels und vergleichbaren Beherbergungsbetrieben gilt Rauchverbot. In den allgemein zugänglichen Bereichen kann, falls nicht § 12 Abs. 1 bis 3 zur Anwendung kommt, ein Nebenraum als Raucherraum eingerichtet werden, sofern gewährleistet ist, dass aus diesem Nebenraum der Tabakrauch nicht in den mit Rauchverbot belegten Bereich dringt, das Rauchverbot dadurch nicht umgangen wird und in dem Raucherraum auch keine Speisen und Getränke hergestellt, verarbeitet, verabreicht oder eingenommen werden.
+(3) Das Rauchverbot gilt nicht in Tabaktrafiken, sofern gewährleistet ist, dass Tabakrauch nicht in den mit Rauchverbot belegten Bereich dringt. Ausgenommen von der Möglichkeit, Rauchen zu erlauben, sind jene Tabaktrafiken, die Postpartner sind.
+(4) Die Regelungen des Rauchverbotes im Sinne dieser Bestimmung erstrecken sich auch auf die Verwendung von verwandten Erzeugnissen und von Wasserpfeifen.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR40100930","since":"2009-01-01"} -->
@@ -525,22 +525,14 @@ zu erlassen.
 (5) Die Bundesministerin für Gesundheit, Familie und Jugend wird ermächtigt, Näheres über Inhalt, Art und Form der Kennzeichnung durch Verordnung festzulegen.
 
 ## § 13c
-<!-- {"label":"§ 13c","id":"NOR40100932","since":"2009-01-01","amended_by":"BGBl. I Nr. 120/2008"} -->
+<!-- {"label":"§ 13c","id":"NOR40173516","since":"2018-05-01","amended_by":"BGBl. I Nr. 101/2015"} -->
 
-**Obliegenheiten betreffend den Nichtraucherschutz**
-§ 13c. (1) Die Inhaber von
-- 1. Räumen für Unterrichts- oder Fortbildungszwecke oder für schulsportliche Betätigung gemäß § 12,
-- 2. Räumen eines öffentlichen Ortes gemäß § 13,
-- 3. Betrieben gemäß § 13a Abs. 1,
-haben für die Einhaltung der Bestimmungen der §§ 12 bis 13b einschließlich einer gemäß § 13b Abs. 4 erlassenen Verordnung Sorge zu tragen.
-(2) Jeder Inhaber gemäß Abs. 1 hat insbesondere dafür Sorge zu tragen, dass
-- 1. in einem Raum gemäß § 12 Abs. 1 nicht geraucht wird;
-- 2. in einem Raum gemäß § 12 Abs. 2, soweit Rauchverbot gilt, nicht geraucht wird;
-- 3. in den Räumen eines öffentlichen Ortes, soweit nicht die Ausnahme gemäß § 13 Abs. 2 zum Tragen kommt, nicht geraucht wird;
-- 4. in den Räumen der Betriebe gemäß § 13a Abs. 1, soweit Rauchverbot besteht oder das Rauchen gemäß § 13a Abs. 4 nicht gestattet werden darf, weil für den Betrieb ein Kollektivvertrag gemäß § 13a Abs. 4 Z 1 bis 4 nicht gilt, nicht geraucht wird;
-- 5. in jenen Räumen der Betriebe gemäß § 13a Abs. 1, in denen das Rauchverbot wegen Vorliegens einer der Voraussetzungen gemäß § 13a Abs. 2 oder 3 nicht gilt, das Rauchen nur gestattet wird, wenn für den Betrieb ein Kollektivvertrag gemäß § 13a Abs. 4 Z 1 bis 4 gilt;
-- 6. die Bestimmungen des § 13a Abs. 4 Z 4 oder Abs. 5 hinsichtlich Jugendlicher oder werdender Mütter eingehalten werden,
-- 7. der Kennzeichnungspflicht gemäß § 13b oder einer gemäß § 13 Abs. 5 erlassenen Verordnung entsprochen wird.
+**Verpflichtungen betreffend den Nichtraucherschutz**
+§ 13c. (1) Die Inhaberinnen bzw. Inhaber von Räumen und Einrichtungen gemäß § 12 und von Räumen eines öffentlichen Ortes gemäß § 13 haben für die Einhaltung der Bestimmungen der §§ 12 bis 13b Sorge zu tragen.
+(2) Jede Inhaberin bzw. jeder Inhaber gemäß Abs. 1 hat insbesondere dafür Sorge zu tragen, dass
+- 1. in einem Raum oder einer Einrichtung gemäß § 12 Abs. 1 bis 3 nicht geraucht wird,
+- 2. in Räumen eines öffentlichen Ortes gemäß § 13, sofern sie vom Rauchverbot umfasst sind, nicht geraucht wird,
+- 3. der Kennzeichnungspflicht gemäß § 13b entsprochen wird.
 
 ## § 13d
 <!-- {"label":"§ 13d","id":"NOR40173519","since":"2016-05-20","amended_by":"BGBl. I Nr. 101/2015"} -->
@@ -548,7 +540,7 @@ haben für die Einhaltung der Bestimmungen der §§ 12 bis 13b einschließlich e
 § 13d. Die Regelungen im Zusammenhang mit Rauchverboten in den §§ 12, 13, 13a, 13c und 14 gelten auch für die Verwendung von verwandten Erzeugnissen und von Wasserpfeifen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40181080","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 14","id":"NOR40200909","since":"2018-05-01","amended_by":"BGBl. I Nr. 13/2018"} -->
 
 **Strafbestimmungen**
 § 14. (1) Wer
@@ -563,6 +555,11 @@ begeht, sofern die Tat nicht nach anderen Verwaltungsbestimmungen mit strengerer
 (3) Wird in einem Verwaltungsstrafverfahren rechtskräftig festgestellt, dass die Herstellerin bzw. der Hersteller oder die Importeurin bzw. der Importeur von Tabakerzeugnissen und verwandten Erzeugnissen die Vorschriften der §§ 2, 2a 4 bis 10f oder der auf ihrer Grundlage erlassenen Verordnungen nicht eingehalten hat, so hat sie bzw. er auch die Kosten der im betreffenden Fall durchgeführten Überwachungs- und Untersuchungsmaßnahmen zu tragen.
 (4) Wer als Inhaber gemäß § 13c Abs. 1 gegen eine der im § 13c Abs. 2 festgelegten Obliegenheiten verstößt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach einer anderen Verwaltungsstrafbestimmung mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2000 Euro, im Wiederholungsfall bis zu 10 000 Euro zu bestrafen.
 (5) Wer an einem Ort, an dem gemäß den §§ 12 Abs. 1 oder 2, 13 Abs. 1 oder 13a Abs. 1 Rauchverbot besteht oder an dem das Rauchen vom Inhaber nicht gestattet wird, raucht, begeht, sofern der Ort gemäß § 13b Abs. 1 bis 4 oder einer gemäß § 13b Abs. 4 erlassenen Verordnung gekennzeichnet ist und die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach einer anderen Verwaltungsstrafbestimmung mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 100 Euro, im Wiederholungsfall bis zu 1 000 Euro zu bestrafen.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40173520","since":"2018-05-01","amended_by":"BGBl. I Nr. 101/2015"} -->
+
+§ 14a. Ergibt sich im Rahmen der dienstlichen Aufgaben von Aufsichtsorganen gemäß §§ 24ff Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG, BGBl. I Nr. 151/2005, und von Organen der zur Vollziehung der gewerberechtlichen Vorschriften zuständigen Behörden der dringende Verdacht, dass offensichtlich trotz Rauchverbotes geraucht wird, haben diese Organe den Verdacht den für die Vollziehung dieses Bundesgesetzes zuständigen Behörden zur Kenntnis zu bringen.
 
 ## § 14b
 <!-- {"label":"§ 14b","id":"NOR40200910","since":"2018-04-25","amended_by":"BGBl. I Nr. 13/2018"} -->
