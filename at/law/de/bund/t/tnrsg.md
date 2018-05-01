@@ -538,11 +538,6 @@ zu erlassen.
 - 2. in Räumen eines öffentlichen Ortes gemäß § 13, sofern sie vom Rauchverbot umfasst sind, nicht geraucht wird,
 - 3. der Kennzeichnungspflicht gemäß § 13b entsprochen wird.
 
-## § 13d
-<!-- {"label":"§ 13d","id":"NOR40173519","since":"2016-05-20","amended_by":"BGBl. I Nr. 101/2015"} -->
-
-§ 13d. Die Regelungen im Zusammenhang mit Rauchverboten in den §§ 12, 13, 13a, 13c und 14 gelten auch für die Verwendung von verwandten Erzeugnissen und von Wasserpfeifen.
-
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40200909","since":"2018-05-01","amended_by":"BGBl. I Nr. 13/2018"} -->
 
