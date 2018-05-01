@@ -478,13 +478,17 @@ zu erlassen.
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40200908","since":"2018-05-01","amended_by":"BGBl. I Nr. 13/2018"} -->
 
-**Nichtraucherschutz in Räumen für Unterrichts- und Fortbildungszwecke sowie für schulsportliche Betätigung**
+**Umfassender Nichtraucherinnen- und Nichtraucherschutz**
 § 12. (1) Rauchverbot gilt in Räumen für
 - 1. Unterrichts- und Fortbildungszwecke,
-- 2. Verhandlungszwecke und
-- 3. schulsportliche Betätigung.
-(2) In Mehrzweckhallen und Räumen, die nicht ausschließlich den Zwecken im Sinne des Abs. 1 gewidmet sind, gilt ein Rauchverbot für die Dauer der Nutzung für Zwecke im Sinne des Abs. 1 und für den davor liegenden Zeitraum, der für eine Entlüftung des Raumes erforderlich ist.
-(3) Abs. 1 und 2 gelten nicht für ausschließlich privaten Zwecken dienende Räume.
+- 2. Verhandlungszwecke,
+- 3. schulsportliche Betätigung, schulische oder solche Einrichtungen, in denen Kinder oder Jugendliche beaufsichtigt, aufgenommen oder beherbergt werden, einschließlich der dazugehörigen Freiflächen, und
+- 4. die Herstellung, Verarbeitung, Verabreichung oder Einnahme von Speisen oder Getränken sowie die in Gastronomiebetrieben für alle den Gästen zur Verfügung stehenden Bereiche, ausgenommen Freiflächen und ausgenommen in jenen Fällen, in denen das Rauchen gemäß § 13a zulässig ist.
+(2) Rauchverbot gilt auch in Mehrzweckhallen bzw. Mehrzweckräumen. Miterfasst sind auch nicht ortsfeste Einrichtungen, insbesondere Festzelte.
+(3) Rauchverbot gilt auch in Räumen, in denen Vereinstätigkeiten im Beisein von Kindern und Jugendlichen ausgeübt werden, sowie in Räumen, in denen Vereine Veranstaltungen, auch ohne Gewinnerzielungsabsicht, abhalten. Es ist dabei unbeachtlich, ob der Zutritt nur auf einen im Vorhinein bestimmten Personenkreis beschränkt ist. Darüber hinaus gilt Rauchverbot für Vereine dann, wenn durch die Vereinsaktivitäten eine Umgehung der Bestimmungen gemäß Abs. 1 oder 2 erfolgt.
+(4) Rauchverbot gilt auch für geschlossene öffentliche und private Verkehrsmittel zur entgeltlichen oder gewerblichen Personenbeförderung. Dies gilt auch in nicht der entgeltlichen oder gewerblichen Personenbeförderung dienenden Verkehrsmitteln, wenn sich im Fahrzeug eine Person befindet, die das 18. Lebensjahr noch nicht vollendet hat.
+(5) Die Regelungen des Rauchverbotes im Sinne dieser Bestimmung erstrecken sich auch auf die Verwendung von verwandten Erzeugnissen und von Wasserpfeifen.
+(6) Abs. 1 bis 5 gelten nicht in ausschließlich privaten Zwecken dienenden Räumen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40173514","since":"2018-05-01","amended_by":"BGBl. I Nr. 101/2015"} -->
@@ -544,17 +548,18 @@ zu erlassen.
 
 **Strafbestimmungen**
 § 14. (1) Wer
-  - 1. Tabakerzeugnisse oder verwandte Erzeugnisse entgegen § 2 in Verkehr bringt,
-  - 2. gegen das Versandhandelsverbot gemäß § 2a verstößt,
-  - 3. gegen die Meldepflichten gemäß §§ 8, 8a, 8c, 10a und 10b verstößt,
-  - 4. entgegen § 11 Werbung oder Sponsoring betreibt,
-  - 5. gegen die Bestimmungen hinsichtlich des Erscheinungsbildes gemäß §§ 5 bis 6, 10c und 10f verstößt,
-  - 6. gegen die Bestimmungen in Bezug auf Beschlagnahme, Verfall und Produktrückruf der §§ 10d oder 10e verstößt,
+- 1. Tabakerzeugnisse oder verwandte Erzeugnisse entgegen § 2 in Verkehr bringt,
+- 2. gegen das Versandhandelsverbot gemäß § 2a verstößt,
+- 3. gegen die Meldepflichten gemäß §§ 8, 8a, 8c, 10a und 10b verstößt,
+- 4. entgegen § 11 Werbung oder Sponsoring betreibt,
+- 5. gegen die Bestimmungen hinsichtlich des Erscheinungsbildes gemäß §§ 5 bis 6, 10c und 10f verstößt,
+- 6. gegen die Bestimmungen in Bezug auf Beschlagnahme, Verfall und Produktrückruf der §§ 10d oder 10e verstößt,
+- 7. gegen das Verkaufsverbot an Jugendliche gemäß § 2a verstößt,
 begeht, sofern die Tat nicht nach anderen Verwaltungsbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7 500 Euro, im Wiederholungsfall bis zu 15 000 Euro zu bestrafen.
 (2) Tabakerzeugnisse und verwandte Erzeugnisse, die den Gegenstand einer nach Abs. 1 strafbaren Handlung bilden, sind einzuziehen und zu vernichten. Die Regelungen der §§ 10d und 10e sind anzuwenden.
 (3) Wird in einem Verwaltungsstrafverfahren rechtskräftig festgestellt, dass die Herstellerin bzw. der Hersteller oder die Importeurin bzw. der Importeur von Tabakerzeugnissen und verwandten Erzeugnissen die Vorschriften der §§ 2, 2a 4 bis 10f oder der auf ihrer Grundlage erlassenen Verordnungen nicht eingehalten hat, so hat sie bzw. er auch die Kosten der im betreffenden Fall durchgeführten Überwachungs- und Untersuchungsmaßnahmen zu tragen.
-(4) Wer als Inhaber gemäß § 13c Abs. 1 gegen eine der im § 13c Abs. 2 festgelegten Obliegenheiten verstößt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach einer anderen Verwaltungsstrafbestimmung mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2000 Euro, im Wiederholungsfall bis zu 10 000 Euro zu bestrafen.
-(5) Wer an einem Ort, an dem gemäß den §§ 12 Abs. 1 oder 2, 13 Abs. 1 oder 13a Abs. 1 Rauchverbot besteht oder an dem das Rauchen vom Inhaber nicht gestattet wird, raucht, begeht, sofern der Ort gemäß § 13b Abs. 1 bis 4 oder einer gemäß § 13b Abs. 4 erlassenen Verordnung gekennzeichnet ist und die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach einer anderen Verwaltungsstrafbestimmung mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 100 Euro, im Wiederholungsfall bis zu 1 000 Euro zu bestrafen.
+(4) Wer als Inhaberin bzw. Inhaber gemäß § 13c Abs. 1 gegen eine Verpflichtung des § 13c verstößt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2.000 Euro, im Wiederholungsfall bis zu 10.000 Euro zu bestrafen, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung darstellt oder nach einer anderen Verwaltungsbestimmung mit strengerer Strafe bedroht ist.
+(5) Wer an einem Ort, an dem gemäß den §§ 12 oder 13 Rauchverbot besteht oder an dem das Rauchen von der Inhaberin bzw. vom Inhaber nicht gestattet wird, raucht, begeht, sofern der Ort gemäß § 13b Abs. 1 bis 3 gekennzeichnet ist und die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach einer anderen Verwaltungsstrafbestimmung mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 100 Euro, im Wiederholungsfall bis zu 1.000 Euro zu bestrafen.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40173520","since":"2018-05-01","amended_by":"BGBl. I Nr. 101/2015"} -->
