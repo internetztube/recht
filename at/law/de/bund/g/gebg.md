@@ -114,7 +114,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40166766","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 14","id":"NOR40205263","since":"2018-05-02","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -156,6 +156,7 @@ Tarifpost
 (2) Werden zwei oder mehrere Geburts-, Trauungs- oder Sterbefälle oder Fälle der Eintragung einer Partnerschaft in einer Ausfertigung bestätigt, so ist die Gebühr von 7,20 Euro so oft zu entrichten, als Fälle bestätigt werden.
 (3) Auszüge, Abschriften und Bescheinigungen gemäß Abs. 1 Z 2, die von gesetzlich anerkannten Kirchen oder Religionsgesellschaften ausgestellt werden, sind gebührenfrei.
 (4) Auszüge, Abschriften und Bescheinigungen gemäß Abs. 1 Z 2, die für Zwecke der Verleihung oder der Erstreckung der Verleihung der österreichischen Staatsbürgerschaft ausgestellt werden, sind gebührenfrei; dies gilt auch für jene ausländischen Schriften, die in diesem Zusammenhang zum amtlichen Gebrauch vorgelegt werden.
+(5) Auszüge aus dem Register der wirtschaftlichen Eigentümer, für die ein Nutzungsentgelt gemäß § 17 Wirtschaftliche Eigentümer Registergesetz (WiEReG), BGBl. I Nr. 136/2017, in der geltenden Fassung, zu entrichten ist, sind gebührenfrei.
 Tarifpost
 **5 Beilagen**
 (1) Beilagen, das sind Schriften und Druckwerke aller Art, wenn sie einer gebührenpflichtigen Eingabe (einem Protokolle) beigelegt werden, von jedem Bogen feste Gebühr ……………… 3,90 Euro,
@@ -211,6 +212,7 @@ sonstige Eingaben im öffentlichen Fürsorgewesen;
 - 26. Eingaben um Ausstellung von Bescheinigungen und Genehmigungen in Angelegenheiten der Verordnung (EG) Nr. 939/97 der Kommission vom 26. Mai 1997 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tiere und Pflanzenarten durch Überwachung des Handels in der jeweils geltenden Fassung;
 - 27. Eingaben um Ausstellung von Strafregisterbescheinigungen für ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz;
 - 28. Eingaben um Ausstellung von Strafregisterbescheinigungen für freiwilliges Engagement im Rahmen von Freiwilligenorganisationen gemäß § 3 Abs. 1 Freiwilligengesetz.
+- 29. Anträge, die im Zusammenhang mit dem Register der wirtschaftlichen Eigentümer gestellt werden, und diesbezügliche Rechtsmittelverfahren, wenn der Rechtszug an das Bundesfinanzgericht geht.
 Tarifpost
 **7 Protokolle (Niederschriften)**
 | (1) 1. | Protokolle, die an Stelle einer Eingabe errichtet werden, unterliegen der für die Eingabe, die sie vertreten, in der Tarifpost 6 festgesetzten Gebühr. Dies gilt nicht für Protokolle, die Eingaben an die Gerichte vertreten; in Justizverwaltungsangelegenheiten jedoch nur, wenn hiefür eine Justizverwaltungsgebühr vorgesehen ist |
