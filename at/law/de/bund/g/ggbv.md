@@ -770,11 +770,12 @@ Für alle anderen Lehrgänge hat die Anerkennung gemäß den Bestimmungen dieses
 § 50. Mit dieser Verordnung wird die Richtlinie 2010/61/EU zur erstmaligen Anpassung der Anhänge der Richtlinie 2008/68/EG des Europäischen Parlaments und des Rates über die Beförderung gefährlicher Güter im Binnenland an den wissenschaftlichen und technischen Fortschritt, ABl. Nr. L 233 vom 03.09.2010 S. 27, in österreichisches Recht umgesetzt.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40147407","since":"2013-01-01","amended_by":"BGBl. II Nr. 43/2013"} -->
+<!-- {"label":"§ 51","id":"NOR40201552","since":"2018-05-04","amended_by":"BGBl. II Nr. 90/2018"} -->
 
 **In-Kraft-Treten**
 § 51. (1) Die Änderungen dieser Verordnung durch die Verordnung BGBl. II Nr. 214/2005 treten mit 1. Oktober 2005 in Kraft.
 (2) Die Änderungen dieser Verordnung durch die Verordnung BGBl. II Nr. 43/2013 treten mit 1. Jänner 2013 in Kraft.
+(3) Die Änderung des § 23c Abs. 1 sowie des Musters zu § 23c Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 90/2018 treten mit 25. Mai 2018 in Kraft.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40147409","since":"2013-01-01","amended_by":"BGBl. II Nr. 43/2013"} -->
