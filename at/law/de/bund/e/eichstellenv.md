@@ -25,13 +25,13 @@ language_status: "official"
 (4) Die „Zulassung zur Eichung“ im Sinne dieser Verordnung bedeutet die Eichfähigkeit gemäß § 38 Abs. 1 MEG.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40131970","since":"2011-09-28","amended_by":"BGBl. II Nr. 314/2011"} -->
+<!-- {"label":"§ 2","id":"NOR40201728","since":"2018-05-09","amended_by":"BGBl. II Nr. 93/2018"} -->
 
 **Messgerätearten**
-§ 2. Eichstellen können für die Eichung von Messgeräten, die gemäß § 8, § 9, § 11, § 13 Abs. 1, § 13 Abs. 2 Z 3, 4, 5, 6 und 7 sowie § 13 Abs. 3 MEG eichpflichtig sind, ermächtigt werden.
+§ 2. Eichstellen können für die Eichung von Messgeräten, die gemäß § 8, § 9, § 11, § 13 Abs. 1, § 13 Abs. 2 Z 4, 6 und 7 sowie § 13 Abs. 3 MEG eichpflichtig sind, ermächtigt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40131971","since":"2011-09-28","amended_by":"BGBl. II Nr. 314/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40201729","since":"2018-05-09","amended_by":"BGBl. II Nr. 93/2018"} -->
 
 **Allgemeine Voraussetzungen für die Ermächtigung**
 § 3. (1) Die Ermächtigung als Eichstelle ist zu erteilen, wenn die Anforderungen der Abs. 2 bis 10 erfüllt sind.
@@ -44,36 +44,37 @@ language_status: "official"
 - 4. die Vergütung des zu Eichtätigkeiten eingesetzten Personals darf weder von der Anzahl der durchgeführten Eichungen noch von deren Ergebnis abhängen;
 - 5. ist der Antragsteller auf Ermächtigung als Eichstelle auch an der Entwicklung, Herstellung oder dem Vertrieb der Messgeräte nach § 2 beteiligt, die geeicht werden sollen, oder werden die Messgeräte vom Antragsteller selbst verwendet, dann muss eine klare Trennung der Verantwortung zwischen der Tätigkeit der Eichstelle und den übrigen Tätigkeiten sichergestellt und nachgewiesen werden; vereinbar sind Service, Wartung und die Durchführung von technischen Prüfungen im Rahmen von Konformitätsbewertungsverfahren für den Hersteller.
 (5) Das Personal muss die für die jeweils vorgesehenen Tätigkeiten erforderliche Sachkunde und Erfahrung im Hinblick auf die beantragte Messgeräteart besitzen. Insbesondere ist die Kenntnis des MEG, der zum MEG erlassenen Verordnungen, der Zulassungen zur Eichung, einschlägiger EG-Richtlinien und der einschlägigen Eichvorschriften Voraussetzung.
-(6) Für jede Messgeräteart muss mindestens ein Zeichnungsberechtigter vorhanden sein, der über die erforderliche Sachkunde verfügt und der die Verantwortung für die fachliche Richtigkeit der Eichungen und der ausgestellten Eichscheine trägt. Ferner muss die Eichstelle einen gesamtverantwortlichen Leiter haben, der auch Zeichnungsberechtigter sein kann.
+(6) Für jede Messgeräteart muss mindestens ein Zeichnungsberechtigter vorhanden sein, der über die erforderliche Sachkunde verfügt und der die Verantwortung für die fachliche Richtigkeit der Eichungen, der ausgestellten Eichscheine sowie für technische Prüfungen nach § 5 Z 5 und der zu erstellenden Prüfberichte trägt. Ferner muss die Eichstelle einen gesamtverantwortlichen Leiter haben, der auch Zeichnungsberechtigter sein kann.
 (7) Die Rückführung der messtechnischen Einrichtungen und der messtechnischen Normale ist durch Kalibrierung (Kalibrierscheine) nachzuweisen. Für die Kalibrierung gelten als Nachweis Kalibrierscheine der folgenden Stellen:
 - 1. Bundesamt für Eich- und Vermessungswesen oder gleichwertige Institute anderer Staaten;
-- 2. Kalibrierstellen, die im Rahmen des Österreichischen Kalibrierdienstes akkreditiert wurden;
+- 2. Kalibrierstellen, die im Rahmen des Akkreditierungsgesetzes 2012 (AkkG 2012), BGBl. I Nr. 28/2012, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 40/2014, akkreditiert wurden;
 - 3. Kalibrierstellen, deren Kalibrierscheine auf Grund der Verordnung (EG) Nr. 765/2008 anzuerkennen sind.
 (8) Für die Überwachung von Umgebungsbedingungen ist neben den Nachweisen gemäß Abs. 7 auch die Verwendung geeichter Messgeräte zulässig, deren Rückführung durch die Vorlage eines Eichscheines nachgewiesen werden muss.
 (9) Eichstellen müssen mit allen für eine ordnungsgemäße Durchführung der beantragten Ermächtigungen erforderlichen Räumlichkeiten und Einrichtungen ausgestattet sein. Besondere erforderliche Hilfsmittel müssen spätestens vor Beginn der eichtechnischen Prüfung verfügbar sein.
 (10) Eichstellen haben nachweislich ein dem Stand der Technik entsprechendes Qualitätsmanagementsystem zu betreiben, das der Art, der Bedeutung und dem Umfang der auszuführenden Tätigkeiten entspricht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40131972","since":"2011-09-28","amended_by":"BGBl. II Nr. 314/2011"} -->
+<!-- {"label":"§ 4","id":"NOR40201730","since":"2018-05-09","amended_by":"BGBl. II Nr. 93/2018"} -->
 
 **Erfordernisse für Leiter oder Zeichnungsberechtigte einer Eichstelle**
 § 4. (1) Den Nachweis der erforderlichen Sachkunde als Leiter oder als Zeichnungsberechtigter der Eichstelle hat erbracht, wer die Anforderungen nach § 3 Abs. 5 erfüllt und mindestens sechs Monate lang eine vergleichbare Tätigkeit ausgeführt hat.
-(2) Eine Tätigkeit als Leiter oder Zeichnungsberechtigter ist ausgeschlossen, wenn Tatsachen die Annahme rechtfertigen, dass die vorgeschlagene Person die erforderliche Zuverlässigkeit oder Unparteilichkeit für die vorgesehene Tätigkeit nicht besitzt. Die Zuverlässigkeit ist nicht gegeben, wenn Gründe gemäß § 13 Abs. 1 bis 7 GewO 1994, BGBl. Nr. 194/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 111/2010, vorliegen.
+(2) Eine Tätigkeit als Leiter oder Zeichnungsberechtigter ist ausgeschlossen, wenn Tatsachen die Annahme rechtfertigen, dass die vorgeschlagene Person die erforderliche Zuverlässigkeit oder Unparteilichkeit für die vorgesehene Tätigkeit nicht besitzt. Die Zuverlässigkeit ist nicht gegeben, wenn Gründe gemäß § 13 Abs. 1 bis 7 GewO 1994, BGBl. Nr. 194/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 107/2017, vorliegen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40131973","since":"2011-09-28","amended_by":"BGBl. II Nr. 314/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40201731","since":"2018-05-09","amended_by":"BGBl. II Nr. 93/2018"} -->
 
 **Rechte und Pflichten von Eichstellen**
 § 5. Eichstellen sind berechtigt:
 - 1. eichfähige Messgeräte zu eichen;
 - 2. Eichscheine gemäß § 9 auszustellen;
-- 3. das im Anhang festgelegte Zeichen (Logo) des Österreichischen Eichdienstes (Bundeswappen mit rechts stehender Schrift “EICHDIENST” umgeben von einer Ellipse) bei allen Tätigkeiten zu verwenden, die im Rahmen der Ermächtigung durchgeführt werden;
-- 4. Eichbestätigungen gemäß § 9 Abs. 3 auszustellen.
+- 3. das im Anhang festgelegte Zeichen (Logo) des Österreichischen Eichdienstes (Bundeswappen mit rechts stehender Schrift „EICHDIENST“ umgeben von einer Ellipse) bei allen Tätigkeiten zu verwenden, die im Rahmen der Ermächtigung durchgeführt werden;
+- 4. Eichbestätigungen gemäß § 9 Abs. 3 auszustellen;
+- 5. technische Prüfungen von Teilmengen von Messgeräten nach § 18 Z 2 lit. b MEG für die Verlängerung der Nacheichfrist von Messgeräten durchzuführen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40131974","since":"2011-09-28","amended_by":"BGBl. II Nr. 314/2011"} -->
+<!-- {"label":"§ 6","id":"NOR40201732","since":"2018-05-09","amended_by":"BGBl. II Nr. 93/2018"} -->
 
-§ 6. (1) Eichstellen haben die Prüfungen entsprechend den Eichvorschriften, der jeweiligen Zulassung zur Eichung und den im Rahmen der Ermächtigung genehmigten Verfahren selbst durchzuführen.
+§ 6. (1) Eichstellen haben die eichtechnischen Prüfungen entsprechend den Eichvorschriften, der jeweiligen Zulassung zur Eichung und den im Rahmen der Ermächtigung genehmigten Verfahren selbst durchzuführen.
 (2) Entsprechen die Messgeräte den für sie geltenden Anforderungen, so sind auf den Messgeräten der Eichstempel sowie gegebenenfalls Sicherungsstempel an den in der Zulassung zur Eichung vorgesehenen Stellen anzubringen. Verweist die für das Messgerät geltende Zulassung hinsichtlich der Sicherung eines Messgerätes an definierten Stellen auf nationale Regelungen für Stempelungen, dann sind an diesen Stellen jedenfalls Sicherungsstempel anzubringen.
 (3) Entsprechen die Messgeräte bei der eichtechnischen Prüfung nicht den für sie geltenden Anforderungen, so sind sie zurückzuweisen. Diese sind mit der Aufschrift „Eichpflichtige Verwendung nicht zulässig“ ergänzt um die Eichstellennummer gut sichtbar zu kennzeichnen und ein allenfalls vorhandener Eichstempel ist zu entwerten. Überschreiten Messergebnisse die Eichfehlergrenzen, unterschreiten aber die Verkehrsfehlergrenzen, dann sind die Messgeräte von der Eichung zurückzuweisen. Die Anbringung eines Eichstempels und die im zweiten Satz festgelegten Maßnahmen sind nicht durchzuführen.
 (4) Die Eichstellen haben über die von Ihnen durchgeführten Tätigkeiten Unterlagen anzufertigen und mindestens fünf Jahre lang aufzubewahren. Diese Unterlagen, die nur mit Zustimmung des Bundesamtes für Eich- und Vermessungswesen weitergegeben werden dürfen, müssen die folgenden Angaben enthalten:
@@ -82,7 +83,7 @@ language_status: "official"
 - 3. Hersteller;
 - 4. Datum sowie Ort der Eichung;
 - 5. Eichnummer als eine Zahlen-Buchstaben-Kombination, aus der die Anzahl der im laufenden Jahr geeichten Messgeräte ablesbar sein muss;
-- 6. Messergebnisse einschließlich der Angabe der Umgebungsbedingungen und - sofern ein Eichschein nach § 9 ausgestellt wird - die Angabe der Messunsicherheiten;
+- 6. Messergebnisse einschließlich der Angabe der Umgebungsbedingungen und – sofern ein Eichschein nach § 9 ausgestellt wird – die Angabe der Messunsicherheiten;
 - 7. Angaben über die an der Eichung beteiligten Personen;
 - 8. an wen die geeichten Messgeräte geliefert worden sind (entfällt bei Eichung am Aufstellungsort);
 - 9. zutreffendenfalls eine Kopie des Eichscheines.
@@ -93,22 +94,30 @@ language_status: "official"
 (9) Wenn die Umgebungsbedingungen oder andere technische Gegebenheiten des Aufstellungsortes bei der Eichung nicht anders berücksichtigt werden können oder die Eichvorschriften oder die Zulassung zur Eichung es vorsehen, sind die Messgeräte am Aufstellungsort zu eichen.
 (10) Ermächtigte Eichstellen dürfen interne Kalibrierungen von eigenen Messeinrichtungen durchführen, wenn die Verfahren im Rahmen der Ermächtigung überprüft wurden.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40201742","since":"2018-05-09","amended_by":"BGBl. II Nr. 93/2018"} -->
+
+§ 6a. (1) Eichstellen haben die technischen Prüfungen gemäß § 5 Z 5 entsprechend den Vorgaben der jeweiligen Verordnung nach § 18 Z 2 lit. b MEG, der jeweiligen Zulassung zur Eichung und den im Rahmen der Ermächtigung genehmigten Verfahren selbst durchzuführen.
+(2) Die ermächtigte Eichstelle ist nach dem Abschluss der technischen Prüfungen innerhalb des in der jeweiligen Verordnung gemäß § 18 Z 2 lit. b MEG festgelegten Zeitraumes verpflichtet, die Ergebnisberichte dem Bundesamt für Eich- und Vermessungswesen in elektronischer Form zu übermitteln.
+(3) Der Ergebnisbericht hat den in der jeweiligen Verordnung nach § 18 Z 2 lit. b MEG festgelegten Vorgaben zu entsprechen.
+
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40131975","since":"2011-09-28","amended_by":"BGBl. II Nr. 314/2011"} -->
+<!-- {"label":"§ 7","id":"NOR40201733","since":"2018-05-09","amended_by":"BGBl. II Nr. 93/2018"} -->
 
 **Verantwortlichkeit des Leiters und der Zeichnungsberechtigten**
 § 7. (1) Der Leiter der Eichstelle ist dafür verantwortlich, dass
-- 1. die Eichungen ordnungsgemäß vorgenommen werden;
+- 1. die Eichungen oder die technischen Prüfungen nach § 5 Z 5 ordnungsgemäß vorgenommen werden;
 - 2. Eichstempel und Sicherungsstempel gegen missbräuchliche Verwendung ausreichend gesichert sind und
-- 3. Stempelmaterialien, die eine Jahreszahl vom Vorjahr beinhalten, spätestens mit Ablauf des Monats Jänner des laufenden Jahres vernichtet werden.
+- 3. Stempelmaterialien, die eine Jahreszahl vom Vorjahr beinhalten, spätestens mit Ablauf des Monats Jänner des laufenden Jahres vernichtet werden, mit Ausnahme jener Stempel, die für die Wiederherstellung verletzter Stempelstellen nach der kurzfristigen Öffnung gemäß § 45a Abs. 1 Z 7 MEG erforderlich sind. Stempelmaterialen, die für die kurzfristige Öffnung verwendet werden können, sind spätestens mit Ablauf des Monats Jänner des Jahres zu vernichten, das dem Ablauf der Nacheichfrist dieser Messgeräte folgt.
 (2) Eichungen dürfen von einer Eichstelle nur dann vorgenommen werden, wenn ein Zeichnungsberechtigter für die jeweilige Messgeräteart anwesend ist und selbst an der Eichung mitwirkt. Bei Eichungen in einem eichtechnischen Prüfraum ist es ausreichend, dass der Zeichnungsberechtigte für die jeweilige Messgeräteart in geeigneter Weise die Aufsicht über die ordnungsgemäße Durchführung der Eichung übernimmt.
+(2a) Technische Prüfungen nach § 5 Z 5 dürfen von einer Eichstelle nur dann vorgenommen werden, wenn ein Zeichnungsberechtigter für die jeweilige Messgeräteart anwesend ist und selbst an der technischen Prüfung mitwirkt.
 (3) Der Leiter der Eichstelle ist dafür verantwortlich, dass die fachliche Eignung des Personals durch regelmäßige Teilnahme an geeigneten Schulungsveranstaltungen aufrecht erhalten wird.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40131976","since":"2011-09-28","amended_by":"BGBl. II Nr. 314/2011"} -->
+<!-- {"label":"§ 8","id":"NOR40201734","since":"2018-05-09","amended_by":"BGBl. II Nr. 93/2018"} -->
 
 **Eichzeichen, Jahreszeichen und Eichschein**
-§ 8. (1) Es sind Eichzeichen und Jahreszeichen gemäß § 19 der Eich-Zulassungsverordnung, BGBl. Nr. 785/1992, unter Beachtung der Bestimmungen der Eichvorschriften und der jeweiligen Zulassung anzubringen.
+§ 8. (1) Es sind Eichzeichen und Jahreszeichen gemäß § 19 der Eich-Zulassungsverordnung, BGBl. Nr. 785/1992, zuletzt geändert durch die Verordnung BGBl. II Nr. 31/2016, unter Beachtung der Bestimmungen der Eichvorschriften und der jeweiligen Zulassung anzubringen.
 (2) Der Eichstempel besteht aus dem Eichzeichen und dem Jahreszeichen.
 (3) Der Sicherungsstempel besteht aus dem Eichzeichen.
 (4) Kundeninformationen, die auf den voraussichtlichen Ablauf der Nacheichfrist hinweisen, dürfen nach Abschluss der Eichung nur auf jenen Messgeräten zusätzlich angebracht werden, die von der Eichstelle selbst einer Eichung unterzogen wurden und sind mit der Nummer der Eichstelle zu versehen.
@@ -133,7 +142,7 @@ language_status: "official"
 - 7. den ausdrücklichen Hinweis, dass diese Eichbestätigung kein ausreichender Nachweis für die Rückführung des geeichten Messgerätes auf nationale oder internationale Normale ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40131978","since":"2011-09-28","amended_by":"BGBl. II Nr. 314/2011"} -->
+<!-- {"label":"§ 10","id":"NOR40201735","since":"2018-05-09","amended_by":"BGBl. II Nr. 93/2018"} -->
 
 **Erteilung, Änderung, Erweiterung, Einschränkung, Entzug und Erlöschen der Ermächtigung**
 § 10. (1) Der Antrag auf Ermächtigung als Eichstelle ist beim Bundesamt für Eich- und Vermessungswesen schriftlich einzubringen.
@@ -141,7 +150,10 @@ language_status: "official"
 - 1. Name und Anschrift des Antragstellers bzw. der Eichstelle,
 - 2. Angaben über rechtliche bzw. wirtschaftliche Nahverhältnisse zu Firmen, Körperschaften oder sonstigen Institutionen,
 - 3. die Messgeräteart bzw. die Messgerätearten, die Messbereiche, die Beschreibung der Prüfverfahren, möglichst durch Bezugnahme auf die entsprechenden technischen Spezifikationen (gegebenenfalls mit Einschränkungen), für die die Ermächtigung beantragt wird,
-- 4. die Namen des gesamtverantwortlichen Leiters für den technischen Bereich, gegebenenfalls seines Stellvertreters und der Zeichnungsberechtigten, die für die fachliche Richtigkeit der Eichungen und der Eichscheine verantwortlich sein sollen,
+- 4. die Namen des gesamtverantwortlichen Leiters für den technischen Bereich, gegebenenfalls seines Stellvertreters und der Zeichnungsberechtigten, die für die fachliche Richtigkeit
+  - a) der Eichungen, der Eichscheine oder
+  - b) falls zutreffend der technischen Prüfungen nach § 5 Z 5 und der zugehörigen Ergebnisberichte (§ 6a Abs. 2 und 3)
+verantwortlich sein sollen,
 - 5. Angaben über Ausbildung, Schulung, technische Kenntnisse und Praxis des Leiters, gegebenenfalls seines Stellvertreters und der Zeichnungsberechtigten,
 - 6. ein Verzeichnis der vorhandenen Prüfeinrichtungen,
 - 7. das Qualitätsmanagementhandbuch für die beantragte Eichstelle;
@@ -149,20 +161,24 @@ language_status: "official"
 - 9. bei juristischen Personen und eingetragenen Personengesellschaften den Firmenbuchauszug;
 - 10. Angaben darüber, wo die eichtechnischen Prüfungen durchgeführt werden sollen;
 - 11. Kalibrierscheine oder Eichscheine, die die Erfüllung der Anforderungen nach § 3 Abs. 7 und 8 nachweisen;
-- 12. eine schriftliche Erklärung, dass der Antragsteller für die Unparteilichkeit des Personals der Eichstelle - soweit es sich um Eichtätigkeiten im Rahmen der Eichstelle handelt - sorgt.
+- 12. eine schriftliche Erklärung, dass der Antragsteller für die Unparteilichkeit des Personals der Eichstelle – soweit es sich um Eichtätigkeiten im Rahmen der Eichstelle handelt – sorgt.
 (3) Der Bescheid, mit dem die Ermächtigung ausgesprochen wird, hat jedenfalls folgende Angaben zu enthalten:
 - 1. den Namen und die Anschrift des Antragstellers und der Eichstelle,
 - 2. die Eichstellennummer und das Aussehen des Eichzeichens,
 - 3. die Messgeräteart bzw. die Messgerätearten, technische Spezifikationen (gegebenenfalls mit Einschränkungen) und Festlegungen, wo die eichtechnischen Prüfungen durchgeführt werden dürfen,
-- 4. die Namen des gesamtverantwortlichen Leiters, gegebenenfalls seines Stellvertreters und der Zeichnungsberechtigten, die für die fachliche Richtigkeit der Eichungen und der Eichscheine verantwortlich sind,
+- 4. die Namen des gesamtverantwortlichen Leiters für den technischen Bereich, gegebenenfalls seines Stellvertreters und der Zeichnungsberechtigten, die für die fachliche Richtigkeit
+  - a) der Eichungen, der Eichscheine oder
+  - b) falls zutreffend, der technischen Prüfungen nach § 5 Z 5 und der zugehörigen Ergebnisberichte (§ 6a Abs. 2 und 3)
+verantwortlich sind,
 - 5. erforderlichenfalls der Beginn der Geltung der Ermächtigung und
 - 6. allfällige Bedingungen und Auflagen, wobei die Erfordernisse für die Überprüfung sowie die mögliche internationale Anerkennung der von den ermächtigten Eichstellen durchgeführten Tätigkeiten zu berücksichtigen sind.
 (4) Für Anträge auf Änderung oder Erweiterung einer bestehenden Ermächtigung gelten die Bestimmungen der Abs. 1 und 2 sinngemäß.
 (5) Jede Eichstelle ist durch das Bundesamt für Eich- und Vermessungswesen mindestens alle fünf Jahre ab erfolgter Ermächtigung einer Überprüfung zu unterziehen, ob die Eichstelle die für sie geltenden Voraussetzungen weiterhin erfüllt und keine Mängel im Sinne des Abs. 6 vorliegen. Die Eichstellen haben 6 Monate vor Ablauf der Ermächtigung sämtliche Unterlagen gemäß § 10 Abs. 2 zur Vorbereitung der Überprüfung zu übermitteln.
 (6) Die Ermächtigung ist durch Bescheid zu entziehen oder der Tätigkeitsumfang einzuschränken, wenn mindestens einer der folgenden Mängel vorliegt und dieser Mangel nicht innerhalb einer angemessenen Frist, die vom Bundesamt für Eich- und Vermessungswesen durch Bescheid festzusetzen ist, behoben wird. Ein Mangel im Sinne dieser Bestimmung liegt vor, wenn
 - 1. mindestens eine Voraussetzung für die Ermächtigung nicht mehr erfüllt wird,
-- 2. eichtechnische Prüfungen, Stempelungen und die Ausstellung von Eichscheinen nicht gemäß dem Maß- und Eichgesetz, dieser Verordnung sowie den einschlägigen Eichvorschriften und der Zulassung zur Eichung durchgeführt werden, notwendige Unterlagen fehlen oder
-- 3. behördlichen Anordnungen gemäß § 6 Abs. 4 und 5, § 11 Abs. 2, 4 und 7 sowie den Meldepflichten gemäß § 13 nicht oder nicht rechtzeitig nachgekommen wird.
+- 2. eichtechnische Prüfungen, Stempelungen und die Ausstellung von Eichscheinen nicht gemäß dem Maß- und Eichgesetz, dieser Verordnung sowie den einschlägigen Eichvorschriften und der Zulassung zur Eichung durchgeführt werden, notwendige Unterlagen fehlen,
+- 3. behördlichen Anordnungen gemäß § 6 Abs. 4 und 5, § 11 Abs. 2, 4 und 7 sowie den Meldepflichten gemäß § 13 nicht oder nicht rechtzeitig nachgekommen wird oder
+- 4. die technischen Prüfungen gemäß § 5 Z 5 nicht nach den Vorgaben der jeweiligen Verordnung nach § 18 Z 2 lit. b MEG, der jeweiligen Zulassung zur Eichung und den im Rahmen der Ermächtigung genehmigten Verfahren durchgeführt werden.
 (7) Die Ermächtigung erlischt,
 - 1. wenn sie durch Bescheid entzogen wurde,
 - 2. mit dem Tod der physischen Person, die die Ermächtigung durch Bescheid erhält, oder deren Verlust der Eigenberechtigung,
@@ -175,7 +191,7 @@ language_status: "official"
 (10) Bei Bedarf kann das Bundesamt für Eich- und Vermessungswesen eine Bestätigung über die erfolgte Ermächtigung ausstellen. Diese enthält die Daten der Eichstelle, die Messgeräteart, die Rechtsgrundlage sowie den Verweis auf das Verzeichnis der ermächtigten Eichstellen gemäß Abs. 9.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40131979","since":"2011-09-28","amended_by":"BGBl. II Nr. 314/2011"} -->
+<!-- {"label":"§ 11","id":"NOR40201736","since":"2018-05-09","amended_by":"BGBl. II Nr. 93/2018"} -->
 
 **Überwachung von Eichstellen**
 § 11. (1) Das Bundesamt für Eich- und Vermessungswesen hat die von den Eichstellen geeichten Messgeräte auf Einhaltung der Eichvorschriften und der jeweiligen Zulassung zur Eichung gemäß § 12 zu überwachen.
@@ -186,13 +202,14 @@ language_status: "official"
 (6) Das Bundesamt für Eich- und Vermessungswesen hat jede Eichstelle innerhalb eines Zeitraumes von fünf Jahren zweimal hinsichtlich des Qualitätsmanagementsystems stichprobenweise zu überprüfen.
 (7) Das Bundesamt für Eich- und Vermessungswesen kann bei Vorliegen wichtiger Gründe (insbesondere Strafanzeigen, schriftliche Beschwerden, begründeter Verdacht des Vorliegens von Entziehungsgründen, Ergebnisse aus Revisionen) die Eichstelle jederzeit überprüfen. Dabei ist von der Eichstelle sicherzustellen, dass die geforderten Überprüfungen in der Eichstelle oder am jeweiligen Aufstellungsort des Messgerätes durchgeführt werden können. Im Rahmen dieser Überprüfung können Eignungsprüfungen durchgeführt, die Kompetenz des Personals der Eichstelle, die Wirksamkeit des Qualitätsmanagementsystems überprüft und Berichte über die innerhalb eines bestimmten Zeitraumes ausgeübten Tätigkeiten angefordert werden.
 (8) Werden bei einer Überprüfung gemäß Abs. 7 Mängel im Sinne des § 10 Abs. 6 festgestellt, so sind die dort festgelegten Maßnahmen zu setzen und die Kosten für die Überprüfung von der Eichstelle zu tragen. Im anderen Fall ist die Eichstelle schriftlich vom Ergebnis der Überprüfung zu verständigen.
+(9) Das Bundesamt für Eich- und Vermessungswesen hat jede Eichstelle, die zu technischen Prüfungen gemäß § 5 Z 5 ermächtigt ist, zu überwachen. Dabei hat das Bundesamt für Eich- und Vermessungswesen innerhalb eines Kalenderjahres jede ermächtigte Eichstelle bei der Durchführung der technischen Prüfung mindestens eines Loses zu überwachen. Sofern die ermächtigte Eichstelle mehrere Losprüfungen jährlich durchführt, errechnet sich die Anzahl der jährlichen behördlichen Überwachungen aus 5 % der Gesamtzahl der jährlich von der Eichstelle zu prüfenden Lose. Sofern sich aus der Berechnung der zu überwachenden Lose keine ganze Zahl ergibt, ist auf die nächsthöhere ganze Zahl aufzurunden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40131980","since":"2011-09-28","amended_by":"BGBl. II Nr. 314/2011"} -->
+<!-- {"label":"§ 12","id":"NOR40201737","since":"2018-05-09","amended_by":"BGBl. II Nr. 93/2018"} -->
 
-§ 12. (1) Die Prüfmethode des Bundesamtes für Eich- und Vermessungswesen gemäß § 11 wird wie folgt festgelegt:
+§ 12. (1) Die Prüfmethode des Bundesamtes für Eich- und Vermessungswesen gemäß § 11 Abs. 1 bis 8 wird wie folgt festgelegt:
 - 1. Es ist eine Anzahl von Messgeräten, die bereits geeicht worden sind oder deren Eichung gerade durchgeführt wird, nach der Kategorie der Eichstelle gemäß Abs. 2 auszuwählen. Die Auswahl hat dabei den Ermächtigungsumfang als Grundlage und die Art der eichtechnischen Prüfung der Messgeräte zu berücksichtigen. Bei der Auswahl von Messgeräten können auch die Ergebnisse von eichpolizeilichen Revisionen berücksichtigt werden.
-- 2. Es sind, wie in Abs. 2 angegeben, Überprüfungen vorzunehmen, wobei der Richtwert der zu überprüfenden Messgeräte - gegebenenfalls erhöht gemäß § 11 Abs. 2 - zu beachten ist.
+- 2. Es sind, wie in Abs. 2 angegeben, Überprüfungen vorzunehmen, wobei der Richtwert der zu überprüfenden Messgeräte – gegebenenfalls erhöht gemäß § 11 Abs. 2 – zu beachten ist.
 - 3. Jedes Messgerät wird vom Bundesamt für Eich- und Vermessungswesen auf die Erfüllung der Vorschriften nach § 6 geprüft und muss diesen entsprechen. Dabei können auch verkürzte Verfahren angewendet werden.
 - 4. Bei der Überprüfung der Arbeitsweise der Eichstelle sind zur Beurteilung innerhalb der ersten drei Wochen nach der Eichung die Eichfehlergrenzen, sonst die Verkehrsfehlergrenzen heranzuziehen.
 (2) Die Kategorien der Eichstellen sind gemäß der nachfolgenden Tabelle festgelegt.
@@ -200,9 +217,10 @@ language_status: "official"
 | Anzahl der geeichten Messgeräte pro Jahr | bis 100 | 101 bis 300 | 301 bis 1000 | 1001 bis 2500 | 2501 bis 5000 | 5001 bis 20000 | 20001 bis 60000 | über 60000 |
 | Richtwert der Anzahl der zu prüfenden Messgeräte pro Jahr | 5*) | 10 | 20 | 30 | 35 | 70 | 120 | 150 |
 *) mindestens jedoch 10% der in diesem Jahr geeichten Messgeräte
+(3) Bei der Überwachung der technischen Prüfungen nach § 5 Z 5 sind die verfahrensgemäße Durchführung der Stichprobenziehung, die verordnungsgemäßen technischen Prüfungen sowie die fristgerechte Übermittlung der Ergebnisberichte nach Maßgabe der entsprechenden Verordnungen gemäß § 18 Z 2 lit. b MEG zu kontrollieren.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40131981","since":"2011-09-28","amended_by":"BGBl. II Nr. 314/2011"} -->
+<!-- {"label":"§ 13","id":"NOR40201738","since":"2018-05-09","amended_by":"BGBl. II Nr. 93/2018"} -->
 
 **Meldepflichten**
 § 13. (1) Wird die eichtechnische Prüfung in einem ständig benutzten eichtechnischen Prüfraum durchgeführt, so hat die Eichstelle am Ende jedes zweiten Monats die Summe der im laufenden Jahr geeichten Messgeräte unter Verwendung der vom Bundesamt für Eich- und Vermessungswesen zur Verfügung gestellten Eichstellendatenbank zu melden. Unter ständiger Benutzung ist die tägliche Verwendung des Prüfraumes an Werktagen, ausgenommen Zeiten, die durch Urlaube, Fortbildungen, Krankenstände, Kalibrierung der Normale, Reparatur und Wartung bedingt sind, zu verstehen.
@@ -237,15 +255,20 @@ language_status: "official"
 - 7. als Beilage entweder die Änderungen im Qualitätsmanagementhandbuch der Eichstelle auf Grund der Z 1 bis 6 oder die Liste der geänderten Dokumente mit einer inhaltlichen Beschreibung der Änderungen auf Grund der Z 1 bis 6.
 (8) Die Eichstellen sind verpflichtet,
 - 1. bei ihnen zur Eichung eingereichte Messgeräte dem Bundesamt für Eich- und Vermessungswesen Messgeräte zu melden, wenn das Bundesamt für Eich- und Vermessungswesen darüber schriftlich oder per E-Mail informiert hat, dass diese Messgeräte aus technischen oder formellen Gründen nicht geeicht werden dürfen;
-- 2. Messgeräte, die gemäß § 6 Abs. 3 zurückgewiesen wurden, innerhalb von zehn Werktagen unter Angabe des Verwenders (Adresse), der Messgeräteart und der Fertigungsnummer dem Bundesamt für Eich- und Vermessungswesen nach § 13 Abs. 1 zu melden; davon ausgenommen sind Messgeräte gemäß § 8 Abs. 1 Z 3 lit. a und c, Z 4 MEG und Wasserzähler.
+- 2. Messgeräte, die gemäß § 6 Abs. 3 zurückgewiesen wurden, innerhalb von zehn Werktagen unter Angabe des Verwenders (Adresse), der Messgeräteart und der Fertigungsnummer dem Bundesamt für Eich- und Vermessungswesen nach § 13 Abs. 1 zu melden; davon ausgenommen sind Messgeräte gemäß § 8 Abs. 1 Z 3 lit. a, lit. b sublit. aa, lit. c und Z 4 MEG.
+(9) Die Eichstellen sind verpflichtet, die Durchführung der technischen Prüfungen nach § 5 Z 5 fünf Werktage vor dem ersten Tag des Prüfzeitraumes dem Bundesamt für Eich- und Vermessungswesen unter Verwendung der zur Verfügung gestellten Eichstellendatenbank zu melden. Die Mitteilung hat Folgendes zu enthalten:
+- 1. Antragsteller des Verfahrens nach der jeweiligen Verordnung gemäß § 18 Z 2 lit. b MEG,
+- 2. Messgeräteart,
+- 3. Anzahl der Lose und der jeweiligen Losbezeichnung(en) sowie die Stichprobengrößen und
+- 4. Prüfzeitraum.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40131982","since":"2011-09-28","amended_by":"BGBl. II Nr. 314/2011"} -->
+<!-- {"label":"§ 14","id":"NOR40201739","since":"2018-05-09","amended_by":"BGBl. II Nr. 93/2018"} -->
 
-§ 14. Über die innerhalb eines Jahres durchgeführten Ermächtigungen, Einschränkungen und Entzüge sowie Überwachungen und deren Ergebnisse hat das Bundesamt für Eich- und Vermessungswesen dem Bundesminister für Wirtschaft, Familie und Jugend spätestens im Februar des Folgejahres einen Jahresbericht zu übermitteln.
+§ 14. Über die innerhalb eines Jahres durchgeführten Ermächtigungen, Einschränkungen und Entzüge sowie Überwachungen und deren Ergebnisse hat das Bundesamt für Eich- und Vermessungswesen der Bundesministerin für Digitalisierung und Wirtschaftsstandort spätestens im Februar des Folgejahres einen Jahresbericht zu übermitteln.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40131983","since":"2011-09-28","amended_by":"BGBl. II Nr. 314/2011"} -->
+<!-- {"label":"§ 15","id":"NOR40201740","since":"2018-05-09","amended_by":"BGBl. II Nr. 93/2018"} -->
 
 **Kosten**
 § 15. (1) Die Eichstelle hat für die Verfahren gemäß § 10 Abs. 1 und Abs. 5 jeweils an Verwaltungsabgaben zu entrichten:
@@ -254,13 +277,20 @@ language_status: "official"
 (2) Die Eichstelle hat für eine Abänderung des Bescheides an Verwaltungsabgaben zu entrichten:
 - 1. als Grundgebühr 430 Euro, sowie
 - 2. zusätzlich zur Gebühr nach Z 1 für jeden begutachteten Zeichnungsberechtigten 650 Euro.
-(3) Die Eichstellen haben für die Überwachung nach § 11 Verwaltungsabgaben gemäß § 14a der Eichgebührenverordnung, BGBl. II Nr. 467/1998, geändert durch BGBl. II Nr. 10/2002, zu entrichten.
+(3) Die Eichstellen haben für die Überwachung nach § 11 Verwaltungsabgaben gemäß § 14 der Eichgebührenverordnung, BGBl. II Nr. 311/2013, zu entrichten.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40131984","since":"2011-09-28","amended_by":"BGBl. II Nr. 314/2011"} -->
+<!-- {"label":"§ 16","id":"NOR40201741","since":"2018-05-09","amended_by":"BGBl. II Nr. 93/2018"} -->
 
 **Notifikation**
-§ 16. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37 in der Fassung der Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, unter der Notifikationsnummer 2011/273/A notifiziert.
+§ 16. (1) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37 in der Fassung der Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, unter der Notifikationsnummer 2011/273/A notifiziert.
+(2) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1 unter der Notifikationsnummer 2017/382/A notifiziert.
+
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR40201743","since":"2018-05-09","amended_by":"BGBl. II Nr. 93/2018"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 16a. Soweit in dieser Verordnung personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40131985","since":"2011-09-28","amended_by":"BGBl. II Nr. 314/2011"} -->
