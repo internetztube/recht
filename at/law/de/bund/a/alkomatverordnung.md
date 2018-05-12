@@ -23,11 +23,14 @@ Gerätebezeichnung: Alcomat M 52052/A15
 Gerätebezeichnung: 7110 MKIII A
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12154687","since":"1994-10-01"} -->
+<!-- {"label":"§ 2","id":"NOR40201913","since":"2018-05-12","amended_by":"BGBl. II Nr. 100/2018"} -->
 
 **Organe der Straßenaufsicht**
-§ 2. (1) Die Behörde darf zur Untersuchung der Atemluft auf Alkoholgehalt mit Alkomaten nur hiefür besonders geschulte Organe der Straßenaufsicht ermächtigen.
-(2) Der Inhalt der Ermächtigung ist in einer dem Organ zu übergebenden Urkunde anzuführen. Das Organ ist verpflichtet, diese Urkunde auf Verlangen jener Person, deren Atemluft untersucht werden soll, bei der Amtshandlung vorzuweisen.
+§ 2. (1) Die Untersuchung der Atemluft darf bei Verdacht auf Beeinträchtigung durch Alkohol gemäß § 5 Abs. 2 StVO 1960 von
+- 1. Organen des amtsärztlichen Dienstes und besonders geschulten Organen der Bundespolizei;
+- 2. sonstigen ermächtigten und besonders geschulten Organen der Straßenaufsicht,
+vorgenommen werden.
+(2) Der Inhalt der Ermächtigung ist in einer dem Organ zu übergebenden Urkunde anzuführen. Die Organe gemäß Abs. 1 Z 2 sind verpflichtet, diese Urkunde auf Verlangen jener Person, deren Atemluft untersucht werden soll, bei der Amtshandlung vorzuweisen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12154688","since":"1994-10-01"} -->
@@ -46,7 +49,8 @@ zu erstrecken.
 § 4. Die Untersuchung der Atemluft auf Alkoholgehalt ist am Ort der Amtshandlung vorzunehmen; sie kann jedoch auch bei der nächsten Dienststelle (§ 5 Abs. 4 StVO), bei der sich ein Alkomat befindet, vorgenommen werden, wenn vermutet werden kann, daß sich der Proband in einem durch Alkohol beeinträchtigten Zustand befindet oder zur Zeit des Lenkens befunden hat. Die Untersuchung ist unter größtmöglicher Schonung des Ansehens des Probanden vorzunehmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12154690","since":"1994-10-01"} -->
+<!-- {"label":"§ 5","id":"NOR40201914","since":"2018-05-12","amended_by":"BGBl. II Nr. 100/2018"} -->
 
 **Inkrafttreten und Aufhebung**
-§ 5. Diese Verordnung tritt mit 1. Oktober 1994 in Kraft. Die Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr vom 12. März 1987, BGBl. Nr. 106, in der Fassung der Verordnung BGBl. Nr. 390/1988, tritt mit Ablauf des 30. Septembers 1994 außer Kraft; Organe der Straßenaufsicht, die aufgrund dieser Verordnung ermächtigt wurden, gelten als nach der vorliegenden Verordnung ermächtigt.
+§ 5. (1) Diese Verordnung tritt mit 1. Oktober 1994 in Kraft. Die Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr vom 12. März 1987, BGBl. Nr. 106, in der Fassung der Verordnung BGBl. Nr. 390/1988, tritt mit Ablauf des 30. Septembers 1994 außer Kraft; Organe der Straßenaufsicht, die aufgrund dieser Verordnung ermächtigt wurden, gelten als nach der vorliegenden Verordnung ermächtigt.
+(2) § 2 in der Fassung der Verordnung BGBl. II Nr. 100/2018 tritt mit Ablauf des Tages der Kundmachung in Kraft.
