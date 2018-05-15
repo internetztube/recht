@@ -82,24 +82,6 @@ geregelt und der FMA zugewiesen sind.
 (5) Wenn die FMA erkennt, dass im Bezug auf einen Rechtsträger gemäß § 1 Finanzmarktstabilitätsgesetz (FinStaG), BGBl. I Nr. 136/2008, die Voraussetzungen des § 1 FinStaG vorliegen könnten, hat sie dies dem Bundesminister für Finanzen umgehend mitzuteilen.
 (6) Unbeschadet § 70 Abs. 1b BWG hat die FMA für jeden der in den Abs. 1 bis 4 angeführten Aufsichtsbereiche jährliche Prüfungsschwerpunkte festzulegen und diese auf ihrer Internetseite zu veröffentlichen; ebenso hat die FMA die gemäß § 70 Abs. 1b Z 4 BWG gemeinsam mit der Oesterreichischen Nationalbank im Rahmen des jährlichen Prüfungsprogramms festgelegten themenmäßigen Prüfungsschwerpunkte auf ihrer Internetseite zu veröffentlichen.
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR40178074","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
-
-**Haftung für die Tätigkeit der FMA**
-§ 3. (1) Für die von Organen und Bediensteten der FMA in Vollziehung der in § 2 genannten Bundesgesetze zugefügten Schäden haftet der Bund nach den Bestimmungen des Amtshaftungsgesetzes – AHG, BGBl. Nr. 20/1949. Schäden im Sinne dieser Bestimmung sind solche, die Rechtsträgern unmittelbar zugefügt wurden, die der Aufsicht nach diesem Bundesgesetz unterliegen. Die FMA sowie deren Bedienstete und Organe haften dem Geschädigten nicht.
-(2) Die FMA hat bei ihrer Tätigkeit nach pflichtgemäßem Ermessen alle nach den Umständen des Einzelfalls erforderlichen, zweckmäßigen und angemessenen Aufsichtsmaßnahmen zu ergreifen. Sie hat dabei auf die Wahrung der Finanzmarktstabilität zu achten. Sie kann bei der Wahrnehmung ihrer Aufgaben die Prüfungsberichte der Abschlussprüfer und Organe der ihrer Aufsicht unterliegenden Unternehmen sowie die Prüfungsberichte der Oesterreichischen Nationalbank im Rahmen ihrer gesetzlichen Prüfungsbefugnisse nach dem BWG zu Grunde legen, es sei denn, dass sie begründete Zweifel an der Richtigkeit oder Vollständigkeit dieser Prüfungsberichte oder an der Fachkunde oder Sorgfalt der Prüfer hat oder solche Zweifel bei entsprechender Sorgfalt hätte haben müssen. Gleiches gilt für die Prüfungsberichte der von der FMA selbst beauftragten Prüfer hinsichtlich der Prüfungshandlungen gemäß den in § 2 genannten Bundesgesetzen.
-(3) Hat der Bund einem Geschädigten den Schaden gemäß Abs. 1 ersetzt, so kann er von den Organen oder Bediensteten der FMA Rückersatz nach den Bestimmungen des AHG begehren.
-(4) Die FMA hat den Bund im Amtshaftungs- und Rückersatzverfahren nach den Abs. 1 und 2 in jeder zweckdienlichen Weise zu unterstützen. Sie hat insbesondere alle Informationen und Unterlagen, die das Amtshaftungs- oder Rückersatzverfahren betreffen, zur Verfügung zu stellen sowie dafür zu sorgen, dass der Bund das Wissen und die Kenntnisse der Organe und Bediensteten der FMA über die verfahrensgegenständlichen Aufsichtmaßnahmen in Anspruch nehmen kann.
-(5) Die von den der Aufsicht unterliegenden Unternehmen bestellten Abschlussprüfer sind nicht Organe im Sinne des § 1 Abs. 1 AHG, es sei denn, dass sie im gesonderten Auftrag der FMA für diese Prüfungen nach den in § 2 genannten Bundesgesetzen durchführen. Gleiches gilt für die Prüfungsorgane gesetzlich zuständiger Prüfungseinrichtungen.
-(6) Ein auf bundesgesetzlicher Regelung beruhender Ersatzanspruch aus Handlungen der FMA, ihrer Bediensteten oder ihrer Organe, die im Rahmen der Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, tätig werden, ist in folgenden Fällen ausgeschlossen:
-- 1. Handlungen in Vollziehung einer Weisung oder Erfüllung eines Auftrages der Europäischen Zentralbank;
-- 2. Handlungen in Vorbereitung oder Durchführung von Entscheidungen der Europäischen Zentralbank;
-- 3. Zusammenarbeit, Informationsaustausch oder sonstige Unterstützung der Europäischen Zentralbank.
-(7) Ein auf bundesgesetzlicher Vorschrift beruhender Ersatzanspruch aus Handlungen der FMA, ihrer Organe oder ihrer Bediensteten sowie Handlungen der Abwicklungsbehörde oder ihrer Bediensteten, die im Rahmen der Verordnung (EU) Nr. 806/2014 zur Festlegung einheitlicher Vorschriften und eines einheitlichen Verfahrens für die Abwicklung von Kreditinstituten und bestimmten Wertpapierfirmen im Rahmen eines einheitlichen Abwicklungsmechanismus und eines einheitlichen Abwicklungsfonds sowie zur Änderung der Verordnung (EU) Nr. 1093/2010, ABl. Nr. L 225 vom 30.07.2014, S. 1, tätig werden, ist in folgenden Fällen ausgeschlossen:
-- 1. Handlungen aufgrund einer Weisung des Ausschusses gemäß § 2 Z 18a BaSAG;
-- 2. Handlungen in Vorbereitung oder Durchführung von Beschlüssen des Ausschusses gemäß § 2 Z 18a BaSAG;
-- 3. Handlungen im Bereich Zusammenarbeit, Informationsaustausch oder sonstige Unterstützung des Ausschusses gemäß § 2 Z 18a BaSAG.
-
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40020489","since":"2001-08-08"} -->
 
