@@ -379,7 +379,7 @@ zu weiteren Geschäftsführern/Geschäftsführerinnen der Gesellschaft zu bestel
 § 24. Der Eintritt der Gesellschaft in bestehende Hauptmietrechte, die im Wege der Gesamtrechtsnachfolge auf die Gesellschaft übergehen, lösen die Rechtsfolgen nach § 12a Mietrechtsgesetz (MRG), BGBl. Nr. 520/1981, keinesfalls aus.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40190526","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 25","id":"NOR40203901","since":"2018-05-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **3. Abschnitt**
 **In-Kraft-Treten und Vollzugsbestimmungen**
@@ -388,6 +388,8 @@ zu weiteren Geschäftsführern/Geschäftsführerinnen der Gesellschaft zu bestel
 (2) Die §§ 4 Abs. 1 Z 6, 4a, 14 Abs. 4, 15b Abs. 2, und 15c in der Fassung des BGBl. I Nr. 31/2016 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (3) § 4 Abs. 1 Z 9 in der Fassung des BGBl. I Nr. 87/2016 tritt mit 1. Jänner 2017 in Kraft.
 (4) Die § 4 Abs. 6 und § 15 Abs. 1 in der Fassung des BGBl. I Nr. 26/2017 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(5) Die § 4 Abs. 7 bis 10, § 4a Abs. 1 Z 3 und Abs. 4 Z 1 bis 3, § 15, § 15a Abs. 4 bis 6, 8 und 11 sowie § 15c Abs. 4 und 5 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+(6) Mit 25. Mai 2018 tritt § 15a Abs. 12 und 13 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, außer Kraft.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40080813","since":"2006-08-01"} -->
