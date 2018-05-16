@@ -4548,7 +4548,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40194069","since":"2017-08-01","amended_by":"BGBl. I Nr. 117/2017"} -->
+<!-- {"label":"§ 514","id":"NOR40202529","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4591,6 +4591,21 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (34) §§ 50 Abs. 3, 59 Abs. 1 und 2, 61 Abs. 1 Z 5a, 157 Abs. 2, 163 Abs. 4, 164 Abs. 2, 171 Abs. 4 Z 2 lit. a und c und 249 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2016 treten mit 1. November 2016 in Kraft.
 (35) §§ 20a Abs. 1 Z 6 und Abs. 4, 25 Abs. 3 und 6, 25a, 31 Abs. 6 Z 3, 35 Abs. 1, 37 Abs. 3, 39 Abs. 1a, 59, 174 Abs. 1 und Abs. 4 Z 2, 175 Abs. 5, 189 Abs. 1, 198 Abs. 2 Z 3, 199, 208 Abs. 3, 209a, 209b Abs. 1 und 2, 212, 215 Abs. 3, 287 Abs. 1, 294 Abs. 5, 367 Abs. 1, 381 Abs. 1 Z 6, 471 und 485 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2016 treten mit 1. Jänner 2017 in Kraft. §§ 212, 215 Abs. 3 und 485 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2016 sind auf Verfahren anzuwenden, in denen nach dem Inkrafttreten Anklage eingebracht wurde. § 37 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2016 ist auf Verfahren anzuwenden, in denen nach dem Inkrafttreten eine Anklage rechtswirksam wird, die eine Verfahrensverbindung nach dieser Bestimmung erfordert. §§ 199, 209a und 209b in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2016 sind auf Verfahren anzuwenden, in denen die Offenbarung der Tatsachen nach dem 31. Dezember 2016 erfolgt ist; für vor diesem Zeitpunkt offenbarte Tatsachen gelten weiterhin die §§ 199, 209a und 209b in der Fassung des Bundesgesetzes, BGBl. I Nr. 108/2010. §§ 31 Abs. 6 Z 3, 199, 209a und 209b in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2016 treten mit Ablauf des 31. Dezember 2021 wieder außer Kraft.
 (36) §§ 30 Abs. 1 und 31 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2017 treten mit 1. September 2017 in Kraft.
+(37) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 27/2018 geänderten oder eingefügten Bestimmungen und das Außer-Kraft-Treten der durch dieses Bundesgesetz entfallenen Bestimmungen gilt Folgendes:
+- 1. Der Eintrag des Titels von § 76a und von § 135 im Inhaltsverzeichnis sowie § 67 Abs. 7, § 94, § 116 Abs. 6, § 134 Z 2a, 2b und 3, die Überschrift von § 135, § 135 Abs. 1, Abs. 2a, 2b und 3 Z 3, § 136 Abs. 1 Z 3, Abs. 2 und 4, § 137 Abs. 3, § 138 Abs. 2, 3 und 5, § 147 Abs. 1 Z 3, § 147 Abs. 1 Z 5, § 221 Abs. 1, § 381 Abs. 1 Z 5, § 430 Abs. 5 und § 516a Abs. 7 und 8 treten mit 1. Juni 2018 in Kraft; gleichzeitig entfällt § 137 Abs. 2.
+- 2. Soweit nicht in Z 3 Abweichendes bestimmt ist, treten die Überschrift des 5. Abschnitts des 8. Hauptstücks im Inhaltsverzeichnis, die Überschrift des 5. Abschnitts des 8. Hauptstücks sowie § 134 Z 5, § 137 Abs. 1, § 138 Abs. 1, § 140 Abs. 1 Z 2 und 4, § 144 Abs. 3, § 145 Abs. 3 und § 147 Abs. 2 mit 1. Juni 2018 in Kraft.
+- 3. Folgende Bestimmungen und Wendungen treten mit 1. April 2020 in Kraft und mit Ablauf des 31. März 2025 wieder außer Kraft:
+  - a. in der Überschrift des 5. Abschnitts des 8. Hauptstücks im Inhaltsverzeichnis und in der Überschrift des 5. Abschnitts des 8. Hauptstücks die Wendung „, verschlüsselter Nachrichten“,
+  - b. in § 134 Z 5 die Wendung, „die verschlüsselt gesendeten, übermittelten oder empfangenen Nachrichten und Informationen im Sinne von Z 3 sowie damit in Zusammenhang stehende Daten im Sinn des § 76a und des § 92 Abs. 3 Z 4 und 4a TKG (Z 3a)“,
+  - c. in § 137 Abs. 1 die Wendung „§ 135a Abs. 3 oder“,
+  - d. in § 138 Abs. 1, § 140 Z 2, § 144 Abs. 3 und § 145 Abs. 3 die Wendung „, § 135a“,
+  - e. in § 138 Abs. 1 Z 1 die Wendung „des Inhabers oder Verfügungsbefugten des Computersystems, in dem ein Programm zur Überwachung verschlüsselter Nachrichten installiert werden soll,“,
+  - f. in § 138 Abs. 1 Z 2 die Wendung „oder das Computersystem, in dem ein Programm zur Überwachung verschlüsselter Nachrichten installiert werden soll“,
+  - g. in § 140 Abs. 1 Z 4 die Wendung „und § 135a“, und
+  - h. in § 147 Abs. 2 die Wendung „oder nach § 135a“.
+- 4. Der Eintrag des Titels von § 135a im Inhaltsverzeichnis sowie § 134 Z 3a, § 135a, § 145 Abs. 4, § 147 Abs. 1 Z 2a und Abs. 3a sowie § 148 treten mit 1. April 2020 in Kraft und mit Ablauf des 31. März 2025 wieder außer Kraft.
+- 5. § 209b Abs. 1 tritt mit 1. Juni 2018 in Kraft und mit Ablauf des 31. Dezember 2021 wieder außer Kraft.
+(37) § 20a Abs. 3 und § 99 Abs. 5, in der Fassung des BGBl. I Nr. 28/2018 treten mit 1. Juli 2018 in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -4617,7 +4632,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (10) Die Bestimmungen der § 32 Abs. 1 und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 sind in Strafverfahren nicht anzuwenden, in denen vor ihrem Inkrafttreten Anklage eingebracht wurde. Die Bestimmung des § 108a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 ist in jenen Strafverfahren anzuwenden, die nach ihrem Inkrafttreten beginnen (§ 1 Abs. 2).
 
 ## § 516a
-<!-- {"label":"§ 516a","id":"NOR40189480","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
+<!-- {"label":"§ 516a","id":"NOR40202511","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **Umsetzung von Richtlinien der Europäischen Union**
 § 516a. (1) §§ 50, 171 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 dienen der Umsetzung der Richtlinie 2012/13/EU über das Recht auf Belehrung und Unterrichtung in Strafverfahren ABl. Nr. L 142 vom 01. 06. 2012 S 1.
@@ -4627,6 +4642,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (4) §§ 50 Abs. 3, 59 Abs. 1 und 2, 157 Abs. 2, 163 Abs. 4, 164 Abs. 2, 171 Abs. 4 Z 2 lit. a und c und 249 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2016 dienen der Umsetzung der Richtlinie 2013/48/EU über das Recht auf Zugang zu einem Rechtsbeistand in Strafverfahren und in Verfahren zur Vollstreckung des Europäischen Haftbefehls sowie über das Recht auf Benachrichtigung eines Dritten bei Freiheitsentzug und das Recht auf Kommunikation mit Dritten und mit Konsularbehörden während des Freiheitsentzugs, ABl. Nr. L 294 vom 06. 11.2013 S 1.
 (5) § 409 Abs. 2 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 26/2016 dient der Umsetzung der Richtlinie 2014/42/EU über die Sicherstellung und Einziehung von Tatwerkzeugen und Erträgen aus Straftaten in der Europäischen Union, ABl. Nr. L 127 vom 29.04.2014 S 39, in der Fassung der Berichtigung ABl. Nr. L 138 vom 13.05.2014 S 114.
 (6) §§ 59 Abs. 1 und 4 und 174 Abs. 1 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 121/2016 dienen der Umsetzung der Richtlinie 2013/48/EU über das Recht auf Zugang zu einem Rechtsbeistand in Strafverfahren und in Verfahren zur Vollstreckung des Europäischen Haftbefehls sowie über das Recht auf Benachrichtigung eines Dritten bei Freiheitsentzug und das Recht auf Kommunikation mit Dritten und mit Konsularbehörden während des Freiheitsentzugs, ABl. Nr. L 294 vom 06.11.2013 S. 1.
+(7) §§ 20a Abs. 3 und 99 Abs. 5 in der Fassung des BGBl. I Nr. 28/2018 dienen der Umsetzung der Richtlinie (EU) 2014/41 über die Europäische Ermittlungsanordnung, ABl. Nr. L 130 vom 01.05.2014, S. 1.
 
 ## § 517
 <!-- {"label":"§ 517","id":"NOR40050678","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
