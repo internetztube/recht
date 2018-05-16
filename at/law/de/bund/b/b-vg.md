@@ -1921,7 +1921,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR40197307","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"Art. 151","id":"NOR40201326","since":"2018-05-16","amended_by":"BGBl. I Nr. 22/2018"} -->
 
 Artikel 151. (1) Die Art. 78d und 118 Abs. 8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Jänner 1992 in Kraft. Am 1. Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1. Jänner 1992 in Kraft.
 (2) Die Art. 10 Abs. 1 Z 7, 52a, 78a bis 78c, Art. 102 Abs. 2, die Bezeichnungsänderungen im dritten Hauptstück und in Art. 102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 565/1991 treten mit 1. Mai 1993 in Kraft.
@@ -2047,6 +2047,7 @@ Art. 51a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2003 ist bis zum Abla
 - 2. Der Präsident der Bildungsdirektion kann ab 1. Jänner 2018 nach dem gemäß Art. 113 Abs. 8 in der Fassung BGBl. I Nr. 138/2017 festgelegten Verfahren vorgesehen werden.
 - 3. Mit Ablauf des 31. Dezember 2018 werden die Landesschulräte einschließlich der im Rahmen der Landesschulräte eingerichteten Kollegien aufgelöst. Mit Ablauf des 31. Dezember 2018 gelten die zu diesem Zeitpunkt bei den Landesschulräten tätigen Bundes- und Landesbediensteten als der Bildungsdirektion zugewiesen. Die Zuständigkeit zur Weiterführung der mit Ablauf des 31. Dezember 2018 bei den Landesschulräten anhängigen Verfahren geht auf die Bildungsdirektionen über. Gleiches gilt für die mit Ablauf des 31. Dezember 2018 bei den Landesregierungen in den in Art. 113 Abs. 2 in der Fassung BGBl. I Nr. 138/2017 genannten Angelegenheiten anhängigen Verfahren. Die näheren Bestimmungen über den Zuständigkeitsübergang können durch Bundesgesetz getroffen werden.
 - 4. Die für die Aufnahme der Tätigkeit der Bildungsdirektionen erforderlichen organisatorischen und personellen Maßnahmen können bereits mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 138/2017 getroffen werden.
+(62) Art. 130 Abs. 2a und Art. 133 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2018 treten mit 25. Mai 2018 in Kraft.
 
 ## Art. 152
 <!-- {"label":"Art. 152","id":"NOR12013625","since":"1991-11-01","amended_by":"BGBl. Nr. 565/1991"} -->
