@@ -13,7 +13,7 @@ language_status: "official"
 # Justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40166626","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40202871","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **I. Hauptstück**
 **Allgemeine Bestimmungen**
@@ -25,14 +25,14 @@ language_status: "official"
   - c) Vollstreckung von vermögensrechtlichen Anordnungen;
   - d) Vollstreckung von Geldsanktionen;
   - e) Überwachung von Entscheidungen, in denen Bewährungsmaßnahmen angeordnet oder alternative Sanktionen verhängt wurden;
-  - f) Überwachung von Entscheidungen über die Anwendung gelinderer Mittel; und
-  - g) Anerkennung Europäischer Schutzanordnungen und Erteilung nationaler Anordnungen.
+  - f) Überwachung von Entscheidungen über die Anwendung gelinderer Mittel;
+  - g) Anerkennung Europäischer Schutzanordnungen und Erteilung nationaler Anordnungen, und
 - 2. die Rechtshilfe in Strafsachen, einschließlich der Bildung gemeinsamer Ermittlungsgruppen, der Zusammenarbeit mit Eurojust und dem Europäischen Justiziellen Netz (EJN) sowie der Zustellung von Urkunden;
 - 3. die Übertragung der Strafverfolgung und die Übertragung der Strafvollstreckung.
 (2) Soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, gilt das Auslieferungs- und Rechtshilfegesetz (ARHG), BGBl. Nr. 529/1979, sinngemäß.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40166627","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+<!-- {"label":"§ 2","id":"NOR40202872","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetz bedeutet
@@ -65,7 +65,7 @@ language_status: "official"
 - 10. „Eurojust“ die durch Beschluss des Rates der Europäischen Union vom 28. Februar 2002 zur Verstärkung der Bekämpfung der schweren Kriminalität eingerichtete Stelle mit eigener Rechtspersönlichkeit;
 - 11. „Vermögensrechtliche Anordnung“ Konfiskation (§ 19a StGB), Verfall (§§ 20, 20b StGB), Einziehung (§ 26 StGB) und jede andere im Entzug eines Vermögenswertes oder Gegenstandes bestehende Strafe, vorbeugende Maßnahme oder Rechtsfolge, die nach Durchführung eines strafgerichtlichen Verfahrens im In- oder Ausland ausgesprochen wird, mit Ausnahme von Geldstrafen, Geldbußen, Opferentschädigungen und Verfahrenskosten;
 - 12. „Europäische Schutzanordnung“ eine von einer Justizbehörde oder sonstigen zuständigen Behörde eines Mitgliedstaats im Zusammenhang mit einer Schutzmaßnahme (Z 13) erteilte Anordnung, auf deren Grundlage die zuständige Behörde eines anderen Mitgliedstaats nach nationalem Recht Anordnungen zur Fortsetzung des Schutzes der geschützten Person in diesem Mitgliedstaat erteilt;
-- 13. „Schutzmaßnahme“ eine im anordnenden Staat in einem Strafverfahren ergangene Entscheidung, mit der einer natürlichen Person („gefährdende Person“) eine oder mehrere Anordnungen erteilt werden, um eine andere Person („geschützte Person“) vor einer strafbaren Handlung gegen ihr Leben, ihre körperliche oder seelische Integrität, ihre Würde, ihre persönliche Freiheit oder ihre sexuelle Integrität zu schützen.
+- 13. „Schutzmaßnahme“ eine im anordnenden Staat in einem Strafverfahren ergangene Entscheidung, mit der einer natürlichen Person („gefährdende Person“) eine oder mehrere Anordnungen erteilt werden, um eine andere Person („geschützte Person“) vor einer strafbaren Handlung gegen ihr Leben, ihre körperliche oder seelische Integrität, ihre Würde, ihre persönliche Freiheit oder ihre sexuelle Integrität zu schützen;
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40095336","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -1064,18 +1064,22 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 - 4. wenn der Vollstreckungsstaat die Vollstreckung verweigert, es sei denn die Verweigerung ist auf den in § 53a Z 3 genannten Grund gestützt worden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40052030","since":"2004-05-01"} -->
+<!-- {"label":"§ 55","id":"NOR40202873","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **IV. Hauptstück**
-**Rechtshilfe**
+**Europäische Ermittlungsanordnung, Rechtshilfe und sonstige Zusammenarbeit in Strafsachen**
 **Erster Abschnitt**
-**Grundsätze**
+**Europäische Ermittlungsanordnung**
+**Erster Unterabschnitt**
+**Vollstreckung einer Europäischen Ermittlungsanordnung**
 **Vorrang zwischenstaatlicher Vereinbarungen und Anwendung des ARHG**
 § 55. Die Bestimmungen dieses Hauptstücks gelten nur insoweit, als in unmittelbar anwendbaren zwischenstaatlichen Vereinbarungen nichts anderes bestimmt ist.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40052031","since":"2004-05-01"} -->
+<!-- {"label":"§ 56","id":"NOR40202874","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
+**Zweiter Unterabschnitt**
+**Erwirkung der Vollstreckung einer Europäischen Ermittlungsanordnung**
 **Allgemeiner Grundsatz**
 § 56. (1) Rechthilfe kann auf Ersuchen einer Behörde eines Mitgliedstaats für folgende Verfahren geleistet werden:
 - 1. in Strafsachen, auch wenn für die Handlungen im ersuchenden Mitgliedstaat eine juristische Person verantwortlich gemacht werden kann, einschließlich der Verfahren zur Anordnung vorbeugender Maßnahmen, zur Aussetzung des Strafausspruchs, zum Aufschub oder zur Unterbrechung der Vollstreckung einer Strafe oder vorbeugenden Maßnahme, zur bedingten Entlassung und zum Ausspruch einer vermögensrechtlichen Anordnung;
@@ -1089,8 +1093,12 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 (3) Rechtshilfe im Sinn des Abs. 1 ist jede Unterstützung, die für ein ausländisches Verfahren in einer strafrechtlichen Angelegenheit gewährt wird. Sie umfasst auch die Genehmigung von Tätigkeiten im Rahmen von grenzüberschreitenden Observationen auf Grund zwischenstaatlicher Vereinbarungen, von gemeinsamen Ermittlungsgruppen und von verdeckten Ermittlungen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40166635","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+<!-- {"label":"§ 57","id":"NOR40202875","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
+**Zweiter Abschnitt**
+**Rechtshilfe und sonstige Zusammenarbeit in Strafsachen**
+**Erster Unterabschnitt**
+**Grundsätze**
 **Zuständigkeit zur Erledigung eines Rechtshilfeersuchens**
 § 57. (1) Die Zuständigkeit zur Erledigung eines Rechtshilfeersuchens richtet sich nach § 55 ARHG.
 (2) Betrifft das Rechtshilfeersuchen Handlungen nach § 56 Abs. 1 Z 2, die nach dem Recht des ersuchenden Mitgliedstaats als Verwaltungsübertretungen oder Ordnungswidrigkeiten geahndet werden, wird Rechtshilfe durch die österreichischen Justizbehörden auch dann geleistet, wenn das Ersuchen von einer Verwaltungsbehörde des ersuchenden Mitgliedstaats ausgeht.
@@ -1126,9 +1134,9 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 (5) Unbeschadet der Ausübung ihrer Rechte gegenüber Dritten und mit Ausnahme von Abs. 4 verzichten der andere Mitgliedstaat und die Republik Österreich in dem Fall des Abs. 2 darauf, den Betrag des erlittenen Schadens anderen Mitgliedstaaten gegenüber geltend zu machen.
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40166636","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+<!-- {"label":"§ 59a","id":"NOR40202766","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
-**Zweiter Abschnitt**
+**Zweiter Unterabschnitt**
 **Vermeidung paralleler Verfahren**
 **Mitteilung über ein Verfahren im Inland an eine Justizbehörde eines anderen Mitgliedstaates**
 § 59a. (1) Wird im Inland gegen eine bestimmte Person ein Verfahren wegen einer Straftat geführt und besteht Grund zur Annahme, dass in einem anderen Mitgliedstaat ein Verfahren gegen dieselbe Person wegen derselben Tat geführt wird (paralleles Verfahren), so hat die Staatsanwaltschaft die zuständige Justizbehörde des anderen Mitgliedstaates zu verständigen, sofern diese noch nicht vom Verfahren im Inland Kenntnis erlangt hat.
@@ -1158,9 +1166,9 @@ Kann eine unverzügliche oder fristgerechte Antwort nicht erteilt werden, so sin
 (2) Bis zum Abschluss der Konsultationen hat die Staatsanwaltschaft die Justizbehörde des anderen Mitgliedstaates über die wesentlichen Verfahrensschritte zu informieren, insbesondere das Verfahren beendigende Entscheidungen zu übermitteln und Ersuchen um Übermittlung zusätzlicher Informationen nachzukommen, soweit nicht österreichische Sicherheitsinteressen beeinträchtigt oder die Sicherheit von Personen gefährdet wären. In jedem Fall ist der Verfahrensausgang mitzuteilen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40154883","since":"2013-08-07","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 60","id":"NOR40202767","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
-**Dritter Abschnitt**
+**Dritter Unterabschnitt**
 **Bildung gemeinsamer Ermittlungsgruppen**
 **Allgemeine Voraussetzungen**
 § 60. (1) Gemeinsame Ermittlungsgruppen zur Durchführung strafrechtlicher Ermittlungen werden durch besondere Vereinbarung zwischen den zuständigen Behörden von zwei oder mehreren Mitgliedstaaten für einen bestimmten Zweck und einen bestimmten Zeitraum gebildet. Zweck, Dauer und Zusammensetzung der gemeinsamen Ermittlungsgruppe können im Einvernehmen aller beteiligten Mitgliedstaaten geändert werden.
@@ -1188,9 +1196,9 @@ Kann eine unverzügliche oder fristgerechte Antwort nicht erteilt werden, so sin
 (3) Zur Verwendung der von einem österreichischen Mitglied im Ausland erlangten Informationen zu anderen als in Abs. 2 genannten Zwecken und Verfahren ist die vorherige Zustimmung jenes Mitgliedstaats einzuholen, in dem die Informationen erlangt worden sind.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40154967","since":"2013-08-07","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 63","id":"NOR40202770","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
-**Vierter Abschnitt**
+**Vierter Unterabschnitt**
 **Eurojust**
 **Aufgaben und Ziele**
 § 63. (1) Die Ziele, Zuständigkeiten, Aufgaben, innere Organisation und Arbeitsweise von Eurojust ergeben sich aus dem Beschluss 2002/187/JI über die Errichtung von Eurojust zur Verstärkung der Bekämpfung der schweren Kriminalität, ABl. L 2002/63, 1, in der Fassung des Beschlusses 2009/426/JI zur Stärkung von Eurojust und zur Änderung des Beschlusses 2002/187/JI über die Errichtung von Eurojust zur Verstärkung der Bekämpfung der schweren Kriminalität, ABl. L 2009/138, 14. Eurojust handelt durch seine nationalen Mitglieder oder das Kollegium.
@@ -1282,9 +1290,9 @@ gerichtet sind, setzt die Koordinierung der Zusammenarbeit durch Eurojust die Zu
 (4) Den justiziellen Anlauf- und Kontaktstellen ist Zugang zu dem bei Eurojust eingerichteten Fallbearbeitungssystem zu verschaffen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40154968","since":"2013-08-07","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 69","id":"NOR40202771","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
-**Fünfter Abschnitt**
+**Fünfter Unterabschnitt**
 **Europäisches Justizielles Netz**
 **Aufgaben und Ziele**
 § 69. Das Europäische Justizielle Netz (EJN) dient der Erleichterung des unmittelbaren Behördenverkehrs und der Zusammenarbeit zwischen Justizbehörden der Mitgliedstaaten durch aktive Vermittlung und Herstellung von direkten Kontakten unter Einschaltung der zuständigen Kontaktstellen anderer Mitgliedstaaten. Das EJN besteht aus den von den Mitgliedstaaten benannten Kontaktstellen. Darüber hinaus ergeben sich Aufgaben, Zusammensetzung und Arbeitsweise des EJN aus dem Beschluss 2008/976/JI über das Europäische Justizielle Netz, ABl. L 2008/348, 130.
@@ -1298,12 +1306,12 @@ gerichtet sind, setzt die Koordinierung der Zusammenarbeit durch Eurojust die Zu
 (3) Die Gerichte und Staatsanwaltschaften haben die Kontaktstellen in ihrer Arbeit zu unterstützen und sich der Kontaktstellen zur Erleichterung der justiziellen Zusammenarbeit, insbesondere zur Einholung kurzer Auskünfte über die ausländische Rechtslage sowie von Informationen über den Fortgang ausländischer Straf- und Rechtshilfeverfahren zu bedienen, soweit diese Auskünfte nicht im unmittelbaren Behördenverkehr mit der befassten ausländischen Behörde erlangt werden konnten.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40154891","since":"2013-08-07","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 71","id":"NOR40202772","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
-**Sechster Abschnitt**
+**Sechster Unterabschnitt**
 **Kontrollierte Lieferung**
 **Allgemeiner Grundsatz**
-§ 71. Die kontrollierte Lieferung ist der Transport von verkehrsbeschränkten oder verbotenen Waren aus dem oder durch das Bundesgebiet, soweit die Staatsanwaltschaft berechtigt wäre, gemäß § 99 Abs. 4 StPO vorzugehen.
+§ 71. Die kontrollierte Lieferung ist der Transport von Gegenständen aus dem, in das oder durch das Bundesgebiet, soweit die Staatsanwaltschaft berechtigt wäre, gemäß § 99 Abs. 4 StPO vorzugehen.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40095421","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -1321,9 +1329,9 @@ gerichtet sind, setzt die Koordinierung der Zusammenarbeit durch Eurojust die Zu
 (5) Nach Abschluss der kontrollierten Lieferung hat die Staatsanwaltschaft zu prüfen, ob Anlass besteht, jenen Staat, in dem die Verdächtigen betreten wurden, um die Übernahme der Strafverfolgung zu ersuchen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40154892","since":"2013-08-07","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 73","id":"NOR40202773","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
-**Siebenter Abschnitt**
+**Siebenter Unterabschnitt**
 **Verdeckte Ermittlungen**
 **Voraussetzungen**
 § 73. (1) Der Einsatz eines verdeckt oder unter falscher Identität handelnden Beamten eines Mitgliedstaats im Inland ist nur auf Grund einer vor Beginn des Einsatzes erfolgten Anordnung jener Staatsanwaltschaft, in deren Sprengel der Einsatz voraussichtlich beginnen soll, und nur auf Grund eines Ersuchens einer Justizbehörde eines Mitgliedstaats zulässig, die diesen Einsatz in einem bereits eingeleiteten Strafverfahren oder Ermittlungsverfahren bewilligt hat.
@@ -1343,9 +1351,9 @@ gerichtet sind, setzt die Koordinierung der Zusammenarbeit durch Eurojust die Zu
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 112/2007)
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40154893","since":"2013-08-07","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 75","id":"NOR40202774","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
-**Achter Abschnitt**
+**Achter Unterabschnitt**
 **Erwirkung der Rechtshilfe**
 **Erster Unterabschnitt**
 **Zustellung von Verfahrensurkunden**
@@ -1397,7 +1405,7 @@ gerichtet sind, setzt die Koordinierung der Zusammenarbeit durch Eurojust die Zu
 § 80. Nach den Bestimmungen dieses Abschnitts erlangte personenbezogene Daten dürfen nur für die Zwecke des Strafverfahrens verwendet werden, für das sie erbeten wurden.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40154905","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 81","id":"NOR40202775","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **V. Hauptstück**
 **Überwachung justizieller Entscheidungen**
@@ -1406,7 +1414,7 @@ gerichtet sind, setzt die Koordinierung der Zusammenarbeit durch Eurojust die Zu
 **Erster Unterabschnitt**
 **Überwachung von Entscheidungen anderer Mitgliedstaaten**
 **Voraussetzungen**
-§ 81. (1) Wurde in Bezug auf eine in einem anderen Mitgliedstaat verurteilte Person, die ihren Wohnsitz oder ständigen Aufenthalt im Inland hat und bereits nach Österreich zurückgekehrt ist oder zurückkehren will, in dem Urteil oder einer auf dessen Grundlage ergangenen behördlichen Entscheidung, in dem oder in der eine bedingte Strafnachsicht erteilt wurde, ein Schuldspruch unter Vorbehalt der Strafe erfolgt ist oder eine bedingte Entlassung aus einer Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme gewährt wurde, eine Bewährungsmaßnahme angeordnet oder eine alternative Sanktion verhängt, so ist über entsprechendes Ersuchen des Ausstellungsstaats nach den Bestimmungen dieses Unterabschnitts im Inland zu überwachen, dass der Verurteilte der Anordnung entspricht.
+§ 81. (1) Wurde in Bezug auf eine in einem anderen Mitgliedstaat außer dem Vereinigten Königreich von Großbritannien und Nordirland verurteilte Person, die ihren Wohnsitz oder ständigen Aufenthalt im Inland hat und bereits nach Österreich zurückgekehrt ist oder zurückkehren will, in dem Urteil oder einer auf dessen Grundlage ergangenen behördlichen Entscheidung, in dem oder in der eine bedingte Strafnachsicht erteilt wurde, ein Schuldspruch unter Vorbehalt der Strafe erfolgt ist oder eine bedingte Entlassung aus einer Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme gewährt wurde, eine Bewährungsmaßnahme angeordnet oder eine alternative Sanktion verhängt, so ist über entsprechendes Ersuchen des Ausstellungsstaats nach den Bestimmungen dieses Unterabschnitts im Inland zu überwachen, dass der Verurteilte der Anordnung entspricht.
 (2) Bewährungsmaßnahmen und alternative Sanktionen im Sinne von Abs. 1 sind:
 - 1. Verpflichtung des Verurteilten zur Bekanntgabe jedes Wohnsitz- oder Arbeitsplatzwechsels;
 - 2. Verpflichtung, bestimmte Orte, Plätze oder festgelegte Gebiete nicht zu betreten;
@@ -1825,14 +1833,14 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 - 2. von jeder Entscheidung entsprechend § 109 Abs. 1 und der allfälligen Einlegung eines Rechtsmittels gegen eine solche Entscheidung.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40166642","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+<!-- {"label":"§ 122","id":"NOR40202777","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **VI. Hauptstück**
 **Anerkennung Europäischer Schutzanordnungen in Strafsachen**
 **Erster Abschnitt**
 **Anerkennung von Entscheidungen anderer Mitgliedstaaten**
 **Voraussetzungen**
-§ 122. (1) Wurde im Zuge eines in einem anderen Mitgliedstaat anhängigen Strafverfahrens von einer Justizbehörde oder sonstigen zuständigen Behörde zum Schutz einer natürlichen Person, die ihren Wohnsitz oder Aufenthalt im Inland hat oder in das Inland verlegen will, eine Schutzmaßnahme angeordnet und auf deren Grundlage eine Europäische Schutzanordnung erlassen, so wird diese über entsprechendes Ersuchen des Anordnungsstaates nach den Bestimmungen dieses Abschnitts im Inland anerkannt, und es werden die nach österreichischem Recht in einem vergleichbaren Fall zulässigen Anordnungen zur Fortsetzung des Schutzes der geschützten Person erteilt.
+§ 122. (1) Wurde im Zuge eines in einem anderen Mitgliedstaat außer Dänemark oder Irland anhängigen Strafverfahrens von einer Justizbehörde oder sonstigen zuständigen Behörde zum Schutz einer natürlichen Person, die ihren Wohnsitz oder Aufenthalt im Inland hat oder in das Inland verlegen will, eine Schutzmaßnahme angeordnet und auf deren Grundlage eine Europäische Schutzanordnung erlassen, so wird diese über entsprechendes Ersuchen des Anordnungsstaates nach den Bestimmungen dieses Abschnitts im Inland anerkannt, und es werden die nach österreichischem Recht in einem vergleichbaren Fall zulässigen Anordnungen zur Fortsetzung des Schutzes der geschützten Person erteilt.
 (2) Schutzmaßnahmen im Sinne von Abs. 1 sind:
 - 1. das Verbot des Betretens bestimmter Räumlichkeiten, Orte oder festgelegter Gebiete in bzw. an denen sich die geschützte Person aufhält oder die sie aufsucht;
 - 2. das Verbot oder die Regelung der jeglicher Form der Kontaktaufnahme – auch telefonisch, auf elektronischem Weg, per Post, Telefax oder mit anderen Mitteln – mit der geschützten Person; und
@@ -2004,7 +2012,7 @@ vorliegen;
 (7) Der Zweite Abschnitt des III. Hauptstücks tritt mit 1. Jänner 2005 in Kraft.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40189586","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
+<!-- {"label":"§ 140","id":"NOR40202779","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **Inkrafttretens- und Übergangsbestimmungen zu Novellen**
 § 140. (1) Die §§ 24 und 29 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, treten mit 1. Jänner 2005 in Kraft.
@@ -2025,16 +2033,18 @@ vorliegen;
 die Zustimmung des Verurteilten voraus.
 (11) § 53b Abs. 4, § 53i Z 1 und § 79 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 (12) Die §§ 1 Abs. 1 Z 1 lit. e und f, 2 Z 2, Z 3, Z 3a, Z 7 lit. c, d, f und g sowie Z 11, 5a, 16a, 24 Abs. 4, 29 Abs. 2a, 41j Z 1, 42b, 42e Abs. 1 und 3, 42f Abs. 1, 45 Abs. 2, 47 Abs. 1 Z 3, 52, 52a Abs. 1 Z 9, 52b Abs. 2, 52c Abs. 2 Z 4 und Abs. 4, 52e Abs. 1 Z 3 und Abs. 3 (Anm.: richtig: Abs. 2), 52f Z 2, 52i Z 6, 52l Abs. 3, 52m, 53 Abs. 3, 57a, 59a bis 59c, 63, 64, 65 Abs. 2, 67, 68, 68a, 69, 70 Abs. 1 und 2, sowie §§ 81 bis 99 und 100 bis 121 und die Anhänge X bis XIII in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2013 treten mit 1. August 2013 in Kraft.
-(13) Im Verhältnis zum Vereinigten Königreich Großbritannien und Nordirland sind die §§ 59a bis 59c und 81 bis 99 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2013 nicht anzuwenden.
+(Anm.: Abs. 13 aufgehoben durch Art. 1 Z 23, BGBl. I Nr. 28/2018)
 (14) § 1 Abs. 1 Z 1 lit. g, § 2 Z 3a, Z 7 lit. h, Z 12 und 13, die §§ 5a, 39 Abs. 1 Z 1 und 3, 41i Abs. 3, 41j Z 1, 42 Abs. 1 Z 1, 42b Abs. 4, 42c Z 2, 57 Abs. 3, 59a Abs. 3, 59b sowie die §§ 122 bis 137 und die Anhänge XV und XVI in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2014 treten mit 1.1.2015 in Kraft.
 (15) § 16a Abs. 1 Z 3 und 5 sowie Abs. 2, § 21 Abs. 2a und § 30a in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2016 treten mit 1. Jänner 2017 in Kraft.
+(16) §§ 1 Abs. 1 lit. h, 2 Z 3, 4a, 5a, 7 lit. a, 14, 15, §§ 45 Abs. 1 und 2, 55 bis 59a, 61 Abs. 4, 62 Abs. 1, 95 Abs. 1, 134 Abs. 1 und die Anhänge XVII bis XIX in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2018 treten mit 1. Juli 2018 in Kraft.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40189587","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
+<!-- {"label":"§ 141","id":"NOR40202780","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **Umsetzung von Richtlinien der Europäischen Union**
 § 141. (1) § 1 Abs. 1 Z 1 lit. g, § 2 Z 3a, Z 7 lit. h, Z 12 und 13, die §§ 122 bis 138 sowie die Anhänge XV und XVI in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2014 dienen der Umsetzung der Richtlinie 2011/99/EU über die Europäische Schutzanordnung, ABl. L 2011/338, 2.
 (2) § 16a Abs. 1 Z 3 und 5 sowie Abs. 2, § 21 Abs. 2a und § 30a in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2016 dienen der Umsetzung der Richtlinie 2013/48/EU über das Recht auf Zugang zu einem Rechtsbeistand in Strafverfahren und in Verfahren zur Vollstreckung des Europäischen Haftbefehls sowie über das Recht auf Benachrichtigung eines Dritten bei Freiheitsentzug und das Recht auf Kommunikation mit Dritten und mit Konsularbehörden während des Freiheitsentzugs, ABl. Nr. L 294 vom 06.11.2013 S. 1.
+(3) § 1 Abs. 1 lit. h, § 2 Z 3 lit. a, 4a, 5a und 7 lit. a und 14, § 45 Abs. 1 und 2, §§ 55 bis 56b, § 57a, § 61 Abs. 4 und § 62 Abs. 1 sowie die Anhänge XVII bis XIX in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2018 dienen der Umsetzung der Richtlinie 2014/41/EU über die Europäische Ermittlungsanordnung, ABl. L 2014/130, 1
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40166641","since":"2014-12-30","amended_by":"BGBl. I Nr. 107/2014"} -->
@@ -2051,7 +2061,7 @@ die Zustimmung des Verurteilten voraus.
 Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40088457","since":"2007-07-01","amended_by":"BGBl. I Nr. 38/2007"} -->
+<!-- {"label":"Anl. 1","id":"NOR40202781","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **Anhang I**
 **Liste von Straftaten, bei denen die beiderseitige Strafbarkeit nicht geprüft wird**
@@ -2063,7 +2073,7 @@ Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen 
   - 5. illegaler Handel mit Drogen und psychotropen Stoffen,
   - 6. illegaler Handel mit Waffen, Munition und Sprengstoffen,
   - 7. Korruption,
-  - 8. Betrugsdelikte, einschließlich Betrug zum Nachteil der finanziellen Interessen der Europäischen Gemeinschaften im Sinne des Übereinkommens vom 26. Juli 1995 über den Schutz der finanziellen Interessen der Europäischen Gemeinschaften,
+  - 8. Betrugsdelikte, einschließlich Betrug zum Nachteil der finanziellen Interessen der Europäischen Union im Sinne des Übereinkommens vom 26. Juli 1995 über den Schutz der finanziellen Interessen der Europäischen Union,
   - 9. Wäsche von Erträgen aus Straftaten,
   - 10. Geldfälschung, einschließlich der Euro-Fälschung,
   - 11. Cyberkriminalität,
