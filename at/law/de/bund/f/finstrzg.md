@@ -13,32 +13,34 @@ language_status: "official"
 # Finanzstrafzusammenarbeitsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40167174","since":"2014-12-30"} -->
+<!-- {"label":"§ 1","id":"NOR40202802","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Anwendungsbereich**
 § 1. (1) Dieses Bundesgesetz regelt
-- 1. die internationale Amts- und Rechtshilfe mit anderen Mitgliedstaaten der Europäischen Union in Finanzstrafsachen durch Finanzstrafbehörden;
-- 2. die Zusammenarbeit
-  - a) zwischen den Finanzstrafbehörden und den Strafverfolgungsbehörden der anderen Mitgliedstaaten der Europäischen Union in Finanzstrafverfahren gegen natürliche Personen und gegen Verbände im Sinne des § 1 Abs. 2 und 3 des Verbandsverantwortlichkeitsgesetzes (VbVG), BGBl. I Nr. 151/2005, sowie
-  - b) zwischen den Abgabenbehörden und den Strafverfolgungsbehörden der anderen Mitgliedstaaten der Europäischen Union in Angelegenheiten der Betrugsbekämpfung;
-- 3. die Vollstreckung
-  - a) von Entscheidungen der Finanz- und Zollbehörden anderer Mitgliedstaaten der Europäischen Union in Österreich und
-  - b) von Entscheidungen österreichischer Finanzstrafbehörden in einem anderen Mitgliedstaat der Europäischen Union,
-soweit sie nicht die in die Zuständigkeit der ordentlichen Gerichte fallenden Finanzvergehen betreffen oder in bilateralen oder multilateralen Übereinkünften oder Vereinbarungen zwischen der Republik Österreich und anderen Mitgliedstaaten der Europäischen Union im Sinne des § 22 geregelt sind.
+- 1. die internationale Amts- und Rechtshilfe in Finanzstrafsachen und in Angelegenheiten der Betrugsbekämpfung, soweit sie nicht in die Zuständigkeit der ordentlichen Gerichte fällt oder die abgabenrechtliche Amtshilfe betroffen ist;
+- 2. die Vollstreckung
+  - a) von finanzstrafrechtlichen Entscheidungen nicht gerichtlicher Behörden anderer Mitgliedstaaten der Europäischen Union in Österreich und
+  - b) von Entscheidungen österreichischer Finanzstrafbehörden in einem anderen Mitgliedstaat der Europäischen Union.
 (2) Mit diesem Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt:
 - 1. Rahmenbeschluss 2005/214/JI über die Anwendung des Grundsatzes der gegenseitigen Anerkennung von Geldstrafen und Geldbußen, ABl. Nr. L 76 vom 22.03.2005 S. 16, zuletzt geändert durch den Rahmenbeschluss 2009/299/JI, ABl. Nr. L 81 vom 27.03.2009 S. 24;
-- 2. Rahmenbeschluss 2006/960/JI über die Vereinfachung des Austauschs von Informationen und Erkenntnissen zwischen den Strafverfolgungsbehörden der Mitgliedstaaten der Europäischen Union, ABl. Nr. L 386 vom 29.12.2006 S. 89, in der Fassung der Berichtigung ABl. Nr. L 75 vom 15.03.2007 S. 26.
+- 2. Rahmenbeschluss 2006/960/JI über die Vereinfachung des Austauschs von Informationen und Erkenntnissen zwischen den Strafverfolgungsbehörden der Mitgliedstaaten der Europäischen Union, ABl. Nr. L 386 vom 29.12.2006 S. 89, in der Fassung der Berichtigung ABl. Nr. L 75 vom 15.03.2007 S. 26;
+- 3. Richtlinie 2014/41/EU des Europäischen Parlaments und des Rates vom 3. April 2014 über die Europäische Ermittlungsanordnung in Strafsachen, ABl. Nr. L 130, 01.05.2014, S. 1-36 (im Folgenden Richtlinie 2014/41/EU).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40167175","since":"2014-12-30"} -->
+<!-- {"label":"§ 2","id":"NOR40202803","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes bedeutet
 - 1. „Betrugsbekämpfung“ alle Maßnahmen zur Verhinderung, Aufdeckung und Verfolgung von Zuwiderhandlungen gegen die von den Abgabenbehörden zu vollziehenden Rechtsvorschriften;
 - 2. „zuständige Strafverfolgungsbehörde“ eine nationale Polizei-, Zoll- oder sonstige Behörde eines anderen Mitgliedstaates der Europäischen Union, die nach nationalem Recht befugt ist, Straftaten oder kriminelle Aktivitäten aufzudecken, zu verhüten und aufzuklären und in Verbindung mit diesen Tätigkeiten öffentliche Gewalt auszuüben und Zwangsmaßnahmen zu ergreifen. Behörden oder Stellen, die sich speziell mit Fragen der nationalen Sicherheit befassen, sind davon nicht umfasst.
-- 3. „Entscheidung“
+- 2a. „vorhandene Informationen“ alle Arten von Daten aus einem inländischen Abgaben- oder Finanzstrafverfahren sowie sonstige Daten, die bei den zuständigen Behörden oder privaten Einrichtungen vorhanden sind, soweit die Finanzstrafbehörden in einem vergleichbaren innerstaatlichen Fall ohne das Ergreifen von Zwangsmaßnahmen Zugang zu diesen Daten haben;
+- 2b. „Europäische Ermittlungsanordnung“ eine Entscheidung, die von einer Justizbehörde oder einem richterlichen Organ eines Mitgliedstaats zur Durchführung einer oder mehrerer Ermittlungsmaßnahmen in einem anderen Mitgliedstaat oder zur Übermittlung von Ermittlungsergebnissen und Beweismitteln erlassen oder validiert wird;
+- 2c. „Anordnungsstaat“ den Mitgliedstaat, dessen Behörde die Europäische Ermittlungsanordnung erlassen hat;
+- 2d. „Anordnungsbehörde“ den Richter, das Gericht, den Ermittlungsrichter oder den Staatsanwalt, von welchem die Europäische Ermittlungsanordnung erlassen wurde oder jede andere Behörde, die nach dem Recht des Anordnungsstaats für die Erlassung einer Europäischen Ermittlungsanordnung zuständig ist, vorausgesetzt die Europäische Ermittlungsanordnung wurde von einem Richter, einem Gericht, einem Ermittlungsrichter oder einem Staatsanwalt genehmigt;
+- 2e. „Vollstreckungsbehörde“ die Behörde, die für die Entscheidung über die Vollstreckung zuständig ist;
+- 3. „Entscheidung im Sinne des 4. Abschnitts“
   - a) eine rechtskräftige Entscheidung gegen eine natürliche Person oder einen Verband im Sinne des § 1 Abs. 2 und 3 VbVG über die Zahlung einer Geldstrafe oder Geldbuße, die
     - aa) von einer nicht gerichtlichen Behörde des Entscheidungsstaats in Bezug auf eine nach dessen Recht strafbare Handlung getroffen wurde, vorausgesetzt, dass die betreffende Person die Möglichkeit hatte, die Sache vor ein auch in Strafsachen zuständiges Gericht zu bringen, oder
     - bb) von einer nicht gerichtlichen Behörde des Entscheidungsstaats in Bezug auf Handlungen getroffen wurde, die nach dessen Recht als Zuwiderhandlung gegen Rechtsvorschriften geahndet wurden, vorausgesetzt, dass die betreffende Person die Möglichkeit hatte, die Sache vor ein auch in Strafsachen zuständiges Gericht zu bringen;
@@ -54,36 +56,64 @@ Der Begriff „Geldstrafen oder Geldbuße“ umfasst weder Anordnungen über die
 - 5. „Bestrafter“ die natürliche Person oder den Verband, gegen die oder gegen den die Entscheidung ergangen ist;
 - 7. „Mitgliedstaat“ einen Mitgliedstaat der Europäischen Union;
 - 8. „Entscheidungsstaat“ den Mitgliedstaat, in dem eine Entscheidung ergangen ist;
-- 9. „Vollstreckungsstaat“ den Mitgliedstaat, dem eine Entscheidung zum Zweck der Vollstreckung übermittelt wurde;
+- 9. „Vollstreckungsstaat“ den Mitgliedstaat, dem eine Entscheidung oder Europäische Ermittlungsanordnung zum Zweck der Vollstreckung übermittelt wurde;
 - 10. „Bescheinigung“ die Bescheinigung nach Art. 4 des Rahmenbeschlusses 2005/214/JI;
-- 11. „Zentrale Behörde“ das zentrale Verbindungsbüro für internationale Zusammenarbeit (CLO) als zentrale Behörde im Sinne des Art. 2 Abs. 2 des Rahmenbeschlusses 2005/214/JI.
+- 11. „Zentrale Behörde“ der Bundesminister für Finanzen oder dessen bevollmächtigte Vertreter.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40167176","since":"2014-12-30"} -->
+<!-- {"label":"§ 3","id":"NOR40202804","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **2. Abschnitt**
 **Grundsätze**
 **Amts- und Rechtshilfe**
-§ 3. (1) Die Finanzstrafbehörden sind berechtigt, zur Durchführung der Finanzstrafrechtspflege zwischenstaatliche Amts- und Rechtshilfe auf Grund gesetzlicher Vorschriften, völkerrechtlicher Vereinbarungen sowie unmittelbar wirksamer Rechtsvorschriften der Europäischen Union zu leisten.
-(2) Amtshilfe im Sinne des Abs. 1 ist jede Unterstützung, die für ein ausländisches Abgaben- oder Abgabenstrafverfahren zwischen Finanzstrafbehörden und ausländischen Abgabenbehörden aufgrund der in Abs. 1 genannten Rechtsgrundlagen gewährt wird. Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, ist bei der Leistung von Amtshilfe das Amtshilfe-Durchführungsgesetz – ADG, BGBl. I Nr. 102/2009 anzuwenden.
-(3) Rechtshilfe im Sinne des Abs. 1 ist jede Unterstützung, die für ein ausländisches Verfahren in einer finanzstrafrechtlichen Angelegenheit zwischen Finanzstrafbehörden und anderen als in Abs. 2 genannten ausländischen Behörden aufgrund der in Abs. 1 genannten Rechtsgrundlagen gewährt wird. Als eine solche ausländische Behörde ist ein Gericht, eine Staatsanwaltschaft oder eine Verwaltungsbehörde, gegen deren Entscheidung ein auch in Strafsachen zuständiges Gericht angerufen werden kann, zu verstehen.
-(4) Dieses Bundesgesetz steht der Anwendung günstigerer Bestimmungen in bilateralen oder multilateralen Übereinkünften oder Verwaltungsübereinkommen mit anderen Mitgliedstaaten sowie in anderen Bundesgesetzen nicht entgegen.
+§ 3. (1) Die Finanzstrafbehörden sind berechtigt, zur Durchführung der Finanzstrafrechtspflege zwischenstaatliche Amts- und Rechtshilfe auf Grund gesetzlicher Vorschriften, völkerrechtlicher Vereinbarungen sowie unmittelbar wirksamer Rechtsvorschriften der Europäischen Union zu leisten oder um diese zu ersuchen. Ein Ersuchen nach diesem Bundesgesetz darf nur gestellt werden, wenn einem gleichartigen Ersuchen des anderen Staates entsprochen werden könnte.
+(2) Amtshilfe im Sinne des Abs. 1 ist jede Unterstützung, die zwischen Finanzstrafbehörden und ausländischen Verwaltungsbehörden zur Verhinderung, Aufdeckung und Verfolgung von Finanzvergehen gewährt wird.
+(3) Rechtshilfe im Sinne des Abs. 1 ist jede Unterstützung, die in einer finanzstrafrechtlichen Angelegenheit zwischen Finanzstrafbehörden und anderen als in Abs. 2 genannten ausländischen Behörden aufgrund der in Abs. 1 genannten Rechtsgrundlagen gewährt wird. Als eine solche ausländische Behörde ist ein Gericht, eine Staatsanwaltschaft oder eine Verwaltungsbehörde, gegen deren Entscheidung ein auch in Strafsachen zuständiges Gericht angerufen werden kann, zu verstehen.
+(4) Die Bestimmungen dieses Bundesgesetzes finden nur insoweit Anwendung, als in völkerrechtlichen Vereinbarungen oder unmittelbar wirksamen Rechtsvorschriften der Europäischen Union nicht anderes bestimmt ist. Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind die Bestimmungen des Finanzstrafgesetzes (FinStrG), BGBl. Nr. 129/1958, anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40167177","since":"2014-12-30"} -->
+<!-- {"label":"§ 4","id":"NOR40202805","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **Zuständigkeit**
-§ 4. Die Zuständigkeit für die Erledigung eines Amts- oder Rechtshilfeersuchens richtet sich nach § 58 Abs. 3 des Finanzstrafgesetzes (FinStrG), BGBl. Nr. 129/1958.
+§ 4. (1) Die Zuständigkeit für die Erledigung eines Amts- oder Rechtshilfeersuchens richtet sich nach § 58 Abs. 3 des Finanzstrafgesetzes (FinStrG), BGBl. Nr. 129/1958.
+(2) Im Falle eingehender Ersuchen kann die zentrale Behörde Amts- oder Rechtshilfehandlungen selbst vornehmen oder eine sachlich zuständige Finanzstrafbehörde zu deren Durchführung bestimmen, wenn die Amts- oder Rechtshilfehandlungen im Amtsbereich mehrerer Finanzstrafbehörden vorzunehmen sind oder eine zuständige Finanzstrafbehörde nicht festgestellt werden kann oder dies zur Vermeidung von Verzögerungen oder Erschwerungen des Verfahrens zweckmäßig ist.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40202809","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Durchführung von Amts- und Rechtshilfehandlungen**
+§ 4a. (1) Einem Ersuchen darf nur entsprochen werden, wenn die öffentliche Ordnung oder andere wesentliche Interessen der Republik Österreich nicht verletzt werden und als gewährleistet angenommen werden kann, dass auch der ersuchende Staat einem gleichartigen österreichischen Ersuchen entsprechen würde.
+(2) Die Republik Österreich trägt alle Kosten, die in ihrem Hoheitsgebiet im Zusammenhang mit der Durchführung von Amts- und Rechtshilfehandlungen entstehen. Werden die Kosten als unverhältnismäßig oder außergewöhnlich hoch angesehen, so kann der ersuchende Staat zum Zwecke der Teilung der Kosten konsultiert werden. Dem ersuchenden Staat ist der als außergewöhnlich hoch erachtete Teil der Kosten bekannt zu geben. Kann keine Einigung erzielt werden, ist der ersuchende Staat unter Setzung einer angemessenen Frist aufzufordern, sich mit der Tragung des Teils der Kosten einverstanden zu erklären, widrigenfalls angenommen werden würde, dass das Ersuchen oder die Europäische Ermittlungsanordnung im Hinblick auf diese Maßnahme zurückgezogen wird. Sachverständigengebühren hat stets der ersuchende Staat zu tragen.
+(3) Die Finanzstrafbehörde führt die Amts- oder Rechtshilfehandlung in derselben Weise durch, wie sie im Rahmen eines innerstaatlichen Finanzstrafverfahrens durchzuführen wäre. Die Durchführung ist so lange aufzuschieben, als der Zweck laufender Ermittlungen andernfalls gefährdet wäre. Daten und Beweismittel, die im Rahmen der Durchführung einer Amts- oder Rechtshilfehandlung erhoben werden, dürfen für Zwecke der Finanzstrafrechtspflege und der Abgabenerhebung verarbeitet werden.
+
+## § 4b
+<!-- {"label":"§ 4b","id":"NOR40202810","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Mitwirkung im Ausland; Rechtsstellung und zivilrechtliche Verantwortlichkeit**
+§ 4b. (1) Soweit dies in völkerrechtlichen Vereinbarungen oder Rechtsvorschriften der Europäischen Union vorgesehen ist, sind die Finanzstrafbehörden für Zwecke der Finanzstrafrechtspflege berechtigt, an Amts- und Rechtshilfehandlungen im Ausland mitzuwirken.
+(2) Soweit dies in den in Abs. 1 genannten Rechtsgrundlagen vorgesehen ist, ist die Anwesenheit bei oder die Mitwirkung an Amts- und Rechtshilfehandlungen im Inland von Organen ausländischer Behörden auf Ersuchen zu bewilligen, sofern dadurch nicht wesentliche Verfahrensgrundsätze, die öffentliche Ordnung oder andere wesentliche Interessen der Republik Österreich verletzt werden. Den ausländischen Organen kommt keine Strafverfolgungsbefugnis im Inland zu; die Vornahme selbständiger Ermittlungen oder Verfahrenshandlungen durch diese ist unzulässig. Die Anwesenheit bei oder die Mitwirkung an Amts- und Rechtshilfehandlungen im Inland hat unter Leitung der zuständigen Finanzstrafbehörde zu erfolgen. Hinsichtlich der Rechtsstellung der ausländischen Organe und der zivilrechtlichen Verantwortlichkeit gilt § 55k EU-JZG sinngemäß.
+
+## § 4c
+<!-- {"label":"§ 4c","id":"NOR40202811","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Informationsaustausch ohne Ersuchen**
+§ 4c. (1) Ist dies in völkerrechtlichen Vereinbarungen oder Rechtsvorschriften der Europäischen Union vorgesehen, sind die Finanzstrafbehörden ermächtigt, auch ohne ein diesbezügliches Ersuchen mit den zuständigen Behörden des anderen Staates vorhandene Informationen auszutauschen, wenn
+- 1. die Informationen vorsätzlich begangene Finanzvergehen, ausgenommen Finanzordnungswidrigkeiten, betreffen,
+- 2. eine Übermittlung dieser Informationen an eine Finanzstrafbehörde, ein inländisches Gericht oder an eine inländische Staatsanwaltschaft auch ohne Ersuchen zulässig wäre, und
+- 3. auf Grund bestimmter Tatsachen anzunehmen ist, dass durch den Inhalt der Informationen
+  - a) ein Finanzstrafverfahren in dem anderen Staat eingeleitet werden kann,
+  - b) ein bereits eingeleitetes Finanzstrafverfahren gefördert wird oder
+  - c) eine Straftat von erheblicher Bedeutung verhindert oder eine unmittelbare und ernsthafte Gefahr für die öffentliche Sicherheit abgewehrt werden kann.
+(2) Vor der Übermittlung von Informationen, die der Staatsanwaltschaft berichtet wurden (§ 100 Strafprozeßordnung 1975 – StPO, BGBl. Nr. 631/1975), ist diese um Genehmigung zu ersuchen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40178602","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40202806","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **3. Abschnitt**
 **Informationsaustausch zwischen Strafverfolgungsbehörden in Umsetzung des Rahmenbeschlusses 2006/960/JI des Rates**
 **Übermittlung von Informationen und Ergebnissen einer Ermittlung**
-§ 5. (1) Die Finanzstrafbehörden sind berechtigt, auf Ersuchen einer zuständigen Strafverfolgungsbehörde eines anderen Mitgliedstaats der Europäischen Union Informationen und sonstige Ergebnisse aus einem inländischen Abgaben- oder Finanzstrafverfahren ohne Vorliegen eines Rechtshilfeersuchens zu übermitteln,
-- 1. wenn sich das Ersuchen auf eine strafbare Handlung bezieht, die in Österreich nach den §§ 33, 35, 37, 38 oder 38a FinStrG strafbar und gemäß § 53 FinStrG von den Finanzstrafbehörden zu ahnden wäre und
-- 2. gemäß § 58 Abs. 2 lit. a FinStrG die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses einem Spruchsenat als Organ der Finanzstrafbehörde obliegen würde.
+§ 5. (1) Die Finanzstrafbehörden sind berechtigt, auf Ersuchen einer zuständigen Strafverfolgungsbehörde eines anderen Mitgliedstaats der Europäischen Union vorhandene Informationen ohne Vorliegen eines Rechtshilfeersuchens zu übermitteln oder um diese zu ersuchen, wenn sich das Ersuchen auf vorsätzlich begangene Finanzvergehen, ausgenommen Finanzordnungswidrigkeiten, bezieht.
+(1a) Bezieht sich das Ersuchen auf Informationen, die der Staatsanwaltschaft berichtet wurden (§ 100 StPO), so ist diese um Genehmigung zu ersuchen.
 (2) In die Erledigung des Auskunftsersuchens hat die Finanzstrafbehörde eine Erklärung über die Zustimmung zur Verwendung der übermittelten Informationen und Ergebnisse einer Ermittlung als Beweismittel in einem Strafverfahren im ersuchenden Mitgliedstaat aufzunehmen. Informationen oder sonstige Ergebnisse aus einem inländischen Finanzstrafverfahren, die durch Ermittlungshandlungen und Beweisaufnahmen erlangt wurden, die einen Bescheid oder eine Anordnung des Vorsitzenden des Spruchsenates, dem gemäß § 58 Abs. 2 die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde, erfordern, dürfen nur aufgrund eines Rechtshilfeersuchens übermittelt werden, wenn sie als Beweismittel in einem Strafverfahren verwendet werden sollen.
 (3) Die Abs. 1 und 2 sind auch auf die Übermittlung von Informationen und Ergebnissen einer Ermittlung an zuständige Strafverfolgungsbehörden jener Staaten anzuwenden, welche die Bestimmungen des Schengen-Besitzstandes auf Grund eines Assoziierungsübereinkommens mit der Europäischen Union über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstandes anwenden.
 
@@ -108,6 +138,125 @@ Der Begriff „Geldstrafen oder Geldbuße“ umfasst weder Anordnungen über die
 
 **Befugnisse der Abgabenbehörde**
 § 8. Die Abgabenbehörde kann im Einvernehmen mit der Finanzstrafbehörde für Zwecke der Betrugsbekämpfung die zuständigen Strafverfolgungsbehörden anderer Mitgliedstaaten der Europäischen Union um die Übermittlung von Daten und Ergebnissen einer Ermittlung im Sinne des § 5 Abs. 1 ersuchen.
+
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40202812","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**3a. Abschnitt**
+**Europäische Ermittlungsanordnung**
+**1. Unterabschnitt**
+**Vollstreckung einer Europäischen Ermittlungsanordnung**
+**Empfangsbestätigung**
+§ 8a. (1) Der Empfang der Europäischen Ermittlungsanordnung ist unter Verwendung des Formblatts laut Anlage 4 dieses Bundesgesetzes binnen einer Woche nach Einlangen zu bestätigen.
+(2) Die Europäische Ermittlungsanordnung ist auf ihre Vollständigkeit zu prüfen. Die Anordnungsbehörde ist unter Setzung einer Frist um Berichtigung zu ersuchen, wenn infolge unvollständiger, widersprüchlicher oder sonst offensichtlich unrichtiger Angaben oder mangels Verwendung der vorgesehenen Sprache oder des Formblatts laut Anlage 3 dieses Bundesgesetzes über die Vollstreckung der Europäischen Ermittlungsanordnung nicht entschieden werden kann.
+(3) Wurde die Europäische Ermittlungsanordnung nicht von einer Justizbehörde im Sinne des § 2 Z 2d erlassen oder genehmigt, ist sie an den Anordnungsstaat zurückzustellen.
+
+## § 8b
+<!-- {"label":"§ 8b","id":"NOR40202813","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Entscheidung über die Vollstreckung**
+§ 8b. (1) Soweit in diesem Abschnitt nicht anderes bestimmt ist, entscheidet die Finanzstrafbehörde über die Vollstreckung einer Europäischen Ermittlungsanordnung binnen 30 Tagen. Ist die Einhaltung der Frist nicht möglich, unterrichtet sie den Anordnungsstaat unverzüglich über die Verzögerung und deren voraussichtlichen Dauer. Das Ergebnis der Entscheidung über die Vollstreckung, einschließlich allfälliger Ablehnungs- oder Hinderungsgründe, ist dem Anordnungsstaat unverzüglich zur Kenntnis zu bringen.
+(2) Die Vollstreckung einer Europäischen Ermittlungsanordnung ist unzulässig, wenn
+- 1. die Durchführung der Ermittlungsmaßnahme oder Beweisaufnahme gegen Bestimmungen über die Immunität verstoßen würde, wobei gegebenenfalls die notwendigen Anträge zu stellen sind und eine allfällige Aufhebung der Immunität abzuwarten ist;
+- 2. wesentliche nationale Sicherheitsinteressen gefährdet wären;
+- 3. die Ermittlungsmaßnahme in einem vergleichbaren innerstaatlichen Fall nicht zulässig wäre; wurde die Europäische Ermittlungsanordnung jedoch in einem Verfahren erlassen, das nach dem Recht des Anordnungsstaats von einer Justizbehörde geführt wird, ist nach § 8c Abs. 1 vorzugehen, wobei die in § 8c Abs. 2 genannten Ermittlungsmaßnahmen stets durchzuführen sind;
+- 4. sie das Recht, wegen derselben Straftat nicht zweimal strafrechtlich verfolgt oder bestraft zu werden, verletzen würde, es sei denn, dass der Europäischen Ermittlungsanordnung ein Antrag des Beschuldigten auf Durchführung bestimmter Ermittlungsmaßnahmen oder Aufnahme bestimmter Beweise im Verfahren vor der Anordnungsbehörde zu Grunde liegt;
+- 5. sich die Europäische Ermittlungsanordnung auf eine strafbare Handlung bezieht, die außerhalb des Hoheitsgebietes des Anordnungsstaats und ganz oder teilweise im Inland begangen worden sein soll, und diese Handlung im Inland keine Straftat darstellt;
+- 6. berechtigte Gründe für die Annahme bestehen, dass sie die in Art. 6 des Vertrags über die Europäische Union anerkannten Grundsätze oder die durch die Charta der Grundrechte der Europäischen Union gewährten Rechte verletzen würde;
+- 7. die Handlung, aufgrund deren die Europäische Ermittlungsanordnung erlassen wurde, nach dem innerstaatlichen Recht kein Finanzvergehen darstellt; es sei denn, die zugrunde liegende Handlung wird von der Anordnungsbehörde als Straftat im Sinne der Anlage 1 angegeben und die Straftat ist im Anordnungsstaat mit einer Freiheitsstrafe, deren Obergrenze mindestens drei Jahre beträgt, oder mit Freiheitsstrafe verbundenen vorbeugenden Maßnahmen in dieser Dauer bedroht; oder es betrifft eine Ermittlungsmaßnahme gemäß § 8c Abs. 2.
+(3) Die Vollstreckung darf nicht aus dem Grund abgelehnt werden, dass das innerstaatliche Recht nicht dieselbe Art von Abgaben oder abgabenrechtliche Bestimmungen derselben Art enthält wie das Recht des Anordnungsstaats.
+
+## § 8c
+<!-- {"label":"§ 8c","id":"NOR40202814","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Rückgriff auf eine andere Ermittlungsmaßnahme**
+§ 8c. (1) Ist die in der Europäischen Ermittlungsanordnung angegebene Ermittlungsmaßnahme in einem vergleichbaren innerstaatlichen Fall unzulässig und wird das Verfahren im anderen Mitgliedstaat jedoch von einer Justizbehörde geführt oder wären durch den Rückgriff auf eine andere Ermittlungsmaßnahme, mit der das gleiche Ergebnis erzielt werden kann, die Rechte des Betroffenen weniger beeinträchtigt, greift die Finanzstrafbehörde nach Möglichkeit auf eine andere Ermittlungsmaßnahme zurück. Steht keine andere solche Ermittlungsmaßnahme zur Verfügung, ist der Anordnungsbehörde unter Angabe der Gründe mitzuteilen, dass es nicht möglich ist, die Europäische Ermittlungsanordnung zu vollstrecken.
+(2) Unbeschadet § 8b Abs. 2 gilt Abs. 1 nicht für folgende Ermittlungsmaßnahmen, die stets durchzuführen sind:
+- 1. die Erlangung von vorhandenen Informationen, Ermittlungsergebnissen oder Beweismitteln;
+- 2. die Einvernahme von Auskunftspersonen, Zeugen, Sachverständigen oder Beschuldigten, soweit nicht ein nach innerstaatlichem Recht bestehendes Vernehmungsverbot dadurch umgangen oder ein Aussageverweigerungsrecht verletzt würde;
+- 3. die Identifizierung von Inhabern eines bestimmten Telefonanschlusses;
+- 4. die Identifizierung von Inhabern einer bestimmten IP-Adresse.
+
+## § 8d
+<!-- {"label":"§ 8d","id":"NOR40202815","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Vollstreckung**
+§ 8d. (1) Die Finanzstrafbehörde führt die in der Europäischen Ermittlungsanordnung angegebene Ermittlungsmaßnahme in derselben Weise durch, als wäre sie im Rahmen eines innerstaatlichen Finanzstrafverfahrens durchzuführen.
+(2) Die Ermittlungsmaßnahme ist so bald als möglich, jedenfalls binnen 90 Tagen nach Entscheidung über die Vollstreckung durchzuführen. Die Durchführung der Ermittlungsmaßnahme oder Übermittlung der Beweismittel ist so lange aufzuschieben, als der Zweck der Europäischen Ermittlungsanordnung oder laufender Ermittlungen andernfalls gefährdet wäre oder die Beweismittel in einem innerstaatlichen Verfahren benötigt werden.
+(3) Die in der Europäischen Ermittlungsanordnung angegebenen Form- oder Verfahrensvorschriften sowie Fristen sind einzuhalten, soweit diese nicht im Widerspruch zu den innerstaatlichen Rechtsgrundsätzen stehen. Können diese oder die Frist gemäß Abs. 2 nicht eingehalten werden oder erscheinen im Einzelfall weitere Maßnahmen erforderlich, ist die Anordnungsbehörde hiervon zu unterrichten.
+
+## § 8e
+<!-- {"label":"§ 8e","id":"NOR40202816","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Übermittlung der Beweismittel**
+§ 8e. (1) Die im Zuge der Vollstreckung der Europäischen Ermittlungsanordnung erlangten Beweismittel sind ohne unnötige Verzögerung an die zuständige Behörde des Anordnungsstaats zu übermitteln, wenn nicht angegeben wurde, dass sie im Inland verbleiben sollen. Gegebenenfalls können sie unmittelbar an die bei der Vollstreckung der Europäischen Ermittlungsanordnung mitwirkenden Organe ausländischer Behörden übergeben werden.
+(2) Die Übermittlung kann bis zur Entscheidung über ein gemäß § 8f eingebrachtes Rechtsmittel in Abwägung der Dringlichkeit des von der zuständigen Behörde des Anordnungsstaats geführten Verfahrens aufgeschoben werden. Die Übermittlung ist jedenfalls aufzuschieben, wenn dem Rechtsmittelwerber durch diese ein schwerer und unwiederbringlicher Schaden entstünde.
+(3) Im Fall der Vernehmung mittels technischer Einrichtung zur Wort- und Bildübertragung oder im Wege einer Telefonkonferenz ist der Vollstreckungsbehörde das gemäß § 8i Abs. 4 erstellte Protokoll zu übermitteln.
+(4) Gegebenenfalls ist die zuständige Behörde des Anordnungsstaats unter Setzung einer Frist aufzufordern, die Beweismittel nach deren Verwendung zurück zu übermitteln.
+
+## § 8f
+<!-- {"label":"§ 8f","id":"NOR40202817","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Rechtsmittel**
+§ 8f. (1) Die Anordnung der Ermittlungsmaßnahme kann nur im Anordnungsstaat gemäß dessen Recht angefochten werden; dies auch dann, wenn das innerstaatliche Recht eine gesonderte Anordnung vorsieht.
+(2) Auf Beschwerden gegen die Durchführung von Ermittlungsmaßnahmen sind die Bestimmungen des FinStrG anzuwenden.
+(3) Die Anordnungsbehörde ist über nach Abs. 2 eingebrachte Rechtsmittel unverzüglich zu informieren.
+
+## § 8g
+<!-- {"label":"§ 8g","id":"NOR40202818","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**2. Unterabschnitt**
+**Anordnung einer Europäischen Ermittlungsanordnung**
+**Erlassung und Genehmigung einer Europäischen Ermittlungsanordnung**
+§ 8g. (1) Die Finanzstrafbehörden sind für Zwecke des Finanzstrafverfahrens berechtigt, eine Europäische Ermittlungsanordnung zu erlassen, wenn dies erforderlich und verhältnismäßig ist und die Ermittlungsmaßnahme in einem vergleichbaren innerstaatlichen Fall zulässig wäre.
+(2) Für die Erlassung der Europäischen Ermittlungsanordnung oder die Ergänzung einer solchen ist das Formblatt laut Anlage 3 zu verwenden.
+(3) Sofern der Vollstreckungsstaat nicht die Erklärung abgegeben hat, eine Europäische Ermittlungsanordnung auch in deutscher Sprache zu akzeptieren, ist diese in eine der Amtssprachen des Vollstreckungsstaats oder in eine vom Vollstreckungsstaat angegebene andere Sprache zu übersetzen.
+(4) Der Vorsitzende des Spruchsenates, dem gemäß § 58 Abs. 2 FinStrG die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde, hat die Europäische Ermittlungsanordnung bei Vorliegen der in Abs. 1 genannten Voraussetzungen zu genehmigen, wobei mit dieser Genehmigung eine allfällig erforderliche Anordnung des Vorsitzenden des Spruchsenates als erteilt gilt. Die Erlassung einer Europäischen Ermittlungsanordnung durch das Bundesfinanzgericht bedarf keiner solchen Genehmigung.
+(5) Erforderlichenfalls ist der Europäischen Ermittlungsanordnung eine Rechtsbelehrung und eine Information für die Vollstreckungsbehörde anzuschließen, zu welchem Zeitpunkt die Rechtsbelehrung zu erteilen ist.
+
+## § 8h
+<!-- {"label":"§ 8h","id":"NOR40202819","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Rechtsmittel**
+§ 8h. (1) Die Anordnung einer Ermittlungsmaßnahme durch eine Finanzstrafbehörde kann mittels Beschwerde in gleicher Weise angefochten werden wie dies gegen die Ermittlungsmaßnahme im Inland zulässig wäre.
+(2) Die Vollstreckungsbehörde ist über nach Abs. 1 eingebrachte Rechtsmittel unverzüglich zu informieren.
+(3) Wird die Durchführung der angeordneten Ermittlungsmaßname im Vollstreckungsstaat angefochten, ist die Entscheidung darüber so zu berücksichtigen, als wäre sie im Inland ergangen.
+
+## § 8i
+<!-- {"label":"§ 8i","id":"NOR40202820","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**3. Unterabschnitt**
+**Bestimmte Ermittlungsmaßnahmen**
+**Vernehmung mittels technischer Einrichtung zur Wort- und Bildübertragung oder im Wege einer Telefonkonferenz**
+§ 8i. (1) Die Erlassung und Vollstreckung einer Europäischen Ermittlungsanordnung zum Zweck der Vernehmung von im Hoheitsgebiet des Vollstreckungsstaats aufhältigen Zeugen oder Sachverständigen mittels technischer Einrichtung zur Wort- und Bildübertragung oder im Wege einer Telefonkonferenz ist zulässig. Die Vernehmung von Beschuldigten im Wege einer Telefonkonferenz ist unzulässig, eine Vernehmung mittels technischer Einrichtung zur Wort- und Bildübertragung bedarf deren Zustimmung.
+(2) Zeugen, Sachverständige oder Beschuldigte sind vor der Vernehmung nach dem Recht des Anordnungsstaats und nach dem Recht des Vollstreckungsstaats zu belehren. Anlässlich der Vernehmung ist die Identität der zu vernehmenden Person festzustellen. Bei Bedarf ist ein Dolmetscher beizuziehen.
+(3) Die Vernehmung wird unter Leitung der zuständigen Behörde des Anordnungsstaats nach dessen Recht durchgeführt. Die Finanzstrafbehörde hat bei der Durchführung der Vernehmung auf die Einhaltung der wesentlichen innerstaatlichen Rechtsgrundsätze zu achten.
+(4) Die Vollstreckungsbehörde erstellt ein Protokoll, das Angaben zu Datum, Ort der Vernehmung, zur Identität der vernommenen Person, zur Identität und zur Funktion aller anderen im Vollstreckungsstaat an der Vernehmung teilnehmenden Personen, einer allfälligen Vereidigung und den technischen Rahmenbedingungen enthält.
+(5) Wird die Aussage trotz Aussagepflicht verweigert oder falsch ausgesagt, gelten die Rechtsvorschriften des Vollstreckungsstaats.
+
+## § 8j
+<!-- {"label":"§ 8j","id":"NOR40202821","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Informationen über Konten und Depots**
+§ 8j. (1) Eine Europäische Ermittlungsanordnung kann erlassen werden, um alle verfügbaren Informationen darüber zu erlangen, ob Personen oder Verbände, gegen die ein Strafverfahren geführt wird, ein oder mehrere Konten oder Depots gleich welcher Art bei einem im Hoheitsgebiet des Vollstreckungsstaats niedergelassenen Kreditinstitut unterhalten oder kontrollieren. Wird in der Europäischen Ermittlungsanordnung ausdrücklich darum ersucht, erstreckt sich diese Informationsverpflichtung auch auf Konten oder Depots, für die die genannten Personen oder Verbände vertretungsbefugt sind.
+(2) In der Europäischen Ermittlungsanordnung sind die Gründe auszuführen, weshalb die erbetenen Auskünfte wahrscheinlich von wesentlichem Wert sind und weshalb angenommen wird, dass Konten oder Depots bei Kreditinstituten des Vollstreckungsstaats betroffen sind. Darüber hinaus sind alle sonstigen verfügbaren Informationen zur Erlangung der Auskünfte mitzuteilen.
+(3) Im Fall eines eingehenden Ersuchens sind die Anordnung und alle mit ihr verbundenen Tatsachen und Vorgänge in jedem Fall gegenüber Kunden und Dritten geheim zu halten.
+
+## § 8k
+<!-- {"label":"§ 8k","id":"NOR40202822","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Informationen über Bank- und sonstige Finanzgeschäfte**
+§ 8k. (1) Eine Europäische Ermittlungsanordnung kann erlassen werden, um alle verfügbaren Angaben über bestimmte bei Kredit- oder Finanzinstituten geführte Konten, Depots und Finanzgeschäfte zu erlangen, die während eines bestimmten Zeitraums über ein oder mehrere in der Europäischen Ermittlungsanordnung angeführte Konten oder Depots getätigt wurden, einschließlich der Angaben über sämtliche Überweisungs- und Empfängerkonten. In der Europäischen Ermittlungsanordnung sind die Gründe anzuführen, weshalb die erbetenen Auskünfte als relevant erachtet werden.
+(2) Im Fall eines eingehenden Ersuchens hat das Kredit- oder Finanzinstitut die Anordnung und alle mit ihr verbundenen Tatsachen und Vorgänge gegenüber Kunden und Dritten geheim zu halten. Die Zustellung der Anordnung samt Auskunftsersuchen an den Beschuldigten und an die Verfügungsberechtigten hat zu unterbleiben, sofern in der Europäischen Ermittlungsanordnung nicht anderes angegeben ist.
+
+## § 8l
+<!-- {"label":"§ 8l","id":"NOR40202823","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Vorläufige Maßnahmen**
+§ 8l. (1) Eine Europäische Ermittlungsanordnung kann zur Durchführung von Maßnahmen erlassen werden, mit welchen die Vernichtung, Veränderung, Entfernung, Übertragung oder Veräußerung von Gegenständen, die als Beweismittel dienen können, vorläufig verhindert wird (Beschlagnahme).
+(2) Die Vollstreckungsbehörde entscheidet unverzüglich nach Eingang der Europäischen Ermittlungsanordnung über die Maßnahme und teilt diese Entscheidung der Anordnungsbehörde mit.
+(3) In der Europäischen Ermittlungsanordnung ist anzugeben, ob die Beweismittel an den Anordnungsstaat zu übermitteln sind oder im Vollstreckungsstaat verbleiben sollen. In letzterem Fall gibt die Anordnungsbehörde den Zeitpunkt der Aufhebung der Maßnahme oder den voraussichtlichen Zeitpunkt der Vorlage des Ersuchens um Übermittlung der Beweismittel an.
+(4) Im Fall eines eingehenden Ersuchens hat anstelle des Bescheides gemäß § 89 Abs. 1 FinStrG eine Mitteilung zu ergehen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40167182","since":"2014-12-30"} -->
@@ -245,12 +394,16 @@ Der Begriff „Geldstrafen oder Geldbuße“ umfasst weder Anordnungen über die
 (3) Erhält nach Übermittlung einer Entscheidung gemäß § 19 eine österreichische Behörde einen Geldbetrag, den der Bestrafte freiwillig auf Grund der Entscheidung gezahlt hat, so teilt sie dies der zuständigen Behörde im Vollstreckungsstaat unverzüglich mit. § 12 ist sinngemäß anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40167195","since":"2014-12-30"} -->
+<!-- {"label":"§ 22","id":"NOR40202807","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **5. Abschnitt**
 **Schlussbestimmungen**
 **Verhältnis zu anderen Übereinkünften und Vereinbarungen**
-§ 22. Hinsichtlich des 4. Abschnitts ist die Anwendung von bilateralen oder multilateralen Übereinkünften oder Vereinbarungen zwischen der Republik Österreich und anderen Mitgliedstaaten der Europäischen Union nicht ausgeschlossen, sofern sie die Möglichkeit bieten, über die Bestimmungen dieses Bundesgesetzes hinauszugehen und zu einer weiteren Vereinfachung oder Erleichterung der Verfahren zur Vollstreckung von Geldstrafen oder Geldbußen beizutragen.
+§ 22. (1) Hinsichtlich Verfahren auf Grundlage einer Rechtsvorschrift der Europäischen Union ist die Anwendung sonstiger völkerrechtlicher Vereinbarungen ausgeschlossen; es sei denn, diese würden zu einer Vereinfachung oder Erleichterung der zwischenstaatlichen Zusammenarbeit führen.
+(2) Die Bestimmungen des Abschnitts 3a ersetzen im Verhältnis zu den Mitgliedstaaten der Europäischen Union, die durch die Richtlinie 2014/41/EU gebunden sind, die entsprechenden Bestimmungen
+- 1. des Europäischen Übereinkommens über die Rechtshilfe in Strafsachen vom 20. April 1959, BGBl. Nr. 41/1969, sowie die zugehörigen beiden Zusatzprotokolle und die nach Artikel 26 jenes Übereinkommens geschlossenen zweiseitigen Vereinbarungen;
+- 2. des Übereinkommens zur Durchführung des Übereinkommens von Schengen, BGBl. III Nr. 90/1997; sowie
+- 3. des Übereinkommens über die Rechtshilfe in Strafsachen zwischen den Mitgliedstaaten der Europäischen Union, BGBl. III Nr. 65/2005, und das zugehörige Protokoll.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40167196","since":"2014-12-30"} -->
@@ -265,11 +418,11 @@ Der Begriff „Geldstrafen oder Geldbuße“ umfasst weder Anordnungen über die
 § 24. Mit Inkrafttreten dieses Bundesgesetzes wird das EU-Finanzstrafvollstreckungsgesetz (EU-FinStrVG), BGBl. I Nr. 19/2009, aufgehoben.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40167198","since":"2014-12-30"} -->
+<!-- {"label":"§ 25","id":"NOR40202808","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **Vollziehung**
 § 25. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich des 4. Abschnitts der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz;
+- 1. hinsichtlich der Abschnitte 3a und 4 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz;
 - 2. der Bundesminister für Finanzen.
 
 ## Anl. 1
@@ -322,3 +475,18 @@ Der Begriff „Geldstrafen oder Geldbuße“ umfasst weder Anordnungen über die
 
 **Anlage 2**
 (Anm.: Anlage 2 als PDF dokumentiert)
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40202824","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Anlage 3**
+Formblatt nach Artikel 5 der Richtlinie 2014/41/EU des Europäischen Parlaments und des Rates vom 3. April 2014 über die Europäische Ermittlungsanordnung in Strafsachen (Europäische Ermittlungsanordnung)
+(Siehe Dokument Anlage 3)
+(Anm.: Anlage 3 als PDF dokumentiert)
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40202825","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Anlage 4**
+Formblatt nach Artikel 16 Absatz 1 der Richtlinie 2014/41/EU des Europäischen Parlaments und des Rates vom 3. April 2014 über die Europäische Ermittlungsanordnung in Strafsachen (Empfangsbestätigung für die Europäische Ermittlungsanordnung)
+(Anm.: Anlage 4 als PDF dokumentiert)
