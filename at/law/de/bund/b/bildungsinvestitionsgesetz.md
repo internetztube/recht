@@ -120,12 +120,12 @@ den Schulerhaltern bereitgestellt.
 § 8. Die Behörde hat sämtliche Anträge auf Gewährung von Zweckzuschüssen bzw. von Förderungen gemäß den §§ 2 bis 4 einer Prüfung dahingehend zu unterziehen, ob die Erfordernisse für die Zuerkennung des jeweils beantragten Zweckzuschusses bzw. der jeweils beantragten Förderung im Sinne der Zielsetzungen und entsprechend den Bedingungen gemäß § 5 sowie unter Beachtung der Zweckzuschuss- und Förderrichtlinien gemäß § 6 vorliegen. In weiterer Folge hat die Behörde die Anträge um allfällige Personalaufwendungen des Landes im Freizeitbereich zu ergänzen und sodann alle geprüften Anträge hinsichtlich des fixen Anteils an die zuständige Bundesministerin oder den zuständigen Bundesminister und hinsichtlich des flexiblen Anteils an die zuständige Landesregierung weiterzuleiten. Den geprüften Anträgen ist jeweils eine Empfehlung betreffend die Vergabe des jeweiligen Zweckzuschusses bzw. der jeweiligen Förderung unter Berücksichtigung der gemäß § 2 jeweils zur Verfügung stehenden Mittel anzuschließen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40190317","since":"2017-09-01"} -->
+<!-- {"label":"§ 9","id":"NOR40202073","since":"2018-05-16","amended_by":"BGBl. I Nr. 26/2018"} -->
 
 **Genehmigung und Zuweisung der Zweckzuschüsse und Förderungen**
 § 9. (1) Die Genehmigung der beantragten Zweckzuschüsse hinsichtlich des fixen Anteils sowie deren Zuweisung an die Schulerhalter und, im Fall der Tragung von Personalaufwendungen im Freizeitbereich durch das Land, an das Land erfolgen bei Vorliegen der Voraussetzungen gemäß den §§ 5 bis 7 nach Maßgabe der gemäß § 2 Abs. 4 Z 1 zur Verfügung stehenden Mittel durch die zuständige Bundesministerin oder den zuständigen Bundesminister.
 (2) Die Genehmigung der beantragten Zweckzuschüsse hinsichtlich des flexiblen Anteils sowie deren Zuweisung an die Schulerhalter und, im Fall der Tragung von Personalaufwendungen im Freizeitbereich durch das Land, an das Land erfolgen bei Vorliegen der Voraussetzungen gemäß den §§ 5 bis 7 nach Maßgabe der gemäß § 2 Abs. 4 Z 2 zur Verfügung stehenden Mittel durch die zuständige Landesregierung. Diese hat der zuständigen Bundesministerin oder dem zuständigen Bundesminister jährlich einen Nachweis des zweckentsprechenden Einsatzes der Mittel für die in § 2 Abs. 4 Z 1 oder 2 genannten Fälle zu erbringen.
-(3) Die Auszahlung erfolgt jährlich im Dezember durch das Bundesministerium für Bildung an die Schulerhalter bzw. an das Land.
+(3) Die Auszahlung erfolgt jährlich im Dezember durch das Bundesministerium für Bildung, Wissenschaft und Forschung an die Schulerhalter bzw. an das Land.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40190318","since":"2017-09-01"} -->
@@ -143,16 +143,20 @@ den Schulerhaltern bereitgestellt.
 § 11. Der Bund kann zum Zweck der Förderabwicklung eine Zweckzuschuss- und Förderdatenbank einrichten. Die Schulerhalter, die einen Zweckzuschuss oder eine Förderung nach diesem Bundesgesetz beantragen oder in Anspruch nehmen, haben die für die Anträge und das Qualitätscontrolling erforderlichen, nicht personenbezogenen Daten elektronisch zu übermitteln.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40190320","since":"2017-09-01"} -->
+<!-- {"label":"§ 12","id":"NOR40202074","since":"2018-05-16","amended_by":"BGBl. I Nr. 26/2018"} -->
 
 **5. Abschnitt**
 **Schlussbestimmungen**
 **Vollziehung**
-§ 12. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Bildung, im Hinblick auf die §§ 2 bis 4 im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen, betraut.
+§ 12. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung, im Hinblick auf die §§ 2 bis 4 im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen, betraut.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40197241","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 13","id":"NOR40202075","since":"2018-05-16","amended_by":"BGBl. I Nr. 26/2018"} -->
 
 **Inkrafttreten**
 § 13. (1) Dieses Bundesgesetz tritt mit 1. September 2017 in Kraft.
 (2) § 4a samt Überschrift in der Fassung des Bildungsreformgesetzes 2017, BGBl. I Nr. 138/2017, tritt mit 1. Jänner 2019 in Kraft.
+(3) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2018 treten wie folgt in Kraft:
+- 1. § 2 Abs. 1 (in der Fassung der Z 2), 2, 2a, 3 und 6 sowie § 3 Abs. 1 treten rückwirkend mit 1. September 2017 in Kraft;
+- 2. § 9 Abs. 3 und § 12 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 3. § 1, § 2 Abs. 1 (in der Fassung der Z 1) und 4 Z 2 lit. e sowie § 7 treten mit 1. September 2018 in Kraft.
