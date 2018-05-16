@@ -185,7 +185,7 @@ dürfen, bei sonstiger Rechtsunwirksamkeit, nur abgeschlossen werden, wenn der A
 (6) Der positive Saldo aus Mehrtilgungen von Fremdfinanzierungen für Bau- und Baunebenkosten gemäß § 13 Abs. 2 und Mindertilgungen von solchen Fremdfinanzierungen ist – soweit im Jahresüberschuss gedeckt – einer gesetzlichen Rücklage (zweckgebundene Rücklage für Kostendeckung) in den Gewinnrücklagen zuzuführen oder diese gesetzliche Rücklage in Höhe eines negativen Saldos aufzulösen. Diese gesetzliche Rücklage darf nicht zu einer Kapitalberichtigung herangezogen werden. Stand und Entwicklung dieser gesetzlichen Rücklage sind im Sinne des § 222 Abs. 2 UGB im Anhang darzustellen und zu erläutern.
 
 ## Art. 1 § 10a
-<!-- {"label":"Art. 1 § 10a","id":"NOR40177534","since":"2016-01-01","amended_by":"BGBl. I Nr. 157/2015"} -->
+<!-- {"label":"Art. 1 § 10a","id":"NOR40202067","since":"2018-05-16","amended_by":"BGBl. I Nr. 26/2018"} -->
 
 **Erwerb von Anteilen**
 § 10a. (1) Bei sonstiger Rechtsunwirksamkeit bedürfen der Zustimmung der Landesregierung Vereinbarungen über:
@@ -193,7 +193,8 @@ dürfen, bei sonstiger Rechtsunwirksamkeit, nur abgeschlossen werden, wenn der A
 - b) die Fusion einer Bauvereinigung, unabhängig von deren Rechtsform, mit einer anderen Bauvereinigung,
 - c) die Einbringung auch nur eines Teiles des Vermögens einer Bauvereinigung in eine andere Bauvereinigung,
 - d) die Veräußerung von Bauten und Anlagen an Personen, die nicht gemeinnützige Bauvereinigungen sind.
-(2) Die Zustimmung nach Abs. 1 ist jedenfalls zu versagen, wenn
+(1a) Bei sonstiger Rechtsunwirksamkeit bedürfen der Zustimmung der Landesregierung Vereinbarungen über den Erwerb von Anteilen an Unternehmungen, deren überwiegender Geschäftszweck der mittelbare oder unmittelbare Erwerb sowie das mittelbare oder unmittelbare Halten und Verwalten von Anteilen an Bauvereinigungen ist.
+(2) Die Zustimmung nach Abs. 1 und Abs. 1a ist jedenfalls zu untersagen:
 - a) der Kaufpreis oder – bei Einbringung als Sacheinlage – die Bewertung die eingezahlten Einlagen übersteigt,
 - b) durch die Einbringung auch nur eines Teiles des Vermögens einer Bauvereinigung die Voraussetzungen für die Anerkennung als gemeinnützige Bauvereinigung (§ 34 Abs. 1) nicht mehr gegeben wären oder sich aus der Einbringung Voraussetzungen für die Entziehung der Anerkennung (§ 35 Abs. 2) ergäben,
 - c) der Veräußerungspreis für Bauten und Anlagen gemäß Abs. 1 lit. d nach Maßgabe des § 23 nicht angemessen ist.
@@ -924,7 +925,7 @@ Das Körperschaftsteuergesetz 1988, zuletzt geändert durch BGBl. Nr. 699/1991, 
   - b) Eigenkapital im Sinne des § 7 Abs. 6 des Wohnungsgemeinnützigkeitsgesetzes, das zu Beginn des ersten Wirtschaftsjahres, das nach dem 31. Dezember 1992 endet, vorhanden ist, gilt am Schluß des unmittelbar vorangegangenen Wirtschaftsjahres als gebildet.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40177554","since":"2015-12-29","amended_by":"BGBl. I Nr. 157/2015"} -->
+<!-- {"label":"Art. 4","id":"NOR40202068","since":"2018-05-16","amended_by":"BGBl. I Nr. 26/2018"} -->
 
 **ARTIKEL IV**
 **Inkrafttreten und Vollziehung**
@@ -957,6 +958,7 @@ Das Körperschaftsteuergesetz 1988, zuletzt geändert durch BGBl. Nr. 699/1991, 
 (1p) § 14a Abs. 2 Z 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2014 tritt mit 1. Jänner 2015 in Kraft. Die Bestimmung ist in dieser Fassung auch in gerichtlichen Verfahren anzuwenden, die am 1. Jänner 2015 bereits anhängig geworden, aber noch nicht rechtskräftig entschieden worden sind. Im Übrigen ist sie in dieser Fassung ab ihrem Inkrafttreten auch auf Mietverträge anzuwenden, die vor dem 1. Jänner 2015 geschlossen wurden.
 (1q) § 1 Abs. 3, § 3, § 6 Abs. 2, § 7 Abs. 1, Abs. 3 Z 6 und Z 10, Abs. 3a, 4 bis 4d, Abs. 5 und 6, § 9 Abs. 1 und 3, § 9a Abs. 2 bis 3 sowie Abs. 5 und 6, § 9b, § 10 Abs. 1, 5 und 6, § 10a Abs. 1 und 2, § 10b, § 13 Abs. 4a und 4b, § 14 Abs. 1, 2 bis 3a, 5 und 8, § 14a, § 14b, § 14c Abs. 1 und 1a, § 14d Abs. 1a, 3 bis 5, § 15g, § 17 Abs. 1 und 3, § 17b, 17c, § 18 Abs. 3, § 19 Abs. 1, § 19d Abs. 1 Z 2, § 20 Abs. 1 Z 1 und Abs. 4, § 22 Abs. 1 Z 12, 12a, 13a und 14, § 23 Abs. 2, 4, 4c und 4e, § 24, § 28 Abs. 3, § 33 Abs. 2, § 36 Abs. 1 bis 3, § 39 Abs. 20 und Abs. 32 bis 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2015 treten mit 1. Jänner 2016 in Kraft, § 14c Abs. 1a jedoch mit der Maßgabe, dass die Neuregelung im Hinblick auf Maßnahmen iSd § 14a Abs. 2 Z 2b nur auf Mietverträge anzuwenden ist, die nach dem 31. Dezember 2015 geschlossen worden sind, § 13 Abs. 4a und 4b jedoch mit der Maßgabe, dass die Neuregelungen nur auf Mietverträge anzuwenden sind, die nach dem 31. Dezember 2015 geschlossen worden sind; § 13 Abs. 6, § 14 Abs. 7a, § 14d Abs. 2 und § 39 Abs. 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2015 treten mit 1. Juli 2016 – ungeachtet bisheriger vertraglicher Vereinbarungen – in Kraft.
 (1r) Auf Verfahren gemäß § 22 Abs. 1 Z 1,3,4,6,6c,7,8,10 und 11a, die am 31. Dezember 2015 anhängig sind, sind die bis dahin geltenden Vorschriften weiter anzuwenden. Auf Verfahren gemäß § 22 Abs. 1 Z 11, die am 30. Juni 2016 anhängig sind, sind nach Maßgabe des § 39 Abs. 32 bis 34 die bis dahin geltenden Vorschriften weiter anzuwenden.
+(1s) § 10a tritt mit xx. xx. xxxx in Kraft, wobei sich der zeitliche Anwendungsbereich gemäß § 8 ABGB bestimmt.
 (2) Mit der Vollziehung sind betraut:
 - 1. der Bundesminister für Justiz hinsichtlich des § 9a Abs. 1, des § 10a, soweit er die Rechtsunwirksamkeit von Vereinbarungen betrifft, des § 13 Abs. 4, 5 und 6, des § 14 Abs. 1 bis 6, der §§ 14a, 14b, 14c und 14d, des § 15 Abs. 1, der §§ 15a und 15b, des § 15c Abs. 2 und 3, der §§ 16 bis 22, des § 37 Abs. 1 und 2, des § 39 Abs. 4, 8 bis 13, 16, 18 Z 1 bis 4 und 10 sowie Abs. 19;
 - 2. der Bundesminister für Finanzen hinsichtlich des § 36a;
