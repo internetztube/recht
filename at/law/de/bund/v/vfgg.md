@@ -1054,7 +1054,7 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 - 2. zwischen einem Landesvolksanwalt und der Landesregierung oder einem Mitglied der Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Landesvolksanwalts regeln (Art. 148i Abs. 2 B-VG).
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40189356","since":"2017-02-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 94","id":"NOR40201334","since":"2018-05-16","amended_by":"BGBl. I Nr. 22/2018"} -->
 
 **3. Teil**
 **Schlussbestimmungen**
@@ -1104,6 +1104,7 @@ Art. 1 Z 1, Z 1e und Z 4a dieses Bundesgesetzes entfallen, § 7 Abs. 2, § 17 Ab
 - 1. § 94 Abs. 29 Z 1 mit 17. Dezember 2014;
 - 2. § 17 Abs. 3 Z 1, § 18, § 19 Abs. 3 Z 4, § 20, § 22, die Überschrift zu Abschnitt E des 2. Hauptstückes, § 83 Abs. 3 und § 94 Abs. 26 Z 1 mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes;
 - 3. § 3a, § 71a Abs. 5 und § 82 Abs. 2, 3a, 3b und 5 letzter Satz mit 1. Jänner 2017.
+(33) § 14a Abs. 6, der Abschnitt M samt Überschrift und die Abschnittsbezeichnung des Abschnitts N in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2018 treten mit 25. Mai 2018 in Kraft.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40139463","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
