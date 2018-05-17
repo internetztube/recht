@@ -46,7 +46,7 @@ zuerkannt werden.
 - 2. gleichgestellte Ausländer und Staatenlose (§ 4).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40181974","since":"2016-09-01","amended_by":"BGBl. I Nr. 54/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40202017","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Österreichische Staatsbürger**
 § 3. (1) Folgende österreichische Staatsbürger können Förderungen erhalten:
@@ -56,12 +56,12 @@ zuerkannt werden.
 - 4. ordentliche Studierende an österreichischen Fachhochschul-Studiengängen,
 - 5. ordentliche Studierende an österreichischen öffentlichen Pädagogischen Hochschulen,
 - 6. ordentliche Studierende an österreichischen anerkannten privaten Pädagogischen Hochschulen,
-- 7. ordentliche Studierende an mit dem Öffentlichkeitsrecht ausgestatteten Konservatorien, wenn sie die durch Verordnung der Bundesministerin oder des Bundesministers für Wissenschaft, Forschung und Wirtschaft bezeichneten Hauptstudiengänge besuchen (§ 5 Abs. 2),
+- 7. ordentliche Studierende an mit dem Öffentlichkeitsrecht ausgestatteten Konservatorien, wenn sie die durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung bezeichneten Hauptstudiengänge besuchen (§ 5 Abs. 2),
 - 8. Studierende an medizinisch-technischen Akademien und an Hebammenakademien.
 (2) Den im Abs. 1 genannten österreichischen Bildungseinrichtungen sind gleichgestellt:
 - 1. in Österreich gelegene Bildungseinrichtungen, die nach den Bestimmungen des Privatuniversitätengesetzes (PUG), BGBl. I Nr. 74/2011, als Privatuniversitäten akkreditiert sind,
 - 2. in Südtirol gelegene öffentliche Fachhochschulen und Universitäten.
-(3) Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat durch Verordnung zu bestimmen, für welche Studiengänge an Privatuniversitäten und an Fachhochschulen und Universitäten in Südtirol Förderungen nach diesem Bundesgesetz gewährt werden können. Voraussetzung hiefür ist jedenfalls, dass diese Studiengänge zu einem akademischen Grad führen, welcher nach internationalem Standard für mindestens dreijährige Vollzeitstudien verliehen wird. Die Verordnung hat insbesondere die Anspruchsdauer auf Studienbeihilfe unter Berücksichtigung der vorgesehenen Studiendauer, den Nachweis des günstigen Studienerfolges unter Berücksichtigung der Lehrveranstaltungen und Prüfungen aus Pflicht- und Wahlfächern und die Voraussetzungen für das Erlöschen des Anspruches festzulegen.
+(3) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat durch Verordnung zu bestimmen, für welche Studiengänge an Privatuniversitäten und an Fachhochschulen und Universitäten in Südtirol Förderungen nach diesem Bundesgesetz gewährt werden können. Voraussetzung hiefür ist jedenfalls, dass diese Studiengänge zu einem akademischen Grad führen, welcher nach internationalem Standard für mindestens dreijährige Vollzeitstudien verliehen wird. Die Verordnung hat insbesondere die Anspruchsdauer auf Studienbeihilfe unter Berücksichtigung der vorgesehenen Studiendauer, den Nachweis des günstigen Studienerfolges unter Berücksichtigung der Lehrveranstaltungen und Prüfungen aus Pflicht- und Wahlfächern und die Voraussetzungen für das Erlöschen des Anspruches festzulegen.
 (4) Studierende an privaten Studiengängen im Sinne des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, sind im Hinblick auf Förderungsmaßnahmen nach diesem Bundesgesetz Studierenden an Pädagogischen Hochschulen gleichgestellt.
 (5) Voraussetzung für den Anspruch auf Studienbeihilfe für die in Abs. 1 genannten Studierenden ist die Inskription, soweit eine solche in den Studien- und Ausbildungsvorschriften vorgesehen ist. Semester, für die eine Inskription oder grundsätzlich im vollen Umfang die Zulassung zum Studien- und Prüfungsbetrieb besteht, sind für die Anspruchsdauer (§ 18) des Studiums zu berücksichtigen.
 
@@ -80,12 +80,12 @@ zuerkannt werden.
 (3) Flüchtlinge im Sinne des Artikels 1 des Abkommens über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, sind österreichischen Staatsbürgern gleichgestellt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40162461","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40202018","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Sonstige Gleichstellungen**
-§ 5. (1) Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat durch Verordnung zu bestimmen, inwieweit Personen, die sich auf die Studienberechtigungsprüfung vorbereiten, unter Berücksichtigung von Art und Dauer des Studiums ordentlichen Hörern im Hinblick auf den Anspruch auf Studienbeihilfe gleichzustellen sind Die Verordnung hat die Anspruchsdauer, den Nachweis des günstigen Studienerfolges und die Voraussetzungen für das Erlöschen des Anspruchs festzulegen.
-(2) Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat durch Verordnung zu bestimmen, inwieweit Personen, die sich auf die Prüfungen zwecks Zulassung zu einem Fachhochschul-Studiengang vorbereiten, unter Berücksichtigung von Art und Dauer des Studiums mit Studierenden von Fachhochschul-Studiengängen gleichzusetzen sind. Die Verordnung hat die Anspruchsdauer, den Nachweis des günstigen Studienerfolges und die Voraussetzungen für das Erlöschen des Anspruchs festzulegen.
-(3) Die Bundesministerin oder der Bundesminister für Bildung und Frauen hat mit Verordnung jene Hauptstudiengänge an Konservatorien zu bestimmen, deren ordentliche Studierende Rechtsansprüche auf Grund dieses Bundesgesetzes haben. Diese Studiengänge müssen
+§ 5. (1) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat durch Verordnung zu bestimmen, inwieweit Personen, die sich auf die Studienberechtigungsprüfung vorbereiten, unter Berücksichtigung von Art und Dauer des Studiums ordentlichen Hörern im Hinblick auf den Anspruch auf Studienbeihilfe gleichzustellen sind Die Verordnung hat die Anspruchsdauer, den Nachweis des günstigen Studienerfolges und die Voraussetzungen für das Erlöschen des Anspruchs festzulegen.
+(2) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat durch Verordnung zu bestimmen, inwieweit Personen, die sich auf die Prüfungen zwecks Zulassung zu einem Fachhochschul-Studiengang vorbereiten, unter Berücksichtigung von Art und Dauer des Studiums mit Studierenden von Fachhochschul-Studiengängen gleichzusetzen sind. Die Verordnung hat die Anspruchsdauer, den Nachweis des günstigen Studienerfolges und die Voraussetzungen für das Erlöschen des Anspruchs festzulegen.
+(3) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat mit Verordnung jene Hauptstudiengänge an Konservatorien zu bestimmen, deren ordentliche Studierende Rechtsansprüche auf Grund dieses Bundesgesetzes haben. Diese Studiengänge müssen
 - 1. in praktisch-künstlerischen Fertigkeiten bis zur höchsten Stufe führen und eine entsprechende theoretische Ausbildung bieten oder zu einer Lehrbefähigung führen,
 - 2. mindestens acht Semester dauern und
 - 3. in den Pflichtgegenständen ein durchschnittliches Ausmaß von mindestens zehn Wochenstunden je Semester aufweisen.
@@ -245,7 +245,7 @@ des Studierenden, seiner Eltern und seines Ehegatten oder eingetragenen Partners
 (6) Die Regelungen hinsichtlich der Studienabschnitte gelten nur für Diplomstudien.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40181980","since":"2016-09-01","amended_by":"BGBl. I Nr. 54/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40202019","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Verlängerung der Anspruchsdauer aus wichtigen Gründen**
 § 19. (1) Die Anspruchsdauer ist zu verlängern, wenn der Studierende nachweist, daß die Studienzeitüberschreitung durch einen wichtigen Grund verursacht wurde.
@@ -258,7 +258,7 @@ des Studierenden, seiner Eltern und seines Ehegatten oder eingetragenen Partners
 - 2. bei der Pflege und Erziehung eines Kindes vor Vollendung des sechsten Lebensjahres, zu der Studierende während ihres Studiums gesetzlich verpflichtet sind, um insgesamt höchstens zwei Semester je Kind,
 - 3. bei Studierenden, deren Grad der Behinderung nach bundesgesetzlichen Vorschriften mit mindestens 50% festgestellt ist, um zwei Semester,
 - 4. bei Ableistung des Präsenz-, Ausbildungs- oder Zivildienstes oder bei Leistung einer Tätigkeit im Rahmen einer Maßnahme gemäß § 1 Abs. 2 Z 2 des Freiwilligengesetzes, BGBl I Nr. 17/2012, während der Anspruchsdauer um ein Semester für jeweils sechs Monate der Ableistung.
-(4) Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann für Studierende im Sinne des Abs. 3 Z 3 durch Verordnung die Anspruchsdauer unter Berücksichtigung von spezifisch den Studienfortgang betreffenden Behinderungen um bis zu 50% der vorgesehenen Studienzeit verlängern.
+(4) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung kann für Studierende im Sinne des Abs. 3 Z 3 durch Verordnung die Anspruchsdauer unter Berücksichtigung von spezifisch den Studienfortgang betreffenden Behinderungen um bis zu 50% der vorgesehenen Studienzeit verlängern.
 (5) Das Vorliegen eines wichtigen Grundes bewirkt nur die Verlängerung der Anspruchsdauer, ohne von der Verpflichtung zum Nachweis eines günstigen Studienerfolges im Sinne der §§ 20 bis 25 zu entheben.
 (6) Auf Antrag der Studierenden ist
 - 1. bei Studien im Ausland, überdurchschnittlich umfangreichen und zeitaufwendigen wissenschaftlichen Arbeiten oder ähnlichen außergewöhnlichen Studienbelastungen die Anspruchsdauer um ein weiteres Semester zu verlängern oder
@@ -321,7 +321,7 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 (2) Ein günstiger Studienerfolg liegt auch nicht vor, wenn ein Studierender ein Ausbildungsjahr wiederholt oder wegen Nichterreichung des Ausbildungszieles gemäß § 31 Abs. 1 HebG vom weiteren Besuch der Einrichtung ausgeschlossen wurde.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40193590","since":"2017-09-01","amended_by":"BGBl. I Nr. 77/2017"} -->
+<!-- {"label":"§ 26","id":"NOR40202020","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **5. Abschnitt**
 **Höchststudienbeihilfen**
@@ -336,7 +336,7 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 (3) Als auswärtig gelten Studierende, wenn
 - 1. der Wohnsitz der Eltern bzw. des Elternteils, mit dem der Studierende zuletzt in gemeinsamen Haushalt gelebt hat, so weit vom Studienort entfernt ist, dass die tägliche Hin- und Rückfahrt zeitlich nicht zumutbar ist, und
 - 2. sie aus Studiengründen einen Wohnsitz in einer Entfernung zum Studienort haben, von dem aus die tägliche Hin- und Rückfahrt zumutbar ist.
-(4) Eine Wegzeit von mehr als je einer Stunde zum und vom Studienort unter Benützung der günstigsten öffentlichen Verkehrsmittel ist keinesfalls mehr zumutbar. Bei der Berechnung der Wegzeit ist auch der Weg zwischen dem Wohnsitz der Eltern und dem zu benutzenden öffentlichen Verkehrsmittel zu berücksichtigen. Die Ermittlung der Wegzeit erfolgt automationsunterstützt durch die Studienbeihilfenbehörde nach Maßgabe einer von der Bundesministerin oder vom Bundesminister für Wissenschaft, Forschung und Wirtschaft zu erlassenden Verordnung, in welcher nähere Bestimmungen zu den Kriterien und der Verfahrensweise für die Feststellung der Entfernung und der Zumutbarkeit der täglichen Hin- und Rückfahrt zu treffen sind.
+(4) Eine Wegzeit von mehr als je einer Stunde zum und vom Studienort unter Benützung der günstigsten öffentlichen Verkehrsmittel ist keinesfalls mehr zumutbar. Bei der Berechnung der Wegzeit ist auch der Weg zwischen dem Wohnsitz der Eltern und dem zu benutzenden öffentlichen Verkehrsmittel zu berücksichtigen. Die Ermittlung der Wegzeit erfolgt automationsunterstützt durch die Studienbeihilfenbehörde nach Maßgabe einer von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zu erlassenden Verordnung, in welcher nähere Bestimmungen zu den Kriterien und der Verfahrensweise für die Feststellung der Entfernung und der Zumutbarkeit der täglichen Hin- und Rückfahrt zu treffen sind.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40193591","since":"2017-09-01","amended_by":"BGBl. I Nr. 77/2017"} -->
@@ -347,16 +347,16 @@ wenn das überwiegende Ausmaß der Studienzeitüberschreitung auf die genannten 
 (3) Zeiten des Präsenz-, Ausbildungs- oder Zivildienstes sowie Zeiten, in denen eine Tätigkeit im Rahmen einer Maßnahme gemäß § 1 Abs. 2 Z 2 des Freiwilligengesetzes, BGBl I Nr. 17/2012, ausgeübt wird, sind für die Dauer des Selbsterhaltes jedenfalls zu berücksichtigen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40162468","since":"2014-09-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 28","id":"NOR40202021","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
-**Höchststudienbehilfe für Studierende mit Kindern**
+**Höchststudienbeihilfe für Studierende mit Kindern**
 § 28. Die Höchststudienbeihilfe für Studierende, die zur Pflege und Erziehung mindestens eines Kindes gesetzlich verpflichtet sind, erhöht sich um monatlich 100 Euro für jedes Kind.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40162469","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 29","id":"NOR40202022","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Höchststudienbeihilfe für behinderte Studierende**
-§ 29. Die Höchststudienbeihilfe für behinderte Studierende im Sinne des § 19 Abs. 3 Z 3 erhöht sich um einen Betrag, der durch Verordnung der Bundesministerin oder des Bundesministers für Wissenschaft, Forschung und Wirtschaft festzulegen ist. Dabei ist vom erforderlichen Ausgleich der Beeinträchtigung des Studiums nach Art und Ausmaß der jeweiligen Behinderung auszugehen.
+§ 29. Die Höchststudienbeihilfe für behinderte Studierende im Sinne des § 19 Abs. 3 Z 3 erhöht sich um einen Betrag, der durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung festzulegen ist. Dabei ist vom erforderlichen Ausgleich der Beeinträchtigung des Studiums nach Art und Ausmaß der jeweiligen Behinderung auszugehen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40193592","since":"2017-09-01","amended_by":"BGBl. I Nr. 77/2017"} -->
@@ -414,24 +414,24 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 (5) Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 nicht überschreiten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40162473","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 33","id":"NOR40202023","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **7. Abschnitt**
 **Studienbeihilfenbehörde**
 **Einrichtung**
 § 33. (1) Die Studienbeihilfenbehörde hat ihren Sitz in Wien.
-(2) Die Studienbeihilfenbehörde untersteht in allen ihre Organisation betreffenden Angelegenheiten unmittelbar der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft. Sie ist anweisende Stelle. Ihre Buchhaltungsaufgaben sind von der für das Bundesministerium für Wissenschaft, Forschung und Wirtschaft zuständigen Buchhaltung wahrzunehmen. Die Befugnisse der übrigen mit der Vollziehung der Studienförderungsangelegenheiten betrauten Bundesminister werden dadurch nicht berührt.
-(3) Der Leiter der Studienbeihilfenbehörde hat der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft jährlich über die Tätigkeit im zuletzt abgelaufenen Kalenderjahr zu berichten. Der Bericht hat auch Informationen über die in der Studienbeihilfenbehörde angefallenen Kosten, gegliedert nach Kostenarten, Kostenstellen und Kostenträger zu enthalten und die zur kostengünstigen Erreichung der Förderungsziele getroffenen Maßnahmen und deren Auswirkung auf die Gestaltung und Zuerkennung von Leistungen nach diesem Bundesgesetz darzustellen.
+(2) Die Studienbeihilfenbehörde untersteht in allen ihre Organisation betreffenden Angelegenheiten unmittelbar der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung. Sie ist anweisende Stelle. Ihre Buchhaltungsaufgaben sind von der für das Bundesministerium für Bildung, Wissenschaft und Forschung zuständigen Buchhaltung wahrzunehmen. Die Befugnisse der übrigen mit der Vollziehung der Studienförderungsangelegenheiten betrauten Bundesministerinnen und Bundesminister werden dadurch nicht berührt.
+(3) Der Leiter der Studienbeihilfenbehörde hat der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung jährlich über die Tätigkeit im zuletzt abgelaufenen Kalenderjahr zu berichten. Der Bericht hat auch Informationen über die in der Studienbeihilfenbehörde angefallenen Kosten, gegliedert nach Kostenarten, Kostenstellen und Kostenträger zu enthalten und die zur kostengünstigen Erreichung der Förderungsziele getroffenen Maßnahmen und deren Auswirkung auf die Gestaltung und Zuerkennung von Leistungen nach diesem Bundesgesetz darzustellen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40010150","since":"2001-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 34","id":"NOR40202024","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Stipendienstellen**
 § 34. (1) Stipendienstellen der Studienbeihilfenbehörde bestehen in Wien, Graz, Innsbruck, Linz, Salzburg und Klagenfurt.
-(2) Bei entsprechendem Bedarf kann der Bundesminister für Bildung, Wissenschaft und Kultur aus Gründen der Verwaltungsvereinfachung durch Verordnung auch weitere Stipendienstellen unter gleichzeitiger Festlegung ihres Zuständigkeitsbereiches errichten.
+(2) Bei entsprechendem Bedarf kann die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung aus Gründen der Verwaltungsvereinfachung durch Verordnung auch weitere Stipendienstellen unter gleichzeitiger Festlegung ihres Zuständigkeitsbereiches errichten.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40181988","since":"2017-09-01","amended_by":"BGBl. I Nr. 54/2016"} -->
+<!-- {"label":"§ 35","id":"NOR40202025","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Zuständigkeit der Studienbeihilfenbehörde**
 § 35. (1) Die Studienbeihilfenbehörde ist zuständig für die Erledigung von Anträgen auf
@@ -439,7 +439,7 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 - 2. Studienzuschüsse,
 - 3. Beihilfen für Auslandsstudien und
 - 4. Studienabschluss-Stipendien.
-(2) Die Studienbeihilfenbehörde ist zuständig für die Zuerkennung des Versicherungskostenbeitrages sowie nach Richtlinien des zuständigen Bundesministers
+(2) Die Studienbeihilfenbehörde ist zuständig für die Zuerkennung des Versicherungskostenbeitrages sowie nach Richtlinien der zuständigen Bundesministerin oder des zuständigen Bundesministers
 - 1. für die Gewährung von Mobilitätsstipendien,
 - 2. für die Ermittlung und Anweisung des Kostenzuschusses zur Kinderbetreuung,
 - 3. für die Ermittlung und Anweisung des Fahrtkostenzuschusses,
@@ -469,15 +469,15 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 (3) Die Senate haben eine Funktionsperiode von zwei Jahren.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40181990","since":"2016-09-01","amended_by":"BGBl. I Nr. 54/2016"} -->
+<!-- {"label":"§ 38","id":"NOR40202026","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Zusammensetzung der Senate**
 § 38. (1) Die Senate bestehen jeweils aus einer rechtskundigen Lehrperson der in § 3 genannten Ausbildungseinrichtungen, zwei Studierenden der in § 3 genannten Ausbildungseinrichtungen und einem Bediensteten der Studienbeihilfenbehörde.
-(2) Die Mitglieder und Ersatzmitglieder der Senate bestellt die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft, nach Anhörung der Rektoren (Leiter) der in § 3 genannten Ausbildungseinrichtungen, des Vorsitzenden der Österreichischen Hochschülerinnen- und Hochschülerschaft und des Leiters der Studienbeihilfenbehörde. Steht keine ausreichende Zahl rechtskundiger Lehrpersonen zur Verfügung, so sind andere rechtskundige Bedienstete der jeweiligen Ausbildungseinrichtungen zu bestellen.
-(3) Vorsitzender des Senates ist das rechtskundige Mitglied. Diesem gebührt ein Sitzungsgeld, das durch Verordnung der Bundesministerin oder des Bundesministers für Wissenschaft, Forschung und Wirtschaft unter Berücksichtigung der zeitlichen Belastung festzulegen ist, und der Ersatz des durch die Sitzungen verursachten Baraufwandes.
+(2) Die Mitglieder und Ersatzmitglieder der Senate bestellt die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung, nach Anhörung der Rektoren (Leiter) der in § 3 genannten Ausbildungseinrichtungen, des Vorsitzenden der Österreichischen Hochschülerinnen- und Hochschülerschaft und des Leiters der Studienbeihilfenbehörde. Steht keine ausreichende Zahl rechtskundiger Lehrpersonen zur Verfügung, so sind andere rechtskundige Bedienstete der jeweiligen Ausbildungseinrichtungen zu bestellen.
+(3) Vorsitzender des Senates ist das rechtskundige Mitglied. Diesem gebührt ein Sitzungsgeld, das durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung unter Berücksichtigung der zeitlichen Belastung festzulegen ist, und der Ersatz des durch die Sitzungen verursachten Baraufwandes.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40182073","since":"2016-07-01","amended_by":"BGBl. I Nr. 50/2016"} -->
+<!-- {"label":"§ 39","id":"NOR40202027","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **8. Abschnitt**
 **Verfahren**
@@ -486,13 +486,13 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 (2) Anträge sind im Wintersemester in der Zeit vom 20. September bis 15. Dezember und im Sommersemester in der Zeit vom 20. Februar bis 15. Mai zu stellen. An medizinisch-technischen Akademien und Hebammenakademien, deren Ausbildungsjahr bis spätestens 30. April beginnt, sind Anträge in der Zeit vom 20. Februar bis 15. Mai, ansonsten in der Zeit vom 20. September bis 15. Dezember zu stellen. Innerhalb der Antragsfrist eingebrachte Anträge bewirken eine Zuerkennung der Studienbeihilfe ab Beginn des Auszahlungszeitraumes des jeweiligen Semesters (des Ausbildungsjahres), außer wenn der Antragsteller die Zuerkennung ab einem späteren Monat beantragt. Nach Ende der Antragsfrist eingebrachte Anträge bewirken die Zuerkennung der Studienbeihilfe erst ab dem der Antragstellung folgenden Monat. Vor Beginn der Antragsfrist eingebrachte Anträge gelten ab dem ersten Tag der Frist eingebracht. Anträge sind auch dann rechtzeitig eingebracht, wenn sie nachweislich spätestens am letzten Tag der Frist zur Post gegeben wurden.
 (3) Die Anträge sind bei der zuständigen Stipendienstelle einzubringen. Studierende an medizinisch-technischen Akademien und Hebammenakademien können Anträge auch bei der Direktion der besuchten Lehranstalt einbringen.
 (4) Für die Anträge sind Formblätter zu verwenden, die von der Studienbeihilfenbehörde auch elektronisch zur Verfügung zu stellen sind. Die Formblätter haben Hinweise auf die gemäß § 40 vorzunehmende Datenübermittlung zu enthalten.
-(5) Studierende haben für die Erledigung ihres Antrages die maßgeblichen Familien- und Einkommensverhältnisse und die sonst für die Vollziehung dieses Bundesgesetzes erforderlichen Informationen wahrheitsgemäß und vollständig anzugeben, sofern diese nicht von der Studienbeihilfenbehörde automationsunterstützt ermittelt werden. Anträge auf Studienbeihilfe können auch im elektronischen Verfahren eingebracht werden. Der für die Studienbeihilfenbehörde zuständige Bundesminister hat den Beginn und die Durchführung dieser Form der Antragstellung nach Maßgabe der technischen und organisatorischen Möglichkeiten unter Verwendung qualifizierter elektronischer Signaturen nach Art. 3 Z 12 Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.08.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 257 vom 29.01.2015 S. 19, durch Verordnung zu bestimmen.
+(5) Studierende haben für die Erledigung ihres Antrages die maßgeblichen Familien- und Einkommensverhältnisse und die sonst für die Vollziehung dieses Bundesgesetzes erforderlichen Informationen wahrheitsgemäß und vollständig anzugeben, sofern diese nicht von der Studienbeihilfenbehörde automationsunterstützt ermittelt werden. Anträge auf Studienbeihilfe können auch im elektronischen Verfahren eingebracht werden. Die oder der für die Studienbeihilfenbehörde zuständige Bundesministerin oder Bundesminister hat den Beginn und die Durchführung dieser Form der Antragstellung nach Maßgabe der technischen und organisatorischen Möglichkeiten unter Verwendung qualifizierter elektronischer Signaturen nach Art. 3 Z 12 Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.08.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 257 vom 29.01.2015 S. 19, durch Verordnung zu bestimmen.
 (6) Die für die Beurteilung des Anspruches erforderlichen Nachweise sind anzuschließen. Wenn dafür Formblätter bestehen, sind diese zu verwenden.
 (7) Die Bestimmungen dieses Paragraphen sind auch auf Anträge auf Abänderung einer zuerkannten Studienbeihilfe anzuwenden. Die Abänderung wird mit dem Beginn des Zuerkennungszeitraumes wirksam, sofern der Antrag innerhalb der Antragsfrist gestellt wird, sonst mit dem Monat der Antragstellung.
 (8) Gegen die Versäumung der Antragsfrist ist ein Antrag auf Wiedereinsetzung in den vorigen Stand gemäß § 71 AVG zulässig.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40181991","since":"2016-09-01","amended_by":"BGBl. I Nr. 54/2016"} -->
+<!-- {"label":"§ 40","id":"NOR40202537","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Nachweispflichten**
 § 40. (1) Personen, deren Einkommen zur Ermittlung der sozialen Bedürftigkeit nachzuweisen ist, haben dem Beihilfenwerber die erforderlichen Nachweise zur Verfügung zu stellen oder auf Verlangen den im Studienbeihilfenverfahren tätigen Behörden die für den Anspruch auf Studienbeihilfe bedeutsamen Umstände bekanntzugeben. Ist dem Studierenden die Beibringung der notwendigen Unterlagen nicht möglich oder nicht zumutbar, sind sie auf seinen Antrag von der Studienbeihilfenbehörde beizuschaffen. Die Sozialversicherungsträger haben über Ersuchen den im Studienbeihilfenverfahren tätigen Behörden im Einzelfall die Versicherungsverhältnisse und deren Dauer sowie die Sozialversicherungsnummer von Personen, deren Einkommen zur Ermittlung der sozialen Bedürftigkeit nachzuweisen sind, bekanntzugeben, längstens jedoch aus den letzten beiden vollen Kalenderjahren vor Antragstellung. Den Trägern der Sozialversicherung ist auf Anfrage in Angelegenheiten der freiwilligen Selbstversicherung von Studierenden die Tatsache der gewährten Studienbeihilfe von den Studienbeihilfenbehörden mitzuteilen.
@@ -520,7 +520,7 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 - 4. das Sozialministeriumservice und seine Landesstellen,
 - 5. das Bundesrechenzentrum.
 (7) Die in § 3 Abs. 1 und Abs. 2 Z 1 genannten Einrichtungen haben der Studienbeihilfenbehörde auf Anfrage die zur Überprüfung der Anspruchsvoraussetzungen notwendigen und in ihrem Bereich verfügbaren Daten über Studiennachweise (§§ 20 bis 25a), über Fortsetzungsmeldungen bzw. Inskriptionen, über Studienabschlüsse und über die Entrichtung des Studienbeitrags, wenn möglich im automationsunterstützten Datenverkehr, zu übermitteln.
-(8) Die Beschreibung der Daten, der Beginn und die Durchführung des automationsunterstützten Datenverkehrs gemäß Abs. 6 und 7 sind von der Bundesministerin oder vom Bundesminister für Wissenschaft, Forschung und Wirtschaft im Einvernehmen mit dem für die jeweilige Einrichtung zuständigen Bundesminister nach Maßgabe der technischen und organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
+(8) Die Beschreibung der Daten, der Beginn und die Durchführung des automationsunterstützten Datenverkehrs gemäß Abs. 6 und 7 sind von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung im Einvernehmen mit der für die jeweilige Einrichtung zuständigen Bundesministerin oder dem für die jeweilige Einrichtung zuständigen Bundesminister nach Maßgabe der technischen und organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
 (9) Der Studienbeihilfenbehörde sind Verknüpfungen der nach Abs. 5 bis 7 ermittelten Daten gestattet.
 
 ## § 41
@@ -564,13 +564,13 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 (3) Über die Beratung und Abstimmung des Senates ist eine Niederschrift aufzunehmen, die vom Vorsitzenden und vom Schriftführer zu unterfertigen ist. Kein Mitglied darf die Abgabe der Stimme über eine zur Beschlußfassung gestellte Frage verweigern. Das Beratungs- und Abstimmungsprotokoll ist, wenn eine mündliche Verhandlung stattgefunden hat, von der hierüber aufgenommenen Niederschrift zu trennen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40150737","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
+<!-- {"label":"§ 46","id":"NOR40202029","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Beschwerde**
 § 46. (1) Gegen einen Bescheid des Senates der Studienbeihilfenbehörde kann eine Beschwerde gemäß Art. 130 Abs. 1 Z 1 B-VG erhoben werden. Diese ist bei der Studienbeihilfenbehörde einzubringen.
-(2) Die Studienbeihilfenbehörde hat den zuständigen Bundesminister unverzüglich von einer eingelangten Beschwerde gemäß Art. 130 Abs. 1 Z 1 B-VG und von einer allfälligen Beschwerdevorentscheidung in Kenntnis zu setzen.
-(3) Gemäß § 19 VwGVG kann der zuständige Bundesminister jederzeit an Stelle der Studienbeihilfenbehörde in das Verfahren vor dem Bundesverwaltungsgericht eintreten. Dazu bedarf es einer Erklärung gegenüber dem Bundesverwaltungsgericht.
-(4) Gemäß Art. 133 Abs. 8 B-VG ist der zuständige Bundesminister berechtigt, gegen ein Erkenntnis des Bundesverwaltungsgerichtes Revision an den Verwaltungsgerichtshof zu erheben.
+(2) Die Studienbeihilfenbehörde hat die zuständige Bundesministerin oder den zuständigen Bundesminister unverzüglich von einer eingelangten Beschwerde gemäß Art. 130 Abs. 1 Z 1 B-VG und von einer allfälligen Beschwerdevorentscheidung in Kenntnis zu setzen.
+(3) Gemäß § 19 VwGVG kann die zuständige Bundesministerin oder der zuständige Bundesminister jederzeit an Stelle der Studienbeihilfenbehörde in das Verfahren vor dem Bundesverwaltungsgericht eintreten. Dazu bedarf es einer Erklärung gegenüber dem Bundesverwaltungsgericht.
+(4) Gemäß Art. 133 Abs. 8 B-VG ist die zuständige Bundesministerin oder der zuständige Bundesminister berechtigt, gegen ein Erkenntnis des Bundesverwaltungsgerichtes Revision an den Verwaltungsgerichtshof zu erheben.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12128365","since":"1999-03-01","amended_by":"BGBl. I Nr. 23/1999"} -->
@@ -640,15 +640,15 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 (6) Mit der Bestätigung der Vollstreckbarkeit versehene Rückzahlungsbescheide sind Exekutionstitel. Im Exekutionsverfahren wegen dieser Rückzahlungsbescheide wird der Bund von der Finanzprokuratur vertreten, die die Eintreibung unmittelbar beim zuständigen Gericht beantragen kann. Die Kosten des Einschreitens der Finanzprokuratur sind vom rückzahlungspflichtigen Studierenden zu ersetzen. Die Rückforderung ist nicht zu verzinsen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12128367","since":"1999-01-13","amended_by":"BGBl. I Nr. 23/1999"} -->
+<!-- {"label":"§ 52","id":"NOR40202030","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **III. HAUPTSTÜCK**
 **SONSTIGE STUDIENFÖRDERUNGSMASSNAHMEN**
 **1. Abschnitt**
 **Ergänzende Förderungen**
-**Fahrtkostenzuschuß**
+**Fahrtkostenzuschuss**
 § 52. (1) Fahrtkostenzuschüsse dienen zur Unterstützung von Studienbeihilfenbeziehern bei der Finanzierung von Fahrtkosten, die zur Absolvierung des Studiums notwendig sind.
-(2) Fahrtkostenzuschüsse werden vom zuständigen Bundesminister im Rahmen der Privatwirtschaftsverwaltung in pauschalierter Form zuerkannt.
+(2) Fahrtkostenzuschüsse werden von der zuständigen Bundesministerin oder vom zuständigen Bundesminister im Rahmen der Privatwirtschaftsverwaltung in pauschalierter Form zuerkannt.
 (3) Für Fahrtkostenzuschüsse ist im Bereich jedes Bundesministeriums jährlich ein Betrag von 4,5% der im letzten Kalenderjahr jeweils für die Studienförderung aufgewendeten Mittel zur Verfügung zu stellen.
 
 ## § 52a
@@ -660,11 +660,11 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 (3) Für das Erlöschen und für die Rückzahlung des Versicherungskostenbeitrages sind die §§ 50 und 51 anzuwenden.
 
 ## § 52b
-<!-- {"label":"§ 52b","id":"NOR40181996","since":"2017-09-01","amended_by":"BGBl. I Nr. 54/2016"} -->
+<!-- {"label":"§ 52b","id":"NOR40202031","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Studienabschluss-Stipendien**
-§ 52b. (1) Zur Förderung der Studienabschlussphase haben ordentliche Studierende an den in § 3 genannten Bildungseinrichtungen Anspruch auf ein Studienabschluss-Stipendium. Die Höhe des Studienabschluss-Stipendiums beträgt unter Berücksichtigung des zurvor bezogenen Einkommens mindestens 700 Euro und höchstens 1.200 Euro monatlich. Die Anspruchsdauer beträgt mindestens sechs und höchstens achtzehn Monate und richtet sich nach den noch zu erbringenden Studienleistungen.
-(2) Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat durch Verordnung nähere Bestimmungen über die Voraussetzungen, die Anspruchsdauer, die Berechnung der Höhe, die Zuerkennung und die Rückforderung von Studienabschluss-Stipendien festzulegen.
+§ 52b. (1) Zur Förderung der Studienabschlussphase haben ordentliche Studierende an den in § 3 genannten Bildungseinrichtungen Anspruch auf ein Studienabschluss-Stipendium. Die Höhe des Studienabschluss-Stipendiums beträgt unter Berücksichtigung des zurvor bezogenen Einkommens mindestens 700 Euro (Anm. 1) und höchstens 1.200 Euro (Anm. 2) monatlich. Die Anspruchsdauer beträgt mindestens sechs und höchstens achtzehn Monate und richtet sich nach den noch zu erbringenden Studienleistungen.
+(2) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat durch Verordnung nähere Bestimmungen über die Voraussetzungen, die Anspruchsdauer, die Berechnung der Höhe, die Zuerkennung und die Rückforderung von Studienabschluss-Stipendien festzulegen.
 (3) Voraussetzung für die Gewährung ist, dass der Studierende jedenfalls
 - 1. voraussichtlich das Studium längstens innerhalb von achtzehn Monaten ab Zuerkennung des Studienabschluss-Stipendiums abschließen wird,
 - 2. noch kein Studium und auch keine andere gleichwertige Ausbildung mit Ausnahme eines Bachelorstudiums abgeschlossen hat,
@@ -677,6 +677,15 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 (5) Erzielt ein Studierender neben dem Bezug eines Studienabschluss-Stipendiums Einkommen aus Berufstätigkeit, hat die Studienbeihilfenbehörde für den jeweiligen Monat das Studienabschluss-Stipendium mit Bescheid zurückzufordern. Leistungen anderer Einrichtungen zur Bestreitung des Lebensunterhalts, auf die ein Rechtsanspruch besteht und die bei der Berechnung nicht berücksichtigt wurden, sind nachträglich in Abzug zu bringen und mit Bescheid zurückzufordern.
 (6) Für das Erlöschen und die Rückzahlung des Studienabschluss-Stipendiums sind § 50 Abs. 1 und § 51 anzuwenden.
 (7) Studierende einer in § 3 Abs. 1 genannten Einrichtung, die ein Studienabschluss-Stipendium beziehen, erhalten den entrichteten Studienbeitrag rückerstattet. Die Höhe des Rückerstattungsbetrages ist mit jener des Studienbeitrags gemäß § 91 Abs. 1 UG pro Semester begrenzt.
+(________________________
+Anm. 1: gemäß BGBl. II Nr. 173/2023 ab 1.9.2023: 741 Euro
+gemäß BGBl. II Nr. 212/2024 ab 1.9.2024: 813 Euro
+gemäß BGBl. II Nr. 77/2025 ab 1.9.2025: 850 Euro
+gemäß BGBl. II Nr. 221/2026 ab 1.9.2026: 873 Euro
+Anm. 2: ab 1.9.2023: 1270 Euro
+ab 1.9.2024: 1393 Euro
+ab 1.9.2025: 1457 Euro
+ab 1.9.2026: 1496 Euro)
 
 ## § 52c
 <!-- {"label":"§ 52c","id":"NOR40102148","since":"2009-01-01","amended_by":"BGBl. I Nr. 134/2008"} -->
@@ -691,10 +700,10 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 (7) Für das Ruhen, das Erlöschen und für die Rückzahlung des Studienzuschusses sind die §§ 49, 50 und 51 anzuwenden.
 
 ## § 52d
-<!-- {"label":"§ 52d","id":"NOR40181997","since":"2017-09-01","amended_by":"BGBl. I Nr. 54/2016"} -->
+<!-- {"label":"§ 52d","id":"NOR40202032","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Kostenzuschuss zur Kinderbetreuung**
-§ 52d. Zur Förderung ordentlicher Studierender an den in § 3 genannten Bildungseinrichtungen, die sich in der Abschlussphase ihres Studiums befinden und für im gemeinsamen Haushalt lebende Kinder zu sorgen haben, können bei sozialer Förderungswürdigkeit Kostenzuschüsse zur Kinderbetreuung vergeben werden. Kostenzuschüsse zur Kinderbetreuung werden von der Studienbeihilfenbehörde nach Richtlinien der Bundesministerin bzw. des Bundesministers für Wissenschaft, Forschung und Wirtschaft im Wege der Privatwirtschaftsverwaltung vergeben.
+§ 52d. Zur Förderung ordentlicher Studierender an den in § 3 genannten Bildungseinrichtungen, die sich in der Abschlussphase ihres Studiums befinden und für im gemeinsamen Haushalt lebende Kinder zu sorgen haben, können bei sozialer Förderungswürdigkeit Kostenzuschüsse zur Kinderbetreuung vergeben werden. Kostenzuschüsse zur Kinderbetreuung werden von der Studienbeihilfenbehörde nach Richtlinien der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung im Wege der Privatwirtschaftsverwaltung vergeben.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40088700","since":"2007-09-01","amended_by":"BGBl. I Nr. 46/2007"} -->
@@ -726,10 +735,10 @@ Studierende haben
 - 4. dem Antrag die erforderlichen Nachweise beizuschließen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40162482","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 56","id":"NOR40202033","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Zuerkennung**
-§ 56. (1) Die Höhe der Beihilfe für ein Auslandsstudium beträgt bis zu 582 Euro monatlich. Die Höhe der Beihilfe ist für die einzelnen Staaten von der Bundesministerin oder vom Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung festzusetzen. Dabei ist auf die durchschnittlichen Mehrkosten Bedacht zu nehmen, die sich aus der Lebensführung und dem Studium im Ausland ergeben.
+§ 56. (1) Die Höhe der Beihilfe für ein Auslandsstudium beträgt bis zu 582 Euro monatlich. Die Höhe der Beihilfe ist für die einzelnen Staaten von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung durch Verordnung festzusetzen. Dabei ist auf die durchschnittlichen Mehrkosten Bedacht zu nehmen, die sich aus der Lebensführung und dem Studium im Ausland ergeben.
 (2) Beihilfe für ein Auslandsstudium ist für höchstens insgesamt 20 Monate zu gewähren.
 (3) Die Beihilfe für ein Auslandsstudium wird monatlich ausbezahlt.
 (4) Innerhalb der nächsten nach Abschluss des Auslandsstudiums beginnenden Antragsfrist ist der Studienbeihilfenbehörde ein Studienerfolgsnachweis über die im Ausland betriebenen Studien vorzulegen. Dieser Nachweis wird erbracht durch Bestätigungen der zuständigen akademischen Behörde über erfolgreich absolvierte Prüfungen und Lehrveranstaltungen oder über erfolgreich durchgeführte Arbeiten im Zusammenhang mit der Anfertigung einer Diplomarbeit oder Dissertation. Das Ausmaß der über Lehrveranstaltungen abgelegten Prüfungen hat bei Auslandsstudien von höchstens fünf Monaten mindestens sechs Semesterstunden zu betragen, für Auslandsstudien von mehr als fünf, aber nicht mehr als zehn Monaten mindestens zwölf Semesterstunden, für Auslandsstudien von mehr als zehn, aber nicht mehr als fünfzehn Monaten 18 Semesterstunden, ansonsten 24 Semesterstunden. Wird dieser Studiennachweis nicht erbracht, ist die Beihilfe für ein Auslandsstudium zurückzuzahlen. Sofern im Sinne des Europäischen Systems zur Anrechnung von Studienleistungen (European Credit Transfer System – ECTS, 87/327/EWG, Amtsblatt Nr. L 166 vom 5. Juni 1987, CELEX-Nr. 387D0327) den im Ausland absolvierten Studien ECTS-Anrechnungspunkte zugeteilt sind, kann der Studienerfolgsnachweis auch dadurch erbracht werden, dass für jeden Monat des Auslandsstudiums mindestens drei ECTS-Anrechnungspunkte nachgewiesen werden. Die Frist für die Vorlage des Studienerfolgsnachweises über die im Ausland betriebenen Studien kann bei Vorliegen wichtiger Gründe im Sinne des § 19 Abs. 2 und 3 erstreckt werden.
@@ -750,25 +759,25 @@ Studierende haben
 (5) Im Übrigen sind die Bestimmungen der §§ 55 und 56 anzuwenden.
 
 ## § 56b
-<!-- {"label":"§ 56b","id":"NOR40010167","since":"2000-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 56b","id":"NOR40202034","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Reisekostenzuschüsse**
 § 56b. (1) Reisekostenzuschüsse dienen zur Unterstützung der notwendigen Reisekosten von Studienbeihilfenbeziehern, die ein Auslandsstudium betreiben.
-(2) Reisekostenzuschüsse werden vom zuständigen Bundesminister im Rahmen der Privatwirtschaftsverwaltung in pauschalierter Form zuerkannt.
+(2) Reisekostenzuschüsse werden von der zuständigen Bundesministerin oder vom zuständigen Bundesminister im Rahmen der Privatwirtschaftsverwaltung in pauschalierter Form zuerkannt.
 
 ## § 56c
-<!-- {"label":"§ 56c","id":"NOR40010168","since":"2000-09-01","amended_by":"BGBl. I Nr. 76/2000"} -->
+<!-- {"label":"§ 56c","id":"NOR40202035","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Sprachstipendien**
 § 56c. (1) Sprachstipendien dienen zur Unterstützung von Studienbeihilfenbeziehern, die ein Auslandsstudium betreiben und zur Vorbereitung auf das Auslandsstudium einen Sprachkurs absolvieren.
-(2) Sprachstipendien werden vom zuständigen Bundesminister im Rahmen der Privatwirtschaftsverwaltung in pauschalierter Form zuerkannt.
+(2) Sprachstipendien werden von der zuständigen Bundesministerin oder vom zuständigen Bundesminister im Rahmen der Privatwirtschaftsverwaltung in pauschalierter Form zuerkannt.
 
 ## § 56d
-<!-- {"label":"§ 56d","id":"NOR40162496","since":"2014-09-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 56d","id":"NOR40202036","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Mobilitätsstipendien**
 § 56d. (1) Mobilitätsstipendien dienen der Unterstützung von Studien, die zur Gänze an anerkannten Universitäten, Fachhochschulen und Pädagogischen Hochschulen außerhalb Österreichs in Ländern des Europäischen Wirtschaftsraumes oder in der Schweiz betrieben werden.
-(2) Mobilitätsstipendien werden von der Studienbeihilfenbehörde nach Richtlinien der Bundesministerin oder des Bundesministers für Wissenschaft, Forschung und Wirtschaft zuerkannt.
+(2) Mobilitätsstipendien werden von der Studienbeihilfenbehörde nach Richtlinien der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zuerkannt.
 (3) Voraussetzung für die Gewährung ist, dass die Studierenden, die ein Mobilitätsstipendium beantragen,
 - 1. den Wohnsitz und den Mittelpunkt der Lebensinteressen mindestens fünf Jahre vor Aufnahme des Studiums, für das ein Mobilitätsstipendium beantragt wird, in Österreich hatten und
 - 2. noch keine andere Förderung nach diesem Bundesgesetz beantragt haben.
@@ -784,20 +793,20 @@ Studierende haben
 § 57. Leistungsstipendien an Universitäten, Privatuniversitäten, Fachhochschul-Studiengängen und Theologischen Lehranstalten dienen zur Anerkennung hervorragender Studienleistungen.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40162497","since":"2014-09-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 58","id":"NOR40202037","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Zuweisung der Förderungsmittel**
-§ 58. (1) Pro Studienjahr ist für Leistungsstipendien und Förderungsstipendien (§§ 63 ff.) an Universitäten, Privatuniversitäten, Theologischen Lehranstalten und Fachhochschul-Studiengängen insgesamt ein Betrag von 5 % der im Bereich des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft im letzten Kalenderjahr für die Studienförderung aufgewendeten Mittel zur Verfügung zu stellen.
-(2) Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat durch Verordnung diese Budgetmittel auf die einzelnen Universitäten, Privatuniversitäten, Theologischen Lehranstalten und Erhalter von Fachhochschul-Studiengängen nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen. Der Betrag darf je Zuweisung 750 Euro nicht unterschreiten.
+§ 58. (1) Pro Studienjahr ist für Leistungsstipendien und Förderungsstipendien (§§ 63 ff) an Universitäten, Privatuniversitäten, Theologischen Lehranstalten und Fachhochschul-Studiengängen insgesamt ein Betrag von 5 % der im Bereich des Bundesministeriums für Bildung, Wissenschaft, Forschung im letzten Kalenderjahr aus dem Budget für Wissenschaft und Forschung (Untergliederung 31) für die Studienförderung aufgewendeten Mittel zur Verfügung zu stellen.
+(2) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat durch Verordnung diese Budgetmittel auf die einzelnen Universitäten, Privatuniversitäten, Theologischen Lehranstalten und Erhalter von Fachhochschul-Studiengängen nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen. Der Betrag darf je Zuweisung 750 Euro nicht unterschreiten.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40162485","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 59","id":"NOR40202038","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Ausschreibung**
 § 59. (1) Leistungsstipendien sind für jedes Studienjahr durch das für studienrechtliche Angelegenheiten zuständige Organ der Universität, sonst durch den Leiter der Bildungseinrichtung auszuschreiben.
 (2) In der Ausschreibung sind die Bewerbungsfristen, die zu erbringenden Studiennachweise und die Kriterien für die Auswahl der Stipendiaten genau anzuführen.
 (3) An Universitäten und Universitäten der Künste erfolgt die Ausschreibung im selbständigen Wirkungsbereich.
-(4) Die Ausschreibung ist dem Bundesministerium für Wissenschaft, Forschung und Wirtschaft zu übermitteln.
+(4) Die Ausschreibung ist dem Bundesministerium für Bildung, Wissenschaft und Forschung zu übermitteln.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40013595","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -810,21 +819,21 @@ Studierende haben
 (2) Das Vorliegen der Voraussetzungen ist vom zuerkennenden Organ zu beurteilen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40162498","since":"2014-09-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 61","id":"NOR40202039","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Zuerkennung**
 § 61. (1) Ein Leistungsstipendium darf 750 Euro nicht unterschreiten und 1 500 Euro für zwei Semester nicht überschreiten.
 (2) Die Zuerkennung der Leistungsstipendien erfolgt im Rahmen der Privatwirtschaftsverwaltung auf Grund von Bewerbungen der Studierenden. Auf die Zuerkennung besteht kein Rechtsanspruch.
 (3) Die Zuerkennung der Leistungsstipendien erfolgt durch das für studienrechtliche Angelegenheiten zuständige Organ der Universität, sonst durch den Leiter der Bildungseinrichtung nach Anhörung der an der Einrichtung bestehenden Vertretung der Studierenden. Bei Förderung wissenschaftlicher Arbeiten ist § 66 sinngemäß anzuwenden.
 (4) Die Bildungseinrichtungen haben eine Reihung der Bewerbungen zu veröffentlichen. Den Bewerberinnen und Bewerbern ist eine begründete Entscheidung über den Erfolg ihrer Bewerbung zu übermitteln.
-(5) Die Bildungseinrichtungen haben dem Bundesministerium für Wissenschaft, Forschung und Wirtschaft jährlich einen Bericht über ihre Strategie bei der Leistungsförderung, die Auswahlkriterien sowie über die Zahl und Höhe der vergebenen Leistungsstipendien zu übermitteln.
+(5) Die Bildungseinrichtungen haben dem Bundesministerium für Bildung, Wissenschaft und Forschung jährlich einen Bericht über ihre Strategie bei der Leistungsförderung, die Auswahlkriterien sowie über die Zahl und Höhe der vergebenen Leistungsstipendien zu übermitteln.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40162499","since":"2014-09-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 62","id":"NOR40202040","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **4. Abschnitt**
 **Leistungsstipendien an Pädagogischen Hochschulen**
-§ 62. (1) Den Pädagogischen Hochschulen ist pro Studienjahr insgesamt ein Betrag von 2 % der im Bereich des Bundesministeriums für Bildung und Frauen (Budgetkapitel 12) im letzten Kalenderjahr für die Studienförderung aufgewendeten Mittel für Leistungsstipendien zur Verfügung zu stellen. Dieser Betrag dient
+§ 62. (1) Den Pädagogischen Hochschulen ist für Leistungsstipendien pro Studienjahr insgesamt ein Betrag von 2 % der im Bereich des Bundesministeriums für Bildung, Wissenschaft, Forschung im letzten Kalenderjahr aus dem Budget für Bildung (Untergliederung 30) für die Studienförderung aufgewendeten Mittel zur Verfügung zu stellen. Dieser Betrag dient
 - 1. zur Anerkennung von hervorragenden Leistungen, die von Studierenden innerhalb der letzten zwei Semester des Studiums erbracht wurden, und
 - 2. zur Unterstützung von Studierenden ordentlicher Studien bei der Anfertigung wissenschaftlicher oder künstlerischer Arbeiten.
 (2) Die Budgetmittel sind durch Verordnung auf die einzelnen Hochschulen nach der Zahl der im abgelaufenen Studienjahr erfolgten Studienabschlüsse österreichischer Studierender aufzuteilen.
@@ -841,10 +850,10 @@ Studierende haben
 § 63. Förderungsstipendien dienen zur Förderung wissenschaftlicher oder künstlerischer Arbeiten von Studierenden ordentlicher Studien an Universitäten, Privatuniversitäten, Fachhochschul-Studiengängen und Theologischen Lehranstalten.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40162488","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 64","id":"NOR40202041","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Zuweisung der Förderungsmittel**
-§ 64. Die Zuweisung der Förderungsmittel erfolgt gemeinsam mit den Mitteln für Leistungsstipendien (§ 58) durch Verordnung der Bundesministerin oder des Bundesministers für Wissenschaft, Forschung und Wirtschaft.
+§ 64. Die Zuweisung der Förderungsmittel erfolgt gemeinsam mit den Mitteln für Leistungsstipendien (§ 58) durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40044407","since":"2004-01-01","amended_by":"BGBl. I Nr. 75/2003"} -->
@@ -864,21 +873,21 @@ Studierende haben
 - 4. die Erfüllung der Ausschreibungsbedingungen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40162500","since":"2014-09-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 67","id":"NOR40202042","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Zuerkennung**
 § 67. (1) Ein Förderungsstipendium darf für ein Studienjahr 750 Euro nicht unterschreiten und 3 600 Euro nicht überschreiten. Die Zuerkennung der Förderungsstipendien erfolgt im Rahmen der Privatwirtschaftsverwaltung. Auf die Zuerkennung besteht kein Rechtsanspruch.
 (2) Die Zuerkennung der Förderungsstipendien erfolgt durch das für studienrechtliche Angelegenheiten zuständige Organ der Universität, sonst durch den Leiter der Bildungseinrichtung nach Anhörung der an der Einrichtung bestehenden Vertretung der Studierenden.
 (3) Den Studierenden ist bei Zuerkennung des Förderungsstipendiums aufzutragen, nach Abschluß der geförderten Arbeit dem zuerkennenden Kollegialorgan einen Bericht über die widmungsgemäße Verwendung des Förderungsstipendiums vorzulegen. In der Ausschreibung (§ 65) kann vorgesehen werden, daß bis zu 25% des Förderungsstipendiums erst nach Vorlage des Berichts ausbezahlt werden.
 (4) Die Bewerber sind von der Entscheidung über ihre Bewerbung unverzüglich zu verständigen.
-(5) Die Bildungseinrichtungen haben dem Bundesministerium für Wissenschaft, Forschung und Wirtschaft die Ausschreibung der Förderungsstipendien sowie jährlich einen Bericht über ihre Förderungsstrategie, die Auswahlkriterien sowie über die Zahl und Höhe der vergebenen Förderungsstipendien zu übermitteln.
+(5) Die Bildungseinrichtungen haben dem Bundesministerium für Bildung, Wissenschaft und Forschung die Ausschreibung der Förderungsstipendien sowie jährlich einen Bericht über ihre Förderungsstrategie, die Auswahlkriterien sowie über die Zahl und Höhe der vergebenen Förderungsstipendien zu übermitteln.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40182006","since":"2016-09-01","amended_by":"BGBl. I Nr. 54/2016"} -->
+<!-- {"label":"§ 68","id":"NOR40202043","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **6. Abschnitt**
 **Studienunterstützungen**
-§ 68. (1) Der zuständige Bundesminister kann im Rahmen der Privatwirtschaftsverwaltung an Studierende sowie Absolventinnen und Absolventen ordentlicher Studien
+§ 68. (1) Die zuständige Bundesministerin oder der zuständige Bundesminister kann im Rahmen der Privatwirtschaftsverwaltung an Studierende sowie Absolventinnen und Absolventen ordentlicher Studien
 - 1. zum Ausgleich sozialer Härten oder besonders schwieriger Studienbedingungen,
 - 2. zur Unterstützung von Wohnkosten,
 - 3. zur Förderung von Studien an nichtösterreichischen Fernuniversitäten und an nichtösterreichischen Fernfachhochschulen,
@@ -892,7 +901,7 @@ Studienunterstützungen (Kostenzuschüsse, Sachzuwendungen) gewähren. Für zwei
 (2) Für Studienunterstützungen ist im Bereich jedes Bundesministeriums jährlich ein Betrag von mindestens 1% der jeweiligen Aufwendungen des letzten Kalenderjahres für die Studienförderung zur Verfügung zu stellen.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40162722","since":"2014-09-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 68a","id":"NOR40202538","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **7. Abschnitt**
 **Psychologische Studierendenberatung**
@@ -900,12 +909,12 @@ Studienunterstützungen (Kostenzuschüsse, Sachzuwendungen) gewähren. Für zwei
 (2) Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann durch Verordnung im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen die Zuständigkeit dieser Stellen auch auf Studierende an medizinisch-technischen Akademien und Hebammenakademien ausdehnen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40182007","since":"2016-09-01","amended_by":"BGBl. I Nr. 54/2016"} -->
+<!-- {"label":"§ 69","id":"NOR40202045","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **IV. HAUPTSTÜCK**
 **GEMEINSAME BESTIMMUNGEN**
 **Veröffentlichung im Universitätsbericht**
-§ 69. Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat im Rahmen des Universitätsberichtes (§ 11 UG) einen Bericht über die den Studierenden an Universitäten und Universitäten der Künste zuerkannten Förderungen nach diesem Bundesgesetz zu veröffentlichen.
+§ 69. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat im Rahmen des Universitätsberichtes (§ 11 UG) einen Bericht über die den Studierenden an Universitäten und Universitäten der Künste zuerkannten Förderungen nach diesem Bundesgesetz zu veröffentlichen.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40013597","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -1000,14 +1009,14 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (39) Im Studienjahr 2017/18 gelten für den Nachweis des Selbsterhalts die Voraussetzungen gemäß § 27 in der am 31. August 2017 geltenden Fassung.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40162493","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 76","id":"NOR40202539","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Vollziehung**
 § 76. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich der Universitäten, der Universitäten der Künste, der Privatuniversitäten, der Theologischen Lehranstalten und der Fachhochschul-Studiengänge die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft,
-- 2. hinsichtlich der Pädagogischen Hochschulen, der Akademien für Sozialarbeit und der Konservatorien die Bundesministerin oder der Bundesminister für Bildung und Frauen und
-- 3. hinsichtlich der medizinisch-technischen Akademien und der Hebammenakademien die Bundesministerin für Gesundheit, Familie und Jugend.
-(2) Bei der Erlassung von Verordnungen ist mit Ausnahme der §§ 20 und 21 im Einvernehmen mit dem Bundesminister für Finanzen vorzugehen.
+- 1. hinsichtlich der Universitäten, der Privatuniversitäten, der Theologischen Lehranstalten, der Fachhochschul-Studiengänge, der Pädagogischen Hochschulen und der Konservatorien die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung,
+- 2. hinsichtlich der medizinisch-technischen Akademien die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz.
+(Anm.: Z 3 aufgehoben durch Art. 15 Z 48, BGBl. I Nr. 31/2018)
+(2) Bei der Erlassung von Verordnungen ist mit Ausnahme der §§ 20 und 21 im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen vorzugehen.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12126271","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -1017,7 +1026,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (2) Die Verordnungen des Bundesministers für Wissenschaft, Forschung und Kunst, BGBl. Nr. 686/1995, und der Bundesministerin für Unterricht und kulturelle Angelegenheiten, BGBl. Nr. 810/1995, treten mit Ablauf des 31. August 1996 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40197836","since":"2017-10-19","amended_by":"BGBl. I Nr. 142/2017"} -->
+<!-- {"label":"§ 78","id":"NOR40202048","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -1057,6 +1066,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (35) § 39 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft.
 (36) § 4 Abs. 1a Z 1, § 26 Abs. 1 und Abs. 2, § 27 Abs. 1, § 30 Abs. 5a, § 31 Abs. 1, § 32, § 75 Abs. 38 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 77/2017 treten mit 1. September 2017 in Kraft.
 (37) § 75 Abs. 39 in der Fassung des Bundesgesetzesblattes BGBl. I Nr. 142/2017 tritt mit 1. September 2017 in Kraft.
+(38) Der Eintrag zu § 70 im Inhaltsverzeichnis in der Fassung der Z 2, § 40 Abs. 5, 5a und 9 bis 12, § 68a, § 70 samt Überschrift sowie § 76 Abs. 3 und 4 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## Art. 25
 <!-- {"label":"Art. 25","id":"NOR40182074","since":"2016-07-09"} -->
