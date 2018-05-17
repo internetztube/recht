@@ -60,11 +60,11 @@ Eine Änderung des FAG 2008 wird bei der Mittelaufteilung (Bund/Länder/Gemeinde
 § 5. Organe der Stiftung sind der Stiftungsvorstand und der Stiftungsrat.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40048172","since":"2003-12-31"} -->
+<!-- {"label":"§ 6","id":"NOR40201789","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Stiftungsvorstand**
 § 6. (1) Der Stiftungsvorstand besteht aus zwei Mitgliedern. Die Funktion des Stiftungsvorstands ist von den beiden Geschäftsführern der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung (AWS) wahrzunehmen.
-(2) Ein Mitglied des Stiftungsvorstands ist bei grober Pflichtverletzung abzuberufen. Jener Geschäftsführer der AWS, welcher vom Bundesminister für Wirtschaft und Arbeit entsendet wurde, ist von diesem, der andere vom Bundesminister für Finanzen abzuberufen.
+(2) Ein Mitglied des Stiftungsvorstands ist bei grober Pflichtverletzung abzuberufen. Jener Geschäftsführer der AWS, welcher von der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort entsendet wurde, ist von diesem, der andere von der Bundesministerin oder dem Bundesminister für Finanzen abzuberufen.
 (3) Den Mitgliedern des Stiftungsvorstands gebührt eine angemessene Vergütung, deren Höhe vom Stiftungsrat festzusetzen ist.
 
 ## § 7
@@ -84,14 +84,14 @@ Eine Änderung des FAG 2008 wird bei der Mittelaufteilung (Bund/Länder/Gemeinde
 (2) Sämtliche Mitglieder des Stiftungsvorstands sind nur gemeinschaftlich zur Abgabe von Willenserklärungen und zur Zeichnung für die Stiftung befugt. Ist eine Willenserklärung der Stiftung gegenüber abzugeben, so genügt die Abgabe gegenüber einem Mitglied des Stiftungsvorstands. Die Geschäftsordnung hat zu regeln, wer im Falle der Abwesenheit eines Stiftungsvorstands diesen vertritt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40048175","since":"2003-12-31"} -->
+<!-- {"label":"§ 9","id":"NOR40201790","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Stiftungsrat**
 § 9. (1) Der Stiftungsrat besteht aus sieben Mitgliedern. Je ein Mitglied ist
-- 1. von der Bundesministerin für Bildung, Wissenschaft und Kultur,
-- 2. vom Bundesminister für Finanzen,
-- 3. vom Bundesminister für Verkehr, Innovation und Technologie,
-- 4. vom Bundesminister für Wirtschaft und Arbeit und
+- 1. von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung,
+- 2. von der Bundesministerin oder dem Bundesminister für Finanzen,
+- 3. von der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie,
+- 4. von der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort und
 - 5. von der Oesterreichischen Nationalbank
 jeweils auf die Dauer von fünf Jahren zu bestellen. Eine einmalige Wiederbestellung ist zulässig. Weiters gehören dem Stiftungsrat mit beratender Stimme der Vorsitzende und der stellvertretende Vorsitzende des Rates für Forschung und Technologieentwicklung an.
 (2) Zu Mitgliedern des Stiftungsrats dürfen nur geeignete und zuverlässige Personen bestellt werden. Mitglieder der Geschäftsführung von Fördereinrichtungen, die aus Mitteln der Stiftung begünstigt werden, können nicht Mitglieder des Stiftungsrats sein.
@@ -100,22 +100,23 @@ jeweils auf die Dauer von fünf Jahren zu bestellen. Eine einmalige Wiederbestel
 - 2. durch Zurücklegung der Funktion oder
 - 3. durch Abberufung gemäß Abs. 4.
 Im Fall der Z 2 und 3 ist vom jeweiligen Bestellungsberechtigten unverzüglich ein neues Mitglied für die Dauer der restlichen Funktionsperiode des ausgeschiedenen Mitglieds zu bestellen.
-(4) Die in Abs. 1 Z 1 bis 4 genannten Bundesminister und die Oesterreichische Nationalbank haben von ihnen bestellte Mitglieder des Stiftungsrats abzuberufen, wenn
+(4) Die in Abs. 1 Z 1 bis 4 genannten Bundesministerinnen und Bundesminister und die Oesterreichische Nationalbank haben von ihnen bestellte Mitglieder des Stiftungsrats abzuberufen, wenn
 - 1. eine Voraussetzung für die Bestellung wegfällt,
 - 2. nachträglich hervorkommt, dass eine Bestellungsvoraussetzung nicht gegeben war,
 - 3. dauernde Unfähigkeit zur Ausübung der Funktion eintritt oder
 - 4. grobe Pflichtverletzung vorliegt.
-(5) Den Mitgliedern des Stiftungsrats gebührt eine angemessene Vergütung, deren Höhe vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit festzusetzen ist.
+(5) Den Mitgliedern des Stiftungsrats gebührt eine angemessene Vergütung, deren Höhe von der Bundesministerin oder dem Bundesminister für Finanzen im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort festzusetzen ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40048176","since":"2003-12-31"} -->
+<!-- {"label":"§ 10","id":"NOR40201791","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
-§ 10. (1) Den Vorsitz im Stiftungsrat führen jährlich wechselnd die vom Bundesminister für Finanzen und vom Bundesminister für Wirtschaft und Arbeit bestellten Mitglieder des Stiftungsrats. Der Vorsitzende des Stiftungsrats, im Fall von dessen Verhinderung sein Stellvertreter, hat unter Angabe der Tagesordnung mindestens einmal in jedem Kalendervierteljahr sowie bei wichtigem Anlass unverzüglich eine Sitzung des Stiftungsrats einzuberufen. Die Sitzung muss binnen zwei Wochen nach der Einberufung stattfinden.
-(2) Jedes Mitglied des Stiftungsrats, der Stiftungsvorstand sowie der Bundesminister für Finanzen und der Bundesminister für Wirtschaft und Arbeit können aus wichtigem Anlass die unverzügliche Einberufung einer Sitzung des Stiftungsrats verlangen.
-(3) Der Vorsitzende hat die Entscheidungen des Stiftungsrats gemäß § 11 Abs. 1 Z 1 und 2 unter Einbindung der anderen Mitglieder des Stiftungsrats vorzubereiten. Er kann sich dabei der Geschäftsstelle des Rates für Forschung und Technologieentwicklung bedienen. Die erste Sitzung des Stiftungsrates ist von den vom Bundesminister für Finanzen und vom Bundesminister für Wirtschaft und Arbeit bestellten Mitgliedern des Stiftungsrats gemeinsam einzuberufen.
+**Organisation des Stiftungsrats**
+§ 10. (1) Den Vorsitz im Stiftungsrat führen jährlich wechselnd die von der Bundesministerin oder dem Bundesminister für Finanzen und von der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort bestellten Mitglieder des Stiftungsrats. Der Vorsitzende des Stiftungsrats, im Fall von dessen Verhinderung sein Stellvertreter, hat unter Angabe der Tagesordnung mindestens einmal in jedem Kalendervierteljahr sowie bei wichtigem Anlass unverzüglich eine Sitzung des Stiftungsrats einzuberufen. Die Sitzung muss binnen zwei Wochen nach der Einberufung stattfinden.
+(2) Jedes Mitglied des Stiftungsrats, der Stiftungsvorstand sowie die Bundesministerin oder der Bundesminister für Finanzen und die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort können aus wichtigem Anlass die unverzügliche Einberufung einer Sitzung des Stiftungsrats verlangen.
+(3) Der Vorsitzende hat die Entscheidungen des Stiftungsrats gemäß § 11 Abs. 1 Z 1 und 2 unter Einbindung der anderen Mitglieder des Stiftungsrats vorzubereiten. Er kann sich dabei der Geschäftsstelle des Rates für Forschung und Technologieentwicklung bedienen. Die erste Sitzung des Stiftungsrates ist von den von der Bundesministerin oder dem Bundesminister für Finanzen und von der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort bestellten Mitgliedern des Stiftungsrats gemeinsam einzuberufen.
 (4) Der Stiftungsrat ist beschlussfähig, wenn mindestens drei stimmberechtigte Mitglieder, darunter der Vorsitzende oder dessen Stellvertreter, anwesend sind. Ein Mitglied des Stiftungsrats kann sich durch ein anderes Mitglied vertreten lassen. Beschlüsse des Stiftungsrats bedürfen der Einstimmigkeit. Eine Stimmenthaltung ist nicht zulässig.
 (5) Umlaufbeschlüsse sind nur in begründeten Ausnahmefällen und wenn kein Mitglied des Stiftungsrats widerspricht, zulässig. Abs. 4 gilt sinngemäß. Umlaufbeschlüsse sind vom Vorsitzenden (Stellvertreter) schriftlich fest zu halten, über das Ergebnis der Beschlussfassung ist in der nächstfolgenden Sitzung des Stiftungsrats Bericht zu erstatten.
-(6) Über die Sitzungen des Stiftungsrats ist ein Protokoll zu führen, welches den Mitgliedern des Stiftungsrats sowie den in § 9 Abs. 1 Z 1 bis 4 genannten Bundesministern zu übermitteln ist. Das Protokoll ist vom Vorsitzführenden zu unterzeichnen.
+(6) Über die Sitzungen des Stiftungsrats ist ein Protokoll zu führen, welches den Mitgliedern des Stiftungsrats sowie den in § 9 Abs. 1 Z 1 bis 4 genannten Bundesministerinnen oder Bundesministern zu übermitteln ist. Das Protokoll ist vom Vorsitzführenden zu unterzeichnen.
 (7) Der Stiftungsrat hat sich eine Geschäftsordnung zu geben.
 
 ## § 11
@@ -159,12 +160,12 @@ Im Fall der Z 2 und 3 ist vom jeweiligen Bestellungsberechtigten unverzüglich e
 § 14. Die Mitglieder des Stiftungsvorstands und Stiftungsrats sowie alle sonst für die Stiftung tätigen Personen sind über alle ihnen ausschließlich aus ihrer Tätigkeit oder Funktion bekannt gewordenen vertraulichen Tatsachen zur Verschwiegenheit verpflichtet, soweit nicht auf Grund von Auskunftspflichten im Rahmen eines Bundesgesetzes über diese Tatsachen Auskunft zu erteilen ist. Diese Verschwiegenheitspflicht besteht auch nach dem Ausscheiden aus Organfunktionen sowie nach Beendigung der sonstigen Tätigkeit für die Stiftung weiter.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40194656","since":"2017-07-15","amended_by":"BGBl. I Nr. 81/2017"} -->
+<!-- {"label":"§ 15","id":"NOR40201793","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Rechnungslegung**
 § 15. (1) Der Stiftungsvorstand hat für das vergangene Geschäftsjahr den Jahresabschluss in Form der Jahresbilanz und der Gewinn- und Verlustrechnung samt Anhang und einen Lagebericht unter Beachtung der Fristen gemäß Abs. 3 aufzustellen. Im Übrigen sind die Bestimmungen des dritten Buches des Handelsgesetzbuches – HGB, DRGBl. 1897 S 219, auf den Jahresabschluss anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt ist. Im Lagebericht ist auch auf die Erfüllung des Stiftungszwecks einzugehen.
 (2) Der Jahresabschluss und der Lagebericht sind von einem Wirtschaftsprüfer oder einer Wirtschaftsprüfungsgesellschaft als Stiftungsprüfer zu prüfen. § 273 UGB ist mit Ausnahme von Abs. 3 anzuwenden. Das URG ist nicht anzuwenden.
-(3) Der geprüfte Jahresabschluss samt Lagebericht ist vom Stiftungsvorstand dem Stiftungsrat innerhalb von fünf Monaten nach Ablauf des vorangegangenen Geschäftsjahres zur Genehmigung vorzulegen. Die Beschlussfassung des Stiftungsrats über die Genehmigung des Jahresabschlusses samt Lagebericht hat so rechtzeitig zu erfolgen, dass der Stiftungsvorstand den Jahresabschluss samt Lagebericht dem Bundesminister für Finanzen und dem Bundesminister für Wirtschaft und Arbeit innerhalb von sechs Monaten nach Ablauf des vorangegangenen Geschäftsjahres übermitteln kann.
+(3) Der geprüfte Jahresabschluss samt Lagebericht ist vom Stiftungsvorstand dem Stiftungsrat innerhalb von fünf Monaten nach Ablauf des vorangegangenen Geschäftsjahres zur Genehmigung vorzulegen. Die Beschlussfassung des Stiftungsrats über die Genehmigung des Jahresabschlusses samt Lagebericht hat so rechtzeitig zu erfolgen, dass der Stiftungsvorstand den Jahresabschluss samt Lagebericht der Bundesministerin oder dem Bundesminister für Finanzen und der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort innerhalb von sechs Monaten nach Ablauf des vorangegangenen Geschäftsjahres übermitteln kann.
 (4) Der Stiftungsrat hat die Mitglieder des Stiftungsvorstands zu entlasten, wenn der Jahresabschluss und der Lagebericht genehmigt wurden, die Geschäftsführung im abgelaufenen Geschäftsjahr jeweils ordnungsgemäß erfolgt ist und der Entlastung keine im abgelaufenen Geschäftsjahr gesetzte grobe Pflichtverletzung entgegensteht.
 (5) Das Geschäftsjahr der Stiftung ist das Kalenderjahr. Das erste Geschäftsjahr der Stiftung beginnt mit der Errichtung der Stiftung und endet am 31. Dezember desselben Jahres.
 (6) Der Stiftungsvorstand hat den geprüften und vom Stiftungsrat genehmigten Jahresabschluss und den Lagebericht im Internet zu veröffentlichen und eine Hinweisbekanntmachung mit Angabe der Internetadresse der Stiftung im Amtsblatt zur Wiener Zeitung oder einem anderen im gesamten Bundesgebiet erhältlichen Bekanntmachungsblatt zu veranlassen. Der Jahresabschluss und der Lagebericht sind jeweils bis zur Veröffentlichung des nächstfolgenden Jahresabschlusses zur Einsicht im Internet bereit zu halten.
@@ -193,15 +194,16 @@ Im Fall der Z 2 und 3 ist vom jeweiligen Bestellungsberechtigten unverzüglich e
 § 19. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher oder weiblicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40194657","since":"2017-07-15","amended_by":"BGBl. I Nr. 81/2017"} -->
+<!-- {"label":"§ 20","id":"NOR40201796","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **In-Kraft-Treten**
 § 20. (1) § 4 Abs. 5 tritt mit 1. Dezember 2003 in Kraft. Die übrigen Bestimmungen dieses Bundesgesetzes treten mit 31. Dezember 2003 in Kraft.
 (2) § 4 Abs. 5 Z 3 gilt befristet auf die Dauer von drei Jahren von 2018 bis 2020.
 (3) Überwiesene Beträge gemäß § 4 Abs. 5 Z 3 mindern die gemäß § 72 Abs. 1 des Nationalbankgesetzes 1984 – NBG in der Fassung BGBl I Nr. 159/2015 berechnete Körperschaftsteuerbemessungsgrundlage der Oesterreichische Nationalbank für die Veranlagungszeiträume 2018 bis 2020.
+(4) § 12 sowie die §§ 18 und 19 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40048187","since":"2003-12-31"} -->
+<!-- {"label":"§ 21","id":"NOR40201797","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Vollziehung**
-§ 21. Mit der Vollziehung des § 4 Abs. 2 Z 1 und des § 4 Abs. 3 und 5 ist der Bundesminister für Finanzen, mit der Vollziehung des § 4 Abs. 2 Z 2 der Bundesminister für Wirtschaft und Arbeit betraut. Mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes sind der Bundesminister für Finanzen und der Bundesminister für Wirtschaft und Arbeit betraut.
+§ 21. Mit der Vollziehung des § 4 Abs. 2 Z 1 und des § 4 Abs. 3 und 5 ist die Bundesministerin oder der Bundesminister für Finanzen, mit der Vollziehung des § 4 Abs. 2 Z 2 die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort betraut. Mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes sind die Bundesministerin oder der Bundesminister für Finanzen und die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort betraut.
