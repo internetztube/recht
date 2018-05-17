@@ -13,18 +13,19 @@ language_status: "official"
 # Fachhochschulgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40129962","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40202193","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
-**1. ABSCHNITT**
+**1. Abschnitt**
+**Allgemeiner Teil**
 **Anwendungsbereich**
 § 1. Dieses Bundesgesetz regelt die Durchführung von Fachhochschul-Studiengängen und Lehrgängen zur Weiterbildung sowie die Verleihung der Bezeichnung „Fachhochschule“.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40196350","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40201685","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Erhalter**
 § 2. (1) Erhalter von Fachhochschul-Studiengängen können der Bund und andere juristische Personen des öffentlichen Rechts sein. Juristische Personen des privaten Rechts können Erhalter von Fachhochschul-Studiengängen sein, soweit deren Unternehmensgegenstand überwiegend die Errichtung, Erhaltung und der Betrieb von Fachhochschul-Studiengängen ist.
-(2) Die Erhalter sind berechtigt, von ordentlichen Studierenden einen Studienbeitrag in Höhe von höchstens 363,36 Euro je Semester einzuheben. Von Studierenden aus Drittstaaten, die nicht unter die Personengruppen gemäß der Personengruppenverordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers und der Bundesministerin oder des Bundesministers für Bildung, fallen und die über eine Aufenthaltsberechtigung für Studierende gemäß § 64 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen, dürfen höchstens kostendeckende Beiträge eingehoben werden. Die betragliche Einschränkung des ersten Satzes gilt nicht für Bildungsaktivitäten von Erhaltern, die ausschließlich in Drittstaaten angeboten und durchgeführt werden.
+(2) Die Erhalter sind berechtigt, von ordentlichen Studierenden einen Studienbeitrag in Höhe von höchstens 363,36 Euro je Semester einzuheben. Von Studierenden aus Drittstaaten, die nicht unter die Personengruppen gemäß der Personengruppenverordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers fallen und die über eine Aufenthaltsberechtigung für Studierende gemäß § 64 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen, dürfen höchstens kostendeckende Beiträge eingehoben werden. Die betragliche Einschränkung des ersten Satzes gilt nicht für Bildungsaktivitäten von Erhaltern, die ausschließlich in Drittstaaten angeboten und durchgeführt werden.
 (3) Die Erhalter haben zur Leistungs- und Qualitätssicherung ein eigenes Qualitätsmanagementsystem aufzubauen.
 (4) Die Einhebung von pauschalierten Kostenbeiträgen für Materialien, Sachmittel und sonstige Serviceleistungen, die den laufenden, regulären Betrieb eines Studienganges betreffen, ist unzulässig. Darüber hinaus gehende, tatsächlich anfallende Kosten sind individuell zwischen Erhalter und Studierenden zu verrechnen.
 (5) Die Erhalter haben die Gleichstellung von Frauen und Männern sowie die Frauenförderung zu beachten. Bei der Zusammensetzung der Gremien ist ein ausgewogenes Verhältnis von Frauen und Männern anzustreben. Erhalter in der Form juristischer Personen des privaten Rechts haben das Bundesgesetz über die Gleichbehandlung (Gleichbehandlungsgesetz – GlBG), BGBl. I Nr. 66/2004, zu beachten.
@@ -143,9 +144,10 @@ language_status: "official"
 (4) § 98 ArbVG (personelles Informationsrecht) gilt auch für die Gruppe der nebenberuflich tätigen Personen, selbst wenn ein freies Dienstverhältnis oder eine selbständige Tätigkeit vorliegt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40129969","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 8","id":"NOR40201687","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **2. Abschnitt**
+**Akkreditierungsvoraussetzungen und organisatorische Angelegenheiten**
 **Akkreditierungsvoraussetzungen**
 § 8. (1) Ein Antrag auf Akkreditierung als Fachhochschuleinrichtung und eines Studienganges als Fachhochschul-Studiengang ist an die Agentur für Qualitätssicherung und Akkreditierung Austria zu richten.
 (2) Zur Erlangung der Akkreditierung als Fachhochschuleinrichtung sowie für die Dauer der Akkreditierung muss der Erhalter folgende Voraussetzungen erfüllen:
@@ -330,9 +332,10 @@ Mit ausgezeichnetem Erfolg bestanden: für eine herausragende Prüfungsleistung.
 (5) An Fachhochschulen eingerichtete Kollegien führen die Bezeichnung „Fachhochschulkollegium“.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40129987","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 23","id":"NOR40202194","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **4. Abschnitt**
+**Schlussbestimmungen**
 **Berichtswesen**
 § 23. (1) Zur Erfüllung ihrer Aufgaben ist die Agentur für Qualitätssicherung und Akkreditierung Austria ermächtigt, den Erhaltern von Fachhochschul-Studiengängen Vorgaben zur Bereitstellung von Informationen über die laufende Entwicklung zu machen.
 (2) Die Erhalter haben der Agentur für Qualitätssicherung und Akkreditierung Austria jährlich bis Ende Mai einen Bericht über die Entwicklung im abgelaufenen Berichtsjahr vorzulegen, der jedenfalls folgende Inhalte umfasst:
@@ -359,14 +362,14 @@ Mit ausgezeichnetem Erfolg bestanden: für eine herausragende Prüfungsleistung.
 unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung, die von der örtlich zuständigen Bezirksverwaltungsbehörde mit einer Geldstrafe von bis zu 15 000 € zu bestrafen ist.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40196353","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 25","id":"NOR40201690","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Vollziehung**
-§ 25. (1) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft betraut.
+§ 25. (1) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung betraut.
 (2) Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze sind Verweisungen auf die jeweils geltende Fassung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40196354","since":"2017-08-02","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 26","id":"NOR40201691","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Inkrafttreten**
 § 26. (1) Dieses Bundesgesetz tritt, soweit in Abs. 2 nichts anderes bestimmt ist, mit 1. Oktober 1993 in Kraft.
@@ -378,6 +381,7 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (7) § 10 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft.
 (8) § 10 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2016 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (9) Die Änderungen des Inhaltsverzeichnisses, § 2 Abs. 2, § 3 Abs. 2 Z 6, 10 und 11, § 3a, § 3b, § 4 Abs. 5 Z 2, § 4 Abs. 5a, § 5 und § 25 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2017 treten mit 1. Oktober 2017 in Kraft.
+(10) § 1, § 4 Abs. 11, § 13 Abs. 8, § 23 Abs. 4 und 5, § 23a samt Überschrift sowie § 27 Abs. 15 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40196355","since":"2017-08-02","amended_by":"BGBl. I Nr. 129/2017"} -->
