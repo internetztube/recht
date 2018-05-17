@@ -252,13 +252,14 @@ Für jedes Mitglied ist ein stellvertretendes Mitglied zu nominieren.
 § 28a. Alle im Verfahren nach diesem Bundesgesetz erforderlichen Schriften sind von den Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40192691","since":"2017-01-01","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 29","id":"NOR40201745","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Inkrafttreten**
 § 29. (1) Das Inhaltsverzeichnis, der 1. Abschnitt, die §§ 4 bis 9 und 11 sowie der 3. und 6. Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2017 treten mit 1. Jänner 2017 in Kraft.
 (2) § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2016 tritt rückwirkend mit 1. Jänner 2017 außer Kraft und in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2017 mit 1. Jänner 2018 in Kraft.
 (3) § 10 sowie der 4. und 5. Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2017, treten mit 1. Juli 2018 in Kraft.
 (4) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Sie treten frühestens mit 1. Juli 2018 in Kraft.
+(5) § 15 Abs. 1 2. Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018, tritt mit 1. Juli 2018 in Kraft.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40186872","since":"2017-01-01"} -->
