@@ -44,13 +44,13 @@ wird ein „Fonds zur Förderung der wissenschaftlichen Forschung“ (in weitere
 - 6. sonstige Einnahmen.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40173544","since":"2015-10-01","amended_by":"BGBl. I Nr. 110/2015"} -->
+<!-- {"label":"§ 2b","id":"NOR40201695","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Aufgaben des Wissenschaftsfonds**
 § 2b. Dem Wissenschaftsfonds obliegen nachstehende Aufgaben:
 - 1. Förderung von wissenschaftlichen Forschungsvorhaben einzelner oder mehrerer natürlicher oder juristischer Personen auf jede geeignete Weise,
 - 2. widmungsgemäße Verwaltung der dem Wissenschaftsfonds zufließenden Mittel (§ 2a),
-- 3. jährliche Erstattung eines Berichtes über die Tätigkeit des Fonds im abgelaufenen Kalenderjahr und über die Lage der wissenschaftlichen Forschung (§ 2) sowie deren für das jeweils nächste Kalenderjahr zu erwartenden Bedarfe einschließlich einer längerfristigen Vorausschau über die Bedarfe der wissenschaftlichen Forschung, insbesondere unter Bedachtnahme auf deren kulturelle, soziale, wirtschaftliche und ökologische Bedeutung; der Bericht ist der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft bis 31. März eines jeden Jahres vorzulegen,
+- 3. jährliche Erstattung eines Berichtes über die Tätigkeit des Fonds im abgelaufenen Kalenderjahr und über die Lage der wissenschaftlichen Forschung (§ 2) sowie deren für das jeweils nächste Kalenderjahr zu erwartenden Bedarfe einschließlich einer längerfristigen Vorausschau über die Bedarfe der wissenschaftlichen Forschung, insbesondere unter Bedachtnahme auf deren kulturelle, soziale, wirtschaftliche und ökologische Bedeutung; der Bericht ist der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung bis 31. März eines jeden Jahres vorzulegen,
 - 4. Sensibilisierung der Öffentlichkeit für die Bedeutung der wissenschaftlichen Forschung und der Entwicklung und Erschließung der Künste und ihrer Förderung, insbesondere durch neue Formen partizipativer Kommunikation,
 - 5. Abwicklung von Forschungsförderungen und Durchführung von Programmen auf vertraglicher Basis im Namen und auf Rechnung des Bundes nach Maßgabe von gesondert bereitzustellenden finanziellen Mitteln oder im Namen und auf Rechnung Dritter sowie
 - 6. Teilnahme an gemeinsamen europäischen und internationalen Programmen und Förderungsinstrumenten im Rahmen seines Wirkungsbereichs sowie im Auftrag der jeweils zuständigen Bundesministerin oder des jeweils zuständigen Bundesministers.
@@ -62,10 +62,10 @@ wird ein „Fonds zur Förderung der wissenschaftlichen Forschung“ (in weitere
 § 2c. Die Organe sowie die Dienststellen des Bundes und der Länder, die gesetzlichen Interessenvertretungen und die Universitäten sind verpflichtet, dem Wissenschaftsfonds auf Verlangen die zur Erfüllung seiner Obliegenheiten erforderlichen Auskünfte zu erteilen und ihn in seiner Wirksamkeit zu unterstützen.
 
 ## § 2d
-<!-- {"label":"§ 2d","id":"NOR40173546","since":"2015-10-01","amended_by":"BGBl. I Nr. 110/2015"} -->
+<!-- {"label":"§ 2d","id":"NOR40202200","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Aufsicht über den Wissenschaftsfonds**
-§ 2d. (1) Der Wissenschaftsfonds wird bei seiner Geschäftsführung und Gebarung von der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft beaufsichtigt. Die Aufsicht umfasst die Sorge für die Gesetzmäßigkeit der Führung der Geschäfte und die Aufrechterhaltung des ordnungsgemäßen Ganges der Verwaltung sowie die Kontrolle der Gebarung. Die Aufsichtsbehörde hat Beschlüsse der Organe des Wissenschaftsfonds, die nicht ihrer Genehmigung bedürfen, mit Bescheid aufzuheben, wenn sie bestehenden Vorschriften widersprechen. Die Organe des Wissenschaftsfonds sind in einem solchen Falle verhalten, den der Rechtsanschauung der Aufsichtsbehörde entsprechenden Rechtszustand mit den ihnen rechtlich zu Gebote stehenden Mitteln unverzüglich herzustellen.
+§ 2d. (1) Der Wissenschaftsfonds wird bei seiner Geschäftsführung und Gebarung von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung beaufsichtigt. Die Aufsicht umfasst die Sorge für die Gesetzmäßigkeit der Führung der Geschäfte und die Aufrechterhaltung des ordnungsgemäßen Ganges der Verwaltung sowie die Kontrolle der Gebarung. Die Aufsichtsbehörde hat Beschlüsse der Organe des Wissenschaftsfonds, die nicht ihrer Genehmigung bedürfen, mit Bescheid aufzuheben, wenn sie bestehenden Vorschriften widersprechen. Die Organe des Wissenschaftsfonds sind in einem solchen Falle verhalten, den der Rechtsanschauung der Aufsichtsbehörde entsprechenden Rechtszustand mit den ihnen rechtlich zu Gebote stehenden Mitteln unverzüglich herzustellen.
 (2) In folgenden Angelegenheiten bedürfen die Beschlüsse der Organe des Wissenschaftsfonds der Genehmigung der Aufsichtsbehörde:
 - 1. Jahresabschluss und Jahresvoranschlag,
 - 2. Abschluss von Rechtsgeschäften, die eine dauernde oder mehrjährige Belastung des Fonds zum Gegenstand haben, sofern diese Verpflichtungen nicht
@@ -87,10 +87,10 @@ anzustreben.
 (3) Die Programme sind der Aufsichtsbehörde zur Genehmigung vorzulegen. Die Aufsichtsbehörde hat sich bei der Genehmigung der Programme mit der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie abzustimmen. Die Vorlage der Arbeitsprogramme hat bis zum 30. September eines jeden Jahres zu erfolgen. Das Mehrjahresprogramm ist der Öffentlichkeit zugänglich zu machen und der Präsidentin oder dem Präsidenten des Nationalrates zur Information der Abgeordneten zu übermitteln.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40173547","since":"2015-10-01","amended_by":"BGBl. I Nr. 110/2015"} -->
+<!-- {"label":"§ 3a","id":"NOR40201697","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Berichtswesen**
-§ 3a. (1) Der Wissenschaftsfonds hat in allen Angelegenheiten, die nach diesem Bundesgesetz in seinen Wirkungsbereich fallen, der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft auf Ersuchen Berichte und Vorschläge zu erstatten und die für die Wahrnehmung ihrer oder seiner Verantwortung, wie insbesondere zur Erfüllung der Planungs-, Strategie- und Controllingaufgaben, notwendigen Daten zur Verfügung zu stellen. Die erteilten Förderungen sind gemäß § 7 des Forschungsorganisationsgesetzes, BGBl. Nr. 341/1981, der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft zur Kenntnis zu bringen.
+§ 3a. (1) Der Wissenschaftsfonds hat in allen Angelegenheiten, die nach diesem Bundesgesetz in seinen Wirkungsbereich fallen, der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung auf Ersuchen Berichte und Vorschläge zu erstatten und die für die Wahrnehmung ihrer oder seiner Verantwortung, wie insbesondere zur Erfüllung der Planungs-, Strategie- und Controllingaufgaben, notwendigen Daten zur Verfügung zu stellen. Die erteilten Förderungen sind gemäß § 7 des Forschungsorganisationsgesetzes, BGBl. Nr. 341/1981, der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft zur Kenntnis zu bringen.
 (2) Der Wissenschaftsfonds hat Vorsorge für eine geeignete Verbreitung und Verwertung der Ergebnisse der geförderten Forschungsvorhaben zu treffen, soweit nicht aus Gründen der Landesverteidigung oder gemäß § 13 des Patentgesetzes 1970, BGBl. Nr. 259/1970, eine Geheimhaltung geboten oder unter Bedachtnahme auf die Wahrung von Geschäftsgeheimnissen eine Veröffentlichung nicht zweckmäßig ist.
 
 ## § 3b
@@ -147,10 +147,10 @@ bestimmte Aufgaben übertragen wurden.
 - (6) Im Falle widersprechender Weisungen hat in Angelegenheiten des Aufsichtsrates dieser und in allen anderen Angelegenheiten das Präsidium zu entscheiden.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40173532","since":"2015-10-01","amended_by":"BGBl. I Nr. 110/2015"} -->
+<!-- {"label":"§ 4a","id":"NOR40201699","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Vergütung**
-§ 4a. Die Mitglieder der in § 4 angeführten Organe haben Anspruch auf Vergütung der notwendigen Auslagen und Fahrtkosten. Mit Ausnahme der Tätigkeit der Präsidentin bzw. des Präsidenten (§ 8a Abs. 1 Z 1) sowie der kaufmännischen Vizepräsidentin bzw. dem kaufmännischen Vizepräsidenten (§ 8a Abs. 1 Z 2) ist die Tätigkeit der Organe des Wissenschaftsfonds ehrenamtlich. Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat mit Verordnung eine angemessene Aufwandsentschädigung für die Mitglieder des Aufsichtsrates vorzusehen.
+§ 4a. Die Mitglieder der in § 4 angeführten Organe haben Anspruch auf Vergütung der notwendigen Auslagen und Fahrtkosten. Mit Ausnahme der Tätigkeit der Präsidentin bzw. des Präsidenten (§ 8a Abs. 1 Z 1) sowie der kaufmännischen Vizepräsidentin bzw. dem kaufmännischen Vizepräsidenten (§ 8a Abs. 1 Z 2) ist die Tätigkeit der Organe des Wissenschaftsfonds ehrenamtlich. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat mit Verordnung eine angemessene Aufwandsentschädigung für die Mitglieder des Aufsichtsrates vorzusehen.
 
 ## § 4b
 <!-- {"label":"§ 4b","id":"NOR40173552","since":"2015-10-01","amended_by":"BGBl. I Nr. 110/2015"} -->
@@ -182,7 +182,7 @@ bestimmte Aufgaben übertragen wurden.
 (2) Die Delegiertenversammlung sowie ihre Mitglieder haben das Recht, in den Fällen des § 7 Abs. 1 Z 7 innerhalb einer Frist von vierzehn Tagen, sofern nicht die Präsidentin oder der Präsident eine längere Frist bestimmt, zur geplanten Vorlage von Arbeits- und Mehrjahresprogrammen sowie Richtlinien (§ 8 Abs. 1 Z 4) Stellung zu nehmen.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40173534","since":"2015-10-01","amended_by":"BGBl. I Nr. 110/2015"} -->
+<!-- {"label":"§ 5a","id":"NOR40201700","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Mitglieder der Delegiertenversammlung**
 § 5a. (1) Der Delegiertenversammlung gehören als stimmberechtigte Mitglieder an:
@@ -197,7 +197,7 @@ bestimmte Aufgaben übertragen wurden.
 - 9. eine Vertreterin oder ein Vertreter der Österreichischen Privatuniversitäten Konferenz sowie
 - 10. eine Vertreterin oder ein Vertreter aus dem Bereich der außeruniversitären Forschung, die oder der von der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie ernannt wurde.
 (2) Der Delegiertenversammlung gehören als nicht stimmberechtigte Mitglieder an:
-- 1. eine Vertreterin oder ein Vertreter, die oder der von der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft ernannt wurde,
+- 1. eine Vertreterin oder ein Vertreter, die oder der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung ernannt wurde,
 - 2. eine Vertreterin oder ein Vertreter, die oder der von der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie ernannt wurde sowie
 - 3. die Mitglieder des Präsidiums (§ 8a).
 (3) Die in Abs. 1 angeführten Vertreterinnen oder Vertreter sind für jeweils vier Jahre zu entsenden. Für jedes dieser Mitglieder der Delegiertenversammlung ist eine Stellvertreterin oder ein Stellvertreter gleichfalls für vier Jahre zu entsenden. Jedes ordentliche oder stellvertretende Mitglied kann seine Funktion nur durch zwei aufeinanderfolgende Funktionsperioden ausüben; die Wiederentsendung für eine spätere Funktionsperiode ist zulässig.
@@ -249,7 +249,7 @@ Im Falle ihrer oder seiner Verhinderung wird sie oder er von einer wissenschaftl
 (2) Die Präsidentin oder der Präsident darf sich in einzelnen oder allen Angelegenheiten von einem Mitglied des Präsidiums vertreten lassen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40173537","since":"2015-10-01","amended_by":"BGBl. I Nr. 110/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40202201","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Aufgaben des Präsidiums**
 § 8. (1) Die Aufgaben des Präsidiums sind
@@ -260,10 +260,10 @@ Im Falle ihrer oder seiner Verhinderung wird sie oder er von einer wissenschaftl
   - c) die Wahl der Referentinnen und Referenten gemäß § 6a Abs. 2 Z 2,
 - 3. die Beschlussfassung in allen Angelegenheiten, die nicht ausdrücklich einem anderen Organ des Wissenschaftsfonds vorbehalten sind,
 - 4. die Beschlussfassung über Richtlinien für Förderungsprogramme des Wissenschaftsfonds sowie
-- 5. regelmäßige Berichte an die Bundesministerin oder den Bundesminister für Wissenschaft, Forschung und Wirtschaft.
+- 5. regelmäßige Berichte an die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung.
 (2) Soweit in diesem Bundesgesetz oder in der Geschäftsordnung nicht anderes bestimmt ist, handelt das Präsidium als Kollegialorgan unter dem Vorsitz der Präsidentin oder des Präsidenten.
 (3) Der kaufmännischen Vizepräsidentin oder dem kaufmännischen Vizepräsidenten sind die kaufmännischen und administrativen Aufgaben zu übertragen und zumindest folgende Aufgaben vorzubehalten:
-- 1. die elektronisch signierte Veröffentlichung der Richtlinien gemäß Abs. 1 Z 4 auf den Webseiten der Bundesministerin oder des Bundesministers für Wissenschaft, Forschung und Wirtschaft sowie des Wissenschaftsfonds zu veranlassen,
+- 1. die elektronisch signierte Veröffentlichung der Richtlinien gemäß Abs. 1 Z 4 auf den Webseiten der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung sowie des Wissenschaftsfonds zu veranlassen,
 - 2. die Einrichtung eines Beteiligungs- und Finanzcontrollings im Sinne der gemäß § 67 Abs. 2 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, erlassenen Verordnung,
 - 3. die zumindest vierteljährliche Information des Aufsichtsrates über
   - a) alle relevanten Fragen der Planung, der Risikolage und des Risikomanagements,
@@ -337,7 +337,7 @@ wobei die Aufsichtsbehörde mit Bescheid und der Aufsichtsrat mit Beschluss zu e
 § 8c. Das Präsidium hat sich zur Besorgung aller Geschäfte einer Geschäftsstelle zu bedienen, deren Leitung der Präsidentin oder dem Präsidenten obliegt. Näheres bestimmt die Geschäftsordnung.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40173538","since":"2015-10-01","amended_by":"BGBl. I Nr. 110/2015"} -->
+<!-- {"label":"§ 9","id":"NOR40201702","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Aufgaben des Aufsichtsrates**
 § 9. (1) Die Aufgaben des Aufsichtsrates sind
@@ -378,7 +378,7 @@ wobei die Aufsichtsbehörde mit Bescheid und der Aufsichtsrat mit Beschluss zu e
   - b) einer Rechnungsprüferin oder eines Rechnungsprüfers,
 - 7. die Abberufung von Mitgliedern des Präsidiums oder des gesamten Präsidiums gemäß § 8b,
 - 8. die Vertretung des Wissenschaftsfonds bei der Vornahme von Rechtsgeschäften mit dem Präsidium oder Mitgliedern des Präsidiums sowie
-- 9. die Information der Bundesministerin oder des Bundesministers für Wissenschaft, Forschung und Wirtschaft über Interessenkonflikte von Aufsichtsratsmitgliedern und deren Behandlung.
+- 9. die Information der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung über Interessenkonflikte von Aufsichtsratsmitgliedern und deren Behandlung.
 (2) Der Aufsichtsrat darf durch seine Tätigkeit nicht in wissenschaftliche Wertungen des Kuratoriums eingreifen.
 (3) Mitglieder des Aufsichtsrates sowie des Präsidiums dürfen unter Angabe des Zwecks und der Gründe verlangen, dass die Vorsitzende oder der Vorsitzende des Aufsichtsrates unverzüglich den Aufsichtsrat einberuft. Die Sitzung hat binnen zwei Wochen nach der Einberufung stattzufinden.
 (4) Wird einem von mindestens zwei Aufsichtsratsmitgliedern oder von der kaufmännischen Vizepräsidentin oder dem kaufmännischen Vizepräsidenten geäußerten Verlangen nicht entsprochen, so dürfen die Antragstellerinnen oder Antragsteller unter Mitteilung des Sachverhalts selbst den Aufsichtsrat einberufen.
@@ -395,19 +395,19 @@ wobei die Aufsichtsbehörde mit Bescheid und der Aufsichtsrat mit Beschluss zu e
 (3) Die Bildung von Ausschüssen ist zulässig. Werden Angelegenheiten des § 9 Abs. 1 Z 8 von einem Ausschuss behandelt, so hat die oder der Vorsitzende des Aufsichtsrates auch den Vorsitz in diesem Ausschuss zu übernehmen.
 
 ## § 9b
-<!-- {"label":"§ 9b","id":"NOR40173560","since":"2015-10-01","amended_by":"BGBl. I Nr. 110/2015"} -->
+<!-- {"label":"§ 9b","id":"NOR40201703","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Mitglieder des Aufsichtsrates**
 § 9b. (1) Der Aufsichtsrat besteht aus zehn Mitgliedern, wobei
 - 1. vier Mitglieder von der Delegiertenversammlung gewählt werden,
-- 2. drei Mitglieder von der Bundesministerin oder vom Bundesminister für Wissenschaft, Forschung und Wirtschaft entsendet werden,
+- 2. drei Mitglieder von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung entsendet werden,
 - 3. ein Mitglied von der Bundesministerin oder vom Bundesminister für Verkehr, Innovation und Technologie entsendet wird,
 - 4. ein Mitglied von den acht Mitgliedern gemäß Z 1 bis 3 gewählt wird und
 - 5. ein Mitglied, die oder der Vorsitzende des Betriebsrates des Wissenschaftsfonds oder eine vom Betriebsrat entsandte Vertreterin oder ein vom Betriebsrat entsandter Vertreter zu sein hat.
 (2) Kommt es innerhalb von sechs Wochen
 - 1. nach Wahl bzw. Entsendung der acht Mitglieder (Abs. 1 Z 1 bis 3) zu keiner Wahl des weiteren Mitglieds (Abs. 1 Z 4) oder
 - 2. nach Wahl bzw. Entsendung der neun Mitglieder (Abs. 1 Z 1 bis 4) zu keiner Wahl der oder des Vorsitzenden des Aufsichtsrates,
-hat die Aufsichtsbehörde eine angemessene Nachfrist zu setzen. Verstreicht diese ergebnislos, ist das Mitglied gemäß Abs. 1 Z 4 oder die oder der Vorsitzende des Aufsichtsrates von der Bundesministerin oder vom Bundesminister für Wissenschaft, Forschung und Wirtschaft auf Basis eines vom Rat für Forschung und Technologieentwicklung zu erstellenden Dreiervorschlages zu entsenden.
+hat die Aufsichtsbehörde eine angemessene Nachfrist zu setzen. Verstreicht diese ergebnislos, ist das Mitglied gemäß Abs. 1 Z 4 oder die oder der Vorsitzende des Aufsichtsrates von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung auf Basis eines vom Rat für Forschung und Technologieentwicklung zu erstellenden Dreiervorschlages zu entsenden.
 (3) Als Mitglied des Aufsichtsrates gemäß Abs. 1 Z 1 bis 4 dürfen nur Personen vorgeschlagen werden, die
 - 1. über die zur ordnungsgemäßen Wahrnehmung der Aufgaben erforderlichen Kenntnisse, Fähigkeiten und fachlichen Erfahrungen verfügen und in der Lage sind, die Aufgaben eines Aufsichtsratsmitgliedes wahrzunehmen,
 - 2. verantwortungsvolle Positionen, insbesondere in den Bereichen Wissenschaft, Kultur oder Wirtschaft, innehaben oder innehatten und
@@ -423,7 +423,7 @@ hat die Aufsichtsbehörde eine angemessene Nachfrist zu setzen. Verstreicht dies
 - 3. Personen, die eine der in Z 1 lit. e oder Z 2 genannten Funktionen in den letzten vier Jahren ausgeübt haben,
 - 4. Personen, die rechtskräftig wegen einer gerichtlich strafbaren Handlung verurteilt worden sind, die ihre berufliche Zuverlässigkeit in Frage stellt, sowie
 - 5. Personen, die bereits sechs oder mehr Aufsichtsratsmandate wahrnehmen.
-(5) Der Aufsichtsrat hat aus seinen Mitgliedern eine Vorsitzende oder einen Vorsitzenden und eine Stellvertreterin oder einen Stellvertreter zu wählen, wobei eine oder einer der beiden ein von der Bundesministerin oder vom Bundesminister für Wissenschaft, Forschung und Wirtschaft entsendetes Mitglied zu sein hat und die oder der Vorsitzende sowohl über wissenschaftliche Kompetenzen als auch über unternehmerische Erfahrung verfügen soll.
+(5) Der Aufsichtsrat hat aus seinen Mitgliedern eine Vorsitzende oder einen Vorsitzenden und eine Stellvertreterin oder einen Stellvertreter zu wählen, wobei eine oder einer der beiden ein von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung entsendetes Mitglied zu sein hat und die oder der Vorsitzende sowohl über wissenschaftliche Kompetenzen als auch über unternehmerische Erfahrung verfügen soll.
 (6) Die in Abs. 1 Z 1 bis 4 angeführten Mitglieder sind für jeweils vier Jahre zu wählen bzw. zu entsenden. Jedes Mitglied kann seine Funktion nur durch zwei aufeinanderfolgende Funktionsperioden ausüben; die Wiederwahl bzw. Wiederentsendung für eine spätere Funktionsperiode ist zulässig.
 (7) Dem Aufsichtsrat haben mindestens 50 vH Frauen anzugehören. Bei einer ungeraden Anzahl von Mitgliedern erfolgt die Berechnung, indem die Anzahl der Mitglieder rechnerisch um ein Mitglied zu reduzieren ist und der erforderliche Frauenanteil von dieser Anzahl zu bestimmen ist.
 
@@ -518,10 +518,10 @@ hat die Aufsichtsbehörde eine angemessene Nachfrist zu setzen. Verstreicht dies
 (7) Geht eine Beamtin oder Beamter ein befristetes Dienstverhältnis als Geschäftsführerin oder als Geschäftsführer mit dem FTE-Rat ein, so ist sie oder er für die Dauer ihres oder seines Dienstverhältnisses gegen Entfall der Bezüge beurlaubt. Die Beurlaubung einer Beamtin oder eines Beamten aus diesem Grund darf insgesamt zehn Jahre nicht übersteigen.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40088283","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
+<!-- {"label":"§ 17a","id":"NOR40201704","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
-§ 17a. (1) Die Ratsversammlung besteht einschließlich der oder des Vorsitzenden aus acht stimmberechtigten Mitgliedern. Weiters gehören der Ratsversammlung ohne Stimmrecht die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie, die Bundesministerin oder der Bundesminister für Wissenschaft und Forschung, die Bundesministerin oder der Bundesminister für Wirtschaft und Arbeit und die Bundesministerin oder der Bundesminister für Finanzen oder von diesen Bundesministerinnen oder Bundesministern entsandte Vertreterinnen oder Vertreter an.
-(2) Vier der stimmberechtigten Mitglieder werden von der Bundesministerin oder vom Bundesminister für Verkehr, Innovation und Technologie und vier von der Bundesministerin oder vom Bundesminister für Wissenschaft und Forschung für eine Funktionsperiode von fünf Jahren bestellt. Auf die Ausgewogenheit des Verhältnisses von Expertinnen und Experten aus dem Inland und dem Ausland sowie von Expertinnen und Experten aus dem Bereich der universitären und außeruniversitären Forschung bzw. der unternehmensbezogenen Forschung und Technologie ist zu achten. Eine einmalige Wiederbestellung ist zulässig. Bei Ausscheiden eines Mitglieds der Ratsversammlung ist von der gleichen Bundesministerin oder vom gleichen Bundesminister ein neues Mitglied ebenfalls für die Dauer von fünf Jahren zu bestellen.
+§ 17a. (1) Die Ratsversammlung besteht einschließlich der oder des Vorsitzenden aus acht stimmberechtigten Mitgliedern. Weiters gehören der Ratsversammlung ohne Stimmrecht die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie, die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung, die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort und die Bundesministerin oder der Bundesminister für Finanzen oder von diesen Bundesministerinnen oder Bundesministern entsandte Vertreterinnen oder Vertreter an.
+(2) Vier der stimmberechtigten Mitglieder werden von der Bundesministerin oder vom Bundesminister für Verkehr, Innovation und Technologie und vier von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung für eine Funktionsperiode von fünf Jahren bestellt. Auf die Ausgewogenheit des Verhältnisses von Expertinnen und Experten aus dem Inland und dem Ausland sowie von Expertinnen und Experten aus dem Bereich der universitären und außeruniversitären Forschung bzw. der unternehmensbezogenen Forschung und Technologie ist zu achten. Eine einmalige Wiederbestellung ist zulässig. Bei Ausscheiden eines Mitglieds der Ratsversammlung ist von der gleichen Bundesministerin oder vom gleichen Bundesminister ein neues Mitglied ebenfalls für die Dauer von fünf Jahren zu bestellen.
 (3) Die konstituierende Sitzung der Ratsversammlung wird von der Bundesministerin oder vom Bundesminister für Verkehr, Innovation und Technologie einberufen. Die Ratsversammlung wählt mit einfacher Stimmenmehrheit eine Vorsitzende oder einen Vorsitzenden und eine Stellvertreterin oder einen Stellvertreter der oder des Vorsitzenden aus der Mitte der acht stimmberechtigten Mitglieder.
 
 ## § 17b
@@ -571,11 +571,11 @@ hat die Aufsichtsbehörde eine angemessene Nachfrist zu setzen. Verstreicht dies
 § 17f. Der FTE-Rat wird beim Abschluss von Rechtsgeschäften durch die Geschäftsführung vertreten. In Ausübung der Aufgaben nach § 17b sowie bei Verträgen mit der Geschäftsführung vertritt die Vorsitzende oder der Vorsitzende der Ratsversammlung, im Verhinderungsfall ihre oder seine Stellvertreterin oder ihr oder sein Stellvertreter.
 
 ## § 17g
-<!-- {"label":"§ 17g","id":"NOR40088284","since":"2007-06-30","amended_by":"BGBl. I Nr. 36/2007"} -->
+<!-- {"label":"§ 17g","id":"NOR40201705","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 § 17g. (1) Die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie hat dem FTE-Rat nach Maßgabe der im jeweiligen Bundesfinanzgesetz vorgesehenen Mittel die zur Durchführung seiner Aufgaben notwendigen und angemessenen Mittel zur Verfügung zu stellen. Dafür hat der FTE-Rat bis längstens 31. Mai eines jeden Jahres der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie eine von der Ratsversammlung beschlossene Finanz- und Personalplanung für das nächste Jahr zur Genehmigung vorzulegen.
 (2) Wenn an Dritte (natürliche oder juristische Personen, die nicht dem Bund zuzuordnen sind) Leistungen erbracht werden, ist ein kostendeckendes Leistungsentgelt zu verrechnen.
-(3) Die Mitglieder der Ratsversammlung haben Anspruch auf eine angemessene Aufwandsentschädigung, die durch Verordnung der Bundesministerin oder des Bundesministers für Verkehr, Innovation und Technologie im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung und der Bundesministerin oder dem Bundesminister für Finanzen festzulegen ist.
+(3) Die Mitglieder der Ratsversammlung haben Anspruch auf eine angemessene Aufwandsentschädigung, die durch Verordnung der Bundesministerin oder des Bundesministers für Verkehr, Innovation und Technologie im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung und der Bundesministerin oder dem Bundesminister für Finanzen festzulegen ist.
 
 ## § 17h
 <!-- {"label":"§ 17h","id":"NOR40053667","since":"2004-07-15","amended_by":"BGBl. I Nr. 73/2004"} -->
@@ -598,7 +598,7 @@ hat die Aufsichtsbehörde eine angemessene Nachfrist zu setzen. Verstreicht dies
 § 28. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird und nichts anderes bestimmt ist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40173540","since":"2015-08-14","amended_by":"BGBl. I Nr. 110/2015"} -->
+<!-- {"label":"§ 29","id":"NOR40201706","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **In- und Außer-Kraft-Treten**
 § 29. (1) § 11 Abs. 1 lit. c letzter Halbsatz, § 17 Abs. 4 lit. b, § 25 Abs. 1 erster Satz, § 25 Abs. 4 sowie § 28 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
@@ -607,6 +607,7 @@ hat die Aufsichtsbehörde eine angemessene Nachfrist zu setzen. Verstreicht dies
 (4) Die § 1, § 2, § 3, § 4, § 4a, § 5 lit. d, § 5a, § 6, § 7, § 8, § 9, § 10, § 16b Abs. 1, § 16b Abs. 2 Z 1 bis 3 und Z 5, § 16e, § 16f, § 17, § 17a, § 17b, § 17c, § 17d, § 17e, § 17f, § 17g, § 18, § 19, § 21, § 22, § 24, § 25 und der V. Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2004, treten mit 1. September 2004 in Kraft.
 (5) Die §§ 1 bis 10, §§ 18 bis 25 sowie § 27 samt Überschrift in der Fassung des Budgetbegleitgesetzes 2009, BGBl. I Nr. 52/2009, treten mit Ablauf des 30. September 2015 außer Kraft.
 (6) Die §§ 1 bis 9c, die Überschrift des § 26, § 30 sowie § 31 in der Fassung der Wissenschaftsfonds-Novelle 2015, BGBl. I Nr. 110/2015, treten mit 1. Oktober 2015 in Kraft.
+(7) § 1, § 2d Abs. 3, § 3d Abs. 2 und § 8 Abs. 3 Z 5 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40173541","since":"2015-10-01","amended_by":"BGBl. I Nr. 110/2015"} -->
@@ -624,14 +625,14 @@ hat die Aufsichtsbehörde eine angemessene Nachfrist zu setzen. Verstreicht dies
 (10) Abweichend von den §§ 2d Abs. 2 Z 1, 8 Abs. 3 Z 4 und § 9 Abs. 1 Z 2 lit. a ist ein Jahresabschluss im Sinne des Dritten Buches des UGB spätestens für das Geschäftsjahr 2019 erforderlich. Für die Geschäftsjahre davor erfüllt auch ein Rechnungsabschluss im Sinne des § 5a Abs. 4 lit. a dieses Bundesgesetzes, in der Fassung des Budgetbegleitgesetzes 2009, BGBl. I Nr. 52/2009, die Anforderungen der §§ 2d Abs. 2 Z 1, 8 Abs. 3 Z 4 und § 9 Abs. 1 Z 2 lit. a dieses Bundesgesetzes in der Fassung der Wissenschaftsfonds-Novelle 2015, BGBl. I Nr. 110/2015.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40173542","since":"2015-10-01","amended_by":"BGBl. I Nr. 110/2015"} -->
+<!-- {"label":"§ 31","id":"NOR40201707","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Vollziehung**
 § 31. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich der §§ 1 und 24 die Bundesregierung;
-- 2. “hinsichtlich der §§ 11, 12, 13, 14, 15 Abs. 2 sowie 16 die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie oder die Bundesministerin oder der Bundesminister für Wirtschaft, Familie und Jugend für ihren Wirkungsbereich; hinsichtlich des § 15 Abs. 1 die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie oder die Bundesministerin oder der Bundesminister für Wirtschaft, Familie und Jugend für ihren Wirkungsbereich im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen;
-- 3. hinsichtlich des § 17g Abs. 3 die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung und der Bundesministerin oder dem Bundesminister für Finanzen;
+- 2. “hinsichtlich der §§ 11, 12, 13, 14, 15 Abs. 2 sowie 16 die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie oder die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort für ihren Wirkungsbereich; hinsichtlich des § 15 Abs. 1 die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie oder die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort für ihren Wirkungsbereich im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen;
+- 3. hinsichtlich des § 17g Abs. 3 die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung und der Bundesministerin oder dem Bundesminister für Finanzen;
 - 4. hinsichtlich des § 26 die Bundesministerin oder der Bundesminister für Finanzen und, soweit es sich dabei um Bundesverwaltungsabgaben handelt, die Bundeskanzlerin oder der Bundeskanzler;
-- 5. hinsichtlich der §§ 2 bis 9c sowie 30 die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft mit Ausnahme der individuellen Delegiertenernennungen gemäß § 5a Abs. 1 Z 10 sowie Abs. 2 Z 2 und der individuellen Mitgliederentsendungen gemäß § 9b Abs. 1 Z 3, soweit diese gemäß Z 7 erfolgen;
-- 6. hinsichtlich des § 28 die Bundesministerin oder der Bundesminister für Wissenschaft und Forschung und die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie und die Bundesministerin oder der Bundesminister für Wirtschaft, Familie und Jugend;
+- 5. hinsichtlich der §§ 2 bis 9c sowie 30 die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung mit Ausnahme der individuellen Delegiertenernennungen gemäß § 5a Abs. 1 Z 10 sowie Abs. 2 Z 2 und der individuellen Mitgliederentsendungen gemäß § 9b Abs. 1 Z 3, soweit diese gemäß Z 7 erfolgen;
+- 6. hinsichtlich des § 28 die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung und die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie und die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort;
 - 7. hinsichtlich der übrigen Bestimmungen die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie.
