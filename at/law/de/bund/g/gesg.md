@@ -301,9 +301,9 @@ Die Mitglieder des Aufsichtsrates sind gegenüber dem jeweils bestellenden Bunde
 (9) Für die Einbringung von rückständigen Beiträgen hat die Agentur überdies einen pauschalen Bearbeitungsbetrag in der Höhe von 25 Euro einzuheben. Für dessen Vorschreibung und Einhebung finden Abs. 1 bis 9 Anwendung.
 
 ## § 12b
-<!-- {"label":"§ 12b","id":"NOR40176703","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 12b","id":"NOR40201786","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
-§ 12b. (1) Zweckgebunden zur anteiligen Finanzierung der Aufgaben der Agentur nach § 6a Abs. 5 und § 8 Abs. 2 Z 13 und 15 haben die öffentlichen Apotheken für die Abgabe von Arzneimitteln für die Jahre 2016 bis 2018 eine jährliche Abgabe von jeweils 3,5 Millionen Euro zu entrichten.
+§ 12b. (1) Zweckgebunden zur anteiligen Finanzierung der Aufgaben der Agentur nach § 6a Abs. 5 und § 8 Abs. 2 Z 13 und 15 haben die öffentlichen Apotheken für die Abgabe von Arzneimitteln für die Jahre 2016 bis 2019 eine jährliche Abgabe von jeweils 3,5 Millionen Euro zu entrichten.
 (2) Die Österreichische Apothekerkammer hat von den abgabepflichtigen Konzessionsinhabern bzw. Fortbetriebsberechtigten gemäß § 15 des Apothekengesetzes, im Fall der Verpachtung von den Pächtern, sowie für juristische Personen, die gemäß § 61 des Apothekengesetzes die Berechtigung zum Betrieb einer öffentlichen Apotheke besitzen, im Wege eines Zuschlags zur Kammerumlage den auf die Abgabepflichtigen entfallenden Betrag einzuheben. Die Abgabe ist von der Österreichischen Apothekerkammer auf der Grundlage des Umsatzes der öffentlichen Apotheke des Abgabepflichtigen im jeweils vorangegangenen Jahr in Relation zum gesamten Umsatz aller öffentlichen Apotheken zu ermitteln und dem Abgabepflichtigen mit dem Umlagenbescheid vorzuschreiben.
 (3) Die Österreichische Apothekerkammer ist verpflichtet, die Daten so aufbereitet bereit zu halten, dass die Höhe der Abgabe im Wege einer aufsichtsbehördlichen Einschau jederzeit nachvollzogen werden kann. Die Abgabepflichtigen sind verpflichtet, der Österreichischen Apothekerkammer die für die Bemessung der Abgabe erforderlichen Daten bekannt zu geben und die notwendigen Auskünfte zu erteilen sowie die erforderlichen Unterlagen zur Verfügung zu stellen.
 (4) Diese Abgabe ist eine ausschließliche Bundesabgabe und durch die Österreichische Apothekerkammer bis längstens 30. September eines jeden Jahres an die Agentur unter gleichzeitiger Verständigung des Bundesamtes für Sicherheit im Gesundheitswesen abzuführen.
@@ -412,7 +412,7 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (10) Die Bestimmungen des ArbIG finden auf die Arbeitsstätten der Agentur, die im Zusammenhang mit dem Bereich nach § 8 Abs. 2 Z 13 bis 15 stehen, erst ab 1. Jänner 2007 Anwendung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40176701","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 19","id":"NOR40201787","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Schlussbestimmungen**
 § 19. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
@@ -444,8 +444,9 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (25) § 12 Abs. 1a und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2011 tritt mit 1. Jänner 2012 in Kraft.
 (26) § 6a Abs. 2, 3 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 treten mit 1. Jänner 2014 in Kraft.
 (26) Die Methoden für Saatgut und Sorten gemäß § 5 Saatgutgesetz 1997 sind Verordnungen des Bundesamtes für Ernährungssicherheit. Diese sind gemäß § 6 Abs. 7 in den Amtlichen Nachrichten des Bundesamtes für Ernährungssicherheit kundzumachen. Die Bestimmung des § 19 Abs. 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2013 tritt mit 1. Juli 2013 in Kraft.
-(27) Abweichend von § 12 Abs. 1a beträgt die Erhöhung der Basiszuwendung für die Jahre 2016 bis 2019 17,175 Millionen Euro.
+(27) Abweichend von § 12 Abs. 1a beträgt die Erhöhung der Basiszuwendung für die Jahre 2016 bis 2023 17,175 Millionen Euro.
 (27) § 8 Abs. 2 Z 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2015 tritt mit 1. Jänner 2016 in Kraft.
+(28) Die Änderungen in § 6a Abs. 5 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 treten mit 1. Jänner 2006, die Änderungen in § 12b Abs. 1 und § 19 Abs. 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40191838","since":"2017-07-01","amended_by":"BGBl. I Nr. 58/2017"} -->
