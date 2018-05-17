@@ -883,7 +883,7 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 § 72. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40162359","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 73","id":"NOR40201496","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Inkrafttreten, Übergangsbestimmungen**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
@@ -901,6 +901,7 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 - 6. Die derzeit bestellten Mitglieder der Fachbeiräte und der Wirtschaftskurie gelten als gemäß § 63 Abs. 3 bestellt.
 (8) § 6 Abs. 4, § 28 Abs. 3, § 32 Abs. 6, § 46 Abs. 4 und 5, § 66 Abs. 1, § 74 Z 1 sowie die Anlage II in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (9) Das Inhaltsverzeichnis, § 32a samt Überschrift, § 43 und § 55 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit Ablauf des Tages der Kundmachung in Kraft. Im Jahre 2014 beträgt der Pauschalbetrag gemäß § 32 Abs. 5 anstatt 50,391 Millionen Euro 43,391 Millionen Euro.
+(11) § 32 Abs. 5 in der Fassung des Budgetbegleitgesetzes 2018/2019, BGBl. I Nr. 30/2018, tritt mit 1. Jänner 2019 in Kraft.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40124817","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
