@@ -152,13 +152,19 @@ Die konkreten Beiträge von Bund und Land Niederösterreich sind in der Art. 15a
 **Aufsicht**
 § 13. Das Institute of Science and Technology Austria unterliegt der Aufsicht des Bundes. Diese umfasst die Einhaltung der Gesetze und Verordnungen (Rechtsaufsicht).
 
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR40201611","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+
+**Inkraft- und Außerkrafttreten**
+§ 13a. § 1 Abs. 3 und § 10 Abs. 3 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
+
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40077640","since":"2006-05-20"} -->
+<!-- {"label":"§ 14","id":"NOR40201610","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Vollziehung**
 § 14. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich der im § 12 Abs. 2 vorgesehenen Anwendung des Ausländerbeschäftigungsgesetzes und hinsichtlich des § 12 Abs. 6 die Bundesministerin oder der Bundesminister für Wirtschaft und Arbeit,
-- 2. hinsichtlich der im § 12 Abs. 3 vorgesehenen Anwendung der sozialversicherungsrechtlichen Bestimmungen betreffend die Mitversicherung von Kindern die Bundesministerin oder der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz,
-- 3. hinsichtlich der im § 12 Abs. 3 vorgesehenen Anwendung der steuerrechtlichen Bestimmungen betreffend die Mitversicherung von Kindern und hinsichtlich des § 12 Abs. 4 bis 6 die Bundesministerin oder der Bundesminister für Finanzen,
-- 4. im Übrigen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur.
+- 1. hinsichtlich der im § 12 Abs. 2 vorgesehenen Anwendung des Ausländerbeschäftigungsgesetzes und hinsichtlich der im § 12 Abs. 3 vorgesehenen Anwendung der sozialversicherungsrechtlichen Bestimmungen betreffend die Mitversicherung von Kindern die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz,
+- 2. hinsichtlich der im § 12 Abs. 3 vorgesehenen Anwendung der steuerrechtlichen Bestimmungen betreffend die Mitversicherung von Kindern und hinsichtlich des § 12 Abs. 4 und 5 sowie Abs. 6 zweiter Satz die Bundesministerin oder der Bundesminister für Finanzen,
+- 3. hinsichtlich des § 12 Abs. 6 erster Satz die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort,
+- 4. im Übrigen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung.
