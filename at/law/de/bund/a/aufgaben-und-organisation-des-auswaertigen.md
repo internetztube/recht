@@ -317,11 +317,11 @@ im Rahmen seiner diesbezüglichen Möglichkeiten zu unterstützen.
 § 32. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40094206","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 33","id":"NOR40201583","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Inkrafttreten**
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 1999 in Kraft.
-(2) (Anm.: Durch Art. 2 § 2 Abs. 2 Z 70, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+(2) § 2 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 tritt mit 8. Jänner 2018 in Kraft.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12017280","since":"1999-07-01"} -->
