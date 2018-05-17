@@ -13,7 +13,7 @@ language_status: "official"
 # Buchhaltungsagenturgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40051474","since":"2004-05-01"} -->
+<!-- {"label":"§ 1","id":"NOR40201422","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **1. Abschnitt**
 **Errichtung**
@@ -21,7 +21,7 @@ language_status: "official"
 (2) Die Buchhaltungsagentur hat ihren Sitz in Wien und Außenstellen in Graz, Innsbruck und Linz. Sie ist berechtigt, das Bundeswappen zu führen.
 (3) Die Buchhaltungsagentur ist von ihrem Geschäftsführer unverzüglich rückwirkend mit Stichtag des In-Kraft-Tretens dieses Bundesgesetzes beim Handelsgericht Wien zur Eintragung ins Firmenbuch anzumelden. § 3 des Firmenbuchgesetzes, BGBl. Nr. 10/1991, ist anzuwenden, darüber hinaus sind einzutragen:
 - 1. Name der Buchhaltungsagentur und Angabe des Anstaltszweckes;
-- 2. Name und Geburtsdatum des Geschäftsführers und der vertretungsbefugten Personen sowie Beginn und Art ihrer Vertretungsbefugnis;
+- 2. Name und Geburtsdatum des Geschäftsführers oder der Geschäftsführer und der vertretungsbefugten Personen sowie Beginn und Art ihrer Vertretungsbefugnis;
 - 3. Name und Geburtsdatum der Mitglieder des Aufsichtsrates;
 - 4. der Tag der Einreichung des Jahresabschlusses sowie der Abschlussstichtag.
 (4) Die Buchhaltungsagentur ist nicht auf Gewinn ausgerichtet. Das Geschäftsjahr der Buchhaltungsagentur ist das Kalenderjahr.
@@ -83,63 +83,64 @@ language_status: "official"
 - 3. Beirat.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40051480","since":"2004-05-01"} -->
+<!-- {"label":"§ 7","id":"NOR40201424","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
-**Bestellung, Abberufung und Rücktritt des Geschäftsführers**
-§ 7. (1) Für die Buchhaltungsagentur ist ein Geschäftsführer zu bestellen. Die Bestellung von Prokuristen durch den Geschäftsführer ist zulässig und bedarf der Zustimmung durch den Aufsichtsrat.
-(2) Auf die Bestellung des Geschäftsführers findet das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, Anwendung. Er ist durch den Bundesminister für Finanzen auf die Dauer von bis zu fünf Jahren zu bestellen.
+**Bestellung, Abberufung und Rücktritt der Geschäftsführung**
+§ 7. (1) Die Buchhaltungsagentur hat einen oder zwei Geschäftsführer Die Bestellung von Prokuristen durch die Geschäftsführung ist zulässig und bedarf der Zustimmung durch den Aufsichtsrat.
+(2) Auf die Besetzung von Geschäftsführungspositionen findet das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, Anwendung. Die Bestellung zum Geschäftsführer erfolgt durch den Bundesminister für Finanzen auf die Dauer von bis zu fünf Jahren.
 (3) Die Bestellung zum Geschäftsführer kann unbeschadet der Entschädigungsansprüche aus bestehenden Verträgen durch den Bundesminister für Finanzen aus wichtigen Gründen jederzeit widerrufen werden.
 (4) Geht ein Bediensteter des Bundes als Geschäftsführer ein befristetes Dienstverhältnis mit der Buchhaltungsagentur ein, so ist er für die Dauer seines Dienstverhältnisses gegen Entfall der Bezüge beurlaubt. Die Beurlaubung eines Bediensteten aus diesem Grund darf insgesamt zehn Jahre nicht überschreiten.
-(5) Der Geschäftsführer kann unbeschadet der Entschädigungsansprüche der Buchhaltungsagentur aus bestehenden Verträgen seinen Rücktritt gegenüber dem Bundesminister für Finanzen erklären. Liegt ein wichtiger Grund hierfür vor, kann der Rücktritt mit sofortiger Wirkung erklärt werden, sonst wird der Rücktritt erst nach Ablauf von 30 Tagen wirksam. Vom Rücktritt ist der Vorsitzende des Aufsichtsrates zu verständigen.
-(6) Der Bundesminister für Finanzen kann ein Mitglied des Aufsichtsrates für den Zeitraum einer Vakanz der Funktion des Geschäftsführers (Abs. 3 und 4) mit der Vertretung der Buchhaltungsagentur bis zur Bestellung eines neuen Geschäftsführers beauftragen. In dieser Zeit darf das betroffene Mitglied des Aufsichtsrates seine Tätigkeit als Aufsichtsratsmitglied nicht ausüben.
+(5) Ein Geschäftsführer kann unbeschadet der Entschädigungsansprüche der Buchhaltungsagentur aus bestehenden Verträgen seinen Rücktritt gegenüber dem Bundesminister für Finanzen erklären. Liegt ein wichtiger Grund hierfür vor, kann der Rücktritt mit sofortiger Wirkung erklärt werden, sonst wird der Rücktritt erst nach Ablauf von 30 Tagen wirksam. Vom Rücktritt ist der Vorsitzende des Aufsichtsrates zu verständigen.
+(6) Der Bundesminister für Finanzen kann ein Mitglied des Aufsichtsrates für den Zeitraum einer Vakanz der Funktion eines Geschäftsführers (Abs. 3 und 4) mit der Vertretung der Buchhaltungsagentur bis zur Bestellung eines neuen Geschäftsführers beauftragen. In dieser Zeit darf das betroffene Mitglied des Aufsichtsrates seine Tätigkeit als Aufsichtsratsmitglied nicht ausüben.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40051481","since":"2004-05-01"} -->
+<!-- {"label":"§ 8","id":"NOR40201425","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
-**Aufgaben des Geschäftsführers**
-§ 8. (1) Dem Geschäftsführer obliegt die Leitung der Buchhaltungsagentur. Er hat dabei die Sorgfaltspflichten eines ordentlichen Geschäftsmannes anzuwenden und die kaufmännischen Grundsätze zu beachten.
-(2) Der Geschäftsführer, der seine Obliegenheiten verletzt, haftet der Buchhaltungsagentur für den daraus entstandenen Schaden. Ersatzansprüche verjähren in fünf Jahren.
-(3) Der Geschäftsführer hat dafür zu sorgen, dass ein Rechnungswesen und ein internes Kontrollsystem geführt werden, die den Anforderungen der Buchhaltungsagentur entsprechen. Im Rechnungswesen sind die gemäß § 2 Abs. 2 und Abs. 3 erbrachten Aufgaben in getrennten Rechnungskreisen darzustellen.
+**Aufgaben der Geschäftsführung**
+§ 8. (1) Der Geschäftsführung obliegt die Leitung der Buchhaltungsagentur. Sie hat dabei die Sorgfaltspflichten eines ordentlichen Geschäftsmannes anzuwenden und die kaufmännischen Grundsätze zu beachten.
+(2) Ein Geschäftsführer, der seine Obliegenheiten verletzt, haftet der Buchhaltungsagentur für den daraus entstandenen Schaden. Ersatzansprüche verjähren in fünf Jahren.
+(3) Die Geschäftsführung hat dafür zu sorgen, dass ein Rechnungswesen und ein internes Kontrollsystem geführt werden, die den Anforderungen der Buchhaltungsagentur entsprechen. Im Rechnungswesen sind die gemäß § 2 Abs. 2 und Abs. 3 erbrachten Aufgaben in getrennten Rechnungskreisen darzustellen.
 (4) Es ist eine Geschäftsordnung festzulegen, die der Genehmigung des Aufsichtsrates bedarf. Diese hat insbesondere vorzusehen:
-- 1. Festlegung und Änderung der inneren Organisation der Buchhaltungsagentur;
-- 2. Geschäftsverteilung zwischen der Zentralstelle und den Außenstellen;
-- 3. Regelungen für die Vertretung des Geschäftsführers;
-- 4. Durchführung von Personalmaßnahmen bei leitenden Angestellten der Buchhaltungsagentur;
-- 5. Aufnahme von leitenden Angestellten einschließlich der Leiter der Außenstellen;
-- 6. Festlegung von Personalentwicklungs- und Ausbildungsplänen.
-(5) Der Geschäftsführer hat innerhalb von sechs Monaten ab Bestellung ein Geschäftsführungskonzept zu erstellen, das insbesondere einen Investitionsplan sowie die Jahresbudgets für das erste Geschäftsjahr und für das darauffolgende Geschäftsjahr zu enthalten hat, und nach Prüfung durch den Aufsichtsrat dem Bundesminister für Finanzen zur Genehmigung vorzulegen.
+- 1. Geschäftsverteilung der Geschäftsführung;
+- 2. Festlegung und Änderung der inneren Organisation der Buchhaltungsagentur;
+- 3. Geschäftsverteilung zwischen der Zentralstelle und den Außenstellen;
+- 4. Regelungen für die Vertretung der Geschäftsführung;
+- 5. Durchführung von Personalmaßnahmen bei leitenden Angestellten der Buchhaltungsagentur;
+- 6. Aufnahme von leitenden Angestellten einschließlich der Leiter der Außenstellen;
+- 7. Festlegung von Personalentwicklungs- und Ausbildungsplänen.
+(5) Die Geschäftsführung hat innerhalb von sechs Monaten ab Bestellung ein Geschäftsführungskonzept zu erstellen, das insbesondere einen Investitionsplan sowie die Jahresbudgets für das erste Geschäftsjahr und für das darauffolgende Geschäftsjahr zu enthalten hat, und nach Prüfung durch den Aufsichtsrat dem Bundesminister für Finanzen zur Genehmigung vorzulegen.
 (6) Ein ehemaliger Geschäftsführer ist der Buchhaltungsagentur gegenüber für die Dauer von fünf Jahren nach Beendigung seiner Funktion verpflichtet, im Rahmen des Zumutbaren Auskunft über seine Geschäftsführung sowie die Geschäfte und Vermögenswerte der Buchhaltungsagentur zu geben.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40115371","since":"2010-01-14","amended_by":"BGBl. I Nr. 7/2010"} -->
+<!-- {"label":"§ 9","id":"NOR40201426","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Budget**
-§ 9. (1) Der Geschäftsführer hat jährlich bis Ende Oktober für das nächste Kalenderjahr das Jahresbudget nach Prüfung durch den Aufsichtsrat dem Bundesminister für Finanzen vorzulegen.
+§ 9. (1) Die Geschäftsführung hat jährlich bis Ende Oktober für das nächste Kalenderjahr das Jahresbudget nach Prüfung durch den Aufsichtsrat dem Bundesminister für Finanzen vorzulegen.
 (2) Die Jahresbudgets sind unter Beachtung der Prinzipien der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit und unter Berücksichtigung aller möglichen Rationalisierungspotentiale zu erstellen. Sie haben insbesondere die der Buchhaltungsagentur zugrundeliegende Organisation einschließlich der Pläne für den Personal- und Sachmitteleinsatz, für die Investitionsvorhaben und für die Finanzierung zu enthalten.
 (3) Für das erste Geschäftsjahr hat der Bundesminister für Finanzen ein provisorisches Jahresbudget zu erstellen. Dieses gilt bis zur Genehmigung der Budgets gemäß § 8 Abs. 5.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40051483","since":"2004-05-01"} -->
+<!-- {"label":"§ 10","id":"NOR40201427","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
-**Berichtspflichten des Geschäftsführers**
-§ 10. (1) Der Geschäftsführer hat dem Aufsichtsrat mindestens einmal jährlich über grundsätzliche Fragen der Tätigkeit der Buchhaltungsagentur zu berichten (Jahresbericht) sowie die künftige Entwicklung der Vermögens-, Finanz- und Ertragslage anhand einer Vorschaurechnung darzustellen. Weiters hat er dem Aufsichtsrat, mindestens vierteljährlich, über den Gang der Geschäfte und die Lage der Buchhaltungsagentur im Vergleich zur Vorschaurechnung unter Berücksichtigung der künftigen Entwicklung zu berichten (Quartalsbericht). Bei wichtigem Anlass ist dem Vorsitzenden des Aufsichtsrates unverzüglich zu berichten; ferner ist über Umstände, die für die Liquidität der Buchhaltungsagentur von erheblicher Bedeutung sind, dem Aufsichtsrat unverzüglich zu berichten (Sonderbericht).
+**Berichtspflichten der Geschäftsführung**
+§ 10. (1) Die Geschäftsführung hat dem Aufsichtsrat mindestens einmal jährlich über grundsätzliche Fragen der Tätigkeit der Buchhaltungsagentur zu berichten (Jahresbericht) sowie die künftige Entwicklung der Vermögens-, Finanz- und Ertragslage anhand einer Vorschaurechnung darzustellen. Weiters hat sie dem Aufsichtsrat, mindestens vierteljährlich, über den Gang der Geschäfte und die Lage der Buchhaltungsagentur im Vergleich zur Vorschaurechnung unter Berücksichtigung der künftigen Entwicklung zu berichten (Quartalsbericht). Bei wichtigem Anlass ist dem Vorsitzenden des Aufsichtsrates unverzüglich zu berichten; ferner ist über Umstände, die für die Liquidität der Buchhaltungsagentur von erheblicher Bedeutung sind, dem Aufsichtsrat unverzüglich zu berichten (Sonderbericht).
 (2) Der Jahresbericht und die Quartalsberichte sind schriftlich zu erstatten und auf Verlangen des Aufsichtsrates mündlich zu erläutern; sie sind jedem Aufsichtsratsmitglied auszuhändigen. Die Sonderberichte sind schriftlich oder mündlich zu erstatten, im Falle der Mündlichkeit ist ein schriftlicher Bericht dem Aufsichtsrat nachzureichen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40051484","since":"2004-05-01"} -->
+<!-- {"label":"§ 11","id":"NOR40201428","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Planungs- und Berichtssystem**
-§ 11. (1) Der Geschäftsführer hat für die Einrichtung eines Planungs- und Berichtssystems zu sorgen, das die Erfüllung seiner Berichterstattungspflichten nach den gesetzlichen Vorschriften und den Vorgaben des Bundesministers für Finanzen hinsichtlich der Durchführung eines Beteiligungs- und Finanzcontrollings gewährleistet.
-(2) Im Geschäftsführungskonzept gemäß § 8 Abs. 5, in den Jahresbudgets gemäß § 9 Abs. 1, in den gemäß § 10 Abs. 1 vom Geschäftsführer dem Aufsichtsrat zu erstattenden Berichten, im Planungs- und Berichtssystem gemäß § 11 sowie im Rechnungswesen der Buchhaltungsagentur sind jedenfalls die gesetzlichen Aufgaben gemäß § 2 Abs. 2 sowie die sonstigen Aufgaben gemäß § 2 Abs. 3 in getrennten Rechnungskreisen darzustellen.
+§ 11. (1) Die Geschäftsführung hat für die Einrichtung eines Planungs- und Berichtssystems zu sorgen, das die Erfüllung ihrer Berichterstattungspflichten nach den gesetzlichen Vorschriften und den Vorgaben des Bundesministers für Finanzen hinsichtlich der Durchführung eines Beteiligungs- und Finanzcontrollings gewährleistet.
+(2) Im Geschäftsführungskonzept gemäß § 8 Abs. 5, in den Jahresbudgets gemäß § 9 Abs. 1, in den gemäß § 10 Abs. 1 von der Geschäftsführung dem Aufsichtsrat zu erstattenden Berichten, im Planungs- und Berichtssystem gemäß § 11 sowie im Rechnungswesen der Buchhaltungsagentur sind jedenfalls die gesetzlichen Aufgaben gemäß § 2 Abs. 2 sowie die sonstigen Aufgaben gemäß § 2 Abs. 3 in getrennten Rechnungskreisen darzustellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40153567","since":"2013-08-08","amended_by":"BGBl. I Nr. 183/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40201429","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Vertretung der Buchhaltungsagentur**
-§ 12. (1) Die Buchhaltungsagentur wird in allen Angelegenheiten durch den Geschäftsführer vertreten. Die Buchhaltungsagentur wird durch die von ihm in ihrem Namen geschlossenen Rechtsgeschäfte berechtigt und verpflichtet; es ist gleichgültig, ob das Geschäft ausdrücklich im Namen der Buchhaltungsagentur geschlossen worden ist oder ob die Umstände ergeben, dass es nach dem Willen der Beteiligten für die Buchhaltungsagentur geschlossen werden sollte. Der Geschäftsführer ist mit Zustimmung des Aufsichtsrates ermächtigt, geeignete Bedienstete für bestimmte Angelegenheiten der Buchhaltungsagentur gemäß den §§ 54 und 55 des Bundesgesetzes über besondere zivilrechtliche Vorschriften für Unternehmen (Unternehmensgesetzbuch UGB), dRGBl. S 219/1897, zu bevollmächtigen.
-(2) Der Geschäftsführer ist der Buchhaltungsagentur gegenüber verpflichtet, alle Beschränkungen einzuhalten, die in diesem Gesetz oder in einer verbindlichen Anordnung des Aufsichtsrates oder des Bundesministers für Finanzen für den Umfang seiner Befugnis, die Buchhaltungsagentur zu vertreten, festgesetzt sind.
+§ 12. (1) Die Buchhaltungsagentur wird, wenn nur ein Geschäftsführer bestellt ist, durch diesen, wenn zwei Geschäftsführer bestellt sind, durch beide Geschäftsführer gemeinsam oder durch einen Geschäftsführer gemeinsam mit einem Prokuristen vertreten. Die Buchhaltungsagentur wird durch die von ihr in ihrem Namen geschlossenen Rechtsgeschäfte berechtigt und verpflichtet; es ist gleichgültig, ob das Geschäft ausdrücklich im Namen der Buchhaltungsagentur geschlossen worden ist oder ob die Umstände ergeben, dass es nach dem Willen der Beteiligten für die Buchhaltungsagentur geschlossen werden sollte. Die Geschäftsführung ist mit Zustimmung des Aufsichtsrates ermächtigt, geeignete Bedienstete für bestimmte Angelegenheiten der Buchhaltungsagentur gemäß den §§ 54 und 55 des Bundesgesetzes über besondere zivilrechtliche Vorschriften für Unternehmen (Unternehmensgesetzbuch – UGB), dRGBl. S 219/1897, zu bevollmächtigen.
+(2) Die Geschäftsführung ist der Buchhaltungsagentur gegenüber verpflichtet, alle Beschränkungen einzuhalten, die in diesem Gesetz oder in einer verbindlichen Anordnung des Aufsichtsrates oder des Bundesministers für Finanzen für den Umfang ihrer Befugnis, die Buchhaltungsagentur zu vertreten, festgesetzt sind.
 (3) Gegen dritte Personen hat eine Beschränkung der Vertretungsbefugnis gemäß Abs. 2 jedoch keine rechtliche Wirkung. Dies gilt insbesondere für den Fall, dass die Vertretung sich nur auf gewisse Geschäfte oder Arten von Geschäften erstreckt oder nur unter gewissen Umständen oder für eine gewisse Zeit oder an einzelnen Orten stattfinden soll, oder dass die Zustimmung des Aufsichtsrates für einzelne Geschäfte gefordert wird.
-(4) Der Geschäftsführer sowie das Erlöschen oder eine Änderung seiner Vertretungsbefugnis sind ohne Verzug zum Firmenbuch anzumelden. Der Anmeldung ist der Nachweis der Bestellung oder der Änderung in beglaubigter Form beizufügen. Das Erlöschen der Vertretungsbefugnis kann auch vom abberufenen oder zurückgetretenen Geschäftsführer unter Bescheinigung der Abberufung oder des Zugangs der Rücktrittserklärung zur Eintragung in das Firmenbuch angemeldet werden. Ein neuer Geschäftsführer hat seine Unterschrift vor dem Gericht zu zeichnen oder die Zeichnung in beglaubigter Form vorzulegen. Ist eine Person als Geschäftsführer eingetragen oder bekanntgemacht, so kann ein Mangel ihrer Bestellung einem Dritten nur entgegengehalten werden, wenn der Mangel diesem bekannt war.
+(4) Die Geschäftsführung sowie das Erlöschen oder eine Änderung der Vertretungsbefugnis sind ohne Verzug zum Firmenbuch anzumelden. Der Anmeldung ist der Nachweis der Bestellung oder der Änderung in beglaubigter Form beizufügen. Das Erlöschen der Vertretungsbefugnis kann auch vom abberufenen oder zurückgetretenen Geschäftsführer unter Bescheinigung der Abberufung oder des Zugangs der Rücktrittserklärung zur Eintragung in das Firmenbuch angemeldet werden. Ein neuer Geschäftsführer hat seine Unterschrift vor dem Gericht zu zeichnen oder die Zeichnung in beglaubigter Form vorzulegen. Ist eine Person als Geschäftsführer eingetragen oder bekanntgemacht, so kann ein Mangel ihrer Bestellung einem Dritten nur entgegengehalten werden, wenn der Mangel diesem bekannt war.
 (5) Die Zeichnung von Willenserklärungen für die Buchhaltungsagentur geschieht in der Weise, dass die Zeichnenden zu dem Namen der Buchhaltungsagentur ihre Unterschrift hinzufügen. Ein Prokurist hat seiner Unterschrift einen die Prokura andeutenden Zusatz beizufügen. Ein Handlungsbevollmächtigter hat seiner Unterschrift einen die Handlungsvollmacht andeutenden Zusatz beizufügen.
 (6) Die Abgabe einer Erklärung und die Zustellung von Vorladungen und andere Zustellungen an die Buchhaltungsagentur können mit rechtlicher Wirkung an jede Person, die zu zeichnen oder mitzuzeichnen befugt ist, erfolgen.
 
@@ -150,7 +151,7 @@ language_status: "official"
 § 13. Unter sinngemäßer Anwendung der §§ 189 bis 243 UGB sind ein Jahresabschluss und ein Lagebericht der Buchhaltungsagentur zu erstellen, durch einen Abschlussprüfer unter sinngemäßer Anwendung der §§ 268 bis 276 UGB zu prüfen und dem Aufsichtsrat zur Prüfung vorzulegen. Der vom Bundesminister für Finanzen festgestellte Jahresabschluss ist in den Bundesrechnungsabschluss aufzunehmen (§ 119 Abs. 3 Z 4 BHG 2013) und beim Firmenbuch einzureichen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40051487","since":"2004-05-01"} -->
+<!-- {"label":"§ 14","id":"NOR40201430","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Aufsichtsrat**
 § 14. (1) Der Aufsichtsrat setzt sich wie folgt zusammen:
@@ -171,20 +172,20 @@ language_status: "official"
 - 3. das Mitglied wegen schwerer körperlicher oder geistiger Gebrechen zu einer ordentlichen Funktionsausübung unfähig ist.
 (4) Der Vorsitzende des Aufsichtsrates und dessen Stellvertreter werden aus dem Kreis der Mitglieder gemäß Abs. 1 Z 1 vom Bundesminister für Finanzen bestellt.
 (5) Außer im Fall der Beauftragung eines Mitglieds des Aufsichtsrates gemäß § 7 Abs. 6 mit der Geschäftsführung können die Aufsichtsratsmitglieder nicht zugleich leitende Angestellte der Buchhaltungsagentur sein.
-(6) Der Geschäftsführer hat jede Neubestellung und Abberufung von Mitgliedern des Aufsichtsrates unverzüglich zur Eintragung in das Firmenbuch anzumelden.
-(7) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen. Die gemäß § 110 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, vom Betriebsrat entsandten Mitglieder haben Anspruch darauf, dass in jedem Ausschuss des Aufsichtsrates mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen der Buchhaltungsagentur und dem Geschäftsführer betreffen.
+(6) Die Geschäftsführung hat jede Neubestellung und Abberufung von Mitgliedern des Aufsichtsrates unverzüglich zur Eintragung in das Firmenbuch anzumelden.
+(7) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen. Die gemäß § 110 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, vom Betriebsrat entsandten Mitglieder haben Anspruch darauf, dass in jedem Ausschuss des Aufsichtsrates mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen der Buchhaltungsagentur und der Geschäftsführung betreffen.
 (8) Der Aufsichtsrat gibt sich eine Geschäftsordnung, die der Genehmigung des Bundesministers für Finanzen bedarf.
 (9) Die Mitglieder des Aufsichtsrates haben Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die durch den Bundesminister für Finanzen festzulegen ist.
-(10) Die im § 8 Abs. 2 für den Geschäftsführer getroffenen Anordnungen finden auch auf den Aufsichtsrat Anwendung. Sind die Mitglieder des Aufsichtsrates zugleich mit dem Geschäftsführer zum Ersatz eines Schadens verpflichtet, so haften sie mit diesem zur ungeteilten Hand.
+(10) Die im § 8 Abs. 2 für die Geschäftsführung getroffenen Anordnungen finden auch auf den Aufsichtsrat Anwendung. Sind die Mitglieder des Aufsichtsrates zugleich mit der Geschäftsführung zum Ersatz eines Schadens verpflichtet, so haften sie mit dieser zur ungeteilten Hand.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40051488","since":"2004-05-01"} -->
+<!-- {"label":"§ 15","id":"NOR40201431","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Sitzungen des Aufsichtsrates**
 § 15. (1) Der Aufsichtsrat hat mindestens viermal im Geschäftsjahr eine Sitzung abzuhalten. Die Sitzungen haben vierteljährlich stattzufinden.
-(2) Der Aufsichtsrat wird durch den Vorsitzenden schriftlich, telefonisch, telegraphisch, mittels Telefax, oder auf geeignetem elektronischen Wege unter Angabe der Zeit, des Ortes und der Tagesordnung einberufen. Der Geschäftsführer ist von der Einberufung einer Sitzung zu verständigen.
-(3) Jedes Mitglied des Aufsichtsrates oder der Geschäftsführer können unter Angabe des Zwecks und der Gründe verlangen, dass der Vorsitzende des Aufsichtsrates diesen unverzüglich einberuft. Die Sitzung muss binnen zwei Wochen nach der Einberufung stattfinden. Wird dem Verlangen von mindestens drei Aufsichtsratsmitgliedern oder des Geschäftsführers nicht entsprochen, so können die Antragsteller unter Mitteilung des Sachverhalts selbst den Aufsichtsrat einberufen.
-(4) An den Sitzungen des Aufsichtsrats und seiner Ausschüsse dürfen nur der Geschäftsführer und die Mitglieder des Aufsichtsrates teilnehmen. Der Geschäftsführer ist zur Teilnahme an den Sitzungen berechtigt; er ist zur Teilnahme verpflichtet, wenn der Aufsichtsrat dies verlangt. Sachverständige und Auskunftspersonen können zur Beratung über einzelne Gegenstände zugezogen werden. Den Sitzungen, die sich mit der Prüfung des Jahresabschlusses und des Lageberichts beschäftigen, ist jedenfalls der Abschlussprüfer zuzuziehen.
+(2) Der Aufsichtsrat wird durch den Vorsitzenden schriftlich, telefonisch, telegraphisch, mittels Telefax, oder auf geeignetem elektronischen Wege unter Angabe der Zeit, des Ortes und der Tagesordnung einberufen. Die Geschäftsführung ist von der Einberufung einer Sitzung zu verständigen.
+(3) Jedes Mitglied des Aufsichtsrates oder ein Geschäftsführer kann unter Angabe des Zwecks und der Gründe verlangen, dass der Vorsitzende des Aufsichtsrates diesen unverzüglich einberuft. Die Sitzung muss binnen zwei Wochen nach der Einberufung stattfinden. Wird dem Verlangen von mindestens drei Aufsichtsratsmitgliedern oder eines Geschäftsführers nicht entsprochen, so können die Antragsteller unter Mitteilung des Sachverhalts selbst den Aufsichtsrat einberufen.
+(4) An den Sitzungen des Aufsichtsrats und seiner Ausschüsse dürfen nur die Geschäftsführung und die Mitglieder des Aufsichtsrates teilnehmen. Die Geschäftsführung ist zur Teilnahme an den Sitzungen berechtigt; sie ist zur Teilnahme verpflichtet, wenn der Aufsichtsrat dies verlangt. Sachverständige und Auskunftspersonen können zur Beratung über einzelne Gegenstände zugezogen werden. Den Sitzungen, die sich mit der Prüfung des Jahresabschlusses und des Lageberichts beschäftigen, ist jedenfalls der Abschlussprüfer zuzuziehen.
 (5) Ein Mitglied des Aufsichtsrates kann ein anderes Mitglied schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betrauen. Das vertretene Mitglied ist bei der Feststellung der Beschlussfähigkeit nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
 (6) Der Vorsitzende, im Verhinderungsfall dessen Stellvertreter, leitet die Sitzung und bestimmt die Art der Abstimmung. Geheime Abstimmung ist unzulässig.
 (7) Über die Verhandlungen und Beschlüsse des Aufsichtsrates ist eine Niederschrift anzufertigen, die der Vorsitzende oder sein Stellvertreter zu unterzeichnen hat.
@@ -199,66 +200,66 @@ language_status: "official"
 (4) Im Rundlaufverfahren kommt ein Beschluss zustande, wenn alle Aufsichtsratsmitglieder zur Stimmabgabe eingeladen wurden und innerhalb der vom Vorsitzenden bestimmten Frist mindestens die Hälfte der Mitglieder, darunter der Vorsitzende oder sein Stellvertreter ihre Stimme abgegeben haben. Die Vertretung durch andere Aufsichtsratsmitglieder ist im Rundlaufverfahren nicht zulässig.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40115372","since":"2010-01-14","amended_by":"BGBl. I Nr. 7/2010"} -->
+<!-- {"label":"§ 17","id":"NOR40201432","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Aufgaben und Befugnisse des Aufsichtsrates**
 § 17. (1) Der Aufsichtsrat hat die Geschäftsführung zu überwachen. Die Mitglieder des Aufsichtsrates sind der Buchhaltungsagentur gegenüber verpflichtet, bei ihrer Tätigkeit die Sorgfalt eines ordentlichen Geschäftsmannes anzuwenden. Die Weisungs- und Aufsichtsbefugnisse des Bundesministers für Finanzen bleiben unberührt.
-(2) Der Aufsichtsrat kann vom Geschäftsführer jederzeit einen Bericht über die Angelegenheiten der Buchhaltungsagentur verlangen. Auch ein einzelnes Mitglied kann einen Bericht, jedoch nur an den Aufsichtsrat als solchen, verlangen; lehnt der Geschäftsführer die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn insgesamt drei Aufsichtsratsmitglieder das Verlangen unterstützen. Der Vorsitzende des Aufsichtsrates kann einen Bericht auch ohne Unterstützung eines anderen Mitglieds verlangen.
+(2) Der Aufsichtsrat kann von der Geschäftsführung jederzeit einen Bericht über die Angelegenheiten der Buchhaltungsagentur verlangen. Auch ein einzelnes Mitglied kann einen Bericht, jedoch nur an den Aufsichtsrat als solchen, verlangen; lehnt die Geschäftsführung die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn insgesamt drei Aufsichtsratsmitglieder das Verlangen unterstützen. Der Vorsitzende des Aufsichtsrates kann einen Bericht auch ohne Unterstützung eines anderen Mitglieds verlangen.
 (3) Der Aufsichtsrat kann die Bücher und Schriften der Buchhaltungsagentur sowie die Vermögensgegenstände, namentlich die Anstaltskasse und die Bestände an Wertpapieren einsehen und prüfen, er kann damit auch einzelne Mitglieder oder für bestimmte Aufgaben besondere Sachverständige beauftragen.
 (4) Der Aufsichtsrat hat den Bundesminister für Finanzen unverzüglich und schriftlich zu informieren, wenn das Wohl der Buchhaltungsagentur es erfordert.
 (5) Dem Aufsichtsrat obliegen insbesondere folgende Aufgaben:
-- 1. Prüfung des vom Geschäftsführer erstellten Geschäftsführungskonzeptes und Jahresbudgets sowie Empfehlung bezüglich deren Genehmigung an den Bundesminister für Finanzen;
+- 1. Prüfung des von der Geschäftsführung erstellten Geschäftsführungskonzeptes und Jahresbudgets sowie Empfehlung bezüglich deren Genehmigung an den Bundesminister für Finanzen;
 - 2. Prüfung der Kalkulation der Entgelte für Leistungen gemäß § 2 Abs. 2 und Empfehlung bezüglich deren Festsetzung durch den Bundesminister für Finanzen;
 - 3. Erstattung von Vorschlägen an den Bundesminister für Finanzen zur Bestellung des Abschlussprüfers des Jahresabschlusses;
 - 4. Prüfung des Jahresabschlusses und des Lageberichtes der Buchhaltungsagentur und Berichterstattung darüber an den Bundesminister für Finanzen;
-- 5. Beschlussfassung über den Vorschlag an den Bundesminister für Finanzen zur Entlastung des Geschäftsführers;
+- 5. Beschlussfassung über den Vorschlag an den Bundesminister für Finanzen zur Entlastung der Geschäftsführung;
 - 6. Vorschlag an den Bundesminister für Finanzen betreffend die Verwendung des Bilanzgewinnes oder –verlustes;
 - 7. Entgegennahme von Jahres-, Quartals- und Sonderberichten der Buchhaltungsagentur;
 - 8. Genehmigung der Kollektivverträge und von Betriebsvereinbarungen der Buchhaltungsagentur;
-- 9. Genehmigung einer Geschäftsordnung für den Geschäftsführer, in der neben den Erfordernissen gemäß § 8 Abs. 3 insbesondere Betragsgrenzen für Investitionen, die Gewährung von Darlehen, die Aufnahme von Krediten und Abschluss von Dienstverträgen und sonstigen Verträgen festzulegen sind, ab denen die Zustimmung des Aufsichtsrates einzuholen ist;
-- 10. Zustimmung zur Erteilung von Prokura durch den Geschäftsführer;
-- 11. Beschlussfassung über die Antragstellung an den Bundesminister für Finanzen zur Abberufung des Geschäftsführers mit zwei Drittel Mehrheit;
+- 9. Genehmigung einer Geschäftsordnung für die Geschäftsführung, in der neben den Erfordernissen gemäß § 8 Abs. 3 insbesondere Betragsgrenzen für Investitionen, die Gewährung von Darlehen, die Aufnahme von Krediten und Abschluss von Dienstverträgen und sonstigen Verträgen festzulegen sind, ab denen die Zustimmung des Aufsichtsrates einzuholen ist;
+- 10. Zustimmung zur Erteilung von Prokura durch die Geschäftsführung;
+- 11. Beschlussfassung über die Antragstellung an den Bundesminister für Finanzen zur Abberufung eines Geschäftsführers mit zwei Drittel Mehrheit;
 - 12. Genehmigung des Erwerbes und der Veräußerung von Beteiligungen, Unternehmen und Betrieben;
-- 13. Genehmigung der Gewährung von Erfolgsprämien für den Geschäftsführer und Genehmigung der Gewährung von Erfolgsprämien und Pensionszusagen an leitende Angestellte;
+- 13. Genehmigung der Gewährung von Erfolgsprämien für die Geschäftsführung und Genehmigung der Gewährung von Erfolgsprämien und Pensionszusagen an leitende Angestellte;
 - 14. Beschlussfassung über die Antragstellung an den Bundesminister für Finanzen auf Genehmigung der Geschäftsordnung des Aufsichtsrates;
-- 15. Vertretung der Buchhaltungsagentur beim Abschluss von Rechtsgeschäften mit dem Geschäftsführer;
-- 16. Vertretung der Buchhaltungsagentur in Rechtsstreitigkeiten mit dem Geschäftsführer.
+- 15. Vertretung der Buchhaltungsagentur beim Abschluss von Rechtsgeschäften mit der Geschäftsführung;
+- 16. Vertretung der Buchhaltungsagentur in Rechtsstreitigkeiten mit der Geschäftsführung.
 (6) Im Bericht des Aufsichtsrates gemäß Abs. 5 Z 4 an den Bundesminister für Finanzen ist mitzuteilen, in welcher Art und in welchem Umfang er die Geschäftsführung der Buchhaltungsagentur während des Geschäftsjahres geprüft hat, und ob diese Prüfungen oder die Abschlussprüfung zu wesentlichen Beanstandungen Anlass gegeben haben.
 (7) Die Mitglieder des Aufsichtsrates gemäß § 14 Abs. 1 Z 1 und 2 sind gegenüber dem Bundesminister für Finanzen und gegenüber den sie entsendenden Organen über die Beschlüsse des Aufsichtsrates zur Auskunftserteilung verpflichtet.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40153569","since":"2013-08-08","amended_by":"BGBl. I Nr. 183/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40201433","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Beirat**
-§ 18. (1) Der Beirat besteht aus Vertretern aller haushaltsleitenden Organe (§ 6 Abs. 1 BHG 2013). Jedes haushaltsleitende Organ hat einen fachkundigen Vertreter (für den ein Stellvertreter zu bestimmen ist) in den Beirat zu entsenden. Die Gewerkschaft des öffentlichen Dienstes kann einen nominierten Vertreter zur Teilnahme an den Sitzungen des Beirates entsenden. Der Beirat wählt in seiner konstituierenden Sitzung aus seiner Mitte einen Vorsitzenden sowie allfällige weitere Organe und erlässt eine Geschäftsordnung. Zu den ordentlichen Sitzungen des Beirates sind der Geschäftsführer der Gesellschaft und die Mitglieder des Aufsichtsrates zu laden. Der Beirat muss mindestens vierteljährlich eine Sitzung abhalten.
+§ 18. (1) Der Beirat besteht aus Vertretern aller haushaltsleitenden Organe (§ 6 Abs. 1 BHG 2013). Jedes haushaltsleitende Organ hat einen fachkundigen Vertreter (für den ein Stellvertreter zu bestimmen ist) in den Beirat zu entsenden. Die Gewerkschaft des öffentlichen Dienstes kann einen nominierten Vertreter zur Teilnahme an den Sitzungen des Beirates entsenden. Der Beirat wählt in seiner konstituierenden Sitzung aus seiner Mitte einen Vorsitzenden sowie allfällige weitere Organe und erlässt eine Geschäftsordnung. Zu den ordentlichen Sitzungen des Beirates sind die Mitglieder des Aufsichtsrates und die Geschäftsführung zu laden Der Beirat muss mindestens vierteljährlich eine Sitzung abhalten.
 (2) Der Beirat hat insbesondere die Aufgaben:
 - 1. Unterstützung eines regelmäßigen wechselseitigen Informationsflusses zwischen der Buchhaltungsagentur und den Nutzern;
 - 2. Erstattung von Empfehlungen in Bezug auf die Aufgaben der Buchhaltungsagentur;
 - 3. Erörterung fachlicher Themen und Problemstellungen im Hinblick auf die Aufgaben der Buchhaltungsagentur.
-(3) Empfehlungen gemäß Abs. 2 Z 2 können an den Geschäftsführer oder den Bundesminister für Finanzen gerichtet werden.
+(3) Empfehlungen gemäß Abs. 2 Z 2 können an die Geschäftsführung oder den Bundesminister für Finanzen gerichtet werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40051492","since":"2004-05-01"} -->
+<!-- {"label":"§ 19","id":"NOR40201434","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **5. Abschnitt**
 **Aufsichtsrecht des Bundes**
-§ 19. (1) Die Buchhaltungsagentur unterliegt der Aufsicht des Bundesministers für Finanzen. Der Bundesminister für Finanzen kann dem Geschäftsführer Weisungen erteilen. Hinsichtlich der Durchführung von Anweisungen nach dem Bundeshaushaltsgesetz unterliegt die Buchhaltungsagentur der Aufsicht des jeweils zuständigen haushaltsleitenden Organs, das in diesem Bereich auch Weisungen erteilen kann.
+§ 19. (1) Die Buchhaltungsagentur unterliegt der Aufsicht des Bundesministers für Finanzen. Der Bundesminister für Finanzen kann der Geschäftsführung Weisungen erteilen. Hinsichtlich der Durchführung von Anweisungen nach dem Bundeshaushaltsgesetz unterliegt die Buchhaltungsagentur der Aufsicht des jeweils zuständigen haushaltsleitenden Organs, das in diesem Bereich auch Weisungen erteilen kann.
 (2) Der Bundesminister für Finanzen ist berechtigt, zur wirtschaftlichen Aufsicht Überprüfungen vorzunehmen und die von ihm angeforderten Unterlagen einzusehen. Die Buchhaltungsagentur ist verpflichtet, in diesem Zusammenhang alle zweckdienlichen Auskünfte zu erteilen, Geschäftsstücke und Unterlagen über die vom Bundesminister für Finanzen bezeichneten Gegenstände vorzulegen, von diesem angeordnete Erhebungen anzustellen und Überprüfungen in der Zentralstelle und in den Außenstellen der Buchhaltungsagentur vornehmen zu lassen.
 (3) Dem Bundesminister für Finanzen obliegen:
 - 1. die Feststellung des Jahresabschlusses;
-- 2. die Entlastung des Geschäftsführers sowie des Aufsichtsrates;
+- 2. die Entlastung der Geschäftsführung sowie des Aufsichtsrates;
 - 3. die Genehmigung der Geschäftsordnung des Aufsichtsrates;
 - 4. die Bestellung des Abschlussprüfers des Jahresabschlusses;
 - 5. Beschlussfassung betreffend die Verwendung des Bilanzgewinnes oder verlustes;
 - 6. die Genehmigung des Geschäftsführungskonzeptes und des Jahresbudgets.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40051493","since":"2004-05-01"} -->
+<!-- {"label":"§ 20","id":"NOR40201435","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **6. Abschnitt**
 **Überleitung der Buchhaltungsbediensteten**
 **Beamte**
-§ 20. (1) Für Beamte gemäß Abs. 2 wird das „Amt der Buchhaltungsagentur“ in Wien eingerichtet. Dieses Amt ist als Dienstbehörde dem Bundesminister für Finanzen nachgeordnet und wird vom Geschäftsführer geleitet. Der Geschäftsführer ist in dieser Funktion an die Weisungen des Bundesministers für Finanzen gebunden.
+§ 20. (1) Für Beamte gemäß Abs. 2 wird das „Amt der Buchhaltungsagentur“ in Wien eingerichtet. Dieses Amt ist als Dienstbehörde dem Bundesminister für Finanzen nachgeordnet und wird von dem für Personalangelegenheiten dieser Beamten zuständigen Geschäftsführer geleitet. Die Geschäftsführung ist in dieser Funktion an die Weisungen des Bundesministers für Finanzen gebunden.
 (2) Beamte des Bundes, die am Tag vor den Zeitpunkten, die § 101 Abs. 10 BHG, BGBl. I Nr. 37/2004, festlegt, einer Buchhaltung des Bundes im Sinne des § 6 Abs. 1 BHG, BGBl. Nr. 213/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003, mit Ausnahme der gemäß § 6 Abs. 1 iVm § 5 Abs. 2 Z 2 BHG eingerichteten Buchhaltungen, zur Dienstleistung zugewiesen sind, gehören ab dem nachfolgenden Tag für die Dauer ihres Dienststandes dem Amt gemäß Abs. 1 an und sind der Buchhaltungsagentur zur Dienstleistung zugewiesen. Die Bestimmungen der Reisegebührenvorschrift, BGBl. Nr. 133/1955, sind auf diese Versetzungen nicht anzuwenden. Die Verwendung der Beamten, die der Buchhaltungsagentur zur Dienstleistung zugewiesen sind, bei einer Gesellschaft, an der die Buchhaltungsagentur zumindest mehrheitlich beteiligt ist, ist zulässig.
 (3) Beamte gemäß Abs. 2 haben, wenn sie innerhalb von 18 Monaten nach dem Wirksamwerden des für die neu eintretenden Bediensteten geltenden Kollektivvertrages oder einer auf diesen gestützten Betriebs- oder Einzelvereinbarung ihren Austritt aus dem Bundesdienst erklären, mit Wirksamkeit von dem dem Austritt folgenden Monatsersten Anspruch auf Aufnahme in ein Arbeitsverhältnis zur Buchhaltungsagentur zu den zu diesem Zeitpunkt für neu eintretende Arbeitnehmer geltenden Bestimmungen. Die beim Bund verbrachte Dienstzeit ist dabei für alle zeitabhängigen Ansprüche anzurechnen. Außerdem ist auf diese Arbeitnehmer § 21 Abs. 3 anzuwenden.
 (4) Für Beamte gemäß Abs. 2 gelten der II. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, und das ArbeitnehmerInnenschutzgesetz, BGBl. Nr. 450/1994.
@@ -350,13 +351,14 @@ language_status: "official"
 § 30. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40153570","since":"2013-08-08","amended_by":"BGBl. I Nr. 183/2013"} -->
+<!-- {"label":"§ 31","id":"NOR40201436","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **In-Kraft-Treten**
 § 31. (1) Dieses Bundesgesetz tritt mit 1. Mai 2004 in Kraft.
 (2) Die §§ 9 Abs. 1 sowie 17 Abs. 5 Z 5, Z 6 und Z 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2010 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (3) § 26 Abs. 3 tritt mit Ablauf des 31. Dezember 2008 außer Kraft.
 (4) § 2 Abs. 1, Abs. 2 erster Satz, Abs. 3 bis 6, § 3 Abs. 1, § 12 Abs. 1 letzter Satz, § 13 und § 18 Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 183/2013 treten mit dem der Kundmachung folgenden Tag in Kraft.
+Die Änderung der § 1 Abs. 3 Z 2, § 7 Abs. 1 erster und zweiter Satz, § 7 Abs. 2 erster und zweiter Satz, § 7 Abs. 5, § 7 Abs. 6, § 8 Abs.1 erster und zweiter Satz, § 8 Abs. 2 erster Satz, § 8 Abs. 3, 8 Abs. 4, § 8 Abs. 5, § 9 Abs. 1, § 10 Abs. 1 erster und zweiter Satz, § 11 Abs. 1, § 11 Abs. 2, § 12 Abs. 1 erster Satz, zweiter Satz und dritter Satz, § 12 Abs. 2, § 12 Abs. 4 erster Satz, § 14 Abs. 6, § 14 Abs. 7 zweiter Satz, § 14 Abs. 10 erster und zweiter Satz, § 15 Abs. 2 zweiter Satz, § 15 Abs. 3 erster und dritter Satz, § 15 Abs. 4 erster und zweiter Satz, § 17 Abs. 2 erster und zweiter Satz, § 17 Abs. 5, § 18 Abs. 1 fünfter Satz, § 18 Abs. 3, § 19 Abs. 1 zweiter Satz, § 19 Abs. 3 Z 2, § 20 Abs. 1 zweiter und dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40051505","since":"2004-05-01"} -->
