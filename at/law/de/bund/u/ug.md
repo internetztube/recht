@@ -210,7 +210,7 @@ Der Teilbetrag umfasst die Beträge für die von den Universitäten genutzten Ge
 (3) Der gesamtösterreichische Universitätsentwicklungsplan wird nach vorheriger Anhörung des Wissenschaftsrats bis spätestens Ende des ersten Jahres jeder Leistungsvereinbarungsperiode für die zwei kommenden Leistungsvereinbarungsperioden erstellt und bis spätestens 31. Oktober des zweiten Jahres jeder Leistungsvereinbarungsperiode, insbesondere hinsichtlich der Statistiken zu Entwicklungen und Prognosen in der Lehre, Forschung bzw. Entwicklung und Erschließung der Künste sowie zum Universitätspersonal, aktualisiert.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40200471","since":"2018-04-05","amended_by":"BGBl. I Nr. 8/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40202271","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Leistungsvereinbarung**
 § 13. (1) Die Leistungsvereinbarung ist ein öffentlich-rechtlicher Vertrag. Sie ist zwischen den einzelnen Universitäten und dem Bund im Rahmen der Gesetze für jeweils drei Jahre abzuschließen.
@@ -248,17 +248,17 @@ Es sind Indikatoren festzulegen, anhand derer die Erreichung von bestimmten Leis
 - 1. der Wirkungsbereich, gesellschaftliche Zielsetzungen sowie selbst definierte Ziele und Strategien;
 - 2. das intellektuelle Vermögen, differenziert in Human-, Struktur- und Beziehungskapital;
 - 3. die in der Leistungsvereinbarung definierten Leistungsprozesse mit ihren Outputgrößen und Wirkungen.
-Die Wissensbilanz hat einen Berichtsteil zu enthalten, der auf der Basis der Leistungsvereinbarung zu erstellen ist. Nach dem zweiten Budgetjahr ist überdies eine Prognose über die zu erwartenden Leistungsergebnisse aufzunehmen. Die Bundesministerin oder der Bundesminister hat durch Verordnung Richtlinien für den Aufbau und die Gestaltung der Wissensbilanz einschließlich des durch das Bundesministerium für Wissenschaft und Forschung durchzuführenden Datenclearingprozesses zu erlassen.
+Die Wissensbilanz hat einen Berichtsteil zu enthalten, der auf der Basis der Leistungsvereinbarung zu erstellen ist. Nach dem zweiten Budgetjahr ist überdies eine Prognose über die zu erwartenden Leistungsergebnisse aufzunehmen. Die Bundesministerin oder der Bundesminister hat durch Verordnung Richtlinien für den Aufbau und die Gestaltung der Wissensbilanz einschließlich des durch das Bundesministerium für Bildung, Wissenschaft und Forschung durchzuführenden Datenclearingprozesses zu erlassen.
 (7) Im dritten Jahr einer Leistungsperiode hat die Universität der Bundesministerin oder dem Bundesminister bis 30. April einen Entwurf für die nächste Leistungsvereinbarung vorzulegen. Die Bundesministerin oder der Bundesminister hat bis 31. August dazu Stellung zu nehmen. Die Verhandlungen über die Leistungsvereinbarung sind bis 31. Dezember abzuschließen.
 (8) Kommt eine Leistungsvereinbarung nicht rechtzeitig zustande, bestimmt die Schlichtungskommission (§ 13a) auf Antrag der Bundesministerin oder des Bundesministers oder der betreffenden Universität im Rahmen der Bestimmungen dieses Bundesgesetzes unter Abwägung der wechselseitigen Interessen und auf der Grundlage des bisherigen Verhandlungsstandes den Inhalt der Leistungsvereinbarung durch Bescheid. Bis zur Rechtskraft dieses Bescheides gilt die Leistungsvereinbarung der vorhergehenden Leistungsperiode provisorisch weiter. Der Bescheid der Schlichtungskommission ersetzt die zu treffende Vereinbarung. Er steht dem späteren einvernehmlichen Abschluss einer Leistungsvereinbarung nach Abs. 1 nicht entgegen und tritt mit dem Abschluss einer solchen Vereinbarung außer Kraft.
 (9) Die Bundesministerin oder der Bundesminister stellt von Amts wegen oder auf Antrag jener Universität, die Vertragspartner einer Leistungsvereinbarung nach Abs. 1 ist, durch Bescheid die Gültigkeit oder allfällige Ungültigkeit dieser Leistungsvereinbarung fest. Dies gilt nicht für jene Leistungsvereinbarungen, die durch Bescheid der Schlichtungskommission errichtet wurden. Die Universität hat in diesem Verfahren Parteistellung sowie das Recht, gegen den das Verfahren abschließenden Bescheid vor dem Bundesverwaltungsgericht Beschwerde zu führen.
 (10) Die Bundesministerin oder der Bundesminister stellt von Amts wegen oder auf Antrag bescheidmäßig die aus einer Leistungsvereinbarung nach Abs. 1 oder Abs. 8 folgenden Verpflichtungen fest. Die Universität hat in diesem Verfahren Parteistellung sowie das Recht, gegen den das Verfahren abschließenden Bescheid vor dem Verwaltungsgerichtshof Beschwerde zu führen.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40150691","since":"2014-01-01","amended_by":"BGBl. I Nr. 79/2013"} -->
+<!-- {"label":"§ 13a","id":"NOR40202272","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Schlichtungskommission**
-§ 13a. (1) Zur Entscheidung über Anträge nach § 13 Abs. 8 ist eine Schlichtungskommission beim Bundesministerium für Bildung, Wissenschaft und Kultur zu errichten.
+§ 13a. (1) Zur Entscheidung über Anträge nach § 13 Abs. 8 ist eine Schlichtungskommission beim Bundesministerium für Bildung, Wissenschaft und Forschung zu errichten.
 (2) Die Schlichtungskommission besteht aus einer Richterin oder einem Richter des Aktivstands als Vorsitzender oder Vorsitzendem und vier Beisitzern. Die oder der Vorsitzende und eine Stellvertreterin oder ein Stellvertreter für den Fall der Verhinderung sind von der Bundesministerin oder dem Bundesminister auf Vorschlag der Präsidentin oder des Präsidenten des Obersten Gerichtshofes für die Dauer einer Funktionsperiode von fünf Jahren zu bestellen. Eine Wiederbestellung ist zulässig. Je zwei Beisitzer werden im Einzelfall vom Rektorat im Einvernehmen mit dem Universitätsrat der beteiligten Universität und von der Bundesministerin oder dem Bundesminister über Aufforderung der oder des Vorsitzenden für die Dauer des laufenden Verfahrens entsendet. Die Schlichtungskommission ist beschlussfähig, wenn alle Mitglieder anwesend sind. Sie fasst ihre Beschlüsse mit Stimmenmehrheit; eine Stimmenthaltung ist nicht zulässig.
 (3) Die Beisitzer müssen eine entsprechende Tätigkeit in der wissenschaftlichen Lehre und Forschung oder im Universitätsmanagement aufweisen, die zur sachkundigen Beurteilung von Fragen der Steuerung und Finanzierung von Universitäten qualifiziert. Die Mitglieder der Schlichtungskommission dürfen keine Mitarbeiterinnen oder Mitarbeiter des für die Angelegenheiten der Universitäten zuständigen Bundesministeriums und keine Universitätsangehörigen gemäß § 94 der beteiligten Universität sein. Sie dürfen nicht Mitglieder der Bundesregierung oder einer Landesregierung, Mitglieder des Nationalrats, des Bundesrats oder eines sonstigen allgemeinen Vertretungskörpers und Funktionäre einer politischen Partei sowie Personen, die eine dieser Funktionen in den letzten vier Jahren ausgeübt haben, sein. Ferner müssen sie die Gewähr der Unabhängigkeit und Unparteilichkeit gegenüber den Parteien des Verfahrens erfüllen.
 (4) Die Schlichtungskommission hat auf das Verfahren das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden, sofern dieses Bundesgesetz nicht anderes anordnet. Der Schlichtungskommission sind von den Parteien alle sachdienlichen Informationen zugänglich zu machen. Sie kann ferner bei Bedarf geeignete Personen als Sachverständige heranziehen. Im Übrigen ist die Geschäftsordnung der Schlichtungskommission von der Bundesministerin oder vom Bundesminister nach Anhörung der oder des Vorsitzenden durch Verordnung zu regeln. Vor der Erlassung eines Bescheides hat die Schlichtungskommission auf den Abschluss oder die einvernehmliche Abänderung einer Leistungsvereinbarung innerhalb einer vierwöchigen Frist ab Antragstellung hinzuwirken.
@@ -449,7 +449,7 @@ Der Senat und die Bundesregierung haben gleich viele Mitglieder zu bestellen, di
 (16) Das Rektorat hat dem Universitätsrat die für die Erfüllung seiner Aufgaben entsprechenden Personal- und Sachressourcen sowie die erforderlichen Räume zur Verfügung zu stellen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40200467","since":"2018-02-01","amended_by":"BGBl. I Nr. 8/2018"} -->
+<!-- {"label":"§ 22","id":"NOR40202277","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Rektorat**
 § 22. (1) Das Rektorat leitet die Universität und vertritt diese nach außen. Es hat alle Aufgaben wahrzunehmen, die durch dieses Bundesgesetz nicht einem anderen Organ zugewiesen sind. Zu seinen Aufgaben zählen insbesondere:
@@ -471,7 +471,7 @@ Der Senat und die Bundesregierung haben gleich viele Mitglieder zu bestellen, di
 - 14a. Übermittlung des Budgetvoranschlages an den Senat zur Information;
 - 15. Erstellung des Rechnungsabschlusses und der Wissensbilanz;
 - 16. Erlassung von Richtlinien für die Bevollmächtigung von Arbeitnehmerinnen und Arbeitnehmern der Universität gemäß § 28 Abs. 1;
-- 17. die Errichtung eines Planungs- und Berichterstattungssystems, das die Erfüllung der Berichterstattungspflichten durch die Universitäten nach den gesetzlichen Vorschriften und den Vorgaben des Bundesministers für Finanzen hinsichtlich der Einrichtung eines Beteiligungs- und Finanzcontrolling gewährleistet.
+- 17. die Errichtung eines Planungs- und Berichterstattungssystems, das die Erfüllung der Berichterstattungspflichten durch die Universitäten nach den gesetzlichen Vorschriften und den Vorgaben der Bundesministerin oder des Bundesministers für Finanzen hinsichtlich der Einrichtung eines Beteiligungs- und Finanzcontrolling gewährleistet.
 (2) Dem Rektorat unterstehen alle Einrichtungen der Universität. Das Rektorat kann Entscheidungen anderer Organe mit Ausnahme der Beschlüsse des Universitätsrats zurückverweisen, wenn diese Entscheidungen nach Auffassung des Rektorats im Widerspruch zu Gesetzen und Verordnungen einschließlich der Satzung stehen. Der Universitätsrat ist in schwerwiegenden Fällen zu informieren.
 (3) Das Rektorat besteht aus der Rektorin oder dem Rektor und bis zu vier Vizerektorinnen oder Vizerektoren. Bei der Zusammensetzung des Rektorats ist sicherzustellen, dass dieses über entsprechende Kompetenzen im Bereich der Wissenschaft sowie Management- und Verwaltungsführungskompetenzen verfügt. Ist gemäß dem Organisationsplan der Universität eine Medizinische Fakultät eingerichtet, so ist jedenfalls eine Vizerektorin oder ein Vizerektor für den medizinischen Bereich vorzusehen, wodurch sich abweichend vom ersten Satz die Anzahl der Mitglieder des Rektorats entsprechend erhöhen kann. Die Vizerektorin oder der Vizerektor für den medizinischen Bereich ist gleichzeitig Leiterin oder Leiter der Medizinischen Fakultät.
 (Anm.: Abs. 3a aufgehoben durch BGBl. I Nr. 21/2015)
@@ -781,7 +781,7 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 § 41. Alle Organe der Universität haben darauf hinzuwirken, dass in allen universitären Arbeitsbereichen ein ausgewogenes Zahlenverhältnis zwischen den an der Universität tätigen Frauen und Männern erreicht wird. Die Erreichung dieses Ziels ist durch geeignete Maßnahmen, insbesondere durch die Erlassung und Umsetzung eines Frauenförderungsplans, anzustreben.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40168179","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
+<!-- {"label":"§ 42","id":"NOR40202280","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Arbeitskreis für Gleichbehandlungsfragen**
 § 42. (1) An jeder Universität ist vom Senat ein Arbeitskreis für Gleichbehandlungsfragen einzurichten, dessen Aufgabe es ist, Diskriminierungen durch Universitätsorgane auf Grund des Geschlechts sowie auf Grund der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung entgegenzuwirken und die Angehörigen und Organe der Universität in diesen Angelegenheiten zu beraten und zu unterstützen.
@@ -805,7 +805,7 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 - 3. eine Beschwerde wegen Diskriminierung im Zusammenhang mit der Wahl der Rektorin oder des Rektors gemäß Abs. 8c oder
 - 4. eine Einrede der Mangelhaftigkeit des Wahlvorschlages gemäß Abs. 8d
 erhebt.
-(8f) Die Bundesministerin oder der Bundesminister hat in geeigneter Form auf der Homepage des Bundesministeriums für Wissenschaft und Forschung eine auf Grund der Berichte der Universitätsräte erstellte Darstellung der Umsetzung der geschlechtergerechten Zusammensetzung von Kollegialorganen gemäß § 20a an allen Universitäten zu veröffentlichen.
+(8f) Die Bundesministerin oder der Bundesminister hat in geeigneter Form auf der Homepage des Bundesministeriums für Bildung, Wissenschaft und Forschung eine auf Grund der Berichte der Universitätsräte erstellte Darstellung der Umsetzung der geschlechtergerechten Zusammensetzung von Kollegialorganen gemäß § 20a an allen Universitäten zu veröffentlichen.
 (9) Erhebt der Arbeitskreis für Gleichbehandlungsfragen Beschwerde an die Schiedskommission, ist die Vollziehung der Entscheidung des Universitätsorgans bis zur Entscheidung der Schiedskommission unzulässig.
 (10) Dem Universitätsrat und dem Rektorat ist jährlich ein Tätigkeitsbericht des Arbeitskreises zu übermitteln.
 (11) Das Rektorat hat dem Arbeitskreis für Gleichbehandlungsfragen die für die Erfüllung seiner Aufgaben entsprechenden Personal- und Sachressourcen sowie die erforderlichen Räume nach Maßgabe der budgetären Möglichkeiten zur Verfügung zu stellen.
@@ -838,14 +838,14 @@ erhebt.
 § 44. Auf alle Angehörigen der Universität sowie auf die Bewerberinnen und Bewerber um Aufnahme in ein Arbeitsverhältnis zur Universität oder um Aufnahme als Studierende ist das B-GlBG mit Ausnahme des dritten und vierten Abschnitts des ersten Hauptstücks des zweiten Teils und der §§ 12 und 12a mit der Maßgabe anzuwenden, dass die Universität als Dienststelle und als Zentralstelle (§ 2 Abs. 1 und 2 B-GlBG) gilt und sie die Pflicht zur Leistung von Schadenersatz gemäß §§ 17 bis 19b B-GlBG trifft. Das Recht zur Erstellung eines Vorschlags für den Frauenförderungsplan (§ 11a Abs. 1 B-GlBG) steht dem Arbeitskreis für Gleichbehandlungsfragen zu.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40196445","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 45","id":"NOR40202282","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **4. Abschnitt**
 **Verfahren**
 **Aufsicht**
 § 45. (1) Die Universitäten, die von ihnen gemäß § 10 Abs. 1 gegründeten Gesellschaften, Stiftungen und Vereine sowie jene Gesellschaften, deren Geschäftsanteile die Universität mittelbar oder unmittelbar zu mehr als 50 vH hält, unterliegen der Aufsicht des Bundes. Diese umfasst die Einhaltung der Gesetze und Verordnungen einschließlich der Satzung (Rechtsaufsicht).
 (2) Die zuständigen Organe der Universität haben der Bundesministerin oder dem Bundesminister im Wege des Universitätsrats auf Verlangen unverzüglich alle zur Erfüllung ihrer oder seiner Aufgaben erforderlichen Auskünfte zu erteilen und alle erforderlichen Unterlagen zu übermitteln.
-(3) Die Bundesministerin oder der Bundesminister hat mit Verordnung Verordnungen und mit Bescheid Entscheidungen von Universitätsorganen aufzuheben, wenn die betreffende Verordnung oder Entscheidung im Widerspruch zu geltenden Gesetzen oder Verordnungen einschließlich der Satzung steht. Im Falle der Ausübung des Aufsichtsrechtes bei gemeinsam mit Pädagogischen Hochschulen eingerichteten Studien ist das Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung herzustellen. Im Falle einer Verletzung von Verfahrensvorschriften hat eine Aufhebung nur dann zu erfolgen, wenn das Organ bei deren Einhaltung zu einem anderen Ergebnis hätte kommen können.
+(3) Die Bundesministerin oder der Bundesminister hat mit Verordnung Verordnungen und mit Bescheid Entscheidungen von Universitätsorganen aufzuheben, wenn die betreffende Verordnung oder Entscheidung im Widerspruch zu geltenden Gesetzen oder Verordnungen einschließlich der Satzung steht. Im Falle einer Verletzung von Verfahrensvorschriften hat eine Aufhebung nur dann zu erfolgen, wenn das Organ bei deren Einhaltung zu einem anderen Ergebnis hätte kommen können.
 (4) Die Bundesministerin oder der Bundesminister hat mit Bescheid Wahlen, die im Widerspruch zu geltenden Gesetzen oder Verordnungen einschließlich der Satzung stehen, aufzuheben.
 (5) Ab der formellen Einleitung eines aufsichtsbehördlichen Verfahrens durch die Bundesministerin oder den Bundesminister ist die Durchführung der diesem Verfahren zu Grunde liegenden Beschlüsse bis zum Abschluss des Verfahrens unzulässig. Ein in diesem Zeitraum oder nach der aufsichtsbehördlichen Aufhebung des betreffenden Beschlusses dennoch ergangener Bescheid leidet an einem gemäß § 68 Abs. 4 Z 4 Allgemeines Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51/1991, mit Nichtigkeit bedrohten Fehler. Hebt die Bundesministerin oder der Bundesminister eine Entscheidung eines Universitätsorganes mit Bescheid auf, so enden Arbeitsverhältnisse, die auf der aufgehobenen Entscheidung beruhen, mit Eintritt der Rechtskraft des Bescheides.
 (6) Die Universitätsorgane sind im Fall der Abs. 3 und 4 verpflichtet, den der Rechtsanschauung der Bundesministerin oder des Bundesministers entsprechenden Rechtszustand unverzüglich herzustellen.
@@ -1283,12 +1283,12 @@ Eine Verlängerung der jeweiligen Befristung ist unzulässig.
 (16) Die Festlegung der Anzahl der Prüfungen nach Abs. 5 Z 2 und 3 und die Festlegung der Pflichtfächer gemäß Abs. 5 Z 2 für die jeweilige Studienrichtungsgruppe erfolgen durch Verordnung des Rektorates.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40196462","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 65","id":"NOR40202284","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Besondere Universitätsreife**
 § 65. (1) Zusätzlich zur allgemeinen Universitätsreife sind die in der Universitätsberechtigungsverordnung – UBVO 1998, BGBl. II Nr. 44/1998 in der jeweils geltenden Fassung, festgelegten Zusatzprüfungen zur Reifeprüfung für die darin festgelegten Studien nachzuweisen oder als Ergänzungsprüfungen abzulegen (besondere Universitätsreife).
 (2) Studienwerberinnen und Studienwerber mit einer anderen Staatsangehörigkeit als der eines EU- oder EWR-Staates und Studienwerberinnen und Studienwerber, denen Österreich nicht auf Grund eines völkerrechtlichen Vertrages dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsangehörigen, haben darüber hinaus die Erfüllung der studienspezifischen Zulassungsvoraussetzungen einschließlich des Rechts zur unmittelbaren Zulassung zum Studium nachzuweisen, die im Ausstellungsstaat der Urkunde, mit der die allgemeine Universitätsreife nachgewiesen wird, bestehen. Der Nachweis eines Studienplatzes ist nicht zu fordern. Ist das in Österreich angestrebte Studium im Ausstellungsstaat der Urkunde nicht eingerichtet, sind die studienspezifischen Zulassungsvoraussetzungen in Bezug auf ein im Ausstellungsstaat der Urkunde eingerichtetes, mit dem in Österreich angestrebten Studium fachlich am nächsten verwandtes Studium zu erfüllen.
-(3) Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft und die Bundesministerin oder der Bundesminister für Bildung haben durch gemeinsame Verordnung Personengruppen festzulegen, deren Reifezeugnis auf Grund deren besonderer persönlicher Nahebeziehungen zu Österreich oder deren Tätigkeit im Auftrag der Republik Österreich für die Ermittlung des Vorliegens der besonderen Universitätsreife als in Österreich ausgestellt gilt (Personengruppenverordnung). Diese Personengruppen haben keinen Nachweis gemäß Abs. 2 vorzulegen.
+(3) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat durch eine Verordnung Personengruppen festzulegen, deren Reifezeugnis auf Grund deren besonderer persönlicher Nahebeziehungen zu Österreich oder deren Tätigkeit im Auftrag der Republik Österreich für die Ermittlung des Vorliegens der besonderen Universitätsreife als in Österreich ausgestellt gilt (Personengruppenverordnung). Diese Personengruppen haben keinen Nachweis gemäß Abs. 2 vorzulegen.
 
 ## § 65a
 <!-- {"label":"§ 65a","id":"NOR40196508","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
@@ -1610,7 +1610,7 @@ abgelegt wurden.
 (4) Anlässlich der Übergabe einer wissenschaftlichen oder künstlerischen Arbeit oder der Dokumentation der künstlerischen Arbeit ist die Verfasserin oder der Verfasser berechtigt, den Ausschluss der Benützung der abgelieferten Exemplare für längstens fünf Jahre nach der Übergabe zu beantragen. Dem Antrag ist vom für die studienrechtlichen Angelegenheiten zuständigen Organ stattzugeben, wenn die oder der Studierende glaubhaft macht, dass wichtige rechtliche oder wirtschaftliche Interessen der oder des Studierenden gefährdet sind.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40196488","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 87","id":"NOR40202285","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **6. Abschnitt**
 **Akademische Grade**
@@ -1625,7 +1625,7 @@ abgelegt wurden.
 (4) Werden die Voraussetzungen für einen akademischen Grad mit demselben Wortlaut mehr als einmal erbracht, so ist derselbe akademische Grad auch mehrfach zu verleihen.
 (5) Wird ein ordentliches Studium auf Grund eines gemeinsamen Studienprogrammes abgeschlossen, bei dessen Durchführung bei einem Studienumfang von bis zu 120 ECTS-Anrechnungspunkten jeweils mindestens 30 ECTS-Anrechnungspunkte, bei einem Studienumfang von mehr als 120 ECTS-Anrechnungspunkten jeweils mindestens 60 ECTS-Anrechnungspunkte unter der Verantwortung einer Partnerinstitution erbracht wurden, ist es zulässig, zusätzlich zur Verleihung des akademischen Grades eine gemeinsame Urkunde mit dieser Partnereinrichtung oder diesen Partnereinrichtungen auszustellen.
 (6) Bei gemeinsam eingerichteten Studien gemäß §54e hat das für die studienrechtlichen Angelegenheiten zuständige Organ der zulassenden Bildungseinrichtung den akademischen Grad zu verleihen, wobei die weiteren an der Durchführung des Studiums beteiligten Bildungseinrichtungen auszuweisen sind.
-(7) Zur Unterstützung der internationalen Mobilität der Studierenden sowie der Absolventinnen und Absolventen ist dem Verleihungsbescheid ein Anhang (Diploma Supplement) gemäß Art. IX.3 des Übereinkommens über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region, BGBl. III Nr. 71/1999, anzuschließen. Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft und die Bundesministerin oder der Bundesminister für Bildung haben durch eine gemeinsame Verordnung festzulegen, in welcher Form das Diploma Supplement auszustellen ist.
+(7) Zur Unterstützung der internationalen Mobilität der Studierenden sowie der Absolventinnen und Absolventen ist dem Verleihungsbescheid ein Anhang (Diploma Supplement) gemäß Art. IX.3 des Übereinkommens über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region, BGBl. III Nr. 71/1999, anzuschließen. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat durch eine Verordnung festzulegen, in welcher Form das Diploma Supplement auszustellen ist.
 
 ## § 87a
 <!-- {"label":"§ 87a","id":"NOR40196510","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
@@ -1661,7 +1661,7 @@ abgelegt wurden.
 (6) Die Taxe für die Nostrifizierung eines ausländischen Studienabschlusses beträgt 150 Euro. Die Taxe ist im Voraus zu entrichten. Sie verfällt, wenn der Antrag auf Nostrifizierung abgewiesen oder zurückgezogen wird.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40196492","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 91","id":"NOR40202286","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **8. Abschnitt**
 **Studienbeitragsbestimmungen**
@@ -1677,10 +1677,10 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 (3) Außerordentliche Studierende, die ausschließlich zum Besuch einzelner Lehrveranstaltungen aus wissenschaftlichen Fächern zugelassen sind, haben unabhängig von ihrer Staatsangehörigkeit einen Studienbeitrag von 363,36 Euro für jedes Semester zu entrichten.
 (4) Studierende, die zu mehreren Studien, auch an mehreren Universitäten und Pädagogischen Hochschulen, zugelassen sind, haben den Studienbeitrag nur einmal zu entrichten. Dies gilt auch für Studierende, die zu einem gemeinsam mit einer Pädagogischen Hochschule eingerichteten Studium zugelassen sind, wobei die Einhebung des Studienbeitrages durch die zulassende Bildungseinrichtung erfolgt.
 (5) Der Studienbeitrag ist für jedes Semester im Voraus zu entrichten. Die Studienbeiträge verbleiben der jeweiligen Universität. Der Studienbeitrag von Studierenden, die ein von mehreren Universitäten und bzw. oder Pädagogischen Hochschulen gemeinsam eingerichtetes Studium betreiben oder die zu mehreren Studien verschiedener Universitäten und bzw. oder Pädagogischen Hochschulen zugelassen sind, ist unter den beteiligten Universitäten und Pädagogischen Hochschulen gemäß einer abzuschließenden Vereinbarung aufzuteilen.
-(6) Nähere Bestimmungen zur Einhebung des Studienbeitrages sind durch eine gemeinsame Verordnung der Bundesministerin oder des Bundesministers für Wissenschaft, Forschung und Wirtschaft und der Bundesministerin oder des Bundesministers für Bildung festzulegen (Studienbeitragsverordnung).
+(6) Nähere Bestimmungen zur Einhebung des Studienbeitrages sind durch eine Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung festzulegen (Studienbeitragsverordnung).
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40196493","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 92","id":"NOR40202288","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Erlass und Rückerstattung des Studienbeitrages**
 § 92. (1) Der Studienbeitrag ist ordentlichen Studierenden insbesondere zu erlassen
@@ -1696,7 +1696,7 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 (3) Studierende, denen gemäß Abs. 1 Z 1 und 2 der Studienbeitrag erlassen wurde und die in diesem Semester keine Studien oder Praxiszeiten im Sinne dieser Bestimmungen im Ausland absolviert haben, haben den Studienbeitrag nachträglich zu entrichten. Dies hat das Rektorat bescheidmäßig zu verfügen.
 (4) Sofern Studierende den Erlass des Studienbeitrages durch unvollständige oder unwahre Angaben maßgebender Tatsachen schuldhaft veranlasst oder erschlichen haben, haben sie unbeschadet strafrechtlicher Verantwortlichkeit den doppelten Studienbeitrag zu entrichten. Dies hat das Rektorat bescheidmäßig zu verfügen.
 (5) Studierende, die beurlaubt sind, haben keinen Studienbeitrag zu entrichten.
-(6) Die Bundesministerin oder der Bundesminister und die Bundesministerin oder der Bundesminister für Bildung sind berechtigt, entsprechend den Schwerpunktsetzungen Österreichs bei den Maßnahmen zur Unterstützung und Förderung der wirtschaftlichen und sozialen Entwicklung durch eine gemeinsame Verordnung Staaten festzulegen, deren Angehörige von der Entrichtung des Studienbeitrages befreit werden können. Die Befreiung erfolgt im Rahmen der Privatwirtschaftsverwaltung auf Grund von Anträgen der Studierenden. Über die Befreiung hat das Rektorat binnen vier Wochen ab Antragstellung zu entscheiden. Auf die Befreiung besteht kein Rechtsanspruch.
+(6) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung ist berechtigt, entsprechend den Schwerpunktsetzungen Österreichs bei den Maßnahmen zur Unterstützung und Förderung der wirtschaftlichen und sozialen Entwicklung durch eine Verordnung Staaten festzulegen, deren Angehörige von der Entrichtung des Studienbeitrages befreit werden können. Die Befreiung erfolgt im Rahmen der Privatwirtschaftsverwaltung auf Grund von Anträgen der Studierenden. Über die Befreiung hat das Rektorat binnen vier Wochen ab Antragstellung zu entscheiden. Auf die Befreiung besteht kein Rechtsanspruch.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR40196495","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
@@ -2034,7 +2034,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (4) Projekte, die gemäß § 118a Abs. 3 nicht in den Bauleitplan aufzunehmen sind, sind von der Anwendung des Abs. 3 ausgenommen. Die Bundesministerin oder der Bundesminister kann für Immobilienprojekte, deren Kosten zur Gänze von Dritten bedeckt werden, Ausnahmen von der Vorgehensweise gemäß Abs. 3 genehmigen.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40196499","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 119","id":"NOR40202290","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **VII. Teil**
 **Wissenschaftsrat**
@@ -2043,7 +2043,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 - 1. Beratung der Bundesministerin oder des Bundesministers, der gesetzgebenden Körperschaften und der Universitäten in den Angelegenheiten der Universitäten und in Fragen der Wissenschaftspolitik und der Kunst;
 - 2. Beobachtung und Analyse des österreichischen Universitäts- und Wissenschaftssystems unter Bedachtnahme auf europäische und internationale Entwicklungen sowie Erarbeitung von Vorschlägen zu dessen Weiterentwicklung.
 (3) Die Beschlüsse, Stellungnahmen und Empfehlungen des Wissenschaftsrats sind zu veröffentlichen.
-(4) Der Wissenschaftsrat hat dem Nationalrat ab 2004 zumindest alle drei Jahre im Wege der Bundesminsterin oder des Bundesministers einen Tätigkeitsbericht vorzulegen. Dieser Bericht hat auch Empfehlungen über die Grundausrichtung der Leistungsvereinbarungen mit den Universitäten unter Bedachtnahme auf die Standortentwicklung zu enthalten.
+(4) Der Wissenschaftsrat hat dem Nationalrat ab 2004 zumindest alle drei Jahre im Wege der Bundesministerin oder des Bundesministers einen Tätigkeitsbericht vorzulegen. Dieser Bericht hat auch Empfehlungen über die Grundausrichtung der Leistungsvereinbarungen mit den Universitäten unter Bedachtnahme auf die Standortentwicklung zu enthalten.
 (5) Der Wissenschaftsrat besteht aus zwölf Mitgliedern aus unterschiedlichen Bereichen der Gesellschaft, insbesondere der Wissenschaft und der Kunst, die von der Bundesregierung auf Vorschlag der Bundesministerin oder des Bundesministers bestellt werden. Der Wissenschaftsrat erstattet der Bundesministerin oder dem Bundesminister Vorschläge für die Nominierung der Mitglieder. Dabei sind Frauen in entsprechender Anzahl zu berücksichtigen.
 (6) Von der Mitgliedschaft im Wissenschaftsrat ausgeschlossen sind:
 - 1. akademische Funktionärinnen und Funktionäre der Universitäten gemäß § 6 Abs. 1, der Pädagogischen Hochschulen gemäß § 1 Abs. 1 und 2 HG sowie der in Österreich gemäß §§ 23 und 24 HS-QSG akkreditierten Fachhochschul-Einrichtungen, Fachhochschul-Studiengängen und Privatuniversitäten;
@@ -2290,7 +2290,7 @@ oder dem Bundesminister nicht rechtzeitig vor, beträgt das Budget für das betr
 (3) Angestellte, die in einem Arbeitsverhältnis zu einer teilrechtsfähigen Interuniversitären Einrichtung stehen, werden mit dem Tag des vollen Wirksamwerdens dieses Bundesgesetzes an jener Universität, welche die Nachfolgeeinrichtung dieser Interuniversitären Einrichtung ist, zu deren Arbeitnehmerinnen oder Arbeitnehmern. Ab diesem Zeitpunkt setzt diese Universität als Arbeitgeberin die Rechte und Pflichten der teilrechtsfähigen Interuniversitären Einrichtung fort. Ein im Rahmen der Teilrechtsfähigkeit befristet abgeschlossenes Arbeitsverhältnis endet mit Zeitablauf.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40175783","since":"2016-01-01","amended_by":"BGBl. I Nr. 131/2015"} -->
+<!-- {"label":"§ 135","id":"NOR40202291","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Interessenvertretung der Arbeitnehmerinnen und Arbeitnehmer der Universität**
 § 135. (1) Für alle Arbeitnehmerinnen und Arbeitnehmer der Universität gilt das Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974.
@@ -2302,7 +2302,7 @@ oder dem Bundesminister nicht rechtzeitig vor, beträgt das Budget für das betr
 (7) Die bestehenden Personalvertretungsorgane haben vor Ablauf ihrer Funktionsperiode für die rechtzeitige Ausschreibung von Betriebsratswahlen zu sorgen.
 (8) Im Übrigen gelten für die Universitäten die Bestimmungen des Arbeitsverfassungsgesetzes mit folgender Maßgabe:
 - 1. Eine Unterteilung in Arbeiter- und Angestelltenbetriebsrat findet nicht statt.
-- 2. Für die zur Dienstleistung zugewiesenen Beamtinnen und Beamten hat der Betriebsrat gleichzeitig die Funktion des Dienststellenausschusses im Sinne des § 9 des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, wahrzunehmen. Die der Universität zugewiesenen Beamtinnen und Beamten gehören darüber hinaus weiterhin dem Wirkungsbereich des zuständigen Zentralausschusses beim Bundesministerium für Bildung, Wissenschaft und Kultur an.
+- 2. Für die zur Dienstleistung zugewiesenen Beamtinnen und Beamten hat der Betriebsrat gleichzeitig die Funktion des Dienststellenausschusses im Sinne des § 9 des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, wahrzunehmen. Die der Universität zugewiesenen Beamtinnen und Beamten gehören darüber hinaus weiterhin dem Wirkungsbereich des zuständigen Zentralausschusses beim Bundesministerium für Bildung, Wissenschaft und Forschung an.
 (9) Der beim Bundesministerium eingerichtete Zentralausschuss für die Universitätslehrer und der Zentralausschuss für die Bediensteten mit Ausnahme der Universitätslehrer bleiben bis zum Ende der am Tag vor dem vollen Wirksamwerden dieses Bundesgesetzes laufenden Funktionsperiode bestehen, § 23 Abs. 2 lit. a und c des Bundes-Personalvertretungsgesetzes sind nicht anzuwenden.
 
 ## § 136
@@ -2453,7 +2453,7 @@ und damit die quantitativen Entwicklungen dieser Aspekte zu dokumentieren und na
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40200485","since":"2018-04-05","amended_by":"BGBl. I Nr. 8/2018"} -->
+<!-- {"label":"§ 143","id":"NOR40202292","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
@@ -2510,19 +2510,21 @@ und damit die quantitativen Entwicklungen dieser Aspekte zu dokumentieren und na
 (49) Das Inhaltsverzeichnis, § 12, §§ 12a und 12b samt Überschriften, § 13 Abs. 2 Z 1 lit. b, c und g, § 13 Abs. 2 Z 2, § 13 Abs. 3, § 20 Abs. 6 Z 15, § 21 Abs. 1 Z 1, § 22 Abs. 1 Z 4, § 23 Abs. 1 Z 4, § 51 Abs. 2 Z 14d bis 14g, § 61 Abs. 4, § 63 Abs. 1 Z 4 bis 6, § 99a, § 107 Abs. 2 Z 2 und 3 sowie § 141 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2018 treten mit 1. Februar 2018 in Kraft. Die §§ 12, 12a und 12b, § 13 Abs. 2 Z 1 lit. b, c und g, § 13 Abs. 2 Z 2, § 13 Abs. 3 sowie § 141 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2018 sind erstmals auf die Leistungsvereinbarungsperiode 2019 bis 2021 anzuwenden. Auf die Finanzierung der Universitäten für die laufende Leistungsvereinbarungsperiode 2016 bis 2018 sind die §§ 12, 13 sowie 141 in der am 31. Jänner 2018 geltenden Fassung weiterhin anzuwenden. § 13 Abs. 4 tritt mit Ablauf des 31. Jänner 2018 außer Kraft.
 (50) § 63a Abs. 9 sowie der 3a. Abschnitt des II. Teils samt Überschrift (§§ 71a bis 71d samt Überschriften) in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2018 treten mit 1. Mai 2018 in Kraft und sind erstmals für die Zulassung zum Studium für das Wintersemester 2019/2020 anzuwenden. Für die Zulassungen für das Wintersemester 2018/2019 sowie für das Sommersemester 2019 sind § 63a Abs. 9 sowie der 3a. Abschnitt des II. Teils samt Überschrift in der am 30. April 2018 geltenden Fassung weiterhin anzuwenden.
 (51) § 141a sowie § 141b zweiter Satz treten mit Ablauf des 31. Jänner 2018 außer Kraft. In § 141c entfällt die Absatzbezeichnung „(1)“ und die Abs. 2 und 3 treten mit Ablauf des 31. Jänner 2018 außer Kraft.
+(52) § 141 Abs. 7 und § 141b in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 treten mit 1. Februar 2018 in Kraft.
+(53) Das Inhaltsverzeichnis, § 1, § 13a Abs. 4, § 14 Abs. 6, § 16 Abs. 6, § 17 Abs. 2, § 21 Abs. 2, § 29 Abs. 4 Z 2, § 42 Abs. 4, § 43 Abs. 4, § 45 Abs. 2, § 60 Abs. 5, § 119 Abs. 3 sowie § 143 Abs. 42 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
+(54) § 30a und § 108 Abs. 5 treten mit Ablauf des 24. Mai 2018 außer Kraft.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR40196501","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 144","id":"NOR40202293","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Vollziehung**
 § 144. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 17 die Bundesministerin oder der Bundesminister für Finanzen;
-- 2. hinsichtlich der §§ 137 und 139 die Bundesministerin oder der Bundesminister für Finanzen im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Kultur;
-- 3. hinsichtlich der §§ 12 Abs. 2 und 9, 16 Abs. 2, 121 Abs. 17 und § 141 die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit der Bundesministerin oder mit dem Bundesminister für Finanzen;
-- 4. hinsichtlich des § 18 Abs. 2 die Bundesministerin oder der Bundesminister für Justiz, soweit Gerichts- und Justizverwaltungsgebühren betroffen sind, im übrigen die Bundesministerin oder der Bundesminister für Finanzen;
-- 5. hinsichtlich des § 29 Abs. 6 die Bundesministerin oder der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Kultur;
-- 6. hinsichtlich des § 44 die Bundesministerin oder der Bundesminister für soziale Sicherheit und Generationen;
-- 7. hinsichtlich der §§ 106 Abs. 2 und 3, 108 Abs. 1, 3 und 4, 109 bis 113, 115 sowie 135 die Bundesministerin oder der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Kultur;
+- 2. hinsichtlich der §§ 137 und 139 die Bundesministerin oder der Bundesminister für Finanzen im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung;
+- 3. hinsichtlich der §§ 12 Abs. 2 und 7, 16 Abs. 2, 121 Abs. 17 und § 141 die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen;
+- 4. hinsichtlich des § 18 Abs. 2 die Bundesministerin oder der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz, soweit Gerichts- und Justizverwaltungsgebühren betroffen sind, im Übrigen die Bundesministerin oder der Bundesminister für Finanzen;
+- 5. hinsichtlich des § 29 Abs. 6 die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung;
+- 6. hinsichtlich des § 44 die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz;
+- 7. hinsichtlich der §§ 106 Abs. 2 und 3, 108 Abs. 1, 3 und 4, 109 bis 113, 115 sowie 135 die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung;
 - 8. hinsichtlich der §§ 8 und 21 Abs. 6 Z 2 die Bundesregierung;
-- 8a. hinsichtlich der § 60 Abs. 5 letzter Satz, § 87 Abs. 7 letzter Satz, § 91 Abs. 6 und § 92 Abs. 6 erster Satz die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung;
-- 9. im Übrigen die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft.
+- 9. im Übrigen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung.
