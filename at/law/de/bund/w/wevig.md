@@ -159,11 +159,10 @@ gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,54 Euro)
 § 16. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40188294","since":"2018-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40201537","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Übergangsbestimmung**
-§ 17. (1) Beginnend mit dem 1. Jänner 2017 können Daten der Wählerevidenzen von Gemeinden zum Zweck des Testens des ZeWaeR an das Bundesministerium für Inneres überlassen werden. Ab diesem Zeitpunkt ist das Testen der Applikation im Einvernehmen mit vom Bundesministerium für Inneres hierzu ausgewählten Gemeinden zulässig.
-(2) Am 2. Jänner 2018 haben die Gemeinden die Daten ihrer Wählerevidenzen mit dem Stand 31. Dezember 2017 in das ZeWaeR zu übertragen und dort weiter zu führen. Die Gemeinden haben die Daten der lokal gespeicherten Wählerevidenzen spätestens am 2. Mai 2018 zu löschen.
+§ 17. Der Bund hat pro zum 31. Dezember 2016 und zum 31. Dezember 2017 aufgrund des Wählerevidenzgesetzes 1973 erfasster Person eine Pauschalentschädigung in der Höhe von jeweils 0,50 Euro zu leisten. Die Pauschalentschädigungen sind innerhalb von zwei Jahren nach dem jeweils genannten Zeitpunkt an die Landeshauptmänner anzuweisen. Die Landeshauptmänner haben die Pauschalentschädigungen unverzüglich an die Gemeinden weiterzuleiten. Die Pauschalentschädigung für die Stadt Wien ist ebenfalls bis zum jeweils genannten Zeitpunkt vom Bundesminister für Inneres anzuweisen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40188295","since":"2018-01-01"} -->
@@ -172,12 +171,13 @@ gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,54 Euro)
 § 18. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 15 Abs. 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40188296","since":"2018-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40201538","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **In- und Außerkrafttreten**
-§ 19. Dieses Bundesgesetz tritt in Kraft:
+§ 19. (1) Dieses Bundesgesetz tritt in Kraft:
 - 1. § 17 Abs. 1 mit 1. Jänner 2017;
 - 2. die übrigen Bestimmungen mit 1. Jänner 2018. Gleichzeitig tritt das Wählerevidenzgesetz 1973, BGBl. Nr. 601/1973, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 158/2015, außer Kraft.
+(2) § 17 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40188297","since":"2018-01-01"} -->

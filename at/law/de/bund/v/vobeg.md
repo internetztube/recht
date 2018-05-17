@@ -220,11 +220,10 @@ gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,44 Euro)
 § 23. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweiligen Fassung anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40188267","since":"2018-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40201528","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Übergangsbestimmung**
-§ 24. (1) Zwischen dem 1. Jänner und dem 15. Jänner 2018 haben die Gemeinden für Volksbegehren getätigte Unterstützungserklärungen, für die sie gemäß § 4 Abs. 1 des Volksbegehrengesetzes 1973 im Jahr 2017 Bestätigungen ausgestellt und hierüber in der Wählerevidenz entsprechende Vermerke vorgenommen haben, in einer für ein Volksbegehren gebildeten Datenanwendung entsprechend zu vermerken. Diese Vermerke gelten als Unterstützungserklärungen gemäß § 5 Abs. 4, wenn das Volksbegehren bis zum 2. März 2018 registriert worden ist.
-(2) Wurde einem Antrag auf Einleitung für ein Volksbegehren im Jahr 2017 stattgegeben und der Eintragungszeitraum auf einen im Jahr 2018 liegenden Zeitraum festgelegt, so hat das Eintragungsverfahren nach den Bestimmungen dieses Bundesgesetzes durchgeführt zu werden.
+§ 24. Für die Durchführung des nach dem Volksbegehrengesetz 1973 vollzogenen Volksbegehrens, für das der Eintragungszeitraum von 23. Jänner bis 30. Jänner 2017 festgelegt war, hat der Bund an die Gemeinden eine Pauschalentschädigung in der Höhe von 0,38 Euro pro stimmberechtigt gewesener Person zu leisten. Die Pauschalentschädigungen sind innerhalb von zwei Jahren nach dem letzten Tag des Eintragungszeitraums an die Landeshauptmänner anzuweisen. Die Landeshauptmänner haben die Pauschalentschädigungen unverzüglich an die Gemeinden weiterzuleiten. Die Pauschalentschädigung für die Stadt Wien ist ebenfalls bis zu diesem Zeitpunkt vom Bundesminister für Inneres anzuweisen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40188268","since":"2018-01-01"} -->
@@ -233,10 +232,11 @@ gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,44 Euro)
 § 25. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 20 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40188269","since":"2018-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40201529","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Inkrafttreten**
-§ 26. Dieses Bundesgesetz tritt mit 1. Jänner 2018 in Kraft. Gleichzeitig tritt das Volksbegehrengesetz 1973, BGBl. Nr. 344/1973, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 12/2012, außer Kraft.
+§ 26. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2018 in Kraft. Gleichzeitig tritt das Volksbegehrengesetz 1973, BGBl. Nr. 344/1973, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 12/2012, außer Kraft.
+(2) § 24 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40188270","since":"2018-01-01"} -->
