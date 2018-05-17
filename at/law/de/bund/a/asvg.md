@@ -840,7 +840,7 @@ Der Hauptverband hat die nach Z 1 betroffenen Dienstgeber mit der Information im
 (16) Die Aufgaben nach den Abs. 14 und 15 Z 1 und 2 hat der Hauptverband im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz zu vollziehen. Die Beratungen nach Abs. 15 letzter Satz erfolgen im eigenen Wirkungsbereich der jeweils in Betracht kommenden Interessenvertretung der Dienstgeber. Diese hat über ihre Beratungstätigkeit je Kalenderjahr bis zum 31. März des jeweiligen Folgejahres dem Bundesminister für Arbeit, Soziales und Konsumentenschutz zu berichten. Dieser Bericht hat auch eine Analyse der Ursachen zu enthalten und ist im Internet zu veröffentlichen.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40196104","since":"2017-08-02","amended_by":"BGBl. I Nr. 125/2017"} -->
+<!-- {"label":"§ 31a","id":"NOR40201621","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **4. Unterabschnitt**
 **Elektronisches Verwaltungssystem und Elektronische Gesundheitsakte**
@@ -865,7 +865,13 @@ Der durch die Verwendung von Bestandteilen des ELSY für diese Zwecke entstehend
 (5) Für Zwecke der medizinischen Versorgung des Karteninhabers (der Karteninhaberin) können auf ausdrückliches Verlangen des (der) Betroffenen jene medizinischen Daten auf den innerhalb des ELSY zu verwendenden Chipkarten gespeichert werden, die für den (die) Betroffene(n) im medizinischen Notfall von entscheidender Bedeutung sind (Notfallsdaten). Zur Eintragung, Änderung und Löschung von Notfallsdaten auf den Chipkarten sind nur entsprechend geschulte Personen auf der Grundlage gesicherter medizinischer Daten berechtigt; das Auslesen der auf den Chipkarten gespeicherten Notfallsdaten ist nur unter denselben Sicherheitsbedingungen möglich, die für ELSY-Anwendungen vorgesehen sind. Das Nähere ist durch Verordnung des Bundesministers für soziale Sicherheit und Generationen zu regeln.
 (6) Das Erheben, Verlangen, Annehmen oder sonstige Verwerten von den auf den Chipkarten gespeicherten Notfallsdaten für andere Zwecke als jene der medizinischen Versorgung des Karteninhabers (der Karteninhaberin) ist verboten. Wer gegen dieses Verbot verstößt, begeht – sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet noch nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist – eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 18 890 € zu bestrafen.
 (7) Der Hauptverband hat nach Maßgabe der technischen Möglichkeiten den Krankenanstalten für deren Leistungserbringung und –verrechnung auf automationsunterstütztem Weg über das elektronische Verwaltungssystem (§ 31a) durch Verwendung der ecard Auskünfte zur Feststellung von Ansprüchen der Versicherten aus der Krankenversicherung zu erteilen. Die Krankenversicherungsträger haben die für diese Auskunftserteilung notwendigen Daten (Sozialversicherungsnummer, Vorname, Familienname, Titel, Geburtsdatum, Geschlecht, leistungszuständiger Sozialversicherungsträger, Versicherungsart, Geld- oder Sachleistungsberechtigung, Versichertenkategorie, Gebührenbefreiung) bereit zu stellen. Für Fälle, in denen in der Krankenanstalt keine ecard vorgelegt wird, ist ebenfalls eine gesicherte online-Prüfungsmöglichkeit von Versicherungsansprüchen mittels der Sozialversicherungsnummer, der Europäischen Krankenversicherungskarte oder eines gleichwertigen Anspruchsnachweises vorzusehen.
-(8) Ab 1. Jänner 2019 ist auf allen ab diesem Zeitpunkt an Personen, die das 14. Lebensjahr vollendet haben, neu ausgegebenen oder ausgetauschten ecards ein Lichtbild dauerhaft anzubringen, das den Karteninhaber/die Karteninhaberin erkennbar zeigt. Bis 31. Dezember 2023 sind alle ecards, auf denen noch kein Lichtbild angebracht ist, auszutauschen. Das Lichtbild ist vom Karteninhaber/von der Karteninhaberin beizubringen, soweit es nicht aus Beständen von Bundes- oder Landesbehörden entnommen wird. Die Übermittlung aus diesen Beständen an den Hauptverband ist zulässig und vorzunehmen, soweit dies automationsunterstützt möglich ist. Näheres wird durch Verordnung der Bundesregierung bestimmt. Die für die Umsetzung dieser Maßnahmen erforderlichen Mittel sind dem Hauptverband vom Bundesminister für Finanzen aus dem allgemeinen Bundeshaushalt zusätzlich zur Verfügung zu stellen.
+(8) Ab 1. Jänner 2020 ist auf allen ab diesem Zeitpunkt an Personen, die das 14. Lebensjahr vollendet haben, neu ausgegebenen oder ausgetauschten e-cards ein Lichtbild dauerhaft anzubringen, das den Karteninhaber/die Karteninhaberin erkennbar zeigt. Bis 31. Dezember 2023 sind alle e-cards, auf denen noch kein Lichtbild angebracht ist, auszutauschen. Zu diesem Zweck ist der Hauptverband ermächtigt, personenbezogene Daten wie Lichtbilder in der Reihenfolge
+- 1. aus den Beständen der Passbehörden (§§ 22a ff. Passgesetz 1992, BGBl. Nr. 839/1992),
+- 2. aus den Beständen der mit der Registrierung des Elektronischen Identitätsnachweises – E-ID betrauten Behörden (§§ 4a und 4b E-Government-Gesetz – E-GovG, BGBl. I Nr. 10/2004),
+- 3. aus den Beständen des Führerscheinregisters (§§ 16 ff. und 35 Führerscheingesetz – FSG, BGBl. I Nr. 120/1997)
+automationsunterstützt im Rahmen einer Online-Abfrage unter Verwendung des bereichsspezifischen Personenkennzeichens (bPK) nach § 9 E-GovG zu verarbeiten. Für die Verarbeitung der Bilddaten ist der Hauptverband Verantwortlicher nach Art. 4 Z 7 DSGVO.
+(9) Sofern in den Beständen nach Abs. 8 Z 1 bis 3 kein Lichtbild vorhanden ist, ist der Karteninhaber/die Karteninhaberin ab Vollendung des 14. Lebensjahres verpflichtet, das Lichtbild wahlweise im Rahmen eines der für die Bestände nach Z 1 bis 3 vorgesehenen behördlichen Verfahren beizubringen. Näheres, insbesondere Regeln für Bewilligungspflichten für die Leistungsinanspruchnahme bei einem/einer Vertragspartner/in im Falle einer Neuanmeldung zur Sozialversicherung, bei Ersatzausstellung einer e-card und bei systembedingtem Kartentausch wird durch die Krankenordnung geregelt. Der Hauptverband hat hiefür für alle Krankenversicherungsträger nach diesem oder einem anderen Bundesgesetz verbindliche Vorgaben im Wege der Musterkrankenordnung (§ 456 Abs. 2) zu erlassen.
+(10) Nähere Bestimmungen über die Verwaltungsabläufe und die Kostentragung sowie Ausnahmen bezüglich der Pflicht ein Lichtbild beizubringen, wenn und solange dies aus besonders schwerwiegenden insbesondere gesundheitlichen Gründen im Einzelfall nicht zumutbar ist, werden durch Verordnung der Bundesregierung festgelegt. Die für die Umsetzung der Abs. 8 und 9 bis 31. Dezember 2023 erforderlichen Mittel sind dem Hauptverband vom Bundesminister für Finanzen aus dem allgemeinen Bundeshaushalt zusätzlich zur Verfügung zu stellen, wobei der Kostenersatz mit einem Betrag in Höhe von 5,6 Mio. € begrenzt ist.
 
 ## § 31b
 <!-- {"label":"§ 31b","id":"NOR40110518","since":"2009-01-01","amended_by":"BGBl. I Nr. 83/2009"} -->
@@ -1280,7 +1286,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40195861","since":"2018-01-01","amended_by":"BGBl. I Nr. 105/2017"} -->
+<!-- {"label":"§ 49","id":"NOR40201623","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Entgelt.**
 § 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling) aus dem Dienst(Lehr)verhältnis Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses vom Dienstgeber oder von einem Dritten erhält.
@@ -1311,6 +1317,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
   - c) der Vorteil aus der unentgeltlichen oder verbilligten Abgabe von Beteiligungen am Unternehmen des Dienstgebers oder an mit diesem verbundenen Konzernunternehmen, soweit dieser Vorteil nach § 3 Abs. 1 Z 15 lit. b EStG 1988 einkommensteuerbefreit ist;
   - d) der Vorteil aus der unentgeltlichen oder verbilligten Abgabe von Aktien an Arbeitgebergesellschaften nach § 4d Abs. 5 Z 1 EStG 1988 durch diese selbst oder durch eine Mitarbeiterbeteiligungsstiftung nach § 4d Abs. 4 EStG 1988 bis zu einem Betrag von 4 500 € jährlich, soweit dieser Vorteil nach § 3 Abs. 1 Z 15 lit. c EStG 1988 einkommensteuerbefreit ist;
   - e) der Vorteil aus der unentgeltlichen oder verbilligten treuhändigen Verwahrung und Verwaltung von Aktien durch eine Mitarbeiterbeteiligungsstiftung nach § 4d Abs. 4 EStG 1988 für ihre Begünstigten;
+  - f) der Vorteil aus Zuwendungen einer Belegschaftsbeteiligungsstiftung im Sinne des § 4d Abs. 3 EStG 1988, die nach § 26 Z 8 EStG 1988 nicht zu den Einkünften aus nichtselbständiger Arbeit gehören und nach § 27 Abs. 5 Z 7 EStG 1988 als Einkünfte aus der Überlassung von Kapital im Sinne von § 27 Abs. 2 EStG 1988 gelten.
 - 19. Zinsenersparnisse bei zinsverbilligten oder unverzinslichen Dienstgeberdarlehen, soweit das Darlehen 7 300 € nicht übersteigt;
 - 20. die Beförderung der Dienstnehmer zwischen Wohnung und Arbeitsstätte auf Kosten des Dienstgebers sowie der Ersatz der tatsächlichen Kosten für Fahrten des Dienstnehmers zwischen Wohnung und Arbeitsstätte mit Massenbeförderungsmitteln;
 - 21. in dem an freigestellte Mitglieder des Betriebsrates sowie an Dienstnehmer im Krankheitsfalle fortgezahlten Entgelt enthaltene Zulagen, Zuschläge und Entschädigungen, die nach den Z. 1 bis 20 nicht als Entgelt gelten;
@@ -11292,7 +11299,7 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (5) Der Hauptverband hat die Aufwendungen, die durch die Änderungen der Bestimmungen über die Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege eines behinderten Kindes (§§ 18a Abs. 1 bis 3, 76b Abs. 5a und 77 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2015) bis zum 31. Dezember 2016 entstanden sind, bis zum 31. März 2017 zu evaluieren. Die dafür erforderlichen Daten sind dem Hauptverband von den zuständigen Behörden zu übermitteln. Der Evaluierungsbericht ist dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz vorzulegen.
 
 ## § 689
-<!-- {"label":"§ 689","id":"NOR40193181","since":"2017-05-23","amended_by":"BGBl. I Nr. 66/2017"} -->
+<!-- {"label":"§ 689","id":"NOR40201630","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 79/2015 (85. Novelle)**
 § 689. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 in Kraft:
@@ -11308,6 +11315,7 @@ Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Sozi
 (5) Die auf Grund des § 361 Abs. 3 erlassenen Bestimmungen der Satzung sind gleichzeitig mit Inkrafttreten der monatlichen Beitragsgrundlagenmeldung nach § 34 unter Berücksichtigung der sodann beim Versicherungsträger vorliegenden Datenlage auf das für die Vollziehung unumgänglich notwendige Ausmaß einzuschränken.
 (6) Der Hauptverband und die in Betracht kommenden Versicherungsträger haben die technischen Voraussetzungen für die Meldung der monatlichen Beitragsgrundlagen nach den in Abs. 1 Z 2 genannten Bestimmungen bis zum Ablauf des 31. Dezember 2017 zu schaffen.
 (7) Im Kalenderjahr 2018 ist zur Einführung der monatlichen Beitragsgrundlagenmeldung nach den in Abs. 1 Z 2 genannten Bestimmungen vom Hauptverband und den in Betracht kommenden Versicherungsträgern ein Testbetrieb mit Lohnsoftwarehersteller/inne/n sowie ein organisierter Produktionstestbetrieb mit Dienstgebern durchzuführen.
+(8) Auf Meldepflichten, die Beitragszeiträume vor dem 1. Jänner 2019 betreffen, sind die §§ 33, 34, 41, 56, 58 und 113 in der am 31. Dezember 2018 geltenden Fassung weiterhin anzuwenden.
 
 ## § 690
 <!-- {"label":"§ 690","id":"NOR40178812","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -11532,6 +11540,15 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 § 712. (1) § 53b Abs. 2a und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2017 tritt mit 1. Juli 2018 in Kraft.
 (2) § 319b tritt mit Ablauf des 30. Juni 2018 außer Kraft.
 (3) § 53b Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2017 ist auf Entgeltfortzahlungstage infolge von Krankheit und Unfällen, die nach dem 30. Juni 2018 eingetreten sind bzw. sich ereignet haben, anzuwenden.
+
+## § 713
+<!-- {"label":"§ 713","id":"NOR40201632","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+
+**Schlussbestimmungen zu Art. 21 des Bundesgesetzes BGBl. I Nr. 30/2018**
+§ 713. (1) § 31a Abs. 8 bis 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 tritt mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
+(2) § 31a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 tritt mit 1. Jänner 2020 in Kraft.
+(3) § 31 Abs. 14 bis 16 tritt mit Ablauf des 30. Juni 2018 außer Kraft.
+(4) §§ 34 Abs. 2 und Abs. 4, §§ 38a samt Überschrift, §§ 51d und 471m sowie § 689 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 treten mit 1. Jänner 2019 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
