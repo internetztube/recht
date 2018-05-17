@@ -168,6 +168,13 @@ Bei Veräußerungen ist darüber hinaus § 47 des 1. Staatsvertragsdurchführung
 (2) Eine Bundesnutzung im Sinne des Abs. 1 ist auch bei Flächen gegeben, die ein haushaltsleitendes Organ als Dienst- oder Naturalwohnung zur Verfügung stellt.
 (3) Mietverhältnisse des Bundes an Objekten gemäß Anlage A.2, die bereits auf Grundlage des BIG-Gesetzes, BGBl. Nr. 419/1992, mit der Bundesimmobiliengesellschaft mbH als fruchtnießender Vermieterin begründet wurden, bleiben unverändert bestehen, können jedoch im Wege rechtsgeschäftlicher Vereinbarung abgeändert werden.
 
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40201421","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+
+§ 19a. (1) Die Ausgangsbasis für die Berechnung der in den Mietverhältnissen nach § 19 Abs. 1 und 3 zwischen dem Bund und der Bundesimmobiliengesellschaft mbH festgelegten Wertsicherung der Hauptmieten wird einmalig neu festgesetzt.
+(2) Ausgangsbasis für die Berechnung der Wertsicherung der gemäß § 19 Abs. 1 für Jänner 2018 vereinbarten Hauptmieten ist die für den Monat Jänner 2018 verlautbarte Indexzahl nach Verbraucherpreisindex 1996, Ausgangsbasis für die Berechnung der gemäß § 19 Abs. 3 für Juni 2018 festgelegten oder vereinbarten Hauptmieten ist die für den Monat Juni 2018 verlautbarte Indexzahl nach Verbraucherpreisindex 1986. Die Wertsicherungsvereinbarungen bleiben ansonsten unberührt.
+(3) Die Abs. 1 und 2 gelten auch, wenn an Stelle des Bundes ein Rechtsträger im Wege der Gesamtrechtsnachfolge als Mieter in Mietverhältnisse gemäß § 19 Abs. 1 und 3 oder eine Gesellschaft, die unmittelbar oder mittelbar zu 100 vH im Eigentum der Bundesimmobiliengesellschaft mbH steht, an Stelle der Bundesimmobiliengesellschaft mbH als Vermieter eingetreten ist.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40014515","since":"2000-12-30"} -->
 
@@ -203,12 +210,12 @@ Bei Veräußerungen ist darüber hinaus § 47 des 1. Staatsvertragsdurchführung
 (2) Daten, deren Geheimhaltung aus Gründen der umfassenden Landesverteidigung geboten ist, werden nicht in die CAD-unterstützte Datenbank gemäß § 4 Abs. 3 oder andere Immobilien- bzw. Facility Management Datenbanken aufgenommen und nicht dem Bundesministerium für Wirtschaft und Arbeit übermittelt. Die Bundesimmobiliengesellschaft mbH hat in ihrem Bereich die Berücksichtigung dieser Geheimhaltungsinteressen entsprechend zu gewährleisten. Hinsichtlich sicherheitsbehördlicher Liegenschaften gilt die Einschränkung, dass die Zuordnung von Belegungsdaten zu Raumdaten nur in generalisierender Form zu erfolgen hat, soweit sicherheitsbehördliche Geheimhaltungsinteressen dies erfordern.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40014519","since":"2000-12-30"} -->
+<!-- {"label":"§ 24","id":"NOR40201418","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **7. Abschnitt**
 **Überleitung der Bediensteten**
 **Beamte des Bundes**
-§ 24. (1) Für Beamte gemäß Abs. 2 wird das „Amt der Bundesimmobilien“ eingerichtet. Diese Dienststelle ist dem Bundesminister für Wirtschaft und Arbeit unmittelbar nachgeordnet und wird von dem für die Personalangelegenheiten zuständigen Geschäftsführer der Immobilienmanagementgesellschaft des Bundes mbH geleitet, der in dieser Funktion an die Weisungen des Bundesministers für Wirtschaft und Arbeit gebunden ist. Dieses Amt ist Dienstbehörde erster Instanz im Sinne des § 2 der Dienstrechtsverfahrensverordnung 1981, BGBl. Nr. 162/1981, in der jeweils geltenden Fassung. Der Umfang seiner Befugnisse richtet sich nach § 1 der Dienstrechtsverfahrensverordnung. Gegen seine Entscheidungen steht der Rechtszug an den Bundesminister für Wirtschaft und Arbeit offen.
+§ 24. (1) Für Beamte gemäß Abs. 2 wird das „Amt der Bundesimmobilien“ eingerichtet. Dieses Amt ist als Dienstbehörde dem Bundesminister für Finanzen nachgeordnet und wird vom Geschäftsführer der Gesellschaft geleitet. Der Geschäftsführer ist in dieser Funktion an die Weisungen des Bundesministers für Finanzen gebunden.
 (2) Beamte des Bundes, die am Tag vor der Ausgliederung gemäß § 6 in die Planstellenbereiche 6450 oder 6453 ernannt sind, gehören ab dem 1. Jänner 2001 (Stichtag) für die Dauer ihres Dienststandes der Dienststelle gemäß Abs. 1 an und sind der Immobilienmanagementgesellschaft des Bundes mbH zur dauernden Dienstleistung zugewiesen. Ausgenommen sind Beamte, die am Tag vor dem Stichtag der Burghauptmannschaft Österreich angehören. Beamte des Bundes, die am Tag vor der Ausgliederung in einer Finanzlandesdirektion, in einem Oberlandesgerichtspräsidium oder in einem Landesschulrat überwiegend mit Angelegenheiten der Bau- und Liegenschaftsverwaltung betraut sind, können bei entsprechendem Bedarf unter Beachtung des 5. Abschnittes des Beamtendienstrechtsgesetzes 1979, BGBl. Nr. 333, in der jeweils geltenden Fassung, zum Amt der Bundesimmobilien dienstzugewiesen (dienstzugeteilt oder versetzt) werden.
 (3) Dem Amt der Bundesimmobilien dienstzugewiesene Beamte gemäß Abs. 2 haben, wenn sie innerhalb von fünf Jahren ab dem Stichtag ihren Austritt aus dem Bundesdienst erklären, Anspruch auf Aufnahme in ein Arbeitsverhältnis zur Immobilienmanagementgesellschaft des Bundes mbH zu den zu diesem Zeitpunkt für neueintretende Arbeitnehmer geltenden Bedingungen, mit Wirksamkeit von dem dem Austritt folgenden Monatsersten. Die beim Bund verbrachte Dienstzeit ist dabei für alle zeitabhängigen Ansprüche anzurechnen. Forderungen des Bundes gegenüber diesen Bediensteten aus ihren öffentlichrechtlichen Dienstverhältnissen, die bis zum Austritt entstanden sind, gehen bei Begründung eines Arbeitsverhältnisses zur Immobilienmanagementgesellschaft des Bundes mbH auf die Gesellschaft über und sind von dieser dem Bund zu refundieren.
 (4) Für dem Amt der Bundesimmobilien dienstzugewiesene Beamte gemäß Abs. 2 hat die Gesellschaft dem Bund den Gesamtaktivitätsaufwand samt Nebenkosten zu ersetzen und einen Beitrag zur Deckung des Pensionsaufwandes zu leisten. Dieser Beitrag beträgt 33,1 vH des Aufwandes an Aktivbezügen. Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Die von den Beamten einzubehaltenden Pensionsbeiträge sind anzurechnen. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages der Bundesbeamten gemäß § 22 des Gehaltsgesetzes 1956, BGBl. Nr. 54/1956, ändert sich der Prozentsatz des Deckungsbeitrages im gleichen Verhältnis. Sind ab dem Stichtag von Versicherungsträgern Überweisungsbeiträge geleistet worden, sind diese in voller Höhe unverzüglich an den Bund zu überweisen. Die sonstigen Zahlungen der Gesellschaft an den Bund sind jeweils am 10. des betreffenden Monats fällig.
@@ -394,7 +401,7 @@ Bei Veräußerungen ist darüber hinaus § 47 des 1. Staatsvertragsdurchführung
 (2) Mit 1. Jänner 2005 treten die vom seinerzeitigen Bundesministerium für Handel und Verkehr erlassenen „Grundzüge der Bundesgebäudeverwaltung“, Zl. 121.185/R-1932, und die „Dienstvorschrift für Gebäudeverwalter“, Zl. 121.185/R-1932, soweit diese noch im Range eines Bundesgesetzes in Geltung stehen, außer Kraft.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40071117","since":"2005-12-15","amended_by":"BGBl. I Nr. 144/2005"} -->
+<!-- {"label":"§ 47","id":"NOR40201419","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Vollziehung**
 § 47. Mit der Vollziehung ist hinsichtlich
@@ -402,7 +409,7 @@ Bei Veräußerungen ist darüber hinaus § 47 des 1. Staatsvertragsdurchführung
 - 2. der §§ 10 Abs. 1, 13, 14, 36 Abs. 1 und 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit;
 - 3. der §§ 36 Abs. 3, 39 und 45 der Bundesminister für Finanzen, hinsichtlich der Gerichtsgebühren jedoch im Einvernehmen mit dem Bundesminister für Justiz;
 - 4. des § 16 der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Justiz;
-- 5. der §§ 24, 29 und 30 der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport;
+- 5. des § 24 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für öffentlichen Dienst und Sport,
 - 6. des § 23 der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundeskanzler;
 - 7. des § 42 der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie und mit dem Bundesminister für Inneres;
 - 8. des § 28 der Bundesminister für soziale Sicherheit und Generationen;
@@ -412,10 +419,10 @@ Bei Veräußerungen ist darüber hinaus § 47 des 1. Staatsvertragsdurchführung
 betraut.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40044025","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 48","id":"NOR40201420","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **In-Kraft-Treten**
-§ 48. Die §§ 4 Abs. 4, 16, 17, 19 Abs. 1 und 22 samt Anlagen in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit Ablauf des 31. Dezember 2002 in Kraft.
+§ 48. Die §§ 4 Abs. 4, 16, 17, 19 Abs. 1 und 22 samt Anlagen in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit Ablauf des 31. Dezember 2002 in Kraft. Der § 24 Abs. 1 in der Fassung BGBl. I Nr. 30/2018 tritt mit dem der Kundmachung folgenden Tag in Kraft
 
 ## Anl. 1/1
 <!-- {"label":"Anl. 1/1","id":"NOR40165366","since":"2014-10-31","amended_by":"BGBl. I Nr. 75/2014"} -->
