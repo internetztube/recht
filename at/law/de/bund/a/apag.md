@@ -139,24 +139,24 @@ language_status: "official"
 (4) Der Bundesminister für Finanzen hat bei Gefahr in Verzug das betreffende Mitglied des Vorstandes sofort abzuberufen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40186088","since":"2016-08-12"} -->
+<!-- {"label":"§ 9","id":"NOR40201441","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Aufsichtsrat**
-§ 9. (1) Der Aufsichtsrat der APAB besteht aus dem Vorsitzenden, dem Stellvertreter des Vorsitzenden und fünf weiteren Mitgliedern.
+§ 9. (1) Der Aufsichtsrat der APAB besteht aus dem Vorsitzenden, dem Stellvertreter des Vorsitzenden und zwei weiteren Mitgliedern.
 (2) Die Mitglieder des Aufsichtsrates dürfen während ihrer Funktionsperiode sowie innerhalb der ihrer Bestellung vorangegangenen drei Jahre keine Abschlussprüfungen bei Unternehmen von öffentlichem Interesse durchführen oder durchgeführt haben. Die Mitglieder des Aufsichtsrates müssen insbesondere in den Bereichen Rechnungslegung, Finanzwesen, Wissenschaft oder Rechtsprechung tätig sein oder tätig gewesen sein und müssen über entsprechende Kenntnisse in den für die Ausübung der Tätigkeit der Abschlussprüfung relevanten Bereichen verfügen. Zu Mitgliedern des Aufsichtsrates dürfen nur geeignete und zuverlässige Personen bestellt werden, die nicht vom Wahlrecht in den Nationalrat ausgeschlossen sind.
-(3) Der Vorsitzende und zwei weitere Mitglieder des Aufsichtsrates werden vom Bundesminister für Finanzen, drei Mitglieder des Aufsichtsrates vom Bundeskanzler und ein Mitglied des Aufsichtsrates vom Bundesminister für Wissenschaft, Forschung und Wirtschaft jeweils nach Anhörung der Sozialpartner für die Dauer von fünf Jahren bestellt. Die Wiederbestellung nach Ablauf der Funktionsdauer ist zulässig.
+(3) Der Vorsitzende und zwei weitere Mitglieder des Aufsichtsrates werden vom Bundesminister für Finanzen und ein Mitglied des Aufsichtsrates vom Bundesminister für Wissenschaft, Forschung und Wirtschaft jeweils nach Anhörung der Sozialpartner für die Dauer von fünf Jahren bestellt. Die Wiederbestellung nach Ablauf der Funktionsdauer ist zulässig.
 (4) Die Funktion eines Mitgliedes des Aufsichtsrates endet:
 - 1. mit Ablauf der Funktionsperiode,
 - 2. durch Zurücklegung der Funktion,
 - 3. durch Abberufung gemäß Abs. 5 oder
 - 4. mit dem Tod.
 Im Fall der Z 2 und 3 ist unverzüglich ein neues Mitglied für die Dauer der restlichen Funktionsperiode des ausgeschiedenen Mitgliedes zu bestellen.
-(5) Der Bundesminister für Finanzen, der Bundeskanzler und der Bundesminister für Wissenschaft, Forschung und Wirtschaft haben die von ihnen bestellten Mitglieder des Aufsichtsrates abzuberufen, wenn
+(5) Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, Forschung und Wirtschaft haben die von ihnen bestellten Mitglieder des Aufsichtsrates abzuberufen, wenn
 - 1. eine Voraussetzung für die Bestellung wegfällt,
 - 2. nachträglich hervorkommt, dass eine Bestellungsvoraussetzung nicht gegeben war,
 - 3. dauernde Unfähigkeit zur Ausübung der Funktion eintritt oder
 - 4. grobe Pflichtverletzung vorliegt.
-Der Bundesminister für Finanzen, der Bundeskanzler und der Bundesminister für Wissenschaft, Forschung und Wirtschaft haben bei Gefahr in Verzug das betreffende Mitglied des Aufsichtsrates sofort abzuberufen.
+Der Bundesminister für Finanzen der und der Bundesminister für Wissenschaft, Forschung und Wirtschaft haben bei Gefahr in Verzug das betreffende Mitglied des Aufsichtsrates sofort abzuberufen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40186089","since":"2016-08-12"} -->
@@ -1123,7 +1123,7 @@ ausnehmen.
 § 83. Die APAB ist von sämtlichen Steuern (mit Ausnahme der Umsatzsteuer), Gebühren und sonstigen Abgaben befreit.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40186163","since":"2016-08-12"} -->
+<!-- {"label":"§ 84","id":"NOR40201442","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Übergangsbestimmungen**
 § 84. (1) Die APAB gilt mit der Wirksamkeit der Bestellung des ersten Vorstandes und Aufsichtsrates als errichtet. Die behördliche Zuständigkeit der APAB beginnt mit 1. Oktober 2016. Die Qualitätskontrollbehörde und der Arbeitsausschuss für externe Qualitätsprüfungen haben der APAB spätestens zu diesem Zeitpunkt alle Akten und Datenbestände zu übergeben. Das gesamte Vermögen des Arbeitsausschusses für externe Qualitätsprüfungen geht mit Beginn der behördlichen Zuständigkeit der APAB auf die APAB über.
@@ -1142,6 +1142,7 @@ ausnehmen.
 (14) Für die mit Beginn der behördlichen Zuständigkeit der APAB noch nicht abgeschlossenen Rechtsmittelverfahren vor dem Bundesverwaltungsgericht, in denen die Qualitätskontrollbehörde gemäß § 18c Abs. 2 A-QSG Amtsparteistellung innehatte, kommt der APAB diese Amtsparteistellung zu.
 (15) Die Qualitätskontrollbehörde ist mit Ablauf des 30. September 2016 aufgelöst.
 (16) Der Arbeitsausschuss für externe Qualitätsprüfungen ist mit Ablauf des 30. September 2016 aufgelöst.
+(17) Die Funktionsperiode der vom Bundeskanzler gemäß § 9 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2016 bestellten Mitglieder des Aufsichtsrates endet mit Ablauf von zwei Monaten nach Inkrafttreten des § 9 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40195144","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
@@ -1157,10 +1158,10 @@ ausnehmen.
 § 86. Das A-QSG und die Abschlussprüfungs-Qualitätssicherungsrichtlinie (A-QSRL), BGBl. II Nr. 251/2006, treten mit Ablauf des 30. September 2016 außer Kraft.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40186166","since":"2016-08-12"} -->
+<!-- {"label":"§ 87","id":"NOR40201443","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Vollziehung**
-§ 87. Mit der Vollziehung des § 6 Abs. 2 ist die Bundesregierung betraut. Mit der Vollziehung des § 9 Abs. 3 und 5 und des § 84 Abs. 4 sind der Bundeskanzler, der Bundesminister für Finanzen und der Bundesminister für Wissenschaft, Forschung und Wirtschaft betraut. Mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+§ 87. Mit der Vollziehung des § 6 Abs. 2 ist die Bundesregierung betraut. Mit der Vollziehung des § 9 Abs. 3 und 5 sind der Bundesminister für Finanzen und der Bundesminister für Wissenschaft, Forschung und Wirtschaft betraut. Mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195145","since":"2017-07-27"} -->
