@@ -149,17 +149,17 @@ language_status: "official"
 (5) Organisation und Aufgaben der Geschäftsstelle sowie die Aufgaben der Geschäftsführung und der Stellvertretung sind durch die Geschäftsordnung des Boards zu regeln, wobei der Stellvertretung ein eigener Geschäftsbereich zuzuordnen ist. Die Aufgaben umfassen jedenfalls die Erstellung von Berichten und des Finanzplanes.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40163007","since":"2015-07-01","amended_by":"BGBl. I Nr. 45/2014"} -->
+<!-- {"label":"§ 11","id":"NOR40201942","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Generalversammlung**
 § 11. (1) Die Generalversammlung besteht aus 23 Mitgliedern und zwar:
 - 1. sechs Vertreterinnen oder Vertretern, die durch den Beirat für Wirtschafts- und Sozialfragen nominiert werden;
 - 2. .drei Vertreterinnen oder Vertretern der Österreichischen Hochschülerinnen- und Hochschülerschaft, wobei eine Vertreterin oder ein Vertreter von der Vorsitzendenkonferenz der Privatuniversitätsvertretungen gemäß § 10 Abs. 4 des Hochschülerinnen- und Hochschülerschaftsgesetzes 2014 – HSG 2014, BGBl. I Nr. 45/2014, nominiert wird;
-- 3. (Anm.: aufgehoben durch BGBl. I Nr. 45/2014)
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 45/2014)
 - 4. sechs Vertreterinnen oder Vertretern der Universitätenkonferenz;
 - 5. vier Vertreterinnen oder Vertretern der Fachhochschulkonferenz;
 - 6. zwei Vertreterinnen oder Vertretern der Österreichischen Privatuniversitätenkonferenz;
-- 7. zwei Vertreterinnen oder Vertretern des Bundesministeriums für Wissenschaft und Forschung.
+- 7. zwei Vertreterinnen oder Vertretern des Bundesministeriums für Bildung, Wissenschaft und Forschung.
 (2) Die Mitglieder der Generalversammlung müssen über Kenntnisse des Hochschulwesens und in Angelegenheiten der Qualitätssicherung des Hochschulwesens verfügen.
 (3) Die Nominierung der Mitglieder gemäß Abs. 1 Z 2 bis 7 erfolgt durch die jeweiligen Einrichtungen. Die Nominierung hat bis längstens einen Monat vor Ablauf der Funktionsperiode des betreffenden Mitglieds zu erfolgen, bei vorzeitiger Abberufung eines Mitglieds spätestens einen Monat nach Bekanntgabe der Abberufung. Die Mitglieder sind durch die zuständige Bundesministerin oder den zuständigen Bundesminister zu bestellen.
 (4) Die Funktionsperiode der Mitglieder der Generalversammlung beträgt fünf Jahre, Wiederbestellungen sind zulässig.
@@ -209,13 +209,13 @@ language_status: "official"
 (4) Ist das Kuratorium im Sinne des Abs. 2 säumig, hat die Generalversammlung die Ersatzvornahme vorzunehmen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40130537","since":"2012-03-01"} -->
+<!-- {"label":"§ 15","id":"NOR40201943","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **3. Abschnitt**
 **Gebarung und Rechnungswesen**
 **Finanzen und Gebarung**
-§ 15. (1) Die Finanzierung der Agentur für Qualitätssicherung und Akkreditierung Austria erfolgt mit Bundesmitteln und durch eigene Einnahmen, die im Zusammenhang mit der Erfüllung der Aufgaben der Agentur für Qualitätssicherung und Akkreditierung Austria nach diesem Bundesgesetz erzielt werden. Die Bereitstellung der Bundesmittel erfolgt jährlich, nach Vorlage eines Finanzplanes, durch das Bundesministerium für Wissenschaft und Forschung. Die Höhe der Bundesmittel ist nach den Grundsätzen des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, und unter Berücksichtigung der finanziellen Leistungsmöglichkeiten des Bundes und der eigenen Einnahmen der Agentur für Qualitätssicherung und Akkreditierung Austria in der Art festzulegen, dass die Organe der Agentur ihre in diesem Bundesgesetz festgelegten Aufgaben erfüllen können.
-(2) Die Präsidentin oder der Präsident des Boards hat der zuständigen Bundesministerin oder dem zuständigen Bundesminister bis 30. Juni jeden Jahres den Finanzplan für das folgende Jahr und die Vorschau über die zwei darauf folgenden Jahre zur Genehmigung vorzulegen. Für das erste Geschäftsjahr ist durch das Bundesministerium für Wissenschaft und Forschung ein provisorischer Finanzplan zu erstellen, der bis zur Genehmigung eines Finanzplanes durch das Board Anwendung findet.
+§ 15. (1) Die Finanzierung der Agentur für Qualitätssicherung und Akkreditierung Austria erfolgt mit Bundesmitteln und durch eigene Einnahmen, die im Zusammenhang mit der Erfüllung der Aufgaben der Agentur für Qualitätssicherung und Akkreditierung Austria nach diesem Bundesgesetz erzielt werden. Die Bereitstellung der Bundesmittel erfolgt jährlich, nach Vorlage eines Finanzplanes, durch das Bundesministerium für Bildung, Wissenschaft und Forschung. Die Höhe der Bundesmittel ist nach den Grundsätzen des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, und unter Berücksichtigung der finanziellen Leistungsmöglichkeiten des Bundes und der eigenen Einnahmen der Agentur für Qualitätssicherung und Akkreditierung Austria in der Art festzulegen, dass die Organe der Agentur ihre in diesem Bundesgesetz festgelegten Aufgaben erfüllen können.
+(2) Die Präsidentin oder der Präsident des Boards hat der zuständigen Bundesministerin oder dem zuständigen Bundesminister bis 30. Juni jeden Jahres den Finanzplan für das folgende Jahr und die Vorschau über die zwei darauf folgenden Jahre zur Genehmigung vorzulegen. Für das erste Geschäftsjahr ist durch das Bundesministerium für Bildung, Wissenschaft und Forschung ein provisorischer Finanzplan zu erstellen, der bis zur Genehmigung eines Finanzplanes durch das Board Anwendung findet.
 (3) Die Zuteilungen der Mittel erfolgen monatlich aliquot.
 (4) Die Agentur für Qualitätssicherung und Akkreditierung Austria kann über ihre Einnahmen frei verfügen, sofern gesetzlich nichts anderes bestimmt ist. Allfällige Zweckwidmungen sind zu berücksichtigen.
 (5) Die Gebarung der Agentur für Qualitätssicherung und Akkreditierung Austria erfolgt im eigenen Namen und auf eigene Rechnung.
@@ -403,10 +403,11 @@ language_status: "official"
 (4) Um Studierenden einen Studienabschluss gemäß Abs. 3 zu ermöglichen, kann das Board eine einmalig befristete Programmakkreditierung für die betroffenen Studien erteilen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40163008","since":"2014-07-10","amended_by":"BGBl. I Nr. 45/2014"} -->
+<!-- {"label":"§ 27","id":"NOR40201946","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **5. Abschnitt**
 **Grenzüberschreitende Studien**
+**Meldeverfahren**
 § 27. (1) Bildungseinrichtungen, die in ihrem jeweiligen Herkunfts- bzw. Sitzstaat als postsekundär im Sinne des § 51 Abs. 2 Z 1 UG anerkannt sind, dürfen in Österreich ihre Studien durchführen, soweit diese in ihrem Herkunfts- bzw. Sitzstaat anerkannte Ausbildungen im Sinne des § 51 Abs. 2 Z 1 UG darstellen und diese Studien und akademischen Grade mit österreichischen Studien und akademischen Graden vergleichbar sind. Die Durchführung der Studien ist zu melden. Die Studien an Universitäten nach UG und der Universität für Weiterbildung Krems nach DUK-Gesetz 2004, am Institute of Science and Technology Austria gemäß dem Bundesgesetz über das Institute of Science and Technology Austria, BGBl. I Nr. 69/2006, und die Studien an öffentlichen und privaten Pädagogischen Hochschulen oder private Studienangebote nach Hochschulgesetz 2005, BGBl. I Nr. 30/2006 sowie Lehrgänge zur Weiterbildung nach FHStG, unterliegen auf Grund der genannten Bundesgesetze, die Studien an Privatuniversitäten und die Fachhochschul-Studiengänge aufgrund der Akkreditierung nach §§ 23 und 24 keiner Meldepflicht. Das Anbieten von Studien, welche mit österreichischen Studien nicht vergleichbar sind, ist unzulässig. Bildungseinrichtungen, die in ihrem jeweiligen Herkunfts- bzw. Sitzstaat nicht als postsekundär im Sinne des § 51 Abs. 2 Z 1 UG anerkannt sind, dürfen Studien in Österreich nicht anbieten.
 (2) Mit der Meldung sind Urkunden vorzulegen, aus denen hervorgeht, dass die Bildungseinrichtung in ihrem jeweiligen Herkunfts- bzw. Sitzstaat als postsekundär im Sinne des § 51 Abs. 2 Z 1 UG anerkannt ist sowie die Rechtsgrundlage dieser Anerkennung und der Anerkennung des jeweiligen Studiums im Herkunfts- bzw. Sitzstaat.
 (3) Meldestelle ist die Agentur für Qualitätssicherung und Akkreditierung Austria.
@@ -416,10 +417,11 @@ language_status: "official"
 (7) Mit der Aufnahme in das Verzeichnis gemäß Abs. 6 ist keine Feststellung der Gleichwertigkeit mit österreichischen Studien und entsprechenden österreichischen akademischen Graden verbunden. Die Studien und akademischen Grade gelten als solche des Herkunfts- bzw. Sitzstaates der Bildungseinrichtung.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40130550","since":"2012-03-01"} -->
+<!-- {"label":"§ 28","id":"NOR40201947","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **6. Abschnitt**
 **Berichtswesen**
+**Tätigkeitsbericht und Bericht zur Entwicklung der Qualitätssicherung**
 § 28. (1) Das Board hat jährlich einen Tätigkeitsbericht zu erstellen und diesen der zuständigen Bundesministerin oder dem zuständigen Bundesminister zu übermitteln. In diesem Bericht sind insbesondere die durchgeführten Qualitätssicherungsverfahren, die Personalentwicklung und die aufgewendeten Finanzmittel darzustellen. Der Bericht ist von der zuständigen Bundesministerin oder dem zuständigen Bundesminister dem Nationalrat vorzulegen und darüber hinaus durch das Board in geeigneter Weise zu veröffentlichen.
 (2) Auf Basis der jährlichen Berichte der Erhalter von Fachhochschul-Studiengängen und von Privatuniversitäten an die Agentur für Qualitätssicherung und Akkreditierung Austria sowie des Berichtswesens der Universitäten gemäß UG und der Universität für Weiterbildung Krems gemäß DUK-Gesetz 2004 hat die Agentur für Qualitätssicherung und Akkreditierung Austria mindestens alle drei Jahre einen Bericht zur Entwicklung der Qualitätssicherung an hochschulischen Bildungseinrichtungen zu erstellen und zu veröffentlichen.
 (3) Die Agentur für Qualitätssicherung und Akkreditierung Austria hat die ihr zur Verfügung stehenden statistischen Informationen aus dem Fachhochschulbereich der zuständigen Bundesministerin oder dem zuständigen Bundesminister zu übermitteln.
@@ -444,17 +446,18 @@ language_status: "official"
 (5) Personenbezogene Daten sind von den Veröffentlichungen gemäß § 28 oder den Informationspflichten gemäß §§ 29 und 30 ausgenommen.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40153061","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 30a","id":"NOR40201948","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **7a. Abschnitt**
 **Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung**
-§ 30a. (1) Die Bundesministerin oder der Bundesminister für Wissenschaft und Forschung hat gemeinsam mit der Bundesministerin oder dem Bundesminister für Unterricht, Kunst und Kultur einen Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung zur qualitäts- und bedarfsorientierten, wissenschaftlichen Begleitung der Entwicklung der Lehramtsstudien einzurichten. Dieser hat folgende Aufgaben:
+**Aufgaben und Zusammensetzung**
+§ 30a. (1) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat einen Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung zur qualitäts- und bedarfsorientierten, wissenschaftlichen Begleitung der Entwicklung der Lehramtsstudien einzurichten. Dieser hat folgende Aufgaben:
 - 1. Beobachtung und Analyse der Entwicklung der Pädagoginnen- und Pädagogenbildung in Österreich unter Bedachtnahme auf europäische und internationale Entwicklungen sowie Erarbeitung von Vorschlägen zu deren Weiterentwicklung,
 - 2. Beratung der Bundesministerinnen und der Bundesminister sowie der hochschulischen Bildungseinrichtungen in Angelegenheiten der Qualitätssicherung und Bedarfsfragen,
 - 3. Studienangebotsspezifische Prüfung der wissenschaftlichen und professionsorientierten Voraussetzungen für die Leistungserbringung von Pädagogischen Hochschulen allenfalls unter Hinzuziehung einer dafür international anerkannten unabhängigen Hochschul-Qualitätssicherungseinrichtung (z. B. Agentur für Qualitätssicherung und Akkreditierung Austria oder eine im European Quality Assurance Register eingetragene Qualitätssicherungseinrichtung),
 - 4. Stellungnahme im Rahmen der Curricula-Begutachtungsverfahren zu den Curricula der Lehramtsstudien gemäß Anlage hinsichtlich der Umsetzung der berufsrechtlichen Vorgaben (insbesondere der für den Beruf der Pädagoginnen und Pädagogen notwendigen Kompetenzen, des Qualifikationsprofils, die entsprechende Berücksichtigung von im Schulorganisationsgesetz 1962 in der jeweils geltenden Fassung genannten Aufgaben der Schularten und der Anstellungserfordernisse) an die anbietende Bildungsinstitution, sowie
 - 5. jährliche Veröffentlichung eines Berichts über den aktuellen Stand der Pädagoginnen- und Pädagogenbildung in Österreich und Vorlage an den Nationalrat.
-(2) Der Qualitätssicherungsrat besteht aus sechs, auf fünf Jahre bestellten Mitgliedern, die als Expertinnen und Experten aus dem Bereich des nationalen bzw. internationalen Hochschulwesens über die für die Aufgaben des Qualitätssicherungsrates wesentlichen Kenntnisse, insbesondere auch des österreichischen Schulsystems, verfügen. Eine Wiederbestellung ist möglich. Der Rat soll je zur Hälfte aus Frauen und Männern bestehen. Mindestens zwei Mitglieder müssen über eine einschlägige internationale Berufserfahrung verfügen. Drei Mitglieder sind von der Bundesministerin oder vom Bundesminister für Wissenschaft und Forschung, drei von der Bundesministerin oder vom Bundesminister für Unterricht, Kunst und Kultur zu bestellen.
+(2) Der Qualitätssicherungsrat besteht aus sechs, auf fünf Jahre bestellten Mitgliedern, die als Expertinnen und Experten aus dem Bereich des nationalen bzw. internationalen Hochschulwesens über die für die Aufgaben des Qualitätssicherungsrates wesentlichen Kenntnisse, insbesondere auch des österreichischen Schulsystems, verfügen. Eine Wiederbestellung ist möglich. Der Rat soll je zur Hälfte aus Frauen und Männern bestehen. Mindestens zwei Mitglieder müssen über eine einschlägige internationale Berufserfahrung verfügen. Die sechs Mitglieder sind von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zu bestellen.
 (3) Die Mitgliedschaft im Qualitätssicherungsrat endet
 - 1. durch Ablauf der Funktionsperiode;
 - 2. durch Verzicht;
@@ -462,17 +465,18 @@ language_status: "official"
 - 4. durch Tod.
 (4) Die Bundesministerin oder der Bundesminister kann ein von ihr oder ihm bestelltes Mitglied des Qualitätssicherungsrates wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung oder wegen mangelnder gesundheitlicher Eignung mit Bescheid von seiner Funktion abberufen.
 (5) Dem Qualitätssicherungsrat dürfen Mitglieder der Bundesregierung oder einer Landesregierung, Staatssekretärinnen und Staatssekretäre, Mitglieder des Nationalrats, des Bundesrats, der Landtage und leitende Funktionärinnen und Funktionäre einer politischen Partei auf Bundes- oder Landesebene sowie Personen nicht angehören, die eine derartige Funktion in den letzten zwei Jahren ausgeübt haben. Ebenso ausgeschlossen sind Funktionärinnen und Funktionäre der hochschulischen Bildungseinrichtungen (Mitglieder der Universitäts- und Hochschulräte, Mitglieder der Rektorate sowie die Vorsitzenden der Senate oder Studienkommissionen) sowie Mitarbeiterinnen und Mitarbeiter der für hochschulische Bildungseinrichtungen zuständigen Bundesministerien im aktiven Dienststand.
-(6) Die oder der Vorsitzende des Qualitätssicherungsrates sowie deren oder dessen Stellvertreterin oder Stellvertreter werden von den Mitgliedern mit einfacher Mehrheit aus dem Kreis der Mitglieder gewählt. Sollte es zu keiner Einigung kommen, werden diese Positionen von der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Unterricht, Kunst und Kultur bestellt.
+(6) Die oder der Vorsitzende des Qualitätssicherungsrates sowie deren oder dessen Stellvertreterin oder Stellvertreter werden von den Mitgliedern mit einfacher Mehrheit aus dem Kreis der Mitglieder gewählt. Sollte es zu keiner Einigung kommen, werden diese Positionen von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung bestellt.
 (7) Die in Abs. 1 genannten Aufgaben sind von den Mitgliedern des Qualitätssicherungsrats laufend wahrzunehmen, wobei Arbeitsteilung sowie die Beauftragung externer Begutachtungen im Sinn des Abs. 1 Z 3 möglich ist. Fällt der in Abs. 1 Z 4 genannte Aufgabenbereich in den Vollzugsbereich eines anderen Bundesministeriums kann seitens dieses Bundesministeriums eine Expertin oder ein Experte mit beratender Funktion bestellt werden. Der Qualitätssicherungsrat hat mindestens viermal jährlich zu Beschlussfassungen zusammenzutreten. Die Inhalte jeder Sitzung sind in einem Protokoll zusammenzufassen. Die Beschlüsse, Stellungnahmen und Empfehlungen des Qualitätssicherungsrates sind zu veröffentlichen. Die Sitzungen sind nicht öffentlich und die darin besprochenen Themen vertraulich zu behandeln.
-(8) Der Qualitätssicherungsrat trifft seine Entscheidungen im Abstimmungsweg. Eine Entscheidung des Qualitätssicherungsrates kommt nur zustande, wenn mindestens vier Mitglieder für einen Antrag gestimmt haben. Die Entscheidungen des Qualitätssicherungsrates sind der Bundesministerin oder dem Bundesminister für Wissenschaft und Forschung und der Bundesministerin oder dem Bundesminister für Unterricht, Kunst und Kultur zu übermitteln und zu veröffentlichen. Die näheren Bestimmungen zur Geschäftsführung legt der Qualitätssicherungsrat in seiner Geschäftsordnung fest und erstellt eine Mehrjahresplanung, die der Genehmigung der Bundesministerin oder des Bundesministers für Wissenschaft und Forschung und der Bundesministerin oder des Bundesministers für Unterricht, Kunst und Kultur bedürfen. Die Geschäftsordnung ist zu veröffentlichen. Der Qualitätssicherungsrat wird in seiner Geschäftsführung durch eine Geschäftsstelle unterstützt. Der Personal- und Sachaufwand wird vom Bundesministerium für Wissenschaft und Forschung sowie vom Bundesministerium für Unterricht, Kunst und Kultur je zur Hälfte getragen.
+(8) Der Qualitätssicherungsrat trifft seine Entscheidungen im Abstimmungsweg. Eine Entscheidung des Qualitätssicherungsrates kommt nur zustande, wenn mindestens vier Mitglieder für einen Antrag gestimmt haben. Die Entscheidungen des Qualitätssicherungsrates sind der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zu übermitteln und zu veröffentlichen. Die näheren Bestimmungen zur Geschäftsführung legt der Qualitätssicherungsrat in seiner Geschäftsordnung fest und erstellt eine Mehrjahresplanung, die der Genehmigung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung bedarf. Die Geschäftsordnung ist zu veröffentlichen. Der Qualitätssicherungsrat wird in seiner Geschäftsführung durch eine Geschäftsstelle unterstützt. Der Personal- und Sachaufwand wird vom Bundesministerium für Bildung, Wissenschaft und Forschung getragen.
 (9) Die Mitglieder des Qualitätssicherungsrates sind in Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 (10) Der Qualitätssicherungsrat unterliegt der Aufsicht der Bundesministerin oder des Bundesministers. Die Bundesministerin oder der Bundesminister ist berechtigt von ihr oder ihm angeforderte Unterlagen einzusehen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40169882","since":"2015-04-23","amended_by":"BGBl. I Nr. 46/2015"} -->
+<!-- {"label":"§ 31","id":"NOR40202187","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **8. Abschnitt**
 **Ombudsstelle für Studierende**
+**Aufgaben und Berichtslegung der Ombudsstelle für Studierende**
 § 31. (1) Für Studierende an hochschulischen Bildungseinrichtungen ist im Bundesministerium für Wissenschaft und Forschung eine weisungsfreie Ombuds-, Informations- und Servicestelle einzurichten. Unter Studierenden sind im Folgenden auch Studieninteressentinnen und interessenten und ehemalige Studierende zu verstehen.
 (2) Die Ombudsstelle hat die Aufgabe, Informations- und Servicearbeit im Hochschulbereich zu den von ihr behandelten Themen und Fällen zu leisten. Sie hat in diesem Zusammenhang mit den Studierendenvertretungen zu kooperieren und regelmäßig durch Veranstaltungen in Informationsaustausch mit Einrichtungen, die mit Studierendenthemen befasst sind, zu treten.
 (3) Jede und jeder Studierende kann sich zur Information und Beratung im Studien-, Lehr-, Prüfungs-, Service- und Verwaltungsbetrieb an hochschulischen Bildungseinrichtungen an die Ombudsstelle wenden. Jedes solche Anliegen ist von der Ombudsstelle zu behandeln. Die Ombudsstelle ist auch berechtigt, von sich aus tätig zu werden. Der Studierenden oder dem Studierenden und der Bildungseinrichtung sind das Ergebnis sowie die allenfalls getroffenen Veranlassungen mitzuteilen.
@@ -489,14 +493,14 @@ language_status: "official"
 § 32. Wer vorsätzlich oder grob fahrlässig einen Studiengang oder eine Bildungseinrichtung, die nach den Bestimmungen dieses Bundesgesetzes zu akkreditieren ist oder in das Verzeichnis gemäß § 27 Abs. 6 aufgenommen sein muss, ohne Vorliegen einer entsprechenden Akkreditierung oder Aufnahme in das entsprechende Verzeichnis betreibt oder dem Hochschulwesen eigentümliche Bezeichnungen oder akademische Grade, ohne nach den Bestimmungen dieses Bundesgesetzes dazu berechtigt zu sein, verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung, die von der örtlich zuständigen Bezirksverwaltungsbehörde mit einer Geldstrafe von bis zu 25.000 Euro zu bestrafen ist.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40130555","since":"2012-03-01"} -->
+<!-- {"label":"§ 33","id":"NOR40201950","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **10. Abschnitt**
 **Personal**
 **Beamtinnen und Beamte des Bundes, Vertragsbedienstete des Bundes**
 § 33. (1) Bedienstete, die in einem öffentlichrechtlichen oder privatrechtlichen Dienstverhältnis zum Bund stehen und am Tag vor Inkrafttreten dieses Bundesgesetzes den Geschäftsstellen des Fachhochschulrates gemäß FHStG oder des Akkreditierungsrates gemäß UniAkkG sind, werden mit Inkrafttreten dieses Bundesgesetzes der Geschäftsstelle der Agentur für Qualitätssicherung und Akkreditierung Austria zugewiesen.
 (2) Bis zum Ablauf des 31. August 2012 haben die Bediensteten gemäß Abs. 1 auch Dienstleistungen bei den abzuschließenden Verfahren des Fachhochschulrates und des Akkreditierungsrates im entsprechend notwendigen Ausmaß zu erbringen.
-(3) Die Zuweisung gemäß Abs. 1 gilt als Dienstzuteilung, die Bediensteten verbleiben im Planstellenverzeichnis des Bundes und werden vom Bundesministerium für Wissenschaft und Forschung weiterhin besoldet und verwaltet. Die Dienst- und Fachaufsicht für diese Bediensteten obliegt der Präsidentin oder dem Präsidenten des Boards der Agentur für Qualitätssicherung und Akkreditierung Austria.
+(3) Die Zuweisung gemäß Abs. 1 gilt als Dienstzuteilung, die Bediensteten verbleiben im Planstellenverzeichnis des Bundes und werden vom Bundesministerium für Bildung, Wissenschaft und Forschung weiterhin besoldet und verwaltet. Die Dienst- und Fachaufsicht für diese Bediensteten obliegt der Präsidentin oder dem Präsidenten des Boards der Agentur für Qualitätssicherung und Akkreditierung Austria.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40130556","since":"2012-03-01"} -->
@@ -525,7 +529,7 @@ language_status: "official"
 (6) Bildungseinrichtungen, die am 1. Juli 2014 Studien im Sinne des § 27 Abs. 5 anbieten, haben bis längstens 31. Dezember 2015 die Bestätigung gemäß § 27 Abs. 5 beizubringen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40196402","since":"2017-08-02","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 37","id":"NOR40201951","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Inkrafttreten**
 § 37. (1) Die §§ 4 bis 13 und § 36 Abs. 1 dieses Bundesgesetzes treten mit Ablauf des Tages der Freigabe zur Abfrage im Rechtsinformationssystem des Bundes in Kraft.
@@ -533,15 +537,16 @@ language_status: "official"
 (3) § 25 und § 30 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (4) § 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl I Nr. 45/2014 tritt mit 1. Juli 2015 in Kraft.
 (5) § 23 Abs. 4a und § 24 Abs. 5a und die Anlage zu § 30a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2017 treten mit 1. Oktober 2017 in Kraft. Die Anlage zu § 30 Abs. 1 Z 4 tritt mit Ablauf des 30. Septembers 2017 außer Kraft.
+(6) § 1 Abs. 4, § 18 Abs. 4 sowie die §§ 31 und 35a in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40153060","since":"2013-07-12","amended_by":"BGBl. I Nr. 124/2013"} -->
+<!-- {"label":"§ 38","id":"NOR40201952","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Vollziehung**
 § 38. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich der in § 29 Abs. 2 vorgesehenen Aufsicht über das Vorliegen der Voraussetzungen für die Akkreditierung aus gesundheitsrechtlicher Sicht die Bundesministerin oder der Bundesminister für Gesundheit;
-- 2. hinsichtlich des § 30a die Bundesministerin oder der Bundesminister für Wissenschaft und Forschung und die Bundesministerin oder der Bundesminister für Unterricht, Kunst und Kultur;
-- 3. im Übrigen die Bundesministerin oder der Bundesminister für Wissenschaft und Forschung.
+- 1. hinsichtlich der in § 29 Abs. 2 vorgesehenen Aufsicht über das Vorliegen der Voraussetzungen für die Akkreditierung aus gesundheitsrechtlicher Sicht die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz;
+- 2. hinsichtlich des § 30a die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung;
+- 3. im Übrigen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40196403","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
