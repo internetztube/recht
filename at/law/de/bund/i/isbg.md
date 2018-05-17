@@ -13,7 +13,7 @@ language_status: "official"
 # Innovationsstiftung-Bildung-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40201588","since":"2018-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40202252","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -23,8 +23,8 @@ language_status: "official"
 (3) Sofern in der Folge nicht anderes bestimmt wird, sind auf die Stiftung § 2 Abs. 1 zweiter Satz, § 5 Abs. 2 bis 5, § 17 Abs. 1 zweiter Satz, Abs. 2 und 3, § 19 Abs. 5 und 6, § 20, § 21 Abs. 9 Z 1 bis 3, 5, 6, 9, 10 und 13 sowie § 27 Abs. 7 des Bundes-Stiftungs- und Fondsgesetzes 2015 (BStFG 2015), BGBl. I Nr. 160/2015, mit den folgenden Maßgaben anzuwenden:
 - 1. Hinsichtlich des § 2 Abs. 1 zweiter Satz, des § 5 Abs. 2 bis 4, des § 17 Abs. 2 zweiter Satz, des § 20 Abs. 2 und 3 sowie des § 21 Abs. 9 Z 2 BStFG 2015 treten an die Stelle der Gründungs- bzw. Stiftungserklärung bzw. Satzung der Stiftung die Bestimmungen dieses Bundesgesetzes.
 - 2. Das Aufsichtsorgan hat eine Wertgrenze für Geschäfte untergeordneter Bedeutung im Sinne des § 5 Abs. 5 BStFG 2015 festzulegen.
-- 3. Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft ist als Stiftungs- und Fondsbehörde im Sinne der § 20 BStFG 2015 anzusehen.
-- 4. Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat vor Bestellung des ersten Stiftungsrates dem Stiftungs- und Fondsregister die Angaben gemäß § 22 Abs. 2 Z 1 bis 4 BStFG 2015 zur Eintragung in das Stiftungs- und Fondsregister zu übermitteln.
+- 3. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung ist als Stiftungs- und Fondsbehörde im Sinne der § 20 BStFG 2015 anzusehen.
+- 4. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat vor Bestellung des ersten Stiftungsrates dem Stiftungs- und Fondsregister die Angaben gemäß § 22 Abs. 2 Z 1 bis 4 BStFG 2015 zur Eintragung in das Stiftungs- und Fondsregister zu übermitteln.
 - 5. Nach Bestellung des ersten Stiftungsrates hat der Stiftungsvorstand
   - a) die Funktion,
   - b) den Namen,
@@ -141,10 +141,10 @@ ausgeschüttet werden.
 § 6. Die Mitglieder der Organe gemäß § 8 Abs. 1 und 2 sowie alle sonst für die Stiftung tätigen Personen sind über alle ihnen ausschließlich aus ihrer Tätigkeit oder Funktion bekannt gewordenen vertraulichen Tatsachen zur Verschwiegenheit verpflichtet, soweit nicht auf Grund von Auskunftspflichten im Rahmen eines Bundesgesetzes über diese Tatsachen Auskunft zu erteilen ist. Diese Verschwiegenheitspflicht besteht auch nach dem Ausscheiden aus Organfunktionen sowie nach Beendigung der sonstigen Tätigkeit für die Stiftung weiter.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40190541","since":"2017-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40202253","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Rechnungslegung**
-§ 7. § 20 BStFG 2015 ist mit der Maßgabe anzuwenden, dass die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft die Aufgaben der Stiftungs- und Fondsbehörde wahrnimmt.
+§ 7. § 20 BStFG 2015 ist mit der Maßgabe anzuwenden, dass die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung die Aufgaben der Stiftungs- und Fondsbehörde wahrnimmt.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40190542","since":"2017-01-01"} -->
@@ -172,11 +172,11 @@ ausgeschüttet werden.
 eine angemessene Entschädigung zu leisten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40201591","since":"2018-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40202254","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Stiftungsvorstand**
 § 9. (1) Der Stiftungsvorstand besteht aus der Geschäftsführerin oder dem Geschäftsführer der OeAD-GmbH. Der Stiftungsvorstand unterliegt nur den Weisungen des Stiftungsrates.
-(2) Der Stiftungsvorstand ist bei Pflichtverletzungen, die so grob sind, dass sie auch die Voraussetzungen für eine Abberufung gemäß § 7 Abs. 1 des OeAD-Gesetzes, BGBl. I Nr. 99/2008, erfüllen, von der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft mittels Bescheid abzuberufen. Die Nachbesetzung für die restliche Funktionsdauer hat gemäß § 7 des OeAD-Gesetzes zu erfolgen, wobei auf
+(2) Der Stiftungsvorstand ist bei Pflichtverletzungen, die so grob sind, dass sie auch die Voraussetzungen für eine Abberufung gemäß § 7 Abs. 1 des OeAD-Gesetzes, BGBl. I Nr. 99/2008, erfüllen, von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung mittels Bescheid abzuberufen. Die Nachbesetzung für die restliche Funktionsdauer hat gemäß § 7 des OeAD-Gesetzes zu erfolgen, wobei auf
 - 1. eine innovationsfreudige Haltung der Bewerberinnen und Bewerber sowie
 - 2. ausgeprägte Managementkompetenzen der Bewerberinnen und Bewerber im Bildungs- und Forschungsbereich
 besonderer Wert zu legen ist.
@@ -210,13 +210,13 @@ besonderer Wert zu legen ist.
 (4) Dem Stiftungsvorstand gebührt eine angemessene Aufwandsentschädigung, deren Höhe unter Berücksichtigung des regelmäßig zu erwartenden Arbeitsanfalls vom Aufsichtsorgan gemäß § 13 Abs. 4 Z 3 lit. e im Ausmaß von bis zu acht 630stel des Jahresbezuges pro Kalendermonat festzusetzen ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40201592","since":"2018-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40202255","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Stiftungsrat**
-§ 10. (1) Der Stiftungsrat besteht aus sechs Mitgliedern, wobei
-- 1. drei Mitglieder von der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft sowie
-- 2. drei Mitglieder von der Bundesministerin oder dem Bundesminister für Bildung
-jeweils für die Dauer von fünf Jahren zu bestellen sind. Eine Wiederbestellung für die unmittelbar folgende Funktionsperiode ist nur ein Mal zulässig.
+§ 10. (1) Der Stiftungsrat besteht aus sechs Mitgliedern, die von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung jeweils für die Dauer von fünf Jahren zu bestellen sind, wobei
+- 1. drei Mitglieder von der für Wissenschaft und Forschung (Untergliederung 31) zuständigen Organisationseinheit sowie
+- 2. drei Mitglieder von der für Bildung (Untergliederung 30) zuständigen Organisationseinheit
+des Bundesministeriums für Bildung, Wissenschaft und Forschung vorzuschlagen sind. Eine Wiederbestellung für die unmittelbar folgende Funktionsperiode ist nur ein Mal zulässig.
 (2) Zu Mitgliedern des Stiftungsrates dürfen nur geeignete und zuverlässige Personen bestellt werden. Mitglieder der Geschäftsführung von Einrichtungen gemäß § 3 Abs. 3, die aus Mitteln der Stiftung begünstigt werden, dürfen nicht Mitglieder des Stiftungsrates sein.
 (3) Die Funktion eines Mitglieds des Stiftungsrates endet:
 - 1. mit Ablauf der Funktionsperiode,
@@ -240,12 +240,11 @@ Im Fall der Z 2 und 3 ist von der zur Bestellung berechtigten Bundesministerin o
 - 3. dauernde Unfähigkeit zur Ausübung der Funktion eintritt oder
 - 4. grobe Pflichtverletzung vorliegt.
 (6) Den Vorsitz im Stiftungsrat führen jährlich wechselnd
-- 1. ein von der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft gemäß Abs. 1 Z 1 bestelltes Mitglied und
-- 2. ein von der Bundesministerin oder dem Bundesminister für Bildung gemäß Abs. 1 Z 2 bestelltes Mitglied,
-wobei die erste Vorsitzführung einem Mitglied gemäß Z 1 zukommt.
+- 1. ein auf Vorschlag von der für Wissenschaft und Forschung (Untergliederung 31) zuständigen Organisationseinheit gemäß Abs. 1 Z 1 bestelltes Mitglied und
+- 2. ein auf Vorschlag von der für Bildung (Untergliederung 30) zuständigen Organisationseinheit gemäß Abs. 1 Z 2 bestelltes Mitglied.
 (7) Die Stellvertretung der oder des Vorsitzenden obliegt
-- 1. einem von der Bundesministerin oder dem Bundesminister für Bildung gemäß Abs. 1 Z 2 bestellten Mitglied, wenn ein von der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft gemäß Abs. 1 Z 1 bestelltes Mitglied den Vorsitz führt (Abs. 6 Z 1), und
-- 2. einem von der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft gemäß Abs. 1 Z 1 bestellten Mitglied, wenn ein von der Bundesministerin oder dem Bundesminister für Bildung gemäß Abs. 1 Z 2 bestelltes Mitglied den Vorsitz führt (Abs. 6 Z 2).
+- 1. einem auf Vorschlag der für Bildung (Untergliederung 30) zuständigen Organisationseinheit gemäß Abs. 1 Z 2 bestellten Mitglied, wenn ein auf Vorschlag von der für Wissenschaft und Forschung (Untergliederung 31) zuständigen Organisationseinheit gemäß Abs. 1 Z 1 bestelltes Mitglied den Vorsitz führt (Abs. 6 Z 1), und
+- 2. einem auf Vorschlag von der für Wissenschaft und Forschung (Untergliederung 31) zuständigen Organisationseinheit gemäß Abs. 1 Z 1 bestelltes Mitglied, wenn ein auf Vorschlag der für Bildung (Untergliederung 30) zuständigen Organisationseinheit gemäß Abs. 1 Z 2 bestelltes Mitglied den Vorsitz führt (Abs. 6 Z 2).
 (8) Die oder der Vorsitzende des Stiftungsrates bzw. im Verhinderungsfall die Stellvertreterin oder der Stellvertreter hat unter Angabe der Tagesordnung mindestens einmal in jedem Kalendervierteljahr sowie bei wichtigem Anlass unverzüglich eine Sitzung des Stiftungsrates einzuberufen. Die Sitzung muss binnen zwei Wochen nach der Einberufung stattfinden.
 (9) Jedes Mitglied des Stiftungsrates sowie der Stiftungsvorstand können aus wichtigem Anlass die unverzügliche Einberufung einer Sitzung des Stiftungsrates verlangen.
 (10) Die Aufgaben des Stiftungsrates sind
@@ -263,19 +262,16 @@ wobei die erste Vorsitzführung einem Mitglied gemäß Z 1 zukommt.
 - 7. die Entscheidung über die Aufnahme neuer sowie die Aufhebung oder Abänderung bestehender Kriterien gemäß § 3 Abs. 5 nach Anhörung des wissenschaftlichen Beirates,
 - 8. die Entscheidung in Angelegenheiten von Substiftungen gemäß § 4 Abs. 5 nach Anhörung des wissenschaftlichen Beirates und Zustimmung des Aufsichtsorganes sowie
 - 9. die Beschlussfassung über den Bericht des Stiftungsvorstandes gemäß § 9 Abs. 3 Z 8.
-(11) Die oder der Vorsitzende hat die Entscheidungen des Stiftungsrates gemäß Abs. 10 vorzubereiten und kann sich hierzu der OeAD-GmbH bedienen. Die erste Sitzung des Stiftungsrates ist von der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft einzuberufen.
+(11) Die oder der Vorsitzende hat die Entscheidungen des Stiftungsrates gemäß Abs. 10 vorzubereiten und kann sich hierzu der OeAD-GmbH bedienen. Die erste Sitzung des Stiftungsrates ist von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung einzuberufen.
 (12) Der Stiftungsrat ist beschlussfähig, wenn mindestens die Hälfte der stimmberechtigten Mitglieder (Abs. 1), darunter die oder der Vorsitzende oder die Stellvertreterin oder der Stellvertreter, anwesend sind. Ein Mitglied des Stiftungsrates kann sich durch ein anderes Mitglied vertreten lassen.
 (13) Umlaufbeschlüsse sind nur in begründeten Ausnahmefällen und wenn kein Mitglied des Stiftungsrates widerspricht, zulässig. Abs. 12 gilt sinngemäß. Umlaufbeschlüsse sind von der oder dem Vorsitzenden bzw. der Stellvertreterin oder dem Stellvertreter schriftlich festzuhalten. Über das Ergebnis der Beschlussfassung ist in der nächstfolgenden Sitzung des Stiftungsrates Bericht zu erstatten.
 (14) Über die Sitzungen des Stiftungsrates ist ein Protokoll zu führen, das den Mitgliedern des Stiftungsrates zu übermitteln ist. Das Protokoll ist von der oder dem Vorsitzführenden zu unterzeichnen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40201593","since":"2018-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40202256","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Wissenschaftlicher Beirat**
-§ 11. (1) Der wissenschaftliche Beirat besteht aus zehn Expertinnen und Experten, die einen Beitrag zur Erreichung des Stiftungszweckes (§ 2) leisten können, wobei jeweils fünf Expertinnen und Experten von
-- 1. der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft sowie
-- 2. der Bundesministerin oder dem Bundesminister für Bildung
-für die Dauer von fünf Jahren zu bestellen sind. Wiederbestellungen sind zulässig.
+§ 11. (1) Der wissenschaftliche Beirat besteht aus zehn Expertinnen und Experten, die einen Beitrag zur Erreichung des Stiftungszweckes (§ 2) leisten können, wobei alle zehn Expertinnen und Experten von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung für die Dauer von fünf Jahren zu bestellen sind. Wiederbestellungen sind zulässig.
 (2) Sinngemäß sind anzuwenden:
 - 1. die Bestimmungen des § 10 Abs. 2 bis 5 auch auf die Mitglieder des wissenschaftlichen Beirates, wobei
   - a) der wissenschaftliche Beirat aus seinen Mitgliedern gemäß Abs. 1 eine Vorsitzende oder einen Vorsitzenden und eine Stellvertreterin oder einen Stellvertreter zu wählen hat und
@@ -304,19 +300,19 @@ für die Dauer von fünf Jahren zu bestellen sind. Wiederbestellungen sind zulä
 (2) Die gemäß Abs. 1 bestellten Personen haben die Aufgaben des Stiftungs- oder Fondsprüfers nach den Bestimmungen des BStFG 2015 wahrzunehmen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40190547","since":"2017-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40202257","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Aufsichtsorgan**
 § 13. (1) Das Aufsichtsorgan besteht aus vier Mitgliedern, wobei jeweils ein Mitglied von
-- 1. der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft,
-- 2. der Bundesministerin oder dem Bundesminister für Bildung,
+- 1. der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung auf Vorschlag der für Wissenschaft und Forschung (Untergliederung 31) zuständigen Organisationseinheit,
+- 2. der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung auf Vorschlag der für Bildung (Untergliederung 30) zuständigen Organisationseinheit,
 - 3. der Bundesministerin oder dem Bundesminister für Finanzen sowie
 - 4. der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie
 für die Dauer von fünf Jahren zu bestellen sind. Eine Wiederbestellung für die unmittelbar folgende Funktionsperiode ist nur ein Mal zulässig.
 (2) Sinngemäß sind anzuwenden:
 - 1. die Bestimmungen des § 10 Abs. 2 bis 7 auch auf die Mitglieder des Aufsichtsorganes, wobei die Vorsitzführung im Aufsichtsorgan
-  - a) einem von der Bundesministerin oder dem Bundesminister für Bildung gemäß Abs. 1 Z 2 bestellten Mitglied obliegt, wenn ein von der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft gemäß § 10 Abs. 1 Z 1 bestelltes Mitglied den Vorsitz im Stiftungsrat führt (§ 10 Abs. 6 Z 1) und
-  - b) einem von der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft gemäß Abs. 1 Z 1 bestellten Mitglied obliegt, wenn ein von der Bundesministerin oder dem Bundesminister für Bildung gemäß § 10 Abs. 1 Z 2 bestelltes Mitglied den Vorsitz im Stiftungsrat führt (§ 10 Abs. 6 Z 2) und
+  - a) einem gemäß Abs. 1 Z 2 bestellten Mitglied obliegt, wenn ein gemäß § 10 Abs. 1 Z 1 bestelltes Mitglied den Vorsitz im Stiftungsrat führt (§ 10 Abs. 6 Z 1) und
+  - b) einem gemäß Abs. 1 Z 1 bestellten Mitglied obliegt, wenn ein gemäß § 10 Abs. 1 Z 2 bestelltes Mitglied den Vorsitz im Stiftungsrat führt (§ 10 Abs. 6 Z 2) und
 - 2. die Bestimmungen des § 10 Abs. 8 und 11 bis 14 auf die Arbeitsweise des Aufsichtsorganes.
 (3) Eine Abberufung des Aufsichtsorganes oder einzelner Mitglieder des Aufsichtsorganes durch den Stiftungsvorstand ist nicht zulässig.
 (4) Die Aufgaben des Aufsichtsorganes sind:
@@ -343,7 +339,7 @@ für die Dauer von fünf Jahren zu bestellen sind. Eine Wiederbestellung für di
   - e) zur Gewährung von Darlehen und Krediten, soweit sie nicht zum gewöhnlichen Geschäftsbetrieb gehört, sowie
   - f) zum Abschluss von Verträgen mit Mitgliedern des Aufsichtsorganes, durch die sich diese außerhalb ihrer Tätigkeit im Aufsichtsorgan gegenüber der Stiftung oder einem allfälligen Tochterunternehmen (§ 189a Z 7 UGB) zu einer Leistung gegen ein nicht bloß geringfügiges Entgelt verpflichten; dies gilt auch für Verträge mit Unternehmen, an denen ein Mitglied des Aufsichtsorganes ein erhebliches wirtschaftliches Interesse hat,
 - 5. die Vertretung der Stiftung bei der Vornahme von Rechtsgeschäften mit dem Stiftungsvorstand, dem Stiftungsrat oder Mitgliedern des Stiftungsrates sowie
-- 6. die Information der Bundesministerin oder des Bundesministers für Wissenschaft, Forschung und Wirtschaft über Interessenkonflikte von Mitgliedern des Aufsichtsorganes und deren Behandlung.
+- 6. die Information der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung über Interessenkonflikte von Mitgliedern des Aufsichtsorganes und deren Behandlung.
 (5) Mitglieder des Aufsichtsorganes sowie des Stiftungsrates dürfen unter Angabe des Zwecks und der Gründe verlangen, dass die Vorsitzende oder der Vorsitzende des Aufsichtsorganes unverzüglich das Aufsichtsorgan einberuft. Die Sitzung hat binnen zwei Wochen nach der Einberufung stattzufinden.
 (6) Die Bildung von Ausschüssen ist zulässig. Werden Angelegenheiten des Abs. 4 Z 5 von einem Ausschuss behandelt, so hat die oder der Vorsitzende des Aufsichtsorganes auch den Vorsitz in diesem Ausschuss zu übernehmen.
 
@@ -424,22 +420,24 @@ aufgelöst werden.
 § 20. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40190555","since":"2017-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40202259","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Inkraft- und Außerkrafttreten**
 § 21. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Jänner 2017 in Kraft.
 (2) Die Bestimmungen dieses Bundesgesetzes treten außer Kraft, wenn nach dem Ablauf des 31. Dezember 2029 der Stiftungsvorstand durch Veröffentlichung im Amtsblatt zur Wiener Zeitung verlautbart hat, dass
 - 1. das Vermögen der Stiftung vollständig aufgebraucht ist und
 - 2. keine Substiftungen gemäß § 4 Abs. 5 gegründet worden sind oder das Vermögen aller Substiftungen gemäß § 4 Abs. 5 vollständig aufgebraucht ist.
+(3) § 1 Abs. 1, § 3 Abs. 2 Z 2 lit. d, Z 3, 4 und 5 sowie Abs. 4 und 6, § 4 Abs. 1, 2 sowie 6 Z 1a und 2 (Anm.: richtig: 2a), § 9 Abs. 3 Z 1a und Z 4 lit. a, § 10 Abs. 10 Z 1,1a, 5 und 6, § 11 Abs. 4 Z 1, 2 lit. b und Z 3 sowie § 22 Z 1 in der Fassung des Budgetbegleitgesetzes 2018-2019, BGBl. I Nr. 30/2018, treten mit 1. Jänner 2018 in Kraft.
+(4) § 1 Abs. 4, § 9 Abs. 3 Z 4 lit. f und § 14 Abs. 1a und 2 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40190556","since":"2017-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40202260","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Vollziehung**
 § 22. Mit der Vollziehung sind betraut:
 - 1. hinsichtlich des § 4 Abs. 1 sowie des § 13 Abs. 1 Z 3 die Bundesministerin oder der Bundesminister für Finanzen;
-- 2. hinsichtlich des § 10 Abs. 1 Z 2, des § 11 Abs. 1 Z 2 und des § 13 Abs. 1 Z 2 die Bundesministerin oder der Bundesminister für Bildung;
+- 2. hinsichtlich des § 10 Abs. 1 Z 2, des § 11 Abs. 1 Z 2 und des § 13 Abs. 1 Z 2 die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung;
 - 3. hinsichtlich des § 10 Abs. 2 bis 5, des § 11 Abs. 2 Z 1 und des § 13 Abs. 2 Z 1 die zur Bestellung berechtigte Bundesministerin oder der zur Bestellung berechtigte Bundesminister;
 - 4. hinsichtlich des § 13 Abs. 1 Z 4 die Bundesministerin oder der Bundesminister für Verkehr, Innovation und Technologie;
-- 5. hinsichtlich des § 17 die Bundesministerin oder der Bundesminister für Finanzen und die Bundesministerin oder der Bundesminister für Justiz;
-- 6. hinsichtlich der übrigen Bestimmungen dieses Bundesgesetzes die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft.
+- 5. hinsichtlich des § 17 die Bundesministerin oder der Bundesminister für Finanzen und die Bundesministerin oder der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz;
+- 6. hinsichtlich der übrigen Bestimmungen dieses Bundesgesetzes die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung.
