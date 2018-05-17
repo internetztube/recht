@@ -5655,7 +5655,7 @@ mit 1. Jänner 2018 um 2,33 v.H. und werden sodann kaufmännisch auf ganze Cent 
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40215740","since":"2017-12-29","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 175","id":"NOR40215739","since":"2018-05-17","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -6086,6 +6086,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 3. § 63 Abs. 2 mit 1. September 2019,
 - 4. § 113c mit dem der Kundmachung folgenden Tag.
 (90) § 30 Abs. 4a und 4b, § 74 Abs. 4a und 4b und § 91 Abs. 4a und 4b in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2017 treten mit 1. Jänner 2018 in Kraft und mit Ablauf des 31. Dezember 2018 außer Kraft.
+(91) § 31 Abs. 2 Z 3, § 36 Abs. 5 und 10 Z 2a und 3 sowie § 36b Abs. 1 und 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 treten mit 8. Jänner 2018 in Kraft.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
