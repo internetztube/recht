@@ -132,7 +132,7 @@ als nach Abs. 2 vorzeitig entlassen, so wird der entsprechende Wehrdienst unmitt
 § 10. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Gesetze, sofern nicht ausdrücklich anderes bestimmt wird, in ihrer jeweils geltenden Fassung zu verstehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40155532","since":"2013-08-07","amended_by":"BGBl. I Nr. 181/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40203082","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **In- und Außerkrafttreten**
 § 11. (1) Dieses Bundesgesetz tritt, mit Ausnahme des § 5 Abs. 3 und § 11 Abs. 5, mit 1. Juli 2001 in Kraft.
@@ -147,6 +147,7 @@ als nach Abs. 2 vorzeitig entlassen, so wird der entsprechende Wehrdienst unmitt
 (2h) § 3 Abs. 3 und 4 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 (2i) Das Inhaltsverzeichnis, § 6a samt Überschrift und § 12 Abs. 8, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2011, sind mit 22. November 2011 in Kraft getreten.
 (2j) § 2 Abs. 2, § 5 Abs. 4, § 6, die Überschrift zu § 7 sowie § 7 Abs. 1, 3 und 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 181/2013, treten mit 1. Jänner 2014 in Kraft.
+(2k) § 6a Abs. 2 Z 1 und Abs. 3 sowie § 7 Abs. 2, jeweils in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (3) Mit Ablauf des 30. Juni 2001 treten außer Kraft
 - 1. das Auslandseinsatzgesetz (AuslEG), BGBl. Nr. 233/1965,
 - 2. Art. XII des Bundesgesetzes vom 15. Juli 1971, mit dem wehrrechtliche Bestimmungen neuerlich geändert werden, BGBl. Nr. 272, soweit er sich auf das Auslandseinsatzgesetz bezieht,
