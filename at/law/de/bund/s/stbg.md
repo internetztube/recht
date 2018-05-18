@@ -713,7 +713,7 @@ in einem Informationsverbundsystem (§ 4 Z 13 des Datenschutzgesetzes 2000 – D
 § 64. Wer sich unter Berufung auf eine gemäß § 63c Abs. 1 erschlichene Staatsbürgerschaft, Bestätigung oder Urkunde soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung oder Leistungen aus dem Titel der Sozialhilfe, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40193318","since":"2017-06-09","amended_by":"BGBl. I Nr. 68/2017"} -->
+<!-- {"label":"§ 64a","id":"NOR40202998","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -746,6 +746,7 @@ Die Anzeige ist binnen neun Monaten ab Inkrafttreten dieser Bestimmung schriftli
 (24) § 33 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2014 tritt mit 1. Jänner 2015 in Kraft.
 (25) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 68/2017 anhängige Verfahren sind nach den Bestimmungen in der Fassung vor dem Bundesgesetz BGBl. I Nr. 68/2017 zu Ende zu führen.
 (26) § 10a Abs. 1 Z 1 und Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2017 tritt mit 1. Oktober 2017 in Kraft.
+(27) § 39a, § 56a Abs. 1, 1a und 2, § 56b Abs. 4, 6 und 8 sowie § 66 Abs. 1 lit. c in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40166526","since":"2014-12-30","amended_by":"BGBl. I Nr. 104/2014"} -->
