@@ -106,12 +106,13 @@ language_status: "official"
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40182030","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
+<!-- {"label":"§ 10","id":"NOR40203055","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt mit 1. April 2012 in Kraft.
 (2) Am Tag des Inkrafttretens ist der Kommission entsprechend Art. 21 der Verordnung dieses Bundesgesetz zur Kenntnis zu bringen.
 (3) § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft.
+(4) § 3 Abs. 2, 6, 8 und 9 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 
 ## Art. 25
 <!-- {"label":"Art. 25","id":"NOR40182031","since":"2016-07-09"} -->

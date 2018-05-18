@@ -171,13 +171,14 @@ gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,54 Euro)
 § 18. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 15 Abs. 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40201538","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40202855","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **In- und Außerkrafttreten**
 § 19. (1) Dieses Bundesgesetz tritt in Kraft:
 - 1. § 17 Abs. 1 mit 1. Jänner 2017;
 - 2. die übrigen Bestimmungen mit 1. Jänner 2018. Gleichzeitig tritt das Wählerevidenzgesetz 1973, BGBl. Nr. 601/1973, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 158/2015, außer Kraft.
 (2) § 17 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(2) § 2 Abs. 7, § 4 Abs. 1, 2, 3, 4 und 6 sowie § 5 Abs. 2 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 19 Abs. 1 in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40188297","since":"2018-01-01"} -->

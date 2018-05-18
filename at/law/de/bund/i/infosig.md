@@ -178,3 +178,9 @@ language_status: "official"
 
 **Vollziehung**
 § 17. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, jedoch in Angelegenheiten, die nur den Wirkungsbereich eines Mitglieds der Bundesregierung betreffen, dieses betraut.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40201900","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**Inkrafttreten**
+§ 18. § 3 Abs. 1 und § 12 Abs. 4b in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft; gleichzeitig tritt § 3 Abs. 3 außer Kraft.
