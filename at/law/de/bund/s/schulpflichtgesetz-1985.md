@@ -288,7 +288,7 @@ besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in 
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40197093","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 30","id":"NOR40202564","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
@@ -345,6 +345,9 @@ besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in 
 - 3. § 8 Abs. 1 und 3, § 8a Abs. 2 (gemäß Z 6), § 15 Abs. 3 und§ 27a samt Überschrift treten mit 1. September 2018 in Kraft;
 - 4. § 6 Abs. 3, § 8a Abs. 2 und 3 (gemäß Z 5, 7 und 7a) (Anm.: richtig wäre Z 5, 7 und 8)), § 9 Abs. 6, § 11 Abs. 3 und 4, § 13 Abs. 1, 2 und 3, § 15 Abs. 2, § 22 Abs. 3 und 4, § 23 Abs. 3, § 27 und § 31 Abs. 1 (gemäß Z 20) (Anm.: richtig wäre Z 21) treten mit 1. Jänner 2019 in Kraft;
 - 5. Abschnitt I Unterabschnitt E und § 31 Abs. 2 (gemäß Z 21) (Anm.: richtig wäre Z 22) treten mit 1. September 2019 in Kraft.
+(22) Die nachstehend genannten Bestimmungen in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten wie folgt in Kraft:
+- 1. § 6 Abs. 1a tritt mit 1. September 2018 in Kraft;
+- 2. § 16 Abs. 1 und 5 tritt mit 1. September 2019 in Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40197118","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
