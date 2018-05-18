@@ -789,7 +789,7 @@ Die in Frage kommenden Datenarten sind:
 (Anm.: Abs. 7 Vollziehungsklausel)
 
 ## Art. 3 § 25
-<!-- {"label":"Art. 3 § 25","id":"NOR40198292","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
+<!-- {"label":"Art. 3 § 25","id":"NOR40202312","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Artikel III**
 **Übergangs- und Schlußbestimmungen**
@@ -818,6 +818,7 @@ Die in Frage kommenden Datenarten sind:
 (21) § 22a in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2017 tritt mit 1. Jänner 2017 in Kraft und gilt für Behindertenvertrauenspersonen, deren Konstituierung nach dem 31. Dezember 2016 erfolgt, sowie für Zentralbehindertenvertrauenspersonen und Konzernbehindertenvertrauenspersonen, die ihre Wahl nach dem 31. Dezember 2016 annehmen.
 (22) § 23a samt Überschrift tritt mit Ablauf des 30. Juni 2017 außer Kraft.
 (23) § 10 Abs. 1a, § 10a Abs. 1 lit. k, § 10a Abs. 8, § 11 Abs. 5, § 15 Abs. 1 sowie § 25 Abs. 21 bis 23 treten mit 01. Jänner 2018 in Kraft.
+(24) § 16 Abs. 2, 5, 6, 7 und 8, § 19a Abs. 1 Z 1 und 2, § 22 Abs. 2, 4 und 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 22 Abs. 4a tritt mit Ablauf des 24. Mai 2018 außer Kraft.
 
 ## Art. 3 § 25a
 <!-- {"label":"Art. 3 § 25a","id":"NOR40149382","since":"2013-04-18","amended_by":"BGBl. I Nr. 72/2013"} -->
