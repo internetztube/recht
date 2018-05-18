@@ -1625,7 +1625,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40196971","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 82","id":"NOR40202557","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1738,6 +1738,7 @@ Anwendung.
 - 3. § 2b Abs. 4, § 9 Abs. 1a, § 10 Abs. 1 und 3, § 11 Abs. 6, § 12 Abs. 9, § 13a Abs. 1, § 17 Abs. 4, § 23 Abs. 1c, § 55d samt Überschrift, die Überschrift des § 56 sowie § 56 Abs. 9, § 57 Abs. 2, § 63a Abs. 2, 4, 7, 10, 12, 13, 14 und 17, die Überschrift des § 64 sowie Abs. 1, 2, 2a, 2b, 2c, 2d, 4, 6, 7, 8, 11, 12, 13, 14, 16 und 17, § 64a samt Überschrift, § 66 samt Überschrift, § 66a samt Überschrift, § 83 Abs. 1 in der Fassung der Z 83 und § 83 Abs. 3 treten mit 1. September 2018 in Kraft;
 - 4. § 11 Abs. 7, § 33 Abs. 7, § 35 Abs. 2 Z 1, § 46 Abs. 1, § 70 Abs. 1 und § 76 Abs. 1 treten mit 1. Jänner 2019 in Kraft;
 - 5. § 30a tritt mit 1. September 2021 in Kraft.
+(10) § 57b Abs. 1 und 2 sowie § 77 Abs. 2 und 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft; gleichzeitig tritt § 57b Abs. 3 außer Kraft.
 
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40185164","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
