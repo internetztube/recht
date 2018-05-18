@@ -1250,7 +1250,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (6) Soweit in diesem Bundesgesetz nicht Anderes bestimmt ist, bleiben das Mediengesetz, BGBl. Nr. 314/1981, und das E-Commerce-Gesetz, BGBl. I Nr. 152/2001, sowie die Werbebestimmungen des Arzneimittelgesetzes, BGBl. Nr. 185/1983, des Medizinproduktegesetzes, BGBl. Nr. 657/1996, und die in den Rechtsvorschriften für die Ausübung von Gesundheitsberufen bestehenden Werbebeschränkungen unberührt.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40195884","since":"2017-08-01","amended_by":"BGBl. I Nr. 115/2017"} -->
+<!-- {"label":"§ 49","id":"NOR40201908","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **In-Kraft-Treten**
 § 49. (1) Der Titel und die Bestimmungen des § 20a, § 21 Abs. 1 Z 2, 3 und 5, § 22 Abs. 1 erster Satz und Abs. 2, § 23 Abs. 2 Z 2, 3 und 10, § 24, § 26, § 28, § 29b, § 30 Abs. 1 Z 2, § 44 und § 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2001 treten mit 1. August 2001 in Kraft.
@@ -1271,6 +1271,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (16) § 17 Abs. 1 und 5 und § 40 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2015 treten mit 1. August 2015 in Kraft. § 2 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2015 tritt mit 1. Jänner 2016 in Kraft.
 (16) § 43 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
 (17) § 28 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2017 tritt am 1. August 2017 in Kraft und findet erstmals auf die diesem Inkrafttreten folgende neue Funktionsperiode des Publikumsrates Anwendung.
+(18) § 4f Abs. 2 Z 23 und § 18 Abs. 4 zweiter Satz in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40163064","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
