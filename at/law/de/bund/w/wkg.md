@@ -1743,7 +1743,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (3) Im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehende Verordnungen (Satzungen), die auf Grund des Handelskammergesetzes, BGBl. Nr. 182/1946, in der Fassung BGBl. Nr. 661/1994 erlassen wurden, bleiben aufrecht, soweit sie nicht im Widerspruch zu den Bestimmungen dieses Bundesgesetzes stehen.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40182100","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
+<!-- {"label":"§ 150","id":"NOR40202736","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten**
 § 150. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1999 in Kraft.
@@ -1753,6 +1753,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (5) § 57 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
 (5a) § 74 Abs. 2 und 4 sowie § 78 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2014 treten mit 1. Juli 2016 in Kraft.
 (6) Verordnungen auf Grund dieses Bundesgesetzes können bereits mit dem seiner Kundmachung folgenden Tag erlassen werden; sie treten frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft.
+(7) § 72 Abs. 1 und 6 sowie § 74 Abs. 2 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 72 Abs. 3 tritt mit Ablauf des 24. Mai 2018 außer Kraft.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40078119","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
