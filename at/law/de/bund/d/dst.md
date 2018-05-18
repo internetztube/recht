@@ -561,13 +561,14 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 § 79. Mit Ausnahme der im § 70 vorgesehenen Mitteilungen und Bekanntmachungen sind Mitteilungen an die Öffentlichkeit über den Verlauf und die Ergebnisse eines Disziplinarverfahrens, über den Inhalt der Disziplinarakten sowie über den Inhalt einer nichtöffentlichen mündlichen Verhandlung und der Disziplinarentscheidungen untersagt. Die Bestimmungen über die Entscheidungsdokumentation Justiz (§ 15 OGH-Gesetz) bleiben unberührt. Der Rechtsanwalt, auf den sich das Disziplinarverfahren bezogen hat, darf jedoch über den Ausgang des Disziplinarverfahrens soweit berichten, als er damit nicht seine berufliche Verschwiegenheit verletzt.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40190470","since":"2017-01-14","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 80","id":"NOR40202601","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Dreizehnter Abschnitt**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2017**
 § 80. (1) § 5 Abs. 2 und 3, § 7 Abs. 4, § 15, § 19 Abs. 2, § 23 Abs. 3 sowie § 70 Abs. 1 in der Fassung des Berufsrechts-Änderungsgesetzes 2016, BGBl. I Nr. 10/2017, treten mit 1. Jänner 2017 in Kraft. § 16 Abs. 1 und § 70 Abs. 3 in der Fassung des Berufsrechts-Änderungsgesetzes 2016 treten mit 26. Juni 2017 in Kraft.
 (2) §§ 5 Abs. 2 und 3 sowie § 7 Abs. 4 in der Fassung des Berufsrechts-Änderungsgesetzes 2016 sind anzuwenden, wenn die Wahlen des Disziplinarrats nach dem 31. Dezember 2016 durchgeführt werden; die Amtsdauer der vor dem 1. Jänner 2017 gewählten Organe des Disziplinarrats bleibt unberührt.
 (3) § 15 Abs. 1 bis 4 und 6 in der Fassung des Berufsrechts-Änderungsgesetzes 2016 sind auf Disziplinarsachen anzuwenden, bei denen der Kammeranwalt oder der Disziplinarrat vom Verdacht des Disziplinarvergehens nach dem 31. Dezember 2016 Kenntnis erlangt.
+(4) § 20 Abs. 4 und 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12160378","since":"1999-06-01"} -->
@@ -664,3 +665,12 @@ Durch dieses Bundesgesetz werden
 (Anm.: Z 2 bis 11 betrifft andere Rechtsvorschriften)
 - 12. Der Art. 46 (Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter) ist auf Disziplinarvergehen anzuwenden, die nach dem 31. Dezember 2001 begangen werden.
 (Anm.: Z 13 bis 30 betrifft andere Rechtsvorschriften)
+
+## Art. 115
+<!-- {"label":"Art. 115","id":"NOR40202602","since":"2018-05-18"} -->
+
+**Artikel 115**
+**Durchführungs- und Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 32/2018 zu § 20, BGBl. Nr. 474/1990)**
+(Anm.: Abs. 1 betrifft andere Rechtsvorschriften)
+(2) Art. 101, 102, 110, 111 und 113 dieses Bundesgesetzes dienen der Umsetzung der Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, ABl. Nr. L 119 vom 4.5.2016 S. 89.

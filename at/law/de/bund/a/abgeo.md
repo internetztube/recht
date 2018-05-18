@@ -826,7 +826,7 @@ ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat
 (2) Die Durchführungsvorschriften können von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden; sie treten frühestens in dem gemäß Abs. (1) durch Verordnung zu bestimmenden Zeitpunkt in Kraft.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR40190015","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 90a","id":"NOR40202636","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 90a. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Es treten in Kraft oder werden aufgehoben die §§ 53, 54, 59, 60, 64, 68, 70 und 72 sowie die §§ 55, 56, 57, 58, 61, 62 und 63 in der Fassung dieses Bundesgesetzes, BGBl. Nr. 457/1992, mit 1. März 1992.
@@ -841,6 +841,7 @@ ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat
 Vor dem 1. Jänner 2010 eingeleitete Verkaufsverfahren sind nach den vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 151/2009 maßgeblichen Bestimmungen zu beenden. § 70 Abs. 3 idF BGBl. I Nr. 151/2009 ist anzuwenden, wenn das Rechtsverhältnis nach dem 31. Dezember 2009 beendet wird.
 (11) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2013, tritt mit 1. Jänner 2014 in Kraft.
 (12) Die §§ 23 samt Überschrift, 23a samt Überschrift und 42 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2016 treten mit 1. Juni 2017 in Kraft.
+(13) § 25 Abs. 3 und § 44 Abs. 6, jeweils in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12042327","since":"1949-05-29"} -->
