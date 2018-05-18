@@ -351,7 +351,7 @@ zu verwenden.
 § 45. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40194006","since":"2017-07-27","amended_by":"BGBl. I Nr. 101/2017"} -->
+<!-- {"label":"§ 46","id":"NOR40203053","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten**
 § 46. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft.
@@ -360,3 +360,4 @@ zu verwenden.
 (4) § 14, § 25 Abs. 1, § 26, § 33 Abs. 6, § 35 Abs. 1, Abs. 4 Z 2 und Abs. 6, die Überschrift zu § 38, § 38 Abs. 1 sowie der Eintrag im Inhaltsverzeichnis zu § 38 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft.
 (5) Die §§ 25 Abs. 1, 33 Abs. 6, 39 Abs. 1 sowie 40 Abs. 1, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2016 treten mit 1. August 2016 in Kraft.
 (6) Die §§ 1 Abs. 1, 3 Abs. 1, 4 und 44a samt Überschrift, der 2. Teil, der Langtitel sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2017 treten mit Ablauf des Tages ihrer Kundmachung in Kraft. Gleichzeitig tritt der Anhang außer Kraft.
+(7) § 1 Abs. 2, § 3 Abs. 1 und 3, § 4 Abs. 1, § 5 Abs. 2 und 4, § 6 samt Überschrift und Eintrag im Inhaltsverzeichnis, die Überschriften zu den §§ 22 und 24 samt Einträgen im Inhaltsverzeichnis, § 26, § 33 Abs. 1, 3 und 7 sowie § 43 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.

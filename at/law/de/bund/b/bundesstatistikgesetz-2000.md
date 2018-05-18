@@ -883,7 +883,7 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 § 72. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40201496","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 73","id":"NOR40202895","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten, Übergangsbestimmungen**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
@@ -901,6 +901,7 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 - 6. Die derzeit bestellten Mitglieder der Fachbeiräte und der Wirtschaftskurie gelten als gemäß § 63 Abs. 3 bestellt.
 (8) § 6 Abs. 4, § 28 Abs. 3, § 32 Abs. 6, § 46 Abs. 4 und 5, § 66 Abs. 1, § 74 Z 1 sowie die Anlage II in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (9) Das Inhaltsverzeichnis, § 32a samt Überschrift, § 43 und § 55 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit Ablauf des Tages der Kundmachung in Kraft. Im Jahre 2014 beträgt der Pauschalbetrag gemäß § 32 Abs. 5 anstatt 50,391 Millionen Euro 43,391 Millionen Euro.
+(10) Das Inhaltsverzeichnis, § 3 Z 3 und 15, § 4 Abs. 3 Z 8, die Überschrift zu § 5, § 5 Abs. 1, 2 und 6, § 8 Abs. 2, § 15 samt Überschrift, § 17 Abs. 1, 2 und 3, § 24 Z 7, § 25a Abs. 1 und 3, § 26 Abs. 1, § 27 Abs. 2 und 3, § 31 sowie § 68 Abs. 1 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (11) § 32 Abs. 5 in der Fassung des Budgetbegleitgesetzes 2018/2019, BGBl. I Nr. 30/2018, tritt mit 1. Jänner 2019 in Kraft.
 
 ## § 74
