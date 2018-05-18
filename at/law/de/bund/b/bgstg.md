@@ -172,7 +172,7 @@ language_status: "official"
 § 18. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40198298","since":"2017-11-14","amended_by":"BGBl. I Nr. 155/2017"} -->
+<!-- {"label":"§ 19","id":"NOR40202337","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 19. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -193,6 +193,7 @@ language_status: "official"
 (9) Wird ein Bauwerk auf Grund einer nach dem In-Kraft-Treten dieses Bundesgesetzes erteilten Baubewilligung unter Inanspruchnahme von Förderungen aus öffentlichen Mitteln umgebaut, sind die Bestimmungen dieses Bundesgesetzes hinsichtlich baulicher Barrieren auf die umgebauten Teile des Bauwerks ab 1. Jänner 2008 anzuwenden.
 (10) Betreiber von Verkehrseinrichtungen, Verkehrsanlagen oder öffentlichen Verkehrsmitteln sind verpflichtet, bis zum 31. Dezember 2006 nach Anhörung der Österreichischen Arbeitsgemeinschaft für Rehabilitation einen Plan zum Abbau von Barrieren für die von ihnen genutzten Einrichtungen, Anlagen und öffentlichen Verkehrsmittel zu erstellen und die etappenweise Umsetzung vorzusehen (Etappenplan Verkehr).
 (11) § 9 Abs. 2 und § 13 treten mit 01. Jänner 2018 in Kraft.
+(12) § 16a samt Überschrift in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40198299","since":"2017-11-14","amended_by":"BGBl. I Nr. 155/2017"} -->
