@@ -113,3 +113,8 @@ von bundesgesetzlich geregelten Gebühren, Verkehrsteuern und Verwaltungsabgaben
 
 § 14. (1) Die Bundesrechenzentrum GmbH hat bei der Besorgung der Geschäfte, die dem Bundesminister für Arbeit und Soziales und den Landeshauptmännern nach diesem Bundesgesetz obliegen, mitzuwirken, soweit eine solche Mitwirkung im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist.
 (2) Die zur Durchführung des Opferfürsorgegesetzes automationsunterstützt verarbeiteten Daten über Opfer des Kampfes um ein freies, demokratisches Österreich und Opfer der politischen Verfolgung sind zur Durchführung dieses Bundesgesetzes heranzuziehen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40203141","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+§ 15. § 13 letzter Satz und § 14 Abs. 2 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
