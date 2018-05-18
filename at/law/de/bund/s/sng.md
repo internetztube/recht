@@ -212,13 +212,14 @@ sowie tat- und fallbezogene Informationen und Verwaltungsdaten verarbeiten, die 
 (5) Der Rechtsschutzbeauftragte hat dem ständigen Unterausschuss des Ausschusses für innere Angelegenheiten zur Überprüfung von Maßnahmen zum Schutz der verfassungsmäßigen Einrichtungen und ihrer Handlungsfähigkeit für Auskünfte über wesentliche Entwicklungen zur Verfügung zu stehen; zudem steht es dem Rechtsschutzbeauftragten frei, in solchen Angelegenheiten jederzeit von sich aus an den ständigen Unterausschuss heranzutreten. In einem solchen Fall hat er seine Absicht dem Vorsitzenden des ständigen Unterausschusses mitzuteilen, der für eine umgehende Einberufung sorgt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40180157","since":"2016-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR40203007","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **5. Hauptstück**
 **Schlussbestimmungen**
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt mit 1. Juli 2016 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
+(3) Die Überschrift zum 3. Hauptstück, § 9, § 10 Abs. 1, 2 und 4, die Überschrift zu § 12, § 12 Abs. 1, 2 und 5, § 13, § 14 Abs. 1, § 15 Abs. 1 sowie § 16 Abs. 1 und 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40180158","since":"2016-07-01"} -->
