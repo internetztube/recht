@@ -963,6 +963,11 @@ language_status: "official"
 
 § 67b. § 45 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 3. Jänner 2018 in Kraft.
 
+## § 67c
+<!-- {"label":"§ 67c","id":"NOR40202731","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+§ 67c. § 52a Abs. 14 und § 52e Abs. 4 treten mit Ablauf des 24. Mai 2018 außer Kraft.
+
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40155985","since":"2014-01-01"} -->
 
