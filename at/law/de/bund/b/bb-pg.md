@@ -1029,7 +1029,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40185831","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 62","id":"NOR40202334","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1104,6 +1104,7 @@ der Vollpension nicht überschreiten.
 (34) In der Fassung des Bundesgesetzes BGBl. I Nr. 64/2016 treten in Kraft:
 - 1. der Entfall des § 65c samt Überschrift mit 31. Dezember 2016,
 - 2. § 2 Abs. 1 Z 1, § 2a Abs. 1 und 4, § 2b Abs. 1 und 2 und § 5 Abs. 4 mit dem der Kundmachung folgenden Tag.
+(35) § 1a Abs. 1 bis 3, die Überschrift zu § 68, § 68 Abs. 1 und 2 sowie § 69 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40172018","since":"2016-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
