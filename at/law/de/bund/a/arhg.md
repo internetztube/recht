@@ -753,7 +753,7 @@ erwirkt werden, so hat das im inländischen Verfahren zuständige Gericht auf An
 (2) Eine Beteiligung österreichischer Justizbehörden an einer in einem anderen Staat gebildeten gemeinsamen Ermittlungsgruppe kann stattfinden, wenn die zugrunde liegenden Straftaten auch nach österreichischem Recht mit gerichtlicher Strafe bedroht sind und die Teilnahme auch der Aufklärung einer unter den Geltungsbereich der österreichischen Strafgesetze fallenden Straftat dient. § 62 Abs. 2 und 3 EU-JZG ist sinngemäß anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40166668","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+<!-- {"label":"§ 77","id":"NOR40202945","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **VIII. HAUPTSTÜCK**
 **Schlußbestimmungen**
@@ -763,6 +763,7 @@ erwirkt werden, so hat das im inländischen Verfahren zuständige Gericht auf An
 (3) Mit Ablauf des 30. Juni 1980 verlieren ihre Wirksamkeit:
 - 1. die §§ 59, 157 und 421 Abs. 3 der Strafprozeßordnung 1975, § 59 Abs. 1 der Strafprozeßordnung 1975 jedoch mit der Maßgabe, daß er auf Auslieferungsverfahren, die beim inländischen Gericht vor dem Inkrafttreten dieses Bundesgesetzes anhängig geworden sind, weiterhin anzuwenden ist;
 - 2. die Verordnung des Justizministeriums vom 2. September 1891 betreffend die Durchlieferung von Verbrechern durch Österreich, JMVBl. Nr. 34/1891.
+(4) § 9a samt Überschrift, § 58a samt Überschrift, § 59a, § 71a samt Überschrift sowie Artikel XXV in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12031621","since":"1980-07-01"} -->
@@ -799,3 +800,11 @@ Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen 
 **Übergangsbestimmung**
 **(Anm.: aus BGBl. I Nr. 112/2007, zu den §§ 9, 26 32, 34 37, 39, 40, 48, 49, 51, 54, 55, 56, 58, 59, 60, 63, 66 70 und 73 76, BGBl. Nr. 529/1979)**
 Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+
+## Art. 25
+<!-- {"label":"Art. 25","id":"NOR40202949","since":"2018-05-18"} -->
+
+**Artikel XXV**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 32/2018 zu § 9a, BGBl. Nr. 529/1979)**
+§ 9a findet keine Anwendung auf vor dem 6. Mai 2016 abgeschlossene und mit dem Unionsrecht vor diesem Zeitpunkt vereinbare völkerrechtliche Übereinkommen mit Drittstaaten oder internationalen Organisationen, die die Übermittlung personenbezogener Daten zum Gegenstand haben.
