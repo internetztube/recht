@@ -189,7 +189,7 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 § 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut. Die Vollziehung des § 12a Abs. 1 erster Satz obliegt dem Bundesminister für Finanzen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40162282","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 17","id":"NOR40201919","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Übergangsbestimmungen und In-Kraft-Treten**
 § 17. (1) Die Förderungsrichtlinien gemäß § 4 Abs. 6 für den Beobachtungszeitraum des Jahres 2003 sind spätestens bis 15. März 2004 zu veröffentlichen.
@@ -199,3 +199,4 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 (5) §§ 12a und 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 treten mit 1. Jänner 2009 in Kraft. Abweichend von § 12a Abs. 1 ist der für das Jahr 2009 zustehende Betrag per 30. Juni 2009 zu überweisen.
 (6) § 3 und § 12a in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2010 treten mit 1. Jänner 2010 in Kraft.
 (7) § 2 Abs. 8 und 9 sowie § 8 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit 1. Mai 2014 in Kraft. Gleichzeitig tritt § 13 samt Überschrift außer Kraft.
+(8) § 2 Abs. 5 dritter Satz in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.

@@ -138,7 +138,7 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40190447","since":"2017-01-18","amended_by":"BGBl. I Nr. 18/2017"} -->
+<!-- {"label":"§ 10","id":"NOR40202453","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **In-Kraft-Treten**
 § 10. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2003 in Kraft.
@@ -149,6 +149,7 @@ language_status: "official"
 (6) Der Kurztitel und die Abkürzung sowie die §§ 1 Abs. 1, 8 Abs. 3 und 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013 treten zu dem Zeitpunkt in Kraft, in dem der Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung (Anm.: vgl. BGBl. II Nr. 59/2014) feststellt, dass die notwendigen organisatorischen und technischen Voraussetzungen für die Vollziehung dieser Bestimmungen gegeben sind.
 (7) § 2a in der Fassung des Bundesgesetzes, BGBl. I Nr. 66/2014, tritt mit Ablauf des Tages seiner Kundmachung in Kraft.
 (8) § 2a Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 18/2017 tritt mit 1. Jänner 2017 in Kraft.
+(9) § 2a Abs. 1 bis 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40035698","since":"2003-01-01"} -->
