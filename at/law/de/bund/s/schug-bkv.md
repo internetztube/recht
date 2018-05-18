@@ -768,7 +768,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (2) Die Bestimmungen des Religionsunterrichtsgesetzes bleiben unberührt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40196904","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 69","id":"NOR40202560","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft.
@@ -798,12 +798,16 @@ Anwendung. Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmu
 - 2. § 7 Abs. 2, § 33 Abs. 4, § 42 Abs. 6 Z 3 und § 65 Abs. 3 treten mit 1. September 2017 in Kraft;
 - 3. das Inhaltsverzeichnis betreffend die §§ 52a, 53 und 58a, § 4 Z 6 und 7, § 52a samt Überschrift, die Überschrift des § 53, § 53 Abs. 6, § 54 Abs. 2, § 58 Abs. 2 und 6 und § 58a samt Überschrift treten mit 1. September 2018 in Kraft;
 - 4. § 34 Abs. 2 Z 1 und § 61 Abs. 1 treten mit 1. Jänner 2019 in Kraft.
+(12) Die nachstehend genannten Bestimmungen in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten wie folgt in Kraft:
+- 1. § 70 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 55a Abs. 1 und 2 sowie § 65 Abs. 2 und 3 treten mit 25. Mai 2018 in Kraft.
+§ 55a Abs. 3 tritt mit Ablauf des 24. Mai 2018 außer Kraft.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40196905","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 70","id":"NOR40202561","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Vollziehung**
-§ 70. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 67 der Bundesminister für Finanzen, hinsichtlich des § 52 der Bundesminister für Bildung im Einvernehmen mit dem Bundesminister für Finanzen, im übrigen der Bundesminister für Bildung betraut.
+§ 70. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 67 der Bundesminister oder die Bundesministerin für Finanzen, hinsichtlich des § 52 der Bundesminister oder die Bundesministerin für Bildung, Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Finanzen, im Übrigen der Bundesminister oder die Bundesministerin für Bildung, Wissenschaft und Forschung betraut.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40196908","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->

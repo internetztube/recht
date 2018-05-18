@@ -184,16 +184,16 @@ anzuerkennen. Z 2 gilt nur für Hochschullehrgänge, die an öffentlichen Pädag
 wahrzunehmen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40196554","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 12","id":"NOR40202604","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Hochschulrat**
 § 12. (1) Der Hochschulrat besteht aus fünf Mitgliedern, die in verantwortungsvollen Positionen in der Gesellschaft, insbesondere der Pädagogik, der (Berufs-)bildung und der Wissenschaft tätig sind oder waren und auf Grund ihrer hervorragenden Kenntnisse und Erfahrungen einen Beitrag zur Erreichung der Ziele und Aufgaben der Pädagogischen Hochschule leisten können. Mitglieder des Hochschulrates sind
-- 1. drei von der Bundesministerin oder vom Bundesminister für Bildung zu bestellende Mitglieder,
+- 1. drei von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zu bestellende Mitglieder,
 - 2. der Amtsführende Präsident bzw. die Amtsführende Präsidentin des Landesschulrates, in dessen bzw. in deren örtlichen Wirkungsbereich die Pädagogische Hochschule ihren Sitz hat,
 - 3. ein von der Landesregierung zu bestellendes Mitglied.
 (2) Abweichend von Abs. 1 Z 1 bis 3 sind Mitglieder des Hochschulrates der Hochschule für Agrar- und Umweltpädagogik Wien:
-- 1. drei von der Bundesministerin oder vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu bestellende Mitglieder, von denen jedenfalls eines dem land- und forstwirtschaftlichen Schulwesen anzugehören hat,
-- 2. ein von der Bundesministerin oder vom Bundesminister für Bildung zu bestellendes Mitglied,
+- 1. drei von der Bundesministerin oder vom Bundesminister für Nachhaltigkeit und Tourismus zu bestellende Mitglieder, von denen jedenfalls eines dem land- und forstwirtschaftlichen Schulwesen anzugehören hat,
+- 2. ein von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zu bestellendes Mitglied,
 - 3. ein von der Landwirtschaftskammer Österreich zu bestellendes Mitglied.
 (3) Die Mitgliedschaft im Hochschulrat endet
 - 1. durch Ablauf der Funktionsperiode,
@@ -298,7 +298,7 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 (2) Betrauungen gemäß Abs. 1 erfolgen für einen Zeitraum von höchstens fünf Studienjahren. Neuerliche Betrauungen sind zulässig. Im Fall einer Änderung des Organisationsplans, die zu einer Änderung der Institutsgliederung führt, hat eine neue Betrauung der betroffenen Institutsleitungen zu erfolgen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40196559","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 17","id":"NOR40202605","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Hochschulkollegium**
 § 17. (1) Neben den durch andere gesetzliche Bestimmungen übertragenen Entscheidungsbefugnissen obliegen dem Hochschulkollegium folgende Aufgaben:
@@ -315,7 +315,7 @@ Ausnahme der Beschlüsse des Hochschulrates zurückverweisen, wenn diese Entsche
 - 1. sechs Vertretern und Vertreterinnen des Lehrpersonals aus dem Kreis der Lehrpersonen gemäß § 18 Abs. 1 Z 1 und 2, auch in der Funktion von Leitern und Leiterinnen von Organisationseinheiten der Pädagogischen Hochschule,
 - 2. drei Vertretern und Vertreterinnen der Hochschülerinnen- und Hochschülerschaft oder der Hochschulvertretung der Pädagogischen Hochschule und
 - 3. zwei Vertretern und Vertreterinnen des Verwaltungspersonals der Pädagogischen Hochschule.
-(3) An der Hochschule für Agrar- und Umweltpädagogik Wien gehört dem Hochschulkollegium neben den in Abs. 2 genannten Mitgliedern ein vom Bundesminister oder von der Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu entsendendes Mitglied an.
+(3) An der Hochschule für Agrar- und Umweltpädagogik Wien gehört dem Hochschulkollegium neben den in Abs. 2 genannten Mitgliedern ein vom Bundesminister oder von der Bundesministerin für Nachhaltigkeit und Tourismus zu entsendendes Mitglied an.
 (4) Die Funktionsperiode des Hochschulkollegiums beträgt drei Studienjahre. Die Vertreter und Vertreterinnen gemäß Abs. 2 Z 1 bis 3 sind folgendermaßen zu bestellen:
 - 1. die Vertreter und Vertreterinnen des Lehrpersonals sind von allen Lehrpersonen gemäß § 18 Abs. 1 Z 1 und 2 zu wählen,
 - 2. die Vertreter und Vertreterinnen der Hochschülerinnen- und Hochschülerschaft oder der Hochschulvertretung sind durch die Hochschülerinnen- und Hochschülerschaft oder die Hochschulvertretung zu entsenden,
@@ -410,14 +410,14 @@ Der Rektor oder die Rektorin kann nach Maßgabe der Größe und Aufgabenfülle d
 § 23. Die Praxisschule hat zusätzlich zu den im Schulorganisationsgesetz, BGBl. Nr. 242/1962, genannten Aufgaben die Aufgabe, an der Einführung der Studierenden in die Erziehungs- und Unterrichtspraxis im Sinne einer berufsnahen schulpraktischen Ausbildung mitzuwirken sowie neue Wege der Unterrichtsgestaltung zu erproben. Sie hat weiters die Aufgabe, die erziehungs- und unterrichtspraktische Ausbildung im Hinblick auf die Schulwirklichkeit zu ergänzen und zu festigen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40196564","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 24","id":"NOR40202607","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **6. Abschnitt**
 **Verfahren**
 **Aufsicht**
 § 24. (1) Die Organe der Pädagogischen Hochschule unterliegen der Aufsicht des zuständigen Regierungsmitglieds. Diese umfasst die Einhaltung der Gesetze und Verordnungen einschließlich der Satzung (Rechtsaufsicht).
 (2) Die Organe der Pädagogischen Hochschule sind verpflichtet, dem zuständigen Regierungsmitglied im Wege über den Rektor oder die Rektorin auf Verlangen Auskünfte über alle Angelegenheiten der Pädagogischen Hochschule zu erteilen, Geschäftsstücke und Unterlagen vorzulegen, angeordnete Erhebungen anzustellen und Überprüfungen an Ort und Stelle vornehmen zu lassen.
-(3) Das zuständige Regierungsmitglied hat mit Verordnung Verordnungen und mit Bescheid Entscheidungen von Organen der Pädagogischen Hochschule aufzuheben, wenn die betreffende Verordnung oder Entscheidung im Widerspruch zu geltenden Gesetzen oder Verordnungen einschließlich der Satzung steht oder wegen der finanziellen Auswirkungen nicht durchführbar ist. Im Falle der Ausübung des Aufsichtsrechtes bei gemeinsam mit Universitäten, Fachhochschulen oder Privatuniversitäten eingerichteten Studien ist das Einvernehmen mit der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft herzustellen. Im Falle einer Verletzung von Verfahrensvorschriften hat eine Aufhebung nur dann zu erfolgen, wenn das Organ bei deren Einhaltung zu einem anderen Ergebnis hätte kommen können.
+(3) Das zuständige Regierungsmitglied hat mit Verordnung Verordnungen und mit Bescheid Entscheidungen von Organen der Pädagogischen Hochschule aufzuheben, wenn die betreffende Verordnung oder Entscheidung im Widerspruch zu geltenden Gesetzen oder Verordnungen einschließlich der Satzung steht oder wegen der finanziellen Auswirkungen nicht durchführbar ist. Im Falle der Ausübung des Aufsichtsrechtes über die Hochschule für Agrar- und Umweltpädagogik Wien bei gemeinsam mit anderen Pädagogischen Hochschulen, Universitäten, Fachhochschulen oder Privatuniversitäten eingerichteten Studien ist das Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung herzustellen. Im Falle einer Verletzung von Verfahrensvorschriften hat eine Aufhebung nur dann zu erfolgen, wenn das Organ bei deren Einhaltung zu einem anderen Ergebnis hätte kommen können.
 (4) Das zuständige Regierungsmitglied hat mit Bescheid Wahlen, die im Widerspruch zu geltenden Gesetzen oder Verordnungen einschließlich der Satzung stehen, aufzuheben.
 (5) Ab der formellen Einleitung eines aufsichtsbehördlichen Verfahrens durch das zuständige Regierungsmitglied ist die Durchführung der diesem Verfahren zu Grunde liegenden Beschlüsse bis zum Abschluss des Verfahrens unzulässig. Ein in diesem Zeitraum oder nach der aufsichtsbehördlichen Aufhebung des betreffenden Beschlusses dennoch ergangener Bescheid leidet an einem gemäß § 68 Abs. 4 Z 4 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51/1991, mit Nichtigkeit bedrohten Fehler.
 (6) Die Organe der Pädagogischen Hochschule sind verpflichtet, den der Rechtsanschauung des zuständigen Regierungsmitglieds entsprechenden Rechtszustand unverzüglich herzustellen, widrigenfalls die zu erfüllende Aufgabe vom zuständigen Regierungsmitglied wahrzunehmen ist.
@@ -958,12 +958,12 @@ und eine insgesamt vierjährige Ausbildungsdauer (allenfalls durch Absolvierung 
 (17) Bei der Studienberechtigungsprüfung gebührt den Prüferinnen und Prüfern und den sonstigen Mitgliedern der Prüfungskommission eine Abgeltung nach Maßgabe der gemäß dem Prüfungstaxengesetz, BGBl. Nr. 314/1976, für „sonstige Externistenprüfungen“ im höheren Schulwesen vorgesehenen Abgeltung.
 
 ## § 52d
-<!-- {"label":"§ 52d","id":"NOR40196635","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 52d","id":"NOR40202609","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Besondere Universitätsreife**
 § 52d. (1) Zusätzlich zur allgemeinen Universitätsreife sind die Zusatzprüfungen zur Reifeprüfung gemäß den §§ 41 und 69 SchOG sowie § 13 Abs. 2 des Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966, nachzuweisen oder als Ergänzungsprüfung abzulegen (besondere Universitätsreife).
 (2) Studienwerberinnen und Studienwerber mit einer anderen Staatsangehörigkeit als der eines EU- oder EWR-Staates und Studienwerberinnen und Studienwerber, denen Österreich nicht auf Grund eines völkerrechtlichen Vertrages dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsangehörigen, haben die Erfüllung der studienspezifischen Zulassungsvoraussetzungen einschließlich des Rechts zur unmittelbaren Zulassung zum Studium nachzuweisen, die im Ausstellungsstaat der Urkunde, mit der die allgemeine Universitätsreife nachgewiesen wird, bestehen. Der Nachweis eines Studienplatzes ist nicht zu fordern. Ist das in Österreich angestrebte Studium im Ausstellungsstaat der Urkunde nicht eingerichtet, sind die studienspezifischen Zulassungsvoraussetzungen in Bezug auf ein im Ausstellungsstaat der Urkunde eingerichtetes, mit dem in Österreich angestrebten Studium fachlich am nächsten verwandtes Studium zu erfüllen.
-(3) Die Bundesministerin oder der Bundesminister für Bildung und die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft haben durch gemeinsame Verordnung Personengruppen festzulegen, deren Reifezeugnis auf Grund deren besonderer persönlicher Nahebeziehungen zu Österreich oder deren Tätigkeit im Auftrag der Republik Österreich für die Ermittlung des Vorliegens der besonderen Universitätsreife als in Österreich ausgestellt gilt (Personengruppenverordnung). Diese Personen haben keinen Nachweis gemäß Abs. 2 vorzulegen.
+(3) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat durch Verordnung Personengruppen festzulegen, deren Reifezeugnis auf Grund deren besonderer persönlicher Nahebeziehungen zu Österreich oder deren Tätigkeit im Auftrag der Republik Österreich für die Ermittlung des Vorliegens der besonderen Universitätsreife als in Österreich ausgestellt gilt (Personengruppenverordnung). Diese Personen haben keinen Nachweis gemäß Abs. 2 vorzulegen.
 
 ## § 52e
 <!-- {"label":"§ 52e","id":"NOR40196636","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
@@ -1002,10 +1002,10 @@ und eine insgesamt vierjährige Ausbildungsdauer (allenfalls durch Absolvierung 
 (2) Aufnahmeverfahren für Studien sind unbeschränkt wiederholbar.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40196591","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 53","id":"NOR40202610","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Matrikelnummer, Studierendenevidenz**
-§ 53. (1) Einer Studienwerberin oder einem Studienwerber, die oder der noch an keiner inländischen Pädagogischen Hochschule oder Universität zugelassen war, hat die Pädagogische Hochschule anlässlich der erstmaligen Zulassung zum Studium eine Matrikelnummer zuzuordnen. Diese ist für alle weiteren Studienzulassungen der oder des betreffenden Studierenden beizubehalten. Die näheren Bestimmungen über Bildung und Vergabe von Matrikelnummern sind durch eine gemeinsame Verordnung der Bundesministerin oder des Bundesministers für Bildung und der Bundesministerin oder des Bundesministers für Wissenschaft, Forschung und Wirtschaft zu treffen.
+§ 53. (1) Einer Studienwerberin oder einem Studienwerber, die oder der noch an keiner inländischen Pädagogischen Hochschule, Universität, Einrichtung zur Durchführung von Fachhochschul-Studiengängen oder Privatuniversität zugelassen war, hat die Pädagogische Hochschule anlässlich der erstmaligen Zulassung zum Studium eine Matrikelnummer zuzuordnen. Diese ist für alle weiteren Studienzulassungen der oder des betreffenden Studierenden beizubehalten. Die näheren Bestimmungen über Bildung und Vergabe von Matrikelnummern sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu treffen.
 (2) Der Rektor oder die Rektorin hat hinsichtlich der zum Studium an der Pädagogischen Hochschule zugelassenen Studierenden eine Evidenz zu führen, die neben der Matrikelnummer als bildungseinrichtungsspezifisches Personenkennzeichen die gemäß dem Bildungsdokumentationsgesetz, BGBl. I Nr. 12/2002, zu erfassenden Daten zu enthalten hat.
 (3) Folgende Prüfungsdaten gemäß § 3 Abs. 3 Z 9 des Bildungsdokumentationsgesetzes müssen mindestens 80 Jahre in geeigneter Form aufbewahrt werden:
 - 1. die Bezeichnung von Prüfungen oder das Thema der wissenschaftlichen oder künstlerischen Arbeiten,
@@ -1163,7 +1163,7 @@ bescheidmäßig zu beurlauben. Weitere Gründe können in der Satzung festgelegt
 (2) Wenn Abs. 1 nicht zur Anwendung kommt, darf die akademische Bezeichnung „Akademische bzw. Akademischer …“ mit einem die Inhalte des jeweiligen Hochschullehrganges charakterisierenden Zusatz festgelegt werden, die bei Abschluss jener Hochschullehrgänge zu verleihen ist, die mindestens 60 ECTS-Anrechnungspunkte umfassen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40196604","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 65","id":"NOR40202611","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Verleihung des akademischen Grades oder der akademischen Bezeichnung**
 § 65. (1) Das für die studienrechtlichen Angelegenheiten zuständige Organ hat den Absolventinnen und Absolventen der ordentlichen Studien mit Ausnahme der Erweiterungsstudien nach der positiven Beurteilung aller im jeweiligen Curriculum vorgeschriebenen Prüfungen und in den Masterstudien nach der Ablieferung der positiv beurteilten Masterarbeit, den festgelegten akademischen Grad durch einen schriftlichen Bescheid unverzüglich, jedoch spätestens einen Monat nach der Erfüllung aller Voraussetzungen von Amts wegen zu verleihen. Davon unberührt bleibt die Bestimmung des § 65a.
@@ -1176,7 +1176,7 @@ bescheidmäßig zu beurlauben. Weitere Gründe können in der Satzung festgelegt
 (4) Werden die Voraussetzungen für einen akademischen Grad mit demselben Wortlaut mehr als einmal erbracht, so ist derselbe akademische Grad auch mehrfach zu verleihen.
 (5) Wird ein ordentliches Studium aufgrund eines gemeinsamen Studienprogramms abgeschlossen, bei dessen Durchführung bei einem Studienumfang von bis zu 120 ECTS-Anrechnungspunkten jeweils mindestens 30 ECTS-Anrechnungspunkte, bei einem Studienumfang von mindestens 120 ECTS-Anrechnungspunkten jeweils mindestens 60 ECTS-Anrechnungspunkte unter der Verantwortung einer Partnerinstitution erbracht wurden, ist es zulässig, zusätzlich zur Verleihung des akademischen Grades eine gemeinsame Urkunde mit dieser Partnereinrichtung oder diesen Partnereinrichtungen auszustellen.
 (6) Bei gemeinsam eingerichteten Studien gemäß § 35 Z 31 und § 39b hat das an der zulassenden Bildungseinrichtung für die studienrechtlichen Angelegenheiten zuständige Organ den akademischen Grad zu verleihen, wobei die weiteren an der Durchführung des Studiums beteiligten Bildungseinrichtungen auszuweisen sind.
-(7) Zur Unterstützung der internationalen Mobilität der Studierenden sowie der Absolventinnen und Absolventen ist dem Verleihungsbescheid ein Anhang (Diploma Supplement) gemäß Art. IX.3 des Übereinkommens über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region, BGBl. III Nr. 71/1999, anzuschließen. Die Bundesministerin oder der Bundesminister für Bildung und die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft haben durch eine gemeinsame Verordnung festzulegen, in welcher Form das Diploma Supplement auszustellen ist.
+(7) Zur Unterstützung der internationalen Mobilität der Studierenden sowie der Absolventinnen und Absolventen ist dem Verleihungsbescheid ein Anhang (Diploma Supplement) gemäß Art. IX.3 des Übereinkommens über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region, BGBl. III Nr. 71/1999, anzuschließen. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat durch Verordnung festzulegen, in welcher Form das Diploma Supplement auszustellen ist.
 
 ## § 65a
 <!-- {"label":"§ 65a","id":"NOR40196605","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
@@ -1213,13 +1213,13 @@ nach den vor dem Inkrafttreten dieses Bundesgesetzes geltenden Studienrechtsvors
 (6) Die Taxe für die Nostrifizierung eines ausländischen Studienabschlusses beträgt 150 Euro. Die Taxe ist im Voraus zu entrichten. Sie verfällt, wenn der Antrag auf Nostrifizierung abgewiesen oder zurückgezogen wird.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40196609","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 69","id":"NOR40202612","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **6. Abschnitt**
 **Studienbeiträge**
 **Studienbeitrag**
 § 69. (1) Ordentliche Studierende mit der Staatsangehörigkeit eines EU- oder EWR-Staates und ordentliche Studierende, denen Österreich auf Grund eines völkerrechtlichen Vertrages dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsangehörigen, und ordentliche Studierende, die unter die Personengruppen gemäß der Personengruppenverordnung fallen, sowie ordentliche Studierende aus Drittstaaten, die über eine andere Aufenthaltsberechtigung als jene für Studierende gemäß § 64 Niederlassungs- und Aufenthaltsgesetz – NAG, BGBl. I Nr. 100/2005 verfügen, haben, wenn sie die vorgesehene Studienzeit
-- 1. eines Bachelor- oder Masterstudiums im Sinne des § 38 Abs. 1 und 2, wobei 30 ECTS-Anrechnungspunkte einem Semester entsprechen, oder
+- 1. eines Bachelor- oder Masterstudiums im Sinne des § 38 Abs. 1 und 1a, wobei 30 ECTS-Anrechnungspunkte einem Semester entsprechen, oder
 - 2. eines Erweiterungsstudiums gemäß § 38b, wobei 30 ECTS-Anrechnungspunkte einem Semester entsprechen und gegebenenfalls auf ganze Semester aufzurunden ist, oder
 - 3. eines Erweiterungsstudiums gemäß § 38c, wobei die vorgesehene Studienzeit für das Erweiterungsstudium zur Erweiterung des Bachelorstudiums acht Semester und für das Erweiterungsstudium zur Erweiterung des Masterstudiums vier Semester beträgt, oder
 - 4. eines Erweiterungsstudiums gemäß § 38d Abs. 1, wobei die vorgesehene Studienzeit acht Semester beträgt,
@@ -1228,7 +1228,7 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 (3) Außerordentliche Studierende, die ausschließlich zum Besuch einzelner Lehrveranstaltungen aus wissenschaftlichen Fächern zugelassen sind, haben unabhängig von ihrer Staatsangehörigkeit einen Studienbeitrag von 363,36 Euro für jedes Semester zu entrichten.
 (4) Studierende, die zu mehreren Studien, auch an mehreren Pädagogischen Hochschulen und Universitäten, zugelassen sind, haben den Studienbeitrag nur einmal zu entrichten. Dies gilt auch für Studierende, die zu einem gemeinsam mit einer Universität eingerichteten Studium zugelassen sind, wobei die Einhebung des Studienbeitrages durch die zulassende Bildungseinrichtung erfolgt.
 (5) Der Studienbeitrag ist für jedes Semester im Voraus zu entrichten. Die Studienbeiträge verbleiben der jeweiligen Pädagogischen Hochschule als Drittmittel gemäß § 77. Der Studienbeitrag von Studierenden, die ein von mehreren Pädagogischen Hochschulen und bzw. oder Universitäten gemeinsam eingerichtetes Studium betreiben oder die zu mehreren Studien verschiedener Pädagogischen Hochschulen und bzw. oder Universitäten zugelassen sind, ist unter den beteiligten Pädagogischen Hochschulen und Universitäten gemäß einer abzuschließenden Vereinbarung aufzuteilen.
-(6) Nähere Bestimmungen zur Einhebung des Studienbeitrages sind durch eine gemeinsame Verordnung der Bundesministerin oder des Bundesministers für Bildung und der Bundesministerin oder des Bundesministers für Wissenschaft, Forschung und Wirtschaft festzulegen (Studienbeitragsverordnung).
+(6) Nähere Bestimmungen zur Einhebung des Studienbeitrages sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung festzulegen (Studienbeitragsverordnung).
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40196610","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
@@ -1237,7 +1237,7 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 § 70. Die Teilnahme an Hochschullehrgängen gemäß § 39 Abs. 1 bis 3, die im öffentlich-rechtlichen Bildungsauftrag der Pädagogischen Hochschule durchgeführt werden, ist für die Teilnehmerinnen und Teilnehmer frei von Lehrgangsbeiträgen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40196611","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 71","id":"NOR40202613","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Erlass und Erstattung des Studienbeitrages**
 § 71. (1) Der Studienbeitrag ist insbesondere zu erlassen
@@ -1253,7 +1253,7 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 (3) Studierende, denen gemäß Abs. 1 Z 1 und 2 der Studienbeitrag erlassen wurde und die in diesem Semester keine Studien oder Praxiszeiten im Sinne dieser Bestimmungen im Ausland absolviert haben, haben den Studienbeitrag nachträglich zu entrichten. Dies hat das Rektorat bescheidmäßig zu verfügen.
 (4) Sofern Studierende den Erlass des Studienbeitrages durch unvollständige oder unwahre Angaben maßgebender Tatsachen schuldhaft veranlasst oder erschlichen haben, haben sie unbeschadet strafrechtlicher Verantwortlichkeit den doppelten Studienbeitrag zu entrichten. Dies hat das Rektorat bescheidmäßig zu verfügen.
 (5) Studierende, die beurlaubt sind, haben keinen Studienbeitrag zu entrichten.
-(6) Die Bundesministerin oder der Bundesminister für Bildung und die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft sind berechtigt, entsprechend den Schwerpunktsetzungen Österreichs bei den Maßnahmen zur Unterstützung und Förderung der wirtschaftlichen und sozialen Entwicklung durch eine gemeinsame Verordnung Staaten festzulegen, deren Angehörige von der Entrichtung des Studienbeitrages befreit werden können. Die Befreiung erfolgt im Rahmen der Privatwirtschaftsverwaltung auf Grund von Anträgen der Studierenden. Über die Befreiung hat das Rektorat binnen vier Wochen ab Antragstellung zu entscheiden. Auf die Befreiung besteht kein Rechtsanspruch.
+(6) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung ist berechtigt, entsprechend den Schwerpunktsetzungen Österreichs bei den Maßnahmen zur Unterstützung und Förderung der wirtschaftlichen und sozialen Entwicklung durch Verordnung Staaten festzulegen, deren Angehörige von der Entrichtung des Studienbeitrages befreit werden können. Die Befreiung erfolgt im Rahmen der Privatwirtschaftsverwaltung auf Grund von Anträgen der Studierenden. Über die Befreiung hat das Rektorat binnen vier Wochen ab Antragstellung zu entscheiden. Auf die Befreiung besteht kein Rechtsanspruch.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40196612","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
@@ -1280,18 +1280,18 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 § 74. Hochschulangehörige haben das Recht, eigene wissenschaftliche oder künstlerische Arbeiten selbstständig zu veröffentlichen. Bei der Veröffentlichung der Ergebnisse der Forschung sind Hochschulangehörige, die einen eigenen wissenschaftlichen Beitrag zu dieser Arbeit geleistet haben, dem geleisteten Beitrag entsprechend zu nennen.
 
 ## § 74a
-<!-- {"label":"§ 74a","id":"NOR40196615","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 74a","id":"NOR40202614","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **4a. Hauptstück**
 **Externe Qualitätssicherung der Lehramtsstudien**
 **Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung**
-§ 74a. (1) Die Bundesministerin oder der Bundesminister für Bildung hat gemeinsam mit der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft einen Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung zur qualitäts- und bedarfsorientierten, wissenschaftlichen Begleitung der Entwicklung der Lehramtsstudien einzurichten. Dieser hat folgende Aufgaben:
+§ 74a. (1) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat einen Qualitätssicherungsrat für Pädagoginnen- und Pädagogenbildung zur qualitäts- und bedarfsorientierten, wissenschaftlichen Begleitung der Entwicklung der Lehramtsstudien einzurichten. Dieser hat folgende Aufgaben:
 - 1. Beobachtung und Analyse der Entwicklung der Pädagoginnen- und Pädagogenbildung in Österreich unter Bedachtnahme auf europäische und internationale Entwicklungen sowie Erarbeitung von Vorschlägen zu deren Weiterentwicklung,
 - 2. Beratung der Bundesministerinnen und der Bundesminister sowie der hochschulischen Bildungseinrichtungen in Angelegenheiten der Qualitätssicherung und Bedarfsfragen,
 - 3. studienangebotsspezifische Prüfung der wissenschaftlichen und professionsorientierten Voraussetzungen für die Leistungserbringung von Pädagogischen Hochschulen allenfalls unter Hinzuziehung einer dafür international anerkannten unabhängigen Hochschul-Qualitätssicherungseinrichtung (zB Agentur für Qualitätssicherung und Akkreditierung Austria, oder eine im European Quality Assurance Register eingetragene Qualitätssicherungseinrichtung),
 - 4. Stellungnahme im Rahmen der Curricula-Begutachtungsverfahren zu den Curricula der Lehramtsstudien gemäß Anlage hinsichtlich der Umsetzung der berufsrechtlichen Vorgaben (insbesondere der für den Beruf der Pädagoginnen und Pädagogen notwendigen Kompetenzen, des Qualifikationsprofils, die entsprechende Berücksichtigung von im Schulorganisationsgesetz 1962 in der jeweils geltenden Fassung genannten Aufgaben der Schularten und der Anstellungserfordernisse) an die anbietende Bildungsinstitution, sowie
 - 5. jährliche Veröffentlichung eines Berichts über den aktuellen Stand der Pädagoginnen- und Pädagogenbildung in Österreich und Vorlage an den Nationalrat.
-(2) Der Qualitätssicherungsrat besteht aus sechs auf fünf Jahre bestellten Mitgliedern, die als Expertinnen und Experten aus dem Bereich des nationalen und internationalen Hochschulwesens über die für die Aufgaben des Qualitätssicherungsrates wesentlichen Kenntnisse, insbesondere auch des österreichischen Schulsystems, verfügen. Eine Wiederbestellung ist möglich. Der Rat soll je zur Hälfte aus Frauen und Männern bestehen. Mindestens zwei Mitglieder müssen über eine einschlägige internationale Berufserfahrung verfügen. Drei Mitglieder sind von der Bundesministerin oder vom Bundesminister für Bildung, drei von der Bundesministerin oder vom Bundesminister für Wissenschaft, Forschung und Wirtschaft zu bestellen.
+(2) Der Qualitätssicherungsrat besteht aus sechs auf fünf Jahre bestellten Mitgliedern, die als Expertinnen und Experten aus dem Bereich des nationalen und internationalen Hochschulwesens über die für die Aufgaben des Qualitätssicherungsrates wesentlichen Kenntnisse, insbesondere auch des österreichischen Schulsystems, verfügen. Eine Wiederbestellung ist möglich. Der Rat soll je zur Hälfte aus Frauen und Männern bestehen. Mindestens zwei Mitglieder müssen über eine einschlägige internationale Berufserfahrung verfügen. Die Mitglieder sind von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zu bestellen.
 - (3) Die Mitgliedschaft im Qualitätssicherungsrat endet
 - 1. durch Ablauf der Funktionsperiode;
 - 2. durch Verzicht;
@@ -1299,9 +1299,9 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 - 4. durch Tod.
 (4) Die Bundesministerin oder der Bundesminister kann ein von ihr oder ihm bestelltes Mitglied des Qualitätssicherungsrates wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung oder wegen mangelnder gesundheitlicher Eignung mit Bescheid von seiner Funktion abberufen.
 (5) Dem Qualitätssicherungsrat dürfen Mitglieder der Bundesregierung oder einer Landesregierung, Staatssekretärinnen und Staatssekretäre, Mitglieder des Nationalrats, des Bundesrats, der Landtage und leitende Funktionärinnen und Funktionäre einer politischen Partei auf Bundes- oder Landesebene sowie Personen nicht angehören, die eine derartige Funktion in den letzten zwei Jahren ausgeübt haben. Ebenso ausgeschlossen sind Funktionärinnen und Funktionäre der hochschulischen Bildungseinrichtungen (Mitglieder der Universitäts- und Hochschulräte, Mitglieder der Rektorate sowie die Vorsitzenden der Senate oder Hochschulkollegien) sowie Mitarbeiterinnen und Mitarbeiter der für hochschulische Bildungseinrichtungen zuständigen Bundesministerien im aktiven Dienststand.
-(6) Die oder der Vorsitzende des Qualitätssicherungsrates sowie deren oder dessen Stellvertreterin oder Stellvertreter werden von den Mitgliedern mit einfacher Mehrheit aus dem Kreis der Mitglieder gewählt. Sollte es zu keiner Einigung kommen, werden diese Positionen von der Bundesministerin oder dem Bundesminister für Bildung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft bestellt.
+(6) Die oder der Vorsitzende des Qualitätssicherungsrates sowie deren oder dessen Stellvertreterin oder Stellvertreter werden von den Mitgliedern mit einfacher Mehrheit aus dem Kreis der Mitglieder gewählt. Sollte es zu keiner Einigung kommen, werden diese Positionen von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung bestellt.
 (7) Die in Abs. 1 genannten Aufgaben sind von den Mitgliedern des Qualitätssicherungsrats laufend wahrzunehmen, wobei Arbeitsteilung sowie die Beauftragung externer Begutachtungen im Sinn des Abs. 1 Z 3 möglich ist. Fällt der in Abs. 1 Z 4 genannte Aufgabenbereich in den Vollzugsbereich eines anderen Bundesministeriums, kann seitens dieses Bundesministeriums eine Expertin oder ein Experte mit beratender Funktion bestellt werden. Der Qualitätssicherungsrat hat mindestens viermal jährlich zu Beschlussfassungen zusammenzutreten. Die Inhalte jeder Sitzung sind in einem Protokoll zusammenzufassen. Die Beschlüsse, Stellungnahmen und Empfehlungen des Qualitätssicherungsrates sind zu veröffentlichen. Die Sitzungen sind nicht öffentlich und die darin besprochenen Themen vertraulich zu behandeln.
-(8) Der Qualitätssicherungsrat trifft seine Entscheidungen im Abstimmungsweg. Eine Entscheidung des Qualitätssicherungsrates kommt nur zustande, wenn mindestens vier Mitglieder für einen Antrag gestimmt haben. Die Entscheidungen des Qualitätssicherungsrates sind der Bundesministerin oder dem Bundesminister für Bildung und der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft zu übermitteln und zu veröffentlichen. Die näheren Bestimmungen zur Geschäftsführung legt der Qualitätssicherungsrat in seiner Geschäftsordnung fest und erstellt eine Mehrjahresplanung, die der Genehmigung der Bundesministerin oder des Bundesministers für Bildung und der Bundesministerin oder des Bundesministers für Wissenschaft, Forschung und Wirtschaft bedürfen. Die Geschäftsordnung ist zu veröffentlichen. Der Qualitätssicherungsrat wird in seiner Geschäftsführung durch eine Geschäftsstelle unterstützt. Der Personal- und Sachaufwand wird vom Bundesministerium für Wissenschaft, Forschung und Wirtschaft sowie vom Bundesministerium für Bildung je zur Hälfte getragen.
+(8) Der Qualitätssicherungsrat trifft seine Entscheidungen im Abstimmungsweg. Eine Entscheidung des Qualitätssicherungsrates kommt nur zustande, wenn mindestens vier Mitglieder für einen Antrag gestimmt haben. Die Entscheidungen des Qualitätssicherungsrates sind der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zu übermitteln und zu veröffentlichen. Die näheren Bestimmungen zur Geschäftsführung legt der Qualitätssicherungsrat in seiner Geschäftsordnung fest und erstellt eine Mehrjahresplanung, die der Genehmigung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung bedarf. Die Geschäftsordnung ist zu veröffentlichen. Der Qualitätssicherungsrat wird in seiner Geschäftsführung durch eine Geschäftsstelle unterstützt. Der Personal- und Sachaufwand wird vom Bundesministerium für Bildung, Wissenschaft und Forschung getragen.
 (9) Die Mitglieder des Qualitätssicherungsrates sind in Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 (10) Der Qualitätssicherungsrat unterliegt der Aufsicht der Bundesministerin oder des Bundesministers. Die Bundesministerin oder der Bundesminister ist berechtigt von ihr oder ihm angeforderte Unterlagen einzusehen.
 
@@ -1337,17 +1337,16 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 § 78. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40196618","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 79","id":"NOR40202615","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Vollziehung**
 § 79. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
-- 1. hinsichtlich der Hochschule für Agrar- und Umweltpädagogik Wien gemäß § 1 Abs. 1 Z 9 der Bundesminister bzw. die Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in den Angelegenheiten der Errichtung, Erhaltung und Auflassung einschließlich der Bestellung von Funktionären und der mit der Finanzgebarung an der Hochschule für Agrar- und Umweltpädagogik Wien im Zusammenhang stehenden Bestimmungen,
-- 1a. hinsichtlich der § 53 Abs. 1 letzter Satz, § 65 Abs. 7 letzter Satz, § 69 Abs. 6, § 71 Abs. 6 erster Satz und § 74a die Bundesministerin oder der Bundesminister für Bildung und die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft;
-- 1b. hinsichtlich des § 24 Abs. 3 zweiter Satz die gemäß Z 1 oder 2 zuständige Bundesministerin oder der gemäß Z 1 oder 2 zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft;
-- 2. im Übrigen die Bundesministerin bzw. der Bundesminister für Bildung.
+- 1. hinsichtlich der Hochschule für Agrar- und Umweltpädagogik Wien gemäß § 1 Abs. 1 Z 9 der Bundesminister oder die Bundesministerin für Nachhaltigkeit und Tourismus in den Angelegenheiten der Errichtung, Erhaltung und Auflassung einschließlich der Bestellung von Funktionären und der mit der Finanzgebarung an der Hochschule für Agrar- und Umweltpädagogik Wien im Zusammenhang stehenden Bestimmungen;
+- 2. hinsichtlich des § 24 Abs. 3 zweiter Satz die Bundesministerin oder der Bundesminister für Nachhaltigkeit und Tourismus im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung;
+- 3. im Übrigen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40196871","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 80","id":"NOR40202616","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **In-Kraft-Treten**
 § 80. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
@@ -1386,6 +1385,9 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 - 4. § 71 Abs. 1 Z 3 tritt mit Ablauf des 30. Juni 2018 außer Kraft.
 Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 129/2017 können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Diese Verordnungen sind frühestens gleichzeitig mit dem Inkrafttreten dieses Bundesgesetzes in Kraft zu setzen. Änderungen von Curricula, Satzungen und anderen Verordnungen, die aufgrund des Bundesgesetzes BGBl. I Nr. 129/2017 erforderlich sind, sind bis spätestens 30. Juni 2019 zu erlassen und im Mitteilungsblatt der jeweiligen Pädagogischen Hochschule kundzumachen.
 (13) § 6 Abs. 2 und § 12 Abs. 1 Z 2 treten mit 1. Jänner 2019 in Kraft.
+(14) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten wie folgt in Kraft:
+- 1. § 12 Abs. 1 Z 1 und Abs. 2 Z 1 und 2, § 17 Abs. 3, § 24 Abs. 3, § 52d Abs. 3, § 53 Abs. 1, § 65 Abs. 7, § 69 Abs. 1 und 6, § 71 Abs. 6, § 74a Abs. 1, 2, 6 und 8, § 79 sowie die Anlage zu § 74a Abs. 1 Z 4 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 1 Abs. 3, § 21 Abs. 5 sowie § 33 Abs. 3 treten mit 25. Mai 2018 in Kraft.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40075852","since":"2007-10-01"} -->
@@ -1480,7 +1482,7 @@ Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 129/2017 können bereits a
 (3) Durch Ernennung oder Betrauung übertragene Leitungsfunktionen an mit Öffentlichkeitsrecht ausgestatteten Religionspädagogischen Akademien und Religionspädagogischen Instituten im Sinne des § 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962, sowie an privaten Pädagogischen Instituten im Sinne des § 14 Abs. 1 des Privatschulgesetzes enden mit Ablauf des 30. September 2007.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40196621","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40202617","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Anlage**
 **zu § 74a Abs. 1 Z4**
@@ -1497,10 +1499,10 @@ Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 129/2017 können bereits a
 | 3.1. Zulassungsvoraussetzungen: a) Absolvierung eines fachlich in Frage kommenden Studiums an einer anerkannten postsekundären Bildungseinrichtung im Ausmaß von mindestens 180 ECTS-Anrechnungspunkten und b) Nachweis einer facheinschlägigen Berufspraxis im Umfang von mindestens 3.000 Stunden. |
 | 3.2. Masterstudium im Umfang von 120 ECTS-Anrechnungspunkten, davon: a) Bezug zur pädagogischen Tätigkeit und zur Wissenschaft; b) mindestens 45 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen; c) mindestens 23 ECTS-Anrechnungspunkte für Fachdidaktik d) pädagogisch-praktische Studien im Ausmaß von 30 ECTS-Anrechnungspunkten sind zu integrieren, wobei Praktika im Rahmen der pädagogisch-praktischen Studien zumindest im Umfang von 10 ECTS-Anrechnungspunkten vorgesehen werden müssen. |
 | 4. Für Bachelor- und Masterstudien für das Lehramt Sekundarstufe (Berufsbildung): |
-| 4.1. Zulassungsvoraussetzungen: a) eine facheinschlägige Berufsabschlussprüfung oder gleichzuhaltende Eignung (zB Meisterprüfung, Konzessionsprüfung, Abschluss einer facheinschlägigen BHS); b) eine mindestens dreijährige facheinschlägige Berufspraxis; Ausnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung zu regeln. |
+| 4.1. Zulassungsvoraussetzungen: a) eine facheinschlägige Berufsabschlussprüfung oder gleichzuhaltende Eignung (zB Meisterprüfung, Konzessionsprüfung, Abschluss einer facheinschlägigen BHS); b) eine mindestens dreijährige facheinschlägige Berufspraxis; Ausnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu regeln. |
 | 4.2. Bachelorstudium im Umfang von 240 ECTS-Anrechnungspunkten, davon: a) 60 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen; davon können maximal 30 ECTS-Anrechnungspunkten für eine Berufspraxis mit pädagogischen Anteilen angerechnet werden; b) 120 ECTS-Anrechnungspunkte für berufsfachliche Grundlagen; davon können maximal 120 ECTS-Anrechnungspunkte für eine mindestens dreijährige facheinschlägige Berufspraxis angerechnet werden; falls keine mindestens dreijährige facheinschlägige Berufspraxis vorliegt, können maximal 60 ECTS-Anrechnungspunkte angerechnet werden; c) 60 ECTS-Anrechnungspunkte für Fachdidaktik; davon können maximal 30 ECTS-Anrechnungspunkte für eine Berufspraxis mit pädagogischen Anteilen angerechnet werden; d) pädagogisch-praktische Studien sind zu integrieren. |
 | 4.3. Masterstudium im Umfang von mindestens 60 ECTS-Anrechnungspunkten: a) Bezug zur pädagogischen Tätigkeit und zur Wissenschaft; b) pädagogische Spezialisierungen (zB Inklusive Pädagogik, Sonder- und Heilpädagogik, Sozialpädagogik; Berufsorientierung, Mehrsprachigkeit, Medienpädagogik). |
 | 5. Für facheinschlägige Studien ergänzende Studien zur Erlangung eines Lehramtes im Bereich der Sekundarstufe (Berufsbildung): |
-| 5.1. Zulassungsvoraussetzungen: a) Absolvierung eines facheinschlägigen Studiums an einer anerkannten postsekundären Bildungseinrichtung im Ausmaß von mindestens 240-300 ECTS-Anrechnungspunkten; b) eine mindestens dreijährige facheinschlägige Berufspraxis; Ausnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung zu regeln. |
+| 5.1. Zulassungsvoraussetzungen: a) Absolvierung eines facheinschlägigen Studiums an einer anerkannten postsekundären Bildungseinrichtung im Ausmaß von mindestens 240-300 ECTS-Anrechnungspunkten; b) eine mindestens dreijährige facheinschlägige Berufspraxis; Ausnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu regeln. |
 | 5.2. Bachelorstudium im Umfang von 240 ECTS-Anrechnungspunkten, davon: a) 180 ECTS-Anrechnungspunkte, die aus dem facheinschlägigen Studium angerechnet werden; b) 60 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen und Fachdidaktik; c) pädagogisch-praktische Studien sind zu integrieren. |
 | 5.3. Masterstudium im Umfang von mindestens 60 ECTS-Anrechnungspunkten: a) Bezug zur pädagogischen Tätigkeit und zur Wissenschaft; b) pädagogische Spezialisierungen (zB Inklusive Pädagogik, Sonder- und Heilpädagogik, Sozialpädagogik; Berufsorientierung, Mehrsprachigkeit, Medienpädagogik). |
