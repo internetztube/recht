@@ -359,7 +359,7 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 § 15l. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung von Versorgungsleistungen und Beträgen für das Jahr 2018 mit dem Faktor 1,022 vorzunehmen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40193095","since":"2017-06-20","amended_by":"BGBl. I Nr. 69/2017"} -->
+<!-- {"label":"§ 16","id":"NOR40202466","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten**
 § 16. Dieses Bundesgesetz tritt am 1. September 1972 in Kraft.
@@ -383,6 +383,7 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (17) Die §§ 2 Z 2a, 4 Abs. 5 zweiter Satz und 4a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015 treten mit 1. Juli 2015 in Kraft. § 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015 ist hinsichtlich der von Psychotherapeuten durchgeführten Krisenintervention auf Handlungen im Sinne des § 1 Abs. 1 anzuwenden, die ab dem Inkrafttreten dieses Bundesgesetzes begangen wurden.
 (18) § 14c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2017 tritt mit 1. Jänner 2017 in Kraft.
 (19) § 15k in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2017 tritt mit 1. Juli 2017 in Kraft.
+(20) § 9 Abs. 5 und § 9c Abs. 2 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40149762","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->

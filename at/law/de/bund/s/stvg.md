@@ -1829,7 +1829,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (5) Die Untersuchung und Bestrafung der Verwaltungsübertretung steht der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, aber der Landespolizeidirektion zu.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40180957","since":"2016-05-21","amended_by":"BGBl. I Nr. 26/2016"} -->
+<!-- {"label":"§ 181","id":"NOR40203114","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Siebenter Teil**
 **Schlußbestimmungen**
@@ -1860,7 +1860,8 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (25) Die §§ 9 Abs. 4, 10 Abs. 2, 24 Abs. 3a, § 41 Abs. 4, 54 Abs. 2, 102b, 106a, 121 Abs. 5, 133a Abs. 1 und Abs. 3 bis 6, 147 Abs. 1,156c Abs. 1a, 156d Abs. 1 und Abs. 3 und 158 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2013, treten mit 1. Jänner 2013 in Kraft. § 156c Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2013, gilt jedoch für Verurteilte nicht, die am 1. Jänner 2013 bereits im elektronisch überwachten Hausarrest angehalten werden.
 (26) Die §§ 10 Abs. 1a, 12 Abs. 2, 13 Abs. 2, 16 Abs. 3, 16a, 17, 18 samt Überschrift, 18a samt Überschrift, 18b, 107 Abs. 4, 116 Abs. 1, 120 Abs. 2 und 3, 121, 121a bis 121c samt Überschriften, 181a Abs. 1 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2013 treten mit 1. Jänner 2014 in Kraft. § 181a Abs. 9 in der Fassung dieses Bundesgesetzes tritt mit 1. November 2013 in Kraft. Mit Ablauf des 31. Dezember 2013 treten die §§ 11a bis 11h außer Kraft. Administrative Vorbereitungsmaßnahmen zur Einrichtung der Laienbeteiligung bei den Gerichten können bereits mit Kundmachung dieses Bundesgesetzes getroffen werden.
 (27) Die §§ 10 Abs. 1, 13, 14 Abs. 1, 14 Abs. 3, 14a Abs. 1, 14a Abs. 2, 15b Abs. 1, 15c Abs. 1, 16a Abs. 1, 24 Abs. 3, 25 Abs. 1, 52 Abs. 3, 64 Abs. 2, 78 Abs. 2, 80 Abs. 2, 84 Abs. 1 und 3, 101 Abs. 2 und 3, 106 Abs. 3, 116 Abs. 1, 121 Abs. 5, 134 Abs. 1 und 6, 135 Abs. 2 und 161 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2015 treten mit 1. Juli 2015 in Kraft. § 12 tritt mit Ablauf des 30. Juni 2015 außer Kraft.
-(27) §§ 106 Abs. 4 und 149 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2016 treten mit 1. Juni 2016 in Kraft.
+(28) §§ 106 Abs. 4 und 149 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2016 treten mit 1. Juni 2016 in Kraft.
+(29) Die §§ 9 Abs. 5, 10 Abs. 1, 13, 14 Abs. 1 und 3, 14a Abs. 1, Abs. 2 Z 2 und Abs. 3, 15a, 15b samt Überschrift, 15c Abs. 1 und 5, 16a Abs. 1 Z 2 und 3, 18a Abs. 3, 24 Abs. 3, 52 Abs. 2, 69 Abs. 1, 78 Abs. 1 und 2, 80 Abs. 2, 84 Abs. 1 und 3, 97, 99 Abs. 5a, 101 Abs. 2 und 3, 106 Abs. 3, 116 Abs. 1, 121 Abs. 5, 121b Abs. 4, 134 Abs. 1 und 6, 135 Abs. 2, 156b Abs. 2 und 3, 161, 179a Abs. 1 und 3 sowie 182 samt Überschrift in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 181a
 <!-- {"label":"§ 181a","id":"NOR40156043","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
@@ -1964,3 +1965,12 @@ Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen 
 (14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (15) Verordnungen nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit diesem Bundesgesetz in Kraft treten.
 (16) (Anm.: Außerkrafttretensbestimmung zur Exekutionsordnung)
+
+## Art. 115
+<!-- {"label":"Art. 115","id":"NOR40203079","since":"2018-05-18"} -->
+
+**Artikel 115**
+**Durchführungs- und Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 32/2018 zu den §§ 15a bis 15c, BGBl. Nr. 144/1969)**
+(1) Art. 103, 104, 105, 106, 107, 108, 109, 112 und 114 dieses Bundesgesetzes dienen der Durchführung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1.
+(Anm.: Abs. 2 betrifft andere Rechtsvorschriften)
