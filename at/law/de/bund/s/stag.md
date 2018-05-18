@@ -329,34 +329,6 @@ language_status: "official"
 **Verweisungen auf andere Bundesgesetze**
 § 41. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
-## § 42
-<!-- {"label":"§ 42","id":"NOR40202159","since":"2018-05-16","amended_by":"BGBl. I Nr. 27/2018"} -->
-
-**Inkrafttreten**
-§ 42. (1) Dieses Bundesgesetz tritt mit 1. Juli 1986 in Kraft.
-(2) Es treten, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 507/1994, in Kraft:
-- 1. Die §§ 6a, 40 und 41 mit 1. Juli 1994,
-- 2. die §§ 13 und 21 Abs. 4 mit 1. Jänner 1995 und
-- 3. § 39 mit 1. Jänner 1996.
-(3) § 22 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
-(4) § 5 Abs. 1 bis 5, § 6 Abs. 1 und 2, § 12 und § 13 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/1999 treten mit 1. Jänner 1999 in Kraft.
-(5) § 35 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2004, tritt mit 1. Jänner 2005 in Kraft.
-(6) Die §§ 13 Abs. 2, 34a und 34b in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2005 treten mit 1. Jänner 2006 in Kraft. § 13 Abs. 2 tritt mit 31. Dezember 2007 wieder außer Kraft.
-(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 96/2007)
-(8) § 3, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2007, § 42 Abs. 6 letzter Satz, der Entfall des § 42 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2007 und der Abschnitte IV und IX jeweils samt Überschrift treten mit 1. Jänner 2008 in Kraft.
-(9) Die Überschriften der Abschnitte I bis III und VIII und die Bestimmungen der §§ 1 bis 2, 3 bis 8a, 10 Abs. 2, 10a, 29 bis 32, 34, 34a, 34c, 35 und 38 sowie der Entfall der Bestimmungen der §§ 10 Abs. 1 und 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007, treten mit 1. Jänner 2008 in Kraft.
-(10) Die Bestimmungen des § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007, treten mit 1. Jänner 2009 in Kraft. Administrative Vorbereitungsmaßnahmen für die Einrichtung der KStA können bereits mit Kundmachung dieses Bundesgesetzes getroffen werden.
-(11) Die Bestimmungen der §§ 34 Abs. 1 und 34c in der Fassung des Bundesgesetzes, BGBl. I Nr. 40/2009 treten am 1. Juni 2009 in Kraft.
-(12) Die Bestimmung des § 34 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009 tritt am XX.XXXX 2009 in Kraft.
-(13) Die Bestimmungen der §§ 2a Abs. 1, Abs. 2 und Abs. 4, 5 Abs. 4 und Abs. 5, 8 Abs. 1, Abs. 3 und Abs. 4, 8a Abs. 1 und Abs. 3, 10a Abs. 1 sowie § 34 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2009 treten mit 1. September 2009 in Kraft.
-(14) §§ 2a und 35a in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2010 treten mit 1. September 2011 in Kraft. Ab diesem Zeitpunkt werden die der KStA durch § 2a in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 108/2010 übertragenen Aufgaben durch die WKStA übernommen.
-(15) § 32 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
-(16) § 5 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2011 tritt mit 1. April 2012 in Kraft.
-(Anm.: Abs. 17 aufgehoben durch BGBl. I Nr. 28/2016)
-(18) § 34c Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 tritt mit dem der Kundmachung folgenden Tag, die §§ 5 Abs. 5, 6 Abs. 2, 8a Abs. 4, 35a Abs. 1 und 2, 35b und 35c in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 treten mit 1. Jänner 2015 in Kraft.
-(19) Die §§ 2a Abs. 3 und 6, 3 Abs. 2, 6 Abs. 3 und 4, 8 Abs. 1, 1a, 2 und 3, 8a Abs. 1 und 2, 10 Abs. 3, 29 Abs. 2, 29a Abs. 1 und 1a, 29b, 29c und 34a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2015 treten mit 1.1.2016 in Kraft.
-(20) § 10a Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2018 treten mit 1. April 2020 in Kraft und mit Ablauf des 31. März 2025 wieder außer Kraft.
-
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12014817","since":"1994-07-09","amended_by":"BGBl. Nr. 507/1994"} -->
 
@@ -372,3 +344,12 @@ language_status: "official"
 **(Anm.: aus BGBl. I Nr. 98/2009, zu den §§ 2a, 5, 8, 8a, 10a und 34, BGBl. Nr. 164/1986)**
 (Anm.: Abs. 1 Inkrafttretensbestimmung zu Art. 1)
 (2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+
+## Art. 115
+<!-- {"label":"Art. 115","id":"NOR40203030","since":"2018-05-18"} -->
+
+**Artikel 115**
+**Durchführungs- und Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 32/2018 zu § 34a, BGBl. Nr. 164/1986)**
+(1) Art. 103, 104, 105, 106, 107, 108, 109, 112 und 114 dieses Bundesgesetzes dienen der Durchführung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1.
+(Anm.: Abs. 2 betrifft andere Rechtsvorschriften.)

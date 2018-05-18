@@ -359,7 +359,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im W
 (6) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40189446","since":"2017-05-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 23","id":"NOR40202870","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 23. (1) Meldungen nach den Bestimmungen des Meldegesetzes 1972, BGBl. Nr. 30/1973, gelten als Meldungen im Sinne dieses Bundesgesetzes. Gästeblätter, die der Anlage B in der Stammfassung dieses Bundesgesetzes entsprechen, dürfen bis 31. Dezember 1996 weiterverwendet werden. Wohnungen, die bisher als ordentlicher Wohnsitz gemeldet waren, sind nunmehr als Hauptwohnsitz gemeldet, es sei denn, der Betroffene hätte mehrere ordentliche Wohnsitze gemeldet. Wird in solchen Fällen der Betroffene an einem ordentlichen Wohnsitz in der Wählerevidenz geführt, so gilt dieser als sein Hauptwohnsitz, sonst ist dies der zuletzt begründete ordentliche Wohnsitz.
@@ -380,6 +380,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im W
 (15) Die §§ 2 Abs. 2 und 4, 3 Abs. 2, 12 Abs. 2, 15 Abs. 1 und 1a, 16 Abs. 1, 16c sowie 18 Abs. 1 und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2015 treten mit 1. Mai 2015 in Kraft; § 5 Abs. 1 und 3 tritt mit dem nach § 23 Abs. 12 festzulegenden Zeitpunkt in Kraft.
 (16) Gästeverzeichnisse, die der Anlage A der MeldeV in der Fassung der Verordnung BGBl. II Nr. 50/2016 entsprechen, dürfen bis zum 30. April 2018 weiterverwendet werden. Art, Nummer, Ausstellungsdatum und ausstellende Behörde der Reisedokumente der Mitreisenden sind ab 1. Mai 2017 nicht mehr einzutragen.
 (17) § 3 Abs. 1a, § 10 Abs. 2, § 15 Abs. 2a, § 18 Abs. 2 und § 22 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2016 treten mit 1. Jänner 2017 in Kraft. § 3 Abs. 2 bis 4, § 4a Abs. 1 und 2 und § 16c in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2016 treten mit dem durch § 3 Abs. 1a festgelegten Zeitpunkt in Kraft. § 5 Abs. 3 und § 23 Abs. 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2016 treten mit 1. Mai 2017 in Kraft. § 3a samt Überschrift, § 4a Abs. 3a sowie der Eintrag im Inhaltsverzeichnis zu § 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2016 treten mit 1. September 2017 in Kraft.
+(18) § 4 Abs. 4, § 4a Abs. 1 bis 3, § 11 Abs. 3, die Überschrift zum 2. Abschnitt samt Eintrag im Inhaltsverzeichnis, die Überschrift zu § 14 samt Eintrag im Inhaltsverzeichnis, § 14 Abs. 1, 1a, 4 und 5, die Überschrift zu § 15 samt Eintrag im Inhaltsverzeichnis, § 15 Abs. 1a, die Überschrift zu § 16 samt Eintrag im Inhaltsverzeichnis, § 16 Abs. 1 bis 2a sowie 5 bis 8, die Überschrift zu § 16a samt Eintrag im Inhaltsverzeichnis, § 16a Abs. 2 bis 4, 6 und 12, § 16b Abs. 2 bis 5, § 16c, § 17 Abs. 5 sowie § 20 Abs. 1 und 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft; jedoch tritt § 4a Abs. 1 nicht vor dem durch § 3 Abs. 1a festgelegten Zeitpunkt in Kraft. Mit Ablauf des 24. Mai 2018 tritt § 16a Abs. 1 außer Kraft.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12063650","since":"1992-03-01"} -->
