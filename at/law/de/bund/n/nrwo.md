@@ -1339,7 +1339,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 § 128. Mit der Vollziehung des § 1 Abs. 2 und 3 ist die Bundesregierung, mit der Vollziehung des § 20a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, und mit der Vollziehung des § 125 ist der Bundesminister für Finanzen betraut. Mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres, hinsichtlich des § 22 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich der §§ 20a Abs. 4, 39 Abs. 1, 52 Abs. 7, 76 Abs. 3 und 87 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und hinsichtlich des § 60 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport betraut.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40188354","since":"2016-12-08","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 129","id":"NOR40202839","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten**
 § 129. (1) Dieses Bundesgesetz tritt mit 1. Mai 1993 in Kraft.
@@ -1360,6 +1360,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 (9) § 41 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2011 ist auf bis zum Ablauf des 31. Dezember 2016 mit Vorsatz begangene und von Amts wegen zu verfolgende gerichtlich strafbare Handlungen anzuwenden. § 41 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2016 tritt mit 1. Jänner 2017 in Kraft und ist nur auf nach dem 31. Dezember 2016 mit Vorsatz begangene und von Amts wegen zu verfolgende gerichtlich strafbare Handlungen anzuwenden. § 43 Abs. 1 Z 2, § 46 Abs. 1, § 49 Abs. 6 und § 106 Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2016 treten mit 1. Jänner 2017 in Kraft.
 (10) Die § 3 Abs. 2, § 5 Abs. 3, § 39 Abs. 3 und 6, § 60 Abs. 3 und 4, § 68 Abs. 2, § 90 Abs. 1, § 95 Abs. 1, § 96 Abs. 1 und 2, § 127 sowie die Anlagen 1 und 3 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2017 in Kraft.
 (11) Die § 23 Abs. 1 bis 3, § 25 Abs. 3, § 26 Abs. 3, die Wortfolge „Ausdrucke“ in der Überschrift zu § 27, § 27 Abs. 1 und 4, § 28 Abs. 3, § 31, § 33 samt Überschrift, § 34 Abs. 2, § 36 Abs. 4, § 39 Abs. 2 und 5, § 40 Abs. 1 und 3, § 42 Abs. 4, § 116 Abs. 2 sowie die Anlage 2 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2018 in Kraft.
+(12) § 23 Abs. 1 und 5, § 27 Abs. 1, § 46 Abs. 1, § 52 Abs. 7 sowie § 106 Abs. 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40188355","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->

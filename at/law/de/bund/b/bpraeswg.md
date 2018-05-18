@@ -352,7 +352,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,28 Euro)
 (2) (Verfassungsbestimmung) Mit der Vollziehung des § 24a Abs. 9 bis 15 ist die Bundesregierung betraut.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40188304","since":"2016-12-08","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 28","id":"NOR40202827","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 28. (1) Die §§ 3 Abs. 1 und 3, 5 Abs. 2, 5a, 7, 8 Abs. 3 bis 5, 9 Abs. 1 (Anm.: fehlt Abs. 3), 10, 10a, 11 Abs. 1 (Anm.: richtig Abs. 2) und 3 bis 8, 12 Abs. 3 bis 5, 13 Abs. 1 und 3, 14, 15, 16 Abs. 1, 5 und 6, 17 bis 19, 24 Abs. 1 und 27 sowie die Anlagen 1, 4, 5 und 6 (Anm.: fehlt Anlage 7) in der Fassung des Bundesgesetzes BGBl. I Nr. 159/1998 treten am 1. Jänner 1999 in Kraft.
 (2) Die §§ 7 Abs. 9, 11 Abs. 7 und 23 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
@@ -367,6 +367,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,28 Euro)
 (11) § 5a Abs. 9, § 10 Abs. 6 sowie § 14a Abs. 1 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2017 in Kraft.
 (12) § 5 Abs. 2, § 5a Abs. 5, 8, 13 und 15 sowie § 7 Abs. 5 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2018 in Kraft.
 (13) § 25a in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2016 tritt mit 31. Dezember 2017 außer Kraft.
+(14) § 25a in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40116325","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
