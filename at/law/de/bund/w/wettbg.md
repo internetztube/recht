@@ -281,7 +281,7 @@ Mit der ersten nach außen tretenden Ermittlungshandlung der Bundeswettbewerbsbe
 (2) Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, entscheidet die Bundeswettbewerbsbehörde in den Fällen, in denen sie zur Bescheiderlassung zuständig ist, in oberster Instanz und unterliegen ihre Bescheide nicht der Aufhebung oder Abänderung im Verwaltungsweg.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40192540","since":"2017-04-25","amended_by":"BGBl. I Nr. 56/2017"} -->
+<!-- {"label":"§ 21","id":"NOR40202709","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten**
 § 21. (1) Dieses Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2005 tritt am 1. Jänner 2006 in Kraft.
@@ -291,6 +291,7 @@ Mit der ersten nach außen tretenden Ermittlungshandlung der Bundeswettbewerbsbe
 (5) § 1 Abs. 1 und § 1 Abs. 1 lit. b, § 2 Abs. 1 Z 6 bis 8, § 2 Abs. 4, § 3 Abs. 2, § 4 Abs. 1 und § 4 Abs. 1 Z 3, § 5, § 10 Abs. 1, § 10b Abs. 1 und 2, § 11 Abs. 3 bis 7, § 11a Abs. 1 Z 3, § 11a Abs. 3 bis 9 § 12 Abs. 1, § 12 Abs. 4 bis 6, § 14 Abs. 1 bis 3, § 16 Abs. 2, § 17 Abs. 1, § 20 Abs. 2, die Überschrift zu § 21 und § 21 Abs. 3 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2013 treten mit 1. März 2013 in Kraft.
 (6) § 11a Abs. 3 und § 11a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2013 treten mit 1. Jänner 2014 in Kraft. § 11a Abs. 7 tritt mit 1.1.2014 außer Kraft.
 (7) Der § 13 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2017 gilt für alle Verfahren, die nach Inkrafttreten dieses Bundesgesetzes eingeleitet wurden.
+(8) § 10 Abs. 1 und 1a sowie § 11 Abs. 3 bis 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft; gleichzeitig tritt § 14 Abs. 3 außer Kraft.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40096452","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
