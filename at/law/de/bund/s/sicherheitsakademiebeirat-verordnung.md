@@ -94,7 +94,20 @@ language_status: "official"
 § 9. Der Vorsitzende führt die Geschäfte des Beirats. Hiezu sind ihm vom Bundesminister für Inneres das erforderliche Personal und die Sachmittel zur Verfügung zu stellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40150365","since":"2013-05-08","amended_by":"BGBl. II Nr. 121/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40202302","since":"2018-05-18","amended_by":"BGBl. II Nr. 103/2018"} -->
 
 **Inkrafttreten**
-§ 10. § 1 Abs. 3 und 4 in der Fassung BGBl. II Nr. 121/2013 tritt mit Ablauf des Tages seiner Kundmachung in Kraft.
+§ 10. (1) § 1 Abs. 3 und 4 in der Fassung BGBl. II Nr. 121/2013 tritt mit Ablauf des Tages seiner Kundmachung in Kraft.
+(2) Die Promulgationsklausel sowie die §§ 11 und 12 in der Fassung BGBl. II Nr. 103/2018 treten mit Ablauf des Tages der Kundmachung in Kraft. Die §§ 2 Abs. 1 und 3 Abs. 1 in der Fassung BGBl. II Nr. 103/2018 treten mit 1. Juni 2018 in Kraft.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40202303","since":"2018-05-18","amended_by":"BGBl. II Nr. 103/2018"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 11. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnungen auf bestimmte natürliche Personen ist die geschlechtsspezifische Form zu verwenden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40202304","since":"2018-05-18","amended_by":"BGBl. II Nr. 103/2018"} -->
+
+**Übergangsbestimmung**
+§ 12. Die Funktionsperiode gemäß § 3 Abs. 1 für Mitglieder des Beirats, die vor dem Inkrafttreten dieser Verordnung in der Fassung BGBl. II Nr. 103/2018 bestellt wurden, endet mit 31. Mai 2018.
