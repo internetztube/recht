@@ -357,7 +357,7 @@ begeht – wenn die Tat nicht von den Strafgerichten zu verfolgen ist – eine V
 (2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40167774","since":"2015-01-14","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 33","id":"NOR40202723","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **In-Kraft-Treten, Außer-Kraft-Treten und Übergangsbestimmungen**
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 2002 in Kraft, gleichzeitig tritt das Vereinsgesetz 1951, BGBl. Nr. 233/1951, außer Kraft.
@@ -373,6 +373,7 @@ begeht – wenn die Tat nicht von den Strafgerichten zu verfolgen ist – eine V
 (11) § 9 Abs. 1 und 2, § 16 Abs. 5 und § 31 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 (12) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 tritt mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft. § 9 Abs. 1 und 2, § 12 Abs. 4, § 16 Abs. 1, § 17 Abs. 1, § 18 Abs. 2 und 3 sowie § 19 Abs. 1 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig tritt § 13 Abs. 2 letzter Satz außer Kraft.
 (13) § 22 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 tritt mit 20. Juli 2015 in Kraft und ist erstmalig auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. Auf Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, ist § 22 in der Fassung vor dem Bundesgesetzes BGBl. I Nr. 22/2015 weiterhin anzuwenden.
+(14) Die Überschrift zum 3. Abschnitt samt Eintrag im Inhaltsverzeichnis, § 15 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 16 Abs. 1 sowie 4 bis 6, die Überschrift zu § 17 samt Eintrag im Inhaltsverzeichnis, § 17 Abs. 1, 2, 4 und 8, § 18 samt Überschrift, § 19 samt Überschrift und Eintrag im Inhaltsverzeichnis sowie § 31 Z 4 lit. e in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40029845","since":"2002-07-01"} -->
