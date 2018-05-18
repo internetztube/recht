@@ -838,10 +838,10 @@ nach Österreich entsandt werden. Ein Beschäftiger mit Sitz außerhalb Österre
 - 3. Anzahl der damit finanzierten Urlaubstage.
 
 ## § 33g
-<!-- {"label":"§ 33g","id":"NOR40166375","since":"2015-01-01","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 33g","id":"NOR40202455","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Meldepflicht**
-§ 33g. (1) Ein Arbeitgeber, der Arbeitnehmer im Sinne des § 33d beschäftigt, unterliegt der Meldepflicht gegenüber der Urlaubs- und Abfertigungskasse nach § 22. Die Erstmeldung gemäß § 22 Abs. 1 und 1a hat zu umfassen:
+§ 33g. (1) Ein Arbeitgeber, der Arbeitnehmer im Sinne des § 33d beschäftigt, unterliegt der Meldepflicht gegenüber der Urlaubs- und Abfertigungskasse nach § 22. Die Erstmeldung gemäß § 22 Abs. 1 und 2a hat zu umfassen:
 - 1. Name, Anschrift und Gewerbebefugnis oder Unternehmensgegenstand des Arbeitgebers, Umsatzsteueridentifikationsnummer,
 - 2. bei einer Entsendung im Rahmen einer Arbeitskräfteüberlassung Name und Anschrift des Beschäftigers,
 - 3. Name und Anschrift des mit der Ausübung des Weisungsrechts des Arbeitgebers gegenüber den entsandten Arbeitnehmern Beauftragten,
@@ -852,7 +852,7 @@ nach Österreich entsandt werden. Ein Beschäftiger mit Sitz außerhalb Österre
 - 8. die Höhe des dem einzelnen Arbeitnehmer gebührenden Entgelts und Beginn des Arbeitsverhältnisses beim Arbeitgeber,
 - 9. Ort (genaue Anschrift) der Beschäftigung in Österreich (auch andere Einsatzorte in Österreich),
 - 10. die Art der Tätigkeit und Verwendung des Arbeitnehmers unter Berücksichtigung des maßgeblichen österreichischen Kollektivvertrages.
-(2) Für die Pflicht zur Erstmeldung gemäß § 22 Abs. 1 eines Arbeitgebers mit Sitz in einem anderen Mitgliedstaat des Europäischen Wirtschaftsraumes gilt bei einer Entsendung zur Erbringung einer Arbeitsleistung § 7b Abs. 3 und 4 Arbeitsvertragsrechts-Anpassungsgesetz (AVRAG), BGBl. Nr. 459/1993, in der jeweils geltenden Fassung. Bei einer Entsendung im Rahmen einer Arbeitskräfteüberlassung gilt § 17 Abs. 2 und 3 Arbeitskräfteüberlassungsgesetz (AÜG), BGBl. Nr. 196/1988, in der jeweils geltenden Fassung. Die Erstattung der Meldung gemäß § 7b Abs. 3 und 4 AVRAG oder § 17 Abs. 2 und 3 AÜG gilt als Erstmeldung gemäß § 22 Abs. 1. In der Folge hat der Arbeitgeber Meldungen gemäß § 22 Abs. 1a bis 3 zu erstatten.
+(2) Für die Pflicht zur Erstmeldung gemäß § 22 Abs. 1 eines Arbeitgebers mit Sitz in einem anderen Mitgliedstaat des Europäischen Wirtschaftsraumes gilt bei einer Entsendung zur Erbringung einer Arbeitsleistung § 7b Abs. 3 und 4 Arbeitsvertragsrechts-Anpassungsgesetz (AVRAG), BGBl. Nr. 459/1993, in der jeweils geltenden Fassung. Bei einer Entsendung im Rahmen einer Arbeitskräfteüberlassung gilt § 17 Abs. 2 und 3 Arbeitskräfteüberlassungsgesetz (AÜG), BGBl. Nr. 196/1988, in der jeweils geltenden Fassung. Die Erstattung der Meldung gemäß § 7b Abs. 3 und 4 AVRAG oder § 17 Abs. 2 und 3 AÜG gilt als Erstmeldung gemäß § 22 Abs. 1. In der Folge hat der Arbeitgeber Meldungen gemäß § 22 Abs. 2 bis 3 zu erstatten.
 (3) Erstattet ein Arbeitgeber ohne Sitz in einem anderen Mitgliedstaat des Europäischen Wirtschaftsraumes eine Erstmeldung gemäß Abs. 1, so hat die Urlaubs- und Abfertigungskasse eine Abschrift dieser Meldung
 - 1. an die Zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung nach dem Ausländerbeschäftigungsgesetz und dem Arbeitsvertragsrechts-Anpassungsgesetz des Bundesministeriums für Finanzen,
 - 2. an die regionale Geschäftsstelle des Arbeitsmarktservice, in dessen Sprengel der Beschäftigungsort liegt,
@@ -927,7 +927,7 @@ zu übermitteln.
 - 2. Die Durchführungsverordnung zum Bauarbeiter-Urlaubsgesetz vom 26. Mai 1946, BGBl. Nr. 114, in der Fassung der Verordnungen BGBl. Nr. 192/1946, 260/1956 und 445/1971.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40194424","since":"2017-08-01","amended_by":"BGBl. I Nr. 114/2017"} -->
+<!-- {"label":"§ 40","id":"NOR40202456","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Wirksamkeitsbeginn**
 § 40. (1) Dieses Bundesgesetz tritt am 1. Jänner 1973 in Kraft. §§ 13a Abs. 1 Z 5 und 5a, 13e Abs. 1 erster Satz und Abs. 3, 13f Abs. 2, 25a Abs. 7 und 29 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -979,6 +979,7 @@ zu übermitteln.
 (32) § 1 Abs. 1, § 2 Abs. 1a lit. a, § 13a Abs. 1, § 13m Abs. 1, § 13n Abs. 2 bis 4, § 13q, § 15 Abs. 6, § 16 Abs. 1, § 22 Abs. 5, § 25a Abs. 1, § 29, § 29a, § 31 Abs. 2 und 4 sowie § 33h Abs. 2a und 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 treten mit dem der Kundmachung folgenden Tag in Kraft. § 13n Abs. 2 und 3 sowie § 13q in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 sind auf Antragstellungen nach dem Ablauf des 31. Dezember 2016 anzuwenden. Die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes laufende Amtsdauer der Verwaltungsorgane endet mit der Beschlussfassung über die Rechnungsabschlüsse für das Geschäftsjahr 2016. § 24 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 tritt mit 1. Jänner 2018 in Kraft. § 21a Abs. 3, § 27 und § 32 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 treten mit 1. Jänner 2017 in Kraft. § 31a tritt mit 1. April 2017 in Kraft. § 33h Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 ist auf Gerichtsverfahren anzuwenden, die nach dem Inkrafttreten dieses Bundesgesetzes eingeleitet werden.
 (33) § 17a in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2017 tritt mit 1. Jänner 2017 in Kraft.
 (34) § 3c, § 9 Abs. 3, § 10, § 13a, § 13f, § 13m Abs. 1 und § 31 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2017 treten mit 1. August 2017 in Kraft. § 8 Abs. 6, § 13o Abs. 1, § 19 Abs. 7 bis 9, § 21a Abs. 4 und 4a, § 22 Abs. 2a, 2b und 5a und § 25 Abs. 2 treten mit 1. Jänner 2018 in Kraft. § 22 Abs. 1a tritt mit 31. Dezember 2017 außer Kraft. § 3c ist auf Todesfälle anzuwenden, die nach dem 31. Juli 2017 eintreten. § 22 Abs. 5a gilt für Meldeverstöße, die sich auf Zuschlagszeiträume nach dem 31. Dezember 2017 beziehen.
+(35) § 31a Abs. 2, 4 und 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft. § 33g Abs. 1 und 2 letzter Satz in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
