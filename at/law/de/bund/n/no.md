@@ -2040,7 +2040,7 @@ begeht eine Standespflichtverletzung.
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR40196784","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->
+<!-- {"label":"§ 189","id":"NOR40203018","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **XIII. Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 2015**
@@ -2051,6 +2051,7 @@ begeht eine Standespflichtverletzung.
 (5) Hat ein Notariatskandidat auf der Grundlage der bis zum 31. Dezember 2016 maßgeblichen Rechtslage beschäftigungslose Zeiten im Sinn des § 6 Abs. 3 Z 4 in der Fassung vor dem Berufsrechts-Änderungsgesetz 2016 verbracht, so ist auf Antrag des Notars oder Notariatskandidaten auf diese Zeiten bereits § 6 Abs. 3 Z 4 in der Fassung des Berufsrechts-Änderungsgesetzes 2016 anzuwenden. Zeiten, die der Notariatskandidat auf der Grundlage einer gemäß § 117 Abs. 5 Z 6 getroffenen Vereinbarung verbracht hat, sind im Rahmen des § 6 Abs. 3 Z 4 und Abs. 3a unter der Voraussetzung zu berücksichtigen, dass diese Zeiten nach dem 31. Dezember 2016 zurückgelegt worden sind.
 (6) §§ 134 und 134a in der Fassung des 2. Erwachsenenschutz-Gesetzes, BGBl. I Nr. 59/2017 (2. ErwSchG), treten mit 1. Jänner 2018, §§ 6 Abs. 1, 140h, 154 Abs. 1a und 180 in der Fassung des 2. Erwachsenenschutz-Gesetzes, BGBl. I Nr. 59/2017 (2. ErwSchG), treten mit 1. Juli 2018 in Kraft. Ein Notar kann sich nach dem 31. Dezember 2017 in die Liste nach § 134 Abs. 2 Z 16 eintragen lassen. Die Notariatskammer hat nach dem 30. Juni 2018 die Prüfung im Sinn des § 154 Abs. 1a in der Fassung des 2. ErwSchG vorzunehmen. § 140h in der Fassung des 2. ErwSchG ist auf Eintragungen im Österreichischen Zentralen Vertretungsverzeichnis nach dem 30. Juni 2018 anzuwenden.
 (7) § 36b Abs. 6 dritter Satz und § 36f Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2017 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
+(8) § 37 Abs. 3a, § 55 Abs. 4, § 82 Abs. 1, § 113 lit. f und g, § 134 Abs. 4, § 140a Abs. 2 Z 11 und Abs. 3, § 140b Abs. 1 Z 5, 6 und 7 sowie Abs. 7, § 140i, § 140j, § 140k und § 168 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40196785","since":"2017-09-16"} -->
@@ -2400,3 +2401,12 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachun
 (Anm.: Z 5 bis 24 betreffen andere Rechtsvorschriften)
 - 25. Der Art. 69 Z 2 bis 5 (§§ 127 Abs. 2, 156 Abs. 1 Z 3 und Z 4 sowie 158 Abs. 1 Z 2 und Abs. 5 Z 3 Notariatsordnung) ist auf Standespflichtverletzungen anzuwenden, die nach dem 31. Dezember 2001 begangen worden sind.
 (Anm.: Z 26 bis 30 betreffen andere Rechtsvorschriften)
+
+## Art. 115
+<!-- {"label":"Art. 115","id":"NOR40203021","since":"2018-05-18"} -->
+
+**Artikel 115**
+**Durchführungs- und Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 32/2018 zu den §§ 37, 55, 82, 113, 134, 140a, 140b, 140i und 168, RGBl. Nr. 75/1871)**
+(1) Art. 103, 104, 105, 106, 107, 108, 109, 112 und 114 dieses Bundesgesetzes dienen der Durchführung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1.
+(Anm.: Abs. 2 betrifft andere Rechtsvorschriften)
