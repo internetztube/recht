@@ -256,3 +256,9 @@ language_status: "official"
 
 **Inkrafttreten der Novelle BGBl. I Nr. 71/2013**
 § 31. § 7 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 tritt mit 1. Jänner 2014 in Kraft.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40202478","since":"2018-05-18"} -->
+
+**Inkrafttreten der Novelle BGBl. I Nr. 32/2018**
+§ 32. § 19 samt Überschrift in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
