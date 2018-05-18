@@ -2617,7 +2617,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40199665","since":"2017-12-29","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 212","id":"NOR40202244","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2795,6 +2795,7 @@ anzuwenden und
 - 1. der Entfall des § 65a Abs. 2 mit Ablauf des 31. Dezember 2016,
 - 2. § 2 Abs. 1a, § 3 Abs. 1, 2 und 4, § 66 Abs. 1 und 12, § 67, § 68, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1 und 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Jänner 2017.
 (69) § 66 Abs. 1 und 12, § 67, § 68, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1 und 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2017 treten mit 1. Jänner 2018 in Kraft.
+(70) § 3 Abs. 1 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft; gleichzeitig tritt Art. VI außer Kraft.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
