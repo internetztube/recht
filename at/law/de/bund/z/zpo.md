@@ -5009,3 +5009,19 @@ XXXVI Z 5 (§ 31 GGG) und 7 (Anmerkungen zu den TP 1, 2, 3 und 4 GGG);
 (Anm.: Z 14 bis 25 betrifft andere Rechtsvorschriften)
 - 26. Die Art. 76 (RATG) sowie 94 Z 3, 6, 19 und 20 (§§ 69, 220 Abs. 3, 521 Abs. 1, 521a Abs. 1 ZPO) treten nach Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft. Art. 76 (RATG) sowie die §§ 521 und 521a ZPO in der Fassung dieses Bundesgesetzes sind anzuwenden, wenn die angefochtene Entscheidung nach diesem Zeitpunkt ergangen ist.
 (Anm.: Z 27 bis 30 betrifft andere Rechtsvorschriften)
+
+## Art. 114
+<!-- {"label":"Art. 114","id":"NOR40203117","since":"2018-05-18"} -->
+
+**Artikel 114**
+**Inkrafttretens- und Übergangsbestimmungen (Anm.: aus BGBl. I Nr. 32/2018 zu § 219, RGBl. Nr. 113/1895)**
+Art. 107 (JN) (Anm.: richtig Art. 106) und Art. 114 (ZPO) (Anm.: richtig Art. 113) in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 37 Abs. 6 und § 37a JN sind in dieser Fassung auf Ersuchen anzuwenden, die nach dem 24. Mai 2018 gestellt werden.
+
+## Art. 115
+<!-- {"label":"Art. 115","id":"NOR40203118","since":"2018-05-18"} -->
+
+**Artikel 115**
+**Durchführungs- und Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 32/2018 zu § 219, RGBl. Nr. 113/1895)**
+(Anm.: Abs. 1 bezieht sich auf andere Rechtsvorschriften)
+(2) Art. 101, 102, 110, 111 und 113 dieses Bundesgesetzes dienen der Umsetzung der Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, ABl. Nr. L 119 vom 4.5.2016 S. 89.

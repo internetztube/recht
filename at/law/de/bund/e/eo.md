@@ -2698,7 +2698,7 @@ Bei Versteigerungen über die Plattform Justiz-Auktion.at ist kein Versteigerer 
 § 274f. Die Auktionshalle und das Versteigerungshaus haben für die ordnungsgemäße Aufbewahrung der übernommenen Sachen zu sorgen. Werden Sachen während der Aufbewahrung beschädigt oder vernichtet, so ist § 274e Abs. 2 anzuwenden.
 
 ## § 275
-<!-- {"label":"§ 275","id":"NOR40096472","since":"2008-03-01","amended_by":"BGBl. I Nr. 37/2008"} -->
+<!-- {"label":"§ 275","id":"NOR40202618","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Schätzung**
 **§. 275.**
@@ -2710,7 +2710,7 @@ Bei Versteigerungen über die Plattform Justiz-Auktion.at ist kein Versteigerer 
 - 2. das Versteigerungshaus bei einer Versteigerung in einem Versteigerungshaus und
 - 3. sonst das mit dem Vollzug der Versteigerung betraute Vollstreckungsorgan.
 (5) Zum Sachverständigen darf nur ein allgemein beeideter gerichtlicher Sachverständiger bestimmt werden; bei der Versteigerung von Gegenständen nach § 274 Abs. 2 in einem Versteigerungshaus auch ein anerkannter, ständig vom Versteigerungshaus zugezogener Experte. Wohnungseinrichtungsstücke und sonstige Gegenstände minderen und allgemein bekannten Werts sind vom Vollstreckungsorgan zu schätzen.
-(6) Befinden sich auf einem gepfändeten Gegenstand Daten Dritter, die im Sinne des Datenschutzgesetzes zu schützen sind, so sind sie auf Antrag des Verpflichteten im Zuge der Schätzung zu löschen.
+(6) Befinden sich auf einem gepfändeten Gegenstand personenbezogene Daten Dritter, die im Sinne der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) zu schützen sind, so sind sie auf Antrag des Verpflichteten im Zuge der Schätzung zu löschen.
 
 ## § 275a
 <!-- {"label":"§ 275a","id":"NOR12038160","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
@@ -4122,14 +4122,14 @@ soweit dem nicht schwerwiegende Interessen des Antragsgegners zuwiderlaufen.
 (2) Der einstweilige Mietzins nach Abs. 1 ist mit dem in § 45 Abs. 1 oder 2 MRG für den jeweiligen Mietgegenstand vorgesehenen Betrag zuzüglich des im Antragszeitpunkt für den Mietgegenstand vorgeschriebenen gleichbleibenden Teilbetrags an Betriebskosten und öffentlichen Abgaben nach § 21 Abs. 3 MRG festzusetzen. Liegt aber der vertraglich vereinbarte Hauptmietzins unter dem für den Mietgegenstand geltenden Betrag nach § 45 Abs. 1 oder 2 MRG, so ist der Festsetzung des einstweiligen Mietzinses die Mietzinsvereinbarung zugrunde zu legen. § 15 Abs. 2 MRG ist anzuwenden. Bei einer Wohnung ist für die Bescheinigung der Ausstattungskategorie deren Anführung in der Mietvertragsurkunde ausreichend.
 
 ## § 382g
-<!-- {"label":"§ 382g","id":"NOR40105212","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 382g","id":"NOR40202620","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Schutz vor Eingriffen in die Privatsphäre**
 § 382g. (1) Der Anspruch auf Unterlassung von Eingriffen in die Privatsphäre kann insbesondere durch folgende Mittel gesichert werden:
 - 1. Verbot persönlicher Kontaktaufnahme sowie Verbot der Verfolgung der gefährdeten Partei,
 - 2. Verbot brieflicher, telefonischer oder sonstiger Kontaktaufnahme,
 - 3. Verbot des Aufenthalts an bestimmt zu bezeichnenden Orten,
-- 4. Verbot der Weitergabe und Verbreitung von persönlichen Daten und Lichtbildern der gefährdeten Partei,
+- 4. Verbot der Weitergabe und Verbreitung von personenbezogenen Daten und Lichtbildern der gefährdeten Partei,
 - 5. Verbot, Waren oder Dienstleistungen unter Verwendung personenbezogener Daten der gefährdeten Partei bei einem Dritten zu bestellen,
 - 6. Verbot, einen Dritten zur Aufnahme von Kontakten mit der gefährdeten Partei zu veranlassen.
 (2) Bei einstweiligen Verfügungen nach Abs. 1 Z 1 bis 6 ist keine Frist zur Einbringung der Klage (§ 391 Abs. 2) zu bestimmen, wenn die einstweilige Verfügung für längstens ein Jahr getroffen wird. Gleiches gilt für eine Verlängerung der einstweiligen Verfügung nach Zuwiderhandeln durch den Antragsgegner.
@@ -4890,3 +4890,12 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachun
 - 17. Der Art. 49 Z 13 (§ 292h Abs. 1 EO) ist auf Zahlungen überwiesener Forderungen anzuwenden, die nach dem 31. Dezember 2001 fällig werden.
 - 18. § 71 EO, soweit er nicht die Zwangsversteigerung einer Liegenschaft betrifft, sowie § 272 Abs. 5 EO in der Fassung der EO-Novelle 2000, BGBl. I Nr. 59/2000, treten erst mit 1. Jänner 2003 in Kraft. Dies gilt generell auch für die Bekanntmachung der Bestellung von Kuratoren.
 (Anm.: Z 19 bis 30 betrifft andere Rechtsvorschriften)
+
+## Art. 115
+<!-- {"label":"Art. 115","id":"NOR40202621","since":"2018-05-18"} -->
+
+**Artikel 115**
+**Durchführungs- und Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 32/2018 zu den §§ 275 und 382g, RGBl. Nr. 79/1896)**
+(1) Art. 103, 104, 105, 106, 107, 108, 109, 112 und 114 dieses Bundesgesetzes dienen der Durchführung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1.
+(Anm.: Abs. 2 betrifft andere Rechtsvorschriften)

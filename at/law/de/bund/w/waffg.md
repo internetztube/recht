@@ -771,7 +771,7 @@ ermitteln und im Rahmen einer Zentralen Informationssammlung gemeinsam verarbeit
   - f) des § 47 Abs. 2 und 3 im Einvernehmen mit den Bundesministern für Wirtschaft, Familie und Jugend und europäische und internationale Angelegenheiten.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40189786","since":"2016-12-31","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 62","id":"NOR40202880","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 62. (1) Dieses Bundesgesetz tritt am 1. Juli 1997 in Kraft. Gleichzeitig treten das Waffengesetz 1986, BGBl. Nr. 443, sowie das Waffengesetz-Übergangsrecht 1986, BGBl. Nr. 443, und Artikel II der 2. Waffengesetznovelle 1994, BGBl. Nr. 1107, außer Kraft.
@@ -798,6 +798,7 @@ ermitteln und im Rahmen einer Zentralen Informationssammlung gemeinsam verarbeit
 (16) §§ 11 Abs. 5, 23 Abs. 2b und 58 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (17) Das Inhaltsverzeichnis, die §§ 16a samt Überschrift, 16b samt Überschrift, 33 Abs. 1 und 11, 36 Abs. 3, 49 Abs. 1, 51 Abs. 3 sowie 55 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2015 treten mit 1. Mai 2015 in Kraft.
 (18) § 17 Abs. 3a, § 22 Abs. 2, § 33a samt Überschrift und Eintrag im Inhaltsverzeichnis, § 51 Abs. 1 Z 9, § 53 und § 61 Z 3c in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2016 treten mit 1. Jänner 2017 in Kraft. § 11a samt Überschrift und Eintrag im Inhaltsverzeichnis, § 34 Abs. 2a und 3, § 50 Abs. 1 und 1a, § 51 Abs. 1 Z 5a, § 51 Abs. 4 und § 58 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2016 treten mit 1. März 2017 in Kraft.
+(19) § 21 Abs. 5 und 6, die Überschrift zum 11. Abschnitt samt Eintrag im Inhaltsverzeichnis sowie die §§ 54 und 55 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40033894","since":"2002-08-14"} -->

@@ -668,7 +668,7 @@ in der gesamten Ausgabe gegen Vergütung des üblichen Einschaltungsentgeltes ve
 (8) Mit Inkrafttreten dieses Bundesgesetzes sind Strafverfahren, die nach dem § 19 Abs. 2 oder § 22 (im Hinblick auf eine Verletzung des § 20) des Bundesgesetzes vom 7. April 1922, BGBl. Nr. 218, über die Presse geführt werden, ohne Rücksicht auf den Stand des Verfahrens einzustellen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40166624","since":"2014-12-30","amended_by":"BGBl. I Nr. 101/2014"} -->
+<!-- {"label":"§ 55","id":"NOR40201905","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttretensbestimmungen zu Novellen ab der Novelle BGBl. I Nr. 75/2000**
 § 55. (1) Art. I §§ 43a, 44 und 45 sowie Art. VII in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2000 treten mit 1. September 2000 in Kraft.
@@ -682,6 +682,7 @@ in der gesamten Ausgabe gegen Vergütung des üblichen Einschaltungsentgeltes ve
 (9) In der Fassung des Bundesgesetzes BGBl. I Nr. 101/2014 treten in Kraft:
 - 1. § 22 mit 1. Jänner 2014;
 - 2. § 7a Abs. 1 mit 1. Jänner 2015.
+(10) § 43b Abs. 9 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40104340","since":"2009-03-01","amended_by":"BGBl. I Nr. 8/2009"} -->

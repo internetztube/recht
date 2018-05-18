@@ -2784,7 +2784,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40192201","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 323","id":"NOR40202627","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2844,6 +2844,7 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (50) § 131b Abs. 2, 4 und 5, jeweils in der Fassung BGBl. I Nr. 77/2016, treten mit 1. Juli 2016 in Kraft.
 (51) Die §§ 264 Abs. 6 und 7, 272 Abs. 4, 280 Abs. 1 und 2, 283 Abs. 2, 291, 292 und 300, jeweils in der Fassung des Bundesgesetzes, BGBl. I Nr. 117/2016, treten mit 1. Jänner 2017 in Kraft.
 (52) § 48a Abs. 4, § 48b Abs. 3, § 114 Abs. 4 und § 158 Abs. 4 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, treten mit dem auf die Kundmachung folgenden Tag in Kraft. Der Bundesminister für Finanzen kann zur Vorbereitung einer umfassenden Umsetzung des § 48b Abs. 3 in einer Verordnung Pilotierungen mit Betreibern von in § 48b Abs. 3 Z 1 lit. a bis d genannten Institutionen vorsehen, wobei § 48b Abs. 3 sinngemäß zur Anwendung kommt. Zusätzlich zum vbPK-ZU kann ein indirekt personenbezogenes Identifikationsmerkmal übermittelt werden. Die Pilotierungsphase kann nach Maßgabe der technischen und organisatorischen Voraussetzungen auch zeitlich befristet werden.
+(53) § 48b Abs. 3 Z 1 lit. a, die §§ 48d bis 48i samt Unterabschnittsüberschrift, § 97 Abs. 3, § 97a Z 1 und § 114 Abs. 4, jeweils in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 323a
 <!-- {"label":"§ 323a","id":"NOR40118966","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->

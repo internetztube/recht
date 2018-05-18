@@ -1226,3 +1226,20 @@ Soweit in diesem Bundesgesetz keine besonderen Regelungen getroffen werden, gilt
 (Anm.: Z 2 bis Z 12 betreffen andere Rechtsvorschriften)
 - 13. Die Art. 49 Z 1 und 2 (§§ 54b Abs. 1 Z 2, 54g EO), 59 (Jurisdiktionsnorm), 77 Z 2, 3 und 5 (§§ 17a Abs. 2 Z 1, 18 Abs. 2 Z 1 lit. a, 22 Abs. 2 Z 1 lit. b und Z 2 lit. a RPflG) sowie 94 Z 1, 2, 9 und 11 (§§ 27 Abs. 1 und Abs. 3, 29 Abs. 1, 448 Abs. 1, 451 Abs. 1 ZPO) sind auf Verfahren anzuwenden, in denen die Klage oder der verfahrenseinleitende Antrag bei Gericht nach dem 31. Dezember 2001 angebracht wird.
 (Anm.: Z 14 bis Z 30 betreffen andere Rechtsvorschriften)
+
+## Art. 114
+<!-- {"label":"Art. 114","id":"NOR40202971","since":"2018-05-18"} -->
+
+**Artikel 114**
+**Inkrafttretens- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 32/2018, zu den §§ 37 und 37a, RGBl. Nr. 111/1895)**
+Art. 107 (JN) (Anm.: richtig: Art. 106) und Art. 114 (ZPO) (Anm.: richtig: Art. 113) in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 37 Abs. 6 und § 37a JN sind in dieser Fassung auf Ersuchen anzuwenden, die nach dem 24. Mai 2018 gestellt werden.
+
+## Art. 115
+<!-- {"label":"Art. 115","id":"NOR40202972","since":"2018-05-18"} -->
+
+**Artikel 115**
+**Durchführungs- und Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 32/2018, zu den §§ 37 und 37a, RGBl. Nr. 111/1895)**
+(1) Art. 103, 104, 105, 106, 107, 108, 109, 112 und 114 dieses Bundesgesetzes dienen der Durchführung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1.
+(Anm.: Abs. 2 bezieht sich auf andere Rechtsvorschriften)
