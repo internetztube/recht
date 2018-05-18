@@ -194,7 +194,7 @@ language_status: "official"
 (5) Den in der Vollversammlung vertretenen wahlwerbenden Gruppen sind auf Verlangen gegen Kostenersatz jene Daten aus der Mitgliederevidenz zu übermitteln, die im Wahlverfahren gemäß § 45 Abs. 3 zu übermitteln sind. Die Daten dürfen nur für Zwecke der Wahlwerbung verwendet werden. Die Datenübermittlung kann auch in Form von elektronisch lesbaren Datenträgern erfolgen. Der Kostenersatz ist vom Vorstand der Arbeiterkammer zu regeln. Den wahlwerbenden Gruppen ist eine Weitergabe dieser Daten untersagt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40073550","since":"2006-01-14","amended_by":"BGBl. I Nr. 4/2006"} -->
+<!-- {"label":"§ 18","id":"NOR40202549","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Abschnitt 5**
 **Wahl der Vollversammlung**
@@ -203,7 +203,7 @@ language_status: "official"
 (2) Muß die Vollversammlung einer Arbeiterkammer innerhalb des Fünfjahreszeitraumes neu gewählt werden, so läuft die Funktionsperiode dieser Vollversammlung bis zur Konstituierung der im nächstfolgenden Wahljahr (Abs. 1) gewählten Vollversammlung.
 (3) Der Wahlzeitraum (Wahltermin) beginnt mit dem ersten Montag im Oktober des jeweiligen Wahljahres und dauert bis einschließlich den darauffolgenden Sonntag. Der Vorstand der Arbeiterkammer kann diesen Wahlzeitraum verlängern, verkürzen oder einen anderen Wahltermin bestimmen, wobei sich die Wahl über einen Zeitraum von mindestens zwei Tagen und höchstens zwei Wochen zu erstrecken und jedenfalls einen Sonntag zu umfassen hat.
 (4) Der für die Ausübung des Wahlrechts maßgebende Stichtag ist der Montag der 12. Woche vor dem Wahltermin. Der Vorstand kann einen anderen Stichtag bestimmen; dieser hat zwischen der 16. und der 8. Woche vor dem Wahltermin zu liegen.
-(5) Den in der Vollversammlung vertretenen wahlwerbenden Gruppen sind auf Verlangen gegen Kostenersatz jene Daten aus der Mitgliederevidenz zu übermitteln, die im Wahlverfahren gemäß § 45 Abs. 3 zu übermitteln sind. Die Daten dürfen nur für Zwecke der Wahlwerbung verwendet werden. Die Datenübemittlung kann auch in Form von elektronisch lesbaren Datenträgern erfolgen. Der Kostenersatz ist vom Vorstand der Arbeiterkammer zu regeln. Den wahlwerbenden Gruppen ist eine Weitergabe dieser Daten untersagt.
+(Anm.: Abs. 5 aufgehoben durch Art. 49 Z 3, BGBl. I Nr. 32/2018)
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12116427","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
@@ -1034,7 +1034,7 @@ Z 1 gilt nicht, wenn der (ehemalige) Arbeitnehmer infolge der Einführung von Pe
 § 99. Der gesamte Schriftverkehr der Arbeiterkammern und der Bundesarbeitskammer mit den in § 93 genannten Behörden, Ämtern und Körperschaften, ausgenommen im gerichtlichen Verfahren, ist von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40163077","since":"2014-07-10","amended_by":"BGBl. I Nr. 46/2014"} -->
+<!-- {"label":"§ 100","id":"NOR40202554","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Abschnitt 13**
 **Inkrafttreten, Übergangsbestimmungen und Vollziehung**
@@ -1054,6 +1054,7 @@ Z 1 gilt nicht, wenn der (ehemalige) Arbeitnehmer infolge der Einführung von Pe
 (13) §§ 10 Abs. 1 Z 7, 17a Abs. 2 und 45 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2007 treten mit 1. Jänner 2008 in Kraft.
 (14) § 61 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2009 tritt mit 1. Jänner 2010 in Kraft.
 (15) §§ 78 Abs. 6 und 102 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 treten mit 1. Jänner 2015 in Kraft.
+(16) § 17a Abs. 4 und 5, § 33 Abs. 3 und 4, § 34 Abs. 2 und 4, § 45 sowie § 92 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 18 Abs. 5 tritt mit Ablauf des Tages der Kundmachung außer Kraft.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12105873","since":"1992-01-01"} -->
