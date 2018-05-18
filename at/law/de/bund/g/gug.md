@@ -307,7 +307,7 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 § 29. Innerhalb von sechs Monaten nach der Eröffnung des umgestellten Grundbuchs sind unbeglaubigte Grundbuchsabschriften von den Gerichtsgebühren befreit.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40138291","since":"2012-04-21","amended_by":"BGBl. I Nr. 30/2012"} -->
+<!-- {"label":"§ 30","id":"NOR40202965","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten**
 § 30. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1981 in Kraft.
@@ -319,6 +319,7 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (7) § 5 Abs. 2a, § 8a, § 10 Abs. 2, § 18c, § 18d und § 24c Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2012 treten mit 1. Mai 2012 in Kraft.
 (8) § 8a, § 18c und § 24c Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2012 sind nur anzuwenden, soweit das Grundbuch nach § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2008 elektronisch umgeschrieben ist.
 (9) Entspricht die zum Zeitpunkt der elektronischen Umschreibung nach § 2a im Grundbuch eingetragene Schreibweise des Namens oder der Firma einer natürlichen oder juristischen Person mangels Verwendung diakritischer Zeichen nicht der tatsächlichen Schreibweise dieses Namens oder dieser Firma, so ist die Schreibweise auf Antrag zu berichtigen. Eine solche Eingabe ist von Gerichtsgebühren befreit, wenn sie keine anderen Anträge enthält und auf die Inanspruchnahme der Gebührenbefreiung nach dieser Bestimmung hingewiesen wird.
+(10) § 6a samt Überschrift in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft und ist auf Abfragen anzuwenden, die nach dem 24. Mai 2018 durchgeführt wurden.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40099954","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->
@@ -343,6 +344,15 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 **Justizverwaltungsmaßnahmen**
 **(Anm.: aus BGBl. I Nr. 76/2002 zu § 6, BGBl. Nr. 550/1980)**
 Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit 1. Jänner 2003 in Wirksamkeit gesetzt werden.
+
+## Art. 115
+<!-- {"label":"Art. 115","id":"NOR40202964","since":"2018-05-18"} -->
+
+**Artikel 115**
+**Durchführungs- und Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 32/2018 zu § 6a, BGBl. Nr. 550/1980)**
+(1) Art. 103, 104, 105, 106, 107, 108, 109, 112 und 114 dieses Bundesgesetzes dienen der Durchführung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1.
+(Anm.: Abs. 2 betrifft andere Rechtsvorschriften)
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40099955","since":"2009-01-01","amended_by":"BGBl. I Nr. 100/2008"} -->

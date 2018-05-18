@@ -219,7 +219,7 @@ begeht, sofern die Tat nicht nach einer anderen Rechtsvorschrift mit einer stren
 (3) Die im Abs. 2 genannten und die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes auf Grund zwischenstaatlicher Vereinbarungen bestehenden Grenzübergänge sind, soweit dies gemäß § 5 in Betracht kommt, innerhalb von zwei Jahren ab dem Inkrafttreten dieses Bundesgesetzes mit den hiefür vorgesehenen Tafeln zu kennzeichnen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40180818","since":"2016-05-21","amended_by":"BGBl. I Nr. 25/2016"} -->
+<!-- {"label":"§ 18","id":"NOR40202989","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt am 1. September 1996 in Kraft.
@@ -233,6 +233,7 @@ begeht, sofern die Tat nicht nach einer anderen Rechtsvorschrift mit einer stren
 (7) Die §§ 1 Abs. 1 bis 4 und 6, 3 Abs. 1 bis 4 und 6, 4 Abs. 1, 5 Abs. 1 und 2, 6 Abs. 1 und 2, 7 Abs. 2 und 3, 8 Abs. 1, 9 Abs. 2 und 3, 10 Abs. 3, 11 Abs. 2 und 3, 12, 12a samt Überschrift, 13 Abs. 1 und 2, 14 Abs. 1, 15 Abs. 1 und 2, 16 Abs. 1 Z 6 und § 21 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2013 treten mit 1. Jänner 2014 in Kraft. Die §§ 1 Abs. 5, 6 Abs. 3, 8 Abs. 2, 9 Abs. 2 und 13 Abs. 4 sowie 15 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 68/2013 treten mit Ablauf des 31. Dezember 2013 außer Kraft.
 (8) § 12a Abs. 1a und 6 sowie § 16 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2014 treten mit 1. Jänner 2015 in Kraft.
 (9) § 12a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2016 tritt mit 1. Juni 2016 in Kraft.
+(10) § 12 Abs. 2, § 12a Abs. 2, 3 und 7 sowie § 15 samt Überschrift und Eintrag im Inhaltsverzeichnis in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12065631","since":"1996-09-01"} -->
