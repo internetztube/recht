@@ -237,7 +237,7 @@ zuwiderhandelt, begeht, sofern die Tat nicht einen gerichtlich strafbaren Tatbes
 § 17. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Gesetze, sofern nicht ausdrücklich anderes bestimmt ist, in ihrer jeweils geltenden Fassung zu verstehen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40155573","since":"2013-08-07","amended_by":"BGBl. I Nr. 181/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40203124","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **In- und Außer-Kraft-Treten**
 § 18. (1) Vollziehungsmaßnahmen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an gesetzt werden, der der Kundmachung der durchzuführenden Gesetzesbestimmung folgt. Außenwirksame Vollziehungsmaßnahmen dürfen jedoch frühestens mit dem In-Kraft-Treten der durchzuführenden Gesetzesbestimmung in Kraft gesetzt werden.
@@ -246,6 +246,7 @@ zuwiderhandelt, begeht, sofern die Tat nicht einen gerichtlich strafbaren Tatbes
 (4) § 2 Abs. 2, § 3 Abs. 1, § 4 Abs. 3, § 6 Abs. 1 bis 4, § 7, § 14 Abs. 1, § 16 sowie § 20, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2009, treten mit 1. September 2009 in Kraft.
 (5) § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (6) § 9 Abs. 4, § 10 Abs. 3, § 15, § 16 samt Überschrift und § 20, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 181/2013, treten mit 1. Jänner 2014 in Kraft.
+(7) § 1 Abs. 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40047411","since":"2004-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
