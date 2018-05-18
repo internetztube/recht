@@ -332,12 +332,13 @@ Ablehnungsgründe dürfen den Zugang der Verbraucher zu Verfahren nicht erheblic
 § 30. Wer ein AS-Stellen-Zeichen führt, ohne dazu berechtigt zu sein, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 000 Euro zu bestrafen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40173812","since":"2015-08-14"} -->
+<!-- {"label":"§ 31","id":"NOR40202323","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **8. Abschnitt**
 **Schlussbestimmungen**
 **Inkrafttreten**
-§ 31. Die §§ 5 bis 19, 21 bis 23 und 25 bis 30 sind erst mit 9. Jänner 2016 anzuwenden.
+§ 31. (1) Die §§ 5 bis 19, 21 bis 23 und 25 bis 30 sind erst mit 9. Jänner 2016 anzuwenden.
+(2) § 8 Abs. 2 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft. § 31 Abs. 1 in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40173813","since":"2015-08-14"} -->

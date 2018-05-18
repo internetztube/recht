@@ -352,10 +352,11 @@ Für jedes Beiratsmitglied ist ein Ersatzmitglied zu bestellen, das das Mitglied
 § 27. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40133123","since":"2011-11-22"} -->
+<!-- {"label":"§ 28","id":"NOR40202677","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten**
-§ 28. Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+§ 28. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 6 Abs. 6 und § 15 Abs. 6 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40133124","since":"2011-11-22"} -->
