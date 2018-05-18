@@ -2353,7 +2353,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40199987","since":"2017-12-28","amended_by":"BGBl. I Nr. 163/2017"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40202646","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2384,6 +2384,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (1w) § 29 Abs. 3 und 6 treten mit 1. Oktober 2014 in Kraft. § 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2014 ist auf Selbstanzeigen, die nach dem 30. September 2014 erstattet werden, anzuwenden.
 (1x) Die §§ 8 Abs. 3, 9, 34, 36, 39 Abs. 1 lit. b und c, 51 Abs. 1 lit. c, f und g, 51a, 58, 74a, 74b, 83 Abs. 2, 99 Abs. 3a bis 6 und 120 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 treten mit 1. Jänner 2016 in Kraft. § 98 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (1y) Die §§ 22 Abs. 4, 38 und 203, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015, treten mit 1. Jänner 2016 in Kraft. Der § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015 tritt am 1. Mai 2016 in Kraft. Die §§ 47 Abs. 1, 146 Abs. 2 lit. b, 157 und 160 Abs. 1 treten am Tag nach der Kundmachung in Kraft.
+(1z) Die Überschrift vor § 56, §§ 57a bis 57d samt Überschriften und Unterhauptstücksüberschrift, § 80, § 120 Abs. 3 und 5, § 194c, § 194d Abs. 3, § 194e Abs. 2, § 195 Abs. 4 sowie § 257 Abs. 4, jeweils in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (2) Das Bundesministerium für Finanzen kann die zur Vollziehung diese Bundesgesetzes erforderlichen Verordnungen schon vor den im Abs. 1 genannten Zeitpunkten erlassen. Solche Verordnungen treten jedoch frühestens mit dem gemäß Abs. 1 in Betracht kommenden Wirksamkeitsbeginn ihrer gesetzlichen Grundlage in Kraft.
 (3) Im Art. I des Bundesgesetzes vom 17. Dezember 1957, BGBl. Nr. 286, betreffend die Verlängerung der Geltungsdauer des Bundesgesetzes, womit der Dritte Teil der Abgabenordnung abgeändert und das gerichtliche Steuerstrafverfahren geregelt wird, treten an die Stelle der Worte „30. Juni 1958“ die Worte „31. Dezember 1958“.
 (Anm.: Abs. 4 wurde durch Art. 2 § 2 Abs. 2 Z 2, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)

@@ -1006,7 +1006,7 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 (3) Maßnahmen nach Abs. 1 und 2 sind innerhalb von sechs Monaten ab dem Inkrafttreten dieser Bestimmung zulässig.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40192193","since":"2017-04-25","amended_by":"BGBl. I Nr. 52/2017"} -->
+<!-- {"label":"§ 98","id":"NOR40202958","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **§. 98.**
 (1) Die Bestimmungen des gegenwärtigen Gesetzes treten, soweit in demselben nichts anderes angeordnet ist, mit dem Beginne der Wirksamkeit der Civilprocessordnung in Kraft.
@@ -1044,6 +1044,7 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 (22) § 89c Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2016 tritt mit 1. Juni 2016 in Kraft.
 (23) § 89c Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 treten mit 1. Juli 2016 in Kraft.
 (24) Die §§ 16 Abs. 1 und 3, 25 Abs. 1, 1a und 2, 26 Abs. 2, 28 Abs. 2, 32 Abs. 2, 35, 46a, 73a Abs. 1, 78c Abs. 3 und 89 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2017 treten mit 1. Mai 2017 in Kraft. Gleichzeitig tritt § 25 Abs. 3 außer Kraft.
+(25) § 16a, § 83 samt Überschrift, § 84, § 85 und § 85a samt Überschrift, § 89f samt Überschrift, die Überschriften vor den §§ 89g und 89i, § 89p samt Überschrift, § 89q, § 91b Abs. 4 und § 91d Abs. 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. Die §§ 84, 85 und 85a in der Fassung dieses Bundesgesetzes sind auf Anträge anzuwenden, die nach dem 24. Mai 2018 angebracht werden; auf Anträge, die vor dem 25. Mai 2018 angebracht werden, sind die §§ 84 und 85 in der bisher geltenden Fassung weiterhin anzuwenden.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12016083","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
@@ -1185,3 +1186,12 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachun
 **Justizverwaltungsmaßnahmen**
 **(Anm.: aus BGBl. Nr. 343/1989, zu RGBl. Nr. 217/1896)**
 Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. August 1989 in Wirksamkeit gesetzt werden.
+
+## Art. 115
+<!-- {"label":"Art. 115","id":"NOR40202963","since":"2018-05-18"} -->
+
+**Artikel 115**
+**Durchführungs- und Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 32/2018 zu den §§ 16a, 83 bis 85a, 89f bis 89g, 89i, 89p bis 89q, 91b und 91d, RGBl. Nr 217/1896).**
+(1) Art. 103, 104, 105, 106, 107, 108, 109, 112 und 114 dieses Bundesgesetzes dienen der Durchführung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1.
+(Anm.: Abs. 2 betrifft andere Rechtsvorschrifen)
