@@ -40,14 +40,14 @@ Sonstige Bezüge gemäß § 67 Abs. 1 EStG 1972 in der Höhe bis zu 8 500 S sowi
 (2) Die Gewährung von Beihilfen berührt den Anspruch auf Unterhalt weder dem Grunde noch der Höhe nach.
 
 ## Art. 2 § 1a
-<!-- {"label":"Art. 2 § 1a","id":"NOR40074716","since":"2006-01-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"Art. 2 § 1a","id":"NOR40202727","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Anspruchsberechtigte**
 § 1a. Zur Gewährung von Schülerbeihilfen sind nach Maßgabe dieses Bundesgesetzes anspruchsberechtigt:
 - 1. österreichische Staatsbürger,
 - 2. Staatsbürger von Vertragsparteien des Übereinkommens zur Schaffung des Europäischen Wirtschaftsraumes (EWR) und von Vertragsparteien des Vertrages zur Gründung der Europäischen Gemeinschaft sowie Drittstaatsangehörige, soweit es sich aus diesen Übereinkommen ergibt,
 - 3. nicht vom Anwendungsbereich der Z 1 und 2 erfasste Schüler, wenn zumindest ein Elternteil in Österreich durch wenigstens fünf Jahre einkommensteuerpflichtig war und in Österreich den Mittelpunkt seiner Lebensbeziehungen hatte, und
-- 4. Flüchtlinge im Sinne des Artikels 1 des Abkommens über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955.
+- 4. Flüchtlinge im Sinne des Artikels 1 des Abkommens über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, in der Fassung des Protokolls über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 78/1974.
 
 ## Art. 2 § 1b
 <!-- {"label":"Art. 2 § 1b","id":"NOR40197035","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -223,11 +223,11 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 (Anm.: Abs. 11 aufgehoben durch BGBl. Nr. 640/1994)
 
 ## Art. 2 § 13
-<!-- {"label":"Art. 2 § 13","id":"NOR40150803","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"Art. 2 § 13","id":"NOR40202728","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Zuständigkeit**
 § 13. In Beihilfenangelegenheiten von Schülern ist zuständig:
-- 1. an Zentrallehranstalten (§ 3 Abs. 4 des Bundes-Schulaufsichtsgesetzes, BGBl. Nr. 240/1962, an land- und forstwirtschaftlichen Bundesschulen und höheren land- und forstwirtschaftlichen Privatschulen sowie an Forstfachschulen der Bundesminister für Unterricht, Kunst und Kultur;
+- 1. an Zentrallehranstalten (§ 3 Abs. 4 des Bundes-Schulaufsichtsgesetzes, BGBl. Nr. 240/1962, an land- und forstwirtschaftlichen Bundesschulen und höheren land- und forstwirtschaftlichen Privatschulen sowie an Forstfachschulen der Bundesminister für Bildung, Wissenschaft und Forschung;
 - 2. an den nicht unter Z 1 fallenden land- und forstwirtschaftlichen Schulen der für die Schule örtlich zuständige Landeshauptmann;
 - 3. an den Schulen für medizinische Assistenzberufe der für diese Schule örtlich zuständige Landeshauptmann;
 - 4. an den übrigen Schulen der für die Schule örtlich zuständige Landesschulrat.
@@ -393,7 +393,7 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 - 4. im übrigen der Bundesminister für Bildung.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR40197038","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40202739","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 26. (1) § 1 Abs. 7, § 3 Abs. 2, § 8 Abs. 2, § 11 Abs. 1, § 12 Abs. 9 und 11, § 13, § 16 Abs. 2, § 18 Abs. 2 sowie § 25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 186/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *) in Kraft.
 (2) § 1 Abs. 7, § 3, § 4 Abs. 2, § 5 Z 2, § 6, § 9 Abs. 1, § 10, § 11 Abs. 2, § 12 Abs. 2 bis 6 und 8 bis 10, § 18 Abs. 2 und 3 sowie § 24a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 640/1994 treten mit 1. September 1994 in Kraft.
@@ -431,6 +431,11 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 (19) Für das Inkrafttreten der durch das Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, geänderten oder eingefügten Bestimmungen gilt Folgendes:
 - 1. § 1b Abs. 1 Z 4 sowie § 25 Z 3 und 4 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 13 Z 1 und 4 tritt mit 1. Jänner 2019 in Kraft.
+(20) Die nachstehend genannten Bestimmungen in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten wie folgt in Kraft:
+- 1. § 1a Z 4 und § 13 Z 1 in der Fassung des Art. 56 Z 2 des genannten Bundesgesetzes treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 13 letzter Satz, § 15 Abs. 6, 7 und 8, § 25 sowie die Anlage treten mit 25. Mai 2018 in Kraft;
+- 3. § 13 Z 1 in der Fassung des Art. 56 Z 3 des genannten Bundesgesetzes tritt mit 1. Jänner 2019 in Kraft.
+§ 15 Abs. 5, 9 und 10 tritt mit Ablauf des 24. Mai 2018 außer Kraft.
 _____________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
