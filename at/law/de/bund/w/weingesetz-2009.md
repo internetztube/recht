@@ -906,7 +906,7 @@ begeht, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe
 § 73. Sofern in diesem Bundesgesetz nicht ausdrücklich anderes bestimmt ist, ist mit seiner Vollziehung der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, in Angelegenheiten jedoch, die den Wirkungsbereich eines anderen Bundesministers betreffen, dieser Bundesminister betraut.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40154474","since":"2013-08-15","amended_by":"BGBl. I Nr. 189/2013"} -->
+<!-- {"label":"§ 74","id":"NOR40203137","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 74. (1) Mit Inkrafttreten dieses Bundesgesetzes tritt das Weingesetz 1999 über den Verkehr mit Wein und Obstwein (Weingesetz 1999), BGBl. I Nr. 141/1999, mit Ausnahme der Verfassungsbestimmung des § 29 (Mengenbeschränkung), außer Kraft.
@@ -915,3 +915,4 @@ begeht, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe
 (4) § 71 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2013 tritt mit 13. Dezember 2014 in Kraft.
 (4) (Verfassungsbestimmung) Das Weingesetz 1999, BGBl. I Nr. 141/1999, tritt mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 177/2013 außer Kraft.
 (5) Die §§ 23 und 29 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2013 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 26a samt Überschrift in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
