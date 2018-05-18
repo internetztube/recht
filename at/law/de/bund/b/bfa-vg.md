@@ -739,7 +739,7 @@ Bei der Betrauung ist darauf zu achten, dass auszuwählende juristische Personen
 § 55. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40198515","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 56","id":"NOR40202915","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten**
 § 56. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
@@ -752,6 +752,7 @@ Bei der Betrauung ist darauf zu achten, dass auszuwählende juristische Personen
 (8) Die §§ 12a samt Überschrift, 29 Abs. 1 und Abs. 2 Z 3 bis 5, 30 Abs. 3 und 4 sowie der Eintrag im Inhaltsverzeichnis zu § 12a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2016 treten mit 1. Juni 2016 in Kraft. § 52 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2016 treten mit 1. Oktober 2016 in Kraft.
 (9) § 27 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2016 tritt mit 1. Juni 2016 in Kraft.
 (10) Die §§ 4 Abs. 2, 11 Abs. 1, 3 und 6, 17 Abs. 1, 18 Abs. 5, 21 Abs. 2a, 2b und 6, 27 Abs. 1, 28 Abs. 1 und 3, 29 Abs. 2, 30 Abs. 5, 33 Abs. 3 und 4, 34 Abs. 3 Z 4, 36 Abs. 2 sowie 52a Abs. 2 und 3, 57 Z 3 und 58 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2017 treten mit Ablauf des Tages der Kundmachung, frühestens jedoch mit 1. November 2017 in Kraft. § 11 Abs. 4 tritt mit Ablauf des Tages der Kundmachung, frühestens jedoch mit Ablauf des 31. Oktober 2017 außer Kraft. § 21 Abs. 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2017 tritt mit Ablauf des 31. Mai 2018 außer Kraft.
+(11) § 2 Abs. 2, § 13 Abs. 1, § 23 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 24 Abs. 1, 3a und 4, § 26 samt Überschrift und Eintrag im Inhaltsverzeichnis, die Überschrift zu § 27 samt Eintrag im Inhaltsverzeichnis, § 27 Abs. 1, 3, 4 und 5, § 28 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 29 Abs. 1 bis 3, § 30 Abs. 6, § 31 Abs. 3, die Überschrift zu § 32 samt Eintrag im Inhaltsverzeichnis sowie § 33 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40198516","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
