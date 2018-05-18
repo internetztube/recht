@@ -224,13 +224,14 @@ ergeben.
 § 18. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12128286","since":"2000-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40201812","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten, Außerkrafttreten von Vorschriften**
 § 19. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt
 - 1. § 10 Abs. 3 Behörden-Überleitungsgesetz, StGBl. Nr. 94/1945, und
 - 2. die Verordnung BGBl. Nr. 56/1931 außer Kraft.
+(3) § 5 Abs. 2 und 3, § 7 Abs. 1 und 4, § 8 Abs. 5 sowie § 11 Abs. 1 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12128287","since":"2000-01-01"} -->
