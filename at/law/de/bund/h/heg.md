@@ -364,8 +364,9 @@ Für diese Leistungen gelten ab 1. Juli 2016 die Bestimmungen über die Geldleis
 § 45. Die Vollziehung dieses Bundesgesetzes obliegt dem Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40190440","since":"2017-01-18","amended_by":"BGBl. I Nr. 18/2017"} -->
+<!-- {"label":"§ 46","id":"NOR40202397","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten**
 § 46. (1) Dieses Bundesgesetz tritt mit 1. Juli 2016 in Kraft. Organisatorische und personelle Maßnahmen sowie Durchführungsmaßnahmen, die für die Vollziehung erforderlich sind, können bereits mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes getroffen werden.
 (2) Die §§ 1 Abs. 7 vierter Satz, 2 Abs. 2 zweiter Satz und 43a in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2017 treten mit 1. Juli 2016 in Kraft, § 42 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2017 tritt mit 1. Jänner 2017 in Kraft.
+(3) Die Überschrift zu § 5, § 5 Abs. 2, 3 Z 2 bis 4, Abs. 4 und 5 sowie § 6 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
