@@ -854,7 +854,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 § 90. Mit der Vollziehung des § 2 Abs. 1 und 2 ist die Bundesregierung, mit der Vollziehung des § 9a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, betraut. Mit der Vollziehung der übrigen Bestimmungen mit Ausnahme des § 78 Abs. 5 letzter Halbsatz ist der Bundesminister für Inneres, hinsichtlich der §§ 9a Abs. 4, 27 Abs. 1, 39 Abs. 8 und 69 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und hinsichtlich des § 46 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport, betraut. Die Vollziehung des § 86 fällt in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40188401","since":"2016-12-08","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 91","id":"NOR40202833","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten**
 § 91. (1) Die §§ 16 Abs. 4, 31 Abs. 5 und 6, 45 Abs. 3, 48 Abs. 3, 50 Abs. 2, 52 Abs. 4 und 61 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001, treten mit 1. Jänner 2002 in Kraft.
@@ -875,6 +875,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 (12) § 29 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2012 ist auf bis zum Ablauf des 31. Dezember 2016 mit Vorsatz begangene und von Amts wegen zu verfolgende gerichtlich strafbare Handlungen anzuwenden. § 29 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2016 tritt mit 1. Jänner 2017 in Kraft und ist nur auf nach dem 31. Dezember 2016 mit Vorsatz begangene und von Amts wegen zu verfolgende gerichtlich strafbare Handlungen anzuwenden. § 31 Abs. 1 Z 2, § 34 Abs. 1 und § 36 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2016 treten mit 1. Jänner 2017 in Kraft.
 (13) § 27 Abs. 3 und 6, § 46 Abs. 3 und 4, § 54 Abs. 3, § 72 Abs. 1 sowie die Anlage 2 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2017 in Kraft.
 (14) Die Wortfolge „Ausdrucke des Wählerverzeichnisses“ und die Wortfolge „Abgabenfreiheit“ im Inhaltsverzeichnis, § 11, § 13 Abs. 3, § 14 Abs. 3, die Wortfolge „Ausdrucke des Wählerverzeichnisses“ in der Überschrift zu § 15, § 15 Abs. 1 und 4, § 19, § 22 Abs. 2, § 24 Abs. 4, § 28 Abs. 1 und 3, § 30 Abs. 4, § 83 Abs. 1 sowie die Anlage 1 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2018 in Kraft.
+(15) § 11 Abs. 1 und 5, § 15 Abs. 1, § 34 Abs. 1 sowie § 39 Abs. 8 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40188402","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->

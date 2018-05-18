@@ -171,7 +171,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 0,86 Euro)
 § 20. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 5 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport und hinsichtlich des § 19 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40188309","since":"2016-12-08","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 21","id":"NOR40202842","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 21. (1) § 9 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (2) § 5 Abs. 1 und § 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2003 treten mit 1. Jänner 2004 in Kraft.
@@ -181,6 +181,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 0,86 Euro)
 (6) § 2 Abs. 1, § 16 und § 17 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2012 treten mit 1. April 2012 in Kraft.
 (7) § 6 Abs. 2 und § 6 Abs. 3 lit. c in der Fassung BGBl. I Nr. 115/2013 treten mit 1. Jänner 2014 in Kraft.
 (8) §§ 6 und 16 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2018 in Kraft.
+(9) § 6 Abs. 3 und § 19 Abs. 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40129439","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
