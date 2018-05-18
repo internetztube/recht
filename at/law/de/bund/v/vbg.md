@@ -3852,7 +3852,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40216153","since":"2018-05-17","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 100","id":"NOR40216152","since":"2018-05-18","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -4157,6 +4157,7 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 - 3. § 46a Abs. 8 mit 1. September 2019.
 (80) § 73 Abs. 3a und 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2017 tritt mit 1. Jänner 2018 in Kraft und mit Ablauf des 31. Dezember 2018 außer Kraft.
 (81) § 4a Abs. 1 Z 3 und 4, § 68 Abs. 1a und 7, § 69 Abs. 7 Z 1, § 74 Abs. 2 Z 3 sowie § 75 Abs. 1, 3, 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 treten mit 8. Jänner 2018 in Kraft.
+(82) Das Inhaltsverzeichnis sowie § 3 Abs. 4 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft; gleichzeitig treten die §§ 96 und 96a samt Überschriften außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
