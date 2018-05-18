@@ -157,7 +157,7 @@ zu leisten.
 § 8j. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung von Versorgungsleistungen und Beträgen für das Jahr 2018 mit dem Faktor 1,022 vorzunehmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40149328","since":"2013-04-18","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40202402","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 9. (1) Dieses Bundesgesetz tritt mit 1. August 1973 in Kraft.
 (2) § 8b in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 1998 in Kraft.
@@ -171,6 +171,7 @@ zu leisten.
 (6) Die §§ 2 Abs. 1 lit. c Z 1, 3 Abs. 3 und 5, 8e und 8f in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2005 und die Aufhebung der §§ 4 und 4a treten mit 1. Juli 2005 in Kraft.
 (7) (Verfassungsbestimmung) § 3 Abs. 1 tritt mit Ablauf des Monats der Kundmachung des Bundesgesetzes BGBl. I Nr. 59/2013 außer Kraft.
 (8) Die §§ 3 Abs. 2 und 3 sowie 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 treten mit 1. Jänner 2014 in Kraft.
+(9) § 3 Abs. 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12131787","since":"1992-01-01","amended_by":"BGBl. Nr. 278/1991"} -->
