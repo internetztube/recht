@@ -867,7 +867,7 @@ ist.
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung, sofern aber Landeslehrerinnen oder Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, die Bundesministerin oder der Bundesminister für Nachhaltigkeit und Tourismus betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40199674","since":"2017-12-29","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 45","id":"NOR40202226","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -941,6 +941,7 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 - 2. § 11 Abs. 1 Z 5 lit. c in der Fassung des Art. 38 Z 4 des Bundesgesetzes BGBl. I Nr. 138/2017 und § 13 Abs. 1 Z 3 lit. b mit 1. September 2016,
 - 3. § 4 Abs. 1a, § 11 Abs. 1a, § 13 Abs. 1a, die Neugliederung des § 42 in Z 1 bis 9, § 42 Z 1, 4 bis 7 und 9 und § 42s samt Überschriften mit 1. September 2018,
 - 4. § 11 Abs. 1 Z 5 Einleitungsteil und lit. a bis c in der Fassung des Art. 38 Z 3 des Bundesgesetzes BGBl. I Nr. 138/2017, § 35 Abs. 4 Z 2 und § 42 Z 2, 3 und 8 mit 1. Jänner 2019.
+(43) § 9 Abs. 2 lit. f, n und o sowie Abs. 3 lit. i, n und o, § 10a Abs. 1 und 3 sowie § 14 Abs. 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40053727","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->

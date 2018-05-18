@@ -918,7 +918,7 @@ In der Umlagenordnung kann ferner vorgesehen werden, dass die Beiträge der Rech
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40196805","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->
+<!-- {"label":"§ 60","id":"NOR40203061","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **X. Abschnitt**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Jänner 2016**
@@ -931,6 +931,7 @@ In der Umlagenordnung kann ferner vorgesehen werden, dass die Beiträge der Rech
 (7) Hat die Änderung des § 39 Abs. 1 durch das Berufsrechts-Änderungsgesetzes 2016 eine Verringerung der Zahl der Delegierten der Vertreterversammlung aus dem Kreis der Rechtsanwälte zur Folge, so hat eine entsprechende Neuwahl nach § 24 Abs. 1 Z 4 spätestens in der ersten nach dem 31. Dezember 2016 stattfindenden Plenarversammlung der betreffenden Rechtsanwaltskammer zu erfolgen. Bis zu einer solchen Neuwahl bleiben die Amtsdauer und die Befugnisse der zuvor gewählten Delegierten unberührt.
 (8) §§ 10b und 28 Abs. 1 lit. o in der Fassung des 2. Erwachsenenschutz-Gesetzes, BGBl. I Nr. 59/2017 (2. ErwSchG), treten mit 1. Jänner 2018, § 1 und § 23 Abs. 2a in der Fassung des 2. Erwachsenenschutz-Gesetzes, BGBl. I Nr. 59/2017 (2. ErwSchG), treten mit 1. Juli 2018 in Kraft. Ein Rechtsanwalt kann sich nach dem 31. Dezember 2017 in die Liste nach § 28 Abs. 1 lit. o eintragen lassen. Die Rechtsanwaltskammer hat nach dem 30. Juni 2018 die Prüfung im Sinn des § 23 Abs. 2a in der Fassung des 2. ErwSchG vorzunehmen.
 (9) § 8b Abs. 6 dritter Satz, § 8f Abs. 2 Z 7 und § 53 Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2017 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
+(10) § 9 Abs. 3a, § 10a Abs. 8, § 23 Abs. 4a, § 36 Abs. 1 Z 5 bis 9, Abs. 1a und Abs. 6 sowie § 37 Abs. 1 Z 7 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40196807","since":"2017-09-16"} -->
@@ -1171,3 +1172,12 @@ Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1
 (Anm.: Z 5 bis 10 betreffen andere Rechtsvorschriften)
 - 11. Die Art. 44 (Bundesgesetz über den freien Dienstleistungsverkehr und die Niederlassung von europäischen Rechtsanwälten in Österreich) und 75 Z 1, 4 und 5 (§§ 1 Abs. 3, 30 Abs. 5 und 34 Abs. 6 Rechtsanwaltsordnung) treten mit In-Kraft-Treten des Abkommens zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten und der Schweizerischen Eidgenossenschaft über die Freizügigkeit in Kraft.
 (Anm.: Z 12 bis 30 betreffen andere Rechtsvorschriften)
+
+## Art. 115
+<!-- {"label":"Art. 115","id":"NOR40203062","since":"2018-05-18"} -->
+
+**Artikel 115**
+**Durchführungs- und Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 32/2018 zu den §§ 9, 10a, 23, 36, und 37, RGBl. Nr. 96/1868)**
+(1) Art. 103, 104, 105, 106, 107, 108, 109, 112 und 114 dieses Bundesgesetzes dienen der Durchführung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1.
+(Anm.: Abs. 2 betrifft andere Rechtsvorschriften)
