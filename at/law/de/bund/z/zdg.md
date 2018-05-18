@@ -966,7 +966,7 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (11) Mit Ablauf des 31. Dezember 2013 beim Zivildienstbeschwerderat anhängige Verfahren werden ab 1. Jänner 2014 vom Unabhängigen Beirat für Zivildienstbeschwerdeangelegenheiten weitergeführt.
 
 ## § 76c
-<!-- {"label":"§ 76c","id":"NOR40176867","since":"2015-12-29","amended_by":"BGBl. I Nr. 146/2015"} -->
+<!-- {"label":"§ 76c","id":"NOR40202754","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 76c. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 23, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 (2) § 3, § 4 Abs. 1, § 4 Abs. 5 und 5a, § 5 Abs. 1 bis 4 und 6, § 5a, § 6 Abs. 1 bis 4, § 7 Abs. 2 bis 5, § 14 Z 3, § 21 Abs. 1, 4 und 5, § 23a Abs. 1 Z 2, § 34b, § 43 Abs. 2 Z 4, § 51 Abs. 1, § 56 Abs. 1, Abschnitt IXa und § 76 in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
@@ -1002,6 +1002,7 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (32) (Verfassungsbestimmung) § 12c in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2013 tritt mit 1. Oktober 2013 in Kraft.
 (33) (Verfassungsbestimmung) § 12c in der Fassung des Bundesgesetzes BGBl. I Nr. 146/2015 tritt mit 1. Jänner 2016 in Kraft. Gleichzeitig tritt § 12b außer Kraft. Auf Personen, die am 31. Dezember 2015 einen Auslandsdienst nach § 12b des Zivildienstgesetzes 1986 leisten, ist § 12b in der an diesem Tag geltenden Fassung weiterhin anzuwenden.
 (34) § 77 Abs. 1 Z 5a tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
+(35) § 5 Abs. 2 bis 4, § 6 Abs. 4 und 5, § 31 Abs. 3, § 34b Abs. 1, die Überschrift zu Abschnitt IXa, § 57a Abs. 1, 1a, 2, 3 und 5 bis 7 sowie § 76b Abs. 12 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. Gleichzeitig treten § 8 Abs. 7, § 21 Abs. 5 und § 34b Abs. 3 außer Kraft.
 
 ## § 76d
 <!-- {"label":"§ 76d","id":"NOR12065711","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
