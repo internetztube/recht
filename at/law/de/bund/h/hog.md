@@ -192,9 +192,10 @@ soweit es sich um Fälle gemäß § 1 Abs. 2 handelt
 § 19b. Bei Anträgen nach der neuen Rechtslage des § 1 Abs. 1, 2, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2018 beginnt der einjährige Fristenlauf des § 5 Abs. 1 mit 1. Juli 2018. Verfahren, die aufgrund der bisherigen Rechtslage abweisend entschieden wurden, sind, sofern sich aus der nunmehrigen Rechtslage ein Anspruch erkennen lässt, von amtswegen vom ursprünglichen Entscheidungsträger neu zu entscheiden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40193709","since":"2017-07-01"} -->
+<!-- {"label":"§ 20","id":"NOR40202400","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten**
 § 20. (1) (Verfassungsbestimmung) § 2 Abs. 3 und § 15 samt Überschrift dieses Bundesgesetzes treten mit 1. Juli 2017 in Kraft.
 (2) Die übrigen Bestimmungen dieses Bundesgesetzes treten mit 1. Juli 2017 in Kraft.
 (3) Organisatorische und personelle Maßnahmen sowie Durchführungsmaßnahmen, die für die Vollziehung erforderlich sind, können bereits mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes getroffen werden.
+(4) Die Überschrift zu § 11, § 11 Abs. 1, 3 und 4 Z 2 bis 5 sowie § 12 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
