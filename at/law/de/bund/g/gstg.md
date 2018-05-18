@@ -393,11 +393,12 @@ konstituiert. Beide Beiräte sind bei ihrer Tätigkeit unabhängig und weisungsf
 § 36. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40185620","since":"2017-01-01"} -->
+<!-- {"label":"§ 37","id":"NOR40202655","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Inkrafttreten**
 § 37. (1) Mit Ausnahme des § 33 tritt dieses Bundesgesetz mit 1. Jänner 2017 in Kraft.
 (2) Die für die Aufnahme der Tätigkeit der Bundesanstalt erforderlichen organisatorischen und personellen Maßnahmen können bereits mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes getroffen werden (§ 33).
+(3) § 29 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40185621","since":"2017-01-01"} -->
