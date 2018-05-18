@@ -234,7 +234,7 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 § 13c. Über Beschwerden gegen Bescheide nach diesem Bundesgesetz entscheidet das Landesverwaltungsgericht.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40166672","since":"2014-12-30","amended_by":"BGBl. I Nr. 107/2014"} -->
+<!-- {"label":"§ 14","id":"NOR40203073","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Schlußbestimmungen**
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Oktober 1968 in Kraft.
@@ -255,6 +255,7 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 (12) § 2 Abs. 1 Z 4 und Abs. 3, § 3 Abs. 1, 2a und 4a, § 4 Abs. 1, 2 und 5, § 5 Abs. 2, § 6 Z 1 und 2, § 7, § 9a Abs. 1 Z 1, § 11a, § 12, § 13b Abs. 1, 2 und 3 sowie § 13c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig tritt § 10 Abs. 4 außer Kraft.
 (12) Die §§ 10 Abs. 1a und 1b, sowie 11 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 treten mit 1. Jänner 2014 in Kraft.
 (13) Die §§ 10a, 10b Abs. 1 und 2, 11 Abs. 5 und 14b in der Fassung des Bundesgesetzes, BGBl. I Nr. 107/2014, treten mit 1. April 2015 in Kraft.
+(14) § 1 Abs. 2 und 3, § 8 Abs. 1, 2 und 5, § 9 Abs. 1 Z 2a und 2b, § 9a Abs. 1 Z 5 und 6, § 10 Abs. 1a und 4, § 10a Abs. 1 und 3, § 10b Abs. 1 und 2, § 11 Abs. 6, § 12 samt Überschrift, § 13a samt Überschrift sowie § 14a Abs. 1 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40138139","since":"2012-04-27","amended_by":"BGBl. I Nr. 29/2012"} -->
@@ -282,3 +283,12 @@ Auskunft über die gemäß § 2 Abs. 1a gekennzeichnete Verurteilungen sowie Dat
 **Übergangsbestimmung**
 **(Anm.: aus BGBl. I Nr. 112/2007, zu § 2, BGBl. Nr. 277/1968)**
 Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+
+## Art. 115
+<!-- {"label":"Art. 115","id":"NOR40203042","since":"2018-05-18"} -->
+
+**Artikel 115**
+**Durchführungs- und Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 32/2018 zu den §§ 1, 8 bis 9b, 10 bis 11, 12, 13a und 14, BGBl. Nr. 277/1968)**
+(Anm.: Abs. 1 bezieht sich auf andere Rechtsvorschriften)
+(2) Art. 101, 102, 110, 111 und 113 dieses Bundesgesetzes dienen der Umsetzung der Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, ABl. Nr. L 119 vom 4.5.2016 S. 89.
