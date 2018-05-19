@@ -357,11 +357,12 @@ language_status: "official"
 § 37. Die Personenstandsbücher sind gemäß § 61 Abs. 4 PStG 2013 bis 1. November 2014 weiterzuführen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40191900","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+<!-- {"label":"§ 38","id":"NOR40202393","since":"2018-05-19","amended_by":"BGBl. II Nr. 104/2018"} -->
 
 **Inkrafttreten**
 § 38. (1) Diese Verordnung tritt mit 1. November 2013 in Kraft. Für die Weiterführung der Personenstandsbücher nach § 37 gilt die Verordnung des Bundesministers für Inneres vom 14. November 1983 zur Durchführung des Personenstandsgesetzes (Personenstandsverordnung – PStV), BGBl. Nr. 629/1983, einschließlich der Anlagen. Dies gilt insbesondere auch für die damit im Zusammenhang stehenden Verständigungen und Übermittlungen, wie etwa an die Bundesanstalt Statistik Österreich.
 (2) § 5 Abs. 3, § 11 Abs. 2, § 13 Abs. 1 Z 2, § 14, § 28 Abs. 1 und 4 und § 33 Abs. 1 Z 2 sowie die Anlagen 1 bis 10a in der Fassung der Verordnung BGBl. II Nr. 87/2017 treten mit 1. April 2017 in Kraft.
+(3) § 2 Abs. 6, § 14, § 15 Abs. 2, § 16 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 17 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 18 Abs. 1, §§ 19 bis 21, § 22 Abs. 1 und 2, § 23 Abs. 3, § 24 Abs. 1 und 4, § 25 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 26 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 27, § 33 Abs. 1, 2 und 5 sowie § 34 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 104/2018 treten mit 25. Mai 2018 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40191907","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
