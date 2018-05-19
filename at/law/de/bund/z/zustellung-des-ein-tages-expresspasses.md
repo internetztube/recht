@@ -12,6 +12,11 @@ language_status: "official"
 
 # Zustellung des Ein – Tages – Expresspasses
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR40202375","since":"2018-05-19","amended_by":"BGBl. II Nr. 104/2018"} -->
+
+§ 2. § 1 in der Fassung der Verordnung BGBl. II Nr. 104/2018 tritt mit 25. Mai 2018 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40115874","since":"2010-03-10"} -->
 
