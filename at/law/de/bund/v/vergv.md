@@ -140,9 +140,10 @@ language_status: "official"
 § 18. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40099384","since":"2008-06-21","amended_by":"BGBl. II Nr. 218/2008"} -->
+<!-- {"label":"§ 19","id":"NOR40202422","since":"2018-05-19","amended_by":"BGBl. II Nr. 104/2018"} -->
 
 **In- und Außer-Kraft-Treten**
 § 19. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft, gleichzeitig tritt die Vereinsdatensicherheitsmaßnahmen-Verordnung, BGBl. II Nr. 443/2003, außer Kraft.
 (2) Bereits auf Grund der Vereinsdatensicherheitsmaßnahmen-Verordnung benannte Verantwortliche gelten als nach dieser Verordnung benannt und erteilte Zertifikate als nach dieser Verordnung erteilt. Ebenso bleiben Datensicherheitsmaßnahmen, die bereits für den Aufbau des ZVR ergriffen wurden, in Geltung.
 (3) Die §§ 4 und 7 in der Fassung der Verordnung BGBl. II Nr. 218/2008 treten mit 1. Juli 2008 in Kraft.
+(4) Die Promulgationsklausel, § 1, § 4, § 5 samt Überschrift, § 6, § 8 samt Überschrift, § 9 Abs. 1, § 10, § 11, § 12 Abs. 3, § 13 Abs. 1 und 4, § 14 samt Überschrift, § 15 samt Überschrift sowie § 16 in der Fassung der Verordnung BGBl. II Nr. 104/2018 treten mit 25. Mai 2018 in Kraft; gleichzeitig treten § 3 samt Überschrift, § 12 Abs. 4 sowie § 17 samt Überschrift außer Kraft.
