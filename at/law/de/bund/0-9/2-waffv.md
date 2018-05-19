@@ -145,7 +145,7 @@ language_status: "official"
 (7) Eine Bescheinigung gemäß §§ 39 und 40 WaffG hat inhaltlich dem Muster der Anlage 10 zu entsprechen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40192062","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+<!-- {"label":"§ 16","id":"NOR40202343","since":"2018-05-19","amended_by":"BGBl. II Nr. 104/2018"} -->
 
 **Inkrafttreten**
 § 16. (1) § 1 tritt für Bundespolizeidirektionen mit 1. Jänner 1999 in Kraft.
@@ -154,6 +154,7 @@ language_status: "official"
 (4) Der Zeitpunkt gemäß § 58 Abs. 1 WaffG, ab dem die Registrierungspflicht gemäß § 33 Abs. 1 WaffG eintritt, ist der 1. Oktober 2012; die §§ 3 Abs. 3, 7 Abs. 1 und 8 bis 15 sowie die Anlagen 1 bis 10 in der Fassung der Verordnung BGBl. II Nr. 301/2012, treten zu diesem Zeitpunkt in Kraft.
 (5) § 14 sowie die Anlage 3 in der Fassung der Verordnung BGBl. II Nr. 166/2014 treten am 1. Juli 2014 in Kraft.
 (6) § 12 Abs. 1 sowie Anlage 6 in der Fassung der Verordnung BGBl. II Nr. 87/2017 treten mit 1. April 2017 in Kraft.
+(7) § 8 Abs. 2, 4, 6 bis 9, § 9, § 10 Abs. 3 und 4 sowie § 11 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 104/2018 treten mit 25. Mai 2018 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40142347","since":"2012-10-01","amended_by":"BGBl. II Nr. 301/2012"} -->
