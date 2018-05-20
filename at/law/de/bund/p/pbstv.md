@@ -131,23 +131,13 @@ Die Weiterbildung gemäß Z 1 wird von der Bundeskammer der Architekten und Inge
 (3) Der Landeshauptmann hat den zur wiederkehrenden Begutachtung ermächtigten Stellen eine Begutachtungsstellennummer zuzuweisen. Auf Antrag hat der Landeshauptmann auch den in § 57a Abs. 1b KFG 1967 genannten Stellen eine Begutachtungsstellennummer zuzuweisen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40100079","since":"2008-07-09","amended_by":"BGBl. II Nr. 240/2008"} -->
+<!-- {"label":"§ 6","id":"NOR40200982","since":"2018-05-20","amended_by":"BGBl. II Nr. 65/2018"} -->
 
 **Begutachtungsplakette**
-§ 6. (1) Die Begutachtungsplaketten gemäß § 57a Abs. 5 KFG 1967 müssen unbeschadet der Fälle des Abs. 2 nach dem Muster 1 der Anlage 4 (grün) ausgeführt sein.
-(2) Für
-- 1. Elektrofahrzeuge,
-- 2. Fahrzeuge der Klasse M1 und N1, die den Bestimmungen des § 1d Abs. 1 Z 3 der Kraftfahrgesetz-Durchführungsverordnung (KDV) 1967 in der Fassung der Verordnung BGBl. Nr. 214/1995 (40. Novelle zur KDV 1967) sowie
-- 3. Fahrzeuge der Klasse M1 und N1, die den Bestimmungen des § 1d Abs. 1 Z 3 Kategorie A der Kraftfahrgesetz-Durchführungsverordnung (KDV) 1967 in der Fassung der Verordnung BGBl. Nr. 362/1987 (22. Novelle zur KDV 1967), wobei für Fahrzeuge mit Selbstzündungsmotor, die vor dem 31. Dezember 1986 genehmigt worden sind, ein NOx-Wert von 0,93 g/km maßgebend ist, entsprechen,
-- 4. Fahrzeuge der Klasse L, die folgende Abgasgrenzwerte nicht überschreiten:
-/Dokumente/Bundesnormen/NOR40100079/image001.png
-- 5. Kraftfahrzeuge mit einem höchsten zulässigen Gesamtgewicht von mehr als 3 500 kg, die den Bestimmungen des § 1d Abs. 1 Z 5 der Kraftfahrgesetz-Durchführungsverordnung (KDV) 1967 in der Fassung der Verordnung BGBl. II Nr. 80/1997 (42. KDV- Novelle) entsprechen, und
-- 6. Anhänger
-müssen Begutachtungsplaketten nach dem Muster 2 der Anlage 4 (weiß) ausgeführt sein. Bestehen Bedenken, ob das Fahrzeug in eine der oben angeführten Kategorien fällt, so ist eine Begutachtungsplakette gemäß Abs. 1 (Muster 1 der Anlage 4) anzubringen.
+§ 6. (1) Die Begutachtungsplaketten gemäß § 57a Abs. 5 KFG 1967 müssen nach dem Muster der Anlage 4 (weiß) ausgeführt sein. Begutachtungsplaketten für historische Fahrzeuge müssen nach dem Muster der Anlage 4a (rot) ausgeführt sein.
+(Anm.: Abs. 2 aufgehoben durch Z 12, BGBl. I Nr. 65/2018)
 (3) Auf den Begutachtungsplaketten ist das Kennzeichen des Fahrzeuges in dem am Kopf der Plakette befindlichen weißen Feld durch Lochmarkierung anzubringen.
 (4) Wurde die an einem Fahrzeug angebrachte Begutachtungsplakette zerstört oder unlesbar, so ist dem Zulassungsbesitzer auf Verlangen von einer ermächtigten Stelle eine Ersatzplakette auszufolgen oder am Fahrzeug anzubringen. Allfällige Einschränkungen des Ermächtigungsumfanges sind dabei unbeachtlich. Wurde die seinerzeitige Begutachtung von einer anderen ermächtigten Stelle durchgeführt, so ist eine Kopie des Begutachtungsformblattes als Nachweis darüber abzulegen.
-_____________________________________________________________________
-**) für Fahrzeuge mit Dieselmotor
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40172665","since":"2015-07-20","amended_by":"BGBl. II Nr. 200/2015"} -->
@@ -168,7 +158,7 @@ _____________________________________________________________________
 - 7. sie muß die Prüfvorschrift nach Anlage 5 erfüllen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40172666","since":"2015-07-20","amended_by":"BGBl. II Nr. 200/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40200983","since":"2018-05-20","amended_by":"BGBl. II Nr. 65/2018"} -->
 
 **Ermächtigung zur Herstellung von Begutachtungsplaketten**
 § 8. (1) Die Ermächtigung zur Herstellung von Begutachtungsplaketten (§ 57a Abs. 7 KFG 1967) kann nur erteilt werden, wenn der Antragsteller die Gewerbeberechtigung zur Ausübung des Gewerbes der Schilderhersteller und des Gewerbes der Kunststoffverarbeiter besitzt. Bei juristischen Personen muß der gewerberechtliche Geschäftsführer diese Voraussetzungen erfüllen.
@@ -181,7 +171,7 @@ _____________________________________________________________________
 - 4.2 Organisation und Leitung von Produktionen, die hohen Sicherheitsanforderungen unterliegen,
 - 4.3 geordnete und kontrollierte Bestell- und Lieferorganisation.
 (3) Der Hersteller der Begutachtungsplakette hat in diese über Anordnung der bestellenden Behörde das Kennzeichen der mit der Begutachtungsplakette gemeinsam zu liefernden Kennzeichentafel in die Begutachtungsplakette einzuperforieren und der Kennzeichentafel beizupacken. Der Hersteller der Begutachtungsplakette hat den von ihm belieferten Behörden kostenlos eine Maschine zum Anbringen der Kennzeichenperforation beizustellen und diese kostenlos zu warten und betriebsfähig zu halten sowie für die Dauer dieser Arbeiten unentgeltlich eine Ersatzmaschine zur Verfügung zu stellen. Der Hersteller der Begutachtungsplakette hat weiters in angemessenem Zeitraum den ermächtigten Stellen kostenlos eine Software zur Erfassung der Daten des Begutachtungsformblattes zur Verfügung zu stellen und für erforderliche Anpassungen und Aktualisierungen dieser Software zu sorgen. Diese Software muss auch die erforderlichen Applikationen für die im Rahmen der Qualitätssicherung durchzuführenden Revisionen des Landeshauptmannes aufweisen. Diese Leistungen sind Bestandteil der Herstellungskosten.
-(4) Das Entgelt für den Hersteller wird mit 1,90 Euro pro Begutachtungsplakette festgesetzt.
+(4) Das Entgelt für den Hersteller wird mit 1,90 Euro pro Begutachtungsplakette festgesetzt. Werden ausschließlich rote Begutachtungsplaketten bestellt, so können bei einer Bestellmenge von bis zu 100 Stück auch angemessene Versandkosten verrechnet werden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40129684","since":"2011-06-30","amended_by":"BGBl. II Nr. 207/2011"} -->
@@ -195,7 +185,7 @@ _____________________________________________________________________
 (3) Das Anbringen mehrerer Begutachtungsplaketten an einem Fahrzeug nebeneinander oder aufeinander ist unzulässig.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40200984","since":"2018-04-10","amended_by":"BGBl. II Nr. 65/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40200991","since":"2018-05-20","amended_by":"BGBl. II Nr. 65/2018"} -->
 
 **3. Abschnitt**
 **Durchführung der Überprüfung und Begutachtung von Fahrzeugen**
@@ -218,10 +208,22 @@ Diese Position ist nicht vorschriftsmäßig bzw. entspricht nicht dem genehmigte
 (5) Bei Prüfungen an Ort und Stelle gemäß § 58 KFG 1967 ist bezüglich der Mängelbeurteilung nach Abs. 2 und 3 sowie Anlage 6 vorzugehen. Im darüber ausgestellten Gutachten ist bei den festgestellten Mängeln jeweils anzugeben, ob der Mangel für den Lenker vor Antritt bzw. während der Fahrt erkennbar war und ob der Mangel in die Verantwortung des Zulassungsbesitzers fällt.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40050680","since":"2004-03-02","amended_by":"BGBl. II Nr. 101/2004"} -->
+<!-- {"label":"§ 10a","id":"NOR40200985","since":"2018-05-20","amended_by":"BGBl. II Nr. 65/2018"} -->
 
 **Technische Unterwegskontrollen**
-§ 10a. Bei technischen Unterwegskontrollen gemäß § 58 Abs. 2a KFG 1967 sind einer, mehrere oder alle der im Prüfbericht gemäß Anlage 6a vorgesehenen Prüfpunkte zu überprüfen. Die Zuordnung und Beurteilung festgestellter Mängel richtet sich nach § 10. Das Ergebnis der Prüfung ist im Prüfbericht festzuhalten. Die Inhalte des Prüfberichtes müssen dem Muster der Anlage 6a entsprechen. Werden bei der Überprüfung der Abgasemissionen oder der Bremsanlage auch Messungen durchgeführt, so sind auch die Messergebnisse im Prüfbericht festzuhalten. Die für die technischen Unterwegskontrollen eingesetzten Prüforgane müssen mindestens die persönlichen Voraussetzungen des § 3 für die geeigneten Personen erfüllen.
+§ 10a. (1) Bei technischen Unterwegskontrollen gemäß § 58a KFG 1967 sind einer, mehrere oder alle der im Prüfbericht gemäß Anlage 6a vorgesehenen Prüfpunkte zu überprüfen. Die Zuordnung und Beurteilung festgestellter Mängel richtet sich nach § 10. Das Ergebnis der Prüfung ist im Prüfbericht festzuhalten. Die Inhalte des Prüfberichtes müssen dem Muster der Anlage 6a entsprechen. Werden bei der Überprüfung der Abgasemissionen oder der Bremsanlage auch Messungen durchgeführt, so sind auch die Messergebnisse im Prüfbericht festzuhalten. Die für die technischen Unterwegskontrollen eingesetzten Prüforgane müssen mindestens die persönlichen Voraussetzungen des § 3 für die geeigneten Personen erfüllen.
+(2) Wird im Zuge einer technischen Unterwegskontrolle auch eine Kontrolle der Ladungssicherung vorgenommen, so ist diese von besonders geschulten Organen des öffentlichen Sicherheitsdienstes oder besonders geschulten Prüforganen unter Beachtung der Vorgaben des § 101 Abs. 1 lit. e KFG 1967 durchzuführen. Das Kontrollverfahren besteht aus einer Sichtprüfung der ordnungsgemäßen Anwendung geeigneter Maßnahmen in dem Umfang, der zur Sicherung der Ladung erforderlich ist; zusätzlich oder alternativ kann eine Messung der Zugkräfte, eine Berechnung der Wirksamkeit der Sicherung und, falls zutreffend, eine Prüfung der Bescheinigungen erfolgen.
+(3) Grundsätzlich ist bei der Ladungssicherung zu beachten, dass die Ladungssicherung folgenden, beim Beschleunigen bzw. Abbremsen des Fahrzeugs auftretenden Kräften standhält:
+- 1. in Fahrtrichtung dem 0,8-Fachen des Gewichts der Ladung,
+- 2. in seitlicher Richtung dem 0,5-Fachen des Gewichts der Ladung,
+- 3. entgegen der Fahrtrichtung dem 0,5-Fachen des Gewichts der Ladung,
+und dass sie generell das Kippen oder Umstürzen der Ladung verhindert.
+(4) Festgestellte Mängel bei der Ladungssicherung sind in eine der folgenden Mängelgruppen einzustufen:
+- 1. Geringer Mangel: ein geringer Mangel liegt vor, wenn die Ladung zwar sachgerecht gesichert ist, aber möglicherweise ein Sicherheitshinweis angezeigt ist.
+- 2. Erheblicher Mangel: ein erheblicher Mangel liegt vor, wenn die Ladung nur unzureichend gesichert ist und eine erhebliche Verlagerung oder ein Umkippen der Ladung oder von Ladungsteilen möglich ist.
+- 3. Gefährlicher Mangel: Ein gefährlicher Mangel liegt vor, wenn die Verkehrssicherheit aufgrund der Gefahr des Verlusts der Ladung oder von Ladungsteilen oder aufgrund einer von der Ladung unmittelbar ausgehenden Gefahr unmittelbar beeinträchtigt ist oder wenn Menschen unmittelbar gefährdet werden.
+Treten mehrere Mängel gleichzeitig auf, wird die Beförderung in die jeweils höchste Mängelgruppe eingestuft. Falls sich bei mehreren gleichzeitig auftretenden Mängeln die Wirkungen aufgrund des Zusammenwirkens dieser Mängel voraussichtlich gegenseitig verstärken, ist die Beförderung in die nächsthöhere Mängelgruppe einzustufen.
+(5) Bei der Bewertung der Mängel kann nach den Vorgaben der Tabelle 1 des Anhang III zur Richtlinie 2014/47/EU über die technische Unterwegskontrolle der Verkehrs- und Betriebssicherheit von Nutzfahrzeugen, die in der Union am Straßenverkehr teilnehmen, und zur Aufhebung der Richtlinie 2000/30/EG, ABl. Nr. L 127 vom 29.04.2014 S. 134 (auf Seite 201 bis 206 wiedergegeben) vorgegangen werden, wobei die in dieser Tabelle 1 aufgeführten Werte lediglich Richtwerte darstellen und im Rahmen einer Einzelfallbeurteilung als Richtschnur zur Einstufung des gegebenen Mangels unter Berücksichtigung der besonderen Umstände – abhängig insbesondere von der Art der Ladung und vom Ermessen des Prüfers/des Prüforgans – dienen sollten.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40172668","since":"2015-07-17","amended_by":"BGBl. II Nr. 200/2015"} -->
@@ -369,7 +371,7 @@ Die für die ordnungsgemäße Durchführung der Prüfungen geeigneten Personen m
 (3) Der Landeshauptmann hat über alle Revisionen Aufzeichnungen zu führen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40200986","since":"2018-04-10","amended_by":"BGBl. II Nr. 65/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40200992","since":"2018-05-20","amended_by":"BGBl. II Nr. 65/2018"} -->
 
 **6. Abschnitt**
 **Schlußbestimmungen**
@@ -434,63 +436,72 @@ Ab 1. Jänner 2010 ermächtigte Stellen dürfen Geräte gemäß Anlage 2a Z 5 ni
 (Anm.: Anlage (Formular) und die Änderung, BGBl. II Nr. 240/2008, sind als PDF dokumentiert.)
 
 ## Anl. 2a
-<!-- {"label":"Anl. 2a","id":"NOR40116770","since":"2010-03-12","amended_by":"BGBl. II Nr. 83/2010"} -->
+<!-- {"label":"Anl. 2a","id":"NOR40200988","since":"2018-05-20","amended_by":"BGBl. II Nr. 65/2018"} -->
 
-| Anlage 2a (§ 1 Abs. 1, § 4) Einrichtungen für die besondere Überprüfung/wiederkehrende Begutachtung: 1. Eine Prüfhalle oder einen für die Aufnahme eines Fahrzeuges ausreichenden Begutachtungsplatz, der für landwirtschaftliche selbstfahrende Arbeitsmaschinen nicht gedeckt sein muss; 2. für jede Prüfstraße eine Hebebühne oder Prüfgrube ausreichender Größe mit geeigneten Beleuchtungsvorrichtungen und, soweit dies erforderlich ist, Belüftungsvorrichtungen sowie eine Vorrichtung für das Anheben eines Fahrzeuges an einer Achse; 3. ein Rollenbremsprüfstand mit Anzeige- und Aufzeichnungsmöglichkeit der Bremskräfte, Pedalkraft und des Überdruckes bei Druckluftbremsanlagen, der folgende Eigenschaften besitzt: a) Messbereich: Bei Geräten mit analogen Anzeigen darf der Messbereich pro Rad bei Achslasten von nicht mehr als 2 500 kg eine Bremskraft von 8 000 N und bei Achslasten von nicht mehr als 13 000 kg von 40 000 N nicht überschreiten. b) Messgenauigkeit bei der Kalibrierung: Die Fehlergrenze für die Anzeige und Aufzeichnung der Bremskräfte beträgt im gesamten Messbereich +-3 vH bezogen auf den Skalenendwert. Die Anzeigen beider Bremskräfte dürfen bei gleicher Messgröße um höchstens +-2 vH bezogen auf den Skalenendwert voneinander abweichen. c) Nullpunkt: Bei Geräten mit analogen Anzeigen muss der Nullpunkt der Anzeige der Bremskraft am Prüfstand einstellbar sein. d) Anzeigewert: Die Anzeige des Messwertes muss während der Prüfung aus dem Fahrzeug heraus vom Prüfer ablesbar sein. Analoge Anzeigen müssen so beschaffen sein, dass die Ablesung von Anzeigewerten von höchstens 2 vH des Skalenendwertes möglich ist. Die Skalen müssen in wenigstens 25 Abschnitte geteilt und in Abständen von nicht mehr als 20 vH des Skalenendwertes beziffert sein. Digital anzeigende Messgeräte sowie Speichereinrichtungen müssen in Messschritten arbeiten, die nicht größer sind als 1 vH des Messbereichsendwertes. In den oberen zwei Dritteln des Messbereiches muss der Messwert mit mindestens drei Ziffern angegeben werden. e) Reibungskoeffizient: Der Reibungskoeffizient zwischen den Rollen und den Fahrzeugrädern darf unter allen Betriebsbedingungen nicht kleiner als 0,5 sein; 4. ein Rollenbremsprüfstand gemäß Z 3, bei dem jedoch die Aufzeichnungsmöglichkeit der Bremskräfte, Pedalkraft und des Überdruckes bei Druckluftbremsanlagen und die Anzeige der Pedalkraft oder des bei Druckluftbremsen eingesteuerten Überdruckes nicht erforderlich sind; 5. ein wenigstens dem Rollenbremsprüfstand gemäß Z 3 gleichwertiger Plattenbremsprüfstand, bei dem jedoch die Aufzeichnungsmöglichkeit der Bremskräfte, Pedalkraft und des Überdruckes bei Druckluftbremsanlagen und die Anzeige der Pedalkraft oder des bei Druckluftbremsen eingesteuerten Überdruckes nicht erforderlich sind; 6. ein schreibendes Bremsverzögerungsmessgerät; bei Messgeräten mit nicht kontinuierlicher Erfassung der Messgrößen müssen diese mindestens 10-mal pro Sekunde erfasst werden; 7. Einrichtungen für die Prüfung von Druckluftbremsanlagen; 8. eine Wiegeeinrichtung zur Bestimmung der Achslasten (wahlweise Wiegeeinrichtungen zur Bestimmung von zwei Radlasten); 9. ein Gerät zur Prüfung der Rad-Achs-Aufhängung ohne Entlastung der Achse (Spieldetektor): a) für Fahrzeuge bis 3,5 t: zwei fremdkraftbetätigte Platten, die getrennt in Längs- und Querrichtung gegenläufig bewegbar sind Steuerung der Bewegung über ein Handsteuergerät (mit integrierter Handlampe empfohlen) mit ausreichendem Bewegungsfreiraum (Kabellänge ~ 6m) technische Daten: Achslast ≥ 2,0 t Radlast ≥ 1,0 t Schubkraft je Seite ≥ 7 kN Bewegung je Seite und Richtung ≥ 40 mm (in Längs- und Querrichtung) Hubgeschwindigkeit 5 cm/s bis 10 cm/s b) für Fahrzeuge über 3,5 t: zwei fremdkraftbetätigte Platten, die getrennt in Längs- und Querrichtung gegenläufig, sowie in Längsrichtung gleichlaufend bewegbar sind Steuerung der Bewegung über ein Handsteuergerät (mit integrierter Handlampe empfohlen) mit ausreichendem Bewegungsfreiraum (Kabellänge ~ 12m) technische Daten: Achslast ≥ 15 t Radlast ≥ 9 t Schubkraft je Seite ≥ 30 kN Bewegung je Seite und Richtung ≥100 mm (in Längs- und Querrichtung) Hubgeschwindigkeit 5 cm/s bis 10 cm/s; 10. ein HC-Messgerät; 11. ein Gerät für die Messungen des Kohlenmonoxidgehaltes der Auspuffgase, das einer vom Bundesminister für Verkehr, Innovation und Technologie als geeignet anerkannten Type angehört; 12. ein Gerät zur Bestimmung der Luftzahl, das einer vom Bundesminister für Verkehr, Innovation und Technologie als geeignet anerkannten Type angehört; 13. ein zur Ermittlung des Absorptionsbeiwertes gemäß Z 8.2.2 des Mängelkataloges (Anlage 6) geeignetes Trübungsmessgerät, das einer vom Bundesminister für Verkehr, Innovation und Technologie als geeignet anerkannten Type oder einer Type mit EWG-Bauartzulassung angehört; 14. ein Scheinwerfereinstellgerät, das die Einstellung und die Prüfung der Einstellung der Scheinwerfer nach den Bestimmungen für die Einstellung von Scheinwerfern an Kraftfahrzeugen erlaubt (Richtlinie 76/756/EWG); die Hell/Dunkelgrenze muss bei Tageslicht (ohne direkte Sonneneinstrahlung) leicht erkennbar sein; 15. ein Gerät für das Messen der Profiltiefe der Reifen; 16. ein Gerät zur Prüfung der Bremsflüssigkeit: a) Bremsflüssigkeitstestgeräte zur Prüfung des Wassergehalts sind zulässig, sofern folgende Anforderungen erfüllt sind: - es muss mindestens ein Wassergehalt von 1,0% bis 2,5% angezeigt werden können; - der gemessene Wert muss höchstens in 0,5% Sprüngen angegeben werden; - das Gerät muss kalibrierfähig sein; Geräte mit analoger Anzeige sind nur mit einer Nullpunkteinstellung zulässig. b) Bremsflüssigkeitstestgeräte zur Messung des Siedepunktes sind zulässig, sofern folgende Anforderungen erfüllt sind: - es ist mindestens ein Anzeigebereich von 120°C bis 210°C notwendig; - der gemessene Wert muss höchstens in 30° Sprüngen angegeben werden; - enthält die Skalierung niedrigere als 30° Sprünge, so kann der Anzeigebereich auch bei mehr als 120°C beginnen, sofern jedenfalls mindestens ein Sprung unter der 150°C Grenze ausgewiesen wird; - das Gerät muss kalibrierfähig sein; Geräte mit analoger Anzeige sind nur mit einer Nullpunkteinstellung zulässig. 17. ein Plakettenstanzgerät. Geräte nach Z 11, Z 12 und Z 13 müssen durch einen vom Gerätehersteller anerkannten Fachbetrieb für die Wartung und Kalibrierung von solchen Geräten, durch einen befugten Ziviltechniker oder eine staatlich akkreditierte Prüfstelle, eine staatlich akkreditierte Überwachungsstelle oder eine staatlich akkreditierte Kalibrierstelle überprüft sein; die Überprüfung darf nicht mehr als ein Jahr zurückliegen. Für jedes Gerät ist ein Betriebsbuch zu führen, in das die Ergebnisse der Überprüfungen und Kalibrierungen einzutragen sind. Das Betriebsbuch ist zwei Jahre, gerechnet vom Tag der letzten Eintragung an, aufzubewahren und auf Verlangen der Ermächtigungsbehörde dieser vorzulegen. Geräte nach Z 10, Z 11, Z 12 und Z 13 können zu einem Gerät zusammengefasst werden. Ist es bei einem Gerät nach Z 10, Z 11, Z 12 oder Z 13 nicht möglich zu erkennen, ob die erhöhten Umdrehungen konstant gehalten werden, so ist zusätzlich auch ein Drehzahlmesser erforderlich. |
+| Anlage 2a (§ 1 Abs. 1, § 4) Einrichtungen für die besondere Überprüfung/wiederkehrende Begutachtung: 1. Eine Prüfhalle oder einen für die Aufnahme eines Fahrzeuges ausreichenden Begutachtungsplatz, der für landwirtschaftliche selbstfahrende Arbeitsmaschinen nicht gedeckt sein muss; 2. für jede Prüfstraße eine Hebebühne oder Prüfgrube ausreichender Größe mit geeigneten Beleuchtungsvorrichtungen und, soweit dies erforderlich ist, Belüftungsvorrichtungen sowie eine Vorrichtung für das Anheben eines Fahrzeuges an einer Achse; 3. ein Rollenbremsprüfstand mit Anzeige- und Aufzeichnungsmöglichkeit der Bremskräfte, Pedalkraft und des Überdruckes bei Druckluftbremsanlagen, der folgende Eigenschaften besitzt: a) Messbereich: Bei Geräten mit analogen Anzeigen darf der Messbereich pro Rad bei Achslasten von nicht mehr als 2 500 kg eine Bremskraft von 8 000 N und bei Achslasten von nicht mehr als 13 000 kg von 40 000 N nicht überschreiten. b) Messgenauigkeit bei der Kalibrierung: Die Fehlergrenze für die Anzeige und Aufzeichnung der Bremskräfte beträgt im gesamten Messbereich +-3 vH bezogen auf den Skalenendwert. Die Anzeigen beider Bremskräfte dürfen bei gleicher Messgröße um höchstens +-2 vH bezogen auf den Skalenendwert voneinander abweichen. c) Nullpunkt: Bei Geräten mit analogen Anzeigen muss der Nullpunkt der Anzeige der Bremskraft am Prüfstand einstellbar sein. d) Anzeigewert: Die Anzeige des Messwertes muss während der Prüfung aus dem Fahrzeug heraus vom Prüfer ablesbar sein. Analoge Anzeigen müssen so beschaffen sein, dass die Ablesung von Anzeigewerten von höchstens 2 vH des Skalenendwertes möglich ist. Die Skalen müssen in wenigstens 25 Abschnitte geteilt und in Abständen von nicht mehr als 20 vH des Skalenendwertes beziffert sein. Digital anzeigende Messgeräte sowie Speichereinrichtungen müssen in Messschritten arbeiten, die nicht größer sind als 1 vH des Messbereichsendwertes. In den oberen zwei Dritteln des Messbereiches muss der Messwert mit mindestens drei Ziffern angegeben werden. e) Reibungskoeffizient: Der Reibungskoeffizient zwischen den Rollen und den Fahrzeugrädern darf unter allen Betriebsbedingungen nicht kleiner als 0,5 sein; 4. ein Rollenbremsprüfstand gemäß Z 3, bei dem jedoch die Aufzeichnungsmöglichkeit der Bremskräfte, Pedalkraft und des Überdruckes bei Druckluftbremsanlagen und die Anzeige der Pedalkraft oder des bei Druckluftbremsen eingesteuerten Überdruckes nicht erforderlich sind; 5. ein wenigstens dem Rollenbremsprüfstand gemäß Z 3 gleichwertiger Plattenbremsprüfstand, bei dem jedoch die Aufzeichnungsmöglichkeit der Bremskräfte, Pedalkraft und des Überdruckes bei Druckluftbremsanlagen und die Anzeige der Pedalkraft oder des bei Druckluftbremsen eingesteuerten Überdruckes nicht erforderlich sind; 6. ein schreibendes Bremsverzögerungsmessgerät; bei Messgeräten mit nicht kontinuierlicher Erfassung der Messgrößen müssen diese mindestens 10-mal pro Sekunde erfasst werden; 7. Einrichtungen für die Prüfung von Druckluftbremsanlagen; 8. eine Wiegeeinrichtung zur Bestimmung der Achslasten (wahlweise Wiegeeinrichtungen zur Bestimmung von zwei Radlasten); 9. ein Gerät zur Prüfung der Rad-Achs-Aufhängung ohne Entlastung der Achse (Spieldetektor): a) für Fahrzeuge bis 3,5 t: zwei fremdkraftbetätigte Platten, die getrennt in Längs- und Querrichtung gegenläufig bewegbar sind Steuerung der Bewegung über ein Handsteuergerät (mit integrierter Handlampe empfohlen) mit ausreichendem Bewegungsfreiraum (Kabellänge ~ 6m) technische Daten: Achslast ≥ 2,0 t Radlast ≥ 1,0 t Schubkraft je Seite ≥ 7 kN Bewegung je Seite und Richtung ≥ 40 mm (in Längs- und Querrichtung) Hubgeschwindigkeit 5 cm/s bis 10 cm/s b) für Fahrzeuge über 3,5 t: zwei fremdkraftbetätigte Platten, die getrennt in Längs- und Querrichtung gegenläufig, sowie in Längsrichtung gleichlaufend bewegbar sind Steuerung der Bewegung über ein Handsteuergerät (mit integrierter Handlampe empfohlen) mit ausreichendem Bewegungsfreiraum (Kabellänge ~ 12m) technische Daten: Achslast ≥ 15 t Radlast ≥ 9 t Schubkraft je Seite ≥ 30 kN Bewegung je Seite und Richtung ≥100 mm (in Längs- und Querrichtung) Hubgeschwindigkeit 5 cm/s bis 10 cm/s; 10. ein HC-Messgerät; 11. ein Gerät für die Messungen des Kohlenmonoxidgehaltes der Auspuffgase, das einer vom Bundesminister für Verkehr, Innovation und Technologie als geeignet anerkannten Type angehört; 12. ein Gerät zur Bestimmung der Luftzahl, das einer vom Bundesminister für Verkehr, Innovation und Technologie als geeignet anerkannten Type angehört; 13. ein zur Ermittlung des Absorptionsbeiwertes gemäß Z 8.2.2 des Mängelkataloges (Anlage 6) geeignetes Trübungsmessgerät, das einer vom Bundesminister für Verkehr, Innovation und Technologie als geeignet anerkannten Type oder einer Type mit EWG-Bauartzulassung angehört; 14. ein Scheinwerfereinstellgerät, das die Einstellung und die Prüfung der Einstellung der Scheinwerfer nach den Bestimmungen für die Einstellung von Scheinwerfern an Kraftfahrzeugen erlaubt (Richtlinie 76/756/EWG); die Hell/Dunkelgrenze muss bei Tageslicht (ohne direkte Sonneneinstrahlung) leicht erkennbar sein; 15. ein Gerät für das Messen der Profiltiefe der Reifen; 16. ein Gerät zur Prüfung der Bremsflüssigkeit: a) Bremsflüssigkeitstestgeräte zur Prüfung des Wassergehalts sind zulässig, sofern folgende Anforderungen erfüllt sind: – es muss mindestens ein Wassergehalt von 1,0% bis 2,5% angezeigt werden können; – der gemessene Wert muss höchstens in 0,5% Sprüngen angegeben werden; – das Gerät muss kalibrierfähig sein; Geräte mit analoger Anzeige sind nur mit einer Nullpunkteinstellung zulässig. b) Bremsflüssigkeitstestgeräte zur Messung des Siedepunktes sind zulässig, sofern folgende Anforderungen erfüllt sind: – es ist mindestens ein Anzeigebereich von 120°C bis 210°C notwendig; – der gemessene Wert muss höchstens in 30° Sprüngen angegeben werden; – enthält die Skalierung niedrigere als 30° Sprünge, so kann der Anzeigebereich auch bei mehr als 120°C beginnen, sofern jedenfalls mindestens ein Sprung unter der 150°C Grenze ausgewiesen wird; – das Gerät muss kalibrierfähig sein; Geräte mit analoger Anzeige sind nur mit einer Nullpunkteinstellung zulässig. 17. ein Plakettenstanzgerät; 18. ein Schallpegelmessgerät der Klasse II, wenn eine Schallpegelmessung vorgenommen wird; 19. ein Gerät zum Anschluss an die elektronische Fahrzeugschnittstelle wie etwa ein OBD-Lesegerät; 20. ein Gerät zum Aufspüren von Leckagen im LPG-/CNG-/LNG-System, wenn Fahrzeuge mit solchen Systemen geprüft werden. Die genannten Geräte müssen durch einen vom Gerätehersteller anerkannten Fachbetrieb für die Wartung und Kalibrierung von solchen Geräten, durch einen befugten Ziviltechniker oder eine staatlich akkreditierte Prüfstelle, eine staatlich akkreditierte Überwachungsstelle oder eine staatlich akkreditierte Kalibrierstelle oder den physikalisch-technischen Prüfdienst des Bundesamtes für Eich- und Vermessungswesen überprüft sein. Soweit durch einschlägige Rechtsvorschriften der Union nicht anders geregelt, dürfen die zeitlichen Abstände zwischen zwei nachfolgenden Kalibrierungen folgende Zeiträume nicht überschreiten: a) 24 Monate für die Messung von Masse, Druck und Schallpegel (Z 3, Z 4, Z 5, Z 7, Z 8, Z 18), b) 24 Monate für die Messung von Kräften sowie für Bremsverzögerungsmessgeräte (Z 6), c) 12 Monate für die Abgasmessungen (Z 10, Z 11, Z 12, Z 13). Für jedes Gerät ist ein Betriebsbuch zu führen, in das die Ergebnisse der Überprüfungen und Kalibrierungen einzutragen sind. Das Betriebsbuch ist zwei Jahre, gerechnet vom Tag der letzten Eintragung an, aufzubewahren und auf Verlangen der Ermächtigungsbehörde dieser vorzulegen. Die oben genannten Geräte können auch als kombiniertes Gerät ausgelegt sein, sofern dies die Genauigkeit jedes einzelnen Geräts nicht beeinträchtigt. |
 | Jeweils erforderliche Einrichtungen |
 | Bei Überprüfung/Begutachtung |
 | von Fahrzeugen | der Klasse | muss die Begutachtungsstelle verfügen über |
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
-| 1. Kraftrad | 1 | 2 |
-| Motorfahrrad | L1e | x | x | x | x | x |
-| Motorrad | L3e,L4e | FZ | x | x | x | x | x | x | x | x |
-| Motorrad | L3e,L4e | SZ | x | x | x | x | x | x |
-| dreirädrige Kleinkrafträder | L2e | FZ | x | x | x | x | x | x |
-| dreirädrige Kleinkrafträder | L2e | SZ | x | x | x | x | x | x | x |
-| Motordreirad | L5e | FZ | x | x | x | x | x | x | x | x | x |
-| Motordreirad | L5e | SZ | x | x | x | x | x | x | x |
-| 2. Kraftwagen | vierrädrige Leichkraftfahrzeuge | L6e | FZ | x | x | x | x | x | x |
-| vierrädrige Leichtkraftfahrzeuge | L6e | SZ | x | x | x | x | x | x | x |
-| vierrädrige Kraftfahrzeuge | L7e | FZ | x | x | x | x | x | x | x | x | x |
-| vierrädrige Kraftfahrzeuge | L7e | SZ | x | x | x | x | x | x | x |
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
+| 1 | 2 |
+| 1. Kraftrad | Motorfahrrad | L1e | x | x | x | x | x | x | x | x | x | x |
+| Motorrad | L3e,L4e | FZ | x | x | x | x | x | x | x | x | x | x |
+| Motorrad | L3e,L4e | SZ | x | x | x | x | x | x | x | x |
+| dreirädrige Kleinkrafträder | L2e | FZ | x | x | x | x | x | x | x | x | x | x | x |
+| dreirädrige Kleinkrafträder | L2e | SZ | x | x | x | x | x | x | x | x | x |
+| Motordreirad | L5e | FZ | x | x | x | x | x | x | x | x | x | x | x |
+| Motordreirad | L5e | SZ | x | x | x | x | x | x | x | x | x |
+| 2. Kraftwagen | vierrädrige Leichtkraftfahrzeuge | L6e | FZ | x | x | x | x | x | x | x | x | x | x | x |
+| vierrädrige Leichtkraftfahrzeuge | L6e | SZ | x | x | x | x | x | x | x | x | x |
+| vierrädrige Kraftfahrzeuge | L7e | FZ | x | x | x | x | x | x | x | x | x | x | x |
+| vierrädrige Kraftfahrzeuge | L7e | SZ | x | x | x | x | x | x | x | x | x |
 | (jeweils hzG) |
-| 2.1 zur Personenbeförderung | bis 2800 kg | M1,M2 | FZ | x | x | x | x | x | x | x | x | x | x | x |
-| bis 2800 kg | M1,M2 | SZ | x | x | x | x | x | x | x | x | x |
-| › 2800 bis 3500 kg | M1,M2 | FZ | x | x | x | x | x | x | x | x | x | x | x | x |
-| › 2800 bis 3500 kg | M1,M2 | SZ | x | x | x | x | x | x | x | x | x | x |
-| › 3500 kg | M2,M3 | FZ | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
-| › 3500 kg | M2,M3 | SZ | x | x | x | x | x | x | x | x | x | x | x | x |
-| 2.2 zu Güterbeförderung | bis 2800 kg | N1 | FZ | x | x | x | x | x | x | x | x | x | x | x |
-| bis 2800 kg | N1 | SZ | x | x | x | x | x | x | x | x | x |
-| › 2800 bis 3500 kg | N1 | FZ | x | x | x | x | x | x | x | x | x | x | x | x |
-| › 2800 bis 3500 kg | N1 | SZ | x | x | x | x | x | x | x | x | x | x |
-| › 3500 kg | N2,N3 | FZ | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
-| › 3500 kg | N2,N3 | SZ | x | x | x | x | x | x | x | x | x | x | x | x |
-| Kraftwagen die nicht unter Z 2.1, 2.2 und 4 fallen, abgeleitete Fahrzeuge, Spezialkraftwagen, selbstfahrende Arbeitsmaschinen, Sonderkraftfahrzeuge, T5 über 50 km/h | bis 2800 kg | N1 | FZ | x | x | x | x | x | x | x | x | x | x | x |
-| bis 2800 kg | N1 | SZ | x | x | x | x | x | x | x | x | x |
-| › 2800 bis 3500 kg | N1 | FZ | x | x | x | x | x | x | x | x | x | x | x | x |
-| › 2800 bis 3500 kg | N1 | SZ | x | x | x | x | x | x | x | x | x | x |
-| › 3500 kg | N2,N3,T5 › 50 km/h | FZ | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
-| › 3500 kg | N2,N3,T5 › 50 km/h | SZ | x | x | x | x | x | x | x | x3 | x | x | x | x |
+| 2.1 zur Personenbeförderung | bis 2800 kg | M1,M2 | FZ | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| bis 2800 kg | M1,M2 | SZ | x | x | x | x | x | x | x | x | x | x | x |
+| › 2800 bis 3500 kg | M1,M2 | FZ | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| › 2800 bis 3500 kg | M1,M2 | SZ | x | x | x | x | x | x | x | x | x | x | x | x |
+| › 3500 kg | M2,M3 | FZ | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| › 3500 kg | M2,M3 | SZ | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| 2.2 zur Güterbeförderung | bis 2800 kg | N1 | FZ | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| bis 2800 kg | N1 | SZ | x | x | x | x | x | x | x | x | x | x | x |
+| › 2800 bis 3500 kg | N1 | FZ | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| › 2800 bis 3500 kg | N1 | SZ | x | x | x | x | x | x | x | x | x | x | x | x |
+| › 3500 kg | N2,N3 | FZ | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| › 3500 kg | N2,N3 | SZ | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| Kraftwagen die nicht unter Z 2.1, 2.2 und 4 fallen, abgeleitete Fahrzeuge, Spezialkraftwagen, selbstfahrende Arbeitsmaschinen, Sonderkraftfahrzeuge, T über 50 km/h | bis 2800 kg | N1 | FZ | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| bis 2800 kg | N1 | SZ | x | x | x | x | x | x | x | x | x | x | x |
+| › 2800 bis 3500 kg | N1 | FZ | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| › 2800 bis 3500 kg | N1 | SZ | x | x | x | x | x | x | x | x | x | x | x | x |
+| 3500 kg | T › 50 km/h | FZ | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| 3500 kg | T › 50 km/h | SZ | x | x | x | x | x | x | x | x | x | x | x | x |
+| › 3500 kg | N2,N3, T › 50 km/h | FZ | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| › 3500 kg | N2,N3, T › 50 km/h | SZ | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
 | 3. Anhänger | bis 750 kg | O1 | x | x | x |
 | › 750 bis 3500 kg | O2 | x | x | x | x | x |
 | › 3500 kg | O3,O4, R3,R4 | x | x | x | x | x | x | x | x | x |
 | bis 3500 kg | R1,R2 | x | x | x | x | x |
-| 4. Sonstige (Transportkarren, Motorkarren, selbstfahrende Arbeitsmaschinen, Sonderkraftfahrzeuge, Zugmaschinen bis 50 km/h) | bis 3500 kg | T1,T2,T3 T4,T5 bis 50 km/h, C1,C2, C3,C4, C5 | FZ | x | x | x | x | x | x | x | x | x |
-| bis 3500 kg | T1,T2,T3 T4,T5 bis 50 km/h, C1,C2, C3,C4,C5 | SZ | x | x | x | x | x | x | x |
-| › 3500 kg | T1,T2,T3 T4,T5 bis 50 km/h, C1,C2, C3,C4,C5 | FZ | x | x | x | x | x | x | x | x | x | x |
-| › 3500 kg | T1,T2, T3 T4, T5 bis 50 km/h, C1, C2, C3,C4,C5 | SZ | x | x | x | x | x | x | x | x |
-1 FZ = Fremdzündung SZ = Selbstzündung
-2 Alternativ zu Rollenbremsprüfstand nach Zi. 4
-3 nicht für T5
+| 4. Sonstige (Transportkarren, Motorkarren, selbstfahrende Arbeitsmaschinen, Sonderkraftfahrzeuge, Zugmaschinen bis 50 km/h) | bis 3500 kg | T bis 50 km/h, C | FZ | x | x | x | x | x | x | x | x | x | x | x | x |
+| bis 3500 kg | T bis 50 km/h, C | SZ | x | x | x | x | x | x | x | x | x |
+| › 3500 kg | T bis 50 km/h, C | FZ | x | x | x | x | x | x | x | x | x | x | x | x | x |
+| › 3500 kg | T bis 50 km/h, C | SZ | x | x | x | x | x | x | x | x | x | x |
+______________________
+1 * FZ = Fremdzündung, SZ = Selbstzündung
+2 * Alternativ zu Rollenbremsprüfstand nach Zi. 4
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12158743","since":"1998-03-13"} -->
+<!-- {"label":"Anl. 4","id":"NOR40200989","since":"2018-05-20","amended_by":"BGBl. II Nr. 65/2018"} -->
 
 **Anlage 4**
 **(§ 6)**
-/Dokumente/Bundesnormen/NOR12158743/image001.png
-/Dokumente/Bundesnormen/NOR12158743/image002.png
+/Dokumente/Bundesnormen/NOR40200989/image001.jpg
+
+## Anl. 4a
+<!-- {"label":"Anl. 4a","id":"NOR40200993","since":"2018-05-20","amended_by":"BGBl. II Nr. 65/2018"} -->
+
+**Anlage 4a**
+**Begutachtungsplakette**
+**(Maße in mm)**
+/Dokumente/Bundesnormen/NOR40200993/image001.png
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR40017977","since":"2001-04-25","amended_by":"BGBl. II Nr. 165/2001"} -->
@@ -581,12 +592,12 @@ Die Prüfung hat in Anlehnung an DIN 53289 zu erfolgen. Anschließend an den Sch
   - b) es muß im abgeschälten Bereich das Schutzzeichen deutlich erkennbar beschädigt sein; dies ist nach Z 2 lit. b zu prüfen, dh. das Schutzzeichen muß bei visueller Prüfung nach Z 2 lit. c eindeutig sichtbar sein, oder es müssen durch Augenschein deutlich erkennbare Veränderungen des Folienkörpers (Risse, Schuppen an der Oberfläche der Folie, deutliche Verwerfungen, Stauchungen des Folienkörpers) aufgetreten sein.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40172671","since":"2015-07-20","amended_by":"BGBl. II Nr. 200/2015"} -->
+<!-- {"label":"Anl. 6","id":"NOR40200990","since":"2018-05-20","amended_by":"BGBl. II Nr. 65/2018"} -->
 
 **Anlage 6**
 **(§ 10)**
 **Katalog der Prüfpositionen**
-Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der Mängelgruppen. Die Entscheidung über die Zuordnung in die entsprechende Mängelgruppe liegt in der pflichtgemäßen Entscheidung des für die Prüfung oder Begutachtung verantwortlichen Organs.
+Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der Mängelgruppen. Die Entscheidung über die Zuordnung in die entsprechende Mängelgruppe liegt in der pflichtgemäßen Entscheidung des für die Prüfung oder Begutachtung verantwortlichen Organs. Wenn in der Anlage auf eine Fehleranzeige des Systems über die elektronische Schnittstelle verwiesen wird, so ist dies erst nach Erlassung des entsprechenden Durchführungsrechtsakts zu Artikel 4 Abs. 3 der Richtlinie 2014/45/EU anzuwenden.
 **Prüfnummern**
 **für Formblatt**
 | Anlage 1 |
@@ -595,20 +606,23 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | 0.1 | Kennzeichen(tafeln) (falls vorgeschrieben) |
 | Kennzeichen fehlt (fehlen) oder ist (sind) so mangelhaft befestigt, dass es (sie) abfallen kann (können) | SM, GV |
 | nicht ordnungsgemäß angebracht | LM, SM |
-| Beschriftung fehlt oder ist unleserlich | LM, SM |
+| Beschriftung fehlt oder ist unleserlich | SM |
 | umgebogen, beschädigt | LM, SM |
 | entspricht nicht den Fahrzeugdokumenten oder aufzeichnungen | VM, SM |
-| 0.2 | Fahrzeugidentifizierungsnummer |
+| 0.2 | Fahrzeugidentifizierungs-/Fahrgestell-/Seriennummer |
 | fehlt oder unauffindbar | SM |
 | unvollständig oder unleserlich | SM |
 | nicht original | SM |
 | entspricht nicht den Fahrzeugdokumenten oder aufzeichnungen | SM |
+| Unleserliche Fahrzeugdokumente oder Unstimmigkeiten | LM |
 | 0.3 | Motortype |
 | fehlt, unvollständig, nicht lesbar, nicht der Fahrzeuggenehmigung entsprechend | SM, VM | Für Prüfungen gem. § 56 KFG und § 58 KFG relevant |
+| 0.4 | Übereinstimmung mit dem Genehmigungsdokument Fahrzeug entspricht offensichtlich nicht den Aufzeichnungen im Genehmigungsdokument | VM | Für Prüfungen von historischen Fahrzeugen gemäß § 34 Abs. 4 KFG relevant |
+| 0.5 | Führung des Fahrtenbuches Überschreitung der Fahrbeschränkung gemäß § 34 Abs. 4 KFG | Für Prüfungen von historischen Fahrzeugen gemäß § 34 Abs. 4 KFG relevant |
 | 1 | Bremsanlage |
 | 1.1 | Mechanischer Zustand und Funktion |
 | 1.1.1 | Bremspedal-/Bremshebellagerung (Betätigungseinrichtung) |
-| schwergängig (bei ausreichender Wirkung der Betriebsbremse) | LM, SM |
+| Pedalachse schwergängig | SM |
 | erhebliche Abnutzung oder Spiel | SM |
 | Lagerung ausgeschlagen | SM |
 | Lagerung gebrochen | GV |
@@ -622,7 +636,8 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Bremsbetätigungseinrichtung offensichtlich nicht im Originalzustand bzw. abgeändert (außer Genehmigung vorhanden) | SM, GV |
 | verbogen oder geschädigt | LM, SM, GV |
 | 1.1.3 | Vakuumpumpe oder Kompressor und Speicher |
-| Luftdruck bzw. Vakuum unzureichend für mindestens zwei Bremsungen nach Ansprechen der Warneinrichtung (oder Manometeranzeige in der Gefahrzone) | SM, GV |
+| Luftdruck bzw. Unterdruck unzureichend für mindestens vier Bremsvorgänge nach Ansprechen der Warneinrichtung (oder Manometeranzeige in der Gefahrenzone) | SM |
+| unzureichend für mindestens zwei Bremsvorgänge nach Ansprechen der Warneinrichtung (oder Manometeranzeige in der Gefahrenzone) | GV |
 | Zeit für Aufbau des Luftdruckes/Vakuums bis zu einem sicheren Betriebswert nicht vorschriftsmäßig | SM |
 | Kompressorleistung nicht ausreichend um Hilfsbremswirkung zu erreichen | GV |
 | Mehrkreisschutzventil oder Druckabfallventil funktionieren nicht | SM, GV |
@@ -641,7 +656,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Verbindungen locker oder Leckage im System | SM |
 | 1.1.6 | Feststellbremse, Betätigungshebel, Ratsche, elektronische Feststellbremse |
 | Feststellratsche greift nicht ausreichend | SM, GV |
-| übermäßiger Verschleiß an Hebellagerung oder an Ratschenmechanismus | LM, SM |
+| Verschleiß an Hebellagerung oder an Ratschenmechanismus | LM, SM |
 | übermäßiger Hebelweg wegen falscher Einstellung | SM |
 | Betätigungseinrichtung fehlt, ist beschädigt oder ohne Wirkung | SM, GV |
 | fehlerhafte Funktion, Warnanzeige zeigt Fehlfunktion an | SM |
@@ -659,12 +674,12 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | mangelhafte Funktion | SM, GV |
 | 1.1.9 | Energievorratsbehälter, Druckluftbehälter |
 | Behälter beschädigt, korrodiert, undicht, | LM, SM, GV |
-| Entwässerungsvorrichtung ohne Funktion | SM, GV |
+| Funktion der Entwässerungsvorrichtung beeinträchtigt | LM, SM, GV |
 | Behälter unsicher oder unsachgemäß montiert | SM, GV |
 | Behälterschild/Aufschrift fehlt/unlesbar | SM, VM |
 | unsachgemäße Reparatur | SM, GV |
 | 1.1.10 | Bremskraftverstärker, Hauptbremszylinder (hydraulische Anlagen) |
-| Bremskraftverstärker schadhaft oder ohne Wirkung | SM |
+| Bremskraftverstärker schadhaft oder ohne Wirkung | SM, GV |
 | Hauptbremszylinder schadhaft oder undicht | SM, GV |
 | Hauptbremszylinder unsicher befestigt | SM, GV |
 | Abdeckung für Ausgleichsbehälter des Hauptbremszylinders fehlt | LM, SM |
@@ -672,31 +687,32 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | offensichtliche Änderungen an der Bremsanlage | SM |
 | Vorratsbehälter unsachgemäß befestigt oder beschädigt | SM |
 | Bremsflüssigkeitsvorrat unzureichend oder über Maximum | LM, SM, GV |
+| Mangelhafte Funktion der Warnvorrichtung für Bremsflüssigkeitsstand | SM |
 | 1.1.11 | Starre Bremsleitungen |
 | Ausfall- oder Bruchgefahr | GV |
 | Leitungen oder Anschlüsse undicht | SM, GV |
-| Leitungen beschädigt | LM, SM, GV |
+| Leitungen beschädigt | SM, GV |
 | Leitungen übermäßig korrodiert | SM, GV |
 | falsche Verlegung | LM, SM, GV |
 | unsachgemäß repariert | SM, GV |
 | 1.1.12 | Flexible Bremsschläuche |
 | Ausfall- oder Bruchgefahr | GV |
-| Schläuche beschädigt, durchgescheuert, verdreht oder zu kurz | SM, GV |
+| Schläuche beschädigt, scheuern, angescheuert, verdreht oder zu kurz | LM, SM, GV |
 | Schläuche oder Anschlüsse undicht | SM, GV |
-| Ausbeulung der Schläuche unter Druck | GV |
-| Porosität | LM, SM, GV |
+| Ausbeulung der Schläuche unter Druck | SM, GV |
+| Porosität | SM, GV |
 | unsachgemäß repariert | SM, GV |
 | 1.1.13 | Bremsbeläge und Bremsklötze |
 | Belag oder Klotz nahe der Verschleißgrenze | LM |
 | Belag oder Klotz übermäßig abgenutzt | SM, GV |
 | verschmutzt (Öl, Fett usw.) | SM, GV |
-| fehlender Belag oder Klotz | GV |
+| Belag oder Klotz fehlt oder falsch montiert | GV |
 | falscher Belag oder Klotz | SM, GV |
 | 1.1.14 | Bremstrommeln, Bremsscheiben |
 | Bremstrommel oder Bremsscheibe trägt nur auf weniger als 90% der Reibfläche | LM |
 | Bremstrommel oder Bremsscheibe trägt nur auf weniger als 75% der Reibfläche | SM |
-| Trommel oder Scheibe übermäßig abgenutzt, übermäßige Riefenbildung | SM, GV |
-| Trommel oder Scheibe gerissen | LM, SM, GV |
+| Trommel oder Scheibe übermäßig abgenutzt, übermäßige Riefenbildung | GV |
+| Trommel oder Scheibe gerissen | GV |
 | Trommel oder Scheibe ungenügend gesichert oder gebrochen | GV |
 | Trommel oder Scheibe verschmutzt (Öl, Fett usw.) | SM, GV |
 | fehlende Bremstrommel oder scheibe | GV |
@@ -709,7 +725,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Freigängigkeit der Bremsanlage beeinträchtigt | SM |
 | Bauteil übermäßig abgenutzt oder korrodiert | SM, GV |
 | Seil, Zugstange oder Verbindung ungenügend gesichert | SM, GV |
-| Seilführung schadhaft | LM, SM |
+| Seilführung schadhaft | SM |
 | Ummantelung der Seilhülle gebrochen | LM |
 | übermäßige Hebel- oder Gestängewege infolge falscher Einstellung oder übermäßigen Verschleißes | SM, GV |
 | Schutzmanschette des Auflaufteils leicht beschädigt, porös | LM |
@@ -725,6 +741,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Radbremszylinder unsicher befestigt/ oder unsachgemäß montiert | SM, GV |
 | Radbremszylinder übermäßig korrodiert | SM, GV |
 | Unzureichender oder übermäßiger Weg des Betätigungskolbens oder der Membrane | SM, GV |
+| Staubabdichtung beschädigt | LM |
 | Staubabdichtung fehlt oder ist übermäßig beschädigt | SM |
 | schwergängig | SM, GV |
 | Nachstellanzeige außer Funktion | SM |
@@ -734,8 +751,8 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Klemmt oder ist unwirksam | SM, GV |
 | fehlt | SM, GV |
 | undicht | SM, GV |
-| Typenschild fehlt | VM | z. B.: ALB-Schild fehlt wenn vorgeschrieben |
-| Daten unleserlich oder nicht vorschriftsmäßig | VM |
+| Typenschild fehlt | LM | z. B.: ALB-Schild fehlt wenn vorgeschrieben |
+| Daten unleserlich oder nicht vorschriftsmäßig | LM, VM |
 | 1.1.18 | Automatische Gestängesteller und anzeige |
 | Gestängesteller beschädigt, klemmt oder weist übermäßige Wege, übermäßigen Verschleiß oder falsche Einstellung auf | SM, GV |
 | Gestängesteller schadhaft | SM |
@@ -761,9 +778,11 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | fehlen | SM |
 | beschädigt | LM, SM |
 | unbrauchbar oder undicht | SM |
+| 1.1.23 | Auflaufbremse |
+| Wirksamkeit unzureichend | SM |
 | 1.2 | Betriebsbremse Wirkung und Wirksamkeit |
 | 1.2.1 | Wirkung (schrittweise Steigerung bis zur maximalen Bremskraft) |
-| ungenügende Bremskraft an einem oder mehreren Rädern | LM, SM, GV |
+| ungenügende Bremskraft an einem oder mehreren Rädern | SM, GV |
 | Bremskraft an einem Rad beträgt weniger als 85% der größten an einem anderen Rad derselben Achse gemessenen Höchstbremskraft | LM |
 | Bremskraft an einem Rad beträgt weniger als 70% der größten an einem anderen Rad derselben Achse gemessenen Höchstbremskraft | SM |
 | Bremskraft an einem Rad beträgt weniger als 50% der größten an einem anderen Rad derselben Achse gemessenen Bremskraft | GV |
@@ -797,6 +816,14 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Klassen L (Hinterradbremsanlage):……………………………………………………….25 % |
 | oder die Bremskraft liegt unter dem vom Fahrzeughersteller für die Fahrzeugachse festgelegten Bezugswert | SM |
 | Abbremswirkung der Betriebsbremse, bezogen auf die zulässige Höchstmasse oder, im Fall von Sattelanhängern, auf die Summe der zulässigen Achslasten, wenn durchführbar, von weniger als der Hälfte der für die Betriebsbremsanlage geforderten Mindestbremswirksamkeit | GV |
+| 1.2.3 | Wirksamkeit für Prüfungen im Rahmen einer technischen Unterwegskontrolle |
+| Abbremswirkung von weniger als den unten angegebenen Werten für Fahrzeuge, die einer technischen Unterwegskontrolle (nach RL 2014/47/EU) unterzogen werden: |
+| Klassen M1, M2 und M3:……………………………………....................................... 50 % |
+| Klasse N 1:……………………………………………………..................................... 45 % |
+| Klassen N2 und N3: …………………………………………...................................... 43 % |
+| Klassen O3 und O4: …………………………………………...................................... 40 % | SM |
+| Abbremswirkung der Betriebsbremse von weniger als der Hälfte der für die Betriebsbremsanlage geforderten |
+| Mindestbremswirksamkeit | GV |
 | 1.3 | Hilfsbremse (Notbremse), Wirkung und Wirksamkeit (falls getrennte Anlage) |
 | 1.3.1 | Wirkung |
 | Bremskraft an einem Rad beträgt weniger als 85% der an einem anderen Rad derselben Achse gemessenen Höchstbremskraft | LM |
@@ -825,11 +852,14 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Kabel beschädigt | SM |
 | andere Bauteile fehlen oder sind schadhaft | SM |
 | in der Fahrzeugkombination nicht betriebsfähig | SM |
+| System zeigt über die elektronische Fahrzeugschnittstelle Fehler an | SM |
 | 1.7 | Elektronisches Bremssystem (EBS) |
 | Warnvorrichtung defekt | SM |
 | Warnvorrichtung zeigt Funktionsstörung des Systems an | SM |
+| System zeigt über die elektronische Fahrzeugschnittstelle Fehler an | SM |
+| Anschluss zwischen Zugfahrzeug und Anhänger ist nicht kompatibel oder fehlt | GV |
 | 1.8 | Bremsflüssigkeit |
-| Bremsflüssigkeit offensichtlich verschmutzt | SM |
+| Bremsflüssigkeit verschmutzt oder weist Ablagerungen auf | SM |
 | Siedepunkt niedriger als 180° C/ Wasseranteil größer als 1,5 % | LM |
 | Siedepunkt niedriger als 150°C/ Wassergehalt größer als 2 % | SM |
 | Bremsflüssigkeit unbrauchbar | GV | z. B. Verwendung nicht geeigneter Flüssigkeiten |
@@ -851,7 +881,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | 2.1.3 | Zustand des Lenkgestänges/der Lenkgelenke |
 | Relativbewegung der Bauteile, die befestigt sein sollten | SM, GV |
 | übermäßiger Verschleiß an den Verbindungsstellen | SM, GV |
-| ein Bauteil gebrochen oder verformt | LM, SM, GV |
+| ein Bauteil gebrochen oder verformt | SM, GV |
 | Mangelhafte Befestigung, Befestigungsvorrichtungen fehlen | SM, GV |
 | Einstellung der Bauteile (z. B. der Spurstange oder Lenkzwischenstange) fehlerhaft | SM |
 | unsachgemäße Reparatur oder Änderung | SM, GV |
@@ -861,7 +891,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Lenkanschläge funktionieren nicht oder fehlen | SM |
 | Fahrzeug nicht sicher lenkbar | GV |
 | 2.1.5 | Servolenkung |
-| Flüssigkeitsleck | SM, GV |
+| Flüssigkeitsleck oder Funktionsfähigkeit beeinträchtigt | SM, GV |
 | Flüssigkeit unzureichend | LM, SM |
 | Mechanismus funktioniert nicht | SM, GV |
 | Mechanismus gebrochen oder unsicher | SM, GV |
@@ -870,12 +900,12 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Kabel/Schlauch/Leitung beschädigt oder übermäßig korrodiert | SM, GV |
 | 2.2 | Lenkrad, Lenksäule und Lenkstange |
 | 2.2.1 | Zustand des Lenkrads/der Lenkstange |
-| Relativbewegung zwischen Lenkrad und Lenksäule wegen Lockerung | SM |
+| Relativbewegung zwischen Lenkrad und Lenksäule wegen Lockerung | SM, GV |
 | Sperrvorrichtung auf Lenkradnabe fehlt | SM, GV |
 | Lenkradnabe, kranz, oder speichen gebrochen oder locker | SM, GV |
 | offensichtliche Abänderungen | SM, GV, VM |
 | Befestigung mangelhaft | SM, GV |
-| 2.2.2 | Lenksäule/-bügel und gabel |
+| 2.2.2 | Lenksäule/-bügel, Gabeljoch und Gabel sowie Lenkungsdämpfer |
 | übermäßiger Aufwärts- oder Abwärtsweg des Lenkradzentrums | SM, GV |
 | übermäßiger Weg des Säulenkopfes sternförmig von der Achse der Lenksäule | SM, GV |
 | flexible Kupplung (Hardyscheibe) oder andere Verbindungselemente beschädigt | SM |
@@ -895,8 +925,9 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | EPS-Störungsanzeige (MIL) weist auf Fehler im System hin | SM |
 | Unstimmigkeit zwischen dem Winkel des Lenkrads und dem der Räder | SM, GV |
 | Lenkhilfe funktioniert nicht | SM |
+| System zeigt über die elektronische Fahrzeugschnittstelle Fehler an | SM |
 | 3. | Sicht |
-| 3.1 | Sichtfeld | Sichtfeld gemäß Richtlinie 77/649/EWG |
+| 3.1 | Sichtfeld | Sichtfeld innerhalb des fahrerseitigen Wischbereichs der Scheibenwischer |
 | Behinderung des Sichtfelds des Fahrers, wodurch seine frontale oder seitliche Sicht beeinträchtigt wird (keinen Mangel stellen die gesetzlich vorgeschriebenen und ordnungsgemäß montierten Geräte zur Mauterfassung dar, wie zB Go Box, sofern diese am Rand des Hauptsichtbereichs des Lenkers oder außerhalb davon angebracht sind) | LM, SM, GV |
 | Mängel an der Sonnenblende | LM |
 | stark behindernde Aufkleber an der Front- und den vorderen Seitenscheiben (bei mehr als 10 % der Scheibenfläche oder bei weniger als 10 % wenn im Hauptsichtbereich des Lenkers befindlich) | SM, VM |
@@ -904,7 +935,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | 3.2 | Scheibenzustand |
 | kein Sicherheitsglas (ausgenommen genehmigt) | SM, VM |
 | Windschutzscheibe gesprungen | LM, SM |
-| Windschutzscheibe im Hauptsichtbereich des Fahrers sichtbehindernd beschädigt oder gesprungen | SM, GV |
+| Windschutzscheibe im Hauptsichtbereich des Fahrers sichtbehindernd beschädigt oder gesprungen | SM |
 | Nicht vorschriftsmäßige Einfärbung der Scheibe durch Folien oder Lacke, erhebliche Veränderung der Scheibenoberfläche | SM, VM | z. B. sandgestrahlte Fahrgestellidentifizierungsnummern zulässig |
 | Windschutzscheibe außerhalb des Hauptsichtbereiches des Lenkers beschädigt oder gesprungen | LM, SM |
 | Heckscheibe u./o. hintere Seitenscheiben Sicht beeinträchtigt und zweiter Außenspiegel nicht vorhanden | LM, VM |
@@ -917,6 +948,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Weitwinkelspiegel fehlt | SM, VM | für Fahrzeuge der Klasse N2 7,5t, wenn Anbringung 2m über Boden möglich ist überdies gilt: Anfahrspiegel nicht erforderlich, wenn Sichtfeld mit Weitwinkel und Frontspiegel eingehalten ist (§ 18a KDV) |
 | Frontspiegel / Anfahrspiegel fehlt | SM, VM |
 | Genehmigungszeichen fehlt | SM, VM |
+| Erforderliches Sichtfeld nicht erfasst | SM |
 | 3.4 | Scheibenwischer |
 | arbeitet zu schnell oder zu langsam | SM |
 | fehlt, funktionslos, unbrauchbar oder schadhaft | SM, GV |
@@ -924,6 +956,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Gestänge/Wischerachsen stark ausgeschlagen | SM |
 | Heckscheibenwischer defekt, fehlt od. unwirksam | LM |
 | 3.5 | Scheibenwaschanlage |
+| Waschanlage funktioniert nicht ordnungsgemäß (Pumpe funktioniert, aber fehlende Waschflüssigkeit oder Wasserstrahl falsch ausgerichtet) | LM |
 | (für die Windschutzscheibe) fehlt oder unwirksam | SM |
 | 3.6 | Antibeschlagsystem |
 | nicht funktionsfähig | LM,SM |
@@ -935,18 +968,20 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Scheinwerfergläser fehlen od. erheblich beschädigt | SM |
 | Streuscheibe geringfügig gesprungen | LM |
 | Scheinwerfer innen verschmutzt oder nass | LM, SM |
-| Befestigung unzureichend | LM, SM |
-| Bei Leuchten mit mehreren Lichtquellen 50% oder mehr der Lichtquellen ausgefallen | SM |
-| Bei Leuchten mit mehreren Lichtquellen weniger als 50% der Lichtquellen ausgefallen | LM |
+| Befestigung unzureichend | SM |
+| bei Leuchten mit mehreren Lichtquellen: 50 % oder mehr der Lichtquellen ausgefallen; bei LED mehr als 1/3 nicht funktionstüchtig | SM |
+| bei Leuchten mit mehreren Lichtquellen: weniger als 50 % der Lichtquellen ausgefallen; bei LED bis zu 1/3 nicht funktionstüchtig | LM |
 | 4.1.2 | Einstellung |
 | Scheinwerfer zu hoch oder zu niedrig | SM |
+| System gibt über die elektronische Fahrzeugschnittstelle Fehler an | SM |
 | 4.1.3 | Schaltung |
 | Lichthupe defekt | LM |
 | Funktion der Betätigungseinrichtung beeinträchtigt | SM |
 | Schaltfehler | SM |
 | Verpflichtende Fernlichtkontrollleuchte defekt, fehlt oder Schaltfehler | SM, VM |
+| System gibt über die elektronische Fahrzeugschnittstelle Fehler an | SM |
 | 4.1.4 | Übereinstimmung mit den Vorschriften |
-| Farbe oder Leuchtkraft nicht vorschriftsmäßig | SM, VM |
+| Scheinwerfer, Lichtfarbe, Leuchtkraft oder Genehmigungszeichen nicht vorschriftsmäßig | SM, VM |
 | Produkte auf den Linsen oder der Lichtquelle, die offensichtlich die Leuchtkraft reduzieren oder die Farbe verändern | SM |
 | Scheinwerfer bei Kraftwagen nicht paarweise | SM, VM |
 | Scheinwerfer links und rechts verschiedener Bauart | SM |
@@ -961,6 +996,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | 4.1.5 | Niveauregulierungseinrichtung (falls vorgeschrieben) |
 | funktioniert nicht / fehlt | SM | Der Mängelkatalog gibt Auskunft bei welchen Fahrzeugen diese vorgeschrieben sind. |
 | manuelle Vorrichtung kann vom Fahrersitz aus nicht betätigt werden | SM |
+| System gibt über die elektronische Fahrzeugschnittstelle Fehler an | SM |
 | 4.1.6 | Scheinwerferwaschanlage (falls vorgeschrieben) |
 | fehlt/defekt | SM | Der Mängelkatalog gibt Auskunft bei welchen Fahrzeugen diese vorgeschrieben sind. |
 | 4.2 | Begrenzungs-, Umriss-, Seitenmarkierungs- und Schlussleuchten |
@@ -969,8 +1005,8 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Umrissleuchten fehlen oder sind ohne Funktion | SM |
 | Seitenmarkierungsleuchten fehlen oder sind ohne Funktion | SM |
 | Schlussleuchten fehlen oder sind ohne Funktion | SM, GV |
-| bei Leuchten mit mehreren Lichtquellen: 50 % oder mehr der Lichtquellen ausgefallen | SM |
-| bei Leuchten mit mehreren Lichtquellen: weniger als 50 % der Lichtquellen ausgefallen | LM |
+| bei Leuchten mit mehreren Lichtquellen: 50 % oder mehr der Lichtquellen ausgefallen; bei LED mehr als 1/3 nicht funktionstüchtig | SM |
+| bei Leuchten mit mehreren Lichtquellen: weniger als 50 % der Lichtquellen ausgefallen; bei LED bis zu 1/3 nicht funktionstüchtig | LM |
 | Befestigung unzureichend | LM, SM |
 | Leuchtscheibe fehlt, gesprungen oder ausgebrochen | SM |
 | Leuchtscheibe geringfügig gesprungen | LM |
@@ -979,7 +1015,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Funktion der Betätigungseinrichtung beeinträchtigt | SM |
 | Schaltfehler | SM |
 | 4.2.3 | Übereinstimmung mit den Vorschriften |
-| Farbe oder Leuchtkraft nicht vorschriftsmäßig | SM, VM |
+| Leuchte, Lichtfarbe, Leuchtkraft oder Genehmigungszeichen nicht vorschriftsmäßig | LM, SM, VM |
 | Produkte auf Linse oder Lichtquelle, wodurch Leuchtkraft reduziert oder Farbe verändert wird | SM, VM |
 | offensichtlich falsche Leuchtmittel | SM, VM |
 | Abdeckung durch Anbauten | SM, VM |
@@ -989,8 +1025,8 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | 4.3.1 | Zustand und Funktion |
 | Eine Leuchte ohne Funktion oder in ihrer Wirkung beeinträchtigt | SM |
 | Alle Leuchten ohne Funktion oder in ihrer Wirkung erheblich beeinträchtigt | GV |
-| bei Leuchten mit mehreren Lichtquellen: 50 % oder mehr der Lichtquellen ausgefallen | SM |
-| bei Leuchten mit mehreren Lichtquellen: weniger als 50 % der Lichtquellen ausgefallen | LM |
+| bei Leuchten mit mehreren Lichtquellen: 50 % oder mehr der Lichtquellen ausgefallen; bei LED mehr als 1/3 nicht funktionstüchtig | SM |
+| bei Leuchten mit mehreren Lichtquellen: weniger als 50 % der Lichtquellen ausgefallen; bei LED bis zu 1/3 nicht funktionstüchtig | LM |
 | Befestigung unzureichend | LM, SM |
 | Leuchtscheibe fehlt, durchgehend gesprungen oder ausgebrochen | SM |
 | Leuchtscheibe geringfügig gesprungen | LM |
@@ -998,8 +1034,10 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Schalterfunktion nicht vorschriftsmäßig | SM, GV |
 | Funktion der Betätigungseinrichtung beeinträchtigt | SM |
 | Schaltfehler | SM |
+| System gibt eine Fehlermeldung über die elektronische Fahrzeugschnittstelle | SM |
+| Notbremslicht funktioniert nicht oder nicht ordnungsgemäß | SM |
 | 4.3.3 | Übereinstimmung mit den Vorschriften |
-| Lichtfarbe oder Leuchtkraft nicht vorschriftsmäßig | SM, VM |
+| Leuchte, Lichtfarbe, Leuchtkraft oder Genehmigungszeichen nicht vorschriftsmäßig | LM, SM, VM |
 | offensichtlich falsche Leuchtmittel | SM, VM |
 | Produkte auf Linse oder Lichtquelle, wodurch Leuchtkraft reduziert oder Farbe verändert wird | SM, VM |
 | Abdeckung durch Anbauten | SM, VM |
@@ -1008,8 +1046,8 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | 4.4.1 | Zustand und Funktion |
 | Eine Leuchte fehlt, ohne Funktion oder ihrer Wirkung stark beeinträchtigt | SM |
 | Alle Leuchten einer Seite fehlen, ohne Funktion oder in ihrer Wirkung stark beeinträchtigt | GV |
-| bei Leuchten mit mehreren Lichtquellen: 50 % oder mehr der Lichtquellen ausgefallen | SM |
-| bei Leuchten mit mehreren Lichtquellen: weniger als 50 % der Lichtquellen ausgefallen | LM |
+| Bei Leuchten mit mehreren Lichtquellen: 50 % oder mehr der Lichtquellen ausgefallen; bei LED mehr als 1/3 nicht funktionstüchtig | SM |
+| bei Leuchten mit mehreren Lichtquellen: weniger als 50 % der Lichtquellen ausgefallen; bei LED bis zu 1/3 nicht funktionstüchtig | LM |
 | Befestigung unzureichend | LM, SM |
 | Leuchtscheibe fehlt | SM |
 | Leuchtscheibe geringfügig gesprungen | LM |
@@ -1021,7 +1059,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Warnblinklicht (Warnblinkanlage) fehlt oder defekt | SM |
 | Schaltfehler | SM |
 | 4.4.3 | Übereinstimmung mit den Vorschriften |
-| Lichtfarbe oder Leuchtkraft nicht vorschriftsmäßig | SM, VM |
+| Leuchte, Lichtfarbe, Leuchtkraft oder Genehmigungszeichen nicht vorschriftsmäßig | SM, VM |
 | Produkte auf Linse oder Lichtquelle, wodurch Leuchtkraft reduziert oder Farbe verändert wird | SM, VM |
 | offensichtlich falsche Leuchtmittel | SM, VM |
 | Abdeckung durch Anbauten | SM, VM |
@@ -1031,8 +1069,8 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | 4.5 | Nebelscheinwerfer und Nebelschlussleuchten |
 | 4.5.1 | Zustand und Funktion |
 | Alle oder eine Leuchte(n) fehlt(en), ohne Funktion oder in ihrer Wirkung stark beeinträchtigt | SM | Der Mängelkatalog gibt Auskunft bei welchen Fahrzeugen diese vorgeschrieben sind. |
-| bei Leuchten mit mehreren Lichtquellen: 50 % oder mehr der Lichtquellen ausgefallen | SM |
-| bei Leuchten mit mehreren Lichtquellen: weniger als 50 % der Lichtquellen ausgefallen | LM |
+| Bei Leuchten mit mehreren Lichtquellen: 50 % oder mehr der Lichtquellen ausgefallen; bei LED mehr als 1/3 nicht funktionstüchtig | SM |
+| bei Leuchten mit mehreren Lichtquellen: weniger als 50 % der Lichtquellen ausgefallen; bei LED bis zu 1/3 nicht funktionstüchtig | LM |
 | Befestigung unzureichend | LM, SM |
 | Reflektor fehlt, blind, verrostet | LM, SM | SM: 10% oder mehr der Fläche |
 | Streu- oder Leuchtscheibe fehlt, geringfügig gesprungen | LM |
@@ -1046,30 +1084,30 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Kontrollleuchte fehlt oder ohne Funktion | SM, VM |
 | Schaltfehler | SM |
 | 4.5.4 | Übereinstimmung mit den Vorschriften |
-| Farbe oder Leuchtkraft nicht vorschriftsmäßig | SM, VM |
+| Leuchte, Lichtfarbe, Position, Leuchtkraft oder Genehmigungszeichen nicht vorschriftsmäßig | SM, VM |
 | Scheinwerfer mit Licht verschiedener Farbe | SM, VM |
 | Produkte auf Linse oder Lichtquelle, wodurch Leuchtkraft reduziert oder Farbe verändert wird | SM, VM |
 | Erhebliche Abweichung von den Anbringungsvorschriften | SM, VM |
 | Abdeckung durch Anbauten | SM, VM |
 | offensichtlich falsche Leuchtmittel | SM, VM |
-| System nicht vorschriftsmäßig | LM, SM, VM |
+| System nicht vorschriftsmäßig | SM, VM |
 | 4.6 | Rückfahrscheinwerfer |
 | 4.6.1 | Zustand und Funktion |
 | Alle oder eine Leuchte(n) fehlt(en), ohne Funktion oder in ihrer Wirkung stark beeinträchtigt | SM |
 | Reflektor fehlt, blind, verrostet | LM, SM | SM: 10% oder mehr der Fläche |
-| Streu- oder Leuchtscheibe geringfügig gesprungen | LM |
+| Streu-/Leucht-/Abschlussscheibe beschädigt | LM |
 | Streu- oder Leuchtscheibe fehlt, durchgehend gesprungen oder ausgebrochen | SM |
 | Scheinwerfer innen verschmutzt oder nass | SM |
 | Streuscheibe verdreht eingebaut | SM |
 | sonstige Mängel zB nicht vorschriftsmäßig | LM, SM, VM |
-| bei Leuchten mit mehreren Lichtquellen: 50 % oder mehr der Lichtquellen ausgefallen | SM |
-| bei Leuchten mit mehreren Lichtquellen: weniger als 50 % der Lichtquellen ausgefallen | LM |
+| Bei Leuchten mit mehreren Lichtquellen: 50 % oder mehr der Lichtquellen ausgefallen; bei LED mehr als 1/3 nicht funktionstüchtig | SM |
+| bei Leuchten mit mehreren Lichtquellen: weniger als 50 % der Lichtquellen ausgefallen; bei LED bis zu 1/3 nicht funktionstüchtig | LM |
 | Befestigung unzureichend | LM, SM |
 | 4.6.2 | Übereinstimmung mit den Vorschriften |
-| Farbe oder Leuchtkraft nicht vorschriftsmäßig | LM, SM, VM |
+| Leuchte, Lichtfarbe, Position, Leuchtkraft oder Genehmigungszeichen nicht vorschriftsmäßig | SM, VM |
 | blendet | SM |
 | Abweichung von den Anbringungsvorschriften | SM, VM |
-| System nicht vorschriftsmäßig | LM, SM, VM |
+| System nicht vorschriftsmäßig | SM, VM |
 | 4.6.3 | Schaltung |
 | Schalterfunktion nicht vorschriftsmäßig | LM, SM, VM |
 | Schaltfehler | SM |
@@ -1077,7 +1115,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | 4.7.1 | Zustand und Funktion |
 | fehlt oder ohne Funktion | LM, SM, VM |
 | Befestigung unzureichend | LM, SM |
-| Leuchte strahlt direktes Licht nach hinten aus | LM, SM, VM |
+| Leuchte strahlt direktes oder weißes Licht nach hinten aus | LM, SM, VM |
 | 4.7.2 | Übereinstimmung mit den Vorschriften |
 | System nicht vorschriftsmäßig | LM, SM, VM |
 | 4.8 | Rückstrahler, Umrissmarkierung (rückstrahlend) und hintere Kennzeichnungstafeln |
@@ -1124,9 +1162,9 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Leuchtscheibe geringfügig gesprungen | LM |
 | Leuchtscheibe gesprungen oder ausgebrochen | SM |
 | Schaltfehler | LM, SM |
-| bei Leuchten mit mehreren Lichtquellen: 50% oder mehr der Lichtquellen ausgefallen | SM |
-| bei Leuchten mit mehreren Lichtquellen: 50% oder weniger der Lichtquellen ausgefallen | LM |
-| Befestigung unzureichend | LM, SM |
+| Bei Leuchten mit mehreren Lichtquellen: 50 % oder mehr der Lichtquellen ausgefallen; bei LED mehr als 1/3 nicht funktionstüchtig | SM |
+| bei Leuchten mit mehreren Lichtquellen: weniger als 50 % der Lichtquellen ausgefallen; bei LED bis zu 1/3 nicht funktionstüchtig | LM |
+| Befestigung unzureichend | SM |
 | 4.14.2 | Übereinstimmung mit den Vorschriften |
 | Lichtfarbe oder Leuchtstärke nicht vorschriftsmäßig | SM, VM |
 | Produkte auf Linse oder Lichtquelle, wodurch Leuchtkraft reduziert oder Farbe verändert wird | SM, VM |
@@ -1136,7 +1174,8 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | 5. | Achsen, Räder, Reifen und Aufhängung |
 | 5.1 | Achsen |
 | 5.1.1 | Achsen / Achskörper |
-| angerissen, gebrochen oder verbogen, Korrosion | LM, SM, GV |
+| angerissen oder Korrosion | LM, SM, GV |
+| Achse gebrochen oder verbogen | GV |
 | unsichere Befestigung am Fahrzeug | SM, GV |
 | unsachgemäße Reparatur oder Änderung | SM, GV |
 | Gummielemente fehlen oder funktionslos | SM |
@@ -1173,14 +1212,14 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Rad entspricht nicht der Genehmigung mit resultierender Beeinträchtigung der Verkehrssicherheit | SM, GV |
 | Radmutternabdeckung fehlt oder defekt | LM, SM |
 | 5.2.3 | Reifen |
-| Reifengröße, Tragfähigkeit oder Geschwindigkeitsklasse nicht vorschriftsmäßig mit resultierender Beeinträchtigung der Verkehrssicherheit | SM, GV |
+| Reifengröße, Tragfähigkeit, Genehmigungszeichen oder Geschwindigkeitsklasse nicht vorschriftsmäßig mit resultierender Beeinträchtigung der Verkehrssicherheit | SM, GV |
 | Reifen unterschiedlicher Größe auf derselben Achse oder an Zwillingsrädern | SM, GV |
 | Reifen unterschiedlicher Bauart (Radial-/Diagonalreifen) auf derselben Achse | SM | Ausnahme: genehmigt |
 | Reifen schwer beschädigt oder eingeschnitten | SM, GV |
 | Profiltiefe der Reifen nicht ausreichend oder vorschriftsmäßig | SM, GV, VM | GV ab 80% des gesetzlich geforderten Wertes |
 | Reifen scheuern an anderen Bauteilen | SM, GV |
 | nachgeschnittene Reifen nicht vorschriftsmäßig | SM, GV, VM | z. B. bei M1 oder L |
-| Luftdrucküberwachungssystem defekt oder offensichtlich unwirksam | LM |
+| Luftdrucküberwachungssystem defekt oder offensichtlich unwirksam | LM, SM |
 | Winterreifen nicht achsweise | SM |
 | Spikesreifen nicht auf allen Rädern | SM |
 | Veränderung der größten Breite des Fahrzeuges (Reifen dürfen nicht über die Kotflügel hinausragen) | SM, VM | Ausnahme: genehmigt |
@@ -1210,11 +1249,12 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Erkennbarkeit von Schleifspuren | GV |
 | 5.3.2 | Stoßdämpfer |
 | unsicher am Fahrgestell oder an der Achse befestigt | LM, SM |
-| beschädigt, wesentliche Leckage oder Funktionsstörung | LM, SM, GV |
+| beschädigt, wesentliche Leckage oder Funktionsstörung | SM, GV |
 | fehlt | GV |
 | Kolbenstangenschutz gebrochen oder defekt | LM |
 | 5.3.2.1 | Wirksamkeit der Dämpfung |
-| offensichtlich beeinträchtigte Dämpfungseigenschaft | LM, SM, GV |
+| Erheblicher Unterschied zwischen links und rechts | SM |
+| offensichtlich beeinträchtigte Dämpfungseigenschaft | SM, GV |
 | 5.3.3 | Drehstäbe, Führungslenker, Dreiecklenker und Aufhängungsarme |
 | Bauteil unsicher am Fahrgestell oder an der Achse befestigt, erhebliches Spiel | SM, GV |
 | Bauteil beschädigt, gerissen, gebrochen oder korrodiert | LM, SM, GV |
@@ -1248,7 +1288,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | mehrere Rahmennieten oder schrauben gelockert oder gebrochen | SM, GV |
 | Schäden bei einzelnen Nieten oder Schrauben | LM |
 | 6.1.2 | Auspuffrohre und Schalldämpfer |
-| Auspuffanlage unsicher | LM, SM |
+| Auspuffanlage unsicher | SM |
 | Rauchgase dringen in Fahrer- oder Fahrgastzelle ein | SM, GV |
 | Aufhängung beschädigt | SM |
 | mangelhafte Befestigung | SM, GV |
@@ -1260,23 +1300,23 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Kraftstoffleitungen stark korrodiert | SM |
 | Kraftstofftank deformiert, korrodiert | LM, SM |
 | Kraftstoffaustritt oder fehlender oder undichter Tankdeckel | SM, GV |
-| Leitungen beschädigt oder durchgescheuert | LM, SM |
+| Leitungen beschädigt oder angescheuert | LM, SM |
 | Kraftstoffabsperrventil (falls kraftfahrrechtlich vorgeschrieben) funktioniert nicht einwandfrei | SM |
 | Ent- Belüftung offensichtlich mangelhaft | SM |
-| Brandgefahr aufgrund von: - Kraftstoffaustritt - mangelhaft abgeschirmtem Kraftstofftank oder Auspuff - Zustand des Motorraums | SM, GV |
-| LPG/CNG oder Wasserstoffsystem zum Fahrzeugantrieb |
+| Brandgefahr aufgrund von: – Kraftstoffaustritt – mangelhaft abgeschirmtem Kraftstofftank oder Auspuff – Zustand des Motorraums | GV |
+| LPG/CNG/LNG- oder Wasserstoffsystem zum Fahrzeugantrieb |
 | Nachweis der Genehmigung fehlt | SM, VM |
 | Betriebsvorschrift und/oder Betriebsbuch fehlen | SM, VM |
 | erforderliche Eintragungen der Herstellernummern der Kraftgastanks in Betriebsbuch fehlen | SM, VM |
 | erforderliche Eintragungen über periodische Kontrollen der Kraftgastanks gemäß § 7 Versandbehälterverordnung 2011 – VBV 2011 (BGBl. II Nr. 458/2011) und über wiederkehrende Begutachtungen gemäß § 57a KFG im Betriebsbuch fehlen | SM, VM |
 | Kennzeichnungen der Antriebsart an der Fahrzeugaußenseite bei Fahrzeugen der Klassen M2 und M3 fehlen | LM |
 | mangelhafte Befestigung von Anlagenbauteilen | SM, GV |
-| mangelhafter Schutz von Anlagenbauteilen | LM, SM |
+| mangelhafter Schutz von Anlagenbauteilen | LM, SM, GV |
 | mangelhafter Zustand/Verlegung von Kraftgasleitungen | LM, SM, GV |
 | Bedenken gegen die Betriebssicherheit der Kraftgasanlage | SM, GV |
 | 6.1.4 | Stoßstangen, seitlicher und hinterer Unterfahrschutz |
 | locker oder beschädigt, dadurch Verletzungsgefahr bei Berührung oder Kontakt | SM, GV |
-| Einrichtung offensichtlich nicht vorschriftsmäßig | LM, SM, VM |
+| Einrichtung offensichtlich nicht vorschriftsmäßig | SM, VM |
 | Abmessungen und Zustand des Unterfahrschutzes und Seitenunterfahrschutzes bei Lastkraftwagen und Anhängern in den Abmessungen offensichtlich unzureichend bzw. fehlt | SM, VM |
 | verbogen | LM |
 | 6.1.5 | Reserveradhalter (falls montiert) |
@@ -1285,7 +1325,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Reserverad unsicher am Halter befestigt oder kann herunterfallen | SM, GV |
 | 6.1.6 | Anhängevorrichtung und Zugeinrichtungen |
 | Anhängevorrichtung |
-| Bauteil beschädigt, defekt oder gerissen, in der Funktion beeinträchtigt | LM, SM, GV |
+| Bauteil beschädigt, defekt oder gerissen, in der Funktion beeinträchtigt | SM, GV |
 | Bauteil stark oder übermäßig abgenutzt | SM, GV |
 | Befestigung schadhaft | SM, GV |
 | Sicherheitsvorrichtung fehlt oder funktioniert nicht einwandfrei | SM, GV |
@@ -1294,6 +1334,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | offensichtlich unsachgemäße Reparatur oder Änderung | SM, GV |
 | nicht selbsttätig schließend | VM | wenn vorgeschrieben |
 | Typenschild/Genehmigungszeichen fehlt | VM |
+| Verbindungseinrichtung zu schwach, nicht kompatibel oder Anhängevorrichtung nicht vorschriftsmäßig | GV, VM |
 | Zugeinrichtung am Anhänger |
 | Befestigung gelockert, zu großes Spiel | SM, GV |
 | schadhafte Sicherung der Befestigung | SM, GV |
@@ -1319,8 +1360,8 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Halterungen schadhaft, offensichtlich und schwer beschädigt, locker oder gebrochen | SM, GV |
 | 6.1.9 | Motorleistung |
 | unzulässige Veränderung der Betätigungseinrichtung | SM |
-| unzulässige Veränderung des Motors | SM |
-| offensichtliche Steigerung der Motorleistung durch unzulässiges Chip- Tuning | SM |
+| unzulässige Veränderung des Motors | SM, GV |
+| offensichtliche Steigerung der Motorleistung durch unzulässiges Chip- Tuning | SM, GV |
 | 6.1.10 | Abschleppeinrichtung vorne/hinten |
 | fehlt oder unbrauchbar (falls erforderlich) | SM, VM |
 | 6.2 | Führerhaus, Karosserie und Aufbauten |
@@ -1332,12 +1373,13 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Eindringen von Motor- oder Rauchgasen | SM, GV |
 | offensichtlich unsachgemäße Reparatur oder Änderung (Zu- oder Anbauten) | SM, GV |
 | nicht genehmigte Veränderungen (Zu- oder Anbauten) | VM |
+| nicht genehmigte Veränderungen mit daraus resultierender offensichtlicher Beeinträchtigung der Verkehrs- und Betriebssicherheit | SM, GV |
 | Laderaumboden, Wände, Rungen, Verschlüsse: ungenügende Befestigung | SM, GV |
 | Laderaumplane, Gestell, Verschlüsse Spiegelgestell beschädigt | LM, SM |
 | Bordwandverschlüsse schadhaft | LM, SM |
 | 6.2.2 | Befestigung |
 | Karosserie oder Fahrerhaus unsicher | SM, GV |
-| Karosserie/Fahrerhaus sitzt offensichtlich nicht korrekt ausgerichtet auf dem Fahrgestell | LM, SM |
+| Karosserie/Fahrerhaus sitzt offensichtlich nicht korrekt ausgerichtet auf dem Fahrgestell | SM |
 | Kippmechanismus des Führerhauses beschädigt oder ausgeschlagen | LM, SM |
 | Befestigung der Karosserie/des Fahrerhauses am Fahrgestell oder Querträger unsicher oder fehlt | SM, GV |
 | Sicherung fehlt oder unzureichend | SM, GV |
@@ -1346,7 +1388,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Befestigungspunkte auf selbsttragender Karosserie stark oder übermäßig korrodiert | SM, GV |
 | Luftleiteinrichtungen (Spoiler) unzureichende Befestigung | LM, SM |
 | 6.2.3 | Türen und Türanschläge, Schlösser |
-| Tür öffnet oder schließt nicht einwandfrei | LM, SM |
+| Tür öffnet oder schließt nicht einwandfrei | SM |
 | Tür kann sich versehentlich öffnen oder bleibt nicht geschlossen | SM, GV |
 | Türe, Scharniere, Anschläge oder Säule sind locker, schadhaft oder fehlen | LM, SM, VM |
 | korrodiert | LM, SM |
@@ -1357,12 +1399,12 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Korrosions- oder Verformungsschäden | LM, SM |
 | 6.2.5 | Fahrersitz |
 | locker oder Sitzstruktur defekt | SM, GV |
-| keine sichere Lehnenbefestigung oder Arretierung | SM, GV |
+| keine sichere Lehnenbefestigung oder Arretierung | GV |
 | Einstellmechanismus funktioniert nicht einwandfrei | SM, GV |
 | Kopfstütze (soweit vorgesehen) fehlt oder nicht arretierbar | SM |
 | 6.2.6 | Andere Sitze |
 | defekt oder unsicher | LM, SM |
-| Montage der Sitze offensichtlich nicht vorschriftsmäßig | LM, SM |
+| Montage der Sitze nicht vorschriftsmäßig | LM, SM |
 | Sitzpolster schadhaft | LM |
 | Haltegriffe (soweit vorgesehen) fehlen oder locker | SM |
 | Kopfstütze (soweit vorgesehen) fehlt oder nicht arretierbar | SM |
@@ -1393,18 +1435,22 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | 7.1.2 | Zustand der Sicherheitsgurte / Gurtschlösser |
 | vorgeschriebener Sicherheitsgurt fehlt, ist nicht montiert oder unbrauchbar | SM, VM |
 | Sicherheitsgurt beschädigt | LM, SM |
-| Sicherheitsgurt nicht vorschriftsmäßig | LM, SM |
+| Sicherheitsgurt nicht vorschriftsmäßig | SM |
 | Gurtschloss beschädigt oder funktioniert nicht einwandfrei | SM |
 | Sicherheitsgurtretraktor beschädigt oder funktioniert nicht einwandfrei | SM |
 | 7.1.3 | Kraftbegrenzer der Sicherheitsgurte |
 | Kraftbegrenzer fehlt oder ist offensichtlich nicht für das Fahrzeug geeignet | SM |
+| System zeigt über die elektronische Fahrzeugschnittstelle Fehler an | SM, GV |
 | 7.1.4 | Gurtstraffer |
 | Fehlt, offensichtlich defekt oder ist offensichtlich nicht für das Fahrzeug geeignet | SM |
+| System zeigt über die elektronische Fahrzeugschnittstelle Fehler an | SM, GV |
 | 7.1.5 | Airbag |
-| fehlt oder ist offensichtlich nicht für das Fahrzeug geeignet | SM | Anm.: gilt nur für Frontairbags, sofern laut Aufschrift auf Gurtlasche erforderlich |
-| funktioniert offensichtlich nicht | SM | Anm.: gilt nur für Frontairbags, sofern laut Aufschrift auf Gurtlasche erforderlich |
+| fehlt oder ist offensichtlich nicht für das Fahrzeug geeignet | SM |
+| System zeigt über die elektronische Fahrzeugschnittstelle Fehler an | SM, GV |
+| funktioniert offensichtlich nicht | SM |
 | 7.1.6 | Zusätzliche Rückhaltesysteme (SRS) |
-| SRS-Störungsanzeige (MIL) weist auf Fehler im System hin | LM, SM | Anm.: sofern Fehlerauslese „Sitzkissen“ ergibt, LM mit Dokumentation im Gutachten sonst SM |
+| SRS-Störungsanzeige (MIL) weist auf Fehler im System hin | SM |
+| System zeigt über die elektronische Fahrzeugschnittstelle Fehler an | SM, GV |
 | 7.2 | Feuerlöscher (falls erforderlich) |
 | fehlt | SM, VM |
 | Befestigung mangelhaft | LM, SM |
@@ -1415,28 +1461,31 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | defekt oder sperrt bzw. blockiert unabsichtlich | SM, GV |
 | fehlt | VM |
 | 7.4 | Warndreieck (falls vorgeschrieben) |
-| fehlt oder beschädigt | LM |
+| fehlt, ist unvollständig oder beschädigt | LM |
 | Nicht vorschriftsmäßig | LM |
 | 7.5 | Verbandskasten (falls vorgeschrieben) |
-| fehlt oder unvollständig | LM |
+| fehlt, unvollständig oder nicht vorschriftsmäßig | LM |
 | 7.6 | Unterlegkeil(e) für Räder (falls vorgeschrieben) |
-| fehlen, unbrauchbar | LM, SM |
+| Fehlen oder sind nicht in gutem Zustand, unzureichende Stabilität oder falsche Abmessungen | SM |
 | Befestigung mangelhaft | LM, SM, GV |
 | 7.7 | Akustische Warnvorrichtung |
 | funktionslos | SM |
+| funktioniert nicht ordnungsgemäß | LM |
 | Betätigungseinrichtung unsicher | LM |
 | zu laut, zu leise | SM |
+| nicht vorschriftsmäßig | LM |
 | Folgetonhorn (ausgenommen Einsatzfahrzeuge) | SM |
 | Rückfahrwarner ohne Funktion, fehlt | SM, VM | für Fahrzeuge der Klassen N2, N3, M3 |
 | Rückfahrwarner nicht rückschaltbar (falls vorgeschrieben) | VM |
 | 7.8 | Geschwindigkeitsmesser |
 | nicht vorschriftsmäßig eingebaut | LM, SM, VM |
-| funktioniert nicht, offensichtlich erhebliche Abweichungen | SM | offensichtlich erhebliche Abweichung für Prüfung gem. § 56 KFG und § 58 KFG relevant |
+| funktioniert nicht, offensichtlich erhebliche Abweichungen | SM |
 | fehlt | SM |
+| Funktionsfähigkeit beeinträchtigt | LM |
 | Beleuchtung mangelhaft | LM, SM |
 | Ablesbarkeit mangelhaft | LM, SM |
 | 7.9 | Fahrtschreiber/ Kontrollgerät (Vorhandensein und Verplombung) |
-| nicht vorschriftsmäßig eingebaut | LM, SM, VM |
+| nicht vorschriftsmäßig eingebaut | SM, VM |
 | funktioniert nicht, offensichtlich falsche oder mangelhafte Aufzeichnung | SM |
 | Verplombung schadhaft oder fehlt | SM |
 | Kalibrierungsplakette fehlt, ist unleserlich oder veraltet | SM, VM |
@@ -1444,8 +1493,8 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | unbefugter Eingriff oder offensichtliche Manipulation | SM, VM |
 | Größe der Reifen entspricht nicht den Kalibrierungsparametern | SM |
 | 7.10 | Geschwindigkeitsbegrenzer (falls eingebaut / vorgeschrieben) |
-| nicht vorschriftsmäßig eingebaut | LM, SM, VM |
-| Einbauschild ungültig, fehlt | SM |
+| nicht vorschriftsmäßig eingebaut | SM, VM |
+| Einbauschild ungültig, fehlt oder ist unleserlich | SM |
 | funktioniert offensichtlich nicht | SM |
 | Abregelgeschwindigkeit falsch eingestellt (falls geprüft) | SM |
 | Verplombung schadhaft oder fehlt | SM, VM |
@@ -1453,22 +1502,24 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | pos. Prüfnachweis fehlt bzw. offensichtliche Abweichungen | SM, VM | Anm: Prüfnachweis muss bei Begutachtung vorgelegt werden |
 | Größe der Reifen entspricht nicht den Kalibrierungsparametern | SM |
 | 7.11 | Kilometerzähler (falls vorhanden) |
-| funktioniert offensichtlich nicht | LM |
+| Offensichtlich manipuliert (Betrug), um den Kilometerstand eines Fahrzeugs zu verringern oder falsch darzustellen | SM |
+| funktioniert offensichtlich nicht | SM |
 | 7.12 | Fahrdynamikregelung (Electronic Stability Control, ESC) (falls eingebaut/vorgeschrieben) |
-| Raddrehzahlsensoren fehlen oder sind schadhaft | LM, SM |
-| Kabel beschädigt | LM, SM |
-| andere Bauteile fehlen oder sind beschädigt | LM, SM |
-| Schalter beschädigt oder funktioniert nicht einwandfrei | LM, SM |
-| ESC-Störungsanzeige (MIL) weist auf Fehler im System hin | LM, SM |
+| Raddrehzahlsensoren fehlen oder sind schadhaft | SM |
+| Kabel beschädigt | SM |
+| andere Bauteile fehlen oder sind beschädigt | SM |
+| Schalter beschädigt oder funktioniert nicht einwandfrei | SM |
+| ESC-Störungsanzeige (MIL) weist auf Fehler im System hin | SM |
+| System zeigt über die elektronische Fahrzeugschnittstelle Fehler an | SM |
 | 7.13 | Antimanipulationsmaßnahmen (Klasse L, wenn vorgeschrieben) |
 | Antimanipulationsaufkleber fehlt oder unleserlich | SM |
 | Bauteile entsprechen offensichtlich nicht den Angaben am Antimanipulationsaufkleber | SM |
 | 7.14 | Ständer, Fußrasten |
-| Ständer fehlt oder unbrauchbar | SM |
+| Ständer fehlt, ist locker, stark korrodiert oder unbrauchbar | SM |
 | Anfahrsicherung (falls vorgeschrieben) ohne Funktion bzw. fehlt, Ständer klappt nicht automatisch in geschlossene Fahrtstellung | SM, GV |
-| Seitenständer vorschriftswidrig | SM, VM |
+| Ständer vorschriftswidrig | SM, VM |
 | Ständer in Fahrtstellung nicht fixiert | SM, GV |
-| Fußrasten fehlen, stark beschädigt, nicht arretierbar | SM |
+| Fußrasten fehlen, sind locker, stark korrodiert, stark beschädigt oder nicht arretierbar | SM |
 | Fußrastenoberfläche glatt | LM |
 | 7.15 | Kette /Antriebsriemen |
 | locker | LM, SM, GV |
@@ -1482,7 +1533,10 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Kettenschutz locker, verbogen | SM |
 | offensichtlich ungleichmäßig gedehnte Kette | LM, SM |
 | 7.16 | Zapfwellenabdeckung |
-| fehlt, gebrochen | LM, SM |
+| Schutzkappe fehlt oder beschädigt (Zugmaschine nach 31.12.1985 genehmigt sowie Schutzvorrichtung für Zapfwelle vorhanden und intakt) | LM |
+| Schutzkappe fehlt oder beschädigt (Zugmaschine mit defekter bzw. ohne Schutzvorrichtung für Zapfwelle) | SM |
+| fehlende oder beschädigte Schutzvorrichtung, die Bestandteil der Genehmigung ist (mit oder ohne intakter Schutzkappe) | SM |
+| Schutzkappe fehlt oder beschädigt (Zugmaschine vor 1.1.1986 genehmigt und mit nicht genehmigter Schutzvorrichtung) | SM |
 | 7.17 | Kipp- bzw. Ladevorrichtung |
 | Prüfnachweis fehlt | VM |
 | offensichtliche Mängel | LM, SM |
@@ -1491,7 +1545,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | 7.18 | Anlassvorrichtung |
 | ohne Funktion | SM, GV |
 | 7.19 | Haltegriffe |
-| fehlt oder beschädigt | SM |
+| fehlt, beschädigt oder nicht vorschriftsmäßig | SM |
 | 7.20 | Druckbehälter |
 | Bescheinigungen fehlen | VM |
 | 7.21 | Ersatzrad nur für Omnibusse |
@@ -1516,9 +1570,9 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | 8.2 | Abgasemissionen |
 | 8.2.1 | Emissionen von Benzinmotoren |
 | 8.2.1.1 | Abgasnachbehandlungssystem |
-| das vom Hersteller eingebaute Abgasnachbehandlungssystem fehlt, wurde verändert oder ist offensichtlich defekt | LM, SM |
+| das vom Hersteller eingebaute Abgasnachbehandlungssystem fehlt, wurde verändert oder ist offensichtlich defekt | SM, GV |
 | Leckagen, die die Emissionsmessungen beeinträchtigen | SM |
-| 8.2.1.2 | Abgase |
+| 8.2.1.2 | Abgase | Für Fahrzeuge mit modernem Abgasnachbehandlungssystem (ausgenommen Fahrzeuge der Klasse L), die ab dem 1. 1. 2006 erstmalig zum Verkehr zugelassen wurden, kann die Messung der Abgase unter folgenden Voraussetzungen entfallen: – OBD-Kontrollleuchte leuchtet bei Einschalten der Zündung – OBD-Kontrollleuchte leuchtet nicht bzw. blinkt nicht bei laufendem Motor – OBD-System kann ausgelesen werden – OBD-System zeigt keinen abgasrelevanten Fehlercode an – Anzahl der unterstützten Prüfbereitschaftstests (Readiness Codes) 0 – Alle unterstützten Prüfbereitschaftstests wurden durchgeführt |
 | Auspuffanlage undicht, schadhaft | SM |
 | Zündanlage defekt | SM |
 | Luftfilter unsachgemäß befestigt/lose | LM, SM |
@@ -1534,11 +1588,13 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | bei laufendem Motor blinkt OBD-Kontrollleuchte bzw. leuchtet ständig | SM |
 | Bei Kraftfahrzeugen der Klasse L mit Benzinmotoren, ausgenommen solche mit Kurbelgehäusespülung |
 | CO-Emissionen überschreiten bei Leerlauf des Motors 4,5 % | SM |
+| Bei technischer Unterwegskontrolle gemäß Richtlinie 2014/47/EU: Abgasfernmessung weist auf erhebliche Abweichung hin | SM |
 | 8.2.2 | Emissionen von Dieselmotoren |
 | 8.2.2.1 | Abgasnachbehandlungssystem |
-| das vom Hersteller eingebaute Abgasnachbehandlungssystem fehlt oder ist offensichtlich defekt | LM, SM |
+| das vom Hersteller eingebaute Abgasnachbehandlungssystem fehlt oder ist offensichtlich defekt | SM, GV |
 | Leckagen, die die Emissionsmessungen beeinträchtigen | SM |
-| 8.2.2.2 | Abgastrübung |
+| Zu wenig Reagenzmittel (falls anwendbar) | SM |
+| 8.2.2.2 | Abgastrübung | Für Fahrzeuge, die ab dem 1. 1. 2006 erstmalig zum Verkehr zugelassen wurden, kann die Messung der Abgase unter folgenden Voraussetzungen entfallen: – OBD-Kontrollleuchte leuchtet bei Einschalten der Zündung – OBD-Kontrollleuchte leuchtet nicht bzw. blinkt nicht bei laufendem Motor – OBD-System kann ausgelesen werden – OBD-System zeigt keinen abgasrelevanten Fehlercode an – Anzahl der unterstützten Prüfbereitschaftstests (Readiness Codes) 0 – Alle unterstützten Prüfbereitschaftstests wurden durchgeführt |
 | Luftfilter unsachgemäß befestigt/lose | LM, SM |
 | Luftfiltereinsatz fehlt oder nicht funktionstüchtig | SM |
 | Fahrzeuge, die vor dem 1. Jänner 1980 zugelassen oder in Betrieb genommen wurden, sind von dieser Vorschrift ausgenommen. Es ist lediglich eine Sichtprüfung durchzuführen. |
@@ -1546,7 +1602,9 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | b) Sofern diese Information nicht verfügbar ist und der Absorptionsbeiwert folgende Werte überschreitet: |
 | i) bei Kraftfahrzeugen mit Saugmotor 2,5 m 1 | SM |
 | ii) bei Kraftfahrzeugen mit Turbomotor 3,0 m 1 | SM |
-| iii) bei Kraftfahrzeugen, welche gem. den Grenzwerten Zeile B, Anh. I, Abschnitt 5.3.1.4. der Richtlinie 70/220/EWG idF. 98/69/EG oder später geänderten Fassungen (d.h. ab EURO 4) genehmigt wurden oder welche gem. den Grenzwerten Zeile B1, Anh. I, Abschnitt 6.2.1. der Richtlinie 88/77/EWG idF. 1999/96/EG oder später geänderten Fassungen (d.h. ab EURO IV) genehmigt wurden oder bei Kraftfahrzeugen mit einer erstmaligen Zulassung nach dem 1. Juli 2008 1,5 m 1 | SM |
+| iii) bei Kraftfahrzeugen, welche gem. den Grenzwerten Zeile B, Anh. I, Abschnitt 5.3.1.4. der Richtlinie 70/220/EWG idF. 98/69/EG oder später geänderten Fassungen (d.h. ab EURO 4) genehmigt wurden oder welche gem. den Grenzwerten Zeile B1, Anh. I, Abschnitt 6.2.1. der Richtlinie 88/77/EWG idF. 1999/96/EG oder später geänderten Fassungen (d.h. ab EURO IV) genehmigt wurden oder bei Kraftfahrzeugen mit einer erstmaligen Zulassung nach dem 1. Juli 2008 1,5 m –1 | SM |
+| iv) bei Fahrzeugen, deren Typgenehmigung entsprechend der Verordnung (EG) Nr. 715/2007 Anhang I Tabelle 2 (Euro 6) erteilt wurde oder deren Typgenehmigung entsprechend der Verordnung (EG) Nr. 595/2009 (Euro VI) erteilt wurde 0,7 m –1. | SM |
+| Bei technischer Unterwegskontrolle gemäß Richtlinie 2014/47/EU: Abgasfernmessung weist auf erhebliche Abweichung hin | SM |
 | 8.3 | Unterdrückung elektromagnetischer Interferenzen |
 | Nichteinhaltung einer Bestimmung der Vorschriften | LM, VM |
 | offensichtlich mangelhaft | SM |
@@ -1605,7 +1663,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | nicht vorschriftsmäßig | LM, SM, VM |
 | 9.10 | Vorschriften für die Beförderung von Kindern |
 | 9.10.1 | Türen |
-| Türenschutz für diese Beförderungsart nicht vorschriftsmäßig | LM, SM, VM |
+| Türenschutz für diese Beförderungsart nicht vorschriftsmäßig | SM, VM |
 | 9.10.2 | Signaleinrichtungen und Sonderausstattung |
 | Signaleinrichtung oder Sonderausstattung fehlt oder nicht vorschriftsmäßig | SM, VM | z. B.: Schulbusse |
 | 9.11 | Vorschriften für die Beförderung von Personen mit Behinderungen |
@@ -1614,17 +1672,17 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Zustand schadhaft | LM, SM |
 | Steuerung(en) defekt | LM, SM |
 | Warnvorrichtung(en) defekt | LM, SM |
-| nicht vorschriftsmäßig | LM, SM, VM |
+| nicht vorschriftsmäßig | SM, VM |
 | 9.11.2 | Rollstuhlhalterungen |
 | mangelhafte Funktion | LM, SM |
 | Zustand schadhaft | LM, SM |
 | Steuerung(en) defekt | LM, SM |
-| nicht vorschriftsmäßig | LM, SM, VM |
+| nicht vorschriftsmäßig | SM, VM |
 | 9.11.3 | Signaleinrichtungen und Sonderausstattung |
-| Signaleinrichtung oder Sonderausstattung fehlt oder nicht vorschriftsmäßig | LM, SM, VM |
+| Signaleinrichtung oder Sonderausstattung fehlt oder nicht vorschriftsmäßig | SM, VM |
 | 9.12 | Sonstige Sonderausstattungen |
 | 9.12.1 | Einrichtungen für Nahrungszubereitung |
-| Einrichtung nicht vorschriftsmäßig | LM, SM, VM |
+| Einrichtung nicht vorschriftsmäßig | SM, VM |
 | Einrichtung derart beschädigt, dass Benutzung gefährlich wäre | SM |
 | 9.12.2 | Sanitäre Einrichtungen |
 | Einrichtung nicht vorschriftsmäßig | LM, SM, VM |
