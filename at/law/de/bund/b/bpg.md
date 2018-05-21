@@ -210,16 +210,13 @@ Für die Dauer einer Karenz im Sinne des MSchG oder des VKG, einer Bildungskaren
 (4) Der/Die Arbeitnehmer/in kann einen Wechsel in die Pensionskasse nach Abs. 1 als auch einen Wechsel in die betriebliche Kollektivversicherung nach § 5a Abs. 1 jeweils nur einmal verlangen. Mit Eintritt des Leistungsfalls ist der Wechsel in die Pensionskasse jedenfalls unwiderruflich.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40120156","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40204769","since":"2018-05-21","amended_by":"BGBl. I Nr. 54/2018"} -->
 
 **ABSCHNITT 3**
 **Direkte Leistungszusage**
 **Unverfallbarkeit**
-§ 7. (1) Mangels einer für den Arbeitnehmer günstigeren Vereinbarung wird bei Beendigung des Arbeitsverhältnisses die aus einer direkten Leistungszusage erworbene Anwartschaft für die Alters- und Hinterbliebenenversorgung unverfallbar, wenn
-- 1. das Arbeitsverhältnis nicht durch Kündigung seitens des Arbeitnehmers, durch Entlassung aus Verschulden des Arbeitnehmers oder unbegründeten vorzeitigen Austritt endet,
-- 2. seit Erteilung der Leistungszusage fünf Jahre vergangen sind, und
-- 3. sofern eine fünf Jahre übersteigende Wartezeit zulässig vereinbart wurde, diese abgelaufen ist.
-(2) Der Rechtsanspruch auf eine Versorgungsleistung kann vom Ablauf einer Frist seit Erteilung der Leistungszusage (Wartezeit) abhängig gemacht werden. Diese Wartezeit darf bei Zusagen zur Alters-, Hinterbliebenen- und Invaliditätsversorgung den Zeitraum von zehn Jahren seit Erteilung der Leistungszusage, beruht die Invalidität jedoch auf Arbeitsunfall oder Berufskrankheit, den Zeitraum von fünf Jahren nicht übersteigen.
+§ 7. (1) Mangels einer für den Arbeitnehmer günstigeren Vereinbarung wird bei Beendigung des Arbeitsverhältnisses vor Eintritt des Leistungsfalles die bisher aus einer direkten Leistungszusage erworbene Anwartschaft auf eine Alters- und Hinterbliebenenversorgung unverfallbar, wenn seit Erteilung der Leistungszusage drei Jahre vergangen sind.
+(Anm.: Abs. 2 aufgehoben durch Art. 4 Z 2, BGBl. I Nr. 54/2018)
 (2a) Der Unverfallbarkeitsbetrag errechnet sich, sofern im folgenden nicht anderes bestimmt ist, nach dem Teilwertverfahren und den bei der Bildung der Rückstellung anzuwendenden versicherungsmathematischen Grundsätzen; für die Berechnung ist einerseits das Alter zum Zeitpunkt der Erteilung der Zusage, andererseits das Anfallsalter heranzuziehen; der Rechnungszinssatz beträgt 7%; bei dieser Berechnung sind Veränderungen des Entgelts nur bis zum Zeitpunkt der Beendigung des Arbeitsverhältnisses zu berücksichtigen. Auch wenn in der Leistungszusage eine Berufsunfähigkeitspension (Invaliditätspension) vorgesehen ist, ist bei der Berechnung des Unverfallbarkeitsbetrages nur die Anwartschaft auf Alterspension bzw. vorzeitige Alterspension (unabhängig davon, ob der Anspruchsberechtigte das Anfallsalter als Aktiver, Invalider oder Alterspensionist erreicht) und die Anwartschaft auf Hinterbliebenenpension (unabhängig davon, ob der Anspruchsberechtigte als Aktiver, Invalider oder Alterspensionist verstirbt) zu berücksichtigen.
 (2b) Bis 1. Juli 2000 ist für Arbeitnehmer, deren Arbeitsverhältnis frühestens fünf Jahre vor Erreichen des in der Leistungszusage festgelegten Pensionsanfallsalters endet, eine Vergleichsrechnung zwischen den Berechnungsvorschriften des § 7 Abs. 3 Z 1 BPG, in der Fassung des Artikels I des Bundesgesetzes BGBl. Nr. 282/1990, und dem Teilwertverfahren nach Abs. 2a anzustellen. Diese Arbeitnehmer haben Anspruch auf den sich aus der Vergleichsrechnung ergebenden höheren Betrag.
 (3) Nach Beendigung des Arbeitsverhältnisses kann der Arbeitnehmer
@@ -235,14 +232,14 @@ Für die Dauer einer Karenz im Sinne des MSchG oder des VKG, einer Bildungskaren
 (7) Die Abtretung oder Verpfändung von Anwartschaften im Sinne der §§ 7 und 8 ist rechtsunwirksam. Für die Pfändung gilt die Exekutionsordnung.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12088317","since":"1997-01-01","amended_by":"BGBl. Nr. 754/1996"} -->
+<!-- {"label":"§ 8","id":"NOR40204770","since":"2018-05-21","amended_by":"BGBl. I Nr. 54/2018"} -->
 
 **Einstellen, Aussetzen oder Einschränken des Erwerbs künftiger Anwartschaften**
 § 8. (1) Sofern Normen der kollektiven Rechtsgestaltung oder Einzelvereinbarungen, die vor Inkrafttreten dieses Bundesgesetzes abgeschlossen wurden, nicht anderes bestimmen, kann der Arbeitgeber den Erwerb künftiger Anwartschaften nur dann einstellen (Widerruf), wenn
 - 1. dies in Normen der kollektiven Rechtsgestaltung vorgesehen ist oder schriftlich vereinbart wurde,
 - 2. sich die wirtschaftliche Lage des Unternehmens nachhaltig so wesentlich verschlechtert, daß die Aufrechterhaltung der zugesagten Leistung eine Gefährdung des Weiterbestandes des Unternehmens zur Folge hätte und
 - 3. in Betrieben, in denen ein zuständiger Betriebsrat besteht, mindestens drei Monate vor dem Einstellen des Erwerbs künftiger Anwartschaften eine Beratung mit diesem Betriebsrat erfolgt ist. Zu dieser Beratung kann der Betriebsrat eine fachkundige Person beiziehen, die über alle ihr bekannt gewordenen Geschäfts- und Betriebsgeheimnisse Verschwiegenheit zu bewahren hat.
-(2) Dem Arbeitnehmer bleibt die seit Erteilung der Leistungszusage bis zum Widerruf erworbene Anwartschaft erhalten, wenn seit Erteilung der Leistungszusage fünf Jahre vergangen sind, und sofern eine fünf Jahre übersteigende Wartezeit (§ 7 Abs. 2) zulässig vereinbart wurde, diese abgelaufen ist.
+(2) Dem Arbeitnehmer bleibt die seit Erteilung der Leistungszusage bis zum Widerruf erworbene Anwartschaft erhalten, wenn seit der Erteilung der Leistungszusage drei Jahre vergangen sind.
 (3) Bei Eintritt des Leistungsfalles hat der Leistungsberechtigte einen Anspruch aus der im Zeitpunkt des Widerrufs beitragsfrei gestellten Anwartschaft (gemäß § 7 Abs. 2a und 2b), wobei eine allfällig vertraglich vereinbarte Valorisierung erst ab Eintritt des Leistungsfalles erfolgt.
 (4) Hat der Arbeitnehmer für den Erwerb einer Anwartschaft eigene Zahlungen geleistet, so werden diese Zahlungen einschließlich der darauf entfallenden Verzinsung durch den Rechnungszinsfuß in der Höhe von 6% jedenfalls unverfallbar und sind ihm auf Verlangen nach Widerruf zurückzuzahlen.
 (5) Sofern der Unverfallbarkeitsbetrag ungeachtet allfälliger Anteile aus eigenen Zahlungen des Arbeitnehmers im Zeitpunkt des Widerrufs den sich aus § 1 Abs. 2 und 2a PKG jeweils ergebenden Betrag nicht übersteigt, kann der Arbeitnehmer abgefunden werden; über sein Verlangen ist er abzufinden.
@@ -251,7 +248,7 @@ Für die Dauer einer Karenz im Sinne des MSchG oder des VKG, einer Bildungskaren
 - 2. zwingende wirtschaftliche Gründe vorliegen und
 - 3. in Betrieben, in denen ein zuständiger Betriebsrat besteht, mindestens drei Monate vor dem Aussetzen oder Einschränken des Erwerbs künftiger Anwartschaften eine Beratung mit diesem Betriebsrat erfolgt ist. Zu dieser Beratung kann der Betriebsrat eine fachkundige Person beiziehen, die über alle ihr bekannt gewordenen Geschäfts- und Betriebsgeheimnisse Verschwiegenheit zu bewahren hat.
 (7) Setzt der Arbeitgeber den künftigen Erwerb von Anwartschaften aus oder schränkt er ihn ein, so kann der Arbeitnehmer für denselben Zeitraum seine Beiträge aussetzen oder im selben Ausmaß einschränken.
-(8) Durch das Aussetzen oder Einschränken des Erwerbs künftiger Anwartschaften wird der Ablauf der Wartezeit und der Unverfallbarkeitsfrist (Abs. 2) nicht berührt.
+(8) Durch das Aussetzen oder Einschränken des Erwerbs künftiger Anwartschaften wird der Ablauf der Unverfallbarkeitsfrist (Abs. 2) nicht berührt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12088318","since":"1997-01-01","amended_by":"BGBl. Nr. 754/1996"} -->
@@ -341,10 +338,10 @@ Wird das Arbeitsverhältnis unter Inanspruchnahme einer Gleitpension fortgesetzt
 (4) Die Abs. 1 bis 3 gelten auch für Leistungszusagen und Leistungen im Sinne des § 1 Abs. 3 Z 2.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40062800","since":"2005-09-23","amended_by":"BGBl. I Nr. 8/2005"} -->
+<!-- {"label":"§ 17","id":"NOR40204771","since":"2018-05-21","amended_by":"BGBl. I Nr. 54/2018"} -->
 
 **Auskunftspflicht**
-§ 17. (1) Der Arbeitgeber hat dem Arbeitnehmer auf Verlangen jährlich Auskunft über das Ausmaß der Anwartschaft zum Bilanzstichtag zu erteilen sowie darüber, in welcher Höhe er Leistungen bei Eintritt des Leistungsfalles beanspruchen kann.
+§ 17. (1) Der Arbeitgeber hat dem Anwartschaftsberechtigten, ehemaligen Arbeitnehmer oder Hinterbliebenen mit einem Leistungsanspruch auf Verlangen jährlich Auskunft über das Ausmaß der Anwartschaft zum Bilanzstichtag zu erteilen sowie darüber, in welcher Höhe er Leistungen bei Eintritt des Leistungsfalles beanspruchen kann.
 (2) Die Verpflichtung zur Auskunftserteilung im Sinne des Abs. 1 trifft bei zugesagten Pensionskassenleistungen die Pensionskasse, bei Lebensversicherungen oder betrieblichen Kollektivversicherungen das Versicherungsunternehmen.
 
 ## § 18
