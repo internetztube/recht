@@ -155,17 +155,17 @@ Bei gleichrangigen Ansprüchen ist der Träger zuständig, gegenüber dem der h�
 (3) Ergibt sich nachträglich, dass eine Leistung bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zu Unrecht abgelehnt oder entzogen wurde, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40028680","since":"2002-01-01","amended_by":"BGBl. I Nr. 40/2002"} -->
+<!-- {"label":"§ 17","id":"NOR40202403","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Ermittlung und Verarbeitung von Daten**
-§ 17. Die Entscheidungsträger und Gerichte sind ermächtigt, die auf Grund der im § 11 genannten Normen verarbeiteten Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Generalien, Versicherungsnummer und Zugehörigkeit zum anspruchsberechtigten Personenkreis (§§ 1 und 2) zur Feststellung der Gebührlichkeit der Leistung insoweit zu ermitteln und zu verarbeiten, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist.
+**Verarbeitung von personenbezogenen Daten**
+§ 17. Die Entscheidungsträger und Gerichte sind ermächtigt, die auf Grund der im § 11 genannten Normen verarbeiteten personenbezogenen Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Generalien, Versicherungsnummer und Zugehörigkeit zum anspruchsberechtigten Personenkreis (§§ 1 und 2) zur Feststellung der Gebührlichkeit der Leistung insoweit zu verarbeiten, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40028681","since":"2002-01-01","amended_by":"BGBl. I Nr. 40/2002"} -->
+<!-- {"label":"§ 18","id":"NOR40202404","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Mitwirkung**
-§ 18. (1) Die Entscheidungsträger und die übrigen Träger der Sozialversicherung, die Bezirksverwaltungsbehörden und Ämter der Landesregierungen sowie öffentliche Stellen, die über für die Vollziehung dieses Bundesgesetzes relevante Daten verfügen, sind verpflichtet, auf Verlangen einander sowie den Gerichten die zur Feststellung der Gebührlichkeit der Leistung erforderlichen Daten im Sinne des Datenschutzgesetzes betreffend Generalien der Anspruchsberechtigten oder Anspruchswerber, Versicherungsnummer, Zugehörigkeit zum anspruchsberechtigten Personenkreis (§§ 1 und 2) zu übermitteln.
-(2) Die Gemeinden sind verpflichtet, auf begründetes Ersuchen der Entscheidungsträger oder der Gerichte im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken, wenn dies im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist. Die Mitwirkungspflicht umfasst auch die Übermittlung von Daten im Sinne des Abs. 1.
+§ 18. (1) Die Entscheidungsträger und die übrigen Träger der Sozialversicherung, die Bezirksverwaltungsbehörden und Ämter der Landesregierungen sowie öffentliche Stellen, die über für die Vollziehung dieses Bundesgesetzes relevante personenbezogene Daten verfügen, sind verpflichtet, auf Verlangen einander sowie den Gerichten die zur Feststellung der Gebührlichkeit der Leistung erforderlichen personenbezogenen Daten betreffend Generalien der Anspruchsberechtigten oder Anspruchswerber, Versicherungsnummer, Zugehörigkeit zum anspruchsberechtigten Personenkreis (§§ 1 und 2) zu übermitteln.
+(2) Die Gemeinden sind verpflichtet, auf begründetes Ersuchen der Entscheidungsträger oder der Gerichte im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken, wenn dies im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist. Die Mitwirkungspflicht umfasst auch die Übermittlung von personenbezogenen Daten im Sinne des Abs. 1.
 (3) Sind in Angelegenheiten nach diesem Bundesgesetz die im § 11 Abs. 1 Z 2, 4, 6, 7 und 8 genannten Entscheidungsträger zuständig, so obliegen die Mitwirkung an der Berechnung und Zahlbarstellung der Leistung sowie die Mitwirkung an der Durchführung von Verfahren nach diesem Bundesgesetz der Bundesrechenzentrum GmbH.
 
 ## § 19

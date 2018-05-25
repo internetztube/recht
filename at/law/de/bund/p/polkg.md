@@ -40,7 +40,7 @@ language_status: "official"
 (4) Soweit in diesem Bundesgesetz von Rechten und Pflichten von Menschen die Rede ist, sind darunter auch Rechte und Pflichten juristischer Personen zu verstehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12066121","since":"1997-10-01"} -->
+<!-- {"label":"§ 3","id":"NOR40203031","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **2. Hauptstück**
 **Amtshilfe**
@@ -52,7 +52,7 @@ language_status: "official"
 - 2. wenn dies der Erfüllung von Aufgaben nach § 1 Abs. 1 einer ausländischen Sicherheitsbehörde dient und Gegenseitigkeit besteht oder
 - 3. wenn dies der Erfüllung von Aufgaben nach § 1 Abs. 1 einer Sicherheitsorganisation dient.
 (2) Auch ohne Ersuchen obliegt den Sicherheitsbehörden, Amtshilfe zu leisten,
-- 1. durch Verwenden von Daten, für deren Übermittlung auch der Datenart nach eine völkerrechtliche Verpflichtung besteht, oder
+- 1. durch Verarbeiten (§ 36 Abs. 2 Z 2 des Datenschutzgesetzes – DSG, BGBl. I Nr. 165/1999) von Daten, für deren Übermittlung auch der Datenart nach eine völkerrechtliche Verpflichtung besteht, oder
 - 2. wenn diese für eine ausländische Sicherheitsbehörde zur Erfüllung ihrer Aufgaben nach § 1 Abs. 1 erforderlich ist und Gegenseitigkeit besteht, oder
 - 3. wenn diese für die Erfüllung der kriminalpolizeilichen Aufgaben von Interpol erforderlich ist.
 
@@ -64,15 +64,15 @@ language_status: "official"
 (2) Jede nachgeordnete Sicherheitsbehörde ist bei Gefahr im Verzug zuständig, ausländischen Sicherheitsbehörden Amtshilfe zu leisten; hievon ist der Bundesminister für Inneres unverzüglich zu unterrichten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40194684","since":"2017-07-18","amended_by":"BGBl. I Nr. 91/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40203032","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Aufgabenerfüllung**
 § 5. (1) Die Sicherheitsbehörden sind ermächtigt, Amtshilfe zu leisten
 - 1. durch jegliche Maßnahme, die nicht in Rechte eines Menschen eingreift, oder
-- 2. durch das Verwenden von personenbezogenen Daten nach Maßgabe der folgenden Absätze und des dritten Abschnitts.
+- 2. durch das Verarbeiten von personenbezogenen Daten nach Maßgabe der folgenden Absätze und des dritten Abschnitts.
 (2) Wenn bindendes Völkerrecht nicht anderes vorsieht, darf zum Zwecke der Leistung von Amtshilfe in Rechte von Menschen (Abs. 1 Z 2) nur eingegriffen werden, soweit dies auch bei einem in die Zuständigkeit einer österreichischen Sicherheitsbehörde fallenden vergleichbaren Sachverhalt zulässig wäre; solche Eingriffe haben den für eine solche innerstaatliche Aufgabenerfüllung geltenden Verfahrensnormen zu entsprechen.
 (3) Ein Ermitteln von Daten zum Zwecke des Leistens von Amtshilfe ist nur zulässig
-- 1. durch Verwenden von Daten, die die Behörde in Vollziehung eines Bundes- oder Landesgesetzes selbst oder durch automatisierte Abfragen der Fahndungsevidenzen, des Zentralen Melderegisters (§ 16 Meldegesetz 1991 – MeldeG, BGBl. Nr. 9/1992) und des Zentralen Fremdenregisters (§ 26 BFA-Verfahrensgesetz – BFA-VG, BGBl. I Nr. 87/2012) ermittelt hat,
+- 1. durch Verarbeiten von Daten, die die Behörde in Vollziehung eines Bundes- oder Landesgesetzes selbst oder durch automatisierte Abfragen der Fahndungsevidenzen, des Zentralen Melderegisters (§ 16 Meldegesetz 1991 – MeldeG, BGBl. Nr. 9/1992) und des Zentralen Fremdenregisters (§ 26 BFA-Verfahrensgesetz – BFA-VG, BGBl. I Nr. 87/2012) ermittelt hat,
 - 2. durch Einholen von Auskünften anderer Sicherheitsbehörden,
 - 3. durch Einholen von Auskünften von Dienststellen der Gebietskörperschaften, der anderen Körperschaften des öffentlichen Rechts, der von diesen betriebenen Anstalten und von Betreibern öffentlicher Telekommunikationsdienste nach Maßgabe des § 53 Abs. 3a, 3b und 3c des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, sowie § 90 Abs. 7 des Telekommunikationsgesetzes 2003 (TKG), BGBl. Nr. 70/2003,
 - 4. durch Befragen von Menschen, die in Kenntnis des amtlichen Charakters der Befragung freiwillig Auskunft erteilen (offene Befragung),
@@ -89,73 +89,57 @@ language_status: "official"
 § 6. Die Sicherheitsbehörden sind ermächtigt, zur Wahrnehmung der Aufgaben nach § 1 Abs. 1 Amtshilfe in Anspruch zu nehmen. Sie dürfen hiebei nur um Maßnahmen ersuchen, zu denen sie zur Erfüllung der Aufgabe, die dem Ersuchen zugrunde liegt, auch selbst ermächtigt wären. Ausländische Sicherheitsbehörden, denen ausschließlich Gefahrenerforschung obliegt, dürfen für Zwecke der kriminalpolizeilichen Amtshilfe nicht in Anspruch genommen werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40093362","since":"2008-01-01","amended_by":"BGBl. I Nr. 114/2007"} -->
+<!-- {"label":"§ 7","id":"NOR40203033","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Verfahren**
-§ 7. (1) Nachgeordnete Sicherheitsbehörden nehmen Amtshilfe im Wege des Bundesministers für Inneres in Anspruch. Dieser ist ermächtigt, die ihm hiefür übermittelten Daten zu verwenden oder von der weiteren Übermittlung auszunehmen, soweit dies erforderlich ist, um die Amtshilfe bindendem Völkerrecht entsprechend in Anspruch nehmen zu können.
+§ 7. (1) Nachgeordnete Sicherheitsbehörden nehmen Amtshilfe im Wege des Bundesministers für Inneres in Anspruch. Dieser ist ermächtigt, die ihm hiefür übermittelten Daten zu verarbeiten oder von der weiteren Übermittlung auszunehmen, soweit dies erforderlich ist, um die Amtshilfe bindendem Völkerrecht entsprechend in Anspruch nehmen zu können.
 (2) Eine nachgeordnete Sicherheitsbehörde, deren Sprengel an jenen einer regionalen ausländischen Sicherheitsbehörde grenzt, darf von dieser Amtshilfe unmittelbar in Anspruch nehmen, es sei denn, die Inanspruchnahme der Amtshilfe hätte nach bindendem Völkerrecht oder zufolge einer Weisung des Bundesministers für Inneres im Wege einer zentralen Stelle zu geschehen.
 (3) Jede nachgeordnete Sicherheitsbehörde ist ermächtigt, bei Gefahr im Verzug Amtshilfe in Anspruch zu nehmen; hievon ist jedoch der Bundesminister für Inneres unverzüglich zu unterrichten.
 (4) Der Bundesminister kann in diesen Fällen die ausländische Sicherheitsbehörde oder die Sicherheitsorganisation ersuchen, die Amtshilfe direkt einer nachgeordneten Sicherheitsbehörde zu leisten und diese ermächtigen, die Amtshilfe auf diesem Wege anzunehmen.
-(5) Die Sicherheitsbehörden sind ermächtigt, Amtshilfe durch das Verwenden von Daten, die von ausländischen Sicherheitsbehörden und Sicherheitsorganisationen in gemeinsam geführten Informationssammlungen verarbeitet werden, unmittelbar in Anspruch zu nehmen. Besondere Bestimmungen in völkerrechtlichen Verträgen bleiben davon unberührt.
+(5) Die Sicherheitsbehörden sind ermächtigt, Amtshilfe durch das Verarbeiten von Daten, die von ausländischen Sicherheitsbehörden und Sicherheitsorganisationen in gemeinsam geführten Informationssammlungen verarbeitet werden, unmittelbar in Anspruch zu nehmen. Besondere Bestimmungen in völkerrechtlichen Verträgen bleiben davon unberührt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40154748","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40203034","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **3. Abschnitt**
 **Gemeinsame Bestimmungen**
 **Zulässigkeit der Übermittlung personenbezogener Daten**
-§ 8. (1) Soweit dies zur Gewährleistung der Beachtung von Grundsätzen des Datenschutzes erforderlich ist, kann die Übermittlung personenbezogener Daten zum Zwecke der Amtshilfe unter Auflagen geschehen.
-(2) Wenn Grund zur Annahme besteht, daß
-- 1. hiedurch die öffentliche Ordnung oder andere wesentliche Interessen der Republik Österreich verletzt werden oder
-- 2. überwiegende schutzwürdige Interessen des Betroffenen oder Dritter verletzt werden, insbesondere jene Rechte, die im internationalen Pakt über bürgerliche und politische Rechte (BGBl. Nr. 591/1978) gewährt werden oder
-- 3. die ersuchende Sicherheitsbehörde oder -organisation nicht für den gebotenen Schutz des Privatlebens (Art. 8 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, und § 1 des Datenschutzgesetzes 2000 – DSG 2000, BGBl. I Nr. 165/1999) des Betroffenen Sorge tragen oder ausdrückliche datenschutzrechtliche Auflagen der ersuchten Behörde mißachten werde,
-hat eine Übermittlung personenbezogener Daten im Rahmen der Amtshilfe zu unterbleiben. Für im Anwendungsbereich des EU-Polizeikooperationsgesetzes (EU-PolKG) befindliche Staaten (Art. 24 Abs. 1 und 38 EUV) sowie bei internationalen Fahndungen über richterlichen Auftrag kommen für eine solche Annahme nur bestimmte Tatsachen des Einzelfalls in Betracht.
-(3) Die Übermittlung personenbezogener Daten an Sicherheitsorganisationen oder ausländische Sicherheitsbehörden ist nur zulässig, wenn ihnen auferlegt ist,
-- 1. die übermittelten Daten ohne Zustimmung der übermittelnden Behörde zu keinen anderen als den der Übermittlung zugrundeliegenden Zwecken zu verwenden,
-- 2. die übermittelten Daten zu löschen, sobald
-  - a) sich die Unrichtigkeit der Daten ergibt,
-  - b) die übermittelnde Sicherheitsbehörde mitteilt, daß die übermittelten Daten rechtswidrig ermittelt oder übermittelt worden sind, oder
-  - c) die Daten nicht mehr zur Erfüllung der für die Übermittlung maßgeblichen behördlichen Aufgabe benötigt werden, es sei denn, daß eine ausdrückliche Ermächtigung besteht, die übermittelten Daten zu anderen Zwecken zu verwenden, und
-- 3. im Falle eines Ersuchens einer Sicherheitsbehörde Auskunft über jegliche Verwendung zu geben; eine nachgeordnete Sicherheitsbehörde hat ein solches Ersuchen im Wege des Bundesministers für Inneres zu übermitteln.
-(4) Soweit die Zulässigkeit der Übermittlung von Daten von der Zustimmung oder Genehmigung eines ordentlichen Gerichtes oder einer Staatsanwaltschaft abhängig ist, hat die Amtshilfe leistende Sicherheitsbehörde vor der Übermittlung der Daten die Zustimmung oder Genehmigung einzuholen.
+§ 8. (1) Die Übermittlung personenbezogener Daten für Zwecke der Sicherheits- oder Kriminalpolizei (§ 1 Abs. 1 Z 1 und 2) ist zulässig
+- 1. an Sicherheitsbehörden anderer Mitgliedstaaten der Europäischen Union sowie an Europol unter denselben Voraussetzungen wie für Übermittlungen personenbezogener Daten an inländische Behörden gemäß den sicherheitspolizeilichen und strafprozessualen Vorschriften;
+- 2. an Sicherheitsbehörden von Drittstaaten oder Sicherheitsorganisationen gemäß § 2 Abs. 2 Z 2 und 3 unter den Voraussetzungen der §§ 58 und 59 DSG.
+(2) Die Übermittlung personenbezogener Daten für Zwecke des Passwesens, der Fremdenpolizei und der Grenzkontrolle (§ 1 Abs. 1 Z 3) ist zulässig
+- 1. an Sicherheitsbehörden anderer Mitgliedstaaten der Europäischen Union sowie an Europol, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist;
+- 2. an Sicherheitsbehörden von Drittstaaten oder Sicherheitsorganisationen gemäß § 2 Abs. 2 Z 2 und 3 nach den Bestimmungen des Kapitels V der Verordnung (EU) Nr. 679/2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. L 119 vom 04.05.2016 S. 1.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40194686","since":"2017-07-18","amended_by":"BGBl. I Nr. 91/2017"} -->
+<!-- {"label":"§ 8a","id":"NOR40203035","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Teilnahme an internationalen Informationsverbundsystemen**
-§ 8a. (1) Der Bundesminister für Inneres darf im Rahmen der internationalen polizeilichen Kooperation nach Maßgabe der Bestimmungen dieses Hauptstückes für die in Abs. 2 Z 1 und 2 genannten Zwecke der Sicherheits- und Kriminalpolizei an Informationsverbundsystemen mit Sicherheitsorganisationen und ausländischen Sicherheitsbehörden teilnehmen. Als Dienstleister der Informationsverbundsysteme dürfen Sicherheitsorganisationen und ausländische Sicherheitsbehörden herangezogen werden; § 12 Abs. 5 zweiter Satz DSG 2000 und § 50 DSG 2000 sind nicht anzuwenden.
-(2) Der Bundesminister für Inneres darf als Auftraggeber in einem Informationsverbundsystem gemäß Abs. 1 personenbezogene Daten verarbeiten, die zum Zweck der Sicherheits- oder Kriminalpolizei ermittelt wurden, zulässigerweise in inländischen sicherheitspolizeilichen Datenanwendungen verarbeitet werdendürfen und die
-- 1. für die internationale Fahndung sowie die Aufklärung einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung oder einer mit mindestens einjähriger Freiheitsstrafe bedrohten vorsätzlichen gerichtlich strafbaren Handlung im Rahmen von Interpol oder
-- 2. zur Identifizierung von Personen, bei denen der begründete Verdacht besteht, dass von ihnen eine mit schwerer Gefahr für die öffentliche Sicherheit verbundene Kriminalität ausgehen könnte, oder zu deren Zuordnung zu einem Objekt oder Ereignis, das mit einer solchen Gefahr in Verbindung steht,
-erforderlich sind. Die Verarbeitung sensibler Daten (§ 4 Z 2 DSG 2000) ist nur zulässig, wenn dies zur Erfüllung des Zwecks unbedingt erforderlich ist. § 26 DSG 2000 gilt hinsichtlich der vom Bundesminister für Inneres als Auftraggeber verarbeiteten Daten.
-(3) Die Daten (Abs. 2) sind vor der Verarbeitung im Informationsverbundsystem auf ihre Erheblichkeit und Richtigkeit zu prüfen sowie während der Verwendung zu aktualisieren. Erweisen sich Daten als unrichtig, dann sind diese richtigzustellen oder zu löschen.
-(4) Der Rechtsschutzbeauftragte (§ 91a SPG) ist von der beabsichtigten Teilnahme an einem internationalen Informationsverbundsystem für Zwecke der Sicherheitspolizei (Abs. 2 Z 2) nach Maßgabe des § 91c Abs. 2 SPG zu verständigen. Zur Kontrolle der im Informationsverbundsystem vom Bundesminister für Inneres als Auftraggeber gemäß Abs. 2 Z 2 verarbeiteten Daten kann der Rechtsschutzbeauftragte jederzeit Einblick in den nationalen Datenbestand, einschließlich der Protokolldaten nehmen. Im Übrigen gilt § 91d SPG sinngemäß.
+**Teilnahme an internationalen Datenverarbeitungen**
+§ 8a. (1) Der Bundesminister für Inneres darf im Rahmen der internationalen polizeilichen Kooperation für Zwecke der Sicherheits- und Kriminalpolizei an gemeinsamen Datenverarbeitungen mit ausländischen Sicherheitsbehörden und Sicherheitsorganisationen teilnehmen. Eine gemeinsame Datenverarbeitung mit Sicherheitsbehörden von Drittstaaten oder Sicherheitsorganisationen gemäß § 2 Abs. 2 Z 2 und 3 ist bei Vorliegen der Voraussetzungen nach § 8 Abs. 1 Z 2 zulässig. Als Auftragsverarbeiter der Datenverarbeitungen dürfen Sicherheitsorganisationen und ausländische Sicherheitsbehörden herangezogen werden.
+(2) Der Bundesminister für Inneres darf als Verantwortlicher in einer Datenverarbeitung gemäß Abs. 1 personenbezogene Daten verarbeiten, die zum Zweck der Sicherheits- oder Kriminalpolizei ermittelt wurden, zulässigerweise in inländischen sicherheitspolizeilichen Datenanwendungen verarbeitet werden dürfen und die erforderlich sind
+- 1. für die internationale Fahndung sowie die Aufklärung einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung oder einer mit mindestens einjähriger Freiheitsstrafe bedrohten vorsätzlichen gerichtlich strafbaren Handlung im Rahmen von Interpol;
+- 2. zur Identifizierung von Personen, bei denen der begründete Verdacht besteht, dass von ihnen eine mit schwerer Gefahr für die öffentliche Sicherheit verbundene Kriminalität ausgehen könnte, oder zu deren Zuordnung zu einem Objekt oder Ereignis, das mit einer solchen Gefahr in Verbindung steht; die §§ 46, 47 zweiter und dritter Satz, 48, 59 Abs. 4 und 5 DSG sind nicht anzuwenden.
+Die Verarbeitung besonderer Kategorien personenbezogener Daten (§ 39 DSG) ist nur zulässig, wenn dies zur Erfüllung des Zwecks unbedingt erforderlich ist. Die §§ 42 ff DSG gelten hinsichtlich der vom Bundesminister für Inneres verarbeiteten Daten.
+(3) Die Daten (Abs. 2) sind vor der Verarbeitung in einer Datenverarbeitung gemäß Abs. 1 auf ihre Erheblichkeit und Richtigkeit zu prüfen sowie während der Verarbeitung zu aktualisieren. Erweisen sich Daten als unrichtig, dann sind diese richtigzustellen oder zu löschen.
+(4) Der Rechtsschutzbeauftragte (§ 91a SPG) ist von der beabsichtigten Teilnahme an einer Datenverarbeitung gemäß Abs. 1 für Zwecke der Sicherheitspolizei (Abs. 2 Z 2) nach Maßgabe des § 91c Abs. 2 SPG zu verständigen. Zur Kontrolle der in einer Datenverarbeitung vom Bundesminister für Inneres gemäß Abs. 2 Z 2 verarbeiteten Daten kann der Rechtsschutzbeauftragte jederzeit Einblick in den nationalen Datenbestand, einschließlich der Protokolldaten nehmen. Im Übrigen gilt § 91d SPG sinngemäß.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12066127","since":"1997-10-01"} -->
+<!-- {"label":"§ 9","id":"NOR40203036","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Verwendungsbeschränkung und Löschung übermittelter Daten**
-§ 9. (1) Personenbezogene Daten, die von Sicherheitsorganisationen oder ausländischen Sicherheitsbehörden übermittelt worden sind, dürfen nur mit vorheriger Zustimmung der übermittelnden Stelle zu anderen als den der Übermittlung zugrundeliegenden Zwecken verwendet werden.
-(2) Von Sicherheitsorganisationen oder ausländischen Sicherheitsbehörden übermittelte Daten sind zu löschen, wenn sich ergibt, daß die übermittelnde Stelle zur Löschung der Daten deshalb verpflichtet ist, weil die Ermittlung oder Verarbeitung dieser Daten in Widerspruch zu Gesetzen oder völkerrechtlichen Übereinkommen erfolgt ist; jedoch werden Daten, die auf Grund eines völkerrechtlichen Übereinkommens in einer gemeinsam geführten Informationssammlung verarbeitet werden oder zur Erfüllung der Aufgaben einer Sicherheitsorganisation erforderlich sind, nach Maßgabe hiefür vereinbarter völkerrechtlicher Regelungen gelöscht. Die Unauffindbarkeit von Daten – insbesondere zufolge der Beseitigung der Auswählbarkeit der Daten aus einer Gesamtmenge – ist deren Löschung gleichzuhalten.
-
-## § 10
-<!-- {"label":"§ 10","id":"NOR12066128","since":"1997-10-01"} -->
-
-**Verständigung**
-§ 10. (1) Die Sicherheitsbehörde hat, wenn sie feststellt, daß personenbezogene Daten, die von einer Sicherheitsorganisation oder von einer ausländischen Sicherheitsbehörde übermittelt worden sind, unrichtig oder unrechtmäßig verarbeitet und deshalb richtigzustellen oder zu löschen sind, diese Organisation oder Behörde darauf hinzuweisen.
-(2) Die Sicherheitsbehörde hat, wenn sie feststellt, daß personenbezogene Daten, die an eine Sicherheitsorganisation oder an eine ausländische Sicherheitsbehörde übermittelt worden sind, unrichtig oder unrechtmäßig verarbeitet und deshalb richtigzustellen oder zu löschen sind, diese Organisation oder Behörde darauf hinzuweisen.
+**Verarbeitungsbeschränkung**
+§ 9. Personenbezogene Daten, die von Sicherheitsorganisationen oder ausländischen Sicherheitsbehörden übermittelt worden sind, dürfen nur mit vorheriger Zustimmung der übermittelnden Stelle zu anderen als den der Übermittlung zugrundeliegenden Zwecken verarbeitet werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12066129","since":"1997-10-01"} -->
+<!-- {"label":"§ 11","id":"NOR40203037","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Protokollierung**
-§ 11. Anfragen in Bezug auf Daten, die in einer automationsunterstützt geführten Evidenz verarbeitet werden, und die Übermittlung personenbezogener Daten sind aktenkundig zu machen oder zu protokollieren. Protokollaufzeichnungen sind, sofern völkerrechtlich nicht anderes vereinbart ist, mindestens drei Jahre aufzubewahren. Protokolldaten dürfen ausschließlich zum Zwecke der Kontrolle der Verwendung von personenbezogenen Daten verwendet werden.
+§ 11. § 50 DSG gilt mit der Maßgabe, dass die Zuordnung zu einem bestimmten Organwalter bei ausschließlich programmgesteuerten Abfragen nicht erforderlich ist. Protokollaufzeichnungen sind, sofern völkerrechtlich nicht anderes vereinbart ist, mindestens drei Jahre aufzubewahren.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12066130","since":"1997-10-01"} -->
+<!-- {"label":"§ 12","id":"NOR40203038","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Verfahren zur Auskunftserteilung**
-§ 12. Begehrt jemand Auskunft über personenbezogene Daten, die zu Zwecken der Sicherheits- oder Kriminalpolizei von einer Sicherheitsorganisation oder einer ausländischen Sicherheitsbehörde übermittelt worden sind, so hat die Sicherheitsbehörde vor der Entscheidung über die Erteilung einer Auskunft nach den hiefür maßgeblichen Bestimmungen der Sicherheitsorganisation oder der ausländischen Sicherheitsbehörde Gelegenheit zur Stellungnahme zu geben. Eine nachgeordnete Sicherheitsbehörde hat diese im Wege der Zentralstelle einzuholen. Die Auskunft ist binnen drei Monaten zu erteilen.
+§ 12. Begehrt jemand Auskunft über personenbezogene Daten, die zu Zwecken der Sicherheits- oder Kriminalpolizei von einer Sicherheitsorganisation oder einer ausländischen Sicherheitsbehörde übermittelt worden sind, so hat die Sicherheitsbehörde vor der Entscheidung über die Erteilung einer Auskunft nach den hiefür maßgeblichen Bestimmungen gemäß § 44 DSG der Sicherheitsorganisation oder der ausländischen Sicherheitsbehörde Gelegenheit zur Stellungnahme über das Vorliegen einer Voraussetzung gemäß § 43 Abs. 4 DSG zu geben. Eine nachgeordnete Sicherheitsbehörde hat diese im Wege der Zentralstelle einzuholen. Die Auskunft ist binnen drei Monaten ab Einlangen zu erteilen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12066131","since":"1997-10-01"} -->
@@ -200,12 +184,12 @@ erforderlich sind. Die Verarbeitung sensibler Daten (§ 4 Z 2 DSG 2000) ist nur 
 (4) Der Beschwerdeführer kann sich in einer Beschwerde nach den Abs. 1 oder 2 nicht auf ausländisches Recht berufen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12066136","since":"1997-10-01"} -->
+<!-- {"label":"§ 18","id":"NOR40203039","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **4. Hauptstück**
 **Ermächtigung zum Abschluß zwischenstaatlicher Vereinbarungen**
 § 18. Sofern die Bundesregierung zum Abschluß von Übereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie völkerrechtliche Vereinbarungen schließen:
-- 1. über das Übermitteln oder Überlassen von Daten für Zwecke der Amtshilfe; hiebei ist vorzusehen, daß die Verwendung übermittelter Daten unter den Voraussetzungen des § 9 Abs. 1 erfolgt;
+- 1. über das Übermitteln oder Überlassen von Daten für Zwecke der Amtshilfe; hiebei ist vorzusehen, daß die Verarbeitung übermittelter Daten unter den Voraussetzungen des § 9 Abs. 1 erfolgt;
 - 2. über das Einschreiten der Sicherheitsbehörden durch Organe des öffentlichen Sicherheitsdienstes oder durch Zollorgane im Ausland oder ausländischer Sicherheitsbehörden im Bundesgebiet nach Maßgabe der §§ 14 bis 16; hiebei dürfen Organe des öffentlichen Sicherheitsdienstes oder Zollorgane zu Rechtseingriffen nur durch offenes oder verdecktes Ermitteln oder durch Ausübung unmittelbarer behördlicher Befehls- und Zwangsgewalt zum Zwecke einer Anhaltung ermächtigt werden; Vereinbarungen über Rechtseingriffe von Organen ausländischer Sicherheitsbehörden dürfen nur nach Maßgabe jener Regelungen geschlossen werden, die Organe des öffentlichen Sicherheitsdienstes zu solchen Rechtseingriffen im Bundesgebiet ermächtigen; überdies ist in solchen Vereinbarungen vorzusehen, daß und in welcher Weise die ausländischen Behörden Bescheiden und Urteilen nach § 17 Rechnung tragen;
 - 3. zur Durchführung gemeinsamer Schulungen zu den Aufgabenbereichen nach § 1 Abs. 1.
 
