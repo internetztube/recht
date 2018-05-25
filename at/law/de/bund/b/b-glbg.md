@@ -227,7 +227,7 @@ im Wirkungsbereich der jeweiligen Dienstbehörde 50% beträgt. § 11 Abs. 2 zwei
 § 11d. Frauen sind zur Teilnahme an Aus- und Weiterbildungsmaßnahmen, die zur Übernahme höherwertiger Verwendungen (Funktionen) qualifizieren, entsprechend den Vorgaben des Frauenförderungsplanes vorrangig zuzulassen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40205719","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40205688","since":"2018-05-25","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **3. Abschnitt**
 **Berichtswesen**
@@ -572,7 +572,7 @@ behauptet,
 (7) Für die Sacherfordernisse der Kommission und für die Besorgung ihrer Kanzleigeschäfte hat das Bundeskanzleramt aufzukommen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40134211","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 25","id":"NOR40202267","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Verfahren vor der Gleichbehandlungskommission**
 § 25. (1) Auf das Verfahren vor den Senaten der Kommission sind die §§ 6 Abs. 1, 7, 13, 14 bis 16 sowie 18 bis 22, 32, 33, 45 und 46 AVG, BGBl. Nr. 51/1991, anzuwenden. Für die Beiziehung von Dolmetschern und Übersetzern gelten die Bestimmungen der §§ 39a, 52 Abs. 3 und 4 sowie 53 AVG, wobei die Kosten von Amts wegen zu tragen sind.
@@ -582,7 +582,7 @@ behauptet,
 (3) Jede Vertreterin und jeder Vertreter des Dienstgebers ist verpflichtet, dem befassten Senat der Kommission die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
 (4) Soweit keine Verpflichtung zur Amtsverschwiegenheit entgegensteht, sind den Senaten der Kommission die Kopien der für die Entscheidung des konkreten Falles notwendigen Bewerbungsunterlagen, Akten oder Aktenbestandteile binnen drei Wochen zu übermitteln, deren Kenntnis für die Entscheidung des konkreten Falles erforderlich ist.
 (5) Von der Übermittlung ausgenommen sind Aktenbestandteile, soweit deren Kenntnis durch die Kommission eine Schädigung berechtigter Interessen einer Dienstnehmerin oder eines Dienstnehmers oder eine Gefährdung der Aufgaben der Behörde herbeiführen oder den Zweck des Verfahrens beeinträchtigen würde.
-(6) Die Einsichtnahme in einen Personalakt ist nur mit Zustimmung der oder des betroffenen Bediensteten zulässig. Über personenbezogene Daten hat jedes Mitglied eines Senates der Kommission gegenüber jedermann Stillschweigen zu bewahren.
+(6) Die Einsichtnahme in einen Personalakt ist nur mit Zustimmung der oder des betroffenen Bediensteten zulässig. Über personenbezogene Daten oder besondere Kategorien personenbezogener Daten hat jedes Mitglied eines Senates der Kommission gegenüber jedermann Stillschweigen zu bewahren.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40052858","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
