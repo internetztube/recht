@@ -51,7 +51,7 @@ language_status: "official"
 (4) Als Angehörige, Hinterbliebene, frühere Ehegattinnen und frühere Ehegatten und überlebende Ehegattinnen und überlebende Ehegatten sowie frühere eingetragene Partnerinnen oder frühere eingetragene Partner und überlebende eingetragene Partnerinnen oder überlebende eingetragene Partner gelten Angehörige, Hinterbliebene, frühere Ehegattinnen und frühere Ehegatten und überlebende Ehegattinnen und überlebende Ehegatten sowie frühere eingetragene Partnerinnen oder frühere eingetragene Partner und überlebende eingetragene Partnerinnen oder überlebende eingetragene Partner im Sinne des Pensionsgesetzes 1965, BGBl. Nr. 340.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40205721","since":"2018-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 1a","id":"NOR40205720","since":"2018-05-25","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Übermittlung personenbezogener Daten über Einkünfte**
 § 1a. (1) Die Behörden des Bundes und der Länder, die Träger der Kranken-, Unfall- und Pensionsversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, den dieses Bundesgesetz vollziehenden Einrichtungen auf Verlangen diejenigen personenbezogenen Daten über Einkünfte zu übermitteln, von deren Höhe die Höhe wiederkehrender Leistungen nach diesem Bundesgesetz abhängig ist.
@@ -597,18 +597,20 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 - 4. Die den Beitragsleistungen der Bundestheaterbediensteten entsprechenden Teilbeiträge sind ab 1. Jänner 2005 im Pensionskonto erhöht um einen Dienstgeberbeitrag im Ausmaß des für den jeweiligen Zeitraum in der gesetzlichen Pensionsversicherung geltenden Prozentsatzes der Beitragsgrundlage auszuweisen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40058776","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 21","id":"NOR40202330","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Verweisungen auf andere Bundesgesetze**
-§ 21. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+**Führung des Pensionskontos; Erhebung der personenbezogenen Daten und besonderen Kategorien personenbezogener Daten für die Zeit bis zum 31. Dezember 2004**
+§ 21. (1) Die für die Zeit bis zum 31. Dezember 2004 für die Führung des Pensionskontos maßgebenden personenbezogenen Daten und besonderen Kategorien personenbezogener Daten sind von der Bundestheater-Holding GmbH zu erheben und dem Bundestheaterbediensteten schriftlich mitzuteilen.
+(2) Der vor der Aufnahme zur Bundestheater-Holding GmbH jeweils zuletzt zuständige Pensionsversicherungsträger stellt der Bundestheater-Holding GmbH auf Anfrage die für die Führung des Pensionskontos maßgebenden personenbezogenen Daten und besonderen Kategorien personenbezogener Daten für die Zeit vor der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis zur Verfügung.
+(3) Die Erhebung nach Abs. 1 hat so zeitgerecht zu erfolgen, dass die Richtigkeit und Vollständigkeit der Kontomitteilung nach § 21a gewährleistet ist.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40085965","since":"2006-12-29","amended_by":"BGBl. I Nr. 170/2006"} -->
+<!-- {"label":"§ 21a","id":"NOR40202331","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Kontomitteilung**
-§ 21a. (1) Die Bundestheater-Holding GmbH informiert ab dem Jahr 2008 den Bundestheaterbediensteten auf dessen Verlangen über sein Pensionskonto (Kontomitteilung). Die Kontomitteilung enthält die bis zum 31. Dezember des jeweiligen Vorjahres relevanten Daten.
-(2) Die Kontomitteilung soll nach Möglichkeit automationsunterstützt erfolgen. Darüber hinaus ist nach Maßgabe der technischen Voraussetzungen dafür vorzusorgen, dass das Pensionskonto auch automationsunterstützt eingesehen werden kann.
-(3) Ergibt sich nachträglich, dass die in der Kontomitteilung enthaltenen Daten unrichtig waren, so sind diese unverzüglich richtig zu stellen und der Bundestheaterbedienstete darüber zu informieren.
+§ 21a. (1) Die Bundestheater-Holding GmbH informiert ab dem Jahr 2008 die Bundestheaterbedienstete oder den Bundestheaterbediensteten auf Verlangen über das Pensionskonto (Kontomitteilung). Die Kontomitteilung enthält die bis zum 31. Dezember des jeweiligen Vorjahres relevanten personenbezogenen Daten und besonderen Kategorien personenbezogener Daten.
+(2) Die Kontomitteilung soll nach Möglichkeit automationsunterstützt erfolgen. Darüber hinaus ist nach Maßgabe der technischen Voraussetzungen dafür vorzusorgen, dass das Pensionskonto auch mit Hilfe automatisierter Verfahren eingesehen werden kann.
+(3) Ergibt sich nachträglich, dass die in der Kontomitteilung enthaltenen personenbezogenen Daten und besonderen Kategorien personenbezogener Daten unrichtig waren, so sind diese unverzüglich richtig zu stellen und die oder der Bundestheaterbedienstete darüber zu informieren.
 
 ## § 21b
 <!-- {"label":"§ 21b","id":"NOR40172010","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
