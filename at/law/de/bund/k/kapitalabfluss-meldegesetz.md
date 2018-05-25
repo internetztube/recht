@@ -31,15 +31,15 @@ language_status: "official"
   - d) die Verlagerung von Wertpapieren in inländische Depots.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40174131","since":"2015-08-15"} -->
+<!-- {"label":"§ 2","id":"NOR40205309","since":"2018-05-25","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **1. Teil**
 **Kapitalabfluss-Meldepflicht**
 **Meldepflicht**
-§ 2. Kreditinstitute, Zahlungsinstitute und die Österreichische Bundesfinanzierungsagentur (ÖBFA) sind verpflichtet, hohe Kapitalabflüsse nach Maßgabe dieses Bundesgesetzes an den Bundesminister für Finanzen zu melden.
+§ 2. Kreditinstitute, Zahlungsinstitute und die Österreichische Bundesfinanzierungsagentur (ÖBFA) sind verpflichtet, hohe Kapitalabflüsse nach Maßgabe dieses Bundesgesetzes an den Bundesminister für Finanzen zur Überprüfung der Einhaltung der abgabenrechtlichen Vorschriften zu melden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40174132","since":"2015-08-15"} -->
+<!-- {"label":"§ 3","id":"NOR40205310","since":"2018-05-25","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Umfang der Meldepflicht**
 § 3. (1) Meldepflichtig sind Kapitalabflüsse von Beträgen von mindestens 50 000 Euro von Konten oder Depots natürlicher Personen. Ausgenommen von dieser Meldepflicht sind Kapitalabflüsse von Geschäftskonten von Unternehmern und von Anderkonten von Rechtsanwälten, Notaren oder Wirtschaftstreuhändern. Die Umwidmung eines bestehenden Kontos in ein Geschäftskonto sowie die Überweisung von einem Privatkonto auf ein Geschäftskonto stellen Kapitalabflüsse nach § 1 Z 3 dar.
@@ -47,7 +47,7 @@ language_status: "official"
 (3) Die Meldung hat zu enthalten:
 - 1. das verschlüsselte bereichsspezifische Personenkennzeichen für Steuern und Abgaben (vbPK SA); sofern das vbPK SA über das Stammzahlenregister nicht ermittelt werden konnte, sind Vorname, Zuname, Geburtsdatum, Adresse und Ansässigkeitsstaat aufzunehmen;
 - 2. die Konto- oder Depotnummer und den jeweiligen Betrag.
-(4) Zum Zweck der Datenübermittlung sind die Meldepflichtigen gemäß § 1 berechtigt, wie Auftraggeber des öffentlichen Bereichs gemäß § 10 Abs. 2 des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004, die Ausstattung ihrer Datenanwendungen mit vbPK SA von der Stammzahlenregisterbehörde zu verlangen. In diesem Zusammenhang anfallende Kosten inklusive jener der Stammzahlenregisterbehörde sind vom Meldepflichtigen gemäß § 1 zu tragen.
+(4) Zum Zweck der Datenübermittlung sind die Meldepflichtigen gemäß § 1 berechtigt, wie Verantwortliche des öffentlichen Bereichs gemäß § 10 Abs. 2 des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004, die Ausstattung ihrer Datenverarbeitung mit vbPK SA von der Stammzahlenregisterbehörde zu verlangen. In diesem Zusammenhang anfallende Kosten inklusive jener der Stammzahlenregisterbehörde sind vom Meldepflichtigen gemäß § 1 zu tragen.
 (5) Sofern ein Meldepflichtiger aus Anlass eines Kapitalabflusses von mindestens 50 000 Euro von Geschäftskonten von Unternehmern eine Meldung zur Bekämpfung der Geldwäsche an die Geldwäschemeldestelle des Bundeskriminalamtes (§ 4 Abs. 2 des Bundeskriminalamt-Gesetzes – BKA-G, BGBl. I Nr. 22/2002) erstattet, hat die Geldwäschemeldestelle diese Meldung an das Bundesministerium für Finanzen weiterzuleiten.
 
 ## § 4
@@ -58,15 +58,15 @@ language_status: "official"
 (2) (Verfassungsbestimmung) Die Meldepflicht ist erstmalig für den Zeitraum vom 1. März 2015 bis 31. Dezember 2015 wahrzunehmen, wobei die Meldung spätestens bis 31. Oktober 2016 zu erstatten ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40174134","since":"2015-08-15"} -->
+<!-- {"label":"§ 5","id":"NOR40205311","since":"2018-05-25","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **2. Teil**
 **Kapitalzufluss-Meldepflicht**
 **Meldepflicht**
-§ 5. Kreditinstitute, Zahlungsinstitute und die Österreichische Bundesfinanzierungsagentur (ÖBFA) sind verpflichtet, hohe Kapitalzuflüsse aus der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein nach Maßgabe dieses Bundesgesetzes an den Bundesminister für Finanzen zu melden, soweit sie in den in § 7 angeführten Zeiträumen erfolgten.
+§ 5. Kreditinstitute, Zahlungsinstitute und die Österreichische Bundesfinanzierungsagentur (ÖBFA) sind verpflichtet, hohe Kapitalzuflüsse aus der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein nach Maßgabe dieses Bundesgesetzes an den Bundesminister für Finanzen zur Überprüfung der Einhaltung der abgabenrechtlichen Vorschriften zu melden, soweit sie in den in § 7 angeführten Zeiträumen erfolgten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40174135","since":"2015-08-15"} -->
+<!-- {"label":"§ 6","id":"NOR40205312","since":"2018-05-25","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Umfang der Meldepflicht**
 § 6. (1) Meldepflichtig sind Kapitalzuflüsse von mindestens 50 000 Euro auf Konten oder Depots von
@@ -77,7 +77,7 @@ language_status: "official"
 - 1. das verschlüsselte bereichsspezifische Personenkennzeichen für Steuern und Abgaben (vbPK SA); sofern das vbPK SA über das Stammzahlenregister nicht ermittelt werden konnte, sind Vorname, Zuname, Geburtsdatum, Adresse und Ansässigkeitsstaat aufzunehmen;
 - 2. die Konto- oder Depotnummer und
 - 3. den jeweiligen Betrag.
-(4) Zum Zweck der Datenübermittlung sind die Meldepflichtigen gemäß § 5 berechtigt, wie Auftraggeber des öffentlichen Bereichs gemäß § 10 Abs. 2 des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004, die Ausstattung ihrer Datenanwendungen mit vbPK SA von der Stammzahlenregisterbehörde zu verlangen. In diesem Zusammenhang anfallende Kosten inklusive jener der Stammzahlenregisterbehörde sind vom Meldepflichtigen gemäß § 5 zu tragen.
+(4) Zum Zweck der Datenübermittlung sind die Meldepflichtigen gemäß § 5 berechtigt, wie Verantwortliche des öffentlichen Bereichs gemäß § 10 Abs. 2 des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004, die Ausstattung ihrer Datenverarbeitung mit vbPK SA von der Stammzahlenregisterbehörde zu verlangen. In diesem Zusammenhang anfallende Kosten inklusive jener der Stammzahlenregisterbehörde sind vom Meldepflichtigen gemäß § 5 zu tragen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40174136","since":"2015-08-15"} -->
