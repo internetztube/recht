@@ -63,6 +63,24 @@ nicht berührt.
 - 4. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11;
 in österreichisches Recht umgesetzt.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40203377","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+**Datenverarbeitung**
+§ 3a. (1) Angehörige der medizinischen Assistenzberufe sowie Trainingstherapeuten/-innen sind ermächtigt, die im Rahmen der Berufsausübung nach den Bestimmungen dieses Bundesgesetzes erforderlichen personenbezogenen Daten zum Zweck
+- 1. der Dokumentation (§ 13 Abs. 3),
+- 2. der Auskunftserteilung (§ 13 Abs. 5)
+unter Einhaltung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, (im Folgenden: DSGVO) und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, zu verarbeiten.
+(2) Organe von Gebietskörperschaften und Gerichte sind ermächtigt, soweit dies zur Erfüllung der in diesem Bundesgesetz übertragenen Verpflichtungen erforderlich ist, personenbezogene Daten über Berufsangehörige zum Zweck
+- 1. der Information über gefälschte Berufsqualifikationen (§ 16 Abs. 11),
+- 2. der Einholung und Erteilung von Auskünften im Zusammenhang mit EWR-Berufsanerkennungen (§ 16 Abs. 12),
+- 3. der Information über Entziehung und Wiedererteilung von Berufsberechtigungen (§ 19 Abs. 5 und 6),
+- 4. der Information über eine Erwachsenenvertretung für Berufsangehörige (§ 19 Abs. 8 sowie § 28 Abs. 6),
+- 5. der Führung der Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen (§ 32)
+unter Einhaltung der DSGVO und des DSG zu verarbeiten und zu übermitteln.
+(3) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 1 und 2 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 DSGVO ausgeschlossen.
+(4) Werden Daten gemäß Abs. 1 und 2 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 DSGVO vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40161783","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
 
@@ -497,7 +515,7 @@ vorzulegen.
 (5) Die Mitglieder des Trainingstherapiebeirats üben ihre Aufgaben gemäß Abs. 1 ehrenamtlich aus.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40191126","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 32","id":"NOR40203375","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen**
 § 32. (1) Der/Die Bundesminister/in für Gesundheit hat zur Wahrung des öffentlichen Interesses an einer geordneten Erfassung eine elektronische Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen zu führen, die folgende Daten zu enthalten hat:
@@ -514,6 +532,7 @@ vorzulegen.
 - 11. Fachbereich(e) bei Personen gemäß § 40,
 - 12. Beendigung der Berufsausübung in der Trainingstherapie.
 (2) Die gemäß Abs. 1 Z 1 bis 3, 10 bis 12 angeführten Daten sind öffentlich und in geeigneter Weise im Internet allgemein zugänglich kundzumachen.
+(2a) Die Daten gemäß Abs. 1 sind bis zum Ablauf von zehn Jahren nach der Streichung aus der Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen aufzubewahren.
 (3) Sportwissenschafter/innen, die Tätigkeiten in der Trainingstherapie ausüben, haben sich vor Aufnahme der Tätigkeit beim/bei der Bundesminister/in für Gesundheit zur Eintragung in die Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen anzumelden und die erforderlichen Nachweise gemäß § 28 Abs. 1 Z 1 bis 3 vorzulegen.
 (3a) Der Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung ist durch ein ärztliches Zeugnis zu erbringen. Der Nachweis der Vertrauenswürdigkeit ist durch Vorlage einer Strafregisterauskunft zu erbringen. Das ärztliche Zeugnis und die Strafregisterauskunft dürfen im Zeitpunkt der Anmeldung zur Eintragung nicht älter als drei Monate sein.
 (4) Wer die Voraussetzungen des § 28 Abs. 1 Z 1 bis 3 erfüllt, ist vom/von der Bundesminister/in für Gesundheit in die Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter einzutragen. Personen, die sich gemäß Abs. 2 zur Eintragung angemeldet haben und diese Voraussetzungen nicht erfüllen, ist die Eintragung durch den/die Bundesminister/in für Gesundheit mit Bescheid zu versagen.
