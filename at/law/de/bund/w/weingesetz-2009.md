@@ -406,6 +406,22 @@ erlassen.
 (3) Anträge auf Genehmigungen für Neuanpflanzungen und auf Genehmigungen für Wiederbepflanzungen sind bei der nach den Landesgesetzen für die Führung des Rebflächenverzeichnisses zuständigen Stelle einzubringen. Die näheren Durchführungsbestimmungen dazu sind durch Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft festzulegen.
 (4) Pflanzrechte, welche gemäß Art. 85 der Verordnung (EG) Nr. 479/2008 vom 29. April 2008 über die gemeinsame Marktorganisation für Wein, zur Änderung der Verordnungen (EG) Nr. 1493/1999, (EG) Nr. 1782/2003, (EG) Nr. 1290/2005, (EG) Nr. 3/2008 und zur Aufhebung der Verordnungen (EWG) Nr. 2392/86 und (EG) Nr. 1493/1999 vor dem 31. Dezember 2015 gewährt und zu diesem Zeitpunkt noch nicht in Anspruch genommen wurden, können bei der zuständigen Stelle, welche das Rebflächenverzeichnis nach landesgesetzlichen Bestimmungen führt, in Genehmigungen für Rebpflanzungen umgewandelt werden. Die Umwandlung erfolgt auf Antrag des Inhabers des Pflanzrechtes.
 
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40203138","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**Datenschutzregelungen – Weindatenbank**
+§ 26a. (1) Die Bundesbehörden (Bundesministerium für Nachhaltigkeit und Tourismus, Höhere Bundeslehranstalt und Bundesamt für Wein- und Obstbau in Klosterneuburg, Bundesamt für Weinbau in Eisenstadt, Bundeskellereiinspektion) und die Landesbehörden gemäß § 24 sind als gemeinsam Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 Abs. 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, (im Folgenden: DSGVO) ermächtigt, folgende ermittelte Daten für die Zwecke der Führung einer automationsunterstützten Weindatenbank (Betriebskataster) im Bundesministerium für Nachhaltigkeit und Tourismus gemeinsam zu verarbeiten:
+- 1. die Ernte- und Erzeugungsmeldungen,
+- 2. die Bestandsmeldungen,
+- 3. die Begleitpapiere,
+- 4. die Mostwäger-Bestätigungen,
+- 5. die Prüfnummernbescheide und
+- 6. die ausgegebenen Banderolen.
+(2) Die Erfüllung von Informations-, Auskunfts-, Berichtigungs-, Löschungs- und sonstigen Pflichten nach den Bestimmungen der DSGVO gegenüber dem Betroffenen obliegt jedem Verantwortlichen hinsichtlich jener Daten, die im Zusammenhang mit den von ihm geführten Verfahren oder den von ihm gesetzten Maßnahmen verarbeitet werden. Nimmt ein Betroffener ein Recht nach der DSGVO gegenüber einem gemäß dem ersten Satz unzuständigen Verantwortlichen wahr, ist er an den zuständigen Verantwortlichen zu verweisen.
+(3) Die Gemeinden und beauftragten Unternehmen gemäß § 24 üben die Funktion des Auftragsverarbeiters gemäß Art. 4 Z 8 in Verbindung mit Art. 28 Abs. 1 DSGVO aus. Sie sind in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen. In dieser Funktion haben sie datenqualitätssichernde Maßnahmen zu setzen und etwaige Mängel wie eine mögliche Identität zweier ähnlicher Datensätze oder eine unzutreffende Schreibweise von Adressen, an das Bundesministerium für Nachhaltigkeit und Tourismus zu melden.
+(4) Die Gemeinden und beauftragten Unternehmen gemäß § 24 haben im Zusammenwirken mit dem jeweiligen Verantwortlichen durch Stichproben zu überprüfen, ob die Verarbeitung der Daten den einschlägigen Bestimmungen entsprechend zum Zwecke der Vollziehung des Weingesetzes 2009 erfolgt und die erforderlichen Datensicherheitsmaßnahmen (Art. 32 DSGVO) ergriffen worden sind.
+(5) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
+
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40111464","since":"2009-11-18"} -->
 
