@@ -24,7 +24,7 @@ language_status: "official"
 - 3. menschliche Organe und Teile von Organen, wenn sie zum selben Zweck wie das Organ im menschlichen Körper verwendet werden sollen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40188203","since":"2017-04-29","amended_by":"BGBl. I Nr. 105/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40203829","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes bedeutet
@@ -48,7 +48,7 @@ language_status: "official"
 - 18. Anwender: Krankenanstalten und freiberuflich tätige Ärzte und Zahnärzte, die für die Verwendung von menschlichen Zellen oder Geweben beim Menschen verantwortlich sind;
 - 19. Qualitätssystem: die Organisationsstruktur, festgelegte Zuständigkeiten, Verfahren, Prozesse und Ressourcen für die Durchführung des Qualitätsmanagements, einschließlich aller Tätigkeiten, die direkt oder indirekt zur Qualität beitragen;
 - 20. Validierung (oder „Qualifizierung“ in Bezug auf Anlagen oder Umgebungen): Erbringung eines dokumentierten Nachweises, der mit hoher Sicherheit belegt, dass ein spezifischer Prozess, Standardverfahren, Ausrüstungsgegenstand oder eine Umgebung ausnahmslos ein Produkt herstellt, das den vorher festgelegten Spezifikationen und Qualitätsmerkmalen entspricht; ein Prozess wird validiert, um zu bewerten, wie effektiv die Leistung eines Systems für den Verwendungszweck ist;
-- 21. Rückverfolgbarkeit: die Möglichkeit, das Gewebe bzw. die Zelle auf jeder Stufe von der Entnahme über die Verarbeitung, Testung und Lagerung bis zur Verwendung beim Empfänger oder zur Entsorgung zu lokalisieren und zu identifizieren, einschließlich der Möglichkeit, den Spender und die Gewebebank, welche die Gewebe bzw. Zellen erhält, verarbeitet oder lagert, zu ermitteln, sowie der Möglichkeit, beim Anwender den/die jeweiligen Empfänger zu ermitteln; Rückverfolgbarkeit bedeutet auch die Möglichkeit, alle zweckdienlichen Daten im Zusammenhang mit den Produkten und Materialien zu lokalisieren und zu ermitteln, die mit diesen Geweben bzw. Zellen in Berührung kommen;
+- 21. Rückverfolgbarkeit: die Möglichkeit, das Gewebe bzw. die Zelle auf jeder Stufe von der Entnahme über die Verarbeitung, Testung und Lagerung bis zur Verwendung beim Empfänger oder zur Entsorgung zu lokalisieren und zu identifizieren, einschließlich der Möglichkeit, den Spender und die Gewebebank, welche die Gewebe bzw. Zellen erhält, verarbeitet oder lagert, zu erheben, sowie der Möglichkeit, beim Anwender den/die jeweiligen Empfänger zu erheben; Rückverfolgbarkeit bedeutet auch die Möglichkeit, alle zweckdienlichen Daten im Zusammenhang mit den Produkten und Materialien zu lokalisieren und zu erheben, die mit diesen Geweben bzw. Zellen in Berührung kommen;
 - 22. Arzneimittel für neuartige Therapien: Gentherapeutika und somatische Zelltherapeutika gemäß Anhang I Teil IV der Richtlinie 2001/83/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodex für Humanarzneimittel, zuletzt geändert durch die Richtlinie 2004/27/EG sowie biotechnologisch bearbeitete Gewebeprodukte gemäß Artikel 2 Abs. 1 lit. b der Verordnung (EG) Nr. 1394/2007 des Europäischen Parlaments und des Rates vom 13. November 2007 über Arzneimittel für neuartige Therapien und zur Änderung der Richtlinie 2001/83/EG und der Verordnung (EG) Nr. 726/2004;
 - 23. „Einheitlicher Europäischer Code“ oder „SEC“: die eindeutige Kennnummer für im Europäischen Wirtschaftsraum verteilte Gewebe und Zellen. Der Einheitliche Europäische Code besteht aus einer Spendenkennungssequenz und einer Produktkennungssequenz gemäß Anhang A;
 - 24. „Spendenkennungssequenz“: der erste Teil des Einheitlichen Europäischen Codes, bestehend aus dem EU- Gewebeeinrichtungs-Code und der eindeutigen Spendennummer;
@@ -84,7 +84,7 @@ language_status: "official"
 (9) Es ist der Entnahmeeinrichtung verboten, selbst oder durch andere physische oder juristische Personen die Spende von menschlichen Geweben und Zellen damit zu bewerben, dass für die Spende ein finanzieller Gewinn oder ein vergleichbarer Vorteil in Aussicht gestellt wird.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40143496","since":"2012-12-14","amended_by":"BGBl. I Nr. 108/2012"} -->
+<!-- {"label":"§ 4","id":"NOR40203830","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Spender**
 § 4. (1) Die Beurteilung und Auswahl der Spender hat entsprechend dem Stand der Wissenschaften zu erfolgen.
@@ -92,19 +92,19 @@ language_status: "official"
 (3) Die Entnahme darf nur durchgeführt werden, wenn der Lebendspender vor der Entnahme durch einen Arzt umfassend über die geplante Entnahme, deren Zweck, die damit verbundenen Risken und Folgen, insbesondere eventuell notwendige weitere Untersuchungen nach der Entnahme, die durchzuführenden analytischen Tests und Folgen anomaler Befunde, den therapeutischen Zweck der entnommenen Zellen oder Gewebe und den potentiellen Nutzen für den Empfänger sowie über Schutzmaßnahmen zum Schutz des Spenders und seiner Daten sowie bestehende Verschwiegenheitspflichten aufgeklärt wurde und der Spender seine Einwilligung zur Entnahme und Testung sowie zur weiteren Verwendung der Zellen oder Gewebe erteilt hat. Die Einwilligung kann jederzeit widerrufen werden. Die Einwilligung muss in schriftlicher Form festgehalten werden und ist gemäß § 5 zu dokumentieren. Die Einwilligung muss datiert sein und vom Spender unterschrieben werden. Sofern der Spender zur Unterschriftsleistung nicht in der Lage ist, muss die Einwilligung vor einem Zeugen abgegeben werden, der die Einwilligung durch seine Unterschrift zu bestätigen hat.
 (4) Sind Zellen oder Gewebe bei einer lebenden Person im Rahmen einer medizinischen Behandlung entnommen worden, ist ihre weitere Verwendung zulässig, wenn diese Person über den therapeutischen Zweck der entnommenen Zellen und Gewebe und den potentiellen Nutzen für den Empfänger, eventuell notwendige weitere Untersuchungen nach der Entnahme, die durchzuführenden analytischen Tests und die Folgen anomaler Befunde sowie über Schutzmaßnahmen zum Schutz des Spenders und seiner Daten sowie bestehende Verschwiegenheitspflichten aufgeklärt wurde und in die weitere Verwendung der Zellen und Gewebe zur Verwendung beim Menschen eingewilligt hat. Hinsichtlich der Form der Einwilligung und eines allfälligen Widerrufs gilt Abs. 3.
 (5) Um das Leben von Menschen zu retten oder deren Gesundheit wieder herzustellen, ist es zulässig, Verstorbenen Zellen oder Gewebe zu entnehmen, sofern diese Zellen oder Gewebe innerhalb des Anwendungsbereichs dieses Bundesgesetzes oder als Arzneimittel für neuartige Therapien zur Verwendung beim Menschen bestimmt und die sonstigen Voraussetzungen des § 5 des Organtransplantationsgesetzes, BGBl. I Nr. 108/2012, erfüllt sind.
-(5a) Entnahmeeinrichtungen sind verpflichtet, vor einer Entnahme von Zellen oder Gewebe bei Verstorbenen durch eine Anfrage bei der Gesundheit Österreich GmbH sicherzustellen, dass keine Eintragung eines Widerspruchs im Widerspruchsregister (§ 6 Organtransplantationsgesetz) vorliegt.
+(5a) Entnahmeeinrichtungen sind verpflichtet, vor einer Entnahme von Zellen oder Gewebe bei Verstorbenen durch eine Anfrage bei der Gesundheit Österreich GmbH sicherzustellen, dass keine Eintragung eines Widerspruchs im Widerspruchsregister (§ 6 Organtransplantationsgesetz) vorliegt. § 7 Abs. 2 und 3 Organtransplantationsgesetz gilt.
 (6) Es ist verboten, Spendern von Zellen oder Geweben oder dritten Personen für eine Spende einen finanziellen Gewinn oder vergleichbaren Vorteil zukommen zu lassen oder zu versprechen. Rechtsgeschäfte die gegen dieses Verbot verstoßen sind nichtig.
 (7) Abs. 6 steht der Gewährung einer angemessenen Entschädigung lebender Spender für Verdienstentgang und andere angemessene Ausgaben, die durch die Entnahme und die damit verbundenen medizinischen Maßnahmen verursacht werden, und der Gewährung von Schadenersatz im Falle des Eintritts eines Schadens in Folge der Entnahme und der sonstigen damit in Zusammenhang stehenden medizinischen Maßnahmen nicht entgegen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40188204","since":"2017-04-29","amended_by":"BGBl. I Nr. 105/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40203831","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Dokumentation und Verpackung**
 § 5. (1) Die Ergebnisse der Beurteilung der gesundheitlichen Eignung der Spender sind von der Entnahmeeinrichtung zu dokumentieren, relevante anomale Befunde sind dem Lebendspender mitzuteilen.
 (2) Die Dokumentation nach Abs. 1 hat eine nach dem Stand der medizinischen Wissenschaft lückenlose Rückverfolgbarkeit, soweit dies in den Aufgabenbereich der Entnahmeeinrichtung fällt, sicherzustellen. Die Entnahmeeinrichtung hat die Rückverfolgbarkeit auch für alle erforderlichen Daten über Produkte und Materialien, die mit diesen Zellen und Geweben in Berührung kommen, sicherzustellen. Gewebe und Zellen, die für die Herstellung von Arzneimitteln für neuartige Therapien verwendet werden, müssen diesen Vorgaben gleichfalls entsprechen.
 (3) Die Dokumentation hat schriftlich, elektronisch oder auf einem sonstigen Datenträger, sofern sichergestellt ist, dass die erforderlichen Angaben während der Dauer der Aufbewahrungsfrist verfügbar sind, zu erfolgen.
 (4) Die Dokumentation ist durch mindestens zehn Jahre – jene Teile, die für die lückenlose Rückverfolgbarkeit unerlässlich sind, durch mindestens 30 Jahre – aufzubewahren und zur jederzeitigen Einsichtnahme durch die nach diesem Bundesgesetz zuständigen Kontrollorgane bereitzuhalten.
-(5) Jede Entnahmeeinrichtung hat Datensicherheitsmaßnahmen gemäß §§ 14f Datenschutzgesetz 2000 zu ergreifen.
+(Anm.: Abs. 5 aufgehoben durch Art. 45 Z 3, BGBl. I Nr. 37/2018)
 (6) Gewonnene Zellen oder Gewebe sind dem Stand der Wissenschaften und Technik entsprechend zu verpacken.
 
 ## § 6
@@ -122,14 +122,14 @@ language_status: "official"
 (7) Auf Verlangen des Bundesamtes für Sicherheit im Gesundheitswesen hat die Entnahmeeinrichtung Kopien ihrer Vereinbarungen mit Gewebebanken und mit Dritten vorzulegen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40107320","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40203832","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Verordnungsermächtigung hinsichtlich der Gewinnung**
 § 7. (1) Der Bundesminister für Gesundheit, Familie und Jugend kann, soweit dies zum Schutz der Spender und der einwandfreien Beschaffenheit von gespendeten Zellen und Geweben erforderlich ist, durch Verordnung nähere Regelungen
 - 1. der Anforderungen an die erforderliche personelle, räumliche, betriebliche und technische Ausstattung einschließlich des bereitzustellenden Qualitätssystems,
 - 2. der Auswahlkriterien für die Spender von Zellen und Geweben einschließlich welche Befunde zeitlich begrenzt oder dauernd die gesundheitliche Eignung als Spender ausschließen, sowie dieser Kriterien im Falle einer autologen Verwendung,
 - 3. welche Informationen in welcher Form dem Lebendspender vor der Spende zu geben sind und welche relevanten anomalen Befunde mitzuteilen sind,
-- 4. in welcher Form die Identität des Spenders zu dokumentieren ist, durch wen, in welcher Art und in welchem Umfang die Erfassung, Verarbeitung und Weitergabe der Daten sowie die Dokumentation vorzunehmen ist und welche Vorkehrungen zur Rückverfolgbarkeit zu treffen sind,
+- 4. in welcher Form die Identität des Spenders zu dokumentieren ist, durch wen, in welcher Art und in welchem Umfang die Erfassung, Verarbeitung und Übermittlung der Daten sowie die Dokumentation vorzunehmen ist und welche Vorkehrungen zur Rückverfolgbarkeit zu treffen sind,
 - 5. der für Spender vorgeschriebenen Laboruntersuchungen und welche Untersuchungsergebnisse zeitlich begrenzt oder dauernd die gesundheitliche Eignung als Spender ausschließen,
 - 6. der Verfahren zur Gewinnung von Zellen und Geweben,
 - 7. der Verpackung, Kennzeichnung und Weitergabe von Zellen und Geweben an Gewebebanken oder an Anwender zur Direktverwendung einschließlich der dabei zu gebenden Information und zu übermittelnden Unterlagen, und
@@ -238,13 +238,13 @@ erlassen.
 (7) Gewebebanken haben alle erforderlichen Maßnahmen zu treffen, wenn der Einheitliche Europäische Code auf dem Etikett nicht vorschriftsmäßig angebracht ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40188209","since":"2017-04-29","amended_by":"BGBl. I Nr. 105/2016"} -->
+<!-- {"label":"§ 16","id":"NOR40203833","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Dokumentation**
 § 16. (1) Gewebebanken haben eine dem Stand der Wissenschaften entsprechende Dokumentation über ihre Tätigkeit zu führen. In dieser sind jedenfalls Art und Menge der entgegengenommenen, getesteten, verarbeiteten, gelagerten und verteilten oder anderweitig verwendeten und verworfenen Zellen und Gewebe, deren Ursprung und deren Bestimmungsort festzuhalten. Dies gilt auch für Gewebebanken mit einer Bewilligung zur Einfuhr aus Drittstaaten.
 (2) Die Dokumentation hat eine nach dem Stand der Wissenschaften lückenlose Rückverfolgbarkeit sicherzustellen. Die Rückverfolgbarkeit ist auch für alle erforderlichen Daten über Produkte und Materialien, die mit diesen Zellen und Geweben in Berührung kommen, sicherzustellen. Dies gilt auch für Gewebebanken mit einer Bewilligung zur Einfuhr aus Drittstaaten und muss auch bei einmaligen Einfuhren gewährleistet sein.
 (3) Die Dokumentation hat schriftlich, elektronisch oder auf einem sonstigen Datenträger, sofern sichergestellt ist, dass die erforderlichen Angaben während der Dauer der Aufbewahrungsfrist verfügbar sind, zu erfolgen.
-(4) Jede Gewebebank hat Datensicherheitsmaßnahmen gemäß §§ 14f Datenschutzgesetz 2000 zu ergreifen.
+(Anm.: Abs. 4 aufgehoben durch Art. 45 Z 5, BGBl. I Nr. 37/2018)
 (5) Die Dokumentation ist durch mindestens zehn Jahre – jene Teile, die für die lückenlose Rückverfolgbarkeit unerlässlich sind, durch mindestens 30 Jahre – aufzubewahren und zur jederzeitigen Einsichtnahme durch die nach diesem Bundesgesetz zuständigen Kontrollorgane bereitzuhalten.
 (6) Gewebebanken sind verpflichtet, dem Bundesamt für Sicherheit im Gesundheitswesen bis zum 30. April jährlich einen Bericht über ihre Tätigkeit im vorangegangenen Kalenderjahr vorzulegen. Das Bundesamt ist verpflichtet, diese Berichte im Internet auf der Homepage des Bundesamtes für Sicherheit im Gesundheitswesen öffentlich zugänglich zu machen.
 (7) Bei Gewebebanken mit einer Bewilligung zur Einfuhr aus Drittstaaten hat der Bericht nach Abs. 6 auch Angaben zu Art und Menge der eingeführten Zellen und Gewebe sowie den Ursprung und Bestimmungsort zu enthalten. Diese Informationen müssen auch bezogen auf jede einzelne Einfuhr enthalten sein.
@@ -275,7 +275,7 @@ zu melden.
 - 3. die Gewebebank bei Zellen oder Gewebe, die sie von anderen Gewebebanken aus dem Europäischen Wirtschaftsraum erhält, einen erheblichen Verstoß gegen die Bestimmungen über den Einheitlichen Europäischen Code feststellt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40096685","since":"2008-03-20"} -->
+<!-- {"label":"§ 18","id":"NOR40203834","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Verschwiegenheitspflicht**
 § 18. (1) Jede in einer Entnahmeeinrichtung und jede in einer Gewebebank tätige oder tätig gewesene Person ist zur Verschwiegenheit über alle ihr in Ausübung ihrer Tätigkeit anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet, sofern ihr nicht schon nach anderen gesetzlichen oder dienstrechtlichen Vorschriften eine solche Verschwiegenheitspflicht auferlegt ist.
@@ -283,7 +283,7 @@ zu melden.
 - 1. die durch die Offenbarung des Geheimnisses bedrohte Person die in der Entnahmeeinrichtung bzw. in der Gewebebank tätige oder tätig gewesene Person von der Geheimhaltung entbunden hat,
 - 2. die Offenbarung des Geheimnisses nach Art und Inhalt zum Schutz höherwertiger Interessen der öffentlichen Gesundheitspflege oder der Rechtspflege unbedingt erforderlich ist, oder
 - 3. Meldeverpflichtungen hinsichtlich übertragbarer Krankheiten eingehalten werden.
-(3) Angaben über die Person von Spender und Empfänger sind vom Auskunftsrecht gemäß § 26 Datenschutzgesetz 2000 ausgenommen. § 20 Fortpflanzungsmedizingesetz, BGBl. Nr. 275/1992, bleibt unberührt.
+(3) Angaben über die Person von Spender und Empfänger sind vom Auskunftsrecht gemäß Art. 15 Datenschutz-Grundverordnung ausgenommen. § 20 Fortpflanzungsmedizingesetz, BGBl. Nr. 275/1992, bleibt unberührt.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40096686","since":"2008-03-20"} -->
@@ -448,7 +448,7 @@ zu melden.
 - 2. ungeachtet des § 12 vom Anwender direkt eingeführt oder entgegengenommen oder von einer Entnahmeeinrichtung ausgeführt werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40188215","since":"2017-04-29","amended_by":"BGBl. I Nr. 105/2016"} -->
+<!-- {"label":"§ 32","id":"NOR40203835","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Regelungen für Anwender**
 § 32. (1) Anwender haben jede Verwendung von Zellen und Geweben beim Menschen nach dem Stand der Wissenschaft in einem Datenarchiv zu dokumentieren und mindestens 30 Jahre lang aufzubewahren. Diese Dokumentation hat jedenfalls zu enthalten:
@@ -459,7 +459,7 @@ zu melden.
 - 5. Empfängerkennung,
 - 6. Datum der Anwendung,
 - 7. Einheitlicher Europäischer Code (falls vorhanden).
-(1a) Die Lesbarkeit der Dokumentation muss für den Aufbewahrungszeitraum gesichert sein. Die Zugriffsberechtigung für die einzelnen Benutzer ist individuell zuzuweisen und zu dokumentieren. Die Zugriffsberechtigten sind über die Bestimmungen gemäß § 15 Datenschutzgesetz 2000 zu belehren. Es sind Datensicherheitsmaßnahmen nach §§ 14 f Datenschutzgesetz zu ergreifen.
+(1a) Die Lesbarkeit der Dokumentation muss für den Aufbewahrungszeitraum gesichert sein. Die Zugriffsberechtigung für die einzelnen Benutzer ist individuell zuzuweisen und zu dokumentieren. Die Zugriffsberechtigten sind über die Anforderungen gemäß Art. 32 Abs. 4 Datenschutz-Grundverordnung zu belehren. Es sind Datensicherheitsmaßnahmen nach Art. 32 Datenschutz-Grundverordnung zu ergreifen.
 (2) Ärzte und Zahnärzte haben
 - 1. jede schwerwiegende unerwünschte Reaktion, die bei oder nach der klinischen Verwendung von Zellen oder Gewebe beobachtet wurde und mit der Qualität und Sicherheit der Zellen oder Gewebe in Zusammenhang stehen könnte, und
 - 2. jeden Qualitäts- oder Sicherheitsmangel, der in Zusammenhang mit einem schwerwiegenden unerwünschten Zwischenfall bei der Gewinnung, Verarbeitung, Lagerung oder Verteilung stehen könnte,
@@ -467,10 +467,10 @@ unverzüglich der Gewebebank, von der sie die Zellen oder das Gewebe erhalten ha
 (3) Der Bundesminister für Gesundheit, Familie und Jugend kann durch Verordnung nähere Bestimmungen über den Inhalt der Dokumentation nach Abs. 1 sowie über die Art, den Umfang und die Form der Meldungen und Informationen nach Abs. 2 erlassen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40096700","since":"2008-03-20"} -->
+<!-- {"label":"§ 33","id":"NOR40203836","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Vigilanzregister**
-§ 33. (1) Das Bundesamt für Sicherheit im Gesundheitswesen hat alle gemeldeten schwerwiegenden unerwünschten Reaktionen und alle schwerwiegenden Zwischenfälle in ein Register aufzunehmen. Dieses Register dient der Gewebevigilanz und Marktüberwachung. Die Verarbeitung der Daten von Spender und Empfänger erfolgt ohne Personenbezug. Datensicherheitsmaßnahmen gemäß §§ 14f Datenschutzgesetz 2000 sind zu ergreifen.
+§ 33. (1) Das Bundesamt für Sicherheit im Gesundheitswesen hat alle gemeldeten schwerwiegenden unerwünschten Reaktionen und alle schwerwiegenden Zwischenfälle in ein Register aufzunehmen. Dieses Register dient der Gewebevigilanz und Marktüberwachung. Die Verarbeitung der Daten von Spender und Empfänger erfolgt ohne Personenbezug. Datensicherheitsmaßnahmen gemäß Art. 32 Datenschutz-Grundverordnung sind zu ergreifen.
 (2) Das Bundesamt für Sicherheit im Gesundheitswesen hat dem Bundesminister für Gesundheit, Familie und Jugend jährlich bis zum 30. Juni einen Bericht über die Meldungen der schwerwiegenden Zwischenfälle und schwerwiegenden unerwünschten Reaktionen im vorangegangenen Kalenderjahr vorzulegen.
 
 ## § 34
@@ -660,7 +660,7 @@ Beim Antrag auf Bewilligung muss die einführende Gewebebank – sofern nicht be
 /Dokumente/Bundesnormen/NOR40188227/image002.png
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40188228","since":"2016-12-07","amended_by":"BGBl. I Nr. 105/2016"} -->
+<!-- {"label":"Anl. 4","id":"NOR40203838","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Anhang D**
 **Mindestanforderungen hinsichtlich der Dokumentation, die dem Bundesamt für Sicherheit im Gesundheitswesen von Gewebebanken, die Zellen und Gewebe aus Drittstaateneinführen möchten, vorzulegen ist**
@@ -670,7 +670,7 @@ Die antragstellende einführende Gewebebank muss die jeweils aktuelle Fassung fo
 2. Kopie des ursprünglichen Etiketts, des Umverpackungsetiketts sowie der Unterlagen zur Außenverpackung und zum Transportbehälter;
 3. Auflistung der relevanten, aktuellen Standardarbeitsanweisungen (SOP) für die Einfuhrtätigkeiten der Einrichtung, einschließlich der SOP für die Anwendung des Einheitlichen Europäischen Codes, den Empfang und die Lagerung eingeführter Zellen und Gewebe in der einführenden Gewebebank, das Management schwerwiegender Zwischenfälle und schwerwiegender unerwünschter Reaktionen, das Management von Rückrufen und die Rückverfolgbarkeit vom Spender zum Empfänger.
 **B. Dokumentation zu dem/den Drittstaatslieferanten**
-1. Ausführliche Beschreibung der Kriterien für die Identifizierung und Beurteilung von Spendern, Angabe der dem Spender oder der Spenderfamilie überlassenen Informationen, Beschreibung des Verfahrens zur Einholung der Einwilligung des Spenders oder der Spenderfamilie sowie Angaben dazu, ob es sich um eine freiwillige und unentgeltliche Spende handelt;
+1. Ausführliche Beschreibung der Kriterien für die Identifizierung und Beurteilung von Spendern, Angabe der dem Spender oder der Spenderfamilie übermittelten Informationen, Beschreibung des Verfahrens zur Einholung der Einwilligung des Spenders oder der Spenderfamilie sowie Angaben dazu, ob es sich um eine freiwillige und unentgeltliche Spende handelt;
 2. ausführliche Informationen über die von den Drittstaatslieferanten genutzten Testzentren und die von diesen Zentren durchgeführten Tests;
 3. ausführliche Informationen über die bei der Verarbeitung der Zellen und Gewebe angewandten Methoden, einschließlich genauer Angaben zur Validierung des Verfahrens bei kritischen Verarbeitungsschritten;
 4. ausführliche Informationen über die Einrichtungen, wichtige Ausrüstungen und Materialien sowie die Kriterien für die Qualitätskontrolle und die Umweltkontrolle in Bezug auf jede von dem Drittstaatslieferanten durchgeführte Tätigkeit;
