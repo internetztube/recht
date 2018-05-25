@@ -322,6 +322,11 @@ gemäß BGBl. II Nr. 188/2017 ab 13.7.2017 1,03 Euro
 gemäß BGBl. II Nr. 131/2022 ab 1.4.2022 1,15 Euro
 gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,28 Euro)
 
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40202828","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+§ 25a. Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 der Datenschutz-Grundverordnung. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12007277","since":"1971-02-25"} -->
 
