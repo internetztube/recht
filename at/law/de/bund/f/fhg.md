@@ -18,7 +18,8 @@ language_status: "official"
 **1. Abschnitt**
 **Allgemeiner Teil**
 **Anwendungsbereich**
-§ 1. Dieses Bundesgesetz regelt die Durchführung von Fachhochschul-Studiengängen und Lehrgängen zur Weiterbildung sowie die Verleihung der Bezeichnung „Fachhochschule“.
+§ 1. (1) Dieses Bundesgesetz regelt die Durchführung von Fachhochschul-Studiengängen und Lehrgängen zur Weiterbildung sowie die Verleihung der Bezeichnung „Fachhochschule“.
+(2) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes, BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40201685","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
@@ -346,7 +347,7 @@ Mit ausgezeichnetem Erfolg bestanden: für eine herausragende Prüfungsleistung.
 - 1. Informationen zu Entwicklungen in den im HS-QSG definierten Prüfbereichen;
 - 2. Darstellung von Änderungen gegenüber dem letzten Bericht oder dem letzten Akkreditierungsantrag.
 (3) Die Agentur für Qualitätssicherung und Akkreditierung Austria ist ermächtigt, Vorgaben zur Struktur des Berichtes mittels Verordnung festzulegen. Die Berichte sind von den Erhaltern mit Ausnahme der Angabe von Finanzierungsquellen sowie von Betriebs- und Geschäftsgeheimnissen entsprechend zu veröffentlichen.
-(4) Die Erhalter haben an statistischen Erhebungen zur Bereitstellung von Informationen über den Studienbetrieb gemäß den entsprechenden gesetzlichen Bestimmungen mitzuwirken und diese Informationen auch der Agentur für Qualitätssicherung und Akkreditierung Austria zu Verfügung zu stellen. Zur Gewährleistung der Berechnung der Fördersummen hat die Agentur für Qualitätssicherung und Akkreditierung Austria darüber hinaus mittels Verordnung in folgenden Bereichen Richtlinien für die Datenbereitstellung festzulegen:
+(4) Die Erhalter haben an statistischen Erhebungen zur Bereitstellung von Informationen über den Studienbetrieb gemäß den entsprechenden gesetzlichen Bestimmungen mitzuwirken und diese Informationen auch der Agentur für Qualitätssicherung und Akkreditierung Austria zu Verfügung zu stellen. Zur Gewährleistung der Berechnung der Fördersummen hat die Agentur für Qualitätssicherung und Akkreditierung Austria darüber hinaus mittels Verordnung in folgenden Bereichen Richtlinien für die Bereitstellung von personenbezogenen Daten gemäß Art. 4 Nr. 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, (im Folgenden: DSGVO) und sonstigen Informationen festzulegen:
 - 1. Meldeverpflichtungen betreffend Bewerberinnen und Bewerber für Fachhochschul-Studienplätze;
 - 2. Personenkennzeichnungssystem und Meldeverpflichtungen über Studierende;
 - 3. Meldeverpflichtung betreffend Studien;
@@ -354,6 +355,8 @@ Mit ausgezeichnetem Erfolg bestanden: für eine herausragende Prüfungsleistung.
 - 5. Meldeverpflichtungen betreffend Lehr- und Forschungspersonal;
 - 6. Meldeverpflichtungen betreffend Forschungs- und Entwicklungsprojekte;
 - 7. Meldeverpflichtungen über die finanz- und vermögensrechtliche Gebarung der Erhalter von Fachhochschul-Studiengängen.
+(5) Die Agentur für Qualitätssicherung und Akkreditierung Austria und die zuständige Bundesministerin oder der zuständige Bundesminister sowie von diesen beauftragte Auftragsverarbeiter sind berechtigt, zur Erfüllung ihrer Aufgaben personenbezogene Daten gemäß Art. 4 Nr. 1 DSGVO von Studierenden und dem Personal der Erhalter von Fachhochschul-Studiengängen zu verarbeiten.
+(Anm.: Datenschutz-Folgenabschätzung siehe Anlage 3)
 
 ## § 23a
 <!-- {"label":"§ 23a","id":"NOR40201693","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
