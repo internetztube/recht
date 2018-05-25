@@ -355,7 +355,7 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (3) Die Gebühren für die Zustellung der nach diesem Bundesgesetz gewährten Pflegegelder im Inland trägt der Bund bzw. der zuständige Unfallversicherungsträger.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40157457","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 21a","id":"NOR40202366","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **3a. ABSCHNITT**
 **Zuwendungen aus dem Unterstützungsfonds**
@@ -369,9 +369,35 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (2) Ansuchen auf Gewährung einer Zuwendung nach Abs. 1 sind unter Anschluss der erforderlichen Unterlagen beim Sozialministeriumservice einzubringen.
 (3) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat nähere Bestimmungen über die Voraussetzungen, unter denen eine Zuwendung im Sinne des Abs. 1 gewährt werden kann (wie die Höhe der Zuwendung, besonders berücksichtigungswürdige Umstände), in Form von Richtlinien zu erlassen. Vor Erlassung dieser Richtlinien ist der Bundesbehindertenbeirat (§ 8 des Bundesbehindertengesetzes) zu hören. Diese Richtlinien haben sowohl im Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz als auch im Sozialministeriumservice zur Einsichtnahme aufzuliegen.
 (4) § 24 des Bundesbehindertengesetzes ist auf Zuwendungen nach diesem Abschnitt nicht anzuwenden; §§ 25 und 26 des Bundesbehindertengesetzes gelten sinngemäß.
+(5) Das Bundesamt für Soziales und Behindertenwesen ist zur Verarbeitung von personenbezogenen Daten insoweit ermächtigt, als diese zur Vollziehung der Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung eine wesentliche Voraussetzung sind.
+(6) Im Zuge der Vollziehung werden folgende Datenarten verarbeitet:
+- 1. personenbezogene Daten der pflegebedürftigen Person:
+  - a) Name,
+  - b) Sozialversicherungsnummer,
+  - c) Geburtsdatum,
+  - d) Geschlecht,
+  - e) Vorliegen einer demenziellen Erkrankung,
+  - f) Pflegegeldstufe;
+- 2. personenbezogene Daten des Zuwendungswerbers:
+  - a) Name,
+  - b) Sozialversicherungsnummer,
+  - c) Geburtsdatum,
+  - d) Geschlecht,
+  - e) Adresse,
+  - f) Verwandtschaftsverhältnis zur pflegebedürftigen Person,
+  - g) monatliches Nettoeinkommen,
+  - h) Grund für die Verhinderung an der Pflege,
+  - i) Dauer der Verhinderung an der Pflege,
+  - j) Art der Ersatzpflege,
+  - k) Abweisungsgrund,
+  - l) Sorgepflichten für unterhaltsberechtigte Angehörige,
+  - m) Einbringungsdatum des Ansuchens,
+  - n) Höhe der gewährten Zuwendung,
+  - o) Datum der Erledigung des Ansuchens.
+(7) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, die in Abs. 6 Z 1 angeführten Datenarten im Einzelfall aus der Anwendung Pflegegeldinformation – PFIF des Hauptverbandes der österreichischen Sozialversicherungsträger abzufragen.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40168009","since":"2015-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
+<!-- {"label":"§ 21b","id":"NOR40202367","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 21b. (1) Zum Zweck der Unterstützung der 24-Stunden-Betreuung pflegebedürftiger Personen im Sinne des HBeG können nach Maßgabe der dafür zur Verfügung stehenden Mittel aus dem Unterstützungsfonds für Menschen mit Behinderung (§ 22 des Bundesbehindertengesetzes) Zuwendungen an pflegebedürftige Personen oder deren Angehörige gewährt werden.
 (2) Voraussetzungen für die Gewährung einer Zuwendung sind:
@@ -389,30 +415,35 @@ Eine dieser Voraussetzungen muss ab 1. Jänner 2009 erfüllt sein. Von der Vorau
 (5) § 24 des Bundesbehindertengesetzes ist auf Zuwendungen nach diesem Abschnitt nicht anzuwenden; §§ 25 und 26 des Bundesbehindertengesetzes gelten sinngemäß.
 (6) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, die für die Durchführung der nach Abs. 1 gewährten Förderungen und die für die Kostenabrechnung mit den Ländern notwendigen, in Abs. 7 angeführten, personenbezogenen Daten zu verarbeiten.
 (7) Im Zuge der Förderabwicklung werden folgende Datenarten verarbeitet:
-- 1. Daten der pflegebedürftigen Person:
+- 1. personenbezogene Daten der pflegebedürftigen Person:
   - a) Namen,
-  - b) Pflegegeldstufe,
-  - c) Sozialversicherungsnummer,
-  - d) Geburtsdatum,
-  - e) Adresse (Hauptwohnsitz),
-  - f) Kontodaten,
-  - g) Höhe des Nettoeinkommens,
-  - h) Angabe etwaiger Unterhaltsverpflichtungen.
-- 2. Daten des Förderwerbers, sofern er nicht mit der Person des Pflegebedürftigen ident ist:
+  - b) Pflegegeldstufe und Änderungen der Pflegegeldstufe,
+  - c) Vorliegen, Wegfall und Änderung des Erschwerniszuschlages,
+  - d) Vorliegen und Wegfall der Mobilitätshilfe im weiteren Sinn,
+  - e) Vorliegen und Wegfall einer Legalzession gemäß § 13 BPGG,
+  - f) Krankenhausaufenthalte des Pflegegeldbeziehers, die eine Dauer von drei Monaten übersteigen,
+  - g) Sozialversicherungsnummer,
+  - h) Geburtsdatum,
+  - i) Kontaktdaten (Meldeadresse, Telefonnummer, E-Mailadresse),
+  - j) Kontodaten,
+  - k) Höhe des Nettoeinkommens,
+  - l) Angabe etwaiger Unterhaltsverpflichtungen;
+- 2. personenbezogene Daten des Förderwerbers, sofern er nicht mit der Person des Pflegebedürftigen ident ist:
   - a) Namen,
-  - b) Adresse (Hauptwohnsitz),
+  - b) Kontaktdaten (Meldeadresse, Telefonnummer, E-Mailadresse),
   - c) Kontodaten,
-  - d) Verwandtschaftsverhältnis und/oder Vertretungsbefugnis.
-- 3. Daten betreffend die selbstständige Personenbetreuungskraft:
-  - a) Name,
+  - d) Verwandtschaftsverhältnis und/oder Vertretungsbefugnis;
+- 3. personenbezogene Daten betreffend die Personenbetreuungskraft:
+  - a) Namen,
   - b) Sozialversicherungsnummer,
   - c) Geburtsdatum,
-  - d) Gesetzliches Ausmaß der (Voll)Versicherung liegt vor/liegt nicht vor.
-(8) Zur Feststellung, ob eine selbstständige Personenbetreuungskraft im gesetzlichen Ausmaß (voll)versichert ist, wird das Bundesamt für Soziales und Behindertenwesen ermächtigt, die in Abs. 7 Z 3 lit. a bis d genannten Daten an die Sozialversicherung der gewerblichen Wirtschaft elektronisch zu übermitteln.
+  - d) Versicherungsstatus,
+  - e) Adresse.
+(8) Zur Feststellung, ob eine selbstständige Personenbetreuungskraft im gesetzlichen Ausmaß (voll)versichert und im Haushalt des jeweiligen Förderungswerbers bzw. der jeweiligen Förderungswerberin angemeldet ist, wird das Bundesamt für Soziales und Behindertenwesen ermächtigt, die in Abs. 7 Z 3 genannten personenbezogenen Daten, regelmäßig und automationsunterstützt vom Hauptverband der österreichischen Sozialversicherungsträger sowie über die gemäß § 2a SMSG, BGBl. I Nr. 18/2017, geführte Kontaktdatenbank abzufragen und zu verarbeiten.
 (9) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zur Erfüllung der ihm obliegenden Aufgaben im Zusammenhang mit der Kostenabrechnung und zur Information, personenbezogene Daten an die Länder, an den Fonds Soziales Wien und an die Pensionsversicherungsanstalt elektronisch zu übermitteln.
-(10) Das Bundesamt für Soziales und Behindertenwesen hat Aufzeichnungen über die tatsächlich durchgeführten Datenverwendungen zu führen, sodass deren Zulässigkeit im notwendigen Ausmaß nachvollzogen werden kann. Die Zugriffsberechtigung auf die nach Abs. 7 im Rahmen der Vollziehung der Förderabwicklung verarbeiteten und nach Abs. 8 an die Sozialversicherungsanstalt der gewerblichen Wirtschaft und nach Abs. 9 an die Länder, den Fonds Soziales Wien und an die Pensionsversicherungsanstalt übermittelten Daten wird ausschließlich Bediensteten des Bundesamtes für Soziales und Behindertenwesen eingeräumt.
-(11) Das Bundesamt für Soziales und Behindertenwesen hat die im Rahmen der Förderabwicklung und im Zuge der Kostenabrechnung verwendeten Daten unverzüglich zu löschen, wenn sie zur Erfüllung der gesetzlichen Aufgaben nicht mehr erforderlich sind.
-(12) Der Auftraggeber der Daten hat für die Datenanwendungen im Sinne dieser Bestimmung Maßnahmen zur Gewährleistung der Datensicherheit gemäß § 14 Abs. 1 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, zu treffen. Die getroffenen Datensicherheitsmaßnahmen sind zu dokumentieren. Die Datenübermittlung nach den Abs. 8 und Abs. 9 erfolgen unter Einhaltung der Pflicht zur Verschlüsselung auf elektronischem Weg.
+(10) Die Zugriffsberechtigung auf die nach Abs. 7 und 8 im Rahmen der Vollziehung der Förderabwicklung verarbeiteten personenbezogenen Daten, sowie auf die gemäß Abs. 9 an die Länder, den Fonds Soziales Wien und an die Pensionsversicherungsanstalt übermittelten personenbezogenen Daten wird Bediensteten des Bundesamtes für Soziales und Behindertenwesen sowie, gemäß § 2a Abs. 3 SMSG, BGBl. I Nr. 18/2017, einzelnen Bediensteten des Bundesministeriums für Arbeit, Soziales, Gesundheit und Konsumentenschutz, zur Erfüllung der mit der Förderabwicklung verbundenen Aufgaben, eingeräumt.
+(11) Das Bundesamt für Soziales und Behindertenwesen hat die im Rahmen der Förderabwicklung und im Zuge der Kostenabrechnung verarbeiteten personenbezogenen Daten unverzüglich zu löschen, wenn sie zur Erfüllung der gesetzlichen Aufgaben nicht mehr erforderlich sind.
+(Anm.: Abs. 12 aufgehoben durch Art. 33 Z 6, BGBl. I Nr. 32/2018)
 
 ## § 21c
 <!-- {"label":"§ 21c","id":"NOR40168010","since":"2015-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
@@ -448,14 +479,14 @@ beim Bundesamt für Soziales und Behindertenwesen einzubringen. Wird der Antrag 
 (4) § 9 Abs. 4 ist sinngemäß anzuwenden; die Entziehung oder Neubemessung des Pflegekarenzgeldes sowie der Kinderzuschläge wird mit dem Tag wirksam, an dem diese Änderung eingetreten ist.
 
 ## § 21e
-<!-- {"label":"§ 21e","id":"NOR40162526","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 21e","id":"NOR40202368","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 21e. (1) Wenn ein Angehöriger erklärt, eine Pflegekarenz oder Pflegeteilzeit in Anspruch nehmen zu wollen, und das Verfahren auf Gewährung oder Erhöhung des Pflegegeldes noch nicht abgeschlossen ist, hat der Entscheidungsträger (§ 22) dieses Verfahren grundsätzlich binnen zwei Wochen ab Einlangen der Erklärung abzuschließen.
 (2) Die Auszahlung des Pflegekarenzgeldes sowie der Kinderzuschläge erfolgt jeweils an einem bestimmten Tag im Monat für einen Monat im Nachhinein. Diese Geldleistungen sind bargeldlos zu erbringen, wenn und solange der Anspruchsberechtigte nicht ausdrücklich Barzahlung verlangt.
 (3) Wird die Pflegekarenz, die Pflegeteilzeit oder die Familienhospizkarenz vorzeitig beendet (14 Tage nach Wegfall des Grundes für die jeweilige Maßnahme), so ist zu viel ausbezahltes Pflegekarenzgeld zurückzuzahlen.
 (4) Der Hauptverband der österreichischen Sozialversicherungsträger ist verpflichtet, dem Bundesamt für Soziales und Behindertenwesen auf automationsunterstütztem Weg die Bemessungsgrundlagen für die Berechnung der Höhe des Pflegekarenzgeldes zu übermitteln.
-(5) Die Bundesrechenzentrum GmbH hat als Dienstleister gemäß § 4 Z 5 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, bei der Berechnung und Zahlbarstellung des Pflegekarenzgeldes sowie an der Durchführung der Verfahren mitzuwirken.
-(6) Das Bundesamt für Soziales und Behindertenwesen ist zur Verwendung von personenbezogenen Daten im Sinne des DSG 2000, insoweit ermächtigt, als diese zur Erfüllung der in § 21d Abs. 1 normierten gesetzlichen Aufgaben eine wesentliche Voraussetzung sind. Die in Frage kommenden Datenarten sind:
+(5) Die Bundesrechenzentrum GmbH hat als Auftragsverarbeiter gemäß Art. 4 Z 8 der Datenschutz-Grundverordnung bei der Berechnung und Zahlbarstellung des Pflegekarenzgeldes sowie an der Durchführung der Verfahren mitzuwirken.
+(6) Das Bundesamt für Soziales und Behindertenwesen ist zur Verarbeitung von personenbezogenen Daten insoweit ermächtigt, als diese zur Erfüllung der in § 21d Abs. 1 normierten gesetzlichen Aufgaben eine wesentliche Voraussetzung sind. Die in Frage kommenden Datenarten sind:
 - 1. Stammdaten der Antragsteller:
   - a) Namen (Vornamen, Familiennamen),
   - b) Sozialversicherungsnummer und Geburtsdatum,
@@ -463,14 +494,14 @@ beim Bundesamt für Soziales und Behindertenwesen einzubringen. Wird der Antrag 
   - d) Adresse des Wohnsitzes oder Aufenthaltsortes,
   - e) Telefonnummer,
   - f) Bankverbindung und Kontonummer
-- 2. Daten über wirtschaftliche und soziale Rahmenbedingungen der Antragsteller:
+- 2. personenbezogene Daten über wirtschaftliche und soziale Rahmenbedingungen der Antragsteller:
   - a) unterhaltsberechtigte Kinder,
   - b) ausgeübte (geringfügige) Erwerbstätigkeiten,
   - c) Einkommen,
   - d) Versicherungszeiten,
   - e) Bemessungsgrundlagen und
   - f) Höhe der Leistung aus der Arbeitslosenversicherung;
-- 3. Daten der pflegebedürftigen Personen:
+- 3. personenbezogene Daten der pflegebedürftigen Personen:
   - a) Namen (Vornamen, Familiennamen),
   - b) Sozialversicherungsnummer und Geburtsdatum,
   - c) Pflegegeldstufe.
@@ -580,17 +611,17 @@ Für Personen nach
 § 31. Bezüglich der Bestellung, Enthebung und Honorierung der freien ärztlichen Sachverständigen gelten die beim jeweiligen Entscheidungsträger in Vollziehung der im § 3 genannten Normen anzuwendenden Bestimmungen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12111487","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 32","id":"NOR40202369","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Ermittlung und Verarbeitung von Daten**
-§ 32. Die Entscheidungsträger und Gerichte sind ermächtigt, die auf Grund der im § 3 genannten Normen verarbeiteten Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Generalien, Versicherungsnummer, Art und Einschätzung der Gesundheitsschädigung, das sind Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes zu ermitteln und zu verarbeiten.
+**Verarbeitung von personenbezogenen Daten**
+§ 32. Die Entscheidungsträger und Gerichte sind ermächtigt, die auf Grund der im § 3 genannten Normen verarbeiteten personenbezogenen Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Generalien, Versicherungsnummer, Art und Einschätzung der Gesundheitsschädigung, das sind personenbezogene Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes zu verarbeiten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40154077","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 33","id":"NOR40202370","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Mitwirkung**
-§ 33. (1) Die Entscheidungsträger und die übrigen Träger der Sozialversicherung, die Bezirksverwaltungsbehörden und Ämter der Landesregierungen sind verpflichtet, auf Verlangen einander sowie den Gerichten die zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes erforderlichen Daten im Sinne des Datenschutzgesetzes betreffend Generalien der Anspruchsberechtigten oder Anspruchswerber, Versicherungsnummer, Zugehörigkeit zum anspruchsberechtigten Personenkreis (§ 3), Art und Einschätzung der Gesundheitsschädigung, das sind Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zu übermitteln.
-(2) Die Entscheidungsträger (§ 22) sind verpflichtet, dem Hauptverband der österreichischen Sozialversicherungsträger auf Verlangen folgende Daten im Sinne des Datenschutzgesetzes zur automationsunterstützten Besorgung der Statistik der Pflegevorsorge im Einzelfall zu übermitteln:
+§ 33. (1) Die Entscheidungsträger und die übrigen Träger der Sozialversicherung, die Bezirksverwaltungsbehörden und Ämter der Landesregierungen sind verpflichtet, auf Verlangen einander sowie den Gerichten die zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes erforderlichen personenbezogenen Daten betreffend Generalien der Anspruchsberechtigten oder Anspruchswerber, Versicherungsnummer, Zugehörigkeit zum anspruchsberechtigten Personenkreis (§ 3), Art und Einschätzung der Gesundheitsschädigung, das sind personenbezogene Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zu übermitteln.
+(2) Die Entscheidungsträger (§ 22) sind verpflichtet, dem Hauptverband der österreichischen Sozialversicherungsträger auf Verlangen folgende personenbezogene Daten zur automationsunterstützten Besorgung der Statistik der Pflegevorsorge im Einzelfall zu übermitteln:
 - 1. Versicherungsnummer der Bezieher von Pflegegeld und Ordnungsbegriff des Entscheidungsträgers
 - 2. Geschlecht der Bezieher von Pflegegeld
 - 3. Postleitzahl und Bundesland des Wohnsitzes der Pflegegeldbezieher
@@ -608,23 +639,46 @@ Für Personen nach
 - 15. Datum und Art der Erledigungen
 - 16. Betreuungs- und Hilfsmaßnahmen sowie das Gesamtausmaß des festgestellten Pflegebedarfes
 - 17. Höhe des Betrages, der gemäß § 18 Abs. 2 an den Empfänger des Kostenersatzes ausbezahlt wird.
-(3) Die Bezirksverwaltungsbehörden, die Ämter der Landesregierungen, die Sozialhilfeverbände, der Fonds Soziales Wien, die Gemeinden, die Abgabenbehörden des Bundes, die öffentlichen und privaten Krankenanstalten, die Krankenfürsorgeanstalten, die privaten stationären Betreuungs- und Pflegeeinrichtungen sowie die gesetzlichen beruflichen Vertretungen der Rechtsanwälte sind verpflichtet, auf begründetes Ersuchen der Entscheidungsträger oder der Gerichte im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken, wenn dies im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist. Die Mitwirkungspflicht umfasst auch die Übermittlung von Daten im Sinne des Abs. 1.
-(4) Ist in Angelegenheiten nach diesem Bundesgesetz der in § 22 Abs. 1 Z 3 genannte Entscheidungsträger zuständig, so hat die Bundesrechenzentrum GmbH als Dienstleister gemäß § 4 Z 5 DSG 2000 an der Berechnung und Zahlbarstellung des Pflegegeldes sowie an der Durchführung von Verfahren nach diesem Bundesgesetz mitzuwirken.
-(5) Die Ämter der Landesregierungen, der Landesschulrat für Oberösterreich, die Österreichische Post AG, die Telekom Austria AG und die Österreichische Postbus AG sind verpflichtet, der Versicherungsanstalt öffentlich Bediensteter als Entscheidungsträger gemäß § 22 Abs. 1 Z 3 sowie der Pensionsversicherungsanstalt als Entscheidungsträger gemäß § 22 Abs. 1 Z 5 sämtliche für die Übernahme der Pflegegeldfälle auf Grund des Bundesgesetzes BGBl. I Nr. 58/2011 erforderlichen Daten in elektronisch verwertbarer Form zeitgerecht zu überlassen.
-(6) Der Hauptverband der österreichischen Sozialversicherungsträger hat zur Feststellung der Voraussetzungen oder der Höhe einer pflegebezogenen Leistung der Sozialhilfe oder der Bedarfsorientierten Mindestsicherung sowie für das damit im Zusammenhang stehende Kostenerstattungs- und Rückersatzverfahren den Ländern auf Anfrage folgende hiefür erforderliche Daten elektronisch durch eine Abfragemöglichkeit bei der Bundespflegegeld-Datenbank zur Verfügung zu stellen:
+(3) Die Bezirksverwaltungsbehörden, die Ämter der Landesregierungen, die Sozialhilfeverbände, der Fonds Soziales Wien, die Gemeinden, die Abgabenbehörden des Bundes, die öffentlichen und privaten Krankenanstalten, die Krankenfürsorgeanstalten, die privaten stationären Betreuungs- und Pflegeeinrichtungen sowie die gesetzlichen beruflichen Vertretungen der Rechtsanwälte sind verpflichtet, auf begründetes Ersuchen der Entscheidungsträger oder der Gerichte im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken, wenn dies im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist. Die Mitwirkungspflicht umfasst auch die Übermittlung von personenbezogenen Daten im Sinne des Abs. 1.
+(4) Ist in Angelegenheiten nach diesem Bundesgesetz der in § 22 Abs. 1 Z 3 genannte Entscheidungsträger zuständig, so hat die Bundesrechenzentrum GmbH als Auftragsverarbeiter gemäß Art. 4 Z 8 der Datenschutz-Grundverordnung an der Berechnung und Zahlbarstellung des Pflegegeldes sowie an der Durchführung von Verfahren nach diesem Bundesgesetz mitzuwirken.
+(5) Die Ämter der Landesregierungen, der Landesschulrat für Oberösterreich, die Österreichische Post AG, die Telekom Austria AG und die Österreichische Postbus AG sind verpflichtet, der Versicherungsanstalt öffentlich Bediensteter als Entscheidungsträger gemäß § 22 Abs. 1 Z 3 sowie der Pensionsversicherungsanstalt als Entscheidungsträger gemäß § 22 Abs. 1 Z 5 sämtliche für die Übernahme der Pflegegeldfälle auf Grund des Bundesgesetzes BGBl. I Nr. 58/2011 erforderlichen personenbezogenen Daten in elektronisch verwertbarer Form zeitgerecht zu überlassen.
+(6) Der Hauptverband der österreichischen Sozialversicherungsträger hat zur Feststellung der Voraussetzungen oder der Höhe einer pflegebezogenen Leistung der Sozialhilfe oder der Bedarfsorientierten Mindestsicherung sowie für das damit im Zusammenhang stehende Kostenerstattungs- und Rückersatzverfahren den Ländern auf Anfrage folgende hiefür erforderliche personenbezogene Daten elektronisch durch eine Abfragemöglichkeit bei der Bundespflegegeld-Datenbank zur Verfügung zu stellen:
 - 1. Pflegegeldstufe, Anweisungsbetrag der Leistung und Anweisungsmonat,
 - 2. Beginn der Leistung,
 - 3. Datum und Grund der Einstellung des Leistungsbezuges.
 Die beim Hauptverband der österreichischen Sozialversicherungsträger dafür anfallenden Kosten sind von den Ländern zu ersetzen.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40168012","since":"2015-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
+<!-- {"label":"§ 33a","id":"NOR40202371","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **6a. Abschnitt**
 **Qualitätssicherung**
 **Qualitätssicherung**
 § 33a. (1) Die Entscheidungsträger (§ 22) können Maßnahmen zur Qualitätssicherung durchführen. Insbesondere können sie in Form von Hausbesuchen überprüfen, ob eine den Bedürfnissen der pflegebedürftigen Person entsprechende Pflege gegeben ist und erforderlichenfalls durch Information und Beratung zu deren Verbesserung beitragen. Dabei sollen nach Möglichkeit auch die an der konkreten Pflegesituation beteiligten Personen einbezogen werden. Solche Hausbesuche können auch auf Wunsch der pflegebedürftigen Person oder der Angehörigen durchgeführt werden.
 (2) Die Entscheidungsträger (§ 22) können pflegenden Angehörigen, die im Rahmen eines Hausbesuches gemäß Abs. 1 psychische Belastungen angegeben haben, als Beitrag zur Prävention und als weitere qualitätssichernde Maßnahme Unterstützungsgespräche anbieten.
+(3) Die Sozialversicherungsanstalt der Bauern ist ermächtigt, die für die Durchführung der Unterstützungsgespräche nach Abs. 2 notwendigen, personenbezogenen Daten zu verarbeiten. Folgende Datenarten werden dabei verarbeitet:
+- 1. personenbezogene Daten der pflegebedürftigen Person:
+  - a) Sozialversicherungsnummer,
+  - b) Pflegegeldstufe,
+  - c) Geburtsdatum,
+  - d) Geschlecht,
+  - e) Dauer der Pflege durch den Angehörigen,
+  - f) Dauer des Pflegegeldbezugs;
+- 2. personenbezogene Daten der Person, mit der das Unterstützungsgespräch geführt wird:
+  - a) Name,
+  - b) Sozialversicherungsnummer,
+  - c) Geburtsdatum,
+  - d) Geschlecht,
+  - e) Adresse (Bundesland),
+  - f) Datum und Ort des Gesprächs,
+  - g) angegebene psychische Belastungen,
+  - h) Objektressourcen,
+  - i) Lebensbedingungen und Umstände,
+  - j) persönliche Ressourcen,
+  - k) Energieressourcen,
+  - l) Ziele zur Entlastung der Situation,
+  - m) Empfehlungen durch Berater.
+(4) Die Sozialversicherungsanstalt der Bauern ist verpflichtet, die in Abs. 3 angeführten personenbezogenen Daten im Einzelfall der Anwendung Pflegegeldinformation – PFIF des Hauptverbandes der österreichischen Sozialversicherungsträger zur Selektionsmöglichkeit für weitere Qualitätssicherungsmaßnahmen und zur Besorgung der Statistik elektronisch zu übermitteln.
 
 ## § 33b
 <!-- {"label":"§ 33b","id":"NOR40019295","since":"2001-07-01","amended_by":"BGBl. I Nr. 69/2001"} -->
@@ -749,9 +803,9 @@ Der Vervielfachung sind die für das Jahr 2008 gebührenden Beträge zugrunde zu
 (7) Die Ausgleiche gemäß Abs. 1 sind mit Wirkung vom 1. Jänner 2016 von Amts wegen um 2% zu erhöhen und gemäß § 18 Abs. 4 auf Beträge von vollen 10 Cent zu runden. Der Vervielfachung sind die für das Jahr 2015 gebührenden Beträge zugrunde zu legen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12109806","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 45","id":"NOR40202372","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-§ 45. Zum Zwecke der Anrechnung gemäß § 7 dürfen die Daten von Anspruchsberechtigten nach den Versorgungsgesetzen von den Bundesämtern für Soziales und Behindertenwesen bzw. Ämtern der Landesregierungen an die Entscheidungsträger nach diesem Bundesgesetz übermittelt werden. Diejenigen Daten, die von den Entscheidungsträgern nicht zur Feststellung der Anrechnung nach § 7 benötigt werden, sind nach Durchführung des Abgleichs zu löschen.
+§ 45. Zum Zwecke der Anrechnung gemäß § 7 dürfen die personenbezogenen Daten von Anspruchsberechtigten nach den Versorgungsgesetzen vom Bundesamt für Soziales und Behindertenwesen bzw. von den Ämtern der Landesregierungen an die Entscheidungsträger nach diesem Bundesgesetz übermittelt werden. Diejenigen personenbezogenen Daten, die von den Entscheidungsträgern nicht zur Feststellung der Anrechnung nach § 7 benötigt werden, sind nach Durchführung des Abgleichs zu löschen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40033662","since":"2002-08-14","amended_by":"BGBl. I Nr. 138/2002"} -->
