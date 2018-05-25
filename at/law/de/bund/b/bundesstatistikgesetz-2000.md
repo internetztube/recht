@@ -29,13 +29,13 @@ language_status: "official"
 § 2. Die Bundesstatistik umfaßt die Erstellung von Statistiken aller Art, einschließlich der damit zusammenhängenden Analysen, Prognosen und statistischen Modelle, die über die Interessen eines einzelnen Landes hinausgehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40112751","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40202883","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieses Bundesgesetzes bedeuten:
 - 1. Statistik: Quantitative Beschreibung und Beurteilung von Massenerscheinungen;
 - 2. Masse: Summe der statistischen Einheiten, über die eine statistische Untersuchung gemacht wird;
-- 3. Statistische Einheiten: Elemente, auf die sich statistische Erhebungen beziehen;
+- 3. Statistische Einheit: Grundbeobachtungseinheit gemäß Art. 3 Z 6 der Verordnung (EG) Nr. 223/2009 über europäische Statistiken und zur Aufhebung der Verordnung (EG, Euratom) Nr. 1101/2008 über die Übermittlung von unter die Geheimhaltungspflicht fallenden Informationen an das Statistische Amt der Europäischen Gemeinschaften, der Verordnung (EG) Nr. 322/97 über die Gemeinschaftsstatistiken und des Beschlusses 89/382/EWG, Euratom des Rates zur Einsetzung eines Ausschusses für das Statistische Programm der Europäischen Gemeinschaften, ABl. Nr. L 87 vom 31.3.2009 S. 164.
 - 4. Erhebungsmerkmale: Eigenschaften der statistischen Einheiten, die für die Erstellung einer bestimmten Statistik erhoben werden;
 - 5. Erstellung von Statistiken: Gesamtheit der zur Erhebung, Speicherung, Verarbeitung, Aufbereitung, Analyse, Verbreitung und Bereithaltung der statistischen Informationen erforderlichen Tätigkeiten;
 - 6. Verlaufsstatistik: Statistik, bei der bestimmte Daten von statistischen Einheiten zu verschiedenen Zeitpunkten erhoben und so verarbeitet werden, daß zeitliche Veränderungen der Merkmale der Einheit feststellbar sind;
@@ -47,8 +47,7 @@ language_status: "official"
 - 12. Periodizität der statistischen Erhebung: Zeitabstände der Datenerhebung;
 - 13. Auskunftspflichtige: Personen, die für eine statistische Einheit auskunftspflichtig sind;
 - 14. Betroffene: natürliche und juristische Personen, deren Merkmale erhoben werden;
-- 15. Personenbezogene, nicht personenbezogene Daten:
-Personenbezogen sind Daten, wenn die Identität der Betroffenen für das Organ der Bundesstatistik bestimmt oder bestimmbar ist. Nicht personenbezogen sind Daten, wenn die Identität der Betroffenen mit Mitteln, die vernünftigerweise angewendet werden könnten, nicht mehr bestimmt werden kann.
+- 15. Vertrauliche Daten: Daten gemäß Art. 3 Z 7 der Verordnung (EG) Nr. 223/2009 über die Gemeinschaftsstatistiken;
 - 16. Statistikdaten: Daten, die im Zuge einer statistischen Erhebung bei einer Einrichtung angefallen sind, die auf Grund eines Rechtsaktes gemäß § 4 Abs. 1 Z 1 oder eines Bundesgesetzes zur Wahrnehmung von statistischen Aufgaben berufen ist;
 - 17. Verwaltungsdaten: Daten, die bei Stellen in Wahrnehmung von bundes- oder landesgesetzlich übertragenen Aufgaben oder in Vollziehung unmittelbar anwendbarer gemeinschaftsrechtlicher Vorschriften angefallen sind;
 - 18. Öffentliche Register: Register, die auf Grund bundesgesetzlicher Bestimmungen der öffentlichen Einsicht unterliegen;
@@ -58,7 +57,7 @@ Personenbezogen sind Daten, wenn die Identität der Betroffenen für das Organ d
   - b. ohne Wohnsitz, gewöhnlichem Aufenthalt, Sitz oder Geschäftsleitung in Österreich, die Einkünfte gemäß § 98 Abs. 1 Z 1 bis 3 und 6 EStG 1988 erzielen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40112752","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40202884","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Angeordnete Statistiken und Erhebungen**
 § 4. (1) Die Organe der Bundesstatistik haben die Statistiken zu erstellen und die statistischen Erhebungen durchzuführen, die
@@ -74,7 +73,7 @@ Personenbezogen sind Daten, wenn die Identität der Betroffenen für das Organ d
 - 5. ob die Erhebung in Form einer Vollerhebung (§ 3 Z 9) oder unter Festlegung der Kriterien für die Bestimmung der Stichprobengröße (§ 7) in Form einer Stichprobenerhebung (§ 3 Z 10) zu erfolgen hat;
 - 6. Kontinuität (§ 3 Z 11);
 - 7. Periodizität (§ 3 Z 12);
-- 8. welche Daten von welchen Personenkreisen personenbezogen und welche anonymisiert zu erheben sind;
+- 8. welche Daten von welchen Personenkreisen personenbezogen bzw. welche Daten von welchen Unternehmenskreisen unternehmensbezogen und welche anonymisiert zu erheben sind;
 - 9. Art der Erhebung (§ 6);
 - 10. Mitwirkungspflichten der Auskunftspflichtigen (§ 9);
 - 11. Mitwirkungspflichten der registerführenden Stellen und der Inhaber von Verwaltungs- und Statistikdaten (§ 10);
@@ -83,20 +82,20 @@ Personenbezogen sind Daten, wenn die Identität der Betroffenen für das Organ d
 (5) Soweit in Verordnungen auf das „Güterverzeichnis für den produzierenden Bereich ÖPRODCOM“, die „Systematik der Wirtschaftstätigkeiten ÖNACE“, die „Grundsystematik der Güter ÖCPA“ und andere Nomenklaturen zur Klassifizierung von Waren, Dienstleistungen oder Unternehmen Bezug genommen wird, kann der nach § 8 zuständige Bundesminister auf die entsprechenden Verzeichnisse und Systematiken verweisen, die zum Zeitpunkt der Erlassung der Verordnung von der Bundesanstalt Statistik Österreich zur öffentlichen Einsicht während der Amtsstunden aufgelegt und im Internet veröffentlicht sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40112753","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40202885","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Zulässigkeit der Anordnung von personenbezogenen Erhebungen**
-§ 5. (1) Durch Verordnung darf eine personenbezogene Erhebung nur über jene Gegenstände angeordnet werden,
+**Zulässigkeit der Anordnung von personenbezogenen und unternehmensbezogenen Erhebungen**
+§ 5. (1) Durch Verordnung darf eine Erhebung von personenbezogenen und unternehmensbezogenen Daten nur über jene Gegenstände angeordnet werden,
 - 1. die in einer Anordnung gemäß § 4 Abs. 1 Z 1 oder Z 2 oder
 - 2. die in der Anlage I zu diesem Bundesgesetz angeführt sind.
-(2) In den Fällen des Abs. 1 ist die Anordnung einer personenbezogenen Erhebung durch Verordnung im übrigen nur dann zulässig, wenn dies für einen der folgenden Zwecke unerläßlich ist:
+(2) In den Fällen des Abs. 1 ist die Anordnung der Erhebung von personenbezogenen und unternehmensbezogenen Daten durch Verordnung im Übrigen nur dann zulässig, wenn dies für einen der folgenden Zwecke unerlässlich ist:
 - 1. Überprüfung der Erfüllung der Auskunftspflicht;
 - 2. Berichtigung oder Vervollständigung von Auskünften;
 - 3. Zusammenführung von Daten über dieselbe statistische Einheit bei einer statistischen Erhebung, die auf verschiedene Arten (§ 6) erfolgt;
 - 4. Erstellung, Ergänzung und Berichtigung des Registers gemäß § 25a;
 - 5. Erstellung von Verlaufsstatistiken auf Grund einer Anordnung gemäß § 4 Abs. 1 Z 1 oder 2;
 - 6. Sicherstellung der Prüftätigkeit internationaler Organe, die von diesen auf Grund eines völkerrechtlich verbindlichen internationalen Rechtsaktes vorgenommen werden kann;
-- 7. Entlastung der Respondenten bei wiederholten zeitnahen statistischen Erhebungen in der Art der Befragung über die gleichen Erhebungsmerkmale, soweit nicht sensible Daten im Sinne des § 4 Z 2 des Datenschutzgesetzes 2000 erhoben werden;
+- 7. Entlastung der Respondenten bei wiederholten zeitnahen statistischen Erhebungen in der Art der Befragung über die gleichen Erhebungsmerkmale, soweit keine personenbezogenen Daten im Sinn der Art. 9 und 10 der Verordnung (EU) Nr. 679/2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 27.04.2016 S. 1, erhoben werden;
 - 8. Erstellung der Volkswirtschaftlichen Gesamtrechnungen.
 (3) Die Anordnung einer personenbezogenen Erhebung von Daten, aus denen die rassische und ethnische Herkunft, politische Meinungen, religiöse oder philosophische Überzeugungen oder die Gewerkschaftszugehörigkeit hervorgehen, sowie von Daten über die Gesundheit oder das Sexualleben durch Verordnung ist unzulässig. Die personenbezogene Erhebung derartiger Daten bedarf einer ausdrücklichen Anordnung durch Bundesgesetz oder durch einen Rechtsakt gemäß § 4 Abs. 1 Z 1. Gleiches gilt für Daten, die für Zwecke
 - 1. des Schutzes der verfassungsmäßigen Einrichtungen der Republik Österreich oder
@@ -107,6 +106,7 @@ Personenbezogen sind Daten, wenn die Identität der Betroffenen für das Organ d
 erhoben wurden.
 (4) Weiters darf durch Verordnung die personenbezogene Erhebung von Verwaltungsdaten, die einer ausdrücklichen gesetzlichen Weitergabebeschränkung unterliegen, nicht angeordnet werden.
 (5) Die Erhebung personenbezogener Daten darf durch Verordnung nur dann angeordnet werden, wenn der dadurch bewirkte Eingriff in das Grundrecht auf Datenschutz gegenüber der gesellschaftlichen oder wirtschaftlichen Bedeutung des mit der statistischen Erhebung angestrebten Zweckes verhältnismäßig ist.
+(6) Die personenbezogen und unternehmensbezogen erhobenen Daten gelten für die Organe der Bundesstatistik als vertrauliche Daten gemäß § 3 Z 15. Die zur Erfüllung unionsrechtlicher Verpflichtungen Österreichs im Bereich der Statistik notwendigen Datenverarbeitungen erfüllen die Voraussetzungen des Art. 35 Abs. 10 der Datenschutz-Grundverordnung für einen Entfall der Datenschutz-Folgenabschätzung.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40124811","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -134,11 +134,11 @@ erhoben wurden.
 (4) Bei Erhebungen gemäß § 6 Abs. 1 Z 1, 2 oder 3 kann anstelle einer Stichprobenerhebung eine Vollerhebung durchgeführt werden, wenn eine Stichprobenziehung auf Grund des damit verbundenen Aufwandes nicht zweckmäßig ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40042661","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 8","id":"NOR40202886","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Anordnungen durch Verordnung**
 § 8. (1) Die Verordnungen gemäß § 4 Abs. 3 und 4 sowie §§ 5 bis 7 sind von dem nach dem Gegenstand der Erhebung gemäß § 2 Abs. 1 Z 2 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, zuständigen Bundesminister zu erlassen. Sind nach dem Gegenstand der Erhebung auf Grund des Bundesministeriengesetzes 1986 mehrere Bundesminister zuständig, so ist die Verordnung von diesen gemeinsam zu erlassen. Ist die betreffende Statistik oder die statistische Erhebung von der Bundesanstalt „Statistik Österreich“ zu erstellen oder durchzuführen, bedarf es außerdem des Einvernehmens mit dem Bundeskanzler.
-(2) Vor Erlassung von Verordnungen gemäß § 5 Abs. 1 Z 2 ist der Datenschutzrat zu hören.
+(2) Vor Erlassung von Verordnungen gemäß § 5 Abs. 1 Z 2, die die Erhebung von personenbezogenen Daten vorsehen, ist der Datenschutzrat zu hören.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12067241","since":"2000-01-01"} -->
@@ -196,18 +196,19 @@ erhoben wurden.
 (2) Bei der Erstellung der Unterlagen für Erhebungen gemäß § 6 Abs. 1 Z 5 ist auf eine möglichst geringe Belastung und auf die Besonderheiten der zu Befragenden (zB Branche, Betriebsgröße) Bedacht zu nehmen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40112755","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40202887","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Anonymisierung von personenbezogen Daten**
-§ 15. (1) Wurden Daten personenbezogen erhoben, sind die Identitätsdaten des Betroffenen unverzüglich zu beseitigen und bei Daten natürlicher Personen durch das bereichsspezifische Personenkennzeichen Amtliche Statistik (bPK-AS) zu ersetzen, sobald sie nicht mehr aus den in § 5 Abs. 2 genannten Gründen oder für eine weitere angeordnete statistische Erhebung erforderlich sind. Die Bundesanstalt darf keine Aufzeichnungen führen, aus denen hervorgeht, welcher Person welches bPK-AS zuzuordnen ist. Bei Daten von Unternehmen sind die Identitätsdaten durch die Unternehmenskennzahl zu ersetzen, die durch nicht-umkehrbare Ableitungen aus der Kennziffer des Unternehmensregisters (§ 25 Abs. 1 Z 7) zu bilden ist. Diese Daten dürfen nur für Zwecke gemäß § 26 verwendet werden.
-(2) Ist die Beibehaltung des Personenbezuges nur mehr aus den Gründen des § 5 Abs. 2 Z 5, 6 oder 7 unerläßlich, so ist die Identität der Betroffenen zu verschlüsseln:
+**Pseudonymisierung und Verschlüsselung**
+§ 15. (1) Wurden personenbezogene Daten natürlicher Personen erhoben, sind die Identitätsdaten von natürlichen Personen unverzüglich zu beseitigen und durch das bereichsspezifische Personenkennzeichen Amtliche Statistik (bPK-AS) zu ersetzen, sobald sie nicht mehr aus den in § 5 Abs. 2 genannten Gründen oder für eine weitere angeordnete statistische Erhebung erforderlich sind. Die Bundesanstalt darf keine Aufzeichnungen führen, aus denen hervorgeht, welcher natürlichen Person welches bPK-AS zuzuordnen ist. Art. 15, 16, 18 und 21 der Datenschutz-Grundverordnung finden auf diese Daten keine Anwendung.
+(2) Ist die Beibehaltung des Personenbezuges der betroffenen natürlichen Personen aus einem der Gründe gemäß § 5 Abs. 2 Z 5 bis 8 oder die Beibehaltung des Unternehmensbezugs für die Erstellung von Unternehmensstatistiken unerlässlich, ist die Identität der betroffenen Personen und Unternehmen zu verschlüsseln:
 - 1. im Fall des § 5 Abs. 2 Z 5 unmittelbar, nachdem die Daten in die Verlaufsstatistik aufgenommen worden sind;
 - 2. im Fall des § 5 Abs. 2 Z 6 unverzüglich, sobald nur mehr dieser Grund vorliegt;
 - 3. im Fall des § 5 Abs. 2 Z 7 unmittelbar, nachdem die Daten in die Statistik aufgenommen worden sind;
-- 4. im Fall des § 5 Abs. 2 Z 8 unmittelbar, nachdem die Daten in die Berechnungen der volkswirtschaftlichen Gesamtrechnung aufgenommen worden sind.
-(3) Die gemäß Abs. 2 verschlüsselten Daten sind getrennt vom Schlüssel so aufzubewahren, daß die schutzwürdigen Geheimhaltungsinteressen der Betroffenen nicht gefährdet sind. Der Personenbezug dieser Daten darf nur dann hergestellt werden, wenn dies zur Fortsetzung der Verlaufsstatistik oder für eine konkrete Prüftätigkeit gemäß § 5 Abs. 2 Z 6 oder für eine neuerliche Erhebung gemäß § 5 Abs. 2 Z 7 oder für Revisionen der Berechnungen der volkswirtschaftlichen Gesamtrechnung gemäß § 5 Abs. 2 Z 8 erforderlich ist.
-(4) Eine Verschlüsselung gemäß Abs. 2 Z 1 kann unterbleiben, wenn nach dem die Verlaufsstatistik anordnenden Bundesgesetz oder Rechtsakt gemäß § 4 Abs. 1 Z 1 die Beibehaltung des Personenbezugs zulässig ist.
-(5) Die in den Registern gemäß §§ 25 und 25a enthaltenen personenbezogenen Daten sind unverzüglich zu löschen, sobald diese für die in diesen Bestimmungen angeführten Zwecke nicht mehr benötigt werden, spätestens jedoch 30 Jahre nach Wegfall der Unternehmenseigenschaft gemäß § 3 Z 20.
+- 4. im Fall des § 5 Abs. 2 Z 8 unmittelbar, nachdem die Daten in die Berechnungen der volkswirtschaftlichen Gesamtrechnung aufgenommen worden sind;
+- 5. im Fall von Unternehmensstatistiken unmittelbar nach Erstellung der jeweiligen Unternehmensstatistik.
+(3) Die gemäß Abs. 2 verschlüsselten Daten sind getrennt vom Schlüssel so aufzubewahren, dass die berechtigten Interessen der betroffenen natürlichen Personen und Unternehmen nicht gefährdet sind. Der Personenbezug und Unternehmensbezug dieser Daten darf nur dann hergestellt werden, wenn dies zur Fortsetzung der Verlaufsstatistik oder für eine konkrete Prüftätigkeit gemäß § 5 Abs. 2 Z 6 oder für eine neuerliche Erhebung gemäß § 5 Abs. 2 Z 7 oder für Revisionen der Berechnungen der volkswirtschaftlichen Gesamtrechnung gemäß § 5 Abs. 2 Z 8 oder für eine weiterführende Unternehmensstatistik erforderlich ist.
+(4) Eine Verschlüsselung gemäß Abs. 2 Z 1 kann unterbleiben, wenn nach dem die Verlaufsstatistik anordnenden Bundesgesetz oder Rechtsakt gemäß § 4 Abs. 1 Z 1 die Beibehaltung des Personenbezugs oder Unternehmensbezugs zulässig ist.
+(5) Die in den Registern gemäß §§ 25 und 25a enthaltenen personenbezogenen und unternehmensbezogenen Daten sind unverzüglich zu löschen, sobald diese für die in diesen Bestimmungen angeführten Zwecke nicht mehr benötigt werden, spätestens jedoch 30 Jahre nach Wegfall der Unternehmenseigenschaft gemäß § 3 Z 20.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40112756","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
@@ -218,12 +219,12 @@ erhoben wurden.
 (3) Sofern in einem Rechtsakt gemäß § 4 Abs. 1 Z 1 oder Bundesgesetz nichts anderes bestimmt ist, dürfen personenbezogene Daten nur für Zwecke gemäß § 5 Abs. 2 und § 25a Abs. 3 verwendet werden, es sei denn, der Betroffene hat ausdrücklich einer anderen Verwendung zugestimmt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12067249","since":"2000-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40202888","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Statistikgeheimnis**
-§ 17. (1) Daten dürfen in personenbezogener Form nur entsprechend § 16 Abs. 3 verwendet werden. Sie dürfen insbesondere nicht in der Weise ausgewertet werden, daß das Zutreffen von Merkmalen personenbezogen dargestellt wird.
-(2) Die Organe der Bundesstatistik dürfen personenbezogene Daten an Dritte nur übermitteln, wenn Rechtsakte gemäß § 4 Abs. 1 Z 1 oder bundesgesetzliche Bestimmungen dies vorsehen oder der Betroffene ausdrücklich und unmißverständlich der Übermittlung zugestimmt hat.
-(3) Die mit Aufgaben der Bundesstatistik betrauten Personen sind über alle personenbezogenen Daten, die ihnen in Wahrnehmung dieser Tätigkeit, und über alle Tatsachen, die ihnen bei der statistischen Erhebung zur Kenntnis gelangt sind, zur Verschwiegenheit verpflichtet. Bei der Wahrnehmung der Aufgaben der Bundesstatistik sind sie Beamte im Sinne des § 74 des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974.
+§ 17. (1) Personenbezogene und unternehmensbezogene Daten dürfen nur entsprechend § 16 Abs. 3 verarbeitet werden. Sie dürfen insbesondere nicht in der Weise ausgewertet werden, dass das Zutreffen von Merkmalen personenbezogen oder unternehmensbezogen dargestellt wird.
+(2) Die Organe der Bundesstatistik dürfen personenbezogene und unternehmensbezogene Daten an Dritte nur übermitteln, wenn Rechtsakte gemäß § 4 Abs. 1 Z 1 oder bundesgesetzliche Bestimmungen dies vorsehen oder der Betroffene ausdrücklich und unmißverständlich der Übermittlung zugestimmt hat.
+(3) Die mit Aufgaben der Bundesstatistik betrauten Personen sind über alle personenbezogenen und unternehmensbezogenen Daten, die ihnen in Wahrnehmung dieser Tätigkeit, und über alle Tatsachen, die ihnen bei der statistischen Erhebung zur Kenntnis gelangt sind, zur Verschwiegenheit verpflichtet. Bei der Wahrnehmung der Aufgaben der Bundesstatistik sind sie Beamte im Sinne des § 74 des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974.
 (4) Das Statistikgeheimnis gilt als Amtsgeheimnis gemäß § 310 StGB.
 
 ## § 18
@@ -314,7 +315,7 @@ Die Übermittlung der Daten gemäß Z 2 kann auch gegen Ersatz der jeweils anfal
 (6) Die Tätigkeiten der Anstalt auf Grund dieses Bundesgesetzes unterliegen nicht den Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12067256","since":"2000-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40202889","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Besondere Grundsätze bei der Aufgabenwahrnehmung**
 § 24. Die Bundesanstalt hat bei der Wahrnehmung der Aufgaben gemäß § 23 Abs. 1 und 2 neben den Grundsätzen gemäß § 14 Abs. 1 insbesondere noch folgende Grundsätze zu beachten:
@@ -324,7 +325,7 @@ Die Übermittlung der Daten gemäß Z 2 kann auch gegen Ersatz der jeweils anfal
 - 4. Sicherstellung einer möglichst hohen Aktualität der Statistiken;
 - 5. Minimierung der Belastung und ausreichende Information der Betroffenen und Auskunftspflichtigen;
 - 6. Wahrung der Grundsätze der Veröffentlichung gemäß § 30;
-- 7. Vertraulichkeit von personenbezogenen Daten.
+- 7. Geheimhaltung von vertraulichen Daten.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40112759","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
@@ -350,10 +351,10 @@ Die Bundesministerin für Inneres hat die Daten gemäß Abs. 1 Z 1, 2 und 4 alle
 (6) Die Bundesanstalt hat den Einrichtungen des Bundes, der Länder, Gemeinden, den Sozialversicherungsträgern und gesetzlichen Interessensvertretungen und insbesondere der Einrichtung des Bundes, die für den Betrieb des Unternehmensserviceportals für Zwecke des EGovernments zuständig ist, auf deren Verlangen den Online-Zugriff auf die Daten des Unternehmensregisters gemäß Abs. 1 Z 1 bis 5 und 7 einzuräumen, soweit dies zur Wahrnehmung gesetzlich übertragener Aufgaben erforderlich ist und dies verwaltungsökonomischen Zwecken dient. Auf die Daten gemäß Abs. 1 Z 6 darf nur den für die Durchführung der betreffenden Verfahren zuständigen Behörden und der für den Betrieb des Unternehmensserviceportals zuständigen Einrichtung der Zugriff gewährt werden. Der Online-Zugriff ist unentgeltlich mit Ausnahme der der Bundesanstalt anfallenden Implementierungskosten für die Einrichtung dieses Zugriffes.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40112771","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
+<!-- {"label":"§ 25a","id":"NOR40202890","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Register der statistischen Einheiten**
-§ 25a. (1) Die Bundesanstalt hat für Zwecke der Statistik ein Register der statistischen Einheiten mit den Daten des Unternehmensregisters gemäß § 25 Abs. 1 und mit folgenden Daten der Unternehmen, ihrer Betriebe und Arbeitsstätten sowie jener juristischen Personen, Einrichtungen, Arbeitsgemeinschaften und Forschungsstätten, die nicht dem Unternehmensregister zugehören, deren Merkmale aber für Statistiken zu erheben sind (sonstige statistische Einheiten), personenbezogen zu führen:
+§ 25a. (1) Die Bundesanstalt hat für Zwecke der Statistik ein Register der statistischen Einheiten mit den Daten des Unternehmensregisters gemäß § 25 Abs. 1 und mit folgenden Daten der Unternehmen, ihrer Betriebe und Arbeitsstätten sowie jener juristischen Personen, Einrichtungen, Arbeitsgemeinschaften und Forschungsstätten, die nicht dem Unternehmensregister zugehören, deren Merkmale aber für Statistiken zu erheben sind (sonstige statistische Einheiten), personenbezogen und unternehmensbezogen zu führen:
 - 1. Identifikationsmerkmale der Betriebe und Arbeitsstätten und Zugehörigkeit zum Unternehmen und der sonstigen statistischen Einheiten;
 - 2. Adressmerkmale der Betriebe, Arbeitsstätten und der sonstigen statistischen Einheiten;
 - 3. Systematikmerkmale (zB ÖNACE-Code);
@@ -365,25 +366,27 @@ Die Bundesministerin für Inneres hat die Daten gemäß Abs. 1 Z 1, 2 und 4 alle
 - 9. Referenzmerkmale zu den für die statistischen Zwecke verwendeten Datenquellen;
 - 10. Versand- und Auskunftsmerkmale.
 (2) Der Bundesanstalt sind zur Aufnahme in das Register folgende Daten und deren Änderungen (Berichtigungen, Löschungen) auf elektronischem Wege über eine von der Bundesanstalt definierte Schnittstelle oder im Wege einer von der Bundesanstalt bereitgestellten Online-Applikation auf Verlangen der Bundesanstalt unverzüglich und unentgeltlich zu übermitteln:
-- 1. die Daten gemäß Abs. 1 Z 4 vom Hauptverband der Sozialversicherungsträger;
+- 1. die Daten gemäß Abs. 1 Z 4 vom Hauptverband der Sozialversicherungsträger (Anm. 1);
 - 2. die Daten gemäß Abs. 1 Z 6 von den Finanzbehörden des Bundes.
-(3) Die Bundesanstalt darf zur Erstellung, laufenden Ergänzung und Berichtigung der Daten des Registers personenbezogene Daten aus öffentlichen Registern, statistischen Erhebungen und die gemäß § 10 Abs. 1 zu diesem Zweck zu übermittelnden Verwaltungsdaten heranziehen. Die Personen, die für einen der in diesen Registern enthaltenen Betroffenen auskunftspflichtig sind, haben auf Befragen der Bundesanstalt über die Richtigkeit und Vollständigkeit der in diesen Registern enthaltenen Daten Auskunft zu geben, wenn diesbezüglich begründete Zweifel bestehen und die Richtigstellung oder Vervollständigung nicht auf eine andere Weise rechtzeitig möglich ist.
+(3) Die Bundesanstalt darf zur Erstellung, laufenden Ergänzung und Berichtigung der Daten des Registers personenbezogene und unternehmensbezogene Daten aus öffentlichen Registern, statistischen Erhebungen und die gemäß § 10 Abs. 1 zu diesem Zweck zu übermittelnden Verwaltungsdaten heranziehen. Die Personen, die für einen der in diesen Registern enthaltenen Betroffenen auskunftspflichtig sind, haben auf Befragen der Bundesanstalt über die Richtigkeit und Vollständigkeit der in diesen Registern enthaltenen Daten Auskunft zu geben, wenn diesbezüglich begründete Zweifel bestehen und die Richtigstellung oder Vervollständigung nicht auf eine andere Weise rechtzeitig möglich ist.
 (4) Die Bundesanstalt darf die Daten des Registers nach Bedarf für statistische Zwecke nutzen.
+(__________________
+Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40112760","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
+<!-- {"label":"§ 26","id":"NOR40202891","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Sonstige Register**
-§ 26. (1) Die Bundesanstalt darf, allenfalls fachstatistisch gegliedert, die gemäß § 15 Abs. 1 nach Beseitigung der Identitätsdaten mit dem bPK-AS oder der Unternehmenskennzahl verknüpften Daten in Registern für die Erstellung von Statistiken, Auswertungen, Analysen, Prognosen und statistischen Modellen im Rahmen der Aufgaben gemäß §§ 23 und 29 verwenden. Die Daten sind unverzüglich zu löschen, wenn sie für diese Zwecke nicht mehr benötigt werden.
+§ 26. (1) Die Bundesanstalt darf, allenfalls fachstatistisch gegliedert, die gemäß § 15 Abs. 1 nach Beseitigung der Identitätsdaten mit dem bPK-AS oder einer gemäß § 15 Abs. 2 Z 5 verschlüsselten Unternehmenskennzahl verknüpften Daten in Registern für die Erstellung von Statistiken, Auswertungen, Analysen, Prognosen und statistischen Modellen im Rahmen der Aufgaben gemäß §§ 23 und 29 verwenden. Die Daten sind unverzüglich zu löschen, wenn sie für diese Zwecke nicht mehr benötigt werden.
 (2) Bestimmungen über Register in Rechtsakten gemäß § 4 Abs. 1 Z 1 oder in Bundesgesetzen werden durch Abs. 1 nicht berührt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12067259","since":"2000-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40202892","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Heranziehung Dritter zur Erstellung von Statistiken**
 § 27. (1) Die Bundesanstalt ist ermächtigt, durch Vertrag geeignete Personen und Einrichtungen zur Erstellung von Statistiken, insbesondere auch mit der Durchführung von statistischen Erhebungen, zu beauftragen, wenn dies aus Gründen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit geboten ist und dem weder schutzwürdige Interessen der Betroffenen noch öffentliche Interessen entgegenstehen.
-(2) Eine Beauftragung gemäß Abs. 1 ist nur zulässig, wenn die Einhaltung des Statistikgeheimnisses und des Datenschutzes sichergestellt ist. Im Zuge dieses Auftrages erhobene oder von der Bundesanstalt bereitgestellte personenbezogene Daten darf der Auftragnehmer weder Dritten übermitteln noch für eigene Zwecke verwenden, es sei denn, die Verwendung für eigene Zwecke ist auf Grund bundesgesetzlicher Bestimmungen zulässig. Die Verwendung von nicht personenbezogenen Daten bedarf einer entsprechenden Vereinbarung mit der Bundesanstalt.
-(3) Die Bestimmungen des Datenschutzgesetzes über die Heranziehung von Dienstleistern bleiben unberührt.
+(2) Eine Beauftragung gemäß Abs. 1 ist nur zulässig, wenn die Einhaltung des Statistikgeheimnisses und des Datenschutzes sichergestellt ist. Im Zuge dieses Auftrages erhobene oder von der Bundesanstalt bereitgestellte personenbezogene und unternehmensbezogene Daten darf der Auftragnehmer weder Dritten übermitteln noch für eigene Zwecke verwenden, es sei denn, die Verwendung für eigene Zwecke ist auf Grund bundesgesetzlicher Bestimmungen zulässig. Die Verwendung von nicht personenbezogenen und nicht unternehmensbezogenen Daten bedarf einer entsprechenden Vereinbarung mit der Bundesanstalt.
+(3) Die gemäß Abs. 1 zu Erhebungen herangezogenen Personen und Einrichtungen gelten als Auftragsverarbeiter gemäß Art. 4 Z 8 der Datenschutz-Grundverordnung.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40124812","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -419,12 +422,12 @@ Die Bundesministerin für Inneres hat die Daten gemäß Abs. 1 Z 1, 2 und 4 alle
 (5) Bei den Veröffentlichungen gemäß Abs. 1 bis 4 ist § 19 Abs. 2 und 3 zu beachten.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40112763","since":"2009-12-17","amended_by":"BGBl. I Nr. 125/2009"} -->
+<!-- {"label":"§ 31","id":"NOR40202893","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Zugang der Wissenschaft zu Statistikdaten**
-§ 31. (1) Die Bundesanstalt „Statistik Österreich“ kann fachlich geeigneten Personen und wissenschaftlichen Einrichtungen für wissenschaftliche Zwecke nach Vereinbarung der konkreten Anwendungsbereiche und eines angemessenen Kostenersatzes Zugang zu den nicht personenbezogenen statistischen Daten, die gemäß § 30 Abs. 2 nicht veröffentlicht sind, einräumen.
-(2) Die Bundesanstalt hat jedoch bei der Einräumung des Zugangs gemäß Abs. 1 durch Datensicherheitsmaßnahmen Vorsorge zu treffen, daß eine Ermittlung von personenbezogenen Daten mit Mitteln, die vernünftiger Weise angewendet werden können, und eine Abspeicherung von personenbezogenen statistischen Daten auf externe Datenträger nicht möglich ist.
-(3) Die Verwendung von personenbezogenen Statistikdaten ist auch für wissenschaftliche Zwecke unzulässig.
+§ 31. (1) Die Bundesanstalt „Statistik Österreich“ kann fachlich geeigneten Personen und wissenschaftlichen Einrichtungen für wissenschaftliche Zwecke nach Vereinbarung der konkreten Anwendungsbereiche und eines angemessenen Kostenersatzes Zugang zu den nicht personenbezogenen und nicht unternehmensbezogenen statistischen Daten, die gemäß § 30 Abs. 2 nicht veröffentlicht sind, einräumen.
+(2) Die Bundesanstalt hat jedoch bei der Einräumung des Zugangs gemäß Abs. 1 durch Datensicherheitsmaßnahmen Vorsorge zu treffen, daß eine Ermittlung von personenbezogenen und unternehmensbezogenen Daten mit Mitteln, die vernünftiger Weise angewendet werden können, und eine Abspeicherung von personenbezogenen und unternehmensbezogenen statistischen Daten auf externe Datenträger nicht möglich ist.
+(3) Die Verwendung von personenbezogenen und unternehmensbezogenen Statistikdaten ist auch für wissenschaftliche Zwecke unzulässig.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40124813","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -849,12 +852,12 @@ zu leisten; in den Folgejahren zuzüglich einer Valorisierung von 3%.
 § 67. Für Bestrafungen gemäß § 66 Abs. 1 ist in erster Instanz jene Bezirksverwaltungsbehörde zuständig, in deren Sprengel der Mitwirkungs- oder Auskunftspflichtige seinen Hauptwohnsitz hat, bei Fehlen eines Hauptwohnsitzes der sonstige Wohnsitz. Trifft die Mitwirkungs- oder Auskunftspflicht juristische Personen, Personengesellschaften des Handelsrechts oder eingetragene Erwerbsgesellschaften oder Unternehmungen, so ist für die örtliche Zuständigkeit deren Sitz maßgebend; bei Fehlen eines Sitzes der Ort, in dem hauptsächlich die Tätigkeit ausgeübt wird.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12067300","since":"2000-01-01"} -->
+<!-- {"label":"§ 68","id":"NOR40202894","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **5. Hauptstück**
 **Übergangs- und Schlußbestimmungen**
 **Abgrenzung zu sonstigen Bestimmungen**
-§ 68. (1) Die Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über die Zusammenarbeit im Bereich der Statistik, BGBl. Nr. 408/1985, und, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, das Datenschutzgesetz bleiben unberührt.
+§ 68. (1) Die Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über die Zusammenarbeit im Bereich der Statistik, BGBl. Nr. 408/1985, bleibt unberührt.
 (2) Die in anderen Bundesgesetzen enthaltenen Regelungen über die Erstellung von Statistiken bleiben unberührt.
 
 ## § 69

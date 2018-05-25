@@ -13,13 +13,13 @@ language_status: "official"
 # EU – Polizeikooperationsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40194000","since":"2017-07-27","amended_by":"BGBl. I Nr. 101/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40203043","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **1. Teil**
 **Allgemeines**
 **Anwendungsbereich**
 § 1. (1) Dieses Bundesgesetz regelt die polizeiliche Kooperation zwischen den Sicherheitsbehörden und Sicherheitsbehörden der anderen Mitgliedstaaten der Europäischen Union sowie die erforderlichen Konkretisierungen für die Kooperation mit der Agentur der Europäischen Union für die Zusammenarbeit auf dem Gebiet der Strafverfolgung (Europol) aufgrund der Verordnung (EU) 2016/794 über die Agentur der Europäischen Union für die Zusammenarbeit auf dem Gebiet der Strafverfolgung (Europol) und zur Ersetzung und Aufhebung der Beschlüsse 2009/371/JI, 2009/934/JI, 2009/935/JI, 2009/936/JI und 2009/968/JI, ABl. Nr. L 135 vom 24.05.2016 S. 53, (im Folgenden Europol-VO).
-(2) Soweit dieses Bundesgesetz nicht ausdrücklich anderes bestimmt, gelten das Bundesgesetz über die internationale polizeiliche Kooperation (Polizeikooperationsgesetz – PolKG), BGBl. I Nr. 104/1997, das Sicherheitspolizeigesetz (SPG), BGBl. Nr. 566/1991, das Informationssicherheitsgesetz (InfoSiG), BGBl. I Nr. 23/2002, das Amtshaftungsgesetz, BGBl. Nr. 20/1949, und das Datenschutzgesetz 2000 (DSG 2000), BGBl. I Nr. 165/1999. Die justizielle Zusammenarbeit nach dem Bundesgesetz über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union (EU-JZG), BGBl. I Nr. 36/2004, nach dem Auslieferungs- und Rechtshilfegesetz (ARHG), BGBl. Nr. 529/1979 oder nach zwischenstaatlichen Vereinbarungen bleibt unberührt.
+(2) Soweit dieses Bundesgesetz nicht ausdrücklich anderes bestimmt, gelten das Bundesgesetz über die internationale polizeiliche Kooperation (Polizeikooperationsgesetz – PolKG), BGBl. I Nr. 104/1997, das Sicherheitspolizeigesetz (SPG), BGBl. Nr. 566/1991, das Informationssicherheitsgesetz (InfoSiG), BGBl. I Nr. 23/2002, das Amtshaftungsgesetz, BGBl. Nr. 20/1949, und das Datenschutzgesetz (DSG), BGBl. I Nr. 165/1999. Die justizielle Zusammenarbeit nach dem Bundesgesetz über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union (EU-JZG), BGBl. I Nr. 36/2004, nach dem Auslieferungs- und Rechtshilfegesetz (ARHG), BGBl. Nr. 529/1979 oder nach zwischenstaatlichen Vereinbarungen bleibt unberührt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40113853","since":"2010-01-01"} -->
@@ -30,39 +30,39 @@ language_status: "official"
 - 2. Drittstaat: ein Staat, der nicht unter Z 1 fällt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40194001","since":"2017-07-27","amended_by":"BGBl. I Nr. 101/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40203044","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Haftung**
-§ 3. (1) Soweit durch unrichtige oder unrechtmäßige Verwendung von Daten durch Europol in Österreich ein Schaden entstanden ist, haftet der Bund nach den Bestimmungen des Amtshaftungsgesetzes mit der Maßgabe, dass in jedem Fall das Landesgericht für Zivilrechtssachen Wien in erster Instanz zuständig ist.
+§ 3. (1) Soweit durch unrichtige oder unrechtmäßige Verarbeitung von Daten durch Europol in Österreich ein Schaden entstanden ist, haftet der Bund nach den Bestimmungen des Amtshaftungsgesetzes mit der Maßgabe, dass in jedem Fall das Landesgericht für Zivilrechtssachen Wien in erster Instanz zuständig ist.
 (2) Der Bund hat einem Mitgliedstaat auf dessen Verlangen jenen Betrag zu erstatten, den der Mitgliedstaat an die Geschädigten zu leisten hatte, wenn österreichische Organe des öffentlichen Sicherheitsdienstes bei einem Einsatz in diesem Mitgliedstaat einen Schaden verursacht haben. Verursachen Organe von Sicherheitsbehörden anderer Mitgliedsstaaten in Österreich einen Schaden und hat der Bund Schadenersatz nach dem Amtshaftungsgesetz zu leisten, ist dieser Betrag von jenem Mitgliedstaat einzufordern, dessen Organe den Schaden verursacht haben; dies gilt nicht für vom Bund ersetzte Schäden, die das Organ bei seinem Einsatz bei Massenveranstaltungen, Katastrophen und schweren Unglücksfällen verursacht hat.
-(3) Soweit durch unrichtige oder unrechtmäßige Verwendung von Daten im Schengener Informationssystem durch seine Organe ein Schaden entstanden ist, haftet der Bund nach den Bestimmungen des Amtshaftungsgesetzes. Gleiches gilt für Schäden, die durch einen dem Bund zuzurechnenden Zugriff auf das Schengener Informationssystem verursacht worden sind. Soweit dem Bund aus dem Zugriff eines am Schengener Informationssystem teilnehmenden Staates auf das Schengener Informationssystem ein Schaden entstanden ist, hat der Bund bei diesem Mitgliedstaat Regress zu nehmen.
+(3) Soweit durch unrichtige oder unrechtmäßige Verarbeitung von Daten im Schengener Informationssystem durch seine Organe ein Schaden entstanden ist, haftet der Bund nach den Bestimmungen des Amtshaftungsgesetzes. Gleiches gilt für Schäden, die durch einen dem Bund zuzurechnenden Zugriff auf das Schengener Informationssystem verursacht worden sind. Soweit dem Bund aus dem Zugriff eines am Schengener Informationssystem teilnehmenden Staates auf das Schengener Informationssystem ein Schaden entstanden ist, hat der Bund bei diesem Mitgliedstaat Regress zu nehmen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40194002","since":"2017-07-27","amended_by":"BGBl. I Nr. 101/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40203045","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Verhältnis zu anderen Rechtsakten**
-§ 4. (1) Die Bestimmungen des 3. Teiles finden gegenüber den einzelnen Vertragsparteien des Prümer Vertrages, BGBl. III Nr. 159/2006, erst Anwendung, wenn diese ihren jeweiligen unionsrechtlichen Verpflichtungen aus dem Beschluss 2008/615/JI zur Vertiefung der grenzüberschreitenden Zusammenarbeit, insbesondere zur Bekämpfung des Terrorismus und der grenzüberschreitenden Kriminalität, Amtsblatt Nr. L 210 vom 6.8.2008, S. 1 -11 (Prüm-Beschluss), nachgekommen sind. Ab diesen jeweiligen Zeitpunkten sind die Bestimmungen des Prümer Vertrages hinsichtlich des Vergleiches von DNA-Profilen, der Gewinnung molekulargenetischen Materiales und der Übermittlung von DNA-Profilen, des Abrufes von daktyloskopischen Daten sowie des Abrufes von Daten aus Fahrzeugregistern nicht weiter anzuwenden. Der Bundesminister für Inneres hat diese Zeitpunkte im Bundesgesetzblatt kundzumachen.
+§ 4. (1) Die Bestimmungen des 3. Teiles finden gegenüber den einzelnen Vertragsparteien des Prümer Vertrages, BGBl. III Nr. 159/2006, erst Anwendung, wenn diese ihren jeweiligen unionsrechtlichen Verpflichtungen aus dem Beschluss 2008/615/JI zur Vertiefung der grenzüberschreitenden Zusammenarbeit, insbesondere zur Bekämpfung des Terrorismus und der grenzüberschreitenden Kriminalität, ABl. Nr. L 210 vom 6.8.2008 S. 1 (Prüm-Beschluss), nachgekommen sind. Ab diesen jeweiligen Zeitpunkten sind die Bestimmungen des Prümer Vertrages hinsichtlich des Vergleiches von DNA-Profilen, der Gewinnung molekulargenetischen Materiales und der Übermittlung von DNA-Profilen, des Abrufes von daktyloskopischen Daten sowie des Abrufes von Daten aus Fahrzeugregistern nicht weiter anzuwenden. Der Bundesminister für Inneres hat diese Zeitpunkte im Bundesgesetzblatt kundzumachen.
 (Anm.: Abs. 2 aufgehoben durch Art. 1 Z 6, BGBl. I Nr. 101/2017)
 (3) Der 5. Teil dieses Bundesgesetzes (Schengener Informationssystem) tritt ab dem Zeitpunkt in Kraft, der vom Rat mit Zustimmung aller Mitglieder, die die Regierungen der am SIS 1+ teilnehmenden Staaten vertreten, festgelegt wird. Mit diesem Zeitpunkt sind anstelle der Art. 64 und 92 bis 119 mit Ausnahme der Art. 92a und 102a des Schengener Übereinkommens die Bestimmungen dieses Bundesgesetzes anzuwenden. Der Bundesminister für Inneres hat diesen Zeitpunkt im Bundesgesetzblatt kundzumachen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40194003","since":"2017-07-27","amended_by":"BGBl. I Nr. 101/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40203046","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **2. Teil**
 **Europol**
 **Zuständige Stellen**
 § 5. (1) Der Nationalen Europol-Stelle obliegt der Zugriff auf die bei Europol gespeicherten Informationen und der Kontakt zu Europol. Die Nationale Europol-Stelle kann anderen Sicherheitsbehörden, Abgabenbehörden des Bundes und Finanzstrafbehörden direkte Kontakte mit Europol sowie die Abfrage von bei Europol gespeicherten Informationen erlauben, wobei festzulegen ist, ob ein Vollzugriff erforderlich ist oder aus dem Abfrageergebnis nur ersichtlich sein darf, ob eine angefragte Information bei Europol verfügbar ist oder nicht und weitere Informationen über die Nationale Europol-Stelle einzuholen sind.
-(2) Sind mindestens zwei Mitgliedstaaten betroffen, sind die Abgabenbehörden des Bundes und die Finanzstrafbehörden zur Vorbeugung und Bekämpfung von Kriminalitätsformen gemäß Anhang I der Europol-VO sowie damit im Zusammenhang stehender Straftaten (Art. 3 Europol-VO) berechtigt, vorhandene Informationen aus Abgaben- und Finanzstrafverfahren für die sich aus der Europol-VO ergebenden Zwecke an Europol zu übermitteln sowie bei Europol gespeicherte Informationen für Zwecke der Vorbeugung, Bekämpfung und Verfolgung von in die Ermittlungszuständigkeit der Abgabenbehörden und Finanzstrafbehörden fallenden Formen schwerer Kriminalität zu verwenden. Die Abgabenbehörden und Finanzstrafbehörden sind für Zwecke des bilateralen Informationsaustausches überdies berechtigt, sich auch bei nicht den Zielen von Europol unterfallenden Straftaten der Infrastruktur von Europol zu bedienen.
+(2) Sind mindestens zwei Mitgliedstaaten betroffen, sind die Abgabenbehörden des Bundes und die Finanzstrafbehörden zur Vorbeugung und Bekämpfung von Kriminalitätsformen gemäß Anhang I der Europol-VO sowie damit im Zusammenhang stehender Straftaten (Art. 3 Europol-VO) berechtigt, vorhandene Informationen aus Abgaben- und Finanzstrafverfahren für die sich aus der Europol-VO ergebenden Zwecke an Europol zu übermitteln sowie bei Europol gespeicherte Informationen für Zwecke der Vorbeugung, Bekämpfung und Verfolgung von in die Ermittlungszuständigkeit der Abgabenbehörden und Finanzstrafbehörden fallenden Formen schwerer Kriminalität zu verarbeiten. Die Abgabenbehörden und Finanzstrafbehörden sind für Zwecke des bilateralen Informationsaustausches überdies berechtigt, sich auch bei nicht den Zielen von Europol unterfallenden Straftaten der Infrastruktur von Europol zu bedienen.
 (3) Das Auskunftsrecht der betroffenen Person (Art. 36 Europol-VO) sowie das Recht auf Berichtigung, Löschung und Einschränkung (Art. 37 Europol-VO) ist im Wege der Nationalen Europol-Stelle geltend zu machen.
-(4) Nationale Kontrollbehörde (Art. 42 Abs. 1 Europol-VO) ist die Datenschutzbehörde (§ 35 DSG 2000).
+(4) Nationale Kontrollbehörde (Art. 42 Abs. 1 Europol-VO) ist die Datenschutzbehörde (§ 18 DSG).
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40194004","since":"2017-07-27","amended_by":"BGBl. I Nr. 101/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40203047","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Verwendung von Daten durch Sicherheitsbehörden**
-§ 6. (1) Die Sicherheitsbehörden sind ermächtigt, Daten, die von Europol oder im Wege von Europol übermittelt wurden, für Zwecke der Vorbeugung und Bekämpfung von Straftaten im Bereich organisierter Kriminalität, Terrorismus sowie anderen Formen schwerer Kriminalität sowie damit im Zusammenhang stehender Straftaten zu verwenden.
-(2) Ist die Verwendung der Daten an bestimmte Auflagen gebunden, darf von diesen Auflagen ohne Zustimmung der übermittelnden Stellen nicht abgegangen werden.
-(3) Die Verwendung von Daten für andere Zwecke, als zu denen sie übermittelt wurden, ist nur mit Zustimmung der übermittelnden Stelle zulässig. Ausgenommen davon ist die Verwendung zur Überprüfung der Rechtmäßigkeit der Verwendung dieser Daten.
+**Verarbeitung von Daten durch Sicherheitsbehörden**
+§ 6. (1) Die Sicherheitsbehörden sind ermächtigt, Daten, die von Europol oder im Wege von Europol übermittelt wurden, für Zwecke der Vorbeugung und Bekämpfung von Straftaten im Bereich organisierter Kriminalität, Terrorismus sowie anderen Formen schwerer Kriminalität sowie damit im Zusammenhang stehender Straftaten zu verarbeiten.
+(2) Ist die Verarbeitung der Daten an bestimmte Auflagen gebunden, darf von diesen Auflagen ohne Zustimmung der übermittelnden Stellen nicht abgegangen werden.
+(3) Die Verarbeitung von Daten für andere Zwecke, als zu denen sie übermittelt wurden, ist nur mit Zustimmung der übermittelnden Stelle zulässig. Ausgenommen davon ist die Verarbeitung zur Überprüfung der Rechtmäßigkeit der Verarbeitung dieser Daten.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40113871","since":"2010-01-01"} -->
@@ -85,9 +85,9 @@ language_status: "official"
 - 3. ihn als ein von inländischen Behörden ermitteltes Datum ausweist.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40113873","since":"2010-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40203048","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Verwendung der Daten der DNA-Analysedateien**
+**Verarbeitung der Daten der DNA-Analysedateien**
 § 22. (1) Der Bundesminister für Inneres hat den Nationalen Kontaktstellen der anderen Mitgliedstaaten zur Aufklärung und Verfolgung gerichtlich strafbarer Handlungen, die die Voraussetzungen für die Erlassung eines Europäischen Haftbefehles erfüllen, den Zugriff auf die DNA-Analysedatei im Datenfernverkehr in der Weise zu eröffnen, dass sie automatisiert alle in der DNA-Analysedatei (§ 21 Abs. 1) verarbeiteten DNA-Profile mit jeweils ihren national gespeicherten offenen Spuren vergleichen können. Ebenso ist ihnen die Möglichkeit einzuräumen, Personenprofile im Rahmen einer konkreten Ermittlung im Datenfernverkehr mit diesen DNA-Profilen zu vergleichen.
 (2) Der Bundesminister für Inneres ist ermächtigt, zur Aufklärung und Verfolgung von gerichtlich strafbaren Handlungen die in der DNA-Analysedatei verarbeiteten DNA-Profile im Wege des Datenfernverkehrs automatisiert mit allen in den Analysedateien der anderen Mitgliedstaaten verarbeiteten DNA-Profilen zu vergleichen. Personenprofile dürfen nur dann mit von Sicherheitsbehörden anderer Mitgliedstaaten verarbeiteten DNA-Profilen im Datenfernverkehr verglichen werden, wenn dies im konkreten Einzelfall erforderlich ist.
 (3) Stellen Sicherheitsbehörden anderer Mitgliedstaaten im Zuge eines automatisierten Vergleiches eine Übereinstimmung mit DNA-Profilen fest, so hat die Nationale Kontaktstelle der Nationalen Kontaktstelle des abrufenden Mitgliedstaats die DNA-Profile, mit denen Übereinstimmung festgestellt worden ist, und darüber hinaus nur eine zugehörige Kennung, die eine Zuordnung zu den Identitätsdaten eines bestimmten Menschen ermöglicht, auf automatisierte Weise zu übermitteln. Kann keine Übereinstimmung festgestellt werden, so ist die Nationale Kontaktstelle darüber ebenso auf automatisierte Weise zu informieren.
@@ -103,9 +103,9 @@ language_status: "official"
 (3) Von Maßnahmen nach Abs. 1 Betroffene sind zur Mitwirkung verpflichtet. § 77 SPG gilt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40113875","since":"2010-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40203049","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Verwendung daktyloskopischer Daten**
+**Verarbeitung daktyloskopischer Daten**
 § 24. (1) Der Bundesminister für Inneres hat den Nationalen Kontaktstellen der anderen Mitgliedstaaten zur Abwehr gefährlicher Angriffe und zur Aufklärung und Verfolgung gerichtlich strafbarer Handlungen den Zugriff auf die gemäß § 75 SPG verarbeiteten daktyloskopische Daten im Datenfernverkehr in der Weise zu eröffnen, dass sie automatisiert Personenprofile im Rahmen einer konkreten Ermittlung im Datenfernverkehr mit diesen daktyloskopischen Daten vergleichen können.
 (2) Der Bundesminister für Inneres ist ermächtigt, zur Abwehr gefährlicher Angriffe und zur Aufklärung und Verfolgung gerichtlich strafbarer Handlungen die von Sicherheitsbehörden ermittelten daktyloskopischen Daten mit jenen abzugleichen, die von den Sicherheitsbehörden anderer Mitgliedstaaten zu diesem Zweck verarbeitet werden. Kommt es bei einem solchen Abgleich zu einer Übereinstimmung, dürfen diese Daten und dazu gehörige Informationen von den Sicherheitsbehörden weiterverarbeitet werden.
 (3) Stellen Sicherheitsbehörden anderer Mitgliedstaaten eine Übereinstimmung mit daktyloskopischen Daten fest, so sind der Nationalen Kontaktstelle des abrufenden Mitgliedstaats die daktyloskopischen Daten, mit denen Übereinstimmung festgestellt worden ist, und darüber hinaus nur eine zugehörigen Kennung, die eine Zuordnung zu den Identitätsdaten eines bestimmten Menschen ermöglichen, auf automatisierte Weise zu übermitteln. Kann keine Übereinstimmung festgestellt werden, so ist die Nationale Kontaktstelle darüber ebenso auf automatisierte Weise zu informieren.
@@ -120,10 +120,10 @@ language_status: "official"
 (3) Die Sicherheitsbehörden sind zur Abwehr allgemeiner Gefahren und zur Aufklärung und Verfolgung von gerichtlich strafbaren Handlungen ermächtigt, im Wege des Bundesministers für Inneres Abfragen aus Fahrzeugregistern der anderen Mitgliedstaaten durchzuführen, wenn als Abfragekriterium ein vollständiges Kennzeichen oder eine vollständige Fahrgestellnummer verwendet wird.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40150487","since":"2014-01-01","amended_by":"BGBl. I Nr. 83/2013"} -->
+<!-- {"label":"§ 26","id":"NOR40203050","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Verwendung von Protokolldaten**
-§ 26. Protokolldaten nach §§ 22, 24 und 25 sind zwei Jahre aufzubewahren und nach Ablauf dieser Frist unverzüglich zu löschen. Sie dürfen ausschließlich zum Zwecke der Kontrolle der Verwendung von personenbezogenen Daten verwendet werden. Der Bundesminister für Inneres hat der Datenschutzbehörde auf deren Ersuchen Protokolldaten unverzüglich, spätestens jedoch innerhalb von vier Wochen nach Einlangen des Ersuchens zur Verfügung zu stellen.
+§ 26. Protokolldaten nach §§ 22, 24 und 25 sind zwei Jahre aufzubewahren und nach Ablauf dieser Frist unverzüglich zu löschen. Sie dürfen ausschließlich zum Zwecke der Kontrolle der Verarbeitung von personenbezogenen Daten verwendet werden. Der Bundesminister für Inneres hat der Datenschutzbehörde auf deren Ersuchen Protokolldaten unverzüglich, spätestens jedoch innerhalb von vier Wochen nach Einlangen des Ersuchens zur Verfügung zu stellen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40113878","since":"2010-01-01"} -->
@@ -195,12 +195,12 @@ zu verwenden.
 (2) Liegen Anhaltspunkte vor, wonach im VIS verarbeitete Daten unrichtig oder unrechtmäßig gespeichert sein könnten, so ist jene Stelle davon in Kenntnis zu setzen, die die Daten in das VIS eingegeben hat.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40190969","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 33","id":"NOR40203051","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **5. Teil**
 **Schengener Informationssystem**
 **Schengener Informationssystem**
-§ 33. (1) Der Bundesminister für Inneres führt als Auftraggeber im Sinne des § 4 DSG 2000 zum Zweck der Ausschreibung von Personen und Sachen eine zentrale Datenanwendung, das nationale Schengener Informationssystem (N.SIS II). Er hat diese Daten anderen Mitgliedstaaten im Wege des zentralen Schengener Informationssystems (zentrales SIS II) zur Verfügung zu stellen. Er ist ermächtigt, Ausschreibungen der zuständigen Stellen anderer Mitgliedstaaten im Wege des zentralen Schengener Informationssystems zu ermitteln und mit den anderen Daten im N.SIS II weiter zu verarbeiten und zu verwenden.
+§ 33. (1) Der Bundesminister für Inneres führt als Verantwortlicher im Sinne des § 36 Abs. 2 Z 8 DSG zum Zweck der Ausschreibung von Personen und Sachen eine zentrale Datenverarbeitung, das nationale Schengener Informationssystem (N.SIS II). Er hat diese Daten anderen Mitgliedstaaten im Wege des zentralen Schengener Informationssystems (zentrales SIS II) zur Verfügung zu stellen. Er ist ermächtigt, Ausschreibungen der zuständigen Stellen anderer Mitgliedstaaten im Wege des zentralen Schengener Informationssystems zu ermitteln und mit den anderen Daten im N.SIS II zu verarbeiten.
 (2) Im Schengener Informationssystem dürfen nur folgende Daten zu Personen verarbeitet werden:
 - 1. Familienname(n) und Vorname(n), Geburtsname(n) und frühere(r) Name(n) sowie Aliasnamen;
 - 2. besondere unveränderliche körperliche Merkmale;
@@ -216,11 +216,11 @@ zu verwenden.
 - 12. zu ergreifende Maßnahme;
 - 13. Verknüpfungen zu anderen Ausschreibungen im System;
 - 14. die Art der Straftat.
-(3) Fingerabdrücke und Lichtbilder dürfen nur zur Überprüfung der Identität nach einer alphanumerischen Abfrage verwendet werden. Darüber hinaus dürfen Fingerabdrücke, soweit die technischen und unionsrechtlichen Voraussetzungen dafür bestehen, auch als Auswahlkriterium für eine Abfrage verwendet werden.
+(3) Fingerabdrücke und Lichtbilder dürfen nur zur Überprüfung der Identität nach einer alphanumerischen Abfrage verarbeitet werden. Darüber hinaus dürfen Fingerabdrücke, soweit die technischen und unionsrechtlichen Voraussetzungen dafür bestehen, auch als Auswahlkriterium für eine Abfrage verarbeitet werden.
 (4) Ausschreibungen müssen jedenfalls die Angaben zu Abs. 2 Z 1, 4 und 12 und zutreffendenfalls Z 11 enthalten. Darüber hinaus sind alle in Abs. 2 genannten Datenarten anzuführen, soweit sie vorhanden sind.
 (5) Ausschreibungen im Schengener Informationssystem dürfen nur vorgenommen werden, wenn dies im Hinblick auf die Maßnahme unbedingt geboten erscheint (§ 29 SPG).
 (6) Abgesehen von den Sicherheitsbehörden und dem Bundesamt für Fremdenwesen und Asyl sowie unbeschadet der für die Abgabenbehörden im Bereich des Bundesministeriums für Finanzen nach sonstigen Rechtsvorschriften eingeräumten Abfrageberechtigungen darf eine Abfrageberechtigung im Wege des Datenfernverkehrs nur dem Bundesminister für Justiz sowie den ordentlichen Gerichten und Staatsanwaltschaften für Zwecke eines Strafverfahrens eingeräumt werden, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist.
-(7) Daten, die gemäß Abs. 1 verarbeitet werden, dürfen von Sicherheitsbehörden nicht an Behörden von Drittstaaten oder internationalen Organisationen weitergegeben werden.
+(7) Daten, die gemäß Abs. 1 verarbeitet werden, dürfen von Sicherheitsbehörden nicht an Behörden von Drittstaaten oder internationalen Organisationen übermittelt werden.
 (8) Über die in Abs. 2 genannten Datenarten hinaus dürfen keine personenbezogenen Daten verarbeitet werden, welche die rassische Herkunft, politische Anschauungen oder religiöse oder andere Überzeugungen erkennen lassen oder die Gesundheit oder das Sexualleben betreffen.
 
 ## § 34
@@ -325,10 +325,10 @@ zu verwenden.
 (4) Besteht die Möglichkeit, dass eine Person die tatsächlich Gegenstand einer Ausschreibung ist, mit einer Person, deren Identität missbraucht wurde, verwechselt wird, kann mit ausdrücklicher Zustimmung der betroffenen Person die Ausschreibung um deren Namen, besondere unveränderliche körperliche Merkmale, Geburtsdatum und –ort, Geschlecht, Lichtbild, Fingerabdruck, Staatsangehörigkeit und Daten von Ausweisdokumenten ergänzt werden. Betroffene sind auf diese Möglichkeit hinzuweisen. Ihre Daten dürfen nur zur Feststellung, dass sie von der Ausschreibung nicht betroffen sind, verwendet werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40113894","since":"2010-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR40203052","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Auskunftsrecht**
-§ 43. Im Falle einer Auskunft nach § 26 DSG 2000 dürfen Daten, die von einem anderen Mitgliedstaat eingegeben wurden, nur mitgeteilt werden, wenn dem Mitgliedstaat, der die Daten eingegeben hat, Gelegenheit zur Stellungnahme gegeben worden ist.
+§ 43. Im Falle einer Auskunft nach § 44 DSG dürfen Daten, die von einem anderen Mitgliedstaat eingegeben wurden, nur mitgeteilt werden, wenn dem Mitgliedstaat, der die Daten eingegeben hat, Gelegenheit zur Stellungnahme über das Vorliegen einer Voraussetzung gemäß § 43 Abs. 4 DSG gegeben worden ist.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40113895","since":"2010-01-01"} -->
