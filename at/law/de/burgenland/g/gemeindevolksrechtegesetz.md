@@ -50,6 +50,13 @@ Bei der Durchführung von Volksbefragungen und Volksabstimmungen haben die Gemei
 (1) Der Beginn und der Lauf einer in diesem Gesetz vorgesehenen Frist wird durch Samstage, Sonntage, Feiertage oder den Karfreitag nicht behindert. Fällt das Ende der Frist auf einen solchen Tag, ist der nächste Werktag als letzter Tag der Frist anzusehen.
 (2) Für die Berechnung der Fristen gilt § 32 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, zuletzt geändert mit Bundesgesetz BGBl. Nr. 471/1995. Die Tage des Postenlaufes werden in die Frist eingerechnet.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"LBG40020046","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
+
+**§ 4a**
+**Ausschluss des Widerspruchsrechts und des Rechts auf Einschränkung der Verarbeitung**
+Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Gesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 der Datenschutz-Grundverordnung. Darüber sind die betroffenen Personen in geeigneter Weise zu informieren.
+
 ## § 5
 <!-- {"label":"§ 5","id":"LBG40018492","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
 
@@ -808,9 +815,10 @@ Für die in den §§ 8 Abs. 3 lit. b und c, 49 Abs. 1 lit. a und b, 50 Abs. 2 li
 (3) Bei Übertretungen nach Abs. 1 lit. e können die betreffenden Stimmzettel für verfallen erklärt werden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"LBG40018493","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
+<!-- {"label":"§ 68","id":"LBG40020045","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 68**
 **Inkrafttreten, Außerkrafttreten**
 (1) § 67 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 18 Abs. 3.
 (2) § 5 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 83/2016 tritt mit Ablauf des in der nächsten, im Landesgesetzblatt kundgemachten Verordnung der Landesregierung über die Ausschreibung der allgemeinen Wahlen des Gemeinderats und des Bürgermeisters im Land Burgenland festgelegten Wahltags in Kraft.
+(3) § 4a in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.

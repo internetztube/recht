@@ -31,6 +31,13 @@ language_status: "official"
 **Wahlbehörden**
 Bei der Durchführung von Volksabstimmungen haben nach Maßgabe der Bestimmungen dieses Gesetzes die Landeswahlbehörde, die Kreiswahlbehörden, die Bezirkswahlbehörden und die Gemeindewahlbehörden (Sprengelwahlbehörden) mitzuwirken, die nach den Bestimmungen der Landtagswahlordnung 1995 - LTWO 1995, LGBl. Nr. 4/1996, jeweils im Amt sind. Die die Wahlbehörden betreffenden Bestimmungen der LTWO 1995 sind auf diese Wahlbehörden sinngemäß anzuwenden.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"LBG40020083","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
+
+**§ 2a**
+**Ausschluss des Widerspruchsrechts und des Rechts auf Einschränkung der Verarbeitung**
+Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Gesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 der Datenschutz-Grundverordnung. Darüber sind die betroffenen Personen in geeigneter Weise zu informieren.
+
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40005538","since":"2005-07-27","amended_by":"LGBl. Nr. 57/2005"} -->
 
@@ -247,12 +254,13 @@ Die Bestimmungen der §§ 88 und 90 LTWO 1995 über die Fristen und die Wahlkost
 Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40015812","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 25","id":"LBG40020082","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 25**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt am 4. Oktober 1982 in Kraft.
 (2) § 11 Abs. 3 und § 23 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(3) § 2a in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40011943","since":"2005-07-27","amended_by":"LGBl. Nr. 57/2005"} -->

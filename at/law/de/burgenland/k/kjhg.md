@@ -213,38 +213,38 @@ In den Fällen des § 8a Abs. 2 und 4 bedarf es für die Anerkennung nicht der A
 (4) Eltern oder sonst mit Pflege und Erziehung betraute Personen haben das Recht, Auskünfte über alle dem Kinder- und Jugendhilfeträger und den beauftragten privaten Kinder- und Jugendhilfeeinrichtungen bekannten Tatsachen ihres Privat- und Familienlebens zu erhalten, soweit durch die Offenlegung nicht Interessen der betreuten Kinder und Jugendlichen oder überwiegende, berücksichtigungswürdige, persönliche Interessen der Eltern oder sonst mit Pflege und Erziehung betrauter Personen sowie anderer Personen gefährdet werden. Dieses Recht steht auch Personen zu, denen Pflege und Erziehung aufgrund einer Erziehungshilfe ganz oder teilweise nicht mehr zukommt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40014889","since":"2013-12-01"} -->
+<!-- {"label":"§ 11","id":"LBG40020059","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 11**
 **Datenverwendung**
-(1) Die Bezirksverwaltungsbehörden und die Landesregierung sind ermächtigt, folgende Daten von natürlichen und juristischen Personen und Vereinen, die Leistungen im Rahmen dieses Gesetzes erbringen, sowie von Pflegeelternwerberinnen und Pflegeelternwerbern und von Adoptivwerberinnen und Adoptivwerbern zur Eignungsbeurteilung und Aufsicht zu verwenden:
+(1) Die Bezirksverwaltungsbehörden und die Landesregierung sind ermächtigt, folgende personenbezogene Daten von natürlichen und juristischen Personen und Vereinen, die Leistungen im Rahmen dieses Gesetzes erbringen, sowie von Pflegeelternwerberinnen und Pflegeelternwerbern und von Adoptivwerberinnen und Adoptivwerbern zur Eignungsbeurteilung und Aufsicht zu verwenden:
 - 1. hinsichtlich natürlicher Personen: Name, ehemalige Namen, Geschlecht, Geburtsdatum, Geburtsort, Adresse, Telefonnummern, e-Mail-Adressen, Faxnummern, Familienstand, berufliche Qualifikation, Staatsangehörigkeit, bereichsspezifisches Personenkennzeichen, Sozialversicherungsnummer, Melderegisterzahl, Daten zur wirtschaftlichen Eignungsprüfung;
 - 2. hinsichtlich natürlicher Personen, die unmittelbar Kinder und Jugendliche betreuen, sowie Personen, die mit Pflegepersonen sowie Adoptivwerberinnen und Adoptivwerbern nicht nur vorübergehend im gemeinsamen Haushalt leben: Daten gemäß Z 1, Daten den Gesundheitszustand betreffend, strafrechtliche Verurteilungen, Daten über die Eignung als Betreuungsperson;
 - 3. hinsichtlich juristischer Personen und Vereine: Name der juristischen Person oder des Vereins sowie der verantwortlichen und vertretungsbefugten Organe, Mitarbeiterinnen und Mitarbeiter, Vollmachten, Sitz, Adresse, Firmenbuchnummer, zentrale Vereinsregister-Zahl, Telefonnummern, e-Mail-Adressen, Faxnummern, berufliche Qualifikation der Mitarbeiterinnen und Mitarbeiter, Daten zur wirtschaftlichen Eignungsprüfung;
-- 4. Daten im Zusammenhang mit der Aufsichtstätigkeit.
-(2) Die Bezirksverwaltungsbehörden und die Landesregierung sind ermächtigt, folgende Daten von natürlichen und juristischen Personen sowie Vereinen, die Leistungen im Sinne dieses Gesetzes erbringen, zur Leistungserbringung und Leistungsabrechnung sowie zu Planungs- und Statistikzwecken zu verwenden:
+- 4. personenbezogene Daten im Zusammenhang mit der Aufsichtstätigkeit.
+(2) Die Bezirksverwaltungsbehörden und die Landesregierung sind ermächtigt, folgende personenbezogene Daten von natürlichen und juristischen Personen sowie Vereinen, die Leistungen im Sinne dieses Gesetzes erbringen, zur Leistungserbringung und Leistungsabrechnung sowie zu Planungs- und Statistikzwecken zu verwenden:
 - 1. hinsichtlich natürlicher Personen: Name, ehemalige Namen, Geschlecht, Geburtsdatum, Geburtsort, Adresse, Telefonnummern, e-Mail-Adressen, Faxnummern, Familienstand, berufliche Qualifikation, Bankverbindung, bereichsspezifisches Personenkennzeichen, Sozialversicherungsnummer, Melderegisterzahl sowie dienst- und besoldungsrechtliche Stellung;
 - 2. hinsichtlich juristischer Personen und Vereine: Name der juristischen Person oder des Vereins sowie der verantwortlichen und vertretungsbefugten Organe, Mitarbeiterinnen und Mitarbeiter, Vollmachten, Sitz, Adresse, Firmenbuchnummer, zentrale Vereinsregister-Zahl, Telefonnummern, e-Mail-Adressen, Faxnummern, Bankverbindung;
 - 3. Art, Anzahl, Dauer, Tarife und Kosten der erbrachten Leistungen, Angaben über Leistungsempfängerinnen und Leistungsempfänger.
 (3) Die Bezirksverwaltungsbehörden und die Landesregierung sind ermächtigt, zum Zweck der Eignungsbeurteilung und Aufsicht in Bezug auf natürliche Personen, die im Rahmen der Leistungserbringung im Sinne dieses Gesetzes unmittelbar Kinder und Jugendliche betreuen, sowie Pflegeelternwerberinnen und Pflegeelternwerber und Adoptivwerberinnen und Adoptivwerber einzuholen und zu verwenden:
-- 1. Daten aus der zentralen Gewaltschutzdatei nach § 58c SPG;
-- 2. Daten aus dem Strafregister nach § 9 Abs. 1 Z 3 Strafregistergesetz 1968;
+- 1. personenbezogene Daten aus der zentralen Gewaltschutzdatei nach § 58c SPG;
+- 2. personenbezogene Daten aus dem Strafregister nach § 9 Abs. 1 Z 3 Strafregistergesetz 1968;
 - 3. Sonderauskünfte gemäß § 9a Strafregistergesetz 1968.
 Sie sind weiters ermächtigt, zum Zweck der Eignungsbeurteilung ärztliche Atteste zu verlangen und die Daten zu verwenden.
-(4) Daten gemäß Abs. 1 bis 3 dürfen im Rahmen eines Informationsverbundsystems im Sinne des § 50 DSG 2000 verarbeitet werden. Auftraggeber dieses Informationsverbundsystems sind die Bezirksverwaltungsbehörden und die Landesregierung, Betreiber ist die Landesregierung. Die Auftraggeberinnen haben in ihrem Bereich die zum Schutz der Geheimhaltungsinteressen der Betroffenen im § 14 Abs. 2 DSG 2000 genannten Maßnahmen zu ergreifen. Als solche sind insbesondere Maßnahmen zum Schutz der Daten vor unbefugtem Zugriff und die Verschlüsselung der Daten bei deren Übermittlung im öffentlichen Netz vorzusehen.
-(5) Die privaten Kinder- und Jugendhilfeeinrichtungen sind ermächtigt, Daten nach Abs. 1 zu verwenden, soweit dies zur Erbringung von Leistungen im Sinne dieses Gesetzes im Einzelfall erforderlich ist.
-(6) Daten, die gemäß Abs. 1 und 2 verwendet werden, dürfen nur zu den in Abs. 1 und 2 genannten Zwecken an andere Kinder- und Jugendhilfeträger, andere Kostenträger und Gerichte übermittelt werden.
-(7) Die verarbeiteten Daten dürfen nur so lange aufbewahrt werden, als es für die Zwecke, für die sie verarbeitet wurden, erforderlich ist. In anonymisierter Form dürfen die verarbeiteten Daten zu Statistikzwecken unbegrenzt aufbewahrt werden.
+(4) Die Landesregierung und die Bezirksverwaltungsbehörden sind im Rahmen ihrer Zuständigkeit nach diesem Gesetz ermächtigt, die für die Vollziehung dieses Gesetzes erforderlichen personenbezogenen Daten gemeinsam zu verarbeiten. In diesem Fall obliegt die Erfüllung von Informations-, Auskunfts-, Berichtigungs-, Löschungs- und sonstigen Pflichten nach der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, jedem Verantwortlichen hinsichtlich jener personenbezogenen Daten, die im Zusammenhang mit den von ihm wahrgenommenen Aufgaben verarbeitet werden. Nimmt eine betroffene Person ein Recht nach der Datenschutz-Grundverordnung gegenüber einem gemäß dem zweiten Satz unzuständigen Verantwortlichen wahr, ist sie an den zuständigen Verantwortlichen zu verweisen.
+(5) Die privaten Kinder- und Jugendhilfeeinrichtungen sind ermächtigt, personenbezogene Daten nach Abs. 1 zu verwenden, soweit dies zur Erbringung von Leistungen im Sinne dieses Gesetzes im Einzelfall erforderlich ist.
+(6) Personenbezogene Daten, die gemäß Abs. 1 und 2 verarbeitet werden, dürfen nur zu den in Abs. 1 und 2 genannten Zwecken an andere Kinder- und Jugendhilfeträger, andere Kostenträger und Gerichte übermittelt werden.
+(7) Die verarbeiteten personenbezogenen Daten dürfen nur so lange aufbewahrt werden, als es für die Zwecke, für die sie verarbeitet wurden, erforderlich ist. In anonymisierter Form dürfen die verarbeiteten personenbezogenen Daten zu Statistikzwecken unbegrenzt aufbewahrt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40014890","since":"2013-12-01"} -->
+<!-- {"label":"§ 12","id":"LBG40020062","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 12**
 **Dokumentation**
 (1) Der Kinder- und Jugendhilfeträger und die beauftragten privaten Kinder- und Jugendhilfeeinrichtungen haben über die erbrachten Leistungen eine schriftliche Dokumentation zur Qualitätssicherung und für Zwecke der Aufsicht zu führen.
 (2) Die Dokumentation hat jedenfalls Angaben über betroffene Stellen, Leistungserbringerinnen und Leistungserbringer, verantwortliche und beigezogene Fachleute sowie Art, Umfang und Dauer der erbrachten Leistungen zu enthalten.
 (3) Die Dokumentation über Leistungen hat darüber hinaus jedenfalls Angaben zum Inhalt von Gefährdungsmitteilungen, Art und Umfang der festgestellten Gefährdung, Sozialanamnese und die aktuelle soziale Situation der betroffenen Kinder und Jugendlichen, Inhalte des Hilfeplans sowie Daten von Auskunftspersonen zu enthalten.
-(4) Die Landesregierung und die beauftragten privaten Kinder- und Jugendhilfeeinrichtungen haben organisatorische Vorkehrungen zu treffen, die den Schutz der Geheimhaltungsinteressen der Betroffenen im Sinne des § 1 Abs. 2 DSG 2000 garantieren. Einsicht in die Dokumentation kann nur im Rahmen der Auskunftsrechte gemäß §§ 10 und 36 Abs. 7 gewährt werden.
+(4) Die Landesregierung und die beauftragten privaten Kinder- und Jugendhilfeeinrichtungen haben organisatorische Vorkehrungen zu treffen, die den Schutz der Geheimhaltungsinteressen der betroffenen Personen garantieren. Einsicht in die Dokumentation kann nur im Rahmen der Auskunftsrechte gemäß §§ 10 und 36 Abs. 7 gewährt werden.
 (5) Bei Wechsel der Zuständigkeit oder Gewährung von Erziehungshilfen bei Gefahr im Verzug im Sinne des § 5 Abs. 2 ist die Dokumentation der bisherigen Leistungserbringung an den örtlich zuständigen Kinder- und Jugendhilfeträger zu übergeben.
 
 ## § 13
@@ -654,7 +654,7 @@ Alle Eingaben, Amtshandlungen und schriftlichen Ausfertigungen in den Angelegenh
 (4) Bei einer Bestrafung nach Abs. 2 Z 4 und Abs. 3 Z 2 ist, wenn für die strafbare Handlung ein Entgelt entgegengenommen wurde, neben der Geldstrafe eine zusätzliche Wertersatzstrafe in Höhe des empfangenen Entgelts zu verhängen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"LBG40014924","since":"2013-12-01"} -->
+<!-- {"label":"§ 46","id":"LBG40020060","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **12. Abschnitt**
 **Schlussbestimmungen**
@@ -663,7 +663,7 @@ Alle Eingaben, Amtshandlungen und schriftlichen Ausfertigungen in den Angelegenh
 (1) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in nachstehender Fassung zu verstehen:
 - 1. Allgemeines Bürgerliches Gesetzbuch - ABGB, JGS Nr. 946/1811, in der Fassung des Gesetzes BGBl. I Nr. 179/2013;
 - 2. Asylgesetz 2005, BGBl. I Nr. 100/2005, in der Fassung des Gesetzes BGBl. I Nr. 144/2013;
-- 3. Datenschutzgesetz 2000 - DSG 2000, BGBl. I Nr. 165/1999, in der Fassung des Gesetzes BGBl. I Nr. 57/2013;
+- 3. (Anm.: entfallen mit LGBl. Nr. 40/2018)
 - 4. Fremdenpolizeigesetz 2005 - FPG, BGBl. I Nr. 100/2005, in der Fassung des Gesetzes BGBl. I Nr. 144/2013;
 - 5. Geschlechtskrankheitengesetz, StGBl. Nr. 152/1945, in der Fassung des Gesetzes BGBl. I Nr. 98/2001;
 - 6. Sicherheitspolizeigesetz - SPG, BGBl. Nr. 566/1991, in der Fassung des Gesetzes BGBl. I Nr. 161/2013;
@@ -700,7 +700,7 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Gemeinschaft um
 (5) Der zum Zeitpunkt des Inkrafttretens dieses Gesetzes, LGBl. Nr. 62/2013, gemäß § 11 Abs. 1 Burgenländisches Jugendwohlfahrtsgesetz, LGBl. Nr. 32/1992, in der Fassung des Gesetzes LGBl. Nr. 75/2009, bestellte und im Amt befindliche Kinder- und Jugendanwalt gilt bis zum Ende der Dauer, für die er bestellt ist, als gemäß § 39 Abs. 1 bestellt.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG40017835","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+<!-- {"label":"§ 49","id":"LBG40020061","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 49**
 **Inkrafttreten**
@@ -708,6 +708,7 @@ Durch dieses Gesetz werden folgende Rechtsakte der Europäischen Gemeinschaft um
 (2) (Verfassungsbestimmung) § 39 Abs. 3 tritt mit 1. Dezember 2013 in Kraft.
 (3) Verordnungen auf Grund dieses Gesetzes dürfen rückwirkend in Kraft gesetzt werden.
 (4) §§ 8, 8a bis 8d und § 47 Z 9 und 10 in der Fassung des Gesetzes LGBl. Nr. 23/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(5) §§ 11 und 12 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 40/2018 treten mit 25. Mai 2018 in Kraft; gleichzeitig entfällt § 46 Abs. 1 Z 3.
 
 ## § 50
 <!-- {"label":"§ 50","id":"LBG40014928","since":"2013-12-01"} -->

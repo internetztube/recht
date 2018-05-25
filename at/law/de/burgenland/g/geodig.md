@@ -130,7 +130,7 @@ zu erstellen.
 - 5. sie die Verpflichtungen nach Z 1 bis 4 für die Dauer der Verknüpfung einhalten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40011812","since":"2011-01-28"} -->
+<!-- {"label":"§ 9","id":"LBG40020052","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 9**
 **Beschränkungen des Zugangs der Öffentlichkeit**
@@ -142,7 +142,7 @@ zu erstellen.
 - 1. die Vertraulichkeit der Verfahren öffentlicher Geodatenstellen, sofern eine derartige Vertraulichkeit gesetzlich vorgesehen ist, oder
 - 2. laufende Gerichtsverfahren, die Möglichkeit einer Person, ein faires Verfahren zu erhalten, oder die Möglichkeiten einer Behörde, Untersuchungen strafrechtlicher oder disziplinarrechtlicher Art durchzuführen, oder
 - 3. Geschäfts- oder Betriebsgeheimnisse, sofern diese durch innerstaatliches Recht oder Gemeinschaftsrecht geschützt sind, um berechtigte wirtschaftliche Interessen, einschließlich des öffentlichen Interesses an der Wahrung der Geheimhaltung von statistischen Daten und des Steuergeheimnisses, zu schützen, oder
-- 4. die Vertraulichkeit personenbezogener Daten, sofern an diesen ein schutzwürdiges Geheimhaltungsinteresse im Sinne des Datenschutzgesetzes 2000 - DSG 2000, BGBl. I Nr. 165/1999, zuletzt geändert durch das Gesetz BGBl. I Nr. 135/2009, besteht, oder
+- 4. die Vertraulichkeit personenbezogener Daten, sofern an diesen ein schutzwürdiges Geheimhaltungsinteresse im Sinne der datenschutzrechtlichen Bestimmungen besteht, oder
 - 5. die Rechte geistigen Eigentums oder
 - 6. die Interessen oder den Schutz einer Person, welche die angeforderte Information freiwillig zur Verfügung gestellt hat, ohne hiezu gesetzlich verpflichtet zu sein oder verpflichtet werden zu können, es sei denn, dass diese Person der Herausgabe der betreffenden Informationen zugestimmt hat, oder
 - 7. den Schutz von Umweltbereichen, auf die sich die Informationen beziehen.
@@ -161,7 +161,7 @@ zu erstellen.
 (5) Die Entgelte und sonstigen Bedingungen für die Inanspruchnahme von Netzdiensten müssen von der öffentlichen Geodatenstelle im Voraus festgelegt und veröffentlicht werden, und zwar, wenn möglich und sinnvoll, im Internet auf der Homepage der betreffenden öffentlichen Geodatenstelle.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40011814","since":"2011-01-28"} -->
+<!-- {"label":"§ 11","id":"LBG40020091","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **4. Abschnitt**
 **Nutzung von Geodatensätzen und -diensten durch öffentliche Geodatenstellen und andere öffentliche Stellen**
@@ -173,7 +173,7 @@ zu erstellen.
 - 2. die öffentliche Sicherheit oder
 - 3. die umfassende Landesverteidigung oder
 - 4. die internationalen Beziehungen oder
-- 5. die Vertraulichkeit personenbezogener Daten, sofern an diesen ein schutzwürdiges Geheimhaltungsinteresse im Sinne des Datenschutzgesetzes 2000 - DSG 2000, BGBl. I Nr. 165/1999, zuletzt geändert durch das Gesetz BGBl. I Nr. 135/2009, besteht.
+- 5. die Vertraulichkeit personenbezogener Daten, sofern an diesen ein schutzwürdiges Geheimhaltungsinteresse im Sinne der datenschutzrechtlichen Bestimmungen besteht.
 (3) Die Zugänglichkeit und Nutzung gemäß Abs. 1 darf nicht in einer Weise beschränkt werden, dass praktische Hindernisse zum Zeitpunkt der Nutzung von Geodatensätzen oder -diensten durch andere öffentliche Geodatenstellen im Sinne des Abs. 1 entstehen können.
 (4) Die öffentlichen Geodatenstellen nach Abs. 1 können für die Nutzung ihrer Geodatensätze und Geodatendienste Lizenzen erteilen oder Entgelte verlangen, soweit nicht andere Rechtsvorschriften Abweichendes festlegen. Solche Maßnahmen müssen mit dem Ziel der leichteren Nutzbarkeit von Geodatensätzen und -diensten zwischen öffentlichen Stellen nach Abs. 1 vereinbar sein. Werden Entgelte erhoben, dürfen sie das zur Gewährleistung der nötigen Qualität und des Angebots von Geodatensätzen und -diensten notwendige Ausmaß zuzüglich einer angemessenen Gewinnspanne nicht übersteigen, wobei gegebenenfalls Selbstfinanzierungserfordernisse der die Geodatensätze oder -dienste anbietenden öffentlichen Geodatenstelle zu beachten sind. § 10 Abs. 5 gilt sinngemäß.
 
@@ -252,7 +252,7 @@ Die Landesregierung kann durch Verordnung nähere Regelungen erlassen, insbesond
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereichs.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40015578","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 19","id":"LBG40020053","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 19**
 **Übergangsbestimmungen, Inkrafttreten, Außerkrafttreten**
@@ -261,6 +261,7 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen W
 - 1. bei Geodatensätzen, die noch in Verwendung stehen und den entsprechenden Geodatendiensten: binnen sieben Jahren nach Erlassung der Durchführungsbestimmungen;
 - 2. bei Geodatensätzen, die nach Erlassung der in § 6 Abs. 1 genannten Durchführungsbestimmungen neu gesammelt oder weitgehend umstrukturiert werden und den entsprechenden Geodatendiensten: binnen zwei Jahren nach Erlassung der Durchführungsbestimmungen.
 (3) Die Überschrift des § 19 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 13 Abs. 6 und § 14.
+(4) § 9 Abs. 2 Z 4 und § 11 Abs. 2 Z 5 in der Fassung des Gesetzes LGBl. Nr. 40/2018 treten mit 25. Mai 2018 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"LBG40011823","since":"2011-01-28"} -->

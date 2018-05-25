@@ -475,7 +475,7 @@ Umweltinformationen sind sämtliche Informationen in schriftlicher, visueller, a
 (6) Dem Begehren ist ohne unnötigen Aufschub unter Berücksichtigung etwaiger von der oder dem Informationssuchenden angegebener Termine, spätestens aber innerhalb eines Monats zu entsprechen. Kann diese Frist auf Grund des Umfangs oder der Komplexität der begehrten Informationen nicht eingehalten werden, besteht die Möglichkeit, diese Frist auf bis zu zwei Monate zu erstrecken. In diesem Fall ist die oder der Informationssuchende von der Verlängerung der Frist unter Angabe von Gründen so bald wie möglich, spätestens jedoch vor Ablauf der einmonatigen Frist zu verständigen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40017908","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
+<!-- {"label":"§ 20","id":"LBG40020054","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 20**
 **Mitteilungsschranken und Ablehnungsgründe**
@@ -487,7 +487,7 @@ Umweltinformationen sind sämtliche Informationen in schriftlicher, visueller, a
 (2) Andere als die in § 18 Abs. 2 genannten Umweltinformationen sind unbeschadet der Mitteilungsschranken des Abs. 1 mitzuteilen, sofern ihre Bekanntgabe keine negativen Auswirkungen hätte auf:
 - 1. internationale Beziehungen, die Aufrechterhaltung der öffentlichen Sicherheit oder die umfassende Landesverteidigung;
 - 2. den Schutz von Umweltbereichen, auf die sich die Informationen beziehen;
-- 3. die Vertraulichkeit personenbezogener Daten, sofern ein schutzwürdiges Interesse an der Geheimhaltung im Sinne des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, in der Fassung BGBl. I Nr. 132/2015, besteht;
+- 3. die Vertraulichkeit personenbezogener Daten, sofern ein schutzwürdiges Interesse an der Geheimhaltung im Sinne der datenschutzrechtlichen Bestimmungen besteht;
 - 4. Geschäfts- oder Betriebsgeheimnisse, sofern diese durch innerstaatliches oder gemeinschaftliches Recht geschützt sind, um berechtigte wirtschaftliche Interessen, einschließlich des öffentlichen Interesses an der Wahrung der Geheimhaltung von statistischen Daten und des Steuergeheimnisses, nach Maßgabe des § 21 zu schützen;
 - 5. Rechte an geistigem Eigentum;
 - 6. die Vertraulichkeit der Beratungen von informationspflichtigen Stellen, sofern eine derartige Vertraulichkeit gesetzlich vorgesehen ist;
@@ -650,7 +650,7 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften
 S. 26.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40017912","since":"2016-04-23","amended_by":"LGBl. Nr. 25/2016"} -->
+<!-- {"label":"§ 33","id":"LBG40020055","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 33**
 **Inkrafttreten, Außerkrafttreten**
@@ -661,6 +661,7 @@ S. 26.
 (3) § 22 Abs. 2 und 3, § 28 Abs. 1 und § 29 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 22 Abs. 4 bis 6 sowie § 27 Abs. 4.
 (4) Das Inhaltsverzeichnis, §§ 2, 2a, 3 Abs. 1 und 2, § 4 Abs. 2, § 7 Abs. 1, 2 und 3, § 8 Abs. 2a, 2b und 4, §§ 8a, 9 Abs. 10, §§ 9a, 9b, 12 Abs. 2 bis 4, § 27 Abs. 1, § 29 Abs. 1, § 30 Abs. 1 und 4 bis 6, §§ 31, 32, die Überschrift zu § 33, § 33 Abs. 2 sowie die Anhänge 1, 2 und 3 in der Fassung des Gesetzes LGBl. Nr. 41/2014 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 2 Abs. 5 und § 3 Abs. 2 Z 4.
 (5) Der Kurztitel, das Inhaltsverzeichnis, § 3 Abs. 3, die Überschrift zum 3. Abschnitt, § 13 Abs. 2, 3 und 5, § 14 Abs. 1 und 1a, 2, 6, 6a, 7 und 8, §§ 14a, 15 Abs. 1 und 2, § 19 Abs. 1, § 20 Abs. 2 Z 1 und 3, § 22 Abs. 1, § 29 Abs. 1, § 32 Z 2 sowie Anhang 2 in der Fassung des Gesetzes LGBl. Nr. 25/2016 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 15 Abs. 3 und § 19 Abs. 7.
+(6) § 20 Abs. 2 Z 3 in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40016357","since":"2014-10-30","amended_by":"LGBl. Nr. 41/2014"} -->

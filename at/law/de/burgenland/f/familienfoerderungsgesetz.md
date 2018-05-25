@@ -185,13 +185,13 @@ Der Gewichtungsfaktor wird durch das Zusammenzählen der Gewichtungseinheiten de
 | 4. | für Alleinerzieherinnen oder Alleinerzieher | 1,2. |
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40019860","since":"2018-04-13","amended_by":"LGBl. Nr. 21/2018"} -->
+<!-- {"label":"§ 11","id":"LBG40019984","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 11**
 **Antragstellung**
 (1) Anträge auf Gewährung von Förderungen gemäß § 2 Abs. 1 Z 1 bis 5 sind schriftlich unter Verwendung der dafür bestimmten Formulare beim Amt der Landesregierung einzubringen, wobei die erforderlichen Daten vollständig einzutragen und die notwendigen Unterlagen anzuschließen sind. § 13 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51, zuletzt geändert durch das Gesetz BGBl. I Nr. 161/2013, gilt sinngemäß.
 (2) Sind zur Beurteilung des Antrags weitere Angaben oder Nachweise erforderlich, so sind auch diese beizubringen. Anträge gelten erst dann als eingebracht, wenn alle zur Beurteilung erforderlichen Nachweise angeschlossen wurden.
-(3) Die Landesregierung ist ermächtigt, in Vollziehung dieses Gesetzes nachstehend angeführte Daten zum Zweck der Feststellung der Förderungswürdigkeit zu ermitteln und automationsunterstützt zu verarbeiten:
+(3) Die Landesregierung ist ermächtigt, in Vollziehung dieses Gesetzes nachstehend angeführte personenbezogene Daten zum Zweck der Feststellung der Förderungswürdigkeit zu ermitteln und automationsunterstützt zu verarbeiten:
 - 1. Name und Titel
 - 2. Geschlecht und Familienstand
 - 3. Geburtsdatum
@@ -204,7 +204,7 @@ Der Gewichtungsfaktor wird durch das Zusammenzählen der Gewichtungseinheiten de
 - 10. Einkommen
 - 11. Familienbeihilfe
 - 12. Bank und Kontonummer.
-(4) Die Landesregierung ist - bei Vorliegen der Zustimmung der oder des Betroffenen - ermächtigt, die Daten gemäß Abs. 3 Z 1 bis 5 im Wege der amtswegigen Datenermittlung aus dem Zentralen Melderegister (ZMR) und die Daten gemäß Abs. 3 Z 7 bis 9 vom Hauptverband der österreichischen Sozialversicherungsträger zu ermitteln.
+(4) Die Landesregierung ist - bei Vorliegen der Einwilligung der oder des Betroffenen - ermächtigt, die personenbezogenen Daten gemäß Abs. 3 Z 1 bis 5 im Wege der amtswegigen Datenermittlung aus dem Zentralen Melderegister (ZMR) und die personenbezogenen Daten gemäß Abs. 3 Z 7 bis 9 vom Hauptverband der österreichischen Sozialversicherungsträger zu ermitteln.
 (5) Die Ablehnung von Anträgen erfolgt schriftlich unter Bekanntgabe des Grundes.
 
 ## § 12
@@ -289,7 +289,7 @@ zu beraten.
 (3) Jedem Mitglied und Ersatzmitglied des Familienbeirats ist eine Ausfertigung des Sitzungsprotokolls zu übermitteln.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40019862","since":"2018-04-13","amended_by":"LGBl. Nr. 21/2018"} -->
+<!-- {"label":"§ 20","id":"LBG40019985","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **4. Abschnitt**
 **Schlußbestimmungen**
@@ -302,6 +302,7 @@ zu beraten.
 (5) Die Neufassung des § 2 Abs. 1 Z 5, der §§ 6, 7, 8d, 9 Abs. 5 bis 7 und des § 20 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 44/2009 tritt am 1. September 2009 in Kraft.
 (6) § 14 Abs. 1 Z 3 in der Fassung des Gesetzes LGBl. Nr. 38/2015 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (7) §§ 6, 8d Abs. 1, 2, 4 und 5, § 9 Abs. 1, § 11 Abs. 1 und § 17 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 21/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(7) § 11 Abs. 3 und 4 in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
 
 ## § 21
 <!-- {"label":"§ 21","id":"LBG40007768","since":"2007-04-27","amended_by":"LGBl. Nr. 29/2007"} -->

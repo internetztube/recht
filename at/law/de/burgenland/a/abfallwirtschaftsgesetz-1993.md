@@ -469,13 +469,13 @@ Ergibt sich nach Erteilung einer Bewilligung gemäß § 30 bzw. nach Erteilung v
 Vor Ablauf der Frist oder vor einer Feststellung, dass das Vorhaben nicht untersagt wird, darf mit der Errichtung, mit wesentlichen Änderungen oder mit dem Betrieb nicht begonnen werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40000608","since":"2000-07-01","amended_by":"LGBl. Nr. 40/2000"} -->
+<!-- {"label":"§ 38","id":"LBG40019982","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **VI. Abschnitt**
 **Pflichten und Verbote**
 **§ 38**
 **Betreten von Grundstücken**
-(1) Den Organen und Behörden im Rahmen ihrer Zuständigkeiten und den von diesen herangezogenen Sachverständigen bzw. den Beauftragten des Verbandes in Besorgung der im § 1 Abs. 3 genannten Angelegenheiten ist zur Prüfung, ob die Bestimmungen dieses Gesetzes oder der darauf gegründeten Verordnungen und Bescheide befolgt werden, ungehinderter Zutritt zu allen in Frage kommenden Teilen von Grundstücken und erforderliche Auskunft zu gewähren. Die Auskunftspflicht ist ausgeschlossen in den Fällen des § 49 Abs. 1 AVG sowie im Hinblick auf § 1 Datenschutzgesetz, BGBl. Nr. 565/1978, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 632/1994, in jenen Fällen, in denen das Interesse des Betroffenen an der Geheimhaltung das öffentliche Interesse an der Erteilung der Auskunft offenkundig überwiegt. Die Beauftragten haben einen vom Verband ausgestellten Ausweis mit sich zu führen und diesen auf Verlangen den Grundstückseigentümern oder sonstigen Berechtigten vorzuweisen.
+(1) Den Organen und Behörden im Rahmen ihrer Zuständigkeiten und den von diesen herangezogenen Sachverständigen bzw. den Beauftragten des Verbandes in Besorgung der im § 1 Abs. 3 genannten Angelegenheiten ist zur Prüfung, ob die Bestimmungen dieses Gesetzes oder der darauf gegründeten Verordnungen und Bescheide befolgt werden, ungehinderter Zutritt zu allen in Frage kommenden Teilen von Grundstücken und erforderliche Auskunft zu gewähren. Die Auskunftspflicht ist ausgeschlossen in den Fällen des § 49 Abs. 1 AVG sowie im Hinblick auf die datenschutzrechtlichen Bestimmungen in jenen Fällen, in denen das Interesse des Betroffenen an der Geheimhaltung das öffentliche Interesse an der Erteilung der Auskunft offenkundig überwiegt. Die Beauftragten haben einen vom Verband ausgestellten Ausweis mit sich zu führen und diesen auf Verlangen den Grundstückseigentümern oder sonstigen Berechtigten vorzuweisen.
 (2) Die den Beauftragten des Verbandes dabei bekanntgewordenen persönlichen, betrieblichen oder gesellschaftlichen Verhältnisse unterliegen der Amtsverschwiegenheit.
 (3) Erfordert die Projektierung oder Ausführung von Abfallbehandlungsanlagen Vorarbeiten (z. B. Bohrungen, Messungen, Materialentnahmen) auf fremdem Grund und will der Grundstückseigentümer deren Vornahme nicht gestatten, so kann ihn die Behörde zur Duldung verpflichten. § 36 Abs. 2 gilt sinngemäß.
 
@@ -812,7 +812,7 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften
 - 2. Richtlinie 2003/35/EG über die Beteiligung der Öffentlichkeit bei der Ausarbeitung bestimmter umweltbezogener Pläne und Programme und zur Änderung der Richtlinien 85/337/EWG und 96/61/EG des Rates in Bezug auf die Öffentlichkeitsbeteiligung und den Zugang zu Gerichten, ABl. Nr. L 156 vom 25. 06. 2003 S. 17.
 
 ## § 71
-<!-- {"label":"§ 71","id":"LBG40017242","since":"2015-07-28","amended_by":"LGBl. Nr. 38/2015"} -->
+<!-- {"label":"§ 71","id":"LBG40019983","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 71**
 **Schlußbestimmungen**
@@ -824,6 +824,7 @@ Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften
 (4) Die Neufassung des § 7 Abs. 1 und 6 sowie die Einfügung des § 7 Abs. 7 und des § 70a durch die Novelle LGBl. Nr. 7/2008 treten mit 1. Jänner 2008 in Kraft.
 (5) Der Einleitungssatz des § 69 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 60.
 (6) § 8 tritt auf Grund des Gesetzes LGBl. Nr. 38/2015 mit dem der Kundmachung folgenden Tag außer Kraft.
+(7) § 38 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40007497","since":"2000-07-01","amended_by":"LGBl. Nr. 43/2001"} -->

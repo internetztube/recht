@@ -22,7 +22,7 @@ language_status: "official"
 Dieses Gesetz gilt für Dienstleistungen im Sinne der Dienstleistungsrichtlinie, die im Gebiet des Landes Burgenland von einer oder einem in einem EWR-Staat niedergelassenen Dienstleistungserbringerin oder Dienstleistungserbringer angeboten werden oder angeboten werden sollen, soweit diese Dienstleistungen Angelegenheiten betreffen, die in Gesetzgebung Landessache sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40017861","since":"2016-04-22","amended_by":"LGBl. Nr. 24/2016"} -->
+<!-- {"label":"§ 2","id":"LBG40020067","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **2. Abschnitt**
 **Einheitlicher Ansprechpartner**
@@ -35,7 +35,7 @@ Dieses Gesetz gilt für Dienstleistungen im Sinne der Dienstleistungsrichtlinie,
 - 2. ansonsten an einen anderen einheitlichen Ansprechpartner, der das Anbringen gemäß Z 1 weiterzuleiten hat. Der einheitliche Ansprechpartner hat den Einschreitenden von einer solchen Weiterleitung zu verständigen.
 (4) Die Einbringung eines Anbringens gemäß Abs. 1 bei einem einheitlichen Ansprechpartner gilt außer im Fall des § 42 Abs. 1 erster Satz AVG als Einbringung bei der zuständigen Stelle. Ist in den Verwaltungsvorschriften eine bestimmte Form der Einbringung von Anbringen vorgesehen, hat der einheitliche Ansprechpartner die Einschreitende oder den Einschreitenden darauf hinzuweisen. Behördliche Entscheidungsfristen beginnen erst mit dem dritten Werktag nach der Einbringung.
 (5) Langen beim einheitlichen Ansprechpartner andere Anbringen als solche gemäß Abs. 1 ein, so hat er diese ohne unnötigen Aufschub auf Gefahr der oder des Einschreitenden an die zuständige Stelle weiterzuleiten oder die Einschreitende oder den Einschreitenden an diese zu weisen.
-(6) Der einheitliche Ansprechpartner ist bei der Erfüllung seiner Aufgaben nach diesem Abschnitt gesetzlicher Dienstleister im Sinne des § 10 Abs. 2 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, der zur Erledigung der eingebrachten Anbringen zuständigen Stellen.
+(6) Der einheitliche Ansprechpartner ist bei der Erfüllung seiner Aufgaben nach diesem Abschnitt Auftragsverarbeiter im Sinne der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, der zur Erledigung der eingebrachten Anbringen zuständigen Stellen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40012901","since":"2011-12-28"} -->
@@ -133,7 +133,7 @@ vorlegen.
 (2) Im Fall ihrer Unzuständigkeit hat die Behörde ein Ersuchen um Verwaltungszusammenarbeit an die zuständige Behörde zu übermitteln. Zweifelt die Behörde am Vorliegen einer innerstaatlichen Zuständigkeit, hat sie das Ersuchen um Verwaltungszusammenarbeit an die Verbindungsstelle zu übermitteln.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40012909","since":"2011-12-28"} -->
+<!-- {"label":"§ 11","id":"LBG40020068","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 11**
 **Verbindungsstelle**
@@ -145,7 +145,7 @@ vorlegen.
 - 3. bei der Ermittlung der zuständigen Behörde, wenn eine Behörde eines anderen EWR-Staates ein Ersuchen um Verwaltungszusammenarbeit an eine unzuständige Behörde gerichtet hat.
 (4) Darüber hinaus hat die Verbindungsstelle in den Angelegenheiten der §§ 16 und 17 tätig zu werden.
 (5) Fehlt es an einer innerstaatlichen Zuständigkeit, hat die Verbindungsstelle das Ersuchen um Verwaltungszusammenarbeit unter begründetem Hinweis darauf unverzüglich an die ersuchende Behörde zurückzustellen.
-(6) Die Verbindungsstellen sind bei der Erfüllung ihrer Aufgaben nach den Abs. 3 bis 5 gesetzliche Dienstleister im Sinne des § 10 Abs. 2 des Datenschutzgesetzes 2000 der zur Verwaltungszusammenarbeit verpflichteten Stellen.
+(6) Die Verbindungsstellen sind bei der Erfüllung ihrer Aufgaben nach den Abs. 3 bis 5 Auftragsverarbeiter im Sinne der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, der zur Verwaltungszusammenarbeit verpflichteten Stellen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40012910","since":"2011-12-28"} -->
@@ -244,9 +244,10 @@ Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom
 Dieses Gesetz dient der Umsetzung der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40017864","since":"2016-04-22","amended_by":"LGBl. Nr. 24/2016"} -->
+<!-- {"label":"§ 20","id":"LBG40020069","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 20**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die Änderungen des § 2 Abs. 1, § 4 Abs. 3 und § 18 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 24/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) § 2 Abs. 6 und § 11 Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 40/2018 treten mit 25. Mai 2018 in Kraft.

@@ -72,13 +72,13 @@ Auskunftsbegehren und Amtshandlungen nach diesem Abschnitt sind von Landes- und 
 Ziel dieses Abschnitts ist die Erleichterung der Weiterverwendung von Dokumenten öffentlicher Stellen, insbesondere um dadurch die Erstellung neuer Informationsprodukte und Informationsdienste zu fördern.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40017145","since":"2015-07-18","amended_by":"LGBl. Nr. 31/2015"} -->
+<!-- {"label":"§ 8","id":"LBG40019988","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 8**
 **Sachlicher Geltungsbereich**
 (1) Dieser Abschnitt regelt den rechtlichen Rahmen für die kommerzielle und nicht kommerzielle Weiterverwendung von im Besitz öffentlicher Stellen gemäß § 10 Abs. 1 befindlichen und in ihrem öffentlichen Auftrag erstellten Dokumenten.
 (2) Rechtsvorschriften, die den Zugang zu Dokumenten öffentlicher Stellen regeln, werden durch diesen Abschnitt nicht berührt.
-(3) Die Bestimmungen des Datenschutzgesetzes 2000 - DSG 2000, BGBl. I Nr. 165/1999, in der Fassung des Gesetzes BGBl. I Nr. 83/2013, des Burgenländischen Datenschutzgesetzes, LGBl. Nr. 87/2005, sowie gesetzliche Verschwiegenheitspflichten werden durch diesen Abschnitt nicht berührt.
+(3) Die datenschutzrechtlichen Bestimmungen sowie gesetzliche Verschwiegenheitspflichten werden durch diesen Abschnitt nicht berührt.
 
 ## § 8a
 <!-- {"label":"§ 8a","id":"LBG40017156","since":"2015-07-18","amended_by":"LGBl. Nr. 31/2015"} -->
@@ -296,14 +296,14 @@ Bei der Wahrnehmung der Aufgaben der Landesstatistik sind folgende Grundsätze z
 (3) Bei der Ermittlung und Verarbeitung von Daten ist - unter Beachtung der datenschutzrechtlichen Vorschriften - so weit wie möglich auf schutzwürdige Interessen der Betroffenen Rücksicht zu nehmen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40007579","since":"2007-03-01"} -->
+<!-- {"label":"§ 24","id":"LBG40019989","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 24**
 **Umgang mit personenbezogenen Daten**
 (1) Personenbezogene Daten dürfen nur für Zwecke der Landesstatistik verwendet werden.
 (2) Personenbezogene Daten dürfen nur so lange aufbewahrt werden, als dies zur Erstellung der betreffenden Statistik erforderlich ist.
 (3) Im Rahmen der Landesstatistik verwendete personenbezogene Daten dürfen an Dritte nur übermittelt werden, wenn gesetzliche Bestimmungen dies vorsehen oder der Betroffene ausdrücklich zustimmt.
-(4) Im Übrigen finden die Bestimmungen des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, zuletzt geändert durch das Gesetz BGBl. I Nr. 13/2005, des Burgenländischen Datenschutzgesetzes, LGBl. Nr. 87/2005, sowie bestehende gesetzliche Verschwiegenheitspflichten Anwendung.
+(4) Im Übrigen finden die datenschutzrechtlichen Bestimmungen, sowie bestehende gesetzliche Verschwiegenheitspflichten Anwendung.
 
 ## § 25
 <!-- {"label":"§ 25","id":"LBG40007580","since":"2007-03-01"} -->
@@ -407,7 +407,7 @@ Soweit in diesem Gesetz auf Bestimmungen anderer Landesgesetze verwiesen wird, s
 Mit dem 2. Abschnitt dieses Gesetzes wird die Richtlinie 2003/98/EG über die Weiterverwendung von Informationen des öffentlichen Sektors, ABl. Nr. L 345 vom 31.12.2003 S. 90, in der Fassung der Richtlinie 2013/37/EU, ABl. Nr. L 175 vom 27.06.2013 S. 1, umgesetzt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40017155","since":"2015-07-18","amended_by":"LGBl. Nr. 31/2015"} -->
+<!-- {"label":"§ 33","id":"LBG40019990","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 33**
 **Inkrafttretensbestimmung**
@@ -416,3 +416,4 @@ Mit dem 2. Abschnitt dieses Gesetzes wird die Richtlinie 2003/98/EG über die We
 (3) Nach dem Bgld. Auskunftspflichtgesetz, LGBl. Nr. 3/1989, anhängige Verfahren sind nach der bis zum Inkrafttreten dieses Gesetzes geltenden Rechtslage zu Ende zu führen.
 (4) § 19 Abs. 2, § 20 Abs. 1 und 4 sowie § 30 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 4 zweiter Satz, § 19 Abs. 3 und § 20 Abs. 5.
 (5) Die die §§ 8a, 13 und 14 betreffenden Einträge im Inhaltsverzeichnis, § 8 Abs. 1 und 3, §§ 8a, 9 Abs. 1 und 1a, § 10 Abs. 1, § 11 Z 3 bis 7, § 12 Abs. 4, §§ 13, 14, 16, 18 und 32 in der Fassung des Gesetzes LGBl. Nr. 31/2015 treten am 18. Juli 2015 in Kraft.
+(6) § 8 Abs. 3 und § 24 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 40/2018 treten mit 25. Mai 2018 in Kraft.

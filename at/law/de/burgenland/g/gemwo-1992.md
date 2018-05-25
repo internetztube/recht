@@ -232,7 +232,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Ist nach anderen gesetzlichen Bestimmungen der Eintritt von Rechtsfolgen ausgeschlossen, sind die Rechtsfolgen erloschen oder sind dem Verurteilten alle Rechtsfolgen nachgesehen worden, so ist er auch von der Wählbarkeit nicht ausgeschlossen. Der Ausschluss von der Wählbarkeit tritt ferner nicht ein, soweit das Gericht die Strafe bedingt nachgesehen hat. Wird die bedingte Nachsicht widerrufen, so tritt mit dem Tag der Rechtskraft dieses Beschlusses der Ausschluss von der Wählbarkeit ein.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40005746","since":"2005-09-27","amended_by":"LGBl. Nr. 80/2005"} -->
+<!-- {"label":"§ 20","id":"LBG40020095","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **4. Abschnitt**
 **Erfassung der Wahlberechtigten**
@@ -242,6 +242,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Auf Grundlage der Wählerevidenz nach Abs. 1 sind die Wahlberechtigten von den Gemeinden in Wählerverzeichnisse einzutragen. Jeder Wahlberechtigte ist in das Wählerverzeichnis derjenigen Gemeinde einzutragen, in der er am Stichtag (§ 3) seinen Wohnsitz (§ 17) hat.
 (3) Jeder Wahlberechtigte darf in einer Gemeinde nur einmal im Wählerverzeichnis eingetragen sein.
 (4) Die Wählerverzeichnisse sind in Gemeinden, die nicht in Wahlsprengel eingeteilt sind, nach dem Namensalphabet der Wahlberechtigten, wenn aber eine Gemeinde in Wahlsprengel eingeteilt ist, nach Wahlsprengeln und gegebenenfalls nach Ortschaften, Straßen und Hausnummern anzulegen und haben die aus dem Muster in Anlage 1 ersichtlichen Angaben zu enthalten.
+(5) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Gesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 der Datenschutz-Grundverordnung. Darüber sind die betroffenen Personen in geeigneter Weise zu informieren.
 
 ## § 21
 <!-- {"label":"§ 21","id":"LBG40016219","since":"2014-07-18","amended_by":"LGBl. Nr. 31/2014"} -->
@@ -253,11 +254,11 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (3) Vom ersten Tag der Auflegung an dürfen Änderungen im Wählerverzeichnis nur mehr aufgrund des Berichtigungsverfahrens oder einer Entscheidung des Landesverwaltungsgerichtes (§§ 23 ff) vorgenommen werden. Ausgenommen hievon ist die Behebung von offenbar ausschließlich auf technisch mangelhaftem Betrieb einer automationsunterstützten Datenverarbeitungsanlage beruhenden Unrichtigkeiten in den Eintragungen von Wahlberechtigten, die Behebung von Formgebrechen und die Berichtigung von Schreibfehlern und dergleichen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG12004400","since":"1992-07-01"} -->
+<!-- {"label":"§ 22","id":"LBG40020096","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 22**
 **Ausfolgung von Abschriften an die Parteien**
-(1) Den Gemeinderatsparteien sowie anderen wahlwerbenden Parteien, die sich an der Wahlwerbung beteiligen wollen, sind auf ihr Verlangen spätestens am ersten Tag der Auflegung des Wählerverzeichnisses Abschriften desselben gegen Ersatz der Kosten auszufolgen.
+(1) Den Gemeinderatsparteien sowie anderen wahlwerbenden Parteien, die sich an der Wahlwerbung beteiligen wollen, sind auf ihr Verlangen spätestens am ersten Tag der Auflegung des Wählerverzeichnisses für Zwecke des § 1 Abs. 2 des Parteiengesetzes 2012, BGBl. I Nr. 56/2012, in der Fassung des Gesetzes BGBl. I Nr. 25/2018, sowie für Zwecke der Statistik Abschriften desselben gegen Ersatz der Kosten auszufolgen. Der Empfänger der Abschriften hat den betroffenen Personenkreis in geeigneter Weise zu informieren.
 (2) Die Antragsteller haben dieses Verlangen bei der Gemeinde spätestens am achten Tag nach dem Stichtag zu stellen. Die Anmeldung verpflichtet zur Bezahlung von 50 v.H. der beiläufigen Herstellungskosten. Die restlichen Kosten sind beim Bezug der Abschriften zu entrichten.
 (3) Unter denselben Voraussetzungen sind auch allfällige Nachträge zum Wählerverzeichnis auszufolgen.
 
@@ -1302,7 +1303,7 @@ Die in diesem Gesetz geregelten Angelegenheiten sind, unbeschadet der Zuständig
 Durch dieses Gesetz wird die Richtlinie 2013/19/EU zur Anpassung der Richtlinie 94/80/EG über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechts bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedstaat, dessen Staatsangehörigkeit sie nicht besitzen, aufgrund des Beitritts der Republik Kroatien, ABl. Nr. L 158 vom 10.06.2013 S. 231, umgesetzt.
 
 ## § 110
-<!-- {"label":"§ 110","id":"LBG40019354","since":"2017-06-20","amended_by":"LGBl. Nr. 40/2017"} -->
+<!-- {"label":"§ 110","id":"LBG40020097","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 110**
 **Wirksamkeitsbeginn und außer Kraft tretende Vorschriften**
@@ -1314,6 +1315,7 @@ Durch dieses Gesetz wird die Richtlinie 2013/19/EU zur Anpassung der Richtlinie 
 (6) § 21 Abs. 3, §§ 25, 27 Abs. 1, § 109 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 84 Abs. 2.
 (7) § 3 Abs. 2, § 8 Abs. 1, 1a und 1b, § 31 Abs. 1 und 2, §§ 34, 35, 36, 37 Abs. 1, 2 und 3, § 38 Abs. 1, § 39 Abs. 1, 2 und 3, § 40 Abs. 1, § 41 Abs. 1, § 42 Abs. 1 und 3, § 44 Abs. 3, § 45 Abs. 1, 2, 2a, 3 und 4, § 49 Abs. 2, 3 und 4, § 50 Abs. 2, §§ 55b, 58 Abs. 1, § 66 Abs. 8 und 10, § 73 Abs. 6 und 8, § 77 Abs. 4, § 79 Abs. 1, § 91 Abs. 5 und § 109a in der Fassung des Gesetzes LGBl. Nr. 83/2016 treten mit 1. Jänner 2017 in Kraft.
 (8) § 4 Abs. 4 und § 55a Abs. 3 Z 1 in der Fassung des Gesetzes LGBl. Nr. 40/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(9) § 20 Abs. 5 und § 22 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 40/2018 treten mit 25. Mai 2018 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40007964","since":"2002-06-25","amended_by":"LGBl. Nr. 64/2002"} -->

@@ -413,13 +413,13 @@ innerhalb einer Funktionsperiode. Pro Kalenderjahr dürfen nicht mehr als fünf 
 (3) Der Personalvertreterausschuss (die Vertrauensperson), wenn ein Zentralausschuss besteht, dieser, hat den Dienstgeber mindestens vier Wochen vor Beginn der Zeit, für den die Freistellung beansprucht wird, hiervon in Kenntnis zu setzen. Der Zeitpunkt der Freistellung ist im Einvernehmen zwischen Personalvertreterausschuss (Vertrauensperson), wenn ein Zentralausschuss besteht, zwischen diesem, und Dienstgeber unter Bedachtnahme auf die dienstlichen Erfordernisse und die berechtigten Interessen der Personalvertretung festzusetzen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40002935","since":"2000-01-01"} -->
+<!-- {"label":"§ 29","id":"LBG40020043","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 29**
 **Akteneinsicht**
 (1) Den Personalvertretern und den Mitgliedern der Wahlausschüsse ist die Einsicht und Abschriftnahme (Ablichtung) der Akten oder Aktenteile oder der automationsunterstützt aufgezeichneten Dienstnehmerdaten zu gestatten, deren Kenntnis zur Erfüllung der der Personalvertretung übertragenen Aufgaben erforderlich ist.
 (2) Von der Akteneinsicht ausgenommen sind Beratungsprotokolle, Amtsvorträge, Erledigungsentwürfe und sonstige Schriftstücke (Mitteilungen anderer Behörden, Meldungen, Berichte u. dgl.), deren Einsichtnahme durch die Personalvertreter (Mitglieder der Wahlausschüsse) eine Schädigung berechtigter Interessen eines Bediensteten oder dritter Personen oder eine Gefährdung der Aufgaben der Behörden herbeiführen oder den Zweck des Verfahrens beeinträchtigen würde.
-(3) Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Dienstnehmerdaten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung des betroffenen Bediensteten zulässig.
+(3) Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Dienstnehmerdaten, die über die im Personalverzeichnis enthaltenen personenbezogenen Daten hinausgehen, ist nur mit Einwilligung des betroffenen Bediensteten zulässig.
 
 ## § 30
 <!-- {"label":"§ 30","id":"LBG40015585","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
@@ -541,13 +541,14 @@ Soweit in diesem Gesetz auf andere Gesetze verwiesen wird und nicht ausdrücklic
 - 4. Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, in der für die Gemeindevertragsbediensteten jeweils geltenden Fassung.
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40015586","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 41","id":"LBG40020044","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 41**
 **Wirksamkeitsbeginn**
 (1) Dieses Gesetz tritt mit 1. Jänner 2000 in Kraft.
 (2) Verordnungen auf Grund dieses Gesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
 (3) § 19 Abs. 2 und 12, § 25 Abs. 7 und § 30 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(4) § 29 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40003174","since":"2002-11-01","amended_by":"LGBl. Nr. 102/2002"} -->

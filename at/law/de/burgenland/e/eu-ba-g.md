@@ -22,7 +22,7 @@ language_status: "official"
 Die Bestimmungen dieses Gesetzes sind auf landesgesetzlich geregelte Berufe und auf Staatsangehörige eines EU-Mitgliedstaates, eines EWR-Vertragsstaates oder der Schweiz oder als deren begünstigte Angehörige sowie Staatsangehörige anderer Staaten, die Unionsbürgern aufgrund von Vorschriften der Europäischen Union hinsichtlich der Bedingungen der Niederlassung und Arbeitsbedingungen gleichgestellt sind, anzuwenden, die als Selbständige oder abhängig Beschäftigte, einschließlich der Angehörigen der freien Berufe, einen landesgesetzlich reglementierten Beruf ausüben wollen und die hierfür erforderlichen Berufsqualifikationen in einem anderen EU-Mitgliedstaat, einem anderen EWR-Vertragsstaat, in der Schweiz oder in Drittstaaten, sofern diese Qualifikationen nach den Rechtsvorschriften der Europäischen Union anzuerkennen sind, erworben haben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40017664","since":"2016-01-18"} -->
+<!-- {"label":"§ 2","id":"LBG40020036","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **II. Abschnitt**
 **Einheitlicher Ansprechpartner**
@@ -36,7 +36,7 @@ Die Bestimmungen dieses Gesetzes sind auf landesgesetzlich geregelte Berufe und 
 - 2. ansonsten an einen anderen einheitlichen Ansprechpartner. Der einheitliche Ansprechpartner hat die Einschreitende oder den Einschreitenden von einer solchen Weiterleitung zu verständigen.
 (5) Die Einbringung eines Anbringens gemäß Abs. 2 bei einem einheitlichen Ansprechpartner gilt außer im Fall des § 42 Abs. 1 erster Satz AVG als Einbringung bei der zuständigen Stelle. Ist in den Verwaltungsvorschriften eine bestimmte Form der Einbringung von Anbringen vorgesehen, hat der einheitliche Ansprechpartner die Einschreitende oder den Einschreitenden darauf hinzuweisen. Behördliche Entscheidungsfristen beginnen erst mit dem dritten Werktag nach der Einbringung.
 (6) Langen beim einheitlichen Ansprechpartner andere Anbringen als solche gemäß Abs. 2 ein, so hat er diese ohne unnötigen Aufschub auf Gefahr der oder des Einschreitenden an die zuständige Stelle weiterzuleiten oder die Einschreitende oder den Einschreitenden an diese zu verweisen.
-(7) Der einheitliche Ansprechpartner ist bei der Erfüllung seiner Aufgaben nach diesem Abschnitt gesetzlicher Dienstleister im Sinne des § 10 Abs. 2 des Datenschutzgesetzes 2000 - DSG 2000, BGBl. I Nr. 165/1999, der zur Erledigung der eingebrachten Anbringen zuständigen Stellen.
+(7) Der einheitliche Ansprechpartner ist bei der Erfüllung seiner Aufgaben nach diesem Abschnitt Auftragsverarbeiter im Sinne des Art. 28 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, der zur Erledigung der eingebrachten Anbringen zuständigen Stellen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40017665","since":"2016-01-18"} -->
@@ -91,7 +91,7 @@ vorlegen.
 (3) Einschreiterinnen oder Einschreiter können bei der Behörde nach Maßgabe der vorhandenen technischen Voraussetzungen elektronische Kopien von Originaldokumenten anfertigen lassen. Die Übereinstimmung der elektronischen Kopie mit dem Original ist durch eine Amtssignatur im Sinne des § 19 E-Government-Gesetz zu bestätigen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40017670","since":"2016-01-18"} -->
+<!-- {"label":"§ 8","id":"LBG40020037","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **III. Abschnitt**
 **Grenzüberschreitende Verwaltungszusammenarbeit**
@@ -101,16 +101,16 @@ vorlegen.
 (2) Der gegenseitige Informationsaustausch gemäß Abs. 1 umfasst insbesondere:
 - 1. Informationen im Sinne des Art. 8 der Richtlinie 2005/36/EG sowie
 - 2. Informationen über das Vorliegen disziplinarischer oder strafrechtlicher Sanktionen oder über sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die Ausübung der Tätigkeiten auswirken können (Art. 56 Abs. 2 der Richtlinie 2005/36/EG).
-Die Vertraulichkeit der ausgetauschten Informationen ist sicherzustellen und die Bestimmungen des Datenschutzgesetzes 2000 sind einzuhalten.
+Die Vertraulichkeit der ausgetauschten Informationen ist sicherzustellen und die datenschutzrechtlichen Bestimmungen sind einzuhalten.
 (3) Die Behörde hat die ihr im Rahmen des Informationsaustausches nach Abs. 2 von den Behörden anderer EU-Mitgliedstaaten, anderer EWR-Vertragsstaaten und der Schweiz übermittelten Informationen zu prüfen und diese über die aufgrund der übermittelten Informationen allenfalls gezogenen Konsequenzen zu unterrichten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40017671","since":"2016-01-18"} -->
+<!-- {"label":"§ 9","id":"LBG40020038","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 9**
 **Vorwarnmechanismus**
 (1) Die jeweils zuständige Behörde hat in den gesetzlich geregelten Fällen im Wege der Verbindungsstelle die zuständigen Behörden der anderen EU-Mitgliedstaaten, der anderen EWR-Vertragsstaaten und der Schweiz, sobald diese am EU-Binnenmarkt-Informationssystem (IMI) teilnimmt, über einen Berufsangehörigen, dem von einer Behörde oder einem Gericht die Ausübung der beruflichen Tätigkeit hinsichtlich landesgesetzlich geregelter Berufe im Bereich der Pflege und Erziehung Minderjähriger ganz, teilweise oder vorübergehend untersagt oder beschränkt worden ist, zu unterrichten.
-(2) Die Behörde hat die im Abs. 1 genannten Angaben spätestens drei Tage nach einer Entscheidung über die vollständige oder teilweise Beschränkung oder Untersagung der Ausübung der beruflichen Tätigkeit unter Anschluss folgender Daten zu übermitteln:
+(2) Die Behörde hat die im Abs. 1 genannten Angaben spätestens drei Tage nach einer Entscheidung über die vollständige oder teilweise Beschränkung oder Untersagung der Ausübung der beruflichen Tätigkeit unter Anschluss folgender personenbezogener Daten zu übermitteln:
 - 1. die Identität der oder des Berufsangehörigen;
 - 2. den betroffenen Beruf;
 - 3. die Angabe der entscheidenden Behörde oder des entscheidenden Gerichts;
@@ -150,7 +150,7 @@ Der Informationsaustausch zwischen der Behörde und den zuständigen Behörden d
 (2) Behörde im Sinne des III. Abschnitts dieses Gesetzes ist auch das Landesverwaltungsgericht.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40017675","since":"2016-01-18"} -->
+<!-- {"label":"§ 13","id":"LBG40020039","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 13**
 **Verweise**
@@ -158,8 +158,7 @@ Der Informationsaustausch zwischen der Behörde und den zuständigen Behörden d
 (2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich etwas anderes bestimmt wird, sind diese in der nachstehend angeführten Fassung anzuwenden:
 - 1. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Gesetzes BGBl. I Nr. 161/2013;
 - 2. E-Government-Gesetz - E-GovG, BGBl. I Nr. 10/2004, in der Fassung des Gesetzes BGBl. I Nr. 83/2013;
-- 3. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Gesetzes BGBl. I Nr. 33/2013;
-- 4. Datenschutzgesetz 2000 - DSG 2000, BGBl. I Nr. 165/1999, in der Fassung des Gesetzes BGBl. I Nr. 83/2013.
+- 3. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Gesetzes BGBl. I Nr. 33/2013.
 
 ## § 14
 <!-- {"label":"§ 14","id":"LBG40017676","since":"2016-01-18"} -->
@@ -180,8 +179,9 @@ Durch dieses Gesetz werden in österreichisches Recht umgesetzt:
 - 11. die Richtlinie 2014/66/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen im Rahmen eines unternehmensinternen Transfers, ABl. Nr. L 157 vom 27.05.2014 S. 1.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40017677","since":"2016-01-18"} -->
+<!-- {"label":"§ 15","id":"LBG40020040","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 15**
-**Inkrafttreten**
-Dieses Gesetz tritt am 18. Jänner 2016 in Kraft.
+**Inkrafttreten, Außerkrafttreten**
+(1) Dieses Gesetz tritt am 18. Jänner 2016 in Kraft.
+(2) Das Inhaltsverzeichnis, § 2 Abs. 7, § 8 Abs. 2, § 9 Abs. 2 und § 13 Abs. 2 Z 3 in der Fassung des Gesetzes LGBl. Nr. 40/2018 treten mit 25. Mai 2018 in Kraft; gleichzeitig entfällt § 13 Abs. 2 Z 4.

@@ -475,19 +475,19 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 (2) Die für den Unabhängigen Verwaltungssenat Burgenland zuständigen Personalvertretungsorgane nehmen - abweichend von § 23 des Burgenländischen Landes-Personalvertretungsgesetzes - die der Personalvertretung obliegenden Aufgaben hinsichtlich der Bediensteten des Landesverwaltungsgerichtes bis zum Ablauf der Zeit, für die sie gewählt wurden (§ 13 Abs. 1 des Burgenländischen LandesPersonalvertretungsgesetzes), wahr.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40014697","since":"2014-01-01"} -->
+<!-- {"label":"§ 37","id":"LBG40020070","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **3. Hauptstück**
 **Schlussbestimmungen**
 **§ 37**
 **Datenschutzbestimmungen**
 (1) Das Amt der Landesregierung und das Landesverwaltungsgericht dürfen von Bewerbern und Bewerberinnen für das Amt als Landesverwaltungsrichter und Landesverwaltungsrichterin Identifikationsdaten, Erreichbarkeitsdaten, Staatsbürgerschaftsdaten, Daten über Ausbildungen, berufliche Tätigkeiten sowie Gesundheitsdaten verarbeiten.
-(2) Das Landesverwaltungsgericht darf ferner folgende Daten verarbeiten:
+(2) Das Landesverwaltungsgericht darf ferner folgende personenbezogene Daten verarbeiten:
 - 1. von Mitgliedern des Landesverwaltungsgerichtes: Daten über Aufgaben und Funktionen im Landesverwaltungsgericht, über sonstige Tätigkeiten und Funktionen sowie über die Arbeitsleistung;
 - 2. von fachkundigen Laienrichtern und Laienrichterinnen: Identifikationsdaten, Erreichbarkeitsdaten, Staatsbürgerschaftsdaten, Daten über Aufgaben im Landesverwaltungsgericht, Daten über Ausbildungen, berufliche Tätigkeiten und Funktionen.
-(3) Das Landesverwaltungsgericht darf von seinen Mitgliedern im Verfahren zur Abnahme der ihnen zufallenden Sachen sowie von fachkundigen Laienrichtern und Laienrichterinnen im Amtsenthebungsverfahren auch gesundheitsbezogene Daten verarbeiten.
-(4) Das Amt der Landesregierung, der Präsident oder die Präsidentin, die Vollversammlung und die Ausschüsse dürfen die Daten nur verarbeiten, sofern sie für die Erfüllung ihrer gesetzlichen Aufgaben erforderlich sind.
-(5) Das Landesverwaltungsgericht hat die Daten, sobald diese für die Erfüllung der gesetzlichen Aufgaben bzw. für die Zwecke des jeweiligen Verfahrens nicht mehr erforderlich sind, zu löschen.
+(3) Das Landesverwaltungsgericht darf von seinen Mitgliedern im Verfahren zur Abnahme der ihnen zufallenden Sachen sowie von fachkundigen Laienrichtern und Laienrichterinnen im Amtsenthebungsverfahren auch personenbezogene Gesundheitsdaten verarbeiten.
+(4) Das Amt der Landesregierung, der Präsident oder die Präsidentin, die Vollversammlung und die Ausschüsse dürfen die personenbezogenen Daten nur verarbeiten, sofern sie für die Erfüllung ihrer gesetzlichen Aufgaben erforderlich sind.
+(5) Das Landesverwaltungsgericht hat die personenbezogenen Daten, sobald diese für die Erfüllung der gesetzlichen Aufgaben bzw. für die Zwecke des jeweiligen Verfahrens nicht mehr erforderlich sind, zu löschen.
 (6) Als Identifikationsdaten im Sinne des Abs. 1 sowie des Abs. 2 Z 2 gelten der Vor- und Familien- oder Nachname, das Geburtsdatum, allfällige akademische Grade, Standesbezeichnungen und Titel.
 
 ## § 38

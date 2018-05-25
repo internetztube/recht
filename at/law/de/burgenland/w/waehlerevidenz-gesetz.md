@@ -67,11 +67,11 @@ Auf Verlangen der Gemeinde hat der Antragsteller seine Identität durch einen mi
 (4) In die Landes-Wählerevidenz oder die Gemeinde-Wählerevidenz aufgenommene oder aufzunehmende Personen, die zum ordentlichen oder außerordentlichen Präsenzdienst einberufen oder zum ordentlichen oder außerordentlichen Zivildienst zugewiesen werden, sind, außer im Falle einer Verlegung des Wohnsitzes, während der Leistung dieser Dienste in die Landes-Wählerevidenz oder die Gemeinde-Wählerevidenz der Gemeinde einzutragen, in der sie vor dem Zeitpunkt, für den sie einberufen oder zugewiesen wurden, ihren Wohnsitz hatten. Die bereits erfolgte Eintragung wird durch die Einberufung zum Präsenzdienst oder die Zuweisung zum Zivildienst nicht berührt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12005789","since":"1996-01-01"} -->
+<!-- {"label":"§ 5","id":"LBG40020089","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 5**
 **Einsichtnahme**
-In die Landes-Wählerevidenz und die Gemeinde-Wählerevidenz kann jeder österreichische Staatsbürger, der sich von ihrer Vollständigkeit und Richtigkeit überzeugen will, Einsicht nehmen. Das Einsichtsrecht in die Gemeinde-Wählerevidenz steht auch Angehörigen eines anderen Mitgliedsstaates der Europäischen Union zu. Die in allgemeinen Vertretungskörpern vertretenen Wählergruppen können überdies aus der Landes-Wählerevidenz und der Gemeinde-Wählerevidenz Abschriften verlangen. Wenn eine Wählergruppe ein solches Ersuchen an die Gemeinde stellt, hat diese Abschriften herzustellen und der Wählergruppe gegen Ersatz der Kosten auszufolgen.
+In die Landes-Wählerevidenz und die Gemeinde-Wählerevidenz kann jeder österreichische Staatsbürger, der sich von ihrer Vollständigkeit und Richtigkeit überzeugen will, Einsicht nehmen. Das Einsichtsrecht in die Gemeinde-Wählerevidenz steht auch Angehörigen eines anderen Mitgliedsstaates der Europäischen Union zu. Die in allgemeinen Vertretungskörpern vertretenen Wählergruppen können überdies aus der Landes-Wählerevidenz und der Gemeinde-Wählerevidenz für Zwecke des § 1 Abs. 2 des Parteiengesetzes 2012, BGBl. I Nr. 56/2012, in der Fassung des Gesetzes BGBl. I Nr. 25/2018, sowie für Zwecke der Statistik Abschriften verlangen. Der Empfänger der Abschriften hat den betroffenen Personenkreis in geeigneter Weise zu informieren. Wenn eine Wählergruppe ein solches Ersuchen an die Gemeinde stellt, hat diese Abschriften herzustellen und der Wählergruppe gegen Ersatz der Kosten auszufolgen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG40016008","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
@@ -92,6 +92,13 @@ In die Landes-Wählerevidenz und die Gemeinde-Wählerevidenz kann jeder österre
 **Beschwerde an das Landesverwaltungsgericht**
 (1) Gegen die Entscheidung gemäß § 6 Abs. 5 können die Berichtigungswerberin oder der Berichtigungswerber sowie die von der Entscheidung betroffene Person innerhalb von zwei Wochen nach Zustellung der Entscheidung schriftlich eine Beschwerde an das Landesverwaltungsgericht erheben. Diese Beschwerde ist bei der Gemeindewahlbehörde einbringen. Die Gemeindewahlbehörde hat der Beschwerdegegnerin oder den Beschwerdegegner von der eingebrachten Beschwerde innerhalb von zwei Wochen mit dem Beifügen zu verständigen, dass es ihr oder ihm freisteht, innerhalb von zwei Wochen nach der an sie oder ihn ergangenen Verständigung in die Beschwerde Einsicht und zu den vorgebrachten Beschwerdegründen Stellung zu nehmen.
 (2) Über die Beschwerde hat das Landesverwaltungsgericht in der Sache selbst zu entscheiden.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"LBG40020088","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
+
+**§ 7a**
+**Ausschluss des Widerspruchsrechts und des Rechts auf Einschränkung der Verarbeitung**
+Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Gesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 der Datenschutz-Grundverordnung. Darüber sind die betroffenen Personen in geeigneter Weise zu informieren.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40010009","since":"2010-02-05","amended_by":"LGBl. Nr. 13/2010"} -->
@@ -148,13 +155,14 @@ Die in diesem Gesetz verwendeten personenbezogenen Ausdrücke beziehen sich glei
 § 3 Abs. 1, § 5 und § 6 Abs. 1 ergehen in Umsetzung der Richtlinie 94/80/EG des Rates vom 19. Dezember 1994 über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechtes bei den Kommunalwahlen für Unionsbürger mit Wohnsitz in einem Mitgliedsstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. 1994 Nr. L 368/38.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40016012","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
+<!-- {"label":"§ 15","id":"LBG40020090","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 15**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit 1. Jänner 1996 in Kraft.
 (2) §§ 7 und 9 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (3) § 6 Abs. 1 bis 5, § 7 Abs. 1, § 9 und § 10 Z 1 in der Fassung des Gesetzes LGBl. Nr. 1/2014 treten mit 1. Jänner 2014 in Kraft.
+(4) §§ 5 und 7a in der Fassung des Gesetzes LGBl. Nr. 40/2018 treten mit 25. Mai 2018 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40012335","since":"2002-06-25","amended_by":"LGBl. Nr. 65/2002"} -->

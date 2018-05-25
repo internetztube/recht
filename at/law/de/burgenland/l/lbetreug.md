@@ -143,13 +143,13 @@ Die Kostenhöchstsätze, die Kostenaufteilung und die Kostentragung für die Erf
 Die Kosten, welche über die Grundversorgungsvereinbarung gemäß Art. 15a B-VG hinausgehen, werden zur Gänze vom Land getragen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40015674","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 10","id":"LBG40020065","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 10**
-**Verwendung personenbezogener Daten**
-(1) Die Landesregierung ist ermächtigt, sich für Zwecke der Gewährleistung der Grundversorgung nach diesem Landesgesetz der automationsunterstützten Datenverarbeitung zu bedienen. Zu diesem Zweck dürfen auch Daten über zu versorgende Menschen in einem Informationsverbundsystem verwendet werden, die sich auf die für die Versorgung relevanten Umstände beziehen, wie insbesondere Namen, Geburtsdatum, persönliche Kennzeichen, Herkunftsland, Dokumentendaten, Berufsausbildung, Religionsbekenntnis, Volksgruppe und Gesundheitszustand.
-(2) Darüber hinaus ist die Landesregierung für Zwecke der Abrechnung gemäß Art. 10 bis 12 der Grundversorgungsvereinbarung ermächtigt, Daten von Fremden gemäß Art. 2 Abs. 1 der Grundversorgungsvereinbarung automationsunterstützt zu verwenden.
-(3) Die Landesregierung darf Daten nach Abs. 1 an die mit der Versorgung von Fremden gemäß Art. 2 Abs. 1 der Grundversorgungsvereinbarung betrauten Dienststellen und Beauftragte der Länder, an beauftragte Rechtsträger, an das Arbeitsmarktservice, an die Sozialversicherungsträger, an die Sicherheitsbehörden, an die Jugendwohlfahrtsbehörden, an den Fonds zur Integration von Flüchtlingen, an den Vertreter des Hochkommissärs der Vereinten Nationen für die Flüchtlinge und an ausländische Asylbehörden übermitteln.
+**Verarbeitung personenbezogener Daten**
+(1) Die Landesregierung ist ermächtigt, sich für Zwecke der Gewährleistung der Grundversorgung nach diesem Landesgesetz der automationsunterstützten Datenverarbeitung zu bedienen. Zu diesem Zweck dürfen auch personenbezogene Daten über zu versorgende Menschen gemeinsam verarbeitet werden, die sich auf die für die Versorgung relevanten Umstände beziehen, wie insbesondere Namen, Geburtsdatum, persönliche Kennzeichen, Herkunftsland, Dokumentendaten, Berufsausbildung, Religionsbekenntnis, Volksgruppe und Gesundheitszustand. In diesem Fall obliegt die Erfüllung von Informations-, Auskunfts-, Berichtigungs-, Löschungs- und sonstigen Pflichten nach der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, jedem Verantwortlichen hinsichtlich jener personenbezogenen Daten, die im Zusammenhang mit den von ihm wahrgenommenen Aufgaben verarbeitet werden. Nimmt eine betroffene Person ein Recht nach der Datenschutz-Grundverordnung gegenüber einem gemäß dem zweiten Satz unzuständigen Verantwortlichen wahr, ist sie an den zuständigen Verantwortlichen zu verweisen.
+(2) Darüber hinaus ist die Landesregierung für Zwecke der Abrechnung gemäß Art. 10 bis 12 der Grundversorgungsvereinbarung ermächtigt, personenbezogene Daten von Fremden gemäß Art. 2 Abs. 1 der Grundversorgungsvereinbarung automationsunterstützt zu verarbeiten.
+(3) Die Landesregierung darf personenbezogene Daten nach Abs. 1 an die mit der Versorgung von Fremden gemäß Art. 2 Abs. 1 der Grundversorgungsvereinbarung betrauten Dienststellen und Beauftragte der Länder, an beauftragte Rechtsträger, an das Arbeitsmarktservice, an die Sozialversicherungsträger, an die Sicherheitsbehörden, an die Jugendwohlfahrtsbehörden, an den Fonds zur Integration von Flüchtlingen, an den Vertreter des Hochkommissärs der Vereinten Nationen für die Flüchtlinge und an ausländische Asylbehörden übermitteln.
 (4) Der Hauptverband und der jeweils zuständige österreichische Sozialversicherungsträger haben der Landesregierung und dem Landesverwaltungsgericht Auskünfte über Versicherungsverhältnisse von versorgten Menschen zu erteilen.
 (5) Daten nach Abs.1 und 2 sind zwei Jahre nach Ende der Betreuung zu löschen, soweit sie nicht in anhängigen Verfahren benötigt werden.
 
@@ -196,7 +196,7 @@ Die Kosten, welche über die Grundversorgungsvereinbarung gemäß Art. 15a B-VG 
 - 5. Richtlinie 2013/33/EU zur Festlegung von Normen für die Aufnahme von Personen, die internationalen Schutz beantragen, ABl. Nr. L 180 vom 29.06.2013, S. 96.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40017534","since":"2015-12-05","amended_by":"LGBl. Nr. 56/2015"} -->
+<!-- {"label":"§ 13","id":"LBG40020066","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 13**
 **Inkrafttreten**
@@ -205,3 +205,4 @@ Die Kosten, welche über die Grundversorgungsvereinbarung gemäß Art. 15a B-VG 
 - 1. § 5 Abs. 1 mit dem auf die Kundmachung folgenden Tag;
 - 2. § 5 Abs. 3, § 10 Abs. 4 und § 11 Abs. 1 mit 1. Jänner 2014; gleichzeitig entfällt § 11 Abs. 5.
 (3) § 2 Abs. 1 und 5, § 4 Abs. 1, § 7 Abs. 2 und 4, § 8 Abs. 1, § 11 Abs. 4, §§ 11a und 12 in der Fassung des Gesetzes LGBl. Nr. 56/2015 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(4) Die Überschrift des § 10 und § 10 Abs. 1 bis 3 in der Fassung des Gesetzes LGBl. Nr. 40/2018 treten mit 25. Mai 2018 in Kraft.

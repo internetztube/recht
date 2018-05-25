@@ -117,6 +117,13 @@ persönlich in Kenntnis zu setzen.
 **Kostenersatz und Fristen**
 Die Bestimmungen der §§ 88 und 90 der Landtagswahlordnung 1995 - LTWO 1995, LGBl. Nr. 4/1996, sind sinngemäß anzuwenden.
 
+## § 11a
+<!-- {"label":"§ 11a","id":"LBG40020100","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
+
+**§ 11a**
+**Ausschluss des Widerspruchsrechts und des Rechts auf Einschränkung der Verarbeitung**
+Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Gesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 der Datenschutz-Grundverordnung. Darüber sind die betroffenen Personen in geeigneter Weise zu informieren.
+
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40005535","since":"2005-07-26","amended_by":"LGBl. Nr. 56/2005"} -->
 
@@ -125,11 +132,12 @@ Die Bestimmungen der §§ 88 und 90 der Landtagswahlordnung 1995 - LTWO 1995, LG
 Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12002514","since":"1982-10-04"} -->
+<!-- {"label":"§ 13","id":"LBG40020101","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 13**
 **Inkrafttreten**
-Dieses Gesetz tritt am 4. Oktober 1982 in Kraft.
+(1) Dieses Gesetz tritt am 4. Oktober 1982 in Kraft.
+(2) § 11a in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40011978","since":"2005-07-26","amended_by":"LGBl. Nr. 56/2005"} -->

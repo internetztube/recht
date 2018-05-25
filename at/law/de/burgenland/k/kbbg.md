@@ -505,11 +505,11 @@ Das Land fördert die Fortbildung der pädagogischen Fachkräfte, der Helferinne
 Die in diesem Landesgesetz festgelegten Aufgaben der Gemeinden sind im eigenen Wirkungsbereich wahrzunehmen.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"LBG40014550","since":"2013-09-01","amended_by":"LGBl. Nr. 36/2013"} -->
+<!-- {"label":"§ 33a","id":"LBG40020057","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 33a**
-**Verwendung personenbezogener Daten**
-(1) Die Landesregierung ist berechtigt Daten zum Zwecke
+**Verarbeitung personenbezogener Daten**
+(1) Die Landesregierung ist berechtigt personenbezogene Daten zum Zwecke
 - 1. der Durchführung der Sprachförderung,
 - 2. der Bedarfserhebung,
 - 3. der Durchführung von integrativen Maßnahmen,
@@ -518,8 +518,8 @@ Die in diesem Landesgesetz festgelegten Aufgaben der Gemeinden sind im eigenen W
 - 6. der Abwicklung der finanziellen Förderungen,
 - 7. der rechtlichen und pädagogischen Aufsicht über die Kinderbetreuungseinrichtungen,
 - 8. der Statistik
-zu verwenden, sofern diese Daten für die Erfüllung der nach diesem Gesetz obliegenden Aufgaben erforderlich sind.
-(2) Für die Verwendung der Daten kann ein Informationsverbundsystem im Sinne des § 50 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, in der Fassung des Gesetzes BGBl. I Nr. 57/2013, eingerichtet werden.
+zu verarbeiten, sofern diese personenbezogenen Daten für die Erfüllung der nach diesem Gesetz obliegenden Aufgaben erforderlich sind.
+(2) Die für die Vollziehung dieses Gesetzes erforderlichen personenbezogenen Daten können gemeinsam verarbeitet werden. In diesem Fall obliegt die Erfüllung von Informations-, Auskunfts-, Berichtigungs-, Löschungs- und sonstigen Pflichten nach der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, jedem Verantwortlichen hinsichtlich jener personenbezogenen Daten, die im Zusammenhang mit den von ihm wahrgenommenen Aufgaben verarbeitet werden. Nimmt eine betroffene Person ein Recht nach der Datenschutz-Grundverordnung gegenüber einem gemäß dem zweiten Satz unzuständigen Verantwortlichen wahr, ist sie an den zuständigen Verantwortlichen zu verweisen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"LBG40015624","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
@@ -542,7 +542,7 @@ zu verwenden, sofern diese Daten für die Erfüllung der nach diesem Gesetz obli
 Mit dem Gesetz LGBl. Nr. 23/2016 wird die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 268 vom 15.10.2015 S. 35, umgesetzt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40018217","since":"2016-10-06","amended_by":"LGBl. Nr. 66/2016"} -->
+<!-- {"label":"§ 35","id":"LBG40020058","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 35**
 **In- und Außerkrafttreten und Übergangsbestimmungen**
@@ -566,3 +566,4 @@ Mit dem Gesetz LGBl. Nr. 23/2016 wird die Richtlinie 2005/36/EG über die Anerke
 (16) § 14 Abs. 9 und § 15 in der Fassung des Gesetzes LGBl. Nr. 1/2014 treten mit 1. Dezember 2013 in Kraft.
 (17) Das Inhaltsverzeichnis, § 14 Abs. 2 und die §§ 14a und 34a in der Fassung des Gesetzes LGBl. Nr. 23/2016 treten mit der der Kundmachung folgenden Tag in Kraft.
 (18) Das Inhaltsverzeichnis, § 1 Abs. 3, § 3 Abs. 8, § 24 Abs. 11, § 24a sowie § 31 Abs. 3 und 7 in der Fassung des Gesetzes LGBl. Nr. 66/2016 treten mit 1. September 2016 in Kraft.
+(19) Das Inhaltsverzeichnis und § 33a in der Fassung des Gesetzes LGBl. Nr. 40/2018 treten mit 25. Mai 2018 in Kraft.
