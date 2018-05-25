@@ -13,7 +13,7 @@ language_status: "official"
 # Militärbefugnisgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40109896","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40203150","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **1. Teil**
 **Allgemeine Bestimmungen**
@@ -26,7 +26,7 @@ soweit diese Personen mit der Erfüllung von Aufgaben der militärischen Landesv
 (3) Militärische Bereiche nach diesem Bundesgesetz sind unbewegliche Sachen, die zur Erfüllung von Aufgaben der militärischen Landesverteidigung zur Verfügung stehen. Militärische Bereiche sind nach Maßgabe der jeweiligen besonderen örtlichen und militärischen Verhältnisse zu kennzeichnen.
 (4) Heeresgut nach diesem Bundesgesetz sind bewegliche Sachen, die militärischen Organen zur Erfüllung der ihnen übertragenen Aufgaben zur Verfügung stehen.
 (5) Militärische Geheimnisse nach diesem Bundesgesetz sind alle militärisch bedeutsamen Tatsachen, Erkenntnisse, Nachrichten und Vorhaben, die nur einem begrenzten Personenkreis zugänglich sind und ihrer Art nach offenbar nicht ohne Gefahr für die Erfüllung einer Aufgabe des Bundesheeres preisgegeben werden können.
-(6) Daten nach diesem Bundesgesetz sind sämtliche personenbezogenen Daten im Sinne des § 4 Z 1 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999.
+(6) Daten nach diesem Bundesgesetz sind sämtliche personenbezogenen Daten im Sinne des § 36 Abs. 2 Z 1 des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999.
 (7) Militärische Rechtsgüter nach diesem Bundesgesetz sind
 - 1. Leben und Gesundheit von Personen, die mit der Vollziehung militärischer Angelegenheiten betraut sind, während ihrer Dienstausübung, oder
 - 2. darüber hinaus Leben und Gesundheit von Organwaltern verfassungsmäßiger Einrichtungen sowie von Vertretern ausländischer Staaten oder internationaler Organisationen oder sonstiger zwischenstaatlicher Einrichtungen, sofern deren Schutz jeweils im Rahmen der militärischen Landesverteidigung zu gewährleisten ist, oder
@@ -82,6 +82,12 @@ Eine Übertragung von Aufgaben, die zur Ausübung von Befugnissen nach diesem Bu
 - 1. Anlass und Zweck der getroffenen Maßnahme und
 - 2. eine Personalnummer des einschreitenden Organes.
 (2) Die Rechte nach Abs. 1 entfallen, solange dadurch die Erfüllung der Aufgabe gefährdet wäre.
+
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40203159","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**Verarbeitung personenbezogener Daten**
+§ 5a. Der Bundesminister für Landesverteidigung und die sonstigen mit der Vollziehung dieses Bundesgesetzes betrauten Behörden sowie der Rechtsschutzbeauftragte dürfen zur Wahrnehmung der ihnen jeweils nach diesem Bundesgesetz übertragenen Aufgaben personenbezogene Daten nach § 55a Abs. 1 Z 1 und 3 bis 5 WG 2001 verarbeiten, sofern die jeweiligen Daten zur Erfüllung einer Aufgabe oder zur Ausübung einer Befugnis nach diesem Bundesgesetz erforderlich sind.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40010927","since":"2001-07-01"} -->
@@ -227,10 +233,11 @@ Wird eine Sache sichergestellt, so ist dem Betroffenen hierüber ehestmöglich e
 - 2. anzunehmen ist, dass der Grund für die Sicherstellung dauernd bestehen bleibt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40010936","since":"2001-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR40203151","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Verarbeitung von Daten**
-§ 15. Im Wachdienst dürfen Daten ausschließlich in Ausübung der damit verbundenen Befugnisse zur Erfüllung der zu Grunde liegenden Aufgaben verarbeitet werden.
+**Bildverarbeitung**
+§ 15. (1) Die Datenermittlung mit Bildübertragungs- und Bildaufzeichnungsgeräten (Bildverarbeitung) ist zulässig, wenn dies für Zwecke des Wachdienstes erforderlich ist.
+(2) Auf eine Bildverarbeitung nach Abs. 1 ist nach Maßgabe der jeweiligen besonderen örtlichen und militärischen Verhältnisse in geeigneter Form hinzuweisen. Ein derartiger Hinweis kann entfallen, wenn dies aus Gründen der militärischen Sicherheit unerlässlich ist.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40010937","since":"2001-07-01"} -->
@@ -298,10 +305,10 @@ Wird eine Sache sichergestellt, so ist dem Betroffenen hierüber ehestmöglich e
 § 21. Militärische Organe und Dienststellen, die mit Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr betraut sind, dürfen von jenen Personen Auskünfte einholen, von denen anzunehmen ist, sie könnten sachdienliche Hinweise für die Wahrnehmung der nachrichtendienstlichen Aufklärung oder Abwehr geben. Bei der Einholung von Auskünften ist auf die Freiwilligkeit der Mitwirkung hinzuweisen. Sollen durch die Einholung von Auskünften Daten ermittelt werden, so ist auch auf den amtlichen Charakter hinzuweisen. Besteht wegen wiederholter Kontakte über diese Umstände kein Zweifel, so können diese Hinweise entfallen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40155538","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
+<!-- {"label":"§ 22","id":"NOR40203152","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Verarbeitung von Daten**
-§ 22. (1) Militärische Organe und Dienststellen, die mit Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr betraut sind, dürfen zur Wahrnehmung der damit verbundenen Aufgaben Daten verarbeiten.
+**Besondere Datenverarbeitung**
+§ 22. (1) Militärische Organe und Dienststellen, die mit der nachrichtendienstlichen Aufklärung oder Abwehr betraut sind, dürfen neben personenbezogenen Daten nach § 5a auch weitere besondere Kategorien personenbezogener Daten im Sinne des § 39 DSG verarbeiten, soweit dies zur Erfüllung der Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr unbedingt erforderlich und verhältnismäßig ist. Dabei sind angemessene Vorkehrungen zur Wahrung der Geheimhaltungsinteressen der Betroffenen zu treffen. Dabei kann die Unterrichtung der betroffenen Person auch nach den §§ 43 Abs. 1 und 45 Abs. 4 DSG soweit und solange aufgeschoben, eingeschränkt oder unterlassen werden, wie dies im Einzelfall zur Erfüllung einer Aufgabe oder zur Ausübung einer Befugnis unbedingt erforderlich und verhältnismäßig ist.
 (2) Militärische Organe und Dienststellen nach Abs. 1 dürfen von den Organen der Gebietskörperschaften und der anderen Körperschaften des öffentlichen Rechts sowie von den durch diese Körperschaften betriebenen Stiftungen, Anstalten und Fonds jene Auskünfte verlangen, die diese Organe und Dienststellen als wesentliche Voraussetzung zur Erfüllung von Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr benötigen. Die ersuchte Stelle ist verpflichtet, Auskunft zu erteilen. Sie hat sich dabei auf Namen, Geschlecht, Wohnsitz, Geburtsort und Geburtsdatum sowie auf die von den militärischen Organen und Dienststellen zum Gegenstand der Anfrage gemachten Umstände zu beschränken. Eine Verweigerung der Auskunft unter der Berufung auf den Umstand, dass es sich um verarbeitete Daten handelt, ist nur zulässig, wenn eine Auskunftsbeschränkung ausdrücklich auch militärischen Dienststellen gegenüber gilt. Weiters ist eine Verweigerung der Auskunft insoweit zulässig, als andere öffentliche Interessen die Interessen der militärischen Landesverteidigung erheblich überwiegen oder völkerrechtliche Verpflichtungen einer Auskunftserteilung entgegenstehen. Über die Amtsverschwiegenheit hinausgehende sonstige gesetzliche Verpflichtungen zur Verschwiegenheit bleiben unberührt.
 (2a) Militärische Organe und Dienststellen nach Abs. 1 dürfen von den Betreibern öffentlicher Telekommunikationsdienste jene Auskünfte über Namen, Anschrift und Teilnehmernummer eines bestimmten Anschlusses verlangen, die diese Organe und Dienststellen als wesentliche Voraussetzung zur Erfüllung von Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr benötigen. Die ersuchte Stelle ist verpflichtet, die Auskunft unverzüglich und kostenlos zu erteilen.
 (3) Die Datenermittlung durch Beobachten (Observation) ist zulässig
@@ -353,10 +360,10 @@ Nach Tilgung einer solchen Verurteilung ist die Verlässlichkeit jedoch nicht me
 (4) Solange die Voraussetzungen nach Abs. 3 erfüllt sind, darf eine Verlässlichkeitsprüfung jedenfalls nach jeweils drei Jahren wiederholt werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40109901","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 24","id":"NOR40203153","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Durchführung der Verlässlichkeitsprüfung**
-§ 24. (1) Eine Verlässlichkeitsprüfung ist in den Fällen des § 23 Abs. 3 Z 1 nur auf Grund einer Erklärung des Betroffenen hinsichtlich seines Vorlebens und seiner gegenwärtigen Lebensumstände (Verlässlichkeitserklärung) und mit dessen Zustimmung durchzuführen. Der Bundesminister für Landesverteidigung und Sport hat mit Verordnung nähere Bestimmungen über die Verlässlichkeitserklärung zu erlassen.
+§ 24. (1) Eine Verlässlichkeitsprüfung ist in den Fällen des § 23 Abs. 3 Z 1 nur auf Grund einer Erklärung des Betroffenen hinsichtlich seines Vorlebens und seiner gegenwärtigen Lebensumstände (Verlässlichkeitserklärung) und mit dessen Einwilligung durchzuführen. Der Bundesminister für Landesverteidigung und Sport hat mit Verordnung nähere Bestimmungen über die Verlässlichkeitserklärung zu erlassen.
 (2) In die Verlässlichkeitsprüfung sind jene Daten einzubeziehen, die die mit Aufgaben der nachrichtendienstlichen Abwehr betrauten militärischen Dienststellen ermittelt haben. Darüber hinaus dürfen im Wege eines Auskunftsverlangens nach § 21 oder § 22 Abs. 2 ermittelt werden
 - 1. im Falle des § 23 Abs. 3 Z 1 die zur Überprüfung der Richtigkeit und Vollständigkeit der vom Geprüften gemachten Angaben notwendigen Daten und
 - 2. im Falle des § 23 Abs. 3 Z 2 jene Daten, ohne die die Durchführung der Verlässlichkeitsprüfung nicht möglich wäre.
@@ -364,7 +371,7 @@ Bei der Einbeziehung von Daten in eine Verlässlichkeitsprüfung ist die Verhäl
 (3) Im Falle einer Verlässlichkeitsprüfung nach § 23 Abs. 3 Z 1 haben sich die Ermittlungen auf die Überprüfung der Verlässlichkeitserklärung zu beschränken. Widersprechen die Ergebnisse solcher Ermittlungen der Verlässlichkeitserklärung, so ist dem Betroffenen Gelegenheit zu einer Äußerung zu geben.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40109902","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 25","id":"NOR40203154","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Übermittlung**
 § 25. (1) Militärische Organe und Dienststellen, die mit Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr betraut sind, dürfen Daten übermitteln
@@ -384,7 +391,7 @@ Die Unzulässigkeit einer Datenübermittlung nach Z 2 gilt nicht hinsichtlich an
 - 3. der Datenempfänger nicht für den gebotenen Schutz des Privatlebens des Betroffenen Sorge tragen oder Auflagen der übermittelnden militärischen Organe und Dienststellen missachten werde oder
 - 4. hiedurch gegen eine völkerrechtliche Verpflichtung verstoßen wird.
 (3) Eine Übermittlung nach Abs. 1 Z 4 ist nur zulässig, wenn dem Datenempfänger auferlegt ist,
-- 1. die übermittelten Daten ohne Zustimmung der übermittelnden Organe und Dienststellen zu keinen anderen als den der Übermittlung zu Grunde liegenden Zwecken zu verwenden,
+- 1. die übermittelten Daten ohne Einwilligung der übermittelnden Organe und Dienststellen zu keinen anderen als den der Übermittlung zu Grunde liegenden Zwecken zu verwenden,
 - 2. die übermittelten Daten zu löschen, sobald
   - a) sich die Unrichtigkeit der Daten ergibt oder
   - b) die übermittelnde Dienststelle mitteilt, dass die übermittelten Daten rechtswidrig ermittelt oder übermittelt worden sind, oder
@@ -396,7 +403,7 @@ und
 (6) Der Bundesminister für Landesverteidigung und Sport hat dem Rechtsschutzbeauftragten bis Ende Jänner jeden Jahres über die im Vorjahr durchgeführten Übermittlungen von Daten österreichischer Staatsbürger nach Abs. 1 Z 4 zu berichten.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40109903","since":"2009-09-01","amended_by":"BGBl. I Nr. 85/2009"} -->
+<!-- {"label":"§ 26","id":"NOR40203155","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **3. Hauptstück**
 **Militärische Luftraumüberwachung**
@@ -406,7 +413,7 @@ und
 - 1. jene den österreichischen Luftraum benützenden Luftfahrzeuge stellen, die einer Verletzung der Lufthoheit oder einer Gefährdung der Einsatzbereitschaft des Bundesheeres verdächtig sind, und
 - 2. die maßgeblichen Umstände dieser Luftraumbenützung einschließlich der Identität des Luftfahrzeuges feststellen.
 (3) Die militärischen Organe nach Abs. 2 dürfen zur Durchsetzung ihrer Befugnisse die Maßnahmen zur Befugnisausübung nach den §§ 16 bis 19 anwenden.
-(4) Im Rahmen der militärischen Luftraumüberwachung dürfen Daten ausschließlich in Ausübung der damit verbundenen Befugnisse zur Erfüllung der zu Grunde liegenden Aufgaben verarbeitet werden.
+(Anm.: Abs. 4 aufgehoben durch Art. 120 Z 10, BGBl. I Nr. 32/2018)
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40010948","since":"2001-07-01"} -->
@@ -471,14 +478,14 @@ dienen, hinsichtlich der zur Erfüllung dieser Aufgaben notwendigen Leistungen,
 (2) Lebenswichtig im Sinne des Abs. 1 sind jene Erfordernisse, die der Befriedigung dringend notwendiger Bedürfnisse des täglichen Lebens dienen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40155540","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
+<!-- {"label":"§ 31","id":"NOR40203149","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **2. Hauptstück**
 **Behörden und Verfahren**
 **Anforderungsbehörde**
 § 31. (1) Die Anforderung von Leistungen obliegt dem Militärkommando als Anforderungsbehörde.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 181/2013)
-(3) Das Militärkommando darf für Zwecke der Vorbereitung oder Durchführung einer Inanspruchnahme von Leistungen Daten verarbeiten.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 181/2013)
+(Anm.: Abs. 3 aufgehoben durch Art. 120 Z 10, BGBl. I Nr. 32/2018)
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40155541","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
@@ -785,13 +792,13 @@ Hinsichtlich dieser dinglichen Rechte tritt die Entschädigung an die Stelle des
 § 53. Jedermann hat Anspruch darauf, dass ihm gegenüber die in diesem Bundesgesetz vorgesehenen militärischen Maßnahmen nur in den Fällen und der Art gesetzt werden, die gesetzlich vorgesehen sind.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40155544","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
+<!-- {"label":"§ 54","id":"NOR40203156","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Beschwerden wegen behaupteter Verletzung subjektiver Rechte**
 § 54. (1) Das Bundesverwaltungsgericht erkennt nach Art. 130 Abs. 1 Z 2 B-VG über Beschwerden von Personen, die behaupten, durch die Ausübung unmittelbarer, nach den Bestimmungen dieses Bundesgesetzes ausgeübter Befehls- und Zwangsgewalt in ihren Rechten verletzt worden zu sein.
 (2) Darüber hinaus erkennt das Bundesverwaltungsgericht über Beschwerden von Personen, die behaupten, auf andere Weise durch die Besorgung von Aufgaben der militärischen Landesverteidigung in ihren Rechten verletzt worden zu sein, sofern diese Verletzung nicht in Bescheidform erfolgt ist. Diese Beschwerdemöglichkeit besteht nicht für Personen, die in einer solchen Angelegenheit bei der Parlamentarischen Bundesheerkommission eine Beschwerde nach § 4 WG 2001 erheben können.
 (3) Beschwerden nach Abs. 1, die sich gegen einen auf dieses Bundesgesetz gestützten Entzug der persönlichen Freiheit richten, können während der Dauer der Anhaltung bei der diese Maßnahme durchführenden militärischen Dienststelle eingebracht werden. Diese Dienststelle hat die Beschwerde unverzüglich dem Bundesverwaltungsgericht zuzuleiten.
-(4) Die Datenschutzbehörde entscheidet über Beschwerden wegen Verletzung von Rechten durch eine Datenverwendung entgegen den Bestimmungen dieses Bundesgesetzes.
+(4) Die Datenschutzbehörde entscheidet über Beschwerden wegen Verletzung von Rechten durch eine Datenverarbeitung entgegen den Bestimmungen dieses Bundesgesetzes.
 (5) Die Ausübung von Befugnissen nach diesem Bundesgesetz ist hinsichtlich eines Verfahrens zur Überprüfung ihrer Rechtmäßigkeit dem Bundesminister für Landesverteidigung und Sport zuzurechnen.
 
 ## § 56
@@ -802,7 +809,7 @@ Hinsichtlich dieser dinglichen Rechte tritt die Entschädigung an die Stelle des
 (2) Gegen Erkenntnisse und Beschlüsse des Bundesverwaltungsgerichtes über Beschwerden gegen Bescheide nach diesem Bundesgesetz steht auch dem Bundesminister für Landesverteidigung und Sport das Recht zu, beim Verwaltungsgerichtshof Revision zu erheben.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40155546","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
+<!-- {"label":"§ 57","id":"NOR40203157","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **3. Hauptstück**
 **Rechtsschutz im Bereich der Nachrichtendienste**
@@ -813,10 +820,10 @@ Hinsichtlich dieser dinglichen Rechte tritt die Entschädigung an die Stelle des
 (4) Dem Rechtsschutzbeauftragten sind zur Wahrnehmung seiner Aufgaben jederzeit Einsicht in alle erforderlichen Unterlagen und Aufzeichnungen zu gewähren, auf Verlangen Abschriften oder Kopien einzelner Aktenstücke unentgeltlich auszufolgen und alle erforderlichen Auskünfte zu erteilen. Insofern kann ihm gegenüber Amtsverschwiegenheit nicht geltend gemacht werden. Dies gilt jedoch nicht für Auskünfte und Unterlagen über die Identität von Personen oder über Quellen, deren Bekannt werden die nationale Sicherheit oder die Sicherheit von Menschen gefährden würde, und für Abschriften und Kopien, wenn das Bekannt werden der Information die nationale Sicherheit oder die Sicherheit von Menschen gefährden würde.
 (4a) Dem Rechtsschutzbeauftragten ist jederzeit Gelegenheit zu geben, die Durchführung der von ihm zu kontrollierenden Maßnahmen zu überwachen und alle Räume zu betreten, in denen Aufnahmen oder sonstige Überwachungsergebnisse aufbewahrt werden. Darüber hinaus hat er die Einhaltung der Pflicht zur Richtigstellung oder Löschung nach den datenschutzrechtlichen Bestimmungen zu überwachen.
 (5) Der Rechtsschutzbeauftragte hat dem Bundesminister für Landesverteidigung und Sport jährlich bis spätestens 31. März einen Bericht über seine Tätigkeit im abgelaufenen Jahr zu erstatten. Diesen Bericht hat der Bundesminister für Landesverteidigung und Sport dem ständigen Unterausschuss des Nationalrates zur Prüfung von nachrichtendienstlichen Maßnahmen zur Sicherung der militärischen Landesverteidigung auf dessen Verlangen im Rahmen des Auskunfts- und Einsichtsrechtes nach Art. 52a Abs. 2 B-VG zugänglich zu machen.
-(6) Nimmt der Rechtsschutzbeauftragte wahr, dass durch das Verwenden von Daten Rechte eines Betroffenen verletzt worden sind, der von dieser Datenverwendung keine Kenntnis hat, so ist er befugt,
+(6) Nimmt der Rechtsschutzbeauftragte wahr, dass durch das Verarbeiten von Daten Rechte eines Betroffenen verletzt worden sind, der von dieser Datenverarbeitung keine Kenntnis hat, so ist er befugt,
 - 1. den Betroffenen zu informieren oder
 - 2. eine Beschwerde nach § 54 Abs. 4 an die Datenschutzbehörde zu erheben.
-Eine Beschwerde nach Z 2 ist nur zulässig, wenn das Wissen des Betroffenen um die Existenz oder den Inhalt des Datensatzes die Sicherung der Einsatzbereitschaft des Bundesheeres oder der Interessen der umfassenden Landesverteidigung gefährden oder erheblich behindern würde und eine Information nach Z 1 daher nicht erfolgen kann. In einem Verfahren vor der Datenschutzbehörde nach Z 2 ist auf § 26 Abs. 2 DSG 2000 über die Beschränkung des Auskunftsrechtes Bedacht zu nehmen.
+Eine Beschwerde nach Z 2 ist nur zulässig, wenn das Wissen des Betroffenen um die Existenz oder den Inhalt des Datensatzes die Sicherung der Einsatzbereitschaft des Bundesheeres oder die Interessen der umfassenden Landesverteidigung gefährden oder erheblich behindern würde und eine Information nach Z 1 daher nicht erfolgen kann. In einem Verfahren vor der Datenschutzbehörde nach Z 2 ist auf § 22 Abs. 1 sowie auf § 43 Abs. 4 DSG betreffend die Einschränkungen des Auskunftsrechtes Bedacht zu nehmen.
 (7) (Verfassungsbestimmung) Eine Einschränkung der Befugnisse, Rechte und Pflichten des Rechtsschutzbeauftragten kann vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
 
 ## § 58
