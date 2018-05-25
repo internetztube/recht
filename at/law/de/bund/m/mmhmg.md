@@ -40,6 +40,25 @@ geregelt.
 - 5. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11;
 in österreichisches Recht umgesetzt.
 
+## § 1b
+<!-- {"label":"§ 1b","id":"NOR40203385","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+**Datenverarbeitung**
+§ 1b. (1) Medizinische Masseure und Heilmasseure sind ermächtigt, die im Rahmen der Berufsausübung nach den Bestimmungen dieses Bundesgesetzes erforderlichen personenbezogenen Daten zum Zweck
+- 1. der Dokumentation (§ 3 Abs. 1 und 3 und § 34),
+- 2. der Information und Auskunftserteilung (§ 3 Abs. 5 und § 33 Abs. 1 und 2),
+- 3. der Anzeige oder Meldung (§ 7 und § 35 Abs. 2 bis 5),
+- 4. der Honorarabrechnung (§ 35 Abs. 1)
+unter Einhaltung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, (im Folgenden: DSGVO) und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, zu verarbeiten.
+(2) Organe von Gebietskörperschaften und Gerichte sind ermächtigt, soweit dies zur Erfüllung der in diesem Bundesgesetz übertragenen Verpflichtungen erforderlich ist, personenbezogene Daten über Berufsangehörige zum Zweck
+- 1. der Information über gefälschte Berufsqualifikationen (§ 10 Abs. 12),
+- 2. der Einholung und Erteilung von Auskünften im Zusammenhang mit EWR-Berufsanerkennungen (§ 10 Abs. 13),
+- 3. der Information über Entziehung, Einschränkung und Wiedererteilung von Berufsberechtigungen (§ 15 Abs. 2 bis 4, § 16 Abs. 2 und 3, § 47 Abs. 2 bis 4 und § 48 Abs. 2 und 3),
+- 4. der Information über eine Erwachsenenvertretung für Berufsangehörige (§ 15 Abs. 6, § 47 Abs. 6)
+unter Einhaltung der DSGVO und des DSG zu übermitteln.
+(3) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 1 und 2 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 DSGVO ausgeschlossen.
+(4) Werden Daten gemäß Abs. 1 und 2 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 DSGVO vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40037412","since":"2003-04-01"} -->
 
@@ -48,16 +67,16 @@ in österreichisches Recht umgesetzt.
 (2) Sie haben sich über die neuesten Entwicklungen und Erkenntnisse der medizinischen und anderer berufsrelevanter Wissenschaften, die für den Tätigkeitsbereich maßgeblich sind, regelmäßig fortzubilden. Das Mindestmaß der Fortbildungsverpflichtung beträgt 40 Stunden innerhalb von fünf Jahren.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40037413","since":"2003-04-01"} -->
+<!-- {"label":"§ 3","id":"NOR40203380","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Allgemeine Dokumentationspflicht und Auskunftserteilung**
 § 3. (1) Medizinische Masseure und Heilmasseure sind verpflichtet, Aufzeichnungen über jede in Behandlung übernommene Person, insbesondere über den tätigkeitsrelevanten Zustand der Person bei Übernahme der Behandlung, die ärztlichen Anordnungen, den Behandlungsverlauf sowie über Art und Umfang der angewandten Tätigkeiten, zu führen und hierüber
 - 1. der behandelten Person,
 - 2. der zu ihrer gesetzlichen Vertretung befugten Person und
 - 3. der von ihr allenfalls namhaft gemachten Person alle Auskünfte zu erteilen. Sie sind verpflichtet, Personen gemäß Z 1 bis 3 über Verlangen Einsicht in die Dokumentation zu gewähren sowie gegen Kostenersatz die Herstellung von Abschriften zu ermöglichen.
-(2) Medizinische Masseure und Heilmasseure sind zur automationsunterstützten Ermittlung und Verarbeitung personenbezogener Daten gemäß Abs. 1 zum Zwecke der Dokumentation berechtigt. Personen gemäß Abs. 1 haben das Recht auf Einsicht, Richtigstellung unrichtiger und Löschung unzulässigerweise verarbeiteter Daten.
+(Anm.: Abs. 2 aufgehoben durch Art. 29 Z 3, BGBl. I Nr. 37/2018)
 (3) Die Dokumentation im Sinne des Abs. 1 und 2 ist durch den Dienstgeber bzw. durch den freiberuflich tätigen Heilmasseur mindestens zehn Jahre aufzubewahren. Dies gilt auch im Falle der Niederlegung der beruflichen Tätigkeit.
-(4) Im Falle einer automationsunterstützten Führung der Dokumentation sind die Daten durch den Dienstgeber bzw. durch den freiberuflich tätigen Heilmasseur auf geeigneten Datenträgern zur Einhaltung der Aufbewahrungspflicht zu sichern. Nach Ablauf der Aufbewahrungsfrist sind die Daten durch den Dienstgeber bzw. durch den freiberuflich tätigen Heilmasseur unwiederbringlich zu löschen.
+(Anm.: Abs. 4 aufgehoben durch Art. 29 Z 3, BGBl. I Nr. 37/2018)
 (5) Medizinische Masseure und Heilmasseure haben anderen Angehörigen der Gesundheitsberufe, die die betroffenen Patienten behandeln oder pflegen, die für die Behandlung und Pflege erforderlichen Auskünfte zu erteilen.
 
 ## § 4
@@ -476,12 +495,12 @@ zu informieren. Dabei ist sicherzustellen, dass in jedem Fall die der behandelte
 (3) Heilmasseure haben, sofern die Leistung nicht direkt mit einem inländischen Träger der Sozialversicherung oder der Krankenfürsorge verrechnet wird, nach erbrachter Leistung eine Rechnung über diese auszustellen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40037444","since":"2003-04-01"} -->
+<!-- {"label":"§ 34","id":"NOR40203382","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Besondere Dokumentationspflicht**
 § 34. (1) Daten der Dokumentation dürfen
 - 1. an die Sozialversicherungsträger, Krankenfürsorgeanstalten oder sonstige Kostenträger in dem Umfang, als er für den Empfänger zur Wahrnehmung der ihm übertragenen Aufgaben eine wesentliche Voraussetzung bildet, sowie
-- 2. an den anordnenden Arzt, in dessen Behandlung der Patient steht, mit Zustimmung des Patienten oder der zur gesetzlichen Vertretung befugten Person
+- 2. an den anordnenden Arzt, in dessen Behandlung der Patient steht, mit Einwilligung des Patienten oder der zur gesetzlichen Vertretung befugten Person
 übermittelt werden.
 (2) Im Falle des Ablebens eines freiberuflich tätigen Heilmasseurs ist sein Erbe oder sonstiger Rechtsnachfolger unter Wahrung des Datenschutzes verpflichtet, die Dokumentation für die der Aufbewahrungspflicht entsprechende Dauer gegen Ersatz der Aufbewahrungskosten dem Amt der zuständigen Landesregierung oder einem von diesem Amt benannten Dritten zu übermitteln.
 
