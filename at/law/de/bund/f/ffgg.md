@@ -13,7 +13,7 @@ language_status: "official"
 # Forschungsförderungsgesellschaftsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40202233","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40202235","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Errichtung der Österreichischen Forschungsförderungsgesellschaft mbH**
 § 1. (1) Zur Durchführung von Maßnahmen, die der Forschung, Technologieentwicklung und Innovation in Österreich dienen, wird die Österreichische Forschungsförderungsgesellschaft mbH (in weiterer Folge „Gesellschaft“) errichtet. Die Gesellschaft entsteht mit In-Kraft-Treten dieses Bundesgesetzes. § 2 Abs. 1 des Gesetzes über Gesellschaften mit beschränkter Haftung (GmbH-Gesetz – GmbHG), RGBl. Nr. 58/1906, ist nicht anzuwenden. Sämtliche Geschäftsanteile der Gesellschaft stehen im Eigentum des Bundes.
@@ -22,6 +22,7 @@ language_status: "official"
 (4) Der Sitz der Gesellschaft ist Wien. Das Geschäftsjahr ist das Kalenderjahr. Die Gesellschaft ist berechtigt, ihrer Firma oder der Abkürzung ihrer Firma (einschließlich Logo) das Bundeswappen beizusetzen.
 (5) Die Gesellschaft ist unter Beifügung der Errichtungserklärung und der gemäß GmbH-Gesetz – GmbHG geforderten Angaben beim Handelsgericht Wien rückwirkend zum Stichtag ihres Entstehens zum Firmenbuch anzumelden.
 (6) Soweit dieses Gesetz keine oder keine abweichenden Bestimmungen enthält, ist auf die Gesellschaft das GmbH-Gesetz – GmbHG anzuwenden.
+(7) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40201966","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
@@ -107,13 +108,13 @@ Dies gilt auch für Sonderzahlungen.
 (4) Das erste Mehrjahresprogramm ist bis spätestens 12 Monate nach In-Kraft-Treten dieses Gesetzes vorzulegen. Gleichzeitig mit dem ersten Mehrjahresprogramm hat die Gesellschaft ein vom Aufsichtsrat beschlossenes Unternehmenskonzept zur angestrebten Weiterentwicklung der Gesellschaft und ihrer Geschäftsbereiche der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie sowie der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort zur Genehmigung vorzulegen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40202234","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40202236","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Planungs- und Berichterstattungssystem und Datenschutz**
 § 9. (1) Die Geschäftsführung hat für die Einrichtung eines Planungs- und Berichterstattungssystems zu sorgen, das die Erfüllung der Berichterstattungspflichten nach den gesetzlichen Vorschriften und den Richtlinien gemäß § 15b Abs. 2 des Bundesgesetzes über die Führung des Bundeshaushaltes (Bundeshaushaltsgesetz – BHG), BGBl. Nr. 213/1986, sichert und eine Bewertung der Zielsetzungen, Maßnahmen und ihrer Zielerreichung ermöglicht.
 (2) Den jeweils zuständigen Bundesministerinnen oder Bundesministern sind die notwendigen Daten für die Erfüllung ihrer Planungs-, Strategie- und Controllingaufgaben zur Verfügung zu stellen. Die Gesellschaft hat auf Ersuchen der zuständigen Bundesministerinnen oder Bundesminister Berichte und Vorschläge zu erstatten.
 (3) Die Gesellschaft hat durch geeignete Maßnahmen sicherzustellen, dass der Austausch der für eine Zusammenarbeit und Abstimmung mit dem Fonds zur Förderung der wissenschaftlichen Forschung und anderen vom Bund getragenen Fördereinrichtungen notwendigen Informationen gewährleistet ist.
-(4) Die Mitarbeiter der Gesellschaft, die Mitglieder der Organe und Beiräte sowie die Sachverständigen sind über Tatsachen, die ihnen in Wahrnehmung ihrer Tätigkeit für die Gesellschaft zur Kenntnis gelangen und deren Geheimhaltung im berechtigten Interesse der Gesellschaft oder eines Förderwerbers gelegen ist, zu Verschwiegenheit verpflichtet. Daten dürfen an Dritte nur übermittelt werden, wenn bundesgesetzliche Vorschriften dies vorsehen oder der Betroffene ausdrücklich und unmissverständlich der Übermittlung zugestimmt hat.
+(4) Die Mitarbeiter der Gesellschaft, die Mitglieder der Organe und Beiräte sowie die Sachverständigen sind über Tatsachen, die ihnen in Wahrnehmung ihrer Tätigkeit für die Gesellschaft zur Kenntnis gelangen und deren Geheimhaltung im berechtigten Interesse der Gesellschaft oder eines Förderwerbers gelegen ist, zu Verschwiegenheit verpflichtet. Daten dürfen an Dritte nur übermittelt werden, wenn bundesgesetzliche Vorschriften dies vorsehen oder die betroffene Person in die Übermittlung eingewilligt hat.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40201971","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
