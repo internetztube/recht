@@ -180,13 +180,15 @@ und die einstweilige Maßnahme mit Rücksicht auf die Art und das Gewicht des de
 (7) Einstweilige Maßnahmen sind bei der Verhängung von Disziplinarstrafen angemessen zu berücksichtigen. Die Zeit, während der die Ausübung der Rechtsanwaltschaft vorläufig untersagt war, ist auf die Disziplinarstrafe der Untersagung der Ausübung der Rechtsanwaltschaft, die Zeit, während der die Aufnahme von Rechtsanwaltsanwärtern zur praktischen Verwendung vorläufig verboten war, auf das mit einer Disziplinarstrafe verbundene Verbot der Aufnahme von Rechtsanwaltsanwärtern anzurechnen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40152989","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 20","id":"NOR40202600","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Fünfter Abschnitt**
 **Verfahren vor dem Disziplinarrat**
 § 20. (1) Zur Ausübung der Disziplinargewalt ist der Disziplinarrat derjenigen Rechtsanwaltskammer zuständig, bei der der Beschuldigte in dem Zeitpunkt, in dem der Kammeranwalt vom Verdacht des Disziplinarvergehens Kenntnis erlangt (§ 22 Abs. 1), in die Liste der Rechtsanwälte oder Rechtsanwaltsanwärter eingetragen ist. Über Zuständigkeitsstreitigkeiten entscheidet der Oberste Gerichtshof ohne mündliche Verhandlung.
 (2) Der Disziplinarrat schreitet auf Antrag des Kammeranwalts ein und führt sodann das Verfahren von Amts wegen; er fällt seine Entscheidungen nach Anhörung des Kammeranwalts.
 (3) Der Disziplinarrat und der Kammeranwalt haben die zugunsten und zu Lasten eines Beschuldigten sprechenden Umstände mit gleicher Sorgfalt zu berücksichtigen.
+(4) Im Verfahren vor dem Disziplinarrat und dem Kammeranwalt richten sich die sich aus Art. 12 bis 22 und Art. 34 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, sowie die sich aus dem Recht auf Auskunft, Richtigstellung und Löschung nach § 1 DSG ergebenden Rechte und Pflichten sowie deren Durchsetzung nach dem 5. Abschnitt dieses Bundesgesetzes.
+(5) Eine Information oder Auskunft zum Disziplinarverfahren kann soweit und solange aufgeschoben, eingeschränkt oder unterlassen werden, wie dies im Einzelfall zur Verhütung, Aufdeckung, Ermittlung und Verfolgung von Disziplinarvergehen unbedingt erforderlich und verhältnismäßig ist.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12035262","since":"1991-01-01"} -->

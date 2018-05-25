@@ -215,11 +215,12 @@ vorgenommen werden.
 (2) Aufforderungen und Mitteilungen, welche wegen Abwesenheit der Person, an welche sie zu richten sind, nicht mündlich geschehen können, sind schriftlich zuzustellen. Die Befolgung dieser Vorschrift ist in der Niederschrift (§ 21) zu bemerken.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12057325","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
+<!-- {"label":"§ 25","id":"NOR40202634","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Akteneinsicht.**
 § 25. (1) Der Abgabenschuldner kann Einsicht in die das Vollstreckungsverfahren betreffenden Akten begehren und auf seine Kosten von einzelnen Aktenstücken Abschriften verlangen. Solche Einsicht- und Abschriftnahme kann auch dritten Personen vom Vorstand des Finanzamtes gestattet werden, insoweit sie ein rechtliches Interesse glaubhaft machen und keine zu beachtende Geheimhaltungspflicht entgegensteht. Durch die Abschriftnahme dürfen jedoch die gerade dringend benötigten Aktenstücke dem Vollstrecker nicht entzogen werden.
 (2) Ist der Abgabenschuldner blind oder hochgradig sehbehindert und nicht vertreten (§§ 80 ff BAO), so ist ihm auf Verlangen der Inhalt von Akten oder Aktenteilen durch Verlesung oder nach Maßgabe der vorhandenen technischen Möglichkeiten in sonst geeigneter Weise zur Kenntnis zu bringen.
+(3) Soweit personenbezogene Daten in einem das Vollstreckungsverfahren betreffenden Akt enthalten sind, besteht für die betroffene Person das Recht auf Auskunft gemäß Art. 15 DSGVO ausschließlich nach Maßgabe des Abs. 1. Für das Verfahren der Einsicht- oder Abschriftnahme (einschließlich deren Verweigerung) gelten die Regelungen der Abs. 1 und 2 sowie der Bundesabgabenordnung.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40166777","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
@@ -419,7 +420,7 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 § 43d. Der Versteigerer hat für die ordnungsgemäße Aufbewahrung der übernommenen Gegenstände zu sorgen. Werden Gegenstände während der Aufbewahrung beschädigt oder vernichtet, so ist § 43c Abs. 2 anzuwenden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40190007","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 44","id":"NOR40202635","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Schätzung**
 § 44. (1) Der Versteigerung ist ein Sachverständiger beizuziehen, welcher die einzelnen zur Versteigerung gelangenden Gegenstände bewertet. Fehlt es an Sachverständigen, die alle zum Verkaufe bestimmten Gegenstände zu bewerten verstehen, so können, falls es sich um größere Mengen oder um Gegenstände größeren Wertes handelt, für die einzelnen Gruppen von Gegenständen verschiedene Sachverständige beigezogen werden. Bei Bewertung von Gold- und Silbersachen ist auch der Metallwert anzugeben.
@@ -430,7 +431,7 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 - 1. bei einer Versteigerung in einem Versteigerungshaus von diesem,
 - 2. bei einer Versteigerung im Internet bis zur Überstellung der Pfandgegenstände vom Finanzamt, nach dieser vom Versteigerer,
 - 3. sonst vom Finanzamt.
-(6) Befinden sich auf einem gepfändeten Gegenstand Daten Dritter, die im Sinne des Datenschutzgesetzes zu schützen sind, so sind sie auf Antrag des Abgabenschuldners im Zuge der Schätzung zu löschen.
+(6) Personenbezogene Daten anderer Personen, die sich auf einem gepfändeten Gegenstand befinden, sind auf Antrag des Abgabenschuldners im Zuge der Schätzung zu löschen.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40115177","since":"2010-01-01","amended_by":"BGBl. I Nr. 151/2009"} -->
