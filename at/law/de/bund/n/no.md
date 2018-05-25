@@ -463,11 +463,12 @@ Keine der unter Z 1 bis 8 angeführten öffentlichen Funktionen umfasst Funktion
 (6) Abs. 5 erster und zweiter Satz gilt entsprechend für Familienmitglieder politisch exponierter Personen und für politisch exponierten Personen bekanntermaßen nahestehende Personen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40118673","since":"2010-07-01","amended_by":"BGBl. I Nr. 38/2010"} -->
+<!-- {"label":"§ 37","id":"NOR40203009","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 37. (1) Soweit der Notar nicht nach diesem Gesetze Mittheilungen aus seinen Acten zu machen hat, ist er den Betheiligten zur Verschwiegenheit über die vor ihm stattgehabten Verhandlungen verpflichtet.
 (2) Der Notar hat auch die bei ihm Beschäftigten zur Geheimhaltung dieser Angelegenheiten zu verpflichten und die Einhaltung dieser Pflicht nach seinen Möglichkeiten zu beobachten.
 (3) Der Notar hat in gerichtlichen und sonstigen behördlichen Verfahren nach Maßgabe der verfahrensrechtlichen Vorschriften das Recht auf Verschwiegenheit im Sinn des Abs. 1. Dieses Recht darf durch gerichtliche oder sonstige behördliche Maßnahmen, insbesondere durch Vernehmung von Hilfskräften des Notars oder dadurch, daß die Herausgabe von Schriftstücken, Bild-, Ton- oder Datenträgern aufgetragen wird oder diese beschlagnahmt werden, nicht umgangen werden; besondere Regelungen zur Abgrenzung dieses Verbots bleiben unberührt.
+(3a) Soweit dies das Recht des Notars auf Verschwiegenheit zur Sicherstellung des Schutzes der Partei oder der Rechte und Freiheiten anderer Personen oder der Durchsetzung zivilrechtlicher Ansprüche erfordert, kann sich die betroffene Person nicht auf die Rechte der Art. 12 bis 22 und Art. 34 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1 (im Folgenden: DSGVO), sowie des § 1 DSG berufen.
 (4) Bei Vorliegen eines der in § 36a Abs. 1 angeführten Geschäfte hat der Notar dem Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) auf Anfrage über alle ihm bekannten Umstände Auskunft zu erteilen, soweit dies zur Klärung eines gegen die Partei gerichteten Verdachts auf Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) erforderlich ist. Diese Verpflichtung entfällt unter den im § 36c Abs. 1 zweiter Satz genannten Voraussetzungen.
 (5) Die gutgläubige Mitteilung an den Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) gemäß §§ 36b und 36c gilt nicht als Verletzung der Verschwiegenheitspflicht sowie anderer vertraglicher oder durch Rechts- und Verwaltungsvorschriften geregelter Bekanntmachungsbeschränkungen (Geheimhaltungspflichten) und zieht für den Notar keinerlei nachteilige Rechtsfolgen nach sich.
 
@@ -591,7 +592,7 @@ Keine der unter Z 1 bis 8 angeführten öffentlichen Funktionen umfasst Funktion
 (3) Die Urkunde ist sohin dem nach den allgemeinen Vorschriften aufzunehmenden Notariatsakt beizuheften oder beizufügen und bildet mit ihrem Inhalt einen ergänzenden Bestandteil desselben (§ 48 Abs. 1 und 3). Sie ist mit dem nicht elektronisch errichteten Notariatsakt gemeinsam aufzubewahren und im Falle eines elektronisch errichteten Notariatsakts unter der Geschäftszahl des Notariatsakts im Urkundenarchiv des österreichischen Notariats nach § 140e zu speichern.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40072151","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 55","id":"NOR40203010","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 55. (1) Sofern der Notar die Partei nicht persönlich und dem Namen nach selbst kennt, ist ihm ihre Identität zu bestätigen
 - 1. durch einen amtlichen Lichtbildausweis (§ 36b Abs. 2 zweiter Satz),
@@ -603,7 +604,7 @@ Keine der unter Z 1 bis 8 angeführten öffentlichen Funktionen umfasst Funktion
 - 2. am Akt beteiligt oder darin begünstigt oder
 - 3. ihrer Körper- oder Geistesbeschaffenheit nach unvermögend sind, ein Zeugnis abzulegen.
 (3) Soll der Notar das Geburtsdatum beurkunden, so ist dieses, sofern es ihm nicht persönlich bekannt ist, auf eine der im Abs. 1 Z 1, 2 oder 4 angeführten Arten oder durch Vorlage einer der in Z 3 genannten, das Geburtsdatum enthaltenden Urkunden zu bestätigen.
-(4) Die elektronischen Abbilder der Identitätsnachweise der Parteien, notwendigen Zeugen, Dolmetscher und Vertrauenspersonen können vom Notar automationsunterstützt gespeichert werden.
+(4) Die elektronischen Abbilder der Identitätsnachweise der Parteien, notwendigen Zeugen, Dolmetscher und Vertrauenspersonen sowie die bei der Bestätigung der Identität nach Abs. 1 erhobenen Ausweis- und Urkundendaten sind vom Notar automationsunterstützt zu speichern oder auf andere geeignete Weise aufzubewahren.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40015705","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -849,9 +850,9 @@ Dies gilt auch für Handlungsbevollmächtigte der im ersten Satz angeführten ju
 (2) Die Beurkundung ist in Urschrift auf Papier oder in elektronischer Form auszustellen. In der Beurkundung ist zu bestätigen, daß die Person, deren Leben bezeugt wird, persönlich vor dem Notar erschienen ist. Hiebei sind Tag, Monat und Jahr sowie auf Verlangen die Stunde des Vorganges und ferner anzugeben, auf welcher Grundlage die Identität als festgestellt angenommen worden ist.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40072192","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 82","id":"NOR40203011","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-§ 82. (1) Die in den Beurkundungen nach den §§ 79 bis 81 bestätigten Tatsachen sind in ein Beurkundungsregister einzutragen. Das Beurkundungsregister hat Spalten für die fortlaufende Beurkundungsregisterzahl, für Vor- und Familiennamen, Anschrift und Unterschrift der Parteien, für Eintragungen über Art, Gegenstand und Tag der Beurkundung, Form der Errichtung sowie über die Art der Feststellung der Identität der Parteien, für die Unterschrift allfälliger Identitätszeugen sowie für Anmerkungen zu enthalten. Näheres ist durch Richtlinien der Österreichischen Notariatskammer zu regeln.
+§ 82. (1) Die in den Beurkundungen nach den §§ 79 bis 81 bestätigten Tatsachen sind in ein Beurkundungsregister einzutragen. Das Beurkundungsregister hat Spalten für die fortlaufende Beurkundungsregisterzahl, für Vor- und Familiennamen, Anschrift und Unterschrift der Parteien, für Eintragungen über Art, Gegenstand und Tag der Beurkundung, Form der Errichtung sowie über die Art der Feststellung der Identität der Parteien und die dabei erhobenen Ausweis- und Urkundendaten, für die Unterschrift allfälliger Identitätszeugen sowie für Anmerkungen zu enthalten. Näheres ist durch Richtlinien der Österreichischen Notariatskammer zu regeln.
 (2) Die Eintragung in das Register ist von den Beteiligten und den Zeugen zu unterfertigen. Kann eine Partei nicht schreiben, so hat sie ihr Handzeichen beizusetzen und es sind zwei Zeugen zuzuziehen, deren einer den Namen des Unterzeichneten beizusetzen hat. Kann ein Zeuge nicht schreiben, so ist sein Handzeichen durch den zweiten Zeugen zu bestätigen. Wird das Beurkundungsregister durch automationsunterstützte Datenverarbeitung geführt, so sind die Unterschriften oder Handzeichen in einem gesonderten Unterschriftenregister zu leisten, dessen Form und Inhalt durch Richtlinien der Österreichischen Notariatskammer geregelt werden. Für die Führung des Beurkundungsregisters durch automationsunterstützte Datenverarbeitung sind in den Richtlinien auch Datenschutzmaßnahmen, insbesondere hinsichtlich Datensicherung, Zugangskontrolle undManipulationssicherheit, vorzusehen.
 (3) Die Beurkundung kann auch auf einem gesonderten Blatt vermerkt werden; dieser Vermerk ist von den Beteiligten und den Zeugen zu unterfertigen und nachträglich im Beurkundungsregister ersichtlich zu machen. In diesem Fall ist der erste Satz des Abs. 2 nicht anzuwenden.
 (4) Beglaubigt der Notar die Echtheit der Unterschrift (firmenmäßigen Zeichnung) auf Grund schriftlicher Anerkennung nach § 79 Abs. 2 oder 2a, so ersetzt die Anerkennungserklärung die nach den Abs. 2 oder 3 vorzunehmende Unterfertigung der Partei. Die Anerkennungserklärungen sind zusammen mit den Vermerkblättern geordnet aufzubewahren. Sind sie in elektronischer Form errichtet, so können sie im Urkundenarchiv des österreichischen Notariats nach § 140e gespeichert werden. Dieser Umstand ist im Beurkundungsregister ersichtlich zu machen.
@@ -1178,7 +1179,7 @@ der Tag der Übernahme der letztwilligen Anordnung ist auf der Ausfertigung, Beu
 (4) Das Geschäftsregister kann auch durch automationsunterstützte, fortlaufende Aufzeichnungen geführt werden. In diesem Fall ist zum 31. Dezember eines jeden Jahres ein vom Notar unterfertigter Ausdruck des Registers herzustellen, zu binden, zu siegeln und für die nächstfolgende Revision (§ 154) bereitzuhalten; das die Revision durchführende Kollegiumsmitglied hat bei der Prüfung des Ausdrucks des Registers in sinngemäßer Anwendung des § 115 zweiter und dritter Satz vorzugehen. § 82 Abs. 2 letzter Satz gilt sinngemäß.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40072213","since":"2007-07-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 113","id":"NOR40203012","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 113. Das Geschäftsregister muß folgende Rubriken enthalten:
 - a) für die fortlaufende Geschäftszahl;
@@ -1186,7 +1187,8 @@ der Tag der Übernahme der letztwilligen Anordnung ist auf der Ausfertigung, Beu
 - c) für Vor- und Familiennamen sowie Wohnort der Parteien;
 - d) für den Gegenstand des Vertrages oder Geschäftes mit Angabe des Wertes, wenn dieser in der Urkunde bestimmt ist;
 - e) für die Form der Errichtung;
-- f) für allfällige Anmerkungen.
+- f) für die Art der Feststellung der Identität der Parteien sowie die bei der Feststellung der Identität erhobenen Ausweis- und Urkundendaten;
+- g) für allfällige Anmerkungen.
 
 ## § 114
 <!-- {"label":"§ 114","id":"NOR40015770","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -1447,7 +1449,7 @@ zu enthalten.
 (4) Für ein Mitglied aus dem Kandidatenstande, das durch Unterbrechung der Praxis ausscheidet, ist eine Ergänzungswahl vorzunehmen. Vor Ablauf der im § 130, Absatz 3, genannten Frist kann eine Ergänzungswahl nur vorgenommen werden, wenn dieses Mitglied sich einem anderen Berufe zuwendet.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40192897","since":"2018-01-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 134","id":"NOR40203013","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **§ 134.**
 (1) Der Notariatskammer obliegt die Wahrung der Ehre und Würde des Standes und die Vertretung der Standesinteressen. Die Notariatskammer hat die ihr nach diesem Bundesgesetz zukommenden Aufgaben im eigenen Wirkungsbereich zu besorgen. Dem Bundesminister für Justiz kommt ein Aufsichtsrecht (§ 153 NO) zu, in dessen Rahmen ihm die Notariatskammer die zur Wahrnehmung der Aufsicht erforderlichen Auskünfte zu erteilen hat.
@@ -1471,6 +1473,7 @@ zu enthalten.
 - 15a. die Förderung der wirtschaftlichen Interessen des Notariats, seiner Standesmitglieder und ehemaligen Standesmitglieder,
 - 16. die Führung einer Liste von zur Übernahme von Vorsorgevollmachten und gerichtlichen Erwachsenenvertretungen besonders geeigneten Notaren.
 (3) Die von der Notariatskammer gegen Kostenersatz auszustellenden Ausweiskarten müssen amtliche Lichtbildausweise im Sinn des § 36b Abs. 2 sein und sind mit qualifizierten Zertifikaten für die elektronische Beurkundungssignatur beziehungsweise über Antrag auch für die elektronische Notarsignatur zu versehen. Ob für die Signaturerstellungsdaten und die qualifizierten Zertifikate für die elektronische Beurkundungssignatur und die elektronische Notarsignatur eine oder zwei Ausweiskarten auszustellen sind, ist in den Richtlinien nach § 140a Z 12 festzulegen.
+(4) Die Notariatskammer ist ermächtigt, personenbezogene Daten der Mitglieder des jeweiligen Notariatskollegiums sowie sonstiger Dritter zu verarbeiten (Art. 4 Z 2 DSGVO), soweit dies zur Erfüllung der gesetzlichen Aufgaben der Notariatskammer notwendig ist.
 
 ## § 134a
 <!-- {"label":"§ 134a","id":"NOR40192902","since":"2018-01-01","amended_by":"BGBl. I Nr. 59/2017"} -->
@@ -1534,7 +1537,7 @@ wobei die Notariatskammer in den Fällen der Z 2, in denen eine bescheidförmige
 (2) Die Österreichische Notariatskammer ist berechtigt, das Staatswappen zu führen; ihr Amtssiegel hat das Staatswappen und die Umschrift „Österreichische Notariatskammer“ zu enthalten.
 
 ## § 140a
-<!-- {"label":"§ 140a","id":"NOR40114728","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 140a","id":"NOR40203014","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 140a. (1) Die Österreichische Notariatskammer ist, soweit es das österreichische Notariat in seiner Gesamtheit oder über den Bereich einer einzelnen Notariatskammer hinaus betrifft, zur Wahrung seiner Rechte und Angelegenheiten sowie zu seiner Vertretung auch auf europäischer und internationaler Ebene berufen. Die Österreichische Notariatskammer hat die ihr nach diesem Bundesgesetz zukommenden Aufgaben im eigenen Wirkungsbereich zu besorgen. Die oberste Aufsicht über das Notariatswesen kommt dem Bundesminister für Justiz zu (§ 153). Diesem sind von der Österreichischen Notariatskammer die zur Wahrnehmung der Aufsicht erforderlichen Auskünfte zu erteilen. Im Rahmen der Aufsicht hat der Bundesminister für Justiz in den Angelegenheiten des Abs. 2 Z 8 gemäß § 142 auch das Recht, die Beschlüsse des Delegiertentags aufzuheben, wenn sie Gesetzen oder Verordnungen widersprechen.
 (2) Zu ihrem Wirkungsbereich gehören besonders
@@ -1549,25 +1552,28 @@ wobei die Notariatskammer in den Fällen der Z 2, in denen eine bescheidförmige
 - 8. die Erlassung von Richtlinien über die Anrechenbarkeit von Zeiten der im § 6 Abs. 3 Z 1 genannten Art, über die Berücksichtigung eines weiteren Studiums und einer Dolmetscherbefähigung nach § 11 Abs. 3, über die Anwendung von Tarifbestimmungen, über die Buchführung und Kassagebarung, über die Vorgangsweise bei notariellen Treuhandschaften, über die Beurkundungen nach § 76 Abs. 1 lit. l, über Form und Inhalt des Beurkundungsregisters, des Unterschriftenregisters und des Geschäftsregisters, über die Tätigkeit der Notare bei Abfragen aus den mittels automationsunterstützter Datenverarbeitung geführten öffentlichen Registern sowie aus den in den §§ 140b ff geregelten Registern und Archiven und über deren Führung durch die Österreichische Notariatskammer, über das Verhalten und die Berufsausübung der Standesmitglieder, auch in ihrer Eigenschaft als vom Gericht bestellte Vertreter, über die Vertragsbedingungen der Haftpflichtversicherung nach § 30, insbesondere auch hinsichtlich des Deckungsumfangs und eines Selbstbehalts, über die Erstattung statistischer Ausweise durch die Notare über die von ihnen im Lauf eines jeden Jahres vorgenommenen notariellen Amtshandlungen und über ihre Amtshandlungen als Gerichtskommissäre, über die Ausstellung von Ausweisen für Notare und Notariatskandidaten durch die Notariatskammer, über die Ausbildung von Notariatskandidaten, im besonderen über Art, Umfang und Gegenstand der Ausbildungsveranstaltungen, an denen ein Notariatskandidat als Voraussetzung für die Zulassung zur Notariatsprüfung teilzunehmen hat, über sonstige verpflichtende Aus- und Fortbildungsveranstaltungen für Notariatskandidaten, über verpflichtende Fortbildungsveranstaltungen für Notare sowie über die Schaffung von Einrichtungen der Personenversicherung nach Z 5;
 - 9. die Übermittlung einer nach Kammersprengeln geordneten Gesamtübersicht der statistischen Ausweise an den Bundesminister für Justiz;
 - 10. die Befugnis, Ansprüche auf Unterlassung wettbewerbswidrigen Verhaltens (insbesondere nach § 14 UWG) im Interesse des österreichischen Notariats vor den Gerichten geltend zu machen;
-- 11. die Führung der Verzeichnisse der Notare und Notariatskandidaten (§ 134 Abs. 2 Z 1) mittels automationsunterstützter Datenverarbeitung, jedoch mit der Befugnis, die Notariatskammern oder Dritte als Dienstleister (§ 4 Z 5 DSG 2000) zur Mitwirkung heranzuziehen, sofern die Einhaltung der Verschwiegenheit und der erforderlichen Datensicherheit gewährleistet ist;
+- 11. die Führung der Verzeichnisse der Notare und Notariatskandidaten (§ 134 Abs. 2 Z 1) mittels automationsunterstützter Datenverarbeitung, jedoch mit der Befugnis, die Notariatskammern oder Dritte als Auftragsverarbeiter (Art. 4 Z 8 DSGVO) zur Mitwirkung heranzuziehen, sofern die Einhaltung der Verschwiegenheit und der erforderlichen Datensicherheit gewährleistet ist;
 - 12. die Erlassung von Richtlinien für die Ausstellung und die Ausgabe der Ausweiskarten mit elektronischer Beurkundungssignatur und elektronischer Notarsignatur einschließlich der Höhe und der Art der notwendigen Gebühren sowie die Überwachung der Rückstellungspflichten in Ansehung der Ausweiskarten.
+(3) Die Österreichische Notariatskammer ist ermächtigt, personenbezogene Daten der Notare und Notariatskandidaten sowie sonstiger Dritter zu verarbeiten (Art. 4 Z 2 DSGVO), soweit dies zur Erfüllung der gesetzlichen Aufgaben der Österreichischen Notariatskammer notwendig ist.
 
 ## § 140b
-<!-- {"label":"§ 140b","id":"NOR40154377","since":"2013-09-01","amended_by":"BGBl. I Nr. 159/2013"} -->
+<!-- {"label":"§ 140b","id":"NOR40203015","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 140b. (1) Die Österreichische Notariatskammer ist ermächtigt, nach Maßgabe der folgenden Bestimmungen
 - 1. das „Österreichische Zentrale Testamentsregister“,
 - 2. das „Treuhandregister des österreichischen Notariats“,
 - 3. das nach § 91d Abs. 2 GOG hoheitlich zu führende „Urkundenarchiv des österreichischen Notariats“ sowie ein elektronisches Verzeichnis für die Beurkundungs- und Notarsignaturen (§ 91c Abs. 2 erster Satz GOG),
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 159/2013),
-- 5. das „Zeitstempelregister des österreichischen Notariats“ und
-- 6. das „Österreichische Zentrale Vertretungsverzeichnis“
+- 5. das „Zeitstempelregister des österreichischen Notariats“,
+- 6. das „Österreichische Zentrale Vertretungsverzeichnis“ und
+- 7. das „Patientenverfügungsregister des österreichischen Notariats
 einzurichten, zu führen und zu überwachen.
 (2) Das Urkundenarchiv und die Register (einschließlich des Österreichischen Zentralen Vertretungsverzeichnisses) können mittels automationsunterstützten Datenverkehrs geführt werden. Die Österreichische Notariatskammer hat dabei die erforderliche, dem jeweiligen Stand der Technik entsprechende Datensicherheit zu gewährleisten. Die Heranziehung Dritter zu Dienstleistungen im Datenverkehr ist zulässig, sofern die Einhaltung der Verschwiegenheit und der erforderlichen Datensicherheit gewährleistet ist.
 (3) Für die Eintragungen, Abfragen und Löschungen sowie für die Einsichtnahme ist eine zur Deckung des Aufwands notwendige Gebühr zu entrichten.
 (4) Aus dem elektronischen Verzeichnis für die Beurkundungs- und Notarsignaturen müssen die Berechtigungen für die elektronischen Beurkundungssignaturen und die elektronischen Notarsignaturen der Notare und ihrer Substituten ersichtlich sein. Dieses Verzeichnis kann auch im Rahmen des Verzeichnisses nach § 140a Abs. 2 Z 11 geführt werden und muss über die Website der Österreichischen Notariatskammer zugänglich sein.
 (5) Die Österreichische Notariatskammer hat in Richtlinien nähere Vorschriften für die Führung des Urkundenarchivs des österreichischen Notariats nach § 140e und des elektronischen Verzeichnisses für die Beurkundungs- und Notarsignaturen sowie die Register zu erlassen, insbesondere über Gestaltung und Form der Eintragungen, der Protokollierung in Ansehung der Speichervorgänge, der Abfrage und der zu erteilenden Auskünfte sowie die Modalitäten des elektronischen Zugangs und der Einsichtnahme einschließlich der Erteilung und zeitlichen Ausgestaltung der Einsichtsberechtigungen der Parteien und der von diesen ermächtigten Personen und die Höhe und die Art der Entrichtung der dafür notwendigen Gebühren. Soweit das Urkundenarchiv des österreichischen Notariats der Speicherung von Urkunden dient, die für den elektronischen Rechtsverkehr mit den Gerichten bestimmt sind, haben die Richtlinien allen Anforderungen der Verordnung nach § 91b Abs. 5 Z 2 bis 5 GOG zu entsprechen.
 (6) Die Österreichische Notariatskammer hat bei der Einstellung von Urkunden in das Urkundenarchiv des österreichischen Notariats nach § 140e jene Mitglieder der Notariatskollegien als Organe im Sinn des § 91d GOG heranzuziehen, an die Ausweiskarten für die elektronische Beurkundungssignatur ausgegeben worden sind.
+(7) Bei Datenverarbeitungen zur Führung der Register nach Abs. 1 Z 1, 2 und 7, des Urkundenarchivs nach Abs. 1 Z 3 und des Verzeichnisses nach Abs. 1 Z 6 richten sich die sich aus Art. 12 bis 22 und Art. 34 DSGVO sowie die sich aus dem Recht auf Auskunft, Richtigstellung und Löschung nach § 1 DSG ergebenden Rechte und Pflichten sowie deren Durchsetzung nach den Vorschriften dieses Bundesgesetzes sowie der nach § 140a Abs. 2 Z 8 erlassenen Richtlinien, im Fall des Urkundenarchivs nach Abs. 1 Z 3 ferner nach den Vorschriften des § 91c GOG. Sonstige Rechte und Pflichten des Verantwortlichen für diese Datenverarbeitungen treffen die Österreichische Notariatskammer, soweit nicht in den im ersten Satz angeführten Vorschriften eine Zuständigkeit des einzelnen Notars angeordnet ist.
 
 ## § 140c
 <!-- {"label":"§ 140c","id":"NOR40114730","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
@@ -1628,14 +1634,22 @@ anzugeben. Der registrierende Notar oder Rechtsanwalt hat den Vollmachtgeber, Ve
 (9) Die Österreichische Notariatskammer hat auf Anfrage den Gerichten, dem registrierenden Notar oder Rechtsanwalt, den Trägern der Sozialversicherung, den Trägern der Sozialhilfe und sonstigen Entscheidungsträgern in Sozialrechtssachen (§ 22 Abs. 1 Z 3 bis 8 BPGG), einem Verein im Rahmen seiner Aufgabe nach § 4 Abs. 2 VSPBG, dem Vertreter (Bevollmächtigten), dem Vertretenen (Vollmachtgeber), dem Verfügenden und dem Widersprechenden Einsicht in das Verzeichnis zu gewähren.
 
 ## § 140i
-<!-- {"label":"§ 140i","id":"NOR40079136","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 140i","id":"NOR40203019","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-§ 140i. Für die durch den Einsatz der automationsunterstützten Datenverarbeitung verursachten Schäden aus Fehlern bei der Führung der von der Österreichischen Notariatskammer eingerichteten Register und Archive haftet die Österreichische Notariatskammer. Die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht. Im übrigen ist auf die Haftung der Österreichischen Notariatskammer und ihrer Organe das Amtshaftungsgesetz, BGBl. Nr. 20/1949, sinngemäß anzuwenden.
+§ 140i. (1) Das „Patientenverfügungsregister des österreichischen Notariats“ dient der Registrierung von nach den Bestimmungen des Patientenverfügungs-Gesetzes errichteten Patientenverfügungen.
+(2) Der Notar hat nach Maßgabe der technischen Voraussetzungen eine vor ihm errichtete oder sonst wirksam zustande gekommene Patientenverfügung auf Verlangen der Partei im Patientenverfügungsregister des österreichischen Notariats zu registrieren.
+(3) Die Österreichische Notariatskammer hat die registrierten Daten dem Österreichischen Roten Kreuz im Fall einer an dieses gerichteten Anfrage einer zu einer medizinischen Behandlung befugten Person oder Einrichtung über das aufrechte Bestehen einer Patientenverfügung zu übermitteln oder bereitzustellen.
+(4) Über ihr Ersuchen ist einer Partei im Weg eines Notars Einsicht in das Patientenverfügungsregister des österreichischen Notariats hinsichtlich aller ihre Person betreffenden aufrechten Registrierungen zu gewähren und ein Registerauszug darüber auszustellen.
 
 ## § 140j
-<!-- {"label":"§ 140j","id":"NOR40114731","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 140j","id":"NOR40203016","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-§ 140j. Die von der Österreichischen Notariatskammer und den Notariatskammern erlassenen Richtlinien sind auf der Website der Österreichischen Notariatskammer unverzüglich und allgemein zugänglich kundzumachen und zumindest bis zu deren Außerkrafttreten dauerhaft bereitzustellen. Zusätzlich hat die Bekanntmachung auch in der Österreichischen Notariats-Zeitung zu erfolgen.
+§ 140j. Für die durch den Einsatz der automationsunterstützten Datenverarbeitung verursachten Schäden aus Fehlern bei der Führung der von der Österreichischen Notariatskammer eingerichteten Register und Archive haftet die Österreichische Notariatskammer. Die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht. Im übrigen ist auf die Haftung der Österreichischen Notariatskammer und ihrer Organe das Amtshaftungsgesetz, BGBl. Nr. 20/1949, sinngemäß anzuwenden.
+
+## § 140k
+<!-- {"label":"§ 140k","id":"NOR40203017","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+§ 140k. Die von der Österreichischen Notariatskammer und den Notariatskammern erlassenen Richtlinien sind auf der Website der Österreichischen Notariatskammer unverzüglich und allgemein zugänglich kundzumachen und zumindest bis zu deren Außerkrafttreten dauerhaft bereitzustellen. Zusätzlich hat die Bekanntmachung auch in der Österreichischen Notariats-Zeitung zu erfolgen.
 
 ## § 141
 <!-- {"label":"§ 141","id":"NOR40015810","since":"1977-05-01","amended_by":"BGBl. Nr. 162/1977"} -->
@@ -1888,6 +1902,12 @@ begeht eine Standespflichtverletzung.
 (2) Die Berufungsfrist beträgt 14 Tage; sie kann nicht verlängert werden. Sie beginnt mit dem Tag nach der Zustellung des anzufechtenden Bescheides. Der Beginn oder Lauf der Frist wird durch Sonntage und Feiertage nicht gehemmt. Fällt das Ende der Frist auf einen Samstag, Sonntag, gesetzlichen Feiertag, Karfreitag oder 24. Dezember, so ist der nächste Tag, der nicht einer der vorgenannten Tage ist, als letzter Tag der Frist anzusehen. Die Tage des Postlaufs werden in die Frist nicht eingerechnet.
 (3) Rechtzeitig eingebrachte Berufungen haben aufschiebende Wirkung. Verspätete oder unzulässige Berufungen sind von der Notariatskammer zurückzuweisen. Gegen die Zurückweisung einer Berufung als verspätet oder unzulässig steht dem Beschuldigten die Beschwerde an das Oberlandesgericht als Disziplinargericht für Notare zu.
 (4) Im Übrigen sind die Beschlüsse der Notariatskammer im Verfahren wegen Standespflichtverletzungen nicht gesondert anfechtbar.
+
+## § 168
+<!-- {"label":"§ 168","id":"NOR40203020","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+§ 168. (1) Im Verfahren vor der Notariatskammer richten sich die sich aus Art. 12 bis 22 und Art. 34 DSGVO sowie die sich aus dem Recht auf Auskunft, Richtigstellung und Löschung nach § 1 DSG ergebenden Rechte und Pflichten sowie deren Durchsetzung nach dem II. Abschnitt des X. Hauptstücks dieses Bundesgesetzes.
+(2) Eine Information oder Auskunft zum Verfahren kann soweit und solange aufgeschoben, eingeschränkt oder unterlassen werden, wie dies im Einzelfall zur Verhütung, Aufdeckung, Ermittlung und Verfolgung von Standespflichtverletzungen unbedingt erforderlich und verhältnismäßig ist.
 
 ## § 169
 <!-- {"label":"§ 169","id":"NOR40156018","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
