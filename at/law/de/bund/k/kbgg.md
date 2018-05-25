@@ -300,13 +300,13 @@ Die Berechnung des fiktiven Wochengeldes nach Z 3 und 4 erfolgt mit der Maßgabe
 § 24e. § 1, § 2 Abs. 6 bis 9, § 4, § 4a, § 5b, § 6, § 7 Abs. 1, § 8, § 8a Abs. 1 sowie Abschnitte 5a bis 12 sind neben dem pauschalen Kinderbetreuungsgeld als Konto auch auf das Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens anzuwenden. Ein Umstieg von Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens auf das pauschale Kinderbetreuungsgeld als Konto oder umgekehrt ist ausgenommen im Fall des § 26a dritter Satz nicht möglich. Abweichend von § 42 gilt das Kinderbetreuungsgeld nach diesem Abschnitt als Einkommen des beziehenden Elternteiles und mindert dessen Unterhaltsansprüche.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40134782","since":"2012-01-01","amended_by":"BGBl. I Nr. 139/2011"} -->
+<!-- {"label":"§ 25","id":"NOR40202058","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Abschnitt 5a**
 **Zuständigkeit und Verfahren**
 **Zuständigkeit**
 § 25. (1) In Angelegenheiten des Kinderbetreuungsgeldes sowie der Beihilfe zu dieser Leistung ist jener gesetzliche Krankenversicherungsträger zuständig, dessen Zuständigkeit sich aus § 28 für die Durchführung der Krankenversicherung ergibt.
-(2) Die Krankenversicherungsträger haben die im Abs. 1 genannten Angelegenheiten im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Wirtschaft, Familie und Jugend zu vollziehen.
+(2) Die Krankenversicherungsträger sowie die Niederösterreichische Gebietskrankenkasse in ihrer Funktion als Kompetenzzentrum und Verbindungsstelle (Abs. 3) haben die ihnen nach diesem Bundesgesetz übertragenen Aufgaben im übertragenen Wirkungsbereich nach den Weisungen des Bundeskanzlers zu vollziehen.
 (3) Für die finanzielle Abwicklung und die Koordinierung der Krankenversicherungsträger in Angelegenheiten der Leistungen nach diesem Bundesgesetz wird die Niederösterreichische Gebietskrankenkasse als Kompetenzzentrum unter Bedachtnahme auf Abs. 4 und als Verbindungsstelle im Sinne der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit eingerichtet. Der Niederösterreichischen Gebietskrankenkasse obliegt auch die Auszahlung dieser Leistungen. Die Durchführung des Verfahrens obliegt dem nach Abs. 1 zuständigen Krankenversicherungsträger.
 (4) Der Hauptverband der österreichischen Sozialversicherungsträger hat den Betrieb eines entsprechenden Datennetzes bis längstens 1. Oktober 2001 sicherzustellen.
 
@@ -437,15 +437,16 @@ Dabei sind die §§ 72 bis 74 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl.
 (9) Die Träger der gesetzlichen Krankenversicherung haben Personen gemäß § 35 Abs. 1 eine einstündige Beratung mit einer Hebamme gemäß § 7 Abs. 1 insbesondere durch Vertragshebammen zu ermöglichen. Die Kosten für die Beratung sind zu zwei Dritteln vom Familienlastenausgleichsfonds und zu einem Drittel von den Trägern der gesetzlichen Krankenversicherung zu tragen. Die vom Familienlastenausgleichsfonds zu tragenden Kosten sind dem Hauptverband der österreichischen Sozialversicherungsträger gegen Rechnungslegung zu überweisen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40182299","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 36","id":"NOR40202059","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Abschnitt 10**
 **Daten**
-**Datenerhebung**
-§ 36. (1) Im Verfahren zur Gewährung von Kinderbetreuungsgeld sind die Krankenversicherungsträger berechtigt, die hiefür notwendigen personenbezogenen Daten der antragstellenden Personen (des Kinderbetreuungsgeldempfängers), der im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten und der Kinder automationsunterstützt zu ermitteln und zu verarbeiten; das sind folgende Daten:
-- 1. Namen, Titel, Anschrift und Telefonnummer;
+**Kinderbetreuungsgeld-Datenbank**
+§ 36. (1) Für die Verarbeitung der für die Wahrnehmung der nach diesem Bundesgesetz übertragenen Aufgaben erforderlichen personenbezogenen Daten wird eine Datenbank (Kinderbetreuungsgeld-Datenbank) eingerichtet.
+(2) Als erforderliche personenbezogene Daten im Sinne des Abs. 1 gelten insbesondere folgende Daten der antragstellenden Person, des zweiten Elternteiles, des Partners, der Kinder und sonstiger relevanter Personen:
+- 1. Namen, Titel, Anschrift, Telefonnummer und E-Mail-Adresse;
 - 2. Geburtsdatum und Sozialversicherungsnummer;
-- 3. Staatsbürgerschaft samt aufenthaltsrechtlichem Status bei nichtösterreichischer Staatsbürgerschaft;
+- 3. Staatsangehörigkeit samt aufenthaltsrechtlichem Status bei nichtösterreichischer Staatsangehörigkeit;
 - 4. Familienstand und Geschlecht;
 - 5. Beruf bzw. Tätigkeit;
 - 6. Firmenbuchnummern, Namen und Anschrift des Dienstgebers;
@@ -455,30 +456,35 @@ Dabei sind die §§ 72 bis 74 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl.
 - 10. Bankverbindung und Kontonummer;
 - 11. Vertreter, Zahlungsempfänger sowie die Art und Dauer der Vollmacht;
 - 12. Zahlungsbeträge.
-(2) Die mit der Vollziehung betrauten Krankenversicherungsträger sind verpflichtet, im Wege der Niederösterreichischen Gebietskrankenkasse der Bundesministerin für Familien und Jugend insbesondere folgende Daten zur automationsunterstützten Besorgung der Statistik zu übermitteln:
-- 1. Anzahl der Bezieher aufgegliedert nach Geschlecht und Varianten;
-- 2. Dauer des Bezuges;
-- 3. Häufigkeit des Wechsels;
-- 4. Anzahl der Bezieher von Beihilfe;
-- 5. Anzahl der Personen mit Anspruch auf Kinderbetreuungsgeld gemäß §§ 3 Abs. 5, 3a Abs. 2 und 24a Abs. 3;
-- 6. Anzahl der Bezieher nach § 5b Abs. 1 und 2;
-- 7. Anzahl der Bezieher nach § 24d, aufgeschlüsselt nach Abs. 1 und 2 und nach Geschlecht;
-- 8. Anzahl der Bezieher, die die Leistungsart geändert haben, aufgeschlüsselt nach Geschlecht;
-- 9. Anzahl der Bezieher des pauschalen Kinderbetreuungsgeldes als Konto, die eine Änderung der Anspruchsdauer vorgenommen haben;
-- 10. Anzahl der Bezieher des Partnerschaftsbonus, aufgeschlüsselt nach Beruf bzw. Tätigkeit, Familienstand und Staatsbürgerschaft samt aufenthaltsrechtlichen Status bei nichtösterreichischen Staatsbürgern;
-- 11. Anzahl der Bezieher des pauschalen und einkommensabhängigen Kinderbetreuungsgeldes, bei denen eine Reduktion um einen bezogenen Familienzeitbonus nach dem FamZeitbG oder vergleichbarer Leistungen nach anderen in- oder ausländischen Rechtsvorschriften, erfolgte.
-(3) Die mit der Vollziehung betrauten Krankenversicherungsträger sind verpflichtet, im Wege der Niederösterreichischen Gebietskrankenkasse als Verbindungsstelle der Bundesministerin für Familien und Jugend folgende Daten zur jährlichen Weiterleitung an die Europäische Kommission zu übermitteln:
-- 1. Anzahl aller Bezieher, Anzahl aller Kinder, für die Leistungen bezogen wurden und die Gesamtsumme der diesbezüglichen Auszahlungen;
+(3) Die Niederösterreichische Gebietskrankenkasse in ihrer Funktion als Kompetenzzentrum (§ 25 Abs. 3) ist Verantwortliche gemäß Art. 4 Z 7 der Verordnung (EU) Nr. 679/2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 27.04.2016 S. 1 (DSGVO).
+(4) Umsetzungskosten im Sinne des Abs. 1 sowie Kosten für die laufende Wartung und Entwicklung trägt der Familienlastenausgleichsfonds.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40202060","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**Datenübermittlung**
+§ 37. (1) Die Krankenversicherungsträger sind verpflichtet, alle erforderlichen personenbezogenen Daten (§ 36 Abs. 2) elektronisch an die Datenbank zu übermitteln.
+(2) Die Niederösterreichische Gebietskrankenkasse in ihrer Funktion als Kompetenzzentrum und Verbindungsstelle (§ 25 Abs. 3) ist verpflichtet, alle erforderlichen personenbezogenen Daten (§ 36 Abs. 2) elektronisch an die Datenbank zu übermitteln.
+(3) Der Hauptverband der österreichischen Sozialversicherungsträger hat alle ihm zur Verfügung stehenden und für die Wahrnehmung der den Krankenversicherungsträgern und der Niederösterreichischen Gebietskrankenkasse in ihrer Funktion als Kompetenzzentrum sowie als Verbindungsstelle (§ 25 Abs. 3) nach diesem Bundesgesetz übertragenen Aufgaben erforderlichen personenbezogenen Daten (§ 36 Abs. 2) elektronisch an die Datenbank zu übermitteln.
+(4) Die Abgabenbehörden haben alle für die Wahrnehmung der den Krankenversicherungsträgern und der Niederösterreichischen Gebietskrankenkasse als Kompetenzzentrum sowie als Verbindungsstelle (§ 25 Abs. 3) nach diesem Bundesgesetz übertragenen Aufgaben erforderlichen personenbezogenen Daten (§ 36 Abs. 2) elektronisch an die Datenbank zu übermitteln. Der Bundesminister für Finanzen wird ermächtigt, im Einvernehmen mit dem Bundeskanzler Art und Weise des Verfahrens der elektronischen Übermittlung durch Verordnung festzulegen.
+
+## § 37a
+<!-- {"label":"§ 37a","id":"NOR40202062","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**Weitere Datenverarbeitung**
+§ 37a. (1) Die Krankenversicherungsträger sind berechtigt, alle erforderlichen personenbezogenen Daten (§ 36 Abs. 2) der Datenbank zu verarbeiten.
+(2) Die Niederösterreichische Gebietskrankenkasse in ihrer Funktion als Kompetenzzentrum und Verbindungsstelle (§ 25 Abs. 3) ist berechtigt, alle erforderlichen personenbezogenen Daten (§ 36 Abs. 2) aus der Datenbank zu verarbeiten.
+(3) Die Niederösterreichische Gebietskrankenkasse in ihrer Funktion als Kompetenzzentrum (§ 25 Abs. 3) hat dem Bundeskanzler Daten zur automatisierten Besorgung der Statistik zu übermitteln.
+(4) Die Niederösterreichische Gebietskrankenkasse in ihrer Funktion als Verbindungsstelle (§ 25 Abs. 3) hat dem Bundeskanzler folgende Daten zur jährlichen Weiterleitung an die Europäische Kommission zu übermitteln:
+- 1. Anzahl aller Bezieher, Anzahl aller Kinder, für die Leistungen bezogen wurden und die Gesamtsumme der diesbezüglichen Auszahlungen,
 - 2. Anzahl der Bezieher und Anzahl der Kinder, für die Leistungen bezogen wurden mit Wohnort in einem anderen Mitgliedstaat, und die Gesamtsumme der diesbezüglichen Auszahlungen, aufgeschlüsselt nach Wohnort der Kinder sowie vorrangiger und nachrangiger Zuständigkeit Österreichs nach den Bestimmungen der Verordnung (EG) Nr. 883/2004,
 jeweils bezogen auf das von der Europäischen Kommission abgefragte Jahr.
 
-## § 37
-<!-- {"label":"§ 37","id":"NOR40182300","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+## § 37b
+<!-- {"label":"§ 37b","id":"NOR40202063","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Datenübermittlung**
-§ 37. (1) Die Abgabenbehörden haben den Krankenversicherungsträgern jene Daten, die eine wesentliche Voraussetzung zur Wahrnehmung der ihnen durch dieses Bundesgesetz übertragenen Aufgaben darstellen, elektronisch zu übermitteln. Der Bundesminister für Finanzen im Einvernehmen mit der Bundesministerin für Familien und Jugend wird ermächtigt, Art und Weise des Verfahrens der elektronischen Übermittlung durch Verordnung festzulegen.
-(2) Im Sinne des Abs. 1 haben die Abgabenbehörden für Personen, deren Einkünfte zur Feststellung des Anspruches auf Leistungen nach diesem Bundesgesetz heranzuziehen ist, im Rahmen ihres Wirkungsbereiches im Ermittlungsverfahren festgestellte Daten gemäß §§ 8, 8b sowie 24a sowie jene Daten, aus denen Ansprüche auf Familienbeihilfe hervorgehen, auf Anfrage den Krankenversicherungsträgern bekannt zu geben. Die abgabenrechtliche Geheimhaltungspflicht des § 48a BAO ist zu beachten.
-(3) Die Krankenversicherungsträger sind verpflichtet, den anderen Krankenversicherungsträgern auf deren Ersuchen die für die ordnungsgemäße Vollziehung dieses Bundesgesetzes erforderlichen Daten gemäß Abs. 1 und 2 sowie § 36 im Wege automationsunterstützter Datenübermittlung zur Verfügung zu stellen.
+**Datenlöschung**
+§ 37b. Die Niederösterreichische Gebietskrankenkasse in ihrer Funktion als Kompetenzzentrum (§ 25 Abs. 3) hat die personenbezogenen Daten (§ 36 Abs. 2) in der Datenbank zu löschen, sobald diese nicht mehr benötigt werden, frühestens jedoch 7 Jahre nach Ablauf des Kalenderjahres, in welchem eine Leistung nach diesem Bundesgesetz zuletzt bezogen worden ist.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40182312","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
