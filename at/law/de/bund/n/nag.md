@@ -27,7 +27,7 @@ language_status: "official"
 - 3. nach § 24 FPG zur Ausübung einer bloß vorübergehenden Erwerbstätigkeit berechtigt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40198388","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40202973","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes ist
@@ -50,7 +50,8 @@ language_status: "official"
 - 17. unbegleiteter Minderjähriger: Ein minderjähriger Fremder, der sich nicht in Begleitung eines für ihn gesetzlich verantwortlichen Volljährigen befindet;
 (Anm.: Z 18 aufgehoben durch BGBl. I Nr. 87/2012)
 - 19. Freizügigkeitsrichtlinie: die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG, 90/365/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77 in der Fassung der Berichtigung ABl. Nr. L 229 vom 29.06.2004 S. 35;
-- 20. Freizügigkeitsabkommen EG-Schweiz: das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6 und BGBl. III Nr. 133/2002.
+- 20. Freizügigkeitsabkommen EG-Schweiz: das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6 und BGBl. III Nr. 133/2002;
+- 21. DSGVO: die Verordnung (EU) Nr. 679/2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DatenschutzGrundverordnung), ABl. L 119 vom 04.05.2016 S. 1, in der geltenden Fassung.
 (2) Niederlassung ist der tatsächliche oder zukünftig beabsichtigte Aufenthalt im Bundesgebiet zum Zweck
 - 1. der Begründung eines Wohnsitzes, der länger als sechs Monate im Jahr tatsächlich besteht;
 - 2. der Begründung eines Mittelpunktes der Lebensinteressen oder
@@ -456,37 +457,51 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 (3) Der Eintrag auf dem Aufenthaltstitel zum Zugang zum Arbeitsmarkt zur Ausübung einer unselbständigen Erwerbstätigkeit für Familienangehörige von Drittstaatsangehörigen mit einer Aufenthaltsbewilligung als unternehmensintern transferierter Arbeitnehmer (§ 58) oder einer Aufenthaltsbewilligung als mobiler unternehmensintern transferierter Arbeitnehmer (§ 58a) richtet sich nach der schriftlichen Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservice gemäß § 20f Abs. 4 AuslBG. Eine Beschwerde hinsichtlich der Berechtigung zur Ausübung einer unselbständigen Erwerbstätigkeit ist ausschließlich gegen die Entscheidung der regionalen Geschäftsstelle des Arbeitsmarktservice gemäß § 20f Abs. 4 iVm § 20d Abs. 1 AuslBG zulässig. Wird ein Bescheid der regionalen Geschäftsstelle des Arbeitsmarktservice gemäß § 20f Abs. 4 iVm § 20g Abs. 1 AuslBG nachträglich im Rechtsweg aufgehoben und ergeht daraufhin eine schriftliche Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservice gemäß § 20f Abs. 4 AuslBG, ist von Amts wegen ohne weiteres und gebührenfrei ein Aufenthaltstitel gemäß § 69 mit entsprechendem Zweckumfang bis zum Ende der Gültigkeitsdauer des ursprünglich ausgestellten Aufenthaltstitels auszustellen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40198401","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 34","id":"NOR40202974","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **7. Hauptstück**
 **Verwenden personenbezogener Daten**
 **Allgemeines**
-§ 34. (1) Die Behörden nach diesem Bundesgesetz dürfen personenbezogene Daten nur verwenden, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist.
-(2) Die Behörden nach diesem Bundesgesetz dürfen personenbezogene Daten Dritter und die Sozialversicherungsnummer nur verarbeiten, wenn deren Auswählbarkeit aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen ist. Dies gilt insofern nicht, als es für die Feststellung der Gesamtzahl der diesen Dritten betreffenden Datensätze erforderlich ist. Die Verfahrensdaten sind zu löschen, sobald sie nicht mehr benötigt werden, spätestens fünfzehn Jahre nach Eintritt der Rechtskraft der Entscheidung.
+§ 34. (1) Die Behörden nach diesem Bundesgesetz sowie die Verwaltungsgerichte der Länder dürfen personenbezogene Daten nur verarbeiten, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist.
+(2) Die Behörden nach diesem Bundesgesetz sowie die Verwaltungsgerichte der Länder dürfen personenbezogene Daten dritter Personen und die Sozialversicherungsnummer nur verarbeiten, wenn deren Auswählbarkeit aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen ist. Dies gilt insofern nicht, als es für die Feststellung der Gesamtzahl der diese dritte Person betreffenden Datensätze erforderlich ist.
+(3) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 DSGVO sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 DSGVO. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
+(4) Eine Auskunftserteilung gemäß Art. 15 DSGVO zur Verarbeitung personenbezogener Daten nach diesem Bundesgesetz hat zu unterbleiben, soweit dies
+- 1. zum Schutz der nationalen Sicherheit und Landesverteidigung,
+- 2. zum Schutz der öffentlichen Sicherheit,
+- 3. zum Schutz der verfassungsmäßigen Einrichtungen der Republik Österreich,
+- 4. zum Schutz der Betroffenen oder der Rechte und Freiheiten anderer Personen oder
+- 5. aus sonstigen wichtigen Zielen des allgemeinen öffentlichen Interesses
+notwendig und verhältnismäßig ist.
+(5) Im Falle einer Nichterteilung der Auskunft gemäß Abs. 4 hat der Verantwortliche den Betroffenen schriftlich über diese und die dafür maßgeblichen Gründe zu informieren, es sei denn, die Erteilung dieser Information würde den in Abs. 4 genannten Zwecken zuwiderlaufen. Diesfalls sind die für die Nichterteilung der Auskunft maßgeblichen Gründe mit Aktenvermerk festzuhalten.
+(6) Die Verfahrensdaten sind zu löschen, sobald sie nicht mehr benötigt werden, spätestens fünfzehn Jahre nach Eintritt der Rechtskraft der Entscheidung.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40112591","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 35","id":"NOR40202975","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Verwenden erkennungsdienstlicher Daten**
+**Verarbeitung erkennungsdienstlicher Daten**
 § 35. (1) Die nach diesem Bundesgesetz zuständigen Behörden und Berufsvertretungsbehörden sind ermächtigt, Fremde, die einen Aufenthaltstitel beantragen oder denen ein solcher ausgestellt werden soll, erkennungsdienstlich zu behandeln. Dies gilt auch für die Ausstellung einer Aufenthaltskarte oder Daueraufenthaltskarte.
-(2) Die §§ 64 und 65 Abs. 4 bis 6 sowie § 73 Abs. 7 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, gelten.
+(1a) Zur Durchführung der erkennungsdienstlichen Behandlung dürfen nur geeignete und besonders geschulte Bedienstete, welche der Verschwiegenheitspflicht unterliegen, ermächtigt werden. Die erkennungsdienstliche Behandlung hat unter Achtung der Menschenwürde und mit möglichster Schonung der Person zu erfolgen.
+(2) Die §§ 64 Abs. 1 bis 5, 65 Abs. 4 und Abs. 6 sowie 73 Abs. 7 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, gelten mit der Maßgabe, dass an die Stelle der Sicherheitsbehörden die nach diesem Bundesgesetz zuständigen Behörden treten.
 (3) Die Behörde hat einen Fremden, den sie einer erkennungsdienstlichen Behandlung zu unterziehen hat, unter Bekanntgabe des maßgeblichen Grundes formlos hiezu aufzufordern. Kommt der Betroffene der Aufforderung nicht nach, ist er schriftlich, unter Hinweis auf die Folgen einer mangelnden Mitwirkung, ein weiteres Mal zur Vornahme der erkennungsdienstlichen Behandlung aufzufordern.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40198402","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 36","id":"NOR40202976","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Zentrale Verfahrensdatei; Informationsverbundsystem**
-§ 36. (1) Die Behörden nach diesem Bundesgesetz und die Verwaltungsgerichte der Länder sind ermächtigt, die von ihnen ermittelten Verfahrensdaten, das sind Verfahrensinformationen über Anträge, Entscheidungen und Rechtsmittel, gemeinsam zu verarbeiten und zu benützen. Die Verarbeitung und Benützung der Verfahrensdaten durch die Verwaltungsgerichte der Länder erfolgt im Rahmen der Justizverwaltung. Der Bundesminister für Inneres übt dabei für die Behörden und die Verwaltungsgerichte der Länder sowohl die Funktion des Betreibers gemäß § 50 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, als auch des Dienstleisters im Sinne des § 4 Z 5 DSG 2000 aus.
-(2) Die Behörden nach diesem Bundesgesetz und die Verwaltungsgerichte der Länder sind ermächtigt, vom Bundesamt für Fremdenwesen und Asyl, vom Bundesverwaltungsgericht und von den Landespolizeidirektionen verarbeitete Verfahrensdaten zu ermitteln, wenn dies zur Erfüllung ihrer Aufgaben unbedingt erforderlich ist. Die Ermittlung der Verfahrensdaten durch die Verwaltungsgerichte der Länder erfolgt im Rahmen der Justizverwaltung.
-(3) Abfragen aus der zentralen Verfahrensdatei sind nur zulässig, soweit dies zur Besorgung einer nach diesem Bundesgesetz übertragenen Aufgabe erforderlich ist und der Fremde zumindest nach dem Namen, einer ihm zugeordneten Zahl oder einem Papillarlinienabdruck bestimmt wird.
-(4) Für in der zentralen Verfahrensdatei verarbeitete Daten gilt § 34 Abs. 2.
-(5) Die Behörden nach diesem Bundesgesetz sind ermächtigt, die in der Zentralen Verfahrensdatei verarbeiteten Daten zum Wohnsitz des Fremden durch regelmäßigen und automatischen Abgleich mit den im Zentralen Melderegister verarbeiteten Daten zu aktualisieren. Dabei ist nach Maßgabe der technischen Möglichkeiten das Verfahren gemäß § 16c Meldegesetz 1991 anzuwenden.
+**Zentrale Verfahrensdatei**
+(Anm.: § 36.) (1) Die Behörden nach diesem Bundesgesetz und die Verwaltungsgerichte der Länder sind als gemeinsam Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 Abs. 1 DSGVO ermächtigt, die von ihnen ermittelten Informationen zum Verfahrensstand (Verfahrensdaten), insbesondere über Anträge, Entscheidungen und Rechtsmittel, gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Daten in der Datenverarbeitung Zugriff hat, die dieser von den anderen Verantwortlichen zur Verfügung gestellt wurden (Zentrale Verfahrensdatei). Die Verarbeitung der Verfahrensdaten durch die Verwaltungsgerichte der Länder erfolgt im Rahmen der Justizverwaltung.
+(2) Die Erfüllung von Auskunfts-, Informations-, Berichtigungs-, Löschungs- und sonstigen Pflichten nach den Bestimmungen der DSGVO gegenüber dem Betroffenen obliegt jedem Verantwortlichen hinsichtlich jener Daten, die im Zusammenhang mit den von ihm geführten Verfahren verarbeitet werden. Nimmt ein Betroffener unter Nachweis seiner Identität ein Recht nach der DSGVO gegenüber einem gemäß dem ersten Satz unzuständigen Verantwortlichen wahr, ist er an den zuständigen Verantwortlichen zu verweisen.
+(3) Der Bundesminister für Inneres übt die Funktion des Auftragsverarbeiters gemäß Art. 4 Z 8 in Verbindung mit Art. 28 Abs. 1 DSGVO aus. Er ist in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen. Zudem ist er berechtigt, weitere Auftragsverarbeiter in Anspruch zu nehmen.
+(4) Die Behörden nach diesem Bundesgesetz und die Verwaltungsgerichte der Länder sind ermächtigt, vom Bundesamt für Fremdenwesen und Asyl, vom Bundesverwaltungsgericht und von den Landespolizeidirektionen verarbeitete Verfahrensdaten zu ermitteln, wenn dies zur Erfüllung ihrer Aufgaben unbedingt erforderlich ist. Die Ermittlung der Verfahrensdaten durch die Verwaltungsgerichte der Länder erfolgt im Rahmen der Justizverwaltung.
+(5) Abfragen aus der Zentralen Verfahrensdatei sind nur zulässig, wenn der Fremde zumindest nach dem Namen, einer ihm zugeordneten Zahl oder einem Papillarlinienabdruck bestimmt wird. Soweit nicht ein Papillarlinienabdruck als Auswahlkriterium verwendet wird, dürfen Papillarlinienabdrücke und die Unterschrift nur beauskunftet werden, wenn dies eine notwendige Voraussetzung für die Erfüllung einer behördlichen Aufgabe darstellt.
+(6) Für in der Zentralen Verfahrensdatei verarbeitete Daten gilt § 34 Abs. 6. Löschungspflichten nach anderen bundes- oder landesgesetzlichen Vorschriften bleiben unberührt.
+(7) Die Behörden nach diesem Bundesgesetz sind ermächtigt, die in der Zentralen Verfahrensdatei verarbeiteten Daten zum Wohnsitz des Fremden durch regelmäßigen und automatischen Abgleich mit den im Zentralen Melderegister verarbeiteten Daten zu aktualisieren. Dabei ist nach Maßgabe der technischen Möglichkeiten das Verfahren gemäß § 16c des Meldegesetzes 1991 anzuwenden.
+(8) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40171293","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 37","id":"NOR40202977","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Mitteilungs- und Mitwirkungspflichten**
-§ 37. (1) Die Behörden nach diesem Bundesgesetz sind verpflichtet, der nach dem Wohnsitz des Fremden zuständigen Landespolizeidirektion die in § 27 Abs. 1 BFA-VG genannten Daten zum Zweck der Weiterverarbeitung im Rahmen des Zentralen Fremdenregisters zu überlassen, soweit sie nicht selbst technisch in der Lage sind, Daten im Rahmen des Zentralen Fremdenregisters zu verarbeiten.
+§ 37. (1) Die Behörden nach diesem Bundesgesetz sind verpflichtet, der nach dem Wohnsitz des Fremden zuständigen Landespolizeidirektion die in § 27 Abs. 1 BFA-VG genannten Daten zum Zweck der Weiterverarbeitung im Rahmen des Zentralen Fremdenregisters zu übermitteln, soweit sie nicht selbst technisch in der Lage sind, Daten im Rahmen des Zentralen Fremdenregisters zu verarbeiten.
 (2) Die Staatsbürgerschaftsbehörden haben der nach diesem Bundesgesetz zuständigen Behörde die Verleihung der Staatsbürgerschaft an einen Fremden mitzuteilen.
 (3) Die Strafgerichte haben Erhebungen von Anklagen wegen in die Zuständigkeit der Landesgerichte fallenden Vorsatztaten, rechtskräftige Verurteilungen unter Anschluss der Urteilsausfertigung, die Verhängung und Aufhebung der Untersuchungshaft und die Strafvollzugsanstalten und gerichtlichen Gefangenenhäuser den Antritt und das Ende einer Freiheitsstrafe von Fremden der nach diesem Bundesgesetz zuständigen Behörde mitzuteilen. Diese Mitteilungen hat die Behörde, soweit ein Beschwerdeverfahren anhängig ist, dem zuständigen Verwaltungsgericht des Landes zu übermitteln.
 (4) Hat die Behörde bei Vornahme einer Amtshandlung nach diesem Bundesgesetz den begründeten Verdacht, dass in Bezug auf einen bestimmten Fremden eine Aufenthaltsehe, Aufenthaltspartnerschaft oder Aufenthaltsadoption besteht, hat sie die Landespolizeidirektion von diesem Verdacht zu verständigen. Diese Verständigung hemmt den Ablauf der Frist gemäß § 8 VwGVG bis zum Einlangen einer Mitteilung der Landespolizeidirektion gemäß § 110 FPG bei der Behörde. Teilt die Landespolizeidirektion mit, dass keine Aufenthaltsehe, Aufenthaltspartnerschaft oder Aufenthaltsadoption besteht, oder erfolgt die Mitteilung der Landespolizeidirektion nicht binnen drei Monaten, hat die Behörde vom Vorliegen einer Ehe, eingetragenen Partnerschaft oder Adoption auszugehen, es sei denn die Landespolizeidirektion gibt binnen dieser Frist begründet bekannt, dass die Erhebungen noch nicht abgeschlossen werden konnten. Diesfalls verlängert sich die Frist für die Mitteilung gemäß § 110 FPG einmalig um weitere zwei Monate.
@@ -494,28 +509,28 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 (6) Die Behörden nach diesem Bundesgesetz sind ermächtigt und auf Anfrage verpflichtet, den Behörden des Bundes, der Länder und Gemeinden, den Geschäftsstellen des Arbeitsmarktservice sowie den Trägern der Sozialversicherung, Daten zu übermitteln, sofern diese die Daten zur Erfüllung der ihnen durch Bundesgesetz übertragenen Aufgaben sowie zur Durchsetzung zivilrechtlicher Ansprüche benötigen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40141127","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 38","id":"NOR40202978","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Internationaler und unionsrechtlicher Datenverkehr**
-§ 38. (1) Sofern die Bundesregierung zum Abschluss von Regierungsübereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie zwischenstaatliche Vereinbarungen über das Übermitteln der gemäß § 35 verarbeiteten Daten von Fremden, die nicht Angehörige der Vertragsstaaten sind, an bestimmte Empfänger abschließen. Hiebei ist vorzusehen, dass Gegenseitigkeit gewährt wird und eine Löschung bei einem vertragsschließenden Staat binnen einem halben Jahr auch zu einer Löschung der dem anderen vertragsschließenden Staat übermittelten Daten führt.
-(2) Personenbezogene Daten von Fremden, die auf Grund einer gemäß Abs. 1 abgeschlossenen Vereinbarung aus dem Ausland übermittelt wurden, dürfen in der Zentralen Informationssammlung verarbeitet werden.
-(3) Die nationale Kontaktstelle (§ 6) ist ermächtigt, gemäß § 27 Abs. 1 Z 1 bis 11 BFA-VG verarbeitete Daten von Fremden auf Grund unionsrechtlicher Vorschriften an andere nationale Kontaktstellen zu übermitteln sowie entsprechende Daten von anderen nationalen Kontaktstellen zu empfangen und zu verarbeiten.
+§ 38. (1) Sofern die Bundesregierung zum Abschluss von Staatsverträgen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie zwischenstaatliche Vereinbarungen über das Übermitteln der gemäß § 35 verarbeiteten personenbezogenen Daten von Fremden, die nicht Angehörige der Vertragsstaaten sind, an bestimmte Empfänger abschließen. Hiebei ist vorzusehen, dass Gegenseitigkeit gewährt wird und eine Löschung bei einem vertragsschließenden Staat binnen einem halben Jahr auch zu einer Löschung der dem anderen vertragsschließenden Staat übermittelten Daten führt.
+(2) Personenbezogene Daten von Fremden, die auf Grund einer gemäß Abs. 1 abgeschlossenen Vereinbarung aus dem Ausland übermittelt wurden, dürfen in der Zentralen Verfahrensdatei (§ 36) und dem Zentralen Fremdenregister (§ 26 BFA-VG) nach Maßgabe der DSGVO verarbeitet werden.
+(3) Die nationale Kontaktstelle (§ 6) ist ermächtigt, gemäß § 27 Abs. 1 Z 1 bis 11 BFA-VG verarbeitete Daten von Fremden auf Grund unionsrechtlicher Vorschriften an andere nationale Kontaktstellen zu übermitteln sowie entsprechende Daten von anderen nationalen Kontaktstellen zu verarbeiten.
 (4) Der Bundesminister für Inneres ist ermächtigt, im Einzelfall auf begründete Anfrage eines Mitgliedstaates der Europäischen Union, diesem gemäß § 27 Abs. 1 Z 1 bis 11 BFA-VG verarbeitete Daten unter der Voraussetzung, dass Gegenseitigkeit gewährt wird, zu übermitteln. In Fällen des Art. 27 Abs. 3 der Freizügigkeitsrichtlinie hat die Übermittlung binnen zwei Monaten zu erfolgen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40067970","since":"2006-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR40202979","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Zulässigkeit der Verwendung der Daten des zentralen Melderegisters**
-§ 39. Bei einer der nach diesem Bundesgesetz zuständigen Behörde nach dem Meldegesetz 1991, BGBl. Nr. 9/1992, eröffneten Abfrage im zentralen Melderegister kann die Auswählbarkeit aus der Gesamtmenge aller im zentralen Melderegister verarbeiteten Daten neben dem Namen auch nach der Wohnanschrift vorgesehen werden.
+**Zulässigkeit der Verarbeitung der Daten des Zentralen Melderegisters**
+§ 39. Bei einer der nach diesem Bundesgesetz zuständigen Behörde nach dem Meldegesetz 1991, BGBl. Nr. 9/1992, eröffneten Abfrage im Zentralen Melderegister kann die Auswählbarkeit aus der Gesamtmenge aller im Zentralen Melderegister verarbeiteten Daten neben dem Namen auch nach der Wohnanschrift vorgesehen werden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40198403","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 40","id":"NOR40202980","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Niederlassungsregister**
 § 40. (1) Der Bundesminister für Inneres hat ein automationsunterstütztes Register zu führen, in das unverzüglich alle im betreffenden Jahr erteilten und beantragten Aufenthaltstitel (§ 8) und Dokumentationen von unionsrechtlichen Aufenthalts- und Niederlassungsrechten (§ 9) jeweils getrennt nach Art und mit Angabe des Geschlechts, des Alters, der Staatsangehörigkeit, des Herkunftsstaats, des Familienstandes, der Schul- und Berufsausbildung des betroffenen Fremden sowie des Zweckes seines Aufenthaltes einzutragen sind. Die Behörde ist unbeschadet anderer Ermittlungsermächtigungen ermächtigt, diese Daten zu ermitteln. Die Daten sind unmittelbar nach der Ermittlung zu anonymisieren und dem Bundesminister für Inneres in dieser Form zu übermitteln. Nach der Übermittlung hat die Behörde die Daten zu löschen.
 (1a) Gleichzeitig mit der Übermittlung der Daten gemäß Abs. 1 an den Bundesminister für Inneres haben die Behörden die Schul- und Berufsausbildung des betroffenen Fremden, verknüpft mit dessen Namen (Vor- und Zunamen), Geburtsdatum sowie Wohnadresse für Zwecke des Bildungsstandsregisters (§ 10 des Bildungsdokumentationsgesetzes) der Bundesanstalt Statistik Österreich (§ 22 Abs. 1 Bundesstatistikgesetz 2000) zu übermitteln. Nach der Übermittlung hat die Behörde die Daten zu löschen und die Bundesanstalt für die betreffenden Fremden bei der Stammzahlenregisterbehörde (§ 7 EGovernment-Gesetz) das bereichsspezifische Personenkennzeichen für den Bereich der amtlichen Statistik (bPK-AS) zu beantragen und nach deren Erhalt unverzüglich die Daten der Betroffenen mit Ausnahme der Schul- und Berufsausbildung zu löschen.
 (2) Die Behörden haben dem Bundesminister für Inneres unverzüglich und laufend im Wege der Datenfernübertragung über die von ihnen jeweils erteilten und bei ihnen beantragten Aufenthaltstitel (§ 8) und Dokumentationen von unionsrechtlichen Aufenthalts- und Niederlassungsrechten (§ 9) im Sinne des Abs. 1 und darüber hinaus monatlich zahlenmäßig über die Erfüllung der Quotenpflicht zu informieren.
-(3) Wurde die für dieses Jahr für ein Land oder das Bundesgebiet in der Niederlassungsverordnung (§ 12) festgelegte Anzahl von Aufenthaltstiteln erreicht, so hat der Bundesminister für Inneres hievon den Bundesminister für Wirtschaft und Arbeit zu verständigen.
+(Anm.: Abs. 3 aufgehoben durch Art. 84 Z 19, BGBl. I Nr. 32/2018)
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40198404","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
