@@ -499,8 +499,8 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 (2) Arbeitgeber, bezugsliquidierende und sonstige Stellen, die Beträge im Sinne der §§ 8 und 9 anweisen, haben alle Angaben, die zur Feststellung der sozialen Bedürftigkeit notwendig sind, binnen vier Wochen mitzuteilen. Diese und die gemäß Abs. 1 bescheidmäßig festgestellten Verpflichtungen können von den Vollstreckungsbehörden nach dem Verwaltungsvollstreckungsgesetz 1991 – VVG, BGBl. Nr. 53, erzwungen werden.
 (3) Die Abgabenbehörden haben für Personen, deren Einkommen und Vermögen zur Beurteilung der sozialen Bedürftigkeit heranzuziehen sind, im Rahmen ihres Wirkungsbereiches im Ermittlungsverfahren festgestellte und für die Abgabenfestsetzung bedeutsame Daten über Anfrage den im Studienbeihilfenverfahren tätigen Behörden bekanntzugeben, wenn der Beihilfenwerber seiner Mitwirkungsverpflichtung im Verfahren vor der Studienbeihilfenbehörde nicht oder nicht ausreichend nachgekommen ist. Die abgabenrechtliche Geheimhaltungspflicht des § 48a BAO gilt sinngemäß. Die Auskunftspflicht der Abgabenbehörden erstreckt sich nicht auf Daten, die aus Abgabenbescheiden ersichtlich sind, wenn diese Bescheide der Studienbeihilfenbehörde vorliegen.
 (4) Offenlegungen, Meldungen und Nachweise nach diesem Bundesgesetz müssen vollständig und wahrheitsgetreu erfolgen.
-(5) Im Verfahren zur Gewährung von Förderungsmaßnahmen nach dem Studienförderungsgesetz ist die Studienbeihilfenbehörde berechtigt, die hiefür notwendigen personenbezogenen Daten der Personen, deren Einkommen zur Ermittlung der sozialen Bedürftigkeit nachzuweisen ist, automationsunterstützt zu ermitteln und zu verarbeiten. Das sind folgende Daten:
-- 1. Name, Titel, Anschrift und Telefonnummer,
+(5) Im Verfahren zur Gewährung von Förderungsmaßnahmen nach dem Studienförderungsgesetz ist die Studienbeihilfenbehörde berechtigt, die hiefür notwendigen personenbezogenen Daten der Personen, deren Einkommen zur Ermittlung der sozialen Bedürftigkeit nachzuweisen ist, automationsunterstützt zu erheben und zu verarbeiten. Das sind folgende Daten:
+- 1. Name, Titel, Anschrift, Angaben zur elektronischen Erreichbarkeit,
 - 2. Geburtsdatum und Versicherungsnummer gemäß § 31 des Allgemeinen Sozialversicherungsgesetzes,
 - 3. Staatsbürgerschaft,
 - 4. Familienstand und Geschlecht,
@@ -512,7 +512,7 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 - 10. Gewährung von Familienbeihilfe und Kinderabsetzbetrag,
 - 11. das Bestehen einer Selbstversicherung in der Krankenversicherung,
 - 12. das Bestehen einer Angehörigeneigenschaft gemäß § 123 ASVG.
-(5a) Die Studienbeihilfenbehörde ist berechtigt, zur Überprüfung der Kindes- bzw. Geschwistereigenschaft die Namen der Eltern des Studierenden sowie die Namen der Eltern jener Personen, die der Studierende als Geschwister angibt, durch automationsunterstützte Abfrage des Zentralen Personenstandsregisters gemäß § 47 Abs. 2 Personenstandsgesetz (PStG), BGBl. I Nr. 16/2013 zu ermitteln.
+(5a) Die Studienbeihilfenbehörde ist berechtigt, zur Überprüfung der Kindes- bzw. Geschwistereigenschaft die Namen der Eltern des Studierenden sowie die Namen der Eltern jener Personen, die der Studierende als Geschwister angibt, durch automationsunterstützte Abfrage des Zentralen Personenstandsregisters gemäß § 47 Abs. 2 des Personenstandsgesetzes 2013 (PStG 2013), BGBl. I Nr. 16/2013 zu erheben.
 (6) Die folgenden Einrichtungen haben der Studienbeihilfenbehörde auf Anfrage die zur Überprüfung der Anspruchsvoraussetzungen notwendigen und in ihrem Bereich verfügbaren Daten gemäß Abs. 5 und 5a, wenn möglich im automationsunterstützten Datenverkehr, zu übermitteln:
 - 1. die Abgabenbehörden des Bundes,
 - 2. die Träger der Sozialversicherung,
@@ -521,7 +521,11 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 - 5. das Bundesrechenzentrum.
 (7) Die in § 3 Abs. 1 und Abs. 2 Z 1 genannten Einrichtungen haben der Studienbeihilfenbehörde auf Anfrage die zur Überprüfung der Anspruchsvoraussetzungen notwendigen und in ihrem Bereich verfügbaren Daten über Studiennachweise (§§ 20 bis 25a), über Fortsetzungsmeldungen bzw. Inskriptionen, über Studienabschlüsse und über die Entrichtung des Studienbeitrags, wenn möglich im automationsunterstützten Datenverkehr, zu übermitteln.
 (8) Die Beschreibung der Daten, der Beginn und die Durchführung des automationsunterstützten Datenverkehrs gemäß Abs. 6 und 7 sind von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung im Einvernehmen mit der für die jeweilige Einrichtung zuständigen Bundesministerin oder dem für die jeweilige Einrichtung zuständigen Bundesminister nach Maßgabe der technischen und organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
-(9) Der Studienbeihilfenbehörde sind Verknüpfungen der nach Abs. 5 bis 7 ermittelten Daten gestattet.
+(9) Die Studienbeihilfenbehörde ist berechtigt, Daten (§ 2b Z 5 FOG) über die Zuerkennung von Ausbildungsförderungen von Bundesstellen oder ausländischen Einrichtungen bei diesen einzuholen und diesen Einrichtungen auf Anfrage die Tatsache, die Höhe und den Zuerkennungszeitraum einer gewährten Studienförderung mitzuteilen.
+(10) Die Studienbeihilfenbehörde ist berechtigt, die nach Abs. 5 bis 9 erhobenen Daten zu verknüpfen und für einen Zeitraum von 20 Jahren zu speichern.
+(11) Die Studienbeihilfenbehörde hat der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zum Zwecke der Wahrnehmung der Aufsichtspflicht die nach Abs. 5 bis 9 erhobenen Daten zu übermitteln.
+(12) Soweit keine personenbezogenen Daten gemäß Art. 9 Abs. 1 DSGVO verarbeitet werden, erfüllen die aufgrund der vorangehenden Absätze vorgenommenen Datenverarbeitungen die Voraussetzungen des Art. 35 Abs. 10 DSGVO für einen Entfall der Datenschutz-Folgenabschätzung, sodass insbesondere die Studienbeihilfenbehörde keine Datenschutz-Folgenabschätzung durchführen muss.
+(Anm.: Datenschutz-Folgenabschätzung zu § 40 siehe Anlage 1)
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40181992","since":"2016-09-01","amended_by":"BGBl. I Nr. 54/2016"} -->
@@ -905,8 +909,10 @@ Studienunterstützungen (Kostenzuschüsse, Sachzuwendungen) gewähren. Für zwei
 
 **7. Abschnitt**
 **Psychologische Studierendenberatung**
-§ 68a. (1) Zur Unterstützung der Studienwahl und der Studientätigkeit können von der Bundesministerin oder vom Bundesminister für Wissenschaft, Forschung und Wirtschaft an jedem Hochschulstandort Psychologische Beratungsstellen für Studierende an Universitäten, Kunsthochschulen, Theologischen Lehranstalten und Fachhochschul-Studiengängen geschaffen werden.
-(2) Die Bundesministerin oder der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann durch Verordnung im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen die Zuständigkeit dieser Stellen auch auf Studierende an medizinisch-technischen Akademien und Hebammenakademien ausdehnen.
+**Psychologische Beratungsstellen für Studierende**
+§ 68a. (1) Zur Unterstützung der Studienwahl und der Studientätigkeit können von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung an jedem Hochschulstandort Psychologische Beratungsstellen für Studierende an Universitäten, Privatuniversitäten, Theologischen Lehranstalten und Fachhochschul-Studiengängen geschaffen werden.
+(2) Die Psychologischen Beratungsstellen für Studierende sind zur Erfüllung ihrer Aufgaben gemäß Abs. 1 berechtigt als Verantwortliche gemäß Art. 4 Nr. 7 DSGVO die in § 31 Abs. 6 des Hochschul-Qualitätsicherungsgesetzes, BGBl. I Nr. 74/2001, angeführte Verarbeitung durchzuführen. Eine Offenlegung direkt personenbezogener Daten darf nur mit Einwilligung der betroffenen Personen erfolgen.
+(3) Die Psychologischen Beratungsstellen für Studierende haben einen gemeinsamen, anonymisierten Bericht über ihre Tätigkeit zu erstellen. Der Bericht für das jeweils vorangegangene Studienjahr ist bis spätestens 15. Dezember eines jeden Jahres der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung vorzulegen sowie zu veröffentlichen.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40202045","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
@@ -1018,6 +1024,10 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 - 2. hinsichtlich der medizinisch-technischen Akademien die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz.
 (Anm.: Z 3 aufgehoben durch Art. 15 Z 48, BGBl. I Nr. 31/2018)
 (2) Bei der Erlassung von Verordnungen ist mit Ausnahme der §§ 20 und 21 im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen vorzugehen.
+(3) Im Anwendungsbereich dieses Bundesgesetzes erstreckt sich die Straffreiheit gemäß § 30 Abs. 5 des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, – im Rahmen des konkreten Auftrages – jedenfalls auch auf die Auftragsverarbeiter
+- 1. der Studienbeihilfenbehörde und
+- 2. der Psychologischen Beratungsstellen für Studierende.
+(4) Abweichend von § 5 Abs. 4 DSG müssen die Datenschutzbeauftragten der in Abs. 3 Z 1 und 2 genannten Stellen weder dem Bundesministerium für Bildung, Wissenschaft und Forschung noch den in Abs. 3 Z 1 oder 2 genannten Stellen noch einer sonstigen öffentlichen Stelle oder Behörde angehören.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12126271","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
