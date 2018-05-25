@@ -617,12 +617,12 @@ und ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 (6) Wird das gerichtliche Verfahren anders als durch Unzuständigkeitsentscheidung rechtskräftig beendet, so hat die Finanzstrafbehörde ihr Verfahren und den Strafvollzug endgültig einzustellen und eine bereits ergangene Entscheidung außer Kraft zu setzen. Eine bereits vollstreckte Strafe hat das Gericht auf die gerichtliche Strafe wegen des Finanzvergehens anzurechnen.
 
 ## Art. 1 § 56
-<!-- {"label":"Art. 1 § 56","id":"NOR40178607","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"Art. 1 § 56","id":"NOR40202638","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **ZWEITER UNTERABSCHNITT.**
 **Verwaltungsbehördliches Finanzstrafverfahren.**
 **I. Hauptstück.**
-**Allgemeine Bestimmungen.**
+**A. Allgemeine Bestimmungen**
 § 56. (1) Eine Bestrafung wegen eines Finanzvergehens, ein Verfall im selbständigen Verfahren (§ 18), eine Inanspruchnahme aus der Haftung gemäß § 28 und eine Verhängung einer Verbandsgeldbuße gemäß § 28a dürfen nur auf Grund eines nach den folgenden Vorschriften durchgeführten Verfahrens erfolgen.
 (2) Für Anbringen, Niederschriften, Aktenvermerke, Vorladungen, Erledigungen, Fristen sowie Zwangs- und Ordnungsstrafen gelten, soweit dieses Bundesgesetz nicht anderes bestimmt, die Bestimmungen des 3. Abschnittes sowie § 114 Abs. 3 der Bundesabgabenordnung sinngemäß. Eine automationsunterstützte Übermittlung von Anbringen an die Finanzstrafbehörde ist nur insoweit zulässig, als dies in einer Verordnung des Bundesministers für Finanzen unter Bestimmung der Übermittlungsmodalität ausdrücklich zugelassen wird.
 (3) Für Zustellungen gelten das Zustellgesetz, BGBl. Nr. 200/1982, und sinngemäß die Bestimmungen des 3. Abschnittes der Bundesabgabenordnung. Zustellungen in Verfahren nach den §§ 147 und 148 können auch durch öffentliche Bekanntmachung nach § 25 des Zustellgesetzes erfolgen.
@@ -647,6 +647,47 @@ und ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 (6) Das Finanzstrafverfahren ist stets zügig und ohne unnötige Verzögerung durchzuführen und innerhalb angemessener Frist zu beenden. Verfahren, in denen ein Beschuldigter in Haft gehalten wird, sind mit besonderer Beschleunigung zu führen. Ist eine Finanzstrafbehörde mit der Vornahme einer Verfahrenshandlung säumig, so kann der Beschuldigte bei dieser Finanzstrafbehörde den an das Bundesministerium für Finanzen gerichteten Antrag stellen, es möge der Finanzstrafbehörde für die Vornahme der Verfahrenshandlung eine angemessene Frist setzen. Hat die Finanzstrafbehörde die versäumte Verfahrenshandlung bis zur Entscheidung über den Antrag durchgeführt, so gilt der Antrag als zurückgezogen. Der Antrag ist innerhalb von zwei Jahren ab Eintritt der Verpflichtung der Behörde zur Vornahme der Verfahrenshandlung zu stellen. Wegen der Säumigkeit eines Spruchsenates oder eines Vorsitzenden des Spruchsenates ist ein Fristsetzungsantrag nicht zulässig.
 (7) Bis zum gesetzlichen Nachweis seiner Schuld gilt der eines Finanzvergehens Verdächtige als unschuldig.
 (8) Nach rechtswirksamer Beendigung eines Finanzstrafverfahrens ist die neuerliche Verfolgung desselben Verdächtigen wegen derselben Tat unzulässig. Die Bestimmungen über die Wiederaufnahme des Verfahrens und die Wiedereinsetzung in den vorigen Stand sowie die Fortführung des Verfahrens nach § 170 bleiben hievon unberührt.
+
+## Art. 1 § 57a
+<!-- {"label":"Art. 1 § 57a","id":"NOR40202647","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**B. Datenschutz**
+**Grundsätze**
+§ 57a. (1) Für die Verarbeitung personenbezogener Daten zum Zweck der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Finanzvergehen sowie des Vollzuges von nach diesem Bundesgesetz verhängten Strafen gelten die Bestimmungen dieses Bundesgesetzes. Die Bestimmungen des dritten Hauptstückes des Datenschutzgesetzes (DSG), BGBl. Nr. 165/1999, sind nur dann anzuwenden, wenn in diesem Bundesgesetz ausdrücklich darauf verwiesen wird. Die §§ 36 Abs. 2, 46 bis 49, 50 Abs. 1, 2, 4 und 5 sowie 51 bis 59 DSG sind anzuwenden. Auf die Übermittlung personenbezogener Daten auf Grundlage völkerrechtlicher Übereinkommen, die vor dem 6. Mai 2016 abgeschlossen wurden und zu diesem Zeitpunkt mit dem Recht der Europäischen Union vereinbar waren, sind die §§ 58 und 59 DSG nicht anzuwenden.
+(2) Die ganz oder teilweise automatisierte sowie die nichtautomatisierte Verarbeitung personenbezogener Daten durch die Finanzstrafbehörden, die für sie tätigen Organe oder durch den Bundesminister für Finanzen ist zulässig, wenn sie für Zwecke der Finanzstrafrechtspflege oder sonst zur Erfüllung ihrer Aufgaben erforderlich ist.
+(3) Die Verarbeitung personenbezogener Daten zu einem anderen Zweck als zu demjenigen, zu dem sie erhoben oder erfasst wurden, ist nur zulässig, wenn dies für die in Abs. 2 genannten Zwecke, insbesondere auch für Zwecke der Abgabenerhebung, der Betrugsbekämpfung oder der Aufsicht oder für statistische Zwecke oder das Risikomanagement, erforderlich ist.
+(4) Soweit möglich ist zwischen faktenbasierten und auf persönlichen Einschätzungen beruhenden personenbezogenen Daten zu unterscheiden.
+(5) Besondere Kategorien personenbezogener Daten im Sinne des § 39 DSG dürfen insoweit verarbeitet werden, als dies für finanzstrafrechtliche Zwecke unbedingt erforderlich ist.
+(6) Die §§ 31 bis 35 DSG gelten sinngemäß. Die von den Spruchsenaten oder deren Vorsitzenden und die vom Bundesfinanzgericht im Rahmen der richterlichen Tätigkeit vorgenommenen Datenverarbeitungen unterliegen nicht der Aufsicht der Datenschutzbehörde.
+(7) Für die Verarbeitung personenbezogener Daten, die in den Anwendungsbereich der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, fällt, sind die §§ 48d bis 48g BAO sinngemäß anzuwenden.
+
+## Art. 1 § 57b
+<!-- {"label":"Art. 1 § 57b","id":"NOR40202648","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**Informationspflicht und Auskunftsrecht**
+§ 57b. (1) Die zu erteilende Information hat zu enthalten:
+- 1. den Namen und die Kontaktdaten des Verantwortlichen,
+- 2. die Kontaktdaten des Datenschutzbeauftragten,
+- 3. die Zwecke, für die die personenbezogenen Daten verarbeitet werden,
+- 4. das Bestehen eines Beschwerderechts bei der Datenschutzbehörde sowie deren Kontaktdaten,
+- 5. das Bestehen eines Rechts auf Auskunft und Berichtigung oder Löschung personenbezogener Daten sowie
+- 6. die Rechtsgrundlage der Verarbeitung.
+Diese Information ist auf der Homepage des Bundesministeriums für Finanzen zu veröffentlichen.
+(2) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, ist das Recht auf Auskunft nur unter den Voraussetzungen des § 79 zu gewähren.
+
+## Art. 1 § 57c
+<!-- {"label":"Art. 1 § 57c","id":"NOR40202649","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**Berichtigung personenbezogener Daten**
+§ 57c. (1) Das Recht auf Berichtigung, Aktualisierung oder Vervollständigung personenbezogener Daten, die in einer behördlichen Erledigung oder einer Niederschrift enthalten sind, besteht nur insoweit, als dies in diesem Bundesgesetz vorgesehen ist.
+(2) Mit Ausnahme des Inhalts von Beweismitteln sind in den nicht von Abs. 1 erfassten Fällen unrichtige, unrichtig gewordene oder unvollständige personenbezogene Daten von Amts wegen oder auf Antrag der betroffenen Person unverzüglich richtig zu stellen oder zu vervollständigen. Ist eine nachträgliche Änderung mit dem Dokumentationszweck unvereinbar, hat eine Berichtigung, Aktualisierung oder Vervollständigung mittels eines ergänzenden Vermerks zu erfolgen, soweit in diesem Bundesgesetz nicht anderes bestimmt ist. Ist die Berichtigung, Aktualisierung oder Vervollständigung nicht möglich, ist dies zu vermerken.
+
+## Art. 1 § 57d
+<!-- {"label":"Art. 1 § 57d","id":"NOR40202650","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**Fristen für die Aufbewahrung und Löschung personenbezogener Daten**
+§ 57d. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, ist zehn Jahre nach Absehen von der Einleitung, rechtskräftiger Einstellung des Strafverfahrens oder nach Eintritt der Tilgung zu prüfen, ob die Aufbewahrung personenbezogener Daten weiterhin erforderlich ist. Ergibt diese Prüfung, dass die Aufbewahrung der personenbezogenen Daten weiterhin erforderlich ist, so sind sie nach Wegfall des Aufbewahrungsgrundes, längstens jedoch nach Ablauf von sechzig Jahren ab Erfassung zu löschen. Ist die weitere Aufbewahrung der personenbezogenen Daten nicht erforderlich, sind sie zu löschen. Ist die Löschung nicht möglich oder mit den Dokumentationszwecken unvereinbar, so ist an geeigneter Stelle ein ergänzender Vermerk aufzunehmen.
+(2) Sofern gesetzlich nicht ausdrücklich anderes angeordnet ist, sind die Protokolldaten (§ 50 DSG) drei Jahre lang aufzubewahren. Davon darf in jenem Ausmaß abgewichen werden, als der von der Protokollierung betroffene Datenbestand zulässigerweise früher gelöscht oder länger aufbewahrt wird.“
 
 ## Art. 1 § 58
 <!-- {"label":"Art. 1 § 58","id":"NOR40196809","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->
@@ -855,12 +896,13 @@ diese Spruchsenate bestehen auch als Organe des Finanzamtes für Gebühren, Verk
 (4) Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## Art. 1 § 80
-<!-- {"label":"Art. 1 § 80","id":"NOR40144893","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"Art. 1 § 80","id":"NOR40202639","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **IV. Hauptstück.**
 **Aufdeckung und Verfolgung der Finanzvergehen.**
 **A. Anzeigen und Einleitung des Strafverfahrens.**
-§ 80. Die Behörden und Ämter der Bundesfinanzverwaltung haben, wenn sich innerhalb ihres dienstlichen Wirkungsbereiches ein Verdacht auf das Vorliegen eines Finanzvergehens ergibt, hievon die gemäß § 58 zuständige Finanzstrafbehörde zu verständigen, soweit sie nicht selbst als solche einzuschreiten haben. Überdies sind die Abgabenbehörden ermächtigt, der zuständigen Finanzstrafbehörde die Ergebnisse von Prüfungs-, Kontroll- und Überwachungsmaßnahmen zur finanzstrafrechtlichen Würdigung zu übermitteln.
+§ 80. (1) Die Behörden und Ämter der Bundesfinanzverwaltung haben, wenn sich innerhalb ihres dienstlichen Wirkungsbereiches ein Verdacht auf das Vorliegen eines Finanzvergehens ergibt, hievon die gemäß § 58 zuständige Finanzstrafbehörde zu verständigen, soweit sie nicht selbst als solche einzuschreiten haben. Überdies sind die Abgabenbehörden ermächtigt, der zuständigen Finanzstrafbehörde die Ergebnisse von Prüfungs-, Kontroll- und Überwachungsmaßnahmen zur finanzstrafrechtlichen Würdigung und Verarbeitung der Daten zu übermitteln.
+(2) Die Finanzstrafbehörden sowie der Bundesminister für Finanzen sind berechtigt, für finanzstrafrechtliche Zwecke oder sonst zur Erfüllung ihrer Aufgaben in alle Daten der Abgabenbehörden und der Finanzstrafbehörden Einsicht zu nehmen und diese zu verarbeiten.
 
 ## Art. 1 § 81
 <!-- {"label":"Art. 1 § 81","id":"NOR40144894","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -1207,12 +1249,13 @@ Die ersuchte Stelle ist verpflichtet, die Auskunft unverzüglich und kostenlos z
 § 119. Zur Untersuchung des Sachverhaltes kann die Finanzstrafbehörde Ermittlungen und Beweisaufnahmen jeder Art selbst durchführen oder andere Dienststellen der Bundesfinanzverwaltung um deren Durchführung ersuchen.
 
 ## Art. 1 § 120
-<!-- {"label":"Art. 1 § 120","id":"NOR40173960","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"Art. 1 § 120","id":"NOR40202640","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 120. (1) Die Finanzstrafbehörde ist berechtigt, zum Zwecke der Finanzstrafrechtspflege die Unterstützung aller Behörden und öffentlichen Dienststellen des Bundes, der Länder und der Gemeinden sowie anderer durch Gesetz eingerichteter Körperschaften und Anstalten des öffentlichen Rechts sowie der Oesterreichischen Nationalbank in Bezug auf ihre Aufgaben nach dem Devisengesetz 2004, BGBl. I Nr. 123/2003, unmittelbar in Anspruch zu nehmen. Solchen Ersuchen ist ehest möglich zu entsprechen oder es sind entgegenstehende Hindernisse unverzüglich bekannt zu geben. Erforderlichenfalls ist Akteneinsicht zu gewähren.
 (2) Ersuchen der Finanzstrafbehörde, die sich auf Straftaten einer bestimmten Person beziehen, dürfen mit dem Hinweis auf bestehende gesetzliche Verpflichtungen zur Verschwiegenheit oder darauf, daß es sich um automationsunterstützt verarbeitete personenbezogene Daten handelt, nur dann abgelehnt werden, wenn diese Verpflichtungen Abgabenbehörden gegenüber ausdrücklich auferlegt sind oder wenn der Beantwortung überwiegende öffentliche Interessen entgegenstehen, die im einzelnen anzuführen und zu begründen sind.
-(3) Die im § 158 Abs. 4 BAO den Abgabenbehörden eingeräumten Befugnisse stehen auch den Finanzstrafbehörden für Zwecke des Finanzstrafverfahrens zu. Darüber hinaus sind die Finanzstrafbehörden berechtigt, die gemäß § 57 Abs. 1 Z 1 bis 6, 10 bis 11 und 12 des Sicherheitspolizeigesetzes – SPG, BGBl. Nr. 566/1991, die zur Sachenfahndung gemäß § 57 Abs. 2 SPG, die gemäß § 22b Abs. 2 des Passgesetzes 1992, BGBl. Nr. 839/1992 sowie die gemäß § 55 Abs. 4 des Waffengesetzes 1996 – WaffG, BGBl. I Nr. 12/1997, soweit Waffenverbote betroffen sind, verarbeiteten Daten für Zwecke der Finanzstrafrechtspflege einzusehen, soweit dies für die Durchführung eines Finanzstrafverfahrens wegen des Verdachtes auf ein gemäß § 58 Abs. 2 lit. a in die Zuständigkeit eines Spruchsenates fallendes Finanzvergehen erforderlich ist. Die Einsichtnahme hat zu unterbleiben, wenn im Einzelfall schutzwürdige Geheimhaltungsinteressen (§§ 1 Abs. 1, 8 und 9 DSG 2000) die mit der Einsichtnahme verfolgten Zwecke überwiegen.
+(3) Die im § 158 Abs. 4 BAO den Abgabenbehörden eingeräumten Befugnisse stehen auch den Finanzstrafbehörden und dem Bundesminister für Finanzen für Zwecke des Finanzstrafverfahrens oder sonst zur Erfüllung ihrer Aufgaben zu. Darüber hinaus sind die Finanzstrafbehörden berechtigt, die gemäß § 57 Abs. 1 Z 1 bis 6, 10 bis 11 und 12 des Sicherheitspolizeigesetzes – SPG, BGBl. Nr. 566/1991, die zur Sachenfahndung gemäß § 57 Abs. 2 SPG, die gemäß § 22b Abs. 2 des Passgesetzes 1992, BGBl. Nr. 839/1992 sowie die gemäß § 55 Abs. 4 des Waffengesetzes 1996 – WaffG, BGBl. I Nr. 12/1997, soweit Waffenverbote betroffen sind, verarbeiteten Daten für Zwecke der Finanzstrafrechtspflege einzusehen, soweit dies für die Durchführung eines Finanzstrafverfahrens wegen des Verdachtes auf ein gemäß § 58 Abs. 2 lit. a in die Zuständigkeit eines Spruchsenates fallendes Finanzvergehen erforderlich ist. Die Einsichtnahme hat zu unterbleiben, wenn im Einzelfall schutzwürdige Geheimhaltungsinteressen (§ 1 Abs. 1 DSG) die mit der Einsichtnahme verfolgten Zwecke überwiegen.
 (4) Auf den Verkehr mit ausländischen Behörden sind völkerrechtliche Verträge, unmittelbar wirksame Rechtsvorschriften der Europäischen Union, das EU-Amtshilfegesetz (EU-AHG), BGBl. I Nr. 112/2012, das Zollrechts-Durchführungsgesetz (ZollR-DG), BGBl. Nr. 659/1994 sowie das EU-Finanzstrafzusammenarbeitsgesetz (EU-FinStrZG), BGBl. I Nr. 105/2014 anzuwenden.
+(5) Soweit dies zur Durchführung von Abgaben- oder Monopolverfahren erforderlich ist, haben die Finanzstrafbehörden Daten an die Abgabenbehörden und die Monopolbehörde zu übermitteln.
 
 ## Art. 1 § 121
 <!-- {"label":"Art. 1 § 121","id":"NOR12043151","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
@@ -1869,26 +1912,26 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (3) Vor Beginn der Führung des Finanzstrafregisters (§ 194e Abs. 1) angefallene Daten nach Abs. 1 sind nur dann in das Finanzstrafregister aufzunehmen, wenn zu diesem Zeitpunkt die ab der Rechtskraft der Strafentscheidung zu berechnenden Tilgungsfristen nach § 186 Abs. 3 und 4 noch nicht abgelaufen sind.
 
 ## Art. 1 § 194c
-<!-- {"label":"Art. 1 § 194c","id":"NOR12055231","since":"1996-08-21","amended_by":"BGBl. Nr. 421/1996"} -->
+<!-- {"label":"Art. 1 § 194c","id":"NOR40202641","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-§ 194c. (1) Unrichtige, unrichtig gewordene sowie unzulässig aufgenommene Daten sind auf Antrag der Person, deren Daten erfaßt sind, oder von Amts wegen nach den näheren Bestimmungen des Datenschutzgesetzes zu berichtigen oder zu löschen.
-(2) Die erfaßten Daten sind spätestens zwei Jahre nach rechtskräftiger Einstellung des Strafverfahrens, nach Eintritt der Tilgung oder nach Kenntnis des Todes der Person zu löschen.
+§ 194c. (1) Unrichtige, unrichtig gewordene oder unvollständige Daten sind nach den Bestimmungen des § 57c zu berichtigen.
+(2) Die erfassten Daten sind spätestens zwei Jahre nach rechtskräftiger Einstellung des Strafverfahrens, nach Eintritt der Tilgung oder nach Kenntnis des Todes des Beschuldigten zu löschen. Unzulässig aufgenommene Daten sind auf begründeten Antrag der betroffenen Person oder von Amts wegen unverzüglich zu löschen.
 
 ## Art. 1 § 194d
-<!-- {"label":"Art. 1 § 194d","id":"NOR40161311","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"Art. 1 § 194d","id":"NOR40202642","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 194d. (1) Auskünfte aus dem Finanzstrafregister sind für finanzstrafrechtliche Zwecke allen Finanzstrafbehörden, Strafgerichten und Staatsanwaltschaften, dem Bundesfinanzgericht sowie dem Bundesministerium für Finanzen zu erteilen. Nur den Finanzstrafbehörden, dem Bundesfinanzgericht und dem Bundesministerium für Finanzen sind auch Auskünfte zu erteilen, wenn eine Bestrafung bereits getilgt ist.
 (2) Anderen inländischen Stellen sind über rechtskräftige, noch nicht getilgte Bestrafungen Auskünfte zu erteilen, sofern eine gesetzliche Verpflichtung zur Auskunftserteilung besteht oder die Stellen Gesetze zu vollziehen haben, die an eine Bestrafung wegen eines Finanzvergehens Rechtsfolgen knüpfen. Ausländischen Stellen dürfen Auskünfte über die Daten von Bestraften und von Finanzvergehen nur insoweit erteilt werden, als diesen Stellen Amtshilfe gewährt werden kann.
-(3) Das Auskunftsrecht der Person, deren Daten erfaßt sind, richtet sich nach den für Betroffene geltenden Bestimmungen des Datenschutzgesetzes.
+(3) Die betroffene Person hat das Recht, auf begründeten Antrag Auskunft über die im Finanzstrafregister über sie erfassten Daten zu erlangen. Wird dem Antrag ganz oder teilweise nicht entsprochen, so sind dem Antragsteller die Gründe hiefür schriftlich mitzuteilen. Diese Mitteilung hat nicht in Bescheidform zu ergehen, jedoch eine Information über das Recht auf eine Beschwerde an die Datenschutzbehörde zu enthalten.
 
 ## Art. 1 § 194e
-<!-- {"label":"Art. 1 § 194e","id":"NOR40161312","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"Art. 1 § 194e","id":"NOR40202643","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 194e. (1) Das Finanzstrafregister ist automationsunterstützt zu führen. Der Bundesminister für Finanzen hat den Beginn der Führung nach den technisch-organisatorischen Gegebenheiten mit Verordnung festzulegen.
-(2) Bei der Führung des Finanzstrafregisters ist die Bundesrechenzentrum GmbH als Dienstleister heranzuziehen. Die Bundesrechenzentrum GmbH hat den Finanzstrafbehörden, dem Bundesfinanzgericht und dem Bundesministerium für Finanzen im Umfang der gemäß § 194d eingeräumten Berechtigungen einen direkten Zugang zum Finanzstrafregister einzurichten.
+(2) Mit der Führung des Finanzstrafregisters ist die Bundesrechenzentrum GmbH beauftragt. Die Bundesrechenzentrum GmbH hat den Finanzstrafbehörden, dem Bundesfinanzgericht und dem Bundesministerium für Finanzen im Umfang der gemäß § 194d eingeräumten Berechtigungen einen direkten Zugang zum Finanzstrafregister einzurichten.
 
 ## Art. 1 § 195
-<!-- {"label":"Art. 1 § 195","id":"NOR40088727","since":"2008-01-01","amended_by":"BGBl. I Nr. 44/2007"} -->
+<!-- {"label":"Art. 1 § 195","id":"NOR40202644","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **DRITTER UNTERABSCHNITT.**
 **Sonderbestimmungen für das Verfahren wegen gerichtlich strafbarer Finanzvergehen**
@@ -1896,6 +1939,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 § 195. (1) Soweit im Folgenden nicht etwas Besonderes vorgeschrieben ist, gelten für das Verfahren wegen gerichtlich strafbarer Finanzvergehen die Bestimmungen der Strafprozessordnung.
 (2) Die besonderen Vorschriften dieses Unterabschnittes gelten auch für das Verfahren wegen einer Tat, die zugleich den Tatbestand eines Finanzvergehens und den einer gerichtlich strafbaren Handlung anderer Art erfüllt.
 (3) Für Verfahren wegen Finanzvergehen gegen Verbände gelten, soweit im Folgenden nicht etwas Besonderes vorgeschrieben ist, die Bestimmungen des 3. Abschnittes des Verbandsverantwortlichkeitsgesetzes.
+(4) Soweit personenbezogene Daten durch die Finanzstrafbehörden, die für sie tätigen Organe oder durch den Bundesminister für Finanzen verarbeitet werden, sind die Bestimmungen der §§ 57a bis 57d über die Verarbeitung personenbezogener Daten sinngemäß anzuwenden.
 
 ## Art. 1 § 196
 <!-- {"label":"Art. 1 § 196","id":"NOR40166774","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
@@ -2317,12 +2361,13 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 § 256. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 4 § 257
-<!-- {"label":"Art. 4 § 257","id":"NOR40185973","since":"2016-08-02","amended_by":"BGBl. I Nr. 77/2016"} -->
+<!-- {"label":"Art. 4 § 257","id":"NOR40202645","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Umsetzung von Unionsrecht**
 § 257. (1) Mit den §§ 57 Abs. 4 und 4a, 84 Abs. 5 und 127 Abs. 1 dieses Bundesgesetzes wird die Richtlinie 2010/64/EU über das Recht auf Dolmetschleistungen und Übersetzungen in Strafverfahren, ABl. Nr. L 280 vom 26.10.2010 S. 1, umgesetzt.
 (2) Mit den §§ 57 Abs. 3 und 85 Abs. 3a dieses Bundesgesetzes wird die Richtlinie 2012/13/EU über das Recht auf Belehrung und Unterrichtung in Strafverfahren, ABl. Nr. L 142 vom 01.06.2012 S. 1, umgesetzt.
 (3) Mit den §§ 77 Abs. 1, 78 Abs. 3, 84 Abs. 2, 85 Abs. 4 und 6 sowie 89 Abs. 4 dieses Bundesgesetzes wird die Richtlinie 2013/48/EU über das Recht auf Zugang zu einem Rechtsbeistand in Strafverfahren und in Verfahren zur Vollstreckung des Europäischen Haftbefehls sowie über das Recht auf Benachrichtigung eines Dritten bei Freiheitsentzug und das Recht auf Kommunikation mit Dritten und mit Konsularbehörden während des Freiheitsentzugs, ABl. Nr. L 294 vom 6.11.2013 S. 1, umgesetzt.
+(4) Mit den §§ 57a bis 57d, § 80, § 120 Abs. 3 und 5, § 194c, § 194d Abs. 3, § 194e Abs. 2 und 195 Abs. 4 dieses Bundesgesetzes wird die Richtlinie (EU) 2016/680 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, ABl. Nr. L 119 vom 4.5.2016 S. 89, für den Bereich des Finanzstrafrechtes umgesetzt.
 
 ## Art. 4 § 262
 <!-- {"label":"Art. 4 § 262","id":"NOR12043295","since":"1959-01-01"} -->

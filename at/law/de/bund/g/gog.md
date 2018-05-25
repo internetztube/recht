@@ -163,6 +163,14 @@ Ein entsprechender Hinweis auf die weitergehenden Sicherheitsmaßnahmen ist in d
 (4) Ist der Zugang einer Person zum Gebäude des Gerichts bzw. der Staatsanwaltschaft zur Rechtsverfolgung oder Rechtsverteidigung unbedingt erforderlich und besteht ein Hausverbot (Abs. 3 Z 2) gegen diese Person, so ist diese Person während ihres Aufenthalts im Gebäude des Gerichts bzw. der Staatsanwaltschaft von einem oder mehreren Kontrollorganen (§ 3 Abs. 1) oder einem oder mehreren Organen der Sicherheitsbehörden zu begleiten.
 (5) Wer sich weigert, sich den in der Hausordnung vorgesehenen Sicherheitsmaßnahmen zu unterziehen, und deshalb eine zur Rechtsverfolgung oder Rechtsverteidigung erforderliche Verfahrenshandlung nicht vorgenommen hat oder einer Verpflichtung im Gericht nicht nachgekommen ist, ist als unentschuldigt säumig anzusehen.
 
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR40202959","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**Verhandlungsspiegel**
+§ 16a. Die Gerichte können auf geeignete Weise einen Verhandlungsspiegel veröffentlichen, aus dem ersichtlich sind:
+- 1. der Ort, der Tag, die Stunde des Beginns und der Gegenstand des Verfahrens der am jeweiligen Gericht stattfindenden öffentlichen Gerichtsverhandlungen (Tagsatzungen) in bürgerlichen Rechtssachen,
+- 2. der Ort, der Tag, die Stunde des Beginns und der Gegenstand des Verfahrens der am jeweiligen Gericht stattfindenden öffentlichen Verhandlungen in Strafsachen.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12016082","since":"1997-05-01","amended_by":"BGBl. Nr. 760/1996"} -->
 
@@ -729,24 +737,32 @@ nach überblicksartiger Durchsicht und unter Verzicht auf eine ins Einzelne gehe
 § 82. Alljährlich haben die Landesgerichte den Oberlandesgerichten und diese dem Bundesministerium für Justiz ihre Wahrnehmungen über Zustand und Gang der Rechtspflege sowie über Mängel der Gesetzgebung oder des Geschäftsganges zu berichten und gegebenenfalls geeignete Änderungsvorschläge zu unterbreiten.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40058161","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 83","id":"NOR40202950","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Datenschutz in Angelegenheiten der Gerichtsbarkeit**
-§ 83. In Angelegenheiten der Gerichtsbarkeit richtet sich die Durchsetzung der im DSG 2000 geregelten Rechte des Betroffenen nach den Vorschriften dieses Bundesgesetzes und den jeweiligen Verfahrensvorschriften.
+**Datenschutz in Angelegenheiten der Gerichtsbarkeit in bürgerlichen Rechtssachen und der weisungsfreien Justizverwaltung**
+§ 83. (1) Die Gerichte dürfen im Rahmen ihrer justiziellen Tätigkeit die hiefür erforderlichen personenbezogenen Daten verarbeiten.
+(2) Die justizielle Tätigkeit der Gerichte umfasst alle Tätigkeiten, die zur Erfüllung der Aufgaben in Angelegenheiten der ordentlichen Gerichtsbarkeit erforderlich sind.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40058162","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 84","id":"NOR40202951","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-§ 84. Das Recht des Betroffenen auf Auskunft darüber, welche ihn betreffenden Daten verarbeitet werden, sowie das Recht des Betroffenen auf Richtigstellung und Löschung unrichtiger oder unzulässigerweise verarbeiteter personenbezogener Daten ist vor dem Gericht, das für die Eintragung der Daten zuständig ist (Auftraggeber nach § 4 Z 4 DSG 2000), geltend zu machen. Dieses hat bei Vorliegen der Voraussetzungen die Auskunft binnen acht Wochen zu erteilen sowie unrichtige oder unzulässigerweise verarbeitete personenbezogene Daten richtig zu stellen oder zu löschen. Die Entscheidung ergeht in bürgerlichen Rechtssachen im Verfahren außer Streitsachen, in Strafsachen nach den Bestimmungen der StPO. Gegen eine den Antrag abweisende Entscheidung ist ein ordentliches Rechtsmittel nicht zulässig.
+§ 84. Bei Datenverarbeitungen im Rahmen der justiziellen Tätigkeit in Angelegenheiten der Gerichtsbarkeit in bürgerlichen Rechtssachen und der in Senaten zu erledigenden Justizverwaltung richten sich die sich aus Art. 12 bis 22 und Art. 34 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1 (im Folgenden: DSGVO), und die sich aus dem Recht auf Auskunft, Richtigstellung und Löschung nach § 1 DSG ergebenden Rechte und Pflichten sowie deren Durchsetzung nach den Verfahrensgesetzen und den darauf beruhenden Verordnungen sowie den Vorschriften dieses Bundesgesetzes.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40058163","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 85","id":"NOR40202952","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-§ 85. (1) Wer durch ein Organ der Gerichtsbarkeit in Ausübung dessen Tätigkeit in seinen in § 83 bezeichneten Rechten verletzt wurde, kann dem Bund gegenüber die Feststellung dieser Verletzung begehren.
-(2) Zur Entscheidung über diese Beschwerde ist in bürgerlichen Rechtssachen das im Instanzenzug übergeordnete Gericht, in Strafsachen jedoch der Gerichtshof zweiter Instanz zuständig. Betrifft die Beschwerde eine Verletzung durch ein Organ des Obersten Gerichtshofs, so ist dieser zur Entscheidung zuständig. Das Gericht entscheidet in bürgerlichen Rechtssachen im Verfahren außer Streitsachen, in Strafsachen nach den Bestimmungen der StPO, soweit im Folgenden nicht anderes bestimmt ist.
+§ 85. (1) Wer durch ein Organ, das in Ausübung seiner justiziellen Tätigkeit in Angelegenheiten der Gerichtsbarkeit in bürgerlichen Rechtssachen und der in Senaten zu erledigenden Justizverwaltung handelt, im Grundrecht auf Datenschutz verletzt wurde, kann dem Bund gegenüber die Feststellung dieser Verletzung begehren.
+(2) Zur Entscheidung über diese Beschwerde ist das im Instanzenzug übergeordnete Gericht zuständig. Betrifft die Beschwerde eine Verletzung durch ein Organ des Obersten Gerichtshofs, so ist dieser zur Entscheidung zuständig. Das Gericht entscheidet im Verfahren außer Streitsachen, soweit im Folgenden nicht anderes bestimmt ist.
 (3) In der Beschwerde ist anzugeben und zu begründen, worin der Beschwerdeführer die Verletzung seines Rechtes erblickt. Die zum Anlass der Beschwerde genommene Entscheidung oder der entsprechende Vorgang ist genau zu bezeichnen. Der Tag, an dem der Betroffene von der Entscheidung oder dem Vorgang Kenntnis erlangt hat, ist anzuführen.
-(4) Der Betroffene kann sich bei der Erhebung der Beschwerde nur von einem Rechtsanwalt vertreten lassen. Die Beschwerde ist binnen einem Jahr ab dem Tag, an dem der Betroffene von der Entscheidung oder dem Vorgang Kenntnis erlangt hat, bei dem im Instanzenzug übergeordneten Gericht einzubringen. Nach Ablauf von drei Jahren nach der Entscheidung oder dem Vorgang kann die Feststellung nicht mehr begehrt werden.
-(5) Das Gericht hat auszusprechen, ob die behauptete Rechtsverletzung stattgefunden hat, und gegebenenfalls dem zuständigen Gericht die erforderlichen Aufträge zu erteilen. Gegen die Entscheidung ist ein Rechtsmittel an den Obersten Gerichtshof zulässig, sofern sie nicht ohnedies von diesem gefällt wurde und die Entscheidung von der Lösung einer Rechtsfrage abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt. Das Rechtsmittel muss von einem Rechtsanwalt unterschrieben sein. In einem stattgebenden Erkenntnis ist dem Bund der Ersatz der Beschwerdekosten an den Beschwerdeführer aufzuerlegen.
+(4) Der Betroffene kann sich bei der Erhebung der Beschwerde nur von einem Rechtsanwalt vertreten lassen. Die Beschwerde ist binnen einem Jahr ab dem Tag, an dem der Betroffene von der Entscheidung oder dem Vorgang Kenntnis erlangt hat, bei dem nach Abs. 2 zuständigen Gericht einzubringen. Nach Ablauf von drei Jahren nach der Entscheidung oder dem Vorgang kann die Feststellung nicht mehr begehrt werden.
+(5) Das Gericht hat auszusprechen, ob die behauptete Rechtsverletzung stattgefunden hat, und gegebenenfalls dem zuständigen Gericht die erforderlichen Aufträge zu erteilen. Gegen die Entscheidung ist ein Rechtsmittel an den Obersten Gerichtshof zulässig, sofern sie nicht ohnedies von diesem gefällt wurde und die Entscheidung von der Lösung einer Rechtsfrage abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt. Die Partei muss für die Erhebung des Rechtsmittels und im weiteren Verfahren durch einen Rechtsanwalt vertreten sein. In einem stattgebenden Erkenntnis ist dem Bund der Ersatz der Beschwerdekosten an den Beschwerdeführer aufzuerlegen.
+
+## § 85a
+<!-- {"label":"§ 85a","id":"NOR40202960","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**Datenschutz in Angelegenheiten der Strafgerichtsbarkeit**
+§ 85a. (1) Für die Verarbeitung personenbezogener Daten in Angelegenheiten der Strafgerichtsbarkeit finden die Bestimmungen der Strafprozessordnung 1975 – StPO, BGBl. Nr. 631/1975, Anwendung.
+(2) § 85 gilt sinngemäß. Zur Entscheidung über eine Beschwerde in Strafsachen ist das Oberlandesgericht zuständig, betrifft die Beschwerde eine Verletzung durch ein Organ des Obersten Gerichtshofs, dieser. Das Verfahren richtet sich nach den Bestimmungen der StPO, sofern in diesem Bundesgesetz nichts anderes bestimmt ist.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40095100","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
@@ -836,14 +852,16 @@ zur Teilnahme am elektronischen Rechtsverkehr verpflichtet.
 - 2. bei Daten, die vom Gericht zu übermitteln sind, bis zu ihrem Einlangen im Verfügungsbereich des Empfängers.
 
 ## § 89f
-<!-- {"label":"§ 89f","id":"NOR40080316","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 89f","id":"NOR40202953","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-§ 89f. (1) Der Bundesrechenzentrum GmbH obliegt nach Maßgabe ihrer maschinellen und personellen Ausstattung die Mitwirkung an der automationsunterstützten Abwicklung von gesetzlichen Aufgaben des Justizressorts als Dienstleister (§ 4 Z 5 DSG 2000), soweit dies der Einfachheit, Zweckmäßigkeit und Kostenersparnis dient.
-(2) Die Übermittlung von Daten im Sinn des Abs. 1 durch den Dienstleister an andere Rechtsträger ist nur auf Grund eines Auftrags eines Auftraggebers (§ 4 Z 4 DSG 2000) zulässig; die Bestimmungen, die für das auf automationsunterstützte Datenverarbeitung umgestellte Grundbuch gelten, bleiben jedoch unberührt.
+**Auftragsverarbeiter**
+§ 89f. (1) Der Bundesrechenzentrum GmbH obliegt nach den Vorgaben des Bundesministeriums für Verfassung, Reformen, Deregulierung und Justiz und nach Maßgabe ihrer maschinellen und personellen Ausstattung die Mitwirkung an der automationsunterstützten Abwicklung von gesetzlichen Aufgaben des Justizressorts als Auftragsverarbeiter (Art. 4 Z 8 DSGVO), soweit dies der Einfachheit, Zweckmäßigkeit und Kostenersparnis dient.
+(2) Die Übermittlung von Daten im Sinn des Abs. 1 durch den Auftragsverarbeiter an andere Rechtsträger ist nur auf Grund eines Auftrags eines Verantwortlichen (Art. 4 Z 7 DSGVO) zulässig; die Bestimmungen, die für das auf automationsunterstützte Datenverarbeitung umgestellte Grundbuch gelten, bleiben jedoch unberührt.
 
 ## § 89g
-<!-- {"label":"§ 89g","id":"NOR12012885","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 89g","id":"NOR40202954","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
+**Übermittlung an Empfänger im Ausland**
 § 89g. Die Gerichte und Justizverwaltungsbehörden sind zur Übermittlung aller gesetzmäßig ermittelten und verarbeiteten Daten an diejenigen Empfänger im Ausland ermächtigt, welche als solche nach den bestehenden Rechtsvorschriften vorgesehen sind.
 
 ## § 89h
@@ -855,8 +873,9 @@ zur Teilnahme am elektronischen Rechtsverkehr verpflichtet.
 Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 89i
-<!-- {"label":"§ 89i","id":"NOR40095102","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 89i","id":"NOR40202955","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
+**Akteneinsicht**
 § 89i. (1) Soweit Parteien und Beteiligten ein Recht auf Akteneinsicht zusteht, haben sie nach Maßgabe der vorhandenen technischen Möglichkeiten Anspruch darauf, Ablichtungen der ihre Sache betreffenden Akten und Aktenteile zu erhalten.
 (2) Den Parteien kann auch elektronische Einsicht in sämtliche gemäß § 219 Abs. 1 ZPO oder den §§ 51, 57 Abs. 2 und 68 Abs. 1 und 2 StPO zugängliche, ihre Sache betreffende Daten, die in der Verfahrensautomation Justiz gespeichert sind, nach Maßgabe der technischen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine ausreichende Sicherung vor Missbrauch durch dritte Personen ermöglicht werden.
 
@@ -905,6 +924,19 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 **Automationsunterstützte Verarbeitung von Zustelldaten**
 § 89o. Die personenbezogene, automationsunterstützte Verarbeitung von Zustelldaten nach dem Zustellgesetz, BGBl. Nr. 200/1982, einschließlich elektronischer Zustelldaten nach § 22 Abs. 4 des Zustellgesetzes ist zur Verfahrensführung zulässig.
 
+## § 89p
+<!-- {"label":"§ 89p","id":"NOR40202961","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**Verantwortlicher für die Datenverarbeitung**
+§ 89p. (1) Das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz und das jeweils verfahrensführende Gericht sind im Rahmen der justiziellen Tätigkeit in Angelegenheiten der Gerichtsbarkeit in bürgerlichen Rechtssachen und der in Senaten zu erledigenden Justizverwaltung als für die Verarbeitung Verantwortliche zu betrachten.
+(2) Soweit die Rechte und Pflichten des Verantwortlichen für die Datenverarbeitung nach den Vorschriften der DSGVO und des DSG auch im Rahmen der justiziellen Tätigkeit in Angelegenheiten der Gerichtsbarkeit in bürgerlichen Rechtssachen und der in Senaten zu erledigenden Justizverwaltung zur Anwendung kommen, treffen diese das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz, wenn nicht eine gerichtliche Zuständigkeit durch die Verfahrensgesetze und Verordnungen sowie die Vorschriften dieses Bundesgesetzes gesondert angeordnet ist.
+
+## § 89q
+<!-- {"label":"§ 89q","id":"NOR40202962","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+§ 89q. (1) Im Bereich der Strafgerichtsbarkeit sind das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz und die jeweils verfahrensführenden Gerichte als für die Verarbeitung von Daten Verantwortliche zu betrachten.
+(2) Soweit den Verantwortlichen Rechte und Pflichten nach der StPO treffen, sind diese vom jeweils verfahrensführenden Gericht wahrzunehmen. Unbeschadet davon kann jedermann beim Einzelrichter des für Strafsachen zuständigen Landesgerichts (§ 31 Abs. 1 StPO) seines Wohnsitzes oder gewöhnlichen Aufenthalts Auskunft über Gericht und Aktenzahl aller im elektronischen Register enthaltenen strafgerichtlichen Verfahren beantragen, in denen er Beteiligter ist; Daten über Ermittlungsverfahren sind von dieser Auskunft ausgenommen. Diese Auskunft ist nach Maßgabe der technischen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine ausreichende Sicherung vor Missbrauch durch dritte Personen zu erteilen.
+
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12012935","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -929,14 +961,14 @@ Wenn eine Verfahrenshilfe genießende Partei in einem nicht dem Anwaltszwange un
 (3) Die Entscheidung über den Antrag nach Abs. 1 hat der übergeordnete Gerichtshof durch einen Senat von drei Berufsrichtern, von denen einer den Vorsitz zu führen hat, mit besonderer Beschleunigung zu fällen; liegt keine Säumnis des Gerichtes vor, so ist der Antrag abzuweisen. Die Entscheidung ist unanfechtbar.
 
 ## § 91b
-<!-- {"label":"§ 91b","id":"NOR40114192","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 91b","id":"NOR40202956","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Archive**
 **Beglaubigungsarchiv der Justiz, Urkundensammlungen des Grundbuchs und des Firmenbuchs**
 § 91b. (1) Der Bundesminister für Justiz hat ein Archiv zur Speicherung von Urkunden, die Gegenstand einer Beglaubigung oder Überbeglaubigung nach §§ 187 bis 189 AußStrG waren, einzurichten (Beglaubigungsarchiv der Justiz). Stimmt die Partei der Aufnahme der beglaubigten Urkunde in das Beglaubigungsarchiv der Justiz nicht zu, so hat diese zu unterbleiben. Die Gebührenpflicht bleibt davon jedoch unberührt.
 (2) Der Zugang zu den Urkunden erfolgt nur nach Maßgabe der gesetzlich vorgesehenen Berechtigungen. Nach Maßgabe der technischen und personellen Möglichkeiten berechtigt der Zugang zur elektronischen Einsichtnahme, zur Herstellung von Papierausdrucken sowie zum Abruf einer mit der elektronischen Signatur der Justiz versehenen verkehrsfähigen Version der elektronischen Urkunde. Die Verwendung der elektronischen Signatur der Justiz ist automationsunterstützt in einem Protokoll festzuhalten. Dieses Protokoll ist mindestens drei Jahre lang aufzubewahren.
 (3) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann, der über die Berechtigung zum Zugang zu einer im Beglaubigungsarchiv der Justiz gespeicherten Urkunde verfügt, beim Bezirksgericht im Wege des Parteienverkehrs Zugang zu gewähren.
-(4) Für das Beglaubigungsarchiv der Justiz ist die erforderliche, dem jeweiligen Stand der Technik entsprechende Datensicherheit zu gewährleisten. Die Heranziehung Dritter zu Dienstleistungen im Datenverkehr ist zulässig, sofern die Einhaltung der Verschwiegenheit und der erforderlichen Datensicherheit gewährleistet ist. Wird zur Gewährleistung der dem jeweiligen Stand der Technik entsprechenden Datensicherheit ein Nachsignieren oder eine Konvertierung der im Beglaubigungsarchiv der Justiz gespeicherten Urkunden erforderlich, so kann dies für alle Urkunden gemeinsam technisch in einem Vorgang erfolgen. Für den Fall einer Konvertierung sind die ursprünglichen Daten jedenfalls aufzubewahren.
+(4) Für das Beglaubigungsarchiv der Justiz ist die erforderliche, dem jeweiligen Stand der Technik entsprechende Datensicherheit zu gewährleisten. Die Heranziehung von Auftragsverarbeitern ist zulässig, sofern die Einhaltung der Verschwiegenheit und der erforderlichen Datensicherheit gewährleistet ist. Wird zur Gewährleistung der dem jeweiligen Stand der Technik entsprechenden Datensicherheit ein Nachsignieren oder eine Konvertierung der im Beglaubigungsarchiv der Justiz gespeicherten Urkunden erforderlich, so kann dies für alle Urkunden gemeinsam technisch in einem Vorgang erfolgen. Für den Fall einer Konvertierung sind die ursprünglichen Daten jedenfalls aufzubewahren.
 (5) Der Bundesminister für Justiz wird ermächtigt, im Rahmen des elektronischen Rechtsverkehrs nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung mit Verordnung nähere Regelungen festzulegen für
 - 1. die Einrichtung und Führung des Beglaubigungsarchivs der Justiz,
 - 2. die von den Urkundenarchiven nach § 91c zu erfüllenden technischen Bedingungen einschließlich der zu verwendenden Signaturen,
@@ -958,12 +990,12 @@ Wenn eine Verfahrenshilfe genießende Partei in einem nicht dem Anwaltszwange un
 (4) Die Rechtsträger haben in einer Verordnung die näheren Vorschriften über die Führung der Urkundenarchive (Richtlinien) zu erlassen, die insbesondere die Gestaltung und die Form der Eintragungen und deren Protokollierung, die Gestaltung und die Form der Abfragen und der zu erteilenden Auskünfte, ferner die Modalitäten des elektronischen Zugangs und der Einsichtnahme einschließlich der Erteilung und zeitlichen Ausgestaltung der Einsichtsberechtigungen der Parteien und der von diesen ermächtigten Personen sowie Zeiträume und Verfahren, nach denen eine neue elektronische Signatur angebracht werden sollte (Nachsignieren), und die Höhe und die Art der Entrichtung der dafür notwendigen Gebühren regeln.
 
 ## § 91d
-<!-- {"label":"§ 91d","id":"NOR40072340","since":"2006-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
+<!-- {"label":"§ 91d","id":"NOR40202957","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Führung der Archive**
 § 91d. (1) Der Bundesminister für Justiz führt das Justizarchiv, das das Beglaubigungsarchiv der Justiz sowie die Urkundensammlungen des Grundbuchs und des Firmenbuchs umfasst (Urkundenarchiv der Justiz) und ferner der Speicherung des Inhalts von Akten dient (§ 80 Abs. 2). § 89f ist sinngemäß anzuwenden.
 (2) Die Führung des Justizarchivs und der Archive nach § 91c erfolgt in Vollziehung der Gesetze. Jene Personen, die zur Einstellung von Urkunden in die Urkundenarchive berechtigt sind, handeln als Organe des zur Führung des jeweiligen Urkundenarchivs berufenen Rechtsträgers. Jede Einstellung von Urkunden und Verwendung von Daten ist automationsunterstützt in einem Protokoll, das den Namen des Organs ausweist, festzuhalten. Für den Inhalt der Urkunde oder die Berechtigung der Partei ist der Rechtsträger nicht verantwortlich.
-(3) Zur Einrichtung und Führung der Datenbanken der Archive dürfen Dienstleister in Anspruch genommen werden, wenn diese ausreichende Gewähr für eine rechtmäßige und sichere Datenverwendung bieten. § 10 Abs. 1 DSG 2000 gilt sinngemäß.
+(3) Zur Einrichtung und Führung der Datenbanken der Archive dürfen Auftragsverarbeiter in Anspruch genommen werden, wenn diese ausreichende Gewähr für eine rechtmäßige und sichere Datenverwendung bieten.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12014802","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
