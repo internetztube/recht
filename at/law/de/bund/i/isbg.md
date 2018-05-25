@@ -13,7 +13,7 @@ language_status: "official"
 # Innovationsstiftung-Bildung-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40202252","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40202261","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -172,7 +172,7 @@ ausgeschüttet werden.
 eine angemessene Entschädigung zu leisten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40202254","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40202262","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Stiftungsvorstand**
 § 9. (1) Der Stiftungsvorstand besteht aus der Geschäftsführerin oder dem Geschäftsführer der OeAD-GmbH. Der Stiftungsvorstand unterliegt nur den Weisungen des Stiftungsrates.
@@ -344,7 +344,7 @@ für die Dauer von fünf Jahren zu bestellen sind. Eine Wiederbestellung für di
 (6) Die Bildung von Ausschüssen ist zulässig. Werden Angelegenheiten des Abs. 4 Z 5 von einem Ausschuss behandelt, so hat die oder der Vorsitzende des Aufsichtsorganes auch den Vorsitz in diesem Ausschuss zu übernehmen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40190548","since":"2017-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40202258","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **3. Abschnitt**
 **Innovation durch Partizipation**
@@ -361,9 +361,10 @@ wobei die Plattform „Bildungsförderung“ die Antragstellerinnen und Antragst
 - 3. Ausrichtung einer, zumindest einmal jährlich abzuhaltenden, öffentlichen Veranstaltung zur Stärkung des Innovationsdialoges für Bildung, in deren Rahmen auch Beobachtungen, Bedenken und allfällige Anregungen zur Verbesserung der Bildungsinnovation in Österreich formuliert werden können,
 - 4. Erstattung von Vorschlägen für Ausschreibungen zu den Aktionslinien entsprechend den strategischen Vorgaben des Stiftungsrates sowie
 - 5. Durchführung von vorbereitenden Arbeiten zur Landkarte der Bildungsinnovationen gemäß § 15.
+(1a) Verantwortliche (Art. 4 Nr. 7 DSGVO) der Verarbeitungen zu den Zwecken der Plattform „Bildungsförderung“ (Abs. 1) ist die Stiftung. Sie ist zur Verarbeitung der Vorschläge gemäß Abs. 1 Z 2 und 4, auch wenn diese personenbezogene Daten enthalten, berechtigt. Vorschläge gemäß Abs. 1 Z 2 und 4, die personenbezogene Daten (Art. 4 Nr. 1 DSGVO) enthalten, sind zehn Jahre nach Einbringung bei der Stiftung zu löschen. Auf die Verarbeitung der Anträge (Abs. 1 Z 1) ist § 2g FOG anzuwenden.
 (2) Hinsichtlich der in Abs. 1 Z 1 genannten Aufgabe sind die in Abs. 1 Z 1 genannten Agenturen und Substiftungen
 - 1. zur Bewertung und inhaltlichen Kontrolle der beantragten bzw. geförderten Projekte nach den in § 3 Abs. 5 genannten Kriterien,
-- 2. zur Weitergabe personenbezogener Daten, die aus der Erfüllung ihrer Aufgaben nach diesem Bundesgesetz stammen, an andere in Abs. 1 Z 1 genannte Agenturen und Substiftungen, sofern dies zur Erfüllung ihrer Aufgaben nach diesem Bundesgesetz erforderlich ist,
+- 2. zur Offenlegung von Daten (§ 2b Z 5 FOG), die aus der Erfüllung ihrer Aufgaben nach diesem Bundesgesetz stammen, an andere in Abs. 1 Z 1 genannte Agenturen und Substiftungen, sofern dies zur Erfüllung ihrer Aufgaben nach diesem Bundesgesetz erforderlich ist,
 - 3. zur Prüfung der widmungsgemäßen Verwendung der Förderungen gemäß § 5 Abs. 2 sowie
 - 4. zur Mitwirkung an der Erstellung des Berichts gemäß § 9 Abs. 3 Z 8
 verpflichtet.
