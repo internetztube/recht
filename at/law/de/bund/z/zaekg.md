@@ -66,19 +66,21 @@ Das Auskunftspflichtgesetz, BGBl. Nr. 357/1990, ist anzuwenden.
 - 2. Auskünfte zu erteilen, soweit diese nicht vom/von der betroffenen Berufsangehörigen selbst an die jeweilige Ärztekammer zu übermitteln bzw. zu erteilen sind.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40071838","since":"2006-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40203418","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
-**Datenverwendung**
-§ 6. (1) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern sind unter Beachtung des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, ermächtigt, im Rahmen ihres Wirkungsbereichs zur Durchführung der ihnen gesetzlich übertragenen Aufgaben
-- 1. persönliche berufsbezogene Daten der Kammermitglieder zu ermitteln und zu verarbeiten sowie
+**Datenverarbeitung**
+§ 6. (1) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern sind unter Einhaltung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, (im Folgenden: DSGVO) und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, ermächtigt, im Rahmen ihres Wirkungsbereichs zur Durchführung der ihnen gesetzlich übertragenen Aufgaben
+- 1. persönliche berufsbezogene Daten der Kammermitglieder zu verarbeiten sowie
 - 2. öffentliche Daten der Kammermitglieder zu übermitteln.
 (2) Unbeschadet Abs. 1 sind die Österreichische Zahnärztekammer und die Landeszahnärztekammern berechtigt,
 - 1. an die Sozialversicherungsträger und Krankenfürsorgeanstalten die für die Durchführung der Einbehalte der Kammerbeiträge vom Kassenhonorar erforderlichen Daten und
 - 2. an die Sozialversicherungsanstalt der gewerblichen Wirtschaft die in der Zahnärzteliste aufscheinenden Daten der Kammermitglieder einschließlich deren Änderungen zur Durchführung der auf Grund der Sozialversicherungsvorschriften vorgesehenen Maßnahmen
 zu übermitteln. Die Weitergabe von Daten durch Empfänger gemäß Z 1 und 2 ist nicht zulässig.
+(3) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 1 und 2 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 DSGVO ausgeschlossen.
+(4) Werden Daten gemäß Abs. 1 und 2 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 DSGVO vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40179831","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 7","id":"NOR40203419","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Amtshilfe**
 § 7. (1) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern sind gegenüber den Organen des Bundes, der Länder und der Gemeinden im Rahmen ihres gesetzmäßigen Wirkungsbereichs zur Hilfeleistung verpflichtet.
@@ -91,6 +93,7 @@ mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizer
 (5) Die Auskunftspflicht gemäß Abs. 4 umfasst Informationen betreffend Angehörige des zahnärztlichen Berufs,
 - 1. die in Österreich in die Zahnärzteliste eingetragen sind oder waren, insbesondere über das Vorliegen von disziplinarrechtlichen, strafrechtlichen oder verwaltungsstrafrechtlichen Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die Ausübung des zahnärztlichen Berufs auswirken könnten, und
 - 2. die in Österreich den zahnärztlichen Beruf ausüben und in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft vorübergehend zahnärztliche Dienstleistungen erbringen wollen, über die Rechtmäßigkeit der Ausübung des zahnärztlichen Berufs des/der Berufsangehörigen in Österreich sowie über die Tatsache, dass keine berufsbezogenen disziplinarrechtlichen oder strafrechtlichen Sanktionen vorliegen.
+(6) Hinsichtlich der Verarbeitung personenbezogener Daten im Rahmen der Abs. 1 bis 5 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 DSGVO ausgeschlossen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40071840","since":"2006-01-01"} -->
@@ -100,7 +103,7 @@ mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizer
 (2) Die Österreichische Zahnärztekammer ist über alle Vorhaben betreffend die Rechtsetzung im Rahmen der Europäischen Union, die Interessen berühren, deren Vertretung der Österreichischen Zahnärztekammer zukommt, zu unterrichten. Ihr ist insbesondere Gelegenheit zur Stellungnahme zu Entwürfen von Verordnungen, Richtlinien oder Empfehlungen der Europäischen Union binnen angemessener Frist zu geben.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40095660","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 9","id":"NOR40203420","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Informationsrechte**
 § 9. (1) Die Staatsanwaltschaften sind verpflichtet, die Österreichische Zahnärztekammer
@@ -112,6 +115,7 @@ ein Kammermitglied zu verständigen. Die Österreichische Zahnärztekammer ist z
 - 2. von der Einleitung, Fortsetzung und dem Ausgang von Verfahren über die Bestellung einer/eines Sachwalterin/Sachwalters für
 ein Kammermitglied zu verständigen und ihr eine Ausfertigung des rechtskräftigen Urteils bzw. Beschlusses zu übersenden. Die Österreichische Zahnärztekammer ist zur umgehenden Weiterleitung des rechtskräftigen Urteils an den/die Disziplinaranwalt/Disziplinaranwältin verpflichtet.
 (3) Die Verwaltungsbehörden sind, soweit es sich um im Zusammenhang mit der zahnärztlichen Berufsausübung stehende Verwaltungsübertretungen handelt, verpflichtet, die Österreichische Zahnärztekammer von der Einleitung und Beendigung eines Verwaltungsstrafverfahrens gegen ein Kammermitglied zu verständigen und ihr eine Ausfertigung des rechtskräftigen Straferkenntnisses zu übersenden. Die Österreichische Zahnärztekammer ist zur umgehenden Weiterleitung an den/die Disziplinaranwalt/Disziplinaranwältin verpflichtet.
+(4) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 1 bis 3 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 DSGVO ausgeschlossen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40071842","since":"2006-01-01"} -->
@@ -514,7 +518,7 @@ so hat der Bundesausschuss ehest möglich aus dem Kreis seiner Mitglieder einen/
 (5) Das Wahlrecht ist durch geheime und persönliche Abgabe der Stimme oder durch Übermittlung des Stimmzettels in Form eines eingeschriebenen Briefs auszuüben. Die Funktionsperiode des Landesausschusses endet mit der Konstituierung des neu gewählten Landesausschusses.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40135639","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 38","id":"NOR40203421","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Wahl der Delegierten**
 § 38. (1) Der Bundesausschuss ordnet vor Ablauf der Funktionsperiode der Organe der Österreichischen Zahnärztekammer und der Landeszahnärztekammern in allen Bundesländern einen einheitlichen Wahltermin für die Wahl der Delegierten an.
@@ -535,6 +539,7 @@ so hat der Bundesausschuss ehest möglich aus dem Kreis seiner Mitglieder einen/
 - 7. die Einberufung der gewählten Delegierten und
 - 8. allenfalls erforderliche Nachwahlen und Nachbesetzungen,
 einschließlich allfälliger Verwaltungsstrafbestimmungen durch Verordnung festzulegen.
+(8) Hinsichtlich der Verarbeitung personenbezogener Daten im Rahmen des Wahlverfahrens sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 der Datenschutz-Grundverordnung ausgeschlossen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40097454","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -660,7 +665,7 @@ der Landeszahnärztekammer gewählt wurden.
 - 4. 25% für jenen Teil dieser Leistung, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40071882","since":"2006-01-01"} -->
+<!-- {"label":"§ 50","id":"NOR40203422","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **4. Hauptstück**
 **1. Abschnitt**
@@ -679,6 +684,7 @@ der Landeszahnärztekammer gewählt wurden.
 (3) Die Meldungen gemäß § 22 Abs. 1 ZÄG sowie die Ergebnisse der Evaluierung und Kontrolle sind in das zahnärztliche Qualitätsregister aufzunehmen und zu anonymisieren.
 (4) Wird im Rahmen der Qualitätsevaluierung ein Mangel festgestellt, so hat die Einrichtung für Qualitätssicherung – erforderlichenfalls unter Setzung einer angemessenen Frist – den/die Angehörigen/Angehörige des zahnärztlichen Berufs zur Behebung des Mangels aufzufordern. Die Landeszahnärztekammern haben die Einrichtung für Qualitätssicherung bei der anschließenden Kontrolle der Mängelbehebung zu unterstützen. Wird dem Mängelbehebungsauftrag nicht nachgekommen, so hat die Einrichtung für Qualitätssicherung eine entsprechende Meldung an die Österreichische Zahnärztekammer zu erstatten. Wird dem Mängelbehebungsauftrag nicht nachgekommen, so hat die Einrichtung Disziplinaranzeige beim/bei der Disziplinaranwalt/Disziplinaranwältin der Österreichischen Zahnärztekammer zu erstatten.
 (5) Auf Anfrage eines gesetzlichen Krankenversicherungsträgers sowie einer Krankenfürsorgeeinrichtung sind die Ergebnisse der Evaluierung eines/einer Vertragszahnarztes/Vertragszahnärztin dem/der anfragenden Vertragspartner/Vertragspartnerin bekannt zu geben. Von Kontrollen zahnärztlicher Ordinationsstätten sind der anfragende gesetzliche Krankenversicherungsträger oder die anfragende Krankenfürsorgeeinrichtung zu informieren, wobei diesen das Recht zusteht, einen/eine Angehörigen/Angehörige des zahnärztlichen Berufs zur Teilnahme an der Kontrolle zu bestimmen. Im Falle mehrerer anfragender gesetzlicher Krankenversicherungsträger bzw. Krankenfürsorgeeinrichtungen steht diesen das Recht zu, gemeinsam einen/eine Angehörigen/Angehörige des zahnärztlichen Berufs zur Teilnahme an der Kontrolle zu bestimmen.
+(5a) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 2 bis 5 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 DSGVO ausgeschlossen. Werden diese Daten zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 DSGVO vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
 (6) Die Ergebnisse der Evaluierung und Kontrolle sind dem/der Bundesminister/Bundesministerin für Gesundheit und Frauen anonymisiert zur Verfügung zu stellen.
 
 ## § 51
@@ -702,7 +708,7 @@ durch Verordnung zu regeln.
 (2) Die Verordnung gemäß Abs. 1 ist für eine Geltungsdauer von jeweils fünf Jahren zu erlassen und regelmäßig, erforderlichenfalls auch vor Ablauf der fünfjährigen Geltungsdauer, an die Erfordernisse der zahnärztlichen Berufsausübung anzupassen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40150230","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 53","id":"NOR40203423","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **2. Abschnitt**
 **Schlichtungsverfahren**
@@ -710,9 +716,10 @@ durch Verordnung zu regeln.
 § 53. (1) Zur außergerichtlichen Schlichtung von Streitigkeiten zwischen Patienten/Patientinnen und Kammermitgliedern sind Patientenschlichtungsstellen für das jeweilige Bundesland sowie eine Bundespatientenschlichtungsstelle einzurichten.
 (2) Bei Streitigkeiten zwischen Patienten/Patientinnen und Kammermitgliedern im Zusammenhang mit einer zahnärztlichen Behandlung ist vor Einleitung eines gerichtlichen Verfahrens jede der Parteien berechtigt, sich an die auf Grund des Berufssitzes des betroffenen Kammermitglieds zum Zeitpunkt des Antrags zuständige Patientenschlichtungsstelle zum Zweck einer außergerichtlichen Schlichtung zu wenden.
 (3) Nähere Bestimmungen über die Einrichtung von Patientenschlichtungsstellen sowie die Durchführung der Schlichtungsverfahren sind von der Österreichischen Zahnärztekammer in einer Patientenschlichtungsordnung festzulegen.
+(4) Hinsichtlich der Verarbeitung personenbezogener Daten im Rahmen des Patientenschlichtungsverfahrens sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 der Datenschutz-Grundverordnung ausgeschlossen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40071886","since":"2006-01-01"} -->
+<!-- {"label":"§ 54","id":"NOR40203424","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Kollegiales Schlichtungsverfahren**
 § 54. (1) Kammermitglieder sind verpflichtet, alle sich untereinander im Rahmen der Berufsausübung ergebenden Streitigkeiten vor Einbringung einer gerichtlichen Klage oder Erhebung einer Privatanklage der zuständigen Landeszahnärztekammer oder bei Streitigkeiten zwischen Kammermitgliedern, die nicht derselben Landeszahnärztekammer zugeordnet sind, der Österreichischen Zahnärztekammer vorzulegen.
@@ -720,6 +727,7 @@ durch Verordnung zu regeln.
 (3) Die Zeit, während der die Landeszahnärztekammer bzw. die Österreichische Zahnärztekammer mit der Streitigkeit befasst ist, ist in die Verjährungsfrist sowie in andere Fristen für die Geltendmachung der betreffenden Ansprüche bis zur Dauer von drei Monaten nicht einzurechnen.
 (4) Die betroffenen Kammermitglieder dürfen eine zivilrechtliche Klage erst einbringen bzw. Privatanklage erheben, sobald entweder die dreimonatige Frist verstrichen oder das kollegiale Schlichtungsverfahren vor Ablauf dieser Zeit beendet ist.
 (5) Nähere Bestimmungen über das kollegiale Schlichtungsverfahren sind von der Österreichischen Zahnärztekammer in einer kollegialen Schlichtungsordnung festzulegen.
+(6) Hinsichtlich der Verarbeitung personenbezogener Daten im Rahmen des kollegialen Schlichtungsverfahrens sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 der Datenschutz-Grundverordnung ausgeschlossen.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40071887","since":"2006-01-01"} -->
@@ -865,7 +873,7 @@ verhängt worden ist, kann vor deren Tilgung nicht zum Mitglied des Disziplinarr
 (2) Die Österreichische Zahnärztekammer hat die entscheidungswesentlichen Inhalte der rechtskräftigen Erkenntnisse des Disziplinarrats und des Verwaltungsgerichts des Landes in Rechtssatzform regelmäßig im offiziellen Publikationsorgan der Standesvertretung zu veröffentlichen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40150236","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 69","id":"NOR40203425","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **4. Abschnitt**
 **Verfahren vor dem Disziplinarrat**
@@ -875,6 +883,7 @@ verhängt worden ist, kann vor deren Tilgung nicht zum Mitglied des Disziplinarr
 (4) Begründet das einem Kammermitglied angelastete Disziplinarvergehen den Verdacht einer von Amts wegen zu verfolgenden gerichtlich strafbaren Handlung, so hat der/die Vorsitzende des Disziplinarrats Anzeige an die Staatsanwaltschaft zu erstatten.
 (5) Ist wegen eines dem angelasteten Disziplinarvergehen zugrunde liegenden Sachverhalts ein Verfahren nach der StPO anhängig, so kann bis zu dessen rechtskräftigem Abschluss das Verfahren vor dem Disziplinarrat unterbrochen werden.
 (6) Die Gerichte und Verwaltungsbehörden sind verpflichtet, dem Disziplinarrat und dem/der Disziplinaranwalt/Disziplinaranwältin über Ersuchen Akten zur Einsichtnahme zu übersenden.
+(7) Hinsichtlich der Verarbeitung personenbezogener Daten im Rahmen des Disziplinarverfahrens sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 der Datenschutz-Grundverordnung ausgeschlossen.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40150237","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->

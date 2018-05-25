@@ -864,12 +864,12 @@ festzulegen. In der Verordnung kann auch angeordnet werden, dass diese Unterlage
 (2) Verwandtenuntersuchungen (§ 70) können Untersuchungen des Typs 2, 3 oder 4 sein.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40070594","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
+<!-- {"label":"§ 66","id":"NOR40203949","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Genetische Analysen am Menschen für wissenschaftliche Zwecke und zur Ausbildung**
-§ 66. (1) Genetische Analysen am Menschen für wissenschaftliche Zwecke und zur Ausbildung dürfen nur mit ausdrücklicher und schriftlicher Zustimmung des Probenspenders oder an anonymisierten Proben durchgeführt werden. Eine Probe, die wissenschaftlichen Zwecken dient, gilt auch dann als anonymisiert, wenn sie ohne Namen nur mit einem Code versehen ist und dieser ausschließlich in der jeweiligen Einrichtung mit dem Namen des Probenspenders in Verbindung gebracht werden kann.
+§ 66. (1) Genetische Analysen am Menschen für wissenschaftliche Zwecke und zur Ausbildung dürfen nur an de-identifizierten Proben durchgeführt werden. Nicht-genetische medizinische Daten, die mit genetischen Daten derselben Person verknüpft werden sollen, müssen dabei ebenfalls de-identifiziert werden. Die Zuordnung dieser Daten zum jeweiligen Probenspender darf nur in den Einrichtungen erfolgen, die über eine gültige Einwilligung (Art. 4 Nr. 11 DSGVO) der betroffenen Person für diese Zuordnung verfügen.
 (2) Ergebnisse aus genetische Analysen gemäß Abs. 1 dürfen nur dann vernetzt oder veröffentlicht werden, wenn durch geeignete Maßnahmen sichergestellt ist, daß abgesehen von Abs. 1 der Probenspender nicht bestimmbar ist.
-(3) Ein schriftlicher Widerruf der Zustimmung gemäß Abs. 1 ist jederzeit möglich. In diesem Fall dürfen diese Daten für neue Verwendungszwecke ab dem Zeitpunkt des Widerrufs nicht mehr herangezogen werden.
+(3) Die Bestimmungen der §§ 2d Abs. 1 und 3 bis 8, 2f Abs. 1 Z 6 und Abs. 3, 4, 6 und 7 sowie 2i Abs. 1, 2, 2j und 2k des Forschungsorganisationsgesetzes, BGBl. Nr. 341/1981, in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2018, finden Anwendung.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40189184","since":"2017-01-01","amended_by":"BGBl. I Nr. 112/2016"} -->
@@ -926,29 +926,25 @@ festzulegen. In der Verordnung kann auch angeordnet werden, dass diese Unterlage
 der untersuchten Person zu empfehlen, ihren möglicherweise betroffenen Verwandten zu einer humangenetischen Untersuchung und Beratung zu raten.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40143416","since":"2013-01-01","amended_by":"BGBl. I Nr. 111/2012"} -->
+<!-- {"label":"§ 71","id":"NOR40203950","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
-**Datenschutz**
-§ 71. (1) Wer genetische Analysen durchführt oder veranlasst, hat die dabei gewonnenen personenbezogenen Daten geheim zu halten und die folgenden Bestimmungen zu beachten:
-- 1. Der untersuchten Person ist über deren Verlangen Einsicht in alle sie betreffenden Daten zu gewähren.
-- 2. Der untersuchten Person sind unerwartete Ergebnisse mitzuteilen, die von unmittelbarer klinischer Bedeutung sind oder nach denen sie ausdrücklich gefragt hat. Diese Mitteilung ist insbesondere dann, wenn die untersuchte Person nicht danach gefragt hat, so zu gestalten, dass sie auf die untersuchte Person nicht beunruhigend wirkt; in Grenzfällen kann diese Mitteilung gänzlich unterbleiben.
-- 3. Daten in nicht anonymisierter Form (§ 66 Abs. 1) dürfen für einen anderen als den Zweck, für den sie ursprünglich erhoben worden sind, nur mit ausdrücklicher und schriftlicher Zustimmung der untersuchten Person verwendet werden.
-- 4. Daten dürfen unbeschadet der Bestimmungen des § 71a über die Dokumentation der Untersuchungsergebnisse nur übermittelt werden
-  - a) an Personen, die in der Einrichtung, in der sie erhoben worden sind, mit der Ermittlung, Verarbeitung oder Auswertung der Daten unmittelbar befasst sind,
-  - b) an die untersuchte Person,
-  - c) an die in § 69 Abs. 2 genannten Personen,
-  - d) an den Arzt, der die genetischen Analysen veranlasst hat, und an den behandelnden Arzt,
-  - e) an andere Personen nur, soweit die untersuchte Person hiezu ausdrücklich und schriftlich zugestimmt hat, wobei ein schriftlicher Widerruf dieser Zustimmung jederzeit möglich ist.
-- 5. Daten müssen vor dem Zugriff Unbefugter in geeigneter Weise geschützt werden.
-- 6. Die Verpflichtungen gemäß Z 3 bis 5 gelten auch für Personen, die bei der Durchführung von genetischen Analysen oder bei der Aufbewahrung oder Verwaltung der dabei erhobenen Daten mitwirken.
-(2) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, bleiben das Datenschutzgesetz 2000 – DSG 2000, BGBl. I Nr. 165/1999, das Gesundheitstelematikgesetz 2012, BGBl. I Nr. 111/2012, sowie Vorschriften, die besondere Verschwiegenheits- oder Meldepflichten beinhalten, unberührt.
+**Untersuchungsergebnisse**
+§ 71. (1) Wer genetische Analysen durchführt, veranlasst oder die daraus gewonnenen personenbezogenen Daten verarbeitet, hat diese Daten geheim zu halten.
+(2) Personenbezogene Daten dürfen unbeschadet der Bestimmungen des § 71a über die Dokumentation der Untersuchungsergebnisse nur übermittelt werden
+- a) an Personen, die in der Einrichtung, in der sie erhoben worden sind, mit der Verarbeitung der Daten unmittelbar befasst sind,
+- b) an die untersuchte Person,
+- c) an die in § 69 Abs. 2 genannten Personen,
+- d) an den Arzt, der die genetischen Analysen veranlasst hat, und an den behandelnden Arzt,
+- e) an andere Personen nur, soweit die untersuchte Person hierzu ausdrücklich und schriftlich zugestimmt hat, wobei ein schriftlicher Widerruf dieser Zustimmung jederzeit möglich ist.
+(3) Soweit in diesem Bundesgesetz nichts anderes bestimmt ist, bleiben das Datenschutzgesetz (DSG), BGBl. I Nr. 165/1999, das Gesundheitstelematikgesetz 2012, BGBl. I Nr. 111/2012, sowie Vorschriften, die besondere Verschwiegenheits- oder Meldepflichten beinhalten, unberührt.
+(4) Der untersuchten Person sind unerwartete Ergebnisse mitzuteilen, die von unmittelbarer klinischer Bedeutung sind oder nach denen sie ausdrücklich gefragt hat. Diese Mitteilung ist insbesondere dann, wenn die untersuchte Person nicht danach gefragt hat, so zu gestalten, dass sie auf die untersuchte Person nicht beunruhigend wirkt; in Grenzfällen kann diese Mitteilung gänzlich unterbleiben.
 
 ## § 71a
-<!-- {"label":"§ 71a","id":"NOR40070605","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
+<!-- {"label":"§ 71a","id":"NOR40203951","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Dokumentation der Untersuchungsergebnisse**
 § 71a. (1) Ergebnisse aus genetischen Analysen des Typs 1 dürfen in jedem Fall, Ergebnisse aus genetischen Analysen des Typs 2 und 3 nur sofern der Patient dem nicht schriftlich widersprochen hat, in Arztbriefen und Krankengeschichten dokumentiert werden. Auf die Möglichkeit des Widerspruches ist in der Beratung gem. § 69 Abs. 3 hinzuweisen.
-(2) Ergebnisse aus genetischen Analysen des Typs 4, ebenso wie Ergebnisse des Typs 2 oder3, wenn die Dokumentation in Arztbriefen und Krankengeschichten wegen Widerspruches des Patienten nicht zulässig ist, dürfen nur in der Einrichtung, in der sie erhoben worden sind, und nur auf Veranlassung des behandelnden Arztes automationsunterstützt verarbeitet werden; sie sind von anderen Datenarten gesondert aufzubewahren oder zu speichern und dürfen nur von jenen Personen die in der Einrichtung mit der Ermittlung, Verarbeitung oder Auswertung der Daten unmittelbar befasst sind, und nur mit einer gesonderten Zugriffsmöglichkeit abrufbar sein.
+(2) Ergebnisse aus genetischen Analysen des Typs 4, ebenso wie Ergebnisse des Typs 2 oder3, wenn die Dokumentation in Arztbriefen und Krankengeschichten wegen Widerspruches des Patienten nicht zulässig ist, dürfen nur in der Einrichtung, in der sie erhoben worden sind, und nur auf Veranlassung des behandelnden Arztes verarbeitet werden; sie sind von anderen Datenarten gesondert aufzubewahren oder zu speichern und dürfen nur von jenen Personen die in der Einrichtung mit der Verarbeitung der Daten unmittelbar befasst sind, und nur mit einer gesonderten Zugriffsmöglichkeit abrufbar sein.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40070607","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
@@ -1490,10 +1486,10 @@ berührt werden, die Daten angeben, die vertraulich behandelt und somit der Öff
 (4) Die Vorschriften gemäß Abs. 1 bis 3 über die Vertraulichkeit von Daten im Auflegungsverfahren gelten auch im Verhältnis zu den anderen am behördlichen Verfahren zur Genehmigung einer Freisetzung beteiligten Personen.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR12137749","since":"1995-01-01"} -->
+<!-- {"label":"§ 106","id":"NOR40203952","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Übermittlung von Daten**
-§ 106. Die nach diesem Bundesgesetz der Behörde bekanntzugebenden Daten dürfen von der Behörde ermittelt und automationsunterstützt verarbeitet werden. Personenbezogene und vertrauliche Daten dürfen nur übermittelt werden an
+§ 106. Die nach diesem Bundesgesetz der Behörde bekanntzugebenden Daten dürfen von der Behörde erhoben und verarbeitet werden. Personenbezogene und vertrauliche Daten dürfen nur übermittelt werden an
 - 1. die Dienststellen des Bundes und der Länder, soweit die Daten für den Empfänger zur Vollziehung dieses Bundesgesetzes oder anderer bundes- oder landesgesetzlicher Vorschriften zum Schutz der Gesundheit von Menschen oder der Umwelt eine wesentliche Voraussetzung bilden,
 - 2. von der Behörde bestellte Sachverständige, soweit sie die Daten in Vollziehung dieses Bundesgesetzes benötigen,
 - 3. die zuständigen Behörden ausländischer Staaten, sofern dies zur Abwehr einer konkreten Gefährdung des Lebens oder der Gesundheit von Menschen oder der Umwelt erforderlich ist, oder sofern dies zwischenstaatliche Vereinbarungen vorsehen.
@@ -1535,7 +1531,7 @@ berührt werden, die Daten angeben, die vertraulich behandelt und somit der Öff
 (5) Nach dieser Bestimmung erlassene Maßnahmen berühren nicht den freien Verkehr von GVO als Erzeugnis oder in Erzeugnissen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40070654","since":"2005-12-01","amended_by":"BGBl. I Nr. 127/2005"} -->
+<!-- {"label":"§ 109","id":"NOR40203953","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Strafbestimmungen, Beschlagnahme, Verfall**
 § 109. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 36 300 Euro zu bestrafen, wer
@@ -1580,10 +1576,10 @@ Der Versuch ist strafbar.
 - 31. den Vorschriften des § 62 über die Verpackung und Kennzeichnung von Erzeugnissen zuwiderhandelt,
 - 32. einer gemäß § 63 Abs. 2 erlassenen Verordnung zuwiderhandelt,
 - 33. genetische Analysen am Menschen zu medizinischen Zwecken entgegen den Vorschriften des § 65 und des § 68 Abs. 1 an hiefür nicht zugelassenen Einrichtungen oder unter Nichteinhaltung der in der Zulassung gemäß § 68 Abs. 3 festgelegten Auflagen und Bedingungen oder entgegen einer gemäß § 68 Abs. 4 erlassenen Anordnung vor Erfüllung der Auflagen genetische Analysen am Menschen durchführt,
-- 34. genetische Analysen am Menschen für wissenschaftliche Zwecke oder zur Ausbildung entgegen den Vorschriften des § 66 Abs. 1 durchführt oder deren Ergebnisse entgegen den Vorschriften des § 66 Abs. 2 veröffentlicht oder vernetzt, oder Daten entgegen § 66 Abs. 3 nach erfolgtem Widerruf verwendet,
+- 34. genetische Analysen am Menschen für wissenschaftliche Zwecke oder zur Ausbildung entgegen den Vorschriften des § 66 Abs. 1 durchführt oder deren Ergebnisse entgegen den Vorschriften des § 66 Abs. 2 veröffentlicht oder vernetzt,
 - 35. als Laborleiter den Bestimmungen des § 68a Abs. 3 über die Teilnahme an Ringversuchen zuwiderhandelt, oder als Leiter der Einrichtung gegen die Meldepflicht des § 68a Abs. 5 verstößt
 - 36. genetische Analysen im Sinne des § 69 Abs. 1 veranlasst, ohne die dort vorgesehene Einwilligung und Beratung sicherzustellen,
-- 37. den Bestimmungen des § 71 Abs. 1 über Datenschutz zuwiderhandelt,
+- 37. den Bestimmungen des § 71 zuwiderhandelt,
 - 38. den Bestimmungen des § 71a über die Dokumentation der Untersuchungsergebnisse zuwiderhandelt,
 - 39. den gemäß § 72 Abs. 1 erlassenen Vorschriften über die Ausstattung von Einrichtungen, die Veranlassung von genetische Analysen, den Datenschutz oder die Dokumentation über die Untersuchungsergebnisse zuwiderhandelt,
 - 40. als Leiter der Einrichtung den Meldepflichten des § 73 zuwiderhandelt,
