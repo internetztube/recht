@@ -13,7 +13,7 @@ language_status: "official"
 # Universitätsgesetz 2002
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40033895","since":"2002-10-01"} -->
+<!-- {"label":"§ 1","id":"NOR40202270","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **I. Teil**
 **Organisationsrecht**
@@ -22,7 +22,8 @@ language_status: "official"
 **1. Unterabschnitt**
 **Grundsätze, Aufgaben und Geltungsbereich**
 **Ziele**
-§ 1. Die Universitäten sind berufen, der wissenschaftlichen Forschung und Lehre, der Entwicklung und der Erschließung der Künste sowie der Lehre der Kunst zu dienen und hiedurch auch verantwortlich zur Lösung der Probleme des Menschen sowie zur gedeihlichen Entwicklung der Gesellschaft und der natürlichen Umwelt beizutragen. Universitäten sind Bildungseinrichtungen des öffentlichen Rechts, die in Forschung und in forschungsgeleiteter akademischer Lehre auf die Hervorbringung neuer wissenschaftlicher Erkenntnisse sowie auf die Erschließung neuer Zugänge zu den Künsten ausgerichtet sind. Im gemeinsamen Wirken von Lehrenden und Studierenden wird in einer aufgeklärten Wissensgesellschaft das Streben nach Bildung und Autonomie des Individuums durch Wissenschaft vollzogen. Die Förderung des wissenschaftlichen Nachwuchses geht mit der Erarbeitung von Fähigkeiten und Qualifikationen sowohl im Bereich der wissenschaftlichen und künstlerischen Inhalte als auch im Bereich der methodischen Fertigkeiten mit dem Ziel einher, zur Bewältigung der gesellschaftlichen Herausforderungen in einer sich wandelnden humanen und geschlechtergerechten Gesellschaft beizutragen. Um den sich ständig wandelnden Erfordernissen organisatorisch, studien- und personalrechtlich Rechnung zu tragen, konstituieren sich die Universitäten und ihre Organe in größtmöglicher Autonomie und Selbstverwaltung.
+§ 1. (1) Die Universitäten sind berufen, der wissenschaftlichen Forschung und Lehre, der Entwicklung und der Erschließung der Künste sowie der Lehre der Kunst zu dienen und hiedurch auch verantwortlich zur Lösung der Probleme des Menschen sowie zur gedeihlichen Entwicklung der Gesellschaft und der natürlichen Umwelt beizutragen. Universitäten sind Bildungseinrichtungen des öffentlichen Rechts, die in Forschung und in forschungsgeleiteter akademischer Lehre auf die Hervorbringung neuer wissenschaftlicher Erkenntnisse sowie auf die Erschließung neuer Zugänge zu den Künsten ausgerichtet sind. Im gemeinsamen Wirken von Lehrenden und Studierenden wird in einer aufgeklärten Wissensgesellschaft das Streben nach Bildung und Autonomie des Individuums durch Wissenschaft vollzogen. Die Förderung des wissenschaftlichen Nachwuchses geht mit der Erarbeitung von Fähigkeiten und Qualifikationen sowohl im Bereich der wissenschaftlichen und künstlerischen Inhalte als auch im Bereich der methodischen Fertigkeiten mit dem Ziel einher, zur Bewältigung der gesellschaftlichen Herausforderungen in einer sich wandelnden humanen und geschlechtergerechten Gesellschaft beizutragen. Um den sich ständig wandelnden Erfordernissen organisatorisch, studien- und personalrechtlich Rechnung zu tragen, konstituieren sich die Universitäten und ihre Organe in größtmöglicher Autonomie und Selbstverwaltung.
+(2) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40196439","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
@@ -255,7 +256,7 @@ Die Wissensbilanz hat einen Berichtsteil zu enthalten, der auf der Basis der Lei
 (10) Die Bundesministerin oder der Bundesminister stellt von Amts wegen oder auf Antrag bescheidmäßig die aus einer Leistungsvereinbarung nach Abs. 1 oder Abs. 8 folgenden Verpflichtungen fest. Die Universität hat in diesem Verfahren Parteistellung sowie das Recht, gegen den das Verfahren abschließenden Bescheid vor dem Verwaltungsgerichtshof Beschwerde zu führen.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40202272","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 13a","id":"NOR40202294","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Schlichtungskommission**
 § 13a. (1) Zur Entscheidung über Anträge nach § 13 Abs. 8 ist eine Schlichtungskommission beim Bundesministerium für Bildung, Wissenschaft und Forschung zu errichten.
@@ -275,7 +276,7 @@ Die Wissensbilanz hat einen Berichtsteil zu enthalten, der auf der Basis der Lei
 (3) Im Entwicklungsplan ist weiters die Anzahl jener Stellen, die im Sinne des § 27 Abs. 1 des gemäß § 108 Abs. 3 abgeschlossenen Kollektivvertrages in der am 1. Oktober 2015 geltenden Fassung für eine Qualifizierungsvereinbarung in Betracht kommen, auszuweisen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40033908","since":"2002-10-01"} -->
+<!-- {"label":"§ 14","id":"NOR40202273","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Evaluierung und Qualitätssicherung**
 § 14. (1) Die Universitäten haben zur Qualitäts- und Leistungssicherung ein eigenes Qualitätsmanagementsystem aufzubauen.
@@ -286,7 +287,7 @@ Die Wissensbilanz hat einen Berichtsteil zu enthalten, der auf der Basis der Lei
 - 1. eine einzelne Universität betreffen, auf Veranlassung des Universitätsrats, des Rektorats oder der Bundesministerin oder des Bundesministers,
 - 2. mehrere Universitäten betreffen, auf Veranlassung der Universitätsräte, der Rektorate der betreffenden Universitäten oder der Bundesministerin oder des Bundesministers
 durchzuführen.
-(6) Die betreffenden Universitäten und ihre Organe haben die für die Evaluierungen erforderlichen Daten und Informationen zur Verfügung zu stellen und sind zur Mitwirkung verpflichtet.
+(6) Die betreffenden Universitäten und ihre Organe haben die für die Evaluierungen erforderlichen Daten und Informationen (personenbezogene Daten gemäß Art. 4 Nr. 1 DSGVO und sonstige Informationen) zur Verfügung zu stellen und sind zur Mitwirkung verpflichtet.
 (7) Die Leistungen der Universitätsprofessorinnen und Universitätsprofessoren sowie der Universitätsdozentinnen und Universitätsdozenten und der wissenschaftlichen und künstlerischen Mitarbeiterinnen und Mitarbeiter im Forschungs-, Kunst- und Lehrbetrieb sind regelmäßig, zumindest aber alle fünf Jahre, zu evaluieren. Die näheren Bestimmungen trifft die Satzung.
 (8) Die Ergebnisse aller Evaluierungen sind den Entscheidungen der Universitätsorgane zugrunde zu legen. Die Beurteilung der Lehre durch die Studierenden ist bei den Leistungsvereinbarungen zu berücksichtigen.
 (9) Der Aufwand für von der Bundesministerin oder vom Bundesminister veranlasste Evaluierungen ist vom Bund zu tragen.
@@ -307,7 +308,7 @@ durchzuführen.
 (7) Die Universitäten unterliegen dem Beteiligungs- und Finanzcontrolling gemäß § 15b des Bundeshaushaltsgesetzes – BHG, BGBl. Nr. 213/1986.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40175794","since":"2015-11-07","amended_by":"BGBl. I Nr. 131/2015"} -->
+<!-- {"label":"§ 16","id":"NOR40202274","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Rechnungswesen und Berichte**
 § 16. (1) An jeder Universität ist unter der Verantwortung und Leitung des Rektorats ein Rechnungswesen, einschließlich einer Kosten- und Leistungsrechnung, sowie ein Berichtswesen einzurichten, die den Aufgaben der Universität entsprechen. Für das Rechnungswesen ist der erste Abschnitt des dritten Buches des Handelsgesetzbuches sinngemäß anzuwenden.
@@ -316,14 +317,14 @@ durchzuführen.
 (3) Das Rechnungsjahr der Universitäten entspricht dem Kalenderjahr, soweit nicht in der Verordnung gemäß Abs. 2 etwas anderes angeordnet wird.
 (4) Das Rektorat hat dem Universitätsrat bis 30. April einen Rechnungsabschluss über das abgelaufene Rechnungsjahr zusammen mit einem Bericht einer Abschlussprüferin oder eines Abschlussprüfers vorzulegen. Die Abschlussprüferin oder der Abschlussprüfer ist vom Universitätsrat längstens sechs Monate vor Ablauf des Rechnungsjahres mit der Prüfung des Rechnungswesens und des Rechnungsabschlusses zu beauftragen. Die Abschlussprüferin oder der Abschlussprüfer muss eine von der Universität unabhängige beeidete Wirtschaftsprüferin und Steuerberaterin oder ein von der Universität unabhängiger beeideter Wirtschaftsprüfer und Steuerberater oder eine Wirtschaftsprüfungs- und Steuerberatungsgesellschaft sein.
 (5) Der Universitätsrat hat den vom Rektorat vorgelegten Rechnungsabschluss innerhalb von vier Wochen zu genehmigen und an die Bundesministerin oder den Bundesminister weiterzuleiten. Erfolgt bis zu diesem Zeitpunkt keine Genehmigung, ist der Rechnungsabschluss mit einer entsprechenden Stellungnahme dennoch weiterzuleiten.
-(6) Die Bundesministerin oder der Bundesminister kann durch Verordnung festlegen, dass die Universitäten ihr oder ihm laufend automationsunterstützt und in technisch geeigneter Form den Zugang zu den für die Planung, die Steuerung und die Statistik benötigten standardisierten Daten, insbesondere für die Berechnung der Indikatoren gemäß § 12 Abs. 8, ermöglichen.
+(6) Die Bundesministerin oder der Bundesminister kann durch Verordnung festlegen, dass die Universitäten ihr oder ihm laufend automationsunterstützt und in technisch geeigneter Form den Zugang zu den für die Planung, die Steuerung und die Statistik benötigten standardisierten personenbezogenen Daten (Art. 4 Nr. 1 DSGVO) und sonstigen Informationen, insbesondere für die Berechnung der Indikatoren gemäß § 12 Abs. 8, ermöglichen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40033911","since":"2002-10-01"} -->
+<!-- {"label":"§ 17","id":"NOR40202275","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Inanspruchnahme von Dienstleistungen**
 § 17. (1) Die Bundesrechenzentrum GmbH hat die Universitäten auf deren Verlangen und gegen Entgelt bei der Einrichtung, Fortentwicklung und beim Betrieb der IT-Verfahren zu unterstützen, die für ein Rechnungswesen gemäß § 16 und eine Personalverwaltung gemäß §§ 125 ff erforderlich sind.
-(2) Für die Personalverrechnung der Beamtinnen und Beamten sind die von der Bundesrechenzentrum GmbH betriebenen diesbezüglichen IT-Verfahren jedenfalls in Anspruch zu nehmen.
+(2) Für die Personalverrechnung der Beamtinnen und Beamten sind die von der Bundesrechenzentrum GmbH betriebenen diesbezüglichen IT-Verfahren jedenfalls in Anspruch zu nehmen. Aufgrund der Verarbeitung personenbezogener Daten wird die Bundesrechenzentrum GmbH dabei als Auftragsverarbeiter im Sinne des Art. 28 DSGVO tätig.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40033912","since":"2002-10-01"} -->
@@ -401,7 +402,7 @@ oder der Rektor und der Senat.
 (2) Der Frauenförderungsplan und der Gleichstellungsplan dienen der Umsetzung der verfassungsrechtlichen Vorgaben zur tatsächlichen Gleichstellung gemäß Art. 7 Abs. 2 und 3 B-VG sowie des Bundesgesetzes über die Gleichbehandlung im Bereich des Bundes (B-GlBG), im Hinblick auf die Universitäten und die Bestimmungen dieses Bundesgesetzes zur Gleichstellung und Gleichbehandlung von Frauen und Männern. Zusätzlich zum Frauenförderungsplan gemäß § 11a B-GlBG sind in einem eigenen Gleichstellungsplan insbesondere die Bereiche Vereinbarkeit (§ 2 Z 13) sowie Antidiskriminierung (2. Hauptstück des I. Teils B-GlBG) zu regeln.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40200466","since":"2018-02-01","amended_by":"BGBl. I Nr. 8/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40202276","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Universitätsrat**
 § 21. (1) Der Universitätsrat hat in seiner Funktion als begleitend und vorausschauend tätiges Aufsichtsorgan folgende Aufgaben:
@@ -422,7 +423,7 @@ oder der Rektor und der Senat.
 - 14. Zustimmung zum Budgetvoranschlag innerhalb von vier Wochen ab Vorlage durch das Rektorat; verweigert der Universitätsrat innerhalb von vier Wochen ab Vorlage die Zustimmung, hat das Rektorat unverzüglich einen neuen Budgetvoranschlag vorzulegen; stimmt der Universitätsrat nicht fristgerecht zu, gilt der Budgetvoranschlag als genehmigt;
 - 15. Stellungnahme zur Leistungsvereinbarung vor Abschluss durch die Rektorin oder den Rektor innerhalb von drei Wochen;
 - 16. Erlassung der Geschäftsordnung des Universitätsrats.
-(2) Der Universitätsrat oder jeweils mindestens zwei Mitglieder des Universitätsrats gemeinsam sind berechtigt, sich über alle Angelegenheiten der Universität zu informieren. Die Stellungnahme hat an den Universitätsrat zu ergehen und ist in der nächstfolgenden Sitzung des Universitätsrats zu behandeln. Die Universitätsorgane sind verpflichtet, dem Universitätsrat alle zweckdienlichen Auskünfte zu erteilen, Geschäftsstücke und Unterlagen über die vom Universitätsrat bezeichneten Gegenstände vorzulegen, von ihm angeordnete Erhebungen anzustellen und Überprüfungen an Ort und Stelle vornehmen zu lassen.
+(2) Der Universitätsrat oder jeweils mindestens zwei Mitglieder des Universitätsrats gemeinsam sind berechtigt, sich über alle Angelegenheiten der Universität zu informieren. Die Stellungnahme hat an den Universitätsrat zu ergehen und ist in der nächstfolgenden Sitzung des Universitätsrats zu behandeln. Die Universitätsorgane sind verpflichtet, dem Universitätsrat alle zweckdienlichen Auskünfte zu erteilen, Geschäftsstücke und Unterlagen über die vom Universitätsrat bezeichneten Gegenstände vorzulegen, von ihm angeordnete Erhebungen anzustellen und Überprüfungen an Ort und Stelle vornehmen zu lassen. Dies kann allenfalls auch personenbezogene Daten (Art. 4 Nr. 1 DSGVO) umfassen.
 (3) Der Universitätsrat besteht aus fünf, sieben oder neun Mitgliedern, die in verantwortungsvollen Positionen in der Gesellschaft, insbesondere der Wissenschaft, Kultur oder Wirtschaft, tätig sind oder waren und auf Grund ihrer hervorragenden Kenntnisse und Erfahrungen einen Beitrag zur Erreichung der Ziele und Aufgaben der Universität leisten können. Über eine Änderung der Größe des Universitätsrats entscheidet der Senat mit Zweidrittelmehrheit.
 (4) Dem Universitätsrat dürfen Mitglieder der Bundesregierung, Staatssekretärinnen und Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrats, des Bundesrats oder eines sonstigen allgemeinen Vertretungskörpers und Funktionäre einer politischen Partei sowie Personen nicht angehören, die eine dieser Funktionen in den letzten vier Jahren ausgeübt haben oder die an der betreffenden Universität in den letzten vier Jahren Mitglied des Rektorats waren.
 (5) Die Mitglieder des Universitätsrats dürfen keine Universitätsangehörigen gemäß §§ 125, 132 und 133, keine Arbeitnehmerinnen und Arbeitnehmer der Universität, keine Mitglieder oder Ersatzmitglieder der Schiedskommission der Universität, keine Mitglieder eines obersten Organs einer anderen Universität und keine Mitarbeiterinnen oder Mitarbeiter des für die Angelegenheiten der Universitäten zuständigen Bundesministeriums sein. Die Mitgliedschaft in mehr als einem Universitätsrat ist unzulässig. Geschäftsbeziehungen zwischen einem Mitglied des Universitätsrats und der Universität bedürfen der Genehmigung durch den Universitätsrat, die nur dann erteilt werden darf, wenn keine Befangenheit vorliegt. Mögliche Interessenkonflikte haben die Mitglieder dem Universitätsrat unverzüglich zu melden. Ein Mitglied eines Universitätsrats darf nicht in einem Weisungs- oder Kontrollverhältnis zu einem anderen Mitglied desselben Universitätsrats stehen.
@@ -628,7 +629,7 @@ Bei Missbrauch kann diese Berechtigung vom Rektorat entzogen werden.
 (2) § 27 Abs. 4 und 5 gelten sinngemäß.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40175800","since":"2016-01-01","amended_by":"BGBl. I Nr. 131/2015"} -->
+<!-- {"label":"§ 29","id":"NOR40202278","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **3. Unterabschnitt**
 **Sonderbestimmungen für die Klinischen Bereiche der Medizinischen Universitäten bzw. der Universitäten, an denen eine Medizinische Fakultät eingerichtet ist**
@@ -638,7 +639,7 @@ Bei Missbrauch kann diese Berechtigung vom Rektorat entzogen werden.
 (3) Die Medizinische Universität bzw. die Universität, an der eine Medizinische Fakultät eingerichtet ist, ist berechtigt, sich an einer Gesellschaft zur Führung des Betriebs der Krankenanstalt zu beteiligen.
 (4) Die Medizinische Universität bzw. die Universität, an der eine Medizinische Fakultät eingerichtet ist, hat folgende Verpflichtungen:
 - 1. Sie hat ihre in ärztlicher oder zahnärztlicher Verwendung stehenden Arbeitnehmerinnen und Arbeitnehmer mit der Mitwirkung an der Erfüllung der Aufgaben der Organisationseinheiten des Klinischen Bereichs als Einrichtungen der Krankenanstalt zu beauftragen. Diese Mitwirkung ist dem Rechtsträger dieser Krankenanstalt und nicht der Medizinischen Universität bzw. der Universität, an der eine Medizinische Fakultät eingerichtet ist, zuzurechnen. Ein Arbeitsverhältnis zum Rechtsträger der Krankenanstalt wird dadurch nicht begründet.
-- 2. Sie hat die notwendigen Daten und Informationen aller Organisationseinheiten über die Erfordernisse von Forschung und Lehre zur Ermittlung und Abwicklung des Klinischen Mehraufwandes nach betriebswirtschaftlichen Kriterien zu erheben, zu dokumentieren und zu bewerten. Die Medizinische Universität bzw. die Universität, an der eine Medizinische Fakultät eingerichtet ist, hat ab 1. Jänner 2007 das Ergebnis ihrer Ermittlung der Leistung des Kostenersatzes gemäß § 55 des Bundesgesetzes über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, zu Grunde zu legen, sofern nicht in einer Verordnung gemäß § 56 KAKuG oder in einer Vereinbarung gemäß Abs. 5 eine andere Regelung getroffen wird.
+- 2. Sie hat die notwendigen personenbezogenen Daten (Art. 4 Nr. 1 DSGVO) und sonstigen Informationen aller Organisationseinheiten über die Erfordernisse von Forschung und Lehre zur Ermittlung und Abwicklung des Klinischen Mehraufwandes nach betriebswirtschaftlichen Kriterien zu erheben, zu dokumentieren und zu bewerten. Die Medizinische Universität bzw. die Universität, an der eine Medizinische Fakultät eingerichtet ist, hat ab 1. Jänner 2007 das Ergebnis ihrer Ermittlung der Leistung des Kostenersatzes gemäß § 55 des Bundesgesetzes über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, zu Grunde zu legen, sofern nicht in einer Verordnung gemäß § 56 KAKuG oder in einer Vereinbarung gemäß Abs. 5 eine andere Regelung getroffen wird.
 - 3. Sie hat eine mittelfristige Planung für sämtliche Anlagen zu erstellen, die ganz oder teilweise dem Bedarf von Forschung und Lehre dienen und zu Mehrkosten im Sinne des § 55 KAKuG führen. Diese Planung sowie Neuanschaffungen sind nach Maßgabe des Bedarfs für Forschung und Lehre unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie in Abstimmung mit den sonstigen Einrichtungen und Anschaffungen der Krankenanstalt vorzunehmen.
 (5) Die Medizinische Universität bzw. die Universität, an der eine Medizinische Fakultät eingerichtet ist, hat mit dem Rechtsträger der Krankenanstalt nach Zustimmung der Bundesministerin oder des Bundesministers unter Bedachtnahme auf die Leistungsvereinbarung gemäß § 13 eine Vereinbarung über die Zusammenarbeit beim Betrieb der einzelnen zum Klinischen Bereich der Medizinischen Universität bzw. Medizinischen Fakultät gehörenden und gleichzeitig einen Teil der öffentlichen Krankenanstalt bildenden Organisationseinheiten zu treffen, die auch die wechselseitigen Leistungen und deren Bewertung enthält. In dieser Vereinbarung über die Zusammenarbeit ist auch festzulegen, dass Universitätsangehörige gemäß § 94 Abs. 1 Z 4 in ärztlicher oder zahnärztlicher Verwendung, mit Ausnahme der Ärztinnen und Ärzte in Facharztausbildung gemäß § 94 Abs. 2 Z 3, die mit der Mitwirkung an der Erfüllung der Aufgaben der Organisationseinheiten des Klinischen Bereichs als Einrichtungen der Krankenanstalt beauftragt sind, in einem Durchrechnungszeitraum von 26 Wochen mindestens 30vH der Normalarbeitszeit dieser Universitätsangehörigen, bezogen auf die Gesamtheit der Organisationseinheiten im Klinischen Bereich, für universitäre Lehre und Forschung verwenden.
 (6) Den Organisationseinheiten einer Medizinischen Universität bzw. einer Medizinischen Fakultät können gegen Ersatz der Kosten auch Aufgaben des öffentlichen Gesundheitswesens übertragen werden.
@@ -654,13 +655,6 @@ Bei Missbrauch kann diese Berechtigung vom Rektorat entzogen werden.
 (2) Die Ethikkommissionen haben jedenfalls den Erfordernissen des § 8c Abs. 1 bis 5 und 7 KAKuG zu entsprechen. In Abweichung von § 8c Abs. 4 KAKuG haben den Ethikkommissionen mindestens 50 vH Frauen anzugehören (§ 20a).
 (3) Die Ethikkommission hat sich eine Geschäftsordnung zu geben. Diese ist dem Universitätsrat und dem Rechtsträger der Krankenanstalt im Wege der Rektorin oder des Rektors zur Kenntnis zu bringen.
 (4) Die Mitglieder der Ethikkommission unterliegen in dieser Funktion weder Weisungen der Organe der Krankenanstalt noch Weisungen der Organe der Universität.
-
-## § 30a
-<!-- {"label":"§ 30a","id":"NOR40168201","since":"2015-01-14"} -->
-
-**Weitergabe und Verwendung von Sterbedaten für wissenschaftliche Zwecke**
-§ 30a. (1) Für Zwecke der medizinischen Forschung und sterbefallbezogener Analysen darf die Bundesanstalt Statistik Österreich wissenschaftlichen Einrichtungen nach Vereinbarung der konkreten Anwendungsbereiche und eines angemessenen Kostenersatzes das Sterbedatum und die Todesursache von Betroffenen übermitteln. Die wissenschaftlichen Einrichtungen und deren Angehörige unterliegen hinsichtlich dieser Daten der Geheimhaltungspflicht gemäß § 17 Abs. 3 Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, und dürfen diese Daten ausschließlich für wissenschaftliche Zwecke verwenden.
-(2) An Medizinischen Universitäten bzw. Universitäten, an denen eine Medizinische Fakultät eingerichtet ist, ist vor Abschluss der Vereinbarung gemäß Abs. 1 die Ethikkommission gemäß § 30 zu befassen. An anderen wissenschaftlichen Einrichtungen ist eine Ethikkommission gemäß § 8c KAKuG oder eine vergleichbare Ethikkommission zu befassen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40154631","since":"2013-08-07","amended_by":"BGBl. I Nr. 176/2013"} -->
@@ -781,7 +775,7 @@ Bei der Organisation dieser beiden Einrichtungen sind die Aufgaben und die beson
 § 41. Alle Organe der Universität haben darauf hinzuwirken, dass in allen universitären Arbeitsbereichen ein ausgewogenes Zahlenverhältnis zwischen den an der Universität tätigen Frauen und Männern erreicht wird. Die Erreichung dieses Ziels ist durch geeignete Maßnahmen, insbesondere durch die Erlassung und Umsetzung eines Frauenförderungsplans, anzustreben.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40202280","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 42","id":"NOR40202295","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Arbeitskreis für Gleichbehandlungsfragen**
 § 42. (1) An jeder Universität ist vom Senat ein Arbeitskreis für Gleichbehandlungsfragen einzurichten, dessen Aufgabe es ist, Diskriminierungen durch Universitätsorgane auf Grund des Geschlechts sowie auf Grund der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung entgegenzuwirken und die Angehörigen und Organe der Universität in diesen Angelegenheiten zu beraten und zu unterstützen.
@@ -811,7 +805,7 @@ erhebt.
 (11) Das Rektorat hat dem Arbeitskreis für Gleichbehandlungsfragen die für die Erfüllung seiner Aufgaben entsprechenden Personal- und Sachressourcen sowie die erforderlichen Räume nach Maßgabe der budgetären Möglichkeiten zur Verfügung zu stellen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40168180","since":"2015-01-14","amended_by":"BGBl. I Nr. 21/2015"} -->
+<!-- {"label":"§ 43","id":"NOR40202281","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Schiedskommission**
 § 43. (1) An jeder Universität ist eine Schiedskommission einzurichten. Zu ihren Aufgaben zählen:
@@ -821,7 +815,7 @@ erhebt.
 - 4. Entscheidung über Einreden der Mangelhaftigkeit des Wahlvorschlages des Arbeitskreises für Gleichbehandlungsfragen binnen 14 Tagen.
 (2) Angelegenheiten, die einem Rechtszug unterliegen, und Leistungsbeurteilungen sind von der Prüfung durch die Schiedskommission ausgenommen.
 (3) Die Schiedskommission soll bei der Erfüllung ihrer Aufgaben möglichst auf ein Einvernehmen zwischen den Beteiligten hinwirken.
-(4) Alle Organe und Angehörigen der Universität sind verpflichtet, den Mitgliedern der Schiedskommission Auskünfte in der Sache zu erteilen und an Kontaktgesprächen teilzunehmen.
+(4) Alle Organe und Angehörigen der Universität sind verpflichtet, den Mitgliedern der Schiedskommission Auskünfte, insbesondere auch über personenbezogene Daten (Art. 4 Nr. 1 DSGVO) und sonstige Informationen, in der Sache zu erteilen und an Kontaktgesprächen teilzunehmen.
 (5) Die Schiedskommission hat in den Angelegenheiten gemäß Abs. 1 Z 2 innerhalb von drei Monaten mit Bescheid darüber abzusprechen, ob durch die Entscheidung des Universitätsorgans eine Diskriminierung auf Grund des Geschlechts, auf Grund der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung vorliegt. Betrifft die Beschwerde den Vorschlag der Findungskommission oder den Vorschlag des Senates zur Bestellung der Rektorin oder des Rektors, so hat die Schiedskommission binnen 14 Tagen zu entscheiden.
 (6) Bejaht die Schiedskommission in den Fällen des Abs. 1 Z 2 das Vorliegen einer Diskriminierung auf Grund des Geschlechts, auf Grund der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung, hat das Universitätsorgan eine neue Personalentscheidung unter Beachtung der Rechtsauffassung der Schiedskommission zu treffen. Betrifft die Diskriminierung den Vorschlag der Findungskommission oder des Senates zur Bestellung der Rektorin oder des Rektors, ist der Vorschlag an die Findungskommission oder den Senat zurückzustellen. Die Findungskommission und der Senat sind in diesem Fall verpflichtet, den der Rechtsanschauung der Schiedskommission entsprechenden Rechtszustand unverzüglich herzustellen.
 (7) Der Arbeitskreis für Gleichbehandlungsfragen und das betroffene Universitätsorgan haben das Recht, gegen den das Verfahren abschließenden Bescheid vor dem Bundesverwaltungsgericht Beschwerde zu führen.
@@ -838,7 +832,7 @@ erhebt.
 § 44. Auf alle Angehörigen der Universität sowie auf die Bewerberinnen und Bewerber um Aufnahme in ein Arbeitsverhältnis zur Universität oder um Aufnahme als Studierende ist das B-GlBG mit Ausnahme des dritten und vierten Abschnitts des ersten Hauptstücks des zweiten Teils und der §§ 12 und 12a mit der Maßgabe anzuwenden, dass die Universität als Dienststelle und als Zentralstelle (§ 2 Abs. 1 und 2 B-GlBG) gilt und sie die Pflicht zur Leistung von Schadenersatz gemäß §§ 17 bis 19b B-GlBG trifft. Das Recht zur Erstellung eines Vorschlags für den Frauenförderungsplan (§ 11a Abs. 1 B-GlBG) steht dem Arbeitskreis für Gleichbehandlungsfragen zu.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40202282","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 45","id":"NOR40202296","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **4. Abschnitt**
 **Verfahren**
@@ -1112,7 +1106,7 @@ erhebt.
 (5) Das Recht, als Vertreterin oder als Vertreter der Studierenden in Kollegialorganen tätig zu werden, richtet sich nach den Bestimmungen des HSG 2014.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40196456","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 60","id":"NOR40202283","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Zulassung zum Studium**
 § 60. (1) Das Rektorat hat Personen, welche die Zulassungsvoraussetzungen erfüllen, auf Grund ihres Antrages mit Bescheid zum jeweiligen Studium zuzulassen.
@@ -1140,7 +1134,7 @@ Es ist zulässig, die Orientierungsveranstaltungen oder die Orientierungsinforma
 (3) Das Rektorat ist berechtigt, die Verpflichtung zur Vorlage einzelner Unterlagen nachzusehen, wenn glaubhaft gemacht wird, dass deren Beibringung innerhalb einer angemessenen Frist unmöglich oder mit unverhältnismäßig großen Schwierigkeiten verbunden ist und die vorgelegten Unterlagen für eine Entscheidung ausreichen.
 (3a) Bestehen Zweifel an der Echtheit der Urkunden, mit denen die Erfüllung der Zulassungsvoraussetzungen nachgewiesen wird, oder an deren inhaltlicher Richtigkeit oder reichen diese für eine Entscheidung nicht aus, kann das Rektorat die Überprüfung der Unterlagen oder der Kenntnisse vornehmen oder durch vom Rektorat bestellte Sachverständige vornehmen lassen. Dafür kann vom Rektorat eine Kaution in der Höhe von höchstens 500 Euro eingehoben werden, welche der Studienwerberin oder dem Studienwerber rückzuerstatten ist, wenn die Überprüfung die Echtheit und Richtigkeit der Unterlagen ergeben hat und diese oder dieser zu einem Studium zugelassen worden ist.
 (4) Mit der Zulassung wird die Studienwerberin oder der Studienwerber als ordentliche oder außerordentliche Studierende oder ordentlicher oder außerordentlicher Studierender Angehörige oder Angehöriger dieser Universität. Dies ist durch die Ausstellung eines Studierendenausweises zu beurkunden, der als Lichtbildausweis ausgestaltet sein kann. Der Ausweis hat zumindest Namen, Geburtsdatum und Matrikelnummer der oder des Studierenden und die Gültigkeitsdauer zu enthalten. Der Studierendenausweis kann über ein Speichermedium mit weiteren Funktionalitäten ausgestattet sein.
-(5) Einer Studienwerberin oder einem Studienwerber, die oder der noch an keiner Universität oder Pädagogischen Hochschule zugelassen war, hat die Universität anlässlich der erstmaligen Zulassung eine Matrikelnummer zuzuordnen. Diese ist für alle weiteren Studienzulassungen der oder des betreffenden Studierenden beizubehalten. Die näheren Bestimmungen über Bildung und Vergabe von Matrikelnummern sind durch eine gemeinsame Verordnung der Bundesministerin oder des Bundesministers für Wissenschaft, Forschung und Wirtschaft und der Bundesministerin oder des Bundesministers für Bildung zu treffen.
+(5) Einer Studienwerberin oder einem Studienwerber, die oder der noch an keiner Universität, Pädagogischen Hochschule, Einrichtung zur Durchführung von Fachhochschul-Studiengängen oder Privatuniversität zugelassen war, hat die Universität anlässlich der erstmaligen Zulassung eine Matrikelnummer zuzuordnen. Diese ist für alle weiteren Studienzulassungen der oder des betreffenden Studierenden beizubehalten. Die näheren Bestimmungen über Bildung und Vergabe von Matrikelnummern sind durch eine Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu treffen.
 (6) Universitäten gemäß § 6 Abs. 1 Z 1 bis 15 haben ausländischen Studienwerberinnen und Studienwerbern, die zur sichtvermerksfreien Einreise berechtigt sind oder über einen gültigen Aufenthaltstitel verfügen, den Zulassungsbescheid direkt zuzustellen. Langen an österreichischen Berufsvertretungsbehörden Anträge anderer ausländischer Studienwerberinnen und Studienwerber auf Zulassung zum Studium zur Weiterleitung an die zuständige Universität ein, können die Berufsvertretungsbehörden auf die Vollständigkeit und Schlüssigkeit des Antrags sowie darauf hinwirken, dass die Zulassung zum Studium und der Erstaufenthaltstitel zeitgleich zugestellt werden können. Hierbei ist der Studienwerberin oder dem Studienwerber Gelegenheit zu geben, auf ihre oder seine Kosten Ergänzungen und Klarstellungen vorzunehmen.
 
 ## § 61
@@ -1900,14 +1894,14 @@ Die vorgelegten künstlerischen Arbeiten müssen die Fähigkeit zur Vertretung d
 (5) Arbeitsverträge von Universitätsprofessorinnen und Universitätsprofessoren sind von der Rektorin oder vom Rektor nach Durchführung des Berufungsverfahrens gemäß §§ 98 oder 99 abzuschließen.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40034002","since":"2002-10-01"} -->
+<!-- {"label":"§ 108","id":"NOR40202289","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Rechtsgrundlagen der Arbeitsverhältnisse**
 § 108. (1) Auf Arbeitsverhältnisse zur Universität ist, soweit gesetzlich nicht anderes bestimmt ist, das Angestelltengesetz, BGBl. Nr. 292/1921, anzuwenden.
 (2) Die Universitäten bilden gemeinsam den Dachverband der Universitäten, in den das Rektorat jeder Universität eine Vertreterin oder einen Vertreter zu entsenden hat. Der Dachverband beschließt eine Geschäftsordnung und wählt mit Stimmenmehrheit eine Vorsitzende oder einen Vorsitzenden.
 (3) Der Dachverband ist für die ihm angehörenden Universitäten auf Arbeitgeberseite kollektivvertragsfähig im Sinne des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974. Ein vom Dachverband abgeschlossener Kollektivvertrag gilt für die Arbeitnehmerinnen und Arbeitnehmer der im Dachverband zusammengefassten Universitäten.
 (4) Der Kollektivvertragsfähigkeit des Dachverbandes kommt im Verhältnis zur Kollektivvertragsfähigkeit anderer Interessenvertretungen oder Berufsvereinigungen der Arbeitgeberinnen und Arbeitgeber Vorrang zu.
-(5) Zum Zweck der eindeutigen Identifikation in dienstlichen Belangen darf eine aus der ZMR-Zahl (§ 16 Abs. 4 des Meldegesetzes 1991, BGBl. Nr. 9/1992) durch bereichsspezifische Verschlüsselung abgeleitete Personenkennzeichnung des Universitätspersonals verwendet werden.
+(Anm.: Abs. 5 aufgehoben durch Art. 17 Z 23, BGBl. I Nr. 31/2018)
 
 ## § 108a
 <!-- {"label":"§ 108a","id":"NOR40110387","since":"2009-10-01","amended_by":"BGBl. I Nr. 81/2009"} -->
@@ -2034,7 +2028,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (4) Projekte, die gemäß § 118a Abs. 3 nicht in den Bauleitplan aufzunehmen sind, sind von der Anwendung des Abs. 3 ausgenommen. Die Bundesministerin oder der Bundesminister kann für Immobilienprojekte, deren Kosten zur Gänze von Dritten bedeckt werden, Ausnahmen von der Vorgehensweise gemäß Abs. 3 genehmigen.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40202290","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 119","id":"NOR40202297","since":"2018-05-25"} -->
 
 **VII. Teil**
 **Wissenschaftsrat**
@@ -2042,7 +2036,9 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (2) Die Aufgaben des Wissenschaftsrats sind:
 - 1. Beratung der Bundesministerin oder des Bundesministers, der gesetzgebenden Körperschaften und der Universitäten in den Angelegenheiten der Universitäten und in Fragen der Wissenschaftspolitik und der Kunst;
 - 2. Beobachtung und Analyse des österreichischen Universitäts- und Wissenschaftssystems unter Bedachtnahme auf europäische und internationale Entwicklungen sowie Erarbeitung von Vorschlägen zu dessen Weiterentwicklung.
-(3) Die Beschlüsse, Stellungnahmen und Empfehlungen des Wissenschaftsrats sind zu veröffentlichen.
+(3) Die Beschlüsse, Stellungnahmen und Empfehlungen des Wissenschaftsrats sind zu veröffentlichen, wobei personenbezogene Daten (Art. 4 Nr. 1 DSGVO) nur veröffentlicht werden dürfen, wenn:
+- 1. die betroffenen Personen eingewilligt haben oder
+- 2. die betroffenen Personen eine öffentliche Funktion ausüben.
 (4) Der Wissenschaftsrat hat dem Nationalrat ab 2004 zumindest alle drei Jahre im Wege der Bundesministerin oder des Bundesministers einen Tätigkeitsbericht vorzulegen. Dieser Bericht hat auch Empfehlungen über die Grundausrichtung der Leistungsvereinbarungen mit den Universitäten unter Bedachtnahme auf die Standortentwicklung zu enthalten.
 (5) Der Wissenschaftsrat besteht aus zwölf Mitgliedern aus unterschiedlichen Bereichen der Gesellschaft, insbesondere der Wissenschaft und der Kunst, die von der Bundesregierung auf Vorschlag der Bundesministerin oder des Bundesministers bestellt werden. Der Wissenschaftsrat erstattet der Bundesministerin oder dem Bundesminister Vorschläge für die Nominierung der Mitglieder. Dabei sind Frauen in entsprechender Anzahl zu berücksichtigen.
 (6) Von der Mitgliedschaft im Wissenschaftsrat ausgeschlossen sind:
@@ -2453,7 +2449,7 @@ und damit die quantitativen Entwicklungen dieser Aspekte zu dokumentieren und na
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40202292","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 143","id":"NOR40202298","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
