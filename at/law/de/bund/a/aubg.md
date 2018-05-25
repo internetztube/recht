@@ -120,10 +120,10 @@ language_status: "official"
 § 11. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40184804","since":"2016-07-12"} -->
+<!-- {"label":"§ 12","id":"NOR40203321","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Statistische Erfassung**
-§ 12. (1) Die Bundesanstalt „Statistik Österreich“ (im Folgenden: Bundesanstalt) hat unter Heranziehung der gemäß § 10 Abs. 3 Z 2 des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, an die Bundesanstalt übermittelten Daten eine Statistik über die Verfahren zur Anerkennung und Bewertung ausländischer Bildungsabschlüsse oder Berufsqualifikationen zu führen und jährlich zu veröffentlichen.
+§ 12. (1) Die Bundesanstalt „Statistik Österreich“ (im Folgenden: Bundesanstalt) hat in ihrer Funktion als Verantwortliche gemäß Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, unter Heranziehung der gemäß § 10 Abs. 3 Z 2 des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, an die Bundesanstalt übermittelten personenbezogenen Daten eine Statistik über die Verfahren zur Anerkennung und Bewertung ausländischer Bildungsabschlüsse oder Berufsqualifikationen zu führen und jährlich zu veröffentlichen.
 (2) Der Bundesminister für Europa, Integration und Äußeres hat der Bundesanstalt die Kosten für die Erstellung der Statistik über die Verfahren zur Anerkennung und Bewertung ausländischer Bildungsabschlüsse oder Berufsqualifikationen abzugelten. Der Kostenersatz beträgt für das Kalenderjahr 2017 18 500 Euro und für die einmalige Implementierung 9 250 Euro. Die Beträge für das Jahr 2018 und für die Folgejahre unterliegen einer jährlichen Valorisierung nach dem von der Bundesanstalt veröffentlichten Verbraucherpreisindex plus 0,5%.
 (3) Im Jahr 2019 und in Folge alle drei Jahre sind die Kosten für die Durchführung der Statistiken nach diesem Bundesgesetz einer Evaluierung unter Nachweis der tatsächlichen jährlichen Kosten zu unterziehen und der Kostenersatz bei Bedarf für die Jahre ab 2019 neu festzulegen. Für die Evaluierung hat die Bundesanstalt die Unterlagen der internen Kostenrechnung gemäß § 32 Abs. 2 des Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999, offen zu legen.
 
