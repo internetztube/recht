@@ -655,7 +655,7 @@ language_status: "official"
 (3) Bei Dritten, die ihren Sitz in einem Mitgliedstaat der EU haben, gelten die Voraussetzungen des Abs. 2 Z 2 als erfüllt. Personen mit Sitz in Ländern mit hohem Risiko erfüllen die Voraussetzungen nicht.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR40194380","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
+<!-- {"label":"§ 52a","id":"NOR40202729","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Meldepflichten**
 § 52a. (1) Der Berufsberechtigte hat die Geldwäschemeldestelle von sich aus mittels einer Meldung umgehend zu informieren, wenn er bei Ausübung seiner beruflichen Tätigkeit Kenntnis davon erhält oder den Verdacht hat, dass finanzielle Mittel unabhängig vom betreffenden Betrag aus kriminellen Tätigkeiten stammen oder mit Terrorismusfinanzierung in Verbindung stehen, und etwaigen Aufforderungen der Geldwäschemeldestelle zur Übermittlung zusätzlicher Auskünfte umgehend Folge leisten. Die Verdachtsmeldung ist in einem geläufigen elektronischen Format unter Verwendung der durch die Geldwäschemeldestelle festgelegten, sicheren Kommunikationskanäle zu übermitteln.
@@ -673,7 +673,7 @@ language_status: "official"
 (13) Die Geldwäschemeldestelle hat die Anordnung nach Abs. 12 aufzuheben, sobald die Voraussetzungen für die Erlassung weggefallen sind oder die Staatsanwaltschaft erklärt, dass die Voraussetzungen für eine Beschlagnahme gemäß § 109 Z 2 und § 115 Abs. 1 Z 3 StPO nicht bestehen. Die Anordnung tritt im Übrigen außer Kraft,
 - 1. wenn seit ihrer Erlassung sechs Monate vergangen sind oder
 - 2. sobald das Gericht über einen Antrag auf Beschlagnahme gemäß § 109 Z 2 und § 115 Abs. 1 Z 3 StPO rechtskräftig entschieden hat.
-(14) Zur Verhinderung oder zur Verfolgung von Geldwäscherei oder von Terrorismusfinanzierung ist die Geldwäschemeldestelle ermächtigt, die erforderlichen Daten von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit zu ermitteln und gemeinsam mit Daten, die sie in Vollziehung von Bundes- oder Landesgesetzen verarbeitet hat oder verarbeiten darf, in einer Datenanwendung zu verarbeiten, soweit diese den Betroffenenkreisen und Datenarten der Anlage 1, SA037 der Standard- und Muster-Verordnung 2004 – StMV, BGBl. II Nr. 312/2004, entsprechen. Die Daten sind zu löschen, sobald sie für die Erfüllung der Aufgaben nicht mehr benötigt werden, längstens jedoch nach fünf Jahren. Übermittlungen sind nach Maßgabe des § 4 Abs. 2 Z 1 und 2 BKA-G zulässig.
+(Anm.: Abs. 14 aufgehoben durch Art. 66 Z 1, BGBl. I Nr. 32/2018)
 
 ## § 52b
 <!-- {"label":"§ 52b","id":"NOR40194381","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
@@ -717,7 +717,7 @@ language_status: "official"
 (4) Nähere Details zu den oben angeführten Pflichten kann die Behörde durch Verordnung festlegen.
 
 ## § 52e
-<!-- {"label":"§ 52e","id":"NOR40194384","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
+<!-- {"label":"§ 52e","id":"NOR40202730","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Hinweisgebersystem**
 § 52e. (1) Bei der Behörde hat ein internetbasiertes Hinweisgebersystem zu bestehen, über welches Hinweise auf Verstöße gegen die in §§ 44 bis 52d genannten Pflichten auch anonym gemeldet werden können.
@@ -729,7 +729,7 @@ language_status: "official"
 - 5. wie den notwendigen Erfordernissen des Datenschutzes in Bezug auf Hinweisgeber und Beschuldigte Rechnung zu tragen ist und
 - 6. in welchem Ausmaß aus verfahrensrechtlichen Gründen Ausnahmen von der Hinweisgebern ansonsten soweit wie möglich zu gewährenden Vertraulichkeit gegenüber ihren Arbeitgebern bestehen.
 (3) Die Behörde hat durch Verordnung festzulegen, in welchem Ausmaß Berufsberechtigte unternehmensinterne Hinweisgebersysteme einzurichten haben, über die ihre Angestellten oder Personen in einer vergleichbaren Position Verstöße gegen die in §§ 44 bis 52a genannten Pflichten anonym melden können.
-(4) Datenanwendungen gemäß Abs. 1 sind entsprechend Art. 18 Abs. 2 erster Teilstrich der Richtlinie 95/46/EG zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr, ABl. Nr. L 281 vom 23.11.1995 S. 31, von der Meldepflicht gemäß § 17 Abs. 1 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, ausgenommen. Datenanwendungen gemäß Abs. 1 erfüllen die Voraussetzungen des Art. 35 Abs. 10 für den Entfall der Datenschutz-Folgeabschätzung nach der Verordnung (EU) Nr. 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1.
+(Anm.: Abs. 4 aufgehoben durch Art. 66 Z 2, BGBl. I Nr. 32/2018)
 
 ## § 52f
 <!-- {"label":"§ 52f","id":"NOR40194385","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
