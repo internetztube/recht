@@ -336,14 +336,15 @@ konstituiert. Beide Beiräte sind bei ihrer Tätigkeit unabhängig und weisungsf
 (2) Sämtliche Arbeitsstätten der Bundesanstalt bilden einen einheitlichen Betrieb im Sinne des § 34 Arbeitsverfassungsgesetz – ArbVG, BGBl. Nr. 22/1974.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40185612","since":"2017-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40202654","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **7. Abschnitt**
 **Sonstige Regelungen**
 **Datenschutzrechtliche Bestimmungen**
-§ 29. (1) Die Bundesanstalt übernimmt im Rahmen der Gesamtrechtsnachfolge (§ 21 Abs. 1) die Funktion als Auftraggeberin gemäß § 4 Z 4 des Datenschutzgesetzes 2000 – DSG 2000, BGBl. I Nr. 165/1999, für die im Bereich der KZ-Gedenkstätte Mauthausen am Tage vor der Gesamtrechtsnachfolge verwendeten Daten.
-(2) Die Bundesanstalt ist ermächtigt, personenbezogene Daten zu verarbeiten soweit dies zur Erfüllung der ihr übertragenen Aufgaben erforderlich ist. Davon erfasst ist insbesondere auch das Recht, geeignete Personen und Einrichtungen zur Bearbeitung personenbezogener Daten aus historischen Quellen zu beauftragen.
-(3) Die Bundesanstalt ist zur Auskunftserteilung an Betroffene und zur Übermittlung oder Weitergabe personenbezogener Daten von Überlebenden (wie insbesondere Namen und Identitäten von ehemaligen Gefangenen des KZ Mauthausen und seiner Außenlager) oder anderer Personen mit Bezug zum KZ Mauthausen oder seiner Außenlager an Verwandte von Betroffenen, oder an Dritte für Zwecke wissenschaftlicher Untersuchungen befugt. In allen genannten Fällen ist die Identität in geeigneter Form nachzuweisen.
+§ 29. (1) Die Bundesanstalt übernimmt im Rahmen der Gesamtrechtsnachfolge (§ 21 Abs. 1) die Funktion als Verantwortliche gemäß Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, (im Folgenden: DSGVO) für die im Bereich der KZ-Gedenkstätte Mauthausen am Tage vor der Gesamtrechtsnachfolge verarbeiteten Daten.
+(2) Die Bundesanstalt ist ermächtigt, personenbezogene Daten zu verarbeiten soweit dies zur Erfüllung der ihr übertragenen Aufgaben (§ 3) erforderlich ist. Davon erfasst ist insbesondere auch das Recht, geeignete Personen und Einrichtungen zur Verarbeitung personenbezogener Daten aus historischen Quellen zu beauftragen.
+(3) Die Bundesanstalt ist zur Auskunftserteilung an Betroffene und zur Übermittlung personenbezogener Daten von Überlebenden (wie insbesondere Namen und Identitäten von ehemaligen Gefangenen des KZ Mauthausen und seiner Außenlager) oder anderer Personen mit Bezug zum KZ Mauthausen oder seiner Außenlager an Verwandte von Betroffenen, oder an Dritte für Zwecke wissenschaftlicher Untersuchungen befugt. In allen genannten Fällen ist die Identität in geeigneter Form nachzuweisen.
+(4) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40185613","since":"2017-01-01"} -->
