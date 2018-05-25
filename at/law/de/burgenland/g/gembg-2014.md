@@ -650,7 +650,7 @@ Die Gemeindebediensteten bedürfen für die außergerichtliche Abgabe eines Sach
 (5) Ehrengeschenke von geringfügigem oder lediglich symbolischem Wert können den Gemeindebediensteten zur persönlichen Nutzung überlassen werden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"LBG40016413","since":"2015-01-01"} -->
+<!-- {"label":"§ 54","id":"LBG40020491","since":"2018-05-25","amended_by":"LGBl. Nr. 74/2018"} -->
 
 **§ 54**
 **Dienstkleidung, Dienstabzeichen, Dienstausweise und sonstige Sachleistungen**
@@ -658,12 +658,12 @@ Die Gemeindebediensteten bedürfen für die außergerichtliche Abgabe eines Sach
 (2) Wenn es dienstliche Gründe erfordern, sind die Gemeindebediensteten im Dienst verpflichtet,
 - 1. eine Dienstkleidung zu tragen oder
 - 2. sich mit einem Dienstabzeichen oder einem Dienstausweis auszuweisen.
-(3) Dienstausweise können folgende Daten der Gemeindebediensteten enthalten, soweit diese zur Ausweisleistung dienstlich erforderlich sind oder die Gemeindebediensteten diese wünschen:
+(3) Dienstausweise können folgende personenbezogene Daten der Gemeindebediensteten enthalten, soweit diese zur Ausweisleistung dienstlich erforderlich sind oder die Gemeindebediensteten diese wünschen:
 - 1. ein fälschungssicheres Lichtbild,
 - 2. die Bezeichnung der Dienststelle,
 - 3. die Personalnummer,
 - 4. die Kurzbezeichnung für die ausgeübte Verwendung (Funktion),
-- 5. den Vor- und den Familien- oder Nachnamen,
+- 5. den Vor- und Familiennamen,
 - 6. einen allfälligen akademischen Grad,
 - 7. das Geburtsdatum,
 - 8. die Unterschrift.
