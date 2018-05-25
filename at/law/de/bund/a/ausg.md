@@ -305,7 +305,7 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 (2) Macht der Inhaber der Funktion im Fall des § 17 Abs. 1 von seinem Antragsrecht innerhalb der Frist von zwei Wochen keinen Gebrauch, lehnt er eine neuerliche Betrauung mit der Funktion schriftlich ab oder entscheidet der Leiter der zuständigen Zentralstelle nach Abgabe des Gutachtens der Weiterbestellungskommission neuerdings auf Nichtweiterbestellung, so ist ein Ausschreibungsverfahren nach Abschnitt III durchzuführen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40205777","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40205786","since":"2018-05-25","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Abschnitt VII**
 **Aufnahme in den Bundesdienst**
@@ -549,7 +549,7 @@ keine Parteistellung.
 (3) Die Bewerber und Bewerberinnen haben für die Teilnahme an der Eignungsprüfung keinen Kostenersatz zu leisten.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40205857","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 41","id":"NOR40205779","since":"2018-05-25","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Erstellung der Tests**
 § 41. (1) Die Tests sind vom Bundesministerium für öffentlichen Dienst und Sport auszuarbeiten. Das Bundeskanzleramt hat die speziellen Anforderungen für einzelne Verwendungen im Einvernehmen mit den zuständigen Zentralstellen festzulegen.
@@ -807,13 +807,13 @@ ab dem Tag der Befassung zu übermitteln.
 (3) Eine Ausschreibung kann entfallen, wenn auf der Bewerbungsliste noch genügend Bewerber oder Bewerberinnen aufscheinen und die letzte Ausschreibung für eine solche Planstelle nicht mehr als ein Jahr zurückliegt.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12105088","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 66","id":"NOR40205783","since":"2018-05-25","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Bewerbungsliste**
 § 66. (1) Bewerber und Bewerberinnen sind chronologisch nach dem Tag des Einlangens der Bewerbung bei der das Aufnahmeverfahren durchführenden Dienststelle in die von ihr zu führende Bewerbungsliste aufzunehmen. Wird das Bewerbungsgesuch im Postwege im Inland eingebracht, so gilt jedoch als Tag der Bewerbung das Datum des Poststempels.
 (2) Die Bewerbungsliste ist zur öffentlichen Einsicht aufzulegen. Sie hat den Namen und das Geburtsdatum des Bewerbers oder der Bewerberin sowie den Tag des Einlangens der Bewerbung zu enthalten.
 (3) Bewerber und Bewerberinnen sind nur dann einer praktischen Erprobung am Arbeitsplatz zu unterziehen, wenn sie schriftlich ihr Einverständnis zur Aufnahme in die Bewerbungsliste erklären.
-(4) Die im Abs. 2 angeführten Daten dürfen automationsunterstützt verarbeitet werden.
+(4) Die im Abs. 2 angeführten personenbezogenen Daten dürfen automationsunterstützt verarbeitet werden.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12105089","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
@@ -1035,6 +1035,14 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 88. (1) Dienststellen im Sinne dieses Bundesgesetzes sind die Behörden, Ämter und anderen Verwaltungsstellen sowie die Anstalten und Betriebe des Bundes, die nach ihrem organisatorischen Aufbau eine verwaltungs- oder betriebstechnische Einheit darstellen.
 (2) Zentralstellen im Sinne dieses Bundesgesetzes sind das Bundeskanzleramt, die übrigen Bundesministerien und jene Dienststellen, die keinem Bundesministerium nachgeordnet sind.
 (3) Ressorts im Sinne dieses Bundesgesetzes sind die Zentralstellen mit den ihnen nachgeordneten Dienststellen.
+
+## § 88a
+<!-- {"label":"§ 88a","id":"NOR40205790","since":"2018-05-25","amended_by":"BGBl. I Nr. 60/2018"} -->
+
+**Datenverarbeitung und Datenaufbewahrung**
+§ 88a. (1) Hinsichtlich des Bewerbungsmanagements und der Jobbörse (standardisierten IKT-Lösungen und IT-Verfahren im Sinne von § 280b Abs. 2 BDG 1979) sind die Leiterinnen und Leiter der Zentralstellen jeweils für den Wirkungsbereich ihres Ressorts zusammen mit der Bundeskanzlerin oder dem Bundeskanzler und der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport gemeinsam Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (im Folgenden: DSGVO), ABl. Nr. L 119 vom 04.05.2016, S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016, S. 72. Die Verantwortlichkeit der Bundesministerin oder des Bundesministers für öffentlichen Dienst und Sport besteht für das Bewerbungsmanagement und die Jobbörse im Zusammenhang mit der Rollenverwaltung, Bezug habenden Mitwirkungsbefugnissen gemäß § 280 Abs. 5 BDG 1979, der Unterstützung bei der Erfüllung der Informations- und Auskunftspflicht und der fachlich-inhaltlichen Neu- und Weiterentwicklung.
+(2) Im Sinne von § 280a Abs. 7 4. und 5. Satz BDG 1979 gilt unmittelbar kraft Gesetzes die Frist von drei Jahren und drei Monaten als Aufbewahrungspflicht für die im Bewerbungsmanagement und der Jobbörse verarbeiteten Daten. § 280a Abs. 6 1. Satz BDG 1979 findet in diesem Fall keine Anwendung.
+(3) Abweichend von § 280a BDG 1979 sind Testdaten von Bewerberinnen und Bewerbern, die von einem Testanbieter (Auftragsverarbeiter) gemäß einer im Hinblick auf § 41 mit dem Bundesministerium für öffentlichen Dienst und Sport geschlossenen Rahmenvereinbarung verarbeitet werden, 92 Tage sowie damit zusammenhängende Protokolldaten ein Jahr aufzubewahren. Die gemäß § 44 Abs. 4 festgestellte Punktezahl ist gemäß der in Abs. 2 genannten Frist vom Verantwortlichen zu dokumentieren. Eine darüber hinaus gehende Pflicht zur Datenaufbewahrung der Verantwortlichen besteht nicht.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12105111","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
