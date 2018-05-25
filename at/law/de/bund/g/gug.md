@@ -102,6 +102,12 @@ language_status: "official"
 (__________________
 Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40202966","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**Auskunftsrecht über Abfragen des Personenverzeichnisses**
+§ 6a. Das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz hat über Abfragen des Personenverzeichnisses aus der Grundstücksdatenbank durch Notare und Rechtsanwälte auf Antrag der von der Abfrage betroffenen Person Auskunft darüber zu erteilen, von wem und zu welchem Zeitpunkt die Abfrage durchgeführt wurde.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12039924","since":"1997-04-01","amended_by":"BGBl. I Nr. 30/1997"} -->
 
