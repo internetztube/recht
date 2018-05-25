@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Mit dieser Verordnung werden die im Sinne des § 12 Weltraumgesetzes notwendigen Ausführungen getroffen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40169384","since":"2015-02-27"} -->
+<!-- {"label":"§ 2","id":"NOR40201580","since":"2018-05-25","amended_by":"BGBl. II Nr. 90/2018"} -->
 
 **Genehmigungsantrag**
 § 2. (1) Zum Nachweis der nötigen Zuverlässigkeit, Leistungsfähigkeit und Fachkenntnis zur Durchführung der Weltraumaktivität (§ 4 Abs. 1 Z 1 des Weltraumgesetzes) sind vom Betreiber beizulegen:
@@ -35,7 +35,7 @@ language_status: "official"
 - 1. ein Nachweis zur Einhaltung eines auf den einschlägigen wissenschaftlichen Erkenntnissen beruhenden Erkenntnisstandes fortschrittlicher Verfahren, Einrichtungen, Bau- oder Betriebsweisen, deren Funktionstüchtigkeit erprobt und erwiesen ist. Kommt die Einhaltung im konkreten Fall nicht in Betracht oder ist der Nachweis nicht möglich, so ist glaubhaft zu machen, dass die Weltraumaktivität dennoch keine unmittelbare Gefahr für die öffentliche Ordnung, die Sicherheit von Personen und Sachen und für die Gesundheit darstellt,
 - 2. die Ergebnisse der Tests, mit denen nach dem Stand der Technik die Sicherheit und die Solidität des Weltraumobjekts geprüft wurde,
 - 3. die, für den Fall des Ausfalls der Kommunikations- oder Datenverbindungen, den Verlust der Kontrolle über den Weltraumgegenstand, den Ausfall wesentlicher Systeme zur Stromversorgung, zur Lageregelung oder zur Flugbahnkontrolle und ähnlicher außergewöhnlicher Betriebsereignisse erarbeiteten Notfallpläne und
-- 4. Angaben, inwiefern die Weltraumaktivität die Beobachtung der Erde miteinschließt und welche Daten dabei gewonnen werden. Insbesondere ist auf den Grad der Auflösung etwaiger Aufnahmen der Erdoberfläche wie auf die geplante Weitergabe von Daten, in rohem oder in verarbeitetem Zustand, hinzuweisen. Sollen im Zuge der Weltraumaktivität Daten im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, in der jeweils geltenden Fassung, verarbeitet werden, sind die für die Verarbeitung und Übermittlung dieser Daten erforderlichen Genehmigungen vorzulegen.
+- 4. Angaben, inwiefern die Weltraumaktivität die Beobachtung der Erde miteinschließt und welche Daten dabei gewonnen werden. Insbesondere ist auf den Grad der Auflösung etwaiger Aufnahmen der Erdoberfläche wie auf die geplante Weitergabe von Daten, in rohem oder in verarbeitetem Zustand, hinzuweisen. Sollen im Zuge der Weltraumaktivität Daten im Sinne der der Verordnung (EU) Nr. 2016/679 (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S.1. und des Bundesgesetzes zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten (Datenschutzgesetz – DSG, BGBl. I Nr. 165/1999, verarbeitet werden, sind die für die Verarbeitung und Übermittlung dieser Daten erforderlichen Einwilligungen vorzulegen.
 (3) Zum Nachweis, dass die Weltraumaktivität der nationalen Sicherheit, völkerrechtlichen Verpflichtungen oder außenpolitischen Interessen Österreichs nicht zuwiderläuft (§ 4 Abs. 1 Z 3 des Weltraumgesetzes), werden die unter Abs. 1 beigelegten Unterlagen der Beurteilung herangezogen sowie sind vom Betreiber insbesondere beizulegen:
 - 1. Unterlagen, welche über die geplante Nutzung und den Empfängerkreis der gewonnenen Daten im Sinne des Abs. 2 Z 4 Auskunft geben,
 - 2. Angaben zur Fracht des Weltraumgegenstandes.
@@ -123,3 +123,9 @@ language_status: "official"
 
 **Personenbezogene Bezeichnungen**
 § 10. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40201581","since":"2018-05-25","amended_by":"BGBl. II Nr. 90/2018"} -->
+
+**Inkrafttreten**
+§ 11. § 2 Abs. 2 Z 4 in der Fassung der Verordnung BGBl. II Nr. 90/2018 tritt mit 25. Mai 2018 in Kraft.
