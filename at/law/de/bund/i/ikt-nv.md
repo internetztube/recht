@@ -65,16 +65,30 @@ ausgeschlossen sind.
 (2) Bedienstete dürfen in privaten E-Mails, die sie unter Verwendung ihrer dienstlichen E-Mail-Adresse versenden, keinen Hinweis auf ihre dienstliche Stellung oder ihre dienstliche Postadresse aufnehmen. Insbesondere das Hinzufügen der dienstlichen E-Mail-Signatur ist unzulässig.
 (3) Der Dienstgeber darf private E-Mails in einem für die Abwehr von Schäden an der IKT-Infrastruktur oder zur Gewährleistung ihrer korrekten Funktionsfähigkeit notwendigen Ausmaß auf Schadsoftware und Spam scannen. Als Schadsoftware oder Spam identifizierte E-Mails werden je nach ressortspezifischer Strategie behandelt (Quarantäne, Löschung, etc.), wobei der oder die Bedienstete von mit Schadsoftware identifizierten E-Mails, soweit technisch möglich, unverzüglich in geeigneter Weise in Kenntnis zu setzen ist. Dies gilt in gleichem Maß für ein- und ausgehende E-Mails.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40202450","since":"2018-05-25","amended_by":"BGBl. II Nr. 107/2018"} -->
+
+**Soziale Medien**
+§ 5a. (1) Die Bediensteten dürfen die Registrierungen und Profile des Dienstgebers in sozialen Medien nicht für private Zwecke verwenden, soweit nicht durch ressort- oder arbeitsplatzspezifische Nutzungsregelungen Abweichendes festgelegt ist.
+(2) Bedienstete dürfen im Rahmen der Verwendung privater Registrierungen und Profile in sozialen Medien nicht den Anschein erwecken, dass die Nutzung im Namen, Interesse oder mit Wissen des Dienstgebers vorgenommen wird.
+(3) Darüber hinaus gelten die §§ 3 bis 5 sinngemäß für die Verwendung von Registrierungen und Profilen in sozialen Medien.
+
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40109760","since":"2009-09-02"} -->
+<!-- {"label":"§ 6","id":"NOR40202448","since":"2018-05-25","amended_by":"BGBl. II Nr. 107/2018"} -->
 
 **Weitere Dienste**
-§ 6. Beim Einsatz weiterer IKT-Infrastruktur-Dienste sind die §§ 4 und 5 sinngemäß anzuwenden.
+§ 6. Beim Einsatz weiterer IKT-Infrastruktur-Dienste sind die §§ 3 bis 5a sinngemäß anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40109761","since":"2009-09-02"} -->
+<!-- {"label":"§ 7","id":"NOR40202449","since":"2018-05-25","amended_by":"BGBl. II Nr. 107/2018"} -->
 
 **Datenspeicherung und Datensicherung**
-§ 7. (1) Die Bediensteten haben die Bestimmungen des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, in der jeweils geltenden Fassung einzuhalten.
+§ 7. (1) Die Bediensteten haben die Bestimmungen der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, des Datenschutzgesetzes, BGBl. I Nr. 165/1999, und der weiteren datenschutzrechtlichen Vorgaben in der jeweils geltenden Fassung einzuhalten.
 (2) Ein Recht auf Zurückführung von Daten bei Datenverlust sowie auf ausreichenden Speicherplatz zur Ablage privater Daten oder zur Sicherung dieser Daten besteht nicht. Der Dienstgeber haftet in keinem Fall für den Verlust von privaten Daten.
 (3) Der Speicherplatz für private Daten ist von den dienstlichen Bereichen bestmöglich zu trennen und zu kennzeichnen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40202451","since":"2018-05-25","amended_by":"BGBl. II Nr. 107/2018"} -->
+
+**Schlussbestimmungen**
+§ 8. (1) § 5a samt Überschrift, § 6, § 7 Abs. 1 und § 8 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 107/2018 treten mit 25. Mai 2018 in Kraft.
