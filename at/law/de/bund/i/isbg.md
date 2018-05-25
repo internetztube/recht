@@ -32,6 +32,7 @@ language_status: "official"
   - d) bei natürlichen Personen den Geburtsort, bei juristischen Personen, wenn vorhanden, den Sitz sowie
   - e) die für Zustellungen maßgebliche Anschrift
 für jedes Mitglied eines Organs der Stiftung dem Stiftungs- und Fondsregister zur Eintragung in das Stiftungs- und Fondsregister mitzuteilen und diese Mitteilungen im Falle von Änderungen zu aktualisieren.
+(4) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40190536","since":"2017-01-01"} -->
@@ -191,7 +192,7 @@ besonderer Wert zu legen ist.
   - c) der Landkarte der Bildungsinnovationen gemäß § 15,
   - d) der Liste von Einrichtungen und Unternehmen, die mit Gütesiegeln für Bildungsinnovationen gemäß § 16 ausgezeichnet wurden und der Veröffentlichung nicht widersprochen haben,
   - e) des Berichtes gemäß Z 8,
-  - f) des Corporate-Governance-Berichtes gemäß Z 9, wobei im Rahmen des Corporate-Governance-Berichtes Daten betreffend die Aufwandsentschädigung des Stiftungsvorstandes nur nach dessen Zustimmung (§ 4 Z 14 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999) veröffentlicht werden dürfen, die folgenden Daten hingegen jedenfalls zu veröffentlichen sind:
+  - f) des Corporate-Governance-Berichtes gemäß Z 9, wobei im Rahmen des Corporate-Governance-Berichtes Daten betreffend die Aufwandsentschädigung des Stiftungsvorstandes nur nach dessen Einwilligung (Art. 4 Nr. 11 der Verordnung [EU] 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG [Datenschutz-Grundverordnung], ABl. Nr. L 119 vom 04.05.2016 S. 1, [im Folgenden: DSGVO]) veröffentlicht werden dürfen, die folgenden Daten hingegen jedenfalls zu veröffentlichen sind:
     - aa) Name und Geburtsjahr des Stiftungsvorstandes,
     - bb) Beginn der ersten und Ende der laufenden Funktionsperiode des Stiftungsvorstandes sowie
     - cc) Mitgliedschaft des Stiftungsvorstandes in Aufsichtsorganen anderer Unternehmen,
