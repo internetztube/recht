@@ -124,9 +124,9 @@ soweit es sich um Fälle gemäß § 1 Abs. 2 handelt
 - 5. personenbezogene Daten über Geldleistungen und festgestellte Arbeitsunfähigkeit nach den Mindestsicherungsgesetzen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40193701","since":"2017-07-01"} -->
+<!-- {"label":"§ 12","id":"NOR40202399","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-§ 12. Die Entscheidungsträger sind ermächtigt, die Daten gemäß § 11 Abs. 4 insoweit zu verwenden, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Die Auftraggeber der Datenanwendungen haben für die Besorgung dieser Aufgaben Datenschutz und Datensicherheit zu gewährleisten. Beim Verwenden sensibler Daten haben sie angemessene Vorkehrungen zur Wahrung der Geheimhaltungsinteressen der Betroffenen zu treffen. Die Datenübermittlung erfolgt unter Einhaltung der Pflicht zur Verschlüsselung auf elektronischem Weg. Bei der Verwendung der Daten sind dem Stand der Technik entsprechende Datensicherungsmaßnahmen gemäß § 14 des Datenschutzgesetzes 2000 zu treffen und Zugriffs- bzw. Zutrittsbeschränkungen festzulegen. Die getroffenen Datensicherheitsmaßnahmen sind zu dokumentieren und zu protokollieren. Die Löschung der Daten erfolgt nach Maßgabe der gesetzlichen Aufbewahrungs- oder sonstigen Skartierungspflichten. Die in § 11 angeführten näheren Kriterien für die Datenübermittlung und Datenarten gelten auch für die Datenverwendung.
+§ 12. Die Entscheidungsträger sind ermächtigt, die personenbezogenen Daten gemäß § 11 Abs. 4 insoweit zu verarbeiten, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40193702","since":"2017-07-01"} -->
