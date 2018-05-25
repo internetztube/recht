@@ -13,12 +13,13 @@ language_status: "official"
 # Forschungs- und Technologieförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40173528","since":"2015-10-01","amended_by":"BGBl. I Nr. 110/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40201694","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **ABSCHNITT I**
 **Allgemeines**
 **Zielsetzungen**
-§ 1. Gegenstand dieses Bundesgesetzes ist die Förderung der wissenschaftlichen Forschung und die Entwicklung und Erschließung der Künste durch den Fonds zur Förderung der wissenschaftlichen Forschung sowie die Förderung von angewandter Forschung, technologischer Entwicklung und Innovation gemäß Abschnitt II.
+§ 1. (1) Gegenstand dieses Bundesgesetzes ist die Förderung der wissenschaftlichen Forschung und die Entwicklung und Erschließung der Künste durch den Fonds zur Förderung der wissenschaftlichen Forschung sowie die Förderung von angewandter Forschung, technologischer Entwicklung und Innovation gemäß Abschnitt II.
+(2) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40173529","since":"2015-10-01","amended_by":"BGBl. I Nr. 110/2015"} -->
@@ -62,7 +63,7 @@ wird ein „Fonds zur Förderung der wissenschaftlichen Forschung“ (in weitere
 § 2c. Die Organe sowie die Dienststellen des Bundes und der Länder, die gesetzlichen Interessenvertretungen und die Universitäten sind verpflichtet, dem Wissenschaftsfonds auf Verlangen die zur Erfüllung seiner Obliegenheiten erforderlichen Auskünfte zu erteilen und ihn in seiner Wirksamkeit zu unterstützen.
 
 ## § 2d
-<!-- {"label":"§ 2d","id":"NOR40202200","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 2d","id":"NOR40202202","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Aufsicht über den Wissenschaftsfonds**
 § 2d. (1) Der Wissenschaftsfonds wird bei seiner Geschäftsführung und Gebarung von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung beaufsichtigt. Die Aufsicht umfasst die Sorge für die Gesetzmäßigkeit der Führung der Geschäfte und die Aufrechterhaltung des ordnungsgemäßen Ganges der Verwaltung sowie die Kontrolle der Gebarung. Die Aufsichtsbehörde hat Beschlüsse der Organe des Wissenschaftsfonds, die nicht ihrer Genehmigung bedürfen, mit Bescheid aufzuheben, wenn sie bestehenden Vorschriften widersprechen. Die Organe des Wissenschaftsfonds sind in einem solchen Falle verhalten, den der Rechtsanschauung der Aufsichtsbehörde entsprechenden Rechtszustand mit den ihnen rechtlich zu Gebote stehenden Mitteln unverzüglich herzustellen.
@@ -107,11 +108,11 @@ anzustreben.
 (2) Darüber hinaus dürfen in allen anderen Belangen, wie etwa zur strategischen Beratung, Sachverständige herangezogen werden, wenn dies zur Erreichung der in den §§ 1 und 2 Abs. 1 angeführten Ziele zweckdienlich erscheint.
 
 ## § 3d
-<!-- {"label":"§ 3d","id":"NOR40173550","since":"2015-10-01","amended_by":"BGBl. I Nr. 110/2015"} -->
+<!-- {"label":"§ 3d","id":"NOR40201698","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Vertraulichkeit**
 § 3d. (1) Die Mitarbeiterinnen und Mitarbeiter des Wissenschaftsfonds, die Mitglieder der Organe sowie die Sachverständigen sind über Tatsachen, die ihnen in Wahrnehmung ihrer Tätigkeit für den Wissenschaftsfonds zur Kenntnis gelangen und deren Geheimhaltung im berechtigten Interesse einer Förderwerberin oder eines Förderwerbers oder des Wissenschaftsfonds gelegen ist, zu Verschwiegenheit verpflichtet.
-(2) Die in Abs. 1 genannten Personen haben die ihnen bei Ausübung ihrer Tätigkeit bekanntgewordenen Tatsachen, außer in den Fällen dienstlicher Berichterstattung oder der Anzeige strafbarer Handlungen, geheim zu halten. Daten dürfen an Dritte nur übermittelt werden, wenn bundesgesetzliche Vorschriften dies vorsehen oder die oder der Betroffene ausdrücklich und unmissverständlich der Übermittlung zugestimmt hat.
+(2) Die in Abs. 1 genannten Personen haben die ihnen bei Ausübung ihrer Tätigkeit bekanntgewordenen Tatsachen, außer in den Fällen dienstlicher Berichterstattung oder der Anzeige strafbarer Handlungen, geheim zu halten. Personenbezogene Daten dürfen an Dritte (Art. 4 Nr. 10 der Verordnung [EU] 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG [Datenschutz-Grundverordnung], ABl. Nr. L 119 vom 04.05.2016 S. 1, [im Folgenden: DSGVO]) nur übermittelt werden, wenn bundesgesetzliche Vorschriften dies vorsehen oder die betroffene Person in die Übermittlung eingewilligt hat.
 (3) Die Pflichten gemäß Abs. 1 und 2 gelten auch nach Beendigung der Tätigkeit oder des Dienstverhältnisses.
 
 ## § 3e
@@ -249,7 +250,7 @@ Im Falle ihrer oder seiner Verhinderung wird sie oder er von einer wissenschaftl
 (2) Die Präsidentin oder der Präsident darf sich in einzelnen oder allen Angelegenheiten von einem Mitglied des Präsidiums vertreten lassen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40202201","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40202203","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Aufgaben des Präsidiums**
 § 8. (1) Die Aufgaben des Präsidiums sind
