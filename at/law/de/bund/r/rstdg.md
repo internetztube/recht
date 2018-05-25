@@ -61,7 +61,7 @@ Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des
 (4) Ein von einem österreichischen Staatsangehörigen an einer Universität zurückgelegtes und mit einem rechtswissenschaftlichen akademischen Grad abgeschlossenes anderes rechtswissenschaftliches Studium entspricht nur bei Gleichwertigkeit den Erfordernissen nach Abs. 1. Die Gleichwertigkeit der Ausbildung und ihrer Inhalte ist dann gegeben, wenn die Kenntnisse und Fähigkeiten des Studienabsolventen den durch Absolvierung eines Studiums des österreichischen Rechts nach den Abs. 2 und 3 bescheinigten Kenntnissen und Fähigkeiten entsprechen. Die Prüfung der Gleichwertigkeit, gegebenenfalls auch deren Herstellung bei nur teilweiser Entsprechung hat nach den Vorschriften des ersten Abschnittes des Ausbildungs- und Berufsprüfungsanrechnungsgesetzes (ABAG), BGBl. Nr. 523/1987, zu erfolgen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40206035","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40206036","since":"2018-05-25","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Aufnahmeverfahren**
 § 3. (1) Die Präsidentin oder der Präsident des Oberlandesgerichtes hat das Vorliegen der Aufnahmeerfordernisse zu prüfen und dabei durch die dafür erforderliche Einsichtnahme in die Verfahrensautomation Justiz zu erheben, ob der Ausschlussgrund nach § 2 Abs. 1a Z 2 vorliegt. Die abgefragten Daten dürfen nur solange verarbeitet werden, als dies zur Zweckerreichung unbedingt erforderlich ist. Die Präsidentin oder der Präsident des Oberlandesgerichtes hat überdies eine Strafregisterauskunft gemäß § 9 des Strafregistergesetzes 1968, BGBl. Nr. 277/1968, einzuholen und diese nach ihrer Überprüfung unverzüglich zu löschen. Der weiteren Prüfung sind die Äußerungen der während der Gerichtspraxis mit der Ausbildung der Aufnahmewerberin oder des Aufnahmewerbers beauftragt gewesenen Richterinnen und Richter sowie der Leiterinnen und Leiter der Übungskurse zugrunde zu legen. Hat die Aufnahmewerberin oder der Aufnahmewerber weitere gemäß § 15 einrechenbare Praxiszeiten zurückgelegt, ist auch auf die darüber ausgestellten Zeugnisse oder Verwendungsbestätigungen Bedacht zu nehmen. In jedem Fall hat sich die Präsidentin oder der Präsident des Oberlandesgerichtes persönlich oder durch beauftragte Richterinnen und Richter in einem Gespräch mit der Aufnahmewerberin oder dem Aufnahmewerber von deren oder dessen Eignung zu vergewissern und einen Eindruck über die Gesamtpersönlichkeit zu verschaffen.
@@ -2861,17 +2861,6 @@ Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 des Bu
 **Artikel V**
 **Verweisungen auf andere Bundesgesetze**
 Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
-
-## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40048342","since":"2003-05-01"} -->
-
-**Artikel VI**
-**Automationsunterstützte Datenverarbeitung**
-(1) Der Bundesminister für Justiz ist ermächtigt, die dienstrechtlichen, besoldungsrechtlichen, ausbildungsbezogenen und sonstigen mit dem Dienstverhältnis in unmittelbarem Zusammenhang stehenden personenbezogenen Daten der Richter und Richteramtsanwärter automationsunterstützt zu verarbeiten.
-Soweit eine derartige Verarbeitung nicht als Standardanwendung im Sinne des § 17 Abs. 2 Z 6 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, zu melden ist, darf sie erst nach ihrer Registrierung im Datenverarbeitungsregister aufgenommen werden.
-(2) Der Bundeskanzler ist ermächtigt, soweit dies zur Wahrnehmung der ihm in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von Abs. 1 erfaßten Personaldatensysteme direkt Einsicht zu nehmen.
-(3) Der Bundeskanzler und der Bundesminister für Finanzen sind ermächtigt, Daten aus den von Abs. 1 erfassten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
-(4) Der Bundeskanzler ist weiters ermächtigt, nach Vorabinformation des Bundesministers für Justiz aus den von Abs. 1 erfassten Personaldatensystemen Adressdaten für Benachrichtigungen oder Befragungen zu verwenden, wenn angesichts der Auswahlkriterien für den Kreis der Betroffenen und des Gegenstandes der Benachrichtigung oder Befragung eine Beeinträchtigung der Geheimhaltungsinteressen der Betroffenen nicht zu erwarten ist.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40103819","since":"2008-12-30","amended_by":"BGBl. I Nr. 147/2008"} -->
