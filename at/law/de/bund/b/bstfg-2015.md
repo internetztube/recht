@@ -316,7 +316,7 @@ bestellt werden, bei denen keine Befangenheit oder Ausgeschlossenheit im Sinne d
 (12) § 110 des Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974, sowie § 25 Abs. 2 des Privatstiftungsgesetzes, wenn ein Aufsichtsorgan ausschließlich gemäß Abs. 2 Z 3 einzurichten ist, gelten für Stiftungen und Fonds sinngemäß, wobei die Arbeitnehmervertreter bei Beschlüssen, die die besondere Zweckbestimmung im Sinne des § 132 Abs. 1 ArbVG betreffen, nicht stimmberechtigt sind.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40189397","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 22","id":"NOR40202651","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **4. Abschnitt**
 **Stiftungs- und Fondsregister**
@@ -330,8 +330,8 @@ bestellt werden, bei denen keine Befangenheit oder Ausgeschlossenheit im Sinne d
 - 5. die Gründungserklärung sowie allfällige Änderungen der Gründungserklärung,
 - 6. Angaben zur Umwandlung oder Auflösung der Stiftung oder des Fonds sowie
 - 7. die Einnahmen- und Ausgabenrechnung oder den Jahresabschluss.
-(2a) Von einer Auskunft gemäß Abs. 1 sind personenbezogene Daten Dritter, die nach Abs. 2 Z 7 verarbeitet werden, auszunehmen.
-(3) Der Bundesminister für Inneres ist ermächtigt, zur Erfüllung seiner Aufgaben nach diesem Bundesgesetz die von ihm im Register gespeicherten Daten zu verwenden.
+(2a) Von einer Auskunft gemäß Abs. 1 sind personenbezogene Daten dritter Personen, die nach Abs. 2 Z 7 verarbeitet werden, auszunehmen.
+(3) Der Bundesminister für Inneres ist ermächtigt, zur Erfüllung seiner Aufgaben nach diesem Bundesgesetz die von ihm im Register gespeicherten Daten zu verarbeiten.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40189398","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
@@ -389,7 +389,7 @@ bestellt werden, bei denen keine Befangenheit oder Ausgeschlossenheit im Sinne d
 (7) Der Stiftungs- oder Fondsvorstand hat die Gläubiger der Stiftung oder des Fonds unter Hinweis auf die Auflösung aufzufordern, ihre Ansprüche spätestens innerhalb eines Monats nach Veröffentlichung der Aufforderung anzumelden. Diese Aufforderung an die Gläubiger ist ohne Verzug im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen. § 213 des Aktiengesetzes 1965 über den Gläubigerschutz ist anzuwenden. Das verbleibende Vermögen der aufgelösten Stiftung oder des aufgelösten Fonds ist dem Letztbegünstigten zu übertragen und in Ermangelung eines solchen für vergleichbare Zwecke heranzuziehen. Soweit in der Gründungserklärung nichts anderes vorgesehen ist, teilen mehrere Letztbegünstigte zu gleichen Teilen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40189399","since":"2017-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 28","id":"NOR40202652","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **6. Abschnitt**
 **Übergangs- und Schlussbestimmungen**
@@ -399,7 +399,7 @@ bestellt werden, bei denen keine Befangenheit oder Ausgeschlossenheit im Sinne d
 - 2. in den Anwendungsbereich dieses Bundesgesetzes fallen und
 - 3. vor Inkrafttreten dieses Bundesgesetzes errichtet wurden,
 gelten als Stiftungen oder Fonds im Sinne dieses Bundesgesetzes. Auf solche Stiftungen und Fonds ist § 9 nicht anzuwenden.
-(2) Sofern Satzungen von Stiftungen und Fonds den Erfordernissen einer Gründungserklärung (§ 7) widersprechen, sind diese binnen 24 Monaten ab Inkrafttreten dieses Bundesgesetzes abzuändern und danach der Stiftungs- und Fondsbehörde vorzulegen. § 10 gilt sinngemäß. Für zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Verfahren sowie für anhängige Verfahren über die Errichtung von Stiftungen oder Fonds von Todes wegen, die bereits vor Inkrafttreten dieses Bundesgesetzes letztwillig angeordnet wurden, gelten die Bestimmungen des Bundes-Stiftungs- und Fondsgesetzes, BGBl. Nr. 11/1975, in der Fassung des Verwaltungsgerichtsbarkeits-Anpassungsgesetzes-Inneres, BGBl. I Nr. 161/2013.
+(2) Sofern Satzungen von Stiftungen und Fonds den Erfordernissen einer Gründungserklärung (§ 7) widersprechen, sind diese binnen 24 Monaten ab Inkrafttreten dieses Bundesgesetzes abzuändern und danach der Stiftungs- und Fondsbehörde zu übermitteln. § 10 gilt sinngemäß. Für zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Verfahren sowie für anhängige Verfahren über die Errichtung von Stiftungen oder Fonds von Todes wegen, die bereits vor Inkrafttreten dieses Bundesgesetzes letztwillig angeordnet wurden, gelten die Bestimmungen des Bundes-Stiftungs- und Fondsgesetzes, BGBl. Nr. 11/1975, in der Fassung des Verwaltungsgerichtsbarkeits-Anpassungsgesetzes-Inneres, BGBl. I Nr. 161/2013.
 (3) Auf bestehende Stiftungen oder Fonds, die Zwecken einer gesetzlich anerkannten Kirche oder Religionsgemeinschaft dienen und von Organen einer gesetzlich anerkannten Kirche oder Religionsgemeinschaft verwaltet werden, sind die Bestimmungen dieses Bundesgesetzes nicht anzuwenden. Ob es sich um solche Stiftungen oder Fonds handelt, ist auf Antrag der zuständigen kirchlichen Oberbehörde oder des Verwaltungsorgans dieser Stiftung oder dieses Fonds vom Bundeskanzler mit Bescheid festzustellen.
 
 ## § 29
