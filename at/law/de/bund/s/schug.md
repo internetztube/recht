@@ -1114,12 +1114,12 @@ Die den Fachkoordinatoren im einzelnen obliegenden Pflichten sind durch Dienstan
 (BGBl. Nr. 211/1986, Art. I Z 32)
 
 ## § 57b
-<!-- {"label":"§ 57b","id":"NOR40190995","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 57b","id":"NOR40202555","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Schülerinnen- bzw. Schülerkarte**
-§ 57b. (1) Auf Verlangen und gegen Ersatz der Gestehungskosten ist der Schülerin oder dem Schüler eine Schülerinnen- bzw. Schülerkarte auszustellen. Die Schülerinnen- bzw. Schülerkarte dient dem Nachweis der Eigenschaft als Schülerin oder Schüler an der betreffenden Schule. Sie hat jedenfalls die Bezeichnung der Schule, den oder die Vor- sowie Familiennamen und ein Lichtbild der Schülerin oder des Schülers, deren bzw. dessen Geburtsdatum und das Ausstellungsdatum zu enthalten.
-(2) Die Schülerinnen- bzw. Schülerkarte kann mit Zustimmung der Schülerin oder des Schülers darüber hinaus mit weiteren Funktionalitäten ausgestattet sein und elektronische Verknüpfungen zu anderen Dienstleistern aufweisen. Die Zustimmung hiefür ist schriftlich zu erteilen und kann jederzeit schriftlich widerrufen werden. Informationen über Verknüpfungen zu anderen Dienstleistern dürfen seitens der Schule nicht gespeichert werden.
-(3) Das Verlangen gemäß Abs. 1 sowie die Zustimmung gemäß Abs. 2 gelten als Zustimmung im Sinne des § 4 Z 14 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999.
+§ 57b. (1) Auf Verlangen und Einwilligung sowie gegen Ersatz der Gestehungskosten ist der Schülerin oder dem Schüler eine Schülerinnen- bzw. Schülerkarte auszustellen. Die Schülerinnen- bzw. Schülerkarte dient dem Nachweis der Eigenschaft als Schülerin oder Schüler an der betreffenden Schule. Sie hat jedenfalls die Bezeichnung der Schule, den oder die Vor- sowie Familiennamen und ein Lichtbild der Schülerin oder des Schülers, deren bzw. dessen Geburtsdatum und das Ausstellungsdatum zu enthalten.
+(2) Die Schülerinnen- bzw. Schülerkarte kann mit Einwilligung der Schülerin oder des Schülers darüber hinaus mit weiteren Funktionalitäten ausgestattet sein und elektronische Verknüpfungen zu anderen Dienstleistern aufweisen. Die Einwilligung hiefür ist schriftlich zu erteilen und kann jederzeit schriftlich widerrufen werden. Informationen über Verknüpfungen zu anderen Dienstleistern dürfen seitens der Schule nicht gespeichert werden.
+(Anm.: Abs. 3 aufgehoben durch Art. 51 Z 3, BGBl. I Nr. 32/2018)
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40019426","since":"2001-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
@@ -1531,7 +1531,7 @@ Wenn eine Einigung über die Beurteilung des Ergebnisses dieser Prüfung nicht z
 (5) Eine Ersatzbestätigung für ein ausländisches Zeugnis kann bei Vorliegen der im § 75 Abs. 1 genannten Voraussetzungen auch einer Nostrifikation gemäß § 75 unterzogen werden, wobei die beiden Verfahren verbunden werden können.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40196969","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 77","id":"NOR40202556","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Klassenbücher**
 § 77. (1) An jeder Schule ist für jede Klasse ein Klassenbuch zu führen. Das Klassenbuch dient dazu, zur Sicherstellung und zum Nachweis der Ordnungsgemäßheit des Unterrichts Vorgänge zu dokumentieren, die im Zusammenhang mit der Organisation und der Durchführung von Unterricht stehen.
@@ -1543,8 +1543,8 @@ Wenn eine Einigung über die Beurteilung des Ergebnisses dieser Prüfung nicht z
 - 5. Termine für Schularbeiten und Tests,
 - 6. Anmerkungen zu den einzelnen Unterrichtsstunden: Beginn und Ende der Unterrichtsstunde, behandelter Lehrstoff, durchgeführte Prüfungen, besondere Vorkommnisse wie zB Abweichungen vom Stundenplan (Stundentausch, Supplierung, Entfall, Schulveranstaltungen ua.),
 - 7. Anmerkungen zu den einzelnen Schülerinnen oder Schülern: Fernbleiben, Aufgaben und Funktionen, besondere Vorkommnisse ua.
-Besonders schutzwürdige Daten dürfen nur dann im Klassenbuch vermerkt werden, wenn deren Dokumentation ein wichtiges öffentliches Interesse darstellt.
-(3) Klassenbücher sind gesichert und vor dem Zugriff anderer Personen als dem an der Schule tätigen Lehr- und Verwaltungspersonal geschützt zu verwahren. Sie können statt in Schriftform auch elektronisch geführt werden, wobei das Einräumen von Abfrageberechtigungen und das Schaffen von Einsichts- oder Zugriffsmöglichkeiten für andere Personen als dem an der Schule tätigen Lehr- und Verwaltungspersonal, Schülerinnen und Schüler sowie Erziehungsberechtigte nicht zulässig sind. Für Schülerinnen und Schüler sowie für Erziehungsberechtigte darf ein Personenbezug nur hinsichtlich der eigenen Person bzw. des Kindes, auf das sich das Erziehungsrecht bezieht, hergestellt werden. Es sind Datensicherheitsmaßnahmen gemäß § 14 DSG 2000 zu treffen und es sind die Bestimmungen des § 15 DSG 2000 über das Datengeheimnis anzuwenden.
+Besondere Kategorien personenbezogener Daten im Sinne des Art. 9 Abs. 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, dürfen nur dann im Klassenbuch vermerkt werden, wenn deren Dokumentation für die Zweckerreichung gemäß Abs. 1 ein erhebliches öffentliches Interesse darstellt.
+(3) Klassenbücher sind gesichert und vor dem Zugriff anderer Personen als dem an der Schule tätigen Lehr- und Verwaltungspersonal geschützt zu verwahren. Sie können statt in Schriftform auch elektronisch geführt werden, wobei das Einräumen von Abfrageberechtigungen und das Schaffen von Einsichts- oder Zugriffsmöglichkeiten für andere Personen als dem an der Schule tätigen Lehr- und Verwaltungspersonal, Schülerinnen und Schüler sowie Erziehungsberechtigte nicht zulässig sind. Für Schülerinnen und Schüler sowie für Erziehungsberechtigte darf ein Personenbezug nur hinsichtlich der eigenen Person bzw. des Kindes, auf das sich das Erziehungsrecht bezieht, hergestellt werden. Es sind Datensicherheitsmaßnahmen gemäß Art. 32 der Datenschutz-Grundverordnung zu treffen und es sind die Bestimmungen des § 6 des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, über das Datengeheimnis anzuwenden.
 (4) Klassenbücher sind unter Beachtung der Zugriffsbeschränkungen und Datensicherheitsmaßnahmen drei Jahre ab dem Ende des letzten Schuljahres der betreffenden Klasse oder des betreffenden Jahrganges an der Schule aufzubewahren.
 (5) Klassenbücher einer öffentlichen Pflichtschule, die aufgelassen wird, sind von jener öffentlichen Pflichtschule zur Aufbewahrung zu übernehmen, in deren Schulsprengel der Standort der aufzulassenden Schule liegt. Die Aufzeichnungen anderer Schulen, die aufgelassen werden, sind von der zuständigen Schulbehörde zur Aufbewahrung zu übernehmen.
 (6) Nach Ablauf der Aufbewahrungsfrist gemäß Abs. 4 sind physische Aufzeichnungen zu vernichten und elektronisch gespeicherte Aufzeichnungen zu löschen.
