@@ -23,7 +23,7 @@ language_status: "official"
 (3) Die Apothekerkammer ist berechtigt, das Bundeswappen mit der Aufschrift „Österreichische Apothekerkammer“ zu führen. Die Landesgeschäftsstellen haben in der Aufschrift auf ihren Wirkungsbereich hinzuweisen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40192334","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40203847","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Eigener Wirkungsbereich**
 § 2. (1) Die Apothekerkammer ist berufen, die gemeinsamen beruflichen, wirtschaftlichen und sozialen Belange der selbständigen und angestellten Apotheker wahrzunehmen und zu fördern, die Berufsausübung näher zu regeln, das Standesansehen zu wahren und die Berufspflichten zu überwachen.
@@ -57,12 +57,12 @@ language_status: "official"
 - 4. Vertreter in Körperschaften oder sonstige Einrichtungen zu entsenden oder Besetzungsvorschläge zu erstatten, sofern dies durch Gesetze oder Vorschriften vorgesehen ist,
 - 5. die österreichische Apothekerschaft in und gegenüber internationalen Organisationen und Vereinigungen zu vertreten,
 - 6. die Beziehung zu internationalen und ausländischen Berufsvertretungen zu pflegen,
-- 7. an der Förderung und dem Schutz der Gesundheit der Bevölkerung sowie der Beobachtung und Bewertung der gesundheitlichen Verhältnisse bzw. an amtlichen Gesundheitsstatistiken mitzuwirken,
+- 7. an der Förderung und dem Schutz der Gesundheit der Bevölkerung, insbesondere der Gewährleistung von Arzneimittelsicherheit und der Prävention von Arzneimittelmissbrauch, sowie der Beobachtung und Bewertung der gesundheitlichen Verhältnisse bzw. an amtlichen Gesundheitsstatistiken mitzuwirken,
 - 8. wissenschaftliche Erhebungen und Untersuchungen, die die Lage der Pharmazie und der Arzneimittelversorgung betreffen, durchzuführen oder daran mitzuwirken,
 - 9. an den Einrichtungen der österreichischen Universitäten zur pharmazeutischen Aus-, Fort- und Weiterbildung mitzuarbeiten,
 - 10. Veranstaltungen zur Fortbildung abzuhalten, Fort- und Weiterbildungsdiplome an Berufsangehörige zu verleihen und im Inland oder Ausland absolvierte fachliche Fort- und Weiterbildungen anzuerkennen,
 - 11. Informationen und Dokumentationen über Arzneimittel und sonstige in Apotheken zu führende Waren, insbesondere hinsichtlich Artikelbezeichnung und -nummer, Hersteller beziehungsweise Depositeurfirma, Zulassungsnummer, Zusammensetzung, Inhaltsmenge, Darreichungsform, Anwendungsart, Stärke, Dosierung, Charge, Ablaufdatum und sonstigen Verwendungs- beziehungsweise Warnhinweisen, Wirkung, Neben-, Gegen- und Wechselwirkungen, Abgabebestimmungen jeder Art, Preisen und Synonyma zu erstellen oder erstellen zu lassen und zu verwenden,
-- 12. Verzeichnisse über alle Apotheken, Mitglieder der Apothekerkammer sowie grenzüberschreitende Dienstleistungserbringer gemäß § 3g Apothekengesetz zu führen,
+- 12. Verzeichnisse über alle Apotheken, Mitglieder der Apothekerkammer sowie grenzüberschreitende Dienstleistungserbringer gemäß § 3g Apothekengesetz zu führen und dauerhaft zu speichern,
 - 13. bei der Beaufsichtigung der Apotheken mitzuwirken,
 - 14. Verfahren auf Grund des § 14 des Bundesgesetzes gegen den unlauteren Wettbewerb, BGBl. Nr. 448/1984, zu führen und
 - 15. gemäß § 85a des Arzneimittelgesetzes, BGBl. Nr. 185/1983, auf Unterlassung zu klagen.
@@ -136,11 +136,15 @@ language_status: "official"
 § 5. Soweit personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40023325","since":"2001-09-01"} -->
+<!-- {"label":"§ 6","id":"NOR40203848","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Datenschutz**
-§ 6. (1) Die Apothekerkammer ist im Sinne des Datenschutzgesetzes, BGBl. I Nr. 165/1999, zur Ermittlung, Verarbeitung und Verwendung von personenbezogenen Daten ermächtigt, soweit dies für die Apothekerkammer eine wesentliche Voraussetzung zur Wahrung der ihr gesetzlich übertragenen Aufgaben darstellt. Dies gilt auch für die Verwendung von Daten durch sonstige Rechtsträger, die zur Erfüllung der Aufgaben der Apothekerkammer herangezogen werden. Im Rahmen der Verwaltungsgemeinschaft mit der Pharmazeutischen Gehaltskasse für Österreich ist die Apothekerkammer auch ermächtigt, jene Daten zu ermitteln und zu verarbeiten, die zur Erfüllung der gesetzlichen Aufgaben der Pharmazeutischen Gehaltskasse für diese eine wesentliche Voraussetzung darstellen (§ 5 Gehaltskassengesetz).
-(2) Die verarbeiteten Daten dürfen nur an Behörden und Körperschaften öffentlichen Rechts, Apotheker, Ärzte, an den Österreichischen Apothekerverlag, an Erzeuger, Depositeure, Vertreiber und Konsumenten von Arzneimitteln beziehungsweise sonstigen in Apotheken zu führenden Waren unter Beachtung des Datenschutzgesetzes 2000 in der geltenden Fassung übermittelt werden.
+§ 6. (1) Die Apothekerkammer ist im Sinne der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, zur Verarbeitung von personenbezogenen Daten ermächtigt, soweit dies für die Apothekerkammer eine wesentliche Voraussetzung zur Wahrung der ihr gesetzlich übertragenen Aufgaben darstellt. Dies gilt auch für die Verarbeitung von personenbezogenen Daten durch sonstige Rechtsträger, die zur Erfüllung der Aufgaben der Apothekerkammer herangezogen werden. Im Rahmen der Verwaltungsgemeinschaft mit der Pharmazeutischen Gehaltskasse für Österreich ist die Apothekerkammer auch ermächtigt, jene personenbezogenen Daten zu verarbeiten, die zur Erfüllung der gesetzlichen Aufgaben der Pharmazeutischen Gehaltskasse für diese eine wesentliche Voraussetzung darstellen (§ 5 Gehaltskassengesetz).
+(2) Die gemäß Abs. 1 verarbeiteten personenbezogenen Daten dürfen nur in Erfüllung gesetzlicher Verpflichtungen übermittelt werden.
+(3) Die gemäß Abs. 1 verarbeiteten personenbezogenen Daten dürfen so lange gespeichert werden, wie es ihr gesetzlich vorgesehener Zweck erfordert. Personenbezogene Daten, die der Geltendmachung, Ausübung und Verteidigung von Rechtsansprüchen dienen, dürfen jedenfalls bis zu 30 Jahre gespeichert und gegebenenfalls verarbeitet werden. Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 1 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 Datenschutz-Grundverordnung ausgeschlossen.
+(4) Soweit personenbezogene Daten zu anderen Zwecken als solchen gemäß Art. 89 Datenschutz-Grundverordnung verarbeitet werden, hat eine Auskunftserteilung gemäß Art. 15 Datenschutz-Grundverordnung zu unterbleiben, soweit dies zum Schutz der betroffenen Person oder der Rechte und Freiheiten anderer Personen oder aus sonstigen überwiegenden öffentlichen Interessen notwendig und verhältnismäßig ist. Im Falle einer Nichterteilung der Auskunft hat die Österreichische Apothekerkammer die betroffene Person schriftlich über diese und die dafür maßgeblichen Gründe zu informieren, es sei denn, die Erteilung dieser Information würde den in diesem Absatz genannten Zwecken zuwiderlaufen. Diesfalls sind die für die Nichterteilung der Auskunft maßgeblichen Gründe mit Aktenvermerk festzuhalten.
+(5) Personenbezogene Daten gemäß Abs. 1 dürfen zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken gemäß Art. 89 Datenschutz-Grundverordnung verarbeitet und unbeschränkt gespeichert werden. Soweit es zur Verwirklichung der Zwecke gemäß Art. 89 Datenschutz-Grundverordnung unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 17, 18, 20 und 21 Datenschutz-Grundverordnung insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden. Sofern es der Erreichung der Zwecke gemäß Art. 89 nicht zuwiderläuft, sind diese Daten in pseudonymisierter Form weiter zu verarbeiten.
+(6) Hinsichtlich der Verarbeitung personenbezogener Daten im Rahmen des Wahl- und Disziplinarverfahrens sind die Pflichten und Rechte gemäß Art. 13, 14, 18 und 21 der Datenschutz-Grundverordnung ausgeschlossen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40150110","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->

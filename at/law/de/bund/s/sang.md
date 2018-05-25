@@ -43,6 +43,23 @@ language_status: "official"
 - 4. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11;
 in österreichisches Recht umgesetzt.
 
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR40203389","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+**Datenverarbeitung**
+§ 2b. (1) Sanitäter sind ermächtigt, die im Rahmen der Berufs- oder Tätigkeitsausübung nach den Bestimmungen dieses Bundesgesetzes erforderlichen personenbezogenen Daten zum Zweck
+- 1. der Dokumentation (§ 5),
+- 2. der Auskunftserteilung (§ 7)
+unter Einhaltung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, (im Folgenden: DSGVO) und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, zu verarbeiten.
+(2) Organe von Gebietskörperschaften und Gerichte sind ermächtigt, soweit dies zur Erfüllung der in diesem Bundesgesetz übertragenen Verpflichtungen erforderlich ist, personenbezogene Daten über Berufsangehörige zum Zweck
+- 1. der Information über gefälschte Berufsqualifikationen (§ 18 Abs. 12),
+- 2. der Einholung und Erteilung von Auskünften im Zusammenhang mit EWR-Berufsanerkennungen (§ 18 Abs. 13),
+- 3. der Information über Entziehung und Wiedererteilung von Berufsberechtigung (§ 25 Abs. 4 und 5),
+- 4. der Information über eine Erwachsenenvertretung für Berufsangehörige (§ 25 Abs. 7)
+unter Einhaltung der DSGVO und des DSG zu übermitteln.
+(3) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 1 und 2 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 DSGVO ausgeschlossen.
+(4) Werden Daten gemäß Abs. 1 und 2 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 DSGVO vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40027444","since":"2002-07-01"} -->
 
