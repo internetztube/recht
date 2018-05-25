@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Die Stellung einer Person innerhalb der Rechtsordnung im Sinn des § 1 Abs. 1 des Personenstandsgesetzes 2013 – PStG 2013, BGBl. I Nr. 16/2013, ergibt sich insbesondere aus der Abstammung, der Eheschließung der Eltern, der Wahlkind(eltern)schaft, dem Bestehen oder Nichtbestehen einer Ehe und dem Bestehen oder Nichtbestehen einer eingetragenen Partnerschaft.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40157683","since":"2013-11-01"} -->
+<!-- {"label":"§ 2","id":"NOR40202376","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
 **2. Abschnitt**
 **Geburt**
@@ -36,7 +36,7 @@ language_status: "official"
 (3) Eine Pflicht zur Vorlage von Urkunden nach Abs. 2 besteht nicht, wenn die zu beweisenden Tatsachen und Rechtsverhältnisse durch Einsicht in das Zentrale Personenstandsregister (ZPR, § 44 PStG 2013), in die bei der ermittelnden Behörde befindlichen Personenstandsbücher oder in andere den Behörden zur Verfügung stehende Register, insbesondere im Zentralen Melderegister (ZMR, § 16 des Meldegesetzes 1991 – MeldeG, BGBl. Nr. 9/1992) und im Zentralen Staatsbürgerschaftsregister (ZSR, § 56a des Staatsbürgerschaftsgesetzes 1985 – StbG, BGBl. Nr. 311/1985), festgestellt werden können.
 (4) Können die für die Eintragung der Geburt (§ 11 PStG 2013) erforderlichen Daten durch die in Abs. 2 und 3 genannten Urkunden nicht ausreichend nachgewiesen werden, hat die Behörde weitere Nachweise einzufordern.
 (5) Können Urkunden nicht oder nur mit erheblichen Schwierigkeiten beschafft werden, sind erforderliche Nachweise amtswegig zu erheben. Jedermann, der über notwendige Unterlagen oder Informationen verfügt, ist verpflichtet, die Behörde dabei zu unterstützen.
-(6) Sofern das Religionsbekenntnis nicht bereits bei der Anzeige der Geburt bekanntgegeben wurde, hat die Personenstandsbehörde auf die Möglichkeit der freiwilligen Bekanntgabe des Religionsbekenntnisses hinzuweisen.
+(6) Sofern das Religionsbekenntnis nicht bereits bei der Anzeige der Geburt von den Betroffenen von sich aus bekanntgegeben wurde, hat die Personenstandsbehörde auf die Möglichkeit der freiwilligen Bekanntgabe des Religionsbekenntnisses hinzuweisen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40157684","since":"2013-11-01"} -->
@@ -164,112 +164,111 @@ language_status: "official"
 (4) Der Namensträger ist nach Erledigung seines Antrags davon in Kenntnis zu setzen, dass die beantragte Schreibweise in Hinkunft für alle weiteren Eintragungen maßgebend sein wird, die ihn, gegebenenfalls auch seinen Ehegatten und die zur Zeit der Erledigung seines Antrags minderjährigen Kinder, betreffen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40191897","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+<!-- {"label":"§ 14","id":"NOR40202377","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
 **Berichtigung**
-§ 14. Erhebt der Betroffene in einem amtswegig eingeleiteten Berichtigungsverfahren Einwände oder wird einem Antrag auf Berichtigung nach § 42 Abs. 3 PStG 2013 nicht stattgegeben, hat die Personenstandsbehörde darüber mit Bescheid abzusprechen.
+§ 14. Erhebt der Betroffene in einem amtswegig eingeleiteten Berichtigungsverfahren Einwände oder wird einem Antrag auf Berichtigung nach nicht stattgegeben, hat die Personenstandsbehörde darüber mit Bescheid abzusprechen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40157696","since":"2013-11-01"} -->
+<!-- {"label":"§ 15","id":"NOR40202378","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
 **6. Abschnitt**
 **Datensicherheit**
 **Begriffsbestimmungen**
 § 15. (1) Sofern Abfragen oder Zugriffe auf das ZPR nicht im Wege des Portalverbunds erfolgen, gelten die §§ 15 Abs. 2, 16 bis 27.
 (2) Im Sinne dieser Verordnung sind hinsichtlich des ZPR:
-- 1. Betreiber: der Bundesminister für Inneres,
-- 2. Abfrageberechtigte: Personen, denen gemäß §§ 44 Abs. 2, 47 und 48 PStG 2013 eine Abfragemöglichkeit aus dem ZPR im Datenfernverkehr eingeräumt wurde,
-- 3. Zugriffsberechtigte: Menschen, denen der physische Zugriff auf die im ZPR verarbeiteten Daten eingeräumt wurde.
+- 1. Abfrageberechtigte: Personen, denen gemäß §§ 44 Abs. 2, 47 und 48 PStG 2013 eine Abfragemöglichkeit aus dem ZPR im Datenfernverkehr eingeräumt wurde,
+- 2. Zugriffsberechtigte: Menschen, denen der physische Zugriff auf die im ZPR verarbeiteten Daten eingeräumt wurde.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40157697","since":"2013-11-01"} -->
+<!-- {"label":"§ 16","id":"NOR40202379","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
-**Verantwortlicher**
-§ 16. (1) Personenstandsbehörden und Abfrageberechtigte haben dem Betreiber zumindest einen Verantwortlichen für die Datensicherheitsmaßnahmen im Rahmen der Datenverarbeitung für das ZPR zu benennen.
-(2) Als Verantwortlicher können auch Dienstleister in Anspruch genommen und benannt werden.
+**Zuständiger für Datensicherheitsmaßnahmen**
+§ 16. (1) Personenstandsbehörden und Abfrageberechtigte haben dem Bundesminister für Inneres zumindest einen Zuständigen für die Datensicherheitsmaßnahmen im Rahmen der Datenverarbeitung für das ZPR zu benennen.
+(2) Als Zuständige können auch Auftragsverarbeiter in Anspruch genommen und benannt werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40157698","since":"2013-11-01"} -->
+<!-- {"label":"§ 17","id":"NOR40202380","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
-**Dienstleister**
-§ 17. Bedienen sich Personenstandsbehörden oder Abfrageberechtigte für den Datenverkehr mit dem ZPR eines Dienstleisters, haben sie diesen zur Einhaltung aller datenschutzrechtlichen Bestimmungen und zur Ergreifung der in dieser Verordnung vorgesehenen Datensicherheitsmaßnahmen zu verpflichten.
+**Auftragsverarbeiter**
+§ 17. Bedienen sich Personenstandsbehörden oder Abfrageberechtigte für den Datenverkehr mit dem ZPR eines Auftragsverarbeiters, haben sie diesen zur Einhaltung aller datenschutzrechtlichen Bestimmungen und zur Ergreifung der in dieser Verordnung vorgesehenen Datensicherheitsmaßnahmen zu verpflichten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40157699","since":"2013-11-01"} -->
+<!-- {"label":"§ 18","id":"NOR40202381","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
 **Datensicherheitsmaßnahmen**
-§ 18. (1) Der gemäß § 16 benannte Verantwortliche hat nach Maßgabe des jeweiligen Standes der Technik und der organisatorischen Möglichkeiten den Zugriffsschutz zu personenbezogenen Daten und die erforderlichen Datensicherheitsmaßnahmen zu organisieren und umzusetzen. Er hat insbesondere die Zuständigkeiten und Regeln für die Programmverwaltung für das ZPR oder für die Abfrage aus dem ZPR in seinem Bereich festzulegen sowie die Voraussetzungen für den physischen Zugriff auf die Daten des ZPR in seinem Zuständigkeitsbereich zu schaffen.
+§ 18. (1) Der gemäß § 16 benannte Zuständige hat nach Maßgabe des jeweiligen Standes der Technik und der organisatorischen Möglichkeiten den Zugriffsschutz zu personenbezogenen Daten und die erforderlichen Datensicherheitsmaßnahmen zu organisieren und umzusetzen. Er hat insbesondere die Zuständigkeiten und Regeln für die Programmverwaltung für das ZPR oder für die Abfrage aus dem ZPR in seinem Bereich festzulegen sowie die Voraussetzungen für den physischen Zugriff auf die Daten des ZPR in seinem Zuständigkeitsbereich zu schaffen.
 (2) Über die getroffenen Datensicherheitsmaßnahmen sind Aufzeichnungen zu führen, die mindestens drei und höchstens sechs Jahre nach Ablauf der Gültigkeit der Datensicherheitsmaßnahmen aufzubewahren sind.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40157700","since":"2013-11-01"} -->
+<!-- {"label":"§ 19","id":"NOR40202382","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
 **Zugriffsberechtigung**
-§ 19. (1) Soweit ein gemäß § 16 benannter Verantwortlicher nicht vom Betreiber ermächtigt wird, Zugriffsberechtigungen zu erteilen, werden diese vom Betreiber vergeben; die Ermächtigung kann an die Erfüllung von Auflagen und Bedingungen gebunden werden.
-(2) Sofern der Verantwortliche zur Erteilung von Zugriffsberechtigungen gemäß Abs. 1 ermächtigt worden ist, hat er für seinen Zuständigkeitsbereich die Zugriffsberechtigungen für das ZPR an die einzelnen Zugriffsberechtigten individuell zuzuweisen und dem Betreiber auf Verlangen Zugriff auf Verzeichnisse der Zugriffsberechtigten im Wege des Datenfernverkehrs zu gewähren.
+§ 19. (1) Soweit ein gemäß § 16 benannter Zuständiger nicht vom Bundesminister für Inneres ermächtigt wird, Zugriffsberechtigungen zu erteilen, werden diese vom Bundesminister für Inneres vergeben; die Ermächtigung kann an die Erfüllung von Auflagen und Bedingungen gebunden werden.
+(2) Sofern der für Datensicherheitsmaßnahmen Zuständige gemäß § 16 zur Erteilung von Zugriffsberechtigungen gemäß Abs. 1 ermächtigt worden ist, hat er für seinen Zuständigkeitsbereich die Zugriffsberechtigungen für das ZPR an die einzelnen Zugriffsberechtigten individuell zuzuweisen und dem Bundesminister für Inneres auf Verlangen Zugriff auf Verzeichnisse der Zugriffsberechtigten im Wege des Datenfernverkehrs zu gewähren.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40157701","since":"2013-11-01"} -->
+<!-- {"label":"§ 20","id":"NOR40202383","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
 **Belehrungspflicht**
-§ 20. Personenstandsbehörden und Abfrageberechtigte haben sicherzustellen, dass Zugriffe auf das ZPR nur erfolgen, wenn die Zugriffsberechtigten über die Bestimmungen gemäß § 15 des Datenschutzgesetzes 2000 – DSG 2000, BGBl. I Nr. 165/1999, und den Inhalt dieser Verordnung belehrt wurden.
+§ 20. Personenstandsbehörden und Abfrageberechtigte haben sicherzustellen, dass Zugriffe auf das ZPR nur erfolgen, wenn die Zugriffsberechtigten über die Bestimmungen gemäß § 6 des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, und den Inhalt dieser Verordnung belehrt wurden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40157702","since":"2013-11-01"} -->
+<!-- {"label":"§ 21","id":"NOR40202384","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
 **Einräumung der Abfrageberechtigung**
-§ 21. Ein Verlangen auf Einräumung einer Abfrageberechtigung ist im Wege des Verantwortlichen an den Betreiber zu richten. Dieses Verlangen hat den Hinweis zu enthalten, dass die beantragende Stelle den notwendigen technischen und organisatorischen Vorgaben des Betreibers für die Einräumung einer Abfrageberechtigung zustimmt.
+§ 21. Ein Verlangen auf Einräumung einer Abfrageberechtigung ist im Wege des gemäß § 16 benannten Zuständigen an den Bundesminister für Inneres zu richten. Dieses Verlangen hat den Hinweis zu enthalten, dass die beantragende Stelle in die notwendigen technischen und organisatorischen Vorgaben des Bundesministers für Inneres für die Einräumung einer Abfrageberechtigung einwilligt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40157703","since":"2013-11-01"} -->
+<!-- {"label":"§ 22","id":"NOR40202385","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
 **Entzug der Zugriffsberechtigung oder der Abfrageberechtigung**
-§ 22. (1) Zugriffsberechtigte sind vom jeweils benannten Verantwortlichen von der weiteren Benutzung auf Dauer oder für eine bestimmte Zeit von der Ausübung ihrer Zugriffsberechtigung auszuschließen, wenn
+§ 22. (1) Zugriffsberechtigte sind vom jeweils benannten Zuständigen gemäß § 16 von der weiteren Benutzung auf Dauer oder für eine bestimmte Zeit von der Ausübung ihrer Zugriffsberechtigung auszuschließen, wenn
 - 1. sie diese zur weiteren Erfüllung der ihnen übertragenen Aufgaben nicht mehr benötigen oder
-- 2. sie die Daten nicht entsprechend den für den Betrieb des ZPR maßgeblichen Bestimmungen verwenden.
-(2) Unter den in Abs. 1 Z 2 genannten Voraussetzungen kann auch der Betreiber einen Zugriffsberechtigten von der weiteren Benutzung ausschließen oder dies anordnen.
+- 2. sie die Daten nicht entsprechend den für den Betrieb des ZPR maßgeblichen Bestimmungen verarbeiten.
+(2) Unter den in Abs. 1 Z 2 genannten Voraussetzungen kann auch der Bundesminister für Inneres einen Zugriffsberechtigten von der weiteren Benutzung ausschließen oder dies anordnen.
 (3) Die Eröffnung der Abfrageberechtigung im ZPR ist vom Bundesminister für Inneres zu unterbinden, wenn
 - 1. die Voraussetzungen, unter denen die Abfrageberechtigung erteilt wurde, nicht mehr vorliegen,
 - 2. gegen Datensicherheitsmaßnahmen gemäß § 47 Abs. 4 PStG 2013 verstoßen wurde oder
 - 3. ausdrücklich auf sie verzichtet wird.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40157704","since":"2013-11-01"} -->
+<!-- {"label":"§ 23","id":"NOR40202386","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
 **Zutritt zu Räumen**
 § 23. (1) Personenstandsbehörden und Abfrageberechtigte haben durch organisatorische und technische Vorkehrungen sicherzustellen, dass der Zutritt zu Räumen, in denen sich eine Zugriffsmöglichkeit auf das ZPR befindet, grundsätzlich nur in ihrem Auftrag Tätigen möglich ist.
 (2) Ist es erforderlich, dass in Räumen mit einer Zugriffsmöglichkeit auf das ZPR Parteienverkehr stattfindet, ist jedenfalls sicherzustellen, dass eine Einsichtnahme in die Daten des ZPR durch Außenstehende nicht möglich ist.
-(3) Mitgliedern der Datenschutzbehörde, des Datenschutzrates sowie dem Betreiber ist nach erfolgter Ausweisleistung der Zutritt zu gewähren, sofern sie im dienstlichen Auftrag tätig werden. Auf Verlangen sind die für deren Aufgabenerfüllung erforderlichen Auskünfte zu erteilen.
+(3) Mitgliedern der Datenschutzbehörde, des Datenschutzrates sowie dem Bundesminister für Inneres ist nach erfolgter Ausweisleistung der Zutritt zu gewähren, sofern sie im dienstlichen Auftrag tätig werden. Auf Verlangen sind die für deren Aufgabenerfüllung erforderlichen Auskünfte zu erteilen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40157705","since":"2013-11-01"} -->
+<!-- {"label":"§ 24","id":"NOR40202387","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
 **Technische Vorkehrungen**
-§ 24. (1) Für den Verbindungsaufbau zum ZPR dürfen nur Geräte zum Einsatz kommen, die dafür über ein vom Betreiber anerkanntes Protokoll kommunizieren. Personenstandsbehörden haben überdies ein vom Betreiber zur Verfügung gestelltes Protokoll zu verwenden. Anstelle von Arbeitsplatz-Systemen kann mit einem vom Betreiber anerkannten Protokoll auch ein Gateway-System authentifiziert werden, das sich in der Verfügung des Anwenders oder eines von ihm beauftragten Dienstleisters befindet; eine solche Authentifizierung ohne Arbeitsplatzzertifikat ist nur zulässig, wenn im Bereich des Gatewaybetreibers zwischen diesem und den über ihn zugreifenden Datenendgeräten vom Betreiber als sicher anerkannte Verbindungen bestehen, wie dies etwa bei einem geschlossenen Netzwerk der Fall ist.
+§ 24. (1) Für den Verbindungsaufbau zum ZPR dürfen nur Geräte zum Einsatz kommen, die dafür über ein vom Bundesminister für Inneres anerkanntes Protokoll kommunizieren. Personenstandsbehörden haben überdies ein vom Bundesminister für Inneres zur Verfügung gestelltes Protokoll zu verwenden. Anstelle von Arbeitsplatz-Systemen kann mit einem vom Bundesminister für Inneres anerkannten Protokoll auch ein Gateway-System authentifiziert werden, das sich in der Verfügung des Anwenders oder eines von ihm beauftragten Auftragsverarbeiters befindet; eine solche Authentifizierung ohne Arbeitsplatzzertifikat ist nur zulässig, wenn im Bereich des Gatewaybetreibers zwischen diesem und den über ihn zugreifenden Datenendgeräten vom Bundesminister für Inneres als sicher anerkannte Verbindungen bestehen, wie dies etwa bei einem geschlossenen Netzwerk der Fall ist.
 (2) Es ist sicherzustellen, dass der Zugriff auf das ZPR nur nach geeigneter Identifikation des Zugriffsberechtigten möglich ist. Kennwörter sind jedenfalls geheim zu halten und müssen nach Maßgabe der technischen Möglichkeiten in periodischen Zeitabständen geändert werden.
 (3) Wird ein Gerät, das den Zugang zum ZPR ermöglicht, aus dem bisherigen Arbeitsbereich entfernt, ist sicherzustellen, dass eine unberechtigte Verwendung ausgeschlossen ist; insbesondere ist das auf dem jeweiligen Gerät allenfalls installierte Zertifikat zu entfernen.
-(4) Darüber hinaus ist sicherzustellen, dass nach den Vorgaben des Betreibers geeignete, dem jeweiligen Stand der Technik entsprechende Vorkehrungen getroffen werden, um eine Vernichtung oder Veränderung der Daten sowie eine Abfrage aus dem ZPR durch Zugriffe unberechtigter Menschen oder Systeme zu verhindern.
+(4) Darüber hinaus ist sicherzustellen, dass nach den Vorgaben des Bundesministers für Inneres geeignete, dem jeweiligen Stand der Technik entsprechende Vorkehrungen getroffen werden, um eine Vernichtung oder Veränderung der Daten sowie eine Abfrage aus dem ZPR durch Zugriffe unberechtigter Menschen oder Systeme zu verhindern.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40157706","since":"2013-11-01"} -->
+<!-- {"label":"§ 25","id":"NOR40202388","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
-**Mitteilungen an den Betreiber**
-§ 25. Personenstandsbehörden und Abfrageberechtigte haben dem Betreiber unverzüglich mitzuteilen:
+**Mitteilungen an den Bundesminister für Inneres**
+§ 25. Personenstandsbehörden und Abfrageberechtigte haben dem Bundesminister für Inneres unverzüglich mitzuteilen:
 - 1. Veränderungen im Bereich des auf das ZPR zugriffsberechtigten Personals (einschließlich der Änderungen gemäß § 22), sofern ihnen nicht die Erteilung von Zugriffsberechtigungen gemäß § 19 übertragen wurde;
-- 2. die Inanspruchnahme, den Wechsel oder das Ausscheiden eines Dienstleisters;
+- 2. die Inanspruchnahme, den Wechsel oder das Ausscheiden eines Auftragsverarbeiters;
 - 3. das Auftreten von Programmstörungen, die den Datenbestand gefährden können.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40157707","since":"2013-11-01"} -->
+<!-- {"label":"§ 26","id":"NOR40202389","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
-**Kontrolle durch den Betreiber**
-§ 26. Der Betreiber kann im Zusammenwirken mit der Personenstandsbehörde durch Stichproben überprüfen, ob die Verwendung der Daten des ZPR den einschlägigen Bestimmungen entsprechend erfolgt und die erforderlichen Datensicherheitsmaßnahmen ergriffen worden sind.
+**Kontrolle durch den Bundesminister für Inneres**
+§ 26. Der Bundesminister für Inneres kann im Zusammenwirken mit der Personenstandsbehörde durch Stichproben überprüfen, ob die Verarbeitung der Daten des ZPR den einschlägigen Bestimmungen entsprechend erfolgt und die erforderlichen Datensicherheitsmaßnahmen ergriffen worden sind.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40157708","since":"2013-11-01"} -->
+<!-- {"label":"§ 27","id":"NOR40202390","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
 **Dokumentation**
-§ 27. Soweit sich aus der Datenverarbeitung selbst oder einem allenfalls beim Datenverkehr mit dem ZPR bekannt zu gebenden Bezug nicht die Nachvollziehbarkeit der Verwendungsvorgänge ergibt, sind Aufzeichnungen zu führen, die die Zulässigkeit der tatsächlich im Bereich des ZPR durchgeführten Verwendungsvorgänge im notwendigen Ausmaß überprüfbar machen.
+§ 27. Soweit sich aus der Datenverarbeitung selbst oder einem allenfalls beim Datenverkehr mit dem ZPR bekannt zu gebenden Bezug nicht die Nachvollziehbarkeit der Verarbeitungsvorgänge ergibt, sind Aufzeichnungen zu führen, die die Zulässigkeit der tatsächlich im Bereich des ZPR durchgeführten Verarbeitungsvorgänge im notwendigen Ausmaß überprüfbar machen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40191898","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
@@ -314,27 +313,27 @@ language_status: "official"
 (4) Über die letzte Eheschließung oder die letzte eingetragene Partnerschaft hinaus ist nur auf Verlangen nachzuerfassen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40191899","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+<!-- {"label":"§ 33","id":"NOR40202391","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
 **8. Abschnitt**
 **Abfrage des Sterbedatums**
 **Abfrage**
-§ 33. (1) Soweit eine nach dem 1. November 2013 verstorbene Person durch Namen oder ein zusätzliches Merkmal, wie etwa das Geburtsdatum, eindeutig bestimmt werden kann, ist über das Datum und den Ort des Todes Auskunft zu erteilen:
+§ 33. (1) Soweit eine Person nach dem 1. November 2013 verstorben ist oder der Sterbefall gesichert nacherfasst wurde, und sie durch Namen oder ein zusätzliches Merkmal, wie etwa das Geburtsdatum, eindeutig bestimmt werden kann, ist über das Datum und den Ort des Todes Auskunft zu erteilen:
 - 1. jeder Person durch die Personenstandsbehörde auf Verlangen gegen Nachweis der Identität;
 - 2. jeder Person nach Maßgabe der technischen Möglichkeiten im Datenfernverkehr unter Verwendung der Bürgerkarte (§§ 4 ff E-GovG);
 - 3. nach Maßgabe der technischen Möglichkeiten den gemäß § 16a Abs. 5 MeldeG zur Abfrage im ZMR Berechtigten;
 - 4. den nach Maßgabe der technischen Möglichkeiten sonstigen auf Antrag Abfrageberechtigten.
-(2) Personen nach Abs. 1 Z 4 haben einen Antrag im Wege des Verantwortlichen an den Betreiber zu richten. Dieser Antrag hat den Hinweis zu enthalten, dass die beantragende Stelle den notwendigen technischen und organisatorischen Vorgaben des Betreibers für die Einräumung einer Abfrageberechtigung zustimmt. Darüber hinaus ist nachzuweisen, dass der Antragsteller zur Verarbeitung personenbezogener Daten berechtigt ist.
+(2) Personen nach Abs. 1 Z 4 haben einen Antrag im Wege des gemäß § 16 benannten Zuständigen an den Bundesminister für Inneres zu richten. Dieser Antrag hat den Hinweis zu enthalten, dass die beantragende Stelle in die notwendigen technischen und organisatorischen Vorgaben des Bundesministers für Inneres für die Einräumung einer Abfrageberechtigung einwilligt. Darüber hinaus ist nachzuweisen, dass der Antragsteller zur Verarbeitung dieser personenbezogenen Daten berechtigt ist.
 (3) Scheint bei einer Abfrage nach Abs. 1 der gesuchte Mensch im ZPR nicht als verstorben auf, so hat die Auskunft zu lauten: „Es liegen über den/die Gesuchte(n) keine Sterbedaten vor.“ Treffen die Angaben dessen, der die Abfrage durchgeführt hat, auf mehr als einen Datensatz im ZPR zu, hat die Auskunft der Personenstandsbehörde zu lauten: „Auf Grund der Angaben zur Identität ist der/die Gesuchte nicht eindeutig bestimmbar; es kann keine Auskunft erteilt werden.“
 (4) Bei einer Abfrage durch die in Abs. 1 Z 1 bis 4 genannten Abfrageberechtigten ist bis zum Abschluss der Nacherfassung zusätzlich zu den Namen das Geburtsdatum als Abfragekriterium zu verwenden. Bei Abfragen der in Abs. 1 Z 2 und 3 genannten Abfrageberechtigten kann eine Anfrage auch ohne Eingabe eines Geburtsdatums durchgeführt werden, wenn der Gesuchte zunächst durch eine Abfrage im ZMR eindeutig bestimmt werden kann.
-(5) Datensätze, bei denen die Nacherfassung noch nicht abgeschlossen ist, bleiben bei dieser Suche außer Betracht. Bis zum Abschluss der Nacherfassung hat die Auskunft folgenden Hinweis zu enthalten: „Diese Auskunft enthält keine noch nicht vollständig nacherfassten Datensätze.“
+(5) Datensätze, bei denen die Nacherfassung noch nicht abgeschlossen ist, bleiben bei dieser Suche außer Betracht. Bis zum Abschluss der Nacherfassung hat die Auskunft folgenden Hinweis zu enthalten: „Diese Auskunft enthält nur vollständig nacherfasste Datensätze.“
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40157715","since":"2013-11-01"} -->
+<!-- {"label":"§ 34","id":"NOR40202392","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
 **Kosten**
 § 34. (1) Für Auskünfte der Sterbedaten aus dem ZPR gemäß § 33 Abs. 1 Z 1 bis 4 sind 1,10 Euro pro Abfrage zu entrichten.
-(2) Abfrageberechtigte gemäß § 33 Abs. 1 Z 4 haben dem Betreiber für die Eröffnung der Abfrageberechtigung jährlich einen pauschalen Kostenersatz in der Höhe von 1 000 Euro zu leisten. Der pauschale Kostenersatz entfällt im Falle der Inanspruchnahme eines Dienstleisters, wenn dieser in der Lage ist, diese Dienstleistung für mindestens 100 Auftraggeber gleichzeitig zu erbringen. Dieser ist innerhalb der ersten drei Monate eines jeden Verrechnungsjahres zu entrichten; das erste Verrechnungsjahr beginnt mit Eröffnung der Abfrageberechtigung.
+(2) Abfrageberechtigte gemäß § 33 Abs. 1 Z 4 haben dem Bundesminister für Inneres für die Eröffnung der Abfrageberechtigung jährlich einen pauschalen Kostenersatz in der Höhe von 1 000 Euro zu leisten. Der pauschale Kostenersatz entfällt im Falle der Inanspruchnahme eines Auftragsverarbeiters, wenn dieser in der Lage ist, diese Auftragsverarbeitung für mindestens 100 Verantwortliche gleichzeitig zu erbringen. Dieser ist innerhalb der ersten drei Monate eines jeden Verrechnungsjahres zu entrichten; das erste Verrechnungsjahr beginnt mit Eröffnung der Abfrageberechtigung.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40157716","since":"2013-11-01"} -->
