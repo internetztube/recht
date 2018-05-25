@@ -83,6 +83,13 @@ language_status: "official"
 **Verfahren**
 § 5. Die zur Vollziehung dieses Bundesgesetzes erforderlichen Kontakte mit Vertretern von Völkerrechtssubjekten erfolgen auf diplomatischem Weg.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40203130","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**Verarbeitung personenbezogener Daten**
+§ 5a. (1) Der Bundesminister für Landesverteidigung und die sonstigen mit der Vollziehung dieses Bundesgesetzes betrauten Behörden dürfen zur Wahrnehmung der ihnen jeweils nach diesem Bundesgesetz übertragenen Aufgaben Grunddaten nach § 55a Abs. 1 Z 1 WG 2001 von Personen nach § 1 Abs. 1 verarbeiten, sofern diese zur Aufgabenerfüllung erforderlich sind.
+(2) Besondere Bestimmungen über die Verarbeitung von personenbezogenen Daten in völkerrechtlichen Vereinbarungen bleiben unberührt.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40018709","since":"2001-07-01"} -->
 

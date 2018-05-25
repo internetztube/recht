@@ -126,7 +126,7 @@ gewährt werden.
 (8) Ein Anspruch auf Gewährung einer Förderung wird durch dieses Bundesgesetz nicht begründet.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40014139","since":"2001-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40202064","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Richtlinien**
 § 8. (1) Der Bundesminister für soziale Sicherheit und Generationen hat Richtlinien für die Durchführung der Fördervergabe und Abrechnung zu erlassen, in denen das Nähere bestimmt wird. Die Richtlinien sind im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
@@ -139,7 +139,7 @@ gewährt werden.
 - 6. das Verfahren einer Fördergewährung und Förderzusicherung,
 - 7. die Durchführung von Abrechnung, Berichtslegung und Kontrolle,
 - 8. die Einstellung und Rückforderung einer Förderung,
-- 9. den Datenschutz,
+(Anm.: Z 9 aufgehoben durch Art. 13 Z 1a, BGBl. I Nr. 32/2018)
 - 10. das Inkrafttreten und Übergangsbestimmungen und
 - 11. den Gerichtsstand.
 (3) Die zu erlassenden Förderungsrichtlinien haben weiters nähere Bestimmungen zur Gewährung von Basisförderungen an verbandliche Jugendorganisationen gemäß § 7 Abs. 2 und 3 hinsichtlich der Anzahl der glaubhaft gemachten Mitglieder zu enthalten und die Art der Glaubhaftmachung entsprechend der geleisteten Jugendarbeit näher zu regeln.
@@ -147,10 +147,13 @@ gewährt werden.
 (5) Bis zum Inkrafttreten dieser Richtlinien bleiben bestehende Förderungsrichtlinien unberührt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40014140","since":"2001-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40202065","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Zusammenarbeit**
-§ 9. Bei der Vollziehung dieses Bundesgesetzes hat der Bundesminister für soziale Sicherheit und Generationen auf einen angemessenen Informationsaustausch und gegebenenfalls erforderliche Förderungskoordination zwischen dem Bund und den anderen Gebietskörperschaften zur Jugendförderung hinzuwirken.
+**Datenschutz**
+§ 9. (1) Der Bundeskanzler ist berechtigt, zum Zweck der Gewährung, des Nachweises der widmungsgemäßen Verwendung und zur nachprüfenden Kontrolle der Förderungen im Sinne dieses Bundesgesetzes folgende personenbezogene Daten zu verarbeiten:
+- 1. hinsichtlich natürlicher Personen: Vor- und Nachname, ehemalige Namen, akademischer Grad, Geschlecht, Geburtsdatum, Geburtsort, Adresse, Festnetz- und Mobiltelefonnummern, EMail-Adressen, Faxnummern, Familienstand, Mitgliedschaft zu einer Jugendorganisation gemäß § 2 Abs. 2, berufliche Qualifikation, Daten zur fachlichen und wirtschaftlichen Eignungsprüfung; Bankverbindung, Steuernummer, Vorsteuerabzugsberechtigung, Angaben über Förderungen von Bund, Land, Gemeinde und sonstigen öffentlichen Rechtsträgern;
+- 2. hinsichtlich juristischer Personen: Name der juristischen Person, Vor- und Nachname, ehemalige Namen, akademischer Grad, Geschlecht, Geburtsdatum und Geburtsort ihrer verantwortlichen und vertretungsbefugten Organe, Mitarbeiter und Mitarbeiterinnen und Mitglieder, Vollmachten, Sitz, Adresse, Firmenbuchnummer, zentrale Vereinsregister-, Unternehmensregister-, Ergänzungsregister-Zahl, Festnetz- und Mobiltelefonnummern, EMail-Adressen, Web-Adressen, Faxnummern, berufliche Qualifikation der Mitarbeiter und Mitarbeiterinnen, Daten zur fachlichen und wirtschaftlichen Eignungsprüfung; Statuten und Geschäftsordnung des Vereines, Bankverbindung, Steuernummer, Vorsteuerabzugsberechtigung, Angaben über Förderungen von Bund, Land, Gemeinde und sonstigen öffentlichen Rechtsträgern.
+(2) Bei der Vollziehung dieses Bundesgesetzes hat der Bundesminister für soziale Sicherheit und Generationen auf einen angemessenen Informationsaustausch und gegebenenfalls erforderliche Förderungskoordination zwischen dem Bund und den anderen Gebietskörperschaften zur Jugendförderung hinzuwirken.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40014141","since":"2001-01-01"} -->
