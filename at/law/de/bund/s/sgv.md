@@ -13,10 +13,10 @@ language_status: "official"
 # Sicherheitsgebühren-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40163112","since":"2014-07-01","amended_by":"BGBl. II Nr. 155/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40202423","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
 § 1. (1) Die Überwachungsgebühr für Überwachungsdienste beträgt für ein Organ des öffentlichen Sicherheitsdienstes (§ 5 Abs. 2 Z 1 bis 3 und 5 SPG) 17 Euro je angefangene halbe Stunde, an Sonn- und Feiertagen sowie in der Zeit zwischen 22.00 und 6.00 Uhr 26 Euro je in dieser Zeit angefangene halbe Stunde.
-(2) Ist zur Durchführung der Überwachung der Einsatz eines Dienstfahrzeuges erforderlich, gebühren pro Fahrzeug zusätzlich 13 Euro je angefangene halbe Stunde. Die Gebühr für den Einsatz eines Luftfahrzeuges einschließlich des Personalaufwandes beträgt einheitlich 26 Euro je Minute.
+(2) Ist zur Durchführung der Überwachung der Einsatz eines Dienstfahrzeuges erforderlich, gebühren pro Fahrzeug zusätzlich 13 Euro je angefangene halbe Stunde. Die Gebühr für den Einsatz eines Luftfahrzeuges einschließlich des Personalaufwandes beträgt einheitlich 53 Euro je Minute.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40163113","since":"2014-07-01","amended_by":"BGBl. II Nr. 155/2014"} -->
@@ -31,10 +31,15 @@ language_status: "official"
 § 3. Der Berechnung der Überwachungsgebühr ist nur die Dauer der Überwachung selbst, nicht aber der Zeitaufwand für den Hin- und Rückweg zum Ort des Vorhabens zugrunde zu legen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40163114","since":"2014-07-01","amended_by":"BGBl. II Nr. 155/2014"} -->
+<!-- {"label":"§ 4","id":"NOR40202424","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
-§ 4. (1) Der Ersatz jener Aufwendungen des Bundes, die durch eine technische Alarmanlage zur Sicherung von Eigentum oder Vermögen verursacht wurden, ohne daß eine Gefahr bestanden hat, beträgt bei Tonfrequenzübertragungs- oder vergleichbaren Systemen, die mit einer direkten Verbindung zu einer Polizeidienststelle ausgestattet sind, sowie bei Telefonwählgeräten 218 Euro, bei sonstigen Anlagen 87 Euro.
-(2) Der Aufwandsersatz beträgt bei Tonfrequenzübertragungs- oder vergleichbaren Systemen, die mit einer direkten Verbindung zu einer Polizeidienststelle ausgestattet sind, sowie bei Telefonwählgeräten 131 Euro, sofern die Alarmanlage der nächsten Polizeidienststelle gemeldet wurde und, sofern die Behörde eine automationsunterstützte Verarbeitung personenbezogener Daten für Verständigungen im Alarmfall beabsichtigt, der zu Verständigende und derjenige, dessen Eigentum oder Vermögen geschützt wird, einer solchen Verarbeitung zustimmen.
+§ 4. (1) Der Ersatz jener Aufwendungen des Bundes, die durch eine technische Alarmanlage verursacht wurden, ohne dass zum Zeitpunkt der Alarmauslösung eine Gefahr für Leben, Gesundheit, Freiheit von Menschen, Eigentum oder Vermögen bestanden hat, beträgt bei Tonfrequenzübertragungs- oder vergleichbaren Systemen, die mit einer direkten Verbindung zu einer Polizeidienststelle ausgestattet sind, sowie bei Telefonwählgeräten 218 Euro, bei sonstigen Anlagen 87 Euro.
+(2) Der Aufwandsersatz beträgt bei Tonfrequenzübertragungs- oder vergleichbaren Systemen, die mit einer direkten Verbindung zu einer Polizeidienststelle ausgestattet sind, sowie bei Telefonwählgeräten 131 Euro, sofern die Alarmanlage der nächsten Polizeidienststelle gemeldet wurde und, sofern die Behörde eine automationsunterstützte Verarbeitung personenbezogener Daten für Verständigungen im Alarmfall beabsichtigt, der zu Verständigende und derjenige, dessen Leben, Gesundheit, Freiheit, Eigentum oder Vermögen geschützt wird, einer solchen Verarbeitung zustimmen.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40202425","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
+
+§ 4a. Der Ersatz jener Aufwendungen des Bundes, die durch das vorsätzliche Auslösen einer falschen Notmeldung oder das zumindest grob fahrlässige (§ 6 Abs. 3 StGB) Aussetzen einer Gefahr für Leben oder Gesundheit verursacht wurden, beträgt für ein Organ des öffentlichen Sicherheitsdienstes (§ 5 Abs. 2 Z 1 bis 3 und 5 SPG) einschließlich des Sachaufwandes 34 Euro je angefangene Stunde. Die Gebühr für den Einsatz eines Luftfahrzeuges einschließlich des Personalaufwandes beträgt einheitlich 53 Euro je Minute.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40163115","since":"2014-07-01","amended_by":"BGBl. II Nr. 155/2014"} -->
@@ -43,14 +48,6 @@ language_status: "official"
 - 1. bei einer Sicherheitserklärung für den Zugang zu vertraulicher Information (§ 55 Abs. 3 Z 1 SPG) sowie bei einer Sicherheitserklärung einer Bezugsperson 297 Euro;
 - 2. bei einer Sicherheitserklärung für den Zugang zu geheimer Information (§ 55 Abs. 3 Z 2 SPG) 593 Euro;
 - 3. bei einer Sicherheitserklärung für den Zugang zu streng geheimer Information (§ 55 Abs. 3 Z 3 SPG) 890 Euro.
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR40163116","since":"2014-07-01"} -->
-
-§ 6. Der Kostenersatz für die Erteilung von Auskünften über erkennungsdienstliche Daten beträgt
-- 1. bei Lichtbildern insgesamt 10 Euro;
-- 2. bei Fingerabdrücken insgesamt 36 Euro;
-- 3. bei DNA-Profilen insgesamt 36 Euro.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40202426","since":"2018-05-19","amended_by":"BGBl. II Nr. 104/2018"} -->
