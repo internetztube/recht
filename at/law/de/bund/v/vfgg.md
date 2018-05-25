@@ -197,7 +197,7 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 (3) Der Verfassungsgerichtshof verfasst nach Abschluss eines jeden Jahres einen Bericht über seine Tätigkeit und die hiebei gesammelten Erfahrungen und teilt diesen Bericht dem Bundeskanzler mit.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40147880","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 14a","id":"NOR40201332","since":"2018-05-25","amended_by":"BGBl. I Nr. 22/2018"} -->
 
 § 14a. (1) Schriftsätze und Beilagen zu Schriftsätzen, Ausfertigungen von Erledigungen des Verfassungsgerichtshofes sowie Kopien von Schriftsätzen und Beilagen können nach Maßgabe der technischen Möglichkeiten auf folgende Weise wirksam elektronisch eingebracht bzw. übermittelt werden:
 - 1. im Weg des elektronischen Rechtsverkehrs oder
@@ -206,7 +206,7 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 (3) Auf den elektronischen Rechtsverkehr (Abs. 1 Z 1) sind die §§ 89a Abs. 2, 89c Abs. 1 und 89d des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896, sinngemäß anzuwenden. Der Präsident hat nach Anhörung der sonstigen Mitglieder durch Verordnung die nähere Vorgangsweise bei der Einbringung bzw. Übermittlung von Schriftsätzen und von Beilagen zu Schriftsätzen, von Ausfertigungen von Erledigungen des Verfassungsgerichtshofes sowie von Kopien von Schriftsätzen und Beilagen im Weg des elektronischen Rechtsverkehrs (Abs. 1 Z 1) festzulegen; dazu gehören insbesondere Regelungen über die zulässigen elektronischen Formate und Signaturen sowie über die Ausgestaltung der automationsunterstützt hergestellten Ausfertigungen einschließlich der technischen Vorgaben für die elektronische Signatur des Verfassungsgerichtshofes und deren Überprüfung. In der Verordnung kann vorgesehen werden, dass sich die Einbringer einer Übermittlungsstelle zu bedienen haben.
 (4) Soweit eine elektronische Einbringung von Schriftsätzen und von Beilagen zu Schriftsätzen für zulässig erklärt ist, sind Rechtsanwälte (§ 17 Abs. 2) zu dieser Form der Einbringung verpflichtet. Soweit Behörden über die technischen Möglichkeiten verfügen, sind auch sie zu dieser Form der Einbringung verpflichtet. Ein Verstoß gegen diese Verpflichtung ist wie ein Mangel im Sinne des § 18 zu behandeln, der zu verbessern ist.
 (5) Für die durch den Einsatz der Informations- und Kommunikationstechnik verursachten Schäden aus Fehlern bei der Führung der Geschäfte des Verfassungsgerichtshofes einschließlich der Angelegenheiten der Justizverwaltung haftet der Bund. Die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht. Im Übrigen ist das Amtshaftungsgesetz – AHG, BGBl. Nr. 20/1949, anzuwenden. Bei Daten, die an den Verfassungsgerichtshof übermittelt worden sind, haftet der Bund im Fall des Abs. 1 Z 1 ab ihrem Einlangen bei der Bundesrechenzentrum GmbH, sonst ab ihrem Einlangen in den elektronischen Verfügungsbereich des Verfassungsgerichtshofes; bei Daten, die vom Verfassungsgerichtshof zu übermitteln sind, haftet der Bund bis zu ihrem Einlangen in den elektronischen Verfügungsbereich des Empfängers.
-(6) Der Bundesrechenzentrum GmbH und der ARGE ELAK GmbH Co OG obliegt nach Maßgabe ihrer maschinellen und personellen Ausstattung die Mitwirkung an der automationsunterstützten Abwicklung von gesetzlichen Aufgaben des Verfassungsgerichtshofes als Dienstleister (§ 4 Z 5 des Datenschutzgesetzes 2000 – DSG 2000, BGBl. I Nr. 165/1999), soweit dies im Interesse der Zweckmäßigkeit, Einfachheit und Kostenersparnis gelegen ist.
+(6) Der Bundesrechenzentrum GmbH und der ARGE ELAK GmbH Co OG obliegt nach Maßgabe ihrer maschinellen und personellen Ausstattung die Mitwirkung an der automationsunterstützten Abwicklung von gesetzlichen Aufgaben des Verfassungsgerichtshofes als Auftragsverarbeiter (Art. 4 Z 8 der Verordnung [EU] 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG [Datenschutz-Grundverordnung] – DSGVO, ABl. Nr. L 119 vom 4. 5. 2016, S. 1), soweit dies im Interesse der Zweckmäßigkeit, Einfachheit und Kostenersparnis gelegen ist.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40147804","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -1023,10 +1023,16 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 - 4. Beschlüsse gemäß § 61 Abs. 2 VwGG.
 (3) Gegen verfahrensleitende Beschlüsse ist eine abgesonderte Beschwerde nicht zulässig. Sie können erst in der Beschwerde gegen das die Rechtssache erledigende Erkenntnis angefochten werden.
 
-## § 89
-<!-- {"label":"§ 89","id":"NOR40166688","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+## § 88b
+<!-- {"label":"§ 88b","id":"NOR40201335","since":"2018-05-25","amended_by":"BGBl. I Nr. 22/2018"} -->
 
-**M. Bei Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft oder eines Landesvolksanwalts regeln (Art. 148f und Art. 148i Abs. 1 und 2 B-VG)**
+**M. Bei Beschwerden wegen Verletzung in Rechten gemäß der DSGVO durch den Verfassungsgerichtshof**
+§ 88b. Die §§ 84 und 85 GOG gelten sinngemäß mit der Maßgabe, dass über behauptete Verletzungen solcher Rechte durch den Verfassungsgerichtshof der Gerichtshof in nichtöffentlicher Sitzung durch Beschluss nach den Bestimmungen dieses Bundesgesetzes entscheidet.
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR40201333","since":"2018-05-25","amended_by":"BGBl. I Nr. 22/2018"} -->
+
+**N. Bei Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft oder eines Landesvolksanwalts regeln (Art. 148f und Art. 148i Abs. 1 und 2 B-VG)**
 § 89. (1) Bei Meinungsverschiedenheiten zwischen der Volksanwaltschaft und der Bundesregierung oder einem Bundesminister über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft regeln, kann die Bundesregierung oder die Volksanwaltschaft den Antrag auf Entscheidung durch den Verfassungsgerichtshof stellen.
 (2) Der Antrag ist binnen der Frist von vier Wochen zu stellen. Diese Frist beginnt für die Bundesregierung mit Ablauf des Tages, an dem sie amtlich Kenntnis davon erhält, dass die Volksanwaltschaft ihre Zuständigkeit zu einer in Angriff genommenen oder von ihr beabsichtigten Amtshandlung entgegen dem Einspruch der Bundesregierung oder des zuständigen Bundesministers für sich in Anspruch nimmt und auf der Fortsetzung der begonnenen oder auf dem Vollzug der beabsichtigten Amtshandlung besteht; für die Volksanwaltschaft beginnt die Frist mit Ablauf des Tages, an dem sie amtlich Kenntnis von der endgültigen ablehnenden Stellungnahme der Bundesregierung erhält oder an dem sie am Vollzug der strittigen Amtshandlung mit Kenntnis der Bundesregierung behindert wird.
 (3) Die antragstellende Bundesregierung hat den Antrag sofort der Volksanwaltschaft mitzuteilen, die antragstellende Volksanwaltschaft der Bundesregierung.

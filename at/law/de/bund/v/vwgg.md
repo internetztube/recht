@@ -754,6 +754,13 @@ fassen.
 
 § 76. Im Übrigen sind die §§ 89a bis 89g GOG sinngemäß anzuwenden.
 
+## § 76a
+<!-- {"label":"§ 76a","id":"NOR40201331","since":"2018-05-25","amended_by":"BGBl. I Nr. 22/2018"} -->
+
+**5. Unterabschnitt**
+**Datenschutz**
+§ 76a. Die §§ 84 und 85 GOG gelten sinngemäß mit der Maßgabe, dass über behauptete Verletzungen solcher Rechte (Art. 133 Abs. 2a B-VG) ein Senat des Verwaltungsgerichtshofes nach den Bestimmungen dieses Bundesgesetzes entscheidet.
+
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40148153","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
