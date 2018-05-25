@@ -312,7 +312,7 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 **Unterabschnitt A**
 **Allgemeine Bestimmungen**
 **Bekanntmachung und Ausschreibungspflicht**
-§ 20. (1) Vor der Besetzung einer freigewordenen oder neu geschaffenen Planstelle hat die für die Aufnahme zuständige Dienststelle festzustellen, ob die Planstelle mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann. Zu diesem Zweck ist die Besetzung der Planstelle in geeigneter Weise ressortintern und gleichzeitig auf der beim Bundesministerium für öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ bekannt zu machen. Diese Bekanntmachung (Interessentinnen- und Interessentensuche) kann entfallen, wenn die Besetzung durch Vermittlung der bundesinternen Karrieredatenbank erfolgt.
+§ 20. (1) Vor der Besetzung einer freigewordenen oder neu geschaffenen Planstelle hat die für die Aufnahme zuständige Dienststelle festzustellen, ob die Planstelle mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann. Zu diesem Zweck ist die Besetzung der Planstelle in geeigneter Weise ressortintern und gleichzeitig auf der beim Bundesministerium für öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ bekannt zu machen. Diese Bekanntmachung (Interessentinnen- und Interessentensuche) kann entfallen, wenn die Besetzung durch Vermittlung der bundesinternen Karrieredatenbank erfolgt. Die bundesinterne Karrieredatenbank besteht aus den von Bundesbediensteten selbst erstellten Karriereprofilen, die sie den für die Aufnahme zuständigen Dienststellen im Rahmen von standardisierten IKT-Lösungen und IT-Verfahren für das Personalmanagement des Bundes freigegeben haben. Die Karriereprofile können Angaben zur Person, Ausbildung, Berufserfahrung und Präferenzen enthalten. Die Freigabe des Profils kann jederzeit von den betreffenden Bundesbediensteten zurückgenommen werden.
 (1a) Jede Bekanntmachung hat den Hinweis zu enthalten, dass auch Erfahrungen aus qualifizierten Tätigkeiten oder Praktika in einem Tätigkeitsbereich außerhalb der Dienststelle, in deren Bereich die Betrauung mit dem ausgeschriebenen Arbeitsplatz wirksam werden soll, erwünscht sind.
 (2) Gelangt die für die Aufnahme zuständige Dienststelle nach Durchführung ihrer Feststellungen nach Abs. 1 zur Auffassung, daß die Planstelle nicht mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann, ist eine öffentliche Ausschreibung durchzuführen.
 
@@ -552,12 +552,12 @@ keine Parteistellung.
 <!-- {"label":"§ 41","id":"NOR40205779","since":"2018-05-25","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Erstellung der Tests**
-§ 41. (1) Die Tests sind vom Bundesministerium für öffentlichen Dienst und Sport auszuarbeiten. Das Bundeskanzleramt hat die speziellen Anforderungen für einzelne Verwendungen im Einvernehmen mit den zuständigen Zentralstellen festzulegen.
+§ 41. (1) Die Tests sind vom Bundesministerium für öffentlichen Dienst und Sport auszuarbeiten. Das Bundesministerium für öffentlichen Dienst und Sport hat die speziellen Anforderungen für einzelne Verwendungen im Einvernehmen mit den zuständigen Zentralstellen festzulegen.
 (2) Die Anforderungen sind so zu gestalten, daß sie
 - 1. auf die Vorbildung Bedacht nehmen, die für die betreffende Besoldungs-, Verwendungs- oder Entlohnungsgruppe oder sonstige vergleichbare Einstufungskategorie erforderlich ist, und
 - 2. durch spezielle Fragenprogramme für einzelne Verwendungen ergänzt werden können.
 (3) Die Tests sind in einer solchen Zahl von Varianten zu erstellen, daß eine Vorhersehbarkeit der zu erfüllenden Aufgaben ausgeschlossen ist.
-(4) Die für die Durchführung der Tests und für die wissenschaftliche Neu- und Weiterentwicklung von Testverfahren erforderlichen Daten dürfen automationsunterstützt verarbeitet werden. Diese Daten dürfen nur von den mit diesen Aufgaben betrauten Bediensteten und nur für die angeführten Zwecke verwendet werden.
+(4) Die für die Durchführung der Tests und für die wissenschaftliche Neu- und Weiterentwicklung von Testverfahren erforderlichen personenbezogenen Daten dürfen mit Hilfe automatisierter Verfahren verarbeitet werden. Diese Daten dürfen nur von den mit diesen Aufgaben betrauten Bediensteten oder einem Auftragsverarbeiter und nur für die angeführten Zwecke verwendet werden.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40205780","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
