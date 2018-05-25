@@ -108,7 +108,7 @@ Ablehnungsgründe dürfen den Zugang der Verbraucher zu Verfahren nicht erheblic
 (3) AS-Stellen haben ihren Tätigkeitsbericht gemäß § 9 auf ihrer Website zu veröffentlichen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40173789","since":"2015-08-14"} -->
+<!-- {"label":"§ 8","id":"NOR40202322","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Weitere Verpflichtungen**
 § 8. (1) AS-Stellen haben
@@ -116,10 +116,7 @@ Ablehnungsgründe dürfen den Zugang der Verbraucher zu Verfahren nicht erheblic
 - 2. den Austausch von Informationen zwischen den Parteien auf elektronischem Wege oder gegebenenfalls auf dem Postweg zu ermöglichen,
 - 3. sowohl inländische als auch grenzübergreifende Streitigkeiten zu akzeptieren und
 - 4. bei Bedarf Schulungen für die Schlichter anzubieten.
-(2) AS-Stellen haben Maßnahmen zu treffen, um die Verarbeitung personenbezogener Daten im Einklang mit dem Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, sicherzustellen, insbesondere
-- 1. Daten nur insoweit zu erheben und zu verwenden als dies für die Durchführung eines Verfahrens erforderlich ist,
-- 2. die Löschung der personenbezogenen Daten in einem Zeitraum von drei Monaten nach Ablauf von drei Jahren ab der Mitteilung des Ergebnisses eines Verfahrens vorzunehmen und
-- 3. Datensicherheitsmaßnahmen gemäß § 14 Datenschutzgesetz 2000 vorzunehmen, um die Daten vor Verlust, Zerstörung, Manipulation und dem Zugriff Unbefugter zu schützen.
+(2) AS-Stellen haben personenbezogene Daten nur insoweit zu verarbeiten, als dies für die Durchführung eines Verfahrens erforderlich ist. Die Löschung dieser Daten ist in einem Zeitraum von drei Monaten nach Ablauf von drei Jahren ab der Mitteilung des Ergebnisses eines Verfahrens vorzunehmen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40173790","since":"2015-08-14"} -->

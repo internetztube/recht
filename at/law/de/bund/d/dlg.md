@@ -71,7 +71,7 @@ language_status: "official"
 - 10. „Niederlassungsmitgliedstaat“ der EWR-Staat, in dessen Hoheitsgebiet der Dienstleistungserbringer niedergelassen ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40133101","since":"2011-11-22"} -->
+<!-- {"label":"§ 6","id":"NOR40202675","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **2. Abschnitt**
 **Einheitlicher Ansprechpartner und Behörde**
@@ -83,7 +83,7 @@ language_status: "official"
 - 2. ansonsten an einen anderen einheitlichen Ansprechpartner, der das Anbringen gemäß Z 1 weiterzuleiten hat. Der einheitliche Ansprechpartner hat den Einschreiter von einer solchen Weiterleitung zu verständigen.
 (4) Die Einbringung eines Anbringens gemäß Abs. 1 bei einem einheitlichen Ansprechpartner gilt außer im Fall des § 42 Abs. 1 erster Satz AVG als Einbringung bei der zuständigen Stelle. Ist in den Verwaltungsvorschriften eine bestimmte Form der Einbringung von Anbringen vorgesehen, hat der einheitliche Ansprechpartner den Einschreiter darauf hinzuweisen. Behördliche Entscheidungsfristen beginnen erst mit dem dritten Werktag nach der Einbringung.
 (5) Langen beim einheitlichen Ansprechpartner andere Anbringen als solche gemäß Abs. 1 ein, so hat er diese ohne unnötigen Aufschub auf Gefahr des Einschreiters an die zuständige Stelle weiterzuleiten oder den Einschreiter an diese zu weisen.
-(6) Der einheitliche Ansprechpartner ist bei der Erfüllung seiner Aufgaben nach diesem Abschnitt gesetzlicher Dienstleister im Sinne des § 10 Abs. 2 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, der zur Erledigung der eingebrachten Anbringen zuständigen Stellen.
+(6) Der Einheitliche Ansprechpartner ist bei der Erfüllung seiner Aufgaben nach diesem Abschnitt Auftragsverarbeiter im Sinne des Art. 4 Z 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, der zur Erledigung der eingebrachten Anbringen zuständigen Stellen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40133102","since":"2011-11-22"} -->
@@ -178,7 +178,7 @@ vorlegen.
 (2) Im Fall ihrer Unzuständigkeit hat die Behörde ein Ersuchen um Verwaltungszusammenarbeit an die zuständige Behörde zu übermitteln. Zweifelt die Behörde am Vorliegen einer innerstaatlichen Zuständigkeit, hat sie das Ersuchen um Verwaltungszusammenarbeit an die Verbindungsstelle zu übermitteln.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40133110","since":"2011-11-22"} -->
+<!-- {"label":"§ 15","id":"NOR40202676","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Verbindungsstelle**
 § 15. (1) Sofern die Gesetze nicht anderes bestimmen, ist die Verbindungsstelle für Angelegenheiten der unmittelbaren Bundesverwaltung der zuständige Bundesminister, für Angelegenheiten der mittelbaren Bundesverwaltung der Landeshauptmann, für alle anderen Angelegenheiten die Landesregierung.
@@ -189,7 +189,7 @@ vorlegen.
 - 3. bei der Ermittlung der zuständigen Behörde, wenn eine Behörde eines anderen EWR-Staates ein Ersuchen um Verwaltungszusammenarbeit an eine unzuständige Behörde gerichtet hat.
 (4) Darüber hinaus hat die Verbindungsstelle in den Angelegenheiten der §§ 20 und 21 tätig zu werden.
 (5) Fehlt es an einer innerstaatlichen Zuständigkeit, hat die Verbindungsstelle das Ersuchen um Verwaltungszusammenarbeit unter begründetem Hinweis darauf unverzüglich an die ersuchende Behörde zurückzustellen.
-(6) Die Verbindungsstellen sind bei der Erfüllung ihrer Aufgaben nach den Abs. 3 bis 5 gesetzliche Dienstleister im Sinne des § 10 Abs. 2 des Datenschutzgesetzes 2000 der zur Verwaltungszusammenarbeit verpflichteten Stellen.
+(6) Die Verbindungsstellen sind bei der Erfüllung ihrer Aufgaben nach den Abs. 3 bis 5 Auftragsverarbeiter im Sinne des Art. 4 Z 8 der Datenschutz-Grundverordnung der zur Verwaltungszusammenarbeit verpflichteten Stellen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40133111","since":"2011-11-22"} -->
