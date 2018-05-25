@@ -23,6 +23,7 @@ language_status: "official"
 (5) Der Sitz der OeAD-GmbH ist Wien. Das Geschäftsjahr ist das Kalenderjahr. Die Gesellschaft ist berechtigt, ihrer Firma oder der Abkürzung ihrer Firma (einschließlich Logo) das Bundeswappen beizusetzen.
 (6) Auf die OeAD-GmbH sind die Bestimmungen des GmbH-Gesetzes anzuwenden, soweit in diesem Bundesgesetz keine abweichenden Bestimmungen vorgesehen sind. Die OeAD-GmbH ist unverzüglich von der Geschäftsführung zur Eintragung in das Firmenbuch anzumelden und vom Gericht in das Firmenbuch einzutragen. Soweit in diesem Gesetz die in § 4 GmbHG geforderten Angaben nicht enthalten sind, sind diese in die Erklärung über die Errichtung der Gesellschaft aufzunehmen.
 (7) Verweisungen auf andere bundesgesetzliche Vorschriften beziehen sich auf die jeweils geltende Fassung.
+(8) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40099765","since":"2009-01-01"} -->
@@ -47,8 +48,16 @@ language_status: "official"
 - 9. Vertretung der österreichischen Interessen gegenüber den relevanten europäischen und internationalen Institutionen im Auftrag des Bundes,
 - 10. Information und Sensibilisierung der Öffentlichkeit bezüglich der Bedeutung und Rolle der europäischen und internationalen Kooperation,
 - 11. administrative und organisatorische Unterstützung von Universitätslehrgängen zur Vorbereitung auf Ergänzungsprüfungen (Vorstudienlehrgänge) sowie
-- 12. Unterstützung nationaler Stellen für internationale Netzwerke sowie für europäische Netzwerke und Transparenzinstrumente.
+- 12. Unterstützung nationaler Stellen für internationale Netzwerke sowie für europäische Netzwerke und Transparenzinstrumente und
+- 13. Einrichtung und Betrieb der zentralen Mobilitäts- und Kooperationsdatenbank gemäß § 10a.
 (3) Die OeAD-GmbH ist zu allen Geschäften und Maßnahmen berechtigt, die zur Verfolgung des Unternehmensgegenstandes notwendig und nützlich erscheinen.
+(4) Zur Erfüllung ihrer Aufgaben, insbesondere gemäß Abs. 2 Z 1 und 2, ist die OeAD-GmbH berechtigt insbesondere folgende Daten von den in § 2b Z 7 FOG genannten Personen zu verarbeiten:
+- 1. Angaben gemäß § 10a Abs. 4,
+- 2. Angaben zur Fremdenbehörde,
+- 3. Nummer,
+- 4. geplante Ankunft sowie
+- 5. Stipendientyp.
+(5) Die OeAD-GmbH darf die in Abs. 4 genannten Daten für Zwecke der Ausstellung von Visa und Aufenthaltstiteln der Bundesministerin oder dem Bundesminister für Inneres sowie der Bundesministerin oder dem Bundesminister für Europa, Integration und Äußeres zur Bereitstellung an Aufenthaltsbehörden und Vertretungsbehörden im Ausland übermitteln.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40099767","since":"2009-01-01"} -->
