@@ -13,7 +13,7 @@ language_status: "official"
 # OeAD-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40202219","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40202221","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Errichtung der „OeAD-Gesellschaft mit beschränkter Haftung“**
 § 1. (1) Zur Durchführung von Maßnahmen der europäischen und internationalen Kooperation im Bereich der Wissenschaft und Forschung sowie der Erschließung der Künste, der Hochschulbildung, der Bildung und der Ausbildung (in weiterer Folge „Kooperationsbereich“) wird die „OeAD (Österreichische Austauschdienst)-Gesellschaft mit beschränkter Haftung – Austrian Agency for International Cooperation in Education and Research (OeAD-GmbH)“ errichtet.
@@ -31,7 +31,7 @@ language_status: "official"
 § 2. Das Vermögen des Vereins „Österreichischer Austauschdienst (ÖAD) – Agentur für Internationale Bildungs- und Wissenschaftskooperation“, eingetragen im Zentralen Vereinsregister (§ 18 Vereinsgesetz 2002, BGBl. I Nr. 66/2002) unter der ZVR-Zahl 307983193, ist auf Basis des Jahresabschlusses zum 31. Dezember 2008 auf die OeAD-GmbH zu übertragen, wobei alle Rechte und Pflichten im Wege der Gesamtrechtsnachfolge unentgeltlich mit Wirkung vom 1. Jänner 2009 übertragen werden. Die Verwendung des Vermögens des genannten Vereins gilt als Verwendung für gemeinnützige Zwecke im Sinne des § 39 Z 5 BAO.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40202220","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40202222","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Unternehmensgegenstand und Aufgaben**
 § 3. (1) Die OeAD-GmbH hat ihre Tätigkeit ausschließlich nach den Grundsätzen der Gemeinnützigkeit im Sinne der §§ 34 ff der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, zu erfüllen. Sie ist nicht gewinnorientiert, nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu führen und zu Objektivität, Unparteilichkeit und Transparenz verpflichtet.
@@ -123,25 +123,83 @@ von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und 
 (3) Geschäftsstelle des Kuratoriums ist die OeAD-GmbH. Den Vorsitz führt ein von der Österreichischen Universitätenkonferenz entsandtes Mitglied. Die Vorsitzstellvertretung obliegt einem von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung entsandten Mitglied. Die Funktionsdauer der Kuratoriumsmitglieder beträgt maximal fünf Jahre. Wiederentsendungen sind zulässig.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40099772","since":"2009-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40201960","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Programme und Unternehmenskonzept**
 § 9. (1) Die OeAD-GmbH hat unter Bedachtnahme auf die Ziele und Prinzipien der Politik im Kooperationsbereich ein Unternehmenskonzept sowie Dreijahresprogramme für die Umsetzung der in § 3 genannten Aufgaben zu erstellen. Diese sind jährlich bis 30. September zur Genehmigung gemäß Abs. 3 vorzulegen. Das erste Unternehmenskonzept ist bis 30. September 2009 gemäß Abs. 3 zur Genehmigung vorzulegen.
 (2) Die Dreijahresprogramme sind durch jährliche Arbeitsprogramme zu operationalisieren. Diese sind jährlich bis 30. September zur Genehmigung gemäß Abs. 3 vorzulegen. Für das Jahr 2009 ist ein interimistisches Arbeitsprogramm bis spätestens 31. März 2009 gemäß Abs. 3 zur Genehmigung vorzulegen.
-(3) Die Genehmigung hat durch die Bundesministerin/den Bundesminister für Wissenschaft und Forschung zu erfolgen. In Angelegenheiten
-- 1. der EU-Bildungsprogramme,
-- 2. der Vorstudienlehrgänge (§ 3 Abs. 2 Z 11) sowie
-- 3. des Entlohnungs- bzw. Gehaltsschemas
-hat die Genehmigung durch die Bundesministerin/den Bundesminister für Wissenschaft und Forschung im Einvernehmen mit der Bundesministerin/dem Bundesminister für Unterricht, Kunst und Kultur zu erfolgen.
-(4) In Angelegenheiten weiterer Bereiche und Programme, die ausschließlich in die Zuständigkeit der Bundesministerin/des Bundesministers für Unterricht, Kunst und Kultur fallen, hat die Genehmigung durch die Bundesministerin/den Bundesminister für Unterricht, Kunst und Kultur zu erfolgen.
+(3) Die Genehmigung hat durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung zu erfolgen.
+(Anm.: Abs. 4 aufgehoben durch Art. 12 Z 12, BGBl. I Nr. 31/2018)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40099773","since":"2009-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40201961","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Planungs- und Berichterstattungssystem**
 § 10. (1) Die Geschäftsführung hat für die Einrichtung eines Planungs- und Berichterstattungssystems zu sorgen, das die Erfüllung der Berichterstattungspflichten nach gesetzlichen Vorschriften sowie den Richtlinien des Bundesministers für Finanzen für die einheitliche Einrichtung eines Planungs-, Informations- und Berichterstattungssystems des Bundes für das Beteiligungs- und Finanzcontrolling (Controlling-Richtlinien), BGBl. II Nr. 319/2002, sichert und eine Bewertung der Zielsetzungen, Maßnahmen und ihrer Zielerreichung ermöglicht.
-(2) Der Bundesministerin/dem Bundesminister für Wissenschaft und Forschung sind die notwendigen Daten für die Erfüllung ihrer/seiner Planungs-, Strategie- und Controllingaufgaben zur Verfügung zu stellen. Die OeAD-GmbH hat auf Anforderung der Bundesministerin/des Bundesministers für Wissenschaft und Forschung Berichte und Vorschläge zu erstatten.
-(3) Abs. 2 gilt in Angelegenheiten des § 9 Abs. 3 und 4 auch für die Bundesministerin/den Bundesminister für Unterricht, Kunst und Kultur.
+(2) Der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung sind die notwendigen Daten für die Erfüllung ihrer oder seiner Planungs-, Strategie- und Controllingaufgaben zur Verfügung zu stellen. Die OeAD-GmbH hat auf Anforderung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung Berichte und Vorschläge zu erstatten.
+(Anm.: Abs. 3 aufgehoben durch Art. 12 Z 14, BGBl. I Nr. 31/2018)
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40201964","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+
+**Mobilitäts- und Kooperationsdatenbank**
+§ 10a. (1) Zum Zweck der evidenzbasierten Verwaltung und der Stärkung internationaler Beziehungen im Bereich Bildung, Wissenschaft und Forschung ist von der OeAD-GmbH eine zentrale Mobilitäts- und Kooperationsdatenbank einzurichten und zu betreiben.
+(2) Die zentrale Mobilitäts- und Kooperationsdatenbank soll als Serviceleistung für Verantwortliche des Tätigkeitsbereichs „Bildung und Forschung“ gemäß § 9 Abs. 1 des E-Government-Gesetzes (E-GovG), BGBl. I Nr. 10/2004, die evidenzbasierte Wahrnehmung von Planungs-, Strategie- und Controllingaufgaben ermöglichen.
+(3) Das Recht auf Löschung gemäß Art. 17 Abs. 3 Buchstabe b der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, (im Folgenden: DSGVO) und das Widerspruchsrecht gemäß Art. 21 Abs. 6 DSGVO sind ausgeschlossen.
+(4) In der zentralen Mobilitäts- und Kooperationsdatenbank sind insbesondere folgende Daten zu verarbeiten:
+- 1. Namensangaben:
+  - a) Vorname(n), Familienname bzw. Bezeichnung,
+  - b) Geburtsname,
+  - c) akademischer Grad,
+  - d) Titel, Ansprache,
+- 2. Personenmerkmale:
+  - a) Geburtsdatum,
+  - b) Geburtsort, soweit verfügbar,
+  - c) Geschlecht,
+  - d) Staatsangehörigkeit,
+  - e) Personenkennung, insbesondere durch bereichsspezifisches Personenkennzeichen des Tätigkeitsbereichs „Bildung und Forschung“,
+- 3. sonstige Angaben zu Empfängerinnen und Empfängern von Art89-Mitteln, wie insbesondere zu Sprachkenntnissen, Fachgebieten, Empfehlungsschreiben, Ein- und Auszahlungen, anderen Art89-Mitteln, (sozial-)versicherungs-, fremden- oder studienrechtlichen Aspekten oder Nummer, ausstellender Behörde und Ausstellungsdatum der zur Identifikation verwendeten amtlichen Lichtbildausweise bzw. Vertragsnummern,
+- 4. Adress- und Kontaktdaten:
+  - a) Adressdaten,
+  - b) Angaben zur elektronischen Erreichbarkeit,
+- 5. Angaben gemäß Z 1 bis 4 sowie zur fachlichen Ausrichtung von Betreuerinnen und Betreuern sowie Ansprechpersonen bei Projektpartnern,
+- 6. Angaben gemäß Z 1 bis 4 sowie Angaben zu erbrachten Leistungen zu Gutachterinnen und Gutachtern sowie Projektmitarbeiterinnen und -mitarbeitern,
+- 7. Angaben gemäß Z 1 und 4 sowie sonstige Angaben etwa zur Zuständigkeit zu Ansprechpersonen bei Behörden,
+- 8. Angaben zur Mobilität (§ 2b Z 7 FOG), wie insbesondere
+  - a) Beginn, Dauer und Ende einer Mobilität,
+  - b) Angaben gemäß § 2g Abs. 2 Z 4 FOG zur Heimatinstitution,
+  - c) Angaben § 2g Abs. 2 Z 4 FOG zur Gastinstitution,
+  - d) Angaben zu Art89-Mitteln (§ 2b Z 2 FOG) sowie
+  - e) Angaben zur inhaltlichen Einordnung der Mobilität sowie des geförderten Vorhabens,
+- 9. Angaben zu Kooperationsabkommen, wie insbesondere
+  - a) Beginn, Dauer und Ende eines Kooperationsabkommens,
+  - b) Angabe ob es sich um ein bi- oder multilaterales Kooperationsabkommen handelt,
+  - c) weitere Angaben zum Kooperationsabkommen, wie insbesondere Bezeichnung, Inhalt oder sonstige Anmerkungen,
+  - d) Angaben gemäß § 2g Abs. 2 Z 4 FOG zu Partnerinstitutionen, wie insbesondere das jeweilige Land der jeweiligen Partnerinstitutionen,
+  - e) Angaben zu Art89-Mitteln sowie
+  - f) Angaben zur inhaltlichen Einordnung des Kooperationsabkommens sowie des geförderten Vorhabens.
+(5) Die Daten gemäß Abs. 4 sind automationsunterstützt bereitzustellen von:
+- 1. der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung,
+- 2. Art 89-Förder- und Zuwendungsstellen (§ 2b Z 1 FOG) sowie
+- 3. die Institutionen, die über eine aufrechte Teilnahmevereinbarung gemäß Abs. 8 verfügen, hinsichtlich
+  - a) jener natürlichen Personen, die
+    - aa) an einem Mobilitätsprogramm teilnehmen und
+    - bb) in einem Ausbildungs-, Arbeits-, Auftrags- oder Förderverhältnis zur abfrageberechtigten Institution stehen sowie
+  - b) der von ihnen eingetragenen Kooperationsabkommen.
+(6) Personenbezogene Berichte über Mobilitäten dürfen abfragen:
+- 1. die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung sowie
+- 2. die Institutionen, die über eine aufrechte Teilnahmevereinbarung gemäß Abs. 8 verfügen, hinsichtlich
+  - a) jener natürlichen Personen, die
+    - aa) an einem Mobilitätsprogramm teilnehmen und
+    - bb) in einem Ausbildungs-, Arbeits-, Auftrags- oder Förderverhältnis zur abfrageberechtigten Institution stehen sowie
+  - b) der von ihnen eingetragenen Kooperationsabkommen.
+(7) Nichtpersonenbezogene Berichte über Kooperationsabkommen dürfen abfragen:
+- 1. die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung sowie
+- 2. die Institutionen, die über eine aufrechte Teilnahmevereinbarung gemäß Abs. 8 verfügen.
+(8) Institutionen, zu denen die in § 2b Z 7 FOG genannten Personen in einem Ausbildungs- oder Arbeitsverhältnis stehen sowie Institutionen, die Kooperationsabkommen geschlossen haben, dürfen mit der OeAD-GmbH eine Vereinbarung über die Teilnahme an der zentralen Mobilitäts- und Kooperationsdatenbank gemäß den Abs. 5 bis 7 schließen. Die jeweils aktuelle Fassung der Vereinbarung ist von der OeAD-GmbH im Internet zu veröffentlichen. Bereitgestellte Daten sind auch nach Kündigung einer derartigen Vereinbarung nicht aus der zentralen Mobilitäts- und Kooperationsdatenbank zu löschen.
+(9) Die OeAD-GmbH ist Verantwortlicher gemäß Art. 4 Nr. 7 DSGVO.
+(10) Soweit keine personenbezogenen Daten gemäß Art. 9 Abs. 1 DSGVO verarbeitet werden, erfüllen die im Rahmen der zentralen Mobilitäts- und Kooperationsdatenbank vorgenommenen Datenverarbeitungen die Voraussetzungen des Art. 35 Abs. 10 DSGVO für einen Entfall der Datenschutz-Folgenabschätzung, sodass insbesondere die OeAD-GmbH keine Datenschutz-Folgenabschätzung durchführen muss.
+(Anm.: Datenschutz-Folgenabschätzung zu § 10a siehe Anlage 1)
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40099774","since":"2009-01-01"} -->
@@ -171,3 +229,9 @@ hat die Genehmigung durch die Bundesministerin/den Bundesminister für Wissensch
 
 **Vollziehung**
 § 14. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung betraut.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40213510","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+
+**Anhang 23: Datenschutz-Folgenabschätzung zu § 10a OeADG**
+(Anm.: als PDF dokumentiert)

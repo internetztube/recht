@@ -13,11 +13,12 @@ language_status: "official"
 # IST-Austria-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40077627","since":"2006-05-20"} -->
+<!-- {"label":"§ 1","id":"NOR40201608","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Errichtung und Rechtsstellung**
 § 1. (1) Das Institute of Science and Technology – Austria wird als postgraduale Wissenschaftseinrichtung errichtet.
 (2) Das Institute of Science and Technology – Austria ist eine juristische Person des öffentlichen Rechts mit eigener Rechtspersönlichkeit und verwaltet seine Angelegenheiten im Rahmen dieses Bundesgesetzes selbst.
+(3) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes, BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40077628","since":"2006-05-20"} -->
@@ -119,11 +120,12 @@ Die konkreten Beiträge von Bund und Land Niederösterreich sind in der Art. 15a
 (4) Dem wissenschaftlichen Rat gehört ein nicht stimmberechtigtes Mitglied an, das auf Grund ihrer oder seiner hervorragenden Managementerfahrung einen wesentlichen Beitrag zur Erreichung der Ziele des Institute of Science and Technology Austria leisten kann. Dieses Mitglied wird vom Kuratorium vorgeschlagen und von der Präsidentin oder dem Präsidenten bestellt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40077636","since":"2006-05-20"} -->
+<!-- {"label":"§ 10","id":"NOR40201609","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Personal**
 § 10. (1) Auf Arbeitsverhältnisse zum Institute of Science and Technology – Austria ist das Angestelltengesetz, BGBl. Nr. 292/1921, anzuwenden. Hinsichtlich der Arbeitszeit und der Arbeitsruhe sind die gesetzlichen Sonderregelungen des § 110 Universitätsgesetz 2002 sinngemäß anzuwenden.
 (2) Auf Diensterfindungen gemäß § 7 Abs. 3 Patentgesetz, BGBl. Nr. 259/1970, die am Institute of Science and Technology – Austria gemacht werden, ist das Patentgesetz mit der Maßgabe anzuwenden, dass das Institute of Science and Technology – Austria als Dienstgeber gemäß § 7 Abs. 2 Patentgesetz gilt.
+(3) Im Anwendungsbereich dieses Bundesgesetzes erstreckt sich die Straffreiheit gemäß § 30 Abs. 5 des Datenschutzgesetzes, BGBl. I Nr. 165/1999, – im Rahmen des konkreten Auftrages – jedenfalls auch auf die Auftragsverarbeiter des Institute of Science and Technology – Austria.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40077637","since":"2006-05-20"} -->
