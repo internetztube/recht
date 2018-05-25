@@ -393,7 +393,7 @@ eingerichtet werden.
 (3) Die Landesgeschäftsstellen des Österreichischen Hebammengremiums haben in ihre Aufschrift einen auf ihren Wirkungskreis hinweisenden Zusatz aufzunehmen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40179715","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 40","id":"NOR40203567","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Wirkungskreis**
 § 40. (1) Das Österreichische Hebammengremium nimmt die gemeinsamen beruflichen, sozialen und wirtschaftlichen Belange der in Österreich tätigen Hebammen wahr, überwacht die Erfüllung der Berufspflichten der Hebammen und sorgt für die Wahrung des Berufsansehens des Hebammenstandes.
@@ -414,9 +414,7 @@ eingerichtet werden.
 - 2. die Aufgaben gemäß Abs. 2 Z 4 bis 9 im eigenen Wirkungsbereich
 wahrzunehmen.
 (3) Das Österreichische Hebammengremium hat alljährlich bis spätestens 30. Juni eines jeden Jahres dem Bundesministerium für Gesundheit, Sport und Konsumentenschutz Berichte sowie Vorschläge zur Behebung wahrgenommener Mängel zu erstatten.
-(4) Das Österreichische Hebammengremium ist unter Beachtung des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, ermächtigt, im Rahmen seines Wirkungsbereichs zur Durchführung der ihm gesetzlich übertragenen Aufgaben
-- 1. persönliche berufsbezogene Daten seiner Mitglieder zu ermitteln und zu verarbeiten sowie
-- 2. öffentliche Daten seiner Mitglieder zu übermitteln.
+(Anm.: Abs. 4 aufgehoben durch Art. 25 Z 2, BGBl. I Nr. 37/2018)
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40179716","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
@@ -443,7 +441,7 @@ mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizer
 - 2. die in Österreich den Hebammenberuf ausüben und in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft vorübergehend Dienstleistungen als Hebamme erbringen wollen, über die Rechtmäßigkeit der Berufsausübung der/des Berufsangehörigen in Österreich sowie über die Tatsache, dass keine berufsbezogenen strafrechtlichen Sanktionen vorliegen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40099852","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
+<!-- {"label":"§ 42","id":"NOR40203568","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Hebammenregister**
 § 42. (1) Das Österreichische Hebammengremium hat die Anmeldungen für die Ausübung des Hebammenberufs entgegenzunehmen und eine Liste der zur Berufsausübung berechtigten Angehörigen des Hebammenberufs (Hebammenregister) zu führen.
@@ -462,6 +460,7 @@ mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizer
 - 12. Berufs- bzw. Ausbildungsbezeichnung;
 - 13. Verträge mit Sozialversicherungsträgern und Krankenfürsorgeanstalten.
 (3) Die unter Abs. 2 Z 1 bis 3 und 9 bis 13 angeführten Daten sind öffentlich. Jeder ist berechtigt, in den öffentlichen Teil des Hebammenregisters Einsicht zu nehmen sowie gegen Kostenersatz Kopien zu erhalten.
+(4) Die Daten gemäß Abs. 2 sind bis zum Ablauf von zehn Jahren nach der Streichung aus dem Hebammenregister aufzubewahren.
 
 ## § 42a
 <!-- {"label":"§ 42a","id":"NOR40099846","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
@@ -572,7 +571,7 @@ nach vollständiger Vorlage der Unterlagen zu erledigen.
 (4) In der Satzung ist die Bildung eines geschäftsführenden Ausschusses des Gremialvorstandes und dessen Wirkungskreis zu regeln.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12143560","since":"1999-07-23","amended_by":"BGBl. I Nr. 116/1999"} -->
+<!-- {"label":"§ 48","id":"NOR40203569","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Wahlbestimmungen**
 § 48. (1) Die Vorstandsmitglieder werden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Wahlrechts der Wahlberechtigten für die Dauer von fünf Jahren gewählt. Das Wahlrecht ist persönlich auszuüben. Die Abgabe der Stimme mittels eingeschriebenen Briefes ist möglich.
@@ -580,6 +579,7 @@ nach vollständiger Vorlage der Unterlagen zu erledigen.
 (3) Hebammen sind in dem Bundesland wahlberechtigt, in dem sie ihren Beruf ausüben.
 (4) Wählbar sind alle wahlberechtigten Mitglieder.
 (5) Nähere Bestimmungen über das Wahlverfahren, insbesondere über die Ausschreibung der Wahlen, die Erfassung und Verzeichnung der Wahlberechtigten, die Wahlbehörden, die Wahlbewerbung, die Abänderung der Wahlzahl, das Abstimmungs- und Ermittlungsverfahren sowie über die Einberufung der gewählten Vorstandsmitglieder hat der Bundesminister für Gesundheit, Sport und Konsumentenschutz nach Anhörung des Österreichischen Hebammengremiums durch Verordnung zu erlassen.
+(6) Hinsichtlich der Verarbeitung personenbezogener Daten im Rahmen des Wahlverfahrens sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, (im Folgenden: DSGVO) ausgeschlossen.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12137423","since":"1994-04-29"} -->
@@ -731,6 +731,32 @@ in österreichisches Recht umgesetzt.
 
 **Verweisungen**
 § 61c. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze Bezug genommen wird, sind diese, sofern nicht anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 61d
+<!-- {"label":"§ 61d","id":"NOR40203571","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+**Datenverarbeitung**
+§ 61d. (1) Hebammen sind ermächtigt, die im Rahmen der Berufsausübung nach den Bestimmungen dieses Bundesgesetzes erforderlichen personenbezogenen Daten zum Zweck
+- 1. der Auskunftserteilung (§ 6 Abs. 4),
+- 2. der Anzeige (§ 6 Abs. 5),
+- 3. der Honorar- und Arzneimittelabrechnung (§ 7 Abs. 2 Z 3),
+- 4. der personenstandsrechtlichen Meldungen (§ 8),
+- 5. der Dokumentation (§ 9)
+unter Einhaltung der DSGVO und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, zu verarbeiten.
+(2) Das Österreichische Hebammengremium ist ermächtigt, soweit dies zur Erfüllung der in diesem Bundesgesetz übertragenen Verpflichtungen erforderlich ist, personenbezogene Daten zum Zweck
+- 1. der Information über gefälschte Berufsqualifikationen (§ 12 Abs. 7),
+- 2. der Information über Entziehung und Wiedererteilung von Berufsberechtigungen (§ 22 Abs. 2 bis 4),
+- 3. der Amtshilfe (§ 41 Abs. 1),
+- 4. der Einholung und Erteilung von Auskünften im Zusammenhang mit EWR-Berufsanerkennungen sowie der grenzüberschreitenden Gesundheitsversorgung (§ 41 Abs. 6 und 7),
+- 5. der Führung des Hebammenregisters (§§ 42 ff.)
+unter Einhaltung der DSGVO und des DSG zu verarbeiten und zu übermitteln.
+(3) Die Organe von Gebietskörperschaften und Selbstverwaltungskörpern sowie die Gerichte sind ermächtigt, soweit dies zur Erfüllung der in diesem Bundesgesetz übertragenen Verpflichtungen erforderlich ist, personenbezogene Daten zum Zweck
+- 1. der Information über die vorläufige Untersagung der Berufsausübung (§ 22a),
+- 2. der Amtshilfe (§ 41 Abs. 1),
+- 3. der Information über Verwaltungsstrafverfahren gegen und eine Erwachsenenvertretung für Berufsangehörige (§ 41 Abs. 3 bis 5)
+unter Einhaltung der DSGVO und des DSG zu übermitteln.
+(4) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 1 bis 3 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 DSGVO ausgeschlossen.
+(5) Werden Daten gemäß Abs. 1 bis 3 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 DSGVO vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40031688","since":"2002-06-26","amended_by":"BGBl. I Nr. 92/2002"} -->
