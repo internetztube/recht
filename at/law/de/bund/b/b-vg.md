@@ -1554,7 +1554,7 @@ Artikel 128. Die näheren Bestimmungen über die Einrichtung und Tätigkeit des 
 Artikel 129. Für jedes Land besteht ein Verwaltungsgericht des Landes. Für den Bund bestehen ein als Bundesverwaltungsgericht zu bezeichnendes Verwaltungsgericht des Bundes und ein als Bundesfinanzgericht zu bezeichnendes Verwaltungsgericht des Bundes für Finanzen.
 
 ## Art. 130
-<!-- {"label":"Art. 130","id":"NOR40166548","since":"2015-01-01","amended_by":"BGBl. I Nr. 101/2014"} -->
+<!-- {"label":"Art. 130","id":"NOR40201323","since":"2018-05-25","amended_by":"BGBl. I Nr. 22/2018"} -->
 
 Artikel 130. (1) Die Verwaltungsgerichte erkennen über Beschwerden
 - 1. gegen den Bescheid einer Verwaltungsbehörde wegen Rechtswidrigkeit;
@@ -1567,6 +1567,7 @@ Artikel 130. (1) Die Verwaltungsgerichte erkennen über Beschwerden
 - 2. Beschwerden wegen Rechtswidrigkeit eines Verhaltens eines Auftraggebers in den Angelegenheiten des öffentlichen Auftragswesens oder
 - 3. Streitigkeiten in dienstrechtlichen Angelegenheiten der öffentlich Bediensteten
 vorgesehen werden. In den Angelegenheiten der Vollziehung des Bundes, die nicht unmittelbar von Bundesbehörden besorgt werden, sowie in den Angelegenheiten der Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3 und 4 dürfen Bundesgesetze gemäß Z 1 nur mit Zustimmung der Länder kundgemacht werden.
+(2a) Die Verwaltungsgerichte erkennen über Beschwerden von Personen, die durch das jeweilige Verwaltungsgericht in Ausübung seiner gerichtlichen Zuständigkeiten in ihren Rechten gemäß der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) – DSGVO, ABl. Nr. L 119 vom 4. 5. 2016 S. 1, verletzt zu sein behaupten.
 (3) Außer in Verwaltungsstrafsachen und in den zur Zuständigkeit des Verwaltungsgerichtes des Bundes für Finanzen gehörenden Rechtssachen liegt Rechtswidrigkeit nicht vor, soweit das Gesetz der Verwaltungsbehörde Ermessen einräumt und sie dieses im Sinne des Gesetzes geübt hat.
 (4) Über Beschwerden gemäß Abs. 1 Z 1 in Verwaltungsstrafsachen hat das Verwaltungsgericht in der Sache selbst zu entscheiden. Über Beschwerden gemäß Abs. 1 Z 1 in sonstigen Rechtssachen hat das Verwaltungsgericht dann in der Sache selbst zu entscheiden, wenn
 - 1. der maßgebliche Sachverhalt feststeht oder
@@ -1601,13 +1602,14 @@ Artikel 132. (1) Gegen den Bescheid einer Verwaltungsbehörde kann wegen Rechtsw
 (6) In den Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde kann Beschwerde beim Verwaltungsgericht erst nach Erschöpfung des Instanzenzuges erhoben werden.
 
 ## Art. 133
-<!-- {"label":"Art. 133","id":"NOR40154584","since":"2014-08-01","amended_by":"BGBl. I Nr. 164/2013"} -->
+<!-- {"label":"Art. 133","id":"NOR40201325","since":"2018-05-25","amended_by":"BGBl. I Nr. 22/2018"} -->
 
 Artikel 133. (1) Der Verwaltungsgerichtshof erkennt über
 - 1. Revisionen gegen das Erkenntnis eines Verwaltungsgerichtes wegen Rechtswidrigkeit;
 - 2. Anträge auf Fristsetzung wegen Verletzung der Entscheidungspflicht durch ein Verwaltungsgericht;
 - 3. Kompetenzkonflikte zwischen Verwaltungsgerichten oder zwischen einem Verwaltungsgericht und dem Verwaltungsgerichtshof.
 (2) Durch Bundes- oder Landesgesetz können sonstige Zuständigkeiten des Verwaltungsgerichtshofes zur Entscheidung über Anträge eines ordentlichen Gerichtes auf Feststellung der Rechtswidrigkeit eines Bescheides oder eines Erkenntnisses eines Verwaltungsgerichtes vorgesehen werden.
+(2a) Der Verwaltungsgerichtshof erkennt über die Beschwerde einer Person, die durch den Verwaltungsgerichtshof in Ausübung seiner gerichtlichen Zuständigkeiten in ihren Rechten gemäß der DSGVO verletzt zu sein behauptet.
 (3) Rechtswidrigkeit liegt nicht vor, soweit das Verwaltungsgericht Ermessen im Sinne des Gesetzes geübt hat.
 (4) Gegen ein Erkenntnis des Verwaltungsgerichtes ist die Revision zulässig, wenn sie von der Lösung einer Rechtsfrage abhängt, der grundsätzliche Bedeutung zukommt, insbesondere weil das Erkenntnis von der Rechtsprechung des Verwaltungsgerichtshofes abweicht, eine solche Rechtsprechung fehlt oder die zu lösende Rechtsfrage in der bisherigen Rechtsprechung des Verwaltungsgerichtshofes nicht einheitlich beantwortet wird. Hat das Erkenntnis nur eine geringe Geldstrafe zum Gegenstand, kann durch Bundesgesetz vorgesehen werden, dass die Revision unzulässig ist.
 (5) Von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen sind Rechtssachen, die zur Zuständigkeit des Verfassungsgerichtshofes gehören.
