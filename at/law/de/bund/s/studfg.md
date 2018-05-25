@@ -492,7 +492,7 @@ der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 d
 (8) Gegen die Versäumung der Antragsfrist ist ein Antrag auf Wiedereinsetzung in den vorigen Stand gemäß § 71 AVG zulässig.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40202537","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 40","id":"NOR40202540","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Nachweispflichten**
 § 40. (1) Personen, deren Einkommen zur Ermittlung der sozialen Bedürftigkeit nachzuweisen ist, haben dem Beihilfenwerber die erforderlichen Nachweise zur Verfügung zu stellen oder auf Verlangen den im Studienbeihilfenverfahren tätigen Behörden die für den Anspruch auf Studienbeihilfe bedeutsamen Umstände bekanntzugeben. Ist dem Studierenden die Beibringung der notwendigen Unterlagen nicht möglich oder nicht zumutbar, sind sie auf seinen Antrag von der Studienbeihilfenbehörde beizuschaffen. Die Sozialversicherungsträger haben über Ersuchen den im Studienbeihilfenverfahren tätigen Behörden im Einzelfall die Versicherungsverhältnisse und deren Dauer sowie die Sozialversicherungsnummer von Personen, deren Einkommen zur Ermittlung der sozialen Bedürftigkeit nachzuweisen sind, bekanntzugeben, längstens jedoch aus den letzten beiden vollen Kalenderjahren vor Antragstellung. Den Trägern der Sozialversicherung ist auf Anfrage in Angelegenheiten der freiwilligen Selbstversicherung von Studierenden die Tatsache der gewährten Studienbeihilfe von den Studienbeihilfenbehörden mitzuteilen.
@@ -901,7 +901,7 @@ Studienunterstützungen (Kostenzuschüsse, Sachzuwendungen) gewähren. Für zwei
 (2) Für Studienunterstützungen ist im Bereich jedes Bundesministeriums jährlich ein Betrag von mindestens 1% der jeweiligen Aufwendungen des letzten Kalenderjahres für die Studienförderung zur Verfügung zu stellen.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40202538","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 68a","id":"NOR40202541","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **7. Abschnitt**
 **Psychologische Studierendenberatung**
@@ -917,10 +917,11 @@ Studienunterstützungen (Kostenzuschüsse, Sachzuwendungen) gewähren. Für zwei
 § 69. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat im Rahmen des Universitätsberichtes (§ 11 UG) einen Bericht über die den Studierenden an Universitäten und Universitäten der Künste zuerkannten Förderungen nach diesem Bundesgesetz zu veröffentlichen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40013597","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 70","id":"NOR40202046","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
-**Verfahren**
-§ 70. Auf Verfahren über die Zuerkennung von Studienbeihilfe, Versicherungskostenbeitrag, Studienzuschuss und Beihilfe für Auslandsstudien ist das AVG anzuwenden, soweit die §§ 39 bis 46 nichts anderes bestimmen.
+**Andere Rechtsvorschriften**
+§ 70. (1) Auf Verfahren über die Zuerkennung von Studienbeihilfe, Versicherungskostenbeitrag, Studienzuschuss und Beihilfe für Auslandsstudien ist das AVG anzuwenden, soweit die §§ 39 bis 46 nichts anderes bestimmen.
+(2) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12124032","since":"1992-09-01"} -->
@@ -1009,7 +1010,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (39) Im Studienjahr 2017/18 gelten für den Nachweis des Selbsterhalts die Voraussetzungen gemäß § 27 in der am 31. August 2017 geltenden Fassung.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40202539","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 76","id":"NOR40202542","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Vollziehung**
 § 76. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
@@ -1084,3 +1085,9 @@ Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1
 **(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 7, 26, 30, 31 und 32, BGBl. Nr. 305/1992)**
 (1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Anm.: richtig: Art. 71) (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
 (2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40213511","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+
+**Anhang 27: Datenschutz-Folgenabschätzung zu § 40 StudFG**
+(Anm.: als PDF dokumentiert)
