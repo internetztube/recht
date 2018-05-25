@@ -32,6 +32,14 @@ language_status: "official"
 - 6. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11,
 in österreichisches Recht umgesetzt.
 
+## § 1b
+<!-- {"label":"§ 1b","id":"NOR40203695","since":"2018-05-25"} -->
+
+**Verarbeitung personenbezogener Daten**
+§ 1b. (1) Personenbezogene Daten dürfen nach diesem Bundesgesetz nur zu Zwecken, die in diesem Bundesgesetz festgelegt sind, unter Einhaltung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, verarbeitet werden.
+(2) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 1 sind die Rechte un Pflichten gemäß Art. 13, 14, 18 und 21 Datenschutz-Grundverordnung ausgeschlossen.
+(3) Werden Daten gemäß Abs. 1 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, dürfen die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 Datenschutz-Grundverordnung vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40161830","since":"2014-04-25"} -->
 
@@ -186,7 +194,7 @@ in österreichisches Recht umgesetzt.
 (4) Die Vornahme der gemäß Abs. 1 und 3 verbotenen Tätigkeiten ist auch sonstigen physischen und juristischen Personen untersagt.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40161798","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 16a","id":"NOR40203692","since":"2018-05-25"} -->
 
 **Dokumentationspflicht**
 § 16a. (1) Der Psychotherapeut hat über jede von ihm gesetzte psychotherapeutische Maßnahme Aufzeichnungen zu führen. Die Dokumentation hat insbesondere folgende Inhalte, sofern sie Gegenstand der Behandlung oder für diese bedeutsam geworden sind, zu umfassen:
@@ -201,7 +209,7 @@ in österreichisches Recht umgesetzt.
 - 9. Einsichtnahmen in die Dokumentation sowie
 - 10. Begründung der Verweigerungen der Einsichtnahme in die Dokumentation.
 (2) Dem Behandelten oder seinem gesetzlichen Vertreter sind unter besonderer Bedachtnahme auf die therapeutische Beziehung auf Verlangen alle Auskünfte über die gemäß Abs. 1 geführte Dokumentation sowie Einsicht in die Dokumentation zu gewähren oder gegen Kostenersatz die Herstellung von Abschriften zu ermöglichen, soweit diese das Vertrauensverhältnis zum Behandelten nicht gefährden.
-(3) Die Dokumentation ist mindestens zehn Jahre ab Beendigung der psychotherapeutischen Leistungen aufzubewahren. Die Führung und Aufbewahrung in geeigneter automationsunterstützter Form ist zulässig. Der Behandelte hat das Recht auf Richtigstellung unrichtiger Daten. Bei Erlöschen der Berufstätigkeit ist die Dokumentation von außerhalb von Einrichtungen tätig gewesenen Berufsangehörigen für die der Aufbewahrungspflicht entsprechende Dauer aufzubewahren.
+(3) Die Dokumentation ist mindestens zehn Jahre ab Beendigung der psychotherapeutischen Leistungen aufzubewahren. Die Führung und Aufbewahrung in geeigneter automationsunterstützter Form ist zulässig. Bei Erlöschen der Berufstätigkeit ist die Dokumentation von außerhalb von Einrichtungen tätig gewesenen Berufsangehörigen für die der Aufbewahrungspflicht entsprechende Dauer aufzubewahren.
 (4) Im Falle des Todes von außerhalb von Einrichtungen tätig gewesenen Psychotherapeuten ist der Erbe oder sonstige Rechtsnachfolger unter Wahrung des Datenschutzes verpflichtet, die Dokumentation über psychotherapeutische Leistungen für die der Aufbewahrungspflicht entsprechende Dauer gegen Kostenersatz
 - 1. einem vom verstorbenen Berufsangehörigen rechtzeitig dem Bundesministerium für Gesundheit schriftlich benannten, außerhalb einer Einrichtung tätigen Berufsangehörigen, der in diese Benennung und Pflichtenübernahme schriftlich eingewilligt hat, oder
 - 2. sofern diese Erfordernisse nicht vorliegen, vom Bundesministerium für Gesundheit zu bestimmenden Dritten
@@ -222,10 +230,10 @@ zu übermitteln.
 (6) Der Psychotherapeut hat dem Patienten, dessen gesetzlichen Vertreter oder dessen Vorsorgebevollmächtigten oder Personen, die von der behandelten Person als auskunftsberechtigt benannt wurden, auf Nachfrage Auskunft über die abgeschlossene Berufshaftpflichtversicherung (Abs. 1 bis 3), insbesondere den Versicherer, zu erteilen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40179739","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 17","id":"NOR40203693","since":"2018-05-25"} -->
 
 **Psychotherapeutenliste**
-§ 17. (1) Der Bundeskanzler hat zur Wahrung des öffentlichen Interesses an einer geordneten Erfassung eine Liste der zur selbständigen Ausübung der Psychotherapie berechtigten Personen zu führen (Psychotherapeutenliste).
+§ 17. (1) Der Bundeskanzler hat zur Wahrung des öffentlichen Interesses an einer geordneten Erfassung eine elektronische Liste der zur selbständigen Ausübung der Psychotherapie berechtigten Personen zu führen (Psychotherapeutenliste).
 (2) Die im Abs. 1 genannten Personen haben sich vor Aufnahme der selbständigen Ausübung der Psychotherapie beim Bundeskanzleramt zur Eintragung in die Psychotherapeutenliste anzumelden und die erforderlichen Personal- und Ausbildungsnachweise vorzulegen.
 (3) Der Nachweis der für die Erfüllung der Berufspflichten eines Psychotherapeuten erforderlichen gesundheitlichen Eignung ist durch ein ärztliches Zeugnis zu erbringen. Der Nachweis der Vertrauenswürdigkeit ist durch eine Strafregisterbescheinigung zu erbringen, in der keine Verurteilung aufscheint, die eine verläßliche Berufsausübung nicht erwarten läßt. Das ärztliche Zeugnis und die Strafregisterbescheinigung dürfen im Zeitpunkt der Anmeldung zur Eintragung nicht älter als drei Monate sein.
 (3a) Der Nachweis der für die Berufsausübung erforderlichen Sprachkenntnisse ist durch ein Zertifikat über die erfolgreich abgelegte Sprachprüfung in der deutschen Sprache in der Niveaustufe C2 gemäß dem Gemeinsamen Europäischen Referenzrahmen für Sprachen des Europarats zu erbringen, sofern sich die für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache nicht nachweislich aus den vorgelegten Personal- und Ausbildungsnachweisen ergeben. Der Nachweis der Sprachkenntnisse kann entfallen, wenn eine der folgenden Voraussetzungen erfüllt ist:
@@ -236,6 +244,7 @@ zu übermitteln.
 (4) In der Anmeldung zur Eintragung sind insbesondere die psychotherapeutische Ausbildungseinrichtung, bei der das psychotherapeutische Fachspezifikum absolviert worden ist, im Hinblick auf die Zusatzbezeichnung, der in Aussicht genommene Berufssitz bei freiberuflicher Tätigkeit oder auch der in Aussicht genommene Dienstort bei einer Tätigkeit im Rahmen eines Arbeitsverhältnisses anzuführen.
 (5) Wer zur selbständigen Ausübung der Psychotherapie berechtigt ist, ist vom Bundeskanzler nach Anhörung des Psychotherapiebeirates in die Psychotherapeutenliste als Psychotherapeut einzutragen. Der Bundeskanzler hat Personen, die die Voraussetzungen nicht erfüllen, die Eintragung mit Bescheid zu versagen.
 (6) Der Bundesminister für Gesundheit hat im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
+(7) Die Daten aus der Psychotherapeutenliste sind bis zum Ablauf von zehn Jahren nach der Streichung aus dieser aufzubewahren.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40161844","since":"2014-04-25"} -->
