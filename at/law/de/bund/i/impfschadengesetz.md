@@ -67,13 +67,15 @@ zu leisten.
 (4) Eine Entschädigung nach Abs. 2 oder 3 steht einer Entschädigung für später hervorkommende Dauerfolgen nicht entgegen und ist auf eine solche nicht anzurechnen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40149327","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40202401","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 3. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 59/2013)
 (2) Über Ansprüche auf Entschädigung nach diesem Bundesgesetz entscheidet das Bundesamt für Soziales und Behindertenwesen.
-(3) Soweit dieses Bundesgesetz nicht Abweichendes bestimmt, sind die §§ 2, 31a, 54 bis 60, 65 bis 67, 69 bis 72, 73a, 82, 83 Abs. 1, 85 Abs. 1 erster Satz und Abs. 2, 86, 87, 87a Abs. 1 bis 3, 87b, 88, 88a, 92 bis 94a und 98a Abs. 7 und 8 HVG sinngemäß anzuwenden.
-(4) Der Bundesminister für Arbeit und Soziales hat den für den Bereich des ASVG festgesetzten Anpassungsfaktor auch für den Bereich dieses Bundesgesetzes durch Verordnung für verbindlich zu erklären. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden. § 46b HVG ist sinngemäß anzuwenden. Die jährliche Anpassung ist auch hinsichtlich des im § 2a Abs. 2 genannten Betrages vorzunehmen.
+(3) Soweit dieses Bundesgesetz nicht Abweichendes bestimmt, sind die §§ 2, 31a, 54 bis 60, 65 bis 67, 69 bis 72, 73a, 82, 83 Abs. 1, 85 Abs. 1 erster Satz und Abs. 2, 86, 87, 88, 88a, 92 bis 94a und 98a Abs. 7 und 8 HVG sinngemäß anzuwenden. Die §§ 5 und 6 des Heeresentschädigungsgesetzes, BGBl. I Nr. 162/2015, sind sinngemäß mit der Maßgabe anzuwenden, dass an die Stelle der Allgemeinen Unfallversicherungsanstalt das Bundesamt für Soziales und Behindertenwesen tritt und die Mitwirkungspflicht sich nicht auf die militärischen Dienststellen bezieht.
+(4) Der Bundesminister für Arbeit und Soziales hat den für den Bereich des ASVG festgesetzten Anpassungsfaktor auch für den Bereich dieses Bundesgesetzes durch Verordnung für verbindlich zu erklären. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden. § 46b HVG ist sinngemäß anzuwenden. Die jährliche Anpassung ist auch hinsichtlich des im § 2a Abs. 2 genannten Betrages vorzunehmen. (Anm. 1)
 (5) Zur Wertsicherung der Renten kann Beziehern von Versorgungsleistungen nach diesem Bundesgesetz ohne Anspruch auf eine einkommensabhängige Leistung ein Wertausgleich entsprechend der Bestimmung des § 299a des Allgemeinen Sozialversicherungsgesetzes gewährt werden.
+(___________________
+Anm. 1: gemäß BGBl. II Nr. 419/2022 Anpassungsfaktor für 2023: 1,058)
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12131782","since":"1973-08-01"} -->
