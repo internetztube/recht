@@ -259,7 +259,7 @@ language_status: "official"
 § 23. Zur längerfristigen Planung ist vom Bundesminister für auswärtige Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen ein Dreijahresprogramm der österreichischen Entwicklungspolitik zu erstellen und nach Anhörung der ADA (§ 6) und des Beirates (§ 21) jährlich der Bundesregierung vorzulegen und dem Nationalrat zur Kenntnisnahme zu übermitteln. Das Programm hat alle öffentlichen Entwicklungsleistungen des Bundes (§ 2 Abs. 1), die Schwerpunkte der Entwicklungszusammenarbeit sowie die dafür jeweils erforderliche Finanzierung anzuführen. Ferner sind darin die Leitlinien für die Mitwirkung des Bundes an der Entwicklungszusammenarbeit der Europäischen Union und in den einschlägigen internationalen Organisationen und Finanzinstitutionen festzulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40043443","since":"2003-08-15","amended_by":"BGBl. I Nr. 65/2003"} -->
+<!-- {"label":"§ 24","id":"NOR40203290","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **V. Teil**
 **Schlussbestimmungen**
@@ -267,8 +267,8 @@ language_status: "official"
 (2) Zum Zwecke der Rechnungs- und Gebarungskontrolle der nach diesem Bundesgesetz vorgenommenen Ausgaben- und Einnahmengebarung des Bundes dürfen nach Maßgabe des Rechnungshofgesetzes 1948, BGBl. Nr. 144 in der jeweils geltenden Fassung, dem Rechnungshof personenbezogene Daten in dem für die Wahrnehmung der Kontrollaufgaben notwendigen Ausmaß übermittelt werden.
 (3) In Fällen gemeinsamer Finanzierung (Kofinanzierung) dürfen personenbezogene Daten auch dem Kofinanzierungspartner übermittelt werden, soweit dies eine wesentliche Voraussetzung zur Wahrnehmung der in den der Kofinanzierung zugrunde liegenden Vereinbarungen enthaltenen Kontrollrechte der Kofinanzierungspartner bildet.
 (4) Desgleichen dürfen personenbezogene Daten über ein Förderungs- bzw. Auftragsverhältnis im erforderlichen Umfang an Institutionen übermittelt werden, die an der Vorbereitung, Durchführung oder Evaluierung des Projektes mitzuwirken haben.
-(5) Die Zulässigkeit der Übermittlung personenbezogener Daten zu anderen Zwecken, insbesondere im Rahmen der Öffentlichkeits- und Informationsarbeit, richtet sich nach den Bestimmungen des Datenschutzgesetzes 2000, BGBl. I Nr. 165 in der jeweils geltenden Fassung.
-(6) Die Tätigkeit der ADA gemäß Teil II Abschnitt 2 ist dem öffentlichen Bereich im Sinne des § 5 Abs. 1 und 2 des Datenschutzgesetzes 2000 zuzurechnen. Die Verwendung von Daten durch die ADA als Dienstleister ist an die Weisungen des Bundesministers für auswärtige Angelegenheiten gebunden.
+(5) Die Zulässigkeit der Übermittlung personenbezogener Daten zu anderen Zwecken, insbesondere im Rahmen der Öffentlichkeits- und Informationsarbeit, richtet sich nach den Bestimmungen der Verordnung (EU) Nr. 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, (im Folgenden: DSGVO) und nach den Bestimmungen des Datenschutzgesetzes, BGBl. I Nr. 165/1999, in der jeweils geltenden Fassung.
+(6) Die Tätigkeit der ADA gemäß Teil II Abschnitt 2 ist dem öffentlichen Bereich im Sinne des § 26 Abs. 1 Z 2 des Datenschutzgesetzes zuzurechnen. Die Verarbeitung von personenbezogene Daten durch die ADA als Auftragsverarbeiter ist an die Weisungen des Bundesministers für auswärtige Angelegenheiten gebunden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40043444","since":"2003-08-15","amended_by":"BGBl. I Nr. 65/2003"} -->
