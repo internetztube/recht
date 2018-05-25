@@ -13,7 +13,7 @@ language_status: "official"
 # Austria Wirtschaftsservice-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40202214","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40202215","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Errichtung durch Verschmelzung zur Neugründung**
 § 1. (1) Die Finanzierungsgarantie-Gesellschaft mit beschränkter Haftung und die BÜRGES Förderungsbank Gesellschaft mit beschränkter Haftung (im Folgenden: die übertragenden Gesellschaften) werden mit Wirksamkeit zum 31. Dezember 2001 (Tagesablauf) unter Ausschluss der Abwicklung durch Übertragung der Vermögen dieser Gesellschaften mit allen Rechten und Pflichten im Wege der Gesamtrechtsnachfolge auf die Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung (im Folgenden: die Gesellschaft) mit dem Sitz in Wien gegen Gewährung sämtlicher Geschäftsanteile an den Bund verschmolzen [§ 96 Abs. 1 Z 2 des Gesetzes über Gesellschaften mit beschränkter Haftung (GmbHG), RGBl. Nr. 58/1906]. Die Generalversammlungen der übertragenden Gesellschaften haben dazu den Gesellschaftsvertrag der Gesellschaft zu beschließen; mit diesen Beschlussfassungen ist die Gesellschaft mit Wirkung zum 1. Jänner 2002 errichtet. Verschmelzungsbeschlüsse der Generalversammlungen der übertragenden Gesellschaften sind nicht erforderlich.
@@ -115,6 +115,12 @@ Dies gilt auch für Sonderzahlungen.
 (3) Anwartschaften auf Abfertigungen und Jubiläumszuwendungen von Arbeitnehmern gemäß Abs. 1 werden von der Gesellschaft übernommen.
 (4) Für die Befriedigung der bezugsrechtlichen Ansprüche der in Abs. 1 genannten Bediensteten hat der Bund wie ein Ausfallsbürge (§ 1356 des Allgemeinen Bürgerlichen Gesetzbuches) zu haften. Die Höhe der Haftung ist mit jenem Betrag begrenzt, der sich am 30. September 2002 aus der für den Bediensteten maßgeblich gewesenen besoldungsrechtlichen Stellung unter Berücksichtigung seiner Verwendung zu diesem Zeitpunkt ergibt, zuzüglich der nach diesem Zeitpunkt zurückgelegten Dienstzeit, der vorgesehenen regelmäßigen Vorrückungen und allgemeinen Gehaltserhöhungen.
 (5) Dem zum Zeitpunkt der Erlangung der Rechtspersönlichkeit der Gesellschaft eingerichteten Dienststellenausschuss kommt hinsichtlich der in § 8 Abs. 1 genannten Bediensteten bis zur Konstituierung des ersten gewählten Betriebsrates die Funktion des Betriebsrates im Sinne des ArbVG zu.
+
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40201606","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+
+**Personal**
+§ 8a. Im Anwendungsbereich dieses Bundesgesetzes erstreckt sich die Straffreiheit gemäß § 30 Abs. 5 des Datenschutzgesetzes, BGBl. I Nr. 165/1999, – im Rahmen des konkreten Auftrages – jedenfalls auch auf die Auftragsverarbeiter der Gesellschaft.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40102407","since":"2008-10-31","amended_by":"BGBl. I Nr. 137/2008"} -->
