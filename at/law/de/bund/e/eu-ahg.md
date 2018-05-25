@@ -282,10 +282,10 @@ Die ersuchende Behörde übermittelt, soweit bekannt, Name und Anschrift jeder P
 - 4. das betroffene Drittland sich zu der Zusammenarbeit verpflichtet hat, die für den Nachweis der Unregelmäßigkeit oder der Rechtswidrigkeit von mutmaßlich gegen die Steuervorschriften verstoßenden oder ihnen zuwiderlaufenden Transaktionen erforderlich ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40144738","since":"2013-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40205409","since":"2018-05-25","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Datenschutz**
-§ 19. Bei der Vollziehung dieses Bundesgesetzes ist das Datenschutzgesetz 2000 (DSG 2000), BGBl. I Nr. 165/1999, anzuwenden. Die nach dem DSG 2000 bestehenden Melde-, Informations- und Auskunftspflichten (§§ 17 Abs. 3, 24 Abs. 4 und 26 Abs. 2 DSG 2000) bestehen insoweit nicht, soweit dies zum Schutz wichtiger außenpolitischer, wirtschaftlicher oder finanzieller Interessen der Republik Österreich oder der Europäischen Union erforderlich ist.
+§ 19. Bei der Vollziehung dieses Bundesgesetzes bestehen die Informationspflichten gemäß Art. 13 und 14 DSGVO sowie das Auskunftsrecht gemäß Art. 15 DSGVO insoweit nicht, soweit dies zum Schutz wichtiger außenpolitischer, wirtschaftlicher oder finanzieller Interessen der Republik Österreich, eines anderen Mitgliedstaats oder der Europäischen Union geeignet, erforderlich und angemessen ist.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40144739","since":"2013-01-01"} -->
