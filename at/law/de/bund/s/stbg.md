@@ -449,15 +449,24 @@ die Staatsbürgerschaft verliert, es sei denn der andere Elternteil ist weiterhi
 (2) Örtlich zuständig ist jene Landesregierung, in deren Bereich die Person, auf die sich der Bescheid bezieht, ihren Hauptwohnsitz hat, sonst die Landesregierung, in deren Bereich die Evidenzstelle (§ 49 Abs. 2) liegt. Die Zuständigkeit zur Erstreckung der Verleihung richtet sich nach der Zuständigkeit zur Verleihung der Staatsbürgerschaft.
 
 ## § 39a
-<!-- {"label":"§ 39a","id":"NOR40112637","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 39a","id":"NOR40202995","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-§ 39a. (1) Die Behörden nach diesem Bundesgesetz dürfen personenbezogene Daten nur verwenden und speichern, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist.
-(2) Die nach diesem Bundesgesetz zuständigen Behörden und Berufsvertretungsbehörden sind ermächtigt, Fremde, die die österreichische Staatsbürgerschaft beantragen, gemäß § 5 Abs. 3 erkennungsdienstlich zu behandeln.
-(3) Die §§ 64 Abs. 1 bis 5, 65 Abs. 4 und 5 erster Satz sowie § 73 Abs. 7 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, gelten.
-(4) Die Behörde hat einen Fremden, den sie einer erkennungsdienstlichen Behandlung zu unterziehen hat, unter Bekanntgabe des maßgeblichen Grundes formlos hiezu aufzufordern. Kommt der Betroffene der Aufforderung nicht nach, ist er schriftlich, unter Hinweis auf die Folgen einer mangelnden Mitwirkung, ein weiteres Mal zur Vornahme der erkennungsdienstlichen Behandlung aufzufordern.
-(5) Die Behörden des Bundes, der Länder und Gemeinden, die Geschäftsstellen des Arbeitsmarktservice, sowie die Träger der Sozialversicherung, die rechtmäßig über Daten verfügen, sind ermächtigt und auf Anfrage verpflichtet, der Staatsbürgerschaftsbehörde diese Daten zu übermitteln, sofern diese für ein Verfahren zur Erteilung oder dem Verlust der Staatsbürgerschaft benötigt werden. Eine Verweigerung der Auskunft ist nicht zulässig. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
-(6) Die Behörden nach diesem Bundesgesetz sind verpflichtet, personenbezogene Daten dem Bundesminister für Inneres im Einzelfall auf begründete Anfrage zur Verfügung zu stellen, soweit diese zur Erfüllung der ihm übertragenen Aufgaben erforderlich sind.
-(7) Erkennungsdienstliche Daten (§ 5 Abs. 3) sind von Amts wegen zu löschen, wenn
+§ 39a. (1) Die Behörden nach diesem Bundesgesetz dürfen personenbezogene Daten nur verarbeiten, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist.
+(2) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 DSGVO sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 DSGVO. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
+(3) Eine Auskunftserteilung gemäß Art. 15 DSGVO zur Verarbeitung personenbezogener Daten nach diesem Bundesgesetz hat zu unterbleiben, soweit dies
+- 1. zum Schutz der nationalen Sicherheit und Landesverteidigung,
+- 2. zum Schutz der öffentlichen Sicherheit,
+- 3. zum Schutz der verfassungsmäßigen Einrichtungen der Republik Österreich,
+- 4. zum Schutz der Betroffenen oder der Rechte und Freiheiten anderer Personen oder
+- 5. aus sonstigen wichtigen Zielen des allgemeinen öffentlichen Interesses
+notwendig und verhältnismäßig ist.
+(4) Im Falle einer Nichterteilung der Auskunft gemäß Abs. 3 hat der Verantwortliche den Betroffenen schriftlich über diese und die dafür maßgeblichen Gründe zu informieren, es sei denn, die Erteilung dieser Information würde den in Abs. 3 genannten Zwecken zuwiderlaufen. Diesfalls sind die für die Nichterteilung der Auskunft maßgeblichen Gründe mit Aktenvermerk festzuhalten.
+(5) Die nach diesem Bundesgesetz zuständigen Behörden und Berufsvertretungsbehörden sind ermächtigt, Fremde, die die österreichische Staatsbürgerschaft beantragen, gemäß § 5 Abs. 3 erkennungsdienstlich zu behandeln. Zur Durchführung der erkennungsdienstlichen Behandlung dürfen nur geeignete und besonders geschulte Bedienstete, welche der Verschwiegenheitspflicht unterliegen, ermächtigt werden. Die erkennungsdienstliche Behandlung hat unter Achtung der Menschenwürde und mit möglichster Schonung der Person zu erfolgen.
+(6) Die §§ 64 Abs. 1 bis 5, 65 Abs. 4 und 73 Abs. 7 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, gelten mit der Maßgabe, dass an die Stelle der Sicherheitsbehörden die nach diesem Bundesgesetz zuständigen Behörden und Berufsvertretungsbehörden treten.
+(7) Die Behörde hat einen Fremden, den sie einer erkennungsdienstlichen Behandlung zu unterziehen hat, unter Bekanntgabe des maßgeblichen Grundes formlos hiezu aufzufordern. Kommt der Betroffene der Aufforderung nicht nach, ist er schriftlich, unter Hinweis auf die Folgen einer mangelnden Mitwirkung, ein weiteres Mal zur Vornahme der erkennungsdienstlichen Behandlung aufzufordern.
+(8) Die Behörden des Bundes, der Länder und Gemeinden, die Geschäftsstellen des Arbeitsmarktservice, sowie die Träger der Sozialversicherung, die rechtmäßig über Daten verfügen, sind ermächtigt und auf Anfrage verpflichtet, der Staatsbürgerschaftsbehörde diese Daten zu übermitteln, sofern diese für ein Verfahren zur Erteilung oder dem Verlust der Staatsbürgerschaft benötigt werden. Eine Verweigerung der Auskunft ist nicht zulässig. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
+(9) Die Behörden nach diesem Bundesgesetz sind verpflichtet, personenbezogene Daten dem Bundesminister für Inneres im Einzelfall auf begründete Anfrage zur Verfügung zu stellen, soweit diese zur Erfüllung der ihm übertragenen Aufgaben erforderlich sind.
+(10) Erkennungsdienstliche Daten (§ 5 Abs. 3) sind von Amts wegen zu löschen, wenn
 - 1. der Tod des Betroffenen bekannt wird, oder
 - 2. seit der Verleihung der Staatsbürgerschaft sechs Jahre vergangen sind.
 
@@ -589,11 +598,11 @@ jede von ihr in Angelegenheiten der Staatsbürgerschaft ausgestellte Bestätigun
 § 56. Alle natürlichen Personen, alle Behörden und Ämter und die für die wirtschaftlichen, administrativen und technischen Angelegenheiten verantwortlichen Leiter der Krankenanstalten sind verpflichtet, den Gemeinden (Gemeindeverbänden) die von diesen verlangten, für die Staatsbürgerschaftsevidenz erforderlichen Auskünfte, wenn notwendig an Hand von amtlichen Urkunden, vollständig und wahrheitsgetreu zu erteilen.
 
 ## § 56a
-<!-- {"label":"§ 56a","id":"NOR40154211","since":"2013-11-01","amended_by":"BGBl. I Nr. 136/2013"} -->
+<!-- {"label":"§ 56a","id":"NOR40202996","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **ABSCHNITT Va**
 **Zentrales Staatsbürgerschaftsregister (ZSR)**
-§ 56a. (1) Die Evidenzstellen sind ermächtigt, zu Staatsbürgern
+§ 56a. (1) Die Evidenzstellen sind als gemeinsam Verantwortliche gemäß Art. 4 Z 7 der Verordnung (EU) Nr. 679/2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DatenschutzGrundverordnung), ABl. L 119 vom 04.05.2016 S. 1, in der geltenden Fassung (DSGVO), ermächtigt, zu Staatsbürgern
 - 1. Namen;
 - 2. Geburtsdaten;
 - 3. Geschlecht;
@@ -604,19 +613,21 @@ jede von ihr in Angelegenheiten der Staatsbürgerschaft ausgestellte Bestätigun
 - 8. bereichsspezifische Personenkennzeichen (bPK, §§ 9 ff E-GovG);
 - 9. akademische Grade und Standesbezeichnungen sowie
 - 10. sonstige Umstände, die für den Erwerb, Verlust oder die Beibehaltung der Staatsbürgerschaft erforderlich sind,
-in einem Informationsverbundsystem (§ 4 Z 13 des Datenschutzgesetzes 2000 – DSG 2000, BGBl. I Nr. 165/1999) gemeinsam zu verarbeiten (Zentrales Staatsbürgerschaftsregister).
-(2) Der Bundesminister für Inneres übt sowohl die Funktion des Betreibers gemäß § 50 DSG 2000 als auch die eines Dienstleisters im Sinne des § 4 Z 5 DSG 2000 für diese Datenanwendung aus. In dieser Funktion hat er datenqualitätssichernde Maßnahmen zu setzen, wie insbesondere Hinweise auf eine mögliche Identität zweier ähnlicher Datensätze oder die Schreibweise von Adressen zu geben. Staatsbürgerschaftsbehörden haben dem Bundesminister für Inneres für die Zwecke des ZSR ihre Staatsbürgerschaftsdaten zu überlassen.
+gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Daten in der Datenverarbeitung Zugriff hat, die dieser von den anderen Verantwortlichen zur Verfügung gestellt wurden (Zentrales Staatsbürgerschaftsregister).
+(1a) Die Erfüllung von Auskunfts-, Informations-, Berichtigungs-, Löschungs- und sonstigen Pflichten nach den Bestimmungen der DSGVO obliegt jedem Verantwortlichen nur gegenüber jenen Betroffenen, für die er gemäß § 49 Abs. 2 Evidenzstelle ist. Nimmt ein Betroffener unter Nachweis seiner Identität ein Recht nach der DSGVO gegenüber einem gemäß dem ersten Satz unzuständigen Verantwortlichen in Bezug auf Daten gemäß Abs. 1 wahr, ist er an den zuständigen Verantwortlichen zu verweisen.
+(2) Der Bundesminister für Inneres übt die Funktion des Auftragsverarbeiters gemäß Art. 4 Z 8 in Verbindung mit Art. 28 Abs. 1 DSGVO aus. Er ist in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen. Zudem ist er berechtigt, weitere Auftragsverarbeiter in Anspruch zu nehmen. Staatsbürgerschaftsbehörden haben dem Bundesminister für Inneres für die Zwecke des ZSR ihre Staatsbürgerschaftsdaten zu übermitteln.
 
 ## § 56b
-<!-- {"label":"§ 56b","id":"NOR40146985","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
+<!-- {"label":"§ 56b","id":"NOR40202997","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 56b. (1) Die Evidenzstellen sind berechtigt, die im ZSR verarbeiteten Daten zu verwenden und Auskünfte daraus zu erteilen. Zur Vollziehung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben sind die österreichischen Berufskonsulate und österreichischen diplomatischen Vertretungsbehörden berechtigt, die im ZSR verarbeiteten Daten zu ermitteln und für diese Zwecke weiterzuverarbeiten.
 (2) Der Bundesminister für Inneres hat die ihm überlassenen Staatsbürgerschaftsdaten weiter zu verarbeiten und deren Auswählbarkeit aus der gesamten Menge der gespeicherten Daten nach Namen der Eingetragenen oder nach dem Namen in Kombination mit einem weiteren Datum nach § 56a Abs. 1 vorzusehen.
 (3) Für Zwecke der ordnungsgemäßen Führung der Daten kann die Auswählbarkeit auch nach anderen Kriterien vorgenommen werden. Für Zwecke der Sicherheitspolizei und Strafrechtspflege oder, soweit dies gesetzlich vorgesehen ist, kann die Auswählbarkeit aus der gesamten Menge aller im ZSR verarbeiteten Daten auch nach anderen als in Abs. 2 genannten Kriterien vorgesehen werden (Verknüpfungsanfrage).
-(4) Staatsbürgerschaftsdaten, die im ZSR verarbeitet werden, sind 120 Jahre nach dem eingetragenen Sterbedatum des Betroffenen zu löschen. Danach sind sie dem Österreichischen Staatsarchiv zu übergeben.
+(4) Staatsbürgerschaftsdaten, die im ZSR verarbeitet werden, sind 120 Jahre nach dem eingetragenen Sterbedatum des Betroffenen zu löschen. Danach sind sie dem Österreichischen Staatsarchiv zu übermitteln.
 (5) Der Bundesminister für Inneres ist ermächtigt vorzusehen, dass die Echtheit der aus dem ZSR ausgestellten Urkunden mit Hilfe eines Codes überprüft werden kann.
-(6) Daten zur und die Änderung der Staatsangehörigkeit im ZSR werden automatisch dem ZPR zur Verfügung gestellt und aktualisiert.
+(6) Daten zur und die Änderung der Staatsangehörigkeit im ZSR werden automatisch dem Zentralen Personenstandsregister (§ 44 PStG 2013) zur Verfügung gestellt und aktualisiert.
 (7) Anstelle einer Mitteilung gemäß § 53 Z 1 kann das Amt der Landesregierung anlässlich des Erwerbs, des Verlusts, des Verzichts oder der Feststellung, der Beibehaltung und Entziehung der Staatsbürgerschaft für die zuständige Evidenzstelle die Daten gemäß § 56a Abs. 1 in das ZSR eintragen.
+(8) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
 
 ## § 56c
 <!-- {"label":"§ 56c","id":"NOR40146986","since":"2013-11-01","amended_by":"BGBl. I Nr. 16/2013"} -->
@@ -749,14 +760,14 @@ Die Anzeige ist binnen neun Monaten ab Inkrafttreten dieser Bestimmung schriftli
 (27) § 39a, § 56a Abs. 1, 1a und 2, § 56b Abs. 4, 6 und 8 sowie § 66 Abs. 1 lit. c in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40166526","since":"2014-12-30","amended_by":"BGBl. I Nr. 104/2014"} -->
+<!-- {"label":"§ 66","id":"NOR40202999","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Vollziehung**
 § 66. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. soweit sie dem Bund zukommt, hinsichtlich
   - a) des § 10 Abs. 6 die Bundesregierung;
   - b) des § 7a Abs. 3, § 19 Abs. 3, § 27 Abs. 2 letzter Satz, § 28 Abs. 4 letzter Satz, § 29 Abs. 2 letzter Satz sowie § 53 Z 2 und 3 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Inneres;
-  - c) der §§ 39a Abs. 2, 41 Abs. 2, 53 Z 4, 56b Abs. 1 zweiter Satz sowie § 58c Abs. 3 der Bundesminister für Europa, Integration und Äußeres im Einvernehmen mit dem Bundesminister für Inneres;
+  - c) der §§ 39a Abs. 5, 41 Abs. 2, 53 Z 4, 56b Abs. 1 zweiter Satz sowie § 58c Abs. 3 der Bundesminister für Europa, Integration und Äußeres im Einvernehmen mit dem Bundesminister für Inneres;
   - d) (Anm.: aufgehoben durch BGBl. I Nr. 136/2013)
   - e) des § 58c Abs. 4 der Bundesminister für Finanzen;
   - f) der übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für Inneres;
