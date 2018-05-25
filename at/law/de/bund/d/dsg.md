@@ -486,11 +486,10 @@ Es ist in allen Fällen, in welchen keine Auskunft erteilt wird – also auch we
 ## Art. 2 § 35
 <!-- {"label":"Art. 2 § 35","id":"NOR40201343","since":"2018-05-25","amended_by":"BGBl. I Nr. 23/2018"} -->
 
-**7. Abschnitt**
-**Kontrollorgane**
-**Datenschutzbehörde und Datenschutzrat**
-§ 35. (1) Zur Wahrung des Datenschutzes sind nach den näheren Bestimmungen dieses Bundesgesetzes – unbeschadet der Zuständigkeit des Bundeskanzlers und der ordentlichen Gerichte – die Datenschutzbehörde und der Datenschutzrat berufen.
-(2) (Verfassungsbestimmung) Die Datenschutzbehörde übt ihre Befugnisse auch gegenüber den in Art. 19 BVG bezeichneten obersten Organen der Vollziehung aus.
+**5. Abschnitt**
+**Besondere Befugnisse der Datenschutzbehörde**
+§ 35. (1) Die Datenschutzbehörde ist nach den näheren Bestimmungen der DSGVO und dieses Bundesgesetzes zur Wahrung des Datenschutzes berufen.
+(2) (Verfassungsbestimmung) Die Datenschutzbehörde übt ihre Befugnisse auch gegenüber den in Art. 19 BVG bezeichneten obersten Organen der Vollziehung sowie gegenüber den obersten Organen gemäß Art. 30 Abs. 3 bis 6, 125, 134 Abs. 8 und 148h Abs. 1 und 2 B-VG im Bereich der diesen zustehenden Verwaltungsangelegenheiten aus.
 
 ## Art. 2 § 36
 <!-- {"label":"Art. 2 § 36","id":"NOR40201409","since":"2018-05-25","amended_by":"BGBl. I Nr. 24/2018"} -->
