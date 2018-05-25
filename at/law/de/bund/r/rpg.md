@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke umfassen Frauen und Männer gleichermaßen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40189302","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40202313","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Zulassung zur Gerichtspraxis**
 § 2. (1) Auf die Zulassung zur Gerichtspraxis besteht in dem Ausmaß ein Rechtsanspruch, in dem die Gerichtspraxis gesetzlich als Berufs-, Ernennungs- oder Eintragungserfordernis vorgesehen ist. Die Zulassung für einen längeren Zeitraum kann nach Maßgabe der budgetären, personellen und räumlichen Möglichkeiten erfolgen.
@@ -31,7 +31,7 @@ language_status: "official"
 - 3. gegen die wegen eines Verbrechens ein Strafverfahren eingeleitet ist oder
 - 4. die für einen noch nicht abgelaufenen Zeitraum von der Gerichtspraxis ausgeschlossen wurden (§ 12 Abs. 3).
 (3) Dem Antrag auf Zulassung zur Gerichtspraxis sind ein Lebenslauf und zwei Lichtbilder der Zulassungswerberin oder des Zulassungswerbers anzuschließen. Der Antrag hat die Erklärung zu enthalten, ob die Zulassungswerberin oder der Zulassungswerber die Aufnahme in den richterlichen Vorbereitungsdienst anstrebt. Die Rechtspraktikantin oder der Rechtspraktikant kann die Erklärung, ob sie oder er die Aufnahme in den richterlichen Vorbereitungsdienst anstrebt, jederzeit schriftlich abändern.
-(3a) Die Präsidentin oder der Präsident des Oberlandesgerichtes hat die Zulassungsvoraussetzungen nach § 2 Abs. 2 zu prüfen. Sie oder er hat dabei insbesondere durch die dafür erforderliche Einsichtnahme in die Verfahrensautomation Justiz zu erheben, ob der Ausschlussgrund nach § 2 Abs. 2 Z 3 vorliegt. Die abgefragten Daten dürfen nur solange verarbeitet werden, als dies zur Zweckerreichung unbedingt erforderlich ist. Die Präsidentin oder der Präsident des Oberlandesgerichtes hat überdies eine Strafregisterauskunft gemäß § 9 des Strafregistergesetzes 1968, BGBl. Nr. 277/1968, einzuholen. Die Strafregisterauskunft ist nach ihrer Überprüfung unverzüglich zu löschen.
+(3a) Die Präsidentin oder der Präsident des Oberlandesgerichtes hat die Zulassungsvoraussetzungen nach § 2 Abs. 2 zu prüfen. Sie oder er hat dabei insbesondere durch die dafür erforderliche Einsichtnahme in die Verfahrensautomation Justiz im Rahmen einer schriftlich dokumentierten Verarbeitung zu erheben, ob der Ausschlussgrund nach § 2 Abs. 2 Z 3 vorliegt. Die abgefragten personenbezogenen Daten und besonderen Kategorien personenbezogener Daten dürfen nur solange verarbeitet werden, als dies zur Zweckerreichung unbedingt erforderlich ist. Die Präsidentin oder der Präsident des Oberlandesgerichtes hat überdies eine Strafregisterauskunft gemäß § 9 des Strafregistergesetzes 1968, BGBl. Nr. 277/1968, einzuholen und schriftlich dokumentiert zu verarbeiten. Die Strafregisterauskunft ist nach ihrer Überprüfung unverzüglich zu löschen.
 (4) Durch die Zulassung zur Gerichtspraxis und deren Ableistung wird kein Dienstverhältnis, sondern ein Ausbildungsverhältnis begründet.
 
 ## § 3
@@ -209,12 +209,6 @@ ausgebildet werden.
 **Amtsbestätigung**
 § 26. (1) Die Rechtspraktikantin oder der Rechtspraktikant hat Anspruch auf eine Amtsbestätigung über die Gerichtspraxis. Die Amtsbestätigung ist nur auf Antrag auszustellen.
 (2) In der Amtsbestätigung ist der wesentliche Inhalt des Ausbildungsausweises und der jeweiligen Beurteilungen hinsichtlich der absolvierten Ausbildungsstationen (§ 8) darzustellen.
-
-## § 26a
-<!-- {"label":"§ 26a","id":"NOR40034564","since":"2002-09-01"} -->
-
-**Automationsunterstützte Datenverarbeitung**
-§ 26a. Der Bundesminister für Justiz ist ermächtigt, die ausbildungsbezogenen und sonstigen mit dem Ausbildungsverhältnis in unmittelbarem Zusammenhang stehenden personenbezogenen Daten der Rechtspraktikanten automationsunterstützt zu verarbeiten. Soweit eine derartige Verarbeitung nicht als Standardanwendung im Sinne des § 17 Abs. 2 Z 6 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, zu melden ist, darf sie erst nach ihrer Registrierung im Datenverarbeitungsregister aufgenommen werden.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40180941","since":"2017-01-01","amended_by":"BGBl. I Nr. 39/2016"} -->
