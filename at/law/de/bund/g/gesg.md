@@ -222,7 +222,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 144/2015)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40106210","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 9","id":"NOR40203675","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Besondere Grundsätze bei der Aufgabenwahrnehmung**
 § 9. (1) Die Agentur hat bei der Wahrnehmung ihrer Aufgaben insbesondere folgende Grundsätze zu beachten:
@@ -234,6 +234,9 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (4) Wahrnehmungen, die die Vollziehung hoheitlicher Aufgaben berühren, sind auch dann zu verwerten, wenn sie bei der Ausübung nichthoheitlicher Aufgaben gewonnen wurden.
 (5) Dienststellen des Bundes, der Länder, Städte und Gemeinden und juristische Personen öffentlichen Rechts sind verpflichtet, der Agentur jene Daten zu übermitteln, die diese zur Erfüllung ihrer Aufgaben benötigt. Zum Zweck der Bekämpfung übertragbarer Krankheiten sind zur Vermeidung unmittelbar drohender schwerwiegender Gesundheitsgefährdungen auch personenbezogene Daten bekannt zu geben, wenn die Agentur im Auftrag der zur Vollziehung von Rechtsvorschriften zur Bekämpfung übertragbarer Krankheiten zuständigen Behörden dies zur Ermittlung der Infektionsquelle unbedingt benötigt.
 (6) Die Agentur ist verpflichtet, Befunde, die im Hinblick auf Rechtsvorschriften zur Bekämpfung übertragbarer Krankheiten relevant sind, sowie alle sonstigen damit zusammehängenden Informationen den zuständigen Behörden umgehend zu übermitteln.
+(7) Personenbezogene Daten dürfen nur zu Zwecken, die in diesem Bundesgesetz als Aufgaben der Agentur gemäß § 8, eines Bundesamtes gemäß §§ 6 oder 6a oder des Büros gemäß § 6b festgelegt sind, unter Einhaltung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S.1, und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, verarbeitet werden.
+(8) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 7 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 Datenschutz-Grundverordnung ausgeschlossen.
+(9) Werden Daten gemäß Abs. 7 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auch auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 Datenschutz-Grundverordnung vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40181108","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
@@ -412,13 +415,13 @@ können binnen eines Jahres nach Erlassung einer Verordnung gemäß § 19 Abs. 2
 (10) Die Bestimmungen des ArbIG finden auf die Arbeitsstätten der Agentur, die im Zusammenhang mit dem Bereich nach § 8 Abs. 2 Z 13 bis 15 stehen, erst ab 1. Jänner 2007 Anwendung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40201787","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40203676","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Schlussbestimmungen**
 § 19. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Wenn es zur Erreichung der in § 1 angeführten Ziele oder der in § 8 Abs. 1 bis 3 genannten Aufgaben erforderlich ist, kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft durch Verordnung der Agentur weitere Aufgaben, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes von Bundesanstalten oder Bundesämtern im Wirkungsbereich des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft wahrgenommen werden, übertragen.
 (3) Die §§ 2 bis 5 finden bei der Vollziehung des § 6 keine Anwendung.
-(4) Die Tätigkeit der Agentur ist dem öffentlichen Bereich gemäß § 5 Abs. 1 und 2 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, zuzurechnen.
+(4) Die Agentur ist eine öffentliche Stelle im Sinne Datenschutz-Grundverordnung.
 (5) Die Agentur gilt als Körperschaft öffentlichen Rechts im Sinne des Amtshaftungsgesetzes, BGBl. Nr. 20/1949, und des Organhaftpflichtgesetzes, BGBl. Nr. 181/1967.
 (6) Die Agentur unterliegt der Kontrolle durch den Rechnungshof und die Volksanwaltschaft.
 (7) Das Bundespensionsamt und die Bundesrechenzentrum GmbH haben Aufgaben für die Agentur auf deren Verlangen gegen Entgelt zu übernehmen.
