@@ -51,18 +51,20 @@ language_status: "official"
 (4) Die Bundesstelle für Sektenfragen ist weiters berechtigt, Aufgaben im Sinne der Abs. 1 bis 3 und nach Maßgabe des § 5 von Dritten vertraglich zu übernehmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12128002","since":"1998-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40202081","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Behandlung von Daten, Datenschutz**
-§ 5. (1 ) Zur Erfüllung ihrer Aufgabe ist die Bundesstelle für Sektenfragen berechtigt nach Maßgabe der Abs. 2 bis 7 Daten zu ermitteln, zu verarbeiten und zu übermitteln.
-(2) Die Bundesstelle für Sektenfragen ist berechtigt, bereits öffentlich zugängliche personenbezogene Daten über glaubens- oder weltanschauungsbezogene Gemeinschaften, ihre Programme und Aktivitäten sowie öffentlich zugängliche Daten über glaubens- oder weltanschauungsbezogene Aktivitäten von Einzelpersonen zu erheben und zu verarbeiten. Liegt ein begründeter Verdacht einer Gefährdung gemäß § 4 Abs. 1 vor, ist die Bundesstelle für Sektenfragen berechtigt, die erhobenen und verarbeiteten öffentlich zugänglichen personenbezogenen Daten zu übermitteln. Ansonsten ist eine Übermittlung dieser Daten zulässig, wenn kein Grund zur Annahme besteht, daß schutzwürdige Belange der davon Betroffenen überwiegen; personenbezogene Daten natürlicher Personen können in diesem Zusammenhang jedoch nur dann übermittelt werden, wenn der Betroffene die zu übermittelnden personenbezogenen Daten selbst offenkundig öffentlich gemacht hat.
-(3) Personenbezogene Daten über glaubens- oder weltanschauungsbezogene Gemeinschaften, ihre Programme und Aktivitäten, die nicht öffentlich zugänglich sind, können erhoben und verarbeitet werden, soweit sie der Bundesstelle für Sektenfragen freiwillig mitgeteilt werden oder sonst ohne jegliche Zwangsmaßnahmen rechtmäßig in ihren Besitz gelangen, wenn ein begründeter Verdacht einer Gefährdung gemäß § 4 Abs. 1 vorliegt. Das Erheben und das Verarbeiten von nicht öffentlich zugänglichen personenbezogenen Daten natürlicher Personen ist darüber hinaus nur zulässig, wenn die betreffende Person über eine bloße Mitgliedschaft hinausgehend in der betreffenden Glaubens- oder Weltanschauungsgemeinschaft aktiv mitwirkt oder als Einzelperson glaubens- oder weltanschauungsbezogene Aktivitäten setzt. Die in diesem Zusammenhang erhobenen und verarbeiteten personenbezogenen Daten dürfen nur übermittelt werden, wenn
+**Datenschutz**
+§ 5. (1) Die Bundesstelle für Sektenfragen ist berechtigt, öffentlich zugängliche personenbezogene Daten über glaubens- oder weltanschauungsbezogene Gemeinschaften, ihre Programme und Aktivitäten sowie öffentlich zugängliche Daten über glaubens- oder weltanschauungsbezogene Aktivitäten von Einzelpersonen zur Erfüllung ihrer Aufgaben gemäß § 4 zu verarbeiten. Liegt ein begründeter Verdacht einer Gefährdung gemäß § 4 Abs. 1 vor, ist die Bundesstelle für Sektenfragen berechtigt, diese verarbeiteten, öffentlich zugänglichen, personenbezogenen Daten an Organe der öffentlichen Aufsicht, an Behörden, an Einrichtungen zur Betreuung, Erziehung und zum Unterricht von Minderjährigen und an natürliche und juristische Personen, die ein berechtigtes Interesse glaubhaft gemacht haben, zu übermitteln. Ansonsten ist eine Übermittlung dieser Daten zulässig, wenn kein Grund zur Annahme besteht, dass schutzwürdige Belange der betroffenen Personen überwiegen. Personenbezogene Daten natürlicher Personen können in diesem Zusammenhang jedoch nur dann übermittelt werden, wenn die personenbezogenen Daten bereits an anderem Ort öffentlich gemacht wurden.
+(2) Personenbezogene Daten über glaubens- oder weltanschauungsbezogene Gemeinschaften, ihre Programme und Aktivitäten, die nicht öffentlich zugänglich sind, können verarbeitet werden, soweit sie der Bundesstelle für Sektenfragen freiwillig mitgeteilt werden oder sonst ohne jegliche Zwangsmaßnahmen rechtmäßig in ihren Besitz gelangen und ein begründeter Verdacht einer Gefährdung gemäß § 4 Abs. 1 vorliegt. Das Verarbeiten von nicht öffentlich zugänglichen personenbezogenen Daten natürlicher Personen ist darüber hinaus nur zulässig, wenn die betroffene Person über eine bloße Mitgliedschaft hinausgehend in der betreffenden Glaubens- oder Weltanschauungsgemeinschaft aktiv mitwirkt oder als Einzelperson glaubens- oder weltanschauungsbezogene Aktivitäten setzt. Die in diesem Zusammenhang verarbeiteten personenbezogenen Daten dürfen an Organe der öffentlichen Aufsicht, an Behörden, an Einrichtungen zur Betreuung, Erziehung und zum Unterricht von Minderjährigen und an natürliche und juristische Personen, die ein berechtigtes Interesse glaubhaft gemacht haben, übermittelt werden, wenn
 - 1. es zur Erfüllung der Aufgaben gemäß § 4 Abs. 1 erforderlich ist und
-- 2. schutzwürdige Interessen der Betroffenen an der Geheimhaltung nicht überwiegen.
-(4) Die Übermittlung personenbezogener Daten darf nur erfolgen, wenn nach vorangehender Prüfung anzunehmen ist, daß die Daten beim Empfänger nur zu dem der Übermittlung zugrundeliegenden Zweck verwendet werden.
-(5) Die Veröffentlichung personenbezogener Daten natürlicher Personen ist nur zulässig, wenn von einer Person eine unmittelbar drohende Gefahr der Verwirklichung einer strafbaren Handlung gegen die Schutzgüter gemäß § 4 Abs. 1 Z 1 bis 5, der nicht anders als durch die Veröffentlichung begegnet werden kann, ausgeht. Diese Einschränkung gilt nicht, wenn der Betroffene die zu veröffentlichenden personenbezogenen Daten selbst offenkundig öffentlich gemacht hat.
-(6) Die Speicherung der erhobenen personenbezogenen Daten ist spätestens nach zwei Jahren auf ihre Erforderlichkeit zu prüfen. Personenbezogene Daten, die für die Erfüllung der Aufgaben gemäß § 4 nicht unentbehrlich sind, sind unverzüglich zu löschen.
-(7) Sofern nicht ausdrücklich anderes angeordnet wird, finden die Bestimmungen des Datenschutzgesetzes, BGBl. Nr. 565/1978 in der jeweils geltenden Fassung, Anwendung.
+- 2. berechtigte Interessen der betroffenen Person an der Geheimhaltung nicht überwiegen.
+(3) Die Veröffentlichung personenbezogener Daten natürlicher Personen ist nur zulässig, wenn von einer Person eine unmittelbar drohende Gefahr der Verwirklichung einer strafbaren Handlung gegen die Schutzgüter gemäß § 4 Abs. 1 Z 1 bis 5, der nicht anders als durch die Veröffentlichung begegnet werden kann, ausgeht. Diese Einschränkung gilt nicht, wenn die personenbezogenen Daten bereits an anderem Ort öffentlich gemacht wurden.
+(4) Die Bundesstelle für Sektenfragen ist berechtigt, folgende personenbezogene Daten über natürliche Personen, die zur Erfüllung der Aufgaben gemäß § 4 beraten und informiert werden, zum Zwecke zielgerichteter Beratung und Information zu verarbeiten:
+- 1. Identifikationsdaten und Kontaktdaten sowie
+- 2. Zeitpunkt und Inhalt der Beratung oder Information.
+(5) Eine Übermittlung oder Veröffentlichung der personenbezogenen Daten gemäß Abs. 4 ist nicht zulässig.
+(6) Die Aufbewahrung der verarbeiteten personenbezogenen Daten ist spätestens nach zwei Jahren auf ihre Erforderlichkeit zu prüfen. Personenbezogene Daten, die für die Erfüllung der Aufgaben gemäß § 4 nicht mehr erforderlich sind, sind unverzüglich zu löschen.
+(7) Ein vom Datenschutzrat einzusetzender Arbeitsausschuss ist berechtigt, Einschau in die bei der Bundesstelle für Sektenfragen vorhandenen Unterlagen zu halten.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12128003","since":"1998-09-01"} -->
@@ -104,17 +106,17 @@ language_status: "official"
 § 9. Die Bundesstelle für Sektenfragen hat für jedes Kalenderjahr einen Rechnungsabschluß in Form der Jahresbilanz und der Gewinn- und Verlustrechnung sowie einen Geschäftsbericht nach den Grundsätzen eines ordentlichen Kaufmannes zu erstellen. Der Geschäftsbericht hat einen umfassenden Bericht über die Tätigkeit der Bundesstelle für Sektenfragen zu enthalten. Der Rechnungsabschluß und der Geschäftsbericht sind bis spätestens 30. April des Folgejahres dem Bundesminister für Umwelt, Jugend und Familie vorzulegen und bedürfen dessen Genehmigung.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12128007","since":"1998-09-01"} -->
+<!-- {"label":"§ 10","id":"NOR40202082","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Besondere Berichtslegungspflichten**
-§ 10. (1) Die Bundesstelle für Sektenfragen hat die von ihr wahrgenommenen Dokumentations- und Informationsfälle in einem zusammengefaßten Bericht unter Darlegung aller datenschutzrelevanten Sachverhalte halbjährlich dem Bundesminister für Umwelt, Jugend und Familie vorzulegen. Der Bundesminister für Umwelt, Jugend und Familie hat den Bericht dem Datenschutzrat zur Kenntnis zu bringen. Ein vom Datenschutzrat einzusetzender Arbeitsausschuß ist berechtigt, Einschau in die bei der Bundesstelle für Sektenfragen vorhandenen Unterlagen zu halten.
+§ 10. (1) Die Bundesstelle für Sektenfragen hat die von ihr wahrgenommenen Dokumentations- und Informationsfälle in einem zusammengefassten Bericht, der keine personenbezogenen Daten natürlicher Personen enthält, halbjährlich dem Bundeskanzler vorzulegen.
 (2) Der Bundesminister für Umwelt, Jugend und Familie hat dem Nationalrat jährlich einen Bericht über die Tätigkeit der Bundesstelle für Sektenfragen zu erstatten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12128008","since":"1998-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR40202083","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Verschwiegenheit**
-§ 11. Die Organe und die Dienstnehmer der Bundesstelle für Sektenfragen sind, unbeschadet der Bestimmungen dieses Bundesgesetzes und soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen aus ihrer Tätigkeit gemäß § 4 Abs. 1 bis 3 bekanntgewordenen Tatsachen verpflichtet. Die Verpflichtung zur Verschwiegenheit gilt auch nach dem Ausscheiden aus der Funktion und nach Beendigung des Dienstverhältnisses. Eine Entbindung von der Verpflichtung zur Verschwiegenheit kann durch den Bundesminister für Umwelt, Jugend und Familie erfolgen, wenn dies im öffentlichen Interesse liegt.
+§ 11. Die Organe und die Bediensteten der Bundesstelle für Sektenfragen sind zur Verschwiegenheit über alle ihnen aus ihrer Tätigkeit gemäß § 4 Abs. 1 bis 3 bekanntgewordenen Tatsachen verpflichtet. Die Verpflichtung zur Verschwiegenheit gilt auch nach dem Ausscheiden aus der Funktion und nach Beendigung des Dienstverhältnisses. Die Verpflichtung zur Verschwiegenheit besteht nicht, wenn die Offenlegung der Information im überwiegenden öffentlichen Interesse liegt.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12128009","since":"1998-09-01"} -->
@@ -123,11 +125,11 @@ language_status: "official"
 § 12. Die Bundesstelle für Sektenfragen gilt abgabenrechtlich als Körperschaft öffentlichen Rechts soweit sie in Erfüllung der Aufgaben gemäß § 4 Abs. 1 bis 3 tätig wird. Die dem Aufgabenbereich des § 4 Abs. 1 bis 3 entsprechende Tätigkeit ist abgabenrechtlich kein Betrieb gewerblicher Art.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12128010","since":"1998-09-01"} -->
+<!-- {"label":"§ 13","id":"NOR40202084","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Vollziehung**
 § 13. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Umwelt, Jugend und Familie betraut, soweit Abs. 2 nicht anderes bestimmt.
-(2) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 10 Abs. 1 letzter Satz der Bundeskanzler, hinsichtlich § 12 der Bundesminister für Finanzen betraut.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 5 Abs. 7 der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz, hinsichtlich § 12 der Bundesminister für Finanzen betraut.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40202085","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
