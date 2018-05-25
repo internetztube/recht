@@ -13,7 +13,7 @@ language_status: "official"
 # Sperrgebietsgesetz 2002
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40155552","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40203083","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 1. (1) Ein Gebiet, das dem Bundesheer zur Verfügung steht,
 - 1. ständig
@@ -24,7 +24,7 @@ language_status: "official"
 kann nach Maßgabe militärischer Erfordernisse durch Verordnung zum Sperrgebiet erklärt werden.
 (2) Der Zeitraum, für den ein Gebiet nach Abs. 1 Z 2 zum Sperrgebiet erklärt wird, darf über den Zeitraum nicht hinausgehen, für den dieses Gebiet dem Bundesheer zur Verfügung steht.
 (3) Die Erklärung eines Gebietes zum Sperrgebiet obliegt dem Bundesminister für Landesverteidigung und Sport.
-(4) Die mit der Vollziehung dieses Bundesgesetzes betrauten Behörden dürfen zur Wahrnehmung der ihnen jeweils übertragenen Aufgaben Daten verarbeiten.
+(4) Der Bundesminister für Landesverteidigung und die sonstigen mit der Vollziehung dieses Bundesgesetzes betrauten Behörden dürfen im Zusammenhang mit der Errichtung eines Sperrgebietes sowie der Gestattung zum Betreten, Befahren, Fotografieren, Filmen und einer zeichnerischen Darstellung eines Sperrgebietes Grunddaten nach § 55a Abs. 1 Z 1 WG 2001 von Personen nach § 4 Abs. 2 und 3 verarbeiten, sofern die jeweiligen Daten zur Aufgabenerfüllung erforderlich sind.
 (5) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## § 2

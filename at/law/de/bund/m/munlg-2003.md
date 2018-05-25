@@ -13,14 +13,14 @@ language_status: "official"
 # Munitionslagergesetz 2003
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40039946","since":"2003-03-12"} -->
+<!-- {"label":"§ 1","id":"NOR40203123","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Grundsätze**
 § 1. (1) Dieses Bundesgesetz regelt die Lagerung militärischer Munition, die Errichtung und Veränderung militärischer Munitionslager, die Beschränkungen im Gefährdungsbereich und die Entschädigung von Vermögensnachteilen. Die Bestimmungen dieses Bundesgesetzes für die Errichtung von Munitionslagern sind auch auf deren Erweiterung anzuwenden.
 (2) Militärische Munition darf, soweit in diesem Bundesgesetz und in den darauf beruhenden Verordnungen nicht anderes bestimmt ist, im militärischen Bereich ausschließlich in Munitionslagern gelagert werden.
-(3) Die mit der Vollziehung dieses Bundesgesetzes betrauten Behörden dürfen zur Wahrnehmung der ihnen jeweils übertragenen Aufgaben Daten verarbeiten.
+(3) Der Bundesminister für Landesverteidigung und die sonstigen mit der Vollziehung dieses Bundesgesetzes betrauten Behörden dürfen im Zusammenhang mit der Errichtung und Sicherung eines Munitionslagers Grunddaten nach § 55a Abs. 1 Z 1 WG 2001 von Personen, deren Daten im Rahmen eines Verwaltungsverfahrens nach diesem Bundesgesetz benötigt werden, verarbeiten, sofern die jeweiligen Daten zur Aufgabenerfüllung erforderlich sind.
 (4) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## § 2
