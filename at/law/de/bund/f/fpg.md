@@ -23,7 +23,7 @@ language_status: "official"
 (3) Auf EWR-Bürger und Schweizer Bürger finden die §§ 39 Abs. 3, 43 und 45 keine Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40198464","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40202935","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Einreisetitel sind Visa gemäß dem Visakodex, nationale Visa (Visa D) gemäß § 20 Abs. 1 und die Besondere Bewilligung gemäß § 27a.
@@ -59,7 +59,8 @@ language_status: "official"
 - 20. Visumpflichtverordnung: die Verordnung (EG) Nr. 539/2001 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Außengrenzen im Besitz eines Visums sein müssen, sowie die Liste der Drittländer, deren Staatsangehörige von dieser Visumpflicht befreit sind, ABl. Nr. L 81 vom 21.03.2001 S. 1 in der geltenden Fassung;
 - 21. VIS-Verordnung: die Verordnung (EG) Nr. 767/2008 über das Visa-Informationssystem (VIS) und den Datenaustausch zwischen den Mitgliedstaaten über Visa für einen kurzfristigen Aufenthalt (VIS-Verordnung), ABl. Nr. L 218 vom 13.08.2008 S. 60 in der geltenden Fassung;
 - 22. Visakodex: die Verordnung (EG) Nr. 810/2009 über einen Visakodex der Gemeinschaft, Abl. Nr. L 243 vom 15.9.2009, S. 1 in der geltenden Fassung;
-- 23. ICT-Richtlinie: die Richtlinie 2014/66/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen im Rahmen eines unternehmensinternen Transfers, ABl. Nr. L 157 vom 27.05.2014 S. 1 in der geltenden Fassung.
+- 23. ICT-Richtlinie: die Richtlinie 2014/66/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen im Rahmen eines unternehmensinternen Transfers, ABl. Nr. L 157 vom 27.05.2014 S. 1 in der geltenden Fassung;
+- 24. DSGVO: die Verordnung (EU) Nr. 679/2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DatenschutzGrundverordnung), ABl. L 119 vom 04.05.2016 S. 1, in der geltenden Fassung.
 (5) Im Sinn dieses Bundesgesetzes sind
 - 1. Binnengrenzen: die Grenzen Österreichs mit anderen Vertragsstaaten (§ 2 Abs. 4 Z 7) sowie die österreichischen Flugplätze für Binnenflüge und die österreichischen Häfen für Binnenschifffahrt;
 - 2. Außengrenzen: die Grenzen Österreichs sowie die österreichischen Flugplätze und Häfen, soweit sie nicht Binnengrenzen sind;
@@ -1300,19 +1301,29 @@ Entzogene Identitätskarten sind dem Bundesamt unverzüglich vorzulegen. Sie ste
 (2) Das Reisedokument hat jedenfalls den Namen, das Geburtsdatum, die Größe und die Staatsangehörigkeit des Drittstaatsangehörigen sowie das Zielland der Reise zu enthalten. Die nähere Gestaltung des Reisedokumentes legt der Bundesminister für Inneres mit Verordnung fest.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40141281","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 98","id":"NOR40202936","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **12. Hauptstück**
 **Erkennungs- und Ermittlungsdienst**
-**Verwenden personenbezogener Daten**
-§ 98. (1) Die Landespolizeidirektionen dürfen personenbezogene Daten nur verwenden, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist.
-(2) Die Landespolizeidirektionen dürfen personenbezogene Daten Dritter nur verarbeiten, wenn deren Auswählbarkeit aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen ist. Dies gilt insofern nicht, als es für die Feststellung der Gesamtzahl der diesen Dritten betreffenden Datensätze erforderlich ist. Die Verfahrensdaten sind zu löschen, sobald sie nicht mehr benötigt werden, spätestens fünf Jahre nach Eintritt der Rechtskraft der Entscheidung.
+**Verarbeitung personenbezogener Daten**
+§ 98. (1) Die Landespolizeidirektionen und österreichischen Vertretungsbehörden dürfen personenbezogene Daten nur verarbeiten, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist.
+(2) Die Landespolizeidirektionen und österreichischen Vertretungsbehörden dürfen personenbezogene Daten dritter Personen nur verarbeiten, wenn deren Auswählbarkeit aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen ist. Dies gilt insofern nicht, als es für die Feststellung der Gesamtzahl der diese dritte Person betreffenden Datensätze erforderlich ist.
+(3) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 DSGVO sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 DSGVO. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
+(4) Eine Auskunftserteilung gemäß Art. 15 DSGVO zur Verarbeitung personenbezogener Daten nach diesem Bundesgesetz hat zu unterbleiben, soweit dies
+- 1. zum Schutz der nationalen Sicherheit und Landesverteidigung,
+- 2. zum Schutz der öffentlichen Sicherheit,
+- 3. zum Schutz der verfassungsmäßigen Einrichtungen der Republik Österreich,
+- 4. zum Schutz der Betroffenen oder der Rechte und Freiheiten anderer Personen oder
+- 5. aus sonstigen wichtigen Zielen des allgemeinen öffentlichen Interesses
+notwendig und verhältnismäßig ist.
+(5) Im Falle einer Nichterteilung der Auskunft gemäß Abs. 4 hat der Verantwortliche den Betroffenen schriftlich über diese und die dafür maßgeblichen Gründe zu informieren, es sei denn, die Erteilung dieser Information würde den in Abs. 4 genannten Zwecken zuwiderlaufen. Diesfalls sind die für die Nichterteilung der Auskunft maßgeblichen Gründe mit Aktenvermerk festzuhalten.
+(6) Die Verfahrensdaten sind zu löschen, sobald sie nicht mehr benötigt werden, spätestens fünf Jahre nach Eintritt der Rechtskraft der Entscheidung.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40198504","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 99","id":"NOR40202937","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Verwenden erkennungsdienstlicher Daten**
-§ 99. (1) Die Landespolizeidirektionen sind ermächtigt, einen Fremden erkennungsdienstlich zu behandeln, wenn
+**Verarbeitung erkennungsdienstlicher Daten**
+§ 99. (1) Die Landespolizeidirektionen sind ermächtigt, einen Fremden zum Zweck der Feststellung seiner Identität erkennungsdienstlich zu behandeln, wenn
 (Anm.: Z 1 aufgehoben durch BGBl. I Nr. 87/2012)
 - 2. er gemäß § 39 festgenommen wurde;
 - 3. er sich nicht rechtmäßig im Bundesgebiet aufhält, bei diesem Aufenthalt betreten wird und bereits das 14. Lebensjahr vollendet hat;
@@ -1320,6 +1331,7 @@ Entzogene Identitätskarten sind dem Bundesamt unverzüglich vorzulegen. Sie ste
 - 7. ihm eine Bewilligung zur Wiedereinreise während der Gültigkeitsdauer eines Einreise- oder Aufenthaltsverbotes erteilt werden soll oder
 - 8. die Feststellung seiner Identität anders nicht möglich ist.
 (2) Die österreichischen Vertretungsbehörden sind ermächtigt, Fremde in den Fällen des Abs. 1 Z 7 erkennungsdienstlich zu behandeln.
+(2a) Zur Durchführung der erkennungsdienstlichen Behandlung dürfen nur geeignete und besonders geschulte Bedienstete, welche der Verschwiegenheitspflicht unterliegen, ermächtigt werden. Die erkennungsdienstliche Behandlung hat unter Achtung der Menschenwürde und mit möglichster Schonung der Person zu erfolgen.
 (3) Erkennungsdienstliche Daten sind von Amts wegen zu löschen, wenn
 - 1. der Tod des Betroffenen bekannt wird und seither fünf Jahre verstrichen sind;
 - 2. in den Fällen des Abs. 1 Z 7 seit der erkennungsdienstlichen Behandlung zwei Jahre vergangen sind;
@@ -1329,39 +1341,34 @@ Entzogene Identitätskarten sind dem Bundesamt unverzüglich vorzulegen. Sie ste
 (Anm.: Z 6 und 7 aufgehoben durch BGBl. I Nr. 87/2012)
 - 8. dem Betroffenen die österreichische Staatsbürgerschaft verliehen wird.
 (4) Die Landespolizeidirektionen und die Vertretungsbehörden sind ermächtigt, Fremde in Verfahren im Zusammenhang mit Visa erkennungsdienstlich zu behandeln. Solche erkennungsdienstliche Daten sind von Amts wegen zu löschen, wenn die Aufbewahrungsfrist für die Datenspeicherung nach Art. 23 der VIS-Verordnung abgelaufen ist.
-(5) Die §§ 64 und 65 Abs. 4, 5, 1. Satz und 6 sowie § 73 Abs. 7 SPG gelten. Eine Personenfeststellung kann in den Fällen des Abs. 1 Z 2 und 3 vorgenommen werden.
+(5) Die §§ 64, 65 Abs. 4 und Abs. 6 sowie 73 Abs. 7 SPG gelten mit der Maßgabe, dass an die Stelle der Sicherheitsbehörden die nach diesem Bundesgesetz zuständigen Behörden treten. Eine Personenfeststellung kann in den Fällen des Abs. 1 Z 2 und 3 vorgenommen werden.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40149003","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 100","id":"NOR40202938","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Ermittlung erkennungsdienstlicher Daten**
-§ 100. (1) Die Landespolizeidirektionen haben einen Fremden, den sie einer erkennungsdienstlichen Behandlung zu unterziehen haben, hiezu aufzufordern und ihn über den Grund der erkennungsdienstlichen Behandlung zu informieren. Ihm ist ein schriftliches Informationsblatt darüber auszufolgen; dabei ist grundsätzlich danach zu trachten, dass dieses in einer ihm verständlichen Sprache abgefasst ist. Der Betroffene hat an der erkennungsdienstlichen Behandlung mitzuwirken.
+§ 100. (1) Die Landespolizeidirektionen und die österreichischen Vertretungsbehörden haben einen Fremden, den sie einer erkennungsdienstlichen Behandlung zu unterziehen haben, hierzu aufzufordern.
 (2) Kommt der Betroffene im Fall des § 99 Abs. 1 Z 3 der Aufforderung nicht nach, sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, den Betroffenen zur Durchführung der erkennungsdienstlichen Behandlung vor die Landespolizeidirektion vorzuführen; die Anhaltung zu diesem Zweck ist nur solange zulässig, als eine erfolgreiche Durchführung der erkennungsdienstlichen Behandlung unter Beachtung von § 78 SPG nicht aussichtslos erscheint.
 (3) Kommt der Betroffene außer in den Fällen des § 99 Abs. 1 Z 7 der Aufforderung nicht nach, ist ihm, sofern er sich nicht in Haft befindet, die Verpflichtung zur Mitwirkung mit Bescheid aufzuerlegen. Der Bescheid kann mit einer Ladung (§ 19 AVG) zur erkennungsdienstlichen Behandlung verbunden werden. § 78 SPG gilt.
-(4) Erkennungsdienstliche Daten Fremder, die eine Sicherheitsbehörde nach dem Sicherheitspolizeigesetz rechtmäßig verarbeitet, dürfen in den Fällen des § 99 Abs. 1 Z 2, 3 und 8 von den Landespolizeidirektionen ermittelt werden und nach den Bestimmungen dieses Bundesgesetzes weiterverarbeitet werden. Der Fremde ist über diese Ermittlung in einer den Umständen entsprechenden Art in Kenntnis zu setzen.
-
-## § 102
-<!-- {"label":"§ 102","id":"NOR40141284","since":"2014-01-01"} -->
-
-**Übermittlung personenbezogener Daten**
-§ 102. (Anm.: Abs. 1 bis 3 aufgehoben durch BGBl. I Nr. 87/2012)
-(4) Übermittlungen der gemäß § 27 Abs. 1 BFA-VG verarbeiteten Daten sind an Sicherheitsbehörden und staatsanwaltschaftliche Behörden für deren Tätigkeit im Dienste der Strafrechtspflege sowie an österreichische Vertretungsbehörden, die Finanzstrafbehörden und die mit der Vollziehung des Ausländerbeschäftigungsgesetzes betrauten Behörden in Angelegenheiten der Sicherheitsverwaltung und an Sicherheitsbehörden, Personenstandsbehörden und an Staatsbürgerschaftsbehörden zulässig, wenn dies zur Erfüllung ihrer Aufgaben erforderlich ist. Im Übrigen sind Übermittlungen nur zulässig, wenn hiefür eine ausdrückliche gesetzliche Ermächtigung besteht.
-(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 87/2012)
+(4) Erkennungsdienstliche Daten Fremder, die eine Sicherheitsbehörde nach dem Sicherheitspolizeigesetz rechtmäßig verarbeitet, dürfen in den Fällen des § 99 Abs. 1 Z 2, 3 und 8 von den Landespolizeidirektionen ermittelt werden und nach den Bestimmungen dieses Bundesgesetzes weiterverarbeitet werden.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40198505","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 104","id":"NOR40202939","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Zentrale Verfahrensdatei; Informationsverbundsystem**
-§ 104. (1) Die Landespolizeidirektionen und der Bundesminister für Inneres sind ermächtigt, die von ihnen ermittelten Verfahrensdaten, das sind Verfahrensinformationen über Anträge, Entscheidungen und Rechtsmittel, gemeinsam zu verarbeiten. Der Bundesminister für Inneres übt dabei für die Fremdenbehörden sowohl die Funktion des Betreibers gemäß § 50 DSG 2000 als auch des Dienstleisters im Sinne des § 4 Z 5 DSG 2000 aus.
-(2) Die Landespolizeidirektionen und der Bundesminister für Inneres sind ermächtigt, von den Behörden nach dem NAG, vom Bundesamt und vom Bundesverwaltungsgericht verarbeitete Verfahrensdaten zu ermitteln, wenn dies zur Erfüllung ihrer Aufgaben unbedingt erforderlich ist.
-(3) Abfragen aus der zentralen Verfahrensdatei sind nur zulässig, soweit dies zur Besorgung einer nach diesem Bundesgesetz übertragenen Aufgabe erforderlich ist und der Fremde zumindest nach dem Namen, einer ihm zugeordneten Zahl oder einem Papillarlinienabdruck bestimmt wird.
-(4) Für in der zentralen Verfahrensdatei verarbeitete Daten gilt § 98 Abs. 2.
+**Zentrale Verfahrensdatei**
+§ 104. (1) Die Landespolizeidirektionen und der Bundesminister für Inneres sind als gemeinsam Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 Abs. 1 DSGVO ermächtigt, die von ihnen ermittelten Informationen zum Verfahrensstand (Verfahrensdaten), insbesondere über Anträge, Entscheidungen, Rechtsmittel, Zurückschiebungen, Zurückweisungen und strafbare Handlungen, gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Daten in der Datenverarbeitung Zugriff hat, die dieser von den anderen Verantwortlichen zur Verfügung gestellt wurden (Zentrale Verfahrensdatei).
+(2) Die Erfüllung von Auskunfts-, Informations-, Berichtigungs-, Löschungs- und sonstigen Pflichten nach den Bestimmungen der DSGVO gegenüber dem Betroffenen obliegt jedem Verantwortlichen nur hinsichtlich jener Daten, die im Zusammenhang mit den von ihm geführten Verfahren oder den von ihm gesetzten Maßnahmen verarbeitet werden. Nimmt ein Betroffener unter Nachweis seiner Identität ein Recht nach der DSGVO gegenüber einem gemäß dem ersten Satz unzuständigen Verantwortlichen wahr, ist er an den zuständigen Verantwortlichen zu verweisen.
+(3) Der Bundesminister für Inneres übt zudem die Funktion des Auftragsverarbeiters gemäß Art. 4 Z 8 in Verbindung mit Art. 28 Abs. 1 DSGVO aus. Er ist in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen. Zudem ist er berechtigt, weitere Auftragsverarbeiter in Anspruch zu nehmen.
+(4) Die Landespolizeidirektionen und der Bundesminister für Inneres sind ermächtigt, von den Behörden nach dem NAG, vom Bundesamt und vom Bundesverwaltungsgericht verarbeitete Verfahrensdaten zu ermitteln, wenn dies zur Erfüllung ihrer Aufgaben unbedingt erforderlich ist.
+(5) Abfragen aus der Zentralen Verfahrensdatei sind nur zulässig, wenn der Fremde zumindest nach dem Namen, einer ihm zugeordneten Zahl oder einem Papillarlinienabdruck bestimmt wird. Soweit nicht ein Papillarlinienabdruck als Auswahlkriterium verwendet wird, dürfen Papillarlinienabdrücke und die Unterschrift nur beauskunftet werden, wenn dies eine notwendige Voraussetzung für die Erfüllung einer behördlichen Aufgabe darstellt.
+(6) Für in der Zentralen Verfahrensdatei verarbeitete personenbezogene Daten gilt § 98 Abs. 6. Löschungspflichten nach anderen bundes- oder landesgesetzlichen Vorschriften bleiben unberührt.
+(7) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40141286","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 105","id":"NOR40202940","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Verständigungspflichten**
-§ 105. (1) Die Sicherheitsbehörden haben den Landespolizeidirektionen den Verdacht der Begehung einer gerichtlich strafbaren Handlung durch Fremde unter Mitteilung der relevanten Umstände mitzuteilen. Die Weiterleitung der Information an eine allenfalls zuständige weitere Instanz obliegt der Landespolizeidirektion.
+§ 105. (1) Die Sicherheitsbehörden haben den Landespolizeidirektionen den Verdacht der Begehung einer gerichtlich strafbaren Handlung durch Fremde einschließlich der dafür relevanten Umstände mitzuteilen. Die Weiterleitung der Information an eine allenfalls zuständige weitere Instanz obliegt der Landespolizeidirektion.
 (2) Die Strafgerichte haben Erhebungen von Anklagen wegen vorsätzlich begangener strafbarer Handlungen, rechtskräftige Verurteilungen unter Anschluss der Urteilsausfertigung, die Verhängung und Aufhebung der Untersuchungshaft, die Strafvollzugsanstalten und die gerichtlichen Gefangenenhäuser den Antritt und das Ende einer Freiheitsstrafe von Fremden der Landespolizeidirektion mitzuteilen. Nach Maßgabe der technischen Möglichkeiten hat diese Mitteilung durch elektronische Übermittlung dieser Daten an die Landespolizeidirektion zu erfolgen (§ 15b Abs. 1 StVG). Der Landespolizeidirektion obliegt die Weiterleitung der Information an eine allenfalls zuständige weitere Instanz.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 87/2012)
 (4) Die Staatsbürgerschaftsbehörden haben der zuständigen Landespolizeidirektion die Verleihung der Staatsbürgerschaft an einen Fremden mitzuteilen.
@@ -1376,21 +1383,21 @@ Entzogene Identitätskarten sind dem Bundesamt unverzüglich vorzulegen. Sie ste
 § 106. Die Behörden des Bundes, der Länder und Gemeinden, die Geschäftsstellen des Arbeitsmarktservice sowie die Träger der Sozialversicherung, die rechtmäßig über Daten verfügen, sind ermächtigt und auf Anfrage verpflichtet, diese Daten der Landespolizeidirektion zu übermitteln, sofern diese die Daten zur Durchführung einer Maßnahme nach dem 4., 5. oder 6. Hauptstück benötigt. Eine Verweigerung der Auskunft ist nicht zulässig. Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40141288","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 107","id":"NOR40202941","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Zulässigkeit der Verwendung der Daten des Zentralen Melderegisters**
+**Zulässigkeit der Verarbeitung der Daten des Zentralen Melderegisters**
 § 107. (1) Bei einer der Landespolizeidirektion nach dem Meldegesetz eröffneten Abfrage im Zentralen Melderegister kann die Auswählbarkeit aus der Gesamtmenge aller im Zentralen Melderegister verarbeiteten Daten neben dem Namen auch nach der Wohnanschrift vorgesehen werden, wenn dies zur Besorgung der Fremdenpolizei erforderlich ist.
 (2) Der Bundesminister für Inneres ist ermächtigt, die im Zentralen Melderegister verarbeiteten Daten Angemeldeter mit den Personendatensätzen jener Fremden abzugleichen, deren Aufenthaltstitel oder Einreisetitel nicht mehr länger gültig sind. Besteht trotz abgelaufener Gültigkeit des Aufenthaltstitels oder Einreisetitels eine aufrechte Anmeldung, hat er hievon die zuständige Landespolizeidirektion zu verständigen.
 (3) Der Bundesminister für Inneres hat nach einem Jahr nach Aufnahme der in Abs. 2 vorgesehenen Maßnahmen diese einer Zweckmäßigkeitsprüfung zu unterziehen, und dem Datenschutzrat darüber zu berichten.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40141289","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 108","id":"NOR40202942","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Internationaler Datenverkehr**
-§ 108. (1) Sofern die Bundesregierung zum Abschluss von Regierungsübereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie zwischenstaatliche Vereinbarungen über das Übermitteln der in Abs. 2 genannten Daten jener Personen, die gemäß den §§ 114 oder 117 rechtskräftig bestraft worden sind, an bestimmte Empfänger abschließen. Hierbei ist vorzusehen, dass Gegenseitigkeit gewährt wird und eine Löschung bei einem vertragsschließenden Staat binnen einem halben Jahr auch zu einer Löschung der dem anderen vertragsschließenden Staat übermittelten Daten führt.
+§ 108. (1) Sofern die Bundesregierung zum Abschluss von Staatsverträgen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie zwischenstaatliche Vereinbarungen über das Übermitteln der in Abs. 2 genannten personenbezogenen Daten jener Personen, die gemäß den §§ 114 oder 117 rechtskräftig bestraft worden sind, an bestimmte Empfänger abschließen. Hierbei ist vorzusehen, dass Gegenseitigkeit gewährt wird und eine Löschung bei einem vertragsschließenden Staat binnen einem halben Jahr auch zu einer Löschung der dem anderen vertragsschließenden Staat übermittelten Daten führt.
 (2) Für eine Übermittlung gemäß Abs. 1 sind außer den Daten des Straferkenntnisses oder des Urteils folgende Daten zu ermitteln: Namen, Geschlecht, frühere Namen, Geburtsdatum, Geburtsort und Wohnanschrift, Staatsbürgerschaft, Namen der Eltern und allenfalls vorhandenes erkennungsdienstliches Material.
-(3) Personenbezogene Daten von Fremden, die auf Grund einer gemäß Abs. 1 abgeschlossenen Vereinbarung aus dem Ausland übermittelt wurden, dürfen in der Zentralen Informationssammlung verarbeitet werden.
-(4) Die Übermittlung personenbezogener Daten eines Fremden an den Herkunftsstaat ist nicht zulässig. Daten, die erforderlich sind, um ein Ersatzreisedokument zu beschaffen, dürfen übermittelt werden.
+(3) Personenbezogene Daten von Fremden, die auf Grund einer gemäß Abs. 1 abgeschlossenen Vereinbarung aus dem Ausland übermittelt wurden, dürfen in der Zentralen Verfahrensdatei (§ 104) und dem Zentralen Fremdenregister (§ 27 BFA-VG) nach Maßgabe der DSGVO verarbeitet werden.
+(Anm.: Abs. 4 aufgehoben durch Art. 83 Z 25, BGBl. I Nr. 32/2018)
 
 ## § 109
 <!-- {"label":"§ 109","id":"NOR40141290","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
