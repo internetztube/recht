@@ -87,12 +87,12 @@ als nach Abs. 2 vorzeitig entlassen, so wird der entsprechende Wehrdienst unmitt
 - 4. Die Geldbuße und die Ersatzgeldstrafe sind bei Bedarf auch durch Abzug vom Grundbetrag und der Auslandseinsatzzulage zu vollstrecken. Beim Grundbetrag darf dabei der Abzug 15 vH des für den jeweiligen Kalendermonat gebührenden Betrages nicht übersteigen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40132273","since":"2011-11-22","amended_by":"BGBl. I Nr. 105/2011"} -->
+<!-- {"label":"§ 6a","id":"NOR40203080","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Aufgaben und Befugnisse im Auslandseinsatz**
 § 6a. (1) Personen, die im Zuständigkeitsbereich des Bundesministers für Landesverteidigung und Sport zu einem Auslandseinsatz nach § 1 Z 1 lit. a bis c KSEBVG entsendet werden, sind zur Erfüllung konkreter Aufgaben dieses Auslandseinsatzes sowie zur Ausübung und Durchsetzung der hiezu notwendigen Befugnisse, soweit sie in den zugrunde liegenden völkerrechtlichen Regelungen vorgesehen sind, nach Maßgabe der Abs. 2 bis 4 ermächtigt. Dabei dürfen auch die erforderlichen Maßnahmen zur Eigensicherung sowie zum Schutz und zur Sicherung sonstiger Personen und Sachen im jeweils notwendigen Umfang wahrgenommen werden.
 (2) Als Befugnisse zur Wahrnehmung der Aufgaben nach Abs. 1 kommen in Betracht
-- 1. Verwendung jener personenbezogenen Daten, die zur Wahrnehmung der im Auslandseinsatz anfallenden Aufgaben erforderlich sind,
+- 1. Verarbeitung jener personenbezogenen Daten, die zur Wahrnehmung der im Auslandseinsatz anfallenden Aufgaben erforderlich sind,
 - 2. Auskunftsverlangen,
 - 3. Verkehrsleitung, einschließlich der Errichtung von Kontrollpunkten,
 - 4. Kontrolle, Durchsuchung und vorläufige Festnahme von Personen,
@@ -101,15 +101,15 @@ als nach Abs. 2 vorzeitig entlassen, so wird der entsprechende Wehrdienst unmitt
 - 7. Durchsuchung, Sicherstellung und Inanspruchnahme von Sachen,
 - 8. Beendigung von Angriffen gegen im Rahmen des Auslandseinsatzes zu schützende Rechtsgüter und
 - 9. sonstige Maßnahmen zum Schutz und zur Sicherung von Personen und Sachen.
-(3) Sofern zur Erfüllung der Aufgaben des jeweiligen Auslandseinsatzes die Verwendung personenbezogener Daten nach Abs. 2 Z 1 oder ein Auskunftsverlangen nach Abs. 2 Z 2 oder die Anwendung unmittelbarer Zwangsgewalt zur Durchsetzung von Befugnissen nach Abs. 2 Z 3 bis 9 in Betracht kommt, haben die für die Entsendung zu diesem Auslandseinsatz jeweils zuständigen Organe nach § 2 KSEBVG durch Verordnung zu bestimmen, welche Befugnisse im jeweiligen Auslandseinsatz mit welchen Mitteln wahrzunehmen sind. Dabei ist auf die dem jeweiligen Auslandseinsatz zugrunde liegenden völkerrechtlichen Regelungen und die jeweiligen militärischen Interessen entsprechend Bedacht zu nehmen.
+(3) Sofern zur Erfüllung der Aufgaben des jeweiligen Auslandseinsatzes die Verarbeitung personenbezogener Daten nach Abs. 2 Z 1 oder ein Auskunftsverlangen nach Abs. 2 Z 2 oder die Anwendung unmittelbarer Zwangsgewalt zur Durchsetzung von Befugnissen nach Abs. 2 Z 3 bis 9 in Betracht kommt, haben die für die Entsendung zu diesem Auslandseinsatz jeweils zuständigen Organe nach § 2 KSEBVG durch Verordnung zu bestimmen, welche Befugnisse im jeweiligen Auslandseinsatz mit welchen Mitteln wahrzunehmen sind. Dabei ist auf die dem jeweiligen Auslandseinsatz zugrunde liegenden völkerrechtlichen Regelungen und die jeweiligen militärischen Interessen entsprechend Bedacht zu nehmen.
 (4) Bei der Ausübung und Durchsetzung der Befugnisse nach Abs. 2 sind jedenfalls die §§ 3 bis 5 und 16 bis 19 des Militärbefugnisgesetzes (MBG), BGBl. I Nr. 86/2000, betreffend allgemeine Grundsätze und Maßnahmen zur Befugnisausübung einschließlich des Verhältnismäßigkeitsgrundsatzes anzuwenden. Dabei dürfen die §§ 18 Abs. 5 und 19 Abs. 5 MBG betreffend Sonderregelungen im Einsatz nur dann angewendet werden, wenn dies nach den völkerrechtlichen Regelungen für den jeweiligen Auslandseinsatz zulässig ist. Jegliche Befugnisausübung in einem Auslandseinsatz hat nach Maßgabe der Europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten (EMRK), BGBl. Nr. 210/1958, sowie sonstiger völkerrechtlicher Regelungen zu erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40155531","since":"2014-01-01","amended_by":"BGBl. I Nr. 181/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40203081","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Zuständigkeiten und verfahrensrechtliche Sonderbestimmungen**
 § 7. (1) Die Zuständigkeit zur Erlassung von Bescheiden nach diesem Bundesgesetz sowie nach dem Wehrgesetz 2001 und dem Heeresgebührengesetz 2001, jeweils im Zusammenhang mit dem Auslandseinsatzpräsenzdienst, obliegt dem Heerespersonalamt.
-(2) Die mit der Vollziehung dieses Bundesgesetzes betrauten Behörden dürfen zur Wahrnehmung der ihnen jeweils übertragenen Aufgaben Daten verarbeiten.
+(2) Der Bundesminister für Landesverteidigung und die sonstigen mit der Vollziehung dieses Bundesgesetzes betrauten Behörden dürfen zur Wahrnehmung der ihnen jeweils nach diesem Bundesgesetz übertragenen Aufgaben personenbezogene Daten nach § 55a Abs. 1 Z 1 bis 3 und 5 WG 2001 von Personen nach Abs. 1 verarbeiten, sofern die jeweiligen Daten zur Aufgabenerfüllung erforderlich sind.
 (3) In Verfahren vor dem Bundesverwaltungsgericht gegen Bescheide nach diesem Bundesgesetz kann der Bundesminister für Landesverteidigung und Sport jederzeit an Stelle der belangten Behörde eintreten.
 (4) Gegen Erkenntnisse und Beschlüsse des Bundesverwaltungsgerichtes über Beschwerden gegen Bescheide nach diesem Bundesgesetz steht auch dem Bundesminister für Landesverteidigung und Sport das Recht zu, beim Verwaltungsgerichtshof Revision zu erheben.
 
