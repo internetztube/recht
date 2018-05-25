@@ -546,17 +546,17 @@ Die Feststellung des Grades der Minderung der Erwerbsfähigkeit im Nachweis gilt
 (2) Endet das Dienstverhältnis eines begünstigten Behinderten, für den Sach- oder Geldleistungen zur Gänze oder anteilig aus den Mitteln des Ausgleichstaxfonds an den Dienstgeber erbracht wurden, ist dieser verpflichtet, die Beendigung dieses Dienstverhältnisses – ungeachtet der Vorschriften des § 8 – binnen zwei Wochen dem Bundesamt für Soziales und Behindertenwesen anzuzeigen, das unverzüglich mit der örtlich zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice wegen der Vermittlung eines Behinderten nach Abs. 1 das Einvernehmen herzustellen hat.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40035645","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40202309","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Auskunfts- und Meldepflicht**
 § 16. (1) Die Dienstgeber haben den zur Durchführung dieses Bundesgesetzes berufenen amtlichen Organen alle erforderlichen Auskünfte zu erteilen und Einblick in ihre Betriebsstätten oder Dienststellen zu gewähren, soweit dies im Interesse der begünstigten Behinderten (§ 2) erforderlich ist.
-(2) Über die Beschäftigung der begünstigten Behinderten (§ 2) und Inhaber von Amtsbescheinigungen oder Opferausweisen (§ 5 Abs. 3) ist von jedem Dienstgeber ein Verzeichnis zu führen, in dem Name und Anschrift dieser Dienstnehmer, Beginn und Beendigung jedes solchen Dienstverhältnisses, die Versicherungsnummer dieser Dienstnehmer sowie die wesentlichen Daten des Nachweises über die Zugehörigkeit zum Kreis der begünstigten Behinderten (§ 14) bzw. zum Kreis der politischen Opfer (§ 4 des Opferfürsorgegesetzes, BGBl. Nr. 183/1947) anzugeben sind. Dieses Verzeichnis ist über Verlangen den amtlichen Organen der regionalen Geschäftsstellen des Arbeitsmarktservice und dem Bundesamt für Soziales und Behindertenwesen vorzuweisen. Einstellungspflichtige Dienstgeber (§ 1 Abs. 1) haben eine Abschrift dieses Verzeichnisses samt den für die Berechnung der Pflichtzahl (§ 4) maßgeblichen Daten über die Zahl der innerhalb eines Kalenderjahres jeweils am Ersten eines jeden Monates beschäftigten Dienstnehmer bis zum 1. Feber des darauffolgenden Jahres dem Bundesamt für Soziales und Behindertenwesen einzusenden, das die Angaben zu prüfen und bei Nichterfüllung der Beschäftigungspflicht die Ausgleichstaxe (§ 9) vorzuschreiben bzw. bei Zutreffen der Voraussetzungen Prämien (§ 9a) zu gewähren hat.
+(2) Über die Beschäftigung der begünstigten Behinderten (§ 2) und Inhaber von Amtsbescheinigungen oder Opferausweisen (§ 5 Abs. 3) ist von jedem Dienstgeber ein Verzeichnis zu führen, in dem Name und Anschrift dieser Dienstnehmer, Beginn und Beendigung jedes solchen Dienstverhältnisses, die Versicherungsnummer dieser Dienstnehmer sowie die wesentlichen personenbezogenen Daten des Nachweises über die Zugehörigkeit zum Kreis der begünstigten Behinderten (§ 14) bzw. zum Kreis der politischen Opfer (§ 4 des Opferfürsorgegesetzes, BGBl. Nr. 183/1947) anzugeben sind. Dieses Verzeichnis ist über Verlangen den amtlichen Organen der regionalen Geschäftsstellen des Arbeitsmarktservice und dem Bundesamt für Soziales und Behindertenwesen vorzuweisen. Einstellungspflichtige Dienstgeber (§ 1 Abs. 1) haben eine Abschrift dieses Verzeichnisses samt den für die Berechnung der Pflichtzahl (§ 4) maßgeblichen personenbezogenen Daten über die Zahl der innerhalb eines Kalenderjahres jeweils am Ersten eines jeden Monates beschäftigten Dienstnehmer bis zum 1. Feber des darauffolgenden Jahres dem Bundesamt für Soziales und Behindertenwesen einzusenden, das die Angaben zu prüfen und bei Nichterfüllung der Beschäftigungspflicht die Ausgleichstaxe (§ 9) vorzuschreiben bzw. bei Zutreffen der Voraussetzungen Prämien (§ 9a) zu gewähren hat.
 (3) Die Auskunfts- und Meldepflicht für den Bereich des Bundes obliegt dem Bundeskanzleramt, für den Bereich eines Landes dem Amt der Landesregierung und für den Bereich einer Gemeinde dem nach der Gemeindeordnung zuständigen Organ.
 (4) Die im Abs. 3 genannten Gebietskörperschaften können die Meldung gemäß Abs. 2 auf maschinell verwertbaren Datenträgern erstatten.
-(5) Wenn die für die Überprüfung der Erfüllung der Beschäftigungspflicht und für die Berechnung und Vorschreibung der Ausgleichstaxen bzw. für die Berechnung von Prämien erforderlichen Daten von den Trägern der Sozialversicherung auf maschinell verwertbaren Datenträgern dem Bundesamt für Soziales und Behindertenwesen zur Verfügung gestellt werden (§ 22 Abs. 2), ist der Dienstgeber von der alljährlichen Vorlage der Verzeichnisse und vom Erfordernis der Antragstellung auf Gewährung von Prämien gemäß § 9a Abs. 1 zu befreien.
-(6) Über die Befreiung gemäß Abs. 5 haben das Bundesamt für Soziales und Behindertenwesen dem Dienstgeber nachweislich eine Benachrichtigung zuzustellen, in der die Art und der Umfang der von den Sozialversicherungsträgern übermittelten Daten und die Dauer, für die die Befreiung gilt, anzuführen sind. Die Befreiung von der Vorlage des Verzeichnisses bzw. vom Erfordernis der Antragstellung auf Prämien gemäß § 9a Abs. 1 erlischt, wenn der Dienstgeber in drei aufeinanderfolgenden Jahren nicht der Beschäftigungspflicht unterliegt.
-(7) Wenn die für die Berechnung von Prämien gemäß § 9a Abs. 1 erforderlichen Daten für nicht der Einstellungspflicht unterliegende Dienstgeber von den Trägern der Sozialversicherung auf maschinell verwertbaren Datenträgern dem Bundesamt für Soziales und Behindertenwesen zur Verfügung gestellt werden (§ 22 Abs. 2), kann das Bundesamt für Soziales und Behindertenwesen den Dienstgeber vom Erfordernis der jährlichen Antragstellung befreien. Diese Befreiung erlischt, wenn in drei aufeinanderfolgenden Jahren die Voraussetzungen für die Gewährung einer Prämie gemäß § 9a Abs. 1 nicht mehr vorliegen. Für die Ausstellung der Benachrichtigung über diese Befreiung gilt Abs. 6 erster Satz sinngemäß.
-(8) Die Übermittlung von Daten aus dem Verzeichnis gemäß Abs. 2, die den Gesundheitszustand einer Person betreffen, an andere als die im Abs. 2 genannten Empfänger ist unzulässig.
+(5) Wenn die für die Überprüfung der Erfüllung der Beschäftigungspflicht und für die Berechnung und Vorschreibung der Ausgleichstaxen bzw. für die Berechnung von Prämien erforderlichen personenbezogenen Daten von den Trägern der Sozialversicherung auf maschinell verwertbaren Datenträgern dem Bundesamt für Soziales und Behindertenwesen zur Verfügung gestellt werden (§ 22 Abs. 2), ist der Dienstgeber von der alljährlichen Vorlage der Verzeichnisse und vom Erfordernis der Antragstellung auf Gewährung von Prämien gemäß § 9a Abs. 1 zu befreien.
+(6) Über die Befreiung gemäß Abs. 5 haben das Bundesamt für Soziales und Behindertenwesen dem Dienstgeber nachweislich eine Benachrichtigung zuzustellen, in der die Art und der Umfang der von den Sozialversicherungsträgern übermittelten personenbezogenen Daten und die Dauer, für die die Befreiung gilt, anzuführen sind. Die Befreiung von der Vorlage des Verzeichnisses bzw. vom Erfordernis der Antragstellung auf Prämien gemäß § 9a Abs. 1 erlischt, wenn der Dienstgeber in drei aufeinanderfolgenden Jahren nicht der Beschäftigungspflicht unterliegt.
+(7) Wenn die für die Berechnung von Prämien gemäß § 9a Abs. 1 erforderlichen personenbezogenen Daten für nicht der Einstellungspflicht unterliegende Dienstgeber von den Trägern der Sozialversicherung auf maschinell verwertbaren Datenträgern dem Bundesamt für Soziales und Behindertenwesen zur Verfügung gestellt werden (§ 22 Abs. 2), kann das Bundesamt für Soziales und Behindertenwesen den Dienstgeber vom Erfordernis der jährlichen Antragstellung befreien. Diese Befreiung erlischt, wenn in drei aufeinanderfolgenden Jahren die Voraussetzungen für die Gewährung einer Prämie gemäß § 9a Abs. 1 nicht mehr vorliegen. Für die Ausstellung der Benachrichtigung über diese Befreiung gilt Abs. 6 erster Satz sinngemäß.
+(8) Die Übermittlung von personenbezogenen Daten aus dem Verzeichnis gemäß Abs. 2, die den Gesundheitszustand einer Person betreffen, an andere als die im Abs. 2 genannten Empfänger ist unzulässig.
 
 ## Art. 2 § 17
 <!-- {"label":"Art. 2 § 17","id":"NOR12109815","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -596,12 +596,12 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 150/2002)
 
 ## Art. 2 § 19a
-<!-- {"label":"Art. 2 § 19a","id":"NOR40149379","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"Art. 2 § 19a","id":"NOR40202310","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Rechtsmittel**
 § 19a. (1) Gegen Bescheide gemäß § 19 Abs. 2, die ohne Durchführung eines Ermittlungsverfahrens
-- 1. auf Grund gespeicherter Daten oder
-- 2. auf Grund von den Trägern der Sozialversicherung oder von sonstigen Institutionen auf maschinell verwertbaren Datenträgern übermittelten Daten
+- 1. auf Grund gespeicherter personenbezogener Daten oder
+- 2. auf Grund von den Trägern der Sozialversicherung oder von sonstigen Institutionen auf maschinell verwertbaren Datenträgern übermittelten personenbezogenen Daten
 im Wege der automationsunterstützten Datenverarbeitung erlassen worden sind, kann bei der Behörde, die den Bescheid erlassen hat, innerhalb von zwei Wochen nach Zustellung des Bescheides schriftlich Vorstellung erhoben werden. Die Behörde hat nach Prüfung der Sach- und Rechtslage die Angelegenheit neuerlich zu entscheiden. Der Vorstellung kommt aufschiebende Wirkung zu. Die Beschwerde an das Bundesverwaltungsgericht kann erst nach Entscheidung über die Vorstellung erhoben werden.
 (2) Dem Ausgleichstaxfonds (§ 10 Abs. 1) kommt im Beschwerdeverfahren über Ausgleichstaxen oder Prämien Parteistellung zu.
 
@@ -629,13 +629,13 @@ im Wege der automationsunterstützten Datenverarbeitung erlassen worden sind, ka
 § 21. Wer trotz nachweislicher Aufforderung durch das Bundesamt für Soziales und Behindertenwesen die Abschrift des Verzeichnisses über die Beschäftigung von begünstigten Behinderten (§ 2) bzw. von Inhabern einer Amtsbescheinigung oder eines Opferausweises (§ 5 Abs. 3) gemäß § 16 Abs. 2 nicht vorlegt, wer in die Verzeichnisabschrift vorsätzlich unwahre Angaben aufnimmt oder wer die Anzeigeverpflichtung nach § 15 Abs. 2 verletzt, begeht, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 727 Euro zu bestrafen. Die Geldstrafen fließen dem Ausgleichstaxfonds zu.
 
 ## Art. 2 § 22
-<!-- {"label":"Art. 2 § 22","id":"NOR40190988","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"Art. 2 § 22","id":"NOR40202311","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Mitwirkung bei der Durchführung des Gesetzes**
 § 22. (1) Alle Behörden, Ämter, Anstalten und Körperschaften des öffentlichen Rechtes sind verpflichtet, im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken.
-(2) Die Mitwirkung gemäß Abs. 1 erstreckt sich bei den Trägern der Sozialversicherung auch auf die Übermittlung der gespeicherten Daten über Dienstgeber und Versicherte auf maschinell verwertbaren Datenträgern, soweit diese Daten für die Beurteilung der Einstellungspflicht und deren Erfüllung, die Berechnung und Vorschreibung der Ausgleichstaxen und Prämien sowie die Erfassung der begünstigten Personen (§§ 2 und 5 Abs. 3) und der Förderungswerber (§ 10a Abs. 2, 3 und 3a) eine wesentliche Voraussetzung bilden.
+(2) Die Mitwirkung gemäß Abs. 1 erstreckt sich bei den Trägern der Sozialversicherung auch auf die Übermittlung der gespeicherten personenbezogenen Daten über Dienstgeber und Versicherte auf maschinell verwertbaren Datenträgern, soweit diese personenbezogenen Daten für die Beurteilung der Einstellungspflicht und deren Erfüllung, die Berechnung und Vorschreibung der Ausgleichstaxen und Prämien sowie die Erfassung der begünstigten Personen (§§ 2 und 5 Abs. 3) und der Förderungswerber (§ 10a Abs. 2, 3 und 3a) eine wesentliche Voraussetzung bilden.
 (3) Die Mitwirkung an der Berechnung und Vorschreibung der Ausgleichstaxen und Prämien (§§ 9 und 9a) sowie am Verfahren nach diesem Bundesgesetz obliegt nach Maßgabe des § 2 Abs. 1 bis 4 des Bundesgesetzes über die Bundesrechenzentrum GmbH, BGBl. Nr. 757/1996, der Bundesrechenzentrum GmbH.
-(4) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz und das Bundesamt für Soziales und Behindertenwesen sind insoweit zur Verwendung von personenbezogenen Daten im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, betreffend Dienstgeber, einschließlich deren Dienstnehmer, begünstigte Personen (§§ 2 und 5 Abs. 3), Förderungswerber (§ 10a), Integrative Betriebe (§ 11) sowie Ausbildungseinrichtungen (§ 11a) ermächtigt, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben (§§ 1, 6, 7k, 7l, 7m, 7n, 8, 8a, 9, 9a, 10, 10a, 11, 11a, 12, 14, 15, 17, 17a, 18 und 26) eine wesentliche Voraussetzung ist. Daten betreffend eine Behinderung im Sinne der Z 3 dürfen vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundesamt für Soziales und Behindertenwesen nur für Zwecke der Angelegenheiten der Feststellung des Grades der Behinderung und der Zugehörigkeit zum Kreis der begünstigten Behinderten (§§ 2 und 14), der Schlichtungsverfahren (§§ 7k, 7l, 7m, 7n), der Zustimmung zur Kündigung (§ 8) sowie der Gewährung von Fördermaßnahmen und Unterstützungsmaßnahmen (§§ 6, 10a, 11, 11a und 15) verarbeitet werden. Für Zwecke der Angelegenheiten der Überprüfung der Beschäftigungspflicht (§§ 1, 9, 9a, 16 bis 18) dürfen vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundesamt für Soziales und Behindertenwesen die Daten im Sinne der Z 3 betreffend die Zugehörigkeit zum Kreis der begünstigten Behinderten verarbeitet werden. Verpflichtungen, die sich auf Grund anderer Rechtsvorschriften ergeben, bleiben unberührt.
+(4) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz und das Bundesamt für Soziales und Behindertenwesen sind insoweit zur Verarbeitung von personenbezogenen Daten betreffend Dienstgeber, einschließlich deren Dienstnehmer, begünstigte Personen (§§ 2 und 5 Abs. 3), Förderungswerber (§ 10a), Integrative Betriebe (§ 11) sowie Ausbildungseinrichtungen (§ 11a) ermächtigt, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben (§§ 1, 6, 7k, 7l, 7m, 7n, 8, 8a, 9, 9a, 10, 10a, 11, 11a, 12, 14, 15, 17, 17a, 18 und 26) eine wesentliche Voraussetzung ist. Personenbezogene Daten betreffend eine Behinderung im Sinne der Z 3 dürfen vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundesamt für Soziales und Behindertenwesen nur für Zwecke der Angelegenheiten der Feststellung des Grades der Behinderung und der Zugehörigkeit zum Kreis der begünstigten Behinderten (§§ 2 und 14), der Schlichtungsverfahren (§§ 7k, 7l, 7m, 7n), der Zustimmung zur Kündigung (§ 8) sowie der Gewährung von Fördermaßnahmen und Unterstützungsmaßnahmen (§§ 6, 10a, 11, 11a und 15) verarbeitet werden. Für Zwecke der Angelegenheiten der Überprüfung der Beschäftigungspflicht (§§ 1, 9, 9a, 16 bis 18) dürfen vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundesamt für Soziales und Behindertenwesen die personenbezogenen Daten im Sinne der Z 3 betreffend die Zugehörigkeit zum Kreis der begünstigten Behinderten verarbeitet werden. Verpflichtungen, die sich auf Grund anderer Rechtsvorschriften ergeben, bleiben unberührt.
 Die in Frage kommenden Datenarten sind:
 - 1. Stammdaten der begünstigten Personen, einschließlich antragstellender Personen (§§ 2 und 5 Abs. 3) und Förderungswerber (§ 10a):
   - a) Namen (Vornamen, Familiennamen),
@@ -646,17 +646,17 @@ Die in Frage kommenden Datenarten sind:
   - f) Telefon- und Faxnummer,
   - g) E-Mail-Adresse,
   - h) Bankverbindung und Kontonummer,
-- 2. Daten über wirtschaftliche und soziale Rahmenbedingungen:
+- 2. personenbezogene Daten über wirtschaftliche und soziale Rahmenbedingungen:
   - a) Familienstand (einschließlich Lebensgemeinschaft),
   - b) unterhaltsberechtigte Familienangehörige,
   - c) Ausbildung, Erwerbstätigkeit und Status der Person (erwerbstätig, arbeitslos, Pensionist, in Schul- oder Berufsausbildung, selbstversichert, Zugehörigkeit zum Kreis der begünstigten Behinderten, Inhaber einer Amtsbescheinigung oder eines Opferausweises),
   - d) Einkommen (eigenes Einkommen, Partnereinkommen, Haushaltseinkommen),
-- 3. Daten betreffend eine Behinderung:
+- 3. personenbezogenen Daten betreffend eine Behinderung:
   - a) Funktionseinschränkungen,
   - b) Grad der Behinderung,
-- 4. Daten über Betreuungsverläufe:
-  - a) Daten und Angaben zu Verfahren gemäß den §§ 7k, 7l, 7m und 8,
-  - b) Art. Inhalt, Dauer und Höhe gewährter Förder- und Unterstützungsmaßnahmen,
+- 4. personenbezogenen Daten über Betreuungsverläufe:
+  - a) personenbezogenen Daten und Angaben zu Verfahren gemäß den §§ 7k, 7l, 7m und 8,
+  - b) Art, Inhalt, Dauer und Höhe gewährter Förder- und Unterstützungsmaßnahmen,
 - 5. Stammdaten der Arbeitgeber:
   - a) Namen, Firmennamen und Betriebsnamen,
   - b) Firmensitz und Betriebssitz sowie Gerichtsstand,
@@ -669,14 +669,14 @@ Die in Frage kommenden Datenarten sind:
   - i) Telefon- und Faxnummer,
   - j) E-Mail-Adresse,
   - k) Bankverbindung und Kontonummer,
-- 6. Daten über Pflichtstellen:
+- 6. personenbezogenen Daten über Pflichtstellen:
   - a) Gesamtzahl, Höhe der Ausgleichstaxen,
   - b) offene Pflichtstellen,
   - c) besetzte Pflichtstellen,
   - d) Arbeitszeit (Lage und Ausmaß),
   - e) Entlohnung.
-(4a) Die Datenanwendungen für die Besorgung der Aufgaben nach Abs. 4 haben Datenschutz und Datensicherheit zu gewährleisten. Insbesondere sind bei der Verwendung der Daten dem Stand der Technik entsprechende Datensicherungsmaßnahmen gemäß § 14 des Datenschutzgesetzes 2000 zu treffen. Die getroffenen Datensicherheitsmaßnahmen sind zu dokumentieren.
-(5) Die regionalen Geschäftsstellen des Arbeitsmarktservice hat das Bundesamt für Soziales und Behindertenwesen zu benachrichtigen, wenn ein im § 5 Abs. 2 genannter Behinderter auf einen Ausbildungs- oder Arbeitsplatz vermittelt wird.
+(Anm.: Abs. 4a aufgehoben durch Art. 30 Z 7, BGBl. I Nr. 32/2018)
+(5) Die regionalen Geschäftsstellen des Arbeitsmarktservice haben das Bundesamt für Soziales und Behindertenwesen zu benachrichtigen, wenn ein im § 5 Abs. 2 genannter Mensch mit Behinderung auf einen Ausbildungs- oder Arbeitsplatz vermittelt wird.
 (Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 360/1982)
 
 ## Art. 2 § 22a
