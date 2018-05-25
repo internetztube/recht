@@ -104,15 +104,15 @@ von bundesgesetzlich geregelten Gebühren, Verkehrsteuern und Verwaltungsabgaben
 (4) Die Gebühren für die Zustellung der nach diesem Bundesgesetz gewährten Geldleistungen trägt der Bund.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12049444","since":"1988-04-22"} -->
+<!-- {"label":"§ 13","id":"NOR40203139","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-§ 13. Alle Organe des Bundes, der Länder und Gemeinden und die sonstigen im Vollziehungsbereich des Bundes eingerichteten Rechtsträger des öffentlichen Rechts haben die zur Durchführung dieses Bundesgesetzes erforderlichen Auskünfte zu erteilen. Die Auskunftspflicht erstreckt sich jedoch nicht auf Tatsachen, die aus finanzbehördlichen Bescheiden des Leistungswerbers ersichtlich sind. Die Weitergabe solcher Daten an Dritte ist unzulässig.
+§ 13. Alle Organe des Bundes, der Länder und Gemeinden und die sonstigen im Vollziehungsbereich des Bundes eingerichteten Rechtsträger des öffentlichen Rechts haben die zur Durchführung dieses Bundesgesetzes erforderlichen Auskünfte zu erteilen. Die Auskunftspflicht erstreckt sich jedoch nicht auf Tatsachen, die aus finanzbehördlichen Bescheiden des Leistungswerbers ersichtlich sind. Die Weitergabe solcher personenbezogener Daten an Dritte ist unzulässig.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12055663","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
+<!-- {"label":"§ 14","id":"NOR40203140","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 14. (1) Die Bundesrechenzentrum GmbH hat bei der Besorgung der Geschäfte, die dem Bundesminister für Arbeit und Soziales und den Landeshauptmännern nach diesem Bundesgesetz obliegen, mitzuwirken, soweit eine solche Mitwirkung im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist.
-(2) Die zur Durchführung des Opferfürsorgegesetzes automationsunterstützt verarbeiteten Daten über Opfer des Kampfes um ein freies, demokratisches Österreich und Opfer der politischen Verfolgung sind zur Durchführung dieses Bundesgesetzes heranzuziehen.
+(2) Die zur Durchführung des Opferfürsorgegesetzes automationsunterstützt verarbeiteten personenbezogenen Daten über Opfer des Kampfes um ein freies, demokratisches Österreich und Opfer der politischen Verfolgung sind zur Durchführung dieses Bundesgesetzes heranzuziehen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40203141","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
