@@ -23,7 +23,7 @@ language_status: "official"
 (3) Die Zuteilung der Fördermittel an die Förderungswerber obliegt der nach dem KommAustria-Gesetz, Art. I BGBl. I Nr. 32/2001, eingerichteten Kommunikationsbehörde Austria (KommAustria).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40162279","since":"2014-05-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 2","id":"NOR40201918","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Allgemeine Förderungsvoraussetzungen**
 § 2. (1) Fördermittel sind nach Maßgabe dieses Bundesgesetzes und der im Bundesfinanzgesetz vorgesehenen Mittel Verlegern von Tages- oder Wochenzeitungen auf deren Verlangen zu gewähren, sofern von der periodischen Druckschrift folgende Voraussetzungen erfüllt sind:
@@ -37,7 +37,7 @@ language_status: "official"
 (2) Die Voraussetzungen des Abs. 1 Z 4 und 5 entfallen bei Druckschriften, die in einer Sprache der Volksgruppen gemäß Art. 8 Abs. 2 B-VG herausgegeben werden.
 (3) Verleger, die Förderungen nach Abschnitt II sowie Abschnitt III dieses Bundesgesetzes in Anspruch nehmen wollen, haben der KommAustria die Auflagezahlen der Druckschrift mitzuteilen.
 (4) Verleger von Tageszeitungen haben auf Verlangen der KommAustria die Auflagezahlen gemäß Abs. 3 gegliedert nach Bundesländern mitzuteilen.
-(5) Sämtliche Auflagezahlen müssen durch eine einschlägige Branchenorganisation, die diese Leistungsmerkmale für die Mitglieder nach branchenüblichen Kriterien erhebt, bestätigt werden. Soweit der Förderungswerber nicht Mitglied einer solchen Branchenorganisation ist, hat er die Bestätigung eines Wirtschaftstreuhänders, der sonst in keinem Auftragsverhältnis zu ihm steht, über die Prüfung der Auflagezahlen beizubringen. Des weiteren kann die KommAustria von den Förderungswerbern weitere Daten und Belege anfordern, wenn dies zur Beurteilung der Förderungswürdigkeit oder Berechnung der Förderhöhe erforderlich ist.
+(5) Sämtliche Auflagezahlen müssen durch eine einschlägige Branchenorganisation, die diese Leistungsmerkmale für die Mitglieder nach branchenüblichen Kriterien erhebt, bestätigt werden. Soweit der Förderungswerber nicht Mitglied einer solchen Branchenorganisation ist, hat er die Bestätigung eines Wirtschaftstreuhänders, der sonst in keinem Auftragsverhältnis zu ihm steht, über die Prüfung der Auflagezahlen beizubringen. Des Weiteren kann die KommAustria von den Förderungswerbern weitere personenbezogene Daten und Belege anfordern, wenn dies zur Beurteilung der Förderungswürdigkeit oder Berechnung der Förderhöhe erforderlich ist.
 (6) Verleger von Tages- und Wochenzeitungen, die Förderungen gemäß diesem Bundesgesetz in Anspruch nehmen wollen, haben gegenüber der KommAustria Eigentums- und Beteiligungsverhältnisse offen zu legen.
 (7) Kopfblätter, Mutationen sowie andere Druckschriften, die von demselben Verleger unter dem gleichen Namen oder unter einem nur durch eine regionale Bezeichnung abweichenden Namen herausgebracht oder überwiegend von derselben Redaktion gestaltet werden, sind nicht gesondert zu fördern, sondern sind dem Stammblatt zuzurechnen.
 (8) Wird in einer Tages- oder Wochenzeitung eine gerichtlich strafbare Handlung nach § 283 StGB oder nach den Bestimmungen des Verbotsgesetzes verwirklicht, so entfällt – vorausgesetzt es liegt eine rechtskräftige Verurteilung dieser Tat vor – die Förderungswürdigkeit für das Kalenderjahr, in dem die rechtskräftige Verurteilung erfolgt.

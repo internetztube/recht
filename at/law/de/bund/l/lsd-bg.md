@@ -139,7 +139,7 @@ Die Haftung des Auftraggebers wird zum Zeitpunkt des Zugangs der schriftlichen I
 (3) Die Haftung des Auftraggebers erstreckt sich auf den Arbeitnehmer jedes weiteren Auftragnehmers, wenn die Auftragserteilung als Rechtsgeschäft anzusehen ist, das darauf abzielt, die Haftung zu umgehen (Umgehungsgeschäft), und der Auftraggeber dies wusste oder auf Grund offensichtlicher Hinweise ernsthaft für möglich halten musste und sich damit abfand.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40181698","since":"2017-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40202457","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **3. Abschnitt**
 **Behörden**
@@ -154,9 +154,9 @@ Die Haftung des Auftraggebers wird zum Zeitpunkt des Zugangs der schriftlichen I
 - 4. die Bauarbeiter-Urlaubs- und Abfertigungskasse mit der Wahrnehmung der nach § 15 übertragenen Aufgaben im Baubereich;
 - 5. die Bezirksverwaltungsbehörden mit der Durchführung von Verwaltungsstrafverfahren nach diesem Bundesgesetz;
 - 6. die Zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung nach dem Ausländerbeschäftigungsgesetz und dem Lohn- und Sozialdumping-Bekämpfungsgesetz des Bundesministeriums für Finanzen (Zentrale Koordinationsstelle) mit der Erfassung und Bearbeitung einer Entsendemeldung oder Meldung einer Arbeitskräfteüberlassung.
-(2) Die Abgabenbehörden üben bei der Verwendung von Daten im Zusammenhang mit Erhebungen hinsichtlich der §§ 12 und 29 die Funktion eines Dienstleisters im Sinne des § 4 Z 5 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, aus.
-(3) Das Kompetenzzentrum LSDB übt im Zusammenhang mit seinen Tätigkeiten nach § 13 die Funktion eines Auftraggebers im Sinne des § 4 Z 4 DSG 2000.
-(4) Im Übrigen ist auf die sich aus diesem Bundesgesetz ergebenden Tätigkeiten der Abgabenbehörden und des Kompetenzzentrums LSDB § 14 DSG 2000 anzuwenden. Die von den Abgabenbehörden im Zuge von Erhebungen nach § 12 ermittelten personenbezogenen Daten sind nach Ablauf von fünf Jahren ab dem Beginn der Erhebungen zu einem bestimmten Sachverhalt zu löschen. Diese Frist verlängert sich um zehn Jahre, wenn in Bezug auf den Sachverhalt ein Strafbescheid erlassen wird. Ist ersichtlich, dass im Hinblick auf den Sachverhalt kein strafbares Verhalten vorliegt, sind die personenbezogenen Daten unverzüglich zu löschen.
+(2) Die Abgabenbehörden üben bei der Verwendung von Daten im Zusammenhang mit Erhebungen hinsichtlich der §§ 12 und 29 die Funktion eines Auftragsverarbeiters im Sinne von Art. 4 Z 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, (im Folgenden: DSGVO) aus.
+(3) Das Kompetenzzentrum LSDB übt im Zusammenhang mit seinen Tätigkeiten nach § 13 die Funktion eines Verantwortlichen im Sinne von Art. 4 Z 7 DSGVO aus.
+(4) Die von den Abgabenbehörden im Zuge von Erhebungen nach § 12 ermittelten personenbezogenen Daten sind nach Ablauf von fünf Jahren ab dem Beginn der Erhebungen zu einem bestimmten Sachverhalt zu löschen. Diese Frist verlängert sich um zehn Jahre, wenn in Bezug auf den Sachverhalt ein Strafbescheid erlassen wird. Ist ersichtlich, dass im Hinblick auf den Sachverhalt kein strafbares Verhalten vorliegt, sind die personenbezogenen Daten unverzüglich zu löschen.
 (5) Das Verwenden von personenbezogenen Daten ist nur zulässig, soweit dies die Erfüllung der sich aus diesem Bundesgesetz ergebenden Aufgaben zwingend erfordert.
 
 ## § 12
