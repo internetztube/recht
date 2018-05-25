@@ -43,26 +43,26 @@ eingerichtet.
 umgesetzt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40192677","since":"2017-01-01","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40203399","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **2. Abschnitt**
 **Gesundheitsberuferegister**
 **Registrierungsbehörden**
 § 4. (1) Angehörige eines Gesundheitsberufs gemäß § 1 Abs. 2, die auf Grund der Ausübung ihres Berufs Mitglieder der Arbeiterkammer gemäß § 10 Arbeiterkammergesetz 1992, BGBl. Nr. 626/1991, sind, sind durch die Bundesarbeitskammer im übertragenen Wirkungsbereich zu registrieren. Die Bundesarbeitskammer hat die übertragenen Aufgaben unabhängig von ihren im eigenen Wirkungsbereich wahrzunehmenden Aufgaben gemäß Arbeiterkammergesetz 1992 ohne Unterschied der zu registrierenden Personen durchzuführen.
 (2) Die Bundesarbeitskammer kann die Arbeiterkammern mit der Durchführung der Verwaltungsverfahren gemäß Abs. 1 betrauen, die im Namen der Bundesarbeitskammer durchzuführen sind.
-(3) Die Bundesarbeitskammer und die Arbeiterkammern sind bei der Wahrnehmung der Aufgaben gemäß Abs. 1 und 2 Dienstleister im Sinne des § 4 Z 5 Datenschutzgesetz 2000 (DSG 2000), BGBl. I Nr. 165/1999.
+(3) Die Bundesarbeitskammer und die Arbeiterkammern sind bei der Wahrnehmung der Aufgaben gemäß Abs. 1 und 2 Auftragsverarbeiter im Sinne des Art. 4 Z 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1 (im Folgenden: DSGVO).
 (4) Der Gesundheit Österreich GmbH obliegt die Durchführung des Registrierungsverfahrens für jene Angehörigen eines Gesundheitsberufs gemäß § 1 Abs. 2, die nicht von Abs. 1 erfasst sind.
 (5) Für Angehörige der Gesundheitsberufe gemäß § 1 Abs. 2, die sowohl unter Abs. 1 fallen als auch freiberuflich ihren Beruf ausüben, richtet sich die Zuständigkeit der Registrierungsbehörde gemäß Abs. 1 oder 4 nach der überwiegenden Art der Berufsausübung (freiberuflich, im Dienstverhältnis).
 (6) Zugriffsberechtigt auf das Register sind ausschließlich autorisierte Mitarbeiter/innen der Bundesarbeitskammer, der Arbeiterkammern und der Gesundheit Österreich GmbH. Die Erteilung der Zugriffsberechtigungen ist durch die Registrierungsbehörden nachvollziehbar zu dokumentieren. Die Dokumentation ist dem Bundesministerium für Gesundheit und Frauen auf dessen Verlangen zu übermitteln.
 (7) Der/Die Bundesminister/in für Gesundheit und Frauen hat zur Gewährleistung einer qualitativ hochwertigen und einheitlichen Registrierung dafür Sorge zu tragen, dass die Vernetzung und der Austausch der Registrierungsbehörden erfolgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40186847","since":"2017-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40203400","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Führung des Gesundheitsberuferegisters**
 § 5. (1) Der Gesundheit Österreich GmbH obliegt gemäß § 4 Abs. 1 Z 9 des Bundesgesetzes über die Gesundheit Österreich GmbH (GÖGG), BGBl. I Nr. 132/2006, die Führung eines elektronisch unterstützten Registers der zur Berufsausübung berechtigten Angehörigen von Gesundheitsberufen gemäß § 1 Abs. 2 (Gesundheitsberuferegister) nach diesem Bundesgesetz.
-(2) Der/Die Bundesminister/in für Gesundheit und Frauen stellt die technische Infrastruktur für die Führung des Registers zur Verfügung. Er/Sie kann zu diesem Zweck bestehende elektronische Register heranziehen. Der/Die Bundesminister/in für Gesundheit und Frauen ist für diese Datenanwendung Auftraggeber gemäß § 4 Z 4 DSG 2000.
-(3) Für die Führung des Gesundheitsberuferegisters ist die Gesundheit Österreich GmbH Dienstleister im Sinne des § 4 Z 5 DSG 2000.
+(2) Der/Die Bundesminister/in für Gesundheit und Frauen stellt die technische Infrastruktur für die Führung des Registers zur Verfügung. Er/Sie kann zu diesem Zweck bestehende elektronische Register heranziehen. Der/Die Bundesminister/in für Gesundheit und Frauen ist für diese Datenanwendung Verantwortlicher gemäß Art. 4 Z 7 DSGVO.
+(3) Für die Führung des Gesundheitsberuferegisters ist die Gesundheit Österreich GmbH Auftragsverarbeiter gemäß Art 4 Z 8 DSGVO.
 (4) Die Gesundheit Österreich GmbH kann für die Führung des Gesundheitsberuferegisters und den damit verbundenen Aufwendungen von den Registrierungsbehörden einen Ersatz der Kosten verlangen.
 
 ## § 6
@@ -123,12 +123,11 @@ in das Gesundheitsberuferegister eintragen lassen.
 - 2. die Entbindung im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40186851","since":"2017-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40203402","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
-**Datenverwendung**
-§ 9. (1) Die Gesundheit Österreich GmbH ist unter Beachtung des Datenschutzgesetzes 2000, ermächtigt, ausschließlich zur Durchführung der ihr durch dieses Bundesgesetz übertragenen Aufgaben
-- 1. personenbezogene Daten der in das Gesundheitsberuferegister eingetragenen Berufsangehörigen gemäß §§ 6 und 7 zu verarbeiten sowie
-- 2. öffentliche Daten aus dem Gesundheitsberuferegister zu übermitteln.
+**Datenverarbeitung**
+§ 9. (1) Die Gesundheit Österreich GmbH, die Bundesarbeitskammer und die Arbeiterkammern sind unter Einhaltung der DSGVO und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, ermächtigt, ausschließlich zur Durchführung der ihr durch dieses Bundesgesetz übertragenen Aufgaben personenbezogene Daten der in das Gesundheitsberuferegister eingetragenen Berufsangehörigen gemäß §§ 6 und 7 zu verarbeiten.
+(1a) Die Gesundheit Österreich GmbH ist unter Einhaltung der DSGVO und des DSG ermächtigt, öffentliche Daten aus dem Gesundheitsberuferegister an Dritte auf deren Verlangen und Kosten zu übermitteln.
 (2) Soweit dies zur Besorgung einer gesetzlich übertragenen Aufgabe erforderlich ist, ist die Gesundheit Österreich GmbH ermächtigt, Organen von Gebietskörperschaften und dem Hauptverband der österreichischen Sozialversicherungsträger auf deren Verlangen und Kosten, anonymisierte Datensätze bzw. -auswertungen zu übermitteln.
 (3) Die Gesundheit Österreich GmbH ist ermächtigt,
 - 1. Trägern von Ausbildungseinrichtungen für Gesundheitsberufe gemäß § 1 Abs. 2, Universitäten, Fachhochschulen und einschlägige Forschungseinrichtungen,
@@ -139,6 +138,8 @@ in das Gesundheitsberuferegister eintragen lassen.
 - 6. dem Österreichische Gesundheits- und Krankenpflegeverband und
 - 7. dem Dachverband der gehobenen medizinisch-technischen Dienste
 auf deren Verlangen und Kosten, anonymisierte Datensätze bzw. -auswertungen zur Sicherung der Qualität sowie zur Erfüllung ihrer gesetzlichen bzw. satzungsmäßigen (statutarischen) Aufgaben zu übermitteln.
+(4) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 1 und 1a sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 DSGVO ausgeschlossen.
+(5) Werden Daten gemäß Abs. 1 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 DSGVO vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40186852","since":"2017-07-01"} -->
@@ -214,14 +215,14 @@ Für jedes Mitglied ist ein stellvertretendes Mitglied zu nominieren.
 - 4. Empfehlungen über die Weiterentwicklung der Registrierung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40192689","since":"2017-01-01","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 26","id":"NOR40203406","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **6. Abschnitt**
 **Übergangs-, Straf- und Schlussbestimmungen**
 **Bestandsregistrierung**
 § 26. (1) Personen, die am 1. Juli 2018 zur Ausübung eines Gesundheitsberufs gemäß § 1 Abs. 2 berechtigt sind und diesen ausüben, haben sich bis 30. Juni 2019 bei der zuständigen Registrierungsbehörde registrieren zu lassen.
 (2) Bei Personen gemäß Abs. 1 kann von der Vorlage der Nachweise gemäß § 15 Abs. 1a Z 5 bis 7 abgesehen werden.
-(3) Die Gesundheit Österreich GmbH kann im Rahmen der Bestandsregistrierung gegen Kostenersatz und mit Zustimmung der betroffenen Berufsangehörigen Datensätze aus bestehenden Datenbanken übernehmen.
+(3) Die Gesundheit Österreich GmbH kann im Rahmen der Bestandsregistrierung gegen Kostenersatz und mit Einwilligung der betroffenen Berufsangehörigen Datensätze aus bestehenden Datenbanken übernehmen.
 (4) Im Rahmen der Bestandsregistrierung ist § 15 Abs. 6 sinngemäß anzuwenden. Die Vorlage des Qualifikationsnachweises im Original oder in beglaubigter Kopie kann weiters entfallen, sofern
 - 1. der/die Antragsteller/in in einem Beschäftigungsverhältnis zu einem Arbeitgeber steht, der einer inländischen behördlichen Aufsicht unterliegt oder Genehmigung bedarf, oder
 - 2. der Qualifikationsnachweis im Rahmen der Meldung der Freiberuflichkeit bei der Bezirksverwaltungsbehörde geprüft worden ist und die freiberufliche Berufsausübung nicht untersagt wurde.
