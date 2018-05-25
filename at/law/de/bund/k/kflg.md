@@ -78,7 +78,7 @@ language_status: "official"
 - 3. der wechselseitige Entfall nationaler Gebühren und Abgaben für die Erteilung von Konzessionen und mit diesen in Zusammenhang stehenden Bewilligungen.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40184991","since":"2016-08-12","amended_by":"BGBl. I Nr. 79/2016"} -->
+<!-- {"label":"§ 4a","id":"NOR40204073","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Verkehrsunternehmensregister**
 § 4a. (1) Der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie hat bei der Bundesrechenzentrum GmbH ein automationsunterstütztes zentrales Verkehrsunternehmensregister im Sinne des Artikels 16 Verordnung (EG) Nr. 1071/2009 zu führen. Im Register werden die im Inland zum Beruf des Personenkraftverkehrsunternehmers zugelassenen Unternehmen erfasst. Das Register wird zur Speicherung von Daten geführt, die erforderlich sind, um feststellen zu können, welche Personenkraftverkehrsunternehmen über eine Konzession verfügen, welche Verkehrsleiter oder rechtlichen Vertreter für diese Unternehmen bestellt wurden, über welche Art der Konzession diese Unternehmen verfügen, gegebenenfalls die laufende Nummer der Gemeinschaftslizenz und der beglaubigten Kopien. Weiters sind in dem Register auch die Anzahl, Kategorie und Art der schwerwiegenden Verstöße gemäß § 9 Abs. 2 und die Namen der Personen, die für ungeeignet erklärt wurden, die Verkehrstätigkeiten eines Unternehmens zu leiten, zu erfassen.
@@ -90,7 +90,7 @@ language_status: "official"
 - 4. Art der Konzession, Anzahl der im Kraftfahrlinienverkehr eingesetzten Kraftfahrzeuge und gegebenenfalls die laufende Nummer der Gemeinschaftslizenz und der beglaubigten Kopien;
 - 5. Anzahl, Kategorie und Art der in § 9 Abs. 2 genannten schwerwiegenden Verstöße, die in den vorangegangenen zwei Jahren zu einer rechtskräftigen Verurteilung oder einer Bestrafung geführt haben;
 - 6. Namen der Personen, die für ungeeignet erklärt wurden, die Verkehrstätigkeiten eines Unter-nehmens zu leiten, solange die Zuverlässigkeit der betreffenden Person nicht wieder hergestellt ist.
-(4) Die in Abs. 2 genannten Behörden können auf die jeweils in Betracht kommenden Daten zugreifen und diese verwenden. Das Verkehrsunternehmensregister hat eine vollständige Protokollierung aller Datenabfragen vorzunehmen, aus der erkennbar ist, welcher Person welche Daten aus dem Verkehrsunternehmensregister übermittelt wurden. Diese Protokolldaten sind zu speichern und drei Jahre nach der Entstehung dieser Daten zu löschen.
+(4) Die in Abs. 2 genannten Behörden können auf die jeweils in Betracht kommenden Daten zugreifen und diese verarbeiten. Das Verkehrsunternehmensregister hat eine vollständige Protokollierung aller Datenabfragen vorzunehmen, aus der erkennbar ist, welcher Person welche Daten aus dem Verkehrsunternehmensregister übermittelt wurden. Diese Protokolldaten sind zu speichern und drei Jahre nach der Entstehung dieser Daten zu löschen.
 (5) Zusätzlich zu den in Abs. 3 genannten Daten sind folgende Daten in das Verkehrsunternehmensregister einzutragen:
 - 1. bei natürlichen Personen das Geburtsdatum;
 - 2. Nummer, Ausstellungsdatum und Ausstellungsland der Bescheinigung der fachlichen Eignung des Verkehrsleiters;

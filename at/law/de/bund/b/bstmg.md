@@ -97,7 +97,7 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 § 8b. Der Bundesminister für Verkehr, Innovation und Technologie führt im Internet auf der Website des Bundesministeriums für Verkehr, Innovation und Technologie nach Maßgabe des Artikel 19 der Entscheidung 2009/750/EG ein Register, in dem die Mautstrecken und die von ihm gemäß § 8a Abs. 2 registrierten Mautdienstanbieter verzeichnet sind.
 
 ## § 8c
-<!-- {"label":"§ 8c","id":"NOR40180765","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
+<!-- {"label":"§ 8c","id":"NOR40203976","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Streitbeilegung**
 § 8c. (1) Unbeschadet der Zuständigkeit der ordentlichen Gerichte oder der Behörden können der Mautgläubiger und/oder der Mautdienstanbieter Streitigkeiten aus einem zwischen ihnen bestehenden Vertrags- oder Vertragsverhandlungsverhältnis, insbesondere über den diskriminierenden Charakter von Vertragsbedingungen und über deren Angemessenheit im Hinblick auf Kosten und Risiken der Streitparteien, der Schienen-Control GmbH als Vermittlungsstelle vorlegen.
@@ -105,9 +105,11 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 (3) Die Streitparteien und Dritte, die an der Bereitstellung des europäischen elektronischen Mautdienstes auf den Mautstrecken beteiligt sind, sind verpflichtet, an dem Verfahren mitzuwirken und der Vermittlungsstelle auf Verlangen Auskünfte zu erteilen, ihr Unterlagen zu übermitteln und ihr Einsicht in Aufzeichnungen zu gewähren. Die Vermittlungsstelle kann dem Verfahren von den Streitparteien unabhängige Sachverständige auf Kosten der Streitparteien beiziehen oder diese ihrem Personalstand entnehmen. Die Bestellung der Sachverständigen und die Festsetzung ihrer Vergütung hat im Einvernehmen mit den Streitparteien zu erfolgen.
 (4) Die Vermittlungsstelle wirkt auf eine gütliche Einigung zwischen den Streitparteien hin. Kommt eine solche nicht zustande, teilt sie spätestens sechs Monate nach Einlangen des Antrages auf Vermittlung ihre Ansicht zur Streitigkeit mit.
 (5) Im Rahmen der Streitbeilegung findet das Allgemeine Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51, keine Anwendung. Die Vermittlungsstelle hat Richtlinien für die Durchführung des Vermittlungsverfahrens festzulegen und sie auf ihrer Website im Internet zu veröffentlichen.
-(6) Die Vermittlungsstelle hat ihr bekannt gewordene Betriebs- oder Geschäftsgeheimnisse insbesondere nach Maßgabe des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, zu wahren. Die Qualifizierung einer Tatsache als Betriebs- oder Geschäftsgeheimnis obliegt der Vermittlungsstelle, die dabei auch eine Abwägung der Interessen des Berechtigten an der Geheimhaltung einerseits und den Interessen Dritter an der Offenlegung andererseits vorzunehmen hat. Hegt die Vermittlungsstelle berechtigte Zweifel an der Schutzwürdigkeit der Geheimhaltung einer Tatsache, hat sie dies dem Berechtigten mitzuteilen und ihn aufzufordern, sein wirtschaftliches Interesse an der Geheimhaltung glaubhaft zu machen.
+(6) Die Vermittlungsstelle hat ihr bekannt gewordene Betriebs- oder Geschäftsgeheimnisse zu wahren. Die Qualifizierung einer Tatsache als Betriebs- oder Geschäftsgeheimnis obliegt der Vermittlungsstelle, die dabei auch eine Abwägung der Interessen des Berechtigten an der Geheimhaltung einerseits und den Interessen Dritter an der Offenlegung andererseits vorzunehmen hat. Hegt die Vermittlungsstelle berechtigte Zweifel an der Schutzwürdigkeit der Geheimhaltung einer Tatsache, hat sie dies dem Berechtigten mitzuteilen und ihn aufzufordern, sein wirtschaftliches Interesse an der Geheimhaltung glaubhaft zu machen.
 (7) Der Vermittlungsstelle obliegt der Informationsaustausch über ihre Arbeit, Grundsätze und konkreten Vorgehensweisen mit entsprechenden ausländischen Stellen.
-(8) Der Bundesminister für Verkehr, Innovation und Technologie hat mit Wirkung vom 1. Jänner 2017 auf Grundlage des von der Bundesanstalt Statistik Österreich verlautbarten Harmonisierten Verbraucherpreisindex das Vermittlungsentgelt mit Verordnung anzupassen, und zwar durch Heranziehung des kaufmännisch auf eine Dezimalstelle gerundeten Durchschnittes der prozentuellen Veränderungen der Indexwerte für die Monate August 2015 bis Dezember 2015 gegenüber dem Vorjahr. Danach ist auf Grundlage des von der Bundesanstalt Statistik Österreich verlautbarten Harmonisierten Verbraucherpreisindex oder an seine Stelle tretenden Index eine jährliche Anpassung des Vermittlungsentgeltes jeweils mit Wirkung vom 1. Jänner mit Verordnung vorzusehen, und zwar durch Heranziehung der auf eine Dezimalstelle berechneten Rate der Veränderung des Jahresdurchschnittswertes des Vorjahres gegenüber dem entsprechenden Wert des dem Vorjahr vorangegangenen Jahres. Die so errechneten Beträge sind kaufmännisch auf volle Euro zu runden.
+(8) Der Bundesminister für Verkehr, Innovation und Technologie (Anm. 1) hat mit Wirkung vom 1. Jänner 2017 auf Grundlage des von der Bundesanstalt Statistik Österreich verlautbarten Harmonisierten Verbraucherpreisindex das Vermittlungsentgelt mit Verordnung anzupassen, und zwar durch Heranziehung des kaufmännisch auf eine Dezimalstelle gerundeten Durchschnittes der prozentuellen Veränderungen der Indexwerte für die Monate August 2015 bis Dezember 2015 gegenüber dem Vorjahr. Danach ist auf Grundlage des von der Bundesanstalt Statistik Österreich verlautbarten Harmonisierten Verbraucherpreisindex oder an seine Stelle tretenden Index eine jährliche Anpassung des Vermittlungsentgeltes jeweils mit Wirkung vom 1. Jänner mit Verordnung vorzusehen, und zwar durch Heranziehung der auf eine Dezimalstelle berechneten Rate der Veränderung des Jahresdurchschnittswertes des Vorjahres gegenüber dem entsprechenden Wert des dem Vorjahr vorangegangenen Jahres. Die so errechneten Beträge sind kaufmännisch auf volle Euro zu runden.
+(_______________________
+Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, § 8c Abs. 8, § 9 Abs. 2, 6 und 13, § 12 Abs. 1 und 3, § 13 Abs. 1, 1b und 10, § 31 Abs. 1 und § 38 Z 1 und 6 wird jeweils die Wortfolge „Der/der Bundesminister für Verkehr, Innovation und Technologie“ durch die Wortfolge „Die/die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie“ ersetzt, ...“. Die Wortfolge „Der/der Bundesminister für Verkehr, Innovation und Technologie“ gibt es im Gesetzestext nicht. Die Anweisung konnte daher nicht durchgeführt werden.)
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40180766","since":"2016-06-09","amended_by":"BGBl. I Nr. 38/2016"} -->
@@ -195,10 +197,10 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 - 2. beim Besitz einer Jahresvignette und zusätzlichem Erwerb einer Jahresmautkarte für Mautstrecken gemäß § 10 Abs. 2 innerhalb der Gültigkeitsdauer der Jahresvignette 40 € samt Umsatzsteuer auf den jeweils gültigen Jahresmautkartenpreis angerechnet zu erhalten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40193137","since":"2017-05-23","amended_by":"BGBl. I Nr. 65/2017"} -->
+<!-- {"label":"§ 14","id":"NOR40203977","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **4. Teil**
-**Mautordnung und Datenverwendung**
+**Mautordnung und Datenverarbeitung**
 **Erlassung**
 § 14. (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat Bestimmungen über die Benützung der Mautstrecken festzulegen (Mautordnung).
 (2) Die Mautordnung bedarf der Genehmigung des Bundesministers für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen. Die Genehmigung ist zu erteilen, wenn die Mautordnung den gesetzlichen Vorschriften entspricht und wenn sie den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit nicht zuwiderläuft.
@@ -247,22 +249,22 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 (2) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat die Mautordnung auf Verlangen jedermann gegen angemessenen Kostenersatz zuzusenden.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40193145","since":"2017-05-23","amended_by":"BGBl. I Nr. 65/2017"} -->
+<!-- {"label":"§ 16a","id":"NOR40203978","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
-**Datenverwendung**
-§ 16a. (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist berechtigt, die zur Mauteinhebung, zur Mautaufsicht und zur Verfolgung von Mautprellerei erforderlichen personenbezogenen Daten automationsunterstützt zu verwenden.
-(2) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft darf im Anwendungsbereich der fahrleistungsabhängigen Maut folgende Daten verwenden:
+**Datenverarbeitung**
+§ 16a. (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist berechtigt, die zur Mauteinhebung, zur Mautaufsicht und zur Verfolgung von Mautprellerei erforderlichen personenbezogenen Daten automationsunterstützt zu verarbeiten.
+(2) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft darf im Anwendungsbereich der fahrleistungsabhängigen Maut folgende Daten verarbeiten:
 - 1. Daten über Geräte zur elektronischen Entrichtung der fahrleistungsabhängigen Maut;
 - 2. Daten über Fahrzeuge, deren Verwendung auf Bundesstraßen der fahrleistungsabhängigen Maut unterliegt;
 - 3. Kontakt-, Kommunikations-, Zahlungs-, Transaktions- und Verrechnungsdaten;
 - 4. Daten im Zusammenhang mit interoperablen Mautsystemen;
 - 5. Daten über Fälle der Mautprellerei.
-(3) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft darf im Anwendungsbereich der zeitabhängigen Maut sowie der Streckenmaut (§ 32 Abs. 1) folgende Daten verwenden:
+(3) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft darf im Anwendungsbereich der zeitabhängigen Maut sowie der Streckenmaut (§ 32 Abs. 1) folgende Daten verarbeiten:
 - 1. Daten über Fahrzeuge, die über eine digitale Vignette oder über eine digitale Streckenmautberechtigung verfügen;
 - 2. Kontakt-, Kommunikations-, Zahlungs- und Verrechnungsdaten;
 - 3. Transaktionsdaten bei der Streckenmaut;
 - 4. Daten über Fälle der Mautprellerei.
-(4) Das Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) ist berechtigt, die in Anträgen gemäß § 13 Abs. 2 angegebenen Kennzeichen von Kraftfahrzeugen automationsunterstützt zu verwenden.
+(4) Das Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) ist berechtigt, die in Anträgen gemäß § 13 Abs. 2 angegebenen Kennzeichen von Kraftfahrzeugen automationsunterstützt zu verarbeiten.
 
 ## § 16b
 <!-- {"label":"§ 16b","id":"NOR40193146","since":"2017-05-23","amended_by":"BGBl. I Nr. 65/2017"} -->
@@ -302,11 +304,11 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 (7) Soweit in der Mautordnung bestimmt ist, dass die Ersatzmaut auch in bestimmten fremden Währungen gezahlt oder unbar beglichen werden kann, sind von den Mautaufsichtsorganen Zahlungen auch in diesen Formen entgegenzunehmen. Gebühren, Spesen und Abschläge sind vom Mautgläubiger zu tragen.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40193147","since":"2017-05-23","amended_by":"BGBl. I Nr. 65/2017"} -->
+<!-- {"label":"§ 19a","id":"NOR40203979","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Automatische Überwachung**
 § 19a. (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft darf zur Feststellung der ordnungsgemäßen Entrichtung der Maut und zur Verfolgung von Mautprellerei technische Einrichtungen einsetzen, die insbesondere die Erfassung von Fahrzeugart, Achsenzahl, Windschutzscheibe des Fahrzeugs, Fahrzeuglenker, Kennzeichen, Klebevignette, Ort und Zeit der Straßenbenützung ermöglichen. Der Einsatz bildgebender technischer Einrichtungen zur Feststellung der ordnungsgemäßen Entrichtung der zeitabhängigen Maut hat an regelmäßig wechselnden Mautabschnitten zu erfolgen, wobei aber an jedem Mautabschnitt mehrfach im Jahr ein solcher Einsatz erfolgen darf.
-(2) Bilddaten und daraus gewonnene Kennzeichen- und Kontrolldaten, die Fälle ordnungsgemäßer Entrichtung der Maut betreffen, sind unverzüglich in nicht rückführbarer Weise zu löschen. Bilddaten, die Fälle der Mautprellerei dokumentieren, dürfen im Mautsystem gespeichert, aber nur für Zwecke der Einbringung der Maut, der Aufforderung zur Zahlung einer Ersatzmaut und der Verfolgung von Mautprellerei verwendet werden.
+(2) Bilddaten und daraus gewonnene Kennzeichen- und Kontrolldaten, die Fälle ordnungsgemäßer Entrichtung der Maut betreffen, sind unverzüglich in nicht rückführbarer Weise zu löschen. Bilddaten, die Fälle der Mautprellerei dokumentieren, dürfen im Mautsystem gespeichert, aber nur für Zwecke der Einbringung der Maut, der Aufforderung zur Zahlung einer Ersatzmaut und der Verfolgung von Mautprellerei verarbeitet werden.
 (3) Spätestens drei Jahre nach Einbringung der Maut, nach Zahlung der Ersatzmaut oder nach Abschluss des Verwaltungsstrafverfahrens sind im Mautsystem Bilddaten und daraus gewonnene Kennzeichen- und Kontrolldaten, die Fälle der Mautprellerei dokumentieren, in nicht rückführbarer Weise zu löschen. Dies gilt nicht, solange gerichtliche Verfahren über Maut, Ersatzmaut oder Verwaltungsstrafe anhängig sind.
 
 ## § 20

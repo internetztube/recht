@@ -325,7 +325,7 @@ verfügen sowie das 18. Lebensjahr vollendet haben. Im Fall von geführten Toure
 (5) Eine Kundmachung durch „Nachrichten für die Binnenschifffahrt“ im Wege eines Binnenschifffahrts-Informationsdienstes gilt als Fahrbefehl.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40155130","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 24","id":"NOR40203744","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Binnenschifffahrts-Informationsdienste**
 § 24. (1) Auf Wasserstraßen hat die Behörde unter den Voraussetzungen des § 16 Abs. 1 Z 1 oder 2 Fahrwasserinformationen bereitzustellen. Diese umfassen Informationen, Hinweise und Empfehlungen hinsichtlich des Verhaltens der Fahrzeuge im Verkehr und beim Stillliegen, über die Beschaffenheit bzw. die Lage des Fahrwassers, der Landungsplätze oder Häfen, über Gefahren und sonstige verkehrswichtige Umstände einschließlich der Wasserstands- und Eisberichte.
@@ -344,9 +344,9 @@ verfügen sowie das 18. Lebensjahr vollendet haben. Im Fall von geführten Toure
 (14) Daten gemäß Abs. 7, 8, 10 und 11, die im Zusammenhang mit einer Havarie gemäß § 31 oder mit einer groben Verletzung der schifffahrtsrechtlichen Vorschriften im Sinne des § 129 Abs. 1 Z 2 stehen, können auf Anweisung der Schifffahrtsaufsicht, auf Ersuchen der Unfalluntersuchungsstelle, oder bei Unfällen mit Personenschaden auf Ersuchen der Sicherheits- oder Justizbehörden sowie auf Antrag eines an der Havarie Beteiligten bis zum rechtskräftigen Abschluss von Verwaltungs- oder Gerichtsverfahren gespeichert werden, um als Beweismittel verwendet werden zu können.
 (15) Durch Verordnung sind unter Berücksichtigung der Verordnungen der Kommission gemäß Artikel 5 der Richtlinie 2005/44/EG Bestimmungen für die Zuweisung der einheitlichen Europäischen Schiffsnummer im Rahmen von Binnenschifffahrtinformationsdiensten zu erlassen.
 (16) Die Daten zur Identifizierung von Fahrzeugen mit einer einheitlichen Europäischen Schiffsnummer sind in RIS-Anwendungen bis zur nachweislichen Verschrottung des Fahrzeugs zu speichern.
-(17) Die Daten gemäß Abs. 7 bis 16 sind den zuständigen Behörden anderer Staaten zur Verfügung zu stellen, sofern ein gegenseitiger Datenaustausch gesetzlich vereinbart wurde. Diese Daten dürfen anderen Behörden ausschließlich im Rahmen ihrer gesetzlichen Zuständigkeiten und privaten RIS-Benutzern ausschließlich mit Zustimmung des Betroffenen zur Verfügung gestellt werden. Davon ausgenommen ist die Weitergabe von Informationen an Rettungskräfte zu Zwecken der Hilfeleistung.
+(17) Die Daten gemäß Abs. 7 bis 16 sind den zuständigen Behörden anderer Staaten zur Verfügung zu stellen, sofern ein gegenseitiger Datenaustausch gesetzlich vereinbart wurde. Diese Daten dürfen anderen Behörden ausschließlich im Rahmen ihrer gesetzlichen Zuständigkeiten und privaten RIS-Benutzern ausschließlich mit Einwilligung der betroffenen Person zur Verfügung gestellt werden. Davon ausgenommen ist die Weitergabe von Informationen an Rettungskräfte zu Zwecken der Hilfeleistung.
 (18) Der Bundesanstalt Statistik Österreich ist zur Erstellung von Binnenschifffahrtsstatistiken Zugang zu den Daten gemäß Abs. 7 bis 16 zu gewähren.
-(19) Jede Weitergabe von Daten gemäß Abs. 10 und 11, die über die Verwendung gemäß Abs. 7 bis 18 hinaus geht, ist nur mit Zustimmung des Betroffenen gestattet.
+(19) Jede Weitergabe von Daten gemäß Abs. 10 und 11, die über die Verwendung gemäß Abs. 7 bis 18 hinaus geht, ist nur mit Einwilligung der betroffenen Person gestattet.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40104748","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->

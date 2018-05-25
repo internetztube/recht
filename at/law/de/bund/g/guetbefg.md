@@ -433,7 +433,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 § 24. Als vorläufige Sicherheit im Sinne des § 37a VStG kann bei Verdacht einer Übertretung der Vorschriften über den grenzüberschreitenden Güterverkehr mit Kraftfahrzeugen (§§ 7 bis 9) oder einer Zuwiderhandlung gemäß § 23 Abs. 1 Z 3, 6 sowie Z 8 bis 10 ein Betrag von 1 453 Euro festgesetzt werden. Bei Verdacht einer Übertretung des Unternehmers gilt dabei der Lenker als Vertreter des Unternehmers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40147546","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 24a","id":"NOR40204098","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **ABSCHNITT VIII**
 **Erfassung der Verkehrsunternehmen**
@@ -447,7 +447,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 - 4. Art der Konzession und Anzahl der Kraftfahrzeuge, für die die Konzession erteilt wurde, und gegebenenfalls laufende Nummer der Gemeinschaftslizenz und der beglaubigten Kopien;
 - 5. Anzahl, Kategorie und Art der in § 5 Abs. 2 Z 3 genannten schwerwiegenden Verstöße, die in den vorangehenden zwei Jahren zu einer rechtskräftigen Verurteilung oder einer Bestrafung geführt haben;
 - 6. Namen der Personen, die für ungeeignet erklärt wurden, als Verkehrsleiter die Verkehrstätigkeiten eines Unternehmens zu leiten, solange die Zuverlässigkeit der betreffenden Person nicht wieder hergestellt ist.
-(4) Die gemäß § 20 Abs. 5 zuständigen Behörden können auf die jeweils in Betracht kommenden Daten zugreifen und diese verwenden. Das Verkehrsunternehmensregister hat eine vollständige Protokollierung aller Datenabfragen vorzunehmen, aus der erkennbar ist, welcher Person welche Daten aus dem Verkehrsunternehmensregister übermittelt wurden. Diese Protokolldaten sind zu speichern und drei Jahre nach der Entstehung dieser Daten zu löschen.
+(4) Die gemäß § 20 Abs. 5 zuständigen Behörden können auf die jeweils in Betracht kommenden Daten zugreifen und diese verarbeiten. Das Verkehrsunternehmensregister hat eine vollständige Protokollierung aller Datenabfragen vorzunehmen, aus der erkennbar ist, welcher Person welche Daten aus dem Verkehrsunternehmensregister übermittelt wurden. Diese Protokolldaten sind zu speichern und drei Jahre nach der Entstehung dieser Daten zu löschen.
 (5) Zusätzlich zu den in Abs. 3 genannten Daten sind folgende Daten in das Verkehrsunternehmensregister einzutragen:
 - 1. bei natürlichen Personen das Geburtsdatum;
 - 2. Nummer, Ausstellungsdatum und Ausstellungsland der Bescheinigung der fachlichen Eignung des Verkehrsleiters;
