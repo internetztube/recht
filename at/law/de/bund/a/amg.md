@@ -1131,7 +1131,7 @@ Liegen aussagekräftige Daten nach Z 1 und aus klinischen Prüfungen an Patiente
 (2) Der Nachweis über die genannten Eignungskriterien ist seitens des Prüfers dem Bundesamt für Sicherheit im Gesundheitswesen sowie dem Sponsor zu erbringen. Falls der Prüfer auf einem der Teilgebiete gemäß Abs. 1 Z 3 nicht die entsprechenden Kenntnisse und Erfahrungen besitzt, sind von ihm einschlägige Fachkräfte mitverantwortlich beizuziehen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40153269","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
+<!-- {"label":"§ 36","id":"NOR40203734","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 § 36. Der Prüfer hat
 - 1. sich mit den Eigenschaften des Prüfpräparates eingehend vertraut zu machen,
@@ -1141,7 +1141,10 @@ Liegen aussagekräftige Daten nach Z 1 und aus klinischen Prüfungen an Patiente
 - 5. die Einwilligung nach Aufklärung vor Einschluß in die klinische Prüfung entsprechend § 38 zu erwirken,
 - 6. allen Mitarbeitern, die in die Durchführung der klinischen Prüfung oder in die Betreuung der Prüfungsteilnehmer eingebunden sind, alle relevanten Informationen zur Verfügung zu stellen,
 - 7. eine sichere und von anderen Arzneimitteln getrennte Aufbewahrung und Handhabung des Prüfpräparates zu gewährleisten, dessen Abgabe oder Anwendung an Prüfungsteilnehmern zu dokumentieren und nicht verwendete Prüfpräparate dem Sponsor zurückzustellen,
-- 8. die Daten korrekt zu erheben, festzuhalten und zu berichten, den Umgang mit der verschlüsselten Zuordnung zu Behandlungsgruppen und die Dokumentation darüber mit äußerster Sorgfalt handzuhaben und sicherzustellen, daß der Behandlungsschlüssel ausschließlich unter den im Prüfplan angegebenen Umständen gebrochen wird,
+- 8. die Daten korrekt zu verarbeiten, insbesondere zu erheben, zu erfassen und zu übermitteln,
+- 8a. die Daten (Z 8) ehestmöglich zu pseudonymisieren, die Pseudonymisierung zu dokumentieren, die Dokumentation mit äußerster Sorgfalt handzuhaben und sicherzustellen, dass die Zuordnung zu einer spezifischen betroffenen Person ausschließlich unter den im Prüfplan angegebenen Umständen erfolgt,
+- 8b. für den Sponsor die Pflichten nach Art. 13, 15, 16 und 18 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, zu erfüllen,
+- 8c. bei Verletzungen des Schutzes personenbezogener Daten den Prüfungsteilnehmer gemäß Art. 34 Datenschutz-Grundverordnung zu benachrichtigen und den Sponsor davon zu informieren,
 - 9. dem Sponsor gemäß § 41d unverzüglich über schwerwiegende unerwünschte Ereignisse zu berichten und die notwendigen Maßnahmen zum Schutz der Prüfungsteilnehmer zu treffen,
 - 10. alle Daten im Zusammenhang mit der klinischen Prüfung zum Zweck eines Audits oder einer Inspektion zugänglich zu machen,
 - 11. die Erstellung des Abschlußberichtes der klinischen Prüfung zu gewährleisten und diesen zu unterzeichnen, und
@@ -1181,14 +1184,16 @@ Liegen aussagekräftige Daten nach Z 1 und aus klinischen Prüfungen an Patiente
 (2) Die Einwilligung im Sinne des Abs. 1 darf jederzeit widerrufen werden. Sind für die Durchführung der klinischen Prüfung mehrere Einwilligungen erforderlich, so darf die klinische Prüfung an diesem Prüfungsteilnehmer nicht fortgesetzt werden, wenn auch nur eine dieser Einwilligungen widerrufen wird.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40107389","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
+<!-- {"label":"§ 39","id":"NOR40203735","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 § 39. (1) Aufklärung und Information müssen sowohl mündlich als auch schriftlich gegeben werden. Die Information muss klarstellen, dass die Ablehnung, an der klinischen Prüfung teilzunehmen, oder das Ausscheiden aus der klinischen Prüfung zu einem beliebigen Zeitpunkt ohne nachteilige Folgen, insbesondere für die weitere medizinische Versorgung des Prüfungsteilnehmers bleibt.
 (2) Wenn ein Prüfungsteilnehmer nach umfassender Aufklärung in die Teilnahme einwilligt, muss seine Einwilligung in schriftlicher Form festgehalten werden. Die Einwilligung muss datiert und mit der Unterschrift des Prüfungsteilnehmers abgegeben werden. Sofern der Prüfungsteilnehmer dazu nicht in der Lage ist, muss die Einwilligung vor einem Zeugen abgegeben werden, der die Einwilligung durch seine Unterschrift zu bestätigen hat.
 (3) Die Prüfungsteilnehmer sind über den Zweck und den Umfang der Erhebung und Verwendung personenbezogener Daten zu informieren. Dabei sind die Prüfungsteilnehmer insbesondere darauf hinzuweisen, dass Daten
 - 1. durch den Monitor, während eines Audits und während einer Inspektion durch die Behörde geprüft werden können und
-- 2. verschlüsselt an den Sponsor weitergegeben werden.
-Mit der Einwilligung nach Abs. 2 ist auch die ausdrückliche datenschutzrechtliche Zustimmung einzuholen.
+- 2. pseudonymisiert an den Sponsor weitergegeben werden.
+(3a) Mit der Einwilligung zur Teilnahme an der klinischen Prüfung nach Abs. 2 ist auch die ausdrückliche datenschutzrechtliche Einwilligung einzuholen. Der Widerruf der Einwilligung hat keine Auswirkungen auf Tätigkeiten, die auf der Grundlage der Einwilligung nach Aufklärung bereits vor deren Widerruf durchgeführt wurden, oder auf die Verarbeitung der auf dieser Grundlage erhobenen Daten. Das Recht nach Art. 17 und 20 der Datenschutz-Grundverordnung ist ausgeschlossen. Darüber ist im Zuge der Einholung der Einwilligung aufzuklären.
+(3b) Für die Weiterverarbeitung gemäß Art. 9 Abs. 2 lit. j der Datenschutz-Grundverordnung gilt § 2d Abs. 3 des Forschungsorganisationgesetzes, BGBl. I Nr. 131/2015.
+(3c) Die Abs. 3a und 3b gelten sinngemäß auch für Nicht-interventionelle Studien.
 (4) Die Prüfungsteilnehmer, gegebenenfalls die Erziehungsberechtigten bzw. Sachwalter, müssen über den Versicherungsschutz im Sinne des § 32 Abs. 1 Z 11 informiert werden.
 
 ## § 40
@@ -1320,7 +1325,7 @@ zu berücksichtigen.
 (2) Ist für die in Abs. 1 genannte Person ein Sachwalter für finanzielle Angelegenheiten bestellt, dann ist auch dieser umgehend von der Teilnahme des Betroffenen an der klinischen Prüfung und über den damit verbundenen Versicherungsschutz zu informieren.
 
 ## § 43a
-<!-- {"label":"§ 43a","id":"NOR40107399","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
+<!-- {"label":"§ 43a","id":"NOR40203736","since":"2018-05-25"} -->
 
 § 43a. (1) Kann eine klinische Prüfung ihrer Art nach nur in Notfallsituationen, in denen in angemessener Zeit keine Einwilligung des gesetzlichen Vertreters eingeholt werden kann, durchgeführt werden, so kann an einer Person, die nicht in der Lage ist einzuwilligen, eine klinische Prüfung dann durchgeführt werden, wenn
 - 1. keine Anhaltspunkte dafür bestehen, dass der Patient die klinische Prüfung abgelehnt hat oder ablehnen würde,
@@ -1330,8 +1335,9 @@ zu berücksichtigen.
 - 5. die Vornahme der Prüfung und der Prüfplan von einer Ethikkommission, die über Kenntnisse auf dem Gebiet der betreffenden Krankheit, in Bezug auf die Notfallsituation und die betroffene Patientengruppe verfügt oder die sich in klinischen und ethischen Fragen auf dem Gebiet der betreffenden Erkrankung, in Bezug auf die Notfallsituation und die betroffene Patientengruppe beraten ließ, ausdrücklich für die Durchführung klinischer Prüfungen in Notfallsituationen an Personen, die nicht in der Lage sind, persönlich einzuwilligen, gebilligt wurde, und
 - 6. im Zweifel die Interessen des Patienten stets über den öffentlichen Interessen und den Interessen der Wissenschaft stehen.
 (2) An dem Prüfzentrum, an dem eine klinischen Prüfung in Notfallsituationen an Personen, die nicht in der Lage sind, einzuwilligen, durchgeführt wird, ist die Öffentlichkeit in geeigneter Weise über diesen Umstand zu informieren.
-(3) Erlangt der Patient die Einwilligungsfähigkeit, so ist er unverzüglich darüber zu informieren, dass eine klinische Prüfung in einer Notfallsituation an ihm durchgeführt wurde oder wird. Er ist im Sinne der §§ 38 und 39 aufzuklären. Eine Fortführung der klinischen Prüfung ist nur zulässig, wenn die Einwilligung nach Aufklärung erteilt wird. Eine Verwendung der bis dahin erhobenen Daten bedarf der ausdrücklichen datenschutzrechtlichen Zustimmung.
+(3) Erlangt der Patient die Einwilligungsfähigkeit, so ist er unverzüglich darüber zu informieren, dass eine klinische Prüfung in einer Notfallsituation an ihm durchgeführt wurde oder wird. Er ist im Sinne der §§ 38 und 39 aufzuklären. Eine Fortführung der klinischen Prüfung ist nur zulässig, wenn die Einwilligung nach Aufklärung erteilt wird. Die weitere Verarbeitung der bis dahin erhobenen personenbezogenen Daten bedarf der ausdrücklichen datenschutzrechtlichen Einwilligung.
 (4) Sobald die Einwilligung durch den gesetzlichen Vertreter eingeholt werden kann, ist eine Fortführung der klinischen Prüfung nur unter den Voraussetzungen des § 42 oder § 43 zulässig.
+(5) Verstirbt der Prüfungsteilnehmer vor dem in Abs. 3 und 4 genannten Zeitpunkt, dürfen die bis dahin verarbeiteten Daten für Zwecke dieser klinischen Prüfung verwendet werden.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12137137","since":"1994-02-17","amended_by":"BGBl. Nr. 107/1994"} -->
@@ -1350,14 +1356,15 @@ zu berücksichtigen.
 (2) Die klinische Prüfung eines Arzneimittels darf an Personen, die auf gerichtliche oder behördliche Anordnung angehalten oder gemäß dem Unterbringungsgesetz untergebracht sind, nicht durchgeführt werden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40068783","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
+<!-- {"label":"§ 46","id":"NOR40203737","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Umgang mit Daten**
 § 46. (1) Von Seiten des Sponsors, Monitors und Prüfers sind geeignete Maßnahmen für eine sorgfältige und vertrauliche Handhabung aller im Rahmen einer klinischen Prüfung anfallenden Daten zu setzen.
 (2) Der Prüfplan, die Dokumentation, die zwischen Prüfer und Sponsor getroffenen Vereinbarungen und alle anderen Dokumente, die im Zusammenhang mit der klinischen Prüfung erstellt wurden, müssen durch den Sponsor für einen Zeitraum von 15 Jahren nach Abschluß oder Abbruch der klinischen Prüfung aufbewahrt werden.
-(3) Der Prüfer hat dafür Sorge zu tragen, daß die Unterlagen betreffend die verschlüsselte Zuordnung zu den einzelnen Behandlungsgruppen für einen Zeitraum von 15 Jahren nach Abschluß oder Abbruch der klinischen Prüfung aufbewahrt werden.
+(3) Der Prüfer hat dafür Sorge zu tragen, dass die Unterlagen betreffend die Pseudonymisierung für einen Zeitraum von 15 Jahren nach Abschluss oder Abbruch der klinischen Prüfung aufbewahrt werden.
 (4) Unbeschadet der Aufbewahrungspflicht gemäß Abs. 2 muß der Abschlußbericht durch den Sponsor oder späteren Zulassungsinhaber, 5 Jahre länger aufbewahrt werden als die Arzneispezialität in Österreich zugelassen ist.
-(5) Alle für die klinische Prüfung relevanten Daten und Dokumente müssen auf Anforderung dem Bundesministerium für Gesundheit und Frauen und dem Bundesamt für Sicherheit im Gesundheitswesen verfügbar gemacht werden.
+(4a) Im Hinblick auf die in den Abs. 2 bis 4 genannten Fristen ist das Recht gemäß Art. 17 Datenschutz-Grundverordnung ausgeschlossen.
+(5) Alle für die klinische Prüfung relevanten Daten und Dokumente müssen auf Anforderung dem Bundesamt für Sicherheit im Gesundheitswesen verfügbar gemacht werden. Die Übermittlung personenbezogener Daten ist grundsätzlich nur in pseudonymisierter Form zulässig. Eine Übermittlung direkt personenbezogener Daten eines Prüfungsteilnehmers ist nur zulässig, wenn dies im konkreten Einzelfall zum Schutz des Lebens oder der Gesundheit eines Prüfungsteilnehmers unbedingt erforderlich ist.
 
 ## § 46a
 <!-- {"label":"§ 46a","id":"NOR12133218","since":"1989-01-01"} -->
@@ -1828,7 +1835,7 @@ anzuschließen.
 § 66b. Die Bewilligung gemäß § 63 Abs. 1 oder § 63a Abs. 2 oder 3 oder § 65 Abs. 1 ist aufzuheben, wenn der Inhaber der Betriebsbewilligung auf diese verzichtet.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40148021","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
+<!-- {"label":"§ 67","id":"NOR40203738","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Betriebsüberprüfung**
 § 67. (1) Das Bundesamt für Sicherheit im Gesundheitswesen hat Betriebe gemäß § 62 Abs. 1 vor Erteilung einer Bewilligung gemäß § 63 Abs. 1 oder erforderlichenfalls vor Erteilung einer Bewilligung gemäß § 65 Abs. 1 und in der Folge auf Grund einer Risikobewertung periodisch daraufhin zu überprüfen, ob den Bestimmungen dieses Abschnitts oder der auf Grund dieses Abschnitts erlassenen Verordnungen entsprochen wird und die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel oder Wirkstoffe gewährleistet ist. Der Bundesminister für Gesundheit kann durch Verordnung die Landeshauptleute ermächtigen, solche Arten von Betrieben im betreffenden Bundesland zu überprüfen, bei denen dies auf Grund der Produktpalette im Hinblick auf die Arzneimittelsicherheit gerechtfertigt erscheint.
@@ -1839,9 +1846,10 @@ anzuschließen.
 (5) Das Bundesamt für Sicherheit im Gesundheitswesen kann bei Vorliegen von Verdachtsgründen eines Verstoßes gegen die Bestimmungen dieses Abschnitts oder der auf Grund dieses Abschnitts erlassenen Verordnungen bei Betrieben, die Hilfsstoffe herstellen oder einführen, Betriebsüberprüfungen durchführen. Das Bundesamt für Sicherheit im Gesundheitswesen kann weiters in Räumlichkeiten von Zulassungsinhabern, Registrierungsinhabern oder Arzneimittelvermittlern Betriebsüberprüfungen durchführen.
 (6) Betriebsüberprüfungen gemäß Abs. 1 und 4 sowie Betriebsüberprüfungen gemäß Abs. 5 von Betrieben, die Hilfsstoffe herstellen oder einführen, können auch auf Ersuchen eines anderen Mitgliedstaates, der Europäischen Kommission oder der Agentur durchgeführt werden. Unbeschadet etwaiger Abkommen zwischen der Europäischen Union und Ländern, die nicht Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sind, kann das Bundesamt für Sicherheit im Gesundheitswesen einen Hersteller in dem Land, das nicht Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist, auffordern, sich einer Betriebsüberprüfung nach den Vorgaben der Europäischen Union zu unterziehen
 (7) Das Bundesamt für Sicherheit im Gesundheitswesen hat Betriebsüberprüfungen von Betrieben, die
-- 1. Humanarzneimittel, oder
+- 1. Humanarzneimittel oder
 - 2. Wirkstoffe
-herstellen, kontrollieren oder in Verkehr bringen gemäß den Leitlinien der Europäischen Kommission nach Artikel 111a der Richtlinie 2001/83/EG durchzuführen und dabei mit der Agentur durch Austausch von Informationen über geplante und durchgeführte Betriebsüberprüfungen zusammenzuarbeiten.
+herstellen, kontrollieren oder in Verkehr bringen, gemäß den Leitlinien der Europäischen Kommission nach Art. 111a der Richtlinie 2001/83/EG und der von der Kommission veröffentlichten Sammlung der Gemeinschaftsverfahren für Inspektionen und den Informationsaustausch durchzuführen und dabei mit der Agentur durch Austausch von Informationen über geplante und durchgeführte Betriebsüberprüfungen zusammenzuarbeiten.
+(8) Das Bundesamt für Sicherheit im Gesundheitswesen führt für seine Inspektionstätigkeit ein fachgerecht konzipiertes Qualitätssystem, das von den Organen des Bundesamtes und von diesem beigezogenen Sachverständigen bei diesen Tätigkeiten befolgt wird. Das Qualitätssystem ist bei Bedarf zu aktualisieren.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40148022","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
@@ -2005,7 +2013,7 @@ zu umfassen hat, und
 (6) Das Bundesamt für Sicherheit im Gesundheitswesen hat die Inspektionen gemäß den Leitlinien der Kommission nach Artikel 111a der Richtlinie 2001/83/EG durchzuführen und dabei mit der Agentur durch Austausch von Informationen über geplante und durchgeführte Inspektionen zusammenzuarbeiten.
 
 ## § 75g
-<!-- {"label":"§ 75g","id":"NOR40143567","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 75g","id":"NOR40203739","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Pflichten von Angehörigen der Gesundheitsberufe**
 § 75g. (1) Ärzte, Zahnärzte, Tierärzte, Dentisten, Hebammen und, soweit sie nicht der Meldepflicht gemäß § 75j unterliegen, Apotheker und Gewerbetreibende, die gemäß der Gewerbeordnung 1994 zur Herstellung von Arzneimitteln oder zum Großhandel mit Arzneimitteln berechtigt sind, und Drogisten haben
@@ -2014,7 +2022,7 @@ zu umfassen hat, und
 - 3. das Ausbleiben der erwarteten Wirksamkeit oder
 - 4. nicht ausreichende Wartezeiten
 von Arzneimitteln, die im Inland aufgetreten sind und ihnen auf Grund ihrer beruflichen Tätigkeit bekannt geworden sind, nach Maßgabe einer Verordnung gemäß § 75a unverzüglich dem Bundesamt für Sicherheit im Gesundheitswesen zu melden.
-(2) Die gemäß Abs. 1 Meldepflichtigen haben dem Bundesamt für Sicherheit im Gesundheitswesen alle Beobachtungen und Daten mitzuteilen, die für die Arzneimittelsicherheit von Bedeutung sein können.
+(2) Die gemäß Abs. 1 Meldepflichtigen haben dem Bundesamt für Sicherheit im Gesundheitswesen alle Beobachtungen und Daten mitzuteilen, die für die Arzneimittelsicherheit von Bedeutung sein können. Die Übermittlung personenbezogener Daten ist nur in pseudonymisierter Form zulässig.
 
 ## § 75h
 <!-- {"label":"§ 75h","id":"NOR40143568","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
@@ -2226,23 +2234,23 @@ Ausfertigungen des Tarifs sind vom Bundeministerium (Anm.: richtig: Bundesminist
 (4) Für Barauslagen hat die Partei unabhängig von den im Tarif festgelegten Gebühren gemäß § 76 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, aufzukommen.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40143555","since":"2012-12-15","amended_by":"BGBl. I Nr. 110/2012"} -->
+<!-- {"label":"§ 80","id":"NOR40203740","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **XI. ABSCHNITT**
 **Automationsunterstützter Datenverkehr**
-§ 80. (1) Zur Gewährleistung der Arzneimittelsicherheit sowie zur Gewährleistung des Schutzes von Leben und Gesundheit von Mensch und Tier dürfen die für die Vollziehung dieses Bundesgesetzes benötigten Daten im Sinne des § 4 Z 1 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, über pharmazeutische Unternehmer und Anwender von Arzneimitteln im Zusammenhang mit der Herstellung, der Kontrolle, dem Vertrieb und der Anwendung von Arzneimitteln verarbeitet und in einem Informationsverbundsystem gespeichert werden.
-(2) Zur Gewährleistung der Arzneimittelsicherheit sowie zur Gewährleistung des Schutzes von Leben und Gesundheit von Mensch und Tier dürfen die für die Vollziehung dieses Bundesgesetzes im Hinblick auf die Arzneimittelüberwachung benötigten Daten (§ 4 Z 1 Datenschutzgesetz, BGBl. I Nr. 165/1999) von Patienten im Zusammenhang mit der Anwendung von Arzneimitteln verarbeitet und in einem Informationsverbundsystem gespeichert werden. Diese Verarbeitung hat in anonymisierter Form zu erfolgen.
-(3) Das Bundesamt für Sicherheit im Gesundheitswesen ist ermächtigt, im oder für den automationsunterstützten Datenverkehr Daten im Sinne der Abs. 1 und 2 zu übermitteln an
+§ 80. (1) Zur Gewährleistung der Arzneimittelsicherheit sowie zur Gewährleistung des Schutzes von Leben und Gesundheit von Mensch und Tier dürfen die für die Vollziehung dieses Bundesgesetzes benötigten personenbezogenen Daten über pharmazeutische Unternehmer und Anwender von Arzneimitteln im Zusammenhang mit der Herstellung, der Kontrolle, dem Vertrieb und der Anwendung von Arzneimitteln durch das Bundesamt für Sicherheit im Gesundheitswesen verarbeitet werden.
+(2) Zur Gewährleistung der Arzneimittelsicherheit sowie zur Gewährleistung des Schutzes von Leben und Gesundheit von Mensch und Tier dürfen die für die Vollziehung dieses Bundesgesetzes im Hinblick auf die Arzneimittelüberwachung benötigten personenbezogenen Daten von Patienten im Zusammenhang mit der Anwendung von Arzneimitteln durch die Meldepflichtigen pseudonymisiert übermittelt werden. Die Verarbeitung durch das Bundesamt für Sicherheit im Gesundheitswesen hat in pseudonymisierter Form zu erfolgen, solange die Daten für Zwecke der Arzneimittelüberwachung in dieser Form benötigt werden.
+(3) Das Bundesamt für Sicherheit im Gesundheitswesen ist ermächtigt, die Daten gemäß Abs. 1 und 2 automationsunterstützt zu übermitteln an
 - 1. das Bundesministerium für Gesundheit und Frauen und nachgeordnete Behörden für Zwecke im Sinne der Abs. 1 und 2,
 - 2. die Österreichischen Agentur für Gesundheit und Ernährungssicherheit, den Arzneimittelbeirat, die Abgrenzungskommission sowie Sachverständige, soweit ihnen in Vollziehung dieses Bundesgesetzes Aufgaben zugewiesen werden, die der Zweckbestimmung der Abs. 1 und 2 entsprechen,
 - 3. die Gesundheit Österreich GesmbH, Universitätsinstitute und sonstige der Forschung dienende Institutionen, soweit sie im Interesse der Volksgesundheit tätig sind, für Aufgaben im Sinne der Zweckbestimmung der Abs. 1 und 2,
 - 4. die Österreichische Apothekerkammer, die Österreichische Ärztekammer, die Österreichische Zahnärztekammer, die Österreichische Tierärztekammer und den Hauptverband der österreichischen Sozialversicherungsträger, soweit diese Daten eine wesentliche Voraussetzung für die Erfüllung der ihnen gesetzlich übertragenen Aufgaben bilden,
 - 5. die Weltgesundheitsorganisation im Sinne der in Abs. 1 und 2 angeführten Zweckbestimmung, und
 - 6. die Agentur, die Europäische Kommission, die Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, das European Directorate for the Quality of Medicines (EDQM), den Europarat und ausländische Behörden im Rahmen eines Abkommens über die gegenseitige Anerkennung von Inspektionen, sofern eine Verpflichtung zur Übermittlung der Daten an diese besteht.
-(4) Das Bundesamt für Sicherheit im Gesundheitswesen ist ferner ermächtigt, im oder für den automationsunterstützten Datenverkehr Daten im Sinne des § 4 Z 1 Datenschutzgesetz zu übermitteln an
+(4) Das Bundesamt für Sicherheit im Gesundheitswesen ist ferner ermächtigt, personenbezogene Daten automationsunterstützt zu übermitteln an
 - 1. Krankenanstalten, Kuranstalten, Ärzte, Tierärzte, Zahnärzte und sonstige freiberuflich tätige Angehörige der Gesundheitsberufe sowie Apotheker, soweit sie Arzneimittel in Verkehr bringen oder anwenden und die sichere Anwendung oder der Schutz des Lebens oder der Gesundheit von Mensch oder Tier es erfordern, und
 - 2. internationale Organisationen, sofern eine völkerrechtliche Verpflichtung zur Übermittlung der Daten an diese besteht.
-(5) Das Bundesamt für Sicherheit im Gesundheitswesen und das Bundesministerium für Gesundheit sind soweit dies in einschlägigen arzneimittelrelevanten Richtlinien und Verordnungen der Europäischen Union vorgesehen ist ferner ermächtigt,
+(5) Das Bundesamt für Sicherheit im Gesundheitswesen und das Bundesministerium für Gesundheit sind – soweit dies in einschlägigen arzneimittelrelevanten Richtlinien und Verordnungen der Europäischen Union vorgesehen ist – ferner ermächtigt,
 - 1. Daten in die dort vorgesehenen europäischen Datenbanken einzugeben und
 - 2. Informationen den zuständigen Behörden der Mitgliedstaaten der Europäischen Union, der Agentur und der Europäischen Kommission zu übermitteln.
 
@@ -2292,11 +2300,11 @@ Ausfertigungen des Tarifs sind vom Bundeministerium (Anm.: richtig: Bundesminist
 (2) Für das Verfahren gelten die §§ 443 bis 446 der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975, entsprechend. Für die Anwendung der StPO sind gefälschte Arzneimittel, Wirkstoffe, Hilfsstoffe und Dokumente als Gegenstände zu behandeln, deren Besitz allgemein verboten ist.
 
 ## § 82d
-<!-- {"label":"§ 82d","id":"NOR40148038","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
+<!-- {"label":"§ 82d","id":"NOR40203741","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Sicherstellungsbefugnis und Informationspflichten der Zollbehörden**
 § 82d. (1) Wenn bestimmte Tatsachen darauf schließen lassen, dass gefälschte Arzneimittel, Wirkstoffe, Hilfsstoffe oder Dokumente (§ 82b Abs. 7) nach oder aus Österreich befördert werden, so sind die Zollorgane befugt, diese sicher zu stellen. Von der Sicherstellung haben sie unverzüglich der zuständigen Staatsanwaltschaft zu berichten. Erklärt diese, dass die Voraussetzungen einer Sicherstellung (§ 110 StPO) nicht vorliegen, ist die Sicherstellung sogleich aufzuheben.
-(2) Im Zusammenhang mit der Kontrolle von gefälschten Arzneimitteln, Wirkstoffen, Hilfsstoffen oder Dokumenten dürfen die Zollbehörden personenbezogene Daten verarbeiten (§ 4 Z 9 des Datenschutzgesetzes 2000, DSG 2000, BGBl. I Nr. 165/1999) und diese den zuständigen Strafverfolgungsbehörden übermitteln, soweit dies zur Erfüllung deren gesetzlicher Aufgabe erforderlich ist.
+(2) Im Zusammenhang mit der Kontrolle von gefälschten Arzneimitteln, Wirkstoffen, Hilfsstoffen oder Dokumenten dürfen die Zollbehörden personenbezogene Daten verarbeiten (Art. 4 Z 2 Datenschutz-Grundverordnung) und diese den zuständigen Strafverfolgungsbehörden übermitteln, soweit dies zur Erfüllung deren gesetzlicher Aufgabe erforderlich ist.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40153272","since":"2013-08-04","amended_by":"BGBl. I Nr. 162/2013"} -->
