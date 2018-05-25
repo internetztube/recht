@@ -50,7 +50,7 @@ language_status: "official"
 - 16. „Verfahrensanweisung“ eine schriftliche Anweisung, die die Schritte eines spezifischen Verfahrens beschreibt, einschließlich der zu verwendenden Materialien und Methoden und des erwarteten Endergebnisses.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40144653","since":"2012-12-14"} -->
+<!-- {"label":"§ 4","id":"NOR40203869","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **2. Abschnitt**
 **Grundsätze der Organspende**
@@ -60,7 +60,7 @@ language_status: "official"
 (3) Abs. 1 und 2 stehen der Gewährung einer angemessenen Entschädigung lebender Spenderinnen/Spender für Verdienstentgang und anderer Ausgaben, die durch die Spende und die damit verbundenen medizinischen Maßnahmen verursacht werden, und der Gewährung von Schadenersatz im Fall des Eintritts eines Schadens in Folge der Spende und der sonstigen damit in Zusammenhang stehenden medizinischen Maßnahmen nicht entgegen.
 (4) Werbungen für den Bedarf an Organen oder deren Verfügbarkeit dürfen keine Bezugnahme auf finanziellen Gewinn oder vergleichbare Vorteile enthalten.
 (5) Organe dürfen nicht Gegenstand von Rechtsgeschäften sein, die auf Gewinn gerichtet sind.
-(6) Angaben über die Person von Spenderin/Spender oder Empfängerin/Empfänger sind vom Auskunftsrecht gemäß § 26 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, ausgenommen.
+(6) Angaben über die Person von Spenderin/Spender oder Empfängerin/Empfänger sind vom Auskunftsrecht gemäß Art. 15 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, ausgenommen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40144654","since":"2012-12-14"} -->
@@ -74,27 +74,29 @@ language_status: "official"
 (4) Die Entnahme von Organen und Organteilen Verstorbener zum Zwecke der Transplantation hat Vorrang vor der Entnahme von Zellen und Geweben zur Anwendung beim Menschen. Die Verfügbarkeit von Organen und Organteilen Verstorbener zum Zwecke der Transplantation darf nicht durch eine Entnahme von Zellen und Geweben zur Anwendung beim Menschen beeinträchtigt werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40144655","since":"2012-12-14"} -->
+<!-- {"label":"§ 6","id":"NOR40203870","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Widerspruchsregister**
 § 6. (1) Das durch die Gesundheit Österreich GmbH geführte Widerspruchsregister (§ 5 Abs. 1) dient dem Zweck, auf Verlangen von Personen, die eine Organspende ausdrücklich ablehnen, den Widerspruch gesichert zu dokumentieren, um eine Organentnahme wirksam zu verhindern.
-(2) Mit der Erklärung des Widerspruchs erfolgt eine Zustimmung zur Verarbeitung personenbezogener Daten. Die Erklärung ist von der Person, die eine Organspende ausdrücklich ablehnt, zu unterfertigen.
+(2) Mit der Erklärung des Widerspruchs erfolgt die Einwilligung zur Verarbeitung personenbezogener Daten. Die Erklärung ist von der Person, die eine Organspende ausdrücklich ablehnt, zu unterfertigen.
 (3) Im Widerspruchsregister können folgende Daten der Person, die einen Widerspruch erklärt hat oder für die ein Widerspruch erklärt wurde, verarbeitet werden: Name, Geburtsdatum, Geschlecht, Sozialversicherungsnummer, Adresse, gegebenenfalls Name des gesetzlichen Vertreters.
 (4) Über die erfolgte Eintragung wird durch die Gesundheit Österreich GmbH eine Eintragungsbestätigung ausgestellt. Der Widerspruch gegen eine Organentnahme und die damit verbundene Zustimmung zur Verarbeitung der Daten im Widerspruchsregister kann jederzeit schriftlich widerrufen werden. In diesem Fall ist die Eintragung unverzüglich zu löschen.
-(5) Die Gesundheit Österreich GmbH hat für den Betrieb des Widerspruchsregisters Datensicherheitsmaßnahmen gemäß §§ 14f Datenschutzgesetz 2000 zu ergreifen. Es ist ein Datensicherheitskonzept, in dem sämtliche für den Betrieb des Widerspruchsregisters erforderlichen Datensicherheitsmaßnahmen anzuordnen sind, zu erstellen, das für alle Mitarbeiterinnen/Mitarbeiter der Gesundheit Österreich GmbH verbindlich ist.
-(6) Die Geschäftsführerin/Der Geschäftsführer hat die Zugriffsberechtigungen für die zugriffsberechtigten Mitarbeiterinnen/Mitarbeiter der Gesundheit Österreich GmbH individuell zuzuweisen. Eine Zugriffsberechtigung auf das Widerspruchsregister darf nur eingeräumt werden, wenn die Zugriffsberechtigten über die Bestimmungen gemäß § 15 Datenschutzgesetz 2000 und das Datensicherheitskonzept nach Abs. 5 belehrt wurden.
+(5) Die Gesundheit Österreich GmbH hat für den Betrieb des Widerspruchsregisters Datensicherheitsmaßnahmen gemäß Datenschutz-Grundverordnung zu ergreifen. Es ist ein Datensicherheitskonzept, in dem sämtliche für den Betrieb des Widerspruchsregisters erforderlichen Datensicherheitsmaßnahmen anzuordnen sind, zu erstellen, das für alle Mitarbeiterinnen/Mitarbeiter der Gesundheit Österreich GmbH verbindlich ist.
+(6) Die Geschäftsführerin/Der Geschäftsführer hat die Zugriffsberechtigungen für die zugriffsberechtigten Mitarbeiterinnen/Mitarbeiter der Gesundheit Österreich GmbH individuell zuzuweisen. Eine Zugriffsberechtigung auf das Widerspruchsregister darf nur eingeräumt werden, wenn die Zugriffsberechtigten über die Bestimmungen der Datenschutz-Grundverordnung und das Datensicherheitskonzept nach Abs. 5 belehrt wurden.
 (7) Zugriffsberechtigte sind von der weiteren Ausübung ihrer Zugriffsberechtigung auszuschließen, wenn sie diese zur weiteren Erfüllung der ihnen übertragenen Aufgaben nicht mehr benötigen oder sie die Daten nicht entsprechend ihrer Zweckbestimmung verwenden.
-(8) Bei der Datenverarbeitung gemäß Abs. 2 und 3 ist zur Patientenidentifikation die Verwendung des Namens und des bereichsspezifischen Personenkennzeichens GH und AS (§ 10 Abs. 2 E-Government-Gesetz, BGBl. I Nr. 10/2004) zulässig.
+(8) Bei der Datenverarbeitung gemäß Abs. 2 und 3 ist zur Patientenidentifikation die Verwendung des Namens und des bereichsspezifischen Personenkennzeichens GH und AS (§ 10 Abs. 2 EGovernment-Gesetz, BGBl. I Nr. 10/2004) zulässig.
 (9) Die Gesundheit Österreich GmbH ist berechtigt, bei der Bundesanstalt Statistik Österreich Informationen zum Todeszeitpunkt und zur Todesursache von Personen, deren Daten im Register verarbeitet sind, anzufordern.
 (10) Die Geschäftsführerin/Der Geschäftsführer hat sicherzustellen, dass Identität und Rolle der Zugriffsberechtigten bei jedem Zugriff dem Stand der Technik entsprechend nachgewiesen und protokolliert werden.
-(11) Die Geschäftsführerin/Der Geschäftsführer hat sicherzustellen, dass geeignete, dem jeweiligen Stand der Technik entsprechende, die Vorgaben des § 14 Abs. 1 DSG 2000 berücksichtigende Vorkehrungen getroffen werden, um eine Vernichtung oder Veränderung der Daten durch Programmstörungen (Viren) zu verhindern und um eine Vernichtung, Veränderung oder Abfrage der Daten durch unberechtigte Benutzer oder Systeme zu verhindern.
+(11) Die Geschäftsführerin/Der Geschäftsführer hat sicherzustellen, dass geeignete, dem jeweiligen Stand der Technik entsprechende, die Vorgaben der Datenschutz-Grundverordnung berücksichtigende Vorkehrungen getroffen werden, um eine Vernichtung oder Veränderung der Daten durch Programmstörungen (Viren) zu verhindern und um eine Vernichtung, Veränderung oder Abfrage der Daten durch unberechtigte Benutzer oder Systeme zu verhindern.
 (12) Alle im Bereich des Widerspruchsregisters durchgeführten Datenverwendungsvorgänge, wie Eintragungen, Änderungen, Abfragen und Übermittlungen, sind zu protokollieren.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40144656","since":"2012-12-14"} -->
+<!-- {"label":"§ 7","id":"NOR40203871","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Verpflichtung der Entnahmeeinheiten**
-§ 7. Jede Entnahmeeinheit ist verpflichtet, vor einer Entnahme von Organen bei Verstorbenen durch eine Anfrage bei der Gesundheit Österreich GmbH sicherzustellen, dass keine Eintragung eines Widerspruchs im Widerspruchsregister vorliegt.
+§ 7. (1) Jede Entnahmeeinheit ist verpflichtet, vor einer Entnahme von Organen bei Verstorbenen durch eine Anfrage bei der Gesundheit Österreich GmbH sicherzustellen, dass keine Eintragung eines Widerspruchs im Widerspruchsregister vorliegt.
+(2) Zu diesem Zweck sind Entnahmeeinheiten berechtigt, die Abfrage online im Widerspruchsregister durchzuführen. Die Gesundheit Österreich GmbH hat sicherzustellen, dass die Abfrage so gestaltet ist, dass bei Abfragen nur die zur Verifizierung der Eintragung eines Widerspruchs erforderlichen Daten im Register ersichtlich sind.
+(3) Die Erteilung von Zugriffsberechtigungen für Abfragen durch Entnahmeeinrichtungen ist durch die Gesundheit Österreich GmbH nachvollziehbar zu dokumentieren. Bei der Erteilung von Zugriffsberechtigungen durch Entnahmeeinrichtungen ist darauf zu achten, dass Zugriffsrechte stets nur in jenem Umfang gewährt werden, als dies für den Abfragezweck notwendig ist. Die Erteilung der Zugriffsberechtigung hat sich auf konkrete Personen zu beziehen, deren eindeutige Identität und Umfang der Berechtigung der Gesundheit Österreich GmbH nachzuweisen sind.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40144657","since":"2012-12-14"} -->

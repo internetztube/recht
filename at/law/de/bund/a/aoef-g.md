@@ -39,20 +39,20 @@ language_status: "official"
 (2) Der AÖF ist von allen bundesgesetzlichen Abgaben mit Ausnahme der Gerichts- und Justizverwaltungsgebühren befreit. Unentgeltliche Zuwendungen an den AÖF sowie unentgeltliche Zuwendungen des AÖF sind von der Erbschafts- und Schenkungssteuer befreit.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40077604","since":"2007-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40203305","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
-**Verwendung von Daten**
+**Verarbeitung personenbezogener Daten**
 § 4. Zum Zweck der Gewährung von Fondsmitteln haben die Antragsteller ihren Namen, ihr Geburtsdatum, gegebenenfalls ihre Kontonummer, und den Grund des Ansuchens dem AÖF zu übermitteln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40077605","since":"2007-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40203306","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Wechselseitige Hilfeleistungspflichten**
 **Verschwiegenheitspflicht**
 § 5. (1) (Verfassungsbestimmung) Alle Organe des Bundes, der Länder und der Gemeinden und sonstige Rechtsträger des öffentlichen Rechts haben dem AÖF im Rahmen ihres gesetzmäßigen Wirkungsbereiches auf sein Verlangen die zur Erfüllung seiner Aufgaben erforderlichen Auskünfte zu erteilen, soweit eine gesetzliche Verschwiegenheitspflicht dem nicht entgegensteht.
 (2) Insbesondere haben die österreichischen Vertretungsbehörden im Ausland bei der Erfüllung der Aufgaben des AÖF mitzuwirken.
 (3) Der AÖF ist zu einem gleichen Verhalten gegenüber den vorgenannten Behörden und Körperschaften verpflichtet.
-(4) Alle mit den Aufgaben des AÖF betrauten Organe des AÖF sowie sonstige von diesem zur Erfüllung seiner Aufgaben herangezogene Personen sind zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer Tätigkeit im Rahmen des AÖF bekannt gewordenen Tatsachen verpflichtet, soweit gesetzlich nicht anderes bestimmt ist oder der mit der Unterstützung aus dem AÖF bedachte Staatsbürger einer Übermittlung der ihn betreffenden Daten ausdrücklich zugestimmt hat.
+(4) Alle mit den Aufgaben des AÖF betrauten Organe des AÖF sowie sonstige von diesem zur Erfüllung seiner Aufgaben herangezogene Personen sind zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer Tätigkeit im Rahmen des AÖF bekannt gewordenen Tatsachen verpflichtet, soweit gesetzlich nicht anderes bestimmt ist oder der mit der Unterstützung aus dem AÖF bedachte Staatsbürger zu einer Übermittlung der ihn betreffenden personenbezogenen Daten ausdrücklich eingewilligt hat.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40077606","since":"2007-01-01"} -->

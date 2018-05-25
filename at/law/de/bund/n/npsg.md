@@ -62,11 +62,11 @@ language_status: "official"
 § 6. Die Organe des öffentlichen Sicherheitsdienstes haben, wenn sich im Zuge von Strafverfolgungshandlungen nach diesem Bundesgesetz der Verdacht eines Verstoßes gegen das Arzneimittelgesetz, BGBl. Nr. 185/1983, oder das Arzneiwareneinfuhrgesetz, BGBl. I Nr. 79/2010, ergibt, unverzüglich das Bundesamt für Sicherheit im Gesundheitswesen von dem Sachverhalt in Kenntnis zu setzen und diesem alle zur Klärung des Sachverhaltes erforderlichen Daten, insbesondere produktbezogene Daten, zu übermitteln. Die Organe des öffentlichen Sicherheitsdienstes sind in diesem Zusammenhang ermächtigt, zum Schutz vor den mit dem vorschriftswidrigen in Verkehr Bringen von Arzneimitteln verbundenen Gefahren für das Leben oder die Gesundheit von Menschen auch die zur Klärung des Sachverhalts erforderlichen personenbezogenen Daten zu übermitteln.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40148041","since":"2013-03-13","amended_by":"BGBl. I Nr. 48/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40203713","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Sicherstellungsbefugnis und Informationspflichten der Zollbehörden**
 § 7. (1) Wenn bestimmte Tatsachen darauf schließen lassen, dass Neue Psychoaktive Substanzen zum Zweck nach oder aus Österreich befördert werden, dass sie zur Erreichung einer psychoaktiven Wirkung im menschlichen Körper angewendet werden, so sind die Zollorgane befugt, diese sicher zu stellen. Von der Sicherstellung haben sie unverzüglich der zuständigen Staatsanwaltschaft zu berichten. Erklärt diese, dass die Voraussetzungen einer Sicherstellung (§ 110 StPO) nicht vorliegen, ist die Sicherstellung sogleich aufzuheben.
-(2) Im Zusammenhang mit der Kontrolle von Neuen Psychoaktiven Substanzen dürfen die Zollbehörden personenbezogene Daten verarbeiten (§ 4 Z 9 des Datenschutzgesetzes 2000, DSG 2000, BGBl. I Nr. 165/1999) und diese den zuständigen Strafverfolgungsbehörden übermitteln, soweit dies zur Erfüllung deren gesetzlicher Aufgabe erforderlich ist.
+(2) Im Zusammenhang mit der Kontrolle von Neuen Psychoaktiven Substanzen dürfen die Zollbehörden personenbezogene Daten verarbeiten (Art. 4 Z 2 der Verordnung (EU) Nr. 679/2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 27.04.2016 S. 1) und diese den zuständigen Strafverfolgungsbehörden übermitteln, soweit dies zur Erfüllung deren gesetzlicher Aufgabe erforderlich ist.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40134451","since":"2012-01-01"} -->
