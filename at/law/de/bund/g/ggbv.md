@@ -401,10 +401,10 @@ Bei Ausstellung ab 1. Jänner 2013 ist statt des Ausstellungsdatums die Nummer d
 - 2. für jeden Aufbaukurs 10 Fragen, wobei die erreichbare Höchstpunktezahl 40 Punkte und die Dauer der Prüfung 20 Minuten beträgt.
 
 ## § 23c
-<!-- {"label":"§ 23c","id":"NOR40147408","since":"2013-01-01","amended_by":"BGBl. II Nr. 43/2013"} -->
+<!-- {"label":"§ 23c","id":"NOR40201551","since":"2018-05-25","amended_by":"BGBl. II Nr. 90/2018"} -->
 
 **Ausstellung der Bescheinigung**
-§ 23c. (1) Das Bundesministerium für Verkehr, Innovation und Technologie hat ein elektronisches Bestellsystem für die Ausstellung der Bescheinigung zur Verfügung zu stellen. Dessen Einrichtung und Betrieb erfolgt durch die Bundesrechenzentrum GmbH (BRZ GmbH). Diese ist funktionell Dienstleister im Sinne des § 4 Z 5 DSG 2000. Dem Schulungsveranstalter ist bis zur Betriebsaufnahme eines GefahrgutlenkerInnen-Registers ein Zugang über Portal Austria zum Zweck der Datenübermittlung zur Herstellung der Bescheinigung, des Ausdrucks der vorläufigen Bescheinigung und der Erstellung der Verzeichnisse gemäß § 22 Abs. 4 einzurichten. Der Landeshauptmann hat dem Schulungsveranstalter mit der Anerkennung oder auf Antrag in einem ergänzenden Bescheid die Zugangsberechtigung zu erteilen und der BRZ GmbH zur Freischaltung folgende Daten zu übermitteln:
+§ 23c. (1) Das Bundesministerium für Verkehr, Innovation und Technologie hat ein elektronisches Bestellsystem für die Ausstellung der Bescheinigung zur Verfügung zu stellen. Dessen Einrichtung und Betrieb erfolgt durch die Bundesrechenzentrum GmbH (BRZ GmbH). Diese ist funktionell Auftragsverarbeiter im Sinne des Art. 4 Z 8 der Verordnung (EU) Nr. 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/45/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S.1. Dem Schulungsveranstalter ist bis zur Betriebsaufnahme eines GefahrgutlenkerInnen-Registers ein Zugang über Portal Austria zum Zweck der Datenübermittlung zur Herstellung der Bescheinigung, des Ausdrucks der vorläufigen Bescheinigung und der Erstellung der Verzeichnisse gemäß § 22 Abs. 4 einzurichten. Der Landeshauptmann hat dem Schulungsveranstalter mit der Anerkennung oder auf Antrag in einem ergänzenden Bescheid die Zugangsberechtigung zu erteilen und der BRZ GmbH zur Freischaltung folgende Daten zu übermitteln:
 - 1. Name und Anschrift des Schulungsveranstalters,
 - 2. Name und persönliche Emailadresse einer zeichnungsberechtigten Person gemäß § 15 Abs. 2 Z 4,
 - 3. soweit vorhanden Umsatzsteueridentifikationsnummer (UID) und Kennziffer des Unternehmensregisters (KUR) und
@@ -784,7 +784,7 @@ Für alle anderen Lehrgänge hat die Anerkennung gemäß den Bestimmungen dieses
 § 52. Im Jänner 2013 dürfen Veranstalter von Gefahrgutlenker-Schulungen, die noch keinen Zugang zum elektronischen Bestellsystem gemäß § 23c haben, die vorläufige Bescheinigung ohne dessen Nutzung nach dem vom Bundesministerium für Verkehr, Innovation und Technologie auf seiner Homepage publizierten Muster ausstellen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40147410","since":"2013-01-01","amended_by":"BGBl. II Nr. 43/2013"} -->
+<!-- {"label":"Anl. 1","id":"NOR40201553","since":"2018-05-25","amended_by":"BGBl. II Nr. 90/2018"} -->
 
 **Vorläufige**
 **ADR-SCHULUNGSBESCHEINIGUNG FÜR FAHRZEUGFÜHRER**
@@ -810,10 +810,10 @@ AUSSTELLERBEZEICHNUNG: .........................................................
 | ................................................................................ | .................................................................................. |
 | Zeichnungsberechtigte(r) (§ 15 (2) Z 4 GGBV): | Bescheinigungswerber(in): |
 | Prüfungsdatum, Name, Unterschrift | Unterschrift |
-**Hinweise für Bescheinigungswerber:**
-– Diese vorläufige Bescheinigung gilt nur für Beförderungen innerhalb Österreichs und nur in Verbindung mit einem amtlichen Lichtbildausweis bis zum Erhalt der Bescheinigung im Kartenformat, längstens jedoch für die Dauer von vier Wochen ab dem Datum der Prüfung.
-– Mit Ihrer Unterschrift bestätigen Sie die richtige Wiedergabe Ihrer persönlichen Daten und stimmen der Überlassung der für die Bescheinigung im Kartenformat erforderlichen Daten an den Hersteller ausschließlich zu diesem Zweck zu.
-– Sollten Sie die Schulungsbescheinigung im Kartenformat bestellt, 14 Tage nach Abschluss der Ausbildung aber noch nicht erhalten haben, werden Sie ersucht, sich mit Ihrem Schulungsveranstalter in Verbindung zu setzen.
+Hinweise für Bescheinigungswerber:
+- – Diese vorläufige Bescheinigung gilt nur für Beförderungen innerhalb Österreichs und nur in Verbindung mit einem amtlichen Lichtbildausweis bis zum Erhalt der Bescheinigung im Kartenformat, längstens jedoch für die Dauer von vier Wochen ab dem Datum der Prüfung.
+- – Mit Ihrer Unterschrift bestätigen Sie die richtige Wiedergabe Ihrer personenbezogenen Daten. Die für eine Bescheinigung im Kartenformat erforderlichen Daten werden an den Hersteller ausschließlich zu diesem Zweck übermittelt.
+- – Sollten Sie die Schulungsbescheinigung im Kartenformat bestellt, 14 Tage nach Abschluss der Ausbildung aber noch nicht erhalten haben, werden Sie ersucht, sich mit Ihrem Schulungsveranstalter in Verbindung zu setzen.
 Als Zustelladresse haben Sie angegeben:
 ..........................................................................................................................................................................
 – Unabhängig von den genannten Fristen gilt diese vorläufige Bescheinigung als Bestätigung der Schulung und Prüfung gegenüber anderen Schulungsveranstaltern, wenn Sie bei diesen noch Aufbaukurse planen und die Bescheinigung erst über den gesamten Schulungsumfang ausgestellt werden soll.
