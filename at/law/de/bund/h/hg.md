@@ -13,7 +13,7 @@ language_status: "official"
 # Hochschulgesetz 2005
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40196543","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40202603","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **1. Hauptstück**
 **Organisationsrecht**
@@ -34,6 +34,7 @@ language_status: "official"
 - 1. Bildungseinrichtungen als private Pädagogische Hochschulen und
 - 2. Studienangeboten als private Hochschullehrgänge.
 Die Bestimmungen des Bundesgesetzes über die Akkreditierung von Privatuniversitäten (Universitäts-Akkreditierungsgesetz UniAkkG, BGBl. I Nr. 168/1999) bleiben unberührt.
+(3) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40196544","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
@@ -376,14 +377,14 @@ Der Rektor oder die Rektorin kann nach Maßgabe der Größe und Aufgabenfülle d
 (3) Auf die Ausschreibung der Planstellen des Verwaltungspersonals ist das Ausschreibungsgesetz 1989, BGBl. Nr. 85, anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40196563","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 21","id":"NOR40202606","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Frauenfördergebot, Arbeitskreis für Gleichbehandlungsfragen**
 § 21. (1) Alle Organe der Pädagogischen Hochschule haben darauf hinzuwirken, dass in allen Arbeitsbereichen ein ausgewogenes Zahlenverhältnis zwischen den an der Pädagogischen Hochschule tätigen Frauen und Männern erreicht wird. Die Erreichung dieses Ziels ist durch geeignete Maßnahmen, insbesondere durch die Erlassung und Umsetzung eines Frauenförderungsplans, anzustreben.
 (2) An jeder Pädagogischen Hochschule ist vom Hochschulkollegium ein Arbeitskreis für Gleichbehandlungsfragen einzurichten, dessen Aufgabe es ist, Diskriminierungen durch Organe der Pädagogischen Hochschule auf Grund des Geschlechts sowie auf Grund der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung entgegenzuwirken und die Angehörigen und Organe der Pädagogischen Hochschule in diesen Angelegenheiten zu beraten und zu unterstützen.
 (3) Die Anzahl der Mitglieder des Arbeitskreises für Gleichbehandlungsfragen sowie deren Funktionsdauer ist in der Satzung festzulegen. Aus dem Kreis der Mitglieder des Arbeitskreises ist ein Vorsitzender oder eine Vorsitzende zu wählen.
 (4) Die Mitglieder des Arbeitskreises für Gleichbehandlungsfragen dürfen bei der Ausübung ihrer Befugnisse nicht behindert und wegen dieser Tätigkeit in ihrem beruflichen Fortkommen nicht benachteiligt werden.
-(5) Den Mitgliedern des Arbeitskreises ist vom Rektorat in allen inneren Angelegenheiten der Pädagogischen Hochschule Auskunft zu erteilen sowie Einsicht in die Geschäftsstücke, Unterlagen und in die automationsunterstützt aufgezeichneten Daten über das Personal der Pädagogischen Hochschule zu geben, deren Kenntnis zur Erfüllung der Aufgaben des Arbeitskreises erforderlich ist. Auf Verlangen ist die Herstellung von Fotokopien dieser Unterlagen zu gestatten. Einsicht in Personalakten ist nur mit Genehmigung des oder der Betroffenen zulässig.
+(5) Den Mitgliedern des Arbeitskreises ist vom Rektorat in allen inneren Angelegenheiten der Pädagogischen Hochschule Auskunft zu erteilen sowie Einsicht in die Geschäftsstücke, Unterlagen und in die automationsunterstützt verarbeiteten Daten über das Personal der Pädagogischen Hochschule zu geben, deren Kenntnis zur Erfüllung der Aufgaben des Arbeitskreises erforderlich ist. Auf Verlangen ist die Herstellung von Fotokopien dieser Unterlagen zu gestatten. Einsicht in Personalakten ist nur mit Einwilligung der betroffenen Personen zulässig.
 (6) Werden vom Arbeitskreis für Gleichbehandlungsfragen zur Vorbereitung seiner Beschlüsse Gutachten und Stellungnahmen facheinschlägiger Experten und Expertinnen sowie Auskünfte eingeholt, dürfen diesen Experten und Expertinnen die dafür erforderlichen Unterlagen zur Verfügung gestellt werden. Diese Experten und Expertinnen sind zur Verschwiegenheit verpflichtet.
 (7) Dem Arbeitskreis für Gleichbehandlungsfragen sind insbesondere unverzüglich zur Kenntnis zu bringen:
 - 1. alle Ausschreibungstexte für die Besetzung von Stellen und Funktionen,
@@ -511,12 +512,12 @@ aufzunehmen. Ebenso hat der Ressourcenplan eine Ressourcenbilanz, einschließlic
 - 10. Art der Verwendung der Studienbeiträge sowie des Studienbeitragsersatzes.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40075804","since":"2007-10-01"} -->
+<!-- {"label":"§ 33","id":"NOR40202608","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Evaluierung und Qualitätsentwicklung**
 § 33. (1) Die Pädagogischen Hochschulen haben zur Qualitäts- und Leistungssicherung ein eigenes Qualitätsmanagementsystem aufzubauen und regelmäßig interne Evaluierungen vorzunehmen.
 (2) Gegenstand der Evaluierung sind die Aufgaben und Tätigkeiten sowie das gesamte Leistungsspektrum der Pädagogischen Hochschule.
-(3) Bei externen Evaluierungen haben die betreffenden Pädagogischen Hochschulen und ihre Organe die für die Evaluierungen erforderlichen Daten und Informationen zur Verfügung zu stellen und sind zur Mitwirkung verpflichtet.
+(3) Bei externen Evaluierungen haben die betreffenden Pädagogischen Hochschulen und ihre Organe die für die Evaluierungen erforderlichen Daten und Informationen (personenbezogene Daten gemäß Art. 4 Z 1 DSGVO und sonstige Informationen) zur Verfügung zu stellen und sind zur Mitwirkung verpflichtet.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40075805","since":"2007-10-01"} -->

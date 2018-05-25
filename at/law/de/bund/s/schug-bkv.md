@@ -600,12 +600,12 @@ abzulegen.
 § 55. Der Studierende hat außer den sonst gesetzlich festgelegten Rechten das Recht, sich im Rahmen der Förderung der Unterrichtsarbeit (§ 43) an der Gestaltung des Unterrichtes und der Wahl der Unterrichtsmittel zu beteiligen; ferner hat er das Recht auf Anhörung sowie auf Abgabe von Vorschlägen und Stellungnahmen.
 
 ## § 55a
-<!-- {"label":"§ 55a","id":"NOR40190996","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 55a","id":"NOR40202558","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Studierendenkarte**
-§ 55a. (1) Auf Verlangen und gegen Ersatz der Gestehungskosten ist der oder dem Studierenden eine Studierendenkarte auszustellen. Die Studierendenkarte dient dem Nachweis der Eigenschaft als Studierende oder Studierender an der betreffenden Schule. Sie hat jedenfalls die Bezeichnung der Schule, den oder die Vor- sowie Familiennamen und ein Lichtbild der oder des Studierenden, deren bzw. dessen Geburtsdatum und das Ausstellungsdatum zu enthalten.
-(2) Die Studierendenkarte kann mit Zustimmung der oder des Studierenden darüber hinaus mit weiteren Funktionalitäten ausgestattet sein und elektronische Verknüpfungen zu anderen Dienstleistern aufweisen. Die Zustimmung hiefür ist schriftlich zu erteilen und kann jederzeit schriftlich widerrufen werden. Informationen über Verknüpfungen zu anderen Dienstleistern dürfen seitens der Schule nicht gespeichert werden.
-(3) Das Verlangen gemäß Abs. 1 sowie die Zustimmung gemäß Abs. 2 gelten als Zustimmung im Sinne des § 4 Z 14 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999.
+§ 55a. (1) Auf Verlangen und Einwilligung sowie gegen Ersatz der Gestehungskosten ist der oder dem Studierenden eine Studierendenkarte auszustellen. Die Studierendenkarte dient dem Nachweis der Eigenschaft als Studierende oder Studierender an der betreffenden Schule. Sie hat jedenfalls die Bezeichnung der Schule, den oder die Vor- sowie Familiennamen und ein Lichtbild der oder des Studierenden, deren bzw. dessen Geburtsdatum und das Ausstellungsdatum zu enthalten.
+(2) Die Studierendenkarte kann mit Einwilligung der oder des Studierenden darüber hinaus mit weiteren Funktionalitäten ausgestattet sein und elektronische Verknüpfungen zu anderen Dienstleistern aufweisen. Die Einwilligung hiefür ist schriftlich zu erteilen und kann jederzeit schriftlich widerrufen werden. Informationen über Verknüpfungen zu anderen Dienstleistern dürfen seitens der Schule nicht gespeichert werden.
+(Anm.: Abs. 3 aufgehoben durch Art. 52 Z 3, BGBl. I Nr. 32/2018)
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40119714","since":"2010-09-01","amended_by":"BGBl. I Nr. 53/2010"} -->
@@ -704,7 +704,7 @@ abzulegen.
 (4) Mit einer Ersatzbestätigung sind die gleichen Berechtigungen wie mit dem abhanden gekommenen Zeugnis verbunden.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40196903","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 65","id":"NOR40202559","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Klassenbücher**
 § 65. (1) An jeder Schule ist für jede Klasse ein Klassenbuch zu führen. Das Klassenbuch dient dazu, zur Sicherstellung und zum Nachweis der Ordnungsgemäßheit des Unterrichts Vorgänge zu dokumentieren, die im Zusammenhang mit der Organisation und der Durchführung von Unterricht stehen.
@@ -716,8 +716,8 @@ abzulegen.
 - 5. Termine für Schularbeiten und Tests,
 - 6. Anmerkungen zu den einzelnen Unterrichtsstunden: Beginn und Ende der Unterrichtsstunde, behandelter Lehrstoff, durchgeführte Prüfungen, besondere Vorkommnisse wie zB Abweichungen vom Stundenplan (Stundentausch, Supplierung, Entfall, Schulveranstaltungen ua.),
 - 7. Anmerkungen zu den einzelnen Studierenden: Fernbleiben, Aufgaben und Funktionen, besondere Vorkommnisse ua.
-Besonders schutzwürdige Daten dürfen nur dann im Klassenbuch vermerkt werden, wenn deren Dokumentation ein wichtiges öffentliches Interesse darstellt.
-(3) Klassenbücher sind gesichert und vor dem Zugriff anderer Personen als dem an der Schule tätigen Lehr- und Verwaltungspersonal geschützt zu verwahren. Sie können statt in Schriftform auch elektronisch geführt werden, wobei das Einräumen von Abfrageberechtigungen und das Schaffen von Einsichts- oder Zugriffsmöglichkeiten für andere Personen als dem an der Schule tätigen Lehr- und Verwaltungspersonal sowie Studierende nicht zulässig sind. Für Studierende darf ein Personenbezug nur hinsichtlich der eigenen Person hergestellt werden. Es sind Datensicherheitsmaßnahmen gemäß § 14 DSG 2000 zu treffen und es sind die Bestimmungen des § 15 DSG 2000 über das Datengeheimnis anzuwenden.
+Besondere Kategorien personenbezogener Daten im Sinne des Art. 9 Abs. 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, dürfen nur dann im Klassenbuch vermerkt werden, wenn deren Dokumentation für die Zweckerreichung gemäß Abs. 1 ein erhebliches öffentliches Interesse darstellt.
+(3) Klassenbücher sind gesichert und vor dem Zugriff anderer Personen als dem an der Schule tätigen Lehr- und Verwaltungspersonal geschützt zu verwahren. Sie können statt in Schriftform auch elektronisch geführt werden, wobei das Einräumen von Abfrageberechtigungen und das Schaffen von Einsichts- oder Zugriffsmöglichkeiten für andere Personen als dem an der Schule tätigen Lehr- und Verwaltungspersonal sowie Studierende nicht zulässig sind. Für Studierende darf ein Personenbezug nur hinsichtlich der eigenen Person hergestellt werden. Es sind Datensicherheitsmaßnahmen gemäß Art. 32 der Datenschutz-Grundverordnung zu treffen und es sind die Bestimmungen des § 6 des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, über das Datengeheimnis anzuwenden.
 (4) Klassenbücher sind unter Beachtung der Zugriffsbeschränkungen und Datensicherheitsmaßnahmen drei Jahre ab dem Ende des letzten Schuljahres der betreffenden Klasse oder des betreffenden Jahrganges an der Schule aufzubewahren.
 (5) Klassenbücher von öffentlichen Schulen, die aufgelassen werden, sind von der zuständigen Schulbehörde zur Aufbewahrung zu übernehmen.
 (6) Nach Ablauf der Aufbewahrungsfrist gemäß Abs. 4 sind physische Aufzeichnungen zu vernichten und elektronisch gespeicherte Aufzeichnungen zu löschen.
