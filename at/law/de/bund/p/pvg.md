@@ -100,7 +100,7 @@ Wer im Sinne dieses Bundesgesetzes als Leiterin oder Leiter der zusammengefasste
 (4) Bundesbedienstete (ausgenommen Lehrlinge des Bundes) gehören im Sinne dieses Bundesgesetzes jener Dienststelle an, der sie zur dauernden Dienstleistung zugewiesen sind. Vom Dienst befreite, enthobene, vorübergehend einer anderen Dienststelle zur Dienstleistung zugewiesene oder sonst abwesende Bundesbedienstete bleiben Angehörige dieser Dienststelle. Ein Lehrling gehört jener Dienststelle an, in der er überwiegend ausgebildet wird.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40146743","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 9","id":"NOR40202223","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 9. (1) Der Dienststellenausschuss ist zur Erfüllung aller jener im § 2 umschriebenen Aufgaben berufen, die nicht ausdrücklich anderen Einrichtungen der Personalvertretung vorbehalten sind. Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung mit dem Ziel einer Verständigung gemäß § 10 rechtzeitig und eingehend mit dem Dienststellenausschuss zu verhandeln. In diesem Sinne obliegt dem Dienststellenausschuss insbesondere die Mitwirkung:
 - a) bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz und die Sozialversicherung; in diesen Belangen kann erforderlichenfalls die zuständige Aufsichtsbehörde angerufen werden;
@@ -129,7 +129,7 @@ bei der Anordnung von mehr als zwölf Überstunden für eine Bedienstete oder ei
 - c) bei der Urlaubseinteilung oder deren Abänderung;
 - d) bei der Einführung neuer Arbeitsmethoden;
 - e) bei wesentlichen Änderungen bereits eingeführter Arbeitsmethoden;
-- f) bei der Einführung von Systemen zur automationsunterstützten Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten der Bediensteten, die über die Ermittlung von allgemeinen Angaben zur Person oder über die Ermittlung von fachlichen Voraussetzungen hinausgehen;
+- f) bei der Einführung von Systemen zur Verarbeitung oder Übermittlung von personenbezogenen Daten oder besonderen Kategorien personenbezogener Daten der Bediensteten, die über die Ermittlung von allgemeinen Angaben zur Person oder über die Ermittlung von fachlichen Voraussetzungen hinausgehen;
 - g) bei der ergonomischen Ausgestaltung von Bildschirmarbeitsplätzen hinsichtlich der in Abs. 5 angeführten Gegebenheiten;
 - h) bei der Anschaffung von technischen Geräten, die über die gewöhnliche Grundausstattung des Arbeitsplatzes hinausgeht, soweit diese Geräte Auswirkungen auf die Gesundheit der oder des einzelnen Bediensteten haben können;
 - i) bei der Planung und Einführung neuer Technologien hinsichtlich der Auswirkungen, die die Auswahl der Arbeitsmittel oder Arbeitsstoffe, die Gestaltung der Arbeitsbedingungen und die Einwirkung der Umwelt auf den Arbeitsplatz für die Sicherheit und Gesundheit der Bediensteten haben;
@@ -137,8 +137,8 @@ bei der Anordnung von mehr als zwölf Überstunden für eine Bedienstete oder ei
 - k) bei der Ermittlung und Beurteilung der Gefahren und der Festlegung der Maßnahmen;
 - l) bei der Planung und Organisation der Unterweisung;
 - m) bei der Bestellung und Abberufung von Sicherheitsfachkräften (sicherheitstechnischen Zentren), Arbeitsmedizinern (arbeitsmedizinischen Zentren) sowie von Personen, die für die Erste Hilfe, die Brandbekämpfung und Evakuierung zuständig sind;
-- n) bei der Durchführung einer Kontrollmaßnahme unter Verwendung von personenbezogenen Daten der IKT-Nutzung bei einem begründeten Verdacht einer gröblichen Dienstpflichtverletzung;
-- o) bei der Festsetzung eines längeren Beobachtungszeitraumes als vier Wochen zur Durchführung einer Kontrollmaßnahme unter Verwendung von personenbezogenen Daten der IKT-Nutzung.
+- n) bei der Durchführung einer Kontrollmaßnahme unter Verarbeitung von personenbezogenen Daten oder besonderen Kategorien personenbezogener Daten der IKT-Nutzung bei einem begründeten Verdacht einer gröblichen Dienstpflichtverletzung;
+- o) bei der Festsetzung eines längeren Beobachtungszeitraumes als vier Wochen zur Durchführung einer Kontrollmaßnahme unter Verarbeitung von personenbezogenen Daten oder besonderen Kategorien personenbezogener Daten der IKT-Nutzung.
 (3) Dem Dienststellenausschuss sind schriftlich mitzuteilen:
 - a) die Aufnahme und die Angabe, ob diese zur Vertretung erfolgt, die Dienstzuteilung, die Versetzung, die Betrauung einer Bediensteten oder eines Bediensteten mit einer Vorgesetztenfunktion und die Abberufung von der bisherigen Verwendung (Funktion), und zwar bevor eine solche Verfügung getroffen wird, sowie die vorübergehende, mindestens 29 aufeinanderfolgende Kalendertage dauernde vertretungsweise oder provisorische Verwendung in einer Vorgesetztenfunktion nach Ablauf dieser Frist, soweit diese Verwendung nicht auf Grund einer ständigen Vertretungsregelung erfolgt;
 - b) Anträge auf Zuordnung von Arbeitsplätzen zu den Grundlaufbahnen und Funktionsgruppen der einzelnen Verwendungsgruppen;
@@ -148,13 +148,13 @@ bei der Anordnung von mehr als zwölf Überstunden für eine Bedienstete oder ei
 - f) die gewährten Belohnungen und Leistungsprämien;
 - g) die beabsichtigte Ausschreibung einer Funktion oder eines Arbeitsplatzes nach § 5 des Ausschreibungsgesetzes 1989 (AusG), BGBl. Nr. 85, sowie der Wortlaut der Ausschreibung;
 - h) die Verständigung von einer Ausschreibung nach § 23 AusG oder einer sonstigen Ausschreibung, mit der eine Aufnahme in den Bundesdienst herbeigeführt werden soll und die nicht von der lit. g erfasst ist, in Form einer Kopie des Ausschreibungstextes;
-- i) in jedem Kalenderjahr einmal das Personalverzeichnis oder die automationsunterstützt aufgezeichneten Dienstnehmerdaten im Umfang der im Personalverzeichnis enthaltenen Daten, soweit technisch möglich in Form eines elektronischen Datensatzes.
+- i) in jedem Kalenderjahr einmal das Personalverzeichnis oder die mit Hilfe automatisierter Verfahren aufgezeichneten Daten der Bediensteten im Umfang der im Personalverzeichnis enthaltenen Daten, soweit technisch möglich in Form eines elektronischen Datensatzes.
 - j) die Bediensteten, die sich zur Leistung von über die zulässige Wochendienstzeit hinausgehenden längeren Diensten bereit erklärt haben;
 - k) die Verständigung vom Angebot eines Ersatzarbeitsplatzes bei einer wegen Bedarfsmangels möglichen Kündigung;
 - l) die beabsichtigte Ausgliederung, Auflassung oder Zusammenlegung von Dienststellen oder die beabsichtigte Auflassung von Arbeitsplätzen;
 - m) die Absicht, einer oder einem Bediensteten Telearbeit anzuordnen;
-- n) welche Arten von personenbezogenen Daten der Bediensteten automationsunterstützt aufgezeichnet und welche Verarbeitungen und Übermittlungen vorgesehen werden;
-- o) der Zeitpunkt der Information im Sinne des § 79g Abs. 3 Z 2 des Beamten-Dienstrechtsgesetzes (BDG 1979), BGBl. Nr. 333, die namentliche Auswertung der IKT-Nutzungen nach § 79g Abs. 6 BDG 1979 und der Datenzugriff nach § 79g Abs. 7 BDG 1979 im Rahmen der Kontrolle bei begründetem Verdacht einer gröblichen Dienstpflichtverletzung.
+- n) welche Arten von personenbezogenen Daten oder besonderen Kategorien personenbezogener Daten der Bediensteten mit Hilfe automatisierter Verfahren aufgezeichnet und welche Verarbeitungen oder Übermittlungen vorgesehen werden;
+- o) der Zeitpunkt der Information im Sinne des § 79g Abs. 3 Z 2 des Beamten-Dienstrechtsgesetzes (BDG 1979), BGBl. Nr. 333, die namentliche Auswertung der IKT-Nutzungen nach § 79g Abs. 6 BDG 1979 und die Datenverarbeitung nach § 79g Abs. 7 BDG 1979 im Rahmen der Kontrolle bei begründetem Verdacht einer gröblichen Dienstpflichtverletzung.
 Die Mitteilung einer beabsichtigten Aufnahme, Versetzung oder Betrauung mit einer Vorgesetztenfunktion hat spätestens zwei Wochen vor ihrer Durchführung zu erfolgen; in den übrigen Fällen der lit. a sowie in den Fällen der lit. b und e hat die Mitteilung spätestens zwei Wochen vor ihrer Durchführung, in Dringlichkeitsfällen jedoch spätestens am Tage ihres Wirksamkeitsbeginns zu erfolgen. Im Fall der lit. l hat die Mitteilung ehestmöglich, jedenfalls aber so rechtzeitig vor der Maßnahme zu erfolgen, dass eine Beratung über deren Gestaltung noch durchgeführt werden kann.
 (4) Weiters obliegt es dem Dienststellenausschuss:
 - a) Anregungen zu geben und Vorschläge zu erstatten, mit dem Ziele, zum allgemeinen Nutzen und im Interesse der Bediensteten den Dienstbetrieb zu fördern;
@@ -192,12 +192,12 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (10) Bestehen in einer Angelegenheit des § 9 Abs. 1 Mitwirkungsrechte mehrerer Organe der Personalvertretung eines Ressorts oder ist in einer Angelegenheit des § 9 Abs. 2 das Einvernehmen mit mehreren Organen der Personalvertretung eines Ressorts herzustellen, so sind diese gemeinsam zu befassen.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40109089","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
+<!-- {"label":"§ 10a","id":"NOR40202224","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Akteneinsicht**
-§ 10a. (1) Die Leiterin oder der Leiter der Dienststelle hat jedem Mitglied eines der zuständigen Personalvertretungsorgane die Einsicht und Abschriftnahme (Ablichtung) der Akten oder Aktenteile oder der automationsunterstützt aufgezeichneten Dienstnehmerdaten zu gestatten, deren Kenntnis zur Erfüllung der der Personalvertretung im § 9 übertragenen Aufgaben erforderlich ist.
+§ 10a. (1) Die Leiterin oder der Leiter der Dienststelle hat jedem Mitglied eines der zuständigen Personalvertretungsorgane die Einsicht und Abschriftnahme (Ablichtung) der Akten oder Aktenteile oder der mit Hilfe automatisierter Verfahren aufgezeichneten Daten der Bediensteten zu gestatten, deren Kenntnis zur Erfüllung der der Personalvertretung im § 9 übertragenen Aufgaben erforderlich ist.
 (2) Von der Akteneinsicht ausgenommen sind Aktenbestandteile, soweit deren Einsichtnahme durch die Personalvertreterin oder den Personalvertreter eine Schädigung berechtigter Interessen einer Bediensteten oder eines Bediensteten oder dritter Personen oder eine Gefährdung der Aufgaben der Behörde herbeiführen oder den Zweck des Verfahrens beeinträchtigen würde.
-(3) Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Dienstnehmerdaten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung des betroffenen Bediensteten zulässig.
+(3) Die Einsichtnahme in einen Personalakt und in mit Hilfe automatisierter Verfahren aufgezeichnete Daten der Bediensteten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung der oder des betroffenen Bediensteten zulässig.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40211836","since":"2018-01-08","amended_by":"BGBl. I Nr. 102/2018"} -->
@@ -277,7 +277,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (5) Auf die Berufung der Mitglieder des Zentralausschusses sind die Bestimmungen des § 15 mit der Maßgabe sinngemäß anzuwenden, dass eine Bedienstete oder ein Bediensteter, die oder der zu mehreren Dienststellenausschüssen wahlberechtigt ist, bei der Wahl des Zentralausschusses nur ein Stimmrecht besitzt; auf die Geschäftsführung des Zentralausschusses sind die Bestimmungen des § 22 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40146746","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 14","id":"NOR40202225","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 14. (1) Aufgabe des Zentralausschusses ist es,
 - a) in Angelegenheiten im Sinne des § 9, die die Bediensteten des Ressorts betreffen, für die der Zentralausschuss errichtet ist, und die über den Wirkungsbereich der nachgeordneten Dienststellen- und Fachausschüsse hinausgehen, mitzuwirken;
@@ -289,7 +289,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 - g) bei der Erstellung von Vorschlägen für die Zuordnung von Arbeitsplätzen zu den Grundlaufbahnen und Funktionsgruppen der einzelnen Verwendungsgruppen jener Bediensteten des Ressorts, für die der Zentralausschuss errichtet ist, im Sinne des § 9 Abs. 1 mitzuwirken;
 - h) in Angelegenheiten des § 12 Abs. 1 lit. e, wenn kein zuständiger Fachausschuss errichtet ist, mitzuwirken.
 (2) Im Falle des Abs. 1 lit. a, g und h ist § 10 anzuwenden.
-(3) Bei der Einführung von Kontrollmaßnahmen bezüglich des Umgangs von Bediensteten mit automationsunterstützten Datenverarbeitungssystemen ist mit dem Zentralausschuss im Sinne des § 10 das Einvernehmen herzustellen.
+(3) Bei der Einführung von Kontrollmaßnahmen bezüglich des Umgangs von Bediensteten mit automatisierten Datenverarbeitungssystemen ist mit dem Zentralausschuss im Sinne des § 10 das Einvernehmen herzustellen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40164082","since":"2014-09-01","amended_by":"BGBl. I Nr. 58/2014"} -->
