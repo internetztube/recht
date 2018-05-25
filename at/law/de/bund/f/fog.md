@@ -871,7 +871,7 @@ außer Kraft.
 - 2. hinsichtlich des § 8 Abs. 1 die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie,
 - 3. hinsichtlich des § 8 Abs. 2, § 11 Abs. 2 sowie des § 13 Abs. 2 die Bundesregierung,
 - 4. hinsichtlich des 5. Abschnittes die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung,
-(Anm.: Z 5 tritt mit 25.5.2018 in Kraft)
+- 5. hinsichtlich des § 38b die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung im Einvernehmen mit der jeweils zuständigen Bundesministerin oder dem jeweils zuständigen Bundesminister sowie
 - 6. hinsichtlich der übrigen Bestimmungen die zuständige Bundesministerin oder der zuständige Bundesminister
 betraut.
 
