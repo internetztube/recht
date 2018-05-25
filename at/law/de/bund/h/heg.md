@@ -78,11 +78,11 @@ Das gleiche gilt auch für eine Gesundheitsschädigung, die eine Frau im Ausbild
 (2) Die Allgemeine Unfallversicherungsanstalt hat über die Geld- und Sachleistungen einen gesonderten Rechnungskreis zu führen. Die Allgemeine Unfallversicherungsanstalt hat die jährlichen Aufwendungen jeweils bis zum 31. März des Folgejahres beim Bund anzusprechen. Der Kostenersatz ist innerhalb von zwei Monaten nach Rechnungslegung zu leisten. Der Bund hat den Kostenersatz im erforderlichen Ausmaß unter Bedachtnahme auf seine Kassenlage zu bevorschussen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40191083","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40202395","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Mitwirkungspflicht und Datenverwendung**
+**Mitwirkungspflicht und Datenverarbeitung**
 § 5. (1) Die militärischen Dienststellen, die Träger der Sozialversicherung, die Gemeinden, die öffentlichen und privaten Krankenanstalten, die Krankenfürsorgeanstalten, die Österreichischen Bundesbahnen und die Abgabenbehörden des Bundes sind im Rahmen ihres Zuständigkeitsbereiches verpflichtet, auf Ersuchen der Allgemeinen Unfallversicherungsanstalt im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken.
-(2) Die Mitwirkungspflicht umfasst auch die Übermittlung von Daten im Sinne des Datenschutzgesetzes betreffend Stammdaten, Art und Ausmaß von Gesundheitsschädigungen (das sind Daten aus ärztlichen Befunden und Gutachten) sowie Einkommens- und Beschäftigungsverhältnisse der Entschädigungswerber und Entschädigungsberechtigten, sofern diese Daten eine wesentliche Voraussetzung für die Klärung der Kausalität der Gesundheitsschädigung (§ 1 Abs. 1), die ärztliche Beurteilung, die Feststellung der Gebührlichkeit und Höhe von Entschädigungsleistungen (§ 1 Abs. 1, 7 und 8) sowie die Durchsetzung von Regressansprüchen (§ 1 Abs. 9) bilden. Eine wesentliche Voraussetzung liegt dann vor, wenn ohne diese Daten ein gesetzeskonformer Vollzug nicht erfolgen kann. Die Datenübermittlung erfolgt gegebenenfalls unter Einhaltung der Pflicht zur Verschlüsselung auf elektronischem Weg.
+(2) Die Mitwirkungspflicht umfasst auch die Übermittlung von personenbezogenen Daten betreffend Stammdaten, Art und Ausmaß von Gesundheitsschädigungen (das sind personenbezogene Daten aus ärztlichen Befunden und Gutachten) sowie Einkommens- und Beschäftigungsverhältnisse der Entschädigungswerber und Entschädigungsberechtigten, sofern diese personenbezogenen Daten eine wesentliche Voraussetzung für die Klärung der Kausalität der Gesundheitsschädigung (§ 1 Abs. 1), die ärztliche Beurteilung, die Feststellung der Gebührlichkeit und Höhe von Entschädigungsleistungen (§ 1 Abs. 1, 7 und 8) sowie die Durchsetzung von Regressansprüchen (§ 1 Abs. 9) bilden. Eine wesentliche Voraussetzung liegt dann vor, wenn ohne diese personenbezogenen Daten ein gesetzeskonformer Vollzug nicht erfolgen kann.
 (3) Die in Frage kommenden Datenarten sind:
 - 1. Stammdaten der antragstellenden Personen:
   - a) Namen (Vornamen, Familiennamen),
@@ -92,20 +92,20 @@ Das gleiche gilt auch für eine Gesundheitsschädigung, die eine Frau im Ausbild
   - e) Telefon- und Faxnummer,
   - f) E-Mail-Adresse,
   - g) Bankverbindung und Kontonummer,
-- 2. Daten betreffend Gesundheitsschädigungen,
-- 3. Daten über wirtschaftliche und soziale Rahmenbedingungen:
+- 2. personenbezogene Daten betreffend Gesundheitsschädigungen,
+- 3. personenbezogene Daten über wirtschaftliche und soziale Rahmenbedingungen:
   - a) Familienstand,
   - b) unterhaltsberechtigte Familienangehörige,
   - c) Ausbildung und Erwerbstätigkeit (erwerbstätig, arbeitslos, Pensionist, in Schul- oder Berufsausbildung, versichert),
   - d) Einkommen,
-- 4. Daten über Vertretungsverhältnisse.
-(4) Die Abgabenbehörden des Bundes sind nur zur Übermittlung jener Daten verpflichtet, die unmittelbar die Abgabenfestsetzung beeinflusst haben, sofern diese Daten nicht aus Abgabenbescheiden, die den für die Heeresentschädigung zuständigen Stellen zugänglich sind, entnommen werden können.
-(5) Die Übermittlung medizinischer und psychologischer Untersuchungsergebnisse durch die militärischen Dienststellen an die Allgemeine Unfallversicherungsanstalt ist nicht an die Zustimmung der Entschädigungswerber und Entschädigungsberechtigten gebunden.
+- 4. personenbezogene Daten über Vertretungsverhältnisse.
+(4) Die Abgabenbehörden des Bundes sind nur zur Übermittlung jener personenbezogenen Daten verpflichtet, die unmittelbar die Abgabenfestsetzung beeinflusst haben, sofern diese personenbezogenen Daten nicht aus Abgabenbescheiden, die den für die Heeresentschädigung zuständigen Stellen zugänglich sind, entnommen werden können.
+(5) Die Übermittlung medizinischer und psychologischer Untersuchungsergebnisse durch die militärischen Dienststellen an die Allgemeine Unfallversicherungsanstalt ist nicht an die Einwilligung der Entschädigungswerber und Entschädigungsberechtigten gebunden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40178394","since":"2016-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40202396","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-§ 6. Die Allgemeine Unfallversicherungsanstalt und das Bundesamt für Soziales und Behindertenwesen, soweit es Aufgaben nach dem Übergangsrecht zu vollziehen hat, sind ermächtigt, die Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Stammdaten, Versicherungsnummer, Art und Einschätzung der Gesundheitsschädigung, das sind Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von Einkünften zur Feststellung der Zugehörigkeit zum anspruchsberechtigten Personenkreis und der Gebührlichkeit der Leistungen sowie die Durchsetzung von Regressansprüchen nach diesem Bundesgesetz insoweit zu verwenden, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Die Datenanwendungen für die Besorgung dieser Aufgaben haben Datenschutz und Datensicherheit zu gewährleisten. Bei der Verwendung der Daten sind dem Stand der Technik entsprechende Datensicherungsmaßnahmen gemäß § 14 des Datenschutzgesetzes 2000 zu treffen und Zugriffs- bzw. Zutrittsbeschränkungen festzulegen. Die getroffenen Datensicherheitsmaßnahmen sind zu dokumentieren. Verwendete Daten sind zu löschen, wenn sie zur Erfüllung der gesetzlichen Aufgaben nicht mehr erforderlich sind. Die in § 5 Abs. 2 und 3 angeführten näheren Kriterien für die Datenübermittlung und Datenarten gelten auch für die Datenverwendung.
+§ 6. Die Allgemeine Unfallversicherungsanstalt und das Bundesamt für Soziales und Behindertenwesen, soweit es Aufgaben nach dem Übergangsrecht zu vollziehen hat, sind ermächtigt, die personenbezogenen Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Stammdaten, Versicherungsnummer, Art und Einschätzung der Gesundheitsschädigung, das sind personenbezogene Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von Einkünften zur Feststellung der Zugehörigkeit zum anspruchsberechtigten Personenkreis und der Gebührlichkeit der Leistungen sowie die Durchsetzung von Regressansprüchen nach diesem Bundesgesetz insoweit zu verarbeiten, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40178395","since":"2016-07-01"} -->
