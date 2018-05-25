@@ -231,6 +231,7 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 - 2. an den nicht unter Z 1 fallenden land- und forstwirtschaftlichen Schulen der für die Schule örtlich zuständige Landeshauptmann;
 - 3. an den Schulen für medizinische Assistenzberufe der für diese Schule örtlich zuständige Landeshauptmann;
 - 4. an den übrigen Schulen der für die Schule örtlich zuständige Landesschulrat.
+Die gemäß Z 1 bis 4 Zuständigen sind Verantwortliche gemäß Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1.
 
 ## Art. 2 § 14
 <!-- {"label":"Art. 2 § 14","id":"NOR40153551","since":"2014-01-01","amended_by":"BGBl. I Nr. 154/2013"} -->
