@@ -79,11 +79,12 @@ Die Tierärztekammer ist verpflichtet, die rechtskräftigen Urteile im Sinne der
 (3) Die Verwaltungsbehörden sind, soweit es sich um im Zusammenhang mit der tierärztlichen Berufsausübung stehende Verwaltungsübertretungen handelt, verpflichtet, die Tierärztekammer von der Einleitung und Beendigung eines Verwaltungsstrafverfahrens gegen ein Kammermitglied zu verständigen und ihr eine Ausfertigung des rechtskräftigen Straferkenntnisses zu übersenden. Die Tierärztekammer ist zur umgehenden Weiterleitung an die Disziplinaranwältin bzw. an den Disziplinaranwalt verpflichtet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40141823","since":"2012-08-15"} -->
+<!-- {"label":"§ 6","id":"NOR40203860","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Datenschutz**
-§ 6. (1) Die Tierärztekammer ist im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, zur Ermittlung, Verarbeitung und Verwendung von persönlichen berufsbezogenen Daten der Kammermitglieder ermächtigt, soweit dies für die Tierärztekammer eine wesentliche Voraussetzung zur Wahrung der ihr gesetzlich übertragenen Aufgaben darstellt. Dies gilt auch für die Verwendung von Daten durch sonstige Rechtsträger, die zur Erfüllung der Aufgaben der Tierärztekammer herangezogen werden.
-(2) Die verarbeiteten Daten dürfen nur an Behörden und Körperschaften öffentlichen Rechts sowie an Erzeuger, Depositeure und Vertreiber von Arzneimitteln unter Beachtung des Datenschutzgesetzes 2000 übermittelt werden.
+§ 6. (1) Die Tierärztekammer ist unter Einhaltung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S.1, und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999 zur Verarbeitung von persönlichen berufsbezogenen Daten der Kammermitglieder ermächtigt, soweit dies für die Tierärztekammer eine wesentliche Voraussetzung zur Wahrung der ihr gesetzlich übertragenen Aufgaben darstellt. Dies gilt auch für die Verarbeitung von Daten durch sonstige Rechtsträger, die zur Erfüllung der Aufgaben der Tierärztekammer herangezogen werden.
+(2) Die verarbeiteten Daten dürfen nur an Behörden und Körperschaften öffentlichen Rechts sowie an Erzeuger, Depositeure und Vertreiber von Arzneimitteln unter Einhaltung der Datenschutz-Grundverordnung übermittelt werden.
+(3) Hinsichtlich der Übermittlung von personenbezogenen Daten gemäß § 5 sowie bei der Verarbeitung personenbezogener Daten gemäß Abs. 1 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 Datenschutz-Grundverordnung ausgeschlossen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40141824","since":"2012-08-15"} -->
@@ -96,7 +97,7 @@ Die Tierärztekammer ist verpflichtet, die rechtskräftigen Urteile im Sinne der
 - 2. die Entbindung im Interesse der Rechtspflege oder im sonstigen öffentlichen Interesse liegt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40141825","since":"2012-08-15"} -->
+<!-- {"label":"§ 8","id":"NOR40203861","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Auskunftspflicht und Mitgliederinformation**
 § 8. (1) Die Tierärztekammer ist verpflichtet, den Kammermitgliedern über Angelegenheiten ihres Wirkungsbereichs Auskünfte zu erteilen, soweit die Verschwiegenheitspflicht gemäß § 7 oder eine andere gesetzliche Verschwiegenheitspflicht dem nicht entgegensteht.
@@ -105,7 +106,7 @@ Die Tierärztekammer ist verpflichtet, die rechtskräftigen Urteile im Sinne der
 - 2. diese nicht offensichtlich mutwillig verlangt werden.
 Das Auskunftspflichtgesetz, BGBl. Nr. 357/1990, ist anzuwenden.
 (3) Für über die gesetzliche Auskunftspflicht hinausgehende Leistungen kann die Tierärztekammer eine angemessene finanzielle Abgeltung verlangen.
-(4) Die Tierärztekammer – sowie ein von ihr allenfalls beauftragter Dienstleister – kann den Kammermitgliedern Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an Kammermitglieder, die der Erfüllung der der Tierärztekammer übertragenen Aufgaben dienen, bedürfen keiner Einwilligung der Empfänger nach § 107 Telekommunikationsgesetz 2003 (TKG), BGBl. I Nr. 70.
+(4) Die Tierärztekammer – sowie ein von ihr allenfalls beauftragter Auftragsverarbeiter gemäß Art. 4 Z 8 Datenschutz-Grundverordnung – kann den Kammermitgliedern Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an Kammermitglieder, die der Erfüllung der der Tierärztekammer übertragenen Aufgaben dienen, bedürfen keiner Einwilligung der Empfänger nach § 107 Telekommunikationsgesetz 2003 (TKG), BGBl. I Nr. 70.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40150270","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
@@ -296,7 +297,7 @@ Ausgenommen von den Verpflichtungen nach Z 2 sind Kammermitglieder, die nach Ma�
 (4) Alle Organe der Tierärztekammer und das Kammeramt haben dem Kontrollausschuss alle erforderlichen Auskünfte zu erteilen und Einschau in die Originalunterlagen zu ermöglichen. Die Delegiertenversammlung kann den Kontrollausschuss durch Beschluss ersuchen, eine Sonderprüfung von bestimmten Teilen der Gebarung vorzunehmen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40141836","since":"2012-08-15"} -->
+<!-- {"label":"§ 19","id":"NOR40203862","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **2. Abschnitt**
 **Wahl der Delegierten und des Vorstandes**
@@ -306,6 +307,7 @@ Ausgenommen von den Verpflichtungen nach Z 2 sind Kammermitglieder, die nach Ma�
 (3) Die Zahl der den Abteilungen in der Delegiertenversammlung jeweils zustehenden Vertreterinnen bzw. Vertreter ist im Verhältnis zur Zahl ihrer Mitglieder durch die Wahlkommission nach den Mitgliederzahlen am Stichtag (§ 20 Abs. 2) nach dem System d´Hondt zu ermitteln und festzulegen.
 (4) Das Wahlrecht ist mittels amtlicher Stimmzettel durch Übersendung des die amtlichen Stimmzettel enthaltenden Wahlkuverts an die Wahlkommission auszuüben (Briefwahl). Die Wahlkuverts dürfen von der Wahlkommission erst am Wahltag geöffnet werden; anschließend sind die Stimmen getrennt nach Bundesländern und Abteilungen auszuzählen.
 (5) Die Funktionsperiode beträgt vier Jahre. Bei etwaigen Nach- und Ergänzungswahlen endet das Mandat mit dem Ende der Funktionsperiode. Die Neuwahl der Delegierten hat innerhalb der letzten drei Monate der Funktionsperiode zu erfolgen.
+(6) Hinsichtlich der Verarbeitung personenbezogener Daten im Rahmen des Wahlverfahrens sind die Pflichten und Rechte gemäß Art. 13, 14, 18 und 21 der Datenschutz-Grundverordnung ausgeschlossen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40141837","since":"2012-08-15"} -->
