@@ -49,11 +49,11 @@ language_status: "official"
 (2) Für die Teilnahme an der Volksbefragung und die Ausübung des Stimmrechts mittels Stimmkarte sind im Übrigen die Bestimmungen der §§ 36 bis 40 NRWO sinngemäß anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40188310","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 6","id":"NOR40202843","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 6. (1) Nach Anordnung der Volksbefragung haben die Gemeinden gemäß den folgenden Vorschriften Stimmlisten herzustellen.
 (2) Zunächst ist über allfällige, nach den Bestimmungen des Wählerevidenzgesetzes 2018 – WEviG, BGBl. I Nr. 106/2016, am Stichtag (§ 2 Abs. 1) anhängige Berichtigungsanträge und Beschwerden unter Beachtung der in den §§ 29 bis 32 NRWO für das Berichtigungs- und Beschwerdeverfahren festgesetzten Fristen zu entscheiden. Nach dem Stichtag einlangende Berichtigungsanträge sind nicht mehr zu berücksichtigen.
-(3) Die Stimmlisten werden mit Hilfe des Zentralen Wählerregisters – ZeWaeR (§ 4 Abs. 1 WEviG) oder in einer lokalen EDV-Applikation durch Import der Daten aus einer hierfür zur Verfügung gestellten Schnittstelle des ZeWaeR erstellt und gegebenenfalls richtiggestellt oder in Papierform erstellt. Für Stimmlisten in Papierform ist das Muster in Anlage 1 zu verwenden. Bei elektronisch erstellten Wählerverzeichnissen hat der Aufbau der Ausdrucke diesem Muster zu entsprechen.
+(3) Die Stimmlisten werden mit Hilfe des Zentralen Wählerregisters – ZeWaeR (§ 4 Abs. 1 WEviG) oder in einer lokalen Datenverarbeitung durch Import der Daten aus einer hierfür zur Verfügung gestellten Schnittstelle des ZeWaeR erstellt und gegebenenfalls richtiggestellt oder in Papierform erstellt. Für Stimmlisten in Papierform ist das Muster in Anlage 1 zu verwenden. Bei elektronisch erstellten Wählerverzeichnissen hat der Aufbau der Ausdrucke diesem Muster zu entsprechen.
 (4) In die Stimmlisten sind sodann die Namen aller Personen aufzunehmen,
   - a) die am Stichtag in der Wählerevidenz der Gemeinde eingetragen waren;
   - b) die spätestens am Tag der Befragung das 16. Lebensjahr vollendet haben;
@@ -160,11 +160,12 @@ gemäß BGBl. II Nr. 131/2022 ab 1.4.2022 0,77 Euro
 gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 0,86 Euro)
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40188311","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 20","id":"NOR40202844","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 20. (1) Sofortmeldungen können nach Maßgabe der zur Verfügung stehenden technischen Mittel erfolgen, wenn hierdurch die schnellste Art der Übermittlung gewährleistet ist.
 (2) Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben und sonstigen Schriften sind von den Verwaltungsabgaben des Bundes befreit.
 (3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(4) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 der Datenschutz-Grundverordnung. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40202845","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->

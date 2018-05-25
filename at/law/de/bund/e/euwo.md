@@ -108,13 +108,14 @@ language_status: "official"
 § 10. Wahlberechtigt sind alle Männer und Frauen, die am Stichtag die Voraussetzungen für eine Eintragung in die Europa-Wählerevidenz (§ 2 des Europa-Wählerevidenzgesetzes – EuWEG, BGBl. Nr. 118/1996) erfüllen und am Tag der Wahl das 16. Lebensjahr vollendet haben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40188388","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 11","id":"NOR40202829","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Wählerverzeichnisse**
-§ 11. (1) Die Wahlberechtigten (§ 10) sind in Wählerverzeichnisse einzutragen. Die Wählerverzeichnisse werden mit Hilfe des Zentralen Wählerregisters – ZeWaeR (§ 4 Abs. 1 des Wählerevidenzgesetzes 2015 – WEviG, BGBl. I Nr. 106/2016) oder in einer lokalen EDV-Applikation durch Import der Daten aus einer hierfür zur Verfügung gestellten Schnittstelle des ZeWaeR erstellt und gegebenenfalls richtiggestellt oder in Papierform erstellt.
+§ 11. (1) Die Wahlberechtigten (§ 10) sind in Wählerverzeichnisse einzutragen. Die Wählerverzeichnisse werden mit Hilfe des Zentralen Wählerregisters – ZeWaeR (§ 4 Abs. 1 des Wählerevidenzgesetzes 2015 – WEviG, BGBl. I Nr. 106/2016) oder in einer lokalen Datenverarbeitung durch Import der Daten aus einer hierfür zur Verfügung gestellten Schnittstelle des ZeWaeR erstellt und gegebenenfalls richtiggestellt oder in Papierform erstellt.
 (2) Für Wählerverzeichnisse in Papierform ist das Muster in Anlage 1 zu verwenden. Bei elektronisch erstellten Wählerverzeichnissen hat der Aufbau der Ausdrucke diesem Muster zu entsprechen.
 (3) Die Anlegung der Wählerverzeichnisse obliegt den Gemeinden im übertragenen Wirkungsbereich.
 (4) Werden die Wählerverzeichnisse nicht mit Hilfe des ZeWaeR automationsunterstützt erstellt, so haben die Gemeinden die Wählerverzeichnisse unter Zugrundelegung der Europa-Wählerevidenz anzulegen. In diesem Fall sind die Wählerverzeichnisse in Gemeinden, die nicht in Wahlsprengel eingeteilt sind, nach dem Namensalphabet der Wahl- und Stimmberechtigten, wenn aber eine Gemeinde in Wahlsprengel eingeteilt ist, nach Wahlsprengeln und gegebenenfalls nach Ortschaften, Straßen und Hausnummern anzulegen.
+(5) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 der Datenschutz-Grundverordnung. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12015666","since":"1996-03-15"} -->
@@ -142,10 +143,10 @@ language_status: "official"
 (3) Die von den Gemeinden für die Herstellung der Kundmachungen benötigten Daten können aus einer hierfür zur Verfügung gestellten Schnittstelle des ZeWaeR importiert werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40188390","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 15","id":"NOR40202830","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Ausfolgung von Ausdrucke des Wählerverzeichnisses an die Parteien**
-§ 15. (1) Die Gemeinden haben den Parteien, die sich an der Wahlwerbung beteiligen wollen, auf Antrag spätestens am ersten Tag der Auflegung des Wählerverzeichnisses Ausdrucke desselben gegen Ersatz der Kosten auszufolgen.
+§ 15. (1) Die Gemeinden haben den Parteien, die sich an der Wahlwerbung beteiligen wollen, für Zwecke des § 1 Abs. 2 des Parteiengesetzes 2012, BGBl. I Nr. 2012/56, sowie für Zwecke der Statistik auf Antrag spätestens am ersten Tag der Auflegung des Wählerverzeichnisses Ausdrucke desselben gegen Ersatz der Kosten auszufolgen. Der Empfänger der Ausdrucke hat den betroffenen Personenkreis in geeigneter Weise zu informieren.
 (2) Der Antrag ist spätestens zwei Tage vor der Auflegung des Wählerverzeichnisses zu stellen und verpflichtet zur Bezahlung von 50% der beiläufigen Herstellungskosten. Die restlichen Kosten sind beim Bezug der Abschriften zu entrichten.
 (3) Unter denselben Voraussetzungen sind auch allfällige Nachträge zum Wählerverzeichnis auszufolgen.
 (4) Die Ausdrucke können mit Hilfe des ZeWaeR hergestellt werden.
@@ -310,10 +311,10 @@ language_status: "official"
 (2) Die Partei kann den zustellungsbevollmächtigten Vertreter jederzeit durch einen anderen Vertreter ersetzen. Solche an die Bundeswahlbehörde zu richtende Erklärungen bedürfen nur der Unterschrift des letzten zustellungsbevollmächtigten Vertreters. Stimmt dieser nicht zu, so muss die Erklärung von mehr als der Hälfte der auf dem Wahlvorschlag genannten Bewerber unterschrieben sein.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40180922","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
+<!-- {"label":"§ 34","id":"NOR40202831","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Überprüfung der Wahlvorschläge**
-§ 34. (1) Die Bundeswahlbehörde hat unverzüglich zu überprüfen, ob die eingelangten Wahlvorschläge von wenigstens drei Abgeordneten zum Nationalrat oder von einem auf Grund dieses Bundesgesetzes bei der letzten Wahl zum Europäischen Parlament gewählten Mitglied unterschrieben oder von der gemäß § 30 Abs. 2 erforderlichen Zahl der Wahlberechtigten unterstützt sind und ob die in den Wahlvorschlägen vorgeschlagenen Bewerber wählbar sind. Hierzu hat der Bundeswahlleiter die Daten der Bewerber, gegebenenfalls unter Heranziehung einer vom Zustellungsbevollmächtigten zur Verfügung gestellten Datei, elektronisch zu erfassen und zur Prüfung hinsichtlich des Vorliegens eines Ausschlusses von der Wählbarkeit (§ 29 Abs. 1) eine gemäß § 6 des Tilgungsgesetzes 1972, BGBl. Nr. 68/1972, beschränkte Auskunft aus dem Strafregister einzuholen. Die Bundeswahlbehörde hat, wenn ein Wahlberechtigter mehrere Wahlvorschläge unterstützt hat, dessen Unterstützung für den ersten eingelangten Wahlvorschlag als gültig anzuerkennen. Die Unterstützungen für die anderen Wahlvorschläge gelten als nicht eingebracht.
+§ 34. (1) Die Bundeswahlbehörde hat unverzüglich zu überprüfen, ob die eingelangten Wahlvorschläge von wenigstens drei Abgeordneten zum Nationalrat oder von einem auf Grund dieses Bundesgesetzes bei der letzten Wahl zum Europäischen Parlament gewählten Mitglied unterschrieben oder von der gemäß § 30 Abs. 2 erforderlichen Zahl der Wahlberechtigten unterstützt sind und ob die in den Wahlvorschlägen vorgeschlagenen Bewerber wählbar sind. Hierzu hat der Bundeswahlleiter die Daten der Bewerber, gegebenenfalls unter Heranziehung eines vom Zustellungsbevollmächtigten übermittelten Dateisystems, elektronisch zu erfassen und zur Prüfung hinsichtlich des Vorliegens eines Ausschlusses von der Wählbarkeit (§ 29 Abs. 1) eine gemäß § 6 des Tilgungsgesetzes 1972, BGBl. Nr. 68/1972, beschränkte Auskunft aus dem Strafregister einzuholen. Die Bundeswahlbehörde hat, wenn ein Wahlberechtigter mehrere Wahlvorschläge unterstützt hat, dessen Unterstützung für den ersten eingelangten Wahlvorschlag als gültig anzuerkennen. Die Unterstützungen für die anderen Wahlvorschläge gelten als nicht eingebracht.
 (2) Eine Zurückziehung einzelner Unterstützungserklärungen nach Einlangen des Wahlvorschlags ist von der Bundeswahlbehörde nicht zur Kenntnis zu nehmen, es sei denn, daß der Unterstützende der Bundeswahlbehörde glaubhaft macht, daß er durch einen wesentlichen Irrtum oder durch arglistige Täuschung oder Drohung zur Unterstützung des Wahlvorschlags bestimmt worden ist, und die Zurückziehung der Unterstützungserklärung spätestens am einundvierzigsten Tag vor dem Wahltag erfolgt ist.
 (3) Weist ein Wahlvorschlag nicht die erforderliche Zahl von Unterstützungserklärungen auf oder entspricht er nicht den im § 31 Abs. 1 geforderten Voraussetzungen, so ist er spätestens am einunddreißigsten Tag vor dem Wahltag von der Bundeswahlbehörde zurückzuweisen. Bewerber, die nicht wählbar sind oder deren schriftliche Erklärungen nicht vorliegen, werden im Wahlvorschlag gestrichen. Hiervon ist der zustellungsbevollmächtigte Vertreter der Partei zu verständigen.
 (4) Weisen mehrere Wahlvorschläge den Namen desselben Wahlwerbers auf, so ist dieser von der Bundeswahlbehörde aufzufordern, binnen acht Tagen, spätestens jedoch am einundvierzigsten Tag vor dem Wahltag, zu erklären, für welchen der Wahlvorschläge er sich entscheidet. Auf allen anderen Wahlvorschlägen ist er zu streichen. Wenn er sich in der vorgesehenen Frist nicht erklärt, ist er auf dem als ersten eingelangten Wahlvorschlag, der seinen Namen trug, zu belassen.
@@ -349,7 +350,7 @@ language_status: "official"
 § 38. Wird ein Wahlvorschlag nicht veröffentlicht, so ist der Kostenbeitrag (§ 31 Abs. 5) zurückzuerstatten.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40161131","since":"2014-02-18","amended_by":"BGBl. I Nr. 9/2014"} -->
+<!-- {"label":"§ 39","id":"NOR40202832","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Gemeinde als Wahlort, Verfügungen der Gemeindewahlbehörden oder des Magistrats der Stadt Wien, Wahlzeit**
 § 39. (1) Jede Gemeinde ist Wahlort.
@@ -359,7 +360,7 @@ language_status: "official"
 (5) Die Gemeindewahlbehörden, in Wien der Magistrat, haben zugleich mit der Festsetzung der besonderen Wahlsprengel auch zu bestimmen, wie viele besondere Wahlbehörden gemäß § 59 eingerichtet werden. Diese Verfügung ist ortsüblich kundzumachen.
 (6) Nach Maßgabe der technischen Möglichkeiten ist vorzusehen, daß in jeder Gemeinde, in Wien in jedem Bezirk, zumindest ein für Körperbehinderte barrierefrei erreichbares Wahllokal vorhanden ist. Für blinde und schwer sehbehinderte Wähler sind nach Maßgabe der technischen Möglichkeiten geeignete Leitsysteme vorzusehen.
 (7) Die von der Gemeindewahlbehörde getroffenen Verfügungen, insbesondere jene, die die Orte der Wahllokale und die Wahlzeit betreffen, sind unverzüglich im Weg der Bezirkswahlbehörden an die Landeswahlbehörden weiterzuleiten. Spätestens am dreizehnten Tag vor der Wahl haben die Länder die so gesammelten Daten der Bundeswahlbehörde auf elektronischem Weg zu übermitteln.
-(8) Die Bundeswahlbehörde hat die ihr gemäß Abs. 7 übermittelten Daten spätestens am neunten Tag vor der Wahl in einer elektronischen Datei zusammen zu fassen und dem Bundesministerium für europäische und internationale Angelegenheiten zur Weiterleitung an die im Bereich der OSZE für die Durchführung der Wahlbeobachtung zuständige Stelle zu übermitteln.
+(8) Die Bundeswahlbehörde hat die ihr gemäß Abs. 7 übermittelten Daten spätestens am neunten Tag vor der Wahl in einem elektronischen Dateisystem zusammen zu fassen und dem Bundesministerium für europäische und internationale Angelegenheiten zur Weiterleitung an die im Bereich der OSZE für die Durchführung der Wahlbeobachtung zuständige Stelle zu übermitteln.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12015694","since":"1996-03-15"} -->

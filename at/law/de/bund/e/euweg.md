@@ -79,11 +79,11 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (5) Unionsbürger, die die förmliche Erklärung, wonach sie bei Wahlen zum Europäischen Parlament die Mitglieder im Sinne des Art. 23a B-VG wählen wollen, schriftlich widerrufen, sind aus der Europa-Wählerevidenz zu streichen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40188412","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 6","id":"NOR40203075","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Einsichtnahme in die Europa-Wählerevidenz**
 § 6. (1) In die Europa-Wählerevidenz einer Gemeinde kann jeder Unionsbürger, der sich von der Vollständigkeit und der Richtigkeit der Europa-Wählerevidenz überzeugen will, bei der jeweiligen Gemeinde Einsicht nehmen. Die Möglichkeit der Einsichtnahme hat sich auf die in § 1 Abs. 3 angeführten Angaben, ausgenommen das bereichsspezifische Personenkennzeichen, zu beschränken. Die Einsichtnahme kann mit Hilfe des ZeWaeR erstellten Papierausdrucken oder im Weg eines Computerbildschirmes erfolgen. Im letzteren Fall darf die Einsichtnahme ausschließlich in Auflistungen in der Gliederung von § 1 Abs. 2 erfolgen. Suchanfragen im Rahmen der Einsichtnahme sind unzulässig.
-(2) Die in allgemeinen Vertretungskörpern der Europäischen Union vertretenen Parteien können sich überdies aus der Europa-Wählerevidenz Abschriften herstellen. Die Gemeinde kann, wenn eine solche Partei die Absicht äußert, Abschriften herzustellen oder das Verlangen auf Herstellung von Abschriften stellt, gegen Ersatz der Kosten Abschriften der Europa-Wählerevidenz ausfolgen; in diesem Falle hat die Gemeinde eine Abschrift der Europa-Wählerevidenz auf Verlangen auch den anderen Parteien unter den gleichen Bedingungen zu übergeben. Die Übermittlung der Abschriften in Form einer grafischen Datei (z. B. PDF-Datei) ist zulässig.
+(2) Die in allgemeinen Vertretungskörpern der Europäischen Union vertretenen Parteien können aus der Europa-Wählerevidenz überdies für Zwecke des § 1 Abs. 2 des Parteiengesetzes 2012, BGBl. I Nr. 2012/56, sowie für Zwecke der Statistik Abschriften herstellen. Die Gemeinde kann, wenn eine solche Partei die Absicht äußert, Abschriften herzustellen oder das Verlangen auf Herstellung von Abschriften stellt, gegen Ersatz der Kosten Abschriften der Europa-Wählerevidenz ausfolgen; in diesem Falle hat die Gemeinde eine Abschrift der Europa-Wählerevidenz auf Verlangen auch den anderen Parteien unter den gleichen Bedingungen zu übergeben. Die Empfänger haben den betroffenen Personenkreis in geeigneter Weise zu informieren. Die Übermittlung der Abschriften in Form einer grafischen Datei (z. B. PDF-Datei) ist zulässig.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40152910","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
@@ -135,7 +135,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (Anm.: Abs. 5 bis 10 aufgehoben durch BGBl. I Nr. 28/2007)
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40188413","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 13","id":"NOR40203076","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Zentrale Europa-Wählerevidenz**
 § 13. (1) Zum Zweck des Austausches von Informationen mit den nach den nationalen Rechtsordnungen der Mitgliedstaaten der Europäischen Union für den Informationsaustausch jeweils zuständigen Behörden werden Daten unter Heranziehung des ZeWaeR entsprechend der Richtlinie 93/109/EG des Rates über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechts bei den Wahlen zum europäischen Parlament für Unionsbürger mit Wohnsitz in einem Mitgliedstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. Nr. L 329 vom 30. 12. 1993 S. 76, nach den einzelnen Mitgliedstaaten der Europäischen Union aufgeteilt. Die Daten betreffen folgenden Personenkreis:
@@ -143,7 +143,8 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 - 2. Unionsbürger mit Hauptwohnsitz in Österreich, die nicht die österreichische Staatsbürgerschaft haben.
 (2) Der Datensatz einer erfassten Person hat sämtliche in § 1 Abs. 2 aufgezählten Daten zu enthalten. Die Auswählbarkeit dieser Daten aus der Gesamtmenge der gespeicherten Daten darf nur nach Namen oder Staatsangehörigkeit vorgesehen sein.
 (3) Der Bundesminister für Inneres hat allen nach den nationalen Rechtsordnungen der Mitgliedstaaten der Europäischen Union für den Informationsaustausch jeweils zuständigen Behörden rechtzeitig vor jeder Wahl zum Europäischen Parlament in den Europa-Wählerevidenzen der Gemeinden gespeicherten Daten ihrer Staatsangehörigen im Weg des Bundesministeriums für europäische und internationale Angelegenheiten zu übermitteln. Darüber hinaus ist die Übermittlung von Daten einschließlich solcher an andere Mitgliedstaaten nur zum Zweck des Informationsaustausches gemäß Abs. 1 zulässig.
-(4) Zur Überprüfung der Richtigkeit und Vollständigkeit der Daten der Europa-Wählerevidenzen dürfen die Daten des ZeWaeR verwendet werden.
+(4) Zur Überprüfung der Richtigkeit und Vollständigkeit der Daten der Europa-Wählerevidenzen dürfen die Daten des ZeWaeR verarbeitet werden.
+(5) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 der Datenschutz-Grundverordnung. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12015772","since":"1996-03-15"} -->
