@@ -22,11 +22,11 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt die allgemeinen Bestimmungen, die für alle Fremden, die sich in einem Verfahren vor dem Bundesamt für Fremdenwesen und Asyl (Bundesamt), vor den Vertretungsbehörden gemäß dem 11. Hauptstück des Fremdenpolizeigesetzes 2005 (FPG), BGBl. I Nr. 100, oder einem Verfahren gemäß § 3 Abs. 2 Z 1 bis 6 vor dem Bundesverwaltungsgericht befinden, gelten. Weitere Verfahrensbestimmungen im Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100, und dem FPG bleiben davon unberührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40141916","since":"2014-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40202903","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes ist ein rechtmäßiger Aufenthalt: der Aufenthalt eines Fremden im Bundesgebiet gemäß § 31 Abs. 1 und 4 FPG.
-(2) Im Übrigen gelten die § 2 Abs. 1 Z 1, 2, 8, 10, 11, 13 bis 17, 18, 20 bis 20b, 25 und 27 und Abs. 2 AsylG 2005 und § 2 Abs. 3 und 4 Z 1, 2, 2a, 4, 5, 7, 11, 15, 18 sowie Abs. 5 Z 3 FPG.
+(2) Im Übrigen gelten die § 2 Abs. 1 Z 1, 2, 8, 10, 11, 13 bis 17, 18, 20 bis 20b, 25 und 27 und Abs. 2 AsylG 2005 und § 2 Abs. 3 und 4 Z 1, 2, 2a, 4, 5, 7, 11, 15, 18 und 24 sowie Abs. 5 Z 3 FPG.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40171227","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
@@ -149,10 +149,10 @@ den österreichischen Vertretungsbehörden.
 § 12a. Wenn einer Einvernahme oder Befragung ein Dolmetscher beizuziehen ist (§ 39a AVG), die Dolmetschleistung am Ort der Einvernahme aber nicht binnen angemessener Zeit zur Verfügung gestellt werden kann, so kann die Dolmetschleistung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung erbracht und dokumentiert werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40171233","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 13","id":"NOR40202904","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Mitwirkung eines Fremden**
-§ 13. (1) Der Fremde hat am Verfahren vor dem Bundesamt, insbesondere an einer erkennungsdienstlichen Behandlung mitzuwirken.
+§ 13. (1) Der Fremde hat am Verfahren vor dem Bundesamt mitzuwirken.
 (2) Verfügt ein Fremder lediglich über eine Hauptwohnsitzbestätigung gemäß § 19a MeldeG, so hat er sich beginnend mit dem ersten Werktag nach Ausstellung der Hauptwohnsitzbestätigung vierzehntätig bei der, der Kontaktstelle gemäß § 19a Abs. 1 Z 2 MeldeG nächstgelegenen Dienststelle einer Landespolizeidirektion zu melden; dies gilt nicht im Falle einer Verfahrensanordnung gemäß § 15a Abs. 2 AsylG 2005. Eine Verletzung dieser Meldeverpflichtung liegt nicht vor, wenn deren Erfüllung für den Fremden nachweislich nicht möglich oder nicht zumutbar war.
 (3) Gelingt es dem Fremden nicht, eine behauptete und auf Grund der bisher vorliegenden Ergebnisse des Ermittlungsverfahrens zweifelhafte Minderjährigkeit, auf die er sich in einem Verfahren vor dem Bundesamt oder dem Bundesverwaltungsgericht beruft, durch unbedenkliche Urkunden oder sonstige geeignete und gleichwertige Bescheinigungsmittel nachzuweisen, kann das Bundesamt oder das Bundesverwaltungsgericht im Rahmen einer multifaktoriellen Untersuchungsmethodik zur Altersdiagnose (§ 2 Abs. 1 Z 25 AsylG 2005) auch die Vornahme radiologischer Untersuchungen, insbesondere Röntgenuntersuchungen, anordnen. Jede Untersuchungsmethode hat mit dem geringst möglichen Eingriff zu erfolgen. Die Mitwirkung des Fremden an einer radiologischen Untersuchung ist nicht mit Zwangsmittel durchsetzbar. Bestehen nach der Altersdiagnose weiterhin begründete Zweifel, so ist zu Gunsten des Fremden von seiner Minderjährigkeit auszugehen.
 (4) Gelingt es einem Fremden nicht, ein behauptetes Verwandtschaftsverhältnis, auf das er sich in einem Verfahren vor dem Bundesamt oder dem Bundesverwaltungsgericht oder in einem Verfahren gemäß § 35 AsylG 2005 beruft, durch unbedenkliche Urkunden oder sonstige geeignete und gleichwertige Bescheinigungsmittel nachzuweisen, so hat ihm das Bundesamt oder das Bundesverwaltungsgericht auf sein Verlangen und auf seine Kosten die Vornahme einer DNA-Analyse zu ermöglichen. Der Fremde ist über diese Möglichkeit zu belehren. Das mangelnde Verlangen des Fremden auf Vornahme einer DNA-Analyse ist keine Weigerung des Fremden, an der Klärung des Sachverhaltes mitzuwirken. Im weiteren Verfahren darf nur die Information über das Verwandtschaftsverhältnis verarbeitet werden; allenfalls darüber hinaus gehende Daten sind zu löschen. Das Bundesamt oder das Bundesverwaltungsgericht hat dem Fremden die Kosten der DNA-Analyse auf Antrag zu erstatten, wenn das behauptete Verwandtschaftsverhältnis durch das auf der DNA-Analyse beruhende Gutachten festgestellt wurde und sich der Fremde im Bundesgebiet aufhält.
@@ -311,25 +311,34 @@ Diese Frist kann überschritten werden, sofern dies zur angemessenen und vollst�
 (4) Die Zustellung der Entscheidung des Bundesverwaltungsgerichtes hat über die Vertretungsbehörde zu erfolgen. § 15 Abs. 4 gilt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40171262","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 23","id":"NOR40202905","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **6. Hauptstück**
 **Erkennungs- und Ermittlungsdienst**
-**Verwenden personenbezogener Daten**
-§ 23. (1) Das Bundesamt und das Bundesverwaltungsgericht dürfen personenbezogene Daten nur verwenden, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist.
-(2) Das Bundesamt und das Bundesverwaltungsgericht dürfen personenbezogene Daten Dritter nur verarbeiten, wenn deren Auswählbarkeit aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen ist. Dies steht einer Beauskunftung der Gesamtzahl der diesen Dritten betreffenden Datensätze samt einem Hinweis auf den jeweiligen Auftraggeber dieser Verarbeitungen nicht entgegen, soweit dies nur im Rahmen der Verarbeitung der Daten eines Fremden erfolgt, auf den sich eine Amtshandlung unmittelbar bezieht.
-(3) Nach diesem Bundesgesetz ermittelte Daten sind physisch spätestens zu löschen,
-- 1. wenn dem Betroffenen die österreichische Staatsbürgerschaft verliehen wird, sobald die Daten nicht mehr für ein Verfahren zur Entziehung eines ihm als Fremden ausgestellten Dokuments benötigt werden,
+**Verarbeitung personenbezogener Daten**
+§ 23. (1) Das Bundesamt und das Bundesverwaltungsgericht dürfen personenbezogene Daten nur verarbeiten, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist.
+(2) Das Bundesamt und das Bundesverwaltungsgericht dürfen personenbezogene Daten dritter Personen nur verarbeiten, wenn deren Auswählbarkeit aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen ist. Dies steht einer Beauskunftung der Gesamtzahl der diese dritte Person betreffenden Datensätze samt einem Hinweis auf den jeweiligen Verantwortlichen dieser Verarbeitungen nicht entgegen, soweit dies nur im Rahmen der Verarbeitung der Daten eines Fremden erfolgt, auf den sich eine Amtshandlung unmittelbar bezieht.
+(3) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 DSGVO sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 DSGVO. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
+(4) Eine Auskunftserteilung gemäß Art. 15 DSGVO zur Verarbeitung personenbezogener Daten nach diesem Bundesgesetz hat zu unterbleiben, soweit dies
+- 1. zum Schutz der nationalen Sicherheit und Landesverteidigung,
+- 2. zum Schutz der öffentlichen Sicherheit,
+- 3. zum Schutz der verfassungsmäßigen Einrichtungen der Republik Österreich,
+- 4. zum Schutz der Betroffenen oder der Rechte und Freiheiten anderer Personen oder
+- 5. aus sonstigen wichtigen Zielen des allgemeinen öffentlichen Interesses
+notwendig und verhältnismäßig ist.
+(5) Im Falle einer Nichterteilung der Auskunft gemäß Abs. 4 hat der Verantwortliche den Betroffenen schriftlich über diese und die dafür maßgeblichen Gründe zu informieren, es sei denn, die Erteilung dieser Information würde den in Abs. 4 genannten Zwecken zuwiderlaufen. Diesfalls sind die für die Nichterteilung der Auskunft maßgeblichen Gründe mit Aktenvermerk festzuhalten.
+(6) Nach diesem Bundesgesetz ermittelte Daten sind physisch spätestens zu löschen,
+- 1. wenn dem Betroffenen die österreichische Staatsbürgerschaft verliehen wird, sobald die Daten nicht mehr für ein Verfahren zur Entziehung eines ihm als Fremdem ausgestellten Dokuments benötigt werden,
 - 2. wenn dem Bundesamt oder dem Bundesverwaltungsgericht der Tod des Betroffenen bekannt wird und seither fünf Jahre verstrichen sind, oder
 - 3. zehn Jahre nach rechtskräftiger Entscheidung eines Verfahrens vor dem Bundesamt oder dem Bundesverwaltungsgericht oder nach Zurückziehung, Einstellung oder Gegenstandslosigkeit eines Antrages. Dies gilt nicht, wenn gegen den Betroffenen ein unbefristetes Einreiseverbot oder ein unbefristetes Aufenthaltsverbot besteht. Endet die Gültigkeit einer zeitlich befristeten aufenthaltsbeendenden Maßnahme nach dem im ersten Satz genannten Zeitpunkt, sind die Daten erst mit Ablauf dieser Gültigkeit zu löschen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40141938","since":"2014-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40202906","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Erkennungsdienstliche Behandlung**
-§ 24. (1) Das Bundesamt ist ermächtigt, einen Fremden, der das 14. Lebensjahr vollendet hat, erkennungsdienstlich zu behandeln, wenn
+§ 24. (1) Das Bundesamt ist ermächtigt, einen Fremden, der das 14. Lebensjahr vollendet hat, zum Zweck der Feststellung seiner Identität erkennungsdienstlich zu behandeln, wenn
 - 1. er einen Antrag auf internationalen Schutz stellt,
-- 2. ihm der Status des Asylberechtigten gemäß § 3 Abs. 4 AsylG 2005 zuerkannt werden soll,
+- 2. ihm der Status des Asylberechtigten oder subsidiär Schutzberechtigten gemäß § 3a AsylG 2005 zuerkannt werden soll,
 - 3. ihm ein Aufenthaltstitel gemäß den Bestimmungen des 7. Hauptstückes des AsylG 2005 erteilt werden soll,
 - 4. er sich in Schubhaft befindet,
 - 5. er nach diesem Bundesgesetz festgenommen wurde,
@@ -339,7 +348,8 @@ Diese Frist kann überschritten werden, sofern dies zur angemessenen und vollst�
 - 9. die Feststellung seiner Identität anders nicht möglich ist.
 (2) Die erkennungsdienstliche Behandlung und Personenfeststellung kann auch von Organen des öffentlichen Sicherheitsdienstes durchgeführt werden. Sie schreiten in diesem Fall für das Bundesamt ein.
 (3) Die Vertretungsbehörden sind ermächtigt, Fremde in den Fällen des Abs. 1 Z 8 erkennungsdienstlich zu behandeln.
-(4) Die §§ 64 und 65 Abs. 4, 5 erster Satz und Abs. 6 Sicherheitspolizeigesetz (SPG), BGBl. Nr. 566/1991, sowie § 73 Abs. 7 SPG gelten. Eine Personenfeststellung kann in den Fällen des Abs. 1 Z 1 bis 5 und 8 vorgenommen werden.
+(3a) Zur Durchführung der erkennungsdienstlichen Behandlung dürfen nur geeignete und besonders geschulte Bedienstete, welche der Verschwiegenheitspflicht unterliegen, ermächtigt werden. Die erkennungsdienstliche Behandlung hat unter Achtung der Menschenwürde und mit möglichster Schonung der Person zu erfolgen.
+(4) Die §§ 64 Abs. 1 bis 5, 65 Abs. 4 und Abs. 6 sowie 73 Abs. 7 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, gelten mit der Maßgabe, dass an die Stelle der Sicherheitsbehörden die nach diesem Bundesgesetz zuständigen Behörden treten. Eine Personenfeststellung kann in den Fällen des Abs. 1 Z 1 bis 5 und 8 vorgenommen werden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40141939","since":"2014-01-01"} -->
@@ -351,30 +361,32 @@ Diese Frist kann überschritten werden, sofern dies zur angemessenen und vollst�
 (4) Erkennungsdienstliche Daten Fremder, die eine Sicherheitsbehörde nach dem SPG rechtmäßig verarbeitet, dürfen in den Fällen des § 24 Abs. 1 Z 1 bis 8 vom Bundesamt ermittelt werden und nach den Bestimmungen dieses Bundesgesetzes weiterverarbeitet werden. Der Fremde ist über diese Ermittlung in einer den Umständen entsprechenden Art in Kenntnis zu setzen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40148949","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
+<!-- {"label":"§ 26","id":"NOR40202907","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Zentrales Fremdenregister; Informationsverbundsystem**
-§ 26. (1) Der Bundesminister für Inneres ist ermächtigt, ein Zentrales Fremdenregister als Informationsverbundsystem (§ 4 Z 13 DSG 2000) zu betreiben. Der Bundesminister für Inneres übt sowohl die Funktion des Betreibers gemäß § 50 DSG 2000 als auch die eines Dienstleisters im Sinne des § 4 Z 5 Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999 aus. Datenschutzrechtlicher Auftraggeber sind der Bundesminister für Inneres, das Bundesamt, die Vertretungsbehörden, das Bundesverwaltungsgericht und die Behörden nach dem NAG sowie die Landespolizeidirektionen.
-(2) Personenbezogene Daten, die gemäß Abs. 1 verarbeitet werden, sind für Zugriffe des Bundesamtes, des Bundesverwaltungsgerichtes, der Behörden nach dem NAG sowie der Landespolizeidirektionen als Auftraggeber zu sperren, sobald die Voraussetzungen für die Speicherung weggefallen sind oder die Daten sonst nicht mehr benötigt werden. Nach Ablauf von zwei weiteren Jahren sind die Daten auch physisch zu löschen. Während dieser Zeit kann die Sperre für Zwecke der Kontrolle der Richtigkeit einer beabsichtigten anderen Speicherung gemäß Abs. 1 aufgehoben werden.
-(3) Das Bundesamt, das Bundesverwaltungsgericht und die Behörden nach dem NAG sowie die Landespolizeidirektionen sind als Auftraggeber verpflichtet, unbefristete, gemäß Abs. 1 verarbeitete personenbezogene Daten, auf die der Zugriff nicht gesperrt ist und die sechs Jahre unverändert geblieben sind, daraufhin zu überprüfen, ob nicht die in Abs. 2 genannten Voraussetzungen für eine Sperre bereits vorliegen. Solche Datensätze sind nach Ablauf weiterer drei Monate gemäß Abs. 2 für Zugriffe zu sperren, es sei denn, der Auftraggeber hätte vorher bestätigt, dass der für die Speicherung maßgebliche Grund weiterhin besteht oder nicht andere Löschungsverpflichtungen nach § 23 Abs. 3 bestehen.
-(4) Sobald erkennungsdienstliche Daten im Zentralen Fremdenregister verarbeitet werden, sind sie in der lokalen Anwendung zu löschen.
-(5) Für in dem zentralen Fremdenregister verarbeitete Daten gilt § 23 Abs. 3.
+**Zentrales Fremdenregister**
+§ 26. (1) Der Bundesminister für Inneres, das Bundesamt, die Vertretungsbehörden, die Behörden nach dem NAG und die Landespolizeidirektionen sind als gemeinsam Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 Abs. 1 DSGVO ermächtigt, personenbezogene Daten von Fremden (§ 27 Abs. 1) gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Daten in der Datenverarbeitung Zugriff hat, die dieser von den anderen Verantwortlichen zur Verfügung gestellt wurden (Zentrales Fremdenregister).
+(2) Die Erfüllung von Auskunfts-, Informations-, Berichtigungs-, Löschungs- und sonstigen Pflichten nach den Bestimmungen der DSGVO gegenüber dem Betroffenen obliegt jedem Verantwortlichen nur hinsichtlich jener Daten, die im Zusammenhang mit den von ihm geführten Verfahren oder den von ihm gesetzten Maßnahmen verarbeitet werden. Nimmt ein Betroffener unter Nachweis seiner Identität ein Recht nach der DSGVO gegenüber einem gemäß dem ersten Satz unzuständigen Verantwortlichen wahr, ist er an den zuständigen Verantwortlichen zu verweisen.
+(3) Der Bundesminister für Inneres übt die Funktion des Auftragsverarbeiters gemäß Art. 4 Z 8 in Verbindung mit Art. 28 Abs. 1 DSGVO aus. Er ist in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen. Zudem ist er berechtigt, weitere Auftragsverarbeiter in Anspruch zu nehmen.
+(4) Sind die Voraussetzungen für die Speicherung personenbezogener Daten im Zentralen Fremdenregister weggefallen oder werden diese Daten sonst nicht mehr benötigt, so ist deren weitere Verarbeitung auf Fälle einzuschränken, in denen die Richtigkeit einer beabsichtigten anderen Speicherung gemäß Abs. 1 zu kontrollieren ist. Nach Ablauf von zwei Jahren ab Einschränkung der Verarbeitung sind die Daten auch physisch zu löschen.
+(5) Die gemäß Abs. 1 Verantwortlichen sind verpflichtet, unbefristete, im Zentralen Fremdenregister verarbeitete personenbezogene Daten, die seit sechs Jahren unverändert geblieben sind, daraufhin zu überprüfen, ob die Voraussetzungen für eine Einschränkung der Verarbeitung dieser Daten gemäß Abs. 4 erster Satz vorliegen. Nach Ablauf weiterer drei Monate ist die Verarbeitung dieser Daten gemäß Abs. 4 erster Satz einzuschränken, es sei denn, der Verantwortliche hätte vorher bestätigt, dass der für die Speicherung maßgebliche Grund weiterhin besteht. Löschungspflichten gemäß § 23 Abs. 6 bleiben unberührt.
+(6) Sobald erkennungsdienstliche Daten im Zentralen Fremdenregister verarbeitet werden, sind sie in der lokalen Anwendung zu löschen.
+(7) Für in dem Zentralen Fremdenregister verarbeitete Daten gilt § 23 Abs. 6.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40198456","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 27","id":"NOR40202908","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Datenverwendung im Rahmen des Zentralen Fremdenregisters**
-§ 27. (1) Der Bundesminister für Inneres, das Bundesamt, die Vertretungsbehörden, das Bundesverwaltungsgericht und die Behörden nach dem NAG sowie die Landespolizeidirektionen dürfen
+**Datenverarbeitung im Rahmen des Zentralen Fremdenregisters**
+§ 27. (1) Im Zentralen Fremdenregister dürfen folgende personenbezogene Daten von Fremden gemeinsam verarbeitet werden:
 - 1. Namen,
 - 2. Geschlecht,
 - 3. frühere Namen,
 - 4. Geburtsdatum und ort,
-- 5. Wohnanschriften,
+- 5. Wohnanschriften im Bundesgebiet und im Ausland,
 - 6. Staatsangehörigkeit,
 - 7. Namen der Eltern,
 - 8. Aliasdaten,
 - 9. Ausstellungsbehörden, Ausstellungsdaten und Nummern mitgeführter Dokumente,
-- 10. allfällige Hinweise über die Gefährlichkeit beim Einschreiten einschließlich sensibler Daten, soweit deren Verwendung zur Wahrung lebenswichtiger Interessen anderer notwendig ist,
+- 10. allfällige Hinweise über die Gefährlichkeit beim Einschreiten einschließlich Gesundheitsdaten (Art. 9 DSGVO), soweit deren Verarbeitung zur Wahrung lebenswichtiger Interessen anderer notwendig ist,
 - 11. Daten, die für die Einreise- und Aufenthaltsberechtigung und für die Zulässigkeit der Anhaltung in Schubhaft maßgeblich sind,
 - 12. Fahndungsdaten zur Festnahme nach diesem Bundesgesetz oder dem FPG,
 - 13. Lichtbilder,
@@ -384,32 +396,35 @@ Diese Frist kann überschritten werden, sofern dies zur angemessenen und vollst�
 - 17. Ergebnisse einer multifaktoriellen Untersuchung zur Altersdiagnose,
 - 18. Ergebnisse einer DNA-Analyse zum Nachweis eines Verwandtschaftsverhältnisses,
 - 19. die Sozialversicherungsnummer,
-- 20. Auflagen, Gebietsbeschränkungen, Anordnungen der Unterkunftnahme oder Wohnsitzbeschränkungen nach §§ 46a Abs. 2, 52a, 56, 57, 71 oder 77 FPG, §§ 12 Abs. 2, 15b oder 15c AsylG 2005 und,
-- 21. das bereichsspezifische Personenkennzeichen (bPK)
-eines Fremden im Fremdenregister (§ 26) gemeinsam verarbeiten.
+- 20. Auflagen, Gebietsbeschränkungen, Anordnungen der Unterkunftnahme oder Wohnsitzbeschränkungen nach §§ 46a Abs. 2, 52a, 56, 57, 71 oder 77 FPG, §§ 12 Abs. 2, 15b oder 15c AsylG 2005 und
+- 21. das bereichsspezifische Personenkennzeichen (bPK).
 (2) Abfragen aus dem Fremdenregister sind nur zulässig, wenn der Fremde zumindest nach dem Namen, einer ihm zugeordneten Zahl, seinem Lichtbild oder einem Papillarlinienabdruck bestimmt wird. Für Zwecke des § 32 Abs. 2 dürfen als Anfragekriterium auch Daten zur Gültigkeit von Einreise- und Aufenthaltstiteln verwendet werden. Soweit nicht ein Papillarlinienabdruck als Auswahlkriterium verwendet wird, dürfen Papillarlinienabdrücke und die Unterschrift nur beauskunftet werden, wenn dies eine notwendige Voraussetzung für die Erfüllung einer behördlichen Aufgabe darstellt.
-(3) Personenbezogene Daten Dritter dürfen nur verarbeitet werden, wenn deren Auswählbarkeit aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen ist. Dies steht einer Beauskunftung der Gesamtzahl der diesen Dritten betreffenden Datensätze samt einem Hinweis auf den jeweiligen Auftraggeber dieser Verarbeitungen nicht entgegen, soweit dies nur im Rahmen der Verarbeitung der Daten eines Fremden erfolgt, auf den sich eine Amtshandlung unmittelbar bezieht.
-(4) Alphanumerische Daten, Lichtbilder, Papillarlinienabdrücke und Unterschriften sind physisch getrennt zu verarbeiten. Jede Abfrage und Übermittlung personenbezogener Daten aus der Zentralen Informationssammlung ist so zu protokollieren, dass die Zulässigkeit der durchgeführten Verwendungsvorgänge überprüfbar ist. Die Protokollaufzeichnungen sind drei Jahre aufzubewahren.
+(3) Personenbezogene Daten dritter Personen dürfen nur verarbeitet werden, wenn deren Auswählbarkeit aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen ist. Dies steht einer Beauskunftung der Gesamtzahl der diese dritte Person betreffenden Datensätze samt einem Hinweis auf den jeweiligen Verantwortlichen dieser Verarbeitungen nicht entgegen, soweit dies nur im Rahmen der Verarbeitung der Daten eines Fremden erfolgt, auf den sich eine Amtshandlung unmittelbar bezieht.
+(4) Alphanumerische Daten, Lichtbilder, Papillarlinienabdrücke und Unterschriften sind physisch getrennt zu verarbeiten.
+(5) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40198457","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 28","id":"NOR40202909","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Zentrale Verfahrensdatei; Informationsverbundsystem**
-§ 28. (1) Das Bundesamt und das Bundesverwaltungsgericht sind ermächtigt, die von ihnen ermittelten Verfahrensdaten, das sind Informationen zum Verfahrensstand, insbesondere über Anträge, Entscheidungen, Rechtsmittel, Abschiebungen und freiwillige Rückkehren, gemeinsam zu verarbeiten. Der Bundesminister für Inneres übt dabei für das Bundesamt und das Bundesverwaltungsgericht sowohl die Funktion des Betreibers gemäß § 50 DSG 2000 als auch des Dienstleisters im Sinne des § 4 Z 5 DSG 2000 aus.
-(2) Das Bundesamt und das Bundesverwaltungsgericht sind ermächtigt, von den Behörden nach dem NAG sowie von den Landespolizeidirektionen verarbeitete Verfahrensdaten zu ermitteln, wenn dies zur Erfüllung ihrer Aufgaben unbedingt erforderlich ist.
-(3) Abfragen aus der zentralen Verfahrensdatei sind nur zulässig, soweit dies zur Besorgung einer nach diesem Bundesgesetz, dem AsylG 2005, dem 7., 8. und 11. Hauptstück des FPG übertragenen Aufgabe oder zur Erfüllung der durch Art. 148a ff B-VG übertragenen Aufgaben erforderlich ist und der Fremde zumindest nach dem Namen, einer ihm zugeordneten Zahl oder einem Papillarlinienabdruck bestimmt wird.
-(4) Für in der zentralen Verfahrensdatei verarbeitete Daten gilt § 23 Abs. 3.
+**Zentrale Verfahrensdatei**
+§ 28. (1) Das Bundesamt ist ermächtigt, die von ihm ermittelten Informationen zum Verfahrensstand (Verfahrensdaten), insbesondere über Anträge, Entscheidungen, Rechtsmittel, Abschiebungen und freiwillige Rückkehren, zu verarbeiten (Zentrale Verfahrensdatei).
+(2) Der Bundesminister für Inneres übt die Funktion des Auftragsverarbeiters gemäß Art. 4 Z 8 in Verbindung mit Art. 28 Abs. 1 DSGVO aus. Er ist in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen. Zudem ist er berechtigt, weitere Auftragsverarbeiter in Anspruch zu nehmen.
+(3) Das Bundesamt ist ermächtigt, von den Behörden nach dem NAG sowie von den Landespolizeidirektionen verarbeitete Verfahrensdaten zu ermitteln, wenn dies zur Erfüllung seiner Aufgaben unbedingt erforderlich ist.
+(4) Abfragen aus der Zentralen Verfahrensdatei sind nur zulässig, wenn der Fremde zumindest nach dem Namen, einer ihm zugeordneten Zahl oder einem Papillarlinienabdruck bestimmt wird. Soweit nicht ein Papillarlinienabdruck als Auswahlkriterium verwendet wird, dürfen Papillarlinienabdrücke und die Unterschrift nur beauskunftet werden, wenn dies eine notwendige Voraussetzung für die Erfüllung einer behördlichen Aufgabe darstellt.
+(5) Für in der Zentralen Verfahrensdatei verarbeitete personenbezogene Daten gilt § 23 Abs. 6. Löschungspflichten nach anderen bundes- oder landesgesetzlichen Vorschriften bleiben unberührt.
+(6) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40198458","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 29","id":"NOR40202910","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Übermittlung personenbezogener Daten**
-§ 29. (1) Die gemäß §§ 27 Abs. 1 sowie 28 verarbeiteten Daten dürfen folgenden Empfängern übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen:
+§ 29. (1) Die gemäß §§ 27 Abs. 1 sowie 28 verarbeiteten personenbezogenen Daten dürfen folgenden Empfängern übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen:
 - 1. den Sicherheitsbehörden (§ 4 SPG),
 - 2. den staatsanwaltschaftlichen Behörden,
 - 3. den Zivil- und Strafgerichten und Justizanstalten,
-- 4. den Verwaltungsgerichten der Länder,
+- 4. den Verwaltungsgerichten der Länder und dem Bundesverwaltungsgericht,
 - 5. dem Amt des Hochkommissärs der Vereinten Nationen für Flüchtlinge in Österreich,
+- 5a. der Volksanwaltschaft (Art. 148a ff BVG),
 - 6. den Vertragsparteien eines Abkommens zur Bestimmung des für die Prüfung eines Asylantrages oder eines Antrages auf internationalen Schutz zuständigen Staates oder den Behörden der Staaten, die die Dublin-Verordnung anzuwenden haben,
 - 7. den für die Vollziehung der Genfer Flüchtlingskonvention zuständigen ausländischen Behörden, wenn die Feststellung der Identität sowie die Asylgewährung ohne eine Übermittlung an diese Behörden nicht möglich und gewährleistet ist, dass solche Daten nicht Behörden jenes Staates zugänglich werden, in dem der Asylwerber oder der Flüchtling behauptet, Verfolgung befürchten zu müssen,
 - 8. den österreichischen Vertretungsbehörden,
@@ -422,18 +437,20 @@ eines Fremden im Fremdenregister (§ 26) gemeinsam verarbeiten.
 - 15. den Rechtsberatern (§§ 49 bis 52),
 - 16. den Rückkehrberatern,
 - 17. den Abgabenbehörden,
-- 18. den Dolmetschern für Zwecke der Erbringung einer Dolmetschleistung nach § 12a.
+- 18. den Dolmetschern für Zwecke der Erbringung einer Dolmetschleistung nach § 12a,
+- 19. dem Bundesminister für Inneres.
 Im Übrigen sind Übermittlungen nur zulässig, wenn dafür eine ausdrückliche gesetzliche Ermächtigung besteht.
-(2) Die gemäß § 27 Abs. 1 Z 1 bis 11 und Z 19 und gemäß § 28 verarbeiteten Daten dürfen folgenden Empfängern übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen:
+(2) Die gemäß § 27 Abs. 1 Z 1 bis 11, 19 und 21 und gemäß § 28 verarbeiteten personenbezogenen Daten dürfen folgenden Empfängern übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen:
 - 1. Organen des Bundes und der Länder, die Aufgaben zur Erfüllung der Grundversorgungsvereinbarung vollziehen,
 - 2. dem Arbeitsmarktservice und den mit Betreuung und Integrationshilfe betrauten Einrichtungen der Gebietskörperschaften,
 - 3. den Gebietskrankenkassen und dem Hauptverband der österreichischen Sozialversicherungsträger,
-- 4. dem Bundesministerium für Europa, Integration und Äußeres, und
-- 5. dem Österreichischen Integrationsfonds.
-(3) Die gemäß § 27 Abs. 1 Z 1 bis 9 und 11 verarbeiteten Daten dürfen den Meldebehörden übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen.
+- 4. dem Bundesministerium für Europa, Integration und Äußeres,
+- 5. dem Österreichischen Integrationsfonds, und
+- 6. den für die Gewährung von Sozial- oder sonstigen Transferleistungen zuständigen Stellen.
+(3) Die gemäß § 27 Abs. 1 Z 1 bis 9, 11 und 21 verarbeiteten personenbezogenen Daten dürfen den Meldebehörden übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40198459","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 30","id":"NOR40202911","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Mitteilungspflichten der Behörden**
 § 30. (1) Die Sicherheitsbehörden haben dem Bundesamt die bei ihnen erarbeiteten erkennungsdienstlichen Daten von Fremden zu übermitteln, von denen das Bundesamt im Rahmen einer erkennungsdienstlichen Behandlung gemäß § 24 unterschiedliche Daten derselben Art ermittelt hat.
@@ -445,13 +462,13 @@ Im Übrigen sind Übermittlungen nur zulässig, wenn dafür eine ausdrückliche 
 - 2. die Staatsanwaltschaft über die Einbringung der Anklage, den Rücktritt von der Verfolgung und die Einstellung des Ermittlungsverfahrens und
 - 3. die Justizanstalt über den Antritt und die Entlassung aus der Freiheitsstrafe
 das Bundesamt zum frühestmöglichen Zeitpunkt zu verständigen. Nach Maßgabe der technischen Möglichkeiten hat diese Mitteilung durch elektronische Übermittlung dieser Daten an das Bundesamt zu erfolgen (§ 15b Abs. 1 StVG). Dem Bundesamt obliegt die Weiterleitung der Information an eine allenfalls zuständige weitere Instanz.
-(6) Die Staatsbürgerschaftsbehörden haben dem Bundesamt die Verleihung der Staatsbürgerschaft an einen Fremden mitzuteilen.
+(6) Die Staatsbürgerschaftsbehörden haben dem Bundesamt die Verleihung der Staatsbürgerschaft an einen Fremden sowie den Verlust der Staatsbürgerschaft gemäß § 26 StbG mitzuteilen.
 (7) Die Personenstandsbehörden haben Anträge auf Eheschließung oder auf Begründung einer eingetragenen Partnerschaft von Drittstaatsangehörigen, die nicht begünstigte Drittstaatsangehörige sind, dem Bundesamt mitzuteilen.
 (8) Die Bezirksverwaltungsbehörden haben Anträge auf Namensänderung und die Zivilgerichte Anträge auf Adoptionen von Fremden dem Bundesamt mitzuteilen.
 (9) Die Führerscheinbehörden haben dem Bundesamt die Ausstellung eines Führerscheines an einen Fremden mitzuteilen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40141945","since":"2014-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR40202912","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Verständigungspflichten**
 § 31. (1) Eine Mitteilung gemäß § 30 Abs. 5 hat das Bundesamt dem Bundesverwaltungsgericht zu übermitteln, soweit das Verfahren vor diesem anhängig ist.
@@ -459,29 +476,30 @@ das Bundesamt zum frühestmöglichen Zeitpunkt zu verständigen. Nach Maßgabe d
 - 1. von der Verletzung einer Meldeverpflichtung gemäß § 15a AsylG 2005,
 - 2. von der Verletzung einer Meldeverpflichtung gemäß § 13 Abs. 2, wenn gegen den Asylwerber ein Verfahren zur Erlassung einer aufenthaltsbeendenden Maßnahme gemäß § 27 AsylG 2005 eingeleitet wurde und
 - 3. von der Begehung einer strafbaren Handlung gemäß dem FPG.
-(3) Der Bundesminister für Inneres ist verpflichtet, die Staatsbürgerschaftsbehörden über außer Kraft getretene Rückkehrentscheidungen und Aufenthaltsverbote in Kenntnis zu setzen. Dafür hat er ihnen aus Anlass der Sperre gemäß § 26 Abs. 2 den Grunddatensatz des Fremden und die Daten der außer Kraft getretenen Entscheidung zu übermitteln.
+(3) Der Bundesminister für Inneres ist verpflichtet, die Staatsbürgerschaftsbehörden über außer Kraft getretene Rückkehrentscheidungen und Aufenthaltsverbote in Kenntnis zu setzen. Dafür hat er ihnen aus Anlass einer Einschränkung gemäß § 26 Abs. 4 den Grunddatensatz des Fremden und die Daten der außer Kraft getretenen Entscheidung zu übermitteln.
 (4) Angaben im Zusammenhang mit aufenthaltsbeendenden Maßnahmen sind der zuständigen Behörde für die Durchführung des Verwaltungsstrafverfahrens nach dem Ausländerbeschäftigungsgesetz (AuslBG), BGBl. Nr. 218/1975, (§ 28 AuslBG) zur Verfügung zu stellen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40141946","since":"2014-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR40202913","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Zulässigkeit der Verwendung der Daten des Zentralen Melderegisters**
+**Zulässigkeit der Verarbeitung der Daten des Zentralen Melderegisters**
 § 32. (1) Bei einer dem Bundesamt nach dem Meldegesetz eröffneten Abfrage im Zentralen Melderegister kann die Auswählbarkeit aus der Gesamtmenge aller im Zentralen Melderegister verarbeiteten Daten neben dem Namen auch nach der Wohnanschrift vorgesehen werden, wenn dies zur Besorgung der dem Bundesamt übertragenen Aufgaben erforderlich ist.
 (2) Der Bundesminister für Inneres ist ermächtigt, die im Zentralen Melderegister verarbeiteten Daten Angemeldeter mit den Personendatensätzen jener Fremden abzugleichen, deren Aufenthaltstitel nicht mehr länger gültig sind. Besteht trotz abgelaufener Gültigkeit des Aufenthaltstitels eine aufrechte Anmeldung, hat er davon das Bundesamt zu verständigen.
 (3) Der Bundesminister für Inneres hat nach einem Jahr nach Aufnahme der in Abs. 2 vorgesehenen Maßnahmen diese einer Zweckmäßigkeitsprüfung zu unterziehen und dem Datenschutzrat darüber zu berichten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40198460","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 33","id":"NOR40202914","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Internationaler Datenverkehr**
-§ 33. (1) Sofern die Bundesregierung gemäß Art. 66 Abs. 2 B-VG zum Abschluss von Staatsverträgen ermächtigt ist, kann sie unter der Voraussetzung, dass Gegenseitigkeit gewährt wird und ein mit Österreich vergleichbares Datenschutzniveau vorhanden ist, zwischenstaatliche Vereinbarungen über das Übermitteln von Daten gemäß §§ 27 oder 28, die für die in § 29 genannten Zwecke benötigt werden, abschließen. Hierbei ist die Übermittlung dieser Daten dem Bundesminister für Inneres vorzubehalten und vorzusehen, dass die Löschung übermittelter Daten unter denselben inhaltlichen Voraussetzungen wie im Inland erfolgt und dass Staatsangehörige der Vertragsstaaten vom Geltungsbereich dieser Vereinbarungen ausgenommen sind.
-(2) Personenbezogene Daten von Fremden, die auf Grund einer gemäß Abs. 1 abgeschlossenen Vereinbarung aus dem Ausland übermittelt wurden, dürfen in der Zentralen Informationssammlung verarbeitet werden.
-(3) Die Übermittlung personenbezogener Daten eines Fremden an den Herkunftsstaat ist nicht zulässig, soweit es sich nicht um Daten handelt, die zur Beschaffung einer Bewilligung gemäß § 46 Abs. 2a FPG oder zur Überprüfung der Erfüllung einer Verpflichtung gemäß § 46 Abs. 2 oder 2b FPG erforderlich sind.
-(4) Die Übermittlung personenbezogener Daten eines Asylwerbers an den Herkunftsstaat ist, unbeschadet Abs. 5, nicht zulässig. Daten, die zur Beschaffung einer Bewilligung gemäß § 46 Abs. 2a FPG oder zur Überprüfung der Erfüllung einer Verpflichtung gemäß § 46 Abs. 2 oder 2b FPG erforderlich sind, dürfen jedoch übermittelt werden, wenn der Antrag – wenn auch nicht rechtskräftig – ab- oder zurückgewiesen worden ist oder dem Asylwerber ein faktischer Abschiebeschutz nicht zukommt. Der Umstand, dass ein Antrag auf internationalen Schutz gestellt wurde, darf bei einer solchen Übermittlung keinesfalls hervorkommen.
+§ 33. (1) Sofern die Bundesregierung gemäß Art. 66 Abs. 2 B-VG zum Abschluss von Staatsverträgen ermächtigt ist, kann sie unter der Voraussetzung, dass Gegenseitigkeit gewährt wird, zwischenstaatliche Vereinbarungen über das Übermitteln von Daten gemäß §§ 27 oder 28 an bestimmte Empfänger abschließen. Hierbei ist die Übermittlung dieser Daten dem Bundesminister für Inneres vorzubehalten und vorzusehen, dass die Löschung übermittelter Daten unter denselben inhaltlichen Voraussetzungen wie im Inland erfolgt und dass Staatsangehörige der Vertragsstaaten vom Geltungsbereich dieser Vereinbarungen ausgenommen sind.
+(2) Personenbezogene Daten von Fremden, die auf Grund einer gemäß Abs. 1 abgeschlossenen Vereinbarung aus dem Ausland übermittelt wurden, dürfen in der Zentralen Verfahrensdatei (§ 28) und im Zentralen Fremdenregister (§ 26) nach Maßgabe der DSGVO verarbeitet werden.
+(3) Die Übermittlung personenbezogener Daten eines Fremden an den Herkunftsstaat ist gemäß Art. 49 Abs. 1 lit. d DSGVO zulässig, soweit es sich um Daten handelt, die zur Beschaffung einer Bewilligung gemäß § 46 Abs. 2a FPG oder zur Überprüfung der Erfüllung einer Verpflichtung gemäß § 46 Abs. 2 oder 2b FPG erforderlich sind.
+(4) Die Übermittlung personenbezogener Daten eines Asylwerbers an den Herkunftsstaat ist, unbeschadet Abs. 5, nicht zulässig. Daten, die zur Beschaffung einer Bewilligung gemäß § 46 Abs. 2a FPG oder zur Überprüfung der Erfüllung einer Verpflichtung gemäß § 46 Abs. 2 oder 2b FPG erforderlich sind, dürfen jedoch gemäß Art. 49 Abs. 1 lit. d DSGVO übermittelt werden, wenn der Antrag – wenn auch nicht rechtskräftig – ab- oder zurückgewiesen worden ist oder dem Asylwerber ein faktischer Abschiebeschutz nicht zukommt. Der Umstand, dass ein Antrag auf internationalen Schutz gestellt wurde, darf bei einer solchen Übermittlung keinesfalls hervorkommen.
 (5) Die Übermittlung personenbezogener Daten an den Herkunftsstaat für Zwecke der Sicherheitspolizei und der Strafrechtspflege ist jedoch zulässig, wenn
 - 1. dieser ein sicherer Herkunftsstaat ist,
 - 2. bei Vorliegen der Voraussetzungen des § 27 Abs. 3 Z 2 bis 4 AsylG 2005 ein Verfahren zur Erlassung einer aufenthaltsbeendenden Maßnahme eingeleitet wurde oder
-- 3. in erster Instanz – wenn auch nicht rechtskräftig – der Antrag auf internationalen Schutz zurück- oder sowohl in Hinblick auf die Zuerkennung des Status des Asylberechtigten als auch des Status des subsidiär Schutzberechtigten abgewiesen wurde. Der Umstand, dass ein Antrag auf internationalen Schutz gestellt wurde, darf bei einer solchen Übermittlung keinesfalls hervorkommen.
+- 3. der Antrag auf internationalen Schutz – wenn auch nicht rechtskräftig – zurück- oder sowohl in Hinblick auf die Zuerkennung des Status des Asylberechtigten als auch des Status des subsidiär Schutzberechtigten abgewiesen wurde.
+Der Umstand, dass ein Antrag auf internationalen Schutz gestellt wurde, darf bei einer solchen Übermittlung keinesfalls hervorkommen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40198461","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
