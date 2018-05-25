@@ -80,7 +80,7 @@ Die Partieführer sind durch die Bundesministerin oder den Bundesminister für N
 (5) Die Zuständigkeit der Universitäten und der Universitäten für Künste zur weisungsfreien (autonomen) Besorgung der Dienstrechtsangelegenheiten ihrer Vertragsbediensteten bleibt durch die Abs. 1 bis 4 unberührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40185700","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40202231","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Aufnahme**
 § 3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
@@ -92,8 +92,8 @@ Die Partieführer sind durch die Bundesministerin oder den Bundesminister für N
 (1a) Die Voraussetzung der fachlichen Eignung gemäß Abs. 1 Z 3 umfaßt auch die Beherrschung der deutschen Sprache in Wort und Schrift. Bei Verwendungen, für deren Ausübung die Beherrschung der deutschen Sprache in geringerem Umfang genügt, ist ihre Beherrschung in dem für diese Verwendung erforderlichen Ausmaß nachzuweisen.
 (1b) Das Erfordernis der vollen Handlungsfähigkeit gemäß Abs. 1 Z 2 kann im Einzelfall entfallen, wenn die für die vorgesehene Verwendung erforderliche Handlungsfähigkeit vorliegt.
 (2) Wenn geeignete Bewerber, die das betreffende Erfordernis erfüllen, nicht zur Verfügung stehen, kann der Dienstgeber vom Erfordernis der österreichischen Staatsbürgerschaft in begründeten Ausnahmefällen absehen.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 32/2015)
-(4) Die Personalstelle hat vor jeder Neuaufnahme unverzüglich eine Strafregisterauskunft gemäß § 9 des Strafregistergesetzes 1968, BGBl. Nr. 277, einzuholen. Soll die Verwendung an einer Einrichtung zur Betreuung, Erziehung oder Unterrichtung von Kindern und Jugendlichen erfolgen, hat die Personalstelle zusätzlich eine Auskunft gemäß § 9a Strafregistergesetz 1968 einzuholen sowie umgehend eine Abfrage von Vorwarnungen nach Art. 56a der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt berichtigt durch ABl. Nr. L 305 vom 24.10.2014 S. 115, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, im Binnenmarkt-Informationssystem (IMI) vorzunehmen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 32/2015)
+(4) Die Personalstelle hat vor jeder Neuaufnahme unverzüglich eine Strafregisterauskunft gemäß § 9 des Strafregistergesetzes 1968, BGBl. Nr. 277, einzuholen und schriftlich dokumentiert zu verarbeiten. Soll die Verwendung an einer Einrichtung zur Betreuung, Erziehung oder Unterrichtung von Kindern und Jugendlichen erfolgen, hat die Personalstelle zusätzlich eine Auskunft gemäß § 9a Strafregistergesetz 1968 einzuholen und schriftlich dokumentiert zu verarbeiten sowie umgehend eine Abfrage und schriftlich dokumentierte Verarbeitung von Vorwarnungen nach Art. 56a der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt berichtigt durch ABl. Nr. L 305 vom 24.10.2014 S. 115, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, im Binnenmarkt-Informationssystem (IMI) vorzunehmen.
 (5) Strafregisterauskünfte gemäß Abs. 4 sind nach ihrer Überprüfung von der Personalstelle unverzüglich zu löschen.
 (6) Die Abs. 4 und 5 gelten abweichend von § 1 für alle Neuaufnahmen in den Bundesdienst.
 
@@ -3809,21 +3809,6 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 - 2. dem Verwaltungspraktikanten, wenn er am 1. Mai 2008 Anspruch auf Ausbildungsbeitrag hat.
 (2) Der im Abs. 1 genannte Betrag entspricht einem vollen Beschäftigungsausmaß und ist entsprechend dem Beschäftigungsausmaß, das der Vertragsbedienstete am 1. Mai 2008 hat, zu aliquotieren. Wenn die Vertragsbedienstete am 1. Mai 2008 nach § 3 Abs. 1 bis 3 oder § 5 Abs. 1 MSchG 1979 nicht beschäftigt werden darf, ist von jenem Beschäftigungsausmaß auszugehen, das für die Vertragsbedienstete unmittelbar vor Beginn des Beschäftigungsverbotes gegolten hat.
 (3) Kranken- oder Wochengeld ist dem Monatsentgelt oder Ausbildungsbeitrag gleichzuhalten.
-
-## § 96
-<!-- {"label":"§ 96","id":"NOR40047778","since":"2003-05-01"} -->
-
-**Automationsunterstützte Datenverarbeitung**
-§ 96. (1) Im Sinne des § 280 BDG 1979 ist der Bundeskanzler ermächtigt, soweit dies zur Wahrnehmung der ihm in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von § 280 Abs. 1 BDG 1979 erfaßten Personaldatensysteme direkt Einsicht zu nehmen. Die Einsichtnahme ist nur in jenen Bereichen zulässig, in denen dem Bundeskanzler ein Mitwirkungsrecht zukommt.
-(2) Der Bundeskanzler ist weiters ermächtigt, Daten aus den von § 280 Abs. 1 BDG 1979 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
-(3) Der Bundeskanzler ist weiters ermächtigt, nach Vorabinformation der übrigen Zentralstellenleiter aus den von Abs. 1 erfassten Personaldatensystemen Adressdaten für Benachrichtigungen oder Befragungen zu verwenden, wenn angesichts der Auswahlkriterien für den Kreis der Betroffenen und des Gegenstandes der Benachrichtigung oder Befragung eine Beeinträchtigung der Geheimhaltungsinteressen der Betroffenen nicht zu erwarten ist.
-(4) Die Abs. 1 bis 3 sind abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
-
-## § 96a
-<!-- {"label":"§ 96a","id":"NOR40031302","since":"2002-05-29"} -->
-
-**Elektronische Personenkennzeichnung**
-§ 96a. Zum Zweck der eindeutigen Identifikation in dienstlichen Belangen darf eine aus der ZMR-Zahl (§ 16 Abs. 4 des Meldegesetzes 1991, BGBl. Nr. 9/1992) durch bereichsspezifische Verschlüsselung abgeleitete Personenkennzeichnung abweichend vom § 1 Abs. 1 bei allen Bundesbediensteten, die nicht Beamte sind, verwendet werden.
 
 ## § 96b
 <!-- {"label":"§ 96b","id":"NOR40206426","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
