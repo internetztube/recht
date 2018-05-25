@@ -69,6 +69,14 @@ wobei ein gleichzeitiges Tätigwerden für mehr als eine Abteilung oder Organisa
 - 11. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L. 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11,
 in österreichisches Recht umgesetzt.
 
+## § 3b
+<!-- {"label":"§ 3b","id":"NOR40203543","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+**Verarbeitung personenbezogener Daten**
+§ 3b. (1) Personenbezogene Daten dürfen nach diesem Bundesgesetz nur zu Zwecken, die in diesem Bundesgesetz oder in gemäß diesem Bundesgesetz erlassenen Verordnungen festgelegt sind, unter Einhaltung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, verarbeitet werden.
+(2) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 1 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 Datenschutz-Grundverordnung ausgeschlossen.
+(3) Werden Daten gemäß Abs. 1 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, dürfen die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 Datenschutz-Grundverordnung vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40190733","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
@@ -421,10 +429,10 @@ Darüber hinaus kann der Bundesminister für Gesundheit hinsichtlich der praktis
 (3) Die Österreichische Ärztekammer hat eine Verordnung über die Ausgestaltung und Form einschließlich der Einführung von Ausbildungsbüchern als integrative Bestandteile der Rasterzeugnisse sowie über die Ausgestaltung der Prüfungszertifikate zu erlassen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40190738","since":"2017-01-18","amended_by":"BGBl. I Nr. 25/2017"} -->
+<!-- {"label":"§ 27","id":"NOR40203538","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Ärzteliste und Eintragungsverfahren**
-§ 27. (1) Die Österreichische Ärztekammer hat in Zusammenarbeit mit den Ärztekammern in den Bundesländern die Anmeldungen für die Ausübung des ärztlichen Berufes entgegenzunehmen und eine Liste der zur Berufsausübung berechtigten Ärzte und Gruppenpraxen (Ärzteliste) jedenfalls mit folgenden Daten zu führen:
+§ 27. (1) Die Österreichische Ärztekammer hat in Zusammenarbeit mit den Ärztekammern in den Bundesländern die Anmeldungen für die Ausübung des ärztlichen Berufes entgegenzunehmen und eine elektronische Liste der zur Berufsausübung berechtigten Ärzte und Gruppenpraxen (Ärzteliste) jedenfalls mit folgenden Daten zu führen:
 - 1. Eintragungsnummer,
 - 2. Vorname(-n) und Zuname, gegebenenfalls Geburtsname,
 - 3. Datum und Ort der Geburt,
@@ -791,17 +799,17 @@ im Rahmen deren Betreuungstätigkeit in einem Privathaushalt übertragen, sofern
 (7) Personen gemäß Abs. 1, denen ärztliche Tätigkeiten übertragen worden sind, sind verpflichtet, deren Durchführung ausreichend und regelmäßig zu dokumentieren und die Dokumentation den Angehörigen der Gesundheitsberufe, die die betreute Person behandeln und pflegen, zugänglich zu machen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40161725","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 51","id":"NOR40203539","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Dokumentationspflicht und Auskunftserteilung**
 § 51. (1) Der Arzt ist verpflichtet, Aufzeichnungen über jede zur Beratung oder Behandlung übernommene Person, insbesondere über den Zustand der Person bei Übernahme der Beratung oder Behandlung, die Vorgeschichte einer Erkrankung, die Diagnose, den Krankheitsverlauf sowie über Art und Umfang der beratenden, diagnostischen oder therapeutischen Leistungen einschließlich der Anwendung von Arzneispezialitäten und der zur Identifizierung dieser Arzneispezialitäten und der jeweiligen Chargen im Sinne des § 26 Abs. 8 des Arzneimittelgesetzes, BGBl. Nr. 185/1983, erforderlichen Daten zu führen und hierüber der beratenen oder behandelten oder zu ihrer gesetzlichen Vertretung befugten Person alle Auskünfte zu erteilen. In Fällen eines Verdachts im Sinne des § 54 Abs. 4 sind Aufzeichnungen über die den Verdacht begründenden Wahrnehmungen zu führen. Den gemäß § 54 Abs. 5 oder 6 verständigten Behörden oder öffentlichen Dienststellen ist hierüber Auskunft zu erteilen. Der Arzt ist verpflichtet, dem Patienten Einsicht in die Dokumentation zu gewähren oder gegen Kostenersatz die Herstellung von Abschriften zu ermöglichen.
 (1a) Im Rahmen der Auskunftspflicht gemäß Abs. 1 hat der Arzt der zur Beratung oder Behandlung übernommenen oder zur ihrer gesetzlichen Vertretung befugten Person aus einem EU-Mitgliedstaat insbesondere eine klare Preisinformation über die von ihm zu erbringende ärztliche Leistung zur Verfügung zu stellen, sofern nicht eine direkte Abrechnung mit einem inländischen Träger der Sozialversicherung oder der Krankenfürsorge erfolgt. Nach erbrachter ärztlicher Leistung hat der Arzt eine Rechnung auszustellen. Der Arzt hat sicherzustellen, dass in jedem Fall die dem Patienten im Sinne der Richtlinie 2011/24/EU gelegte Rechnung nach objektiven, nichtdiskriminierenden Kriterien erstellt wird.
-(2) Ärzte sind zur automationsunterstützten Ermittlung und Verarbeitung personenbezogener Daten gemäß Abs. 1 sowie zur Übermittlung dieser Daten
+(2) Ärzte sind zur automationsunterstützten Verarbeitung personenbezogener Daten gemäß Abs. 1 sowie zur Übermittlung dieser Daten
 - 1. an die Sozialversicherungsträger und Krankenfürsorgeanstalten in dem Umfang, als er für den Empfänger zur Wahrnehmung der ihm übertragenen Aufgaben eine wesentliche Voraussetzung bildet, sowie
-- 2. an andere Ärzte oder medizinische Einrichtungen, in deren Behandlung der Kranke steht, mit Zustimmung des Kranken
-berechtigt. Die zur Beratung oder Behandlung übernommene Person hat das Recht auf Einsicht, Richtigstellung unrichtiger und Löschung unzulässigerweise verarbeiteter Daten.
+- 2. an andere Ärzte oder medizinische Einrichtungen, in deren Behandlung der Kranke steht, mit Einwilligung des Kranken
+berechtigt.
 (3) Die Aufzeichnungen sowie die sonstigen der Dokumentation im Sinne des Abs. 1 dienlichen Unterlagen sind mindestens zehn Jahre aufzubewahren.
-(4) Der Kassenplanstellennachfolger, sofern ein solcher nicht gegeben ist der Ordinationsstättennachfolger, hat die Dokumentation von seinem Vorgänger zu übernehmen und für die der Aufbewahrungspflicht entsprechende Dauer aufzubewahren. Er darf sie nur mit Zustimmung des betroffenen Patienten zur Erbringung ärztlicher Leistungen verwenden. Bei Auflösung der Ordinationsstätte ohne ärztlichen Nachfolger ist die Dokumentation vom bisherigen Ordinationsstätteninhaber für die der Aufbewahrungspflicht entsprechende Dauer aufzubewahren. Gleiches gilt für die Tätigkeit als Wohnsitzarzt.
+(4) Der Kassenplanstellennachfolger, sofern ein solcher nicht gegeben ist der Ordinationsstättennachfolger, hat die Dokumentation von seinem Vorgänger zu übernehmen und für die der Aufbewahrungspflicht entsprechende Dauer aufzubewahren. Er darf sie nur mit Einwilligung des betroffenen Patienten zur Erbringung ärztlicher Leistungen verwenden. Bei Auflösung der Ordinationsstätte ohne ärztlichen Nachfolger ist die Dokumentation vom bisherigen Ordinationsstätteninhaber für die der Aufbewahrungspflicht entsprechende Dauer aufzubewahren. Gleiches gilt für die Tätigkeit als Wohnsitzarzt.
 (5) Im Falle des Ablebens des bisherigen Ordinationsstätteninhabers oder des Wohnsitzarztes, sofern nicht Abs. 4 erster und zweiter Satz Anwendung findet, ist sein Erbe oder sonstiger Rechtsnachfolger unter Wahrung des Datenschutzes verpflichtet, die Dokumentation für die der Aufbewahrungspflicht entsprechende Dauer gegen Kostenersatz dem Amt der zuständigen Landesregierung oder einem von diesem Amt benannten Dritten zu übermitteln. Im Falle automationsunterstützter Führung der Dokumentation ist diese, falls erforderlich, nach entprechender Sicherung der Daten auf geeigneten Datenträgern zur Einhaltung der Aufbewahrungspflicht, unwiederbringlich zu löschen; dies gilt auch in allen anderen Fällen, insbesondere nach Ablauf der Aufbewahrungsfrist, in denen die Dokumentation nicht mehr weitergeführt wird.
 
 ## § 52
@@ -916,7 +924,7 @@ eines entsprechenden Versicherungsvertrags nachzuweisen. Die Versicherer sind ve
 (4) Die Österreichische Ärztekammer kann nähere Vorschriften über die Art und Form der im Abs. 1 genannten Informationen erlassen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40190743","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
+<!-- {"label":"§ 54","id":"NOR40203540","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Verschwiegenheits-, Anzeige- und Meldepflicht**
 § 54. (1) Der Arzt und seine Hilfspersonen sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet.
@@ -929,7 +937,7 @@ eines entsprechenden Versicherungsvertrags nachzuweisen. Die Versicherer sind ve
   - b) der Rechtspflege oder
   - c) von einwilligungsunfähigen Patientinnen/Patienten im Zusammenhang mit der Bereitstellung der für die Behandlungskontinuität unerlässlichen Eckdaten gegenüber den mit der Pflege betrauten Personen
 unbedingt erforderlich ist.
-(3) Die Verschwiegenheitspflicht besteht auch insoweit nicht, als die für die Honorar- oder Medikamentenabrechnung gegenüber den Krankenversicherungsträgern, Krankenanstalten, sonstigen Kostenträgern oder Patienten erforderlichen Unterlagen zum Zweck der Abrechnung, auch im automationsunterstützten Verfahren, Dienstleistungsunternehmen überlassen werden. Eine allfällige Speicherung darf nur so erfolgen, daß Betroffene weder bestimmt werden können noch mit hoher Wahrscheinlichkeit bestimmbar sind. Diese anonymen Daten sind ausschließlich mit Zustimmung des Auftraggebers an die zuständige Ärztekammer über deren Verlangen weiterzugeben.
+(3) Die Verschwiegenheitspflicht besteht auch insoweit nicht, als die für die Honorar- oder Medikamentenabrechnung gegenüber den Krankenversicherungsträgern, Krankenanstalten, sonstigen Kostenträgern oder Patienten erforderlichen Unterlagen zum Zweck der Abrechnung, auch im automationsunterstützten Verfahren, Auftragsverarbeitern gemäß Art. 4 Z 8 Datenschutz-Grundverordnung überlassen werden. Eine allfällige Speicherung darf nur so erfolgen, daß Betroffene weder bestimmt werden können noch mit hoher Wahrscheinlichkeit bestimmbar sind. Diese Daten sind ausschließlich mit Zustimmung des Verantwortlichen gemäß Art. 4 Z 7 Datenschutz-Grundverordnung an die zuständige Ärztekammer über deren Verlangen weiterzugeben.
 (4) Ergibt sich für den Arzt in Ausübung seines Berufes der Verdacht, dass durch eine gerichtlich strafbare Handlung der Tod oder eine schwere Körperverletzung herbeigeführt wurde, so hat der Arzt, sofern Abs. 5 nicht anderes bestimmt, der Sicherheitsbehörde unverzüglich Anzeige zu erstatten. Gleiches gilt im Fall des Verdachts, dass eine volljährige Person, die ihre Interessen nicht selbst wahrzunehmen vermag, misshandelt, gequält, vernachlässigt oder sexuell missbraucht worden ist.
 (5) Ergibt sich für den Arzt in Ausübung seines Berufes der Verdacht, dass ein Minderjähriger misshandelt, gequält, vernachlässigt oder sexuell missbraucht worden ist, so hat der Arzt Anzeige an die Sicherheitsbehörde zu erstatten. Richtet sich der Verdacht gegen einen nahen Angehörigen (§ 166 StGB), so kann die Anzeige so lange unterbleiben, als dies das Wohl des Minderjährigen erfordert und eine Zusammenarbeit mit dem Kinder- und Jugendhilfeträger und gegebenenfalls eine Einbeziehung einer Kinderschutzeinrichtung an einer Krankenanstalt erfolgt.
 (6) In den Fällen einer vorsätzlich begangenen schweren Körperverletzung hat der Arzt auf bestehende Opferschutzeinrichtungen hinzuweisen. In den Fällen des Abs. 5 hat er überdies unverzüglich und nachweislich Meldung an den zuständigen Kinder- und Jugendhilfeträger zu erstatten.
@@ -1106,17 +1114,17 @@ unverzüglich bekanntzugeben, soweit Ärzte hievon betroffen sind. Gleiches gilt
 - 9. Rechnungsabschluss.
 
 ## § 66b
-<!-- {"label":"§ 66b","id":"NOR40150144","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 66b","id":"NOR40203541","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
-**Verfahrensrecht und Datenschutz**
-§ 66b. (1) Die Ärztekammern sind im Sinne des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, zur
-- 1. Ermittlung und Verarbeitung von persönlichen und persönlichen berufsbezogenen Daten der Ärzte und von persönlichen Daten allfälliger Anspruchsberechtigter oder Begünstigter aus dem Wohlfahrtsfonds sowie
+**Verarbeitung personenbezogener Daten**
+§ 66b. (1) Die Ärztekammern sind unter Einhaltung der Datenschutz-Grundverordnung und des DSG zur
+- 1. Verarbeitung von personenbezogenen Daten der Ärzte und Zahnärzte und von personenbezogenen Daten allfälliger Anspruchsberechtigter oder Begünstigter aus dem Wohlfahrtsfonds sowie
 - 2. Übermittlung von öffentlichen Daten aus der Ärzteliste und von Ärzten zur Veröffentlichung bekannt gegebenen Daten
 ermächtigt.
-(2) Unbeschadet des Abs. 2 sind die Ärztekammern berechtigt, Daten im Sinne des DSG 2000 in folgendem Umfang zu übermitteln:
+(2) Unbeschadet des Abs. 1 sind die Ärztekammern berechtigt, personenbezogene Daten in folgendem Umfang zu übermitteln:
 - 1. an Sozialversicherungsträger, Krankenfürsorgeanstalten und Dienstgeber von angestellten Ärzten die für die Durchführung der Einbehalte der Wohlfahrtsfondsbeiträge und Kammerumlagen vom Monatsbezug notwendigen Daten,
 - 2. an die Sozialversicherungsanstalt der gewerblichen Wirtschaft die in der Ärzteliste aufscheinenden Daten der Ärzte einschließlich der Änderungen und relevanten Angaben über Tätigkeiten und Einkünfte zur Durchführung der Sozialversicherung.
-(3) Die Weitergabe von Daten durch Empfänger gemäß Abs. 3 ist untersagt.
+(3) Die Weitergabe von Daten durch Empfänger gemäß Abs. 2 ist untersagt.
 (4) Die Ärztekammern dürfen ihren Kammerangehörigen Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an ihre Kammerangehörigen, die der Erfüllung der gesetzlichen Aufgaben der Ärztekammern dienen, bedürfen keiner Einwilligung der Empfänger gemäß § 107 Telekommunikationsgesetz 2003 (TKG 2003), BGBl. I Nr. 70/2003.
 
 ## § 66c
@@ -2022,17 +2030,17 @@ Bei der Aufgabenerfüllung kann sich die Österreichische Ärztekammer hilfsweis
 Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 5. März 2020, G 157/2019-16, zu Recht erkannt, dass die Zeichenfolge „10,“ in Abs. 2 Z 1 idF BGBl. I Nr. 82/2014 verfassungswidrig war (vgl. BGBl. I Nr. 26/2020).)
 
 ## § 117d
-<!-- {"label":"§ 117d","id":"NOR40190749","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
+<!-- {"label":"§ 117d","id":"NOR40203542","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
-**Verfahrensrecht und Datenschutz**
-§ 117d. (1) Die Österreichische Ärztekammer ist im Sinne des DSG 2000 zur
-- 1. Ermittlung und Verarbeitung von persönlichen und persönlichen berufsbezogenen Daten der Ärzte und von persönlichen Daten allfälliger Anspruchsberechtigter oder Begünstigter aus dem Wohlfahrtsfonds sowie
+**Verarbeitung personenbezogener Daten**
+§ 117d. (1) Die Österreichische Ärztekammer ist unter Einhaltung der Datenschutz-Grundverordnung und des DSG zur
+- 1. Verarbeitung von personenbezogenen Daten der Ärzte und von personenbezogenen Daten allfälliger Anspruchsberechtigter oder Begünstigter aus dem Wohlfahrtsfonds sowie
 - 2. Übermittlung von öffentlichen Daten aus der Ärzteliste und von Ärzten zur Veröffentlichung bekannt gegebenen Daten
 ermächtigt.
-(2) Unbeschadet des Abs. 2 ist die Österreichische Ärztekammer berechtigt, Daten im Sinne des DSG 2000 in folgendem Umfang zu übermitteln:
+(2) Unbeschadet des Abs. 1 ist die Österreichische Ärztekammer berechtigt, personenbezogene Daten in folgendem Umfang zu übermitteln:
 - 1. an Sozialversicherungsträger, Krankenfürsorgeanstalten und Dienstgeber von angestellten Ärzten die für die Durchführung der Einbehalte der Wohlfahrtsfondsbeiträge und Kammerumlagen vom Monatsbezug notwendigen Daten,
 - 2. an die Sozialversicherungsanstalt der gewerblichen Wirtschaft die in der Ärzteliste aufscheinenden Daten der Ärzte einschließlich der Änderungen und relevanten Angaben über Tätigkeiten und Einkünfte zur Durchführung der Sozialversicherung.
-(3) Die Weitergabe von Daten durch Empfänger gemäß Abs. 3 ist untersagt.
+(3) Die Weitergabe von Daten durch Empfänger gemäß Abs. 2 ist untersagt.
 (4) Die Österreichische Ärztekammer darf ihren Kammerangehörigen und den Kammerangehörigen der Ärztekammern in den Bundesländern Informationen auch im Wege elektronischer Post übermitteln. Massensendungen an diesen Personenkreis, die der Erfüllung der gesetzlichen Aufgaben der Österreichischen Ärztekammer dienen, bedürfen keiner Einwilligung der Empfänger gemäß § 107 TKG 2003.
 (5) Bei Datenanwendungen durch die Österreichische Ärztekammer und die Ärztekammern in den Bundesländern ist § 31 Abs. 11 letzter Satz ASVG sinngemäß anzuwenden.
 
