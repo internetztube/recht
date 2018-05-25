@@ -13,7 +13,7 @@ language_status: "official"
 # Hochschul-Qualitätssicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40130523","since":"2012-03-01"} -->
+<!-- {"label":"§ 1","id":"NOR40201941","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **1. Abschnitt**
 **Allgemeiner Teil**
@@ -29,6 +29,7 @@ language_status: "official"
 - 3. Akkreditierung von Bildungseinrichtungen;
 - 4. Aufsicht über die nach diesem Bundesgesetz akkreditierten Bildungseinrichtungen und die nach diesem Bundesgesetz akkreditierten Studien.
 (3) Die externe Qualitätssicherung soll im Zusammenspiel mit den internen Qualitätsmanagementsystemen der in Abs. 1 genannten Bildungseinrichtungen gewährleisten, dass diese hohen Anforderungen entsprechen und ihre Qualität laufend weiterentwickeln.
+(4) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes, BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40130524","since":"2012-03-01"} -->
@@ -244,7 +245,7 @@ language_status: "official"
 (3) Sämtliche mit der Errichtung der Agentur für Qualitätssicherung und Akkreditierung Austria und der Vermögensübertragung nach § 36 Abs. 4 und 5 und der Übertragung von Rechten, Forderungen und Verbindlichkeiten vom Bund an die Agentur verbundenen Vorgänge sind von allen bundesgesetzlich geregelten Abgaben befreit.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40130540","since":"2012-03-01"} -->
+<!-- {"label":"§ 18","id":"NOR40201944","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **4. Abschnitt**
 **Grundsätze und Verfahren der Qualitätssicherung**
@@ -252,6 +253,7 @@ language_status: "official"
 § 18. (1) Das Qualitätsmanagementsystem von Universitäten nach UG und der Universität für Weiterbildung Krems nach DUK-Gesetz 2004 sowie von Erhaltern von Fachhochschul-Studiengängen, die bis zum 29. Februar 2012 akkreditiert und einer institutionellen Evaluierung gemäß FHStG unterzogen werden, ist in periodischen Abständen einem Audit zu unterziehen.
 (2) Die staatliche Anerkennung von Bildungseinrichtungen als Erhalter von Fachhochschul-Studiengängen oder als Privatuniversität erfolgt durch Akkreditierung der Bildungseinrichtungen (institutionelle Akkreditierung) und Akkreditierung der Studien (Programmakkreditierung).
 (3) Neu einzurichtende Fachhochschul-Studiengänge und Studien an Privatuniversitäten, die mit einem akademischen Grad enden, sind zu akkreditieren.
+(4) Die Agentur für Qualitätssicherung und Akkreditierung Austria sowie von dieser beauftragte Auftragsverarbeiter sind berechtigt, zur Erfüllung ihrer Aufgaben personenbezogene Daten gemäß Art. 4 Nr. 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, (im Folgenden: DSGVO), von Studierenden und dem Personal der betroffenen Einrichtungen zu verarbeiten.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40130541","since":"2012-03-01"} -->
@@ -472,7 +474,7 @@ language_status: "official"
 (10) Der Qualitätssicherungsrat unterliegt der Aufsicht der Bundesministerin oder des Bundesministers. Die Bundesministerin oder der Bundesminister ist berechtigt von ihr oder ihm angeforderte Unterlagen einzusehen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40202187","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40201949","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **8. Abschnitt**
 **Ombudsstelle für Studierende**
@@ -516,6 +518,12 @@ language_status: "official"
 **Inkrafttreten und Vollziehung**
 **Verweisungen**
 § 35. In diesem Bundesgesetz enthaltene Verweisungen auf andere Bundesgesetze sind Verweisungen auf die jeweils geltende Fassung.
+
+## § 35a
+<!-- {"label":"§ 35a","id":"NOR40201953","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+
+**Datenschutz-Folgenabschätzungen**
+§ 35a. Soweit keine personenbezogenen Daten gemäß Art. 9 Abs. 1 DSGVO verarbeitet werden, erfüllen die aufgrund von § 30 vorgenommenen Datenverarbeitungen die Voraussetzungen des Art. 35 Abs. 10 DSGVO für einen Entfall der Datenschutz-Folgenabschätzung, sodass insbesondere weder die Agentur für Qualitätssicherung und Akkreditierung Austria noch die zuständigen Bundesministerinnen oder Bundesminister noch die Ombudsstelle für Studierende eine Datenschutz-Folgenabschätzung durchführen müssen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40163010","since":"2014-07-09","amended_by":"BGBl. I Nr. 45/2014"} -->
@@ -573,3 +581,9 @@ language_status: "official"
 | 5.1. Zulassungsvoraussetzungen: a) Absolvierung eines facheinschlägigen Studiums an einer anerkannten postsekundären Bildungseinrichtung im Ausmaß von mindestens 240-300 ECTS-Anrechnungspunkten; b) eine mindestens dreijährige facheinschlägige Berufspraxis; Ausnahmen sind durch Verordnung der Bundesministerin oder des Bundesministers für Bildung zu regeln. |
 | 5.2. Bachelorstudium im Umfang von 240 ECTS-Anrechnungspunkten, davon: a) 180 ECTS-Anrechnungspunkte, die aus dem facheinschlägigen Studium angerechnet werden; b) 60 ECTS-Anrechnungspunkte für allgemeine bildungswissenschaftliche Grundlagen und Fachdidaktik; c) pädagogisch-praktische Studien sind zu integrieren. |
 | 5.3. Masterstudium im Umfang von mindestens 60 ECTS-Anrechnungspunkten: a) Bezug zur pädagogischen Tätigkeit und zur Wissenschaft; b) pädagogische Spezialisierungen (z B Inklusive Pädagogik, Sonder- und Heilpädagogik, Sozialpädagogik; Berufsorientierung, Mehrsprachigkeit, Medienpädagogik usw.).“ |
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40213509","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+
+**Anhang 22: Datenschutz-Folgenabschätzung zur Ombudsstelle gemäß § 31 HS-QSG**
+(Anm.: als PDF dokumentiert)
