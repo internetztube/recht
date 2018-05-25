@@ -715,6 +715,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (4a) Für die nach § 8 Abs. 1 Z 5 pflichtversicherten BezieherInnen eines Überbrückungsgeldes ist jene Gebietskrankenkasse örtlich zuständig, die für das letzte dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz unterliegende Beschäftigungsverhältnis zuständig war.
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
+## § 30c
+<!-- {"label":"§ 30c","id":"NOR40250351","since":"2018-05-25","amended_by":"BGBl. I Nr. 217/2022"} -->
+
+§ 30c. (Anm.: Abs. 1 tritt mit 1.1.2020 in Kraft)
+(1a) Soweit die Forschung nach Abs. 1 Z 11 im Bereich der gesetzlich übertragenen Aufgaben der Versicherungsträger erfolgt, ist sie Aufgabe des jeweiligen Versicherungsträgers.
+(Anm.: Abs. 2 und 3 treten mit 1.1.2020 in Kraft)
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40203989","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
@@ -7967,7 +7974,14 @@ Zu diesem Sicherungsbeitrag ist ein Zusatzbeitrag nach § 31 Abs. 3 Z 9 zu leist
 <!-- {"label":"§ 460e","id":"NOR40250355","since":"2018-05-25","amended_by":"BGBl. I Nr. 217/2022"} -->
 
 **Berechtigung zur Datenverarbeitung**
-§ 460e. Die Versicherungsträger sind insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes 2000 ermächtigt, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihnen gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Bundesgesetzes über Krankenanstalten und Kuranstalten vorgesehenen Kostenbeiträge und der gemäß § 45a des Arbeiterkammergesetzes 1992 zum Zwecke der Erfassung der Kammerzugehörigen notwendigen Daten.
+§ 460e. (1) Die Versicherungsträger sind insoweit zur Verarbeitung von personenbezogenen Daten ermächtigt, als dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihnen gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Bundesgesetzes über Krankenanstalten und Kuranstalten vorgesehenen Kostenbeiträge und der gemäß § 45a des Arbeiterkammergesetzes 1992 zum Zwecke der Erfassung der Kammerzugehörigen notwendigen Daten.
+(2) Zur Wahrnehmung gesetzlicher Informationspflichten der Versicherungsträger sowie in Fällen, in denen die Bereitstellung von Informationen zur sparsamen, wirtschaftlichen und zweckmäßigen Durchführung ihrer sonstigen gesetzlichen Aufgaben erforderlich ist, dürfen die Versicherungsträger folgende Daten von Versicherten den Kreditinstituten bereitstellen:
+- 1. die Sozialversicherungsnummer,
+- 2. Bezeichnung der Leistungen, die Gegenstand der jeweiligen Anweisung sind, samt ihren Bestandteilen sowie allfälliger Abzüge,
+- 3. verrechnungsspezifische Kennungen für Leistungen, Bestandteile und Abzüge nach Z 2,
+- 4. verrechnungsspezifische Ordnungsbegriffe und
+- 5. sonstige auszahlungsrelevante Umstände.
+(3) Verarbeitungen nach Abs. 2 dürfen nur dann durchgeführt werden, wenn das anweisende Kreditinstitut einer Verschwiegenheitspflicht unterliegt.
 
 ## § 461
 <!-- {"label":"§ 461","id":"NOR12094039","since":"1974-01-01"} -->
