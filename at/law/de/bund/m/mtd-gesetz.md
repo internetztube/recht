@@ -59,6 +59,26 @@ in österreichisches Recht umgesetzt.
 - 13. Zahnärztegesetz (ZÄG), BGBl. I Nr. 126/2005,
 nicht berührt.
 
+## § 1c
+<!-- {"label":"§ 1c","id":"NOR40203703","since":"2018-05-25"} -->
+
+**Datenverarbeitung**
+§ 1c. (1) Angehörige der gehobenen medizinisch-technischen Dienste sind ermächtigt, die im Rahmen der Berufsausübung nach den Bestimmungen dieses Bundesgesetzes erforderlichen personenbezogenen Daten zum Zweck
+- 1. der Dokumentation (§ 11a),
+- 2. der Auskunftserteilung (§ 11b),
+- 3. der Honorarabrechnung (§ 11c Abs. 2 Z 3)
+unter Einhaltung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, (im Folgenden: DSGVO) und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, zu verarbeiten.
+(2) Organe von Gebietskörperschaften und Gerichte sind ermächtigt, soweit dies zur Erfüllung der in diesem Bundesgesetz übertragenen Verpflichtungen erforderlich ist, personenbezogene Daten über Berufsangehörige zum Zweck
+- 1. der Information über gefälschte Berufsqualifikationen (§ 6b Abs. 10),
+- 2. der Einholung und Erteilung von Auskünften im Zusammenhang mit EWR-Berufsanerkennungen (§ 6b Abs. 11),
+- 3. der Durchführung einer EWR-Anerkennung sowie eines Verfahrens über vorübergehende Dienstleistungserbringung im Wege des Europäischen Berufsausweises (§ 6f und § 8b),
+- 4. der Registrierung von in der vorübergehenden Dienstleistungserbringung tätigen Berufsangehörigen (§ 8a Abs. 9),
+- 5. der Information über Entziehung und Wiedererteilung von Berufsberechtigungen (§ 12 Abs. 2 und 3),
+- 6. der Information über eine Erwachsenenvertretung für Berufsangehörige (§ 12 Abs. 5)
+unter Einhaltung der DSGVO und des DSG zu übermitteln.
+(3) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 1 und 2 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 DSGVO ausgeschlossen.
+(4) Werden Daten gemäß Abs. 1 und 2 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 DSGVO vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40141368","since":"2012-09-26"} -->
 
@@ -319,7 +339,7 @@ zu führen.
 (3) Jede eigenmächtige Heilbehandlung ist zu unterlassen.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40155786","since":"2013-10-25","amended_by":"BGBl. I Nr. 185/2013"} -->
+<!-- {"label":"§ 11a","id":"NOR40203700","since":"2018-05-25"} -->
 
 **Dokumentation**
 § 11a. (1) Angehörige der gehobenen medizinisch-technischen Dienste haben bei Ausübung ihres Berufes die von ihnen gesetzten Maßnahmen zu dokumentieren.
@@ -328,7 +348,7 @@ zu führen.
 - 2. deren gesetzlichen Vertretern(-innen) oder
 - 3. Personen, die von den betroffenen Patienten(-innen) oder Klienten(-innen) bevollmächtigt wurden,
 Einsicht in die Dokumentation zu gewähren und gegen Kostenersatz die Herstellung von Kopien zu ermöglichen.
-(3) Bei freiberuflicher Berufsausübung sowie nach deren Beendigung sind die Aufzeichnungen sowie die sonstigen der Dokumentation dienlichen Unterlagen mindestens zehn Jahre aufzubewahren. Sofern Patienten oder Klienten durch eine andere zur freiberuflichen Ausübung eines entsprechenden gehobenen medizinisch-technischen Dienstes berechtigte Person weiterbetreut werden, kann die Dokumentation mit Zustimmung des Patienten oder Klienten oder deren gesetzlichen Vertretern durch diese weitergeführt werden.
+(3) Bei freiberuflicher Berufsausübung sowie nach deren Beendigung sind die Aufzeichnungen sowie die sonstigen der Dokumentation dienlichen Unterlagen mindestens zehn Jahre aufzubewahren. Sofern Patienten oder Klienten durch eine andere zur freiberuflichen Ausübung eines entsprechenden gehobenen medizinisch-technischen Dienstes berechtigte Person weiterbetreut werden, kann die Dokumentation mit Einwilligung des Patienten oder Klienten oder deren gesetzlichen Vertretern durch diese weitergeführt werden.
 
 ## § 11b
 <!-- {"label":"§ 11b","id":"NOR40049923","since":"2004-02-17"} -->
