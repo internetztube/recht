@@ -240,6 +240,14 @@ Vor der Inbetriebnahme einer öffentlichen Apotheke ist die behördliche Genehmi
 Wenn sich nachträglich Übelstände zeigen, deren Abstellung nach den Vorschriften des ersten Absatzes notwendig ist, so sind die erforderlichen Vorkehrungen nach Maßgabe der behördlichen Anordnungen zu treffen.
 Ein Wechsel in der Person des Inhabers einer öffentlichen Apotheke bedingt nicht eine neue Genehmigung der Betriebsanlage.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40203846","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+**Datenverarbeitung**
+§ 6a. (1) Öffentliche Apotheken sind ermächtigt, die im Rahmen ihrer Betriebsführung und die zur Erfüllung ihrer gesetzlichen Verpflichtungen erforderlichen personenbezogenen Daten unter Einhaltung der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, zu verarbeiten.
+(2) Öffentliche Apotheken sind berechtigt, personenbezogene Daten an Dritte zu übermitteln, sofern und in dem Umfang dies gesetzlich vorgesehen ist.
+(3) Die gemäß Abs. 1 verarbeiteten personenbezogenen Daten dürfen so lange gespeichert werden, wie es ihr gesetzlich vorgesehener Zweck erfordert. Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 1 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 Datenschutz-Grundverordnung ausgeschlossen.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12128914","since":"1960-04-16","amended_by":"BGBl. Nr. 86/1960"} -->
 
@@ -533,14 +541,14 @@ In einem Zeitraum, während dessen ein Gesamtvertrag gemäß § 341 ASVG nicht b
 (3) Der hausapothekenführende Arzt ist berechtigt und verpflichtet, ein Arzneimittel aus der ärztlichen Hausapotheke zu verabfolgen, wenn es von einem anderen Arzt verordnet wurde und aus einer öffentlichen Apotheke nicht mehr rechtzeitig beschafft werden könnte.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12139672","since":"1996-08-01","amended_by":"BGBl. Nr. 379/1996"} -->
+<!-- {"label":"§ 31","id":"NOR40203844","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **§ 31.**
 **Vorschriften für den Betrieb von ärztlichen Hausapotheken.**
 Die Hausapotheke muß von dem Arzte selbst geführt und darf daher nicht durch einen Dritten betrieben oder verpachtet werden.
 In der Hausapotheke dürfen Hilfskräfte zum selbständigen Dispensieren von Arzneien nicht verwendet werden.
 (3) Der Arzt darf die zur Einrichtung und Ergänzung seiner Hausapotheke erforderlichen Drogen, chemischen und pharmazeutischen Präparate sowie sonstige arzneiliche Zubereitungen nur aus einer öffentlichen Apotheke im Europäischen Wirtschaftsraum beziehen.
-Die Bestimmungen der §§ 6, erster und dritter Absatz, und 7 finden auf ärztliche Hausapotheken analoge Anwendung.
+Die Bestimmungen der §§ 6, erster und dritter Absatz, 6a und 7 finden auf ärztliche Hausapotheken analoge Anwendung.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40049852","since":"2004-02-14","amended_by":"BGBl. I Nr. 5/2004"} -->
