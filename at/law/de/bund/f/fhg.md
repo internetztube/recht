@@ -13,7 +13,7 @@ language_status: "official"
 # Fachhochschulgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40202193","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40202195","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **1. Abschnitt**
 **Allgemeiner Teil**
@@ -71,7 +71,7 @@ language_status: "official"
 (7) Studien zur Erlangung eines Lehramtes können nur als gemeinsam eingerichtete Studien im Sinne von § 54 Abs. 9 UG sowie § 38 Abs. 2c HG mit zumindest einer Universität und bzw. oder Pädagogischen Hochschule durchgeführt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40196352","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40201686","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Studierende**
 § 4. (1) Fachhochschul-Studiengänge sind bei Erfüllung der fachlichen Voraussetzungen, ohne Unterschied der Geburt, des Geschlechts, der Rasse, des Standes, der Klasse und des Bekenntnisses allgemein zugänglich.
@@ -89,6 +89,8 @@ language_status: "official"
 (8) Studienanfängerinnen und Studienanfänger mit einschlägiger beruflicher Qualifikation haben die vorgeschriebenen Zusatzprüfungen entweder vor Aufnahme des Studiums abzulegen oder bis zu einem bestimmten Zeitpunkt des Studiums, jedenfalls vor Eintritt in das zweite Studienjahr, nachzuweisen. Im Falle eines Teilzeitstudiums kann eine angemessene Verlängerung dieser Frist vorgesehen werden. Die Zusatzprüfungen und die dafür erforderlichen Qualifikationen können an Einrichtungen der Erwachsenenbildung, die vom Bund als Förderungsempfänger anerkannt sind, an staatlich organisierten Lehrgängen, an privaten Werkmeisterschulen mit Öffentlichkeitsrecht, oder an Einrichtungen, die Fachhochschul-Studiengänge durchführen, abgelegt bzw. erworben werden.
 (9) Zur Unterstützung der internationalen Mobilität der Studierenden sowie der Absolventinnen und Absolventen hat die zuständige Bundesministerin oder der zuständige Bundesminister durch Verordnung festzulegen, in welcher Form der Anhang zum Diplom („Diploma Supplement“) gemäß Art. IX.3 des Übereinkommens über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region, BGBl. III Nr. 71/1999, auszustellen ist.
 (10) Ordentliche und außerordentliche Studierende gehören der Österreichischen Hochschülerinnen- und Hochschülerschaft gemäß dem Hochschülerinnen- und Hochschülerschaftsgesetz 2014 – HSG 2014, BGBl. I Nr. 45/2014, an.
+(11) Die Einrichtung zur Durchführung von Fachhochschul-Studiengängen hat anlässlich der erstmaligen Zulassung einer Studienwerberin oder eines Studienwerbers, die oder der noch an keiner Universität, Pädagogischen Hochschule, Einrichtung zur Durchführung von Fachhochschul-Studiengängen oder Privatuniversität zugelassen war, eine Matrikelnummer zuzuordnen. Diese ist für alle weiteren Studienzulassungen der oder des betreffenden Studierenden beizubehalten. Die näheren Bestimmungen über Bildung und Vergabe von Matrikelnummern sind durch eine Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu treffen.
+(Anm.: Datenschutz-Folgenabschätzung zu Abs. 11 siehe Anlage 1)
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40196358","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
@@ -235,7 +237,7 @@ language_status: "official"
 (2) Besondere Kenntnisse oder Erfahrungen aus der beruflichen Praxis sind in Bezug auf die Anerkennung von Lehrveranstaltungen oder des Berufspraktikums zu berücksichtigen; das gilt insbesondere für berufsbegleitend organisierte Studiengänge und Studiengangsteile.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40129977","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
+<!-- {"label":"§ 13","id":"NOR40201688","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Allgemeine Prüfungsmodalitäten**
 § 13. (1) Die Prüfungen haben zeitnah zu den Lehrveranstaltungen stattzufinden, in denen die prüfungsrelevanten Inhalte vermittelt werden.
@@ -245,6 +247,8 @@ language_status: "official"
 (5) Das nicht ausreichend begründete Nicht-Antreten zu einem Prüfungstermin bei Lehrveranstaltungen mit abschließendem Charakter führt zum Verlust einer Prüfungsantrittsmöglichkeit.
 (6) Den Studierenden ist Einsicht in die Beurteilungsunterlagen und in die Prüfungsprotokolle zu gewähren, wenn die Studierenden dies binnen sechs Monaten ab Bekanntgabe der Beurteilung verlangen. Die Studierenden sind berechtigt, von diesen Unterlagen Fotokopien anzufertigen.
 (7) Wenn die Beurteilungsunterlagen (insbesondere Gutachten, Korrekturen schriftlicher Prüfungen und Prüfungsarbeiten) den Studierenden nicht ausgehändigt werden, ist sicherzustellen, dass diese mindestens sechs Monate ab der Bekanntgabe der Beurteilung aufbewahrt werden.
+(8) Auf die Aufbewahrung von fachhochschulspezifischen Daten ist § 53 UG sinngemäß anzuwenden.
+(Anm.: Datenschutz-Folgenabschätzung zu Abs. 8 siehe Anlage 2)
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40129978","since":"2012-03-01","amended_by":"BGBl. I Nr. 74/2011"} -->
@@ -332,7 +336,7 @@ Mit ausgezeichnetem Erfolg bestanden: für eine herausragende Prüfungsleistung.
 (5) An Fachhochschulen eingerichtete Kollegien führen die Bezeichnung „Fachhochschulkollegium“.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40202194","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 23","id":"NOR40202196","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **4. Abschnitt**
 **Schlussbestimmungen**
@@ -350,6 +354,12 @@ Mit ausgezeichnetem Erfolg bestanden: für eine herausragende Prüfungsleistung.
 - 5. Meldeverpflichtungen betreffend Lehr- und Forschungspersonal;
 - 6. Meldeverpflichtungen betreffend Forschungs- und Entwicklungsprojekte;
 - 7. Meldeverpflichtungen über die finanz- und vermögensrechtliche Gebarung der Erhalter von Fachhochschul-Studiengängen.
+
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR40201693","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+
+**Datenschutz-Folgenabschätzungen**
+§ 23a. Soweit keine personenbezogenen Daten gemäß Art. 9 Abs. 1 DSGVO verarbeitet werden, erfüllen die aufgrund des § 4 Abs. 11, des § 13 Abs. 8 sowie des § 23 vorgenommenen Datenverarbeitungen die Voraussetzungen des Art. 35 Abs. 10 DSGVO für einen Entfall der Datenschutz-Folgenabschätzung, sodass insbesondere weder die Einrichtungen zur Durchführung von Fachhochschul-Studiengängen noch die Agentur für Qualitätssicherung und Akkreditierung Austria eine Datenschutz-Folgenabschätzung durchführen müssen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40129971","since":"2012-03-01"} -->
@@ -384,7 +394,7 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (10) § 1, § 4 Abs. 11, § 13 Abs. 8, § 23 Abs. 4 und 5, § 23a samt Überschrift sowie § 27 Abs. 15 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40196355","since":"2017-08-02","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 27","id":"NOR40201692","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Übergangsbestimmungen**
 § 27. (1) Die vor dem 1. Mai 2002 gemäß § 13 anerkannten Fachhochschul-Studiengänge sind Fachhochschul-Diplomstudiengänge gemäß § 3 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2002.
@@ -401,4 +411,22 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (12) § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2011 ist auf jene Studierenden anwendbar, die nach dem 1. März 2012 ein Studium beginnen.
 (13) Die Wahlen der Jahrgangs- und Studiengangsvertretungen sind gemäß den Bestimmungen des § 5 bis spätestens 31. Dezember 2014 letztmalig durchzuführen, wobei die Funktionsperiode der Fachhochschul-Studienvertretungen, der Studiengangsvertretungen und der Jahrgangsvertretungen mit 30. Juni 2015 endet.
 (14) Die gemäß § 10 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2014 gewählten Vertreterinnen und Vertreter der Studierenden der Fachhochschul-Studiengänge üben ihre Funktion im Kollegium weiterhin bis 30. Juni 2017 aus. Wurde bis zu diesem Zeitpunkt keine Entsendung gemäß § 32 HSG 2014 vorgenommen, üben die gemäß § 10 Abs. 2, in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2014, gewählten Vertreterinnen und Vertreter der Studierenden der Fachhochschul-Studiengänge ihre Funktion im Kollegium bis zur Vornahme einer Entsendung gemäß § 32 HSG 2014 weiterhin aus.
-(15) Die Einrichtung eines gemeinsam eingerichteten Studiums gemäß § 3b mit einer Universität und bzw. oder Pädagogischen Hochschule setzt ein einheitliches Matrikelnummernsystem und die Möglichkeit des Austausches der für die Durchführung eines gemeinsam eingerichteten Studiums erforderlichen Daten voraus.
+(15) Die Einrichtung eines gemeinsam eingerichteten Studiums gemäß § 3b mit einer Universität und bzw. oder Pädagogischen Hochschule setzt ein einheitliches Matrikelnummernsystem und die Möglichkeit des Austausches der für die Durchführung eines gemeinsam eingerichteten Studiums erforderlichen personenbezogenen Daten gemäß Art. 4 Nr. 1 DSGVO und sonstigen Informationen voraus.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40213480","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+
+**Anhang 1: Datenschutz-Folgenabschätzung zu § 4 Abs. 11 FHStG**
+(Anm.: als PDF dokumentiert)
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40213481","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+
+**Anhang 2: Datenschutz-Folgenabschätzung zu § 13 Abs. 8 FHStG**
+(Anm.: als PDF dokumentiert)
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40213482","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+
+**Anhang 3: Datenschutz-Folgenabschätzung zu § 23 FHStG**
+(Anm.: als PDF dokumentiert)
