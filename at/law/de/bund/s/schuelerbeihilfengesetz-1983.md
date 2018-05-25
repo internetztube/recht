@@ -223,7 +223,7 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 (Anm.: Abs. 11 aufgehoben durch BGBl. Nr. 640/1994)
 
 ## Art. 2 § 13
-<!-- {"label":"Art. 2 § 13","id":"NOR40202728","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"Art. 2 § 13","id":"NOR40202732","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Zuständigkeit**
 § 13. In Beihilfenangelegenheiten von Schülern ist zuständig:
@@ -244,40 +244,25 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 (6) Anträge auf Schülerbeihilfe können auch im elektronischen Verfahren eingebracht werden. Der für die Schülerbeihilfe zuständige Bundesminister hat den Beginn und die Durchführung dieser Form der Antragstellung nach Maßgabe der technischen und organisatorischen Möglichkeiten und die Verwendung sicherer elektronischer Signaturen nach dem Signaturgesetz, BGBl. I Nr. 190/1999, durch Verordnung zu bestimmen.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR40153553","since":"2013-09-01","amended_by":"BGBl. I Nr. 154/2013"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR40202737","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Nachweis der Bedürftigkeit**
 § 15. (1) Personen, deren Einkommen zur Ermittlung der Bedürftigkeit nachzuweisen ist, haben dem Antragsteller die erforderlichen Nachweise an die Hand zu geben oder auf Verlangen der Behörde die für den Anspruch auf Beihilfen bedeutsamen Umstände offenzulagen. Die Träger der Sozialversicherung haben über Ersuchen der im § 13 angeführten Behörden die Versicherungsverhältnisse und deren Dauer sowie die Arbeitgeber von Personen, deren Einkommen zur Ermittlung der Bedürftigkeit nachzuweisen ist, bekannt zu geben, sofern der Betroffene gegenüber der im § 13 angeführten Behörden seine Zustimmung zu dieser Vorgangsweise schriftlich erklärt hat.
 (2) Arbeitgeber, bezugsliquidierende und sonstige Stellen, die Beträge im Sinne der §§ 4 und 5 anweisen, haben alle Angaben, die zur Feststellung der Bedürftigkeit notwendig sind, binnen vier Wochen mitzuteilen.
 (3) Die Verpflichtungen gemäß Abs. 1 und 2 können durch Verhängung von Zwangsstrafen erzwungen werden.
 (4) Offenlegungen, Meldungen und Nachweise nach diesem Bundesgesetz müssen vollständig und wahrheitsgetreu erfolgen.
-(5) Die Abgabenbehörden haben für Personen, deren Einkommen zur Beurteilung der Bedürftigkeit im Sinne des § 3 heranzuziehen ist, im Rahmen ihres Wirkungsbereiches im Ermittlungsverfahren festgestellte und für die Abgabenfestsetzung bedeutsame Daten den in § 13 angeführten Behörden bekanntzugeben, sofern der Beihilfenwerber oder die in Abs. 1 genannten Personen ihrer Mitwirkungsverpflichtung im Verfahren vor der Beihilfenbehörde nicht oder nicht ausreichend nachgekommen sind und die gemäß § 13 zuständige Behörde dies beantragt. Die abgabenrechtliche Geheimhaltungspflicht des § 48 der Bundesabgabenordnung, BGBl. Nr. 194/1961 i.d.g.F., gilt sinngemäß. Die Auskunftspflicht der Abgabenbehörden erstreckt sich nicht auf solche Daten, die aus vorgelegten Abgabenbescheiden ersichtlich sind.
-(6) Im Verfahren zu Gewährung von Beihilfen nach diesem Bundesgesetz sind die Beihilfenbehörden berechtigt, die hierfür notwendigen personenbezogenen Daten der Personen, deren Einkommen zur Ermittlung der sozialen Bedürftigkeit nachzuweisen ist, automationsunterstützt zu verarbeiten. Das sind folgende Daten:
-- 1. Name, Titel, Anschrift und Telefonnummer,
-- 2. Geburtsdatum und Versicherungsnummer gemäß § 31 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955 i.d.g.F.,
-- 3. Staatsbürgerschaft,
-- 4. Familienstand und Geschlecht,
-- 5. Beruf bzw. Tätigkeit,
-- 6. Dauer der Versicherungsverhältnisse,
-- 7. Name und Anschrift des Dienstgebers,
-- 8. die für die Ermittlung der Schülerbeihilfe erforderlichen Daten des Einkommens im Sinne des § 4 Abs. 1,
-- 9. Schulbesuchsnachweise des Beihilfenwerbers,
-- 10. Bankdaten des Beihilfenwerbers bzw. seines Vertreters,
-- 11. Gewährung von Familienbeihilfe,
-- 12. Höhe und Bezugsdauer der Studienbeihilfe,
-- 13. Höhe und Bezugsdauer von Krankengeld,
-- 14. Höhe und Bezugsdauer von Wochengeld.
-(7) Die folgenden Einrichtungen haben den Schülerbeihilfenbehörden auf Anfrage die zur Überprüfung der Anspruchsvoraussetzungen notwendigen und in ihrem Bereich verfügbaren in Abs. 6 aufgezählten Daten, wenn möglich im automationsunterstützten Datenverkehr zu übermitteln:
+(Anm.: Abs. 5 aufgehoben durch Art. 56 Z 5 BGBl. I Nr. 32/2018)
+(6) Im Verfahren zur Gewährung von Beihilfen nach diesem Bundesgesetz sind die Beihilfenbehörden berechtigt, die hierfür notwendigen personenbezogenen Daten gemäß der Anlage automationsunterstützt zu verarbeiten.
+(7) Die folgenden Einrichtungen haben den Schülerbeihilfenbehörden auf Anfrage unter Angabe der Sozialversicherungsnummer, bei Abfragen aus dem zentralen Melderegister unter Angabe von Namen und Geburtsdatum die zur Überprüfung der Anspruchsvoraussetzungen und zur Bemessung der Beihilfenhöhe notwendigen und in ihrem Bereich verfügbaren Daten gemäß der Anlage, wenn möglich im automationsunterstützten Datenverkehr zu übermitteln:
 - 1. die Abgabenbehörden des Bundes,
 - 2. die Träger der Sozialversicherung,
 - 3. das Arbeitsmarktservice,
-- 4. das Bundesamt für Soziales und Behindertenwesen,
-- 5. das Bundesrechenzentrum,
-- 6. das zentrale Melderegister,
-- 7. die Studienbeihilfenbehörde.
-(8) Die vom Antragsteller besuchten Schulen haben der Schülerbeihilfenbehörde auf Anfrage die zur Überprüfung der Anspruchsvoraussetzungen notwendigen und in ihrem Bereich verfügbaren Daten über Schulbesuch und Abschlüsse, wenn möglich im automationsunterstützten Datenverkehr zu übermitteln.
-(9) Die Beschreibung der Daten, der Beginn und die Durchführung des automationsunterstützten Datenverkehrs gemäß Abs. 7 und 8 sind vom für die Schülerbeihilfe zuständigen Bundesminister nach Maßgabe der technischen und organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
-(10) Den Schülerbeihilfenbehörden sind Verknüpfungen der nach Abs. 6 bis 8 ermittelten Daten gestattet.
+- 4. die Bundesrechenzentrum GmbH (BRZ),
+- 5. das zentrale Melderegister,
+- 6. die Studienbeihilfenbehörde,
+- 7. die vom Antragsteller besuchte Schule.
+(8) Zum Zweck der Gewährung von Schülerbeihilfen verarbeitete Daten sind spätestens mit Ablauf des 31. Juli des der letzten Antragstellung siebentfolgenden Kalenderjahres zu löschen.
+(Anm.: Abs. 9 und 10 aufgehoben durch Art. 56 Z 7 BGBl. I Nr. 32/2018)
 
 ## Art. 2 § 16
 <!-- {"label":"Art. 2 § 16","id":"NOR40153554","since":"2014-01-01","amended_by":"BGBl. I Nr. 154/2013"} -->
@@ -384,13 +369,14 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 - 2. Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG, 90/365/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004, S 77, in der Fassung der Berichtigung ABl. Nr. L 229 vom 29.06.2004, S. 35.
 
 ## Art. 2 § 25
-<!-- {"label":"Art. 2 § 25","id":"NOR40197037","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"Art. 2 § 25","id":"NOR40202738","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 25. Mit der Vollziehung sind betraut:
-- 1. des § 1 Abs. 2 und des § 21 Abs. 6 erster Satz der Bundesminister für Justiz,
-- 2. des § 15 Abs. 5, des § 21 Abs. 6 zweiter Satz und des § 22 der Bundesminister für Finanzen,
-- 3. hinsichtlich der Schulen für medizinische Assistenzberufe der Bundesminister für Gesundheit und Frauen und
-- 4. im übrigen der Bundesminister für Bildung.
+- 1. hinsichtlich des § 1 Abs. 2 und des § 21 Abs. 6 erster Satz der Bundesminister oder die Bundesministerin für Verfassung, Reformen, Deregulierung und Justiz,
+- 2. hinsichtlich des § 15 Abs. 7 Z 1, des § 21 Abs. 6 zweiter Satz und des § 22 der Bundesminister oder die Bundesministerin für Finanzen,
+- 3. hinsichtlich der Schulen für medizinische Assistenzberufe der Bundesminister oder die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz,
+- 4. hinsichtlich des § 15 Abs. 7 Z 5 der Bundesminister oder die Bundesministerin für Inneres und
+- 5. im Übrigen der Bundesminister oder die Bundesministerin für Bildung, Wissenschaft und Forschung.
 
 ## Art. 2 § 26
 <!-- {"label":"Art. 2 § 26","id":"NOR40202739","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -461,3 +447,65 @@ Für die Beurteilung der Bedürftigkeit auf Grund von Einkommen in den Kalenderj
 **(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 3, 10, 12 und 17, BGBl. Nr. 455/1983)**
 (1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
 (2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40202740","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**Anlage zu § 15 Abs. 6**
+- 1. Folgende personenbezogene Daten der Personen, deren Einkommen zur Ermittlung der sozialen Bedürftigkeit nachzuweisen ist, werden im Verfahren zur Gewährung von Beihilfen nach diesem Bundesgesetz durch die Beihilfenbehörden (§13) verarbeitet:
+- 1.1. Name, Titel, Anschrift und Telefonnummer, Angaben zur elektronischen Erreichbarkeit,
+- 1.2. Geburtsdatum und Versicherungsnummer gemäß § 31 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955 i.d.g.F.,
+- 1.3. Staatsbürgerschaft,
+- 1.4. Familienstand und Geschlecht,
+- 1.5. Beruf bzw. Tätigkeit,
+- 1.6. Dauer der Versicherungsverhältnisse,
+- 1.7. Name und Anschrift des Dienstgebers,
+- 1.8. die für die Ermittlung der Schülerbeihilfe erforderlichen Daten des Einkommens im Sinne des § 4 Abs. 1,
+- 1.9. Schulbesuchsnachweise des Beihilfenwerbers,
+- 1.10. Bankdaten des Beihilfenwerbers bzw. seines Vertreters,
+- 1.11. Gewährung von Familienbeihilfe,
+- 1.12. Höhe und Bezugsdauer der Studienbeihilfe,
+- 1.13. Höhe und Bezugsdauer von Krankengeld,
+- 1.14. Höhe und Bezugsdauer von Wochengeld.
+- 2. Folgende Daten der Schülerin oder des Schülers, ihrer oder seiner Eltern und Geschwister sowie ihres Ehegatten oder seiner Ehegattin oder eingetragenen Partnerin oder Partners sind im Rahmen von Verfahren nach dem Schülerbeihilfengesetz von den Schülerbeihilfenbehörden durch Anfrage mittels Datenträger (Datenleitung) unter Angabe der jeweiligen Sozialversicherungsnummer bei der BRZ als Auftragsverarbeiterin der Abgabenbehörden des Bundes zu ermitteln:
+- 2.1. Die in dem für das zum Antragszeitpunkt zuletzt veranlagte Kalenderjahr ergangenen Einkommensteuerbescheid enthaltenen Daten mit Ausnahme der zu entrichtenden Einkommensteuer,
+- 2.2. die in den Lohnzetteln enthaltenen Daten aus jenem Kalenderjahr, das dem Jahr der Antragstellung vorangegangen ist,
+- 2.3. steuerfreie Einkünfte gemäß § 10, § 12, § 18 Abs. 1 Z 4, Abs. 6 und 7, § 24 Abs. 4, § 27 Abs. 3, § 41 Abs. 3 und § 112 Z 5, 7 und 8 EStG 1988, BGBl. Nr. 400/1988, aus dem zuletzt veranlagten Kalenderjahr,
+- 2.4. Leistungen nach dem Kinderbetreuungsgeldgesetz, BGBl. I Nr. 103/2001, aus jenem Kalenderjahr, das dem Jahr der Antragstellung vorangegangen ist,
+- 2.5. anstelle einer Leistung nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609/1977, gewährte Krankengelder aus jenem Kalenderjahr, das dem Jahr der Antragstellung vorangegangen ist,
+- 2.6. Karenzgeld nach dem Karenzgeldgesetz, BGBl. I Nr. 47/1997, aus jenem Kalenderjahr, das dem Jahr der Antragstellung vorangegangen ist,
+- 2.7. steuerfreie Einkünfte gemäß § 3 Abs. 1 Z 4 lit. a, c und e, Z 8, Z 10 sowie Z 11 EStG 1988 aus jenem Kalenderjahr, das dem Jahr der Antragstellung vorangegangen ist,
+- 2.8. hinsichtlich der Schülerin oder des Schülers oder ihrer oder seiner Geschwister die Tatsache des Bezuges erhöhter Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967.
+- 3. Folgende Daten der Schülerin oder des Schülers, ihrer oder seiner Eltern und Geschwister sowie ihres Ehegatten oder seiner Ehegattin oder eingetragenen Partnerin oder Partners sind im Rahmen von Verfahren nach dem Schülerbeihilfengesetz von den Schülerbeihilfenbehörden durch Anfrage mittels Datenleitung (Datenträger) direkt bei den Trägern der Sozialversicherung (deren Hauptverband (Anm. 1)) unter Angabe der jeweiligen Sozialversicherungsnummer zu ermitteln:
+- 3.1. Steuerfreie Einkünfte gemäß § 3 Abs. 1 Z 4 lit. a, c und e sowie Z 5 EStG 1988 aus jenem Kalenderjahr, das dem Jahr der Antragstellung vorangegangen ist,
+- 3.2. anstelle einer Leistung nach dem Arbeitslosenversicherungsgesetz 1977 gewährte Krankengelder aus jenem Kalenderjahr, das dem Jahr der Antragstellung vorangegangen ist,
+- 3.3. die Beitragsgrundlage des zum Stichtag bewirtschafteten land- und forstwirtschaftlichen Eigengrundes, die Beitragsgrundlage des zum Stichtag bewirtschafteten land- und forstwirtschaftlichen Pachtgrundes, Einkünfte gemäß § 23 Abs. 4 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, im Betrieb und land- und forstwirtschaftliche Nebeneinkünfte gemäß § 23 Abs. 4b BSVG,
+- 3.4. Leistungen nach dem Kinderbetreuungsgeldgesetz aus jenem Kalenderjahr, das dem Jahr der Antragstellung vorangegangen ist,
+- 3.5. Leistungen nach dem Karenzgeldgesetz aus jenem Kalenderjahr, das dem Jahr der Antragstellung vorangegangen ist,
+- 3.6. die gewährten Leistungen nach dem Sonderunterstützungsgesetz, BGBl. Nr. 642/1973, aus jenem Kalenderjahr, das dem Jahr der Antragstellung vorangegangen ist.
+- 4. Daten der Schülerin oder des Schülers, ihrer oder seiner Eltern und ihres Ehegatten oder seiner Ehegattin oder eingetragenen Partnerin oder Partners über die nach § 3 Abs. 1 Z 5 EStG 1988 gewährten Leistungen gemäß dem Arbeitslosenversicherungsgesetz 1977, dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, dem Arbeitsmarktservicegesetz, BGBl. Nr. 313/1994, und dem Überbrückungshilfegesetz, BGBl. Nr. 174/1963, aus jenem Kalenderjahr, das dem Jahr der Antragstellung vorangegangen ist, sind im Rahmen von Verfahren nach dem Schülerbeihilfengesetz von den Schülerbeihilfenbehörden durch Anfrage mittels Datenleitung (Datenträger) unter Angabe der jeweiligen Sozialversicherungsnummer direkt beim Arbeitsmarktservice zu ermitteln.
+- 4.1. Eine Datenübermittlung hinsichtlich der Beihilfen nach dem Arbeitsmarktförderungsgesetz und dem Arbeitsmarktservicegesetz findet nur insoweit statt, als diese Beihilfengewährung auch automationsunterstützt durchgeführt wird. Die vom Arbeitsmarktservice zu ermittelnden Daten können auch über die BRZ als Auftragsverarbeiterin des Arbeitsmarktservices zur Verfügung gestellt werden.
+- 5. Soweit es sich bei den übermittelten Daten nicht um Steuerbescheide oder Lohnzettel handelt, umfassen sie Art und Höhe der Einkünfte sowie den Zeitraum des Bezuges.
+- 6. Folgende Daten der Schülerin oder des Schülers sind im Rahmen von Verfahren nach dem Schülerbeihilfengesetz von den Schülerbeihilfenbehörden nach Maßgabe der technischen Möglichkeiten durch Anfrage mittels Datenleitung (Datenträger) direkt bei der Studienbeihilfenbehörde zu ermitteln:
+- 6.1. Hinsichtlich der für die Einkommensermittlung heranzuziehenden Personen die Tatsache der Inskription bzw. Meldung zur Fortsetzung des Studiums, soweit dies für die Entscheidung im Schülerbeihilfenverfahren erforderlich ist,
+- 6.2. hinsichtlich der für die Einkommensermittlung heranzuziehenden Personen die Dauer und Höhe zuerkannter Studienbeihilfen.
+- 7. Folgende Daten der Schülerin oder des Schülers, ihrer oder seiner Eltern und Geschwister sowie ihres Ehegatten oder seiner Ehegattin oder eingetragenen Partnerin oder Partners sind im Rahmen von Verfahren nach dem Schülerbeihilfengesetz von den Schülerbeihilfenbehörden durch Anfrage mittels Datenträger (Datenleitung) unter Angabe der jeweiligen Sozialversicherungsnummer beim Bundesministerium für Inneres aus dem Zentralen Melderegister zu ermitteln:
+- 7.1. Adresse der Schülerin oder des Schülers (Hauptwohnsitz),
+- 7.2. Adresse der Erziehungsberechtigten (Hauptwohnsitz),
+- 7.3. Staatsangehörigkeit der Schülerin oder des Schülers,
+- 7.4. Meldezeit der Schülerin oder des Schülers und der Erziehungsberechtigten in Österreich.
+- 8. Folgende Daten der Schülerin oder des Schülers sind im Rahmen von Verfahren nach dem Schülerbeihilfengesetz von den Schülerbeihilfenbehörden nach Maßgabe der technischen Möglichkeiten durch Anfrage mittels Datenleitung (Datenträger) direkt bei den Schulen zu ermitteln:
+- 8.1. Österreichische Staatsbürgerschaft oder gleichgestellt,
+- 8.2. Schulname, Schuladresse und Schulkennzahl,
+- 8.3. Klasse/Jahrgang und Fachrichtung der Schülerin oder des Schülers,
+- 8.4. Dauer des Unterrichtsjahres,
+- 8.5. die ordentliche oder außerordentliche Schülerschaft,
+- 8.6. ob sich die Schülerin oder der Schüler in der 9. Schulstufe, 10. Schulstufe oder einer höheren Schulstufe befindet,
+- 8.7. der Besuch einer modularen Unterrichtsform (ja/nein),
+- 8.8. Gesamtsemesterzahl der Ausbildung,
+- 8.9. Wochenstundenzahl der gesamten Ausbildung,
+- 8.10. von der Schülerin oder dem Schüler bekanntgegebene Wochenstundenzahl im laufenden Semester/Halbjahr,
+- 8.11. ob die Schülerin oder der Schüler Internatsschülerin oder Internatsschüler in einer land- und forstwirtschaftlichen Fachschule mit Internatspflicht oder einer Forstfachschule mit angeschlossenem Schüler/innenheim ist,
+- 8.12. die Zumutbarkeit des täglichen Hin- und Rückwegs zwischen Wohnort der Eltern und Schulort (Zweistundengrenze).
+(__________________
+Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
