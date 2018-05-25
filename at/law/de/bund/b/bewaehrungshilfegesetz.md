@@ -28,23 +28,23 @@ language_status: "official"
 (2) Als Bewährungshelfer können auch provisorische Beamte und Vertragsbedienstete des Bundes bestellt werden, die sich in Ausbildung befinden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12028128","since":"1969-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40202580","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Dienststelle für Bewährungshilfe**
-§ 3. (1) Das Bundesministerium für Justiz hat am Sitze jedes in Strafsachen tätigen Gerichtshofes erster Instanz für den Sprengel des Gerichtshofes eine Dienststelle für Bewährungshilfe zu errichten und zu erhalten.
-(2) Das Bundesministerium für Justiz hat außerhalb des Sitzes der Dienststelle eine Außenstelle für einen Teil des Sprengels zu errichten und zu erhalten, wenn dies nach dem Verhältnis zwischen der Ersparnis an Zeit und Kosten für die Reisebewegungen und dem Aufwand für die Errichtung und Erhaltung der Außenstelle wirtschaftlich gerechtfertigt ist.
+§ 3. (1) Das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz hat am Sitze jedes in Strafsachen tätigen Gerichtshofes erster Instanz für den Sprengel des Gerichtshofes eine Dienststelle für Bewährungshilfe zu errichten und zu erhalten.
+(2) Das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz hat außerhalb des Sitzes der Dienststelle eine Außenstelle für einen Teil des Sprengels zu errichten und zu erhalten, wenn dies nach dem Verhältnis zwischen der Ersparnis an Zeit und Kosten für die Reisebewegungen und dem Aufwand für die Errichtung und Erhaltung der Außenstelle wirtschaftlich gerechtfertigt ist.
 (3) In den Dienststellen und Außenstellen ist dem Bewährungshelfer Gelegenheit zu geben, mit dem Rechtsbrecher, zu dessen Betreuung er bestellt worden ist (dem Schützling), und mit anderen Personen, bei denen dies für die Bewährungshilfe zweckmäßig ist, zu Aussprachen zusammenzutreffen. Außerdem ist dem Bewährungshelfer in diesen Stellen die Abwicklung des mit seinen Aufgaben zusammenhängenden Schriftverkehrs zu ermöglichen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12036599","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 4","id":"NOR40202581","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Dienststellenleiter**
-§ 4. (1) Das Bundesministerium für Justiz hat für jede Dienststelle für Bewährungshilfe einen hauptamtlich tätigen Bewährungshelfer als Leiter zu bestellen.
+§ 4. (1) Das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz hat für jede Dienststelle für Bewährungshilfe einen hauptamtlich tätigen Bewährungshelfer als Leiter zu bestellen.
 (2) Als Dienststellenleiter darf nur bestellt werden, wer seit fünf Jahren, wenn er aber aus besonderen Gründen schon vorher zur Ausübung der Tätigkeit eines Dienststellenleiters geeignet erscheint, doch mindestens seit drei Jahren als Bewährungshelfer hauptamtlich tätig ist und das im § 2 Abs. 1 bezeichnete Ernennungserfordernis erfüllt. Der Leiter einer Dienststelle am Sitze des Landesgerichtes der Landeshauptstadt in einem Bundesland, in dem mehrere Dienststellen für Bewährungshilfe eingerichtet sind, und der Leiter der Dienststelle in Wien sowie die ständigen Vertreter dieser Leiter müssen Beamte der Verwendungsgruppe A oder Vertragsbedienstete des Bundes der Entlohnungsgruppe a sein. Beim ständigen Vertreter des Dienststellenleiters kann von diesem Erfordernis abgesehen werden, wenn ein geeigneter Beamter oder Vertragsbediensteter dieser Verwendungs- oder Entlohnungsgruppe nicht zur Verfügung steht.
-(3) Ist ein Dienststellenleiter verhindert, so hat das Bundesministerium für Justiz einen hauptamtlich tätigen Bewährungshelfer mit der Führung der Geschäfte des Dienststellenleiters zu betrauen; das kann auch im vorhinein erfolgen.
+(3) Ist ein Dienststellenleiter verhindert, so hat das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz einen hauptamtlich tätigen Bewährungshelfer mit der Führung der Geschäfte des Dienststellenleiters zu betrauen; das kann auch im vorhinein erfolgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12036600","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 5","id":"NOR40202582","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Aufgaben des Dienststellenleiters**
 § 5. (1) Der Dienststellenleiter hat die Dienststelle zu führen. Außer den in anderen Bestimmungen dieses Bundesgesetzes bezeichneten Aufgaben obliegen ihm die folgenden:
@@ -61,7 +61,7 @@ language_status: "official"
 - 3. Er kann in Angelegenheiten, die über den örtlichen Wirkungsbereich der Dienststelle hinausgehen, die in Abs. 1 Z. 3 vorgesehenen Aufgaben des Dienststellenleiters an sich ziehen.
 - 4. Er hat mit den Dienststellenleitern jeden Monat eine Besprechung abzuhalten, auf der Fragen der Durchführung der Bewährungshilfe zu erörtern sind.
 - 5. Er kann, wenn es wegen der Schwierigkeit der zu besprechenden Fälle oder zur Ausbildung zweckmäßig ist, die im § 7 vorgesehenen Besprechungen anstelle des Dienststellenleiters unter dessen Beiziehung abhalten.
-(3) Das Bundesministerium für Justiz kann unter Bedachtnahme auf den Umfang der dem Leiter einer Dienststelle am Sitze des Landesgerichtes (Abs. 2) obliegenden Aufgaben einen anderen hauptamtlich tätigen Bewährungshelfer derselben Dienststelle mit dessen ständiger Vertretung in den ihm nach Abs. 2 obliegenden Aufgaben betrauen.
+(3) Das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz kann unter Bedachtnahme auf den Umfang der dem Leiter einer Dienststelle am Sitze des Landesgerichtes (Abs. 2) obliegenden Aufgaben einen anderen hauptamtlich tätigen Bewährungshelfer derselben Dienststelle mit dessen ständiger Vertretung in den ihm nach Abs. 2 obliegenden Aufgaben betrauen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12028131","since":"1969-07-01"} -->
@@ -83,62 +83,62 @@ language_status: "official"
 § 7a. Den hauptamtlich tätigen Bewährungshelfern ist Gelegenheit zu Aussprachen über ihre Tätigkeit mit einer Person zu geben, die weder Dienststellenleiter noch in dessen Vertretung Leiter der Besprechungen (§ 7), an denen die betreffenden Bewährungshelfer teilnehmen, oder sonst Vorgesetzter dieser Bewährungshelfer ist. Hiezu sind in der Sozialarbeit erfahrene Personen zu bestellen, die für diese Art der Beratung geschult sind und befähigt erscheinen; sie sind über den Gegenstand der Aussprache jedermann gegenüber zur Verschwiegenheit verpflichtet.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12028134","since":"1969-07-01"} -->
+<!-- {"label":"§ 8","id":"NOR40202583","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Beiziehung von Psychiatern und Psychologen**
-§ 8. (1) Das Bundesministerium für Justiz hat zur Beratung der Dienststellen Fachärzte für Nerven- und Geisteskrankheiten (Psychiater) und Personen, die das Doktorat der Philosophie aus dem Hauptfach Psychologie erworben haben (Psychologen), zu bestellen.
+§ 8. (1) Das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz hat zur Beratung der Dienststellen Fachärzte für Nerven- und Geisteskrankheiten (Psychiater) und Personen, die das Doktorat der Philosophie aus dem Hauptfach Psychologie erworben haben (Psychologen), zu bestellen.
 (2) Hält der Dienststellenleiter bei einer Besprechung (§ 7) eine solche Beratung für erforderlich, so hat er einen dieser Psychiater oder Psychologen beizuziehen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12028135","since":"1969-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR40202584","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Zusammenkünfte der Dienststellenleiter**
-§ 9. Das Bundesministerium für Justiz hat einmal in jedem Jahr die Dienststellenleiter zu einer Zusammenkunft einzuberufen, bei der Fragen der Durchführung der Bewährungshilfe zu erörtern sind. Zu dieser Zusammenkunft können auch die im § 8 genannten Personen beigezogen werden.
+§ 9. Das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz hat einmal in jedem Jahr die Dienststellenleiter zu einer Zusammenkunft einzuberufen, bei der Fragen der Durchführung der Bewährungshilfe zu erörtern sind. Zu dieser Zusammenkunft können auch die im § 8 genannten Personen beigezogen werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12028136","since":"1969-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40202585","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Tätigkeitsberichte**
-§ 10. Die Leiter der Dienststellen für Bewährungshilfe haben bis zum 1. März jedes Jahres über die Tätigkeit der Bewährungshilfe im vorangegangenen Kalenderjahr im Sprengel der Dienststelle dem Bundesministerium für Justiz schriftlich Bericht zu erstatten.
+§ 10. Die Leiter der Dienststellen für Bewährungshilfe haben bis zum 1. März jedes Jahres über die Tätigkeit der Bewährungshilfe im vorangegangenen Kalenderjahr im Sprengel der Dienststelle dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz schriftlich Bericht zu erstatten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12028137","since":"1969-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR40202586","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Ausbildung und Fortbildung**
-§ 11. Das Bundesministerium für Justiz hat für die fachliche Ausbildung und Fortbildung der Bewährungshelfer zu sorgen.
+§ 11. Das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz hat für die fachliche Ausbildung und Fortbildung der Bewährungshelfer zu sorgen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40145201","since":"2013-01-01","amended_by":"BGBl. I Nr. 2/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40202587","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Ehrenamtlich tätige Bewährungshelfer**
-§ 12. (1) Personen, die dazu bereit sind, die Tätigkeit eines Bewährungshelfers ehrenamtlich auszuüben und die hiefür geeignet erscheinen (Abs. 3), sind vom Leiter der Dienststelle in ein Verzeichnis aufzunehmen. Sobald sie in das Verzeichnis aufgenommen sind, dürfen sie für diese Dienststelle als ehrenamtlich tätige Bewährungshelfer herangezogen werden. Bei Wegfall der Voraussetzungen sind sie aus dem Verzeichnis auszuscheiden. Der Dienststellenleiter hat jede Eintragung oder Streichung einer Person in diesen Verzeichnissen dem Präsidenten des in Strafsachen tätigen Gerichtshofes erster Instanz, an dessen Sitz die Dienststelle errichtet ist, und dem Bundesministerium für Justiz schriftlich mitzuteilen.
+§ 12. (1) Personen, die dazu bereit sind, die Tätigkeit eines Bewährungshelfers ehrenamtlich auszuüben und die hiefür geeignet erscheinen (Abs. 3), sind vom Leiter der Dienststelle in ein Verzeichnis aufzunehmen. Sobald sie in das Verzeichnis aufgenommen sind, dürfen sie für diese Dienststelle als ehrenamtlich tätige Bewährungshelfer herangezogen werden. Bei Wegfall der Voraussetzungen sind sie aus dem Verzeichnis auszuscheiden. Der Dienststellenleiter hat jede Eintragung oder Streichung einer Person in diesen Verzeichnissen dem Präsidenten des in Strafsachen tätigen Gerichtshofes erster Instanz, an dessen Sitz die Dienststelle errichtet ist, und dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz schriftlich mitzuteilen.
 (2) Als ehrenamtlich tätiger Bewährungshelfer darf nur aufgenommen werden, wer das 24. Lebensjahr, wenn er aber ausnahmsweise aus besonderen Gründen schon vorher zur Ausübung der Tätigkeit eines Bewährungshelfers geeignet erscheint, doch mindestens das 21. Lebensjahr vollendet hat; im übrigen muß er fähig sein, das Amt eines Geschworenen oder Schöffen auszuüben, wobei jedoch vom Erfordernis der österreichischen Staatsbürgerschaft abgesehen werden kann, wenn dies aus besonderen Gründen geboten erscheint, um anfallende Betreuungsaufgaben erfüllen zu können. Personen, die zu Aufgaben der Sicherheits- oder Kriminalpolizei verwendet werden, dürfen nicht als Bewährungshelfer aufgenommen werden.
 (3) Ob eine Person für die Tätigkeit als Bewährungshelfer geeignet erscheint, hat der Leiter der Dienststelle für Bewährungshilfe (Abs. 1) festzustellen. Zu diesem Zweck hat er ein Gespräch mit dem Bewerber zu führen, Einsicht in die von diesem vorzulegenden Urkunden über seine Person, seine Ausbildung und seine berufliche Tätigkeit zu nehmen und eine Auskunft des Strafregisteramtes einzuholen.
 (4) Den ehrenamtlich tätigen Bewährungshelfern gebührt für den mit ihrer Tätigkeit verbundenen Aufwand eine steuerfreie Entschädigung sowie der Ersatz der diese Entschädigung übersteigenden Barauslagen, soweit sie für ihre Tätigkeit erforderlich sind. Die Höhe der ohne Nachweis der Barauslagen zu leistenden Entschädigung beträgt je Schützling monatlich 64 Euro; sie erhöht sich jedoch um ein Drittel, wenn nach der Erklärung des Dienststellenleiters die Barauslagen diesen Betrag im Durchschnitt um wenigstens ein Drittel übersteigen.
 (Anm.: Abs. 5 und 6 aufgehoben durch BGBl. I Nr. 2/2013)
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12028139","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 13","id":"NOR40202588","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Heime für Bewährungshilfe**
-§ 13. (1) Das Bundesministerium für Justiz hat jährlich auf Grund gutächtlicher Äußerungen der Leiter der Dienststellen für Bewährungshilfe, in deren Sprengel geeignete Heime (Abs. 3) bestehen oder die Einrichtung solcher Heime beabsichtigt ist, für das folgende Kalenderjahr festzustellen, bei wie vielen Schützlingen wegen des Fehlens einer geeigneten Unterkunft der Zweck der Bewährungshilfe voraussichtlich nicht erreicht werden könnte.
-(2) Auf Grund dieser Feststellung hat das Bundesministerium für Justiz jährlich mit privaten Vereinigungen, die sich bereit erklären, Schützlinge in geeignete Heime (Abs. 3) aufzunehmen, Verträge abzuschließen. In diesen Verträgen ist eine Vergütung des Aufwandes zu vereinbaren, der diesen Vereinigungen daraus erwächst, daß sie in ein solches Heim Schützlinge aufnehmen, die entweder darum ersucht haben und bei denen es das Bundesministerium für Justiz für zweckmäßig erachtet hat (Abs. 7) oder denen eine dahingehende Weisung (§ 51 des Strafgesetzbuches) erteilt worden ist. Die Vergütung hat auch die Kosten einer angemessenen Verpflegung der Schützlinge in den Heimen zu umfassen, soweit eine solche Verpflegung tatsächlich erfolgt und den Umständen nach notwendig oder zweckmäßig ist.
+§ 13. (1) Das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz hat jährlich auf Grund gutächtlicher Äußerungen der Leiter der Dienststellen für Bewährungshilfe, in deren Sprengel geeignete Heime (Abs. 3) bestehen oder die Einrichtung solcher Heime beabsichtigt ist, für das folgende Kalenderjahr festzustellen, bei wie vielen Schützlingen wegen des Fehlens einer geeigneten Unterkunft der Zweck der Bewährungshilfe voraussichtlich nicht erreicht werden könnte.
+(2) Auf Grund dieser Feststellung hat das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz jährlich mit privaten Vereinigungen, die sich bereit erklären, Schützlinge in geeignete Heime (Abs. 3) aufzunehmen, Verträge abzuschließen. In diesen Verträgen ist eine Vergütung des Aufwandes zu vereinbaren, der diesen Vereinigungen daraus erwächst, daß sie in ein solches Heim Schützlinge aufnehmen, die entweder darum ersucht haben und bei denen es das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz für zweckmäßig erachtet hat (Abs. 7) oder denen eine dahingehende Weisung (§ 51 des Strafgesetzbuches) erteilt worden ist. Die Vergütung hat auch die Kosten einer angemessenen Verpflegung der Schützlinge in den Heimen zu umfassen, soweit eine solche Verpflegung tatsächlich erfolgt und den Umständen nach notwendig oder zweckmäßig ist.
 (3) Ein Heim ist geeignet, wenn
 - 1. das Heim von einer Person geleitet wird, die die Anstellungserfordernisse für den Dienst eines hauptamtlich tätigen Bewährungshelfers oder eines Erziehers der Verwendungsgruppe L 2 erfüllt,
 - 2. in dem Heim nur Personen desselben Geschlechtes untergebracht werden oder im Fall der Unterbringung von Personen verschiedenen Geschlechtes die zur Wahrung der Zwecke der Unterbringung gebotene räumliche Trennung gewährleistet erscheint,
 - 3. die in das Heim aufgenommenen Schützlinge verpflichtet sind, für die ihnen gewährte Unterkunft und allfällige Verpflegung ein ihren Verhältnissen angemessenes Entgelt zu entrichten.
 - 4. die Heimordnung jede dem Zweck der Bewährungshilfe abträgliche Benützung des Heimes verbietet und
 - 5. Personen, die trotz Abmahnung beharrlich gegen die Heimordnung verstoßen und dadurch den Zweck der Bewährungshilfe gefährden, von der weiteren Unterbringung ausgeschlossen werden.
-(4) Das Bundesministerium für Justiz hat auf Grund der Voranschläge der Vereinigungen unter Zugrundelegung einer sparsamen, wirtschaftlichen und zweckmäßigen Verwaltung aus den im jeweiligen Bundesfinanzgesetz vorgesehenen Aufwandskrediten für Bewährungshilfe einen Vorschuß auf den vermutlichen Aufwand zu gewähren.
+(4) Das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz hat auf Grund der Voranschläge der Vereinigungen unter Zugrundelegung einer sparsamen, wirtschaftlichen und zweckmäßigen Verwaltung aus den im jeweiligen Bundesfinanzgesetz vorgesehenen Aufwandskrediten für Bewährungshilfe einen Vorschuß auf den vermutlichen Aufwand zu gewähren.
 (5) Die gutächtlichen Äußerungen (Abs. 1) und die Voranschläge (Abs. 4) sind jeweils bis zum 1. Juni jedes Jahres für das darauffolgende Kalenderjahr zu erstatten.
-(6) Die Vereinigungen haben für jedes Kalenderjahr bis zum 1. März des darauffolgenden Jahres Rechnungsabschlüsse dem Bundesministerium für Justiz vorzulegen und mit ihm abzurechnen.
-(7) Die Entscheidung darüber, ob ein Schützling, der darum ersucht hat, in ein Heim aufgenommen werden soll, weil sonst wegen des Fehlens einer geeigneten Unterkunft der Zweck der Bewährungshilfe voraussichtlich nicht erreicht werden könnte, steht dem Bundesministerium für Justiz nach Anhörung des Leiters der Dienststelle für Bewährungshilfe zu, in deren Sprengel der Schützling seinen Wohnsitz oder gewöhnlichen Aufenthalt hat. Wenn der Zweck der Bewährungshilfe sonst voraussichtlich nicht erreicht werden könnte, kann der Schützling bis zur Entscheidung des Bundesministeriums für Justiz vorläufig mit Zustimmung des Dienststellenleiters in das Heim aufgenommen werden.
+(6) Die Vereinigungen haben für jedes Kalenderjahr bis zum 1. März des darauffolgenden Jahres Rechnungsabschlüsse dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz vorzulegen und mit ihm abzurechnen.
+(7) Die Entscheidung darüber, ob ein Schützling, der darum ersucht hat, in ein Heim aufgenommen werden soll, weil sonst wegen des Fehlens einer geeigneten Unterkunft der Zweck der Bewährungshilfe voraussichtlich nicht erreicht werden könnte, steht dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz nach Anhörung des Leiters der Dienststelle für Bewährungshilfe zu, in deren Sprengel der Schützling seinen Wohnsitz oder gewöhnlichen Aufenthalt hat. Wenn der Zweck der Bewährungshilfe sonst voraussichtlich nicht erreicht werden könnte, kann der Schützling bis zur Entscheidung des Bundesministeriums für Verfassung, Reformen, Deregulierung und Justiz vorläufig mit Zustimmung des Dienststellenleiters in das Heim aufgenommen werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12028140","since":"1981-01-01","amended_by":"BGBl. Nr. 578/1980"} -->
+<!-- {"label":"§ 14","id":"NOR40202589","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Vorgesetzte Behörde**
-§ 14. Die Dienststellen für Bewährungshilfe unterstehen dem Bundesministerium für Justiz, das auch über Berufungen gegen Bescheide der Dienststellen zu entscheiden hat.
+§ 14. Die Dienststellen für Bewährungshilfe unterstehen dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz, das auch über Berufungen gegen Bescheide der Dienststellen zu entscheiden hat.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12039012","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
@@ -216,39 +216,39 @@ Die Berichte sind schriftlich zu erstatten, sofern das Gericht nicht anderes bes
 § 23. Die im zweiten Abschnitt bezeichneten Amtshandlungen des Gerichtes obliegen dem Gericht, das für die Anordnung der Bewährungshilfe zuständig ist.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12039018","since":"1997-07-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 24","id":"NOR40202590","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **DRITTER ABSCHNITT**
 **Mitwirkung privater Vereinigungen**
 **Führung der Bewährungshilfe durch private Vereinigungen**
-§ 24. (1) Der Bundesminister für Justiz kann die Besorgung der Aufgaben der im ersten Abschnitt dieses Bundesgesetzes vorgesehenen Einrichtungen für den Bereich einer oder mehrerer Dienststellen einer privaten Vereinigung übertragen, die in der Bewährungshilfe tätig ist, über ähnliche Einrichtungen verfügt und zur Mitarbeit bereit ist. Der Bundesminister für Justiz hat mit einer solchen Vereinigung einen Vertrag über die Führung der Bewährungshilfe abzuschließen, der insbesondere nähere Regelungen über Inhalt und Umfang der übertragenen Aufgabenbereiche, über Kontrolle und Aufsicht über die Vereinigung durch den Bundesminister für Justiz, über die innere Kontrolle, die Gebarung und das Berichtswesen der Vereinigung sowie über das vom Bundesministerium für Justiz an die Vereinigung zu leistende Entgelt zu enthalten hat. Im Fall einer solchen Übertragung bleiben dem Bundesminister für Justiz unbeschadet der §§ 12 und 13 die Aufgaben vorbehalten, die sich aus einer sinngemäßen Anwendung des § 14 in Verbindung mit dem folgenden Abs. 3 und § 26 ergeben.
+§ 24. (1) Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz kann die Besorgung der Aufgaben der im ersten Abschnitt dieses Bundesgesetzes vorgesehenen Einrichtungen für den Bereich einer oder mehrerer Dienststellen einer privaten Vereinigung übertragen, die in der Bewährungshilfe tätig ist, über ähnliche Einrichtungen verfügt und zur Mitarbeit bereit ist. Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz hat mit einer solchen Vereinigung einen Vertrag über die Führung der Bewährungshilfe abzuschließen, der insbesondere nähere Regelungen über Inhalt und Umfang der übertragenen Aufgabenbereiche, über Kontrolle und Aufsicht über die Vereinigung durch den Bundesminister für Verfassung, Reformen, Deregulierung und Justiz, über die innere Kontrolle, die Gebarung und das Berichtswesen der Vereinigung sowie über das vom Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz an die Vereinigung zu leistende Entgelt zu enthalten hat. Im Fall einer solchen Übertragung bleiben dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz unbeschadet der §§ 12 und 13 die Aufgaben vorbehalten, die sich aus einer sinngemäßen Anwendung des § 14 in Verbindung mit dem folgenden Abs. 3 und § 26 ergeben.
 (2) Soweit die Führung der Bewährungshilfe privaten Vereinigungen übertragen ist, sind die Vorschriften des zweiten Abschnittes dieses Bundesgesetzes mit Ausnahme des § 21 Abs. 1 mit der Maßgabe anzuwenden, daß an die Stelle des Leiters der Dienststelle für Bewährungshilfe der Leiter der Geschäftsstelle der Vereinigung tritt, der die Führung der Bewährungshilfe im Sprengel der Dienststelle übertragen ist. Die Vereinigung hat die ihr übertragenen Aufgaben unbeschadet des § 26 durch bei ihr angestellte und für die Durchführung von Aufgaben der Bewährungshilfe geeignete Personen zu besorgen. Die §§ 19 Abs. 5 und 20 Abs. 5 gelten für diese Personen sinngemäß.
-(3) Soweit die Führung der Bewährungshilfe einer privaten Vereinigung übertragen ist, hat diese unbeschadet der dem Bundesministerium für Justiz vorbehaltenen Rechte dafür Sorge zu tragen, daß innerhalb des durch die gesetzlichen Bestimmungen und die für die Erfüllung zur Verfügung stehenden Personen und Mittel gezogenen Rahmens die Bewährungshilfe nach einheitlichen Gesichtspunkten und nach den Erkenntnissen über ihre zweckmäßigste Gestaltung durchgeführt wird.
-(4) Der Bundesminister für Justiz hat durch Veröffentlichung im Amtsblatt der österreichischen Justizverwaltung kundzumachen, für den Bereich welcher Dienststellen und an welche Vereinigungen eine Übertragung erfolgt.
+(3) Soweit die Führung der Bewährungshilfe einer privaten Vereinigung übertragen ist, hat diese unbeschadet der dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz vorbehaltenen Rechte dafür Sorge zu tragen, daß innerhalb des durch die gesetzlichen Bestimmungen und die für die Erfüllung zur Verfügung stehenden Personen und Mittel gezogenen Rahmens die Bewährungshilfe nach einheitlichen Gesichtspunkten und nach den Erkenntnissen über ihre zweckmäßigste Gestaltung durchgeführt wird.
+(4) Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz hat durch Veröffentlichung im Amtsblatt der österreichischen Justizverwaltung kundzumachen, für den Bereich welcher Dienststellen und an welche Vereinigungen eine Übertragung erfolgt.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12040832","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
+<!-- {"label":"§ 25","id":"NOR40202591","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Verwendung sensibler Daten**
-§ 25. Private Vereinigungen, denen die Besorgung von Aufgaben nach diesem Bundesgesetz übertragen wurde oder die Einrichtungen für Entlassenenhilfe nach Artikel II des Bundesgesetzes vom 15. Dezember 1980, BGBl. Nr. 578, betreiben, sind zum Zweck der Erfüllung dieser Aufgaben ermächtigt, Daten über Straftaten, strafgerichtliche Verurteilungen und vorbeugende Maßnahmen zu verwenden.
+**Verarbeitung personenbezogener Daten**
+§ 25. Private Vereinigungen, denen die Besorgung von Aufgaben nach diesem Bundesgesetz übertragen wurde, sind zum Zweck der Erfüllung dieser Aufgaben ermächtigt, strafrechtsbezogene Daten nach Art. 10 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, (im Folgenden: DSGVO) und § 4 Abs. 3 des Datenschutzgesetzes – DSG, BGBl. I Nr. 165/1999, sowie besondere Kategorien personenbezogener Daten nach Art. 9 DSGVO zu verarbeiten, soweit dies zur Erfüllung dieser Aufgaben erforderlich und verhältnismäßig ist.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40168024","since":"2015-07-01","amended_by":"BGBl. I Nr. 13/2015"} -->
+<!-- {"label":"§ 26","id":"NOR40202592","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Verwendung von Beamten bei einer privaten Vereinigung**
 § 26. (1) Soweit die Führung der Bewährungshilfe einer privaten Vereinigung übertragen ist, gilt für die Verwendung der dieser Vereinigung zur Verfügung gestellten Bundesbeamten folgendes:
 - 1. Der Arbeitsplatz des Beamten bei der Vereinigung muß die Erfordernisse des § 36 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, erfüllen.
 - 2. Der Beamte darf für die Dauer der Verwendung bei der Vereinigung nur auf einem Arbeitsplatz verwendet werden, der bis 31. Dezember 1998 gemäß § 137 Abs. 1 BDG 1979 in der Fassung des Besoldungsreform-Gesetzes 1994, BGBl. Nr. 550, bewertet und zugeordnet worden ist.
-- 3. Die Dienstaufsicht des Bundesministeriums für Justiz (§ 26a) über einen der Vereinigung zur Verfügung gestellten Beamten erstreckt sich auch auf seine dort ausgeübte Tätigkeit. Der Beamte hat unbeschadet der dem Bundesministerium für Justiz vorbehaltenen Rechte den Anordnungen Folge zu leisten, die die von der Vereinigung hiezu bestellten Organe zur Erfüllung der nach § 24 Abs. 3 der Vereinigung obliegenden Pflichten treffen.
+- 3. Die Dienstaufsicht des Bundesministeriums für Verfassung, Reformen, Deregulierung und Justiz (§ 26a) über einen der Vereinigung zur Verfügung gestellten Beamten erstreckt sich auch auf seine dort ausgeübte Tätigkeit. Der Beamte hat unbeschadet der dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz vorbehaltenen Rechte den Anordnungen Folge zu leisten, die die von der Vereinigung hiezu bestellten Organe zur Erfüllung der nach § 24 Abs. 3 der Vereinigung obliegenden Pflichten treffen.
 (2) Ab 1. März 1999 dürfen einer mit der Führung der Bewährungshilfe betrauten privaten Vereinigung keine Beamten neu zur Verfügung gestellt werden.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40168025","since":"2015-07-01","amended_by":"BGBl. I Nr. 13/2015"} -->
+<!-- {"label":"§ 26a","id":"NOR40202593","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Dienstrechtliche Sonderbestimmungen**
-§ 26a. (1) Dem Bundesministerium für Justiz obliegt bundesweit die Wahrnehmung der Dienstaufsicht und der anderen erstinstanzlichen dienstrechtlichen Zuständigkeiten gegenüber Beamten, die gemäß § 26 einer privaten Vereinigung zur Verfügung gestellt sind.
-(2) Dem Bundesministerium für Justiz obliegen auch die Wahrnehmung der dienstrechtlichen Zuständigkeiten nach § 2 Abs. 4 des Dienstrechtsverfahrensgesetzes 1984 (DVG), BGBl. Nr. 29, und die Erteilung von Dienstaufträgen zu Dienstreisen. Diese Zuständigkeiten können vom Bundesminister für Justiz an die Leiterin oder den Leiter einer Organisationseinheit der privaten Vereinigung übertragen werden.
-(3) Das Bundesministerium für Justiz ist Dienststelle für die im § 26 erwähnten Beamten im Sinne des § 4 des Bundes-Personalvertretungsgesetzes (PVG), BGBl. Nr. 133/1967.
+§ 26a. (1) Dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz obliegt bundesweit die Wahrnehmung der Dienstaufsicht und der anderen erstinstanzlichen dienstrechtlichen Zuständigkeiten gegenüber Beamten, die gemäß § 26 einer privaten Vereinigung zur Verfügung gestellt sind.
+(2) Dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz obliegen auch die Wahrnehmung der dienstrechtlichen Zuständigkeiten nach § 2 Abs. 4 des Dienstrechtsverfahrensgesetzes 1984 (DVG), BGBl. Nr. 29, und die Erteilung von Dienstaufträgen zu Dienstreisen. Diese Zuständigkeiten können vom Bundesminister für Verfassung, Reformen, Deregulierung und Justiz an die Leiterin oder den Leiter einer Organisationseinheit der privaten Vereinigung übertragen werden.
+(3) Das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz ist Dienststelle für die im § 26 erwähnten Beamten im Sinne des § 4 des Bundes-Personalvertretungsgesetzes (PVG), BGBl. Nr. 133/1967.
 
 ## § 26b
 <!-- {"label":"§ 26b","id":"NOR12040834","since":"1999-04-10","amended_by":"BGBl. I Nr. 55/1999"} -->
@@ -285,25 +285,25 @@ Die Berichte sind schriftlich zu erstatten, sofern das Gericht nicht anderes bes
 - 2. der zur Betreuung bestellte Bewährungshelfer hat innerhalb der ersten sechs Wochen einen ersten Bericht zu erstatten und sich in seinen Berichten jeweils auch zur Notwendigkeit oder Zweckmäßigkeit der Betreuung zu äußern.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12028155","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 28","id":"NOR40202594","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **FÜNFTER ABSCHNITT**
 **Beirat für Bewährungshilfe**
-§ 28. (1) Ist die Führung der Bewährungshilfe einer oder mehreren privaten Vereinigungen übertragen, so wird beim Bundesministerium für Justiz ein Beirat für Bewährungshilfe eingerichtet.
-(2) Der Beirat ist berechtigt, sich von der Tätigkeit der mit der Führung der Bewährungshilfe betrauten privaten Vereinigungen durch Aussprachen mit den Vertretern dieser Vereinigungen, durch Besuche von Geschäftsstellen der Vereinigungen, durch Einholung von Auskünften des Bundesministeriums für Justiz, der Vereinigungen und auf andere geeignete Weise ein Bild zu machen, Anregungen entgegenzunehmen und dazu Stellung zu nehmen. Er hat weiters das Recht, alljährlich über seine Tätigkeit dem Bundesministerium für Justiz zu berichten und Anregungen zu erstatten.
-(3) Die im Hauptausschuß des Nationalrates vertretenen Parteien sind berechtigt, in den Beirat insgesamt sechs Personen ihres Vertrauens zu entsenden. Dabei hat auf jede Partei wenigstens eine Vertrauensperson zu entfallen; im übrigen ist das Kräfteverhältnis der Vertretung im Hauptausschuß zu berücksichtigen. Die Vertrauenspersonen dürfen weder aktive Beamte oder Vertragsbedienstete aus dem Verwaltungsbereich des Bundesministeriums für Justiz noch Mitglieder oder Angestellte der mit der Führung der Bewährungshilfe betrauten privaten Vereinigungen sein. Eine weitere Person ist vom Bundesminister für Justiz zu bestellen.
+§ 28. (1) Ist die Führung der Bewährungshilfe einer oder mehreren privaten Vereinigungen übertragen, so wird beim Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz ein Beirat für Bewährungshilfe eingerichtet.
+(2) Der Beirat ist berechtigt, sich von der Tätigkeit der mit der Führung der Bewährungshilfe betrauten privaten Vereinigungen durch Aussprachen mit den Vertretern dieser Vereinigungen, durch Besuche von Geschäftsstellen der Vereinigungen, durch Einholung von Auskünften des Bundesministeriums für Verfassung, Reformen, Deregulierung und Justiz, der Vereinigungen und auf andere geeignete Weise ein Bild zu machen, Anregungen entgegenzunehmen und dazu Stellung zu nehmen. Er hat weiters das Recht, alljährlich über seine Tätigkeit dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz zu berichten und Anregungen zu erstatten.
+(3) Die im Hauptausschuß des Nationalrates vertretenen Parteien sind berechtigt, in den Beirat insgesamt sechs Personen ihres Vertrauens zu entsenden. Dabei hat auf jede Partei wenigstens eine Vertrauensperson zu entfallen; im übrigen ist das Kräfteverhältnis der Vertretung im Hauptausschuß zu berücksichtigen. Die Vertrauenspersonen dürfen weder aktive Beamte oder Vertragsbedienstete aus dem Verwaltungsbereich des Bundesministeriums für Verfassung, Reformen, Deregulierung und Justiz noch Mitglieder oder Angestellte der mit der Führung der Bewährungshilfe betrauten privaten Vereinigungen sein. Eine weitere Person ist vom Bundesminister für Verfassung, Reformen, Deregulierung und Justiz zu bestellen.
 (4) Der Beirat wählt aus seiner Mitte mit Stimmenmehrheit den Vorsitzenden und dessen Stellvertreter.
 (5) Der Vorsitzende, im Falle seiner Verhinderung aber sein Stellvertreter, hat den Beirat mindestens einmal in jedem Kalenderhalbjahr schriftlich einzuberufen. Ferner ist der Beirat schriftlich einzuberufen, wenn eines seiner Mitglieder die Einberufung schriftlich begehrt; in diesem Falle hat die Sitzung binnen vier Wochen stattzufinden, nachdem das Verlangen gestellt worden ist. Der Beirat kann nur in Anwesenheit des Vorsitzenden oder seines Stellvertreters und wenigstens zweier weiterer Mitglieder tätig werden und Beschlüsse nur fassen, wenn alle Mitglieder eingeladen sind. Beschlüsse werden mit Stimmenmehrheit gefaßt.
 (6) Die Mitglieder des Beirates sind, außer wenn sie eine amtliche Mitteilung zu machen haben, jedermann gegenüber zur Verschwiegenheit über die in Ausübung ihrer Tätigkeit gemachten Wahrnehmungen verpflichtet, deren Geheimhaltung im berechtigten Interesse einer beteiligten Person gelegen ist. Die Verletzung dieser Pflicht auf die in § 301 Abs. 1 des Strafgesetzbuches bezeichnete Weise ist nach dieser Bestimmung zu bestrafen.
 (7) Die Tätigkeit der Vertrauenspersonen ist eine ehrenamtliche.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40120417","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
+<!-- {"label":"§ 29","id":"NOR40202595","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **SECHSTER ABSCHNITT**
 **Mitwirkung am Tatausgleich, Vermittlung von gemeinnützigen Leistungen und Schulungen und Kursen sowie Betreuung während des Strafvollzugs durch elektronisch überwachten Hausarrest**
 **Allgemeine Bestimmungen**
-§ 29. (1) Am Tatausgleich (§ 204 der Strafprozessordnung), an der Vermittlung und Durchführung von gemeinnützigen Leistungen, Schulungen und Kursen (§ 51 des Strafgesetzbuches) sowie Betreuung während des Strafvollzugs durch elektronisch überwachten Hausarrest (§§ 156b Abs. 1 und 156d Abs. 2 des Strafvollzugsgesetzes) wirken auch Beamte und Vertragsbedienstete des Planstellenbereichs Bewährungshilfe des Bundesministeriums für Justiz mit.
+§ 29. (1) Am Tatausgleich (§ 204 der Strafprozessordnung), an der Vermittlung und Durchführung von gemeinnützigen Leistungen, Schulungen und Kursen (§ 51 des Strafgesetzbuches) sowie Betreuung während des Strafvollzugs durch elektronisch überwachten Hausarrest (§§ 156b Abs. 1 und 156d Abs. 2 des Strafvollzugsgesetzes) wirken auch Beamte und Vertragsbedienstete des Planstellenbereichs Bewährungshilfe des Bundesministeriums für Verfassung, Reformen, Deregulierung und Justiz mit.
 (2) Soweit die Besorgung der im Abs. 1 erwähnten Aufgaben nicht einer privaten Vereinigung übertragen wird, ist am Sitz eines in Strafsachen tätigen Landesgerichts für den Sprengel des Landesgerichts eine Dienststelle für den Tatausgleich zu errichten und zu erhalten. Soweit dies wirtschaftlich geboten und mit der Wahrnehmung der Aufgaben nach Abs. 1 vereinbar erscheint, können Dienststellen geschaffen werden, die mehrere Sprengel von Landesgerichten umfassen.
 (3) Soweit sich aus den Bestimmungen dieses Abschnitts nichts anderes ergibt, gelten die Vorschriften des ersten und dritten Abschnitts dieses Bundesgesetzes sowie § 21 sinngemäß.
 (4) Auf Ersuchen der Staatsanwaltschaft oder des Gerichts hat sich der Leiter der zuständigen Dienst- oder Geschäftsstelle für den Tatausgleich dazu zu äußern, welche Vorgangsweise nach dem 11. Hauptstück der Strafprozessordnung zweckmäßig wäre (§ 208 Abs. 1 StPO).
@@ -338,13 +338,13 @@ Die Berichte sind schriftlich zu erstatten, sofern das Gericht nicht anderes bes
 (3) Für die Tätigkeit des Betreuers sind die Bestimmungen des Zweiten und Dritten Abschnittes sinngemäß anzuwenden.
 
 ## § 29d
-<!-- {"label":"§ 29d","id":"NOR40120418","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
+<!-- {"label":"§ 29d","id":"NOR40202596","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Siebenter Abschnitt**
 **Einrichtungen für Entlassenenhilfe**
 § 29d. (1) Die Einrichtung und der Betrieb von Stellen, in denen Personen nach ihrer Entlassung aus dem Vollzug einer Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme bei ihren Bemühungen um die Erlangung weiterer Hilfen zur Vermittlung von Unterkunft und Arbeit sowie überhaupt um die Wiedereingliederung in das Leben in Freiheit mit Rat und Tat unterstützt werden, und die Betreuung solcher Personen sind vom Bund zu fördern. Die Förderung hat zu erfolgen:
 - a) durch die Gewährung von Zuschüssen nach Maßgabe der hiefür nach dem jeweiligen Bundesfinanzgesetz verfügbaren Bundesmittel, wobei anzustreben ist, dass aus Mitteln anderer Gebietskörperschaften jeweils gleich hohe Zuschüsse geleistet werden;
-- b) dadurch, dass den Stellen geeignete Beamte und Vertragsbedienstete des Planstellenbereichs Bewährungshilfe des Bundesministeriums für Justiz (§ 26 Abs. 1 des Bewährungshilfegesetzes) zur Verfügung gestellt werden.
+- b) dadurch, dass den Stellen geeignete Beamte und Vertragsbedienstete des Planstellenbereichs Bewährungshilfe des Bundesministeriums für Verfassung, Reformen, Deregulierung und Justiz (§ 26 Abs. 1 des Bewährungshilfegesetzes) zur Verfügung gestellt werden.
 Ein Rechtsanspruch auf Gewährung einer Förderung besteht nicht.
 (2) Zuschüsse nach Abs. 1 dürfen physischen und juristischen Personen nur zur Einrichtung und zum Betrieb solcher Stellen der im Abs. 1 bezeichneten Art gewährt werden, die mit Rücksicht auf die Zahl der Personen, die die dort gebotenen Hilfen in Anspruch nehmen, zweckmäßig und wirtschaftlich erscheinen.
 (3) Vor Gewährung von Zuschüssen hat sich der Förderungswerber dem Bund gegenüber zu verpflichten, über die widmungsgemäße Verwendung der Zuschüsse alljährlich Bericht zu erstatten, Rechnung zu legen und zum Zweck der Überwachung der widmungsgemäßen Verwendung der Zuschüsse Organen des Bundes die Überprüfung der Durchführung durch Einsicht in die Bücher und Belege sowie durch Besichtigung an Ort und Stelle zu gestatten und ihnen die erforderlichen Auskünfte zu erteilen. Ferner hat sich der Förderungswerber zu verpflichten, bei nicht widmungsgemäßer Verwendung von Zuschüssen oder Nichteinhaltung der im Vorstehenden angeführten Verpflichtungen diese dem Bund zurückzuzahlen, wobei der zurückzuzahlende Betrag für die Zeit von der Auszahlung bis zur Rückzahlung mit 3 vH über den Basiszinssatz pro Jahr zu verzinsen ist.
@@ -383,10 +383,10 @@ Ein Rechtsanspruch auf Gewährung einer Förderung besteht nicht.
 (2) Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12028160","since":"1969-07-01"} -->
+<!-- {"label":"§ 31","id":"NOR40202598","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Vollziehung**
-§ 31. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+§ 31. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz betraut.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40269309","since":"2007-01-01","amended_by":"BGBl. I Nr. 113/2006"} -->
