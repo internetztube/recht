@@ -28,7 +28,7 @@ language_status: "official"
 zu leisten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40105302","since":"2009-04-08","amended_by":"BGBl. I Nr. 37/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40204100","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **2. Abschnitt**
 **Klima- und Energiefonds**
@@ -39,6 +39,7 @@ zu leisten.
 (4) Das Geschäftsjahr des Fonds ist das Kalenderjahr.
 (5) Der Fonds hat für den sich aus der Besorgung der Fondsgeschäfte ergebenden Aufwand (Sach- und Personalaufwand) selbst aufzukommen.
 (6) Für den Fonds ist eine Geschäftsstelle einzurichten.
+(7) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40088514","since":"2007-07-07"} -->

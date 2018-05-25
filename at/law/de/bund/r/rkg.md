@@ -20,13 +20,13 @@ language_status: "official"
 (2) Das Österreichische Rote Kreuz ist als Bestandteil der Internationalen Rotkreuz- und Rothalbmondbewegung an deren Grundsätze gebunden; dies gilt auch für die von ihm gemäß Abs. 1 ermächtigten Einrichtungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40096197","since":"2008-02-01"} -->
+<!-- {"label":"§ 2","id":"NOR40203282","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Aufgaben**
 § 2. (1) Das Österreichische Rote Kreuz führt diejenigen Aufgaben durch, die sich aus den Genfer Abkommen zum Schutze der Opfer des Krieges vom 12. August 1949, BGBl. Nr. 155/1953, den beiden Zusatzprotokollen zu den Genfer Abkommen von 1977, BGBl. Nr. 527/1982 (in der Folge „Genfer Abkommen und Zusatzprotokolle“), den einschlägigen Beschlüssen der Internationalen Rotkreuz- und Rothalbmondkonferenzen und aus den diesbezüglichen Bestimmungen seiner Satzung ergeben.
 (2) Als freiwillige Hilfsgesellschaft unterstützt das Österreichische Rote Kreuz die österreichischen Behörden im humanitären Bereich. Die Bedingungen für diese Unterstützung und die Übertragung von Aufgaben an das Österreichische Rote Kreuz, einschließlich der Regelung der Kostentragung, werden in Vereinbarungen zwischen den zuständigen österreichischen Behörden und dem Österreichischen Roten Kreuz festgelegt.
 (3) Die österreichischen Behörden unterstützen das Österreichische Rote Kreuz im Rahmen ihrer organisatorischen und finanziellen Möglichkeiten bei der Erfüllung der in Abs. 1 genannten Aufgaben.
-(4) Bei der Durchführung des Vermisstensuchdiensts, der Übermittlung von Rotkreuz-Familiennachrichten und von Familienzusammenführungen gemäß den Genfer Abkommen und Zusatzprotokollen ist das Österreichische Rote Kreuz ermächtigt, die dazu erforderlichen Auskünfte einzuholen und die dazu erforderlichen Daten zu verarbeiten und zu übermitteln.
+(4) Bei der Durchführung des Vermisstensuchdiensts, der Übermittlung von Rotkreuz-Familiennachrichten und von Familienzusammenführungen gemäß den Genfer Abkommen und Zusatzprotokollen ist das Österreichische Rote Kreuz ermächtigt, die dazu erforderlichen Auskünfte einzuholen und die dazu erforderlichen personenbezogenen Daten zu verarbeiten und zu übermitteln.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40096198","since":"2008-02-01"} -->
