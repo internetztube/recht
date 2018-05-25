@@ -601,10 +601,10 @@ aufzuheben.
 (2) Soweit Akteneinsicht zusteht, ist sie grundsätzlich während der Amtsstunden in den jeweiligen Amtsräumen zu ermöglichen. Im Rahmen der technischen Möglichkeiten kann sie auch über Bildschirm oder im Wege elektronischer Datenübertragung gewährt werden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40050513","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 54","id":"NOR40202483","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Verbot der Veröffentlichung**
-§ 54. Der Beschuldigte und sein Verteidiger sind berechtigt, Informationen, die sie im Verfahren in nicht öffentlicher Verhandlung oder im Zuge einer nicht öffentlichen Beweisaufnahme oder durch Akteneinsicht erlangt haben, im Interesse der Verteidigung und anderer überwiegender Interessen zu verwerten. Es ist ihnen jedoch untersagt, solche Informationen, soweit sie personenbezogene Daten anderer Beteiligter des Verfahrens oder Dritter enthalten und nicht in öffentlicher Verhandlung vorgekommen sind oder sonst öffentlich bekannt wurden, in einem Medienwerk oder sonst auf eine Weise zu veröffentlichen, dass die Mitteilung einer breiten Öffentlichkeit zugänglich wird, wenn dadurch schutzwürdige Geheimhaltungsinteressen (§§ 1 Abs. 1, 8 und 9 DSG 2000) anderer Beteiligter des Verfahrens oder Dritter, die gegenüber dem öffentlichen Informationsinteresse überwiegen, verletzt würden.
+§ 54. Der Beschuldigte und sein Verteidiger sind berechtigt, Informationen, die sie im Verfahren in nicht öffentlicher Verhandlung oder im Zuge einer nicht öffentlichen Beweisaufnahme oder durch Akteneinsicht erlangt haben, im Interesse der Verteidigung und anderer überwiegender Interessen zu verwerten. Es ist ihnen jedoch untersagt, solche Informationen, soweit sie personenbezogene Daten anderer Beteiligter des Verfahrens oder Dritter enthalten und nicht in öffentlicher Verhandlung vorgekommen sind oder sonst öffentlich bekannt wurden, in einem Medienwerk oder sonst auf eine Weise zu veröffentlichen, dass die Mitteilung einer breiten Öffentlichkeit zugänglich wird, wenn dadurch schutzwürdige Geheimhaltungsinteressen (§ 1 Abs. 1 DSG) anderer Beteiligter des Verfahrens oder Dritter, die gegenüber dem öffentlichen Informationsinteresse überwiegen, verletzt würden.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40050514","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -840,30 +840,30 @@ aufzuheben.
 § 73. Vertreter stehen Haftungsbeteiligten, Opfern, Privatbeteiligten, Privatanklägern und Subsidiaranklägern beratend und unterstützend zur Seite. Sie üben, soweit in diesem Gesetz nichts anderes bestimmt wird, die Verfahrensrechte aus, die den Vertretenen zustehen. Als Vertreter kann eine zur Ausübung der Rechtsanwaltschaft berechtigte, eine nach § 25 Abs. 3 SPG anerkannte Opferschutzeinrichtung oder eine sonst geeignete Person bevollmächtigt werden.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40050533","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 74","id":"NOR40202485","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **5. Hauptstück**
 **Gemeinsame Bestimmungen**
 **1. Abschnitt**
 **Einsatz der Informationstechnik**
-**Verwenden von Daten**
-§ 74. (1) Soweit zum Verwenden von Daten im Einzelnen nichts anderes bestimmt wird, finden die Bestimmungen des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, Anwendung.
-(2) Kriminalpolizei, Staatsanwaltschaft und Gericht haben beim Verwenden (Verarbeiten und Übermitteln) personenbezogener Daten den Grundsatz der Gesetz- und Verhältnismäßigkeit (§ 5) zu beachten. Jedenfalls haben sie schutzwürdige Interessen der Betroffenen an der Geheimhaltung zu wahren und vertraulicher Behandlung der Daten Vorrang einzuräumen. Beim Verwenden sensibler und strafrechtlich relevanter Daten haben sie angemessene Vorkehrungen zur Wahrung der Geheimhaltungsinteressen der Betroffenen zu treffen.
+**Verarbeitung personenbezogener Daten**
+§ 74. (1) Kriminalpolizei, Staatsanwaltschaft und Gericht dürfen im Rahmen ihrer Aufgaben die hierfür erforderlichen personenbezogenen Daten verarbeiten. Soweit zum Verarbeiten personenbezogener Daten nichts anderes bestimmt wird, finden die Bestimmungen des Datenschutzgesetzes – DSG, BGBl. I Nr. 165/1999, Anwendung.
+(2) Kriminalpolizei, Staatsanwaltschaft und Gericht haben beim Verarbeiten personenbezogener Daten den Grundsatz der Gesetz- und Verhältnismäßigkeit (§ 5) zu beachten. Jedenfalls haben sie schutzwürdige Interessen der betroffenen Personen an der Geheimhaltung zu wahren und vertraulicher Behandlung personenbezogener Daten Vorrang einzuräumen. Bei der Verarbeitung besonderer Kategorien (§ 39 DSG) und strafrechtlich relevanter personenbezogener Daten haben sie angemessene Vorkehrungen zur Wahrung der Geheimhaltungsinteressen der betroffenen Personen zu treffen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40164016","since":"2014-11-01","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 75","id":"NOR40202486","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Berichtigen, Löschen und Sperren von Daten**
-§ 75. (1) Unrichtige oder entgegen den Bestimmungen dieses Gesetzes ermittelte Daten sind unverzüglich richtig zu stellen oder zu löschen.
+**Berichtigen, Löschen und Sperren personenbezogener Daten**
+§ 75. (1) Unrichtige, unvollständige oder entgegen den Bestimmungen dieses Gesetzes ermittelte personenbezogene Daten sind von Amts wegen oder auf Antrag der betroffenen Person unverzüglich richtig zu stellen, zu vervollständigen oder zu löschen. Behörden und Gerichte sind von der Berichtigung oder Löschung jener personenbezogenen Daten zu verständigen, die ihnen zuvor übermittelt worden sind (§ 76 Abs. 4). Überdies sind von der Berichtigung jene Behörden und öffentlichen Dienststellen des Bundes, der Länder und der Gemeinden sowie andere durch Gesetz eingerichtete Körperschaften und Anstalten des öffentlichen Rechts zu verständigen, von denen die zu berichtigenden Daten stammen.
 (2) Im Übrigen ist ein Zugriff auf Namensverzeichnisse zu unterbinden, und zwar
 - 1. im Fall einer Verurteilung längstens nach Ablauf von zehn Jahren ab dem Zeitpunkt, ab dem die Strafe vollzogen wurde, wenn jedoch eine Strafe nicht ausgesprochen oder bedingt nachgesehen wurde, ab der Verurteilung,
 - 2. im Fall eines Freispruchs, einer Einstellung des Verfahrens oder eines (endgültigen) Rücktritts von Verfolgung längstens nach Ablauf von zehn Jahren ab der Entscheidung.
-(3) Nach sechzig Jahren ab den in Abs. 2 angeführten Zeitpunkten sind alle Daten im direkten Zugriff zu löschen.
-(4) Personenbezogene Daten, die ausschließlich auf Grund einer Identitätsfeststellung (§ 118), einer körperlichen Untersuchung (§ 123) oder einer molekulargenetischen Analyse (§ 124) gewonnen wurden, dürfen nur solange verwendet werden, als wegen der Art der Ausführung der Tat, der Persönlichkeit der betroffenen Person oder auf Grund anderer Umstände zu befürchten ist, dass diese Person eine strafbare Handlung mit nicht bloß leichten Folgen begehen werde. Wird der Angeklagte rechtskräftig freigesprochen oder das Ermittlungsverfahren ohne Vorbehalt späterer Verfolgung eingestellt, so sind diese Daten zu löschen. Die §§ 73 und 74 SPG bleiben hievon unberührt.
+(3) Nach sechzig Jahren ab den in Abs. 2 angeführten Zeitpunkten sind alle personenbezogenen Daten im direkten Zugriff zu löschen.
+(4) Personenbezogene Daten, die ausschließlich auf Grund einer Identitätsfeststellung (§ 118), einer körperlichen Untersuchung (§ 123) oder einer molekulargenetischen Analyse (§ 124) gewonnen wurden, dürfen nur solange verarbeitet werden, als wegen der Art der Ausführung der Tat, der Persönlichkeit der betroffenen Person oder auf Grund anderer Umstände zu befürchten ist, dass diese Person eine strafbare Handlung mit nicht bloß leichten Folgen begehen werde. Wird der Angeklagte rechtskräftig freigesprochen oder das Ermittlungsverfahren ohne Vorbehalt späterer Verfolgung eingestellt, so sind diese personenbezogenen Daten zu löschen. Die §§ 73 und 74 SPG bleiben hievon unberührt.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 71/2014)
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40164017","since":"2014-11-01","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 76","id":"NOR40202487","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **2. Abschnitt**
 **Amts- und Rechtshilfe, Akteneinsicht**
@@ -872,8 +872,8 @@ aufzuheben.
 (2) Ersuchen von kriminalpolizeilichen Behörden, Staatsanwaltschaften und Gerichten, die sich auf Straftaten einer bestimmten Person beziehen, dürfen mit dem Hinweis auf bestehende gesetzliche Verpflichtungen zur Verschwiegenheit oder darauf, dass es sich um automationsunterstützt verarbeitete personenbezogene Daten handelt, nur dann abgelehnt werden, wenn entweder diese Verpflichtungen ausdrücklich auch gegenüber Strafgerichten auferlegt sind oder wenn der Beantwortung überwiegende öffentliche Interessen entgegenstehen, die im Einzelnen anzuführen und zu begründen sind.
 (2a) Wird einem Ersuchen einer Staatsanwaltschaft um Amts- oder Rechtshilfe von einem ersuchten Gericht nicht oder nicht vollständig entsprochen, so hat das dem ersuchten Gericht übergeordnete Oberlandesgericht auf Antrag der Staatsanwaltschaft ohne vorhergehende mündliche Verhandlung über die Rechtsmäßigkeit der unterlassenen Amts- oder Rechtshilfe oder über den sonstigen Gegenstand der Meinungsverschiedenheit zu entscheiden.
 (3) Auf den Verkehr mit ausländischen Behörden sind völkerrechtliche Verträge, das Auslieferungs- und Rechtshilfegesetz, das Bundesgesetz über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union sowie das Polizeikooperationsgesetz anzuwenden.
-(4) Eine Übermittlung von nach diesem Gesetz ermittelten personenbezogenen Daten setzt eine ausdrückliche gesetzliche Ermächtigung sowie die Zulässigkeit deren Verwendung in einem Strafverfahren als Beweis voraus. Sie hat zu unterbleiben, wenn im Einzelfall schutzwürdige Geheimhaltungsinteressen (§§ 1 Abs. 1, 8 und 9 DSG 2000) die mit der Übermittlung verfolgten Zwecke überwiegen. Darüber hinaus dürfen
-- 1. Daten, die durch eine körperliche Untersuchung, eine molekulargenetische Untersuchung (§§ 123, 124) oder eine Ermittlungsmaßnahme nach dem 4. bis 6. Abschnitt des 8. Hauptstücks ermittelt worden sind, nur
+(4) Eine Übermittlung von nach diesem Gesetz ermittelten personenbezogenen Daten setzt eine ausdrückliche gesetzliche Ermächtigung sowie die Zulässigkeit deren Verwendung in einem Strafverfahren als Beweis voraus. Sie hat zu unterbleiben, wenn im Einzelfall schutzwürdige Geheimhaltungsinteressen (§ 1 Abs. 1 DSG) die mit der Übermittlung verfolgten Zwecke überwiegen. Darüber hinaus dürfen
+- 1. personenbezogene Daten, die durch eine körperliche Untersuchung, eine molekulargenetische Untersuchung (§§ 123, 124) oder eine Ermittlungsmaßnahme nach dem 4. bis 6. Abschnitt des 8. Hauptstücks ermittelt worden sind, nur
   - a) an Staatsanwaltschaften und Gerichte für Zwecke der Strafrechtspflege,
   - b) an Sicherheitsbehörden außer im Fall des § 124 Abs. 5 für Zwecke der Sicherheitspolizei, soweit dies für die Abwehr mit beträchtlicher Strafe bedrohter Handlungen (§ 17 SPG) sowie die Abwehr erheblicher Gefahren für Leben, Leib oder Freiheit einer Person oder für erhebliche Sach- und Vermögenswerte erforderlich ist, sowie
   - c) an Gerichte und andere Behörden für Zwecke der Durchführung von Verfahren wegen durch die Straftat verwirklichter Disziplinarvergehen oder aus dieser Tat abgeleiteter zivilrechtlicher Ansprüche;
@@ -898,11 +898,14 @@ aufzuheben.
 Die Bestimmungen der §§ 138 Abs. 5 und 139 gelten für diese Anordnung sinngemäß.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40105153","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 77","id":"NOR40202488","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Akteneinsicht**
 § 77. (1) Im Falle begründeten rechtlichen Interesses haben Staatsanwaltschaften und Gerichte auch außer den in diesem Gesetz besonders bezeichneten Fällen Einsicht in die ihnen vorliegenden Ergebnisse eines Ermittlungs- oder Hauptverfahrens zu gewähren, soweit dem nicht überwiegende öffentliche oder private Interessen entgegenstehen.
-(2) Zum Zweck einer nicht personenbezogenen Auswertung für wissenschaftliche Arbeiten oder vergleichbare, im öffentlichen Interesse liegende Untersuchungen können die Staatsanwaltschaften, die Vorsteher der Gerichte und das Bundesministerium für Justiz auf Ersuchen der Leiter anerkannter wissenschaftlicher Einrichtungen die Einsicht in Akten eines Verfahrens, die Herstellung von Abschriften (Ablichtungen) und die Übermittlung von Daten aus solchen bewilligen.
+(2) Zum Zweck einer nicht personenbezogenen Auswertung für wissenschaftliche oder historische Forschungszwecke, statistische Zwecke oder vergleichbare, im öffentlichen Interesse liegende Untersuchungen können die Staatsanwaltschaften, die Leiter der Gerichte und das Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz auf Ersuchen der Leiter anerkannter wissenschaftlicher Einrichtungen die Übermittlung personenbezogener Daten durch Erteilung von Auskünften, Einsicht in Akten eines Verfahrens und Herstellung von Abschriften (Ablichtungen) bewilligen, soweit
+- 1. eine Pseudonymisierung personenbezogener Daten nicht oder nur mit einem unverhältnismäßigen Aufwand möglich ist und
+- 2. das öffentliche Interesse an der Forschungsarbeit das schutzwürdige Geheimhaltungsinteresse der betroffenen Personen (§ 1 Abs. 1 DSG) erheblich überwiegt.
+§§ 43 und 44 DSG sind nicht anwendbar.
 (3) § 54 ist sinngemäß anzuwenden.
 
 ## § 78
@@ -1381,13 +1384,13 @@ erforderlich scheint.
 (6) Kredit- oder Finanzinstitute und ihre Mitarbeiter sind verpflichtet, die Auskünfte zu erteilen sowie die Urkunden und Unterlagen einsehen zu lassen und herauszugeben. Dies hat auf einem elektronischen Datenträger in einem allgemein gebräuchlichen Dateiformat zu erfolgen, wenn zur Führung der Geschäftsverbindung automationsunterstützte Datenverarbeitung verwendet wird. Einer Beschwerde des Kredit- oder Finanzinstituts gegen die gerichtliche Bewilligung kommt aufschiebende Wirkung zu. Wird einem Einspruch wegen Rechtsverletzung oder einer Beschwerde Folge gegeben, so gilt § 89 Abs. 4. Eine Durchsuchung des Kredit- oder Finanzinstituts bedarf stets einer Anordnung der Staatsanwaltschaft auf Grund einer gerichtlichen Bewilligung. §§ 110 Abs. 4 und 111 Abs. 3 sind anzuwenden.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40050576","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 117","id":"NOR40202492","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **2. Abschnitt**
 **Identitätsfeststellung, Durchsuchung von Orten und Gegenständen, Durchsuchung von Personen, körperliche Untersuchung und molekulargenetische Untersuchung**
 **Definitionen**
 § 117. Im Sinne dieses Gesetzes ist
-- 1. „Identitätsfeststellung“ die Ermittlung und Feststellung von Daten (§ 4 Z 1 DSG 2000), die eine bestimmte Person unverwechselbar kennzeichnen,
+- 1. „Identitätsfeststellung“ die Ermittlung und Feststellung von Daten (§ 36 Abs. 2 Z 1 DSG), die eine bestimmte Person unverwechselbar kennzeichnen,
 - 2. „Durchsuchung von Orten und Gegenständen“ das Durchsuchen
   - a. eines nicht allgemein zugänglichen Grundstückes, Raumes, Fahrzeuges oder Behältnisses,
   - b. einer Wohnung oder eines anderen Ortes, der durch das Hausrecht geschützt ist, und darin befindlicher Gegenstände,
@@ -1651,35 +1654,35 @@ ist sie nur dann zulässig, wenn der Verdacht einer vorsätzlich begangenen Stra
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 204/2013)
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40181037","since":"2016-06-01","amended_by":"BGBl. I Nr. 26/2016"} -->
+<!-- {"label":"§ 141","id":"NOR40202499","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **6. Abschnitt**
 **Automationsunterstützter Datenabgleich**
 **Datenabgleich**
-§ 141. (1) Im Sinne dieses Gesetzes ist „Datenabgleich“ der automationsunterstützte Vergleich von Daten (§ 4 Z 1 DSG 2000) einer Datenanwendung, die bestimmte, den mutmaßlichen Täter kennzeichnende oder ausschließende Merkmale enthalten, mit Daten einer anderen Datenanwendung, die solche Merkmale enthalten, um Personen festzustellen, die auf Grund dieser Merkmale als Verdächtige in Betracht kommen.
+§ 141. (1) Im Sinne dieses Gesetzes ist „Datenabgleich“ der automationsunterstützte Vergleich von Daten (§ 36 Abs. 2 Z 1 DSG) einer Datenverarbeitung, die bestimmte, den mutmaßlichen Täter kennzeichnende oder ausschließende Merkmale enthalten, mit Daten einer anderen Datenverarbeitung, die solche Merkmale enthalten, um Personen festzustellen, die auf Grund dieser Merkmale als Verdächtige in Betracht kommen.
 (2) Datenabgleich ist zulässig, wenn die Aufklärung eines Verbrechens (§ 17 Abs. 1 StGB) ansonsten wesentlich erschwert wäre und nur solche Daten einbezogen werden, die Gerichte, Staatsanwaltschaften und Sicherheitsbehörden für Zwecke eines bereits anhängigen Strafverfahrens oder sonst auf Grund bestehender Bundes- oder Landesgesetze ermittelt oder verarbeitet haben.
 (3) Sofern die Aufklärung eines mit mehr als zehn Jahren Freiheitsstrafe bedrohten Verbrechens oder eines Verbrechens nach § 278a oder § 278b StGB ansonsten aussichtslos oder wesentlich erschwert wäre, ist es zulässig, in einen Datenabgleich auch Daten, die Gerichten und Staatsanwaltschaften sowie der Kriminalpolizei nach § 76 Abs. 2 zu übermitteln sind, und Daten über Personen einzubeziehen, die von einem bestimmten Unternehmen bestimmte Waren oder Dienstleistungen bezogen haben oder die Mitglieder von Personenvereinigungen des Privatrechts oder von juristischen Personen des Privatrechts oder des öffentlichen Rechts sind.
-(4) Sensible Daten (§ 4 Z 2 DSG 2000) dürfen in einen Datenabgleich nicht einbezogen werden. Dies gilt nicht für Daten über die Staatsangehörigkeit, Daten zur tatbildmäßigen Bezeichnung einer Tätergruppe sowie für Daten, die Staatsanwaltschaften oder Sicherheitsbehörden durch erkennungsdienstliche Maßnahmen, durch Durchsuchung einer Person, durch körperliche Untersuchung oder durch molekulargenetische Analyse rechtmäßig ermittelt haben, sofern diese Daten ausschließlich für einen Datenabgleich nach Abs. 2 verwendet werden. Daten von Personenvereinigungen, deren Zweck in unmittelbarem Zusammenhang mit einem der besonders geschützten Merkmale steht, dürfen in einen Datenabgleich in keinem Fall einbezogen werden.
+(4) Besondere Kategorien personenbezogener Daten (§ 39 DSG) dürfen in einen Datenabgleich nicht einbezogen werden. Dies gilt nicht für Daten über die Staatsangehörigkeit, Daten zur tatbildmäßigen Bezeichnung einer Tätergruppe sowie für Daten, die Staatsanwaltschaften oder Sicherheitsbehörden durch erkennungsdienstliche Maßnahmen, durch Durchsuchung einer Person, durch körperliche Untersuchung oder durch molekulargenetische Analyse rechtmäßig ermittelt haben, sofern diese Daten ausschließlich für einen Datenabgleich nach Abs. 2 verwendet werden. Daten von Personenvereinigungen, deren Zweck in unmittelbarem Zusammenhang mit einem der besonders geschützten Merkmale steht, dürfen in einen Datenabgleich in keinem Fall einbezogen werden.
 
 ## § 142
-<!-- {"label":"§ 142","id":"NOR40181038","since":"2016-06-01","amended_by":"BGBl. I Nr. 26/2016"} -->
+<!-- {"label":"§ 142","id":"NOR40202500","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Durchführung**
 § 142. (1) Der Datenabgleich ist von der Staatsanwaltschaft auf Grund einer gerichtlichen Bewilligung anzuordnen. Die Staatsanwaltschaft oder die Kriminalpolizei hat dieses Ergebnis des Datenabgleichs, soweit es für das Verfahren von Bedeutung ist, in Schriftform zu übertragen.
 (2) Die Anordnung des Datenabgleichs sowie ihre gerichtliche Bewilligung haben außer den in § 102 Abs. 2 genannten Angaben zu enthalten:
 - 1. die Bezeichnung jener Merkmale, nach deren Übereinstimmung gesucht wird,
-- 2. die Datenanwendung (§ 4 Z 7 DSG 2000) und jene ihrer Daten, welche die gesuchten Merkmale enthalten,
-- 3. die zur Datenübermittlung verpflichteten Auftraggeber (§ 4 Z 4 DSG 2000).
+- 2. die Datenverarbeitung und jene ihrer Daten, welche die gesuchten Merkmale enthalten,
+- 3. die zur Datenübermittlung verpflichteten Verantwortlichen.
 (3) Eine Anordnung nach Abs. 2 ist samt ihrer gerichtlichen Bewilligung der Datenschutzbehörde und allen Personen zuzustellen, welche durch den Datenabgleich ausgeforscht werden; die Zustellung an die ausgeforschten Personen kann jedoch aufgeschoben werden, solange durch sie der Zweck dieses oder eines anderen bereits anhängigen Strafverfahrens gefährdet wäre.
 (4) Der Datenschutzbehörde steht gegen die gerichtliche Bewilligung einer Anordnung gemäß Abs. 2 das Rechtsmittel der Beschwerde gemäß § 87 zu.
 (5) Wird einer Beschwerde gegen die Bewilligung einer Anordnung Folge gegeben oder die Anordnung des automationsunterstützten Datenabgleichs aus anderen Gründen widerrufen, so ist zugleich anzuordnen, dass alle in den Datenabgleich einbezogenen und alle durch ihn gewonnenen Daten zu vernichten und personenbezogene Daten, die auf andere Datenträger übertragen wurden, unverzüglich zu löschen sind. Gleiches gilt, wenn der automationsunterstützte Datenabgleich ergibt, dass die Merkmale auf keine Person zutreffen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40050602","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 143","id":"NOR40202501","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Mitwirkungspflicht**
-§ 143. (1) Jeder Auftraggeber einer Datenanwendung, deren Daten in einen Abgleich nach § 141 einbezogen werden sollen, ist verpflichtet, die Datenanwendung auf die gesuchten Merkmale hin zu durchsuchen und alle Daten, die diese Merkmale enthalten, auf einem elektronischen Datenträger in einem allgemein gebräuchlichen Dateiformat zu übermitteln. Hierbei hat er sich neben den gesuchten Merkmalen auf die Übermittlung der Namen, der Geburtsdaten und der Anschriften zu beschränken. Danach hat er allfällige Ergebnisse des Suchvorganges zu vernichten und – abweichend von den §§ 14 Abs. 2 Z 7 und Abs. 3 bis 4 DSG 2000 – lediglich die Daten der Übermittlung und die Anordnung nach Abs. 2 zu protokollieren.
-(2) Die Verpflichtung nach Abs. 1 hat die Staatsanwaltschaft dem Auftraggeber mit gesonderter Anordnung aufzutragen; diese Anordnung hat die entsprechende gerichtliche Bewilligung anzuführen. Die §§ 93 Abs. 2 und 112 sowie die Bestimmungen über die Durchsuchung gelten sinngemäß.
+§ 143. (1) Jeder Verantwortliche einer Datenverarbeitung, deren Daten in einen Abgleich nach § 141 einbezogen werden sollen, ist verpflichtet, die Datenverarbeitung auf die gesuchten Merkmale hin zu durchsuchen und alle Daten, die diese Merkmale enthalten, auf einem elektronischen Datenträger in einem allgemein gebräuchlichen Dateiformat zu übermitteln. Hierbei hat er sich neben den gesuchten Merkmalen auf die Übermittlung der Namen, der Geburtsdaten und der Anschriften zu beschränken. Danach hat er allfällige Ergebnisse des Suchvorganges zu vernichten und – abweichend von den § 50 Abs. 1 und 2 DSG – lediglich die Daten der Übermittlung und die Anordnung nach Abs. 2 zu protokollieren.
+(2) Die Verpflichtung nach Abs. 1 hat die Staatsanwaltschaft dem Verantwortlichen mit gesonderter Anordnung aufzutragen; diese Anordnung hat die entsprechende gerichtliche Bewilligung anzuführen. Die §§ 93 Abs. 2 und 112 sowie die Bestimmungen über die Durchsuchung gelten sinngemäß.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40128444","since":"2012-04-01","amended_by":"BGBl. I Nr. 33/2011"} -->

@@ -316,7 +316,7 @@ Ist ein Gericht aus einem der im §. 19 vorgesehenen Gründe an der Ausübung de
 (3) Um die Aufnahme eines Beweises darf ein Landes- oder Handelsgericht ein Bezirksgericht seines Sprengels nur dann ersuchen, wenn der Aufnahme des Beweises durch das erkennende Gericht unübersteigliche Hindernisse entgegenstehen oder sie unverhältnismäßige Kosten verursachen würde.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12020814","since":"1989-01-01","amended_by":"BGBl. Nr. 291/1988"} -->
+<!-- {"label":"§ 37","id":"NOR40202969","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Rechtshilfe auf Ersuchen inländischer Gerichte.**
 **§. 37.**
@@ -325,6 +325,13 @@ Ist ein Gericht aus einem der im §. 19 vorgesehenen Gründe an der Ausübung de
 (3) Das Ersuchen ist abzulehnen, wenn der ersuchte Richter zu der betreffenden Handlung örtlich unzuständig ist.
 (4) Wird ein Rechtshilfeersuchen an ein unzuständiges Gericht gerichtet und ist diesem die Bestimmung des zuständigen Gerichtes möglich, so hat es das Ersuchen an dieses weiterzuleiten. Hiebei ist der Abs. 5 sinngemäß anzuwenden.
 (5) Wären in einer Gemeinde für mehrere Amtshandlungen in derselben Rechtssache verschiedene Bezirksgerichte zuständig, so hat alle Amtshandlungen dasjenige Bezirksgericht vorzunehmen, das das ersuchende Gericht auswählt; bei dieser Auswahl hat es nach den Grundsätzen des § 36 Abs. 1 vorzugehen.
+(6) Wird einem Ersuchen auf Rechtshilfe eines inländischen Gerichts nicht oder nicht vollständig entsprochen oder entstehen sonstige Meinungsverschiedenheiten, so ist § 40 sinngemäß anzuwenden; zur Entscheidung ist das beiden Gerichten übergeordnete Gericht berufen.
+
+## § 37a
+<!-- {"label":"§ 37a","id":"NOR40202970","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**Amtshilfe auf Ersuchen inländischer Verwaltungsbehörden**
+§ 37a. Gerichte sind nur insoweit zur Amtshilfe durch Übermittlung von Gerichtsakten oder von Teilen dieser an Verwaltungsbehörden verpflichtet, als die Übermittlung auf einer ausdrücklichen gesetzlichen Grundlage beruht und ihr nicht im konkreten Fall besondere Rechtsvorschriften entgegenstehen. Die ersuchende Behörde hat die gesetzliche Grundlage für die Übermittlung anzuführen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12020815","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->

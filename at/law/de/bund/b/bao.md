@@ -420,12 +420,12 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 - d) soweit sie nach § 48b Abs. 3 befugt ist.
 
 ## § 48b
-<!-- {"label":"§ 48b","id":"NOR40192198","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 48b","id":"NOR40202623","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 48b. (1) Die Abgabenbehörden sind verpflichtet, von ihnen aufgegriffene Umstände über Personen, die unter § 4 Abs. 4 oder 5 ASVG fallen könnten, im Wege des Austausches von Nachrichten für Zwecke der Durchführung des Versicherungs-, Melde- und Beitragswesens den örtlich zuständigen Gebietskrankenkassen mitzuteilen.
 (2) Die Abgabenbehörden sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu einem begründeten Verdacht gelangen, dass eine Übertretung arbeitsrechtlicher, sozialversicherungsrechtlicher, gewerberechtlicher oder berufsrechtlicher Vorschriften oder eine Übertretung der vorgeschriebenen Auflagen für die Zulassung oder Bewilligung einer Probe- oder Überstellungsfahrt oder eine widerrechtliche Verwendung von Kraftfahrzeugen und Anhängern mit ausländischem Kennzeichen vorliegt.
   - (3) 1. Der Bundesminister für Finanzen ist zur Übermittlung des bei der Stammzahlenregisterbehörde gemäß § 10 Abs. 2 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016, angeforderten verschlüsselten bereichsspezifischen Personenkennzeichens Zustellungen (vbPK-ZU) an
-    - a) einen Auftraggeber des öffentlichen Bereichs (§ 5 Abs. 2 des Datenschutzgesetzes 2000),
+    - a) einen Verantwortlichen des öffentlichen Bereichs (§ 26 Abs. 1 des Datenschutzgesetzes, BGBl. I Nr. 165/1999 – DSG),
     - b) einen zugelassenen Zustelldienst (§ 30 des Zustellgesetzes – ZustG),
     - c) ein Unternehmen, das einen Universaldienst (§ 3 Z 4 des Postmarktgesetzes, BGBl. I Nr. 123/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2015) betreibt, und
     - d) einen Betreiber eines Anzeigemoduls (§ 37b ZustG)
@@ -440,6 +440,60 @@ berechtigt. Voraussetzung dafür ist, dass der Bundesminister für Finanzen zur 
 § 48c. Für Landes- und Gemeindeabgaben gilt Folgendes:
 - 1. § 48a gilt auch für in einem abgabenrechtlichen Verwaltungsstrafverfahren anvertraute oder zugänglich gewordene Verhältnisse oder Umstände sowie für den Inhalt von Akten eines abgabenrechtlichen Verwaltungsstrafverfahrens. Die Offenbarung oder Verwertung nach § 48a Abs. 4 ist weiters zulässig, wenn sie der Durchführung eines abgabenrechtlichen Verwaltungsstrafverfahrens dient.
 - 2. Für Abgabenbehörden der Länder und Gemeinden gilt § 48b nicht.
+
+## § 48d
+<!-- {"label":"§ 48d","id":"NOR40202628","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**F. Datenschutz**
+§ 48d. (1) Die ganz oder teilweise automatisierte sowie die nichtautomatisierte Verarbeitung personenbezogener Daten durch eine Abgabenbehörde ist zulässig, wenn sie für Zwecke der Abgabenerhebung oder sonst zur Erfüllung ihrer Aufgaben oder in Ausübung öffentlicher Gewalt, die ihr übertragen wurde, erforderlich ist.
+(2) Die Verarbeitung besonderer Kategorien personenbezogener Daten im Sinne des Art. 9 Abs. 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1 (im Folgenden: DSGVO), durch eine Abgabenbehörde ist zulässig, wenn die Voraussetzungen des Abs. 1 und ein erhebliches öffentliches Interesse im Sinne des Art. 9 Abs. 2 lit. g DSGVO vorliegen.
+
+## § 48e
+<!-- {"label":"§ 48e","id":"NOR40202629","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+§ 48e. (1) Die Pflicht der Abgabenbehörde, die betroffene Person gemäß Art. 14 Abs. 1 und 2 DSGVO über die Erhebung oder gemäß Art. 13 Abs. 3 oder Art. 14 Abs. 4 DSGVO über die beabsichtigte Weiterverarbeitung personenbezogener Daten zu informieren, besteht zusätzlich zu den in Art. 13 Abs. 4 und Art. 14 Abs. 5 DSGVO genannten Ausnahmen nicht, wenn durch die Erteilung der Information
+- 1. die ordnungsgemäße Erfüllung der Aufgaben der Abgabenbehörde oder ein Finanzstrafverfahren oder ein abgabenrechtliches Verwaltungsstrafverfahren gefährdet würde und das Interesse an der Nichterteilung der Information die Interessen der betroffenen Person überwiegt, insbesondere weil die Erteilung der Information
+  - a) jemanden in die Lage versetzen könnte, die Abgabenbehörde bei der Erfüllung ihrer Aufgaben zu beeinträchtigen, oder
+  - b) Rückschlüsse auf die Ausgestaltung automationsunterstützter Risikomanagementsysteme zulassen könnte oder
+  - c) Rückschlüsse auf geplante Ermittlungs-, Kontroll-, Überwachungs- oder Prüfungsmaßnahmen zulassen könnte
+und damit die Ermittlung der tatsächlichen und rechtlichen Verhältnisse, die für die Abgabepflicht und die Erhebung der Abgaben wesentlich sind, maßgeblich erschwert würde oder
+- 2. die öffentliche Sicherheit oder Ordnung gefährdet würde oder
+- 3. der Rechtsträger der Abgabenbehörde in der Geltendmachung, Ausübung oder Verteidigung zivilrechtlicher Ansprüche oder in der Verteidigung gegen ihn geltend gemachter zivilrechtlicher Ansprüche beeinträchtigt würde und die Abgabenbehörde nach dem Zivilrecht nicht zur Information verpflichtet ist oder
+- 4. im Falle einer Offenbarung von personenbezogenen Daten
+  - a) zum Zweck der Durchführung eines Abgabenverfahrens, eines Finanzstrafverfahrens, eines abgabenrechtlichen Verwaltungsstrafverfahrens oder eines Monopolverfahrens oder
+  - b) auf Grund einer gesetzlichen Verpflichtung oder
+  - c) im zwingenden öffentlichen Interesse
+der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
+- 5. gesetzliche Verpflichtungen zur Verschwiegenheit verletzt würden oder
+- 6. überwiegende berechtigte Interessen Dritter geschädigt würden.
+(2) Fällt der Grund für die Nichterteilung der Information weg, ist die Erteilung der Information ohne unnötigen Aufschub nachzuholen, sofern das nicht unmöglich oder mit einem unverhältnismäßigen Aufwand verbunden ist.
+
+## § 48f
+<!-- {"label":"§ 48f","id":"NOR40202630","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+§ 48f. (1) Das Recht der betroffenen Person auf Auskunft gemäß Art. 15 DSGVO besteht gegenüber einer Abgabenbehörde nicht, soweit
+- 1. die betroffene Person nach § 48e Abs. 1 Z 1 bis 6 nicht zu informieren ist oder
+- 2. die betroffene Person am Auskunftsverfahren nicht gemäß Abs. 3 mitwirkt.
+(2) Soweit personenbezogene Daten in einem Akt enthalten sind, besteht für die betroffene Person das Recht auf Auskunft gemäß Art. 15 DSGVO ausschließlich nach Maßgabe des § 90. Für das Verfahren der Einsicht- oder Abschriftnahme (einschließlich deren Verweigerung) gelten die Regelungen dieses Bundesgesetzes.
+(3) Die betroffene Person hat am Auskunftsverfahren gemäß Art. 15 DSGVO in dem ihr zumutbaren Ausmaß mitzuwirken, um ungerechtfertigten oder unverhältnismäßigen Aufwand bei der Abgabenbehörde zu vermeiden. Insbesondere hat sie zu präzisieren, auf welche Informationen oder Verarbeitungsvorgänge sich ihr Auskunftsersuchen bezieht, wenn von der Auskunftserteilung eine große Menge personenbezogener Daten erfasst wäre oder dies aus sonstigen Gründen erforderlich ist.
+(4) Im Falle der Nichterteilung der Auskunft gemäß Abs. 1 Z 1 hat die Begründung der Unterrichtung der betroffenen Person gemäß Art. 12 Abs. 4 DSGVO soweit zu unterbleiben, als sie dem mit der Nichterteilung der Auskunft verfolgten Zweck zuwiderliefe.
+
+## § 48g
+<!-- {"label":"§ 48g","id":"NOR40202631","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+§ 48g. (1) Das Recht gemäß Art. 16 DSGVO und die Pflicht gemäß Art. 5 Abs. 1 lit. d DSGVO besteht hinsichtlich einer Berichtigung, Aktualisierung oder Vervollständigung von personenbezogenen Daten, die in einem Bescheid, einem Beschluss, einem Erkenntnis oder in einer Selbstberechnung enthalten sind, nur insoweit, als dies in diesem Bundesgesetz oder anderen Abgabenvorschriften vorgesehen ist. Eine allfällige Berichtigung, Aktualisierung oder Vervollständigung hat nach Maßgabe dieses Bundesgesetzes oder anderer Abgabenvorschriften zu erfolgen.
+(2) In den nicht von Abs. 1 erfassten Fällen hat eine Berichtigung, Aktualisierung oder Vervollständigung mittels eines ergänzenden Vermerks zu erfolgen, soweit eine nachträgliche Änderung mit dem Dokumentationszweck unvereinbar ist und in diesem Bundesgesetz oder sonstigen Abgabenvorschriften nicht anderes bestimmt ist. Ist die Berichtigung, Aktualisierung oder Vervollständigung nicht möglich, ist dies zu vermerken.
+(3) Wird die Richtigkeit personenbezogener Daten bestritten und lässt sich bei der Überprüfung der Richtigkeit durch die Abgabenbehörde weder die Richtigkeit noch die Unrichtigkeit der personenbezogenen Daten feststellen, besteht ab diesem Zeitpunkt für die betroffene Person kein Recht mehr auf Einschränkung der Verarbeitung gemäß Art. 18 Abs. 1 lit. a DSGVO.
+
+## § 48h
+<!-- {"label":"§ 48h","id":"NOR40202632","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+§ 48h. Die §§ 48d bis 48g gelten auch für Verantwortliche im Sinn des Art. 4 Z 7 DSGVO, soweit ihnen abgabenrechtliche Aufgaben übertragen wurden, ohne selbst Abgabenbehörde zu sein.
+
+## § 48i
+<!-- {"label":"§ 48i","id":"NOR40202633","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+§ 48i. Sofern gesetzlich nicht ausdrücklich anderes angeordnet ist, sind Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, zumindest drei Jahre lang aufzubewahren.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40104634","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
@@ -691,19 +745,19 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 § 96. Alle schriftlichen Ausfertigungen der Abgabenbehörden müssen die Bezeichnung der Behörde enthalten sowie mit Datum und mit der Unterschrift dessen versehen sein, der die Erledigung genehmigt hat. An die Stelle der Unterschrift des Genehmigenden kann, soweit nicht in Abgabenvorschriften die eigenhändige Unterfertigung angeordnet ist, die Beglaubigung treten, daß die Ausfertigung mit der genehmigten Erledigung des betreffenden Geschäftsstückes übereinstimmt und das Geschäftsstück die eigenhändig beigesetzte Genehmigung aufweist. Ausfertigungen, die mittels automationsunterstützter Datenverarbeitung erstellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung und gelten, wenn sie weder eine Unterschrift noch eine Beglaubigung aufweisen, als durch den Leiter der auf der Ausfertigung bezeichneten Abgabenbehörde genehmigt.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40143748","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 97","id":"NOR40202624","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 97. (1) Erledigungen werden dadurch wirksam, daß sie demjenigen bekanntgegeben werden, für den sie ihrem Inhalt nach bestimmt sind. Die Bekanntgabe erfolgt
 - a) bei schriftlichen Erledigungen, wenn nicht in besonderen Vorschriften die öffentliche Bekanntmachung oder die Auflegung von Listen vorgesehen ist, durch Zustellung;
 - b) bei mündlichen Erledigungen durch deren Verkündung.
 (2) Ist in einem Fall, in dem § 191 Abs. 4 oder § 194 Abs. 5 Anwendung findet, die Rechtsnachfolge (Nachfolge im Besitz) nach Zustellung des Bescheides an den Rechtsvorgänger (Vorgänger) eingetreten, gilt mit der Zustellung an den Rechtsvorgänger (Vorgänger) auch die Bekanntgabe des Bescheides an den Rechtsnachfolger (Nachfolger) als vollzogen.
-(3) An Stelle der Zustellung der schriftlichen Ausfertigung einer behördlichen Erledigung kann deren Inhalt auch telegraphisch oder fernschriftlich mitgeteilt werden. Darüber hinaus kann durch Verordnung des Bundesministers für Finanzen die Mitteilung des Inhalts von Erledigungen auch im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise vorgesehen werden, wobei zugelassen werden kann, daß sich die Behörde einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen darf. In der Verordnung sind technische oder organisatorische Maßnahmen festzulegen, die gewährleisten, daß die Mitteilung in einer dem Stand der Technik entsprechenden sicheren und nachprüfbaren Weise erfolgt und den Erfordernissen des Datenschutzes genügt. Der Empfänger trägt die Verantwortung für die Datensicherheit des mitgeteilten Inhalts der Erledigung im Sinn des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999. § 96 letzter Satz gilt sinngemäß.
+(3) An Stelle der Zustellung der schriftlichen Ausfertigung einer behördlichen Erledigung kann deren Inhalt auch telegraphisch oder fernschriftlich mitgeteilt werden. Darüber hinaus kann durch Verordnung des Bundesministers für Finanzen die Mitteilung des Inhalts von Erledigungen auch im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise vorgesehen werden, wobei zugelassen werden kann, daß sich die Behörde einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen darf. In der Verordnung sind technische oder organisatorische Maßnahmen festzulegen, die gewährleisten, daß die Mitteilung in einer dem Stand der Technik entsprechenden sicheren und nachprüfbaren Weise erfolgt und den Erfordernissen des Datenschutzes genügt. Der Empfänger trägt die Verantwortung für die Datensicherheit des mitgeteilten Inhalts der Erledigung. § 96 letzter Satz gilt sinngemäß.
 
 ## § 97a
-<!-- {"label":"§ 97a","id":"NOR40104649","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 97a","id":"NOR40202625","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 97a. Für Landes- und Gemeindeabgaben gilt abweichend von § 97 Abs. 3 Folgendes:
-- 1. Schriftliche Erledigungen können im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise dann übermittelt werden, wenn die Partei (§ 78) dieser Übermittlungsart ausdrücklich zugestimmt hat. Mit der Zustimmung übernimmt der Empfänger auch die Verantwortung für die Datensicherheit des mitgeteilten Inhalts der Erledigung im Sinn des Datenschutzgesetzes 2000. § 96 letzter Satz gilt sinngemäß.
+- 1. Schriftliche Erledigungen können im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise dann übermittelt werden, wenn die Partei (§ 78) dieser Übermittlungsart ausdrücklich zugestimmt hat. Mit der Zustimmung übernimmt der Empfänger auch die Verantwortung für die Datensicherheit des mitgeteilten Inhalts der Erledigung. § 96 letzter Satz gilt sinngemäß.
 - 2. Eine Übermittlung im Weg automationsunterstützter Datenübertragung oder in jeder anderen technischen Form ist weiters zulässig, wenn die Partei ein Anbringen in derselben Art eingebracht und dieser Übermittlungsart nicht gegenüber der Behörde ausdrücklich widersprochen hat, sofern die Übermittlung spätestens zwei Werktage nach Einlangen des Anbringens erfolgt. § 96 letzter Satz gilt sinngemäß.
 
 ## § 98
@@ -807,7 +861,7 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 § 113. Die Abgabenbehörden haben den Parteien, die nicht durch berufsmäßige Parteienvertreter vertreten sind, auf Verlangen die zur Vornahme ihrer Verfahrenshandlungen nötigen Anleitungen zu geben und sie über die mit ihren Handlungen oder Unterlassungen unmittelbar verbundenen Rechtsfolgen zu belehren; diese Anleitungen und Belehrungen können auch mündlich erteilt werden, worüber erforderlichenfalls ein Aktenvermerk aufzunehmen ist.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40192199","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 114","id":"NOR40202626","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **4. ABSCHNITT.**
 **Allgemeine Bestimmungen über die Erhebung der Abgaben.**
@@ -815,7 +869,7 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 § 114. (1) Die Abgabenbehörden haben darauf zu achten, daß alle Abgabepflichtigen nach den Abgabenvorschriften erfaßt und gleichmäßig behandelt werden, sowie darüber zu wachen, daß Abgabeneinnahmen nicht zu Unrecht verkürzt werden. Sie haben alles, was für die Bemessung der Abgaben wichtig ist, sorgfältig zu erheben und die Nachrichten darüber zu sammeln, fortlaufend zu ergänzen und auszutauschen.
 (2) Hiefür darf eine elektronische Dokumentation angelegt werden (Dokumentationsregister). Diese Dokumentation hat insbesondere Daten betreffend die Identität des Abgabepflichtigen und die Klassifizierung seiner Tätigkeit zu umfassen.
 (3) Die Abgabenbehörde kann Anbringen und andere das Verfahren betreffende Unterlagen mit automationsunterstützter Datenverarbeitung erfassen. Diese Erfassung beeinträchtigt nicht die Beweiskraft, wenn sichergestellt ist, dass die so erfassten Unterlagen nachträglich nicht unbemerkbar verändert werden können.
-(4) Soweit es zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist, dürfen die Abgabenbehörden Daten automationsunterstützt verarbeiten, die ihnen im Rahmen ihrer Zuständigkeit entweder aufgrund gesetzlicher Verpflichtungen oder freiwillig überlassen oder sonst bei Vollziehung von Abgabenvorschriften und der Wahrnehmung ihrer Aufgaben gewonnen werden. Die Verarbeitung von personenbezogenen Daten ist nach dem Grundsatz der Verhältnismäßigkeit nur dann erlaubt, wenn sie zur Verhinderung und zur Aufklärung abgabenrechtlicher Gesetzesverletzungen geeignet, erforderlich und angemessen ist.
+(4) Abgabenbehörden dürfen personenbezogene und nicht personenbezogene Daten für Zwecke des automationsunterstützten Risikomanagements und der Betrugsbekämpfung verarbeiten, soweit dies nach dem Grundsatz der Verhältnismäßigkeit zur Erfüllung ihrer Aufgaben geeignet, erforderlich und angemessen ist.
 
 ## § 115
 <!-- {"label":"§ 115","id":"NOR40196812","since":"2017-09-16","amended_by":"BGBl. I Nr. 136/2017"} -->

@@ -504,7 +504,7 @@ nach dem Tag des Einlangens zu veröffentlichen. Die Gegendarstellung oder nacht
 (4) § 43 Abs. 4 ist mit der Maßgabe anzuwenden, dass insgesamt die Anzahl der abzuliefernden Stücke nicht mehr als fünf betragen darf.
 
 ## § 43b
-<!-- {"label":"§ 43b","id":"NOR40104329","since":"2009-03-01","amended_by":"BGBl. I Nr. 8/2009"} -->
+<!-- {"label":"§ 43b","id":"NOR40201904","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Sammlung und Ablieferung periodischer elektronischer Medien**
 § 43b. (1) Die Österreichische Nationalbibliothek ist höchstens viermal jährlich zur generellen automatisierten Sammlung von Medieninhalten periodischer elektronischer Medien gemäß § 1 Abs. 1 Z 5a lit. b oder c berechtigt, die öffentlich zugänglich und
@@ -531,7 +531,7 @@ nach dem Tag des Einlangens zu veröffentlichen. Die Gegendarstellung oder nacht
 - 4. Medieninhalte, die gemäß Abs. 2 gesammelt oder gemäß Abs. 3 abgeliefert wurden dem Österreichischen Staatsarchiv, wenn diese Medieninhalte unter einer „.gv.at“-Domain abrufbar sind oder der Bund Medieninhaber des betroffenen Mediums ist.
 Die Verordnung gemäß Z 2 und 3 ist vom Bundeskanzler im Einvernehmen mit der Bundesministerin für Unterricht, Kunst und Kultur zu erlassen.
 (8) Die Österreichische Nationalbibliothek kann mit Medieninhabern abweichende Vereinbarungen über die Modalitäten der Ablieferung von Medieninhalten und deren Benützung treffen. Soweit die in Abs. 7 genannten Bibliotheken nicht Vertragspartei einer solchen Vereinbarung sind, findet für sie § 43d Anwendung.
-(9) Das Datenschutzgesetz 2000 und gesetzliche Verschwiegenheitspflichten bleiben durch diese Bestimmung unberührt.
+(9) Gesetzliche Verschwiegenheitspflichten bleiben durch diese Bestimmung unberührt.
 
 ## § 43c
 <!-- {"label":"§ 43c","id":"NOR40104330","since":"2009-03-01","amended_by":"BGBl. I Nr. 8/2009"} -->
