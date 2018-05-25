@@ -32,6 +32,26 @@ language_status: "official"
 - 4. die Durchführungsverordnung (EU) 2015/983 betreffend das Verfahren zur Ausstellung des Europäischen Berufsausweises und die Anwendung des Vorwarnmechanismus gemäß der Richtlinie 2005/36/EG, ABl. Nr. L 159 vom 25.06.2015 S. 27;
 in österreichisches Recht umgesetzt.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40203396","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+**Datenverarbeitung**
+§ 2a. (1) Angehörige des zahnärztlichen Berufs sind ermächtigt, die im Rahmen der Berufsausübung nach den Bestimmungen dieses Bundesgesetzes erforderlichen personenbezogenen Daten zum Zweck
+- 1. der Dokumentation (§ 19),
+- 2. der Auskunftserteilung und Information (§ 20 und § 21 Abs. 5),
+- 3. der Honorarabrechnung (§ 21 Abs. 3)
+unter Einhaltung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, (im Folgenden: DSGVO) und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, zu verarbeiten.
+(2) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern, Organe von Gebietskörperschaften sowie Gerichte sind ermächtigt, soweit dies zur Erfüllung der in diesem Bundesgesetz übertragenen Verpflichtungen erforderlich ist, personenbezogene Daten über Berufsangehörige zum Zweck
+- 1. der Information über gefälschte Berufsqualifikationen (§ 9 Abs. 5 und § 78 Abs. 3),
+- 2. der Führung der Zahnärzteliste (§§ 11 ff.),
+- 3. der Information über die Sperre der Ordinationsstätte (§ 36 Abs. 4),
+- 4. der Information über Berufseinstellung, Entziehung und Wiedererteilung von Berufsberechtigungen sowie Untersagung und Einschränkung der Berufsausübung (§ 43 Abs. 2, § 45 Abs. 2 und 5, § 46, § 47 Abs. 3, § 48 Abs. 2 und 3, § 79 Abs. 5 und 6),
+- 5. der Einholung und Erteilung von Auskünften im Zusammenhang mit EWR-Berufsanerkennungen (§ 78 Abs. 3a),
+- 6. der Information über eine Erwachsenenvertretung für Berufsangehörige (§ 79 Abs. 8)
+unter Einhaltung der DSGVO und des DSG zu verarbeiten und zu übermitteln.
+(3) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 1 und 2 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 DSGVO ausgeschlossen.
+(4) Werden Daten gemäß Abs. 1 und 2 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 DSGVO vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40179797","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
 
@@ -169,7 +189,7 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dien
 (5) Sofern im Rahmen des Verfahrens festgestellt wird, dass der/die Antragsteller/Antragstellerin gefälschte Berufsqualifikationsnachweise verwendet hat, hat die Österreichische Zahnärztekammer die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten, der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40097415","since":"2013-01-01","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 11","id":"NOR40203390","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **4. Abschnitt**
 **Zahnärzteliste**
@@ -207,6 +227,7 @@ in die Zahnärzteliste eintragen lassen. Diese Daten dürfen bei Auskünften aus
 - 2. Angehörigen des Dentistenberufs und
 - 3. außerordentlichen Kammermitgliedern
 zu gliedern.
+(6) Die Daten gemäß Abs. 2 sind bis zum Ablauf von 20 Jahren nach der Streichung aus der Zahnärzteliste aufzubewahren.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40097416","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -307,7 +328,7 @@ aufzuklären.
 (5) Angehörige des zahnärztlichen Berufs haben die Inhalte der Autonomen Honorar-Richtlinien der Österreichischen Zahnärztekammer sowie der Verordnung gemäß Abs. 4 in einer für die Patienten/Patientinnen leicht ersichtlichen Form zugänglich zu machen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40135609","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 19","id":"NOR40203392","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Dokumentationspflicht**
 § 19. (1) Angehörige des zahnärztlichen Berufs sind verpflichtet, Aufzeichnungen über jede zur zahnärztlichen Beratung oder Behandlung übernommene Person, insbesondere über
@@ -320,7 +341,7 @@ zu führen (Dokumentation).
 (3) Die Aufzeichnungen sowie die sonstigen der Dokumentation dienlichen Unterlagen sind mindestens zehn Jahre aufzubewahren.
 (4) Im Falle einer Kassenplanstellen- bzw. Ordinationsstättennachfolge kann der/die Vorgänger/Vorgängerin die Dokumentation seinem/seiner bzw. ihrem/ihrer Nachfolger/Nachfolgerin übergeben; bei Berufseinstellung hat der/die Vorgänger/Vorgängerin die Dokumentation an den/die Nachfolger/Nachfolgerin zu übergeben. Dieser/Diese
 - 1. hat die Dokumentation zu übernehmen und für die der Aufbewahrungspflicht entsprechende Dauer aufzubewahren und
-- 2. darf die Dokumentation nur mit Zustimmung des/der betroffenen Patienten/Patientin zur Erbringung zahnärztlicher Leistungen verwenden.
+- 2. darf die Dokumentation nur mit Einwilligung des/der betroffenen Patienten/Patientin zur Erbringung zahnärztlicher Leistungen verwenden.
 (5) Bei Auflösung der Ordinationsstätte ohne zahnärztlichen/zahnärztliche Nachfolger/Nachfolgerin ist die Dokumentation vom/von der bisherigen Ordinationsstätteninhaber/Ordinationsstätteninhaberin für die der Aufbewahrungspflicht entsprechende Dauer aufzubewahren. Gleiches gilt für die Tätigkeit als Wohnsitzzahnarzt/Wohnsitzzahnärztin.
 (6) Im Falle des Ablebens des/der bisherigen Ordinationsstätteninhabers/Ordinationsstätteninhaberin oder des/der Wohnsitzzahnarztes/Wohnsitzzahnärztin, sofern nicht Abs. 4 Anwendung findet, ist sein/seine Erbe/Erbin oder sonstiger/sonstige Rechtsnachfolger/Rechtsnachfolgerin unter Wahrung des Datenschutzes verpflichtet, die Dokumentation für die der Aufbewahrungspflicht entsprechende Dauer gegen Kostenersatz dem Amt der zuständigen Landesregierung oder einem/einer von diesem Amt benannten Dritten zu übermitteln; dieser/diese unterliegt der dem § 21 entsprechenden Verschwiegenheitspflicht. Im Falle automationsunterstützter Führung der Dokumentation ist diese, falls erforderlich, nach entsprechender Sicherung der Daten auf geeigneten Datenträgern zur Einhaltung der Aufbewahrungspflicht, unwiederbringlich zu löschen; dies gilt auch in allen anderen Fällen, insbesondere nach Ablauf der Aufbewahrungsfrist, in denen die Dokumentation nicht mehr weitergeführt wird.
 
@@ -336,7 +357,7 @@ alle Auskünfte über die von ihnen gesetzten zahnärztlichen Maßnahmen zu erte
 (2) Sie haben anderen Angehörigen der Gesundheitsberufe, die die betroffenen Patienten/Patientinnen behandeln oder pflegen, die für die Behandlung und Pflege erforderlichen Auskünfte über Maßnahmen gemäß Abs. 1 zu erteilen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40070394","since":"2006-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40203393","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Verschwiegenheitspflicht**
 § 21. (1) Angehörige des zahnärztlichen Berufs, ihre Hilfspersonen sowie Studierende der Zahnmedizin sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufs bzw. im Rahmen ihrer praktischen Ausbildung anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet.
@@ -345,11 +366,11 @@ alle Auskünfte über die von ihnen gesetzten zahnärztlichen Maßnahmen zu erte
 - 2. nach gesetzlichen Vorschriften eine Meldung des/der Angehörigen des zahnärztlichen Berufs über den Gesundheitszustand bestimmter Personen vorgeschrieben ist,
 - 3. die Offenbarung des Geheimnisses nach Art und Inhalt zum Schutz höherwertiger Interessen der öffentlichen Gesundheitspflege oder der Rechtspflege unbedingt erforderlich ist oder
 - 4. Mitteilungen oder Befunde des/der Angehörigen des zahnärztlichen Berufs an die Sozialversicherungsträger und Krankenfürsorgeanstalten oder sonstigen Kostenträger in dem Umfang, als dies für den/die Empfänger/Empfängerin zur Wahrnehmung der ihm/ihr übertragenen Aufgaben eine wesentliche Voraussetzung bildet, erforderlich sind.
-(3) Die Verschwiegenheitspflicht besteht auch insoweit nicht, als die für die Honorarabrechnung gegenüber den Krankenversicherungsträgern, Krankenanstalten, sonstigen Kostenträgern oder Patienten/Patientinnen erforderlichen Unterlagen zum Zweck der Abrechnung, auch im automationsunterstützten Verfahren, Dienstleistungsunternehmen überlassen werden. Eine allfällige Speicherung der Daten darf nur erfolgen, wenn die Verpflichtung zur Verschwiegenheit auch für den/die Dienstleister/Dienstleisterin besteht und Betroffene weder bestimmt werden können noch mit hoher Wahrscheinlichkeit bestimmbar sind. Diese anonymen Daten sind ausschließlich mit Zustimmung des/der Auftraggebers/Auftraggeberin an die zuständige Landeszahnärztekammer weiterzugeben.
-(4) Angehörige des zahnärztlichen Berufs sind zur automationsunterstützten Ermittlung und Verarbeitung personenbezogener Daten gemäß § 19 Abs. 1 berechtigt. Die zur Beratung oder Behandlung übernommene Person hat das Recht auf Einsicht, Richtigstellung unrichtiger und Löschung unzulässigerweise verarbeiteter Daten.
-(5) Angehörige des zahnärztlichen Berufs sind zur Übermittlung der Daten gemäß Abs. 4 an
+(3) Die Verschwiegenheitspflicht besteht auch insoweit nicht, als die für die Honorarabrechnung gegenüber den Krankenversicherungsträgern, Krankenanstalten, sonstigen Kostenträgern oder Patienten/Patientinnen erforderlichen Unterlagen zum Zweck der Abrechnung, auch im automationsunterstützten Verfahren, Dienstleistungsunternehmen überlassen werden. Eine allfällige Speicherung der Daten darf nur erfolgen, wenn die Verpflichtung zur Verschwiegenheit auch für den/die Auftragsverarbeiter gemäß Art. 4 Z 8 DSGVO besteht und Betroffene weder bestimmt werden können noch mit hoher Wahrscheinlichkeit bestimmbar sind. Diese Daten sind ausschließlich mit Zustimmung des/der Verantwortlichen gemäß Art. 4 Z 7 DSGVO an die zuständige Landeszahnärztekammer weiterzugeben.
+(Anm.: Abs. 4 aufgehoben durch Art. 31 Z 8, BGBl. I Nr. 37/2018)
+(5) Angehörige des zahnärztlichen Berufs sind zur Übermittlung der Daten gemäß § 19 Abs. 1 an
 - 1. Sozialversicherungsträger und Krankenfürsorgeanstalten in dem Umfang, als diese für den/die Empfänger/Empfängerin zur Wahrnehmung der ihm/ihr übertragenen Aufgaben eine wesentliche Voraussetzung bildet, sowie
-- 2. andere Angehörige von Gesundheitsberufen oder medizinische Einrichtungen, in deren Behandlung oder Pflege der/die Patient/Patientin steht, mit dessen/deren Zustimmung
+- 2. andere Angehörige von Gesundheitsberufen oder medizinische Einrichtungen, in deren Behandlung oder Pflege der/die Patient/Patientin steht, mit dessen/deren Einwilligung
 berechtigt.
 
 ## § 22
