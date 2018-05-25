@@ -278,6 +278,13 @@ Die Geschäftsverteilungsübersicht ist durch Aushang an der Amtstafel zur öffe
 **Tätigkeitsbericht**
 § 24. Das Bundesverwaltungsgericht hat für jedes Geschäftsverteilungsjahr einen Bericht über seine Tätigkeit und die dabei gesammelten Erfahrungen zu verfassen. Der Präsident hat den Entwurf eines Tätigkeitsberichts der Vollversammlung zur Beschlussfassung vorzulegen. Der von der Vollversammlung beschlossene Tätigkeitsbericht ist vom Präsidenten dem Bundeskanzler vorzulegen. Aus Anlass der Vorlage des Tätigkeitsberichtes hat der Präsident dem Bundeskanzler auch über den Bereich der Justizverwaltung zu berichten.
 
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR40201329","since":"2018-05-25","amended_by":"BGBl. I Nr. 22/2018"} -->
+
+**6. Abschnitt**
+**Datenschutz**
+§ 24a. Die §§ 84 und 85 GOG gelten sinngemäß mit der Maßgabe, dass über die Beschwerde wegen behauptete Verletzungen solcher Rechte (Art. 130 Abs. 2a B-VG) ein Senat des Bundesverwaltungsgerichts entscheidet.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40146360","since":"2014-01-01"} -->
 
