@@ -157,6 +157,14 @@ language_status: "official"
 § 16. (1) Die Kosten für die Mediation und eine allfällige Beiziehung von Sachverständigen, Dolmetscherinnen und Dolmetschern sowie sonstigen Fachleuten trägt der Bund nach Maßgabe der von der Bundesministerin bzw. vom Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz zu erlassenden Richtlinien.
 (2) Personen, die einer Einladung des Sozialministeriumservice oder des Mediators/der Mediatorin im Rahmen des Schlichtungsverfahrens nachkommen, haben auf Antrag Anspruch auf die Zeuginnen und Zeugen zustehenden Gebühren (§ 3 des Gebührenanspruchsgesetzes 1975, BGBl. Nr. 136). Die Kosten trägt der Bund.
 
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR40202338","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**Datenschutzbestimmung**
+§ 16a. Das Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz und das Bundesamt für Soziales und Behindertenwesen sind zur Verarbeitung von personenbezogenen Daten im Sinne der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung – DSGVO) betreffend Personen, die über das BGStG beraten werden und Personen, die an einem Schlichtungsverfahren beteiligt sind, ermächtigt, insoweit dies zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben (Durchführung von Schlichtungsverfahren gemäß §§ 14 bis 16 BGStG) eine wesentliche Voraussetzung ist. Personenbezogene Daten dürfen vom Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz und dem Bundesamt für Soziales und Behindertenwesen nur für Zwecke der Schlichtungsverfahren verarbeitet werden. Verpflichtungen, die sich auf Grund anderer Rechtsvorschriften ergeben, bleiben unberührt. Die in Frage kommenden Datenarten sind:
+- 1. personenbezogene Daten betreffend eine Behinderung und
+- 2. personenbezogene Daten und Angaben zu Schlichtungsverfahren gemäß den §§ 14 bis 16 BGStG.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40066754","since":"2006-01-01"} -->
 
