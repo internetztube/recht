@@ -113,10 +113,11 @@ language_status: "official"
 (5) Der Generaldirektor kann im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung unbeschadet seiner Verantwortlichkeit einzelnen Bediensteten Angelegenheiten zur selbständigen Behandlung übertragen. Dabei ist auf die Bedeutung der einzelnen Angelegenheiten gebührend Bedacht zu nehmen. Angelegenheiten, zu deren selbständiger Behandlung ein Bediensteter ermächtigt wurde, sind im Namen des Generaldirektors zu erledigen und zu unterfertigen. § 10 Abs. 3 des Bundesgesetzes über die Zahl, den Wirkungsbereich und die Einrichtung der Bundesministerien (Bundesministeriengesetz 1986 – BMG), BGBl. Nr. 76/1986, gilt sinngemäß.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40146388","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40202706","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Zusammenarbeit mit anderen Behörden**
-§ 10. (1) Soweit es zur Erfüllung der ihr übertragenen Aufgaben notwendig ist und dem keine unionsrechtlichen Verpflichtungen entgegenstehen, ist die Bundeswettbewerbsbehörde berechtigt, unter Bedachtnahme auf schutzwürdige Geheimhaltungsinteressen im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, dem Kartellgericht, dem Kartellobergericht, dem Bundeskartellanwalt, der Wettbewerbskommission, der Europäischen Kommission, Wettbewerbsbehörden anderer Mitgliedstaaten der Europäischen Union und den Regulatoren sämtliche Informationen zur Kenntnis zu bringen und Unterlagen zu übermitteln, die diese zur Erfüllung ihrer Aufgaben benötigen. Sie ist weiters berechtigt, den Bundeskartellanwalt, die Wettbewerbskommission, die Europäische Kommission, die Wettbewerbsbehörden anderer Mitgliedstaaten der Europäischen Union und die Regulatoren um Auskünfte sowie Stellungnahmen zu ersuchen. Sie ist zu diesem Zweck befugt, den genannten Stellen nach den Vorschriften des ersten Satzes sämtliche Informationen zur Kenntnis zu bringen und Unterlagen zu übermitteln, die diese dafür benötigen.
+§ 10. (1) Soweit es zur Erfüllung der ihr übertragenen Aufgaben notwendig ist und dem keine unionsrechtlichen Verpflichtungen entgegenstehen, ist die Bundeswettbewerbsbehörde berechtigt, unter Bedachtnahme auf schutzwürdige Geheimhaltungsinteressen im Sinne des Datenschutzgesetzes, BGBl. I Nr. 165/1999, dem Kartellgericht, dem Kartellobergericht, dem Bundeskartellanwalt, der Wettbewerbskommission, der Europäischen Kommission, Wettbewerbsbehörden anderer Mitgliedstaaten der Europäischen Union und den Regulatoren sämtliche Informationen zur Kenntnis zu bringen und Unterlagen zu übermitteln, die diese zur Erfüllung ihrer Aufgaben benötigen. Sie ist weiters berechtigt, den Bundeskartellanwalt, die Wettbewerbskommission, die Europäische Kommission, die Wettbewerbsbehörden anderer Mitgliedstaaten der Europäischen Union und die Regulatoren um Auskünfte sowie Stellungnahmen zu ersuchen. Sie ist zu diesem Zweck befugt, den genannten Stellen nach den Vorschriften des ersten Satzes sämtliche Informationen zur Kenntnis zu bringen und Unterlagen zu übermitteln, die diese dafür benötigen.
+(1a) Kriminalpolizei, Staatsanwaltschaft und Gerichte sind berechtigt, der Bundeswettbewerbsbehörde sämtliche nach der Strafprozessordnung, insbesondere auch durch Ermittlungsmaßnahmen nach dem 4. bis 6. Abschnitt des 8. Hauptstücks, ermittelte personenbezogene Daten zu übermitteln, die für die Verfolgung von Verstößen gegen das KartG 2005, BGBl. I Nr. 61/2005, und gegen Art. 101 und 102 AEUV notwendig sind.
 (2) Soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist, können Kartellgericht und Kartellobergericht die Bundeswettbewerbsbehörde um die Erteilung von Auskünften sowie die Abgabe von begründeten Stellungnahmen ersuchen.
 (3) Soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist, kann die Bundeswettbewerbsbehörde den Bundeskartellanwalt um Auskünfte ersuchen und in die Akten des Bundeskartellanwaltes Einsicht nehmen.
 (4) Ist der Luftverkehrssektor betroffen, so ist dem Bundesminister für Verkehr, Innovation und Technologie, ist der Medienbereich betroffen, so ist der KommAustria (BGBl. I Nr. 32/2001) Gelegenheit zur Stellungnahme zu geben.
@@ -142,12 +143,14 @@ so hat die Bundeswettbewerbsbehörde dem Bundeskartellanwalt – und, hat sie ei
 (3) Die Bundeswettbewerbsbehörde hat auf ihrer Website unter Angabe der Geschäftszahl den Spruch rechtskräftiger Entscheidungen gemäß den §§ 26 bis 29 KartG 2005 unverzüglich zu veröffentlichen. Die Veröffentlichung kann die Namen des oder der betroffenen Unternehmen und den betroffenen Geschäftszweig enthalten. Wird in einer Entscheidung ein Verstoß gegen Art. 101 AEUV oder § 1 KartG 2005 zwar festgestellt, aber wegen des Vorgehens der Bundeswettbewerbsbehörde nach § 11b Abs. 1 Z 1 lit. a keine Geldbuße verhängt, hat die Veröffentlichung im Fall eines Kronzeugen iSd § 37e Abs. 3 KartG 2005 jedenfalls den Namen des Unternehmens sowie den Hinweis auf seinen Status zu enthalten. Mit dieser Veröffentlichung sieht die Bundeswettbewerbsbehörde in dieser Sache endgültig von einem Antrag auf Geldbuße ab.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40192537","since":"2017-04-25","amended_by":"BGBl. I Nr. 56/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40202707","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Ermittlungen**
 § 11. (1) Die Bundeswettbewerbsbehörde kann nach Maßgabe dieses Bundesgesetzes alle Ermittlungen führen, die ihr zur Wahrnehmung ihrer Aufgaben gemäß diesem Bundesgesetz zukommen. Die im Rahmen von Ermittlungen erlangten Kenntnisse dürfen – sofern nicht eine Berechtigung zur Zusammenarbeit nach § 10 Abs. 1 besteht – nur zu dem mit der Ermittlungshandlung verfolgten Zweck verwertet werden.
 (2) Die Bundeswettbewerbsbehörde ist befugt, sich unter sinngemäßer Anwendung des AVG, BGBl. Nr. 51/1991, Sachverständiger zu bedienen sowie Zeugen und Beteiligte heranzuziehen. Die §§ 7, 9 bis 16, 18 bis 20, 45 Abs. 1 und 2, 46 bis 51, 54, 55, 74 Abs. 1, 75 Abs. 1 und 2 sowie die Abschnitte 4, 5 und 6 des I. Teiles des AVG sind anzuwenden.
-(Anm.: Abs. 3 bis Abs. 7 aufgehoben durch Art. 2 Z 12, BGBl. I Nr. 56/2017)
+(3) Die Bundeswettbewerbsbehörde ist berechtigt, sämtliche personenbezogenen Daten zu verarbeiten, die zur Erreichung ihrer Ziele gemäß § 1 Abs. 1 sowie zur Erfüllung ihrer Aufgaben gemäß § 2 Abs. 1 erforderlich sind.
+(4) Eine Auskunftserteilung gemäß Art. 15 Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 199 vom 4.5.2016 S 1, (im Folgenden: DSGVO) hat zu unterbleiben, soweit dies den Zielen der Bundeswettbewerbsbehörde gemäß § 1 Abs. 1 zuwiderlaufen würde oder dadurch die Erfüllung der der Bundeswettbewerbsbehörde gemäß § 2 Abs. 1 übertragenen Aufgaben beeinträchtigt würde.
+(5) Hinsichtlich der Verarbeitung personenbezogener Daten ist das Widerspruchsrecht gemäß Art. 21 DSGVO insoweit zu beschränken, als dieses Recht die Erreichung der Ziele gemäß § 1 Abs. 1 sowie die Erfüllung der Aufgaben gemäß § 2 Abs. 1 dieses Bundesgesetzes voraussichtlich unmöglich macht oder ernsthaft beeinträchtigt und die Beschränkung notwendig und verhältnismäßig ist. Darüber ist der Betroffene in geeigneter Weise zu informieren.
 
 ## § 11a
 <!-- {"label":"§ 11a","id":"NOR40192538","since":"2017-04-25","amended_by":"BGBl. I Nr. 56/2017"} -->
@@ -221,12 +224,12 @@ Mit der ersten nach außen tretenden Ermittlungshandlung der Bundeswettbewerbsbe
 § 13b. Die Bundeswettbewerbsbehörde kann auf Ersuchen eines nationalen Gerichts eine Stellungnahme im Rahmen eines Schadenersatzverfahrens nach §§ 37a ff. KartG 2005 abgeben, wenn die Bundeswettbewerbsbehörde dies für angebracht hält.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40146393","since":"2013-03-01","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 14","id":"NOR40202708","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Heranziehung der Organe des öffentlichen Sicherheitsdienstes**
 § 14. (1) Die Organe des öffentlichen Sicherheitsdienstes haben der Bundeswettbewerbsbehörde über deren Ersuchen zur Sicherung der Ermittlungen und Hausdurchsuchungen (§§ 11a und 12) im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 (2) Im Rahmen einer Hausdurchsuchung der Bundeswettbewerbsbehörde sind die gemäß Abs. 1 hilfeleistenden Organe des öffentlichen Sicherheitsdienstes auch ermächtigt, die Bundeswettbewerbsbehörde durch die Sicherung von Unterlagen in elektronischer Form zu unterstützen.
-(3) Kriminalpolizei, Staatsanwaltschaft und Gerichte sind berechtigt, der Bundeswettbewerbsbehörde über nach der Strafprozessordnung ermittelte personenbezogene Daten Auskünfte zu erteilen, die für die Erfüllung ihrer gesetzlichen Aufgaben, insbesondere die Durchsetzung des Kartellverbotes gemäß § 1 KartG 2005 und Art. 101 AEUV, relevant sind.
+(Anm.: Abs. 3 aufgehoben durch Art. 62 Z 3, BGBl. I Nr. 32/2018)
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40029450","since":"2002-07-01"} -->
