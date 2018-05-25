@@ -2920,11 +2920,11 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 § 182b. Zur Ermittlung des Aufwandersatzes nach § 319b ASVG für Unterstützungsleistungen nach § 104a hat der Versicherungsträger einen eigenen Rechenkreis und eine nach Einzelfällen aufgegliederte Dokumentation vorzusehen. Der Versicherungsträger hat weiters quartalsmäßig, erstmals zum Stichtag 31. März 2013, der Allgemeinen Unfallversicherungsanstalt eine Aufstellung über die Entwicklung der Krankenstandstage, Krankheitsursachen und Leistungsauszahlungen (Fallmanagement) zu übermitteln. Der Allgemeinen Unfallversicherungsanstalt ist auf Verlangen Einsicht in die Unterlagen zu gewähren.
 
 ## § 183
-<!-- {"label":"§ 183","id":"NOR40027130","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
+<!-- {"label":"§ 183","id":"NOR40203956","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **3. Unterabschnitt**
 **Verwaltungshilfe**
-§ 183. (1) Der Versicherungsträger nach diesem Bundesgesetz und die übrigen Träger der Sozialversicherung (der Hauptverband der österreichischen Sozialversicherungsträger) sind verpflichtet, bei Erfüllung ihrer (seiner) Aufgaben einander zu unterstützen; sie haben insbesondere Ersuchen, die zu diesem Zweck an sie ergehen, im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen und auch unaufgefordert anderen Versicherungsträgern alle Mitteilungen zukommen zu lassen, die für deren Geschäftsbetrieb von Wichtigkeit sind, sowie Anträge und Meldungen fristwahrend weiterzuleiten. Die Verpflichtung zur gegenseitigen Hilfe bezieht sich auch auf die Übermittlung von Daten im Sinne des § 4 des Datenschutzgesetzes 2000 im automationsunterstützten Datenverkehr zwischen den Versicherungsträgern, die zur Durchführung des Melde- und Beitragsverfahrens, zur Erbringung von Leistungen sowie zur Durchsetzung von Ersatzansprüchen notwendig sind.
+§ 183. (1) Der Versicherungsträger nach diesem Bundesgesetz und die übrigen Träger der Sozialversicherung (der Hauptverband der österreichischen Sozialversicherungsträger) sind verpflichtet, bei Erfüllung ihrer (seiner) Aufgaben einander zu unterstützen; sie haben insbesondere Ersuchen, die zu diesem Zweck an sie ergehen, im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen und auch unaufgefordert anderen Versicherungsträgern alle Mitteilungen zukommen zu lassen, die für deren Geschäftsbetrieb von Wichtigkeit sind, sowie Anträge und Meldungen fristwahrend weiterzuleiten. Die Verpflichtung zur gegenseitigen Hilfe bezieht sich auch auf die Übermittlung von personenbezogenen Daten im automationsunterstützten Datenverkehr zwischen den Versicherungsträgern, die zur Durchführung des Melde- und Beitragsverfahrens, zur Erbringung von Leistungen sowie zur Durchsetzung von Ersatzansprüchen notwendig sind.
 (2) Gewährt ein Träger der Unfallversicherung einem Berechtigten, der eine Pension aus der Pensionsversicherung nach diesem Bundesgesetz bezieht, Rente oder Anstaltspflege aus der Unfallversicherung oder treten Änderungen hierin ein, so ist der Versicherungsträger unverzüglich zu benachrichtigen.
 
 ## § 184
@@ -3078,7 +3078,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 § 194b. Der Versicherungsträger hat die §§ 412a bis 412e ASVG sinngemäß anzuwenden. Wird die Pflichtversicherung nach diesem Bundesgesetz vom Krankenversicherungsträger nach dem ASVG und dem Versicherungsträger bejaht (§ 412c Abs. 1 Z 2 ASVG), so hat der Versicherungsträger die Pflichtversicherung nach diesem Bundesgesetz mit Bescheid festzustellen.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR40178473","since":"2017-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 195","id":"NOR40203957","since":"2018-05-25"} -->
 
 **VIERTER TEIL**
 **Aufbau der Verwaltung**
@@ -3101,7 +3101,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 - 10. Verwaltung des Liegenschaftsvermögens der aufgelösten Gewerblichen Selbständigenkrankenkassen, die im Bereich ihres Sprengels ihren Sitz hatten.
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 31/2007)
 (7) Die örtliche Zuständigkeit der Landesstelle richtet sich nach dem Standort des Betriebes bzw. in Ermangelung eines solchen nach dem Wohnsitz des Versicherten.
-(8) Auftraggeber im Sinne des § 4 Z 4 des Datenschutzgesetzes 2000 ist hinsichtlich der im Abs. 5 genannten Aufgaben stets die Hauptstelle des Versicherungsträgers.
+(8) Verantwortlicher im Sinne des Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, ist hinsichtlich der im Abs. 5 genannten Aufgaben stets die Hauptstelle des Versicherungsträgers.
 (9) Die den Landesstellen nach den am 31. Dezember 1993 in Geltung stehenden Satzungsbestimmungen übertragenen Aufgaben gelten ab 1. Jänner 1994 als durch den Vorstand gemäß § 207 Abs. 1 übertragene Obliegenheiten.
 
 ## § 196
@@ -3621,11 +3621,11 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (3) Die Bediensteten sind an die Verschwiegenheitspflicht auch im Verhältnis außer Dienst, im Ruhestand sowie nach Auflösung des Dienstverhältnisses gebunden.
 
 ## § 231a
-<!-- {"label":"§ 231a","id":"NOR40120904","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 231a","id":"NOR40203958","since":"2018-05-25"} -->
 
 **Abschnitt IX**
 **Elektronische Datenverarbeitung**
-§ 231a. Der Versicherungsträger ist insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes 2000 ermächtigt, als dies zur Erfüllung der ihm gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihm gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Bundesgesetzes über Krankenanstalten und Kuranstalten vorgesehenen Kostenbeiträge notwendigen Daten.
+§ 231a. Der Versicherungsträger ist insoweit zur Verarbeitung von personenbezogenen Daten ermächtigt, als dies zur Erfüllung der ihm gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihm gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Bundesgesetzes über Krankenanstalten und Kuranstalten vorgesehenen Kostenbeiträge notwendigen Daten.
 
 ## § 232
 <!-- {"label":"§ 232","id":"NOR12098741","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
