@@ -28,10 +28,11 @@ beschränkt.
 (5) Der Bundesminister für Finanzen wird ermächtigt, die Anteile des Bundes an der Gesellschaft ganz oder teilweise bestmöglich zu veräußern, wobei die Umwandlung in eine überbetriebliche Pensionskasse gemäß § 4 des Pensionskassengesetzes zulässig ist. Im Fall der Veräußerung müssen 25% der Anteile direkt oder indirekt beim Bund verbleiben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12092151","since":"1999-08-01"} -->
+<!-- {"label":"§ 2","id":"NOR40203193","since":"2018-05-25","amended_by":"BGBl. I Nr. 34/2018"} -->
 
 **Datenschutz**
 § 2. Die Übermittlung der zur Erfüllung des Pensionskassengeschäftes notwendigen personenbezogenen Daten an die Gesellschaft ist zulässig.
+(2) Die Gesellschaft ist als Verantwortlicher gemäß Art. 4 Z 7 DSGVO berechtigt, die zur Erfüllung und zum Zweck des Pensionskassengeschäftes erforderlichen personenbezogenen Daten zu verarbeiten sowie sich dazu eines oder mehrerer Auftragsverarbeiter gemäß Art. 4 Z 8 in Verbindung mit Art. 28 DSGVO zu bedienen
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12092152","since":"1999-08-01"} -->
