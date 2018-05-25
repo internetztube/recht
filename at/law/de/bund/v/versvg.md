@@ -165,26 +165,26 @@ zugegangen sind.
 (4) Eine Vereinbarung, durch welche der Versicherer von der Verpflichtung, Verzugszinsen zu zahlen, befreit wird, ist unwirksam.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40189181","since":"2017-01-01","amended_by":"BGBl. I Nr. 112/2016"} -->
+<!-- {"label":"§ 11a","id":"NOR40200785","since":"2018-05-25","amended_by":"BGBl. I Nr. 16/2018"} -->
 
-§ 11a. (1) Der Versicherer darf im Zusammenhang mit Versicherungsverhältnissen, bei welchen der Gesundheitszustand des Versicherten oder eines Geschädigten erheblich ist, personenbezogene Gesundheitsdaten verwenden, soweit dies
+§ 11a. (1) Der Versicherer darf im Zusammenhang mit Versicherungsverhältnissen, bei welchen der Gesundheitszustand des Versicherten oder eines Geschädigten erheblich ist, personenbezogene Gesundheitsdaten verarbeiten, soweit dies
 - 1. zur Beurteilung, ob und zu welchen Bedingungen ein Versicherungsvertrag abgeschlossen oder geändert wird, oder
 - 2. zur Verwaltung bestehender Versicherungsverträge oder
 - 3. zur Beurteilung und Erfüllung von Ansprüchen aus einem Versicherungsvertrag
-unerläßlich ist. Das Verbot der Verwendung von Daten aus genetischen Analysen gemäß § 67 Gentechnikgesetz bleibt unberührt.
+unerläßlich ist. Das Verbot der Verarbeitung von Daten aus genetischen Analysen gemäß § 67 Gentechnikgesetz bleibt unberührt.
 (2) Versicherer dürfen personenbezogene Gesundheitsdaten für die in Abs. 1 genannten Zwecke nur auf folgende Art ermitteln:
 - 1. durch Befragung der Person, die versichert werden soll oder bereits versichert ist, beziehungsweise durch Befragung des Geschädigten oder
 - 2. anhand der vom Versicherungsnehmer oder vom Geschädigten beigebrachten Unterlagen oder
-- 3. durch Auskünfte von Dritten bei Vorliegen einer für den Einzelfall erteilten ausdrücklichen Zustimmung des Betroffenen oder
-- 4. zur Beurteilung und Erfüllung von Ansprüchen aus einem konkreten Versicherungsfall durch Auskünfte von untersuchenden oder behandelnden Ärzten, Krankenanstalten oder sonstigen Einrichtungen der Krankenversorgung oder Gesundheitsvorsorge (Gesundheitsdienstleister) über Diagnose sowie Art und Dauer der Behandlung, sofern der Betroffene der Ermittlung ausdrücklich und in einer gesonderten Erklärung, die er jederzeit widerrufen kann, in geschriebener Form zugestimmt hat, nachdem ihn der Versicherer auf die Möglichkeit einer Einzelzustimmung (Z 3) aufmerksam machte und ihn klar und verständlich über die Folgen der Zustimmung sowie die Verweigerung der Zustimmung und über sein Widerrufsrecht im Falle der Zustimmung belehrte; solche Auskünfte dürfen erst eingeholt werden, nachdem der Betroffene von der beabsichtigten Auskunftserhebung unter Bekanntgabe der konkret nachgefragten Daten sowie des Zweckes der Datenermittlung verständigt und dabei über sein Widerspruchsrecht sowie die Folgen des Widerspruchs klar und verständlich belehrt wurde, und der Datenermittlung nicht binnen 14 Tagen (Einlangen des Widerspruchs) widersprochen hat; oder
-- 5. durch Heranziehung sonstiger, dem Versicherer rechtmäßigerweise bekanntgewordener Daten; diese sind dem Betroffenen mitzuteilen; es steht ihm das Widerspruchsrecht gemäß § 28 Datenschutzgesetz 2000 zu.
+- 3. durch Auskünfte von Dritten bei Vorliegen einer für den Einzelfall erteilten ausdrücklichen Einwilligung des Betroffenen (Art. 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4. 5. 2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22. 11. 2016 S. 72) oder
+- 4. zur Beurteilung und Erfüllung von Ansprüchen aus einem konkreten Versicherungsfall durch Auskünfte von untersuchenden oder behandelnden Ärzten, Krankenanstalten oder sonstigen Einrichtungen der Krankenversorgung oder Gesundheitsvorsorge (Gesundheitsdienstleister) über Diagnose sowie Art und Dauer der Behandlung, sofern der Betroffene seine Einwilligung zu der Ermittlung ausdrücklich und in einer gesonderten Erklärung, die er jederzeit widerrufen kann, in geschriebener Form gegeben hat, nachdem ihn der Versicherer auf die Möglichkeit einer Einwilligung im Einzelfall (Z 3) aufmerksam machte und ihn klar und verständlich über die Folgen der Einwilligung sowie die Verweigerung der Einwilligung und über sein Widerrufsrecht im Falle der Einwilligung belehrte; solche Auskünfte dürfen erst eingeholt werden, nachdem der Betroffene von der beabsichtigten Auskunftserhebung unter Bekanntgabe der konkret nachgefragten Daten sowie des Zweckes der Datenermittlung verständigt und dabei über sein Widerspruchsrecht sowie die Folgen des Widerspruchs klar und verständlich belehrt wurde, und der Datenermittlung nicht binnen 14 Tagen (Einlangen des Widerspruchs) widersprochen hat; oder
+- 5. durch Heranziehung sonstiger, dem Versicherer rechtmäßigerweise bekanntgewordener Daten; diese sind dem Betroffenen mitzuteilen; es steht ihm das Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zu.
 (Anm.: Abs. 3 bis 5 aufgehoben durch BGBl. I Nr. 34/2012)
 
 ## § 11b
-<!-- {"label":"§ 11b","id":"NOR40138477","since":"2012-10-01","amended_by":"BGBl. I Nr. 34/2012"} -->
+<!-- {"label":"§ 11b","id":"NOR40200786","since":"2018-05-25","amended_by":"BGBl. I Nr. 16/2018"} -->
 
 § 11b. (1) Soweit in der Krankheitskostenversicherung Leistungen direkt zwischen dem Versicherer und dem Gesundheitsdienstleister (§ 11a Abs. 2 Z 4) verrechnet werden sollen, bedarf dies eines Auftrags des betroffenen Versicherungsnehmers oder Versicherten. Der Arzt oder der Träger der Einrichtung, dessen oder deren Leistung abgerechnet werden soll, hat den Betroffenen vor Erteilung des Auftrags zur Direktverrechnung darüber zu informieren, dass die in Abs. 2 genannten Daten für Zwecke der Direktverrechnung an den Versicherer zu übermitteln sind. Dabei ist er auch darüber zu belehren, dass er diese Datenübermittlung jederzeit untersagen kann, was zur Folge haben könnte, dass der Versicherer zumindest vorerst die Deckung verweigert und er für diejenigen Leistungen zahlungspflichtig bleibt, die sonst gedeckt wären.
-(2) Erteilt der betroffene Versicherungsnehmer oder Versicherte nach Belehrung (Abs. 1) einen Auftrag zur Direktverrechnung, so darf der Versicherer für Zwecke der Direktverrechnung folgende personenbezogene Gesundheitsdaten des Betroffenen ohne dessen ausdrückliche Zustimmung durch Auskünfte des Gesundheitsdienstleisters ermitteln:
+(2) Erteilt der betroffene Versicherungsnehmer oder Versicherte nach Belehrung (Abs. 1) einen Auftrag zur Direktverrechnung, so darf der Versicherer für Zwecke der Direktverrechnung folgende personenbezogene Gesundheitsdaten des Betroffenen ohne dessen ausdrückliche Einwilligung durch Auskünfte des Gesundheitsdienstleisters ermitteln:
 - 1. zwecks Einholung der Deckungszusage des Versicherers Daten über die Identität des Betroffenen, das Versicherungsverhältnis und die Aufnahmediagnose (Daten zum Grund der stationären Aufnahme oder der ambulanten Behandlung sowie zu der Frage, ob der Behandlung ein Unfall zugrunde liegt);
 - 2. zwecks Abrechung und Überprüfung der Leistungen
   - a. Daten über die erbrachten Behandlungsleistungen (Daten zum Grund einer Behandlung und zu deren Ausmaß) einschließlich des Operationsberichts;
@@ -193,16 +193,16 @@ unerläßlich ist. Das Verbot der Verwendung von Daten aus genetischen Analysen 
 (3) Über das Recht, die Datenermittlung nach Abs. 2 jederzeit zu untersagen, ist der Versicherungsnehmer bereits bei Abschluss des Versicherungsvertrags zu belehren. Die Belehrung ist besonders hervorzuheben.
 
 ## § 11c
-<!-- {"label":"§ 11c","id":"NOR40138478","since":"2012-10-01","amended_by":"BGBl. I Nr. 34/2012"} -->
+<!-- {"label":"§ 11c","id":"NOR40200787","since":"2018-05-25","amended_by":"BGBl. I Nr. 16/2018"} -->
 
-§ 11c. (1) Soweit eine ausdrückliche, den einzelnen Übermittlungsfall betreffende Zustimmung des Betroffenen nach § 11a Abs. 2 Z 3 nicht vorliegt, dürfen Versicherer Gesundheitsdaten für die in § 11a Abs. 1 genannten Zwecke nur an folgende Empfänger übermitteln:
+§ 11c. (1) Soweit eine ausdrückliche, den einzelnen Übermittlungsfall betreffende Einwilligung des Betroffenen nach § 11a Abs. 2 Z 3 nicht vorliegt, dürfen Versicherer Gesundheitsdaten für die in § 11a Abs. 1 genannten Zwecke nur an folgende Empfänger übermitteln:
 - 1. Gesundheitsdienstleister (§ 11a Abs. 2 Z 4),
 - 2. Sozialversicherungsträger, Rückversicherer oder Mitversicherer,
 - 3. andere Versicherer, die bei Abwicklung von Ansprüchen aus einem Versicherungsfall mitwirken,
 - 4. vom Versicherer herangezogene befugte Sachverständige,
 - 5. gewillkürte oder gesetzliche Vertreter des Betroffenen,
 - 6. Gerichte, Staatsanwaltschaften, Verwaltungsbehörden, Schlichtungsstellen und sonstige Einrichtungen der Streitbeilegung und ihre Organe, einschließlich der von ihnen bestellten Sachverständigen.
-(2) Der Versicherer hat auf Verlangen des Versicherungsnehmers oder jedes Versicherten Auskunft über und Einsicht in Gutachten zu geben, die auf Grund einer ärztlichen Untersuchung eines Versicherten erstattet worden sind, wenn die untersuchte Person der Auskunftserteilung oder Einsichtgewährung zustimmt. Auf Verlangen sind den auskunftsberechtigten Personen gegen Aufwandersatz auch Abschriften dieser Gutachten zur Verfügung zu stellen.
+(2) Der Versicherer hat auf Verlangen des Versicherungsnehmers oder jedes Versicherten Auskunft über und Einsicht in Gutachten zu geben, die auf Grund einer ärztlichen Untersuchung eines Versicherten erstattet worden sind, wenn die untersuchte Person in die Auskunftserteilung oder Einsichtgewährung einwilligt. Auf Verlangen sind den auskunftsberechtigten Personen gegen Aufwandersatz auch Abschriften dieser Gutachten zur Verfügung zu stellen.
 
 ## § 11d
 <!-- {"label":"§ 11d","id":"NOR40168843","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
