@@ -51,10 +51,11 @@ zur Folge hat.
 § 3a. Die Verwundetenmedaille kann als Verwundetenmedaille im Inland verliehen werden, wenn ein dem Bundesministerium für Inneres oder einer nachgeordneten Dienstbehörde angehöriger Bediensteter in unmittelbarer Ausübung seiner dienstlichen Pflichten, ausgenommen Ausbildung und Teilnahme an Schulungs- und Übungseinsätzen, eine Körperbeschädigung erleidet, die eine Minderung der Erwerbsfähigkeit durch mindestens 30 Kalendertage zur Folge hat. Auf die Verleihung besteht kein Rechtsanspruch. Die Verleihung obliegt hinsichtlich der im § 1 Abs. 1 lit. b genannten Personen der für den jeweiligen Bediensteten zuständigen Dienstbehörde oder Personalstelle im Bundesministerium für Inneres.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40153512","since":"2013-09-01","amended_by":"BGBl. I Nr. 153/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40203127","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 § 4. (1) Die Verwundetenmedaille besteht aus einem Kleinod und einem Band. Im Falle einer wiederholten Verleihung der Verwundetenmedaille derselben Klasse ist die Zahl der Medaillen auf dem Band der zuletzt verliehenen Medaille durch die entsprechende Zahl färbiger Mittelstreifen ersichtlich zu machen, wobei mehr als vier Medaillen durch fünf Mittelstreifen zu kennzeichnen sind.
 (2) Über die Verleihung der Verwundetenmedaille ist den Personen, denen die Verwundetenmedaille verliehen worden ist, eine Urkunde auszustellen.
+(2a) Der jeweils zuständige Bundesminister und die sonstigen mit der Vollziehung dieses Bundesgesetzes betrauten Behörden dürfen im Zusammenhang mit der Verleihung einer Verwundetenmedaille Grunddaten und Gesundheitsdaten nach § 55a Abs. 1 Z 1 und 2 WG 2001 von Personen, die für eine Verwundetenmedaille in Betracht kommen, verarbeiten, sofern die jeweiligen Daten zur Aufgabenerfüllung erforderlich sind.
 (3) Personen, denen die Verwundetenmedaille verliehen worden ist, sind berechtigt, diese zur Uniform oder zur Zivilkleidung zu tragen. Im Falle einer wiederholten Verleihung der Medaille derselben Klasse darf nur die zuletzt verliehene Medaille getragen werden.
 (4) Die näheren Bestimmungen über die Ausstattung und die Art des Tragens der Verwundetenmedaille sind hinsichtlich der Verwundetenmedaille,
 - a) die an Personen, die dem Bundesheer angehören oder angehört haben, zu verleihen ist, durch eine Verordnung des Bundesministers für Landesverteidigung,
