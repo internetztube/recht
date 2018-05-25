@@ -3408,11 +3408,11 @@ Diese Beiträge sind dem (der) Versicherten auf Antrag auch dann zu erstatten, w
 § 170a. Für den Ausgleich der sich aus der Durchführung der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR40027155","since":"2002-01-01","amended_by":"BGBl. I Nr. 3/2002"} -->
+<!-- {"label":"§ 171","id":"NOR40204040","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **3. Unterabschnitt**
 **Verwaltungshilfe**
-§ 171. (1) Der Versicherungsträger nach diesem Bundesgesetz und die übrigen Träger der Sozialversicherung (der Hauptverband der österreichischen Sozialversicherungsträger) sind verpflichtet, bei Erfüllung ihrer (seiner) Aufgaben einander zu unterstützen; sie haben insbesondere Ersuchen, die zu diesem Zweck an sie ergehen, im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen und auch unaufgefordert anderen Versicherungsträgern alle Mitteilungen zukommen zu lassen, die für deren Geschäftsbetrieb von Wichtigkeit sind, sowie Anträge und Meldungen fristwahrend weiterzuleiten. Die Verpflichtung zur gegenseitigen Hilfe bezieht sich auch auf die Übermittlung von Daten im Sinne des § 4 des Datenschutzgesetzes 2000 im automationsunterstützten Datenverkehr zwischen den Versicherungsträgern, die zur Durchführung des Melde- und Beitragsverfahrens, zur Erbringung von Leistungen sowie zur Durchsetzung von Ersatzansprüchen notwendig sind.
+§ 171. (1) Der Versicherungsträger nach diesem Bundesgesetz und die übrigen Träger der Sozialversicherung (der Hauptverband der österreichischen Sozialversicherungsträger) sind verpflichtet, bei Erfüllung ihrer (seiner) Aufgaben einander zu unterstützen; sie haben insbesondere Ersuchen, die zu diesem Zweck an sie ergehen, im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen und auch unaufgefordert anderen Versicherungsträgern alle Mitteilungen zukommen zu lassen, die für deren Geschäftsbetrieb von Wichtigkeit sind, sowie Anträge und Meldungen fristwahrend weiterzuleiten. Die Verpflichtung zur gegenseitigen Hilfe bezieht sich auch auf die Übermittlung von personenbezogenen Daten im automationsunterstützten Datenverkehr zwischen den Versicherungsträgern, die zur Durchführung des Melde- und Beitragsverfahrens, zur Erbringung von Leistungen sowie zur Durchsetzung von Ersatzansprüchen notwendig sind.
 (2) Gewährt ein Träger der Unfallversicherung einem Berechtigten, der eine Pension aus der Pensionsversicherung nach diesem Bundesgesetz bezieht, Rente oder Anstaltspflege aus der Unfallversicherung oder treten Änderungen hierin ein, so ist der Versicherungsträger unverzüglich zu benachrichtigen.
 
 ## § 172
@@ -4033,11 +4033,11 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (3) Die Bediensteten sind an die Verschwiegenheitspflicht auch im Verhältnis außer Dienst, im Ruhestand sowie nach Auflösung des Dienstverhältnisses gebunden.
 
 ## § 219a
-<!-- {"label":"§ 219a","id":"NOR40120851","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 219a","id":"NOR40204041","since":"2018-05-25"} -->
 
 **Abschnitt IX**
 **Elektronische Datenverarbeitung**
-§ 219a. Der Versicherungsträger ist insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes 2000 ermächtigt, als dies zur Erfüllung der ihm gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihm gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Bundesgesetzes über Krankenanstalten und Kuranstalten vorgesehenen Kostenbeiträge notwendigen Daten.
+§ 219a. Der Versicherungsträger ist insoweit zur Verarbeitung von personenbezogenen Daten ermächtigt, als dies zur Erfüllung der ihm gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihm gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Bundesgesetzes über Krankenanstalten und Kuranstalten vorgesehenen Kostenbeiträge notwendigen Daten.
 
 ## § 220
 <!-- {"label":"§ 220","id":"NOR40006332","since":"1979-01-01"} -->
