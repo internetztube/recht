@@ -1615,10 +1615,10 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (2) Die Pensionsversicherungsanstalt hat für nach diesem Bundesgesetz krankenversicherte BezieherInnen von Rehabilitationsgeld an die Versicherungsanstalt einen pauschalen Krankenversicherungsbeitrag in der Höhe von 7,65 % der Aufwendungen für das Rehabilitationsgeld zu entrichten.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40027227","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
+<!-- {"label":"§ 119","id":"NOR40203960","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Gegenseitige Verwaltungshilfe**
-§ 119. Die Versicherungsanstalt und die übrigen Träger der Sozialversicherung (der Hauptverband der österreichischen Sozialversicherungsträger) sind verpflichtet, bei Erfüllung ihrer Aufgaben einander zu unterstützen; sie haben insbesondere Ersuchen, die zu diesem Zweck an sie ergehen, im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen und auch unaufgefordert anderen Versicherungsträgern alle Mitteilungen zukommen zu lassen, die für deren Geschäftsbetrieb von Wichtigkeit sind, sowie Anträge und Meldungen fristwahrend weiterzuleiten. Die Verpflichtung zur gegenseitigen Hilfe bezieht sich auch auf die Übermittlung von Daten im Sinne des § 4 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, im automationsunterstützten Datenverkehr zwischen der Versicherungsanstalt und den übrigen Trägern der Sozialversicherung (Hauptverband der österreichischen Sozialversicherungsträger), die zur Durchführung des Melde- und Beitragsverfahrens, zur Erbringung von Leistungen sowie zur Durchsetzung von Ersatzansprüchen notwendig sind.
+§ 119. Die Versicherungsanstalt und die übrigen Träger der Sozialversicherung (der Hauptverband der österreichischen Sozialversicherungsträger) sind verpflichtet, bei Erfüllung ihrer Aufgaben einander zu unterstützen; sie haben insbesondere Ersuchen, die zu diesem Zweck an sie ergehen, im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen und auch unaufgefordert anderen Versicherungsträgern alle Mitteilungen zukommen zu lassen, die für deren Geschäftsbetrieb von Wichtigkeit sind, sowie Anträge und Meldungen fristwahrend weiterzuleiten. Die Verpflichtung zur gegenseitigen Hilfe bezieht sich auch auf die Übermittlung von personenbezogenen Daten im automationsunterstützten Datenverkehr zwischen der Versicherungsanstalt und den übrigen Trägern der Sozialversicherung (Hauptverband der österreichischen Sozialversicherungsträger), die zur Durchführung des Melde- und Beitragsverfahrens, zur Erbringung von Leistungen sowie zur Durchsetzung von Ersatzansprüchen notwendig sind.
 
 ## § 119a
 <!-- {"label":"§ 119a","id":"NOR40146688","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
@@ -1727,13 +1727,13 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 - 4. die Landesstellenausschüsse am Sitz der Landesstellen.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40027228","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
+<!-- {"label":"§ 131","id":"NOR40203961","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Hauptstelle und Landesstellen**
 § 131. (1) Die Verwaltungskörper haben sich zur Durchführung ihrer Aufgaben der Hauptstelle und der Landesstellen zu bedienen.
 (2) Die Hauptstelle ist am Sitz der Versicherungsanstalt zu errichten.
 (3) Landesstellen sind für die Länder Wien, Niederösterreich und Burgenland mit dem Sitz in Wien, für das Land Steiermark mit dem Sitz in Graz, für das Land Oberösterreich mit dem Sitz in Linz, für das Land Kärnten mit dem Sitz in Klagenfurt, für das Land Tirol mit dem Sitz in Innsbruck, für das Land Salzburg mit dem Sitz in Salzburg und für das Land Vorarlberg mit dem Sitz in Bregenz zu errichten.
-(4) Auftraggeber im Sinne des § 4 Z 4 des Datenschutzgesetzes 2000 ist bei der Durchführung hinsichtlich der den Landesstellenausschüssen gemäß § 146 Abs. 1 und 2 obliegenden Aufgaben stets die Hauptstelle.
+(4) Verantwortlicher im Sinne des Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, ist bei der Durchführung hinsichtlich der den Landesstellenausschüssen gemäß § 146 Abs. 1 und 2 obliegenden Aufgaben stets die Hauptstelle.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40043423","since":"2003-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -2120,11 +2120,11 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 § 159. Hinsichtlich der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten der Versicherungsanstalt öffentlich Bediensteter gelten die Bestimmungen des Abschnittes IX des Achten Teiles des ASVG mit der Maßgabe, dass § 460 Abs. 3a ASVG auf die Bestellung und dienstrechtliche Stellung des leitenden Angestellten und des leitenden Arztes der Versicherungsanstalt sowie ihrer ständigen Stellvertreter anzuwenden ist, dass der leitende Angestellte und der leitende Arzt der Versicherungsanstalt erst nach vorher eingeholter Zustimmung der Aufsichtsbehörde bestellt und entlassen werden dürfen sowie dass für den leitenden Angestellten und den leitenden Arzt der Versicherungsanstalt jeweils nur ein Stellvertreter bestellt werden darf.
 
 ## § 159a
-<!-- {"label":"§ 159a","id":"NOR40120577","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 159a","id":"NOR40203962","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Abschnitt VII**
 **Datenverarbeitung**
-§ 159a. Die Versicherungsanstalt ist insoweit zur Ermittlung, Verarbeitung und Übermittlung von personenbezogenen Daten im Sinne des Datenschutzgesetzes 2000 ermächtigt, als dies zur Erfüllung der ihr gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihr gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Bundesgesetzes über Krankenanstalten und Kuranstalten vorgesehenen Kostenbeiträge und der gemäß § 45a des Arbeiterkammergesetzes 1992 zum Zwecke der Erfassung der Kammerzugehörigen notwendigen Daten.
+§ 159a. Die Versicherungsanstalt ist insoweit zur Verarbeitung von personenbezogenen Daten ermächtigt, als dies zur Erfüllung der ihr gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung ist. Zu den ihr gesetzlich übertragenen Aufgaben zählt auch die Übermittlung der bei der Einhebung der im § 27a des Bundesgesetzes über Krankenanstalten und Kuranstalten vorgesehenen Kostenbeiträge und der gemäß § 45a des Arbeiterkammergesetzes 1992 zum Zwecke der Erfassung der Kammerzugehörigen notwendigen Daten.
 
 ## § 159b
 <!-- {"label":"§ 159b","id":"NOR40027232","since":"2002-01-01","amended_by":"BGBl. I Nr. 4/2002"} -->
