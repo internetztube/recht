@@ -361,15 +361,20 @@ Im Patentamt sind zuständig:
 (3) Bringt der Gebrauchsmusterinhaber bei einem Antrag auf Nichtigerklärung des Gebrauchsmusters (§ 28) innerhalb der ihm gemäß Abs. 1 in Verbindung mit § 115 Abs. 2 des Patentgesetzes 1970, BGBl. Nr. 259, eingeräumten Frist keine Gegenschrift ein, hat die Nichtigkeitsabteilung das Gebrauchsmuster im beantragten Umfang nichtig zu erklären.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12040305","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
+<!-- {"label":"§ 38","id":"NOR40203784","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
-**Akteneinsicht**
+**Akteneinsicht und Datenschutz**
 § 38. (1) Die an einem Verfahren Beteiligten sind zur Einsicht in die das Verfahren betreffenden Akten berechtigt.
 (2) In Akten, die veröffentlichte Gebrauchsmuster (§ 23) betreffen, darf jedermann Einsicht nehmen.
 (3) Dritten ist in Akten, die nicht veröffentlichte Gebrauchsmuster betreffen, nur mit Zustimmung des Anmelders Einsicht zu gewähren. Der Zustimmung bedarf derjenige nicht, dem gegenüber sich der Anmelder auf seine Gebrauchsmusteranmeldung berufen hat. Nach der Veröffentlichung eines Gebrauchsmusters, das auf einer gesonderten Anmeldung beruht, kann jedermann ohne Zustimmung des Anmelders in die Akten der früheren Anmeldung Einsicht nehmen.
 (4) Das Recht auf Akteneinsicht umfaßt auch das Recht, Kopien anzufertigen. Diese sind auf Antrag vom Patentamt zu beglaubigen.
 (5) Auskünfte und amtliche Bestätigungen darüber, wann, unter welchem Titel, von wem und gegebenenfalls durch welchen Vertreter ein Gebrauchsmuster angemeldet wurde, welches Aktenzeichen die Anmeldung hat, welcher Patentklasse sie angehört, welche Priorität beansprucht wird, welches Aktenzeichen die prioritätsbegründende Anmeldung trägt, gegebenenfalls wer als Erfinder genannt ist, ob die Anmeldung noch in Behandlung steht sowie ob und an wen das Recht aus ihr übertragen wurde, sind jedermann zu erteilen.
 (6) Von der Einsichtnahme sind Beratungsprotokolle und nur den inneren Geschäftsgang betreffende Aktenteile ausgenommen. Auf Antrag können bei Vorliegen eines Geschäfts- oder Betriebsgeheimnisses oder eines sonstigen berücksichtigungswürdigen Grundes auch Aktenteile von der Einsicht ausgenommen werden, deren Offenlegung nicht zur Information der Öffentlichkeit erforderlich ist.
+(7) Soweit personenbezogene Daten im Gebrauchsmusterregister oder in öffentlich zugänglichen elektronischen Informationsdiensten des Patentamts verarbeitet werden, bestehen nicht
+- 1. das Recht auf Auskunft gemäß Art. 15 Abs. 1 lit. c der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, (im Folgenden: DSGVO),
+- 2. die Mitteilungspflicht gemäß Art. 19 zweiter Satz DSGVO sowie
+- 3. das Recht auf Einschränkung der Verarbeitung gemäß Art. 18 und das Recht auf Widerspruch gemäß Art. 21 DSGVO, wobei die betroffenen Personen darüber in geeigneter Weise zu informieren sind.
+Das Recht auf Erhalt einer Kopie dieser Daten gemäß Art. 15 Abs. 3 DSGVO wird dadurch erfüllt, dass die betroffene Person Einsicht in das Gebrauchsmusterregister oder in öffentlich zugängliche elektronische Informationsdienste des Patentamts nehmen kann.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40152653","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
