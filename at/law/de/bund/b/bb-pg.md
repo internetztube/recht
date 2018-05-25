@@ -41,7 +41,7 @@ Die Bestimmungen dieses Bundesgesetzes treten an die Stelle bisheriger und künf
 (12) Auf Bedienstete, die nach dem 31. Dezember 1975 geboren sind, sind anstelle der für die vor dem 1. Jänner 1976 geborenen Beamtinnen und Beamten geltenden pensionsrechtlichen Vorschriften über das Beitrags- und Leistungsrecht die entsprechenden sozialversicherungsrechtlichen Vorschriften, insbesondere das Allgemeine Sozialversicherungsrecht (ASVG), BGBl. Nr. 189/1955, und das Allgemeine Pensionsgesetz (APG), BGBl. I Nr. 142/2004, anzuwenden. § 67 Abs. 4 ist sinngemäß anzuwenden.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40205759","since":"2018-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 1a","id":"NOR40205760","since":"2018-05-25","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Übermittlung personenbezogener Daten über Einkünfte**
 § 1a. (1) Die Behörden des Bundes und der Länder, die Träger der Kranken-, Unfall- und Pensionsversicherung und der Hauptverband der österreichischen Sozialversicherungsträger sind verpflichtet, den dieses Bundesgesetz vollziehenden Einrichtungen auf Verlangen diejenigen personenbezogenen Daten über Einkünfte zu übermitteln, von deren Höhe die Höhe wiederkehrender Leistungen nach diesem Bundesgesetz abhängig ist.
@@ -1193,20 +1193,20 @@ Die Österreichischen Bundesbahnen haben bei der Bemessung und Auszahlung der na
 - 3. eine vorzeitige Versetzung in den Ruhestand auf Antrag nach § 2b einer Korridorpension nach § 4 Abs. 2 APG.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40115924","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 68","id":"NOR40202335","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
-**Führung des Pensionskontos; Erhebung der Daten für die Zeit bis zum 31. Dezember 2004**
-§ 68. (1) Die für die Zeit bis zum 31. Dezember 2004 für die Führung des Pensionskontos maßgebenden Daten sind von der gemäß § 52a des Bundesbahngesetzes zuständigen Gesellschaft oder Einrichtung zu erheben und dem Beamten schriftlich mitzuteilen.
-(2) Der vor der Anstellung jeweils zuletzt zuständige Pensionsversicherungsträger stellt der gemäß § 52a des Bundesbahngesetzes zuständigen Gesellschaft oder Einrichtung auf Anfrage die für die Führung des Pensionskontos maßgebenden Daten für die Zeit vor der Anstellung zur Verfügung.
+**Führung des Pensionskontos; Erhebung der personenbezogenen Daten und besonderen Kategorien personenbezogener Daten für die Zeit bis zum 31. Dezember 2004**
+§ 68. (1) Die für die Zeit bis zum 31. Dezember 2004 für die Führung des Pensionskontos maßgebenden personenbezogenen Daten und besonderen Kategorien personenbezogener Daten sind von der gemäß § 52a des Bundesbahngesetzes zuständigen Gesellschaft oder Einrichtung zu erheben und dem Beamten schriftlich mitzuteilen.
+(2) Der vor der Anstellung jeweils zuletzt zuständige Pensionsversicherungsträger stellt der gemäß § 52a des Bundesbahngesetzes zuständigen Gesellschaft oder Einrichtung auf Anfrage die für die Führung des Pensionskontos maßgebenden personenbezogenen Daten und besonderen Kategorien personenbezogener Daten für die Zeit vor der Anstellung zur Verfügung.
 (3) Die Erhebung nach Abs. 1 hat so zeitgerecht zu erfolgen, dass die Richtigkeit und Vollständigkeit der Kontomitteilung nach § 69 gewährleistet ist.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40115925","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 69","id":"NOR40202336","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Kontomitteilung**
-§ 69. (1) Die gemäß § 52a des Bundesbahngesetzes zuständigen Gesellschaft oder Einrichtung informiert ab dem Jahr 2008 den Beamten auf dessen Verlangen über sein Pensionskonto (Kontomitteilung). Die Kontomitteilung enthält die bis zum 31. Dezember des jeweiligen Vorjahres relevanten Daten.
-(2) Die Kontomitteilung soll nach Möglichkeit automationsunterstützt erfolgen. Darüber hinaus ist nach Maßgabe der technischen Voraussetzungen dafür vorzusorgen, dass das Pensionskonto auch automationsunterstützt eingesehen werden kann.
-(3) Ergibt sich nachträglich, dass die in der Kontomitteilung enthaltenen Daten unrichtig waren, so sind diese unverzüglich richtig zu stellen und der Beamte darüber zu informieren.
+§ 69. (1) Die gemäß § 52a des Bundesbahngesetzes zuständigen Gesellschaft oder Einrichtung informiert ab dem Jahr 2008 die Beamtin oder den Beamten auf Verlangen über das Pensionskonto (Kontomitteilung). Die Kontomitteilung enthält die bis zum 31. Dezember des jeweiligen Vorjahres relevanten personenbezogenen Daten und besonderen Kategorien personenbezogener Daten.
+(2) Die Kontomitteilung soll nach Möglichkeit mit Hilfe automatisierter Verfahren erfolgen. Darüber hinaus ist nach Maßgabe der technischen Voraussetzungen dafür vorzusorgen, dass das Pensionskonto auch mit Hilfe automatisierter Verfahren eingesehen werden kann.
+(3) Ergibt sich nachträglich, dass die in der Kontomitteilung enthaltenen personenbezogenen Daten und besonderen Kategorien personenbezogener Daten unrichtig waren, so sind diese unverzüglich richtig zu stellen und die Beamtin oder der Beamte darüber zu informieren.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40058627","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
