@@ -13,19 +13,19 @@ language_status: "official"
 # Kontenregister- und Konteneinschaugesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40195280","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40205302","since":"2018-05-25","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **1. Teil**
 **Kontenregister**
 **Einrichtung des Kontenregisters**
-§ 1. (1) Der Bundesminister für Finanzen hat über die Konten im Einlagengeschäft (§ 1 Abs. 1 Z 1 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993), im Girogeschäft (§ 1 Abs. 1 Z 2 BWG) und im Bauspargeschäft (§ 1 Abs. 1 Z 12 BWG) sowie über die Depots im Depotgeschäft (§ 1 Abs. 1 Z 5 BWG) der Kreditinstitute für das gesamte Bundesgebiet ein Register (Kontenregister) zu führen.
+§ 1. (1) Der Bundesminister für Finanzen hat über die Konten im Einlagengeschäft (§ 1 Abs. 1 Z 1 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993), im Girogeschäft (§ 1 Abs. 1 Z 2 BWG) und im Bauspargeschäft (§ 1 Abs. 1 Z 12 BWG) sowie über die Depots im Depotgeschäft (§ 1 Abs. 1 Z 5 BWG) der Kreditinstitute für das gesamte Bundesgebiet ein Register (Kontenregister) zur Erfüllung von Aufgaben im öffentlichen Interesse, zur Durchführung von Strafverfahren, verwaltungsbehördlichen Finanzstrafverfahren sowie der Erhebung der Abgaben des Bundes und für den internationalen Informationsaustausch in Steuerangelegenheiten zu führen.
 (2) Kreditinstitute im Sinne dieses Bundesgesetzes sind:
 - 1. Kreditinstitute gemäß § 1 Abs. 1 BWG ausgenommen Betriebliche Vorsorgekassen gemäß Betriebliches Mitarbeiter- und Selbständigenvorsorgegesetz – BMSVG, BGBl. I Nr. 100/2002,
 - 2. Zweigstellen von CRR-Kreditinstituten gemäß § 9 BWG, von CRR-Finanzinstituten gemäß § 11 BWG oder von Tochterunternehmen von CRR-Finanzinstituten gemäß § 13 BWG, die berechtigt sind, im Inland Tätigkeiten gemäß den Nr. 1 oder 12 des Anhangs I der Richtlinie 2013/36/EU, über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, zuletzt geändert durch die Richtlinie 2014/59/EU, ABl. Nr. L 173 vom 12.06.2014 S. 190, zu erbringen sowie
 - 3. Zweigstellen von Wertpapierfirmen gemäß § 17 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, die berechtigt sind, im Inland Nebendienstleistungen gemäß Nr. 1 des Abschnitts B des Anhangs I der Richtlinie 2004/39/EG, über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/611/EWG und 93/6/EWG und der Richtlinie 2000/12/EG und zur Aufhebung der Richtlinie 93/22/EWG, ABl. Nr. L 145 vom 30.04.2004 S. 1, zuletzt geändert durch die Richtlinie 2010/78/EU, ABl. Nr. L 331 vom 15.12.2010 S. 120, in der Fassung der Berichtigung ABl. Nr. L 54 vom 22.02.2014 S. 23, zu erbringen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40190037","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40205303","since":"2018-05-25","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Inhalt des Kontenregisters**
 § 2. (1) In das Kontenregister sind folgende Daten betreffend die in § 1 Abs. 1 angeführten Konten und Depots aufzunehmen:
@@ -37,19 +37,19 @@ language_status: "official"
 - 6. die Bezeichnung des konto- bzw. depotführenden Kreditinstitutes.
 (2) Bei Sparurkunden im Sinne des § 31 Abs. 3 BWG ist der identifizierte Kunde als Kontoinhaber zu melden. Sparkonten gemäß § 7 Abs. 10 Finanzmarkt-Geldwäschegesetz – FM-GwG, BGBl. I Nr. 118/2016, und Depots gemäß § 7 Abs. 8 FM-GwG sind dann zu melden, wenn eine Identitätsfeststellung des Kunden gemäß den Bestimmungen des FM-GwG erfolgt ist.
 (3) Für Zwecke der Abgabenerhebung und im Zusammenhang mit dem Abgleich der Grunddatenverwaltung der Finanzverwaltung mit den im Kontenregister gespeicherten Daten sind die Abgabenbehörden berechtigt, auf automationsgestütztem Weg in das automationsgestützt geführte Ergänzungsregister für sonstige Betroffene (§ 6 Abs. 4 E-GovG) Einsicht zu nehmen.
-(4) Sofern bei natürlichen Personen das bPK SA übermittelt wurde, dürfen im Kontenregister auch folgende Daten gespeichert werden, und zwar Vorname, Zuname, Geburtsdatum, Geschlecht, Adresse und Ansässigkeitsstaat.
+(4) Sofern bei natürlichen Personen das bPK SA übermittelt wurde, dürfen im Kontenregister auch folgende personenbezogene Daten gespeichert werden, und zwar Vorname, Zuname, Geburtsdatum, Geschlecht, Adresse und Ansässigkeitsstaat.
 (5) Sofern bei Rechtsträgern die Stammzahl des Unternehmens oder ein Ordnungsbegriff, mit dem diese Stammzahl ermittelt werden kann, übermittelt wurde, dürfen im Kontenregister auch folgende Daten gespeichert werden, und zwar Name, Adresse, Ansässigkeitsstaat sowie Ordnungsbegriffe für die Entität: Kennziffer des Unternehmensregisters (KUR), Firmenbuchnummer, Vereinsregisterzahl, Ordnungsnummer im Ergänzungsregister für sonstige Betroffene, Global Location Number (GLN).
 (6) Anlässlich der Abfrage einer natürlichen Person oder eines Rechtsträgers im Kontenregister durch eine Abgabenbehörde darf auch die Abgabenkontonummer dieser Person oder dieses Rechtsträgers verarbeitet werden.
 (7) Zu den konto- oder depotführenden Kreditinstituten dürfen auch der Bank Identifyer Code (BIC) sowie die International Bank Account Number (IBAN) gespeichert werden.
-(8) Bei vertretungsbefugten Personen darf auch die Art der Vertretungsbefugnis gespeichert werden. Dabei handelt es sich um folgende Kategorien: vertretungsbefugt, zeichnungsberechtigt, Masseverwalter, Sachwalter, Eltern für minderjährige Kinder.
+(8) Bei vertretungsbefugten Personen darf auch die Art der Vertretungsbefugnis gespeichert werden. Dabei handelt es sich um folgende Kategorien: vertretungsbefugt, zeichnungsberechtigt, Masseverwalter, Erwachsenenvertreter, Vorsorgebevollmächtigter, Eltern für minderjährige Kinder.
 (9) Zu den Konten und Depots dürfen die Ordnungsbegriffe des Kreditinstituts gespeichert werden (Ordnungsnummer und die Art der Ordnungsnummer).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40174117","since":"2015-08-15"} -->
+<!-- {"label":"§ 3","id":"NOR40205304","since":"2018-05-25","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Übermittlungen der Kreditinstitute**
 § 3. (1) Die Kreditinstitute haben die nach § 2 erforderlichen Daten laufend dem Kontenregister elektronisch zu übermitteln. Anstatt der in § 2 Abs. 1 Z 1 angeführten bPK SA ist diese als verschlüsseltes bereichsspezifisches Personenkennzeichen für Steuern und Abgaben (vbPK SA) von den Kreditinstituten zu übermitteln. Die Übermittlungspflicht der Kreditinstitute beginnt mit der durch Verordnung festgelegten Inbetriebnahme des Kontenregisters. Die erstmalige Übermittlung hat die Daten (§ 2) mit Stand zum 1. März 2015 sowie die bis zum Datum der Inbetriebnahme erfolgten Eröffnungen und Auflösungen zu umfassen. Für die am 1. März 2015 aufrechten Konten und Depots gilt dieser Tag als Tag der Eröffnung (§ 2 Abs. 1 Z 5).
-(2) Zum Zweck der Datenübermittlung an das Kontenregister sind die Kreditinstitute berechtigt, wie Auftraggeber des öffentlichen Bereichs gemäß § 10 Abs. 2 E-GovG die Ausstattung ihrer Datenanwendungen mit verschlüsselten bereichsspezifischen Personenkennzeichen für Steuern und Abgaben von der Stammzahlenregisterbehörde zu verlangen. Sofern es sich um Daten gemäß § 2 Abs. 1 Z 2 handelt, sind die Kreditinstitute berechtigt, diese Daten über das Unternehmensregister zu ermitteln. In diesem Zusammenhang anfallende Kosten inklusive jener der Stammzahlenregisterbehörde und der Bundesanstalt Statistik Österreich sind vom Kreditinstitut zu tragen.
+(2) Zum Zweck der Datenübermittlung an das Kontenregister sind die Kreditinstitute berechtigt, wie Verantwortliche des öffentlichen Bereichs gemäß § 10 Abs. 2 E-GovG die Ausstattung ihrer Datenverarbeitung mit verschlüsselten bereichsspezifischen Personenkennzeichen für Steuern und Abgaben von der Stammzahlenregisterbehörde zu verlangen. Sofern es sich um Daten gemäß § 2 Abs. 1 Z 2 handelt, sind die Kreditinstitute berechtigt, diese Daten über das Unternehmensregister zu ermitteln. In diesem Zusammenhang anfallende Kosten inklusive jener der Stammzahlenregisterbehörde und der Bundesanstalt Statistik Österreich sind vom Kreditinstitut zu tragen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40174118","since":"2015-08-15"} -->
@@ -69,12 +69,12 @@ language_status: "official"
 (7) (Verfassungsbestimmung) Abs. 1 kann vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen abgeändert werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40174119","since":"2015-08-15"} -->
+<!-- {"label":"§ 5","id":"NOR40205305","since":"2018-05-25","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Führung des Kontenregisters**
 § 5. (1) Das Kontenregister ist automationsunterstützt zu führen. Die erfassten Daten sind zehn Jahre ab Ablauf des Jahres der Auflösung des Kontos bzw. Depots aufzubewahren.
-(2) Der Bundesminister für Finanzen ist datenschutzrechtlicher Auftraggeber im Sinne des § 4 Z 4 des Datenschutzgesetzes 2000 – DSG 2000, BGBl. I Nr. 165/1999, für das Kontenregister. Er hat dessen Einrichtung und Betrieb zu gewährleisten.
-(3) Die Bundesrechenzentrum Gesellschaft mit beschränkter Haftung (BRZ GmbH) ist für das Kontenregister gesetzliche Dienstleisterin im Sinne der § 4 Z 5 und § 10 Abs. 2 DSG 2000.
+(2) Der Bundesminister für Finanzen ist Verantwortlicher gemäß Art. 4 Z 7 DSGVO für das Kontenregister. Er hat dessen Einrichtung und Betrieb zu gewährleisten.
+(3) Die Bundesrechenzentrum Gesellschaft mit beschränkter Haftung (BRZ GmbH) ist für das Kontenregister gesetzliche Auftragsverarbeiterin im Sinne des Art. 4 Z 8 DSGVO.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40174120","since":"2015-08-15"} -->
@@ -92,12 +92,12 @@ language_status: "official"
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 77/2016)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40174122","since":"2015-08-15"} -->
+<!-- {"label":"§ 8","id":"NOR40205306","since":"2018-05-25","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **3. Teil**
 **Konteneinschau und Rechtsschutz**
 **Auskunftsverlangen an Kreditinstitute**
-§ 8. (1) Die Abgabenbehörde ist berechtigt, in einem Ermittlungsverfahren nach Maßgabe des § 165 der Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, über Tatsachen einer Geschäftsverbindung, von Kreditinstituten Auskunft zu verlangen, wenn
+§ 8. (1) Die Abgabenbehörde ist berechtigt, in einem Ermittlungsverfahren nach Maßgabe des § 165 der Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, über Tatsachen einer Geschäftsverbindung von Kreditinstituten Auskunft zu verlangen, wenn
 - 1. begründete Zweifel an der Richtigkeit der Angaben des Abgabepflichtigen bestehen,
 - 2. zu erwarten ist, dass die Auskunft geeignet ist, die Zweifel aufzuklären und
 - 3. zu erwarten ist, dass der mit der Auskunftserteilung verbundene Eingriff in die schutzwürdigen Geheimhaltungsinteressen des Kunden des Kreditinstitutes nicht außer Verhältnis zu dem Zweck der Ermittlungsmaßnahme steht.
@@ -106,12 +106,12 @@ language_status: "official"
 (4) Wenn der Abgabepflichtige nicht Inhaber des Kontos, sondern vertretungsbefugt, Treugeber oder wirtschaftlicher Eigentümer ist, darf ein schriftliches Auskunftsverlangen erst dann gestellt werden, wenn der Inhaber des Kontos vorher Gelegenheit zur Stellungnahme hatte. Die Würdigung der Stellungnahme ist aktenkundig zu machen. § 8 Abs. 1 gilt sinngemäß.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40174123","since":"2015-08-15"} -->
+<!-- {"label":"§ 9","id":"NOR40205307","since":"2018-05-25","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Besonderer Rechtsschutz**
 § 9. (1) (Verfassungsbestimmung) Das Bundesfinanzgericht entscheidet durch Einzelrichter mit Beschluss über die Bewilligung einer Konteneinschau.
 (2) Auskunftsverlangen (§ 8) bedürfen der Bewilligung durch das Bundesfinanzgericht. Dazu hat die Abgabenbehörde folgende Unterlagen elektronisch vorzulegen:
-- 1. die Niederschrift über Anhörung des Abgabepflichtigen oder den diesbezüglichen Schriftverkehr, wenn es aus Gründen, die beim Abgabepflichtigen liegen, nicht zu einer Anhörung gekommen ist; in den Fällen des § 8 Abs. 3 auch die Würdigung der Stellungnahme der Person, die nicht Partei des Abgabenverfahrens ist,
+- 1. die Niederschrift über Anhörung des Abgabepflichtigen oder den diesbezüglichen Schriftverkehr, wenn es aus Gründen, die beim Abgabepflichtigen liegen, nicht zu einer Anhörung gekommen ist; in den Fällen des § 8 Abs. 4 auch die Würdigung der Stellungnahme der Person, die nicht Partei des Abgabenverfahrens ist,
 - 2. das vom Leiter der Abgabenbehörde unterfertigte Auskunftsverlangen, und
 - 3. die Begründung.
 (3) Das Bundesfinanzgericht prüft auf Basis des vorgelegten Auskunftsverlangens das Vorliegen der Voraussetzungen für eine Konteneinschau nach diesem Gesetz. Die Entscheidung ist tunlichst binnen 3 Tagen zu treffen.
