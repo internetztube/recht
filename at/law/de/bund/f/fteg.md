@@ -141,10 +141,11 @@ Im Fall der Z 2 und 3 ist vom jeweiligen Bestellungsberechtigten unverzüglich e
 - 4. die Entlastung der Mitglieder des Stiftungsvorstands im Zusammenhang mit der Genehmigung des Jahresabschlusses gemäß § 15 Abs. 4.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40048178","since":"2003-12-31"} -->
+<!-- {"label":"§ 12","id":"NOR40201792","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Haftung**
-§ 12. Jedes Mitglied des Stiftungsrats und des Stiftungsvorstands haftet der Stiftung für den aus seiner schuldhaften Pflichtverletzung entstandenen Schaden.
+§ 12. (1) Jedes Mitglied des Stiftungsrats und des Stiftungsvorstands haftet der Stiftung für den aus seiner schuldhaften Pflichtverletzung entstandenen Schaden.
+(2) Im Anwendungsbereich dieses Bundesgesetzes erstreckt sich die Straffreiheit gemäß § 30 Abs. 5 des Datenschutzgesetzes, BGBl. I Nr. 165/1999, – im Rahmen des konkreten Auftrages – jedenfalls auch auf die Auftragsverarbeiter der FTE-Nationalstiftung.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40048179","since":"2003-12-31"} -->
@@ -183,14 +184,16 @@ Im Fall der Z 2 und 3 ist vom jeweiligen Bestellungsberechtigten unverzüglich e
 § 17. Die Stiftung kann nur durch Bundesgesetz aufgelöst werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40048184","since":"2003-12-31"} -->
+<!-- {"label":"§ 18","id":"NOR40201794","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
-**Andere Rechtsvorschriften und sprachliche Gleichbehandlung**
-§ 18. Sofern in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+**Andere Rechtsvorschriften**
+§ 18. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes, BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40048185","since":"2003-12-31"} -->
+<!-- {"label":"§ 19","id":"NOR40201795","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
 
+**Sprachliche Gleichbehandlung**
 § 19. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher oder weiblicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 20
