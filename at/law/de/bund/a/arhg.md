@@ -74,6 +74,24 @@ language_status: "official"
 (3) Von der Verfolgung einer Straftat kann die Staatsanwaltschaft absehen und das Ermittlungsverfahren insoweit einstellen, wenn sich die österreichische Strafgerichtsbarkeit nur auf § 65 Abs. 1 Z 2 des Strafgesetzbuches gründet und öffentliche Interessen dem Absehen von der Verfolgung nicht entgegenstehen, insbesondere eine Bestrafung nicht geboten ist, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
 (4) Soll die Überwachung eines von einem ausländischen Gericht Verurteilten übernommen oder die Entscheidung eines ausländischen Gerichtes vollstreckt werden, so kann die Staatsanwaltschaft von der Verfolgung der der ausländischen Verurteilung zu Grunde liegenden Straftat absehen und das Ermittlungsverfahren insoweit einstellen, wenn anzunehmen ist, daß das inländische Gericht keine erheblich strengere Strafe oder vorbeugende Maßnahme als die vom ausländischen Gericht ausgesprochene verhängen würde.
 
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40202946","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**Datenschutz**
+§ 9a. (1) Die Übermittlung personenbezogener Daten aus einem anderen Mitgliedstaat, die bereits verarbeitet wurden oder nach ihrer Übermittlung verarbeitet werden sollen, an einen Drittstaat oder eine internationale Organisation sowie deren Weiterübermittlung an einen anderen Drittstaat oder eine andere internationale Organisation ist zulässig, wenn
+- 1. die Übermittlung zur Verhinderung, Untersuchung, Aufdeckung oder Verfolgung von Straftaten oder zur Strafvollstreckung erforderlich ist und an eine Behörde erfolgt, die für einen oder mehrere dieser Zwecke zuständig ist;
+- 2. die Behörde, die die personenbezogenen Daten übermittelt hat, der Weiterleitung zugestimmt hat; und
+- 3. die Europäische Kommission eine Entscheidung getroffen hat, wonach der betreffende Drittstaat oder die internationale Organisation ein angemessenes Datenschutzniveau bietet, oder, in Ermangelung einer solchen Entscheidung, angemessene Garantien für den Schutz personenbezogener Daten im betreffenden Drittstaat oder der internationalen Organisation bestehen;
+(2) Die Zustimmung nach Abs. 1 Z 2 ist nicht erforderlich, wenn die Datenübermittlung zur Abwendung einer unmittelbaren und ernsthaften Gefahr für die öffentliche Sicherheit eines Mitgliedstaats oder eines Drittstaats oder für die wesentlichen Interessen eines Mitgliedstaats erforderlich ist und die Zustimmung nicht rechtzeitig eingeholt werden kann. In einem solchen Fall ist die für die Zustimmungserteilung zuständige Behörde unverzüglich in Kenntnis zu setzen.
+(3) Die Aufsichtsbehörde ist von Datenübermittlungen nach Abs. 1 Z 3, zweiter Fall in Kenntnis zu setzen.
+(4) Liegen die Voraussetzungen nach Abs. 1 Z 3 nicht vor, so ist die Datenübermittlung unter folgenden Voraussetzungen dennoch zulässig:
+- 1. zum Schutz lebenswichtiger Interessen des Betroffenen oder einer anderen Person;
+- 2. zur Wahrung berechtigter, gesetzlich vorgesehener Interessen des Betroffenen;
+- 3. zur Abwehr einer unmittelbaren und ernsthaften Gefahr für die öffentliche Sicherheit eines Mitgliedstaats oder eines Drittstaats;
+- 4. im Einzelfall zu den in Abs. 1 Z 1 angeführten Zwecken, es sei denn, dass die Grundrechte des Betroffenen das öffentliche Interesse an der Datenübermittlung überwiegen; oder
+- 5. im Einzelfall zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen im Zusammenhang mit den in Abs. 1 Z 1 angeführten Zwecken, es sei denn, dass die Grundrechte des Betroffenen das öffentliche Interesse an der Datenübermittlung überwiegen.
+(5) Datenübermittlungen nach Abs. 4, einschließlich Datum und Uhrzeit der Übermittlung, Bezeichnung der empfangenden Behörde, Anführung der übermittelten personenbezogenen Daten und Begründung der Übermittlung, sind zu dokumentieren.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12031554","since":"1980-07-01"} -->
 
@@ -494,6 +512,12 @@ ist unzulässig.
 **Anzuwendende Verfahrensvorschriften**
 § 58. Einem Rechtshilfeersuchen, das ein vom österreichischen Strafverfahrensrecht abweichendes Vorgehen erfordert, ist zu entsprechen, wenn dies mit dem Strafverfahren und seinen Grundsätzen gemäß den Bestimmungen des 1. Hauptstückes der StPO vereinbar ist. Wird Rechtshilfe durch Beschlagnahme, Auskünfte über Bankkonten und Bankgeschäfte oder eine im 4. oder 5. Abschnitt des 8. Hauptstückes der StPO geregelte Ermittlungsmaßnahme geleistet, so ist diese zu befristen, wovon die ersuchende ausländische Behörde auf dem vorgesehen Weg zu benachrichtigen ist.
 
+## § 58a
+<!-- {"label":"§ 58a","id":"NOR40202947","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**Zustimmung zur Datenweiterleitung**
+§ 58a. Einem Ersuchen der zuständigen Behörde des ersuchenden Staates um Zustimmung zur Weiterleitung der in Erledigung eines Rechtshilfeersuchens übermittelten personenbezogenen Daten (§ 9a Abs. 1 Z 2) ist unter Berücksichtigung sämtlicher maßgeblicher Umstände, einschließlich der Schwere der strafbaren Handlung, des Zwecks der ursprünglichen Datenübermittlung und des Datenschutzniveaus im betreffenden Drittstaat zu entsprechen.
+
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40095047","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
 
@@ -505,23 +529,16 @@ ist unzulässig.
 (3) Befindet sich eine zur Rechtshilfehandlung zugelassene Person im Ausland in Haft, so kann sie auf Ersuchen des anderen Staates übernommen werden, wenn die Haft auf der Verurteilung eines zuständigen Gerichtes beruht oder ein auch nach österreichischem Recht anerkannter Haftgrund besteht. Die überstellte Person ist im Inland in Haft zu halten und nach Durchführung der Rechtshilfehandlung unverzüglich zurückzustellen.
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40059114","since":"2005-01-01","amended_by":"BGBl. I Nr. 164/2004"} -->
+<!-- {"label":"§ 59a","id":"NOR40202944","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Datenübermittlung ohne Ersuchen**
-§ 59a. (1) Gerichte und Staatsanwaltschaften können auch ohne Vorliegen eines Rechtshilfeersuchens personenbezogene Daten auf der Grundlage einer zwischenstaatlichen Vereinbarung an Justizbehörden eines anderen Staats übermitteln, soweit
+§ 59a. Gerichte und Staatsanwaltschaften können auch ohne Vorliegen eines Rechtshilfeersuchens personenbezogene Daten auf der Grundlage einer zwischenstaatlichen Vereinbarung an Justizbehörden eines anderen Staats übermitteln, soweit
 - 1. die Informationen auslieferungsfähige Handlungen betreffen,
 - 2. eine Übermittlung dieser Informationen an ein inländisches Gericht oder an eine inländische Staatsanwaltschaft auch ohne Ersuchen zulässig wäre, und
 - 3. auf Grund bestimmter Tatsachen anzunehmen ist, dass durch den Inhalt der Informationen
   - a) ein Strafverfahren in dem anderen Staat eingeleitet,
   - b) ein bereits eingeleitetes Strafverfahren gefördert oder
   - c) eine Straftat von erheblicher Bedeutung verhindert oder eine unmittelbare und ernsthafte Gefahr für die öffentliche Sicherheit abgewehrt werden kann.
-(2) Die Übermittlung gemäß Abs. 1 hat unter der Bedingung zu erfolgen, dass
-- 1. die übermittelten Daten ohne vorherige Zustimmung der übermittelnden Behörde zu keinem anderen als dem der Übermittlung zugrunde liegenden Zweck verwendet werden;
-- 2. die übermittelten Daten von der empfangenden Behörde unverzüglich zu löschen oder richtig zu stellen sind, sobald
-  - a) sich die Unrichtigkeit der Daten ergibt,
-  - b) die übermittelnde Behörde mitteilt, dass die Daten rechtswidrig ermittelt oder übermittelt worden sind, oder
-  - c) sich ergibt, dass die Daten nicht oder nicht mehr zu dem der Übermittlung zugrunde liegenden Zweck benötigt werden;
-- 3. die empfangende Behörde die übermittelnde Behörde unverzüglich über eine von ihr festgestellte Unrichtigkeit übermittelter Daten zu informieren hat.
 
 ## § 59b
 <!-- {"label":"§ 59b","id":"NOR40166664","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
@@ -676,6 +693,17 @@ erwirkt werden, so hat das im inländischen Verfahren zuständige Gericht auf An
 **Voraussetzungen und Verfahren**
 § 71. (1) Ersuchen um Rechtshilfe sind auf dem vorgesehenen Weg an das ausländische Gericht, die ausländische Staatsanwaltschaft oder die im Straf- oder Maßnahmenvollzug tätige Behörde zu richten, in deren Sprengel die Rechtshilfehandlung vorgenommen werden soll. Das Ersuchen hat den dem Verfahren zugrunde liegenden Sachverhalt und die sonst zur sachgemäßen Erledigung erforderlichen Angaben zu enthalten.
 (2) Soweit nicht unmittelbarer Rechtshilfeverkehr vorgesehen ist, kann der Bundesminister für Justiz von der Weiterleitung eines Rechtshilfeersuchens aus einem der in den §§ 2 und 3 Abs. 1 angeführten Gründe absehen.
+
+## § 71a
+<!-- {"label":"§ 71a","id":"NOR40202948","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+
+**Ersuchen an Private**
+§ 71a. (1) Ersuchen um Übermittlung von Stammdaten (§ 76a Abs. 1 StPO) können unmittelbar an den zuständigen Anbieter von Kommunikationsdiensten im ersuchten Staat übermittelt werden, wenn
+- 1. die begehrten Informationen zur Verhinderung, Untersuchung, Aufdeckung oder Verfolgung von Straftaten oder zur Strafvollstreckung unbedingt erforderlich sind,
+- 2. das öffentliche Interesse an der Übermittlung die Grundrechte des Betroffenen überwiegt und
+- 3. die Übermittlung an die zuständige Behörde wirkungslos oder ungeeignet wäre.
+(2) Die zuständige Behörde im ersuchten Staat ist unverzüglich über Ersuchen nach Abs. 1 in Kenntnis zu setzen.
+(3) Datenübermittlungen nach Abs. 1, einschließlich Datum und Uhrzeit der Übermittlung, Bezeichnung des empfangenden Anbieters, Anführung der übermittelten personenbezogenen Daten und Begründung der Übermittlung, sind zu dokumentieren.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12031615","since":"1980-07-01"} -->
