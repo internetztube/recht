@@ -169,7 +169,7 @@ Ein allfälliger Verzicht auf diese ärztliche Aufklärung ist rechtsunwirksam.
 (3) Samen verschiedener Männer und Eizellen verschiedener Frauen dürfen für eine medizinisch unterstützte Fortpflanzung nicht verwendet werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40168502","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
+<!-- {"label":"§ 15","id":"NOR40203414","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 § 15. (1) Die Krankenanstalt hat über dritte Personen, die Samen oder Eizellen zur Verfügung stellen, folgende Aufzeichnungen zu führen:
 - 1. Namen, Geburtstag und -ort, Staatsangehörigkeit und Wohnort;
@@ -177,6 +177,7 @@ Ein allfälliger Verzicht auf diese ärztliche Aufklärung ist rechtsunwirksam.
 - 3. Zeitpunkt der Überlassung des Samens oder der Eizellen und
 - 4. die Ergebnisse der nach § 12 durchgeführten Untersuchungen.
 (2) Die Krankenanstalt hat ferner darüber Aufzeichnungen zu führen, für welche Ehen, eingetragene Partnerschaften oder Lebensgemeinschaften der Samen oder die Eizellen verwendet worden sind.
+(3) Die Aufzeichnungen gemäß Abs. 1 und 2 sind von der Krankenanstalt 30 Jahre lang aufzubewahren. Nach Ablauf dieser Frist oder bei früherer Auflösung der Krankenanstalt sind diese Unterlagen dem Landeshauptmann zu übermitteln; dieser hat sie auf Dauer aufzubewahren.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40168503","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
@@ -210,6 +211,15 @@ ist unzulässig. Ebenso ist jede Werbung für die Überlassung oder Vermittlung 
 der Ehegatten, eingetragenen Partner oder Lebensgefährten sowie hiervon getrennt der dritten Person, deren Samen oder Eizellen verwendet werden, schriftlich aufzuzeichnen. Zugleich sind die Gründe für die Behandlung, die eingesetzte Methode (§ 1 Abs. 2) und deren Ergebnisse aufzuzeichnen.
 (2) Weiters hat der Arzt schriftliche Aufzeichnungen über das Vorliegen der Voraussetzungen für die medizinisch unterstützte Fortpflanzung, über die Ursache, das medizinische Verfahren und die Methode der Behandlung, deren Verlauf und Dauer sowie die nach dem Stand der medizinischen Wissenschaft und Erfahrung für die Schwangerschaft, die Geburt und die gesundheitliche Entwicklung des gewünschten Kindes wesentlichen Umstände zu führen.
 (3) Diese Aufzeichnungen und die Zustimmungen nach § 8 Abs. 1 sowie § 13 Abs. 1 sind von der Krankenanstalt, der Einrichtung oder vom Facharzt in der Ordinationsstätte 30 Jahre lang aufzubewahren. Nach Ablauf dieser Frist oder bei früherer Auflösung der Krankenanstalt oder Ordinationsstätte sind diese Unterlagen dem Landeshauptmann zu übermitteln; dieser hat sie auf Dauer aufzubewahren.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40203416","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+**Datenverarbeitung**
+§ 19. (1) Der Arzt ist zu der nach § 18 vorgesehenen Verarbeitung personenbezogener Daten unter Einhaltung der Verordnung (EU) Nr. 679/2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 27.04.2016 S. 1 (im Folgenden: DSGVO) sowie des Datenschutzgesetzes (im Folgenden: DSG), BGBl. I Nr. 165/1999, ermächtigt.
+(2) Krankenanstalten sind ermächtigt, die nach § 15 erforderlichen personenbezogenen Daten unter Einhaltung der DSGVO sowie des DSG zu verarbeiten.
+(3) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 DSGVO ausgeschlossen.
+(4) Werden Daten gemäß § 15 und § 18 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 DSGVO vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40168506","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
