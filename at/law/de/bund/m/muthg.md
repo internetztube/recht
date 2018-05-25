@@ -49,6 +49,14 @@ language_status: "official"
 - 10. die Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11,
 in österreichisches Recht umgesetzt.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40203537","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+**Verarbeitung personenbezogener Daten**
+§ 3a. (1) Personenbezogene Daten dürfen nach diesem Bundesgesetz nur zu Zwecken, die in diesem Bundesgesetz oder in gemäß diesem Bundesgesetz erlassenen Verordnungen festgelegt sind, unter Einhaltung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, verarbeitet werden.
+(2) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 1 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 Datenschutz-Grundverordnung ausgeschlossen.
+(3) Werden Daten gemäß Abs. 1 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, dürfen die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 Datenschutz-Grundverordnung vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40099587","since":"2009-07-01"} -->
 
@@ -354,7 +362,7 @@ unverzüglich zu verständigen.
 (8) Der Bundesminister (die Bundesministerin) für Gesundheit bzw. das Verwaltungsgericht des Landes hat die zuständigen Behörden der anderen Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft über das Erlöschen der Berufsberechtigung und die Streichung aus der Musiktherapeutenliste bzw. über eine allfällige Wiedereintragung (§ 17 Abs. 2) im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Hierüber ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40099602","since":"2009-07-01"} -->
+<!-- {"label":"§ 19","id":"NOR40203534","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **5. Abschnitt**
 **Musiktherapeutenliste**
@@ -381,6 +389,7 @@ unverzüglich zu verständigen.
 - 13. Hinweise auf eine Unterbrechung und eine Wiederaufnahme sowie auf das Erlöschen der Berufsausübung der Musiktherapie sowie
 - 14. Name des Musiktherapeuten (der Musiktherapeutin), der (die) im Fall des Todes die Pflicht zur Aufbewahrung der Dokumentation übernimmt (fakultativ).
 (3) Die gemäß Abs. 2 Z 1 bis 4 und 9 bis 13 angeführten Daten sind öffentlich und in geeigneter Weise im Internet allgemein zugänglich kundzumachen.
+(4) Die Daten gemäß Abs. 1 sind bis zum Ablauf von zehn Jahren nach Streichung aus der Musiktherapeutenliste aufzubewahren.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40179909","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
@@ -507,7 +516,7 @@ zur Verfügung zu stellen.
 (2) Nach erbrachter musiktherapeutischer Leistung haben Musiktherapeuten (Musiktherapeutinnen), sofern nicht eine direkte Abrechnung mit einem inländischen Träger der Sozialversicherung oder der Krankenfürsorge erfolgt, eine Rechnung über diese auszustellen. Dabei haben Musiktherapeuten (Musiktherapeutinnen) sicherzustellen, dass in jedem Fall die der behandelten Person im Sinne der Richtlinie 2011/24/EU gelegte Rechnung nach objektiven, nichtdiskriminierenden Kriterien ausgestellt wird.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40099613","since":"2009-07-01"} -->
+<!-- {"label":"§ 30","id":"NOR40203535","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Dokumentationspflicht**
 § 30. (1) Musiktherapeuten (Musiktherapeutinnen) haben zum Zweck der Berufsausübung nach bestem Wissen und Gewissen unter besonderer Bedachtnahme auf die therapeutische Beziehung Aufzeichnungen über jede musiktherapeutische Behandlung von Personen zu führen. Die Dokumentation hat insbesondere folgende Inhalte, sofern sie Gegenstand der musiktherapeutischen Behandlung oder für diese bedeutsam geworden sind, zu umfassen:
@@ -522,7 +531,7 @@ zur Verfügung zu stellen.
 - 9. erfolgte Einsichtnahmen in die Dokumentation sowie
 - 10. Begründung allfälliger Verweigerungen der Einsichtnahme in die Dokumentation.
 (2) Der behandelten Person oder erforderlichenfalls ihrem gesetzlichen Vertreter (ihrer gesetzlichen Vertreterin) oder ihrem (ihrer) Vorsorgebevollmächtigten sowie Personen, die von der behandelten Person als einsichtsberechtigt benannt wurden, ist auf Verlangen Einsicht in die Dokumentation zu gewähren und gegen Kostenersatz die Herstellung von Kopien zu ermöglichen.
-(3) Musiktherapeuten (Musiktherapeutinnen) sind zur Ermittlung und Verarbeitung personenbezogener Daten gemäß Abs. 1, insbesondere auch automationsunterstützt, sowie zur Übermittlung dieser Daten an Dritte unter der Voraussetzung der Einwilligung der behandelten Person oder erforderlichenfalls ihres gesetzlichen Vertreters (ihrer gesetzlichen Vertreterin) oder ihres (ihrer) Vorsorgebevollmächtigten berechtigt. Erfolgt die Ermittlung, Verarbeitung und Übermittlung der Daten automationsunterstützt, so bedarf es dazu der schriftlichen Einwilligung.
+(Anm.: Abs. 3 aufgehoben durch Art. 38 Z 4, BGBl. I Nr. 37/2018)
 (4) Musiktherapeuten (Musiktherapeutinnen) haben die Dokumentation gemäß Abs. 1 mindestens zehn Jahre aufzubewahren.
 (5) Im Fall des Todes eines (einer) außerhalb einer Einrichtung tätigen Musiktherapeuten (Musiktherapeutin), ist der Erbe (die Erbin) oder der sonstige Rechtsnachfolger (die sonstige Rechtsnachfolgerin) unter Wahrung des Datenschutzes verpflichtet, dessen (deren) diesbezügliche Dokumentation über Behandlungen außerhalb von Einrichtungen für die der Aufbewahrungspflicht entsprechende Dauer gegen Kostenersatz
 - 1. einem (einer) vom verstorbenen Musiktherapeuten (von der verstorbenen Musiktherapeutin) rechtzeitig dem Bundesministerium für Gesundheit, Familie und Jugend schriftlich benannten Musiktherapeuten (Musiktherapeutin), der (die) den Beruf außerhalb einer Einrichtung ausübt und in diese Benennung und Pflichtenübernahme schriftlich eingewilligt hat, oder

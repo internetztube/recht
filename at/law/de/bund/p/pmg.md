@@ -500,10 +500,10 @@ zu entsenden. Für jeden Vertreter ist ein Ersatzmitglied zu bestellen. Die Tät
 § 46. Die Regulierungsbehörde hat auf begründeten schriftlichen Antrag der Europäischen Kommission dieser diejenigen Informationen zu übermitteln, die diese zur Erfüllung ihrer Aufgaben benötigt. Beziehen sich die an die Europäische Kommission zu übermittelnden Informationen auf von Postdiensteanbietern bereitgestellte Daten, hat die Regulierungsbehörde diese Bereitsteller von der Übermittlung der Informationen zu unterrichten.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40112402","since":"2011-01-01"} -->
+<!-- {"label":"§ 47","id":"NOR40203731","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Behandlung von Betriebs- und Geschäftsgeheimnissen**
-§ 47. (1) Die Regulierungsbehörde hat ihr bekannt gewordene Betriebs- oder Geschäftsgeheimnisse insbesondere nach Maßgabe des Datenschutzgesetzes 2000 zu wahren.
+§ 47. (1) Die Regulierungsbehörde hat ihr bekannt gewordene Betriebs- oder Geschäftsgeheimnisse zu wahren.
 (2) Die Entscheidung darüber, ob eine Tatsache als Betriebs- oder Geschäftsgeheimnis einzustufen ist, obliegt der Regulierungsbehörde, die dabei auch eine Abwägung der Interessen des Berechtigten an der Geheimhaltung einerseits und den Interessen Dritter an deren Offenlegung andererseits vorzunehmen hat.
 (3) Hegt die Regulierungsbehörde berechtigte Zweifel an der Schutzwürdigkeit der Geheimhaltung einer Tatsache, hat sie dies dem Berechtigen mitzuteilen und ihn aufzufordern, sein wirtschaftliches Interesse an der Geheimhaltung glaubhaft zu machen.
 
@@ -649,11 +649,11 @@ zu entsenden. Für jeden Vertreter ist ein Ersatzmitglied zu bestellen. Die Tät
 § 61. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40112417","since":"2011-01-01"} -->
+<!-- {"label":"§ 62","id":"NOR40203732","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Vollziehung**
 § 62. (1) Mit der Vollziehung dieses Bundesgesetzes, ausgenommen des § 57, ist die Bundesministerin für Verkehr, Innovation und Technologie betraut.
-(2) Mit der Vollziehung des § 57 ist die Bundesministerin für Justiz betraut.
+(2) Mit der Vollziehung des § 57 ist die Bundesministerin oder der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz betraut.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40112418","since":"2011-01-01"} -->
@@ -667,11 +667,11 @@ zu entsenden. Für jeden Vertreter ist ein Ersatzmitglied zu bestellen. Die Tät
 (6) Die Verordnung des Bundesministers für Verkehr, Innovation und Technologie über den Universaldienst für Postdienstleistungen (Post-Universaldienstverordnung) BGBl. II Nr. 100/2002 in der Fassung BGBl. II Nr. 446/2008, tritt mit Ablauf des 31. Dezember 2010 außer Kraft.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40151302","since":"2013-06-19","amended_by":"BGBl. I Nr. 96/2013"} -->
+<!-- {"label":"§ 64","id":"NOR40203733","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Inkrafttreten**
 § 64. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2011 in Kraft.
 (2) § 3 Z 6 und 7, § 6 Abs. 7, § 7, § 43, § 58 und § 59 Abs. 2 bis 5 treten mit dem auf den Tag der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 (2a) § 40 Z 2 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
-(7) (Anm.: richtig: (4)) Das Inhaltsverzeichnis und § 37 Abs. 4 sowie § 44 Abs. 3 und § 44a in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013 treten am 1. Jänner 2014 in Kraft.
+(4) Das Inhaltsverzeichnis und § 37 Abs. 4 sowie § 44 Abs. 3 und § 44a in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013 treten am 1. Jänner 2014 in Kraft.
