@@ -173,10 +173,10 @@ language_status: "official"
 (2) Bei der Wiederholung der Prüfung sind nur die mit „nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40128394","since":"2011-06-01"} -->
+<!-- {"label":"§ 12","id":"NOR40204601","since":"2018-06-01","amended_by":"BGBl. II Nr. 150/2018"} -->
 
 **Eingeschränkte Zusatzprüfung**
-§ 12. Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Polsterer kann gemäß § 27 Abs. 2 BAG eine eingeschränkte Zusatzprüfung im Lehrberuf Tapezierer/in und Dekorateur/in abgelegt werden. Diese erstreckt sich auf die Gegenstände Prüfarbeit gemäß § 9 Abs. 1 Z 2 und Fachgespräch. Für die Durchführung der eingeschränkten Zusatzprüfung gelten die Bestimmungen der Lehrabschlussprüfung gem. §§ 9, 10 und 11.
+§ 12. Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Polsterer oder im Lehrberuf Polsterer/Polsterin kann gemäß § 27 Abs. 2 des Berufsausbildungsgesetzes eine eingeschränkte Zusatzprüfung im Lehrberuf Tapezierer/in und Dekorateur/in abgelegt werden. Diese erstreckt sich auf die Gegenstände Prüfarbeit gemäß § 9 Abs. 1 Z 2 und Fachgespräch. Für diese Zusatzprüfung gelten die §§ 9, 10 und 11 sinngemäß.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40128395","since":"2011-06-01"} -->
