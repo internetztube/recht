@@ -2646,7 +2646,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 § 192. Verletzt eine Depotbank Bestimmungen dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung oder eines Bescheides, so sind die §§ 70 Abs. 4 und 96 BWG mit der Maßgabe anzuwenden, dass an die Stelle des Konzessionsentzuges gemäß § 70 Abs. 4 Z 3 BWG die Rücknahme der Bewilligung gemäß § 50 Abs. 2 Z 3 tritt.
 
 ## § 193
-<!-- {"label":"§ 193","id":"NOR40195276","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 193","id":"NOR40200806","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **Verfahren und Schlichtungsstelle**
 § 193. (1) Für die Verhängung von Verwaltungsstrafen gemäß §§ 190 bis 191 sowie von Zwangsstrafen gemäß § 192 ist in erster Instanz die FMA zuständig.
@@ -2654,7 +2654,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 (3) Bei der Ermittlung in Verwaltungsstrafverfahren gemäß §§ 190 bis 191 kommen der FMA alle Kompetenzen gemäß den §§ 147 bis 150 zu.
 (3a) Ist ein gerichtliches Strafverfahren wegen einer Tat nach den §§ 189 bis 191 anders als durch Rücktritt von der Verfolgung (Diversion) oder durch rechtskräftigen Schuldspruch beendet worden, so ist dies der FMA mitzuteilen. Die Mitteilung obliegt im Fall der Einstellung des Ermittlungsverfahrens der Staatsanwaltschaft, in allen anderen Fällen dem Gericht.
 (3b) Die Zeit von der Erstattung der Strafanzeige wegen einer Tat nach den §§ 189 bis 191 bis zum Einlangen der Mitteilung gemäß Abs. 3a bei der Behörde ist in die Verjährungsfrist gemäß § 31 Abs. 1 und 2 VStG nicht einzurechnen.
-(4) Die FMA hat Kunden von Verwaltungsgesellschaften oder OGAW, die eine Beschwerde gegen einen Verstoß einer Verwaltungsgesellschaft oder eines OGAW gegen die §§ 10 bis 35 oder gegen eine Bestimmung des 3. oder 4. Hauptstückes zur Anzeige bringen, auf die Möglichkeit einer Beschwerde bei der außergerichtlichen FIN-NET Schlichtungsstelle (§ 3 Z 9 ZaDiG) unter Angabe von deren Sitz und Adresse zu verweisen.
+(4) Die FMA hat Kunden von Verwaltungsgesellschaften oder OGAW, die eine Beschwerde gegen einen Verstoß einer Verwaltungsgesellschaft oder eines OGAW gegen die §§ 10 bis 35 oder gegen eine Bestimmung des 3. oder 4. Hauptstückes zur Anzeige bringen, auf die Möglichkeit einer Beschwerde bei der außergerichtlichen Schlichtungsstelle (§ 98 ZaDiG 2018) unter Angabe von deren Sitz und Adresse zu verweisen.
 
 ## § 194
 <!-- {"label":"§ 194","id":"NOR40130943","since":"2011-09-01"} -->
