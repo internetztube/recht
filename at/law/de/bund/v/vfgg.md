@@ -365,11 +365,6 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 (2) Ergibt sich auch hiebei nicht die erforderliche Stimmenmehrheit, ist eine neue Abstimmung vorzunehmen, bei der die gestellten Anträge nötigenfalls in mehrere Fragepunkte zu zerlegen sind.
 (3) Der über einen Punkt gefasste Beschluss ist der Beratung und Beschlussfassung über alle folgenden Punkte in der Art zugrunde zu legen, dass ihn auch die Stimmführer, die dem früheren Beschluss nicht zugestimmt haben, als Grundlage anzunehmen und danach weiter abzustimmen haben.
 
-## § 33
-<!-- {"label":"§ 33","id":"NOR40147819","since":"2014-01-01"} -->
-
-§ 33. Eine Wiedereinsetzung in den vorigen Stand wegen Versäumung einer Frist kann nur in den Fällen des Art. 144 B-VG stattfinden. Über einen solchen Antrag entscheidet der Verfassungsgerichtshof in nichtöffentlicher Sitzung.
-
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40147820","since":"2014-01-01"} -->
 
