@@ -25,23 +25,23 @@ language_status: "official"
 - 4. die Voraussetzungen, unter denen ein Verbraucher Zugang zu einem Zahlungskonto mit grundlegenden Funktionen hat, und die Bedingungen, zu denen der Verbraucher ein solches Konto nutzen kann.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40181578","since":"2016-09-18"} -->
+<!-- {"label":"§ 2","id":"NOR40200918","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **Begriffsbestimmungen**
 § 2. Für die Zwecke dieses Bundesgesetzes bezeichnet der Ausdruck
 - 1. „Verbraucher“ jede natürliche Person, die zu Zwecken handelt, die nicht ihrer gewerblichen oder beruflichen Tätigkeit zugerechnet werden können;
 - 2. „mit rechtmäßigem Aufenthalt in der Europäischen Union“ den Fall, dass eine natürliche Person aufgrund des Unionsrechts oder aufgrund nationalen Rechts das Recht auf Aufenthalt in einem Mitgliedstaat der Europäischen Union hat, einschließlich Verbraucher ohne festen Wohnsitz und Asylsuchende im Sinne des Genfer Abkommens vom 28. Juli 1951 über die Rechtsstellung der Flüchtlinge, des dazugehörigen Protokolls vom 31. Januar 1967 und anderer einschlägiger völkerrechtlicher Verträge;
 - 3. „Zahlungskonto“ ein auf den Namen eines oder mehrerer Verbraucher lautendes Konto, das für die Ausführung von Zahlungsvorgängen genutzt wird;
-- 4. „Zahlungsdienst“ eine in § 1 Abs. 2 des Zahlungsdienstegesetzes – ZaDiG, BGBl. I Nr. 66/2009, genannte gewerbliche Tätigkeit;
+- 4. „Zahlungsdienst“ eine in § 1 Abs. 2 des Zahlungsdienstegesetzes 2018 – ZaDiG 2018, BGBl. I Nr. 17/2018, genannte gewerbliche Tätigkeit;
 - 5. „Zahlungsvorgang“ die bzw. der vom Zahler oder Zahlungsempfänger ausgelöste Bereitstellung, Transfer oder Abhebung eines Geldbetrags, unabhängig von etwaigen zugrunde liegenden Verpflichtungen im Verhältnis zwischen Zahler und Zahlungsempfänger;
-- 6. „mit einem Zahlungskonto verbundene Dienste“ alle Dienste im Zusammenhang mit der Eröffnung, dem Führen und dem Schließen eines Zahlungskontos einschließlich Zahlungsdiensten und Zahlungsvorgängen, die unter § 2 Abs. 3 Z 7 ZaDiG fallen, sowie Überziehungsmöglichkeiten und Überschreitungen;
-- 7. „Zahlungsdienstleister“ ein in § 1 Abs. 3 ZaDiG angeführtes Rechtssubjekt;
+- 6. „mit einem Zahlungskonto verbundene Dienste“ alle Dienste im Zusammenhang mit der Eröffnung, dem Führen und dem Schließen eines Zahlungskontos einschließlich Zahlungsdiensten und Zahlungsvorgängen, die unter § 3 Abs. 3 Z 7 ZaDiG 2018 fallen, sowie Überziehungsmöglichkeiten und Überschreitungen;
+- 7. „Zahlungsdienstleister“ ein in § 1 Abs. 3 ZaDiG 2018 angeführtes Rechtssubjekt;
 - 8. „Kreditinstitut“ ein Kreditinstitut im Sinne des Art. 4 Abs. 1 Nr. 1 der Verordnung (EU) Nr. 575/2013;
 - 9. „Zahlungsinstrument“ jedes personalisierte Instrument oder jeden personalisierten Verfahrensablauf, das oder der zwischen dem Zahlungsdienstnutzer und dem Zahlungsdienstleister vereinbart wurde und das oder der vom Zahlungsdienstnutzer eingesetzt werden kann, um einen Zahlungsauftrag zu erteilen;
 - 10. „übertragender Zahlungsdienstleister“ den Zahlungsdienstleister, von dem die für die Durchführung eines Kontowechsels erforderlichen Informationen übertragen werden;
 - 11. „empfangender Zahlungsdienstleister“ den Zahlungsdienstleister, an den die für die Durchführung eines Kontowechsels erforderlichen Informationen übertragen werden;
 - 12. „Zahlungsauftrag“ jeden Auftrag, den ein Zahler oder Zahlungsempfänger seinem Zahlungsdienstleister zur Ausführung eines Zahlungsvorgangs erteilt;
-- 13. „Zahler“ eine natürliche oder juristische Person, die Inhaber eines Zahlungskontos ist und die einen Zahlungsauftrag von diesem Zahlungskonto gestattet, oder — falls kein Zahlungskonto des Zahlers vorhanden ist — eine natürliche oder juristische Person, die einen Auftrag zur Zahlung auf das Zahlungskonto eines Zahlungsempfängers erteilt;
+- 13. „Zahler“ eine natürliche oder juristische Person, die Inhaber eines Zahlungskontos ist und die einen Zahlungsauftrag von diesem Zahlungskonto gestattet, oder – falls kein Zahlungskonto des Zahlers vorhanden ist – eine natürliche oder juristische Person, die einen Auftrag zur Zahlung auf das Zahlungskonto eines Zahlungsempfängers erteilt;
 - 14. „Zahlungsempfänger“ eine natürliche oder juristische Person, die den bei einem Zahlungsvorgang transferierten Geldbetrag als Empfänger erhalten soll;
 - 15. „Entgelte“ alle etwaigen Kosten und eventuelle Vertragsstrafen, die der Verbraucher für oder in Bezug auf die Erbringung von mit einem Zahlungskonto verbundenen Diensten an den Zahlungsdienstleister zu entrichten hat;
 - 16. „Habenzinssatz“ jeglichen Satz, zu dem Zinsen an den Verbraucher hinsichtlich seines Guthabens auf einem Zahlungskonto gezahlt werden;
@@ -146,7 +146,7 @@ language_status: "official"
 - 6. zu dem vom Verbraucher angegebenen Datum das beim übertragenden Zahlungsdienstleister geführte Zahlungskonto zu schließen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40181593","since":"2016-09-18"} -->
+<!-- {"label":"§ 17","id":"NOR40200919","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **Pflichten des übertragenden Zahlungsdienstleisters**
 § 17. (1) Sofern die Ermächtigung des Verbrauchers das vorsieht, hat der übertragende Zahlungsdienstleister nach Erhalt einer entsprechenden Aufforderung des empfangenden Zahlungsdienstleisters folgende Schritte zu unternehmen:
@@ -154,9 +154,9 @@ language_status: "official"
 - 2. er akzeptiert mit Wirkung ab dem in der Ermächtigung angegebenen Datum auf dem Zahlungskonto keine eingehenden Überweisungen und Lastschriften mehr, wenn er nicht einen Mechanismus für eine automatische Umleitung von eingehenden Überweisungen und Lastschriften auf das vom Verbraucher beim empfangenden Zahlungsdienstleister geführte oder eröffnete Zahlungskonto vorsieht;
 - 3. er storniert Daueraufträge mit Wirkung ab dem in der Ermächtigung angegebenen Datum;
 - 4. er überweist zu dem in der Ermächtigung angegebenen Datum den verbleibenden positiven Saldo des Zahlungskontos auf das bei dem empfangenden Zahlungsdienstleister eröffnete oder geführte Zahlungskonto;
-- 5. er schließt unbeschadet einer allenfalls im Rahmenvertrag entsprechend § 30 Abs. 1 ZaDiG vereinbarten Kündigungsfrist das Zahlungskonto zu dem in der Ermächtigung angegebenen Datum, sofern der Verbraucher keine offenen Verpflichtungen auf diesem Zahlungskonto mehr hat und die Schritte nach den Z 1, 2 und 4 vollzogen wurden.
+- 5. er schließt unbeschadet einer allenfalls im Rahmenvertrag entsprechend § 51 Abs. 1 ZaDiG 2018 vereinbarten Kündigungsfrist das Zahlungskonto zu dem in der Ermächtigung angegebenen Datum, sofern der Verbraucher keine offenen Verpflichtungen auf diesem Zahlungskonto mehr hat und die Schritte nach den Z 1, 2 und 4 vollzogen wurden.
 (2) Kann das Zahlungskonto des Verbrauchers aufgrund noch offener Verpflichtungen nicht zu dem in der Ermächtigung angegebenen Datum geschlossen werden, hat der übertragende Zahlungsdienstleister den Verbraucher davon umgehend zu verständigen.
-(3) Der übertragende Zahlungsdienstleister darf Zahlungsinstrumente nicht vor dem in der Ermächtigung des Verbrauchers angegebenen Datum blockieren. Ein allenfalls bestehendes Recht des Zahlungsdienstleisters, ein Zahlungsinstrument entsprechend § 37 Abs. 1 ZaDiG zu sperren, bleibt davon unberührt.
+(3) Der übertragende Zahlungsdienstleister darf Zahlungsinstrumente nicht vor dem in der Ermächtigung des Verbrauchers angegebenen Datum blockieren. Ein allenfalls bestehendes Recht des Zahlungsdienstleisters, ein Zahlungsinstrument entsprechend § 62 Abs. 1 ZaDiG 2018 zu sperren, bleibt davon unberührt.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40181594","since":"2016-09-18"} -->
@@ -175,7 +175,7 @@ language_status: "official"
 (3) Entscheidet sich der Verbraucher dafür, den Zahlern oder Zahlungsempfängern die Informationen nach Abs. 1 Z 4 und 5 persönlich zu übermitteln, anstatt dem empfangenden Zahlungsdienstleister gemäß § 16 seine diesbezügliche ausdrückliche Einwilligung zu geben, stellt der empfangende Zahlungsdienstleister ihm innerhalb der Frist nach Abs. 1 Musterschreiben zur Verfügung, welche die Angaben zur neuen Zahlungskontoverbindung sowie das in der Ermächtigung angegebene Datum enthalten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40181595","since":"2016-09-18"} -->
+<!-- {"label":"§ 19","id":"NOR40200920","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **Erleichterung der grenzüberschreitenden Kontoeröffnung**
 § 19. (1) Der Zahlungsdienstleister hat einen Verbraucher, der bei ihm ein Zahlungskonto unterhält und der bei einem in einem anderen Mitgliedstaat ansässigen Zahlungsdienstleister ein Zahlungskonto eröffnen will, nach Erhalt einer entsprechenden Aufforderung in folgender Weise zu unterstützen:
@@ -183,21 +183,21 @@ language_status: "official"
 - 2. er überweist jeglichen verbleibenden positiven Saldo auf dem Zahlungskonto des Verbrauchers auf das bei dem neuen Zahlungsdienstleister eröffnete oder geführte Zahlungskonto, vorausgesetzt die Aufforderung enthält vollständige Angaben, welche die Identifizierung des neuen Zahlungsdienstleisters und des Zahlungskontos des Verbrauchers ermöglichen;
 - 3. er schließt das Zahlungskonto des Verbrauchers.
 (2) Sofern der Verbraucher auf diesem Zahlungskonto keine offenen Verpflichtungen mehr hat, hat der Zahlungsdienstleister die Schritte nach Abs. 1 Z 1 bis 3 zu dem vom Verbraucher genannten Datum zu vollziehen, das mindestens sechs Geschäftstage nach dem Eingang des Verbraucherwunsches beim Zahlungsdienstleister liegen muss, wenn die Parteien nicht eine kürzere Frist vereinbart haben. Kann das Zahlungskonto aufgrund noch offener Verpflichtungen nicht geschlossen werden, hat der Zahlungsdienstleister den Verbraucher davon umgehend zu verständigen.
-(3) Abs. 2 lässt eine allfällige entsprechend § 30 Abs. 1 ZaDiG vereinbarte Kündigungsfrist unberührt, die der Verbraucher bei einer ordentlichen Kündigung des Rahmenvertrags einzuhalten hat.
+(3) Abs. 2 lässt eine allfällige entsprechend § 51 Abs. 1 ZaDiG 2018 vereinbarte Kündigungsfrist unberührt, die der Verbraucher bei einer ordentlichen Kündigung des Rahmenvertrags einzuhalten hat.
 (4) Das dem Verbraucher gemäß Abs. 1 Z 1 zur Verfügung gestellte Verzeichnis verpflichtet den neuen Zahlungsdienstleister nicht, Dienstleistungen vorzusehen, die er ansonsten nicht erbringt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40181596","since":"2016-09-18"} -->
+<!-- {"label":"§ 20","id":"NOR40200921","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **Entgelte für den Kontowechsel-Service**
 § 20. (1) Der übertragende und der empfangende Zahlungsdienstleister haben dem Verbraucher unentgeltlich Zugang zu seinen personenbezogenen Daten zu gewähren, die bei ihnen zu bestehenden Daueraufträgen und Lastschriften vorhanden sind.
 (2) Der übertragende Zahlungsdienstleister hat die vom empfangenden Zahlungsdienstleister angeforderten Informationen gemäß § 17 Abs. 1 Z 1 zu übermitteln, ohne von diesem oder vom Verbraucher ein Entgelt dafür zu verlangen.
 (3) Der übertragende Zahlungsdienstleister darf dem Verbraucher für die Kündigung des bei ihm geführten Zahlungskontos nur dann ein Entgelt verrechnen, wenn
 - 1. der Rahmenvertrag für die Dauer von nicht mehr als zwölf Monaten abgeschlossen wurde,
-- 2. das Entgelt im Rahmenvertrag gemäß § 28 Abs. 1 Z 3 lit. a ZaDiG vereinbart wurde und es angemessen und an den tatsächlichen Kosten des Zahlungsdienstleisters ausgerichtet ist, und
-- 3. die Kündigung nicht vor dem Inkrafttreten einer Änderung des Rahmenvertrags gemäß § 29 Abs. 1 Z 2 lit. b ZaDiG erfolgt.
+- 2. das Entgelt im Rahmenvertrag gemäß § 48 Abs. 1 Z 3 lit. a ZaDiG 2018 vereinbart wurde und es angemessen und an den tatsächlichen Kosten des Zahlungsdienstleisters ausgerichtet ist, und
+- 3. die Kündigung nicht vor dem Inkrafttreten einer Änderung des Rahmenvertrags gemäß § 50 Abs. 1 Z 2 lit. b ZaDiG 2018 erfolgt.
 (4) Für alle anderen Dienste, die der übertragende oder der empfangende Zahlungsdienstleister nach den Bestimmungen dieses Hauptstücks bei einem Kontowechsel zu erbringen haben, dürfen dem Verbraucher nur dann Entgelte verrechnet werden, wenn sie
-- 1. vorher gemäß § 28 Abs. 1 Z 3 lit. a ZaDiG vereinbart wurden und
+- 1. vorher gemäß § 48 Abs. 1 Z 3 lit. a ZaDiG 2018 vereinbart wurden und
 - 2. angemessen und an den tatsächlichen Kosten des betreffenden Zahlungsdienstleisters ausgerichtet sind.
 
 ## § 21
@@ -276,10 +276,10 @@ language_status: "official"
 (4) Entgelte, die das Kreditinstitut vom Verbraucher aufgrund der Nichteinhaltung seiner Verpflichtungen aus dem Rahmenvertrag verlangt, müssen angemessen sein. Bei der Beurteilung der Angemessenheit sind insbesondere die durchschnittlichen Entgelte zu berücksichtigen, die von Kreditinstituten in Österreich in solchen Fällen verrechnet werden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40181603","since":"2016-09-18"} -->
+<!-- {"label":"§ 27","id":"NOR40200922","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **Rahmenverträge und Kündigung**
-§ 27. (1) Rahmenverträge über ein Zahlungskonto mit grundlegenden Funktionen unterliegen den Bestimmungen des ZaDiG, sofern in Abs. 2 bis 4 nichts anderes vorgesehen ist.
+§ 27. (1) Rahmenverträge über ein Zahlungskonto mit grundlegenden Funktionen unterliegen den Bestimmungen des ZaDiG 2018, sofern in Abs. 2 bis 4 nichts anderes vorgesehen ist.
 (2) Das Kreditinstitut darf einen Rahmenvertrag über ein Zahlungskonto mit grundlegenden Funktionen nur dann einseitig kündigen, wenn mindestens eine der folgenden Bedingungen erfüllt ist:
 - 1. der Verbraucher hat das Zahlungskonto absichtlich für nicht rechtmäßige Zwecke genutzt;
 - 2. über das Zahlungskonto wurde in mehr als 24 aufeinanderfolgenden Monaten kein Zahlungsvorgang abgewickelt;
@@ -352,12 +352,12 @@ language_status: "official"
 § 31. Von der FMA beauftragte Sachverständige unterliegen der Verschwiegenheitspflicht gemäß § 14 Abs. 2 Finanzmarktaufsichtsbehördengesetz – FMABG, BGBl. I Nr. 97/2001.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40181608","since":"2016-09-18"} -->
+<!-- {"label":"§ 32","id":"NOR40200923","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **6. Hauptstück**
 **Straf- und Schlussbestimmungen**
 **Strafbestimmungen**
-§ 32. (1) Wer als gemäß § 9 des Verwaltungsstrafgesetzes 1991 – VStG, BGBl. Nr. 52/1991 idF BGBl. I Nr. 194/1999, Verantwortlicher eines Zahlungsdienstleisters oder einer in Österreich gemäß § 12 ZaDiG errichteten Zweigstelle eines in einem anderen Mitgliedstaat zugelassenen Zahlungsdienstleisters
+§ 32. (1) Wer als gemäß § 9 des Verwaltungsstrafgesetzes 1991 – VStG, BGBl. Nr. 52/1991 idF BGBl. I Nr. 194/1999, Verantwortlicher eines Zahlungsdienstleisters oder einer in Österreich gemäß § 27 ZaDiG 2018 errichteten Zweigstelle eines in einem anderen Mitgliedstaat zugelassenen Zahlungsdienstleisters
 - 1. dem Verbraucher die nach den §§ 6, 7 und 15 vorgeschriebenen Informationen nicht oder nicht vollständig erteilt oder in diese Informationen falsche Angaben aufnimmt;
 - 2. dem Verbraucher die nach § 8 vorgeschriebene Entgeltaufstellung nicht oder nicht vollständig zur Verfügung stellt oder in diese Entgeltaufstellung falsche Angaben aufnimmt;
 - 3. in seinen Vertrags-, Geschäfts- und Marketinginformationen für Verbraucher oder in der Entgeltinformation gemäß § 6 oder in der Entgeltaufstellung gemäß § 8 für seine Dienste oder Produkte firmeneigene Bezeichnungen verwendet, ohne dabei die Vorgaben des § 9 einzuhalten;
