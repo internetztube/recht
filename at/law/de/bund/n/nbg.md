@@ -511,14 +511,14 @@ zu erstatten und die diesbezüglich geforderten Unterlagen vorzulegen.
 (3) Für den Tag der Übernahme ist eine Abschlußbilanz aufzustellen.
 
 ## Art. 15 § 79
-<!-- {"label":"Art. 15 § 79","id":"NOR40130248","since":"2011-08-01","amended_by":"BGBl. I Nr. 50/2011"} -->
+<!-- {"label":"Art. 15 § 79","id":"NOR40200902","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **ARTIKEL XV**
 **Verfahrens- und Strafbestimmungen**
 § 79. (1) Die nachstehend in Ziffer 1 bis 5 genannten Personen (Bargeldakteure) sind verpflichtet, sicherzustellen, dass die Euro-Banknoten und Euro-Münzen, die sie erhalten haben und wieder in Umlauf geben wollen, auf ihre Echtheit geprüft werden:
 - 1. Kreditinstitute gemäß § 1 BWG,
 - 2. Kredit- und Finanzinstitute aus Mitgliedstaaten (§§ 9, 11, 13 BWG), die in Österreich über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs tätig werden,
-- 3. sonstige Zahlungsdienstleister (§ 1 Abs. 3 ZaDiG) sowie
+- 3. sonstige Zahlungsdienstleister (§ 1 Abs. 3 ZaDiG 2018) sowie
 - 4. sonstige Unternehmer (§ 1 UGB),
   - – zu deren Aufgaben die Bearbeitung und Ausgabe von Banknoten und Münzen gehört, einschließlich Geldtransportunternehmen, oder
   - – deren Tätigkeit im Umtausch von Banknoten oder Münzen verschiedener Devisen besteht, oder
