@@ -380,11 +380,10 @@ Der Verlust des Aufenthaltsrechtes ist dem Asylwerber mit Verfahrensanordnung (�
 § 21. Gemäß § 15 Abs. 1 Z 5 übergebene Dokumente und Gegenstände sind dem Asylwerber so schnell wie möglich zurückzustellen, wenn sie für das Verfahren nach diesem Bundesgesetz, in einem Verfahren nach einem Vertrag über die Zuständigkeit zur Prüfung des Asylantrags oder des Antrages auf internationalen Schutz oder der Dublin Verordnung nicht mehr benötigt werden. Die Sicherstellung nach anderen Bundesgesetzen bleibt unberührt. Die Beweismittel sind erforderlichenfalls der zuständigen Behörde oder dem zuständigen Gericht zu übergeben. Dem Betroffenen ist über Verlangen Auskunft zu geben und die Übergabe nach Satz 3 zu bestätigen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40180785","since":"2016-06-01","amended_by":"BGBl. I Nr. 24/2016"} -->
+<!-- {"label":"§ 22","id":"NOR40180794","since":"2018-06-01","amended_by":"BGBl. I Nr. 24/2016"} -->
 
 **Entscheidungen**
-§ 22. (1) Abweichend von § 73 Abs. 1 AVG ist über einen Antrag auf internationalen Schutz längstens binnen 15 Monaten zu entscheiden.
-(Anm.: Abs. 2 bis Abs. 5 aufgehoben durch BGBl. I Nr. 87/2012)
+§ 22. (Anm.: Abs. 1 bis Abs. 5 aufgehoben durch BGBl. I Nr. 87/2012)
 (6) Verfahren über Anträge auf internationalen Schutz sind, wenn sich der Asylwerber in Schubhaft befindet, je nach Stand des Verfahrens vom Bundesamt oder vom Bundesverwaltungsgericht vordringlich zu behandeln. Diese Fälle sind schnellstmöglich, längstens jedoch binnen je drei Monaten zu entscheiden. Wird der Asylwerber während des Verfahrens, aber vor Ablauf der jeweiligen Entscheidungsfrist, aus der Schubhaft entlassen, sind die Verfahren nach der Frist des § 73 Abs. 1 AVG zu Ende zu führen; § 27 bleibt unberührt.
 (7) Das Bundesamt und das Bundesverwaltungsgericht haben die zuständige Landespolizeidirektion über die Durchsetzbarkeit von Entscheidungen im Flughafenverfahren zu verständigen.
 (8) Kommt die Richtlinie 2001/55/EG über vorübergehenden Schutz im Falle eines Massenzustroms von Vertriebenen und Maßnahmen zur Förderung einer ausgewogenen Verteilung der Belastung, die mit der Aufnahme dieser Personen und den Folgen dieser Aufnahme verbunden sind, auf die Mitgliedstaaten zur Anwendung oder wird eine Verordnung gemäß § 62 erlassen, ist der Fristenlauf von Verfahren Betroffener nach diesem Bundesgesetz für die Dauer des vorübergehenden Schutzes gehemmt.
