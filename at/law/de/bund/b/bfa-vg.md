@@ -261,7 +261,7 @@ Dabei ist vor allem auf das Bestehen oder Fehlen von staatlicher Verfolgung, Sch
 (3) Abs. 1 ist auf Beschwerden gegen Entscheidungen des Bundesamtes auf Grund eines Antrages auf Erteilung eines Aufenthaltstitels gemäß dem 7. Hauptstück des AsylG 2005 nicht anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40198454","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 21","id":"NOR40198455","since":"2018-06-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
 **Verfahren vor dem Bundesverwaltungsgericht**
 § 21. (1) Zu Verhandlungen vor dem Bundesverwaltungsgericht ist das Bundesamt zu laden; diesem kommt das Recht zu, Anträge und Fragen zu stellen.
@@ -271,7 +271,7 @@ Dabei ist vor allem auf das Bestehen oder Fehlen von staatlicher Verfolgung, Sch
 - 2. der Status des subsidiär Schutzberechtigten aberkannt wurde (§ 9 AsylG 2005), oder
 - 3. bei Fremden, deren Aufenthalt im Bundesgebiet gemäß § 46a Abs. 1 Z 2 FPG geduldet war, die Zulässigkeit der Abschiebung festgestellt wurde.
 Diese Frist kann überschritten werden, sofern dies zur angemessenen und vollständigen Prüfung der Beschwerde erforderlich ist. Diesfalls gilt die Entscheidungsfrist nach § 34 Abs. 1 VwGVG. Abweichend von Satz 1 erkennt das Bundesverwaltungsgericht binnen zwei Monaten über Beschwerden gegen Entscheidungen, mit denen der Status des Asylberechtigten gemäß § 7 Abs. 2 AsylG 2005 aberkannt wurde, ohne den Status des subsidiär Schutzberechtigten zuzuerkennen.
-(2b) Abweichend von § 34 Abs. 1 VwGVG erkennt das Bundesverwaltungsgericht über Beschwerden gegen Entscheidungen des Bundesamtes über Anträge auf internationalen Schutz binnen zwölf Monaten, sofern in diesem Bundesgesetz oder im AsylG 2005 nichts anderes bestimmt ist.
+(Anm.: Abs. 2b mit Ablauf des 31.5.2018 außer Kraft getreten)
 (3) Ist der Beschwerde gegen die Entscheidung des Bundesamtes im Zulassungsverfahren stattzugeben, ist das Verfahren zugelassen. Der Beschwerde gegen die Entscheidung im Zulassungsverfahren ist auch stattzugeben, wenn der vorliegende Sachverhalt so mangelhaft ist, dass die Durchführung oder Wiederholung einer mündlichen Verhandlung unvermeidlich erscheint.
 (4) In Verfahren gegen eine Entscheidung im Flughafenverfahren (§ 33 AsylG 2005) hat das Bundesverwaltungsgericht, wenn der Sachverhalt hinreichend festgestellt wurde oder die Feststellung des maßgeblichen Sachverhaltes durch das Bundesverwaltungsgericht selbst im Interesse der Raschheit gelegen oder mit einer erheblichen Kostenersparnis verbunden ist, eine Entscheidung in der Sache zu treffen.
 (5) Wird gegen eine aufenthaltsbeendende Maßnahme Beschwerde beim Bundesverwaltungsgericht erhoben und hält sich der Fremde zum Zeitpunkt der Erlassung der Beschwerdeentscheidung nicht mehr im Bundesgebiet auf, so hat das Bundesverwaltungsgericht festzustellen, ob die aufenthaltsbeendende Maßnahme zum Zeitpunkt der Erlassung rechtmäßig war. War die aufenthaltsbeendende Maßnahme nicht rechtmäßig, ist die Wiedereinreise unter einem zu gestatten.
