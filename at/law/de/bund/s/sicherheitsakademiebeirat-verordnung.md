@@ -31,10 +31,10 @@ language_status: "official"
 - 3. bei der Bestimmung von Forschungsschwerpunkten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40016402","since":"2001-02-07"} -->
+<!-- {"label":"§ 2","id":"NOR40202300","since":"2018-06-01","amended_by":"BGBl. II Nr. 103/2018"} -->
 
 **Zusammensetzung**
-§ 2. (1) Dem Beirat gehören ein Vorsitzender, sein Stellvertreter und acht weitere Mitglieder an, die vom Bundesminister für Inneres bestellt werden.
+§ 2. (1) Dem Beirat gehören ein Vorsitzender, sein Stellvertreter und acht weitere Mitglieder an, die vom Bundesminister für Inneres bestellt werden. Der Bundesminister für Inneres hat einen Vertreter des Bundesministeriums für Inneres mit dem Vorsitz des Beirats zu betrauen.
 (2) Bei der Bestellung der weiteren Mitglieder hat der Bundesminister für Inneres auf die Vorschläge folgender Institutionen zur Besetzung je einer Mitgliedsstelle Bedacht zu nehmen:
 - 1. der Verwaltungsakademie des Bundes,
 - 2. der Gewerkschaft Öffentlicher Dienst,
@@ -42,10 +42,10 @@ language_status: "official"
 - 4. der Arbeitsgruppe für Gleichbehandlungsfragen des Bundesministeriums für Inneres.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40016403","since":"2001-02-07"} -->
+<!-- {"label":"§ 3","id":"NOR40202301","since":"2018-06-01","amended_by":"BGBl. II Nr. 103/2018"} -->
 
 **Funktionsperiode**
-§ 3. (1) Der Beirat wird für fünf Jahre bestellt. Bei vorzeitigem Ausscheiden eines Mitglieds ist ein Nachfolger für den Rest der Funktionsperiode zu bestellen.
+§ 3. (1) Der Beirat wird für zwei Jahre bestellt. Bei vorzeitigem Ausscheiden eines Mitglieds ist ein Nachfolger für den Rest der Funktionsperiode zu bestellen.
 (2) Der Bundesminister für Inneres kann Mitglieder wegen schwerer Verletzung ihrer Pflichten als Mitglieder des Beirats, Verzichts oder längerfristiger Verhinderung abberufen.
 
 ## § 4
