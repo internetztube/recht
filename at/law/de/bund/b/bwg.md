@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40195794","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40200729","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -61,9 +61,9 @@ sofern der Handel nicht für das Privatvermögen erfolgt;
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 753/1996)
 - 5. die Erteilung von Handelsauskünften;
 - 6. die Erbringung von Schließfachverwaltungsdiensten;
-- 7. die Erbringung von Zahlungsdiensten gemäß § 1 Abs. 2 Zahlungsdienstegesetz – ZaDiG, BGBl. I Nr. 66/2009;
+- 7. die Erbringung von Zahlungsdiensten gemäß § 1 Abs. 2 des Zahlungsdienstegesetzes 2018 – ZaDiG 2018, BGBl. I Nr. 17/2018;
 - 8. Die Ausgabe von E-Geld gemäß § 1 Abs. 1 E-Geldgesetz 2010, BGBl. I Nr. 107/2010.
-(3) Kreditinstitute sind auch zur Durchführung der in Abs. 1 Z 22 (Wechselstubengeschäft) und Abs. 2 Z 1 bis 6 genannten Tätigkeiten berechtigt, weiters zur Erbringung des in § 1 Abs. 2 Z 5 ZaDiG genannten Finanztransfergeschäftes sowie zu den in § 5 Abs. 2 Z 2 ZaDiG genannten Tätigkeiten und zur Durchführung aller sonstigen Tätigkeiten, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend dem jeweiligen Konzessionsumfang stehen oder Hilfstätigkeiten in Bezug auf diese darstellen, wie insbesondere die Vermittlung von Bausparverträgen, von Unternehmen und Betrieben, von Investmentfondsanteilen, von Eigenmittelanteilen, die Erbringung von Dienstleistungen im Bereich der automatischen Datenverarbeitung sowie der Vertrieb von Kreditkarten. Weiters sind sie im Rahmen der devisenrechtlichen Bestimmungen zum Handel mit Münzen und Medaillen sowie mit Barren aus Gold berechtigt, ferner zur Vermietung von Schrankfächern (Safes) unter Mitverschluss durch die Vermieter. Sie sind auch zur Erbringung der in § 3 Abs. 2 Z 1 bis 3 WAG 2018 genannten Wertpapierdienstleistungen und der Datenbereitstellungsdienste gemäß § 1 Z 63 WAG 2018 berechtigt. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1 und Z 3 oder gemäß Abs. 1 Z 2 haben, sind zur Durchführung der in § 1 Abs. 2 Z 1 bis 4 und 6 ZaDiG genannten Zahlungsdienste berechtigt und Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 6 haben, sind zur Durchführung der in § 1 Abs. 2 Z 4 und 6 ZaDiG genannten Zahlungsdienste berechtigt. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1 und 3 oder gemäß Abs. 1 Z 2 oder Z 6 haben, sind zur Ausgabe von E-Geld gemäß § 1 Abs. 1 E-Geldgesetz 2010 berechtigt. Im Übrigen bedarf die gewerbliche Erbringung von Zahlungsdiensten nach § 1 Abs. 2 ZaDiG und die Ausgabe von E-Geld gemäß § 1 Abs. 1 E-Geldgesetz 2010 durch Kreditinstitute einer Konzession der FMA, die sich nach den Konzessionsvoraussetzungen des BWG richtet. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1, 3, 7 oder 8 haben, sind zur Vermittlung des jeweiligen Bankgeschäfts gemäß Abs. 1 Z 18 lit. a bis d berechtigt.
+(3) Kreditinstitute sind auch zur Durchführung der in Abs. 1 Z 22 (Wechselstubengeschäft) und Abs. 2 Z 1 bis 6 genannten Tätigkeiten berechtigt, weiters zur Erbringung des in § 1 Abs. 2 Z 6 ZaDiG 2018 genannten Finanztransfergeschäftes sowie zu den in § 7 Abs. 2 Z 2 ZaDiG 2018 genannten Tätigkeiten und zur Durchführung aller sonstigen Tätigkeiten, die in unmittelbarem Zusammenhang mit der Banktätigkeit entsprechend dem jeweiligen Konzessionsumfang stehen oder Hilfstätigkeiten in Bezug auf diese darstellen, wie insbesondere die Vermittlung von Bausparverträgen, von Unternehmen und Betrieben, von Investmentfondsanteilen, von Eigenmittelanteilen, die Erbringung von Dienstleistungen im Bereich der automatischen Datenverarbeitung sowie der Vertrieb von Kreditkarten. Weiters sind sie im Rahmen der devisenrechtlichen Bestimmungen zum Handel mit Münzen und Medaillen sowie mit Barren aus Gold berechtigt, ferner zur Vermietung von Schrankfächern (Safes) unter Mitverschluss durch die Vermieter. Sie sind auch zur Erbringung der in § 3 Abs. 2 Z 1 bis 3 WAG 2018 genannten Wertpapierdienstleistungen und der Datenbereitstellungsdienste gemäß § 1 Z 63 WAG 2018 berechtigt. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1 und Z 3 oder gemäß Abs. 1 Z 2 haben, sind zur Durchführung der in § 1 Abs. 2 Z 1 bis 5, 7 und 8 (Anm.: ZaDiG 2018) genannten Zahlungsdienste berechtigt und Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 6 haben, sind zur Durchführung der in § 1 Abs. 2 Z 5 ZaDiG 2018 genannten Zahlungsdienste berechtigt. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1 und 3 oder gemäß Abs. 1 Z 2 oder Z 6 haben, sind zur Ausgabe von E-Geld gemäß § 1 Abs. 1 E-Geldgesetz 2010 berechtigt. Im Übrigen bedarf die gewerbliche Erbringung von Zahlungsdiensten nach § 1 Abs. 2 ZaDiG 2018 und die Ausgabe von E-Geld gemäß § 1 Abs. 1 E-Geldgesetz 2010 durch Kreditinstitute einer Konzession der FMA, die sich nach den Konzessionsvoraussetzungen des BWG richtet. Kreditinstitute, die eine Konzession gemäß Abs. 1 Z 1, 3, 7 oder 8 haben, sind zur Vermittlung des jeweiligen Bankgeschäfts gemäß Abs. 1 Z 18 lit. a bis d berechtigt.
 (4) Der Bundesminister für Finanzen kann durch Verordnung die Liste der Tätigkeiten der Abs. 1 und 2 ändern oder ergänzen, wenn dies auf Grund von inhaltlich ausreichend bestimmten Verpflichtungen der Republik Österreich, die sich aus dem Beitritt zur Europäischen Union ergeben, erforderlich ist; sofern die Liste der Tätigkeiten des Abs. 2 geändert oder ergänzt wird, hat der Bundesminister für Finanzen die Verordnung im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft zu erlassen.
 (5) Bei der Entscheidung von Rechtsstreitigkeiten aus Bankgeschäften ist der Einwand, daß dem Anspruch ein als Spiel oder Wette zu beurteilendes Differenzgeschäft zugrunde liegt, unzulässig, sofern zumindest eine Vertragspartei zur gewerblichen Durchführung solcher Bankgeschäfte berechtigt ist.
 (6) § 1346 Abs. 2 ABGB ist auf Haftungen, die Kreditinstitute im Rahmen ihres Geschäftsbetriebs übernehmen, nicht anzuwenden.
@@ -325,7 +325,7 @@ als nur eine Tätigkeit. Tätigkeiten in geschäftsführender Funktion oder als 
 Zulassungen von Zweigstellen, die Kreditinstituten mit Sitz in einem Drittland erteilt werden, hat die FMA der Europäischen Kommission, der EBA und dem Europäischen Bankenausschuss (EBC) unverzüglich mitzuteilen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40195822","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 9","id":"NOR40200730","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **III. Niederlassungs- und Dienstleistungsfreiheit**
 **Kreditinstitute aus Mitgliedstaaten in Österreich**
@@ -337,9 +337,9 @@ Zulassungen von Zweigstellen, die Kreditinstituten mit Sitz in einem Drittland e
 (4) Nach der Mitteilung gemäß Abs. 3, spätestens aber nach Ablauf einer zweimonatigen Frist, darf das Kreditinstitut gemäß Abs. 1 die Zweigstelle errichten und den Geschäftsbetrieb aufnehmen.
 (5) Das Kreditinstitut gemäß Abs. 1 hat der FMA jede Änderung der Angaben nach § 10 Abs. 2 Z 2 bis 4 und Abs. 4 Z 2 mindestens einen Monat vor der Durchführung dieser Änderung schriftlich anzuzeigen. Die FMA kann sich hierzu gemäß Abs. 3 Z 1 oder 2 äußern.
 (6) Das erstmalige Tätigwerden in Österreich im Wege des freien Dienstleistungsverkehrs erfordert eine Mitteilung der zuständigen Behörde des Herkunftsmitgliedstaates an die FMA, welche der Tätigkeiten nach Anhang I der Richtlinie 2013/36/EU ausgeübt werden sollen.
-(7) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich über eine Zweigstelle ausüben, haben die §§ 31 bis 39a, 39e, 41, 44 Abs. 3 bis 6, 60 bis 63, 65 Abs. 3a, 66 bis 68, 74 bis 75, 93 Abs. 1, 94, 95 Abs. 3 und 4 sowie je nach ihrem Geschäftsgegenstand die §§ 47 bis 67, 69 und 70 WAG 2018 sowie Art. 14 bis 26 der Verordnung (EU) Nr. 600/2014, die §§ 4 und 26 bis 48 ZaDiG und die übrigen in § 69 genannten Bundesgesetze und EU-Verordnungen und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
+(7) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich über eine Zweigstelle ausüben, haben die §§ 22b, 31 bis 39a, 39e, 41, 44 Abs. 3 bis 6, 60 bis 63, 65 Abs. 3a, 66 bis 68, 74 bis 75, 93 Abs. 1, 94, 95 Abs. 3 und 4 sowie je nach ihrem Geschäftsgegenstand die §§ 47 bis 67, 69 und 70 WAG 2018 sowie Art. 14 bis 26 der Verordnung (EU) Nr. 600/2014, die §§ 5 und 6 sowie das 3. und 4. Hauptstück des ZaDiG 2018 und die übrigen in § 69 genannten Bundesgesetze und EU-Verordnungen und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
 (7a) Die FMA kann verlangen, dass jedes Kreditinstitut gemäß Abs. 1 mit einer Zweigstelle in Österreich gemäß Art. 4 Abs. 1 Nummer 17 der Verordnung (EU) Nr. 575/2013 in regelmäßigen Abständen Bericht über seine Tätigkeiten in Österreich erstattet. Diese Berichte dürfen nur für statistische Zwecke oder für Informations- oder Aufsichtszwecke angefordert werden. Die FMA kann von den Kreditinstituten insbesondere jene Informationen verlangen, um beurteilen zu können, ob es sich bei der Zweigstelle um eine bedeutende Zweigstelle gemäß § 18 handelt.
-(8) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich im Wege des freien Dienstleistungsverkehrs erbringen, haben die §§ 31 bis 39a, 39e, 66 bis 68, 93 Abs. 1, 94, 95 Abs. 3 und 4 BWG sowie je nach ihrem Geschäftsgegenstand die §§ 4 und 26 bis 48 ZaDiG, die übrigen in § 69 genannten Bundesgesetze und EU-Verordnungen und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
+(8) Kreditinstitute gemäß Abs. 1, die Tätigkeiten in Österreich im Wege des freien Dienstleistungsverkehrs erbringen, haben die §§ 31 bis 39a, 39e, 66 bis 68, 93 Abs. 1, 94, 95 Abs. 3 und 4 BWG sowie je nach ihrem Geschäftsgegenstand die §§ 5 und 6 sowie das 3. und 4. Hauptstück des ZaDiG 2018, die übrigen in § 69 genannten Bundesgesetze und EU-Verordnungen und die auf Grund der vorgenannten Vorschriften erlassenen Verordnungen und Bescheide einzuhalten.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40163704","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
@@ -1083,11 +1083,11 @@ durch Verordnung festzulegen. Sie hat dabei die Anforderungen von Z 2 und 3 des 
 (7) Die FMA wird für die Zwecke des Art. 36 der Richtlinie 2014/17/EU als Kontaktstelle benannt. Sie ist zur Zusammenarbeit und zum Informationsaustausch mit Kontaktstellen in anderen Mitgliedstaaten gemäß den Bestimmungen des § 77 Abs. 5 berechtigt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40117774","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
+<!-- {"label":"§ 34","id":"NOR40200732","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **Verbrauchergirokontoverträge**
 § 34. (1) Verbrauchergirokonten sind Konten von Verbrauchern im Sinne des § 1 Abs. 1 Z 2 KSchG.
-(2) Der Verbrauchergirokontovertrag hat zusätzlich zu den Informationen gemäß ZaDiG zumindest den Jahreszinssatz für Guthaben, sofern diese Information nicht bereits im Rahmen der gemäß § 28 ZaDiG erteilten Informationen gegeben wird, zu enthalten.
+(2) Der Verbrauchergirokontovertrag hat zusätzlich zu den Informationen gemäß ZaDiG 2018 zumindest den Jahreszinssatz für Guthaben, sofern diese Information nicht bereits im Rahmen der gemäß § 48 ZaDiG 2018 erteilten Informationen gegeben wird, zu enthalten.
 (3) Das Kreditinstitut hat mittels Kontoauszug dem Verbraucher zumindest einmal vierteljährlich den Kontostand bekanntzugeben.
 
 ## § 35
@@ -1115,17 +1115,17 @@ durch Verordnung festzulegen. Sie hat dabei die Anforderungen von Z 2 und 3 des 
 - 4. vor der Ausgabe von Scheckformularen an Jugendliche hat das Kreditinstitut die Ordnungsgemäßheit der bisherigen Kontogestion, insbesondere den gegenwärtigen Kontostand, zu prüfen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40117776","since":"2011-01-01","amended_by":"BGBl. I Nr. 28/2010"} -->
+<!-- {"label":"§ 37","id":"NOR40200733","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **Wertstellung**
-§ 37. (1) Kreditinstitute haben im Geldverkehr mit Verbrauchern im Sinn des § 1 Abs. 1 Z 2 KSchG Beträge im Zusammenhang mit Spareinlagen, Kreditkonten oder Girokonten, sofern diese nicht unter den Anwendungsbereich der §§ 42 und 43 ZaDiG fallen,
+§ 37. (1) Kreditinstitute haben im Geldverkehr mit Verbrauchern im Sinn des § 1 Abs. 1 Z 2 KSchG Beträge im Zusammenhang mit Spareinlagen, Kreditkonten oder Girokonten, sofern diese nicht unter den Anwendungsbereich der §§ 77 und 78 ZaDiG 2018 fallen,
 - 1. spätestens taggleich
   - a) mit dem Eingang beim Empfängerinstitut auf dem Empfängerkonto oder
   - b) mit der Entgegennahme von Bareinzahlungen am Verbraucherkonto
 wertzustellen, wenn der Betrag in derselben Währung einlangt, in der das Verbraucherkonto geführt wird und
-- 2. taggleich weiterzuleiten, wobei § 38 ZaDiG anzuwenden ist.
+- 2. taggleich weiterzuleiten, wobei § 72 ZaDiG 2018 anzuwenden ist.
 Der Betrag ist unverzüglich nach Einlangen beim Empfängerinstitut am Verbraucherkonto gutzuschreiben und verfügbar zu machen.
-(2) In allen übrigen Fällen des Geldverkehrs mit Verbrauchern, die weder unter Abs. 1 noch unter den Anwendungsbereich des ZaDiG fallen, haben Kreditinstitute die Beträge spätestens am auf die Verfügbarkeit folgenden Werktag auf dem Empfängerkonto zu berücksichtigen oder am auf die Verfügbarkeit folgenden Bankarbeitstag weiterzuleiten. Die Verfügbarkeit tritt sofort bei Erhalt des Betrages oder bei Erhalt des Zahlungsauftrages unter Berücksichtigung allfälliger Valutierungsaufträge ein.
+(2) In allen übrigen Fällen des Geldverkehrs mit Verbrauchern, die weder unter Abs. 1 noch unter den Anwendungsbereich des ZaDiG 2018 fallen, haben Kreditinstitute die Beträge spätestens am auf die Verfügbarkeit folgenden Werktag auf dem Empfängerkonto zu berücksichtigen oder am auf die Verfügbarkeit folgenden Bankarbeitstag weiterzuleiten. Die Verfügbarkeit tritt sofort bei Erhalt des Betrages oder bei Erhalt des Zahlungsauftrages unter Berücksichtigung allfälliger Valutierungsaufträge ein.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR40174436","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
@@ -1141,7 +1141,7 @@ Der Betrag ist unverzüglich nach Einlangen beim Empfängerinstitut am Verbrauch
 zu informieren, es sei denn, die FMA stimmt aus Gründen des Geschäftsgeheimnisses oder der Stabilität des Finanzsystems einer kürzeren Frist zu. Die Einleger erhalten die Möglichkeit, innerhalb einer Frist von drei Monaten nach Mitteilung der Verschmelzung oder der Umwandlung oder des ähnlichen Vorgangs ihre erstattungsfähigen Einlagen einschließlich aller aufgelaufenen Zinsen und Vorteile, soweit sie über die Deckungssumme gemäß § 7 Abs. 1 Z 5 ESAEG hinausgehen, höchstens jedoch den Betrag zum Zeitpunkt des Vorgangs, abzuheben oder auf ein anderes Kreditinstitut zu übertragen. Das CRR-Kreditinstitut darf für diese Abhebung oder Übertragung kein Entgelt einheben.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40195807","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 38","id":"NOR40200734","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **IX. Bankgeheimnis**
 § 38. (1) Kreditinstitute, ihre Gesellschafter, Organmitglieder, Beschäftigte sowie sonst für Kreditinstitute tätige Personen dürfen Geheimnisse, die ihnen ausschließlich auf Grund der Geschäftsverbindungen mit Kunden oder auf Grund des § 75 Abs. 3 anvertraut oder zugänglich gemacht worden sind, nicht offenbaren oder verwerten (Bankgeheimnis). Werden Organen von Behörden sowie der Oesterreichischen Nationalbank bei ihrer dienstlichen Tätigkeit Tatsachen bekannt, die dem Bankgeheimnis unterliegen, so haben sie das Bankgeheimnis als Amtsgeheimnis zu wahren, von dem sie nur in den Fällen des Abs. 2 entbunden werden dürfen. Die Geheimhaltungsverpflichtung gilt zeitlich unbegrenzt.
@@ -1162,7 +1162,7 @@ zu informieren, es sei denn, die FMA stimmt aus Gründen des Geschäftsgeheimnis
 (3) Ein Kreditinstitut kann sich auf das Bankgeheimnis insoweit nicht berufen, als die Offenbarung des Geheimnisses zur Feststellung seiner eigenen Abgabepflicht erforderlich ist.
 (4) Die Bestimmungen der Abs. 1 bis 3 gelten auch für Finanzinstitute und Unternehmen der Vertragsversicherung bezüglich § 75 Abs. 3 und für Sicherungseinrichtungen, ausgenommen die gemäß den §§ 93 bis 93b erforderliche Zusammenarbeit mit anderen Sicherungssystemen sowie Einlagensicherungseinrichtungen und Anlegerentschädigungssystemen.
 (5) (Verfassungsbestimmung) Die Abs. 1 bis 4 können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen abgeändert werden.
-(6) Ist für die Erbringung von Bankgeschäften mit dem Kunden die Verwendung von Fernkommunikationsmitteln vereinbart, so kann das Schriftlichkeitserfordernis für die Entbindung vom Bankgeheimnis durch den Kunden gemäß Abs. 2 Z 5 abweichend von § 886 ABGB durch die starke Kundenauthentifizierung gemäß § 3 Z 28 ZaDiG erfüllt werden.
+(6) Ist für die Erbringung von Bankgeschäften mit dem Kunden die Verwendung von Fernkommunikationsmitteln vereinbart, so kann das Schriftlichkeitserfordernis für die Entbindung vom Bankgeheimnis durch den Kunden gemäß Abs. 2 Z 5 abweichend von § 886 ABGB durch die starke Kundenauthentifizierung gemäß § 4 Z 28 ZaDiG 2018 erfüllt werden.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40198735","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
@@ -1734,7 +1734,7 @@ im Rahmen eines risikobasierten Aufsichtsansatzes zu überwachen und dabei auf d
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 184/2013)
 
 ## § 69a
-<!-- {"label":"§ 69a","id":"NOR40189830","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 69a","id":"NOR40200735","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **Zuordnung der Kosten**
 § 69a. (1) Für die Kosten der Bankenaufsicht, die nicht Kosten nach dem Bundesgesetz über die Sanierung und Abwicklung von Banken (BaSAG) oder Kosten für die Beaufsichtigung von Sicherungseinrichtungen nach dem ESAEG sind, ist im Rechnungskreis 1 (Kosten der Bankenaufsicht) gemäß § 19 Abs. 1 Z 1 FMABG ein Subrechnungskreis zu bilden. Die Zuordnung dieser Kosten innerhalb des einzurichtenden Subrechnungskreises zu den kostenpflichtigen Kreditinstituten und Finanzholdinggesellschaften hat nach den Abs. 2, 3 und 4a zu erfolgen. Kostenpflichtig sind:
@@ -1751,7 +1751,7 @@ im Rahmen eines risikobasierten Aufsichtsansatzes zu überwachen und dabei auf d
 (5) Die gemäß Abs. 4 in einem Geschäftsjahr gebildete Rückstellung ist im nächstfolgenden Jahresabschluss der FMA aufzulösen; der hieraus entstehende Ertrag ist abweichend von § 19 Abs. 4 FMABG nur von den Kosten des Rechnungskreises 1 abzuziehen.
 (6) Ergibt die nach Abs. 3 durchgeführte Berechnung für ein Kreditinstitut einen Betrag in Höhe von mehr als 1 vT seiner Kostenzahl (Abs. 2), so ist dem Kreditinstitut ein Betrag von 1 vT seiner Kostenzahl als Aufsichtskosten vorzuschreiben.
 (7) Sind auf ein Kreditinstitut sowohl die Voraussetzungen des Abs. 4 als auch des Abs. 6 anwendbar, so ist nur Abs. 4 anzuwenden.
-(8) Kreditinstituten, die ausschließlich zum Betrieb eines oder beider der in § 1 Abs. 1 Z 22 und § 103j Abs. 2 dieses Bundesgesetzes in Verbindung mit § 1 Abs. 2 Z 5 ZaDiG genannten Geschäfte berechtigt sind, sowie Repräsentanzen von Kreditinstituten (§ 73) ist der in Abs. 4 genannte Mindestbetrag vorzuschreiben. Die Abs. 1 bis 7 finden auf die Kostenbemessung solcher Institute selbst keine Anwendung, jedoch hat die FMA die solchen Instituten vorgeschriebenen Kosten bei der Bemessung der Kosten für die übrigen Institute im Rechnungskreis 1 gemäß Abs. 3 entsprechend zu berücksichtigen. § 19 Abs. 5 und 6 FMABG ist bei der Erlassung der Kostenbescheide mit der Maßgabe anzuwenden, dass
+(8) Kreditinstituten, die ausschließlich zum Betrieb eines oder beider der in § 1 Abs. 1 Z 22 und § 103j Abs. 2 dieses Bundesgesetzes in Verbindung mit § 1 Abs. 2 Z 6 ZaDiG 2018 genannten Geschäfte berechtigt sind, sowie Repräsentanzen von Kreditinstituten (§ 73) ist der in Abs. 4 genannte Mindestbetrag vorzuschreiben. Die Abs. 1 bis 7 finden auf die Kostenbemessung solcher Institute selbst keine Anwendung, jedoch hat die FMA die solchen Instituten vorgeschriebenen Kosten bei der Bemessung der Kosten für die übrigen Institute im Rechnungskreis 1 gemäß Abs. 3 entsprechend zu berücksichtigen. § 19 Abs. 5 und 6 FMABG ist bei der Erlassung der Kostenbescheide mit der Maßgabe anzuwenden, dass
 - 1. die Vorauszahlungen jeweils mit 100 vH des Pauschalbetrags zu bemessen sind,
 - 2. und dass im Kostenbescheid lediglich über die Festsetzung des Pauschalbetrags gemäß diesem Absatz abzusprechen ist, sofern nicht positive oder negative Differenzbeträge auf Grund von Zahlungsverzug oder Überzahlung des Kostenpflichtigen zu berücksichtigen sind.
 
@@ -1993,11 +1993,11 @@ Repräsentanzen von Kreditinstituten aus Drittländern haben darüber hinaus der
 (3) Kreditinstitute und Kreditinstitutsgruppen, die eine Bewertung von Aktiva und außerbilanziellen Posten nach den gemäß der Verordnung (EG) Nr. 1606/2002 anwendbaren internationalen Rechnungslegungsstandards vornehmen, haben § 64 Abs. 1 Z 16 und 17 anzuwenden.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40163739","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 75","id":"NOR40200737","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
 
 **Zentrales Kreditregister**
 § 75. (1) Jedes Kreditinstitut, dessen Forderungen und Anteilsrechte gemäß Z 1 gegenüber einem Schuldner den Betrag von insgesamt mindestens 350 000 Euro oder Euro-Gegenwert erreichen, hat der Oesterreichischen Nationalbank monatlich zu melden:
-- 1. die Höhe der ungewichteten Forderungen, einschließlich Interbankforderungen, in Form von Aktivposten, außerbilanziellen Geschäften gemäß Anhang I der Verordnung (EU) Nr. 575/2013 aus Geschäften gemäß § 1 Abs. 1 Z 3, 4, 6, 8 und 12, § 1 Abs. 2 Z 1 und § 1 Abs. 2 Z 3, 4 und 6 ZaDiG und Derivaten gemäß Anhang II der Verordnung (EU) Nr. 575/2013, sowie deren Forderungswert, gegenüber dem Schuldner bestehende titrierte Forderungen, die auszuweisenden Anteilsrechte am Schuldner und sonstige Kreditderivate gemäß Anhang I der Verordnung (EU) Nr. 575/2013;
+- 1. die Höhe der ungewichteten Forderungen, einschließlich Interbankforderungen, in Form von Aktivposten, außerbilanziellen Geschäften gemäß Anhang I der Verordnung (EU) Nr. 575/2013 aus Geschäften gemäß § 1 Abs. 1 Z 3, 4, 6, 8 und 12, § 1 Abs. 2 Z 1 und § 1 Abs. 2 Z 4 und 5 ZaDiG 2018 und Derivaten gemäß Anhang II der Verordnung (EU) Nr. 575/2013, sowie deren Forderungswert, gegenüber dem Schuldner bestehende titrierte Forderungen, die auszuweisenden Anteilsrechte am Schuldner und sonstige Kreditderivate gemäß Anhang I der Verordnung (EU) Nr. 575/2013;
 - 2. den Namen, die Anschrift und sonstige zur sicheren Identifikation des Schuldners erforderliche Angaben;
 - 3. die Höhe und den Forderungswert der sonstigen Forderungen gegenüber dem Schuldner in Form von Aktivposten und außerbilanzmäßigen Geschäften gemäß Anhang I der Verordnung (EU) Nr. 575/2013;
 - 4. den gewählten Ansatz zur Berechnung der Eigenmittel für das Kreditrisiko das Ratingsystem, die Bonitätsklasse, sowie je nach verwendetem Ansatz die Ausfallwahrscheinlichkeit und den erwarteten Verlust, weiters die vom Kreditinstitut gebildeten gewichteten Forderungsbeträge, aus den Forderungen nach Z 1 und 3, den Wert der Sicherheiten, die Höhe der Einzelwertberichtigung, und überfällige Forderungen sowie die wesentlichen Risikomerkmale der Verbriefungspositionen;
@@ -2933,10 +2933,10 @@ Staatskommissäre und deren Stellvertreter, die bei Kreditinstituten bestellt si
 § 103i. §§ 20 bis 20b in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2009 sind erstmals auf Beteiligungsanzeigen gemäß § 20 anzuwenden, die am 1. April 2009 gemäß § 20 Abs. 1 dieses Bundesgesetzes an die FMA übermittelt werden.
 
 ## § 103j
-<!-- {"label":"§ 103j","id":"NOR40107624","since":"2009-11-01","amended_by":"BGBl. I Nr. 66/2009"} -->
+<!-- {"label":"§ 103j","id":"NOR40200740","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
 
-§ 103j. (1) Berechtigungen zur Erbringung des Geschäftes der Ausgabe und Verwaltung von Zahlungsmitteln wie Kreditkarten und Reiseschecks gemäß § 1 Abs. 1 Z 6 BWG, BGBl. Nr. 532/1993 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2008, die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 66/2009 [Novelle] bereits bestehen, bleiben aufrecht und berechtigen auch zur Durchführung der in § 1 Abs. 2 Z 4 und 6 ZaDiG genannten Zahlungsdienste.
-(2) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 66/2009 [Novelle] gemäß dem BWG, BGBl. Nr. 532/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2008, bestehende Berechtigungen zur Erbringung des Finanztransfergeschäftes werden in der Weise übergeleitet, dass § 1 Abs. 1 Z 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2008 der Berechtigung gemäß § 1 Abs. 2 Z 5 ZaDiG entspricht.
+§ 103j. (1) Berechtigungen zur Erbringung des Geschäftes der Ausgabe und Verwaltung von Zahlungsmitteln wie Kreditkarten und Reiseschecks gemäß § 1 Abs. 1 Z 6 BWG, BGBl. Nr. 532/1993 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2008, die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 66/2009 [Novelle] bereits bestehen, bleiben aufrecht und berechtigen auch zur Durchführung der in § 1 Abs. 2 Z 5 ZaDiG 2018 genannten Zahlungsdienste.
+(2) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 66/2009 [Novelle] gemäß dem BWG, BGBl. Nr. 532/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2008, bestehende Berechtigungen zur Erbringung des Finanztransfergeschäftes werden in der Weise übergeleitet, dass § 1 Abs. 1 Z 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2008 der Berechtigung gemäß § 1 Abs. 2 Z 6 ZaDiG 2018 entspricht.
 
 ## § 103l
 <!-- {"label":"§ 103l","id":"NOR40115474","since":"2010-01-01","amended_by":"BGBl. I Nr. 152/2009"} -->
