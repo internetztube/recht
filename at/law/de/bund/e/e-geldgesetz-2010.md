@@ -39,9 +39,9 @@ language_status: "official"
 - 3. die Europäische Zentralbank, die Oesterreichische Nationalbank, sowie andere Zentralbanken der Europäischen Union, sofern sie nicht im Sinne von Abs. 1 als Währungsbehörde oder sonst als Behörde handeln oder wenn die Oesterreichische Nationalbank nicht im Rahmen der ihr durch in Abs. 1 genannten Bundesgesetze übertragenen Aufgaben handelt;
 - 4. den Bund, die Länder und Gemeinden, wenn sie als Behörden handeln;
 - 5. die Oesterreichische Kontrollbank AG.
-(3) Kein E-Geld im Sinne dieses Bundesgesetz ist:
-- 1. Ein monetärer Wert, der auf Instrumenten gespeichert ist, die für den Erwerb von Waren oder Dienstleistungen nur in den Geschäftsräumen des Ausstellers oder im Rahmen einer Geschäftsvereinbarung mit dem Aussteller entweder nur für den Erwerb innerhalb eines begrenzten Netzes von Dienstleistern oder nur für den Erwerb einer begrenzten Auswahl von Waren oder Dienstleistungen verwendet werden können (§ 2 Abs. 3 Z 11 ZaDiG);
-- 2. ein monetärer Wert, der für Zahlungsvorgänge verwendet wird, die über ein Telekommunikations-, ein Digital- oder IT-Gerät ausgeführt werden, wenn die Waren oder Dienstleistungen an ein Telekommunikations-, ein Digital- oder ein IT-Gerät geliefert werden und mittels eines solchen genutzt werden sollen, vorausgesetzt, dass der Betreiber des Telekommunikations-, Digital- oder IT-Systems oder -Netzes nicht ausschließlich als zwischengeschaltete Stelle zwischen dem Zahlungsdienstnutzer und dem Lieferanten der Waren und Dienstleistungen fungiert (§ 2 Abs. 3 Z 12 ZaDiG).
+(3) Kein E-Geld im Sinne dieses Bundesgesetzes ist
+- 1. ein monetärer Wert, der auf Instrumenten im Sinne des § 3 Abs. 3 Z 11 ZaDiG 2018 gespeichert ist oder
+- 2. ein monetärer Wert, der für Zahlungsvorgänge gemäß § 3 Abs. 3 Z 12 ZaDiG 2018 eingesetzt wird.
 (4) § 25 Abs. 2 Z 4 findet in Bezug auf die Einhaltung des § 20 Abs. 3 Z 6 ZaDiG 2018 einschließlich der mit dieser Bestimmung im Zusammenhang stehenden Verfahren und Datenverarbeitungssysteme im Sinne des § 20 Abs. 3 Z 4 ZaDiG 2018 derart Anwendung, dass Vor-Ort-Prüfungen von der FMA durchzuführen sind. Abweichend von § 22 Abs. 3 und § 25 Abs. 3 dieses Bundesgesetzes sind die §§ 70 Abs. 1a und 1b sowie 79 Abs. 4 BWG diesbezüglich nicht anwendbar.
 
 ## § 3
