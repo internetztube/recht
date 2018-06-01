@@ -431,9 +431,9 @@ unerläßlich ist. Das Verbot der Verarbeitung von Daten aus genetischen Analyse
 (2) Das gleiche gilt, wenn die Bemessung der höheren Prämie durch irrtümliche Angaben des Versicherungsnehmers über einen solchen Umstand veranlaßt worden ist.
 
 ## § 41b
-<!-- {"label":"§ 41b","id":"NOR40144620","since":"2013-01-01","amended_by":"BGBl. I Nr. 12/2013"} -->
+<!-- {"label":"§ 41b","id":"NOR40200726","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
 
-§ 41b. Der Versicherer darf – vorbehaltlich des § 27 Abs. 6 ZaDiG – neben der Prämie nur solche Gebühren verlangen, die der Abgeltung von Mehraufwendungen dienen, die durch das Verhalten des Versicherungsnehmers veranlasst worden sind; die Vereinbarung davon abweichender Nebengebühren ist unwirksam.
+§ 41b. Der Versicherer darf – vorbehaltlich des § 56 Abs. 3 ZaDiG 2018 – neben der Prämie nur solche Gebühren verlangen, die der Abgeltung von Mehraufwendungen dienen, die durch das Verhalten des Versicherungsnehmers veranlasst worden sind; die Vereinbarung davon abweichender Nebengebühren ist unwirksam.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12026461","since":"1959-04-06"} -->
