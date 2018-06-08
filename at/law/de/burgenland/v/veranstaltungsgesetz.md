@@ -487,13 +487,13 @@ Die Anmeldebehörde hat die Abhaltung der Veranstaltung zu untersagen, wenn
 - 6. der Veranstalter die gemäß § 10 Abs. 2 erforderlichen Daten und Unterlagen der Behörde nicht oder nicht rechtzeitig bekanntgibt bzw. vorlegt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40019359","since":"2017-06-20","amended_by":"LGBl. Nr. 38/2017"} -->
+<!-- {"label":"§ 12","id":"LBG40019891","since":"2018-06-08","amended_by":"LGBl. Nr. 27/2018"} -->
 
 **V. Abschnitt**
 **Veranstaltungsstätten**
 **§ 12**
 **Genehmigung der Veranstaltungsstätte**
-(1) Veranstaltungen unbeschadet der Bestimmungen des III. Abschnitts, dürfen nur in Veranstaltungsstätten (Räume, Plätze, Anlagen, Einrichtungen u. dgl.) durchgeführt werden, die für die jeweilige Art der Veranstaltung nach § 13 genehmigt wurde.
+(1) Veranstaltungen unbeschadet der Bestimmungen des III. Abschnitts, dürfen nur in Veranstaltungsstätten (Räume, Plätze, Anlagen, Einrichtungen u. dgl.) durchgeführt werden, die für die jeweilige Art der Veranstaltung nach § 13 genehmigt wurde. Die für die Bewilligung einer Veranstaltungsstätte oder betriebstechnischen Einrichtung zuständige Behörde, in den Fällen des Abs. 2 Z 6 die Anmeldebehörde im Sinne des § 10, hat eine Plakette mit einem rotgelben Ring auf weißem Untergrund auszustellen, aus der Aussteller sowie Zahl und Datum der Genehmigung hervorgehen. Im Fall des Abs. 2 Z 6 ist auf der Plakette zu vermerken, dass der Nachweis gemäß Abs. 2 Z 6 erbracht wurde. Die Plakette ist an gut sichtbarer Stelle an der Veranstaltungsstätte oder an der betriebstechnischen Einrichtung dauerhaft anzubringen.
 (2) Keiner Genehmigung im Sinne des Abs. 1 bedürfen
 - 1. genehmigte Räume und Flächen von Gastgewerbebetrieben, wenn die Veranstaltung ihrer Art nach und im Hinblick auf die voraussichtliche Besucherzahl keine über den Rahmen des regelmäßigen Gastgewerbebetriebes hinausgehende bau-, feuer-, sicherheits- oder gesundheitspolizeilichen Vorkehrungen erforderlich macht,
 - 2. nach dem Burgenländischen Lichtspielgesetz 1960, LGBl. Nr. 1/1962, in der jeweils geltenden Fassung, genehmigte Lichtspielanlagen, wenn die Veranstaltung ihrer Art nach keine über den Rahmen der Genehmigung hinausgehende bau-, feuer-, sicherheits- oder gesundheitspolizeilichen Vorkehrungen erforderlich macht,
@@ -637,7 +637,7 @@ Die Organe der Bundespolizei haben - ausgenommen Fälle des § 25 Abs. 1 Z 30 un
 Die in diesem Gesetz geregelten Aufgaben der Gemeinde (§§ 7 Abs. 2; 9 Abs. 3; 10 Abs. 3 bis 6, 11; 14 Abs. 3.; 17 Abs. 1; 19; 20) fallen in deren eigenen Wirkungsbereich.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40015494","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 25","id":"LBG40019892","since":"2018-06-08","amended_by":"LGBl. Nr. 27/2018"} -->
 
 **X. Abschnitt**
 **§ 25**
@@ -672,10 +672,11 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinde (§§ 7 Abs. 2; 9 Abs. 3; 
 - 27. entgegen der behördlichen Anordnung gemäß § 19 keinen ärztlichen Präsenzdienst bzw. Feuerwehr-Bereitschaftsdienst für die Dauer der Veranstaltung einrichtet,
 - 28. die Anordnungen der mit der Überwachung betrauten Behörde oder der Organe des öffentlichen Sicherheitsdienstes nicht befolgt,
 - 29. Gegenstände der in § 10 Abs. 7 Z 3 erwähnten Art in Veranstaltungsstätten einbringt (§ 10 Abs. 9),
-- 30. als Veranstalterin oder Veranstalter von pferdesportlichen Veranstaltungen nach den näheren Bestimmungen des § 25a Pferde, die in einem österreichischen Zuchtbuch eingetragen sind oder sonst ihren Ursprung in Österreich haben, gegenüber Pferden, die in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum in einem Zuchtbuch eingetragen sind oder sonst dort ihren Ursprung haben, bevorzugt behandelt oder eine solche Behandlung zuläßt.
+- 30. als Veranstalterin oder Veranstalter von pferdesportlichen Veranstaltungen nach den näheren Bestimmungen des § 25a Pferde, die in einem österreichischen Zuchtbuch eingetragen sind oder sonst ihren Ursprung in Österreich haben, gegenüber Pferden, die in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum in einem Zuchtbuch eingetragen sind oder sonst dort ihren Ursprung haben, bevorzugt behandelt oder eine solche Behandlung zuläßt,
+- 31. es unterlässt eine Plakette im Sinne des § 12 Abs. 1 an gut sichtbarer Stelle an der Veranstaltungsstätte oder an der betriebstechnischen Einrichtung dauerhaft anzubringen oder eine Plakette anbringt und diesen Zustand aufrecht erhält, obwohl diese den Anforderungen des § 12 Abs. 1 Satz 2 und 3 nicht entspricht.
 (2) Übertretungen nach Abs. 1 und 3 sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet, von der Bezirksverwaltungsbehörde
 - 1. in den Fällen der Z 2 bis 9 und 25 bis 30 mit Geldstrafe bis zu 1 450 Euro,
-- 2. in den Fällen der Z 1 und 10 mit Geldstrafe bis zu 3 600 Euro,
+- 2. in den Fällen der Z 1, 10 und 31 mit Geldstrafe bis zu 3 600 Euro,
 - 3. in den Fällen der Z 11 und 12 mit Geldstrafe bis zu 14 500 Euro,
 - 4. in den Fällen der Z 13 bis 24 mit Geldstrafe bis zu 22 000 Euro oder im Fall der Uneinbringlichkeit mit einer Freiheitsstrafe bis zu sechs Wochen,
 zu bestrafen.
@@ -698,7 +699,7 @@ zu bestrafen.
 - 3. Veranstaltungen mit historischem oder traditionellem Charakter.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40019361","since":"2017-06-20","amended_by":"LGBl. Nr. 38/2017"} -->
+<!-- {"label":"§ 26","id":"LBG40019893","since":"2018-06-08","amended_by":"LGBl. Nr. 27/2018"} -->
 
 **XI. Abschnitt**
 **§ 26**
@@ -723,6 +724,7 @@ zu bestrafen.
 (8) § 1 Abs. 4 Z 10 und 13a, § 10 Abs. 2 Z 5, § 10 Abs. 2a, § 11 Z 3, § 12 Abs. 2 Z 5 und Z 6 und § 12 Abs. 2a in der Fassung des Gesetzes LGBl. Nr. 18/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (9) § 8d Abs. 3 zweiter Satz gilt rückwirkend auch für jene Fälle, in denen der Bescheid vor dem Inkrafttreten des Gesetzes LGBl. Nr. 38/2017 aufgehoben wurde.
 (10) § 8b Abs. 5, § 8d Abs. 3 erster und dritter Satz, § 8e Abs. 3, § 8g Abs. 1 und 2, § 8h Abs. 2 Z 7, § 12 Abs. 2 Z 4 und 6 und § 17 Abs. 1 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(11) § 12 Abs. 1 zweiter, dritter und vierter Satz, § 25 Abs. 1 Z 30 und 31 und § 25 Abs. 2 Z 2 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40012698","since":"2011-11-10","amended_by":"LGBl. Nr. 59/2011"} -->
@@ -730,3 +732,10 @@ zu bestrafen.
 **§ 27**
 **Umsetzungshinweis**
 Mit dem Gesetz LGBl. Nr. 59/2011 wird die Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 12.12.2006 S. 36, umgesetzt.
+
+## § 28
+<!-- {"label":"§ 28","id":"LBG40019894","since":"2018-06-08","amended_by":"LGBl. Nr. 27/2018"} -->
+
+**§ 28**
+**Informationsverfahren**
+Das Gesetz LGBl. Nr. 27/2018 wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2018/0061/A).
