@@ -556,11 +556,12 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (5) Die Verpflichtung nach § 16 Abs. 6 zweiter Satz betrifft erstmals die Berichte für das Kalenderjahr 2012.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR40188224","since":"2017-04-29","amended_by":"BGBl. I Nr. 105/2016"} -->
+<!-- {"label":"§ 37a","id":"NOR40203837","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 § 37a. (1) § 1 Abs. 3 Z 1, § 2 Z 23 bis 39, die Überschrift vor § 5, § 5 Abs. 2 und 6, die Überschriften vor § 6 und 11, § 11 Abs. 7 und 8, § 12 Abs. 1 und 7 bis 9, § 15 Abs. 4, § 15a samt Überschrift, § 16 Abs. 1, 2, 6 und 7, § 17 Abs. 5 und 6, § 17a, § 22 Abs. 3 und 4, § 23 Abs. 4 bis 6, § 25a, § 26 Abs. 1a und 9 bis 12, § 29 Abs. 3, § 32 Abs. 1 und 1a, die Änderungen in § 35, § 36a und § 37a Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2016 treten mit 29. April 2017 in Kraft.
 (2) Die Verpflichtung zur Anbringung des Einheitlichen Europäischen Codes gilt nicht für Zellen oder Gewebe, die bereits am 29. Oktober 2016 gelagert wurden, sofern die Gewebe und Zellen spätestens fünf Jahre nach diesem Zeitpunkt für den Verkehr freigegeben werden und ihre Rückverfolgbarkeit anderweitig gewährleistet ist. Bei Zellen und Gewebe, die über diesen Zeitpunkt hinaus weiter gelagert und erst nach Ablauf der Fünfjahresfrist für den Verkehr freigegeben werden und bei denen der Einheitliche Europäische Code nicht angebracht werden kann, insbesondere weil sie tiefgekühlt gelagert werden, gilt § 15a Abs. 5 letzter Satz.
 (3) Gewebebanken, die eine Bewilligung für die Einfuhr aus Drittstaaten vor dem 29. April 2017 erhalten haben, ist bis 29. August 2017 vom Bundesamt für Sicherheit im Gesundheitswesen eine Bescheinigung gemäß Anhang C auszustellen.
+(4) Die § 2 Z 21, § 4 Abs. 5a, § 7 Abs. 1, § 16 Abs.4, § 18 Abs. 3, § 32 Abs. 1a und § 33 Abs. 1, der Entfall des § 5 Abs. 5 und § 16 Abs. 4, sowie Anhang D Abschnitt B in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40096705","since":"2008-03-20"} -->
