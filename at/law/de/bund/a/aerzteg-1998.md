@@ -3214,6 +3214,12 @@ in Lehrpraxen oder Lehrgruppenpraxen niedergelassener Ärzte sowie in Lehrambula
 (4) § 4 Abs. 5 und 6, § 9 Abs. 2 und 6, § 10 Abs. 2 und 8, § 14 Abs. 1, § 15 Abs. 1, § 41 Abs. 1, § 54 Abs. 2, § 58a, § 75 Abs. 4 und 5, § 75a, § 75b, § 75c, § 77 Abs. 3 bis 5, § 117d Abs. 5, § 118d Abs. 7, § 138 Abs. 7, § 141, § 150 Abs. 2 und 3, § 151 Abs. 3, § 154 Abs. 3, § 162, § 195 Abs. 3, § 195c Abs. 3, § 195e, § 235 Abs. 4, 14 und 15, § 236 sowie § 238 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2017 treten mit 1. Dezember 2016 in Kraft.
 (5) § 71 Abs. 4, § 72 Abs. 2 sowie § 77 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2017 treten mit 1. Juli 2018 in Kraft.
 
+## § 239
+<!-- {"label":"§ 239","id":"NOR40203544","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+**Inkrafttreten des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018**
+§ 239. § 3b, § 27 Abs. 1, § 51 Abs. 2 und 4, § 54 Abs. 3, die Überschrift zu § 66b, § 66b Abs. 1, 2 und 3, die Überschrift zu § 117d sowie § 117d Abs. 1, 2 und 3 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40094009","since":"2007-12-29"} -->
 
