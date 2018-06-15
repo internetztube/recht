@@ -780,7 +780,7 @@ Wenn für ein Prüfungsgebiet mehrere Lehrer als Prüfer gemäß Z 4 in Betracht
 (3) Für einen Beschluss der Prüfungskommissionen gemäß Abs. 1 und 2 ist die Anwesenheit aller in den Abs. 1 und 2 genannten Kommissionsmitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Der Vorsitzende der Prüfungskommissionen gemäß Abs. 2 stimmt nicht mit. Stimmenthaltungen sind unzulässig. Bei Prüfungsgebieten der mündlichen Prüfung sowie bei mündlichen Kompensationsprüfungen der Klausurprüfung kommt den Prüfern bzw. dem Prüfer und dem Beisitzer jeweils gemeinsam eine Stimme zu. Im Falle der unvorhergesehenen Verhinderung des Vorsitzenden gemäß Abs. 2 Z 1 und erforderlichenfalls bei standardisierten mündlichen Kompensationsprüfungen erfolgt die Vorsitzführung durch den Schulleiter oder einen von diesem zu bestellenden Lehrer. Wenn ein anderes Mitglied der jeweiligen Prüfungskommission verhindert ist oder wenn die Funktion des Prüfers mit der Funktion eines anderen Kommissionsmitgliedes zusammenfällt, hat der Schulleiter für das betreffende Mitglied einen Stellvertreter zu bestellen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40185181","since":"2017-01-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 36","id":"NOR40203771","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Prüfungstermine**
 § 36. (1) Vorprüfungen haben nach den Aufgaben und dem Lehrplan der betreffenden Schulform für das erstmalige Antreten am Ende der vorletzten oder in der letzten Schulstufe, jedoch vor dem Haupttermin der Hauptprüfung stattzufinden. Die konkreten Prüfungstermine für die einzelnen Prüfungsgebiete (Teilprüfungen) sind nach Maßgabe näherer Regelungen durch Verordnung des zuständigen Bundesministers sowie unter Bedachtnahme auf die lehrplanmäßigen Erfordernisse durch die zuständige Schulbehörde festzulegen.
@@ -795,8 +795,9 @@ Wenn für ein Prüfungsgebiet mehrere Lehrer als Prüfer gemäß Z 4 in Betracht
 Wenn es aus lehrplanmäßigen Gründen oder wegen der Dauer einer lehrplanmäßig vorgesehenen Ferialpraxis erforderlich ist, kann der zuständige Bundesminister durch Verordnung von Z 1 bis 3 abweichende Termine für die Hauptprüfung festlegen.
 (3) Durch Verordnung der Schulleiterin oder des Schulleiters kann nach Anhörung des Schulgemeinschaftsausschusses aus pädagogischen und organisatorischen Gründen festgelegt werden, dass im Rahmen der abschließenden Prüfung alle Schülerinnen und Schüler einzelne Teilprüfungen der Klausurprüfung bzw. der mündlichen Prüfung vor dem Haupttermin (Abs. 2 Z 2) abzulegen haben (vorgezogene Teilprüfungen), wenn
 - 1. der das Prüfungsgebiet bildende Unterrichtsgegenstand oder die das Prüfungsgebiet bildenden Unterrichtsgegenstände lehrplanmäßig abgeschlossen ist bzw. sind und
-- 2. die Leistungen im betreffenden Unterrichtsgegenstand oder in den betreffenden Unterrichtsgegenständen positiv beurteilt wurden oder Semesterprüfungen gemäß § 23b erfolgreich absolviert wurden.
+- 2. die Leistungen im betreffenden Unterrichtsgegenstand oder in den betreffenden Unterrichtsgegenständen positiv beurteilt wurden.
 Prüfungstermin ist der Termin gemäß Abs. 2 Z 3 lit. a der letzten Schulstufe. Die Verordnung ist von der Schulleiterin oder vom Schulleiter spätestens in der ersten Woche des 2. Semesters der vorletzten Schulstufe zu erlassen, gemäß § 79 kundzumachen und unverzüglich der zuständigen Schulbehörde zur Kenntnis zu bringen.
+(3a) Vorgezogene Teilprüfungen gemäß Abs. 3 können auf deren Antrag auch von Schülerinnen und Schülern abgelegt werden, die den oder die dem Prüfungsgebiet zugrunde liegenden Unterrichtsgegenstand oder Unterrichtsgegenstände durch erfolgreiche Ablegung von Semesterprüfungen gemäß § 23b positiv absolviert haben.
 (4) Die konkreten Prüfungstermine im Rahmen der Hauptprüfung sind unter Bedachtnahme auf die lehrplanmäßigen Erfordernisse wie folgt festzulegen:
 - 1. für die Abgabe der abschließenden Arbeit gemäß § 34 Abs. 3 Z 1 durch den zuständigen Bundesminister,
 - 2. für die einzelnen standardisierten Klausurarbeiten der Klausurprüfung durch den zuständigen Bundesminister und für die übrigen Klausurarbeiten der Klausurprüfung durch die zuständige Schulbehörde und
@@ -875,7 +876,7 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 (3) Die §§ 35 bis 40 finden auf die Zusatzprüfungen zur Reifeprüfung sinngemäß Anwendung.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40196954","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 41a","id":"NOR40203772","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Bundes-Reifeprüfungskommission**
 § 41a. (1) Der zuständige Bundesminister hat eine Bundes-Reifeprüfungskommission einzurichten. Diese hat die Aufgaben, alle zentralen Elemente der abschließenden Prüfung gemäß Abschnitt 8 auf Grundlage von statistischen Auswertungen der Prüfungsergebnisse begleitend zu evaluieren und den zuständigen Bundesminister bezüglich der Abwicklung der Prüfung strategisch zu beraten.
@@ -883,13 +884,13 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 - – der zuständige Bundesminister oder ein von ihm namhaft zu machender Vertreter als Vorsitzender,
 - – ein Mitglied, das vom zuständigen Bundesminister zu bestellen ist als stellvertretender Vorsitzender,
 - – alternierend je zwei amtsführende Präsidenten der Landesschulräte bzw. des Stadtschulrates für Wien, die durch den zuständigen Bundesminister zu bestellen sind,
-- – drei Experten der Fachdidaktik aus dem universitären Bereich Österreichs, welche durch den zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft zu entsenden sind,
-- – ein Mitglied, das vom Bundesminister für Wissenschaft, Forschung und Wirtschaft zu bestellen ist,
+- – drei Experten der Fachdidaktik aus dem universitären Bereich Österreichs, welche durch den zuständigen Bundesminister zu entsenden sind,
+- – ein Mitglied, das vom zuständigen Bundesminister aus dem Verwaltungsbereich „Wissenschaft und Forschung“ des Bundesministeriums für Bildung, Wissenschaft und Forschung zu bestellen ist,
 - – ein Mitglied, das von der Universitätskonferenz zu entsenden ist,
 - – ein Mitglied, das vom Zentralausschuss für die Bundeslehrer an allgemein bildenden Schulen und die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler an diesen Schulen bestimmt sind (§ 13 Abs. 1 Z 3 lit. a des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 284/1971), zu entsenden ist,
 - – ein Mitglied, das vom Zentralausschuss für die Bundeslehrer an berufsbildenden Schulen und die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler an diesen Schulen bestimmt sind (§ 13 Abs. 1 Z 3 lit. b des Bundes-Personalvertretungsgesetzes), zu entsenden ist,
 - – ein Mitglied, das von der Bundesschülervertretung zu entsenden ist und
-- – ein Mitglied, das vom Elternbeirat im Bundesministerium für Bildung und Frauen zu entsenden ist.
+- – ein Mitglied, das vom Elternbeirat im Bundesministerium für Bildung, Wissenschaft und Forschung zu entsenden ist.
 (3) Die Bundes-Reifeprüfungskommission hat auf Einladung des Vorsitzenden mindestens zweimal jährlich zusammenzutreten. Die Inhalte jeder Sitzung sind in einem Protokoll festzuhalten.
 (4) Die Bundes-Reifeprüfungskommission ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist. Die näheren Bestimmungen über die Geschäftsführung sind in einer Geschäftsordnung der Bundes-Reifeprüfungskommission festzulegen.
 
@@ -1353,7 +1354,7 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
 (2) Kooperationen mit anderen Schulen oder außerschulischen Einrichtungen haben die bestehende Rechtslage zu beachten und sind der zuständigen Schulbehörde zur Kenntnis zu bringen. Die zuständige Schulbehörde ist ermächtigt, Kooperationsvereinbarungen auch mit Wirkung für Dritte aufzuheben, wenn diese der Rechtslage zuwiderlaufen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40163297","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 66","id":"NOR40203776","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **15. ABSCHNITT**
 **SCHULÄRZTLICHE BETREUUNG**
@@ -1361,7 +1362,7 @@ Angelegenheiten, die nur einzelne Klassen (oder Abteilungen) betreffen, dürfen 
 § 66. (1) Schulärzte haben die Aufgabe, die Lehrer in gesundheitlichen Fragen der Schüler, soweit sie den Unterricht und den Schulbesuch betreffen, zu beraten und die hiefür erforderlichen Untersuchungen der Schüler durchzuführen.
 (2) Die Schüler sind verpflichtet, sich abgesehen von einer allfälligen Aufnahmsuntersuchung einmal im Schuljahr einer schulärztlichen Untersuchung zu unterziehen. Darüber hinaus sind Untersuchungen mit Zustimmung des Schülers möglich. Sofern bei Untersuchungen gesundheitliche Mängel festgestellt werden, ist der Schüler hievon vom Schularzt in Kenntnis zu setzen.
 (3) Insoweit bei Lehrerkonferenzen oder Sitzungen des Klassen- und Schulforums bzw. des Schulgemeinschaftsausschusses Angelegenheiten des Gesundheitszustandes von Schülern oder Fragen der Gesundheitserziehung behandelt werden, sind die Schulärzte zur Teilnahme an den genannten Konferenzen bzw. Sitzungen mit beratender Stimme einzuladen.
-(4) Soweit Verordnungen auf Grund der Abs. 1 bis 3 nicht von den dem Bundesminister für Bildung und Frauen unterstehenden Schulbehörden des Bundes erlassen werden, sind sie vom Bundesminister für Bildung und Frauen im Einvernehmen mit dem Bundesminister für Gesundheit zu erlassen.
+(4) Soweit Verordnungen auf Grund der Abs. 1 bis 3 nicht von den dem Bundesminister für Bildung, Wissenschaft und Forschung unterstehenden Schulbehörden des Bundes erlassen werden, sind sie vom Bundesminister für Bildung, Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu erlassen.
 
 ## § 66b
 <!-- {"label":"§ 66b","id":"NOR40196976","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -1625,7 +1626,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40202557","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 82","id":"NOR40203778","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1739,6 +1740,16 @@ Anwendung.
 - 4. § 11 Abs. 7, § 33 Abs. 7, § 35 Abs. 2 Z 1, § 46 Abs. 1, § 70 Abs. 1 und § 76 Abs. 1 treten mit 1. Jänner 2019 in Kraft;
 - 5. § 30a tritt mit 1. September 2021 in Kraft.
 (10) § 57b Abs. 1 und 2 sowie § 77 Abs. 2 und 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft; gleichzeitig tritt § 57b Abs. 3 außer Kraft.
+(11) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 35/2018 geänderten oder eingefügten Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. § 41a Abs. 2 vierter, fünfter und letzter Spiegelstrich, § 66 Abs. 4, § 82e Abs. 1 bis 4 sowie § 83 Abs. 1 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 36 Abs. 3 Z 2 und Abs. 3a tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist abweichend vom Zeitpunkt des Inkrafttretens auf abschließende Prüfungen mit Haupttermin ab 2019 anzuwenden;
+- 3. § 2b Abs. 5, § 4 Abs. 2, 2a und 4, § 9 Abs. 1b, § 18 Abs. 14, § 20 Abs. 2, § 22 Abs. 11 sowie § 25 Abs. 5c und 5d treten mit 1. September 2018 in Kraft und sind bezüglich der für das Schuljahr 2018/19 zu treffenden Entscheidungen bereits vor diesem Zeitpunkt anzuwenden;
+- 4. § 45 Abs. 5 sowie die Überschrift des § 64, § 64 Abs. 1, 2, 14 und 16, § 66a Abs. 1 und § 83 Abs. 3 treten mit 1. September 2018 in Kraft; gleichzeitig tritt § 64 Abs. 2a bis 2d außer Kraft;
+- 5. § 25 Abs. 10 tritt hinsichtlich der 10. und 11. Schulstufen von zumindest dreijährigen mittleren und höheren Schulen mit 1. September 2018 und hinsichtlich der weiteren Schulstufen dieser Schularten jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend in Kraft;
+- 6. § 41a Abs. 2 dritter Spiegelstrich tritt mit 1. Jänner 2019 in Kraft;
+- 7. Im Schuljahr 2018/19 sind die in Z 3 genannten Bestimmungen mit folgenden Abweichungen anzuwenden:
+  - a) Die Feststellung der Kenntnisse der Unterrichtssprache gemäß § 4 Abs. 2 lit. a und Abs. 2a sowie § 18 Abs. 14 hat durch den Schulleiter zu erfolgen,
+  - b) alle wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schüler aufgenommene Schüler sind in Deutschförderklassen zu unterrichten.
 
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40185164","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
@@ -1767,10 +1778,16 @@ Anwendung.
 § 82d. Auf Externistenreifeprüfungen, Externistenreife- und Diplomprüfungen, Externistendiplomprüfungen und Externistenabschlussprüfungen (einschließlich allfälliger Zusatzprüfungen), hinsichtlich derer die Zulassung zum Haupttermin 2015 oder zu einem der nachfolgenden Termine bis einschließlich dem gemäß § 36 Abs. 2 Z 3 lit. b des Jahres 2017 erfolgt, sind abweichend von § 42 die am 31. August 2010 für abschließende Prüfungen geltenden Bestimmungen dieses Bundesgesetzes sowie die zu diesem Zeitpunkt geltenden Verordnungen anzuwenden.
 
 ## § 82e
-<!-- {"label":"§ 82e","id":"NOR40185170","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 82e","id":"NOR40203779","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Übergangsrecht betreffend die neue Oberstufe**
-§ 82e. Durch Verordnung der Schulleiterin oder des Schulleiters kann nach Anhörung des Schulgemeinschaftsausschusses einmalig festgelegt werden, dass abweichend von § 82 Abs. 5s die die neue Oberstufe betreffenden Bestimmungen hinsichtlich der 10. Schulstufe erst mit 1. September 2018 oder 2019 und hinsichtlich der weiteren Schulstufen jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend in Kraft treten, wenn dies im Hinblick auf die erforderlichen pädagogischen und organisatorischen Maßnahmen zur Vorbereitung der Umsetzung der neuen Oberstufe an der betreffenden Schule dringend geboten erscheint. Die Verordnung ist von der Schulleiterin oder vom Schulleiter bis spätestens 1. Dezember 2016 zu erlassen, gemäß § 79 kundzumachen und unverzüglich der zuständigen Schulbehörde zur Kenntnis zu bringen.
+§ 82e. (1) Durch Verordnung der Schulleiterin oder des Schulleiters kann nach Anhörung des Schulgemeinschaftsausschusses einmalig festgelegt werden, dass abweichend von § 82 Abs. 5s die die neue Oberstufe betreffenden Bestimmungen hinsichtlich der 10. Schulstufe erst mit 1. September 2018 oder 2019 und hinsichtlich der weiteren Schulstufen jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend in Kraft treten, wenn dies im Hinblick auf die erforderlichen pädagogischen und organisatorischen Maßnahmen zur Vorbereitung der Umsetzung der neuen Oberstufe an der betreffenden Schule dringend geboten erscheint. Die Verordnung ist von der Schulleiterin oder vom Schulleiter bis spätestens 1. Dezember 2016 zu erlassen, gemäß § 79 kundzumachen und unverzüglich der zuständigen Schulbehörde zur Kenntnis zu bringen.
+(2) Wenn gemäß Abs. 1 durch die Schulleiterin oder den Schulleiter das Inkrafttreten der die neue Oberstufe betreffenden Bestimmungen hinsichtlich der 10. Schulstufe
+- 1. mit 1. September 2018 oder
+- 2. mit 1. September 2019
+und hinsichtlich der weiteren Schulstufen jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend verordnet wurde, dann kann bei Vorliegen der in Abs. 1 genannten Gründe durch eine weitere Verordnung der Schulleiterin oder des Schulleiters nach Anhörung des Schulgemeinschaftsausschusses (bei Anwesenheit von mehr als der Hälfte der Mitglieder mit beschließender Stimme) das Inkrafttreten der genannten Bestimmungen hinsichtlich der 10. Schulstufe mit 1. September 2021 und hinsichtlich der weiteren Schulstufen jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend festgelegt werden. Eine solche Verordnung ist im Fall der Z 1 bis spätestens 20. Juni 2018 und im Fall der Z 2 bis spätestens 1. Dezember 2018 zu erlassen, gemäß § 79 kundzumachen und unverzüglich der zuständigen Schulbehörde zur Kenntnis zu bringen.
+(3) An Schulen, hinsichtlich derer keine Verordnung gemäß Abs. 1 erlassen wurde, kann der Schulleiter oder die Schulleiterin, wenn er oder sie es pädagogisch oder organisatorisch als zweckmäßig erachtet, mit Zustimmung des Schulgemeinschaftsausschusses (bei Anwesenheit von mehr als der Hälfte der Mitglieder mit beschließender Stimme mit unbedingter Mehrheit der abgegebenen Stimmen) verordnen, dass in den Schuljahren 2018/19, 2019/20 und 2020/21 für die 10. und jeweils aufsteigend für die nachfolgenden Schulstufen für alle Schülerinnen und Schüler, die diese Schulstufen in den genannten Schuljahren jeweils erstmals oder im Fall der Wiederholung einer oder mehrerer dieser Schulstufen durch diese Schülerinnen und Schüler allenfalls auch weitere Male besuchen, die die Oberstufe betreffenden Bestimmungen dieses Bundesgesetzes in der vor den in § 82 Abs. 5s genannten Zeitpunkten geltenden Fassung gelten. Eine solche Verordnung ist bis spätestens 20. Juni 2018 zu erlassen, gemäß § 79 kundzumachen und unverzüglich der zuständigen Schulbehörde zur Kenntnis zu bringen.
+(4) Der Bundesminister für Bildung, Wissenschaft und Forschung hat den Vollzug der die neue Oberstufe betreffenden Bestimmungen dieses Bundesgesetzes bis spätestens Ende 2019 zu evaluieren und gegebenenfalls Verbesserungen der Rechtslage so zeitgerecht vorzuschlagen, dass sie mit 1. September 2021 für alle zumindest dreijährigen mittleren und höheren Schulen in Kraft gesetzt werden können.
 
 ## § 82f
 <!-- {"label":"§ 82f","id":"NOR40196977","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -1785,10 +1802,10 @@ Anwendung.
 § 82g. § 77 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 56/2016 ist für Protokolle und Aufzeichnungen, die bis 31. August 2016 angefertigt wurden, weiter anzuwenden.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40197243","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 83","id":"NOR40203781","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Vollziehung**
-§ 83. (1) Mit der Vollziehung dieses Bundesgesetzes – ausgenommen des § 80 – ist der Bundesminister für Bildung, hinsichtlich des § 66 Abs. 4 jedoch im Einvernehmen mit dem Bundesminister für Gesundheit und Frauen, betraut.
+§ 83. (1) Mit der Vollziehung dieses Bundesgesetzes – ausgenommen des § 80 – ist der Bundesminister für Bildung, Wissenschaft und Forschung, hinsichtlich des § 66 Abs. 4 jedoch im Einvernehmen mit dem Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz, betraut.
 (2) Mit der Vollziehung des § 80 ist der Bundesminister für Finanzen betraut.
 
 ## Art. 2
