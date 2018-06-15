@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40200729","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40203185","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -325,7 +325,7 @@ als nur eine Tätigkeit. Tätigkeiten in geschäftsführender Funktion oder als 
 Zulassungen von Zweigstellen, die Kreditinstituten mit Sitz in einem Drittland erteilt werden, hat die FMA der Europäischen Kommission, der EBA und dem Europäischen Bankenausschuss (EBC) unverzüglich mitzuteilen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40200730","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40203186","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **III. Niederlassungs- und Dienstleistungsfreiheit**
 **Kreditinstitute aus Mitgliedstaaten in Österreich**
@@ -534,7 +534,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (6) Im Falle eines Verfahrens gemäß Abs. 5 hat die FMA auf Anfrage alle einschlägigen Informationen mitzuteilen und von sich aus die zuständigen Behörden über alle wesentlichen Informationen, insbesondere auch über die Beurteilung des Erwerbs und über eine allfällige Untersagung des Beteiligungserwerbs zu informieren. Die FMA hat zu den Kriterien gemäß § 20b Abs. 1 Z 1 bis 5 Stellungnahmen der zuständigen Behörden einzuholen.
 
 ## § 20b
-<!-- {"label":"§ 20b","id":"NOR40189816","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 20b","id":"NOR40203187","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Kriterien für die Beurteilung**
 § 20b. (1) Bei der Beurteilung der Anzeige gemäß § 20 Abs. 1 hat die FMA im Interesse einer soliden und umsichtigen Führung des Kreditinstituts, an dem der Erwerb beabsichtigt wird, und unter Berücksichtigung des voraussichtlichen Einflusses des interessierten Erwerbers auf das Kreditinstitut die Eignung des interessierten Erwerbers und die finanzielle Solidität des beabsichtigten Erwerbs im Hinblick auf sämtliche folgende Kriterien zu prüfen:
@@ -973,7 +973,7 @@ Erfüllen mehrere nachgeordnete Institute die Voraussetzungen der Z 1 oder 2 und
 - 15. Leverage (Teil 7 der Verordnung (EU) Nr. 575/2013).
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40195806","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 30a","id":"NOR40203188","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Kreditinstitute-Verbund**
 § 30a. (1) Kreditinstitute mit Sitz im Inland, die einem Kreditinstitut mit Sitz im Inland als Zentralorganisation ständig zugeordnet sind, können gemeinsam mit der Zentralorganisation einen Kreditinstitute-Verbund bilden, wenn
@@ -2044,7 +2044,7 @@ Die Weiterleitung dieser Auskünfte kann auch über die Europäische Zentralbank
 (11) Während ihrer Funktionsperiode haben der Staatskommissär und dessen Stellvertreter die für die fachkundige Ausübung ihrer Aufsichtstätigkeit erforderlichen Fortbildungen nachweislich zu absolvieren.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40163740","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 77","id":"NOR40203189","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Zusammenarbeit und Datenverarbeitung**
 § 77. (1) Die Erteilung von amtlichen Auskünften durch die FMA an zuständige Behörden im Ausland ist zulässig, wenn
@@ -2191,7 +2191,7 @@ Für Fälle, bei denen diese Voraussetzungen zwischen dem Kreditinstitut und dem
 (Anm.: Abs. 8 und 9 aufgehoben durch Art. 4 Z 48, BGBl. I Nr. 118/2016)
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40198746","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
+<!-- {"label":"§ 79","id":"NOR40203190","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **XVI. Oesterreichische Nationalbank**
 § 79. (1) Die Oesterreichische Nationalbank hat auf dem Gebiete des Bankwesens dem Bundesminister für Finanzen und der FMA Beobachtungen und Feststellungen grundsätzlicher Art oder besonderer Bedeutung mitzuteilen und auf Verlangen die erforderlich scheinenden sachlichen Aufklärungen zu geben und Unterlagen zur Verfügung zu stellen sowie Gutachten zu erstatten.
@@ -2647,7 +2647,7 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 § 99f. Die FMA hat alle Sanktionen wegen Verstößen gemäß §§ 98 Abs. 1, Abs. 2 Z 7 und 11, Abs. 5, Abs. 5a oder § 99 Abs. 1 Z 3 oder 4 und 99d an die EBA zu melden. Wurde eine Überprüfung der Rechtmäßigkeit einer von der FMA verhängten Sanktion eingeleitet, so ist sowohl diese Tatsache als auch der Ausgang des Rechtsmittelverfahrens ebenfalls an die EBA zu melden.
 
 ## § 99g
-<!-- {"label":"§ 99g","id":"NOR40156216","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 99g","id":"NOR40203191","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 § 99g. (1) Die Kreditinstitute haben über angemessene Verfahren zu verfügen, die es ihren Mitarbeitern unter Wahrung der Vertraulichkeit ihrer Identität ermöglichen, betriebsinterne Verstöße gegen die Bestimmungen der in § 70 Abs. 4 angeführten Bundesgesetze, gegen auf Grund dieser Bundesgesetze erlassene Verordnungen oder Bescheide, gegen die Bestimmungen der Verordnung (EU) Nr. 575/2013 oder eines auf Basis dieser Verordnung erlassenen Bescheides an eine geeignete Stelle zu melden. Die Verfahren nach diesem Absatz müssen den Anforderungen des Abs. 3 Z 2 bis 4 entsprechen.
 (2) Die FMA hat über wirksame Mechanismen zu verfügen, die dazu ermutigen, Verstöße oder den Verdacht eines Verstoßes gegen die Bestimmungen der in § 70 Abs. 4 angeführten Bundesgesetze, gegen auf Grund dieser Bundesgesetze erlassene Verordnungen oder Bescheide, gegen die Bestimmungen der Verordnung (EU) Nr. 575/2013 oder eines auf Basis dieser Verordnung erlassenen Bescheides anzuzeigen.
@@ -3081,7 +3081,7 @@ Zu § 1 Abs. 1 Z 7a: Soweit – ohne Konzessionspflicht gemäß § 4 – der Han
 § 104. Die Worte „Bank“ und „öffentlich-rechtliche Kreditanstalt“ werden in allen Bundesgesetzlichen Regelungen durch die Worte „Kreditinstitut“ und „öffentlich-rechtliches Kreditinstitut“ ersetzt.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40189837","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 105","id":"NOR40203680","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Verweise und Verordnungen**
 § 105. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -3132,7 +3132,7 @@ Zu § 1 Abs. 1 Z 7a: Soweit – ohne Konzessionspflicht gemäß § 4 – der Han
 (3) § 99b, § 99d Abs. 5 und § 103 Z 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40200741","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 107","id":"NOR40203206","since":"2018-06-15","amended_by":"BGBl. I Nr. 36/2018"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3246,6 +3246,7 @@ Zu § 1 Abs. 1 Z 7a: Soweit – ohne Konzessionspflicht gemäß § 4 – der Han
 (97) Das Inhaltsverzeichnis hinsichtlich des VI. Abschnitts 1. Unterabschnitts samt Überschrift, § 3 Abs. 4a Z 1, § 5 Abs. 4, der VI. Abschnitt 1. Unterabschnitt, § 29, § 39 Abs. 5, § 39c Abs. 1, § 39d Abs. 1, § 42 Abs. 6, § 60 Abs. 4, § 63 Abs. 4 Z 3, § 63a Abs. 4, § 69 Abs. 1, § 71 Abs. 6, § 73a, § 76 Abs. 8, 10 und 11, § 79 Abs. 4b, § 98 Abs. 3 Z 4, § 103v sowie die Anlage zu § 25 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2017 treten mit 3. Jänner 2018 in Kraft. § 80 Abs. 1 tritt mit Ablauf des 2. Jänner 2018 außer Kraft.
 (97a) § 1 Abs. 2 Z 7 und Abs. 3, § 9 Abs. 7 und 8, § 34 Abs. 2, Einleitungsteil des § 37 Abs. 1, § 37 Abs. 1 Z 2 und Abs. 2, § 38 Abs. 6, § 69a Abs. 8, § 75 Abs. 1 Z 1 sowie § 103j Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 treten mit 1. Juni 2018 in Kraft.
 (98) Das Inhaltsverzeichnis, § 3 Abs. 3 Z 1, § 3 Abs. 4a Z 1, § 3 Abs. 7 lit. c, § 75 samt Überschrift und § 105 Abs. 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2017 treten mit 1. September 2018 in Kraft. § 74a samt Überschrift tritt mit Ablauf des 31. August 2018 außer Kraft.
+(99) § 3 Abs. 4a Z 1 und Abs. 7 lit. c, § 39 Abs. 5 und 6 Z 1, § 42 Abs. 1, § 63a Abs. 4, § 73 Abs. 1 Z 11 und Abs. 1b, § 73a in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2018 treten mit 1. September 2018 in Kraft. § 28a Abs. 5a bis 5c, § 39 Abs. 6 Z 2 und 3, § 39d Abs. 5, § 98 Abs. 2 Z 7, § 103w sowie § 105 Abs. 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2018 treten mit 1. Jänner 2019 in Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
