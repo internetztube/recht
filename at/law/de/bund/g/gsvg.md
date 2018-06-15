@@ -5479,6 +5479,12 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 (3) § 104a in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2017 sowie § 104b sind zum 30. Juni 2021 vom Hauptverband zu evaluieren, wobei insbesondere die finanziellen Auswirkungen, die Vollziehung betreffend die Kontrolle der Arbeitsunfähigkeit sowie die Auswirkungen auf den Wirtschaftsstandort Österreich zu prüfen und darzustellen sind. Der Versicherungsträger und die Allgemeine Unfallversicherungsanstalt haben hierfür dem Hauptverband alle erforderlichen Unterlagen elektronisch zu übermitteln und erforderlichenfalls Einsicht in die Aufzeichnungen zu gewähren.
 (4) Ergibt die Evaluierung nach Abs. 3, dass die Unterstützungsleistung bei lang andauernder Krankheit messbare positive Auswirkungen auf die wirtschaftliche Entwicklung von Klein- und Mittelunternehmen zeitigt, so kann die Bundesministerin für Gesundheit und Frauen durch Verordnung das Außer-Kraft-Treten des § 104a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2017 neu festsetzen.
 
+## § 371
+<!-- {"label":"§ 371","id":"NOR40203959","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+**Schlussbestimmung zu Art. 75 des Bundesgesetzes BGBl. I Nr. 37/2018**
+§ 371. Die §§ 183 Abs. 1, 195 Abs. 8 und 231a in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 treten mit 25. Mai 2018 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
