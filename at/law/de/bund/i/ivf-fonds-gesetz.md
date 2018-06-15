@@ -219,13 +219,16 @@ Für Zwecke der Qualitätssicherung und kontrolle auf dem Gebiet der In-vitro-Fe
 betraut.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40115352","since":"2010-01-14","amended_by":"BGBl. I Nr. 3/2010"} -->
+<!-- {"label":"§ 9a","id":"NOR40203410","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Übergangsbestimmung**
-§ 9a. § 4 Abs. 6 ist auf jene Versuche anzuwenden, die nach dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes begonnen werden.
+§ 9a. (1) § 4 Abs. 6 ist auf jene Versuche anzuwenden, die nach dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes begonnen werden.
+(2) § 4 Abs. 4, 4a Z 7 und 6 in der Fassung vor der Novelle BGBl. I Nr. 37/2018 ist auf jene Versuche anzuwenden, die bis 30. September 2018 begonnen werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12057338","since":"2000-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40203411","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Inkrafttreten**
-§ 10. Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
+§ 10. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
+(2) § 7 Abs. 2, 4, 10 und 11 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
+(3) § 4 Abs. 4 Z 2 und 3, Abs. 4a Z 7 sowie Abs. 6 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 1. Oktober 2018 in Kraft.
