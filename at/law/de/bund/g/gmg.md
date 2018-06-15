@@ -576,7 +576,7 @@ für die das Gebrauchsmuster betreffenden Angelegenheiten als Wohnsitz oder Nied
 (8) § 42 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 151/2005 tritt mit 1. Jänner 2006 in Kraft.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR40194891","since":"2017-08-02","amended_by":"BGBl. I Nr. 124/2017"} -->
+<!-- {"label":"§ 53a","id":"NOR40203785","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 § 53a. (1) § 4 Abs. 1 und § 33 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2005 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 (2) Die §§ 15 und 17 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2005 treten mit 1. Jänner 2006 in Kraft.
@@ -585,6 +585,7 @@ für die das Gebrauchsmuster betreffenden Angelegenheiten als Wohnsitz oder Nied
 (5) § 3 Abs. 2 letzter Satz und Abs. 4 sowie § 19 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 (6) § 33 Abs. 1 Z 2 und 3, § 36 Abs. 2, § 39 Abs. 1, 4 und 6, § 44 Abs. 1, die Überschrift des VII. Hauptstücks, §§ 46 bis 50d samt Überschriften, §§ 51b und 54 Z 4 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft. Zugleich treten § 33 Abs. 1 Z 4, §§ 35, 37 und 37a samt Überschriften in der bisher geltenden Fassung außer Kraft.
 (7) §§ 15, 17 Abs. 3, §§ 22 und 32 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+(8) Die Überschrift des § 38 und § 38 Abs. 7 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 53b
 <!-- {"label":"§ 53b","id":"NOR40185331","since":"2016-08-02","amended_by":"BGBl. I Nr. 71/2016"} -->
