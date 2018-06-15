@@ -827,7 +827,7 @@ Diese Fassung ergibt sich aus dem Fehlen eines Inkrafttretensdatums in § 36 Abs
 betraut.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40192697","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 36","id":"NOR40203702","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -867,3 +867,5 @@ Ergänzungsausbildung und prüfung“ außer Kraft.
 (21) Mit 1. Juli 2018 treten
 - 1. § 3 Abs. 1, § 6f Abs. 2, § 7a, § 8a Abs. 9, § 8b Abs. 2, § 12 Abs. 2 und 3 und die Überschrift zu § 34c in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2016 in Kraft sowie § 34c in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2017 in Kraft und
 - 2. § 6b Abs. 6 Z 3 und 4, § 8 Abs. 3 und § 12 Abs. 4 außer Kraft.
+(22) Das Inhaltsverzeichnis, § 1c samt Überschrift und § 11a Abs. 3 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+(23) § 12 Abs. 4 und 5 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 1. Juli 2018 in Kraft.
