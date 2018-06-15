@@ -2616,7 +2616,7 @@ abgegeben werden und
 (5) Arzneimittelvermittler, die ihre Tätigkeit vor Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2013 begonnen haben, müssen sich innerhalb von zwei Monaten nach Kundmachung des Bundesgesetzes BGBl. I Nr. 48/2013 beim Bundesamt für Sicherheit im Gesundheitswesen gemäß § 71a registrieren lassen.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40192292","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 95","id":"NOR40203742","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 § 95. (1) Dieses Bundesgesetz tritt ein Jahr nach dem seiner Kundmachung folgenden Monatsersten in Kraft.
 (2) § 1 Abs. 3 Z 7 bis 10, § 1 Abs. 11 bis 14, § 2 Abs. 2, § 2 Abs. 6 Z 1, § 2 Abs. 7, § 2 Abs. 8 bis 11, § 2 Abs. 20, § 4 Abs. 2 Z 1, § 5, der Einleitungssatz des § 7 Abs. 1, § 7 Abs. 1 Z 5, § 7 Abs. 2 Z 15, § 7 Abs. 3 bis 5, § 8 Abs. 1, § 8 Abs. 2 Z 8, § 8 Abs. 3 Z 8 und 9, § 9a, § 10, § 11 Abs. 1 und 2, § 11 Abs. 2a Z 1, § 11 Abs. 3 Z 1, § 11 Abs. 4, § 11 Abs. 8, § 11 Abs. 9 Z 1, § 11c, § 12 Abs. 1 Z 3, § 14 Z 1, § 15 Abs. 1 Z 2 und 3, § 15 Abs. 1 Z 6 bis 19, § 15 Abs. 3, § 15a Abs. 1, § 15a Abs. 3, § 15a Abs. 4, der Einleitungssatz des § 16a Abs. 1, der Einleitungssatz des § 17 Abs. 1, § 17a Abs. 3, § 18, § 19, § 19a, §§ 21 bis 21b, § 22 Abs. 1 Z 6, § 22 Abs. 1 Z 11, § 22 Abs. 1 Z 13, § 23, § 24 Abs. 8, § 25 Abs. 1, § 26, § 26a, § 32 Abs. 1 Z 11, § 40 Abs. 2 Z 1 und 2, § 47 Abs. 8, § 48, § 49 Abs. 2 Z 1, § 49 Abs. 3 Z 5a, § 49 Abs. 11, § 56, § 57 Abs. 1 Z 2 und 3, § 57 Abs. 8, § 57 Abs. 10, § 59 Abs. 3 und 4, § 59 Abs. 8, § 60 Abs. 2 Z 3, § 60 Abs. 2 Z 7, § 61 Abs. 1 Z 2 bis 4, § 61 Abs. 3, § 62 Abs. 3 Z 1a, § 72 Abs. 4 Z 2 lit. e, § 79, § 83 Z 1 bis 3, § 83 Z 10, § 84 Z 3, § 84 Z 5a und 5b, § 84 Z 6a, § 84 Z 7 und 7a, § 89 Abs. 4 und 5, § 92, § 94a Abs. 3 und 4 und § 94b in der Fassung des Bundesgesetzes BGBl. Nr. 379/1996 treten mit dem der Kundmachung des Bundesgesetzes BGBl. Nr. 379/1996 folgenden Monatsersten in Kraft.
@@ -2643,6 +2643,8 @@ abgegeben werden und
 (12) Die §§ 48 Abs. 2 und 86 Abs. 4 Z 9 in der Fassung des Tierversuchsrechtsänderungsgesetzes, BGBl. I Nr. 114/2012, treten mit 1. Jänner 2013 in Kraft.
 (13) §§ 10 Abs. 3, 4, 6, 13, 14 und 15, 15 Abs. 6, 20 Abs. 3a, 24, 24a, 25, 25a, 83 Abs. 1 Z 4, 84 Abs. 1 Z 5, 12, 14 und 15 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2013 treten mit 4. August 2013 in Kraft; gleichzeitig tritt § 84 Abs.1 Z 11 außer Kraft.
 (14) § 57 Abs. 1 Z 8 bis 10 und § 61 Abs. 1 Z 4 bis 6 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(15) Datenschutzrechtliche Einwilligungen im Zusammenhang mit klinischen Prüfungen, die vor dem 25. Mai 2018 erteilt worden sind, müssen nicht erneuert werden.
+(16) § 36 Z 8 bis 8c, § 39 Abs. 3, 3a bis 3c, § 43a Abs. 3 und 5, § 46 Abs. 3, 4a und 5, § 67 Abs. 7 und 8, § 75g, § 80 Abs. 1 bis 4 und § 82d Abs. 2 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 95a
 <!-- {"label":"§ 95a","id":"NOR40027594","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
@@ -2664,7 +2666,7 @@ abgegeben werden und
 betraut.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40153276","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
+<!-- {"label":"§ 97","id":"NOR40203743","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 § 97. Durch dieses Bundesgesetz werden nachstehende Richtlinien der Europäischen Union umgesetzt:
 - 1. Richtlinie 65/65/EWG des Rates vom 26. Jänner 1965 zur Angleichung der Rechts- und Verwaltungsvorschriften über Arzneimittel (ABl. Nr. L 22 vom 9. 2. 1965);
@@ -2697,7 +2699,8 @@ betraut.
 - 28. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114/6 vom 30. April 2002, BGBl. III Nr. 133/2002, in der Fassung des Protokolls im Hinblick auf die Aufnahme der Tschechischen Republik, Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und Slowakei als Vertragsparteien infolge ihres Beitritts zur Europäischen Union, ABl. Nr. L 89/30 vom 28. März 2006, BGBl. III Nr. 162/2006,
 - 29. die Richtlinie 2010/84/EU des Europäischen Parlaments und des Rates vom 15. Dezember 2010 zur Änderung der Richtlinie 2001/83/EG zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel hinsichtlich der Pharmakovigilanz, ABl. Nr. L 348 vom 31. Dezember 2010, S 74, in der Fassung der Berichtigung ABl. Nr. L 21 vom 25. Jänner 2011, S 8,
 - 30. die Richtlinie 2011/62/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Änderung der Richtlinie 2001/83/EG zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel hinsichtlich der Verhinderung des Eindringens von gefälschten Arzneimitteln in die legale Lieferkette, ABl. Nr. L 174 vom 01.07.2011 S 74,
-- 31. die Richtlinie 2012/26/EU des europäischen Parlaments und des Rates vom 25. Oktober 2012 zur Änderung der Richtlinie 2011/83/EG hinsichtlich der Pharmakovigilanz, ABl. L Nr. 299 vom 27. Oktober 2012, S 1.
+- 31. die Richtlinie 2012/26/EU des europäischen Parlaments und des Rates vom 25. Oktober 2012 zur Änderung der Richtlinie 2011/83/EG hinsichtlich der Pharmakovigilanz, ABl. L Nr. 299 vom 27. Oktober 2012, S 1,
+- 32. Richtlinie (EU) 2017/1572 der Kommission zur Ergänzung der Richtlinie 2001/83/EG hinsichtlich der Grundsätze und Leitlinien der Guten Herstellungspraxis für Humanarzneimittel (ABl. Nr. L 238 vom 16.09.2017).
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12161722","since":"1998-06-19"} -->
