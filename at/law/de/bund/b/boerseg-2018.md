@@ -13,7 +13,7 @@ language_status: "official"
 # Börsegesetz 2018
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40195523","since":"2018-01-03"} -->
+<!-- {"label":"§ 1","id":"NOR40203492","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **1. Hauptstück**
 **Marktinfrastruktur**
@@ -21,7 +21,7 @@ language_status: "official"
 **Begriffsbestimmungen**
 § 1. Für die Zwecke dieses Hauptstückes gelten folgende Begriffsbestimmungen:
 - 1. Wertpapierbörsen: inländische Märkte im Sinne der Richtlinie 2001/34/EG, an denen Finanzinstrumente gemäß § 1 Z 7 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, gehandelt werden. An einer Wertpapierbörse können auch ausländische Zahlungsmittel, Münzen und Edelmetalle gehandelt und die damit in Verbindung stehenden Hilfsgeschäfte getätigt werden; § 44 des Emissionszertifikategesetzes 2011 – EZG 2011, BGBl. I Nr. 118/2011, bleibt unberührt.
-- 2. geregelter Markt: ein geregelter Markt im Sinne von Artikel 4 Absatz 1 Nummer 21 der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116.
+- 2. geregelter Markt: ein geregelter Markt im Sinne von Artikel 4 Absatz 1 Nummer 21 der Richtlinie 2014/65/EU;
 - 3. Allgemeine Warenbörsen: Börsen, an denen alle zum börsemäßigen Handel geeigneten Waren, die nicht ausdrücklich den geregelten Märkten oder den landwirtschaftlichen Produktenbörsen zum Handel zugewiesen sind, gehandelt sowie die mit dem Warenhandel in Verbindung stehenden Hilfsgeschäfte getätigt werden.
 - 4. Finanzinstrument: ein Finanzinstrument gemäß § 1 Z 7 WAG 2018.
 - 5. Personen: diejenigen, die beruflich Geschäfte mit Finanzinstrumenten tätigen, insbesondere Wertpapierfirmen und Kreditinstitute.
@@ -52,14 +52,14 @@ die Begriffsbestimmung „Herkunftsmitgliedstaat“ gilt für Schuldtitel, die a
 - 20. Börsebesucher: diejenigen physischen Personen, die zur Erteilung von Aufträgen und zum Abschluss von Geschäften für Börsemitglieder an der Börse oder im Handelssystem berechtigt und vom Börseunternehmen als Börsebesucher zugelassen sind.
 - 21. Betreiber: eine Person im Sinne der Richtlinie 2003/87/EG über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Gemeinschaft und zur Änderung der Richtlinie 96/61/EG, ABl. Nr. L 275 vom 25.10.2003 S. 32, zuletzt geändert durch den Beschluss (EU) 2015/1814, ABl. Nr. L 264 vom 09.10.2015 S. 1.
 - 22. vorgeschriebene Informationen: alle Angaben, die ein Emittent oder jede andere Person, die ohne Zustimmung des Emittenten die Zulassung von dessen Wertpapieren zum Handel an einem geregelten Markt beantragt hat, gemäß § 119 Abs. 7 veröffentlichen muss sowie die Angabe des gemäß Z 14 lit. a sublit. bb, lit. b, lit. c oder lit. d gewählten Herkunftsmitgliedstaats sowie die Angabe gemäß den §§ 126 und 128.
-- 23. Zusammenführung sich deckender Kundenaufträge: ein Geschäft, bei dem der betreffende Vermittler zwischen den mit dem Geschäft im Zusammenhang stehenden Käufer und Verkäufer in einer Weise zwischengeschaltet ist, dass er während der gesamten Ausführung des Geschäfts zu keiner Zeit einem Marktrisiko ausgesetzt ist, und bei dem beide Vorgänge gleichzeitig ausgeführt werden und das Geschäft zu einem Preis abgeschlossen wird, bei dem der Vermittler abgesehen von einer vorab offengelegten Provision, Gebühr oder sonstigen Vergütung weder Gewinn noch Verlust macht.
+- 23. Zusammenführung sich deckender Kundenaufträge: ein Geschäft, bei dem zwischen Käufer und Verkäufer einer Transaktion ein Vermittler zwischengeschaltet ist, der während der gesamten Ausführung der Transaktion zu keiner Zeit einem Marktrisiko ausgesetzt ist, vorausgesetzt, dass sowohl Kaufgeschäft als auch Verkaufsgeschäft gleichzeitig ausgeführt werden und die Transaktion zu einem Preis abgeschlossen wird, bei dem der Vermittler abgesehen von einer vorab offengelegten Provision, Gebühr oder sonstigen Vergütung weder Gewinn noch Verlust macht.
 - 24. Kleine und mittlere Unternehmen (KMU): für die Zwecke dieses Bundesgesetzes Unternehmen, deren durchschnittliche Marktkapitalisierung auf der Grundlage der Notierungen zum Jahresende in den letzten drei Kalenderjahren weniger als 200 Millionen EUR betrug.
 - 25. KMU-Wachstumsmarkt: ein gemäß § 82 als KMU-Wachstumsmarkt registriertes MTF.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40195524","since":"2018-01-03"} -->
+<!-- {"label":"§ 2","id":"NOR40203493","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
-§ 2. Im Übrigen gelten, soweit in diesem Bundesgesetz nichts Anderes angeordnet ist, die Begriffsbestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, des WAG 2018, der Verordnung (EU) Nr. 596/2014 über Marktmissbrauch und zur Aufhebung der Richtlinie 2003/6/EG und der Richtlinien 2003/124/EG und 2004/72/EG, ABl. Nr. L 173 vom 12.06.2014 S. 1, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 30.06.2016 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 348 vom 21.12.2016 S. 83, der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) Nr. 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1 und der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012, zuletzt geändert durch die Verordnung (EU) Nr. 2016/1014, ABl. Nr. L 171 vom 29.06.2016 S. 153.
+§ 2. Im Übrigen gelten, soweit in diesem Bundesgesetz nichts Anderes angeordnet ist, die Begriffsbestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, des WAG 2018, der Verordnung (EU) Nr. 596/2014, der Verordnung (EU) Nr. 600/2014, der delegierten Verordnung (EU) 2017/565, der delegierten Verordnung (EU) 2017/567 und der Verordnung (EU) Nr. 575/2013.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40195525","since":"2018-01-03"} -->
@@ -134,7 +134,7 @@ die Begriffsbestimmung „Herkunftsmitgliedstaat“ gilt für Schuldtitel, die a
 (3) Die Zurücklegung einer Konzession (Abs. 1 Z 3) ist nur schriftlich zulässig und nur dann, wenn zuvor die Leitung und Verwaltung der Börse durch ein anderes Börseunternehmen übernommen worden ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40195529","since":"2018-01-03"} -->
+<!-- {"label":"§ 7","id":"NOR40203494","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Handelsaufsicht**
 § 7. (1) Das Börseunternehmen hat den Börsehandel zu überwachen und während der Börsezeit die nach den Allgemeinen Geschäftsbedingungen gemäß § 23 erforderlichen Entscheidungen zu treffen sowie für die Einhaltung der Allgemeinen Geschäftsbedingungen zu sorgen.
@@ -150,7 +150,7 @@ die Begriffsbestimmung „Herkunftsmitgliedstaat“ gilt für Schuldtitel, die a
 (9) Das Börseunternehmen hat alle Vorgänge, die der Wahrnehmung der Abs. 6 bis 8 dienen, gegenüber seinen Vertragspartnern und Dritten geheim zu halten. Sobald der Vertragspartner von der Geldwäschemeldestelle von der Anordnung nach Abs. 8 verständigt wurde, ist das Börseunternehmen ermächtigt, den Vertragspartner – jedoch nur auf dessen Nachfrage – zur Geldwäschemeldestelle zu verweisen; mit Zustimmung der Geldwäschemeldestelle ist es außerdem ermächtigt, den Vertragspartner selbst von der Anordnung zu informieren.
 (10) Schadenersatzansprüche können aus dem Umstand, dass das Börseunternehmen bzw. deren Beschäftigte in fahrlässiger Unkenntnis, dass der Verdacht auf Geldwäscherei oder der Terrorismusfinanzierung falsch war, eine Transaktion verspätet oder nicht durchgeführt hat, nicht erhoben werden.
 (11) Das Börseunternehmen hat sicherzustellen, dass Einzelpersonen, einschließlich Beschäftigte und Vertreter der Verpflichteten, die intern oder der Geldwäschemeldestelle einen Verdacht auf Geldwäscherei oder Terrorismusfinanzierung melden, vor Bedrohungen oder Anfeindungen und insbesondere vor nachteiligen oder diskriminierenden Maßnahmen im Beschäftigungsverhältnis geschützt werden.
-(12) Zur Verhinderung oder zur Verfolgung von Geldwäscherei oder von Terrorismusfinanzierung ist die Geldwäschemeldestelle ermächtigt, die erforderlichen Daten von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit zu ermitteln und gemeinsam mit Daten, die sie in Vollziehung von Bundes- oder Landesgesetzen verarbeitet hat oder verarbeiten darf, in einer Datenanwendung zu verarbeiten, soweit diese den Betroffenenkreisen und Datenarten der Anlage 1, SA037 der Standard- und Muster-Verordnung 2004 – StMV, BGBl. II Nr. 312/2004, entsprechen. Die Daten sind zu löschen, sobald sie für die Erfüllung der Aufgaben nicht mehr benötigt werden, längstens jedoch nach fünf Jahren. Übermittlungen sind nach Maßgabe des § 4 Abs. 2 Z 1 und 2 BKA-G zulässig.
+(12) Zur Verhinderung oder zur Verfolgung von Geldwäscherei oder von Terrorismusfinanzierung ist die Geldwäschemeldestelle ermächtigt, die erforderlichen Daten von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit zu ermitteln und gemeinsam mit Daten, die sie in Vollziehung von Bundes- oder Landesgesetzen verarbeitet hat oder verarbeiten darf, zu verarbeiten. Die Daten sind zu löschen, sobald sie für die Erfüllung der Aufgaben nicht mehr benötigt werden, längstens jedoch nach fünf Jahren. Übermittlungen sind nach Maßgabe des § 4 Abs. 2 Z 1 und 2 BKA-G zulässig.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40195530","since":"2018-01-03"} -->
@@ -421,7 +421,7 @@ Bei der Wahrnehmung seiner Aufgaben kann der Nominierungsausschuss auf alle Ress
 (4) Börseunternehmen gelten als Unternehmen von öffentlichem Interesse gemäß § 189a Z 1 UGB.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40195550","since":"2018-01-03"} -->
+<!-- {"label":"§ 28","id":"NOR40203495","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Börsemitglieder**
 § 28. (1) Die Zulassung als Börsemitglied darf nur erteilt werden, wenn
@@ -433,7 +433,7 @@ Bei der Wahrnehmung seiner Aufgaben kann der Nominierungsausschuss auf alle Ress
 (2) Die Börsemitgliedschaft wird durch Vereinbarung mit dem Börseunternehmen erworben. Bei Vorliegen der gesetzlichen Voraussetzungen besteht Kontrahierungszwang des Börseunternehmens außer für den Fall, dass sich der Mitgliedschaftswerber auf die Mitgliedschaftsvoraussetzungen gemäß § 29 Abs. 1 Z 3, 4 oder 6 beruft und seinen Sitz in einem Drittland hat.
 (3) Als Nachweis für das Vorliegen der in Abs. 1 genannten Voraussetzungen genügt bei Mitgliedschaftswerbern mit Sitz in einem EWR-Mitgliedstaat oder einem Drittland die Mitgliedschaft bei deren Heimatbörse, wenn dort die Erfüllung dieser oder vergleichbarer Voraussetzungen zwingende Voraussetzung für die Börsemitgliedschaft ist. Die Zulassung als Börsemitglied wird auch durch eine rechtskräftige Verurteilung des Antragstellers durch den Herkunftsstaat ausgeschlossen, sofern diese Verurteilung noch nicht getilgt ist und nicht der beschränkten Auskunft aus dem Strafregister unterliegt und die der Verurteilung zugrundeliegende Tat dem Tatbestand der in Abs. 1 Z 3 und 4 genannten Bestimmungen gleichzuhalten ist.
 (4) Das Börseunternehmen hat ein Verzeichnis der Handelsteilnehmer an den von ihm betriebenen geregelten Märkten der FMA regelmäßig zu übermitteln und in einem der Öffentlichkeit zugänglichen Medium zur Einsicht bereit zu halten; dieses Verzeichnis ist laufend zu aktualisieren.
-(5) Das Börseunternehmen ist im Sinne des DSG zur Ermittlung und Verarbeitung von Daten ermächtigt.
+(5) Das Börseunternehmen ist zur Verarbeitung von personenbezogenen Daten im Sinne der Verordnung (EU) 2016/679 ermächtigt, soweit dies für die Wahrnehmung seiner Aufgaben nach diesem Bundesgesetz erforderlich ist.
 (6) Das Börseunternehmen hat ein Verzeichnis der Handels- und Abwicklungsteilnehmer an den von ihm betriebenen geregelten Märkten in einem der Öffentlichkeit zugänglichen Medium zur Einsicht bereit zu halten; dieses Verzeichnis ist laufend zu aktualisieren.
 
 ## § 29
@@ -755,14 +755,14 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 § 57. Aktien und andere Beteiligungspapiere einer Gesellschaft mit dem Sitz in einem Drittland gemäß § 2 Z 8 BWG, die weder in dem Sitzstaat noch in dem Staat der hauptsächlichen Verbreitung an einer Börse notiert sind, dürfen nur zugelassen oder gehandelt werden, wenn glaubhaft gemacht wird, dass die Notierung in diesen Staaten nicht aus Gründen des Anlegerschutzes unterblieben ist.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40195580","since":"2018-01-03"} -->
+<!-- {"label":"§ 58","id":"NOR40203496","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **4. Unterabschnitt**
 **Warenbörse und Börsesensale**
 **Bewilligungen**
 § 58. (1) Eine besondere Bewilligung der FMA, jedoch bei allgemeinen Warenbörsen des Bundesministers für Wissenschaft, Forschung und Wirtschaft, ist erforderlich:
 - 1. Für jede Verschmelzung von Börseunternehmen gemäß § 219 AktG, BGBl. Nr. 98/1965 oder Umwandlung gemäß § 2 des Umwandlungsgesetzes – UmwG, BGBl. Nr. 304/1996;
-- 2. für kede Spaltung von Börseunternehmen gemäß § 1 des Spaltungsgesetzes – SpaltG, BGBl. Nr. 304/1996;
+- 2. für jede Spaltung von Börseunternehmen gemäß § 1 des Spaltungsgesetzes – SpaltG, BGBl. Nr. 304/1996;
 - 3. für jedes Erreichen, Überschreiten bzw. Unterschreiten der Grenzen von 10 vH (qualifizierte Beteiligung), 20 vH, 33 vH und 50 vH der Stimmrechte oder des Kapitals eines Börseunternehmens, sofern ein anderes Börseunternehmen diese Stimmrechte oder das Kapital direkt oder indirekt hält, erwirbt oder abgibt;
 - 4. für die Errichtung von Zweigstellen in einem Drittland.
 (2) Bei der Erteilung von Bewilligungen nach Abs. 1 gelten die §§ 3 bis 5. Wird der gesamte Börsebetrieb eines Börseunternehmens abgespalten, so gehen die Konzessionen sowie die für das abgespaltene Börseunternehmen erteilten Genehmigungen auf die übernehmende Aktiengesellschaft über.
@@ -1168,14 +1168,14 @@ Die Informationen haben 15 Minuten nach ihrer Veröffentlichung durch den CTP ko
 (5) Zur Aufsicht über jene Angelegenheiten der Wiener Börse, die keine sachliche Bindung an den Wertpapier- oder Warenhandel haben, ist die FMA im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft zuständig.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40195615","since":"2018-01-03"} -->
+<!-- {"label":"§ 93","id":"NOR40203497","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Überwachungsbefugnisse der FMA**
 § 93. (1) Die FMA hat alle Untersuchungen durchzuführen und jene Maßnahmen zu ergreifen, die erforderlich sind,
 - 1. um die Ordnungsmäßigkeit und Fairness des Handels mit Instrumenten, die auf einem geregelten Markt eines Mitgliedstaates (§ 2 Z 5 BWG) zugelassen sind, beurteilen und sichern zu können;
 - 2. um im Hinblick auf die Einstellung von Geboten im Sinne von Art. 3 Z 5 der Verordnung (EU) Nr. 1031/2010 die Wahrung der Bestimmungen gemäß Art. 59 der Verordnung (EU) Nr. 1031/2010 zu gewährleisten;
 - 3. um anderen Verwaltungsbehörden, insbesondere dem Bundesminister für Finanzen, der Europäischen Kommission, ESMA und den zuständigen Behörden (Art. 4 Abs. 1 Nummer 40 der Verordnung (EU) Nr. 575/2013) anderer Mitgliedstaaten, die zur Erfüllung ihrer Aufgaben nach dem BWG und den für Kreditinstitute geltenden sonstigen Gesetzen (§ 69 Abs. 1 BWG) oder ihrer Aufgaben gemäß der Verordnung (EU) 600/2014 sowie den Richtlinien 2014/65/EU, und 2013/36/EU erforderlichen Informationen zu erteilen und um die Zusammenarbeit und den Informationsaustausch gemäß den §§ 101 bis 103 zu gewährleisten;
-(2) In Ihrem Zuständigkeitsbereich (§ 91) ist die FMA unbeschadet der ihr aufgrund anderer bundesgesetzlicher Bestimmungen zustehenden Befugnisse berechtigt:
+(2) In ihrem Zuständigkeitsbereich (§ 92) ist die FMA unbeschadet der ihr aufgrund anderer bundesgesetzlicher Bestimmungen zustehenden Befugnisse berechtigt:
 - 1. in Bücher, Schriftstücke und Datenträger unabhängig von der technischen Ausgestaltung Einsicht zu nehmen und Kopien von ihnen zu erhalten;
 - 2. von jedermann Auskünfte anzufordern, auch von Personen, die an der Übermittlung von Aufträgen oder an der Ausführung der betreffenden Handlungen nacheinander beteiligt sind, sowie von deren Auftraggebern, und, falls notwendig, Personen gemäß den Verwaltungsverfahrensgesetzen vorzuladen und zu befragen;
 - 3. Prüfungen und Ermittlungen vor Ort durch eigene Prüfer oder sonstige Sachverständige durchzuführen;
@@ -1216,7 +1216,7 @@ Die Informationen haben 15 Minuten nach ihrer Veröffentlichung durch den CTP ko
 (2) Kostenpflichtige Wertpapierbörsen haben als Ersatz für die Aufwendungen aus der Aufsicht jeweils einen Pauschalbetrag von 300 000 Euro zu leisten, der von der FMA mit Bescheid vorzuschreiben ist und von den Kostenpflichtigen in vier gleichen Teilen jeweils bis spätestens 15. Jänner, April, Juli und Oktober des betreffenden Geschäftsjahres zu leisten ist. Die Vorschreibung einer Vorauszahlung gemäß § 19 Abs. 5 FMABG hat zu entfallen. Verbleibt im gemeinsamen Subrechnungskreis Marktinfrastruktur ein Fehlbetrag, so ist dieser gemäß § 19 Abs. 2 FMABG auf die einzelnen Rechnungskreise aufzuteilen; ein Überschuss ist einer Rückstellung zuzuführen, die im nächsten Geschäftsjahr aufzulösen und nur von den Kosten des Subrechnungskreises Marktinfrastruktur abzuziehen ist.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40195617","since":"2018-01-03"} -->
+<!-- {"label":"§ 95","id":"NOR40203498","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Meldung von Verstößen**
 § 95. (1) Wertpapierfirmen, Marktbetreiber, Datenbereitstellungsdienste, Wertpapier- oder Nebendienstleistungen erbringende oder Anlagetätigkeiten ausübende Kreditinstitute sowie Zweigniederlassungen von Drittlandfirmen haben über angemessene Verfahren zu verfügen, die es ihren Mitarbeitern unter Wahrung der Vertraulichkeit ihrer Identität ermöglichen, betriebsinterne Verstöße gegen die Bestimmungen dieses Bundesgesetzes, gegen auf Grund dieser Bestimmungen erlassenen Verordnungen oder Bescheide, gegen die Bestimmungen der Verordnung (EU) Nr. 600/2014 oder gegen aufgrund dieser Verordnung oder der Richtlinie 2014/65/EU erlassenen delegierten Verordnung oder Bescheide an eine geeignete Stelle zu melden. Die Verfahren nach diesem Absatz müssen den Anforderungen des Abs. 3 Z 2 bis 4 entsprechen.
@@ -1224,7 +1224,7 @@ Die Informationen haben 15 Minuten nach ihrer Veröffentlichung durch den CTP ko
 (3) Die in Abs. 2 angeführten Mechanismen umfassen zumindest
 - 1. spezielle Verfahren für den Empfang der Meldungen über Verstöße und deren Weiterverfolgung;
 - 2. einen angemessenen Schutz für die Mitarbeiter von Arbeitgebern gemäß Abs. 1, die Verstöße innerhalb ihres Instituts melden, zumindest vor Vergeltungsmaßnahmen, Diskriminierung oder anderen Arten von Mobbing;
-- 3. den Schutz der Identität gemäß dem Datenschutzgesetz 2000 (DSG 2000), BGBl. I Nr. 165/1999, sowohl für die Person, die die Verstöße anzeigt, als auch für die natürliche Person, die mutmaßlich für einen Verstoß verantwortlich ist, in allen Verfahrensstufen soweit nicht die Offenlegung der Identität im Rahmen eines staatsanwaltschaftlichen, gerichtlichen oder verwaltungsrechtlichen Verfahrens zwingend zu erfolgen hat.
+- 3. den Schutz der Identität gemäß der Verordnung (EU) 2016/679 sowohl für die Person, die die Verstöße anzeigt, als auch für die natürliche Person, die mutmaßlich für einen Verstoß verantwortlich ist, in allen Verfahrensstufen soweit nicht die Offenlegung der Identität im Rahmen eines staatsanwaltschaftlichen, gerichtlichen oder verwaltungsrechtlichen Verfahrens zwingend zu erfolgen hat.
 (4) Arbeitnehmer, die Verstöße im Sinne dieses Bundesgesetzes im Rahmen eines betriebsinternen Verfahrens oder an die FMA melden, dürfen deswegen weder
 - 1. benachteiligt, insbesondere nicht beim Entgelt, beim beruflichen Aufstieg, bei Maßnahmen der Aus- und Weiterbildung, bei der Versetzung oder bei der Beendigung des Arbeitsverhältnisses, oder
 - 2. nach strafrechtlichen Vorschriften verantwortlich gemacht werden,
@@ -1238,10 +1238,10 @@ es sei denn, die Meldung ist vorsätzlich unwahr abgegeben worden. Dem Arbeitgeb
 § 96. Die FMA hat ESMA jährlich eine zusammenfassende Information über alle gemäß den §§ 105 bis 109 verhängten Verwaltungsstrafen und andere Maßnahmen zu übermitteln.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40195619","since":"2018-01-03"} -->
+<!-- {"label":"§ 97","id":"NOR40203502","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Datenschutz**
-§ 97. Bei Ausübung der Aufsichts- und Ermittlungsbefugnisse gemäß § 93 Abs. 2 sind die Bestimmungen des DSG 2000 einzuhalten.
+§ 97. Bei Ausübung der Aufsichts- und Ermittlungsbefugnisse gemäß § 93 Abs. 2 sind die Bestimmungen der Verordnung (EU) 2016/679 einzuhalten.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR40195620","since":"2018-01-03"} -->
@@ -1313,16 +1313,16 @@ es sei denn, die Meldung ist vorsätzlich unwahr abgegeben worden. Dem Arbeitgeb
 (2) Die FMA hat bei der Wahrnehmung ihrer Aufsichtsbefugnisse das AVG und bei der Verfolgung von Verwaltungsübertretungen nach diesem Bundesgesetz das VStG anzuwenden.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40195627","since":"2018-01-03"} -->
+<!-- {"label":"§ 105","id":"NOR40203499","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Weitere Strafbestimmungen**
 § 105. (1) Wer
 - 1. Datenbereitstellungsdienste gemäß § 84 ohne die erforderliche Berechtigung erbringt oder
-- 2. eine gemäß den §§ 3 und 4 genehmigungspflichtige Tätigkeit ohne die erforderliche Genehmigung erbringt,
+- 2. eine gemäß den §§ 3 und 4 in Verbindung mit § 92 Abs. 1 durch die FMA genehmigungspflichtige Tätigkeit ohne die erforderliche Genehmigung erbringt,
 begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 Millionen Euro oder bis zum Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
 (2) Wer
 - 1. Datenbereitstellungsdienste gemäß § 84 ohne die erforderliche Berechtigung erbringt oder
-- 2. eine gemäß den §§ 3 und 4 genehmigungspflichtige Tätigkeit ohne die erforderliche Genehmigung erbringt,
+- 2. eine gemäß den §§ 3 und 4 in Verbindung mit § 92 Abs. 1 durch die FMA genehmigungspflichtige Tätigkeit ohne die erforderliche Genehmigung erbringt,
 hat auf alle mit diesen Geschäften verbundenen Vergütungen, wie insbesondere Provisionen, keinen Anspruch. Die Rechtsunwirksamkeit der mit diesen Geschäften verbundenen Vereinbarungen zieht nicht die Rechtsunwirksamkeit des ganzen Geschäfts nach sich. Entgegenstehende Vereinbarungen sowie mit diesen Geschäften verbundene Bürgschaften und Garantien sind rechtsunwirksam.
 
 ## § 106
@@ -2079,7 +2079,7 @@ innehaben, gegen die in den §§ 154 und 155 angeführten Verbote oder Verpflich
 (2) Die FMA hat bei der Wahrnehmung ihrer Aufsichtsbefugnisse das AVG und bei der Verfolgung von Verwaltungsübertretungen nach diesem Bundesgesetz das VStG anzuwenden.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR40195681","since":"2018-01-03"} -->
+<!-- {"label":"§ 159","id":"NOR40203500","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Meldung von Verstößen**
 § 159. (1) Arbeitgeber, die von der FMA beaufsichtigt werden, haben über angemessene Verfahren zu verfügen, die es ihren Mitarbeitern unter Wahrung der Vertraulichkeit ihrer Identität ermöglichen, betriebsinterne Verstöße gegen die Bestimmungen dieses Bundesgesetzes, gegen auf Grund dieser Bestimmungen erlassenen Verordnungen oder Bescheide oder der Verordnung (EU) Nr. 596/2014 oder eines aufgrund dieser Verordnung erlassenen delegierten Rechtsakts an eine geeignete Stelle zu melden. Die Verfahren nach diesem Absatz müssen den Anforderungen des Abs. 3 Z 2 bis 4 entsprechen.
@@ -2087,7 +2087,7 @@ innehaben, gegen die in den §§ 154 und 155 angeführten Verbote oder Verpflich
 (3) Die in Abs. 2 angeführten Mechanismen umfassen zumindest
 - 1. spezielle Verfahren für den Empfang der Meldungen über Verstöße und deren Weiterverfolgung;
 - 2. einen angemessenen Schutz für die Mitarbeiter von Arbeitgeber gemäß Abs. 1, die Verstöße innerhalb ihres Instituts melden, zumindest vor Vergeltungsmaßnahmen, Diskriminierung oder anderen Arten von Mobbing;
-- 3. den Schutz personenbezogener Daten gemäß den Grundsätzen der Richtlinie 95/46/EG sowohl für die Person, die die Verstöße anzeigt, als auch für die natürliche Person, die mutmaßlich für einen Verstoß verantwortlich ist;
+- 3. den Schutz personenbezogener Daten gemäß den Grundsätzen der Verordnung (EU) 2016/679 sowohl für die Person, die die Verstöße anzeigt, als auch für die natürliche Person, die mutmaßlich für einen Verstoß verantwortlich ist;
 - 4. klare Regeln, welche die Geheimhaltung der Identität der Person, die die Verstöße anzeigt, gewährleisten, soweit nicht die Offenlegung der Identität im Rahmen eines staatsanwaltschaftlichen, gerichtlichen oder verwaltungsrechtlichen Verfahrens zwingend zu erfolgen hat.
 (4) Arbeitnehmer, die Verstöße im Sinne dieses Bundesgesetzes im Rahmen eines betriebsinternen Verfahrens oder an die FMA melden, dürfen deswegen weder
 - 1. benachteiligt, insbesondere nicht beim Entgelt, beim beruflichen Aufstieg, bei Maßnahmen der Aus- und Weiterbildung, bei der Versetzung oder bei der Beendigung des Arbeitsverhältnisses, oder
@@ -2336,7 +2336,7 @@ Die §§ 48b und 48c des Börsegesetzes 1989 in der Fassung vor Inkrafttreten de
 (5) Die FMA übermittelt ESMA jährlich einen zusammenfassenden Bericht über alle gemäß Abs. 4 verhängten Sanktionen und ergriffenen Verwaltungsmaßnahmen. Im Falle einer öffentlichen Bekanntmachung gemäß Abs. 3 letzter Satz informiert die FMA zur gleichen Zeit ESMA darüber.
 
 ## § 177
-<!-- {"label":"§ 177","id":"NOR40195699","since":"2018-01-03"} -->
+<!-- {"label":"§ 177","id":"NOR40203501","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **5. Hauptstück**
 **Schlussbestimmungen**
@@ -2346,7 +2346,7 @@ Die §§ 48b und 48c des Börsegesetzes 1989 in der Fassung vor Inkrafttreten de
 (4) Soweit in diesem Bundesgesetz auf Richtlinien der Europäischen Union verwiesen wird, sind diese, sofern nichts Anderes angeordnet ist, in der nachfolgend genannten Fassung anzuwenden:
 - 1. Richtlinie 80/390/EWG zur Koordinierung der Bedingungen für die Erstellung, die Kontrolle und die Verbreitung des Prospekts, der für die Zulassung von Wertpapieren zur amtlichen Notierung an einer Wertpapierbörse zu veröffentlichen ist, ABl. Nr. L 100 vom 17.03.1980 S. 1;
 - 2. Richtlinie 85/611/EWG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), ABl. L 375 vom 31.12.1985 S. 3;
-- 3. Richtlinie 95/46/EG zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr, ABl. Nr. L 281 vom 23.11.1995 S. 31, zuletzt geändert durch die Verordnung (EG) Nr. 1882/2003, ABl. Nr. L 284 vom 31.10.2003, S. 1;
+(Anm.: Z 3 aufgehoben durch Art. 7 Z 12, BGBl. I Nr. 37/2018)
 - 4. Richtlinie 2001/34/EG über die Zulassung von Wertpapieren zur amtlichen Börsennotierung und über die hinsichtlich dieser Wertpapiere zu veröffentlichenden Informationen, ABl. L 184 vom 28.05.2001 S. 1, zuletzt geändert durch die Richtlinie 2005/1/EG, ABl. Nr. L 79 vom 24.03.2005 S. 9;
 - 5. Richtlinie 2003/41/EG über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung, ABl. L 235 vom 03.06.2003 S. 10, zuletzt geändert durch die Richtlinie 2013/14/EU, ABl. Nr. L 145 vom 31.05.2013 S. 1;
 - 6. Richtlinie 2003/71/EG betreffend den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel zu veröffentlichen ist, und zur Änderung der Richtlinie 2001/34/EG, ABl. Nr. L 345 vom 31.12.2003 S. 64, zuletzt geändert durch die Richtlinie 2014/51/EU, ABl. Nr. L 153 vom 22.05.2014 S. 1;
@@ -2359,7 +2359,7 @@ Die §§ 48b und 48c des Börsegesetzes 1989 in der Fassung vor Inkrafttreten de
 - 13. Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG des Rates, ABl. L 182 vom 26.06.2013 S. 19, zuletzt geändert durch die Richtlinie 2014/102/EU, ABl. Nr. L 334 vom 21.11.2014 S. 86, in der Fassung der Berichtigung, ABl. Nr. L 369 vom 24.12.2014 S. 79;
 - 14. Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, zuletzt geändert durch die Richtlinie 2014/59/EU, ABl. Nr. L 173 vom 12.06.2014 S. 190, in der Fassung der Berichtigung, ABl. Nr. L 20 vom 15.01.2017 S. 1;
 - 15. Richtlinie 2013/50/EU zur Änderung der Richtlinie 2004/109/EG zur Harmonisierung der Transparenzanforderungen in Bezug auf Informationen über Emittenten, deren Wertpapiere zum Handel auf einem geregelten Markt zugelassen sind, der Richtlinie 2003/71/EG betreffend den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel zu veröffentlichen ist, sowie der Richtlinie 2007/14/EG mit Durchführungsbestimmungen zu bestimmten Vorschriften der Richtlinie 2004/109/EG, ABl. Nr. L 294 vom 06.11.2013 S. 13, in der Fassung der Berichtigung, ABl. Nr. L 14 vom 18.01.2014 S. 35;
-- 16. Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 64 vom 10.03.2017 S. 116;
+- 16. Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABl. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung, ABl. Nr. L 278 vom 27.10.2017 S. 56;
 - 17. Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1;
 (5) Soweit in diesem Bundesgesetz auf Verordnungen der Europäischen Union verwiesen wird, sind diese, sofern nichts Anderes angeordnet ist, in der nachfolgend genannten Fassung anzuwenden:
 - 1. Verordnung (EG) Nr. 45/2001 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die Organe und Einrichtungen der Gemeinschaft und zum freien Datenverkehr, ABl. Nr. L 8 vom 12.01.2001 S. 1;
@@ -2376,7 +2376,9 @@ Die §§ 48b und 48c des Börsegesetzes 1989 in der Fassung vor Inkrafttreten de
 - 12. Verordnung (EU) Nr. 596/2014 über Marktmissbrauch (Marktmissbrauchsverordnung), und zur Aufhebung der Richtlinie 2003/6/EG und der Richtlinie 2003/124/EG, 2003/125/EG und 2004/72/EG, ABl. Nr. L 173 vom 12.06.2014 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 2016/1033, ABl. Nr. L 175 vom 30.06.2016 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 348 vom 21.12.2016 S. 83;
 - 13. Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 15.05.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1;
 - 14. Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 2016/1033, ABl. Nr. L 175 vom 30.06.2016 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 349 vom 21.12.2016 S. 5;
-- 15. Delegierte Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1.
+- 15. Delegierte Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1;
+- 16. Delegierte Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90, in der Fassung der Berichtigung, ABl. Nr. L 251 vom 29.09.2017 S. 30;
+- 17. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1.
 (6) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 178
