@@ -739,7 +739,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 § 50. Der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie kann gegen Erkenntnisse der Verwaltungsgerichte der Länder zu Bescheiden des Landeshauptmannes bzw. der Landeshauptfrau Revision wegen Rechtswidrigkeit vor dem Verwaltungsgerichtshof erheben.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40151201","since":"2013-06-19","amended_by":"BGBl. I Nr. 96/2013"} -->
+<!-- {"label":"§ 51","id":"NOR40204074","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Inkrafttreten**
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
@@ -747,6 +747,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 (3) § 47 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2002 tritt mit 1. Jänner 2002 in Kraft.
 (4) § 9 Abs. 3, § 33 Abs. 1 sowie § 47 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
 (5) Der Entfall des § 21 samt Überschrift und die Änderung des § 50 samt Überschrift in der Fassung BGBl. I Nr. 96/2013 treten mit 1. Jänner 2014 in Kraft.
+(6) § 4a Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40170321","since":"2015-05-28","amended_by":"BGBl. I Nr. 58/2015"} -->

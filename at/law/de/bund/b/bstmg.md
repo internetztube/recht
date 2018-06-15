@@ -427,7 +427,7 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 (2) Die näheren Bestimmungen über die Art und Bedingungen der Entrichtung der Maut für die Benützung der in § 10 Abs. 2 genannten Mautabschnitte (Streckenmaut) sind in der Mautordnung zu treffen. Sie müssen die Entrichtung der Maut ohne Verwendung elektronischer Einrichtungen gewährleisten. Die Mautabwicklung kann auch durch Registrierung des Kennzeichens des Fahrzeugs im Mautsystem der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft erfolgen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40193143","since":"2017-05-23","amended_by":"BGBl. I Nr. 65/2017"} -->
+<!-- {"label":"§ 33","id":"NOR40203980","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **In-Kraft-Treten**
 § 33. (1) Dieses Bundesgesetz tritt am 1. Jänner 2003 in Kraft.
@@ -439,6 +439,7 @@ Anm. 1: Z 1 der Novelle BGBl. I Nr. 74/2021 lautet: „In § 1 Abs. 2, § 8b, §
 (7) § 19 Abs. 2 erster Satz, Abs. 4 und 5, § 20 Abs. 3 bis 5, § 21, § 24, § 25 Abs. 1, § 27, § 28 Abs. 1 und § 29 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2013 treten mit 1. Juli 2013 in Kraft.
 (8) § 7 Abs. 4, § 8c Abs. 8, § 9, § 11 Abs. 2 und 3, § 12 Abs. 2, § 13 Abs. 2, § 15 Abs. 1 Z 8 und Abs. 2 Z 4, § 27 Abs. 2 Z 2 und Abs. 3 Z 2, § 31, § 32 Abs. 2, § 35 Abs. 3, § 37 und § 38 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2016 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig treten § 5 Abs. 3 und § 11 Abs. 6 außer Kraft. § 32 Abs. 1 in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 2017 in Kraft.
 (9) §§ 11 Abs.1, 3 bis 7, 13 Abs. 2, 15 Abs. 1 Z 9, 10, 17 bis 19, 15 Abs. 2 Z 5 bis 10, 16a, 16b, 18 Abs. 2, 19a, 29 Abs. 1 und 3, 30, 32, die Inhaltsverzeichnisänderungen und die Überschrift des 4. Teils in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2017 treten mit Ablauf des Tages ihrer Kundmachung in Kraft, zugleich tritt § 22 samt Überschrift außer Kraft. Ab diesem Zeitpunkt sind die für die Einführung der digitalen Vignette und für die Inbetriebnahme der Vignettenevidenz erforderlichen Vorbereitungsmaßnahmen zu treffen. Der Bundesminister für Verkehr, Innovation und Technologie bestimmt durch Verordnung den Tag, an dem die digitale Vignette spätestens verfügbar sein muss, sowie die Tage, an denen sie als Jahres-, Zweimonats- und Zehntagesvignette frühestens gültig sein darf. Mit Verfügbarkeit der digitalen Vignette muss auch die Mautordnung die näheren Bestimmungen über die digitale Vignette und über die Vignettenevidenz enthalten.
+(10) Das Inhaltsverzeichnis, § 8c Abs. 6, die Überschrift des 4. Teils, § 16a samt Überschrift und § 19a Abs. 2 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40033329","since":"2003-01-01"} -->

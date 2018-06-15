@@ -1213,7 +1213,7 @@ zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin au
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40188568","since":"2017-01-18","amended_by":"BGBl. I Nr. 15/2017"} -->
+<!-- {"label":"§ 43","id":"NOR40203987","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Inkrafttreten und Aufhebung**
 § 43. (1) Dieses Bundesgesetz tritt mit 1. November 1997 in Kraft, sofern in den folgenden Absätzen nichts anderes bestimmt ist.
@@ -1244,6 +1244,7 @@ zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin au
 (23) § 1 Abs. 3, § 2 Abs. 2 bis 4, § 3 Abs. 3, § 4a Abs. 6a, § 7 Abs. 5, § 8 Abs. 6, § 10 Abs. 3, § 12 Abs. 2 und 3, § 13 Abs. 1, § 16 Abs. 3, § 16a Abs. 1, § 16b Abs. 3a und 4a, § 17 Abs. 2, § 17a Abs. 1, § 20Abs. 2 und 3, § 22 Abs. 1, 5 und 8, § 23 Abs. 3a, § 24 Abs. 5a, § 26 Abs. 5, § 30 Abs. 2, § 32a Abs. 6, § 32b Abs. 1, § 33 Abs. 3, § 34a Abs. 4, § 34b Abs. 1, § 34b Abs. 4, § 34b Abs. 7 und 8, § 37 Abs.6, § 40 Abs. 5 und § 44 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2015 treten mit 1. Oktober 2015 in Kraft. § 5 Abs. 2, § 6 Abs. 1, § 16 Abs. 3a, § 34b Abs. 2 und 3 und § 41a Abs. 12 bis 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2015 treten mit 1. Jänner 2016 in Kraft.
 (24) § 4a Abs. 3, § 5 Abs. 1 und 1a, § 23 Abs. 1 und 5, § 29 Abs. 1 und § 36 Abs. 2a und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2016 treten am Tag nach der Kundmachung in Kraft. § 4a Abs. 5, § 18a Abs. 7 und § 41a Abs. 15 treten am 1. Oktober 2016 in Kraft, zugleich tritt § 2 Abs. 1 Z 9 lit. c außer Kraft.
 (25) § 2 Abs. 1a, § 6 Abs. 2 und § 18 Abs. 1, 4 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2017 treten am 1. März 2017 in Kraft. § 4 Abs. 1 bis 3 und 6, § 18a Abs. 5, § 19 Abs. 2 und § 41 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2017 treten am 1. Juli 2017 in Kraft. § 26 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2017 tritt am 1. September 2017 in Kraft. § 2 Abs. 1a tritt am 1. März 2022 außer Kraft. Verordnungen auf Grund des § 26 Abs. 6 in der Fassung BGBl. I Nr. 15/2017 können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft treten.
+(26) § 16 Abs. 1 und 4, die Überschrift zu § 16b, § 16b Abs. 4a, 4b, 6 und 8 sowie § 36 Abs. 2 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40172263","since":"2015-10-01","amended_by":"BGBl. I Nr. 74/2015"} -->

@@ -909,7 +909,7 @@ macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbeh�
 (7) §§ 68d und 68c in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2015 treten mit 1. Jänner 2016 in Kraft.
 
 ## § 81b
-<!-- {"label":"§ 81b","id":"NOR40194873","since":"2017-08-02","amended_by":"BGBl. I Nr. 124/2017"} -->
+<!-- {"label":"§ 81b","id":"NOR40203788","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 § 81b. (1) § 21 Abs. 1 und § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2016 treten mit Beginn des zehnten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft.
 (2) § 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
@@ -917,6 +917,7 @@ macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbeh�
 (4) §§ 19 und 77d in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 treten mit Beginn des dreizehnten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft.
 (5) § 19a in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 tritt mit Beginn des siebten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft.
 (6) Die Überschrift des IX. Abschnitts sowie § 70a in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 treten mit 1. Februar 2019 in Kraft.
+(7) § 50 Abs. 6 und § 68e in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40024998","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->

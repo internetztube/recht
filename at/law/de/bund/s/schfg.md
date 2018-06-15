@@ -1788,7 +1788,7 @@ Schiffsführerschulen
 § 148a. Die nach den Bestimmungen der mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gestellten Schiffsführerschulenverordnung, BGBl. Nr. 353/1936, des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989 in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995, sowie des 8. Teils in der bis zum Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 geltenden Fassung erteilten Bewilligungen ersetzen die Anzeige gemäß § 76 Abs. 3a.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40170222","since":"2015-05-21","amended_by":"BGBl. I Nr. 55/2015"} -->
+<!-- {"label":"§ 149","id":"NOR40203745","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1805,6 +1805,7 @@ Schiffsführerschulen
 (10) Die §§ 37, 71, 86, 96, 113, 134, 137, und 146 jeweils in der Fassung BGBl. I Nr. 96/2013 treten mit 1. Jänner 2014 in Kraft.
 (11) Der 7. Teil samt Inhaltsverzeichnis in der Fassung BGBl. I Nr. 180/2013 tritt mit 1. Juli 2014 in Kraft. § 52 Abs. 2 in der Fassung BGBl. I Nr. 180/2013 tritt mit 1. Jänner 2015 in Kraft. § 2 Z 12, § 5 Abs. 2 bis 2d, § 7, § 24 Abs. 14, § 26 Abs. 1, 3 und 5, § 29, § 42 Abs. 2 Z 2, § 45 Abs. 2, § 49 Abs. 7, § 52 Abs. 1, § 76 Abs. 1, 3a, 3b und 4, § 78 Abs. 1 Z 1 und Abs. 3, § 83 Abs. 5, § 88 Abs. 2 Z 2a und 2b, § 89, § 90 Abs. 2, § 93 Abs. 2a, § 99 Abs. 2 und 3, § 101 Abs. 3 und 5, § 103 Abs. 6, § 148a sowie Anlage 1 Z 2 in der Fassung BGBl. I Nr. 180/2013 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (12) § 55 Abs. 2, § 76 Abs. 1 Z 4 sowie § 118 Abs. 1 bis 3 und 5 in der Fassung BGBl. I Nr. 55/2015 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(13) § 24 Abs. 17 und 19 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
 
 ## § 150
 <!-- {"label":"§ 150","id":"NOR40155169","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->

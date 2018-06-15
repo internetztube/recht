@@ -11564,6 +11564,12 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 (3) § 31 Abs. 14 bis 16 tritt mit Ablauf des 30. Juni 2018 außer Kraft.
 (4) §§ 34 Abs. 2 und Abs. 4, §§ 38a samt Überschrift, §§ 51d und 471m sowie § 689 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 treten mit 1. Jänner 2019 in Kraft.
 
+## § 714
+<!-- {"label":"§ 714","id":"NOR40204001","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+**Schlussbestimmung zu Art. 74 des Bundesgesetzes BGBl. I Nr. 37/2018**
+§ 714. Die §§ 31 Abs. 4 Z 10 und Abs. 11, 31a Abs. 2, 4 und 4a, 31b Abs. 1 und 2, 41a Abs. 5, 42b Abs. 1, 2, 4 und 5, 84a Abs. 5 Z 2, 186 Abs. 2, 321 Abs. 1, 360 Abs. 6, 418 Abs. 7 und 460e in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 treten mit 25. Mai 2018 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 

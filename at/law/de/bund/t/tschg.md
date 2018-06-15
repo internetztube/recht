@@ -715,7 +715,7 @@ Die Mitglieder werden der Bundesministerin/dem Bundesminister für Gesundheit un
 (2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40192460","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 44","id":"NOR40203890","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2005, jedoch nicht vor dem Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt, in Kraft.
@@ -761,6 +761,7 @@ soweit diese Anlagen und Haltungseinrichtungen jedoch zum In-Kraft-Tretens-Zeitp
 (23) Das Inhaltsverzeichnis, § 4 Z 9, 9a, 9b und 14, § 5 Abs. 2 Z 1 lit. m und Schlusssatz, Abs. 2 Z 3 und Z 13 und Abs. 3 Z 4, § 7 Abs. 3 und 6, § 8a Abs. 2, § 10, § 12 Abs. 3, § 16 Abs. 5, § 18a samt Überschrift, § 20 Abs. 3, § 21 Abs. 1, § 23, § 24a Abs. 5, § 25 Abs. 1, § 28 Abs. 1, 2 und 4, § 29 samt Überschrift, § 31 samt Überschrift, § 31a samt Überschrift, § 37, § 38 Abs. 3, § 39 Abs. 3, § 40 Abs. 1 und 3, § 41 samt Überschrift, die Überschrift zu § 42, § 42 Abs. 2 Z 3, § 42a Abs. 2 Z 3 und § 44 Abs. 17 in der Fassung BGBl I Nr. 61/2017 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 (24) § 24a Abs. 1 bis 4a, 6 und 7 samt Überschrift in der Fassung BGBl I Nr. 61/2017 tritt mit 1. Jänner 2018 in Kraft. Die bei Kundmachung dieses Bundesgesetzes bestehenden Haltungen, welche auf Grund dieses Bundesgesetzes erstmals einer Bewilligung bedürfen, gelten vorläufig als bewilligt. Die vorläufige Bewilligung erlischt, wenn nicht bis zum 1. Juli 2018 die Erteilung der endgültigen Bewilligung beantragt wird oder, im Falle rechtzeitiger Antragstellung, mit Eintritt der Rechtskraft der Entscheidung über den Antrag.
 (25) Meldepflichten für Haltungen, die durch das Bundesgesetz BGBl. I Nr. 61/2017 neu entstehen, sowie die Pflicht zur Kennzeichnung und Registrierung von Zuchtkatzen (§ 24a Abs. 3a) müssen bis zum 31. Dezember 2018 erfüllt werden.
+(23) Die §§ 18a Abs. 12 bis 14, 24a Abs. 1, 4b und 7 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 ____________________________________________________________________
 1 LGBl. für Burgenland Nr. 33/1996, LGBl. für Kärnten Nr. 39/1994 idF Nr. 72/1995, LGBl. für Niederösterreich 0812, LGBl. für Oberösterreich Nr. 71/1995, LGBl. für Salzburg Nr. 119/1995, LGBl. für Steiermark Nr. 65/1995 idF Nr. 66/1995, LGBl. für Tirol Nr. 72/1995 idF Nr. 73/1995, LGBl. für Vorarlberg Nr. 34/1995 idF Nr. 68/1995, LGBl. für Wien Nr. 23/1994 idF Nr. 10/1995.
 
