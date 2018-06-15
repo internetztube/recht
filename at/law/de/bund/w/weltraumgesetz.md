@@ -167,3 +167,9 @@ durchgeführt werden.
 (4) Mit der Vollziehung des § 4 Abs. 4 ist die Bundesministerin/der Bundesminister für Verkehr, Innovation und Technologieim Einvernehmen mit der Bundesministerin/dem Bundesminister für Justiz betraut.
 (5) Mit der Vollziehung des § 11 ist die Bundesministerin/der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit der Bundesministerin/dem Bundesminister für Finanzen und der Bundesministerin/dem Bundesminister für Justiz betraut.
 (6) Mit der Vollziehung des § 12 Abs. 3 und 4 ist die Bundesministerin/der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit der Bundesministerin/dem Bundesminister für Finanzen betraut.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40203760","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+**Inkrafttreten**
+§ 18. § 13 Abs. 3 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
