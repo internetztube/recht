@@ -469,7 +469,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (4) Die Verordnungen vom 17. Dezember 1917, RGBl. Nr. 490, betreffend die Bekämpfung der Malaria (Wechselfieber), vom 16. Juni 1923, BGBl. Nr. 329, betreffend die Anzeigepflicht bei Varicellen (Windpocken) und vom 11. Jänner 1927, BGBl. Nr. 38, betreffend die Anzeigepflicht bei Poliomyelitis anterior acuta und Encephalitis lethargica epidemica, sind mit Wirksamkeitsbeginn des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, aufgehoben worden. (BGBl. Nr. 151/1947, Artikel IV Abs. 4.)
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40185451","since":"2016-07-31","amended_by":"BGBl. I Nr. 63/2016"} -->
+<!-- {"label":"§ 50","id":"NOR40203866","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Wirksamkeit des Gesetzes.**
 § 50. (1) Dieses Gesetz ist in der Fassung des Gesetzes vom 17. Februar 1920, StGBl. Nr. 83 (Epidemiegesetznovelle), und des Bundesgesetzes vom 3. Dezember 1925, BGBl. Nr. 449 (II. Epidemiegesetznovelle), sowie der Bestimmungen des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, Artikel II Z 5 und Artikel III sowie IV Abs. 3 und 4 nach Aufhebung der bezüglichen reichsrechtlichen Vorschriften durch das Bundesgesetz vom 18. Juni 1947, BGBl. Nr. 151, Artikel I Z 6 am 22. August 1947 wieder in Kraft getreten.
@@ -477,6 +477,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (3) Zum in Abs. 2 bestimmten In-Kraft-Tretens-Zeitpunkt anhängige Verfahren sind nach der vor diesem Zeitpunkt in Kraft gestandenen Rechtslage durchzuführen.
 (4) § 43 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 tritt mit 1. Jänner 2014 in Kraft.
 (5) §§ 1 Abs. 1 Z 1 und 2, 4 Abs. 7, 7 Abs. 1 und 1a, 26b samt Überschrift, 36 Abs. 3, 43 Abs. 4, und 51 sowie der Entfall des § 2 Abs. 3 und 43 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 4 Abs. 1 bis 5, 7 bis 9, 11, 12, 15 und 17, § 4a samt Übersschrift und § 5 Abs. 3 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 50a
 <!-- {"label":"§ 50a","id":"NOR40098523","since":"2008-06-05","amended_by":"BGBl. I Nr. 76/2008"} -->
