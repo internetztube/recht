@@ -98,11 +98,12 @@ zu verwenden.
 § 10. Das Einholen von Meldeauskünften durch den Suchdienst des Österreichischen Roten Kreuzes und die Eröffnung und Nutzung einer Abfrageberechtigung aus dem Zentralen Melderegister gemäß § 16a Abs. 5 Meldegesetz 1991, BGBl. Nr. 9/1992 in der jeweils geltenden Fassung, zu diesem Zweck sowie die Übermittlung von Familiennachrichten sind von allen Gebühren und Bundesverwaltungsabgaben befreit.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40096208","since":"2008-02-01"} -->
+<!-- {"label":"§ 11","id":"NOR40203283","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Inkrafttreten**
 § 11. (1) Dieses Bundesgesetz tritt mit 1. Februar 2008 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz vom 27. Juni 1962 über den Schutz des Zeichens und den Namen des Roten Kreuzes (Rotkreuzschutzgesetz), BGBl. Nr. 196/1962, außer Kraft.
+(3) § 2 Abs. 4 in der Fassung BGBl. I Nr. 37/2018 tritt mit 25. Mai 2018 in Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40096209","since":"2008-02-01"} -->

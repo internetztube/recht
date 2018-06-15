@@ -253,6 +253,7 @@ dienen.
 § 24. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der § 4 Abs. 1 Z 1 und § 13 der Bundesminister für Finanzen betraut. Hinsichtlich der übrigen Bestimmungen sind mit der Vollziehung der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für Verkehr, Innovation und Technologie betraut.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40192279","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
+<!-- {"label":"§ 25","id":"NOR40204101","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
-§ 25. Artikel 17 des Bundesgesetzes BGBl. I Nr. 58/2017 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+§ 25. (1) Artikel 17 des Bundesgesetzes BGBl. I Nr. 58/2017 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(2) § 2 Abs. 7 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
