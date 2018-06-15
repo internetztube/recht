@@ -224,13 +224,13 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (3) (Grundsatzbestimmung) Öffentliche allgemein bildende Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, können als ganztägige Schulformen (Schulen mit Tagesbetreuung) geführt werden. Die Festlegung der Standorte solcher ganztägiger Schulformen hat auf Grund der Vorschriften über die Schulerhaltung zu erfolgen, wobei auf die Zahl der Anmeldungen von Schülern zur Tagesbetreuung abzustellen ist, die Schulerhalter zu befassen sind und unter Bedachtnahme auf die räumlichen Voraussetzungen und auf andere regionale Betreuungsangebote eine klassen-, schulstufen-, schul- oder schulartenübergreifende Tagesbetreuung jedenfalls ab 15, bei sonstigem Nichtzustandekommen einer schulischen Tagesbetreuung auch bei schulartenübergreifender Führung jedenfalls ab 12 angemeldeten Schülern zu führen ist.
 
 ## § 8e
-<!-- {"label":"§ 8e","id":"NOR40182184","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 8e","id":"NOR40203719","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Sprachstartgruppen und Sprachförderkurse**
 § 8e. (1) Schülerinnen und Schülern von allgemein bildenden Pflichtschulen (Praxisschulen) sowie von mittleren und höheren Schulen, die gemäß § 4 Abs. 2 lit. a oder Abs. 5 des Schulunterrichtsgesetzes wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schülerinnen oder Schüler aufgenommen wurden, sind in den Schuljahren 2016/17, 2017/18 und 2018/19 in Sprachstartgruppen und Sprachförderkursen jene Sprachkenntnisse zu vermitteln, die sie befähigen, dem Unterricht der betreffenden Schulstufe zu folgen.
 (2) In den Sprachstartgruppen ist im Ausmaß von elf Wochenstunden an Stelle von für die jeweilige Schulart vorgesehenen Pflichtgegenständen nach dem im betreffenden Lehrplan verordneten Pflichtgegenstand Deutsch (gegebenenfalls mit den Schwerpunkten oder Lehrplan-Zusätzen „für Schülerinnen und Schüler mit nichtdeutscher Muttersprache“ oder „Deutsch als Zweitsprache“) zu unterrichten. Sprachstartgruppen können in geblockter Form sowie klassen-, schulstufen-, schul- oder schulartübergreifend geführt werden. Sprachstartgruppen können vorzeitig beendet und die Schülerinnen und Schüler darauf aufbauend in Sprachförderkurse übergeführt werden.
 (3) In den Sprachförderkursen, die an Stelle von oder aufbauend auf Sprachstartgruppen geführt werden können, ist im Ausmaß von elf Wochenstunden integrativ im Unterricht von Pflichtgegenständen nach dem im betreffenden Lehrplan verordneten Pflichtgegenstand Deutsch (gegebenenfalls mit den Schwerpunkten oder Lehrplan-Zusätzen „für Schülerinnen und Schüler mit nichtdeutscher Muttersprache“ oder „Deutsch als Zweitsprache“) zu unterrichten.
-(4) Sprachstartgruppen und Sprachförderkurse dauern ein oder höchstens zwei Unterrichtsjahre und können nach Erreichen der erforderlichen Sprachkompetenz durch die Schülerin oder den Schüler auch nach kürzerer Dauer beendet werden. Bei der Durchführung von Sprachstartgruppen und Sprachförderkursen sind im Sinne der Qualitätssicherung und -entwicklung verpflichtend Diagnose- und Förderinstrumente einzusetzen. Eine umfassende Evaluierung insbesondere der Wirkungen der Sprachförderungsmaßnahmen sowie der Effizienz des damit zusammenhängenden Ressourceneinsatzes hat bis 31. Jänner 2019 zu erfolgen.
+(4) Sprachstartgruppen und Sprachförderkurse dauern ein oder höchstens zwei Unterrichtsjahre und können nach Erreichen der erforderlichen Sprachkompetenz durch die Schülerin oder den Schüler auch nach kürzerer Dauer beendet werden. Bei der Durchführung von Sprachstartgruppen und Sprachförderkursen sind im Sinne der Qualitätssicherung und -entwicklung verpflichtend Diagnose- und Förderinstrumente einzusetzen.
 (4a) Abs. 1 bis 4 gelten für die Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich mit der Maßgabe, dass Sprachstartgruppen und Sprachförderkurse
 - 1. auch für Schülerinnen und Schüler, die als ordentliche oder gemäß § 4 Abs. 5 des Schulunterrichtsgesetzes als außerordentliche Schülerinnen und Schüler aufgenommen wurden, eingerichtet werden können und
 - 2. das Ausmaß höchstens vier Wochenstunden umfasst.
@@ -238,6 +238,12 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (6) (Grundsatzbestimmung) Für Berufsschulen (ausgenommen der Berufsschule für Uhrmacher in Karlstein in Niederösterreich) gilt Abs. 5 mit der Maßgabe, dass Sprachstartgruppen und Sprachförderkurse
 - 1. auch für Schülerinnen und Schüler, die als ordentliche oder gemäß § 4 Abs. 5 des Schulunterrichtsgesetzes als außerordentliche Schülerinnen und Schüler aufgenommen wurden, eingerichtet werden können und
 - 2. das Ausmaß an lehrgangs- oder saisonmäßig geführten Berufsschulen höchstens vier Wochenstunden und an ganzjährig geführten Berufsschulen höchstens zwei Wochenstunden umfasst.
+
+## § 8h
+<!-- {"label":"§ 8h","id":"NOR40203726","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
+
+§ 8h. (Anm.: Abs. 1 bis 5 treten mit 1.9.2018 in Kraft)
+(6) (Grundsatzbestimmung) Die Abs. 1 bis 3 und 5 gelten hinsichtlich der Regelungen der äußeren Organisation an öffentlichen Pflichtschulen (ausgenommen Praxisschulen und die in Art. V Z 1 und 2 der 5. SchOG-Novelle, BGBl. Nr. 323/1975, genannten öffentlichen Schulen) als Grundsatzbestimmungen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40197613","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -670,11 +676,11 @@ Haben Aufnahmsbewerber einen Gegenstand, der in der angestrebten Klasse der allg
 (6) Die Aufnahme in das Aufbaugymnasium oder Aufbaurealgymnasium erfordert die Erfüllung der in den Abs. 3 und 4 und im § 37 Abs. 2 genannten Voraussetzungen; die Ablegung einer Aufnahmsprüfung entfällt bei erfolgreichem Abschluß der Übergangsstufe. Die Aufnahme in ein Gymnasium für Berufstätige oder Realgymnasium für Berufstätige oder Wirtschaftskundliches Realgymnasium für Berufstätige gemäß § 37 Abs. 3 erfordert die Erfüllung der dort genannten Voraussetzungen. Für die Aufnahme in eine Sonderform gemäß § 37 Abs. 1 Z 3 und 4 gelten die Bestimmungen der Abs. 1 bis 4 sinngemäß, wobei die Aufnahme in Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung die im Hinblick auf die besondere Aufgabe der Sonderform erforderliche Eignung, welche durch eine Eignungsprüfung festzustellen ist, voraussetzt.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40196265","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 41","id":"NOR40203720","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **§ 41. Reifeprüfung.**
 (1) Der Bildungsgang der allgemeinbildenden höheren Schulen wird durch die Reifeprüfung abgeschlossen.
-(2) Die erfolgreiche Ablegung der Reifeprüfung berechtigt zum Besuch einer Universität, für die die Reifeprüfung Zulassungsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung der Bundesministerin oder des Bundesministers für Bildung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung aus den Unterrichtsgegenständen Latein, Griechisch oder Darstellende Geometrie abzulegen sind.
+(2) Die erfolgreiche Ablegung der Reifeprüfung berechtigt zum Besuch einer Universität, für die die Reifeprüfung Zulassungsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung aus den Unterrichtsgegenständen Latein, Griechisch oder Darstellende Geometrie abzulegen sind.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40182165","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
@@ -986,11 +992,11 @@ Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, 
 (2) Für körperbehinderte und sinnesbehinderte Schüler hat die zuständige Schulbehörde unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der betreffenden Art und Fachrichtung der berufsbildenden höheren Schule Abweichungen vom Lehrplan festzulegen, sofern nicht mit der Befreiung von Pflichtgegenständen gemäß § 11 Abs. 6 des Schulunterrichtsgesetzes das Auslangen gefunden wird.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40196266","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 69","id":"NOR40203715","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Reife- und Diplomprüfung**
 § 69. (1) Die Ausbildung an den berufsbildenden höheren Schulen wird durch die Reife- und Diplomprüfung, im Fall des § 78 Abs. 2 durch die Reife- und Diplomprüfung für Elementarpädagogik (Zusatzausbildung Hortpädagogik), abgeschlossen.
-(2) Die erfolgreiche Ablegung der Reife- und Diplomprüfung einer berufsbildenden höheren Schule berechtigt zum Besuch einer Universität, für die die Reifeprüfung Zulassungsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung der Bundesministerin oder des Bundesministers für Bildung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
+(2) Die erfolgreiche Ablegung der Reife- und Diplomprüfung einer berufsbildenden höheren Schule berechtigt zum Besuch einer Universität, für die die Reifeprüfung Zulassungsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
 (3) Sofern in anderen Rechtsvorschriften auf die „Reife- und Befähigungsprüfung“ oder die „Befähigungsprüfung“ abgestellt wird, sind diesen Prüfungen die „Reife- und Diplomprüfung“ bzw. die „Diplomprüfung“ gleichgestellt.
 
 ## § 70
@@ -1205,7 +1211,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 § 130b. Schulversuche auf der Grundlage des § 7 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 138/2017 enden zu dem in der Bewilligung des Schulversuches vorgesehenen Zeitpunkt, spätestens jedoch mit Ablauf des 31. August 2025. § 7 Abs. 4 ist anzuwenden.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40197658","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 131","id":"NOR40203722","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1354,6 +1360,19 @@ Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2
 - 5. (Grundsatzbestimmung) § 8d Abs. 3 und § 49 Abs. 4 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. Jänner 2018 in Kraft zu setzen;
 - 6. § 131a samt Überschrift tritt mit 1. September 2020 in Kraft.
 § 8a Abs. 2 in der Fassung gemäß Z 3 ist auf Festlegungen, die gemäß diesem Bundesgesetz in der genannten Fassung zu treffen sind, bereits vor dem in Z 3 genannten Zeitpunkt anzuwenden.
+(37) (Grundsatzbestimmung hinsichtlich Z 6 und 9) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 35/2018 geänderten oder eingefügten Bestimmungen und das Außerkrafttreten der durch dieses Bundesgesetz entfallenen Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. § 8e Abs. 4, § 41 Abs. 2, § 69 Abs. 2, und § 133 Abs. 1 Z 1 und 3 sowie Abs. 2 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 133 Abs. 1 Z 2 außer Kraft;
+- 2. die Überschrift des § 8h und § 8h Abs. 1 bis 5 treten mit 1. September 2018 in Kraft;
+- 3. § 8a Abs. 2 tritt mit 1. September 2018 in Kraft und ist auf Festlegungen, die gemäß diesem Bundesgesetz in der genannten Fassung zu treffen sind, bereits vor diesem Zeitpunkt anzuwenden;
+- 4. § 6 Abs. 2 tritt hinsichtlich der 10. und 11. Schulstufen von zumindest dreijährigen mittleren und höheren Schulen mit 1. September 2018 und hinsichtlich der weiteren Schulstufen dieser Schularten jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend in Kraft;
+- 5. § 6 Abs. 1 tritt mit 1. September 2019 in Kraft;
+- 6. (Grundsatzbestimmung) § 8h Abs. 6 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 7. § 131a Abs. 2, 6 und 8 tritt mit 1. September 2020 in Kraft;
+- 8. § 132a samt Überschrift und die auf der Grundlage seines Abs. 1 ergangenen Verordnungen treten mit Ablauf des 31. August 2018 außer Kraft; die in § 132a Abs. 2 Z 1 vorgesehene Rechtsfolge gilt auch für die Fälle des § 132a Abs. 2 Z 2;
+- 9. (Grundsatzbestimmung hinsichtlich der äußeren Organisation von öffentlichen Pflichtschulen) Im Schuljahr 2018/19 ist § 8h anzuwenden, wobei zur stufenweisen Einführung der Deutschförderklassen und der Deutschförderkurse davon abweichend Folgendes gilt:
+  - a) Alle wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schüler aufgenommene Schüler sind gemäß § 8h Abs. 2 in Deutschförderklassen zu unterrichten,
+  - b) die Feststellung der Kenntnisse der Unterrichtssprache hat durch den Schulleiter zu erfolgen,
+  - c) der Unterricht in den Deutschförderklassen hat gemäß der am Schulstandort autonom vom Schulleiter zu treffenden Entscheidung nach dem Lehrplan-Zusatz „für Schülerinnen und Schüler mit nichtdeutscher Muttersprache“ oder nach einem bereits verordneten Lehrplan für die Deutschförderklasse zu erfolgen.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40136134","since":"2013-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
@@ -1377,14 +1396,14 @@ Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2
 § 132b. Sofern in Bestimmungen gemäß dem Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, auf die Schulbehörde Bildungsdirektion abgestellt wird, tritt bis zum Ablauf des 31. Dezember 2018 der Landesschulrat bzw. der Stadtschulrat für Wien an die Stelle der Bildungsdirektion.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40197659","since":"2017-10-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 133","id":"NOR40203724","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Vollziehung**
 § 133. (1) Mit der Vollziehung des Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, ist betraut:
-- 1. hinsichtlich der Vorbereitung und Erlassung der Verordnungen auf Grund des § 5 Abs. 2 die Bundesministerin oder der Bundesminister für Bildung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen,
-- 2. hinsichtlich der Erlassung der Verordnungen auf Grund des § 41 Abs. 2 und des § 69 Abs. 2 die Bundesministerin oder der Bundesminister für Bildung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft und
-- 3. im Übrigen die Bundesministerin oder der Bundesminister für Bildung.
-(2) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes zustehenden Rechte ist der Bundesminister für Bildung und Frauen betraut.
+- 1. hinsichtlich der Vorbereitung und Erlassung der Verordnungen auf Grund des § 5 Abs. 2 die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen,
+(Anm.: Z 2 aufgehoben durch Art. 1 Z 11, BGBl. I Nr. 35/2018)
+- 3. im Übrigen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung.
+(2) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes zustehenden Rechte ist der Bundesminister für Bildung, Wissenschaft und Forschung betraut.
 (3) Mit der Vollziehung des § 7 Abs. 4 ist die Bundesregierung betraut.
 
 ## Art. 4
