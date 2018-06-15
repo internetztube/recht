@@ -13,31 +13,31 @@ language_status: "official"
 # Burgenländisches Stiftungs- und Fondsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12005410","since":"1995-06-27"} -->
+<!-- {"label":"§ 1","id":"LBG40019899","since":"2018-06-15","amended_by":"LGBl. Nr. 29/2018"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **§ 1**
 **Anwendungsbereich**
-(1) Dieses Gesetz gilt für Stiftungen und Fonds, deren Vermögen durch privatrechtlichen Widmungsakt zur Erfüllung gemeinnütziger oder wohltätiger Aufgaben bestimmt ist, sofern sie nach ihren Zwecken über den Interessenbereich des Landes Burgenland nicht hinausgehen oder schon vor dem 1. Oktober 1925 vom Land Burgenland autonom verwaltet wurden.
+(1) Dieses Gesetz gilt für Stiftungen und Fonds, deren Vermögen durch privatrechtlichen Widmungsakt zur Erfüllung gemeinnütziger oder mildtätiger Aufgaben bestimmt ist, sofern sie nach ihren Zwecken über den Interessenbereich des Landes Burgenland nicht hinausgehen oder schon vor dem 1. Oktober 1925 vom Land Burgenland autonom verwaltet wurden.
 (2) Auf Stiftungen und Fonds für Zwecke einer gesetzlich anerkannten Kirche oder Religionsgesellschaft finden die Bestimmungen dieses Gesetzes nur dann Anwendung, wenn diese Stiftungen oder Fonds zu ihrer Errichtung, Abänderung, Auflösung oder Verwaltung nach den für diese gesetzlich anerkannte Kirche oder Religionsgesellschaft geltenden Bestimmungen der staatlichen Genehmigung bedürfen oder der staatlichen Aufsicht unterliegen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12005411","since":"1995-06-27"} -->
+<!-- {"label":"§ 2","id":"LBG40019900","since":"2018-06-15","amended_by":"LGBl. Nr. 29/2018"} -->
 
 **Begriffsbestimmungen**
 **§ 2**
 **Stiftungen**
-(1) Stiftungen im Sinne dieses Gesetzes sind durch Willenserklärung des Stifters dauernd gewidmete Vermögen mit Rechtspersönlichkeit, deren Erträgnisse der Erfüllung gemeinnütziger oder wohltätiger Zwecke dienen.
-(2) Gemeinnützig im Sinne dieses Gesetzes sind Zwecke, durch deren Erfüllung die Allgemeinheit gefördert wird. Eine Förderung der Allgemeinheit liegt insbesondere vor, wenn die Tätigkeit der Stiftung dem Gemeinwohl auf geistigem, kulturellem, wissenschaftlichem, bildungspolitischem, sportlichem, sozialem oder materiellem Gebiete nützt. Der Stiftungszweck gilt auch dann im Sinne dieses Gesetzes als gemeinnützig, wenn durch die Tätigkeit der Stiftung ein bestimmter, jedoch nicht nach Verwandtschaft oder Schwägerschaft gebildeter Personenkreis gefördert wird.
-(3) Wohltätig im Sinne dieses Gesetzes sind Zwecke, die darauf gerichtet sind, hilfsbedürftige Personen zu unterstützen.
+(1) Stiftungen im Sinne dieses Gesetzes sind durch Willenserklärung des Stifters dauernd gewidmete Vermögen mit Rechtspersönlichkeit, deren Erträgnisse der Erfüllung gemeinnütziger oder mildtätiger Zwecke dienen.
+(3) Gemeinnützig im Sinne dieses Gesetzes sind solche Zwecke, durch deren Erfüllung die Allgemeinheit im Sinne des § 35 Abs. 2 der Bundesabgabenordnung - BAO, BGBl. Nr. 194/1961, in der Fassung des Gesetzes BGBl. I Nr. 136/2017, gefördert wird.
+(3) Mildtätig (humanitär, wohltätig) im Sinne dieses Gesetzes sind solche Zwecke, die darauf gerichtet sind, hilfsbedürftige Personen zu unterstützen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12005412","since":"1995-06-27"} -->
+<!-- {"label":"§ 3","id":"LBG40019901","since":"2018-06-15","amended_by":"LGBl. Nr. 29/2018"} -->
 
 **§ 3**
 **Fonds**
-Fonds im Sinne dieses Gesetzes sind durch Willenserklärung des Fondsgründers nicht auf Dauer gewidmete Vermögen mit Rechtspersönlichkeit, die der Erfüllung gemeinnütziger oder wohltätiger Zwecke (§ 2 Abs. 2 und 3) dienen.
+Fonds im Sinne dieses Gesetzes sind durch Willenserklärung des Fondsgründers nicht auf Dauer gewidmete Vermögen mit Rechtspersönlichkeit, die der Erfüllung gemeinnütziger oder mildtätiger Zwecke (§ 2 Abs. 2 und 3) dienen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG12005413","since":"1995-06-27"} -->
@@ -57,14 +57,14 @@ Fonds im Sinne dieses Gesetzes sind durch Willenserklärung des Fondsgründers n
 Zur Errichtung einer Stiftung sind die Stiftungserklärung (§ 6) und die behördliche Entscheidung, daß die Stiftungserrichtung zulässig ist (§ 8), erforderlich.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40015769","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 6","id":"LBG40019902","since":"2018-06-15","amended_by":"LGBl. Nr. 29/2018"} -->
 
 **§ 6**
 **Stiftungserklärung**
 (1) Die Stiftungs-(Fonds-)erklärung hat zu enthalten:
   - 1. a) bei Stiftungen:die Willenserklärung des Stifters, ein bestimmtes Vermögen (Stammvermögen) für die Errichtung einer Stiftung dauernd zu widmen;
   - b) bei Fonds:die Willenserklärung des Fondsgründers, ein bestimmtes Vermögen für die Errichtung eines Fonds zu widmen, und
-- 2. die Angabe des gemeinnützigen oder wohltätigen Stiftungszwecks.
+- 2. die Angabe des gemeinnützigen oder mildtätigen Stiftungszwecks.
 (2) Der Stiftungserklärung sollen ferner angeschlossen sein:
 - 1. ein Vorschlag für die Bestellung eines Stiftungskurators (§ 9 Abs. 2);
 - 2. Angaben über den Inhalt der abzufassenden Stiftungssatzung (§ 12);
@@ -75,13 +75,13 @@ Zur Errichtung einer Stiftung sind die Stiftungserklärung (§ 6) und die behör
 (5) Bei Stiftungen von Todes wegen bedarf die Stiftungserklärung der Form einer letztwilligen Anordnung. Das Verlassenschaftsgericht hat von einer solchen letztwilligen Anordnung die Behörde zu verständigen. Dem Land obliegt die Verwaltung der zu errichtenden Stiftung, insbesondere die Sicherstellung und Einbringung des Stammvermögens, bis zur Bestellung des Stiftungskurators oder, wenn ein Stiftungskurator nicht bestellt wird, bis zur Bestellung der Stiftungsorgane.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12005416","since":"1995-06-27"} -->
+<!-- {"label":"§ 7","id":"LBG40019903","since":"2018-06-15","amended_by":"LGBl. Nr. 29/2018"} -->
 
 **§ 7**
 **Zulässigkeit der Errichtung einer Stiftung**
 (1) Die Errichtung einer Stiftung ist zulässig, wenn
 - 1. die Stiftungserklärung dem § 6 entspricht;
-- 2. der Stiftungszweck gemeinnützig oder wohltätig ist und
+- 2. der Stiftungszweck gemeinnützig oder mildtätig ist und
   - a) bei Stiftungen:
 das Stiftungsvermögen zur dauernden Erfüllung des Stiftungszwecks hinreichend ist;
   - b) bei Fonds:
@@ -171,12 +171,12 @@ des Stiftungsvermögens, den durch die Stiftung begünstigten Personenkreis sowi
 (5) Die Stiftungsorgane haben Anspruch auf Ersatz der notwendigen Barauslagen. Anspruch auf eine angemessene Vergütung für ihre Tätigkeit haben die Stiftungsorgane nur aus den Erträgnissen des Stiftungsvermögens und nur insoweit, als die Vergütung in der Stiftungssatzung ausdrücklich vorgesehen ist. Die satzungsgemäße Verwendung der Erträgnisse des Stiftungsvermögens und die Zuerkennung von Stiftungsgenüssen dürfen durch die Vergütung nicht wesentlich beeinträchtigt werden. Über die Höhe der Vergütung entscheidet die Behörde.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG12005423","since":"1995-06-27"} -->
+<!-- {"label":"§ 14","id":"LBG40019904","since":"2018-06-15","amended_by":"LGBl. Nr. 29/2018"} -->
 
 **§ 14**
 **Aufsicht**
 (1) Die Stiftungen unterliegen der Aufsicht der Behörde. Die Behörde hat die ordnungsgemäße Verwaltung der Stiftung, insbesondere die Verwendung des Stiftungsvermögens sowie die Erfüllung des Stiftungszwecks zu überwachen.
-(2) Das Stiftungsvermögen ist in einer den Vorschriften über die Anlage von Mündelgeld entsprechenden Art und Weise anzulegen, soferne die Stiftungserklärung nicht anderes bestimmt. Die Anlage ist der Behörde über Verlangen nachzuweisen.
+(2) Das Stiftungsvermögen ist in einer dem § 446 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der Fassung des Gesetzes BGBl. I Nr. 151/2017, entsprechenden Art und Weise anzulegen, sofern die Stiftungserklärung nichts anderes bestimmt. Die Anlage ist der Behörde über Verlangen nachzuweisen.
 (3) Rechtsgeschäfte über die Belastung oder über die Veräußerung von unbeweglichem Stiftungsvermögen bedürfen zu ihrer Rechtswirksamkeit der Genehmigung der Behörde. Die Genehmigung ist nur zu erteilen, wenn die Erfüllung des Stiftungszwecks dadurch nicht gefährdet wird.
 (4) Die Stiftung hat der Behörde bis zum 30. Juni eines jeden Jahres einen Rechnungsabschluß über das abgelaufene Kalenderjahr vorzulegen. Dieser hat mindestens die Einnahmen und Ausgaben der Stiftung sowie deren Vermögensstand zum 31. Dezember des abgelaufenen Kalenderjahres zu enthalten. Dem Rechnungsabschluß ist ein Bericht über die im abgelaufenen Kalenderjahr zur Erfüllung des Stiftungszwecks erbrachten Leistungen anzuschließen.
 (5) Den Organen der Behörde ist jederzeit Einsicht in die die Verwaltung der Stiftung betreffenden Unterlagen zu gewähren.
@@ -214,13 +214,13 @@ des Stiftungsvermögens, den durch die Stiftung begünstigten Personenkreis sowi
 (6) Die Behörde hat die Änderung der Stiftungssatzung auf Kosten der Stiftung im Landesamtsblatt für das Burgenland zu verlautbaren, wenn die Änderung den Namen, den Sitz oder den Zweck der Stiftung betrifft.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG12005427","since":"1995-06-27"} -->
+<!-- {"label":"§ 18","id":"LBG40019905","since":"2018-06-15","amended_by":"LGBl. Nr. 29/2018"} -->
 
 **§ 18**
 **Besondere Voraussetzungen für die Änderung der Stiftungssatzung**
 (1) Der Name einer Stiftung darf nur geändert werden, wenn sich der Personenname oder der Stiftungszweck, die dem Namen der Stiftung zugrundeliegen, geändert haben. Auch für Namensänderungen ist § 10 Abs. 1 letzter Satz anzuwenden.
 (2) Der Sitz der Stiftung kann innerhalb des Burgenlandes geändert werden, wenn dies zur Anpassung an die tatsächlichen Verhältnisse erforderlich ist.
-(3) Der Stiftungszweck und der durch die Stiftung begünstigte Personenkreis dürfen nur geändert werden, wenn die Stiftung ohne eine solche Änderung ihre Aufgaben im Sinne der Stiftungssatzung nicht mehr erfüllen könnte oder der Stiftungszweck nicht mehr gemeinnützig oder wohltätig wäre.
+(3) Der Stiftungszweck und der durch die Stiftung begünstigte Personenkreis dürfen nur geändert werden, wenn die Stiftung ohne eine solche Änderung ihre Aufgaben im Sinne der Stiftungssatzung nicht mehr erfüllen könnte oder der Stiftungszweck nicht mehr gemeinnützig oder mildtätig wäre.
 (4) Das satzungsgemäß bestimmte Stammvermögen der Stiftung darf nur geändert werden, wenn sein Wert hiedurch nicht gemindert wird und die Erfüllung des Stiftungszwecks gewährleistet bleibt.
 (5) Die Bestimmungen der Stiftungssatzung über die Stiftungsorgane dürfen nur geändert werden, wenn der Stiftungskommissär sonst keinen Vorschlag für die Neubestellung von Stiftungsorganen (§ 16 Abs. 2) erstatten könnte oder wenn durch die Änderung die Verwaltung der Stiftung zweckmäßiger gestaltet werden könnte.
 
@@ -234,7 +234,7 @@ des Stiftungsvermögens, den durch die Stiftung begünstigten Personenkreis sowi
 (3) Die bisherigen Stiftungsorgane werden zu Organen des Stiftungsfonds. Der Name hat die ausdrückliche Bezeichnung als Stiftungsfonds zu enthalten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40015770","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 20","id":"LBG40019906","since":"2018-06-15","amended_by":"LGBl. Nr. 29/2018"} -->
 
 **§ 20**
 **Auflösung von Stiftungen**
@@ -244,18 +244,18 @@ ein Stiftungsvermögen (§ 14 Abs. 2) nicht mehr vorhanden ist oder dessen Ertr�
   - b) bei Fonds:
 ein Fondsvermögen (§ 14 Abs. 2) nicht mehr vorhanden ist oder zur Erfüllung des Fondszwecks nicht mehr ausreicht und auch keine begründete Aussicht auf Wiederherstellung eines ausreichenden Fondsvermögens besteht;
 - 2. das Stiftungsvermögen zur dauernden Erfüllung des Stiftungszwecks - auch wenn die Stiftungssatzung geändert würde (§ 18 Abs. 3) - nicht mehr ausreicht, eine begründete Aussicht auf Wiederherstellung eines ausreichenden Stiftungsvermögens nicht besteht und auch die Voraussetzungen für eine Umwandlung der Stiftung in einen Stiftungsfonds (§ 19) nicht vorliegen, oder
-- 3. der Stiftungszweck nicht mehr gemeinnützig oder wohltätig oder seine Erfüllung unmöglich geworden ist und auch eine Änderung der Stiftungssatzung nach § 18 Abs. 3 nicht möglich ist.
+- 3. der Stiftungszweck nicht mehr gemeinnützig oder mildtätig oder seine Erfüllung unmöglich geworden ist und auch eine Änderung der Stiftungssatzung nach § 18 Abs. 3 nicht möglich ist.
 (2) Im Verfahren zur Auflösung einer Stiftung haben der Stifter, die Stiftung sowie jene Personen, denen nach der Stiftungssatzung im Falle der Auflösung der Stiftung deren Vermögen zufällt, Parteistellung.
 (3) Die Entscheidung über die Auflösung ist eine öffentliche Urkunde im Sinne des § 33 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39. Mit dem Eintritt der Rechtskraft der Entscheidung über die Auflösung erlischt die Rechtspersönlichkeit der Stiftung.
 (4) Die Auflösung der Stiftung ist auf Kosten der Erwerber des Stiftungsvermögens (§ 21 Abs. 3) im Landesamtsblatt für das Burgenland zu verlautbaren. Im Falle der Auflösung gemäß Abs. 1 Z 1 trägt die Kosten der Verlautbarung das Land.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG12005430","since":"1995-06-27"} -->
+<!-- {"label":"§ 21","id":"LBG40019907","since":"2018-06-15","amended_by":"LGBl. Nr. 29/2018"} -->
 
 **§ 21**
 **Verfügung über vorhandene Vermögenswerte bei Auflösung der Stiftung**
 (1) Im Auflösungsbescheid ist auch über das zur Zeit der Auflösung noch vorhandene Stiftungsvermögen zu verfügen.
-(2) Das Stiftungsvermögen ist mit deren Zustimmung den Personen, denen nach der Stiftungssatzung im Fall der Auflösung der Stiftung das Vermögen zufällt, oder, falls dies nicht möglich ist, einer anderen Stiftung mit einem ähnlichen Stiftungszweck zu übertragen. Ist auch dies nicht möglich, so ist das Stiftungsvermögen einem dem Stifterwillen möglichst nahekommenden gemeinnützigen oder wohltätigen Zweck zuzuführen.
+(2) Das Stiftungsvermögen ist mit deren Zustimmung den Personen, denen nach der Stiftungssatzung im Fall der Auflösung der Stiftung das Vermögen zufällt, oder, falls dies nicht möglich ist, einer anderen Stiftung mit einem ähnlichen Stiftungszweck zu übertragen. Ist auch dies nicht möglich, so ist das Stiftungsvermögen einem dem Stifterwillen möglichst nahekommenden gemeinnützigen oder mildtätigen Zweck zuzuführen.
 (3) Das im Zeitpunkt des Eintritts der Rechtskraft des Auflösungsbescheides noch vorhandene Stiftungsvermögen geht in das Eigentum der Personen über, die in diesem Bescheid als Erwerber des Stiftungsvermögens bestimmt sind.
 
 ## § 22
@@ -268,7 +268,7 @@ ein Fondsvermögen (§ 14 Abs. 2) nicht mehr vorhanden ist oder zur Erfüllung d
 Behörde im Sinne dieses Gesetzes ist die Landesregierung.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG12005432","since":"1995-06-27"} -->
+<!-- {"label":"§ 23","id":"LBG40019908","since":"2018-06-15","amended_by":"LGBl. Nr. 29/2018"} -->
 
 **§ 23**
 **Stiftungs- und Fondsregister**
@@ -280,17 +280,24 @@ Behörde im Sinne dieses Gesetzes ist die Landesregierung.
 - 4. die Namen und Adressen der Vertretungsorgane;
 - 5. den Tag der Errichtung sowie Angaben über allfällige
 Satzungsänderungen, die Umwandlung oder Auflösung.
-(3) In das Register sind unter einer laufenden Nummer jeweils das Datum und die Geschäftszahl des Bescheides einzutragen, mit dem die im Abs. 2 angeführten Verfügungen der Behörde erfolgten. Bei einer Eintragung, die durch eine spätere Eintragung ihre Bedeutung verloren hat, ist dies deutlich erkennbar zu machen. In Auszügen (Abschriften) aus dem Register werden solche Eintragungen nur aufgenommen, soweit es beantragt oder nach den Umständen erforderlich ist.
-(4) Im Register darf nichts radiert oder unleserlich gemacht werden. Schreibfehler oder andere offenbare Unrichtigkeiten bei einer Eintragung sind zu berichtigen. Berichtigungsvermerke sind unter Angabe des Tages der Berichtigung vom Registerführer zu unterschreiben.
-(5) Das Register ist dauernd aufzubewahren.
-(6) Von der erfolgten Eintragung in das Register ist das Vertretungsorgan der Stiftung (des Fonds) zu verständigen.
+(3) Das Register ist dauernd aufzubewahren.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG12005433","since":"1995-06-27"} -->
+<!-- {"label":"§ 24","id":"LBG40019909","since":"2018-06-15","amended_by":"LGBl. Nr. 29/2018"} -->
 
 **§ 24**
-**Bestätigung der Vertretungsbefugnis**
-Die Behörde hat den Stiftungsorganen (Fondsorganen) auf Verlangen Bestätigungen über ihre Vertretungsbefugnis auszustellen.
+**Wirtschaftliche Eigentümer**
+(1) Wirtschaftliche Eigentümer der diesem Gesetz unterliegenden Stiftungen und Fonds sind die in § 2 Z 3 lit. b des Wirtschaftliche Eigentümer Registergesetzes, BGBl. I Nr. 136/2017, genannten Personen.
+(2) Die diesem Gesetz unterliegenden Stiftungen und Fonds haben die Daten über ihre wirtschaftlichen Eigentümer nach Maßgabe des § 5 des Wirtschaftliche Eigentümer Registergesetzes an die Bundesanstalt Statistik Austria zu melden.
+(3) Im Übrigen sind die §§ 1 Abs. 2 Z 16, 3, 4, 7, 12, 14, 15, 16 und 18 des Wirtschaftliche Eigentümer Registergesetzes anzuwenden. Dabei gilt § 7 Abs. 5 des Wirtschaftliche Eigentümer Registergesetzes mit der Maßgabe, dass datenschutzrechtlicher Verantwortlicher auch das Amt der Burgenländischen Landesregierung ist.
+(4) Über Beschwerden gegen Bescheide, die nach diesem Gesetz in Verbindung mit dem Wirtschaftliche Eigentümer Registergesetz erlassen werden, entscheidet das Bundesfinanzgericht.
+
+## § 24a
+<!-- {"label":"§ 24a","id":"LBG40019911","since":"2018-06-15","amended_by":"LGBl. Nr. 29/2018"} -->
+
+**§ 24a**
+**Umsetzung von Unionsrecht**
+Mit diesem Gesetz wird die Richtlinie 2015/849/EU des Europäischen Parlaments und des Rates zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. 2015 Nr. L 141, S. 73, umgesetzt.
 
 ## § 25
 <!-- {"label":"§ 25","id":"LBG12005434","since":"1995-06-27"} -->
@@ -312,8 +319,9 @@ Mit Inkrafttreten dieses Gesetzes treten außer Kraft:
 - 2. das Burgenländische Stiftungs-Reorganisationsgesetz, LGBl. Nr. 21/1955.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40015771","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 27","id":"LBG40019910","since":"2018-06-15","amended_by":"LGBl. Nr. 29/2018"} -->
 
 **§ 27**
 **Inkrafttreten**
-§ 6 Abs. 4 und § 20 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(1) § 6 Abs. 4 und § 20 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(2) § 1 Abs. 1, § 2, § 3, § 6 Abs. 1 Z 2, § 7 Abs. 1 Z 2, § 14 Abs. 2, § 18 Abs. 3, § 20 Abs. 1 Z 3, § 21 Abs. 2, § 23 Abs. 3, § 24, § 24a in der Fassung des Gesetzes LGBl. Nr. 29/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
