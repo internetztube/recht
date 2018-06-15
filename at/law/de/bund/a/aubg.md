@@ -139,9 +139,10 @@ language_status: "official"
 betraut.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40184806","since":"2016-07-12"} -->
+<!-- {"label":"§ 14","id":"NOR40203322","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 14. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages seiner Kundmachung in Kraft, soweit in Abs. 2 nicht anderes bestimmt ist.
 (2) § 4 dieses Bundesgesetzes tritt mit dem Zeitpunkt in Kraft, den der Bundesminister für Europa, Integration und Äußeres durch Verordnung als jenen feststellt, ab dem das Anerkennungsportal eingerichtet ist, spätestens am 31. Dezember 2016.
 (3) Die Bestimmungen dieses Bundesgesetzes sind auf Verfahren zur Anerkennung und Bewertung die bei Inkrafttreten dieses Bundesgesetzes anhängig waren, nicht anzuwenden.
+(4) § 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 tritt mit 25. Mai 2018 in Kraft.
