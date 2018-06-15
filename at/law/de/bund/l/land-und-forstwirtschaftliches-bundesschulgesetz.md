@@ -42,15 +42,15 @@ language_status: "official"
 (2) Die Aufnahme eines Schülers in eine öffentliche Schule oder ein öffentliches Schülerheim darf nur wegen Nichterfüllung der schulrechtlichen Aufnahmsbedingungen durch den Schüler oder wegen Überfüllung der Schule oder des Schülerheimes abgelehnt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40019447","since":"2001-09-01","amended_by":"BGBl. I Nr. 79/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40203746","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **§ 4. Unentgeltlichkeit des Unterrichtes**
 (1) Der Besuch der im § 1 genannten öffentlichen Schulen ist unentgeltlich.
 (2) Die durch gesonderte Vorschriften geregelte Einhebung von Prüfungstaxen und Unfallversicherungsprämien wird hiedurch nicht berührt.
-(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung die Höhe
+(3) Der Bundesminister für Nachhaltigkeit und Tourismus hat im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung die Höhe
 - a) des jeweiligen Schülerheimbeitrages so, daß die laufenden Ausgaben für Unterbringung, Verpflegung, Betreuung und Heimbetrieb gedeckt sind, und
 - b) der Lern- und Arbeitsmittelbeiträge so, daß sie kostendeckend sind, festzusetzen. Die Beiträge sind Einnahmen des Bundes.
-(4) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann den Schülerheimbeitrag bei Bedürftigkeit im Einzelfalle ermäßigen oder nachlassen.
+(4) Der Bundesminister für Nachhaltigkeit und Tourismus kann den Schülerheimbeitrag bei Bedürftigkeit im Einzelfalle ermäßigen oder nachlassen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40197244","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -71,17 +71,17 @@ Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den
 (5) Bei der Erlassung der Lehrpläne für den Religionsunterricht ist auf das Religionsunterrichtsgesetz, BGBl. Nr. 190/1949, Bedacht zu nehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40197245","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40203748","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Schulversuche**
 § 6. (1) Die zuständige Bundesministerin oder der zuständige Bundesminister kann zur Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen an bestimmten öffentlichen Schulen Schulversuche durchführen. In Angelegenheiten, die in den schulautonomen Entscheidungsbereich fallen, dürfen keine Schulversuche durchgeführt werden.
 (2) An Privatschulen mit Öffentlichkeitsrecht bedarf die Durchführung eines Schulversuches des Einvernehmens mit dem Schulerhalter, der die Genehmigung eines Schulversuches bei der zuständigen Bundesministerin oder dem zuständigen Bundesminister auch beantragen kann.
 (3) Jedem Schulversuch hat ein Schulversuchsplan zu Grunde zu liegen, der das Ziel des Schulversuches, die Einzelheiten der Durchführung und seine Dauer festlegt. Die Dauer eines Schulversuches darf die Zahl der Schulstufen der Schule, an dem der Schulversuch durchgeführt wird, zuzüglich zwei Schuljahre nicht übersteigen. Eine einmalige Verlängerung um zwei weitere Schuljahre ist zulässig.
 (4) Nach Ablauf der im Schulversuchsplan festgelegten Dauer ist der Schulversuch nach Maßgabe der Zielerreichung in das Regelschulwesen überzuführen. Im Fall der Überführung in das Regelschulwesen mittels Gesetzesvorlage durch die Bundesregierung ist die Abschlussevaluierung (Abs. 8) der Regierungsvorlage beizulegen.
-(5) Soweit die Durchführung von Schulversuchen an öffentlichen Schulen Angelegenheiten der Schulerhaltung sowie Dienstrechtsangelegenheiten der Lehrerinnen und Lehrer betrifft, ist vor der Durchführung der Schulversuche das Einvernehmen mit der Bundesministerin oder dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft herzustellen.
+(5) Soweit die Durchführung von Schulversuchen an öffentlichen Schulen Angelegenheiten der Schulerhaltung sowie Dienstrechtsangelegenheiten der Lehrerinnen und Lehrer betrifft, ist vor der Durchführung der Schulversuche das Einvernehmen mit der Bundesministerin oder dem Bundesminister für Nachhaltigkeit und Tourismus herzustellen.
 (6) Vor der Einführung eines Schulversuches an einer höheren Lehranstalt ist der Schulgemeinschaftsausschuss zu hören.
 (7) Die Anzahl der Klassen, an denen Schulversuche durchgeführt werden, darf 5 vH der Anzahl der Klassen im Bundesgebiet nicht übersteigen.
-(8) Jeder Schulversuch ist vom Bundesministerium für Bildung zu betreuen, zu beaufsichtigen und zu evaluieren, wobei die Hochschule für Agrar- und Umweltpädagogik Wien herangezogen werden kann. Zum Zeitpunkt der Beendigung eines Schulversuches hat eine Abschlussevaluierung auch im Hinblick auf eine allfällige Überführung des Schulversuches in das Regelschulwesen zu erfolgen.
+(8) Jeder Schulversuch ist vom Bundesministerium für Bildung, Wissenschaft und Forschung zu betreuen, zu beaufsichtigen und zu evaluieren, wobei die Hochschule für Agrar- und Umweltpädagogik Wien herangezogen werden kann. Zum Zeitpunkt der Beendigung eines Schulversuches hat eine Abschlussevaluierung auch im Hinblick auf eine allfällige Überführung des Schulversuches in das Regelschulwesen zu erfolgen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40182213","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
@@ -191,11 +191,11 @@ Neben den in Z 1 bis 9 genannten Arten können entsprechend dem Bedarf der Land-
 Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, die die vorstehenden Voraussetzungen in den leistungsdifferenzierten Pflichtgegenständen nicht erfüllen, haben aus jenen Pflichtgegenständen, in denen die Aufnahmsvoraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen. Aufnahmsbewerber der Neuen Mittelschule, die die Berechtigung zum Übertritt in eine höhere Schule nicht aufweisen, haben aus jenen differenzierten Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen. Aufnahmsbewerber mit dem erfolgreichen Abschluß der 8. Stufe der Volksschule haben in Deutsch, Mathematik und Lebender Fremdsprache eine Aufnahmsprüfung abzulegen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40196269","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 13","id":"NOR40203751","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Reife- und Diplomprüfung**
 § 13. (1) Die Ausbildung an den höheren land- und forstwirtschaftlichen Lehranstalten wird durch die Reife- und Diplomprüfung abgeschlossen.
-(2) Die erfolgreiche Ablegung der Reife- und Diplomprüfung an einer höheren land- und forstwirtschaftlichen Lehranstalt berechtigt zum Besuch einer Universität, für die die Reifeprüfung Zulassungsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung der Bundesministerin oder des Bundesministers für Bildung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
+(2) Die erfolgreiche Ablegung der Reife- und Diplomprüfung an einer höheren land- und forstwirtschaftlichen Lehranstalt berechtigt zum Besuch einer Universität, für die die Reifeprüfung Zulassungsvoraussetzung ist, wobei nach den Erfordernissen der verschiedenen Studienrichtungen durch Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung zu bestimmen ist, in welchen Fällen Zusatzprüfungen zur Reifeprüfung abzulegen sind.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40182215","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
@@ -236,12 +236,12 @@ Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, 
 (2) Für die Lehrpläne gelten die Bestimmungen des § 17 entsprechend.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40182216","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40203752","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Bundesämter für Landwirtschaft und landwirtschaftliche Bundesanstalten in Verbindung mit höheren land- und forstwirtschaftlichen Lehranstalten**
 § 19. (1) Zur Gewährleistung von lehrplanmäßig vorgesehenen Übungen und praktischem Unterricht werden organisatorisch verbunden
 - 1. die höhere Bundeslehranstalt und das Bundesamt für Wein- und Obstbau in Klosterneuburg (§ 1 Z 1 und § 13 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. I Nr. 83/2004) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtung Wein- und Obstbau),
-- 2. die Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft Raumberg-Gumpenstein in der Marktgemeinde Irdning (§ 2 Abs. 1 Z 2 und § 17 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. I Nr. 83/2004) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtung Landwirtschaft),
+- 2. die Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft Raumberg-Gumpenstein in der Marktgemeinde Irdning (§ 2 Abs. 1 Z 2 und § 17 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. I Nr. 83/2004) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtungen Landwirtschaft sowie Umwelt- und Ressourcenmanagement),
 - 3. die Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft, Landtechnik und Lebensmitteltechnologie Francisco Josephinum in Wieselburg (§ 2 Abs. 1 Z 5 und § 20 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. I Nr. 83/2004) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtungen Landwirtschaft, Landtechnik sowie Lebensmittel- und Biotechnologie),
 - 4. die Höhere Bundeslehr- und Forschungsanstalt für Gartenbau Schönbrunn in Wien (§ 2 Abs. 1 Z 6 und § 21 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. I Nr. 83/2004) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtung Gartenbau sowie Garten- und Landschaftsgestaltung) und
 - 5. die Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft und Ernährung sowie Lebensmittel- und Biotechnologie in Tirol (§ 2 Abs. 1 Z 3 und § 18 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. I Nr. 83/2004) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtungen Landwirtschaft und Ernährung sowie Lebensmittel- und Biotechnologie).
@@ -274,13 +274,13 @@ Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, 
 § 31b. Andere als durch Schulraumüberlassung (§ 31a) oder für die Unterbringung und Betreuung in Schülerheimen (§ 4 Abs. 3 lit. a) vereinnahmte Drittmittel sind durch die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, im Sinne des § 36 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, in der geltenden Fassung, zweckgebunden im Sinne einer allfälligen speziellen Widmung, ansonsten für andere Zwecke der Schule oder des Schülerheimes zu verausgaben.
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR40197250","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 31c","id":"NOR40203753","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Teilrechtsfähigkeit**
 § 31c. (1) An den Schulen des Bundes können im Rahmen der Teilrechtsfähigkeit Einrichtungen mit eigener Rechtspersönlichkeit geschaffen werden. Diese Einrichtungen haben eine Bezeichnung zu führen, der die eigene Rechtspersönlichkeit zu entnehmen ist und die einen Hinweis auf die Schule zu enthalten hat, an der sie eingerichtet ist.
 (2) Die Einrichtung mit Rechtspersönlichkeit wird durch den Schulleiter oder im Einvernehmen mit diesem durch eine andere geeignete Person als Geschäftsführer nach außen vertreten.
 (3) Der Schulleiter hat nach Beratung mit dem Schulgemeinschaftsausschuß bei der zuständigen Schulbehörde die Kundmachung der beabsichtigten Gründung bzw. Auflassung einer Einrichtung mit Rechtspersönlichkeit im Verordnungsblatt zu beantragen.
-(4) Der Bundesminister für Bildung hat im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Verordnungsblatt für den Dienstbereich des Bundesministeriums für Bildung
+(4) Der Bundesminister oder die Bundesministerin für Bildung, Wissenschaft und Forschung hat im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Nachhaltigkeit und Tourismus im Verordnungsblatt für den Dienstbereich des Bundesministeriums für Bildung, Wissenschaft und Forschung
 - 1. die Schulen, an denen Einrichtungen mit Rechtspersönlichkeit bestehen,
 - 2. die Namen der Geschäftsführer und
 - 3. die Zeitpunkte des Wirksamwerdens (frühestens mit der Kundmachung im Verordnungsblatt)
@@ -300,11 +300,11 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (11) Die Einrichtungen mit Rechtspersönlichkeit unterliegen der Aufsicht der Schulbehörden (§ 32 Abs. 1 und 2) und der Kontrolle durch den Rechnungshof.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40197251","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 32","id":"NOR40203754","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Behörden**
-§ 32. (1) Sachlich zuständige Schulbehörde für die Schulen und Schülerheime gemäß § 1 ist, sofern Abs. 2 nicht anderes bestimmt, der Bundesminister für Bildung.
-(2) Sachlich zuständige Schulbehörde für die Angelegenheiten der Schulerrichtung, erhaltung und auflassung sowie sachlich zuständige Behörde für das Lehrerdienstrecht ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
+§ 32. (1) Sachlich zuständige Schulbehörde für die Schulen und Schülerheime gemäß § 1 ist, sofern Abs. 2 nicht anderes bestimmt, der Bundesminister für Bildung, Wissenschaft und Forschung.
+(2) Sachlich zuständige Schulbehörde für die Angelegenheiten der Schulerrichtung, erhaltung und auflassung sowie sachlich zuständige Behörde für das Lehrerdienstrecht ist der Bundesminister für Nachhaltigkeit und Tourismus.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40136167","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
@@ -319,7 +319,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40197252","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 35","id":"NOR40203755","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Inkrafttreten**
 § 35. (1) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 647/1994 treten in Kraft:
@@ -374,20 +374,24 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 - 2. § 5 Abs. 1, 1a, 1b und 3, § 6 samt Überschrift, § 36 Z 1, 2 und 5a sowie § 40 samt Überschrift treten mit 1. September 2017 in Kraft;
 - 3. § 8a samt Überschrift, § 8b samt Überschrift, § 8c Abs. 4 sowie § 15 samt Überschrift treten mit 1. September 2018 in Kraft.
 § 8a Abs. 2 in der Fassung gemäß Z 3 ist auf Festlegungen, die gemäß diesem Bundesgesetz in der genannten Fassung zu treffen sind, bereits vor dem in Z 3 genannten Zeitpunkt anzuwenden.
+(11) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 35/2018 geänderten oder eingefügten Bestimmungen und das Außerkrafttreten der durch dieses Bundesgesetz entfallenen Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. § 4 Abs. 3 und 4, § 6 Abs. 5 und 8, § 8a Abs. 2, § 13 Abs. 2, § 19 Abs. 1 Z 2, § 31c Abs. 4, § 32 Abs. 1 und 2 sowie § 36 Z 1, 2, 4, 5 und 6 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 36 Z 3 außer Kraft;
+- 2. § 5 Abs. 2 tritt hinsichtlich der 10. und 11. Schulstufen mit 1. September 2018 und hinsichtlich der weiteren Schulstufen jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend in Kraft;
+- 3. § 39 samt Überschrift und die auf der Grundlage des § 39 ergangenen Verordnungen treten mit Ablauf des 31. August 2018 außer Kraft.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40197262","since":"2017-10-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 36","id":"NOR40203756","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Vollziehung**
 § 36. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
-- 1. hinsichtlich § 4 Abs. 1, 2 und 4, § 5 Abs. 3 vorletzter Satz, § 7 Z 8 und 9, § 8, § 11 Abs. 2 letzter Satz, § 14, § 16 Abs. 2, § 31b und § 32 Abs. 2 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
+- 1. hinsichtlich § 4 Abs. 1, 2 und 4, § 5 Abs. 3 vorletzter Satz, § 7 Z 8 und 9, § 8, § 11 Abs. 2 letzter Satz, § 14, § 16 Abs. 2, § 31b und § 32 Abs. 2 der Bundesminister für Nachhaltigkeit und Tourismus;
 - 1a. hinsichtlich § 31a und § 31c Abs. 5, 8 und 11 der gemäß § 32 jeweils sachlich zuständige Bundesminister;
-- 2. hinsichtlich § 6 Abs. 5, § 8a, § 8b Abs. 2 und 3, § 8c, § 15 und § 31c Abs. 4 der Bundesminister für Bildung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
-- 3. hinsichtlich der Erlassung der Verordnung auf Grund des § 13 Abs. 2 die Bundesministerin oder der Bundesminister für Bildung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Wissenschaft, Forschung und Wirtschaft;
-- 4. hinsichtlich § 4 Abs. 3, § 19 Abs. 1 und 2 sowie § 20 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen;
-- 5. hinsichtlich § 19 Abs. 3 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Bildung und dem Bundesminister für Finanzen;
+- 2. hinsichtlich § 6 Abs. 5, § 8a, § 8b Abs. 2 und 3, § 8c, § 15 und § 31c Abs. 4 der Bundesminister für Bildung, Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister für Nachhaltigkeit und Tourismus;
+(Anm.: Z 3 aufgehoben durch Art. 2 Z 8, BGBl. I Nr. 35/2018)
+- 4. hinsichtlich § 4 Abs. 3, § 19 Abs. 1 und 2 sowie § 20 der Bundesminister für Nachhaltigkeit und Tourismus im Einvernehmen mit dem Bundesminister für Finanzen;
+- 5. hinsichtlich § 19 Abs. 3 der Bundesminister für Nachhaltigkeit und Tourismus im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Forschung und dem Bundesminister für Finanzen;
 - 5a. hinsichtlich § 6 Abs. 4 die Bundesregierung;
-- 6. hinsichtlich der übrigen Bestimmungen der Bundesminister für Bildung.
+- 6. hinsichtlich der übrigen Bestimmungen der Bundesminister für Bildung, Wissenschaft und Forschung.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40136168","since":"2013-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
