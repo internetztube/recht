@@ -667,7 +667,7 @@ zu entsenden. Für jeden Vertreter ist ein Ersatzmitglied zu bestellen. Die Tät
 (6) Die Verordnung des Bundesministers für Verkehr, Innovation und Technologie über den Universaldienst für Postdienstleistungen (Post-Universaldienstverordnung) BGBl. II Nr. 100/2002 in der Fassung BGBl. II Nr. 446/2008, tritt mit Ablauf des 31. Dezember 2010 außer Kraft.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40203733","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 64","id":"NOR40204043","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Inkrafttreten**
 § 64. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2011 in Kraft.
@@ -675,3 +675,4 @@ zu entsenden. Für jeden Vertreter ist ein Ersatzmitglied zu bestellen. Die Tät
 (2a) § 40 Z 2 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 (4) Das Inhaltsverzeichnis und § 37 Abs. 4 sowie § 44 Abs. 3 und § 44a in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013 treten am 1. Jänner 2014 in Kraft.
+(5) § 47 Abs. 1, § 62 Abs. 2 sowie die Absatzbezeichnung „(4)“ des bisherigen § 64 Abs. 7 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
