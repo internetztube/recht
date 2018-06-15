@@ -13,7 +13,7 @@ language_status: "official"
 # Gesundheitstelematikgesetz 2012
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40203918","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40203944","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -27,12 +27,12 @@ language_status: "official"
   - b) Überprüfung der Identität von Teilnehmer/inne/n (§ 18),
   - c) Überprüfung der Identität von ELGA-Gesundheitsdiensteanbietern (§ 19),
   - d) individuellen und generellen Zugriffsberechtigungen (§ 21) sowie
-  - e) Dokumentation und Nachvollziehbarkeit der Verwendung von ELGA-Gesundheitsdaten (§ 22)
+  - e) Dokumentation und Nachvollziehbarkeit der Verarbeitung von ELGA-Gesundheitsdaten (§ 22)
 zu schaffen (4. Abschnitt).
 (3) Sofern dieses Bundesgesetz keine besonderen Bestimmungen enthält, bleiben andere Rechtsvorschriften unberührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40203919","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40203945","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes bedeuten
@@ -50,8 +50,8 @@ zu schaffen (4. Abschnitt).
 - 6. „Elektronische Gesundheitsakte“ („ELGA“): ein Informationssystem, das allen berechtigten ELGA-Gesundheitsdiensteanbietern (Z 10) und ELGA-Teilnehmer/inne/n ELGA-Gesundheitsdaten (Z 9) in elektronischer Form orts- und zeitunabhängig (ungerichtete Kommunikation) zur Verfügung stellt.
 - 7. „Datenspeicher“ („Repository“): technische Infrastruktur, die der Speicherung von ELGA-Gesundheitsdaten dient.
 - 8. „elektronische Verweise auf ELGA-Gesundheitsdaten“: elektronische Informationen in ELGA zu Art und Speicherort von ELGA-Gesundheitsdaten.
-- 9. „ELGA-Gesundheitsdaten“ sind folgende personenbezogene Daten, die zur weiteren Behandlung, Betreuung oder Sicherung der Versorgungskontinuität von ELGA-Teilnehmer/inne/n wesentlich sein könnten und in ELGA verwendet werden dürfen:
-  - a) medizinische Dokumente einschließlich allfälliger Bilddaten in standardisierter Form gemäß § 28 Abs. 2 Z 1, die Gesundheitsdaten gemäß Z 1, mit Ausnahme von Daten, die ausschließlich die Verrechnung von Gesundheitsdienstleistungen oder gesundheitsbezogenen Versicherungsdienstleistungen betreffen, enthalten, wie:
+- 9. „ELGA-Gesundheitsdaten“: Folgende personenbezogene Daten, die zur weiteren Behandlung, Betreuung oder Sicherung der Versorgungskontinuität von ELGA-Teilnehmer/inne/n wesentlich sein könnten und in ELGA verarbeitet werden dürfen:
+  - a) medizinische Dokumente einschließlich allfälliger Bilddaten in standardisierter Form gemäß § 28 Abs. 2 Z 1, die Gesundheitsdaten gemäß Z 1 oder genetische Daten gemäß Z 1a, mit Ausnahme von Daten, die ausschließlich die Verrechnung von Gesundheitsdienstleistungen oder gesundheitsbezogenen Versicherungsdienstleistungen betreffen, enthalten, wie:
     - aa) Entlassungsbriefe gemäß § 24 Abs. 2 des Krankenanstalten- und Kuranstaltengesetzes (KAKuG), BGBl. Nr. 1/1957,
     - bb) Laborbefunde,
     - cc) Befunde der bildgebenden Diagnostik sowie
