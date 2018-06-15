@@ -66,7 +66,7 @@ umgesetzt.
 (4) Die Gesundheit Österreich GmbH kann für die Führung des Gesundheitsberuferegisters und den damit verbundenen Aufwendungen von den Registrierungsbehörden einen Ersatz der Kosten verlangen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40191086","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 6","id":"NOR40203401","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Inhalt des Gesundheitsberuferegisters**
 § 6. (1) Das Gesundheitsberuferegister ist nach den erfassten Gesundheitsberufen zu gliedern.
@@ -89,7 +89,7 @@ umgesetzt.
 - 16. Bild;
 - 17. Unterschrift;
 - 18. Ruhen der Registrierung;
-- 19. Berufsunterbrechung;
+(Anm.: Z 19 aufgehoben durch Art. 33 Z 5, BGBl. I Nr. 37/2018)
 - 20. Gültigkeitsdatum der Registrierung;
 - 21. Datum der letzten Änderung des Registerdatensatzes;
 - 22. Streichung bei Berufseinstellung;
@@ -253,14 +253,16 @@ Für jedes Mitglied ist ein stellvertretendes Mitglied zu nominieren.
 § 28a. Alle im Verfahren nach diesem Bundesgesetz erforderlichen Schriften sind von den Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40201745","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 29","id":"NOR40203407","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Inkrafttreten**
 § 29. (1) Das Inhaltsverzeichnis, der 1. Abschnitt, die §§ 4 bis 9 und 11 sowie der 3. und 6. Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2017 treten mit 1. Jänner 2017 in Kraft.
-(2) § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2016 tritt rückwirkend mit 1. Jänner 2017 außer Kraft und in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2017 mit 1. Jänner 2018 in Kraft.
+(2) § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2016 tritt rückwirkend mit 1. Jänner 2017 außer Kraft und in der Fassung des Bundesgesetzes BGBl. Nr. 54/2017 mit 1. Jänner 2018 in Kraft.
 (3) § 10 sowie der 4. und 5. Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2017, treten mit 1. Juli 2018 in Kraft.
 (4) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Sie treten frühestens mit 1. Juli 2018 in Kraft.
 (5) § 15 Abs. 1 2. Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018, tritt mit 1. Juli 2018 in Kraft.
+(5) Das Inhaltsverzeichnis, § 4 Abs. 3, § 5 Abs. 2 und 3, die Überschrift zu § 9, § 9 Abs. 1, 1a, 4 und 5 sowie § 26 Abs. 3 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+(6) § 10 Abs. 6, § 15 Abs. 8 und § 25 Abs. 1 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 1. Juli 2018 in Kraft.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40186872","since":"2017-01-01"} -->

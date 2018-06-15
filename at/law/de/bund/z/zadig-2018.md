@@ -442,7 +442,7 @@ Die Maßnahmen sind auch auf jene Personen anzuwenden, die der Verpflichtung zur
 (6) Verfügt der Gerichtshof das Ruhen der Stimmrechte gemäß Abs. 4 Z 3, so hat der Gerichtshof gleichzeitig einen Treuhänder zu bestellen, der den Anforderungen gemäß § 10 Abs. 1 Z 4 zu entsprechen hat und ihm die Ausübung der Stimmrechte zu übertragen. Im Fall des Abs. 5 hat die FMA bei dem gemäß Abs. 4 Z 3 zuständigen Gerichtshof die Bestellung eines Treuhänders unverzüglich zu beantragen, wenn ihr bekannt wird, dass die Stimmrechte ruhen. Der Treuhänder hat Anspruch auf Ersatz seiner Auslagen und auf Vergütung für seine Tätigkeit, deren Höhe vom Gericht festzusetzen ist. Das Zahlungsinstitut sowie die Aktionäre und sonstigen Anteilseigner, deren Stimmrechte ruhen, haften dafür zur ungeteilten Hand. Gegen Beschlüsse, durch die die Höhe der Vergütung des Treuhänders und der ihm zu ersetzenden Auslagen bestimmt wird, steht den Verpflichteten der Rekurs offen. Gegen die Entscheidung des Oberlandesgerichtes findet ein weiterer Rechtszug nicht statt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40201163","since":"2018-06-01"} -->
+<!-- {"label":"§ 20","id":"NOR40203342","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Organisatorische Anforderungen, Verschwiegenheits- und Sorgfaltspflichten**
 § 20. (1) Zahlungsinstitute haben über eine solide Unternehmensteuerung zu verfügen und diese schriftlich und in nachvollziehbarer Weise zu dokumentieren. Dazu zählen insbesondere:
@@ -452,7 +452,7 @@ Die Maßnahmen sind auch auf jene Personen anzuwenden, die der Verpflichtung zur
 (3) Die Geschäftsleiter sind dafür verantwortlich, dass das Zahlungsinstitut über eine ordnungsgemäße Geschäftsorganisation im Sinne des Abs. 1 verfügt, die insbesondere umfasst:
 - 1. Angemessene Maßnahmen der Unternehmenssteuerung, Kontrollmechanismen und Verfahren, die gewährleisten, dass das Zahlungsinstitut seine Verpflichtungen erfüllt;
 - 2. eine vollständige Dokumentation der Geschäftstätigkeit, die eine Überwachung durch die FMA für ihren Zuständigkeitsbereich ermöglicht;
-- 3. Datensicherheitsmaßnahmen gemäß § 14 DSG 2000 sowie ein angemessenes Notfallkonzept für Datenverarbeitungssysteme;
+- 3. Datensicherheitsmaßnahmen gemäß Art. 24, 25 und 32 der Verordnung (EU) 2016/679 sowie ein angemessenes Notfallkonzept für Datenverarbeitungssysteme;
 - 4. ein angemessenes Risikomanagement und angemessene Kontrollmechanismen sowie Verfahren und Datenverarbeitungssysteme, die eine Einhaltung der Anforderungen des FM-GwG und der Verordnung (EU) 2015/847 gewährleisten;
 - 5. soweit die Konzession die Möglichkeit einer Kreditgewährung umfasst (§ 1 Abs. 2 Z 4 oder 5), ein angemessenes Risikomanagementsystem im Hinblick auf das Kreditrisiko (Art. 107 der Verordnung (EU) Nr. 575/2013);
 - 6. ein angemessenes Risikomanagement im Hinblick auf das Risiko von Geldwäscherei und Terrorismusfinanzierung.
@@ -501,10 +501,10 @@ Die Maßnahmen sind auch auf jene Personen anzuwenden, die der Verpflichtung zur
 (3) Das Zahlungsinstitut hat sicherzustellen, dass Agenten oder Zweigstellen, die in seinem Namen tätig sind, den Zahlungsdienstnutzern vor Vertragsabschluss mitteilen, in welcher Eigenschaft sie handeln und welches Zahlungsinstitut sie vertreten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40201167","since":"2018-06-01"} -->
+<!-- {"label":"§ 24","id":"NOR40203343","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Aufbewahrung von Aufzeichnungen und Belegen**
-§ 24. Zahlungsinstitute haben für die Zwecke des 2. Hauptstücks dieses Bundesgesetzes alle relevanten Aufzeichnungen und Belege mindestens fünf Jahre aufzubewahren. Die Verwendung der für die Zwecke des 2. Hauptstücks verarbeiteten Daten ist für Zwecke der Verhütung, Ermittlung oder Feststellung von Betrugsfällen im Zahlungsverkehr nach Maßgabe des Datenschutzgesetzes 2000 – DSG 2000, BGBl. I Nr. 165/1999, und der Verordnung (EG) Nr. 45/2001 sowie nach Maßgabe der gesetzlichen Zuständigkeiten zulässig.
+§ 24. Zahlungsinstitute haben für die Zwecke des 2. Hauptstücks dieses Bundesgesetzes alle relevanten Aufzeichnungen und Belege mindestens fünf Jahre aufzubewahren. Die Verwendung der für die Zwecke des 2. Hauptstücks verarbeiteten Daten ist für Zwecke der Verhütung, Ermittlung oder Feststellung von Betrugsfällen im Zahlungsverkehr nach Maßgabe des Datenschutzgesetzes – DSG, BGBl. I Nr. 165/1999, der Verordnung (EU) 2016/679 und der Verordnung (EG) Nr. 45/2001 sowie nach Maßgabe der gesetzlichen Zuständigkeiten zulässig. Zahlungsdienstleister dürfen die für das Erbringen ihrer Zahlungsdienste notwendigen personenbezogenen Daten nur mit der ausdrücklichen Einwilligung des Zahlungsdienstnutzers verarbeiten.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40201168","since":"2018-06-01"} -->
@@ -1170,14 +1170,14 @@ Diese Verpflichtung gilt auch für Zahlungen innerhalb eines Zahlungsdienstleist
 (3) Zahlungsdienstleister haben der FMA einmal jährlich statistische Daten zu Betrugsfällen in Verbindung mit den unterschiedlichen Zahlungsmitteln vorzulegen. Die FMA hat diese Daten der EBA und der EZB in aggregierter Form zur Verfügung zu stellen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40201231","since":"2018-06-01"} -->
+<!-- {"label":"§ 88","id":"NOR40203344","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **5. Hauptstück**
 **Aufsicht, Strafbestimmungen und sonstige Maßnahmen**
 **1. Abschnitt**
 **Aufsicht**
 **Zuständige Behörde**
-§ 88. (1) Die FMA hat die Einhaltung des § 3 Abs. 4 und der §§ 5 und 6 sowie des 2. Hauptstücks dieses Bundesgesetzes zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktionsfähigen Finanzmarkt und die Finanzmarktstabilität Bedacht zu nehmen. Gleiches gilt in Bezug auf die Einhaltung des § 36 BWG durch Zahlungsinstitute aus Mitgliedstaaten gemäß § 4 Z 4 lit. b dieses Bundesgesetzes in Österreich im Rahmen der Niederlassungs- und Dienstleistungsfreiheit und in Bezug auf die Einhaltung des § 36 BWG durch Zahlungsinstitute mit Sitz in Österreich gemäß § 4 Z 4 lit. a dieses Bundesgesetzes.
+§ 88. (1) Die FMA hat die Einhaltung der §§ 5 und 6 sowie des 2. Hauptstücks dieses Bundesgesetzes zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktionsfähigen Finanzmarkt und die Finanzmarktstabilität Bedacht zu nehmen. Gleiches gilt in Bezug auf die Einhaltung des § 36 BWG durch Zahlungsinstitute aus Mitgliedstaaten gemäß § 4 Z 4 lit. b dieses Bundesgesetzes in Österreich im Rahmen der Niederlassungs- und Dienstleistungsfreiheit und in Bezug auf die Einhaltung des § 36 BWG durch Zahlungsinstitute mit Sitz in Österreich gemäß § 4 Z 4 lit. a dieses Bundesgesetzes.
 (2) Weiters ist die FMA zuständig für die Verhängung von Verwaltungsstrafen bei Verstößen gegen
 - 1. das 2., 3. und 4. Hauptstück dieses Bundesgesetzes, welche gemäß den §§ 99 bis 102 zu ahnden sind
 - 2. die Verordnung (EG) Nr. 924/2009 und
@@ -1212,10 +1212,10 @@ die durch Zahlungsdienstleister gemäß § 1 Abs. 3 Z 1 bis 6 sowie durch Zweigs
 2. im Kostenbescheid lediglich über die Festsetzung des Pauschalbetrags gemäß diesem Absatz abzusprechen ist, sofern nicht positive oder negative Differenzbeträge auf Grund von Zahlungsverzug oder Überzahlung des Kostenpflichtigen zu berücksichtigen sind.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40201233","since":"2018-06-01"} -->
+<!-- {"label":"§ 90","id":"NOR40203345","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Datenschutz**
-§ 90. (1) Die FMA und die Oesterreichische Nationalbank sind zur Verarbeitung von Daten im Sinne des DSG 2000 ermächtigt, soweit dies in ihrem Aufgabenbereich nach diesem Bundesgesetz liegt; das sind:
+§ 90. (1) Die FMA und die Oesterreichische Nationalbank sind zur Verarbeitung von personenbezogenen Daten im Sinne der Verordnung (EU) 2016/679 ermächtigt, soweit dies für die Wahrnehmung ihrer Aufgaben nach diesem Bundesgesetz erforderlich ist; das sind:
 - 1. Konzessionen von Zahlungsinstituten und die für die Erteilung maßgeblichen Umstände;
 - 2. Leitung, verwaltungsmäßige und buchhalterische Organisation sowie interne Kontrolle und Revision von Zahlungsinstituten;
 - 3. Zweigstellen und die Ausübung des freien Dienstleistungsverkehrs;
@@ -1229,8 +1229,8 @@ die durch Zahlungsdienstleister gemäß § 1 Abs. 3 Z 1 bis 6 sowie durch Zweigs
 - 11. Führung des Zahlungsinstitutsregisters (§ 13 Abs. 2);
 - 12. die Zuordnung von Kosten für die Zahlungsdiensteaufsicht.
 (2) Die Übermittlung von Daten gemäß Abs. 1 durch die FMA ist im Rahmen der Amtshilfe zulässig. Zulässig ist die Übermittlung von Daten an die EBA, die EZB sowie an zuständige Behörden von Mitgliedstaaten, soweit dies für die Erfüllung von Aufgaben, die den Aufgaben der FMA und der Oesterreichischen Nationalbank nach diesem Bundesgesetz entsprechen, erforderlich ist und soweit die übermittelten Daten bei diesen Behörden den Geheimhaltungspflichten gemäß Art. 24 der Richtlinie (EU) 2015/2366 unterliegen.
-(3) Die Übermittlung von Daten gemäß Abs. 1 durch die FMA ist innerhalb desselben Rahmens, zu denselben Zwecken und mit denselben Beschränkungen wie an zuständige Behörden von Mitgliedstaaten gemäß Abs. 2 auch an Behörden von Drittländern, die den Aufgaben der FMA oder der Oesterreichischen Nationalbank entsprechende Aufgaben wahrzunehmen haben, zulässig, soweit die zu übermittelten Daten bei diesen Behörden einem den Geheimhaltungspflichten gemäß Art. 24 der Richtlinie (EU) 2015/2366 entsprechenden Berufsgeheimnis unterliegen und im Einklang mit Kapitel IV der Richtlinie 95/46/EG stehen.
-(4) Zahlungsdienstleister dürfen die für das Erbringen ihrer Zahlungsdienste notwendigen personenbezogenen Daten nur mit der ausdrücklichen Zustimmung des Zahlungsdienstnutzers abrufen, verarbeiten und speichern. Zahlungsdienstleister haben Zahlungsdienstnutzer nach Maßgabe der §§ 24 und 25 DSG 2000 über die Verarbeitung personenbezogener Daten zu unterrichten.
+(3) Die Übermittlung von Daten gemäß Abs. 1 durch die FMA ist innerhalb desselben Rahmens, zu denselben Zwecken und mit denselben Beschränkungen wie an zuständige Behörden von Mitgliedstaaten gemäß Abs. 2 auch an Behörden von Drittländern, die den Aufgaben der FMA oder der Oesterreichischen Nationalbank entsprechende Aufgaben wahrzunehmen haben, nur zulässig, soweit die zu übermittelnden Daten bei diesen Behörden einem dem Berufsgeheimnis in Art. 24 der Richtlinie (EU) 2015/2366 entsprechenden Berufsgeheimnis unterliegen und im Einklang mit Kapitel V der Verordnung (EU) 2016/679 stehen.
+(4) Zahlungsdienstleister dürfen die für das Erbringen ihrer Zahlungsdienste notwendigen personenbezogenen Daten nur mit der ausdrücklichen Zustimmung des Zahlungsdienstnutzers abrufen, verarbeiten und speichern. Zahlungsdienstleister haben Zahlungsdienstnutzer nach Maßgabe der Art. 13 und 14 der Verordnung (EU) 2016/679 über die Verarbeitung personenbezogener Daten zu unterrichten.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40201234","since":"2018-06-01"} -->
@@ -1255,10 +1255,10 @@ zusammenarbeiten, wenn dies zur Wahrnehmung von in der Richtlinie (EU) 2015/2366
 - 2. Abkommen mit zuständigen Behörden von Drittländern, sofern der Informationsaustausch mit diesen zuständigen Behörden unter der Bedingung eines Art. 24 der Richtlinie (EU) 2015/2366 gleichwertigen Berufsgeheimnisses der Erfüllung von Aufsichtsaufgaben dieser zuständigen Behörden dient.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40201236","since":"2018-06-01"} -->
+<!-- {"label":"§ 93","id":"NOR40203346","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Untersuchungen und Prüfungen**
-§ 93. (1) Die FMA hat alle Untersuchungen durchzuführen und jene Maßnahmen zu ergreifen, die zur Wahrnehmung der ihr nach diesem Bundesgesetz gemäß § 88 Abs. 1 zukommenden Aufgaben erforderlich sind.
+§ 93. (1) Die FMA hat alle Untersuchungen durchzuführen und jene Maßnahmen zu ergreifen, die zur Wahrnehmung der ihr nach diesem Bundesgesetz gemäß § 88 Abs. 1 zukommenden Aufgaben oder zur Verfolgung der in § 99 Abs. 3 genannten Übertretung erforderlich sind.
 (2) In Ausübung der Zuständigkeiten gemäß Abs. 1 ist die FMA unbeschadet der ihr auf Grund anderer bundesgesetzlicher Bestimmungen zustehenden Befugnisse jederzeit ermächtigt,
 - 1. in die Bücher, Schriftstücke und Datenträger der Unternehmen gemäß § 88 Abs. 1 Einsicht zu nehmen und Kopien von ihnen zu erhalten; auf den Umfang der Auskunfts-, Vorlage und Einschaurechte der FMA und die Verpflichtung zur Verfügbarkeit von Unterlagen im Inland ist § 25 Abs. 4 anzuwenden,
 - 2. von den Unternehmen gemäß § 88 Abs. 1 und ihren Organen sowie von allen Agenten und Stellen, an die Zahlungsdienste ausgelagert wurden, Auskünfte zu verlangen und gemäß den Verwaltungsverfahrensgesetzen Personen vorzuladen und zu befragen,
@@ -1556,13 +1556,13 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 § 116. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40201260","since":"2018-06-01"} -->
+<!-- {"label":"§ 117","id":"NOR40203347","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Verweise**
 § 117. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
 (2) Soweit in anderen Rechtsvorschriften des Bundes einschließlich solcher der FMA auf die durch dieses Bundesgesetz aufgehobenen Vorschriften des ZaDiG, BGBl. I Nr. 66/2009, verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 (3) Soweit in diesem Bundesgesetz auf Richtlinien der Europäischen Union verwiesen wird, sind diese, sofern nichts Anderes angeordnet ist, in der nachfolgend genannten Fassung anzuwenden:
-- 1. Richtlinie 95/46/EG zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr, ABl. Nr. L 281 vom 23.11.1995 S. 31, zuletzt geändert durch die Verordnung (EG) Nr. 1882/2003, ABl. Nr. L 284 vom 31.10.2003 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 40 vom 17.02.2017 S. 78;
+(Anm.: Z 1 aufgehoben durch Art. 21 Z 8, BGBl. I Nr. 37/2018)
 - 2. Richtlinie 2002/87/EG über die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats und zur Änderung der Richtlinien 73/239/EWG, 79/267/EWG, 92/49/EWG, 92/96/EWG, 93/6/EWG und 93/22/EWG des Rates und der Richtlinien 98/78/EG und 2000/12/EG des Europäischen Parlaments und des Rates, ABl. Nr. L 35 vom 11.02.2003 S. 1, zuletzt geändert durch die Richtlinie 2013/36/EU, ABl. Nr. L 176 vom 27.06.2013 S. 338;
 - 3. Richtlinie 2007/64/EG über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 97/7/EG, 2002/65/EG, 2005/60/EG und 2006/48/EG sowie zur Aufhebung der Richtlinie 97/5/EG, ABl. Nr. L 319 vom 05.12.2007 S. 1, zuletzt geändert durch die Richtlinie 2009/111/EG, ABl. Nr. L 302 vom 17.11.2009 S. 97;
 - 4. Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), ABl. Nr. L 302 vom 17.11.2009 S. 32, zuletzt geändert durch die Richtlinie 2014/91/EU, ABl. Nr. L 257 vom 28.08.2014 S. 186;
@@ -1582,6 +1582,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 - 8. Delegierte Verordnung (EU) Nr. 241/2014 zur Ergänzung der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates im Hinblick auf technische Regulierungsstandards für die Eigenmittelanforderungen an Institute, ABl. Nr. L 74 vom 14.03.2014 S. 8;
 - 9. Verordnung (EU) 2015/751 über Interbankenentgelte für kartengebundene Zahlungsvorgänge, ABl. Nr. L 123 vom 19.05.2015 S. 1;
 - 10. Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1;
+- 11. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1.
 (5) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 118
