@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz ist auf Kredit- und Finanzinstitute (Verpflichtete) anzuwenden. Davon ausgenommen sind die in anderen Mitgliedstaaten gelegenen Zweigstellen bzw. Zweigniederlassungen von Kredit- und Finanzinstituten mit Sitz im Inland.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40200883","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40203514","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Begriffsbestimmungen**
 § 2. Für die Zwecke dieses Bundesgesetzes bezeichnet der Ausdruck:
@@ -35,7 +35,7 @@ language_status: "official"
   - f) ein Zahlungsinstitut gemäß § 10 ZaDiG 2018;
   - g) die Post hinsichtlich ihres Geldverkehrs;
   - h) Finanzinstitute gemäß Art. 3 Z 2 lit. a bis d der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat mit dem über im Inland gelegene Zweigstellen bzw. Zweigniederlassungen ausgeübten Geschäftsbetrieb sowie im Inland gelegene Zweigstellen bzw. Zweigniederlassungen von solchen Finanzinstituten, die in Drittländern zugelassen sind.
-- 3. wirtschaftlicher Eigentümer: ein wirtschaftlicher Eigentümer gemäß § 2 WiEReG. § 2 Z 1 WiEReG ist nicht auf börsenotierte Gesellschaften anzuwenden, deren Wertpapiere zum Handel auf einem geregelten Markt in einem oder mehreren Mitgliedstaaten zugelassen sind, oder börsenotierte Gesellschaften aus Drittländern, die gemäß einer auf Grund des § 85 Abs. 10 BörseG durch die FMA zu erlassenden Verordnung Offenlegungsanforderungen unterliegen, die dem Unionsrecht entsprechen oder mit diesem vergleichbar sind.
+- 3. wirtschaftlicher Eigentümer: ein wirtschaftlicher Eigentümer gemäß § 2 WiEReG. § 2 Z 1 WiEReG ist nicht auf börsenotierte Gesellschaften anzuwenden, deren Wertpapiere zum Handel auf einem geregelten Markt in einem oder mehreren Mitgliedstaaten zugelassen sind, oder börsenotierte Gesellschaften aus Drittländern, die gemäß einer auf Grund des § 122 Abs. 10 BörseG 2018 durch die FMA zu erlassenden Verordnung Offenlegungsanforderungen unterliegen, die dem Unionsrecht entsprechen oder mit diesem vergleichbar sind.
 - 4. Dienstleister für Trusts oder Gesellschaften: jede Person, die gewerbsmäßig eine der folgenden Dienstleistungen für Dritte erbringt:
   - a) Gründung von Gesellschaften oder anderen juristischen Personen;
   - b) Ausübung der Leitungs- oder Geschäftsführungsfunktion einer Gesellschaft, der Funktion eines Gesellschafters einer Personengesellschaft oder einer vergleichbaren Funktion bei einer anderen juristischen Person oder Bestellung einer anderen Person für die zuvor genannten Funktionen;
@@ -270,7 +270,7 @@ Auf Dritte, die in Drittländern mit hohem Risiko niedergelassen sind, dürfen V
 § 15. Dieser Abschnitt gilt nicht für Auslagerungs- oder Vertretungsverhältnisse, bei denen auf der Grundlage eines Vertrages der Auslagerungsdienstleister oder Vertreter als Teil des Verpflichteten anzusehen ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40189677","since":"2017-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40203515","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **5. Abschnitt**
 **Meldepflichten**
@@ -287,7 +287,7 @@ Die Verdachtsmeldung ist in einem geläufigen elektronischen Format unter Verwen
 - 2. die Auszahlung von einer Spareinlage erfolgen soll, deren Guthabensstand mindestens 15 000 Euro oder Euro-Gegenwert beträgt.
 Auszahlungen von solchen Spareinlagen dürfen erst nach Ablauf von sieben Kalendertagen ab dem Auszahlungsantrag erfolgen, es sei denn, dass die Geldwäschemeldestelle gemäß § 17 Abs. 4 eine längere Frist anordnet.
 (4) Die Geldwäschemeldestelle hat den Verpflichteten Zugang zu aktuellen Informationen über Methoden der Geldwäscherei und der Terrorismusfinanzierung und über Anhaltspunkte zu verschaffen, an denen sich verdächtige Transaktionen erkennen lassen. Ebenso hat sie dafür zu sorgen, dass eine zeitgerechte Rückmeldung in Bezug auf die Wirksamkeit von Verdachtsmeldungen bei Geldwäscherei oder Terrorismusfinanzierung und die daraufhin getroffenen Maßnahmen erfolgt.
-(5) Zur Verhinderung oder zur Verfolgung von Geldwäscherei oder von Terrorismusfinanzierung ist die Geldwäschemeldestelle ermächtigt, die erforderlichen Daten von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit zu ermitteln und gemeinsam mit Daten, die sie in Vollziehung von Bundes- oder Landesgesetzen verarbeitet hat oder verarbeiten darf, in einer Datenanwendung zu verarbeiten, soweit diese den Betroffenenkreisen und Datenarten der Anlage 1, SA037 der Standard- und Muster-Verordnung 2004 – StMV, BGBl. II Nr. 312/2004, entsprechen. Die Daten sind zu löschen, sobald sie für die Erfüllung der Aufgaben nicht mehr benötigt werden, längstens jedoch nach fünf Jahren. Übermittlungen sind nach Maßgabe des § 4 Abs. 2 Z 1 und 2 BKA-G zulässig.
+(5) Zur Verhinderung oder zur Verfolgung von Geldwäscherei oder von Terrorismusfinanzierung ist die Geldwäschemeldestelle ermächtigt, die erforderlichen Daten von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit zu ermitteln und gemeinsam mit Daten, die sie in Vollziehung von Bundes- oder Landesgesetzen verarbeitet hat oder verarbeiten darf, zu verarbeiten. Die Daten sind zu löschen, sobald sie für die Erfüllung der Aufgaben nicht mehr benötigt werden, längstens jedoch nach fünf Jahren. Übermittlungen sind nach Maßgabe des § 4 Abs. 2 Z 1 und 2 BKA-G zulässig.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40189678","since":"2017-01-01"} -->
@@ -315,7 +315,7 @@ Auszahlungen von solchen Spareinlagen dürfen erst nach Ablauf von sieben Kalend
 (2) Die Verpflichteten haben sicherzustellen, dass Einzelpersonen, einschließlich Beschäftigte und Vertreter der Verpflichteten, die intern oder der Geldwäschemeldestelle einen Verdacht auf Geldwäscherei oder Terrorismusfinanzierung melden, vor Bedrohungen oder Anfeindungen und insbesondere vor nachteiligen oder diskriminierenden Maßnahmen im Beschäftigungsverhältnis geschützt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40189681","since":"2017-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40203516","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Verbot der Informationsweitergabe**
 § 20. (1) Die Verpflichteten haben alle Vorgänge, die der Wahrnehmung der § 16 und § 17 dienen, gegenüber Kunden und Dritten geheim zu halten. Zudem haben die Verpflichteten, wenn sie Kenntnis davon erhalten, den Verdacht oder berechtigten Grund zu der Annahme haben, dass ein meldepflichtiger Sachverhalt gemäß § 16 Abs. 1 vorliegt und sie vernünftigerweise davon ausgehen können, dass die Anwendung der Sorgfaltspflichten gegenüber Kunden die Verfolgung der Begünstigten einer verdächtigen Transaktion behindern könnte, die Anwendung der Sorgfaltspflichten gegenüber Kunden auszusetzen und haben stattdessen die Geldwäschemeldestelle umgehend mittels Verdachtsmeldung zu informieren.
@@ -323,10 +323,10 @@ Auszahlungen von solchen Spareinlagen dürfen erst nach Ablauf von sieben Kalend
 (3) Das Verbot gemäß diesem Paragraph
 - 1. steht einer Weitergabe von Informationen an die FMA, die Oesterreichische Nationalbank oder einer Weitergabe von Informationen zu Zwecken der Strafverfolgung nicht entgegen;
 - 2. steht einer Informationsweitergabe zwischen Kreditinstituten und Finanzinstituten und ihren Zweigstellen bzw. Zweigniederlassungen und ihren Tochterunternehmen in Drittländern nicht entgegen, sofern sich diese uneingeschränkt an die gruppenweit anzuwendenden Strategien und Verfahren (§ 24) halten und die gruppenweit anzuwendenden Strategien und Verfahren die Anforderungen dieser Richtlinie erfüllen.
-- 3. steht in Fällen, die sich auf denselben Kunden und dieselbe Transaktion beziehen, an der zwei oder mehr Verpflichtete beteiligt sind, einer Informationsweitergabe zwischen diesen nicht entgegen; dies gilt auch bei Kredit- und Finanzinstituten gemäß Art. 1 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat, sofern sie nicht ausschließlich über eine Berechtigung für die Durchführung des Wechselstubengeschäfts verfügen und diesen entsprechenden Verpflichteten mit Sitz in einem Drittland, in dem der Richtlinie (EU) 2015/849 gleichwertige Anforderungen gelten, und sie gleichwertigen Verpflichtungen in Bezug auf das Berufsgeheimnis und den Schutz personenbezogener Daten unterliegen. Die ausgetauschten Informationen dürfen ausschließlich für die Zwecke der Verhinderung der Geldwäscherei und der Terrorismusfinanzierung verwendet werden.
+- 3. steht in Fällen, die sich auf denselben Kunden und dieselbe Transaktion beziehen, an der zwei oder mehr Verpflichtete beteiligt sind, einer Informationsweitergabe zwischen diesen nicht entgegen; dies gilt auch bei Kredit- und Finanzinstituten gemäß Art. 3 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat, sofern sie nicht ausschließlich über eine Berechtigung für die Durchführung des Wechselstubengeschäfts verfügen und diesen entsprechenden Verpflichteten mit Sitz in einem Drittland, in dem der Richtlinie (EU) 2015/849 gleichwertige Anforderungen gelten, und sie gleichwertigen Verpflichtungen in Bezug auf das Berufsgeheimnis und den Schutz personenbezogener Daten unterliegen. Die ausgetauschten Informationen dürfen ausschließlich für die Zwecke der Verhinderung der Geldwäscherei und der Terrorismusfinanzierung verwendet werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40189682","since":"2017-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40203517","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **6. Abschnitt**
 **Aufbewahrung von Aufzeichnungen, Datenschutz, statistische Daten und Anforderungen an die interne Organisation**
@@ -337,8 +337,8 @@ Auszahlungen von solchen Spareinlagen dürfen erst nach Ablauf von sieben Kalend
 (2) Die Verpflichteten haben alle personenbezogenen Daten, die sie ausschließlich für die Zwecke dieses Bundesgesetzes verarbeitet haben, nach Ablauf der Aufbewahrungsfristen nach Abs. 1 zu löschen, es sei denn, Vorschriften anderer Bundesgesetze erfordern oder berechtigen zu einer längeren Aufbewahrungsfrist. Keine Löschung der Daten darf bis zur rechtskräftigen Beendigung eines anhängigen Ermittlungs-, Haupt- oder Rechtsmittelverfahrens wegen § 165, § 278a, § 278b, § 278c, § 278d oder § 278e StGB erfolgen, wenn der Verpflichtete davon nachweislich Kenntnis erlangt hat.
 (3) Die FMA kann längere Aufbewahrungsfristen mit Verordnung nach einer eingehenden Prüfung ihrer Erforderlichkeit und Verhältnismäßigkeit anordnen, wenn dies für die Verhinderung, Aufdeckung oder Ermittlung von Geldwäscherei oder Terrorismusfinanzierung erforderlich ist oder dies aufgrund der besonderen Umstände bei bestimmten Arten von Verpflichteten erforderlich ist. Die Aufbewahrungsfristen dürfen zehn Jahre nicht überschreiten.
 (4) Personenbezogene Daten, die von den Verpflichteten ausschließlich auf der Grundlage dieses Bundesgesetzes für die Zwecke der Verhinderung von Geldwäscherei und Terrorismusfinanzierung verarbeitet werden, dürfen nicht in einer Weise weiterverarbeitet werden, die mit diesen Zwecken unvereinbar ist. Diese personenbezogenen Daten dürfen nicht für andere Zwecke, wie beispielsweise für kommerzielle Zwecke, verarbeitet werden.
-(5) Die Verpflichteten haben neuen Kunden die nach § 24 Abs. 1 und 2 DSG 2000 vorgeschriebenen Informationen zur Verfügung zu stellen, bevor sie eine Geschäftsbeziehung begründen oder gelegentliche Transaktionen ausführen. Diese Informationen haben insbesondere einen allgemeinen Hinweis zu den rechtlichen Pflichten der Verpflichteten gemäß diesem Bundesgesetz bei der Verarbeitung personenbezogener Daten zu Zwecken der Verhinderung von Geldwäscherei und Terrorismusfinanzierung zu enthalten.
-(6) Ein überwiegendes öffentliches Interesse gemäß § 26 Abs. 2 DSG 2000 kann dann vorliegen, wenn die Verweigerung einer Auskunft (§ 20 Abs. 1) zur Geheimhaltung von Vorgängen, die der Wahrnehmung der § 16 und § 17 dienen, erforderlich ist, um
+(5) Die Verpflichteten haben neuen Kunden die nach Art. 13 und 14 der Verordnung (EU) 2016/679 vorgeschriebenen Informationen zur Verfügung zu stellen, bevor sie eine Geschäftsbeziehung begründen oder gelegentliche Transaktionen ausführen. Diese Informationen haben insbesondere einen allgemeinen Hinweis zu den rechtlichen Pflichten der Verpflichteten gemäß diesem Bundesgesetz bei der Verarbeitung personenbezogener Daten zu Zwecken der Verhinderung von Geldwäscherei und Terrorismusfinanzierung zu enthalten.
+(6) Die Sicherstellung öffentlicher Interessen gemäß Art. 23 Abs. 1 der Verordnung (EU) 2016/679 kann dann vorliegen, wenn die Verweigerung einer Auskunft (§ 20 Abs. 1) zur Geheimhaltung von Vorgängen, die der Wahrnehmung des § 16 und des § 17 dienen, erforderlich ist, um
 - 1. dem Verpflichteten oder der FMA die ordnungsgemäße Wahrnehmung seiner oder ihrer Aufgaben für die Zwecke dieses Bundesgesetzes zu ermöglichen oder
 - 2. behördliche oder gerichtliche Ermittlungen, Analysen, Untersuchungen oder Verfahren für die Zwecke dieses Bundesgesetzes nicht zu behindern und zu gewährleisten, dass die Verhinderung, Ermittlung und Aufdeckung von Geldwäscherei und Terrorismusfinanzierung nicht gefährdet wird.
 
@@ -367,7 +367,7 @@ Auszahlungen von solchen Spareinlagen dürfen erst nach Ablauf von sieben Kalend
 (7) E-Geld-Emittenten im Sinne des Art. 2 Z 3 der Richtlinie 2009/110/EG und Zahlungsdienstleister im Sinne des Art. 4 Z 11 der Richtlinie (EU) 2015/2366, die ihren Sitz in einem anderen Mitgliedstaat haben und im Inland in anderer Form als einer Zweigstelle niedergelassen sind, haben im Inland eine zentrale Kontaktstelle zu benennen, wenn sie die in dem Delegierten Rechtsakt gemäß Art. 45 Abs. 10 der Richtlinie (EU) 2015/849 genannten Kriterien erfüllen, die dafür zuständig ist, im Auftrag des benennenden Instituts die Einhaltung der Vorschriften zur Bekämpfung von Geldwäsche und Terrorismusfinanzierung zu gewährleisten und die Aufsicht durch die FMA zu erleichtern, indem sie unter anderem der FMA auf Ersuchen Dokumente und Informationen zur Verfügung stellt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40189685","since":"2017-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40203518","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Strategien und Verfahren bei Gruppen**
 § 24. (1) Verpflichtete, die Teil einer Gruppe sind, haben gruppenweit anzuwendende Strategien und Verfahren für die Zwecke der Bekämpfung von Geldwäscherei und Terrorismusfinanzierung, darunter Datenschutzstrategien sowie Strategien und Verfahren für den Informationsaustausch innerhalb der Gruppe, einzurichten, in schriftlicher Form festzulegen und laufend anzuwenden. Diese Strategien und Verfahren sind auf Ebene der Zweigstellen bzw. Zweigniederlassungen und Tochterunternehmen in Mitgliedstaaten und Drittländern wirksam umzusetzen.
@@ -375,10 +375,10 @@ Auszahlungen von solchen Spareinlagen dürfen erst nach Ablauf von sieben Kalend
 (3) Verpflichtete haben sicherzustellen, dass ihre Zweigstellen bzw. Zweigniederlassungen und ihre Tochterunternehmen in Drittländern, deren Mindestanforderungen an die Bekämpfung der Geldwäscherei und Terrorismusfinanzierung weniger streng als jene gemäß diesem Bundesgesetz sind, die Anforderungen dieses Bundesgesetzes anwenden, soweit das Recht des Drittlandes dies zulässt.
 (4) Die Verpflichteten haben in Fällen, in denen die Umsetzung der gemäß Abs. 1 erforderlichen gruppenweit anzuwendenden Strategien und Verfahren nach dem Recht eines Drittlandes nicht zulässig ist, die FMA zu informieren. Zudem haben die Verpflichteten sicherzustellen, dass ihre Zweigstellen bzw. Zweigniederlassungen und ihre Tochterunternehmen in diesem Drittland zusätzliche Maßnahmen anwenden, um dem Risiko der Geldwäscherei oder Terrorismusfinanzierung wirksam zu begegnen. Reichen die zusätzlichen Maßnahmen nicht aus, so hat die FMA zusätzliche Aufsichtsmaßnahmen zu treffen. Die FMA kann unter anderem vorschreiben, dass die Gruppe in dem Drittland keine Geschäftsbeziehungen eingehen darf oder diese zu beenden hat und keine Transaktionen in dem Drittland vornehmen darf oder dass die Gruppe ihre Geschäfte in dem Drittland erforderlichenfalls einzustellen hat.
 (5) Die FMA hat die europäischen Aufsichtsbehörden über Fälle zu unterrichten, in denen die Umsetzung der gemäß Abs. 1 erforderlichen Strategien und Verfahren nach dem Recht eines Drittlandes nicht zulässig ist. In solchen Fällen kann im Rahmen eines abgestimmten Vorgehens eine Lösung angestrebt werden.
-(6) Ein Informationsaustausch, einschließlich kundenbezogener Daten, innerhalb der Gruppe für die Zwecke der Bekämpfung von Geldwäscherei und Terrorismusfinanzierung ist zulässig; insbesondere können die Dokumente und Informationen, die für die Erfüllung der Sorgfaltspflichten gegenüber Kunden erforderlich sind und die mit einer Verdachtsmeldung übermittelten Informationen innerhalb der Gruppe weitergegeben werden, um die gruppenweit anzuwendenden Strategien und Verfahren gemäß Abs. 1 zu erfüllen. Eine Weitergabe ist nicht zulässig, wenn die Geldwäschemeldestelle oder die zentrale Meldestelle eines anderen Mitgliedstaates oder eines Drittlandes andere Anweisungen erteilt.
+(6) Ein Informationsaustausch, einschließlich personenbezogener Daten von Kunden, innerhalb der Gruppe für die Zwecke der Bekämpfung von Geldwäscherei und Terrorismusfinanzierung ist zulässig; insbesondere können die Dokumente und Informationen, die für die Erfüllung der Sorgfaltspflichten gegenüber Kunden erforderlich sind und die mit einer Verdachtsmeldung übermittelten Informationen innerhalb der Gruppe weitergegeben werden, um die gruppenweit anzuwendenden Strategien und Verfahren gemäß Abs. 1 zu erfüllen. Eine Weitergabe ist nicht zulässig, wenn die Geldwäschemeldestelle oder die zentrale Meldestelle eines anderen Mitgliedstaates oder eines Drittlandes andere Anweisungen erteilt.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40189686","since":"2017-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40203519","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **7. Abschnitt**
 **Aufsicht**
@@ -396,13 +396,13 @@ mit dem Ziel zu überwachen, die Nutzung des Finanzsystems zum Zwecke der Geldw�
 (3) Die FMA hat bei der Vollziehung der Bestimmungen dieses Bundesgesetzes, einschließlich der Erlassung von Verordnungen auf Grund dieses Bundesgesetzes und deren Vollziehung, und der Verordnung (EU) 2015/847 der europäischen Konvergenz der Aufsichtsinstrumente und Aufsichtsverfahren Rechnung zu tragen. Zu diesem Zweck hat sich die FMA an den Tätigkeiten der europäischen Aufsichtsbehörden zu beteiligen, die Leitlinien und die Empfehlungen und andere von den europäischen Aufsichtsbehörden beschlossenen Maßnahmen anzuwenden. Die FMA kann von den Leitlinien und Empfehlungen der europäischen Aufsichtsbehörden abweichen, sofern dafür berechtigte Gründe, insbesondere Widerspruch zu bundesgesetzlichen Vorschriften, vorliegen.
 (4) Die FMA hat nach Maßgabe der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 und (EU) Nr. 1095/2010 mit den europäischen Aufsichtsbehörden und mit den anderen Teilnehmern des Europäischen Finanzaufsichtssystems – ESFS gemäß Art. 1 Abs. 3 der Verordnung (EU) Nr. 1092/2010 zusammenarbeiten und diesen unverzüglich alle zur Wahrnehmung ihrer Aufgaben nach den vorgenannten Verordnungen erforderlichen Informationen zur Verfügung stellen, die diese aufgrund der Richtlinie (EU) 2015/849 benötigen.
 (5) Die FMA kann mit Behörden in Mitgliedstaaten und Drittländern, die den Aufgaben der FMA entsprechende Aufgaben wahrzunehmen haben, wechselseitig zusammenarbeiten und alle Informationen übermitteln, soweit die Übermittlung der Informationen für die Zwecke der Aufsicht über den Finanzmarkt dienlich ist. Darunter fallen auch Informationen über die Aktionäre, die Mitglieder des Vorstands, des Aufsichtsrats, des Verwaltungsrats und die geschäftsführenden Direktoren der Verpflichteten sowie Informationen in Bezug auf die Kunden der Verpflichteten. Die FMA kann von ihren bundesgesetzlichen Befugnissen auch ausschließlich für die Zwecke einer Zusammenarbeit oder eines Informationsaustausches nach diesem Absatz Gebrauch machen, auch wenn die Verhaltensweise, die Gegenstand der Ermittlung ist, keinen Verstoß gegen eine im Inland geltende Vorschrift darstellt.
-(6) Die Übermittlung von Informationen an Behörden in Drittländern gemäß Abs. 5 ist nur zulässig, wenn diese einem dem Berufsgeheimnis gemäß der jeweiligen europäischen Rechtsakte, die die Tätigkeit von Verpflichteten regeln, gleichwertigen Berufsgeheimnis unterliegen oder sich zu einem solchen verpflichtet haben. Wenn Informationen betroffen sind, die der FMA von der zuständigen Behörde eines anderen Mitgliedstaats übermittelt wurden, dürfen diese nur mit der ausdrücklichen Zustimmung dieser Behörde und nur für Zwecke weitergegeben werden, denen diese Behörde zugestimmt hat. Zudem ist die Übermittlung nur auf Grund von einer Gegenseitigkeitserklärung oder tatsächlich geleisteter Gegenseitigkeit zulässig.
+(6) Die Übermittlung von Informationen an Behörden in Drittländern gemäß Abs. 5 ist nur zulässig, wenn diese einem dem Berufsgeheimnis gemäß der jeweiligen europäischen Rechtsakte, die die Tätigkeit von Verpflichteten regeln, gleichwertigen Berufsgeheimnis unterliegen oder sich zu einem solchen verpflichtet haben und die Übermittlung personenbezogener Daten im Einklang mit Kapitel V der Verordnung (EU) 2016/679 steht. Wenn Informationen betroffen sind, die der FMA von der zuständigen Behörde eines anderen Mitgliedstaats übermittelt wurden, dürfen diese nur mit der ausdrücklichen Zustimmung dieser Behörde und nur für Zwecke weitergegeben werden, denen diese Behörde zugestimmt hat. Zudem ist die Übermittlung nur auf Grund von einer Gegenseitigkeitserklärung oder tatsächlich geleisteter Gegenseitigkeit zulässig.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40189687","since":"2017-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40203520","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
-**Ermächtigung zur Verarbeitung von Daten**
-§ 26. Die FMA ist zur Ermittlung und Verarbeitung von Daten im Sinne des DSG 2000 ermächtigt, soweit dies in ihrem Aufgabenbereich nach diesem Bundesgesetz liegt.
+**Ermächtigung zur Verarbeitung von personenbezogenen Daten**
+§ 26. Die FMA ist zur Verarbeitung von personenbezogenen Daten im Sinne der Verordnung (EU) 2016/679 ermächtigt, soweit dies für die Wahrnehmung ihrer Aufgaben nach diesem Bundesgesetz erforderlich ist.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40189688","since":"2017-01-01"} -->
@@ -459,13 +459,13 @@ gerichtet werden.
 - 2. die von der FMA erteilte Konzession gemäß den in § 9 Abs. 1 Z 4 AIFMG, § 6 Abs. 2 Z 3 iVm § 70 Abs. 4 BWG, § 26 Abs. 7 E-GeldG, § 148 Abs. 5 InvFG 2011, § 285 VAG 2016, § 90 Abs. 3 Z 5 iVm § 92 Abs. 8 WAG 2018 oder § 94 Abs. 7 ZaDiG 2018 festgelegten Verfahren widerrufen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40189693","since":"2017-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR40203521","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Beaufsichtigung im Rahmen der Niederlassungs- und Dienstleistungsfreiheit**
-§ 32. (1) Verletzt ein Kredit- oder Finanzinstitut gemäß Art. 1 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat, das im Inland einen Geschäftsbetrieb ausübt, die Bestimmungen dieses Bundesgesetzes oder der Verordnung (EU) 2015/847, so hat die FMA dieses Unternehmen aufzufordern, diese Mängel zu beheben. Diese Aufforderung ergeht nicht in Form eines Bescheides. Gleichzeitig hat die FMA der zuständigen Behörde des Herkunftsmitgliedstaats ihre Erkenntnisse mitzuteilen.
-(2) Kommt das Kredit- oder Finanzinstitut gemäß Art. 1 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat der Aufforderung gemäß Abs. 1 nicht nach, so hat die FMA dies der zuständigen Behörde des Herkunftsmitgliedstaats mitzuteilen und diese zu ersuchen, die geeigneten Maßnahmen zur Behebung der Mängel zu ergreifen.
-(3) Ergreift die zuständige Behörde des Herkunftsmitgliedstaats keine Maßnahmen oder erweisen sich ihre Maßnahmen als unzureichend oder unwirksam, so hat die FMA unter Anwendung des § 31 die erforderlichen und geeigneten Anordnungen gegen das Kredit- oder Finanzinstitut gemäß Art. 1 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat zu treffen. Vor Anordnung einer Maßnahme nach diesem Absatz ist die zuständige Behörde des Herkunftsmitgliedstaats zu verständigen.
-(4) Ist eine Maßnahme zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäscherei und Terrorismusfinanzierung dringend erforderlich, so hat die FMA ohne Verfahren gemäß Abs. 1 bis 3 unter Anwendung des § 31 die erforderlichen und geeigneten Anordnungen gegen das Kredit- oder Finanzinstitut gemäß Art. 1 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat zu treffen. Nach Anordnung einer Maßnahme nach diesem Absatz ist die zuständige Behörde des Herkunftsmitgliedstaats zu verständigen.
+§ 32. (1) Verletzt ein Kredit- oder Finanzinstitut gemäß Art. 3 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat, das im Inland einen Geschäftsbetrieb ausübt, die Bestimmungen dieses Bundesgesetzes oder der Verordnung (EU) 2015/847, so hat die FMA dieses Unternehmen aufzufordern, diese Mängel zu beheben. Diese Aufforderung ergeht nicht in Form eines Bescheides. Gleichzeitig hat die FMA der zuständigen Behörde des Herkunftsmitgliedstaats ihre Erkenntnisse mitzuteilen.
+(2) Kommt das Kredit- oder Finanzinstitut gemäß Art. 3 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat der Aufforderung gemäß Abs. 1 nicht nach, so hat die FMA dies der zuständigen Behörde des Herkunftsmitgliedstaats mitzuteilen und diese zu ersuchen, die geeigneten Maßnahmen zur Behebung der Mängel zu ergreifen.
+(3) Ergreift die zuständige Behörde des Herkunftsmitgliedstaats keine Maßnahmen oder erweisen sich ihre Maßnahmen als unzureichend oder unwirksam, so hat die FMA unter Anwendung des § 31 die erforderlichen und geeigneten Anordnungen gegen das Kredit- oder Finanzinstitut gemäß Art. 3 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat zu treffen. Vor Anordnung einer Maßnahme nach diesem Absatz ist die zuständige Behörde des Herkunftsmitgliedstaats zu verständigen.
+(4) Ist eine Maßnahme zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäscherei und Terrorismusfinanzierung dringend erforderlich, so hat die FMA ohne Verfahren gemäß Abs. 1 bis 3 unter Anwendung des § 31 die erforderlichen und geeigneten Anordnungen gegen das Kredit- oder Finanzinstitut gemäß Art. 3 Z 1 und 2 der Richtlinie (EU) 2015/849 mit Sitz in einem anderen Mitgliedstaat zu treffen. Nach Anordnung einer Maßnahme nach diesem Absatz ist die zuständige Behörde des Herkunftsmitgliedstaats zu verständigen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40195216","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
@@ -550,7 +550,7 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 § 39. Die von der FMA gemäß diesem Bundesgesetz verhängten Geldstrafen fließen dem Bund zu.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40189701","since":"2017-01-01"} -->
+<!-- {"label":"§ 40","id":"NOR40203522","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Schutz von Hinweisgebern**
 § 40. (1) Die Verpflichteten haben über angemessene Verfahren zu verfügen, die es ihren Beschäftigten unter Wahrung der Vertraulichkeit ihrer Identität ermöglichen, betriebsinterne Verstöße gegen dieses Bundesgesetz, gegen auf Grund dieses Bundesgesetzes erlassene Verordnungen oder Bescheide, gegen die Bestimmungen der Verordnung (EU) 2015/847 oder eines auf Basis dieser Verordnung erlassenen Bescheides an eine geeignete Stelle zu melden. Die Verfahren nach diesem Absatz müssen den Anforderungen des Abs. 3 Z 2 bis 5 entsprechen.
@@ -559,7 +559,7 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 - 1. spezielle Verfahren für die Entgegennahme der Meldung von Verstößen und diesbezüglicher Folgemaßnahmen;
 - 2. einen angemessenen Schutz für Beschäftigte der Verpflichteten, die Verstöße innerhalb des Verpflichteten melden;
 - 3. einen angemessenen Schutz für die beschuldigte Person;
-- 4. den Schutz personenbezogener Daten gemäß den Grundsätzen des DSG 2000 sowohl für die Person, die die Verstöße meldet, als auch für die natürliche Person, die mutmaßlich für einen Verstoß verantwortlich ist;
+- 4. den Schutz personenbezogener Daten gemäß den Grundsätzen der Verordnung (EU) 2016/679 sowohl für die Person, die die Verstöße meldet, als auch für die natürliche Person, die mutmaßlich für einen Verstoß verantwortlich ist;
 - 5. klare Regeln, welche die Geheimhaltung der Identität der Person, die die Verstöße anzeigt, gewährleisten, soweit nicht die Offenlegung der Identität im Rahmen eines staatsanwaltschaftlichen, gerichtlichen oder verwaltungsrechtlichen Verfahrens zwingend zu erfolgen hat.
 
 ## § 41
@@ -588,7 +588,7 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 (3) § 2 Z 3, Z 6 lit. g, § 11 Abs. 1 Schlussteil, § 23 Abs. 3 und § 44 Abs. 1 Z 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40200752","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 44","id":"NOR40203523","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Verweisungen**
 § 44. (1) Soweit in diesem Bundesgesetz auf folgende Gesetze verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden:
@@ -601,7 +601,7 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 - 7. Privatstiftungsgesetz (PSG), BGBl. I Nr. 694/1993;
 - 8. Gewerbeordnung 1994 (GewO 1994), BGBl. Nr. 194/1994;
 - 9. Genossenschaftsrevisionsgesetz 1997 (GenRevG 1997), BGBl. I Nr. 127/1997;
-- 10. Datenschutzgesetz 2000 (DSG 2000), BGBl. I Nr. 165/1999;
+- 10. Börsegesetz 2018 (BörseG 2018), BGBl. I Nr. 107/2017;
 - 11. Finanzmarktaufsichtsbehördengesetz (FMABG), BGBl. I Nr. 97/2001
 - 12. Bundeskriminalamt-Gesetz (BKA-G), BGBl. I Nr. 22/2002;
 - 13. Vereinsgesetz 2002 (VerG), BGBl. I Nr. 66/2002;
@@ -627,7 +627,8 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 - 4. Verordnung (EU) Nr. 1094/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses Nr. 2009/79/EG, ABl. Nr. L 331 vom 15.12.2010 S. 48, zuletzt geändert durch die Richtlinie 2014/51/EU, ABl. Nr. L 153 vom 22.05.2014 S. 1;
 - 5. Verordnung (EU) Nr. 1095/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses Nr. 2009/77/EG, ABl. Nr. L 331 vom 15.12.2010 S. 84, zuletzt geändert durch die Richtlinie 2014/51/EU, ABl. Nr. L 153 vom 22.05.2014 S. 1 und
 - 6. Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2015/62, ABl. Nr. L 11 vom 17.01.2015 S. 37;
-- 7. Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1.
+- 7. Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1;
+- 8. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40189706","since":"2017-01-01"} -->
@@ -636,10 +637,10 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 § 45. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40195221","since":"2017-06-26","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 46","id":"NOR40203525","since":"2018-06-15"} -->
 
 **Übergangsbestimmungen**
-§ 46. Bis zum Ablauf des 25. Juni 2018 kann die Anwendung der Sorgfaltspflichten gemäß § 6 Abs. 1, 2 und 3 in den in § 5 Z 1, 2 und 5 genannten Fällen in Bezug auf elektronisches Geld (E-Geld im Sinne von § 1 Abs. 1 E-Geldgesetz 2010) unterbleiben, sofern
+§ 46. Bis zum Ablauf des 31. Dezember 2019 kann die Anwendung der Sorgfaltspflichten gemäß § 6 Abs. 1, 2 und 3 in den in § 5 Z 1, 2 und 5 genannten Fällen in Bezug auf elektronisches Geld (E-Geld im Sinne von § 1 Abs. 1 E-Geldgesetz 2010) unterbleiben, sofern
 - 1. im Falle eines nicht wieder aufladbaren Datenträgers der darauf gespeicherte Betrag nicht mehr als 250 Euro oder bei Zahlungsvorgängen innerhalb Österreichs nicht mehr als 500 Euro beträgt;
 - 2. im Falle eines wieder aufladbaren Datenträgers sich der in einem Kalenderjahr insgesamt abgewickelte Betrag auf nicht mehr als 2 500 Euro beläuft, außer wenn ein Betrag von 1 000 Euro oder mehr in demselben Kalenderjahr auf Antrag des E-Geld-Inhabers gemäß §§ 18 und 19 E-Geldgesetz 2010 erstattet wird.
 
@@ -672,13 +673,13 @@ Die nachstehende Liste ist eine nicht erschöpfende Aufzählung von Risikovariab
 - 3. Regelmäßigkeit oder Dauer der Geschäftsbeziehung.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40189710","since":"2017-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40203524","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Anlage II**
 Zu (§ 8):
 Die nachstehende Liste ist eine nicht erschöpfende Aufzählung von Faktoren und möglichen Anzeichen für ein potenziell geringes Risiko nach § 8 Abs. 1:
 - 1. Risikofaktoren bezüglich Kunden:
-  - a) börsennotierte Gesellschaften, deren Wertpapiere zum Handel auf einem geregelten Markt in einem oder mehreren Mitgliedstaaten zugelassen sind, oder börsennotierte Gesellschaften aus Drittländern, die gemäß einer auf Grund des § 85 Abs. 10 BörseG durch die FMA zu erlassenden Verordnung Offenlegungsanforderungen unterliegen, die dem Unionsrecht entsprechen oder mit diesem vergleichbar sind
+  - a) börsennotierte Gesellschaften, deren Wertpapiere zum Handel auf einem geregelten Markt in einem oder mehreren Mitgliedstaaten zugelassen sind, oder börsennotierte Gesellschaften aus Drittländern, die gemäß einer auf Grund des § 122 Abs. 10 BörseG 2018 durch die FMA zu erlassenden Verordnung Offenlegungsanforderungen unterliegen, die dem Unionsrecht entsprechen oder mit diesem vergleichbar sind
   - b) öffentliche Verwaltungen oder Unternehmen,
   - c) Kunden mit Wohnsitz in geografischen Gebieten mit geringem Risiko nach Z 3.
 - 2. Risikofaktoren bezüglich Produkte, Dienstleistungen, Transaktionen oder Vertriebskanäle:
