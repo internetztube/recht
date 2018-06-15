@@ -5918,6 +5918,12 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 (5) Personen, die sich vor Verlautbarung dieses Bundesgesetzblattes aufgrund der geltenden Rechtslage (sozialversicherungsrechtliche Wirksamkeit der Hauptfeststellung 2014/2015 mit 1. Jänner 2017) von der Pflichtversicherung nach diesem Bundesgesetz abgemeldet haben und die Unterschreitung der Versicherungsgrenze lediglich durch das Wirksamwerden der Hauptfeststellung bedingt war, bleiben weiterhin ausgenommen, solange sich der maßgebliche Sachverhalt für die Ausscheidung aus der Pflichtversicherung nicht ändert. Ebenso bleiben Personen, die sich vor Verlautbarung dieses Bundesgesetzblattes aufgrund der geltenden Rechtslage (sozialversicherungsrechtlichen Wirksamkeit der Hauptfeststellung 2014/2015 mit 1. Jänner 2017) zur Pflichtversicherung nach diesem Bundesgesetz angemeldet haben und das Erreichen oder Überschreiten der Versicherungsgrenze lediglich durch das Wirksamwerden der Hauptfeststellung bedingt war, weiterhin pflichtversichert, solange sich der maßgebliche Sachverhalt für die Einbeziehung in die Pflichtversicherung nicht ändert.
 6) § 2 Abs. 1 Z 1 und Anlage 2 Z 1.1 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2018 treten rückwirkend am 18. Juli 2017 in Kraft. Im Zeitraum von 18. Juli 2017 bis 31. März 2018 besteht keine Beitragspflicht für diese Tätigkeiten.
 
+## § 364
+<!-- {"label":"§ 364","id":"NOR40204042","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+**Schlussbestimmung zu Art. 76 des Bundesgesetzes BGBl. I Nr. 37/2018**
+§ 364. Die §§ 171 Abs. 1 und 219a in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 treten mit 25. Mai 2018 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
