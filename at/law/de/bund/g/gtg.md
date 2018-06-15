@@ -1654,6 +1654,11 @@ soweit der Bund gemäß Art. 10 Abs. 1 Z 12 B-VG zuständig ist, sowie in Angele
 
 § 113b. § 67 in der Fassung BGBl. I Nr. 112/2016 tritt mit 1. Jänner 2017 in Kraft.
 
+## § 113c
+<!-- {"label":"§ 113c","id":"NOR40203954","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+§ 113c. Die §§ 66 Abs. 1 und 3, 71, 71a Abs. 2, 106 und 109 Abs. 3 Z 34 und 37 in der Fassung des des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40070658","since":"2005-11-19"} -->
 
