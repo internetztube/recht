@@ -326,13 +326,14 @@ betraut.
 § 26. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40193961","since":"2017-07-18","amended_by":"BGBl. I Nr. 86/2017"} -->
+<!-- {"label":"§ 27","id":"NOR40203318","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Inkrafttreten**
 § 27. (1) Die §§ 1 bis 6 und 17 bis 28 dieses Bundesgesetzes treten mit Ablauf des Tages seiner Kundmachung in Kraft. Die §§ 7 bis 16 dieses Bundesgesetzes, mit Ausnahme von § 13 Abs. 2 treten mit 1. Oktober 2017 in Kraft. § 13 Abs. 2 tritt mit 1. Jänner 2018 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 (3) Soweit die grundsatzgesetzliche Bestimmung in § 6 Abs. 2 in geltenden Landesgesetzen nicht umgesetzt ist, sind die Ausführungsgesetze der Bundesländer binnen sechs Monaten ab dem der Kundmachung dieses Bundesgesetzes folgenden Tag zu erlassen.
 (4) § 9 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2017 tritt mit 1. Oktober 2017 in Kraft.
+(5) § 15 Abs. 1 sowie § 24 samt Überschrift und Eintrag im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 treten mit 25. Mai 2018 in Kraft.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40193535","since":"2017-06-09"} -->
