@@ -101,8 +101,9 @@ eingebracht werden;
 § 10. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister/die Bundesministerin für Verkehr, Innovation und Technologie betraut.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40170586","since":"2015-05-28"} -->
+<!-- {"label":"§ 11","id":"NOR40203969","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Inkrafttreten, Übergang**
 § 11. (1) Eine Verordnung gemäß § 4 kann bereits vor der Kundmachung dieses Bundesgesetzes erlassen werden, sie tritt jedoch nicht vor Wirksamkeitsbeginn dieses Bundesgesetzes in Kraft.
 (2) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes gemäß § 78a des Eisenbahngesetzes 1957 bei der Schienen-Control GmbH oder gemäß § 139a des Luftfahrtgesetzes beim Bundesminister/bei der Bundesministerin für Verkehr, Innovation und Technologie anhängige Beschwerden sind von der Agentur für Passagier- und Fahrgastrechte weiter zu behandeln. Dafür sind keine Beiträge gemäß § 4 einzuheben.
+(3) § 6 Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.

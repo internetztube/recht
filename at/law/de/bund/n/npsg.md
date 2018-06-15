@@ -97,7 +97,8 @@ betraut.
 (2) Die Durchführungsverordnung gemäß § 3 darf bereits ab dem der Kundmachung dieses Bundesgesetzes folgenden Tag erlassen werden. Sie darf jedoch nicht vor dem Inkrafttreten Bundesgesetzes in Kraft treten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40134454","since":"2012-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40203714","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Inkrafttreten**
-§ 11. Dieses Bundesgesetz tritt mit 1. Jänner 2012 in Kraft.
+§ 11. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2012 in Kraft.
+(2) § 7 Abs. 2 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.

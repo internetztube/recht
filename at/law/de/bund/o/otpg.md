@@ -235,6 +235,11 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 **Schlussbestimmungen**
 § 19. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40203872","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+§ 19a. Die § 4 Abs. 6, § 6 Abs. 2, 5, 6, und 11 sowie § 7 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40144669","since":"2012-12-14"} -->
 

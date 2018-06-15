@@ -133,12 +133,13 @@ language_status: "official"
 § 13. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sich diese auf Frauen und Männer in gleicher Weise.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40077614","since":"2007-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40203308","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2007 in Kraft.
 (2) Zugleich tritt das Bundesgesetz vom 16. November 1967, mit dem ein Fonds zur Unterstützung österreichischer Staatsbürger im Ausland errichtet wird, BGBl. Nr. 381/1967 in der Fassung des Bundesgesetzes BGBl. Nr. 294/1981, außer Kraft.
 (3) Der AÖF im Sinne dieses Bundesgesetzes ist der mit § 1 Abs. 1 des Bundesgesetzes BGBl. Nr. 381/1967 errichtete Fonds.
 (4) Die von der Bundesregierung vor In-Kraft-Treten dieses Gesetzes bestellten Mitglieder und Ersatzmitglieder des Kuratoriums üben ihre Funktion bis zu deren vorgesehenem Ende aus.
+(5) § 5 Abs. 4 sowie die Überschrift zu § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 treten mit 25. Mai 2018 in Kraft.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40077615","since":"2007-01-01"} -->
