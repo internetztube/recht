@@ -703,7 +703,7 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
 (3) Auch der Versuch gemäß Abs. 1 und 2 ist strafbar.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40196029","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+<!-- {"label":"§ 42","id":"NOR40203376","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Inkrafttreten**
 § 42. (1) Dieses Bundesgesetz mit Ausnahme der §§ 27 bis 34 sowie 40 tritt mit 1. Jänner 2013 in Kraft.
@@ -713,6 +713,8 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
 - 2. § 19 Abs. 4, § 22 Abs. 5, § 36 Abs. 4 und § 38 Abs. 2 letzter Satz, Abs. 4 letzter Satz und Abs. 5 letzter Satz außer Kraft.
 (4) Mit 18. Jänner 2016 treten § 3, § 16 Abs. 1, Abs. 4 Z 4 und 4a, Abs. 5, 11 und 12 und § 19 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016 in Kraft.
 (5) § 18 Abs. 1 Z 3, § 25 Abs. 1 und § 29 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2017 treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
+(6) Das Inhaltsverzeichnis, § 3a samt Überschrift und § 32 Abs. 2a in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+(7) § 19 Abs. 7 und 8 und § 28 Abs. 5 und 6 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 1. Juli 2018 in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40142516","since":"2013-01-01"} -->
