@@ -244,6 +244,12 @@ Die nicht konsolidierten Unternehmen des Finanzkonglomerates sind auf Grund eine
 **Aufsicht durch die Europäische Zentralbank – einheitlicher Aufsichtsmechanismus**
 § 12a. Die FMA hat die ihr mit diesem Bundesgesetz übertragenen Aufgaben, Befugnisse und Pflichten nur soweit wahrzunehmen, als deren Ausübung aufgrund der Bestimmungen der Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, nicht der Europäischen Zentralbank vorbehalten ist.
 
+## § 12b
+<!-- {"label":"§ 12b","id":"NOR40203512","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+**Ermächtigung zur Verarbeitung von personenbezogenen Daten**
+§ 12b. Die FMA ist zur Verarbeitung von personenbezogenen Daten im Sinne der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, ermächtigt, soweit dies für die Wahrnehmung ihrer Aufgaben nach diesem Bundesgesetz erforderlich ist.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40119908","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
 

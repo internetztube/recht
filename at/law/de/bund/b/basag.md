@@ -947,7 +947,7 @@ Fällt die im Rahmen der abschließenden Bewertung durchgeführte Schätzung des
 (5) Die Abwicklungsbehörde haftet nicht für die Richtigkeit und Vollständigkeit der vorläufigen Bewertung.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40195711","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 58","id":"NOR40203213","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **3. Hauptstück**
 **Abwicklungsbefugnisse**
@@ -972,7 +972,7 @@ Fällt die im Rahmen der abschließenden Bewertung durchgeführte Schätzung des
 (3) Bei der Anwendung der Abwicklungsbefugnisse gemäß Abs. 1 ist die Abwicklungsbehörde weiters dazu befugt
 - 1. vorbehaltlich der Bestimmungen gemäß § 111 Maßnahmen zu ergreifen, um übertragene Finanzinstrumente, Rechte, Vermögenswerte oder Verbindlichkeiten von jeglicher Verpflichtung oder Belastung zu befreien, wobei Entschädigungsansprüche nach diesem Bundesgesetz nicht als Verpflichtung oder Belastung gelten;
 - 2. Rechte zum Erwerb weiterer Anteile oder anderer Eigentumstitel aufzuheben;
-- 3. einem Börseunternehmen gemäß § 3 des Börsegesetzes 2018 – BörseG 2018, BGBl. Nr. 107/2017 (Anm.: richtig: BGBl. I Nr. 107/2017) anzuordnen, die Zulassung zum Handel an einem geregelten Markt oder die amtliche Notierung von Finanzinstrumenten aufzuheben oder auszusetzen;
+- 3. einem Börseunternehmen gemäß § 3 des Börsegesetzes 2018 – BörseG 2018, BGBl. I Nr. 107/2017 anzuordnen, die Zulassung zum Handel an einem geregelten Markt oder die amtliche Notierung von Finanzinstrumenten aufzuheben oder auszusetzen;
 - 4. Maßnahmen zu ergreifen, damit der übernehmende Rechtsträger so behandelt wird, als wäre er das in Abwicklung befindliche Institut, wenn es um die Rechte oder Verpflichtungen des in Abwicklung befindlichen Instituts oder um von ihm ergriffene Maßnahmen geht, vorbehaltlich der §§ 75 und 78 einschließlich von Rechten oder Verpflichtungen im Zusammenhang mit der Beteiligung an einer Marktinfrastruktur;
 - 5. dem in Abwicklung befindlichen Institut oder dem übernehmenden Rechtsträger vorzuschreiben, einander Informationen zuzuleiten und Unterstützung zu gewähren und
 - 6. die Bedingungen eines Vertrags, bei dem das in Abwicklung befindliche Institut Vertragspartei ist, aufzuheben oder zu ändern oder einen übernehmenden Rechtsträger an dessen Stelle als Vertragspartei einzusetzen.
@@ -2006,7 +2006,7 @@ wobei eine gattungsmäßige Bezeichnung jeweils ausreicht;
 (6) Sonstige bundesgesetzliche Bestimmungen über die Weitergabe von Informationen für die Zwecke strafrechtlicher oder zivilrechtlicher Verfahren bleiben durch diesen Paragraphen unberührt.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40177878","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+<!-- {"label":"§ 121","id":"NOR40203215","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Zulässiger Informationsaustausch**
 § 121. (1) Abweichend von § 120 können die Abwicklungsbehörde und die FMA Informationen, soweit dies für die Erfüllung ihrer Aufgaben nach diesem Bundesgesetz erforderlich ist, untereinander sowie mit den folgenden Behörden, Personen und Stellen austauschen:
@@ -2033,10 +2033,10 @@ wobei eine gattungsmäßige Bezeichnung jeweils ausreicht;
 - 1. die Offenlegung der vertraulichen Informationen zur Erfüllung ihrer Aufgaben nach diesem Bundesgesetz erforderlich ist;
 - 2. die Offenlegung der vertraulichen Informationen in zusammengefasster oder allgemeiner Form erfolgt, sodass keine Rückschlüsse auf einzelne Institute oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 möglich sind; oder
 - 3. das Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 oder die Behörde, von denen die Informationen stammen, der Offenlegung ausdrücklich und im Voraus zugestimmt haben.
-Eine Offenlegung gemäß diesem Absatz darf nur dann erfolgen, wenn zuvor eine Bewertung der möglichen Folgen einer Offenlegung der vertraulichen Daten für öffentliche Interessen der Finanz-, Währungs- oder Wirtschaftspolitik, für Geschäftsinteressen natürlicher und juristischer Personen, für die Zwecke von Inspektionstätigkeiten, für Untersuchungstätigkeiten und für Prüfungstätigkeiten durch die in § 120 Abs. 1 Z 1 bis 12 genannten Personen stattgefunden hat. Das Verfahren zur Überprüfung der Folgen einer solchen Offenlegung hat eine besondere Bewertung der Folgen einer Offenlegung der Inhalte und Einzelheiten von Sanierungs- und Abwicklungsplänen gemäß den §§ 8, 9, 15, 16 und 19 bis 23 sowie der Ergebnisse aller nach den §§ 12 bis 14, 17, 18 und 27 durchgeführten Bewertungen zu umfassen. Um die Einhaltung der Geheimhaltungspflichten gemäß § 120 und nach diesem Absatz sicherzustellen, haben die in § 120 Abs. 1 Z 1 bis 4, 8, 9, 11 und 12 genannten Personen und Stellen interne Vorschriften zu erlassen, die die entsprechenden gesetzlichen Vorschriften konkretisieren.
+Eine Offenlegung gemäß diesem Absatz darf nur dann erfolgen, wenn zuvor eine Bewertung der möglichen Folgen einer Offenlegung der vertraulichen Informationen für öffentliche Interessen der Finanz-, Währungs- oder Wirtschaftspolitik, für Geschäftsinteressen natürlicher und juristischer Personen, für die Zwecke von Inspektionstätigkeiten, für Untersuchungstätigkeiten und für Prüfungstätigkeiten durch die in § 120 Abs. 1 Z 1 bis 12 genannten Personen stattgefunden hat. Das Verfahren zur Überprüfung der Folgen einer solchen Offenlegung hat eine besondere Bewertung der Folgen einer Offenlegung der Inhalte und Einzelheiten von Sanierungs- und Abwicklungsplänen gemäß den §§ 8, 9, 15, 16 und 19 bis 23 sowie der Ergebnisse aller nach den §§ 12 bis 14, 17, 18 und 27 durchgeführten Bewertungen zu umfassen. Um die Einhaltung der Geheimhaltungspflichten gemäß § 120 und nach diesem Absatz sicherzustellen, haben die in § 120 Abs. 1 Z 1 bis 4, 8, 9, 11 und 12 genannten Personen und Stellen interne Vorschriften zu erlassen, die die entsprechenden gesetzlichen Vorschriften konkretisieren.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40167070","since":"2015-01-01"} -->
+<!-- {"label":"§ 122","id":"NOR40203216","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Austausch von vertraulichen Informationen mit Drittlandsbehörden**
 § 122. (1) Die Abwicklungsbehörde, die FMA und der Bundesminister für Finanzen dürfen vertrauliche Informationen im Sinne des § 120 Abs. 2 nur dann mit den jeweiligen Drittlandsbehörden austauschen, wenn folgende Voraussetzungen erfüllt sind:
@@ -2045,7 +2045,7 @@ Eine Offenlegung gemäß diesem Absatz darf nur dann erfolgen, wenn zuvor eine B
 (2) Aus einem anderen Mitgliedstaat oder einem Drittland stammende vertrauliche Informationen dürfen von der Abwicklungsbehörde, der FMA und dem Bundesminister für Finanzen nur dann gegenüber den jeweiligen Drittlandsbehörden offengelegt werden, wenn folgende Voraussetzungen erfüllt sind:
 - 1. Die zuständige Behörde des Mitgliedstaats oder des Drittlands, aus dem die Information stammt, (Ursprungsbehörde) stimmt der Offenlegung zu;
 - 2. die Information wird nur für die von der Ursprungsbehörde genehmigten Zwecke offengelegt.
-(3) Soweit die Voraussetzungen gemäß Abs. 1 Z 1 und 2 erfüllt sind, umfasst die Befugnis zum Informationsaustausch auch die Behandlung und Übertragung von personenbezogenen Daten an Drittlandsbehörden.
+(3) Soweit die Voraussetzungen gemäß Abs. 1 Z 1 und 2 sowie gemäß Kapitel V der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1 erfüllt sind, umfasst die Befugnis zum Informationsaustausch auch die Verarbeitung und Übermittlung von personenbezogenen Daten an Drittlandsbehörden.
 
 ## § 123
 <!-- {"label":"§ 123","id":"NOR40177879","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
@@ -2690,7 +2690,7 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 § 166. Mit der Vollziehung dieses Bundesgesetzes ist bezüglich der Befreiung von Gebühren nach dem GGG 1984 der Bundesminister für Justiz, hinsichtlich § 32 Abs. 4, § 59, § 60, § 117, § 118 Abs. 5 und § 119 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40195725","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 167","id":"NOR40203218","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Inkrafttreten**
 § 167. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2015 in Kraft.
@@ -2698,6 +2698,7 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 (3) § 123d Abs. 1 und 2 treten mit 31. Dezember 2015 in Kraft.
 (4) Das Inhaltsverzeichnis hinsichtlich des § 4a sowie § 4a samt Überschrift und § 84 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft.
 (5) § 2 Z 3, § 2 Z 107, § 51 Abs. 1 Z 1, § 58 Abs. 1 Z 13, § 58 Abs. 3 Z 3, § 75 Abs. 7, § 80 Abs. 1, § 81 Abs. 1, § 84 Abs. 3, § 84 Abs. 1, 4, 9 und 10 bis 12, § 88 Abs. 2, § 89 Abs. 4, § 96 Abs. 2, § 97 Abs. 1, § 116 Abs. 6 Z 4, § 120 Abs. 1 Z 9, § 152 Abs. 2 Z 4 und § 153 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft. § 153 Abs. 5, § 154 samt Überschrift und § 158b Abs. 3 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
+(6) Das Inhaltsverzeichnis zu § 133 (Anm.: richtig: § 131), § 2 Z 49a, § 90 Abs. 1 Z 5 und § 131 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 treten mit 30. Juni 2018 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195726","since":"2017-07-27"} -->
