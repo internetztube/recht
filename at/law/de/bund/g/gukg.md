@@ -1837,7 +1837,7 @@ ____________
 (Anm.: Diese Fassung ergibt sich aus dem Fehlen eines Inkrafttretensdatums in § 36 Abs. 21 idF BGBl. I Nr. 54/2017, dürfte jedoch nicht der gesetzgeberischen Absicht entsprechen, vgl. Erläuterungen zu den Parlamentarischen Materialien.)
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40196021","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+<!-- {"label":"§ 117","id":"NOR40203710","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1907,6 +1907,8 @@ Die zum Ablauf des 31. Dezember 2019 anhängigen Verfahren gemäß § 32 sind na
 - 1. der Eintrag zu § 116b im Inhaltsverzeichnis sowie § 27 Abs. 1, § 28a Abs. 5 und 8, § 28b Abs. 2, § 33 Abs. 3, § 39 Abs. 9, § 39a Abs. 2, § 40 Abs. 2 und 3, § 85 Abs. 1, § 87 Abs. 7, § 89 Abs. 5, § 91 Abs. 2 und 3 sowie die Überschrift zu § 116b in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2016 in Kraft sowie § 116b in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2017 und
 - 2. der Eintrag zu § 10 im Inhaltsverzeichnis, § 10 samt Überschrift, § 36 Abs. 1 bis 3a, § 37 Abs. 3, § 40 Abs. 4 und § 91 Abs. 4 außer Kraft.
 (29) § 90 Abs. 1 Z 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2017 tritt mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
+(30) Das Inhaltsverzeichnis und § 2b samt Überschrift in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+(31) § 40 Abs. 5 und 6 und § 91 Abs. 5 und 6 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 1. Juli 2018 in Kraft.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
