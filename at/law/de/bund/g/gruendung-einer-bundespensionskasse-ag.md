@@ -28,7 +28,7 @@ beschränkt.
 (5) Der Bundesminister für Finanzen wird ermächtigt, die Anteile des Bundes an der Gesellschaft ganz oder teilweise bestmöglich zu veräußern, wobei die Umwandlung in eine überbetriebliche Pensionskasse gemäß § 4 des Pensionskassengesetzes zulässig ist. Im Fall der Veräußerung müssen 25% der Anteile direkt oder indirekt beim Bund verbleiben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40203193","since":"2018-05-25","amended_by":"BGBl. I Nr. 34/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40203195","since":"2018-06-15","amended_by":"BGBl. I Nr. 34/2018"} -->
 
 **Datenschutz**
 § 2. Die Übermittlung der zur Erfüllung des Pensionskassengeschäftes notwendigen personenbezogenen Daten an die Gesellschaft ist zulässig.
@@ -61,9 +61,10 @@ beschränkt.
 - 2. im Übrigen der Bundesminister für Finanzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40108493","since":"2009-08-04","amended_by":"BGBl. I Nr. 73/2009"} -->
+<!-- {"label":"§ 7","id":"NOR40203194","since":"2018-06-15","amended_by":"BGBl. I Nr. 34/2018"} -->
 
 **Inkrafttreten**
 § 7. (1) Dieses Bundesgesetz tritt am 1. August 1999 in Kraft.
 (2) § 1 Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2002 tritt mit 1. Dezember 2001 in Kraft.
 (3) § 1 Abs. 3 Z 2 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2009 treten mit 1. Jänner 2009 in Kraft.
+(4) § 2 Abs. 2 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 34/2018, tritt mit 25. Mai 2018 in Kraft.
