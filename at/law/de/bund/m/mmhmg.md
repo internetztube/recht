@@ -1247,7 +1247,7 @@ festzulegen.
 § 88. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Sicherheit und Generationen betraut.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40196039","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+<!-- {"label":"§ 89","id":"NOR40203384","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **In-Kraft-Treten**
 § 89. (1) Dieses Bundesgesetz, mit Ausnahme der §§ 11 Abs. 2, 41 Abs. 2 und 64 Abs. 3, tritt mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung folgenden Monatsersten, in Kraft.
@@ -1262,3 +1262,7 @@ festzulegen.
 (8) Das Inhaltsverzeichnis, § 26 Abs. 1 Z 1, § 60 Abs. 1 und Abs. 4, § 61 Abs. 2a und 3, § 62 Abs. 2a, 3 und 4, § 63 Abs. 1, § 68 Abs. 1 sowie § 70a in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2015 treten mit 1. September 2015 in Kraft.
 (9) Mit 18. Jänner 2016 treten § 1a Z 1, 2, 4 und 5, § 10 Abs. 1, Abs. 9 Z 4 und 4a, Abs. 10, 12 und 13, § 15 Abs. 4, § 16 Abs. 3, § 39 Abs. 3, § 40 Abs. 3, § 46a Abs. 2 Z 2 bis 4, § 47 Abs. 4, § 48 Abs. 3 und § 63 Abs. 2, 2a und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016 in Kraft.
 (10) § 14 Z 3 und § 45 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2017 treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
+(11) Mit 25. Mai 2018 treten
+- 1. das Inhaltsverzeichnis, § 1b samt Überschrift und § 34 Abs. 1 Z 2 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, in Kraft und
+- 2. § 3 Abs. 2 und 4 außer Kraft.
+(12) § 15 Abs. 5 und 6 und § 47 Abs. 5 und 6 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 1. Juli 2018 in Kraft.
