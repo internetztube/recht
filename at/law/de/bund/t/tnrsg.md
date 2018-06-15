@@ -579,7 +579,7 @@ begeht, sofern die Tat nicht nach anderen Verwaltungsbestimmungen mit strengerer
 § 16. Soweit dieses Bundesgesetz auf andere Bundesgesetze oder Rechtsakte der Europäischen Union verweist, sind deren Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40200911","since":"2018-04-25","amended_by":"BGBl. I Nr. 13/2018"} -->
+<!-- {"label":"§ 17","id":"NOR40203730","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 § 17. (1) Die Bestimmungen der § 1 Z 11, § 2 Abs. 2 und 3, § 13 und § 13a treten mit 1. Jänner 2005 in Kraft.
 (2) Die Bestimmungen der § 1 Z 7 und 7a sowie § 11 treten mit 31. Juli 2005 in Kraft.
@@ -593,6 +593,7 @@ begeht, sofern die Tat nicht nach anderen Verwaltungsbestimmungen mit strengerer
 (10) Verordnungen aufgrund der Bestimmungen dieses Bundesgesetzes in der Fassung des BGBl. I Nr. 22/2016 können bereits ab dem auf die Kundmachung dieses Gesetzes folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit 20. Mai 2016 in Kraft treten.
 (11) Die § 7 Abs. 1 bis 11 und § 7a Abs. 1 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 22/2016 gelten für Zigaretten und Tabak zum Selbstdrehen ab 20. Mai 2019 und für Tabakerzeugnisse außer Zigaretten und Tabak zum Selbstdrehen ab 20. Mai 2024.
 (12) § 2a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2018 tritt am 1. Jänner 2019 in Kraft. § 12 Abs. 1 Z 4, § 12 Abs. 4, § 14 Abs. 1 Z 7 in der Fassung BGBl. I Nr. 13/2018 treten am 1. Mai 2018 in Kraft. In § 17 Abs. 8 entfällt der zweite Satz, sodass § 13a (einschließlich der authentischen Interpretation zu § 13a Abs. 2 in BGBl. I Nr. 12/2014) sowie § 13b Abs. 4, jeweils in der am 30. April 2018 geltenden Fassung, mit Ablauf des 30. April 2018 nicht außer Kraft treten.
+(13) § 7 Abs. 2, 4, 5, 6, 8 und 11 in der Fassung BGBl. I Nr. 37/2018 tritt mit 20. Mai 2019 in Kraft. § 10b Abs. 3 Z 1 und Abs. 5 in der Fassung BGBl. I Nr. 37/2018 tritt mit 25. Mai 2018 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40200912","since":"2018-04-25","amended_by":"BGBl. I Nr. 13/2018"} -->
