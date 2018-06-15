@@ -907,7 +907,7 @@ Im Fall der Z 4 hat der Bundesminister für Gesundheit einen Regierungskommissä
 § 80. Der Schriftwechsel der Apothekerkammer sowie ihrer Organe mit öffentlichen Behörden und Ämtern ist von den Stempel- und Rechtsgebühren befreit.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40192346","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
+<!-- {"label":"§ 81","id":"NOR40203849","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **8. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
@@ -933,6 +933,7 @@ Im Fall der Z 4 hat der Bundesminister für Gesundheit einen Regierungskommissä
 (16) Die Funktionsperiode des vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 48/2017 gemäß § 43 Abs. 1 bestellten Disziplinaranwaltes und seines Stellvertreters endet mit Ablauf des 30. Juni 2017.
 (17) § 32 Abs. 5 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2017 tritt mit 1. Dezember 2016 in Kraft.
 (18) Die § 2 Abs. 3 Z 4a, § 2a Abs. 1 Z 1, Z 1a bis 1g, Z 6d, Z 14 bis 16, § 2a Abs. 2, § 2a Abs. 4 Z 1, § 10 Abs. 2 Z 1a, Z 7 und Z 13, § 12 Abs. 4, § 13 Abs. 2, § 23 Abs. 2, § 27 Abs. 2, § 43 Abs. 1, § 56, § 79c Abs. 1 Z 4a, § 79d, § 81 Abs. 6, 9, 11 und 16 bis 18 sowie § 82 Abs. 2 lit. a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2017 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(19) § 2 Abs. 4 und § 6 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40192347","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
