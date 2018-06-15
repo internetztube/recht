@@ -482,7 +482,7 @@ Das Recht auf Erhalt einer Kopie dieser Daten gemäß Art. 15 Abs. 3 DSGVO wird 
 § 45a. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40194896","since":"2017-08-02","amended_by":"BGBl. I Nr. 124/2017"} -->
+<!-- {"label":"§ 46","id":"NOR40203810","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 § 46. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1991 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
@@ -498,6 +498,7 @@ Das Recht auf Erhalt einer Kopie dieser Daten gemäß Art. 15 Abs. 3 DSGVO wird 
 (9) § 35 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 151/2005 tritt mit 1. Jänner 2006 in Kraft.
 (10) §§ 26, 27 Abs. 2, die Überschrift des § 29, § 29 Abs. 2, § 32 Abs. 1, 4 und 5, die Überschrift des VI. Hauptstücks, §§ 40 bis 43e samt Überschriften, § 44d Abs. 5 und § 47 Z 2 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft. Zugleich treten § 28 samt Überschrift und § 30 in der bisher geltenden Fassung außer Kraft.
 (11) § 20 Abs. 3 und § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+(12) Die Überschrift des § 31 und § 31 Abs. 7 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 46a
 <!-- {"label":"§ 46a","id":"NOR40070572","since":"2005-11-19","amended_by":"BGBl. I Nr. 131/2005"} -->
