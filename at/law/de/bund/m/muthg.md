@@ -655,9 +655,12 @@ absolviert wurden,
 § 38. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister (die Bundesministerin) für Gesundheit, Familie und Jugend betraut.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40179912","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 39","id":"NOR40203536","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Inkrafttreten**
 § 39. (1) Dieses Bundesgesetz tritt mit 1. Juli 2009 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit 1. Juli 2009 in Kraft gesetzt werden.
 (3) § 3 Z 1, 2, 9 und 10, § 12 Abs. 2 Z 2, § 12 Abs. 3 Z 2, § 13 Abs. 2 Z 2, § 14 Abs. 1, 1a, 1b, 1c, und 1d, § 14 Abs. 2a, §§ 14a bis 14e, § 15 Abs. 2 Z 2 und 3, § 15 Abs. 4, 6, 8, 9 und 10, § 18 Abs. 8 § 20 Abs. 4a sowie § 25 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2016 treten mit 18. Jänner 2016 in Kraft.
+(4) Mit 25. Mai 2018 treten
+- 1. das Inhaltsverzeichnis, § 3a samt Überschrift und § 19 Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, in Kraft und
+- 2. § 30 Abs. 3 außer Kraft.
