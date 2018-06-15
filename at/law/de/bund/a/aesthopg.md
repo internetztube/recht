@@ -186,10 +186,11 @@ ist die Täterin (der Täter) mit einer Geldstrafe bis zu 25 000 Euro zu bestraf
 (3) Verordnungen auf Grundlage dieses Bundesgesetzes können bereits vor seinem Inkrafttreten (§ 13) erlassen werden. Sie dürfen frühestens mit Inkrafttreten dieses Bundesgesetzes in Kraft treten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40141709","since":"2013-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40203527","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Inkrafttreten**
-§ 13. Dieses Bundesgesetz tritt mit 1. Jänner 2013 in Kraft.
+§ 13. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2013 in Kraft.
+(2) Das Inhaltsverzeichnis und § 2a samt Überschrift in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40141710","since":"2013-01-01"} -->
