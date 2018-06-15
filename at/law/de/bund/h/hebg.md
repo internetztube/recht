@@ -770,7 +770,7 @@ unter Einhaltung der DSGVO und des DSG zu übermitteln.
 (6) § 54a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2002 tritt mit 1. Jänner 2003 in Kraft.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR40196019","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
+<!-- {"label":"§ 62a","id":"NOR40203570","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 § 62a. (1) Mit 1. Juni 2002 treten
 - 1. § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2002 sowie
@@ -793,6 +793,9 @@ in Kraft.
 - 2. § 12 Abs. 7, § 17 Abs. 4, § 21 Abs. 6 letzter Satz, § 38 Abs. 3 und § 42b Abs. 2 außer Kraft.
 (9) Mit 18. Jänner 2016 treten § 12 Abs. 1 Z 3, Abs. 5 Z 4 und 4a, Abs. 6 und 7, § 21 Abs. 2 Z 2 bis 4, § 22 Abs. 4, § 22a Abs. 7, § 41 Abs. 6 und § 61b Z 1, 2, 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016 in Kraft.
 (10) § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2017 tritt mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
+(11) Mit 25. Mai 2018 treten
+- 1. das Inhaltsverzeichnis, § 42 Abs. 4, § 48 Abs. 6 und § 61d samt Überschrift in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, in Kraft und
+- 2. § 40 Abs. 4 außer Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40097202","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
