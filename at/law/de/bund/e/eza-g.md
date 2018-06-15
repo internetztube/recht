@@ -281,9 +281,10 @@ language_status: "official"
 § 26. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40043446","since":"2003-08-15","amended_by":"BGBl. I Nr. 65/2003"} -->
+<!-- {"label":"§ 27","id":"NOR40203291","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
-§ 27. Das Entwicklungshilfegesetz 1974, BGBl. Nr. 474, in der Fassung BGBl. Nr. 579/1989 tritt außer Kraft.
+§ 27. (1) Das Entwicklungshilfegesetz 1974, BGBl. Nr. 474, in der Fassung BGBl. Nr. 579/1989 tritt außer Kraft.
+(2) § 24 Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 tritt mit 25. Mai 2018 in Kraft.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40043447","since":"2003-08-15","amended_by":"BGBl. I Nr. 65/2003"} -->
