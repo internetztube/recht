@@ -180,7 +180,7 @@ und dem Ablieferungspflichtigen eine rechtsgültige schriftliche Vereinbarung (B
 begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung erfüllt oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 15 000 Euro zu bestrafen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40048336","since":"2004-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40203674","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 15. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2004 in Kraft.
@@ -192,6 +192,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 2. die Verordnung des Landeshauptmannes von Oberösterreich vom 10. Dezember 1964 über die Beseitigung und Verwertung von Gegenständen animalischer Herkunft in Tierkörperverwertungsanstalten (Tierkörperverwertungs-Verordnung 1965), LGBl. Nr. 68/1964.
 (4) Auf Grund der Vollzugsanweisung erlassene landesgesetzliche Bestimmungen sind bis spätestens 1. Juli 2004 den Bestimmungen dieses Gesetzes anzupassen. Bis zu diesem Zeitpunkt sind auch die gemäß § 10 Abs. 2 vorgeschriebenen schriftlichen Vereinbarungen abzuschließen und soweit erforderlich an die zuständige Behörde zu übermitteln.
 (5) Verordnungen nach diesem Bundesgesetz können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem 1. Jänner 2004 in Kraft gesetzt werden.
+(6) § 3 Abs. 7 bis 9 und § 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR40146592","since":"2013-01-12","amended_by":"BGBl. I Nr. 23/2013"} -->
