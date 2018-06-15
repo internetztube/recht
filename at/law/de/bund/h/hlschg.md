@@ -248,7 +248,7 @@ Das Recht auf Erhalt einer Kopie dieser Daten gemäß Art. 15 Abs. 3 DSGVO wird 
 (5) § 176b des Patentgesetzes 1970 ist anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40194893","since":"2017-08-02","amended_by":"BGBl. I Nr. 124/2017"} -->
+<!-- {"label":"§ 27","id":"NOR40203790","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Inkrafttreten**
 § 27. (1) Dieses Bundesgesetz tritt mit dem Beginn des dritten auf seine Kundmachung folgenden Monates in Kraft.
@@ -260,6 +260,7 @@ Das Recht auf Erhalt einer Kopie dieser Daten gemäß Art. 15 Abs. 3 DSGVO wird 
 (7) §§ 21 und 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2006 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 (8) § 16 Abs. 3, 6 und 7, §§ 17, 23 Abs. 1 und § 26b Abs. 5 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft.
 (9) § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
+(10) Die Überschrift des § 18 und § 18 Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40059603","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
