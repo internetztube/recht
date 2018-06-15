@@ -300,10 +300,10 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 (6) Die Aufgaben, Rechte und Pflichten der Oesterreichischen Nationalbank im Bereich der Zahlungssystemaufsicht nach § 44a NBG bleiben von den Bestimmungen dieses Bundesgesetzes unberührt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40200770","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 23","id":"NOR40203509","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Datenschutz**
-§ 23. (1) Die FMA und die Oesterreichische Nationalbank sind zur konventionellen und automatisierten Ermittlung und Verarbeitung von Daten im Sinne des DSG 2000 ermächtigt, soweit dies in ihrem Aufgabenbereich nach diesem Bundesgesetz liegt; das sind:
+§ 23. (1) Die FMA und die Oesterreichische Nationalbank sind zur Verarbeitung von personenbezogenen Daten im Sinne der Verordnung (EU) 2016/679 ermächtigt, soweit dies für die Wahrnehmung ihrer Aufgaben nach diesem Bundesgesetz erforderlich ist; das sind:
 - 1. Konzessionen von E-Geld-Instituten und die für die Erteilung maßgeblichen Umstände;
 - 2. Leitung, verwaltungsmäßige und buchhalterische Organisation sowie interne Kontrolle und Revision von E-Geld-Instituten;
 - 3. Zweigstellen und die Ausübung des freien Dienstleistungsverkehrs;
@@ -317,7 +317,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 - 11. Führung des E-Geld-Institutsregisters;
 - 12. die Zuordnung von Kosten für die E-Geld-Diensteaufsicht.
 (2) Die Übermittlung von Daten gemäß Abs. 1 durch die FMA ist im Rahmen der Amtshilfe zulässig sowie an zuständige Behörden von Mitgliedstaaten, soweit dies für die Erfüllung von Aufgaben, die den Aufgaben der FMA und der Oesterreichischen Nationalbank nach diesem Bundesgesetz entsprechen, erforderlich ist, und soweit die übermittelten Daten bei diesen Behörden dem Berufsgeheimnis gemäß Art. 24 der Richtlinie (EU) 2015/2366 unterliegen.
-(3) Die Übermittlung von Daten gemäß Abs. 1 durch die FMA ist innerhalb desselben Rahmens, zu denselben Zwecken und mit denselben Beschränkungen wie an zuständige Behörden von Mitgliedstaaten gemäß Abs. 2 auch an Behörden von Drittländern, die den Aufgaben der FMA oder der Oesterreichischen Nationalbank entsprechende Aufgaben wahrzunehmen haben, nur zulässig, soweit die übermittelten Daten bei diesen Behörden einem dem Berufsgeheimnis in Art. 24 der Richtlinie (EU) 2015/2366 entsprechenden Berufsgeheimnis unterliegen und die Übermittlung im Einklang mit Kapitel IV der Richtlinie 95/46/EG zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Personenverkehr, ABl. Nr. L 281 vom 23.11.1995, S. 31, steht.
+(3) Die Übermittlung von Daten gemäß Abs. 1 durch die FMA ist innerhalb desselben Rahmens, zu denselben Zwecken und mit denselben Beschränkungen wie an zuständige Behörden von Mitgliedstaaten gemäß Abs. 2 auch an Behörden von Drittländern, die den Aufgaben der FMA oder der Oesterreichischen Nationalbank entsprechende Aufgaben wahrzunehmen haben, nur zulässig, soweit die übermittelten Daten bei diesen Behörden einem dem Berufsgeheimnis in Art. 24 der Richtlinie (EU) 2015/2366 entsprechenden Berufsgeheimnis unterliegen und die Übermittlung im Einklang mit Kapitel V der Verordnung (EU) 2016/679 steht.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40123763","since":"2011-04-30"} -->
@@ -481,7 +481,7 @@ begeht, eine Verwaltungsübertretung und ist von der FMA in den Fällen nach Z 1
 (2) Bis zum Ablauf des 25. Juni 2017 ist § 14 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 mit der Maßgabe anzuwenden, dass anstatt auf die Verordnung (EU) 2015/847 auf die Verordnung (EU) Nr. 1781/2006 verwiesen wird.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40200776","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 37","id":"NOR40203510","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Verweise und Verordnungen**
 § 37. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
@@ -490,7 +490,7 @@ begeht, eine Verwaltungsübertretung und ist von der FMA in den Fällen nach Z 1
 - 2. Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.6.2013 S. 338;
 - 3. Verordnung (EG) Nr. 924/2009 über grenzüberschreitende Zahlungen in der Gemeinschaft und zur Aufhebung der Verordnung (EG) Nr. 2560/2001, ABl. Nr. L 266 vom 9.10.2009, S. 11;
 - 4. Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73;
-- 5. Richtlinie 95/46 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr, ABl. Nr. L 281 vom 23.11.1995, S. 31, in der Fassung der Verordnung (EG) Nr. 1882/2003 vom 29. September 2003, ABl. Nr. L 284 vom 31.10.2003, S. 1;
+- 5. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1;
 - 6. Richtlinie 2009/110/EG vom 16. September 2009 über die Aufnahme, Ausübung und Beaufsichtigung der Tätigkeit von E-Geld-Instituten, zur Änderung der Richtlinien 2005/60/EG und 2006/48EG sowie zur Aufhebung der Richtlinie 2000/46/EG, ABl. Nr. L 267 vom 10.10.2009, S. 7;
 - 7. Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1;
 - 8. Verordnung (EG) Nr. 1781/2006 über die Übermittlung von Angaben zum Auftraggeber bei Geldtransfers, ABl. Nr. L 345 vom 08.12.2006, S. 1;
