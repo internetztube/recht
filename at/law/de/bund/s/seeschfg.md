@@ -444,6 +444,19 @@ Die Bestimmung gemäß Z 1 gilt als erfüllt, wenn der Nachweis der Voraussetzun
 - 55. die Verordnung des Bundesministers für Verkehr vom 5. November 1973, BGBl. Nr. 625, betreffend die Seeschiffahrt (Seeschiffahrts-Verordnung), in der Fassung der Verordnungen BGBl. Nr. 446/1976 und BGBl. Nr. 159/1978.
 (2) § 3 Abs. 4, § 4 Abs. 1, § 7 Abs. 1 letzter Satz, § 8 Abs. 1 Z 1 lit. b, c und e, § 8 Abs. 2 Z 1 und Z 6 bis 9, § 8 Abs. 5 und 6, § 10 Abs. 1 Z 5, § 10 Abs. 2 Z 3, 5, 7 und 8, § 10 Abs. 3 bis 5, § 11 Abs. 1, §§ 16 und 17 samt Überschriften, §§ 19 bis 21 samt Überschriften, § 23 samt Überschrift, §§ 25 bis 33 samt Überschriften, § 34 Z 3 bis 5, §§ 35 bis 44 samt Überschriften, § 54 Abs. 2 Z 8 bis 13, 16 bis 25 und 27 bis 30 sowie § 60 Abs. 1 Z 1 und 5 treten mit Ablauf des Tages der Kundmachung des Bundesgesetzes, mit dem das Seeschiffahrtsgesetz und das Bundesgesetz zur Erfüllung des Internationalen Schiffsvermessungs-Übereinkommens von 1969 geändert werden, BGBl. I Nr. 46/2012, außer Kraft.
 
+## § 59
+<!-- {"label":"§ 59","id":"NOR40203758","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+**XIII. ABSCHNITT**
+**Inkrafttreten**
+§ 59. (1) Dieses Bundesgesetz tritt mit 15. April 1981 in Kraft.
+(2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
+(3) § 54 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 tritt mit 1. Jänner 2002 in Kraft.
+(4) § 1, § 2 Z 5, § 9, § 11 Abs. 2 und 6, § 13 Abs. 2 und 4, § 15, § 15a, § 18, § 54 Abs. 2 Z 4, 6, 14 und 26 und Abs. 4, § 56 Abs. 5 bis 7 sowie § 60 Abs. 1 Z 3, 4, 6 und 8 in der Fassung des Bundesgesetzes, mit dem das Seeschifffahrtsgesetz und das Bundesgesetz zur Erfüllung des Internationalen Schiffsvermessungs-Übereinkommens von 1969 geändert werden, BGBl. I Nr. 46/2012, treten mit Ablauf des Tages der Kundmachung in Kraft.
+(5) § 55 in der Fassung BGBl. I Nr. 96/2013 tritt mit 1. Jänner 2014 in Kraft.
+(6) § 11 Abs. 4 und § 33 in der Fassung BGBl. I Nr. 180/2013 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(7) § 15 Abs. 6 und 10 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
+
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40138816","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
 
