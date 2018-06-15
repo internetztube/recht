@@ -197,7 +197,7 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dien
 § 11. (1) Die Österreichische Zahnärztekammer hat in Zusammenarbeit mit den Landeszahnärztekammern die Anmeldungen für die Ausübung des zahnärztlichen Berufs entgegenzunehmen und eine Liste der zur Berufsausübung berechtigten Angehörigen des zahnärztlichen Berufs (Zahnärzteliste) zu führen.
 (2) Die Zahnärzteliste hat folgende Daten zu enthalten:
 - 1. Eintragungsnummer;
-- 2. Vor- und Zunamen, gegebenenfalls Geburtsname;
+- 2. Vor- und Familiennamen, gegebenenfalls Geburtsname;
 - 2a. akademischer Grad;
 - 3. Geburtsdatum und Geburtsort;
 - 4. Staatsangehörigkeit;
