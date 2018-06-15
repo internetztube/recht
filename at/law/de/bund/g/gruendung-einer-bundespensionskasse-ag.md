@@ -31,7 +31,7 @@ beschränkt.
 <!-- {"label":"§ 2","id":"NOR40203195","since":"2018-06-15","amended_by":"BGBl. I Nr. 34/2018"} -->
 
 **Datenschutz**
-§ 2. Die Übermittlung der zur Erfüllung des Pensionskassengeschäftes notwendigen personenbezogenen Daten an die Gesellschaft ist zulässig.
+§ 2. (1) Die Übermittlung der zur Erfüllung des Pensionskassengeschäftes notwendigen personenbezogenen Daten an die Gesellschaft ist zulässig.
 (2) Die Gesellschaft ist als Verantwortlicher gemäß Art. 4 Z 7 DSGVO berechtigt, die zur Erfüllung und zum Zweck des Pensionskassengeschäftes erforderlichen personenbezogenen Daten zu verarbeiten sowie sich dazu eines oder mehrerer Auftragsverarbeiter gemäß Art. 4 Z 8 in Verbindung mit Art. 28 DSGVO zu bedienen
 
 ## § 3
