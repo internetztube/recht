@@ -133,7 +133,7 @@ gebührt neben der Beihilfe gemäß Abs. 1 zusätzlich ein monatlich im nachhine
 (4) Die Bestimmungen des bürgerlichen Rechtes über die Hemmung und Unterbrechung der Verjährung sind mit der Maßgabe anzuwenden, dass die Geltendmachung eines Anspruches im Verwaltungsverfahren einer Klage gleichzuhalten ist.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40172099","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 14","id":"NOR40203965","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **In- und Außer-Kraft-Treten**
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2004 in Kraft. Mit dem In-Kraft-Treten dieses Bundesgesetzes tritt das Militärberufsförderungsgesetz (MilBFG), BGBl. Nr. 524/1994, zuletzt geändert durch BGBl. I Nr. 127/1999, außer Kraft.
@@ -142,6 +142,7 @@ gebührt neben der Beihilfe gemäß Abs. 1 zusätzlich ein monatlich im nachhine
 (4) In der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten in Kraft:
 - 1. § 3 Abs. 2 zweiter Satz, § 5 Abs. 1 zweiter Satz, § 13a samt Überschrift und § 16 Z 4 mit 30. Juni 2015,
 - 2. § 3 Abs. 3 mit dem der Kundmachung folgenden Tag.
+(5) § 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40047253","since":"2004-01-01"} -->
