@@ -189,7 +189,7 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dien
 (5) Sofern im Rahmen des Verfahrens festgestellt wird, dass der/die Antragsteller/Antragstellerin gefälschte Berufsqualifikationsnachweise verwendet hat, hat die Österreichische Zahnärztekammer die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten, der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40203390","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40203397","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **4. Abschnitt**
 **Zahnärzteliste**
@@ -275,13 +275,13 @@ Die Meldungen gemäß Z 1 bis 3 haben binnen einer Woche, die übrigen Meldungen
 - 2. diese ohne Verzug dem örtlich zuständigen Landeshauptmann mitzuteilen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40070388","since":"2006-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40203391","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Zahnärzteausweis**
 § 15. (1) Die Österreichische Zahnärztekammer hat Angehörigen des zahnärztlichen Berufs, die in die Zahnärzteliste eingetragen sind, einen mit ihrem Lichtbild versehenen Berufsausweis (Zahnärzteausweis) auszustellen.
 (2) Der Zahnärzteausweis hat insbesondere
 - 1. den bzw. die akademischen Grad bzw. Grade,
-- 2. den bzw. die Vor- und Zunamen,
+- 2. den bzw. die Vor- und Familiennamen;
 - 3. das Geschlecht,
 - 4. das Geburtsdatum und den Geburtsort,
 - 5. die Staatsangehörigkeit,
@@ -1228,7 +1228,7 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
 (6) Auch der Versuch gemäß Abs. 1 bis 5 ist strafbar.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40179810","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 90","id":"NOR40203395","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Inkrafttreten**
 § 90. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -1248,6 +1248,10 @@ außer Kraft.
 - 1. § 13 Abs. 2, § 26b Abs. 4, § 43 Abs. 1a, § 46 Abs. 6, § 55 Abs. 4, § 79 Abs. 5, § 87 Abs. 5 und § 88 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 in Kraft sowie
 - 2. § 5 Abs. 4, § 26b Abs. 8, § 31 Abs. 2d letzter Satz, § 42 Abs. 5, § 45 Abs. 3, § 48 Abs. 3, § 79 Abs. 4, § 82 Abs. 4 und § 85 Abs. 5 außer Kraft.
 (8) Mit 18. Jänner 2016 treten § 2 Z 1,2 und 4, § 6 Abs. 3, § 9, § 31 Abs. 2 Z 2 bis 5, § 45 Abs. 5, § 46 Abs. 7, § 47 Abs. 3, § 48 Abs. 3, § 78 Abs. 1, 3 und 3a, § 79 Abs. 6 und § 84 Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016 in Kraft.
+(9) Mit 25. Mai 2018 treten
+- 1. das Inhaltsverzeichnis, § 2a samt Überschrift, § 11 Abs. 6, § 19 Abs. 4 Z 2 sowie § 21 Abs. 3 und 5 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, in Kraft und
+- 2. § 21 Abs. 4 außer Kraft.
+(10) § 79 Abs. 7 und 8 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 1. Juli 2018 in Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40135633","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
