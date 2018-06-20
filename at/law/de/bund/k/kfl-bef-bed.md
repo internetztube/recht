@@ -30,9 +30,9 @@ language_status: "official"
 § 3. Die Beförderung erfolgt nach Maßgabe der vorhandenen Plätze auf Grund der in der Konzession festgelegten Bestimmungen. Sofern diese kein Bedienungs- oder Halteverbot vorsehen oder es sich um den Betrieb auf Teilstrecken oder um Schnellkurse handelt, besteht Beförderungspflicht auf der gesamten Strecke zwischen allen aus dem Fahrplan ersichtlichen Haltestellen. Während der Fahrt sind die Fahrgäste über die nächste Haltestelle akustisch oder optisch zu informieren.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40016039","since":"2001-01-19"} -->
+<!-- {"label":"§ 4","id":"NOR40204113","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
-§ 4. Die Kursfahrten sind fahrplangemäß durchzuführen. Der Fahrplan wird im Österreichischen Kraftfahrlinienkursbuch beziehungsweise im Verbundkursbuch veröffentlicht, ist an den Haltestellen wenigstens auszugsweise (Abfahrtszeiten) anzuschlagen und im Fahrzeug mitzuführen und den Fahrgästen auf Verlangen vorzulegen.
+§ 4. Die Kursfahrten sind fahrplangemäß durchzuführen. Der Fahrplan ist verpflichtend barrierefrei im Internet zu veröffentlichen, an den Haltestellen wenigstens auszugsweise (Abfahrtszeiten) anzuschlagen und im Linienfahrzeug mitzuführen und den Fahrgästen auf Verlangen vorzulegen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40016040","since":"2001-01-19"} -->
@@ -52,27 +52,27 @@ language_status: "official"
 § 7. Es sind alle Handlungen untersagt, die geeignet sind, die Bediensteten der Verkehrsunternehmen bei der Ausübung ihrer dienstlichen Obliegenheiten zu behindern.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40016043","since":"2001-01-19"} -->
+<!-- {"label":"§ 8","id":"NOR40204114","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
 § 8. Den Fahrgästen ist insbesondere untersagt:
 - 1. mit dem Lenker während der Fahrt mehr als das Notwendigste zu sprechen,
-- 2. den Lenker beim Lenken des Fahrzeuges zu behindern,
+- 2. den Lenker beim Lenken des Linienfahrzeuges zu behindern,
 - 3. die Außentüren während der Fahrt eigenmächtig zu öffnen,
 - 4. in den Linienfahrzeugen zu rauchen,
-- 5. in den Fahrzeugen zu lärmen, zu musizieren oder ein Ton- oder Bildwiedergabegerät zu benützen, das den Lenker oder andere Fahrgäste belästigen könnte,
-- 6. das Fahrzeug mit Rollschuhen oder Inline Skates zu betreten,
-- 7. in ein von Bediensteten der Verkehrsunternehmen als vollbesetzt bezeichnetes Fahrzeug einzusteigen. Bei der Berechnung der Anzahl der Personen, die mit einem Omnibus befördert werden dürfen, sind drei Kinder unter 14 Jahren als zwei Personen und Kinder unter sechs Jahren nicht zu zählen (§ 106 Abs. 3 Kraftfahrgesetz 1967 in der geltenden Fassung).
+- 5. in den Linienfahrzeugen zu lärmen, zu musizieren oder ein Ton- oder Bildwiedergabegerät zu benützen, das den Lenker oder andere Fahrgäste belästigen könnte, sowie jede Art von Belästigung anderer Fahrgäste,
+- 6. das Linienfahrzeug mit Rollschuhen oder Inline Skates zu betreten,
+- 7. in ein von Bediensteten der Verkehrsunternehmen als vollbesetzt bezeichnetes Linienfahrzeug einzusteigen. Bei der Berechnung der Anzahl der Personen, die mit einem Omnibus oder Omnibusanhänger im Kraftfahrlinienverkehr befördert werden, sind drei Kinder unter 14 Jahren als zwei Personen und Kinder unter sechs Jahren nicht zu zählen (§ 106 Abs. 1 Kraftfahrgesetz 1967 in der geltenden Fassung).
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40016044","since":"2001-01-19"} -->
+<!-- {"label":"§ 9","id":"NOR40204115","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
-§ 9. In allen die Benützung der Fahrzeuge betreffenden Angelegenheiten sind die Fahrgäste verpflichtet, den Anordnungen der Bediensteten der Verkehrsunternehmen zu entsprechen.
+§ 9. In allen die Benützung der Linienfahrzeuge betreffenden Angelegenheiten sind die Fahrgäste verpflichtet, den Anordnungen der Bediensteten der Verkehrsunternehmen zu entsprechen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40016045","since":"2001-01-19"} -->
+<!-- {"label":"§ 10","id":"NOR40204116","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
-§ 10. (1) Aussteigende Fahrgäste haben gegenüber den einsteigenden Vorrang. Sind bei den Fahrzeugen Ein- und Ausstieg getrennt gekennzeichnet, so darf nur bei den betreffenden Türen einbeziehungsweise ausgestiegen werden.
-(2) Das Ein- und Aussteigen hat außer im Falle einer Betriebsstörung nur bei den festgesetzten Haltestellen zu erfolgen.
+§ 10. (1) Aussteigende Fahrgäste haben gegenüber den einsteigenden Vorrang. Sind bei den Linienfahrzeugen Ein- und Ausstieg getrennt gekennzeichnet, so darf nur bei den betreffenden Türen ein- beziehungsweise ausgestiegen werden.
+(2) Das Ein- und Aussteigen hat – außer im Falle einer Betriebsstörung oder im Notfall – nur bei den festgesetzten Haltestellen zu erfolgen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40016046","since":"2001-01-19"} -->
@@ -86,18 +86,18 @@ language_status: "official"
 (2) Weiters ist das Verkehrsunternehmen berechtigt, von Personen, die Anlagen, Betriebsmittel oder Ausrüstungsgegenstände des Verkehrsunternehmes schuldhaft beschädigen, die Instandsetzungskosten einzuheben.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40016048","since":"2001-01-19"} -->
+<!-- {"label":"§ 13","id":"NOR40204117","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
-§ 13. Anlagen und Fahrzeuge der Verkehrsunternehmen dürfen für Ankündigungen, insbesondere zum Anbringen und Verteilen von Werbematerial, nur mit ausdrücklicher Genehmigung des Verkehrsunternehmens benützt werden; es ist auch verboten, ohne eine entsprechende Genehmigung darin Waren und Dienstleistungen anzubieten beziehungsweise zu verkaufen sowie Mitgliedschaften oder Spenden zu aquirieren beziehungsweise zu erbetteln.
+§ 13. Anlagen und Linienfahrzeuge der Verkehrsunternehmen dürfen für Ankündigungen, insbesondere zum Anbringen und Verteilen von Werbematerial, nur mit ausdrücklicher Genehmigung des Verkehrsunternehmens benützt werden; es ist auch verboten, ohne eine entsprechende Genehmigung darin Waren und Dienstleistungen anzubieten beziehungsweise zu verkaufen sowie Mitgliedschaften oder Spenden zu aquirieren beziehungsweise zu erbetteln.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40056078","since":"2004-10-01","amended_by":"BGBl. II Nr. 374/2004"} -->
+<!-- {"label":"§ 14","id":"NOR40204118","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
 **Abschnitt III**
 **Ausschluss von der Beförderung**
 § 14. Ausgeschlossen von der Beförderung sind:
 - 1. Personen ohne gültige Fahrkarte,
-- 2. Personen, die an einer Krankheit leiden, durch die sie gemäß bundesrechtlichen Bestimmungen von der Beförderung mit Fahrzeugen des Kraftfahrlinienverkehrs ausgeschlossen sind,
+- 2. Personen, die an einer Krankheit leiden, durch die sie gemäß bundesrechtlichen Bestimmungen von der Beförderung mit Linienfahrzeugen ausgeschlossen sind,
 - 3. Personen, die durch unangebrachtes Benehmen oder Ähnliches den anderen Fahrgästen vorhersehbar lästig fallen würden, sowie Personen, die andere Fahrgäste durch ihren äußeren Zustand belästigen oder das Linienfahrzeug verunreinigen könnten,
 - 4. Kinder unter sechs Jahren ohne Begleitperson; als Begleitperson kann ein Kind ab dem vollendeten sechsten Lebensjahr fungieren. Der Lenker ist mit den Pflichten des Obsorgeverpflichteten nicht belastet,
 - 5. Personen, die geladene Schusswaffen mit sich führen, ausgenommen dazu berechtigte Organe der öffentlichen Sicherheit,
@@ -109,16 +109,16 @@ language_status: "official"
 § 15. Wird der Ausschließungsgrund erst unterwegs wahrgenommen oder tritt er erst unterwegs ein, so hat der betreffende Fahrgast über Aufforderung des Lenkers oder eines zum Einschreiten Befugten das Linienfahrzeug zu verlassen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40016051","since":"2001-01-19"} -->
+<!-- {"label":"§ 16","id":"NOR40204119","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
 **Abschnitt IV**
 **Beförderungspreise**
-§ 16. Die Regelbeförderungspreise werden im Österreichischen Kraftfahrlinienkursbuch beziehungsweise im Verbundkursbuch veröffentlicht.
+§ 16. Die Regelbeförderungspreise, die Beförderungspreise für Reisegepäck und Gegenstände des täglichen Bedarfs werden vom Fachverband der Autobus-, Luftfahrt- und Schifffahrtunternehmungen Berufsgruppe Bus der Wirtschaftskammer Österreich in geeigneter Form veröffentlicht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40016052","since":"2001-01-19"} -->
+<!-- {"label":"§ 17","id":"NOR40204120","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
-§ 17. Sofern in den Linienfahrzeugen keine Abfertigungsgeräte zum Einsatz gelangen, ist eine Beförderungspreistabelle (Tarifdreieck) in den Fahrzeugen mitzuführen und auf Verlangen vorzuweisen.
+§ 17. Sofern in den Linienfahrzeugen keine Abfertigungsgeräte zum Einsatz gelangen, ist eine Beförderungspreistabelle (Tarifdreieck) in den Linienfahrzeugen mitzuführen und auf Verlangen vorzuweisen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40016053","since":"2001-01-19"} -->
@@ -131,9 +131,9 @@ language_status: "official"
 § 19. Kinder vom vollendeten sechsten bis zum vollendeten fünfzehnten Lebensjahr werden zum halben Regelbeförderungspreis befördert.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40016055","since":"2001-01-19"} -->
+<!-- {"label":"§ 20","id":"NOR40204121","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
-§ 20. Die Fahrpreisermäßigungen, deren Umfang und die Voraussetzungen für ihre Inanspruchnahme sind in der Anlage 1 dieser Beförderungsbedingungen zusammengefasst.
+§ 20. Die Fahrpreisermäßigungen sind in der Anlage 1 dieser Beförderungsbedingungen zusammengefasst. Diese Ermäßigungen können im angegebenen Umfang und zu den angegebenen Bedingungen freiwillig gewährt werden. Es ist keine gesonderte Genehmigung gemäß § 31 Abs. 6 Kraftfahrliniengesetz erforderlich.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40016056","since":"2001-01-19"} -->
@@ -180,16 +180,21 @@ language_status: "official"
 § 28. Besonders gekennzeichnete Sitze sind hilfsbedürftigen Fahrgästen wie körperbehinderten oder gebrechlichen Personen sowie werdenden Müttern und Personen mit Kleinkindern zu überlassen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40016064","since":"2001-01-19"} -->
+<!-- {"label":"§ 29","id":"NOR40204122","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
 **Abschnitt VI**
 **Beförderung von Gepäck und Tieren**
-§ 29. Gegenstände, die der Fahrgast ohne Behinderung, Belästigung oder Gefährdung der anderen Fahrgäste über oder unter einem Sitzplatz unterbringen oder auf seinem Schoß oder in seiner Hand halten kann, gelten als Handgepäck. Handgepäck wird unentgeltlich unter Verantwortung des Fahrgastes befördert. Bei starker Besetzung des Fahrzeuges kann Handgepäck auch im Gepäckraum untergebracht werden.
+§ 29. (1) Gegenstände, die der Fahrgast ohne Behinderung, Belästigung oder Gefährdung der anderen Fahrgäste über oder unter einem Sitzplatz unterbringen oder auf seinem Schoß oder in seiner Hand halten kann, gelten als Handgepäck. Sofern besondere Beförderungsbedienungen dies nicht ausschließen, können auch Fahrräder, Kinderwägen, Schi und andere Sportgeräte wie Handgepäck behandelt werden, wenn eine Mitnahme unter Vorhandensein ausreichender Sicherungsmöglichkeiten im Fahrgastraum möglich ist. Handgepäck wird unentgeltlich unter Verantwortung des Fahrgastes befördert. Bei starker Besetzung des Linienfahrzeuges kann Handgepäck auch im Gepäckraum untergebracht werden.
+(2) Rollstühle und andere Mobilitätshilfen sind unter den Voraussetzungen des Artikel 14 der Verordnung (EU) Nr. 181/2011 stets unentgeltlich zu befördern.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40016065","since":"2001-01-19"} -->
+<!-- {"label":"§ 30","id":"NOR40204123","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
-§ 30. Darüber hinaus kann jeder Fahrgast auf Fahrten, an denen er selbst teilnimmt, gegen Entrichtung des festgelegten Entgeltes Reisegepäck zur Beförderung aufgeben.
+§ 30. (1) Darüber hinaus kann jeder Fahrgast auf Fahrten, an denen er selbst teilnimmt, gegen Entrichtung des festgelegten Entgeltes Reisegepäck zur Beförderung aufgeben.
+(2) Das Verkehrsunternehmen kann für folgende Gegenstände die Entrichtung einer festgesetzten Manipulationsgebühr für die Abgeltung des Verladeaufwandes verlangen, sofern vom zuständigen Verkehrsverbund kein Nulltarif festgelegt wurde:
+- 1. Fahrräder
+- 2. Handgepäck, das im Gepäckraum untergebracht wird.
+Im Falle der Einhebung einer Manipulationsgebühr gilt dieses Gepäck unter Anwendung der Bestimmungen des § 34 immer als Reisegepäck.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40016066","since":"2001-01-19"} -->
@@ -197,18 +202,18 @@ language_status: "official"
 § 31. Die Lenker können die Übernahme von Gepäck ablehnen, wenn für die ordnungsgemäße Unterbringung nicht genügend Platz vorhanden ist.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40016067","since":"2001-01-19"} -->
+<!-- {"label":"§ 32","id":"NOR40204124","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
 § 32. (1) Ausgeschlossen von der Beförderung als Hand- und Reisegepäck sind Gegenstände:
 - 1. im Einzelgewicht von mehr als 25 Kilogramm,
 - 2. die wegen ihrer Beschaffenheit oder ihres Umfanges nicht verladen werden können,
-- 3. deren Inhalt aus gefährlichen Stoffen gemäß Chemikaliengesetz 1996, BGBl. I Nr. 53/1997, in der geltenden Fassung, oder aus explosiven Stoffen gemäß Schieß- und Sprengmittelgesetz 1935, BGBl. Nr. 196/1935, in der geltenden Fassung, besteht.
+- 3. gemäß den Bestimmungen über die Beförderung gefährlicher Güter als Hand-und Reisegepäck des Anhanges C – Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID) des Übereinkommens über den internationalen Eisenbahnverkehr (COTIF), insbesondere explosionsfähige, leicht entzündliche, radioaktive oder ätzende Stoffe.
 (2) Der Lenker ist berechtigt, sich von dem Inhalt der Gepäckstücke in Gegenwart des Fahrgastes zu überzeugen, wenn begründete Annahme besteht, dass ein Ausschließungsgrund nach Abs. 1 Z 3 vorliegt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40016068","since":"2001-01-19"} -->
+<!-- {"label":"§ 33","id":"NOR40204125","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
-§ 33. Für Verluste oder Beschädigungen, die auf mangelhafte Verpackung oder auf die besondere Beschaffenheit des Gutes zurückzuführen sind, übernimmt der Unternehmer keine Haftung.
+§ 33. Für Verluste von Handgepäckstücken übernimmt das Verkehrsunternehmen keine Haftung, außer der Sachschaden wurde vorsätzlich oder grob fahrlässig vom Unternehmer oder einer Person, für die er einzustehen hat, verursacht oder im Falle eines Unfalls.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40016069","since":"2001-01-19"} -->
@@ -221,26 +226,26 @@ language_status: "official"
 § 35. Kann Reisegepäck mit der Fahrt, für die der Fahrgast eine Fahrkarte gelöst hat, nicht mitbefördert werden, so steht ihm das Recht zu, von der Fahrt zurückzutreten und den entrichteten Beförderungspreis zurückzuverlangen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40016071","since":"2001-01-19"} -->
+<!-- {"label":"§ 36","id":"NOR40204134","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
 § 36. (1) Das Unternehmen hat in Gemeinden bis zu 5 000 Einwohnern Gegenstände des täglichen Bedarfes, das sind Lebensmittel, Arzneimittel, Datenverarbeitungsmaterial und dergleichen, bis zu einem Einzelgewicht von 25 kg, und zwar unabhängig von der Mitfahrt eines Fahrgastes, zur Beförderung zu übernehmen, sofern diese Beförderung mit den für die Personenbeförderung eingesetzten Linienfahrzeugen vorgenommen werden kann. Auf diesen Gütern sind Name und Anschrift des Absenders und des Empfängers anzugeben. Sie müssen so verpackt sein, dass sie vor Verlust und Beschädigung genügend geschützt sind und weder die Fahrgäste belästigen oder gefährden, noch andere mitbeförderte Sendungen beschädigen können.
-(2) Für die aufgegebenen Gegenstände des täglichen Bedarfes wird dem Absender eine Aufgabebescheinigung ausgefolgt. Der Absender hat Vorsorge zu treffen, dass der Empfänger die Sendung sofort nach Ankunft des Fahrzeuges an der betreffenden Haltestelle übernimmt. Der Lenker ist nicht verpflichtet die Übernahmeberechtigung zu prüfen.
+(2) Für die aufgegebenen Gegenstände des täglichen Bedarfes wird dem Absender eine Aufgabebescheinigung ausgefolgt. Der Absender hat Vorsorge zu treffen, dass der Empfänger die Sendung sofort nach Ankunft des Linienfahrzeuges an der betreffenden Haltestelle übernimmt. Der Lenker ist nicht verpflichtet die Übernahmeberechtigung zu prüfen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40016072","since":"2001-01-19"} -->
+<!-- {"label":"§ 37","id":"NOR40204126","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
-§ 37. Nicht abgeholte Reisegepäckstücke oder Gegenstände des täglichen Bedarfes werden beim Unternehmen hinterlegt. Diese Gegenstände werden gegen den Gepäckschein, die Aufgabebescheinigung oder den Nachweis der Übernahmeberechtigung und gegen Entrichtung einer Gepäckaufbewahrungsgebühr in der im Fahrplan angeführten Dienststelle des Unternehmens ausgefolgt. Wenn sie nicht behoben werden, verfährt das Unternehmen nach den Bestimmungen des ABGB über Fundsachen.
+§ 37. Nicht abgeholte Gepäckstücke gemäß § 30 oder Gegenstände des täglichen Bedarfes werden beim Unternehmen hinterlegt. Diese Gegenstände werden gegen den Gepäckschein, die Aufgabebescheinigung oder den Nachweis der Übernahmeberechtigung und gegen Entrichtung einer Gepäckaufbewahrungsgebühr in der im Fahrplan angeführten Dienststelle des Unternehmens ausgefolgt. Wenn sie nicht behoben werden, gibt das Unternehmen den Gegenstand bei einer Stelle des zuständigen Verkehrsverbundes ab oder verfährt nach den Bestimmungen des Allgemeinen bürgerlichen Gesetzbuches ABGB, JGS Nr. 946/1811, in der jeweils geltenden Fassung, über Fundsachen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40056079","since":"2004-10-01","amended_by":"BGBl. II Nr. 374/2004"} -->
+<!-- {"label":"§ 38","id":"NOR40204127","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
-§ 38. Hunde mit einem bisssicheren Maulkorb dürfen mitgeführt werden, wenn sie ohne Belästigung oder Behinderung der anderen Fahrgäste untergebracht werden können. Sie müssen getragen oder an kurzer Leine geführt werden. Der Fahrgast hat die Tiere zu beaufsichtigen. Sie dürfen nicht auf Sitzplätzen befördert werden. Blindenführhunde sind von der Maulkorbpflicht ausgenommen.
+§ 38. Hunde mit einem bisssicheren Maulkorb dürfen mitgeführt werden, wenn sie ohne Belästigung oder Behinderung der anderen Fahrgäste untergebracht werden können. Sie müssen getragen oder an kurzer Leine geführt werden. Der Fahrgast hat die Tiere zu beaufsichtigen. Assistenzhunde gemäß § 39a Bundesbehindertengesetzes-BBG, BGBl. Nr. 283/1990, in der jeweils geltenden Fassung, sind von der Maulkorbpflicht ausgenommen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40016074","since":"2001-01-19"} -->
+<!-- {"label":"§ 39","id":"NOR40204128","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
 § 39. Für die Beförderung eines Hundes ist der halbe Regelbeförderungspreis für die zurückgelegte Strecke zu entrichten, jedoch werden
-- 1. der Führhund eines blinden Fahrgastes und
+- 1. der Assistenzhund eines behinderten Fahrgastes gemäß § 39a des Bundesbehindertengesetzes-BBG, BGBl. Nr. 283/1990, in der jeweils geltenden Fassung, und
 - 2. kleine Hunde, die vom Fahrgast getragen oder auf dem Schoß gehalten werden,
 unentgeltlich befördert.
 
@@ -266,11 +271,11 @@ unentgeltlich befördert.
 § 42. Die Rückerstattungsanträge sind innerhalb von 14 Tagen nach Ablauf der Gültigkeitsdauer unter Rückgabe der Fahrkarte zu stellen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40016078","since":"2001-01-19"} -->
+<!-- {"label":"§ 43","id":"NOR40204129","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
 **Abschnitt VIII**
 **Verlorene und zurückgelassene Gegenstände**
-§ 43. In den Fahrzeugen oder in den Geschäftsräumen beziehungsweise Anlagen des Unternehmens gefundene Gegenstände sind vom Finder dem Lenker oder der aus dem Fahrplan ersichtlichen Dienststelle des Unternehmens zu übergeben. Das Unternehmen behandelt die abgelieferten Fundgegenstände nach den geltenden gesetzlichen Bestimmungen über das Finden verlorener oder zurückgelassener Sachen.
+§ 43. In den Linienfahrzeugen oder in den Geschäftsräumen beziehungsweise Anlagen eines Unternehmens gefundene Gegenstände sind vom Finder dem Lenker, der aus dem Fahrplan ersichtlichen Dienststelle des Unternehmens oder einer Stelle des zuständigen Verkehrsverbundes zu übergeben. Das Unternehmen oder der Verkehrsverbund behandelt die abgelieferten Fundgegenstände nach den geltenden gesetzlichen Bestimmungen über das Finden verlorener oder zurückgelassener Sachen.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40016079","since":"2001-01-19"} -->
@@ -280,45 +285,39 @@ unentgeltlich befördert.
 § 44. Bei Tötung oder Verletzung von Fahrgästen haftet das Unternehmen nach den für den Verkehr mit Kraftfahrzeugen bestehenden Vorschriften über die Haftung beziehungsweise gemäß den Bestimmungen des Eisenbahn- und Kraftfahrzeughaftpflichtgesetzes, BGBl. Nr. 48/1959, in der geltenden Fassung.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40016080","since":"2001-01-19"} -->
+<!-- {"label":"§ 45","id":"NOR40204130","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
-§ 45. Für Sachschäden einschließlich des Schadens an mitgeführtem Handgepäck haftet das Unternehmen dem Fahrgast nach denselben Vorschriften, jedoch bei leicht fahrlässig verursachten Schäden nur bis zum Höchstbetrag von 200 Euro (2 752 S) je Ereignis.
+§ 45. Für Sachschäden einschließlich des Schadens an mitgeführtem Handgepäck und ordnungsgemäß aufgegebenem Reisegepäck haftet das Unternehmen dem Fahrgast nach denselben Vorschriften, bei einem durch einen Unfall verursachten Verlust oder einer Beschädigung von Handgepäck oder Reisegepäck, soweit den Unternehmer nur eine verschuldensunabhängige Haftung oder eine Haftung für leichtes Verschulden trifft, bis zu einem Höchstbetrag von 1200 Euro je Gepäckstück, bei einer Wegstrecke von weniger als 250 km jedoch nur bis zu einem Höchstbetrag von 200 Euro.
+(2) Rollstühle und andere Mobilitätshilfen sind von der Bestimmung des Absatz 1 ausgenommen. Diese müssen ungeachtet der Ursache für die Beschädigung, die Zerstörung oder den Verlust stets zum Wiederbeschaffungswert ersetzt werden oder die faktisch anfallenden Reparaturkosten übernommen werden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40016081","since":"2001-01-19"} -->
+<!-- {"label":"§ 46","id":"NOR40204131","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
-§ 46. Für ordnungsgemäß aufgegebenes Reisegepäck haftet das Unternehmen bei leicht fahrlässig verursachten Schäden, unbeschadet des letzten Satzes, je Gepäckstück ohne Rücksicht auf dessen Gewicht bis zum Höchstbetrag von 200 Euro (2 752 S). Ersetzt wird bis zu diesem Höchstbetrag für Verlust, Minderung oder Beschädigung der gemeine Wert oder, wenn dieser nicht feststellbar ist, der erlittene Schaden.
+§ 46. Das Unternehmen übernimmt keine Gewähr für die Durchführung der fahrplanmäßigen Fahrt und haftet nicht für Schäden, die durch Verspätung oder durch den Ausfall von Fahrten entstehen. Die Bestimmungen der Verordnung (EU) Nr. 181/2011 bleiben unberührt.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40016082","since":"2001-01-19"} -->
+<!-- {"label":"§ 47","id":"NOR40204132","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
-§ 47. Das Unternehmen übernimmt keine Gewähr für die Durchführung der fahrplanmäßigen Fahrt. Insbesondere haftet das Unternehmen nicht für Schäden, die durch Verspätung oder durch den Ausfall von Fahrten entstehen.
+**Sprachliche Gleichbehandlung**
+§ 47. Soweit sich die in dieser Verordnung verwendeten Bezeichnungen auf natürliche Personen beziehen gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40135013","since":"2012-01-01","amended_by":"BGBl. II Nr. 431/2011"} -->
+<!-- {"label":"Anl. 1","id":"NOR40204133","since":"2018-06-20","amended_by":"BGBl. II Nr. 129/2018"} -->
 
 **Anlage 1**
-**zu den Allgemeinen Beförderungsbedingungen für den Kraftfahrlinienverkehr Zusammenstellungder genehmigten Fahrpreisermäßigungen im Kraftfahrlinienverkehr**
+**zu den Allgemeinen Beförderungsbedingungen für den Kraftfahrlinienverkehr Zusammenstellung der genehmigten Fahrpreisermäßigungen im Kraftfahrlinienverkehr**
 **1. Kinder bis zum sechsten Lebensjahr**
 Je Begleitperson werden zwei Kinder bis zum vollendeten sechsten Lebensjahr unentgeltlich befördert, wenn für sie keine Sitzplätze beansprucht werden. Sofern ausreichend geeignete freie Sitzplätze vorhanden sind, dürfen sie diese jedoch unentgeltlich einnehmen.
 **2. Kinder vom sechsten bis zum fünfzehnten Lebensjahr**
 Kinder vom vollendeten sechsten bis zum vollendeten fünfzehnten Lebensjahr oder jüngere Kinder werden, wenn für sie Sitzplätze beansprucht werden, zum halben Fahrpreis befördert. Sofern ausreichend geeignete freie Sitzplätze vorhanden sind, dürfen diese jedoch von Kindern unter sechs Jahren unentgeltlich eingenommen werden.
 **3. Schüler, Lehrlinge bzw. Berufsschüler**
-- a) Ordentliche Schüler einer öffentlichen oder mit Öffentlichkeitsrecht ausgestatteten inländischen Schule oder bei Vorliegen einer schulbehördlichen Genehmigung einer gleichartigen Schule im grenznahen Gebiet des Auslandes, die günstiger zu erreichen ist als eine inländische Schule, sowie Schüler, die Schulen für den medizinisch-technischen Fachdienst, die allgemeine Gesundheits- und Krankenpflege, die Kinder- und Jugendlichenpflege oder die psychiatrische Gesundheits- und Krankenpflege besuchen, werden bis zum Ablauf des Schuljahres, in welchem sie das 26. Lebensjahr vollenden, zwischen dem Wohnort und dem Schulort auf Inlandstrecken zum halben Fahrpreis befördert.
-- b) Lehrlinge werden bis zum Ende des Lehrverhältnisses, längstens jedoch bis zum Ablauf des Berufsschuljahres, in welchem sie das 22. Lebensjahr vollenden, zwischen dem Wohnort oder der betrieblichen Ausbildungsstätte einerseits und der Berufsschule andererseits zum halben Fahrpreis befördert.
-Weiters werden Lehrlinge bis zum Ende des Lehrverhältnisses, längstens jedoch bis zum Ablauf des Lehrjahres, in welchem sie das 22. Lebensjahr vollenden, zwischen dem Wohnort und der betrieblichen Ausbildungsstätte zum halben Fahrpreis befördert. Beim Lösen einer Lehrlingswochenkarte (sechstägig) beträgt die Fahrpreisermäßigung 75%.
-- c) Die unter Punkt 3a) genannten Schüler sowie Berufsschüler bis zum Ablauf des Berufsschuljahres, in welchem sie das 26. Lebensjahr vollenden, werden gemäß § 30f Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, in der geltenden Fassung, gegen Ersatz des Fahrpreises durch den Bund vom Selbstbehalt abgesehen unentgeltlich zwischen Wohnort und Schulort befördert, wenn hierüber ein Vertrag zwischen dem Bund und dem Verkehrsunternehmen abgeschlossen wurde und
-- – für diese Schüler Familienbeihilfe gewährt oder ausbezahlt wird und
-- – sie einen Antrag auf Ausstellung eines Freifahrausweises sowie eine Schulbestätigung vorlegen.
-Für Schüler, die keine österreichischen Staatsbürger und auch keine Staatsbürger von Vertragsparteien des Übereinkommens über den Europäischen Wirtschaftsraum (EWR) sind, dürfen Freifahrausweise nur ausgestellt werden, wenn das zuständige Finanzamt auf dem Antrag auf Ausstellung eines Freifahrausweises bestätigt, dass für den betreffenden Schüler Familienbeihilfe bezogen wird.
-- d) Lehrlinge in einem gesetzlich anerkannten Lehrverhältnis werden bis zum Ende des Lehrverhältnisses, längstens jedoch bis zum Ablauf des 26. Lebensjahres gemäß § 30j Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, in der geltenden Fassung, gegen Ersatz des Fahrpreises durch den Bund vom Selbstbehalt abgesehen unentgeltlich zwischen Wohnung und der betrieblichen Ausbildungsstätte befördert, wenn hierüber ein Vertrag zwischen dem Bund und dem Verkehrsunternehmen abgeschlossen wurde und
-- – für diese Lehrlinge Familienbeihilfe bezogen wird und
-- – sie einen mit der Bestätigung ihres Lehrberechtigten versehenen Antrag auf Ausstellung eines Freifahrausweises vorlegen.
-Für die Geltungsdauer der in der FLAG-Novelle, BGBl. I Nr. 23/1999, enthaltenen Bestimmungen werden den Lehrlingen Personen gleichgestellt, welche Teilnehmer an Lehrgängen und Lehrlingsstiftungen nach dem Jugendausbildungs-Sicherungsgesetz (JASG) sind beziehungsweise welche nach der Berufsausbildungsgesetz-Novelle 1998 im Rahmen einer Vorlehre ausgebildet werden.
-Für Lehrlinge, die keine österreichischen Staatsbürger und auch keine Staatsbürger von Vertragsparteien des Übereinkommens über den Europäischen Wirtschaftsraum (EWR) sind, dürfen Freifahrausweise nur ausgestellt werden, wenn das zuständige Finanzamt auf dem Antrag auf Ausstellung eines Freifahrausweises bestätigt, dass für den betreffenden Lehrling Familienbeihilfe bezogen wird.
-- e) Schüler von Privatschulen werden bis zum Ablauf des Schuljahres, in dem sie das 26. Lebensjahr vollenden, zwischen dem Wohnort und dem Schulort zum halben Fahrpreis befördert.
-- f) Ordentlichen Hörern einer inländischen Universität kann bis zum Ablauf des Studienjahres, in welchem sie das 26. Lebensjahr vollenden, für Fahrten zwischen dem Wohnort und dem Universitätsort eine Fahrpreisermäßigung von 50% gewährt werden.
-- g) Behinderte Jugendliche, die zur Erlernung einer Fähigkeit in einer von Trägern der örtlichen Sozialhilfe geführten Institution ausgebildet werden, können für Fahrten zwischen diesen Ausbildungsstätten und ihrem Wohnort Lehrlingen hinsichtlich deren Fahrten zwischen Wohnort und der Lehrstelle gleichgestellt werden. Voraussetzung für den Erwerb der Fahrpreisbegünstigung ist das Vorlegen einer Bestätigung des Trägers der örtlichen Sozialhilfe, dass sich der Jugendliche in einem zeitlich (ein halbes Jahr bis drei Jahre) befristeten Ausbildungsverhältnis befindet und nach Abschluss des Ausbildungsverhältnisses über die Aneignung einer Fertigkeit eine Bescheinigung erhalten wird.
+  - a) Ordentliche Schüler einer öffentlichen oder mit Öffentlichkeitsrecht ausgestatteten inländischen Schule oder – bei Vorliegen einer schulbehördlichen Bewilligung – einer gleichartigen Schule im grenznahen Gebiet des Auslandes, die günstiger zu erreichen ist als eine inländische Schule, sowie Schüler, die Schulen für Gesundheits- und Krankenpflege oder eine Schule für medizinische Assistenzberufe besuchen, werden bis zum Ablauf des Schuljahres, in welchem sie das 24. Lebensjahr vollenden, zwischen dem Wohnort und dem Schulort auf Inlandstrecken zum halben Fahrpreis befördert.
+  - b) Lehrlinge werden bis zum Ende des Lehrverhältnisses, längstens jedoch bis zum Ablauf des Berufsschuljahres, in welchem sie das 24. Lebensjahr vollenden, zwischen dem Wohnort oder der betrieblichen Ausbildungsstätte einerseits und der Berufsschule andererseits zum halben Fahrpreis befördert. Weiters werden Lehrlinge bis zum Ende des Lehrverhältnisses, längstens jedoch bis zum Ablauf des Lehrjahres, in welchem sie das 24. Lebensjahr vollenden, zwischen dem Wohnort und der betrieblichen Ausbildungsstätte zum halben Fahrpreis befördert. Beim Lösen einer Lehrlingswochenkarte (sechstägig) beträgt die Fahrpreisermäßigung 75%.
+  - c) Die unter Punkt 3a) genannten Schüler sowie Berufsschüler werden bis zum Ablauf des Schuljahres, in welchem sie das 24. Lebensjahr vollenden, gemäß § 30f Abs. 1 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967, in der jeweils geltenden Fassung, gegen Ersatz des Fahrpreises durch den Bund – vom Selbstbehalt abgesehen – unentgeltlich zwischen Wohnort und Schulort befördert, wenn hierüber ein Vertrag zwischen dem Bund und dem Verkehrsunternehmen abgeschlossen wurde und für diese Schüler Familienbeihilfe gewährt oder ausbezahlt wird und sie einen Antrag auf Ausstellung eines Freifahrtsausweises sowie eine Schulbestätigung vorlegen oder gemäß § 30f Abs. 6 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967, in der geltenden Fassung, gegen Leistung einer Pauschalabgeltung durch den Bund – vom Selbstbehalt abgesehen – unentgeltlich zwischen Wohnort und Schulort befördert, wenn hierüber ein Vertrag zwischen dem Bund und der jeweiligen Verkehrsverbundorganisationsgesellschaft abgeschlossen wurde und für diese Schüler Familienbeihilfe gewährt oder ausbezahlt wird.
+  - d) Lehrlinge in einem anerkannten Lehrverhältnis werden bis zum Ende des Lehrverhältnisses, längstens jedoch bis zum Ablauf des 24. Lebensjahres gemäß § 30j Abs. 1 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967, in der jeweils geltenden Fassung, gegen Ersatz des Fahrpreises durch den Bund – vom Selbstbehalt abgesehen – unentgeltlich zwischen Wohnung und der betrieblichen Ausbildungsstätte befördert, wenn hierüber ein Vertrag zwischen dem Bund und dem Verkehrsunternehmen abgeschlossen wurde und für diese Lehrlinge Familienbeihilfe bezogen wird und sie einen mit der Bestätigung ihres Lehrberechtigten versehenen Antrag auf Ausstellung eines Freifahrausweises vorlegen oder gemäß §30j Abs. 3 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967, in der jeweils geltenden Fassung, gegen Leistung einer Pauschalabgeltung durch den Bund – vom Selbstbehalt abgesehen – unentgeltlich zwischen Wohnung und der betrieblichen Ausbildungsstätte befördert, wenn hierüber ein Vertrag zwischen dem Bund und der jeweiligen Verkehrsverbundorganisationsgesellschaft abgeschlossen wurde und für diese Lehrlinge Familienbeihilfe bezogen wird. Als Lehrlinge im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967, in der jeweils geltenden Fassung, gelten auch Personen, die eine Lehre mit verlängerter Lehrzeit gemäß § 8b Abs. 1 Berufsausbildungsgesetz-BAG, BGBl. Nr. 142/1969, absolvieren, Personen, die eine Teilqualifikation gemäß § 8b Abs. 2 Berufsausbildungsgesetz-BAG, BGBl. Nr. 142/1969, absolvieren, Personen, die gemäß § 8c Berufsausbildungsgesetz eine Ausbildung gemäß § 8b Abs. 1 oder Abs. 2 Berufsausbildungsgesetz-BAG, BGBl. Nr. 142/1969, in einer Ausbildungseinrichtung absolvieren und Personen, die in einem Lehrberuf in Ausbildungseinrichtungen gemäß § 30 oder § 30b Berufsausbildungsgesetz-BAG, BGBl. Nr. 142/1969, ausgebildet werden.
+  - e) Schüler von Privatschulen werden bis zum Ablauf des Schuljahres, in dem sie das 24. Lebensjahr vollenden, zwischen dem Wohnort und dem Schulort zum halben Fahrpreis befördert.
+  - f) Studierenden gemäß § 3 des Bundesgesetzes über die Gewährung von Studienbeihilfen (Studienförderungsgesetz 1992 – StudFG), BGBl. Nr. 305/1992, kann bis zum Ablauf des Studienjahres, in welchem sie das 26. Lebensjahr vollenden, für Fahrten zwischen dem Wohnort und dem Universitätsort eine Fahrpreisermäßigung von 50% gewährt werden.
+  - g) Jugendliche mit Behinderung bzw. mit Assistenzbedarf, die zur Erlernung einer Fähigkeit in einer von Trägern der örtlichen Sozialhilfe bzw. in einer von Trägern im Auftrag des Sozialministeriumservice geführten Institution ausgebildet werden, können für Fahrten zwischen diesen Ausbildungsstätten und ihrem Wohnort Lehrlingen hinsichtlich deren Fahrten zwischen Wohnort und der Lehrstelle gleichgestellt werden. Voraussetzung für den Erwerb der Fahrpreisbegünstigung ist das Vorlegen einer Bestätigung des Trägers, dass sich der Jugendliche in einem zeitlich (ein halbes Jahr bis drei Jahre) befristeten Ausbildungsverhältnis befindet und nach Abschluss des Ausbildungsverhältnisses über die Aneignung einer Fertigkeit eine Bescheinigung erhalten wird.
 **4. Fünf-Tage-Wochenkarte und Wochensichtkarte**
 - a) Fünf-Tage-Wochenkarten sind zum fünffachen Einzelfahrpreis an jedermann auszugeben und berechtigen im gewählten Streckenbereich zu zwei Fahrten täglich von Montag bis Freitag.
 - b) Wochensichtkarten sind zum sechsfachen Einzelfahrpreis an jedermann auszugeben und berechtigen im gewählten Streckenbereich zu beliebig vielen Fahrten innerhalb einer Kalenderwoche.
@@ -329,12 +328,15 @@ In bestimmten Verkehrsverbindungen kann an Mitglieder alpiner Vereine, die dem V
 **7. Mehrfahrtenkarte (Fahrscheinblock)**
 Mehrfahrtenkarten können für zwölf oder für sechs Fahrten zum zehnfachen bzw. fünffachen Fahrpreis ausgegeben werden; diese berechtigen auf der gewählten Strecke zu zwölf bzw. sechs Fahrten innerhalb der Geltungsstrecke. Die Mehrfahrtenkarte ist übertragbar und kann auch von mehreren Personen gleichzeitig benützt werden. Hiebei gelten zwei gemeinsam reisende Kinder vom vollendeten sechsten bis zum vollendeten fünfzehnten Lebensjahr als eine Person.
 **8. Fahrpreisermäßigung für Familien**
-Diese Fahrpreisermäßigung kann Eltern oder Elternteilen auf Grund eines von einem Kraftfahrlinienunternehmen ausgestellten Berechtigungsausweises gewährt werden, wenn der Familie mindestens zwei Kinder angehören, für die nach den Bestimmungen des Familienlastenausgleichsgesetzes 1967 in der geltenden Fassung Familienbeihilfe gezahlt wird, und mindestens drei dieser Familienmitglieder, unter denen sich zumindest ein Kind befinden muss, gemeinsam reisen. Den Eltern sind Stief-, Adoptiv- und Pflegeeltern, den Kindern Stief-, Adoptiv- und Pflegekinder gleichgestellt.
+Diese Fahrpreisermäßigung kann Eltern oder Elternteilen auf Grund eines von einem Kraftfahrlinienunternehmen ausgestellten Berechtigungsausweises gewährt werden, wenn der Familie mindestens ein Kind angehört, für das nach den Bestimmungen des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967, in der jeweils geltenden Fassung, Familienbeihilfe gezahlt wird, und mindestens zwei dieser Familienmitglieder, unter denen sich zumindest ein Kind befinden muss, gemeinsam reisen. Den Eltern sind Stief-, Adoptiv- und Pflegeeltern sowie in Partnerschaft lebende Elternteile, den Kindern Stief-, Adoptiv- und Pflegekinder gleichgestellt.“
 **9. Fahrpreisermäßigung für Senioren**
 (Anm.: aufgehoben durch BGBl. II Nr. 431/2011)
 **10. Fahrpreisermäßigung für Präsenzdiener**
 Wehrpflichtigen, die gemäß § 27 Wehrgesetz 1990 WG, BGBl. Nr. 305, einen Präsenzdienst leisten, kann eine 50%ige Fahrpreisermäßigung für eine Hin- und Rückfahrt gewährt werden.
 Die Berechtigung zur Inanspruchnahme der Fahrpreisermäßigung ist bei Verwendung der Wehrdienstausweiskarte mit der Aufschrift Wehrdienstausweis bis zu dem auf der Karte ersichtlichen Abrüstungsdatum, bei Verwendung des Wehrdienstbuches durch die Eintragung des jeweiligen Präsenzdienstes gegeben.
+**10a. Fahrpreisermäßigung für Zivildiener**
+Zivildienstpflichtigen, die gemäß §§ 8 und 21 Zivildienstgesetz 1986 – ZDG, BGBl. Nr. 679/1986, Zivildienst leisten, kann eine 50 %ige Fahrpreisermäßigung für eine Hin- und Rückfahrt gewährt werden.
+Die Berechtigung zur Inanspruchnahme der Fahrpreisermäßigung ist nach Vorweisen der „Zivildienstkarte“(§ 2 der Verordnung der Bundesministerin für Inneres über die Gestaltung und Tragweise des Zivildienstabzeichens für Zivildienstleistende, BGBl. II Nr. 340/2010) innerhalb des angegebenen Zuweisungsraumes (Gültigkeitsdauer) gegeben.
 **11. Schwerkriegsbeschädigte**
-Schwerkriegsbeschädigte, deren Erwerbsfähigkeit um mindestens 70% gemindert ist, werden gegen Vorweis des Schwerkriegsbeschädigtenausweises im Ortslinienverkehr einschließlich Begleiter oder Führhund unentgeltlich befördert. Den Schwerkriegsbeschädigten sind Inhaber von Opferausweisen gemäß Opferfürsorgegesetz und Schwerbeschädigte nach dem Heeresversorgungsgesetz gleichgestellt.
+Schwerkriegsbeschädigte, deren Erwerbsfähigkeit um mindestens 70% gemindert ist, werden gegen Vorweis des Schwerkriegsbeschädigtenausweises im Ortslinienverkehr einschließlich Begleiter oder Assistenzhund gemäß § 39a Bundesbehindertengesetz – BBG, BGBl. Nr. 283/1990, in der jeweils geltenden Fassung unentgeltlich befördert. Den Schwerkriegsbeschädigten sind Inhaber von Opferausweisen gemäß Opferfürsorgegesetz und Schwerbeschädigte nach dem Heeresversorgungsgesetz gleichgestellt.
 Unternehmen mit nicht mehr als durchschnittlich zehn Beschäftigten sind von der Verpflichtung zur unentgeltlichen Beförderung befreit.
