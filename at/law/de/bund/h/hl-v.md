@@ -13,7 +13,7 @@ language_status: "official"
 # Herkunftsländer-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40200421","since":"2018-02-15","amended_by":"BGBl. II Nr. 25/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40204135","since":"2018-06-21","amended_by":"BGBl. II Nr. 130/2018"} -->
 
 § 1. Als sichere Herkunftsstaaten gelten
 - 1. Bosnien und Herzegowina;
@@ -30,13 +30,16 @@ language_status: "official"
 - 12. Georgien;
 - 13. Armenien;
 - 14. Ukraine;
-- 15. Benin.
+- 15. Benin;
+- 16. Senegal;
+- 17. Sri Lanka.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40200422","since":"2018-02-15","amended_by":"BGBl. II Nr. 25/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40204136","since":"2018-06-21","amended_by":"BGBl. II Nr. 130/2018"} -->
 
 § 2. (1) Diese Verordnung tritt mit 1. Juli 2009 in Kraft.
 (2) § 1 Z 7 in der Fassung der Verordnung der Bundesregierung, BGBl. II Nr. 428/2010, tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (3) Die Promulgationsklausel in der Fassung der Verordnung der Bundesregierung, BGBl. II Nr. 405/2013, tritt mit Ablauf des 31. Dezember 2013 in Kraft.
 (4) § 1 Z 3 und Z 8 bis 12 in der Fassung der Verordnung der Bundesregierung, BGBl. II Nr. 47/2016, treten mit Ablauf des Tages der Kundmachung in Kraft.
 (5) § 1 Z 13 bis 15 in der Fassung der Verordnung der Bundesregierung, BGBl. II Nr. 25/2018, tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(6) § 1 Z 16 und 17 in der Fassung der Verordnung der Bundesregierung, BGBl. II Nr. 130/2018, tritt mit Ablauf des Tages der Kundmachung in Kraft.
