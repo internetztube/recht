@@ -1674,7 +1674,7 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 (6) Nähere Bestimmungen zur Einhebung des Studienbeitrages sind durch eine Verordnung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung festzulegen (Studienbeitragsverordnung).
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40202288","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 92","id":"NOR40202287","since":"2018-06-30","amended_by":"BGBl. I Nr. 31/2018"} -->
 
 **Erlass und Rückerstattung des Studienbeitrages**
 § 92. (1) Der Studienbeitrag ist ordentlichen Studierenden insbesondere zu erlassen
@@ -1683,7 +1683,7 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 - 3. wenn die von ihnen zuletzt besuchte ausländische postsekundäre Bildungseinrichtung mit der österreichischen Universität ein Partnerschaftsabkommen abgeschlossen hat, welches auch den gegenseitigen Erlass des Studienbeitrages vorsieht;
 - 3a. wenn sie Staatsangehörige von in der Studienbeitragsverordnung festgelegten Staaten sind, wobei sich die Festlegung an den „Least Developed Countries“ gemäß der „DAC List of ODA Recipients“ zu orientieren hat, welche vom Ausschuss für Entwicklungshilfe (kurz DAC) der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) erstellt wird;
 - 4. welche die Voraussetzungen gemäß § 91 Abs. 1 erfüllen, auch bei Überschreitung des in Abs. 1 festgelegten Zeitraumes für Semester, in denen sie nachweislich mehr als zwei Monate durch Krankheit oder Schwangerschaft bzw. durch Kinderbetreuungspflichten von Kindern bis zum 7. Geburtstag oder einem allfälligen späteren Schuleintritt oder durch andere gleichartige Betreuungspflichten am Studium gehindert waren;
-- 5. Studierenden, die die Voraussetzungen gemäß § 91 Abs. 1 erfüllen, auch bei Überschreitung des in Abs. 1 festgelegten Zeitraumes, wenn sie im Kalenderjahr vor dem jeweiligen Semesterbeginn durch eine Erwerbstätigkeit in Anspruch genommen waren, durch die sie ein Jahreseinkommen zumindest in der Höhe des 14-fachen Betrages gem. § 5 Abs. 2 ASVG in der jeweils geltenden Fassung erzielt haben. Die Träger der Sozialversicherung haben zu diesem Zweck den Universitäten auf Anfrage die für das Kalenderjahr vor dem jeweiligen Semesterbeginn vorliegenden Daten der betroffenen Studierenden über die Erwerbstätigkeit und die Beitragsgrundlagen im automationsunterstützten Datenverkehr über den Hauptverband (§ 31 ASVG) zu übermitteln.
+(Anm.: Z 5 aufgehoben durch VfGH, BGBl. I Nr. 11/2017)
 - 6. welche die Voraussetzungen gemäß § 91 Abs. 1 erfüllen, auch bei Überschreitung des in Abs. 1 festgelegten Zeitraumes, wenn eine Behinderung nach bundesgesetzlichen Vorschriften mit mindestens 50 % festgestellt ist;
 - 7. wenn sie im vergangenen Semester Studienbeihilfe gemäß dem Studienförderungsgesetz 1992, BGBl. Nr. 305/1992, bezogen haben oder im laufenden Semester beziehen.
 (2) Über den Antrag auf Erlass des Studienbeitrages entscheidet das Rektorat. Dem Antrag sind die für die Entscheidung erforderlichen Nachweise beizufügen.
