@@ -38,7 +38,7 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
 (3) Bei jenen Instituten und gruppenangehörigen Unternehmen, die gemäß Art. 2 der Verordnung (EU) Nr. 806/2014 zur Festlegung einheitlicher Vorschriften und eines einheitlichen Verfahrens für die Abwicklung von Kreditinstituten und bestimmten Wertpapierfirmen im Rahmen eines einheitlichen Abwicklungsmechanismus und eines einheitlichen Abwicklungsfonds sowie zur Änderung der Verordnung (EU) 1093/2010, ABl. Nr. L 225 vom 30.07.2014, S. 1, in den Anwendungsbereich dieser Verordnung fallen, sind die Vorschriften dieses Gesetzes nur insoweit anzuwenden, als die Vorschriften dieser Verordnung nicht anzuwenden sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40195709","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40203212","since":"2018-06-30","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
@@ -97,6 +97,7 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
 - 47. Gruppenabwicklungskonzept: ein gemäß § 142 für die Zwecke einer Gruppenabwicklung ausgearbeiteter Plan;
 - 48. Abwicklungskollegium: ein gemäß § 134 eingerichtetes Kollegium, das die in § 134 genannten Aufgaben wahrnimmt;
 - 49. Schuldtitel gemäß § 58 Abs. 1 Z 7 und 10: Anleihen und andere Formen übertragbarer Schuldinstrumente, Instrumente, mit denen eine Schuld begründet oder anerkannt wird, und Instrumente, die einen Anspruch auf den Erwerb von Schuldtiteln begründen;
+- 49a. Schuldtitel gemäß § 131: Anleihen und andere Formen übertragbarer Schuldtitel und Instrumente, mit denen eine Schuld begründet oder anerkannt wird;
 - 50. Mutterinstitut in einem Mitgliedstaat: ein Mutterinstitut in einem Mitgliedstaat gemäß Art. 4 Abs. 1 Nr. 28 der Verordnung (EU) Nr. 575/2013;
 - 51. EU-Mutterinstitut: ein EU-Mutterinstitut gemäß Art. 4 Abs. 1 Nr. 29 der Verordnung (EU) Nr. 575/2013;
 - 52. Eigenmittelanforderungen: die Anforderungen gemäß den Art. 92 bis 98 der Verordnung (EU) Nr. 575/2013;
@@ -1545,7 +1546,7 @@ Kommt die Umwandlung gemäß Z 2 lit. b zur Anwendung, hat die Abwicklungsbehör
 (5) Hat die FMA die Prüfung nach Maßgabe des Abs. 4 zum Zeitpunkt der Anwendung des Instruments der Gläubigerbeteiligung oder des Instruments der Beteiligung von Inhabern relevanter Kapitalinstrumente nicht abgeschlossen, ist § 75 Abs. 8 auf jeglichen Erwerb und jegliche Erhöhung einer qualifizierten Beteiligung durch einen Erwerber, die sich aufgrund der Anwendung des Instruments der Gläubigerbeteiligung oder der Umwandlung der Kapitalinstrumente ergeben, anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40167038","since":"2015-01-01"} -->
+<!-- {"label":"§ 90","id":"NOR40203214","since":"2018-06-30","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Abfolge der Herabschreibung und Umwandlung (Verlusttragungskaskade)**
 § 90. (1) Bei der Anwendung des Instruments der Gläubigerbeteiligung hat die Abwicklungsbehörde folgende Anforderungen einzuhalten:
@@ -1553,7 +1554,7 @@ Kommt die Umwandlung gemäß Z 2 lit. b zur Anwendung, hat die Abwicklungsbehör
 - 2. wenn die Herabsetzung gemäß Z 1 insgesamt die Summe der Beträge gemäß § 89 Abs. 3 Z 2 und 3 unterschreitet, ist der Nennwert der Instrumente des zusätzlichen Kernkapitals im erforderlichen Umfang und in den Grenzen ihrer Kapazität herabzusetzen;
 - 3. wenn die Wertminderung gemäß Z 1 und 2 insgesamt die Summe der Beträge gemäß § 89 Abs. 3 Z 2 und 3 unterschreitet, ist der Nennwert der Instrumente des Ergänzungskapitals im erforderlichen Umfang und in den Grenzen ihrer Kapazität herabzusetzen;
 - 4. wenn die Wertminderung von Anteilen oder anderen Eigentumstiteln und relevanten Kapitalinstrumenten gemäß Z 1 bis 3 insgesamt die Summe der Beträge gemäß § 89 Abs. 3 Z 2 und 3 unterschreitet, ist der Nennwert nachrangiger Verbindlichkeiten, bei denen es sich nicht um zusätzliches Kernkapital oder Ergänzungskapital handelt, im Einklang mit der Rangfolge der Forderungen im Rahmen eines Konkursverfahrens im erforderlichen Umfang herabzusetzen, sodass sich zusammen mit der Herabschreibung gemäß Z 1 bis 3 die Summe der gemäß § 89 Abs. 3 Z 2 und 3 genannten Beträge ergibt;
-- 5. wenn die Wertminderung von Anteilen oder anderen Eigentumstiteln, relevanten Kapitalinstrumenten und berücksichtigungsfähigen Verbindlichkeiten gemäß Z 1 bis 4 insgesamt die Summe der Beträge gemäß § 89 Abs. 3 Z 2 und 3 unterschreitet, ist der Nennwert der restlichen gemäß § 86 berücksichtigungsfähigen Verbindlichkeiten oder der bei diesen noch ausstehenden Restbetrag entsprechend der Rangfolge der Forderungen im Rahmen eines Konkursverfahrens, einschließlich der Rangfolge der Einlagen gemäß § 131, im erforderlichen Umfang herabzusetzen, sodass sich zusammen mit der Herabschreibung gemäß Z 1 bis 4 die Summe der gemäß § 89 Abs. 3 Z 2 und 3 genannten Beträge ergibt.
+- 5. wenn die Wertminderung von Anteilen oder anderen Eigentumstiteln, relevanten Kapitalinstrumenten und berücksichtigungsfähigen Verbindlichkeiten gemäß Z 1 bis 4 insgesamt die Summe der Beträge gemäß § 89 Abs. 3 Z 2 und 3 unterschreitet, ist der Nennwert der restlichen gemäß § 86 berücksichtigungsfähigen Verbindlichkeiten oder der bei diesen noch ausstehenden Restbetrag entsprechend der Rangfolge der Forderungen im Rahmen eines Konkursverfahrens, einschließlich der Rangfolge gemäß § 131, im erforderlichen Umfang herabzusetzen, sodass sich zusammen mit der Herabschreibung gemäß Z 1 bis 4 die Summe der gemäß § 89 Abs. 3 Z 2 und 3 genannten Beträge ergibt.
 (2) Bei der Anwendung der Herabschreibungs- und Umwandlungsbefugnisse durch die Abwicklungsbehörde hat sie die gemäß § 89 Abs. 3 Z 2 und 3 ausgedrückten Verluste gleichmäßig den Anteilen oder anderen Eigentumstiteln und berücksichtigungsfähigen Verbindlichkeiten des gleichen Rangs zuzuweisen, indem sie den Nennwert dieser Anteile oder anderen Eigentumstitel und berücksichtigungsfähigen Verbindlichkeiten oder den in Bezug auf diese noch ausstehenden Restbetrag im gleichen Umfang proportional zu ihrem Wert herabsetzt; es sei denn, eine unterschiedliche Zuweisung von Verlusten auf Verbindlichkeiten gleichen Rangs ist aufgrund der gemäß § 86 Abs. 4 genannten Umstände zulässig. Dies gilt unbeschadet der Möglichkeit, dass Verbindlichkeiten, die gemäß § 86 Abs. 4 von einer Gläubigerbeteiligung ausgeschlossen wurden, eine günstigere Behandlung als berücksichtigungsfähige Verbindlichkeiten erfahren, die im Rahmen eines Konkursverfahrens den gleichen Rang haben.
 
 ## § 91
@@ -2218,17 +2219,27 @@ und diesem einen begründeten Vorschlag zur weiteren Vorgehensweise zu unterbrei
 (8) Erträge oder sonstige Vorteile, die sich aus der Inanspruchnahme der Gruppenabwicklungsfinanzierungsmechanismen ergeben, sind von der Abwicklungsbehörde allen nationalen Abwicklungsfinanzierungsmechanismen entsprechend ihren gemäß Abs. 2 festgelegten Beiträgen zur Finanzierung der Abwicklung zuzuteilen.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40174411","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
+<!-- {"label":"§ 131","id":"NOR40203217","since":"2018-06-30","amended_by":"BGBl. I Nr. 37/2018"} -->
 
-**Rang der Einlagen in der Insolvenzrangfolge**
-§ 131. (1) Folgende Forderungen haben im Konkursverfahren denselben Rang, der höher ist als der Rang von Forderungen von nicht abgesicherten und nicht bevorzugten Gläubigern:
-- 1. der Teil erstattungsfähiger Einlagen von natürlichen Personen, Kleinstunternehmen und kleinen und mittleren Unternehmen, der die gedeckten Einlagen gemäß § 7 Abs. 1 Z 5 ESAEG überschreitet;
+**Rang in der Insolvenzrangfolge**
+§ 131. (1) Folgende Forderungen haben im Konkursverfahren denselben Rang, der höher ist als der Rang von Forderungen von nicht abgesicherten Gläubigern:
+- 1. der Teil erstattungsfähiger Einlagen von natürlichen Personen, Kleinstunternehmen und kleinen und mittleren Unternehmen, der die gesicherten Einlagen überschreitet;
 - 2. Einlagen, die als erstattungsfähige Einlagen von natürlichen Personen, Kleinstunternehmen und kleinen und mittleren Unternehmen gelten würden, wenn sie nicht auf Zweigstellen von Instituten mit Sitz in der Union zurückgehen würden, die sich außerhalb der Union befinden.
 (2) Folgende Forderungen haben im Konkursverfahren denselben Rang, der höher als der Rang gemäß Abs. 1 ist:
-- 1. gesicherte Einlagen;
+- 1. gesicherte Einlagen,
 - 2. Einlagensicherungseinrichtungen, die im Fall der Insolvenz in die Rechte und Pflichten der gesicherten Einleger eintreten.
-(3) Innerhalb des gleichen Ranges sind die Forderungen verhältnismäßig zu befriedigen.
-(4) Die Forderungsanmeldung braucht keine Angabe der Rangordnung zu enthalten.
+(3) Bei Unternehmen gemäß § 1 Abs. 1 Z 1 bis 4 nehmen gewöhnliche unbesicherte Forderungen im Konkursverfahren einen höheren Rang ein als unbesicherte Forderungen aus Schuldtiteln, die folgende Voraussetzungen erfüllen:
+- 1. die ursprüngliche vertragliche Laufzeit der Schuldtitel beträgt mindestens ein Jahr;
+- 2. die Schuldtitel beinhalten keine eingebetteten Derivate und sind selbst keine Derivate;
+- 3. in den einschlägigen Vertragsunterlagen und gegebenenfalls dem Prospekt im Zusammenhang mit der Emission wird explizit auf den niedrigeren Rang gemäß diesem Absatz hingewiesen.
+(4) Unbesicherte Forderungen aus Schuldtiteln, die die Voraussetzungen gemäß Abs. 3 Z 1 bis 3 erfüllen, haben im Konkursverfahren einen höheren Rang als Forderungen aus in § 90 Abs. 1 Z 1 bis 4 genannten Instrumenten.
+(5) Für den im Konkursverfahren vorgesehenen Rang von unbesicherten Forderungen aus Schuldtiteln, die von den Unternehmen gemäß § 1 Abs. 1 Z 1 bis 4 vor dem 30. Juni 2018 ausgegeben wurden, sind die bundesgesetzlichen Bestimmungen über das Konkursverfahren in der am 31. Dezember 2016 geltenden Fassung anzuwenden.
+(6) Für die Zwecke von Abs. 3 Z 2 sind
+- 1. Schuldtitel mit variabler Verzinsung, die sich aus einem in großem Umfang genutzten Referenzsatz herleiten, oder
+- 2. nicht auf die Landeswährung des Emittenten lautende Schuldtitel, soweit Hauptforderung, Rückzahlung und Zinsen auf dieselbe Währung lauten,
+nicht allein wegen der in Z 1 oder Z 2 dieses Absatzes genannten Merkmale als Schuldtitel, die eingebettete Derivate umfassen, zu behandeln.
+(7) Innerhalb des gleichen Ranges sind die Forderungen verhältnismäßig zu befriedigen.
+(8) Die Forderungsanmeldung braucht keine Angabe der Rangordnung zu enthalten.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40174412","since":"2015-08-15","amended_by":"BGBl. I Nr. 117/2015"} -->
