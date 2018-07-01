@@ -590,7 +590,7 @@ in den Ausschuss zu wählen sind.
 **Erlöschung der Rechtsanwaltschaft.**
 § 34. (1) Die Berechtigung zur Ausübung der Rechtsanwaltschaft erlischt
 - 1. bei Verlust der österreichischen Staatsbürgerschaft,
-(Anm.: Z 2 tritt mit 1.7.2018 in Kraft)
+- 2. mit dem Beginn einer gesetzlichen Vertretung im Sinn des § 1034 ABGB,
 - 3. bei Verzicht,
 - 4. bei rechtskräftiger Eröffnung eines Insolvenzverfahrens oder dessen rechtskräftiger Nichteröffnung mangels kostendeckenden Vermögens,
 - 5. aufgrund eines rechtskräftigen Disziplinarerkenntnisses auf Streichung von der Liste oder
