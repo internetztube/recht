@@ -417,8 +417,8 @@ language_status: "official"
 <!-- {"label":"§ 147","id":"NOR40193042","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 147. (1) Steht zum Zeitpunkt der Anerkennung bereits die Vaterschaft eines anderen Mannes fest, so wird das Anerkenntnis erst rechtswirksam, sobald mit allgemein verbindlicher Wirkung festgestellt ist, dass der andere Mann nicht der Vater des betreffenden Kindes ist.
-(2) Ein zu einem Zeitpunkt, zu dem die Abstammung des Kindes von einem anderen Mann feststand, abgegebenes Vaterschaftsanerkenntnis wird jedoch rechtswirksam, wenn das Kind dem Anerkenntnis in öffentlicher oder öffentlich beglaubigter Urkunde zustimmt. Ist das Kind nicht eigenberechtigt, so wird das Anerkenntnis überdies nur rechtswirksam, wenn die einsichts- und urteilsfähige Mutter selbst den Anerkennenden in der genannten Form als Vater bezeichnet. Das Anerkenntnis wirkt ab dem Zeitpunkt seiner Erklärung, sofern die über diese Erklärung sowie über die Zustimmung zum Anerkenntnis und, falls erforderlich, über die Bezeichnung des Anerkennenden als Vater errichteten Urkunden oder ihre öffentlich-beglaubigten Abschriften dem Standesbeamten zukommen.
-(3) Der Mann, der als Vater feststand, oder die Mutter, sofern sie einsichts- und urteilsfähig sowie am Leben ist und nicht nach Abs. 2 den Anerkennenden als Vater bezeichnet hat, kann gegen das Anerkenntnis bei Gericht Widerspruch erheben. § 146 gilt entsprechend.
+(2) Ein zu einem Zeitpunkt, zu dem die Abstammung des Kindes von einem anderen Mann feststand, abgegebenes Vaterschaftsanerkenntnis wird jedoch rechtswirksam, wenn das Kind dem Anerkenntnis in öffentlicher oder öffentlich beglaubigter Urkunde zustimmt. Ist das Kind minderjährig, so wird das Anerkenntnis überdies nur rechtswirksam, wenn die entscheidungsfähige Mutter selbst den Anerkennenden in der genannten Form als Vater bezeichnet. Das Anerkenntnis wirkt ab dem Zeitpunkt seiner Erklärung, sofern die über diese Erklärung sowie über die Zustimmung zum Anerkenntnis und, falls erforderlich, über die Bezeichnung des Anerkennenden als Vater errichteten Urkunden oder ihre öffentlich-beglaubigten Abschriften dem Standesbeamten zukommen.
+(3) Der Mann, der als Vater feststand, oder die Mutter, sofern sie entscheidungsfähig sowie am Leben ist und nicht nach Abs. 2 den Anerkennenden als Vater bezeichnet hat, kann gegen das Anerkenntnis bei Gericht Widerspruch erheben. § 146 gilt entsprechend.
 (4) Für die Zustimmung des minderjährigen Kindes ist der Kinder- und Jugendhilfeträger gesetzlicher Vertreter des Kindes.
 
 ## § 148
@@ -769,11 +769,11 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 <!-- {"label":"§ 196","id":"NOR40193043","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 196. (1) Ein Recht auf Anhörung haben:
-- 1. das nicht eigenberechtigte Wahlkind ab dem vollendeten fünften Lebensjahr, außer es hat bereits seit diesem Zeitpunkt beim Annehmenden gelebt;
+- 1. das nicht entscheidungsfähige minderjährige Wahlkind;
 - 2. die Eltern des volljährigen Wahlkindes;
 - 3. die Pflegeeltern oder der Leiter des Heimes, in dem sich das Wahlkind befindet;
 - 4. der Kinder- und Jugendhilfeträger.
-(2) Das Anhörungsrecht eines im Abs. 1 genannten Berechtigten entfällt, wenn er als gesetzlicher Vertreter des Wahlkindes den Annahmevertrag geschlossen hat; ferner, wenn er nicht oder nur mit unverhältnismäßigen Schwierigkeiten gehört werden könnte.
+(2) Das Anhörungsrecht des in Abs. 1 genannten Wahlkindes entfällt, wenn es zu einer Äußerung nicht nur vorübergehend unfähig ist oder durch die Anhörung dessen Wohl gefährdet wäre. Das Anhörungsrecht eines sonstigen im Abs. 1 genannten Berechtigten entfällt, wenn er als gesetzlicher Vertreter des Wahlkindes den Annahmevertrag geschlossen hat; ferner, wenn er nicht oder nur mit unverhältnismäßigen Schwierigkeiten gehört werden könnte.
 
 ## § 197
 <!-- {"label":"§ 197","id":"NOR40154952","since":"2013-08-01","amended_by":"BGBl. I Nr. 179/2013"} -->
@@ -857,8 +857,8 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 ## § 207
 <!-- {"label":"§ 207","id":"NOR40193044","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Aufgaben des Jugendwohlfahrtsträgers**
-§ 207. Wird ein minderjähriges Kind im Inland gefunden und sind dessen Eltern unbekannt, so ist kraft Gesetzes der Kinder- und Jugendhilfeträger mit der Obsorge betraut. Dies gilt für den Bereich der Vermögensverwaltung und der Vertretung auch, wenn ein Kind im Inland geboren wird und in diesem Bereich kein Elternteil mit der Obsorge betraut ist.
+**Aufgaben des Kinder- und Jugendhilfeträgers**
+§ 207. Wird ein minderjähriges Kind im Inland gefunden und sind dessen Eltern unbekannt, so ist kraft Gesetzes der Kinder- und Jugendhilfeträger mit der Obsorge betraut. Dies gilt für den Bereich der Vermögensverwaltung und der Vertretung auch, wenn ein Kind im Inland geboren wird und dessen unverheiratete Mutter minderjährig ist.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40193002","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->

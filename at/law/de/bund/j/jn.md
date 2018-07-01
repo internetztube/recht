@@ -951,7 +951,7 @@ Die Vereinbarung muß urkundlich nachgewiesen werden; eine sonstige Voraussetzun
 ## § 109b
 <!-- {"label":"§ 109b","id":"NOR40194099","since":"2018-07-01","amended_by":"BGBl. I Nr. 130/2017"} -->
 
-§ 109b. Für die Anerkennung und Vollstreckbarerklärung ausländischer Entscheidungen über die Obsorge und die persönlichen Kontakte, die Sachwalterschaft für behinderte Personen (§ 131a Abs. 2 AußStrG) und ausländischer Maßnahmen zum Schutz eines Erwachsenen (§ 131a Abs. 3 AußStrG) ist das in § 109 bezeichnete Bezirksgericht zuständig, soweit nicht nach Völkerrecht oder in Rechtsakten der Europäischen Union anderes bestimmt ist.
+§ 109b. Für die Anerkennung und Vollstreckbarerklärung ausländischer Entscheidungen über die Obsorge und die persönlichen Kontakte, zum Schutz eines Erwachsenen (§ 131a Z 1 AußStrG) und ausländischer Maßnahmen zum Schutz eines Erwachsenen (§ 131a Z 2 AußStrG) ist das in § 109 bezeichnete Bezirksgericht zuständig, soweit nicht nach Völkerrecht oder in Rechtsakten der Europäischen Union anderes bestimmt ist.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR40192659","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
