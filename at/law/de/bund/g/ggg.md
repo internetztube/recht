@@ -404,7 +404,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40195988","since":"2018-01-01","amended_by":"BGBl. I Nr. 130/2017"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40195990","since":"2018-07-01","amended_by":"BGBl. I Nr. 130/2017"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -412,7 +412,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 **I. Zivilprozesse**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 1 | I. Pauschalgebühren in zivilgerichtlichen Verfahren erster Instanz bei einem Wert des Streitgegenstandes |
-| bis | 150 Euro | 23 Euro, |
+| bis | 150 Euro | 23 Euro |
 | über | 150 Euro bis | 300 Euro | 45 Euro |
 | über | 300 Euro bis | 700 Euro | 64 Euro |
 | über | 700 Euro bis | 2 000 Euro | 107 Euro |
@@ -529,7 +529,7 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 **Anmerkungen**
 1. Protokolle, wenn sie die Stelle einer Eingabe vertreten, unterliegen der Eingabengebühr nach Tarifpost 5 Z I.
 1a. Die Pauschalgebühr nach Z I lit. b ist für jeden Schriftsatz eines Gläubigers zu entrichten, der eine Forderungsanmeldung enthält; dies gilt auch für Schriftsätze, mit denen eine bereits angemeldete Forderung erhöht werden soll. Gläubiger von Unterhaltsforderungen minderjähriger Kinder trifft keine Gebührenpflicht nach Tarifpost 5 Z I lit. b. Für die Anmeldung einer Forderung nach § 220d Abs. 4 IO im Zuge einer Abstimmung über eine Zusicherung gemäß Art. 36 Abs. 5 EuInsVO ist keine Gebühr nach Z I lit. b zu entrichten.
-2. Neben den Eingabengebühren nach Tarifpost 5 sind mit Ausnahme der in der Tarifpost 6 angeführten Gebühren keine weiteren Gerichtsgebühren zu entrichten.
+2. Neben den Eingabengebühren nach Tarifpost 5 sind mit Ausnahme in der Tarifpost 6 angeführten Gebühren keine weiteren Gerichtsgebühren zu entrichten.
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 6 | I. Pauschalgebühr: |
 | a) für das Insolvenzverfahren im Falle der Beendigung durch Schlussverteilung, der Beendigung durch gerichtliche Bestätigung des Sanierungs- oder Zahlungsplans, der Beendigung durch Einleitung des Abschöpfungsverfahrens oder der Beendigung mit Einverständnis der Gläubiger; | 15 vH der Entlohnung des Insolvenzverwalters nach §§ 82 bis 82c IO, mindestens jedoch 444 Euro |
@@ -550,8 +550,8 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 | a) für Verfahren über den Anspruch auf Unterhalt | 5 Promille vom Wert des durch Entscheidung oder Vergleich rechtskräftig bzw. rechtswirksam Zuerkannten |
 | b) für Verfahren über zumindest teilweise erfolglose Anträge auf Herabsetzung des Unterhalts | 14,40 Euro |
 | c) für Verfahren |
-| 1. über die Genehmigung von Rechtshandlungen volljähriger Pflegebefohlener (§ 167 Abs. 3 in Verbindung mit § 214 Abs. 2 und § 275 Abs. 3 ABGB) | 134 Euro |
-| 2. über die Bestätigung der Pflegschaftsrechnung volljähriger Pflegebefohlener (§ 137 AußStrG) | ein Viertel der Entschädigung, die der Person zuerkannt wird, der die Vermögens-verwaltung obliegt, mindestens jedoch 86 Euro |
+| 1. über die Genehmigung von Rechtshandlungen volljähriger schutzberechtigter Personen (§§ 258 Abs. 3 und 281 Abs. 3 ABGB) | 134 Euro |
+| 2. über die Bestätigung der Pflegschaftsrechnung volljähriger schutzberechtigter Personen (§ 137 AußStrG) | ein Viertel der Entschädigung, die der Person zuerkannt wird, der die Vermögensverwaltung obliegt, mindestens jedoch 86 Euro |
 | d) für Verfahren über Einwendungen nach den §§ 35 Abs. 2 und 36 Abs. 2 EO gegen Exekutionstitel in Unterhaltssachen und Unterhaltsvorschusssachen | 107 Euro |
 | II. Pflegschafts- und Unterhaltssachen zweiter Instanz |
 | Für Rekursverfahren gegen eine Entscheidung in einem Verfahren |
@@ -580,7 +580,7 @@ Minderjährige trifft in allen Instanzen keine Gebührenpflicht.
 (Anm.: Z 5 aufgehoben durch BGBl. I Nr. 156/2015
 6. Wird ein rechtskräftig zuerkannter (verglichener) Unterhaltsbetrag später herabgesetzt oder aberkannt, so findet eine Rückzahlung der Gebühren für die Entscheidungen, mit denen der Unterhalt früher festgesetzt wurde, nicht statt.
 (Anm.: Z 7 und 7a aufgehoben durch BGBl. I Nr. 156/2015
-8. Verfahren über die Bestätigung der Pflegschaftsrechnung sind auf Antrag der Partei gebührenfrei, wenn aus der Pflegschaftsrechnung als einziges Vermögen Sparguthaben bis zu 21 008 Euro ersichtlich sind und die ausgewiesenen jährlichen Einkünfte (§§ 229, 276 ABGB) 13 912 Euro nicht übersteigen.
+8. Verfahren über die Bestätigung der Pflegschaftsrechnung sind auf Antrag der Partei gebührenfrei, wenn aus der Pflegschaftsrechnung als einziges Vermögen Sparguthaben bis zu 21 008 Euro ersichtlich sind und die ausgewiesenen jährlichen Einkünfte § 276 Abs. 1 ABGB) 13 912 Euro nicht übersteigen.
 9. Die Gebühreneinnahmen aus Pflegschaftsverfahren nach Tarifpost 7 sind zur Förderung der Vereine im Sinne des § 1 VSPBG zu verwenden.
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 8 | B. Verfahren vor dem Verlassenschaftsgericht |
@@ -710,7 +710,7 @@ erworben werden.
 | 10. Aufsichtsratsmitglied | 51 Euro |
 | 11. Abwickler (Liquidator) | 64 Euro |
 | 12. Zugehörigkeit einer Genossenschaft zu einem Revisionsverband oder zu einer sonstigen Revisionseinrichtung oder Befreiung einer Genossenschaft von der Verbandspflicht; | 21 Euro |
-| 13. Sachwalter nach ABGB, gesetzlicher Vertreter, Vertreter der Verlassenschaft. | 8,80 Euro |
+| 13. gesetzlicher Vertreter und Vertreter der Verlassenschaft (§ 23 UGB). | 8,80 Euro |
 | II. Schiffsregister |
 | a) Pauschalgebühren für Eintragungen zum Erwerb einer Schiffshypothek | 1,2 vH vom Wert des Rechtes |
 | b) Pauschalgebühren für sonstige Eintragungen | 64 Euro |
@@ -785,7 +785,7 @@ Zu Z IV:
 | 2. Aufnahme von Testamenten, | die im Notariatstarifgesetz für die gleichen Amtshandlungen vorgesehenen Gebühren |
 | 3. Aufnahme von Wechsel- und Scheckprotesten, | die im Notariatstarifgesetz für die gleichen Amtshandlungen vorgesehenen Gebühren |
 | 4. Erteilung von Ausfertigungen, Auszügen, Abschriften oder Zeugnissen aus den im Notariatsarchiv befindlichen Akten; | die im Notariatstarifgesetz für die gleichen Amtshandlungen vorgesehenen Gebühren |
-| d) Aufnahme von Vorsorgevollmachten (§ 284f ABGB). | 92 Euro |
+| (Anm.: lit. d aufgehoben durch Art. 15, Z 4, BGBl. I Nr. 59/2017) |
 **Anmerkungen**
 1. Die Gebühr für die Beglaubigung einer Unterschrift auf einer Urkunde wird nach dem Wert des Gegenstandes ohne Abzug von Schulden, Barauslagen und Gebühren bemessen. Nebengebühren sind aber bei Bestimmung des Wertes des Gegenstandes nicht zu berücksichtigen.
 2. Bei der Beglaubigung von Unterschriften auf einer Schuld- und Pfandbestellungsurkunde ist der Berechung der Beglaubigungsgebühr nach Tarifpost 11 lit. a Z 1 der Nennbetrag (Höchstbetrag) zugrunde zu legen; die Nebengebührensicherstellung bleibt hiebei unberücksichtigt.
@@ -832,7 +832,7 @@ Zu Z IV:
 | i) in Verfahren nach dem § 106b AußStrG nach Ablauf der ersten fünf Monate ab Beauftragung der Familiengerichtshilfe als Besuchsmittler: |
 | (Anm.: Z 1 aufgehoben durch BGBl. I Nr. 19/2015) |
 | 2. für jede weiteren begonnenen drei Monate Verfahrensdauer bis zum Abschluss der Tätigkeit des Besuchsmittlers den Parteien gegenüber | 221 Euro je Partei |
-| j) sonstige Anträge in außerstreitigen Verfahren, ausgenommen die in der Anmerkung 11 genannten Verfahren | 256 Euro |
+| j) sonstige Anträge in außerstreitigen Verfahren, ausgenommen die in der Anmerkung 11 genannten Verfahren. | 256 Euro |
 **Anmerkungen**
 1. Neben den Pauschalgebühren nach den Tarifposten 12 und 12a sind – mit Ausnahme der in der Anmerkung 3 erwähnten Gebühr für die Vereinbarung nach § 55a Abs. 2 EheG sowie der in der Anmerkung 3b festgelegten Vergleichsgebühr und der in Anmerkung 2a zur Tarifpost 1 vorgesehenen Vergleichsgebühr – keine weiteren Gerichtsgebühren zu entrichten.
 2. Die Pauschalgebühr nach Tarifpost 12 lit. a Z 1 ist für einen Antrag nach § 98 EheG nicht zu entrichten, wenn dieser in einem Verfahren über die Scheidung einer Ehe nach § 55a EheG gestellt wird.
@@ -854,7 +854,7 @@ Zu Z IV:
   - d) Verfahren über die Annahme minderjähriger Wahlkinder an Kindesstatt und zur Anerkennung solcher ausländischen Entscheidungen,
   - e) Verfahren über die Regelung der Obsorge und der persönlichen Kontakte (§§ 104 ff AußStrG),
   - f) Verfahren nach dem Haager Kindesentführungsübereinkommen (§§ 111a ff AußStrG),
-  - g) Verfahren über die Sachwalterschaft,
+  - g) Erwachsenenschutzverfahren (§§ 116a ff AußStrG),
   - k) Verfahren über die Erklärung der Ehemündigkeit nach § 1 Abs. 2 EheG.
 **IVa. Rechtsmittel betreffend sonstige Geschäfte des außerstreitigen Verfahrens**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
@@ -943,7 +943,7 @@ Zu Z IV:
 - d) die Bestätigung der Vollstreckbarkeit auf der Ausfertigung des Exekutionstitels;
 - e) bis zu zwei Abschriften eines Protokolls für jede der Parteien;
 - f) Amtsbestätigungen, die dem Insolvenzverwalter erteilt werden;
-- g) Amtsbestätigungen, die in Pflegschafts- und Sachwalterschaftssachen sowie in Verlassenschaftssachen, in denen von Amts wegen keine Verlassenschaftsabhandlung stattfindet, ausgestellt werden.
+- g) Amtsbestätigungen, die in Pflegschaftsverfahren und in Verlassenschaftssachen, in denen von Amts wegen keine Verlassenschaftsabhandlung stattfindet, ausgestellt werden.
 4. Für gerichtlich beglaubigte oder nicht beglaubigte Abschriften, die für einen bestimmten Zweck gebührenfrei erteilt werden, sind die Gebühren nachträglich zu entrichten, wenn die Abschrift zu einem anderen Zweck verwendet wird. Die Befreiung und ihr Grund sind auf der Abschrift zu vermerken. Dies gilt sinngemäß für Auszüge aus den öffentlichen Büchern und Registern.
 5. Wenn in Grundbuchsachen eine Urkundenabschrift für die Urkundensammlung herzustellen ist, ohne daß die Partei die Gebühr beigebracht hat, ist im Falle einer von Amts wegen stattfindenden Eintragung sowie in den Fällen, in denen eine Eintragung bei mehreren Grundbuchsgerichten erbeten wird (§ 90 letzter Satz GBG 1955) das Doppelte, wenn aber die Abschrift nur aus Anlaß des Einbindens der Urkundensammlung hergestellt werden muß, das Einfache der Gebühr nach Tarifpost 15 zu entrichten.
 6. Für unbeglaubigte Aktenabschriften oder ablichtungen und sonstige Kopien sowie Ausdrucke ist eine Gebühr in Höhe von 66 Cent für jede Seite zu entrichten, werden sie von der Partei unter Inanspruchnahme gerichtlicher Infrastruktur zur Herstellung solcher Abschriften, Ablichtungen, Kopien oder Ausdrucke selbst angefertigt, eine Gebühr in Höhe von 34 Cent für jede Seite. Dies gilt für die einer Partei ausgestellte Kopie einer elektronischen Datei – unter der Voraussetzung, dass die Datei nicht auf Betreiben der Partei erstellt wurde – mit der Maßgabe, dass die Datei einer Seite gleichzuhalten ist.
