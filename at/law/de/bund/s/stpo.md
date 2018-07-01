@@ -174,7 +174,7 @@ aufzuheben.
 (3) Die Staatsanwaltschaft ist auch für die Erledigung von Rechtshilfeersuchen in- und ausländischer Justizbehörden zuständig, soweit im Einzelnen nichts anderes bestimmt wird.
 
 ## § 20a
-<!-- {"label":"§ 20a","id":"NOR40189427","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
+<!-- {"label":"§ 20a","id":"NOR40202482","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **Zentrale Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA)**
 § 20a. (1) Der WKStA obliegt für das gesamte Bundesgebiet die Leitung des Ermittlungsverfahrens, dessen Beendigung im Sinne des 10. und 11. Hauptstücks sowie die Einbringung der Anklage und deren Vertretung im Hauptverfahren und im Verfahren vor dem Oberlandesgericht wegen folgender Vergehen oder Verbrechen:
@@ -188,7 +188,7 @@ aufzuheben.
 - 8. Geldwäscherei (§ 165 StGB), soweit die Vermögensbestandteile aus einer in den vorstehenden Ziffern genannten Straftat herrühren;
 - 9. Kriminelle Vereinigung oder kriminelle Organisation (§§ 278 und 278a StGB), soweit die Vereinigung oder Organisation auf die Begehung einer in den vorstehenden Ziffern genannten Straftaten ausgerichtet ist.
 (2) Ermittlungsverfahren wegen der in Abs. 1 Z 5 und in § 20b Abs. 3 erwähnten Straftaten und mit diesen in Zusammenhang stehende Straftaten nach Abs. 1 Z 8 und 9 hat die WKStA nach den Bestimmungen dieses Bundesgesetzes in Zusammenarbeit mit dem Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung zu führen, es sei denn, dass dessen Organe nicht rechtzeitig einschreiten können, das Bundesamt die Ermittlungen einer anderen kriminalpolizeilichen Behörde oder Dienststelle übertragen hat oder sonst ein wichtiger Grund vorliegt, Anordnungen an andere kriminalpolizeiliche Behörden oder Dienststellen zu richten.
-(3) Wegen der in Abs. 1 erwähnten Straftaten ist die WKStA auch für ausländische Ersuchen um Rechtshilfe und Übernahme der Strafverfolgung nach dem IV. Hauptstück und § 60 ARHG, BGBl. Nr. 529/1979, die Anerkennung und Vollstreckung justizieller Entscheidungen nach § 1 Abs. 1 Z 1 lit. b EU-JZG, BGBl. I Nr. 36/2004, und die Rechtshilfe in Strafsachen nach § 1 Abs. 1 Z 2 EU-JZG sowie entsprechende ausländische Ersuchen nach zwischenstaatlichen Übereinkommen zuständig. Sie ist zentrale nationale Verbindungsstelle gegenüber OLAF und Eurojust, soweit Verfahren wegen derartiger Straftaten betroffen sind.
+(3) Wegen der in Abs. 1 erwähnten Straftaten ist die WKStA auch für ausländische Ersuchen um Rechtshilfe und Übernahme der Strafverfolgung nach dem IV. Hauptstück und § 60 ARHG, BGBl. Nr. 529/1979, die Anerkennung und Vollstreckung justizieller Entscheidungen nach § 1 Abs. 1 Z 1 lit. b und lit. h EU-JZG, BGBl. I Nr. 36/2004, und die Rechtshilfe in Strafsachen nach § 1 Abs. 1 Z 2 EU-JZG sowie entsprechende ausländische Ersuchen nach zwischenstaatlichen Übereinkommen zuständig. Sie ist zentrale nationale Verbindungsstelle gegenüber OLAF und Eurojust, soweit Verfahren wegen derartiger Straftaten betroffen sind.
 (4) In den Fällen des Zusammenhangs mit in Abs. 1 erwähnten Straftaten hat die WKStA gemäß den §§ 25a, 26 und 27 vorzugehen. Hinsichtlich anderer Taten hat die WKStA das Verfahren zu trennen und der danach zuständigen Staatsanwaltschaft abzutreten, soweit ihre Zuständigkeit nicht gemäß § 20b begründet wäre; darüber hinaus kann die WKStA auf diese Weise vorgehen, wenn das Verfahren wegen der ihre Zuständigkeit begründenden Straftaten beendet wird.
 
 ## § 20b
@@ -1113,7 +1113,7 @@ Die Bestimmungen der §§ 138 Abs. 5 und 139 gelten für diese Anordnung sinngem
 (2) Das Gericht wird im Ermittlungsverfahren auf Antrag, von Amts wegen gemäß den §§ 104 und 105 Abs. 2 oder auf Grund eines Einspruchs tätig.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40050558","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
+<!-- {"label":"§ 99","id":"NOR40202490","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **2. Abschnitt**
 **Kriminalpolizei im Ermittlungsverfahren**
@@ -1124,7 +1124,7 @@ Die Bestimmungen der §§ 138 Abs. 5 und 139 gelten für diese Anordnung sinngem
 (4) Ein Aufschub kriminalpolizeilicher Ermittlungen ist zulässig, wenn
 - 1. dadurch die Aufklärung einer wesentlich schwerer wiegenden Straftat oder die Ausforschung eines an der Begehung der strafbaren Handlung führend Beteiligten gefördert wird und mit dem Aufschub keine ernste Gefahr für Leben, Gesundheit, körperliche Unversehrtheit oder Freiheit Dritter verbunden ist, oder
 - 2. andernfalls eine ernste Gefahr für Leben, Gesundheit, körperliche Unversehrtheit oder Freiheit einer Person entstehen würde, die auf andere Weise nicht abgewendet werden kann.
-(5) Die Kriminalpolizei hat die Staatsanwaltschaft von einem Aufschub nach Abs. 4 unverzüglich zu verständigen. Im Fall einer kontrollierten Lieferung, das ist der Transport von verkehrsbeschränkten oder verbotenen Waren aus dem oder durch das Bundesgebiet, ohne dass die Staatsanwaltschaft verpflichtet wäre, nach § 2 Abs. 1 vorzugehen, gelten die Bestimmungen der §§ 71 und 72 des Bundesgesetzes über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union (EU-JZG) sinngemäß.
+(5) Die Kriminalpolizei hat die Staatsanwaltschaft von einem Aufschub nach Abs. 4 unverzüglich zu verständigen. Im Fall einer kontrollierten Lieferung, das ist der Transport von Gegenständen aus dem, in das oder durch das Bundesgebiet, ohne dass die Staatsanwaltschaft verpflichtet wäre, nach § 2 Abs. 1 vorzugehen, gelten die Bestimmungen der §§ 71 und 72 des Bundesgesetzes über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union (EU-JZG) sinngemäß.
 
 ## § 100
 <!-- {"label":"§ 100","id":"NOR40164019","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
