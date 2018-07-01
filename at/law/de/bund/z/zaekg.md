@@ -103,17 +103,19 @@ mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizer
 (2) Die Österreichische Zahnärztekammer ist über alle Vorhaben betreffend die Rechtsetzung im Rahmen der Europäischen Union, die Interessen berühren, deren Vertretung der Österreichischen Zahnärztekammer zukommt, zu unterrichten. Ihr ist insbesondere Gelegenheit zur Stellungnahme zu Entwürfen von Verordnungen, Richtlinien oder Empfehlungen der Europäischen Union binnen angemessener Frist zu geben.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40203420","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40204934","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Informationsrechte**
-§ 9. (1) Die Staatsanwaltschaften sind verpflichtet, die Österreichische Zahnärztekammer
-- 1. von der Einleitung und Beendigung eines Ermittlungsverfahrens gegen sowie
-- 2. von der Verhängung und Aufhebung der Untersuchungshaft über
-ein Kammermitglied zu verständigen. Die Österreichische Zahnärztekammer ist zur umgehenden Weiterleitung an den/die Disziplinaranwalt/Disziplinaranwältin verpflichtet.
-(2) Die Gerichte sind verpflichtet, die Österreichische Zahnärztekammer
-- 1. von der Beendigung eines Hauptverfahrens nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631, gegen sowie
-- 2. von der Einleitung, Fortsetzung und dem Ausgang von Verfahren über die Bestellung einer/eines Sachwalterin/Sachwalters für
-ein Kammermitglied zu verständigen und ihr eine Ausfertigung des rechtskräftigen Urteils bzw. Beschlusses zu übersenden. Die Österreichische Zahnärztekammer ist zur umgehenden Weiterleitung des rechtskräftigen Urteils an den/die Disziplinaranwalt/Disziplinaranwältin verpflichtet.
+§ 9. (1) Im Falle eines Strafverfahrens gegen ein Kammermitglied haben
+- 1. die Staatsanwaltschaften über den Beginn und die Beendigung des Ermittlungsverfahrens und
+- 2. die Strafgerichte über
+  - a) die Verhängung und Aufhebung der Untersuchungshaft sowie
+  - b) die Beendigung eines Hauptverfahrens nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975, unter Anschluss der das Verfahren abschließenden Entscheidung
+die Österreichische Zahnärztekammer zu verständigen. Die Österreichische Zahnärztekammer ist zur umgehenden Weiterleitung des rechtskräftigen Urteils an den/die Disziplinaranwalt/Disziplinaranwältin verpflichtet.
+(2) Die Gerichte sind verpflichtet, die Österreichische Zahnärztekammer über
+- 1. die Bestellung einer gerichtlichen Erwachsenenvertretung und
+- 2. die Eintragung einer gewählten oder gesetzlichen Erwachsenenvertretung in das Österreichische Zentrale Vertretungsverzeichnis
+für ein Kammermitglied zu verständigen.
 (3) Die Verwaltungsbehörden sind, soweit es sich um im Zusammenhang mit der zahnärztlichen Berufsausübung stehende Verwaltungsübertretungen handelt, verpflichtet, die Österreichische Zahnärztekammer von der Einleitung und Beendigung eines Verwaltungsstrafverfahrens gegen ein Kammermitglied zu verständigen und ihr eine Ausfertigung des rechtskräftigen Straferkenntnisses zu übersenden. Die Österreichische Zahnärztekammer ist zur umgehenden Weiterleitung an den/die Disziplinaranwalt/Disziplinaranwältin verpflichtet.
 (4) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 1 bis 3 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 DSGVO ausgeschlossen.
 
