@@ -124,7 +124,7 @@ unterstützen, sind befugt, einzelne pflegerische Tätigkeiten an der betreuten 
 sobald Umstände vorliegen, die aus medizinischer Sicht für die Durchführung dieser Tätigkeiten durch Laien eine Anordnung durch einen Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege erforderlich machen.
 (3) Tätigkeiten gemäß Abs. 1 dürfen nur
 - 1. an der jeweils betreuten Person im Rahmen deren Privathaushalts,
-- 2. auf Grund einer nach den Regeln über die Einsichts- und Urteilsfähigkeit gültigen Einwilligung durch die betreute Person selbst oder durch die gesetzliche Vertretung oder den Vorsorgebevollmächtigten,
+- 2. auf Grund einer nach den Regeln über die Entscheidungsfähigkeit gültigen Einwilligung durch die betreute Person selbst oder durch die gesetzliche Vertretung,
 - 3. nach Anleitung und Unterweisung im erforderlichen Ausmaß durch einen Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege,
 - 4. nach schriftlicher, und, sofern die Eindeutigkeit und Zweifelsfreiheit sichergestellt sind, in begründeten Fällen auch nach mündlicher Anordnung durch einen Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege, bei unverzüglicher, längstens innerhalb von 24 Stunden erfolgender nachträglicher schriftlicher Dokumentation, unter ausdrücklichem Hinweis auf die Möglichkeit der Ablehnung der Übernahme der Tätigkeit,
 im Einzelfall ausgeübt werden, sofern die Person gemäß Abs. 1 dauernd oder zumindest regelmäßig täglich oder zumindest mehrmals wöchentlich über längere Zeiträume im Privathaushalt der betreuten Person anwesend ist und in diesem Privathaushalt höchstens drei Menschen, die zueinander in einem Angehörigenverhältnis stehen, zu betreuen sind. In begründeten Ausnahmefällen ist eine Betreuung dieser Menschen auch in zwei Privathaushalten zulässig, sofern die Anordnung durch denselben Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege oder durch mehrere Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die vom selben Anbieter von Hauskrankenpflege entsandt worden sind, erfolgt.
@@ -142,7 +142,7 @@ im Einzelfall ausgeübt werden, sofern die Person gemäß Abs. 1 dauernd oder zu
 - 1. im Rahmen institutioneller Betreuung, wie in Krankenanstalten, Wohn- und Pflegeheimen sowie
 - 2. bei einem Betreuungsverhältnis des Laien zu mehr als einer Person.
 (2) Eine Anordnung gemäß Abs. 1 ist nur zulässig, sofern
-- 1. eine nach den Regeln über die Einsichts- und Urteilsfähigkeit gültige Einwilligung durch die betreute Person selbst oder durch die gesetzliche Vertretung oder den Vorsorgebevollmächtigten vorliegt,
+- 1. eine nach den Regeln über die Entscheidungsfähigkeit gültige Einwilligung durch die betreute Person selbst oder durch die gesetzliche Vertretung vorliegt,
 - 2. eine Anleitung und Unterweisung durch einen Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege erfolgt ist,
 - 3. ein Angehöriger des gehobenen Dienstes für Gesundheits- und Krankenpflege unter ausdrücklichem Hinweis auf die Möglichkeit der Ablehnung der Übernahme der Tätigkeit diese Tätigkeit schriftlich, in begründeten Fällen und, sofern die Eindeutigkeit und Zweifelsfreiheit sichergestellt sind, mündlich bei unverzüglicher, längstens innerhalb von 24 Stunden, erfolgender schriftlicher Dokumentation, anordnet.
 (3) Der Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege hat sich im erforderlichen Ausmaß zu vergewissern, dass die Person gemäß Abs. 1 über die erforderlichen Fähigkeiten verfügt. Dies ist ebenso wie die Anleitung und Unterweisung und die Anordnung gemäß § 5 zu dokumentieren.
@@ -568,10 +568,11 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 **3. Abschnitt**
 **Berufsberechtigung**
 § 27. (1) Zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege sind Personen berechtigt, die
-- 1. eigenberechtigt sind,
+- 1. handlungsfähig in allen Belangen im Hinblick auf die Berufsausübung sind,
 - 2. die für die Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit besitzen,
-- 3. einen Qualifikationsnachweis (§§ 28 bis 31) erbringen und
-- 4. über die für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache verfügen.
+- 3. einen Qualifikationsnachweis (§§ 28 bis 31) erbringen,
+- 4. über die für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache verfügen und
+- 5. in das Gesundheitsberuferegister gemäß Gesundheitsberuferegister-Gesetz (GBRG), BGBl. I Nr. 87/2016, eingetragen sind.
 (2) Nicht vertrauenswürdig ist jedenfalls,
 - 1. wer wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe verurteilt wurde, solange die Verurteilung nicht getilgt ist und
 - 2. wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen strafbaren Handlung bei Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege zu befürchten ist.
@@ -834,12 +835,22 @@ aufgenommen werden.
 
 **Entziehung der Berufsberechtigung**
 § 40. (1) Die auf Grund des Berufssitzes oder Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Berufsausübung zu entziehen, wenn die Voraussetzungen gemäß § 27 Abs. 1 bereits anfänglich nicht gegeben waren oder weggefallen sind.
-(2) Über die Entziehung der Berufsberechtigung gemäß Abs. 1 sind die Landeshauptmänner und der Bundesminister für Gesundheit zu benachrichtigen.
+(2) Über die Entziehung der Berufsberechtigung gemäß Abs. 1 sind die Landeshauptmänner und die Gesundheit Österreich GmbH zu benachrichtigen.
 (3) Wenn
 - 1. die Voraussetzungen gemäß § 27 Abs. 1 vorliegen und
 - 2. gegen die Wiederaufnahme der Berufsausübung keine Bedenken mehr bestehen,
-ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die Landeshauptmänner und der Bundesminister für Gesundheit sind zu benachrichtigen.
-(4) Der Bundesminister für Gesundheit hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiedererteilung gemäß Abs. 3 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die Landeshauptmänner und die Gesundheit Österreich GmbH sind zu benachrichtigen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 87/2016)
+(5) Im Falle eines Strafverfahrens gegen einen Berufsangehörigen haben
+- 1. die Staatsanwaltschaften über den Beginn und die Beendigung des Ermittlungsverfahrens und
+- 2. die Strafgerichte über
+  - a) die Verhängung und Aufhebung der Untersuchungshaft sowie
+  - b) die Beendigung eines Hauptverfahrens nach der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, unter Anschluss der das Verfahren abschließenden Entscheidung
+die gemäß Abs. 1 zuständige Bezirksverwaltungsbehörde zu verständigen.
+(6) Die Gerichte sind verpflichtet, die gemäß Abs. 1 zuständige Bezirksverwaltungsbehörde über
+- 1. die Bestellung einer gerichtlichen Erwachsenenvertretung und
+- 2. die Eintragung einer gewählten oder gesetzlichen Erwachsenenvertretung in das Österreichische Zentrale Vertretungsverzeichnis
+für einen Berufsangehörigen zu verständigen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40179692","since":"2016-01-18"} -->
@@ -1434,10 +1445,11 @@ ist verboten.
 **2. Abschnitt**
 **Berufsberechtigung**
 § 85. Zur Ausübung der Pflegeassistenz bzw. der Pflegefachassistenz sind Personen berechtigt, die
-- 1. eigenberechtigt sind,
+- 1. handlungsfähig in allen Belangen im Hinblick auf die Berufsausübung sind,
 - 2. die für die Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit (§ 27 Abs. 2) besitzen,
-- 3. über die für die Berufsausübung notwendigen Kenntnisse der deutschen Sprache verfügen und
-- 4. einen Qualifikationsnachweis in dem entsprechenden Pflegeassistenzberuf (§§ 86 bis 88) erbringen.
+- 3. über die für die Berufsausübung notwendigen Kenntnisse der deutschen Sprache verfügen,
+- 4. einen Qualifikationsnachweis in dem entsprechenden Pflegeassistenzberuf (§§ 86 bis 88) erbringen und
+- 5. in das Gesundheitsberuferegister gemäß Gesundheitsberuferegister-Gesetz eingetragen sind.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40185045","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
@@ -1528,12 +1540,22 @@ erfolgen.
 
 **Entziehung der Berufsberechtigung**
 § 91. (1) Die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Berufsausübung zu entziehen, wenn die Voraussetzungen gemäß § 85 bereits anfänglich nicht gegeben waren oder weggefallen sind.
-(2) Über die Entziehung der Berufsberechtigung gemäß Abs. 1 sind die Landeshauptmänner und der Bundesminister für Gesundheit zu benachrichtigen.
+(2) Über die Entziehung der Berufsberechtigung gemäß Abs. 1 sind die Landeshauptmänner und die Gesundheit Österreich GmbH zu benachrichtigen.
 (3) Wenn
 - 1. die Voraussetzungen gemäß § 85 vorliegen und
 - 2. gegen die Wiederaufnahme der Berufsausübung keine Bedenken mehr bestehen,
-ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die Landeshauptmänner und der Bundesminister für Gesundheit sind zu benachrichtigen.
-(4) Der Bundesminister für Gesundheit hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiedererteilung gemäß Abs. 3 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die Landeshauptmänner und die Gesundheit Österreich GmbH sind zu benachrichtigen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 87/2016)
+(5) Im Falle eines Strafverfahrens gegen einen Berufsangehörigen haben
+- 1. die Staatsanwaltschaften über den Beginn und die Beendigung des Ermittlungsverfahrens und
+- 2. die Strafgerichte über
+  - a) die Verhängung und Aufhebung der Untersuchungshaft sowie
+  - b) die Beendigung eines Hauptverfahrens nach der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, unter Anschluss der das Verfahren abschließenden Entscheidung
+die gemäß Abs. 1 zuständige Bezirksverwaltungsbehörde zu verständigen.
+(6) Die Gerichte sind verpflichtet, die gemäß Abs. 1 zuständige Bezirksverwaltungsbehörde über
+- 1. die Bestellung einer gerichtlichen Erwachsenenvertretung und
+- 2. die Eintragung einer gewählten oder gesetzlichen Erwachsenenvertretung in das Österreichische Zentrale Vertretungsverzeichnis
+für einen Berufsangehörigen zu verständigen.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40185050","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
