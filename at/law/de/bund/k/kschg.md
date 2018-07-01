@@ -34,7 +34,7 @@ language_status: "official"
 (2) Soweit in Vereinbarungen von diesem Hauptstück zum Nachteil des Verbrauchers abgewichen wird, sind sie unwirksam.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40162132","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
+<!-- {"label":"§ 3","id":"NOR40192486","since":"2018-07-01","amended_by":"BGBl. I Nr. 50/2017"} -->
 
 **Abschnitt II**
 **Allgemeine Regeln**
@@ -43,8 +43,8 @@ language_status: "official"
 (2) Das Rücktrittsrecht besteht auch dann, wenn der Unternehmer oder ein mit ihm zusammenwirkender Dritter den Verbraucher im Rahmen einer Werbefahrt, einer Ausflugsfahrt oder einer ähnlichen Veranstaltung oder durch persönliches, individuelles Ansprechen auf der Straße in die vom Unternehmer für seine geschäftlichen Zwecke benützten Räume gebracht hat.
 (3) Das Rücktrittsrecht steht dem Verbraucher nicht zu,
 - 1. wenn er selbst die geschäftliche Verbindung mit dem Unternehmer oder dessen Beauftragten zwecks Schließung dieses Vertrages angebahnt hat,
-- 2. wenn dem Zustandekommen des Vertrages keine Besprechungen zwischen den Beteiligten oder ihren Beauftragten vorangegangen sind oder
-- 3. bei Verträgen, bei denen die beiderseitigen Leistungen sofort zu erbringen sind, wenn sie üblicherweise von Unternehmern außerhalb ihrer Geschäftsräume geschlossen werden und das vereinbarte Entgelt 25 Euro, oder wenn das Unternehmen nach seiner Natur nicht in ständigen Geschäftsräumen betrieben wird und das Entgelt 50 Euro nicht übersteigt.
+- 2. wenn dem Zustandekommen des Vertrages keine Besprechungen zwischen den Beteiligten oder ihren Beauftragten vorangegangen sind,
+- 3. bei Verträgen, bei denen die beiderseitigen Leistungen sofort zu erbringen sind, wenn sie üblicherweise von Unternehmern außerhalb ihrer Geschäftsräume geschlossen werden und das vereinbarte Entgelt 25 Euro, oder wenn das Unternehmen nach seiner Natur nicht in ständigen Geschäftsräumen betrieben wird und das Entgelt 50 Euro nicht übersteigt,
 - 4. bei Verträgen, die dem Fern- und Auswärtsgeschäfte-Gesetz unterliegen, oder
 - 5. bei Vertragserklärungen, die der Verbraucher in körperlicher Abwesenheit des Unternehmers abgegeben hat, es sei denn, dass er dazu vom Unternehmer gedrängt worden ist.
 (4) Die Erklärung des Rücktritts ist an keine bestimmte Form gebunden. Die Rücktrittsfrist ist gewahrt, wenn die Rücktrittserklärung innerhalb der Frist abgesendet wird.
@@ -83,7 +83,7 @@ language_status: "official"
 (2) Wird dem Vertrag ein Kostenvoranschlag des Unternehmers zugrunde gelegt, so gilt dessen Richtigkeit als gewährleistet, wenn nicht das Gegenteil ausdrücklich erklärt ist.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40162133","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
+<!-- {"label":"§ 5a","id":"NOR40192487","since":"2018-07-01","amended_by":"BGBl. I Nr. 50/2017"} -->
 
 **Allgemeine Informationspflichten des Unternehmers**
 § 5a. (1) Bevor der Verbraucher durch einen Vertrag oder seine Vertragserklärung gebunden ist, muss ihn der Unternehmer in klarer und verständlicher Weise über Folgendes informieren, soweit sich diese Informationen nicht bereits unmittelbar aus den Umständen ergeben:
@@ -104,7 +104,7 @@ language_status: "official"
 - 6. über Finanzdienstleistungen,
 - 7. über die Begründung, den Erwerb oder die Übertragung von Eigentum oder anderen Rechten an unbeweglichen Sachen,
 - 8. über den Bau von neuen Gebäuden, erhebliche Umbaumaßnahmen an bestehenden Gebäuden oder die Vermietung von Wohnraum,
-- 9. die in den Geltungsbereich der Richtlinie 90/314/EWG über Pauschalreisen, ABl. Nr. L 158 vom 23.6.1990 S. 59, fallen,
+- 9. über Pauschalreisen im Sinn von Art. 3 Z 2 der Richtlinie (EU) 2015/2302 über Pauschalreisen und verbundene Reiseleistungen, zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2011/83/EU sowie zur Aufhebung der Richtlinie 90/314/EWG, ABl. Nr. L 326 vom 11.12.2015 S. 1,
 - 10. die in den Geltungsbereich der Richtlinie 2008/122/EG über den Schutz der Verbraucher im Hinblick auf bestimmte Aspekte von Teilzeitnutzungsverträgen, Verträgen über langfristige Urlaubsprodukte sowie Wiederverkaufs- und Tauschverträgen, ABl. Nr. L 33 vom 3.2.2009 S. 10, fallen,
 - 11. die vor einem öffentlichen Amtsträger geschlossen werden, der gesetzlich zur Unabhängigkeit und Unparteilichkeit verpflichtet ist und durch umfassende rechtliche Aufklärung sicherzustellen hat, dass der Verbraucher den Vertrag nur aufgrund gründlicher rechtlicher Prüfung und in Kenntnis seiner rechtlichen Tragweite abschließt,
 - 12. über die Lieferung von Lebensmitteln, Getränken oder sonstigen Haushaltsgegenständen des täglichen Bedarfs, die vom Unternehmer im Rahmen häufiger und regelmäßiger Fahrten am Wohnsitz, am Aufenthaltsort oder am Arbeitsplatz des Verbrauchers geliefert werden,
@@ -247,13 +247,13 @@ language_status: "official"
 (2) Hat der Dienstgeber dem Unternehmer oder einem Dritten auf Grund einer entgegen dem Abs. 1 abgetretenen Lohn- oder Gehaltsforderung Beträge mit der Wirkung gezahlt, daß er von der Lohn- oder Gehaltsforderung des Verbrauchers befreit worden ist, so hat der Verbraucher an den Unternehmer einen Anspruch auf Ersatz dieses Betrages, soweit nicht der Unternehmer beweist, daß der Verbraucher durch die Abtretung oder die Bezahlung der Lohn- oder Gehaltsforderung von einer Schuld befreit worden ist.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40117764","since":"2010-06-11","amended_by":"BGBl. I Nr. 28/2010"} -->
+<!-- {"label":"§ 13a","id":"NOR40192488","since":"2018-07-01","amended_by":"BGBl. I Nr. 50/2017"} -->
 
 **Verbraucherverträge mit Auslandsbezug**
 § 13a. (1) Haben die Parteien eines Verbrauchervertrags mit Auslandsbezug das Recht eines Staates gewählt, der nicht Vertragsstaat des EWR-Abkommens ist, so ist diese Rechtswahl für die Beurteilung
 - 1. der Gültigkeit und der Folgen der Ungültigkeit einer Vertragsbestimmung, die nicht eine der beiderseitigen Hauptleistungen festlegt,
 - 2. der Folgen einer unklar und unverständlich abgefaßten Vertragsbestimmung,
-- 3. des Schutzes bei Vertragsabschlüssen im Fernabsatz (§ 5a) im Sinn der §§ 5c bis 5i und 31a sowie der Bestimmungen des Fern-Finanzdienstleistungs-Gesetzes, BGBl. I Nr. 62/2004,
+- 3. des Schutzes bei Vertragsabschlüssen im Sinn der Bestimmungen des Fern-Finanzdienstleistungs-Gesetzes, BGBl. I Nr. 62/2004,
 - 4. der Gewährleistung und der Garantie beim Kauf oder bei der Herstellung beweglicher Sachen im Sinne der §§ 8 bis 9b sowie der §§ 922 bis 924, 928, 932 und 933 ABGB und
 - 5. des Schutzes bei Verbraucherkreditverträgen und anderen Formen der Kreditierung im Sinn der Richtlinie 2008/48/EG
 insoweit unbeachtlich, als das gewählte Recht für den Verbraucher nachteiliger ist als das Recht, das ohne die Rechtswahl maßgebend wäre. Dies gilt nur, wenn ohne die Rechtswahl das Recht eines Staates anzuwenden wäre, der Vertragsstaat des EWR-Abkommens ist.
@@ -437,9 +437,9 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 (3) Wer Allgemeine Geschäftsbedingungen oder Formblätter für Verträge verwendet oder empfiehlt, hat diese einer nach § 29 klagebefugten Einrichtung auf deren Verlangen binnen vier Wochen auszufolgen, sofern die Einrichtung glaubhaft macht, dass die Kenntnis der Geschäftsbedingungen oder Formblätter zur Wahrnehmung der Interessen der Verbraucher erforderlich ist.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40180997","since":"2016-09-18","amended_by":"BGBl. I Nr. 35/2016"} -->
+<!-- {"label":"§ 28a","id":"NOR40192489","since":"2018-07-01","amended_by":"BGBl. I Nr. 50/2017"} -->
 
-§ 28a. (1) Wer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Haustürgeschäften, außerhalb von Geschäftsräumen geschlossenen Verträgen, den allgemeinen Informationspflichten des Unternehmers (§ 5a), Verbraucherkreditverhältnissen, Pauschalreisevereinbarungen, Teilzeitnutzungsrechtsverhältnissen, Abschlüssen im Fernabsatz, der Vereinbarung von missbräuchlichen Vertragsklauseln, der Gewährleistung oder Garantie beim Kauf oder bei der Herstellung beweglicher körperlicher Sachen, der Forderung von Telefonkosten (§ 6b) oder zusätzlichen Zahlungen (§ 6c), der Leistungsfrist (§ 7a) oder dem Gefahrenübergang (§ 7b), im Zusammenhang mit Diensten der Informationsgesellschaft im elektronischen Geschäftsverkehr, Wertpapierdienstleistungen, Dienstleistungen der Vermögensverwaltung, Zahlungsdiensten, der Ausgabe von E-Geld oder Verbraucherzahlungskonten gegen ein gesetzliches Gebot oder Verbot verstößt, im Zusammenhang mit der alternativen Streitbeilegung (§ 19 AStG) oder der Online-Streitbeilegung (Artikel 14 Abs. 1 und 2 der Verordnung (EU) Nr. 524/2013) Informationspflichten verletzt oder gegen ein gesetzliches Gebot oder Verbot auf Grund der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27. 12. 2006, S. 36, bei der Erbringung von Dienstleistungen im Binnenmarkt verstößt und dadurch jeweils die allgemeinen Interessen der Verbraucher beeinträchtigt, kann unbeschadet des § 28 Abs. 1 auf Unterlassung geklagt werden.
+§ 28a. (1) Wer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Haustürgeschäften, außerhalb von Geschäftsräumen geschlossenen Verträgen, den allgemeinen Informationspflichten des Unternehmers (§ 5a), Verbraucherkreditverhältnissen, Pauschalreiseverträgen und Verträgen über die Vermittlung verbundener Reiseleistungen, Teilzeitnutzungsrechtsverhältnissen, Abschlüssen im Fernabsatz, der Vereinbarung von missbräuchlichen Vertragsklauseln, der Gewährleistung oder Garantie beim Kauf oder bei der Herstellung beweglicher körperlicher Sachen, der Forderung von Telefonkosten (§ 6b) oder zusätzlichen Zahlungen (§ 6c), der Leistungsfrist (§ 7a) oder dem Gefahrenübergang (§ 7b), im Zusammenhang mit Diensten der Informationsgesellschaft im elektronischen Geschäftsverkehr, Wertpapierdienstleistungen, Dienstleistungen der Vermögensverwaltung, Zahlungsdiensten, der Ausgabe von E-Geld oder Verbraucherzahlungskonten gegen ein gesetzliches Gebot oder Verbot verstößt, im Zusammenhang mit der alternativen Streitbeilegung (§ 19 AStG) oder der Online-Streitbeilegung (Artikel 14 Abs. 1 und 2 der Verordnung (EU) Nr. 524/2013) Informationspflichten verletzt oder gegen ein gesetzliches Gebot oder Verbot auf Grund der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27. 12. 2006, S. 36, bei der Erbringung von Dienstleistungen im Binnenmarkt verstößt und dadurch jeweils die allgemeinen Interessen der Verbraucher beeinträchtigt, kann unbeschadet des § 28 Abs. 1 auf Unterlassung geklagt werden.
 (1a) Abs. 1 ist auch anzuwenden, wenn ein Unternehmer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Heimverträgen gegen ein gesetzliches Gebot oder Verbot verstößt und dadurch die allgemeinen Interessen der Verbraucher beeinträchtigt.
 (2) § 28 Abs. 2 ist anzuwenden.
 
@@ -496,48 +496,6 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 - 2. Abschluß und Verlängerung von Alleinvermittlungsaufträgen (§ 14 MaklerG);
 - 3. besondere Vereinbarungen für Fälle fehlenden Vermittlungserfolgs (§ 15 MaklerG).
 (2) Von den Bestimmungen der §§ 30a bis 31 Abs. 1 sowie von § 2 Abs. 2, § 3, § 9, § 10, § 28 Z 4 und Z 5 sowie § 39 MaklerG darf nicht zum Nachteil des Verbrauchers abgegangen werden.
-
-## § 31b
-<!-- {"label":"§ 31b","id":"NOR12036654","since":"1994-05-01"} -->
-
-**Reiseveranstaltungsvertrag**
-§ 31b. (1) Die folgenden Bestimmungen gelten für Reiseveranstaltungen.
-(2) In diesen Bestimmungen bedeutet:
-- 1. Reiseveranstaltung: eine im voraus festgelegte Verbindung von mindestens zwei der folgenden Dienstleistungen, die zu einem Gesamtentgelt angeboten oder vereinbart wird:
-  - a) Beförderung,
-  - b) Unterbringung,
-  - c) andere touristische Dienstleistungen, die nicht bloß Nebenleistungen der Beförderung sind und die einen beträchtlichen Teil der Gesamtleistung ausmachen;
-diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen derselben Reiseveranstaltung erbracht werden, getrennt berechnet werden;
-- 2. Veranstalter: eine Person, die nicht nur gelegentlich im eigenen Namen vereinbart oder anbietet, von ihr organisierte Reiseleistungen zu erbringen;
-- 3. Reisender: eine Person, die den Vertrag oder einen Vorvertrag über Reiseleistungen schließt, jede weitere Person, in deren Namen jene Person den Vertrag eingeht, und jede Person, der eine dieser Personen ihre Ansprüche abtritt („der Erwerber“).
-
-## § 31c
-<!-- {"label":"§ 31c","id":"NOR12036655","since":"1994-05-01"} -->
-
-§ 31c. (1) Für die Zeit ab dem zwanzigsten Tag vor dem vereinbarten Abreisetermin darf eine Befugnis des Veranstalters, das im Reisevertrag festgelegte Entgelt zu erhöhen, nicht vereinbart werden. Im übrigen ist – abgesehen von den allgemeinen Grenzen der Zulässigkeit einer solchen Vertragsbestimmung – eine solche Vereinbarung nur zulässig, wenn sie bei Vorliegen der vereinbarten Voraussetzungen für eine Preiserhöhung auch eine Preissenkung vorsieht und genaue Angaben zur Berechnung des neuen Preises enthält, bei der ausschließlich Änderungen der Beförderungskosten, etwa der Treibstoffkosten, der Abgaben für bestimmte Leistungen, wie Landegebühren, Ein- oder Ausschiffungsgebühren in Häfen und entsprechende Gebühren auf Flughäfen, oder der für die betreffende Reiseveranstaltung anzuwendenden Wechselkurse Rechnung getragen werden darf.
-(2) Ändert der Veranstalter – soweit ihm gesetzliche oder vertragliche Bestimmungen dieses Recht geben – vor der Abreise wesentliche Bestandteile des Vertrags, etwa auch den Preis, erheblich, so hat der Reisende die Wahl, die Vertragsänderung anzunehmen oder vom Vertrag zurückzutreten, ohne zur Zahlung einer Vertragsstrafe oder eines Reugeldes verpflichtet zu sein. Der Veranstalter hat dem Reisenden die Vertragsänderung unverzüglich zu erklären und ihn dabei über die bestehende Wahlmöglichkeit zu belehren; der Reisende hat sein Wahlrecht unverzüglich auszuüben.
-(3) Ist der Reisende gehindert, die Reiseveranstaltung anzutreten, so kann er das Vertragsverhältnis auf eine andere Person übertragen, sofern diese alle Bedingungen für die Teilnahme erfüllt und die Übertragung dem Veranstalter binnen einer angemessenen Frist vor dem Abreisetermin mitgeteilt wird. Der Überträger und der Erwerber haften für das noch unbeglichene Entgelt sowie gegebenenfalls für die durch die Übertragung entstehenden Mehrkosten zur ungeteilten Hand.
-
-## § 31d
-<!-- {"label":"§ 31d","id":"NOR12036656","since":"1994-05-01"} -->
-
-§ 31d. (1) Tritt der Reisende nach § 31c Abs. 2 vom Vertrag zurück oder storniert der Veranstalter die Reiseveranstaltung vor dem vereinbarten Abreisetag aus einem anderen Grund als einem Verschulden des Reisenden, so kann dieser anstelle der Rückabwicklung des Vertrags durch Rückerstattung aller geleisteten Zahlungen dessen Erfüllung durch die Teilnahme an einer gleichwertigen anderen Reiseveranstaltung verlangen, sofern der Veranstalter zur Erbringung dieser Leistung in der Lage ist. Der Veranstalter kann dem Reisenden bei gleichbleibendem Entgelt auch eine höherwertige Reiseveranstaltung anbieten; wählt der Reisende eine geringerwertige Reiseveranstaltung, so hat ihm der Veranstalter den Unterschied zum Entgelt der ursprünglich vereinbarten Leistung zu vergüten.
-(2) Neben dem Anspruch nach Abs. 1 hat der Reisende Anspruch auf Schadenersatz wegen Nichterfüllung des Vertrags, es sei denn,
-- 1. die Stornierung erfolgt, weil die Anzahl der Personen, die die Reiseveranstaltung gebucht haben, nicht die geforderte Mindestteilnehmerzahl erreicht und dem Verbraucher die Stornierung innerhalb der in der Beschreibung der Reiseveranstaltung angegebenen Frist schriftlich mitgeteilt wurde, oder
-- 2. die Stornierung erfolgt auf Grund höherer Gewalt, das heißt auf Grund ungewöhnlicher und unvorhersehbarer Ereignisse, auf die derjenige, der sich auf höhere Gewalt beruft, keinen Einfluß hat und deren Folgen trotz Anwendung der gebotenen Sorgfalt nicht hätten vermieden werden können; hiezu zählt jedoch nicht die Überbuchung.
-
-## § 31e
-<!-- {"label":"§ 31e","id":"NOR40045315","since":"2004-01-01"} -->
-
-§ 31e. (1) Ergibt sich nach der Abreise, daß ein erheblicher Teil der vertraglich vereinbarten Leistungen nicht erbracht wird oder nicht erbracht werden kann, so hat der Veranstalter ohne zusätzliches Entgelt angemessene Vorkehrungen zu treffen, damit die Reiseveranstaltung weiter durchgeführt werden kann. Können solche Vorkehrungen nicht getroffen werden oder werden sie vom Reisenden aus triftigen Gründen nicht akzeptiert, so hat der Veranstalter ohne zusätzliches Entgelt gegebenenfalls für eine gleichwertige Möglichkeit zu sorgen, mit der der Reisende zum Ort der Abreise oder an einen anderen mit ihm vereinbarten Ort befördert wird. Im übrigen ist der Veranstalter verpflichtet, bei Nichterfüllung oder mangelhafter Erfüllung des Vertrags dem Reisenden zur Überwindung von Schwierigkeiten nach Kräften Hilfe zu leisten.
-(2) Der Reisende hat jeden Mangel der Erfüllung des Vertrags, den er während der Reise feststellt, unverzüglich einem Repräsentanten des Veranstalters mitzuteilen, wenn ihm ein solcher bekanntgegeben wurde und dieser an Ort und Stelle ohne nennenswerte Mühe erreichbar ist und wenn ihn der Veranstalter schriftlich auf diese Obliegenheit und darauf hingewiesen hat, daß eine Unterlassung der Mitteilung die Gewährleistungsansprüche des Reisenden nicht berührt, sie ihm allerdings als Mitverschulden angerechnet werden kann (§ 1304 ABGB).
-(3) Wenn der Reiseveranstalter einen erheblichen Teil der vertraglich vereinbarten Leistung nicht erbracht hat und dies auf einem dem Reiseveranstalter zurechenbaren Verschulden beruht, hat der Reisende auch Anspruch auf angemessenen Ersatz der entgangenen Urlaubsfreude. Bei der Bemessung dieses Ersatzanspruchs ist insbesondere auf die Schwere und Dauer des Mangels, den Grad des Verschuldens, den vereinbarten Zweck der Reise sowie die Höhe des Reisepreises Bedacht zu nehmen.
-
-## § 31f
-<!-- {"label":"§ 31f","id":"NOR40045316","since":"2004-01-01"} -->
-
-§ 31f. (1) § 6 Abs. 1 Z 9 und § 9 sind auch auf solche Verträge über Reiseveranstaltungen anzuwenden, die im Übrigen nicht dem I. Hauptstück unterliegen. Die Verjährungsfrist für Schadenersatzansprüche nach § 31e Abs. 3, kann auf ein Jahr verkürzt werden, sofern dies im Einzelnen ausgehandelt wird.
-(2) Soweit in Vereinbarungen von den §§ 31b bis 31e zum Nachteil des Reisenden abgewichen wird, sind sie unwirksam.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40162139","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
