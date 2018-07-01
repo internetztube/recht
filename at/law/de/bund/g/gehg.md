@@ -833,6 +833,64 @@ Die Gewährung eines Vorschusses kann von Sicherstellungen abhängig gemacht wer
 - 3. der Beamte freigesprochen
 worden ist.
 
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR40206522","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+
+**Besondere Hilfeleistungen**
+§ 23a. Der Bund hat als besondere Hilfeleistung die vorläufige Übernahme von Ansprüchen zu erbringen, wenn
+- 1. eine Beamtin oder ein Beamter
+  - a) einen Dienstunfall gemäß § 90 Abs. 1 des Beamten-Kranken-und Unfallversicherungsgesetzes – B-KUVG, BGBl. Nr. 200/1967, oder
+  - b) einen Arbeitsunfall gemäß § 175 Abs. 1 ASVG, BGBl. Nr. 189/1955,
+in unmittelbarer Ausübung ihrer oder seiner dienstlichen Pflichten erleidet, und
+- 2. dieser Dienst- oder Arbeitsunfall eine Körperverletzung oder eine Gesundheitsschädigung zur Folge hatte und
+- 3. der Beamtin oder dem Beamten dadurch Heilungskosten erwachsen oder ihre oder seine Erwerbsfähigkeit voraussichtlich durch mindestens zehn Kalendertage gemindert ist.
+
+## § 23b
+<!-- {"label":"§ 23b","id":"NOR40206523","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+
+**Vorschuss zur besonderen Hilfeleistung**
+§ 23b. (1) Der Bund leistet als besondere Hilfeleistung einen Vorschuss (vorläufige Übernahme von Ansprüchen), wenn
+- 1. sich die Beamtin oder der Beamte im Zusammenhang mit einem Dienst- oder Arbeitsunfall im Sinne des § 23a Abs. 1 an einem Strafverfahren beteiligt, das nach Prüfung des Bestandes der Ansprüche mit einer rechtskräftigen Entscheidung über Ersatzansprüche der Beamtin oder des Beamten oder der Hinterbliebenen gegen den Täter abgeschlossen wird, oder
+- 2. solche Ersatzansprüche der Beamtin oder des Beamten im Zivilrechtsweg nach Prüfung des Bestandes der Ansprüche rechtskräftig zugesprochen werden.
+(2) Ein Vorschuss nach Abs. 1 Z 1 und Z 2 ist höchstens bis zum 27-fachen Referenzbetrag gemäß § 3 Abs. 4 für Heilungskosten, Schmerzengeld sowie für jenes Einkommen, das der Beamtin oder dem Beamten wegen der erlittenen Körperverletzung oder Gesundheitsschädigung entgangen ist oder künftig entgeht, zu leisten.
+(3) Das Schmerzengeld und das Einkommen gemäß Abs. 2 umfassen auch die jeweils bis zur rechtskräftigen Entscheidung über Ersatzansprüche anfallenden Zinsen.
+(4) Ist eine gerichtliche Entscheidung über die Ansprüche gemäß Abs. 2 unzulässig oder kann diese nicht erfolgen, hat der Bund nach Prüfung des Bestandes der Ansprüche die Heilungskosten sowie jenes Einkommen, das der Beamtin oder dem Beamten wegen der erlittenen Körperverletzung oder Gesundheitsschädigung entgangen ist oder künftig entgeht, zu ersetzen. Die Zahlung von Schmerzengeld ist nach Prüfung des Bestandes der Ansprüche höchstens bis zum fünffachen Referenzbetrag gemäß § 3 Abs. 4 möglich. Die Gesamtkosten dürfen jedoch jene gemäß Abs. 2 nicht überschreiten.
+(5) Die vorläufige Leistungspflicht des Bundes besteht nur insoweit, als die Ansprüche der Beamtin oder des Beamten nicht durch die gesetzliche Unfallversicherung oder nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972, gedeckt sind.
+(6) Die Ansprüche der Beamtin oder des Beamten gegen die Täterin oder den Täter gehen, soweit sie vom Bund bezahlt werden, durch Legalzession auf den Bund über.
+
+## § 23c
+<!-- {"label":"§ 23c","id":"NOR40206524","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+
+**Besondere Hilfeleistungen an Hinterbliebene**
+§ 23c. (1) Der Bund hat eine besondere Hilfeleistung auch an Hinterbliebene zu erbringen, wenn
+- 1. eine Beamtin oder ein Beamter einen Dienst- oder Arbeitsunfall im Sinne des § 23a Abs. 1 Z 1 erleidet und
+- 2. dieser Dienst- oder Arbeitsunfall den Tod der Beamtin oder des Beamten zur Folge hatte.
+(2) Hinterbliebene im Sinne der §§ 23a bis f sind die Ehegattin, der Ehegatte, die eingetragene Partnerin, der eingetragene Partner und Kinder, für die die Beamtin oder der Beamte zu sorgen hatte, wenn ihnen durch den Tod der Beamtin oder des Beamten der Unterhalt entgangen ist.
+(3) Kommen mehrere Hinterbliebene der Beamtin oder des Beamten in Betracht, ist die einmalige Geldleistung zur ungeteilten Hand zu zahlen.
+(4) Der Bund erbringt eine einmalige Geldleistung an die Hinterbliebenen in der Höhe des 45-fachen Referenzbetrages gemäß § 3 Abs. 4. Bevorschusste Bestattungskosten sind von der Höhe der einmaligen Geldleistung in Abzug zu bringen.
+(5) Der Bund hat die besondere Hilfeleistung an Beamtinnen und Beamte oder Hinterbliebene auch zu erbringen, wenn die Beamtin oder der Beamte einen Dienst- oder Arbeitsunfall im Zuge einer Ausbildung erleidet, der sie oder er sich im Hinblick auf die Notwendigkeit unterzieht, im Rahmen seines Dienstes Gefahr aufzusuchen oder im Gefahrenbereich zu verbleiben.
+
+## § 23d
+<!-- {"label":"§ 23d","id":"NOR40206525","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+
+**Übernahme der Bestattungskosten Dritter durch den Bund**
+§ 23d. (1) Als besondere Hilfeleistung im Sinne des § 23a ist die Übernahme von Bestattungskosten durch den Bund vorgesehen, die von dritten Personen für die Errichtung eines einfachen und würdigen Grabmals getragen wurden.
+(2) Dritte Personen im Sinne des Abs. 1 sind Personen, die für die Aufwendungen im Zuge einer Bestattung aufkommen und die keine Hinterbliebenen gemäß § 23c Abs. 2 sind.
+(3) Der Bund hat die Bestattungskosten gegen Vorlage einer saldierten Rechnung bis zur Höhe des zweifachen Referenzbetrages gemäß § 3 Abs. 4 zu erstatten.
+(4) Kommen mehrere dritte Personen in Betracht, ist die einmalige Geldleistung zur ungeteilten Hand zu zahlen.
+
+## § 23e
+<!-- {"label":"§ 23e","id":"NOR40206526","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+
+**Rückerstattung zu Unrecht empfangener Leistungen**
+§ 23e. § 13a ist sinngemäß auf Hinterbliebene gemäß § 23c Abs. 2 und dritte Personen gemäß § 23d Abs. 2 anzuwenden.
+
+## § 23f
+<!-- {"label":"§ 23f","id":"NOR40206527","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+
+**Steuerliche Behandlung**
+§ 23f. Die auf Grund der §§ 23a bis 23e erbrachten Geldleistungen unterliegen nicht der Einkommensteuer.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40206485","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
@@ -1089,10 +1147,10 @@ Abweichend von lit. a und b gebührt der Beamtin oder dem Beamten der Funktionsg
 (5) Wird ein Beamter der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe A 1 auf eine andere Planstelle ernannt oder übergeleitet, so kommt für ihn eine allfällige Ergänzungszulage nach § 12b nicht in Betracht.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40200020","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 34","id":"NOR40206489","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Verwendungszulage**
-§ 34. (1) Der Beamtin oder dem Beamten des Allgemeinen Verwaltungsdienstes gebührt eine ruhegenussfähige Verwendungszulage, wenn sie oder er dauernd auf einem Arbeitsplatz der nächsthöheren Verwendungsgruppe verwendet wird, ohne in diese Verwendungsgruppe ernannt zu sein. Die Verwendungszulage bemisst sich nach der Verwendungsgruppe, in welche die Beamtin oder der Beamte ernannt ist, sowie ihrer oder seiner Gehaltsstufe und beträgt
+§ 34. (1) Der Beamtin oder dem Beamten des Allgemeinen Verwaltungsdienstes gebührt eine ruhegenussfähige Verwendungszulage, wenn sie oder er dauernd auf einem Arbeitsplatz der nächsthöheren Verwendungsgruppe des Allgemeinen Verwaltungsdienstes verwendet wird, ohne in diese Verwendungsgruppe ernannt zu sein. Die Verwendungszulage bemisst sich nach der Verwendungsgruppe, in welche die Beamtin oder der Beamte ernannt ist, sowie ihrer oder seiner Gehaltsstufe und beträgt
 | in der Gehaltsstufe | in der Verwendungsgruppe |
 | A 2 | A 3 | A 4 | A 5 | A 6 | A 7 |
 | Euro |
@@ -2584,6 +2642,66 @@ Es gebührt die jeweils höchste Funktionsstufe, zumindest aber die Funktionsstu
 **Ruhegenussfähigkeit des Fixgehaltes**
 § 74b. § 32 in der am 31. 12. 2002 geltenden Fassung ist mit der Maßgabe anzuwenden, dass an die Stelle der in § 32 Abs. 2 angeführten Funktionsgruppe 5 der Verwendungsgruppe A 1 die Funktionsgruppe 8 der Verwendungsgruppe E 1 tritt.
 
+## § 75
+<!-- {"label":"§ 75","id":"NOR40206505","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+
+**Verwendungszulage**
+§ 75. (1) Der Beamtin oder dem Beamten des Exekutivdienstes gebührt eine ruhegenussfähige Verwendungszulage, wenn sie oder er dauernd auf einem Arbeitsplatz der nächsthöheren Verwendungsgruppe des Exekutivdienstes verwendet wird, ohne in diese Verwendungsgruppe ernannt zu sein. Die Verwendungszulage bemisst sich nach der Verwendungsgruppe, in welche die Beamtin oder der Beamte ernannt ist, sowie ihrer oder seiner Gehaltsstufe und beträgt
+| in der Gehaltsstufe | in der Verwendungsgruppe |
+| E 2a | E 2b | E 2c |
+| Euro |
+| 1 | 108,2 | 42,0 | 52,6 |
+| 2 | 105,0 | 54,6 | 56,7 |
+| 3 | 112,4 | 65,1 | 71,4 |
+| 4 | 136,5 | 59,9 | 86,2 |
+| 5 | 144,9 | 79,8 | 90,3 |
+| 6 | 153,3 | 98,6 | 93,5 |
+| 7 | 179,6 | 99,8 | 97,6 |
+| 8 | 204,8 | 101,9 | 97,6 |
+| 9 | 256,2 | 102,9 | -- |
+| 10 | 333,9 | 90,3 | -- |
+| 11 | 385,4 | 68,3 | -- |
+| 12 | 398,0 | 72,4 | -- |
+| 13 | 414,7 | 97,6 | -- |
+| 14 | 436,8 | 104,0 | -- |
+| 15 | 447,3 | 97,6 | -- |
+| 16 | 455,7 | 93,5 | -- |
+| 17 | 464,1 | 89,2 | -- |
+| 18 | 514,6 | 88,2 | -- |
+| 19 | 559,6 | 88,2 | -- |
+(1a) Abweichend von Abs. 1 beträgt die Verwendungszulage bei einer Beamtin oder einem Beamten des Exekutivdienstes, die oder der nach § 169c Abs. 1 übergeleitet wurde, bis zum Erreichen der Zielstufe
+| in der Gehaltsstufe | in der Verwendungsgruppe |
+| E 2a | E 2b | E 2c |
+| Euro |
+| 1 | 108,2 | 36,8 | 52,6 |
+| 2 | 100,8 | 72,4 | 59,9 |
+| 3 | 124,9 | 57,7 | 82,9 |
+| 4 | 149,1 | 62,0 | 88,2 |
+| 5 | 140,7 | 97,6 | 92,4 |
+| 6 | 166,0 | 99,8 | 95,6 |
+| 7 | 192,2 | 100,8 | 98,6 |
+| 8 | 217,3 | 101,9 | 98,6 |
+| 9 | 295,1 | 104,0 | -- |
+| 10 | 372,8 | 77,8 | -- |
+| 11 | 396,9 | 57,7 | -- |
+| 12 | 398,0 | 87,2 | -- |
+| 13 | 431,5 | 107,0 | -- |
+| 14 | 443,2 | 99,8 | -- |
+| 15 | 451,6 | 95,6 | -- |
+| 16 | 460,0 | 91,3 | -- |
+| 17 | 468,4 | 88,2 | -- |
+| 18 | 559,6 | 88,2 | -- |
+| 19 | 559,6 | 88,2 | -- |
+(2) Übersteigt die Funktionszulage der Beamtin oder des Beamten jene Funktionszulage, die ihr oder ihm gebühren würde, wenn sie oder er in die Verwendungsgruppe des höherwertigen Arbeitsplatzes ernannt worden wäre, so vermindert sich die Verwendungszulage um die Hälfte dieser Differenz. Bei der Ermittlung der Funktionszulage für die Verwendungsgruppe des höherwertigen Arbeitsplatzes ist dieselbe Funktionsstufe zugrunde zu legen wie bei der Funktionszulage für die Verwendungsgruppe der Beamtin oder des Beamten.
+(3) Wird die Beamtin oder der Beamte auf einem Arbeitsplatz verwendet, der einer noch höheren Verwendungsgruppe als der nächsthöheren Verwendungsgruppe zugeordnet ist, so gebühren ihr oder ihm als Verwendungszulage zusätzlich zum Betrag nach Abs. 1 oder Abs. 1a die in derselben Gehaltsstufe angeführten Beträge jener Verwendungsgruppen, die höher als die Verwendungsgruppe der Beamtin oder des Beamten und zugleich niedriger als die Verwendungsgruppe des Arbeitsplatzes sind.
+(4) Abweichend von den Abs. 1 bis 3 gebührt die Verwendungszulage auch, wenn
+- 1. der Beamte des Exekutivdienstes
+  - a) für einen sechs Monate übersteigenden Zeitraum eine befristete Verwendung gemäß § 77a ausübt oder
+  - b) im Kabinett eines Bundesministers oder im Büro eines Staatssekretärs oder im Büro eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes angeführten obersten Organs des Bundes verwendet wird und
+- 2. diese Verwendung einer höheren Verwendungsgruppe zugeordnet ist als jener, der der Beamte angehört.
+(5) Ist der Arbeitsplatz, auf dem der Beamte des Exekutivdienstes gemäß Abs. 1 verwendet wird, der Funktionsgruppe 12 der Verwendungsgruppe E 1 zugeordnet, so gebührt dem Beamten abweichend vom Abs. 1 eine ruhegenussfähige Verwendungszulage in der Höhe von 50% des Unterschiedsbetrages von seinem Gehalt (zuzüglich einer allfälligen Funktionszulage und der nach § 12b Abs. 3 zu berücksichtigenden Zulagen) und dem für diesen Arbeitsplatz vorgesehenen höheren Fixgehalt.
+(6) Durch eine Verwendungszulage nach Abs. 5 gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Verwendungszulage gelten als Abgeltung für zeitliche Mehrleistungen.
+
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40038896","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
@@ -2818,12 +2936,6 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verminderung wird für den
 (4) Die für Feststellungen und Verfügungen in Angelegenheiten der Geldbezüge jeweils zuständige Dienstbehörde erster Instanz hat anläßlich jeder Ruhestandsversetzung wegen dauernder Dienstunfähigkeit von Beamten des Exekutivdienstes die tatsächlich im Exekutivdienst zurückgelegte Dienstzeit im Sinne der Abs. 1 bis 3 mit Bescheid festzustellen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 71/2003)
 
-## § 83c
-<!-- {"label":"§ 83c","id":"NOR40178975","since":"2016-01-01"} -->
-
-**Ausgleichsmaßnahme für entgangenes Schmerzensgeld**
-§ 83c. Dem Beamten des Exekutivdienstes, der die Voraussetzungen des § 4 Abs. 1 Z 1 und 2 des Wachebediensteten-Hilfeleistungsgesetzes, BGBl. Nr. 177/1992, erfüllt, kann, wenn eine gerichtliche Entscheidung über den geltend gemachten Schmerzensgeldbetrag nicht zulässig ist oder nicht erfolgen kann, eine einmalige Geldaushilfe bis zur Höhe des fünffachen Referenzbetrages gemäß § 3 Abs. 4 gewährt werden. Abweichend von § 1 gilt dies auch für im Exekutivdienst verwendete Vertragsbedienstete.
-
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40200063","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
 
@@ -3008,10 +3120,10 @@ außerdem alle zeitlichen Voraussetzungen für den Anfall der Funktionszulage de
 (5) Ist eine Militärperson einer niedrigeren Verwendungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Verwendungsgruppe betraut, gebührt ihr die für diese Funktion in der höheren Verwendungsgruppe vorgesehene Funktionszulage anstelle der in ihrer Verwendungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, so gebührt sie anstelle der in der höheren Verwendungsgruppe vorgesehenen Funktionszulage. Die gebührende Funktionsstufe bemisst sich dabei stets anhand der Verwendungsgruppe, in welche die Beamtin oder der Beamte ernannt ist.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40200068","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 92","id":"NOR40206508","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Verwendungszulage**
-§ 92. (1) Der Militärperson gebührt eine ruhegenussfähige Verwendungszulage, wenn sie dauernd auf einem Arbeitsplatz der nächsthöheren Verwendungsgruppe verwendet wird, ohne in diese Verwendungsgruppe ernannt zu sein. Die Verwendungszulage bemisst sich nach der Verwendungsgruppe, in welche die Militärperson ernannt ist, sowie ihrer Gehaltsstufe und beträgt
+§ 92. (1) Der Militärperson gebührt eine ruhegenussfähige Verwendungszulage, wenn sie dauernd auf einem Arbeitsplatz der nächsthöheren Verwendungsgruppe des militärischen Dienstes verwendet wird, ohne in diese Verwendungsgruppe ernannt zu sein. Die Verwendungszulage bemisst sich nach der Verwendungsgruppe, in welche die Militärperson ernannt ist, sowie ihrer Gehaltsstufe und beträgt
 | in der Gehaltsstufe | in der Verwendungsgruppe |
 | M BO 2 und | M ZO 3 | M BUO und | M ZCh |
 | M ZO 2 | M ZUO |
@@ -5459,7 +5571,7 @@ des Fehlbetrags vom Überleitungsbetrag auf das Gehalt der Überleitungsstufe bi
 (10) Ab Anfall der großen Dienstalterszulage oder des Gehalts der höchsten Gehaltsstufe, wenn für die jeweilige Verwendungsgruppe keine Dienstalterszulage vorgesehen ist, gilt die Zielstufe jedenfalls als erreicht. Mit Erreichen der Zielstufe entfallen alle allfälligen Wahrungszulagen.
 
 ## § 169d
-<!-- {"label":"§ 169d","id":"NOR40189577","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 169d","id":"NOR40206518","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Gruppenüberleitung**
 § 169d. (1) Für die Überleitung der Beamtin oder des Beamten ist ihre oder seine Verwendungsgruppe bzw. Gehaltsgruppe und ihre oder seine Dienstklasse im Überleitungsmonat maßgebend. Es werden übergeleitet:
@@ -5502,7 +5614,7 @@ unterbleibt eine pauschale Überleitung nach § 169c. Ihr oder sein Besoldungsdi
 - 3. den Anspruch auf eine Funktionsstufe, Zulagenstufe, besonderen Zulagenstufe nach § 105 Abs. 1 Z 2 oder eine sonstige Zulage, deren Höhe vom Erreichen einer Gehaltsstufe abhängt, mit Ausnahme einer Dienstalterszulage oder außerordentlichen Vorrückung,
 bereits erfüllt, so sind die entsprechenden gesetzlichen Bestimmungen in der ab 12. Februar 2015 geltenden Fassung ab dem Ablauf des Überleitungsmonats auf die Beamtin oder den Beamten mit der Maßgabe anzuwenden, dass sie oder er das Erfordernis des Erreichens dieser Gehaltsstufe, einschließlich einer allfällig erforderlichen Verweildauer in der Gehaltsstufe, oder eines entsprechenden Besoldungsdienstalters jedenfalls weiterhin erfüllt. Die sonstigen Erfordernisse für den Anspruch auf den jeweiligen Amtstitel, die jeweilige Verwendungsbezeichnung, den jeweiligen Aufwandersatz oder die jeweilige Zulage bleiben davon unberührt.
 (8) Die sich aufgrund der Bundesgesetze BGBl. I Nr. 32/2015 und BGBl. I Nr. 65/2015 ergebenden Bezüge gelten als neue Bezüge im Sinne des § 36a Abs. 1, allenfalls in Verbindung mit § 75 Abs. 11 VBG.
-(9) Wird die Beamtin oder der Beamte vor der Vorrückung in die Zielstufe in eine andere Verwendungsgruppe überstellt oder eine Vertragsbedienstete oder ein Vertragsbediensteter vor der Vorrückung in die Zielstufe ins öffentlich-rechtliche Dienstverhältnis ernannt, ist ihr oder sein Besoldungsdienstalter und ihre oder seine Wahrungszulage ab dem Tag der Wirksamkeit der Überstellung oder Ernenung so zu bemessen, als wäre die Überstellung oder Ernennung bereits zum ersten Tag des Überleitungsmonats wirksam geworden.
+(9) Wird die Beamtin oder der Beamte vor der Vorrückung in die Zielstufe in eine andere Verwendungsgruppe überstellt oder eine Vertragsbedienstete oder ein Vertragsbediensteter vor der Vorrückung in die Zielstufe ins öffentlich-rechtliche Dienstverhältnis ernannt, ist ihr oder sein Besoldungsdienstalter und ihre oder seine Wahrungszulage ab dem Tag der Wirksamkeit der Überstellung oder Ernennung so zu bemessen, als wäre die Überstellung oder Ernennung bereits zum ersten Tag des Überleitungsmonats wirksam geworden. Als Zeitpunkt der Vorrückung in die Zielstufe ist jener Zeitpunkt heranzuziehen, der sich für die neue Verwendungsgruppe unter Anwendung der Bestimmungen über die Überleitung als Termin für die Vorrückung in die Zielstufe ergibt.
 
 ## § 169e
 <!-- {"label":"§ 169e","id":"NOR40220238","since":"2015-02-12","amended_by":"BGBl. I Nr. 112/2019"} -->
