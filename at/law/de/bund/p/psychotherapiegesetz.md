@@ -117,17 +117,17 @@ in österreichisches Recht umgesetzt.
 (2) Soweit die Evaluation den theoretischen Teil des psychotherapeutischen Propädeutikums betrifft, ist dessen Absolvierung durch Bestätigungen über erfolgreich abgelegte Prüfungen in den Bereichen des § 3 Abs. 1 nachzuweisen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40161838","since":"2014-04-25"} -->
+<!-- {"label":"§ 10","id":"NOR40205116","since":"2018-07-01"} -->
 
 **Voraussetzungen für die Ausbildung zum Psychotherapeuten**
 § 10. (1) Das psychotherapeutische Propädeutikum darf nur absolvieren, wer
-- 1. eigenberechtigt ist und entweder
+- 1. handlungsfähig in allen Belangen im Hinblick auf die Berufsausübung ist und entweder
 - 2. die Reifeprüfung an einer allgemeinbildenden oder berufsbildenden höheren Schule einschließlich der Anstalten der Lehrer- und Erzieherbildung oder die Reifeprüfung vor dem Inkrafttreten der entsprechenden Bestimmungen des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, an einer Mittelschule oder einer anderen mittleren Lehranstalt oder eine Studienberechtigungsprüfung gemäß den Bestimmungen des Studienberechtigungsgesetzes, BGBl. Nr. 292/1985, abgelegt hat oder
 - 3. einen in Österreich nostrifizierten, der Reifeprüfung gleichwertigen Abschluß im Ausland erworben hat oder
 - 4. eine Ausbildung im Krankenpflegefachdienst oder in einem medizinisch-technischen Dienst gemäß den Bestimmungen des Bundesgesetzes betreffend die Regelung des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste, BGBl. Nr. 102/1961, absolviert hat oder
 - 5. auf Grund seiner Eignung nach Einholung eines entsprechenden Gutachtens des Psychotherapiebeirates vom Bundeskanzler mit Bescheid zur Absolvierung des psychotherapeutischen Propädeutikums zugelassen worden ist.
 (2) Das psychotherapeutische Fachspezifikum darf nur absolvieren, wer
-- 1. eigenberechtigt ist,
+- 1. handlungsfähig in allen Belangen im Hinblick auf die Berufsausübung ist,
 - 2. das 24. Lebensjahr vollendet hat,
 - 3. die schriftliche Erklärung einer psychotherapeutischen Ausbildungseinrichtung, daß eine Ausbildungsstelle für die Absolvierung des psychotherapeutischen Fachspezifikums, einschließlich des Praktikums gemäß § 6 Abs. 2 Z 2, zur Verfügung gestellt werden wird, vorlegt,
 - 4. das psychotherapeutische Propädeutikum erfolgreich absolviert hat und entweder
@@ -138,12 +138,12 @@ in österreichisches Recht umgesetzt.
 - 9. einen in Österreich nostrifizierten Abschluß eines ordentlichen Studiums im Sinne der Z 8 an einer ausländischen Universität nachweist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40179738","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 11","id":"NOR40205117","since":"2018-07-01"} -->
 
 **Voraussetzungen für die selbständige Ausübung der Psychotherapie**
 § 11. Zur selbständigen Ausübung der Psychotherapie ist berechtigt, wer
 - 1. das psychotherapeutische Propädeutikum und das psychotherapeutische Fachspezifikum erfolgreich absolviert hat,
-- 2. eigenberechtigt ist,
+- 2. handlungsfähig in allen Belangen im Hinblick auf die Berufsausübung ist,
 - 3. das 28. Lebensjahr vollendet hat,
 - 4. die zur Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit sowie die für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache (§ 17 Abs. 3a) nachgewiesen hat und
 - 5. in die Psychotherapeutenliste nach Anhörung des Psychotherapiebeirates eingetragen worden ist.
@@ -253,7 +253,7 @@ zu übermitteln.
 (2) Die Psychotherapeutenliste enthält Namen, Berufsbezeichnung, Zusatzbezeichnung, Berufssitz, Dienstort und psychotherapeutische Ausbildungseinrichtung und ist öffentlich. Die Einsichtnahme in die Psychotherapeutenliste sowie die Anfertigung von Abschriften ist jedermann gestattet. Für Kopien ist ein vom Bundeskanzler festzusetzender Kostenersatz zu leisten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40179759","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40205118","since":"2018-07-01"} -->
 
 **Erlöschen der Berufsberechtigung**
 § 19. (1) Die Berechtigung zur selbständigen Ausübung der Psychotherapie erlischt:
@@ -263,12 +263,12 @@ zu übermitteln.
 (2) Der Bundeskanzler hat nach Anhörung des Psychotherapiebeirates in diesen Fällen die Streichung aus der Psychotherapeutenliste vorzunehmen und mit Bescheid festzustellen, daß die Berechtigung zur selbständigen Ausübung der Psychotherapie und zur Führung der Berufsbezeichnung „Psychotherapeut“ oder „Psychotherapeutin“ nicht besteht. Eine Beschwerde gegen den Bescheid des Bundesministers für Gesundheit hat keine aufschiebende Wirkung.
 (3) Der Bundesminister für Gesundheit hat auf Anfrage der zuständigen Behörden anderer Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft Informationen betreffend Berufsangehörige, die in Österreich in die Psychotherapeutenliste eingetragen sind oder waren, insbesondere über das Vorliegen von strafrechtlichen oder verwaltungsstrafrechtlichen Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die selbständige Ausübung der Psychotherapie auswirken könnten, gemäß der Richtlinie 2011/24/EU insbesondere im Wege des Binnenmarktinformationssystems (IMI) gemäß der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zu erteilen.
 (4) Der Bundesminister für Gesundheit hat die zuständigen Behörden der anderen Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft über das Erlöschen der Berufsberechtigung und die Streichung aus der Psychotherapeutenliste gemäß Abs. 1 und 2 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Hierüber ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
-(5) Die Gerichte sind verpflichtet, den Bundesminister für Gesundheit über die Bestellung eines Sachwalters für einen Psychotherapeuten unverzüglich zu verständigen.
-(6) Die Staatsanwaltschaften sind verpflichtet, den Bundesminister für Gesundheit
-- 1. von der Einleitung und Beendigung eines Ermittlungsverfahrens, soweit ein Zusammenhang mit der selbständigen Ausübung der Psychotherapie besteht, und
-- 2. von der Verhängung und Aufhebung der Untersuchungshaft
-unverzüglich zu verständigen.
-(7) Die Strafgerichte sind verpflichtet, den Bundesminister für Gesundheit von der Beendigung des Hauptverfahrens gemäß der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975, betreffend einen Psychotherapeuten unverzüglich zu verständigen.
+(5) Die Gerichte sind verpflichtet, den Bundesminister für Gesundheit über die Bestellung eines einer gerichtlichen Erwachsenenvertretung und die Eintragung einer gewählten oder gesetzlichen Erwachsenenvertretung in das Österreichische Zentrale Vertretungsverzeichnis für einen Psychotherapeuten unverzüglich zu verständigen.
+(6) Die Staatsanwaltschaften haben den Bundesminister (die Bundesministerin) für Arbeit, Soziales, Gesundheit und Konsumentenschutz über den Beginn und die Beendigung eines Ermittlungsverfahrens, soweit ein Zusammenhang mit der selbständigen Ausübung der Psychotherapie besteht, unverzüglich zu verständigen.
+(7) Die Strafgerichte haben den Bundesminister (die Bundesministerin) für Arbeit, Soziales, Gesundheit und Konsumentenschutz über
+- 1. die Verhängung und Aufhebung der Untersuchungshaft sowie
+- 2. die Beendigung eines Hauptverfahrens nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975, unter Anschluss der das Verfahren abschließenden Entscheidung
+betreffend einen Psychotherapeuten unverzüglich zu verständigen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40161845","since":"2014-04-25"} -->
@@ -358,19 +358,19 @@ unverzüglich zu verständigen.
 (6) Die erstmalige Konstituierung des Psychotherapiebeirates wird durch die Unterlassung einer Entsendung nach Abs. 1 nicht gehindert.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40161850","since":"2014-04-25"} -->
+<!-- {"label":"§ 26","id":"NOR40205119","since":"2018-07-01"} -->
 
 § 26. (1) Der Bundeskanzler hat nach Anhörung des Psychotherapiebeirates bis längstens 30. Juni 1993 auch jene Personen in die Psychotherapeutenliste einzutragen, die
 - 1. auf Grund ihrer beruflichen Tätigkeit eine psychotherapeutische Qualifikation im Sinne des § 1 Abs. 1, die inhaltlich einer nach diesem Bundesgesetz absolvierten Psychotherapieausbildung gleichzuhalten ist, erworben haben,
 - 2. das 28. Lebensjahr vollendet haben,
 - 3. die zur Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit nachgewiesen haben und
-- 4. eigenberechtigt sind.
+- 4. handlungsfähig in allen Belangen im Hinblick auf die Berufsausübung sind.
 (2) Der Bundeskanzler hat nach Anhörung des Psychotherapiebeirates bis längstens 30. Juni 1998 auch jene Personen in die Psychotherapeutenliste einzutragen, die
 - 1. bis längstens 1. Jänner 1992 eine Psychotherapieausbildung, die jener nach diesem Bundesgesetz gleichzuhalten ist, begonnen haben,
 - 2. diese Ausbildung bis längstens 31. Dezember 1997 absolviert haben,
 - 3. das 28. Lebensjahr vollendet haben,
 - 4. die zur Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit nachgewiesen haben und
-- 5. eigenberechtigt sind.
+- 5. handlungsfähig in allen Belangen im Hinblick auf die Berufsausübung sind.
 (3) Für die Eintragung in die Psychotherapeutenliste gelten die §§ 17 und 18. Der Bundeskanzler hat Personen, die die im Abs. 1 oder 2 genannten Voraussetzungen nicht erfüllen, die Eintragung mit Bescheid zu versagen.
 (4) Die im Abs. 1 und 2 genannten Personen sind nach Eintragung in die Psychotherapeutenliste zur selbständigen Ausübung der Psychotherapie berechtigt. Für die Führung der Berufsbezeichnung „Psychotherapeut“ oder „Psychotherapeutin“ gilt § 13, für das Erlöschen der Berufsberechtigung § 19.
 
