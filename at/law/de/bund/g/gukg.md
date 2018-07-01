@@ -1818,10 +1818,9 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 ## § 116b
 <!-- {"label":"§ 116b","id":"NOR40193119","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2017"} -->
 
-§ 116b. (1) Personen, die am 1. Jänner 2018 zur Berufsausübung in einem Gesundheits- und Krankenpflegeberuf nach den Bestimmungen dieses Bundesgesetzes berechtigt sind, haben sich bis 31. Dezember 2018 bei der Registrierungsbehörde gemäß § 4 GBRG registrieren zu lassen.
-(2) Berufsausweise gemäß § 10, die Angehörigen der Gesundheits- und Krankenpflegeberufe vor dem 1. Jänner 2018 ausgestellt wurden, verlieren mit Ausstellung eines Berufsausweises nach dem Gesundheitsberuferegister-Gesetz, spätestens aber mit Ablauf des 31. März 2019, ihre Gültigkeit.
-____________
-(Anm.: Diese Fassung ergibt sich aus dem Fehlen eines Inkrafttretensdatums in § 36 Abs. 21 idF BGBl. I Nr. 54/2017, dürfte jedoch nicht der gesetzgeberischen Absicht entsprechen, vgl. Erläuterungen zu den Parlamentarischen Materialien.)
+**Übergangsbestimmung zum Gesundheitsberuferegister-Gesetz**
+§ 116b. (1) Personen, die am 1. Juli 2018 zur Berufsausübung in einem Gesundheits- und Krankenpflegeberuf nach den Bestimmungen dieses Bundesgesetzes berechtigt sind, haben sich bis 30. Juni 2019 bei der Registrierungsbehörde gemäß § 4 GBRG registrieren zu lassen.
+(2) Berufsausweise gemäß § 10, die Angehörigen der Gesundheits- und Krankenpflegeberufe vor dem 1. Juli 2018 ausgestellt wurden, verlieren mit Ausstellung eines Berufsausweises nach dem Gesundheitsberuferegister-Gesetz, spätestens aber mit Ablauf des 31. Dezember 2019, ihre Gültigkeit.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR40203710","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
