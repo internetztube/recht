@@ -216,10 +216,10 @@ in Stufe 7 1688,90 Euro.
 - 3. die Neubemessung des Pflegegeldes, die sich auf Grund von gesetzlichen Änderungen oder der alljährlichen Anpassung der nach § 7 auf das Pflegegeld anzurechnenden Leistungen ergibt, wird mit Beginn des Monats wirksam, in dem diese Änderung eingetreten ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12107005","since":"1993-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40205187","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Anzeigepflicht**
-§ 10. Anspruchsberechtigte, Anspruchswerber, gesetzliche Vertreter und Sachwalter, zu deren Wirkungsbereich die Antragstellung auf Gewährung oder die Empfangnahme von Pflegegeld gehört, sind verpflichtet, jede ihnen bekannte Veränderung in den Voraussetzungen für den Pflegegeldbezug, die den Verlust, eine Minderung, das Ruhen des Anspruches oder eine Anrechnung auf das Pflegegeld begründet, binnen vier Wochen dem zuständigen Entscheidungsträger anzuzeigen.
+§ 10. Anspruchsberechtigte, Anspruchswerber und gesetzliche Vertreter (§ 1034 ABGB, JGS Nr. 946/1811), zu deren Wirkungsbereich die Antragstellung auf Gewährung oder die Empfangnahme von Pflegegeld gehört, sind verpflichtet, jede ihnen bekannte Veränderung in den Voraussetzungen für den Pflegegeldbezug, die den Verlust, eine Minderung, das Ruhen des Anspruches oder eine Anrechnung auf das Pflegegeld begründet, binnen vier Wochen dem zuständigen Entscheidungsträger anzuzeigen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40019288","since":"2001-07-01","amended_by":"BGBl. I Nr. 69/2001"} -->
@@ -285,13 +285,13 @@ stationär gepflegt, so geht für die Zeit dieser Pflege der Anspruch auf Pflege
 § 15. Die Exekutionsordnung, RGBl. Nr. 79/1896, regelt, inwieweit Pflegegelder nach diesem Bundesgesetz verpfändet und gepfändet werden können.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40019290","since":"2001-07-01","amended_by":"BGBl. I Nr. 69/2001"} -->
+<!-- {"label":"§ 16","id":"NOR40205188","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Übergang von Schadenersatzansprüchen**
 § 16. (1) Kann ein Bezieher von Pflegegeld den Ersatz des Schadens, der ihm durch einen Unfall oder ein sonstiges Ereignis entstanden ist, auf Grund anderer Rechtsvorschriften beanspruchen, so geht dieser Anspruch insoweit auf den Bund oder den Träger der Sozialversicherung über, als dieser aus diesem Anlaß Pflegegeld zu leisten hat. Dies gilt nicht für den Anspruch auf Schmerzengeld.
 (2) Der Entscheidungsträger hat Ersatzbeträge, die der Ersatzpflichtige dem Bezieher von Pflegegeld in Unkenntnis des Anspruchsüberganges gemäß Abs. 1 geleistet hat, auf das Pflegegeld anzurechnen. Im Ausmaß der Anrechnung erlischt der auf den Bund oder Träger der Sozialversicherung übergegangene Ersatzanspruch gegen den Ersatzpflichtigen.
 (3) § 332 Abs. 3, 5 und 6, §§ 333 bis 335 ASVG, § 190 Abs. 3 GSVG, § 3 FSVG, § 178 Abs. 3 BSVG, § 125 Abs. 3 und 4 B-KUVG sowie § 94 Abs. 3 und 4 HVG sind anzuwenden.
-(4) Der Bezieher von Pflegegeld, sein gesetzlicher Vertreter oder Sachwalter, zu dessen Wirkungsbereich die Empfangnahme von Pflegegeld gehört, ist verpflichtet, dem Entscheidungsträger über alle für die Prüfung bzw. Durchsetzung von Ansprüchen nach den Abs. 1 bis 3 maßgebenden Umstände binnen vier Wochen wahrheitsgemäß Auskunft zu erteilen.
+(4) Der Bezieher von Pflegegeld oder sein gesetzlicher Vertreter (§ 1034 ABGB), zu dessen Wirkungsbereich die Empfangnahme von Pflegegeld gehört, ist verpflichtet, dem Entscheidungsträger über alle für die Prüfung bzw. Durchsetzung von Ansprüchen nach den Abs. 1 bis 3 maßgebenden Umstände binnen vier Wochen wahrheitsgemäß Auskunft zu erteilen.
 (5) Zur Entscheidung von Streitigkeiten betreffend Schadenersatz sind die ordentlichen Gerichte berufen.
 
 ## § 17
@@ -303,10 +303,10 @@ stationär gepflegt, so geht für die Zeit dieser Pflege der Anspruch auf Pflege
 (3) Das Pflegegeld für Anspruchsberechtigte gemäß § 3 Abs. 1 Z 1 lit. e und g, Z 5, Z 6 und Z 8 sowie § 3a wird monatlich im Nachhinein am Ersten des Folgemonats ausbezahlt; § 104 Abs. 2 ASVG ist sinngemäß anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40144594","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40205189","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
-§ 18. (1) Das Pflegegeld wird an den Anspruchsberechtigten ausgezahlt. Ist der Anspruchsberechtigte geschäftsunfähig oder beschränkt geschäftsfähig, so ist das Pflegegeld dem gesetzlichen Vertreter auszuzahlen. Ist für einen Anspruchsberechtigten ein Sachwalter bestellt, so ist diesem das Pflegegeld auszuzahlen, wenn die Angelegenheiten, mit deren Besorgung er betraut worden ist, die Empfangnahme dieser Leistung umfassen.
-(1a) Erhält eine pflegebedürftige Person auf Kosten oder unter Kostenbeteiligung eines Landes, einer Gemeinde oder eines Sozialhilfeträgers teilstationäre Betreuung, so kann – die schriftliche Zustimmung der pflegebedürftigen Person, ihres gesetzlichen Vertreters oder ihres Sachwalters vorausgesetzt – bis auf Widerruf für künftige Auszahlungen das Pflegegeld zur Gänze dem jeweiligen Kostenträger zur Verrechnung für die Dauer und im Umfang der Leistungserbringung mit schuldbefreiender Wirkung gegenüber der pflegebedürftigen Person ausgezahlt werden. Unter teilstationärer Betreuung sind Angebote einer ganz oder zumindest halbtägigen Tagesstruktur für betreuungs- bzw. pflegebedürftige Menschen, die nicht in stationären Einrichtungen leben und die in eigens dafür errichteten Einrichtungen oder Senioreneinrichtungen jedenfalls tagsüber erbracht werden, zu verstehen. Der jeweilige Kostenträger hat der pflegebedürftigen Person den verbleibenden Pflegegeldbetrag zumindest in der Höhe von 10°vH des Pflegegeldes der Stufe 3 auszuzahlen und dem Entscheidungsträger das Ende der teilstationären Betreuung umgehend zu melden. Bescheide über die Auszahlung des Pflegegeldes an den jeweiligen Kostenträger sind nicht zu erlassen.
+§ 18. (1) Das Pflegegeld wird an den Anspruchsberechtigten ausgezahlt. Ist der Anspruchsberechtigte nicht geschäftsfähig, so ist das Pflegegeld dem gesetzlichen Vertreter (§ 1034 ABGB) auszuzahlen, wenn die Angelegenheiten, mit deren Besorgung er betraut ist, die Empfangnahme dieser Leistung umfassen.
+(1a) Erhält eine pflegebedürftige Person auf Kosten oder unter Kostenbeteiligung eines Landes, einer Gemeinde oder eines Sozialhilfeträgers teilstationäre Betreuung, so kann – die schriftliche Zustimmung der pflegebedürftigen Person oder ihres gesetzlichen Vertreters (§ 1034 ABGB) vorausgesetzt – bis auf Widerruf für künftige Auszahlungen das Pflegegeld zur Gänze dem jeweiligen Kostenträger zur Verrechnung für die Dauer und im Umfang der Leistungserbringung mit schuldbefreiender Wirkung gegenüber der pflegebedürftigen Person ausgezahlt werden. Unter teilstationärer Betreuung sind Angebote einer ganz oder zumindest halbtägigen Tagesstruktur für betreuungs- bzw. pflegebedürftige Menschen, die nicht in stationären Einrichtungen leben und die in eigens dafür errichteten Einrichtungen oder Senioreneinrichtungen jedenfalls tagsüber erbracht werden, zu verstehen. Der jeweilige Kostenträger hat der pflegebedürftigen Person den verbleibenden Pflegegeldbetrag zumindest in der Höhe von 10°vH des Pflegegeldes der Stufe 3 auszuzahlen und dem Entscheidungsträger das Ende der teilstationären Betreuung umgehend zu melden. Bescheide über die Auszahlung des Pflegegeldes an den jeweiligen Kostenträger sind nicht zu erlassen.
 (2) Erhält eine pflegebedürftige Person auf Kosten oder unter Kostenbeteiligung eines Landes, einer Gemeinde oder eines Sozialhilfeträgers ambulante oder teilstationäre Pflegeleistungen, für die sie zum gänzlichen oder teilweisen Kostenersatz verpflichtet ist, so kann das Pflegegeld bis zur Höhe der Kostenersatzforderung von Amts wegen dem Empfänger des Kostenersatzes mit schuldbefreiender Wirkung gegenüber der pflegebedürftigen Person ausgezahlt werden, sofern die pflegebedürftige Person mit der Zahlung des Kostenersatzes mindestens zwei Monate ab Rechnungslegung im Verzug ist. Bescheide sind nur dann zu erlassen, wenn dies die pflegebedürftige Person innerhalb einer Frist von drei Monaten ab Änderung der Auszahlung beantragt. Nach Ablauf eines Jahres ab Änderung der Auszahlung oder wenn die Pflegeleistungen vom Erbringer zur Gänze eingestellt werden, ist das Pflegegeld auf Antrag oder von Amts wegen wieder an den Anspruchsberechtigten auszuzahlen.
 (3) Die Entscheidungsträger haben die Auszahlung in der Weise zu veranlassen, daß das Pflegegeld von einer allfälligen anderen Geldleistung getrennt ausgewiesen wird.
 (4) Die nach diesem Bundesgesetz gebührenden Geldleistungen sind auf Beträge von vollen 10 Cent zu runden; dabei sind Beträge unter 5 Cent zu vernachlässigen und Beträge von 5 Cent an auf 10 Cent zu ergänzen.
@@ -553,19 +553,19 @@ Für Personen nach
 § 24. Auf das Verfahren finden, soweit dieses Bundesgesetz nichts anderes bestimmt, vor den Sozialversicherungsträgern die Bestimmungen der §§ 354, 358 bis 361, 362a bis 367 ASVG und vor den übrigen Entscheidungsträgern die Vorschriften des AVG mit Ausnahme der §§ 45 Abs. 3 und 68 Abs. 2 AVG Anwendung.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40130116","since":"2012-01-01","amended_by":"BGBl. I Nr. 58/2011"} -->
+<!-- {"label":"§ 25","id":"NOR40205190","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Antragstellung**
 § 25. (1) Die Leistungen nach diesem Bundesgesetz sind, ausgenommen bei Einleitung eines amtswegigen Verfahrens zur Feststellung der Anspruchsvoraussetzungen gemäß §§ 4 und 4a durch einen Unfallversicherungsträger durch Antrag beim zuständigen Entscheidungsträger geltend zu machen. Wird der Antrag bei einer anderen Behörde, einem anderen Sozialversicherungsträger, einem Gericht oder einem Gemeindeamt eingebracht, so ist der Antrag unverzüglich an den zuständigen Entscheidungsträger weiterzuleiten und gilt als ursprünglich richtig eingebracht.
-(2) Antragsberechtigt gemäß Abs. 1 sind der Anspruchswerber selbst, sein gesetzlicher Vertreter oder sein Sachwalter, wenn er mit der Besorgung dieser Angelegenheit betraut worden ist. Überdies kann ein Antrag auf Zuerkennung oder Erhöhung des Pflegegeldes auch durch Familienmitglieder oder Haushaltsangehörige ohne Nachweis der Bevollmächtigung gestellt werden, wenn kein Zweifel über Bestand und Umfang der Vertretungsbefugnis besteht.
+(2) Antragsberechtigt gemäß Abs. 1 sind der Anspruchswerber selbst oder sein gesetzlicher Vertreter (§ 1034 ABGB), wenn er mit der Besorgung dieser Angelegenheit betraut worden ist. Überdies kann ein Antrag auf Zuerkennung oder Erhöhung des Pflegegeldes auch durch Familienmitglieder oder Haushaltsangehörige ohne Nachweis der Bevollmächtigung gestellt werden, wenn kein Zweifel über Bestand und Umfang der Vertretungsbefugnis besteht.
 (3) Bei Vorliegen der Voraussetzungen für den Anspruchsübergang gemäß § 13 ist auch der Kostenträger antragsberechtigt; die Antragstellung begründet keine Parteistellung des Kostenträgers, die über den Ersatzanspruch gemäß § 13 hinausgeht. Die Antragstellung gilt als Verständigung gemäß § 13 Abs. 2.
 (4) Anträge auf Zuerkennung oder Erhöhung des Pflegegeldes sind ohne Durchführung eines Ermittlungsverfahrens zurückzuweisen, wenn seit Rechtskraft der letzten Entscheidung noch kein Jahr verstrichen ist und keine wesentliche Änderung der Anspruchsvoraussetzungen glaubhaft bescheinigt ist.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40144597","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 25a","id":"NOR40205191","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Begutachtung**
-§ 25a. (1) Auf Wunsch des Pflegebedürftigen, seines gesetzlichen Vertreters oder Sachwalters ist bei der Untersuchung die Anwesenheit und Anhörung einer Person seines Vertrauens zu ermöglichen. Hieraus entstehende Kosten werden nicht ersetzt.
+§ 25a. (1) Auf Wunsch des Pflegebedürftigen oder seines gesetzlichen Vertreters (§ 1034 ABGB) ist bei der Untersuchung die Anwesenheit und Anhörung einer Person seines Vertrauens zu ermöglichen. Hieraus entstehende Kosten werden nicht ersetzt.
 (2) Bei der Begutachtung von pflegebedürftigen Personen in stationären Einrichtungen sind zur Beurteilung der konkreten Pflegesituation auch Informationen des Pflegepersonals einzuholen und die Pflegedokumentation zu berücksichtigen.
 (3) Bei pflegebedürftigen Personen, die durch ambulante Dienste betreut werden, sind bei der Begutachtung zur Verfügung gestellte Pflegedokumentationen zu berücksichtigen.
 (4) Bei pflegebedürftigen Personen, die im Rahmen eines Betreuungsverhältnisses im Sinne des HBeG oder gemäß § 159 GewO 1994 betreut werden, sind bei der Begutachtung Informationen der Betreuungskräfte zur Beurteilung der konkreten Pflegesituation einzuholen und zur Verfügung gestellte Betreuungsdokumentationen und Haushaltsbücher zu berücksichtigen. Die Betreuungskräfte sind dabei zur Auskunft verpflichtet; hieraus entstehende Kosten werden nicht ersetzt.
@@ -681,10 +681,10 @@ Die beim Hauptverband der österreichischen Sozialversicherungsträger dafür an
 (4) Die Sozialversicherungsanstalt der Bauern ist verpflichtet, die in Abs. 3 angeführten personenbezogenen Daten im Einzelfall der Anwendung Pflegegeldinformation – PFIF des Hauptverbandes der österreichischen Sozialversicherungsträger zur Selektionsmöglichkeit für weitere Qualitätssicherungsmaßnahmen und zur Besorgung der Statistik elektronisch zu übermitteln.
 
 ## § 33b
-<!-- {"label":"§ 33b","id":"NOR40019295","since":"2001-07-01","amended_by":"BGBl. I Nr. 69/2001"} -->
+<!-- {"label":"§ 33b","id":"NOR40205192","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Information und Kontrolle**
-§ 33b. (1) Die Entscheidungsträger haben den Anspruchsberechtigten, seinen gesetzlichen oder bevollmächtigten Vertreter bzw. den Sachwalter über den Zweck des Pflegegeldes (§ 1) zu informieren.
+§ 33b. (1) Die Entscheidungsträger haben den Anspruchsberechtigten und seinen gesetzlichen (§ 1034 ABGB) oder bevollmächtigten Vertreter über den Zweck des Pflegegeldes (§ 1) zu informieren.
 (2) Die Entscheidungsträger sind berechtigt, die zweckgemäße Verwendung des Pflegegeldes zu kontrollieren; die im Abs. 1 genannten Personen haben die dazu erforderlichen Auskünfte zu erteilen. Wenn Hinweise auf eine drohende Unterversorgung vorliegen, ist auch der Zutritt zu den Wohnräumen des Pflegebedürftigen zu gewähren.
 (3) Wenn die im Abs. 1 genannten Personen ihren Verpflichtungen gemäß Abs. 2 nicht oder nicht ausreichend nachkommen, kann das Pflegegeld für die Dauer der Weigerung gemindert, entzogen oder durch Sachleistungen ersetzt werden (§ 20).
 
