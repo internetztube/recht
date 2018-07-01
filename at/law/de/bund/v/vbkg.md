@@ -148,14 +148,14 @@ language_status: "official"
 § 15. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40173498","since":"2016-01-09","amended_by":"BGBl. I Nr. 105/2015"} -->
+<!-- {"label":"Anl. 1","id":"NOR40192496","since":"2018-07-01","amended_by":"BGBl. I Nr. 50/2017"} -->
 
 **Anhang**
 Richtlinien und Verordnungen nach § 3:
 1.
 - a) Richtlinie 2011/83/EU über die Rechte der Verbraucher, zur Abänderung der Richtlinie 93/13/EWG und der Richtlinie 1999/44/EG sowie zur Aufhebung der Richtlinie 85/577/EWG und der Richtlinie 97/7/EG, ABl. Nr. L 304 vom 22. November 2011, S. 64;
 - b) Richtlinie 2008/48/EG über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG, ABl. L 133 vom 22. Mai. 2008, S. 66, soweit diese Richtlinie nicht die in Z 3 lit. b angeführten Bereiche betrifft.
-- c) Richtlinie 90/314/EWG 1990 über Pauschalreisen, ABl. Nr. L 158 vom 23. Juni 1990, S. 59, soweit diese Richtlinie nicht die in Z 3 lit. c angeführten Bereiche betrifft;
+- c) Richtlinie (EU) 2015/2302 über Pauschalreisen und verbundene Reiseleistungen, zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2011/83/EU sowie zur Aufhebung der Richtlinie 90/314/EWG, ABl. Nr. L 326 vom 11.12.2015 S. 1, soweit diese Richtlinie nicht die in Z 3 lit. c angeführten Bereiche betrifft;
 - d) Richtlinie 93/13/EWG über missbräuchliche Klauseln in Verbraucherverträgen, ABl. Nr. L 95 vom 21. April 1993, S. 29;
 - e) Richtlinie 2008/122/EG über den Schutz der Verbraucher im Hinblick auf bestimmte Aspekte von Teilzeitnutzungsverträgen, Verträgen über langfristige Urlaubsprodukte sowie Wiederverkaufs- und Tauschverträgen, ABl. L 33 vom 3. Februar 2009, S. 10;
 (Anm.: lit. f) aufgehoben durch BGBl. I Nr. 33/2014)
@@ -171,7 +171,7 @@ Richtlinien und Verordnungen nach § 3:
 3.
 - a) Artikel 1, 2 Buchstabe c, 4, 5, 6, 7 und 8 der Richtlinie 2006/114/EG über irreführende und vergleichende Werbung, ABl. L 376 vom 27. Dezember 2006, S. 21;
 - b) Richtlinie 2008/48/EG über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG, ABl. L 133 vom 22. Mai 2008, S. 66, soweit diese Richtlinie auch gewerberechtliche Bestimmungen über die Vermittlung von Personalkrediten und Finanzierungen betrifft.
-- c) Richtlinie 90/314/EWG über Pauschalreisen, ABl. Nr. L 158 vom 23. Juni 1990, S. 59, soweit diese Richtlinie auch gewerberechtliche Informationspflichten und die Sicherung der Ansprüche von Reisenden betrifft;
+- c) Richtlinie (EU) 2015/2302 über Pauschalreisen und verbundene Reiseleistungen, zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2011/83/EU sowie zur Aufhebung der Richtlinie 90/314/EWG, ABl. Nr. L 326 vom 11.12.2015 S. 1, soweit diese Richtlinie auch gewerberechtliche Informationspflichten und die Sicherung der Ansprüche von Reisenden betrifft;
 (Anm.: lit. d) aufgehoben durch BGBl. I Nr. 2/2012)
 - e) Richtlinie 98/6/EG über den Schutz der Verbraucher bei der Angabe der Preise der ihnen angebotenen Erzeugnisse, ABl. Nr. L 80 vom 18. März 1998, S. 27;
 - f) Richtlinie 2005/29/EG über unlautere Geschäftspraktiken im binnenmarktinternen Geschäftsverkehr zwischen Unternehmen und Verbrauchern und zur Änderung der Richtlinie 84/450/EWG des Rates, der Richtlinie 97/7/EG, 98/27/EG und 2002/65/EG des Europäischen Parlamentes und des Rates sowie der Verordnung Nr. (EG) 2006/2004 des Europäischen Parlamentes und des Rates (Richtlinie über unlautere Geschäftspraktiken), ABl. Nr. L 149 vom 11. Juni 2005, S. 22.
