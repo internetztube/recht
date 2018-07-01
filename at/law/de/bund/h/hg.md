@@ -1238,13 +1238,13 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 § 70. Die Teilnahme an Hochschullehrgängen gemäß § 39 Abs. 1 bis 3, die im öffentlich-rechtlichen Bildungsauftrag der Pädagogischen Hochschule durchgeführt werden, ist für die Teilnehmerinnen und Teilnehmer frei von Lehrgangsbeiträgen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40202613","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 71","id":"NOR40202968","since":"2018-07-01","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Erlass und Erstattung des Studienbeitrages**
 § 71. (1) Der Studienbeitrag ist insbesondere zu erlassen
 - 1. ordentlichen Studierenden für die Semester, in denen sie nachweislich Studien oder Praxiszeiten im Rahmen von transnationalen EU-, staatlichen oder universitären Mobilitätsprogrammen absolvieren werden;
 - 2. ordentlichen Studierenden für die Semester, in denen sie auf Grund verpflichtender Bestimmungen im Curriculum Studien im Ausland absolvieren werden;
-- 3. Studierenden, die die Voraussetzungen gemäß § 69 Abs. 1 erfüllen, auch bei Überschreitung des in Abs. 1 festgelegten Zeitraumes, wenn sie im Kalenderjahr vor dem jeweiligen Semesterbeginn durch eine Erwerbstätigkeit in Anspruch genommen waren, durch die sie ein Jahreseinkommen zumindest in der Höhe des 14-fachen Betrages gem. § 5 Abs. 2 ASVG in der jeweils geltenden Fassung erzielt haben. Die §§ 8 bis 11 Studienförderungsgesetz sind bei der Einkommensberechnung anzuwenden;
+(Anm.: Z 3 aufgehoben durch Art. 1 Z 58, BGBl. I Nr. 129/2017)
 - 4. ordentlichen Studierenden, wenn die von ihnen zuletzt besuchte ausländische postsekundäre Bildungseinrichtung mit der österreichischen Pädagogischen Hochschule ein Partnerschaftsabkommen abgeschlossen hat, welches auch den gegenseitigen Erlass des Studienbeitrages vorsieht;
 - 5. ordentlichen Studierenden, wenn sie Staatsangehörige von in der Studienbeitragsverordnung festgelegten Staaten sind, wobei sich die Festlegung an den „Least Developed Countries“ gemäß der „DAC List of ODA Recipients“ zu orientieren hat, welche vom Ausschuss für Entwicklungshilfe (kurz DAC) der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) erstellt wird;
 - 6. ordentlichen Studierenden, welche die Voraussetzungen gemäß § 69 Abs. 1 erfüllen, auch bei Überschreitung des in Abs. 1 festgelegten Zeitraumes für Semester, in denen sie nachweislich mehr als zwei Monate durch Krankheit oder Schwangerschaft bzw. durch Kinderbetreuungspflichten von Kindern bis zum 7. Geburtstag oder einem allfälligen späteren Schuleintritt oder durch andere gleichartige Betreuungspflichten am Studium gehindert waren;
