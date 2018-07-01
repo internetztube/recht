@@ -13,29 +13,13 @@ language_status: "official"
 # Ehegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40013408","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 1","id":"NOR40192558","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Erster Abschnitt**
 **Recht der Eheschließung**
 **A. Ehefähigkeit**
-§ 1. (1) Personen, die das 18. Lebensjahr vollendet haben, sind ehemündig.
-(2) Das Gericht hat eine Person, die das 16. Lebensjahr vollendet hat, auf ihren Antrag für ehemündig zu erklären, wenn der künftige Ehegatte volljährig ist und sie für diese Ehe reif erscheint.
-
-## § 2
-<!-- {"label":"§ 2","id":"NOR12024697","since":"1938-08-01"} -->
-
-**§ 2**
-**Geschäftsunfähigkeit**
-Wer geschäftsunfähig ist, kann eine Ehe nicht eingehen.
-
-## § 3
-<!-- {"label":"§ 3","id":"NOR12024699","since":"1978-01-01"} -->
-
-**§ 3**
-**Einwilligung des gesetzlichen Vertreters und des Erziehungsberechtigten**
-(1) Wer minderjährig oder aus anderen Gründen in der Geschäftsfähigkeit beschränkt ist, bedarf zur Eingehung einer Ehe der Einwilligung seines gesetzlichen Vertreters.
-(2) Außerdem bedarf er der Einwilligung desjenigen, dem seine Pflege und Erziehung zustehen.
-(3) Werden die nach den Abs. 1 und 2 erforderlichen Einwilligungen verweigert, so hat das Gericht sie auf Antrag des Verlobten, der ihrer bedarf, zu ersetzen, wenn keine gerechtfertigten Gründe für die Weigerung vorliegen.
+§ 1. (1) Ehefähig ist, wer volljährig und entscheidungsfähig ist.
+(2) Das Gericht hat eine Person, die das 16. Lebensjahr vollendet hat, auf ihren Antrag für ehefähig zu erklären, wenn der künftige Ehegatte volljährig ist und sie für diese Ehe reif erscheint; die minderjährige Person bedarf zur Eingehung der Ehe der Zustimmung des gesetzlichen Vertreters. Verweigert dieser die Zustimmung, so hat das Gericht sie auf Antrag der minderjährigen Person, die ihrer bedarf, zu ersetzen, wenn keine gerechtfertigten Gründe für die Weigerung vorliegen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12024705","since":"1938-08-01"} -->
@@ -65,12 +49,12 @@ Niemand darf eine Ehe eingehen, bevor seine frühere Ehe für nichtig erklärt o
 Eine Ehe soll nicht geschlossen werden zwischen einem angenommenen Kinde und seinen Abkömmlingen einerseits und dem Annehmenden andererseits, solange das durch die Annahme begründete Rechtsverhältnis besteht.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12024723","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
+<!-- {"label":"§ 15","id":"NOR40192559","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **C. Eheschließung**
 **§ 15**
 (1) Eine Ehe kommt nur zustande, wenn die Eheschließung vor einem Standesbeamten stattgefunden hat.
-(2) Als Standesbeamter im Sinne des Abs. 1 gilt auch, wer, ohne Standesbeamter zu sein, das Amt eines Standesbeamten öffentlich ausgeübt und die Ehe in das Ehebuch eingetragen hat.
+(2) Als Standesbeamter im Sinne des Abs. 1 gilt auch, wer, ohne Standesbeamter zu sein, das Amt eines Standesbeamten öffentlich ausgeübt und die Eintragung der Ehe in das Ehebuch oder das Zentrale Personenstandsregister durchgeführt oder veranlasst hat.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12024727","since":"1938-08-01"} -->
@@ -96,12 +80,11 @@ Eine Ehe soll nicht geschlossen werden zwischen einem angenommenen Kinde und sei
 (2) Die Ehe ist jedoch als von Anfang an gültig anzusehen, wenn die Ehegatten nach der Eheschließung fünf Jahre oder, falls einer von ihnen vorher verstorben ist, bis zu dessen Tode, jedoch mindestens drei Jahre, als Ehegatten miteinander gelebt haben, es sei denn, daß bei Ablauf der fünf Jahre oder zur Zeit des Todes des einen Ehegatten die Nichtigkeitsklage erhoben ist.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12024737","since":"1938-08-01"} -->
+<!-- {"label":"§ 22","id":"NOR40192560","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**§ 22**
-**Mangel der Geschäfts- oder Urteilsfähigkeit**
-(1) Eine Ehe ist nichtig, wenn einer der Ehegatten zur Zeit der Eheschließung geschäftsunfähig war oder sich im Zustand der Bewußtlosigkeit oder vorübergehenden Störung der Geistestätigkeit befand.
-(2) Die Ehe ist jedoch als von Anfang an gültig anzusehen, wenn der Ehegatte nach dem Wegfall der Geschäftsunfähigkeit, der Bewußtlosigkeit oder der Störung der Geistestätigkeit zu erkennen gibt, daß er die Ehe fortsetzen will.
+**Mangel der Ehefähigkeit**
+§ 22. (1) Eine Ehe ist nichtig, wenn einer der Ehegatten zur Zeit der Eheschließung nicht ehefähig war und nicht der Aufhebungsgrund des § 35 vorliegt.
+(2) Die Ehe ist jedoch als von Anfang an gültig anzusehen, wenn der Ehegatte nach Eintritt der Ehefähigkeit zu erkennen gibt, dass er die Ehe fortsetzen will.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12024739","since":"1938-08-01"} -->
@@ -131,23 +114,23 @@ Eine Ehe soll nicht geschlossen werden zwischen einem angenommenen Kinde und sei
 Niemand kann sich auf die Nichtigkeit einer Ehe berufen, solange nicht die Ehe durch gerichtliches Urteil für nichtig erklärt worden ist.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40112791","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 28","id":"NOR40192561","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**§ 28**
-**Klagebefugnis**
-(1) Ist eine Ehe auf Grund des § 23 dieses Gesetzes nichtig, so kann nur der Staatsanwalt die Nichtigkeitsklage erheben.
-(2) In allen übrigen Fällen der Nichtigkeit kann die Staatsanwaltschaft und jeder der Ehegatten, im Fall des § 24 auch der frühere Ehegatte oder eingetragene Partner die Nichtigkeitsklage erheben. Ist die Ehe aufgelöst, so kann nur die Staatsanwaltschaft die Nichtigkeitsklage erheben.
-(3) Sind beide Ehegatten verstorben, so kann eine Nichtigkeitsklage nicht mehr erhoben werden.
+**Begehren der Nichtigerklärung**
+§ 28. (1) Ist eine Ehe auf Grund des § 22 Abs. 1 nichtig, so kann einer der beiden Ehegatten die Nichtigerklärung begehren. Ist eine Ehe auf Grund des § 23 Abs. 1 nichtig, so kann nur der Staatsanwalt die Nichtigerklärung begehren.
+(2) In allen übrigen Fällen der Nichtigkeit können der Staatsanwalt und jeder der Ehegatten, im Fall des § 24 auch der frühere Ehegatte oder eingetragene Partner die Nichtigerklärung begehren. Ist die Ehe aufgelöst, so kann nur der Staatsanwalt die Nichtigerklärung begehren.
+(3) Sind beide Ehegatten verstorben, so kann die Nichtigerklärung nicht mehr begehrt werden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12024751","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
+<!-- {"label":"§ 29","id":"NOR40192562","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**III. Folgen der Nichtigkeit**
-§ 29. (Anm.: aufgehoben durch Art. II Z 3 BGBl. Nr. 403/1977.)
+§ 29. (1) Die Nichtigerklärung kann ein Ehegatte nur selbst begehren, wenn er dafür entscheidungsfähig ist.
+(2) Fehlt ihm diese Fähigkeit, so kann ihn ein gesetzlicher Vertreter dabei nur vertreten, wenn die Vertretungshandlung zur Wahrung seines Wohles erforderlich ist. Gibt der Ehegatte aber zu erkennen, dass er die vom gesetzlichen Vertreter geplante Vertretungshandlung ablehnt, so hat diese zu unterbleiben, es sei denn, sein Wohl wäre sonst erheblich gefährdet.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12024755","since":"1938-08-01"} -->
+<!-- {"label":"§ 31","id":"NOR40192563","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
+**III. Folgen der Nichtigkeit**
 **§ 31**
 **Vermögensrechtliche Beziehungen der Ehegatten**
 (1) Hat auch nur einer der Ehegatten die Nichtigkeit der Ehe bei der Eheschließung nicht gekannt, so finden auf das Verhältnis der Ehegatten in vermögensrechtlicher Beziehung die im Falle der Scheidung geltenden Vorschriften entsprechende Anwendung. Dabei ist ein Ehegatte, dem die Nichtigkeit der Ehe bei der Eheschließung bekannt war, wie ein für schuldig erklärter Ehegatte zu behandeln.
@@ -175,7 +158,7 @@ Einem Dritten gegenüber können aus der Nichtigkeit der Ehe Einwendungen gegen 
 Die Ehe wird durch gerichtliches Urteil aufgehoben. Sie ist mit der Rechtskraft des Urteils aufgelöst.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40013409","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 35","id":"NOR40192564","since":"2018-07-01"} -->
 
 **II. Aufhebungsgründe**
 **§ 35**
@@ -217,23 +200,30 @@ Die Ehe wird durch gerichtliches Urteil aufgehoben. Sie ist mit der Rechtskraft 
 (1) Ein Ehegatte kann Aufhebung der Ehe begehren, wenn er zur Eingehung der Ehe widerrechtlich durch Drohung bestimmt worden ist.
 (2) Die Aufhebung ist ausgeschlossen, wenn der Ehegatte nach Aufhören der durch die Drohung begründeten Zwangslage zu erkennen gegeben hat, daß er die Ehe fortsetzen will.
 
-## § 40
-<!-- {"label":"§ 40","id":"NOR12024773","since":"1938-08-01"} -->
+## § 39a
+<!-- {"label":"§ 39a","id":"NOR40192574","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **III. Erhebung der Aufhebungsklage**
+**Begehren der Aufhebung**
+§ 39a. (1) Die Aufhebung der Ehe kann ein Ehegatte nur selbst begehren, wenn er dafür entscheidungsfähig ist.
+(2) Fehlt ihm diese Fähigkeit, so kann ihn ein gesetzlicher Vertreter dabei nur vertreten, wenn die Vertretungshandlung zur Wahrung seines Wohles erforderlich ist. Gibt der Ehegatte aber zu erkennen, dass er die vom gesetzlichen Vertreter geplante Vertretungshandlung ablehnt, so hat diese zu unterbleiben, es sei denn, sein Wohl wäre sonst erheblich gefährdet.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40192565","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
 **§ 40**
 **Klagefrist**
 (1) Die Aufhebungsklage kann nur binnen eines Jahres erhoben werden.
-(2) Die Frist beginnt in den Fällen des § 35 mit dem Zeitpunkt, in welchem die Eingehung oder die Bestätigung der Ehe dem gesetzlichen Vertreter bekannt wird oder der Ehegatte die unbeschränkte Geschäftsfähigkeit erlangt, in den Fällen der §§ 36 bis 38 mit dem Zeitpunkt, in welchem der Ehegatte den Irrtum oder die Täuschung entdeckt, in dem Falle des § 39 mit dem Zeitpunkt, in welchem die Zwangslage aufhört.
+(2) Die Frist beginnt im Fall des § 35 mit dem Zeitpunkt, in welchem die Eingehung oder die Bestätigung der Ehe dem gesetzlichen Vertreter bekannt wird oder der Ehegatte entscheidungsfähig wird, in den Fällen der §§ 36 bis 38 mit dem Bekanntwerden des Irrtums oder der Täuschung, im Fall des § 39 mit dem Ende der Zwangslage.
 (3) Der Lauf der Frist ist gehemmt, solange der klageberechtigte Ehegatte innerhalb der letzten sechs Monate der Klagefrist durch einen unabwendbaren Zufall an der Erhebung der Aufhebungsklage gehindert ist.
-(4) Hat ein klageberechtigter Ehegatte, der geschäftsunfähig ist, keinen gesetzlichen Vertreter, so endet die Klagefrist nicht vor dem Ablauf von sechs Monaten nach dem Zeitpunkt, von dem an der Ehegatte die Aufhebungsklage selbständig erheben kann oder in dem der Mangel der Vertretung aufhört.
+(4) Hat ein klageberechtigter Ehegatte, der nicht entscheidungsfähig ist, keinen gesetzlichen Vertreter, so endet die Klagefrist nicht vor dem Ablauf von sechs Monaten nach dem Zeitpunkt, von dem an der Ehegatte die Aufhebungsklage selbständig erheben kann.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12024775","since":"1938-08-01"} -->
+<!-- {"label":"§ 41","id":"NOR40192566","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **§ 41**
 **Versäumung der Klagefrist durch den gesetzlichen Vertreter**
-Hat der gesetzliche Vertreter eines geschäftsunfähigen Ehegatten die Aufhebungsklage nicht rechtzeitig erhoben, so kann der Ehegatte selbst innerhalb von sechs Monaten seit dem Wegfall der Geschäftsunfähigkeit die Aufhebungsklage erheben.
+Hat der gesetzliche Vertreter eines nicht entscheidungsfähigen Ehegatten die Aufhebungsklage nicht rechtzeitig erhoben, so kann der Ehegatte selbst innerhalb von sechs Monaten seit dem Wegfall der Entscheidungsunfähigkeit die Aufhebungsklage erheben.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12024777","since":"1938-08-01"} -->
@@ -273,6 +263,12 @@ Hat der gesetzliche Vertreter eines geschäftsunfähigen Ehegatten die Aufhebung
 **§ 46**
 Die Ehe wird durch gerichtliche Entscheidung geschieden. Sie ist mit der Rechtskraft der Entscheidung aufgelöst. Die Voraussetzungen, unter denen die Scheidung begehrt werden kann, ergeben sich aus den nachstehenden Vorschriften.
 
+## § 47
+<!-- {"label":"§ 47","id":"NOR40192575","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+§ 47. (1) Die Scheidung kann ein Ehegatte nur selbst begehren, wenn er dafür entscheidungsfähig ist.
+(2) Fehlt ihm diese Fähigkeit, so kann ihn ein gesetzlicher Vertreter dabei nur vertreten, wenn die Vertretungshandlung zur Wahrung seines Wohles erforderlich ist. Gibt der Ehegatte aber zu erkennen, dass er die vom gesetzlichen Vertreter geplante Vertretungshandlung ablehnt, so hat diese zu unterbleiben, es sei denn, sein Wohl wäre sonst erheblich gefährdet.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12041166","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
 
@@ -282,19 +278,11 @@ Die Ehe wird durch gerichtliche Entscheidung geschieden. Sie ist mit der Rechtsk
 Ein Ehegatte kann Scheidung begehren, wenn der andere durch eine schwere Eheverfehlung oder durch ehrloses oder unsittliches Verhalten die Ehe schuldhaft so tief zerrüttet hat, daß die Wiederherstellung einer ihrem Wesen entsprechenden Lebensgemeinschaft nicht erwartet werden kann. Eine schwere Eheverfehlung liegt insbesondere vor, wenn ein Ehegatte die Ehe gebrochen oder dem anderen körperliche Gewalt oder schweres seelisches Leid zugefügt hat. Wer selbst eine Verfehlung begangen hat, kann die Scheidung nicht begehren, wenn nach der Art seiner Verfehlung, insbesondere wegen des Zusammenhangs der Verfehlung des anderen Ehegatten mit seinem eigenen Verschulden sein Scheidungsbegehren bei richtiger Würdigung des Wesens der Ehe sittlich nicht gerechtfertigt ist.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12024789","since":"1938-08-01"} -->
+<!-- {"label":"§ 50","id":"NOR40192568","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **II. Scheidung aus anderen Gründen**
-**§ 50**
-**Auf geistiger Störung beruhendes Verhalten**
-Ein Ehegatte kann Scheidung begehren, wenn die Ehe infolge eines Verhaltens des anderen Ehegatten, das nicht als Eheverfehlung betrachtet werden kann, weil es auf einer geistigen Störung beruht, so tief zerrüttet ist, daß die Wiederherstellung einer dem Wesen der Ehe entsprechenden Lebensgemeinschaft nicht erwartet werden kann.
-
-## § 51
-<!-- {"label":"§ 51","id":"NOR12024790","since":"1938-08-01"} -->
-
-**§ 51**
-**Geisteskrankheit**
-Ein Ehegatte kann Scheidung begehren, wenn der andere geisteskrank ist, die Krankheit einen solchen Grad erreicht hat, daß die geistige Gemeinschaft zwischen den Ehegatten aufgehoben ist, und eine Wiederherstellung dieser Gemeinschaft nicht erwartet werden kann.
+**Ehezerrüttendes Verhalten ohne Verschulden**
+§ 50. Ein Ehegatte kann die Scheidung begehren, wenn die Ehe infolge eines Verhaltens des anderen Ehegatten, das nicht als Eheverfehlung betrachtet werden kann, weil es auf einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung beruht, so tief zerrüttet ist, dass die Wiederherstellung einer dem Wesen der Ehe entsprechenden Lebensgemeinschaft nicht erwartet werden kann.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12024791","since":"1938-08-01"} -->
@@ -304,11 +292,11 @@ Ein Ehegatte kann Scheidung begehren, wenn der andere geisteskrank ist, die Kran
 Ein Ehegatte kann Scheidung begehren, wenn der andere an einer schweren ansteckenden oder ekelerregenden Krankheit leidet und ihre Heilung oder die Beseitigung der Ansteckungsgefahr in absehbarer Zeit nicht erwartet werden kann.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12024793","since":"1945-06-30","amended_by":"StGBl. Nr. 31/1945"} -->
+<!-- {"label":"§ 54","id":"NOR40192569","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **§ 54**
 **Vermeidung von Härten**
-In den Fällen der §§ 50 bis 52 darf die Ehe nicht geschieden werden, wenn das Scheidungsbegehren sittlich nicht gerechtfertigt ist. Dies ist in der Regel dann anzunehmen, wenn die Auflösung der Ehe den anderen Ehegatten außergewöhnlich hart treffen würde. Ob dies der Fall ist, richtet sich nach den Umständen, namentlich auch nach der Dauer der Ehe, dem Lebensalter der Ehegatten und dem Anlaß der Erkrankung.
+In den Fällen der §§ 50 und 52 darf die Ehe nicht geschieden werden, wenn das Scheidungsbegehren sittlich nicht gerechtfertigt ist. Dies ist in der Regel dann anzunehmen, wenn die Auflösung der Ehe den anderen Ehegatten außergewöhnlich hart treffen würde. Ob dies der Fall ist, richtet sich nach den Umständen, namentlich auch nach der Dauer der Ehe, dem Lebensalter der Ehegatten und dem Anlaß der Erkrankung.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12024794","since":"1938-08-01","amended_by":"BGBl. Nr. 303/1978"} -->
@@ -363,12 +351,12 @@ Das Recht auf Scheidung wegen Verschuldens besteht nicht, wenn sich aus dem Verh
 (3) Auch ohne Erhebung einer Widerklage ist auf Antrag des Beklagten die Mitschuld des Klägers auszusprechen, wenn die Ehe wegen einer Verfehlung des Beklagten geschieden wird und dieser zur Zeit der Erhebung der Klage oder später auf Scheidung wegen Verschuldens hätte klagen können. Hatte der Beklagte bei der Klageerhebung das Recht, die Scheidung wegen Verschuldens des Klägers zu begehren, bereits verloren, so ist dem Antrag gleichwohl stattzugeben, wenn dies der Billigkeit entspricht. Abs. 2 Satz 2 gelten entsprechend.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40013417","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 61","id":"NOR40192570","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **§ 61**
 **Bei Scheidung aus anderen Gründen**
 (1) Wird die Ehe auf Klage und Widerklage geschieden und trifft nur einen Ehegatten ein Verschulden, so ist dies im Urteil auszusprechen.
-(2) Wird die Ehe lediglich auf Grund der Vorschriften der §§ 50 bis 53 geschieden und hätte der Beklagte zur Zeit der Erhebung der Klage oder später auf Scheidung wegen Verschuldens des Klägers klagen können, so ist auch ohne Erhebung einer Widerklage auf Antrag des Beklagten auszusprechen, daß den Kläger ein Verschulden trifft. Hatte der Beklagte bei der Klageerhebung das Recht, die Scheidung wegen Verschuldens des Klägers zu begehren, bereits verloren, so ist dem Antrag gleichwohl stattzugeben, wenn dies der Billigkeit entspricht.
+(2) Wird die Ehe lediglich auf Grund der §§ 50 und 52 geschieden und hätte der Beklagte zur Zeit der Erhebung der Klage oder später auf Scheidung wegen Verschuldens des Klägers klagen können, so ist auch ohne Erhebung einer Widerklage auf Antrag des Beklagten auszusprechen, daß den Kläger ein Verschulden trifft. Hatte der Beklagte bei der Klageerhebung das Recht, die Scheidung wegen Verschuldens des Klägers zu begehren, bereits verloren, so ist dem Antrag gleichwohl stattzugeben, wenn dies der Billigkeit entspricht.
 (3) Wird die Ehe nach § 55 geschieden und hat der Kläger die Zerrüttung allein oder überwiegend verschuldet, so ist dies auf Antrag des Beklagten im Urteil auszusprechen.
 
 ## § 62
@@ -409,11 +397,11 @@ Sind beide Ehegatten schuld an der Scheidung, trägt aber keiner die überwiegen
 (4) § 67 Abs. 1 findet entsprechende Anwendung.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40112793","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 69","id":"NOR40192571","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **b) Unterhaltspflicht bei Scheidung aus anderen Gründen**
 **§ 69**
-(1) Ist die Ehe allein aus einem der in den §§ 50 bis 53 bezeichneten Gründe geschieden und enthält das Urteil einen Schuldausspruch, so finden die Vorschriften der §§ 66 und 67 entsprechende Anwendung.
+(1) Ist die Ehe allein aus einem der in den §§ 50 und 52 bezeichneten Gründe geschieden und enthält das Urteil einen Schuldausspruch, so finden die Vorschriften der §§ 66 und 67 entsprechende Anwendung.
 (2) Ist die Ehe nach § 55 geschieden worden und enthält das Urteil den Ausspruch nach § 61 Abs. 3, so gilt für den Unterhaltsanspruch des beklagten Ehegatten auch nach der Scheidung der § 94 ABGB. Der Unterhaltsanspruch umfaßt jedenfalls auch den Ersatz der Beiträge zur freiwilligen Versicherung des beklagten Ehegatten in der gesetzlichen Krankenversicherung. Bei der Bemessung des Unterhaltsanspruchs ist die Unterhaltspflicht des Verpflichteten für einen neuen Ehegatten oder eingetragenen Partner nicht zu berücksichtigen, es sei denn, dies ist bei Abwägung aller Umstände, besonders des Lebensalters und der Gesundheit des früheren und des neuen Ehegatten oder eingetragenen Partners, der Dauer ihres gemeinsamen Haushalts mit dem Verpflichteten und des Wohles ihrer Kinder, aus Gründen der Billigkeit geboten.
 (3) Enthält das Urteil keinen Schuldausspruch, so hat der Ehegatte, der die Scheidung verlangt hat, dem anderen Unterhalt zu gewähren, wenn und soweit dies mit Rücksicht auf die Bedürfnisse und die Vermögens- und Erwerbsverhältnisse der geschiedenen Ehegatten und der nach § 71 unterhaltspflichtigen Verwandten des Berechtigten der Billigkeit entspricht. § 67 Abs. 1 Satz 2 und Abs. 2 findet entsprechende Anwendung.
 
@@ -424,9 +412,9 @@ Sind beide Ehegatten schuld an der Scheidung, trägt aber keiner die überwiegen
 (2) Mangels einer rechtswirksamen Vereinbarung über die unterhaltsrechtlichen Beziehungen der Ehegatten im Fall einer Scheidung im Einvernehmen hat ein Ehegatte dem anderen Unterhalt zu gewähren, soweit dies mit Rücksicht auf die Bedürfnisse und die Vermögens- und Erwerbsverhältnisse der geschiedenen Ehegatten und der nach § 71 unterhaltspflichtigen Verwandten des Berechtigten der Billigkeit entspricht; § 67 Abs. 1 Satz 2 und Abs. 2 findet entsprechende Anwendung.
 
 ## § 69b
-<!-- {"label":"§ 69b","id":"NOR12041170","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
+<!-- {"label":"§ 69b","id":"NOR40192572","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 69b. § 68a ist entsprechend anzuwenden, wenn die Ehe aus einem der in den §§ 50 bis 52 und 55 bezeichneten Gründe geschieden worden ist oder es im Fall einer Scheidung im Einvernehmen an einer wirksamen Vereinbarung über die unterhaltsrechtlichen Beziehungen der Ehegatten fehlt.
+§ 69b. § 68a ist entsprechend anzuwenden, wenn die Ehe aus einem der in den §§ 50, 52 und 55 bezeichneten Gründe geschieden worden ist oder es im Fall einer Scheidung im Einvernehmen an einer wirksamen Vereinbarung über die unterhaltsrechtlichen Beziehungen der Ehegatten fehlt.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12024811","since":"1938-08-01"} -->
@@ -642,17 +630,8 @@ Die Ehegatten können über die Unterhaltspflicht für die Zeit nach der Scheidu
 Müßte der Exekutionstitel im Ausland erwirkt oder müßten die angeführten Exekutionsmaßnahmen im Ausland durchgeführt werden, bedarf es ihrer nicht, soweit sie dem Gläubiger nicht möglich oder nicht zumutbar sind.
 (3) Überdies kann der Bürge, dem der Rechtsstreit gegen den Hauptschuldner rechtzeitig verkündet worden ist (§ 21 ZPO), dem Gläubiger Einwendungen, die nicht in seiner Person begründet sind, nur entgegenhalten, soweit sie auch der Hauptschuldner erheben kann.
 
-## § 102
-<!-- {"label":"§ 102","id":"NOR40079142","since":"2007-07-01"} -->
-
-**Dritter Abschnitt**
-**Sondervorschriften für Österreich**
-**B. Ergänzungsvorschriften**
-§ 102. (1) Unter Geschäftsunfähigen sind Kinder unter sieben Jahren und Personen über sieben Jahre, die den Gebrauch der Vernunft nicht haben, zu verstehen.
-(2) Unter beschränkt Geschäftsfähigen sind Minderjährige über sieben Jahre und Personen zu verstehen, denen ein Sachwalter nach § 268 ABGB bestellt ist.
-
 ## § 104
-<!-- {"label":"§ 104","id":"NOR12024845","since":"1938-08-01"} -->
+<!-- {"label":"§ 104","id":"NOR40192913","since":"2018-07-01"} -->
 
 **§ 104**
 § 43 Abs. 2 Satz 2 gilt für den Fall, daß die Todeserklärung durch gerichtlichen Beschluß aufgehoben oder berichtigt wird.
