@@ -43,9 +43,9 @@ language_status: "official"
 (2) Jede Partei kann den anderen Parteien oder deren Vertretern, den Zeugen oder Sachverständigen Fragen durch das Gericht stellen lassen oder mit dessen Zustimmung unmittelbar selbst stellen. Unangemessene und unzulässige Fragen hat das Gericht zurückzuweisen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40105094","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40192590","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 4. (1) Die Parteien können in erster und zweiter Instanz selbst vor Gericht handeln und sich in erster Instanz durch jede eigenberechtigte Person vertreten lassen.
+§ 4. (1) Die Parteien können in erster und zweiter Instanz selbst vor Gericht handeln und sich in erster Instanz durch jede Person vertreten lassen, die volljährig und geschäftsfähig ist und für die in keinem Bereich ein gerichtlicher Erwachsenenvertreter bestellt oder eine gewählte oder gesetzliche Erwachsenenvertretung oder Vorsorgevollmacht wirksam ist.
 (2) Vermag sich eine Partei schriftlich oder mündlich nicht verständlich auszudrücken, so hat ihr das Gericht unter Setzung einer angemessenen Frist den Auftrag zu erteilen, einen geeigneten Bevollmächtigten zu bestellen, wenn dies notwendig ist, um das Verfahren zweckentsprechend durchzuführen. Kommt die Partei einem solchen Auftrag nicht fristgerecht nach, so hat das Gericht auf ihre Gefahr und Kosten einen geeigneten Vertreter zu bestellen.
 (3) § 73a ZPO gilt sinngemäß.
 
@@ -66,7 +66,7 @@ language_status: "official"
 (4) Sobald das Gericht eine Verfahrenshandlung wegen der Bestellung eines gesetzlichen Vertreters vornimmt, werden der betroffenen Partei gegenüber laufende Notfristen unterbrochen, und zwar unabhängig davon, ob das Verfahren unterbrochen wird. Sie beginnen von neuem mit Rechtskraft der Entscheidung über die Bestellung des gesetzlichen Vertreters. Wird ein gesetzlicher Vertreter bestellt und war die Zustellung eines Schriftstücks fristauslösend, so beginnt die Frist mit Zustellung des Schriftstücks an diesen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40192592","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40192603","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Vertretungspflicht**
 § 6. (1) In Verfahren, in denen einander Anträge zweier oder mehrerer Parteien gegenüberstehen können, ist im Rekursverfahren nur ein Rechtsanwalt vertretungsbefugt; im Revisionsrekursverfahren müssen sich die Parteien in solchen Verfahren durch einen Rechtsanwalt vertreten lassen.
@@ -131,11 +131,11 @@ language_status: "official"
 (2) Ist derselbe Verfahrensgegenstand bei mehreren Gerichten anhängig, so ist die Sache an jenes der an sich zuständigen Gerichte zu überweisen, bei dem sie zuerst anhängig geworden ist.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40046641","since":"2005-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40192604","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Verfahrensführung**
 § 13. (1) Das Gericht hat von Amts wegen für den Fortgang des Verfahrens zu sorgen und dieses so zu gestalten, dass eine erschöpfende Erörterung und gründliche Beurteilung des Verfahrensgegenstands und eine möglichst kurze Verfahrensdauer gewährleistet sind. Die Parteien haben das Gericht dabei zu unterstützen.
-(2) Verfahren, die einen Pflegebefohlenen betreffen, sind so zu führen, dass dessen Wohl bestmöglich gewahrt wird.
+(2) Verfahren, die eine schutzberechtigte Person betreffen, sind so zu führen, dass deren Wohl bestmöglich gewahrt wird.
 (3) Das Gericht hat in jeder Lage des Verfahrens auf eine einvernehmliche Regelung zwischen den Parteien hinzuwirken.
 
 ## § 14
@@ -170,22 +170,22 @@ language_status: "official"
 § 18. Sofern eine mündliche Verhandlung nicht zwingend vorgeschrieben ist, steht es dem Gericht frei, eine Tagsatzung zur mündlichen Verhandlung über die ganze Sache oder einzelne Punkte mit den vom Verhandlungsgegenstand betroffenen Parteien anzuordnen, wenn es dies zur Beschleunigung des Verfahrens, Erhebung des Sachverhalts oder Erörterung von Rechtsfragen für zweckmäßig erachtet. Auch wenn eine Tagsatzung zur mündlichen Verhandlung abgehalten wurde, ist das Gericht nicht gehalten, im weiteren Verfahren mündlich zu verhandeln.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40046647","since":"2005-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40192605","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Öffentlichkeit**
 § 19. (1) Die mündliche Verhandlung ist öffentlich.
 (2) Die Öffentlichkeit ist von Amts wegen auszuschließen, wenn
 - 1. durch sie die Sittlichkeit oder die öffentliche Ordnung gefährdet erscheint;
 - 2. die begründete Besorgnis besteht, dass sie zur Störung der Verhandlung oder zur Erschwerung der Erhebung des Sachverhalts führen könnte;
-- 3. dies im Interesse einer pflegebefohlenen Person erforderlich ist.
+- 3. dies im Interesse einer schutzberechtigten Person erforderlich ist.
 (3) Die Öffentlichkeit ist außerdem auf Antrag einer Partei aus berücksichtigungswürdigen Gründen auszuschließen, insbesondere weil Tatsachen des Familienlebens zu erörtern sind.
 (4) Die Öffentlichkeit kann für die ganze Verhandlung oder für einzelne Teile ausgeschlossen werden. Soweit die Öffentlichkeit ausgeschlossen ist, ist die öffentliche Verlautbarung des Inhalts der Verhandlung untersagt.
 (5) Hat das Gericht die Öffentlichkeit ausgeschlossen, so kann eine Partei verlangen, dass außer ihr und ihrem Vertreter auch einer Person ihres Vertrauens die Anwesenheit bei der mündlichen Verhandlung gestattet werde; im Übrigen sind die §§ 171 Abs. 2 und Abs. 3, 173, 174 Abs. 2 und 175 Abs. 2 ZPO anzuwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40046648","since":"2005-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40192606","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 20. (1) An der Aufnahme von Beweisen außerhalb einer mündlichen Verhandlung, insbesondere der Einvernahme einer Person, dürfen erschienene Parteien und deren Vertreter teilnehmen. Eine Verständigung von der Beweisaufnahme erfolgt nur auf Antrag. Das Gericht kann Parteien und deren Vertreter von der Teilnahme ausschließen, soweit das Verfahren einen Minderjährigen oder sonstigen Pflegebefohlenen betrifft und die Teilnahme an der Beweisaufnahme das Wohl eines Pflegebefohlenen gefährden oder die Feststellung des Sachverhalts erheblich erschweren würde.
+§ 20. (1) An der Aufnahme von Beweisen außerhalb einer mündlichen Verhandlung, insbesondere der Einvernahme einer Person, dürfen erschienene Parteien und deren Vertreter teilnehmen. Eine Verständigung von der Beweisaufnahme erfolgt nur auf Antrag. Das Gericht kann Parteien und deren Vertreter von der Teilnahme ausschließen, soweit das Verfahren einen Minderjährigen oder eine sonstige schutzberechtigte Person betrifft und die Teilnahme an der Beweisaufnahme das Wohl einer schutzberechtigten Person gefährden oder die Feststellung des Sachverhalts erheblich erschweren würde.
 (2) Gegen den Ausschluss von der Beweisaufnahme ist kein Rechtsmittel zulässig.
 
 ## § 21
@@ -745,11 +745,11 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (4) Die vorstehenden Regelungen gelten für die Anerkennung der Mutterschaft entsprechend, soweit diese nach ausländischem Recht in Betracht kommt.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40072365","since":"2006-01-14","amended_by":"BGBl. I Nr. 8/2006"} -->
+<!-- {"label":"§ 82","id":"NOR40192607","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Besondere Verfahrensbestimmungen in Abstammungsverfahren**
 § 82. (1) Verfahren über die Abstammung werden, sofern nichts anderes angeordnet ist, nur auf Antrag eingeleitet.
-(2) In Verfahren über die Abstammung sind jedenfalls das Kind, die Person, deren Elternschaft durch das Verfahren begründet, beseitigt oder wieder begründet werden kann, und der andere Elternteil des Kindes, sofern er einsichts- und urteilsfähig sowie am Leben ist, Parteien.
+(2) In Verfahren über die Abstammung sind jedenfalls das Kind, die Person, deren Elternschaft durch das Verfahren begründet, beseitigt oder wieder begründet werden kann, und der andere Elternteil des Kindes, sofern er entscheidungsfähig sowie am Leben ist, Parteien.
 (3) In Verfahren über die Abstammung minderjähriger Kinder bleiben bei Entscheidungen über die Verfahrenshilfe die Unterhaltsansprüche des minderjährigen Kindes außer Betracht.
 
 ## § 83
@@ -956,7 +956,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (5) In Verfahren über die Bemessung, Durchsetzung und Hereinbringung des gesetzlichen Unterhalts Minderjähriger bleiben bei Entscheidungen über die Verfahrenshilfe die Unterhaltsansprüche des minderjährigen Kindes außer Betracht.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40192595","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 102","id":"NOR40192608","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Auskunftspflichten**
 § 102. (1) Personen, deren Einkommen oder Vermögen für die Entscheidung über den gesetzlichen Unterhalt zwischen in gerader Linie verwandten Personen von Belang ist, haben dem Gericht hierüber Auskunft zu geben und die Überprüfung von deren Richtigkeit zu ermöglichen.
@@ -1171,165 +1171,199 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 **Vorrang des Völkerrechts**
 § 116. Die §§ 112 bis 115 sind nicht anzuwenden, soweit nach Völkerrecht oder in Rechtsakten der Europäischen Gemeinschaften Anderes bestimmt ist.
 
-## § 117
-<!-- {"label":"§ 117","id":"NOR40046745","since":"2005-01-01"} -->
+## § 116a
+<!-- {"label":"§ 116a","id":"NOR40192624","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **9. Abschnitt**
-**Verfahren über die Sachwalterschaft für behinderte Personen**
+**Erwachsenenschutzverfahren**
+**I. Verfahrensrechte der betroffenen Person**
+§ 116a. (1) Die betroffene Person kann in Erwachsenenschutzverfahren unabhängig von ihrer Verfahrensfähigkeit Verfahrenshandlungen vornehmen. Stimmen ihre Anträge nicht mit jenen ihres Vertreters überein, so sind bei der Entscheidung alle Anträge inhaltlich zu berücksichtigen.
+(2) Der betroffenen Person sind sämtliche Beschlüsse zuzustellen. Die Zustellung des Beschlusses über die Bestellung eines Erwachsenenvertreters hat zu eigenen Handen zu erfolgen; der Rechtsbeistand im Verfahren hat ihr dessen Inhalt in geeigneter Weise zu erläutern.
+(3) Kann die betroffene Person den Zustellvorgang oder den Inhalt der Entscheidung auch nicht annähernd begreifen, so ist die Zustellung wirksam, wenn die Ausfertigung des Beschlusses auf eine Weise in den körperlichen Nahebereich der betroffenen Person gelangt, dass sie sich bei Erhalt ohne ihre psychische Krankheit oder eine vergleichbare Beeinträchtigung ihrer Entscheidungsfähigkeit Kenntnis vom Inhalt des Beschlusses verschaffen könnte.
+(4) Will die betroffene Person Beschlüsse anfechten, so genügt es, dass aus dem Schriftstück deutlich hervorgeht, dass sie mit der Entscheidung nicht einverstanden ist.
+
+## § 117
+<!-- {"label":"§ 117","id":"NOR40192609","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**II. Bestellung eines gerichtlichen Erwachsenenvertreters**
 **Verfahrenseinleitung**
-§ 117. (1) Das Verfahren über die Bestellung eines Sachwalters für eine Person, die in Folge einer psychischen Krankheit oder einer geistigen Behinderung eines gesetzlichen Vertreters bedarf, ist einzuleiten, wenn sie selbst die Bestellung eines Sachwalters beantragt oder, etwa auf Grund einer Mitteilung über die Schutzbedürftigkeit einer solchen Person, begründete Anhaltspunkte für die Notwendigkeit einer solchen Bestellung vorliegen.
-(2) Ist die psychisch kranke oder geistig behinderte Person minderjährig, so kann das Verfahren frühestens ein Jahr vor Erreichen der Volljährigkeit eingeleitet werden; die Bestellung eines Sachwalters wird nicht vor Eintritt der Volljährigkeit wirksam.
+§ 117. (1) Das Verfahren über die Bestellung eines gerichtlichen Erwachsenenvertreters für eine Person ist einzuleiten, wenn sie selbst die Bestellung beantragt oder von Amts wegen, etwa auf Grund einer Mitteilung.
+(2) Ist die Person noch minderjährig, so kann das Verfahren frühestens drei Monate vor Erreichen der Volljährigkeit eingeleitet werden; die Bestellung eines gerichtlichen Erwachsenenvertreters wird nicht vor Eintritt der Volljährigkeit wirksam.
+
+## § 117a
+<!-- {"label":"§ 117a","id":"NOR40192625","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Befassung des Erwachsenenschutzvereins**
+§ 117a. (1) Liegen konkrete und begründete Anhaltspunkte für die Notwendigkeit der Bestellung eines gerichtlichen Erwachsenenvertreters vor, so hat das Gericht zunächst den Erwachsenenschutzverein (§ 1 ErwSchVG) mit der Abklärung (§ 4a ErwSchVG) zu beauftragen. Es hat Auszüge aus dem Grundbuch und dem Firmenbuch, eine Übersicht über die anhängigen Gerichtsverfahren und über den sozialversicherungsrechtlichen Status (Versicherungsdatenauszug, zuständiger Versicherungsträger) sowie allenfalls weitere erforderliche Unterlagen beizuschaffen und dem Auftrag beizulegen.
+(2) Die betroffene Person ist unverzüglich von der Befassung des Erwachsenenschutzvereins zu verständigen.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40046746","since":"2005-01-01"} -->
+<!-- {"label":"§ 118","id":"NOR40192610","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Erstanhörung**
-§ 118. (1) Das Gericht hat sich zunächst einen persönlichen Eindruck von der betroffenen Person zu verschaffen. Es hat sie über Grund und Zweck des Verfahrens zu unterrichten und dazu zu hören.
-(2) Leistet die betroffene Person der Ladung vor Gericht nicht Folge, so kann sie das Gericht mit der nötigen Schonung vorführen lassen. Ist das Erscheinen der betroffenen Person vor Gericht unmöglich, untunlich oder ihrem Wohl abträglich, so hat das Gericht sie aufzusuchen.
-(3) Kann sich das Gericht wegen unverhältnismäßiger Schwierigkeiten oder Kosten keinen persönlichen Eindruck von der betroffenen Person verschaffen, so kann die Erstanhörung im Weg der Rechtshilfe erfolgen.
+§ 118. (1) Setzt das Gericht das Verfahren fort, so hat es sich einen persönlichen Eindruck von der vom Verfahren betroffenen Person zu verschaffen. Es hat sie über Grund und Zweck des Verfahrens, die Aufgaben eines Rechtsbeistands im Verfahren und die Möglichkeit, einen solchen selbst zu wählen, zu unterrichten und Gelegenheit zur Stellungnahme zu geben.
+(2) Ist das Erscheinen der betroffenen Person vor Gericht unmöglich, untunlich oder ihrem Wohl abträglich, so hat das Gericht sie aufzusuchen. Eine zwangsweise Vorführung der betroffenen Person ist nicht zulässig.
+(3) Kann sich das Gericht wegen aus dem Aufenthalt der betroffenen Person resultierender unverhältnismäßiger Schwierigkeiten oder Kosten keinen persönlichen Eindruck von der betroffenen Person verschaffen, so kann die Erstanhörung im Weg der Rechtshilfe erfolgen.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40046747","since":"2005-01-01"} -->
+<!-- {"label":"§ 119","id":"NOR40192611","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Verfahrenssachwalter**
-§ 119. Ist das Verfahren auf Grund der Ergebnisse der Erstanhörung fortzusetzen, so hat das Gericht für einen Rechtsbeistand der betroffenen Person im Verfahren zu sorgen. Hat die betroffene Person keinen gesetzlichen oder selbstgewählten Vertreter oder widerstreiten einander dessen Interessen und diejenigen der betroffenen Person, so hat ihr das Gericht einen Sachwalter für das Verfahren (Verfahrenssachwalter) zu bestellen; dadurch wird die betroffene Person in ihren Rechtshandlungen an sich nicht beschränkt. Der Verfahrenssachwalter ist zu entheben, sobald die betroffene Person einen geeigneten Vertreter gewählt hat. Stimmen Anträge, die die betroffene Person, ihr gesetzlicher Vertreter und der Verfahrenssachwalter gestellt haben, nicht überein, so sind bei der Entscheidung alle Anträge inhaltlich zu berücksichtigen.
+**Rechtsbeistand im Verfahren**
+§ 119. Ist das Verfahren auf Grund der Ergebnisse der Erstanhörung fortzusetzen, so hat das Gericht für einen Rechtsbeistand der betroffenen Person im Verfahren zu sorgen. Hat sie keinen geeigneten gesetzlichen oder selbstgewählten Vertreter, so hat das Gericht für sie mit sofortiger Wirksamkeit einen Vertreter für das Verfahren zu bestellen. Er ist zu entheben, sobald die betroffene Person einen anderen geeigneten Vertreter gewählt und dem Gericht bekannt gegeben hat.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40046748","since":"2005-01-01"} -->
+<!-- {"label":"§ 120","id":"NOR40192612","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Einstweiliger Sachwalter**
-§ 120. Erfordert es das Wohl der betroffenen Person, so hat ihr das Gericht zur Besorgung dringender Angelegenheiten längstens für die Dauer des Verfahrens einen einstweiligen Sachwalter mit sofortiger Wirksamkeit zu bestellen. Die betroffene Person wird durch die Bestellung eines einstweiligen Sachwalters in ihren Rechtshandlungen nur insofern beschränkt, als es das Gericht ausdrücklich anordnet. Die Bestellung kann nur dann vor der Erstanhörung geschehen, wenn sonst ein erheblicher und unwiederbringlicher Nachteil für die betroffene Person zu besorgen wäre und die Erstanhörung unverzüglich nachgeholt wird. Für die einstweilige Sachwalterschaft gelten die Regelungen über die Sachwalterschaft für behinderte Personen. §§ 123 Z 1 bis 4 und 126 sind sinngemäß anzuwenden.
+**Einstweiliger Erwachsenenvertreter**
+§ 120. (1) Erfordert es das Wohl der betroffenen Person, so hat ihr das Gericht zur Besorgung dringender Angelegenheiten längstens für die Dauer des Verfahrens einen einstweiligen Erwachsenenvertreter mit sofortiger Wirksamkeit zu bestellen.
+(2) Ein einstweiliger Erwachsenenvertreter kann erst nach Abklärung durch den Erwachsenenschutzverein und Durchführung der Erstanhörung bestellt werden, es sei denn, dass sonst ein erheblicher und unwiederbringlicher Nachteil für die betroffene Person zu befürchten ist. Die Abklärung und die Erstanhörung sind unverzüglich nachzuholen.
+(3) Ein einstweiliger Erwachsenenvertreter kann auch für denselben Wirkungsbereich wie ein bereits eingesetzter Vertreter bestellt werden. Ansonsten gelten für die einstweilige Erwachsenenvertretung die Regelungen über die gerichtliche Erwachsenenvertretung. Die einstweilige Erwachsenenvertretung ist im Österreichischen Zentralen Vertretungsverzeichnis einzutragen. § 123 – ausgenommen Abs. 1 Z 4 und 5 –ist sinngemäß anzuwenden.
+
+## § 120a
+<!-- {"label":"§ 120a","id":"NOR40192626","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Sachverständigengutachten**
+§ 120a. Das Gericht hat einen Sachverständigen zu bestellen, wenn es dies für erforderlich hält oder die betroffene Person dies beantragt. Der Sachverständige hat ein schriftliches Gutachten zu erstatten. Das Gericht hat das Gutachten der betroffenen Person und ihrem Rechtsbeistand (§ 119) zu übermitteln. Findet eine mündliche Verhandlung statt, so hat die Übermittlung rechtzeitig vor dieser zu erfolgen.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40046749","since":"2005-01-01"} -->
+<!-- {"label":"§ 121","id":"NOR40192613","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Mündliche Verhandlung**
-§ 121. (1) Über die Bestellung eines Sachwalters ist mündlich zu verhandeln.
-(2) Zur mündlichen Verhandlung sind die betroffene Person und ihr Vertreter zu laden. Von der Ladung der betroffenen Person ist abzusehen, wenn feststeht, dass sie gänzlich unfähig ist der Verhandlung zu folgen oder ihr Wohl bei Anwesenheit in der Verhandlung gefährdet würde.
-(3) Ist das Erscheinen der betroffenen Person vor Gericht unmöglich, untunlich oder ihrem Wohl abträglich, so hat das Gericht die mündliche Verhandlung an dem Ort durchzuführen, an dem sich die betroffene Person befindet. Gelingt auch dies nicht, so kann das Gericht auch ohne die betroffene Person verhandeln, wenn sie bereits von einem Sachverständigen begutachtet worden ist und eine Erstanhörung stattgefunden hat.
-(4) Bei der mündlichen Verhandlung sind die für die Feststellung des Gerichtes erforderlichen Beweise, nach Tunlichkeit unter Beiziehung von der betroffenen Person nahestehenden Personen, aufzunehmen; im Übrigen sind die für die Entscheidung erheblichen Umstände vorzutragen.
-(5) Ein Sachwalter darf nur nach Beiziehung zumindest eines Sachverständigen bestellt werden. Sachverständige haben ihr Gutachten in der mündlichen Verhandlung vorzutragen; der Befund darf auch außerhalb der mündlichen Verhandlung aufgenommen werden.
-(6) Die Ergebnisse der Beweisaufnahme sind in der mündlichen Verhandlung zu erörtern.
+§ 121. (1) Über die Bestellung eines gerichtlichen Erwachsenenvertreters hat das Gericht mündlich zu verhandeln, wenn dies das Gericht für erforderlich hält oder die betroffene Person dies beantragt.
+(2) Zur mündlichen Verhandlung sind die betroffene Person, ihr Rechtsbeistand (§ 119), ihr einstweiliger Erwachsenenvertreter sowie die Person, die zum Erwachsenenvertreter bestellt werden soll, zu laden.
+(3) Ist das Erscheinen der betroffenen Person vor Gericht unmöglich, untunlich oder ihrem Wohl abträglich, so hat das Gericht die mündliche Verhandlung an dem Ort durchzuführen, an dem sich die betroffene Person befindet. Gelingt dies nicht oder gefährdet die Teilnahme an der Verhandlung das Wohl der betroffenen Person, so kann das Gericht auch ohne sie verhandeln.
+(4) Bei der mündlichen Verhandlung sind die für die Feststellung des Sachverhalts erforderlichen Beweise aufzunehmen. Wenn dies die betroffene Person beantragt oder das Gericht für erforderlich hält, haben ein Mitarbeiter des Erwachsenenschutzvereins die Abklärung und der Sachverständige das Gutachten in der mündlichen Verhandlung vorzutragen. Bei entsprechenden Hinweisen kann auch ein informierter Mitarbeiter des Trägers der Sozial- oder Behindertenhilfe beigezogen werden.
+(5) Sofern eine rechtsunkundige Person zum gerichtlichen Erwachsenenvertreter bestellt werden soll, ist sie über die Grundzüge der Erwachsenenvertretung zu informieren.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40079144","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 122","id":"NOR40192614","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Einstellung**
-§ 122. (1) Gelangt das Gericht zum Ergebnis, dass ein Sachwalter nicht zu bestellen ist, so hat es das Verfahren in jeder Lage einzustellen.
-(2) Ein Beschluss über die Einstellung ist nur dann zu fällen, wenn
+§ 122. (1) Gelangt das Gericht zum Ergebnis, dass ein gerichtlicher Erwachsenenvertreter nicht zu bestellen ist, so hat es das Verfahren in jeder Lage einzustellen.
+(2) Ein Beschluss über die Einstellung ist nur dann zu fassen, wenn
 - 1. die betroffene Person von der Anregung (§ 117) oder dem Verfahren bereits Kenntnis erlangt hat oder
 - 2. ein Gericht oder eine Behörde die Verfahrenseinleitung angeregt hat.
-(3) Der Beschluss über die Einstellung hat den Ausspruch zu enthalten, ob die Vertretungsbefugnis nächster Angehöriger (§§ 284b bis 284e ABGB) besteht.
-(4) Der Beschluss über die Einstellung ist der betroffenen Person, ihrem Vertreter und ihren nächsten Angehörigen, deren Vertretungsbefugnis im Österreichischen Zentralen Vertretungsverzeichnis registriert ist (§ 284e Abs. 2 ABGB), zuzustellen. Gerichte oder Behörden, die die Einleitung des Verfahrens angeregt haben, sind von der Einstellung zu verständigen; dabei ist der Schutz des Privat- oder Familienlebens der betroffenen Person zu gewährleisten.
+(3) Im Beschluss über die Einstellung oder mit gesondertem Beschluss kann das Gericht auch aussprechen, dass die Voraussetzungen für die Errichtung einer Vorsorgevollmacht, für die Eintragung des Eintritts des Vorsorgefalls oder für die Eintragung einer gewählten oder gesetzlichen Erwachsenenvertretung im Österreichischen Zentralen Vertretungsverzeichnis vorliegen. Gegebenenfalls kann es auch die Beendigung einer Vorsorgevollmacht oder einer gesetzlichen oder gewählten Erwachsenenvertretung anordnen.
+(4) Gerichte oder Behörden, die die Einleitung des Verfahrens angeregt haben, sowie der Erwachsenenschutzverein, der die Abklärung vorgenommen hat, sind von der Einstellung zu verständigen; dabei ist der Schutz des Privat- oder Familienlebens der betroffenen Person zu gewährleisten.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40173145","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 123","id":"NOR40192615","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Bestellung**
-§ 123. (1) Der Beschluss über die Bestellung des Sachwalters hat zu enthalten:
-- 1. den Ausspruch, dass der betroffenen Person ein Sachwalter bestellt wird;
-- 2. die Umschreibung der Angelegenheiten, die der Sachwalter zu besorgen hat;
-- 3. gegebenenfalls, inwieweit die betroffene Person frei verfügen oder sich verpflichten kann;
-- 4. die Bezeichnung der Person des Sachwalters;
-(Anm.: Z 5 aufgehoben durch BGBl. I Nr. 87/2015)
-- 6. den Ausspruch über die Kosten;
-- 7. gegebenenfalls, ob daneben die Vertretungsbefugnis nächster Angehöriger (§§ 284b bis 284e ABGB) besteht.
-(2) Der Beschluss über die Bestellung eines Sachwalters auf Antrag der betroffenen Person ist stets zu begründen.
+§ 123. (1) Der Beschluss über die Bestellung des gerichtlichen Erwachsenenvertreters hat zu enthalten:
+- 1. den Ausspruch, dass für die betroffene Person ein gerichtlicher Erwachsenenvertreter bestellt wird;
+- 2. die Umschreibung der Angelegenheiten, die der Erwachsenenvertreter zu besorgen hat;
+- 3. die Bezeichnung der Person des Erwachsenenvertreters;
+- 4. den konkreten Zeitpunkt, in dem die Erwachsenenvertretung endet, wenn nicht zuvor ein Erneuerungsverfahren eingeleitet wird (§ 128) und
+- 5. den Ausspruch über die Kosten.
+(2) Im Beschluss über die Bestellung eines gerichtlichen Erwachsenenvertreters oder mit gesondertem Beschluss kann das Gericht auch einen Genehmigungsvorbehalt (§ 242 Abs. 2 ABGB) und die Beendigung einer Vorsorgevollmacht oder einer gesetzlichen oder gewählten Erwachsenvertretung anordnen. Gegebenenfalls kann es auch aussprechen, dass für nicht von der gerichtlichen Erwachsenenvertretung umfasste Angelegenheiten die Voraussetzungen für die Errichtung einer Vorsorgevollmacht, für die Eintragung des Eintritts des Vorsorgefalls oder für die Eintragung einer gewählten oder gesetzlichen Erwachsenenvertretung im Österreichischen Zentralen Vertretungsverzeichnis vorliegen.
+(3) Der Beschluss über die Bestellung eines gerichtlichen Erwachsenenvertreters ist für die betroffene Person möglichst verständlich zu begründen.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40079146","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
-
-**Zustellung und Erläuterung des Bestellungsbeschlusses**
-§ 124. (1) Der Beschluss über die Bestellung eines Sachwalters ist der betroffenen Person zu eigenen Handen und ihrem Vertreter, ihren nächsten Angehörigen, deren Vertretungsbefugnis im Österreichischen Zentralen Vertretungsverzeichnis registriert ist (§ 284e Abs. 2 ABGB), sowie dem Sachwalter zuzustellen.
-(2) Besteht kein Zweifel daran, dass die betroffene Person den Zustellvorgang oder den Inhalt der Entscheidung auch nicht annähernd begreifen kann, so ist die Zustellung wirksam, wenn die Ausfertigung des Beschlusses auf eine Weise in den körperlichen Nahebereich der betroffenen Person gelangt, dass sie sich ohne ihre psychische Krankheit oder geistige Behinderung Kenntnis von deren Inhalt verschaffen könnte.
-(3) Das Gericht hat der betroffenen Person in geeigneter Weise den Inhalt des Beschlusses zu erläutern. Wenn dies zweckmäßig ist, kann das Gericht den Sachwalter mit der Erläuterung beauftragen.
-
-## § 125
-<!-- {"label":"§ 125","id":"NOR40046753","since":"2005-01-01"} -->
-
-**Wirksamwerden der Sachwalterbestellung**
-§ 125. Dem Beschluss, mit dem der Sachwalter bestellt wird, kann keine vorläufige Wirksamkeit zuerkannt werden.
-
-## § 126
-<!-- {"label":"§ 126","id":"NOR40079147","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
-
-**Verständigungspflichten**
-§ 126. (1) Von der Bestellung des Sachwalters sind auf geeignete Weise der Notar, der die Vertretungsbefugnis eines nächsten Angehörigen registriert hat (§ 140h Abs. 5 NO), und Bevollmächtigte, bei denen das Wirksamwerden der Vorsorgevollmacht im Österreichischen Zentralen Vertretungsverzeichnis registriert ist (§ 284h Abs. 2 ABGB), sowie diejenigen Personen und Stellen zu verständigen, die nach den Ergebnissen des Verfahrens, insbesondere nach den Angaben des Sachwalters, ein begründetes Interesse daran haben.
-(2) Weiters hat das Gericht zu veranlassen, dass die Bestellung des Sachwalters in die öffentlichen Bücher und Register eingetragen wird, wenn der Wirkungskreis des Sachwalters die in dem betreffenden Buch oder Register eingetragenen Rechte umfasst.
-(3) Das Gericht hat dem Notar, der die Vertretungsbefugnis eines nächsten Angehörigen im Österreichischen Zentralen Vertretungsverzeichnis registrieren soll, auf Anfrage über die Bestellung des Sachwalters, dessen Wirkungsbereich und über den Stand des Sachwalterschaftsverfahrens Auskunft zu erteilen.
-(4) Überdies hat das Gericht jedermann, der ein rechtliches Interesse glaubhaft macht, auf Anfrage über die Bestellung des Sachwalters und dessen Wirkungskreis Auskunft zu erteilen.
-
-## § 127
-<!-- {"label":"§ 127","id":"NOR40079148","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
-
-**Rekurs im Bestellungsverfahren**
-§ 127. Der Rekurs steht der betroffenen Person, ihrem Vertreter, dem Verfahrenssachwalter, der Person, die zum Sachwalter bestellt werden soll, und den nächsten Angehörigen zu, deren Vertretungsbefugnis im Österreichischen Zentralen Vertretungsverzeichnis registriert ist (§ 284e Abs. 2 ABGB). § 119 letzter Satz gilt entsprechend. § 46 Abs. 3 ist nicht anzuwenden.
-
-## § 128
-<!-- {"label":"§ 128","id":"NOR40046756","since":"2005-01-01"} -->
-
-**Beendigung, Einschränkung und Erweiterung der Sachwalterschaft**
-§ 128. (1) Die Vorschriften für das Verfahren zur Bestellung eines Sachwalters sind auch auf das Verfahren über die Beendigung, Einschränkung und Erweiterung der Sachwalterschaft sinngemäß anzuwenden; dem bereits bestellten Sachwalter kommen dabei die Aufgaben des Verfahrenssachwalters zu.
-(2) Das Gericht muss sich nur insoweit einen persönlichen Eindruck vom Betroffenen verschaffen, mündlich verhandeln und einen Sachverständigen beiziehen, als dies die betroffene Person oder ihr Vertreter beantragen oder das Gericht für erforderlich hält. Dies gilt nicht für ein Verfahren über eine erhebliche Erweiterung der Sachwalterschaft.
-
-## § 129
-<!-- {"label":"§ 129","id":"NOR40046757","since":"2005-01-01"} -->
+<!-- {"label":"§ 124","id":"NOR40192616","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Kosten**
-§ 129. Wird ein Sachwalter bestellt, die Sachwalterschaft erweitert oder ein Verfahren nach § 131 durchgeführt, so sind die dem Bund erwachsenen Kosten der betroffenen Person aufzuerlegen, soweit dadurch nicht ihr notwendiger Unterhalt oder der ihrer Familie, für die sie zu sorgen hat, gefährdet wird. Im Übrigen hat der Bund die Kosten endgültig zu tragen.
+§ 124. Bei Bestellung eines gerichtlichen Erwachsenenvertreters sind die dem Bund erwachsenen Kosten der betroffenen Person aufzuerlegen, soweit dadurch nicht ihr notwendiger Unterhalt oder der ihrer Familie, für die sie zu sorgen hat, gefährdet wird. Im Übrigen hat der Bund die Kosten endgültig zu tragen.
+
+## § 125
+<!-- {"label":"§ 125","id":"NOR40192617","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Wirksamwerden der Bestellung eines Erwachsenenvertreters**
+§ 125. Dem Beschluss, mit dem der gerichtliche Erwachsenenvertreter bestellt wird (§ 123 Abs. 1), kann keine vorläufige Wirksamkeit zuerkannt werden.
+
+## § 126
+<!-- {"label":"§ 126","id":"NOR40192618","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Verständigungspflichten**
+§ 126. (1) Von der Bestellung des gerichtlichen Erwachsenenvertreters sind auf geeignete Weise diejenigen Personen und Stellen zu verständigen, die nach den aktenkundigen Ergebnissen des Verfahrens, insbesondere nach den Angaben des Erwachsenenvertreters, ein begründetes Interesse daran haben. Von der Beendigung einer Vorsorgevollmacht oder einer gesetzlichen oder gewählten Erwachsenvertretung ist der von der Beendigung betroffene Vertreter zu verständigen.
+(2) Das Gericht hat zu veranlassen, dass die Bestellung des gerichtlichen Erwachsenenvertreters und die Anordnung eines Genehmigungsvorbehalts in die öffentlichen Bücher und Register eingetragen wird, wenn der Wirkungsbereich des Erwachsenenvertreters oder der Genehmigungsvorbehalt die in dem betreffenden Buch oder Register eingetragenen Rechte umfasst. Darüber hinaus hat es die Bestellung im Österreichischen Zentralen Vertretungsverzeichnis einzutragen.
+
+## § 127
+<!-- {"label":"§ 127","id":"NOR40192619","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Angehörige**
+§ 127. (1) Von der Einleitung des Verfahrens über die Bestellung eines gerichtlichen Erwachsenenvertreters sind der Ehegatte, eingetragene Partner oder Lebensgefährte, die Eltern und volljährigen Kinder der betroffenen Person sowie die in einer Erwachsenenvertreter-Verfügung bezeichnete Person (§ 244 Abs. 1 ABGB) zu verständigen, soweit die betroffene Person nichts anderes verfügt hat oder zu erkennen gibt, dass sie eine solche Verständigung nicht will.
+(2) Ergibt sich unter solchen Angehörigen im Rahmen der Abklärung durch den Erwachsenenschutzverein kein Einvernehmen über die Person des zu bestellenden Erwachsenenvertreters, so hat das Gericht diese Angehörigen zu hören.
+(3) Einem Angehörigen im Sinn des Abs. 1, dessen Verständigung die betroffene Person nicht abgelehnt hat, steht gegen den Beschluss über die Bestellung eines gerichtlichen Erwachsenenvertreters im Hinblick auf die Person des gerichtlichen Erwachsenenvertreters der Rekurs zu.
+(4) Kann die Abgabestelle eines Angehörigen im Sinn des Abs. 1 nicht mit geringfügigem Aufwand ermittelt werden oder ist er zu einer Äußerung nicht nur vorübergehend unfähig, so ist dieser Angehörige wie eine nicht aktenkundige Partei zu behandeln und von einer Verständigung desselben abzusehen.
+
+## § 128
+<!-- {"label":"§ 128","id":"NOR40192620","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**III. Änderung, Übertragung, Erneuerung und Beendigung der gerichtlichen Erwachsenenvertretung**
+§ 128. (1) Die Vorschriften für das Verfahren zur Bestellung eines gerichtlichen Erwachsenenvertreters sind auch auf das Verfahren über die Erweiterung, Einschränkung, Übertragung, Erneuerung und Beendigung der gerichtlichen Erwachsenenvertretung anzuwenden, soweit im Folgenden nichts anderes bestimmt ist. Bei einer Einschränkung oder Beendigung der gerichtlichen Erwachsenenvertretung hat stets der Bund die Kosten endgültig zu tragen. § 125 gilt nur für den Beschluss über die Erweiterung der gerichtlichen Erwachsenenvertretung.
+(2) Das Gericht hat die in Abs. 1 genannten Verfahren auch auf Antrag des gerichtlichen Erwachsenenvertreters einzuleiten. Diesem kommen die Aufgaben des Rechtsbeistands im Verfahren (§ 119) zu. Im Verfahren über die Übertragung der gerichtlichen Erwachsenenvertretung kann das Gericht erforderlichenfalls einen vom bisherigen gerichtlichen Erwachsenenvertreter verschiedenen Vertreter für das Verfahren bestellen.
+(3) Das Gericht hat im Verfahren
+- 1. über die Erneuerung der Erwachsenenvertretung und
+- 2. zur Erweiterung der gerichtlichen Erwachsenenvertretung, wenn diese auf die Zustimmung zu einzelnen oder Arten von medizinischen Behandlungen, die Entscheidung über eine dauerhafte Änderung des Wohnortes oder auf einzelne oder Arten von Angelegenheiten des außerordentlichen Wirtschaftsbetriebes erweitert werden soll,
+den Erwachsenenschutzverein mit der Abklärung zu beauftragen und sich einen persönlichen Eindruck von der betroffenen Person zu verschaffen. In allen anderen Verfahren kann sich das Gericht, wenn es das für erforderlich hält, einen persönlichen Eindruck von der betroffenen Person verschaffen, einen Sachverständigen bestellen oder eine mündliche Verhandlung durchführen sowie, ausgenommen im Verfahren über die Übertragung der gerichtlichen Erwachsenenvertretung, den Erwachsenenschutzverein mit der Abklärung beauftragen.
+(4) Das Gericht hat die betroffene Person und den gerichtlichen Erwachsenenvertreter zumindest ein halbes Jahr vor dem in § 123 Abs. 1 Z 4 genannten Zeitpunkt über die bevorstehende Beendigung der Erwachsenvertretung zu informieren und auf die Möglichkeit einer Erneuerung hinzuweisen. Wurde vor dem in § 123 Abs. 1 Z 4 genannten Zeitpunkt ein Antrag auf Erneuerung gestellt oder das Verfahren über die Erneuerung von Amts wegen mit Beschluss eingeleitet, so bleibt die Bestellung des gerichtlichen Erwachsenenvertreters bis zur rechtskräftigen Entscheidung über die Erneuerung aufrecht. Über das Einbringen des Antrags ist eine Bestätigung auszustellen. Unterbleibt eine Erneuerung der gerichtlichen Erwachsenenvertretung, so hat das Gericht deren Beendigung durch Beschluss festzustellen.
+(5) Das Gericht hat die Änderung, Übertragung, Erneuerung und Beendigung der gerichtlichen Erwachsenenvertretung im Österreichischen Zentralen Vertretungsverzeichnis einzutragen.
+
+## § 129
+<!-- {"label":"§ 129","id":"NOR40192621","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**IV. Anordnung oder Aufhebung eines Genehmigungsvorbehalts**
+§ 129. Vor Anordnung eines Genehmigungsvorbehalts (§ 242 Abs. 2 ABGB) muss sich das Gericht einen persönlichen Eindruck von der betroffenen Person verschaffen, vor der Aufhebung eines Genehmigungsvorbehalts nur dann, wenn es dies für erforderlich hält. Wenn dies das Gericht für erforderlich hält, hat es den Erwachsenenschutzverein mit der Abklärung zu beauftragen, einen Sachverständigen zu bestellen oder mündlich zu verhandeln. § 120 Abs. 2 und § 126 gelten sinngemäß.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40079149","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 130","id":"NOR40192622","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Berichtspflicht**
-§ 130. Der Sachwalter hat dem Gericht in angemessenen Abständen, mindestens jedoch jährlich, über seine persönlichen Kontakte mit der betroffenen Person, deren Lebensverhältnisse sowie deren geistiges und körperliches Befinden zu berichten. Das Gericht kann dem Sachwalter auch einen Auftrag zu einem solchen Bericht erteilen.
+**V. Berichtspflicht und Auskunftsrechte**
+§ 130. (1) Im Rahmen der Kontrolle der Erwachsenenvertretung im Sinn des § 259 Abs. 1 ABGB hat der Erwachsenenvertreter dem Gericht binnen vier Wochen nach Beginn seiner Vertretungsbefugnis einen Bericht über die Lebenssituation der vertretenen Person vorzulegen.
+(2) Das Gericht kann dem Erwachsenenvertreter auch einen Auftrag zu einem solchen Bericht erteilen. Soweit dadurch kein Nachteil für die vertretene Person zu besorgen ist, kann das Gericht die Verpflichtung zum Lebenssituationsbericht auch einschränken.
+(3) Das Gericht hat jeder Person, die ein rechtliches Interesse glaubhaft macht, auf schriftliche Anfrage über die Person eines Vorsorgebevollmächtigten oder Erwachsenenvertreters und – soweit dies dem Gericht bekannt ist – über dessen Wirkungsbereich Auskunft zu erteilen.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40046759","since":"2005-01-01"} -->
+<!-- {"label":"§ 131","id":"NOR40192623","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Genehmigung zur Sterilisation**
-§ 131. Im Verfahren über die Genehmigung der Zustimmung zu einer medizinischen Maßnahme, die eine dauernde Fortpflanzungsunfähigkeit der betroffenen Person zum Ziel hat, hat das Gericht zu deren Vertretung einen besonderen Sachwalter zu bestellen. Das Gericht hat dem Verfahren zwei voneinander unabhängige Sachverständige beizuziehen.
+**VI. Gerichtliche Kontrolle von Rechtshandlungen in der Personensorge**
+§ 131. (1) Im Verfahren über
+- 1. die Genehmigung der Zustimmung des Vorsorgebevollmächtigten oder Erwachsenenvertreters zu einer medizinischen Behandlung der betroffenen Person,
+- 2. die Ersetzung der von einem solchen Vertreter verweigerten Zustimmung sowie
+- 3. die Genehmigung der Zustimmung des Erwachsenenvertreters oder Vorsorgebevollmächtigten zu einer Forschung an der betroffenen Person, die diese ablehnt,
+hat das Gericht zur Vertretung der betroffenen Person den Erwachsenenschutzverein (§ 1 ErwSchVG), soweit er nicht bereits Erwachsenenvertreter der betroffenen Person ist, zum besonderen Rechtsbeistand im Verfahren zu bestellen. Das Gericht hat überdies einen Sachverständigen beizuziehen. Das Verfahren ist auch dann fortzusetzen, wenn die medizinische Behandlung zwischenzeitig beendet worden ist.
+(2) Im Verfahren über die Genehmigung der Entscheidung des Erwachsenenvertreters oder Vorsorgebevollmächtigten über eine dauerhafte Änderung des Wohnortes hat sich das Gericht einen persönlichen Eindruck von der betroffenen Person zu machen und, wenn die betroffene Person zu erkennen gibt, dass sie ihren Wohnort nicht ändern will, den Erwachsenenschutzverein (§ 1 ErwSchVG) mit der Abklärung (§ 4b ErwSchVG) zu beauftragen. Ergeben sich bereits im Rahmen der Abklärung nach §§ 117a bzw. 128 Abs. 3 Anhaltspunkte für die ablehnende Haltung der betroffenen Person, so ist das Gericht zu verständigen und mit dessen Einvernehmen sogleich die ergänzende Abklärung vorzunehmen. Den persönlichen Eindruck von der betroffenen Person kann das Gericht diesfalls im Rahmen der Erstanhörung nach § 118 gewinnen.
+(3) Im Verfahren über die Genehmigung der Zustimmung zu einer medizinischen Maßnahme, die eine dauernde Fortpflanzungsunfähigkeit der betroffenen Person zum Ziel hat, hat das Gericht den Erwachsenenschutzverein (§ 1 ErwSchVG), soweit er nicht bereits Erwachsenenvertreter der betroffenen Person ist, zum besonderen Rechtsbeistand im Verfahren zu bestellen. Das Gericht hat dem Verfahren außerdem zwei voneinander unabhängige Sachverständige beizuziehen.
+(4) Das Gericht hat die in den Abs. 1 bis 3 genannten Verfahren auf Antrag der vertretenen Person und des Vorsorgebevollmächtigten oder Erwachsenenvertreters sowie von Amts wegen, etwa auf Grund der Mitteilung einer behandelnden Person oder eines Trägers der Sozial- oder Behindertenhilfe, einzuleiten. Die dem Bund erwachsenen Kosten sind der betroffenen Person aufzuerlegen, soweit dadurch nicht ihr notwendiger Unterhalt oder der ihrer Familie, für die sie zu sorgen hat, gefährdet wird. Im Übrigen hat der Bund die Kosten endgültig zu tragen.
 
 ## § 131a
-<!-- {"label":"§ 131a","id":"NOR40154217","since":"2013-11-01","amended_by":"BGBl. I Nr. 158/2013"} -->
+<!-- {"label":"§ 131a","id":"NOR40192628","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **9a. Abschnitt**
 **Anerkennung, Vollstreckbarerklärung und Vollstreckung ausländischer Entscheidungen zum Schutz der Person oder des Vermögens Erwachsener**
 **Anwendungsbereich**
-§ 131a. (1) Dieser Abschnitt regelt
-- 1. das Verfahren zur selbständigen Anerkennung und Vollstreckbarerklärung von Entscheidungen über die Sachwalterschaft für behinderte Personen (Abs. 2) sowie von Maßnahmen zum Schutz eines Erwachsenen (Abs. 3);
-- 2. die Voraussetzungen der Anerkennung und Vollstreckbarerklärung von Entscheidungen über die Sachwalterschaft für behinderte Personen (Abs. 2);
-- 3. die Durchsetzung von ausländischen Maßnahmen zum Schutz eines Erwachsenen (Abs. 3) zum Schutz der Person.
-(2) Eine „Entscheidung über die Sachwalterschaft für behinderte Personen“ ist eine Entscheidung aus einem Staat, der nicht Vertragsstaat des Übereinkommens über den internationalen Schutz von Erwachsenen ist, insbesondere über
-- 1. die Bestellung, Umbestellung oder Enthebung eines endgültigen oder einstweiligen Sachwalters für behinderte Personen sowie die Änderung dessen Wirkungskreises;
-- 2. den Entzug oder die Einschränkung ihrer Geschäftsfähigkeit wegen einer psychischen Krankheit oder geistigen Behinderung;
-- 3. ihre Vermögensangelegenheiten, soweit sie in den Wirkungskreis des Sachwalters für behinderte Personen fallen, wie die Überwachung und Sicherung des Vermögens sowie die Gewährung von Entgelt, Entschädigung für persönliche Bemühungen und Aufwandersatz eines Sachwalters für eine behinderte Person;
-- 4. pflegschaftsgerichtliche Genehmigungen von Handlungen eines Sachwalters für eine behinderte Person.
-(3) Eine „Maßnahme zum Schutz eines Erwachsenen“ ist eine Maßnahme nach dem Übereinkommen über den internationalen Schutz von Erwachsenen.
+§ 131a. Dieser Abschnitt regelt
+- 1. das Verfahren und die Voraussetzungen zur Anerkennung und Vollstreckbarerklärung von Entscheidungen zum Schutz von Erwachsenen aus einem Staat, der nicht Vertragsstaat des Übereinkommens über den internationalen Schutz von Erwachsenen ist, insbesondere über
+  - a. die Bestellung, Umbestellung oder Enthebung eines endgültigen oder einstweiligen gesetzlichen Vertreters für Erwachsene sowie die Änderung dessen Wirkungskreises,
+  - b. den Entzug oder die Einschränkung ihrer Geschäftsfähigkeit wegen einer psychischen Krankheit oder vergleichbaren Beeinträchtigung der Entscheidungsfähigkeit,
+  - c. ihre Vermögensangelegenheiten, soweit sie in den Wirkungskreis des gesetzlichen Vertreters fallen, wie die Überwachung und Sicherung des Vermögens sowie die Gewährung von Entgelt, Entschädigung für persönliche Bemühungen und Aufwandersatz eines gesetzlichen Vertreters, oder
+  - d. die pflegschaftsgerichtliche Genehmigung von Handlungen eines gesetzlichen Vertreters,
+- 2. das Verfahren zur Anerkennung und Vollstreckbarerklärung von Maßnahmen zum Schutz von Erwachsenen nach dem Übereinkommen über den internationalen Schutz von Erwachsenen sowie die Durchsetzung solcher Maßnahmen zum Schutz der Person.
 
 ## § 131b
-<!-- {"label":"§ 131b","id":"NOR40154218","since":"2013-11-01","amended_by":"BGBl. I Nr. 158/2013"} -->
+<!-- {"label":"§ 131b","id":"NOR40192629","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Voraussetzungen der Anerkennung und Anerkennungsverweigerungsgründe**
-§ 131b. (1) Die Voraussetzungen der Anerkennung einer Maßnahme zum Schutz eines Erwachsenen (§ 131a Abs. 3) richten sich nach dem Übereinkommen über den internationalen Schutz von Erwachsenen.
-(2) Eine Entscheidung über die Sachwalterschaft für behinderte Personen (§ 131a Abs. 2) wird in Österreich anerkannt, wenn kein Grund zur Verweigerung der Anerkennung vorliegt.
+§ 131b. (1) Die Voraussetzungen der Anerkennung einer Maßnahme zum Schutz eines Erwachsenen (§ 131a Z 2) richten sich nach dem Übereinkommen über den internationalen Schutz von Erwachsenen.
+(2) Eine Entscheidung zum Schutz eines Erwachsenen (§ 131a Z 1) wird in Österreich anerkannt, wenn kein Grund zur Verweigerung der Anerkennung vorliegt.
 (3) Die Anerkennung kann als Vorfrage selbständig beurteilt werden, ohne dass es eines besonderen Verfahrens bedarf.
-(4) Die Anerkennung der Entscheidung über die Sachwalterschaft für behinderte Personen (§ 131a Abs. 2) ist zu verweigern, wenn
+(4) Die Anerkennung der Entscheidung zum Schutz eines Erwachsenen (§ 131a Z 1) ist zu verweigern, wenn
 - 1. sie den Grundwertungen der österreichischen Rechtsordnung (ordre public) offensichtlich widerspricht oder
 - 2. das rechtliche Gehör der betroffenen Person nicht gewahrt wurde oder
-- 3. die Entscheidung mit einer späteren österreichischen Maßnahme zum Schutz eines Erwachsenen (§ 131a Abs. 3 AußStrG) oder einer späteren Entscheidung über die Sachwalterschaft für behinderte Personen (§ 131a Abs. 2), die die Voraussetzungen für eine Anerkennung in Österreich erfüllt, unvereinbar ist oder
+- 3. die Entscheidung mit einer späteren österreichischen Maßnahme zum Schutz eines Erwachsenen (§ 131a Abs. 3 AußStrG) oder einer späteren Entscheidung zum Schutz eines Erwachsenen (§ 131a Z 1), die die Voraussetzungen für eine Anerkennung in Österreich erfüllt, unvereinbar ist oder
 - 4. die erkennende Behörde bei Anwendung österreichischen Rechts für die Entscheidung international nicht zuständig gewesen wäre.
 
 ## § 131c
-<!-- {"label":"§ 131c","id":"NOR40154219","since":"2013-11-01","amended_by":"BGBl. I Nr. 158/2013"} -->
+<!-- {"label":"§ 131c","id":"NOR40192630","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Verfahren der Anerkennung**
-§ 131c. (1) Die Anerkennung einer Entscheidung über die Sachwalterschaft für behinderte Personen (§ 131a Abs. 2) und einer Maßnahme zum Schutz eines Erwachsenen (§ 131a Abs. 3) in einem selbständigen Verfahren kann beantragen, wer ein rechtliches Interesse daran hat.
+§ 131c. (1) Die Anerkennung einer Entscheidung zum Schutz eines Erwachsenen (§ 131a Z 1) und einer Maßnahme zum Schutz eines Erwachsenen (§ 131a Abs. 2) in einem selbständigen Verfahren kann beantragen, wer ein rechtliches Interesse daran hat.
 (2) Dem Antrag sind eine Ausfertigung der Entscheidung, ein Nachweis ihrer Rechtskraft oder vorläufigen Wirksamkeit sowie ein Nachweis über die Wahrung des rechtlichen Gehörs der betroffenen Person anzuschließen. Das Gericht kann sich mit gleichwertigen Urkunden begnügen oder die Parteien von der Vorlage der Urkunden befreien, wenn es eine weitere Klärung nicht für erforderlich hält.
 (3) Richtet sich ein Rekurs gegen eine Entscheidung erster Instanz, so beträgt die Frist für Rekurs und Rekursbeantwortung einen Monat. Befindet sich der gewöhnliche Aufenthalt einer Partei im Ausland und stellt ein Rekurs oder eine Rekursbeantwortung ihre erste Möglichkeit dar, sich am Verfahren zu beteiligen, so beträgt die Frist für den Rekurs oder die Rekursbeantwortung für sie zwei Monate.
 (4) Ein Kostenersatz findet nicht statt.
-(5) Ist die ausländische Entscheidung über die Sachwalterschaft für behinderte Personen (§ 131a Abs. 2) oder die Maßnahme zum Schutz eines Erwachsenen (§ 131a Abs. 3) nach den Vorschriften des Ursprungsstaats noch nicht rechtskräftig, so kann auf Antrag einer Partei das Verfahren zur Anerkennung bis zum Eintritt der Rechtskraft unterbrochen werden. Erforderlichenfalls kann einer Partei eine Frist für die Bekämpfung der ausländischen Entscheidung gesetzt werden.
-(6) Die Verständigungspflichten des § 126 Abs. 1 und 2 sowie des § 128 Abs. 1 sind in Verfahren über die Anerkennung entsprechender Entscheidungen anzuwenden. § 126 Abs. 3 und 4 sowie § 128 Abs. 1 sind in Verfahren über die Anerkennung und die Nichtanerkennung entsprechender Entscheidungen anzuwenden.
+(5) Ist die ausländische Entscheidung zum Schutz eines Erwachsenen (§ 131a Z 1) oder die Maßnahme zum Schutz eines Erwachsenen (§ 131a Z 2) nach den Vorschriften des Ursprungsstaats noch nicht rechtskräftig, so kann auf Antrag einer Partei das Verfahren zur Anerkennung bis zum Eintritt der Rechtskraft unterbrochen werden. Erforderlichenfalls kann einer Partei eine Frist für die Bekämpfung der ausländischen Entscheidung gesetzt werden.
+(6) Die Verständigungspflichten des § 126 Abs. 1 und 2 sowie des § 128 Abs. 1 sind in Verfahren über die Anerkennung entsprechender Entscheidungen anzuwenden. § 130 Abs. 3 sowie § 128 Abs. 1 sind in Verfahren über die Anerkennung und die Nichtanerkennung entsprechender Entscheidungen anzuwenden.
 
 ## § 131d
 <!-- {"label":"§ 131d","id":"NOR40154220","since":"2013-11-01","amended_by":"BGBl. I Nr. 158/2013"} -->
@@ -1338,12 +1372,12 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 § 131d. Die §§ 131b und 131c sind auf Anträge, mit denen die Nichtanerkennung geltend gemacht wird, entsprechend anzuwenden.
 
 ## § 131e
-<!-- {"label":"§ 131e","id":"NOR40154221","since":"2013-11-01","amended_by":"BGBl. I Nr. 158/2013"} -->
+<!-- {"label":"§ 131e","id":"NOR40192631","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Vollstreckbarerklärung**
-§ 131e. (1) Entscheidungen über die Sachwalterschaft für behinderte Personen (§ 131a Abs. 2) und Maßnahmen zum Schutz Erwachsener (§ 131a Abs. 3) können nur vollstreckt werden, wenn sie vom Gericht für Österreich für vollstreckbar erklärt wurden.
-(2) Die Voraussetzungen der Vollstreckbarerklärung einer Maßnahme zum Schutz Erwachsener (§ 131a Abs. 3) richten sich nach dem Übereinkommen über den internationalen Schutz von Erwachsenen.
-(3) Eine Entscheidung über die Sachwalterschaft für behinderte Personen (§ 131a Abs. 2) ist für vollstreckbar zu erklären, wenn sie nach dem Recht des Ursprungsstaats vollstreckbar ist und kein Grund für die Verweigerung der Vollstreckbarerklärung vorliegt. Für die Verweigerung der Vollstreckbarerklärung gilt § 131b Abs. 4 sinngemäß.
+§ 131e. (1) Entscheidungen zum Schutz eines Erwachsenen (§ 131a Z 1) und Maßnahmen zum Schutz Erwachsener (§ 131a Z 2) können nur vollstreckt werden, wenn sie vom Gericht für Österreich für vollstreckbar erklärt wurden.
+(2) Die Voraussetzungen der Vollstreckbarerklärung einer Maßnahme zum Schutz Erwachsener (§ 131a Z 2) richten sich nach dem Übereinkommen über den internationalen Schutz von Erwachsenen.
+(3) Eine Entscheidung zum Schutz eines Erwachsenen (§ 131a Z 1) ist für vollstreckbar zu erklären, wenn sie nach dem Recht des Ursprungsstaats vollstreckbar ist und kein Grund für die Verweigerung der Vollstreckbarerklärung vorliegt. Für die Verweigerung der Vollstreckbarerklärung gilt § 131b Abs. 4 sinngemäß.
 
 ## § 131f
 <!-- {"label":"§ 131f","id":"NOR40154222","since":"2013-11-01","amended_by":"BGBl. I Nr. 158/2013"} -->
@@ -1354,24 +1388,24 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (3) Die Vollstreckung kann, soweit eine solche im Verfahren außer Streitsachen erfolgt, zugleich mit der Vollstreckbarerklärung beantragt werden. Das Gericht hat über beide Anträge zugleich zu entscheiden.
 
 ## § 131g
-<!-- {"label":"§ 131g","id":"NOR40154223","since":"2013-11-01","amended_by":"BGBl. I Nr. 158/2013"} -->
+<!-- {"label":"§ 131g","id":"NOR40192632","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Durchsetzung ausländischer Maßnahmen zum Schutz eines Erwachsenen**
-§ 131g. (1) Soweit eine ausländische Maßnahme zum Schutz der Person eines Erwachsenen (§ 131a Abs. 3) zwangsweise durchzusetzen ist, ist eine Vollstreckung nach der Exekutionsordnung, RGBl. Nr. 79/1896, ausgeschlossen.
+§ 131g. (1) Soweit eine ausländische Maßnahme zum Schutz der Person eines Erwachsenen (§ 131a Z 2) zwangsweise durchzusetzen ist, ist eine Vollstreckung nach der Exekutionsordnung, RGBl. Nr. 79/1896, ausgeschlossen.
 (2) Das Gericht hat auf Antrag oder von Amts wegen angemessene Zwangsmittel nach § 79 Abs. 2 anzuordnen. Das Gericht kann Entscheidungen, die nicht das Recht auf persönliche Kontakte betreffen, auch durch Anwendung angemessenen unmittelbaren Zwanges vollziehen.
 (3) Das Gericht kann von der Fortsetzung der Durchsetzung auch von Amts wegen nur absehen, wenn und solange sie das Wohl des schutzbedürftigen Erwachsenen gefährdet.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40147062","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 132","id":"NOR40192633","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **10. Abschnitt**
-**Vermögensrechte Pflegebefohlener**
-**Genehmigung von Rechtshandlungen Pflegebefohlener**
-§ 132. (1) Das Gericht darf in seiner Entscheidung über die Genehmigung der Rechtshandlung eines Pflegebefohlenen dieser keine inhaltlich abweichende Fassung geben. Das Gericht kann auch eine bestimmte, erst geplante Rechtshandlung genehmigen oder aussprechen, dass eine Rechtshandlung keiner gerichtlichen Genehmigung bedarf. Der Beschluss über die Genehmigung der Rechtshandlung ist immer zu begründen. Beruht die Versagung der Genehmigung auf mehreren Gründen, so sind sie alle in der Begründung anzuführen. Auf Antrag hat das Gericht auf der Urkunde über die Rechtshandlung ohne Beifügung einer Begründung zu bestätigen, dass es die Genehmigung erteilt hat oder die Rechtshandlung keiner Genehmigung bedarf.
-(2) Zur Beurteilung der Sicherheit und Wirtschaftlichkeit der Anlegung von Mündelgeld hat das Gericht einen Sachverständigen beizuziehen.
+**Vermögensrechte von Personen unter gesetzlicher Vertretung**
+**Genehmigung von Rechtshandlungen in der Vermögenssorge**
+§ 132. (1) Das Gericht darf in seiner Entscheidung über die Genehmigung der Rechtshandlung einer vertretenen Person dieser keine inhaltlich abweichende Fassung geben. Das Gericht kann auch eine bestimmte, erst geplante Rechtshandlung genehmigen oder aussprechen, dass eine Rechtshandlung keiner gerichtlichen Genehmigung bedarf. Der Beschluss über die Genehmigung der Rechtshandlung ist immer zu begründen. Beruht die Versagung der Genehmigung auf mehreren Gründen, so sind sie alle in der Begründung anzuführen. Auf Antrag hat das Gericht auf der Urkunde über die Rechtshandlung ohne Beifügung einer Begründung zu bestätigen, dass es die Genehmigung erteilt hat oder die Rechtshandlung keiner Genehmigung bedarf.
+(2) Zur Beurteilung der Sicherheit und Wirtschaftlichkeit der Anlegung von Mündelgeld (§§ 215 bis 220 ABGB) sowie des Erfordernisses eines Wechsels der Anlageform (§ 221 ABGB) hat das Gericht einen Sachverständigen beizuziehen.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40192833","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 133","id":"NOR40192634","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Aufsicht über die Verwaltung des Vermögens Pflegebefohlener**
 § 133. (1) Bestehen Anhaltspunkte dafür, dass ein Pflegebefohlener ein nennenswertes Vermögen hat, so hat das Gericht dieses von Amts wegen zu erforschen. Hat demnach der Pflegebefohlene nennenswertes Vermögen, so hat das Gericht dessen Verwaltung mit dem Ziel zu überwachen, eine Gefährdung des Wohles des Pflegebefohlenen hintanzuhalten.
@@ -1386,7 +1420,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 § 134. Im Rahmen der Überwachung der Verwaltung des Vermögens hat der gesetzliche Vertreter gegenüber dem Gericht zum Ablauf des ersten vollen Jahres der Überwachung (Antrittsrechnung), danach in angemessenen Zeitabständen von höchstens drei Jahren (laufende Rechnung) sowie nach Beendigung der Vermögensverwaltung (Schlussrechnung) Rechnung zu legen. Dazu hat das Gericht dem gesetzlichen Vertreter die erforderlichen Aufträge zu erteilen; bei der laufenden Rechnung und der Schlussrechnung hat dies jeweils mit der Entscheidung über die letzte Rechnung zu geschehen.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40192601","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 135","id":"NOR40192635","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 135. (1) Eltern, Großeltern und Pflegeeltern im Rahmen der Obsorge sowie der Kinder- und Jugendhilfeträger sind gegenüber dem Gericht zur Rechnungslegung nur verpflichtet, soweit das Gericht dies aus besonderen Gründen verfügt.
 (2) Die Verpflichtung anderer gesetzlicher Vertreter zur laufenden Rechnung kann das Gericht einschränken, soweit dadurch kein Nachteil für den Pflegebefohlenen zu besorgen ist.
@@ -1394,38 +1428,38 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (4) Zur Abwehr einer Gefährdung des Wohles des Pflegebefohlenen hat das Gericht einem gesetzlichen Vertreter einen besonderen Auftrag zur Rechnungslegung zu erteilen.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40046764","since":"2005-01-01"} -->
+<!-- {"label":"§ 136","id":"NOR40192636","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Inhalt und Beilagen der Rechnung**
-§ 136. (1) In der Rechnung ist zuerst das Vermögen des Pflegebefohlenen, wie es am Anfang des Rechnungszeitraums vorhanden war, auszuweisen. Sodann sind die Veränderungen des Stammvermögens, die Einkünfte und Ausgaben und schließlich der Stand des Vermögens am Ende des Rechnungszeitraums anzugeben. Die Rechnung ist leicht nachvollziehbar zu gestalten.
+§ 136. (1) In der Rechnung ist zuerst das Vermögen der vertretenen Person, wie es am Anfang des Rechnungszeitraums vorhanden war, auszuweisen. Sodann sind die Veränderungen des Stammvermögens, die Einkünfte und Ausgaben und schließlich der Stand des Vermögens am Ende des Rechnungszeitraums anzugeben. Die Rechnung ist leicht nachvollziehbar zu gestalten.
 (2) Soweit nach anderen Vorschriften ein Jahresabschluss aufzustellen oder eine Abgabenerklärung abzugeben ist, hat der gesetzliche Vertreter in der Rechnung darauf hinzuweisen und diese Unterlagen, soweit bereits verfügbar, der Rechnung anzuschließen. Andere Belege, zu deren Sammlung und Aufbewahrung der gesetzliche Vertreter verpflichtet ist (§ 135 Abs. 4), sind nur auf Verlangen des Gerichtes vorzulegen.
 (3) Ist der gesetzliche Vertreter nur zur Antritts- und zur Schlussrechnung verpflichtet, so darf sich die Rechnung auf die Darstellung des Vermögensstandes am Anfang beziehungsweise am Ende des Rechnungszeitraums beschränken.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR40046765","since":"2005-01-01"} -->
+<!-- {"label":"§ 137","id":"NOR40192637","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Bestätigung der Rechnung, Entschädigung**
 § 137. (1) Ergeben sich keine Bedenken gegen die Richtigkeit und Vollständigkeit der Rechnung, so hat sie das Gericht zu bestätigen. Sonst ist der gesetzliche Vertreter aufzufordern, die Rechnung entsprechend zu ergänzen oder zu berichtigen; misslingt dies, so ist die Bestätigung zu versagen. Soweit das Vermögen oder die Einkünfte nicht gesetzmäßig angelegt oder gesichert erscheinen, hat das Gericht die erforderlichen Maßnahmen nach § 133 Abs. 4 zu treffen.
-(2) Zugleich mit der Entscheidung hat das Gericht über Anträge des gesetzlichen Vertreters auf Gewährung von Entgelt, Entschädigung für persönliche Bemühungen und Aufwandersatz zu entscheiden. Auf Antrag hat das Gericht die zur Befriedigung dieser Ansprüche aus den Einkünften oder dem Vermögen des Pflegebefohlenen notwendigen Verfügungen zu treffen, erforderlichenfalls den Pflegebefohlenen zu einer entsprechenden Leistung zu verpflichten. Beantragt der gesetzliche Vertreter Vorschüsse auf Entgelt, Entschädigung oder Aufwandersatz, so hat sie ihm das Gericht zu gewähren, soweit er bescheinigt, dass dies die ordnungsgemäße Vermögensverwaltung fördert.
-(3) Die Entscheidung über die Rechnung beschränkt nicht das Recht des Pflegebefohlenen, Ansprüche, die sich aus der Vermögensverwaltung ergeben, auf dem streitigen Rechtsweg geltend zu machen.
+(2) Zugleich mit der Entscheidung oder unabhängig davon hat das Gericht über Anträge des gesetzlichen Vertreters auf Gewährung von Entschädigung, Entgelt und Aufwandersatz zu entscheiden und die Ansprüche der Höhe nach zu bestimmen. Auf Antrag hat das Gericht die zur Befriedigung dieser Ansprüche aus den Einkünften oder dem Vermögen der vertretenen Person notwendigen Verfügungen zu treffen, wobei der gesetzliche Vertreter nur soweit zur Entnahme der Beträge zu ermächtigen oder die vertretene Person zur Leistung der Beträge zu verpflichten ist, als die vertretene Person die Zahlung ohne Beeinträchtigung ihres notwendigen Unterhalts (§ 63 Abs. 1 ZPO) bestreiten kann. Ist der gesetzliche Vertreter nicht mit der Verwaltung des Vermögens und des Einkommens betraut, so hat das Gericht die vertretene Person unter Setzung einer angemessenen Frist dazu aufzufordern, ein Vermögensbekenntnis (§ 66 Abs. 1 ZPO) beizubringen und erforderlichenfalls nach § 66 Abs. 2 zweiter und dritter Satz ZPO vorzugehen. Kommt die vertretene Person der Aufforderung nicht nach, so hat das Gericht auf Antrag oder von Amts wegen die Höhe des Betrages nach freier Überzeugung festzusetzen. Beantragt der gesetzliche Vertreter Vorschüsse auf Entgelt, Entschädigung oder Aufwandersatz, so hat sie ihm das Gericht zu gewähren, soweit er bescheinigt, dass dies die ordnungsgemäße Vermögensverwaltung fördert.
+(3) Die Entscheidung über die Rechnung beschränkt nicht das Recht der vertretenen Person, Ansprüche, die sich aus der Vermögensverwaltung ergeben, auf dem streitigen Rechtsweg geltend zu machen.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40046766","since":"2005-01-01"} -->
+<!-- {"label":"§ 138","id":"NOR40192638","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Beendigung der Vermögensverwaltung, Schlussrechnung**
-§ 138. (1) Für den Inhalt der Schlussrechnung sowie für die Entscheidung darüber gelten die §§ 136 und 137 sinngemäß. Das Gericht hat dem Pflegebefohlenen, soweit dies erforderlich ist, den Inhalt der Schlussrechnung verständlich zu machen.
-(2) Mit der Beendigung der Vermögensverwaltung hat das Gericht erforderlichenfalls dem gesetzlichen Vertreter mit vollstreckbarem Beschluss die Übergabe des Vermögens an den Pflegebefohlenen oder an einen anderen gesetzlichen Vertreter aufzutragen.
-(3) Der volljährig gewordene Pflegebefohlene ist aufzufordern, Vermögen, das sich in gerichtlicher Verwahrung befindet, zu übernehmen. Dabei ist er auf die Vorschriften über die Einziehung gerichtlicher Verwahrnisse hinzuweisen. Maßnahmen nach § 133 Abs. 4 sind aufzuheben, sofern der Pflegebefohlene nicht deren befristete Aufrechterhaltung zur Abwehr sonst drohender Gefahren verlangt. Das Gericht hat dafür zu sorgen, dass die Beschränkung der Geschäftsfähigkeit in den öffentlichen Büchern und Registern gelöscht wird.
+§ 138. (1) Für den Inhalt der Schlussrechnung sowie für die Entscheidung darüber gelten die §§ 136 und 137 sinngemäß. Das Gericht hat der vertretenen Person, soweit dies erforderlich ist, den Inhalt der Schlussrechnung verständlich zu machen.
+(2) Mit der Beendigung der Vermögensverwaltung hat das Gericht erforderlichenfalls dem gesetzlichen Vertreter mit vollstreckbarem Beschluss die Übergabe des Vermögens an die vertretene Person oder an einen anderen gesetzlichen Vertreter aufzutragen.
+(3) Nach dem Ende der Minderjährigkeit oder Erwachsenenvertretung ist die zuvor vertretene Person aufzufordern, Vermögen, das sich in gerichtlicher Verwahrung befindet, zu übernehmen. Dabei ist sie auf die Vorschriften über die Einziehung gerichtlicher Verwahrnisse hinzuweisen. Maßnahmen nach § 133 Abs. 4 sind aufzuheben, sofern die zuvor vertretene Person nicht deren befristete Aufrechterhaltung zur Abwehr sonst drohender Gefahren verlangt. Das Gericht hat dafür zu sorgen, dass eine Anmerkung der Minderjährigkeit, die Bestellung eines Erwachsenenvertreters oder die Anordnung eines Genehmigungsvorbehalts in den öffentlichen Büchern und Registern gelöscht wird.
 
 ## § 139
-<!-- {"label":"§ 139","id":"NOR40046767","since":"2005-01-01"} -->
+<!-- {"label":"§ 139","id":"NOR40192639","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Besondere Verfahrensbestimmungen**
-§ 139. (1) Von Verfügungen des Gerichtes ist der Pflegebefohlene, unabhängig von seiner Verfahrensfähigkeit, in Kenntnis zu setzen, soweit dies seinem Wohl dient.
+§ 139. (1) Der vertretenen Person sind sämtliche Beschlüsse zuzustellen. § 116a Abs. 1, 3 und 4 AußStrG gilt sinngemäß, für minderjährige Personen ab Vollendung des 14. Lebensjahres.
 (2) Ein Kostenersatz und ein Abänderungsverfahren finden nicht statt.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40192602","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 140","id":"NOR40192640","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **11. Abschnitt**
 **Sonstige Bestimmungen**
@@ -1435,10 +1469,14 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (3) Soweit es das Wohl eines Minderjährigen verlangt, hat das Gericht überdies Personen zur Geheimhaltung (§ 301 Abs. 2 zweiter Fall StGB) bestimmter Tatsachen, von denen sie ausschließlich durch das Verfahren Kenntnis erlangt haben, zu verpflichten. Dieser Beschluss ist selbständig anfechtbar.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40046769","since":"2005-01-01"} -->
+<!-- {"label":"§ 141","id":"NOR40192641","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Vertraulichkeit der Einkommens- und Vermögensverhältnisse**
-§ 141. Auskünfte über die Einkommens- und Vermögensverhältnisse dürfen vom Gericht nur dem betroffenen Pflegebefohlenen und seinen gesetzlichen Vertretern, nicht aber sonstigen Personen oder Stellen erteilt werden.
+**Vertraulichkeit der Daten**
+§ 141. (1) Auskünfte über Einkommens- und Vermögensverhältnisse der vertretenen Person sowie Informationen zu deren Gesundheitszustand darf das Gericht nur dieser und ihrem gesetzlichen Vertreter erteilen. Nach dem Tod der vertretenen Person dürfen Erben und erbantrittserklärten Personen (§ 157) Auskünfte über die Einkommens- und Vermögensverhältnisse der verstorbenen Person und – soweit dies der Durchsetzung ihres letzten Willens dient – über Informationen zu ihrem Gesundheitszustand erteilt werden.
+(2) Im Rahmen der Amtshilfe darf das Gericht Auskünfte über Einkommens- und Vermögensverhältnisse der vertretenen Person und Informationen zu deren Gesundheitszustand nur erteilen, wenn
+- 1. die Auskünfte zur Aufklärung einer vorsätzlich begangenen Straftat oder eines Vergehens, das in die Zuständigkeit des Landesgerichts fällt, erforderlich sind oder
+- 2. die vertretene Person gesetzlich zur Mitwirkung an einem behördlichen Verfahren verpflichtet ist, die gewünschten Auskünfte für die angegebenen Zwecke erforderlich sind und die Behörde die Informationen nicht mit zumutbarem Aufwand auf andere Weise erhalten kann.
+Das ersuchte Gericht und die ersuchende Stelle haben das Geheimhaltungsinteresse der vertretenen Person zu wahren. Das ersuchte Gericht hat die vertretene Person und ihren gesetzlichen Vertreter über die erteilten Auskünfte zu informieren. Im Fall der Z 1 darf diese Verständigung solange unterbleiben, als sonst der Zweck der Ermittlungen gefährdet wäre.
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40046770","since":"2005-01-01"} -->
@@ -1480,13 +1518,14 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 87/2015)
 
 ## § 145a
-<!-- {"label":"§ 145a","id":"NOR40173166","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 145a","id":"NOR40192642","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Erhebungen**
+**Erhebungen und Registereintragungen**
 § 145a. (1) Umfang und Wert des hinterlassenen Vermögens sind auf einfache Weise und ohne weitwendige Erhebungen, tunlichst ohne Beiziehung eines Sachverständigen, zu ermitteln. Dies kann insbesondere auf folgende Weise erfolgen:
 - 1. durch Befragung von Auskunftspersonen;
 - 2. durch Abfragen im Grundbuch und Firmenbuch und, soweit erforderlich, in anderen öffentlichen Registern und Datenbanken.
 (2) Der Gerichtskommissär hat eine Abfrage des Österreichischen Zentralen Testamentsregisters und des Testamentsregisters der österreichischen Rechtsanwälte durchzuführen und das Ergebnis zu dokumentieren.
+(3) Der Gerichtskommissär hat die Beendigung einer Vorsorgevollmacht oder Erwachsenenvertretung, die im Österreichischen Zentralen Vertretungsverzeichnis für den Verstorbenen, sei es als Vertretener oder Vertreter, eingetragen ist, zu registrieren.
 
 ## § 146
 <!-- {"label":"§ 146","id":"NOR40173148","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
@@ -1546,13 +1585,13 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (2) Ist auf die Rechtsnachfolge von Todes wegen österreichisches Recht anzuwenden, so hat das Gericht auf Antrag denjenigen, deren Anspruch nach der Aktenlage bescheinigt ist, die Ermächtigung zu erteilen, das Verlassenschaftsvermögen ganz oder zu bestimmten Teilen zu übernehmen, dazu gehörende Rechte geltend zu machen oder aufzugeben, über erhaltene Leistungen rechtswirksam zu quittieren und Löschungserklärungen auszustellen.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR40173154","since":"2015-08-17","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 154","id":"NOR40192643","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Überlassung an Zahlungs statt**
 § 154. (1) Ist auf die Rechtsnachfolge von Todes wegen österreichisches Recht anzuwenden, so hat das Gericht die Aktiven einer überschuldeten Verlassenschaft auf Antrag den Gläubigern zu überlassen, wenn nicht schon eine unbedingte Erbantrittserklärung oder ein Antrag auf Überlassung als erblos vorliegt und kein Verlassenschaftsinsolvenzverfahren eröffnet wurde.
 (2) Das Vermögen ist zu verteilen:
 - 1. zunächst in sinngemäßer Anwendung der §§ 46 und 47 IO;
-- 2. sodann an den Sachwalter des Verstorbenen, soweit ihm für das letzte Jahr Beträge zuerkannt wurden;
+- 2. sodann an den gerichtlichen Erwachsenenvertreter des Verstorbenen, soweit ihm beschlussmäßig Beträge zuerkannt wurden;
 - 3. schließlich an alle übrigen Gläubiger, jeweils im Verhältnis der Höhe ihrer unbestrittenen oder durch unbedenkliche Urkunden bescheinigten Forderungen.
 
 ## § 155
