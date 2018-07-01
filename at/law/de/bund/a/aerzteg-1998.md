@@ -78,7 +78,7 @@ in österreichisches Recht umgesetzt.
 (3) Werden Daten gemäß Abs. 1 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, dürfen die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 Datenschutz-Grundverordnung vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40190733","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40205090","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Erfordernisse zur Berufsausübung**
 § 4. (1) Zur selbständigen Ausübung des ärztlichen Berufes als approbierter Arzt, als Arzt für Allgemeinmedizin oder als Facharzt bedarf es, unbeschadet der §§ 34 bis 37, des Nachweises der Erfüllung der nachfolgend angeführten allgemeinen und besonderen Erfordernisse sowie der Eintragung in die Ärzteliste.
@@ -900,7 +900,7 @@ Die Nichteinhaltung von Auflagen gemäß Z 3 stellt eine Berufspflichtverletzung
 (7) Der Landeshauptmann hat der Österreichischen Ärztekammer die Zurücknahme eines Bescheids gemäß Abs. 6 unverzüglich mitzuteilen. Die Österreichische Ärztekammer hat umgehend die Streichung der Gruppenpraxis aus der Ärzteliste durchzuführen.
 
 ## § 52d
-<!-- {"label":"§ 52d","id":"NOR40165462","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 52d","id":"NOR40205091","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Berufshaftpflichtversicherung**
 § 52d. (1) Eine freiberufliche ärztliche Tätigkeit darf erst nach Abschluss und Nachweis einer Berufshaftpflichtversicherung bei einem zum Geschäftsbetrieb in Österreich berechtigten Versicherer aufgenommen werden.
@@ -1032,7 +1032,7 @@ keine Einstellung der Berufsausübung darstellen.
 § 61. Wenn einem Arzt die Ausübung des ärztlichen Berufes durch Disziplinarerkenntnis mit zeitlicher Beschränkung untersagt ist, so erlangt er mit dem Ablauf der Zeit, auf die sich die Untersagung erstreckt, wieder diese Berechtigung. Er hat vor der Wiederaufnahme der Berufsausübung der Österreichischen Ärztekammer den Ablauf der zeitlichen Beschränkung nachzuweisen. Zeiten, in denen der Arzt den Beruf trotz Verbotes ausgeübt hat, sind bei der Ermittlung des Tages des Ablaufes der zeitlichen Beschränkung ebensowenig zu berücksichtigen wie Zeiten, in denen er nicht in der Lage war, den ärztlichen Beruf tatsächlich auszuüben.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40150143","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 62","id":"NOR40205092","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Vorläufige Untersagung der Berufsausübung**
 § 62. (1) In Wahrung des öffentlichen Wohles und bei Gefahr in Verzug hat der Landeshauptmann Ärzten die Ausübung des ärztlichen Berufes bis zum rechtskräftigen Abschluss eines Verfahrens über die Bestellung eines Sachwalters nach § 268 ABGB oder eines Strafverfahrens zu untersagen, wenn gegen sie
@@ -1134,7 +1134,7 @@ ermächtigt.
 § 66c. Gesetzes- und Verordnungsentwürfe, die Interessen berühren, deren Vertretung den Ärztekammern zukommen, sind diesen unter Einräumung einer angemessenen Frist zur Begutachtung zu übermitteln.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40114445","since":"2010-01-01","amended_by":"BGBl. I Nr. 144/2009"} -->
+<!-- {"label":"§ 67","id":"NOR40205093","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 § 67. (1) Die Behörden, gesetzlichen beruflichen Vertretungen sowie die Träger der Sozialversicherung haben innerhalb ihres Wirkungsbereiches den Ärztekammern auf Verlangen die zur Erfüllung ihrer Obliegenheiten erforderlichen Auskünfte zu erteilen und die Ärztekammern in ihrer Wirksamkeit zu unterstützen. Zu dem gleichen Verhalten sind die Ärztekammern gegenüber den vorgenannten Behörden und gesetzlichen beruflichen Vertretungen sowie den Trägern der Sozialversicherung verpflichtet.
 (2) Die Staatsanwaltschaften sind verpflichtet, die zuständige Ärztekammer von der Einleitung und Beendigung eines Ermittlungsverfahrens sowie von der Verhängung und Aufhebung der Untersuchungshaft über einen Angehörigen einer Ärztekammer zu verständigen. Die Strafgerichte sind verpflichtet, die zuständige Ärztekammer von der Beendigung des Hauptverfahrens zu verständigen und ihm eine Ausfertigung des rechtskräftigen Urteils zu übersenden. Die Verwaltungsbehörden sind, soweit es sich um im Zusammenhang mit der ärztlichen Berufsausübung stehende Verwaltungsübertretungen handelt, verpflichtet, die zuständige Ärztekammer von der Einleitung und Beendigung eines Strafverfahrens gegen einen Angehörigen einer Ärztekammer zu verständigen und ihr eine Ausfertigung des rechtskräftigen Straferkenntnisses zu übersenden. Die Ärztekammer ist verpflichtet, unverzüglich die Österreichische Ärztekammer sowie den zuständigen Disziplinaranwalt zu informieren.
@@ -1176,7 +1176,7 @@ Eine Verlegung des Dienstortes gemäß Z 1 liegt nicht vor, wenn der Arzt auf Gr
 (6) Jeder ordentliche Kammerangehörige ist berechtigt, im Wege seiner Landesärztekammer Einsicht in die von der Österreichischen Ärztekammer erlassene Satzung, Geschäftsordnung und Umlagen- und Beitragsordnung sowie in den von der Österreichischen Ärztekammer beschlossenen Jahresvoranschlag und Rechnungsabschluss zu nehmen oder gegen Kostenersatz Kopien zu erhalten.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40080327","since":"2006-07-27","amended_by":"BGBl. I Nr. 122/2006"} -->
+<!-- {"label":"§ 71","id":"NOR40190745","since":"2018-07-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Kurien**
 § 71. (1) In den Ärztekammern sind eingerichtet:
@@ -1195,18 +1195,18 @@ Eine Verlegung des Dienstortes gemäß Z 1 liegt nicht vor, wenn der Arzt auf Gr
 - 3. Vertragsärzte, ausgenommen Ärzte mit Leitungsfunktion in einer Krankenanstalt, von zumindest zwei gesetzlichen Krankenversicherungsträgern, jedoch keiner Gebietskrankenkasse, unabhängig davon, ob sie ihren Beruf auch im Rahmen eines Dienstverhältnisses ausüben, sofern keine Erklärung gemäß Abs. 4 zweiter Satz vorliegt,
 - 4. Ärzte, ausgenommen Ärzte mit Leitungsfunktion in einer Krankenanstalt, die sonst freiberuflich mit Berufssitz tätig sind und ihren Beruf auch im Rahmen eines Dienstverhältnisses ausüben, sofern eine Erklärung gemäß Abs. 4 dritter Satz vorliegt, sowie
 - 5. Ärzte, die eine Erklärung gemäß Abs. 4 erster Satz abgegeben haben.
-(4) Ein Arzt gemäß Abs. 2 Z 1 lit. c ist an Stelle der Kurie der angestellten Ärzte der Kurie der niedergelassenen Ärzte zuzuordnen, sofern er auch Vertragsarzt eines gesetzlichen Krankenversicherungsträgers oder einer Krankenfürsorgeeinrichtung ist und sofern er bei Eintragung in die Ärzteliste oder bis zum dreißigsten Tag vor dem Tag der Wahlausschreibung (Stichtag) eine schriftliche Erklärung bei der zuständigen Ärztekammer hinterlegt hat, wonach er der Kurie der niedergelassenen Ärzte angehören will. Ein Arzt gemäß Abs. 3 Z 3 ist an Stelle der Kurie der niedergelassenen Ärzte der Kurie der angestellten Ärzte zuzuordnen, sofern er bei Eintragung in die Ärzteliste oder bis zum dreißigsten Tag vor dem Tag der Wahlausschreibung (Stichtag) eine schriftliche Erklärung bei der zuständigen Ärztekammer hinterlegt hat, wonach er der Kurie der angestellten Ärzte angehören will. Ein Arzt gemäß Abs. 3 Z 4 ist an Stelle der Kurie der angestellten Ärzte der Kurie der niedergelassenen Ärzte zuzuordnen, sofern er bei Eintragung in die Ärzteliste oder bis zum dreißigsten Tag vor dem Tag der Wahlausschreibung (Stichtag) eine schriftliche Erklärung bei der zuständigen Ärztekammer hinterlegt hat, wonach er der Kurie der niedergelassenen Ärzte angehören will.
+(4) Ein Arzt gemäß Abs. 2 Z 1 lit. c ist an Stelle der Kurie der angestellten Ärzte der Kurie der niedergelassenen Ärzte zuzuordnen, sofern er auch Vertragsarzt eines gesetzlichen Krankenversicherungsträgers oder einer Krankenfürsorgeeinrichtung ist und sofern er bei Eintragung in die Ärzteliste oder bis zum Ablauf der zwölften Stunde des siebenten Tages vor dem Tag der Wahlanordnung eine schriftliche Erklärung bei der zuständigen Ärztekammer hinterlegt hat, wonach er der Kurie der niedergelassenen Ärzte angehören will. Ein Arzt gemäß Abs. 3 Z 3 ist an Stelle der Kurie der niedergelassenen Ärzte der Kurie der angestellten Ärzte zuzuordnen, sofern er bei Eintragung in die Ärzteliste oder bis zum Ablauf der zwölften Stunde des siebenten Tages vor dem Tag der Wahlanordnung eine schriftliche Erklärung bei der zuständigen Ärztekammer hinterlegt hat, wonach er der Kurie der angestellten Ärzte angehören will. Ein Arzt gemäß Abs. 3 Z 4 ist an Stelle der Kurie der angestellten Ärzte der Kurie der niedergelassenen Ärzte zuzuordnen, sofern er bei Eintragung in die Ärzteliste oder bis zum Ablauf der zwölften Stunde des siebenten Tages vor dem Tag der Wahlanordnung eine schriftliche Erklärung bei der zuständigen Ärztekammer hinterlegt hat, wonach er der Kurie der niedergelassenen Ärzte angehören will.
 (5) Überdies hat die Ärztekammer aufgrund einer Meldung gemäß § 29, die eine Änderung in der Kurienzuordnung bewirkt oder bewirken könnte, dem Arzt unverzüglich, längstens jedoch innerhalb von vier Wochen ab dem Tag des Einlangens der Meldung, seine Kurienzuordnung schriftlich bekannt zu geben und ihn auf die Möglichkeit, eine schriftliche Erklärung bei der zuständigen Ärztekammer gemäß Abs. 4 erster, zweiter oder dritter Satz zum Zweck eines Kurienwechsels zu hinterlegen, hinzuweisen.
 (6) Jeder Kammerangehörige darf nur einer Kurie angehören. Im Zweifel entscheidet der Vorstand der Ärztekammer über die Kurienzugehörigkeit.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40022879","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 72","id":"NOR40190746","since":"2018-07-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 § 72. (1) In Ärztekammern mit mehr als 3 000 Kammerangehörigen sind
 - 1. in der Kurie der angestellten Ärzte je eine Sektion der zur selbständigen Berufsausübung berechtigten Ärzte und der Turnusärzte und
 - 2. in der Kurie der niedergelassenen Ärzte je eine Sektion der Ärzte für Allgemeinmedizin und approbierten Ärzte sowie der Fachärzte
 zu bilden. In Ärztekammern mit weniger als 3 000 Kammerangehörigen können entsprechende Sektionen gebildet werden. Innerhalb der Sektionen können die Kammerangehörigen in Fachgruppen erfaßt werden.
-(2) Jeder Kammerangehörige darf nur einer Sektion angehören. Im Zweifelsfall entscheidet der Kammervorstand über die Zugehörigkeit. Ärzte, die sowohl als zur selbstständigen Berufausübung berechtigte Ärzte als auch als Turnusärzte eingetragen sind, sowie Ärzte, die sowohl zur selbstständigen Berufsausübung als Arzt für Allgemeinmedizin als auch als Facharzt in einem oder mehreren Sonderfächern eingetragen sind, sind in der Sektion zu erfassen, die der letzten Eintragung ihrer Berufsberechtigung entspricht. Die betreffenden Ärzte haben jedoch das Recht, ihre Sektionszugehörigkeit selbst zu bestimmen. Eine entsprechende Mitteilung ist schriftlich an die jeweilige Landesärztekammer bis zu einem von dieser zu verlautbarenden Zeitpunkt vor einer Wahlausschreibung zu richten.
+(2) Jeder Kammerangehörige darf nur einer Sektion angehören. Im Zweifelsfall entscheidet der Kammervorstand über die Zugehörigkeit. Ärzte, die sowohl als zur selbstständigen Berufausübung berechtigte Ärzte als auch als Turnusärzte eingetragen sind, sowie Ärzte, die sowohl zur selbstständigen Berufsausübung als Arzt für Allgemeinmedizin als auch als Facharzt in einem oder mehreren Sonderfächern eingetragen sind, sind in der Sektion zu erfassen, die der letzten Eintragung ihrer Berufsberechtigung entspricht. Die betreffenden Ärzte haben jedoch das Recht, ihre Sektionszugehörigkeit selbst zu bestimmen. Eine entsprechende Mitteilung ist schriftlich an die jeweilige Landesärztekammer bis zum Ablauf der zwölften Stunde des siebenten Tages vor dem Tag der Wahlanordnung zu hinterlegen.
 (3) Die Kammerangehörigen können örtlich in Sprengeln und fachlich in Sektionen und Fachgruppen erfasst werden. Die örtliche Untergliederung in Sprengel hat auf die regionalen Grenzen der Bezirksverwaltungsbehörden, in Wien auf die Gemeindebezirke, Bedacht zu nehmen.
 (4) Nähere Vorschriften über die örtliche und fachliche Gliederung können durch Satzung erlassen werden.
 
@@ -1398,7 +1398,7 @@ Das ausgeschlossene Wahlkuvert ist mit dem Vermerk „Ausgeschlossen“ zum Wahl
 - 6. allenfalls erforderliche Nachwahlen und Nachbesetzungen (§§ 83 Abs. 10, 125 Abs. 12, 127 Abs. 3).
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40190748","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
+<!-- {"label":"§ 77","id":"NOR40190766","since":"2018-07-01","amended_by":"BGBl. I Nr. 25/2017"} -->
 
 **Wahlrecht und Wählbarkeit**
 § 77. (1) Wahlberechtigt sind alle ordentlichen Kammerangehörigen.
