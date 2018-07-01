@@ -70,7 +70,7 @@ language_status: "official"
 
 **Vertretungspflicht**
 § 6. (1) In Verfahren, in denen einander Anträge zweier oder mehrerer Parteien gegenüberstehen können, ist im Rekursverfahren nur ein Rechtsanwalt vertretungsbefugt; im Revisionsrekursverfahren müssen sich die Parteien in solchen Verfahren durch einen Rechtsanwalt vertreten lassen.
-(2) Sonst, jedenfalls aber in Verfahren über die Annahme an Kindes statt, über die Sachwalterschaft für behinderte Personen einschließlich der Vermögensrechte solcher Pflegebefohlener sowie in Verfahren über die Genehmigung von Rechtshandlungen sonstiger Pflegebefohlener, weiters – vorbehaltlich des § 162 – in Verlassenschaftsverfahren, in Verfahren zur Todeserklärung und Kraftloserklärung sowie in Grundbuchs-, Firmenbuch- und anderen Registerverfahren, ist im Rekursverfahren nur ein Rechtsanwalt oder Notar vertretungsbefugt; im Revisionsrekursverfahren müssen sich die Parteien durch einen Rechtsanwalt oder Notar vertreten lassen.
+(2) Sonst, jedenfalls aber in Verfahren über die Annahme an Kindes statt, über die Erwachsenenvertretung einschließlich der Vermögensrechte von Personen mit Erwachsenenvertreter sowie in Verfahren über die Genehmigung von Rechtshandlungen sonstiger schutzberechtigter Personen, weiters – vorbehaltlich des § 162 – in Verlassenschaftsverfahren, in Verfahren zur Todeserklärung und Kraftloserklärung sowie in Grundbuchs-, Firmenbuch- und anderen Registerverfahren, ist im Rekursverfahren nur ein Rechtsanwalt oder Notar vertretungsbefugt; im Revisionsrekursverfahren müssen sich die Parteien durch einen Rechtsanwalt oder Notar vertreten lassen.
 (3) Schreiten die Präsidenten der Oberlandesgerichte, die Kinder- und Jugendhilfeträger, Staatsanwälte oder die Finanzprokuratur als Partei oder Parteienvertreter ein, so besteht für sie keine Vertretungspflicht. Sie sind den durch einen Rechtsanwalt vertretenen Parteien gleichzuhalten.
 (4) Soweit im Übrigen nichts anderes angeordnet ist, sind die Bestimmungen der Zivilprozessordnung über Bevollmächtigte sinngemäß anzuwenden.
 
@@ -961,7 +961,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 **Auskunftspflichten**
 § 102. (1) Personen, deren Einkommen oder Vermögen für die Entscheidung über den gesetzlichen Unterhalt zwischen in gerader Linie verwandten Personen von Belang ist, haben dem Gericht hierüber Auskunft zu geben und die Überprüfung von deren Richtigkeit zu ermöglichen.
 (2) Das Gericht kann auch das Arbeitsmarktservice, die in Betracht kommenden Träger der Sozialversicherung und andere Sozialleistungen gewährende Stellen um Auskunft über Beschäftigungs- oder Versicherungsverhältnisse oder über Einkommen von Personen ersuchen, deren Einkommen für die Entscheidung über den gesetzlichen Unterhalt zwischen in gerader Linie verwandten Personen von Belang ist. Kommt jemand den Pflichten nach Abs. 1 nicht nach, so kann auch dessen Dienstgeber um Auskunft ersucht werden. Steht die Unterhaltspflicht dem Grunde nach fest und kann das Gericht die Höhe des Unterhalts nicht auf andere Weise feststellen, so kann es auch die Finanzämter um Auskunft ersuchen.
-(3) Die Auskunftsersuchen nach Abs. 1 und Abs. 2 erster und zweiter Satz stehen auch dem Kinder- und Jugendhilfeträger als gesetzlichem Vertreter von Pflegebefohlenen zu.
+(3) Die Auskunftsersuchen nach Abs. 1 und Abs. 2 erster und zweiter Satz stehen auch dem Kinder- und Jugendhilfeträger als gesetzlichem Vertreter des minderjährigen Kindes zu.
 (4) Die Auskunftsersuchen sind so zu gestalten, dass dem Auskunftspflichtigen die rasche, vollständige und nachvollziehbare Beantwortung ermöglicht wird. Die Ersuchten sind zur Auskunftserteilung verpflichtet.
 
 ## § 103
@@ -1407,10 +1407,10 @@ hat das Gericht zur Vertretung der betroffenen Person den Erwachsenenschutzverei
 ## § 133
 <!-- {"label":"§ 133","id":"NOR40192634","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Aufsicht über die Verwaltung des Vermögens Pflegebefohlener**
-§ 133. (1) Bestehen Anhaltspunkte dafür, dass ein Pflegebefohlener ein nennenswertes Vermögen hat, so hat das Gericht dieses von Amts wegen zu erforschen. Hat demnach der Pflegebefohlene nennenswertes Vermögen, so hat das Gericht dessen Verwaltung mit dem Ziel zu überwachen, eine Gefährdung des Wohles des Pflegebefohlenen hintanzuhalten.
-(2) Sind Eltern, Großeltern oder Pflegeeltern mit der Verwaltung des Vermögens im Rahmen der Obsorge betraut, so hat das Gericht die Verwaltung des Vermögens nur zu überwachen, wenn eine unbewegliche Sache zum Vermögen gehört oder der Wert des Vermögens oder der Jahreseinkünfte 10 000 Euro wesentlich übersteigt.
-(3) In jedem Fall hat das Gericht die Verwaltung auch nicht nennenswerten Vermögens zu überwachen, wenn dies zur Abwehr einer unmittelbar drohenden Gefahr für das Wohl des Pflegebefohlenen erforderlich ist. Unter diesen Voraussetzungen hat das Gericht auch die Verwaltungstätigkeit des Kinder- und Jugendhilfeträgers zu überwachen.
+**Aufsicht über die Verwaltung des Vermögens**
+§ 133. (1) Bestehen Anhaltspunkte dafür, dass eine vertretene Person ein nennenswertes Vermögen hat, so hat das Gericht dieses von Amts wegen zu erforschen. Hat demnach die vertretene Person nennenswertes Vermögen, so hat das Gericht dessen Verwaltung mit dem Ziel zu überwachen, eine Gefährdung des Wohles der vertretenen Person hintanzuhalten.
+(2) Sind mit der Verwaltung des Vermögens im Rahmen der Obsorge Eltern, Großeltern oder Pflegeeltern und im Rahmen der Erwachsenenvertretung nächste Angehörige im Sinn des § 268 Abs. 2 ABGB betraut, so hat das Gericht die Verwaltung des Vermögens nur zu überwachen, wenn eine unbewegliche Sache zum Vermögen gehört oder der Wert des Vermögens oder der Jahreseinkünfte 15 000 Euro wesentlich übersteigt.
+(3) In jedem Fall hat das Gericht die Verwaltung auch nicht nennenswerten Vermögens zu überwachen, wenn dies zur Abwehr einer unmittelbar drohenden Gefahr für das Wohl der vertretenen Person erforderlich ist. Unter diesen Voraussetzungen hat das Gericht auch die Verwaltungstätigkeit eines Kinder- und Jugendhilfeträgers sowie eines Erwachsenenschutzvereins (§ 1 ErwSchVG) zu überwachen.
 (4) Zur Erforschung des Vermögens und zur Überwachung seiner Verwaltung, einschließlich zu seiner Sicherung, kann das Gericht insbesondere dem gesetzlichen Vertreter Aufträge erteilen, Auskünfte von Kreditunternehmen oder von gemäß § 102 auskunftspflichtigen Personen einholen, eine Schätzung, die Sperre von Guthaben sowie die gerichtliche Verwahrung von Urkunden und Fahrnissen anordnen sowie einstweilige Vorkehrungen treffen.
 
 ## § 134
@@ -1422,10 +1422,10 @@ hat das Gericht zur Vertretung der betroffenen Person den Erwachsenenschutzverei
 ## § 135
 <!-- {"label":"§ 135","id":"NOR40192635","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 135. (1) Eltern, Großeltern und Pflegeeltern im Rahmen der Obsorge sowie der Kinder- und Jugendhilfeträger sind gegenüber dem Gericht zur Rechnungslegung nur verpflichtet, soweit das Gericht dies aus besonderen Gründen verfügt.
-(2) Die Verpflichtung anderer gesetzlicher Vertreter zur laufenden Rechnung kann das Gericht einschränken, soweit dadurch kein Nachteil für den Pflegebefohlenen zu besorgen ist.
-(3) Selbst wenn der gesetzliche Vertreter dem Gericht gegenüber von der Rechnungslegung befreit ist, bleibt er verpflichtet, Belege über die Verwaltung nennenswerten Vermögens zu sammeln, sie aufzubewahren und dem Gericht den Erwerb unbeweglicher Sachen oder eine Überschreitung des Wertes von 10 000 Euro mitzuteilen.
-(4) Zur Abwehr einer Gefährdung des Wohles des Pflegebefohlenen hat das Gericht einem gesetzlichen Vertreter einen besonderen Auftrag zur Rechnungslegung zu erteilen.
+§ 135. (1) Eltern, Großeltern und Pflegeeltern sowie ein Kinder- und Jugendhilfeträger sind im Rahmen der Obsorge gegenüber dem Gericht zur laufenden Rechnungslegung nur verpflichtet, soweit das Gericht dies aus besonderen Gründen verfügt. Dies gilt im Rahmen der Erwachsenenvertretung auch für nächste Angehörige im Sinn des § 268 Abs. 2 ABGB sowie einen Erwachsenenschutzverein (§ 1 ErwSchVG).
+(2) Die Verpflichtung anderer gesetzlicher Vertreter zur laufenden Rechnung kann das Gericht einschränken, soweit dadurch kein Nachteil für die vertretene Person zu besorgen ist.
+(3) Selbst wenn der gesetzliche Vertreter dem Gericht gegenüber von der Rechnungslegung befreit ist, bleibt er verpflichtet, Belege über die Verwaltung nennenswerten Vermögens zu sammeln, sie bis zur Beendigung der Vermögensverwaltung aufzubewahren und dem Gericht den Erwerb unbeweglicher Sachen oder eine Überschreitung des Wertes von 15 000 Euro mitzuteilen.
+(4) Zur Abwehr einer Gefährdung des Wohles der vertretenen Person hat das Gericht einem gesetzlichen Vertreter einen besonderen Auftrag zur Rechnungslegung zu erteilen.
 
 ## § 136
 <!-- {"label":"§ 136","id":"NOR40192636","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
@@ -1464,7 +1464,7 @@ hat das Gericht zur Vertretung der betroffenen Person den Erwachsenenschutzverei
 **11. Abschnitt**
 **Sonstige Bestimmungen**
 **Schutz des Privat- und Familienlebens**
-§ 140. (1) Mündliche Verhandlungen sind nicht öffentlich. Das Gericht kann, wenn sich keine Partei dagegen ausspricht, die Öffentlichkeit herstellen, soweit keine Umstände des Privat- und Familienlebens erörtert werden und dies mit dem Wohl des Pflegebefohlenen vereinbar ist. An den nichtöffentlichen Teilen des Beweisverfahrens können neben den im § 19 Abs. 5 genannten Personen auch die gesetzlichen Vertreter des Minderjährigen sowie die Vertreter des Kinder- und Jugendhilfeträgers, der Familiengerichtshilfe und der Jugendgerichtshilfe teilnehmen.
+§ 140. (1) Mündliche Verhandlungen sind nicht öffentlich. Das Gericht kann, wenn sich keine Partei dagegen ausspricht, die Öffentlichkeit herstellen, soweit keine Umstände des Privat- und Familienlebens erörtert werden und dies mit dem Wohl der vertretenen Person vereinbar ist. An den nichtöffentlichen Teilen des Beweisverfahrens können neben den im § 19 Abs. 5 genannten Personen auch die gesetzlichen Vertreter des Minderjährigen sowie die Vertreter des Kinder- und Jugendhilfeträgers, der Familiengerichtshilfe und der Jugendgerichtshilfe teilnehmen.
 (2) Mitteilungen über Umstände des Privat- und Familienlebens, an deren Geheimhaltung ein begründetes Interesse einer Partei oder eines Dritten besteht, dürfen, soweit deren Kenntnis ausschließlich durch das Verfahren vermittelt wurde, nicht veröffentlicht werden (§ 301 Abs. 1 StGB).
 (3) Soweit es das Wohl eines Minderjährigen verlangt, hat das Gericht überdies Personen zur Geheimhaltung (§ 301 Abs. 2 zweiter Fall StGB) bestimmter Tatsachen, von denen sie ausschließlich durch das Verfahren Kenntnis erlangt haben, zu verpflichten. Dieser Beschluss ist selbständig anfechtbar.
 
