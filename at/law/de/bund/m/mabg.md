@@ -248,11 +248,12 @@ ist verboten.
 - 2. die Offenbarung des Geheimnisses nach Art und Inhalt zum Schutz höherwertiger Interessen der öffentlichen Gesundheitspflege oder der Rechtspflege unbedingt erforderlich ist.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40142487","since":"2013-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40204903","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Berufsberechtigung**
 § 14. (1) Zur Ausübung eines medizinischen Assistenzberufs sind Personen berechtigt, die
 - 1. die zur Berufsausübung erforderliche gesundheitliche Eignung besitzen,
+- 1a. handlungsfähig in allen Belangen im Hinblick auf die Berufsausübung sind,
 - 2. die zur Berufsausübung erforderliche Vertrauenswürdigkeit besitzen,
 - 3. über die für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache verfügen und
 - 4. einen Qualifikationsnachweis in dem entsprechenden medizinischen Assistenzberuf (§§ 15 ff.) erbringen.
@@ -338,7 +339,7 @@ entsprechend dem jeweiligen Berufsbild erfolgen.
 - 3. die Qualität der Leistungserbringung nach Maßgabe des Bedarfs der Behandlungs- und Betreuungskontinuität der Patienten/-innen und der Struktur und Ausstattung der Einrichtung gewährleistet ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40179764","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40204904","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Entziehung der Berufsberechtigung**
 § 19. (1) Die Berechtigung zur Ausübung eines medizinischen Assistenzberufs ist durch die nach dem Hauptwohnsitz, wenn ein solcher in Österreich nicht besteht, nach dem Dienstort des/der Betroffenen zuständigen Bezirksverwaltungsbehörde zu entziehen, wenn eine der Voraussetzungen gemäß § 14 bereits anfänglich nicht gegeben war oder weggefallen ist.
@@ -347,6 +348,16 @@ entsprechend dem jeweiligen Berufsbild erfolgen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
 (5) Bescheide gemäß Abs. 1 und 3 sind dem Bundesminis-terium für Gesundheit nachrichtlich zur Kenntnis zu bringen.
 (6) Der/Die Bundesminister/in für Gesundheit hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiedererteilung gemäß Abs. 3 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+(7) Im Falle eines Strafverfahrens gegen eine/n Berufsangehörige/n haben
+- 1. die Staatsanwaltschaften über den Beginn und die Beendigung des Ermittlungsverfahrens und
+- 2. die Strafgerichte über
+  - a) die Verhängung und Aufhebung der Untersuchungshaft sowie
+  - b) die Beendigung eines Hauptverfahrens nach der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, unter Anschluss der das Verfahren abschließenden Entscheidung
+die gemäß Abs. 1 zuständige Bezirksverwaltungsbehörde zu verständigen.
+(8) Die Gerichte sind verpflichtet, die gemäß Abs. 1 zuständige Bezirksverwaltungsbehörde über
+- 1. die Bestellung einer gerichtlichen Erwachsenenvertretung und
+- 2. die Eintragung einer gewählten oder gesetzlichen Erwachsenenvertretung in das Österreichische Zentrale Vertretungsverzeichnis
+für eine/n Berufsangehörige/n zu verständigen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40142493","since":"2013-01-01"} -->
@@ -447,12 +458,13 @@ nach Maßgabe der Erfordernisse der Berufsausübung in dem entsprechenden medizi
 (3) Sportwissenschafter/innen, die zur Ausübung der Trainingstherapie berechtigt sind, sind befugt, nach ärztlicher Anordnung Blut aus der Kapillare zur Lactatmessung abzunehmen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40142501","since":"2012-09-26"} -->
+<!-- {"label":"§ 28","id":"NOR40204905","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Berechtigung zur Ausübung der Trainingstherapie**
 § 28. (1) Personen, die
-- 1. die für die Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit (§ 14 Abs. 1 Z 1 und 2) besitzen,
-- 2. über für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache (§ 14 Abs. 1 Z 3) verfügen,
+- 1. die für die Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit (§ 14 Abs. 2) besitzen,
+- 1a. handlungsfähig in allen Belangen im Hinblick auf die Berufsausübung sind,
+- 2. über für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache verfügen,
 - 3. über einen Qualifikationsnachweis gemäß § 30 verfügen und
 - 4. in die Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen eingetragen sind,
 sind berechtigt, die Trainingstherapie gemäß § 27 auszuüben und die Berufsbezeichnung „Trainingstherapeut“/„Trainingstherapeutin“ zu führen.
@@ -462,6 +474,16 @@ sind berechtigt, die Trainingstherapie gemäß § 27 auszuüben und die Berufsbe
 - 1. die Voraussetzungen gemäß Abs. 1 vorliegen und
 - 2. gegen die Wiederaufnahme der Berufsausübung keine Bedenken bestehen,
 ist die Berechtigung zur Ausübung der Trainingstherapie auf Antrag der Person, der die Berechtigung gemäß Abs. 2 entzogen wurde, durch den/die Bundesminister/in für Gesundheit wieder zu erteilen und der/die Betreffende in die Liste der zur Ausübung der Trainingstherapie berechtigten Sportwissenschafter/innen einzutragen.
+(5) Im Falle eines Strafverfahrens gegen eine/n Berufsangehörige/n haben
+- 1. die Staatsanwaltschaften über den Beginn und die Beendigung des Ermittlungsverfahrens und
+- 2. die Strafgerichte über
+  - a) die Verhängung und Aufhebung der Untersuchungshaft sowie
+  - b) die Beendigung eines Hauptverfahrens nach der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, unter Anschluss der das Verfahren abschließenden Entscheidung
+den/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu verständigen.
+(6) Die Gerichte sind verpflichtet, den/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz über
+- 1. die Bestellung einer gerichtlichen Erwachsenenvertretung und
+- 2. die Eintragung einer gewählten oder gesetzlichen Erwachsenenvertretung in das Österreichische Zentrale Vertretungsverzeichnis
+für eine/n Berufsangehörige/n zu verständigen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40196028","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
