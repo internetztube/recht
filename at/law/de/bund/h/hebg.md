@@ -180,12 +180,12 @@ aufzuklären.
 (3) Nach erbrachter Leistung haben Hebammen im Rahmen ihrer freiberuflichen Berufsausübung, sofern die Leistung nicht direkt mit einem inländischen Träger der Sozialversicherung oder der Krankenfürsorge oder mit einem sonstigen Kostenträger verrechnet wird, eine klare Rechnung über diese auszustellen, die den Anforderungen für eine steuerliche Geltendmachung und Erstattung genügt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40099842","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
+<!-- {"label":"§ 10","id":"NOR40204893","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **3. Abschnitt**
 **Berufsberechtigung**
 § 10. Zur Ausübung des Hebammenberufes sind Personen berechtigt, die
-- 1. eigenberechtigt sind,
+- 1. handlungsfähig in allen Belangen im Hinblick auf die Berufsausübung sind,
 - 2. die für die Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit besitzen,
 - 3. einen Qualifikationsnachweis (§§ 11 bis 13) erbringen,
 - 4. über die für die Berufsausübung notwendigen Sprachkenntnisse verfügen und
@@ -333,25 +333,25 @@ aufgenommen werden.
 (4) Das Österreichische Hebammengremium hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiederanmeldung gemäß Abs. 2 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist die/der Berufsangehörige schriftlich zu unterrichten, die/der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40179714","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 22a","id":"NOR40204894","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Vorläufige Untersagung der Berufsausübung**
-§ 22a. (1) Die/Der Landeshauptfrau/-mann hat Hebammen, gegen die
-- 1. ein Verfahren über die Bestellung einer/eines Sachwalterin/Sachwalters nach § 268 allgemeines bürgerliches Gesetzbuch (ABGB), JGS Nr. 946/1811, eingeleitet und nach den §§ 118 und 119 Außerstreitgesetz, BGBl. I Nr. 111/2003, fortgesetzt oder
-- 2. ein Strafverfahren wegen grober Verfehlungen bei Ausübung des Berufs, die mit gerichtlicher Strafe oder Verwaltungsstrafe bedroht sind, eingeleitet
+§ 22a. (1) Die/Der Landeshauptfrau/-mann hat Hebammen,
+- 1. für die eine (einstweilige) gerichtliche Erwachsenenvertretung gemäß § 271 Allgemeines bürgerliches Gesetzbuch (ABGB), JGS Nr. 946/1811, bestellt oder
+- 2. gegen die ein Strafverfahren wegen grober Verfehlungen bei Ausübung des Berufs, die mit gerichtlicher Strafe oder Verwaltungsstrafe bedroht sind, eingeleitet
 worden ist, die Ausübung des Berufs bis zum rechtskräftigen Abschluss des Verfahrens gemäß Z 1 oder 2 zu untersagen, sofern es das öffentliche Wohl erfordert und Gefahr in Verzug ist.
 (2) Die/Der Landeshauptfrau/-mann hat Hebammen, die
-- 1. wegen einer psychischen Krankheit oder Störung oder
+- 1. wegen einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung ihrer Entscheidungsfähigkeit oder
 - 2. wegen gewohnheitsmäßigen Missbrauchs von Alkohol oder von Suchtmitteln
 zur Berufsausübung nicht fähig sind, bei Gefahr in Verzug die Ausübung des Berufs bis zur Höchstdauer von sechs Wochen zu untersagen. Die Untersagung kann um bis zu weitere sechs Wochen, längstens bis zum Abschluss des Verfahrens betreffend die Entziehung der Berufsberechtigung (§ 22), verlängert werden.
 (3) Über eine Untersagung gemäß Abs. 2 hat die/der Landeshauptfrau/-mann unverzüglich
-- 1. das nach § 109 Jurisdiktionsnorm, RGBl. Nr. 111/1895, zuständige Bezirksgericht wegen allfälliger Einleitung eines Verfahrens über die Bestellung einer/eines Sachwalterin/Sachwalters nach § 268 ABGB bzw.
+- 1. das nach § 109 Jurisdiktionsnorm, RGBl. Nr. 111/1895, zuständige Bezirksgericht wegen allfälliger Einleitung eines Verfahrens über die Bestellung einer gerichtlichen Erwachsenenvertretung gemäß § 271 ABGB bzw.
 - 2. die Staatsanwaltschaft beim zuständigen Landesgericht wegen allfälliger Einleitung eines Strafverfahrens
 in Kenntnis zu setzen.
-(4) Die Gerichte sind verpflichtet, der/dem Landeshauptfrau/-mann sowie dem Österreichischen Hebammengremium
-- 1. die Einleitung, Fortsetzung und den Ausgang von Verfahren über die Bestellung einer/eines Sachwalterin/Sachwalters sowie
-- 2. die Beendigung eines Hauptverfahrens nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631,
-unverzüglich bekanntzugeben, soweit Hebammen hievon betroffen sind. Gleiches gilt für die Staatsanwaltschaften in Bezug auf die Einleitung und Beendigung eines Ermittlungsverfahrens gegen eine Hebamme als Beschuldigte (§ 48 Abs. 1 Z 1 StPO).
+(4) Die Gerichte sind verpflichtet, die/den Landeshauptfrau/-mann sowie das Österreichische Hebammengremium über
+- 1. die Bestellung einer gerichtlichen Erwachsenenvertretung und die Eintragung einer gewählten oder gesetzlichen Erwachsenenvertretung in das Österreichische Zentrale Vertretungsverzeichnis sowie
+- 2. die Verhängung und Aufhebung der Untersuchungshaft sowie die Beendigung eines Hauptverfahrens nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975, unter Anschluss der das Verfahren abschließenden Entscheidung
+betreffend eine Hebamme unverzüglich zu verständigen. Gleiches gilt für die Staatsanwaltschaften in Bezug auf den Beginn und die Beendigung des Ermittlungsverfahrens gegen eine Hebamme als Beschuldigte (§ 48 Abs. 1 Z 2 StPO).
 (5) Vor einer Untersagung gemäß Abs. 1 oder 2 ist das Österreichische Hebammengremium und bei Hebammen, die ihren Beruf im Rahmen eines Dienstverhältnisses ausüben, auch die vorgesetzte Dienststelle zu hören. Die Untersagung ist dem Österreichischen Hebammengremium sowie der/dem Dienstgeberin/Dienstgeber in jedem Falle mitzuteilen.
 (6) Gegen eine Untersagung gemäß Abs. 1 oder 2 steht der/dem Betroffenen sowie dem Österreichischen Hebammengremium die Beschwerde an das Verwaltungsgericht des Landes offen. Die Beschwerde hat keine aufschiebende Wirkung.
 (7) Die/Der Landeshauptfrau/-mann hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die vorläufige Untersagung gemäß Abs. 1 und 2 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach der Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist die/der Berufsangehörige schriftlich zu unterrichten, die/der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
@@ -417,20 +417,22 @@ wahrzunehmen.
 (Anm.: Abs. 4 aufgehoben durch Art. 25 Z 2, BGBl. I Nr. 37/2018)
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40179716","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 41","id":"NOR40204895","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Informationsrechte und -pflichten**
 § 41. (1) Die Behörden, Kammern und sonstige zur Vertretung von Standesinteressen berufenen Körperschaften öffentlichen Rechts sowie die Träger der Sozialversicherung haben innerhalb ihres Wirkungsbereiches dem Österreichischen Hebammengremium auf Verlangen die zur Erfüllung seiner Obliegenheiten erforderlichen Auskünfte zu erteilen und es in seiner Wirksamkeit zu unterstützen. Das Österreichische Hebammengremium ist gegenüber diesen Einrichtungen zu
 dem gleichen Verhalten verpflichtet.
 (2) Gesetzes- und Verordnungsentwürfe, die Interessen berühren, deren Vertretung dem Österreichischen Hebammengremium zukommt, sind dem Österreichischen Hebammengremium unter Einräumung einer angemessenen Frist zur Begutachtung zu übermitteln.
-(3) Die Staatsanwaltschaften sind verpflichtet, das Österreichische Hebammengremium
-- 1. von der Einleitung und Beendigung eines Ermittlungsverfahrens gegen sowie
-- 2. von der Verhängung und Aufhebung der Untersuchungshaft über
-ein Mitglied zu verständigen.
-(4) Die Gerichte sind verpflichtet, das Österreichische Hebammengremium
-- 1. von der Beendigung eines Hauptverfahrens nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631, gegen sowie
-- 2. von der Einleitung, Fortsetzung und dem Ausgang von Verfahren über die Bestellung einer/eines Sachwalterin/Sachwalters für
-ein Mitglied zu verständigen und ihm eine Ausfertigung des rechtskräftigen Urteils bzw. Beschlusses zu übersenden.
+(3) Im Falle eines Strafverfahrens gegen ein Mitglied haben
+- 1. die Staatsanwaltschaften über den Beginn und die Beendigung des Ermittlungsverfahrens und
+- 2. die Strafgerichte über
+  - a) die Verhängung und Aufhebung der Untersuchungshaft sowie
+  - b) die Beendigung eines Hauptverfahrens nach der StPO unter Anschluss der das Verfahren abschließenden Entscheidung
+das Österreichische Hebammengremium zu verständigen.
+(4) Die Gerichte sind verpflichtet, das Österreichische Hebammengremium über
+- 1. die Bestellung einer gerichtlichen Erwachsenenvertretung und
+- 2. die Eintragung einer gewählten oder gesetzlichen Erwachsenenvertretung in das Österreichische Zentrale Vertretungsverzeichnis
+für ein Mitglied zu verständigen.
 (5) Die Verwaltungsbehörden sind, soweit es sich um im Zusammenhang mit der Ausübung des Hebammenberufs stehende Verwaltungsübertretungen handelt, verpflichtet, das Österreichische Hebammengremium von der Einleitung und Beendigung eines Verwaltungsstrafverfahrens gegen ein Mitglied zu verständigen und ihm eine Ausfertigung des rechtskräftigen Straferkenntnisses zu übersenden.
 (6) Das Österreichische Hebammengremium hat innerhalb seines Wirkungsbereichs im Rahmen der Anwendung der
 - 1. der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen sowie
