@@ -723,7 +723,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (Anm.: Abs. 2 und 3 treten mit 1.1.2020 in Kraft)
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40203989","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40203988","since":"2018-07-01","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **3. UNTERABSCHNITT.**
 **Hauptverband der österreichischen Sozialversicherungsträger**
@@ -1487,7 +1487,7 @@ Abweichend von Abs. 1 ist für DienstnehmerInnen bei Vorliegen der Voraussetzung
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 142/2004)
 
 ## § 53b
-<!-- {"label":"§ 53b","id":"NOR40178809","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 53b","id":"NOR40198577","since":"2018-07-01","amended_by":"BGBl. I Nr. 151/2017"} -->
 
 **Zuschüsse an die Dienstgeber/innen**
 § 53b. (1) Den Dienstgeber/inne/n können Zuschüsse aus Mitteln der Unfallversicherung zur teilweisen Vergütung des Aufwandes für die Entgeltfortzahlung einschließlich allfälliger Sonderzahlungen im Sinne des § 3 EFZG oder vergleichbarer österreichischer Rechtsvorschriften an bei der Allgemeinen Unfallversicherungsanstalt oder der Versicherungsanstalt für Eisenbahnen und Bergbau unfallversicherte Dienstnehmer/innen geleistet werden.
@@ -1497,7 +1497,8 @@ Abweichend von Abs. 1 ist für DienstnehmerInnen bei Vorliegen der Voraussetzung
 - 3. bei Arbeitsverhinderung
   - a) durch Krankheit ab dem elften Tag der Entgeltfortzahlung bis höchstens sechs Wochen je Arbeitsjahr (Kalenderjahr), sofern die der Entgeltfortzahlung zugrunde liegende Arbeitsunfähigkeit länger als zehn aufeinanderfolgende Tage gedauert hat;
   - b) nach Unfällen ab dem ersten Tag der Entgeltfortzahlung bis höchstens sechs Wochen je Arbeitsjahr (Kalenderjahr), sofern die der Entgeltfortzahlung zugrunde liegende Arbeitsunfähigkeit länger als drei aufeinanderfolgende Tage gedauert hat.
-(3) Den Dienstgeber/inne/n nach Abs. 2 ist in den Fällen des § 176 Abs. 1 Z 7 lit. a sowie nach Maßgabe des zweiten Satzes in den Fällen des § 7 Abs. 3 APSG aus Mitteln der Unfallversicherung auch die Differenz zwischen dem Zuschuss zur Entgeltfortzahlung (Abs. 1 und 2 Z 3 lit. b) und dem Aufwand für die Entgeltfortzahlung einschließlich allfälliger Sonderzahlungen im Sinne des § 3 EFZG oder vergleichbarer österreichischer Rechtsvorschriften für bei der Allgemeinen Unfallversicherungsanstalt oder der Versicherungsanstalt für Eisenbahnen und Bergbau unfallversicherte Dienstnehmer/innen zu vergüten. Diese Vergütung gebührt den Dienstgeber/inne/n in Fällen der Arbeitsunfähigkeit nach § 7 Abs. 3 APSG auf Grund von Unfällen, die während eines Einsatzes im Rahmen des Katastrophenschutzes und der Katastrophenhilfe geschehen sind.
+(2a) Für Dienstgeber/innen, die in ihrem Unternehmen durchschnittlich nicht mehr als zehn Dienstnehmer/innen beschäftigen, ist Abs. 2 mit der Maßgabe anzuwenden, dass die Zuschüsse in der Höhe von 75% gebühren.
+(3) Den Dienstgeber/inne/n nach den Abs. 2 und 2a ist in den Fällen des § 176 Abs. 1 Z 7 lit. a sowie nach Maßgabe des zweiten Satzes in den Fällen des § 7 Abs. 3 APSG aus Mitteln der Unfallversicherung auch die Differenz zwischen dem Zuschuss zur Entgeltfortzahlung (Abs. 1 und 2 Z 3 lit. b) und dem Aufwand für die Entgeltfortzahlung einschließlich allfälliger Sonderzahlungen im Sinne des § 3 EFZG oder vergleichbarer österreichischer Rechtsvorschriften für bei der Allgemeinen Unfallversicherungsanstalt oder der Versicherungsanstalt für Eisenbahnen und Bergbau unfallversicherte Dienstnehmer/innen zu vergüten. Diese Vergütung gebührt den Dienstgeber/inne/n in Fällen der Arbeitsunfähigkeit nach § 7 Abs. 3 APSG auf Grund von Unfällen, die während eines Einsatzes im Rahmen des Katastrophenschutzes und der Katastrophenhilfe geschehen sind.
 (4) Das Bundesministerium für Inneres hat dem jeweiligen Unfallversicherungsträger jene Kosten der Differenzvergütung nach Abs. 3 zu ersetzen, die für die Fälle des § 176 Abs. 1 Z 7 lit. a und der Entlassung aus dem Zivildienst nach § 7 Abs. 3 APSG im Sinne des Abs. 3 zweiter Satz entstanden sind.
 (5) Das Bundesministerium für Landesverteidigung und Sport hat dem jeweiligen Unfallversicherungsträger die Kosten der Differenzvergütung nach Abs. 3 zu ersetzen, die aus der Entlassung aus dem Präsenz- oder Ausbildungsdienst nach § 7 Abs. 3 APSG im Sinne des Abs. 3 zweiter Satz entstanden sind.
 (6) Näheres über die Gewährung der Zuschüsse und der Differenzvergütung sowie deren Abwicklung ist durch Verordnung der Bundesministerin für Gesundheit im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft festzusetzen.
@@ -2275,7 +2276,7 @@ Alle personenbezogenen Daten sind vor der Übermittlung an die Bundesgesundheits
 (2) Bei Personen, die mit Dienstleistungsscheck entlohnt werden, entsteht ein Anspruch auf Leistungen der Krankenversicherung nur dann, wenn die für das Bestehen der Pflichtversicherung maßgeblichen Dienstleistungsschecks spätestens bis zum Ablauf des nächsten Kalendermonates an die zuständige Gebietskrankenkasse übermittelt wurden, es sei denn, dass der Dienstnehmer/die Dienstnehmerin schwer wiegende Gründe für die verspätete Übermittlung nachweist.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40167701","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 86","id":"NOR40200109","since":"2018-07-01","amended_by":"BGBl. I Nr. 2/2018"} -->
 
 **Anfall der Leistungen.**
 § 86. (1) Soweit nichts anderes bestimmt ist, fallen die sich aus den Leistungsansprüchen ergebenden Leistungen mit dem Entstehen des Anspruches (§ 85) an.
@@ -2296,7 +2297,7 @@ Alle personenbezogenen Daten sind vor der Übermittlung an die Bundesgesundheits
 (3) Wurde in einem gerichtlichen Todeserklärungsverfahren als Zeitpunkt des Todes ein früherer Zeitpunkt als der nach Abs. 2 anzunehmende Zeitpunkt festgestellt, so gilt der im gerichtlichen Verfahren festgestellte Zeitpunkt als Todestag.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40147009","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 88","id":"NOR40206224","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2018"} -->
 
 **Verwirkung des Leistungsanspruches.**
 § 88. (1) Ein Anspruch auf Geldleistungen aus dem betreffenden Versicherungsfall steht nicht zu
@@ -2424,7 +2425,7 @@ Alle personenbezogenen Daten sind vor der Übermittlung an die Bundesgesundheits
 (4) Die Entziehung einer Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit ist nach der Erreichung des Anfallsalters für die Alterspension bzw. Knappschaftsalterspension (§§ 253 bzw. 276) nicht mehr zulässig.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40191770","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
+<!-- {"label":"§ 100","id":"NOR40206225","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2018"} -->
 
 **Erlöschen von Leistungsansprüchen.**
 § 100. (1) Der Anspruch auf eine laufende Leistung erlischt ohne weiteres Verfahren
@@ -2462,7 +2463,7 @@ Alle personenbezogenen Daten sind vor der Übermittlung an die Bundesgesundheits
 (3) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung noch nicht ausgezahlt, ist die Aufrechnung nach Abs. 1 Z. 1 und 2 ohne Begrenzung bis zur vollen Höhe der noch nicht ausgezahlten Geldleistung zulässig.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40167622","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 104","id":"NOR40206226","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2018"} -->
 
 **Auszahlung der Leistungen.**
 § 104. (1) Die laufenden Geldleistungen aus der Krankenversicherung, ferner das Familien- und Taggeld aus der Unfallversicherung sowie das Versehrtengeld gemäß § 212 Abs. 1 werden wöchentlich im nachhinein ausgezahlt. Die Satzung kann bestimmen, daß die Auszahlung auch für längere, längstens vier Wochen betragende Zeiträume im nachhinein vorgenommen wird. Sie kann weiters bestimmen, dass das Rehabilitationsgeld monatlich im Nachhinein am Ersten des Folgemonats auszuzahlen ist. Die laufenden Geldleistungen aus der Krankenversicherung können, wenn die Leistungspflicht dem Grunde nach feststeht und dies im wirtschaftlichen Interesse des Versicherten liegt, vom Versicherungsträger bevorschußt werden.
@@ -3096,7 +3097,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 6,10 €)
 (9) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Heilbehelfen erwachsen, gilt § 135 Abs. 4 und 5 entsprechend.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40190886","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
+<!-- {"label":"§ 138","id":"NOR40206227","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2018"} -->
 
 **3. UNTERABSCHNITT.**
 **Krankengeld.**
@@ -3175,7 +3176,7 @@ für 2026: 212,38 €)
 (2) In den Fällen des Abs. 1 gebührt den im Inland wohnenden bedürftigen Angehörigen in der im § 123 aufgezählten Reihenfolge, wenn ihr Unterhalt mangels anderweitiger Versorgung vorwiegend vom Versicherten bestritten wurde und sie an der Ursache der Versagung nicht schuldhaft beteiligt waren, die Hälfte des Krankengeldes, das dem Versicherten gebührt hätte.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40176646","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 143","id":"NOR40206228","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2018"} -->
 
 **Ruhen des Krankengeldanspruches.**
 § 143. (1) Der Anspruch auf Krankengeld ruht:
@@ -3226,7 +3227,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 (4) Die Pensionsversicherungsträger haben an die Krankenversicherungsträger und die Krankenfürsorgeeinrichtungen einen pauschalen Krankenversicherungsbeitrag in der Höhe von 7,65 % der Aufwendungen für das Rehabilitationsgeld zu entrichten.
 
 ## § 143d
-<!-- {"label":"§ 143d","id":"NOR40190895","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
+<!-- {"label":"§ 143d","id":"NOR40206229","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2018"} -->
 
 **3b. Unterabschnitt**
 **Wiedereingliederungsgeld**
@@ -3973,7 +3974,7 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 (2) Wegen Arbeitsunfällen der nach § 8 Abs. 1 Z 3 lit. h, i und l in der Unfallversicherung Teilversicherten sowie wegen einer Berufskrankheit im Sinne des § 177 Abs. 2 und 3 besteht, außer in den Fällen des § 175 Abs. 5 Z 2, nur dann Anspruch auf Versehrtenrente, wenn die dadurch bewirkte Minderung der Erwerbsfähigkeit über drei Monate nach dem Eintritt des Versicherungsfalles hinaus mindestens 50 v. H. beträgt; die Versehrtenrente gebührt für die Dauer der Minderung der Erwerbsfähigkeit um mindestens 50 vH.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40146959","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 204","id":"NOR40206230","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2018"} -->
 
 **Anfall der Versehrtenrente.**
 § 204. (1) Besteht für eine durch einen Arbeitsunfall oder eine Berufskrankheit verursachte Arbeitsunfähigkeit ein Anspruch auf Krankengeld aus der Krankenversicherung nach diesem Bundesgesetz, so fällt die Versehrtenrente mit dem Tage nach dem Wegfall des Krankengeldes, spätestens mit der 27. Woche nach dem Eintritt des Versicherungsfalles an.
@@ -5568,7 +5569,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 305. Die zu rehabilitierende Person ist vom Versicherungsträger unter Berücksichtigung der Ergebnisse eines Berufsfindungsverfahrens über das Ziel und die Möglichkeiten der Rehabilitation nachweislich in geeigneter Weise zu informieren und zu beraten. Sie hat bei der Durchführung der Maßnahmen der Rehabilitation entsprechend mitzuwirken.
 
 ## § 306
-<!-- {"label":"§ 306","id":"NOR40147026","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 306","id":"NOR40206231","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2018"} -->
 
 **Übergangsgeld**
 § 306. (1) Der Pensionsversicherungsträger hat dem Versicherten für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation oder einer Ausbildung gemäß § 198 Abs. 2 Z. 1 ein Übergangsgeld zu leisten, wenn kein Anspruch auf Rehabilitationsgeld (§ 143a) oder Umschulungsgeld (§ 39b AlVG) besteht. Übergangsgeld für die Dauer der Gewährung von medizinischen Maßnahmen der Rehabilitation gebührt ab Beginn der 27. Woche nach dem letztmaligen Eintritt des Versicherungsfalles der Arbeitsunfähigkeit infolge Krankheit, der mit der Gewährung dieser Maßnahmen der Rehabilitation in Zusammenhang steht.
@@ -5824,18 +5825,6 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. Nr. 775/1974)
 (5) Der Pauschbetrag ist monatlich im vorhinein mit einem Zwölftel dem Hauptverband zu überweisen; dieser hat die einlangenden Beträge nach einem Schlüssel unter Berücksichtigung der Zahl der Versicherten und der eingetretenen Arbeitsunfälle bei den im Abs. 1 genannten Krankenversicherungsträgern auf diese aufzuteilen.
 (6) Die Bestimmungen der Abs. 1 und 2 sind auf die Versicherungsanstalt für Eisenbahnen und Bergbau, soweit diese Anstalt sowohl Träger der Krankenversicherung als auch Träger der Unfallversicherung für Personen nach § 28 Z 3 lit. a bis c ist, mit der Maßgabe entsprechend anzuwenden, daß der aus Mitteln der Unfallversicherung für Personen nach § 28 Z 3 lit. a bis c zu leistende jährliche Pauschbetrag für das Kalenderjahr 1975 10,7 Millionen Schilling zu betragen hat. Bei der Festsetzung des Pauschbetrages für die folgenden Kalenderjahre sind die Aufwendungen der von der Versicherungsanstalt durchgeführten Krankenversicherung zu berücksichtigen.
-
-## § 319b
-<!-- {"label":"§ 319b","id":"NOR40188799","since":"2017-01-01"} -->
-
-**Ersatzanspruch der Sozialversicherungsanstalt der gewerblichen Wirtschaft**
-§ 319b. (1) Die Allgemeine Unfallversicherungsanstalt hat der Sozialversicherungsanstalt der gewerblichen Wirtschaft den Aufwand für eine Unterstützungsleistung nach § 104a GSVG bis zum Höchstausmaß von 19 Millionen Euro (Anm. 1) jährlich zu ersetzen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2014, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a) vervielfachte Betrag.
-(2) Regresseinnahmen sowie rückgeforderte, zu Unrecht erbrachte Leistungen der Sozialversicherungsanstalt der gewerblichen Wirtschaft sowie anteilige Verwaltungskosten der Allgemeinen Unfallversicherungsanstalt sind auf die Ersatzleistung anzurechnen.
-(3) Der Aufwandersatz hat quartalsmäßig jeweils bis zum Ende des Folgemonats nach entsprechender Rechnungslegung nach § 182b GSVG zu erfolgen.
-(______________
-Anm. 1: gemäß BGBl. II Nr. 391/2016 für 2017: 20,911 002 48 Mio. €
-gemäß BGBl. II Nr. 339/2017 für 2018: 21,517 421 55 Mio. €
-gemäß BGBl. II Nr. 329/2018 für 2019: 21,947 769 98 Mio. €)
 
 ## § 320
 <!-- {"label":"§ 320","id":"NOR12093855","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
@@ -8165,7 +8154,7 @@ der Pensionsversicherung der Angestellten oder der knappschaftlichen Pensionsver
 § 471m. Bei Personen, die dem Dienstleistungsscheckgesetz unterliegen und bei denen das Entgelt den Betrag nach § 5 Abs. 2 überschreitet, sind die Beiträge auf Grund der vorgelegten Dienstleistungsschecks vom zuständigen Krankenversicherungsträger monatlich vorzuschreiben.
 
 ## § 472
-<!-- {"label":"§ 472","id":"NOR40178797","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 472","id":"NOR40206232","since":"2018-07-01"} -->
 
 **ABSCHNITT II.**
 **Sonderbestimmungen für die bei der Versicherungsanstalt für Eisenbahnen und Bergbau versicherten Personen**
