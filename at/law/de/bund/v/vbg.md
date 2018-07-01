@@ -766,7 +766,7 @@ Die Verwendungsdauer wird durch einen Urlaub unter Entfall der Bezüge (Karenzur
 (4) Die Gesamtdauer der für ein Kalenderjahr gewährten Sonderurlaube darf das Ausmaß der auf zwölf Wochen entfallenden regelmäßigen Dienstzeit des Vertragsbediensteten nicht übersteigen.
 
 ## § 29b
-<!-- {"label":"§ 29b","id":"NOR40206095","since":"2018-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 29b","id":"NOR40206096","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Karenzurlaub**
 § 29b. (1) Dem Vertragsbediensteten kann auf Antrag ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
@@ -810,13 +810,13 @@ gewährt worden ist: insgesamt höchstens fünf Jahre;
 (6) Zeiten eines früheren Karenzurlaubes, die für Rechte, die von der Dauer des Dienstverhältnisses abhängen, berücksichtigt worden sind, sind auf die Höchstdauer nach Abs. 4 Z 2 anzurechnen. Dies gilt nicht für berücksichtigte Zeiten eines Karenzurlaubes, der kraft Gesetzes eingetreten ist oder auf dessen Gewährung ein Rechtsanspruch bestanden hat.
 
 ## § 29d
-<!-- {"label":"§ 29d","id":"NOR40125759","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 29d","id":"NOR40197760","since":"2018-07-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Auswirkungen des Karenzurlaubes und der Karenz auf den Arbeitsplatz**
 § 29d. (1) Mit dem Antritt eines die Dauer von sechs Monaten übersteigenden Karenzurlaubes oder einer die Dauer von sechs Monaten übersteigenden Karenz ist, wenn gesetzlich nichts anderes bestimmt ist, die Abberufung der oder des Vertragsbediensteten von ihrem oder seinem Arbeitsplatz verbunden. In den letzten zwölf Monaten vor Antritt des Karenzurlaubes oder der Karenz zurückgelegte Karenzurlaubs- und Karenzzeiten sind für die Berechnung der Sechsmonatsfrist zusammenzuzählen.
 (2) Hat der Vertragsbedienstete Karenz nach dem MSchG oder dem VKG in Anspruch genommen, so hat er darauf Anspruch, nach Wiederantritt des Dienstes
 - 1. wieder mit jenem Arbeitsplatz, auf dem er vor Antritt der Karenz verwendet wurde, oder
-- 2. wenn dieser Arbeitsplatz nicht mehr existiert, mit einem anderen gleichwertigen Arbeitsplatz seiner Dienststelle oder
+(Anm.: Z 2 aufgehoben durch Art. 32 Z 3, BGBl. I Nr. 138/2017)
 - 3. wenn ein solcher Arbeitsplatz nicht zur Verfügung steht, mit einem gleichwertigen Arbeitsplatz einer anderen Dienststelle
 betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienststelle ist nach Möglichkeit auf Wünsche des Vertragsbediensteten Bedacht zu nehmen, die sich auf die örtliche Lage des Arbeitsplatzes beziehen.
 
