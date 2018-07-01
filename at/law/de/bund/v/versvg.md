@@ -1262,12 +1262,12 @@ unerläßlich ist. Das Verbot der Verarbeitung von Daten aus genetischen Analyse
 § 158p. Auf eine Vereinbarung, durch die von den §§ 158j Abs. 2 bis 158o zum Nachteil des Versicherungsnehmers abgewichen wird, kann sich der Versicherer nicht berufen.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR12026595","since":"1959-04-06"} -->
+<!-- {"label":"§ 159","id":"NOR40200793","since":"2018-07-01","amended_by":"BGBl. I Nr. 16/2018"} -->
 
 **Dritter Abschnitt.**
 **Lebensversicherung.**
 § 159. (1) Die Lebensversicherung kann auf die Person des Versicherungsnehmers oder eines anderen genommen werden.
-(2) Wird die Versicherung für den Fall des Todes eines anderen genommen und übersteigt die vereinbarte Leistung den Betrag der gewöhnlichen Beerdigungskosten, so ist zur Gültigkeit des Vertrages die schriftliche Einwilligung des anderen erforderlich. Ist der andere geschäftsunfähig oder in der Geschäftsfähigkeit beschränkt und steht die Vertretung in den seine Person betreffenden Angelegenheiten dem Versicherungsnehmer zu, so kann dieser den anderen bei der Erteilung der Einwilligung nicht vertreten.
+(2) Wird die Versicherung für den Fall des Todes eines anderen genommen und übersteigt die vereinbarte Leistung den Betrag der gewöhnlichen Beerdigungskosten, so ist zur Gültigkeit des Vertrages die schriftliche Einwilligung des anderen erforderlich. Ist der andere zur Einwilligung nicht entscheidungsfähig und steht die Vertretung in den seine Person betreffenden Angelegenheiten dem Versicherungsnehmer zu, so kann dieser den anderen bei der Erteilung der Einwilligung nicht vertreten.
 (3) Nimmt der Vater oder die Mutter die Versicherung auf die Person eines minderjährigen Kindes, so bedarf es der Einwilligung des Kindes nur, wenn nach dem Vertrag der Versicherer auch bei Eintritt des Todes vor der Vollendung des siebenten Lebensjahres zur Leistung verpflichtet sein soll und die für diesen Fall vereinbarte Leistung den Betrag der gewöhnlichen Beerdigungskosten übersteigt.
 (4) Soweit die Aufsichtsbehörde einen bestimmten Höchstbetrag für die gewöhnlichen Beerdigungskosten festgesetzt hat, ist dieser maßgebend.
 
@@ -1507,13 +1507,13 @@ Bloß vom Älterwerden des Versicherten oder von der Verschlechterung seines Ges
 § 178n. Auf eine Vereinbarung, die von § 178a Abs. 2 und 3, § 178b Abs. 5 und von den §§ 178c bis 178m zum Nachteil des Versicherungsnehmers oder des Versicherten abweicht, kann sich der Versicherer nicht berufen.
 
 ## § 179
-<!-- {"label":"§ 179","id":"NOR12037725","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 179","id":"NOR40200796","since":"2018-07-01","amended_by":"BGBl. I Nr. 16/2018"} -->
 
 **Fünfter Abschnitt.**
 **Unfallversicherung.**
 § 179. (1) Die Unfallversicherung kann gegen Unfälle, die dem Versicherungsnehmer, oder gegen Unfälle, die einem anderen zustoßen, genommen werden.
 (2) Eine Versicherung gegen Unfälle, die einem anderen zustoßen, gilt im Zweifel als für Rechnung des anderen genommen. Die Vorschriften der §§ 75 bis 79 sind entsprechend anzuwenden.
-(3) Wird eine Versicherung gegen Unfälle, die einem anderen zustoßen, vom Versicherungsnehmer für eigene Rechnung genommen, so ist zur Gültigkeit des Vertrages die schriftliche Zustimmung des anderen erforderlich. Ist der andere geschäftsunfähig oder in der Geschäftsfähigkeit beschränkt und steht die Vertretung in den seine Person betreffenden Angelegenheiten dem Versicherungsnehmer zu, so kann dieser den anderen bei der Erteilung der Zustimmung nicht vertreten.
+(3) Wird eine Versicherung gegen Unfälle, die einem anderen zustoßen, vom Versicherungsnehmer für eigene Rechnung genommen, so ist zur Gültigkeit des Vertrages die schriftliche Zustimmung des anderen erforderlich. Ist der andere zur Zustimmung nicht entscheidungsfähig und steht die Vertretung in den seine Person betreffenden Angelegenheiten dem Versicherungsnehmer zu, so kann dieser den anderen bei der Erteilung der Zustimmung nicht vertreten.
 (4) Soweit im Falle des Abs. 3 die Kenntnis und das Verhalten des Versicherungsnehmers nach den Vorschriften dieses Gesetzes von rechtlicher Bedeutung sind, kommen auch die Kenntnis und das Verhalten des anderen in Betracht.
 
 ## § 180
