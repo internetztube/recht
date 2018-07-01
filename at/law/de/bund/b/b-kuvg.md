@@ -38,7 +38,7 @@ language_status: "official"
   - b) die Bürgermeister/Bürgermeisterinnen und die übrigen Mitglieder der Gemeindevertretungen sowie die Ortsvorsteher/-vorsteherinnen (Ortsvertreter/-vertreterinnen), sofern sie nicht Mitglieder der Gemeindevertretung sind sowie die Bezirksvorsteher/-vorsteherinnen und die Bezirksräte und Bezirksrätinnen;
 - 11. der Präsident, der Vizepräsident und die übrigen Mitglieder des Verfassungsgerichtshofes;
 - 12. Personen, die auf Grund einer der in Z. 8 bis 11 angeführten Funktionen einen Ruhe(Versorgungs)bezug, eine laufende Zuwendung oder nach landesgesetzlicher Regelung einen außerordentlichen Versorgungsgenuß beziehen, solange sie ihren Wohnsitz im Inland haben;
-- 13. die ehrenamtlich tätigen Bewährungshelfer im Sinne des Bewährungshilfegesetzes, BGBl. Nr. 146/1969, sowie die ehrenamtlich tätigen Sachwalter im Sinne des Vereinssachwalter- und Patientenanwaltsgesetzes, BGBl. Nr. 156/1990;
+- 13. die ehrenamtlich tätigen Bewährungshelfer/innen im Sinne des Bewährungshilfegesetzes, BGBl. Nr. 146/1969, sowie die ehrenamtlich tätigen gerichtlichen Erwachsenenvertreter/innen im Sinne des Bundesgesetzes über Erwachsenenschutzvereine (Erwachsenenschutzvereinsgesetz – ErwSchVG), BGBl. Nr. 156/1990;
   - 14. a) die Arbeiter des Bundes, die der Österreichischen Salinen Aktiengesellschaft zur Dienstleistung zugewiesen sind und
   - b) Personen, die Anspruch auf eine Pensionsleistung nach der Salinenarbeiter-Pensionsordnung 1967, BGBl. Nr. 5/1968, haben;
 - 15. Mitglieder der Vollzugskommissionen nach § 18 des Strafvollzugsgesetzes, BGBl. Nr. 144/1969;
@@ -96,7 +96,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 414/1996)
 - 4. die Versicherungsvertreter in den Verwaltungskörpern der Versicherungsanstalt öffentlich Bediensteter sowie die Mitglieder des Beirates gemäß den §§ 149a ff.;
 - 5. die in § 1 Abs. 1 Z 1 bis 5, 8 bis 11, 14a, 16, 17, 21 und 22 bezeichneten Personen, wenn ihre Beitragsgrundlage oder die Summe ihrer Beitragsgrundlagen nach § 19 den im § 5 Abs. 2 ASVG genannten Betrag nicht übersteigen würden;
-- 6. die ehrenamtlich tätigen Bewährungshelfer im Sinne des Bewährungshilfegesetzes sowie die ehrenamtlich tätigen Sachwalter im Sinne des Vereinssachwalter- und Patientenanwaltsgesetzes;
+- 6. die ehrenamtlich tätigen Bewährungshelfer/innen im Sinne des Bewährungshilfegesetzes sowie die ehrenamtlich tätigen gerichtlichen Erwachsenenvertreter/innen im Sinne des Erwachsenenschutzvereinsgesetz;
 - 7. die Mitglieder der Vollzugskommissionen nach § 18 des Strafvollzugsgesetzes;
 - 8. die im § 1 Abs. 1 bezeichneten Personen, die Zivildienst im Sinne des Zivildienstgesetzes 1986, BGBl. Nr. 679, leisten.
 (2) Die Versicherung der Lehrer des Bundeslandes Wien und der Bezieher einer im Zusammenhang mit einem solchen Dienstverhältnis gewährten Pensionsleistung der in § 1 Abs. 1 Z. 7 bezeichneten Art wird durch die Bestimmung des Abs. 1 Z. 2 nicht berührt. Ebenso werden durch § 1 Abs. 1 Z 17 lit. b sublit. cc nicht berührt die Lehrer/innen des Bundeslandes Wien nach dem Landesvertragslehrergesetz 1966 einschließlich der Bezieher/innen einer aus dieser Tätigkeit herrührenden Pension oder eines aus dieser Tätigkeit herrührenden Übergangsgeldes.
@@ -245,7 +245,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Die Erfüllung der Pflichten des Dienstgebers obliegt
 - 1. bezüglich der in § 1 Abs. 1 Z 8, 9, 10 lit. a, 11, 15 und 16 genannten Versicherten dem Bund bzw. dem Land, dessen Landtag, Landesregierung oder Landes-(Stadt)Schulrat der Versicherte angehört;
 - 2. bezüglich der in § 1 Abs. 1 Z 10 lit. b genannten Versicherten der Gemeinde, deren Gemeindevertretung der Versicherte angehört bzw. in der er als Ortsvorsteher (Ortsvertreter) tätig ist;
-- 3. bezüglich der in § 1 Abs. 1 Z 13 genannten Versicherten der in Betracht kommenden Dienststelle für Bewährungshilfe bzw. der in Betracht kommenden privaten Vereinigung, der die Führung der Bewährungshilfe übertragen ist bzw. die den ehrenamtlich tätigen Sachwalter namhaft gemacht hat;
+- 3. bezüglich der in § 1 Abs. 1 Z 13 genannten Versicherten der in Betracht kommenden Dienststelle für Bewährungshilfe bzw. der in Betracht kommenden privaten Vereinigung, der die Führung der Bewährungshilfe übertragen ist bzw. die den/die ehrenamtlich tätige/n gerichtlichen Erwachsenenvertreter/in namhaft gemacht hat;
 - 4. bezüglich der in § 1 Abs. 1 Z 23 genannten Versicherten dem Bundesministerium für Unterricht, Kunst und Kultur.
 (3) Abweichend von Abs. 1 hat die dem Dienstgeber obliegenden Pflichten bezüglich der im § 19 Abs. 1 Z 1 lit. g und § 26 Abs. 1 Z 1 lit. e genannten Zuschläge die jeweilige ausgegliederte Einrichtung zu erfüllen.
 
@@ -469,14 +469,15 @@ erfasst ist, so ist, wenn ein Anspruch des Beziehers/der Bezieherin der ausländ
 - 1. für jeden nach § 1 Abs. 1 Z. 6 versicherten Versicherungsvertreter bzw. jedes nach dieser Bestimmung versicherte Beiratsmitglied die Versicherungsanstalt;
 - 2. für jeden nach § 1 Abs. 1 Z. 10 lit. b versicherten Gemeindevertreter die Gemeinde, deren Gemeindevertretung er angehört;
 - 3. für jeden nach § 1 Abs. 1 Z. 10 lit. b versicherten Ortsvorsteher (Ortsvertreter), sofern er nicht Mitglied der Gemeindevertretung ist, die Gemeinde, in der er tätig ist;
-- 4. für jeden nach § 1 Abs. 1 Z. 13 versicherten ehrenamtlich tätigen Bewährungshelfer bzw. Sachwalter die in Betracht kommende Dienststelle für Bewährungshilfe bzw. die in Betracht kommende private Vereinigung, der die Führung der Bewährungshilfe übertragen ist bzw. die den ehrenamtlich tätigen Sachwalter namhaft gemacht hat;
+- 4. für jede/n nach § 1 Abs. 1 Z 13 versicherte/n ehrenamtlich tätige/n Bewährungshelfer/in bzw. gerichtlichen/gerichtliche Erwachsenenvertreter/in die in Betracht kommende Dienststelle für Bewährungshilfe bzw. die in Betracht kommende private Vereinigung, der die Führung der Bewährungshilfe übertragen ist bzw. die den/die ehrenamtlich tätige/n Erwachsenenvertreter/in namhaft gemacht hat;
 - 5. für jede nach § 1 Abs. 1 Z. 15 versicherte Person der Bund.
 Die angeführten Stellen haben den Beitrag zur Gänze zu tragen.
 (3) An die Stelle des in Abs. 2 genannten Betrages tritt ab 1. Jänner eines jeden Jahres jener Betrag, der sich durch die Erhöhung um den jeweiligen auf eine Dezimalstelle gerundeten Hundertsatz ergibt, um den sich zu diesem Zeitpunkt der Referenzbetrag nach § 3 Abs. 4 des Gehaltsgesetzes 1956 gegenüber dem vergleichbaren Gehalt am 1. Jänner des vorangegangenen Jahres ändert oder geändert hat. Tritt eine Änderung des genannten Gehaltes am 1. Jänner des in Betracht kommenden Jahres nicht ein, so gilt der zuletzt festgestellte Betrag als Beitrag. § 19 Abs. 6 letzter Satz und § 22 Abs. 6 gelten entsprechend.
 (_____________________
 Anm. 1: gemäß BGBl. II Nr. 289/2014 für 2015: 20,50 €
 gemäß BGBl. II Nr. 391/2016 für 2017: 21,41 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 21,90 €)
+gemäß BGBl. II Nr. 339/2017 für 2018: 21,90 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 22,58 €)
 
 ## § 26b
 <!-- {"label":"§ 26b","id":"NOR12095494","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
@@ -703,7 +704,7 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 <!-- {"label":"§ 48","id":"NOR40206262","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Zahlungsempfänger**
-§ 48. (1) Leistungen werden an den Anspruchsberechtigten ausgezahlt. Ist der Anspruchsberechtigte minderjährig, so ist die Leistung dem gesetzlichen Vertreter auszuzahlen. Mündige Minderjährige sind jedoch für Leistungen, die ihnen auf Grund ihrer eigenen Versicherung zustehen, selbst empfangsberechtigt. Ist für einen Anspruchsberechtigten ein Sachwalter bestellt, so ist diesem die Leistung auszuzahlen, wenn die Angelegenheiten, mit deren Besorgung er betraut worden ist, die Empfangnahme der Leistung umfassen.
+§ 48. (1) Leistungen werden an den Anspruchsberechtigten ausgezahlt. Ist der Anspruchsberechtigte minderjährig, so ist die Leistung dem gesetzlichen Vertreter auszuzahlen. Mündige Minderjährige sind jedoch für Leistungen, die ihnen auf Grund ihrer eigenen Versicherung zustehen, selbst empfangsberechtigt. Ist der/die volljährige Anspruchsberechtigte nicht geschäftsfähig, so ist seiner/ihrer gesetzlichen Vertretung (§ 1034 ABGB) die Leistung auszuzahlen, wenn die Angelegenheiten, mit deren Besorgung sie betraut worden ist, die Empfangnahme der Leistung umfassen.
 (2) Wird wahrgenommen, daß Waisenrenten oder Kinderzuschüsse vom Zahlungsempfänger nicht zugunsten des Kindes verwendet werden, so kann die Versicherungsanstalt mit Zustimmung des Pflegschafts(Vormundschafts)gerichtes einen anderen Zahlungsempfänger bestellen.
 
 ## § 49
