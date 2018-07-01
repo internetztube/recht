@@ -1,0 +1,108 @@
+---
+title: "GBR-Berufsausweis-Verordnung"
+short: "GBR-BAV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 295/2017"
+source_id: "20010024"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# GBR-Berufsausweis-Verordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40198786","since":"2018-07-01"} -->
+
+**Anwendungsbereich**
+§ 1. (1) Diese Verordnung ist auf Berufsausweise für
+- 1. Angehörige der Gesundheits- und Krankenpflegeberufe gemäß Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997,
+- 2. Angehörige der gehobenen medizinisch-technischen Dienste gemäß Bundesgesetz über die Regelung der gehobenen medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992,
+die in das Gesundheitsberuferegister eingetragen sind, anzuwenden.
+(2) Ausgenommen sind Personen, die eine vorübergehende Erbringung von Dienstleistungen in Österreich in einem in Abs. 1 angeführten Gesundheitsberuf nach den berufsrechtlichen Vorschriften gemeldet haben.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40198787","since":"2018-07-01"} -->
+
+**Form**
+§ 2. (1) Die äußeren Merkmale des Trägermaterials des Berufsausweises haben der ISO/IEC-Norm 7810 zu entsprechen.
+(2) Der Berufsausweis wird als beidseitig bedruckte Kunststoffkarte hergestellt und hat nach Form und Inhalt dem Muster der Anlage zu entsprechen. Seine Gesamtabmessungen haben 5,4 cm in der Länge und 8,5 cm in der Breite zu betragen.
+(3) Das Trägermaterial hat folgende Fälschungssicherheitsmerkmale zu enthalten:
+- 1. Hologramm in Form des Bundeswappens
+- 2. Guillochenraster
+- 3. Mikroschrift auf der Rückseite
+(4) Der Berufsausweis darf nur von einem vom/von der Bundesminister/in für Gesundheit und Frauen bestimmten Dienstleister hergestellt werden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40198788","since":"2018-07-01"} -->
+
+**Inhalt**
+§ 3. Der Berufsausweis hat folgende Daten zu enthalten:
+- 1. Auf der Vorderseite (Bildseite):
+  - a) die Bezeichnung „Ausweis für Gesundheitsberufe“ und die englische Übersetzung „Health Professional Card“
+  - b) den Familienname, Vorname(n) und den akademischen Grad bzw. die akademischen Grade
+  - c) die ins Gesundheitsberuferegister eingetragene Berufsbezeichnung gemäß § 4 (Beruf)
+  - d) das Geschlecht des/der Berufsangehörigen
+  - e) das Geburtsdatum des/der Berufsangehörigen
+  - f) ein Lichtbild in der Größe 45 Millimeter x 35 Millimeter im Hochformat (Passbildformat), welches den/die Berufsangehörige/en zweifelsfrei erkennen lässt. Der Kopf der Person hat etwa 2/3 des Bildes einzunehmen. Das Lichtbild darf ausschließlich den/die Berufsangehörigen/e zeigen, weitere Personen oder Gegenstände im Lichtbild sind unzulässig. Für die Ausstellung des Berufsausweises dürfen nur farbige Lichtbilder verwendet werden.
+  - g) die Unterschrift des/der Berufsangehörigen
+  - h) die Eintragungsnummer
+  - i) das Bundeswappen
+  - j) Elemente des EU-Emblems
+- 2. Auf der Rückseite:
+  - a) das Datum der Ausstellung
+  - b) das Gültigkeitsdatum
+  - c) die ausstellende Behörde
+  - d) die Namen der Registrierungsbehörden
+  - e) die Logos der Registrierungsbehörden
+  - f) das Bundeswappen
+  - g) die Bezeichnung „Gesundheitsberuferegister“
+  - h) die Webadresse des Gesundheitsberuferegisters
+  - i) den QR-Code
+  - j) Elemente des EU-Emblems
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40198789","since":"2018-07-01"} -->
+
+**Berufsbezeichnung**
+§ 4. (1) Auf dem Berufsausweis ist eine der folgenden Berufsbezeichnungen anzuführen:
+- 1. „Diplomierte Gesundheits- und Krankenpflegerin“/„Diplomierter Gesundheits- und Krankenpfleger“
+- 2. „Pflegefachassistentin“/„Pflegefachassistent“
+- 3. „Pflegeassistentin“/„Pflegeassistent“
+- 4. „Physiotherapeutin“/„Physiotherapeut“
+- 5. „Biomedizinische Analytikerin“/„Biomedizinischer Analytiker“
+- 6. „Radiologietechnologin“/„Radiologietechnologe“
+- 7. „Diätologin“/„Diätologe“
+- 8. „Ergotherapeutin“/„Ergotherapeut“
+- 9. „Logopädin“/„Logopäde“
+- 10. „Orthoptistin“/„Orthoptist“
+(2) Für jeden Gesundheitsberuf, mit dem ein/e Berufsangehörige/r im Gesundheitsberuferegister eingetragen ist, ist ein Berufsausweis mit der jeweiligen Berufsbezeichnung auszustellen.
+(3) Im Falle einer partiellen Anerkennung ist der Berufsbezeichnung gemäß Abs. 1 der Klammerausdruck „(partiell)“ nachzustellen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40198790","since":"2018-07-01"} -->
+
+**Funktion des Berufsausweises**
+§ 5. Der Berufsausweis dient ausschließlich dem Nachweis der Berufsberechtigung. Dies ist am Berufsausweis zu vermerken.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40198791","since":"2018-07-01"} -->
+
+**Inkrafttreten**
+§ 6. Diese Verordnung tritt mit 1. Juli 2018 in Kraft.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40198792","since":"2018-07-01"} -->
+
+**Außerkrafttreten**
+§ 7. Mit Ablauf des 30. Juni 2018 treten
+- 1. die Berufsausweisverordnung für die gehobenen medizinisch-technischen Dienste – MTD-AusweisV, BGBl. II Nr. 343/2006, und
+- 2. die Gesundheits- und Krankenpflege-Ausweisverordnung – GuK-AusweisV 2006, BGBl. II Nr. 454/2006,
+außer Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40198793","since":"2018-07-01"} -->
+
+**Anlage**
+/Dokumente/Bundesnormen/NOR40198793/image001.png
