@@ -13,7 +13,7 @@ language_status: "official"
 # Justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40202871","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40202759","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **I. Hauptstück**
 **Allgemeine Bestimmungen**
@@ -32,7 +32,7 @@ language_status: "official"
 (2) Soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, gilt das Auslieferungs- und Rechtshilfegesetz (ARHG), BGBl. Nr. 529/1979, sinngemäß.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40202872","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40202760","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetz bedeutet
@@ -681,13 +681,13 @@ zu übermitteln.
 (2) Über entsprechendes Ersuchen des um Bewilligung der Durchbeförderung ersuchten Mitgliedstaats ist diesem eine Übersetzung der Bescheinigung in eine der im Ersuchen anzugebenden Sprachen, die der um Bewilligung der Durchbeförderung ersuchte Mitgliedstaat akzeptiert, zu übermitteln.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40154870","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 45","id":"NOR40202761","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **Zweiter Abschnitt**
 **Vollstreckung von Sicherstellungsentscheidungen der Mitgliedstaaten**
 **Voraussetzungen**
-§ 45. (1) Eine Sicherstellungsentscheidung über Beweismittel kann wegen Straftaten erlassen oder vollstreckt werden, die nach dem Recht des Entscheidungsstaats und, vorbehaltlich der Bestimmung des Abs. 3, nach dem Recht des Vollstreckungsstaats mit gerichtlicher Strafe bedroht sind.
-(2) Eine Sicherstellungsentscheidung über Vermögensgegenstände, die einer nachfolgenden vermögensrechtlichen Anordnung unterliegen könnten, kann wegen Straftaten erlassen oder vollstreckt werden, die nach dem Recht des Entscheidungsstaats und des Vollstreckungsstaats gemäß Abs. 3 eine Sicherstellung ermöglichen.
+§ 45. (1) Im Verhältnis zu Dänemark und Irland kann eine Sicherstellungsentscheidung über Beweismittel wegen Straftaten erlassen oder vollstreckt werden, die nach dem Recht des Entscheidungsstaats und, vorbehaltlich der Bestimmung des Abs. 3, nach dem Recht des Vollstreckungsstaats mit gerichtlicher Strafe bedroht sind.
+(2) Im Verhältnis zu allen Mitgliedstaaten der Europäischen Union kann eine Sicherstellungsentscheidung über Vermögensgegenstände, die einer nachfolgenden vermögensrechtlichen Anordnung unterliegen könnten, wegen Straftaten erlassen oder vollstreckt werden, die nach dem Recht des Entscheidungsstaats und des Vollstreckungsstaats gemäß Abs. 3 eine Sicherstellung ermöglichen.
 (3) Für eine Entscheidung nach Abs. 1 und 2 ist die beiderseitige Strafbarkeit nicht zu prüfen, wenn die der Sicherstellungsentscheidung zu Grunde liegende Straftat von der ausstellenden Justizbehörde einer der im Anhang I angeführten Kategorie von Straftaten zugeordnet wurde und nach dem Recht des Ausstellungsstaats mit einer Freiheitsstrafe bedroht ist, deren Obergrenze mindestens drei Jahre beträgt.
 (4) Die Sicherstellungsentscheidung wird nur vollstreckt, wenn sie von einer Bescheinigung in der im Anhang III bezeichneten Form begleitet ist. Ist die Bescheinigung unvollständig oder entspricht sie offensichtlich nicht der Sicherstellungsentscheidung, so kann der ausstellenden Justizbehörde eine Frist zur Vervollständigung oder Berichtigung gesetzt werden, sofern die vorhandenen Unterlagen für die Entscheidung über die Vollstreckung der Sicherstellungsentscheidung nicht ausreichend sind.
 
@@ -1064,7 +1064,7 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 - 4. wenn der Vollstreckungsstaat die Vollstreckung verweigert, es sei denn die Verweigerung ist auf den in § 53a Z 3 genannten Grund gestützt worden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40202873","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 55","id":"NOR40202762","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **IV. Hauptstück**
 **Europäische Ermittlungsanordnung, Rechtshilfe und sonstige Zusammenarbeit in Strafsachen**
@@ -1075,8 +1075,174 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 **Vorrang zwischenstaatlicher Vereinbarungen und Anwendung des ARHG**
 § 55. Die Bestimmungen dieses Hauptstücks gelten nur insoweit, als in unmittelbar anwendbaren zwischenstaatlichen Vereinbarungen nichts anderes bestimmt ist.
 
+## § 55a
+<!-- {"label":"§ 55a","id":"NOR40202782","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Unzulässigkeit der Vollstreckung**
+§ 55a. (1) Die Vollstreckung einer Europäischen Ermittlungsanordnung ist unzulässig, wenn:
+- 1. vorbehaltlich des Abs. 2 die ihr zugrundeliegende Handlung nach österreichischem Recht nicht mit gerichtlicher Strafe bedroht ist; für fiskalisch strafbare Handlungen ist § 12 sinngemäß anzuwenden;
+- 2. sie sich auf eine strafbare Handlung bezieht, die außerhalb des Hoheitsgebiets des Anordnungsstaats und ganz oder teilweise im Inland oder an Bord eines österreichischen Schiffs oder Luftfahrzeugs begangen worden sein soll, und die Handlung nach österreichischem Recht nicht mit gerichtlicher Strafe bedroht ist;
+- 3. das Recht, wegen derselben Straftat nicht zweimal strafrechtlich verfolgt oder bestraft zu werden, verletzt werden würde (Art. 54 SDÜ), es sei denn, dass ihr ein Antrag des Beschuldigten auf Durchführung bestimmter Ermittlungsmaßnahmen oder Aufnahme bestimmter Beweise im Verfahren vor der ausstellenden Behörde zu Grunde liegt;
+- 4. die Ermittlungsmaßnahme nach österreichischem Recht nur zur Aufklärung besonders bezeichneter strafbarer Handlungen oder solcher Handlungen, deren Begehung mit einer im Gesetz bestimmten Strafe bedroht sind, angeordnet werden darf und die der Europäischen Ermittlungsanordnung zugrundeliegende strafbare Handlung diese Voraussetzung nicht erfüllt, es sei denn, es handelt sich um eine in § 55b Abs. 2 genannte Ermittlungsmaßnahme;
+- 5. ihr Bestimmungen über die Immunität entgegenstehen;
+- 6. sie wesentlichen nationalen Sicherheitsinteressen schaden, Informationsquellen gefährden oder die Verwendung von klassifizierten Informationen über nachrichtendienstliche Tätigkeiten voraussetzen würde;
+- 7. berechtigte Gründe für die Annahme bestehen, dass sie die in Art. 6 des Vertrags über die Europäische Union anerkannten Grundsätze oder die durch die Charta der Grundrechte der Europäischen Union gewährten Rechte verletzen würde;
+- 8. das Recht einer in §§ 155 Abs. 1 Z 1 und 157 Abs. 1 Z 2 bis 5 StPO genannten Person, die Aussage zu verweigern, umgangen würde, es sei denn, dass die zur Verweigerung der Aussage berechtigte Person im Verfahren der ausstellenden Behörde als Beschuldigter geführt wird;
+- 9. die Voraussetzungen des § 55 Abs. 3 – vorbehaltlich des § 55d Abs. 2 Z 1 – nicht gegeben sind;
+- 10. im Fall einer Europäischen Ermittlungsanordnung zur Überstellung einer inhaftierten Person die Überstellung aus dem Bundesgebiet geeignet ist, die Dauer der Anhaltung zu verlängern;
+- 11. der Beschuldigte der Vernehmung mittels technischer Einrichtung zur Wort- und Bildübertragung im Fall einer darauf gerichteten Europäischen Ermittlungsanordnung nicht zugestimmt hat oder die Europäische Ermittlungsanordnung auf eine Vernehmung des Beschuldigten mittels Telefonkonferenz gerichtet ist;
+- 12. im Fall einer Europäischen Ermittlungsanordnung zur Durchführung einer kontrollierten Lieferung die Voraussetzungen des § 99 Abs. 4 StPO nicht vorliegen;
+- 13. im Fall einer Europäischen Ermittlungsanordnung zur Durchführung einer Überwachung von Nachrichten die Überwachung in einem vergleichbaren innerstaatlichen Fall nicht genehmigt würde.
+(2) Die beiderseitige Strafbarkeit nach Abs. 1 Z 1 ist nicht zu prüfen, wenn
+- 1. die der Europäischen Ermittlungsanordnung zugrundeliegende Tat von der ausstellenden Behörde einer der in Anhang I, Teil A angeführten Kategorie von Straftaten zugeordnet wurde und nach dem Recht des Ausstellungsstaates mit Freiheitsstrafe, deren Obergrenze mindestens drei Jahre beträgt, oder mit Freiheitsstrafe verbundenen vorbeugenden Maßnahmen in dieser Dauer bedroht ist, wobei die von der ausstellenden Behörde getroffene Zuordnung vorbehaltlich des § 55d Abs. 2 Z 2 bindend ist; oder
+- 2. es sich um eine in § 55b Abs. 2 genannte Maßnahme handelt.
+
+## § 55b
+<!-- {"label":"§ 55b","id":"NOR40202783","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Rückgriff auf eine andere Ermittlungsmaßnahme**
+§ 55b. (1) Die Europäische Ermittlungsanordnung ist durch Rückgriff auf eine andere als die in ihr genannte Maßnahme zu vollstrecken, wenn
+- 1. der mit ihrer Vollstreckung verbundene Eingriff in Rechte von Personen gesetzlich nicht ausdrücklich vorgesehen (§ 5 Abs. 1 StPO) ist, oder ihre Vollstreckung sonst aus dem Grund des § 55a Abs. 1 Z 4 unzulässig wäre, oder
+- 2. durch die Durchführung einer anderen Maßnahme, die die Rechte des Betroffenen weniger beeinträchtigt, das gleiche Ergebnis erzielt werden kann, wie es mit der in der Europäischen Ermittlungsanordnung genannten Maßnahme erzielt werden soll.
+(2) Ein Rückgriff aus dem Grund des Abs. 1 Z 1 ist jedenfalls in folgenden Fällen ausgeschlossen:
+- 1. Übermittlung von Ermittlungsergebnissen oder Beweismitteln, die in einem inländischen Strafverfahren gewonnen oder aufgenommen wurden;
+- 2. Übermittlung von Informationen, die sich aus öffentlichen oder den Polizei- oder den Justizbehörden in einem Strafverfahren unmittelbar zugänglichen Datenbanken ergeben;
+- 3. Vernehmung von Beteiligten eines Strafverfahrens, Opfern, Zeugen oder Sachverständigen;
+- 4. Durchführung von Maßnahmen, die nicht mit einer Ausübung von Zwang gegen den Betroffenen verbunden sind;
+- 5. Auskunft über Stamm- und Zugangsdaten nach § 76a StPO.
+(3) Gibt es im Fall des Abs. 1 Z 1 keine Maßnahme, mit der das gleiche Ergebnis erzielt werden kann wie mit der Durchführung der in der Europäischen Ermittlungsanordnung genannten Maßnahme, so ist der ausstellenden Behörde mitzuteilen, dass es nicht möglich war, die Europäische Ermittlungsanordnung zu vollstrecken.
+
+## § 55c
+<!-- {"label":"§ 55c","id":"NOR40202784","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Zuständigkeit**
+§ 55c. (1) Für das Verfahren zur Vollstreckung einer Europäischen Ermittlungsanordnung ist jene Staatsanwaltschaft zuständig, in deren Sprengel die begehrte Maßnahme durchzuführen ist.
+(2) Handelt es sich um eine Europäische Ermittlungsanordnung, die auf die Durchführung einer grenzüberschreitenden Observation oder einer kontrollierten Lieferung gerichtet ist, so ist jene Staatsanwaltschaft zuständig, in deren Sprengel voraussichtlich die Grenze überschritten werden wird oder von deren Sprengel aus die Observation oder kontrollierte Lieferung ausgehen soll; im Fall einer Observation in einem nach Österreich fliegenden Luftfahrzeug aber die Staatsanwaltschaft, in deren Sprengel der Ort der Landung liegt. Für Unterrichtungen (Anhang XIX) ist jene Staatsanwaltschaft zuständig, in deren Sprengel sich die überwachte Person zum Zeitpunkt der Überwachung aufgehalten hat, aufhält oder aufhalten wird. Ist eine Zuständigkeit danach nicht feststellbar, so ist die Staatsanwaltschaft Wien zuständig.
+(3) Richtet sich die Europäische Ermittlungsanordnungen auf die Übermittlung von Auskünften über das Hauptverfahren oder über die Vollstreckung der ausgesprochenen Strafe oder einer vorbeugenden Maßnahme, so ist das erkennende Gericht zuständig. Gleiches gilt für die Überlassung von Akten oder die Durchführung von Vernehmungen, soweit im inländischen Verfahren bereits Anklage eingebracht worden ist und die Vollstreckung der Europäischen Ermittlungsanordnung mit dem inländischen Verfahren im Zusammenhang steht. Über die Vollstreckung hat in diesem Fall der Einzelrichter (§ 31 Abs. 1 Z 1 StPO) zu entscheiden.
+(4) Für die Entscheidung über die Vollstreckung einer in § 55g Abs. 1 genannten Europäischen Ermittlungsanordnung ist der Einzelrichter des in § 16 StVG bezeichneten Gerichts, ansonsten das Gericht, auf dessen Anordnung die Haft beruht, zuständig.
+(5) Liegt der Europäischen Ermittlungsanordnung eine Handlung zu Grunde, die nach innerstaatlichen Rechtsvorschriften als ein in die Zuständigkeit der Verwaltungsbehörden fallendes Verwaltungsvergehen oder als ein in die Zuständigkeit der Finanzstrafbehörden fallendes Finanzvergehen zu beurteilen ist, so ist das Verfahren der nach den innerstaatlichen Rechtsvorschriften zuständigen Behörde abzutreten.
+
+## § 55d
+<!-- {"label":"§ 55d","id":"NOR40202785","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Verfahren**
+§ 55d. (1) Die Vollstreckung der Europäischen Ermittlungsanordnung setzt voraus, dass die unterzeichnete und gegebenenfalls genehmigte (§ 55 Abs. 3) Bescheinigung (Anhang XVII) und, sofern der Ausstellungsstaat nicht die Erklärung abgegeben hat, als Vollstreckungsstaat Bescheinigungen auch in deutscher Sprache zu akzeptieren (§ 56 Abs. 3), deren Übersetzung in die deutsche Sprache übermittelt wird.
+(2) Wenn
+- 1. die Bescheinigung unvollständig, widersprüchlich, offensichtlich unrichtig ist oder nicht von einer Justizbehörde des Ausstellungsstaates genehmigt wurde (§ 55 Abs. 3),
+- 2. die rechtliche Würdigung als Straftat nach Anhang I Teil A. offensichtlich fehlerhaft ist oder der Beschuldigte dagegen begründete Einwände erhoben hat,
+ist die ausstellende Behörde um Nachreichung, Vervollständigung oder ergänzende Information binnen einer festzusetzenden, angemessenen Frist zu ersuchen.
+(3) Bestehen Anhaltspunkte für das Vorliegen von den in § 55a Abs. 1 Z 3, 5 bis 8 genannten Gründen oder scheint es sachgerecht, zunächst andere als die in der Europäischen Ermittlungsanordnung genannten Maßnahmen durchzuführen, so ist die ausstellende Behörde zu informieren und im Wege von Konsultationen darauf hinzuwirken, dass dem Zweck der Ermittlungsanordnung so weit wie möglich entsprochen wird.
+(4) Vor einem Vorgehen nach § 55b Abs. 1 ist der ausstellenden Behörde Gelegenheit zur Stellungnahme zu geben.
+(5) Steht der Vollstreckung einer Europäischen Ermittlungsanordnung eine Immunität entgegen, für deren Aufhebung eine Zuständigkeit im Inland besteht, sind die nach den vorgesehenen Voraussetzungen notwendigen Anträge zu stellen und die Europäische Ermittlungsanordnung nach Aufhebung der Immunität zu vollstrecken.
+(6) Einem Ersuchen um Vollstreckung einer Europäischen Ermittlungsanordnung, das ein vom österreichischen Recht abweichendes Vorgehen erfordert, ist zu entsprechen, wenn diesem Vorgehen keine wesentlichen innerstaatlichen Rechtsgrundsätze entgegenstehen.
+(7) Langt bei der Staatsanwaltschaft eine Unterrichtung (Anhang XIX) ein, so hat sie der ausstellenden Behörde im Fall des Vorliegens der in § 55a Abs. 1 Z 1 bis 5, 8 und 13 genannten Gründe binnen 96 Stunden mitzuteilen, dass die Überwachung von Nachrichten nicht durchgeführt werden kann oder zu beenden ist, sowie bereits gesammelte Ergebnisse der Überwachung von Nachrichten nicht verwendet werden dürfen.
+(8) Auf den Geschäftsweg ist § 14 Abs. 1 bis 5 sinngemäß anzuwenden.
+
+## § 55e
+<!-- {"label":"§ 55e","id":"NOR40202786","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Entscheidung über die Vollstreckung**
+§ 55e. (1) Ist nach den Bestimmungen der StPO zur Vollstreckung der in der Europäischen Ermittlungsanordnung vorgesehenen Maßnahme eine Anordnung der Staatsanwaltschaft erforderlich, so hat die Anordnung zu enthalten:
+- 1. die in § 102 Abs. 2 Z 1, 2 und 4 StPO genannten Angaben,
+- 2. eine Beschreibung der durchzuführenden Maßnahme,
+- 3. eine Begründung, aus der sich die Zulässigkeit der Vollstreckung ergibt,
+- 4. eine Ablichtung der Europäischen Ermittlungsanordnung.
+(2) Die Staatsanwaltschaft hat gegebenenfalls die für die gerichtliche Entscheidung über die Durchführung der begehrten Maßnahme oder die Genehmigung oder Bewilligung von Zwangsmitteln nach der StPO (§§ 104, 105 StPO) erforderlichen Anträge zu stellen.
+(3) Soweit es das Gericht im Verfahren über einen Antrag der Staatsanwaltschaft nach Abs. 2 aus rechtlichen oder tatsächlichen Gründen erforderlich erachtet, nach § 55d Abs. 2 bis 5 vorzugehen, oder weitere Informationen von der ausstellenden Behörde einzuholen, hat es der Staatsanwaltschaft anzuordnen, nach § 55d Abs. 2 bis 5 vorzugehen oder weitere Informationen einzuholen.
+(4) Gegen die Entscheidung der Staatsanwaltschaft, die Europäische Ermittlungsanordnung zu vollstrecken, gegen den Beschluss des Gerichts sowie gegen Rechtsverletzungen im Rahmen der Durchführung der Maßnahme stehen die nach innerstaatlichen Rechtsvorschriften vorgesehenen Rechtsbehelfe zu. Die Gründe für die Ausstellung der Europäischen Ermittlungsanordnung können jedoch nur im Ausstellungsstaat überprüft werden.
+(5) Über die Vollstreckung einer Europäischen Ermittlungsanordnung ist längstens binnen 30 Tagen zu entscheiden. Kann diese Frist nicht eingehalten werden, verlängert sie sich um weitere 30 Tage. Wenn jedoch eine vorläufige Maßnahme vollstreckt werden soll, um zu verhindern, dass Gegenstände, die als Beweismittel dienen können, vernichtet, verändert, entfernt, übertragen oder veräußert werden, ist, soweit möglich, innerhalb von 24 Stunden über die Vollstreckung zu entscheiden.
+
+## § 55f
+<!-- {"label":"§ 55f","id":"NOR40202787","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Durchführung**
+§ 55f. (1) Die in der Europäischen Ermittlungsanordnung genannten Maßnahmen sind unverzüglich, längstens binnen 90 Tagen durchzuführen, davon zeitlich abweichende Ersuchen der Ausstellungsbehörde sind soweit wie möglich zu berücksichtigen.
+(2) Die Durchführung einer in der Europäischen Ermittlungsanordnung genannten Maßnahme ist aufzuschieben, solange
+- 1. der Zweck laufender Ermittlungen durch sie gefährdet wäre oder
+- 2. die Beweismittel in einem inländischen Strafverfahren benötigt werden.
+
+## § 55g
+<!-- {"label":"§ 55g","id":"NOR40202788","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Überstellung inhaftierter Personen**
+§ 55g. (1) Ist eine Europäische Ermittlungsanordnung zu vollstrecken, die darauf gerichtet ist, dass eine Person, die im Inland in Untersuchungs- oder Strafhaft oder in einer mit Freiheitsentzug verbundenen vorbeugenden Maßnahme angehalten wird, zur Durchführung bestimmter Verfahrenshandlungen in den Ausstellungsstaat überstellt werden soll, so hat das zuständige Gericht (§ 55c Abs. 4) nach Anhörung der inhaftierten Person und gegebenenfalls ihres gesetzlichen Vertreters eine schriftliche Vereinbarung (Abs. 3) mit der zuständigen Behörde des Ausstellungsstaates zu schließen.
+(2) Ist eine Europäische Ermittlungsanordnung zu vollstrecken, die darauf gerichtet ist, dass eine im Ausstellungsstaat inhaftierte Person zur Durchführung bestimmter Verfahrenshandlungen in das Inland überstellt werden soll, so hat die zuständige Staatsanwaltschaft (§ 55c Abs. 1) eine schriftliche Vereinbarung (Abs. 3) mit der zuständigen Behörde des Ausstellungsstaates zu schließen.
+(3) Die Vereinbarung hat zumindest zu enthalten:
+- 1. die Bezeichnung der Verfahrenshandlungen, zu deren Zweck die Überstellung stattfinden soll;
+- 2. die Verpflichtung zur ehestmöglichen Rücküberstellung nach Durchführung der Verfahrenshandlungen;
+- 3. eine Befristung, nach deren Ablauf die inhaftierte Person jedenfalls rückzustellen ist, sofern nicht vor Ablauf dieser Frist eine Verlängerung der Überstellung vereinbart worden ist;
+- 4. die Verpflichtung, die überstellte Person weiterhin in Haft zu halten und nur auf Anordnung der zuständigen Behörde freizulassen sowie die Verpflichtung, die überstellte Person nach ihrer Freilassung nicht aufgrund einer Entscheidung im Ausstellungsstaat die Freiheit zu entziehen, vorbehaltlich der in Abs. 6 Z 1 und 2 genannten Fälle oder ihrer Zustimmung;
+- 5. eine Bestimmung, dass die Überstellung den Vollzug der Haft oder vorbeugenden Maßnahme nicht unterbricht und für die Dauer der Überstellung in Haft zugebrachten Zeiten auf die Haft oder vorbeugende Maßnahme angerechnet werden;
+- 6. eine Bestimmung, dass alle Kosten im Zusammenhang mit der Überstellung vom Ausstellungsstaat zu tragen sind.
+(4) Die Überstellung unterbricht den Vollzug der Haft oder vorbeugenden Maßnahme nicht.
+(5) Eine Entlassung der in das Bundesgebiet überstellten Person (Abs. 2) aus der Haft oder vorbeugenden Maßnahme kommt nur aufgrund einer Entscheidung der zuständigen Behörde des Ausstellungsstaates in Betracht.
+(6) Eine in das Bundesgebiet überstellte Person (Abs. 2) darf im Inland wegen einer vor ihrer Überstellung begangenen strafbaren Handlung weder verfolgt noch einer Freiheitsstrafe oder mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme unterworfen werden (Spezialität), es sei denn, die Person hat
+- 1. innerhalb von 15 Tagen nach ihrer Entlassung das Bundesgebiet nicht verlassen, obwohl sie es verlassen konnte und durfte, oder
+- 2. das Bundesgebiet verlassen und kehrt freiwillig zurück.
+(7) Wurde die Entlassung einer Person, die in den Ausstellungsstaat überstellt wurde (Abs. 1), aus der inländischen Haft oder vorbeugenden Maßnahme verfügt, ist die zuständige Behörde des Ausstellungsstaates unverzüglich um die Entlassung zu ersuchen.
+(8) Für die Durchlieferung gelten die §§ 32, 34 und 35 sinngemäß.
+
+## § 55h
+<!-- {"label":"§ 55h","id":"NOR40202789","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Durchführung einer Vernehmung mittels technischer Einrichtung zur Wort- und Bildübertragung oder im Wege einer Telefonkonferenz**
+§ 55h. (1) Vor der Vernehmung ist die Identität der zu vernehmenden Person festzustellen. Sie ist über ihre Rechte nach innerstaatlichem Recht und nach dem Recht des Ausstellungsstaats zu belehren.
+(2) Die Vernehmung wird von oder unter Leitung eines Organs der ausstellenden Behörde nach deren Rechtvorschriften durchgeführt. Die Staatsanwaltschaft hat bei der Durchführung der Vernehmung auf die Einhaltung der wesentlichen innerstaatlichen Rechtsgrundsätze zu achten und gegebenenfalls unverzüglich Maßnahmen zu deren Einhaltung zu setzen.
+(3) Die Vollstreckungsbehörde erstellt ein Protokoll, das Angaben zum Termin und zum Ort der Vernehmung, zur Identität der vernommenen Person, zur Frage, ob sie vereidigt wurde, zur Identität und zur Funktion aller anderen an der Vernehmung teilnehmenden Personen sowie über die technischen Bedingungen der Vernehmung enthält.
+(4) Wird die Aussage trotz Aussagepflicht verweigert oder falsch ausgesagt, gelten die innerstaatlichen Rechtsvorschriften.
+
+## § 55i
+<!-- {"label":"§ 55i","id":"NOR40202790","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Durchführung einer kontrollierten Lieferung**
+§ 55i. Die kontrollierte Lieferung durch das, in das oder aus dem Bundesgebiet ist von österreichischen Behörden zu übernehmen, zu leiten und so durchzuführen, dass ein Zugriff auf die Beschuldigten und die Waren jederzeit möglich ist.
+
+## § 55j
+<!-- {"label":"§ 55j","id":"NOR40202791","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Verständigungspflichten**
+§ 55j. Die ausstellende Behörde ist auf die in § 14 Abs. 3 genannte Weise in Kenntnis zu setzen:
+- 1. unverzüglich, längstens jedoch innerhalb einer Woche, vom Einlangen und, in den Fällen der Unzuständigkeit nach § 55c, von der Weiterleitung einer Europäischen Ermittlungsanordnung unter Verwendung der Bescheinigung in Anhang XVIII;
+- 2. von der Unmöglichkeit, die in der Europäischen Ermittlungsanordnung angeführten Formvorschriften (§ 55d Abs. 6) einzuhalten;
+- 3. unverzüglich von der Weigerung, die Europäische Ermittlungsanordnung zur Gänze oder zum Teil zu vollstrecken, unter Angabe der Gründe oder unter Anschluss des gerichtlichen Beschlusses, mit dem die Bewilligung der Europäischen Ermittlungsanordnung abgewiesen wurde (§ 55d Abs. 6);
+- 4. von einem Vorgehen nach § 55a;
+- 5. unverzüglich vom Aufschub der Durchführung, unter Angabe der Gründe und nach Möglichkeit der voraussichtlichen Dauer des Aufschubs (§ 55f Abs. 2);
+- 6. unverzüglich von der Beendigung des Aufschubs der Durchführung;
+- 7. von der Nichteinhaltung der in §§ 55e Abs. 5 und 55f Abs. 1 vorgesehenen Fristen unter Angabe von Gründen sowie von der Unmöglichkeit, einen bestimmten, von der ausstellenden Behörde genannten Zeitpunkt für die Durchführung einzuhalten; im letzten Fall ist mit der ausstellenden Behörde ein neuer Zeitpunkt für die Durchführung der Maßnahme abzustimmen;
+- 8. von der Einbringung eines Rechtsmittels gegen die Vollstreckung der Europäischen Ermittlungsanordnung.
+
+## § 55k
+<!-- {"label":"§ 55k","id":"NOR40202792","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Mitwirkung ausländischer Organe und am Verfahren Beteiligter bei der Vollstreckung**
+§ 55k. (1) Die Anwesenheit ausländischer Organe sowie von anderen am Verfahren beteiligten Personen und ihren Rechtsbeiständen bei der Durchführung der in der Europäischen Ermittlungsanordnung genannten Maßnahme ist auf Ersuchen der ausstellenden Behörde durch die zuständige Staatsanwaltschaft zu bewilligen, sofern dadurch nicht wesentliche Verfahrensgrundsätze verletzt werden.
+(2) Die Vornahme selbständiger Ermittlungen oder Verfahrenshandlungen im Inland durch Organe des Ausstellungsstaats ist unzulässig. Die ausländischen Organe sind an die österreichischen Rechtsvorschriften gebunden. Die Durchführung der in der Europäischen Ermittlungsanordnung genannten Maßnahme hat unter Leitung einer österreichischen Behörde zu erfolgen. Ausländische verdeckte Ermittler sind ausschließlich vom Bundesministerium für Inneres (Bundeskriminalamt) zu führen und zu überwachen.
+(3) Beamte der Mitgliedstaaten sind bei Einsätzen im Inland nach diesem Bundesgesetz und nach Maßgabe zwischenstaatlicher Vereinbarungen in Bezug auf Straftaten, die gegen sie begangen werden oder die sie selbst begehen, österreichischen Beamten gleichgestellt.
+(4) Wenn Beamte eines anderen Mitgliedstaates auf österreichischem Hoheitsgebiet nach diesem Bundesgesetz im Einsatz sind, ersetzt dieser Mitgliedstaat nach Maßgabe des österreichischen Rechts, insbesondere nach den Bestimmungen des Amtshaftungsgesetzes, BGBl. Nr. 20/1949, den durch die Beamten bei ihrem Einsatz verursachten Schaden.
+(5) Wird der Schaden auf österreichischem Hoheitsgebiet verursacht, so hat die Republik Österreich den Schaden so zu ersetzen, wie wenn ihn österreichische Beamte verursacht hätten. Für die Geltendmachung von Schadenersatzansprüchen gilt das Amtshaftungsgesetz.
+(6) Der andere Mitgliedstaat, dessen Beamte einen Schaden auf österreichischem Hoheitsgebiet verursacht haben, erstattet der Republik Österreich den Gesamtbetrag des Schadenersatzes, den diese an die Geschädigten oder ihre Rechtsnachfolger geleistet hat.
+(7) Unbeschadet der Ausübung ihrer Rechte gegenüber Dritten und mit Ausnahme von Abs. 4 verzichten der andere Mitgliedstaat und die Republik Österreich in dem Fall des Abs. 2 darauf, den Betrag des erlittenen Schadens anderen Mitgliedstaaten gegenüber geltend zu machen.
+
+## § 55l
+<!-- {"label":"§ 55l","id":"NOR40202793","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Übermittlung der Ermittlungsergebnisse und Beweismittel**
+§ 55l. (1) Ermittlungsergebnisse und Beweismittel, die durch die Vollstreckung der Europäischen Ermittlungsanordnung erlangt wurden, sind unverzüglich an die ausstellende Behörde zu übermitteln oder an ein für diese handelndes Organ zu übergeben, es sei denn, dass in der Europäischen Ermittlungsanordnung angegeben wurde, dass sie im Inland verbleiben sollen.
+(2) Im Fall der Vernehmung mittels technischer Einrichtung zur Wort- und Bildübertragung oder im Wege einer Telefonkonferenz ist der ausstellenden Behörde abweichend von Abs. 1 das Protokoll (§ 55h Abs. 3) zu übermitteln.
+(3) Im Fall der Durchführung einer Überwachung von Nachrichten (§§ 134 Z 3, 135 Abs. 3 StPO) sind die Ergebnisse (§ 134 Z 5 StPO) an die ausstellende Behörde mit der Bedingung zu übermitteln, dass sie ohne vorherige Zustimmung in einem anderen Verfahren wegen einer anderen als der in der Europäischen Ermittlungsanordnung angeführten strafbaren Handlung nicht verwendet werden dürfen.
+(4) Im Fall des § 55e Abs. 4 hat das zur Entscheidung über den Rechtsbehelf zuständige Gericht (§§ 31 Abs. 1 Z 3, 33 Abs. 1 Z 1 StPO) – soweit eine Beschwerde nach dem Gesetz nicht ohnedies aufschiebende Wirkung hat – auf Antrag oder von Amts wegen die Übermittlung bis zur Entscheidung über den Rechtsbehelf aufzuschieben, es sei denn, dass die Dringlichkeit des von der ausstellenden Behörde geführten Verfahrens oder die Wahrung von subjektiven Rechten in diesem Verfahren das Rechtsschutzinteresse überwiegen. Die Übermittlung ist jedenfalls aufzuschieben, wenn der betroffenen Person durch die Übermittlung ein schwerer und unwiederbringlicher Schaden in ihren Rechten entstünde.
+(5) Die ausstellende Behörde ist gegebenenfalls unter Setzung einer angemessenen Frist, die auf begründetes Ersuchen der ausstellenden Behörde erstreckt werden kann, aufzufordern, die Beweismittel nach deren Verwendung zurück zu übermitteln. Hat die ausstellende Behörde angegeben, dass die Ermittlungsergebnisse oder Beweismittel im Inland verbleiben sollen, kann für die Dauer der Aufbewahrung im Inland eine angemessene Frist gesetzt werden, die auf begründetes Ersuchen der ausstellenden Behörde erstreckt werden kann.
+
+## § 55m
+<!-- {"label":"§ 55m","id":"NOR40202794","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Kosten**
+§ 55m. (1) Kosten, die durch die Durchführung der in der Europäischen Ermittlungsanordnung genannten Maßnahme im Inland entstehen, trägt der Bund.
+(2) Abweichend von Abs. 1 hat der Ausstellungsstaat die Kosten der Übertragung der Ergebnisse einer Überwachung von Nachrichten in Bild- oder Schriftform zu tragen.
+(3) Bestehen Anhaltspunkte dafür, dass die Kosten der Durchführung einer in der Europäischen Ermittlungsanordnung genannten Maßnahme ein außergewöhnlich hohes Ausmaß erreichen werden, so kann die ausstellende Behörde zum Zwecke der Teilung der Kosten konsultiert werden. Der ausstellenden Behörde ist der als außergewöhnlich hoch erachtete Teil der Kosten bekannt zu geben. Kann keine Einigung erzielt werden, ist die ausstellende Behörde unter Setzung einer angemessenen Frist aufzufordern, sich mit der Tragung des Teils der Kosten einverstanden zu erklären, widrigenfalls angenommen werden würde, dass die Europäische Ermittlungsanordnung im Hinblick auf diese Maßnahme zurückgezogen wird.
+
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40202874","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 56","id":"NOR40202763","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **Zweiter Unterabschnitt**
 **Erwirkung der Vollstreckung einer Europäischen Ermittlungsanordnung**
@@ -1092,8 +1258,20 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 (2) Als Behörde im Sinn des Abs. 1 ist ein Gericht, eine Staatsanwaltschaft oder eine Verwaltungsbehörde, gegen deren Entscheidung ein auch in Strafsachen zuständiges Gericht angerufen werden kann, sowie eine in Angelegenheiten des Straf- oder Maßnahmenvollzuges tätige Behörde anzusehen.
 (3) Rechtshilfe im Sinn des Abs. 1 ist jede Unterstützung, die für ein ausländisches Verfahren in einer strafrechtlichen Angelegenheit gewährt wird. Sie umfasst auch die Genehmigung von Tätigkeiten im Rahmen von grenzüberschreitenden Observationen auf Grund zwischenstaatlicher Vereinbarungen, von gemeinsamen Ermittlungsgruppen und von verdeckten Ermittlungen.
 
+## § 56a
+<!-- {"label":"§ 56a","id":"NOR40202795","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Verständigung**
+§ 56a. Die vollstreckende Behörde ist zu verständigen, wenn gegen die in der Europäischen Ermittlungsanordnung genannte Maßnahme ein Einspruch wegen Rechtsverletzung nach § 106 StPO oder eine Beschwerde nach § 87 StPO eingebracht wurde, sie aufgehoben wurde oder die Vollstreckung der Europäischen Ermittlungsanordnung aus anderen Gründen nicht mehr begehrt wird.
+
+## § 56b
+<!-- {"label":"§ 56b","id":"NOR40202796","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Nachträgliche Unzulässigkeit im Vollstreckungsstaat**
+§ 56b. Bereits übermittelte Ergebnisse, die durch eine Ermittlungsmaßnahme nach dem 5. und 6. Abschnitts des 8. Hauptstücks der StPO (§§ 134 bis 143) erlangt wurden, sind zu vernichten, wenn die Vollstreckung der Europäische Ermittlungsanordnung oder die Durchführung der in ihr genannten Maßnahme im Vollstreckungsstaat nachträglich für unzulässig erklärt wurde. Gleiches gilt, wenn die vollstreckende Behörde im Fall des § 56 Abs. 6 Z 2 mitteilt, dass die Überwachung zu beenden ist.
+
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40202875","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 57","id":"NOR40202764","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **Zweiter Abschnitt**
 **Rechtshilfe und sonstige Zusammenarbeit in Strafsachen**
@@ -1105,36 +1283,19 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 (3) Betrifft das Rechtshilfeersuchen jedoch eine Handlung, die nach österreichischem Recht als ein in die Zuständigkeit der Finanzstrafbehörden fallendes Finanzvergehen zu beurteilen wäre, so ist das Ersuchen der zuständigen Finanzstrafbehörde abzutreten, und die ersuchende Behörde davon zu verständigen.
 
 ## § 57a
-<!-- {"label":"§ 57a","id":"NOR40154882","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 57a","id":"NOR40202765","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
 
-**Zustimmung zur Übermittlung von Daten und Ergebnissen einer Ermittlung durch die Sicherheitsbehörden**
-§ 57a. (1) Die Staatsanwaltschaft (Abs. 5) hat einer inländischen Sicherheitsbehörde über deren Ersuchen zu genehmigen, der zuständigen Sicherheitsbehörde eines anderen Mitgliedstaats auf deren Ersuchen Daten und sonstige Ergebnisse aus einem inländischen Strafverfahren, die ihr berichtet (§ 100 StPO) wurden, ohne Vorliegen eines Rechtshilfeersuchens einer Justizbehörde zu übermitteln,
+**Zustimmung zur Übermittlung von Daten und Ergebnissen einer Ermittlung durch die Sicherheitsbehörden oder Finanzstrafbehörden**
+§ 57a. (1) Die Staatsanwaltschaft (Abs. 5) hat einer inländischen Sicherheitsbehörde oder Finanzstrafbehörde über deren Ersuchen zu genehmigen, der zuständigen Sicherheitsbehörde oder Finanzstrafbehörde eines anderen Mitgliedstaats auf deren Ersuchen Daten und sonstige Ergebnisse aus einem inländischen Strafverfahren, die ihr berichtet (§ 100 StPO) wurden, ohne Vorliegen eines Rechtshilfeersuchens einer Justizbehörde oder einer Europäischen Ermittlungsanordnung zu übermitteln,
 - 1. wenn sich das Ersuchen auf eine Straftat bezieht, die nach österreichischem Recht mit einer Freiheitsstrafe oder mit einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme im Höchstmaß von mehr als einem Jahr bedroht ist, und
 - 2. wenn dadurch weder der Zweck laufender Ermittlungen noch die Sicherheit von Personen gefährdet erscheint.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 175/2013)
-(3) Die Übermittlung ist auch ohne Vorliegen eines Ersuchens einer Sicherheitsbehörde eines anderen Mitgliedstaats zu genehmigen, wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass dadurch die Verfolgung einer Straftat von erheblicher Bedeutung, die einer der in Anhang I.A genannten Kategorien von Straftaten zuzuordnen ist, gefördert oder die Begehung einer solchen Straftat verhindert werden kann.
-(4) Zugleich mit der Genehmigung hat die Staatsanwaltschaft die Zustimmung zur Verwendung der übermittelten Daten und Ergebnisse einer Ermittlung als Beweismittel in einem Strafverfahren im ersuchenden Mitgliedstaat zu erteilen. Bei Daten oder sonstigen Ergebnissen aus einem inländischen Strafverfahren, die durch Ermittlungshandlungen und Beweisaufnahmen erlangt wurden, die einer gerichtlichen Bewilligung bedürfen oder vom Gericht angeordnet und durchgeführt werden, kann diese Zustimmung nur aufgrund eines Rechtshilfeersuchens einer Justizbehörde erteilt werden.
+(3) Die Übermittlung ist auch ohne Vorliegen eines Ersuchens einer Sicherheitsbehörde oder Finanzstrafbehörde eines anderen Mitgliedstaats zu genehmigen, wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass dadurch die Verfolgung einer Straftat von erheblicher Bedeutung, die einer der in Anhang I.A genannten Kategorien von Straftaten zuzuordnen ist, gefördert oder die Begehung einer solchen Straftat verhindert werden kann.
+(4) Zugleich mit der Genehmigung hat die Staatsanwaltschaft die Zustimmung zur Verwendung der übermittelten Daten und Ergebnisse einer Ermittlung als Beweismittel in einem Strafverfahren im ersuchenden Mitgliedstaat zu erteilen. Bei Daten oder sonstigen Ergebnissen aus einem inländischen Strafverfahren, die durch Ermittlungshandlungen und Beweisaufnahmen erlangt wurden, die einer gerichtlichen Bewilligung bedürfen oder vom Gericht angeordnet und durchgeführt werden, kann diese Zustimmung nur aufgrund eines Rechtshilfeersuchens einer Justizbehörde oder einer Europäischen Ermittlungsanordnung erteilt werden.
 (5) Zur Genehmigung ist die Staatsanwaltschaft zuständig, in deren Sprengel das Strafverfahren, in dem die Ermittlungen geführt werden, anhängig ist oder war.
 
-## § 58
-<!-- {"label":"§ 58","id":"NOR40134712","since":"2011-12-28"} -->
-
-**Zulassung ausländischer Organe und am Verfahren Beteiligter zu Rechtshilfehandlungen**
-§ 58. (1) Die Vornahme selbstständiger Ermittlungen oder Verfahrenshandlungen im Inland durch Organe der Mitgliedstaaten ist unzulässig. Soweit zwischenstaatliche Vereinbarungen die Vornahme einzelner Handlungen durch ausländische Beamte gestatten, haben diese immer unter Leitung einer österreichischen Behörde zu erfolgen. Für die erforderlichen Dienstverrichtungen der Beamten der Mitgliedstaaten bedarf es nicht der Bewilligung durch den Bundesminister für Justiz. § 59 Abs. 2 und 3 ARHG gilt sinngemäß.
-(2) Auf Ersuchen der zuständigen Behörde eines Mitgliedstaats ist die Teilnahme von Richtern, Staatsanwälten oder von diesen beauftragten Beamten sowie von anderen am Verfahren beteiligten Personen sowie ihren Rechtsbeiständen an den begehrten Rechtshilfehandlungen von der zuständigen Staatsanwaltschaft zu bewilligen, wenn deren Anwesenheit und Mitwirkung bei den Rechtshilfehandlungen zur sachgerechten Erledigung des Ersuchens erforderlich erscheint.
-
-## § 59
-<!-- {"label":"§ 59","id":"NOR40052034","since":"2004-05-01"} -->
-
-**Rechtsstellung ausländischer Beamter und zivilrechtliche Verantwortlichkeit**
-§ 59. (1) Beamte der Mitgliedstaaten sind bei Einsätzen im Inland nach diesem Bundesgesetz und nach Maßgabe zwischenstaatlicher Vereinbarungen in Bezug auf Straftaten, die gegen sie begangen werden oder die sie selbst begehen, österreichischen Beamten gleichgestellt.
-(2) Wenn Beamte eines anderen Mitgliedstaats auf österreichischem Hoheitsgebiet nach diesem Bundesgesetz im Einsatz sind, ersetzt dieser Mitgliedstaat nach Maßgabe des österreichischen Rechts, insbesondere nach den Bestimmungen des Amtshaftungsgesetzes, BGBl. Nr. 20/1949, den durch die Beamten bei ihrem Einsatz verursachten Schaden.
-(3) Wird der Schaden auf österreichischem Hoheitsgebiet verursacht, so hat die Republik Österreich den Schaden so zu ersetzen, wie wenn ihn österreichische Beamte verursacht hätten. Für die Geltendmachung von Schadenersatzansprüchen gilt das Amtshaftungsgesetz.
-(4) Der andere Mitgliedstaat, dessen Beamte einen Schaden auf österreichischem Hoheitsgebiet verursacht haben, erstattet der Republik Österreich den Gesamtbetrag des Schadenersatzes, den diese an den Geschädigten oder ihre Rechtsnachfolger geleistet hat.
-(5) Unbeschadet der Ausübung ihrer Rechte gegenüber Dritten und mit Ausnahme von Abs. 4 verzichten der andere Mitgliedstaat und die Republik Österreich in dem Fall des Abs. 2 darauf, den Betrag des erlittenen Schadens anderen Mitgliedstaaten gegenüber geltend zu machen.
-
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40202766","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 59a","id":"NOR40202797","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **Zweiter Unterabschnitt**
 **Vermeidung paralleler Verfahren**
@@ -1178,20 +1339,20 @@ Kann eine unverzügliche oder fristgerechte Antwort nicht erteilt werden, so sin
 (3) Das Ersuchen um Bildung einer gemeinsamen Ermittlungsgruppe kann von jedem Mitgliedstaat gestellt werden und hat die im Formblatt Anhang IV angeführten Angaben zu enthalten.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40095417","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
+<!-- {"label":"§ 61","id":"NOR40202768","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **Bildung einer gemeinsamen Ermittlungsgruppe im Inland**
 § 61. (1) Erweist sich in einem inländischen Strafverfahren die Bildung einer gemeinsamen Ermittlungsgruppe als erforderlich (§ 60 Abs. 2) und sollen im Inland Ermittlungen durchgeführt werden, an denen die Beteiligung von Beamten anderer Mitgliedstaaten zweckmäßig ist, so hat die Staatsanwaltschaft den in Betracht kommenden Justizbehörden der anderen Mitgliedstaaten im unmittelbaren Geschäftsverkehr die Bildung einer gemeinsamen Ermittlungsgruppe vorzuschlagen. Dieser Vorschlag hat auch an die zuständige österreichische Sicherheitsbehörde zu ergehen, die weitere Mitglieder vorschlagen kann, und ist dem Leiter der Staatsanwaltschaft und dem zu Eurojust entsandten nationalen Mitglied zur Kenntnis zu bringen.
 (2) Über ein Ersuchen eines Mitgliedstaats um Bildung einer gemeinsamen Ermittlungsgruppe entscheidet die Staatsanwaltschaft.
 (3) Eine im Inland tätig werdende gemeinsame Ermittlungsgruppe ist von der Staatsanwaltschaft zu leiten und organisatorisch zu unterstützen. Ihre Befugnisse richten sich nach den im Inland geltenden Vorschriften über das Strafverfahren.
-(4) Personen, die nicht Vertreter der zuständigen Behörden eines Mitgliedstaats sind, ist die Teilnahme an einer gemeinsamen Ermittlungsgruppe im Inland zu gestatten, wenn alle Mitglieder der gemeinsamen Ermittlungsgruppe zustimmen und sonst die Voraussetzungen für eine Rechtshilfeleistung in Anwesenheit dieser Personen vorliegen. Der Leiter kann ausländische Beamte von der Anwesenheit bei bestimmten Ermittlungshandlungen ausschließen, wenn die Durchführung ansonsten erheblich erschwert oder der Erfolg gefährdet wäre.
+(4) Personen, die nicht Vertreter der zuständigen Behörden eines Mitgliedstaats sind, ist die Teilnahme an einer gemeinsamen Ermittlungsgruppe im Inland zu gestatten, wenn alle Mitglieder der gemeinsamen Ermittlungsgruppe zustimmen und sonst die Voraussetzungen für eine Rechtshilfeleistung oder die Vollstreckung einer Europäischen Ermittlungsanordnung in Anwesenheit dieser Personen vorliegen. Der Leiter kann ausländische Beamte von der Anwesenheit bei bestimmten Ermittlungshandlungen ausschließen, wenn die Durchführung ansonsten erheblich erschwert oder der Erfolg gefährdet wäre.
 (5) Von Anordnungen auf Bildung einer gemeinsamen Ermittlungsgruppe im Inland und deren Ergebnis hat die Staatsanwaltschaft dem Bundesministerium für Justiz unter Anschluss einer Darstellung des zugrunde liegenden Sachverhalts zu berichten.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40052037","since":"2004-05-01"} -->
+<!-- {"label":"§ 62","id":"NOR40202769","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **Informationsaustausch**
-§ 62. (1) Die im Rahmen einer gemeinsamen Ermittlungsgruppe im Inland erlangten Informationen dürfen von den Behörden der beteiligten Mitgliedstaaten in dem Umfang verwendet werden, in dem sie auch durch Rechtshilfe hätten erlangt werden können.
+§ 62. (1) Die im Rahmen einer gemeinsamen Ermittlungsgruppe im Inland erlangten Informationen dürfen von den Behörden der beteiligten Mitgliedstaaten in dem Umfang verwendet werden, in dem sie auch durch Rechtshilfe oder Vollstreckung einer Europäischen Ermittlungsanordnung hätten erlangt werden können.
 (2) Soweit die Rechtsvorschriften jenes Staats, in dem die gemeinsame Ermittlungsgruppe tätig geworden ist, nichts anderes bestimmen, dürfen von einem österreichischen Mitglied im Ausland rechtmäßig erlangte Informationen, die den österreichischen Justizbehörden nicht anderweitig zugänglich sind, nur für die Zwecke, für welche die Gruppe gebildet wurde, sowie zur Abwehr einer unmittelbaren und ernsthaften Gefahr für die öffentliche Sicherheit verwendet werden.
 (3) Zur Verwendung der von einem österreichischen Mitglied im Ausland erlangten Informationen zu anderen als in Abs. 2 genannten Zwecken und Verfahren ist die vorherige Zustimmung jenes Mitgliedstaats einzuholen, in dem die Informationen erlangt worden sind.
 
@@ -1568,12 +1729,12 @@ ist die zuständige Behörde des Ausstellungsstaats um Nachreichung, Vervollstä
 § 94. Für die durch die Überwachung einer ausländischen Bewährungsmaßnahme oder alternativen Sanktion entstandenen Kosten kann ein Kostenersatz vom Ausstellungsstaat nicht begehrt werden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40154919","since":"2013-08-01","amended_by":"BGBl. I Nr. 175/2013"} -->
+<!-- {"label":"§ 95","id":"NOR40202776","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **Zweiter Unterabschnitt**
 **Erwirkung der Überwachung in einem anderen Mitgliedstaat**
 **Befassung eines anderen Mitgliedstaats**
-§ 95. (1) Besteht Anlass, einen anderen Mitgliedstaat um Überwachung einer Entscheidung, der eine oder mehrere Bewährungsmaßnahmen zugrunde liegen, zu ersuchen, weil der Verurteilte in diesem Staat seinen Wohnsitz oder ständigen Aufenthalt hat und bereits dorthin zurückgekehrt ist oder zurückkehren will, so hat das Gericht, das zuletzt in erster Instanz erkannt hat, zunächst der Staatsanwaltschaft Gelegenheit zur Äußerung zu geben und den Verurteilten zu hören.
+§ 95. (1) Besteht Anlass, einen anderen Mitgliedstaat außer dem Vereinigten Königreich von Großbritannien und Nordirland um Überwachung einer Entscheidung, der eine oder mehrere Bewährungsmaßnahmen zugrunde liegen, zu ersuchen, weil der Verurteilte in diesem Staat seinen Wohnsitz oder ständigen Aufenthalt hat und bereits dorthin zurückgekehrt ist oder zurückkehren will, so hat das Gericht, das zuletzt in erster Instanz erkannt hat, zunächst der Staatsanwaltschaft Gelegenheit zur Äußerung zu geben und den Verurteilten zu hören.
 (2) Bewährungsmaßnahmen im Sinne von Abs. 1 sind:
 - 1. Erteilung von Weisungen nach § 51 Abs. 1 und 2 StGB;
 - 2. Anordnung der Bewährungshilfe nach § 52 StGB;
@@ -1955,12 +2116,12 @@ vorliegen;
 § 133. Die durch die Anerkennung einer Europäischen Schutzanordnung und die Erteilung von Anordnungen entstandenen Kosten mit Ausnahme jener, die ausschließlich im Hoheitsgebiet des Anordnungsstaates entstehen, sind vom Bund zu tragen.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40166654","since":"2015-01-01","amended_by":"BGBl. I Nr. 107/2014"} -->
+<!-- {"label":"§ 134","id":"NOR40202778","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
 
 **Zweiter Abschnitt**
 **Erwirkung der Anerkennung in einem anderen Mitgliedstaat**
 **Erlass einer Europäischen Schutzanordnung**
-§ 134. (1) Wurden einer natürlichen Person („gefährdende Person“) in einem Strafverfahren zum Schutz einer anderen Person („geschützte Person“) vor einer strafbaren Handlung gegen ihr Leben, ihre körperliche oder seelische Integrität, ihre Würde, ihre persönliche Freiheit oder ihre sexuelle Integrität Weisungen nach § 51 Abs. 2 StGB erteilt oder gelindere Mittel nach 173 Abs. 5 Z 3 bis 5 StPO angewendet, die den in § 122 Abs. 2 angeführten entsprechen, so hat das Gericht, das in erster Instanz erkannt hat, auf Antrag der geschützten Person, die ihren Wohnsitz oder Aufenthalt in einen anderen Mitgliedstaat verlegt hat oder verlegen will, eine Europäische Schutzanordnung zu erlassen, sofern dies zur Fortsetzung des Schutzes der geschützten Person im betreffenden Mitgliedstaat erforderlich ist.
+§ 134. (1) Wurden einer natürlichen Person („gefährdende Person“) in einem Strafverfahren zum Schutz einer anderen Person („geschützte Person“) vor einer strafbaren Handlung gegen ihr Leben, ihre körperliche oder seelische Integrität, ihre Würde, ihre persönliche Freiheit oder ihre sexuelle Integrität Weisungen nach § 51 Abs. 2 StGB erteilt oder gelindere Mittel nach 173 Abs. 5 Z 3 bis 5 StPO angewendet, die den in § 122 Abs. 2 angeführten entsprechen, so hat das Gericht, das in erster Instanz erkannt hat, auf Antrag der geschützten Person, die ihren Wohnsitz oder Aufenthalt in einen anderen Mitgliedstaat außer Dänemark oder Irland verlegt hat oder verlegen will, eine Europäische Schutzanordnung zu erlassen, sofern dies zur Fortsetzung des Schutzes der geschützten Person im betreffenden Mitgliedstaat erforderlich ist.
 (2) Bei der Entscheidung über den Erlass einer Europäischen Schutzanordnung ist insbesondere die voraussichtliche Dauer des Aufenthalts der geschützten Person im Vollstreckungsstaat und deren Gefahrenlage zu berücksichtigen.
 (3) Vor dem Erlass einer Europäischen Schutzanordnung ist der Staatsanwaltschaft Gelegenheit zur Äußerung zu geben; es sind, sofern dies nicht bereits im Zuge der Antragstellung erfolgt ist, die geschützte Person und, sofern sie bisher zur Schutzmaßnahme nicht gehört wurde, die gefährdende Person zu hören.
 (4) Der Erlass einer Europäischen Schutzanordnung kommt nicht in Betracht, wenn die Voraussetzungen für die Erwirkung der Anerkennung und Überwachung nach dem V. Hauptstück oder für ein Ersuchen um Anerkennung und Vollstreckung nach einer der in § 124 Z 1 lit. a oder b genannten Verordnung oder nach einem der in § 124 Z 1 lit. c oder d genannten Übereinkommen vorliegen.
@@ -2336,3 +2497,27 @@ Europäische Schutzanordnung nach Artikel 7 der Richtlinie 2011/99/EU des Europ�
 **Anhang XVI**
 Formblatt nach Artikel 12 der Richtlinie 2011/99/EU des Europäischen Parlaments und des Rates vom 13. Dezember 2011 über die Europäische Schutzanordnung (Meldung eines Verstoßes gegen die aufgrund der Europäischen Schutzanordnung erlassene Maßnahme)
 (Anm.: Anhang XVI ist als PDF dokumentiert)
+
+## Anl. 17
+<!-- {"label":"Anl. 17","id":"NOR40202798","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Anhang XVII**
+Formblatt nach Artikel 5 der Richtlinie 2014/41/EU des Europäischen Parlaments und des Rates vom 3. April 2014 über die Europäische Ermittlungsanordnung in Strafsachen (Europäische Ermittlungsanordnung)
+[siehe Dokument Anhang XVII]
+(Anm.: Anhang XVII als PDF dokumentiert)
+
+## Anl. 18
+<!-- {"label":"Anl. 18","id":"NOR40202799","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Anhang XVIII**
+Formblatt nach Artikel 16 Absatz 1 der Richtlinie 2014/41/EU des Europäischen Parlaments und des Rates vom 3. April 2014 über die Europäische Ermittlungsanordnung in Strafsachen (Empfangsbestätigung für die Europäische Ermittlungsanordnung)
+[siehe Dokument Anhang XVII]
+(Anm.: Anhang XVIII als PDF dokumentiert)
+
+## Anl. 19
+<!-- {"label":"Anl. 19","id":"NOR40202800","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+
+**Anhang XIX**
+Formblatt nach Artikel 31 der Richtlinie 2014/41/EU des Europäischen Parlaments und des Rates vom 3. April 2014 über die Europäische Ermittlungsanordnung in Strafsachen (Unterrichtung)
+[siehe Dokument Anhang XIX]
+(Anm.: Anhang XIX als PDF dokumentiert)
