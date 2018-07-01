@@ -214,6 +214,12 @@ Für jedes Mitglied ist ein stellvertretendes Mitglied zu nominieren.
 - 3. Beratung und Empfehlungen hinsichtlich der Steigerung der Akzeptanz und der generellen Ausrichtung der Registrierung,
 - 4. Empfehlungen über die Weiterentwicklung der Registrierung.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR40192685","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2017"} -->
+
+**Versagung der Eintragung**
+§ 16. Erfüllt die betreffende Person die Erfordernisse gemäß § 15 Abs. 1 bis 2 nicht, so hat die zuständige Registrierungsbehörde die Eintragung in das Gesundheitsberuferegister mit Bescheid zu versagen.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40186859","since":"2018-07-01"} -->
 
@@ -231,6 +237,36 @@ Für jedes Mitglied ist ein stellvertretendes Mitglied zu nominieren.
 erfolgen.
 (3) Die Änderung im Gesundheitsberuferegister ist dem Berufsangehörigen von der Registrierungsbehörde mitzuteilen.
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR40192686","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2017"} -->
+
+**Gültigkeit der Registrierung**
+§ 18. (1) Die Registrierung ist fünf Jahre gültig. Der Lauf der Frist beginnt mit dem Datum der erstmaligen Eintragung in das Gesundheitsberuferegister (Stichtag). Der/Die Berufsangehörige hat binnen jeweils fünf Jahren seine/ihre Registrierung zu verlängern. Die Verlängerung kann drei Monate vor dem Stichtag bis zum Ablauf des dritten darauffolgenden Monats ohne Auswirkung auf den Stichtag und die Berufsberechtigung beantragt werden (Toleranzfrist).
+(2) Erfolgt keine Verlängerung der Registrierung innerhalb der Toleranzfrist, ruht die Berufsberechtigung; der/die Berufsangehörige ist darüber zu informieren Die Berufsberechtigung lebt bei Verlängerung zu einem späteren Zeitpunkt wieder auf. Als neuer Stichtag gilt der Tag des Wiederauflebens der Registrierung
+(3) Die Registrierungsbehörde hat den/die Berufsangehörige/n sowie den/die Dienstgeber vor Beginn der Toleranzfrist über das Auslaufen der Gültigkeit der Registrierung zu informieren.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40192687","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2017"} -->
+
+**Berufsausweis**
+§ 19. (1) Die Gesundheit Österreich GmbH hat Angehörigen eines Gesundheitsberufs gemäß § 1 Abs. 2, die in das Gesundheitsberuferegister eingetragen sind, ausgenommen Personen gemäß § 7, einen mit ihrem Lichtbild versehenen Berufsausweis auszustellen.
+(2) Der Berufsausweis hat
+- 1. den bzw. die akademischen Grad bzw. Grade,
+- 2. den bzw. die Vor- und Familiennamen,
+- 3. die Berufsbezeichnung,
+- 4. das Geschlecht,
+- 5. das Geburtsdatum,
+- 6. das Bild,
+- 7. die Unterschrift,
+- 8. die Eintragungsnummer,
+- 9. die Gültigkeitsdauer,
+- 10. das Datum der Ausstellung,
+- 11. die Registrierungsbehörden sowie
+- 12. das Bundeswappen
+zu enthalten.
+(3) Angehörigen eines Gesundheitsberufs gemäß § 1 Abs. 2 ist bei Verlängerung der Registrierung ein neuer Berufsausweis unter Anführung der neuen Gültigkeitsdauer auszustellen.
+(4) Der/Die Bundesminister/in für Gesundheit und Frauen hat nähere Bestimmungen über die Form des Berufsausweises durch Verordnung festzulegen.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40186862","since":"2018-07-01"} -->
 
@@ -246,6 +282,19 @@ erfolgen.
 
 **Europäischer Berufsausweis**
 § 21. Die Registrierungsbehörde hat für Angehörige eines Gesundheitsberufs gemäß § 1 Abs. 2, die nach Maßgabe der berufsrechtlichen Regelungen eine Anerkennung bzw. die vorübergehende Dienstleistungserbringung in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft im Wege des Europäischen Berufsausweises elektronisch beantragen, die für den Herkunftstaat nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zugewiesenen Aufgaben durchzuführen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40192688","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2017"} -->
+
+**5. Abschnitt**
+**Streichung aus dem Gesundheitsberuferegister**
+**Streichung bei Berufseinstellung**
+§ 22. (1) Berufsangehörige, die ihre Berufsausübung in Österreich beenden (Berufseinstellung), haben dies der Registrierungsbehörde unter Angabe des Datums der Berufseinstellung schriftlich oder in elektronischer Form mitzuteilen.
+(1a) Eine Berufseinstellung liegt auch dann vor, wenn
+- 1. die Gültigkeit der Registrierung drei Jahre nach Ablauf der Toleranzfrist nicht verlängert wurde (§ 18) und
+- 2. trotz Aufforderung durch die Registrierungsbehörde keine Mitteilung über eine Berufseinstellung gemäß Abs. 1 erfolgt ist.
+In diesem Fall hat die Registrierungsbehörde die Berufseinstellung mit Bescheid festzustellen.
+(2) Bei einer Berufseinstellung gemäß Abs. 1 oder 1a hat die Registrierungsbehörde die Eintragung aus dem Gesundheitsberuferegister zu streichen und den Berufsausweis einzuziehen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40186866","since":"2018-07-01"} -->
