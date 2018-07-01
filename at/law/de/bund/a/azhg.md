@@ -98,14 +98,14 @@ nicht anzuwenden.
 § 6. Der Klimazuschlag beträgt bei einem Einsatz überwiegend in einem Wüstengebiet oder Steppengebiet oder Gebiet mit tropischem Regenwaldklima 2 Werteinheiten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40134219","since":"2011-12-29","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 7","id":"NOR40205829","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Einsatzzuschlag**
 § 7. (1) Der Einsatzzuschlag beträgt
-| 1. bei einem Einsatz in Krisengebieten mit aktuell anhaltenden bewaffneten Konflikten | 10 Werteinheiten, |
-| 2. bei einem Einsatz in Krisengebieten mit wiederholt aufflammenden bewaffneten Konflikten („post-war“) | 7 Werteinheiten, |
-| 3. bei einem Einsatz in Krisengebieten mit wiederholt gegen das Leben von Personen gerichteten terroristischen Anschlägen | 5 Werteinheiten, |
-| 4. bei einem Einsatz auf ehemals von einem bewaffneten Konflikt erfassten Gebiet und einer damit verbundenen Gefährdung durch zurückgebliebene, verborgene oder nicht erkennbare Kampfmittel | 4 Werteinheiten, |
+| 1. bei einem Einsatz in Krisengebieten mit anhaltenden bewaffneten Konflikten | 12 Werteinheiten, |
+| 2. bei einem Einsatz in Krisengebieten mit wiederholt aufflammenden bewaffneten Konflikten | 9 Werteinheiten, |
+| 3. bei einem Einsatz in Krisengebieten mit Bedrohung durch wiederholte Anschläge gegen die öffentliche Ordnung und/oder die vor Ort eingesetzten Kräfte | 6 Werteinheiten, |
+| 4. bei einem Einsatz in Krisengebieten mit latenter Bedrohung durch Kampfmittel, gewaltbereite extremistische Gruppierungen oder kriminelle Organisationen oder aggressivem Verhalten gegen die vor Ort eingesetzten Kräfte | 5 Werteinheiten, |
 | 5. bei einem Einsatz zur Katastrophenhilfe sowie zu Such- und Rettungsdiensten | 3 Werteinheiten, |
 | 6. bei einem Einsatz zur humanitären Hilfe | 2 Werteinheiten. |
 (2) Erhöht sich die Intensität eines Einsatzes durch vermehrte direkte Gewaltanwendung gegen entsendete Personen in einem Einsatz gemäß Abs. 1 Z 2 bis 6, erhöht sich der jeweilige Einsatzzuschlag um eine Werteinheit.
@@ -244,65 +244,17 @@ einer Beamtin oder eines Beamten gemäß den §§ 85 und 89 des Gehaltsgesetzes 
 § 15a. Die Vollziehung dieses Teiles obliegt, soweit der Zuständigkeitsbereich der Bundesministerin oder des Bundesministers für Landesverteidigung und Sport betroffen ist, dem Heerespersonalamt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40146765","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 16","id":"NOR40205831","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **2. TEIL**
-**BESONDERE HILFELEISTUNGEN AN HINTERBLIEBENE**
-**1. Abschnitt**
+**BESONDERE HILFELEISTUNGEN**
 **Hilfeleistung**
-**Auslobung**
-§ 16. (1) Der zuständige Bundesminister hat den Bund durch Auslobung (§ 860 ABGB) zu verpflichten, nach diesem Bundesgesetz Hinterbliebenen nach entsendeten Personen eine besondere Hilfeleistung zu erbringen. Diese Auslobung ist durch Kundmachung im Bundesgesetzblatt II zu verlautbaren.
-(2) Zuständiger Bundesminister nach Abs. 1 ist der zur Durchführung einer Entsendung nach § 3 KSE-BVG zuständige Bundesminister.
-(3) Entsendete Personen im Sinne des 2. Teiles dieses Bundesgesetzes sind Personen, die zur Teilnahme an Maßnahmen gemäß § 1 Z 1 lit. a bis d KSE-BVG in das Ausland entsendet sind.
-(4) Hinterbliebene im Sinne dieses Bundesgesetzes sind Ehegattinnen und Ehegatten, eingetragene Partnerinnen und Partner sowie Verwandte in auf- und absteigender Linie, für die die entsendete Person zu sorgen hatte, wenn ihnen durch den Tod der Unterhalt entgeht.
-
-## § 17
-<!-- {"label":"§ 17","id":"NOR40031471","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
-
-**Art der Hilfeleistung**
-§ 17. Als besondere Hilfeleistung ist eine einmalige Geldleistung an Hinterbliebene der entsendeten Person vorgesehen.
-
-## § 18
-<!-- {"label":"§ 18","id":"NOR40048826","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
-
-**Voraussetzungen für die Hilfeleistung**
-§ 18. (1) Der Bund hat die besondere Hilfeleistung an Hinterbliebene zu erbringen, wenn die entsendete Person
-- 1. in unmittelbarer Ausübung ihrer Pflichten im Auslandseinsatz oder bei einer im Ausland stattfindenden Übung oder Ausbildungsmaßnahme nach § 1 Z 1 lit. d KSE-BVG oder
-- 2. durch ein Ereignis, das in einem örtlichen, zeitlichen oder ursächlichen Zusammenhang mit den für den Auslandseinsatz maßgebenden gefährlichen Verhältnissen steht,
-zu Tode kommt.
-(2) Wenn der Tod der entsendeten Person durch Selbstmord eingetreten ist, besteht kein Anspruch auf die besondere Hilfeleistung.
-
-## § 19
-<!-- {"label":"§ 19","id":"NOR40031473","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
-
-**Ausmaß der Hilfeleistung**
-§ 19. (1) Die besondere Hilfeleistung des Bundes beträgt 109 009,3 €.
-(2) Kommen mehrere Hinterbliebene der entsendeten Person in Betracht, ist die Geldleistung zur ungeteilten Hand zu zahlen.
-
-## § 20
-<!-- {"label":"§ 20","id":"NOR40031474","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
-
-**Information und Ansuchen**
-§ 20. Der zur Durchführung einer Entsendung nach § 3 KSE-BVG zuständige Bundesminister hat Personen, die für eine Hilfeleistung nach diesem Bundesgesetz in Betracht kommen, über dieses Bundesgesetz zu informieren und deren Ansuchen um eine besondere Hilfeleistung entgegenzunehmen.
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR40031475","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
-
-**Rückersatz**
-§ 21. (1) Die Hilfeleistung ist nur zu erbringen, wenn sich der Empfänger vorher verpflichtet, eine unberechtigt empfangene Hilfeleistung im Fall des Abs. 3 zu ersetzen und Geldleistungen nach § 22 bis zur Höhe der vom Bund empfangenen Hilfeleistung nach dem 2. Teil dieses Bundesgesetzes unverzüglich an den Bund abzutreten.
-(2) Kommen mehrere Hinterbliebene in Betracht, gebührt die Hilfeleistung nur jenen, die eine Verpflichtungserklärung gemäß Abs. 1 abgeben.
-(3) Eine unberechtigt empfangene Hilfeleistung ist – vorbehaltlich sonstiger bürgerlich-rechtlicher Ansprüche des Bundes – zu ersetzen, wenn die Auszahlung der Geldleistung vorsätzlich oder grob fahrlässig durch unwahre Angaben oder Verschweigung maßgebender Tatsachen herbeigeführt wurde. Eine Vereinbarung über die Rückerstattung in Teilbeträgen ist zulässig.
-
-## § 22
-<!-- {"label":"§ 22","id":"NOR40031476","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
-
-**Abtretung**
-§ 22. Erhalten Hinterbliebene aus Anlass des Ablebens einer entsendeten Person im Auslandseinsatz von der Organisation für Sicherheit und Zusammenarbeit in Europa (OSZE), der Europäischen Union oder einer internationalen Organisation, in deren Rahmen der Auslandseinsatz erfolgte, einmalige oder laufende Geldleistungen, sind diese bis zur Höhe der vom Bund empfangenen Hilfeleistung nach dem 2. Teil dieses Bundesgesetzes unverzüglich an den Bund abzutreten.
+§ 16. (1) Für entsendete Personen kommen die §§ 23a bis 23f GehG zur Anwendung.
+(2) Entsendete Personen im Sinne dieses Bundesgesetzes sind Personen, die zur Teilnahme an Maßnahmen gemäß § 1 Z 1 lit. a bis d KSE-BVG in das Ausland entsendet sind.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40031477","since":"2002-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 23","id":"NOR40205832","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
-**2. Abschnitt**
 **Finanzielle Bestimmungen**
 **Einkommensteuer- und Gebührenfreiheit der Hilfeleistung**
 § 23. (1) Die auf Grund des 2. Teiles dieses Bundesgesetzes erbrachte Geldleistung unterliegt nicht der Einkommensteuer.
