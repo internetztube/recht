@@ -384,6 +384,18 @@ vorgelegt haben.
 (2) Ist der Zivildienstleistende nicht einer Einrichtung des Bundes zugewiesen, so richtet sich die Pflicht zum Ersatz eines Schadens, den er bei Erbringung der Dienstleistung dem Bund zufügt, nach dem Organhaftpflichtgesetz.
 (3) Fügt der Zivildienstleistende bei Erbringung der Dienstleistung einem Dritten einen Schaden zu, so ist, wenn er in Vollziehung der Gesetze handelt, das Amtshaftungsgesetz, BGBl. Nr. 20/1949, sonst im Verhältnis zwischen dem Zivildienstleistenden und dem Rechtsträger der Einrichtung das Dienstnehmerhaftpflichtgesetz anzuwenden.
 
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR40205966","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+
+**Besondere Hilfeleistungen**
+§ 24a. (1) Anspruchsberechtigten gebühren besondere Hilfeleistungen gemäß §§ 23a bis 23c des Gehaltsgesetzes 1956 – GehG, BGBl. Nr. 54/1956. Dabei gelten folgende Maßgaben:
+- 1. An die Stelle eines Dienst- oder Arbeitsunfalles mit Körperverletzung oder Gesundheitsschädigung tritt eine Gesundheitsschädigung, die in unmittelbarer Ausübung dienstlicher Pflichten infolge des jeweiligen Zivildienstes erlitten wird.
+- 2. An die Stelle der Erwerbsfähigkeit tritt die Dienstfähigkeit.
+- 3. § 23c Abs. 4 zweiter Satz und Abs. 5 GehG gilt nicht.
+(2) Bestehen Ansprüche im Sinne der §§ 23a ff GehG gegenüber dem Rechtsträger der Einrichtung, kann der Bund die an ihn durch Legalzession gemäß § 23b Abs. 6 GehG übergegangenen Ansprüche mit Forderungen des Rechtsträgers an den Bund gegenverrechnen.
+(3) § 32 Abs. 5 ist sinngemäß auf zu Unrecht empfangene besondere Hilfeleistungen der Zivildienstpflichtigen sowie der Hinterbliebenen gemäß § 23c Abs. 2 GehG anzuwenden.
+(4) Die im Sinne der §§ 23a ff GehG erbrachten Geldleistungen unterliegen nicht der Einkommensteuer.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40122091","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
 
