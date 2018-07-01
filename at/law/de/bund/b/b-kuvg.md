@@ -13,7 +13,7 @@ language_status: "official"
 # Beamten-Kranken- und Unfallversicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40182398","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40206258","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **ERSTER TEIL**
 **Allgemeine Bestimmungen**
@@ -70,7 +70,7 @@ wenn sie auf Grund ihrer letzten Beschäftigung vor dem Anfall der Pension oder 
 (5) § 1 Abs. 1 Z 24 ist nicht auf Personen anzuwenden, deren Pflichtversicherung nach § 7 Abs. 2 Z 2 weiter besteht.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40172681","since":"2017-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40206259","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Ausnahmen von der Krankenversicherung**
 § 2. (1) Von der Krankenversicherung sind – unbeschadet Abs. 2 – jeweils nur hinsichtlich der, von den folgenden Ausnahmetatbeständen umfassten Tätigkeiten ausgenommen:
@@ -231,7 +231,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 12a. Die zum Zweck der Ermittlung und Erfassung der zur Durchführung einer Befragung der Kammerzugehörigen im Jahr 1996 notwendigen personenbezogenen Daten (§ 45a des Arbeiterkammergesetzes 1992) sind von den Dienstgebern der Versicherungsanstalt innerhalb der im § 11 genannten Fristen zu melden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40110462","since":"2008-10-01","amended_by":"BGBl. I Nr. 83/2009"} -->
+<!-- {"label":"§ 13","id":"NOR40206260","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Dienstgeber**
 § 13. (1) Als Dienstgeber im Sinne dieses Bundesgesetzes gilt
@@ -461,7 +461,7 @@ erfasst ist, so ist, wenn ein Anspruch des Beziehers/der Bezieherin der ausländ
 (4) Grundlage für die Bemessung der Beiträge bildet in den Fällen des § 7 Abs. 3 die letzte unmittelbar vor der Karenzierung bestandene Beitragsgrundlage, wobei sich diese jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz erhöht, um den sich der Referenzbetrag nach § 3 Abs. 4 des Gehaltsgesetzes 1956 ändert.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40178548","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 26a","id":"NOR40206261","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Beiträge**
 § 26a. (1) Für jeden in § 26 genannten Versicherten ist ein Beitrag zu entrichten, dessen Höhe mit einem Hundertsatz der Beitragsgrundlage (§ 26), höchstens mit 0,5 v. H. dieser Grundlage, durch die Satzung der Versicherungsanstalt öffentlich Bediensteter festzusetzen ist. Der Hundertsatz darf durch die Satzung nicht höher festgesetzt werden, als dies zur Erfüllung der Aufgaben der Unfallversicherung notwendig ist.
@@ -700,7 +700,7 @@ Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 (5) Ein schriftlicher Bescheid ist nur im Falle der Ablehnung und auch dann nur auf Begehren des Rentenberechtigten zu erteilen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12095518","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
+<!-- {"label":"§ 48","id":"NOR40206262","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Zahlungsempfänger**
 § 48. (1) Leistungen werden an den Anspruchsberechtigten ausgezahlt. Ist der Anspruchsberechtigte minderjährig, so ist die Leistung dem gesetzlichen Vertreter auszuzahlen. Mündige Minderjährige sind jedoch für Leistungen, die ihnen auf Grund ihrer eigenen Versicherung zustehen, selbst empfangsberechtigt. Ist für einen Anspruchsberechtigten ein Sachwalter bestellt, so ist diesem die Leistung auszuzahlen, wenn die Angelegenheiten, mit deren Besorgung er betraut worden ist, die Empfangnahme der Leistung umfassen.
@@ -1305,10 +1305,11 @@ Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 (3) Eine Krankheit, die ihrer Art nach nicht in Anlage 1 zum Allgemeinen Sozialversicherungsgesetz im Sinne des Abs. 1 oder 2 enthalten ist, gilt im Einzelfall als Berufskrankheit, wenn die Versicherungsanstalt auf Grund gesicherter wissenschaftlicher Erkenntnisse feststellt, daß diese Krankheit ausschließlich oder überwiegend durch die Verwendung schädigender Stoffe oder Strahlen bei einer vom Versicherten ausgeübten Beschäftigung oder bei einem Auslandseinsatz (§ 91 Abs. 2) entstanden ist; diese Feststellung bedarf zu ihrer Wirksamkeit der Zustimmung des Bundesministeriums für soziale Verwaltung.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40178555","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 93","id":"NOR40206256","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2018"} -->
 
 **Bemessungsgrundlage**
 § 93. (1) Bemessungsgrundlage ist unbeschadet der Bestimmungen der Abs. 2, 3, 3a und 3b das Gehalt (der sonstige monatliche Bezug) bzw. die Entschädigung des Versicherten im Zeitpunkt des Eintrittes des Versicherungsfalles einschließlich der ruhegenußfähigen (pensionsfähigen) Zulagen, der Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, allfällige Teuerungszulagen und finanzielle Zuwendungen einer (ausgegliederten) Einrichtung, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Pensionsgesetzes 1965. Kürzungen des Gehaltes (des sonstigen monatlichen Bezuges) im Einzelfall auf Grund dienstrechtlicher Vorschriften bleiben außer Betracht.
+(1a) Bei der Ermittlung der Bemessungsgrundlage hat eine Wiedereingliederungsteilzeit außer Betracht zu bleiben.
 (2) Bemessungsgrundlage für die im § 1 Abs. 1 Z. 3 genannten Versicherten ist ihr Dienstbezug im Zeitpunkt des Eintrittes des Versicherungsfalles, soweit dieser nach den Bestimmungen des Bundestheaterpensionsgesetzes, BGBl. Nr. 159/1958, als Ruhegenußermittlungsgrundlage gilt.
 (3) Bemessungsgrundlage für die in § 1 Abs. 1 Z. 10 lit. b, 13 und 15 genannten Versicherten ist der Betrag von 188,95 €.
 (3a) Bemessungsgrundlage für die im § 1 Abs. 1 Z 17, 21 und 22 genannten Versicherten ist ihr Entgelt im Sinne des § 49 ASVG im Monat des Eintrittes des Versicherungsfalles.
