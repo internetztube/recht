@@ -13,7 +13,7 @@ language_status: "official"
 # Fern- und Auswärtsgeschäfte-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40162327","since":"2014-06-13"} -->
+<!-- {"label":"§ 1","id":"NOR40192491","since":"2018-07-01","amended_by":"BGBl. I Nr. 50/2017"} -->
 
 **1. Abschnitt**
 **Allgemeines**
@@ -27,7 +27,7 @@ language_status: "official"
 - 5. über Finanzdienstleistungen,
 - 6. über die Begründung, den Erwerb oder die Übertragung von Eigentum oder anderen Rechten an unbeweglichen Sachen,
 - 7. über den Bau von neuen Gebäuden, erhebliche Umbaumaßnahmen an bestehenden Gebäuden oder die Vermietung von Wohnraum,
-- 8. die in den Geltungsbereich der Richtlinie 90/314/EWG über Pauschalreisen, ABl. Nr. L 158 vom 23.6.1990 S. 59, fallen,
+- 8. über Pauschalreisen im Sinn von Art. 3 Z 2 der Richtlinie (EU) 2015/2302 über Pauschalreisen und verbundene Reiseleistungen, zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2011/83/EU sowie zur Aufhebung der Richtlinie 90/314/EWG, ABl. Nr. L 326 vom 11.12.2015 S. 1,
 - 9. die in den Geltungsbereich der Richtlinie 2008/122/EG über den Schutz der Verbraucher im Hinblick auf bestimmte Aspekte von Teilzeitnutzungsverträgen, Verträgen über langfristige Urlaubsprodukte sowie Wiederverkaufs- und Tauschverträgen, ABl. Nr. L 33 vom 3.2.2009 S. 10, fallen,
 - 10. die vor einem öffentlichen Amtsträger geschlossen werden, der gesetzlich zur Unabhängigkeit und Unparteilichkeit verpflichtet ist und durch umfassende rechtliche Aufklärung sicherzustellen hat, dass der Verbraucher den Vertrag nur aufgrund gründlicher rechtlicher Prüfung und in Kenntnis seiner rechtlichen Tragweite abschließt,
 - 11. über die Lieferung von Lebensmitteln, Getränken oder sonstigen Haushaltsgegenständen des täglichen Bedarfs, die vom Unternehmer im Rahmen häufiger und regelmäßiger Fahrten am Wohnsitz, am Aufenthaltsort oder am Arbeitsplatz des Verbrauchers geliefert werden,
@@ -126,11 +126,12 @@ language_status: "official"
 (4) Die Abs. 1 bis 3 gelten auch für die in § 1 Abs. 2 Z 8 genannten Verträge. Die Regelungen in Abs. 2 zweiter und dritter Satz gelten auch für die in § 1 Abs. 2 Z 2 und 3 genannten Verträge, sofern diese auf die in Abs. 1 angeführte Weise geschlossen werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40162335","since":"2014-06-13"} -->
+<!-- {"label":"§ 9","id":"NOR40192492","since":"2018-07-01","amended_by":"BGBl. I Nr. 50/2017"} -->
 
 **Besondere Erfordernisse bei telefonisch geschlossenen Verträgen**
 § 9. (1) Bei Ferngesprächen mit Verbrauchern, die auf den Abschluss eines Fernabsatzvertrags abzielen, hat der Unternehmer dem Verbraucher zu Beginn des Gesprächs seinen Namen oder seine Firma, gegebenenfalls den Namen der Person, in deren Auftrag er handelt, sowie den geschäftlichen Zweck des Gesprächs offenzulegen.
 (2) Bei einem Fernabsatzvertrag über eine Dienstleistung, der während eines vom Unternehmer eingeleiteten Anrufs ausgehandelt wurde, ist der Verbraucher erst gebunden, wenn der Unternehmer dem Verbraucher eine Bestätigung seines Vertragsanbots auf einem dauerhaften Datenträger zur Verfügung stellt und der Verbraucher dem Unternehmer hierauf eine schriftliche Erklärung über die Annahme dieses Anbots auf einem dauerhaften Datenträger übermittelt.
+(3) Die Abs. 1 und 2 gelten auch für die in § 1 Abs. 2 Z 8 genannten Verträge.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40162336","since":"2014-06-13"} -->
