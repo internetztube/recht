@@ -31,7 +31,7 @@ Die für den allgemeinen Verkehr bestimmten Apotheken (öffentliche Apotheken) s
 (2) Inhaber einer Konzession zum Betrieb einer Apotheke im Sinne dieses Bundesgesetzes oder einer Berechtigung zum Betrieb einer Apotheke in einer anderen Vertragspartei des EWR-Abkommens oder in der Schweiz, Pächter oder Leiter solcher Apotheken dürfen keine andere öffentliche Apotheke im Sinne dieses Bundesgesetzes pachten oder leiten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40179701","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40204981","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **§ 3.**
 **Persönliche Eignung**
@@ -39,7 +39,7 @@ Die für den allgemeinen Verkehr bestimmten Apotheken (öffentliche Apotheken) s
 - 1. die österreichische Staatsbürgerschaft oder die Staatsbürgerschaft einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder die Staatsbürgerschaft der Schweizerischen Eidgenossenschaft,
 - 2. die allgemeine Berufsberechtigung als Apotheker gemäß § 3b,
 - 3. die Leitungsberechtigung auf Grund einer nach Erfüllung des Erfordernisses gemäß Z 2 zurückgelegten fachlichen Tätigkeit der in Abs. 2 bezeichneten Art und Dauer,
-- 4. die volle Geschäftsfähigkeit,
+- 4. Handlungsfähigkeit in allen Belangen im Hinblick auf die Berufsausübung,
 - 5. die Verläßlichkeit mit Beziehung auf den Betrieb einer Apotheke,
 - 6. die gesundheitliche Eignung, die durch ein amtsärztliches Zeugnis nachzuweisen ist und
 - 7. die für die Leitung einer Apotheke erforderlichen Kenntnisse der deutschen Sprache.
