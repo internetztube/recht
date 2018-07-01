@@ -206,11 +206,11 @@ ausgeübt werden.
 (3) Die Einrichtung gemäß § 23 Abs. 1 kann im Einvernehmen mit dem Sanitäter einen anderen als den in Abs. 1 genannten Stichtag festsetzen, sofern die Voraussetzungen gemäß § 14 Abs. 2 Z 1 und 2 vor Ablauf der Zweijahresfrist nachgewiesen werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40078484","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 16","id":"NOR40204912","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Voraussetzungen**
 § 16. (1) Zur Ausübung von Tätigkeiten des Sanitäters sind Personen berechtigt, die
-- 1. eigenberechtigt sind,
+- 1. handlungsfähig in allen Belangen im Hinblick auf die Berufsausübung sind,
 - 2. die für die Erfüllung der Pflichten des Sanitäters erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit besitzen,
 - 3. über die erforderlichen Sprachkenntnisse verfügen,
 - 4. einen Qualifikationsnachweis (§§ 17 bis 21) erbringen,
@@ -355,7 +355,7 @@ sofern die Aufsicht durch einen Notarzt oder einen sonstigen fachlich geeigneten
 (4) Der Bundesminister für soziale Sicherheit und Generationen hat nähere Bestimmungen über Form und Inhalt der Berufs- und Tätigkeitsausweise und der Fortbildungspässe durch Verordnung festzulegen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40179794","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 25","id":"NOR40204913","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Entziehung der Berufs- bzw. Tätigkeitsberechtigung**
 § 25. (1) Die Berechtigung zur Ausübung des Berufs bzw. von Tätigkeiten des Sanitäters ist durch die
@@ -376,6 +376,16 @@ in Österreich zuständige Bezirksverwaltungsbehörde wieder zu erteilen.
 - 2. den Landeshauptmännern und
 - 3. dem Bundesminister für soziale Sicherheit und Generationen nachrichtlich zur Kenntnis zu bringen.
 (5) Der Bundesminister für Gesundheit hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiedererteilung gemäß Abs. 3 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+(6) Im Falle eines Strafverfahrens gegen einen Berufsangehörigen haben
+- 1. die Staatsanwaltschaften über den Beginn und die Beendigung des Ermittlungsverfahrens und
+- 2. die Strafgerichte über
+  - a) die Verhängung und Aufhebung der Untersuchungshaft sowie
+  - b) die Beendigung eines Hauptverfahrens nach der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, unter Anschluss der das Verfahren abschließenden Entscheidung
+die gemäß Abs. 1 zuständige Bezirksverwaltungsbehörde zu verständigen.
+(7) Die Gerichte sind verpflichtet, die gemäß Abs. 1 zuständige Bezirksverwaltungsbehörde über
+- 1. die Bestellung einer gerichtlichen Erwachsenenvertretung und
+- 2. die Eintragung einer gewählten oder gesetzlichen Erwachsenenvertretung in das Österreichische Zentrale Vertretungsverzeichnis
+für einen Berufsangehörigen zu verständigen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40078486","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
