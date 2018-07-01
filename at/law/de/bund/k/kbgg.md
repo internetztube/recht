@@ -25,12 +25,12 @@ language_status: "official"
 Der Bezug von pauschalem Kinderbetreuungsgeld als Konto schließt einen Bezug von Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens aus und umgekehrt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40182306","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40213396","since":"2018-07-01","amended_by":"BGBl. I Nr. 24/2019"} -->
 
 **Abschnitt 2**
 **Pauschales Kinderbetreuungsgeld als Konto**
 **Anspruchsberechtigung**
-§ 2. (1) Anspruch auf Kinderbetreuungsgeld hat ein Elternteil (Adoptivelternteil, Pflegeelternteil) für sein Kind (Adoptivkind, Pflegekind), sofern
+§ 2. (1) Anspruch auf Kinderbetreuungsgeld hat ein Elternteil (Adoptivelternteil, Pflegeelternteil) für sein Kind (Adoptivkind, Pflegekind) bzw. eine Krisenpflegeperson für ein Krisenpflegekind, sofern
 - 1. für dieses Kind Anspruch auf Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, besteht und Familienbeihilfe für dieses Kind tatsächlich bezogen wird,
 - 2. der Elternteil mit diesem Kind im gemeinsamen Haushalt lebt,
 - 3. der Gesamtbetrag der maßgeblichen Einkünfte (§ 8 Abs. 1) des Elternteiles im Kalenderjahr den absoluten Grenzbetrag von 16.200 € oder den höheren individuellen Grenzbetrag nach § 8b nicht übersteigt,
@@ -44,10 +44,16 @@ Für nachgeborene Kinder wird das Kinderbetreuungsgeld rückwirkend gewährt. Gl
 (3) In Zweifelsfällen hat das Vorrecht auf Kinderbetreuungsgeld derjenige Elternteil, der die Betreuung des Kindes, für das Kinderbetreuungsgeld bezogen wird, überwiegend durchführt.
 (4) Bei Mehrlingsgeburten gebührt Kinderbetreuungsgeld gemäß § 3a nur, wenn die Anspruchsvoraussetzungen nach diesem Bundesgesetz für jedes Mehrlingskind erfüllt sind.
 (5) Auf den Anspruch auf Kinderbetreuungsgeld kann verzichtet werden, wodurch sich der Anspruchszeitraum (§ 8) um den Zeitraum des Verzichts verkürzt. Ein Verzicht ist nur für ganze Kalendermonate möglich. Zeitpunkt und Dauer müssen im Vorhinein bekanntgegeben werden. Der Verzicht kann widerrufen werden. Ein Widerruf ist nur für ganze Kalendermonate und maximal für 182 Tage rückwirkend möglich.
-(6) Ein gemeinsamer Haushalt im Sinne dieses Gesetzes liegt nur dann vor, wenn der Elternteil und das Kind in einer dauerhaften Wohn- und Wirtschaftsgemeinschaft an derselben Wohnadresse leben und beide an dieser Adresse auch hauptwohnsitzlich gemeldet sind. Eine höchstens bis zu 10 Tagen verspätet erfolgte Hauptwohnsitzmeldung des Kindes an dieser Wohnadresse schadet nicht. Der gemeinsame Haushalt gilt bei mehr als 91-tägiger tatsächlicher oder voraussichtlicher Dauer einer Abwesenheit des Elternteiles oder des Kindes jedenfalls als aufgelöst. Bei einem 91 Tage übersteigenden Krankenhausaufenthalt des Kindes wird ausnahmsweise bei persönlicher Pflege und Betreuung des Kindes durch diesen Elternteil im Mindestausmaß von durchschnittlich vier Stunden täglich der gemeinsame Haushalt des Kindes mit diesem Elternteil im Sinne dieses Absatzes angenommen.
+(6) Ein gemeinsamer Haushalt im Sinne dieses Gesetzes liegt nur dann vor, wenn der Elternteil und das Kind in einer dauerhaften (mindestens 91 Tage durchgehend) Wohn- und Wirtschaftsgemeinschaft an derselben Wohnadresse leben und beide an dieser Adresse auch hauptwohnsitzlich gemeldet sind. Eine höchstens bis zu 10 Tage verspätet (§ 3 Abs. 1 MeldeG) erfolgte Hauptwohnsitzmeldung des Kindes an dieser Wohnadresse schadet nicht. Der gemeinsame Haushalt gilt bei mehr als 91-tägiger tatsächlicher oder voraussichtlicher Dauer einer Abwesenheit des Elternteiles oder des Kindes als aufgelöst. Bei einem 91 Tage übersteigenden Krankenhausaufenthalt des Kindes wird bei persönlicher Pflege und Betreuung des Kindes durch diesen Elternteil im Mindestausmaß von durchschnittlich vier Stunden täglich ausnahmsweise der gemeinsame Haushalt des Kindes mit diesem Elternteil im Sinne dieses Absatzes angenommen. Eine Krisenpflegeperson hat unabhängig davon, dass nie eine dauerhafte Wohn- und Wirtschaftsgemeinschaft mit dem Krisenpflegekind vorliegt, Anspruch auf Kinderbetreuungsgeld für dieses Krisenpflegekind, sofern sie es mindestens 91 Tage durchgehend in einer Wohn- und Wirtschaftsgemeinschaft betreut.
 (7) Der Anspruch eines Elternteiles auf Kinderbetreuungsgeld für ein Kind reduziert sich um den Anspruch dieses Elternteiles auf den Familienzeitbonus für Väter nach dem Familienzeitbonusgesetz (FamZeitbG), BGBl. I Nr. 53/2016, und vergleichbare Leistungen nach anderen in- oder ausländischen Rechtsvorschriften.
 (8) Bei getrennt lebenden Eltern muss der antragstellende Elternteil, der mit dem Kind im gemeinsamen Haushalt lebt, obsorgeberechtigt sein und die Anspruchsvoraussetzung nach Abs. 1 Z 1 in eigener Person erfüllen.
 (9) Als Tage im Sinne dieses Bundesgesetzes sind Kalendertage zu verstehen.
+
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40213399","since":"2018-07-01","amended_by":"BGBl. I Nr. 24/2019"} -->
+
+§ 2a. (1) Krisenpflegepersonen im Sinne dieses Bundesgesetzes sind Personen, die im Auftrag des zuständigen Kinder- und Jugendhilfeträgers ausgebildet und von diesem mit der vorübergehenden Pflege und Erziehung eines Kindes für die Dauer der Gefährdungsabklärung betraut wurden. Krisenpflegepersonen sind keine Pflegeeltern im Sinne dieses Gesetzes, die auf Pflegeeltern anzuwendenden Bestimmungen sind jedoch auf Krisenpflegepersonen sinngemäß anzuwenden, es sei denn, dieses Gesetz sieht abweichende Bestimmungen für Krisenpflegepersonen vor.
+(2) Krisenpflegekinder im Sinne dieses Bundesgesetzes sind Kinder, die aufgrund einer akut gefährdenden Lebenssituation kurzfristig von Krisenpflegepersonen betreut werden. Krisenpflegekinder sind keine Pflegekinder im Sinne dieses Gesetzes, die auf Pflegekinder anzuwendenden Bestimmungen sind jedoch auf Krisenpflegekinder sinngemäß anzuwenden, es sei denn, dieses Gesetz sieht abweichende Bestimmungen für Krisenpflegekinder vor.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40182274","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
@@ -390,11 +396,11 @@ Dabei sind die §§ 72 bis 74 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl.
 (7) Die Ausstellung von Bescheiden über Rückforderungen von Leistungen nach diesem Bundesgesetz ist nur binnen 7 Jahren, gerechnet ab Ablauf des Kalenderjahres, in welchem diese Leistungen zu Unrecht bezogen wurden, zulässig. Ein Bescheid über eine Rückforderung tritt nach Ablauf von 3 Jahren ab dem Eintritt der Rechtskraft außer Kraft, wenn er bis zu diesem Zeitpunkt nicht vollzogen wurde; § 68 Abs. 2 ASVG zweiter und dritter Satz gelten sinngemäß. Das Recht auf Berichtigung (§ 30) der vorläufigen Auszahlung gemäß § 33 Abs. 5 mangels Vorliegen eines erlassenen Einkommensteuerbescheides für das betreffende Kalenderjahr sowie das Recht auf Berichtigung aufgrund Abänderungen und Aufhebungen des Einkommensteuerbescheides nach § 24a Abs. 2 verjähren nach Ablauf von 3 Jahren ab Bezugsbeginn.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40182297","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 32","id":"NOR40213397","since":"2018-07-01","amended_by":"BGBl. I Nr. 24/2019"} -->
 
 **Mitwirkungspflichten**
-§ 32. (1) Der Antragsteller und der andere Elternteil haben bei der Feststellung des für den Anspruch auf Leistungen nach diesem Bundesgesetz maßgeblichen Sachverhaltes mitzuwirken.
-(2) Dienstgeber (§ 35 ASVG, § 13 B-KUVG) und sonstige meldepflichtige Personen und Stellen (§ 36 ASVG) sind verpflichtet, den Krankenversicherungsträgern alle für den Vollzug dieses Bundesgesetzes erforderlichen Auskünfte zu erteilen.
+§ 32. (1) Der Antragsteller, der andere Elternteil sowie der mit dem Antragsteller im gemeinsamen Haushalt lebende Partner haben bei der Feststellung des für den Anspruch auf Leistungen nach diesem Bundesgesetz maßgeblichen Sachverhaltes mitzuwirken.
+(2) Dienstgeber (§ 35 ASVG, § 13 B-KUVG) und sonstige meldepflichtige Personen und Stellen (§ 36 ASVG) sowie der zuständige Kinder- und Jugendhilfeträger sind verpflichtet, den Krankenversicherungsträgern alle für den Vollzug dieses Bundesgesetzes erforderlichen Auskünfte zu erteilen.
 (3) Wer seinen Mitteilungs- oder Mitwirkungspflichten (§ 29, § 32 Abs. 1 und 2) trotz Aufforderung nicht oder nicht gehörig nachkommt, kann zum Ersatz der dadurch ausgelösten Verwaltungs- und Verfahrenskosten (§ 77 Abs. 3 ASGG) dem Krankenversicherungsträger gegenüber verpflichtet werden.
 (4) Kommt der antragstellende Elternteil trotz zweimaliger, schriftlicher Aufforderung seinen persönlichen Mitwirkungs- oder Mitteilungspflichten nicht nach und wird hierdurch die Aufklärung des Sachverhalts erheblich erschwert oder verhindert, kann der Krankenversicherungsträger den Leistungsanspruch ohne weitere Ermittlungen ablehnen. Dieser Elternteil kann einen neuen Antrag stellen, der jedoch nur dann nicht sofort zurückgewiesen wird, wenn gleichzeitig mit der Antragstellung die Mitwirkungs- und Meldepflichten in vollem Umfang erfüllt werden; § 4 Abs. 2 gilt auch für den neuen Antrag.
 
