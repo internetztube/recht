@@ -161,11 +161,8 @@ Die Ehe wird durch gerichtliches Urteil aufgehoben. Sie ist mit der Rechtskraft 
 <!-- {"label":"§ 35","id":"NOR40192564","since":"2018-07-01"} -->
 
 **II. Aufhebungsgründe**
-**§ 35**
-**Mangel der Einwilligung des gesetzlichen Vertreters**
-(1) Ein Ehegatte kann Aufhebung der Ehe begehren, wenn er zur Zeit der Eheschließung oder im Falle des § 22 Abs. 2 zur Zeit der Bestätigung in der Geschäftsfähigkeit beschränkt war und sein gesetzlicher Vertreter nicht die Einwilligung zur Eheschließung oder zur Bestätigung erteilt hatte. Solange der Ehegatte in der Geschäftsfähigkeit beschränkt ist, kann nur sein gesetzlicher Vertreter die Aufhebung der Ehe begehren.
-(2) Die Aufhebung ist ausgeschlossen, wenn der gesetzliche Vertreter die Ehe genehmigt oder der Ehegatte, nachdem er unbeschränkt geschäftsfähig geworden ist, zu erkennen gegeben hat, daß er die Ehe fortsetzen will.
-(3) Verweigert der gesetzliche Vertreter die Genehmigung ohne triftige Gründe, so kann das Pflegschaftsgericht sie auf Antrag eines Ehegatten ersetzen.
+**Mangel der Zustimmung des gesetzlichen Vertreters**
+§ 35. Ein Ehegatte kann die Aufhebung der Ehe begehren, wenn er zur Zeit der Eheschließung minderjährig war und sein gesetzlicher Vertreter nicht die Zustimmung zur Eheschließung erteilt hat, außer es hat dieser oder der Ehegatte nach Erlangung der Volljährigkeit nachträglich zugestimmt oder das Gericht die verweigerte nachträgliche Zustimmung des gesetzlichen Vertreters ersetzt.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12024765","since":"1938-08-01"} -->
