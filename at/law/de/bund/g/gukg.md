@@ -812,9 +812,14 @@ aufgenommen werden.
 (8) Die Dienstleistungserbringer
 - 1. unterliegen bei Erbringung der Dienstleistung den für in Österreich zur Berufsausübung berechtigte Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege geltenden Berufspflichten und
 - 2. haben die Dienstleistung unter der entsprechenden Berufsbezeichnung gemäß § 12 zu erbringen.
-(9) Personen, die in Österreich den gehobenen Dienst für Gesundheits- und Krankenpflege rechtmäßig ausüben, hat die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde zum Zweck der vorübergehenden Dienstleistungserbringung in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft auf Antrag eine Bescheinigung darüber auszustellen, dass
-- 1. der Betreffende den gehobenen Dienst für Gesundheits- und Krankenpflege in Österreich rechtmäßig ausübt und
-- 2. ihm die Berechtigung zur Berufsausübung zum Zeitpunkt der Ausstellung der Bescheinigung nicht entzogen ist.
+(9) Der Landeshauptmann hat die Gesundheit Österreich GmbH über die gemäß Abs. 2 gemeldeten Personen innerhalb von zwei Wochen nach Abschluss des Verfahrens unter Anführung folgender Daten des Dienstleistungserbringers zu benachrichtigen:
+- 1. Vor- und Familiennamen, gegebenenfalls Geburtsname,
+- 2. allfällige akademische Grade,
+- 3. Geschlecht,
+- 4. Geburtsdatum,
+- 5. Geburtsort,
+- 6. Staatsangehörigkeit,
+- 7. Ausbildungsabschluss im gehobenen Dienst für Gesundheits- und Krankenpflege.
 
 ## § 39a
 <!-- {"label":"§ 39a","id":"NOR40185078","since":"2018-07-01","amended_by":"BGBl. I Nr. 87/2016"} -->
