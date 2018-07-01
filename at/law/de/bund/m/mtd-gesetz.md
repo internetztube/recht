@@ -92,15 +92,15 @@ unter Einhaltung der DSGVO und des DSG zu übermitteln.
 (7) Der orthoptische Dienst umfaßt die eigenverantwortliche Ausführung von vorbeugenden Maßnahmen sowie die Untersuchung, Befunderhebung und Behandlung von Sehstörungen, Schielen, Schwachsichtigkeit und Bewegungsstörungen der Augen nach ärztlicher Anordnung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40179743","since":"2016-06-01","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40204900","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Berufsberechtigung**
 § 3. (1) Zur berufsmäßigen Ausübung eines bestimmten in diesem Bundesgesetz geregelten gehobenen medizinisch-technischen Dienstes ist berechtigt, wer
-- 1. eigenberechtigt ist,
+- 1. handlungsfähig in allen Belangen im Hinblick auf die Berufsausübung ist,
 - 2. die für die Erfüllung der Berufspflichten notwendige gesundheitliche Eignung und Vertrauenswürdigkeit besitzt,
 - 3. eine Ausbildung an einer medizinisch-technischen Akademie für den entsprechenden gehobenen medizinisch-technischen Dienst erfolgreich absolviert sowie die kommissionelle Diplomprüfung erfolgreich abgelegt hat und dem hierüber ein Diplom ausgestellt wurde,
 - 4. über die für die Berufsausübung notwendigen Sprachkenntnisse verfügt und
-- 5. in das Gesundheitsberuferegister gemäß Gesundheitsberuferegister-Gesetz, BGBl. I Nr. xx/201x, eingetragen ist.
+- 5. in das Gesundheitsberuferegister gemäß Gesundheitsberuferegister-Gesetz (GBRG), BGBl. I Nr. 87/2016, eingetragen ist.
 (2) Nicht vertrauenswürdig ist, wer insbesondere
 - 1. wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe verurteilt wurde, solange die Verurteilung nicht getilgt ist und
 - 2. wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen strafbaren Handlung bei Ausübung des gehobenen medizinisch-technischen Dienstes zu befürchten ist.
@@ -130,7 +130,7 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 (4) Personen, die zur Ausübung des radiologisch-technischen Dienstes berechtigt sind, sind befugt, nach Maßgabe der ärztlichen Anordnung die angeordneten Tätigkeiten an Angehörige der Röntgenassistenz oder in Ausbildung zur Röntgenassistenz stehende Personen gemäß Medizinische Assistenzberufe-Gesetz weiterdelegieren und die Aufsicht über deren Durchführung wahrnehmen.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40192694","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 6b","id":"NOR40192698","since":"2018-07-01"} -->
 
 **EWR-Anerkennung**
 § 6b. (1) Der (Die) Bundesminister(in) für Gesundheit hat von einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft ausgestellte Qualifikationsnachweise in einem gehobenen medizinisch-technischen Dienst, auf Antrag als Qualifikationsnachweis im entsprechenden gehobenen medizinisch-technischen Dienst anzuerkennen, sofern die erworbene Berufsqualifikation der entsprechenden österreichischen Ausbildung gleichwertig ist.
@@ -142,8 +142,7 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 (6) Der (Die) Antragsteller(in) hat
 - 1. einen Nachweis der Staatsangehörigkeit,
 - 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
-- 3. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen gesundheitlichen Eignung,
-- 4. einen Nachweis der für die Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit,
+(Anm.: Z 3 und 4 aufgehoben durch BGBl. I Nr. 54/2017)
 - 4a. eine Bescheinigung der zuständigen Behörde des Herkunftstaats, dass die Berufsausübung nicht vorübergehend oder endgültig untersagt wurde, und
 - 5. einen Nachweis eines Wohnsitzes oder eines (einer) Zustellungsbevollmächtigten in Österreich
 vorzulegen. Über eine Änderung des Wohnsitzes oder des (der) Zustellungsbevollmächtigten (Z 5) hat der (die) Antragsteller(in) die Behörde umgehend zu benachrichtigen.
@@ -196,11 +195,11 @@ zu beurteilen. Ein Anpassungslehrgang oder eine Eignungsprüfung, der bzw. die m
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 185/2013)
 
 ## § 6f
-<!-- {"label":"§ 6f","id":"NOR40179756","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 6f","id":"NOR40185268","since":"2018-07-01"} -->
 
 **EWR-Anerkennung – Europäischer Berufsausweis**
 § 6f. (1) Der (Die) Bundesminister(in) für Gesundheit hat auf Antrag eine EWR-Anerkennung eines Qualifikationsnachweises im physiotherapeutischen Dienst im Wege des Europäischen Berufsausweises nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2005/983 durchzuführen.
-(2) Für Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die in Österreich den physiotherapeutischen Dienst rechtmäßig ausüben bzw. in Österreich einen Qualifikationsnachweis im physiotherapeutischen Dienst erworben haben und eine EWR-Anerkennung in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft im Wege des Europäischen Berufsausweises elektronisch beantragen, sind vom (von der) Landeshauptmann (Landeshauptfrau) die für den Herkunftstaat nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zugewiesenen Aufgaben durchzuführen.
+(2) Für Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die in Österreich den physiotherapeutischen Dienst rechtmäßig ausüben bzw. in Österreich einen Qualifikationsnachweis im physiotherapeutischen Dienst erworben haben und eine EWR-Anerkennung in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft im Wege des Europäischen Berufsausweises elektronisch beantragen, sind von der Registrierungsbehörde gemäß § 4 GBRG die für den Herkunftstaat nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zugewiesenen Aufgaben durchzuführen.
 (3) Der (Die) Bundesminister(in) für Gesundheit kann durch Verordnung nähere Bestimmungen über das Verfahren gemäß Abs. 1 und 2 festlegen.
 
 ## § 6g
@@ -223,17 +222,11 @@ zu beurteilen. Ein Anpassungslehrgang oder eine Eignungsprüfung, der bzw. die m
 § 7. Die Berufsausübung der gehobenen medizinisch-technischen Dienste besteht in der eigenverantwortlichen Ausübung der im jeweiligen Berufsbild gemäß § 2 umschriebenen Tätigkeiten, unabhängig davon, ob diese Tätigkeiten freiberuflich oder im Rahmen eines Arbeitsverhältnisses ausgeführt werden.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40150071","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 7a","id":"NOR40185269","since":"2018-07-01"} -->
 
 **Freiberufliche Berufsausübung**
-§ 7a. (1) Die freiberufliche Berufsausübung hat persönlich und unmittelbar zu erfolgen. Die freiberufliche Berufsausübung darf auch in Zusammenarbeit mit anderen gehobenen medizinisch-technischen Diensten oder sonstigen Angehörigen von Gesundheitsberufen erfolgen.
-(2) Die beabsichtigte Aufnahme einer freiberuflichen Ausübung der gehobenen medizinisch-technischen Dienste ist der auf Grund des in Aussicht genommenen Berufssitzes zuständigen Bezirksverwaltungsbehörde zu melden, wobei folgende Unterlagen vorzulegen sind:
-- 1. ein Qualifikationsnachweis gemäß § 3 Abs. 1 Z 3 oder Abs. 3,
-- 2. eine Strafregisterbescheinigung oder bei EWR-Staatsangehörigen ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates, die bzw. der nicht älter als drei Monate ist, und
-- 3. ein ärztliches Zeugnis über die gesundheitliche Eignung, das nicht älter als drei Monate ist.
-(3) Anlässlich der Meldung gemäß Abs. 2 hat die Bezirksverwaltungsbehörde das Vorliegen der Voraussetzungen für die Berufsausübung zu prüfen und die freiberufliche Berufsausübung unverzüglich, längstens binnen drei Monaten, zu untersagen, sofern eine oder mehrere Voraussetzungen nicht vorliegen. Im Falle der Untersagung der freiberuflichen Berufsausübung ist unverzüglich ein Verfahren betreffend die Entziehung der Berufsberechtigung gemäß § 12 einzuleiten.
-(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
-(5) Die freiberufliche Tätigkeit darf aufgenommen werden, sobald die Meldung gemäß Abs. 2 bei der Bezirksverwaltungsbehörde eingelangt ist.
+§ 7a. Die freiberufliche Berufsausübung hat persönlich und unmittelbar zu erfolgen. Die freiberufliche Berufsausübung darf auch in Zusammenarbeit mit anderen gehobenen medizinisch-technischen Diensten oder sonstigen Angehörigen von Gesundheitsberufen erfolgen.
+(Anm.: Abs. 2 bis 5 aufgehoben durch BGBl. I Nr. 87/2016)
 
 ## § 7b
 <!-- {"label":"§ 7b","id":"NOR40155783","since":"2013-10-25"} -->
@@ -248,19 +241,19 @@ zu informieren. Im Rahmen der Aufklärung über die Kosten der Behandlung ist in
 (3) Nach erbrachter Leistung hat der (die) Angehörige des gehobenen medizinisch-technischen Dienstes, sofern die Leistung nicht direkt mit einem inländischen Träger der Sozialversicherung oder der Krankenfürsorge oder mit einem sonstigen Kostenträger verrechnet wird, eine klare Rechnung über diese auszustellen, die den Anforderungen für eine steuerliche Geltendmachung und Erstattung genügt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40097354","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 8","id":"NOR40185270","since":"2018-07-01"} -->
 
 **Berufssitz**
 § 8. (1) Berufssitz ist der Ort, an dem oder von dem aus eine freiberufliche Tätigkeit regelmäßig ausgeübt wird.
 (2) Jede(r) freiberuflich tätige Angehörige eines gehobenen medizinisch-technischen Dienstes hat mindestens einen Berufssitz in Österreich zu bestimmen.
-(3) Jeder Berufssitz, dessen Änderung und Auflassung ist der Bezirksverwaltungsbehörde anzuzeigen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 87/2016)
 (4) Die freiberufliche Ausübung eines gehobenen medizinisch-technischen Dienstes ohne Berufssitz ist verboten.
 (5) Der Berufssitz ist von den Angehörigen des gehobenen medizinisch-technischen Dienstes in einem solchen Zustand zu halten, dass er den hygienischen Anforderungen entspricht. Der Amtsarzt der Bezirksverwaltungsbehörde hat den Berufssitz zu überprüfen, dies insbesondere wenn Umstände vorliegen, die die Annahme rechtfertigen, dass dieser den hygienischen Anforderungen nicht entspricht. Entspricht der Berufssitz nicht den hygienischen Anforderungen, ist die Behebung der Mängel innerhalb einer angemessenen Frist aufzutragen.
 (6) Kommt bei der Überprüfung gemäß Abs. 6 zu Tage, dass Missstände vorliegen, die für das Leben oder die Gesundheit von Patienten eine Gefahr mit sich bringen, ist die Sperre des Berufssitzes bis zur Behebung dieser Missstände durch die Bezirksverwaltungsbehörde zu verfügen.
 (7) Für die vorübergehende Erbringung von Dienstleistungen in einem gehobenen medizinisch-technischen Dienst gemäß § 8a ist die Begründung eines Berufssitzes in Österreich nicht erforderlich.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40191127","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 8a","id":"NOR40191128","since":"2018-07-01"} -->
 
 **Vorübergehende Erbringung von Dienstleistungen**
 § 8a. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die einen gehobenen medizinisch-technischen Dienst in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, sind berechtigt, von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs vorübergehend Dienstleistungen des entsprechenden gehobenen medizinisch-technischen Dienstes in Österreich zu erbringen.
@@ -277,19 +270,21 @@ zu informieren. Im Rahmen der Aufklärung über die Kosten der Behandlung ist in
 (8) Dienstleistungserbringer(innen)
 - 1. unterliegen bei Erbringung der Dienstleistung den für in Österreich zur Berufsausübung berechtigte Angehörigen der gehobenen medizinisch-technischen Dienste geltenden Berufspflichten und
 - 2. haben die Dienstleistung unter der Berufsbezeichnung gemäß § 10 zu erbringen.
-(9) Der (Die) Landeshauptmann(-frau) hat die Bundesarbeitskammer über die gemäß Abs. 2 gemeldeten Personen innerhalb von zwei Wochen nach Abschluss des Verfahrens unter Anführung folgender Daten des Dienstleistungserbringers zu benachrichtigen:
+(9) Der (Die) Landeshauptmann (Landeshauptfrau) hat die Gesundheit Österreich GmbH über die gemäß Abs. 2 gemeldeten Personen innerhalb von zwei Wochen nach Abschluss des Verfahrens unter Anführung folgender Daten des Dienstleistungserbringers zu benachrichtigen:
 - 1. Vor- und Familiennamen, gegebenenfalls Geburtsname,
 - 2. allfällige akademische Grade,
-- 3. Geburtsdatum und Geburtsort,
-- 4. Staatsangehörigkeit,
-- 5. Nachweis der abgeschlossenen Berufsausbildung.
+- 3. Geschlecht,
+- 4. Geburtsdatum,
+- 5. Geburtsort,
+- 6. Staatsangehörigkeit,
+- 7. Ausbildungsabschluss im jeweiligen gehobenen medizinisch-technischen Dienst.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40179758","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 8b","id":"NOR40185272","since":"2018-07-01"} -->
 
 **Vorübergehende Erbringung von Dienstleistungen – Europäischer Berufsausweis**
 § 8b. (1) Der (Die) Landeshauptmann (Landeshauptfrau) hat auf Antrag das Verfahren betreffend die vorübergehende Dienstleistungserbringung gemäß § 8a im physiotherapeutischen Dienst im Wege des Europäischen Berufsausweises nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 durchzuführen.
-(2) Für Personen, die in Österreich den physiotherapeutischen Dienst rechtmäßig ausüben und in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft im Wege des Europäischen Berufsausweises die vorübergehende Dienstleistungserbringung elektronisch beantragen, sind vom (von der) Landeshauptmann (Landeshauptfrau) die für den Herkunftstaat nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zugewiesenen Aufgaben durchzuführen.
+(2) Für Personen, die in Österreich den physiotherapeutischen Dienst rechtmäßig ausüben und in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft im Wege des Europäischen Berufsausweises die vorübergehende Dienstleistungserbringung elektronisch beantragen, sind von der Registrierungsbehörde gemäß § 4 GBRG die für den Herkunftstaat nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zugewiesenen Aufgaben durchzuführen.
 (3) Der (Die) Bundesminister(in) für Gesundheit kann durch Verordnung nähere Bestimmungen über das Verfahren gemäß Abs. 1 und 2 festlegen.
 
 ## § 8c
@@ -379,13 +374,22 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 60 
 (3) Der (Die) Bundesminister(in) für Gesundheit und Frauen kann durch Verordnung Richtlinien über die Anerkennung von Fortbildungen unter Bedachtnahme auf die vom MTD-Beirat erarbeiteten Standards erlassen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40179750","since":"2016-06-01","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 12","id":"NOR40204901","since":"2018-07-01"} -->
 
 **Entziehung der Berufsberechtigung**
 § 12. (1) Die auf Grund des Berufssitzes oder Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Ausübung des gehobenen medizinisch-technischen Dienstes zu entziehen, wenn eine der in § 3 und § 6b genannten Voraussetzungen bereits anfänglich nicht gegeben war oder nachträglich weggefallen ist.
-(2) Über die Entziehung der Berufsberechtigung gemäß Abs. 1 sind die Landeshauptmänner und die Bundesarbeitskammer zu benachrichtigen.
-(3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung gemäß Abs. 1 entzogen wurde, keine Bedenken mehr, ist auf Antrag die Berufsberechtigung durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die Landeshauptmänner und die Bundesarbeitskammer sind zu benachrichtigen.
-(4) Der (Die) Bundesminister(in) für Gesundheit hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiedererteilung gemäß Abs. 3 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der (die) Berufsangehörige schriftlich zu unterrichten, der (die) eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+(2) Über die Entziehung der Berufsberechtigung gemäß Abs. 1 sind die Landeshauptmänner (Landeshauptfrauen) und die Gesundheit Österreich GmbH zu benachrichtigen.
+(3) Bestehen gegen die Wiederaufnahme der Berufsausübung durch Personen, deren Berechtigung gemäß Abs. 1 entzogen wurde, keine Bedenken mehr, ist auf Antrag die Berufsberechtigung durch die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die Landeshauptmänner (Landeshauptfrauen) und die Gesundheit Österreich GmbH sind zu benachrichtigen.
+(4) Im Falle eines Strafverfahrens gegen einen (eine) Berufsangehörige(n) haben
+- 1. die Staatsanwaltschaften über den Beginn und die Beendigung des Ermittlungsverfahrens und
+- 2. die Strafgerichte über
+  - a) die Verhängung und Aufhebung der Untersuchungshaft sowie
+  - b) die Beendigung eines Hauptverfahrens nach der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, unter Anschluss der das Verfahren abschließenden Entscheidung
+die gemäß Abs. 1 zuständige Bezirksverwaltungsbehörde zu verständigen.
+(5) Die Gerichte sind verpflichtet, die gemäß Abs. 1 zuständige Bezirksverwaltungsbehörde über
+- 1. die Bestellung einer gerichtlichen Erwachsenenvertretung und
+- 2. die Eintragung einer gewählten oder gesetzlichen Erwachsenenvertretung in das Österreichische Zentrale Vertretungsverzeichnis
+für einen (eine) Berufsangehörige(n) zu verständigen.
 
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR40192695","since":"2017-04-25"} -->
@@ -810,13 +814,11 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 § 34b. Ausbildungen an medizinisch-technischen Akademien, die vor dem 1. Jänner 2019 begonnen werden, sind nach den vor diesem Zeitpunkt geltenden Bestimmungen fortzusetzen und abzuschließen.
 
 ## § 34c
-<!-- {"label":"§ 34c","id":"NOR40193201","since":"2017-04-25","amended_by":"BGBl. I Nr. 87/2016"} -->
+<!-- {"label":"§ 34c","id":"NOR40192699","since":"2018-07-01"} -->
 
-§ 34c. (1) Personen, die am 1. Jänner 2018 zur Berufsausübung in einem gehobenen medizinisch-technischen Dienst nach den Bestimmungen dieses Bundesgesetzes berechtigt sind, haben sich bis 31. Dezember 2018 bei der Registrierungsbehörde gemäß § 4 GBRG registrieren zu lassen.
-(2) Berufsausweise gemäß § 5 in der Fassung vor der Novelle BGBl. I Nr. 185/2013, die Angehörigen der gehobenen medizinisch-technischen Dienste vor dem 1. Juni 2016 ausgestellt wurden, verlieren mit Ausstellung eines Berufsausweises nach dem Gesundheitsberuferegister-Gesetz, spätestens aber mit Ablauf des 31. März 2019, ihre Gültigkeit.
-______________
-(Anm.: Es wird davon ausgegangen, dass der Gesetzgeber nicht wie in der Novellierungsanordnung ausgedrückt, § 34c nach § 34b einfügen, sondern § 34c idF BGBl. I Nr. 33/2015 ersetzen wollte.
-Diese Fassung ergibt sich aus dem Fehlen eines Inkrafttretensdatums in § 36 Abs. 21 idF BGBl. I Nr. 54/2017, dürfte jedoch nicht der gesetzgeberischen Absicht entsprechen, vgl. Erläuterungen zu den Parlamentarischen Materialien.)
+**Übergangsbestimmung zum Gesundheitsberuferegister-Gesetz**
+§ 34c. (1) Personen, die am 1. Juli 2018 zur Berufsausübung in einem gehobenen medizinisch-technischen Dienst nach den Bestimmungen dieses Bundesgesetzes berechtigt sind, haben sich bis 30. Juni 2019 bei der Registrierungsbehörde gemäß § 4 GBRG registrieren zu lassen.
+(2) Berufsausweise gemäß § 5 in der Fassung vor der Novelle BGBl. I Nr. 185/2013, die Angehörigen der gehobenen medizinisch-technischen Dienste vor dem 1. Juni 2016 ausgestellt wurden, verlieren mit Ausstellung eines Berufsausweises nach dem Gesundheitsberuferegister-Gesetz, spätestens aber mit Ablauf des 31. Dezember 2019, ihre Gültigkeit.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40155791","since":"2014-01-01"} -->
