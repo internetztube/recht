@@ -182,12 +182,12 @@ language_status: "official"
 - 5. medizinische Gutachten.
 
 ## § 13d
-<!-- {"label":"§ 13d","id":"NOR40202317","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 13d","id":"NOR40205183","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Bestellung des Behindertenanwalts**
 § 13d. (1) Der Behindertenanwalt ist auf die Dauer von vier Jahren zu bestellen. Eine Wiederbestellung ist zulässig. Nach Ablauf der vierjährigen Funktionsperiode hat der amtierende Behindertenanwalt die Geschäfte so lange weiterzuführen, bis ein neuer Behindertenanwalt bestellt ist. Die Zeit der Weiterführung der Geschäfte durch den amtierenden Behindertenanwalt zählt auf die Funktionsperiode des neu bestellten Behindertenanwalts.
 (2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat vor Bestellung (vor der Wiederbestellung) eines Behindertenanwalts die Funktion öffentlich auszuschreiben. Menschen mit Behinderung sind ausdrücklich zur Bewerbung einzuladen.
-(3) Zum Behindertenanwalt kann nur bestellt werden, wer eigenberechtigt ist und folgende Voraussetzungen aufweist:
+(3) Zum Behindertenanwalt kann nur bestellt werden, wer volle Handlungsfähigkeit besitzt und folgende Voraussetzungen aufweist:
 - 1. besondere Erfahrungen und Kenntnisse auf den Gebieten der Belange von Menschen mit Behinderung, der Gleichbehandlung und der entsprechenden Rechtsvorschriften,
 - 2. Kenntnisse des Arbeits- und Sozialrechts,
 - 3. praktische Erfahrungen im Hinblick auf die Aufgabengebiete des Behindertenanwalts.
