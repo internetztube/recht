@@ -75,7 +75,7 @@ zu erlassen.
 ist ausschließlich Ärztinnen (Ärzten) gemäß Abs. 3 entsprechend der jeweiligen berufsrechtlichen Qualifikation erlaubt. Die Verwendung sonstiger Hinweise im Zusammenhang mit dem Anbieten oder der Durchführung von ästhetischen Operationen im Sinne des § 3 Abs. 1 Z 1ist unzulässig.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40141701","since":"2013-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40205123","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Ärztliche Aufklärung**
 § 5. (1) Die Ärztin (Der Arzt) hat vor der Durchführung einer ästhetischen Operation die Patientin (den Patienten) klar und verständlich über
@@ -90,8 +90,8 @@ ist ausschließlich Ärztinnen (Ärzten) gemäß Abs. 3 entsprechend der jeweili
 - 9. sämtliche im Zusammenhang mit dem Eingriff stehende Kosten einschließlich zu erwartender Folgekosten (Abs. 6 bis 9)
 umfassend mündlich und schriftlich in einer für medizinische Laiinnen (Laien) verständlichen Sprache aufzuklären. Ein allfälliger Verzicht auf diese ärztliche Aufklärung ist rechtsunwirksam.
 (2) Entsteht im Rahmen der ärztlichen Aufklärung der Verdacht, dass bei der Patientin (dem Patienten) eine krankheitswertige psychische Störung vorliegt, deren Folge der Wunsch nach der ästhetischen Operation ist, so ist von der behandelnden Ärztin (vom behandelnden Arzt) vor Durchführung des Eingriffs eine Abklärung allfälliger psychischer Störungen einschließlich Beratung durch eine klinische Psychologin (einen klinischen Psychologen) oder eine Fachärztin (einen Facharzt) für Psychiatrie und Psychotherapeutische Medizin zu veranlassen.
-(3) In den Fällen des § 7 sind zusätzlich die Erziehungsberechtigten oder erforderlichenfalls die Sachwalterin (der Sachwalter) im Sinne des Abs. 1 aufzuklären.
-(4) Die erfolgte ärztliche Aufklärung ist schriftlich in gut lesbarer Form zu dokumentieren und von der Patientin (dem Patienten) sowie in den Fällen des § 7 zusätzlich von den Erziehungsberechtigten oder erforderlichenfalls der Sachwalterin (dem Sachwalter) durch deren (dessen) Unterschrift zu bestätigen.
+(3) In den Fällen des § 7 sind zusätzlich die Erziehungsberechtigten oder erforderlichenfalls die gesetzliche Vertreterin (der gesetzliche Vertreter) gemäß § 1034 ABGB im Sinne des Abs. 1 aufzuklären.
+(4) Die erfolgte ärztliche Aufklärung ist schriftlich in gut lesbarer Form zu dokumentieren und von der Patientin (dem Patienten) sowie in den Fällen des § 7 zusätzlich von den Erziehungsberechtigten oder erforderlichenfalls der gesetzlichen Vertreterin (dem gesetzlichen Vertreter) gemäß § 1034 ABGB durch deren (dessen) Unterschrift zu bestätigen.
 (5) Die Ärztin (Der Arzt) hat im Rahmen ihrer (seiner) Dokumentationspflicht eine Fotodokumentation über
 - 1. den Status vor dem geplanten Eingriff und
 - 2. das Ergebnis des durchgeführten Eingriffs
@@ -113,7 +113,7 @@ anzulegen.
 (3) Eine ästhetische Operation darf frühestens an dem, dem Tag des Vorliegens der gemäß Abs. 1 und 2 zu erteilenden Einwilligung folgenden Tag, erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40141703","since":"2013-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40205124","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Besonderer Schutz bestimmter Personengruppen**
 § 7. (1) Eine ästhetische Behandlung oder Operation an Personen, die das 16. Lebensjahr noch nicht vollendet haben, ist unzulässig.
@@ -121,9 +121,9 @@ anzulegen.
 - 1. die Einwilligung durch die Erziehungsberechtigten nach entsprechender umfassender ärztlicher Aufklärung gemäß § 5 nachweislich und schriftlich gemäß § 6 Abs. 2 erteilt wurde und
 - 2. die Einwilligung durch die Patientin (den Patienten), die (der) nach entsprechender umfassender ärztlicher Aufklärung (§ 5) in der Lage ist, Wesen, Bedeutung, Tragweite und Risiken der ästhetischen Behandlung oder Operation einzusehen und ihren (seinen) Willen danach zu bestimmen, nachweislich und schriftlich gemäß § 6 Abs. 2 erteilt wurde.
 Bei einer ästhetischen Operation hat zusätzlich vor Durchführung des Eingriffs nachweislich eine Abklärung allfälliger psychischer Störungen einschließlich Beratung durch eine klinische Psychologin (einen klinischen Psychologen), eine Fachärztin (einen Facharzt) für Psychiatrie und Psychotherapeutische Medizin oder eine Fachärztin (einen Facharzt) für Kinder- und Jugendpsychiatrie zu erfolgen. Das Vorliegen einer krankheitswertigen psychischen Störung schließt die Durchführung des Eingriffs aus, sofern im Rahmen der erfolgten Abklärung festgestellt wurde, dass der Wunsch nach dem Eingriff Folge dieser Störung ist.
-(3) Eine ästhetische Behandlung oder Operation darf an Personen, denen infolge einer psychischen Krankheit oder geistigen Behinderung zur Vertretung hinsichtlich medizinischer Behandlungen eine Sachwalterin (ein Sachwalter) bestellt ist, nur dann durchgeführt werden, wenn die Einwilligung durch die Patientin (den Patienten), sofern sie (er) nach entsprechender umfassender ärztlicher Aufklärung (§ 5) in der Lage ist, Wesen, Bedeutung, Tragweite und Risiken der ästhetischen Behandlung oder Operation einzusehen und ihren (seinen) Willen danach zu bestimmen, nachweislich und schriftlich gemäß § 6 Abs. 2 erteilt wurde. Ist die Patientin (der Patient) nicht einsichts- und urteilsfähig, so ist die Einwilligung durch die Sachwalterin (den Sachwalter) nach entsprechender umfassender ärztlicher Aufklärung (§ 5) nachweislich und schriftlich zu erteilen.
-(4) Wird die Einwilligung durch Personen, die das 16. Lebensjahr vollendet und das 18. Lebensjahr noch nicht vollendet haben, oder denen infolge einer psychischen Krankheit oder geistigen Behinderung zur Vertretung hinsichtlich medizinischer Behandlungen eine Sachwalterin (ein Sachwalter) bestellt ist, bis spätestens eine Woche vor dem Behandlungs- oder Operationstermin widerrufen, so darf der Patientin (dem Patienten) dadurch kein finanzieller Nachteil entstehen.
-(5) Eine ästhetische Behandlung oder Operation an Personen, die das 16. Lebensjahr vollendet und das 18. Lebensjahr noch nicht vollendet haben, oder denen infolge einer psychischen Krankheit oder geistigen Behinderung zur Vertretung hinsichtlich medizinischer Behandlungen eine Sachwalterin (ein Sachwalter) bestellt ist, darf frühestens vier Wochen nach Vorliegen der zu erteilenden Einwilligungen (Abs. 2 und 3) durchgeführt werden.
+(3) Eine ästhetische Behandlung oder Operation darf an Personen, die infolge einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung in ihrer Entscheidungsfähigkeit zur Vertretung hinsichtlich medizinischer Behandlungen eine gesetzliche Vertreterin (einen gesetzlicher Vertreter) haben, nur dann durchgeführt werden, wenn die Einwilligung durch die Patientin (den Patienten), sofern sie (er) nach entsprechender umfassender ärztlicher Aufklärung (§ 5) in der Lage ist, Wesen, Bedeutung, Tragweite und Risiken der ästhetischen Behandlung oder Operation einzusehen und ihren (seinen) Willen danach zu bestimmen, nachweislich und schriftlich gemäß § 6 Abs. 2 erteilt wurde. Ist die Patientin (der Patient) nicht entscheidungsfähig, so ist die Einwilligung durch die gesetzliche Vertreterin (den gesetzlichen Vertreter) nach entsprechender umfassender ärztlicher Aufklärung (§ 5) nachweislich und schriftlich zu erteilen.
+(4) Wird die Einwilligung durch Personen, die das 16. Lebensjahr vollendet und das 18. Lebensjahr noch nicht vollendet haben, oder die infolge einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung in ihrer Entscheidungsfähigkeit zur Vertretung hinsichtlich medizinischer Behandlungen eine gesetzliche Vertreterin (einen gesetzlicher Vertreter) haben, bis spätestens eine Woche vor dem Behandlungs- oder Operationstermin widerrufen, so darf der Patientin (dem Patienten) dadurch kein finanzieller Nachteil entstehen.
+(5) Eine ästhetische Behandlung oder Operation an Personen, die das 16. Lebensjahr vollendet und das 18. Lebensjahr noch nicht vollendet haben, oder die infolge einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung in ihrer Entscheidungsfähigkeit zur Vertretung hinsichtlich medizinischer Behandlungen eine gesetzliche Vertreterin (einen gesetzlicher Vertreter) haben, darf frühestens vier Wochen nach Vorliegen der zu erteilenden Einwilligungen (Abs. 2 und 3) durchgeführt werden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40141704","since":"2013-01-01"} -->
