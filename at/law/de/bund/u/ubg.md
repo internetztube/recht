@@ -34,25 +34,26 @@ language_status: "official"
 - 2. nicht in anderer Weise, insbesondere außerhalb einer psychiatrischen Abteilung, ausreichend ärztlich behandelt oder betreut werden kann.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40116627","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40192788","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Unterbringung auf Verlangen**
-§ 4. (1) Eine Person, bei der die Voraussetzungen der Unterbringung vorliegen, darf auf eigenes Verlangen untergebracht werden, wenn sie den Grund und die Bedeutung der Unterbringung einzusehen und ihren Willen nach dieser Einsicht zu bestimmen vermag.
+§ 4. (1) Eine Person, bei der die Voraussetzungen der Unterbringung vorliegen, darf auf eigenes Verlangen untergebracht werden, wenn sie entscheidungsfähig ist.
 (2) Das Verlangen muß vor der Aufnahme eigenhändig schriftlich gestellt werden. Dies hat in Gegenwart des mit der Führung der Abteilung betrauten Arztes oder seines Vertreters (im Folgenden Abteilungsleiter) zu geschehen.
-(3) Das Verlangen kann jederzeit, auch schlüssig, widerrufen werden. Auf dieses Recht hat der Abteilungsleiter den Aufnahmewerber vor der Aufnahme hinzuweisen. Ein Verzicht auf das Recht des Widerrufs ist unwirksam.
+(3) Das Verlangen kann jederzeit widerrufen werden. Dazu genügt es, dass die Person zu erkennen gibt, dass sie nicht mehr untergebracht sein will. Auf dieses Recht des Widerrufs hat der Abteilungsleiter den Aufnahmewerber vor der Aufnahme hinzuweisen. Ein Verzicht darauf ist unwirksam.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40116628","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40192789","since":"2018-07-01"} -->
 
-§ 5. (1) Eine Person, der ein Sachwalter bestellt ist, dessen Wirkungskreis Willenserklärungen zur Unterbringung in einer psychiatrischen Abteilung umfaßt, darf auf eigenes Verlangen nur untergebracht werden, wenn auch der Sachwalter zustimmt.
-(2) Ein Minderjähriger darf nur untergebracht werden, wenn die Erziehungsberechtigten und, wenn er mündig ist, auch er selbst die Unterbringung verlangen. Weiters ist die Zustimmung des gesetzlichen Vertreters erforderlich.
-(3) Die Zustimmung des gesetzlichen Vertreters gemäß Abs. 1 und 2 ist eigenhändig schriftlich zu erklären.
-(4) Für den Widerruf genügt die Erklärung auch nur einer Person, die nach den Abs. 1 und 2 die Unterbringung verlangen kann oder ihr zuzustimmen hat.
+§ 5. (1) Eine volljährige Person und ein mündiger Minderjähriger können ihr Verlangen auf Unterbringung nur selbst stellen.
+(2) Ein entscheidungsfähiger unmündiger Minderjähriger darf nur untergebracht werden, wenn er und auch sein gesetzlichen Vertreter im Bereich der Pflege und Erziehung (Erziehungsberechtigter) die Unterbringung verlangen.
+(3) Ein entscheidungsunfähiger unmündiger Minderjähriger darf untergebracht werden, wenn sein Erziehungsberechtigter die Unterbringung verlangt.
+(4) Das Verlangen des Erziehungsberechtigten nach Abs. 2 und 3 muss eigenhändig schriftlich gestellt werden.
+(5) Für den Widerruf genügt die Erklärung auch nur einer Person, die nach Abs. 2 die Unterbringung verlangen kann.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40116629","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+<!-- {"label":"§ 6","id":"NOR40192790","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 6. (1) Der Abteilungsleiter hat den Aufnahmewerber zu untersuchen. Dieser darf nur aufgenommen werden, wenn nach dem ärztlichen Zeugnis des Abteilungsleiters die Voraussetzungen der Unterbringung sowie die Einsichts- und Urteilsfähigkeit (§ 4 Abs. 1) vorliegen.
+§ 6. (1) Der Abteilungsleiter hat den Aufnahmewerber zu untersuchen. Dieser darf nur aufgenommen werden, wenn nach dem ärztlichen Zeugnis des Abteilungsleiters die Voraussetzungen der Unterbringung sowie die Entscheidungsfähigkeit (§ 4 Abs. 1) vorliegen.
 (2) Das Ergebnis der Untersuchung ist in der Krankengeschichte zu dokumentieren; das ärztliche Zeugnis ist dieser als Bestandteil anzuschließen.
 (3) Der Abteilungsleiter hat den aufgenommenen Kranken auf die Einrichtung des Patientenanwalts sowie auf die Möglichkeiten einer Vertretung (§ 14 Abs. 3) und Auskunftserteilung (§ 15 Abs. 2) durch diesen hinzuweisen.
 
@@ -91,17 +92,17 @@ language_status: "official"
 - 2. ein auf Verlangen Untergebrachter das Verlangen widerruft oder nach Ablauf von sechs Wochen nicht erneut erklärt oder die zulässige Gesamtdauer der Unterbringung auf Verlangen abgelaufen ist und jeweils Grund für die Annahme besteht, daß die Voraussetzungen der Unterbringung weiterhin vorliegen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40116634","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40192791","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Zuständigkeit des Gerichtes und Verfahren**
 § 12. (1) Zur Besorgung der nach diesem Bundesgesetz dem Gericht übertragenen Aufgaben ist das Bezirksgericht zuständig, in dessen Sprengel die psychiatrische Abteilung liegt. Dies gilt auch bei Kranken, hinsichtlich deren ein Pflegschaftsverfahren bei einem anderen Gericht anhängig ist.
-(2) Das Gericht entscheidet im Verfahren außer Streitsachen.
+(2) Das Gericht entscheidet im Verfahren außer Streitsachen. Soweit im Folgenden nichts anderes bestimmt wird, sind auf das Verfahren die allgemeinen Bestimmungen des Außerstreitgesetzes anzuwenden. § 116a Abs. 1, 3 und 4 AußStrG gilt sinngemäß, für minderjährige Kranke ab Vollendung des 14. Lebensjahres.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40116635","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+<!-- {"label":"§ 13","id":"NOR40192792","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Vertretung des Kranken**
-§ 13. (1) Der Kranke wird nach Maßgabe der folgenden Bestimmungen von dem für die Namhaftmachung von Patientenanwälten nach der Lage der psychiatrischen Abteilung örtlich zuständigen Verein im Sinn des § 1 VSPBG (im Folgenden Verein) vertreten. Dieser hat dem ärztlichen Leiter der Krankenanstalt und dem Vorsteher des zuständigen Bezirksgerichts schriftlich in ausreichender Zahl Patientenanwälte namhaft zu machen, die zuvor von ihm ausgebildet und für die besonderen Verhältnisse in Unterbringungssachen geschult wurden. Ihnen kommt die Ausübung der Vertretungsbefugnisse des Vereins zu.
+§ 13. (1) Der Kranke wird nach Maßgabe der folgenden Bestimmungen von dem für die Namhaftmachung von Patientenanwälten nach der Lage der psychiatrischen Abteilung örtlich zuständigen Verein im Sinn des § 1 ErwSchVG (im Folgenden Verein) vertreten. Dieser hat dem ärztlichen Leiter der Krankenanstalt und dem Vorsteher des zuständigen Bezirksgerichts schriftlich in ausreichender Zahl Patientenanwälte namhaft zu machen, die zuvor von ihm ausgebildet und für die besonderen Verhältnisse in Unterbringungssachen geschult wurden. Ihnen kommt die Ausübung der Vertretungsbefugnisse des Vereins zu.
 (2) Der Vorsteher des Bezirksgerichts hat den Namen und die Büroadresse jedes Patientenanwalts in der Ediktsdatei kundzumachen. Wenn der Verein die Namhaftmachung eines Patientenanwalts widerruft, hat der Vorsteher des Bezirksgerichts die Kundmachung zu berichtigen.
 (3) Patientenanwalt im Sinn dieses Bundesgesetzes ist jede von einem Verein dem ärztlichen Leiter der Krankenanstalt und dem Vorsteher des Bezirksgerichts als Patientenanwalt schriftlich namhaft gemachte sowie jede nach § 43 bestellte Person.
 (4) Zustellungen, Mitteilungen und Verständigungen an den Verein sind an die jeweils als Büroadresse bekanntgegebene Abgabestelle zu bewirken.
@@ -154,9 +155,9 @@ language_status: "official"
 (3) Abgesehen von dem in Abs. 2 vorgesehenen Rekurs ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40116642","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+<!-- {"label":"§ 21","id":"NOR40192793","since":"2018-07-01"} -->
 
-§ 21. Erfordert es das Wohl des Kranken, ihm zur Besorgung sonstiger dringender Angelegenheiten einen einstweiligen Sachwalter (§ 120 AußStrG) zu bestellen, so hat ihn das Gericht auch über Grund und Zweck dieses Verfahrens zu unterrichten sowie hiezu zu hören (§ 118 AußStrG). Die hierüber aufgenommene Niederschrift ist dem zur Bestellung eines Sachwalters zuständigen Gericht zu übersenden; dieses kann in seinem Verfahren von der Anhörung nach § 118 AußStrG Abstand nehmen.
+§ 21. Erfordert es das Wohl des Kranken, ihm zur Besorgung sonstiger dringender Angelegenheiten einen einstweiligen Erwachsenenvertreter (§ 120 AußStrG) zu bestellen, so hat ihn das Gericht auch über Grund und Zweck dieses Verfahrens zu unterrichten sowie hiezu zu hören (§ 118 AußStrG). Die hierüber aufgenommene Niederschrift ist dem zur Bestellung eines gerichtlichen Erwachsenenvertreters zuständigen Gericht zu übersenden; dieses kann in seinem Verfahren von der Anhörung nach § 118 AußStrG Abstand nehmen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12035200","since":"1991-01-01"} -->
@@ -267,23 +268,23 @@ language_status: "official"
 § 34a. Beschränkungen sonstiger Rechte des Kranken während der Unterbringung, insbesondere Beschränkungen der Rechte auf Tragen von Privatkleidung, Gebrauch persönlicher Gegenstände und Ausgang ins Freie, sind, soweit nicht besondere Vorschriften bestehen, nur insoweit zulässig, als sie zur Abwehr einer Gefahr im Sinn des § 3 Z 1 oder zum Schutz der Rechte anderer Personen in der psychiatrischen Abteilung unerlässlich sind und zu ihrem Zweck nicht außer Verhältnis stehen. Auf Verlangen des Kranken oder seines Vertreters hat das Gericht unverzüglich über die Zulässigkeit einer solchen Beschränkung zu entscheiden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40116652","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+<!-- {"label":"§ 35","id":"NOR40192794","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Ärztliche Behandlung**
-§ 35. (1) Der Kranke darf nur nach den Grundsätzen und anerkannten Methoden der medizinischen Wissenschaft ärztlich behandelt werden. Die Behandlung ist nur insoweit zulässig, als sie zu ihrem Zweck nicht außer Verhältnis steht.
-(2) Der Grund und die Bedeutung der Behandlung sind dem Kranken, soweit dies seinem Wohl nicht abträglich ist, sowie, wenn er minderjährig oder ihm ein Sachwalter bestellt ist, dessen Wirkungskreis Willenserklärungen zur Behandlung des Kranken umfaßt, auch dem Sachwalter und Erziehungsberechtigten zu erläutern. Gleiches gilt für einen Vorsorgebevollmächtigten, dessen Wirkungskreis Willenserklärungen zur Behandlung des Kranken umfasst (im Folgenden: Vorsorgebevollmächtigter). Die Erläuterung ist auch dem Patientenanwalt auf dessen Verlangen zu geben.
+§ 35. (1) Der Kranke darf nur nach den Grundsätzen und anerkannten Methoden der medizinischen Wissenschaft ärztlich behandelt werden. Diese Behandlung, sei sie auch nicht psychiatrischer Art, ist nur insoweit zulässig, als sie zu ihrem Zweck nicht außer Verhältnis steht.
+(2) Der Grund und die Bedeutung der Behandlung sind dem Kranken, soweit dies seinem Wohl nicht abträglich ist, sowie, wenn er minderjährig ist oder er aus anderen Gründen einen gesetzlichen Vertreter hat, diesem zu erläutern. Die Erläuterung ist auch dem Patientenanwalt auf dessen Verlangen zu geben.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40116653","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+<!-- {"label":"§ 36","id":"NOR40192795","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 36. (1) Soweit der Kranke einsichts- und urteilsfähig ist, darf er nicht gegen seinen Willen behandelt werden; eine medizinische Behandlung, die gewöhnlich mit einer schweren oder nachhaltigen Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit verbunden ist (besondere Heilbehandlung), darf nur mit seiner schriftlichen Zustimmung durchgeführt werden.
-(2) Ist der Kranke nicht einsichts- und urteilsfähig, so darf er, wenn er minderjährig ist, wenn ihm ein Sachwalter bestellt ist, dessen Wirkungskreis Willenserklärungen zur Behandlung des Kranken umfasst, oder wenn ein Vorsorgebevollmächtigter vorhanden ist, nicht gegen den Willen seines Erziehungsberechtigten, Sachwalters oder Vorsorgebevollmächtigten behandelt werden; eine besondere Heilbehandlung darf nur mit schriftlicher Zustimmung des Erziehungsberechtigten, Sachwalters oder Vorsorgebevollmächtigten durchgeführt werden.
-(3) Ist der Kranke nicht einsichts- und urteilsfähig und hat er keinen Erziehungsberechtigten, Sachwalter oder Vorsorgebevollmächtigten, so hat auf Verlangen des Kranken oder seines Vertreters das Gericht über die Zulässigkeit der Behandlung unverzüglich zu entscheiden. Eine besondere Heilbehandlung bedarf der Genehmigung des Gerichts.
+§ 36. (1) Soweit der Kranke entscheidungsfähig ist, darf er nicht gegen seinen Willen behandelt werden; eine medizinische Behandlung, die gewöhnlich mit einer schweren oder nachhaltigen Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit verbunden ist (besondere Heilbehandlung), darf nur mit seiner schriftlichen Zustimmung durchgeführt werden.
+(2) Ist der Kranke nicht entscheidungsfähig, so darf er, wenn er minderjährig ist, wenn ihm ein Erwachsenenvertreter bestellt ist, dessen Wirkungskreis Willenserklärungen zur Behandlung des Kranken umfasst, oder wenn ein Vorsorgebevollmächtigter mit entsprechendem Wirkungsbereich vorhanden ist, nicht gegen den Willen seines gesetzlichen Vertreters behandelt werden; eine besondere Heilbehandlung darf nur mit schriftlicher Zustimmung des gesetzlichen Vertreters durchgeführt werden.
+(3) Ist der Kranke nicht entscheidungsfähig, so hat auf Verlangen des Kranken oder seines Vertreters das nach § 12 Abs. 1 zuständige Gericht über die Zulässigkeit der Behandlung unverzüglich zu entscheiden. Eine besondere Heilbehandlung bedarf der Genehmigung dieses Gerichts.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40116654","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+<!-- {"label":"§ 37","id":"NOR40192796","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 37. Die Zustimmung und die gerichtliche Genehmigung sind nicht erforderlich, wenn die Behandlung so dringend notwendig ist, daß der mit der Einholung der Zustimmung oder der Genehmigung verbundene Aufschub das Leben des Kranken gefährden würde oder mit der Gefahr einer schweren Schädigung der Gesundheit des Kranken verbunden wäre. Über die Notwendigkeit und Dringlichkeit einer Behandlung entscheidet der Abteilungsleiter. Dieser hat den Erziehungsberechtigten, Sachwalter oder Vorsorgebevollmächtigten oder, wenn der Kranke keinen solchen hat, den Patientenanwalt nachträglich von der Behandlung zu verständigen.
+§ 37. Die Zustimmung und die gerichtliche Genehmigung sind nicht erforderlich, wenn mit der damit einhergehenden Verzögerung eine Gefährdung des Lebens, eine schwere Schädigung der Gesundheit oder starke Schmerzen des Kranken verbunden wären. Über die Notwendigkeit und Dringlichkeit einer Behandlung entscheidet der Abteilungsleiter. Dieser hat den gesetzlichen Vertreter oder, wenn der Kranke keinen solchen hat, den Patientenanwalt nachträglich von der Behandlung zu verständigen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40116655","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
@@ -307,13 +308,13 @@ language_status: "official"
 § 39. Der Vertreter des Kranken hat ein Recht auf Einsicht in die Krankengeschichte; dem Kranken steht dieses Recht insoweit zu, als die Einsicht seinem Wohl nicht abträglich ist. Die Verweigerung der Einsicht ist vom behandelnden Arzt in der Krankengeschichte unter Angabe des Grundes zu dokumentieren.
 
 ## § 39a
-<!-- {"label":"§ 39a","id":"NOR12039335","since":"1997-07-01","amended_by":"BGBl. I Nr. 12/1997"} -->
+<!-- {"label":"§ 39a","id":"NOR40192797","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Vertraulichkeit**
 § 39a. (1) Die Sicherheitsbehörden, denen die Amtshandlungen nach §§ 8 und 9 dieses Bundesgesetzes sowie nach § 46 des Sicherheitspolizeigesetzes, BGBl. Nr. 566/1991, zuzurechnen sind, und die in § 8 genannten Ärzte dürfen, vorbehaltlich des Abs. 2, die genannten Amtshandlungen sowie die hierüber erstellten Aufzeichnungen und Bescheinigungen weder offenbaren noch verwerten. Die Aufzeichnungen und Bescheinigungen dürfen nicht in einer Weise bearbeitet oder in Evidenzen verzeichnet werden, die eine, wenn auch nur erleichterte, Auffindbarkeit der Aufzeichnungen oder Bescheinigungen nach einem auf die psychische Erkrankung oder die Unterbringung hindeutenden Merkmal ermöglichen würde.
 (2) Die in Abs. 1 genannten Amtshandlungen sowie die Aufzeichnungen und Bescheinigungen dürfen jedoch geoffenbart oder verwertet werden
 - 1. für die Überprüfung der Rechtmäßigkeit und Ordnungsmäßigkeit der Amtshandlung;
-- 2. für gerichtliche Straf-, Unterbringungs- und Sachwalterschaftsverfahren;
+- 2. für gerichtliche Straf-, Unterbringungs- und Verfahren über die Erwachsenenvertretung;
 - 3. für die Erfüllung der Pflichten nach § 39b.
 (3) Dem Betroffenen steht im Umfang des § 17 Abs. 1 bis 3 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, das Recht auf Einsicht in die Aufzeichnungen und Bescheinigungen zu. Über die Verweigerung der Akteneinsicht ist mit Bescheid in einem Verfahren nach dem genannten Bundesgesetz in seiner jeweiligen Fassung zu entscheiden.
 (4) Die Aufzeichnungen und Bescheinigungen sind, soweit sie nicht Bestandteil der Krankengeschichte oder der Gerichtsakten geworden sind, nach drei Jahren, sollte zu diesem Zeitpunkt ein Verfahren zur Überprüfung der Amtshandlung anhängig sein, nach dessen Abschluß, unverzüglich zu vernichten.
