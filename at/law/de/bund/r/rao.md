@@ -13,7 +13,7 @@ language_status: "official"
 # Rechtsanwaltsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40114082","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 1","id":"NOR40192914","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Rechtsanwaltsordnung.**
 **I. Abschnitt.**
@@ -22,7 +22,7 @@ language_status: "official"
 (1a) Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 (2) Diese Erfordernisse sind:
 - a) (Anm.: jetzt: die österreichische Staatsbürgerschaft);
-- b) die Eigenberechtigung;
+- b) die Geschäftsfähigkeit in allen Belangen und das Nichtbestehen einer aufrechten gesetzlichen Vertretung im Sinn des § 1034 ABGB;
 - c) der Abschluss eines Studiums des österreichischen Rechts (§ 3);
 - d) die praktische Verwendung in der gesetzlichen Art und Dauer;
 - e) die mit Erfolg zurückgelegte Rechtsanwaltsprüfung;
@@ -442,7 +442,7 @@ Keine der unter Z 1 bis 8 angeführten öffentlichen Funktionen umfasst Funktion
 (3) Zum Zweck der elektronischen Unterfertigung bei Führung der Geschäfte der Rechtsanwaltskammer hat sich der Präsident seiner elektronischen Anwaltssignatur unter Beisetzung einer bildlichen Darstellung des Amtssiegels der Rechtsanwaltskammer (§ 19 Abs. 3 E-GovG) und des Vermerks „als Präsident der Rechtsanwaltskammer“ zu bedienen; entsprechendes gilt sinngemäß auch für seine Stellvertreter.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40203058","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 23","id":"NOR40203078","since":"2018-07-01","amended_by":"BGBl. I Nr. 38/2018"} -->
 
 § 23. (1) Der Wirkungsbereich der Rechtsanwaltskammer erstreckt sich auf das Bundesland, für das sie errichtet wurde, sowie auf alle Rechtsanwälte und Rechtsanwaltsanwärter, die in die Listen dieser Rechtsanwaltskammer eingetragen sind. Die Rechtsanwaltskammer besorgt ihre Geschäfte teils unmittelbar in Plenarversammlungen teils mittelbar durch ihren Ausschuss.
 (2) Die Rechtsanwaltskammer hat innerhalb ihres Wirkungsbereiches die beruflichen, sozialen und wirtschaftlichen Interessen der der Rechtsanwaltskammer angehörenden Rechtsanwälte und Rechtsanwaltsanwärter wahrzunehmen, zu fördern und zu vertreten. Dabei obliegt der Rechtsanwaltskammer insbesondere auch die Wahrung der Ehre, des Ansehens und der Unabhängigkeit des Rechtsanwaltsstandes sowie die Wahrung der Rechte und die Überwachung der Pflichten ihrer Mitglieder, dies einschließlich jener Bestimmungen, die der Verhinderung oder Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dienen. Im Rahmen der Aufsicht hat die Rechtsanwaltskammer die auf Unionsebene, innerstaatlicher Ebene und auf Ebene der Rechtsanwälte ermittelten Risiken von Geldwäscherei (§ 165 StGB) und Terrorismusfinanzierung (§ 278d StGB) besonders zu berücksichtigen. Stößt die Rechtsanwaltskammer bei der Wahrnehmung ihrer Aufgaben auf Tatsachen, die mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängen, so gilt insoweit § 8c Abs. 1 sinngemäß.
@@ -583,7 +583,7 @@ in den Ausschuss zu wählen sind.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 141/2009)
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40190395","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 34","id":"NOR40190413","since":"2018-07-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 **IV. Abschnitt.**
 **Erlöschung der Rechtsanwaltschaft.**
