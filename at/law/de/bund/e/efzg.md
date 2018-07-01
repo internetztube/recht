@@ -43,7 +43,7 @@ sofern auf diese Arbeitsverhältnisse gesetzliche oder dienst- und besoldungsrec
 in der jeweils geltenden Fassung, unterliegt, sofern die Artikel II, III und IV nicht anderes bestimmen.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40198614","since":"2017-11-14","amended_by":"BGBl. I Nr. 153/2017"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40198617","since":"2018-07-01","amended_by":"BGBl. I Nr. 153/2017"} -->
 
 **Anspruch auf Entgeltfortzahlung**
 § 2. (1) Ist ein Arbeitnehmer nach Antritt des Dienstes durch Krankheit (Unglücksfall) an der Leistung seiner Arbeit verhindert, ohne dass er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er seinen Anspruch auf das Entgelt bis zur Dauer von sechs Wochen. Der Anspruch auf das Entgelt erhöht sich auf die Dauer von acht Wochen, wenn das Arbeitsverhältnis fünf Jahre, von zehn Wochen, wenn es 15 Jahre und von zwölf Wochen, wenn es 25 Jahre ununterbrochen gedauert hat. Durch jeweils weitere vier Wochen behält der Arbeitnehmer den Anspruch auf das halbe Entgelt.
@@ -83,10 +83,10 @@ in der jeweils geltenden Fassung, unterliegt, sofern die Artikel II, III und IV 
 (4) Kommt der Arbeitnehmer einer seiner Verpflichtungen nach Abs. 1 oder Abs. 3 nicht nach, so verliert er für die Dauer der Säumnis den Anspruch auf Entgelt. Das gleiche gilt, wenn sich der Arbeitnehmer ohne Vorliegen eines wichtigen Grundes der für ihn vorgesehenen ärztlichen Untersuchung beim zuständigen Krankenversicherungsträger nicht unterzieht.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR12097393","since":"1974-09-01"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR40198615","since":"2018-07-01","amended_by":"BGBl. I Nr. 153/2017"} -->
 
 **Beendigung des Arbeitsverhältnisses**
-§ 5. Wird der Arbeitnehmer während einer Arbeitsverhinderung gemäß § 2 gekündigt, ohne wichtigen Grund vorzeitig entlassen oder trifft den Arbeitgeber ein Verschulden an dem vorzeitigen Austritt des Arbeitnehmers, so bleibt der Anspruch auf Fortzahlung des Entgelts für die nach diesem Bundesgesetz vorgesehene Dauer bestehen, wenngleich das Arbeitsverhältnis früher endet.
+§ 5. Wird der Arbeitnehmer während einer Arbeitsverhinderung gemäß § 2 gekündigt, ohne wichtigen Grund vorzeitig entlassen oder trifft den Arbeitgeber ein Verschulden an dem vorzeitigen Austritt des Arbeitnehmers, so bleibt der Anspruch auf Fortzahlung des Entgelts für die nach diesem Bundesgesetz vorgesehene Dauer bestehen, wenngleich das Arbeitsverhältnis früher endet. Der Anspruch auf Entgeltfortzahlung bleibt auch bestehen, wenn das Arbeitsverhältnis während einer Arbeitsverhinderung gemäß § 2 oder im Hinblick auf eine Arbeitsverhinderung gemäß § 2 einvernehmlich beendet wird.
 
 ## Art. 1 § 6
 <!-- {"label":"Art. 1 § 6","id":"NOR12097394","since":"1974-09-01"} -->
