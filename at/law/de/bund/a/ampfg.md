@@ -47,19 +47,6 @@ language_status: "official"
 (4) Abgänge in der Gebarung Arbeitsmarktpolitik sind vom Bund zu tragen.
 (5) Die Mittel der Gebarung Arbeitsmarktpolitik sind insbesondere auch zur Förderung der Beschäftigung älterer Personen mit dem Ziel, eine dem Anteil älterer Personen an der Bevölkerung im erwerbsfähigen Alter entsprechende Beschäftigungsquote älterer Personen zu erreichen, einzusetzen.
 
-## § 1a
-<!-- {"label":"§ 1a","id":"NOR40176626","since":"2017-01-01"} -->
-
-**Beschäftigung älterer Personen**
-§ 1a. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat die Beschäftigungsquoten der 55- bis 59-jährigen Männer, der 60- bis 64-jährigen Männer sowie der 55- bis 59-jährigen Frauen zum 30. Juni 2017 zu ermitteln.
-(2) Als Beschäftigungsquote gilt der Anteil der Erwerbstätigen an der Bevölkerung der jeweiligen Altersgruppe laut Bundesanstalt „Statistik Österreich“. Als erwerbstätig gelten alle unselbständig Beschäftigten (nach der Abgrenzung des Hauptverbandes der österreichischen Sozialversicherungsträger einschließlich der Beamt/inn/en, jedoch ohne geringfügig Beschäftigte, basierend auf den Daten des Hauptverbandes) und alle selbständig Beschäftigten (auf Basis des Hauptverbandes, der Sozialversicherungsanstalt der gewerblichen Wirtschaft und nach der Abgrenzung im Data Warehouse des Arbeitsmarktservice und im Sozialministeriums-Informationssystem BALI). Die Ermittlung der Zahl der Erwerbstätigen und der Zahl der Bevölkerung in den jeweiligen Altersgruppen erfolgt als Monatsbetrachtung zum 30. Juni 2017. Dabei wird in der Monatsbetrachtung der jeweilige Monatsendbestand zum 30. Juni 2017 der unselbständigen und selbständigen Beschäftigung zum Jahresdurchschnittsbestand der Bevölkerung im Jahr 2017 in Beziehung gesetzt.
-(3) Die Zielwerte für die Beschäftigung älterer Personen zum 30. Juni 2017 betragen:
-- 1. für 55- bis 59-jährige Männer 73,6%,
-- 2. für 60- bis 64-jährige Männer 33,1%,
-- 3. für 55- bis 59-jährige Frauen 60,1%.
-(4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat bis spätestens 31. Oktober 2017 die ermittelten Beschäftigungsquoten gemäß Abs. 1 und allfällige Abweichungen von den Zielwerten gemäß Abs. 3 Z 1 bis 3 sowie das Über- oder Unterschreiten eines oder mehrerer dieser Zielwerte im Bundesgesetzblatt kundzumachen.
-(5) Bei Unterschreitung eines oder mehrerer Zielwerte gemäß Abs. 3 gilt für Dienstgeber, die durchschnittlich mindestens 25 vollversicherte (freie) DienstnehmerInnen, ausgenommen RehabilitationsgeldbezieherInnen und Lehrlinge, beschäftigen und deren Dienstgeberquote gemäß § 31 Abs. 14 Z 3 ASVG die für das davor liegende Jahr festgestellte Branchenquote gemäß § 31 Abs. 14 Z 2 ASVG nicht erreicht, dass sich die Auflösungsabgabe gemäß § 2b Abs. 1 im darauf folgenden Kalenderjahr jeweils auf den doppelten Betrag erhöht.
-
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40174090","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
@@ -77,7 +64,7 @@ language_status: "official"
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 35/2012)
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40174091","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 2a","id":"NOR40209538","since":"2018-07-01","amended_by":"BGBl. I Nr. 87/2018"} -->
 
 **Arbeitslosenversicherungsbeitrag bei geringem Einkommen**
 § 2a. (1) Bei geringem Entgelt vermindert sich der gemäß § 2 zu entrichtende Arbeitslosenversicherungsbeitrag (Sonderbeitrag) durch eine Senkung des auf den Pflichtversicherten (§ 1 AlVG) entfallenden Anteils. Der vom Pflichtversicherten zu tragende Anteil des Arbeitslosenversicherungsbeitrages (Sonderbeitrages) beträgt bei einer monatlichen Beitragsgrundlage
@@ -309,7 +296,7 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 § 16. Die Beiträge der Pensionsversicherung zur Finanzierung von beruflichen Maßnahmen der Rehabilitation und sonstigen der Arbeitsmarktintegration dienenden arbeitsmarktpolitischen Maßnahmen des Arbeitsmarktservice für Personen, die Umschulungsgeld oder Rehabilitationsgeld beziehen oder bezogen haben, gemäß § 1 Abs. 1 Z 5 sind der Arbeitsmarktrücklage zuzuführen. Die Aufwendungen für berufliche Maßnahmen der Rehabilitation sind jeweils zur Gänze und die Aufwendungen für die sonstigen der Arbeitsmarktintegration dienenden Maßnahmen während des Bezuges von Umschulungsgeld oder Rehabilitationsgeld zur Gänze und in den ersten drei Jahren danach zur Hälfte zu ersetzen. Im Jahr 2014 hat die Pensionsversicherungsanstalt im März eine Akontierung in Höhe von 20 Millionen Euro zu leisten. In den Folgejahren hat die Akontierung durch die betroffenen Pensionsversicherungsträger jeweils im März auf der Grundlage einer Bestandsprognose für das laufende Jahr unter Gegenrechnung der Differenz aus Akontierung und Abrechnung (nachgewiesenem Aufwand) des Vorjahres zu erfolgen. Die Modalitäten der Akontierung und der Abrechnung von beruflichen Maßnahmen der Rehabilitation und sonstigen der Arbeitsmarktintegration dienenden Maßnahmen sind zwischen den Pensionsversicherungsträgern und dem Arbeitsmarktservice mit Zustimmung des Bundesministeriums für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesministerium für Finanzen zu vereinbaren.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40190647","since":"2017-01-01","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 17","id":"NOR40202009","since":"2018-07-01"} -->
 
 **Sonderregelungen zur Auflösungsabgabe**
 § 17. (1) Bei Beendigung eines arbeitslosenversicherungspflichtigen Dienstverhältnisses hat der Arbeitgeber keine Abgabe gemäß § 2b zu leisten, wenn bezüglich des betroffenen Arbeitnehmers der Betrieb (die Unternehmung) gemäß §§ 2 oder 3 BUAG dem Sachbereich der Urlaubsregelung unterliegt und die für diesen Arbeitnehmer gemäß § 21 BUAG festgesetzten Zuschläge gemäß § 21a BUAG entrichtet hat. Die Bauarbeiter-Urlaubs- und Abfertigungskasse hat als Ersatz für die dadurch entgangenen Abgaben jeweils Pauschalabgeltungen an die zweckgebundene Gebarung Arbeitsmarktpolitik zu leisten. Die Verpflichtung zur Leistung der Abgabe gemäß § 2b durch den Arbeitgeber bei Beendigung eines arbeitslosenversicherungspflichtigen Dienstverhältnisses mit anderen Arbeitnehmern bleibt unberührt.
