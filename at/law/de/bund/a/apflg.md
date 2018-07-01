@@ -224,6 +224,12 @@ Die Schulen, die Lehrlingsstellen und die nicht vom AMS oder SMS beauftragten Tr
 (2) Andere Behörden dürfen die nach ihren gesetzlichen Vorschriften verarbeiteten Daten des eigenen staatlichen Tätigkeitsbereichs, verknüpft mit dem verschlüsselten bPK-AS, an die Bundesanstalt Statistik Österreich zum Zweck der Zusammenführung mit den Daten gemäß Abs. 1 und der nachfolgenden wissenschaftlichen oder statistischen Auswertung übermitteln. Eine Rückübermittlung zusammengeführter indirekt personenbezogener Daten oder die Rückführung auf einen direkten Personenbezug darf nicht erfolgen. Die Bundesanstalt Statistik Österreich erstellt die wissenschaftlichen oder statistischen Auswertungen nach Beauftragung durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 (3) Die Bundesanstalt Statistik Österreich erbringt aufgrund einer vertraglichen Beauftragung ihre Leistungen nach Abs. 1 und 2 gegen Kostenersatz gemäß § 32 Abs. 4 Z 2 des Bundesstatistikgesetzes 2000.
 
+## § 17
+<!-- {"label":"§ 17","id":"NOR40185566","since":"2018-07-01"} -->
+
+**Verwaltungsstrafen bei Nichterfüllung der Ausbildungspflicht**
+§ 17. Wer als Erziehungsberechtigte oder als Erziehungsberechtigter die Ausbildungspflicht gemäß § 4 schuldhaft verletzt, ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe von € 100 bis € 500, im Wiederholungsfall von € 200 bis € 1 000 zu bestrafen. Leichte Fahrlässigkeit ist nicht strafbar.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40185567","since":"2016-08-01"} -->
 
