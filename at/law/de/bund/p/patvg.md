@@ -22,17 +22,17 @@ language_status: "official"
 (2) Eine Patientenverfügung kann verbindlich oder für die Ermittlung des Patientenwillens beachtlich sein.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40077274","since":"2006-06-01"} -->
+<!-- {"label":"§ 2","id":"NOR40205084","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Begriffe**
-§ 2. (1) Eine Patientenverfügung im Sinn dieses Bundesgesetzes ist eine Willenserklärung, mit der ein Patient eine medizinische Behandlung ablehnt und die dann wirksam werden soll, wenn er im Zeitpunkt der Behandlung nicht einsichts-, urteils- oder äußerungsfähig ist.
+§ 2. (1) Eine Patientenverfügung im Sinn dieses Bundesgesetzes ist eine Willenserklärung, mit der ein Patient eine medizinische Behandlung ablehnt und die dann wirksam werden soll, wenn er im Zeitpunkt der Behandlung nicht entscheidungsfähig ist.
 (2) Patient im Sinn dieses Bundesgesetzes ist eine Person, die eine Patientenverfügung errichtet, gleichgültig, ob sie im Zeitpunkt der Errichtung erkrankt ist oder nicht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40077275","since":"2006-06-01"} -->
+<!-- {"label":"§ 3","id":"NOR40205085","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Höchstpersönliches Recht, Fähigkeit der Person**
-§ 3. Eine Patientenverfügung kann nur höchstpersönlich errichtet werden. Der Patient muss bei Errichtung einer Patientenverfügung einsichts- und urteilsfähig sein.
+§ 3. Eine Patientenverfügung kann nur höchstpersönlich errichtet werden. Der Patient muss bei Errichtung einer Patientenverfügung entscheidungsfähig sein.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40077276","since":"2006-06-01"} -->
@@ -43,10 +43,10 @@ language_status: "official"
 § 4. In einer verbindlichen Patientenverfügung müssen die medizinischen Behandlungen, die Gegenstand der Ablehnung sind, konkret beschrieben sein oder eindeutig aus dem Gesamtzusammenhang der Verfügung hervorgehen. Aus der Patientenverfügung muss zudem hervorgehen, dass der Patient die Folgen der Patientenverfügung zutreffend einschätzt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40077277","since":"2006-06-01"} -->
+<!-- {"label":"§ 5","id":"NOR40205086","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Aufklärung**
-§ 5. Der Errichtung einer verbindlichen Patientenverfügung muss eine umfassende ärztliche Aufklärung einschließlich einer Information über Wesen und Folgen der Patientenverfügung für die medizinische Behandlung vorangehen. Der aufklärende Arzt hat die Vornahme der Aufklärung und das Vorliegen der Einsichts- und Urteilsfähigkeit des Patienten unter Angabe seines Namens und seiner Anschrift durch eigenhändige Unterschrift zu dokumentieren und dabei auch darzulegen, dass und aus welchen Gründen der Patient die Folgen der Patientenverfügung zutreffend einschätzt, etwa weil sie sich auf eine Behandlung bezieht, die mit einer früheren oder aktuellen Krankheit des Patienten oder eines nahen Angehörigen zusammenhängt.
+§ 5. Der Errichtung einer verbindlichen Patientenverfügung muss eine umfassende ärztliche Aufklärung einschließlich einer Information über Wesen und Folgen der Patientenverfügung für die medizinische Behandlung vorangehen. Der aufklärende Arzt hat die Vornahme der Aufklärung und das Vorliegen der Entscheidungsfähigkeit des Patienten unter Angabe seines Namens und seiner Anschrift durch eigenhändige Unterschrift zu dokumentieren und dabei auch darzulegen, dass und aus welchen Gründen der Patient die Folgen der Patientenverfügung zutreffend einschätzt, etwa weil sie sich auf eine Behandlung bezieht, die mit einer früheren oder aktuellen Krankheit des Patienten oder eines nahen Angehörigen zusammenhängt.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40077278","since":"2006-06-01"} -->
@@ -56,12 +56,12 @@ language_status: "official"
 (2) Der Rechtsanwalt, Notar oder rechtskundige Mitarbeiter der Patientenvertretungen hat die Vornahme dieser Belehrung in der Patientenverfügung unter Angabe seines Namens und seiner Anschrift durch eigenhändige Unterschrift zu dokumentieren.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40077279","since":"2006-06-01"} -->
+<!-- {"label":"§ 7","id":"NOR40205087","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Erneuerung**
 § 7. (1) Eine Patientenverfügung verliert nach Ablauf von fünf Jahren ab der Errichtung ihre Verbindlichkeit, sofern der Patient nicht eine kürzere Frist bestimmt hat. Sie kann unter Einhaltung der Formerfordernisse des § 6 nach entsprechender ärztlicher Aufklärung erneuert werden; damit beginnt die Frist von fünf Jahren neu zu laufen.
 (2) Einer Erneuerung ist es gleichzuhalten, wenn einzelne Inhalte der Patientenverfügung nachträglich geändert werden. Dabei sind die Bestimmungen über die Errichtung einer verbindlichen Patientenverfügung entsprechend anzuwenden. Mit jeder nachträglichen Änderung beginnt die in Abs. 1 genannte Frist für die gesamte Patientenverfügung neu zu laufen.
-(3) Eine Patientenverfügung verliert nicht ihre Verbindlichkeit, solange sie der Patient mangels Einsichts-, Urteils- oder Äußerungsfähigkeit nicht erneuern kann.
+(3) Eine Patientenverfügung verliert nicht ihre Verbindlichkeit, solange sie der Patient mangels Entscheidungsfähigkeit nicht erneuern kann.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40077280","since":"2006-06-01"} -->
@@ -108,11 +108,11 @@ language_status: "official"
 § 13. Der Patient kann durch eine Patientenverfügung die ihm allenfalls aufgrund besonderer Rechtsvorschriften auferlegten Pflichten, sich einer Behandlung zu unterziehen, nicht einschränken.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40077286","since":"2006-06-01"} -->
+<!-- {"label":"§ 14","id":"NOR40205088","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Dokumentation**
 § 14. (1) Der aufklärende und der behandelnde Arzt haben Patientenverfügungen in die Krankengeschichte oder, wenn sie außerhalb einer Krankenanstalt errichtet wurden, in die ärztliche Dokumentation aufzunehmen.
-(2) Stellt ein Arzt im Zuge der Aufklärung nach § 5 fest, dass der Patient nicht über die zur Errichtung einer Patientenverfügung erforderlichen Einsichts- und Urteilsfähigkeit verfügt, so hat er dies, gegebenenfalls im Rahmen der Krankengeschichte, zu dokumentieren.
+(2) Stellt ein Arzt im Zuge der Aufklärung nach § 5 fest, dass der Patient nicht über die zur Errichtung einer Patientenverfügung erforderlichen Entscheidungsfähigkeit verfügt, so hat er dies, gegebenenfalls im Rahmen der Krankengeschichte, zu dokumentieren.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40077287","since":"2006-06-01"} -->
