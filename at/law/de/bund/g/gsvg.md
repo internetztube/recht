@@ -975,7 +975,7 @@ mit dem Anpassungsfaktor (§ 47) zu vervielfachen. Lit. b ist nicht anzuwenden, 
 § 54. Die Ansprüche auf die Leistungen aus der Kranken- und Pensionsversicherung entstehen in dem Zeitpunkt, in dem die hiefür vorgesehenen Voraussetzungen erfüllt werden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40027107","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
+<!-- {"label":"§ 55","id":"NOR40204936","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Anfall der Leistungen**
 § 55. (1) Soweit nichts anderes bestimmt ist, fallen die sich aus den Leistungsansprüchen ergebenden Leistungen mit dem Entstehen des Anspruches (§ 54) an.
@@ -1166,7 +1166,7 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 (5) Ein schriftlicher Bescheid ist nur im Falle der Ablehnung und auch dann nur auf Begehren des Pensionsberechtigten zu erteilen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40027109","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2002"} -->
+<!-- {"label":"§ 75","id":"NOR40204937","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Zahlungsempfänger**
 § 75. (1) Leistungen werden an den Anspruchsberechtigten ausgezahlt. Ist der Anspruchsberechtigte minderjährig, so ist die Leistung dem gesetzlichen Vertreter auszuzahlen. Mündige Minderjährige sind jedoch für Leistungen, die ihnen auf Grund ihrer eigenen Versicherung zustehen, selbst empfangsberechtigt. In den Fällen des gemäß § 194 entsprechend anzuwendenden § 361 Abs. 2 dritter Satz des Allgemeinen Sozialversicherungsgesetzes ist die Leistung unmittelbar an den Antragsteller auszuzahlen. Ist für einen Anspruchsberechtigten ein Sachwalter bestellt, so ist diesem die Leistung auszuzahlen, wenn die Angelegenheiten, mit deren Besorgung er betraut worden ist, die Empfangnahme der Leistung umfassen.
@@ -1685,19 +1685,15 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 § 104. § 31c ASVG ist mit der Maßgabe anzuwenden, dass in der Satzung vorzusehen ist, von welchen anspruchsberechtigten Personen ein Service-Entgelt einzuheben ist. Die Satzung hat hiebei auf die finanzielle Leistungsfähigkeit des Versicherungsträgers Bedacht zu nehmen. Die Einhebung erfolgt durch den Versicherungsträger.
 
 ## § 104a
-<!-- {"label":"§ 104a","id":"NOR40146870","since":"2013-01-01","amended_by":"BGBl. I Nr. 123/2012"} -->
+<!-- {"label":"§ 104a","id":"NOR40198580","since":"2018-07-01","amended_by":"BGBl. I Nr. 151/2017"} -->
 
 **3. Unterabschnitt**
 **Unterstützungsleistung bei lang andauernder Krankheit**
 **Unterstützungsleistung bei lang andauernder Krankheit**
-§ 104a. (1) Versicherte nach §§ 2 Abs. 1, 3 Abs. 1 Z 2 sowie 14a und 14b haben nach Maßgabe der folgenden Absätze bei Arbeitsunfähigkeit infolge Krankheit, wenn und solange der Versicherte infolge Krankheit nicht oder nur mit Gefahr der Verschlechterung seines Zustandes oder der Erkrankung seiner bisherigen Erwerbstätigkeit nachgehen kann, ab dem 43. Tag der Arbeitsunfähigkeit Anspruch auf eine tägliche Unterstützungsleistung in der Höhe von 26,97 € (Anm. 1). An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2013, der unter Bedachtnahme auf § 51 mit dem jeweiligen Anpassungsfaktor (§ 47) vervielfachte Betrag.
-________________
-(Anm. 1: gemäß BGBl. II Nr. 441/2012 für 2013: 27,73 €
-gemäß BGBl. II Nr. 434/2013 für 2014: 28,40 €
-gemäß BGBl. II Nr. 288/2014 für 2015: 28,88 €
-gemäß BGBl. II Nr. 417/2015 für 2016: 29,23 €
-gemäß BGBl. II Nr. 391/2016 für 2017: 29,46 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 29,93 €)
+§ 104a. (1) Versicherte nach §§ 2 Abs. 1, 3 Abs. 1 Z 2 sowie 14a und 14b haben nach Maßgabe der folgenden Absätze bei Arbeitsunfähigkeit infolge Krankheit, wenn und solange der Versicherte infolge Krankheit nicht oder nur mit Gefahr der Verschlechterung seines Zustandes oder der Erkrankung seiner bisherigen Erwerbstätigkeit nachgehen kann, ab dem 43. Tag der Arbeitsunfähigkeit rückwirkend vom 4. Tag der Arbeitsunfähigkeit an Anspruch auf eine tägliche Unterstützungsleistung in der Höhe von 26,97 € (Anm. 1). An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2013, der unter Bedachtnahme auf § 51 mit dem jeweiligen Anpassungsfaktor (§ 47) vervielfachte Betrag.
+(_____________________
+Anm. 1: gemäß BGBl. II Nr. 339/2017 für 2018: 29,93 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 30,53 €)
 (2) Anspruch auf Unterstützungsleistung haben
 - 1. jene in Abs. 1 genannten selbständig Erwerbstätigen, bei denen die Aufrechterhaltung ihres Betriebes von deren persönlicher Arbeitsleistung abhängt und die in ihrem Unternehmen regelmäßig keinen oder weniger als 25 Dienstnehmer/innen beschäftigen, wobei die Anzahl der Dienstnehmer/innen nach § 77a des ArbeitnehmerInnenschutzgesetzes (ASchG), BGBl. Nr. 450/1994, zu ermitteln ist,
 - 2. bis zu einer Höchstdauer von 20 Wochen für ein und dieselbe Krankheit, auch wenn während dieser Zeit zu der Krankheit, für die eine Unterstützungsleistung zuerst gewährt wurde, eine neue Krankheit hinzugetreten ist.
