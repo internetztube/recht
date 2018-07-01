@@ -21,12 +21,12 @@ language_status: "official"
 § 1. Rechtspfleger sind Gerichtsbeamte, denen als Organen des Bundes auf Grund der Bestimmungen dieses Bundesgesetzes die Besorgung von Geschäften der Gerichtsbarkeit übertragen ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40105089","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 2","id":"NOR40192661","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Arbeitsgebiete**
 § 2. Ein Gerichtsbeamter kann für eines oder mehrere der folgenden Arbeitsgebiete zum Rechtspfleger bestellt werden:
 - 1. Zivilprozeß-, Exekutions- und Insolvenzsachen;
-- 2. Verlassenschaftssachen, Kindschafts- und Sachwalterschaftsangelegenheiten sowie Angelegenheiten des Gerichtserlages und der Einziehung gerichtlicher Verwahrnisse;
+- 2. Verlassenschaftssachen, Kindschafts-, Erwachsenenschutz- und Kuratelsangelegenheiten sowie Angelegenheiten des Gerichtserlages und der Einziehung gerichtlicher Verwahrnisse;
 - 3. Grundbuchs- und Schiffsregistersachen;
 - 4. Sachen des Firmenbuchs.
 
@@ -202,28 +202,28 @@ language_status: "official"
 (3) Die Ermittlung des Wertes nach Abs. 2 Z 1 lit. a hat nach § 167 AußStrG zu erfolgen. Wird eine Bewertung zum Verkehrswert (§ 167 Abs. 1 AußStrG) oder nach dem Liegenschaftsbewertungsgesetz (§ 167 Abs. 2 AußStrG) vorgenommen, ist der so ermittelte Wert zu Grunde zu legen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40187859","since":"2018-01-01","amended_by":"BGBl. I Nr. 98/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40192663","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Wirkungskreis in Kindschafts- und Sachwalterschaftsangelegenheiten**
-§ 19. (1) Der Wirkungskreis in Kindschafts- und Sachwalterschaftsangelegenheiten umfasst:
+**Wirkungskreis in Kindschafts-, Erwachsenenschutz- und Kuratelsangelegenheiten**
+§ 19. (1) Der Wirkungskreis in Kindschafts-, Erwachsenenschutz- und Kuratelsangelegenheiten umfasst:
 - 1. die Geschäfte in Pflegschaftsangelegenheiten;
 - 2. die Entscheidung über Anträge auf Bewilligung einer Exekution zur Sicherstellung nach § 372 EO durch die in § 374 Abs. 1 EO angeführten Exekutionsmittel, ausgenommen die Zwangsverwaltung, auf Grund eines vom Pflegschaftsgericht geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 - 3. die Entscheidung über die Bewilligung, Aufhebung oder Einschränkung einer einstweiligen Verfügung nach § 382a EO sowie einer einstweiligen Verfügung nach § 382 Z 8 lit. a EO, sofern das damit in Zusammenhang stehende Verfahren in der Hauptsache in den Wirkungskreis des Rechtspflegers fällt;
 - 4. Verfahren über den gesetzlichen Unterhaltsanspruch volljähriger Kinder;
 - 5. die Entscheidung über Anträge nach den §§ 35 und 36 EO in Unterhaltssachen nach Z 1 und 4.
 (2) Dem Richter bleiben vorbehalten:
-- 1. Verfahren über die Abstammung, Ehelicherklärung, Erklärung der Ehemündigkeit, Entscheidung über das Vorliegen der notwendigen Einsichts- und Urteilsfähigkeit oder Geschäftsfähigkeit, Genehmigung eines Pflegevertrages, Bewilligung der Annahme an Kindes statt sowie deren Widerruf oder Aufhebung;
+- 1. Verfahren über die Abstammung, Ehelicherklärung, Erklärung der Ehemündigkeit, Entscheidung über das Vorliegen der notwendigen Entscheidungsfähigkeit oder Geschäftsfähigkeit, Genehmigung eines Pflegevertrages, Bewilligung der Annahme an Kindes statt sowie deren Widerruf oder Aufhebung;
 - 2. Verfahren zur Regelung und zur Entziehung einzelner oder aller aus den familienrechtlichen Beziehungen erfließenden rein persönlichen Rechte und Pflichten, insbesondere über die Obsorge und die persönlichen Kontakte, sowie Verfahren zur Ersetzung von Einwilligungen und Zustimmungen.
 - 3. die Genehmigung von Vertretungshandlungen oder Einwilligungserklärungen gesetzlicher Vertreter, ausgenommen die Genehmigung von Unterhaltsvereinbarungen;
-- 4. die Überwachung der Anlegung, der Verwaltung und der Veränderung am Stand des Vermögens eines Minderjährigen oder sonstigen Pflegebefohlenen, wenn der in sinngemäßer Anwendung des § 18 Abs. 3 ermittelte Wert des Vermögens 150 000 Euro übersteigt;
-- 5. Verfahren zur Bestellung oder Enthebung
-  - a) eines Sachwalters für behinderte Personen einschließlich der Beendigung, Einschränkung oder Erweiterung der Sachwalterschaft,
-  - b) eines Kurators für Ungeborene nach § 274 ABGB,
-  - c) eines Kurators für Abwesende, wenn sie nicht österreichische Staatsbürger sind oder wenn Anhaltspunkte für deren Aufenthalt im Ausland gegeben sind, sowie für unbekannte Teilnehmer an einem Geschäft nach § 276 ABGB;
-- 6. alle nicht rein vermögensrechtlichen Entscheidungen über Personen,
-  - a) die nicht österreichische Staatsbürger sind oder die ihren gewöhnlichen Aufenthalt im Ausland haben,
-  - b) die in einer Krankenanstalt untergebracht werden sollen oder untergebracht sind;
-- 7. die Belehrung von Minderjährigen über das Unrecht strafbarer Handlungen und deren mögliche Folgen auf Grund von durch die Staatsanwaltschaft zurückgelegten und dem Pflegschaftsgericht übermittelten Anzeigen.
+- 4. die Überwachung der Anlegung, der Verwaltung und der Veränderung am Stand des Vermögens eines Minderjährigen oder einer sonstigen schutzberechtigten Person, wenn der in sinngemäßer Anwendung des § 18 Abs. 3 ermittelte Wert des Vermögens 150 000 Euro übersteigt;
+- 5. Verfahren zur Bestellung, Erweiterung, Einschränkung, Übertragung oder Beendigung
+  - a) eines Erwachsenenvertreters einschließlich der Erneuerung oder Beendigung sowie der Anordnung eines Genehmigungsvorbehalts (§ 129 AußStrG), der Überwachung des Lebenssituationsberichts (§ 130 AußStrG) und der Kontrolle von Rechtshandlungen in der Personensorge (§ 131 AußStrG),
+  - b) eines Kurators für noch nicht Gezeugte und Ungeborene (§ 277 Abs. 1 Z 1 und 2 ABGB),
+  - c) eines Kurators für Abwesende, wenn sie nicht österreichische Staatsbürger sind oder wenn Anhaltspunkte für deren Aufenthalt im Ausland gegeben sind, sowie für unbekannte Teilnehmer an einem Geschäft (§ 277 Abs. 1 Z 3 und 4 ABGB);
+- 6. alle nicht rein vermögensrechtlichen Entscheidungen über Personen, die nicht österreichische Staatsbürger sind oder die ihren gewöhnlichen Aufenthalt im Ausland haben;
+- 7. die Belehrung von Minderjährigen über das Unrecht strafbarer Handlungen und deren mögliche Folgen auf Grund von durch die Staatsanwaltschaft zurückgelegten und dem Pflegschaftsgericht übermittelten Anzeigen;
+- 8. Angelegenheiten nach dem UbG;
+- 9. Angelegenheiten nach dem HeimAufG.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40124547","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
