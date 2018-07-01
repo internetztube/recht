@@ -778,8 +778,7 @@ Die Verwendungsdauer wird durch einen Urlaub unter Entfall der Bezüge (Karenzur
 § 29b. (1) Dem Vertragsbediensteten kann auf Antrag ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
 (2) Eine Vertragsbedienstete oder ein Vertragsbediensteter,
 - 1. die oder der befristet zum Mitglied eines Organs einer zwischenstaatlichen Einrichtung über Vorschlag der oder im Einvernehmen mit der Republik Österreich bestellt wird oder
-- 2. die oder der zur Vizepräsidentin oder zum Vizepräsidenten eines Landesschulrats oder des Stadtschulrats Wien bestellt wird oder
-- 2a. die oder der gemäß § 14 des Bundesgesetzes über die Einrichtung von Bildungsdirektionen in den Ländern (Bildungsdirektionen-Einrichtungsgesetz – BD-EG), BGBl. I Nr. 138/2017, mit der Funktion der Bildungsdirektorin oder des Bildungsdirektors betraut wird oder
+- 2. die oder der gemäß § 14 des Bundesgesetzes über die Einrichtung von Bildungsdirektionen in den Ländern (Bildungsdirektionen-Einrichtungsgesetz – BD-EG), BGBl. I Nr. 138/2017, mit der Funktion der Bildungsdirektorin oder des Bildungsdirektors betraut wird oder
 - 3. die oder der durch Dienstvertrag mit der Funktion einer Generalsekretärin oder eines Generalsekretärs gemäß § 7 Abs. 11 BMG betraut wird oder
 - 4. die oder der zur Rektorin oder zum Rektor gemäß § 23 des Universitätsgesetzes 2002 (UG), BGBl. I Nr. 120, oder zur hauptamtlichen Vizerektorin oder zum hauptamtlichen Vizerektor gemäß § 24 UG einer Universität gewählt wird oder
 - 5. die oder der zur Rektorin oder zum Rektor oder zur Vizerektorin oder zum Vizerektor einer Pädagogischen Hochschule gemäß § 1 Abs. 1 oder § 4 Abs. 1 Z 1 des Hochschulgesetzes 2005 (HG), BGBl. I Nr. 30/2006, bestellt wird,
