@@ -151,21 +151,20 @@ ist verboten.
 so hat der medizinische Masseur unverzüglich Meldung an den Dienstgeber zu erstatten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40078489","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 8","id":"NOR40204907","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **2. Abschnitt**
 **Berufsberechtigung als medizinischer Masseur**
 **Berufsberechtigung Medizinischer Masseur**
 § 8. (1) Zur Ausübung des Berufs des medizinischen Masseurs sind Personen berechtigt, die
-- 1. eigenberechtigt sind,
+- 1. handlungsfähig in allen Belangen im Hinblick auf die Berufsausübung sind,
 - 2. die für die Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit besitzen,
 - 3. über die für die Berufsausübung erforderlichen Sprachkenntnisse verfügen und
 - 4. einen Qualifikationsnachweis (§§ 9, 10 und 11) erbringen.
 (2) Zur Ausübung des Berufs des medizinischen Masseurs sind auch folgende Personen berechtigt:
 - 1. Angehörige des physiotherapeutischen Dienstes und
 - 2. Heilmasseure.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 90/2006)
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 90/2006)
+(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 90/2006)
 (5) Nicht vertrauenswürdig ist,
 - 1. wer wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer Freiheitsstrafe verurteilt wurde, solange die Verurteilung nicht getilgt ist, und
 - 2. wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder ähnlichen strafbaren Handlung bei Ausübung des Berufs des medizinischen Masseurs zu befürchten ist.
@@ -267,7 +266,7 @@ gelten die Regelungen über die Ausbildung zum medizinischen Masseur.
 erfolgen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40179782","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 15","id":"NOR40204908","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Entziehung der Berufsberechtigung als medizinischer Masseur**
 § 15. (1) Die auf Grund
@@ -280,6 +279,16 @@ eines medizinischen Masseurs zuständige Bezirksverwaltungsbehörde hat die Bere
 - 2. gegen die Wiederaufnahme der Berufsausübung keine Bedenken bestehen,
 ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Hauptwohnsitzes, dann auf Grund des in Aussicht genommenen Dienstortes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die eingezogenen Urkunden sind wieder auszufolgen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
 (4) Der Bundesminister für Gesundheit hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiedererteilung gemäß Abs. 3 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+(5) Im Falle eines Strafverfahrens gegen einen Berufsangehörigen haben
+- 1. die Staatsanwaltschaften über den Beginn und die Beendigung des Ermittlungsverfahrens und
+- 2. die Strafgerichte über
+  - a) die Verhängung und Aufhebung der Untersuchungshaft sowie
+  - b) die Beendigung eines Hauptverfahrens nach der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, unter Anschluss der das Verfahren abschließenden Entscheidung
+die gemäß Abs. 1 zuständige Bezirksverwaltungsbehörde zu verständigen.
+(6) Die Gerichte sind verpflichtet, die gemäß Abs. 1 zuständige Bezirksverwaltungsbehörde über
+- 1. die Bestellung einer gerichtlichen Erwachsenenvertretung und
+- 2. die Eintragung einer gewählten oder gesetzlichen Erwachsenenvertretung in das Österreichische Zentrale Vertretungsverzeichnis
+für einen Berufsangehörigen zu verständigen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40179783","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
@@ -515,13 +524,13 @@ zu informieren. Dabei ist sicherzustellen, dass in jedem Fall die der behandelte
 (5) In den Fällen eines Verdachts im Sinne des Abs. 2 sind Aufzeichnungen über die den Verdacht begründenden Wahrnehmungen zu führen. Den gemäß Abs. 3 oder 4 verständigten Behörden oder öffentlichen Dienststellen ist hierüber Auskunft zu erteilen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40078494","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 36","id":"NOR40204909","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **3. Abschnitt**
 **Berufsberechtigung als Heilmasseur**
-**Berufsberechtigung Heilmasseur**
+**Berufsberechtigung – Heilmasseur**
 § 36. Zur Ausübung des Berufs des Heilmasseurs sind Personen berechtigt, die
-- 1. eigenberechtigt sind,
+- 1. handlungsfähig in allen Belangen im Hinblick auf die Berufsausübung sind,
 - 2. die für die Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit besitzen,
 - 3. über die für die Berufsausübung erforderlichen Sprachkenntnisse verfügen und entweder
 - 4. einen Qualifikationsnachweis (§§ 38, 39 und 41) erbringen oder
@@ -678,7 +687,7 @@ erfolgen.
 - 2. ihm die Berechtigung zur Berufsausübung zum Zeitpunkt der Ausstellung der Bescheinigung nicht entzogen ist.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40179787","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 47","id":"NOR40204910","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Entziehung der Berufsberechtigung als Heilmasseur**
 § 47. (1) Die auf Grund
@@ -694,6 +703,16 @@ einzuziehen sowie die Landeshauptmänner und der Bundesminister für soziale Sic
 - 2. gegen die Wiederaufnahme der Berufsausübung keine Bedenken bestehen,
 ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch die auf Grund des Wohnsitzes zuständige Bezirksverwaltungsbehörde wieder zu erteilen. Die eingezogenen Urkunden sind wieder auszufolgen sowie die Landeshauptmänner und der Bundesminister für soziale Sicherheit und Generationen zu benachrichtigen.
 (4) Der Bundesminister für Gesundheit hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiedererteilung gemäß Abs. 3 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+(5) Im Falle eines Strafverfahrens gegen einen Berufsangehörigen haben
+- 1. die Staatsanwaltschaften über den Beginn und die Beendigung des Ermittlungsverfahrens und
+- 2. die Strafgerichte über
+  - a) die Verhängung und Aufhebung der Untersuchungshaft sowie
+  - b) die Beendigung eines Hauptverfahrens nach der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, unter Anschluss der das Verfahren abschließenden Entscheidung
+die gemäß Abs. 1 zuständige Bezirksverwaltungsbehörde zu verständigen.
+(6) Die Gerichte sind verpflichtet, die gemäß Abs. 1 zuständige Bezirksverwaltungsbehörde über
+- 1. die Bestellung einer gerichtlichen Erwachsenenvertretung und
+- 2. die Eintragung einer gewählten oder gesetzlichen Erwachsenenvertretung in das Österreichische Zentrale Vertretungsverzeichnis
+für einen Berufsangehörigen zu verständigen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40179788","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
