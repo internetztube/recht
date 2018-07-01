@@ -95,7 +95,7 @@ sind, sofern nicht anderes bestimmt ist, dem Empfänger entweder persönlich ode
 (3) Jede wahlberechtigte Person hat nur eine Stimme; sie darf auch nur in eine der Wählerlisten eingetragen werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40188016","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
+<!-- {"label":"§ 9","id":"NOR40188044","since":"2018-07-01","amended_by":"BGBl. II Nr. 355/2016"} -->
 
 **Wahlkörper**
 § 9. (1) Wahlkörper sind
@@ -108,6 +108,10 @@ sind, sofern nicht anderes bestimmt ist, dem Empfänger entweder persönlich ode
   - a) Kurie der angestellten Ärzte (Ärztinnen) und
   - b) Kurie der niedergelassenen Ärzte (Ärztinnen).
 (2) Die Wahlkörperzugehörigkeit einer wahlberechtigten Person richtet sich nach ihrer Eintragung in die Ärzteliste der Österreichischen Ärztekammer zum Zeitpunkt des Stichtages (§ 2 Z 3).
+Die Ärztekammern in den Bundesländern haben Ärzten (Ärztinnen), für die
+- 1. gemäß § 71 Abs. 4 des Ärztegesetzes 1998 ein Kurienwechsel oder
+- 2. gemäß § 72 Abs. 2 des Ärztegesetzes 1998 ein Sektionswechsel
+in Betracht kommt, postalisch über die Wechselmöglichkeit zu informieren; dabei ist insbesondere auf das Ende der Fristen zum Kurien- und Sektionswechsel hinzuweisen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40188017","since":"2016-12-02","amended_by":"BGBl. II Nr. 355/2016"} -->
