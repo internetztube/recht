@@ -607,6 +607,12 @@ Die Gewährung eines Vorschusses kann von Sicherstellungen abhängig gemacht wer
 - 3. der Vertragsbedienstete freigesprochen
 worden ist.
 
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40206089","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+
+**Besondere Hilfeleistungen an Vertragsbedienstete und deren Hinterbliebene**
+§ 25a. Erleidet eine Vertragsbedienstete oder ein Vertragsbediensteter einen Dienstunfall gemäß § 90 Abs. 1 des Beamten-Kranken- und Unfallversicherungsgesetzes – B-KUVG, BGBl. Nr. 200/1967, oder einen Arbeitsunfall gemäß § 175 Abs. 1 ASVG in unmittelbarer Ausübung ihrer oder seiner dienstlichen Pflichten, bestehen Ansprüche auf besondere Hilfeleistungen nach Maßgabe der Bestimmungen der §§ 23a bis 23f GehG.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40216126","since":"2015-02-12","amended_by":"BGBl. I Nr. 58/2019"} -->
 
