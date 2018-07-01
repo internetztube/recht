@@ -32,14 +32,12 @@ language_status: "official"
 § 3. Aus dem Versprechen, eine eingetragene Partnerschaft begründen zu wollen, kann nicht geklagt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40112705","since":"2010-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40192576","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **2. Abschnitt**
 **Begründung der eingetragenen Partnerschaft**
-**Volljährigkeit und Geschäftsfähigkeit**
-§ 4. (1) Eine eingetragene Partnerschaft kann nicht begründen, wer minderjährig oder zwar volljährig, aber geschäftsunfähig ist.
-(2) Eine volljährige Person, die in ihrer Geschäftsfähigkeit beschränkt ist, bedarf zur Begründung einer eingetragenen Partnerschaft der Einwilligung der mit der gesetzlichen Vertretung betrauten Person.
-(3) Wird die nach Abs. 2 erforderliche Einwilligung verweigert, so hat das Gericht sie auf Antrag der beschränkt geschäftsfähigen Person zu ersetzen, wenn keine gerechtfertigten Gründe für die Weigerung vorliegen.
+**Partnerschaftsfähigkeit**
+§ 4. Eine eingetragene Partnerschaft kann begründen, wer volljährig und entscheidungsfähig ist.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40112706","since":"2010-01-01"} -->
@@ -109,41 +107,41 @@ language_status: "official"
 (3) Auf Verlangen des Unterhaltsberechtigten ist der Unterhalt auch bei aufrechter Haushaltsgemeinschaft ganz oder zum Teil in Geld zu leisten, soweit nicht ein solches Verlangen, insbesondere im Hinblick auf die zur Deckung der Bedürfnisse zur Verfügung stehenden Mittel, unbillig wäre. Auf den Unterhaltsanspruch an sich kann im Vorhinein nicht verzichtet werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40112714","since":"2010-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40192577","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **4. Abschnitt**
 **Auflösung der eingetragenen Partnerschaft**
 **Gründe der Auflösung**
-§ 13. Die eingetragene Partnerschaft wird durch den Tod oder die Todeserklärung eines eingetragenen Partners oder durch eine gerichtliche Auflösungsentscheidung aufgelöst.
+§ 13. (1) Die eingetragene Partnerschaft wird durch den Tod oder die Todeserklärung eines eingetragenen Partners oder durch eine gerichtliche Auflösungsentscheidung aufgelöst.
+(2) Die Auflösung kann ein eingetragener Partner nur selbst begehren, wenn er dafür entscheidungsfähig ist. Fehlt ihm diese Fähigkeit, so kann ihn ein gesetzlicher Vertreter dabei nur vertreten, wenn die Vertretungshandlung zur Wahrung seines Wohles erforderlich ist. Gibt der eingetragene Partner aber zu erkennen, dass er die vom gesetzlichen Vertreter geplante Vertretungshandlung ablehnt, so hat diese zu unterbleiben, es sei denn, sein Wohl wäre sonst erheblich gefährdet.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40112715","since":"2010-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40192578","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Auflösung wegen Willensmängeln**
 § 14. (1) Ein eingetragener Partner kann mit Klage die Auflösung der eingetragenen Partnerschaft begehren, wenn er
-- 1. zur Zeit der Begründung oder im Falle des § 19 Abs. 2 Z 2 zur Zeit der Bestätigung in der Geschäftsfähigkeit beschränkt war und die mit seiner gesetzlichen Vertretung betraute Person nicht die Einwilligung zur Begründung der eingetragenen Partnerschaft oder zur Bestätigung erteilt hat;
+- 1. zur Zeit der Begründung oder im Fall des § 19 Abs. 2 Z 2 zur Zeit der Bestätigung in der Partnerschaftsfähigkeit beschränkt war;
 - 2. bei der Begründung nicht wusste, dass es sich um die Begründung einer eingetragenen Partnerschaft handelt, oder dies zwar wusste, aber eine Erklärung, die eingetragene Partnerschaft begründen zu wollen, nicht abgeben wollte;
 - 3. sich in der Person des anderen irrte;
 - 4. sich bei der Begründung der eingetragenen Partnerschaft über solche die Person des anderen betreffende Umstände irrte, die ihn bei Kenntnis der Sachlage und bei richtiger Würdigung des Wesens der eingetragenen Partnerschaft von der Begründung abgehalten hätten;
 - 5. zur Begründung der eingetragenen Partnerschaft mit Wissen des anderen durch arglistige Täuschung über solche Umstände, ausgenommen solche über Vermögensverhältnisse, bestimmt wurde, die ihn bei Kenntnis der Sachlage und bei richtiger Würdigung des Wesens der eingetragenen Partnerschaft von der Begründung abgehalten hätten, oder
 - 6. zur Begründung der eingetragenen Partnerschaft widerrechtlich durch Drohung bestimmt wurde.
 (2) Die Auflösung ist ausgeschlossen, wenn
-- 1. der eingetragene Partner nach Wegfall des Irrtums oder der Zwangslage oder nach der Entdeckung der Täuschung oder nach Erlangung der vollen Geschäftsfähigkeit zu erkennen gegeben hat, dass er die eingetragene Partnerschaft dennoch fortsetzen will;
-- 2. im Fall des Abs. 1 Z 1 die mit seiner gesetzlichen Vertretung betraute Person die eingetragene Partnerschaft genehmigt hat, oder
+- 1. der eingetragene Partner nach Wegfall des Irrtums oder der Zwangslage oder nach der Entdeckung der Täuschung oder nach Erlangung der Partnerschaftsfähigkeit zu erkennen gegeben hat, dass er die eingetragene Partnerschaft dennoch fortsetzen will;
+(Anm.: Z 2 aufgehoben durch Art. 3 Z 5, BGBl. I Nr. 59/2017)
 - 3. im Fall des Abs. 1 Z 4 das Verlangen mit Rücksicht auf die Gestaltung der bisherigen Lebensgemeinschaft sittlich nicht gerechtfertigt erscheint.
-(3) Im Fall des Abs. 1 Z 1 kann, solange der eingetragene Partner in der Geschäftsfähigkeit beschränkt ist, nur die mit seiner gesetzlichen Vertretung betraute Person die Auflösung der eingetragenen Partnerschaft begehren.
-(4) Die Auflösungsklage nach Abs. 1 kann nur binnen eines Jahres erhoben werden. Die Frist beginnt in den Fällen des Abs. 1 Z 1 mit dem Zeitpunkt, in dem die Begründung oder die Bestätigung der eingetragenen Partnerschaft dem gesetzlichen Vertreter bekannt wird oder der eingetragene Partner die unbeschränkte Geschäftsfähigkeit erlangt, in den Fällen des Abs. 1 Z 2 bis 5 mit dem Zeitpunkt, in dem er den Irrtum oder die Täuschung entdeckt, im Fall des Abs. 1 Z 6 mit dem Zeitpunkt, in dem die Zwangslage aufhört.
-(5) Der Lauf der Frist ist gehemmt, solange der klageberechtigte Teil innerhalb der letzten sechs Monate der Klagefrist durch einen unabwendbaren Zufall an der Erhebung der Auflösungsklage gehindert ist. Hat ein klageberechtigter Teil, der geschäftsunfähig ist, keinen gesetzlichen Vertreter, so endet die Klagefrist nicht vor dem Ablauf von sechs Monaten nach dem Zeitpunkt, von dem an er die Auflösungsklage selbständig erheben kann oder in dem der Mangel der Vertretung aufhört. Hat der gesetzliche Vertreter eines geschäftsunfähigen Teils die Auflösungsklage nicht rechtzeitig erhoben, so kann der eingetragene Partner selbst innerhalb von sechs Monaten seit dem Wegfall der Geschäftsunfähigkeit die Auflösungsklage erheben.
+(Anm.: Abs. 3 aufgehoben durch Art. 3 Z 6, BGBl. I Nr. 59/2017)
+(4) Die Auflösungsklage nach Abs. 1 kann nur binnen eines Jahres erhoben werden. Die Frist beginnt in den Fällen des Abs. 1 Z 1 mit dem Zeitpunkt, in dem die Begründung oder die Bestätigung der eingetragenen Partnerschaft dem gesetzlichen Vertreter bekannt wird oder der eingetragene Partner die Partnerschaftsfähigkeit erlangt, in den Fällen des Abs. 1 Z 2 bis 5 mit dem Zeitpunkt, in dem er den Irrtum oder die Täuschung entdeckt, im Fall des Abs. 1 Z 6 mit dem Zeitpunkt, in dem die Zwangslage aufhört.
+(5) Der Lauf der Frist ist gehemmt, solange der klageberechtigte Teil innerhalb der letzten sechs Monate der Klagefrist durch einen unabwendbaren Zufall an der Erhebung der Auflösungsklage gehindert ist. Hat ein nicht entscheidungsfähiger klageberechtigter Teil keinen gesetzlichen Vertreter, so endet die Klagefrist nicht vor dem Ablauf von sechs Monaten nach dem Zeitpunkt, von dem an er die Auflösungsklage selbständig erheben kann oder in dem der Mangel der Vertretung aufhört. Hat der gesetzliche Vertreter eines nicht entscheidungsfähigen Teils die Auflösungsklage nicht rechtzeitig erhoben, so kann der eingetragene Partner selbst innerhalb von sechs Monaten nach dem Erlangen der Entscheidungsfähigkeit die Auflösungsklage erheben.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40112716","since":"2010-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40192579","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Auflösung wegen Verschuldens oder wegen Zerrüttung**
 § 15. (1) Ein eingetragener Partner kann mit Klage die Auflösung der eingetragenen Partnerschaft begehren, wenn der andere Teil durch eine schwere Verfehlung die eingetragene Partnerschaft schuldhaft so tief zerrüttet hat, dass die Wiederherstellung einer ihrem Wesen entsprechenden Lebensgemeinschaft nicht erwartet werden kann. Eine schwere Verfehlung liegt insbesondere vor, wenn ein eingetragener Partner dem anderen körperliche Gewalt oder schweres seelisches Leid zugefügt hat. Wer selbst eine Verfehlung begangen hat, kann die Auflösung der eingetragenen Partnerschaft nicht begehren, wenn nach der Art der Verfehlung, insbesondere wegen des Zusammenhangs der Verfehlung des anderen Teils mit dem eigenen Verschulden, das Auflösungsbegehren bei richtiger Würdigung des Wesens der eingetragenen Partnerschaft sittlich nicht gerechtfertigt ist.
 (2) Ein eingetragener Partner kann mit Klage die Auflösung der eingetragenen Partnerschaft begehren, wenn
-- 1. die eingetragene Partnerschaft infolge eines Verhaltens des anderen, das nicht als schuldhafte Verfehlung betrachtet werden kann, weil es auf einer geistigen Störung beruht, so tief zerrüttet ist, dass die Wiederherstellung einer dem Wesen der eingetragenen Partnerschaft entsprechenden Lebensgemeinschaft nicht erwartet werden kann,
-- 2. der andere geisteskrank ist, die Krankheit einen solchen Grad erreicht hat, dass die geistige Gemeinschaft zwischen den beiden aufgehoben ist, und eine Wiederherstellung dieser Gemeinschaft nicht erwartet werden kann, oder
-- 3. der andere an einer schweren ansteckenden oder ekelerregenden Krankheit leidet und deren Heilung oder die Beseitigung der Ansteckungsgefahr in absehbarer Zeit nicht erwartet werden kann.
+- 1. die eingetragene Partnerschaft infolge eines Verhaltens des anderen, das nicht als schuldhafte Verfehlung betrachtet werden kann, weil es auf einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung seiner Entscheidungsfähigkeit beruht, so tief zerrüttet ist, dass die Wiederherstellung einer dem Wesen der eingetragenen Partnerschaft entsprechenden Lebensgemeinschaft nicht erwartet werden kann, oder
+- 2. der andere an einer schweren ansteckenden oder ekelerregenden Krankheit leidet und deren Heilung oder die Beseitigung der Ansteckungsgefahr in absehbarer Zeit nicht erwartet werden kann.
 (3) Ist die häusliche Gemeinschaft der eingetragenen Partner seit drei Jahren aufgehoben, so kann jeder Teil wegen tiefgreifender unheilbarer Zerrüttung der eingetragenen Partnerschaft deren Auflösung mit Klage begehren. Dem Begehren ist jedenfalls stattzugeben.
 (4) In den Fällen des Abs. 2 darf die eingetragene Partnerschaft nicht aufgelöst werden, wenn das Auflösungsbegehren sittlich nicht gerechtfertigt ist. Dies ist in der Regel dann anzunehmen, wenn die Auflösung den anderen außergewöhnlich hart träfe. Ob dies der Fall ist, richtet sich nach den Umständen, namentlich auch nach der Dauer der eingetragenen Partnerschaft, dem Lebensalter beider und dem Anlass der Erkrankung.
 (5) Ist die Lebensgemeinschaft der eingetragenen Partner seit mindestens einem halben Jahr aufgehoben, gestehen beide die unheilbare Zerrüttung des partnerschaftlichen Verhältnisses zu und besteht zwischen ihnen Einvernehmen über die Auflösung der eingetragenen Partnerschaft, so können sie die Auflösung gemeinsam beantragen. Die eingetragene Partnerschaft darf nur aufgelöst werden, wenn beide eine schriftliche Vereinbarung über ihre unterhaltsrechtlichen Beziehungen und die gesetzlichen vermögensrechtlichen Ansprüche im Verhältnis zueinander für den Fall der Auflösung dem Gericht unterbreiten oder vor Gericht schließen.
@@ -175,18 +173,18 @@ language_status: "official"
 (5) Wird in demselben Rechtsstreit Auflösung aus Gründen des § 14 und des § 15 begehrt, so ist die Schuld des eingetragenen Partners, die das Auflösungsbegehren nach § 15 oder einen Schuldantrag gegenüber diesem Begehren rechtfertigt, im Schuldausspruch zu berücksichtigen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40112720","since":"2010-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40192580","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **5. Abschnitt**
 **Nichtigkeit der eingetragenen Partnerschaft**
 § 19. (1) Eine eingetragene Partnerschaft ist nur in den Fällen nichtig, in denen dies in den folgenden Absätzen bestimmt ist. Niemand kann sich auf die Nichtigkeit einer eingetragenen Partnerschaft berufen, solange diese nicht durch gerichtliches Urteil für nichtig erklärt worden ist. Einer dritten Person gegenüber können aus der Nichtigkeit der eingetragenen Partnerschaft Einwendungen gegen ein zwischen der dritten Person und einem eingetragenen Partner vorgenommenes Rechtsgeschäft oder gegen ein zwischen ihnen ergangenes rechtskräftiges Urteil nur hergeleitet werden, wenn die eingetragene Partnerschaft bereits zur Zeit der Vornahme des Rechtsgeschäfts oder zur Zeit des Eintritts der Rechtshängigkeit für nichtig erklärt oder die Nichtigkeit der dritten Person bekannt war.
 (2) Eine eingetragene Partnerschaft ist nichtig, wenn
 - 1. ihre Begründung nicht in der durch § 6 Abs. 2 und 3 vorgeschriebenen Form stattgefunden hat; sie ist jedoch als von Anfang an gültig anzusehen, wenn beide eingetragenen Partner nach ihrer Begründung fünf Jahre oder, falls einer von ihnen vorher verstorben ist, bis zu dessen Tod, jedoch mindestens drei Jahre, als eingetragene Partner miteinander gelebt haben, es sei denn, dass bei Ablauf der fünf Jahre oder zur Zeit des Todes des einen Teils die Nichtigkeitsklage erhoben ist;
-- 2. ein eingetragener Partner zur Zeit der Begründung der eingetragenen Partnerschaft geschäftsunfähig war oder sich im Zustand der Bewusstlosigkeit oder vorübergehenden Störung der Geistestätigkeit befand; die eingetragene Partnerschaft ist jedoch als von Anfang an gültig anzusehen, wenn er nach dem Wegfall der Geschäftsunfähigkeit, der Bewusstlosigkeit oder der Störung der Geistestätigkeit zu erkennen gibt, die eingetragene Partnerschaft fortsetzen zu wollen;
+- 2. ein eingetragener Partner bei Begründung der eingetragenen Partnerschaft nicht partnerschaftsfähig war; die eingetragene Partnerschaft ist jedoch als von Anfang an gültig anzusehen, wenn er nach Erlangen dieser Fähigkeit zu erkennen gibt, die eingetragene Partnerschaft fortsetzen zu wollen;
 - 3. ein eingetragener Partner zur Zeit ihrer Begründung mit einer dritten Person in gültiger Ehe oder in gültiger eingetragener Partnerschaft lebte;
 - 4. sie den Verboten des § 5 Abs. 1 Z 3 zuwider zwischen Verwandten begründet worden ist, oder
 - 5. sie ausschließlich oder vorwiegend zu dem Zweck begründet worden ist, dem einen eingetragenen Partner die Führung des Namens des anderen oder den Erwerb der Staatsangehörigkeit des anderen zu ermöglichen, ohne dass die partnerschaftliche Lebensgemeinschaft begründet werden soll; sie ist jedoch als von Anfang an gültig anzusehen, wenn beide eingetragenen Partner nach ihrer Begründung fünf Jahre oder, falls einer von ihnen vorher verstorben ist, bis zu dessen Tod, jedoch mindestens drei Jahre, als eingetragene Partner miteinander gelebt haben, es sei denn, dass bei Ablauf der fünf Jahre oder zur Zeit des Todes des einen Teils die Nichtigkeitsklage erhoben ist.
-(3) Die Nichtigkeit kann jeder eingetragene Partner oder die Staatsanwaltschaft, im Fall des Abs. 2 Z 3 auch der frühere Ehegatte oder eingetragene Partner, durch Klage geltend machen. Ist die eingetragene Partnerschaft aufgelöst, so kann nur die Staatsanwaltschaft die Nichtigkeitsklage erheben. Sind beide eingetragenen Partner verstorben, so kann eine Nichtigkeitsklage nicht mehr erhoben werden.
+(3) Die Nichtigkeit kann jeder eingetragene Partner oder – ausgenommen im Fall des Abs. 2 Z 2 – die Staatsanwaltschaft, im Fall des Abs. 2 Z 3 auch der frühere Ehegatte oder eingetragene Partner, durch Klage geltend machen. Ist die eingetragene Partnerschaft aufgelöst, so kann nur die Staatsanwaltschaft die Nichtigkeitsklage erheben. Sind beide eingetragenen Partner verstorben, so kann eine Nichtigkeitsklage nicht mehr erhoben werden.
 (4) Die Nichtigkeitsklage der Staatsanwaltschaft ist gegen beide eingetragenen Partner und, wenn einer von ihnen verstorben ist, gegen den überlebenden Teil zu richten. Die Nichtigkeitsklage des einen eingetragenen Partners ist gegen den anderen zu richten. Für den Fall, dass zur Zeit der Begründung der eingetragenen Partnerschaft ein eingetragener Partner mit einer dritten Person in gültiger Ehe oder eingetragener Partnerschaft lebte, ist die Nichtigkeitsklage des ersten Ehegatten oder eingetragenen Partners gegen beide Teile der späteren Ehe bzw. eingetragenen Partnerschaft zu richten.
 (5) Begründet ein eingetragener Partner nach Auflösung einer Ehe oder eingetragenen Partnerschaft durch eine ausländische Entscheidung eine neue eingetragene Partnerschaft, so ist die neue eingetragene Partnerschaft nicht deswegen nichtig, weil die Voraussetzungen für eine Anerkennung der ausländischen Entscheidung nicht gegeben sind. Dies gilt nicht, wenn beide Teile der neuen eingetragenen Partnerschaft bei ihrer Begründung wussten, dass die ausländische Entscheidung im Inland nicht anerkannt werden kann.
 
