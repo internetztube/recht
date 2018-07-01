@@ -1184,7 +1184,7 @@ Liegen aussagekräftige Daten nach Z 1 und aus klinischen Prüfungen an Patiente
 (2) Die Einwilligung im Sinne des Abs. 1 darf jederzeit widerrufen werden. Sind für die Durchführung der klinischen Prüfung mehrere Einwilligungen erforderlich, so darf die klinische Prüfung an diesem Prüfungsteilnehmer nicht fortgesetzt werden, wenn auch nur eine dieser Einwilligungen widerrufen wird.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40203735","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 39","id":"NOR40204988","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 § 39. (1) Aufklärung und Information müssen sowohl mündlich als auch schriftlich gegeben werden. Die Information muss klarstellen, dass die Ablehnung, an der klinischen Prüfung teilzunehmen, oder das Ausscheiden aus der klinischen Prüfung zu einem beliebigen Zeitpunkt ohne nachteilige Folgen, insbesondere für die weitere medizinische Versorgung des Prüfungsteilnehmers bleibt.
 (2) Wenn ein Prüfungsteilnehmer nach umfassender Aufklärung in die Teilnahme einwilligt, muss seine Einwilligung in schriftlicher Form festgehalten werden. Die Einwilligung muss datiert und mit der Unterschrift des Prüfungsteilnehmers abgegeben werden. Sofern der Prüfungsteilnehmer dazu nicht in der Lage ist, muss die Einwilligung vor einem Zeugen abgegeben werden, der die Einwilligung durch seine Unterschrift zu bestätigen hat.
@@ -1194,7 +1194,7 @@ Liegen aussagekräftige Daten nach Z 1 und aus klinischen Prüfungen an Patiente
 (3a) Mit der Einwilligung zur Teilnahme an der klinischen Prüfung nach Abs. 2 ist auch die ausdrückliche datenschutzrechtliche Einwilligung einzuholen. Der Widerruf der Einwilligung hat keine Auswirkungen auf Tätigkeiten, die auf der Grundlage der Einwilligung nach Aufklärung bereits vor deren Widerruf durchgeführt wurden, oder auf die Verarbeitung der auf dieser Grundlage erhobenen Daten. Das Recht nach Art. 17 und 20 der Datenschutz-Grundverordnung ist ausgeschlossen. Darüber ist im Zuge der Einholung der Einwilligung aufzuklären.
 (3b) Für die Weiterverarbeitung gemäß Art. 9 Abs. 2 lit. j der Datenschutz-Grundverordnung gilt § 2d Abs. 3 des Forschungsorganisationgesetzes, BGBl. I Nr. 131/2015.
 (3c) Die Abs. 3a und 3b gelten sinngemäß auch für Nicht-interventionelle Studien.
-(4) Die Prüfungsteilnehmer, gegebenenfalls die Erziehungsberechtigten bzw. Sachwalter, müssen über den Versicherungsschutz im Sinne des § 32 Abs. 1 Z 11 informiert werden.
+(4) Die Prüfungsteilnehmer, gegebenenfalls die gesetzlichen Vertreter (§ 1034 ABGB), müssen über den Versicherungsschutz im Sinne des § 32 Abs. 1 Z 11 informiert werden.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40107390","since":"2009-07-16","amended_by":"BGBl. I Nr. 63/2009"} -->
@@ -1309,20 +1309,21 @@ zu berücksichtigen.
 - 2. die klinische Prüfung für den Minderjährigen nur ein minimales Risiko und eine minimale Belastung mit sich bringt; eine klinische Prüfung weist ein minimales Risiko und eine minimale Belastung auf, wenn zu erwarten ist, dass sie höchstens zu einer geringfügigen und bloß vorübergehenden Beeinträchtigung führen könnte und die Symptome oder Unannehmlichkeiten allenfalls nur vorübergehend auftreten könnten und sehr geringfügig sein werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40051378","since":"2004-05-01","amended_by":"BGBl. I Nr. 35/2004"} -->
+<!-- {"label":"§ 43","id":"NOR40204989","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
-§ 43. (1) Die klinische Prüfung an einer Person, der infolge einer psychischen Krankheit oder geistigen Behinderung zur Vertretung hinsichtlich medizinischer Behandlungen ein Sachwalter bestellt ist, darf nur dann durchgeführt werden, wenn
+§ 43. (1) Die klinische Prüfung an einer volljährigen Person, die infolge einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung ihrer Entscheidungsfähigkeit zur Vertretung hinsichtlich medizinischer Behandlungen einen gesetzlichen Vertreter (§ 1034 ABGB) hat, darf nur dann durchgeführt werden, wenn
 - 1. das Arzneimittel, das geprüft wird, zu deren Erkennen, Heilung, Linderung oder Verhütung bestimmt ist und die klinische Prüfung für die Bestätigung von Daten, die bei klinischen Prüfungen an zur Einwilligung nach Aufklärung fähigen Personen oder mittels anderer Forschungsmethoden gewonnen wurden, unbedingt erforderlich ist,
-- 2. die Anwendung des Arzneimittels, das geprüft wird, nach den Erkenntnissen der medizinischen Wissenschaft angezeigt ist, um bei der psychisch kranken oder geistig behinderten Person diese Krankheit bzw. Behinderung oder deren Verlauf zu erkennen, sie zu heilen oder zu lindern oder diese vor weiteren Krankheiten zu schützen, und der mit der Einbeziehung in die klinische Prüfung verbundene Nutzen für den Prüfungsteilnehmer das Risiko überwiegt,
-- 3. die Einwilligung durch den Sachwalter nach entsprechender Aufklärung nachweislich und schriftlich erteilt wurde und außer bei Gefahr im Verzug im Falle eines nicht unerheblichen Risikos zusätzlich die Genehmigung des Pflegschaftsgerichts eingeholt worden ist; dabei ist der mutmaßliche Wille des Prüfungsteilnehmers zu beachten,
-- 4. die Einwilligung auch durch den Prüfungsteilnehmer nachweislich und schriftlich erteilt wurde, sofern er nach entsprechender Aufklärung in der Lage ist, Wesen, Bedeutung, Tragweite und Risken der klinischen Prüfung einzusehen und seinen Willen danach zu bestimmen und der von einem Prüfungsteilnehmer ausdrücklich geäußerte Wunsch, nicht an der klinischen Prüfung teilzunehmen oder sie zu irgendeinem Zeitpunkt zu beenden, vom Prüfer berücksichtigt wird,
+- 2. die Anwendung des Arzneimittels, das geprüft wird, nach den Erkenntnissen der medizinischen Wissenschaft angezeigt ist, um bei der Person, die aufgrund einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung in ihrer Entscheidungsfähigkeit eingeschränkt ist, diese Krankheit bzw. Beeinträchtigung oder deren Verlauf zu erkennen, sie zu heilen oder zu lindern oder diese vor weiteren Krankheiten zu schützen, und der mit der Einbeziehung in die klinische Prüfung verbundene Nutzen für den Prüfungsteilnehmer das Risiko überwiegt,
+- 3. die Zustimmung des gesetzlichen Vertreters nach entsprechender Aufklärung nachweislich und schriftlich erteilt wurde; dabei ist der mutmaßliche Wille des Prüfungsteilnehmers zu beachten,
+- 4. die Einwilligung auch durch den Prüfungsteilnehmer nachweislich und schriftlich erteilt wurde, sofern er nach entsprechender Aufklärung in der Lage ist, Wesen, Bedeutung, Tragweite und Risken der klinischen Prüfung einzusehen und seinen Willen danach zu bestimmen,
 - 5. die Einwilligung jederzeit widerrufen werden kann, ohne dass dem Prüfungsteilnehmer dadurch ein Nachteil entsteht,
 - 6. der Prüfungsteilnehmer je nach seiner Fähigkeit, dies zu begreifen, Informationen hinsichtlich der Prüfung, der Risken und des Nutzens erhalten hat,
 - 7. mit der Teilnahme an der klinischen Prüfung keine Anreize oder finanziellen Vergünstigungen mit Ausnahme einer Aufwandsentschädigung verbunden sind,
 - 8. die klinische Prüfung so geplant ist, dass sie unter Berücksichtigung der Erkrankung und des Entwicklungsstadiums mit möglichst wenig Schmerzen, Beschwerden, Angst und anderen vorhersehbaren Risken verbunden ist; sowohl die Risikoschwelle als auch der Belastungsgrad müssen eigens definiert und ständig überprüft werden,
 - 9. der Prüfplan von einer Ethikkommission, die über Kenntnisse auf dem Gebiet der betreffenden Krankheit und in Bezug auf die betroffene Patientengruppe verfügt oder sich in klinischen, ethischen und psychosozialen Fragen auf dem Gebiet der betreffenden Erkrankung und in Bezug auf die betroffene Patientengruppe beraten ließ, befürwortet wurde, und
 - 10. im Zweifel die Interessen des Patienten stets über den öffentlichen Interessen und den Interessen der Wissenschaft stehen.
-(2) Ist für die in Abs. 1 genannte Person ein Sachwalter für finanzielle Angelegenheiten bestellt, dann ist auch dieser umgehend von der Teilnahme des Betroffenen an der klinischen Prüfung und über den damit verbundenen Versicherungsschutz zu informieren.
+(2) Hat die in Abs. 1 genannte Person einen gesetzlichen Vertreter für finanzielle Angelegenheiten, dann ist auch dieser umgehend von der Teilnahme des Betroffenen an der klinischen Prüfung und über den damit verbundenen Versicherungsschutz zu informieren.
+(3) Gibt eine nicht entscheidungsfähige Person ihrem Vorsorgebevollmächtigten oder Erwachsenenvertreter oder dem Prüfarzt gegenüber zu erkennen, dass sie die klinische Prüfung oder deren Fortsetzung ablehnt, so hat diese zu unterbleiben, es sei denn, das Wohl der vertretenen Person wäre sonst erheblich gefährdet. Die Zustimmung des gesetzlichen Vertreters bedarf der gerichtlichen Genehmigung.
 
 ## § 43a
 <!-- {"label":"§ 43a","id":"NOR40203736","since":"2018-05-25"} -->
