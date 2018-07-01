@@ -328,7 +328,7 @@ Sofern ein Vertragsvergabeverfahren der Sozialversicherung über den verfahrensg
 (2) In Gemeinsamen Einrichtungen von Kliniken und Instituten an Medizinischen Universitäten bzw. Universitäten, an denen eine Medizinische Fakultät eingerichtet ist, zu deren Aufgaben auch die Erbringung ärztlicher Leistungen gehört, kommt die Verantwortung für diese ärztlichen Aufgaben dem Leiter der Gemeinsamen Einrichtung zu.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40179629","since":"2016-02-24","amended_by":"BGBl. I Nr. 3/2016"} -->
+<!-- {"label":"§ 8","id":"NOR40192587","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 8. (1) Der ärztliche bzw. zahnärztliche Dienst muss so eingerichtet sein, dass
 - 1. ärztliche Hilfe in der Anstalt jederzeit sofort erreichbar ist;
@@ -342,7 +342,7 @@ Sofern ein Vertragsvergabeverfahren der Sozialversicherung über den verfahrensg
 - 9. die in der Krankenanstalt tätigen Ärzte und Zahnärzte sich im erforderlichen Ausmaß fortbilden können;
 - 10. in Krankenanstalten bzw. Organisationseinheiten, die als Ausbildungsstätten oder Lehrambulatorien anerkannt sind, die Ausbildung der Turnusärzte gewährleistet ist.
 (2) Pfleglinge von Krankenanstalten dürfen nur nach den Grundsätzen und anerkannten Methoden der medizinischen bzw. zahnmedizinischen Wissenschaft ärztlich bzw. zahnärztlich behandelt werden.
-(3) Behandlungen dürfen an einem Pflegling nur mit dessen Einwilligung durchgeführt werden; fehlt dem Pflegling in diesen Angelegenheiten die Einsichts- und Urteilsfähigkeit, so ist – sofern die Vornahme der medizinischen Behandlung nicht durch eine verbindliche Patientenverfügung ausgeschlossen ist – die Zustimmung seines gesetzlichen Vertreters erforderlich. Die Einwilligung oder Zustimmung ist nicht erforderlich, wenn die Behandlung so dringend notwendig ist, dass der mit der Einholung der Einwilligung des Pfleglings oder der Zustimmung seines gesetzlichen Vertreters oder mit der Bestellung eines gesetzlichen Vertreters verbundene Aufschub das Leben gefährden würde oder mit der Gefahr einer schweren Schädigung der Gesundheit verbunden wäre. Über die Notwendigkeit oder Dringlichkeit einer Behandlung entscheidet der ärztliche Leiter der Krankenanstalt oder der für die Leitung der betreffenden Anstaltsabteilung verantwortliche Arzt.
+(3) Die Träger der Krankenanstalten haben die Einholung der Einwilligung des Pfleglings in die medizinische Behandlung sicherzustellen und dafür zu sorgen, dass die Aufklärung im gebotenen Maß erfolgen kann.
 (4) Den Mitgliedern der Ausbildungskommissionen der Ärztekammern in den Bundesländern ist zur Wahrnehmung ihrer Aufgaben der Zutritt zu Krankenanstalten, die als Ausbildungsstätten oder Lehrambulatorien anerkannt sind, zu gestatten, und in alle Unterlagen Einsicht zu gewähren, die die Ausbildung der Turnusärzte betreffen. Weiters sind ihnen alle erforderlichen Auskünfte zu erteilen.
 
 ## § 8a
