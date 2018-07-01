@@ -727,7 +727,7 @@ gelegen ist, zu beantragen.
 - 4. der Wertung der Prüfungsergebnisse und
 - 5. der Voraussetzungen, unter denen Prüfungen wiederholt werden können,
 gelten die Regelungen über die Ausbildung an einer Schule für Gesundheits- und Krankenpflege.
-(3) Die Erfüllung der auferlegten Bedingungen gemäß § 32 Abs. 8 ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen. Die Berechtigung zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege entsteht erst mit Eintragung.
+(3) Die Erfüllung der auferlegten Bedingungen gemäß § 32 Abs. 8 ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen.
 (4) Personen, deren außerhalb Österreichs erworbene Urkunden über eine mit Erfolg abgeschlossene Ausbildung im entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege gemäß § 32 Abs. 8 unter Bedingungen bescheidmäßig nostrifiziert wurde, können innerhalb von zwei Jahren ab Erlassung des Nostrifikationsbescheides im Rahmen eines Dienstverhältnisses als Pflegeassistent die erforderliche Ergänzungsausbildung absolvieren. Diese Frist ist nicht verlängerbar.
 
 ## § 34
@@ -1261,7 +1261,7 @@ von der jeweiligen Ausbildungseinrichtung innerhalb von vier Wochen nach deren I
 - 13. Einführung in die Methoden der Psychotherapie, Supervision und Soziotherapie
 - 14. Gesprächsführung, psychosoziale Betreuung und Angehörigenarbeit
 - 15. Krisenintervention
-- 16. Spezielle rechtliche Grundlagen in der Psychiatrie, insbesondere der Unterbringung und der Sachwalterschaft.
+- 16. Spezielle rechtliche Grundlagen in der Psychiatrie, insbesondere der Unterbringung und des Erwachsenenschutzes.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12140639","since":"1997-09-01"} -->
