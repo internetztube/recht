@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Zur Herbeiführung eines Lastenausgleiches im Interesse der Familie werden die nach diesem Bundesgesetz vorgesehenen Leistungen gewährt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40198305","since":"2018-01-01","amended_by":"BGBl. I Nr. 156/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40213394","since":"2018-07-01","amended_by":"BGBl. I Nr. 24/2019"} -->
 
 **ABSCHNITT I**
 **Familienbeihilfe**
@@ -48,6 +48,7 @@ language_status: "official"
 - b) deren Wahlkinder und deren Nachkommen,
 - c) deren Stiefkinder,
 - d) deren Pflegekinder (§§ 186 und 186a des allgemeinen bürgerlichen Gesetzbuches).
+(3a) Kinder im Sinne dieses Abschnittes sind auch Kinder, die aufgrund einer akut gefährdenden Lebenssituation kurzfristig von Krisenpflegepersonen betreut werden (Krisenpflegekinder). Krisenpflegepersonen im Sinne dieses Bundesgesetzes sind Personen, die im Auftrag des zuständigen Kinder- und Jugendhilfeträgers ausgebildet und von diesem mit der vorübergehenden Pflege und Erziehung eines Kindes für die Dauer der Gefährdungsabklärung betraut wurden.
 (4) Die Kosten des Unterhalts umfassen bei minderjährigen Kindern auch die Kosten der Erziehung und bei volljährigen Kindern, die für einen Beruf ausgebildet oder in ihrem Beruf fortgebildet werden, auch die Kosten der Berufsausbildung oder der Berufsfortbildung.
 (5) Zum Haushalt einer Person gehört ein Kind dann, wenn es bei einheitlicher Wirtschaftsführung eine Wohnung mit dieser Person teilt. Die Haushaltszugehörigkeit gilt nicht als aufgehoben, wenn
 - a) sich das Kind nur vorübergehend außerhalb der gemeinsamen Wohnung aufhält,
