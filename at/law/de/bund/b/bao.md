@@ -526,11 +526,11 @@ der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
 - 3. in sonstigen Sachen: zunächst nach dem Wohnsitz (Sitz) des Abgabepflichtigen, dann nach seinem Aufenthalt, schließlich nach seinem letzten Wohnsitz (Sitz) im Inland, wenn aber keiner dieser Zuständigkeitsgründe in Betracht kommen kann oder Gefahr im Verzug ist, nach dem Anlaß zum Einschreiten.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40145051","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 76","id":"NOR40205329","since":"2018-07-01","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **4. Befangenheit von Organen der Abgabenbehörden.**
 § 76. (1) Organe der Abgabenbehörden und der Verwaltungsgerichte haben sich der Ausübung ihres Amtes wegen Befangenheit zu enthalten und ihre Vertretung zu veranlassen,
-- a) wenn es sich um ihre eigenen Abgabenangelegenheiten oder um jene eines ihrer Angehörigen (§ 25), oder um jene eines ihrer Pflegebefohlenen handelt;
+- a) wenn es sich um ihre eigenen Abgabenangelegenheiten oder um jene eines ihrer Angehörigen (§ 25), oder um jene einer Person unter ihrer gesetzlichen Vertretung handelt;
 - b) wenn sie als Vertreter einer Partei (§ 78) noch bestellt sind oder bestellt waren;
 - c) wenn sonstige wichtige Gründe vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu ziehen;
 - d) im Beschwerdeverfahren vor den Verwaltungsgerichten überdies, wenn sie an der Erlassung des angefochtenen Bescheides oder der Beschwerdevorentscheidung (§ 262) mitgewirkt oder eine Weisung im betreffenden Verfahren erteilt haben oder wenn einer der in lit. a genannten Personen dem Beschwerdeverfahren beigetreten ist.
@@ -581,15 +581,15 @@ der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
 (10) Namhaftmachungen und Bestellungen (Abs. 2) wirken auch im Beschwerdeverfahren.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40104642","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 82","id":"NOR40205330","since":"2018-07-01","amended_by":"BGBl. I Nr. 62/2018"} -->
 
-§ 82. (1) Soll gegen eine nicht voll handlungsfähige Person, die eines gesetzlichen Vertreters entbehrt, oder gegen eine Person, deren Aufenthalt unbekannt ist, eine Amtshandlung vorgenommen werden, so kann die Abgabenbehörde, wenn die Wichtigkeit der Sache es erfordert, auf Kosten des zu Vertretenden die Betrauung einer Person mit der Obsorge oder die Bestellung eines Sachwalters oder Kurators beim zuständigen Gericht (§ 109 Jurisdiktionsnorm) beantragen.
-(2) Ist zweifelhaft, wer zur Vertretung eines Nachlasses befugt ist, oder wer beim Wegfall einer juristischen Person oder eines dieser ähnlichen Gebildes oder eines sonst verbleibenden Vermögens vertretungsbefugt ist, gilt Abs. 1 sinngemäß.
+§ 82. (1) Soll gegen eine nicht voll handlungsfähige Person, die eines gesetzlichen Vertreters entbehrt, oder gegen eine Person, deren Aufenthalt unbekannt ist, eine Amtshandlung vorgenommen werden, so kann die Abgabenbehörde, wenn die Wichtigkeit der Sache es erfordert, auf Kosten des zu Vertretenden die Betrauung eines gesetzlichen Vertreters (§ 1034 ABGB) beim zuständigen Gericht (§ 109 Jurisdiktionsnorm) beantragen.
+(2) Ist zweifelhaft, wer zur Vertretung einer Verlassenschaft befugt ist, oder wer beim Wegfall einer juristischen Person oder eines dieser ähnlichen Gebildes oder eines sonst verbleibenden Vermögens vertretungsbefugt ist, gilt Abs. 1 sinngemäß.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40145053","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 83","id":"NOR40205331","since":"2018-07-01","amended_by":"BGBl. I Nr. 62/2018"} -->
 
-§ 83. (1) Die Parteien und ihre gesetzlichen Vertreter können sich, sofern nicht ihr persönliches Erscheinen ausdrücklich gefordert wird, durch eigenberechtigte natürliche Personen, juristische Personen oder eingetragene Personengesellschaften vertreten lassen, die sich durch eine schriftliche Vollmacht auszuweisen haben.
+§ 83. (1) Die Parteien und ihre gesetzlichen Vertreter können sich, sofern nicht ihr persönliches Erscheinen ausdrücklich gefordert wird, durch natürliche voll handlungsfähige Personen, juristische Personen oder eingetragene Personengesellschaften vertreten lassen, die sich durch eine schriftliche Vollmacht auszuweisen haben.
 (2) Inhalt und Umfang der Vertretungsbefugnis des Bevollmächtigten richten sich nach der Vollmacht; hierüber sowie über den Bestand der Vertretungsbefugnis auftauchende Zweifel sind nach den Vorschriften des bürgerlichen Rechtes zu beurteilen. Die Abgabenbehörde hat die Behebung etwaiger Mängel unter sinngemäßer Anwendung der Bestimmungen des § 85 Abs. 2 von Amts wegen zu veranlassen.
 (3) Vor der Abgabenbehörde kann eine Vollmacht auch mündlich erteilt werden; hierüber ist eine Niederschrift aufzunehmen.
 (4) Die Abgabenbehörde kann von einer ausdrücklichen Vollmacht absehen, wenn es sich um die Vertretung durch amtsbekannte Angehörige (§ 25), Haushaltsangehörige oder Angestellte handelt und Zweifel über das Bestehen und den Umfang der Vertretungsbefugnis nicht obwalten.
@@ -1399,11 +1399,11 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 - 3. Organe des Bundes und der übrigen Gebietskörperschaften, wenn sie durch ihre Aussage das ihnen obliegende Amtsgeheimnis verletzen würden, insofern sie der Pflicht zur Geheimhaltung nicht entbunden sind.
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR40145062","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 171","id":"NOR40205346","since":"2018-07-01","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 § 171. (1) Die Aussage darf von einem Zeugen verweigert werden
 - a) wenn er ein Angehöriger (§ 25) des Abgabepflichtigen ist;
-- b) über Fragen, deren Beantwortung dem Zeugen, seinen Angehörigen (§ 25), einer mit seiner Obsorge betrauten Person, seinem Sachwalter oder einem seiner Pflegebefohlenen die Gefahr einer strafgerichtlichen, finanzstrafbehördlichen oder sonstigen abgabenstrafbehördlichen Verfolgung zuziehen würde;
+- b) über Fragen, deren Beantwortung dem Zeugen, seinen Angehörigen (§ 25), einer mit seiner Obsorge betrauten Person, seinem gesetzlichen Vertreter oder einer Person unter seiner gesetzlichen Vertretung die Gefahr einer strafgerichtlichen, finanzstrafbehördlichen oder sonstigen abgabenstrafbehördlichen Verfolgung zuziehen würde;
 - c) über Fragen, die er nicht beantworten könnte, ohne eine ihm obliegende gesetzlich anerkannte Pflicht zur Verschwiegenheit, von der er nicht gültig entbunden wurde, zu verletzen oder ein Kunst-, Betriebs- oder Geschäftsgeheimnis zu offenbaren.
 (2) Die zur berufsmäßigen Parteienvertretung befugten Personen und ihre Angestellten können die Zeugenaussage auch darüber verweigern, was ihnen in ihrer Eigenschaft als Vertreter der Partei über diese zur Kenntnis gelangt ist.
 (3) Will ein Zeuge die Aussage verweigern, so hat er die Gründe seiner Weigerung glaubhaft zu machen.
@@ -1507,7 +1507,7 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 (4) Die Gemeinden sind für Zwecke der Erhebung der Grundsteuer berechtigt, nach Maßgabe der technischen Möglichkeiten auf automationsunterstütztem Weg Einsicht in die Berechnungsgrundlagen des Einheitswertes zu nehmen.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR40166803","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 188","id":"NOR40205347","since":"2018-07-01","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 § 188. (1) Festgestellt werden die Einkünfte (der Gewinn oder der Überschuß der Einnahmen über die Werbungskosten)
 - a) aus Land- und Forstwirtschaft,
@@ -1522,7 +1522,7 @@ wenn an den Einkünften derselben Einkunftsart mehrere Personen beteiligt sind.
 - b) in den Fällen des Abs. 1 lit. b und lit. c die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit weder ihre Geschäftsleitung, noch ihren Sitz, noch eine Betriebsstätte im Inland hat.
 - c) im Falle des Abs. 1 lit. d hinsichtlich aller Grundstücksanteile Wohnungseigentum besteht, sofern die Feststellung nur allgemeine Teile der Liegenschaft (§ 2 Abs. 4 Wohnungseigentumsgesetz 2002) betreffen würde, oder
 - d) sich der alleinige Zweck bei einer nach bürgerlichem Recht nicht rechtsfähigen Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit auf die Erfüllung eines einzigen Werkvertrages oder Werklieferungsvertrages beschränkt, es sei denn, der mit dem Auftraggeber bei Auftragsvergabe vereinbarte Auftragswert übersteigt 700 000 Euro (ohne Umsatzsteuer).
-(5) Werden in einem Dokument, das Form und Inhalt eines Feststellungsbescheides hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet, die nicht oder nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht oder nicht mehr handlungsfähig sind (zB infolge Sachwalterbestellung), so gilt dies als Feststellung (Abs. 1) und steht der Wirksamkeit als Feststellungsbescheid nicht entgegen. Ein solcher Bescheid wirkt lediglich gegenüber den Übrigen, denen im Spruch des Bescheides Einkünfte zugerechnet bzw. nicht zugerechnet werden.
+(5) Werden in einem Dokument, das Form und Inhalt eines Feststellungsbescheides hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet, die nicht oder nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht oder nicht mehr handlungsfähig sind (zB infolge eines Genehmigungsvorbehalts bei Bestellung eines gerichtlichen Erwachsenenvertreters), so gilt dies als Feststellung (Abs. 1) und steht der Wirksamkeit als Feststellungsbescheid nicht entgegen. Ein solcher Bescheid wirkt lediglich gegenüber den Übrigen, denen im Spruch des Bescheides Einkünfte zugerechnet bzw. nicht zugerechnet werden.
 
 ## § 190
 <!-- {"label":"§ 190","id":"NOR40145065","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -2434,11 +2434,11 @@ so kann das Verwaltungsgericht mit Beschluss die Beschwerde durch Aufhebung des 
 - c) auf die für eine solche Beschwerde bzw. Revision zu entrichtenden Eingabengebühren.
 
 ## § 281
-<!-- {"label":"§ 281","id":"NOR40145114","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 281","id":"NOR40205376","since":"2018-07-01","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 § 281. (1) Im Beschwerdeverfahren können nur einheitliche Entscheidungen (Beschwerdevorentscheidungen, Erkenntnisse und gemäß § 278 aufhebende Beschlüsse) getroffen werden. Sie wirken für und gegen die gleichen Personen wie der angefochtene Bescheid.
 (2) Ein Erkenntnis über das Bestehen und die Höhe einer Abgabenschuld, das auf Grund einer vom Haftungspflichtigen eingebrachten Bescheidbeschwerde (§ 248) ergeht, wirkt auch für und gegen den Abgabepflichtigen.
-(3) Eine einheitliche Entscheidung unterbleibt abweichend von Abs. 1, wenn in einem Dokument, das Form und Inhalt eines Feststellungsbescheides (§ 188) hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet werden, die nicht oder nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht oder nicht mehr handlungsfähig sind (zB infolge Sachwalterbestellung). Dies steht der Wirksamkeit als Erkenntnis nicht entgegen. Ein solches Erkenntnis wirkt lediglich gegenüber den übrigen, denen im Spruch Einkünfte zugerechnet bzw. nicht zugerechnet werden.
+(3) Eine einheitliche Entscheidung unterbleibt abweichend von Abs. 1, wenn in einem Dokument, das Form und Inhalt eines Feststellungsbescheides (§ 188) hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet werden, die nicht oder nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht oder nicht mehr handlungsfähig sind (zB infolge eines Genehmigungsvorbehalts bei Bestellung eines gerichtlichen Erwachsenenvertreters). Dies steht der Wirksamkeit als Erkenntnis nicht entgegen. Ein solches Erkenntnis wirkt lediglich gegenüber den übrigen, denen im Spruch Einkünfte zugerechnet bzw. nicht zugerechnet werden.
 
 ## § 282
 <!-- {"label":"§ 282","id":"NOR40145115","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
