@@ -45,10 +45,10 @@ haben Anspruch auf eine Leistung nach Maßgabe der Bestimmungen dieses Bundesges
 § 5. Die Leistung gebührt mit Beginn des Monates, in dem der Antrag gestellt wurde, und erlischt mit dem Ende des Monates, in dem der Anspruchsberechtigte verstirbt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40013647","since":"2001-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40205198","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Anzeigepflicht**
-§ 6. Anspruchsberechtigte, Anspruchswerber, gesetzliche Vertreter und Sachwalter, zu deren Wirkungsbereich die Antragstellung auf Gewährung oder die Empfangnahme der Leistung nach diesem Bundesgesetz gehört, sind verpflichtet, jede für die Leistung maßgebende Änderung binnen vier Wochen dem zuständigen Entscheidungsträger anzuzeigen.
+§ 6. Anspruchsberechtigte, Anspruchswerber und gesetzliche Vertreter (§ 1034 ABGB), zu deren Wirkungsbereich die Antragstellung auf Gewährung oder die Empfangnahme der Leistung nach diesem Bundesgesetz gehört, sind verpflichtet, jede für die Leistung maßgebende Änderung binnen vier Wochen dem zuständigen Entscheidungsträger anzuzeigen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40013648","since":"2001-01-01"} -->
@@ -63,9 +63,9 @@ haben Anspruch auf eine Leistung nach Maßgabe der Bestimmungen dieses Bundesges
 § 8. Bezüglich der Auszahlung der Leistung gelten die beim jeweiligen Entscheidungsträger in Vollziehung der im § 11 genannten Normen anzuwendenden Bestimmungen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40013650","since":"2001-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40205199","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
-§ 9. (1) Die Leistung wird an den Anspruchsberechtigten ausgezahlt. Ist der Anspruchsberechtigte geschäftsunfähig oder beschränkt geschäftsfähig, so ist die Leistung dem gesetzlichen Vertreter auszuzahlen. Ist für einen Anspruchsberechtigten ein Sachwalter bestellt, so ist diesem die Leistung auszuzahlen, wenn die Angelegenheiten, mit deren Besorgung er betraut worden ist, die Empfangnahme dieser Leistung umfassen.
+§ 9. (1) Die Leistung wird an den Anspruchsberechtigten oder an den gesetzlichen Vertreter ausbezahlt, wenn er dazu befugt ist.
 (2) Die Entscheidungsträger haben die Auszahlung in der Weise zu veranlassen, dass die Leistung von einer allfälligen anderen Geldleistung getrennt ausgewiesen wird.
 
 ## § 10
@@ -138,11 +138,11 @@ Bei gleichrangigen Ansprüchen ist der Träger zuständig, gegenüber dem der h�
 (2) Für das Verfahren in Rechtsstreitigkeiten, die Ansprüche nach diesem Bundesgesetz zum Inhalt haben, gelten die auf Pflegegeldleistungen anwendbaren Bestimmungen des Arbeits- und Sozialgerichtsgesetzes (ASGG), BGBl. Nr. 104/1985, in der jeweils geltenden Fassung, sinngemäß. Qualifizierte Personen nach § 40 Abs. 1 ASGG sind in diesen Verfahren auch die Bediensteten der Entscheidungsträger nach § 11 Abs. 1 Z 1 bis 8.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40020024","since":"2001-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40205200","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Antragstellung**
 § 15. (1) Leistungen nach diesem Bundesgesetz sind durch Antrag geltend zu machen. Wird der Antrag bei einer anderen Behörde, einem anderen Sozialversicherungsträger, einem Gericht oder einem Gemeindeamt eingebracht, so ist der Antrag unverzüglich an den zuständigen Entscheidungsträger weiterzuleiten und gilt als ursprünglich bei diesem eingebracht. Der Antragsteller hat die Voraussetzungen nach § 1 durch Vorlage entsprechender Unterlagen nachzuweisen.
-(2) Antragsberechtigt gemäß Abs. 1 sind der Anspruchswerber selbst, sein gesetzlicher Vertreter oder sein Sachwalter, wenn er mit der Besorgung dieser Angelegenheit betraut worden ist. Überdies kann ein Antrag auf Zuerkennung der Leistung nach diesem Bundesgesetz auch durch Familienmitglieder oder Haushaltsangehörige ohne Nachweis der Bevollmächtigung gestellt werden, wenn kein Zweifel über Bestand und Umfang der Vertretungsbefugnis besteht.
+(2) Antragsberechtigt gemäß Abs. 1 sind der Anspruchswerber selbst oder sein gesetzlicher Vertreter, wenn er mit der Besorgung dieser Angelegenheit betraut worden ist. Überdies kann ein Antrag auf Zuerkennung der Leistung nach diesem Bundesgesetz auch durch Familienmitglieder oder Haushaltsangehörige ohne Nachweis der Bevollmächtigung gestellt werden, wenn kein Zweifel über Bestand und Umfang der Vertretungsbefugnis besteht.
 (3) Die Leistung kann abgelehnt oder entzogen werden, wenn und solange sich der Anspruchsberechtigte oder Anspruchswerber ohne triftigen Grund weigert, die zur Durchführung des Verfahrens unerlässlichen Angaben zu machen.
 (4) Voraussetzung für eine bescheidmäßige Verfügung nach Abs. 3 ist jedoch, dass der Anspruchsberechtigte oder Anspruchswerber auf die Folgen seines Verhaltens nachweislich aufmerksam gemacht worden ist. Eine Nachzahlung für die Zeit der Ablehnung oder Entziehung der Leistung hat zu unterbleiben.
 
