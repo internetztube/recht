@@ -22,19 +22,20 @@ language_status: "official"
 (2) Freiheitsbeschränkungen sind nur dann zulässig, soweit sie im Verfassungsrecht, in diesem Bundesgesetz oder in anderen gesetzlichen Vorschriften ausdrücklich vorgesehen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40078520","since":"2006-06-24","amended_by":"BGBl. I Nr. 94/2006"} -->
+<!-- {"label":"§ 2","id":"NOR40192834","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Geltungsbereich**
 § 2. (1) Dieses Bundesgesetz regelt allein die Voraussetzungen und die Überprüfung von Freiheitsbeschränkungen in Alten- und Pflegeheimen, Behindertenheimen sowie in anderen Einrichtungen, in denen wenigstens drei psychisch kranke oder geistig behinderte Menschen ständig betreut oder gepflegt werden können. In Krankenanstalten ist dieses Bundesgesetz nur auf Personen anzuwenden, die dort wegen ihrer psychischen Krankheit oder geistigen Behinderung der ständigen Pflege oder Betreuung bedürfen.
-(2) Dieses Bundesgesetz ist auf Heime und andere Einrichtungen zur Pflege und Erziehung Minderjähriger, auf Krankenanstalten oder Abteilungen für Psychiatrie sowie auf Anstalten für geistig abnorme und entwöhnungsbedürftige Rechtsbrecher nicht anzuwenden.
+(2) Dieses Bundesgesetz ist auf Krankenanstalten oder Abteilungen für Psychiatrie sowie auf Anstalten für geistig abnorme und entwöhnungsbedürftige Rechtsbrecher nicht anzuwenden.
 (3) Im Übrigen gilt dieses Bundesgesetz nicht für die Aufnahme, die Pflege und Betreuung, die Behandlung und den Umgang mit sonstigen Persönlichkeitsrechten der Bewohner von Alten- und Pflegeheimen sowie anderen Einrichtungen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40050317","since":"2005-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40192835","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Freiheitsbeschränkung**
 § 3. (1) Eine Freiheitsbeschränkung im Sinn dieses Bundesgesetzes liegt vor, wenn eine Ortsveränderung einer betreuten oder gepflegten Person (im Folgenden Bewohner) gegen oder ohne ihren Willen mit physischen Mitteln, insbesondere durch mechanische, elektronische oder medikamentöse Maßnahmen, oder durch deren Androhung unterbunden wird.
-(2) Eine Freiheitsbeschränkung liegt nicht vor, wenn der einsichts- und urteilsfähige Bewohner einer Unterbindung der Ortsveränderung, insbesondere im Rahmen eines Vertrages über die ärztliche Behandlung, zugestimmt hat.
+(1a) Eine alterstypische Freiheitsbeschränkung an einem Minderjährigen ist keine Freiheitsbeschränkung im Sinn dieses Bundesgesetzes.
+(2) Eine Freiheitsbeschränkung liegt nicht vor, wenn der entscheidungsfähige Bewohner einer Unterbindung der Ortsveränderung, insbesondere im Rahmen eines Vertrages über die ärztliche Behandlung, zugestimmt hat. Diese Zustimmung kann nur der Bewohner selbst erteilen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40116527","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
@@ -48,13 +49,13 @@ language_status: "official"
 - 3. diese Gefahr nicht durch andere Maßnahmen, insbesondere schonendere Betreuungs- oder Pflegemaßnahmen, abgewendet werden kann.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40116528","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40192836","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Vornahme einer Freiheitsbeschränkung**
 § 5. (1) Eine Freiheitsbeschränkung darf nur auf Grund der Anordnung einer dazu befugten Person vorgenommen werden. Anordnungsbefugt sind
 - 1. für Freiheitsbeschränkungen durch medikamentöse oder sonstige dem Arzt gesetzlich vorbehaltene Maßnahmen und alle damit in unmittelbarem Zusammenhang erforderlichen Freiheitsbeschränkungen ein Arzt;
 - 2. für Freiheitsbeschränkungen durch Maßnahmen im Rahmen der Pflege ein mit der Anordnung derartiger freiheitsbeschränkender Maßnahmen von der Einrichtung betrauter Angehöriger des gehobenen Dienstes für Gesundheits- und Krankenpflege und
-- 3. für Freiheitsbeschränkungen durch Maßnahmen im Rahmen der Betreuung in Einrichtungen der Behindertenhilfe die mit der pädagogischen Leitung betraute Person und deren Vertreter.
+- 3. für Freiheitsbeschränkungen durch Maßnahmen im Rahmen der Betreuung in Einrichtungen der Behindertenhilfe und in Einrichtungen zur Pflege und Erziehung Minderjähriger die mit der pädagogischen Leitung betraute Person und deren Vertreter.
 (2) Sofern der Bewohner länger als 48 Stunden dauernd oder über diesen Zeitraum hinaus wiederholt in seiner Freiheit beschränkt wird, hat der Leiter der Einrichtung unverzüglich ein ärztliches Gutachten, ein ärztliches Zeugnis (§ 55 Ärztegesetz 1998) oder sonstige ärztliche Aufzeichnungen (§ 51 Ärztegesetz 1998) darüber einzuholen, dass der Bewohner psychisch krank oder geistig behindert ist und im Zusammenhang damit sein Leben oder seine Gesundheit oder das Leben oder die Gesundheit anderer ernstlich und erheblich gefährdet. Diese ärztlichen Dokumente müssen im Zeitpunkt der Vornahme der Freiheitsbeschränkung aktuell sein.
 (3) Eine Freiheitsbeschränkung darf nur unter Einhaltung fachgemäßer Standards und unter möglichster Schonung des Bewohners durchgeführt werden.
 (4) Eine Freiheitsbeschränkung ist sofort aufzuheben, wenn deren Voraussetzungen nicht mehr vorliegen.
@@ -75,22 +76,22 @@ language_status: "official"
 (3) Bei der Kommunikation sind nach Maßgabe der technischen Möglichkeiten der Einrichtung hinreichende Maßnahmen zur Datensicherheit zu treffen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40116530","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+<!-- {"label":"§ 8","id":"NOR40192837","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **3. Abschnitt**
 **Vertretung**
 **Bewohnervertreter**
-§ 8. (1) Die Vertretung des Bewohners bei der Wahrnehmung seines Rechtes auf persönliche Freiheit obliegt der von ihm hiefür bestellten Person. Dieser vom Bewohner bestellte Vertreter bedarf einer auf die Wahrnehmung dieses Rechtes lautenden schriftlichen Vollmacht und darf nicht in einem Abhängigkeitsverhältnis oder in einer anderen engen Beziehung zur Einrichtung stehen.
-(2) Darüber hinaus wird auch der für die Namhaftmachung von Bewohnervertretern nach der Lage der Einrichtung örtlich zuständige Verein (§ 1 VSPBG) kraft Gesetzes Vertreter des Bewohners, sobald eine Freiheitsbeschränkung vorgenommen oder in Aussicht gestellt wird. Durch diese Vertretungsbefugnis werden die Geschäftsfähigkeit des Bewohners und die Vertretungsbefugnis eines anderen Vertreters nicht berührt.
+§ 8. (1) Die Bevollmächtigung durch den Bewohner, ihn bei der Wahrnehmung seines Rechtes auf persönliche Freiheit zu vertreten, bedarf der Schriftform und muss sich ausdrücklich auf die Wahrnehmung dieses Rechtes beziehen. Der Vertreter darf nicht in einem Abhängigkeitsverhältnis oder in einer anderen engen Beziehung zur Einrichtung stehen.
+(2) Darüber hinaus wird auch der für die Namhaftmachung von Bewohnervertretern nach der Lage der Einrichtung örtlich zuständige Verein (§ 1 ErwSchVG) kraft Gesetzes Vertreter des Bewohners, sobald eine Freiheitsbeschränkung vorgenommen oder in Aussicht gestellt wird. Durch diese Vertretungsbefugnis werden die Geschäftsfähigkeit des Bewohners und die Vertretungsbefugnis eines anderen Vertreters nicht berührt.
 (3) Der Verein hat dem Träger der Einrichtung und dem Vorsteher des zuständigen Bezirksgerichts eine oder mehrere von ihm ausgebildete und für die besonderen Verhältnisse im Pflegebereich geschulte Personen namhaft zu machen, denen die Ausübung der Vertretungsbefugnisse zukommt (Bewohnervertreter). Der Vorsteher des Bezirksgerichts hat den Namen und die Büroadresse des Bewohnervertreters in der Ediktsdatei kundzumachen. Wenn der Verein die Namhaftmachung eines Bewohnervertreters widerruft, hat der Vorsteher des Bezirksgerichts die Kundmachung zu berichtigen.
-(4) Ein vom Bewohner bestellter Vertreter (Abs. 1) hat von der Begründung oder Beendigung der Vollmacht den Leiter der Einrichtung und – sofern ein gerichtliches Verfahren anhängig ist – auch das Gericht unverzüglich zu verständigen.
+(4) Der nach Abs. 1 bevollmächtigte Vertreter hat von der Begründung oder Beendigung der Vollmacht den Leiter der Einrichtung und – sofern ein gerichtliches Verfahren anhängig ist – auch das Gericht unverzüglich zu verständigen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40116531","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+<!-- {"label":"§ 9","id":"NOR40192838","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Befugnisse und Pflichten des Vertreters**
-§ 9. (1) Die für eine Einrichtung namhaft gemachten Bewohnervertreter sind insbesondere berechtigt, die Einrichtung unangemeldet zu besuchen, sich vom Bewohner einen persönlichen Eindruck zu verschaffen, mit der anordnungsbefugten Person und Bediensteten der Einrichtung das Vorliegen der Voraussetzungen der Freiheitsbeschränkung zu besprechen, die Interessenvertreter der Bewohner der Einrichtung zu befragen und in dem zur Wahrnehmung ihrer Aufgaben erforderlichen Umfang Einsicht in die Pflegedokumentation, die Krankengeschichte und andere Aufzeichnungen über den Bewohner zu nehmen. Diese Rechte stehen auch dem vom Bewohner hiefür bestellten Vertreter zu. Bei der Wahrnehmung seiner Rechte hat der Bewohnervertreter oder sonstige bestellte Vertreter auf die Erfordernisse des Betriebs der Einrichtung Bedacht zu nehmen.
-(2) Der Leiter der Einrichtung hat dafür zu sorgen, dass der Bewohner in geeigneter Weise Auskunft über den Bewohnervertreter erhält und sich mit diesem oder dem von ihm bestellten Vertreter ungestört besprechen kann.
+§ 9. (1) Die für eine Einrichtung namhaft gemachten Bewohnervertreter sind insbesondere berechtigt, die Einrichtung unangemeldet zu besuchen, sich vom Bewohner einen persönlichen Eindruck zu verschaffen, mit der anordnungsbefugten Person und Bediensteten der Einrichtung das Vorliegen der Voraussetzungen der Freiheitsbeschränkung zu besprechen, die Interessenvertreter der Bewohner der Einrichtung zu befragen und in dem zur Wahrnehmung ihrer Aufgaben erforderlichen Umfang Einsicht in die Pflegedokumentation, die Krankengeschichte und andere Aufzeichnungen über den Bewohner zu nehmen. Diese Rechte stehen auch dem sonstigen Vertreter des Bewohners zu, sofern diese Angelegenheit in seinen Wirkungsbereich fällt, bei minderjährigen Bewohnern dem gesetzlichen Vertreter im Bereich der Pflege und Erziehung. Bei der Wahrnehmung seiner Rechte hat der Bewohnervertreter oder sonstige Vertreter auf die Erfordernisse des Betriebs der Einrichtung Bedacht zu nehmen.
+(2) Der Leiter der Einrichtung hat dafür zu sorgen, dass der Bewohner in geeigneter Weise Auskunft über den Bewohnervertreter erhält und sich mit diesem oder seinem sonstigen Vertreter ungestört besprechen kann.
 (3) Der Bewohnervertreter ist befugt, den für die Aufsicht über die Einrichtung oder zur Bearbeitung von Beschwerden zuständigen Behörden die von ihm in Ausübung seiner Tätigkeit gemachten Wahrnehmungen mitzuteilen. Er hat diesen Behörden insoweit Auskünfte zu erteilen, als dies für die Besorgung der ihnen zukommenden Aufgaben erforderlich ist.
 
 ## § 10
@@ -101,14 +102,14 @@ language_status: "official"
 (2) Der Bewohnervertreter ist zur Verschwiegenheit über die von ihm in Ausübung seiner Tätigkeit gemachten Wahrnehmungen verpflichtet, soweit die Geheimhaltung im Interesse des Bewohners erforderlich ist und nicht diesen selbst eine Auskunftspflicht trifft. Diese Verschwiegenheitspflicht gilt nicht gegenüber dem Gericht, dem Verein, dem Vertreter und der Vertrauensperson des Bewohners sowie gegenüber den in § 9 Abs. 3 genannten Behörden. Ihre Verletzung ist wie die Verletzung von Berufsgeheimnissen (§ 121 des Strafgesetzbuchs, BGBl. Nr. 60/1974) zu bestrafen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40050325","since":"2005-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR40192839","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **4. Abschnitt**
 **Gerichtliche Überprüfung**
 **Antrag auf Überprüfung**
 § 11. (1) Der Bewohner, sein Vertreter, seine Vertrauensperson und der Leiter der Einrichtung sind berechtigt, einen Antrag auf gerichtliche Überprüfung einer Freiheitsbeschränkung zu stellen. Sofern der Antrag nicht von der Vertrauensperson des Bewohners gestellt wird, sind deren Name und Adresse im Antrag anzugeben.
 (2) Zur Überprüfung einer Freiheitsbeschränkung ist das Bezirksgericht zuständig, in dessen Sprengel die Einrichtung liegt.
-(3) Soweit im Folgenden nichts anderes bestimmt wird, sind auf das Verfahren die allgemeinen Bestimmungen des Außerstreitgesetzes anzuwenden. Das Verfahren ist dem Richter vorbehalten.
+(3) Soweit im Folgenden nichts anderes bestimmt wird, sind auf das Verfahren die allgemeinen Bestimmungen des Außerstreitgesetzes anzuwenden. § 116a Abs. 1, 3 und 4 AußStrG gilt sinngemäß, für minderjährige Bewohner ab Vollendung des 14. Lebensjahres.
 (4) Die Kosten des gerichtlichen Verfahrens trägt der Bund.
 
 ## § 12
