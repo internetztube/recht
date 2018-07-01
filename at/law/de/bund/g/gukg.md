@@ -108,7 +108,7 @@ sind zur Durchführung unterstützender Tätigkeiten bei der Basisversorgung gem
 - 2. der anordnenden Person unverzüglich alle Informationen zu erteilen, die für die Anordnung von Bedeutung sein könnten, insbesondere Veränderung des Zustandsbilds der betreuten Person oder Unterbrechung oder Beendigung der Betreuungstätigkeit.
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR40097126","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 3b","id":"NOR40204885","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Personenbetreuung**
 § 3b. (1) Personen, die betreuungsbedürftige Menschen
@@ -135,7 +135,7 @@ im Einzelfall ausgeübt werden, sofern die Person gemäß Abs. 1 dauernd oder zu
 - 2. der anordnenden Person unverzüglich alle Informationen zu erteilen, die für die Anordnung von Bedeutung sein könnten, insbesondere Veränderung des Zustandsbilds der betreuten Person oder Unterbrechung der Betreuungstätigkeit.
 
 ## § 3c
-<!-- {"label":"§ 3c","id":"NOR40097127","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 3c","id":"NOR40204886","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Persönliche Assistenz**
 § 3c. (1) Einzelne pflegerische Tätigkeiten an Menschen mit nicht nur vorübergehenden körperlichen Funktionsbeeinträchtigungen oder Beeinträchtigung der Sinnesfunktionen, die geeignet sind, diesen Menschen eine gleichberechtigte und selbstbestimmte Lebensführung zu verwehren, dürfen von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege im Einzelfall nach Maßgabe der Abs. 2 bis 5 Laien angeordnet und von diesen ausgeübt werden. Dies gilt nicht
@@ -218,24 +218,6 @@ Meldung zu erstatten, sofern dies zur Verhinderung einer weiteren erheblichen Ge
 - 3. Personen, die von den betroffenen Patienten, Klienten oder pflegebedürftigen Menschen als auskunftsberechtigt benannt wurden,
 alle Auskünfte über die von ihnen gesetzten gesundheits- und krankenpflegerischen Maßnahmen zu erteilen.
 (2) Sie haben anderen Angehörigen der Gesundheitsberufe, die die betroffenen Patienten, Klienten oder pflegebedürftigen Menschen behandeln oder pflegen, die für die Behandlung und Pflege erforderlichen Auskünfte über Maßnahmen gemäß Abs. 1 zu erteilen.
-
-## § 10
-<!-- {"label":"§ 10","id":"NOR40066073","since":"2005-07-06"} -->
-
-**Berufsausweis**
-§ 10. (1) Angehörigen der Gesundheits- und Krankenpflegeberufe, die in Österreich zur Berufsausübung berechtigt sind, ist auf Antrag von der auf Grund
-- 1. des Hauptwohnsitzes,
-- 2. dann des Berufssitzes,
-- 3. dann des Dienstortes und
-- 4. schließlich des in Aussicht genommenen Ortes der beruflichen Tätigkeit
-zuständigen Bezirksverwaltungsbehörde ein mit einem Lichtbild versehener Berufsausweis auszustellen.
-(2) Der Berufsausweis hat insbesondere zu enthalten:
-- 1. Vor- und Zunamen,
-- 2. Geburtsdatum,
-- 3. Staatsangehörigkeit,
-- 4. Berufsbezeichnung,
-- 5. Ausweisnummer.
-(3) Der Bundesminister für Arbeit, Gesundheit und Soziales hat nähere Bestimmungen über Form und Inhalt der Berufsausweise durch Verordnung festzulegen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40185020","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
@@ -581,7 +563,7 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 - 4. Zusammenarbeit mit anderen Einrichtungen, Organisationseinheiten und Berufsgruppen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40185580","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 27","id":"NOR40204887","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **3. Abschnitt**
 **Berufsberechtigung**
@@ -619,7 +601,7 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 zu enthalten.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40192708","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 28a","id":"NOR40192709","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **EWR-Anerkennung**
 § 28a. (1) Der Bundesminister für Gesundheit hat von einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft im gehobenen Dienst für Gesundheits- und Krankenpflege ausgestellte Qualifiaktionsnachweise gemäß §§ 29 oder 30 auf Antrag als Qualifiktionsnachweise im entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege anzuerkennen.
@@ -645,11 +627,11 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dien
 (10) Der Bundesminister für Gesundheit hat im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
 
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR40179698","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 28b","id":"NOR40185074","since":"2018-07-01","amended_by":"BGBl. I Nr. 87/2016"} -->
 
 **EWR-Anerkennung – Europäischer Berufsausweis**
 § 28b. (1) Der Bundesminister für Gesundheit hat auf Antrag eine EWR-Anerkennung eines Qualifikationsnachweises gemäß § 29 in der allgemeinen Gesundheits- und Krankenpflege im Wege des Europäischen Berufsausweises nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 durchzuführen.
-(2) Für Personen, die in Österreich die allgemeine Gesundheits- und Krankenpflege rechtmäßig ausüben bzw. in Österreich einen Qualifikationsnachweis in der allgemeinen Gesundheits- und Krankenpflege erworben haben und eine EWR-Anerkennung in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft im Wege des Europäischen Berufsausweises elektronisch beantragen, sind vom Landeshauptmann die für den Herkunftstaat nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zugewiesenen Aufgaben durchzuführen.
+(2) Für Personen, die in Österreich die allgemeine Gesundheits- und Krankenpflege rechtmäßig ausüben bzw. in Österreich einen Qualifikationsnachweis in der allgemeinen Gesundheits- und Krankenpflege erworben haben und eine EWR-Anerkennung in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft im Wege des Europäischen Berufsausweises elektronisch beantragen, sind von der Registrierungsbehörde gemäß § 4 GBRG die für den Herkunftstaat nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zugewiesenen Aufgaben durchzuführen.
 (3) Der Bundesminister für Gesundheit kann durch Verordnung nähere Bestimmungen über das Verfahren gemäß Abs. 1 und 2 festlegen.
 
 ## § 29
@@ -733,7 +715,7 @@ gelegen ist, zu beantragen.
 - 2. erfolgreiche Absolvierung eines Praktikums oder mehrerer Praktika an einer Schule für Gesundheits- und Krankenpflege.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40192843","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 33","id":"NOR40192844","since":"2018-07-01"} -->
 
 **Ergänzungsausbildung und -prüfung**
 § 33. (1) Über die Zulassung der Nostrifikanten zur ergänzenden Ausbildung gemäß § 32 Abs. 8 entscheidet die Aufnahmekommission gemäß § 55 Abs. 1.
@@ -791,12 +773,12 @@ zu informieren. Im Rahmen der Aufklärung über die Kosten der Betreuung und Pfl
 (6) Nach erbrachter Leistung hat der/die Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, sofern die Leistung nicht direkt mit einem inländischen Träger der Sozialversicherung oder der Krankenfürsorge oder mit einem sonstigen Kostenträger verrechnet wird, eine klare Rechnung über diese auszustellen, die den Anforderungen für eine steuerliche Geltendmachung und Erstattung genügt.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40049965","since":"2004-02-17","amended_by":"BGBl. I Nr. 6/2004"} -->
+<!-- {"label":"§ 37","id":"NOR40185076","since":"2018-07-01","amended_by":"BGBl. I Nr. 87/2016"} -->
 
 **Berufssitz**
 § 37. (1) Berufssitz ist der Ort, an dem oder von dem aus eine freiberufliche Tätigkeit regelmäßig ausgeübt wird.
 (2) Jeder freiberuflich tätige Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege hat einen oder höchstens zwei Berufssitze in Österreich zu bestimmen.
-(3) Jeder Berufssitz, dessen Änderung und Auflassung ist der örtlich zuständigen Bezirksverwaltungsbehörde anzuzeigen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 87/2016)
 (4) Die freiberufliche Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege ohne bestimmten Berufssitz ist verboten.
 (5) Für die vorübergehende Erbringung von Dienstleistungen im gehobenen Dienst für Gesundheits- und Krankenpflege ist die Begründung eines Berufssitzes in Österreich nicht erforderlich.
 
@@ -807,7 +789,7 @@ zu informieren. Im Rahmen der Aufklärung über die Kosten der Betreuung und Pfl
 § 38. Im Zusammenhang mit der freiberuflichen Berufsausübung ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende oder unsachliche Anpreisung oder Werbung verboten.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40179690","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 39","id":"NOR40191080","since":"2018-07-01","amended_by":"BGBl. I Nr. 120/2016"} -->
 
 **Vorübergehende Erbringung von Dienstleistungen**
 § 39. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die den gehobenen Dienst für Gesundheits- und Krankenpflege in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, sind berechtigt, von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs vorübergehend Dienstleistungen der Gesundheits- und Krankenpflege in Österreich zu erbringen.
@@ -835,15 +817,15 @@ aufgenommen werden.
 - 2. ihm die Berechtigung zur Berufsausübung zum Zeitpunkt der Ausstellung der Bescheinigung nicht entzogen ist.
 
 ## § 39a
-<!-- {"label":"§ 39a","id":"NOR40179700","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 39a","id":"NOR40185078","since":"2018-07-01","amended_by":"BGBl. I Nr. 87/2016"} -->
 
 **Vorübergehende Erbringung von Dienstleistungen – Europäischer Berufsausweis**
 § 39a. (1) Der Landeshauptmann hat auf Antrag das Verfahren betreffend die vorübergehende Dienstleistungserbringung gemäß § 39 in der allgemeinen Gesundheits- und Krankenpflege im Wege des Europäischen Berufsausweises nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 durchzuführen.
-(2) Für Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die in Österreich die allgemeine Gesundheits- und Krankenpflege rechtmäßig ausüben und in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft im Wege des Europäischen Berufsausweises die vorübergehende Dienstleistungserbringung elektronisch beantragen, sind vom Landeshauptmann die für den Herkunftstaat nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zugewiesenen Aufgaben durchzuführen.
+(2) Für Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die in Österreich die allgemeine Gesundheits- und Krankenpflege rechtmäßig ausüben und in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft im Wege des Europäischen Berufsausweises die vorübergehende Dienstleistungserbringung elektronisch beantragen, sind von der Registrierungsbehörde gemäß § 4 GBRG die für den Herkunftstaat nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zugewiesenen Aufgaben durchzuführen.
 (3) Der Bundesminister für Gesundheit kann durch Verordnung nähere Bestimmungen über das Verfahren gemäß Abs. 1 und 2 festlegen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40179691","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 40","id":"NOR40204888","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Entziehung der Berufsberechtigung**
 § 40. (1) Die auf Grund des Berufssitzes oder Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Berufsausübung zu entziehen, wenn die Voraussetzungen gemäß § 27 Abs. 1 bereits anfänglich nicht gegeben waren oder weggefallen sind.
@@ -1243,7 +1225,7 @@ von der jeweiligen Ausbildungseinrichtung innerhalb von vier Wochen nach deren I
 - 10. Berufsspezifische Rechtsgrundlagen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12140638","since":"1997-09-01"} -->
+<!-- {"label":"§ 67","id":"NOR40204889","since":"2018-07-01"} -->
 
 **Sonderausbildung in der psychiatrischen Gesundheits- und Krankenpflege**
 § 67. (1) Die Sonderausbildung in der psychiatrischen Gesundheits- und Krankenpflege dauert mindestens ein Jahr und umfaßt mindestens 1 600 Stunden theoretische und praktische Ausbildung.
@@ -1442,7 +1424,7 @@ Im Rahmen der Mitwirkung bei Diagnostik und Therapie hat die Durchführung der T
 ist verboten.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40185581","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 85","id":"NOR40204890","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **2. Abschnitt**
 **Berufsberechtigung**
@@ -1463,14 +1445,14 @@ ist verboten.
 (2) Als Qualifikationsnachweis in der Pflegefachassistenz gilt ein Diplom über eine mit Erfolg abgeschlossene Ausbildung in der Pflegefachassistenz nach den Bestimmungen dieses Bundesgesetzes.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40185582","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 87","id":"NOR40185632","since":"2018-07-01","amended_by":"BGBl. I Nr. 87/2016"} -->
 
 **Qualifikationsnachweis – EWR**
 § 87. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis in der Pflegeassistenz bzw. Pflegefachassistenz ausgestellt wurde, auf Antrag den Qualifikationsnachweis in der Pflegeassistenz bzw. Pflegefachassistenz anzuerkennen.
 (2) Der Landeshauptmann hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis als
 - 1. Diplom-Sozialbetreuer mit dem Schwerpunkt Altenarbeit, mit dem Schwerpunkt Familienarbeit oder mit dem Schwerpunkt Behindertenarbeit oder
 - 2. Fach-Sozialbetreuer mit dem Schwerpunkt Altenarbeit oder mit dem Schwerpunkt Behindertenarbeit
-ausgestellt wurde, auf Antrag den Qualifikationsnachweis in der Pflegeassistenz anzuerkennen.
+ausgestellt wurde, auf Antrag den Qualifikationsnachweis in der Pflegehilfe anzuerkennen.
 (Anm.: Abs. 2a aufgehoben durch BGBl. I Nr. 185/2013)
 (3) Die Anerkennung gemäß Abs. 1 und 2 ist an die Bedingung der erfolgreichen Absolvierung wahlweise eines Anpassungslehrganges oder einer Eignungsprüfung zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der österreichischen Ausbildung in der Pflegeassistenz bzw. Pflegefachassistenz unterscheidet.
 (4) Ein Anpassungslehrgang gemäß Abs. 3 ist die Ausübung der Pflegeassistenz bzw. Pflegefachassistenz in Österreich unter der Verantwortung eines qualifizierten Berufsangehörigen. Der Anpassungslehrgang hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist. Der Anpassungslehrgang ist zu bewerten.
@@ -1479,7 +1461,7 @@ ausgestellt wurde, auf Antrag den Qualifikationsnachweis in der Pflegeassistenz 
 (7) In Fällen, in denen gemäß Abs. 3 die Anerkennung an die Bedingung der erfolgreichen Absolvierung einer Ausgleichsmaßnahme geknüpft ist, ist die Erfüllung der vorgeschriebenen Ausgleichsmaßnahme
 - 1. in Fällen des Abs. 1 vom Bundesminister für Gesundheit und
 - 2. in Fällen des Abs. 2 vom Landeshauptmann
-im Anerkennungsbescheid einzutragen. Die Berechtigung zur Ausübung der Pflegeassistenz bzw. Pflegefachassistenz entsteht erst mit Eintragung.
+im Anerkennungsbescheid einzutragen.
 (8) Nähere Vorschriften über die Zulassung, die Durchführung und Bewertung der Eignungsprüfung und des Anpassungslehrganges hat der Bundesminister für Arbeit, Gesundheit und Soziales durch Verordnung festzulegen.
 (9) Sofern im Rahmen des Verfahrens festgestellt wird, dass der Antragsteller gefälschte Berufsqualifikationsnachweise verwendet hat, hat
 - 1. in Fällen des Abs. 1 der Bundesminister für Gesundheit und
@@ -1496,7 +1478,7 @@ die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnen
 - 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40185583","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 89","id":"NOR40185633","since":"2018-07-01","amended_by":"BGBl. I Nr. 87/2016"} -->
 
 **Nostrifikation**
 § 89. (1) Personen, die eine im Ausland staatlich anerkannte Ausbildung in der Pflegeassistenz bzw. Pflegefachassistenz absolviert haben und beabsichtigen, in Österreich eine Tätigkeit in der Pflegeassistenz bzw. Pflegefachassistenz auszuüben, sind berechtigt, die Anerkennung ihrer außerhalb Österreichs erworbenen Urkunden über eine mit Erfolg abgeschlossene Ausbildung in der Pflegeassistenz bzw. Pflegefachassistenz beim Landeshauptmann jenes Landes, in dessen Bereich
@@ -1516,7 +1498,7 @@ gelegen ist, zu beantragen.
 - 5. der Wertung der Prüfungsergebnisse und
 - 6. der Voraussetzungen, unter denen Prüfungen wiederholt werden können,
 gelten die Regelungen über die Ausbildung in der Pflegeassistenz bzw. Pflegefachassistenz.
-(5) Die Erfüllung der auferlegten Bedingungen ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen. Die Berechtigung zur Ausübung der Pflegeassistenz bzw. Pflegefachassistenz entsteht erst mit Eintragung.
+(5) Die Erfüllung der auferlegten Bedingungen ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR40196020","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
@@ -1537,7 +1519,7 @@ erfolgen.
 - 2. die Pflegequalität und die Pflegekontinuität nach Maßgabe der Struktur der Einrichtung und des Pflege- und Betreuungsbedarfs der Patienten, Klienten oder pflegebedürftigen Menschen gewährleisten.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40179694","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 91","id":"NOR40204891","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Entziehung der Berufsberechtigung**
 § 91. (1) Die auf Grund des Hauptwohnsitzes zuständige Bezirksverwaltungsbehörde hat die Berechtigung zur Berufsausübung zu entziehen, wenn die Voraussetzungen gemäß § 85 bereits anfänglich nicht gegeben waren oder weggefallen sind.
@@ -1829,7 +1811,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 (3) Für Personen, die vor dem 1. Jänner 2014 die Aussetzung des Verfahrens gemäß § 28a Abs. 7 in der Fassung vor der Novelle BGBl. I Nr. 185/2013 beantragt haben, gilt § 28 Abs. 7 zweiter bis vierter Satz in der Fassung vor der Novelle BGBl. I Nr. 185/2013.
 
 ## § 116b
-<!-- {"label":"§ 116b","id":"NOR40193118","since":"2017-04-25","amended_by":"BGBl. I Nr. 87/2016"} -->
+<!-- {"label":"§ 116b","id":"NOR40193119","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 § 116b. (1) Personen, die am 1. Jänner 2018 zur Berufsausübung in einem Gesundheits- und Krankenpflegeberuf nach den Bestimmungen dieses Bundesgesetzes berechtigt sind, haben sich bis 31. Dezember 2018 bei der Registrierungsbehörde gemäß § 4 GBRG registrieren zu lassen.
 (2) Berufsausweise gemäß § 10, die Angehörigen der Gesundheits- und Krankenpflegeberufe vor dem 1. Jänner 2018 ausgestellt wurden, verlieren mit Ausstellung eines Berufsausweises nach dem Gesundheitsberuferegister-Gesetz, spätestens aber mit Ablauf des 31. März 2019, ihre Gültigkeit.
