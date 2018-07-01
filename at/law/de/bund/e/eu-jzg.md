@@ -27,6 +27,7 @@ language_status: "official"
   - e) Überwachung von Entscheidungen, in denen Bewährungsmaßnahmen angeordnet oder alternative Sanktionen verhängt wurden;
   - f) Überwachung von Entscheidungen über die Anwendung gelinderer Mittel;
   - g) Anerkennung Europäischer Schutzanordnungen und Erteilung nationaler Anordnungen, und
+  - h) Anerkennung und Vollstreckung einer Europäischen Ermittlungsanordnung.
 - 2. die Rechtshilfe in Strafsachen, einschließlich der Bildung gemeinsamer Ermittlungsgruppen, der Zusammenarbeit mit Eurojust und dem Europäischen Justiziellen Netz (EJN) sowie der Zustellung von Urkunden;
 - 3. die Übertragung der Strafverfolgung und die Übertragung der Strafvollstreckung.
 (2) Soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, gilt das Auslieferungs- und Rechtshilfegesetz (ARHG), BGBl. Nr. 529/1979, sinngemäß.
@@ -39,20 +40,22 @@ language_status: "official"
 - 1. „Europäischer Haftbefehl“ eine Entscheidung einer Justizbehörde eines Mitgliedstaats, die auf die Festnahme und Übergabe einer Person durch die Justizbehörde eines anderen Mitgliedstaats zur Strafverfolgung oder zur Vollstreckung einer Freiheitsstrafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme gerichtet ist;
 - 2. „Sicherstellungsentscheidung“ jede von einer zuständigen Justizbehörde eines Mitgliedstaats in einem Strafverfahren getroffene Maßnahme, mit der vorläufig jede Vernichtung, Veränderung, Verbringung, Übertragung oder Veräußerung von Vermögensgegenständen verhindert werden soll, die der Sicherung einer vermögensrechtlichen Anordnung dienen oder die ein Beweismittel darstellen könnten;
 - 3. „Ausstellungsstaat“ der Staat,
-  - a) dessen Justizbehörde den Europäischen Haftbefehl erlassen hat;
+  - a) dessen Justizbehörde den Europäischen Haftbefehl oder dessen Behörde die Europäische Ermittlungsanordnung erlassen hat;
   - b) in dem ein Urteil ergangen ist, mit dem eine Freiheitsstrafe oder eine mit Freiheitsentziehung verbundene vorbeugende Maßnahme verhängt wurde; oder
   - c) in dem eine Entscheidung getroffen wurde, in der Bewährungsmaßnahmen angeordnet oder alternative Sanktionen verhängt wurden;
 - 3a. „Anordnungsstaat“ der Staat, in dem eine Entscheidung über die Anwendung gelinderer Mittel getroffen oder der Staat, in dem eine Schutzmaßnahme angeordnet wurde, auf deren Grundlage eine Europäische Schutzanordnung erlassen wurde;
 - 4. „ausstellende Justizbehörde“ die Justizbehörde
   - a) des Ausstellungsstaats, die nach dessen Recht für die Ausstellung eines Europäischen Haftbefehls zuständig ist, oder
   - b) des Entscheidungsstaats, die eine Sicherstellungsentscheidung erlassen, für vollstreckbar erklärt oder auf andere Weise bestätigt hat;
+- 4a. „ausstellende Behörde“ die Behörde des Ausstellungsstaates, die nach dessen Recht für die Ausstellung einer Europäischen Ermittlungsanordnung oder die Übermittlung einer Unterrichtung zuständig ist;
 - 5. „vollstreckende Justizbehörde“ die Justizbehörde des Vollstreckungsstaats, die nach dessen Recht für die Entscheidung über die Vollstreckung des Europäischen Haftbefehls zuständig ist;
+- 5a. „vollstreckende Behörde“, die Behörde des Vollstreckungsstaates, die nach dessen Recht für die Entscheidung über die Vollstreckung einer Europäischen Ermittlungsanordnung oder für den Empfang einer Unterrichtung zuständig ist;
 - 6. „Entscheidungsstaat“ der Staat,
   - a) dessen Justizbehörde eine Sicherstellungsentscheidung erlassen, für vollstreckbar erklärt oder auf andere Weise bestätigt hat,
   - b) dessen Gericht oder andere Justizbehörde eine Entscheidung erlassen hat, mit der eine Geldsanktion ausgesprochen worden ist, oder
   - c) dessen Gericht eine vermögensrechtliche Anordnung erlassen hat;
 - 7. „Vollstreckungsstaat“ der Staat,
-  - a) dessen Justizbehörde über die Vollstreckung des Europäischen Haftbefehls entscheidet,
+  - a) dessen Justizbehörde über die Vollstreckung des Europäischen Haftbefehls oder dessen Behörde über die Vollstreckung der Europäischen Ermittlungsanordnung entscheidet,
   - b) in dessen Hoheitsgebiet sich der Vermögensgegenstand oder das Beweismittel befindet,
   - c) in dessen Hoheitsgebiet die Person, über die die Geldsanktion verhängt worden ist, ihren Wohnsitz oder ihren Aufenthalt hat, über Vermögen verfügt oder Einkommen bezieht, im Fall eines Verbandes (§ 1 Abs. 2 und 3 VbVG) in dessen Hoheitsgebiet dieser seinen eingetragenen Sitz hat, über Vermögen verfügt oder Einkommen bezieht;
   - d) in dessen Hoheitsgebiet sich die von der vermögensrechtlichen Anordnung erfassten Vermögenswerte oder Gegenstände befinden, oder die Person, gegen die die vermögensrechtliche Anordnung ergangen ist, ihren Wohnsitz oder Aufenthalt hat, über Vermögen verfügt oder Einkommen bezieht, im Fall eines Verbandes (§ 1 Abs. 2 und 3 VbVG) in dessen Hoheitsgebiet sich die von der vermögensrechtlichen Anordnung erfassten Vermögenswerte oder Gegenstände befinden, der Verband seinen eingetragenen Sitz hat, über Vermögen verfügt oder Einkommen bezieht;
@@ -66,6 +69,8 @@ language_status: "official"
 - 11. „Vermögensrechtliche Anordnung“ Konfiskation (§ 19a StGB), Verfall (§§ 20, 20b StGB), Einziehung (§ 26 StGB) und jede andere im Entzug eines Vermögenswertes oder Gegenstandes bestehende Strafe, vorbeugende Maßnahme oder Rechtsfolge, die nach Durchführung eines strafgerichtlichen Verfahrens im In- oder Ausland ausgesprochen wird, mit Ausnahme von Geldstrafen, Geldbußen, Opferentschädigungen und Verfahrenskosten;
 - 12. „Europäische Schutzanordnung“ eine von einer Justizbehörde oder sonstigen zuständigen Behörde eines Mitgliedstaats im Zusammenhang mit einer Schutzmaßnahme (Z 13) erteilte Anordnung, auf deren Grundlage die zuständige Behörde eines anderen Mitgliedstaats nach nationalem Recht Anordnungen zur Fortsetzung des Schutzes der geschützten Person in diesem Mitgliedstaat erteilt;
 - 13. „Schutzmaßnahme“ eine im anordnenden Staat in einem Strafverfahren ergangene Entscheidung, mit der einer natürlichen Person („gefährdende Person“) eine oder mehrere Anordnungen erteilt werden, um eine andere Person („geschützte Person“) vor einer strafbaren Handlung gegen ihr Leben, ihre körperliche oder seelische Integrität, ihre Würde, ihre persönliche Freiheit oder ihre sexuelle Integrität zu schützen;
+- 14. „Europäische Ermittlungsanordnung“ eine Entscheidung der ausstellenden Behörde (Z 4a), die auf die Durchführung einer Ermittlungsmaßnahme oder die Aufnahme von Beweisen in einem anderen Mitgliedstaat, Übermittlung von Ermittlungsergebnissen oder der Beweismitteln oder die Überstellung inhaftierter Personen gerichtet ist;
+- 15. „Rechtshilfe“ jede nicht von § 1 Abs. 1 erfasste Unterstützung, die für ein ausländisches Verfahren in einer strafrechtlichen Angelegenheit gewährt wird; sie umfasst auch die Genehmigung von Tätigkeiten im Rahmen von grenzüberschreitenden Observationen auf Grund zwischenstaatlicher Vereinbarungen, von gemeinsamen Ermittlungsgruppen und von verdeckten Ermittlungen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40095336","since":"2008-01-01","amended_by":"BGBl. I Nr. 112/2007"} -->
@@ -1072,8 +1077,14 @@ zu übermitteln. Die Bundesministerin für Justiz hat durch Verordnung zu verlau
 **Europäische Ermittlungsanordnung**
 **Erster Unterabschnitt**
 **Vollstreckung einer Europäischen Ermittlungsanordnung**
-**Vorrang zwischenstaatlicher Vereinbarungen und Anwendung des ARHG**
-§ 55. Die Bestimmungen dieses Hauptstücks gelten nur insoweit, als in unmittelbar anwendbaren zwischenstaatlichen Vereinbarungen nichts anderes bestimmt ist.
+**Voraussetzungen**
+§ 55. (1) Eine Europäische Ermittlungsanordnung eines anderen Mitgliedstaats außer Dänemark oder Irland wird nach den Bestimmungen dieses Unterabschnitts vollstreckt.
+(2) Dieser Unterabschnitt findet keine Anwendung auf die:
+- 1. Bildung gemeinsamer Ermittlungsgruppen (§§ 60 ff und 76),
+- 2. Zustellung von Verfahrensurkunden (§ 75),
+- 3. Einholung von Strafregisterauskünften über Staatsangehörige anderer Mitgliedstaaten (§§ 77 ff) sowie
+- 4. grenzüberschreitende Nacheile und Observation, soweit es sich um polizeiliche Maßnahmen handelt (§ 1 Abs. 2 Z 2 PolKG);
+(3) Wird das Verfahren im Ausstellungsstaat nicht von einer Justizbehörde geführt, so kann eine Europäische Ermittlungsanordnung nur vollstreckt werden, wenn gegen die Entscheidung der ausstellenden Behörde ein Gericht angerufen werden kann und die Ermittlungsanordnung von einer Justizbehörde des Ausstellungsstaates genehmigt wurde.
 
 ## § 55a
 <!-- {"label":"§ 55a","id":"NOR40202782","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
@@ -1246,17 +1257,16 @@ ist die ausstellende Behörde um Nachreichung, Vervollständigung oder ergänzen
 
 **Zweiter Unterabschnitt**
 **Erwirkung der Vollstreckung einer Europäischen Ermittlungsanordnung**
-**Allgemeiner Grundsatz**
-§ 56. (1) Rechthilfe kann auf Ersuchen einer Behörde eines Mitgliedstaats für folgende Verfahren geleistet werden:
-- 1. in Strafsachen, auch wenn für die Handlungen im ersuchenden Mitgliedstaat eine juristische Person verantwortlich gemacht werden kann, einschließlich der Verfahren zur Anordnung vorbeugender Maßnahmen, zur Aussetzung des Strafausspruchs, zum Aufschub oder zur Unterbrechung der Vollstreckung einer Strafe oder vorbeugenden Maßnahme, zur bedingten Entlassung und zum Ausspruch einer vermögensrechtlichen Anordnung;
-- 2. in Verfahren wegen Handlungen, die als Verwaltungsübertretungen oder Ordnungswidrigkeiten geahndet werden, soweit gegen die Entscheidung der zuständigen Behörde ein auch in Strafsachen zuständiges Gericht angerufen werden kann; dies gilt auch für Taten, für die im ersuchenden Mitgliedstaat eine juristische Person verantwortlich gemacht werden kann;
-- 3. durch Zustellung von Verfahrensurkunden;
-- 4. in Zivilsachen, die mit einer Anklage verbunden sind, solange das Strafgericht noch nicht endgültig über die Anklage entschieden hat;
-- 5. in Angelegenheiten des Strafregisters einschließlich der Tilgung,
-- 6. in Verfahren über die Entschädigung für Strafverfolgungsmaßnahmen, strafgerichtliche Anhaltung und ungerechtfertigte Verurteilung;
-- 7. in Gnadensachen und in Angelegenheiten des Straf- und Maßnahmenvollzuges.
-(2) Als Behörde im Sinn des Abs. 1 ist ein Gericht, eine Staatsanwaltschaft oder eine Verwaltungsbehörde, gegen deren Entscheidung ein auch in Strafsachen zuständiges Gericht angerufen werden kann, sowie eine in Angelegenheiten des Straf- oder Maßnahmenvollzuges tätige Behörde anzusehen.
-(3) Rechtshilfe im Sinn des Abs. 1 ist jede Unterstützung, die für ein ausländisches Verfahren in einer strafrechtlichen Angelegenheit gewährt wird. Sie umfasst auch die Genehmigung von Tätigkeiten im Rahmen von grenzüberschreitenden Observationen auf Grund zwischenstaatlicher Vereinbarungen, von gemeinsamen Ermittlungsgruppen und von verdeckten Ermittlungen.
+**Befassung eines anderen Mitgliedstaates**
+§ 56. (1) Sind in einem Strafverfahren Ermittlungsmaßnahmen angeordnet worden, die in einem anderen Mitgliedstaat außer Dänemark oder Irland zu vollstrecken sind, sind Beweise dort aufzunehmen, ist die Übermittlung von Ermittlungsergebnissen oder die Überstellung einer inhaftierten Person zu erwirken, so ist eine Europäische Ermittlungsanordnung zu erlassen. § 55 Abs. 2 gilt sinngemäß.
+(2) Die Europäische Ermittlungsanordnung wird im Ermittlungsverfahren von der Staatsanwaltschaft erlassen und bedarf keiner gerichtlichen Bewilligung. Im Fall einer gerichtlichen Beweisaufnahme (§ 104 StPO) oder nach Einbringung der Anklage wird die Europäische Ermittlungsanordnung vom zuständigen Gericht erlassen.
+(3) Der vollstreckenden Behörde ist die ausgefüllte und unterzeichnete Bescheinigung (Anhang XVII) und, sofern der Vollstreckungsstaat nicht erklärt hat, Bescheinigungen auch in deutscher Sprache zu akzeptieren, deren Übersetzung in eine Amtssprache des Vollstreckungsstaates oder in eine andere von diesem akzeptierte Sprache zu übermitteln. Der Bundesminister für Verfassung, Reform, Deregulierung und Justiz hat durch Verordnung zu verlautbaren, welche Mitgliedstaaten welche Amtssprachen akzeptieren.
+(4) Wird die Europäische Ermittlungsanordnung zur Überstellung einer im Inland inhaftierten Person ausgestellt, so hat der Einzelrichter des in § 16 StVG bezeichneten Gerichts, ansonsten das Gericht, auf dessen Anordnung die Haft beruht, mit der vollstreckenden Behörde eine schriftliche Vereinbarung nach § 55g Abs. 3 abzuschließen. Im Fall einer Überstellung einer in einem anderen Mitgliedstaat inhaftierten Person hat die Staatsanwaltschaft diese Vereinbarung abzuschließen. Der Europäischen Ermittlungsanordnung zur Überstellung einer im Inland inhaftierten Person ist die Zustimmung dieser Person und gegebenenfalls die Äußerung ihres gesetzlichen Vertreters anzuschließen. Nach Freilassung aus der Haft auf Ersuchen der Behörde des Vollstreckungsstaats kann eine Haft oder freiheitsentziehende Maßnahme im Inland wegen der in der Europäischen Ermittlungsanordnung genannten Handlung nur unter den in § 55g Abs. 6 Z 1 und 2 genannten Voraussetzungen oder mit Zustimmung der überstellten Person begründet werden. §§ 36 und 55g Abs. 4 bis 8 gelten sinngemäß.
+(5) Die Ausstellung einer Europäische Ermittlungsanordnung zur Vernehmung einer verdächtigen oder beschuldigten Person mittels Telefonkonferenz ist unzulässig.
+(6) Kann die Überwachung von Nachrichten einer Person, die sich im Vollstreckungsstaat befindet, ohne Mitwirkung nach § 138 Abs. 3 StPO durchgeführt werden, so ist der vollstreckenden Behörde die ausgefüllte und unterzeichnete Unterrichtung (Anhang XIX) und, sofern der Vollstreckungsstaat nicht erklärt hat, Bescheinigungen auch in deutscher Sprache zu akzeptieren, deren Übersetzung in eine Amtssprache des Vollstreckungsstaates oder in eine andere von diesem akzeptierte Sprache zu übermitteln, und zwar
+- 1. vor Durchführung der Überwachung, wenn bereits bekannt ist, dass sich die Zielperson im Vollstreckungsstaat befindet oder währenddessen dorthin begeben wird;
+- 2. während oder nach Durchführung der Überwachung, wenn der Aufenthalt der Zielperson im Vollstreckungsstaat nach dem in Z 1 genannten Zeitpunkt bekannt wird.
+(7) Auf den Geschäftsverkehr ist § 14 sinngemäß anzuwenden. Ist die Europäische Ermittlungsanordnung nicht auf dem Postweg übermittelt worden, so ist sie der vollstreckenden Behörde auf ihr Ersuchen im Original auf dem Postweg nachzureichen.
 
 ## § 56a
 <!-- {"label":"§ 56a","id":"NOR40202795","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
@@ -1277,10 +1287,18 @@ ist die ausstellende Behörde um Nachreichung, Vervollständigung oder ergänzen
 **Rechtshilfe und sonstige Zusammenarbeit in Strafsachen**
 **Erster Unterabschnitt**
 **Grundsätze**
-**Zuständigkeit zur Erledigung eines Rechtshilfeersuchens**
-§ 57. (1) Die Zuständigkeit zur Erledigung eines Rechtshilfeersuchens richtet sich nach § 55 ARHG.
-(2) Betrifft das Rechtshilfeersuchen Handlungen nach § 56 Abs. 1 Z 2, die nach dem Recht des ersuchenden Mitgliedstaats als Verwaltungsübertretungen oder Ordnungswidrigkeiten geahndet werden, wird Rechtshilfe durch die österreichischen Justizbehörden auch dann geleistet, wenn das Ersuchen von einer Verwaltungsbehörde des ersuchenden Mitgliedstaats ausgeht.
-(3) Betrifft das Rechtshilfeersuchen jedoch eine Handlung, die nach österreichischem Recht als ein in die Zuständigkeit der Finanzstrafbehörden fallendes Finanzvergehen zu beurteilen wäre, so ist das Ersuchen der zuständigen Finanzstrafbehörde abzutreten, und die ersuchende Behörde davon zu verständigen.
+**Voraussetzungen**
+§ 57. (1) Die Bestimmungen dieses Abschnitts gelten nur insoweit, als in unmittelbar anwendbaren zwischenstaatlichen Vereinbarungen nichts anderes bestimmt ist.
+(2) Rechtshilfe kann vorbehaltlich der Anwendung des ersten Abschnitts dieses Hauptstücks auf Ersuchen einer Behörde eines Mitgliedstaates für folgende Verfahren geleistet werden:
+- 1. in Strafsachen, auch wenn für die Handlungen im ersuchenden Mitgliedstaat eine juristische Person verantwortlich gemacht werden kann, einschließlich der Verfahren zur Anordnung vorbeugender Maßnahmen, zur Aussetzung des Strafausspruchs, zum Aufschub oder zur Unterbrechung der Vollstreckung einer Strafe oder vorbeugenden Maßnahme, zur bedingten Entlassung und zum Ausspruch einer vermögensrechtlichen Anordnung;
+- 2. in Verfahren wegen Handlungen, die als Verwaltungsübertretungen oder Ordnungswidrigkeiten geahndet werden, soweit gegen die Entscheidung der zuständigen Behörde ein auch in Strafsachen zuständiges Gericht angerufen werden kann; dies gilt auch für Taten, für die im ersuchenden Mitgliedstaat eine juristische Person verantwortlich gemacht werden kann;
+- 3. durch Zustellung von Verfahrensurkunden;
+- 4. in Zivilsachen, die mit einer Anklage verbunden sind, solange das Strafgericht noch nicht endgültig über die Anklage entschieden hat;
+- 5. in Angelegenheiten des Strafregisters einschließlich der Tilgung,
+- 6. in Verfahren über die Entschädigung für Strafverfolgungsmaßnahmen, strafgerichtliche Anhaltung und ungerechtfertigte Verurteilung;
+- 7. in Gnadensachen und in Angelegenheiten des Straf- und Maßnahmenvollzuges.
+(3) Als Behörde im Sinn des Abs. 2 ist ein Gericht, eine Staatsanwaltschaft oder eine Verwaltungsbehörde, gegen deren Entscheidung ein auch in Strafsachen zuständiges Gericht angerufen werden kann, sowie eine in Angelegenheiten des Straf- oder Maßnahmenvollzuges tätige Behörde anzusehen.
+(4) §§ 55c, 55e Abs. 1 bis 4 und 55k gelten sinngemäß.
 
 ## § 57a
 <!-- {"label":"§ 57a","id":"NOR40202765","since":"2018-07-01","amended_by":"BGBl. I Nr. 28/2018"} -->
@@ -1300,7 +1318,7 @@ ist die ausstellende Behörde um Nachreichung, Vervollständigung oder ergänzen
 **Zweiter Unterabschnitt**
 **Vermeidung paralleler Verfahren**
 **Mitteilung über ein Verfahren im Inland an eine Justizbehörde eines anderen Mitgliedstaates**
-§ 59a. (1) Wird im Inland gegen eine bestimmte Person ein Verfahren wegen einer Straftat geführt und besteht Grund zur Annahme, dass in einem anderen Mitgliedstaat ein Verfahren gegen dieselbe Person wegen derselben Tat geführt wird (paralleles Verfahren), so hat die Staatsanwaltschaft die zuständige Justizbehörde des anderen Mitgliedstaates zu verständigen, sofern diese noch nicht vom Verfahren im Inland Kenntnis erlangt hat.
+§ 59a. (1) Wird im Inland gegen eine bestimmte Person ein Verfahren wegen einer Straftat geführt und besteht Grund zur Annahme, dass in einem anderen Mitgliedstaat außer dem Vereinigten Königreich von Großbritannien und Nordirland ein Verfahren gegen dieselbe Person wegen derselben Tat geführt wird (paralleles Verfahren), so hat die Staatsanwaltschaft die zuständige Justizbehörde des anderen Mitgliedstaates zu verständigen, sofern diese noch nicht vom Verfahren im Inland Kenntnis erlangt hat.
 (2) Die Mitteilung hat zumindest zu enthalten:
 - 1. Zeit, Ort und die näheren Umstände der Tat,
 - 2. Namen des Beschuldigten und der Opfer sowie weitere Angaben zur Person oder sachdienliche Hinweise dazu,
