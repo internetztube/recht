@@ -691,7 +691,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (3) Die Beiträge zur Krankenversicherung werden aus den Mitteln der Arbeitslosenversicherung bestritten.
 (4) Meldungen, die nach den Vorschriften der gesetzlichen Krankenversicherung dem Dienstgeber obliegen, hat die regionale Geschäftsstelle zu erstatten. Die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz kann durch Verordnung Bestimmungen über die Vereinfachung des Meldewesens und über die Art der Entrichtung der Beiträge erlassen.
 (5) Abweichend von Abs. 1 beträgt der Beitrag zur Krankenversicherung in den Jahren 2005 bis 2007 7,5 vH und ab dem Jahr 2008 7,65 vH der bezogenen Leistung.
-(6) Die Aufwendungen der Träger der Krankenversicherung für an gemäß § 34 in der Krankenversicherung versicherte Personen zu erbringende Leistungen sind mit der Maßgabe, dass an die Stelle der im § 43a Abs. 1 Z 1 genannten Tage die Tage der Krankenversicherung gemäß § 34 treten, gemäß § 43a Abs. 1 abzugelten.
+(Anm.: Abs. 6 aufgehoben durch Z 7, BGBl. I Nr. 157/2017)
 
 ## Art. 2 § 43
 <!-- {"label":"Art. 2 § 43","id":"NOR40198284","since":"2018-07-01","amended_by":"BGBl. I Nr. 157/2017"} -->
