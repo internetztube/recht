@@ -13,7 +13,7 @@ language_status: "official"
 # Zivilprozessordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12020130","since":"1898-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40192647","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Erster Theil.**
 **Allgemeine Bestimmungen.**
@@ -22,7 +22,8 @@ language_status: "official"
 **Erster Titel.**
 **Processfähigkeit.**
 **§. 1.**
-Eine Person ist insoweit fähig, selbständig vor Gericht als Partei zu handeln (Processfähigkeit), als sie selbständig giltige Verpflichtungen eingehen kann. Das Vorhandensein dieser Verpflichtungsfähigkeit, die Nothwendigkeit der Vertretung von Parteien, welchen die Processfähigkeit mangelt, sowie das Erfordernis einer besonderen Ermächtigung zur Processführung oder zu einzelnen Processhandlungen ist, soweit nicht dieses Gesetz abweichende Anordnungen enthält, nach den bestehenden gesetzlichen Bestimmungen zu beurtheilen.
+(1) Eine Person ist insoweit fähig, selbständig vor Gericht als Partei zu handeln (Processfähigkeit), als sie geschäftsfähig ist. Das Vorhandensein dieser Geschäftsfähigkeit, die Nothwendigkeit der Vertretung von Parteien, welchen die Processfähigkeit mangelt, sowie das Erfordernis einer besonderen Ermächtigung zur Processführung oder zu einzelnen Processhandlungen ist, soweit nicht dieses Gesetz abweichende Anordnungen enthält, nach den bestehenden gesetzlichen Bestimmungen zu beurtheilen.
+(2) Einer Person mangelt es aber in jenen Verfahren an der Prozessfähigkeit, die in den Wirkungsbereich eines Erwachsenenvertreters oder eines Vorsorgebevollmächtigen, dessen Vollmacht bereits wirksam geworden ist, fallen. Zur Vertretung im Verfahren ist nur der gesetzliche Vertreter allein berechtigt; bei mehreren gesetzlichen Vertretern ist dies im Zweifel derjenige, der die erste Verfahrenshandlung setzt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12020131","since":"1978-01-01","amended_by":"BGBl. Nr. 403/1977"} -->
@@ -41,10 +42,10 @@ Eine Person ist insoweit fähig, selbständig vor Gericht als Partei zu handeln 
 Ein Ausländer, welchem nach dem Rechte seines Landes die Processfähigkeit mangelt, ist vor den inländischen Gerichten als processfähig zu behandeln, wenn ihm nach den im Inlande geltenden gesetzlichen Bestimmungen die Processfähigkeit zukommt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12020134","since":"1898-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40192648","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **§. 4.**
-(1) Die gesetzlichen Vertreter solcher Parteien, welchen die Processfähigkeit mangelt, haben ihre Vertretungsbefugnis und die im einzelnen Falle etwa noch nöthige besondere Ermächtigung zur Processführung, soweit nicht beides bereits bei Gericht offenkundig ist, bei der ersten Processhandlung urkundlich nachzuweisen, welche sie vor Gericht vornehmen.
+(1) Die gesetzlichen Vertreter solcher Parteien, welchen die Processfähigkeit mangelt, müssen mit Beziehung auf den Rechtsstreit prozessfähig sein und haben ihre Vertretungsbefugnis und die im einzelnen Falle etwa noch nöthige besondere Ermächtigung zur Processführung, soweit nicht beides bereits bei Gericht offenkundig ist, bei der ersten Processhandlung urkundlich nachzuweisen, welche sie vor Gericht vornehmen.
 (2) Die zu einer einzelnen Processhandlung erforderliche besondere Ermächtigung muss in gleicher Weise bei Vornahme dieser Processhandlung nachgewiesen werden.
 
 ## § 5
@@ -62,9 +63,9 @@ Soweit dieses Gesetz nicht unterscheidet, sind dessen Bestimmungen über Parteie
 (3) Die im Absatz 2 bezeichneten gerichtlichen Verfügungen können durch ein abgesondertes Rechtsmittel nicht angefochten werden. Eine Verlängerung der zur Behebung des Mangels gewährten Frist ist nur dann zulässig, wenn die Behebung des Mangels durch Umstände behindert wird, auf deren Beseitigung die Partei oder deren Vertreter einen Einfluß zu nehmen nicht vermag.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40105037","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 6a","id":"NOR40192649","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 6a. Ergeben sich bei einer Partei, die der inländischen Pflegschaftsgerichtsbarkeit (§ 110 JN) unterliegt, Anzeichen für das Vorliegen der Voraussetzungen des § 268 ABGB mit Beziehung auf den Rechtsstreit, so ist das Pflegschaftsgericht zu verständigen. Das Pflegschaftsgericht hat dem Prozeßgericht ehestens mitzuteilen, ob ein (einstweiliger) Sachwalter bestellt oder sonst eine entsprechende Maßnahme getroffen wird. An die Entscheidung des Pflegschaftsgerichts ist das Prozeßgericht gebunden. Der § 6 Abs. 2 zweiter Satz und Abs. 3 erster Satz ist sinngemäß anzuwenden.
+§ 6a. Ergeben sich bei einer Partei, die der inländischen Pflegschaftsgerichtsbarkeit (§ 110 JN) unterliegt, Anzeichen dafür, dass sie aufgrund einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung ihrer Entscheidungsfähigkeit dieses Gerichtsverfahren nicht ohne Gefahr eines Nachteils für sich selbst besorgen kann, so ist das Pflegschaftsgericht zu verständigen. Das Pflegschaftsgericht hat dem Prozeßgericht ehestens mitzuteilen, ob ein (einstweiliger) Erwachsenenvertreter bestellt oder sonst eine entsprechende Maßnahme getroffen wird. An die Entscheidung des Pflegschaftsgerichts ist das Prozeßgericht gebunden. Der § 6 Abs. 2 zweiter Satz und Abs. 3 erster Satz ist sinngemäß anzuwenden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12020138","since":"1898-01-01"} -->
@@ -229,9 +230,9 @@ Die Zustellung der in den §§. 18, 21 und 22 bezeichneten Schriftsätze wird vo
 (2) Wird gegen eine solche Partei während der Dauer des Processes die Disciplinarstrafe der Streichung von der Liste der Rechtsanwälte, der Entsetzung vom Amte, der Versetzung in den Ruhestand oder der Dienstentlassung verhängt, so ist von ihr für das weitere Verfahren, sofern in demselben die Vertretung durch Rechtsanwalt geboten ist, ein Rechtsanwalt zu bestellen. Eine Unterbrechung des Verfahrens findet deshalb nicht statt.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40106054","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 29","id":"NOR40192650","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 29. (1) Soweit eine Vertretung durch Rechtsanwälte nicht geboten ist, kann jede eigenberechtigte Person zum Bevollmächtigten bestellt werden, jedoch sind in Ehesachen (§ 49 Abs. 2 Z 2a JN) und in Sachen, deren Streitwert an Geld oder Geldeswert 5 000 Euro übersteigt, an Orten, an denen wenigstens zwei Rechtsanwälte ihren Sitz haben, nur Rechtsanwälte als Bevollmächtigte zuzulassen (relative Anwaltspflicht).
+§ 29. (1) Soweit eine Vertretung durch Rechtsanwälte nicht geboten ist, kann jede Person, die volljährig und geschäftsfähig ist und für die in keinem Bereich ein gerichtlicher Erwachsenenvertreter bestellt oder eine gewählte oder gesetzliche Erwachsenenvertretung oder Vorsorgevollmacht wirksam ist, zum Bevollmächtigten bestellt werden, jedoch sind in Ehesachen (§ 49 Abs. 2 Z 2a JN) und in Sachen, deren Streitwert an Geld oder Geldeswert 5 000 Euro übersteigt, an Orten, an denen wenigstens zwei Rechtsanwälte ihren Sitz haben, nur Rechtsanwälte als Bevollmächtigte zuzulassen (relative Anwaltspflicht).
 (2) Der § 27 Abs. 3 gilt sinngemäß.
 (3) Personen, welche dem Richter als Winkelschreiber bekannt sind, dürfen weder zur Verhandlung, noch zu anderen Processhandlungen als Bevollmächtigte zugelassen werden. Gegen diese Verweigerung der Zulassung ist ein abgesondertes Rechtsmittel nicht statthaft.
 
@@ -2350,11 +2351,11 @@ Als Zeugen dürfen nicht vernommen werden:
 - 4. eingetragene Mediatoren nach dem Zivilrechts-Mediations-Gesetz, BGBl. I Nr. 29/2003, in Ansehung dessen, was ihnen im Rahmen der Mediation anvertraut oder sonst bekannt wurde.
 
 ## § 321
-<!-- {"label":"§ 321","id":"NOR40108954","since":"2010-01-01","amended_by":"BGBl. I Nr. 75/2009"} -->
+<!-- {"label":"§ 321","id":"NOR40192652","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **§. 321.**
 (1) Die Aussage darf von einem Zeugen verweigert werden:
-- 1. über Fragen, deren Beantwortung dem Zeugen, seinem Ehegatten oder einer Person, mit welcher der Zeuge in gerader Linie oder in der Seitenlinie bis zum zweiten Grade verwandt oder verschwägert, oder mit welcher er durch Adoption verbunden ist, ferner seinen Pflegeeltern und Pflegekindern, sowie der mit der Obsorge für ihn betrauten Person, seinem Sachwalter oder seinem Pflegebefohlenen und seinem Lebensgefährten sowie dessen Verwandten in gerader Linie oder bis zum zweiten Grad der Seitenlinie zur Schande gereichen oder die Gefahr strafgerichtlicher Verfolgung zuziehen würde;
+- 1. über Fragen, deren Beantwortung dem Zeugen, seinem Ehegatten oder einer Person, mit welcher der Zeuge in gerader Linie oder in der Seitenlinie bis zum zweiten Grade verwandt oder verschwägert, oder mit welcher er durch Adoption verbunden ist, ferner seinen Pflegeeltern und Pflegekindern, sowie der mit der Obsorge für ihn betrauten Person, seinem Erwachsenenvertreter, seinem Vorsorgebevollmächtigten nach Wirksamwerden der Vorsorgevollmacht oder der von ihm in dieser Eigenschaft vertretenen Person und seinem Lebensgefährten sowie dessen Verwandten in gerader Linie oder bis zum zweiten Grad der Seitenlinie zur Schande gereichen oder die Gefahr strafgerichtlicher Verfolgung zuziehen würde;
 - 2. über Fragen, deren Beantwortung dem Zeugen oder einer der in Z 1 bezeichneten Personen einen unmittelbaren vermögensrechtlichen Nachtheil zuziehen würde;
 - 3. in Bezug auf Thatsachen, über welche der Zeuge nicht würde aussagen können, ohne eine ihm obliegende staatlich anerkannte Pflicht zur Verschwiegenheit zu verletzen, insoferne er hievon nicht giltig entbunden wurde;
 - 4. in Ansehung desjenigen, was dem Zeugen in seiner Eigenschaft als Rechtsanwalt von seiner Partei anvertraut wurde;
@@ -2728,10 +2729,10 @@ Ist eine Sache zu besichtigen, welche sich nach den Angaben des Beweisführers i
 Parteien, in Ansehung deren Vernehmung oder Beeidigung einer der Ausschließungsgründe des § 320 vorliegt, dürfen nicht zum Zwecke der Beweisführung abgehört werden.
 
 ## § 373
-<!-- {"label":"§ 373","id":"NOR40119960","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 373","id":"NOR40192653","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **§. 373.**
-(1) Wird der Rechtsstreit von dem gesetzlichen Vertreter eines Pflegebefohlenen geführt, so bleibt es dem Ermessen des Gerichtes überlassen, die Vernehmung des gesetzlichen Vertreters oder, sofern dies nach §. 372 statthaft erscheint, des Pflegebefohlenen oder beider zu verfügen.
+(1) Wird der Rechtsstreit von dem gesetzlichen Vertreter einer schutzberechtigen Person geführt, so bleibt es dem Ermessen des Gerichtes überlassen, die Vernehmung des gesetzlichen Vertreters oder, sofern dies nach §. 372 statthaft erscheint, der schutzberechtigten Person oder beider zu verfügen.
 (2) Ist über das Vermögen einer Partei ein Insolvenzverfahren eröffnet und betrifft der Rechtsstreit einen in die Insolvenzmasse fallenden Anspruch, so können der Schuldner oder der Insolvenzverwalter oder beide als Partei vernommen werden.
 (3) In Rechtsstreitigkeiten einer offene Gesellschaft sind alle Gesellschafter, in Rechtsstreitigkeiten einer Commanditgesellschaft alle persönlich haftenden Gesellschafter und, wenn der Rechtsstreit von einer anderen Gesellschaft, einer Genossenschaft, einer Gemeinde, einem Vereine oder sonst von einem nicht zu den physischen Personen gehörigen Rechtssubjecte geführt wird, dessen gesetzliche Vertreter in Bezug auf die Vernehmung als Partei zu behandeln.
 (4) Können hienach oder, weil auf Seiten einer Partei Streitgenossen auftreten, mehrere Personen vernommen werden, so hat das Gericht zu bestimmen, ob alle oder welche unter diesen Personen abzuhören sind.

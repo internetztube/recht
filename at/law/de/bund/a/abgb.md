@@ -130,10 +130,10 @@ language_status: "official"
 § 20. Auch solche Rechtsgeschäfte, die das Oberhaupt des Staates betreffen, aber auf dessen Privat-Eigenthum, oder auf die in dem bürgerlichen Rechte gegründeten Erwerbungsarten sich beziehen, sind von den Gerichtsbehörden nach den Gesetzen zu beurtheilen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40013297","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 21","id":"NOR40192976","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**II. Personenrechte der Minderjährigen und der sonst in ihrer Handlungsfähigkeit Beeinträchtigten**
-§ 21. (1) Minderjährige und Personen, die aus einem anderen Grund als dem ihrer Minderjährigkeit alle oder einzelne ihrer Angelegenheiten selbst gehörig zu besorgen nicht vermögen, stehen unter dem besonderen Schutz der Gesetze.
+**II. Personenrechte der Minderjährigen und sonstiger schutzberechtigter Personen**
+§ 21. (1) Minderjährige und Personen, die aus einem anderen Grund als dem ihrer Minderjährigkeit alle oder einzelne ihrer Angelegenheiten selbst gehörig zu besorgen nicht vermögen, stehen unter dem besonderen Schutz der Gesetze. Sie heißen schutzberechtigte Personen.
 (2) Minderjährige sind Personen, die das achtzehnte Lebensjahr noch nicht vollendet haben; haben sie das vierzehnte Lebensjahr noch nicht vollendet, so sind sie unmündig.
 
 ## § 22
@@ -145,6 +145,13 @@ language_status: "official"
 <!-- {"label":"§ 23","id":"NOR12017713","since":"1812-01-01"} -->
 
 § 23. In zweifelhaftem Falle, ob ein Kind lebendig oder todt geboren worden sey, wird das Erstere vermuthet. Wer das Gegentheil behauptet, muß es beweisen.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40193041","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**III. Handlungs- und Entscheidungsfähigkeit**
+§ 24. (1) Handlungsfähigkeit ist die Fähigkeit einer Person, sich im jeweiligen rechtlichen Zusammenhang durch eigenes Handeln zu berechtigen und zu verpflichten. Soweit nichts anderes bestimmt ist, setzt sie Entscheidungsfähigkeit voraus; im jeweiligen Zusammenhang können noch weitere Erfordernisse vorgesehen sein.
+(2) Entscheidungsfähig ist, wer die Bedeutung und die Folgen seines Handelns im jeweiligen Zusammenhang verstehen, seinen Willen danach bestimmen und sich entsprechend verhalten kann. Dies wird im Zweifel bei Volljährigen vermutet.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12017716","since":"1812-01-01"} -->
@@ -356,16 +363,18 @@ language_status: "official"
 § 140. Die nach diesem Gesetzbuch begründete Abstammung und deren Änderung sowie die Feststellung der Nichtabstammung wirken gegenüber jedermann.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40146728","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 141","id":"NOR40192977","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Handlungsfähigkeit in Abstammungssachen**
-§ 141. (1) Einsichts- und urteilsfähige Personen können, wenn sie nicht eigenberechtigt sind, in Angelegenheiten ihrer Abstammung und der Abstammung von ihnen rechtswirksam handeln, sofern ihr gesetzlicher Vertreter zustimmt. Handelt in einem solchen Fall der gesetzliche Vertreter, so bedarf er der Einwilligung der einsichts- und urteilsfähigen Person. Im Zweifel wird das Vorliegen der Einsichts- und Urteilsfähigkeit bei mündigen Minderjährigen vermutet.
-(2) Der gesetzliche Vertreter hat sich vom Wohl des Vertretenen leiten zu lassen. Seine Vertretungshandlungen in Angelegenheiten der Abstammung bedürfen nicht der Genehmigung des Gerichtes.
+**Handlungsfähigkeit in Abstammungsangelegenheiten**
+§ 141. (1) Eine Person kann in Angelegenheiten ihrer Abstammung und der Abstammung von ihr rechtswirksam handeln, wenn sie entscheidungsfähig ist. Im Zweifel wird das Vorliegen der Entscheidungsfähigkeit bei mündigen Minderjährigen vermutet.
+(2) Minderjährige bedürfen darüber hinaus der Zustimmung ihres gesetzlichen Vertreters. Handelt der gesetzliche Vertreter selbst, so bedarf er der Zustimmung des Minderjährigen.
+(3) Ist eine Person in Angelegenheiten der Abstammung nicht entscheidungsfähig, so kann ihr gesetzlicher Vertreter für sie handeln. Ist die vertretene Person volljährig, so gilt § 250 Abs. 2 sinngemäß. Die Vaterschaft oder Elternschaft kann eine Person jedoch nur selbst anerkennen.
+(4) Der gesetzliche Vertreter hat sich vom Wohl der vertretenen Person leiten zu lassen. Seine Vertretungshandlungen in Angelegenheiten der Abstammung bedürfen nicht der Genehmigung des Gerichts.
 
 ## § 142
-<!-- {"label":"§ 142","id":"NOR40146729","since":"2013-01-12","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 142","id":"NOR40192978","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Rechtsnachfolge in Abstammungssachen**
+**Rechtsnachfolge in Abstammungsangelegenheiten**
 § 142. Nach dem Tod der betroffenen Person kann die Feststellung der Abstammung, deren Änderung oder die Feststellung der Nichtabstammung von den Rechtsnachfolgern oder gegen diese bewirkt werden.
 
 ## § 143
@@ -399,13 +408,13 @@ language_status: "official"
 (3) Für Zustimmungen zum Anerkenntnis gelten die Abs. 1 und 2 entsprechend.
 
 ## § 146
-<!-- {"label":"§ 146","id":"NOR40146733","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 146","id":"NOR40192979","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 146. (1) Das Kind oder die Mutter, sofern sie einsichts- und urteilsfähig sowie am Leben ist, können gegen das Anerkenntnis innerhalb von zwei Jahren ab Kenntnis von dessen Rechtswirksamkeit bei Gericht Widerspruch erheben.
-(2) Der Lauf der Frist ist gehemmt, solange die zum Widerspruch berechtigte Person nicht eigenberechtigt ist oder innerhalb des letzten Jahres der Frist durch ein unvorhergesehenes oder unabwendbares Ereignis am Widerspruch gehindert ist.
+§ 146. (1) Das Kind oder die Mutter, sofern sie entscheidungsfähig sowie am Leben ist, können gegen das Anerkenntnis innerhalb von zwei Jahren ab Kenntnis von dessen Rechtswirksamkeit bei Gericht Widerspruch erheben.
+(2) Der Lauf der Frist ist gehemmt, solange die zum Widerspruch berechtigte Person minderjährig oder nicht entscheidungsfähig ist oder innerhalb des letzten Jahres der Frist durch ein unvorhergesehenes oder unabwendbares Ereignis am Widerspruch gehindert ist.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR40192980","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 147","id":"NOR40193042","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 147. (1) Steht zum Zeitpunkt der Anerkennung bereits die Vaterschaft eines anderen Mannes fest, so wird das Anerkenntnis erst rechtswirksam, sobald mit allgemein verbindlicher Wirkung festgestellt ist, dass der andere Mann nicht der Vater des betreffenden Kindes ist.
 (2) Ein zu einem Zeitpunkt, zu dem die Abstammung des Kindes von einem anderen Mann feststand, abgegebenes Vaterschaftsanerkenntnis wird jedoch rechtswirksam, wenn das Kind dem Anerkenntnis in öffentlicher oder öffentlich beglaubigter Urkunde zustimmt. Ist das Kind nicht eigenberechtigt, so wird das Anerkenntnis überdies nur rechtswirksam, wenn die einsichts- und urteilsfähige Mutter selbst den Anerkennenden in der genannten Form als Vater bezeichnet. Das Anerkenntnis wirkt ab dem Zeitpunkt seiner Erklärung, sofern die über diese Erklärung sowie über die Zustimmung zum Anerkenntnis und, falls erforderlich, über die Bezeichnung des Anerkennenden als Vater errichteten Urkunden oder ihre öffentlich-beglaubigten Abschriften dem Standesbeamten zukommen.
@@ -446,20 +455,20 @@ language_status: "official"
 § 152. Hat der Ehemann der Mutter einer medizinisch unterstützten Fortpflanzung mit dem Samen eines Dritten in Form eines Notariatsakts zugestimmt, so kann nicht die Feststellung begehrt werden, dass das mit dem Samen des Dritten gezeugte Kind nicht vom Ehemann der Mutter abstammt.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR40146740","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 153","id":"NOR40192982","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 153. (1) Ein Antrag auf Feststellung, dass das Kind nicht vom Ehemann der Mutter abstammt, kann binnen zwei Jahren ab Kenntnis der hiefür sprechenden Umstände gestellt werden. Diese Frist beginnt frühestens mit der Geburt des Kindes, im Fall einer Änderung der Abstammung frühestens mit der Wirksamkeit der Änderung. Ein Antrag ist nicht zulässig, solange die Abstammung des Kindes von einem anderen Mann feststeht.
-(2) Der Lauf der Frist ist gehemmt, solange die antragsberechtigte Person nicht eigenberechtigt ist oder innerhalb des letzten Jahres der Frist durch ein unvorhergesehenes oder unabwendbares Ereignis an der Antragstellung gehindert ist.
+(2) Der Lauf der Frist ist gehemmt, solange die antragsberechtigte Person minderjährig oder nicht entscheidungsfähig ist oder innerhalb des letzten Jahres der Frist durch ein unvorhergesehenes oder unabwendbares Ereignis an der Antragstellung gehindert ist.
 (3) Später als 30 Jahre nach der Geburt des Kindes oder nach einer Änderung der Abstammung kann nur das Kind die Feststellung der Nichtabstammung begehren.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR40146741","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 154","id":"NOR40192983","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Rechtsunwirksamerklärung des Vaterschaftsanerkenntnisses**
 § 154. (1) Das Gericht hat das Anerkenntnis für rechtsunwirksam zu erklären
 - 1. von Amts wegen, wenn
   - a) das Anerkenntnis oder – im Fall des § 147 Abs. 2 – die Zustimmung des Kindes oder die Bezeichnung des Anerkennenden als Vater durch die Mutter nicht den Formvorschriften entspricht oder
-  - b) es auf Seiten des Anerkennenden oder – im Fall des § 147 Abs. 2 – des Kindes oder der Mutter an der Einsichts- und Urteilsfähigkeit oder – beim Anerkennenden oder beim Kind – an der gesetzlichen Vertretung gemangelt hat, es sei denn, der Mangel der gesetzlichen Vertretung ist nachträglich behoben worden oder der Anerkennende hat nach Erreichung der Eigenberechtigung das Anerkenntnis gebilligt;
+  - b) der Anerkennende oder – im Fall des § 147 Abs. 2 – die Mutter oder das Kind nicht entscheidungsfähig war oder der gesetzliche Vertreter des Kindes nicht zugestimmt hat, es sei denn, dass der Mangel der gesetzlichen Vertretung nachträglich behoben wurde oder dass der Anerkennende nach Erreichen der Entscheidungsfähigkeit sein Anerkenntnis gebilligt hat;
 - 2. aufgrund eines Widerspruchs, es sei denn, es ist erwiesen, dass das Kind vom Anerkennenden abstammt oder – wenn das Kind durch eine medizinisch unterstützte Fortpflanzung mit dem Samen eines Dritten gezeugt worden ist – dass der Anerkennende dem in Form eines Notariatsakts zugestimmt hat;
 - 3. auf Antrag des Anerkennenden, wenn er beweist,
   - a) dass sein Anerkenntnis durch List, ungerechte und gegründete Furcht oder Irrtum darüber veranlasst worden ist, dass das Kind von ihm abstammt oder dass an der Mutter eine medizinisch unterstützte Fortpflanzung mit seinem Samen oder mit seiner Zustimmung mit dem Samen eines Dritten vorgenommen wurde oder
@@ -476,10 +485,10 @@ language_status: "official"
 (3) Mangels einer solchen Bestimmung erhält das Kind den Familiennamen der Mutter, auch wenn dieser ein Doppelname ist.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR40146751","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 156","id":"NOR40192984","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 156. (1) Den Familiennamen des Kindes bestimmt die mit der Pflege und Erziehung betraute Person. Mehrere damit betraute Personen haben das Einvernehmen herzustellen; es genügt aber die Erklärung einer von ihnen, sofern sie versichert, dass die andere damit einverstanden ist oder das Einvernehmen nicht mit zumutbarem Aufwand erreicht werden kann.
-(2) Einsichts- und urteilsfähige Personen bestimmen ihren Familiennamen selbst. Die Einsichts- und Urteilsfähigkeit wird bei mündigen Minderjährigen vermutet.
+(2) Entscheidungsfähige Personen bestimmen ihren Familiennamen selbst. Die Entscheidungsfähigkeit wird bei mündigen Minderjährigen vermutet.
 
 ## § 157
 <!-- {"label":"§ 157","id":"NOR40146752","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
@@ -489,13 +498,13 @@ language_status: "official"
 (3) Auf die Bestimmung des Familiennamens des Kindes sind die §§ 93a und 93c anzuwenden.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40146753","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 158","id":"NOR40192985","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Vierter Abschnitt**
 **Obsorge**
 **Inhalt der Obsorge**
 § 158. (1) Wer mit der Obsorge für ein minderjähriges Kind betraut ist, hat es zu pflegen und zu erziehen, sein Vermögen zu verwalten und es in diesen sowie allen anderen Angelegenheiten zu vertreten; Pflege und Erziehung sowie die Vermögensverwaltung umfassen auch die gesetzliche Vertretung in diesen Bereichen.
-(2) Solange ein Elternteil nicht voll geschäftsfähig ist, hat er nicht das Recht und die Pflicht, das Vermögen des Kindes zu verwalten und das Kind zu vertreten.
+(2) Solange ein Elternteil minderjährig ist, hat er nicht das Recht und die Pflicht, das Vermögen des Kindes zu verwalten und das Kind zu vertreten. Ein volljähriger Elternteil muss, um sein Kind vertreten und dessen Vermögen verwalten zu können, über jene Entscheidungsfähigkeit verfügen, die ein Handeln in eigenen Angelegenheiten erfordert; § 181 ist sinngemäß anzuwenden.
 
 ## § 159
 <!-- {"label":"§ 159","id":"NOR40146754","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
@@ -529,10 +538,10 @@ language_status: "official"
 § 163. Weder ein minderjähriges Kind noch die Eltern können in eine medizinische Maßnahme, die eine dauernde Fortpflanzungsunfähigkeit des minderjährigen Kindes zum Ziel hat, einwilligen.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR40146776","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 164","id":"NOR40192986","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Vermögensverwaltung**
-§ 164. (1) Die Eltern haben das Vermögen eines minderjährigen Kindes mit der Sorgfalt ordentlicher Eltern zu verwalten. Sofern das Wohl des Kindes nicht anderes erfordert, haben sie es in seinem Bestand zu erhalten und nach Möglichkeit zu vermehren; Geld ist nach den Vorschriften über die Anlegung von Mündelgeld anzulegen.
+§ 164. (1) Die Eltern haben das Vermögen eines minderjährigen Kindes mit der Sorgfalt ordentlicher Eltern zu verwalten. Sofern das Wohl des Kindes nichts anderes erfordert, haben sie es in seinem Bestand zu erhalten und nach Möglichkeit zu vermehren. Für die Anlegung von Bargeld und Geld auf Zahlungskonten des Kindes, den Wechsel der Anlageform und die Veräußerung von dessen Vermögen gelten die §§ 215 bis 223 sinngemäß.
 (2) Aus dem Vermögen sind jedenfalls die Kosten der Verwaltung einschließlich der für die Erhaltung des Vermögens und den ordentlichen Wirtschaftsbetrieb nötigen Aufwendungen und die fälligen Zahlungen zu berichtigen; weiter auch die Kosten des Unterhalts, soweit das Kind nach den §§ 231 und 232 zur Heranziehung seines Vermögens verpflichtet ist oder die Bedürfnisse des Kindes nicht in anderer Weise gedeckt sind.
 
 ## § 165
@@ -579,32 +588,27 @@ language_status: "official"
 § 171. Soweit nicht anderes bestimmt ist, kann sich ein mündiges minderjähriges Kind selbständig durch Vertrag zu Dienstleistungen verpflichten, ausgenommen zu Dienstleistungen auf Grund eines Lehr- oder sonstigen Ausbildungsvertrags. Der gesetzliche Vertreter des Kindes kann das durch den Vertrag begründete Rechtsverhältnis aus wichtigen Gründen vorzeitig lösen.
 
 ## § 172
-<!-- {"label":"§ 172","id":"NOR40146784","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 172","id":"NOR40192987","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 172. Hat das einsichts- und urteilsfähige Kind seine Meinung über seine Ausbildung den Eltern erfolglos vorgetragen, so kann es das Gericht anrufen. Dieses hat nach sorgfältiger Abwägung der von den Eltern und dem Kind angeführten Gründe die zum Wohl des Kindes angemessenen Verfügungen zu treffen.
+§ 172. Hat das entscheidungsfähige Kind seine Meinung über seine Ausbildung den Eltern erfolglos vorgetragen, so kann es das Gericht anrufen. Dieses hat nach sorgfältiger Abwägung der von den Eltern und dem Kind angeführten Gründe die zum Wohl des Kindes angemessenen Verfügungen zu treffen.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40146785","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 173","id":"NOR40192988","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 173. (1) Einwilligungen in medizinische Behandlungen kann das einsichts- und urteilsfähige Kind nur selbst erteilen; im Zweifel wird das Vorliegen dieser Einsichts- und Urteilsfähigkeit bei mündigen Minderjährigen vermutet. Mangelt es an der notwendigen Einsichts- und Urteilsfähigkeit, so ist die Zustimmung der Person erforderlich, die mit der gesetzlichen Vertretung bei Pflege und Erziehung betraut ist.
-(2) Willigt ein einsichts- und urteilsfähiges minderjähriges Kind in eine Behandlung ein, die gewöhnlich mit einer schweren oder nachhaltigen Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit verbunden ist, so darf die Behandlung nur vorgenommen werden, wenn auch die Person zustimmt, die mit der gesetzlichen Vertretung bei Pflege und Erziehung betraut ist.
-(3) Die Einwilligung des einsichts- und urteilsfähigen Kindes sowie die Zustimmung der Person, die mit Pflege und Erziehung betraut ist, sind nicht erforderlich, wenn die Behandlung so dringend notwendig ist, dass der mit der Einholung der Einwilligung oder der Zustimmung verbundene Aufschub das Leben des Kindes gefährden würde oder mit der Gefahr einer schweren Schädigung der Gesundheit verbunden wäre.
+§ 173. (1) Einwilligungen in medizinische Behandlungen kann das entscheidungsfähige Kind nur selbst erteilen; im Zweifel wird das Vorliegen dieser Entscheidungsfähigkeit bei mündigen Minderjährigen vermutet. Mangelt es an der notwendigen Entscheidungsfähigkeit, so ist die Zustimmung der Person erforderlich, die mit der gesetzlichen Vertretung bei Pflege und Erziehung betraut ist.
+(2) Willigt ein entscheidungsfähiges minderjähriges Kind in eine Behandlung ein, die gewöhnlich mit einer schweren oder nachhaltigen Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit verbunden ist, so darf die Behandlung nur vorgenommen werden, wenn auch die Person zustimmt, die mit der gesetzlichen Vertretung bei Pflege und Erziehung betraut ist.
+(3) Die Einwilligung des entscheidungsfähigen Kindes sowie die Zustimmung der Person, die mit Pflege und Erziehung betraut ist, sind nicht erforderlich, wenn die Behandlung so dringend notwendig ist, dass der mit der Einholung der Einwilligung oder der Zustimmung verbundene Aufschub das Leben des Kindes gefährden würde oder mit der Gefahr einer schweren Schädigung der Gesundheit verbunden wäre.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR40146787","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
 
 § 174. Ein verheiratetes minderjähriges Kind steht hinsichtlich seiner persönlichen Verhältnisse einem Volljährigen gleich, solange die Ehe dauert.
 
-## § 175
-<!-- {"label":"§ 175","id":"NOR40146788","since":"2013-02-01"} -->
-
-§ 175. Soweit einem Kind infolge merkbar verzögerter Entwicklung, einer psychischen Krankheit oder einer geistigen Behinderung die für eine einzelne oder einen Kreis von Angelegenheiten erforderliche Einsichts- und Urteilsfähigkeit oder Geschäftsfähigkeit fehlt, hat das Gericht dies von Amts wegen oder auf Antrag einer Person, die ganz oder zum Teil mit der Obsorge betraut ist, auszusprechen. Dieser Ausspruch wirkt, sofern er nicht vom Gericht widerrufen oder befristet wurde, längstens bis zur Volljährigkeit des Kindes.
-
 ## § 176
-<!-- {"label":"§ 176","id":"NOR40146786","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 176","id":"NOR40192989","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Deliktsfähigkeit des Kindes**
-§ 176. Soweit einem minderjährigen Kind nicht bereits früher ein Verschulden zugerechnet werden kann (§ 1310), wird es mit der Erreichung der Mündigkeit nach den schadensersatzrechtlichen Bestimmungen verschuldensfähig.
+§ 176. Soweit einem minderjährigen Kind nicht bereits früher ein Verschulden zugerechnet werden kann (§ 1310), wird es mit der Erreichung der Mündigkeit nach den schadensersatzrechtlichen Bestimmungen deliktsfähig.
 
 ## § 177
 <!-- {"label":"§ 177","id":"NOR40146789","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
@@ -718,20 +722,22 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 (3) Vor Gericht geschlossene Vereinbarungen über die Höhe gesetzlicher Unterhaltsleistungen bedürfen zur ihrer Rechtswirksamkeit keiner gerichtlichen Genehmigung und sind für den Unterhaltsverpflichteten verbindlich.
 
 ## § 191
-<!-- {"label":"§ 191","id":"NOR40168274","since":"2016-01-01","amended_by":"BGBl. I Nr. 25/2015"} -->
+<!-- {"label":"§ 191","id":"NOR40192993","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Sechster Abschnitt**
 **Annahme an Kindesstatt**
-§ 191. (1) Eigenberechtigte Personen können an Kindesstatt annehmen. Durch die Annahme an Kindesstatt wird die Wahlkindschaft begründet.
-(2) Ehegatten dürfen in der Regel nur gemeinsam annehmen. Ausnahmen sind zulässig, wenn das leibliche Kind des anderen Ehegatten angenommen werden soll, wenn ein Ehegatte nicht annehmen kann, weil er die gesetzlichen Voraussetzungen hinsichtlich der Eigenberechtigung oder des Alters nicht erfüllt, wenn sein Aufenthalt seit mindestens einem Jahr unbekannt ist, wenn die Ehegatten seit mindestens drei Jahren die eheliche Gemeinschaft aufgegeben haben oder wenn ähnliche und besonders gewichtige Gründe die Annahme durch nur einen der Ehegatten rechtfertigen.
+§ 191. (1) Eine Person kann ein Kind an Kindesstatt annehmen, wenn sie entscheidungsfähig ist. Sie kann dabei nicht vertreten werden. Durch die Annahme an Kindesstatt wird die Wahlkindschaft begründet.
+(2) Ehegatten dürfen in der Regel nur gemeinsam annehmen. Ausnahmen sind zulässig, wenn das leibliche Kind des anderen Ehegatten angenommen werden soll, wenn ein Ehegatte nicht annehmen kann, weil er die gesetzlichen Voraussetzungen hinsichtlich der Entscheidungsfähigkeit oder des Alters nicht erfüllt, wenn sein Aufenthalt seit mindestens einem Jahr unbekannt ist, wenn die Ehegatten seit mindestens drei Jahren die eheliche Gemeinschaft aufgegeben haben oder wenn ähnliche und besonders gewichtige Gründe die Annahme durch nur einen der Ehegatten rechtfertigen.
 (3) Personen, denen die Sorge für das Vermögen des anzunehmenden Wahlkindes durch gerichtliche Verfügung anvertraut ist, können dieses so lange nicht annehmen, als sie nicht von dieser Pflicht entbunden sind. Sie müssen vorher Rechnung gelegt und die Bewahrung des anvertrauten Vermögens nachgewiesen haben.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR40146804","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 192","id":"NOR40192994","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Form; Eintritt der Wirksamkeit**
 § 192. (1) Die Annahme an Kindesstatt kommt durch schriftlichen Vertrag zwischen dem Annehmenden und dem Wahlkind und durch gerichtliche Bewilligung auf Antrag eines Vertragsteiles zustande. Sie wird im Fall ihrer Bewilligung mit dem Zeitpunkt der vertraglichen Willenseinigung wirksam. Stirbt der Annehmende nach diesem Zeitpunkt, so hindert dies die Bewilligung nicht.
-(2) Das nicht eigenberechtigte Wahlkind schließt den Vertrag durch seinen gesetzlichen Vertreter, dieser bedarf hiezu keiner gerichtlichen Genehmigung. Verweigert der gesetzliche Vertreter seine Einwilligung, so hat das Gericht sie auf Antrag des Annehmenden oder des Wahlkindes zu ersetzen, wenn keine gerechtfertigten Gründe für die Weigerung vorliegen.
+(2) Ein entscheidungsfähiges Wahlkind schließt den Vertrag selbst ab. Im Zweifel wird das Vorliegen der Entscheidungsfähigkeit bei mündigen Minderjährigen auch in Angelegenheiten der Annahme an Kindesstatt vermutet.
+(3) Ist eine Person nicht entscheidungsfähig, so kann ihr gesetzlicher Vertreter für sie den Vertrag abschließen. Verweigert der gesetzliche Vertreter die Einwilligung, so hat das Gericht sie auf Antrag des Annehmenden oder des Wahlkindes zu ersetzen, wenn keine gerechtfertigten Gründe für die Weigerung vorliegen.
+(4) Der Vertreter hat sich vom Wohl der vertretenen Person leiten zu lassen. Seine Vertretungshandlungen in Angelegenheiten der Annahme an Kindesstatt bedürfen nicht der Genehmigung des Gerichts.
 
 ## § 193
 <!-- {"label":"§ 193","id":"NOR40168299","since":"2016-01-01","amended_by":"BGBl. I Nr. 29/2015"} -->
@@ -741,25 +747,26 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 (2) Wahlvater und Wahlmutter müssen älter als das Wahlkind sein.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR40146806","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 194","id":"NOR40192995","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Bewilligung**
-§ 194. (1) Die Annahme eines nicht eigenberechtigten Kindes ist zu bewilligen, wenn sie dessen Wohl dient und eine dem Verhältnis zwischen leiblichen Eltern und Kindern entsprechende Beziehung besteht oder hergestellt werden soll. Ist das Wahlkind eigenberechtigt, so ist die Annahme nur zu bewilligen, wenn die Antragsteller nachweisen, dass bereits ein enges, der Beziehung zwischen leiblichen Eltern und Kindern entsprechendes Verhältnis vorliegt, insbesondere wenn Wahlkind und Annehmender während fünf Jahren entweder in häuslicher Gemeinschaft gelebt oder einander in einer vergleichbar engen Gemeinschaft Beistand geleistet haben.
+§ 194. (1) Die Annahme eines minderjährigen Kindes ist zu bewilligen, wenn sie dessen Wohl dient und eine dem Verhältnis zwischen leiblichen Eltern und Kindern entsprechende Beziehung besteht oder hergestellt werden soll. Ist das Wahlkind volljährig, so ist die Annahme nur zu bewilligen, wenn die Antragsteller nachweisen, dass bereits ein enges, der Beziehung zwischen leiblichen Eltern und Kindern entsprechendes Verhältnis vorliegt, insbesondere wenn Wahlkind und Annehmender während fünf Jahren entweder in häuslicher Gemeinschaft gelebt oder einander in einer vergleichbar engen Gemeinschaft Beistand geleistet haben.
 (2) Die Bewilligung ist, außer bei Fehlen der Voraussetzungen des Abs. 1, zu versagen, wenn ein überwiegendes Anliegen eines leiblichen Kindes des Annehmenden entgegensteht, insbesondere dessen Unterhalt oder Erziehung gefährdet wäre; im übrigen sind wirtschaftliche Belange nicht zu beachten, außer der Annehmende handelt in der ausschließlichen oder überwiegenden Absicht, ein leibliches Kind zu schädigen.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR40146807","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 195","id":"NOR40192968","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 195. (1) Die Bewilligung darf nur erteilt werden, wenn folgende Personen der Annahme zustimmen:
 - 1. die Eltern des minderjährigen Wahlkindes;
 - 2. der Ehegatte oder der eingetragene Partner des Annehmenden;
 - 3. der Ehegatte oder der eingetragene Partner des Wahlkindes;
-- 4. das Wahlkind ab Vollendung des 14. Lebensjahres.
-(2) Das Zustimmungsrecht nach Abs. 1 entfällt, wenn die zustimmungsberechtigte Person als gesetzlicher Vertreter des Wahlkindes den Annahmevertrag geschlossen hat, wenn sie zu einer verständigen Äußerung nicht nur vorübergehend unfähig ist oder wenn der Aufenthalt einer der in Abs. 1 Z 1 bis 3 genannten Personen seit mindestens sechs Monaten unbekannt ist.
-(3) Das Gericht hat die verweigerte Zustimmung einer der in Abs. 1 Z 1 bis 3 genannten Personen auf Antrag eines Vertragsteiles zu ersetzen, wenn keine gerechtfertigten Gründe für die Weigerung vorliegen.
+- 4. das nicht entscheidungsfähige volljährige Wahlkind;
+- 5. der gesetzliche Vertreter des minderjährigen Wahlkindes.
+(2) Das Zustimmungsrecht nach Abs. 1 entfällt, wenn die zustimmungsberechtigte Person als gesetzlicher Vertreter des Wahlkindes den Annahmevertrag geschlossen hat, wenn eine der in Abs. 1 Z 1 bis 4 genannten Personen zu einer Äußerung nicht nur vorübergehend unfähig ist oder wenn der Aufenthalt einer der in Abs. 1 Z 1 bis 3 genannten Personen seit mindestens sechs Monaten unbekannt ist.
+(3) Das Gericht hat die verweigerte Zustimmung einer der in Abs. 1 Z 1 bis 3 und 5 genannten Personen auf Antrag eines Vertragsteiles zu ersetzen, wenn keine gerechtfertigten Gründe für die Weigerung vorliegen.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40192996","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 196","id":"NOR40193043","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 196. (1) Ein Recht auf Anhörung haben:
 - 1. das nicht eigenberechtigte Wahlkind ab dem vollendeten fünften Lebensjahr, außer es hat bereits seit diesem Zeitpunkt beim Annehmenden gelebt;
@@ -792,12 +799,12 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 (3) Ist das Wahlkind nur durch eine Person angenommen worden und sind sowohl diese Person oder deren Nachkommen als auch der nicht verdrängte leibliche Elternteil oder dessen Nachkommen vorhanden, so fällt die Verlassenschaft – ungeachtet eines allfälligen Erlöschens der familienrechtlichen Beziehungen nach § 197 Abs. 3 zweiter Satz – je zur Hälfte auf den Stamm der annehmenden Person und des nicht verdrängten leiblichen Elternteils.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40146812","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 200","id":"NOR40192997","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Widerruf und Aufhebung**
 § 200. (1) Die gerichtliche Bewilligung ist vom Gericht mit rückwirkender Kraft zu widerrufen:
-- 1. von Amts wegen oder auf Antrag eines Vertragsteiles, wenn beim Abschluss des Annahmevertrages der Annehmende nicht eigenberechtigt gewesen ist, außer er hat nach der Erlangung seiner Eigenberechtigung zu erkennen gegeben, dass er die Wahlkindschaft fortsetzen wolle;
-- 2. von Amts wegen oder auf Antrag eines Vertragsteiles, wenn ein nicht eigenberechtigtes Wahlkind selbst den Annahmevertrag geschlossen hat, außer es hat der gesetzliche Vertreter oder nach Erlangung der Eigenberechtigung das Wahlkind nachträglich zugestimmt oder das Gericht die verweigerte nachträgliche Zustimmung des gesetzlichen Vertreters im Sinne des § 192 Abs. 2 ersetzt;
+- 1. von Amts wegen oder auf Antrag eines Vertragsteiles, wenn beim Abschluss des Annahmevertrages der Annehmende nicht entscheidungsfähig gewesen ist, außer er hat nach der Erlangung seiner Entscheidungsfähigkeit zu erkennen gegeben, dass er die Wahlkindschaft fortsetzen wolle;
+- 2. von Amts wegen oder auf Antrag eines Vertragsteiles, wenn ein nicht entscheidungsfähiges Wahlkind selbst den Annahmevertrag geschlossen hat, außer es hat der gesetzliche Vertreter oder nach Erlangung der Entscheidungsfähigkeit das Wahlkind nachträglich zugestimmt oder das Gericht die verweigerte nachträgliche Zustimmung des gesetzlichen Vertreters im Sinne des § 192 Abs. 3 ersetzt;
 - 3. von Amts wegen oder auf Antrag eines Vertragsteiles, wenn das Wahlkind durch mehr als eine Person angenommen worden ist, außer die Annehmenden sind im Zeitpunkt der Bewilligung miteinander verheiratet gewesen;
 - 4. von Amts wegen oder auf Antrag eines Vertragsteiles, wenn der Annahmevertrag ausschließlich oder vorwiegend in der Absicht geschlossen worden ist, dem Wahlkind die Führung des Familiennamens des Wahlvaters oder der Wahlmutter zu ermöglichen oder den äußeren Schein einer Wahlkindschaft zur Verdeckung rechtswidriger geschlechtlicher Beziehungen zu schaffen;
 - 5. auf Antrag eines Vertragsteiles, wenn der Annahmevertrag nicht schriftlich geschlossen worden ist und seit dem Eintritt der Rechtskraft des Bewilligungsbeschlusses nicht mehr als fünf Jahre verstrichen sind.
@@ -805,21 +812,21 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 (3) Einem Dritten, der im Vertrauen auf die Gültigkeit der Annahme an Kindesstatt vor dem Widerruf Rechte erworben hat, kann nicht eingewendet werden, dass die Bewilligung widerrufen worden ist. Zum Nachteil eines der Vertragsteile, der den Widerrufsgrund bei Abschließung des Annahmevertrages nicht gekannt hat, kann ein Dritter nicht die Wirkungen des Widerrufes beanspruchen.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40154954","since":"2013-08-01","amended_by":"BGBl. I Nr. 179/2013"} -->
+<!-- {"label":"§ 201","id":"NOR40192998","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 201. (1) Die Wahlkindschaft ist vom Gericht aufzuheben:
 - 1. wenn die Erklärung eines Vertragsteiles oder eines Zustimmungsberechtigten durch List oder ungerechte und gegründete Furcht veranlasst worden ist und der Betroffene die Aufhebung binnen Jahresfrist nach Entdeckung der Täuschung oder Wegfall der Zwangslage beantragt;
-- 2. von Amts wegen, wenn die Aufrechterhaltung der Wahlkindschaft das Wohl des nicht eigenberechtigten Wahlkindes ernstlich gefährden würde;
+- 2. von Amts wegen, wenn die Aufrechterhaltung der Wahlkindschaft das Wohl des minderjährigen oder nicht entscheidungsfähigen Wahlkindes ernstlich gefährden würde;
 - 3. auf Antrag des Wahlkindes, wenn die Aufhebung nach Auflösung oder Nichtigerklärung der Ehe der Wahleltern oder des leiblichen Elternteils mit dem Wahlelternteil oder nach Auflösung oder Nichtigerklärung der eingetragenen Partnerschaft des leiblichen Elternteils mit dem Wahlelternteil oder nach dem Tode des Wahlvaters (der Wahlmutter) dem Wohle des Wahlkindes dient und nicht einem gerechtfertigten Anliegen des (der) von der Aufhebung betroffenen, wenn auch bereits verstorbenen Wahlvaters (Wahlmutter) widerspricht;
-- 4. wenn der Wahlvater (die Wahlmutter) und das eigenberechtigte Wahlkind die Aufhebung beantragen.
+- 4. wenn der Wahlvater (die Wahlmutter) und das Wahlkind die Aufhebung beantragen.
 (2) Besteht die Wahlkindschaft gegenüber einem Wahlvater und einer Wahlmutter, so darf die Aufhebung im Sinne des Abs. 1 nur beiden gegenüber bewilligt werden; die Aufhebung gegenüber einem von ihnen allein ist nur im Falle der Auflösung oder Nichtigerklärung ihrer Ehe zulässig.
 
 ## § 202
-<!-- {"label":"§ 202","id":"NOR40146817","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 202","id":"NOR40192999","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 202. (1) Mit dem Eintritt der Rechtskraft des Aufhebungsbeschlusses erlöschen die durch die Annahme zwischen dem Wahlvater (der Wahlmutter) und dessen (deren) Nachkommen einerseits und dem Wahlkind und dessen Nachkommen andererseits begründeten Rechtsbeziehungen.
 (2) Mit diesem Zeitpunkt leben die familienrechtlichen Beziehungen zwischen den leiblichen Eltern und deren Verwandten einerseits und dem Wahlkind und dessen Nachkommen andererseits, soweit sie nach dem § 197 erloschen sind, wieder auf.
-(3) Mit dem im Abs. 1 genannten Zeitpunkt sind hinsichtlich des Wahlkindes und dessen minderjährigen Nachkommen die namensrechtlichen Wirkungen der Annahme so anzusehen, als wären sie nicht eingetreten.
+(Anm.: Abs. 3 aufgehoben durch Art. 1 Z 34, BGBl. I Nr. 59/2017)
 
 ## § 203
 <!-- {"label":"§ 203","id":"NOR40146818","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
@@ -834,11 +841,11 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 § 204. Soweit nach dem dritten Hauptstück weder Eltern noch Großeltern oder Pflegeeltern mit der Obsorge betraut sind oder betraut werden können und kein Fall des § 207 vorliegt, hat das Gericht unter Beachtung des Wohles des Kindes eine andere geeignete Person mit der Obsorge zu betrauen.
 
 ## § 205
-<!-- {"label":"§ 205","id":"NOR40146819","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 205","id":"NOR40193000","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 205. (1) Bei der Auswahl einer anderen Person für die Obsorge ist besonders auf das Wohl des Kindes Bedacht zu nehmen. Wünsche des Kindes und der Eltern, im Falle des § 166 des Zuwendenden, sind zu berücksichtigen, sofern sie dem Wohl des Kindes entsprechen.
 (2) Mit der Obsorge dürfen nicht betraut werden
-- 1. nicht voll handlungsfähige Personen;
+- 1. im Sinn des § 21 Abs. 1 schutzberechtigte Personen;
 - 2. Personen, von denen, besonders auch wegen der durch eine strafgerichtliche Verurteilung zutage getretenen Veranlagung oder Eigenschaft, eine dem Wohl des minderjährigen Kindes förderliche Ausübung der Obsorge nicht zu erwarten ist.
 
 ## § 206
@@ -848,7 +855,7 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 (2) Eine besonders geeignete Person kann die Betrauung mit der Obsorge nur ablehnen, wenn ihr diese unzumutbar wäre.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40193001","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 207","id":"NOR40193044","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Aufgaben des Jugendwohlfahrtsträgers**
 § 207. Wird ein minderjähriges Kind im Inland gefunden und sind dessen Eltern unbekannt, so ist kraft Gesetzes der Kinder- und Jugendhilfeträger mit der Obsorge betraut. Dies gilt für den Bereich der Vermögensverwaltung und der Vertretung auch, wenn ein Kind im Inland geboren wird und in diesem Bereich kein Elternteil mit der Obsorge betraut ist.
@@ -886,80 +893,93 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 § 212. Sofern nicht anderes angeordnet ist, fallen die Aufgaben dem Bundesland als Kinder- und Jugendhilfeträger zu, in dem das minderjährige Kind seinen gewöhnlichen Aufenthalt, mangels eines solchen im Inland seinen Aufenthalt hat. Fehlt ein Aufenthalt im Inland, so ist, sofern das minderjährige Kind österreichischer Staatsbürger ist, für im Inland zu besorgende Aufgaben das Bundesland als Kinder- und Jugendhilfeträger zuständig, in dem der Minderjährige seinen letzten Aufenthalt gehabt hat, dann dasjenige, in dem ein Elternteil seinen Aufenthalt hat oder zuletzt gehabt hat. Wechselt das minderjährige Kind seinen Aufenthalt in ein anderes Bundesland, so kann der Kinder- und Jugendhilfeträger seine Aufgaben dem anderen mit dessen Zustimmung übertragen. Hievon ist das Gericht zu verständigen, wenn es mit den Angelegenheiten des minderjährigen Kindes bereits befasst war.
 
 ## § 213
-<!-- {"label":"§ 213","id":"NOR40146827","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 213","id":"NOR40193007","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Besondere Pflichten und Rechte anderer mit der Obsorge betrauter Personen**
 **a) in Angelegenheiten der Pflege und Erziehung**
 § 213. (1) Ist eine andere Person mit der Obsorge betraut, so hat sie, soweit nicht anderes bestimmt ist, in wichtigen, die Person des Kindes betreffenden Angelegenheiten, insbesondere in den Angelegenheiten des § 167 Abs. 2, die Genehmigung des Gerichtes einzuholen. Ohne Genehmigung getroffene Maßnahmen oder Vertretungshandlungen sind unzulässig und unwirksam, sofern nicht Gefahr im Verzug vorliegt.
-(2) Einer medizinischen Behandlung, die gewöhnlich mit einer schweren oder nachhaltigen Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit verbunden ist, kann die mit der Obsorge betraute Person nur zustimmen, wenn ein vom behandelnden Arzt unabhängiger Arzt in einem ärztlichen Zeugnis bestätigt, dass das Kind nicht über die erforderliche Einsichts- und Urteilsfähigkeit verfügt und die Vornahme der Behandlung zur Wahrung seines Wohles erforderlich ist. Wenn ein solches Zeugnis nicht vorliegt oder das Kind zu erkennen gibt, dass es die Behandlung ablehnt, bedarf die Zustimmung der Genehmigung des Gerichts. Erteilt die mit der Obsorge betraute Person die Zustimmung zu einer medizinischen Behandlung nicht und wird dadurch das Wohl des Kindes gefährdet, so kann das Gericht die Zustimmung ersetzen oder die Obsorge an eine andere Person übertragen.
+(2) Einer medizinischen Behandlung, die gewöhnlich mit einer schweren oder nachhaltigen Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit verbunden ist, kann die mit der Obsorge betraute Person nur zustimmen, wenn ein vom behandelnden Arzt unabhängiger Arzt in einem ärztlichen Zeugnis bestätigt, dass das Kind nicht über die erforderliche Entscheidungsfähigkeit verfügt und die Vornahme der Behandlung zur Wahrung seines Wohles erforderlich ist. Wenn ein solches Zeugnis nicht vorliegt oder das Kind zu erkennen gibt, dass es die Behandlung ablehnt, bedarf die Zustimmung der Genehmigung des Gerichts. Erteilt die mit der Obsorge betraute Person die Zustimmung zu einer medizinischen Behandlung nicht und wird dadurch das Wohl des Kindes gefährdet, so kann das Gericht die Zustimmung ersetzen oder die Obsorge an eine andere Person übertragen.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR40146828","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 214","id":"NOR40193008","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **b) in Angelegenheiten der Vermögensverwaltung**
-§ 214. (1) Die mit der gesetzlichen Vertretung in Angelegenheiten der Vermögensverwaltung betraute Person hat bei Antritt der Obsorge nach gründlicher Erforschung des Vermögensstandes dem Gericht gegenüber das Vermögen im Einzelnen anzugeben und bei Beendigung der Obsorge Rechnung zu legen. Das Gericht hat die Tätigkeit des gesetzlichen Vertreters zur Vermeidung einer Gefährdung des Wohls des minderjährigen Kindes zu überwachen und die dazu notwendigen Aufträge zu erteilen. Näheres wird in den Verfahrensgesetzen bestimmt.
+**Überwachung der Vermögensverwaltung**
+§ 214. (1) Die mit der gesetzlichen Vertretung in Angelegenheiten der Vermögensverwaltung betraute Person hat bei Antritt der Obsorge nach gründlicher Erforschung des Vermögensstandes dem Gericht gegenüber das Vermögen im Einzelnen anzugeben und in weiterer Folge Rechnung zu legen. Das Gericht hat die Tätigkeit des gesetzlichen Vertreters zur Vermeidung einer Gefährdung des Wohls des Kindes zu überwachen und die dazu notwendigen Aufträge zu erteilen. Näheres wird in den Verfahrensgesetzen bestimmt.
 (2) Auf Vertretungshandlungen und Einwilligungen in Vermögensangelegenheiten ist § 167 Abs. 3 und § 168 sinngemäß anzuwenden.
 
 ## § 215
-<!-- {"label":"§ 215","id":"NOR40146829","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 215","id":"NOR40193009","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Anlegung von Mündelgeld**
-§ 215. (1) Soweit Geld eines Minderjährigen nicht, dem Gesetz entsprechend, für besondere Zwecke zu verwenden ist, ist es unverzüglich sicher und möglichst fruchtbringend durch Spareinlagen, den Erwerb von Wertpapieren (Forderungen), die Gewährung von Darlehen, den Erwerb von Liegenschaften oder in anderer Weise nach den folgenden Bestimmungen anzulegen.
+**Allgemeine Grundsätze**
+§ 215. (1) Soweit Bargeld und Geld auf Zahlungskonten eines Kindes (Mündelgeld) nicht, dem Gesetz entsprechend, für besondere Zwecke zu verwenden ist, ist es unverzüglich sicher und möglichst fruchtbringend durch Spareinlagen, den Erwerb von Wertpapieren (Forderungen), die Gewährung von Krediten, den Erwerb von Liegenschaften oder in anderer Weise nach den folgenden Bestimmungen anzulegen.
 (2) Ist es wirtschaftlich zweckmäßig, so ist Mündelgeld auf mehrere dieser Arten anzulegen.
 
 ## § 216
-<!-- {"label":"§ 216","id":"NOR40146830","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 216","id":"NOR40193010","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 216. Spareinlagen bei einem inländischen Kreditinstitut, die zur Entgegennahme von Spareinlagen berechtigt ist, sind zur Anlegung von Mündelgeld geeignet, wenn sie auf den Namen des Mündels lauten, ausdrücklich die Bezeichnung „Mündelgeld“ tragen und entweder allgemein für die Verbindlichkeiten des Kreditinstitutes der Bund oder eines der Länder oder für die Verzinsung und Rückzahlung der Mündelgeldspareinlagen im besonderen ein von dem Kreditinstitut gebildeter, jederzeit mit der jeweiligen Höhe solcher Einlagen übereinstimmender unbelasteter Deckungsstock haftet. Dieser Deckungsstock hat ausschließlich in mündelsicheren Wertpapieren (§ 217), in Hypothekarforderungen mit gesetzgemäßer Sicherheit (§ 218), in Forderungen, für die der Bund oder eines der Länder haftet, oder in Bargeld zu bestehen.
+**Mündelsichere Spareinlagen**
+§ 216. Spareinlagen bei einem Kreditinstitut, das zur Entgegennahme von Spareinlagen berechtigt ist, sind zur Anlegung von Mündelgeld geeignet, wenn
+- 1. die Spareinlagen auf den Namen des Kindes lauten und ausdrücklich die Bezeichnung „Mündelgeld“ tragen, und
+- 2. für die Verzinsung und Rückzahlung der Mündelspareinlagen ein vom Kreditinstitut gebildeter, jederzeit mit der jeweiligen Höhe solcher Einlagen übereinstimmender unbelasteter Deckungsstock haftet, und
+- 3. der Deckungsstock ausschließlich in mündelsicheren Wertpapieren (§ 217), in Hypothekarforderungen mit gesetzmäßiger Sicherheit (§ 218), in Forderungen, für die der Bund oder ein Land haftet, oder in Bargeld besteht.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR40146831","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 217","id":"NOR40193011","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
+**Mündelsichere Wertpapiere und Forderungen**
 § 217. Der Erwerb folgender Wertpapiere und Forderungen ist zur Anlegung von Mündelgeld geeignet:
-1. Teilschuldverschreibungen von Anleihen, für deren Verzinsung und Rückzahlung der Bund oder eines der Länder haftet;
-2. Forderungen, die in das Hauptbuch der Staatsschuld eingetragen sind;
-3. Pfandbriefe und Kommunalschuldverschreibungen der nach den gesetzlichen Vorschriften zur Ausgabe solcher Wertpapiere zugelassenem inländischen Kreditinstitut;
-4. von einem inländischen Kreditinstitut ausgegebene Teilschuldverschreibungen, sofern das Kreditinstitut verpflichtet ist, die Ansprüche aus diesen Teilschuldverschreibungen vorzugsweise zu befriedigen und als Sicherheit für diese Befriedigung Forderungen des Kreditinstitutes, für die der Bund haftet, Wertpapiere oder Forderungen gemäß den Z 1 bis 3 und 5 oder Bargeld zu bestellen, und dies auf den Teilschuldverschreibungen ausdrücklich ersichtlich gemacht ist;
-5. sonstige Wertpapiere, sofern sie durch besondere gesetzliche Vorschriften zur Anlegung von Mündelgeld geeignet erklärt worden sind.
+- 1. Teilschuldverschreibungen von Anleihen, für deren Verzinsung und Rückzahlung der Bund oder eines der Länder haftet;
+- 2. Forderungen, die in das Hauptbuch der Staatsschuld eingetragen sind;
+- 3. Pfandbriefe und Kommunalschuldverschreibungen der nach den gesetzlichen Vorschriften zur Ausgabe solcher Wertpapiere zugelassenem inländischen Kreditinstitut;
+- 4. von einem inländischen Kreditinstitut ausgegebene Teilschuldverschreibungen, sofern das Kreditinstitut verpflichtet ist, die Ansprüche aus diesen Teilschuldverschreibungen vorzugsweise zu befriedigen und als Sicherheit für diese Befriedigung Forderungen des Kreditinstitutes, für die der Bund haftet, Wertpapiere oder Forderungen gemäß den Z 1 bis 3 und 5 oder Bargeld zu bestellen, und dies auf den Teilschuldverschreibungen ausdrücklich ersichtlich gemacht ist;
+- 5. sonstige Wertpapiere, sofern sie durch besondere gesetzliche Vorschriften zur Anlegung von Mündelgeld geeignet erklärt worden sind.
 
 ## § 218
-<!-- {"label":"§ 218","id":"NOR40146832","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 218","id":"NOR40193012","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 218. (1) Darlehen sind zur Anlegung von Mündelgeld geeignet, wenn zu ihrer Sicherstellung an einer inländischen Liegenschaft eine Hypothek bestellt wird und die Liegenschaft samt ihrem Zubehör während der Laufzeit des Darlehens ausreichend feuerversichert ist. Liegenschaften, deren Wert sich wegen eines darauf befindlichen Abbaubetriebs ständig und beträchtlich vermindert, sind nicht geeignet.
+**Mündelsichere Kredite**
+§ 218. (1) Kredite sind zur Anlegung von Mündelgeld geeignet, wenn zu ihrer Sicherstellung an einer inländischen Liegenschaft eine Hypothek bestellt wird und die Liegenschaft samt ihrem Zubehör während der Laufzeit des Kredites ausreichend feuerversichert ist. Liegenschaften, deren Wert sich wegen eines darauf befindlichen Abbaubetriebs ständig und beträchtlich vermindert, sind nicht geeignet.
 (2) Es darf jedoch eine Liegenschaft nicht über die Hälfte des Verkehrswertes belastet werden. Bei Weingärten, Wäldern und anderen Liegenschaften, deren Ertrag auf ähnlichen dauernden Anpflanzungen beruht, ist die Belastungsgrenze ohne Berücksichtigung des Wertes der Kulturgattung vom Grundwert zu errechnen. Ebenso ist bei industriell oder gewerblich genutzten Liegenschaften vom bloßen Grundwert auszugehen, doch sind von diesem die Kosten der Freimachung der Liegenschaft von industriell oder gewerblich genutzten Baulichkeiten abzuziehen.
 
 ## § 219
-<!-- {"label":"§ 219","id":"NOR40146833","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 219","id":"NOR40193013","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
+**Mündelsichere Liegenschaften**
 § 219. (1) Der Erwerb inländischer Liegenschaften ist zur Anlegung von Mündelgeld geeignet, wenn sich ihr Wert nicht wegen eines darauf befindlichen Abbaubetriebs ständig und beträchtlich vermindert oder sie nicht ausschließlich oder überwiegend industriellen oder gewerblichen Zwecken dienen.
 (2) Der Kaufpreis soll in der Regel den Verkehrswert nicht übersteigen.
 
 ## § 220
-<!-- {"label":"§ 220","id":"NOR40146834","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 220","id":"NOR40193014","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 220. (1) Eine andere Anlegung des Vermögens eines minderjährigen Kindes ist zulässig, wenn sie nach den Verhältnissen des Einzelfalls den Grundsätzen einer sicheren und wirtschaftlichen Vermögensverwaltung entspricht. Dem Eintreten eines größeren Schadens durch Verwirklichung von Risken ist tunlichst durch deren Streuung entgegenzuwirken.
-(2) Bei Wertpapieren und Forderungen, die in den §§ 216 bis 218 nicht genannt sind, muss dafür vorgesorgt sein, dass sie laufend sachkundig auf ihre Sicherheit und Wirtschaftlichkeit hin verwaltet werden und ein Verkauf, falls er durch die Marktentwicklung geboten sein sollte, unverzüglich vorgenommen wird; die Haftung des Verwalters dem minderjährigen Kind gegenüber muss gesichert sein. Bei Einlagen, die eine regelmäßige Einzahlung voraussetzen, muss sichergestellt sein, dass diese aus dem Vermögen des minderjährigen Kindes geleistet werden können.
-(3) Bei Liegenschaften, die im § 219 nicht genannt sind, muss ihr Erwerb dem minderjährigen Kind mit Beziehung auf die gegenwärtige oder künftige Berufsausübung oder sonst zum klaren Vorteil gereichen; der Kaufpreis darf den Verkehrswert nicht übersteigen.
+**Andere Anlageformen**
+§ 220. (1) Eine andere Anlegung von Mündelgeld ist zulässig, wenn sie nach den Verhältnissen des Einzelfalls den Grundsätzen einer sicheren und wirtschaftlichen Vermögensverwaltung entspricht. Dem Eintreten eines größeren Schadens durch Verwirklichung von Risiken ist tunlichst durch deren Streuung entgegenzuwirken.
+(2) Bei Wertpapieren und Forderungen, die in den §§ 216 bis 218 nicht genannt sind, muss dafür vorgesorgt sein, dass sie laufend sachkundig auf ihre Sicherheit und Wirtschaftlichkeit hin verwaltet werden und ein Verkauf, falls er durch die Marktentwicklung geboten sein sollte, unverzüglich vorgenommen wird; die Haftung des Verwalters dem Kind gegenüber muss gesichert sein. Bei Einlagen, die eine regelmäßige Einzahlung voraussetzen, muss sichergestellt sein, dass diese aus dem Vermögen des Kindes geleistet werden können.
+(3) Bei Liegenschaften, die im § 219 nicht genannt sind, muss ihr Erwerb dem Kind mit Beziehung auf die gegenwärtige oder künftige Berufsausübung oder sonst zum offenbaren Vorteil gereichen; der Kaufpreis darf den Verkehrswert nicht übersteigen.
 
 ## § 221
-<!-- {"label":"§ 221","id":"NOR40146835","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 221","id":"NOR40193015","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 221. Der gesetzliche Vertreter bedarf für Anlegungen des Vermögens eines minderjährigen Kindes keiner Genehmigung, wenn die Anlegung zum ordentlichen Wirtschaftsbetrieb gehört.
+§ 221. Der gesetzliche Vertreter hat jedenfalls dann eine andere Anlegung von im Sinn des § 220 angelegtem Vermögen zu veranlassen, wenn ansonsten mit überwiegender Wahrscheinlichkeit damit zu rechnen ist, dass ein für das Kind unter Berücksichtigung seiner Lebensverhältnisse nicht unbeträchtliches Vermögen dauerhaft geschmälert werden wird und die Umschichtung dem Wohl des Kindes entspricht.
 
 ## § 222
-<!-- {"label":"§ 222","id":"NOR40146836","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 222","id":"NOR40193016","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 222. Das übrige bewegliche Vermögen, das nicht zur Befriedigung der gegenwärtigen oder zukünftigen Bedürfnisse des minderjährigen Kindes benötigt wird oder zumindest nicht dazu geeignet scheint, ist bestmöglich zu verwerten. Einer gerichtlichen Genehmigung bedarf es nur, wenn der Verkehrswert der einzelnen Sache voraussichtlich 1 000 Euro oder die Summe der Werte der zur Verwertung bestimmten Sachen voraussichtlich 10 000 Euro übersteigt.
+**Veräußerung von beweglichem Vermögen**
+§ 222. Bewegliches Vermögen, außer Mündelgeld oder im Sinn der §§ 216 bis 220 veranlagtes Vermögen, darf nur soweit verwertet werden, als dies zur Befriedigung der gegenwärtigen oder zukünftigen Bedürfnisse des Kindes nötig ist oder sonst dem Wohl des Kindes entspricht.
 
 ## § 223
-<!-- {"label":"§ 223","id":"NOR40146837","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 223","id":"NOR40193017","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 223. Ein unbewegliches Gut darf nur im Notfall oder zum offenbaren Vorteil des minderjährigen Kindes mit gerichtlicher Genehmigung veräußert werden.
+**Veräußerung von unbeweglichem Gut**
+§ 223. Ein unbewegliches Gut oder ein Anteil an einem solchen darf nur im Notfall oder zum offenbaren Vorteil des Kindes veräußert werden.
 
 ## § 224
-<!-- {"label":"§ 224","id":"NOR40146838","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 224","id":"NOR40193018","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 224. Der gesetzliche Vertreter kann 10 000 Euro übersteigende Zahlungen an das minderjährige Kind nur entgegennehmen und darüber quittieren, wenn er dazu vom Gericht im Einzelfall oder allgemein ermächtigt wurde. Fehlt eine solche Ermächtigung, so wird der Schuldner durch Zahlung an den Vertreter von seiner Schuld nur befreit, wenn das Gezahlte noch im Vermögen des minderjährigen Kindes vorhanden ist oder für seine Zwecke verwendet wurde.
+**Entgegennahme von Zahlungen**
+§ 224. Der gesetzliche Vertreter kann 10 000 Euro übersteigende Zahlungen an das Kind nur entgegennehmen und darüber quittieren, wenn er dazu vom Gericht im Einzelfall oder allgemein ermächtigt wurde oder eine gerichtliche Genehmigung des Wechsels der Anlageform vorliegt. Fehlt eine solche Ermächtigung oder Genehmigung, so wird der Schuldner durch Zahlung an den Vertreter von seiner Schuld nur befreit, wenn das Gezahlte noch im Vermögen des Kindes vorhanden ist oder für dessen Zwecke verwendet wurde.
 
 ## § 225
 <!-- {"label":"§ 225","id":"NOR40193019","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
@@ -980,24 +1000,24 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 (2) Soweit sich die mit der Obsorge betraute Person zu ihrer Ausübung rechtmäßig anderer Personen bedient, haftet sie nur insoweit, als sie schuldhaft eine untüchtige oder gefährliche Person ausgewählt, deren Tätigkeit nur unzureichend überwacht oder die Geltendmachung von Ersatzansprüchen des minderjährigen Kindes gegen diese Personen schuldhaft unterlassen hat.
 
 ## § 228
-<!-- {"label":"§ 228","id":"NOR40146842","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 228","id":"NOR40193020","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 228. Der Richter kann die Ersatzpflicht nach § 227 insoweit mäßigen oder ganz erlassen, als sie die mit der Obsorge betraute Person unter Berücksichtigung aller Umstände, insbesondere des Grades des Verschuldens oder eines besonderen Naheverhältnisses zwischen dem minderjährigen Kind und der mit der Obsorge betrauten Person, unbillig hart träfe.
+§ 228. Der Richter kann die Ersatzpflicht nach § 227 insoweit mäßigen oder ganz erlassen, als sie die mit der Obsorge betraute Person unter Berücksichtigung aller Umstände, insbesondere des Grades des Verschuldens oder eines besonderen Naheverhältnisses zwischen dem Kind und der mit der Obsorge betrauten Person, unbillig hart träfe.
 
 ## § 229
-<!-- {"label":"§ 229","id":"NOR40146843","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 229","id":"NOR40193021","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Entschädigung**
 § 229. (1) Der nach § 204 mit der Obsorge betrauten Person gebührt unter Bedachtnahme auf Art und Umfang ihrer Tätigkeit und des damit gewöhnlich verbundenen Aufwands an Zeit und Mühe eine jährliche Entschädigung, soweit dadurch die Befriedigung der Lebensbedürfnisse des Kindes nicht gefährdet wird.
-(2) Sofern das Gericht nicht aus besonderen Gründen eine geringere Entschädigung für angemessen findet, beträgt sie fünf vom Hundert sämtlicher Einkünfte nach Abzug der hievon zu entrichtenden gesetzlichen Steuern und Abgaben. Bezüge, die kraft besonderer gesetzlicher Anordnung zur Deckung bestimmter Aufwendungen dienen, sind nicht als Einkünfte zu berücksichtigen. Übersteigt der Wert des Vermögens des minderjährigen Kindes 10 000 Euro, so kann das Gericht überdies pro Jahr bis zu zwei vom Hundert des Mehrbetrags als Entschädigung gewähren, soweit sich die mit der Obsorge betraute Person um die Erhaltung des Vermögens oder dessen Verwendung zur Deckung von Bedürfnissen des Kindes besonders verdient gemacht hat. Betrifft die Obsorge nur einen Teilbereich der Obsorge oder dauert die Tätigkeit der mit der Obsorge betrauten Person nicht ein volles Jahr, so vermindert sich der Anspruch auf Entschädigung entsprechend.
+(2) Sofern das Gericht nicht aus besonderen Gründen eine geringere Entschädigung für angemessen findet, beträgt sie fünf vom Hundert sämtlicher Einkünfte nach Abzug der hievon zu entrichtenden gesetzlichen Steuern und Abgaben. Bezüge, die kraft besonderer gesetzlicher Anordnung zur Deckung bestimmter Aufwendungen dienen, sind nicht als Einkünfte zu berücksichtigen. Übersteigt der Wert des Vermögens des Kindes 15 000 Euro, so kann das Gericht überdies pro Jahr bis zu zwei vom Hundert des Mehrbetrags als Entschädigung gewähren, soweit sich die mit der Obsorge betraute Person um die Erhaltung des Vermögens oder dessen Verwendung zur Deckung von Bedürfnissen des Kindes besonders verdient gemacht hat. Betrifft die Obsorge nur einen Teilbereich der Obsorge oder dauert die Tätigkeit der mit der Obsorge betrauten Person nicht ein volles Jahr, so vermindert sich der Anspruch auf Entschädigung entsprechend.
 (3) Bei besonders umfangreichen und erfolgreichen Bemühungen der mit der Obsorge betrauten Person kann das Gericht die Entschädigung auch höher als nach Abs. 2 erster Satz bemessen, jedoch nicht höher als zehn vom Hundert der Einkünfte.
 
 ## § 230
-<!-- {"label":"§ 230","id":"NOR40146844","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 230","id":"NOR40193022","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Entgelt und Aufwandsersatz**
-§ 230. (1) Nützt die mit der Obsorge betraute Person für Angelegenheiten, deren Besorgung sonst einem Dritten übertragen werden müsste, ihre besonderen beruflichen Kenntnisse und Fähigkeiten, so hat sie hiefür einen Anspruch auf angemessenes Entgelt. Dieser Anspruch besteht für die Kosten einer rechtsfreundlichen Vertretung jedoch nicht, soweit beim minderjährigen Kind die Voraussetzungen für die Bewilligung der Verfahrenshilfe gegeben sind oder diese Kosten nach gesetzlichen Vorschriften vom Gegner ersetzt werden.
-(2) Zur zweckentsprechenden Ausübung der Obsorge notwendige Barauslagen, tatsächliche Aufwendungen und die Kosten der Versicherung der Haftpflicht nach § 227 sind der mit der Obsorge betrauten Person vom minderjährigen Kind jedenfalls zu erstatten, soweit sie nach gesetzlichen Vorschriften nicht unmittelbar von Dritten getragen werden.
+§ 230. (1) Nützt die mit der Obsorge betraute Person für Angelegenheiten, deren Besorgung sonst einem Dritten übertragen werden müsste, ihre besonderen beruflichen Kenntnisse und Fähigkeiten, so hat sie hiefür einen Anspruch auf angemessenes Entgelt. Dieser Anspruch besteht für die Kosten einer rechtsfreundlichen Vertretung jedoch nicht, soweit beim Kind die Voraussetzungen für die Bewilligung der Verfahrenshilfe gegeben sind oder diese Kosten nach gesetzlichen Vorschriften vom Gegner ersetzt werden.
+(2) Zur zweckentsprechenden Ausübung der Obsorge notwendige Barauslagen, tatsächliche Aufwendungen und die Kosten der Versicherung der Haftpflicht nach § 227 sind der mit der Obsorge betrauten Person vom Kind jedenfalls zu erstatten, soweit sie nach gesetzlichen Vorschriften nicht unmittelbar von Dritten getragen werden.
 (3) Ansprüche nach den Abs. 1 und 2 bestehen insoweit nicht, als durch sie die Befriedigung der Lebensbedürfnisse des Kindes gefährdet wäre.
 
 ## § 231
@@ -1034,188 +1054,423 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 § 235. (1) Der Vater ist verpflichtet, der Mutter die Kosten der Entbindung sowie die Kosten ihres Unterhaltes für die ersten acht Wochen nach der Entbindung und, falls infolge der Entbindung weitere Auslagen notwendig werden, auch diese zu ersetzen.
 (2) Die Forderung ist mit Ablauf von drei Jahren nach der Entbindung verjährt.
 
-## § 268
-<!-- {"label":"§ 268","id":"NOR40146874","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+## § 239
+<!-- {"label":"§ 239","id":"NOR40193045","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Sechstes Hauptstück**
-**Von der Sachwalterschaft, der sonstigen gesetzlichen Vertretung und der Vorsorgevollmacht**
-**Voraussetzungen für die Bestellung eines Sachwalters oder Kurators**
-**a) für behinderte Personen;**
-§ 268. (1) Vermag eine volljährige Person, die an einer psychischen Krankheit leidet oder geistig behindert ist (behinderte Person), alle oder einzelne ihrer Angelegenheiten nicht ohne Gefahr eines Nachteils für sich selbst zu besorgen, so ist ihr auf ihren Antrag oder von Amts wegen dazu ein Sachwalter zu bestellen.
-(2) Die Bestellung eines Sachwalters ist unzulässig, soweit Angelegenheiten der behinderten Person durch einen anderen gesetzlichen Vertreter oder im Rahmen einer anderen Hilfe, besonders in der Familie, in Pflegeeinrichtungen, in Einrichtungen der Behindertenhilfe oder im Rahmen sozialer oder psychosozialer Dienste, im erforderlichen Ausmaß besorgt werden. Ein Sachwalter darf auch dann nicht bestellt werden, soweit durch eine Vollmacht, besonders eine Vorsorgevollmacht, oder eine verbindliche Patientenverfügung für die Besorgung der Angelegenheiten der behinderten Person im erforderlichen Ausmaß vorgesorgt ist. Ein Sachwalter darf nicht nur deshalb bestellt werden, um einen Dritten vor der Verfolgung eines, wenn auch bloß vermeintlichen, Anspruchs zu schützen.
-(3) Je nach Ausmaß der Behinderung sowie Art und Umfang der zu besorgenden Angelegenheiten ist der Sachwalter zu betrauen
-- 1. mit der Besorgung einzelner Angelegenheiten, etwa der Durchsetzung oder der Abwehr eines Anspruchs oder der Eingehung und der Abwicklung eines Rechtsgeschäfts,
-- 2. mit der Besorgung eines bestimmten Kreises von Angelegenheiten, etwa der Verwaltung eines Teiles oder des gesamten Vermögens, oder,
-- 3. soweit dies unvermeidlich ist, mit der Besorgung aller Angelegenheiten der behinderten Person.
-(4) Sofern dadurch nicht das Wohl der behinderten Person gefährdet wird, kann das Gericht auch bestimmen, dass die Verfügung oder Verpflichtung hinsichtlich bestimmter Sachen, des Einkommens oder eines bestimmten Teiles davon vom Wirkungsbereich des Sachwalters ausgenommen ist.
+**Von der Vorsorgevollmacht und der Erwachsenenvertretung**
+**Erster Abschnitt**
+**Allgemeine Bestimmungen**
+**I. Teilnahme am Rechtsverkehr**
+**Selbstbestimmung**
+§ 239. (1) Im rechtlichen Verkehr ist dafür Sorge zu tragen, dass volljährige Personen, die aufgrund einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung in ihrer Entscheidungsfähigkeit eingeschränkt sind, möglichst selbständig, erforderlichenfalls mit entsprechender Unterstützung, ihre Angelegenheiten selbst besorgen können.
+(2) Unterstützung kann insbesondere durch die Familie, andere nahe stehende Personen, Pflegeeinrichtungen, Einrichtungen der Behindertenhilfe und soziale und psychosoziale Dienste, Gruppen von Gleichgestellten, Beratungsstellen oder im Rahmen eines betreuten Kontos oder eines Vorsorgedialogs geleistet werden.
+
+## § 240
+<!-- {"label":"§ 240","id":"NOR40193046","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Nachrang der Stellvertretung**
+§ 240. (1) Die in § 239 Abs. 1 genannten Personen nehmen nur dann durch einen Vertreter am Rechtsverkehr teil, wenn sie dies selbst vorsehen oder eine Vertretung zur Wahrung ihrer Rechte und Interessen unvermeidlich ist. Sie können durch eine von ihnen bevollmächtigte Person (Vorsorgevollmacht) oder durch einen gewählten oder gesetzlichen oder gerichtlichen Erwachsenenvertreter vertreten werden.
+(2) Soweit eine volljährige Person bei Besorgung ihrer Angelegenheiten entsprechend unterstützt wird oder selbst, besonders durch eine Vorsorgevollmacht, für deren Besorgung im erforderlichen Ausmaß vorgesorgt hat, darf für sie kein Erwachsenenvertreter tätig werden.
+
+## § 241
+<!-- {"label":"§ 241","id":"NOR40193047","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Selbstbestimmung trotz Stellvertretung**
+§ 241. (1) Ein Vorsorgebevollmächtigter oder Erwachsenenvertreter hat danach zu trachten, dass die vertretene Person im Rahmen ihrer Fähigkeiten und Möglichkeiten ihre Lebensverhältnisse nach ihren Wünschen und Vorstellungen gestalten kann, und sie, soweit wie möglich, in die Lage zu versetzen, ihre Angelegenheiten selbst zu besorgen.
+(2) Ein Vorsorgebevollmächtigter oder Erwachsenenvertreter hat die vertretene Person von beabsichtigten, ihre Person oder ihr Vermögen betreffenden Entscheidungen rechtzeitig zu verständigen und ihr die Möglichkeit zu geben, sich dazu in angemessener Frist zu äußern. Die Äußerung der vertretenen Person ist zu berücksichtigen, es sei denn, ihr Wohl wäre hierdurch erheblich gefährdet.
+
+## § 242
+<!-- {"label":"§ 242","id":"NOR40193048","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Handlungsfähigkeit**
+§ 242. (1) Die Handlungsfähigkeit einer vertretenen Person wird durch eine Vorsorgevollmacht oder eine Erwachsenenvertretung nicht eingeschränkt.
+(2) Soweit dies zur Abwendung einer ernstlichen und erheblichen Gefahr für die vertretene Person erforderlich ist, hat das Gericht im Wirkungsbereich der gerichtlichen Erwachsenenvertretung anzuordnen, dass die Wirksamkeit bestimmter rechtsgeschäftlicher Handlungen der vertretenen Person oder bestimmter Verfahrenshandlungen bei Verwaltungsbehörden und Verwaltungsgerichten wie nach § 865 Abs. 3 und Abs. 5 die Genehmigung des Erwachsenenvertreters und in den Fällen des § 258 Abs. 4 auch jene des Gerichts voraussetzt. Der Genehmigungsvorbehalt bleibt ungeachtet der Übertragung einer Erwachsenenvertretung im Sinn des § 246 Abs. 3 Z 2 bestehen; er ist vom Gericht aufzuheben, wenn er nicht mehr erforderlich ist.
+(3) Schließt eine volljährige Person, die nicht entscheidungsfähig ist, ein Rechtsgeschäft des täglichen Lebens, das ihre Lebensverhältnisse nicht übersteigt, so wird dieses – sofern in diesem Bereich kein Genehmigungsvorbehalt nach Abs. 2 angeordnet wurde – mit der Erfüllung der sie treffenden Pflichten rückwirkend rechtswirksam.
+
+## § 243
+<!-- {"label":"§ 243","id":"NOR40193049","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**II. Auswahl und Dauer der Vertretung**
+**Eignung**
+§ 243. (1) Als Vorsorgebevollmächtigter und Erwachsenenvertreter darf nicht eingesetzt werden, wer
+- 1. schutzberechtigt im Sinn des § 21 Abs. 1 ist,
+- 2. eine dem Wohl der volljährigen Person förderliche Ausübung der Vertretung nicht erwarten lässt, etwa wegen einer strafgerichtlichen Verurteilung, oder
+- 3. in einem Abhängigkeitsverhältnis oder in einer vergleichbar engen Beziehung zu einer Einrichtung steht, in der sich die volljährige Person aufhält oder von der diese betreut wird.
+(2) Eine Person darf nur so viele Vorsorgevollmachten und Erwachsenenvertretungen übernehmen, wie sie unter Bedachtnahme auf die damit verbundenen Pflichten, insbesondere jene zur persönlichen Kontaktaufnahme, ordnungsgemäß besorgen kann. Insgesamt darf eine Person – ausgenommen ein Erwachsenenschutzverein (§ 1 ErwSchVG) – nicht mehr als 15 Vorsorgevollmachten und Erwachsenenvertretungen übernehmen. Ein Notar (Notariatskandidat) oder Rechtsanwalt (Rechtsanwaltsanwärter) kann diese Anzahl überschreiten, wenn er aufrecht in der Liste von zur Übernahme von Vorsorgevollmachten und gerichtlichen Erwachsenenvertretungen besonders geeigneten Rechtsanwälten oder Notaren eingetragen ist.
+(3) Mehrere Erwachsenenvertreter können für eine Person nur mit jeweils unterschiedlichem Wirkungsbereich eingesetzt und im Österreichischen Zentralen Vertretungsverzeichnis eingetragen werden.
+
+## § 244
+<!-- {"label":"§ 244","id":"NOR40193050","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Erwachsenenvertreter-Verfügung**
+§ 244. (1) Eine Person kann in einer Erwachsenenvertreter-Verfügung jemanden bezeichnen, der für sie als Erwachsenenvertreter tätig oder nicht tätig werden soll. Die verfügende Person muss hierfür fähig sein, die Bedeutung und Folgen einer Erwachsenenvertretung sowie der Verfügung in Grundzügen zu verstehen, ihren Willen danach zu bestimmen und sich entsprechend zu verhalten.
+(2) Die Erwachsenenvertreter-Verfügung muss schriftlich vor einem Notar, Rechtsanwalt oder Mitarbeiter eines Erwachsenenschutzvereins errichtet und im Österreichischen Zentralen Vertretungsverzeichnis eingetragen werden. Hegt die eintragende Person Bedenken gegen das Vorliegen der Entscheidungsfähigkeit der verfügenden Person, so hat sie die Eintragung abzulehnen und bei begründeten Anhaltspunkten für eine Gefährdung des Wohles der volljährigen Person unverzüglich das Pflegschaftsgericht zu verständigen.
+(3) Die verfügende Person kann die Erwachsenenvertreter-Verfügung jederzeit widerrufen. Der Widerruf muss von einem Notar, Rechtsanwalt oder Mitarbeiter eines Erwachsenenschutzvereins im Österreichischen Zentralen Vertretungsverzeichnis eingetragen werden. Die Eintragung hat auf Verlangen der vertretenen Person zu erfolgen. Für den Widerruf genügt es, dass die verfügende Person zu erkennen gibt, dass die Verfügung nicht mehr gelten soll. Auf diese Möglichkeiten kann sie nicht verzichten.
+
+## § 245
+<!-- {"label":"§ 245","id":"NOR40193051","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Beginn und Fortbestand**
+§ 245. (1) Eine Vorsorgevollmacht ist wirksam, wenn und soweit der Eintritt des Vorsorgefalls im Österreichischen Zentralen Vertretungsverzeichnis eingetragen ist.
+(2) Eine gewählte oder gesetzliche Erwachsenenvertretung entsteht mit ihrer Eintragung im Österreichischen Zentralen Vertretungsverzeichnis.
+(3) Eine gerichtliche Erwachsenenvertretung entsteht mit der Bestellung durch das Gericht.
+(4) Solange die Vertretungsbefugnis eines Vorsorgebevollmächtigten oder Erwachsenenvertreters im Österreichischen Zentralen Vertretungsverzeichnis eingetragen ist, besteht sie fort, auch wenn die vertretene Person im Wirkungsbereich ihres Vertreters handlungsfähig ist oder ihre Handlungsfähigkeit erlangt.
+
+## § 246
+<!-- {"label":"§ 246","id":"NOR40193052","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Änderung, Übertragung und Beendigung**
+§ 246. (1) Die Vertretungsbefugnis des Vorsorgebevollmächtigten oder des Erwachsenenvertreters endet
+- 1. mit dem Tod der vertretenen Person oder ihres Vertreters,
+- 2. durch gerichtliche Entscheidung,
+- 3. durch die Eintragung des Widerrufs oder der Kündigung einer Vorsorgevollmacht oder des Wegfalls des Vorsorgefalls im Österreichischen Zentralen Vertretungsverzeichnis,
+- 4. durch die Eintragung des Widerrufs oder der Kündigung einer gewählten Erwachsenenvertretung im Österreichischen Zentralen Vertretungsverzeichnis,
+- 5. bei einer gesetzlichen Erwachsenenvertretung durch die Eintragung des Widerspruchs der vertretenen Person oder ihres Vertreters im Österreichischen Zentralen Vertretungsverzeichnis oder mit dem Ablauf von drei Jahren, sofern sie nicht zuvor erneut eingetragen wird, oder
+- 6. bei einer gerichtlichen Erwachsenenvertretung spätestens mit dem Ablauf von drei Jahren nach Beschlussfassung erster Instanz über die Bestellung, sofern sie nicht erneuert wird; die Änderung oder Übertragung der Erwachsenenvertretung verlängert diese Frist nicht.
+Für den Widerruf oder den Widerspruch der vertretenen Person genügt es, wenn sie zu erkennen gibt, dass sie nicht mehr vertreten sein will. Auf diese Möglichkeiten kann sie nicht verzichten. Die Eintragung des Widerrufs oder des Widerspruchs hat auf Verlangen der vertretenen Person oder ihres Vertreters zu erfolgen.
+(2) Für die Änderung der Vertretungsbefugnis des Vorsorgebevollmächtigten oder Erwachsenenvertreters gilt § 245 sinngemäß.
+(3) Das Gericht hat
+- 1. die Beendigung der Vorsorgevollmacht oder der gewählten oder gesetzlichen Erwachsenenvertretung anzuordnen und erforderlichenfalls einen gerichtlichen Erwachsenenvertreter zu bestellen, wenn der Vertreter nicht oder pflichtwidrig tätig wird oder es sonst das Wohl der vertretenen Person erfordert;
+- 2. die gerichtliche Erwachsenenvertretung einer anderen Person zu übertragen, wenn der Vertreter verstorben ist, nicht die erforderliche Eignung aufweist oder durch die Vertretung unzumutbar belastet wird oder es sonst das Wohl der vertretenen Person erfordert;
+- 3. die gerichtliche Erwachsenenvertretung zu beenden, wenn die übertragene Angelegenheit erledigt ist oder die Voraussetzungen für die Bestellung nach § 271 weggefallen sind; betrifft dies nur einen Teil der Angelegenheiten, so ist der Wirkungsbereich insoweit einzuschränken. Erforderlichenfalls ist die gerichtliche Erwachsenenvertretung zu erweitern.
+(4) § 178 Abs. 3, § 183 Abs. 2 und § 1025 gelten sinngemäß.
+
+## § 247
+<!-- {"label":"§ 247","id":"NOR40193053","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**III. Besondere Rechte und Pflichten des Vertreters**
+**Kontakte**
+§ 247. Ein Erwachsenenvertreter hat mit der vertretenen Person in dem nach den Umständen des Einzelfalls erforderlichen Ausmaß persönlichen Kontakt zu halten. Sofern ihm nicht ausschließlich Angelegenheiten übertragen worden sind, deren Besorgung vorwiegend Kenntnisse des Rechts oder der Vermögensverwaltung voraussetzen, soll der Kontakt mindestens einmal im Monat stattfinden.
+
+## § 248
+<!-- {"label":"§ 248","id":"NOR40193054","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Verschwiegenheitspflicht**
+§ 248. (1) Ein Vorsorgebevollmächtigter oder Erwachsenenvertreter ist, außer gegenüber dem Pflegschaftsgericht, zur Verschwiegenheit über alle ihm in Ausübung seiner Funktion anvertrauten oder bekannt gewordenen Tatsachen verpflichtet.
+(2) Ein Vorsorgebevollmächtigter oder Erwachsenenvertreter hat aber auf entsprechende Anfrage hin dem Ehegatten, eingetragenen Partner oder Lebensgefährten sowie den Eltern und Kindern der vertretenen Person über deren geistiges und körperliches Befinden und deren Wohnort sowie über seinen Wirkungsbereich Auskunft zu erteilen. Dies gilt nicht, soweit die vertretene Person etwas anderes verfügt hat, oder zu erkennen gibt, dass sie eine solche Auskunftserteilung nicht will, oder diese ihrem Wohl widerspricht.
+(3) Ein Vorsorgebevollmächtigter oder Erwachsenenvertreter ist weiters nicht zur Verschwiegenheit verpflichtet, soweit
+- 1. ihn davon die insoweit entscheidungsfähige vertretene Person entbunden hat,
+- 2. die vertretene Person zur Offenlegung verpflichtet ist oder
+- 3. die Offenlegung zur Wahrung ihres Wohles erforderlich ist.
+
+## § 249
+<!-- {"label":"§ 249","id":"NOR40193055","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Haftung und Aufwandersatz**
+§ 249. (1) Ein Vorsorgebevollmächtigter oder Erwachsenenvertreter haftet der vertretenen Person für jeden durch sein Verschulden verursachten Schaden. Das Gericht kann die Ersatzpflicht insoweit mäßigen oder ganz erlassen, als sie den Vertreter unter Berücksichtigung aller Umstände, insbesondere des Grades des Verschuldens oder seines besonderen Naheverhältnisses zur vertretenen Person, unbillig hart träfe.
+(2) Die zur zweckentsprechenden Ausübung der Vertretung notwendigen Barauslagen, die tatsächlichen Aufwendungen und die angemessenen Kosten einer zur Deckung der Haftung nach Abs. 1 abgeschlossenen Haftpflichtversicherung sind dem gewählten und gesetzlichen Erwachsenenvertreter von der vertretenen Person zu erstatten, sofern dadurch nicht die Befriedigung ihrer Lebensbedürfnisse gefährdet wäre. Für den gerichtlichen Erwachsenenvertreter gilt § 276 Abs. 4.
+
+## § 250
+<!-- {"label":"§ 250","id":"NOR40193056","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**IV. Personensorge**
+**Vertretung in personenrechtlichen Angelegenheiten**
+§ 250. (1) Ein Vorsorgebevollmächtigter oder Erwachsenenvertreter darf in Angelegenheiten, die in der Persönlichkeit der vertretenen Person oder deren familiären Verhältnissen gründen, nur dann tätig werden, wenn
+- 1. diese von seinem Wirkungsbereich umfasst sind,
+- 2. die vertretene Person nicht entscheidungsfähig ist,
+- 3. nach dem Gesetz eine Stellvertretung nicht jedenfalls ausgeschlossen ist und
+- 4. eine Vertretungshandlung zur Wahrung des Wohles der vertretenen Person erforderlich ist.
+(2) Gibt die vertretene Person zu erkennen, dass sie die geplante Vertretungshandlung ablehnt, so hat diese bei sonstiger Rechtsunwirksamkeit zu unterbleiben, es sei denn, das Wohl der vertretenen Person wäre sonst erheblich gefährdet.
+(3) In wichtigen Angelegenheiten der Personensorge hat ein Erwachsenenvertreter die Genehmigung des Gerichts einzuholen, sofern nicht Gefahr im Verzug vorliegt.
+(4) Das Recht der vertretenen Person auf persönliche Kontakte zu anderen Personen sowie ihr Schriftverkehr dürfen vom Vorsorgebevollmächtigten oder Erwachsenenvertreter nur eingeschränkt werden, wenn sonst ihr Wohl erheblich gefährdet wäre.
+
+## § 251
+<!-- {"label":"§ 251","id":"NOR40193057","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Bemühung um Betreuung**
+§ 251. Ein Erwachsenenvertreter ist nicht zur Betreuung der vertretenen Person verpflichtet. Ist sie aber nicht umfassend betreut, so hat er sich, unabhängig von seinem Wirkungsbereich, darum zu bemühen, dass ihr die gebotene medizinische und soziale Betreuung gewährt wird.
+
+## § 252
+<!-- {"label":"§ 252","id":"NOR40193058","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Medizinische Behandlung**
+**a) entscheidungsfähiger Personen**
+§ 252. (1) In eine medizinische Behandlung kann eine volljährige Person, soweit sie entscheidungsfähig ist, nur selbst einwilligen. Eine medizinische Behandlung ist eine von einem Arzt oder auf seine Anordnung hin vorgenommene diagnostische, therapeutische, rehabilitative, krankheitsvorbeugende oder geburtshilfliche Maßnahme an der volljährigen Person. Auf diagnostische, therapeutische, rehabilitative, krankheitsvorbeugende, pflegerische oder geburtshilfliche Maßnahmen von Angehörigen anderer gesetzlich geregelter Gesundheitsberufe sind die §§ 252 bis 254 sinngemäß anzuwenden.
+(2) Hält der Arzt eine volljährige Person für nicht entscheidungsfähig, so hat er sich nachweislich um die Beiziehung von Angehörigen, anderen nahe stehenden Personen, Vertrauenspersonen und im Umgang mit Menschen in solchen schwierigen Lebenslagen besonders geübten Fachleuten zu bemühen, die die volljährige Person dabei unterstützen können, ihre Entscheidungsfähigkeit zu erlangen. Soweit sie aber zu erkennen gibt, dass sie mit der beabsichtigten Beiziehung anderer und der Weitergabe von medizinischen Informationen nicht einverstanden ist, hat der Arzt dies zu unterlassen.
+(3) Kann durch Unterstützung im Sinn des Abs. 2 die Entscheidungsfähigkeit der volljährigen Person hergestellt werden, so ist ihre Einwilligung in die medizinische Behandlung ausreichend, andernfalls ist nach § 253 vorzugehen.
+(4) Von einer Aufklärung der von der Behandlung betroffenen Person oder ihrer Unterstützung im Sinn des Abs. 2 ist abzusehen, wenn mit der damit einhergehenden Verzögerung eine Gefährdung des Lebens, die Gefahr einer schweren Schädigung der Gesundheit oder starke Schmerzen verbunden wären.
+
+## § 253
+<!-- {"label":"§ 253","id":"NOR40193059","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**b) nicht entscheidungsfähiger Personen**
+§ 253. (1) Eine medizinische Behandlung an einer volljährigen Person, die nicht entscheidungsfähig ist, bedarf der Zustimmung ihres Vorsorgebevollmächtigten oder Erwachsenenvertreters, dessen Wirkungsbereich diese Angelegenheit umfasst. Er hat sich dabei vom Willen der vertretenen Person leiten zu lassen. Im Zweifel ist davon auszugehen, dass diese eine medizinisch indizierte Behandlung wünscht.
+(2) Der Grund und die Bedeutung der medizinischen Behandlung sind auch einer im Behandlungszeitpunkt nicht entscheidungsfähigen Person zu erläutern, soweit dies möglich und ihrem Wohl nicht abträglich ist.
+(3) Die Zustimmung des Vorsorgebevollmächtigten oder Erwachsenenvertreters ist nicht erforderlich, wenn mit der damit einhergehenden Verzögerung eine Gefährdung des Lebens, die Gefahr einer schweren Schädigung der Gesundheit oder starke Schmerzen verbunden wären. Dauert die medizinische Behandlung voraussichtlich auch nach Abwendung dieser Gefahrenmomente noch an, so ist sie zu beginnen und unverzüglich die Zustimmung des Vertreters zur weiteren Behandlung einzuholen bzw. das Gericht zur Bestellung eines Vertreters oder zur Erweiterung seines Wirkungsbereichs anzurufen.
+(4) Hat die im Behandlungszeitpunkt nicht entscheidungsfähige Person die medizinische Behandlung in einer verbindlichen Patientenverfügung abgelehnt und gibt es keine Hinweise auf die Unwirksamkeit der Patientenverfügung, so muss die Behandlung ohne Befassung eines Vertreters unterbleiben.
+
+## § 254
+<!-- {"label":"§ 254","id":"NOR40193060","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+§ 254. (1) Gibt eine nicht entscheidungsfähige Person ihrem Vorsorgebevollmächtigten oder Erwachsenenvertreter oder dem Arzt gegenüber zu erkennen, dass sie die medizinische Behandlung oder deren Fortsetzung ablehnt, so bedarf die Zustimmung des Vorsorgebevollmächtigten oder Erwachsenenvertreters zur Behandlung der Genehmigung des Gerichts.
+(2) Wenn der Vorsorgebevollmächtigte oder Erwachsenenvertreter der Behandlung einer nicht entscheidungsfähigen Person oder ihrer Fortsetzung nicht zustimmt und dadurch dem Willen der vertretenen Person nicht entspricht, so kann das Gericht die Zustimmung des Vertreters ersetzen oder einen anderen Vertreter bestellen. Im Zweifel ist davon auszugehen, dass die vertretene Person eine medizinisch indizierte Behandlung wünscht.
+(3) Die Genehmigung oder Ersetzung der Zustimmung durch das Gericht oder die Bestellung eines anderen Vertreters ist nicht erforderlich, wenn mit der mit solchen Gerichtsverfahren einhergehenden Verzögerung eine Gefährdung des Lebens, die Gefahr einer schweren Schädigung der Gesundheit oder starke Schmerzen verbunden wären. Dauert die medizinische Behandlung voraussichtlich auch nach Abwendung dieser Gefahrenmomente noch an, so ist sie zu beginnen und unverzüglich das Gericht anzurufen.
+
+## § 255
+<!-- {"label":"§ 255","id":"NOR40193061","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Sterilisation**
+§ 255. (1) Ein Vorsorgebevollmächtigter oder Erwachsenenvertreter darf einer medizinischen Maßnahme, die eine dauernde Fortpflanzungsunfähigkeit der vertretenen nicht entscheidungsfähigen Person zum Ziel hat, nicht zustimmen, es sei denn, dass sonst wegen eines dauerhaften körperlichen Leidens eine Gefährdung des Lebens oder die Gefahr einer schweren Schädigung der Gesundheit oder starker Schmerzen besteht.
+(2) Die Zustimmung des Vorsorgebevollmächtigten oder Erwachsenenvertreters bedarf der gerichtlichen Genehmigung.
+
+## § 256
+<!-- {"label":"§ 256","id":"NOR40193062","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Forschung**
+§ 256. (1) Ebenso darf ein Vorsorgebevollmächtigter oder Erwachsenenvertreter einer medizinischen Forschung, die mit einer Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit der vertretenen nicht entscheidungsfähigen Person verbunden ist, nicht zustimmen, es sei denn, dass dieser für deren Gesundheit oder Wohlbefinden von unmittelbarem Nutzen sein kann und eine befürwortende Stellungnahme einer für die jeweilige Krankenanstalt eingerichteten Ethikkommission oder eine gerichtliche Genehmigung der Zustimmung des Vorsorgebevollmächtigten oder Erwachsenenvertreters vorliegt.
+(2) Gibt eine nicht entscheidungsfähige Person ihrem Vorsorgebevollmächtigten oder Erwachsenenvertreter oder dem Arzt gegenüber zu erkennen, dass sie die Forschung oder deren Fortsetzung ablehnt, so hat diese zu unterbleiben, es sei denn, das Wohl der vertretenen Person wäre sonst erheblich gefährdet. Die Zustimmung des gesetzlichen Vertreters bedarf diesfalls auch bei Vorliegen einer befürwortenden Stellungnahme einer Ethikkommission der gerichtlichen Genehmigung.
+
+## § 257
+<!-- {"label":"§ 257","id":"NOR40193063","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Änderung des Wohnortes**
+§ 257. (1) Über eine Änderung des Wohnortes kann eine volljährige Person, soweit sie entscheidungsfähig ist, nur selbst entscheiden.
+(2) Ist sie nicht entscheidungsfähig, so hat der Vorsorgebevollmächtigte oder Erwachsenenvertreter, dessen Wirkungsbereich diese Angelegenheit umfasst, die Entscheidung zu treffen, sofern dies zur Wahrung des Wohles der vertretenen Person erforderlich ist.
+(3) Soll der Wohnort der vertretenen Person dauerhaft geändert werden, so bedarf es zuvor der gerichtlichen Genehmigung. Bis zum Vorliegen der gerichtlichen Entscheidung kann der Wohnort der vertretenen Person geändert werden, sofern eine Rückkehr möglich ist.
+(4) Abs. 3 gilt für den Vorsorgebevollmächtigten sinngemäß, sofern der Wohnort der vertretenen Person dauerhaft ins Ausland verlegt werden soll.
+
+## § 258
+<!-- {"label":"§ 258","id":"NOR40193064","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**V. Vermögenssorge**
+§ 258. (1) Ist ein Erwachsenenvertreter mit der Verwaltung des Vermögens oder des Einkommens der vertretenen Person betraut, so hat er mit dem Einkommen und dem Vermögen ihre den persönlichen Lebensverhältnissen angemessenen Bedürfnisse zu befriedigen.
+(2) Bei der Erfüllung der Verpflichtung nach Abs. 1 hat der Erwachsenenvertreter auch dafür zu sorgen, dass der vertretenen Person die notwendigen finanziellen Mittel für Rechtsgeschäfte des täglichen Lebens zur Verfügung stehen, soweit ihr Wohl dadurch nicht gefährdet ist. Dafür hat der Erwachsenenvertreter der vertretenen Person etwa das notwendige Bargeld zu überlassen oder den notwendigen Zugriff auf Zahlungskonten zu gewähren.
+(3) Für die Anlegung von Bargeld und von Geld auf Zahlungskonten der vertretenen Person, die Veräußerung von beweglichem Vermögen und unbeweglichem Gut sowie die Entgegennahme von Zahlungen gelten die §§ 215 bis 224 sinngemäß.
+(4) Vertretungshandlungen eines Erwachsenenvertreters in Vermögensangelegenheiten bedürfen zu ihrer Rechtswirksamkeit der Genehmigung des Gerichtes, sofern die Vermögensangelegenheit nicht zum ordentlichen Wirtschaftsbetrieb gehört. § 167 Abs. 3 gilt sinngemäß.
+(5) Ist ein Vorsorgebevollmächtigter mit der Verwaltung des Vermögens oder des Einkommens der vertretenen Person betraut, so gelten die §§ 215 bis 221, soweit dies in der Vorsorgevollmacht verfügt wurde.
+
+## § 259
+<!-- {"label":"§ 259","id":"NOR40193065","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**VI. Gerichtliche Kontrolle**
+§ 259. (1) Ein Erwachsenenvertreter hat dem Gericht jährlich über die Gestaltung und Häufigkeit seiner persönlichen Kontakte mit der vertretenen Person, ihren Wohnort, ihr geistiges und körperliches Befinden und die für sie im vergangenen Jahr besorgten und im kommenden Jahr zu besorgenden Angelegenheiten zu berichten. Näheres wird in den Verfahrensgesetzen bestimmt.
+(2) Ein Erwachsenenvertreter, der mit der Verwaltung des Vermögens oder des Einkommens der vertretenen Person betraut ist, hat dem Gericht bei Antritt der Vermögenssorge nach gründlicher Erforschung des Vermögensstandes das Vermögen im Einzelnen anzugeben und in weiterer Folge Rechnung zu legen. Das Gericht hat seine Tätigkeit zur Vermeidung einer Gefährdung des Wohles der vertretenen Person zu überwachen und die dazu notwendigen Aufträge zu erteilen. Näheres wird in den Verfahrensgesetzen bestimmt.
+(3) Ein Vorsorgebevollmächtigter oder Erwachsenenvertreter ist verpflichtet, die Vollmachtsurkunde sowie die nach § 140h NO erforderlichen ärztlichen Zeugnisse bis zur Beendigung seiner Vertretung aufzubewahren und auf Verlangen des Gerichts diesem zu übermitteln.
+(4) Ist das Wohl einer vertretenen Person gefährdet, so hat das Gericht jederzeit von Amts wegen die zur Sicherung des Wohles nötigen Verfügungen zu treffen.
+
+## § 260
+<!-- {"label":"§ 260","id":"NOR40193066","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Zweiter Abschnitt**
+**Vorsorgevollmacht**
+**Vollmacht für den Vorsorgefall**
+§ 260. Eine Vorsorgevollmacht ist eine Vollmacht, die nach ihrem Inhalt dann wirksam werden soll, wenn der Vollmachtgeber die zur Besorgung der anvertrauten Angelegenheiten erforderliche Entscheidungsfähigkeit verliert. Der Vollmachtgeber kann auch die Umwandlung einer bestehenden Vollmacht in eine Vorsorgevollmacht bei Eintritt des Vorsorgefalls anordnen.
+
+## § 261
+<!-- {"label":"§ 261","id":"NOR40193067","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Wirkungsbereich**
+§ 261. Die Vorsorgevollmacht kann für einzelne Angelegenheiten oder für Arten von Angelegenheiten erteilt werden.
+
+## § 262
+<!-- {"label":"§ 262","id":"NOR40193068","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Form**
+§ 262. (1) Die Vorsorgevollmacht ist vor einem Notar, einem Rechtsanwalt oder einem Erwachsenenschutzverein (§ 1 ErwSchVG) höchstpersönlich und schriftlich zu errichten.
+(2) Der Vollmachtgeber ist über
+- 1. die Rechtsfolgen einer Vorsorgevollmacht,
+- 2. die Möglichkeit, allgemein oder in bestimmten Angelegenheiten die Weitergabe der Vorsorgevollmacht zu untersagen oder eine gemeinsame Vertretung durch zwei oder mehrere Bevollmächtigte vorzusehen, sowie
+- 3. die Möglichkeit des jederzeitigen Widerrufs
+persönlich zu belehren. Der Notar, der Rechtsanwalt oder der Mitarbeiter des Erwachsenenschutzvereins hat die Vornahme dieser Belehrung in der Vollmachtsurkunde zu dokumentieren.
+
+## § 263
+<!-- {"label":"§ 263","id":"NOR40193069","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Registrierung**
+§ 263. (1) Die Vorsorgevollmacht und der Eintritt des Vorsorgefalls sind von einem Notar, einem Rechtsanwalt oder einem Erwachsenenschutzverein (§ 1 ErwSchVG) im Österreichischen Zentralen Vertretungsverzeichnis einzutragen. Der Eintritt des Vorsorgefalls darf nur insoweit eingetragen werden, als der Vollmachtgeber die zur Besorgung der anvertrauten Angelegenheiten erforderliche Entscheidungsfähigkeit verloren hat.
+(2) Hegt der Notar, der Rechtsanwalt oder der Mitarbeiter des Erwachsenenschutzvereins begründete Zweifel am Vorliegen der Entscheidungsfähigkeit des Vollmachtgebers im Zeitpunkt der Errichtung der Vorsorgevollmacht, am Eintritt des Vorsorgefalls oder an der Eignung des Bevollmächtigten, so hat er die Errichtung der Vorsorgevollmacht bzw. die Eintragung des Vorsorgefalls abzulehnen und bei begründeten Anhaltspunkten für eine Gefährdung des Wohles der volljährigen Person unverzüglich das Pflegschaftsgericht zu verständigen.
+(3) Erlangt die volljährige Person ihre Entscheidungsfähigkeit wieder, so ist dies auf ihr Verlangen oder jenes ihres Vertreters im Österreichischen Zentralen Vertretungsverzeichnis als Wegfall des Vorsorgefalls einzutragen. Die Abs. 1 und 2 gelten sinngemäß.
+
+## § 264
+<!-- {"label":"§ 264","id":"NOR40193070","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Dritter Abschnitt**
+**Gewählter Erwachsenenvertreter**
+**Voraussetzungen**
+§ 264. Soweit eine volljährige Person ihre Angelegenheiten aufgrund einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung ihrer Entscheidungsfähigkeit nicht für sich selbst besorgen kann, dafür keinen Vertreter hat und eine Vorsorgevollmacht nicht mehr errichten kann, aber noch fähig ist, die Bedeutung und Folgen einer Bevollmächtigung in Grundzügen zu verstehen, ihren Willen danach zu bestimmen und sich entsprechend zu verhalten, kann sie eine oder mehrere ihr nahe stehende Personen als Erwachsenenvertreter zur Besorgung dieser Angelegenheiten auswählen.
+
+## § 265
+<!-- {"label":"§ 265","id":"NOR40193071","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Wirkungsbereich**
+§ 265. (1) Die volljährige Person und ihr gewählter Erwachsenenvertreter haben eine Vereinbarung (§ 1002) zu schließen und dabei die Vertretungsbefugnisse des Erwachsenenvertreters festzulegen.
+(2) Die Vereinbarung über die gewählte Erwachsenenvertretung kann – ausgenommen die Vertretung vor Gericht – vorsehen, dass der Erwachsenenvertreter nur im Einvernehmen mit der vertretenen Person rechtswirksam Vertretungshandlungen vornehmen kann. Ebenso kann die Vereinbarung – ausgenommen die Vertretung vor Gericht – vorsehen, dass die vertretene Person selbst nur mit Genehmigung des Erwachsenenvertreters rechtswirksam Erklärungen abgeben kann.
+(3) Die Vertretungsbefugnisse können einzelne Angelegenheiten oder Arten von Angelegenheiten betreffen.
+(4) Die Übertragung der Angelegenheiten umfasst, soweit nichts anderes vereinbart ist, immer auch die Vertretung vor Gericht. In allen Fällen kann die Vertretungsbefugnis aber auch auf die Ausübung von Einsichts- und Auskunftsrechten beschränkt werden.
+
+## § 266
+<!-- {"label":"§ 266","id":"NOR40193072","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Form**
+§ 266. (1) Die Vereinbarung einer gewählten Erwachsenenvertretung muss höchstpersönlich und schriftlich vor einem Notar, einem Rechtsanwalt oder einem Erwachsenenschutzverein (§ 1 ErwSchVG) errichtet werden.
+(2) Vor dem Abschluss der Vereinbarung sind die volljährige Person und der Erwachsenenvertreter über das Wesen und die Folgen der Erwachsenenvertretung, die Möglichkeit des jederzeitigen Widerrufs sowie die Rechte und Pflichten des gewählten Erwachsenenvertreters persönlich zu belehren. Der Notar, der Rechtsanwalt oder der Mitarbeiter des Erwachsenenschutzvereins hat die Vornahme dieser Belehrung in der Vereinbarung zu dokumentieren.
+
+## § 267
+<!-- {"label":"§ 267","id":"NOR40193073","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Registrierung**
+§ 267. (1) Die Vereinbarung über die gewählte Erwachsenenvertretung ist von einem Notar, einem Rechtsanwalt oder einem Erwachsenenschutzverein (§ 1 ErwSchVG) im Österreichischen Zentralen Vertretungsverzeichnis einzutragen.
+(2) Hegt der Notar, der Rechtsanwalt oder der Mitarbeiter des Erwachsenenschutzvereins am Vorliegen der Voraussetzungen der gewählten Erwachsenenvertretung oder an der Eignung der Person, die als Erwachsenenvertreter eingetragen werden soll, begründete Zweifel, so hat er die Eintragung abzulehnen und bei begründeten Anhaltspunkten für eine Gefährdung des Wohles der volljährigen Person unverzüglich das Pflegschaftsgericht zu verständigen.
+
+## § 268
+<!-- {"label":"§ 268","id":"NOR40193023","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+
+**Vierter Abschnitt**
+**Gesetzlicher Erwachsenenvertreter**
+**Voraussetzungen**
+§ 268. (1) Eine volljährige Person kann in den in § 269 angeführten Angelegenheiten von einem oder mehreren nächsten Angehörigen vertreten werden, soweit sie
+- 1. diese Angelegenheiten aufgrund einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung ihrer Entscheidungsfähigkeit nicht ohne Gefahr eines Nachteils für sich selbst besorgen kann,
+- 2. dafür keinen Vertreter hat,
+- 3. einen solchen nicht mehr wählen kann oder will und
+- 4. der gesetzlichen Erwachsenenvertretung nicht vorab widersprochen hat und dies im Österreichischen Zentralen Vertretungsregister registriert wurde.
+(2) Nächste Angehörige sind die Eltern und Großeltern, volljährige Kinder und Enkelkinder, Geschwister, Nichten und Neffen der volljährigen Person, ihr Ehegatte oder eingetragener Partner und ihr Lebensgefährte, wenn dieser mit ihr seit mindestens drei Jahren im gemeinsamen Haushalt lebt, sowie die von der volljährigen Person in einer Erwachsenenvertreter-Verfügung bezeichnete Person.
 
 ## § 269
-<!-- {"label":"§ 269","id":"NOR40172813","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 269","id":"NOR40193024","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**b) für Ungeborne;**
-§ 269. In Rücksicht auf Ungeborne wird ein Kurator entweder für die Nachkommenschaft überhaupt, oder für eine bereits vorhandene Leibesfrucht (§ 22) aufgestellet. Im ersten Falle hat der Kurator dafür zu sorgen, daß die Nachkommenschaft bey einer ihr bestimmten Verlassenschaft nicht verkürzet werde; im zweyten Falle aber, daß die Rechte des noch ungebornen Kindes erhalten werden.
+**Wirkungsbereich**
+§ 269. (1) Die Vertretungsbefugnisse können folgende Bereiche betreffen:
+- 1. Vertretung in Verwaltungsverfahren und verwaltungsgerichtlichen Verfahren,
+- 2. Vertretung in gerichtlichen Verfahren,
+- 3. Verwaltung von Einkünften, Vermögen und Verbindlichkeiten,
+- 4. Abschluss von Rechtsgeschäften zur Deckung des Pflege- und Betreuungsbedarfs,
+- 5. Entscheidung über medizinische Behandlungen und Abschluss von damit im Zusammenhang stehenden Verträgen,
+- 6. Änderung des Wohnortes und Abschluss von Heimverträgen,
+- 7. Vertretung in nicht in Z 5 und 6 genannten personenrechtlichen Angelegenheiten sowie
+- 8. Abschluss von nicht in Z 4 bis 6 genannten Rechtsgeschäften.
+(2) Vom Wirkungsbereich der in Abs. 1 Z 3 bis 8 geregelten Angelegenheiten ist immer auch die Vertretung vor Gericht und die Befugnis mitumfasst, über laufende Einkünfte und das Vermögen der vertretenen Person insoweit zu verfügen, als diese zur Besorgung der Rechtsgeschäfte erforderlich ist.
 
 ## § 270
-<!-- {"label":"§ 270","id":"NOR40079101","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 270","id":"NOR40193025","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**c) für Abwesende und für unbekannte Teilnehmer an einem Geschäft;**
-§ 270. Die Bestellung eines Curators für Abwesende, oder für die dem Gerichte zur Zeit noch unbekannten Theilnehmer an einem Geschäfte findet dann Statt, wenn sie keinen ordentlichen Vertreter zurückgelassen haben, ohne solchen aber ihre Rechte durch Verzug gefährdet, oder die Rechte eines Andern in ihrem Gange gehemmet würden und nicht in anderer Weise, etwa durch die Bestellung eines Kurators in einem bestimmten gerichtlichen Verfahren durch das dort zur Entscheidung berufene Gericht, für die Wahrung dieser Rechte Sorge getragen werden kann. Ist der Aufenthaltsort eines Abwesenden bekannt, so muß ihn sein Curator von der Lage seiner Angelegenheiten unterrichten, und diese Angelegenheiten, wenn keine andere Verfügung getroffen wird, wie jene eines Minderjährigen besorgen.
+**Registrierung**
+§ 270. (1) Die gesetzliche Erwachsenenvertretung ist von einem Notar, einem Rechtsanwalt oder einem Erwachsenenschutzverein (§ 1 ErwSchVG) im Österreichischen Zentralen Vertretungsverzeichnis einzutragen.
+(2) Hegt der Notar, der Rechtsanwalt oder der Mitarbeiter des Erwachsenenschutzvereins am Vorliegen der Voraussetzungen der gesetzlichen Erwachsenenvertretung oder an der Eignung der Person, die als Erwachsenenvertreter eingetragen werden soll, begründete Zweifel, so hat er die Eintragung abzulehnen und bei begründeten Anhaltspunkten für eine Gefährdung des Wohles der volljährigen Person unverzüglich das Pflegschaftsgericht zu verständigen.
+(3) Vor der Eintragung der gesetzlichen Erwachsenenvertretung sind der Erwachsenenvertreter und die volljährige Person über das Wesen und die Folgen der Erwachsenenvertretung, über die Möglichkeit des jederzeitigen Widerspruchs sowie über die Rechte und Pflichten des gesetzlichen Erwachsenenvertreters persönlich zu belehren. Der Notar, der Rechtsanwalt oder der Mitarbeiter des Erwachsenenschutzvereins hat die Vornahme dieser Belehrung zu dokumentieren.
 
 ## § 271
-<!-- {"label":"§ 271","id":"NOR40146875","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 271","id":"NOR40193026","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**d) im Kollisionsfall;**
-§ 271. (1) Widerstreiten einander in einer bestimmten Angelegenheit die Interessen einer minderjährigen oder sonst nicht voll handlungsfähigen Person und jene ihres gesetzlichen Vertreters, so hat das Gericht der Person zur Besorgung dieser Angelegenheiten einen besonderen Kurator zu bestellen.
-(2) Der Bestellung eines Kurators bedarf es nicht, wenn eine Gefährdung der Interessen des minderjährigen Kindes oder der sonst nicht voll handlungsfähigen Person nicht zu besorgen ist und die Interessen des minderjährigen Kindes oder der sonst nicht voll handlungsfähigen Person vom Gericht ausreichend wahrgenommen werden können. Dies gilt im Allgemeinen in Verfahren zur Durchsetzung der Rechte des Kindes nach §§ 187, 188 und 231, auch wenn es durch den betreuenden Elternteil vertreten wird, sowie in Verfahren über Ansprüche nach § 229 Abs. 1 und 2 oder § 230.
+**Fünfter Abschnitt**
+**Gerichtlicher Erwachsenenvertreter**
+**Voraussetzungen**
+§ 271. Einer volljährigen Person ist vom Gericht auf ihren Antrag oder von Amts wegen insoweit ein gerichtlicher Erwachsenenvertreter zu bestellen, als
+- 1. sie bestimmte Angelegenheiten aufgrund einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung ihrer Entscheidungsfähigkeit nicht ohne Gefahr eines Nachteils für sich selbst besorgen kann,
+- 2. sie dafür keinen Vertreter hat,
+- 3. sie einen solchen nicht wählen kann oder will und
+- 4. eine gesetzliche Erwachsenenvertretung nicht in Betracht kommt.
 
 ## § 272
-<!-- {"label":"§ 272","id":"NOR40013392","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 272","id":"NOR40193027","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 272. (1) Widerstreiten einander die Interessen zweier oder mehrerer minderjähriger oder sonst nicht voll handlungsfähiger Personen, die denselben gesetzlichen Vertreter haben, so darf dieser keine der genannten Personen vertreten. Das Gericht hat für jede von ihnen einen besonderen Kurator zu bestellen.
-(2) § 271 Abs. 2 gilt entsprechend.
+**Wirkungsbereich**
+§ 272. (1) Ein gerichtlicher Erwachsenenvertreter darf nur für einzelne oder Arten von gegenwärtig zu besorgenden und bestimmt zu bezeichnenden Angelegenheiten bestellt werden.
+(2) Nach Erledigung der übertragenen Angelegenheit ist die gerichtliche Erwachsenenvertretung einzuschränken oder zu beenden. Darauf hat der Erwachsenenvertreter unverzüglich bei Gericht hinzuwirken.
 
 ## § 273
-<!-- {"label":"§ 273","id":"NOR40079103","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 273","id":"NOR40193028","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Bestellung**
-§ 273. (1) Bei der Auswahl des Sachwalters oder Kurators ist auf die Art der Angelegenheiten, die für die zu vertretende Person (den Pflegebefohlenen) zu besorgen sind, zu achten.
-(2) Mit der Sachwalterschaft oder Kuratel dürfen nicht betraut werden
-- 1. nicht eigenberechtigte Personen;
-- 2. Personen, von denen, besonders auch wegen einer strafgerichtlichen Verurteilung, eine dem Wohl des Pflegebefohlenen förderliche Ausübung der Sachwalterschaft oder Kuratel nicht zu erwarten ist.
+**Auswahl und Bestellung**
+§ 273. (1) Bei der Auswahl des gerichtlichen Erwachsenenvertreters ist auf die Bedürfnisse der volljährigen Person und deren Wünsche, die Eignung des Erwachsenenvertreters und auf die zu besorgenden Angelegenheiten Bedacht zu nehmen.
+(2) Eine Person, die das Gericht zum gerichtlichen Erwachsenenvertreter bestellen will, hat alle Umstände, die sie dafür ungeeignet erscheinen lassen, dem Gericht unverzüglich mitzuteilen. Treten solche Umstände nach der Bestellung ein, so hat sie diese ebenso unverzüglich offen zu legen. Unterlässt sie diese Mitteilung schuldhaft, so haftet sie für alle der volljährigen Person daraus entstehenden Nachteile.
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR40079104","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 274","id":"NOR40193029","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 274. (1) Derjenige, den das Gericht zum Sachwalter (Kurator) bestellen will, hat alle Umstände, die ihn dafür ungeeignet erscheinen lassen, dem Gericht mitzuteilen. Unterlässt er diese Mitteilung schuldhaft, so haftet er für alle dem Pflegebefohlenen daraus entstehenden Nachteile.
-(2) Ein Rechtsanwalt oder Notar kann die Übernahme einer Sachwalterschaft (Kuratel) nur ablehnen, wenn ihm diese unter Berücksichtigung seiner persönlichen, familiären, beruflichen und sonstigen Verhältnisse nicht zugemutet werden kann. Dies wird bei mehr als fünf Sachwalterschaften (Kuratelen) vermutet.
+§ 274. (1) Zum Erwachsenenvertreter ist vorrangig mit deren Zustimmung die Person zu bestellen, die aus einer Vorsorgevollmacht, einer Vereinbarung einer gewählten Erwachsenenvertretung oder einer Erwachsenenvertreter-Verfügung hervorgeht.
+(2) Ist eine solche Person nicht verfügbar oder geeignet, so ist mit deren Zustimmung eine der volljährigen Person nahestehende und für die Aufgabe geeignete Person zu bestellen.
+(3) Kommt eine solche Person nicht in Betracht, so ist mit dessen Zustimmung ein Erwachsenenschutzverein (§ 1 ErwSchVG) zu bestellen.
+(4) Ist auch die Bestellung eines Erwachsenenschutzvereins nicht möglich, so ist – nach Maßgabe des § 275 – ein Notar (Notariatskandidat) oder Rechtsanwalt (Rechtsanwaltsanwärter) oder mit deren Zustimmung eine andere geeignete Person zu bestellen.
+(5) Ein Notar (Notariatskandidat) oder Rechtsanwalt (Rechtsanwaltsanwärter) ist vor allem dann zu bestellen, wenn die Besorgung der Angelegenheiten vorwiegend Rechtskenntnisse erfordert, ein Erwachsenenschutzverein (§ 1 ErwSchVG) vor allem dann, wenn sonst besondere Anforderungen mit der Erwachsenenvertretung verbunden sind.
 
 ## § 275
-<!-- {"label":"§ 275","id":"NOR40146876","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 275","id":"NOR40193030","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Rechte und Pflichten**
-§ 275. (1) Die Sachwalterschaft (Kuratel) umfasst alle Tätigkeiten, die erforderlich sind, um die dem Sachwalter (Kurator) übertragenen Angelegenheiten zu besorgen. Der Sachwalter (Kurator) hat dabei das Wohl des Pflegebefohlenen bestmöglich zu fördern.
-(2) In wichtigen, die Person des Pflegebefohlenen betreffenden Angelegenheiten hat der Sachwalter (Kurator) die Genehmigung des Gerichts einzuholen. Ohne Genehmigung getroffene Maßnahmen oder Vertretungshandlungen sind unzulässig und unwirksam, sofern nicht Gefahr im Verzug vorliegt.
-(3) In Vermögensangelegenheiten gelten die §§ 214 bis 224 sinngemäß.
+§ 275. Ein Notar (Notariatskandidat) oder Rechtsanwalt (Rechtsanwaltsanwärter), der nicht aufrecht in der Liste von zur Übernahme von Vorsorgevollmachten und gerichtlichen Erwachsenenvertretungen besonders geeigneten Rechtsanwälten oder Notaren eingetragen ist, kann die Übernahme einer gerichtlichen Erwachsenenvertretung nur ablehnen, wenn
+- 1. die Besorgung der Angelegenheiten nicht vorwiegend Rechtskenntnisse erfordert,
+- 2. er nachweist, dass ein Notar (Notariatskandidat) oder Rechtsanwalt (Rechtsanwaltsanwärter), der in der Liste von zur Übernahme von Vorsorgevollmachten und gerichtlichen Erwachsenenvertretungen besonders geeigneten Rechtsanwälten oder Notaren aufrecht eingetragen ist, mit der Übernahme der Erwachsenenvertretung einverstanden wäre oder
+- 3. ihm diese unter Berücksichtigung seiner persönlichen, familiären, beruflichen und sonstigen Verhältnisse nicht zugemutet werden kann. Dies wird bei mehr als fünf gerichtlichen Erwachsenenvertretungen vermutet.
 
 ## § 276
-<!-- {"label":"§ 276","id":"NOR40079106","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 276","id":"NOR40193031","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Entschädigung, Entgelt und Aufwandersatz**
-§ 276. (1) Dem Sachwalter (Kurator) gebührt unter Bedachtnahme auf Art und Umfang seiner Tätigkeit, insbesondere auch im Bereich der Personensorge, und des damit gewöhnlich verbundenen Aufwands an Zeit und Mühe eine jährliche Entschädigung. Diese beträgt fünf Prozent sämtlicher Einkünfte nach Abzug der hievon zu entrichtenden Steuern und Abgaben, wobei Bezüge, die kraft besonderer gesetzlicher Anordnung zur Deckung bestimmter Aufwendungen dienen, nicht als Einkünfte zu berücksichtigen sind; bei besonders umfangreichen und erfolgreichen Bemühungen des Sachwalters kann das Gericht die Entschädigung auch mit bis zu zehn Prozent dieser Einkünfte bemessen. Übersteigt der Wert des Vermögens des Pflegebefohlenen 10 000 Euro, so ist darüber hinaus pro Jahr zwei Prozent des Mehrbetrags an Entschädigung zu gewähren. Das Gericht hat die Entschädigung zu mindern, wenn es dies aus besonderen Gründen für angemessen hält.
-(2) Nützt der Sachwalter (Kurator) für Angelegenheiten, deren Besorgung sonst einem Dritten entgeltlich übertragen werden müsste, seine besonderen beruflichen Kenntnisse und Fähigkeiten, so hat er hiefür einen Anspruch auf angemessenes Entgelt. Dieser Anspruch besteht für die Kosten einer rechtsfreundlichen Vertretung jedoch nicht, soweit beim Pflegebefohlenen die Voraussetzungen für die Bewilligung der Verfahrenshilfe gegeben sind oder diese Kosten nach gesetzlichen Vorschriften vom Gegner ersetzt werden.
-(3) Die zur zweckentsprechenden Ausübung der Sachwalterschaft (Kuratel) notwendigen Barauslagen, die tatsächlichen Aufwendungen und die Kosten einer zur Deckung der Haftung nach § 277 abgeschlossenen Haftpflichtversicherung sind dem Sachwalter vom Pflegebefohlenen jedenfalls zu erstatten, soweit sie nach gesetzlichen Vorschriften nicht unmittelbar von Dritten getragen werden.
-(4) Ansprüche nach den vorstehenden Absätzen bestehen insoweit nicht, als durch sie die Befriedigung der Lebensbedürfnisse des Pflegebefohlenen gefährdet wäre.
+§ 276. (1) Dem gerichtlichen Erwachsenenvertreter gebührt eine jährliche Entschädigung zuzüglich der allenfalls zu entrichtenden Umsatzsteuer. Die Entschädigung beträgt fünf Prozent sämtlicher Einkünfte der vertretenen Person nach Abzug der davon zu entrichtenden Steuern und Abgaben, wobei Bezüge, die kraft besonderer gesetzlicher Anordnung zur Deckung bestimmter Aufwendungen dienen, nicht als Einkünfte zu berücksichtigen sind. Übersteigt der Wert des Vermögens der vertretenen Person 15 000 Euro, so sind darüber hinaus pro Jahr zwei Prozent des Mehrbetrags an Entschädigung zu gewähren. Ist der gerichtliche Erwachsenenvertreter kürzer als ein volles Jahr tätig, so vermindert sich der Anspruch auf Entschädigung entsprechend.
+(2) Das Gericht hat die so berechnete Entschädigung zu mindern, wenn es dies aus besonderen Gründen, insbesondere wenn die Tätigkeit nach Art oder Umfang mit einem bloß geringen Aufwand an Zeit und Mühe verbunden ist oder die vertretene Person ein besonders hohes Vermögen hat, für angemessen hält. Bei besonders umfangreichen und erfolgreichen Bemühungen des gerichtlichen Erwachsenenvertreters, insbesondere im ersten Jahr seiner Tätigkeit oder im Bereich der Personensorge, kann das Gericht die Entschädigung auch mit bis zu zehn Prozent der Einkünfte und bis zu fünf Prozent des Mehrbetrags vom Vermögen bemessen. Dies gilt auch, wenn der gerichtliche Erwachsenenvertreter ausschließlich aufgrund der Art der ihm übertragenen Angelegenheit für eine besonders kurze Zeit tätig war und deshalb die nach Abs. 1 berechnete Entschädigung unangemessen niedrig ist. Bei der Ermittlung des Wertes des Vermögens nach Abs. 1 sind Verbindlichkeiten ausnahmsweise außer Acht zu lassen, wenn die Tätigkeit des gerichtlichen Erwachsenenvertreters wegen der bestehenden Verbindlichkeiten mit einem besonderen Aufwand verbunden war.
+(3) Nützt der gerichtliche Erwachsenenvertreter für Angelegenheiten, deren Besorgung sonst einem Dritten entgeltlich übertragen werden müsste, seine besonderen beruflichen Kenntnisse und Fähigkeiten, so hat er hiefür einen Anspruch auf angemessenes Entgelt. Dieser Anspruch besteht für die Kosten einer rechtsfreundlichen Vertretung jedoch nicht, soweit bei der vertretenen Person die Voraussetzungen für die Bewilligung der Verfahrenshilfe gegeben sind oder diese Kosten nach gesetzlichen Vorschriften vom Gegner ersetzt werden.
+(4) Die zur zweckentsprechenden Ausübung der gerichtlichen Erwachsenenvertretung notwendigen Barauslagen, die tatsächlichen Aufwendungen und die angemessenen Kosten einer zur Deckung der Haftung nach § 249 Abs. 1 abgeschlossenen Haftpflichtversicherung sind dem gerichtlichen Erwachsenenvertreter zu erstatten, soweit sie nach gesetzlichen Vorschriften nicht unmittelbar von Dritten getragen werden. Ist der einzelne Nachweis dem gerichtlichen Erwachsenenvertreter nicht zumutbar, so ist ein angemessener Pauschalbetrag zu erstatten.
 
 ## § 277
-<!-- {"label":"§ 277","id":"NOR40079107","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 277","id":"NOR40193032","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Haftung**
-§ 277. Der Sachwalter (Kurator) haftet dem Pflegebefohlenen für jeden durch sein Verschulden verursachten Schaden. Der Richter kann die Ersatzpflicht insoweit mäßigen oder ganz erlassen, als sie den Sachwalter (Kurator) unter Berücksichtigung aller Umstände, insbesondere des Grades des Verschuldens oder eines besonderen Naheverhältnisses zwischen dem Pflegebefohlenen und dem Sachwalter (Kurator), unbillig hart träfe.
+**Siebentes Hauptstück**
+**Von der Kuratel**
+**Voraussetzungen**
+§ 277. (1) Kann eine Person ihre Angelegenheiten selbst nicht besorgen, weil sie
+- 1. noch nicht gezeugt,
+- 2. ungeboren,
+- 3. abwesend oder
+- 4. unbekannt ist,
+können diese Angelegenheiten nicht durch einen anderen Vertreter wahrgenommen werden und sind hierdurch die Interessen dieser Person gefährdet, so ist für sie ein Kurator zu bestellen.
+(2) Ein Kurator ist auch dann zu bestellen, wenn die Interessen einer minderjährigen oder sonst im Sinn des § 21 Abs. 1 schutzberechtigten Person dadurch gefährdet sind, dass in einer bestimmten Angelegenheit ihre Interessen jenen ihres gesetzlichen Vertreters oder jenen einer ebenfalls von diesem vertretenen anderen minderjährigen oder sonst schutzberechtigten Person widerstreiten (Kollision). Im zweiten Fall darf der gesetzliche Vertreter keine der genannten Personen vertreten und hat das Gericht für jede von ihnen einen Kurator zu bestellen.
+(3) Im berechtigten Interesse einer dritten Person ist ein Kurator zu bestellen, wenn der Dritte ansonsten an der Durchsetzung seiner Rechte aus seinem Rechtsverhältnis mit einer abwesenden oder unbekannten Person dieser gegenüber gehindert wäre.
 
 ## § 278
-<!-- {"label":"§ 278","id":"NOR40146877","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 278","id":"NOR40193033","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Änderung und Beendigung**
-§ 278. (1) Das Gericht hat die Sachwalterschaft (Kuratel) auf Antrag oder von Amts wegen einer anderen Person zu übertragen, wenn der Sachwalter (Kurator) stirbt, nicht die erforderliche Eignung aufweist, ihm die Ausübung des Amtes nicht zugemutet werden kann, einer der Umstände des § 273 Abs. 2 eintritt oder bekannt wird oder das Wohl des Pflegebefohlenen dies aus anderen Gründen erfordert. § 178 Abs. 3 ist sinngemäß anzuwenden.
-(2) Der Sachwalter (Kurator) ist auf Antrag oder von Amts wegen zu entheben, wenn die Voraussetzungen für seine Bestellung nach den §§ 268 bis 272 wegfallen; fallen diese Voraussetzungen nur für einen Teil der dem Sachwalter (Kurator) übertragenen Angelegenheiten weg, so ist sein Wirkungskreis einzuschränken. Sein Wirkungskreis ist zu erweitern, wenn dies erforderlich ist. Stirbt der Pflegebefohlene, so erlischt die Sachwalterschaft (Kuratel). § 183 Abs. 2 ist sinngemäß anzuwenden.
-(3) Das Gericht hat in angemessenen, fünf Jahre nicht überschreitenden Zeitabständen zu prüfen, ob das Wohl des Pflegebefohlenen die Beendigung oder Änderung der Sachwalterschaft (Kuratel) erfordert.
+**Wirkungsbereich**
+§ 278. Das Gericht hat den Kurator mit bestimmt zu bezeichnenden Angelegenheiten zu betrauen.
 
 ## § 279
-<!-- {"label":"§ 279","id":"NOR40105803","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 279","id":"NOR40193034","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Besondere Vorschriften für die Sachwalterschaft**
-**a) Auswahl des Sachwalters;**
-§ 279. (1) Bei der Auswahl des Sachwalters ist besonders auf die Bedürfnisse der behinderten Person und darauf Bedacht zu nehmen, dass der Sachwalter nicht in einem Abhängigkeitsverhältnis oder in einer anderen engen Beziehung zu einer Krankenanstalt, einem Heim oder einer sonstigen Einrichtung steht, in der sich die behinderte Person aufhält oder von der sie betreut wird. Wünsche der behinderten Person, insbesondere solche, die sie vor Verlust der Geschäftsfähigkeit und Einsichts- und Urteilsfähigkeit geäußert hat (Sachwalterverfügung), und Anregungen nahe stehender Personen sind zu berücksichtigen, sofern sie dem Wohl der behinderten Person entsprechen.
-(2) Einer behinderten Person ist eine geeignete, ihr nahe stehende Person zum Sachwalter zu bestellen. Wird eine behinderte Person volljährig, so ist ein bisher mit der Obsorge betrauter Elternteil zum Sachwalter zu bestellen, sofern dies dem Wohl der behinderten Person nicht widerspricht.
-(3) Ist eine geeignete, nahe stehende Person nicht verfügbar, so ist ein geeigneter Verein mit dessen Zustimmung zum Sachwalter zu bestellen. Kommt auch ein Verein nicht in Betracht, so ist nach Maßgabe des § 274 Abs. 2 ein Rechtsanwalt (Rechtsanwaltsanwärter) oder Notar (Notariatskandidat) oder eine andere geeignete Person mit deren Zustimmung zu bestellen.
-(4) Ein Rechtsanwalt (Rechtsanwaltsanwärter) oder Notar (Notariatskandidat) ist vor allem dann zum Sachwalter zu bestellen, wenn die Besorgung der Angelegenheiten vorwiegend Rechtskenntnisse erfordert, ein geeigneter Verein vor allem dann, wenn sonst besondere Anforderungen mit der Sachwalterschaft verbunden sind.
-(5) Eine Person darf nur so viele Sachwalterschaften übernehmen, wie sie unter Bedachtnahme auf die Pflichten eines Sachwalters, insbesondere jene zur persönlichen Kontaktnahme, ordnungsgemäß besorgen kann. Es wird vermutet, dass eine Person – ausgenommen ein geeigneter Verein – insgesamt nicht mehr als fünf, ein Rechtsanwalt oder Notar nicht mehr als 25 Sachwalterschaften übernehmen kann; Sachwalterschaften zur Besorgung einzelner Angelegenheiten bleiben dabei außer Betracht.
+**Auswahl und Bestellung**
+§ 279. (1) Bei der Auswahl des Kurators ist auf die Interessen der vertretenen Person, die Eignung des Kurators und die zu besorgenden Angelegenheiten Bedacht zu nehmen.
+(2) Ein Notar (Notariatskandidat) oder Rechtsanwalt (Rechtsanwaltsanwärter) ist vor allem dann zu bestellen, wenn die Besorgung der Angelegenheiten vorwiegend Rechtskenntnisse erfordert.
+(3) Mit der Kuratel dürfen solche Personen nicht betraut werden, die
+- 1. schutzberechtigt im Sinn des § 21 Abs. 1 sind oder
+- 2. eine förderliche Ausübung der Kuratel nicht erwarten lassen, etwa wegen einer strafgerichtlichen Verurteilung.
+(4) Zum Kurator kann auch eine juristische Person oder eine eingetragene Personengesellschaft bestellt werden. Sie hat dem Gericht bekanntzugeben, wer sie bei Ausübung der Kuratel vertritt.
 
 ## § 280
-<!-- {"label":"§ 280","id":"NOR40079110","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 280","id":"NOR40193035","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**b) Geschäftsfähigkeit der behinderten Person;**
-§ 280. (1) Die behinderte Person kann innerhalb des Wirkungskreises des Sachwalters ohne dessen ausdrückliche oder stillschweigende Einwilligung rechtsgeschäftlich weder verfügen noch sich verpflichten.
-(2) Schließt die behinderte Person im Rahmen des Wirkungskreises des Sachwalters ein Rechtsgeschäft, das eine geringfügige Angelegenheit des täglichen Lebens betrifft, so wird dieses Rechtsgeschäft mit der Erfüllung der die behinderte Person treffenden Pflichten rückwirkend rechtswirksam.
+§ 280. (1) Eine Person, die das Gericht zum Kurator bestellen will, hat alle Umstände, die sie dafür ungeeignet erscheinen lassen, dem Gericht unverzüglich mitzuteilen. Treten solche Umstände nach der Bestellung ein, so hat sie diese ebenso unverzüglich offen zu legen. Unterlässt sie diese Mitteilung schuldhaft, so haftet sie für alle der vertretenen Person daraus entstehenden Nachteile.
+(2) Eine Person darf nur so viele Kuratelen übernehmen, wie sie unter Bedachtnahme auf die damit verbundenen Pflichten ordnungsgemäß besorgen kann.
+(3) Die vom Gericht in Aussicht genommene Person kann die Übernahme der Kuratel ablehnen, soweit sie nicht durch besondere gesetzliche Bestimmungen zur Übernahme verpflichtet ist. Ein Notar oder Rechtsanwalt kann die Übernahme nur ablehnen, wenn ihm diese unter Berücksichtigung seiner persönlichen, familiären, beruflichen und sonstigen Verhältnisse nicht zugemutet werden kann. Dies wird bei mehr als fünf Kuratelen vermutet.
 
 ## § 281
-<!-- {"label":"§ 281","id":"NOR40079111","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 281","id":"NOR40193036","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**c) Berücksichtigung des Willens und der Bedürfnisse der behinderten Person;**
-§ 281. (1) Der Sachwalter hat danach zu trachten, dass die behinderte Person im Rahmen ihrer Fähigkeiten und Möglichkeiten ihre Lebensverhältnisse nach ihren Wünschen und Vorstellungen gestalten kann.
-(2) Die behinderte Person hat das Recht, von beabsichtigten, ihre Person oder ihr Vermögen betreffenden wichtigen Maßnahmen vom Sachwalter rechtzeitig verständigt zu werden und sich hiezu, wie auch zu anderen Maßnahmen, in angemessener Frist zu äußern; diese Äußerung ist zu berücksichtigen, wenn der darin ausgedrückte Wunsch dem Wohl der behinderten Person nicht weniger entspricht.
-(3) Ist der Sachwalter mit der Verwaltung des Vermögens oder des Einkommens der behinderten Person betraut, so hat er diese vorrangig zur Deckung der den persönlichen Lebensverhältnissen entsprechenden Bedürfnisse der behinderten Person zu verwenden.
-(4) Ist das Wohl der behinderten Person gefährdet, so hat das Gericht jederzeit, von wem immer es angerufen wird, die zur Sicherung ihres Wohles nötigen Verfügungen zu treffen.
+**Besondere Rechte und Pflichten des Kurators**
+§ 281. (1) Der Kurator hat das Recht und die Pflicht, alle Tätigkeiten vorzunehmen, die zur Besorgung der übertragenen Angelegenheiten erforderlich sind. Der Kurator hat dabei die Interessen der vertretenen Person bestmöglich zu wahren.
+(2) Der Kurator kann sich bei der Besorgung der übertragenen Angelegenheiten vertreten lassen.
+(3) In Vermögensangelegenheiten gelten § 258 Abs. 3 und 4 sowie § 259 Abs. 2 und 4 sinngemäß.
 
 ## § 282
-<!-- {"label":"§ 282","id":"NOR40079112","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 282","id":"NOR40193037","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**d) Personensorge;**
-§ 282. Der Sachwalter hat mit der behinderten Person in dem nach den Umständen des Einzelfalls erforderlichen Ausmaß persönlichen Kontakt zu halten und sich darum zu bemühen, dass der behinderten Person die gebotene ärztliche und soziale Betreuung gewährt wird. Sofern der Sachwalter nicht bloß zur Besorgung einzelner Angelegenheiten bestellt ist, soll der Kontakt mindestens einmal im Monat stattfinden.
+**Verschwiegenheitspflicht und Haftung**
+§ 282. (1) Der Kurator ist, außer gegenüber dem Gericht, zur Verschwiegenheit über alle ihm in Ausübung seiner Funktion anvertrauten oder bekannt gewordenen Tatsachen verpflichtet. § 248 Abs. 2 und 3 gelten sinngemäß.
+(2) Der Kurator haftet der vertretenen Person für jeden durch sein Verschulden verursachten Schaden. Das Gericht kann die Ersatzpflicht insoweit mäßigen oder ganz erlassen, als sie den Kurator unter Berücksichtigung aller Umstände, insbesondere des Grades des Verschuldens oder seines besonderen Naheverhältnisses zur vertretenen Person, unbillig hart träfe.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR40079113","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 283","id":"NOR40193038","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 283. (1) In eine medizinische Behandlung kann eine behinderte Person, soweit sie einsichts- und urteilsfähig ist, nur selbst einwilligen. Sonst ist die Zustimmung des Sachwalters erforderlich, dessen Wirkungsbereich die Besorgung dieser Angelegenheit umfasst.
-(2) Einer medizinischen Behandlung, die gewöhnlich mit einer schweren oder nachhaltigen Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit verbunden ist, kann der Sachwalter nur zustimmen, wenn ein vom behandelnden Arzt unabhängiger Arzt in einem ärztlichen Zeugnis bestätigt, dass die behinderte Person nicht über die erforderliche Einsichts- und Urteilsfähigkeit verfügt und die Vornahme der Behandlung zur Wahrung ihres Wohles erforderlich ist. Wenn ein solches Zeugnis nicht vorliegt oder die behinderte Person zu erkennen gibt, dass sie die Behandlung ablehnt, bedarf die Zustimmung der Genehmigung des Gerichts. Erteilt der Sachwalter die Zustimmung zu einer medizinischen Behandlung nicht und wird dadurch das Wohl der behinderten Person gefährdet, so kann das Gericht die Zustimmung des Sachwalters ersetzen oder die Sachwalterschaft einer anderen Person übertragen.
-(3) Die Einwilligung der einsichts- und urteilsfähigen behinderten Person, die Zustimmung des Sachwalters und die Entscheidung des Gerichts sind nicht erforderlich, wenn die Behandlung so dringend notwendig ist, dass der mit der Einholung der Einwilligung, der Zustimmung oder der gerichtlichen Entscheidung verbundene Aufschub das Leben der behinderten Person gefährden würde oder mit der Gefahr einer schweren Schädigung der Gesundheit verbunden wäre.
+**Entschädigung, Entgelt und Aufwandersatz**
+§ 283. (1) Dem Kurator gebührt eine angemessene jährliche Entschädigung zuzüglich der allenfalls zu entrichtenden Umsatzsteuer. Die Entschädigung beträgt fünf Prozent des von der Kuratel erfassten Vermögens. Ist der Kurator kürzer als ein volles Jahr tätig, so vermindert sich der Anspruch auf Entschädigung entsprechend.
+(2) Das Gericht hat die so berechnete Entschädigung zu mindern, wenn es dies aus besonderen Gründen, insbesondere wenn die Tätigkeit nach Art oder Umfang mit einem bloß geringen Aufwand an Zeit und Mühe verbunden ist oder die vertretene Person ein besonders hohes Vermögen hat, für angemessen hält. Das Gericht kann die Entschädigung auch mit bis zu zehn Prozent des von der Kuratel erfassten Vermögens bemessen, wenn sich der Kurator um die Erhaltung oder Vermehrung des Vermögens besonders verdient gemacht oder er ausschließlich aufgrund der Art der ihm übertragenen Angelegenheit nur für eine besonders kurze Zeit tätig war und deshalb die nach Abs. 1 berechnete Entschädigung unangemessen niedrig ist. Bei der Ermittlung des Wertes des Vermögens nach Abs. 1 sind Verbindlichkeiten ausnahmsweise dann nicht zu berücksichtigen, wenn die Tätigkeit des Kurators wegen der bestehenden Verbindlichkeiten mit einem besonderen Aufwand verbunden war.
+(3) Nützt der Kurator für Angelegenheiten, deren Besorgung sonst einem Dritten entgeltlich übertragen werden müsste, seine besonderen beruflichen Kenntnisse und Fähigkeiten, so hat er hiefür einen Anspruch auf angemessenes Entgelt. Dieser Anspruch besteht für die Kosten einer rechtsfreundlichen Vertretung jedoch nicht, soweit bei der Person, für die der Kurator bestellt wurde, die Voraussetzungen für die Bewilligung der Verfahrenshilfe gegeben sind oder diese Kosten nach gesetzlichen Vorschriften vom Gegner ersetzt werden.
+(4) Die zur zweckentsprechenden Ausübung der Kuratel notwendigen Barauslagen, die tatsächlichen Aufwendungen und die angemessenen Kosten einer zur Deckung der Haftung nach § 282 Abs. 2 abgeschlossenen Haftpflichtversicherung sind dem Kurator zu erstatten, soweit sie nach gesetzlichen Vorschriften nicht unmittelbar von Dritten getragen werden. Ist dem Kurator der einzelne Nachweis nicht zumutbar, so ist ein angemessener Pauschalbetrag zu erstatten.
 
 ## § 284
-<!-- {"label":"§ 284","id":"NOR40079114","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 284","id":"NOR40193039","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 284. Der Sachwalter kann einer medizinischen Maßnahme, die eine dauernde Fortpflanzungsunfähigkeit der behinderten Person zum Ziel hat, nicht zustimmen, es sei denn, dass sonst wegen eines dauerhaften körperlichen Leidens eine ernste Gefahr für das Leben oder einer schweren Schädigung der Gesundheit der behinderten Person besteht. Ebenso kann der Sachwalter einer Forschung, die mit einer Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit der behinderten Person verbunden ist, nicht zustimmen, es sei denn, die Forschung kann für deren Gesundheit oder Wohlbefinden von unmittelbarem Nutzen sein. Die Zustimmung bedarf in jedem Fall einer gerichtlichen Genehmigung.
-
-## § 284a
-<!-- {"label":"§ 284a","id":"NOR40079115","since":"2007-07-01"} -->
-
-§ 284a. (1) Über ihren Wohnort entscheidet eine behinderte Person, soweit sie einsichts- und urteilsfähig ist, selbst.
-(2) Sonst hat der Sachwalter diese Aufgabe zu besorgen, soweit dies zur Wahrung des Wohles der behinderten Person erforderlich ist und sein Wirkungskreis die Besorgung dieser Angelegenheit umfasst. Soll der Wohnort der behinderten Person dauerhaft geändert werden, so bedarf dies der gerichtlichen Genehmigung.
-
-## § 284b
-<!-- {"label":"§ 284b","id":"NOR40079116","since":"2007-07-01"} -->
-
-**Vertretungsbefugnis nächster Angehöriger**
-§ 284b. (1) Vermag eine volljährige Person aufgrund einer psychischen Krankheit oder geistigen Behinderung Rechtsgeschäfte des täglichen Lebens nicht selbst zu besorgen und hat sie dafür keinen Sachwalter und auch sonst keinen gesetzlichen oder gewillkürten Vertreter, so kann sie bei diesen Rechtsgeschäften, soweit sie ihren Lebensverhältnissen entsprechen, von einem nächsten Angehörigen vertreten werden. Gleiches gilt für Rechtsgeschäfte zur Deckung des Pflegebedarfs sowie die Geltendmachung von Ansprüchen, die aus Anlass von Alter, Krankheit, Behinderung oder Armut zustehen, insbesondere von sozialversicherungsrechtlichen Ansprüchen, Ansprüchen auf Pflegegeld und Sozialhilfe sowie Gebührenbefreiungen und anderen Begünstigungen.
-(2) Der nächste Angehörige ist befugt, über laufende Einkünfte der vertretenen Person und pflegebezogene Leistungen an diese insoweit zu verfügen, als dies zur Besorgung der Rechtsgeschäfte des täglichen Lebens und zur Deckung des Pflegebedarfs erforderlich ist.
-(3) Die Vertretungsbefugnis des nächsten Angehörigen umfasst auch die Zustimmung zu einer medizinischen Behandlung, sofern diese nicht gewöhnlich mit einer schweren oder nachhaltigen Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit verbunden ist und der vertretenen Person die erforderliche Einsichts- und Urteilsfähigkeit fehlt.
-
-## § 284c
-<!-- {"label":"§ 284c","id":"NOR40146878","since":"2013-02-01"} -->
-
-§ 284c. (1) Nächste Angehörige sind die Eltern, volljährige Kinder, der im gemeinsamen Haushalt mit der vertretenen Person lebende Ehegatte oder eingetragene Partner und der Lebensgefährte, wenn dieser mit der vertretenen Person seit mindestens drei Jahren im gemeinsamen Haushalt lebt.
-(2) Sind mehrere Angehörige vertretungsbefugt, so genügt die Erklärung einer Person. Liegen dem Erklärungsempfänger widerstreitende Erklärungen vor, so ist keine wirksam. Für die Vertretung in zivilgerichtlichen Verfahren gilt § 169 sinngemäß.
-
-## § 284d
-<!-- {"label":"§ 284d","id":"NOR40079118","since":"2007-07-01"} -->
-
-§ 284d. (1) Der nächste Angehörige hat die vertretene Person von der Wahrnehmung seiner Vertretungsbefugnis zu informieren.
-(2) Die Vertretungsbefugnis eines nächsten Angehörigen tritt nicht ein oder endet, soweit ihr die vertretene Person ungeachtet des Verlusts ihrer Geschäftsfähigkeit oder Einsichts- und Urteilsfähigkeit widersprochen hat oder widerspricht.
-
-## § 284e
-<!-- {"label":"§ 284e","id":"NOR40079119","since":"2007-07-01"} -->
-
-§ 284e. (1) Bei Wahrnehmung seiner Vertretungsbefugnisse hat der nächste Angehörige das Wohl der vertretenen Person bestmöglich zu fördern und danach zu trachten, dass sie im Rahmen ihrer Fähigkeiten und Möglichkeiten ihre Lebensverhältnisse nach ihren Wünschen und Vorstellungen gestalten kann.
-(2) Der nächste Angehörige hat seine Vertretungsbefugnis vor der Vornahme einer Vertretungshandlung im Österreichischen Zentralen Vertretungsverzeichnis registrieren zu lassen. Ein Dritter darf auf die Vertretungsbefugnis eines nächsten Angehörigen vertrauen, wenn ihm dieser bei Vornahme einer Vertretungshandlung nach § 284b eine Bestätigung über die Registrierung der Vertretungsbefugnis im Österreichischen Zentralen Vertretungsverzeichnis vorlegt. Dies gilt für Geldbezüge von einem Konto der vertretenen Person, soweit sie den erhöhten allgemeinen Grundbetrag des Existenzminimums (§ 291a Abs. 2 Z 1 EO) monatlich nicht überschreiten. Das Vertrauen des Dritten ist nicht geschützt, wenn ihm die mangelnde Vertretungsbefugnis des nächsten Angehörigen bekannt oder fahrlässig unbekannt ist.
-
-## § 284f
-<!-- {"label":"§ 284f","id":"NOR40079120","since":"2007-07-01"} -->
-
-**Vorsorgevollmacht**
-§ 284f. (1) Eine Vorsorgevollmacht ist eine Vollmacht, die nach ihrem Inhalt dann wirksam werden soll, wenn der Vollmachtgeber die zur Besorgung der anvertrauten Angelegenheiten erforderliche Geschäftsfähigkeit oder Einsichts- und Urteilsfähigkeit oder seine Äußerungsfähigkeit verliert. Die Angelegenheiten, zu deren Besorgung die Vollmacht erteilt wird, müssen bestimmt angeführt sein. Der Bevollmächtigte darf nicht in einem Abhängigkeitsverhältnis oder in einer anderen engen Beziehung zu einer Krankenanstalt, einem Heim oder einer sonstigen Einrichtung stehen, in der sich der Vollmachtgeber aufhält oder von der dieser betreut wird.
-(2) Die Vorsorgevollmacht muss vom Vollmachtgeber eigenhändig geschrieben und unterschrieben werden. Hat der Vollmachtgeber die Vollmacht zwar eigenhändig unterschrieben, nicht aber eigenhändig geschrieben, so muss er in Gegenwart dreier unbefangener, eigenberechtigter und sprachkundiger Zeugen bekräftigen, dass der Inhalt der von ihm unterschriebenen Vollmachtsurkunde seinem Willen entspricht. Die Einhaltung dieses Formerfordernisses ist von den Zeugen unmittelbar nach der Erklärung des Vollmachtgebers mit einem auf ihre Zeugeneigenschaft hinweisenden Zusatz auf der Urkunde zu bestätigen. Unterschreibt der Vollmachtgeber die Vollmachtsurkunde nicht, so muss ein Notar die Bekräftigung durch den Vollmachtgeber beurkunden. Die Vorsorgevollmacht kann immer auch als Notariatsakt aufgenommen werden.
-(3) Soll die Vorsorgevollmacht auch Einwilligungen in medizinische Behandlungen im Sinn des § 283 Abs. 2, Entscheidungen über dauerhafte Änderungen des Wohnorts sowie die Besorgung von Vermögensangelegenheiten, die nicht zum ordentlichen Wirtschaftsbetrieb gehören, umfassen, so muss sie unter ausdrücklicher Bezeichnung dieser Angelegenheiten vor einem Rechtsanwalt, einem Notar oder bei Gericht errichtet werden. Dabei ist der Vollmachtgeber über die Rechtsfolgen einer solchen Vorsorgevollmacht sowie die Möglichkeit des jederzeitigen Widerrufs zu belehren. Der Rechtsanwalt, der Notar oder das Gericht hat die Vornahme dieser Belehrung in der Vollmachtsurkunde unter Angabe seines Namens und seiner Anschrift durch eigenhändige Unterschrift zu dokumentieren.
-
-## § 284g
-<!-- {"label":"§ 284g","id":"NOR40079121","since":"2007-07-01"} -->
-
-§ 284g. Eine behinderte Person, die eine Vorsorgevollmacht erteilt hat, bedarf insoweit keines Sachwalters, es sei denn, dass der Bevollmächtigte nicht oder nicht im Sinn des Bevollmächtigungsvertrags tätig wird, durch seine Tätigkeit sonst ihr Wohl gefährdet oder die behinderte Person zu erkennen gibt, dass sie vom Bevollmächtigten nicht mehr vertreten sein will. Von der Bestellung eines Sachwalters kann auch dann abgesehen werden, wenn eine Vollmacht zwar nicht die Voraussetzungen des § 284f erfüllt, aber auf Grund der Umstände des Einzelfalles nicht zu befürchten ist, dass der Bevollmächtigte seine Aufgaben zum Nachteil der behinderten Person besorgen wird.
-
-## § 284h
-<!-- {"label":"§ 284h","id":"NOR40079122","since":"2007-07-01"} -->
-
-§ 284h. (1) Der Bevollmächtigte hat bei Besorgung der anvertrauten Angelegenheiten dem Willen des Vollmachtgebers, wie er in dem Bevollmächtigungsvertrag zum Ausdruck gebracht wird, zu entsprechen. Einem Willen des Vollmachtgebers, der nach Eintritt des Vorsorgefalls aus Äußerungen des Vollmachtgebers oder sonst aus den Umständen des Einzelfalls hervorgeht, hat der Bevollmächtigte Rechnung zu tragen, wenn er dem Wohl des Vollmachtgebers nicht weniger entspricht. Mangels eines feststellbaren Willens hat der Bevollmächtigte das Wohl des Vollmachtgebers bestmöglich zu fördern.
-(2) Ein Dritter darf auf den Eintritt des Vorsorgefalls vertrauen, wenn ihm der Bevollmächtigte bei Vornahme einer Vertretungshandlung eine Bestätigung über die Registrierung des Wirksamwerdens der Vorsorgevollmacht im Österreichischen Zentralen Vertretungsverzeichnis vorlegt. Das Vertrauen des Dritten ist nicht geschützt, wenn ihm bekannt oder fahrlässig unbekannt ist, dass der Vorsorgefall nicht eingetreten ist.
-(3) Der Bevollmächtigte kann die Vollmacht zur Einwilligung in eine medizinische Behandlung oder zur Entscheidung über Änderungen des Wohnorts nicht weitergeben.
+**Änderung und Beendigung der Kuratel**
+§ 284. (1) Das Gericht hat die Kuratel auf Antrag des Kurators oder von Amts wegen einer anderen Person zu übertragen, wenn der Kurator stirbt, nicht die erforderliche Eignung aufweist oder durch die Kuratel unzumutbar belastet wird oder es sonst das Interesse der vertretenen Person aus anderen Gründen erfordert. § 178 Abs. 3 ist sinngemäß anzuwenden.
+(2) Das Gericht hat den Kurator auf Antrag oder von Amts wegen zu entheben, wenn die Voraussetzungen für seine Bestellung wegfallen; fallen diese Voraussetzungen nur für einen Teil der übertragenen Angelegenheiten weg, so ist der Wirkungskreis einzuschränken. Der Wirkungskreis ist erforderlichenfalls zu erweitern. Mit dem Tod der vertretenen Person erlischt die Kuratel. § 183 Abs. 2 ist sinngemäß anzuwenden.
+(3) Das Gericht hat in angemessenen Zeitabständen zu prüfen, ob die Kuratel zu ändern oder zu beenden ist.
 
 ## § 285
 <!-- {"label":"§ 285","id":"NOR12018010","since":"1812-01-01"} -->
@@ -1387,11 +1642,11 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 § 309. Wer eine Sache in seiner Macht oder Gewahrsame hat, heißt ihr Inhaber. Hat der Inhaber einer Sache den Willen, sie als die seinige zu behalten, so ist er ihr Besitzer.
 
 ## § 310
-<!-- {"label":"§ 310","id":"NOR40146879","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 310","id":"NOR40193040","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Erwerbung des Besitzes.**
 **Fähigkeit der Person zur Besitzerwerbung.**
-§ 310. Kinder unter sieben Jahren und Personen über sieben Jahre, die den Gebrauch der Vernunft nicht haben, können – außer in den Fällen des § 170 Abs. 3 und § 280 Abs. 2 – Besitz nur durch ihren gesetzlichen Vertreter erwerben. Im übrigen ist die Fähigkeit zum selbständigen Besitzerwerb gegeben.
+§ 310. Kinder unter sieben Jahren sowie nicht entscheidungsfähige Personen können – außer in den Fällen des § 170 Abs. 3, § 242 Abs. 3 und § 865 Abs. 2 – Besitz nur durch ihren gesetzlichen Vertreter erwerben. Im übrigen ist die Fähigkeit zum selbständigen Besitzerwerb gegeben.
 
 ## § 311
 <!-- {"label":"§ 311","id":"NOR12018037","since":"1812-01-01"} -->
@@ -4507,11 +4762,15 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 864a. Bestimmungen ungewöhnlichen Inhaltes in Allgemeinen Geschäftsbedingungen oder Vertragsformblättern, die ein Vertragsteil verwendet hat, werden nicht Vertragsbestandteil, wenn sie dem anderen Teil nachteilig sind und er mit ihnen auch nach den Umständen, vor allem nach dem äußeren Erscheinungsbild der Urkunde, nicht zu rechnen brauchte; es sei denn, der eine Vertragsteil hat den anderen besonders darauf hingewiesen.
 
 ## § 865
-<!-- {"label":"§ 865","id":"NOR40146881","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 865","id":"NOR40193077","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Erfordernisse eines gültigen Vertrages:**
 **1) Fähigkeiten der Personen.**
-§ 865. Kinder unter sieben Jahren und Personen über sieben Jahre, die den Gebrauch der Vernunft nicht haben, sind – außer in den Fällen des § 170 Abs. 3 – unfähig, ein Versprechen zu machen oder es anzunehmen. Andere Minderjährige oder Personen, denen ein Sachwalter bestellt ist, können zwar ein bloß zu ihrem Vorteil gemachtes Versprechen annehmen; wenn sie aber eine damit verknüpfte Last übernehmen oder selbst etwas versprechen, hängt – außer in den Fällen des § 170 Abs. 3 und des § 280 Abs. 2 – die Gültigkeit des Vertrages nach den in dem dritten und vierten Hauptstück des ersten Teiles gegebenen Vorschriften in der Regel von der Einwilligung des Vertreters oder zugleich des Gerichtes ab. Bis diese Einwilligung erfolgt, kann der andere Theil nicht zurücktreten, aber eine angemessene Frist zur Erklärung verlangen.
+§ 865. (1) Geschäftsfähigkeit ist die Fähigkeit einer Person, sich durch eigenes Handeln rechtsgeschäftlich zu berechtigen und zu verpflichten. Sie setzt voraus, dass die Person entscheidungsfähig ist und wird bei Volljährigen vermutet; bei Minderjährigen sind die §§ 170 und 171, bei Volljährigen ist der § 242 Abs. 2 zu beachten.
+(2) Ein bloß zu ihrem Vorteil gemachtes Versprechen kann jede Person annehmen.
+(3) Rechtsgeschäftliches Handeln von nicht geschäftsfähigen Volljährigen ist zur Gänze unwirksam, es sei denn, sie haben für das betreffende Rechtsgeschäft einen vertretungsbefugten Vorsorgebevollmächtigten oder Erwachsenenvertreter. In diesem Fall ist das rechtsgeschäftliche Handeln mit Genehmigung des Vertreters und gegebenenfalls auch des Gerichts wirksam. Abs. 2 und § 242 Abs. 3 bleiben unberührt.
+(4) Rechtsgeschäftliches Handeln von Minderjährigen unter sieben Jahren ist zur Gänze unwirksam. Bei anderen Minderjährigen ist das rechtsgeschäftliche Handeln mit Genehmigung ihres Vertreters und gegebenenfalls auch des Gerichts wirksam. Abs. 2 sowie die §§ 170 und 171 bleiben unberührt.
+(5) Bis die nach Abs. 3 und 4 erforderlichen Genehmigungen erteilt werden, ist der andere Teil an seine Vertragserklärung gebunden, er kann aber für die Erteilung der Genehmigung durch den Vertreter eine angemessene Frist setzen.
 
 ## § 867
 <!-- {"label":"§ 867","id":"NOR12018590","since":"1812-01-01"} -->
@@ -5462,10 +5721,15 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 1033. Besteht aber zwischen dem Borgnehmer und dem Borggeber ein ordentliches Einschreibebuch, worin die ausgeborgten Sachen aufgezeichnet werden; so gilt die Vermuthung, daß der Ueberbringer dieses Buches bevollmächtiget sey, die Waare auf Borg zu nehmen.
 
 ## § 1034
-<!-- {"label":"§ 1034","id":"NOR40146882","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 1034","id":"NOR40193078","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Gerichtliche und gesetzliche Bevollmächtigung.**
-§ 1034. Das Recht der Großeltern, der Pflegeeltern, anderer mit der Obsorge betrauter Personen, der Sachwalter und Kuratoren, die Geschäfte ihrer Pflegebefohlenen zu verwalten, gründet sich auf die Anordnung des Gerichts. Die Eltern (ein Elternteil) werden unmittelbar durch das Gesetz mit der Vertretung ihrer minderjährigen Kinder betraut; Gleiches gilt nach Maßgabe der §§ 207, 208 und 211 Abs. 1 letzter Satz für Jugendwohlfahrtsträger und nach Maßgabe der §§ 284b bis 284e für nächste Angehörige.
+**Gesetzliche Vertretung**
+§ 1034. (1) Als gesetzlicher Vertreter einer Person wird bezeichnet:
+- 1. wer für ein minderjähriges Kind im Rahmen der Obsorge oder sonst im Einzelfall gesetzlich mit dessen Vertretung betraut ist;
+- 2. ein Vorsorgebevollmächtigter, sobald die Vorsorgevollmacht wirksam ist (§ 245 Abs. 1);
+- 3. ein gewählter und ein gesetzlicher Erwachsenenvertreter nach der Registrierung im Österreichischen Zentralen Vertretungsverzeichnis sowie ein gerichtlicher Erwachsenenvertreter und
+- 4. ein Kurator (§ 277).
+(2) Sofern nichts anderes angeordnet ist, wird eine durch Gerichtsentscheidung angeordnete gesetzliche Vertretung mit Rechtskraft der Entscheidung wirksam.
 
 ## § 1035
 <!-- {"label":"§ 1035","id":"NOR12018764","since":"1812-01-01"} -->
@@ -6004,7 +6268,7 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 1154a. Der nach Stück oder Einzelleistungen entlohnte Dienstnehmer kann einen den geleisteten Diensten und seinen Auslagen entsprechenden Vorschuß vor Fälligkeit des Entgelts verlangen.
 
 ## § 1154b
-<!-- {"label":"§ 1154b","id":"NOR40153987","since":"2014-01-01","amended_by":"BGBl. I Nr. 145/2013"} -->
+<!-- {"label":"§ 1154b","id":"NOR40198682","since":"2018-07-01","amended_by":"BGBl. I Nr. 153/2017"} -->
 
 § 1154b. (1) Der Dienstnehmer behält seinen Anspruch auf das Entgelt, wenn er nach Antritt des Dienstes durch Krankheit oder Unglücksfall an der Dienstleistung verhindert ist, ohne dies vorsätzlich oder durch grobe Fahrlässigkeit verschuldet zu haben, bis zur Dauer von sechs Wochen. Der Anspruch auf das Entgelt erhöht sich auf die Dauer von acht Wochen, wenn das Dienstverhältnis fünf Jahre, von zehn Wochen, wenn es 15 Jahre und von zwölf Wochen, wenn es 25 Jahre ununterbrochen gedauert hat. Durch jeweils weitere vier Wochen behält der Dienstnehmer den Anspruch auf das halbe Entgelt.
 (2) Bei wiederholter Dienstverhinderung durch Krankheit (Unglücksfall) innerhalb eines Arbeitsjahres besteht ein Anspruch auf Fortzahlung des Entgelts nur insoweit, als die Dauer des Anspruchs gemäß Abs. 1 noch nicht erschöpft ist.
@@ -6113,7 +6377,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 (2) Zeugnisse des Dienstnehmers, die sich in Verwahrung des Dienstgebers befinden, sind dem Dienstnehmer auf Verlangen jederzeit auszufolgen.
 
 ## § 1164
-<!-- {"label":"§ 1164","id":"NOR40009453","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+<!-- {"label":"§ 1164","id":"NOR40198685","since":"2018-07-01","amended_by":"BGBl. I Nr. 153/2017"} -->
 
 **Zwingende Vorschriften**
 § 1164. (1) Die Berechtigungen des Dienstnehmers, die sich aus den Bestimmungen der §§ 1154 Abs. 3, 1154b Abs. 1 bis 4, 1156 bis 1159b, 1160 und 1162a bis 1163 ergeben, können durch den Dienstvertrag oder durch Normen der kollektiven Rechtsgestaltung nicht aufgehoben oder beschränkt werden.
@@ -7611,10 +7875,10 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1420. Wenn der Ort und die Art der Leistung nicht bestimmt sind, so müssen die oben (§ 905 Abs. 1 und 2, § 906, § 907a Abs. 1, § 907b) aufgestellten Vorschriften angewendet werden.
 
 ## § 1421
-<!-- {"label":"§ 1421","id":"NOR40013405","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 1421","id":"NOR40193079","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **von wem;**
-§ 1421. Auch eine Person, die sonst unfähig ist, ihr Vermögen zu verwalten, kann eine richtige und verfallene Schuld rechtmäßig abtragen, und sich ihrer Verbindlichkeit entledigen. Hätte sie aber eine noch ungewisse, oder nicht verfallene Schuld abgetragen, so sind die mit der Obsorge betrauten Personen, ihr Sachwalter oder Kurator berechtigt, das Geleistete zurückzufordern.
+§ 1421. Auch eine Person, die sonst unfähig ist, ihr Vermögen zu verwalten, kann eine richtige und verfallene Schuld rechtmäßig abtragen, und sich ihrer Verbindlichkeit entledigen. Hätte sie aber eine noch ungewisse, oder nicht verfallene Schuld abgetragen, so ist ihr gesetzlicher Vertreter berechtigt, das Geleistete zurückzufordern.
 
 ## § 1422
 <!-- {"label":"§ 1422","id":"NOR12019168","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
@@ -7676,9 +7940,9 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1432. Doch können Zahlungen einer verjährten, oder einer solchen Schuld, welche nur aus Mangel der Förmlichkeiten ungültig ist, oder zu deren Eintreibung das Gesetz bloß das Klagerecht versagt, eben so wenig zurückgefordert werden, als wenn jemand eine Zahlung leistet, von der er weiß, daß er sie nicht schuldig ist.
 
 ## § 1433
-<!-- {"label":"§ 1433","id":"NOR12019179","since":"1812-01-01"} -->
+<!-- {"label":"§ 1433","id":"NOR40193080","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 1433. Diese Vorschrift (§. 1432) kann aber auf den Fall, in welchem ein Pflegebefohlener, oder eine andere Person bezahlt hat, welche nicht frey über ihr Eigenthum verfügen kann, nicht angewendet werden.
+§ 1433. Diese Vorschrift (§ 1432) kann aber auf den Fall, in dem eine minderjährige, eine nicht geschäftsfähige volljährige oder eine andere Person bezahlt hat, die nicht frei über ihr Eigentum verfügen kann, nicht angewendet werden.
 
 ## § 1434
 <!-- {"label":"§ 1434","id":"NOR12019180","since":"1812-01-01"} -->
@@ -7696,9 +7960,9 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1436. War jemand verbunden, aus zwey Sachen nur Eine nach seiner Willkühr zu geben, und hat er aus Irrthum beyde gegeben; so hängt es von ihm ab, die eine oder die andere zurück zu fordern.
 
 ## § 1437
-<!-- {"label":"§ 1437","id":"NOR12019183","since":"1812-01-01"} -->
+<!-- {"label":"§ 1437","id":"NOR40193081","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 1437. Der Empfänger einer bezahlten Nichtschuld wird als ein redlicher oder unredlicher Besitzer angesehen, je nachdem er den Irrthum des Gebers gewußt hat, oder aus den Umständen vermuthen mußte, oder nicht.
+§ 1437. Der Empfänger einer bezahlten Nichtschuld wird als ein redlicher oder unredlicher Besitzer angesehen, je nachdem er den Irrthum des Gebers gewußt hat, oder aus den Umständen vermuthen mußte, oder nicht. Von einem minderjährigen oder nicht geschäftsfähigen volljährigen Empfänger kann der Geber das irrtümlich Bezahlte (§ 1431) nur insoweit zurückfordern, als es beim Empfänger wirklich vorhanden oder zum Nutzen des Empfängers verwendet worden ist.
 
 ## § 1438
 <!-- {"label":"§ 1438","id":"NOR12019184","since":"1812-01-01"} -->
@@ -7793,10 +8057,10 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1453. Jeder, der sonst zu erwerben fähig ist, kann auch ein Eigenthum oder andere Rechte durch Ersitzung erwerben.
 
 ## § 1454
-<!-- {"label":"§ 1454","id":"NOR12019200","since":"1812-01-01"} -->
+<!-- {"label":"§ 1454","id":"NOR40193083","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Gegen wen;**
-§ 1454. Die Verjährung und Ersitzung kann gegen alle Privat-Personen, welche ihre Rechte selbst auszuüben fähig sind, Statt finden. Gegen Mündel und Pflegebefohlene; gegen Kirchen, Gemeinden und andere moralische Körper; gegen Verwalter des öffentlichen Vermögens und gegen diejenigen, welche ohne ihr Verschulden abwesend sind, wird sie nur unter den unten (§§. 1494, 1472 und 1475) folgenden Beschränkungen gestattet.
+§ 1454. Die Verjährung und Ersitzung kann gegen alle Privat-Personen, welche ihre Rechte selbst auszuüben fähig sind, Statt finden. Gegen Minderjährige und volljährige Personen, wenn diese aufgrund einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung ihrer Entscheidungsfähigkeit an der Durchsetzung ihrer Rechte gehindert sind; gegen Kirchen, Gemeinden und andere moralische Körper; gegen Verwalter des öffentlichen Vermögens und gegen diejenigen, welche ohne ihr Verschulden abwesend sind, wird sie nur unter den unten (§§. 1494, 1472 und 1475) folgenden Beschränkungen gestattet.
 
 ## § 1455
 <!-- {"label":"§ 1455","id":"NOR12019201","since":"1812-01-01"} -->
@@ -8013,15 +8277,17 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1493. Wer eine Sache von einem rechtmäßigen und redlichen Besitzer redlich übernimmt, der ist als Nachfolger berechtiget, die Ersitzungszeit seines Vorfahrers mit einzurechnen (§. 1463). Eben dieses gilt auch von der Verjährungszeit. Bey einer Ersitzung von dreyßig oder vierzig Jahren findet diese Einrechnung auch ohne einen rechtmäßigen Titel, und bey der eigentlichen Verjährung selbst ohne guten Glauben, oder schuldlose Unwissenheit Statt.
 
 ## § 1494
-<!-- {"label":"§ 1494","id":"NOR12040747","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
+<!-- {"label":"§ 1494","id":"NOR40193084","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Hemmung der Verjährung.**
-§ 1494. Gegen solche Personen, welche aus Mangel ihrer Geisteskräfte ihre Rechte selbst zu verwalten unfähig sind, wie gegen Minderjährige oder Personen, die den Gebrauch der Vernunft nicht haben, kann die Ersitzungs- oder Verjährungszeit, dafern diesen Personen keine gesetzlichen Vertreter bestellt sind, nicht anfangen. Die einmahl angefangene Ersitzungs- oder Verjährungszeit läuft zwar fort; sie kann aber nie früher als binnen zwey Jahren nach den gehobenen Hindernissen vollendet werden.
+§ 1494. (1) Ist eine volljährige Person aufgrund einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung ihrer Entscheidungsfähigkeit an der Durchsetzung ihrer Rechte gehindert, so beginnt die Ersitzungs- oder Verjährungszeit erst zu laufen, wenn sie die Entscheidungsfähigkeit wieder erlangt oder ein gesetzlicher Vertreter die Rechte wahrnehmen kann.
+(2) Gegen eine minderjährige Person beginnt die Ersitzungs- und Verjährungszeit so lange nicht zu laufen, als sie keinen gesetzlichen Vertreter hat oder ihr gesetzlicher Vertreter an der Wahrnehmung ihrer Rechte gehindert ist.
+(3) Die einmal angefangene Ersitzungs- oder Verjährungszeit läuft zwar fort; sie kann aber nie früher als zwei Jahre nach Wegfall der Hindernisse enden.
 
 ## § 1495
-<!-- {"label":"§ 1495","id":"NOR40112789","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 1495","id":"NOR40193085","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 1495. Auch zwischen Ehegatten oder eingetragenen Partnern sowie zwischen Minderjährigen oder anderen Pflegebefohlenen und den mit der Obsorge betrauten Personen, Sachwaltern oder Kuratoren kann, solange die Ehe oder eingetragene Partnerschaft aufrecht ist oder die Obsorge, Sachwalterschaft oder Kuratel durch dieselbe Person andauert, die Ersitzung oder Verjährung weder angefangen noch fortgesetzt werden. Das gilt nicht für die Ansprüche eines Ehegatten oder eines eingetragenen Partners auf Abgeltung der Mitwirkung im Erwerb des anderen Teils, doch wird die Verjährung so lange gehemmt, als zwischen den Ehegatten oder eingetragenen Partnern ein gerichtliches Verfahren zur Entscheidung über einen Anspruch auf Abgeltung anhängig ist und gehörig fortgesetzt wird.
+§ 1495. Auch zwischen Ehegatten oder eingetragenen Partnern sowie zwischen gesetzlichen Vertretern (§ 1034) und den von ihnen Vertretenen kann, solange die Ehe, die eingetragene Partnerschaft oder das Vertretungsverhältnis andauert, die Ersitzung oder Verjährung weder anfangen noch fortgesetzt werden. Das gilt nicht für die Ansprüche eines Ehegatten oder eines eingetragenen Partners auf Abgeltung der Mitwirkung im Erwerb des anderen Teils, doch wird die Verjährung so lange gehemmt, als zwischen den Ehegatten oder eingetragenen Partnern ein gerichtliches Verfahren zur Entscheidung über einen Anspruch auf Abgeltung anhängig ist und gehörig fortgesetzt wird.
 
 ## § 1496
 <!-- {"label":"§ 1496","id":"NOR12019243","since":"1812-01-01"} -->

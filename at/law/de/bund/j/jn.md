@@ -166,13 +166,13 @@ Ein Richter kann in bürgerlichen Rechtssachen abgelehnt werden:
 - 2. weil ein zureichender Grund vorliegt, seine Unbefangenheit in Zweifel zu ziehen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40112803","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 20","id":"NOR40192656","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **§. 20.**
 (1) Richter sind von der Ausübung des Richteramtes in bürgerlichen Rechtssachen ausgeschlossen:
 - 1. in Sachen, in welchen sie selbst Partei sind, oder in Ansehung deren sie zu einer der Parteien in dem Verhältnisse eines Mitberechtigten, Mitverpflichteten oder Regresspflichtigen stehen;
 - 2. in Sachen ihrer Ehegatten, ihrer eingetragenen Partner oder solcher Personen, welche mit ihnen in gerader Linie verwandt oder verschwägert sind, oder mit welchen sie in der Seitenlinie bis zum vierten Grade verwandt oder im zweiten Grade verschwägert sind sowie in Sachen ihrer Lebensgefährten oder solcher Personen, die mit diesen in gerader Linie oder in der Seitenlinie bis zum zweiten Grad verwandt sind;
-- 3. in Sachen ihrer Wahl- oder Pflegeeltern, Wahl- oder Pflegekinder und Pflegebefohlenen;
+- 3. in Sachen ihrer Wahl- oder Pflegeeltern, Wahl- oder Pflegekinder und in Sachen der von ihnen vertretenen schutzberechtigten Personen;
 - 4. in Sachen, in welchen sie als Bevollmächtigte einer der Parteien bestellt waren oder noch bestellt sind;
 - 5. in Sachen, in welchen sie bei einem untergeordneten Gerichte an der Erlassung des angefochtenen Urtheiles oder Beschlusses theilgenommen haben.
 (2) Der Richter ist in den unter Abs. 1 Z 2 und 3 angegebenen Fällen mit Rücksicht auf die dort bezeichneten Personen auch dann ausgeschlossen, wenn das Naheverhältnis zu diesen Personen nicht mehr besteht.
@@ -937,11 +937,11 @@ Die Vereinbarung muß urkundlich nachgewiesen werden; eine sonstige Voraussetzun
 (3) Die inländische Gerichtsbarkeit für die im Abs. 1 genannten Angelegenheiten ist gegeben, wenn das Kind, der festgestellte oder festzustellende Vater oder die Mutter des Kindes österreichischer Staatsbürger ist oder das Kind oder der festgestellte oder festzustellende Vater seinen gewöhnlichen Aufenthalt im Inland hat.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40013439","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 109","id":"NOR40192657","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Obsorge, Sachwalterschaft und Kuratel**
-§ 109. (1) Zur Besorgung der Geschäfte, die nach den Bestimmungen über die Rechte zwischen Eltern und minderjährigen Kindern, die Obsorge einer anderen Person, die Sachwalterschaft und die Kuratel dem Gericht (Pflegschaftsgericht) obliegen, ist das Gericht zuständig, in dessen Sprengel der Minderjährige oder sonstige Pflegebefohlene seinen gewöhnlichen Aufenthalt, mangels eines solchen im Inland seinen Aufenthalt hat; handelt es sich um eine juristische Person oder ein sonstiges parteifähiges Gebilde, so ist der Sitz maßgebend.
-(2) Fehlt ein Aufenthalt im Inland, so ist das Gericht zuständig, in dessen Sprengel der gesetzliche Vertreter seinen gewöhnlichen Aufenthalt hat; mangels eines solchen im Inland, sofern es sich um einen Minderjährigen handelt, das Gericht, in dessen Sprengel ein Elternteil den gewöhnlichen Aufenthalt hat, sofern es sich um einen sonstigen Pflegebefohlenen handelt, das Gericht seines letzten gewöhnlichen Aufenthalts im Inland; sonst das Bezirksgericht Innere Stadt Wien.
+**Obsorge, Erwachsenenvertretung und Kuratel**
+§ 109. (1) Zur Besorgung der Geschäfte, die nach den Bestimmungen über die Rechte zwischen Eltern und minderjährigen Kindern, die Obsorge einer anderen Person, die Erwachsenenvertretung sowie die Vorsorgevollmacht und die Kuratel dem Gericht (Pflegschaftsgericht) obliegen, ist das Gericht zuständig, in dessen Sprengel der Minderjährige seinen oder die sonstige schutzberechtigte Person ihren gewöhnlichen Aufenthalt, mangels eines solchen im Inland den Aufenthalt hat; handelt es sich um eine juristische Person oder ein sonstiges parteifähiges Gebilde, so ist der Sitz maßgebend.
+(2) Fehlt ein Aufenthalt im Inland, so ist das Gericht zuständig, in dessen Sprengel der gesetzliche Vertreter seinen gewöhnlichen Aufenthalt hat; mangels eines solchen im Inland, sofern es sich um einen Minderjährigen handelt, das Gericht, in dessen Sprengel ein Elternteil den gewöhnlichen Aufenthalt hat, sofern es sich um eine sonstige schutzberechtigte Person handelt, das Gericht ihres letzten gewöhnlichen Aufenthalts im Inland; sonst das Bezirksgericht Innere Stadt Wien.
 
 ## § 109a
 <!-- {"label":"§ 109a","id":"NOR40194101","since":"2017-09-01","amended_by":"BGBl. I Nr. 130/2017"} -->
@@ -949,24 +949,24 @@ Die Vereinbarung muß urkundlich nachgewiesen werden; eine sonstige Voraussetzun
 § 109a. Zur Behandlung eines aus dem Ausland einlangenden Antrags auf Rückführung eines Kindes im Sinn des Übereinkommens vom 25. Oktober 1980, BGBl. Nr. 512/1988, über die zivilrechtlichen Aspekte internationaler Kindesentführung (im Folgenden: HKÜ) ist das Bezirksgericht am Sitz des Gerichtshofs erster Instanz, in dessen Sprengel sich das Kind aufhält, zuständig; für den Sprengel des Landesgerichts für Zivilrechtssachen Wien das Bezirksgericht Innere Stadt Wien, für den Sprengel des Landesgerichts für Zivilrechtssachen Graz das Bezirksgericht Graz-Ost. Zur Entscheidung über Anträge auf persönlichen Verkehr mit dem Kind (Art. 21 HKÜ) ist das in § 109 genannte Bezirksgericht zuständig.
 
 ## § 109b
-<!-- {"label":"§ 109b","id":"NOR40194100","since":"2017-09-01","amended_by":"BGBl. I Nr. 130/2017"} -->
+<!-- {"label":"§ 109b","id":"NOR40194099","since":"2018-07-01","amended_by":"BGBl. I Nr. 130/2017"} -->
 
 § 109b. Für die Anerkennung und Vollstreckbarerklärung ausländischer Entscheidungen über die Obsorge und die persönlichen Kontakte, die Sachwalterschaft für behinderte Personen (§ 131a Abs. 2 AußStrG) und ausländischer Maßnahmen zum Schutz eines Erwachsenen (§ 131a Abs. 3 AußStrG) ist das in § 109 bezeichnete Bezirksgericht zuständig, soweit nicht nach Völkerrecht oder in Rechtsakten der Europäischen Union anderes bestimmt ist.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR12020902","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 110","id":"NOR40192659","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 110. (1) Für die im § 109 genannten Angelegenheiten ist die inländische Gerichtsbarkeit gegeben, wenn der Minderjährige oder sonstige Pflegebefohlene
+§ 110. (1) Für die im § 109 genannten Angelegenheiten ist die inländische Gerichtsbarkeit gegeben, wenn der Minderjährige oder die sonstige schutzberechtigte Person
 - 1. österreichischer Staatsbürger ist oder
-- 2. seinen gewöhnlichen Aufenthalt oder, soweit es um dringende Maßnahmen geht, zumindest seinen Aufenthalt im Inland hat oder
+- 2. den gewöhnlichen Aufenthalt oder, soweit es um dringende Maßnahmen geht, zumindest seinen Aufenthalt im Inland hat oder
 - 3. Vermögen im Inland hat, soweit es um dieses Vermögen betreffende Maßnahmen geht.
-(2) Hat der österreichische Minderjährige oder sonstige Pflegebefohlene seinen gewöhnlichen Aufenthalt oder Vermögen im Ausland oder handelt es sich um einen ausländischen Minderjährigen oder sonstigen Pflegebefohlenen, so kann das Gericht von der Einleitung oder Fortsetzung des Verfahrens absehen, soweit und solange durch die im Ausland getroffenen oder zu erwartenden Maßnahmen die Rechte und Interessen des Minderjährigen oder sonstigen Pflegebefohlenen ausreichend gewahrt werden. Im Falle eines österreichischen Minderjährigen ist vor der Entscheidung die Bezirksverwaltungsbehörde zu hören, in deren Sprengel das Gericht seinen Sitz hat.
+(2) Hat der österreichische Minderjährige oder die sonstige schutzberechtigte Person den gewöhnlichen Aufenthalt oder Vermögen im Ausland oder handelt es sich um einen ausländischen Minderjährigen oder eine ausländische sonstige schutzberechtigte Person, so kann das Gericht von der Einleitung oder Fortsetzung des Verfahrens absehen, soweit und solange durch die im Ausland getroffenen oder zu erwartenden Maßnahmen die Rechte und Interessen des Minderjährigen oder der sonstigen schutzberechtigten Person ausreichend gewahrt werden. Im Falle eines österreichischen Minderjährigen ist vor der Entscheidung die Bezirksverwaltungsbehörde zu hören, in deren Sprengel das Gericht seinen Sitz hat.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40013441","since":"2001-07-01","amended_by":"BGBl. I Nr. 135/2000"} -->
+<!-- {"label":"§ 111","id":"NOR40192660","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **§. 111.**
-(1) Wenn dies im Interesse eines Minderjährigen oder sonst Pflegebefohlenen gelegen erscheint, insbesondere wenn dadurch die wirksame Handhabung des pflegschaftsgerichtlichen Schutzes voraussichtlich gefördert wird, kann das zur Besorgung der pflegschaftsgerichtlichen Geschäfte zuständige Gericht von Amts wegen oder auf Antrag seine Zuständigkeit ganz oder zum Teil einem anderen Gericht übertragen.
+(1) Wenn dies im Interesse eines Minderjährigen oder einer sonst schutzberechtigten Person gelegen erscheint, insbesondere wenn dadurch die wirksame Handhabung des pflegschaftsgerichtlichen Schutzes voraussichtlich gefördert wird, kann das zur Besorgung der pflegschaftsgerichtlichen Geschäfte zuständige Gericht von Amts wegen oder auf Antrag seine Zuständigkeit ganz oder zum Teil einem anderen Gericht übertragen.
 (2) Die Übertragung wird wirksam, wenn das andere Gericht die Zuständigkeit oder die ihm übertragenen Geschäfte übernimmt. Im Falle der Weigerung des anderen Gerichtes bedarf die Übertragung zu ihrer Wirksamkeit der Genehmigung des den beiden Gerichten zunächst übergeordneten gemeinsamen höheren Gerichtes.
 
 ## § 112
