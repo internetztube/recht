@@ -75,17 +75,18 @@ language_status: "official"
 § 5a. Sieht das Gesetz vor, dass eine Privaturkunde vor einem Notar zu errichten ist, ohne ein Beglaubigungserfordernis zu verlangen, so hat der Notar die Identität der Partei an Hand eines amtlichen Lichtbildausweises zu überprüfen, die Partei umfassend über die mögliche Gestaltung der Urkunde und deren Rechtswirkungen zu belehren und sich zu vergewissern, dass die Partei die Tragweite und die Auswirkungen ihrer rechtsgeschäftlichen Verfügung verstanden hat. Zum Nachweis der Erfüllung dieser Pflicht ist die Urkunde auch vom Notar unter Hinweis auf diese Gesetzesstelle zu unterfertigen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40190346","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40192896","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **II. Hauptstück**
 **Verleihung und Erlöschen des Amtes eines Notars, Urlaub.**
 § 6. (1) Voraussetzungen für die Ernennung zum Notar sind:
 - 1. die Staatsangehörigkeit eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft,
-- 2. Eigenberechtigung, freie Vermögensverwaltung und ehrenhaftes Vorleben,
-- 3. der Abschluss eines Studiums des österreichischen Rechts (§ 6a),
-- 4. die erfolgreiche Ablegung der Notariatsprüfung,
-- 5. eine siebenjährige praktische Verwendung in der gesetzlichen Art und
-- 6. dass der Bewerber das 64. Lebensjahr noch nicht vollendet hat.
+- 2. Geschäftsfähigkeit in allen Belangen, freie Vermögensverwaltung und ehrenhaftes Vorleben,
+- 3. das Nichtbestehen einer aufrechten gesetzlichen Vertretung im Sinn des § 1034 ABGB,
+- 4. der Abschluss eines Studiums des österreichischen Rechts (§ 6a),
+- 5. die erfolgreiche Ablegung der Notariatsprüfung,
+- 6. eine siebenjährige praktische Verwendung in der gesetzlichen Art und
+- 7. dass der Bewerber das 64. Lebensjahr noch nicht vollendet hat.
 (2) Von der Dauer der praktischen Verwendung im Sinn des Abs. 1 Z 5 sind mindestens drei Jahre als Notariatskandidat nach Ablegung der Notariatsprüfung zu verbringen. Die übrige Zeit kann als Notariatskandidat, Rechtspraktikant, Richteramtsanwärter, Richter, Staatsanwalt, Rechtsanwaltsanwärter, Rechtsanwalt, als rechtskundiger Beamter beim Bundesministerium für Justiz oder bei der Finanzprokuratur oder als rechtskundiger Angestellter der Österreichischen Notariatskammer, einer Notariatskammer oder der Versicherungsanstalt des österreichischen Notariates verbracht werden.
 (3) Auf die Dauer der praktischen Verwendung, die nicht zwingend als Notariatskandidat zu verbringen ist, sind anzurechnen:
 - 1. Zeiten einer den im Abs. 2 genannten rechtsberuflichen Tätigkeiten gleichartigen praktischen Verwendung im Ausland sowie einer rechtsberuflichen Verwendung im Inland oder im Ausland bei einer Verwaltungsbehörde, an einer Hochschule oder bei einem Wirtschaftsprüfer oder Steuerberater, wenn diese Verwendungen für die Ausübung des Notariatsberufs dienlich gewesen sind, bis zu einem Höchstausmaß von insgesamt einem Jahr;
@@ -1612,26 +1613,34 @@ zu übermitteln.
 (4) In den von der Österreichischen Notariatskammer nach § 140b Abs. 4 zu erlassenden Richtlinien ist auch der nach Maßgabe der technischen und personellen Möglichkeiten festzusetzende Zeitpunkt der Aufnahme des Betriebs des Zeitstempelregisters zu regeln.
 
 ## § 140h
-<!-- {"label":"§ 140h","id":"NOR40094862","since":"2007-07-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 140h","id":"NOR40192898","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-§ 140h. (1) Das „Österreichische Zentrale Vertretungsverzeichnis (ÖZVV)“ dient der Registrierung
-- 1. der einem Notar oder Rechtsanwalt vorgelegten Vorsorgevollmachten (§ 284f ABGB) und der einem Notar oder Rechtsanwalt vorgelegten schriftlichen (§ 886 ABGB) Sachwalterverfügungen (§ 279 Abs. 1 ABGB);
-- 2. der einem Notar oder Rechtsanwalt vorgelegten schriftlichen (§ 886 ABGB) Widersprüche gegen die Vertretungsbefugnis nächster Angehöriger;
-- 3. der Vertretungsbefugnis nächster Angehöriger (§§ 284b bis 284e ABGB) und
-- 4. des Wirksamwerdens der einem Notar vorgelegten Vorsorgevollmacht und deren Widerrufs.
-(2) Die Registrierung im ÖZVV muss von einem Notar oder Rechtsanwalt, im Fall des Abs. 1 Z 3 und 4 von einem Notar vorgenommen werden. Auf Verlangen der Partei sind Notare und Rechtsanwälte zur Meldung der in Abs. 1 Z 1 genannten Urkunden verpflichtet. Widersprüche nach Abs. 1 Z 2, die Vertretungsbefugnis nach Abs. 1 Z 3 und das Wirksamwerden einer Vorsorgevollmacht nach Abs. 1 Z 4 sind jedenfalls zu registrieren.
-(3) Bei der Registrierung sind insbesondere
-- 1. die Bezeichnung der Urkunde als Vorsorgevollmacht, Sachwalterverfügung oder Widerspruch beziehungsweise das Vorliegen der Vertretungsbefugnis nächster Angehöriger oder das Wirksamwerden einer Vorsorgevollmacht,
-- 2. Vor- und Zuname, Geburtsdatum und Wohnanschrift des Vollmachtgebers, des Verfügenden oder des Widersprechenden sowie des Bevollmächtigten, des vorgeschlagenen Sachwalters oder des Vertreters,
-- 3. Vor- und Zuname und Kanzleianschrift des registrierenden Notars oder Rechtsanwalts sowie,
-- 4. nach Angabe der Partei, der Verwahrer der Vorsorgevollmacht, Sachwalterverfügung oder des Widerspruchs und das Datum der Errichtung der Urkunde
-anzugeben. Der registrierende Notar oder Rechtsanwalt hat den Vollmachtgeber, Verfügenden, Widersprechenden oder Vertretenen von der Registrierung im ÖZVV zu verständigen, im Fall des Abs. 1 Z 3 und 4 hat der registrierende Notar den Vertreter (Bevollmächtigten) über die Registrierung im ÖZVV und ihre Folgen zu informieren.
-(4) Die Registrierung des Widerrufs einer Vorsorgevollmacht, einer Sachwalterverfügung oder eines Widerspruchs hat entsprechend Abs. 3 zu erfolgen und ist unter Beifügung des Datums des Widerrufs vorzunehmen.
-(5) Der Notar hat die Vertretungsbefugnis eines nächsten Angehörigen zu registrieren, wenn der nächste Angehörige sein Naheverhältnis bescheinigt und ein entsprechendes ärztliches Zeugnis darüber vorlegt, dass der Vertretene aufgrund einer psychischen Krankheit oder geistigen Behinderung die in § 284b ABGB genannten Angelegenheiten nicht selbst zu besorgen vermag. Ist ein Widerspruch gegen die Vertretungsbefugnis dieses nächsten Angehörigen registriert, so kann die Vertretungsbefugnis nicht registriert werden. Gleiches gilt, soweit die Bestellung eines Sachwalters oder eine registrierte Vorsorgevollmacht der Vertretungsbefugnis entgegensteht (§ 284b Abs. 1 ABGB). Ist ein Sachwalterschaftsverfahren anhängig, so hat der Notar das Pflegschaftsgericht über die Registrierung der Vertretungsbefugnis zu informieren. Der Notar hat nach erfolgter Registrierung diesem nächsten Angehörigen im Namen der Österreichischen Notariatskammer eine Bestätigung über die Registrierung seiner Vertretungsbefugnis auszustellen. Mit der Bestätigung ist eine Übersicht über die mit der Vertretungsbefugnis nächster Angehöriger verbundenen Rechte und Pflichten, insbesondere auch über die Verpflichtung, die Bestätigung nach Beendigung der Vertretungsbefugnis nicht mehr im Rechtsverkehr zu verwenden, auszuhändigen.
-(6) Der Notar hat das Wirksamwerden der ihm vorgelegten Vorsorgevollmacht bei Vorlage eines entsprechenden ärztlichen Zeugnisses darüber, dass dem Vollmachtgeber die erforderliche Geschäftsfähigkeit, Einsichts- und Urteilsfähigkeit oder Äußerungsfähigkeit fehlt, zu registrieren. Ist ein Sachwalterschaftsverfahren anhängig, so hat der Notar das Pflegschaftsgericht über die Registrierung des Wirksamwerdens einer Vorsorgevollmacht zu informieren. Der Notar hat nach erfolgter Registrierung dem Bevollmächtigten im Namen der Österreichischen Notariatskammer eine Bestätigung über die Registrierung des Wirksamwerdens der Vorsorgevollmacht auszustellen. Mit der Bestätigung ist eine Übersicht über die mit der Vorsorgevollmacht verbundenen Rechte und Pflichten auszuhändigen, insbesondere auch über die Verpflichtung, die Bestätigung nach Beendigung der Vertretungsbefugnis nicht mehr im Rechtsverkehr zu verwenden.
-(7) Wird der Notar vom Gericht über die Bestellung eines Sachwalters verständigt (§ 126 Abs. 1 AußStrG), so hat er – soweit der Sachwalter für die in § 284b ABGB genannten Angelegenheiten bestellt ist – das Ende der Vertretungsbefugnis zu registrieren. In gleicher Weise hat er vorzugehen, wenn der Vertretene einen schriftlichen Widerspruch gegen eine bereits registrierte Vertretungsbefugnis registrieren lässt oder der Vollmachtgeber oder sein Sachwalter die Vorsorgevollmacht widerruft. Der registrierende Notar hat den Vertreter (Bevollmächtigten) über das Ende der Vertretungsmacht und die Folgen, insbesondere über die Verpflichtung, die Bestätigung nicht mehr im Rechtsverkehr zu verwenden, zu informieren. Gibt der Vollmachtgeber nach Verlust seiner Geschäftsfähigkeit oder Einsichts- und Urteilsfähigkeit zu erkennen, dass er vom Bevollmächtigten nicht mehr vertreten werden will (§ 284g ABGB), so hat der Notar ebenfalls das Ende des Wirksamwerdens der Vorsorgevollmacht zu registrieren und darüber hinaus dem Pflegschaftsgericht eine Mitteilung über dessen Schutzbedürftigkeit zu machen (§ 117 Abs. 1 AußStrG).
-(8) Zur Ausstellung der Bestätigungen nach Abs. 5 und 6 und zur Vornahme aller damit im Zusammenhang stehenden Registrierungen hat sich die Österreichische Notariatskammer des registrierenden Notars als Organ zu bedienen. Für Fehler bei der Registrierung der Vertretungsbefugnis nächster Angehöriger oder des Wirksamwerdens einer Vorsorgevollmacht beziehungsweise des Endes der Vertretungsmacht und bei der Ausstellung der Bestätigungen nach Abs. 5 und 6 haftet auch die Österreichische Notariatskammer. Auf die Haftung der Österreichischen Notariatskammer sind die Bestimmungen des Amtshaftungsgesetzes anzuwenden.
-(9) Die Österreichische Notariatskammer hat auf Anfrage den Gerichten, dem registrierenden Notar oder Rechtsanwalt, den Trägern der Sozialversicherung, den Trägern der Sozialhilfe und sonstigen Entscheidungsträgern in Sozialrechtssachen (§ 22 Abs. 1 Z 3 bis 8 BPGG), einem Verein im Rahmen seiner Aufgabe nach § 4 Abs. 2 VSPBG, dem Vertreter (Bevollmächtigten), dem Vertretenen (Vollmachtgeber), dem Verfügenden und dem Widersprechenden Einsicht in das Verzeichnis zu gewähren.
+§ 140h. (1) Das „Österreichische Zentrale Vertretungsverzeichnis“ (ÖZVV) dient der Eintragung einer
+- 1. Vorsorgevollmacht,
+- 2. Vereinbarung über eine gewählte Erwachsenenvertretung,
+- 3. gesetzlichen Erwachsenenvertretung,
+- 4. Erwachsenenvertreter-Verfügung und einer
+- 5. gerichtlichen Erwachsenenvertretung.
+(2) Ebenso ist einzutragen
+- 1. die Änderung, die Kündigung, der Widerruf und die sonstige Beendigung einer Vorsorgevollmacht sowie der Eintritt und der Wegfall des Vorsorgefalls einer Vorsorgevollmacht,
+- 2. die Änderung, die Kündigung, der Widerruf und die sonstige Beendigung einer gewählten Erwachsenenvertretung,
+- 3. die Erklärung, der gesetzlichen Erwachsenenvertretung vorab zu widersprechen und der Widerruf dieser Erklärung sowie der Widerspruch gegen eine bestehende gesetzliche Erwachsenenvertretung,
+- 4. der Widerruf der Erwachsenenvertreter-Verfügung,
+- 5. die Änderung, Übertragung, Erneuerung und Beendigung einer gerichtlichen Erwachsenenvertretung und
+- 6. die Änderung von Personaldaten.
+(3) Eintragungen zur Vorsorgevollmacht, gewählten und gesetzlichen Erwachsenenvertretung sowie zur Erwachsenenvertreter-Verfügung nach Abs. 1 Z 1 bis 4 und Abs. 2 Z 1 bis 4 und 6 sind von einem Notar, Rechtsanwalt oder Erwachsenenschutzverein vorzunehmen; Eintragungen zur gerichtlichen Erwachsenenvertretung nach Abs. 1 Z 5 und Abs. 2 Z 5 und 6 sowie Eintragungen aufgrund einer gerichtlichen Entscheidung gemäß § 246 Abs. 3 Z 1 ABGB sind vom Pflegschaftsgericht vorzunehmen; Eintragungen zur Beendigung einer Vorsorgevollmacht oder Erwachsenenvertretung durch Tod des Vertreters oder der vertretenen Person sind vom Gerichtskommissär vorzunehmen.
+(4) Bei der Eintragung sind insbesondere anzugeben:
+- 1. die Bezeichnung der Eintragung nach den Abs. 1 und 2,
+- 2. das Datum der Eintragung,
+- 3. das Datum der Erklärung, Vereinbarung oder gerichtlichen Entscheidung, auf die sich die Eintragung bezieht,
+- 4. Name, Geburtsdatum und Wohnanschrift der vertretenen oder zu vertretenden Person und anderer Personen, auf die sich die Eintragung bezieht, oder andere Angaben, um diese Personen eindeutig zu bestimmen,
+- 5. Bezeichnung oder Name sowie Anschrift der eintragenden Stelle oder Person,
+- 6. der Wirkungsbereich der gesetzlichen Erwachsenenvertretung und
+- 7. der Zeitpunkt, in dem die gesetzliche oder gerichtliche Erwachsenenvertretung endet.
+(5) Die vertretene oder zu vertretende Person oder die Person, die als Bevollmächtigter oder Erwachsenenvertreter eingetragen werden will, hat das Vorliegen der Voraussetzungen für die Eintragung nach dem sechsten Hauptstück des ersten Teils des ABGB zu bescheinigen. Darüber, dass die zu vertretende Person aufgrund ihrer durch eine psychische Krankheit oder eine vergleichbare Beeinträchtigung eingeschränkten Entscheidungsfähigkeit die vom Wirkungsbereich des Vertreters umfassten Angelegenheiten nicht selbst besorgen kann, ist ein ärztliches Zeugnis vorzulegen.
+(6) Die eintragende Stelle oder Person hat die vertretene oder zu vertretende Person, ihren Bevollmächtigten, gewählten oder gesetzlichen Erwachsenenvertreter, nicht jedoch Personen, die in einer Erwachsenenvertreter-Verfügung genannt sind, über die Folgen der Eintragung zu informieren und eine Bestätigung der Eintragung, die die Angaben des Abs. 4 enthält, auszufolgen oder zu übermitteln. Mit der Bestätigung ist eine Übersicht über die mit der Vorsorgevollmacht oder gewählten oder gesetzlichen Erwachsenenvertretung verbundenen Rechte und Pflichten auszufolgen oder zu übermitteln, insbesondere auch über die Verpflichtung, die Bestätigung nach Beendigung der Vertretungsbefugnis nicht mehr im Rechtsverkehr zu verwenden. Personen, deren Wunsch nach Eintragung abgelehnt wurde, ist dieser Umstand auf deren Verlangen zu bestätigen. Über die Eintragung eines weiteren Vertreters ist der bereits eingetragene Vertreter zu informieren.
+(7) Die eintragende Stelle oder Person hat das Gericht unverzüglich von der Eintragung einer gewählten oder gesetzlichen Erwachsenenvertretung zu verständigen und diesem eine Kopie des nach Abs. 5 vorzulegenden ärztlichen Zeugnisses, im Fall der Eintragung einer gewählten Erwachsenenvertretung überdies eine Kopie der Vereinbarung über die gewählte Erwachsenenvertretung zur Verfügung zu stellen. Außerdem ist das Pflegschaftsgericht unverzüglich von jeder Eintragung, die eine bereits bestehende gewählte oder gesetzliche Erwachsenenvertretung betrifft, zu verständigen. Auf Verlangen sind dem Pflegschaftsgericht weitere Urkunden im Zusammenhang mit der Eintragung einer Vorsorgevollmacht, gewählten oder gesetzlichen Erwachsenenvertretung (Vollmachtsurkunden, Widerrufe, Kündigungen oder Abänderungen) zur Verfügung zu stellen, soweit solche verfügbar sind.
+(8) Die Österreichische Notariatskammer hat auf Anfrage den Gerichten, der vertretenen oder zu vertretenden Person, dem Vorsorgebevollmächtigten, dem gewählten und gesetzlichen Erwachsenenvertreter, den Trägern der Sozialversicherung, den Trägern der Sozialhilfe und sonstigen Entscheidungsträgern in Sozialrechtssachen (§ 22 Abs. 1 Z 3 bis 5 BPGG) sowie aus Anlass einer Registrierung dem registrierenden Notar, Rechtsanwalt und Erwachsenenschutzverein Einsicht in das Verzeichnis zu gewähren.
 
 ## § 140i
 <!-- {"label":"§ 140i","id":"NOR40203019","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -1774,9 +1783,10 @@ anzugeben. Der registrierende Notar oder Rechtsanwalt hat den Vollmachtgeber, Ve
 (2) Zur Beaufsichtigung der Notare in ihrem ämtlichen Wirken und standesmäßigem Verhalten sind zunächst die Notariatskammern berufen.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR40190360","since":"2017-06-26","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 154","id":"NOR40192899","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 §. 154. (1) Die Notariatskammer ist verpflichtet, in die Akten, Geschäftsregister, Bücher, Verzeichnisse und Sammlungen (§§ 112 Abs. 4, 115 und 116) der Notare ihres Sprengels zur Überprüfung ihrer Geschäftstätigkeit von Zeit zu Zeit Einsicht zu nehmen (Revision). Dabei ist auch zu überwachen, ob die Notare die Bestimmungen einhalten, die der Verhinderung oder der Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dienen; die auf Unionsebene, innerstaatlicher Ebene und auf Ebene der Notare ermittelten Risiken von Geldwäscherei (§ 165 StGB) und Terrorismusfinanzierung (§ 278d StGB) sind dabei besonders zu berücksichtigen. Die Revision ist durch Kollegiumsmitglieder durchzuführen, die Notare sind und von der Notariatskammer für drei Jahre bestellt werden; diese können jedoch zu ihrer Unterstützung eine geeignete fachkundige Person beiziehen, die entweder einer beruflichen Verschwiegenheitspflicht unterliegt oder die von der Notariatskammer hiezu bestellt wurde und sich gegenüber der Notariatskammer ausdrücklich zur Einhaltung der notwendigen Verschwiegenheit über die Revisionstätigkeit verpflichtet hat.
+(1a) Im Rahmen der Aufsicht hat die Notariatskammer bei in der Liste nach § 134 Abs. 2 Z 16 eingetragenen Notaren auch die Erfüllung und Einhaltung der Voraussetzungen nach § 134a Abs. 1 Z 1 bis 6 zu prüfen. Ergibt sich dabei, dass die Voraussetzungen für die Eintragung nicht gegeben sind, so ist der Notar aus der Liste nach § 134 Abs. 2 Z 16 zu streichen.
 (2) Fällt der Notariatskammer im Rahmen der Revision oder bei anderer Gelegenheit ein Mangel auf, hat sie den Notaren eine angemessene Erinnerung zu erteilen. Ist der Mangel auf eine Standespflichtverletzung zurückzuführen, so ist nach den §§ 155 ff vorzugehen. Stößt die Notariatskammer auf Tatsachen, die mit Geldwäscherei (§ 165 StGB) oder Terrorismusfinanzierung (§ 278d StGB) zusammenhängen, so gilt insoweit auch § 36c Abs. 1.
 (3) Die Österreichische Notariatskammer hat dem Bundesminister für Justiz jährlich bis zum 31. März des Folgejahres eine nach Kammersprengeln geordnete Gesamtübersicht über anhängige und abgeschlossene Verfahren wegen Standespflichtverletzungen zu übermitteln, in denen dem Notar ein Verstoß gegen die Bestimmungen angelastet wird, die der Verhinderung oder Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) dienen. Bei den bereits abgeschlossenen Verfahren ist auch über deren Ausgang zu berichten.
 (4) Der Präsident des zuständigen Landesgerichts am Sitz der Notariatskammer ist berechtigt, wenn ein gegründetes Bedenken gegen die Ordnungsgemäßheit der Geschäftsführung eines Notars im Sprengel der Kammer entsteht, die Kammer darauf aufmerksam zu machen und, falls die Bedenken nicht innerhalb von vier Wochen beseitigt sind, selbst oder durch einen abgeordneten Richter unter Beiziehung eines von der Notariatskammer namhaft gemachten Notars die Akten des Notars zu untersuchen und je nach dem Ergebnis der Revision die notwendigen Verfügungen zu treffen. Von dem Ergebnis der Untersuchung ist der Notariatskammer Mitteilung zu machen. § 36c Abs. 1 gilt sinngemäß.
@@ -1991,13 +2001,13 @@ begeht eine Standespflichtverletzung.
 (3) Auf eine gelöschte Strafe darf nicht mehr Bedacht genommen werden.
 
 ## § 180
-<!-- {"label":"§ 180","id":"NOR40114747","since":"2010-01-01","amended_by":"BGBl. I Nr. 141/2009"} -->
+<!-- {"label":"§ 180","id":"NOR40192900","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 § 180. (1) Als mittlerweilige Vorkehrung ist die Suspension vom Amte durch das Disciplinargericht zu verhängen:
 - a) wenn der Notar im Zuge des Strafverfahrens nach der StPO verhaftet wird;
 - b) wenn die Fortsetzung seiner Amtsführung während einer Disciplinaruntersuchung oder eines Strafverfahrens nach der StPO bedenklich erscheint;
 - c) im Fall des § 30 Abs. 2;
-- d) wenn gegen den Notar ein Antrag auf Eröffnung eines Insolvenzverfahrens gestellt oder in Ansehung des Notars ein Verfahren zur Bestellung eines Sachwalters eingeleitet und auf Grund der Ergebnisse der Erstanhörung fortgesetzt wird und in diesen Fällen die Fortsetzung seiner Amtsführung wegen zu besorgender schwerer Nachteile für die Interessen der rechtsuchenden Bevölkerung oder das Ansehen des Standes bedenklich erscheint.
+- d) wenn gegen den Notar ein Antrag auf Eröffnung eines Insolvenzverfahrens gestellt oder in Ansehung des Notars ein Verfahren zur Bestellung eines gerichtlichen Erwachsenenvertreters eingeleitet und auf Grund der Ergebnisse der Erstanhörung fortgesetzt wird und in diesen Fällen die Fortsetzung seiner Amtsführung wegen zu besorgender schwerer Nachteile für die Interessen der rechtsuchenden Bevölkerung oder das Ansehen des Standes bedenklich erscheint.
 (2) Bei Gefahr am Verzuge kann in diesen Fällen der Gerichtshof erster Instanz, in dessen Sprengel sich der Amtssitz des Notars befindet, die provisorische Suspension verfügen; er hat jedoch gleichzeitig dem Disciplinargerichte die Anzeige zu erstatten, welches unverzüglich, längstens jedoch binnen acht Tagen nach erfolgter Verständigung die Suspension zu bestätigen oder aufzuheben hat.
 
 ## § 181
