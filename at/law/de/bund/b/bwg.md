@@ -2532,6 +2532,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (Anm.: Z 9 aufgehoben durch BGBl. I Nr. 184/2013)
 (Anm.: Z 10 aufgehoben durch BGBl. I Nr. 117/2015)
 - 11. die in § 73 Abs. 4 und 4a oder die gemäß einer Verordnung der FMA gemäß § 21a vorgesehenen Anzeigepflichten oder die in § 44 Abs. 1 bis 6 vorgesehenen Vorlage- und Übermittlungspflichten verletzt;
+- 12. die Vorschriften der Verordnung gemäß § 22b verletzt;
 begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
 (3) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes
 - 1. den für eine Spareinlage geltenden Jahreszinssatz nicht gemäß § 32 Abs. 6 in der Sparurkunde an auffälliger Stelle ersichtlich macht;
@@ -2579,7 +2580,8 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 15
 - 9. die Sorgfaltspflichten des § 36 verletzt;
 - 10. die Pflichten des § 39 verletzt;
 - 11. die Bestimmungen über den Deckungsstock gemäß § 216 ABGB (§§ 66 bis 68) verletzt;
-begeht eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1, 2 und 11 mit Geldstrafe bis zu 60 000 Euro, hinsichtlich der Z 3 bis 9 mit Geldstrafe bis zu 10 000 Euro und hinsichtlich der Z 10 mit Geldstrafe bis zu 5 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
+- 12. die Vorschriften der Verordnung gemäß § 22b verletzt;
+begeht eine Verwaltungsübertretung und ist von der FMA hinsichtlich der Z 1, 2, 11 und 12 mit Geldstrafe bis zu 60 000 Euro, hinsichtlich der Z 3 bis 9 mit Geldstrafe bis zu 10 000 Euro und hinsichtlich der Z 10 mit Geldstrafe bis zu 5 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
 (5c) Wer als Verantwortlicher (§ 9 VStG) einer Zweigstelle eines Finanzinstituts gemäß § 11 oder § 13
 - 1. die in §§ 74, 74a und 75 vorgesehenen Meldungen der FMA oder der Oesterreichischen Nationalbank wiederholt nicht innerhalb der vorgesehenen Fristen oder wiederholt nicht den gesetzlichen oder durch Verordnung festgelegten Formvorschriften entsprechend oder wiederholt unrichtig oder wiederholt unvollständig vorlegt;
 - 2. die in § 44 Abs. 3 bis 6 vorgesehenen Vorlage- und Übermittlungspflichten verletzt;

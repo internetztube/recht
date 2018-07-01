@@ -114,7 +114,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40205263","since":"2018-05-02","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 14","id":"NOR40205264","since":"2018-07-01","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -132,10 +132,10 @@ Tarifpost
 | (1) 1. | Erteilung einer Befugnis oder Anerkennung einer Befähigung oder sonstigen gesetzlichen Voraussetzung zur Ausübung einer Erwerbstätigkeit, sofern nicht unten besonders angeführt ……...…………………......... | 83,60 Euro, |
 | 2. | Ernennung zum Notare, Handelsmakler, Zulassung als Steuerberater oder Wirtschaftsprüfer, Eintragung als Rechtsanwalt oder Patentanwalt …… | 285,90 Euro, |
 | 3. | Verleihung der österreichischen Staatsbürgerschaft |
-| a) | in den Fällen des § 10 StbG, soweit es sich nicht um solche des § 10 Abs. 4 StbG handelt, ……………………………………………….…. | 976,80 Euro, |
-| b) | in den Fällen der §§ 10 Abs. 4, 11a Abs. 2, 11b oder 12 Abs. 2 StbG | 217,10 Euro, |
-| c) | in den Fällen der §§ 12 Abs. 1 Z 3, 17 und 25 StbG ..………… | 217,10 Euro, |
-| d) | in anderen als in lit. a bis c genannten Fällen …..……………… | 759,70 Euro, |
+| a) | in den Fällen des § 10 StbG, soweit es sich nicht um solche des § 10 Abs. 4 StbG handelt, ……………………………………………….…. | 1 115,30 Euro, |
+| b) | in den Fällen der §§ 10 Abs. 4, 11a Abs. 2, 11b oder 12 Abs. 2 StbG | 247,90 Euro, |
+| c) | in den Fällen der §§ 12 Abs. 1 Z 3, 17 und 25 StbG ..………… | 247,90 Euro, |
+| d) | in anderen als in lit. a bis c genannten Fällen …..……………… | 867,40 Euro, |
 | 4. | Bergführerbücher ………………….…………………………….…… | 16,50 Euro, |
 | 5. | Trägerlegitimationen ………………………………………………… | 14,30 Euro, |
 | 6. | Ausstellung eines Leichenpasses …………………………………….. | 83,60 Euro, |
@@ -177,7 +177,7 @@ Tarifpost
 - 5. Anmeldungen einer Sorte nach dem Sortenschutzgesetz, BGBl. Nr. 108/1993, in der jeweils geltenden Fassung.
 (3) Der erhöhten Eingabengebühr
 - a) von 80 Euro, bei Minderjährigen von 50 Euro, unterliegen Ansuchen um Erteilung eines Aufenthaltstitels. § 14 Tarifpost 8 Abs. 4 gilt sinngemäß mit der Maßgabe, dass dieser Gebietskörperschaft je Ansuchen ein Betrag von 15 Euro zusteht;
-  - b) von 110 Euro unterliegen Ansuchen um Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft; bei Minderjährigen beträgt die Gebühr 60 Euro.
+  - b) von 125,60 Euro unterliegen Ansuchen um Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft; bei Minderjährigen beträgt die Gebühr 68,50 Euro.
 (4) Werden Eingaben in mehrfacher Ausfertigung überreicht, so unterliegen die zweite und jede weitere Gleichschrift nur der einfachen Eingabengebühr.
 (5) Der Eingabengebühr unterliegen nicht
 - 1. Eingaben an die Gerichte nach Maßgabe der folgenden Bestimmungen:
