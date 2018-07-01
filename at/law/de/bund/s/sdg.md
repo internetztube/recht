@@ -21,7 +21,7 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40190418","since":"2017-01-01","amended_by":"BGBl. I Nr. 10/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40190428","since":"2018-07-01","amended_by":"BGBl. I Nr. 10/2017"} -->
 
 **II. Abschnitt**
 **Allgemein beeidete und gerichtlich zertifizierte Sachverständige**
@@ -31,7 +31,7 @@ language_status: "official"
 - 1. in der Person des Bewerbers
   - a) Sachkunde und Kenntnisse über die wichtigsten Vorschriften des Verfahrensrechts, über das Sachverständigenwesen, über die Befundaufnahme sowie über den Aufbau eines schlüssigen und nachvollziehbaren Gutachtens,
   - b) zehnjährige, möglichst berufliche Tätigkeit in verantwortlicher Stellung auf dem bestimmten oder einem verwandten Fachgebiet unmittelbar vor der Eintragung; eine fünfjährige Tätigkeit solcher Art genügt, wenn der Bewerber als Berufsvorbildung ein entsprechendes Hochschulstudium oder Studium an einer berufsbildenden höheren Schule erfolgreich abgeschlossen hat,
-  - c) volle Geschäftsfähigkeit,
+  - c) Geschäftsfähigkeit in allen Belangen und Nichtbestehen einer aufrechten gesetzlichen Vertretung im Sinn des § 1034 ABGB,
   - d) persönliche Eignung für die mit der Ausübung der Tätigkeit des Sachverständigen verbundenen Aufgaben,
   - e) Vertrauenswürdigkeit,
   - f) österreichische Staatsbürgerschaft oder die Staatsangehörigkeit eines Mitgliedstaats der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den europäischen Wirtschaftsraum sowie der Schweizerischen Eidgenossenschaft,
