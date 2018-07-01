@@ -65,7 +65,7 @@ language_status: "official"
 - (6) Die Tierärztekammer kann ausländischen Behörden Auskünfte über anhängige, noch nicht rechtskräftig abgeschlossene, die tierärztliche Berufsausübung betreffende Verfahren erteilen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40141822","since":"2012-08-15"} -->
+<!-- {"label":"§ 5","id":"NOR40205203","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Informationsrechte**
 § 5. (1) Die Staatsanwaltschaften sind verpflichtet, die Tierärztekammer
@@ -74,7 +74,7 @@ language_status: "official"
 Die Tierärztekammer ist zur umgehenden Weiterleitung an die Disziplinaranwältin bzw. den Disziplinaranwalt verpflichtet.
 (2) Die Gerichte sind verpflichtet, die Tierärztekammer
 - 1. von der Beendigung eines Hauptverfahrens nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631, gegen ein Kammermitglied zu verständigen und ihr eine Ausfertigung des rechtskräftigen Urteils zu übermitteln;
-- 2. von der Einleitung, der Fortsetzung und dem Ausgang von Verfahren über die Bestellung eines Sachwalters für ein Kammermitglied zu verständigen und ihr unverzüglich eine Ausfertigung des rechtskräftigen Beschlusses zu übermitteln.
+- 2. von der Bestellung einer gerichtlichen Erwachsenenvertretung und die Eintragung einer gewählten oder gesetzlichen Erwachsenenvertretung in das Österreichische Zentrale Vertretungsverzeichnis zu verständigen.
 Die Tierärztekammer ist verpflichtet, die rechtskräftigen Urteile im Sinne der Z 1 umgehend an die Disziplinaranwältin bzw. den Disziplinaranwalt weiterzuleiten.
 (3) Die Verwaltungsbehörden sind, soweit es sich um im Zusammenhang mit der tierärztlichen Berufsausübung stehende Verwaltungsübertretungen handelt, verpflichtet, die Tierärztekammer von der Einleitung und Beendigung eines Verwaltungsstrafverfahrens gegen ein Kammermitglied zu verständigen und ihr eine Ausfertigung des rechtskräftigen Straferkenntnisses zu übersenden. Die Tierärztekammer ist zur umgehenden Weiterleitung an die Disziplinaranwältin bzw. an den Disziplinaranwalt verpflichtet.
 
