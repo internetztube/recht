@@ -134,11 +134,11 @@ zu dokumentieren.
 - 2. die Offenbarung des Geheimnisses für die nationale Sicherheit, die öffentliche Ruhe und Ordnung, das wirtschaftliche Wohl des Landes, die Verteidigung der Ordnung und zur Verhinderung von strafbaren Handlungen, zum Schutz der Gesundheit und der Moral oder zum Schutz der Rechte und Freiheiten anderer notwendig ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40078475","since":"2006-06-24","amended_by":"BGBl. I Nr. 90/2006"} -->
+<!-- {"label":"§ 9","id":"NOR40204897","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Berufsberechtigung**
 § 9. (1) Zur Ausübung des kardiotechnischen Dienstes sind Personen berechtigt, die
-- 1. eigenberechtigt sind,
+- 1. handlungsfähig in allen Belangen im Hinblick auf die Berufsausübung sind,
 - 2. die für die Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung und Vertrauenswürdigkeit besitzen,
 - 3. einen Qualifikationsnachweis (§§ 10 bis 12) erbringen,
 - 4. über die für die Berufsausübung erforderlichen Sprachkenntnisse verfügen und
@@ -235,7 +235,7 @@ gelten die Regelungen des 2. Abschnittes über die Ausbildung für die Angehöri
 § 15. Eine Berufsausübung im kardiotechnischen Dienst darf nur im Rahmen eines Dienstverhältnisses zu Trägern einer Krankenanstalt erfolgen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40179721","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 16","id":"NOR40204898","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Entziehung der Berufsberechtigung**
 § 16. (1) Der Bundesminister für Arbeit, Gesundheit und Soziales hat nach Anhörung des Kardiotechnikerbeirates die Berechtigung zur Berufsausübung zu entziehen, wenn die Voraussetzungen gemäß § 9 Abs. 1 bereits anfänglich nicht gegeben waren oder weggefallen sind.
@@ -249,6 +249,16 @@ einzuziehen und der Betreffende aus der Kardiotechnikerliste zu streichen.
 - 2. gegen die Wiederaufnahme der Berufsausübung keine Bedenken bestehen,
 ist die Berufsberechtigung auf Antrag der Person, der die Berufsberechtigung gemäß Abs. 1 entzogen wurde, durch den Bundesminister für Arbeit, Gesundheit und Soziales wieder zu erteilen. Die eingezogenen Urkunden sind wieder auszufolgen und der Betreffende in die Kardiotechnikerliste einzutragen.
 (4) Der Bundesminister für Gesundheit hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiedererteilung gemäß Abs. 3 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+(5) Im Falle eines Strafverfahrens gegen einen Berufsangehörigen haben
+- 1. die Staatsanwaltschaften über den Beginn und die Beendigung des Ermittlungsverfahrens und
+- 2. die Strafgerichte über
+  - a) die Verhängung und Aufhebung der Untersuchungshaft sowie
+  - b) die Beendigung eines Hauptverfahrens nach der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, unter Anschluss der das Verfahren abschließenden Entscheidung
+den Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu verständigen.
+(6) Die Gerichte sind verpflichtet, den Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz über
+- 1. die Bestellung einer gerichtlichen Erwachsenenvertretung und
+- 2. die Eintragung einer gewählten oder gesetzlichen Erwachsenenvertretung in das Österreichische Zentrale Vertretungsverzeichnis
+für einen Berufsangehörigen zu verständigen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40097310","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
