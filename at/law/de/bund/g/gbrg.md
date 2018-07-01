@@ -154,7 +154,8 @@ mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizer
 (4) Die Auskunftspflicht gemäß Abs. 3 umfasst Informationen betreffend Personen,
 - 1. die in das Gesundheitsberuferegister eingetragen sind oder waren, insbesondere ob die Berufsberechtigung entzogen wurde bzw. ruht, und
 - 2. die in Österreich einen Gesundheitsberuf gemäß § 1 Abs. 2 ausüben und in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft vorübergehend gesundheitsberufliche Dienstleistungen erbringen wollen, über die Rechtmäßigkeit der Berufsausübung des/der Berufsangehörigen in Österreich sowie über die Tatsache, dass keine berufsbezogenen strafrechtlichen Sanktionen vorliegen.
-(5) Die Registrierungsbehörden haben die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung bzw. die Wiedererteilung der Berufsberechtigung von Angehörigen eines Gesundheitsberufs gemäß § 1 Abs. 2 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten, der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+(5) Die Gesundheit Österreich GmbH hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung bzw. die Wiedererteilung der Berufsberechtigung von Angehörigen eines Gesundheitsberufs gemäß § 1 Abs. 2 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten, der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+(6) Hinsichtlich der Verarbeitung personenbezogener Daten im Rahmen der Abs. 1 bis 5 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 DSGVO ausgeschlossen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40186853","since":"2017-01-01"} -->
@@ -213,6 +214,38 @@ Für jedes Mitglied ist ein stellvertretendes Mitglied zu nominieren.
 - 2. Beratung und Empfehlung über grundsätzliche Fragen der Registrierung sowie der Registerführung einschließlich der Qualitätssicherung,
 - 3. Beratung und Empfehlungen hinsichtlich der Steigerung der Akzeptanz und der generellen Ausrichtung der Registrierung,
 - 4. Empfehlungen über die Weiterentwicklung der Registrierung.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40203404","since":"2018-07-01","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+**4. Abschnitt**
+**Eintragung in das Gesundheitsberuferegister**
+**Eintragung**
+§ 15. (1) Personen, die einen Gesundheitsberuf gemäß § 1 Abs. 2 in Österreich auszuüben beabsichtigen und die in den jeweiligen berufsrechtlichen Bestimmungen normierten Voraussetzungen für die Berufsausübung erfüllen, haben vor Aufnahme ihrer beruflichen Tätigkeit bei der gemäß § 4 zuständigen Registrierungsbehörde die Aufnahme in das Gesundheitsberuferegister mittels eines von den Registrierungsbehörden zur Verfügung zu stellenden Formulars zu beantragen. Für Angehörige der Pflegeassistenz und der Pflegefachassistenz sowie Absolventen/-innen einer Schule für Gesundheits- und Krankenpflege ist der Antrag jedenfalls bei der Bundesarbeitskammer einzubringen und von dieser zu bearbeiten.
+(1a) Folgende Personal- und Ausbildungsnachweise sind vorzulegen:
+- 1. Nachweis der Identität,
+- 2. Nachweis der Staatsangehörigkeit,
+- 3. Nachweis des Hauptwohnsitzes bzw. gewöhnlichen Aufenthalts,
+- 4. Qualifikationsnachweis entsprechend den berufsrechtlichen Vorschriften,
+- 5. Nachweis der Vertrauenswürdigkeit (Abs. 3),
+- 6. Nachweis der gesundheitlichen Eignung (Abs. 4) und
+- 7. erforderlichenfalls Nachweis über die Kenntnisse der deutschen Sprache (Abs. 5).
+Sofern die Nachweise nicht in deutscher Sprache ausgestellt sind, sind diese auch in Übersetzung durch eine/n gerichtlich beeidete/n Übersetzer/in vorzulegen. Die Registrierungsbehörden haben die vorgelegten Nachweise zu dokumentieren.
+(2) Der Antrag gemäß Abs. 1 kann eigenhändig unterschrieben persönlich oder im Rahmen eines Onlineverfahrens mittels elektronischer Signatur eingebracht werden.
+(3) Zum Nachweis der Vertrauenswürdigkeit sind
+- 1. eine Strafregisterbescheinigung oder ein vergleichbarer Nachweis und
+- 2. eine Disziplinarstrafregisterbescheinigung oder ein vergleichbarer Nachweis, sofern dies die Rechts- und Verwaltungsvorschriften des Heimat- oder Herkunftsstaats vorsehen,
+jenes oder jener Staaten, in dem bzw. in denen sich der Berufsangehörige in den letzten fünf Jahren jeweils mehr als sechs Monate aufgehalten hat, vorzulegen. Die Nachweise dürfen zum Zeitpunkt des Antrags nicht älter als drei Monate sein.
+(4) Zum Nachweis der gesundheitlichen Eignung ist ein ärztliches Zeugnis vorzulegen, das zum Zeitpunkt des Antrags nicht älter als drei Monate sein darf.
+(5) Sofern sich die für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache nicht aus den vorgelegten Personal- und Ausbildungsnachweisen oder dem Lebens- und Berufsweg ergeben, sind die Sprachkenntnisse, insbesondere durch Bestätigungen bzw. Zeugnisse über die Absolvierung von Sprachkursen, nachzuweisen.
+(6) Die Nachweise gemäß Abs. 1a Z 4 bis 7 sind bei persönlicher Einbringung des Antrages im Original oder in beglaubigter Abschrift vorzulegen. Im Rahmen des Onlineverfahrens sind diese Nachweise nur dann im Original oder in beglaubigter Kopie nach Aufforderung der Registrierungsbehörde vorzulegen, wenn Zweifel an der Echtheit der Urkunden bestehen. Darüber hinaus ist die Vorlage des Qualifikationsnachweises im Original oder in beglaubigter Kopie nicht erforderlich, sofern
+- 1. der Qualifikationsnachweis gemäß § 15 Abs. 8 zweiter Satz der Gesundheit Österreich GmbH übermittelt wurde, oder
+- 2. der Qualifikationsnachweis im Rahmen eines EWR-Anerkennungsverfahrens oder Berufszulassungsverfahrens durch den/die Bundesminister/in für Gesundheit und Frauen geprüft worden ist, oder
+- 3. es sich um einen Qualifikationsnachweis handelt, der im Bildungsstandregister gemäß Bildungsdokumentationsgesetz, BGBl. I Nr. 12/2002, enthalten ist und der über die technische Infrastruktur des/der Bundesminister/in für Gesundheit und Frauen im Wege der elektronischen Einsicht überprüft werden kann. Entsprechende Auskünfte sind bei mit Zustimmung des/der Antragstellers/-in durch die Bundesanstalt „Statistik Österreich“ mittels Webservice zu erteilen.
+(7) Die Vorlage des Nachweises des Hauptwohnsitzes bzw. gewöhnlichen Aufenthalts kann durch eine Abfrage des Zentralen Melderegisters durch die Registrierungsbehörde ersetzt werden. Der/Die Bundesminister/in für Inneres ist ermächtigt, den Registrierungsbehörden, ausschließlich zum Zweck der Registrierung über die technische Infrastruktur des/der Bundesminister/in für Gesundheit und Frauen auf deren Verlangen eine Abfrage gemäß § 16a Abs. 4 Meldegesetz, BGBl. Nr. 9/1992, auf das Zentrale Melderegister zu eröffnen.
+(8) Die Vorlage der Nachweise gemäß Abs. 1a Z 2 und 5 kann entfallen, sofern dies durch eine Abfrage auf innerstaatliche Register möglich ist. Weiters können Träger von Ausbildungseinrichtungen für Gesundheitsberufe gemäß § 1 Abs. 2 mit Einwilligung der Absolventen/-innen Nachweise über abgeschlossene Ausbildungen, die Voraussetzung zur Erlangung der jeweiligen Berufsberechtigung sind, auf elektronischem Weg der Gesundheit Österreich GmbH übermitteln. Der/Die Bundesminister/in für Gesundheit und Frauen kann nähere Vorschriften über die technischen Anforderungen an die Übermittlung festlegen. Die Vorlage des Nachweises gemäß Abs. 1a Z 4 entfällt in diesem Fall.
+(9) Die Registrierungsbehörde hat unverzüglich den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen, und den Antrag ohne unnötigen Aufschub, spätestens innerhalb von drei Monaten nach vollständiger Vorlage der Unterlagen, zu erledigen.
+(10) Erfüllt die betreffende Person die Erfordernisse gemäß Abs. 1 bis 2, ist sie von der Registrierungsbehörde in das Gesundheitsberuferegister einzutragen. Die berufliche Tätigkeit darf bereits mit Antragstellung und Vorlage der vollständigen Unterlagen gemäß Abs. 1a aufgenommen werden. Personen, die ihre Berufstätigkeit unmittelbar nach dem erfolgreichen Abschluss ihrer Ausbildung aufnehmen wollen, können ihren Qualifikationsnachweis binnen einer Woche nachreichen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40192685","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2017"} -->
@@ -302,6 +335,14 @@ In diesem Fall hat die Registrierungsbehörde die Berufseinstellung mit Bescheid
 **Ruhen der Registrierung**
 § 24. (1) Die Berufsberechtigung von Berufsangehörigen ruht, solange durch den/die Berufsangehörige keine Verlängerung der Registrierung im Rahmen der Toleranzfrist erfolgt.
 (2) Das Ruhen der Berufsberechtigung gemäß Abs. 1 ist im Gesundheitsberuferegister zu vermerken.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40203405","since":"2018-07-01","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+**Streichung bei Entziehung der Berufsberechtigung**
+§ 25. (1) Die Gesundheit Österreich GmbH hat Berufsangehörige, denen die Berechtigung zur Berufsausübung entsprechend den berufsrechtlichen Vorschriften entzogen wurde, aus dem Gesundheitsberuferegister zu streichen und die Registrierungsbehörde sowie den/die Dienstgeber darüber zu informieren.
+(2) Anlässlich der Streichung aus dem Gesundheitsberuferegister ist der Berufsausweis durch die Registrierungsbehörde einzuziehen.
+(3) Eine Person, der die Berechtigung zur Berufsausübung entzogen wurde, kann neuerlich die Eintragung in das Gesundheitsberuferegister beantragen, sofern nach den berufsrechtlichen Vorschriften die Berufsberechtigung wieder erteilt wurde.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40203406","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
