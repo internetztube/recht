@@ -630,6 +630,9 @@ Müßte der Exekutionstitel im Ausland erwirkt oder müßten die angeführten Ex
 ## § 104
 <!-- {"label":"§ 104","id":"NOR40192913","since":"2018-07-01"} -->
 
+**Dritter Abschnitt**
+**Sondervorschriften für Österreich**
+**B. Ergänzungsvorschriften**
 **§ 104**
 § 43 Abs. 2 Satz 2 gilt für den Fall, daß die Todeserklärung durch gerichtlichen Beschluß aufgehoben oder berichtigt wird.
 
