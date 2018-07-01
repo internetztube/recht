@@ -123,13 +123,13 @@ sind, mit Bescheid die Berechtigung zur Führung des Berufstitels „Primarius�
 ist verboten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40179798","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 6","id":"NOR40204915","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **3. Abschnitt**
 **Berufsberechtigung**
 **Erfordernisse der Berufsausübung**
 § 6. (1) Zur selbständigen Ausübung des zahnärztlichen Berufs sind Personen berechtigt, die folgende Erfordernisse erfüllen:
-- 1. die Eigenberechtigung,
+- 1. die Handlungsfähigkeit in allen Belangen im Hinblick auf die Berufsausübung,
 - 2. die zur Ausübung des zahnärztlichen Berufs erforderliche Vertrauenswürdigkeit,
 - 3. die zur Ausübung des zahnärztlichen Berufs erforderliche gesundheitliche Eignung,
 - 4. die zur Ausübung des zahnärztlichen Berufs erforderlichen Kenntnisse der deutschen Sprache,
@@ -718,25 +718,25 @@ zulässig.
 (5) Die Österreichische Zahnärztekammer hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiederanmeldung gemäß Abs. 4 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten, der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40179803","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 46","id":"NOR40204916","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Vorläufige Untersagung der Berufsausübung**
-§ 46. (1) Der Landeshauptmann hat Angehörigen des zahnärztlichen Berufs, gegen die
-- 1. ein Verfahren über die Bestellung eines Sachwalters nach § 273 allgemeines bürgerliches Gesetzbuch (ABGB), JGS Nr. 946/1811, eingeleitet und nach § 238 Außerstreitgesetz, RGBl. Nr. 208/1854, fortgesetzt oder
-- 2. ein Strafverfahren wegen grober Verfehlungen bei Ausübung des zahnärztlichen Berufs, die mit gerichtlicher Strafe oder Verwaltungsstrafe bedroht sind, eingeleitet
+§ 46. (1) Der Landeshauptmann hat Angehörigen des zahnärztlichen Berufs,
+- 1. für die eine (einstweilige) gerichtliche Erwachsenenvertretung gemäß § 271 Allgemeines bürgerliches Gesetzbuch (ABGB), JGS Nr. 946/1811, bestellt oder
+- 2. gegen die ein Strafverfahren wegen grober Verfehlungen bei Ausübung des zahnärztlichen Berufs, die mit gerichtlicher Strafe oder Verwaltungsstrafe bedroht sind, eingeleitet
 worden ist, die Ausübung des zahnärztlichen Berufs bis zum rechtskräftigen Abschluss des Verfahrens gemäß Z 1 oder 2 zu untersagen, sofern es das öffentliche Wohl erfordert und Gefahr in Verzug ist.
 (2) Der Landeshauptmann hat Angehörigen des zahnärztlichen Berufs, die
-- 1. wegen einer psychischen Krankheit oder Störung oder
+- 1. wegen einer psychischen Krankheit oder einer vergleichbaren Beeinträchtigung ihrer Entscheidungsfähigkeit oder
 - 2. wegen gewohnheitsmäßigen Missbrauchs von Alkohol oder von Suchtmitteln
 zur Ausübung des zahnärztlichen Berufs nicht fähig sind, bei Gefahr in Verzug die Ausübung des zahnärztlichen Berufs bis zur Höchstdauer von sechs Wochen zu untersagen. Die Untersagung kann um bis zu weitere sechs Wochen, längstens bis zum Abschluss des Verfahrens betreffend die Entziehung der Berufsberechtigung (§ 45), verlängert werden.
 (3) Über eine Untersagung gemäß Abs. 2 hat der Landeshauptmann unverzüglich
-- 1. das nach § 109 Jurisdiktionsnorm, RGBl. Nr. 111/1895, zuständige Bezirksgericht wegen allfälliger Einleitung eines Verfahrens über die Bestellung eines/einer Sachwalters/Sachwalterin nach § 273 ABGB bzw.
+- 1. das nach § 109 Jurisdiktionsnorm, RGBl. Nr. 111/1895, zuständige Bezirksgericht wegen allfälliger Einleitung eines Verfahrens über die Bestellung einer gerichtlichen Erwachsenenvertretung gemäß § 271 ABGB bzw.
 - 2. die Staatsanwaltschaft beim zuständigen Landesgericht wegen allfälliger Einleitung eines Strafverfahrens
 in Kenntnis zu setzen.
-(4) Die Gerichte sind verpflichtet, dem Landeshauptmann sowie der Österreichischen Zahnärztekammer
-- 1. die Einleitung, Fortsetzung und den Ausgang von Verfahren über die Bestellung eines/einer Sachwalters/Sachwalterin sowie
-- 2. die Beendigung eines Hauptverfahrens nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631,
-unverzüglich bekanntzugeben, soweit Angehörige des zahnärztlichen Berufs hievon betroffen sind. Gleiches gilt für die Staatsanwaltschaften in Bezug auf die Einleitung und Beendigung eines Ermittlungsverfahrens gegen einen/eine Angehörigen/Angehörige des zahnärztlichen Berufs als Beschuldigten/Beschuldigte (§ 48 Abs. 1 Z 1 StPO).
+(4) Die Gerichte sind verpflichtet, den/die Landeshauptmann/Landeshauptfrau sowie die Österreichische Zahnärztekammer über
+- 1. die Bestellung einer gerichtlichen Erwachsenenvertretung und die Eintragung einer gewählten oder gesetzlichen Erwachsenenvertretung in das Österreichische Zentrale Vertretungsverzeichnis sowie
+- 2. die Verhängung und Aufhebung der Untersuchungshaft sowie die Beendigung eines Hauptverfahrens nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975, unter Anschluss der das Verfahren abschließenden Entscheidung
+betreffend einen/eine Angehörigen/Angehörige des zahnärztlichen Berufs unverzüglich zu verständigen. Gleiches gilt für die Staatsanwaltschaften in Bezug auf den Beginn und die Beendigung des Ermittlungsverfahrens gegen einen/eine Angehörigen/Angehörige des zahnärztlichen Berufs als Beschuldigten/Beschuldigte (§ 48 Abs. 1 Z 2 StPO).
 (5) Vor einer Untersagung gemäß Abs. 1 oder 2 ist die Österreichische Zahnärztekammer und bei Angehörigen des zahnärztlichen Berufs, die ihren Beruf im Rahmen eines Dienstverhältnisses ausüben, auch die vorgesetzte Dienststelle zu hören. Die Untersagung ist der Österreichischen Zahnärztekammer sowie dem/der Dienstgeber/Dienstgeberin in jedem Falle mitzuteilen.
 (6) Gegen eine Untersagung gemäß Abs. 1 oder 2 steht dem/der Betroffenen sowie der Österreichischen Zahnärztekammer die Beschwerde an das Verwaltungsgericht des Landes offen. Die Beschwerde hat keine aufschiebende Wirkung.
 (7) Der/Die Landeshauptmann/Landeshauptfrau hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die vorläufige Untersagung gemäß Abs. 1 und 2 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach der Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten, der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
@@ -1011,11 +1011,12 @@ erfolgen.
 (2) Angehörige der Zahnärztlichen Assistenz sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet. § 21 Abs. 2 ist anzuwenden.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40135618","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 76","id":"NOR40204917","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Berufsberechtigung**
 § 76. (1) Zur Ausübung der Zahnärztlichen Assistenz sind Personen berechtigt, die folgende Erfordernisse erfüllen:
 - 1. die für die Berufsausübung erforderliche gesundheitliche Eignung,
+- 1a. die Handlungsfähigkeit in allen Belangen im Hinblick auf die Berufsausübung,
 - 2. die für die Berufsausübung erforderliche Vertrauenswürdigkeit,
 - 3. die für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache und
 - 4. einen Qualifikationsnachweis gemäß §§ 77 f.
@@ -1044,7 +1045,7 @@ erfolgen.
 (5) Der/Die Bundesminister/Bundesministerin für Gesundheit hat nähere Bestimmungen über die Anerkennung gemäß Abs. 1 bis 4 durch Verordnung festzulegen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40179807","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 79","id":"NOR40204918","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Entziehung der Berufsberechtigung**
 § 79. (1) Die Berechtigung zur Berufsausübung der Zahnärztlichen Assistenz ist durch die nach dem Hauptwohnsitz des/der Betroffenen zuständigen Bezirksverwaltungsbehörde zu entziehen, wenn eine der Voraussetzungen gemäß § 76 bereits anfänglich nicht gegeben war oder weggefallen ist.
@@ -1053,6 +1054,16 @@ erfolgen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 80/2013)
 (5) Dem Bundesministerium für Gesundheit sind Bescheide gemäß Abs. 1 und 3, dem/der Dienstgeber/Dienstgeberin des/der Betroffenen sind Bescheide gemäß Abs. 1 nachrichtlich zur Kenntnis zu bringen.
 (6) Der/Die Bundesminister/Bundesministerin für Gesundheit hat die zuständigen Behörden der anderen EWR-Vertragsstaaten über die Entziehung der Berufsberechtigung gemäß Abs. 1 bzw. über die Wiedererteilung gemäß Abs. 3 im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten, der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
+(7) Im Falle eines Strafverfahrens gegen einen/eine Berufsangehörigen/Berufsangehörige haben
+- 1. die Staatsanwaltschaften über den Beginn und die Beendigung des Ermittlungsverfahrens und
+- 2. die Strafgerichte über
+  - a) die Verhängung und Aufhebung der Untersuchungshaft sowie
+  - b) die Beendigung eines Hauptverfahrens nach der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, unter Anschluss der das Verfahren abschließenden Entscheidung
+die gemäß Abs. 1 zuständige Bezirksverwaltungsbehörde zu verständigen.
+(8) Die Gerichte sind verpflichtet, die gemäß Abs. 1 zuständige Bezirksverwaltungsbehörde über
+- 1. die Bestellung einer gerichtlichen Erwachsenenvertretung und
+- 2. die Eintragung einer gewählten oder gesetzlichen Erwachsenenvertretung in das Österreichische Zentrale Vertretungsverzeichnis
+für einen/eine Berufsangehörigen/Berufsangehörige zu verständigen.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40135622","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
