@@ -163,14 +163,14 @@ vorzusehen.
 § 11. Der Bundesminister (Die Bundesministerin) für Gesundheit, Familie und Jugend hat erforderlichenfalls nähere Bestimmungen über die Kompetenzen, die im Rahmen der Ausbildung für die mitverantwortliche und eigenverantwortliche Berufsausübung der Musiktherapie erworben werden müssen, einschließlich der Mindestanforderungen an die Ausbildungen, durch Verordnung festzulegen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40179918","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 12","id":"NOR40205095","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **4. Abschnitt**
 **Berufsberechtigung**
 **Voraussetzungen für die eigenverantwortliche Berufsausübung der Musiktherapie**
 § 12. (1) Zur eigenverantwortlichen Berufsausübung der Musiktherapie bedarf es des Nachweises der Erfüllung der nachfolgend angeführten allgemeinen und besonderen Voraussetzungen sowie der Eintragung in die Musiktherapeutenliste, erforderlichenfalls nach Anhörung von Sachverständigen.
 (2) Allgemeine Voraussetzungen im Sinne des Abs. 1 sind
-- 1. die Eigenberechtigung,
+- 1. die Handlungsfähigkeit in allen Belangen im Hinblick auf die Berufsausübung,
 - 2. die zur Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung,
 - 3. die zur Erfüllung der Berufspflichten erforderliche Vertrauenswürdigkeit,
 - 4. die für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache.
@@ -182,12 +182,12 @@ vorzusehen.
   - c) ein Diplom über eine absolvierte musiktherapeutische Ausbildung an einer in- oder ausländischen postsekundären Bildungseinrichtung, sofern diese von einer österreichischen Universität oder österreichischen Fachhochschule, die eine Ausbildung für die eigenverantwortliche Berufsausübung der Musiktherapie anbietet, als dieser gleichwertig anerkannt wurde.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40179904","since":"2016-02-27","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 13","id":"NOR40205096","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Voraussetzungen für die mitverantwortliche Berufsausübung der Musiktherapie**
 § 13. (1) Zur mitverantwortlichen Berufsausübung der Musiktherapie bedarf es des Nachweises der Erfüllung der nachfolgend angeführten allgemeinen und besonderen Voraussetzungen sowie der Eintragung in die Musiktherapeutenliste, erforderlichenfalls nach Anhörung von Sachverständigen.
 (2) Allgemeine Voraussetzungen im Sinne des Abs. 1 sind:
-- 1. die Eigenberechtigung,
+- 1. die Handlungsfähigkeit in allen Belangen im Hinblick auf die Berufsausübung,
 - 2. die zur Erfüllung der Berufspflichten erforderliche gesundheitliche Eignung,
 - 3. die zur Erfüllung der Berufspflichten erforderliche Vertrauenswürdigkeit,
 - 4. die für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache.
@@ -346,16 +346,16 @@ Sofern eine vorherige Anzeige aus Gründen der Dringlichkeit, insbesondere im Fa
 (6) Die Beweislast für die Glaubhaftmachung des Bestehens der Vertrauenswürdigkeit trägt der Musiktherapeut (die Musiktherapeutin).
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40179908","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 18","id":"NOR40205097","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Informationspflichten**
-§ 18. (1) Die in den Abs. 2 bis 5 geregelten Informationspflichten gelten für jene Fälle, in denen Musiktherapeuten (Musiktherapeutinnen) von einer Sachwalterschaft (potenziell) betroffene Personen, Beschuldigte oder Angeklagte sind.
-(2) Die Gerichte sind verpflichtet, den Bundesminister (die Bundesministerin) für Gesundheit, Familie und Jugend über die Bestellung eines Sachwalters (einer Sachwalterin), unverzüglich zu verständigen.
-(3) Die Staatsanwaltschaften sind verpflichtet, den Bundesminister (die Bundesministerin) für Gesundheit, Familie und Jugend
-- 1. von der Einleitung und Beendigung eines Ermittlungsverfahrens, soweit ein Zusammenhang mit der Berufsausübung der Musiktherapie besteht, und
-- 2. von der Verhängung und Aufhebung der Untersuchungshaft
-unverzüglich zu verständigen.
-(4) Die Strafgerichte sind verpflichtet, den Bundesminister (die Bundesministerin) für Gesundheit, Familie und Jugend von der Beendigung des Hauptverfahrens gemäß der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975, unverzüglich zu verständigen.
+§ 18. (1) Die in den Abs. 2 bis 5 geregelten Informationspflichten gelten für jene Fälle, in denen Musiktherapeuten (Musiktherapeutinnen) von einer Erwachsenenvertretung (potenziell) betroffene Personen, Beschuldigte oder Angeklagte sind.
+(2) Die Gerichte sind verpflichtet, den Bundesminister (die Bundesministerin) für Gesundheit, Familie und Jugend über die Bestellung einer gerichtlichen Erwachsenenvertretung und die Eintragung einer gewählten oder gesetzlichen Erwachsenenvertretung in das Österreichische Zentrale Vertretungsverzeichnis, unverzüglich zu verständigen.
+(3) Die Staatsanwaltschaften haben den Bundesminister (die Bundesministerin) für Arbeit, Soziales, Gesundheit und Konsumentenschutz über den Beginn und die Beendigung eines Ermittlungsverfahrens, soweit ein Zusammenhang mit der Ausübung der Musiktherapie besteht, unverzüglich zu verständigen.
+(4) Die Strafgerichte haben den Bundesminister (die Bundesministerin) für Arbeit, Soziales, Gesundheit und Konsumentenschutz über
+- 1. die Verhängung und Aufhebung der Untersuchungshaft sowie
+- 2. die Beendigung eines Hauptverfahrens nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975, unter Anschluss der das Verfahren abschließenden Entscheidung
+betreffend einen Musiktherapeuten (eine Musiktherapeutin) unverzüglich zu verständigen.
 (5) Die Verwaltungsbehörden sind verpflichtet, soweit es sich um Verwaltungsübertretungen im Zusammenhang mit der Berufsausübung der Musiktherapie handelt, den Bundesminister (die Bundesministerin) für Gesundheit, Familie und Jugend von der Einleitung und Beendigung eines Strafverfahrens unverzüglich zu verständigen und ihm (ihr) eine Ausfertigung des rechtskräftigen Straferkenntnisses zu übersenden. Die Verwaltungsbehörden sind verpflichtet, diese Anzeigen auch der vorgesetzten Dienststelle des Musiktherapeuten (der Musiktherapeutin) zu erstatten, sofern dieser (diese) die Musiktherapie im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts ausübt.
 (6) Die Behörden, gesetzlichen beruflichen Vertretungen sowie die Träger der Sozialversicherung haben innerhalb ihres Wirkungsbereiches dem Bundesminister (der Bundesministerin) für Gesundheit, Familie und Jugend auf sein (ihr) Verlangen die zur Erfüllung seiner (ihrer) Obliegenheiten erforderlichen Auskünfte zu erteilen und den Bundesminister (die Bundesministerin) für Gesundheit, Familie und Jugend bei der Erfüllung seiner (ihrer) Aufgaben nach diesem Bundesgesetz zu unterstützen.
 (7) Der Bundesminister (Die Bundesministerin) für Gesundheit hat auf Anfrage der zuständigen Behörden anderer Mitgliedstaaten der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft Informationen betreffend Berufsangehörige, die in Österreich in die Musiktherapeutenliste eingetragen sind oder waren, insbesondere über das Vorliegen von strafrechtlichen oder verwaltungsstrafrechtlichen Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die Berufsausübung der Musiktherapie auswirken könnten, gemäß der Richtlinie 2011/24/EU insbesondere im Wege des Binnenmarktinformationssystems (IMI) gemäß der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zu erteilen.
@@ -488,14 +488,14 @@ zu führen.
 (4) Jede Bezeichnung, die geeignet ist, die Berechtigung zur eigenverantwortlichen oder mitverantwortlichen Berufsausübung der Musiktherapie vorzutäuschen, ist untersagt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40099610","since":"2009-07-01"} -->
+<!-- {"label":"§ 27","id":"NOR40205098","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Berufsausübung nach bestem Wissen und Gewissen**
 § 27. (1) Musiktherapeuten (Musiktherapeutinnen) haben ihren Beruf mit musiktherapeutisch-wissenschaftlichen Methoden nach bestem Wissen und Gewissen und unter Beachtung der Entwicklung der Erkenntnisse der Wissenschaft auszuüben. Sie haben das Wohl der Kranken und den Schutz der Gesunden unter Einhaltung der bestehenden Vorschriften zu wahren.
 (2) Musiktherapeuten (Musiktherapeutinnen) haben ihren Beruf persönlich und unmittelbar, allenfalls in Zusammenarbeit mit Vertretern (Vertreterinnen) ihrer oder einer anderen Wissenschaft oder Berufes, auszuüben. Sie können sich jedoch Hilfspersonen, insbesondere Studierender der Musiktherapie, bedienen, wenn diese nach ihren genauen Anordnungen und unter ihrer Aufsicht handeln.
 (3) Musiktherapeuten (Musiktherapeutinnen) haben sich bei der Berufsausübung auf jene musiktherapeutischen Arbeitsgebiete und Behandlungsmethoden zu beschränken, auf (in) denen sie nachweislich ausreichende Kenntnisse und Erfahrungen erworben haben.
-(4) Musiktherapeuten (Musiktherapeutinnen) dürfen eine Person nur mit deren Einwilligung oder erforderlichenfalls mit Einwilligung (Zustimmung) deren gesetzlichen Vertreters (Vertreterin) oder deren Vorsorgebevollmächtigten behandeln.
-(5) Musiktherapeuten (Musiktherapeutinnen), die von der musiktherapeutischen Behandlung zurücktreten wollen, haben diese Absicht der behandelten Person oder erforderlichenfalls deren gesetzlichen Vertreter (Vertreterin) oder deren Vorsorgebevollmächtigten so rechtzeitig mitzuteilen, dass die weitere musiktherapeutische Versorgung sichergestellt werden kann.
+(4) Musiktherapeuten (Musiktherapeutinnen) dürfen eine Person nur mit deren Einwilligung oder erforderlichenfalls mit Einwilligung (Zustimmung) deren gesetzlichen Vertreters (Vertreterin) behandeln.
+(5) Musiktherapeuten (Musiktherapeutinnen), die von der musiktherapeutischen Behandlung zurücktreten wollen, haben diese Absicht der behandelten Person oder erforderlichenfalls deren gesetzlichen Vertreter (Vertreterin) so rechtzeitig mitzuteilen, dass die weitere musiktherapeutische Versorgung sichergestellt werden kann.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40099611","since":"2009-07-01"} -->
@@ -516,7 +516,7 @@ zur Verfügung zu stellen.
 (2) Nach erbrachter musiktherapeutischer Leistung haben Musiktherapeuten (Musiktherapeutinnen), sofern nicht eine direkte Abrechnung mit einem inländischen Träger der Sozialversicherung oder der Krankenfürsorge erfolgt, eine Rechnung über diese auszustellen. Dabei haben Musiktherapeuten (Musiktherapeutinnen) sicherzustellen, dass in jedem Fall die der behandelten Person im Sinne der Richtlinie 2011/24/EU gelegte Rechnung nach objektiven, nichtdiskriminierenden Kriterien ausgestellt wird.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40203535","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 30","id":"NOR40205099","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Dokumentationspflicht**
 § 30. (1) Musiktherapeuten (Musiktherapeutinnen) haben zum Zweck der Berufsausübung nach bestem Wissen und Gewissen unter besonderer Bedachtnahme auf die therapeutische Beziehung Aufzeichnungen über jede musiktherapeutische Behandlung von Personen zu führen. Die Dokumentation hat insbesondere folgende Inhalte, sofern sie Gegenstand der musiktherapeutischen Behandlung oder für diese bedeutsam geworden sind, zu umfassen:
@@ -524,37 +524,37 @@ zur Verfügung zu stellen.
 - 2. Art und Umfang der musiktherapeutischen Leistungen (zur Anwendung kommende musiktherapeutische Methoden und Interventionsformen),
 - 3. Beginn, Verlauf und Beendigung der musiktherapeutischen Leistungen,
 - 4. erfolgte Aufklärungsschritte,
-- 5. vereinbartes Honorar und sonstige weitere Vereinbarungen im Rahmen des Behandlungsvertrags, insbesondere mit einem allfälligen gesetzlichen Vertreter (einer allfälligen gesetzlichen Vertreterin) oder einem (einer) allfälligen Vorsorgebevollmächtigten,
+- 5. vereinbartes Honorar und sonstige weitere Vereinbarungen im Rahmen des Behandlungsvertrags, insbesondere mit einem allfälligen gesetzlichen Vertreter (einer allfälligen gesetzlichen Vertreterin),
 - 6. Konsultationen von Berufskollegen (Berufskolleginnen) sowie von Angehörigen anderer Gesundheitsberufe oder sonstiger relevanter Berufe,
 - 7. allfällige Empfehlungen zur ergänzenden Abklärung, insbesondere durch Ärzte (Ärztinnen), klinische Psychologen (Psychologinnen), Psychotherapeuten (Psychotherapeutinnen) und Zahnärzte (Zahnärztinnen),
 - 8. besondere Vorkommnisse während der Behandlung,
 - 9. erfolgte Einsichtnahmen in die Dokumentation sowie
 - 10. Begründung allfälliger Verweigerungen der Einsichtnahme in die Dokumentation.
-(2) Der behandelten Person oder erforderlichenfalls ihrem gesetzlichen Vertreter (ihrer gesetzlichen Vertreterin) oder ihrem (ihrer) Vorsorgebevollmächtigten sowie Personen, die von der behandelten Person als einsichtsberechtigt benannt wurden, ist auf Verlangen Einsicht in die Dokumentation zu gewähren und gegen Kostenersatz die Herstellung von Kopien zu ermöglichen.
+(2) Der behandelten Person oder erforderlichenfalls ihrem gesetzlichen Vertreter (ihrer gesetzlichen Vertreterin) sowie Personen, die von der behandelten Person als einsichtsberechtigt benannt wurden, ist auf Verlangen Einsicht in die Dokumentation zu gewähren und gegen Kostenersatz die Herstellung von Kopien zu ermöglichen.
 (Anm.: Abs. 3 aufgehoben durch Art. 38 Z 4, BGBl. I Nr. 37/2018)
 (4) Musiktherapeuten (Musiktherapeutinnen) haben die Dokumentation gemäß Abs. 1 mindestens zehn Jahre aufzubewahren.
 (5) Im Fall des Todes eines (einer) außerhalb einer Einrichtung tätigen Musiktherapeuten (Musiktherapeutin), ist der Erbe (die Erbin) oder der sonstige Rechtsnachfolger (die sonstige Rechtsnachfolgerin) unter Wahrung des Datenschutzes verpflichtet, dessen (deren) diesbezügliche Dokumentation über Behandlungen außerhalb von Einrichtungen für die der Aufbewahrungspflicht entsprechende Dauer gegen Kostenersatz
 - 1. einem (einer) vom verstorbenen Musiktherapeuten (von der verstorbenen Musiktherapeutin) rechtzeitig dem Bundesministerium für Gesundheit, Familie und Jugend schriftlich benannten Musiktherapeuten (Musiktherapeutin), der (die) den Beruf außerhalb einer Einrichtung ausübt und in diese Benennung und Pflichtenübernahme schriftlich eingewilligt hat, oder
 - 2. sofern die Erfordernisse gemäß Z 1 nicht vorliegen, einem (einer) vom Bundesminister (von der Bundesministerin) für Gesundheit, Familie und Jugend zu bestimmenden Dritten
 zu übermitteln.
-(6) Personen gemäß Abs. 5 Z 1 und 2 treten in die Pflicht zur Aufbewahrung der Dokumentation ein und unterliegen der musiktherapeutischen Verschwiegenheitspflicht. Sie haben auf Verlangen der behandelten Person oder erforderlichenfalls ihres gesetzlichen Vertreters (ihrer gesetzlichen Vertreterin) oder ihres (ihrer) Vorsorgebevollmächtigten sowie einer Person, die von der behandelten Person ermächtigt wurde, diesem (dieser) die betreffende Dokumentation auszuhändigen. Die Erfüllung der Aufbewahrungspflicht in geeigneter automationsunterstützter Form ist zulässig. Nach Ablauf der Dauer der Aufbewahrungspflicht ist die Dokumentation unwiederbringlich zu vernichten.
+(6) Personen gemäß Abs. 5 Z 1 und 2 treten in die Pflicht zur Aufbewahrung der Dokumentation ein und unterliegen der musiktherapeutischen Verschwiegenheitspflicht. Sie haben auf Verlangen der behandelten Person oder erforderlichenfalls ihres gesetzlichen Vertreters (ihrer gesetzlichen Vertreterin) sowie einer Person, die von der behandelten Person ermächtigt wurde, diesem (dieser) die betreffende Dokumentation auszuhändigen. Die Erfüllung der Aufbewahrungspflicht in geeigneter automationsunterstützter Form ist zulässig. Nach Ablauf der Dauer der Aufbewahrungspflicht ist die Dokumentation unwiederbringlich zu vernichten.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40099614","since":"2009-07-01"} -->
+<!-- {"label":"§ 31","id":"NOR40205100","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Auskunftspflicht**
 § 31. (1) Musiktherapeuten (Musiktherapeutinnen) haben der behandelten Person alle Auskünfte über die Behandlung zu erteilen.
 (2) Musiktherapeuten (Musiktherapeutinnen) haben
-- 1. dem gesetzlichen Vertreter (der gesetzlichen Vertreterin) oder dem (der) Vorsorgebevollmächtigten der behandelten Person sowie
+- 1. dem gesetzlichen Vertreter (der gesetzlichen Vertreterin) der behandelten Person sowie
 - 2. Personen, die von der behandelten Person als auskunftsberechtigt benannt wurden,
 insofern Auskünfte über die Behandlung zu erteilen, als diese das Vertrauensverhältnis zur behandelten Person nicht gefährden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40099615","since":"2009-07-01"} -->
+<!-- {"label":"§ 32","id":"NOR40205101","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Verschwiegenheitspflicht**
 § 32. (1) Musiktherapeuten (Musiktherapeutinnen) sowie ihre Hilfspersonen einschließlich Studierende der Musiktherapie sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes oder ihrer praktischen musiktherapeutischen Ausbildung anvertrauten oder bekannt gewordenen Geheimnisse verpflichtet.
-(2) Eine Entbindung von der Verschwiegenheitspflicht zum Zweck einer Zeugenaussage vor einem Gericht oder einer Verwaltungsbehörde ist als höchstpersönliches Recht nur durch die einsichts- und urteilsfähige behandelte Person zulässig.
+(2) Eine Entbindung von der Verschwiegenheitspflicht zum Zweck einer Zeugenaussage vor einem Gericht oder einer Verwaltungsbehörde ist als höchstpersönliches Recht nur durch die entscheidungsfähige behandelte Person zulässig.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40099616","since":"2009-07-01"} -->
@@ -565,7 +565,7 @@ insofern Auskünfte über die Behandlung zu erteilen, als diese das Vertrauensve
 (3) Die Vornahme der gemäß Abs. 1 und 2 verbotenen Tätigkeiten ist auch sonstigen physischen und juristischen Personen untersagt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40161763","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 34","id":"NOR40205102","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Haftpflichtversicherung**
 § 34. (1) Die eigenverantwortlich berufsberechtigten Musiktherapeuten (Musiktherapeutinnen) haben zur Deckung der aus der Berufsausübung entstehenden Schadenersatzansprüche eine Haftpflichtversicherung bei einem zum Geschäftsbetrieb in Österreich berechtigten Versicherer abzuschließen und diese während der Dauer ihrer Berufsberechtigung aufrecht zu erhalten.
@@ -574,7 +574,7 @@ insofern Auskünfte über die Behandlung zu erteilen, als diese das Vertrauensve
 - 2. Der Ausschluss oder eine zeitliche Begrenzung der Nachhaftung des Versicherers ist unzulässig.
 (3) Die Versicherer sind verpflichtet, dem Bundesminister (der Bundesministerin) für Gesundheit, Familie und Jugend unaufgefordert und umgehend jeden Umstand zu melden, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, und auf Verlangen des Bundesministers (der Bundesministerin) für Gesundheit, Familie und Jugend über solche Umstände Auskunft zu erteilen.
 (4) Die eigenverantwortlich berufsberechtigten Musiktherapeuten (Musiktherapeutinnen) haben dem Bundesminister (der Bundesministerin) für Gesundheit, Familie und Jugend den Bestand der Haftpflichtversicherung auf dessen (deren) Verlangen jederzeit nachzuweisen.
-(5) Die eigenverantwortlich berufsberechtigten Musiktherapeuten (Musiktherapeutinnen) haben dem Patienten, dessen gesetzlichen Vertreter oder dessen Vorsorgebevollmächtigten oder Personen, die von der behandelten Person als auskunftsberechtigt benannt wurden, auf Nachfrage Auskunft über die abgeschlossene Haftpflichtversicherung (Abs. 1 bis 3), insbesondere den Versicherer, zu erteilen.
+(5) Die eigenverantwortlich berufsberechtigten Musiktherapeuten (Musiktherapeutinnen) haben dem Patienten, dessen gesetzlichen Vertreter oder Personen, die von der behandelten Person als auskunftsberechtigt benannt wurden, auf Nachfrage Auskunft über die abgeschlossene Haftpflichtversicherung (Abs. 1 bis 3), insbesondere den Versicherer, zu erteilen.
 (6) Der geschädigte Dritte kann den ihm zustehenden Schadenersatzanspruch im Rahmen des betreffenden Versicherungsvertrages auch gegen den Versicherer geltend machen. Der Versicherer und der ersatzpflichtige Versicherte haften als Gesamtschuldner.
 
 ## § 35
@@ -599,7 +599,7 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
 (5) Die Verjährungsfrist beträgt abweichend von § 31 Abs. 1 Verwaltungsstrafgesetz 1991 (VStG), BGBl. Nr. 52/1991, ein Jahr.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40099619","since":"2009-07-01"} -->
+<!-- {"label":"§ 36","id":"NOR40205103","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **8. Abschnitt**
 **Übergangsbestimmungen**
@@ -607,7 +607,7 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
 § 36. (1) Der Bundesminister (Die Bundesministerin) für Gesundheit, Familie und Jugend hat, erforderlichenfalls nach Einholung eines Sachverständigengutachtens und allenfalls einer persönlichen Anhörung, auch jene Personen in die Musiktherapeutenliste einzutragen, die die Eintragung in die Musiktherapeutenliste bis längstens zwei Jahren nach Inkrafttreten dieses Bundesgesetzes beim Bundesminister (bei der Bundesministerin) für Gesundheit, Familie und Jugend beantragt haben und folgende Voraussetzungen erfüllen:
 - 1. Nachweis der Universitätsreife,
 - 2. Glaubhaftmachung einer zumindest insgesamt dreijährigen musiktherapeutischen Tätigkeit im Ausmaß von zumindest zehn Therapieeinheiten pro Woche in den letzten zehn Jahren vor Inkrafttreten dieses Bundesgesetzes,
-- 3. Eigenberechtigung,
+- 3. Handlungsfähigkeit in allen Belangen im Hinblick auf die Berufsausübung,
 - 4. Nachweis der zur Erfüllung der Berufspflichten erforderlichen gesundheitliche Eignung,
 - 5. Nachweis der zur Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit sowie
 - 6. entweder Nachweis der erfolgreichen Absolvierung einer der nachfolgenden Ausbildungen:
@@ -626,7 +626,7 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
 (6) Im Übrigen sind die Bestimmungen dieses Bundesgesetzes anzuwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40099620","since":"2009-07-01"} -->
+<!-- {"label":"§ 37","id":"NOR40205104","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Berechtigung zur mitverantwortlichen Berufsausübung der Musiktherapie**
 § 37. (1) Der Bundesminister (Die Bundesministerin) für Gesundheit, Familie und Jugend hat, erforderlichenfalls nach Einholung eines Sachverständigengutachtens und allenfalls einer persönlichen Anhörung, auch jene Personen in die Musiktherapeutenliste einzutragen, die die Eintragung in die Musiktherapeutenliste bis längstens zwei Jahren nach Inkrafttreten dieses Bundesgesetzes beim Bundesminister (bei der Bundesministerin) für Gesundheit, Familie und Jugend beantragt haben und folgende Voraussetzungen erfüllen:
@@ -637,14 +637,16 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
   - c) Fragen der Ethik im Umfang von zumindest 30 Einheiten
 absolviert wurden,
 - 3. Glaubhaftmachung einer zumindest insgesamt dreijährigen musiktherapeutischen Tätigkeit im Ausmaß von zumindest zehn Therapieeinheiten pro Woche in den letzten zehn Jahren vor Inkrafttreten dieses Bundesgesetzes,
-- 4. Eigenberechtigung,
-- 5. Nachweis der zur Erfüllung der Berufspflichten erforderlichen gesundheitliche Eignung sowie
+- 4. Handlungsfähigkeit in allen Belangen im Hinblick auf die Berufsausübung,
+- 5. Nachweis der zur Erfüllung der Berufspflichten erforderlichen gesundheitliche (Anm. 1) Eignung sowie
 - 6. Nachweis der zur Erfüllung der Berufspflichten erforderlichen Vertrauenswürdigkeit.
 (2) Für die Eintragung in die Musiktherapeutenliste sind die §§ 20 bis 23 entsprechend anzuwenden. Der Bundesminister (Die Bundesministerin) für Gesundheit, Familie und Jugend hat Personen, die die im Abs. 1 genannten Voraussetzungen nicht erfüllen, die Eintragung mit Bescheid zu versagen.
 (3) Die im Abs. 1 genannten Personen sind nach Eintragung in die Musiktherapeutenliste zur mitverantwortlichen Berufsausübung der Musiktherapie berechtigt.
 (4) Die im Abs. 1 genannten Personen sind nach Eintragung in die Musiktherapeutenliste zur Führung der Berufsbezeichnung „Musiktherapeut“ („Musiktherapeutin“) berechtigt und im Zusammenhang mit der Berufsausübung hiezu verpflichtet. Sie haben im Zusammenhang mit der Berufsausübung auf den Umfang der Berechtigung zur mitverantwortlichen Berufsausübung gemäß § 8 hinzuweisen.
 (5) Die im Abs. 1 genannten Personen haben nach Eintragung in die Musiktherapeutenliste, abweichend von § 28, in- oder ausländische Fortbildungsveranstaltungen einschließlich Supervision insgesamt im Ausmaß von 180 Einheiten innerhalb eines Zeitraumes von drei Jahren ab dem Zeitpunkt der Eintragung in die Musiktherapeutenliste zu absolvieren. Die Absolvierung dieser besonderen Fortbildung ist dem Bundesminister (der Bundesministerin) für Gesundheit, Familie und Jugend unaufgefordert unmittelbar nach Ablauf dieser Frist schriftlich nachzuweisen. Die ungerechtfertigte Nichterfüllung gilt als Wegfall einer für die Berufsausübung der Musiktherapie erforderlichen Voraussetzung.
 (6) Im Übrigen sind die Bestimmungen dieses Bundesgesetzes anzuwenden.
+(_______
+Anm. 1: Art. 2 Z 16 der Novelle BGBl. I Nr. 49/2024 lautet: „In … § 37 Abs. 1 Z 5 wird jeweils nach dem Wort „gesundheitlichen“ der Klammerausdruck „(somatischen und psychischen)“ eingefügt.“ Diese Anweisung konnte nicht durchgeführt werden.)
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40099621","since":"2009-07-01"} -->
