@@ -142,7 +142,7 @@ auf deren Verlangen und Kosten, anonymisierte Datensätze bzw. -auswertungen zur
 (5) Werden Daten gemäß Abs. 1 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 DSGVO vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40186852","since":"2017-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40203403","since":"2018-07-01","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Amtshilfe – Auskunftspflicht – Warnungen**
 § 10. (1) Die Gesundheit Österreich GmbH, die Bundesarbeitskammer und die Arbeiterkammern sind gegenüber den Organen des Bundes, der Länder und der Gemeinden im Rahmen des durch dieses Bundesgesetz übertragenen Aufgabenbereichs zur Hilfeleistung verpflichtet.
@@ -213,6 +213,46 @@ Für jedes Mitglied ist ein stellvertretendes Mitglied zu nominieren.
 - 2. Beratung und Empfehlung über grundsätzliche Fragen der Registrierung sowie der Registerführung einschließlich der Qualitätssicherung,
 - 3. Beratung und Empfehlungen hinsichtlich der Steigerung der Akzeptanz und der generellen Ausrichtung der Registrierung,
 - 4. Empfehlungen über die Weiterentwicklung der Registrierung.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40186859","since":"2018-07-01"} -->
+
+**Änderungsmeldungen**
+§ 17. (1) Angehörige eines Gesundheitsberufs gemäß § 1 Abs. 2, die in das Gesundheitsberuferegister eingetragen sind, haben folgende Änderungen binnen eines Monats zu melden:
+- 1. Namensänderung;
+- 2. Änderung der Staatsangehörigkeit;
+- 3. Wechsel des Hauptwohnsitzes bzw. gewöhnlichen Aufenthalts;
+- 4. Eröffnung, Verlegung und Auflassung eines Berufssitzes;
+- 5. Art der Berufsausübung (freiberuflich, im Dienstverhältnis);
+- 6. Änderung des Dienstgebers bzw. Dienstortes.
+(2) Die Meldung kann
+- 1. durch Eingabe in das Gesundheitsberuferegister oder
+- 2. schriftlich an die Registrierungsbehörde, die die Eingabe im Gesundheitsberuferegister vornimmt,
+erfolgen.
+(3) Die Änderung im Gesundheitsberuferegister ist dem Berufsangehörigen von der Registrierungsbehörde mitzuteilen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40186862","since":"2018-07-01"} -->
+
+**Bescheinigungen**
+§ 20. (1) Die Registrierungsbehörde hat Personen, die in Österreich einen Gesundheitsberuf gemäß § 1 Abs. 2 rechtmäßig ausüben, auf Antrag zum Zweck der vorübergehenden Dienstleistungserbringung in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft eine Bescheinigung darüber auszustellen, dass
+- 1. der/die Betreffende den jeweiligen Gesundheitsberuf in Österreich rechtmäßig ausübt,
+- 2. ihm/ihr die Berechtigung zur Berufsausübung zum Zeitpunkt der Ausstellung der Bescheinigung nicht entzogen ist und
+- 3. die Berechtigung zur Berufsausübung zum Zeitpunkt der Ausstellung der Bescheinigung nicht ruht.
+(2) Die Registrierungsbehörde hat Personen, die in das Gesundheitsberuferegister eingetragen sind oder waren, auf Antrag zum Zweck der Berufsausübung in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft eine Bescheinigung darüber auszustellen, dass ihm/ihr die Berechtigung zur Berufsausübung in Österreich nicht entzogen worden ist.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40186863","since":"2018-07-01"} -->
+
+**Europäischer Berufsausweis**
+§ 21. Die Registrierungsbehörde hat für Angehörige eines Gesundheitsberufs gemäß § 1 Abs. 2, die nach Maßgabe der berufsrechtlichen Regelungen eine Anerkennung bzw. die vorübergehende Dienstleistungserbringung in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft im Wege des Europäischen Berufsausweises elektronisch beantragen, die für den Herkunftstaat nach den Bestimmungen der Artikel 4a ff. der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zugewiesenen Aufgaben durchzuführen.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40186866","since":"2018-07-01"} -->
+
+**Ruhen der Registrierung**
+§ 24. (1) Die Berufsberechtigung von Berufsangehörigen ruht, solange durch den/die Berufsangehörige keine Verlängerung der Registrierung im Rahmen der Toleranzfrist erfolgt.
+(2) Das Ruhen der Berufsberechtigung gemäß Abs. 1 ist im Gesundheitsberuferegister zu vermerken.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40203406","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
