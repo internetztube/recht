@@ -13,15 +13,16 @@ language_status: "official"
 # Namensänderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40189447","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40192582","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Antrag auf Namensänderung**
 § 1. (1) Eine Änderung des Namens (§ 38 Abs. 2 PStG 2013) ist auf Antrag zu bewilligen, wenn ein Grund im Sinn des § 2 vorliegt, § 3 der Bewilligung nicht entgegensteht und die Namensänderung betrifft
 - 1. einen österreichischen Staatsbürger;
 - 2. einen Staatenlosen oder eine Person ungeklärter Staatsangehörigkeit, wenn sie ihren gewöhnlichen Aufenthalt im Inland haben;
 - 3. einen Flüchtling im Sinn der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955 und des Protokolls über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 78/1974, wenn er seinen Wohnsitz, mangels eines solchen seinen gewöhnlichen Aufenthalt im Inland hat.
-(2) Insoweit der Antragsteller in seiner Geschäftsfähigkeit beschränkt ist, hat der gesetzliche Vertreter den Antrag einzubringen. Die Einbringung bedarf der persönlichen Zustimmung des Antragstellers, wenn dieser das 14. Lebensjahr vollendet hat.
-(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 25/1995)
+(2) Der Antragsteller muss – außer in den Fällen der Abs. 3 und 4 – entscheidungsfähig sein. Die Entscheidungsfähigkeit wird bei mündigen Minderjährigen vermutet.
+(3) Den Antrag einer nicht entscheidungsfähigen minderjährigen Person hat die mit der Pflege und Erziehung betraute Person (der Erziehungsberechtigte) einzubringen.
+(4) Der Antrag einer volljährigen nicht entscheidungsfähigen Person ist durch ihren gesetzlichen Vertreter einzubringen und zu bewilligen, wenn dies zur Wahrung ihres Wohles erforderlich ist. Gibt die vertretene Person zu erkennen, dass sie die vom gesetzlichen Vertreter angestrebte Namensänderung ablehnt, so hat sie zu unterbleiben, es sei denn, ihr Wohl wäre sonst erheblich gefährdet.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40189448","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
@@ -48,7 +49,7 @@ language_status: "official"
 (3) Sonstige Namen (§ 38 Abs. 2 PStG 2013) können auf Antrag aus dem aktuellen Namen entfernt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40154695","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40192583","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
 **Versagung der Bewilligung**
 § 3. (1) Die Änderung des Familiennamens oder Vornamens darf nicht bewilligt werden, wenn
@@ -57,7 +58,7 @@ language_status: "official"
 - 3. der beantragte Familienname von einer anderen Person rechtmäßig geführt wird, der ein berechtigtes Interesse am Ausschluß des Antragstellers von der Führung des gleichen Familiennamens zukommt; dies gilt nicht in den Fällen des § 2 Abs. 1 Z 5 und 7 bis 9;
 - 4. Der beantragte Familienname aus mehreren Namen zusammengesetzt ist;
 - 5. die beantragte Änderung des Familiennamens nach § 2 Abs. 1 Z 1 bis 3, 6, 10 und 11 oder des Vornamens nach § 2 Abs. 2, gegebenenfalls in Verbindung mit § 2 Abs. 1 Z 1 bis 3, 6, 10 und 11, dazu führen würde, daß eine Verwechslungsfähigkeit mit einer anderen Person im Sinn des § 2 Abs. 1 Z 6 eintritt;
-- 6. die beantragte Änderung des Familiennamens oder Vornamens dem Wohl einer hievon betroffenen, nicht eigenberechtigten Person abträglich ist;
+- 6. die beantragte Änderung des Familiennamens oder Vornamens dem Wohl einer hievon betroffenen, minderjährigen oder nicht entscheidungsfähigen Person abträglich ist;
 - 7. der beantragte Vorname nicht gebräuchlich ist oder als erster Vorname nicht dem Geschlecht des Antragstellers entspricht;
 - 8. der Antragsteller die Änderung eines Familiennamens oder Vornamens beantragt, den er durch eine Namensänderung auf Grund eines von ihm selbst gestellten Antrags innerhalb der letzten zehn Jahre erhalten hat; dies gilt nicht, wenn die Namensänderung nach § 2 Abs. 1 Z 5 bis 9a erfolgen soll.
 (2) Die Namensänderung ist jedoch zulässig, wenn
@@ -65,12 +66,12 @@ language_status: "official"
 - 2. im Fall des Abs. 1 Z 5 der Antragsteller aus besonders gewichtigen Gründen einen bestimmten Familiennamen wünscht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12065056","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
+<!-- {"label":"§ 4","id":"NOR40192584","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
-**Zustimmungen und Anhörungen**
-§ 4. (1) Die Zustimmung nach § 1 Abs. 2 ist vor der Bewilligung der Änderung des Familiennamens der nach § 7 zuständigen Behörde zu erklären.
-(2) Soweit tunlich hat die Behörde vor der Bewilligung Kinder zwischen dem vollendeten 10. und 14. Lebensjahr, für die ein Antrag auf Änderung ihres Familiennamens oder Vornamens eingebracht wurde, anzuhören.
-(3) Hat das zustimmungsberechtigte oder anhörungsberechtigte Kind seinen Wohnsitz, mangels eines solchen seinen gewöhnlichen Aufenthalt im Inland, so ist die Erklärung mündlich bei der nach § 7 zuständigen oder bei der von dieser um die Vernehmung des Berechtigten ersuchten Bezirksverwaltungsbehörde anzubringen. In den übrigen Fällen kann die Erklärung schriftlich oder mündlich angebracht werden.
+**Anhörungen**
+§ 4. (1) Vor der Bewilligung eines Antrags einer minderjährigen entscheidungsfähigen Person ist deren Erziehungsberechtigter anzuhören.
+(2) Soweit tunlich hat die Behörde vor der Bewilligung Minderjährige ab dem vollendeten 10. Lebensjahr, für die ein Antrag auf Änderung ihres Familiennamens oder Vornamens eingebracht wurde, anzuhören.
+(3) Hat das anhörungsberechtigte Kind seinen Wohnsitz oder gewöhnlichen Aufenthalt im Inland, so ist es mündlich bei der nach § 7 zuständigen Bezirksverwaltungsbehörde oder bei der von dieser um die Vernehmung des Berechtigten ersuchten Bezirksverwaltungsbehörde anzuhören. In den übrigen Fällen kann die Anhörung schriftlich oder mündlich erfolgen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12065057","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
