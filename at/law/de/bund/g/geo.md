@@ -13,28 +13,26 @@ language_status: "official"
 # Geschäftsordnung für die Gerichte I. und II. Instanz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40159456","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40204355","since":"2018-07-03","amended_by":"BGBl. II Nr. 141/2018"} -->
 
 **I. Hauptstück**
 **Aufbau und Grundsätze des gerichtlichen Dienstes**
 **1. Kapitel**
 **Allgemeiner Aufbau der Gerichte**
-**Gerichtsvorsteher Gerichtsabteilungen**
-§ 1. (1) An der Spitze des Gerichtshofes steht der Präsident, an der Spitze des Bezirksgerichtes der Gerichtsvorsteher. Sie sind Träger der Justizverwaltung und vertreten das Gericht nach außen.
-(2) Die Befugnisse und Obliegenheiten, die diese Geschäftsordnung dem Gerichtsvorsteher zuweist, kommen bei den Oberlandesgerichten und den Gerichtshöfen erster Instanz deren jeweiligem Präsidenten zu.
-(3) Bei Gerichten mit mehr als einem Richter sind Gerichtsabteilungen zu bilden, denen bestimmte Gruppen von Geschäften zuzuweisen sind. Jede Gerichtsabteilung ist mit einem Richter als Leiter und, wenn ihre Geschäfte in Senaten zu erledigen sind, mit der entsprechenden Anzahl von Richtern als Mitgliedern zu besetzen. Bei großen Gerichtshöfen können mehrere Gerichtsabteilungen mit gleichartigem Geschäftskreis zu einer Gruppe vereinigt werden. Der Personalsenat, der Verwaltungssenat (§ 73 Abs. 2 GOG.), Senatsmitglieder, die einer Senatsabteilung zugewiesene Geschäfte selbständig zu besorgen haben (§ 21), sowie die Disziplinarsenate und die Disziplinarkommission sind nicht besondere Gerichtsabteilungen.
-(4) Rechtspfleger gehören zur Gerichtsabteilung des Richters, der die Erledigung an sich ziehen kann; doch kann in diesem Falle die Abteilung in mehrere Unterabteilungen zerlegt werden.
-(5) Die Gerichtsabteilungen werden mit fortlaufenden Zahlen bezeichnet. Wenn mehrere Abteilungen zu einer Gruppe vereinigt sind, können sie mit derselben Zahl unter Anfügung von Buchstaben bezeichnet werden. Abteilungen die nur eine Gattung von Geschäften zu bearbeiten haben, können durch eine Angabe über den Geschäftskreis bezeichnet werden, zum Beispiel Prozeßabteilung 1, Einzelrichterabteilung 8, Exekutionsabteilung, Schöffengerichtsabteilung 7a, Abteilung 49 für Konkurs- und Ausgleichssachen.
+**Leiterinnen und Leiter der Gerichte – Gerichtsabteilungen**
+§ 1. (1) An der Spitze des Gerichtshofs steht die Präsidentin oder der Präsident, an der Spitze des Bezirksgerichts die Vorsteherin oder der Vorsteher. Sie sind Träger der Justizverwaltung und vertreten das Gericht nach außen.
+(2) Die Befugnisse und Obliegenheiten, die diese Geschäftsordnung der Vorsteherin oder dem Vorsteher des Bezirksgerichts zuweist, kommen bei den Gerichtshöfen der jeweiligen Präsidentin oder dem jeweiligen Präsidenten zu.
+(3) Bei Gerichten mit mehr als einer Richterin oder einem Richter sind Gerichtsabteilungen zu bilden, denen bestimmte Gruppen von Geschäften zuzuweisen sind. Jede Gerichtsabteilung ist mit einer Richterin oder einem Richter als Leiterin oder Leiter und, wenn ihre Geschäfte in Senaten zu erledigen sind, mit der entsprechenden Anzahl von Richterinnen oder Richtern als Mitglieder zu besetzen. Die Personalsenate, die Begutachtungssenate, Senatsmitglieder, die einer Senatsabteilung zugewiesene Geschäfte selbstständig zu besorgen haben (§ 21), die Dienstgerichte sowie die Disziplinarsenate sind nicht besondere Gerichtsabteilungen.
+(4) Die Gerichtsabteilungen werden mit fortlaufenden Zahlen bezeichnet. Abteilungen, die nur eine Gattung von Geschäften zu bearbeiten haben, können durch eine Angabe über den Geschäftskreis bezeichnet werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40159457","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40204356","since":"2018-07-03","amended_by":"BGBl. II Nr. 141/2018"} -->
 
-**Geschäftsstelle Geschäftsabteilungen**
-§ 2. (1) Zur Besorgung der im Gerichtsorganisationsgesetz und in anderen Vorschriften der Gerichtskanzlei zugewiesenen Geschäfte besteht bei jedem Gericht eine Geschäftsstelle.
-(2) Bei Gerichten, die aus mehreren Gerichtsabteilungen bestehen, ist die Geschäftsstelle nach Tunlichkeit in Geschäftsabteilungen zu zerlegen (§ 60 GOG.). Der Dienst der Geschäftsstelle ist so zu teilen, daß zu einer Gerichtsabteilung oder zu einer Gruppe von Gerichtsabteilungen je eine Geschäftsabteilung gehört. Der Einlaufdienst, der Zustelldienst sowie die Rechnungsführung über Amts- und Parteiengelder müssen für das ganze Gericht ungeteilt besorgt werden.
-(3) Die Geschäftsabteilungen, die zu einer oder zu mehreren Gerichtsabteilungen gehören, werden nach den Zahlen dieser Gerichtsabteilungen genannt, die anderen Abteilungen nach dem Gegenstand ihrer Tätigkeit, zum Beispiel Geschäftsabteilung 1, Geschäftsabteilung 3 bis 5, Vollzugsabteilung.
-(4) An der Spitze der Geschäftsstelle steht der Vorsteher der Geschäftsstelle; ihm sind die Leiter der Geschäftsabteilungen und die übrigen in der Geschäftsstelle verwendeten Personen unterstellt, ausgenommen die Rechtspfleger, soweit sie als solche tätig sind.
-(5) Die Bestimmungen, welche die Geschäftsordnung für Geschäftsabteilungen und ihre Leiter trifft, sind bei Gerichten mit ungeteilter Geschäftsstelle auf die Geschäftsstelle und deren Vorsteher zu beziehen.
+**Geschäftsstelle – Geschäftsabteilungen**
+§ 2. (1) Zur Besorgung der im Gerichtsorganisationsgesetz und in anderen Vorschriften der Gerichtskanzlei (Teamassistenz) zugewiesenen Geschäfte besteht bei jedem Gericht eine Geschäftsstelle.
+(2) Bei Gerichten, die aus mehreren Gerichtsabteilungen bestehen, ist die Geschäftsstelle nach Tunlichkeit in Geschäftsabteilungen zu zerlegen (§ 60 GOG). Der Dienst der Geschäftsstelle ist so zu teilen, dass zu einer Gerichtsabteilung eine oder mehrere Geschäftsabteilungen gehören. Dienste, die für das ganze Gericht wahrzunehmen sind, wie insbesondere der Einlaufdienst, der Zustelldienst sowie die Rechnungsführung über Amts- und Parteiengelder, dürfen nicht geteilt werden.
+(3) An der Spitze der Geschäftsstelle steht die Vorsteherin oder der Vorsteher der Geschäftsstelle; ihr oder ihm sind die Leiterinnen und Leiter der Geschäftsabteilungen, die Mitarbeiterinnen und Mitarbeiter eines allfälligen Justiz-Servicecenters (§ 47b GOG) und die übrigen in der Geschäftsstelle verwendeten Personen unterstellt, ausgenommen die Rechtspflegerinnen und Rechtspfleger, soweit sie in der Rechtsprechung tätig sind. Die Vorsteherin oder der Vorsteher der Geschäftsstelle eines Gerichtshofs kann auch zur Vorsteherin oder zum Vorsteher der Geschäftsstelle des am Sitz des Gerichtshofs befindlichen Bezirksgerichts bestellt werden.
+(4) Die Bestimmungen, die die Geschäftsordnung für Geschäftsabteilungen sowie ihre Leiterinnen und Leiter trifft, sind bei Gerichten mit ungeteilter Geschäftsstelle auf die Geschäftsstelle und deren Vorsteherin oder Vorsteher zu beziehen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40159458","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
@@ -53,17 +51,34 @@ language_status: "official"
 (3) Die Gerichtsabteilungen sollen neben den zugehörigen Geschäftsabteilungen und in der Nähe der ihnen zugewiesenen Verhandlungsräume untergebracht werden. Die Einlaufstelle und die Gerichtstafel sind tunlichst beim Eingang in das Gerichtsgebäude unterzubringen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40159460","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40204357","since":"2018-07-03","amended_by":"BGBl. II Nr. 141/2018"} -->
 
 **2. Kapitel**
 **Leitung der Gerichte**
-**Allgemeiner Wirkungskreis des Gerichtsvorstehers**
-§ 5. (1) Der Gerichtsvorsteher (§ 1 Abs. 2) hat für die gesetzmäßige und schnelle Führung der richterlichen und sonstigen Geschäfte zu sorgen. Er hat sich durch zeitweilige Anwesenheit bei Verhandlungen, durch Einsicht in Akten und Geschäftsbehelfe, nötigenfalls durch die Abforderung von Berichten beständige Übersicht über den Geschäftsgang zu verschaffen, Verzögerungen und Weitläufigkeiten abzustellen und in allen Geschäftszweigen auf Ordnung und Genauigkeit zu dringen.
-(2) Der Gerichtsvorsteher hat über sämtliche bei Gericht bediensteten und verwendeten Personen die Aufsicht zu führen (§§ 25, 31, 41 GOG.), Beschwerden, die gegen diese Personen oder ihre Geschäftsführung erhoben werden, zu untersuchen und ihnen, soweit dies nicht anderen Stellen vorbehalten ist, abzuhelfen.
-(3) Wo die Geschäftsordnung verschiedene Möglichkeiten für die Geschäftsbehandlung zur Wahl stellt, hat der Gerichtsvorsteher die erforderlichen Anordnungen für eine zweckmäßige und tunlichst einheitliche Übung zu treffen.
-(4) Ausnahmsweise kann auf Antrag oder nach Anhörung des Gerichtsvorstehers der Oberlandesgerichtspräsident anordnen, daß außer den im V. Hauptstück vorgesehenen Vormerken den besonderen Bedürfnissen eines Gerichtes entsprechend besondere Geschäftsbehelfe geführt werden.
-(5) Der Gerichtsvorsteher hat ein Beeidigungsbuch, nach Bedarf mehrere solche Bücher zu führen, in die die Formeln für den Eid oder das Gelöbnis einzutragen sind, den Richter, Beamte im richterlichen Vorbereitungsdienst, nichtrichterliche Bedienstete, Schriftführer, Sachverständige, Dolmetsche usw. bei ihrer Ernennung oder Bestellung abzulegen haben. In dem Buche sind nach jeder Formel einige Blätter für die Unterschriften freizulassen. Nach der Beeidigung oder Angelobung hat der Beeidete (Angelobte) die Formel zu unterschreiben und der Gerichtsvorsteher die Beeidigung (Angelobung) durch einen Vermerk zu bestätigen. Wurde eine Ernennungs- oder Bestellungsurkunde ausgestellt, so hat der Gerichtsvorsteher auch darauf die Ablegung des Eides oder des Gelöbnisses zu beurkunden. Eine gesonderte Niederschrift ist nur über die Pflichtenangelobung der Vertragsbediensteten (§ 5 Abs. 3 Vertragsbedienstetengesetz 1948, BGBl. Nr. 86) aufzunehmen.
-(6) Der Präsident des Gerichtshofes hat die Wahlen in den Personalsenat zu leiten, die Sitzungen des Personalsenates einzuberufen und hier den Vorsitz zu führen.
+**Allgemeiner Wirkungskreis der Leiterinnen und Leiter der Gerichte**
+§ 5. (1) Die Dienststellenleitung obliegt der Leiterin oder dem Leiter des Gerichts (§ 1 Abs. 1). Sie umfasst die Aufsicht über sämtliche bei Gericht bediensteten und verwendeten Personen (§§ 25, 31, 42 und 44 GOG). Dazu gehört im Besonderen die Pflicht, für die gesetzmäßige Führung der richterlichen und sonstigen Geschäfte zu sorgen, sich durch zeitweilige Anwesenheit bei Verhandlungen, durch Einsicht in Akten und Geschäftsbehelfe, nötigenfalls durch die Abforderung von Berichten laufend Übersicht über den Geschäftsgang zu verschaffen, Verzögerungen und Weitläufigkeiten abzustellen sowie in allen Geschäftszweigen auf Ordnung und Genauigkeit zu dringen.
+(2) Die Leiterin oder der Leiter des Gerichts hat das Dienststellenmanagement auszuüben und dabei neben den ihr oder ihm sonst durch Gesetz oder Verordnung ausdrücklich zugewiesenen Aufgaben insbesondere folgende Angelegenheiten wahrzunehmen:
+- 1. VJ-Prüfwesen sowie Personalangelegenheiten der Richterinnen und Richter, Richteramtsanwärterinnen und Richteramtsanwärter, Rechtspraktikantinnen und Rechtspraktikanten, Rechtspflegerinnen und Rechtspfleger, Rechtspflegeranwärterinnen und Rechtspflegeranwärter, Rechtshörerinnen und Rechtshörer sowie der Vorsteherin oder des Vorstehers der Geschäftsstelle, insbesondere
+  - a. Überwachung der Gleitzeit der Vorsteherin oder des Vorstehers der Geschäftsstelle
+  - b. Überwachung der Telearbeit von Rechtspflegerinnen und Rechtspflegern
+  - c. Aus- und Fortbildung sowie Personalentwicklung
+  - d. Beschwerdewesen
+  - e. Employee Self Service
+  - f. PM-SAP (Verwendungsdaten)
+  - g. Geldaushilfen
+- 2. Statistische Auswertungen, Berichte im Zusammenhang mit Anfragen des Rechnungshofs, der Volksanwaltschaft u.a.
+- 3. Projektentwicklung (z. B. ADV, Teamassistenz, Bürgerserviceeinrichtungen)
+- 4. In-House-Seminare und sonstige Teambuilding-Maßnahmen
+- 5. Sicherheit
+- 6. Hausordnung (Hausverbote)
+- 7. Bausachen im Zuständigkeitsbereich
+- 8. Verwahrungsstelle
+- 9. Hausbibliothek
+- 10. Öffentlichkeitsarbeit
+- 11. Vernetzungstreffen (etwa mit AMS, Polizei, Gewaltschutzzentrum)
+- 12. Belohnungsvorschläge
+(3) Die Leiterin oder der Leiter des Gerichts hat jeweils ein Beeidigungsbuch, nach Bedarf mehrere solche Bücher zu führen, in die die Formeln für den Eid oder das Gelöbnis einzutragen sind, den Justizbedienstete, fachkundige Laienrichterinnen und Laienrichter sowie in einem Ausbildungsverhältnis zur Justiz stehende und andere Personen wie insbesondere Sachverständige sowie Dolmetscherinnen und Dolmetscher bei ihrer Ernennung oder Bestellung zu leisten haben. In dem Buch sind nach jeder Formel einige Blätter für die Unterschriften freizulassen. Nach der Beeidigung oder Angelobung hat die oder der Beeidete (Angelobte) die Formel zu unterschreiben und die Leiterin oder der Leiter des Gerichts die Beeidigung (Angelobung) durch einen Vermerk zu bestätigen. Wurde eine Ernennungs- oder Bestellungsurkunde ausgestellt, so hat die Leiterin oder der Leiter des Gerichts auch darauf die Ablegung des Eides oder des Gelöbnisses zu beurkunden. Eine gesonderte Niederschrift ist nur über die Pflichtenangelobung der Vertragsbediensteten (§ 5 Abs. 3 Vertragsbedienstetengesetz 1948, BGBl. Nr. 86) aufzunehmen.
+(4) Die Präsidentin oder der Präsident des Gerichtshofs hat die Wahlen in den Personalsenat zu leiten, die Sitzungen des Personalsenats einzuberufen und hier den Vorsitz zu führen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40159461","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
@@ -75,12 +90,13 @@ language_status: "official"
 (4) Bei Bezirksgerichten, die nur mit einem Richter besetzt sind und sich außerhalb des Sitzes eines Gerichtshofes I. Instanz befinden, wird der Gerichtsvorsteher durch einen Richter eines anderen Bezirksgerichtes oder des übergeordneten Gerichtshofes I. Instanz vertreten, der vom Präsidenten des Oberlandesgerichtes für ständig oder für den einzelnen Fall mit der Vertretung betraut wird (§ 27 GOG.). Dabei kann der jeweilige Vorsteher oder ein anderer Richter eines bestimmten Bezirksgerichtes als ständiger Vertreter bestellt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40159462","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40204358","since":"2018-07-03","amended_by":"BGBl. II Nr. 141/2018"} -->
 
 **Einheitlicher Vorgang in gleichartigen Sachen**
-§ 7. (1) Wenn der Gerichtsvorsteher die Wahrnehmung macht, daß gleichartige Geschäfte in verschiedenen Gerichtsabteilungen verschieden behandelt werden, hat er zur Herbeiführung eines gleichmäßigen Vorganges gemeinsame Besprechungen der Beteiligten zu veranstalten.
-(2) Für den Bereich der Geschäftsstelle hat zunächst deren Vorsteher für einen einheitlichen Vorgang in allen Geschäftsabteilungen zu sorgen.
-(3) Zweifel über die Handhabung der Geschäftsordnung sind vom Gerichtsvorsteher zu entscheiden. Seine Weisung ist so lange verbindlich, bis eine vorgesetzte Stelle eine andere Anordnung getroffen hat.
+§ 7. (1) Wo die Geschäftsordnung verschiedene Möglichkeiten für die Geschäftsbehandlung zur Wahl stellt, hat die Leiterin oder der Leiter des Gerichts die erforderlichen Anordnungen für eine zweckmäßige und tunlichst einheitliche Übung zu treffen.
+(2) Wenn die Leiterin oder der Leiter des Gerichts die Wahrnehmung macht, dass gleichartige Geschäfte in verschiedenen Gerichtsabteilungen verschieden behandelt werden, hat sie oder er zur Herbeiführung eines gleichmäßigen Vorgangs gemeinsame Besprechungen der Beteiligten abzuhalten.
+(3) Für den Bereich der Geschäftsstelle hat zunächst deren Vorsteherin oder Vorsteher für einen einheitlichen Vorgang in allen Geschäftsabteilungen zu sorgen.
+(4) Zweifel über die Handhabung der Geschäftsordnung sind von der Leiterin oder dem Leiter des Gerichts zu entscheiden. Ihre oder seine Weisung ist so lange verbindlich, bis eine vorgesetzte Stelle eine andere Anordnung getroffen hat.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40159463","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
@@ -356,22 +372,38 @@ Die dem Vollstreckungsbeamten durch die Exekutionsordnung zugewiesenen Geschäft
 Saalwärter-, Turhüter- und Zustelldienste, einfache Abschreibarbeiten, Verpackungsarbeiten, Haus- und Reinigungsarbeiten.
 (8) Zur Besorgung des Fachdienstes (Abs. 4) können auch Kanzleibeamte mit Fachprüfung verwendet werden.
 
-## § 30
-<!-- {"label":"§ 30","id":"NOR40159494","since":"2014-01-01"} -->
-
-**Verwendung der in der Geschäftsstelle bediensteten Personen**
-§ 30. (Anm.: Abs. 1 aufgehoben durch Art. XVII § 3 Z 7, BGBl. Nr. 135/1983)
-(2) Bei Gerichtshöfen und bei großen Bezirksgerichten am Sitze der Gerichtshöfe wird ein Beamter des gehobenen Fachdienstes, der die zweite Kanzleiprüfung mit Erfolg abgelegt hat, zur Leitung des gesamten Dienstes in der Geschäftsstelle bestellt. Bei den übrigen Bezirksgerichten ist ein Beamter des gehobenen Fachdienstes oder des Fachdienstes, der auch anderweitig verwendet wird, mit der Aufsicht über die Geschäftsstelle zu betrauen (§ 49 GOG.). Sowohl der Leiter des gesamten Dienstes als der aufsichtsführende Beamte heißen Vorsteher der Geschäftsstelle. Mit den Geschäften des Vorstehers der Geschäftsstelle bei einem Bezirksgericht am Sitz eines Gerichtshofes kann auch der bei letzterem bestellte Vorsteher der Geschäftsstelle betraut werden.
-(3) Zu ständigen Leitern von Geschäftsabteilungen sind Kanzleibeamte oder Beamte des Fachdienstes nach § 29 Abs. 4 lit. h zu bestellen. Die Führung des Handels- und Genossenschaftsregisters, der Amtsrechnung und des Staatsgeldertagebuches sowie die im § 56 Abs. 1 bis 4 GOG. genannten Geschäfte sind Beamten des gehobenen Fachdienstes oder Fachdienstes (§ 29 Abs. 8) für ständig zu übertragen. Kanzleibeamte ohne Fachprüfung dürfen zu solchen Geschäften nur aushilfsweise berufen werden.
-(4) Zur Grundbuchsführung sind Beamte des gehobenen Fachdienstes, des Fachdienstes oder Kanzleidienstes zu verwenden, die die Grundbuchsführerprüfung abgelegt haben. Mit der Leitung des Grundbuchsdienstes bei großen Gerichten sind Beamte des gehobenen Fachdienstes zu betrauen, die auch die zweite Kanzleiprüfung abgelegt haben. Aushilfsweise und vorübergehend kann die Besorgung der Grundbuchsführung auch Beamten übertragen werden, die die Grundbuchsführerprüfung nicht abgelegt haben; doch setzt dies voraus, daß der Gerichtsvorsteher die Geschäftsführung des Grundbuches besonders überwacht (§ 54 GOG.).
-
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40159495","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 31","id":"NOR40204359","since":"2018-07-03","amended_by":"BGBl. II Nr. 141/2018"} -->
 
-**Vorsteher der Geschäftsstelle**
-§ 31. (1) Der Vorsteher der Geschäftsstelle (§ 30 Abs. 2) hat nach den Weisungen des Gerichtsvorstehers den gesamten Dienst in der Geschäftsstelle zu leiten (§ 49 Abs. 2) und den Amtswirtschaftsdienst zu besorgen. Er hat dem Gerichtsvorsteher von Zeit zu Zeit über den Stand der Geschäfte mündlich zu berichten und die zur Aufrechterhaltung einer raschen Abwicklung der Geschäfte dienlichen Anträge zu stellen.
-(2) Im Sinne des vorhergehenden Absatzes hat der Vorsteher der Geschäftsstelle insbesondere die Geschäfte unter die Bediensteten der Geschäftsstelle mit Bedachtnahme auf ihre dienstrechtliche Stellung und ihre Fähigkeiten möglichst gleichmäßig zu verteilen. Die Diensteinteilung kann jederzeit geändert werden.
-(3) Bei Meinungsverschiedenheiten zwischen dem Vorsteher der Geschäftsstelle und dem Leiter einer Gerichtsabteilung entscheidet der Gerichtsvorsteher.
+**Die Leitung der Geschäftsstellen**
+§ 31. (1) Die Vorsteherin oder der Vorsteher der Geschäftsstelle hat die Leitung des gesamten Dienstes in der Geschäftsstelle nach den Weisungen der Leiterin oder des Leiters des Gerichts wahrzunehmen, wobei dabei die Dienstaufsicht im Wirkungsbereich zu führen ist (§ 49 Abs. 2) und die nachstehenden Angelegenheiten zu besorgen sind:
+- 1. VJ-Prüfwesen sowie Personalangelegenheiten der Beamtinnen, Beamten, Vertragsbediensteten, Lehrlinge, Verwaltungspraktikantinnen und Verwaltungspraktikanten, insbesondere
+  - a. Diensteinteilung
+  - b. Aus- und Fortbildung sowie Personalentwicklung (insbesondere Mitarbeiterinnen- und Mitarbeitergespräche sowie Teamarbeitsbesprechungen)
+  - c. Beschwerdewesen
+  - d. Verwendungsberichte
+  - e. Employee Self Service
+  - f. PM-SAP (Verwendungsdaten)
+  - g. Dienstausweise
+  - h. Aufsicht Telearbeit
+  - i. Geldaushilfen
+- 2. Aufgaben als Gleitzeitbeauftragte oder Gleitzeitbeauftragter mit Ausnahme der eigenen Gleitzeit und Änderungsprotokollen
+- 3. Lehrlingsbeauftragte oder Lehrlingsbeauftragter
+- 4. Beschaffung, Haushaltsgebarung und Geldwirtschaft
+- 5. Zahlungskontrolllisten
+- 6. Zulagen, Prämien, Zuschüsse und Pendlerpauschalen
+- 7. Mehrleistungszulage, Fehlgeldentschädigung, Überstunden, Journaldienstabrechnung und sonstige Nebengebühren
+- 8. Passwortvergabe (Berechtigungen)
+- 9. Haus-, Material- und Inventarverwaltung
+- 10. Administration des Aktenverteilsystems
+- 11. Scan- und Kopierwesen
+- 12. Aktenvernichtung
+- 13. EKIS- und ZMR-Beauftragte oder -Beauftragter
+- 14. Infrastrukturelle Angelegenheiten der Familien- und Jugendgerichtshilfe
+- 15. Organisatorische Angelegenheiten der Bürgerserviceeinrichtungen
+(2) Die Leiterin oder der Leiter des Gerichts hat der Vorsteherin oder dem Vorsteher der Geschäftsstelle, wenn diese oder dieser die für diese Tätigkeit erforderliche Grundausbildung absolviert hat und die entsprechende Eignung sowie eine längere erfolgreiche Verwendung aufweist, allgemein die selbstständige Behandlung der in Abs. 1 angeführten Geschäfte zu übertragen. Sie oder er kann von dieser Übertragung einzelne Gruppen von Geschäften mit schriftlicher Begründung ausnehmen oder weitere Aufgaben des Dienststellenmanagements (§ 5 Abs. 2) übertragen, sofern diese nicht ihr oder ihm durch Gesetz oder Verordnung ausdrücklich zugewiesen oder sonst in § 5 Abs. 2 Z 1 bis 11 angeführt sind.
+(3) Die Übertragung nach Abs. 2 wird im Rahmen der Geschäftseinteilung erteilt und hat überdies festzulegen, welche der der Vorsteherin oder dem Vorsteher der Geschäftsstelle übertragenen Geschäfte der Leiterin oder dem Leiter des Gerichts wann und in welcher Form zur Kenntnis zu bringen sind.
+(4) Bei Meinungsverschiedenheiten zwischen der Vorsteherin oder dem Vorsteher der Geschäftsstelle und der Leiterin oder dem Leiter einer Gerichtsabteilung entscheidet die Leiterin oder der Leiter des Gerichts.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40159496","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
@@ -4920,6 +4952,12 @@ betreffen, sind zu einem Akt zu vereinigen (Personalakt bzw. elektronischer Pers
 
 **D. Besondere Bestimmungen, betreffend bedingte Verurteilung, bedingte Entlassung, bedingte Begnadigung und Jugendsachen**
 § 644. Die besonderen Bestimmungen, welche die Vorschriften über bedingte Verurteilung, bedingte Entlassung und bedingte Begnadigung sowie die zur Durchführung des Jugendgerichtsgesetzes erlassenen Vorschriften über Gegenstände dieser Geschäftsordnung enthalten, bleiben, soweit sie nicht schon früher außer Wirksamkeit getreten sind (Art. II B Z 3, 4, 5 der Einführungsbestimmungen zur Verordnung BGBl. Nr. 74/1930) oder hierüber in dieser Verordnung Vorschriften enthalten sind, unberührt.
+
+## § 645
+<!-- {"label":"§ 645","id":"NOR40204360","since":"2018-07-03","amended_by":"BGBl. II Nr. 141/2018"} -->
+
+**Inkrafttreten**
+§ 645. Die §§ 1, 2, 5, 7 und 31 in der Fassung der Verordnung BGBl. II Nr. 141/2018 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt § 30 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40141606","since":"2012-10-01"} -->
