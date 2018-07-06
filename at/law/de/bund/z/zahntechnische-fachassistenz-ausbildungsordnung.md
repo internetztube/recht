@@ -154,3 +154,11 @@ für je vier Personen ein weiterer Lehrling.
 - 2. Auf je sieben Lehrlinge zumindest ein Ausbilder/eine Ausbilderin, der/die ausschließlich mit Ausbildungsaufgaben betraut ist.
 Die Verhältniszahl gemäß Abs. 2 darf jedoch nicht überschritten werden.
 (7) Ein Ausbilder/eine Ausbilderin, der/die mit Ausbildungsaufgaben in mehr als einem Lehrberuf betraut ist, darf – unter Beachtung der für die einzelnen Lehrberufe jeweils festgelegten Verhältniszahlen gemäß § 8 Abs. 10 des Berufsausbildungsgesetzes – insgesamt höchstens so viele Lehrlinge ausbilden, wie es der höchsten Verhältniszahl gemäß § 8 Abs. 10 des Berufsausbildungsgesetzes der in Betracht kommenden Lehrberufe entspricht.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40204638","since":"2018-07-06"} -->
+
+**Inkrafttreten und Schlussbestimmungen**
+§ 14. (1) Die Bestimmungen der §§ 1 bis 3 und 13 betreffend die Ausbildungsordnung für den Lehrberuf Zahntechnische Fachassistenz treten mit 1. Juni 2018 in Kraft.
+(2) Die Bestimmungen der §§ 4 bis 12 betreffend die Lehrabschlussprüfung für den Lehrberuf Zahntechnische Fachassistenz treten mit 1. Jänner 2019 in Kraft und treten vorbehaltlich Abs. 3 mit 31. Dezember 2023 außer Kraft.
+(3) Lehrlinge, die am 31. Mai 2023 im Lehrberuf Zahntechnische Fachassistenz ausgebildet werden, können gemäß dieser Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund der in dieser Ausbildungsordnung enthaltenen Prüfungsordnung antreten.
