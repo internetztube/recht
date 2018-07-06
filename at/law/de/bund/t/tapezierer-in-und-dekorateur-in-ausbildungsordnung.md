@@ -179,10 +179,11 @@ language_status: "official"
 § 12. Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Polsterer oder im Lehrberuf Polsterer/Polsterin kann gemäß § 27 Abs. 2 des Berufsausbildungsgesetzes eine eingeschränkte Zusatzprüfung im Lehrberuf Tapezierer/in und Dekorateur/in abgelegt werden. Diese erstreckt sich auf die Gegenstände Prüfarbeit gemäß § 9 Abs. 1 Z 2 und Fachgespräch. Für diese Zusatzprüfung gelten die §§ 9, 10 und 11 sinngemäß.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40128395","since":"2011-06-01"} -->
+<!-- {"label":"§ 13","id":"NOR40204602","since":"2018-07-06","amended_by":"BGBl. II Nr. 150/2018"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
 § 13. (1) Diese Verordnung tritt mit 1. Juni 2011 in Kraft.
 (2) Die Ausbildungsordnung für den Lehrberuf Tapezierer und Dekorateur, BGBl. II Nr. 270/1997, in der Fassung der Verordnung BGBl. II Nr. 177/2005, tritt unbeschadet Abs. 3 mit Ablauf des 31. Mai 2011 außer Kraft.
 (3) Lehrlinge, die am 31. Mai 2011 im Lehrberuf Tapezierer und Dekorateur ausgebildet werden, können gemäß der in Abs. 2 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund den in der Ausbildungsordnung gemäß Abs. 2 enthaltenen Prüfungsvorschriften antreten.
 (4) Die Lehrzeiten, die im Lehrberuf Tapezierer und Dekorateur zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Tapezierer/in und Dekorateur/in gemäß dieser Verordnung zur Gänze anzurechnen.
+(5) § 12 in der Fassung der Verordnung BGBl. II Nr. 150/2018 tritt mit 1. Juni 2018 in Kraft.
