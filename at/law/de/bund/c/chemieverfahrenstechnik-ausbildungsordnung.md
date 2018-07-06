@@ -105,3 +105,13 @@ language_status: "official"
 | 55. | Erste-Hilfe-Ausbildung |
 | 56. | Kenntnis der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10 BAG) |
 | 57. | Grundkenntnisse der arbeitsrechtlichen Gesetze, insbesondere des KJBG (samt KJBG-VO), des ASchG und des GlBG |
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40204698","since":"2018-07-06"} -->
+
+**Inkrafttreten und Schlussbestimmungen**
+§ 12. (1) Die Bestimmungen der §§ 1 bis 3 betreffend die Ausbildungsordnung für den Lehrberuf Chemieverfahrenstechnik treten mit 1. Juni 2018 in Kraft.
+(2) Die Bestimmungen der §§ 4 bis 11 betreffend die Lehrabschlussprüfung für den Lehrberuf Chemieverfahrenstechnik treten mit 1. Jänner 2019 in Kraft.
+(3) Die Bestimmungen der §§ 1 bis 3 betreffend die Ausbildungsordnung für den Lehrberuf Chemieverfahrenstechnik, BGBl. II Nr. 185/2000, in der Fassung der Verordnung BGBl. II Nr. 177/2005, treten unbeschadet Abs. 5 mit Ablauf des 31. Mai 2018 außer Kraft.
+(4) Die Bestimmungen der §§ 4 bis 11 betreffend die Lehrabschlussprüfung für den Lehrberuf Chemieverfahrenstechnik, BGBl. II Nr. 185/2000, in der Fassung der Verordnung BGBl. II Nr. 177/2005, treten unbeschadet Abs. 5 mit Ablauf des 31. Dezember 2018 außer Kraft.
+(5) Lehrlinge, die am 31. Mai 2018 im Lehrberuf Chemieverfahrenstechnik ausgebildet werden, können gemäß der in Abs. 3 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund der in der Ausbildungsordnung gemäß Abs. 4 enthaltenen Prüfungsvorschriften antreten.
