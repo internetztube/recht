@@ -112,3 +112,13 @@ language_status: "official"
 
 § 4. (1) Die für den Umgang mit Staplern bzw. Kränen erforderliche Ausbildungen (Berufsbildposition 48) sind im Rahmen eines Ausbildungsverbundes mit einem dazu berechtigten Ausbildungsinstitut durchzuführen.
 (2) Dem Lehrling ist vom Lehrberechtigten im Laufe des 2. bzw. 3. Lehrjahres im Rahmen der Ausbildungszeit Gelegenheit zu geben, eine Ausbildung für die im Betrieb verwendeten Hebe- bzw. Transportmittel zu besuchen, sofern diese Ausbildung nicht von der Berufsschule vermittelt wird oder dort angeboten wird.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40204734","since":"2018-07-06"} -->
+
+**Inkrafttreten und Schlussbestimmungen**
+§ 13. (1) Die Bestimmungen der §§ 1 bis 4 betreffend die Ausbildungsordnung für den Lehrberuf Steinmetz/Steinmetzin treten mit 1. Juni 2018 in Kraft.
+(2) Die Bestimmungen der §§ 5 bis 12 betreffend die Lehrabschlussprüfung für den Lehrberuf Steinmetz/Steinmetzin treten mit 1. Januar 2019 in Kraft.
+(3) Die Bestimmungen der §§ 1 bis 4 betreffend die Ausbildungsordnung für den Lehrberuf Steinmetz/in, BGBl. II Nr. 189/2010, treten unbeschadet Abs. 5 mit Ablauf des 31. Mai 2018 außer Kraft.
+(4) Die Bestimmungen der §§ 5 bis 12 betreffend die Lehrabschlussprüfung für den Lehrberuf Steinmetz/in, BGBl. II Nr. 189/2010, treten unbeschadet Abs. 5 mit 31. Dezember 2018 außer Kraft.
+(5) Lehrlinge, die am 31. Mai 2018 im Lehrberuf Steinmetz/in ausgebildet werden, können gemäß der in Abs. 3 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund der in der Ausbildungsordnung gemäß Abs. 4 enthaltenen Prüfungsvorschriften antreten.
