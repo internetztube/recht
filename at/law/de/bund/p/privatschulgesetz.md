@@ -308,7 +308,7 @@ ist vom Fortbestand der Schule auszugehen. Für diese privaten Schulen bestehend
 - c) die §§ 187 bis 203 der Verordnung des Ministeriums für Kultus und Unterricht vom 29. September 1905, RGBl. Nr. 159 (Schul- und Unterrichtsordnung für allgemeine Volksschulen und für Bürgerschulen).
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40197044","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 29","id":"NOR40204185","since":"2018-07-13","amended_by":"BGBl. I Nr. 43/2018"} -->
 
 **§ 29.**
 (1) Dieses Bundesgesetz tritt am 1. November 1962 in Kraft.
@@ -327,6 +327,7 @@ ist vom Fortbestand der Schule auszugehen. Für diese privaten Schulen bestehend
 - 1. Die Überschrift des § 6, § 6 und § 30 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 5 Abs. 1 lit. c, d und e sowie Abs. 4, § 14 Abs. 2 lit. b, c und d sowie § 27 Abs. 5 treten mit 1. September 2018 in Kraft;
 - 3. § 23 Abs. 1 und 3 tritt mit 1. Jänner 2019 in Kraft.
+(10) § 5 Abs. 1 und 4, § 27 Abs. 5, § 27a sowie § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2018 treten mit 1. September 2018 in Kraft.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40197045","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
