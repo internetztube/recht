@@ -13,19 +13,19 @@ language_status: "official"
 # Schülervertretungengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40197173","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40204209","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **1. ABSCHNITT**
 **Allgemeine Bestimmungen**
 **Errichtung von überschulischen Schülervertretungen**
-§ 1. Bei jedem Landesschulrat ist eine Landesschülervertretung, beim Bundesministerium für Bildung sind eine Bundesschülervertretung und eine Zentrallehranstaltenschülervertretung zu errichten.
+§ 1. Bei jedem Landesschulrat ist eine Landesschülervertretung, beim Bundesministerium für Bildung, Wissenschaft und Forschung sind eine Bundesschülervertretung und eine Zentrallehranstaltenschülervertretung zu errichten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40197174","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40204211","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **Aufgaben der überschulischen Schülervertretungen**
 § 2. (1) Der Landesschülervertretung obliegt in Fragen, die Schüler in ihrer Schülereigenschaft betreffen, die Vertretung der Interessen der Schüler der allgemeinbildenden höheren Schulen, der berufsbildenden mittleren und höheren Schulen sowie der Berufsschulen und der Polytechnischen Lehrgänge des betreffenden Landes gegenüber dem Landesschulrat, sonstigen Behörden und dem Landtag. Davon unberührt bleiben die Vertretungsrechte der Erziehungsberechtigten, die Schülermitverwaltung (§ 58 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der jeweils geltenden Fassung) und die Zuständigkeit der Zentrallehranstaltenschülervertretung.
-(2) Der Bundesschülervertretung obliegt in Fragen, die Schüler in ihrer Schülereigenschaft betreffen und die in ihrer Bedeutung über den Bereich eines Landes hinausgehen, die Vertretung der Interessen der Schüler der im Abs. 1 genannten Schulen gegenüber dem Bundesminister für Bildung, sonstigen Behörden, dem Nationalrat, dem Bundesrat sowie gesetzlichen Interessenvertretungen. Davon unberührt bleiben die Vertretungsrechte der Erziehungsberechtigten und die Schülermitverwaltung (§ 58 SchUG).
+(2) Der Bundesschülervertretung obliegt in Fragen, die Schüler in ihrer Schülereigenschaft betreffen und die in ihrer Bedeutung über den Bereich eines Landes hinausgehen, die Vertretung der Interessen der Schüler der im Abs. 1 genannten Schulen gegenüber der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung, sonstigen Behörden, dem Nationalrat, dem Bundesrat sowie gesetzlichen Interessenvertretungen. Davon unberührt bleiben die Vertretungsrechte der Erziehungsberechtigten und die Schülermitverwaltung (§ 58 SchUG).
 (3) Der Zentrallehranstaltenschülervertretung obliegt in Fragen, die Schüler in ihrer Schülereigenschaft betreffen, die Vertretung der Interessen der Schüler der Zentrallehranstalten (§ 3 Abs. 4 des Bundes-Schulaufsichtsgesetzes, BGBl. Nr. 240/1962, in der jeweils geltenden Fassung), der höheren land- und forstwirtschaftlichen Lehranstalten, der land- und forstwirtschaftlichen Fachschulen des Bundes und der Forstfachschule gegenüber Behörden sowie gesetzlichen Interessenvertretungen, unbeschadet der Vertretungsrechte der Erziehungsberechtigten und der Schülermitverwaltung (§ 58 SchUG).
 (4) Darüber hinaus obliegt den Schülervertretungen in ihrem jeweiligen Zuständigkeitsbereich (Abs. 1 bis 3) die Beratung der Schüler in Angelegenheiten der Schülermitverwaltung (§ 58 SchUG).
 (5) Ausgenommen vom Aufgabenbereich der Schülervertretungen ist die Beratung von Angelegenheiten, die Belange der Schüler der Schulen für Berufstätige betreffen.
@@ -47,12 +47,12 @@ language_status: "official"
 (2) Die Schülervertretungen haben sich bei der Wahrnehmung der ihnen übertragenen Aufgaben (§§ 2 und 3) von der Aufgabe der österreichischen Schule (§ 2 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der jeweils geltenden Fassung) leiten zu lassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40197175","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40204214","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 § 4. (1) Die Schülervertretungen sind berechtigt, jeweils in ihrem Zuständigkeitsbereich (§ 2 Abs. 1 bis 3) die zur Erfüllung der ihnen übertragenen Aufgaben (§§ 2 und 3) notwendigen Kontakte mit Schülern an den einzelnen Schulen in der unterrichtsfreien Zeit der besuchten Schüler zu pflegen.
 (2) Der Landesschülervertretung ist auf Eingaben, Vorschläge, Anregungen und Beschwerden an den Landesschulrat von diesem innerhalb von vier Wochen schriftlich zu antworten.
 (3) Die Landesschülervertretung ist vom Landesschulrat über Rechtsvorschriften und deren Änderungen insoweit unverzüglich zu informieren, als diese zur Wahrnehmung der ihr übertragenen Aufgaben (§§ 2 und 3) eine Voraussetzung bilden. Gleiches gilt für die Information über die Ergebnisse von Umfragen und Erhebungen, die vom Landesschulrat oder in dessen Auftrag durchgeführt wurden.
-(4) Die Abs. 2 und 3 gelten auch für die Tätigkeit der Bundesschülervertretung und der Zentrallehranstaltenschülervertretung mit der Maßgabe, daß zur Beantwortung und zur Information das Bundesministerium für Bildung verpflichtet ist.
+(4) Die Abs. 2 und 3 gelten auch für die Tätigkeit der Bundesschülervertretung und der Zentrallehranstaltenschülervertretung mit der Maßgabe, daß zur Beantwortung und zur Information das Bundesministerium für Bildung, Wissenschaft und Forschung verpflichtet ist.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12122929","since":"1990-09-01"} -->
@@ -183,16 +183,16 @@ language_status: "official"
 (2) Gemäß Abs. 1 zurückgetretene Landesschulsprecher (Stellvertreter) bleiben weiterhin Mitglieder der Landesschülervertretung. § 7 Abs. 3 ist anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12122945","since":"1990-09-01"} -->
+<!-- {"label":"§ 21","id":"NOR40204216","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **3. ABSCHNITT**
 **Mitgliedschaft zur Bundesschülervertretung**
 **Zusammensetzung der Bundesschülervertretung**
-§ 21. Der Bundesschülervertretung gehören dreißig Mitglieder an, und zwar:
+§ 21. Der Bundesschülervertretung gehören 29 Mitglieder an, und zwar:
 - 1. die neun Landesschulsprecher aus dem Bereich der allgemeinbildenden höheren Schulen,
 - 2. die neun Landesschulsprecher aus dem Bereich der berufsbildenden mittleren und höheren Schulen sowie der höheren Anstalten der Lehrerbildung und Erzieherbildung,
 - 3. die neun Landesschulsprecher aus dem Bereich der Berufsschulen und
-- 4. drei Mitglieder aus dem Bereich der Zentrallehranstalten (je ein Mitglied aus dem Bereich der Höheren Internatsschulen des Bundes, aus dem Bereich der Höheren technischen und gewerblichen Lehranstalten und des Bundesinstitutes für Heimerziehung in Baden, aus dem Bereich der land- und forstwirtschaftlichen Schulen).
+- 4. zwei Mitglieder aus dem Bereich der Zentrallehranstalten (je ein Mitglied aus dem Bereich der Höheren technischen und gewerblichen Lehranstalten und des Bundesinstitutes für Sozialpädagogik in Baden sowie aus dem Bereich der land- und forstwirtschaftlichen Schulen).
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12122946","since":"1990-09-01"} -->
@@ -209,22 +209,22 @@ language_status: "official"
 (3) Gemäß Abs. 1 oder 2 zurückgetretene Bundesschulsprecher (Stellvertreter) bleiben weiterhin Mitglieder der Bundesschülervertretung. § 7 Abs. 3 und § 20 sind anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40150816","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 24","id":"NOR40204217","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **Abwahl des Bundesschulsprechers, der Stellvertreter**
-§ 24. (1) Zur Abwahl des Bundesschulsprechers ist auf Antrag eines Drittels der Mitglieder der Bundesschülervertretung binnen zwei Wochen ab der Antragstellung eine interne Sitzung einzuberufen (§ 30 Abs. 2). Diese interne Sitzung hat binnen weiterer zwei Wochen stattzufinden. Unterbleibt die Einberufung dieser Sitzung, hat der Bundesminister für Unterricht, Kunst und Kultur auf Antrag eines Drittels der Mitglieder der Bundesschülervertretung eine interne Sitzung zur Abwahl des Bundesschulsprechers (Stellvertreters) einzuberufen, welche innerhalb weiterer zwei Wochen stattzufinden hat.
+§ 24. (1) Zur Abwahl des Bundesschulsprechers ist auf Antrag eines Drittels der Mitglieder der Bundesschülervertretung binnen zwei Wochen ab der Antragstellung eine interne Sitzung einzuberufen (§ 30 Abs. 2). Diese interne Sitzung hat binnen weiterer zwei Wochen stattzufinden. Unterbleibt die Einberufung dieser Sitzung, hat die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung auf Antrag eines Drittels der Mitglieder der Bundesschülervertretung eine interne Sitzung zur Abwahl des Bundesschulsprechers (Stellvertreters) einzuberufen, welche innerhalb weiterer zwei Wochen stattzufinden hat.
 (2) Auf eine beabsichtigte Abwahl eines Stellvertreters ist Abs. 1 mit der Maßgabe anzuwenden, daß zur Antragstellung nur Mitglieder der Bundesschülervertretung berechtigt sind, die dem Schulartbereich des Abzuwählenden angehören.
 (3) Für die Abwahl des Bundesschulsprechers ist die Anwesenheit von zwei Dritteln der Mitglieder der Bundesschülervertretung und eine einfache Mehrheit der abgegebenen gültigen Stimmen erforderlich.
 (4) Für die Abwahl eines Stellvertreters ist die Anwesenheit von zwei Dritteln der Mitglieder der Bundesschülervertretung des jeweiligen Schulartbereiches und eine einfache Mehrheit der jeweils abgegebenen gültigen Stimmen erforderlich. Für die Abwahl stimmberechtigt sind nur Mitglieder der Bundesschülervertretung, die dem Schulartbereich des Abzuwählenden angehören.
 (5) Abgewählte Bundesschulsprecher (Stellvertreter) bleiben weiterhin Mitglieder der Bundesschülervertretung. § 7 Abs. 3 ist anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12122949","since":"1990-09-01"} -->
+<!-- {"label":"§ 25","id":"NOR40204218","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **4. ABSCHNITT**
 **Mitgliedschaft zur Zentrallehranstaltenschülervertretung**
 **Zusammensetzung der Zentrallehranstaltenschülervertretung**
-§ 25. Der Zentrallehranstaltenschülervertretung gehören sechs Mitglieder an, und zwar zwei Mitglieder aus dem Bereich der Höheren Internatsschulen des Bundes, aus dem Bereich der Höheren technischen und gewerblichen Lehranstalten und des Bundesinstitutes für Heimerziehung in Baden sowie aus dem Bereich der land- und forstwirtschaftlichen Schulen (der höheren land- und forstwirtschaftlichen Lehranstalten, der land- und forstwirtschaftlichen Fachschulen und der Forstfachschulen).
+§ 25. Der Zentrallehranstaltenschülervertretung gehören vier Mitglieder an, und zwar zwei Mitglieder aus dem Bereich der Höheren technischen und gewerblichen Lehranstalten und des Bundesinstitutes für Sozialpädagogik in Baden sowie aus dem Bereich der land- und forstwirtschaftlichen Schulen (der höheren land- und forstwirtschaftlichen Lehranstalten, der land- und forstwirtschaftlichen Fachschulen und der Forstfachschulen).
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12122950","since":"1990-09-01"} -->
@@ -233,11 +233,11 @@ language_status: "official"
 § 26. Die Funktionsdauer eines Mitgliedes und eines Ersatzmitgliedes endet durch Zeitablauf, Rücktritt und durch Beendigung des Schulbesuches (§ 33 SchUG). Im letztgenannten Fall durch einen Schulwechsel nur, sofern das Mitglied den bisherigen Schulartbereich (§ 25) verläßt oder den schulbehördlichen Zuständigkeitsbereich wechselt. Das Antreten zur Reifeprüfung, Reife- und Befähigungsprüfung, Befähigungs- oder Abschlußprüfung beendet nicht die Funktionsdauer.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40197182","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 27","id":"NOR40204219","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **Anwendung von Bestimmungen des 2. Abschnitts**
-§ 27. (1) § 7 Abs. 1, 2 und 4 und die §§ 8 bis 18 sowie § 20 sind mit der Maßgabe anzuwenden, daß an die Stelle der Landesschülervertretung die Zentrallehranstaltenschülervertretung, an die Stelle der im § 6 Abs. 1 Z 1 bis 3 genannten Schulartbereiche die im § 25 genannten Schulartbereiche, an die Stelle des Landesschulrates das Bundesministerium für Bildung (jedoch in den §§ 11 Abs. 2 und 18 Abs. 2 der Bundesminister für Bildung), an die Stelle des Präsidenten des Landesschulrates der Bundesminister für Bildung sowie an die Stelle des Landesschulsprechers und der Stellvertreter der Zentrallehranstaltensprecher und dessen Stellvertreter treten.
-(2) § 11 Abs. 2 ist überdies mit der Maßgabe anzuwenden, daß an die Stelle der persönlichen Stimmabgabe die Stimmabgabe auf dem Wege durch die Post tritt und der Bundesminister für Bildung alle erforderlichen Vorkehrungen für die Wahrung des Wahlgeheimnisses zu treffen hat. Der Bundesminister für Bildung hat überdies durch Verordnung eine Frist für die Stimmabgabe festzulegen. Verordnungen zur Festlegung der Frist für die Stimmabgabe sind durch Anschlag an den betreffenden Schulen kundzumachen und treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Die Wahlberechtigten sind in geeigneter Weise auf diese Kundmachungen hinzuweisen.
+§ 27. (1) § 7 Abs. 1, 2 und 4 und die §§ 8 bis 18 sowie § 20 sind mit der Maßgabe anzuwenden, daß an die Stelle der Landesschülervertretung die Zentrallehranstaltenschülervertretung, an die Stelle der im § 6 Abs. 1 Z 1 bis 3 genannten Schulartbereiche die im § 25 genannten Schulartbereiche, an die Stelle des Landesschulrates das Bundesministerium für Bildung, Wissenschaft und Forschung (jedoch in den §§ 11 Abs. 2 und 18 Abs. 2 die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung), an die Stelle des Präsidenten des Landesschulrates die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung sowie an die Stelle des Landesschulsprechers und der Stellvertreter der Zentrallehranstaltensprecher und dessen Stellvertreter treten.
+(2) § 11 Abs. 2 ist überdies mit der Maßgabe anzuwenden, daß an die Stelle der persönlichen Stimmabgabe die Stimmabgabe auf dem Wege durch die Post tritt und die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung alle erforderlichen Vorkehrungen für die Wahrung des Wahlgeheimnisses zu treffen hat. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat überdies durch Verordnung eine Frist für die Stimmabgabe festzulegen. Verordnungen zur Festlegung der Frist für die Stimmabgabe sind durch Anschlag an den betreffenden Schulen kundzumachen und treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Die Wahlberechtigten sind in geeigneter Weise auf diese Kundmachungen hinzuweisen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12122952","since":"1990-09-01"} -->
@@ -256,19 +256,19 @@ language_status: "official"
 (3) Die Sitzungen sind nicht öffentlich.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40197183","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 30","id":"NOR40204222","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **Einberufung von Sitzungen**
-§ 30. (1) Die erste interne Sitzung einer Landesschülervertretung ist vom Präsidenten des Landesschulrates bis spätestens 20. September des jeweiligen Schuljahres einzuberufen. Die erste interne Sitzung der Bundesschülervertretung und die erste interne Sitzung der Zentrallehranstaltenschülervertretung sind vom Bundesminister für Bildung bis zum 15. Oktober des jeweiligen Schuljahres einzuberufen.
+§ 30. (1) Die erste interne Sitzung einer Landesschülervertretung ist vom Präsidenten des Landesschulrates bis spätestens 20. September des jeweiligen Schuljahres einzuberufen. Die erste interne Sitzung der Bundesschülervertretung und die erste interne Sitzung der Zentrallehranstaltenschülervertretung sind von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung bis zum 15. Oktober des jeweiligen Schuljahres einzuberufen.
 (2) Interne Sitzungen einer Schülervertretung sind von ihrem Vorsitzenden, im Falle der Verhinderung von dessen Stellvertreter, nach Bedarf, unter Bekanntgabe des Tagungsortes, des Tagungszeitpunktes und der Tagesordnung einzuberufen. Eine Sitzung, mit Ausnahme der ersten internen Sitzung, ist innerhalb von zwei Wochen einzuberufen, wenn dies schriftlich unter Bekanntgabe des Beratungsgegenstandes wenigstens von einem Drittel der Mitglieder verlangt wird.
-(3) In einem Schuljahr sind höchstens vier gemeinsame Sitzungen einer Landesschülervertretung mit Vertretern des Landesschulrates vom Präsidenten des Landesschulrates, höchstens vier gemeinsame Sitzungen der Zentrallehranstaltenschülervertretung mit Vertretern des Bundesministeriums für Bildung und höchstens vier gemeinsame Sitzungen der Bundesschülervertretung mit Vertretern des Bundesministeriums für Bildung vom Bundesminister für Bildung einzuberufen. Tagungsort, Tagungszeit und Tagesordnung sind mit der Einberufung bekanntzugeben.
+(3) In einem Schuljahr sind höchstens vier gemeinsame Sitzungen einer Landesschülervertretung mit Vertretern des Landesschulrates vom Präsidenten des Landesschulrates, höchstens vier gemeinsame Sitzungen der Zentrallehranstaltenschülervertretung mit Vertretern des Bundesministeriums für Bildung, Wissenschaft und Forschung und höchstens vier gemeinsame Sitzungen der Bundesschülervertretung mit Vertretern des Bundesministeriums für Bildung, Wissenschaft und Forschung von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung einzuberufen. Tagungsort, Tagungszeit und Tagesordnung sind mit der Einberufung bekanntzugeben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40197184","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 31","id":"NOR40204226","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **Leitung der Sitzungen**
 § 31. (1) Die internen Sitzungen einer Schülervertretung werden von ihrem Vorsitzenden, im Falle der Verhinderung von dessen Stellvertreter, geleitet.
-(2) Die gemeinsamen Sitzungen einer Landesschülervertretung werden vom Präsidenten des Landesschulrates oder von einem von ihm zu bestellenden Beamten des Landesschulrates, die gemeinsamen Sitzungen der Zentrallehranstaltenschülervertretung und der Bundesschülervertretung vom Bundesminister für Bildung oder von einem von ihm zu bestellenden Beamten des Bundesministeriums für Bildung geleitet.
+(2) Die gemeinsamen Sitzungen einer Landesschülervertretung werden vom Präsidenten des Landesschulrates oder von einem von ihm zu bestellenden Beamten des Landesschulrates, die gemeinsamen Sitzungen der Zentrallehranstaltenschülervertretung und der Bundesschülervertretung von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung oder von einem von ihm zu bestellenden Beamten des Bundesministeriums für Bildung, Wissenschaft und Forschung geleitet.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12122956","since":"1990-09-01"} -->
@@ -284,13 +284,13 @@ language_status: "official"
 (2) Auf die Beschlußfassung in Bereichsausschüssen ist Abs. 1 erster und zweiter Satz anzuwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40197185","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 34","id":"NOR40204228","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **Einladung von Sachverständigen und Beobachtern**
 § 34. (1) Zu den einzelnen internen und gemeinsamen Sitzungen einer Schülervertretung sowie zu den Bereichsausschüssen können Sachverständige, die einer Schülervertretung als Mitglied nicht angehören, eingeladen werden, wenn dies im Hinblick auf den Beratungsgegenstand zweckmäßig ist, die Finanzierung sichergestellt ist und die Kosten dem Grundsatz der Sparsamkeit und Angemessenheit entsprechen. Über die Einladung von Sachverständigen entscheidet der jeweilige Vorsitzende.
 (2) Soll ein Vertreter von Jugendorganisationen als Sachverständiger eingeladen werden, so hat dies die betreffende Schülervertretung bei Anwesenheit von mindestens der Hälfte der Mitglieder mit einfacher Mehrheit zu beschließen.
 (3) Zu gemeinsamen Sitzungen einer Landesschülervertretung kann der Präsident des Landesschulrates zwei Vertreter der Fachausschüsse beim Landesschulrat, zwei Vertreter von repräsentativen Jugendorganisationen und zwei Vertreter von repräsentativen Eltern- und Familienorganisationen als Beobachter einladen.
-(4) Zu gemeinsamen Sitzungen der Zentrallehranstaltenschülervertretung und der Bundesschülervertretung kann der Bundesminister für Bildung zwei Vertreter der Zentralausschüsse beim Bundesministerium für Bildung, zwei Vertreter von repräsentativen Jugendorganisationen und zwei Vertreter von repräsentativen Eltern- und Familienorganisationen als Beobachter einladen.
+(4) Zu gemeinsamen Sitzungen der Zentrallehranstaltenschülervertretung und der Bundesschülervertretung kann die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung zwei Vertreter der Zentralausschüsse beim Bundesministerium für Bildung, Wissenschaft und Forschung zwei Vertreter von repräsentativen Jugendorganisationen und zwei Vertreter von repräsentativen Eltern- und Familienorganisationen als Beobachter einladen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12122959","since":"1990-09-01"} -->
@@ -306,13 +306,13 @@ language_status: "official"
 § 36. Jede Schülervertretung hat unter Anwendung des § 33 eine Geschäftsordnung zu beschließen, die die näheren Bestimmungen über die Geschäftsführung der Schülervertretung und der Bereichsausschüsse zu enthalten hat.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40197186","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 37","id":"NOR40204230","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **Personal- und Sachaufwand**
-§ 37. Für die Sacherfordernisse der Schülervertretungen und für die Besorgung ihrer Kanzleigeschäfte ist im Rahmen der Landesschulräte bzw. des Bundesministeriums für Bildung Vorsorge zu treffen. Die Kosten hat der Bund zu tragen.
+§ 37. Für die Sacherfordernisse der Schülervertretungen und für die Besorgung ihrer Kanzleigeschäfte ist im Rahmen der Landesschulräte bzw. des Bundesministeriums für Bildung, Wissenschaft und Forschung Vorsorge zu treffen. Die Kosten hat der Bund zu tragen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40197187","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 38","id":"NOR40204233","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **6. ABSCHNITT**
 **Inkrafttreten, Außerkrafttreten**
@@ -323,9 +323,12 @@ language_status: "official"
 (5) Für das Inkrafttreten der durch das Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, geänderten oder eingefügten Bestimmungen gilt Folgendes:
 - 1. § 1 (in der Fassung der Z 2), § 2 Abs. 1 (in der Fassung der Z 4) und 2, § 4 Abs. 4, § 6 Abs. 1 Z 2, § 27 Abs. 1 (in der Fassung der Z 2) und Abs. 2, § 30 Abs. 1 und 3 (in der Fassung der Z 2), § 31 Abs. 2 (in der Fassung der Z 2), § 34 Abs. 4 und § 37 (in der Fassung der Z 2) treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 1 (in der Fassung der Z 1), § 2 Abs. 1 (in der Fassung der Z 3) und 3, § 4 Abs. 2 und 3, § 6 Abs. 2, § 9 Abs. 2, § 10 Abs. 1 und 2, § 11 Abs. 1 und 2, § 17 Abs. 1 und 2, § 18 Abs. 1 und 2, § 27 Abs. 1 (in der Fassung der Z 9 und 15), § 30 Abs. 1 (in der Fassung der Z 11) und 3 (in der Fassung der Z 9 und 11), § 31 Abs. 2 (in der Fassung der Z 9 und 11), § 34 Abs. 3 und § 37 (in der Fassung der Z 16) treten mit 1. Jänner 2019 in Kraft.
+(6) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 41/2018 geänderten oder eingefügten Bestimmungen gilt Folgendes:
+- 1. § 3 Abs. 1, § 29, § 30a samt Überschrift, § 33a samt Überschrift und § 36 treten mit 1. September 2018 in Kraft;
+- 2. § 1, § 2 Abs. 2, § 4 Abs. 4, § 21, § 24 Abs. 1, § 25, § 27 Abs. 1 und 2, § 30 Abs. 3, § 31 Abs. 2, § 34 Abs. 4 und § 37 sowie § 39 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40150823","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 39","id":"NOR40204234","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **Vollziehung**
-§ 39. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Unterricht, Kunst und Kultur betraut.
+§ 39. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung betraut.
