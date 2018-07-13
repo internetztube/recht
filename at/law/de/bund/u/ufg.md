@@ -699,7 +699,7 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 (2) Die in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40192319","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
+<!-- {"label":"§ 53","id":"NOR40204342","since":"2018-07-13","amended_by":"BGBl. I Nr. 39/2018"} -->
 
 **Inkrafttreten**
 § 53. (1) Dieses Bundesgesetz tritt mit 1. April 1993 in Kraft.
@@ -726,4 +726,5 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 - 1. von § 6 Abs. 2c, 2e und 2f Z 1, Abs. 4, § 8 Abs. 1, § 9 Abs. 1 und 3, § 10 Abs. 1, § 11 Abs. 3 Z 2, 3 und 6 bis 8 sowie Abs. 5 und 7 bis 9, § 12 Abs. 4 und 5, § 17 Abs. 1 Z 4 und 5, § 22, § 22a Abs. 1 bis 3, § 28 Z 1 und 2, § 34 Abs. 1 und 2, § 43 Abs. 2, § 45 Z 2 lit. c, § 48c und § 49 Z 1 lit. b, § 50 sowie § 51 Abs. 2 und
 - 2. der Wortfolge „Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft“ in § 13 Abs. 1, § 13 Abs. 5 Z 2 und in § 14 Abs. 1, 3 und 4
 mit Ablauf des 31. Dezember 2021 außer Kraft.
-(18) § 14 in der Fassung des Verwaltungsreformgesetzes BMLFUW, BGBl. I Nr. 58/2017, tritt mit Ablauf des Tages der Kundmachung in Kraft; gleichzeitig tritt § 48 samt Überschrift außer Kraft.
+(19) § 14 in der Fassung des Verwaltungsreformgesetzes BMLFUW, BGBl. I Nr. 58/2017, tritt mit Ablauf des Tages der Kundmachung in Kraft; gleichzeitig tritt § 48 samt Überschrift außer Kraft.
+(20) § 6 Abs. 2f in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2018 tritt mit 1. Jänner 2018 in Kraft.
