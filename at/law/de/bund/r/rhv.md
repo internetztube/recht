@@ -137,10 +137,13 @@ Weiters können in der Abfallinformation der Anfallsort angegeben sowie Fotos de
 (2) Ab dem 15. Mai 2013 ist diese Verordnung auf Recyclingholz anzuwenden, das vor dem 15. Mai 2012 als Produkt verwendet worden ist und weiterhin verwendet werden soll.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40139363","since":"2012-05-15"} -->
+<!-- {"label":"§ 10","id":"NOR40205055","since":"2018-07-13","amended_by":"BGBl. II Nr. 178/2018"} -->
 
 **Inkrafttreten**
-§ 10. Diese Verordnung tritt mit 15. Mai 2012 in Kraft.
+§ 10. (1) Diese Verordnung tritt mit 15. Mai 2012 in Kraft.
+(2) In der Fassung der Verordnung BGBl. II Nr. 178/2018 treten in Kraft:
+- 1. § 1 Z 4, § 3 Z 2 und 9, § 7 Abs. 1 und 2, Anhang 2 Kapitel 1.1 und 2.10 mit dem der Kundmachung folgenden Monatsersten,
+- 2. § 4 Abs. 1 bis 5 und § 7 Abs. 3 mit 1. Jänner 2019.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40139364","since":"2012-05-15"} -->
