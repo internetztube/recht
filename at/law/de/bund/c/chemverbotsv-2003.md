@@ -58,10 +58,11 @@ als Stoffe oder als Bestandteile von Zubereitungen, die zur Verwendung als Farbe
 ## § 17c
 <!-- {"label":"§ 17c","id":"NOR40205059","since":"2018-07-14","amended_by":"BGBl. II Nr. 114/2007"} -->
 
+**Polyzyklische aromatische Kohlenwasserstoffe (PAK)**
 § 17c. (1) Das Herstellen, Inverkehrsetzen und die Verwendung von Wurfscheiben, die einen Masseanteil an polyzyklischen aromatischen Kohlenwasserstoffen (PAK) von mehr als 10 mg/kg – bezogen auf die Trockensubstanz – enthalten, sind verboten.
 (2) Polyzyklische aromatische Kohlenwasserstoffe im Sinne des Abs. 1 sind die im Anhang E angeführten Stoffe.
 (3) Wurfscheiben („Tontauben, Wurftauben“) im Sinne des Abs. 1 sind Gegenstände, die als Zielobjekte beim Schießen und bei Schießübungen dienen.
-(4) Unter Verwendung im Sinne des Abs. 1 ist die Bereithaltung und der Einsatz von Wurfscheiben zu verstehen, unabhängig davon, von wem diese vorgenommen werden (z. B. von öffentlichen Einrichtungen oder von privaten Institutionen in oder ohne Ertragsabsicht sowie von natürlichen oder juristischen Personen).“
+(4) Unter Verwendung im Sinne des Abs. 1 ist die Bereithaltung und der Einsatz von Wurfscheiben zu verstehen, unabhängig davon, von wem diese vorgenommen werden (z.B. von öffentlichen Einrichtungen oder von privaten Institutionen in oder ohne Ertragsabsicht sowie von natürlichen oder juristischen Personen).
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40205060","since":"2018-07-14","amended_by":"BGBl. II Nr. 179/2018"} -->
