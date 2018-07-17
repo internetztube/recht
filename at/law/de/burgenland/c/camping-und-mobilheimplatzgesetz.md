@@ -13,13 +13,13 @@ language_status: "official"
 # Bgld. Camping- und Mobilheimplatzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12002683","since":"1983-03-01"} -->
+<!-- {"label":"§ 1","id":"LBG40019958","since":"2018-07-17","amended_by":"LGBl. Nr. 38/2018"} -->
 
 **1. Abschnitt**
 **Campingplatz**
 **§ 1**
 **Begriff**
-Unter einem Campingplatz im Sinne dieses Gesetzes ist eine Fläche zu verstehen, die im Rahmen des Fremdenverkehrs zum Zwecke des vorübergehenden Aufstellens von Zelten oder Wohnwagen für wenigstens zehn Personen einschließlich des damit verbundenen Abstellens von Kraftfahrzeugen für einen Zeitraum von mehr als einer Woche entgeltlich oder unentgeltlich bereitgestellt wird. Als vorübergehend ist ein Zeitraum von bis zu vier Monaten anzusehen.
+Unter einem Campingplatz im Sinne dieses Gesetzes ist eine Fläche zu verstehen, die im Rahmen des Fremdenverkehrs zum Zwecke des Aufstellens von Zelten oder Wohnwagen für wenigstens zehn Personen einschließlich des damit verbundenen Abstellens von Kraftfahrzeugen für einen Zeitraum von mehr als einer Woche entgeltlich oder unentgeltlich bereitgestellt wird.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40003952","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
@@ -104,12 +104,12 @@ Die Errichtung und der Betrieb sowie jede Änderung eines Campingplatzes, die di
 Wenn die gemäß § 2 Abs. 2 wahrzunehmenden Interessen trotz Einhaltung der im der Bewilligung nach § 8 vorgesehenen Auflagen nicht hinreichend geschützt sind, so hat die Behörde andere oder zusätzliche Auflagen vorzuschreiben. Soweit solche Auflagen nicht zur Vermeidung einer Gefährdung des Lebens oder der Gesundheit der im § 2 Abs. 2 genannten Personen notwendig sind, müssen diese Auflagen für den Inhaber des Campingplatzes wirtschaftlich zumutbar sein.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40003961","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
+<!-- {"label":"§ 11","id":"LBG40019959","since":"2018-07-17","amended_by":"LGBl. Nr. 38/2018"} -->
 
 **§ 11**
 **Zuverlässigkeit des Inhabers**
 (1) Der Inhaber muß eigenberechtigt sein und die Zuverlässigkeit, die für den ordnungsgemäßen Betrieb eines Campingplatzes erforderlich ist, besitzen. Eine Person besitzt diese Zuverlässigkeit nicht, wenn
-- a) sie innerhalb der letzten fünf Jahre wegen eines Verbrechens oder sonst wegen einer gerichtlich strafbaren Handlung gegen Leib und Leben, gegen die Freiheit, gegen fremdes Vermögen oder gegen die Sittlichkeit, wegen einer gemeingefährlichen strafbaren Handlung oder wegen einer gerichtlich strafbaren Handlung nach dem Suchtmittelgesetz, BGBl. Nr. 112/1997, zuletzt geändert durch BGBl. I Nr. 134/2002, verurteilt worden ist sowie nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen Straftat beim Betrieb des Campingplatzes zu befürchten ist, oder
+- a) sie innerhalb der letzten fünf Jahre wegen eines Verbrechens oder sonst wegen einer gerichtlich strafbaren Handlung gegen Leib und Leben, gegen die Freiheit, gegen fremdes Vermögen oder gegen die Sittlichkeit, wegen einer gemeingefährlichen strafbaren Handlung oder wegen einer gerichtlich strafbaren Handlung nach dem Suchtmittelgesetz, BGBl. Nr. 112/1997, zuletzt geändert durch BGBl. I Nr. 116/2017, verurteilt worden ist sowie nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen Straftat beim Betrieb des Campingplatzes zu befürchten ist, oder
 - b) sie mindestens dreimal wegen Übertretungen von Bestimmungen dieses Gesetzes bestraft worden ist und ein weiteres vorschriftswidriges Verhalten zu befürchten ist, oder
 - c) ihr sonstiges Verhalten oder das Verhalten jener Personen, mit denen sie sich in einer Erwerbs- oder Lebensgemeinschaft befindet, die Annahme rechtfertigt, daß der Campingplatz in einer Weise betrieben werden wird, die nicht dem Gesetz entspricht.
 (2) Die Behörde hat Personen, welche die Voraussetzungen nach Abs. 1 nicht erfüllen, den Betrieb des Campingplatzes zu untersagen. Im Falle des Abs. 1 lit. b ist die Untersagung des Betriebes nur anzudrohen oder der Betrieb nur für eine bestimmte Zeit zu untersagen, wenn nach den Umständen des Falles erwartet werden kann, daß diese Maßnahme zur Sicherung eines späteren einwandfreien Verhaltens ausreicht.
@@ -196,21 +196,21 @@ Im Falle eines Wechsels in der Person des Inhabers des Campingplatzes gehen die 
 (2) Das Aufstellen von Mobilheimen auf Mobilheimplätzen bedarf keiner Bewilligung nach dem Burgenländischen Baugesetz 1997, LGBl. Nr. 10/1998 in der jeweils geltenden Fassung, sowie nach dem Burgenländischen Naturschutz- und Landschaftspflegegesetz, LGBl. Nr. 27/1991 in der jeweils geltenden Fassung.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40003967","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
+<!-- {"label":"§ 20","id":"LBG40019960","since":"2018-07-17","amended_by":"LGBl. Nr. 38/2018"} -->
 
 **§ 20**
 **Begriffsbestimmungen**
 (1) Unter einem Mobilheimplatz ist eine Fläche zu verstehen, die dem Aufstellen von mehr als fünf Mobilheimen vorbehalten ist.
-(2) Mobilheim im Sinne dieses Gesetzes ist ein freistehendes, im Ganzen oder in Teilen transportables Wohnobjekt samt Zubehör (Türvorbauten, Schutzdächer, Freitreppen, Veranden, Gerätehütten u. dgl.), welches während der Freizeit benutzt wird und der Erholung dient.
+(2) Mobilheim im Sinne dieses Gesetzes ist ein freistehendes, im Ganzen oder in wenigen Einheiten transportables Wohnobjekt mit oder ohne Achsen einschließlich Zubehör (Türvorbauten, Schutzdächer, Veranden, Gerätehütten und dgl.), welches während der Freizeit benutzt wird und der Erholung dient.
 (3) Ein auf einem Mobilheimplatz nicht nur vorübergehend aufgestellter Wohnwagen gilt als Mobilheim.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40003968","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
+<!-- {"label":"§ 21","id":"LBG40019961","since":"2018-07-17","amended_by":"LGBl. Nr. 38/2018"} -->
 
 **§ 21**
 **Flächenwidmung**
 (1) Mobilheimplätze dürfen nur errichtet und betrieben werden, wenn die für die Errichtung und den Betrieb vorgesehenen Flächen im Flächenwidmungsplan als Baugebiet für Erholungs- oder Fremdenverkehrseinrichtungen gewidmet sind.
-(2) Auf Mobilheimplätzen dürfen mit Ausnahme von Anlagen, die der Trinkwasserversorgung, der Energieversorgung, der Abwasserbeseitigung, zentralen sanitären Einrichtungen, dem Abstellen von Kraftfahrzeugen oder der zentralen Aufbewahrung von Garten-, Freizeit- oder Sportgeräten sowie der Einfriedung gemäß § 25 Abs. 2 dienen, keine baulichen Anlagen errichtet werden.
+(2) Auf Mobilheimplätzen dürfen mit Ausnahme von Bauwerken oder Bauten, die der täglichen Versorgung, der Trinkwasserversorgung, der Energieversorgung, der Abwasserbeseitigung, zentralen sanitären Einrichtungen, dem Abstellen von Kraftfahrzeugen oder der zentralen Aufbewahrung von Garten-, Freizeit- oder Sportgeräten sowie der Einfriedung gemäß § 25 Abs. 2 dienen, keine Bauwerke oder Bauten im Sinne des Burgenländischen Baugesetzes 1997 errichtet werden. Mobilheime, die den Bestimmungen dieses Gesetzes sowie den Aufstellungsrichtlinien des jeweiligen Mobilheimplatzbetreibers im Sinne des § 24 Abs. 7 entsprechen, gelten hiebei nicht als Bauwerke oder Bauten im Sinne des Burgenländischen Baugesetzes 1997.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG40003969","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
@@ -225,32 +225,33 @@ Im Falle eines Wechsels in der Person des Inhabers des Campingplatzes gehen die 
 (3) Der Aufstellplan besteht aus der graphischen Darstellung und der schriftlichen Erläuterung, die alle Angaben zu enthalten hat, die nicht aus der graphischen Darstellung hervorgehen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40003970","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
+<!-- {"label":"§ 23","id":"LBG40019962","since":"2018-07-17","amended_by":"LGBl. Nr. 38/2018"} -->
 
 **§ 23**
 **Ausnützbarkeit des Aufstellplatzes**
 (1) Die für die Aufstellung von Mobilheimen bestimmte Fläche ist in Aufstellplätze zu unterteilen.
-(2) Sofern im Aufstellplan nicht größere Abstände vorgesehen sind, muss der Abstand von Mobilheim zu Mobilheim, gemessen von den jeweils gegenüberliegenden äußersten Anlagenteilen (außen erzeugenden Konturen), mindestens zwei Meter betragen, wobei untergeordnete Bauteile (z. B. Dachvorsprünge, Dachrinnen, Fensterbänke) bis zu einer Tiefe von höchstens 15 cm nicht zu berücksichtigen sind.
+(2) Sofern im Aufstellplan nicht größere Abstände vorgesehen sind, muss der Abstand des Mobilheimes einschließlich des Zubehörs, gemessen von den äußersten Anlagenteilen entweder zur Grenze der benachbarten Pachtparzelle mindestens einen Meter oder bis zum nächsten Mobilheim mindestens zwei Meter betragen, wobei untergeordnete Bauteile (zB Dachvorsprünge, Dachrinnen, Fensterbänke) bis zu einer Tiefe von höchstens 15 cm nicht zu berücksichtigen sind. An der Straßenfluchtlinie sind zumindest an drei Seiten freistehende Gerätehütten auch in der Abstandsfläche zulässig, wenn zum Mobilheim im engeren Sinn ein Mindestabstand von zwei Meter gewährleistet ist, und die Gerätehütte an der Straßenfluchtlinie steht. Es dürfen keine beweglichen oder unbeweglichen Bauteile über die Pachtparzelle reichen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40003971","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
+<!-- {"label":"§ 24","id":"LBG40019963","since":"2018-07-17","amended_by":"LGBl. Nr. 38/2018"} -->
 
 **§ 24**
 **Gestaltung der Mobilheime**
-(1) Gemessen vom verglichenen Niveau des jeweiligen Aufstellplatzes darf die Höhe des Mobilheimes insgesamt vier Meter nicht überschreiten.
-(2) Mobilheime dürfen nicht unterkellert und nur eingeschossig sein.
-(3) Die vom Mobilheim samt Zubehör (§ 20 Abs. 2) überdeckte Fläche darf insgesamt höchstens 60 m2 betragen, wobei Dachvorsprünge bis zu einer Tiefe von 70 cm je Seitenlänge nicht einzurechnen sind. Dachvorsprünge mit größerer Tiefe sind voll einzurechnen.
-(4) Mobilheime müssen so ausgeführt sein, dass sie den Anforderungen der Sicherheit, der Festigkeit, des Brandschutzes sowie der Hygiene entsprechen.
-(5) Die sichere Lagerung und Verwendung von Flüssiggas ist zu gewährleisten. Der Aufstellungsort der Gasflaschen ist gemäß Verordnung der Bundesministerin für Arbeit, Gesundheit und Soziales über die Sicherheits- und Gesundheitsschutzkennzeichnung (Kennzeichnungsverordnung - KennV), BGBl. II Nr. 101/1997, zu kennzeichnen.
-(6) Die Landesregierung hat zum Schutz der in Abs. 4 und 5 umschriebenen Interessen durch Verordnung nähere Vorschriften über die Bauart, Ausführung und Ausstattung von Mobilheimen und Aufstellplätzen sowie die Einhaltung und Überprüfung von Sicherheitsanforderungen zu erlassen.
+(1) Gemessen vom verglichenen Niveau des jeweiligen Aufstellplatzes darf die Höhe des Mobilheimes insgesamt vier Meter nicht überschreiten, wobei die Fußbodenoberkante nicht höher als 70 cm über dem verglichenen Niveau liegen darf.
+(2) Mobilheime dürfen nicht unterkellert und nur eingeschossig sein. Dachterrassen sind nicht zulässig. Sonstige Terrassen dürfen nicht über der Fußbodenoberkante des Mobilheimes liegen. Fundamentplatten und Streifenfundamente sind unzulässig. Ausgenommen von diesem Verbot sind bestehende und noch funktionstüchtige Ausgestaltungen der Bodenunterkonstruktion. Punktförmige Fundamentierungen sind zulässig. Windkraftanlagen sind auf Mobilheimplätzen unzulässig.
+(3) Die vom Mobilheim samt Zubehör (Türvorbauten, Schutzdächer, Veranden, Gerätehütten und dgl.) überdachte Fläche darf insgesamt höchstens 60 m² betragen, wobei Dachvorsprünge bis zu einer Tiefe von 70 cm je Seitenlänge nicht einzurechnen sind. Dachvorsprünge mit größerer Tiefe sind voll einzurechnen. Gerätehütten dürfen nicht größer als 6 m² sein.
+(4) Mobilheime müssen so ausgeführt sein, dass sie den Anforderungen der Sicherheit, der Festigkeit, des Brandschutzes sowie der Hygiene und des Klimaschutzes entsprechen. Ein neues Mobilheim darf eine Energiekennzahl von 180 kWh/m², die durch einen Energieausweis im Sinne der OIB-Richtlinie 6, Ausgabe März 2015, nachzuweisen ist, nicht überschreiten.
+(5) Die sichere Lagerung und Verwendung von Flüssiggas ist zu gewährleisten. Der Aufstellungsort der Gasflaschen ist gemäß Verordnung der Bundesministerin für Arbeit, Gesundheit und Soziales über die Sicherheits- und Gesundheitsschutzkennzeichnung (Kennzeichnungsverordnung - KennV), BGBl. II Nr. 101/1997, in der Fassung der Verordnung BGBl. II Nr. 184/2015, zu kennzeichnen.
+(6) Die Landesregierung kann zum Schutz der in Abs. 4 und 5 umschriebenen Interessen durch Verordnung nähere Vorschriften über die Bauart, Ausführung und Ausstattung von Mobilheimen und Aufstellplätzen sowie die Einhaltung und Überprüfung von Sicherheitsanforderungen erlassen. Feuerstätten mit festen Brennstoffen sind jedenfalls unzulässig.
+(7) Darüber hinaus hat der Mobilheimplatzbetreiber in Aufstellungs- und Gestaltungsrichtlinien die Rahmenbedingungen hinsichtlich der Art (Bauweise) und Gestaltung von Mobilheimen sowie die Zulässigkeit von Nebenanlagen (zB Schwimmbecken, Biotope, Einfriedungen ua.) festzulegen. Der Mobilheimplatzbetreiber hat die Einhaltung der Aufstellungsrichtlinien vertraglich abzusichern und in den Verträgen über Mobilheimplatzparzellen einen Verstoß gegen seine Aufstellungsrichtlinien als fristlosen Kündigungsgrund zu verankern. Diese Aufstellungs- und Gestaltungsrichtlinien sind den Vertragspartnern vor Vertragsabschluss bekanntzugeben und an gut sichtbaren Stellen des Mobilheimplatzes (Anschlagtafeln) anzuschlagen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40003972","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
+<!-- {"label":"§ 25","id":"LBG40019964","since":"2018-07-17","amended_by":"LGBl. Nr. 38/2018"} -->
 
 **§ 25**
 **Gestaltung der Freiflächen**
 (1) Die unbebauten Flächen des Mobilheimplatzes (Freiflächen) sind gärtnerisch auszugestalten und in gepflegtem Zustand zu erhalten.
-(2) Aufstellplätze und Gemeinschaftsflächen dürfen zur Abgrenzung untereinander bis zu einer Höhe von einem Meter eingefriedet sein, wenn hierdurch das einheitliche Erscheinungsbild des Mobilheimplatzes nicht beeinträchtigt wird. Einfriedungen in Massivbauweise sind nicht gestattet.
+(2) Aufstellplätze und Gemeinschaftsflächen dürfen zur Abgrenzung untereinander bis zu einer Höhe von einem Meter eingefriedet sein. Lebende Zäune, Hecken und dgl. dürfen nicht höher als zwei Meter sein, wenn hierdurch das einheitliche Erscheinungsbild des Mobilheimplatzes nicht beeinträchtigt wird. Einfriedungen in Massivbauweise sind nicht gestattet.
 
 ## § 26
 <!-- {"label":"§ 26","id":"LBG40003973","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
@@ -264,12 +265,17 @@ Im Falle eines Wechsels in der Person des Inhabers des Campingplatzes gehen die 
 (5) Jeder Mobilheimplatz muß mit einer solchen Zahl von Abstellplätzen für Kraftfahrzeuge ausgestattet sein, daß für jeden Aufstellplatz, sofern das Abstellen von Kraftfahrzeugen nicht auf dem Aufstellplatz gestattet ist, ein Abstellplatz zur Verfügung steht.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40015419","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 27","id":"LBG40019965","since":"2018-07-17","amended_by":"LGBl. Nr. 38/2018"} -->
 
 **§ 27**
 **Bewilligung**
 (1) In der Entscheidung, mit der die Errichtung (Änderung) des Mobilheimplatzes bewilligt wird, sind die zur Erfüllung der Bestimmungen dieses Gesetzes erforderlichen Bedingungen und Auflagen vorzuschreiben.
 (2) Der für den Bewilligungswerber bestimmten Bewilligung ist der Aufstellplan, der dem Verfahren zugrunde lag, anzuschließen; der Aufstellplan bildet einen Bestandteil der Bewilligung.
+(3) Der Pächter einer Parzelle hat vor Neuaufstellung, wesentlichen Änderungen oder Austausch eines Mobilheims vom Mobilheimplatzbetreiber eine schriftliche Zustimmung dafür einzuholen.
+(4) Der Mobilheimplatzbetreiber hat den Mobilheimplatz regelmäßig wiederkehrend alle sechs Jahre prüfen zu lassen, ob dieser dem Genehmigungsbescheid und dem Aufstellplan entspricht. Die wiederkehrenden Prüfungen sind von akkreditierten Stellen im Rahmen des fachlichen Umfangs ihrer Akkreditierung, staatlich autorisierten Anstalten, Ziviltechnikern oder Gewerbetreibenden, jeweils im Rahmen ihrer Befugnisse durchzuführen. Über jede wiederkehrende Prüfung ist eine Prüfbescheinigung auszustellen.
+(5) Die Prüfbescheinigung ist vom Mobilheimplatzbetreiber bis zum Vorliegen der nächsten Prüfbescheinigung auf dem Mobilheimplatz zur jederzeitigen Einsicht der Behörde aufzubewahren; sie ist auf Verlangen der Behörde, innerhalb einer von der Behörde zu bestimmenden angemessenen Frist, zu übermitteln.
+(6) Werden im Rahmen der Prüfung Mängel oder Abweichungen vom konsensgemäßen Zustand festgestellt, hat die Prüfbescheinigung entsprechende Vorschläge samt angemessenen Fristen für die Behebung der Mängel oder für die Beseitigung der Abweichungen zu enthalten. Der Mobilheimplatzbetreiber hat in diesem Fall unverzüglich eine Ausfertigung dieser Prüfbescheinigung sowie eine diesbezügliche Darstellung der getroffenen und zu treffenden Maßnahmen der zuständigen Behörde zu übermitteln.
+(7) Gemäß Abs. 6 angezeigte Mängel oder Abweichungen, für die in der Prüfbescheinigung Vorschläge zur Behebung der Mängel oder zur Beseitigung der Abweichungen vom konsensgemäßen Zustand innerhalb einer angemessenen Frist enthalten sind, bilden keine Verwaltungsübertretungen im Sinne des § 29, sofern die Behebung oder die Beseitigung innerhalb der angemessenen Frist der Behörde nachgewiesen wird.
 
 ## § 28
 <!-- {"label":"§ 28","id":"LBG40003974","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
@@ -281,7 +287,7 @@ Im Falle eines Wechsels in der Person des Inhabers des Campingplatzes gehen die 
 (3) § 16 Abs. 2 findet mit der Maßgabe Anwendung, dass die Bezirksverwaltungsbehörde neben der Sperre des gesamten Mobilheimplatzes bei Nichtbefolgung von Aufträgen durch den Betreiber auch die Sperre von einzelnen Aufstellplätzen verfügen kann.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40015420","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 29","id":"LBG40019966","since":"2018-07-17","amended_by":"LGBl. Nr. 38/2018"} -->
 
 **4. Abschnitt**
 **Straf- und Übergangsbestimmungen**
@@ -294,8 +300,9 @@ Im Falle eines Wechsels in der Person des Inhabers des Campingplatzes gehen die 
 - 4. wer einer Vorschrift des § 18 Abs. 2 bis 6 zuwiderhandelt;
 - 5. wer einen Aufstellplatz nicht an eine Wasserversorgungsanlage oder an eine bewilligte Abwasserbeseitigungsanlage anschließt;
 - 6. wer sonst einen Camping- oder Mobilheimplatz entgegen einer Bestimmung der Bewilligung nach § 8 betreibt;
-- 7. wer einer Verordnung gemäß §§ 2 Abs. 5 und 24 Abs. 6 zuwiderhandelt.
-(2) Eine Verwaltungsübertretung, die von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 730 Euro, im Falle der Uneinbringlichkeit mit einer Freiheitsstrafe bis zu zwei Wochen zu bestrafen ist, begeht, wer als Benützer eines Mobilheimplatzes den Bestimmungen der §§ 18 Abs. 3, 23 Abs. 2, 24 Abs. 1 bis 5, 25 Abs. 2 oder 26 Abs. 2 oder 4 zuwiderhandelt.
+- 7. wer einer Verordnung gemäß §§ 2 Abs. 5 und 24 Abs. 6 zuwiderhandelt;
+- 8. wer es unterlässt, entgegen § 24 Abs. 7 in Aufstellungs- und Gestaltungsrichtlinien die Rahmenbedingungen hinsichtlich der Art (Bauweise) und Gestaltung von Mobilheimen sowie die Zulässigkeit von Nebenanlagen (zB Schwimmbecken, Biotope, Einfriedungen ua.) festzulegen oder die Aufstellungs- und Gestaltungsrichtlinien an gut sichtbaren Stellen des Mobilheimplatzes (Anschlagtafeln) anzuschlagen oder entgegen § 27 Abs. 3 eine schriftliche Zustimmung vor Neuaufstellung, wesentlichen Änderungen oder Austausch eines Mobilheims vom Mobilheimplatzbetreiber dafür einzuholen, entgegen § 27 Abs. 4 den Mobilheimplatz alle sechs Jahre einer regelmäßig wiederkehrenden Prüfung dahingehend zu unterziehen, ob dieser dem Genehmigungsbescheid und dem Aufstellplan entspricht, entgegen § 27 Abs. 5 die Prüfbescheinigung auf dem Mobilheimplatz zur jederzeitigen Einsicht der Behörde aufzubewahren oder auf Verlangen der Behörde diese nicht oder nicht fristgerecht der Behörde übermittelt, entgegen § 27 Abs. 6 eine Ausfertigung dieser Prüfbescheinigung sowie eine diesbezügliche Darstellung der getroffenen und zu treffenden Maßnahmen der zuständigen Behörde zu übermitteln oder entgegen § 27 Abs. 7 in der Prüfbescheinigung enthaltene Vorschläge zur Behebung der Mängel oder zur Beseitigung der Abweichungen vom konsensgemäßen Zustand fristgerecht deren Behebung oder die Beseitigung der Behörde nachzuweisen oder entgegen § 31 Abs. 3 binnen zwölf Monate nach dem Inkrafttreten des Gesetzes die in § 24 Abs. 7 angeführten Aufstellungs- und Gestaltungsrichtlinien zu erlassen.
+(2) Eine Verwaltungsübertretung, die von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 730 Euro, im Falle der Uneinbringlichkeit mit einer Freiheitsstrafe bis zu zwei Wochen zu bestrafen ist, begeht, wer als Benützer eines Mobilheimplatzes den Bestimmungen der §§ 18 Abs. 3, 23 Abs. 2, 24 Abs. 1 bis 6, 25 Abs. 2 oder 26 Abs. 2 oder 4 zuwiderhandelt.
 
 ## § 30
 <!-- {"label":"§ 30","id":"LBG40003976","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
@@ -305,19 +312,28 @@ Im Falle eines Wechsels in der Person des Inhabers des Campingplatzes gehen die 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinde (§§ 7 Abs. 1 und 5, 18 und 28) sind solche des eigenen Wirkungsbereiches.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40003977","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
+<!-- {"label":"§ 31","id":"LBG40019967","since":"2018-07-17","amended_by":"LGBl. Nr. 38/2018"} -->
 
 **§ 31**
 **Übergangsbestimmungen**
 (1) Campingplätze und Mobilheimplätze, die im Zeitpunkt des Inkrafttretens dieses Gesetzes rechtmäßig bestehen und betrieben werden, gelten als nach diesem Gesetz bewilligt. Die §§ 10 bis 17 sind auf diese Anlagen anzuwenden. Die zum Zeitpunkt des Inkrafttretens dieses Gesetzes anhängigen Verfahren sind nach den Bestimmungen dieses Gesetzes zu beenden.
 (2) § 23 Abs. 2 findet auf bereits aufgestellte Mobilheime keine Anwendung, sofern durch technische Maßnahmen eine Früherkennung eines Brandes und auf Grundlage von Sachverständigengutachten ein dementsprechend hinreichender Brandschutz erreicht werden kann. Dies gilt nicht mehr, wenn ein Wechsel in der Innehabung eines derartigen Mobilheimes eintritt oder dieses ausgetauscht wird.
+(3) Die in § 24 Abs. 7 angeführten Aufstellungs- und Gestaltungsrichtlinien müssen binnen zwölf Monaten nach dem Inkrafttreten des Gesetzes LGBl. Nr. 38/2018 vorliegen. § 24 Abs. 7 zweiter und dritter Satz gelten nicht für zum Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 38/2018 bereits bestehende Mobilheime. Werden diese Mobilheime nach dem Inkrafttreten des Gesetzes LGBl. Nr. 38/2018 geändert, müssen die Änderungen den in § 24 Abs. 7 angeführten Aufstellungs- und Gestaltungsrichtlinien entsprechen. § 23 Abs. 2 sowie § 24 finden auf zum Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 38/2018 nach den bisher geltenden Rechtsvorschriften aufgestellte Mobilheime keine Anwendung, sofern nicht Brandschutzgründe dagegensprechen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40015421","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 32","id":"LBG40019968","since":"2018-07-17","amended_by":"LGBl. Nr. 38/2018"} -->
 
 **§ 32**
 **Inkrafttreten, Außerkrafttreten**
-§ 7 Abs. 5, § 8 Abs. 1, § 9 Abs. 1, §§ 10, 15 Abs. 1, §§ 27 und 29 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(1) § 7 Abs. 5, § 8 Abs. 1, § 9 Abs. 1, §§ 10, 15 Abs. 1, §§ 27 und 29 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(2) § 1, § 11 Abs. 1 lit. a, § 20 Abs. 2, § 21 Abs. 2, § 23 Abs. 2, § 24, § 25 Abs. 2, § 27 Abs. 3 bis 7, § 29 Abs. 1 Z 7 und 8 und Abs. 2 sowie § 31 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 38/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
+
+## § 33
+<!-- {"label":"§ 33","id":"LBG40019957","since":"2018-07-17","amended_by":"LGBl. Nr. 38/2018"} -->
+
+**§ 33**
+**Informationsverfahren**
+Das Gesetz LGBl. Nr. 38/2018, wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2018/116/A).
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40003978","since":"2004-01-29","amended_by":"LGBl. Nr. 14/2004"} -->
