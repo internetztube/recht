@@ -79,11 +79,11 @@ Land- und forstwirtschaftliche Lehrlinge haben die Berufsschule während des Leh
 (7) Die Berufsschulpflicht kann auch durch den Besuch einer nicht mit dem Öffentlichkeitsrecht ausgestatteten Berufsschule (Fachschule) erfüllt werden, doch ist in diesem Falle der ausreichende Erfolg des Unterrichtes durch eine Prüfung über den Jahreslehrstoff am Ende eines jeden Schuljahres an einer öffentlichen Berufsschule nachzuweisen. Wird ein solcher Nachweis nicht erbracht, so hat die Schulbehörde anzuordnen, daß der Berufsschulpflichtige fernerhin eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Berufsschule zu besuchen hat.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12002828","since":"1986-09-01"} -->
+<!-- {"label":"§ 6","id":"LBG40019939","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
 
 **§ 6**
 **Befreiung vom Besuch der Berufsschule**
-(1) Die Schulbehörde hat von Amts wegen oder über Ansuchen des für die Erfüllung der Schulpflicht Verantwortlichen körperlich oder geistig Behinderte, denen der Schulbesuch nicht zumutbar ist, von der Schulpflicht ganz oder teilweise zu befreien.
+(1) Die Schulbehörde hat von Amts wegen oder über Ansuchen des für die Erfüllung der Schulpflicht Verantwortlichen Menschen mit körperlicher oder geistiger Behinderung, denen der Schulbesuch nicht zumutbar ist, von der Schulpflicht ganz oder teilweise zu befreien.
 (2) Die Befreiung ist zu widerrufen, wenn die Voraussetzungen hiefür nicht mehr gegeben sind.
 (3) Die Schulbehörde hat die Gemeinde, in deren Schulpflichtmatrik der Berufsschulpflichtige geführt wird, von der Befreiung bzw. deren Widerruf zu verständigen.
 
@@ -127,7 +127,7 @@ Die Erziehungsberechtigten (§ 62) haben für die Erfüllung der Schulpflicht, i
 (5) Der Schülerheimbeitrag ist von jenen Personen zu leisten, die nach den landarbeitsrechtlichen oder sonstigen Vorschriften für die aus dem Schulbesuch erwachsenden Kosten aufzukommen haben. Ist dieser Beitrag im Hinblick auf die Einkommens-, Vermögens- und Familienverhältnisse des Beitragspflichtigen nicht oder nur teilweise zumutbar, können nichtrückzahlbare Beihilfen aus Landesmitteln in entsprechender Höhe gewährt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40009604","since":"1988-09-01","amended_by":"LGBl. Nr. 14/1989"} -->
+<!-- {"label":"§ 11","id":"LBG40019940","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
 
 **§ 11**
 **Lehrpläne**
@@ -137,7 +137,7 @@ Die Erziehungsberechtigten (§ 62) haben für die Erfüllung der Schulpflicht, i
 - b) Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände (Stundentafel);
 - c) die Aufteilung des Lehrstoffes und der Unterrichtsstunden auf die einzelnen Schulstufen.
 (3) Neben den Pflichtgegenständen können alternative Pflichtgegenstände, Freigegenstände, unverbindliche Übungen sowie Förderunterricht vorgesehen werden. In den Lehrplänen kann auch bestimmt werden, daß zwei oder mehrere der vorgesehenen Pflichtgegenstände als alternative oder als zusammengefaßte Pflichtgegenstände (Gegenstandsgruppen) zu führen sind.
-(4) In den Lehrplänen können die Unterrichtsgegenstände bestimmt werden, in denen aus organisatorischen oder erzieherischen Gründen der Unterricht statt für die gesamte Klasse in Schülergruppen zu erteilen ist. Die Anzahl der Schüler einer Schülergruppe soll 15 nicht überschreiten und 8 nicht unterschreiten. Sofern pädagogische, personelle, sicherheitstechnische, räumliche oder ausstattungsbedingte Umstände es erfordern, kann die Schulbehörde ein Überschreiten dieser Zahl oder ein Unterschreiten auf höchstens 6 zulassen.
+(4) In den Lehrplänen können die Unterrichtsgegenstände bestimmt werden, in denen aus organisatorischen oder erzieherischen Gründen der Unterricht statt für die gesamte Klasse in Schülergruppen zu erteilen ist. Die Schulleiterin oder der Schulleiter hat unter Bedachtnahme auf die Erfordernisse der Pädagogik, Sicherheit und Schulorganisation nach Maßgabe der der Schule zugeteilten Lehrpersonalressourcen festzulegen unter welchen Voraussetzungen Schülergruppen zu bilden sind. Es können Schülerinnen und Schüler mehrerer Klassen zur Erreichung der Mindestzahl zusammengefasst werden. Die Festlegungen sind der Schulbehörde spätestens vier Wochen vor dem Ende des Unterrichtsjahres, das dem betreffenden Schuljahr vorangeht, zur Genehmigung vorzulegen. Die Schulbehörde hat die Genehmigung bis zum Ende des laufenden Unterrichtsjahres zu erteilen oder aus Gründen der Pädagogik, Sicherheit oder Organisation oder aufgrund der Lehrpersonalressourcen Änderungen vorzunehmen. Die Entscheidung ist ohne Aufschub der Schulleiterin oder dem Schulleiter bekannt zu geben. Diese oder dieser hat die Entscheidung dem Schulgemeinschaftsausschuss umgehend zur Kenntnis zu bringen.
 (5) Im Sinne dieses Gesetzes sind zu verstehen:
 - a) unter Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch für alle in die betreffende Schule aufgenommenen Schüler Pflicht ist; der Religionsunterricht ist Pflichtgegenstand, sofern nicht auf Grund des § 1 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, eine schriftliche Abmeldung erfolgt ist;
 - b) unter alternativen Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch zur Wahl gestellt wird, wobei einer von mehreren Unterrichtsgegenständen (Gegenstandsgruppen) gewählt werden muß und der damit gewählte Unterrichtsgegenstand wie ein Pflichtgegenstand gewertet wird;
@@ -156,28 +156,28 @@ Die Erziehungsberechtigten (§ 62) haben für die Erfüllung der Schulpflicht, i
 (4) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehren auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40009606","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
+<!-- {"label":"§ 13","id":"LBG40019941","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
 
 **§ 13**
 **Klassenschülerzahl**
-(1) Eine Klasse darf nur geführt werden, wenn die Schülerzahl mindestens 18 beträgt. Die Schulbehörde kann diese Zahl auf 12 herabsetzen, wenn die Bildungsaufgabe der Schule in anderer Weise nicht erfüllt werden kann. Wird eine Schule in drei oder mehr Schulstufen geführt, so darf mit Zustimmung der Schulbehörde ab der zweiten Schulstufe eine Klasse auch dann geführt werden, wenn die Zahl zwölf nicht erreicht und die Zahl sechs nicht unterschritten wird.
+(1) Die Zahl der Schülerinnen und Schüler in einer Klasse ist von der Schulleiterin oder dem Schulleiter unter Bedachtnahme auf die Erfordernisse der Pädagogik, Sicherheit und räumlichen Verhältnisse an der Schule nach Maßgabe der der Schule zugeteilten Lehrpersonalressourcen festzulegen. § 11 Abs. 4 ist anzuwenden.
 (2) Die Zahl der Schüler in einer Klasse darf 30 nicht überschreiten. Wenn die Einhaltung dieser Schülerzahl aus nicht behebbaren personellen und räumlichen Gründen undurchführbar ist, kann die Klassenschülerzahl mit Zustimmung der Schulbehörde auf 36 erhöht werden.
-(3) Die Schulbehörde hat durch Verordnung zu bestimmen, bei welcher Mindestzahl von Anmeldungen ein alternativer Pflichtgegenstand, ein Freigegenstand oder eine unverbindliche Übung sowie bei welcher Mindestzahl von Schülern ein Förderunterricht abzuhalten ist. Sie hat überdies zu bestimmen, bei Unterschreitung welcher Mindestzahl von teilnehmenden Schülern ein Freigegenstand oder eine unverbindliche Übung ab Ende des laufenden Beurteilungsabschnittes nicht mehr weiterzuführen ist. Sofern die Mindestzahl für die Führung der erwähnten Unterrichtsveranstaltungen in einer Klasse zu gering ist, können Schüler mehrerer Klassen einer oder mehrerer Schulen zur Erreichung der Mindestzahl zusammengefaßt werden.
+(3) Die Schulleiterin oder der Schulleiter hat nach Maßgabe der der Schule zugeteilten Lehrpersonalressourcen festzulegen, bei welcher Mindestzahl von Anmeldungen ein alternativer Pflichtgegenstand, ein Freigegenstand oder eine unverbindliche Übung sowie bei welcher Mindestzahl von Schülerinnen und Schülern ein Förderunterricht abzuhalten ist. Sie oder er hat überdies zu bestimmen, bei Unterschreitung welcher Mindestzahl von teilnehmenden Schülerinnen und Schülern ein Freigegenstand oder eine unverbindliche Übung ab Ende des laufenden Beurteilungsabschnittes nicht mehr weiterzuführen ist. Sofern die Mindestzahl für die Führung der erwähnten Unterrichtsveranstaltungen in einer Klasse zu gering ist, können Schülerinnen und Schüler mehrerer Klassen zur Erreichung der Mindestzahl zusammengefasst werden. § 11 Abs. 4 ist anzuwenden.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"LBG12002832","since":"1988-09-01","amended_by":"LGBl. Nr. 14/1989"} -->
+<!-- {"label":"§ 13a","id":"LBG40019942","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
 
 **§ 13a**
 **Unterrichtsteilung**
-Werden zwei Fachrichtungen innerhalb einer Klasse alternativ geführt, so ist die lehrplanmäßig erforderliche Teilung des Unterrichtes in den alternativ zu führenden Gegenständen in der 1. Schulstufe von einer Mindestteilnehmerzahl von 12 Schülern je Fachrichtung abhängig zu machen. Wird diese Zahl unterschritten, so ist für die Weiterführung die Zustimmung der Schulbehörde einzuholen. Hiebei darf eine Mindestteilnehmerzahl von 6 Schülern nicht unterschritten werden.
+Werden zwei Fachrichtungen innerhalb einer Klasse alternativ geführt, so ist die lehrplanmäßig erforderliche Teilung des Unterrichtes in den alternativ zu führenden Gegenständen nach Maßgabe der der Schule zugeteilten Lehrpersonalressourcen möglich. Die Festlegung erfolgt durch die Schulleiterin oder den Schulleiter. § 11 Abs. 4 ist anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40009607","since":"1988-09-01","amended_by":"LGBl. Nr. 14/1989"} -->
+<!-- {"label":"§ 14","id":"LBG40019943","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
 
 **§ 14**
 **Schuljahr**
 (1) Das Schuljahr beginnt am ersten Montag im September und dauert bis zum Beginn des nächsten Schuljahres.
-(2) Bei den ganzjährigen Fachschulen besteht das Schuljahr aus dem Unterrichtsjahr und den Hauptferien. Das Unterrichtsjahr besteht aus zwei Semestern und den Semesterferien. Das erste Semester beginnt mit dem Schuljahr und endet am ersten Montag im Feber. Das zweite Semester beginnt am zweiten Montag im Feber und endet mit Beginn der Hauptferien.
+(2) Bei den ganzjährigen Fachschulen besteht das Schuljahr aus dem Unterrichtsjahr und den Hauptferien. Das Unterrichtsjahr besteht aus zwei Semestern und den Semesterferien. Das erste Semester beginnt mit dem Schuljahr und endet am zweiten Montag im Feber. Das zweite Semester beginnt an dem den jeweiligen Semesterferien folgenden Montag im Feber und endet mit Beginn der Hauptferien.
 (3) Abweichend von Abs. 2 kann die Schulbehörde für die ganzjährigen Fachschulen aus öffentlichen Interesse durch Verordnung den Anfang der Semesterferien um eine Woche verlegen.
 (4) Bei den saisonmäßigen und lehrgangsmäßigen Berufs- und Fachschulen besteht das Schuljahr aus dem Unterrichtsjahr, der unterrichtsfreien Zeit und den Hauptferien.
 (5) Die Hauptferien beginnen an dem Samstag, der frühestens auf den 28. Juni und spätestens auf den 4. Juli fällt; sie enden mit dem Beginn des nächsten Schuljahres.
@@ -273,7 +273,7 @@ Waldwirtschaft, Landwirtschaft;
 (2) Das Unterrichtsausmaß in den Pflichtgegenständen ist mit mindestens 600 und höchstens 1000 Unterrichtsstunden festzusetzen. Die Gesamtunterrichtsstunden sind auf die Schulstufen unter Bedachtnahme auf die Möglichkeit des Übertrittes nach der ersten Schulstufe in eine berufsschulersetzende Fachschule zu verteilen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40009611","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
+<!-- {"label":"§ 19","id":"LBG40019944","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
 
 **3. Abschnitt**
 **Fachschulen**
@@ -282,17 +282,20 @@ Waldwirtschaft, Landwirtschaft;
 (1) Die Fachschule kann in folgenden Fachrichtungen geführt werden, wobei der Schwerpunkt des an den Schulen vermittelten Fachwissens der jeweiligen Fachrichtung zu entsprechen hat:
 - a) Landwirtschaft;
 - b) in den Sondergebieten der Landwirtschaft:
-  - aa) Ländliche Hauswirtschaft,
+  - aa) Ländliches Betriebs- und Haushaltsmanagement,
   - bb) Gartenbau,
-  - cc) Weinbau einschließlich Kellerwirtschaft
-  - dd) Obstbau einschließlich Obstbaumpflege,
+  - cc) Weinbau und Kellerwirtschaft,
+  - dd) Obstbau und Obstverwertung einschließlich Obstbaumpflege,
   - ee) Molkerei- und Käsereiwirtschaft,
   - ff) Fischereiwirtschaft,
   - gg) Geflügelwirtschaft,
   - hh) Bienenwirtschaft,
-  - ii) Pferdewirtschaft;
-- c) Landwirtschaft mit Wein-, Obst- und Gemüsebau;
-- d) Forstwirtschaft.
+  - ii) Pferdewirtschaft,
+  - jj) Pferdewirtschaft mit Schwerpunkt Green Care,
+  - kk) Landwirtschaft mit Schwerpunkt Ökowirtschaft,
+  - ll) Landwirtschaft mit Schwerpunkt Green Care,
+  - mm) Landwirtschaft mit Schwerpunkt Wein-, Obst-, Pflanzen- und Gemüsebau;
+- c) Forstwirtschaft.
 (2) Die Fachschule kann auch als fachbereichsübergreifende Fachschule geführt werden. Darüber hinaus können mit Verordnung der Landesregierung Fachschulen eingerichtet werden, die den regionalen Entwicklungsmöglichkeiten in der Land- und Forstwirtschaft Rechnung tragen.
 (3) Mit Zustimmung der Schulbehörde können die in Abs. 1 angeführten Fachrichtungen in den einzelnen Klassen nebeneinander (alternativ) geführt werden, wenn dies aufgrund der Struktur der landwirtschaftlichen Betriebe im Einzugsbereich einer Schule erforderlich ist und wenn die Schülerzahl für eine gesonderte Führung von Klassen je Fachrichtung nicht ausreicht.
 (4) Die Fachschule ist in den einzelnen Schulstufen vollschulartig in der Organisationsform einer
@@ -347,7 +350,7 @@ Fremdsprache, Mathematik, politische Bildung, Rechtskunde, Wirtschaftskunde, Bet
 (3) Im Lehrplan der Fachschule können durch Verordnung alternative Pflichtgegenstände oder Freigegenstände insoweit vorgesehen werden, als die Erteilung des Unterrichtes in diesen Gegenständen im Hinblick auf die allgemeine Entwicklung (Stand der Wissenschaft, Strukturwandel in der Landwirtschaft) zweckmäßig erscheint oder für die Berufstätigkeit in den Produktionsverhältnissen, unter denen Schüler ihren künftigen Beruf voraussichtlich ausüben werden, Hilfe bieten kann.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40009615","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
+<!-- {"label":"§ 21","id":"LBG40019945","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
 
 **§ 21**
 **Aufnahmevoraussetzungen**
@@ -358,7 +361,7 @@ Fremdsprache, Mathematik, politische Bildung, Rechtskunde, Wirtschaftskunde, Bet
 - d) die Erklärung des Einverständnisses zur internatsmäßigen Unterbringung.
 (2) Die körperliche Eignung ist gegeben, wenn der Aufnahmewerber in der Lage ist, an den im Lehrplan vorgesehenen Unterrichtsveranstaltungen teilzunehmen. Sie ist durch eine ärztliches Zeugnis nachzuweisen.
 (3) Die Fachschuleignung ist gegeben, wenn die erfolgreiche Teilnahme an den Unterrichtsveranstaltungen erwartet werden kann; sie wird durch Eignungsprüfung festgestellt. Die Eignung ist jedoch als gegeben anzunehmen, wenn der Aufnahmewerber in jener Schulstufe, an welche die Fachschule anschließt, einen günstigen Schulerfolg erzielt hat. Ein solcher liegt vor, wenn das Abschlußzeugnis der achten Schulstufe in keinem Pflichtgegenstand die Note “Nicht genügend” enthält, wobei jeweils die Noten aus Fremdsprachen - ausgenommen Englisch -, Geometrisches Zeichnen und Kurzschrift außer Betracht zu bleiben haben.
-(4) Mit der Aufnahme in die Fachschule ist die internatsmäßige Unterbringung im Schülerheim verbunden. Die Schulbehörde kann ausnahmsweise externen Schulbesuch bewilligen, wenn das Schülerheim überfüllt ist oder dem aufzunehmenden Schüler der tägliche Schulweg zugemutet werden kann.
+(4) Mit der Aufnahme in die Fachschule ist die internatsmäßige Unterbringung im Schülerheim verbunden. Die Schulleiterin oder der Schulleiter kann ausnahmsweise externen Schulbesuch bewilligen, wenn das Schülerheim überfüllt ist oder dem aufzunehmenden Schüler der tägliche Schulweg zugemutet werden kann.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG12002837","since":"1985-07-30"} -->
@@ -421,12 +424,12 @@ ist vom Schulleiter zur Ablegung einer Einstufungsprüfung zuzulassen. Zweck der
 (5) Die Aufnahme gilt ohne weitere Anmeldung für alle an der betreffenden Schule geführten Schulstufen derselben Schulart bis zur Beendigung des Schulbesuches im Sinne des § 46.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG12002841","since":"1985-07-30"} -->
+<!-- {"label":"§ 27","id":"LBG40019946","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
 
 **§ 27**
 **Aufnahme als außerordentlicher Schüler**
 (1) Voraussetzung für die Aufnahme als außerordentlicher Schüler ist, daß der Aufnahmewerber nach Alter und geistiger Reife zur Teilnahme am Unterricht der betreffenden Schulstufe geeignet ist und wichtige in seiner Person liegende Gründe die Aufnahme rechtfertigen. Berufsschulpflichtige sind nur dann als außerordentliche Schüler aufzunehmen, wenn ihre Aufnahme als ordentliche Schüler wegen mangelnder Kenntnis der Unterrichtssprache nicht zulässig ist (§ 26 Abs. 1 lit. b).
-(2) Die Aufnahme als außerordentlicher Schüler im Sinne des Abs. 1 ist höchstens für die Dauer eines Schuljahres zulässig. Nach Beendigung des außerordentlichen Schulbesuches ist der Schüler, wenn er die Voraussetzungen des § 26 Abs. 1 erfüllt, als ordentlicher Schüler aufzunehmen.
+(2) Die Aufnahme als außerordentlicher Schüler im Sinne des Abs. 1 ist höchstens für die Dauer zweier Schuljahre zulässig. Nach Beendigung des außerordentlichen Schulbesuches ist der Schüler, wenn er die Voraussetzungen des § 26 Abs. 1 erfüllt, als ordentlicher Schüler aufzunehmen.
 (3) Gemäß Abs. 1 aufgenommene schulpflichtige außerordentliche Schüler haben alle Pflichtgegenstände der betreffenden Schulstufe zu besuchen.
 (4) Die Aufnahme als außerordentlicher Schüler ist nur dann zulässig, wenn alle als ordentliche Schüler in Betracht kommenden Aufnahmewerber aufgenommen worden sind.
 (5) Aufnahmewerber, die eine Schulstufe als ordentliche Schüler ohne Erfolg besucht haben, dürfen in eine höhere Schulstufe der gleichen Schulart nicht als außerordentliche Schüler aufgenommen werden.
@@ -613,15 +616,13 @@ Sehr gut (1), Gut (2), Befriedigend (3), Genügend (4), Nicht genügend (5).
 (9) Außerordentlichen Schülern ist im Zeitpunkt ihres Ausscheidens bzw. am Ende eines jeden Unterrichtsjahres eine Schulbesuchsbetätigung über die Dauer ihres Schulbesuches bzw. über das Unterrichtsjahr auszustellen, die die Beurteilung ihrer Leistungen in den einzelnen Pflichtgegenständen enthält.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"LBG12007460","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
+<!-- {"label":"§ 41a","id":"LBG40019947","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
 
 **§ 41a**
 **Abschlußprüfung**
-(1) Ein Schüler einer vierstufigen schulpflichtersetzenden Fachschule ist berechtigt zum Erwerb besonderer Qualifikationen seine Ausbildung zusätzlich durch eine Abschlußprüfung am Ende der vierten Schulstufe zu beenden. Die Abschlußprüfung ist öffentlich und umfaßt eine mündliche und eine praktische Prüfung.
-(2) Die Schulbehörde hat nach den Aufgaben und dem Lehrplan der Fachschulen die Prüfungsgebiete und die Prüfungsform festzulegen.
-(3) Vorsitzender der Prüfungskommission für die Abschlußprüfung ist der Landesschulinspektor für das landwirtschaftliche Schulwesen; weitere Mitglieder sind der Schulleiter, drei Lehrer und zwei Beisitzer. Die Beisitzer müssen Absolventen einer Landwirtschaftlichen Fachschule jener Fachrichtung sein, die der Prüfungskandidat besucht. Lehrer und Beisitzer sind vom Schulleiter zu bestellen.
-(4) Der Prüfungskandidat hat “bestanden”, wenn keine Beurteilung mit “Nicht genügend” festgesetzt wurde.
-(5) Eine “nicht bestandene” Prüfung darf höchstens zweimal wiederholt werden.
+(1) Eine Schülerin oder ein Schüler einer mindestens dreistufigen Fachschule kann zum Erwerb besonderer Qualifikationen seine Ausbildung zusätzlich durch eine Abschlussprüfung nach der letzten Schulstufe beenden. Die Abschlussprüfung hat aus einem mündlichen und einem praktischen Teil zu bestehen.
+(2) Der Prüfungskommission für die Abschlussprüfung gehören die Landesschulinspektorin oder der Landesschulinspektor für das landwirtschaftliche Schulwesen oder eine von ihr oder ihm beauftragte Vertreterin als Vorsitzende oder ein von ihr oder ihm beauftragter Vertreter als Vorsitzender, die Schulleiterin oder der Schulleiter, zwei weitere Prüferinnen oder Prüfer aus dem Kreis der Fachlehrerinnen oder Fachlehrer und zwei Beisitzerinnen oder Beisitzer an. Die Beisitzerinnen oder Beisitzer müssen Absolventinnen oder Absolventen einer Landwirtschaftlichen Fachschule jener Fachrichtung sein, die die Prüfungskandidatin oder der Prüfungskandidat besucht. Die Beisitzerinnen oder Beisitzer sind von der Schulleiterin oder dem Schulleiter zu bestellen.
+(3) Die Schulbehörde hat die näheren Bestimmungen über die Abschlussprüfung nach den Aufgaben und dem Lehrplan der Fachschulen mit Verordnung festzulegen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"LBG12002855","since":"1985-07-30"} -->
@@ -633,6 +634,21 @@ Sehr gut (1), Gut (2), Befriedigend (3), Genügend (4), Nicht genügend (5).
 (3) Eine Wiederholungsprüfung darf außer im Fall des Abs. 1 auch in einem oder zwei Freigegenständen, in denen der Schüler mit „Nicht genügend“ beurteilt worden ist, abgelegt werden.
 (4) Die Prüfungen nach Abs. 1 bis 3 haben sich auf den Lehrstoff des betreffenden Unterrichtsgegenstandes auf der ganzen Schulstufe zu beziehen. Die Schulbehörde hat durch Verordnung nach der Art des Unterrichtsgegenstandes festzusetzen, ob die Wiederholungsprüfung schriftlich oder mündlich, nur mündlich oder auch praktisch abzulegen ist.
 (5) Die Beurteilung der Leistungen des Schülers bei der Wiederholungsprüfung hat durch den Lehrer des betreffenden Unterrichtsgegenstandes in der betreffenden Klasse (Prüfer) gemeinsam mit einem zweiten vom Schulleiter zu bestimmenden Lehrer (Beisitzer) zu erfolgen. Im Fall der Verhinderung des als Prüfer in Betracht kommenden Lehrers sowie im Falle des Abs. 2 sind sowohl der Prüfer als auch der Beisitzer vom Schulleiter zu bestellen. Prüfer und Beisitzer sollen den betreffenden Unterrichtsgegenstand unterrichten oder für ihn lehrbefähigt sein. Über den Verlauf der Prüfung ist eine schriftliche Aufzeichnung zu führen. Wenn eine Einigung über die Beurteilung nicht zustande kommt, hat der Schulleiter zu entscheiden.
+
+## § 42a
+<!-- {"label":"§ 42a","id":"LBG40019937","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
+
+**§ 42a**
+**Nostrifikation ausländischer Zeugnisse**
+(1) Zeugnisse über einen im Ausland zurückgelegten Schulbesuch oder über im Ausland abgelegte Prüfungen von Personen mit Hauptwohnsitz im Inland oder von österreichischen Staatsbürgerinnen oder österreichischen Staatsbürgern mit Hauptwohnsitz im Ausland sind auf deren Ansuchen von der Schulbehörde mit einem Zeugnis über einen Schulbesuch oder die Ablegung von Prüfungen im Sinn dieses Gesetzes als gleichwertig anzuerkennen (Nostrifikation), wenn glaubhaft gemacht wird, dass die Nostrifikation für das Erlangen einer angestrebten Berechtigung oder eines angestrebten Anspruches erforderlich ist und die in den folgenden Bestimmungen festgelegten Voraussetzungen erfüllt sind. Eine Nostrifikation ist nicht erforderlich, wenn eine Schülerin oder ein Schüler die Aufnahme in eine Schule anstrebt und die Ablegung von Einstufungsprüfungen (§ 22) zulässig ist.
+(2) Dem Ansuchen sind anzuschließen:
+  - a) die Geburtsurkunde,
+  - b) bei österreichischen Staatsbürgerinnen oder österreichischen Staatsbürgern, die ihren Hauptwohnsitz im Ausland haben, der Nachweis der österreichischen Staatsbürgerschaft, bei Personen, die ihren Hauptwohnsitz im Inland haben, der Nachweis des Hauptwohnsitzes im Inland,
+  - c) Nachweise über den zurückgelegten Schulbesuch bzw. die abgelegten Prüfungen.
+(3) Die Schulbehörde hat zu prüfen, ob der Schulbesuch und die abgelegten Prüfungen den Anforderungen für ein Zeugnis entsprechen, mit dem die Gleichhaltung angestrebt wird.
+(4) Nostrifizierte Zeugnisse gewähren die gleichen Berechtigungen wie Zeugnisse, mit denen sie gleichgehalten werden. Sind die Anforderungen nach Abs. 3 zwar hinsichtlich der Bildungshöhe erfüllt, ist aber eine lehrplanmäßig gleiche Fachrichtung oder Form einer Schulart im Burgenland nicht vorgesehen oder sind nicht alle Voraussetzungen für die mit einem gleichwertigen österreichischen Zeugnis verbundenen Berechtigungen gegeben, so kann die Nostrifikation auch mit eingeschränkten Berechtigungen ausgesprochen werden.
+(5) Die Nostrifikation ist auf dem Zeugnis oder einem damit fest verbundenen Anhang zu beurkunden. Sind die Voraussetzungen für die Nostrifikation nicht gegeben, so ist das Ansuchen abzuweisen.
+(6) Zwischenstaatliche Vereinbarungen über die Anerkennung von im Ausland erworbenen Zeugnissen werden hierdurch nicht berührt.
 
 ## § 43
 <!-- {"label":"§ 43","id":"LBG12002856","since":"1985-07-30"} -->
@@ -649,21 +665,21 @@ Sehr gut (1), Gut (2), Befriedigend (3), Genügend (4), Nicht genügend (5).
 (3) Einem Zeugnis im Sinne der vorstehenden Absätze ist die erfolgreiche Ablegung einer Prüfung über den ausreichenden Erfolg der Teilnahme an einem gleichwertigen Unterricht im Sinne des § 5 Abs. 7 gleichzuhalten.
 
 ## § 44
-<!-- {"label":"§ 44","id":"LBG12002857","since":"1985-07-30"} -->
+<!-- {"label":"§ 44","id":"LBG40019948","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
 
 **§ 44**
 **Wiederholen von Schulstufen**
 (1) Wenn ein Schüler zum Aufsteigen in die nächsthöhere Schulstufe (§ 43) nicht berechtigt ist, darf er die betreffende Schulstufe wiederholen, soweit im Abs. 3 nicht anderes bestimmt ist. Das gleiche gilt, wenn der Schüler die lehrplanmäßige letzte Schulstufe einer Schulart nicht erfolgreich abgeschlossen hat.
-(2) Auf Ansuchen des Schülers hat die Schulbehörde nach Einholung einer Stellungnahme der Klassenkonferenz die Wiederholung einer Schulstufe durch einen Schüler, der zum Aufsteigen in die nächsthöhere Schulstufe berechtigt ist (§ 43), zu bewilligen, wenn die Aufholung eines Leistungsrückstandes, der aus entwicklungs- und milieubedingten oder aus gesundheitlichen Gründen eingetreten ist, ermöglicht werden soll und die Einordnung des Schülers in die neue Klassengemeinschaft zu erwarten ist. Eine solche Wiederholung darf während des gesamten Bildungsganges eines Schülers nur einmal bewilligt werden; ferner sind die Bestimmungen des Abs. 3 anzuwenden. Dem Schüler ist über die wiederholte Schulstufe ein Jahreszeugnis auszustellen. Die Berechtigung des Schülers zum Aufsteigen richtet sich nach diesem Jahreszeugnis, es sei denn, daß das vor der Wiederholung der Schulstufe ausgestellte für ihn günstiger ist.
+(2) Auf Ansuchen des Schülers hat die Schulbehörde nach Einholung einer Stellungnahme der Klassenkonferenz die Wiederholung einer Schulstufe durch einen Schüler, der zum Aufsteigen in die nächsthöhere Schulstufe berechtigt ist (§ 43), zu bewilligen, wenn die Aufholung eines Leistungsrückstandes, der aus entwicklungs- und milieubedingten oder aus gesundheitlichen Gründen eingetreten ist, ermöglicht werden soll und die Einordnung des Schülers in die neue Klassengemeinschaft zu erwarten ist. Eine solche Wiederholung darf während des gesamten Bildungsganges eines Schülers nur zweimal bewilligt werden; ferner sind die Bestimmungen des Abs. 3 anzuwenden. Dem Schüler ist über die wiederholte Schulstufe ein Jahreszeugnis auszustellen. Die Berechtigung des Schülers zum Aufsteigen richtet sich nach diesem Jahreszeugnis, es sei denn, daß das vor der Wiederholung der Schulstufe ausgestellte für ihn günstiger ist.
 (3) Wenn ein Schüler im Falle der Wiederholung der Schulstufe die nach § 45 zulässige Höchstdauer des Schulbesuches überschreiten würde, darf er die betreffende Schulstufe nicht wiederholen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG12002858","since":"1985-07-30"} -->
+<!-- {"label":"§ 45","id":"LBG40019949","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
 
 **§ 45**
 **Höchstdauer des Schulbesuches**
 (1) Der Besuch der Berufsschule ist längstens bis zum Ende des Unterrichtsjahres zulässig, in dem das Lehr- oder Arbeitsverhältnis endet.
-(2) Zum Abschluß einer Fachschule mit einer bis vier Schulstufen darf ein Schüler höchstens um ein Schuljahr länger benötigen, als der Zahl der Schulstufen entspricht.
+(2) Zum Abschluß einer Fachschule darf ein Schüler höchstens um zwei Schuljahre länger benötigen, als der Zahl der Schulstufen entspricht.
 
 ## § 46
 <!-- {"label":"§ 46","id":"LBG12002859","since":"1985-07-30"} -->
@@ -697,7 +713,7 @@ Die Schüler sind verpflichtet, durch ihre Mitarbeit und ihre Einordnung in die 
 Die Schulbehörde hat durch Verordnung die näheren Vorschriften über das Verhalten der Schüler in der Schule, im Schülerheim und bei Schulveranstaltungen, über Maßnahmen zur Sicherheit der Schüler in der Schule, im Schülerheim und bei Schulveranstaltungen sowie zur Ermöglichung eines ordnungsgemäßen Schul- bzw. Heimbetriebes auf Grund der Bestimmungen dieses Abschnittes und unter Bedachtnahme auf das Alter der Schüler, die Schulart sowie die der Schule obliegenden Aufgaben zu erlassen. Die Schulkonferenz kann darüber hinaus, soweit es die besonderen Verhältnisse erfordern, eine Hausordnung erlassen; sie ist der Schulbehörde zur Kenntnis zu bringen und durch Anschlag in der Schule kundzumachen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG12002862","since":"1985-07-30"} -->
+<!-- {"label":"§ 49","id":"LBG40019950","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
 
 **§ 49**
 **Fernbleiben von der Schule**
@@ -715,7 +731,7 @@ Die Schulbehörde hat durch Verordnung die näheren Vorschriften über das Verha
 (3) Der Schüler hat den Klassenvorstand oder den Schulleiter von jeder Verhinderung innerhalb von drei Tagen unter Angabe des Grundes zu benachrichtigen. Auf Verlangen des Klassenvorstandes oder des Schulleiters hat die Benachrichtigung schriftlich zu erfolgen. Bei einer länger als eine Woche dauernden Krankheit oder Erholungsbedürftigkeit ist ein ärztliches Zeugnis vorzulegen.
 (4) Die Verwendung von Schülern zu häuslichen, landwirschaftlichen oder sonstigen Arbeiten ist, soweit nicht Abs. 2 lit. d in Betracht kommt, nicht als Rechtfertigung für eine Verhinderung anzusehen.
 (5) Die Teilnahme an den von den gesetzlich anerkannten Kirchen- und Religionsgesellschaften zu besonderen Anlässen des schulischen oder staatlichen Lebens, insbesondere zu Beginn und am Ende des Schuljahres abgehaltenen Schülergottesdiensten sowie die Teilnahme an religiösen Übungen oder Veranstaltung ist den Lehrern und Schülern freigestellt. Den Schülern ist hiefür vom Schulleiter die Erlaubnis zum Fernbleiben vom Unterricht im bisher üblichen Ausmaß zu erteilen.
-(6) Auf Ansuchen des Schülers kann im übrigen die Erlaubnis zum Fernbleiben aus begründetem Anlaß für einzelne Stunden bis zu einem Tag der Schulleiter, darüber hinaus jedoch nur die Schulbehörde erteilen.
+(6) Auf Ansuchen des Schülers kann im übrigen die Erlaubnis zum Fernbleiben aus begründetem Anlaß für einzelne Stunden bis zu drei Tage der Schulleiter, darüber hinaus jedoch nur die Schulbehörde erteilen.
 (7) Wenn ein Schüler einer Fachschule länger als eine Woche dem Unterricht fernbleibt, ohne das Fernbleiben zu rechtfertigen (Abs.3) und auch auf schriftlichen Aufforderung hin eine Mitteilung binnen einer weiteren Woche nicht eintrifft, so gilt der Schüler als vom Schulbesuch abgemeldet (§ 46 Abs. 2 lit. c). Die Wiederaufnahme des Schülers ist nur mit Bewilligung der Schulbehörde zulässig, die nur dann zu erteilen ist, wenn das Fernbleiben und die Unterlassung der Mitteilung an die Schule nachträglich gerechtfertigt wird.
 
 ## § 50
@@ -737,20 +753,20 @@ Die Schulbehörde hat durch Verordnung die näheren Vorschriften über das Verha
 (4) Im Rahmen der Mitwirkung an der Erziehung kann das Verhalten des Schülers außerhalb der Schule berücksichtigt werden; hiebei dürfen nur Maßnahmen gemäß Abs. 1 und § 52 gesetzt werden. Eine Bestrafung für ein Verhalten, das Anlaß zu Maßnahmen der Erziehungsberechtigten, der Jugendwohlfahrtsbehörden, sonstiger Verwaltungsbehörden oder der ordentlichen Gerichte ist, ist unzulässig.
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG40009618","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
+<!-- {"label":"§ 52","id":"LBG40019951","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
 
 **§ 52**
 **Verständigungspflichten der Schule**
-Wenn es die Erziehungssituation eines Schülers erfordert, haben der Klassenvorstand oder der Schulleiter das Einvernehmen mit den Erziehungsberechtigten zu pflegen. Wenn die Erziehungsberechtigten ihre Pflichten offenbar nicht erfüllen, hat der Schulleiter das zuständige Pflegschaftsgericht (Vormundschaftsgericht), falls voraussichtlich die Voraussetzungen zur Anordnung der Erziehungshilfe nach § 31 des Burgenländischen Jugendwohlfahrtsgesetzes, LGBl. Nr. 32/1992, in der jeweils geltenden Fassung, gegeben sind, die zuständige Bezirksverwaltungsbehörde (Jugendamt) zu verständigen. Das zuständige Pflegschaftsgericht (Vormundschaftsgericht) ist ferner zu verständigen, wenn die Erfüllung der Aufgabe der Schule durch die Uneinigkeit der Erziehungsberechtigten gefährdet erscheint.
+Wenn es die Erziehungssituation eines Schülers erfordert, haben der Klassenvorstand oder der Schulleiter das Einvernehmen mit den Erziehungsberechtigten zu pflegen. Wenn die Erziehungsberechtigten ihre Pflichten offenbar nicht erfüllen, hat der Schulleiter das zuständige Pflegschaftsgericht (Vormundschaftsgericht), falls voraussichtlich die Voraussetzungen zur Anordnung der Erziehungshilfe nach § 31 des Burgenländischen Kinder- und Jugendhilfegesetzes, LGBl. Nr. 62/2013, in der jeweils geltenden Fassung, gegeben sind, die zuständige Bezirksverwaltungsbehörde (Jugendamt) zu verständigen. Das zuständige Pflegschaftsgericht (Vormundschaftsgericht) ist ferner zu verständigen, wenn die Erfüllung der Aufgabe der Schule durch die Uneinigkeit der Erziehungsberechtigten gefährdet erscheint.
 
 ## § 53
-<!-- {"label":"§ 53","id":"LBG12002865","since":"1985-07-30"} -->
+<!-- {"label":"§ 53","id":"LBG40019952","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
 
 **§ 53**
 **Ausschluß eines Schülers**
 (1) Wenn ein Schüler seine Pflichten (§ 47) in schwerwiegender Weise verletzt und die Anwendung von Erziehungsmitteln (§ 51) erfolglos bleibt, oder wenn das Verhalten eines Schülers eine dauernde Gefährdung anderer Schüler hinsichtlich ihrer Sittlichkeit, körperlichen Sicherheit oder ihres Eigentums darstellt, ist der Schüler von der Schule auszuschließen.
 (2) Den Antrag auf Ausschluß des Schülers hat die Schulkonferenz an die Schulbehörde zu stellen. Dem Schüler ist vor der Beschlußfassung über die Antragstellung Gelegenheit zur Rechtfertigung zu geben. Überdies ist den Erziehungsberechtigten Gelegenheit zur Stellungnahme zu geben. Die Schulkonferenz hat bei ihrer Beratung die für und gegen den Ausschluß sprechenden Gründe zu berücksichtigen und ihren Antrag zu begründen. Eine Zweitschrift des Antrages ist dem Schüler zuzustellen.
-(3) Die Schulbehörde hat bei Gefahr im Verzug auszusprechen, daß der Schüler vom weiteren Schulbesuch suspendiert wird. Die Suspendierung darf mit höchstens vier Wochen bemessen werden; sie ist unverzüglich aufzuheben, sobald sich im Zuge des Verfahrens ergibt, daß die Voraussetzungen nach Abs. 1 nicht oder nicht mehr gegeben sind. Der Schüler ist berechtigt, sich während der Suspendierung über den durchgenommenen Lehrstoff regelmäßig zu informieren. Am Ende eines Unterrichtsjahres ist dem Schüler Gelegenheit zur Ablegung einer Feststellungsprüfung gemäß § 39 Abs. 2 zu geben, soweit eine Beurteilung wegen der Dauer der Suspendierung sonst nicht möglich wäre.
+(3) Die Schulleiterin oder der Schulleiter hat bei Gefahr im Verzug auszusprechen, daß der Schüler vom weiteren Schulbesuch suspendiert wird. Die Suspendierung darf mit höchstens vier Wochen bemessen werden; sie ist unverzüglich aufzuheben, sobald sich im Zuge des Verfahrens ergibt, daß die Voraussetzungen nach Abs. 1 nicht oder nicht mehr gegeben sind. Der Schüler ist berechtigt, sich während der Suspendierung über den durchgenommenen Lehrstoff regelmäßig zu informieren. Am Ende eines Unterrichtsjahres ist dem Schüler Gelegenheit zur Ablegung einer Feststellungsprüfung gemäß § 39 Abs. 2 zu geben, soweit eine Beurteilung wegen der Dauer der Suspendierung sonst nicht möglich wäre.
 (4) Die Schulbehörde hat nach Durchführung des Ermittlungsverfahrens die Beendigung des Ausschlußverfahrens festzustellen, wenn die Voraussetzungen im Sinne des Abs. 1 für einen Ausschluß nicht vorliegen. Sie kann zugleich dem Schüler eine Rüge erteilen oder eine Maßnahme nach § 51 Abs. 2 anordnen, wenn sein Verhalten zwar einen Ausschluß nicht begründet, er aber sonst gegen seine Pflichten verstoßen hat. Andernfalls hat die Schulbehörde den Ausschluß des Schülers mit Bescheid auszusprechen.
 (5) Der Ausschluß kann sich auf die betreffende Schule oder auf alle Schulen in einem näher zu bestimmenden Umkreis erstrecken. Von den verschiedenen Formen des Ausschlusses ist jeweils nur jene Form auszusprechen, mit der der angestrebte Sicherungszweck im Sinne des Abs. 1 bereits erreicht werden kann.
 (6) Im Falle eines Ausschlusses ist die Aufnahme in eine Schule, auf die sich der Ausschluß erstreckt, weder als ordentlicher noch als außerordentlicher Schüler zulässig.
@@ -839,7 +855,7 @@ Die Festsetzung des Umfanges der Mitwirkungsrechte und der Mitbestimmungsrechte 
 (4) Veranstaltungen der Schülermitverwaltung (Abs. 3) unterliegen nicht der Aufsichtspflicht des Lehrers (des Schulleiters). Die Befugnis der Lehrer (des Schulleiters), an diesen Veranstaltungen teilzunehmen, wird davon nicht berührt.
 
 ## § 61
-<!-- {"label":"§ 61","id":"LBG12002872","since":"1985-07-30"} -->
+<!-- {"label":"§ 61","id":"LBG40019953","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
 
 **§ 61**
 **Schülervertreter, Wahl und Abberufung, Versammlung der Schülervertreter**
@@ -851,7 +867,7 @@ Die in lit. a und b genannten Schülervertreter werden im Falle ihrer Verhinderu
 (3) Die Schülervertreter bilden in ihrer Gesamtheit die Versammlung der Schülervertreter. Die Einberufung der Versammlung obliegt dem Schulsprecher (dessen Stellvertreter). Den Vorsitz in der Versammlung führt der Schulsprecher (dessen Stellvertreter).
 (4) Die Festsetzung des Wirkungsbereiches der Schülervertreter steht dem Schulgemeinschaftsausschuß zu (§ 65).
 (5) Wählbar zum Klassensprecher (dessen Stellvertreter) ist jeder Schüler der betreffenden Klasse, zum Schulsprecher (dessen Stellvertreter) jeder Schüler der Schule. Der Schulgemeinschaftsausschuß (§ 65) hat einem Schüler die Wählbarkeit abzuerkennen, wenn er wegen eines schwerwiegenden ordnungswidrigen Verhaltens oder wegen Gefährdung seines erfolgreichen Abschlusses der betreffenden Schulstufe zur Erfüllung der Aufgaben eines Schülervertreters ungeeignet erscheint.
-(6) Die Wahl zum Klassensprecher hat unter der Leitung des Klassenvorstandes, zum Schulsprecher unter der Leitung des Schulleiters oder eines von ihm beauftragten Lehrers innerhalb der ersten zwei Monate eines jeden Unterrichtsjahres, bei lehrgangsmäßigen Berufsschulen innerhalb der ersten Woche des Lehrganges, für die Zeit bis zur nächsten Wahl stattzufinden. Zugleich mit diesen Wahlen sind für die Klassensprecher jeweils ein, für den Schulsprecher zwei Stellvertreter zu wählen.
+(6) Die Wahl zum Klassensprecher hat unter der Leitung des Klassenvorstandes, zum Schulsprecher unter der Leitung des Schulleiters oder eines von ihm beauftragten Lehrers innerhalb der ersten drei Monate eines jeden Unterrichtsjahres, bei lehrgangsmäßigen Berufsschulen innerhalb der ersten Woche des Lehrganges, für die Zeit bis zur nächsten Wahl stattzufinden. Zugleich mit diesen Wahlen sind für die Klassensprecher jeweils ein, für den Schulsprecher zwei Stellvertreter zu wählen.
 (7) Gewählt ist, wer die unbedingte Mehrheit der abgegebenen Stimmen auf sich vereinigt. Erreicht keiner der Vorgeschlagenen die unbedingte Mehrheit, so hat zwischen jenen beiden Kandidaten, die die meisten Stimmen auf sich vereinigt haben, eine Stichwahl stattzufinden. Bei Stimmengleichheit entscheidet das Los.
 (8) Die gewählten Schülervertreter bedürfen keiner Bestätigung. Die Funktion eines Schülervertreters endet durch Zeitablauf, Ausscheiden aus dem Verband, für den er gewählt wurde (Klasse, Schule), Rücktritt oder Abwahl. Ein Schülervertreter ist abgewählt, wenn es die unbedingte Mehrheit der jeweils Wahlberechtigten (Abs.2) beschließt. Auf die Abwahl ist Abs. 6 mit der Abweichung anzuwenden, daß zu diesem Zweck der Klassenvorstand bzw. der Schulleiter oder ein von ihm beauftragter Lehrer die jeweils Wahlberechtigten einzuberufen hat, wenn es ein Drittel von diesen verlangt. Die Frist für die Einberufung beträgt zwei Wochen, gerechnet von dem Zeitpunkt, zu dem das Verlangen gestellt wurde.
 (9) Bei Ausscheiden eines Schülervertreters aus seiner Funktion sind unverzüglich Neuwahlen durchzuführen. Die Funktion des neugewählten Schülervertreters dauert bis zur nächsten gemäß Abs. 6 durchzuführenden Wahl.
@@ -1028,12 +1044,12 @@ ein Widerspruch an die Schulbehörde zulässig. Der Widerspruch ist innerhalb ei
 Die Schulbehörde hat über Einsprüche in den Fällen des § 71a binnen drei Wochen nach Einlangen einen Bescheid zu erlassen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"LBG40009621","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
+<!-- {"label":"§ 74","id":"LBG40019954","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
 
 **§ 74**
 **Schulverzeichnisse, Protokolle, Formblätter, Ersatzbestätigungen für verlorene Zeugnisse**
 (1) Die Schulbehörde hat durch Verordnung nach den Erfordernissen der einzelnen Schularten Bestimmungen über Form, Inhalt, Führung und Aufbewahrung der in den Schulen zu führenden Aufzeichnung und über die sonstigen bei der Vollziehung dieses Gesetzes zu verwendenden Formblätter zu erlassen.
-(2) Die Ausstellung einer Ersatzbestätigung für ein verlorenes Zeugnis einer Berufs- oder Fachschule, die im Burgenland ihren Sitz hat oder hatte, kann bei der Schulbehörde beantragt werden. Der Antragsteller hat glaubhaft zu machen, daß die Bemühungen um die Wiedererlangung des verlorenen Zeugnisses oder die Ausstellung einer Zweitschrift ohne sein Verschulden ergebnislos geblieben sind.
+(2) Die Ausstellung einer Ersatzbestätigung für ein verlorenes Zeugnis einer Berufs- oder Fachschule, die im Burgenland ihren Sitz hat oder hatte, kann bei der betreffenden Schule beantragt werden. Der Antragsteller hat glaubhaft zu machen, daß die Bemühungen um die Wiedererlangung des verlorenen Zeugnisses oder die Ausstellung einer Zweitschrift ohne sein Verschulden ergebnislos geblieben sind.
 (3) Dem Ansuchen sind anzuschließen:
 - a) Geburtsurkunde;
 - b) Staatsbürgerschaftsnachweis und Nachweis des Wohnsitzes im Sinne des § 24 der Landtagswahlordnung 1995, LGBl. Nr. 4/1996, in der jeweils geltenden Fassung;
@@ -1090,18 +1106,17 @@ In der Verordnung ist auch auszusprechen, ob ein angegliedertes Schülerheim sti
 (3) Der Schulbehörde kommt ferner die Schulaufsicht auf dem Gebiete des land- und forstwirtschaftlichen Berufs- und Fachschulwesens und des land- und forstwirtschaftlichen Erziehungswesens in den Angelegenheiten der Schülerheime im Sinne des § 1 zu.
 
 ## § 79
-<!-- {"label":"§ 79","id":"LBG12002887","since":"1985-07-30"} -->
+<!-- {"label":"§ 79","id":"LBG40019955","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
 
 **§ 79**
 **Schulaufsichtsorgane**
-(1) Die Schulbehörde hat zur Wahrnehmung der Schulaufsichtsangelegenheiten einen „Landesschulinspektor für das Landwirtschaftliche Schulwesen“ sowie für einzelne Gegenstände oder Gegenstandsgruppen die erforderliche Anzahl von Fachinspektoren als Beamte des Schulaufsichtsdienstes zu bestellen. Voraussetzung für die Bestellung sind die Befähigungsprüfung für den land- und forstwirtschaftlichen Lehr- und Förderungsdienst und entsprechende Erfahrungen auf dem Gebiet des land- und forstwirtschaftlichen Schulwesens.
-(2) Die Schulaufsichtsorgane haben unter Bedachtnahme auf Abs. 3 insbesondere
-- a) die Einhaltung des Lehrplanes, die Unterrichtsführung, den Unterrichtserfolg sowie die erzieherische Tätigkeit der Lehrer,
-- b) die Einhaltung der Vorschriften über die Ordnung von Unterricht und Erziehung,
-- c) den Zustand der Schule (des Schülerheimes) in räumlicher, einrichtungsmäßiger und schulhygienischer Beziehung
-zu überwachen und die Lehrer in diesen Angelegenheiten zu beraten.
-(3) Die den Beamten des Schulaufsichtsdienstes im einzelnen obliegenden Pflichten sind durch Dienstanweisung der Schulbehörde festzulegen.
-(4) Andere Organe der Schulbehörde dürfen dem Unterricht an einer Schule nur in Anwesenheit eines Beamten des Schulaufsichtsdienstes beiwohnen.
+(1) Die Schulbehörde hat zur Wahrnehmung der Schulaufsichtsangelegenheiten ein entsprechend fach- und schulkundiges Schulaufsichtsorgan zu bestellen („Landesschulinspektorin oder Landesschulinspektor für das Landwirtschaftliche Schulwesen“).
+(2) Das Schulaufsichtsorgan hat unter Bedachtnahme auf Abs. 3 insbesondere
+- a) die Einhaltung des Lehrplanes, die Unterrichtsführung, den Unterrichtserfolg sowie die erzieherische Tätigkeit der Lehrerinnen und Lehrer;
+- b) die Einhaltung der Vorschriften über die Ordnung von Unterricht und Erziehung;
+- c) den Zustand der Schule (des Schülerinnen- und Schülerheimes) in räumlicher, einrichtungsmäßiger und schulhygienischer Beziehung zu überwachen und die Lehrer in diesen Angelegenheiten zu beraten.
+Außerdem obliegt dem Schulaufsichtsorgan die fachliche Beratung der Lehrerinnen und Lehrer sowie der Erzieherinnen und Erzieher.
+(3) Die dem Schulaufsichtsorgan im Einzelnen obliegenden Pflichten sind durch Dienstanweisung der Schulbehörde festzulegen.
 
 ## § 80
 <!-- {"label":"§ 80","id":"LBG12002888","since":"1985-07-30"} -->
@@ -1375,11 +1390,23 @@ Verordnungen gemäß §§ 15 Abs. 2, 16 Abs. 2 und 3, 22 Abs. 1, 35 Abs. 2 sowie
 **Freiheit von Landesverwaltungsabgaben**
 Ansuchen, Bestätigungen, Bescheide und Zeugnisse auf Grund dieses Gesetzes oder der hiezu erlassenen Verordnungen sind - ausgenommen in Verfahren nach den Bestimmungen des § 34 Abs. 5 und § 74 Abs. 2 bis 4 - von der Entrichtung von Landesverwaltungsabgaben befreit.
 
+## § 103a
+<!-- {"label":"§ 103a","id":"LBG40019938","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
+
+**§ 103a**
+**Umsetzung von Unionsrecht**
+Mit diesem Gesetz werden folgende Richtlinien umgesetzt:
+- 1. Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 016 vom 25.11.2003 S. 44, in der Fassung der Richtlinie 2011/51/EU, ABl. Nr. 132 vom 11. Mai 2011 S. 1;
+- 2. Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, ABl. Nr. L 229 vom 29.04.2004 S. 35;
+- 3. Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 12.12.2006 S. 36;
+- 4. Richtlinie 2016/801/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zu Forschungs- oder Studienzwecken, zur Absolvierung eines Praktikums, zur Teilhabe an einem Freiwilligendienst, Schüleraustauschprogrammen oder Bildungsvorhaben und zur Ausübung einer Au-pair-Tätigkeit, ABl. Nr. L 132 vom 11.05.2016 S. 21.
+
 ## § 104
-<!-- {"label":"§ 104","id":"LBG40015703","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 104","id":"LBG40019956","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
 
 **§ 104**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit Ausnahme der Bestimmungen über die Berufsschulpflicht (§§ 4 bis 7 und 9) nach Ablauf des Tages der Verlautbarung im Landesgesetzblatt in Kraft.
 (2) Die Bestimmungen über die Berufsschulpflicht (§§ 4 bis 7 und 9) treten am 1. 9. 1986 in Kraft.
 (3) Das Inhaltsverzeichnis, § 39 Abs. 7, § 51 Abs. 4, § 68 Abs. 4, § 69 Abs. 1 und 3, § 70 Abs. 3, §§ 71, 71a, 72 Abs. 1 und § 73 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(4) § 6 Abs. 1, § 11 Abs. 4, § 13 Abs. 1 und 3, §§ 13a, 14 Abs. 2, § 19 Abs. 1, § 21 Abs. 4, § 27 Abs. 2, §§ 41a, 42a, 44 Abs. 2, § 45 Abs. 2, § 49 Abs. 6, §§ 52, 53 Abs. 3, § 61 Abs. 6, § 74 Abs. 2, § 79 Abs. 1 bis 3 und § 103a in der Fassung des Gesetzes LGBl. Nr. 37/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
