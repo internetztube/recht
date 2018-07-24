@@ -499,7 +499,7 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 (2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der in § 197 Abs. 3 LBDG 1997 zitierten Fassung anzuwenden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40019161","since":"2017-05-25","amended_by":"LGBl. Nr. 31/2017"} -->
+<!-- {"label":"§ 39","id":"LBG40020071","since":"2018-07-24","amended_by":"LGBl. Nr. 40/2018"} -->
 
 **§ 39**
 **Inkrafttreten, Außerkrafttreten**
@@ -515,3 +515,4 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 - 2. der den § 25a betreffenden Eintrag im Inhaltsverzeichnis, § 24 Abs. 1, § 24 Abs. 4 in der Fassung der Z 5 dieses Gesetzes, § 24 Abs. 5, § 25 Abs. 2 und § 25a mit 1. November 2015; gleichzeitig treten § 24 Abs. 2 und § 25 Abs. 3 außer Kraft.
 (5) § 24 Abs. 4, 7, 8 und 9 in der Fassung des Gesetzes LGBl. Nr. 64/2016 treten mit 1. Jänner 2016 in Kraft.
 (6) § 24 Abs. 4, 7, 8 und 9 in der Fassung des Gesetzes LGBl. Nr. 31/2017 treten mit 1. Jänner 2017 in Kraft.
+(7) § 37 Abs. 2 bis 5 in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
