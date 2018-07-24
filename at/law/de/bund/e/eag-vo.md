@@ -44,7 +44,7 @@ handelt. Auf elektrische Glühlampen und In-vitro-Diagnostika sind ab 15. August
 (3) Geräte, Waffen, Munition und Kriegsmaterial, die eigens für militärische Zwecke bestimmt sind und denen Bedeutung für die Wahrung der wesentlichen Sicherheitsinteressen Österreichs zukommt, sind von dieser Verordnung ausgenommen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40180444","since":"2016-03-26","amended_by":"BGBl. II Nr. 71/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40205494","since":"2018-07-24","amended_by":"BGBl. II Nr. 185/2018"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieser Verordnung ist oder sind
@@ -88,9 +88,10 @@ eingerichtete Stellen, bei denen Elektro- und Elektronik-Altgeräte aus privaten
 - 25. „industrielle Überwachungs- und Kontrollinstrumente“ Überwachungs- und Kontrollinstrumente, die ausschließlich für industrielle und gewerbliche Zwecke bestimmt sind,
 - 26. „Ersatzteil“ ein Einzelteil eines Elektro- oder Elektronikgeräts, das einen Bestandteil eines Elektro- oder Elektronikgeräts ersetzen kann. Das Elektro- oder Elektronikgerät kann ohne diesen Bestandteil nicht ordnungsgemäß funktionieren. Die Funktionstüchtigkeit des Elektro- oder Elektronikgeräts kann wiederhergestellt oder verbessert werden, wenn der Bestandteil durch einen Ersatzteil ersetzt wird.
 - 27. „mobile Maschinen“ Maschinen mit eigener Energieversorgung, die beim Betrieb entweder beweglich sein müssen oder kontinuierlich oder halbkontinuierlich zu verschiedenen festen Betriebsorten bewegt werden müssen.
+- 28. „Masse an Elektro- und Elektronikgeräten“ das Bruttogewicht (Versandgewicht) eines Elektro- und Elektronikgeräts, einschließlich aller elektrischen und elektronischen Zubehörteile, jedoch ausschließlich Verpackung, Batterien, Akkumulatoren, Gebrauchsanweisungen, Handbüchern, nichtelektrischen und nichtelektronischen Zubehörteilen sowie Verbrauchsmaterialien.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40180445","since":"2016-03-26","amended_by":"BGBl. II Nr. 71/2016"} -->
+<!-- {"label":"§ 4","id":"NOR40205495","since":"2018-07-24","amended_by":"BGBl. II Nr. 185/2018"} -->
 
 **Stoffverbote und Vermeidung**
 § 4. (1) Es ist verboten, Elektro- und Elektronikgeräte – einschließlich Kabel und Ersatzteile für die Reparatur, die Wiederverwendung, die Aktualisierung von Funktionen oder die Erweiterung des Leistungsvermögens – in Verkehr zu setzen, die mehr als jeweils 0,1 Gewichtsprozent Blei, Quecksilber, sechswertiges Chrom, polybromiertes Biphenyl (PBB), polybromierten Diphenylether (PBDE), Di(2-ethylhexyl)phthalat (DEHP), Butylbenzylphthalat (BBP), Dibutylphthalat (DBP) oder Diisobutylphthalat (DIBP) je homogenem Werkstoff oder mehr als 0,01 Gewichtsprozent Cadmium je homogenem Werkstoff enthalten.
@@ -109,21 +110,29 @@ eingerichtete Stellen, bei denen Elektro- und Elektronik-Altgeräte aus privaten
   - a) vor dem 1. Juli 2006 in der Europäischen Union neu in Verkehr gesetzten Elektro- und Elektronikgeräten,
   - b) vor dem 22. Juli 2014 in der Europäischen Union neu in Verkehr gesetzten Elektro- und Elektronikgeräte der Gerätekategorien 8 und 9 des Anhangs 1 mit Ausnahme der In-vitro-Diagnostika und industriellen Überwachungs- und Kontrollinstrumente,
   - c) vor dem 22. Juli 2016 in der Europäischen Union neu in Verkehr gesetzten In-vitro-Diagnostika,
-  - d) vor dem 22. Juli 2017 in der Europäischen Union neu in Verkehr gesetzten industriellen Überwachungs- und Kontrollinstrumente oder
+  - d) vor dem 22. Juli 2017 in der Europäischen Union neu in Verkehr gesetzten industriellen Überwachungs- und Kontrollinstrumente,
   - e) Elektro- und Elektronikgeräten, für die eine Ausnahme galt und die vor dem Auslaufen dieser Ausnahme in Verkehr gebracht wurden,
+  - f) allen sonstigen vor dem 22. Juli 2019 in der Europäischen Union neu in Verkehr gebrachten Elektro- und Elektronikgeräten, die keiner der in Anhang 1 genannten Kategorien zuzuordnen sind,
 und
-- 8. Ersatzteilen zur Wiederverwendung, die aus Elektro- und Elektronikgeräten ausgebaut werden, die vor dem 1. Juli 2006 in Verkehr gebracht wurden und in Geräten verwendet werden, die vor dem 1. Juli 2016 in Verkehr gebracht werden, sofern die Wiederverwendung in einem überprüfbaren geschlossenen betrieblichen Rücknahmesystem erfolgt und den Verbrauchern mitgeteilt wird, dass Teile wiederverwendet wurden.
+- 8. Ersatzteilen zur Wiederverwendung,
+  - a) die aus Elektro- und Elektronikgeräten ausgebaut werden, die vor dem 1. Juli 2006 in der Europäischen Union in Verkehr gebracht wurden, und in Elektro- und Elektronikgeräten verwendet werden, die vor dem 1. Juli 2016 in der Europäischen Union in Verkehr gebracht wurden,
+  - b) die aus Medizinprodukten oder Überwachungs- und Kontrollinstrumenten ausgebaut werden, die vor dem 22. Juli 2014 in der Europäischen Union in Verkehr gebracht wurden, und in Elektro- und Elektronikgeräten verwendet werden, die vor dem 22. Juli 2024 in Verkehr gebracht werden,
+  - c) die aus In-vitro-Diagnostika ausgebaut werden, die vor dem 22. Juli 2016 in der Europäischen Unionin Verkehr gebracht wurden, und in Elektro- und Elektronikgeräten verwendet werden, die vor dem 22. Juli 2026 in der Europäischen Union in Verkehr gebracht werden,
+  - d) die aus industriellen Überwachungs- und Kontrollinstrumenten ausgebaut werden, die vor dem 22. Juli 2017 in der Europäischen Union in Verkehr gebracht wurden, und in Elektro- und Elektronikgeräten verwendet werden, die vor dem 22. Juli 2027 in der Europäischen Union in Verkehr gebracht werden und
+  - e) die aus jedweden anderen Elektro- und Elektronikgeräten ausgebaut werden, die keiner der in Anhang 1 genannten Kategorien zuzuordnen sind, sofern diese vor dem 22. Juli 2019 in der Europäischen Union neu in Verkehr gesetzt wurden und in Elektro- und Elektronikgeräten verwendet werden, die vor dem 22. Juli 2029 in der Europäischen Union in Verkehr gebracht werden,
+sofern die Wiederverwendung in einem überprüfbaren geschlossenen zwischenbetrieblichen System erfolgt und den Verbrauchern mitgeteilt wird, dass Ersatzteile wiederverwendet wurden.
 (2a) Abs. 1 gilt nicht für die in Anhang 2 und Anhang 2a genannten Verwendungen.
 (2b) Abs. 1 und die §§ 4a und 4b gelten nicht für
 - 1. Ausrüstungsgegenstände für einen Einsatz im Weltraum,
 - 2. ortsfeste industrielle Großwerkzeuge,
 - 3. ortsfeste Großanlagen,
 - 4. Verkehrsmittel zur Personen- oder Güterbeförderung mit Ausnahme von nicht typgenehmigten elektrischen Zweirad-Fahrzeugen,
-- 5. bewegliche Maschinen, die nicht für den Straßenverkehr bestimmt sind und ausschließlich zur professionellen Nutzung zur Verfügung gestellt werden,
+- 5. bewegliche Maschinen mit eigener Energieversorgung oder mit externem Antrieb über Netzkabel, die nicht für den Straßenverkehr bestimmt sind und die beim Betrieb entweder beweglich sein müssen oder kontinuierlich oder halbkontinuierlich zu verschiedenen festen Betriebsorten bewegt werden müssen und ausschließlich zur professionellen Nutzung zur Verfügung gestellt werden,
 - 6. aktive implantierbare medizinische Geräte,
 - 7. Photovoltaikmodule, die in einem System verwendet werden sollen, das zum ständigen Betrieb an einem bestimmten Ort zur Energieerzeugung aus Sonnenlicht für öffentliche, kommerzielle, industrielle und private Anwendungen von Fachpersonal entworfen, zusammengesetzt und installiert wurde,
 - 8. Geräte, die ausschließlich zu Zwecken der Forschung und Entwicklung entworfen wurden und nur auf zwischenbetrieblicher Ebene bereitgestellt werden,
-- 9. Geräte, die speziell als Teil eines anderen, von dieser Verordnung ausgenommenen Elektro- und Elektronikgerätes oder eines Gerätes gemäß Z 1 bis 8 konzipiert sind und als ein solches Teil installiert werden sollen, die ihre Funktion nur als Teil dieses Geräts erfüllen können und die nur durch gleiche, speziell konzipierte Geräte ersetzt werden können.
+- 9. Geräte, die speziell als Teil eines anderen, von dieser Verordnung ausgenommenen Elektro- und Elektronikgerätes oder eines Gerätes gemäß Z 1 bis 8 konzipiert sind und als ein solches Teil installiert werden sollen, die ihre Funktion nur als Teil dieses Geräts erfüllen können und die nur durch gleiche, speziell konzipierte Geräte ersetzt werden können,
+- 10. Pfeifenorgeln.
 (3) Hersteller dürfen die Wiederverwendung von Elektro- und Elektronik-Altgeräten nicht durch besondere Konstruktionsmerkmale oder Herstellungsprozesse verhindern, es sei denn, dass die Vorteile dieser besonderen Konstruktionsmerkmale oder Herstellungsprozesse überwiegen, zB im Hinblick auf den Umweltschutz oder die Sicherheitsvorschriften.
 
 ## § 4a
@@ -325,7 +334,7 @@ Die in Z 2 genannten Informationen sind mit den Betreibern von Sammelstellen gem
 (4) Hersteller haben dem jeweiligen Sammel- und Verwertungssystem entsprechende Prüfrechte, insbesondere über die von ihnen in Verkehr gesetzten Massen an Elektro- und Elektronikgeräten, einzuräumen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40164252","since":"2014-07-01","amended_by":"BGBl. II Nr. 193/2014"} -->
+<!-- {"label":"§ 16","id":"NOR40205496","since":"2018-07-24","amended_by":"BGBl. II Nr. 185/2018"} -->
 
 **Voraussetzungen für die Errichtung und den Betrieb eines Sammel- und Verwertungssystems**
 § 16. (1) Ein Sammel- und Verwertungssystem für Elektro- und Elektronik-Altgeräte kann zur Übernahme der Verpflichtungen gemäß § 15 Abs. 1 oder 2 nur gesamthaft für eine oder mehrere Sammel- und Behandlungskategorien errichtet und betrieben werden.
@@ -334,12 +343,9 @@ Die in Z 2 genannten Informationen sind mit den Betreibern von Sammelstellen gem
 - 1. Es sind allgemein gültige Tarife bezogen auf eine Sammel- und Behandlungskategorie vorzusehen; Untergruppen sind zulässig; dabei sind alle Vertragspartner nach gleichen Grundsätzen zu behandeln.
 - 2. Die Tarife sind aufgrund einer nachvollziehbaren Kostenkalkulation so zu gestalten, dass die zu erwartenden Kosten für die im Kalenderjahr gesammelten (erfassten) Elektro- und Elektronik-Altgeräte einer Sammel- und Behandlungskategorie einschließlich deren Verwertungskosten sowie der Aufwendungen für die Koordinierungsstelle auf die insgesamt in demselben Kalenderjahr erwartete in Verkehr gebrachte Masse der entsprechenden Sammel- und Behandlungskategorie, hinsichtlich deren eine Teilnahme an dem System erfolgt, umgelegt werden.
 - 3. Sammel- und Verwertungssysteme haben eine angemessene Mitwirkung der systemteilnehmenden Hersteller oder deren Bevollmächtigten im Hinblick auf die Kontrolle der Mitteleinhebung, insbesondere eine vollständige Meldung der insgesamt im Kalenderquartal in Verkehr gesetzten Elektro- und Elektronikgerätemassen je Sammel- und Behandlungskategorie, für die am jeweiligen System teilgenommen wird, inklusive einer Zuordnung zu den jeweiligen Tarifen, vertraglich sicherzustellen.
-(3) Sammel- und Verwertungssysteme haben pauschale Lösungen anzubieten, die die Teilnehmer alternativ zu den Tarifen gemäß Abs. 2a in Anspruch nehmen können. Diese pauschalen Lösungen haben repräsentativen Massenanteilen zu entsprechen.
+(3) Sammel- und Verwertungssysteme können pauschale Lösungen anbieten, die die Teilnehmer alternativ zu den Tarifen gemäß Abs. 2a in Anspruch nehmen können. Diese pauschalen Lösungen haben repräsentativen Massenanteilen zu entsprechen.
 (3a) Sammel- und Verwertungssysteme haben Herstellern oder deren Bevollmächtigten erstattete Beträge zurückzuerstatten, wenn diese nachweisen können, dass bereits in Österreich in Verkehr gesetzte Elektro- und Elektronikgeräte durch eine nachfolgende Handelsstufe exportiert wurden.(4) Sammel- und Verwertungssysteme für Elektro- und Elektronik-Altgeräte aus privaten Haushalten haben die unterschriebene Vereinbarung gemäß § 29 Abs. 4 AWG 2002 dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft als Antragsunterlage für die Genehmigung des Systems vorzulegen. Eine Änderung der Vereinbarung oder der Abschluss einer neuen Vereinbarung bewirkt keine Änderungsgenehmigung gemäß § 29 Abs. 1 AWG 2002.
-(5) Sammel- und Verwertungssysteme für Elektro- und Elektronik-Altgeräte aus privaten Haushalten haben als Voraussetzung für den Betrieb ihres Systems jährlich durch die Meldung gemäß § 18 Abs. 1 Z 1, nachzuweisen, dass entweder
-- 1. ein Massenanteil von mindestens 5% der jährlich insgesamt in Verkehr gesetzten Elektro- und Elektronikgeräte der jeweiligen Sammel- und Behandlungskategorie erreicht wird oder
-- 2. in allen Sammel- und Behandlungskategorien, für die das Sammel- und Verwertungssystem genehmigt ist, die jeweiligen Massenanteile an der jährlich in der jeweiligen Sammel- und Behandlungskategorie in Verkehr gesetzten Elektro- und Elektronikgeräte in Summe mindestens 12 Prozentpunkte ergeben.
-Werden die Massenanteile auch nach Setzung einer angemessenen Nachfrist nicht erreicht, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft gemäß § 31 Abs. 2 Z 5 lit. b AWG 2002 die Genehmigung für den Betrieb des Sammel- und Verwertungssystems mit Ablauf des laufenden Kalenderquartals entsprechend einzuschränken oder zu entziehen.
+(Anm.: Abs. 5 aufgehoben durch Z 7, BGBl. II Nr. 185/2018)
 (6) Ein Sammel- und Verwertungssystem für Elektro- und Elektronik-Altgeräte darf seinen Betrieb nur zum Ende eines Kalenderquartals beenden, ausgenommen in einem Bescheid gemäß § 31 Abs. 2 Z 5 AWG 2002 wird etwas anderes bestimmt.
 
 ## § 17
@@ -538,7 +544,7 @@ und
 § 26. Für Meldungen nach dieser Verordnung ist das in der ON-Regel 192150 „Datenstrukturen für den elektronischen Datenaustausch in der Abfallwirtschaft“, ausgegeben am 1. November 2007, definierte Datenmodell (die Datenstruktur, die Datentypdefinitionen und die Feldlängen) zu verwenden. Die daraus abgeleiteten XML-Datenformatstrukturen für einzelne Aufzeichnungsinhalte, Auszüge, Zusammenfassungen und Meldungen, einschließlich Buchungsarten und Prüfregeln, werden auf dem EDM-Portal, edm.gv.at, veröffentlicht. Für die Identifikation von Personen, Standorten, Anlagen und Anlagenteilen sind die im Register gemäß § 22 AWG 2002 enthaltenen Identifikationsnummern zu verwenden. Die auf dem EDM-Portal veröffentlichten Referenztabellen mit Identifikationsnummern und standardisierten Zuordnungen sind zu verwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40191667","since":"2017-03-22","amended_by":"BGBl. II Nr. 81/2017"} -->
+<!-- {"label":"§ 27","id":"NOR40205497","since":"2018-07-24","amended_by":"BGBl. II Nr. 185/2018"} -->
 
 **Umsetzung von Gemeinschaftsrecht**
 § 27. Mit dieser Verordnung werden
@@ -586,8 +592,13 @@ S. 65,
 - 42. die delegierte Richtlinie (EU) 2015/574 zur Änderung – zwecks Anpassung an den technischen Fortschritt – des Anhangs IV der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Quecksilber in intravaskulären Ultraschallbildgebungssystemen, ABl. Nr. L 94 vom 10.04.2015 S 6,
 - 43. die delegierte Richtlinie (EU) 2015/863 zur Änderung von Anhang II der Richtlinie 2011/65/EU hinsichtlich der Liste der Stoffe, die Beschränkungen unterliegen, ABl. Nr. L 137 vom 04.06.2015 S 10,
 - 44. die delegierte Richtlinie (EU) 2016/585 zur Änderung – zwecks Anpassung an den technischen Fortschritt – des Anhangs IV der Richtlinie 2011/65/EU bezüglich einer Ausnahmeregelung für Blei, Cadmium, sechswertiges Chrom und polybromierte Diphenylether (PBDE) in Ersatzteilen, die aus medizinischen Geräten oder Elektronenmikroskopen ausgebaut und für die Reparatur oder Wiederinstandsetzung von derartigen Geräten oder Mikroskopen verwendet werden, ABl. Nr. L 101 vom 16.04.2016 S 12,
-- 45. die delegierte Richtlinie (EU) 2016/1028 zur Änderung – zwecks Anpassung an den technischen Fortschritt – des Anhangs IV der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Blei in Loten elektrischer Verbindungen mit Sensoren zur Temperaturmessung in bestimmten Geräten, ABl. Nr. L 168 vom 25.06.2016 S 13, und
+- 45. die delegierte Richtlinie (EU) 2016/1028 zur Änderung – zwecks Anpassung an den technischen Fortschritt – des Anhangs IV der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Blei in Loten elektrischer Verbindungen mit Sensoren zur Temperaturmessung in bestimmten Geräten, ABl. Nr. L 168 vom 25.06.2016 S 13,
 - 46. die delegierte Richtlinie (EU) 2016/1029 zur Änderung – zwecks Anpassung an den technischen Fortschritt – des Anhangs IV der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Cadmium-Anoden in Hersch-Zellen für bestimmte Sauerstoffsensoren, die in industriellen Überwachungs- und Kontrollinstrumenten verwendet werden, ABl. Nr. L 168 vom 25.06.2016 S 15,
+- 47. die delegierte Richtlinie (EU) 2017/1009 zur Änderung – zwecks Anpassung an den technischen Fortschritt – des Anhangs III der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Cadmium und Blei in Filterglas und Glas für Reflexionsstandards, ABl. Nr. L 153 vom 16.06.2017 S 21,
+- 48. die delegierte Richtlinie (EU) 2017/1010 zur Änderung – zwecks Anpassung an den technischen Fortschritt – des Anhangs III der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Blei in Lagerschalen und -buchsen für bestimmte Kältemittel enthaltende Kompressoren, ABl. Nr. L 153 vom 16.06.2017 S 23,
+- 49. die delegierte Richtlinie (EU) 2017/1011 zur Änderung – zwecks Anpassung an den technischen Fortschritt – des Anhangs III der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Blei in Weißglas für optische Anwendungen, ABl. Nr. L 153 vom 16.06.2017 S 25,
+- 50. die delegierte Richtlinie (EU) 2017/1975 zur Änderung – zwecks Anpassung an den technischen Fortschritt – des Anhangs III der Richtlinie 2011/65/EU hinsichtlich einer Ausnahme für Cadmium in farbkonvertierenden Leuchtdioden (LED) zur Verwendung in Display-Systemen, ABl. Nr. L 281 vom 31.10.2017 S 29, und
+- 51. die Richtlinie (EU) 2017/2102 zur Änderung der Richtlinie 2011/65/EU, ABl. Nr. L 305 vom 21.11.2017 S 8,
 umgesetzt.
 
 ## § 27a
@@ -598,7 +609,7 @@ umgesetzt.
 (2) Abweichend zu § 23 Abs. 4 und § 24 Abs. 1 entfallen die Meldepflichten betreffend Elektro- und Elektronikgeräte der Sammel- und Behandlungskategorie Photovoltaikmodule für die Kalenderjahre 2014 und 2015.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40191668","since":"2017-03-22","amended_by":"BGBl. II Nr. 81/2017"} -->
+<!-- {"label":"§ 28","id":"NOR40205498","since":"2018-07-24","amended_by":"BGBl. II Nr. 185/2018"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten**
 § 28. (1) Diese Verordnung tritt, sofern Abs. 2 nicht anderes bestimmt, mit dem der Kundmachung folgenden Tag in Kraft.
@@ -615,6 +626,9 @@ umgesetzt.
 (12) § 3 Z 13, § 4 Abs. 1 und Abs. 1a bis 1d, § 4a Abs. 3, § 17 Abs. 3, § 20 Abs. 1, 2, 3 und 5, § 21 Abs. 1, § 27, Anhang 2a Z 41 und 42 sowie Anhang 5 Punkt 5. in der Fassung der Verordnung BGBl. II Nr. 71/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (13) § 27 sowie Anhang 2a Z 26 und 43 in der Fassung der Verordnung BGBl. II Nr. 81/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (14) Anhang 2a Z 31a in der Fassung der Verordnung BGBl. II Nr. 81/2017 tritt mit 6. November 2017 in Kraft. Zugleich tritt Anhang 2a Z 31 in der zu diesem Zeitpunkt geltenden Fassung außer Kraft.
+(15) § 3 Z 28, § 4 Abs. 2 und 2b, § 16 Abs. 3 und 5, § 27 sowie Anhang 5 in der Fassung der Verordnung BGBl. II Nr. 185/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(16) Anhang 2 Z 9b, Z 9b. I, Z 13a, Z 13b, Z 13b. I, Z 13b. II und Z 13b. III in der in der Fassung der Verordnung BGBl. II Nr. 185/2018 tritt mit 6. Juli 2018 in Kraft. Zugleich tritt Anhang 2 Z 9b, Z 13a und Z 13b in der zu diesem Zeitpunkt geltenden Fassung außer Kraft.
+(17) Anhang 2 Z 39a in der in der Fassung der Verordnung BGBl. II Nr. 185/2018 tritt mit 21. November 2018 in Kraft. Zugleich tritt Anhang 2 Z 39 in der zu diesem Zeitpunkt geltenden Fassung außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40164270","since":"2014-07-01","amended_by":"BGBl. II Nr. 193/2014"} -->
@@ -965,7 +979,7 @@ Elektro- und Elektronikgeräte sind mit der durchgestrichenen Abfalltonne auf R�
 /Dokumente/Bundesnormen/NOR40063888/image001.png
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40180453","since":"2016-03-26","amended_by":"BGBl. II Nr. 71/2016"} -->
+<!-- {"label":"Anl. 5","id":"NOR40205500","since":"2018-07-24","amended_by":"BGBl. II Nr. 185/2018"} -->
 
 **Anhang 5**
 **Regeln für die Koordinierungsstelle gemäß § 19**
@@ -1013,14 +1027,14 @@ Die Koordinierungsstelle hat eine Liste aller Sammel- und Verwertungssysteme, ge
 Der Zeitpunkt des Einlangens eines Abholbedarfs und das Ende der Frist für die Erklärung der freiwilligen Übernahme sind minutengenau festzustellen. Der Verpflichtungsanteil des zur Abholung verpflichteten Sammel- und Verwertungssystems ist vor der Bearbeitung eines neuen Abholbedarfs neu zu berechnen, wodurch sich eine Neureihung der Verpflichtungsanteile ergibt.
 Eine Änderung des Verpflichtungsanteils nach Weiterleitung einer Abholung beeinflusst bereits erfolgte Weiterleitungen nicht.
 **6. Jahresausgleich**
-Der Jahresausgleich dient dazu, Schwankungen zwischen den Quartalsabholmengen auszugleichen und daraus resultierende mögliche ungleiche Rahmenbedingungen der Verpflichtungen der Sammel- und Verwertungssysteme zu vermeiden. Der Jahresausgleich ist bis zum 30. April des der Berechnung folgenden Kalenderjahres durchzuführen. Der Jahresausgleich ist wie folgt zu ermitteln:
+Der Jahresausgleich dient dazu, Schwankungen zwischen den Quartalsabholmengen auszugleichen und daraus resultierende mögliche ungleiche Rahmenbedingungen der Verpflichtungen der Sammel- und Verwertungssysteme zu vermeiden. Der Jahresausgleich ist bis zum 30. April des der Berechnung folgenden Kalenderjahres durchzuführen. Der Jahresausgleich ist auf Basis der gemäß § 18 Abs. 1 Z 1und § 24 Abs. 1 gemeldeten Jahresmassen wie folgt zu ermitteln:
 - 6.1. Addition der im Kalenderjahr insgesamt angefallenen und zur Abholung bereitgestellten Elektro- und Elektronik-Altgeräte aus privaten Haushalten einer Sammel- und Behandlungskategorie in den Sammelstellen gemäß § 3 Z 13 und der nach Punkt 2. berücksichtigten eigenen Sammelleistungen (SLgesamt).
 - 6.2. Addition der Sammelleistungen des Sammel- und Verwertungssystems im Kalenderjahr einer Sammel- und Behandlungskategorie (SLS).
 - 6.3. Berechnung des Massenanteils eines Systems einer Sammel- und Behandlungskategorie für das gesamte Kalenderjahr auf Basis der vom System als (von dessen Teilnehmenden) im Kalenderjahr in Verkehr gesetzt oder zum Eigengebrauch importiert und gemäß § 18 Abs. 1 Z 1 gemeldeten Masse an Elektro- und Elektronikgeräten für private Haushalte geteilt durch die Gesamtmasse aller von allen Systemen als im Kalenderjahr in Verkehr gesetzt oder zum Eigengebrauch importiert und gemeldeten Massen an Elektro- und Elektronikgeräten für private Haushalte (MAS_Jahr). Bei der Errechnung des Massenanteiles ist zu berücksichtigen, ob ein Sammel- und Verwertungssystem nur für Elektro- und Elektronik-Altgeräte aus privaten Haushalten, die vor dem 13. August 2005 in Verkehr gesetzt wurden, oder auch für nach dem 12. August 2005 in Verkehr gesetzte oder zum Eigengebrauch importierte und als Abfall angefallene Elektro- und Elektronikgeräte für private Haushalte zur Abholung verpflichtet ist.
 - 6.4. Ein Sammel- und Verwertungssystem hat seine Abholverpflichtungen für ein Kalenderjahr für eine Sammel- und Behandlungskategorie erfüllt, wenn folgende Bedingung erfüllt ist:
 SLS = SLgesamt x MAS_Jahr
-- 6.5. Hat ein Sammel- und Verwertungssystem seine Abholverpflichtung für ein Kalenderjahr für eine Sammel- und Behandlungskategorie übererfüllt, indem eine größere Masse insgesamt abgeholt wurde, so ist diese Massendifferenz mit 1. Mai des der Berechnung folgenden Kalenderjahres als fiktive Abholung dem Abholanteil des Systems anzurechnen. Diese Masse ist für den Jahresausgleich des nächstfolgenden Kalenderjahres als Sammelleistung des Sammel- und Verwertungssystems anzurechnen.
-- 6.6. Hat ein Sammel- und Verwertungssystem seine Abholverpflichtung für ein Kalenderjahr für eine Sammel- und Behandlungskategorie untererfüllt, indem eine geringere Masse insgesamt abgeholt wurde, so ist diese Massendifferenz ab 1. Mai des der Berechnung folgenden Kalenderjahres den Abholungen des Systems bei der Ermittlung des Abholanteils bis zur tatsächlichen Erfüllung von Abholungen im Ausmaß der Massendifferenz gegenzurechnen. Gesammelte Massen, die zum Ausgleich einer Untererfüllung des Vorjahres herangezogen werden, sind für das laufende Kalenderjahr nicht noch einmal als gesammelt zu berücksichtigten.
+- 6.5. Hat ein Sammel- und Verwertungssystem seine Abholverpflichtung für ein Kalenderjahr für eine Sammel- und Behandlungskategorie übererfüllt, indem eine größere Masse insgesamt abgeholt wurde, so ist diese Massendifferenz mit 1. Mai des laufenden Kalenderjahres als fiktive Abholung dem Abholanteil des Systems anzurechnen. Diese Masse ist für den Jahresausgleich des nächstfolgenden Kalenderjahres als Sammelleistung des Sammel- und Verwertungssystems anzurechnen.
+- 6.6. Hat ein Sammel- und Verwertungssystem seine Abholverpflichtung für ein Kalenderjahr für eine Sammel- und Behandlungskategorie untererfüllt, indem eine geringere Masse insgesamt abgeholt wurde, so ist diese Massendifferenz ab 1. Mai des laufenden Kalenderjahres den Abholungen des Systems bei der Ermittlung des Abholanteils bis zur tatsächlichen Erfüllung von Abholungen im Ausmaß der Massendifferenz gegenzurechnen. Gesammelte Massen, die zum Ausgleich einer Untererfüllung des Vorjahres herangezogen werden, sind für das laufende Kalenderjahr nicht noch einmal als gesammelt zu berücksichtigten.
 **7. Beendigung eines Systems**
 Für den Fall der Beendigung eines Sammel- und Verwertungssystems auf Basis eines rechtskräftigen Bescheides hat die Koordinierungsstelle für auf die der Beendigung folgenden Kalenderquartale eine Neuberechnung der Massenanteile auf Basis der gemeldeten Massen gemäß Punkt 1. der verbliebenen Sammel- und Verwertungssysteme durchzuführen und zu veröffentlichen. Vorangegangene Berechnungen der Massenanteile für die auf die Beendigung folgenden Kalenderquartale werden damit ungültig.
 
