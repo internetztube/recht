@@ -13,10 +13,10 @@ language_status: "official"
 # DAC-Verordnung „Wiener Gemischter Satz“
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40198115","since":"2017-10-12","amended_by":"BGBl. II Nr. 273/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40205558","since":"2018-07-24","amended_by":"BGBl. II Nr. 184/2018"} -->
 
 § 1. Wein darf unter der Bezeichnung „Wiener Gemischter Satz DAC“ oder „Wiener Gemischter Satz Districtus Austriae Controllatus“ ohne kleinere geographische Angabe als „Wien“ in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein sowie folgenden Anforderungen entspricht:
-- 1. Er hat aus einem Wiener Weingarten zu stammen, der den Bedingungen des Anhangs entspricht, und mit zumindest drei Rebsorten bepflanzt ist, die gemeinsam gelesen und verarbeitet werden.
+- 1. Er hat aus einem Wiener Weingarten zu stammen, der den Bedingungen des Anhangs entspricht, und mit zumindest drei Rebsorten bepflanzt ist, die gemeinsam gelesen und verarbeitet werden, wobei ein bezeichnungsunschädlicher Verschnitt bis 15% mit änderem Wiener Qualitätswein zulässig ist.
 - 2. Die Trauben haben aus Weingärten zu stammen, die sich zu 100 % innerhalb des Weinbaugebietes Wien befinden.
 - 3. Der größte Sortenanteil hat nicht höher als 50 % zu sein, der drittgrößte Sortenanteil hat zumindest 10 % zu umfassen.
 - 4. Die Weingärten müssen im Kataster des Wiener Rebflächenverzeichnisses als Wiener gemischter Satz eingetragen sein.
