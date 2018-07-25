@@ -33,10 +33,10 @@ im Rahmen des Programms zur Abgabe von Milch und Milcherzeugnissen, Obst und Gem
 (3) Eine Teilnahme am Schulprogramm erfolgt gemäß den in Abs. 1 genannten Rechtsvorschriften.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40196518","since":"2017-09-04"} -->
+<!-- {"label":"§ 2","id":"NOR40205502","since":"2018-07-25","amended_by":"BGBl. II Nr. 186/2018"} -->
 
 **Zuständigkeit**
-§ 2. (1) Für die Festlegung der nationalen Strategie gemäß Art. 23 Abs. 8 der Verordnung (EU) Nr. 1308/2013 und der förderfähigen Produkte ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen zuständig.
+§ 2. (1) Für die Festlegung der nationalen Strategie gemäß Art. 23 Abs. 8 der Verordnung (EU) Nr. 1308/2013 und der förderfähigen Produkte ist der Bundesminister oder die Bundesministerin für Nachhaltigkeit und Tourismus im Einvernehmen mit dem Bundesminister oder der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz zuständig.
 (2) Für die Vollziehung der übrigen Bestimmungen der in § 1 genannten Rechtsvorschriften, soweit sich diese auf das Schulprogramm gemäß Art. 22 bis 25 der Verordnung (EU) Nr. 1308/2013 beziehen, ist die Marktordnungsstelle „Agrarmarkt Austria“ (AMA) zuständig.
 
 ## § 3
@@ -97,13 +97,19 @@ besuchen.
 § 6. Für die Abgabe von Erzeugnissen gemäß § 4 wird für die tatsächlich angefallenen Nettokosten (exklusive Umsatzsteuer) bis zu einer Höhe von maximal 6,50 Euro pro Kilogramm gelieferter Menge eine Beihilfe in Höhe von 50% gewährt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40196523","since":"2017-09-04"} -->
+<!-- {"label":"§ 7","id":"NOR40205503","since":"2018-07-25","amended_by":"BGBl. II Nr. 186/2018"} -->
 
 **Höhe der Förderung für die Abgabe von Erzeugnissen gemäß § 5**
 § 7. Für die Abgabe von Milch und Milcherzeugnissen gemäß § 5 wird folgende Beihilfe gewährt:
-- 1. Erzeugnisse gemäß § 5 Abs. 1 Z 1: 29,60 Euro pro 100 Kilogramm,
+- 1. Erzeugnisse gemäß § 5 Abs. 1 Z 1: 40,00 Euro pro 100 Kilogramm,
 - 2. Erzeugnisse gemäß § 5 Abs. 1 Z 2: 24,00 Euro pro 100 Kilogramm bezogen auf den Milchbestandteil von 90 GHT sowie
 - 3. Erzeugnisse gemäß § 5 Abs. 1 Z 3: 20,00 Euro pro 100 Kilogramm bezogen auf den Milchbestandteil von 75 GHT.
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40205510","since":"2018-07-25","amended_by":"BGBl. II Nr. 186/2018"} -->
+
+**Milch-Aktion**
+§ 7a. Von 1. September bis 31. Oktober wird für die direkte Verteilung von Erzeugnissen gemäß § 5 Abs. 1 Z 1 lit. a an Schülerinnen und Schüler der ersten Schulstufe der Primarschulen gemäß § 3 Abs. 1 Z 2 für einen Lieferzeitraum von maximal 5 aufeinender folgenden Schultagen eine Beihilfe in Höhe von 100% der tatsächlich angefallenen Nettokosten gewährt. Während dieses Lieferzeitraums kann eine Beihilfengewährung für die Belieferung der im Rahmen der Milch-Aktion begünstigten Schülerinnen und Schüler ausschließlich für Erzeugnisse gemäß § 5 Abs. 1 Z 1 lit. a erfolgen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40196524","since":"2017-09-04"} -->
@@ -131,19 +137,25 @@ besuchen.
 (8) Lieferungen von Erzeugnissen gemäß § 4 bzw. § 5, die im laufenden Schuljahr vor Antragstellung gemäß Abs. 1 durchgeführt wurden, sind in den Antrag gemäß Abs. 1 aufzunehmen.
 (9) Werden die zugeteilten Budgetmittel von der Antragstellerin bzw. vom Antragsteller nicht ausgenützt, ist unverzüglich nach Kenntnis ein Antrag auf Reduzierung zu stellen. Beträgt die Ausnutzung weniger als 80 % der genehmigten maximalen Beihilfezahlung gemäß Abs. 1 bzw. Abs. 2, ist die Zulassung gemäß Art. 7 der Verordnung (EU) Nr. 2017/40 auszusetzen bzw. zu entziehen, sofern nicht dem Antrag eine ausreichende Begründung beigelegt bzw. nach Aufforderung durch die AMA nachgereicht wird. Die nicht ausgenützten bzw. nicht gewährten Budgetmittel werden den vorhandenen Budgetmitteln gemäß Abs. 2 zugeschlagen.
 
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40205511","since":"2018-07-25","amended_by":"BGBl. II Nr. 186/2018"} -->
+
+**Priorität der Milch-Aktion**
+§ 9a. Im Rahmen der Genehmigung der maximalen Beihilfezahlung gemäß § 9 Abs. 7 ist der Milch-Aktion gemäß § 7a der Vorrang einzuräumen.
+
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40196526","since":"2017-09-04"} -->
+<!-- {"label":"§ 10","id":"NOR40205504","since":"2018-07-25","amended_by":"BGBl. II Nr. 186/2018"} -->
 
 **Gewährung der Beihilfe für die Abgabe von Erzeugnissen**
 § 10. (1) Die Beihilfe ist auf Antrag von der AMA zu gewähren, wenn die Voraussetzungen gemäß den in § 1 genannten Rechtsvorschriften erfüllt sind und den Vorgaben gemäß § 8 und § 9 entsprochen wurde. Die Gewährung der Beihilfe kann maximal bis zur Höhe der dem einzelnen Antragsteller gemäß § 9 Abs. 7 zugeteilten Budgetmittel erfolgen. § 9 Abs. 6 gilt sinngemäß.
 (2) Der Antrag ist nach Wahl der Antragstellerinnen bzw. Antragsteller für ein bis drei Monate spätestens bis zum Ende des dritten Monats nach Ablauf des Zeitraums, auf den er sich bezieht, zu stellen. Liefertage im Juli können gemeinsam mit den Liefertagen für Juni beantragt werden.
 (3) Bei Beantragung der Beihilfe sind die Nachweise über die tatsächlich abgegebenen Mengen und die Belege, aus denen der Preis der gelieferten Erzeugnisse hervorgeht, gegebenenfalls zuzüglich Zahlungsnachweisen, vorzulegen. Die Liefernachweise und die Rechnungen haben jeweils auf den Namen der Antragstellerin bzw. des Antragstellers und der belieferten Einrichtung zu lauten.
-(4) Anstelle der Vorlage der Nachweise gemäß Abs. 3 kann ein Auszug des Debitorenkontos, über das ausschließlich die Zahlungen für die Lieferungen der landwirtschaftlichen Erzeugnisse abgewickelt werden, als Nachweis für die Zahlungen für die im Rahmen dieser Verordnung gelieferten Mengen dienen.
+(4) Anstelle der Vorlage der Zahlungsnachweise gemäß Abs. 3 kann ein Auszug des Debitorenkontos, über das ausschließlich die Zahlungen für die Lieferungen der landwirtschaftlichen Erzeugnisse abgewickelt werden, als Nachweis für die Zahlungen für die im Rahmen dieser Verordnung gelieferten Mengen dienen.
 (5) Im Fall der Abgabe von Produkten im Rahmen eines Automaten kann alternativ eine schriftliche Auswertung der im Gerät gespeicherten Daten, sofern durch das System des Geräts eine Manipulation ausgeschlossen werden kann, vorgelegt werden.
 (6) Die genannten Zeiträume gelten für alle Begünstigten, unabhängig davon, ob es sich um Schülerinnen bzw. Schüler oder um Kinder, die eine andere schulische Einrichtung gemäß Art. 22 der Verordnung (EU) Nr. 1308/2013 besuchen, handelt, auch wenn diese Zeiträume mit „Schuljahr“ bezeichnet sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40196527","since":"2017-09-04"} -->
+<!-- {"label":"§ 11","id":"NOR40205505","since":"2018-07-25","amended_by":"BGBl. II Nr. 186/2018"} -->
 
 **3. Abschnitt**
 **Sonstige Maßnahmen im Rahmen des Schulprogramms**
@@ -152,11 +164,13 @@ besuchen.
 - 1. Evaluierungen des Schulprogramms gemäß Art. 4 Abs. 1 lit. e der Verordnung (EU) Nr. 2017/40,
 - 2. Kommunikationsmaßnahmen gemäß Art. 4 Abs. 1 lit. c Punkt ii, iii und iv der Verordnung (EU) Nr. 2017/40 und
 - 3. flankierende pädagogische Maßnahmen gemäß Art. 4 Abs. 1 lit. b der Verordnung (EU) Nr. 2017/40 für bereits am Schulprogramm des 2. Abschnitts dieser Verordnung teilnehmende schulische Einrichtungen gemäß Art. 22 der Verordnung (EU) Nr. 1308/2013:
-  - a) Veranstaltung von Verkostungen in der Schule,
+  - a) Veranstaltung von Verkostungen in den in § 3 Abs. 1 genannten Einrichtungen,(Anm. 1)
   - b) Exkursion auf einen landwirtschaftlichen Produktionsbetrieb oder
   - c) Erstellung von Unterrichtsmaterialien zur allgemeinen Verwendung zur Aufklärung von Kindern über Landwirtschaft, gesunde Essgewohnheiten, Bekämpfung der Lebensmittelverschwendung und Umweltthemen, die mit der Produktion, der Abgabe und dem Verzehr von Milch und Milcherzeugnissen sowie Obst- und Gemüseerzeugnissen im Zusammenhang stehen.
 (2) Im Rahmen von Verkostungen gemäß Abs. 1 Z 3 lit. a und Exkursionen gemäß Abs. 1 Z 3 lit. b sind die in Anlage 2 angeführten Produkte beihilfefähig. Nicht beihilfefähige Produkte dürfen im Rahmen einer Verkostung gemäß Abs. 1 Z 3 lit. a ergänzend zu den beihilfefähigen Produkten verteilt bzw. konsumiert werden, wenn sie den Zielen der Verordnung (EU) Nr. 1308/2013 entsprechen.
 (3) Details zu den Förderkriterien für die Maßnahmen gemäß Abs. 1 Z 2 und 3 werden von der AMA festgelegt und veröffentlicht.
+_________________
+(Anm. 1: Z 7 der Novelle BGBl. II Nr. 186/2018 lautet: „§ 11 Abs. 3 lit. a lautet:“. Richtig wäre: „§ 11 Abs. 1 Z 3 lit. a lautet:“. Die Anweisung wurde sinngemäß durchgeführt.)
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40196528","since":"2017-09-04"} -->
@@ -174,10 +188,10 @@ besuchen.
 (3) Bei Veranstaltungen gemäß Abs. 2 sind zwingend Erzeugnisse gemäß Anlage 2 Z 1 lit. a oder Konsummilch ohne Zusätze oder laktosefreie Konsummilch ohne Zusätze anzubieten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40196529","since":"2017-09-04"} -->
+<!-- {"label":"§ 13","id":"NOR40205506","since":"2018-07-25","amended_by":"BGBl. II Nr. 186/2018"} -->
 
 **Genehmigung für sonstige Maßnahmen gemäß § 11**
-§ 13. (1) Für Maßnahmen gemäß § 11 Abs. 1 ist nach erfolgter Zulassung gemäß § 8 bis spätestens 30. April des jeweiligen Schuljahres eine detaillierte Projektbeschreibung einzureichen. Für Maßnahmen gemäß § 11 Abs. 1 Z 1, 2 und 3 lit. c sowie für die Durchführung einer Verkostung durch einen Diätologen bzw. eine Diätologin oder einen Ernährungswissenschaftlers bzw. eine Ernährungwissenschaftlerin ist zusätzlich ein diesbezüglicher Kostenvoranschlag bei der AMA einzureichen. Zur Plausibilisierung des veranschlagten Preises ist für Maßnahmen gemäß § 11 Abs. 1 Z 2 und Z 3 lit. c und für die Kosten eines Diätologen bzw. einer Diätologin oder eines Ernährungswissenschaftlers bzw. einer Ernährungwissenschaftlerin gemäß § 12 Abs. 2 Z 1 lit. c bei Leistungserbringung durch Dritte ein Vergleichsangebot vorzulegen.
+§ 13. (1) Für Maßnahmen gemäß § 11 Abs. 1 ist nach erfolgter Zulassung gemäß § 8 bis spätestens 30. April des jeweiligen Schuljahres ein Antrag auf Genehmigung einer Maßnahme gemäß § 11 zuzüglich einer detaillierten Projektbeschreibung einzureichen. Für Maßnahmen gemäß § 11 Abs. 1 Z 1, 2 und 3 lit. c sowie für die Durchführung einer Verkostung durch einen Diätologen bzw. eine Diätologin oder einen Ernährungswissenschaftler bzw. eine Ernährungwissenschaftlerin ist zusätzlich ein diesbezüglicher Kostenvoranschlag bei der AMA einzureichen. Zur Plausibilisierung des veranschlagten Preises ist für Maßnahmen gemäß § 11 Abs. 1 Z 2 und Z 3 lit. c und für die Kosten eines Diätologen bzw. einer Diätologin oder eines Ernährungswissenschaftlers bzw. einer Ernährungwissenschaftlerin gemäß § 12 Abs. 2 Z 1 lit. c bei Leistungserbringung durch Dritte auf Verlangen der AMA ein Vergleichsangebot vorzulegen.
 (2) Die Genehmigung der beantragten Projekte gemäß § 11 Abs. 1 Z 2 und 3 hat in der Reihenfolge des Einlangens in der AMA bis zur Ausschöpfung des für jedes Schuljahr für diesbezügliche Maßnahmen zur Verfügung stehenden Finanzrahmens zu erfolgen.
 (3) Ein Projekt gemäß § 11 Abs. 1 ist dann förderfähig, wenn die Leistungen der geplanten Maßnahme dem in der Projektbeschreibung veranschlagten Preis entsprechen. Gleichartige Projekte gemäß § 11 Abs. 1 Z 2 und 3 lit. c können nicht gefördert werden. Es kann maximal ein Projekt gemäß § 11 Abs. 1 Z 1 pro Jahr genehmigt werden.
 (4) Mit der Umsetzung der Maßnahmen gemäß § 11 Abs. 1 darf erst nach Genehmigung durch die AMA begonnen werden. In begründeten Ausnahmefällen kann der Antragsteller bereits vor Genehmigung auf eigenes Risiko mit der Umsetzung beginnen.
@@ -218,17 +232,19 @@ besuchen.
 § 17. Antragstellerinnen und Antragsteller haben die zum Nachweis der Voraussetzungen für die Inanspruchnahme der Beihilfe erforderlichen Aufzeichnungen ordnungsgemäß zu führen. Aufzeichnungen, die auf Grund anderer Bestimmungen erstellt worden sind, können herangezogen werden. Antragstellerinnen und Antragsteller sind verpflichtet, die Aufzeichnungen sowie die sich darauf beziehenden Belege sieben Jahre vom Ende des Kalenderjahres an, auf das sie sich beziehen, sicher und geordnet aufzubewahren.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40196534","since":"2017-09-04"} -->
+<!-- {"label":"§ 18","id":"NOR40205507","since":"2018-07-25","amended_by":"BGBl. II Nr. 186/2018"} -->
 
 **Duldungs- und Mitwirkungspflichten**
-§ 18. (1) Antragstellerinnen und Antragsteller haben den Organen und Beauftragten des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, der AMA, des Rechnungshofs und der Europäischen Union (im Folgenden: Prüforgane) das Betreten der Betriebs- und Lagerräume während der Geschäfts- und Betriebszeiten oder nach Vereinbarung zu gestatten, auf Verlangen die in Betracht kommenden Bücher, Aufzeichnungen, Belege und sonstigen Schriftstücke zur Einsicht vorzulegen, Auskunft zu erteilen, die entsprechenden Kontrollen sowie Milch- und Zuckeranteilskontrollen sowie die sonstigen Kontrollen gemäß § 16 zu ermöglichen und die erforderliche Unterstützung zu gewähren. Im Falle automationsunterstützter Buchführung haben Antragstellerinnen und Antragsteller den Prüforganen auf Verlangen Listen mit den erforderlichen Angaben unentgeltlich auszudrucken. Kopien der Unterlagen sind auf Verlangen im notwendigen Ausmaß unentgeltlich zur Verfügung zu stellen.
+§ 18. (1) Antragstellerinnen und Antragsteller haben den Organen und Beauftragten des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft(Anm. 1), der AMA, des Rechnungshofs und der Europäischen Union (im Folgenden: Prüforgane) das Betreten der Betriebs- und Lagerräume während der Geschäfts- und Betriebszeiten oder nach Vereinbarung zu gestatten, auf Verlangen die in Betracht kommenden Bücher, Aufzeichnungen, Belege und sonstigen Schriftstücke zur Einsicht vorzulegen, Auskunft zu erteilen, die entsprechenden Kontrollen sowie Milch- und Zuckeranteilskontrollen sowie die sonstigen Kontrollen gemäß § 16 zu ermöglichen und die erforderliche Unterstützung zu gewähren. Im Falle automationsunterstützter Buchführung haben Antragstellerinnen und Antragsteller den Prüforganen auf Verlangen Listen mit den erforderlichen Angaben unentgeltlich auszudrucken. Kopien der Unterlagen sind auf Verlangen im notwendigen Ausmaß unentgeltlich zur Verfügung zu stellen.
 (2) Die Duldungs- und Mitwirkungspflichten gemäß Abs. 1 gelten auch für jene Einrichtungen gemäß Art. 22 der Verordnung (EU) Nr. 1308/2013, die nicht selbst Anträge stellen.
+_________________
+(Anm. 1: Z 1 der Novelle BGBl. II Nr. 186/2018 lautet: „In § 2 Abs. 1, § 18 Abs. 1 und § 19 wird die Wortfolge „der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft“ jeweils durch die Wortfolge „der Bundesminister oder die Bundesministerin für Nachhaltigkeit und Tourismus“ in der jeweilig grammatikalisch zutreffenden Form ersetzt.“. Die Anweisung konnte nicht durchgeführt werden.)
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40196535","since":"2017-09-04"} -->
+<!-- {"label":"§ 19","id":"NOR40205508","since":"2018-07-25","amended_by":"BGBl. II Nr. 186/2018"} -->
 
 **Muster und Formblätter**
-§ 19. Soweit von der AMA in Zusammenhang mit dem Schulprogramm Muster oder Formblätter sowie von der AMA oder vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Poster im Sinne von Art. 12 der Verordnung (EU) Nr. 2017/40 aufgelegt werden, sind diese zu verwenden.
+§ 19. Soweit von der AMA in Zusammenhang mit dem Schulprogramm Formblätter sowie von der AMA oder vom Bundesminister oder von der Bundesministerin für Nachhaltigkeit und Tourismus Poster im Sinne von Art. 12 der Verordnung (EU) Nr. 2017/40 aufgelegt werden, sind diese zu verwenden.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40196536","since":"2017-09-04"} -->
@@ -240,7 +256,7 @@ besuchen.
 (4) Die in Abs. 3 genannten Verordnungen gelten weiterhin für Maßnahmen im Rahmen des Schulobst- und Gemüseprogramms und des Schulmilchprogramms für die Schuljahre, die dem Schuljahr 2017/2018 vorausgehen, bis jene Maßnahmen abgeschlossen sind.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40196537","since":"2017-09-04"} -->
+<!-- {"label":"Anl. 1","id":"NOR40205509","since":"2018-07-25","amended_by":"BGBl. II Nr. 186/2018"} -->
 
 **Anlage 1**
 **zu § 4**
@@ -266,7 +282,7 @@ Beihilfefähige landwirtschaftliche Erzeugnisse gemäß § 4:
 - 19. Stachelbeeren,
 - 20. Walnüsse,
 - 21. Weintrauben,
-- 22. Zwetschken,
+- 22. Zwetschken und Pflaumen,
 - 23. Erbsenschoten,
 - 24. Karotten (Gelbrüben),
 - 25. Gurken,
