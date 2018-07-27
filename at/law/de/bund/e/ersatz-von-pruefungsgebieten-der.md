@@ -54,7 +54,7 @@ language_status: "official"
 - 12. Bereich Bosnisch: SLP – Prüfungsbestätigung des Sprachinstitutes des Bundesheeres in der lebenden Fremdsprache Bosnisch mit dem Ergebnis von 2+/2+/2+/2+ bis zu 3/3/3/3.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40186175","since":"2016-08-10","amended_by":"BGBl. II Nr. 218/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40205529","since":"2018-07-27","amended_by":"BGBl. II Nr. 189/2018"} -->
 
 § 2. Die Prüfung gemäß § 3 Abs. 1 Z 4 des Bundesgesetzes über die Berufsreifeprüfung, BGBl. I Nr. 68/1997, entfällt für Personen, die eine der folgenden Prüfungen erfolgreich abgelegt haben:
 - 1. Abschlussprüfung an Werkmeisterschulen gemäß § 59 Abs. 2a des Schulorganisationsgesetzes, BGBl. Nr. 242/1962,
@@ -82,7 +82,7 @@ language_status: "official"
   - s) Fachakademie für Rechnungswesen/Controlling,
   - t) Fachakademie für Spritzgusstechnik/Automation,
   - u) Fachakademie für Umweltschutz,
-- 5. erfolgreiche Abschlussprüfung von im Schulorganisationsgesetz, BGBl. Nr. 242/1962, geregelten vierjährigen berufsbildenden mittleren Schulen, sofern im Rahmen der Prüfung eine Abschlussarbeit absolviert wurde,
+(Anm.: Z 5 aufgehoben durch VfGH, BGBl. II Nr. 189/2018)
 (Anm.: Z 6 aufgehoben durch BGBl. II Nr. 39/2010)
 - 7. a) Befähigungsprüfung für Kindergärtnerinnen bzw. Kindergärtnerinnen und Horterzieherinnen an einer Bildungsanstalt für Kindergärtnerinnen gemäß Verordnung des Bundesministers für Unterricht und Kunst vom 18. Feber 1975 über die Befähigungsprüfung in den Bildungsanstalten für Arbeitslehrerinnen, für Kindergärtnerinnen und für Erzieher, BGBl. Nr. 120/1975,
   - b) Befähigungsprüfung für Erzieher an einer Bildungsanstalt für Erzieher gemäß Verordnung des Bundesministers für Unterricht und Kunst vom 18. Feber 1975 über die Befähigungsprüfung in den Bildungsanstalten für Arbeitslehrerinnen, für Kindergärtnerinnen und für Erzieher, BGBl. Nr. 120/1975,
