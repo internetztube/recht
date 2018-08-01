@@ -214,7 +214,7 @@ Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des
 (2) Der Eintritt dieser Rechtsfolge ist durch das Bundesministerium für Justiz nach Anhörung der Notariatskammer festzustellen. Zugleich ist die Enthebung vom bisherigen Amt auszusprechen. Die Notariatskammer hat dem Bundesministerium für Justiz anzuzeigen, wenn die Frist nach dem ersten Absatz nicht eingehalten wurde.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40132268","since":"2011-11-22","amended_by":"BGBl. I Nr. 104/2011"} -->
+<!-- {"label":"§ 19","id":"NOR40204985","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 § 19. (1) Das Amt eines Notars erlischt:
 - a) der dem Bundesministerium für Justiz und der Notariatskammer anzuzeigenden, unwiderruflichen und unbedingten Zurücklegung zu einem bestimmten Zeitpunkt;
@@ -223,7 +223,7 @@ Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des
 - d) durch die rechtskräftige Eröffnung eines Insolvenzverfahrens oder dessen rechtskräftige Nichteröffnung mangels kostendeckenden Vermögens;
 - e) mit Ablauf des 31. Jänner nach dem Kalenderjahr, in dem der Notar das 70. Lebensjahr vollendet hat;
 - f) durch eine von einem inländischen Gericht ausgesprochene Verurteilung wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe;
-- g) durch die rechtskräftige Bestellung eines Sachwalters oder infolge der bleibenden Unfähigkeit zur Führung des Notariats wegen körperlicher oder geistiger Gebrechen (§ 183);
+- g) infolge der bleibenden Unfähigkeit zur Führung des Notariats wegen körperlicher oder geistiger Gebrechen (§ 183);
 - h) infolge eines auf Entsetzung vom Amte lautenden Disziplinarerkenntnisses;
 - i) durch den Tod des Notars.
 (1a) Die mit dem Verlust der Staatsangehörigkeit verbundenen Rechtsfolgen treten nicht ein, wenn der Notar Staatsangehöriger eines der in § 6 Abs. 1 Z 1 genannten Staaten bleibt.
@@ -1613,7 +1613,7 @@ zu übermitteln.
 (4) In den von der Österreichischen Notariatskammer nach § 140b Abs. 4 zu erlassenden Richtlinien ist auch der nach Maßgabe der technischen und personellen Möglichkeiten festzusetzende Zeitpunkt der Aufnahme des Betriebs des Zeitstempelregisters zu regeln.
 
 ## § 140h
-<!-- {"label":"§ 140h","id":"NOR40192898","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 140h","id":"NOR40204986","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 § 140h. (1) Das „Österreichische Zentrale Vertretungsverzeichnis“ (ÖZVV) dient der Eintragung einer
 - 1. Vorsorgevollmacht,
@@ -1626,7 +1626,7 @@ zu übermitteln.
 - 2. die Änderung, die Kündigung, der Widerruf und die sonstige Beendigung einer gewählten Erwachsenenvertretung,
 - 3. die Erklärung, der gesetzlichen Erwachsenenvertretung vorab zu widersprechen und der Widerruf dieser Erklärung sowie der Widerspruch gegen eine bestehende gesetzliche Erwachsenenvertretung,
 - 4. der Widerruf der Erwachsenenvertreter-Verfügung,
-- 5. die Änderung, Übertragung, Erneuerung und Beendigung einer gerichtlichen Erwachsenenvertretung und
+- 5. die Änderung, Übertragung, Einleitung des Erneuerungsverfahrens, Erneuerung und Beendigung einer gerichtlichen Erwachsenenvertretung und
 - 6. die Änderung von Personaldaten.
 (3) Eintragungen zur Vorsorgevollmacht, gewählten und gesetzlichen Erwachsenenvertretung sowie zur Erwachsenenvertreter-Verfügung nach Abs. 1 Z 1 bis 4 und Abs. 2 Z 1 bis 4 und 6 sind von einem Notar, Rechtsanwalt oder Erwachsenenschutzverein vorzunehmen; Eintragungen zur gerichtlichen Erwachsenenvertretung nach Abs. 1 Z 5 und Abs. 2 Z 5 und 6 sowie Eintragungen aufgrund einer gerichtlichen Entscheidung gemäß § 246 Abs. 3 Z 1 ABGB sind vom Pflegschaftsgericht vorzunehmen; Eintragungen zur Beendigung einer Vorsorgevollmacht oder Erwachsenenvertretung durch Tod des Vertreters oder der vertretenen Person sind vom Gerichtskommissär vorzunehmen.
 (4) Bei der Eintragung sind insbesondere anzugeben:
