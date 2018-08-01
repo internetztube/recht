@@ -43,22 +43,22 @@ language_status: "official"
 Die Tatsache, dass sich der Settlor/Trustor bestimmte Rechte und Befugnisse vorbehält oder dass der Trustee selbst Rechte als Begünstigter hat, steht dem Bestehen eines Trusts nicht notwendigerweise entgegen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40197266","since":"2017-09-16"} -->
+<!-- {"label":"§ 2","id":"NOR40203324","since":"2018-08-01","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Definition des wirtschaftlichen Eigentümers**
 § 2. Wirtschaftlicher Eigentümer sind alle natürlichen Personen, in deren Eigentum oder unter deren Kontrolle ein Rechtsträger letztlich steht, hierzu gehört zumindest folgender Personenkreis:
 - 1. bei Gesellschaften, insbesondere bei Rechtsträgern gemäß § 1 Abs. 2 Z 1 bis 11, 13 und 14:
-  - a) alle natürlichen Personen, die direkt oder indirekt einen ausreichenden Anteil von Aktien oder Stimmrechten (einschließlich in Form von Inhaberaktien) halten, ausreichend an der Gesellschaft beteiligt sind (einschließlich in Form eines Geschäfts- oder Kapitalanteils) oder die Kontrolle auf die Geschäftsführung der Gesellschaft ausüben:
-    - aa) Direkter wirtschaftlicher Eigentümer: wenn eine natürliche Person einen Aktienanteil von 25 vH zuzüglich einer Aktie oder eine Beteiligung von mehr als 25 vH an der Gesellschaft hält, so ist diese natürliche Person direkter wirtschaftlicher Eigentümer.
-    - bb) Indirekter wirtschaftlicher Eigentümer: wenn ein Rechtsträger einen Aktienanteil von 25 vH zuzüglich einer Aktie oder eine Beteiligung von mehr als 25 vH an der Gesellschaft hält und eine natürliche Person direkt oder indirekt Kontrolle auf diesen Rechtsträger ausübt, so ist diese natürliche Person indirekter wirtschaftlicher Eigentümer der Gesellschaft.
-Wenn mehrere Rechtsträger, die von derselben natürlichen Person oder denselben natürlichen Personen direkt oder indirekt kontrolliert werden, insgesamt einen Aktienanteil von 25 vH zuzüglich einer Aktie oder eine Beteiligung von mehr als 25 vH an der Gesellschaft halten, so ist diese natürliche Person oder sind diese natürlichen Personen wirtschaftliche Eigentümer.
-Ein von der oder den vorgenannten natürlichen Personen direkt gehaltener Aktienanteil oder eine direkt gehaltene Beteiligung ist jeweils hinzuzurechnen.
-Oberste Rechtsträger sind jene Rechtsträger in einer Beteiligungskette, die von indirekten wirtschaftlichen Eigentümern direkt kontrolliert werden sowie jene Rechtsträger an denen indirekte wirtschaftliche Eigentümer direkt Aktien oder eine Beteiligung halten, wenn diese zusammen mit dem oder den vorgenannten Rechtsträger(n) das wirtschaftliche Eigentum begründen. Wenn der wirtschaftliche Eigentümer eine Funktion gemäß Z 2 oder Z 3 ausübt, dann ist der betreffende Rechtsträger stets oberster Rechtsträger.
+  - a) alle natürlichen Personen, die direkt oder indirekt einen ausreichenden Anteil von Aktien oder Stimmrechten (einschließlich in Form von Inhaberaktien) halten, ausreichend an der Gesellschaft beteiligt sind (einschließlich in Form eines Geschäfts- oder Kapitalanteils) oder die Kontrolle auf die Gesellschaft ausüben:
+    - aa) Direkter wirtschaftlicher Eigentümer: wenn eine natürliche Person einen Anteil von Aktien oder Stimmrechten von mehr als 25 vH oder eine Beteiligung von mehr als 25 vH an der Gesellschaft hält oder eine natürliche Person oder mehrere natürliche Personen gemeinsam direkt Kontrolle auf die Gesellschaft ausüben, so ist diese natürliche Person oder sind diese natürliche Personen direkte wirtschaftliche Eigentümer.
+    - bb) Indirekter wirtschaftlicher Eigentümer: wenn ein Rechtsträger einen Anteil von Aktien oder Stimmrechten von mehr als 25 vH oder eine Beteiligung von mehr als 25 vH an der Gesellschaft hält und eine natürliche Person oder mehrere natürliche Personen gemeinsam direkt oder indirekt Kontrolle auf diesen Rechtsträger ausübt, so ist diese natürliche Person oder sind diese natürliche Personen indirekte wirtschaftliche Eigentümer der Gesellschaft.
+Wenn mehrere Rechtsträger, die von derselben natürlichen Person oder denselben natürlichen Personen direkt oder indirekt kontrolliert werden, insgesamt einen Anteil von Aktien oder Stimmrechten von mehr als 25 vH oder eine Beteiligung von mehr als 25 vH an der Gesellschaft halten, so ist diese natürliche Person oder sind diese natürlichen Personen wirtschaftliche Eigentümer.
+Ein von der oder den vorgenannten natürlichen Personen direkt gehaltener Anteil an Aktien oder Stimmrechten oder eine direkt gehaltene Beteiligung ist jeweils hinzuzurechnen.
+Oberste Rechtsträger sind jene Rechtsträger in einer Beteiligungskette, die von indirekten wirtschaftlichen Eigentümern direkt kontrolliert werden sowie jene Rechtsträger an denen indirekte wirtschaftliche Eigentümer direkt Aktien, Stimmrechte oder eine Beteiligung halten, wenn diese zusammen mit dem oder den vorgenannten Rechtsträger(n) das wirtschaftliche Eigentum begründen. Wenn der wirtschaftliche Eigentümer eine Funktion gemäß Z 2 oder Z 3 ausübt, dann ist der betreffende Rechtsträger stets oberster Rechtsträger.
 Der Begriff Rechtsträger im Sinne dieser Ziffer umfasst auch vergleichbare Rechtsträger im Sinne des § 1 mit Sitz in einem anderen Mitgliedstaat oder in einem Drittland.
-Kontrolle liegt bei einem Aktienanteil von 50 vH zuzüglich einer Aktie oder einer Beteiligung von mehr als 50 vH, direkt oder indirekt gehalten, vor. Weiters ist Kontrolle auch bei Vorliegen der Kriterien gemäß § 244 Abs. 2 UGB oder bei Ausübung einer Funktion gemäß Z 2 oder Z 3 bei einem obersten Rechtsträger gegeben. Im Übrigen begründet ein Treugeber oder eine vergleichbare Person Kontrolle durch ein Treuhandschaftsverhältnis oder ein vergleichbares Rechtsverhältnis.
+Kontrolle liegt bei einem Aktienanteil von 50 vH zuzüglich einer Aktie oder einer Beteiligung von mehr als 50 vH, direkt oder indirekt gehalten, vor. Weiters ist Kontrolle auch bei Vorliegen der Kriterien gemäß § 244 Abs. 2 UGB oder bei Ausübung einer Funktion gemäß Z 2 oder Z 3 bei einem obersten Rechtsträger gegeben oder wenn die Gesellschaft auf andere Weise letztlich kontrolliert wird. Im Übrigen begründet ein Treugeber oder eine vergleichbare Person Kontrolle durch ein Treuhandschaftsverhältnis oder ein vergleichbares Rechtsverhältnis.
   - b) die natürlichen Personen, die der obersten Führungsebene der Gesellschaft angehören, wenn nach Ausschöpfung aller Möglichkeiten und sofern keine Verdachtsmomente vorliegen, keine Person nach lit. a ermittelt werden kann. Für die nachfolgend genannten Gesellschaften gilt:
     - aa) bei offenen Gesellschaften und Kommanditgesellschaften mit ausschließlich natürlichen Personen als Gesellschaftern gelten die geschäftsführenden Gesellschafter als wirtschaftliche Eigentümer, sofern keine Anhaltspunkte vorliegen, dass die Gesellschaft direkt oder indirekt unter der Kontrolle einer oder mehrerer anderer natürlichen Personen steht.
-    - bb) bei Erwerbs- und Wirtschaftsgenossenschaften bei denen kein Mitglied einen Geschäftsanteil von mehr als 25 vH hält und keine Anhaltspunkte vorliegen, dass die Erwerbs- und Wirtschaftsgenossenschaft direkt oder indirekt unter der Kontrolle einer oder mehrerer anderer natürlichen Personen steht, gelten die Mitglieder der obersten Führungsebene (Vorstand) als wirtschaftlicher Eigentümer.
+    - bb) bei Erwerbs- und Wirtschaftsgenossenschaften gelten die Mitglieder der obersten Führungsebene (Vorstand) als wirtschaftlicher Eigentümer oder, sofern auch Geschäftsleiter eingetragen sind, nur die Geschäftsleiter als wirtschaftliche Eigentümer.
     - cc) bei eigentümerlosen Gesellschaften gelten die natürlichen Personen, die der obersten Führungsebene angehören als wirtschaftliche Eigentümer, sofern keine Anhaltspunkte vorliegen, dass die Gesellschaft direkt oder indirekt unter der Kontrolle einer oder mehrerer anderer natürlichen Personen steht.
 - 2. bei Trusts, insbesondere bei Rechtsträgern gemäß § 1 Abs. 2 Z 17:
   - a) der Settlor/Trustor;
@@ -98,7 +98,7 @@ Kontrolle liegt bei einem Aktienanteil von 50 vH zuzüglich einer Aktie oder ein
 § 4. Eigentümer und wirtschaftliche Eigentümer von Rechtsträgern haben diesen alle für die Erfüllung der Sorgfaltspflichten (§ 3) erforderlichen Dokumente und Informationen zur Verfügung zu stellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40203325","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40203337","since":"2018-08-01","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Meldung der Daten durch die Rechtsträger**
 § 5. (1) Die Rechtsträger haben die folgenden Daten über ihre wirtschaftlichen Eigentümer an die Bundesanstalt Statistik Österreich als Auftragsverarbeiterin der Registerbehörde zu melden:
@@ -126,15 +126,15 @@ Der Rechtsträger hat die Daten binnen vier Wochen nach der erstmaligen Eintragu
 (4) Jeder Rechtsträger ist berechtigt über das Unternehmensserviceportal Einsicht in die über ihn im Register erfassten Daten zu nehmen. Die Einsicht ist im Wege einer Information über den Registerstand zu gewähren, die alle Elemente des Auszuges gemäß § 9 Abs. 4 enthält.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40197270","since":"2018-01-15"} -->
+<!-- {"label":"§ 6","id":"NOR40203326","since":"2018-08-01","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Befreiung von der Meldepflicht**
-§ 6. (1) Offene Gesellschaften gemäß § 1 Abs. 2 Z 1 und Kommanditgesellschaften gemäß § 1 Abs. 2 Z 2 sind von der Meldung gemäß § 5 befreit, wenn alle persönlich haftenden Gesellschafter natürliche Personen sind. Diesfalls sind die im Firmenbuch eingetragenen persönlich haftenden Gesellschafter von der Bundesanstalt Statistik Österreich als wirtschaftliche Eigentümer zu übernehmen. Wenn eine andere natürliche Person direkt oder indirekt Kontrolle auf die Geschäftsführung der offenen Gesellschaft oder der Kommanditgesellschaft ausübt, dann hat die offene Gesellschaft oder die Kommanditgesellschaft eine Meldung gemäß § 5 Abs. 1 vorzunehmen.
-(2) Gesellschaften mit beschränkter Haftung gemäß § 1 Abs. 2 Z 4 sind von der Meldung gemäß § 5 befreit, wenn alle Gesellschafter natürliche Personen sind. Diesfalls sind die im Firmenbuch eingetragenen Gesellschafter von der Bundesanstalt Statistik Österreich als wirtschaftliche Eigentümer zu übernehmen, wenn diese eine Beteiligung von mehr als 25 vH halten. Hält kein Gesellschafter eine Beteiligung von mehr als 25 vH, so sind die im Firmenbuch eingetragenen Geschäftsführer von der Bundesanstalt Statistik Österreich als wirtschaftliche Eigentümer zu übernehmen. Wenn eine andere natürliche Person direkt oder indirekt Kontrolle auf die Geschäftsführung der Gesellschaft mit beschränkter Haftung ausübt, dann hat die Gesellschaft mit beschränkter Haftung eine Meldung gemäß § 5 Abs. 1 vorzunehmen.
-(3) Erwerbs- und Wirtschaftsgenossenschaften gemäß § 1 Abs. 2 Z 5 sind von der Meldung gemäß § 5 befreit. Diesfalls sind die im Firmenbuch eingetragenen Mitglieder des Vorstands oder, sofern auch Geschäftsleiter eingetragen sind, nur die Geschäftsleiter von der Bundesanstalt Statistik Österreich als wirtschaftliche Eigentümer zu übernehmen. Wenn ein Mitglied einen Geschäftsanteil von mehr als 25 vH hält oder eine andere natürliche Person direkt oder indirekt Kontrolle auf die Geschäftsführung der Erwerbs- und Wirtschaftsgenossenschaft ausübt, dann hat die Erwerbs- und Wirtschaftsgenossenschaft eine Meldung gemäß § 5 Abs. 1 vorzunehmen.
-(4) Versicherungsvereine auf Gegenseitigkeit gemäß § 1 Abs. 2 Z 6, kleine Versicherungsvereine gemäß § 1 Abs. 2 Z 7 und Sparkassen gemäß § 1 Abs. 2 Z 8 sind von der Meldung gemäß § 5 befreit. Diesfalls sind die im Firmenbuch oder im Ergänzungsregister für sonstige Betroffene eingetragenen Mitglieder des Vorstands von der Bundesanstalt Statistik Österreich als wirtschaftliche Eigentümer zu übernehmen. Wenn eine andere natürliche Person direkt oder indirekt Kontrolle auf die Geschäftsführung einer der vorgenannten Gesellschaften ausübt, dann hat diese Gesellschaft eine Meldung gemäß § 5 Abs. 1 vorzunehmen.
-(5) Vereine gemäß § 1 Abs. 2 Z 14 sind von der Meldung gemäß § 5 befreit. Diesfalls sind die im Vereinsregister eingetragenen organschaftlichen Vertreter des Vereins von der Bundesanstalt Statistik Österreich als wirtschaftliche Eigentümer zu übernehmen. Wenn eine andere natürliche Person direkt oder indirekt Kontrolle auf die Geschäftsführung des Vereins ausübt, dann hat der Verein eine Meldung gemäß § 5 Abs. 1 vorzunehmen.
-(6) Wenn ein Rechtsträger eine Meldung gemäß den vorgenannten Absätzen vornimmt, dann hat keine Übernahme der Daten durch die Bundesanstalt Statistik Österreich für diesen Rechtsträger zu erfolgen. Wenn die Voraussetzungen für die Befreiung in späterer Folge wieder zutreffen, kann der Rechtsträger dies im elektronischen Weg über das Unternehmensserviceportal an die Bundesanstalt Statistik Österreich als Dienstleisterin der Registerbehörde melden.
+§ 6. (1) Offene Gesellschaften gemäß § 1 Abs. 2 Z 1 und Kommanditgesellschaften gemäß § 1 Abs. 2 Z 2 sind von der Meldung gemäß § 5 befreit, wenn alle Gesellschafter natürliche Personen sind. Sind weniger als vier Gesellschafter im Firmenbuch eingetragen, dann sind diese als wirtschaftliche Eigentümer von der Bundesanstalt Statistik Österreich zu übernehmen. Wenn vier oder mehr Gesellschafter im Firmenbuch eingetragen sind, dann sind die im Firmenbuch eingetragenen geschäftsführenden Gesellschafter von der Bundesanstalt Statistik Österreich als wirtschaftliche Eigentümer zu übernehmen. Wenn eine andere natürliche Person wirtschaftlicher Eigentümer gemäß § 2 der offenen Gesellschaft oder der Kommanditgesellschaft ist, dann hat die offene Gesellschaft oder die Kommanditgesellschaft eine Meldung gemäß § 5 Abs. 1 vorzunehmen.
+(2) Gesellschaften mit beschränkter Haftung gemäß § 1 Abs. 2 Z 4 sind von der Meldung gemäß § 5 befreit, wenn alle Gesellschafter natürliche Personen sind. Diesfalls sind die im Firmenbuch eingetragenen Gesellschafter von der Bundesanstalt Statistik Österreich als wirtschaftliche Eigentümer zu übernehmen, wenn diese eine Beteiligung von mehr als 25 vH halten. Hält kein Gesellschafter eine Beteiligung von mehr als 25 vH, so sind die im Firmenbuch eingetragenen Geschäftsführer von der Bundesanstalt Statistik Österreich als wirtschaftliche Eigentümer zu übernehmen. Wenn eine andere natürliche Person wirtschaftlicher Eigentümer gemäß § 2 der Gesellschaft mit beschränkter Haftung ist, dann hat die Gesellschaft mit beschränkter Haftung eine Meldung gemäß § 5 Abs. 1 vorzunehmen.
+(3) Erwerbs- und Wirtschaftsgenossenschaften gemäß § 1 Abs. 2 Z 5 sind von der Meldung gemäß § 5 befreit. Diesfalls sind die im Firmenbuch eingetragenen Mitglieder des Vorstands oder, sofern auch Geschäftsleiter eingetragen sind, nur die Geschäftsleiter von der Bundesanstalt Statistik Österreich als wirtschaftliche Eigentümer zu übernehmen. Wenn eine andere natürliche Person wirtschaftlicher Eigentümer gemäß § 2 der Erwerbs- und Wirtschaftsgenossenschaft ist, dann hat die Erwerbs- und Wirtschaftsgenossenschaft eine Meldung gemäß § 5 Abs. 1 vorzunehmen.
+(4) Versicherungsvereine auf Gegenseitigkeit gemäß § 1 Abs. 2 Z 6, kleine Versicherungsvereine gemäß § 1 Abs. 2 Z 7 und Sparkassen gemäß § 1 Abs. 2 Z 8 sind von der Meldung gemäß § 5 befreit. Diesfalls sind die im Firmenbuch oder im Ergänzungsregister für sonstige Betroffene eingetragenen Mitglieder des Vorstands von der Bundesanstalt Statistik Österreich als wirtschaftliche Eigentümer zu übernehmen. Wenn eine andere natürliche Person direkt oder indirekt Kontrolle auf die vorgenannten Gesellschaften ausübt, dann hat diese Gesellschaft eine Meldung gemäß § 5 Abs. 1 vorzunehmen.
+(5) Vereine gemäß § 1 Abs. 2 Z 14 sind von der Meldung gemäß § 5 befreit. Diesfalls sind die im Vereinsregister eingetragenen organschaftlichen Vertreter des Vereins von der Bundesanstalt Statistik Österreich als wirtschaftliche Eigentümer zu übernehmen. Wenn eine andere natürliche Person direkt oder indirekt Kontrolle auf den Verein ausübt, dann hat der Verein eine Meldung gemäß § 5 Abs. 1 vorzunehmen.
+(6) Wenn ein Rechtsträger eine Meldung gemäß den vorgenannten Absätzen vornimmt oder auf die Meldebefreiung verzichtet, dann hat keine Übernahme der Daten durch die Bundesanstalt Statistik Österreich für diesen Rechtsträger zu erfolgen. Wenn die Voraussetzungen für die Befreiung in späterer Folge wieder zutreffen, kann der Rechtsträger dies im elektronischen Weg über das Unternehmensserviceportal an die Bundesanstalt Statistik Österreich als Auftragsverarbeiterin der Registerbehörde melden.
 (7) Die Bundesanstalt Statistik Österreich hat die gemäß diesem Paragraph übernommenen Daten laufend aktuell zu halten.
 
 ## § 7
@@ -159,7 +159,7 @@ von den jeweils zuständigen Behörden in den Fällen gemäß Z 1 bis 3 unverzü
 § 8. Der Bundesminister für Finanzen hat die Bundesanstalt Statistik Österreich und die Bundesrechenzentrum GmbH mit der Errichtung, inklusive der Herstellung der erforderlichen Anbindungen, dem Betrieb und der Weiterentwicklung des Registers zu beauftragen. Die Kooperation zwischen Bundesanstalt Statistik Österreich und der Bundesrechenzentrum GmbH hat in Abstimmung mit dem Bundesminister für Finanzen zu erfolgen. Die Leistungen der Bundesanstalt Statistik Österreich sind gemäß § 32 des Bundesstatistikgesetzes 2000 und die Leistungen der Bundesrechenzentrum GmbH sind gemäß § 5 BRZ GmbH zu erbringen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40203328","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40203338","since":"2018-08-01","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Einsicht der Verpflichteten in das Register**
 § 9. (1) Die nachfolgend Genannten gelten als Verpflichtete im Sinne dieses Bundesgesetzes und sind nach Maßgabe des Abs. 2 zur Einsicht in das Register berechtigt:
@@ -245,7 +245,7 @@ Bei Vorliegen einer Auskunftssperre gemäß VerG enthält der Auszug anstelle de
 (8) Dieser Paragraph ist nicht auf Bewilligte für Glücksspielautomaten und Wettunternehmer, die aufgrund einer landesgesetzlichen Bewilligung eingerichtet sind, anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40197276","since":"2018-01-15"} -->
+<!-- {"label":"§ 12","id":"NOR40203330","since":"2018-08-01","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Behördliche Einsicht in das Register**
 § 12. (1) Die folgenden Behörden sind zu einer Einsicht in das Register berechtigt:
@@ -268,7 +268,7 @@ Bei Vorliegen einer Auskunftssperre gemäß VerG enthält der Auszug anstelle de
 - 9. der Bundesminister für Inneres für die Zwecke der Wahrnehmung seiner Aufgaben gemäß § 8 SanktG;
 - 10. die Sicherheitsbehörden für Zwecke der Sicherheitspolizei.
 (2) Die Einsicht gemäß Abs. 1 hat im elektronischen Wege zu erfolgen. § 9 Abs. 2, 4, 5 und 8 sind sinngemäß anzuwenden. Eine Einsicht gemäß Abs. 1 ist für jeden Stichtag möglich, zu dem Daten im Register erfasst sind. Sofern dies beantragt wird, sind in einen einfachen oder erweiterten Auszug auch historische Daten gemäß § 9 Abs. 4 Z 1 bis 4, 5 lit. a bis d bis g, 6 lit. a bis d, f bis h, 7 und 8 sowie Abs. 5 Z 2 aufzunehmen. Zudem kann auch beantragt werden, dass auch alle Rechtsträger angezeigt werden, bei dem ein bestimmter Rechtsträger als oberster Rechtsträger gemeldet wurde. § 9 Abs. 4 Schlussteil ist nur auf Behörden gemäß Abs. 1 Z 3 lit. d bis g sinngemäß anzuwenden.
-(3) Die Registerbehörde, die Geldwäschemeldestelle und die Strafverfolgungsbehörden für strafrechtliche Zwecke können zu jeder natürlichen Person, die neben ihrem Vor- und Zunamen durch die Eingabe eines oder mehrerer zusätzlicher Identifikatoren eindeutig bestimmt werden kann, einen Auszug anfordern, der sämtliche in dem Register über diese Person gespeicherten Daten enthält. Dieser Auszug wird mit einer Amtssignatur der Registerbehörde versehen.
+(3) Die Registerbehörde, die Geldwäschemeldestelle und die Kriminalpolizei, die Staatsanwaltschaften und die Gerichte für strafrechtliche Zwecke können zu jeder natürlichen Person, die neben ihrem Vor- und Zunamen durch die Eingabe eines oder mehrerer zusätzlicher Identifikatoren eindeutig bestimmt werden kann, einen Auszug anfordern, der sämtliche in dem Register über diese Person gespeicherten Daten enthält. Dieser Auszug wird mit einer Amtssignatur der Registerbehörde versehen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40203331","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
@@ -280,7 +280,7 @@ Bei Vorliegen einer Auskunftssperre gemäß VerG enthält der Auszug anstelle de
 (4) Die Bundesanstalt Statistik Österreich als Auftragsverarbeiterin der Registerbehörde hat das Unternehmensserviceportal im elektronischen Weg von dem Umstand, dass ein Vermerk gesetzt wurde, zu verständigen. Der Rechtsträger ist von der Registerbehörde über das Unternehmensserviceportal über den Umstand, dass ein Vermerk gesetzt wurde zu informieren. Wenn der Rechtsträger eine neuerliche Meldung gemäß § 5 Abs. 1 vornimmt, ist der Vermerk von der Bundesanstalt Statistik Österreich nur unter den historischen Daten zu führen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40203332","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 14","id":"NOR40203339","since":"2018-08-01","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Behördliche Aufsicht**
 § 14. (1) Die Registerbehörde ist der Bundesminister für Finanzen.
@@ -298,20 +298,20 @@ Bei Vorliegen einer Auskunftssperre gemäß VerG enthält der Auszug anstelle de
 (8) Die Registerbehörde kann mit Bescheid feststellen, dass keine Berechtigung zur Einsicht gemäß § 9 besteht oder sie kann einen Verpflichteten mit Bescheid von der Einsicht gemäß § 9 auf bestimmte oder unbestimmte Dauer ausschließen, wenn dieser das Register unrechtmäßig oder missbräuchlich nützt oder genützt hat. Einem Rechtsmittel gegen solche Bescheide kommt keine aufschiebende Wirkung zu. Zwölf Monate nach Rechtskraft eines Bescheides, mit dem ein Verpflichteter von der Einsicht gemäß § 9 ausgeschlossen wurde, hat die Registerbehörde dem Verpflichteten auf Antrag wieder Einsicht in das Register zu gewähren, wenn zu erwarten ist, dass das unrechtmäßige oder missbräuchliche Verhalten nicht wiederholt werden wird.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40197279","since":"2018-01-15"} -->
+<!-- {"label":"§ 15","id":"NOR40203333","since":"2018-08-01","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Strafbestimmungen**
 § 15. (1) Wer die Meldeverpflichtung gemäß § 5 vorsätzlich verletzt, macht sich eines Finanzvergehens schuldig und ist mit einer Geldstrafe bis zu 200 000 Euro zu bestrafen.
 (2) Wer die Tat nach Abs. 1 grob fahrlässig begeht, ist mit einer Geldstrafe bis zu 100 000 Euro zu bestrafen.
-(3) Eines Finanzvergehens macht sich weiters schuldig, wer vorsätzlich unbefugt im Sinne des § 9 Abs. 2 in das Register Einsicht nimmt und ist mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen.
-(4) Eines Finanzvergehens macht sich weiters schuldig, wer Datensätze, die mit einer Auskunftssperre gekennzeichnet sind, an Dritte weitergibt und ist mit einer Geldstrafe von bis zu 30 000 Euro zu bestrafen.
-(5) Die Finanzvergehen nach Abs. 1 bis 3 hat das Gericht niemals zu ahnden.
+(3) Eines Finanzvergehens macht sich weiters schuldig, wer vorsätzlich unbefugt Einsicht in das Register nimmt und ist mit einer Geldstrafe bis zu 30 000 Euro zu bestrafen.
+(4) Eines Finanzvergehens macht sich weiters schuldig, wer vorsätzlich Datensätze, die mit einer Auskunftssperre gekennzeichnet sind, an Dritte weitergibt und ist mit einer Geldstrafe von bis zu 30 000 Euro zu bestrafen.
+(5) Die Finanzvergehen nach Abs. 1 bis 4 hat das Gericht niemals zu ahnden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40197280","since":"2018-01-15"} -->
+<!-- {"label":"§ 16","id":"NOR40203334","since":"2018-08-01","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Zwangsstrafen**
-§ 16. (1) Wird die Meldung gemäß § 5 nicht oder nicht vollständig erstattet, kann die Abgabenbehörde deren Vornahme durch Verhängung einer Zwangsstrafe gemäß § 111 BAO erzwingen.
+§ 16. (1) Wird die Meldung gemäß § 5 nicht oder nicht vollständig erstattet, kann die Abgabenbehörde deren Vornahme durch Verhängung einer Zwangsstrafe gemäß § 111 BAO erzwingen. Die Androhung der Zwangsstrafe ist mit Setzung einer Frist von drei Monaten vorzunehmen.
 (2) Zwangsstrafen gemäß Abs. 1 gelten als Abgaben im Sinne des § 213 Abs. 2 BAO.
 
 ## § 17
@@ -349,7 +349,7 @@ Der Bundesminister für Finanzen hat jährlich zu prüfen, ob die Summe der vere
 (3) § 2 Z 1, § 5 Abs. 3, § 6 Abs. 1 bis 6, § 9 Abs. 1 Z 1, § 12 Abs. 3, § 14 Abs. 3, § 15 Abs. 3 bis 5, § 16 Abs. 1 und § 20 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 treten mit 1. August 2018 in Kraft. § 5 Abs. 5 tritt mit 1. Oktober 2018 in Kraft. Für alle von § 5 Abs. 5 erfassten Rechtsträger, die wirtschaftliche Eigentümer gemäß § 2 Z 1 lit. b vor diesem Stichtag gemeldet haben, sind mit diesem Stichtag die natürlichen Personen, die der obersten Führungsebene des Rechtsträgers angehören, von der Bundesanstalt Statistik Österreich aus dem Firmenbuch zu übernehmen und laufend aktuell zu halten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40203336","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40203340","since":"2018-08-01","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Verweisungen**
 § 20. (1) Soweit in diesem Bundesgesetz auf folgende Gesetze verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden:
