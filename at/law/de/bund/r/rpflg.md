@@ -202,7 +202,7 @@ language_status: "official"
 (3) Die Ermittlung des Wertes nach Abs. 2 Z 1 lit. a hat nach § 167 AußStrG zu erfolgen. Wird eine Bewertung zum Verkehrswert (§ 167 Abs. 1 AußStrG) oder nach dem Liegenschaftsbewertungsgesetz (§ 167 Abs. 2 AußStrG) vorgenommen, ist der so ermittelte Wert zu Grunde zu legen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40192663","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 19","id":"NOR40204991","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Wirkungskreis in Kindschafts-, Erwachsenenschutz- und Kuratelsangelegenheiten**
 § 19. (1) Der Wirkungskreis in Kindschafts-, Erwachsenenschutz- und Kuratelsangelegenheiten umfasst:
@@ -212,9 +212,9 @@ language_status: "official"
 - 4. Verfahren über den gesetzlichen Unterhaltsanspruch volljähriger Kinder;
 - 5. die Entscheidung über Anträge nach den §§ 35 und 36 EO in Unterhaltssachen nach Z 1 und 4.
 (2) Dem Richter bleiben vorbehalten:
-- 1. Verfahren über die Abstammung, Ehelicherklärung, Erklärung der Ehemündigkeit, Entscheidung über das Vorliegen der notwendigen Entscheidungsfähigkeit oder Geschäftsfähigkeit, Genehmigung eines Pflegevertrages, Bewilligung der Annahme an Kindes statt sowie deren Widerruf oder Aufhebung;
+- 1. Verfahren über die Abstammung, Ehelicherklärung, Erklärung der Ehefähigkeit, Genehmigung eines Pflegevertrages, Bewilligung der Annahme an Kindes statt sowie deren Widerruf oder Aufhebung;
 - 2. Verfahren zur Regelung und zur Entziehung einzelner oder aller aus den familienrechtlichen Beziehungen erfließenden rein persönlichen Rechte und Pflichten, insbesondere über die Obsorge und die persönlichen Kontakte, sowie Verfahren zur Ersetzung von Einwilligungen und Zustimmungen.
-- 3. die Genehmigung von Vertretungshandlungen oder Einwilligungserklärungen gesetzlicher Vertreter, ausgenommen die Genehmigung von Unterhaltsvereinbarungen;
+- 3. die Genehmigung von Vertretungshandlungen oder Zustimmungserklärungen gesetzlicher Vertreter, ausgenommen die Genehmigung von Unterhaltsvereinbarungen;
 - 4. die Überwachung der Anlegung, der Verwaltung und der Veränderung am Stand des Vermögens eines Minderjährigen oder einer sonstigen schutzberechtigten Person, wenn der in sinngemäßer Anwendung des § 18 Abs. 3 ermittelte Wert des Vermögens 150 000 Euro übersteigt;
 - 5. Verfahren zur Bestellung, Erweiterung, Einschränkung, Übertragung oder Beendigung
   - a) eines Erwachsenenvertreters einschließlich der Erneuerung oder Beendigung sowie der Anordnung eines Genehmigungsvorbehalts (§ 129 AußStrG), der Überwachung des Lebenssituationsberichts (§ 130 AußStrG) und der Kontrolle von Rechtshandlungen in der Personensorge (§ 131 AußStrG),
