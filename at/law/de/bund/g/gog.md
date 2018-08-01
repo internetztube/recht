@@ -190,11 +190,11 @@ Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlic
 (3) Das Amt eines fachmännischen Laienrichters anzunehmen, ist niemand verpflichtet.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40095096","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 21","id":"NOR40204967","since":"2018-08-01"} -->
 
 **§. 21.**
 (1) Die fachmännischen Laienrichter werden vor Antritt ihres Amtes vom Präsidenten des Gerichtshofes, für den sie ernannt wurden, beeidet. Bei Wiederernennung genügt die Verweisung auf den bereits geleisteten Eid.
-(2) Nach der Eidesleistung kommen den fachmännischen Laienrichtern für die Dauer ihres Amtes in Ansehung der Ausübung desselben die Rechte und Pflichten eines selbstständigen Richters zu. Sie können weder zeitweise ihres Amtes enthoben noch an eine andere Stelle versetzt werden; zur Amtsentsetzung ist zu schreiten, wenn der fachmännische Laienrichter die Eigenberechtigung verliert, ohne genügende Entschuldigung die Pflichten seines Amtes dauernd vernachlässigt, oder innerhalb seiner Amtsperiode durch ein inländisches Gericht wegen einer mit Bereicherungsvorsatz begangenen strafbaren Handlung oder wegen einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung verurteilt wird. Die Amtsentsetzung kann, außer den Fällen strafrechtlicher Verurtheilung und des Verlustes der Eigenberechtigung, nur nach vorausgegangener mündlicher Verhandlung durch Erkenntnis des Oberlandesgerichtes verhängt werden (Gesetz vom 21. Mai 1868, R. G. Bl. Nr. 46).
+(2) Nach der Eidesleistung kommen den fachmännischen Laienrichtern für die Dauer ihres Amtes in Ansehung der Ausübung desselben die Rechte und Pflichten eines selbstständigen Richters zu. Sie können weder zeitweise ihres Amtes enthoben noch an eine andere Stelle versetzt werden; zur Amtsentsetzung ist zu schreiten, wenn der fachmännische Laienrichter die volle Handlungsfähigkeit verliert, ohne genügende Entschuldigung die Pflichten seines Amtes dauernd vernachlässigt, oder innerhalb seiner Amtsperiode durch ein inländisches Gericht wegen einer mit Bereicherungsvorsatz begangenen strafbaren Handlung oder wegen einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung verurteilt wird. Die Amtsentsetzung kann, außer den Fällen strafrechtlicher Verurtheilung und des Verlustes der vollen Handlungsfähigkeit, nur nach vorausgegangener mündlicher Verhandlung durch Erkenntnis des Oberlandesgerichtes verhängt werden (Gesetz vom 21. Mai 1868, R. G. Bl. Nr. 46).
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40095097","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
