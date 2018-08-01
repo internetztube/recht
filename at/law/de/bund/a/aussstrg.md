@@ -50,17 +50,17 @@ language_status: "official"
 (3) § 73a ZPO gilt sinngemäß.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40105095","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40204940","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 § 5. (1) Der Mangel der Verfahrensfähigkeit, der gesetzlichen Vertretung sowie der etwa erforderlichen besonderen Ermächtigung zur Verfahrensführung ist in jeder Lage des Verfahrens von Amts wegen zu berücksichtigen. Zur Beseitigung derartiger Mängel hat das Gericht das Erforderliche anzuordnen sowie Vorsorge zu treffen, dass der Partei hieraus keine Nachteile erwachsen. Solche gerichtlichen Verfügungen sind nicht selbständig anfechtbar.
 (2) Das Gericht hat in einem anhängigen Verfahren von Amts wegen
 - 1. einen gesetzlichen Vertreter (Kurator) zu bestellen, wenn
-  - a) dem gesetzlichen Vertreter einer Partei die Vertretung wegen eines Interessenwiderspruchs untersagt ist (§§ 271 f ABGB);
+  - a) dem gesetzlichen Vertreter einer Partei die Vertretung wegen eines Interessenwiderspruchs untersagt ist (§ 277 Abs. 2 ABGB);
   - b) an eine Partei nur durch öffentliche Bekanntmachung zugestellt werden könnte und sie infolge der Zustellung zur Wahrung ihrer Rechte eine Verfahrenshandlung vorzunehmen hätte, insbesondere das zuzustellende Schriftstück eine Ladung enthält;
 - 2. für die Bestellung eines gesetzlichen Vertreters zu sorgen, wenn
-  - a) eine Partei noch nicht geboren ist (§ 274 ABGB);
-  - b) die Person oder der Aufenthalt einer Partei unbekannt ist und ohne einen solchen Vertreter die Partei oder ein Dritter in der Verfolgung ihrer Rechte beeinträchtigt werden könnten (§ 276 ABGB);
-  - c) sich bei der Partei Anzeichen für das Vorliegen der Voraussetzungen des § 268 ABGB ergeben;
+  - a) eine Partei noch nicht geboren ist (§ 277 Abs. 1 Z 2 ABGB);
+  - b) die Person oder der Aufenthalt einer Partei unbekannt ist und ohne einen solchen Vertreter die Partei oder ein Dritter in der Verfolgung ihrer Rechte beeinträchtigt werden könnten (§ 277 Abs. 1 Z 1, 3, 4 und Abs. 3 ABGB);
+  - c) sich bei der Partei Anzeichen für das Vorliegen der Voraussetzungen des § 271 ABGB ergeben;
   - d) eine Partei aus anderen Gründen eines gesetzlichen Vertreters für das Verfahren bedarf.
 (3) Soweit nichts anderes angeordnet ist, ist über die Bestellung und die Enthebung des gesetzlichen Vertreters nach Abs. 2 Z 2 sowie die aus seinem Einschreiten entstehenden Ansprüche in dem dafür vorgesehenen besonderen Verfahren zu entscheiden.
 (4) Sobald das Gericht eine Verfahrenshandlung wegen der Bestellung eines gesetzlichen Vertreters vornimmt, werden der betroffenen Partei gegenüber laufende Notfristen unterbrochen, und zwar unabhängig davon, ob das Verfahren unterbrochen wird. Sie beginnen von neuem mit Rechtskraft der Entscheidung über die Bestellung des gesetzlichen Vertreters. Wird ein gesetzlicher Vertreter bestellt und war die Zustellung eines Schriftstücks fristauslösend, so beginnt die Frist mit Zustellung des Schriftstücks an diesen.
@@ -1212,12 +1212,12 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 § 119. Ist das Verfahren auf Grund der Ergebnisse der Erstanhörung fortzusetzen, so hat das Gericht für einen Rechtsbeistand der betroffenen Person im Verfahren zu sorgen. Hat sie keinen geeigneten gesetzlichen oder selbstgewählten Vertreter, so hat das Gericht für sie mit sofortiger Wirksamkeit einen Vertreter für das Verfahren zu bestellen. Er ist zu entheben, sobald die betroffene Person einen anderen geeigneten Vertreter gewählt und dem Gericht bekannt gegeben hat.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40192612","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 120","id":"NOR40204941","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Einstweiliger Erwachsenenvertreter**
 § 120. (1) Erfordert es das Wohl der betroffenen Person, so hat ihr das Gericht zur Besorgung dringender Angelegenheiten längstens für die Dauer des Verfahrens einen einstweiligen Erwachsenenvertreter mit sofortiger Wirksamkeit zu bestellen.
 (2) Ein einstweiliger Erwachsenenvertreter kann erst nach Abklärung durch den Erwachsenenschutzverein und Durchführung der Erstanhörung bestellt werden, es sei denn, dass sonst ein erheblicher und unwiederbringlicher Nachteil für die betroffene Person zu befürchten ist. Die Abklärung und die Erstanhörung sind unverzüglich nachzuholen.
-(3) Ein einstweiliger Erwachsenenvertreter kann auch für denselben Wirkungsbereich wie ein bereits eingesetzter Vertreter bestellt werden. Ansonsten gelten für die einstweilige Erwachsenenvertretung die Regelungen über die gerichtliche Erwachsenenvertretung. Die einstweilige Erwachsenenvertretung ist im Österreichischen Zentralen Vertretungsverzeichnis einzutragen. § 123 – ausgenommen Abs. 1 Z 4 und 5 –ist sinngemäß anzuwenden.
+(3) Ein einstweiliger Erwachsenenvertreter kann auch für denselben Wirkungsbereich wie ein bereits eingesetzter Vertreter bestellt werden. Ansonsten gelten für die einstweilige Erwachsenenvertretung die Regelungen über die gerichtliche Erwachsenenvertretung. Die einstweilige Erwachsenenvertretung ist im Österreichischen Zentralen Vertretungsverzeichnis einzutragen. § 123 – ausgenommen Abs. 1 Z 4 und 5 – und § 126 sind sinngemäß anzuwenden.
 
 ## § 120a
 <!-- {"label":"§ 120a","id":"NOR40192626","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
@@ -1272,11 +1272,11 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 § 125. Dem Beschluss, mit dem der gerichtliche Erwachsenenvertreter bestellt wird (§ 123 Abs. 1), kann keine vorläufige Wirksamkeit zuerkannt werden.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40192618","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 126","id":"NOR40204942","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Verständigungspflichten**
 § 126. (1) Von der Bestellung des gerichtlichen Erwachsenenvertreters sind auf geeignete Weise diejenigen Personen und Stellen zu verständigen, die nach den aktenkundigen Ergebnissen des Verfahrens, insbesondere nach den Angaben des Erwachsenenvertreters, ein begründetes Interesse daran haben. Von der Beendigung einer Vorsorgevollmacht oder einer gesetzlichen oder gewählten Erwachsenvertretung ist der von der Beendigung betroffene Vertreter zu verständigen.
-(2) Das Gericht hat zu veranlassen, dass die Bestellung des gerichtlichen Erwachsenenvertreters und die Anordnung eines Genehmigungsvorbehalts in die öffentlichen Bücher und Register eingetragen wird, wenn der Wirkungsbereich des Erwachsenenvertreters oder der Genehmigungsvorbehalt die in dem betreffenden Buch oder Register eingetragenen Rechte umfasst. Darüber hinaus hat es die Bestellung im Österreichischen Zentralen Vertretungsverzeichnis einzutragen.
+(2) Das Gericht hat zu veranlassen, dass die Anordnung eines Genehmigungsvorbehalts in die öffentlichen Bücher und Register eingetragen wird, wenn der Genehmigungsvorbehalt die in dem betreffenden Buch oder Register eingetragenen Rechte umfasst. Darüber hinaus hat es die Bestellung des gerichtlichen Erwachsenenvertreters im Österreichischen Zentralen Vertretungsverzeichnis einzutragen.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40192619","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
@@ -1288,7 +1288,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (4) Kann die Abgabestelle eines Angehörigen im Sinn des Abs. 1 nicht mit geringfügigem Aufwand ermittelt werden oder ist er zu einer Äußerung nicht nur vorübergehend unfähig, so ist dieser Angehörige wie eine nicht aktenkundige Partei zu behandeln und von einer Verständigung desselben abzusehen.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40192620","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 128","id":"NOR40204943","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **III. Änderung, Übertragung, Erneuerung und Beendigung der gerichtlichen Erwachsenenvertretung**
 § 128. (1) Die Vorschriften für das Verfahren zur Bestellung eines gerichtlichen Erwachsenenvertreters sind auch auf das Verfahren über die Erweiterung, Einschränkung, Übertragung, Erneuerung und Beendigung der gerichtlichen Erwachsenenvertretung anzuwenden, soweit im Folgenden nichts anderes bestimmt ist. Bei einer Einschränkung oder Beendigung der gerichtlichen Erwachsenenvertretung hat stets der Bund die Kosten endgültig zu tragen. § 125 gilt nur für den Beschluss über die Erweiterung der gerichtlichen Erwachsenenvertretung.
@@ -1298,7 +1298,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 - 2. zur Erweiterung der gerichtlichen Erwachsenenvertretung, wenn diese auf die Zustimmung zu einzelnen oder Arten von medizinischen Behandlungen, die Entscheidung über eine dauerhafte Änderung des Wohnortes oder auf einzelne oder Arten von Angelegenheiten des außerordentlichen Wirtschaftsbetriebes erweitert werden soll,
 den Erwachsenenschutzverein mit der Abklärung zu beauftragen und sich einen persönlichen Eindruck von der betroffenen Person zu verschaffen. In allen anderen Verfahren kann sich das Gericht, wenn es das für erforderlich hält, einen persönlichen Eindruck von der betroffenen Person verschaffen, einen Sachverständigen bestellen oder eine mündliche Verhandlung durchführen sowie, ausgenommen im Verfahren über die Übertragung der gerichtlichen Erwachsenenvertretung, den Erwachsenenschutzverein mit der Abklärung beauftragen.
 (4) Das Gericht hat die betroffene Person und den gerichtlichen Erwachsenenvertreter zumindest ein halbes Jahr vor dem in § 123 Abs. 1 Z 4 genannten Zeitpunkt über die bevorstehende Beendigung der Erwachsenvertretung zu informieren und auf die Möglichkeit einer Erneuerung hinzuweisen. Wurde vor dem in § 123 Abs. 1 Z 4 genannten Zeitpunkt ein Antrag auf Erneuerung gestellt oder das Verfahren über die Erneuerung von Amts wegen mit Beschluss eingeleitet, so bleibt die Bestellung des gerichtlichen Erwachsenenvertreters bis zur rechtskräftigen Entscheidung über die Erneuerung aufrecht. Über das Einbringen des Antrags ist eine Bestätigung auszustellen. Unterbleibt eine Erneuerung der gerichtlichen Erwachsenenvertretung, so hat das Gericht deren Beendigung durch Beschluss festzustellen.
-(5) Das Gericht hat die Änderung, Übertragung, Erneuerung und Beendigung der gerichtlichen Erwachsenenvertretung im Österreichischen Zentralen Vertretungsverzeichnis einzutragen.
+(5) Das Gericht hat die Änderung, Übertragung, Einleitung des Erneuerungsverfahrens, Erneuerung und Beendigung der gerichtlichen Erwachsenenvertretung im Österreichischen Zentralen Vertretungsverzeichnis einzutragen.
 
 ## § 129
 <!-- {"label":"§ 129","id":"NOR40192621","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
@@ -1420,10 +1420,10 @@ hat das Gericht zur Vertretung der betroffenen Person den Erwachsenenschutzverei
 § 134. Im Rahmen der Überwachung der Verwaltung des Vermögens hat der gesetzliche Vertreter gegenüber dem Gericht zum Ablauf des ersten vollen Jahres der Überwachung (Antrittsrechnung), danach in angemessenen Zeitabständen von höchstens drei Jahren (laufende Rechnung) sowie nach Beendigung der Vermögensverwaltung (Schlussrechnung) Rechnung zu legen. Dazu hat das Gericht dem gesetzlichen Vertreter die erforderlichen Aufträge zu erteilen; bei der laufenden Rechnung und der Schlussrechnung hat dies jeweils mit der Entscheidung über die letzte Rechnung zu geschehen.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40192635","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 135","id":"NOR40204944","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
-§ 135. (1) Eltern, Großeltern und Pflegeeltern sowie ein Kinder- und Jugendhilfeträger sind im Rahmen der Obsorge gegenüber dem Gericht zur laufenden Rechnungslegung nur verpflichtet, soweit das Gericht dies aus besonderen Gründen verfügt. Dies gilt im Rahmen der Erwachsenenvertretung auch für nächste Angehörige im Sinn des § 268 Abs. 2 ABGB sowie einen Erwachsenenschutzverein (§ 1 ErwSchVG).
-(2) Die Verpflichtung anderer gesetzlicher Vertreter zur laufenden Rechnung kann das Gericht einschränken, soweit dadurch kein Nachteil für die vertretene Person zu besorgen ist.
+§ 135. (1) Eltern, Großeltern und Pflegeeltern sowie ein Kinder- und Jugendhilfeträger sind im Rahmen der Obsorge gegenüber dem Gericht zur Rechnungslegung nur verpflichtet, soweit das Gericht dies aus besonderen Gründen verfügt.
+(2) Nächste Angehörige im Sinn des § 268 Abs. 2 ABGB sowie ein Erwachsenenschutzverein (§ 1 ErwSchVG) sind im Rahmen der Erwachsenenvertretung gegenüber dem Gericht zur laufenden Rechnungslegung nur verpflichtet, soweit das Gericht dies aus besonderen Gründen verfügt. Die Verpflichtung anderer gesetzlicher Vertreter zur laufenden Rechnung kann das Gericht einschränken, soweit dadurch kein Nachteil für die vertretene Person zu besorgen ist.
 (3) Selbst wenn der gesetzliche Vertreter dem Gericht gegenüber von der Rechnungslegung befreit ist, bleibt er verpflichtet, Belege über die Verwaltung nennenswerten Vermögens zu sammeln, sie bis zur Beendigung der Vermögensverwaltung aufzubewahren und dem Gericht den Erwerb unbeweglicher Sachen oder eine Überschreitung des Wertes von 15 000 Euro mitzuteilen.
 (4) Zur Abwehr einer Gefährdung des Wohles der vertretenen Person hat das Gericht einem gesetzlichen Vertreter einen besonderen Auftrag zur Rechnungslegung zu erteilen.
 
@@ -1436,11 +1436,11 @@ hat das Gericht zur Vertretung der betroffenen Person den Erwachsenenschutzverei
 (3) Ist der gesetzliche Vertreter nur zur Antritts- und zur Schlussrechnung verpflichtet, so darf sich die Rechnung auf die Darstellung des Vermögensstandes am Anfang beziehungsweise am Ende des Rechnungszeitraums beschränken.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR40192637","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 137","id":"NOR40204945","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Bestätigung der Rechnung, Entschädigung**
 § 137. (1) Ergeben sich keine Bedenken gegen die Richtigkeit und Vollständigkeit der Rechnung, so hat sie das Gericht zu bestätigen. Sonst ist der gesetzliche Vertreter aufzufordern, die Rechnung entsprechend zu ergänzen oder zu berichtigen; misslingt dies, so ist die Bestätigung zu versagen. Soweit das Vermögen oder die Einkünfte nicht gesetzmäßig angelegt oder gesichert erscheinen, hat das Gericht die erforderlichen Maßnahmen nach § 133 Abs. 4 zu treffen.
-(2) Zugleich mit der Entscheidung oder unabhängig davon hat das Gericht über Anträge des gesetzlichen Vertreters auf Gewährung von Entschädigung, Entgelt und Aufwandersatz zu entscheiden und die Ansprüche der Höhe nach zu bestimmen. Auf Antrag hat das Gericht die zur Befriedigung dieser Ansprüche aus den Einkünften oder dem Vermögen der vertretenen Person notwendigen Verfügungen zu treffen, wobei der gesetzliche Vertreter nur soweit zur Entnahme der Beträge zu ermächtigen oder die vertretene Person zur Leistung der Beträge zu verpflichten ist, als die vertretene Person die Zahlung ohne Beeinträchtigung ihres notwendigen Unterhalts (§ 63 Abs. 1 ZPO) bestreiten kann. Ist der gesetzliche Vertreter nicht mit der Verwaltung des Vermögens und des Einkommens betraut, so hat das Gericht die vertretene Person unter Setzung einer angemessenen Frist dazu aufzufordern, ein Vermögensbekenntnis (§ 66 Abs. 1 ZPO) beizubringen und erforderlichenfalls nach § 66 Abs. 2 zweiter und dritter Satz ZPO vorzugehen. Kommt die vertretene Person der Aufforderung nicht nach, so hat das Gericht auf Antrag oder von Amts wegen die Höhe des Betrages nach freier Überzeugung festzusetzen. Beantragt der gesetzliche Vertreter Vorschüsse auf Entgelt, Entschädigung oder Aufwandersatz, so hat sie ihm das Gericht zu gewähren, soweit er bescheinigt, dass dies die ordnungsgemäße Vermögensverwaltung fördert.
+(2) Zugleich mit der Entscheidung oder – bei Befreiung von der Rechnungslegung – unabhängig davon hat das Gericht über Anträge des gesetzlichen Vertreters auf Gewährung von Entschädigung, Entgelt und Aufwandersatz zu entscheiden und die Ansprüche der Höhe nach zu bestimmen. Auf Antrag hat das Gericht die zur Befriedigung dieser Ansprüche aus den Einkünften oder dem Vermögen der vertretenen Person notwendigen Verfügungen zu treffen, wobei der gesetzliche Vertreter nur soweit zur Entnahme der Beträge zu ermächtigen oder die vertretene Person zur Leistung der Beträge zu verpflichten ist, als die vertretene Person die Zahlung ohne Beeinträchtigung ihres notwendigen Unterhalts (§ 63 Abs. 1 ZPO) bestreiten kann. Ist der gesetzliche Vertreter nicht mit der Verwaltung des Vermögens und des Einkommens betraut, so hat das Gericht die vertretene Person unter Setzung einer angemessenen Frist dazu aufzufordern, ein Vermögensbekenntnis (§ 66 Abs. 1 ZPO) beizubringen und erforderlichenfalls nach § 66 Abs. 2 zweiter und dritter Satz ZPO vorzugehen. Kommt die vertretene Person der Aufforderung nicht nach, so hat das Gericht auf Antrag oder von Amts wegen die Höhe des Betrages nach freier Überzeugung festzusetzen. Beantragt der gesetzliche Vertreter Vorschüsse auf Entgelt, Entschädigung oder Aufwandersatz, so hat sie ihm das Gericht zu gewähren, soweit er bescheinigt, dass dies die ordnungsgemäße Vermögensverwaltung fördert.
 (3) Die Entscheidung über die Rechnung beschränkt nicht das Recht der vertretenen Person, Ansprüche, die sich aus der Vermögensverwaltung ergeben, auf dem streitigen Rechtsweg geltend zu machen.
 
 ## § 138
@@ -1606,22 +1606,22 @@ Das ersuchte Gericht und die ersuchende Stelle haben das Geheimhaltungsinteresse
 - 4. allenfalls zur bücherlichen Durchführung erforderliche sonstige Angaben.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR40173156","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 156","id":"NOR40204946","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **2. Abschnitt**
 **Verlassenschaftsabhandlung**
 **Vertretungsvorsorge**
 § 156. (1) Zur Durchführung der Abhandlung hat das Verlassenschaftsgericht über die Bestellung von Kuratoren in den Fällen des § 5 Abs. 2 Z 1 lit. a und Z 2 lit. a sowie für die Verlassenschaft von Amts wegen oder auf Antrag zu entscheiden. Ist der Aufenthalt bekannter Erben oder Pflichtteilsberechtigter unbekannt, so hat das Verlassenschaftsgericht für sie einen Kurator im Sinne des § 5 Abs. 2 Z 2 lit. b zu bestellen.
 (2) Ist die Bestellung eines Verlassenschaftskurators erforderlich und hat der Verstorbene in seinem letzten Willen eine Person zur Vertretung der Verlassenschaft bestimmt, so ist diese tunlichst zum Verlassenschaftskurator zu bestellen.
-(3) Bedarf ein Minderjähriger oder sonst Pflegebefohlener eines gesetzlichen Vertreters, so ist für dessen Bestellung durch das Pflegschaftsgericht zu sorgen.
+(3) Bedarf ein Minderjähriger oder eine sonst schutzberechtigte Person eines gesetzlichen Vertreters, so ist für dessen Bestellung durch das Pflegschaftsgericht zu sorgen.
 
 ## § 157
-<!-- {"label":"§ 157","id":"NOR40046785","since":"2005-01-01"} -->
+<!-- {"label":"§ 157","id":"NOR40204947","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Erbantrittserklärung**
 § 157. (1) Der Gerichtskommissär hat die nach der Aktenlage als Erben in Frage kommenden Personen nachweislich aufzufordern, zu erklären, ob und wie sie die Erbschaft antreten oder ob sie diese ausschlagen wollen. Die Aufforderung hat einen Hinweis auf die Rechtsfolgen des Abs. 3 und soweit diese Personen nicht von einem Rechtsanwalt oder Notar vertreten sind eine Belehrung über die Rechtsfolgen der Abgabe der unbedingten und bedingten Erbantrittserklärung sowie über die Möglichkeit der Antragstellung nach § 184 Abs. 3 zu enthalten.
 (2) Zur Abgabe der Erbantrittserklärung ist den als Erben in Frage kommenden Personen eine angemessene Frist von mindestens vier Wochen zu setzen. Aus erheblichen Gründen kann ihnen auch eine Bedenkzeit eingeräumt werden, die insgesamt ein Jahr nicht überschreiten darf.
-(3) Versäumt eine solche Person die Frist, so ist sie dem weiteren Verfahren nicht mehr beizuziehen, solange sie die Erklärung nicht nachholt. Versäumt der gesetzliche Vertreter eines Pflegebefohlenen die Frist, so ist das Pflegschaftsgericht zu verständigen.
+(3) Versäumt eine solche Person die Frist, so ist sie dem weiteren Verfahren nicht mehr beizuziehen, solange sie die Erklärung nicht nachholt. Versäumt der gesetzliche Vertreter einer schutzberechtigten Person die Frist, so ist das Pflegschaftsgericht zu verständigen.
 (4) Wird keine Erbantrittserklärung abgegeben, so ist sofern dies nicht schon geschehen ist zur Vorbereitung des Verfahrens nach § 184 ein Verlassenschaftskurator zu bestellen.
 
 ## § 158
@@ -1699,10 +1699,10 @@ Das ersuchte Gericht und die ersuchende Stelle haben das Geheimhaltungsinteresse
 (3) Zur Feststellung der Zugehörigkeit zur Verlassenschaft sind Dritte verpflichtet, Zutritt zu den strittigen Gegenständen zu gewähren und deren Besichtigung und Beschreibung zu gestatten.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40046795","since":"2005-01-01"} -->
+<!-- {"label":"§ 167","id":"NOR40204948","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
-§ 167. (1) Bewegliche Sachen sind mit dem Verkehrswert zu bewerten. Der Bewertung von Hausrat, Gebrauchsgegenständen und anderen beweglichen Sachen offensichtlich geringen Wertes können die unbestrittenen und unbedenklichen Angaben aller Parteien zugrunde gelegt werden, wenn nicht der Gerichtskommissär oder das Gericht Bedenken gegen diese Bewertung hat oder das Interesse eines Pflegebefohlenen oder andere besondere Umstände die Beiziehung eines Sachverständigen erfordern.
-(2) Unbewegliche Sachen sind grundsätzlich mit ihrem dreifachen Einheitswert, beantragt dies aber eine Partei oder ist es im Interesse eines Pflegebefohlenen erforderlich, nach dem Liegenschaftsbewertungsgesetz zu bewerten.
+§ 167. (1) Bewegliche Sachen sind mit dem Verkehrswert zu bewerten. Der Bewertung von Hausrat, Gebrauchsgegenständen und anderen beweglichen Sachen offensichtlich geringen Wertes können die unbestrittenen und unbedenklichen Angaben aller Parteien zugrunde gelegt werden, wenn nicht der Gerichtskommissär oder das Gericht Bedenken gegen diese Bewertung hat oder das Interesse einer schutzberechtigten Person oder andere besondere Umstände die Beiziehung eines Sachverständigen erfordern.
+(2) Unbewegliche Sachen sind grundsätzlich mit ihrem dreifachen Einheitswert, beantragt dies aber eine Partei oder ist es im Interesse einer schutzberechtigten Person erforderlich, nach dem Liegenschaftsbewertungsgesetz zu bewerten.
 (3) Schulden sind mit ihren ziffernmäßigen Rückständen samt Nebengebühren zum Todestag anzuführen, sofern dies ohne weitläufige Erhebungen und großen Zeitverlust möglich ist.
 
 ## § 168
@@ -1760,11 +1760,11 @@ Das ersuchte Gericht und die ersuchende Stelle haben das Geheimhaltungsinteresse
 § 175. Über einen Antrag auf Absonderung der Verlassenschaft (§ 812 ABGB) hat das Gericht zu entscheiden. Es kann den Erben schon vor Beschlussfassung über den Antrag die Verwaltung und Benützung des Verlassenschaftsvermögens entziehen und einen Kurator bestellen. Einem bereits bestellten Verlassenschaftskurator kommen nach Bewilligung dieses Antrags die Rechte und Pflichten eines Separationskurators zu.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR40046804","since":"2005-01-01"} -->
+<!-- {"label":"§ 176","id":"NOR40204949","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Zur Einantwortung erforderliche Nachweise**
 § 176. (1) Alle Personen, denen an der Verlassenschaft andere erbrechtliche Ansprüche zustehen als die eines Erben, sind vor der Einantwortung nachweislich von diesen zu verständigen.
-(2) Stehen Pflegebefohlenen Ansprüche nach Abs. 1 zu, die noch nicht erfüllt sind, so ist vor Einantwortung Sicherheit zu leisten (§ 56 ZPO). Diese kann auch beim Gerichtskommissär hinterlegt werden. Wird die Sicherheit trotz fristgebundener Aufforderung nicht erlegt, so hat das Verlassenschaftsgericht den Erlag mit Beschluss aufzutragen.
+(2) Stehen schutzberechtigten Personen Ansprüche nach Abs. 1 zu, die noch nicht erfüllt sind, so ist vor Einantwortung Sicherheit zu leisten (§ 56 ZPO). Diese kann auch beim Gerichtskommissär hinterlegt werden. Wird die Sicherheit trotz fristgebundener Aufforderung nicht erlegt, so hat das Verlassenschaftsgericht den Erlag mit Beschluss aufzutragen.
 (3) Die Sicherheit kann auch aus dem Verlassenschaftsvermögen gestellt werden.
 
 ## § 177
@@ -1774,7 +1774,7 @@ Das ersuchte Gericht und die ersuchende Stelle haben das Geheimhaltungsinteresse
 § 177. Stehen die Erben und ihre Quoten fest und ist die Erfüllung der übrigen Voraussetzungen nachgewiesen, so hat das Gericht den Erben die Verlassenschaft einzuantworten (§ 797 ABGB).
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR40173162","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 178","id":"NOR40204950","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 § 178. (1) Der Beschluss über die Einantwortung hat zu enthalten:
 - 1. die Bezeichnung der Verlassenschaft durch Vor- und Familiennamen des Verstorbenen, den Tag seiner Geburt und seines Todes und seinen letzten Wohnsitz;
@@ -1786,7 +1786,7 @@ Das ersuchte Gericht und die ersuchende Stelle haben das Geheimhaltungsinteresse
 - 2. jeder Grundbuchskörper, auf dem auf Grund der Einantwortung die Grundbuchsordnung herzustellen sein wird; dabei ist anzugeben, ob diejenigen, denen eingeantwortet wird, zum Kreis der gesetzlichen Erben zählen.
 (3) Gleichzeitig mit der Einantwortung sollen auch alle übrigen noch offenen Verfahrenshandlungen, insbesondere die Aufhebung von Sperren, Sicherstellungen (§ 176 Abs. 2) und die Bestimmung von Gebühren, vorgenommen werden.
 (4) Wer glaubhaft macht, dass es sonst zu einer Beeinträchtigung der Privatsphäre des Verstorbenen oder der Parteien käme, kann die gesonderte Ausfertigung der Anordnungen verlangen.
-(5) Der Einantwortungsbeschluss ist den Parteien, bei pflegebefohlenen Erben, Pflichtteilsberechtigten oder Vermächtnisnehmern auch dem Pflegschaftsgericht und auf Antrag auch anderen Personen, die ein rechtliches Interesse daran dartun, insbesondere Gläubigern, zuzustellen.
+(5) Der Einantwortungsbeschluss ist den Parteien, bei schutzberechtigten Erben, Pflichtteilsberechtigten oder Vermächtnisnehmern auch dem Pflegschaftsgericht und auf Antrag auch anderen Personen, die ein rechtliches Interesse daran dartun, insbesondere Gläubigern, zuzustellen.
 (6) Enthält der Einantwortungsbeschluss eine Begründung zur Erbrechtsfeststellung, so hat die für Personen, die nicht Partei des Feststellungsverfahrens waren, bestimmte Ausfertigung insoweit keine Begründung zu enthalten.
 (7) Auf Antrag ist den Parteien auch eine Amtsbestätigung (§ 186 Abs. 1) mit den Angaben nach Abs. 1 auszustellen.
 
@@ -1802,11 +1802,11 @@ Das ersuchte Gericht und die ersuchende Stelle haben das Geheimhaltungsinteresse
 (2) Nach Rechtskraft der Einantwortung findet kein Abänderungsverfahren statt.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40173163","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 181","id":"NOR40204951","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Übereinkommen über die Erbteilung, die Pflegeleistungen und die Stundung des Pflichtteils**
 § 181. (1) Mehrere Erben können vor der Einantwortung ihre Vereinbarung über die Erbteilung oder die Benützung der Verlassenschaftsgegenstände auch beim Gerichtskommissär zu Protokoll geben. Das Gleiche gilt für Vereinbarungen über Pflegeleistungen und für Vereinbarungen über die Stundung des Pflichtteils (§§ 766 ff. ABGB). Derartigen Vereinbarungen kommt die Wirkung eines vor Gericht geschlossenen Vergleichs zu.
-(2) Sind Pflegebefohlene beteiligt, so bedarf die Vereinbarung der Genehmigung durch das Pflegschaftsgericht.
+(2) Sind schutzberechtigte Personen beteiligt, so bedarf die Vereinbarung der Genehmigung durch das Pflegschaftsgericht.
 (3) Die vorstehenden Bestimmungen gelten sinngemäß auch für auf die Verlassenschaft bezogene Vereinbarungen mit sonstigen am Verlassenschaftsverfahren beteiligten Personen.
 
 ## § 181a
