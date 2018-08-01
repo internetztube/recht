@@ -182,18 +182,18 @@ language_status: "official"
 (3) Die mit der Schwangerschaft und der Entbindung zusammenhängenden Ansprüche der Mutter gegen den Vater des unehelichen Kindes sind nach dem Personalstatut der Mutter zu beurteilen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40052807","since":"2004-07-01","amended_by":"BGBl. I Nr. 58/2004"} -->
+<!-- {"label":"§ 26","id":"NOR40204969","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Annahme an Kindesstatt**
-§ 26. (1) Die Voraussetzungen der Annahme an Kindesstatt und der Beendigung der Wahlkindschaft sind nach dem Personalstatut jedes Annehmenden und dem Personalstatut des Kindes zu beurteilen. Ist das Kind nicht eigenberechtigt, so ist sein Personalstatut nur hinsichtlich der Zustimmung des Kindes oder eines Dritten, zu dem das Kind in einem familienrechtlichen Verhältnis steht, maßgebend.
+§ 26. (1) Die Voraussetzungen der Annahme an Kindesstatt und der Beendigung der Wahlkindschaft sind nach dem Personalstatut jedes Annehmenden und dem Personalstatut des Kindes zu beurteilen. Ist das Kind nicht entscheidungsfähig, so ist sein Personalstatut nur hinsichtlich der Zustimmung des Kindes oder eines Dritten, zu dem das Kind in einem familienrechtlichen Verhältnis steht, maßgebend.
 (2) Die Wirkungen der Annahme an Kindesstatt sind nach dem Personalstatut des Annehmenden, bei Annahme durch Ehegatten nach dem für die persönlichen Rechtswirkungen der Ehe maßgebenden Recht, nach dem Tod eines der Ehegatten nach dem Personalstatut des anderen Ehegatten zu beurteilen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12031313","since":"1979-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40204970","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
-**C. VORMUNDSCHAFTS- UND PFLEGSCHAFTSRECHT**
-§ 27. (1) Die Voraussetzungen für die Anordnung und die Beendigung einer Vormundschaft oder Pflegschaft sowie deren Wirkungen sind nach dem Personalstatut des Pflegebefohlenen zu beurteilen.
-(2) Die sonstigen mit der Vormundschaft oder Pflegschaft verbundenen Fragen, soweit sie die Führung an sich betreffen, sind nach dem Recht des Staates zu beurteilen, dessen Behörden die Vormundschaft oder Pflegschaft führen.
+**C. Obsorge einer anderen Person und Kuratel**
+§ 27. (1) Die Voraussetzungen für die Anordnung und die Beendigung sowie die Wirkungen der Obsorge, soweit dies nicht in den §§ 24 und 25 geregelt ist, oder einer Kuratel sind nach dem Personalstatut der schutzberechtigten Person zu beurteilen.
+(2) Die sonstigen mit den in Abs.1 genannten Angelegenheiten verbundenen Fragen, soweit sie die Führung an sich betreffen, sind nach dem Recht des Staates zu beurteilen, dessen Behörden das Verfahren führen.
 
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR40112799","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
