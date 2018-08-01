@@ -116,11 +116,11 @@ Ein allfälliger Verzicht auf diese ärztliche Aufklärung ist rechtsunwirksam.
 (4) Einer medizinisch unterstützten Fortpflanzung hat eine eingehende Beratung der eingetragenen Partner oder Lebensgefährten durch einen Notar über die rechtlichen Folgen der Zustimmung (§ 8) voranzugehen; bei Ehegatten gilt das nur dann, wenn der Samen oder die Eizellen einer dritten Person verwendet werden sollen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40168495","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40204955","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Zustimmung**
 § 8. (1) Eine medizinisch unterstützte Fortpflanzung darf nur mit Zustimmung der Ehegatten, eingetragenen Partner oder Lebensgefährten durchgeführt werden. Die Zustimmung bedarf bei Lebensgefährten oder bei Verwendung des Samens oder der Eizellen einer dritten Person der Form eines Notariatsakts.
-(2) Die Ehegatten, eingetragenen Partner oder Lebensgefährten können die Zustimmung nur höchstpersönlich erteilen. Sie müssen hierfür einsichts- und urteilsfähig sein.
+(2) Die Ehegatten, eingetragenen Partner oder Lebensgefährten können die Zustimmung nur höchstpersönlich erteilen. Sie müssen hierfür entscheidungsfähig sein.
 (3) Die Erklärung hat zu enthalten:
 - 1. die ausdrückliche Zustimmung zur medizinisch unterstützten Fortpflanzung;
 - 2. erforderlichenfalls die Zustimmung zur Verwendung des Samens oder der Eizellen einer dritten Person;
@@ -156,10 +156,10 @@ Ein allfälliger Verzicht auf diese ärztliche Aufklärung ist rechtsunwirksam.
 § 12. Die Untersuchung der dritten Personen und ihres Samens oder ihrer Eizellen hat sicherzustellen, dass der Samen oder die Eizellen nach dem jeweiligen Stand der medizinischen Wissenschaft und Erfahrung fortpflanzungsfähig sind und durch deren Verwendung keine gesundheitlichen Gefahren für die Frau oder das gewünschte Kind entstehen können.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40168500","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
+<!-- {"label":"§ 13","id":"NOR40204956","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 § 13. (1) Samen und Eizellen dritter Personen dürfen für eine medizinisch unterstützte Fortpflanzung nur verwendet werden, wenn diese Personen das 18. Lebensjahr vollendet haben und einer solchen Verwendung und der Erteilung von Auskünften nach § 20 der Krankenanstalt gegenüber schriftlich zugestimmt haben.
-(2) Die Personen, deren Samen oder Eizellen verwendet werden sollen, können die Zustimmung nur höchstpersönlich erteilen und müssen hierfür einsichts- und urteilsfähig sein. Die Zustimmung kann jederzeit der Krankenanstalt gegenüber mit der Wirkung widerrufen werden, dass jede weitere Verwendung unzulässig ist. Der Widerruf bedarf keiner bestimmten Form und ist ungeachtet des Verlusts der Einsichts- und Urteilsfähigkeit wirksam; die Krankenanstalt hat ihn schriftlich festzuhalten und auf Verlangen darüber eine Bestätigung auszustellen.
+(2) Die Personen, deren Samen oder Eizellen verwendet werden sollen, können die Zustimmung nur höchstpersönlich erteilen und müssen hierfür entscheidungsfähig sein. Die Zustimmung kann jederzeit der Krankenanstalt gegenüber mit der Wirkung widerrufen werden, dass jede weitere Verwendung unzulässig ist. Der Widerruf bedarf keiner bestimmten Form und ist ungeachtet des Verlusts der Entscheidungsfähigkeit wirksam; die Krankenanstalt hat ihn schriftlich festzuhalten und auf Verlangen darüber eine Bestätigung auszustellen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40168501","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
@@ -191,11 +191,11 @@ Ein allfälliger Verzicht auf diese ärztliche Aufklärung ist rechtsunwirksam.
 ist unzulässig. Ebenso ist jede Werbung für die Überlassung oder Vermittlung von Samen, Eizellen oder entwicklungsfähigen Zellen unzulässig.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40168504","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
+<!-- {"label":"§ 17","id":"NOR40204957","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Aufbewahrung**
 § 17. (1) Samen, Eizellen, entwicklungsfähige Zellen sowie Hoden- und Eierstockgewebe, die für eine medizinisch unterstützte Fortpflanzung verwendet werden sollen, dürfen nur in einer nach § 5 Abs. 2 zugelassenen Krankenanstalt, Samen auch durch einen Facharzt für Frauenheilkunde und Geburtshilfe, der eine Meldung gemäß § 5 Abs. 1 erstattet hat, entnommen und bis auf Widerruf oder bis zum Tod der Person, von der sie stammen, aufbewahrt werden. Entwicklungsfähige Zellen dürfen jedoch höchstens zehn Jahre in einer nach § 5 Abs. 2 zugelassenen Krankenanstalt aufbewahrt werden. Die Aufbewahrung hat dem jeweiligen Stand der Wissenschaft und Technik zu entsprechen.
-(2) Die Überlassung von Samen, Eizellen sowie Hoden- und Eierstockgewebe gemäß Abs. 1 ist nur mit schriftlicher Zustimmung der Person, von der sie stammen, und die Überlassung entwicklungsfähiger Zellen nur mit schriftlicher Zustimmung beider Ehegatten, eingetragenen Partner oder Lebensgefährten zulässig. Die Zustimmung kann nur höchstpersönlich und im Zustand der Einsichts- und Urteilsfähigkeit erteilt werden. § 3 bleibt unberührt.
+(2) Die Überlassung von Samen, Eizellen sowie Hoden- und Eierstockgewebe gemäß Abs. 1 ist nur mit schriftlicher Zustimmung der Person, von der sie stammen, und die Überlassung entwicklungsfähiger Zellen nur mit schriftlicher Zustimmung beider Ehegatten, eingetragenen Partner oder Lebensgefährten zulässig. Die Zustimmung kann nur höchstpersönlich und im Zustand der Entscheidungsfähigkeit erteilt werden. § 3 bleibt unberührt.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40168505","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
