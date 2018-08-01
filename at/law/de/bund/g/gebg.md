@@ -29,11 +29,11 @@ language_status: "official"
 - 4. die als Gesandte fremder Mächte bestellten Angehörigen auswärtiger Staaten rücksichtlich der von ihnen selbst oder ihren Bevollmächtigten oder Vertretern statt ihrer ausgestellten Schriften, sofern diese sich nicht auf Rechtsgeschäfte über unbewegliche, im Inlande gelegene Sachen oder auf den letzteren haftende Forderungen beziehen. (BGBl. Nr. 116/1957, Z 1 lit. a.)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40124239","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40218847","since":"2018-08-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 3. (1) Die Gebühren sind entweder feste Gebühren oder Hundertsatzgebühren.
-(2) 1. Die festen Gebühren sind durch Barzahlung, durch Einzahlung mit Erlagschein, mittels Bankomat- oder Kreditkarte oder durch andere bargeldlose elektronische Zahlungsformen zu entrichten. Die über die Barzahlung und Einzahlung mit Erlagschein hinausgehenden zulässigen Entrichtungsarten sind bei der Behörde, bei der die gebührenpflichtigen Schriften oder Amtshandlungen anfallen, nach Maßgabe der technisch-organisatorischen Voraussetzungen zu bestimmen und entsprechend bekannt zu machen. Die Behörde hat die Höhe der entrichteten oder zu entrichtenden Gebühr im bezughabenden Verwaltungsakt in nachprüfbarer Weise festzuhalten. Im Übrigen gelten § 203 BAO und § 241 Abs. 2 und 3 BAO sinngemäß.
-2. Der Rechtsträger der Behörde hat die in einem Kalendervierteljahr gemäß Z 1 entrichteten Gebühren bis zum 15. Tag des auf ein Kalendervierteljahr folgenden Monats an das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel abzüglich der im § 14 Tarifpost 8 Abs. 4, Tarifpost 9 Abs. 5 und Tarifpost 16 Abs. 5 angeführten Pauschalbeträge abzuführen. Auf dem Zahlungs- oder Überweisungsbeleg sind der Gesamtbetrag der entrichteten Gebühren, der Gesamtbetrag der Pauschalbeträge sowie der abzuführende Nettobetrag anzuführen.
+- (2) 1. Die festen Gebühren sind durch Barzahlung, durch Einzahlung mit Erlagschein, mittels Bankomat- oder Kreditkarte oder durch andere bargeldlose elektronische Zahlungsformen zu entrichten. Die über die Barzahlung und Einzahlung mit Erlagschein hinausgehenden zulässigen Entrichtungsarten sind bei der Behörde, bei der die gebührenpflichtigen Schriften oder Amtshandlungen anfallen, nach Maßgabe der technisch-organisatorischen Voraussetzungen zu bestimmen und entsprechend bekannt zu machen. Die Behörde hat die Höhe der entrichteten oder zu entrichtenden Gebühr im bezughabenden Verwaltungsakt in nachprüfbarer Weise festzuhalten. Im Übrigen gelten § 203 BAO und § 241 Abs. 2 und 3 BAO sinngemäß.
+- 2. Der Rechtsträger der Behörde hat die in einem Kalendervierteljahr gemäß Z 1 entrichteten Gebühren bis zum 15. Tag des auf ein Kalendervierteljahr folgenden Monats an das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel abzüglich der im § 14 Tarifpost 6 Abs. 3 lit. a, Tarifpost 8 Abs. 6, Tarifpost 9 Abs. 5 und Tarifpost 16 Abs. 5 angeführten Pauschalbeträge abzuführen. Auf dem Zahlungs- oder Überweisungsbeleg sind der Gesamtbetrag der entrichteten Gebühren, der Gesamtbetrag der Pauschalbeträge sowie der abzuführende Nettobetrag anzuführen.
 (3) Die Hundertsatzgebühren sind, sofern in diesem Bundesgesetz nichts anderes bestimmt ist, mit Bescheid festzusetzen.
 (4) Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, hat das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel einem Gebührenschuldner, der in seinem Betrieb laufend eine Vielzahl gleichartiger Rechtsgeschäfte abschließt und die Gewähr für die ordnungsgemäße Einhaltung der Gebührenvorschriften bietet, auf Antrag zu bewilligen, dass er die auf diese Rechtsgeschäfte entfallenden Hundertsatzgebühren anstelle der sonst in diesem Bundesgesetz angeordneten Entrichtungsformen selbst berechnet und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der Gebührenschuld zweitfolgenden Monats an das Finanzamt entrichtet. Personen, die auf Grund der erteilten Bewilligung verpflichtet sind, die Hundertsatzgebühren auf diese Art zu entrichten, haben über diese gebührenpflichtigen Rechtsgeschäfte fortlaufende Aufschreibungen zu führen, welche die für die Gebührenbemessung erforderlichen Angaben enthalten. Innerhalb der Zahlungsfrist ist dem Finanzamt für den jeweiligen Berechnungs- und Zahlungszeitraum eine Abschrift dieser Aufschreibungen zu übersenden. Die Übersendung der Abschrift gilt als Gebührenanzeige gemäß § 31. Auf den Urkunden ist ein Vermerk anzubringen, der die Bezeichnung des Bewilligungsbescheides und die fortlaufende Nummer der Aufschreibungen enthält. Das Finanzamt hat jeweils für den Zeitraum eines Kalenderjahres die Hundertsatzgebühren für jedes gebührenpflichtige Rechtsgeschäft, das in den Aufschreibungen abgerechnet wurde, mit Bescheid festzusetzen.
 (4a) Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, sind Rechtsanwälte, Notare und Wirtschaftstreuhänder (Parteienvertreter) befugt, innerhalb der Anzeigefrist des § 31 Abs. 1 die Hundertsatzgebühr für Rechtsgeschäfte als Bevollmächtigte eines Gebührenschuldners oder eines für die Gebühr Haftenden selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Selbstberechnung erfolgt, zweitfolgenden Monats an das Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel zu entrichten. Parteienvertreter, die von der Befugnis zur Selbstberechnung Gebrauch machen wollen, haben beim Finanzamt die Zuteilung einer Steuernummer zu beantragen. Sie haben über die gebührenpflichtigen Rechtsgeschäfte Aufschreibungen zu führen. Diese haben die für die Gebührenberechnung erforderlichen Angaben zu enthalten. Insbesondere sind Angaben zur Art des Rechtsgeschäftes, zu den Gebührenschuldnern oder zu den für die Gebühr Haftenden, zum Zeitpunkt des Entstehens der Gebührenschuld, zur Bemessungsgrundlage und zur Höhe der selbst berechneten Gebühr aufzunehmen. Eine Abschrift dieser Aufschreibungen für die in einem Kalendermonat selbst berechneten Rechtsgeschäfte ist dem Finanzamt bis zum Fälligkeitstag zu übermitteln; dies gilt als Gebührenanzeige gemäß § 31. Auf den Urkunden ist ein Vermerk über die erfolgte Selbstberechnung anzubringen, der die Steuernummer des Parteienvertreters, die Nummer der Aufschreibungen und die Höhe des berechneten Gebührenbetrages enthält. Der Parteienvertreter hat die Aufschreibungen und je eine Abschrift (Durchschrift, Gleichschrift) der über die Rechtsgeschäfte ausgefertigten Urkunden sieben Jahre aufzubewahren. Im übrigen ist § 132 BAO anzuwenden. Die selbst berechnete Gebühr ist spätestens am Fälligkeitstag zu entrichten. Im Zweifel ist bei den betreffenden Gebührenschuldnern oder Haftenden eine verhältnismäßige Entrichtung anzunehmen. Ein gemäß § 201 BAO festgesetzter Gebührenbetrag hat den im ersten Satz genannten Fälligkeitstag. Die Parteienvertreter haften für die Entrichtung der selbst berechneten Gebühr. Die Abgabenbehörden sind befugt, Prüfungen hinsichtlich sämtlicher in die Aufschreibungen aufzunehmenden Angaben durchzuführen.
@@ -78,10 +78,10 @@ language_status: "official"
 § 10. Unter Schriften im Sinne des § 1 sind die in den Tarifbestimmungen (§ 14) angeführten Eingaben und Beilagen, amtlichen Ausfertigungen, Protokolle, Rechnungen und Zeugnisse zu verstehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40178483","since":"2016-01-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40218849","since":"2018-08-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 11. (1) Die Gebührenschuld entsteht
-- 1. bei Ansuchen um Erteilung und Ausfolgung eines Aufenthaltstitels (§ 14 Tarifpost 8 Abs. 5) sowie bei den im § 14 Tarifpost 10 Abs. 1 Z 1 bis 9 angeführten Schriften in Patent-, Gebrauchsmuster-, Marken- und Musterangelegenheiten mit Überreichung, bei den übrigen Eingaben sowie bei Beilagen und Protokollen gemäß § 14 Tarifpost 7 Abs. 1 Z 1 und 2 in dem Zeitpunkt, in dem die das Verfahren in einer Instanz schriftlich ergehende abschließende Erledigung über die in der Eingabe enthaltenen Anbringen zugestellt wird;
+- 1. bei Ansuchen um Erteilung und Ausfolgung eines Aufenthaltstitels (§ 14 Tarifpost 8 Abs. 4) sowie bei den im § 14 Tarifpost 10 Abs. 1 Z 1 bis 9 angeführten Schriften in Patent-, Gebrauchsmuster-, Marken- und Musterangelegenheiten mit Überreichung, bei den übrigen Eingaben sowie bei Beilagen und Protokollen gemäß § 14 Tarifpost 7 Abs. 1 Z 1 und 2 in dem Zeitpunkt, in dem die das Verfahren in einer Instanz schriftlich ergehende abschließende Erledigung über die in der Eingabe enthaltenen Anbringen zugestellt wird;
 - 2. bei amtlichen Ausfertigungen mit deren Hinausgabe (Aushändigung, Übersendung);
 - 3. bei Amtshandlungen mit deren Beginn;
 - 4. bei Protokollen gemäß § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 im Zeitpunkt der Unterzeichnung;
@@ -114,7 +114,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40205264","since":"2018-07-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 14","id":"NOR40218850","since":"2018-08-01","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -176,8 +176,8 @@ Tarifpost
 - 4. Ansuchen um Bewilligung, ausländische Orden anzunehmen und zu tragen, um Verleihung von Titeln und Auszeichnungen einschließlich jener für gewerbliche Unternehmungen;
 - 5. Anmeldungen einer Sorte nach dem Sortenschutzgesetz, BGBl. Nr. 108/1993, in der jeweils geltenden Fassung.
 (3) Der erhöhten Eingabengebühr
-- a) von 80 Euro, bei Minderjährigen von 50 Euro, unterliegen Ansuchen um Erteilung eines Aufenthaltstitels. § 14 Tarifpost 8 Abs. 4 gilt sinngemäß mit der Maßgabe, dass dieser Gebietskörperschaft je Ansuchen ein Betrag von 15 Euro zusteht;
-  - b) von 125,60 Euro unterliegen Ansuchen um Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft; bei Minderjährigen beträgt die Gebühr 68,50 Euro.
+- a) von 120 Euro, bei Kindern unter 6 Jahren von 75 Euro, unterliegen Ansuchen um Erteilung eines Aufenthaltstitels. Der im Inland tätig werdenden Gebietskörperschaft steht je Ansuchen ein Pauschalbetrag von 15 Euro zu;
+- b) von 125,60 Euro unterliegen Ansuchen um Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft; bei Minderjährigen beträgt die Gebühr 68,50 Euro.
 (4) Werden Eingaben in mehrfacher Ausfertigung überreicht, so unterliegen die zweite und jede weitere Gleichschrift nur der einfachen Eingabengebühr.
 (5) Der Eingabengebühr unterliegen nicht
 - 1. Eingaben an die Gerichte nach Maßgabe der folgenden Bestimmungen:
@@ -207,7 +207,7 @@ sonstige Eingaben im öffentlichen Fürsorgewesen;
 - 21. Eingaben an die parlamentarischen Organe und Einrichtungen (die Präsidenten des Nationalrates, die Präsidenten des Bundesrates, die parlamentarischen Ausschüsse, die Ausschußobmänner sowie die Parlamentsdirektion);
 - 22. Eingaben an gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichtete Zulassungsstellen;
 - 23. Anträge auf Bekanntgabe von Umweltdaten nach dem Umweltinformationsgesetz, BGBl. Nr. 495/1993, in der jeweils geltenden Fassung, und nach gleichartigen landesgesetzlichen Vorschriften;
-- 24. Ansuchen um Ausstellung und Vornahme der in § 14 Tarifpost 8 Abs. 1, Abs. 5a und Abs. 5b, Tarifpost 9 und Tarifpost 16 angeführten Schriften und Amtshandlungen;
+- 24. Ansuchen um Ausstellung und Vornahme der in § 14 Tarifpost 8 Abs. 1, Abs. 4a und Abs. 4b, Tarifpost 9 und Tarifpost 16 angeführten Schriften und Amtshandlungen;
 - 25. Anfragen über das Bestehen von Rechtsvorschriften oder deren Anwendung;
 - 26. Eingaben um Ausstellung von Bescheinigungen und Genehmigungen in Angelegenheiten der Verordnung (EG) Nr. 939/97 der Kommission vom 26. Mai 1997 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tiere und Pflanzenarten durch Überwachung des Handels in der jeweils geltenden Fassung;
 - 27. Eingaben um Ausstellung von Strafregisterbescheinigungen für ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz;
@@ -228,33 +228,31 @@ Tarifpost
 (3) Protokolle und Niederschriften, die für Zwecke der Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft errichtet werden, sind gebührenfrei.
 Tarifpost
 **8 Einreise- und Aufenthaltstitel**
-(1) Einbringung eines Antrages auf Erteilung eines Einreisetitels als Aufenthaltsvisum (Visum für den längerfristigen Aufenthalt, Visum D)………………100 Euro
+(1) Einbringung eines Antrages auf Erteilung eines Einreisetitels als Aufenthaltsvisum (Visum für den längerfristigen Aufenthalt, Visum D) für Personen über 6 Jahren………………150 Euro
+(1a) Einbringung eines Antrages auf Erteilung eines Einreisetitels als Aufenthaltsvisum (Visum für den längerfristigen Aufenthalt, Visum D) für Kinder unter 6 Jahren………………75 Euro
 (2) 1. Gebührenfrei ist die Einbringung eines Antrages auf Erteilung eines Visums für:
-  - a) Kinder unter 6 Jahren,
-  - b) Schüler, Studenten, postgraduierte Studenten und begleitende Lehrer im Rahmen einer Reise zu Studien- oder Ausbildungszwecken,
-  - c) Forscher aus Drittstaaten, die sich im Sinne der Empfehlung 2005/761/EG, ABl. Nr. L 289 vom 03.11.2005 S. 23, zu Forschungszwecken innerhalb der Gemeinschaft bewegen,
-  - d) begünstigte Drittstaatsangehörige im Sinne des § 2 Abs. 4 Z 11 des Fremdenpolizeigesetzes 2005 (FPG);
-- 2. Einbringung eines Antrages auf Erteilung eines Einreisetitels gemäß Abs. 1, wenn diese der Wahrung kultureller, außenpolitischer, entwicklungspolitischer, humanitärer oder sonstiger erheblicher öffentlicher Interessen dienen oder dafür eine völkerrechtliche Verpflichtung besteht, sowie Diplomatenvisa und Dienstvisa, sofern Gegenseitigkeit besteht, sind von den Gebühren befreit.
-(3) Die Gebührenschuld für den Antrag auf Erteilung eines Einreisetitels gemäß Abs. 1 entsteht mit der Überreichung des Antrages. Gebührenschuldner ist derjenige, für den oder in dessen Interesse der Antrag gestellt wird.
-(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 105/2014)
-(5) Erteilung und Ausfolgung eines Aufenthaltstitels durch eine Behörde mit dem Sitz im Inland
-| 1. | auf Antrag |
-| a) | befristeter Aufenthaltstitel (§ 8 Abs. 1 Z 1 bis 6, 8 und 10 NAG) .....………..……..…. | 20 Euro, |
-| bei Minderjährigen ....…………...………………………………………..…..…. | 50 Euro |
-| b) | unbefristeter Aufenthaltstitel (§ 8 Abs. 1 Z 7 NAG) ……………………........... | 70 Euro, |
-| bei Minderjährigen ………………..………………………………………….… | 100 Euro |
-| 2. | von Amts wegen ……………………………………………….…………….…..… | 100 Euro. |
-(5a) Ausstellung
-| 1. | einer Anmeldebescheinigung (§ 9 Abs. 1 Z 1 NAG) oder einer Bescheinigung des Daueraufenthalts (§ 9 Abs. 2 Z 1 NAG) …………………………………………... | 15 Euro |
-| 2. | einer Daueraufenthaltskarte (§ 9 Abs. 2 Z 2 NAG) oder einer Aufenthaltskarte für Angehörige eines EWR-Bürgers (§ 9 Abs. 1 Z 2 NAG) ……………..……………. | 56 Euro |
-(5b) Abnahme der erforderlichen erkennungsdienstlichen Daten bei Antragstellung oder Erteilung von Amts wegen ................................................................…………………………………………20 Euro
+  - a) Forscher aus Drittstaaten, die sich im Sinne der Empfehlung 2005/761/EG, ABl. Nr. L 289 vom 03.11.2005 S. 23, zu Forschungszwecken innerhalb der Gemeinschaft bewegen,
+  - b) begünstigte Drittstaatsangehörige im Sinne des § 2 Abs. 4 Z 11 des Fremdenpolizeigesetzes 2005 (FPG);
+- 2. die Einbringung eines Antrages auf Erteilung eines Einreisetitels gemäß Abs. 1 und 1a, wenn diese der Wahrung kultureller, außenpolitischer, entwicklungspolitischer, humanitärer oder sonstiger erheblicher öffentlicher Interessen dienen oder dafür eine völkerrechtliche Verpflichtung besteht, sowie Diplomatenvisa und Dienstvisa, sofern Gegenseitigkeit besteht, sind von den Gebühren befreit.
+(3) Die Gebührenschuld für den Antrag auf Erteilung eines Einreisetitels gemäß Abs. 1 und 1a entsteht mit der Überreichung des Antrages. Gebührenschuldner ist derjenige, für den oder in dessen Interesse der Antrag gestellt wird.
+(4) Erteilung, Ausfolgung und Neuausstellung eines Aufenthaltstitels durch eine Behörde mit dem Sitz im Inland
+- 1. auf Antrag
+  - a) befristeter Aufenthaltstitel (§ 8 Abs. 1 Z 1 bis 6, 8 bis 12 NAG) 20 Euro,
+bei Kindern unter 6 Jahren 50 Euro,
+  - b) unbefristeter Aufenthaltstitel (§ 8 Abs. 1 Z 7 NAG) 70 Euro,
+bei Kindern unter 6 Jahren 100 Euro,
+- 2. von Amts wegen 140 Euro.
+(4a) Ausstellung
+- 1. einer Anmeldebescheinigung (§ 9 Abs. 1 Z 1 NAG) oder einer Bescheinigung des Daueraufenthalts (§ 9 Abs. 2 Z 1 NAG) 15 Euro,
+- 2. einer Daueraufenthaltskarte (§ 9 Abs. 2 Z 2 NAG) oder einer Aufenthaltskarte für Angehörige eines EWR-Bürgers (§ 9 Abs. 1 Z 2 NAG) 56 Euro.
+(4b) Abnahme der erforderlichen erkennungsdienstlichen Daten bei Antragstellung oder Erteilung von Amts wegen ................................................................…………………………………………20 Euro.
 Erfolgt die Abnahme dieser Daten durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft der Betrag zur Gänze zu.
-(5c) Ausstellung einer
-| 1. | Karte für Geduldete (§ 46a FPG) …….…………………………………………... | 26,30 Euro |
-| 2. | Identitätskarte für Fremde (§ 94a FPG) ……………...……………..……………. | 56 Euro |
-| 3. | eines Lichtbildausweises für EWR-Bürger (§ 9 Abs. 3 NAG) …………………... | 56 Euro. |
-(6) Die Erteilung von Aufenthaltstiteln gemäß Abs. 5, die Dokumentationen des unionsrechtlichen Aufenthaltsrechts gemäß Abs. 5a und Schriften gemäß Abs. 5c sind von den Verwaltungsabgaben des Bundes befreit.
-(7) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages bei Aufenthaltstiteln gemäß Abs. 5, bei Dokumentationen des unionsrechtlichen Aufenthaltsrechts gemäß Abs. 5a sowie bei Schriften gemäß Abs. 5c gelten die Abs. 3 und 4 sinngemäß mit der Maßgabe, dass der Pauschalbetrag im Falle des Abs. 5 Z 1 lit. a 20 Euro, im Falle des Abs. 5 Z 1 lit. b und Z 2 35 Euro je erteiltem Aufenthaltstitel, im Falle des Abs. 5a Z 1 3 Euro und im Falle des Abs. 5a Z 2 35 Euro je ausgestellter Dokumentation des unionsrechtlichen Aufenthaltsrechts, beträgt. Im Falle des Abs. 5c Z 1 steht der Gebietskörperschaft der gesamte Betrag, im Falle des Abs. 5c Z 2 und 3 der Betrag von 35 Euro zu. Bei Abnahme der Daten nach Abs. 5b sind für das Entstehen der Gebührenschuld § 11 Abs. 1 Z 3 und für die Person des Gebührenschuldners § 13 Abs. 1 Z 3 anzuwenden. Die Behörde darf Aufenthaltstitel (Abs. 5), Dokumentationen des unionsrechtlichen Aufenthaltsrechts (Abs. 5a) sowie Schriften gemäß Abs. 5c nur nach erfolgter Entrichtung der Gebühr aushändigen.
+(4c) Ausstellung
+- 1. einer Karte für Geduldete (§ 46a FPG) 26,30 Euro,
+- 2. einer Identitätskarte für Fremde (§ 94a FPG) 56 Euro,
+- 3. eines Lichtbildausweises für EWR-Bürger (§ 9 Abs. 3 NAG) 56 Euro.
+(5) Die Erteilung und Neuausstellung von Aufenthaltstiteln gemäß Abs. 4, die Dokumentationen des unionsrechtlichen Aufenthaltsrechts gemäß Abs. 4a und Schriften gemäß Abs. 4c sind von den Verwaltungsabgaben des Bundes befreit.
+(6) Hinsichtlich des Entstehens der Gebührenschuld und des Gebührenschuldners bei Aufenthaltstiteln gemäß Abs. 4, bei Dokumentationen des unionsrechtlichen Aufenthaltsrechts gemäß Abs. 4a sowie bei Schriften gemäß Abs. 4c gilt der Abs. 3 sinngemäß. Erfolgt die Ausfolgung eines Aufenthaltstitels gemäß Abs. 4, einer Dokumentation des unionsrechtlichen Aufenthaltsrechts gemäß Abs. 4a oder einer Schrift gemäß Abs. 4c durch eine Behörde eines Landes, steht dieser Gebietskörperschaft je erteiltem Dokument ein Pauschalbetrag zu. Der Pauschalbetrag beträgt im Falle des Abs. 4 Z 1 lit. a 20 Euro, im Falle des Abs. 4 Z 1 lit. b und Z 2 35 Euro je erteiltem Aufenthaltstitel, im Falle des Abs. 4a Z 1 3 Euro und im Falle des Abs. 4a Z 2 35 Euro je ausgestellter Dokumentation des unionsrechtlichen Aufenthaltsrechts. Im Falle des Abs. 4c Z 1 steht der Gebietskörperschaft der gesamte Betrag, im Falle des Abs. 4c Z 2 und 3 der Betrag von 35 Euro zu. Bei Abnahme der Daten nach Abs. 4b sind für das Entstehen der Gebührenschuld § 11 Abs. 1 Z 3 und für die Person des Gebührenschuldners § 13 Abs. 1 Z 3 anzuwenden. Die Behörde darf Aufenthaltstitel (Abs. 4), Dokumentationen des unionsrechtlichen Aufenthaltsrechts (Abs. 4a) sowie Schriften gemäß Abs. 4c nur nach erfolgter Entrichtung der Gebühr aushändigen.
 Tarifpost
 **9 Reisedokumente**
 (1) Reisepässe
