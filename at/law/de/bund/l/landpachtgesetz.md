@@ -116,12 +116,12 @@ language_status: "official"
 (3) Hängt die Entscheidung über die Verlängerung der Dauer eines Landpachtvertrages von der Feststellung der angemessenen Höhe des Pachtzinses ab, so hat das Gericht die Höhe des angemessenen Pachtzinses vor der Beendigung des Verfahrens durch Beschluß festzustellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40080524","since":"2006-07-27","amended_by":"BGBl. I Nr. 124/2006"} -->
+<!-- {"label":"§ 12","id":"NOR40204980","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **ABSCHNITT III**
 **Außerstreitiges Verfahren**
 § 12. Über Anträge nach diesem Bundesgesetz entscheidet das Bezirksgericht, in dessen Sprengel der Pachtgegenstand ganz oder zum größeren Teil liegt. Für das Verfahren gelten die allgemeinen Bestimmungen über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen mit folgenden Besonderheiten:
-- 1. In erster und zweiter Instanz können die Parteien selbst vor Gericht handeln und sich durch jede eigenberechtigte Person vertreten lassen. In dritter Instanz müssen sich die Parteien entweder durch einen Rechtsanwalt oder einen Notar vertreten lassen.
+- 1. In erster und zweiter Instanz können die Parteien selbst vor Gericht handeln und sich durch jede Person vertreten lassen, die volljährig und geschäftsfähig ist und für die in keinem Bereich ein gerichtlicher Erwachsenenvertreter bestellt oder eine gewählte oder gesetzliche Erwachsenenvertretung oder Vorsorgevollmacht wirksam ist. In dritter Instanz müssen sich die Parteien entweder durch einen Rechtsanwalt oder einen Notar vertreten lassen.
 - 2. Die Beweise sind in mündlicher Verhandlung vor dem erkennenden Gericht aufzunehmen, sofern nicht die Aufnahme eines Beweises durch einen ersuchten oder beauftragten Richter angeordnet wird.
 - 3. Über Fragen, deren Beurteilung die Kenntnis der landwirtschaftlichen Verhältnisse erfordert, ist eine Stellungnahme der Landwirtschaftskammer des Bundeslandes einzuholen, in dem der Pachtgegenstand ganz oder zum größeren Teil liegt. Die Stellungnahme kann schriftlich oder durch einen von der Landwirtschaftskammer entsendeten Vertreter mündlich abgegeben werden. Wird die Stellungnahme schriftlich abgegeben, so ist die Landwirtschaftskammer verpflichtet, auf Verlangen des Gerichts durch einen von ihr entsendeten Vertreter über die schriftliche Stellungnahme mündliche Aufklärungen zu geben oder diese bei der mündlichen Verhandlung zu erläutern.
 - 4. Die Entscheidung in der Sache ergeht mit Sachbeschluss. § 44 AußStrG ist nicht anzuwenden.
