@@ -514,6 +514,22 @@ sobald feststeht, dass der jeweilige Anlass die Dauer eines Monats überschreite
 (4) Wird das Sabbatical vorzeitig beendet, sind die während des abgelaufenen Teiles der Rahmenzeit gebührenden Bezüge unter Berücksichtigung der bis zur Beendigung tatsächlich erbrachten Dienstleistung neu zu berechnen. Eine sich daraus allenfalls ergebende Bundesforderung ist, sofern möglich, durch Abzug von den Bezügen des Vertragsbediensteten hereinzubringen. Gegen eine solche Bundesforderung kann Verbrauch in gutem Glauben nicht eingewendet werden. Besteht wegen Karenz kein Anspruch auf Bezüge, ist die Bundesforderung auf Antrag bis zum Wiederantritt des Dienstes zu stunden.
 (5) Abs. 4 ist nicht anzuwenden, wenn der Vertragsbedienstete unmittelbar nach Beendigung des vertraglichen Dienstverhältnisses in ein öffentlich-rechtliches Dienstverhältnis aufgenommen wird. In diesem Fall ist das Sabbatical nach den für Beamte geltenden Bestimmungen weiterzuführen.
 
+## § 20c
+<!-- {"label":"§ 20c","id":"NOR40206088","since":"2018-08-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+
+**Wiedereingliederungsteilzeit**
+§ 20c. (1) Eine Vertragsbedienstete oder ein Vertragsbediensteter kann nach einer mindestens sechswöchigen ununterbrochenen Dienstverhinderung wegen Unfall oder Krankheit (Anlassfall) mit dem Dienstgeber schriftlich eine Herabsetzung ihrer oder seiner regelmäßigen Wochendienstzeit um mindestens ein Viertel und höchstens die Hälfte (Wiedereingliederungsteilzeit) für die Dauer von mindestens einem Monat bis zu sechs Monaten vereinbaren, wenn das Dienstverhältnis ununterbrochen drei Monate gedauert hat. Die Wiedereingliederungsteilzeit muss spätestens einen Monat nach dem Ende der Dienstverhinderung im Sinne des ersten Satzes angetreten werden. Sofern weiterhin die arbeitsmedizinische Zweckmäßigkeit der Wiedereingliederungsteilzeit gegeben ist, kann einmalig eine Verlängerung der Wiedereingliederungsteilzeit für die Dauer von mindestens einem Monat bis zu drei Monaten schriftlich vereinbart werden. Während der Wiedereingliederungsteilzeit darf die vereinbarte regelmäßige Wochendienstzeit zwölf Stunden nicht unterschreiten und das der oder dem Vertragsbediensteten im Kalendermonat gebührende Monatsentgelt muss über dem im § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955, genannten Betrag liegen. Für den Abschluss einer Vereinbarung nach dem ersten Satz müssen folgende Voraussetzungen vorliegen:
+- 1. eine Bestätigung über die Dienstfähigkeit der oder des Vertragsbediensteten für die Zeit ab Beginn der Wiedereingliederungsteilzeit;
+- 2. Beratung der oder des Vertragsbediensteten und des Dienstgebers über die Gestaltung der Wiedereingliederungsteilzeit im Rahmen des Case Managements nach dem Arbeit-und-Gesundheit-Gesetz – AGG, BGBl. I Nr. 111/2010; die Beratung erstreckt sich auch auf den zwischen der oder dem Vertragsbediensteten und dem Dienstgeber zu vereinbarenden Wiedereingliederungsplan (§ 1 Abs. 2 AGG). Die Beratung kann entfallen, wenn die oder der Vertragsbedienstete, der Dienstgeber und die Arbeitsmedizinerin oder der Arbeitsmediziner oder das arbeitsmedizinische Zentrum nachweislich der Wiedereingliederungsvereinbarung und dem Wiedereingliederungsplan zustimmen.
+Der Wiedereingliederungsplan muss bei der Gestaltung der Wiedereingliederungsteilzeit berücksichtigt werden. Der Erstellung des Wiedereingliederungsplans soll die Arbeitsmedizinerin oder der Arbeitsmediziner, die oder der mit der arbeitsmedizinischen Betreuung nach § 76 Abs. 1 des Bundes-Bedienstetenschutzgesetzes – B-BSG, BGBl. I Nr. 70/1999, betraut wurde oder das arbeitsmedizinische Zentrum beigezogen werden. Die Wiedereingliederungsteilzeit wird frühestens mit dem auf die Zustellung der Mitteilung über die Bewilligung des Wiedereingliederungsgeldes nach § 143d ASVG folgenden Tag wirksam. Die oder der Vertragsbedienstete kann eine vorzeitige Rückkehr zur ursprünglichen regelmäßigen Wochendienstzeit schriftlich verlangen, wenn die arbeitsmedizinische Zweckmäßigkeit der Wiedereingliederungsteilzeit nicht mehr gegeben ist. Die Rückkehr darf frühestens drei Wochen nach der schriftlichen Bekanntgabe des Beendigungswunsches der Wiedereingliederungsteilzeit an den Dienstgeber erfolgen.
+(2) Die Vereinbarung nach Abs. 1 hat Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung zu enthalten, wobei die dienstlichen Interessen und die Interessen der oder des Vertragsbediensteten zu berücksichtigen sind. In der Vereinbarung nach Abs. 1 kann die regelmäßige Wochendienstzeit für bestimmte Monate auch abweichend von der in Abs. 1 geregelten Bandbreite der Herabsetzung festgelegt werden. Bei der Festlegung dieser abweichenden Verteilung der Dienstzeit darf das Stundenausmaß 30 vH der ursprünglichen regelmäßigen Wochendienstzeit nicht unterschreiten. Eine ungleichmäßige Verteilung der vereinbarten Dienstzeit innerhalb des Kalendermonats ist nur dann zulässig, wenn das vereinbarte Beschäftigungsausmaß im Durchschnitt eingehalten und in den einzelnen Wochen jeweils nicht um mehr als zehn vH unter- oder überschritten wird. Die Vereinbarung der Wiedereingliederungsteilzeit darf – abgesehen von der befristeten Änderung der Dienstzeit – keine Auswirkungen auf die Aufgaben des Arbeitsplatzes der oder des Vertragsbediensteten haben.
+(3) Während einer Wiedereingliederungsteilzeit darf der Dienstgeber weder eine Dienstleistung über das vereinbarte herabgesetzte Beschäftigungsausmaß (Mehrdienstleistung) noch eine Änderung der vereinbarten Lage der Dienstzeit anordnen.
+(4) Nach Antritt der Wiedereingliederungsteilzeit darf im Einvernehmen zwischen der oder dem Vertragsbediensteten und dem Dienstgeber höchstens zweimal eine Änderung der Teilzeitbeschäftigung (Verlängerung, Änderung des Beschäftigungsausmaßes) erfolgen.
+(5) Entfällt der Anspruch auf Auszahlung des Wiedereingliederungsgeldes, endet die Wiedereingliederungsteilzeit mit dem der Entziehung des Wiedereingliederungsgeldes folgenden Tag.
+(6) § 21 Abs. 1 ist anzuwenden. Wird eine Vereinbarung im Sinne des Abs. 2 zweiter Satz getroffen, ist das Monatsentgelt entsprechend dem, bezogen auf die Gesamtdauer der Wiedereingliederungsteilzeit, durchschnittlich vereinbarten Beschäftigungsausmaß zu leisten. Allfällige Übergenüsse, die sich aus einer vorzeitigen Beendigung der Wiedereingliederungsteilzeit ergeben, sind nicht zurückzufordern.
+(7) Wird das Dienstverhältnis während der Wiedereingliederungsteilzeit beendet, so ist bei der Berechnung des Ersatzanspruchs im Sinne des § 17 Abs. 3 und § 30 Abs. 4 das volle Monatsentgelt zugrunde zu legen, das zum Beendigungszeitpunkt ohne eine Vereinbarung im Sinne des Abs. 1 zugestanden wäre.
+(8) Für die Dauer eines in eine Wiedereingliederungsteilzeit fallenden Beschäftigungsverbotes nach den §§ 3 oder 5 MSchG, einer Karenz nach dem MSchG oder dem Väter-Karenzgesetz – VKG, BGBl. Nr. 651/1989, eines Präsenzdienstes nach § 19 des Wehrgesetzes 2001 – WG 2001, BGBl. I Nr. 146/2001, eines Ausbildungsdienstes nach § 37 Abs. 1 WG 2001 oder eines Zivildienstes nach § 6a des Zivildienstgesetzes 1986 – ZDG, BGBl. Nr. 679/1986, ist die Vereinbarung über die Wiedereingliederungsteilzeit unwirksam.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40133907","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
 
@@ -522,10 +538,10 @@ sobald feststeht, dass der jeweilige Anlass die Dauer eines Monats überschreite
 (2) § 12f GehG ist sinngemäß anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40199951","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 22","id":"NOR40206087","since":"2018-08-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Nebengebühren, Zulagen und Vergütungen**
-§ 22. (1) Für die Nebengebühren, den Fahrtkostenzuschuss und die Jubiläumszuwendung gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht. Dem Übertritt oder der Versetzung in den Ruhestand im Sinne des § 20c GehG ist das Enden des Dienstverhältnisses gleichzuhalten, wenn zum Zeitpunkt des Endens die Anspruchsvoraussetzungen auf eine Pensionsleistung nach § 253 oder § 253b in der am 31. Dezember 2003 geltenden Fassung in Verbindung mit § 607 Abs. 10 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, erfüllt sind. Die §§ 15a, 16 und 17 GehG sind auf alle Fälle von Teilbeschäftigungen anzuwenden. § 20c Abs. 6 des Gehaltsgesetzes 1956 ist auf Vertragsbedienstete nicht anzuwenden.
+§ 22. (1) Für die Nebengebühren, den Fahrtkostenzuschuss und die Jubiläumszuwendung gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht. Dem Übertritt oder der Versetzung in den Ruhestand im Sinne des § 20c GehG ist das Enden des Dienstverhältnisses gleichzuhalten, wenn zum Zeitpunkt des Endens die Anspruchsvoraussetzungen auf eine Pensionsleistung nach § 253 oder § 253b in der am 31. Dezember 2003 geltenden Fassung in Verbindung mit § 607 Abs. 10 ASVG erfüllt sind. Die §§ 15a, 16 und 17 GehG sind auf alle Fälle von Teilbeschäftigungen anzuwenden. § 20c Abs. 6 des Gehaltsgesetzes 1956 ist auf Vertragsbedienstete nicht anzuwenden.
 (2) Den Vertragsbediensteten des Entlohnungsschemas I und des Entlohnungsschemas II gebührt eine Verwaltungsdienstzulage. Sie beträgt
 | in der Entlohnungsgruppe | Entlohnungsstufe | Euro |
 | p 1 bis p 5, e, d, c, b | 169,0 € |
@@ -1175,7 +1191,7 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 § 36e. Die Begründung eines unentgeltlichen Ausbildungs- oder Beschäftigungsverhältnisses zum Bund ist unzulässig.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40185713","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 37","id":"NOR40206103","since":"2018-08-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **ABSCHNITT II**
 **Sonderbestimmungen für Vertragsbedienstete im Pädagogischen Dienst**
@@ -1198,6 +1214,7 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 (9) Das Prüfungstaxengesetz – Schulen/Pädagogische Hochschulen, BGBl. Nr. 314/1976, ist auf Vertragslehrpersonen insoweit anzuwenden, als es sich auf Prüfungen an mittleren und höheren Schulen ab der neunten Schulstufe und auf Vergütungen für Externistenprüfungen bezieht.
 (10) § 39a ist auch auf Bundeslehrer gemäß dem 7. Abschnitt des Besonderen Teiles des BDG 1979 und auf Vertragsbedienstete im Lehramt im Sinne des Abschnittes VIII 3. Unterabschnitt anzuwenden, wenn sie der Bestellung zur Mentorin oder zum Mentor zustimmen.
 (11) §§ 48a bis 48d sind auch auf Lehrpersonen im Sinne des Abschnittes VIII 3. Unterabschnitt anzuwenden.
+(12) § 20c VBG ist auf Vertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf, wobei eine Werteinheit 1,2 Wochenstunden entspricht. Im Anwendungsbereich des § 40a Abs. 8 steht hinsichtlich der Heranziehung einer Lehrperson zur anteiligen Supplierverpflichtung (gemäß § 47 Abs. 4) § 20c Abs. 3 nicht entgegen.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR40197761","since":"2018-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -3029,7 +3046,7 @@ gilt § 4a Abs. 4 mit der Maßgabe, daß Zeiten, die vor dem Beginn des Jahres 1
 § 83b. § 29c Abs. 4 Z 2 lit. e gilt nur für am 1. Jänner 2005 noch nicht beendete und nach dem 31. Dezember 2004 neu angetretene Karenzurlaube.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40172487","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 84","id":"NOR40206400","since":"2018-08-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Abfertigung**
 § 84. (1) Auf die nachstehend angeführten Vertragsbediensteten sind die folgenden Abs. 1a bis 8 anzuwenden:
@@ -3081,7 +3098,7 @@ zusammen das nach Abs. 4 mögliche Höchstausmaß nicht übersteigen.
 20 Jahren das Neunfache,
 25 Jahren das Zwölffache
 des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes.
-(4a) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG oder gemäß § 50e BDG 1979 infolge Kündigung durch den Dienstgeber, unverschuldete Entlassung, begründeten Austritt oder einvernehmlich beendet, so ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts das vorangegangene Beschäftigungsausmaß des Vertragsbediensteten zugrunde zu legen.
+(4a) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach dem MSchG oder VKG, gemäß § 20 in Verbindung mit § 50e BDG 1979 oder gemäß § 20c infolge Kündigung durch den Dienstgeber, unverschuldete Entlassung, begründeten Austritt oder einvernehmlich beendet, so ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts das vorangegangene Beschäftigungsausmaß des Vertragsbediensteten zugrunde zu legen.
 (4b) In den Fällen des Abs. 3 Z 4 ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts vom Durchschnitt der in den letzten fünf Jahren geleisteten Arbeitszeit unter Außerachtlassung der Zeiten einer Karenz nach dem MSchG oder dem VKG auszugehen.
 (5) Dienstzeiten in Dienstverhältnissen zu einer inländischen Gebietskörperschaft sind der Dauer des Dienstverhältnisses nach Abs. 4 zuzurechnen. Die Zurechnung ist ausgeschlossen,
 - 1. soweit die Dienstzeit in einem anderen Dienstverhältnis für die Bemessung des Ruhegenusses angerechnet wurde, wenn aus diesem Dienstverhältnis eine Anwartschaft oder ein Anspruch auf einen Ruhegenuß besteht;
@@ -3221,7 +3238,7 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 (2) Vertragsbedienstete, die bei den österreichischen Vertretungsbehörden im Ausland oder im höheren auswärtigen Dienst im Inland Dienst versehen, haben für die Dauer dieser Verwendung die ihrer Verwendung entsprechende, gemäß § 140 Abs. 4 BDG 1979 von der Bundesministerin oder vom Bundesminister für Europa, Integration und Äußeres durch Verordnung bestimmte Verwendungsbezeichnung zu führen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40189339","since":"2017-09-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 90","id":"NOR40206407","since":"2018-08-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **3. Unterabschnitt**
 **Vertragsbedienstete im Lehramt**
@@ -3231,6 +3248,7 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 (3) Soll ein Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L an Schulen bzw. Schülerheimen auch an Universitäten oder Universitäten der Künste verwendet werden, so ist § 201 BDG 1979 sinngemäß anzuwenden.
 (4) Die §§ 47a bis 50 (Dienstzeit) des BDG 1979 sind auf Vertragslehrer nicht anzuwenden.
 (5) § 40 Abs. 5 und 6 ist auf Vertragslehrpersonen nach diesem Unterabschnitt anzuwenden.
+(6) § 20c ist auf Vertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf. Weiters steht im Rahmen des Anwendungsbereiches des § 213 Abs. 7 BDG 1979 hinsichtlich der Heranziehung der Lehrperson zu einer wöchentlichen Supplierstunde und der anteiligen Supplierverpflichtung (gemäß § 61 Abs. 8 GehG) § 20c Abs. 3 nicht entgegen.
 
 ## § 90a
 <!-- {"label":"§ 90a","id":"NOR40197776","since":"2018-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
