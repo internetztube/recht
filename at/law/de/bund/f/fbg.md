@@ -67,12 +67,12 @@ language_status: "official"
 (3) Wenn ein Rechtsträger dies beantragt, ist auch die Adresse seiner Internetseite einzutragen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40091684","since":"2007-10-25","amended_by":"BGBl. I Nr. 72/2007"} -->
+<!-- {"label":"§ 4","id":"NOR40204953","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Besondere Eintragungen**
 § 4. Bei Einzelunternehmern und eingetragenen Personengesellschaften sind ferner einzutragen:
 - 1. Ehepakte;
-- 2. die Bestellung eines Sachwalters, und das Verlassenschaftsprovisorium (§ 32 UGB);
+- 2. die Anordnung eines Genehmigungsvorbehalts, und das Verlassenschaftsprovisorium (§ 32 UGB);
 - 3. Substitutionen und Anordnungen, die ihnen nach den §§ 707 bis 709 ABGB gleichzuhalten sind;
 bei eingetragenen Personengesellschaften außerdem:
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 120/2005)
