@@ -20,7 +20,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz ist auf Landesvertragslehrpersonen an land- und forstwirtschaftlichen Fach- und Berufsschulen anzuwenden, sofern diese Schulen nicht vom Bund erhalten werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40205846","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40205855","since":"2018-08-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **2. Abschnitt**
 **Pädagogischer Dienst**
@@ -43,6 +43,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (11) § 6 ist auch auf Landeslehrer gemäß § 1 LLDG 1985 und auf Landesvertragslehrpersonen im Sinne des § 27 Abs. 1a anzuwenden, wenn sie der Bestellung zur Mentorin oder zum Mentor zustimmen.
 (12) Auf Landesvertragslehrpersonen ist § 124f LLDG 1985 anzuwenden.
 (13) Solange der Bund ganz oder teilweise die Kosten der Besoldung der Landeslehrpersonen trägt (Art. IV des Bundesverfassungsgesetzes vom 28. April 1975, BGBl. Nr. 316/1975), darf den Landesvertragslehrpersonen die Tätigkeit der Landesvertragslehrperson, die mit der verwaltungsmäßigen Unterstützung und Vertretung der Schulleitung betraut ist (§ 8 Abs. 17a) und die Funktion der Abteilungsvorstehung nur im Einvernehmen mit dem Bundesministerium für Nachhaltigkeit und Tourismus übertragen werden.
+(14) § 20c VBG ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf, wobei eine Werteinheit 1,2 Wochenstunden entspricht. Im Anwendungsbereich des § 8 Abs. 8 steht hinsichtlich der Heranziehung einer Landesvertragslehrperson zur anteiligen Supplierverpflichtung (gemäß § 24 Abs. 4) § 20c Abs. 3 VBG nicht entgegen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40205847","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
