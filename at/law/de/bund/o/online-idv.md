@@ -24,12 +24,13 @@ language_status: "official"
 (4) Die Bestimmungen dieser Verordnung gelten unbeschadet der auf die Online-Identifikation anzuwendenden datenschutzrechtlichen Anforderungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40189874","since":"2017-01-03"} -->
+<!-- {"label":"§ 2","id":"NOR40205749","since":"2018-08-01","amended_by":"BGBl. II Nr. 199/2018"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung bezeichnet der Ausdruck
 - 1. Bildschirmkopie: eine mittels elektronischer Datenverarbeitung gefertigte und gespeicherte Graphik, die den Bildschirminhalt als visuelle Komponente der Online-Identifikation bezogen auf den Zeitpunkt ihrer Erstellung in einer Qualität wiedergibt, die den jeweiligen Überprüfungs- und Dokumentationszwecken entspricht;
-- 2. amtlicher Lichtbildausweis: ein amtlicher Lichtbildausweis im Sinne von § 6 Abs. 2 Z 1 FM-GwG, der über optische Sicherheitsmerkmale verfügt, welche im Vergleich zu bewegungsoptisch wirksamen (holographischen) Elementen zumindest gleichwertig sind.
+- 2. amtlicher Lichtbildausweis: ein amtlicher Lichtbildausweis im Sinne von § 6 Abs. 2 Z 1 FM-GwG, der über optische Sicherheitsmerkmale verfügt, welche im Vergleich zu bewegungsoptisch wirksamen (holographischen) Elementen zumindest gleichwertig sind;
+- 3. Auftragsverarbeiter: ein Auftragsverarbeiter gemäß Art. 4 Nr. 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 127 vom 23.05.2018 S. 2, auf den die Bestimmungen bezüglich Dritten gemäß dem 4. Abschnitt des FM-GwG anwendbar sind.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40189875","since":"2017-01-03"} -->
@@ -42,11 +43,11 @@ language_status: "official"
 (3) Mitarbeiter des Verpflichteten dürfen die Online-Identifikation nur in einem abgetrennten, mit einer Zugangskontrolle ausgestatteten Raum durchführen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40189876","since":"2017-01-03"} -->
+<!-- {"label":"§ 4","id":"NOR40205750","since":"2018-08-01","amended_by":"BGBl. II Nr. 199/2018"} -->
 
 **Verfahrensbezogene Sicherungsmaßnahmen**
 § 4. (1) Soweit personenbezogene Daten nach den Bestimmungen dieser Verordnung verarbeitet werden, geschieht dies aufgrund von § 6 Abs. 4 FM-GwG für die Zwecke der Verhinderung von Geldwäscherei und Terrorismusfinanzierung (§ 21 Abs. 4 FM-GwG).
-(2) Das Gespräch oder der Gesprächsteil, das oder der dem Zwecke der Online-Identifikation dient, ist jedenfalls akustisch in seiner Gesamtheit aufzuzeichnen; § 50a Abs. 5 DSG 2000 ist anzuwenden. Darüber hinaus sind Bildschirmkopien anzufertigen, die bei geeigneten Belichtungsverhältnissen Folgendes aus der Online-Identifikation graphisch abbilden:
+(2) Das Gespräch oder der Gesprächsteil, das oder der dem Zwecke der Online-Identifikation dient, ist jedenfalls akustisch in seiner Gesamtheit aufzuzeichnen; § 12 Abs. 4 Z 2 DSG ist anzuwenden. Darüber hinaus sind Bildschirmkopien anzufertigen, die bei geeigneten Belichtungsverhältnissen Folgendes aus der Online-Identifikation graphisch abbilden:
 - 1. Jedenfalls das Gesicht des potentiellen Kunden oder der vertretungsbefugten natürlichen Person des potentiellen Kunden,
 - 2. die Präsentation der Vorderseite des amtlichen Lichtbildausweises oder von dessen Datenseite und
 - 3. die Präsentation der Rückseite des amtlichen Lichtbildausweises oder von dessen Datenseite.
@@ -76,20 +77,20 @@ Die Bildschirmkopien haben dabei jedenfalls von einer solchen Qualität zu sein,
 (2) Trifft den Verpflichteten die Sorgfaltspflicht gegenüber dem Kunden, dessen Identität und diejenige seiner vertretungsberechtigten natürlichen Person festzustellen und zu überprüfen, bei Vorliegen eines Falles gemäß § 5 Z 4 oder 5 FM-GwG, so ist die Online-Identifikation zu Ende zu führen und zu erwägen, eine Verdachtsmeldung gemäß § 16 FM-GwG an die Geldwäschemeldestelle zu erstatten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40189878","since":"2017-01-03"} -->
+<!-- {"label":"§ 6","id":"NOR40205751","since":"2018-08-01","amended_by":"BGBl. II Nr. 199/2018"} -->
 
-**Ausführung der Online-Identifikation durch Dienstleister**
-§ 6. (1) Bedient sich ein Verpflichteter für die Ausführung der Online-Identifikation gemäß dieser Verordnung eines Dienstleisters, hat er dafür Sorge zu tragen, dass der Dienstleister Sicherungsmaßnahmen ergreift, die sowohl hinsichtlich des Umfanges als auch der Qualität, den Anforderungen in dieser Verordnung entsprechen. Die endgültige Verantwortung für die Erfüllung dieser Anforderungen verbleibt jedoch beim Verpflichteten, der auf den Dienstleister zurückgreift. Bei Abschluss, Durchführung und Kündigung der Vereinbarung mit einem Dienstleister ist mit der gebotenen Professionalität und Sorgfalt zu verfahren und namentlich eine klare Aufteilung der Rechte und Pflichten schriftlich zu vereinbaren. § 11 DSG 2000 ist anzuwenden.
+**Ausführung der Online-Identifikation durch Auftragsverarbeiter**
+§ 6. (1) Bedient sich ein Verpflichteter für die Ausführung der Online-Identifikation gemäß dieser Verordnung eines Auftragsverarbeiters, hat er dafür Sorge zu tragen, dass der Auftragsverarbeiter Sicherungsmaßnahmen ergreift, die sowohl hinsichtlich des Umfanges als auch der Qualität, den Anforderungen in dieser Verordnung entsprechen. Die endgültige Verantwortung für die Erfüllung dieser Anforderungen verbleibt jedoch beim Verpflichteten, der auf den Auftragsverarbeiter zurückgreift. Bei Abschluss, Durchführung und Kündigung der Vereinbarung mit einem Auftragsverarbeiter ist mit der gebotenen Professionalität und Sorgfalt zu verfahren und namentlich eine klare Aufteilung der Rechte und Pflichten schriftlich zu vereinbaren.
 (2) Auslagerungs- und Vertretungsverhältnisse im Sinne von § 15 FM-GwG dürfen weder die Qualität der internen Kontrolle noch die Möglichkeit der FMA zur Prüfung der Einhaltung aller Anforderungen an die Online-Identifikation wesentlich beeinträchtigen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40189879","since":"2017-01-03"} -->
+<!-- {"label":"§ 7","id":"NOR40205752","since":"2018-08-01","amended_by":"BGBl. II Nr. 199/2018"} -->
 
 **3. Teil**
 **Schlussbestimmungen**
 **Verweise**
-§ 7. (1) Soweit auf Bestimmungen des FM-GwG verwiesen wird, ist das Finanzmarkt-Geldwäschegesetz – FM-GwG, BGBl. I Nr. 118/2016, in seiner Stammfassung anzuwenden.
-(2) Soweit auf Bestimmungen des DSG 2000 verwiesen wird, ist das Datenschutzgesetz 2000 – DSG 2000, BGBl. I Nr. 165/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2013 und der Kundmachung BGBl. I Nr. 132/2015 anzuwenden.
+§ 7. (1) Soweit auf Bestimmungen des FM-GwG verwiesen wird, ist das Finanzmarkt-Geldwäschegesetz (FM-GwG), BGBl. I Nr. 118/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 anzuwenden.
+(2) Soweit auf Bestimmungen des DSG verwiesen wird, ist das Datenschutzgesetz (DSG), BGBl. I Nr. 165/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2018 anzuwenden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40189880","since":"2017-01-03"} -->
