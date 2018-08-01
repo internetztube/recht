@@ -13,14 +13,14 @@ language_status: "official"
 # Recyclingholzverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40139354","since":"2012-05-15"} -->
+<!-- {"label":"§ 1","id":"NOR40205051","since":"2018-08-01","amended_by":"BGBl. II Nr. 178/2018"} -->
 
 **Ziele**
 § 1. Ziele dieser Verordnung sind
 - 1. die Gewährleistung eines für Mensch und Umwelt schadlosen Recyclings von geeignetem Altholz in der Holzwerkstoffindustrie;
 - 2. die Sicherstellung, dass mit dem Einsatz des Altholzes kein höheres Umweltrisiko als bei einem vergleichbaren Primärrohstoff oder einem vergleichbaren Produkt aus Primärrohstoffen verbunden ist;
 - 3. eine Schadstoffanreicherung im Produktkreislauf zu vermeiden;
-- 4. die Förderung der Quellensortierung, der Aufbereitung und des Recyclings von geeignetem Altholz in der Holzwerkstoffindustrie gemäß der Hierarchie in § 1 Abs. 2 AWG 2002.
+- 4. die Förderung der Quellensortierung, der Aufbereitung und des Recyclings von geeignetem Altholz gemäß der Hierarchie in § 1 Abs. 2 des Abfallwirtschaftsgesetzes 2002 (AWG 2002), BGBl. I Nr. 102/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 32/2018.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40139355","since":"2012-05-15"} -->
@@ -32,19 +32,19 @@ language_status: "official"
 - 3. befugte Fachpersonen und Fachanstalten hinsichtlich der §§ 7 und 8, Anhang 2 Kapitel 2 und Anhang 3.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40139356","since":"2012-05-15"} -->
+<!-- {"label":"§ 3","id":"NOR40205052","since":"2018-08-01","amended_by":"BGBl. II Nr. 178/2018"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieser Verordnung ist oder sind
 - 1. Altholz: Holz, das als Abfall gemäß § 2 AWG 2002 gilt;
-- 2. Aufbereitung: die Behandlung von Altholz vor dem Recycling in der Holzwerkstoffindustrie, wie beispielsweise die Klassierung, die Sortierung, die Eisen (Fe)- und Nichteisen (NE)-Metallabscheidung;
+- 2. Aufbereitung: die Behandlung von Altholz vor dem Recycling, wie beispielsweise die Klassierung, die Sortierung, die Eisen (Fe)- und Nichteisen (NE)-Metallabscheidung;
 - 3. befugte Fachpersonen oder Fachanstalten: solche gemäß § 2 Abs. 6 Z 6 AWG 2002;
 - 4. Beurteilungswert: Wert, anhand dessen die Einhaltung der Grenzwerte überprüft wird. Die Berechnung des Beurteilungswertes für Altholz, das dem Recycling in der Holzwerkstoffindustrie zugeführt werden soll, erfolgt gemäß Anhang 2 Kapitel 1.2;
 - 5. Deklaration: die in den Aufzeichnungen dokumentierte Zuordnung eines Recyclingholzes zu einer bestimmungsgemäßen Verwendung als Produkt auf Basis eines gültigen Beurteilungsnachweises, der dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft übermittelt wurde;
 - 6. Feldprobe: eine Probe, aus der die Laborprobe für die nachfolgende Untersuchung hergestellt wird;
 - 7. Holzwerkstoffe: Werkstoffe, die durch Zerkleinern von Holz, Recyclingholz und/oder Recyclingholzprodukten und anschließendes Zusammenfügen der Strukturelemente erzeugt werden (zB Spanplatten, Platten aus langen, flachen, ausgerichteten Spänen (OSB), Faserplatten, Verbundplatten, Holz-Kunststoff-Verbundwerkstoffe (WPC));
 - 8. Holzwerkstoffindustrie: Unternehmen, die einen oder mehrere der in Anhang 1 angeführten Abfälle zur Erzeugung von Holzwerkstoffen verwenden;
-- 9. Konfektionierung: die Behandlung von Altholz zur Verbesserung der physikalischen Eigenschaften wie beispielsweise die Zerkleinerung, Trocknung, die für das Recycling in der Holzwerkstoffindustrie erforderlich ist;
+- 9. Konfektionierung: die Behandlung von Altholz zur Verbesserung der physikalischen Eigenschaften wie beispielsweise die Zerkleinerung, Trocknung, die für das Recycling erforderlich ist;
 - 10. Laborprobe: eine Probe, die nach Aufbereitung, Verjüngung und erforderlichenfalls Konservierung aus der Feldprobe hergestellt und für die Laboruntersuchung verwendet wird;
 - 11. Los: die gemäß Anhang 2 Kapitel 2 oder Anhang 3 Kapitel 2 festgelegte Menge von einem Abfall, dessen Eigenschaften zu bestimmen sind (Teilmenge der Abfallbeurteilung);
 - 12. Prüfmenge: die Masse oder das Volumen an Material, die bzw. das entweder der Laborprobe oder der Prüfprobe entnommen wurde und zur Ermittlung der Zusammensetzung oder anderer interessierender Eigenschaften notwendig ist;
@@ -106,11 +106,11 @@ Weiters können in der Abfallinformation der Anfallsort angegeben sowie Fotos de
 (5) Der Behörde muss auf Verlangen Einsicht in die Aufzeichnungen gewährt werden und die Aufzeichnungen müssen auf Verlangen vorgelegt werden. Beurteilungsnachweise und Abfallinformationen müssen mindestens sieben Jahre nach Ablauf der Gültigkeit aufbewahrt werden. Auf Verlangen der Behörde müssen sie vorgelegt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40139360","since":"2012-05-15"} -->
+<!-- {"label":"§ 7","id":"NOR40205054","since":"2018-08-01","amended_by":"BGBl. II Nr. 178/2018"} -->
 
 **Recyclingverbot**
-§ 7. (1) Altholz, das mit halogenorganischen Beschichtungen versehen ist, darf ohne vorherige Entfernung der Beschichtung nicht einem Recycling in der Holzwerkstoffindustrie zugeführt werden.
-(2) Altholz, das aufgrund einer chemischen Holzbehandlung gefahrenrelevante Eigenschaften gemäß Abfallverzeichnisverordnung aufweist oder das mit besonders gefährlichen Stoffen behandelt worden ist oder aufgrund seines ursprünglichen Einsatzzweckes eine derartige Verunreinigung vermuten lässt, ist von den gemäß Anhang 1 und 2 für ein Recycling geeigneten Fraktionen getrennt zu erfassen, getrennt zu halten und darf nicht einem Recycling in der Holzwerkstoffindustrie zugeführt werden.
+§ 7. (1) Altholz, das mit halogenorganischen Beschichtungen versehen ist, darf ohne vorherige Entfernung der Beschichtung nicht einem Recycling zugeführt werden.
+(2) Altholz, das aufgrund einer chemischen Holzbehandlung gefahrenrelevante Eigenschaften gemäß Abfallverzeichnisverordnung aufweist oder das mit besonders gefährlichen Stoffen behandelt worden ist oder aufgrund seines ursprünglichen Einsatzzweckes eine derartige Verunreinigung vermuten lässt, ist von den gemäß Anhang 1 und 2 für ein Recycling geeigneten Fraktionen getrennt zu erfassen, getrennt zu halten und darf nicht einem Recycling zugeführt werden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40139361","since":"2012-05-15"} -->
@@ -177,7 +177,7 @@ Es dürfen ausschließlich folgende Abfallarten für das Recycling verwendet wer
 | gn gefährlich, nicht ausstufbar |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40139365","since":"2012-05-15"} -->
+<!-- {"label":"Anl. 2","id":"NOR40205056","since":"2018-08-01","amended_by":"BGBl. II Nr. 178/2018"} -->
 
 **Anhang 2**
 **Vorgaben für Recyclingholz beim Recycling in der Holzwerkstoffindustrie**
@@ -213,12 +213,12 @@ Es dürfen ausschließlich folgende Abfallarten für das Recycling verwendet wer
 | Cl | 250 1) | 300 1) |
 | F | 15 | 20 |
 | Summe PAK (EPA) | 2 1) | 3 1) |
-| 1) Die Grenzwerte für Pb, Cl und Summe PAK (EPA) sind unter Berücksichtigung der Revisionsklausel gemäß Kapitel 2.10 ab 15. Mai 2015 einzuhalten. |
+| 1) Die Grenzwerte für Pb, Cl und Summe PAK (EPA) sind unter Berücksichtigung der Revisionsklausel gemäß Kapitel 2.10 ab 1. September 2020 einzuhalten. |
 - 1.2 Einhaltung von Grenzwerten
 Die Einhaltung von Grenzwerten ist für jeden Abfall – ausgenommen Abfälle gemäß Kapitel 2.4 – getrennt nach Herkunft und Abfallart zu beurteilen.
 Zur Bestimmung des Medians und des 80-er Perzentils werden die zehn letzten Untersuchungsergebnisse herangezogen. Bei weniger als zehn Analysenergebnissen sind eventuell vorhandene Vorinformationen bis zum Vorliegen von maximal zehn Untersuchungsergebnissen zu berücksichtigen. Sind zu Beginn der Untersuchungen fünf bis neun Analysenergebnisse (inkl. eventuell vorhandener Vorinformationen) vorhanden, sind ebenfalls der Median und das 80-er Perzentil zu bestimmen. Sind weniger als fünf Analysenergebnisse vorhanden (zu Beginn der Untersuchungen), wird abweichend zu den obigen Ausführungen aus den Analysenergebnissen der arithmetische Mittelwert berechnet.
 Diese Werte – angegeben in der Einheit mg/kg TM – werden durch den Recyclingfaktor dividiert. Der Recyclingfaktor1 wird in Abhängigkeit von dem Recyclingholzanteil (gleitender Mittelwert der letzten zwölf Monate) bestimmt (siehe nachfolgende Abbildung). Abweichend dazu erfolgt bei der Berechnung der Beurteilungswerte keine Berücksichtigung des Recyclingfaktors, wenn die Untersuchungen an der Mischung aus Frischholz und Recyclingholz durchgeführt werden (siehe Kapitel 2).
-/Dokumente/Bundesnormen/NOR40139365/image001.png
+/Dokumente/Bundesnormen/NOR40205056/image001.png
 Die so erhaltenen Werte stellen die Beurteilungswerte dar. Der Grenzwert gilt als eingehalten, wenn der Beurteilungswert den Grenzwert nicht überschreitet. Sind weniger als fünf Analysenergebnisse vorhanden (zu Beginn der Untersuchungen), gilt der Grenzwert als eingehalten, wenn der Beurteilungswert den Grenzwert für den Median nicht überschreitet und kein Einzelmessergebnis den Grenzwert für das 80-er Perzentil überschreitet.
 Die Einhaltung der Grenzwerte ist nach jeder Untersuchung eines Loses (im Rahmen der Untersuchung des ersten Loses nach jeder untersuchten Teilmenge) zu überprüfen und die Dokumentation hat im Beurteilungsnachweis (siehe Kapitel 2.7) zu erfolgen. Der aktuelle Beurteilungsnachweis ist vom Übermittlungsdatum bis zum Vorliegen des nächsten Beurteilungsnachweises, längstens aber ein Jahr – ausgenommen Abfälle gemäß Kapitel 2.4 – gültig.
 Überschreitet ein Beurteilungswert den Grenzwert für den Median oder das 80-er Perzentil, so darf das Recyclingholz nicht in dem der Berechnung des Beurteilungswertes zugrunde gelegten Ausmaß zum Recycling in der Holzwerkstoffindustrie verwendet werden, und es ist mit den Untersuchungen des ersten Loses gemäß Kapitel 2.2.1 neu zu beginnen. Die Überschreitung ist der Behörde unverzüglich mitzuteilen.
@@ -322,7 +322,7 @@ Ergeben sich bei den Überprüfungen Abweichungen vom konsensgemäßen Zustand d
 Werden die Untersuchungen gemäß Kapitel 2.1 bis 2.6 und 2.8 von einer für die überwiegende Anzahl der Prüfverfahren gemäß ÖVE/ÖNORM EN ISO/IEC 17025 „Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien“, ausgegeben am 1. Jänner 2007, akkreditierten Prüfstelle gemäß der Verordnung (EG) Nr. 765/2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93, ABl. L 218 vom 13.08.2008 S. 30, durchgeführt, sind die zusätzliche Probenahme und die Analyse von Abfällen sowie die Analyse von Rückstellproben gemäß Kapitel 2.9 b) und c) nicht erforderlich.
 Werden die Untersuchungen gemäß Kapitel 2.1 bis 2.6 und 2.8 von einer externen befugten Fachperson oder Fachanstalt durchgeführt oder werden nur Abfälle gemäß Kapitel 2.4 dem Recycling zugeführt, ist keine externe Prüfung gemäß Kapitel 2.9 erforderlich.
 - 2.10 Revisionsklausel
-Zum Zweck der Revision haben Inhaber von Anlagen zur Erzeugung von Holzwerkstoffen dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bis spätestens 15. Mai 2014 alle Beurteilungsnachweise für Recyclingholz zu übermitteln. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft überprüft auf Grundlage der Beurteilungsnachweise die Grenzwerte für Pb, Cl und Summe PAK (EPA) gemäß Kapitel 1.1. Auf Basis der Ergebnisse und unter Berücksichtigung der Entwicklung der Quellensortierung und Aufbereitung von Altholz wird eine allfällig notwendige Anpassung der Grenzwerte Pb, Cl und Summe PAK (EPA) geprüft und bei Bedarf umgesetzt.
+Zum Zweck der Revision haben Inhaber von Anlagen zur Erzeugung von Holzwerkstoffen dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bis spätestens 1. September 2019 alle Beurteilungsnachweise für Recyclingholz zu übermitteln. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft überprüft auf Grundlage der Beurteilungsnachweise die Grenzwerte für Pb, Cl und Summe PAK (EPA) gemäß Kapitel 1.1. Auf Basis der Ergebnisse und unter Berücksichtigung der Entwicklung der Quellensortierung, Aufbereitung von Altholz und des Recyclingholzanteiles wird eine allfällig notwendige Anpassung der Grenzwerte Pb, Cl und Summe PAK (EPA) sowie des Recyclinggebotes gemäß § 4 Abs. 1 geprüft und bei Bedarf umgesetzt.
 ____________________________________
 1 Rechenformel für die Ermittlung des Recyclingfaktors: Recyclingfaktor = 4 – 3 x Recyclingholzanteil [kg/kg]
 
