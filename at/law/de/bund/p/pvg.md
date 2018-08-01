@@ -100,7 +100,7 @@ Wer im Sinne dieses Bundesgesetzes als Leiterin oder Leiter der zusammengefasste
 (4) Bundesbedienstete (ausgenommen Lehrlinge des Bundes) gehören im Sinne dieses Bundesgesetzes jener Dienststelle an, der sie zur dauernden Dienstleistung zugewiesen sind. Vom Dienst befreite, enthobene, vorübergehend einer anderen Dienststelle zur Dienstleistung zugewiesene oder sonst abwesende Bundesbedienstete bleiben Angehörige dieser Dienststelle. Ein Lehrling gehört jener Dienststelle an, in der er überwiegend ausgebildet wird.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40202223","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40205952","since":"2018-08-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 § 9. (1) Der Dienststellenausschuss ist zur Erfüllung aller jener im § 2 umschriebenen Aufgaben berufen, die nicht ausdrücklich anderen Einrichtungen der Personalvertretung vorbehalten sind. Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung mit dem Ziel einer Verständigung gemäß § 10 rechtzeitig und eingehend mit dem Dienststellenausschuss zu verhandeln. In diesem Sinne obliegt dem Dienststellenausschuss insbesondere die Mitwirkung:
 - a) bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz und die Sozialversicherung; in diesen Belangen kann erforderlichenfalls die zuständige Aufsichtsbehörde angerufen werden;
@@ -122,7 +122,8 @@ bei der Anordnung von mehr als zwölf Überstunden für eine Bedienstete oder ei
 - m) bei der Feststellung der Verpflichtung zum Ersatz von Übergenüssen und der Verpflichtung zum Schadenersatz;
 - n) bei der Auswahl von Bediensteten für eine nicht bloß vorübergehende Verwendung an Bildschirmarbeitsplätzen;
 - o) bei der Errichtung und beim Umbau von Amtsgebäuden bereits im Planungsstadium;
-- p) bei Entwicklungsplänen und Zielvereinbarungen gemäß § 18 Bundes-Schulaufsichtsgesetz.
+- p) bei Entwicklungsplänen und Zielvereinbarungen gemäß § 18 Bundes-Schulaufsichtsgesetz;
+- q) bei der Gewährung der Wiedereingliederungsteilzeit.
 (2) Mit dem Dienststellenausschuss ist im Sinne des § 10 das Einvernehmen herzustellen:
 - a) in allgemeinen Personalangelegenheiten, die nach ihrer Bedeutung nicht über den Wirkungsbereich des Dienststellenausschusses hinausgehen;
 - b) bei der Erstellung und Änderung des Dienstplanes einschließlich der zeitlichen Lagerung der Ruhepausen und der Diensteinteilung; soweit sich diese über einen längeren Zeitraum oder auf mehrere Bedienstete bezieht;
