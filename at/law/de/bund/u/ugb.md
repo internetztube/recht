@@ -228,10 +228,10 @@ language_status: "official"
 (3) Die nach Abs. 1 und 2 einzutragenden Personen haben ihre Unterschrift persönlich zur Aufbewahrung bei Gericht zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40078387","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 32","id":"NOR40204999","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Eintragung der Bestellung eines Sachwalters oder eines Nachlassvertreters**
-§ 32. (1) Ist einem in das Firmenbuch eingetragenen Einzelunternehmer oder einem vertretungsbefugten Gesellschafter einer offenen Gesellschaft oder Kommanditgesellschaft ein Sachwalter nach § 273 ABGB bestellt, dessen Wirkungskreis die Führung eines Unternehmens oder die Ausübung von Gesellschafterrechten ganz oder teilweise umfasst, so ist dieser von Amts wegen in das Firmenbuch einzutragen. § 15 ist nicht anzuwenden.
+§ 32. (1) Ist für einen in das Firmenbuch eingetragenen Einzelunternehmer oder einen vertretungsbefugten Gesellschafter einer offenen Gesellschaft oder Kommanditgesellschaft ein Genehmigungsvorbehalt (§ 242 Abs. 2 ABGB) angeordnet, der die Führung eines Unternehmens oder die Ausübung von Gesellschafterrechten ganz oder teilweise umfasst, so ist dieser von Amts wegen in das Firmenbuch einzutragen. § 15 ist nicht anzuwenden.
 (2) Stirbt ein im Firmenbuch eingetragener Einzelunternehmer oder ein vertretungsbefugter Gesellschafter einer offenen Gesellschaft oder Kommanditgesellschaft, so ist auf Antrag einzutragen, wer berechtigt ist, die Verlassenschaft zu vertreten.
 (3) Für die nach den vorstehenden Absätzen einzutragenden Personen gilt § 31 Abs. 3 sinngemäß.
 

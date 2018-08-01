@@ -31,9 +31,9 @@ language_status: "official"
 § 2. Ein mündiger Minderjähriger bedarf in Rechtsstreitigkeiten über Gegenstände, in denen er nach dem bürgerlichen Recht geschäftsfähig ist, nicht der Mitwirkung seines gesetzlichen Vertreters.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40046898","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"§ 2a","id":"NOR40205009","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
-§ 2a. In Ehesachen (§ 49 Abs. 2 Z 2a JN) sind Personen, die sonst wegen ihrer Minderjährigkeit nur beschränkt geschäftsfähig sind, fähig, selbständig vor Gericht als Partei zu handeln. Der § 35 Abs. 1 zweiter Satz EheG bleibt unberührt.
+§ 2a. In Ehesachen (§ 49 Abs. 2 Z 2a JN) sind Personen, die sonst wegen ihrer Minderjährigkeit nur beschränkt geschäftsfähig sind, fähig, selbständig vor Gericht als Partei zu handeln.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12020133","since":"1898-01-01"} -->

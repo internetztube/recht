@@ -316,10 +316,10 @@ Besondere Ermächtigungen in den Verwaltungsvorschriften bleiben unberührt. § 
 (5) Die vorläufige Sicherheit wird frei, wenn das Verfahren eingestellt wird oder die gegen den Beschuldigten verhängte Strafe vollzogen ist oder wenn nicht binnen zwölf Monaten gemäß § 37 Abs. 5 der Verfall ausgesprochen wird. § 37 Abs. 4 letzter Satz gilt sinngemäß.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40112956","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 38","id":"NOR40205639","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Zeugen**
-§ 38. Die Angehörigen (§ 36a AVG) des Beschuldigten, die mit seiner Obsorge betrauten Personen, sein Sachwalter und seine Pflegebefohlenen sind von der Aussagepflicht befreit.
+§ 38. Die Angehörigen (§ 36a AVG) des Beschuldigten, die mit seiner Obsorge betrauten Personen, sein Erwachsenenvertreter, sein Vorsorgebevollmächtigter nach Wirksamwerden der Vorsorgevollmacht oder die von ihm in einer dieser Eigenschaften vertretenen Person sind von der Aussagepflicht befreit.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40147722","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -603,10 +603,10 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 (2) Über Jugendliche, die zur Tatzeit das 16. Lebensjahr noch nicht vollendet haben, darf eine Freiheitsstrafe nicht verhängt werden. Über andere Jugendliche darf eine Freiheitsstrafe bis zu zwei Wochen verhängt werden, wenn dies aus besonderen Gründen geboten ist; der Vollzug einer Ersatzfreiheitsstrafe, die gleichfalls zwei Wochen nicht übersteigen darf, wird dadurch nicht berührt.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12063165","since":"1991-02-01"} -->
+<!-- {"label":"§ 59","id":"NOR40205660","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 § 59. (1) Die Behörde hat, wenn sie es im Interesse eines jugendlichen Beschuldigten für notwendig oder zweckmäßig hält, seinen bekannten gesetzlichen Vertreter von der Einleitung des Strafverfahrens und dem Straferkenntnis zu benachrichtigen.
-(2) Der Befragung durch Organe des öffentlichen Sicherheitsdienstes oder der Vernehmung durch die Behörde eines wegen des Verdachtes einer Verwaltungsübertretung festgenommenen Jugendlichen ist auf sein Verlangen ein gesetzlicher Vertreter, ein Erziehungsberechtigter oder ein Vertreter des Jugendwohlfahrtsträgers, der Jugendgerichtshilfe oder der Bewährungshilfe beizuziehen, sofern damit keine unangemessene Verlängerung der Anhaltung verbunden wäre.
+(2) Der Befragung durch Organe des öffentlichen Sicherheitsdienstes oder der Vernehmung durch die Behörde eines wegen des Verdachtes einer Verwaltungsübertretung festgenommenen Jugendlichen ist auf sein Verlangen ein gesetzlicher Vertreter, ein Erziehungsberechtigter oder ein Vertreter des Kinder- und Jugendhilfeträgers, der Jugendgerichtshilfe oder der Bewährungshilfe beizuziehen, sofern damit keine unangemessene Verlängerung der Anhaltung verbunden wäre.
 (3) Ein jugendlicher Beschuldigter kann zu mündlichen Verhandlungen zwei an der Sache nicht beteiligte Personen seines Vertrauens beiziehen.
 (4) Jugendliche sind über ihr Recht gemäß Abs. 2 nach der Festnahme, über ihr Recht gemäß Abs. 3 in der Ladung zu belehren.
 

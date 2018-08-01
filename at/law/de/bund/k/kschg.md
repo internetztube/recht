@@ -353,7 +353,7 @@ insoweit unbeachtlich, als das gewählte Recht für den Verbraucher nachteiliger
 § 27c. Der Heimträger hat Interessenten, die er in seine Einrichtung aufnehmen kann, auf deren Verlangen schriftlich über alle für den Vertragsabschluss sowie die Unterkunft, die Betreuung und die Pflege im Heim wesentlichen Belange zu informieren. Er hat in jeder Werbung für seine Einrichtung anzugeben, wo diese Informationen angefordert werden können.
 
 ## § 27d
-<!-- {"label":"§ 27d","id":"NOR40079153","since":"2007-07-01","amended_by":"BGBl. I Nr. 92/2006"} -->
+<!-- {"label":"§ 27d","id":"NOR40204975","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Inhalt und Form des Heimvertrags**
 § 27d. (1) Der Heimvertrag hat zumindest Angaben zu enthalten über
@@ -382,7 +382,7 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 - 7. Recht auf persönliche Kleidung und auf eigene Einrichtungsgegenstände.
 (4) Die einzelnen Inhalte des Vertrags sind einfach und verständlich, aber doch umfassend und genau zu umschreiben.
 (5) Der Heimvertrag ist bis zur Aufnahme des Heimbewohners, bei auf unbestimmte Zeit laufenden Vertragsverhältnissen aber spätestens innerhalb von drei Monaten ab der Aufnahme, schriftlich zu errichten. Der Heimträger hat dem Heimbewohner, dessen Vertreter und der Vertrauensperson (§ 27e Abs. 1) eine Abschrift der Vertragsurkunde auszufolgen. Auf den Mangel der Form kann sich nur der Heimbewohner berufen.
-(6) Der Sachwalter einer behinderten Person (§ 268 ABGB) bedarf für den Abschluss eines Heimvertrags nicht der gerichtlichen Genehmigung, wenn der Heimvertrag die inhaltlichen und formellen Voraussetzungen der Abs. 1 bis 5 erfüllt und das Entgelt in den Einkommens- und Vermögensverhältnissen der behinderten Person Deckung findet oder durch die Sozialhilfe getragen wird.
+(6) Ein Erwachsenenvertreter bedarf für den Abschluss eines Heimvertrags nicht der gerichtlichen Genehmigung, wenn der Heimvertrag die inhaltlichen und formellen Voraussetzungen der Abs. 1 bis 5 erfüllt und das Entgelt in den Einkommens- und Vermögensverhältnissen der vertretenen Person Deckung findet oder durch die Sozialhilfe getragen wird.
 
 ## § 27e
 <!-- {"label":"§ 27e","id":"NOR40050345","since":"2004-07-01","amended_by":"BGBl. I Nr. 12/2004"} -->

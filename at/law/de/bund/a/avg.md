@@ -53,11 +53,11 @@ language_status: "official"
 (2) Durch Vereinbarung der Parteien kann die Zuständigkeit der Behörde weder begründet noch geändert werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40095814","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 7","id":"NOR40205601","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Befangenheit von Verwaltungsorganen**
 § 7. (1) Verwaltungsorgane haben sich der Ausübung ihres Amtes zu enthalten und ihre Vertretung zu veranlassen:
-- 1. in Sachen, an denen sie selbst, einer ihrer Angehörigen (§ 36a) oder einer ihrer Pflegebefohlenen beteiligt sind;
+- 1. in Sachen, an denen sie selbst, einer ihrer Angehörigen (§ 36a) oder eine von ihnen vertretene schutzberechtigte Person beteiligt sind;
 - 2. in Sachen, in denen sie als Bevollmächtigte einer Partei bestellt waren oder noch bestellt sind;
 - 3. wenn sonstige wichtige Gründe vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu ziehen;
 - 4. im Berufungsverfahren, wenn sie an der Erlassung des angefochtenen Bescheides oder der Berufungsvorentscheidung (§ 64a) mitgewirkt haben.
@@ -77,10 +77,10 @@ language_status: "official"
 § 9. Insoweit die persönliche Rechts- und Handlungsfähigkeit von Beteiligten in Frage kommt, ist sie von der Behörde, wenn in den Verwaltungsvorschriften nicht anderes bestimmt ist, nach den Vorschriften des bürgerlichen Rechts zu beurteilen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40132474","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
+<!-- {"label":"§ 10","id":"NOR40205602","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Vertreter**
-§ 10. (1) Die Beteiligten und ihre gesetzlichen Vertreter können sich, sofern nicht ihr persönliches Erscheinen ausdrücklich gefordert wird, durch eigenberechtigte natürliche Personen, juristische Personen oder eingetragene Personengesellschaften vertreten lassen. Bevollmächtigte haben sich durch eine schriftliche, auf Namen oder Firma lautende Vollmacht auszuweisen. Vor der Behörde kann eine Vollmacht auch mündlich erteilt werden; zu ihrer Beurkundung genügt ein Aktenvermerk. Schreitet eine zur berufsmäßigen Parteienvertretung befugte Person ein, so ersetzt die Berufung auf die ihr erteilte Vollmacht deren urkundlichen Nachweis.
+§ 10. (1) Die Beteiligten und ihre gesetzlichen Vertreter können sich, sofern nicht ihr persönliches Erscheinen ausdrücklich gefordert wird, durch natürliche Personen, die volljährig und handlungsfähig sind und für die in keinem Bereich ein gerichtlicher Erwachsenenvertreter bestellt oder eine gewählte oder gesetzliche Erwachsenenvertretung oder Vorsorgevollmacht wirksam ist, durch juristische Personen oder durch eingetragene Personengesellschaften vertreten lassen. Bevollmächtigte haben sich durch eine schriftliche, auf Namen oder Firma lautende Vollmacht auszuweisen. Vor der Behörde kann eine Vollmacht auch mündlich erteilt werden; zu ihrer Beurkundung genügt ein Aktenvermerk. Schreitet eine zur berufsmäßigen Parteienvertretung befugte Person ein, so ersetzt die Berufung auf die ihr erteilte Vollmacht deren urkundlichen Nachweis.
 (2) Inhalt und Umfang der Vertretungsbefugnis richten sich nach den Bestimmungen der Vollmacht; hierüber auftauchende Zweifel sind nach den Vorschriften des bürgerlichen Rechts zu beurteilen. Die Behörde hat die Behebung etwaiger Mängel unter sinngemäßer Anwendung des § 13 Abs. 3 von Amts wegen zu veranlassen.
 (3) Als Bevollmächtigte sind solche Personen nicht zuzulassen, die unbefugt die Vertretung anderer zu Erwerbszwecken betreiben.
 (4) Die Behörde kann von einer ausdrücklichen Vollmacht absehen, wenn es sich um die Vertretung durch amtsbekannte Angehörige (§ 36a), Haushaltsangehörige, Angestellte oder durch amtsbekannte Funktionäre von beruflichen oder anderen Organisationen handelt und Zweifel über Bestand und Umfang der Vertretungsbefugnis nicht obwalten.
@@ -88,9 +88,9 @@ language_status: "official"
 (6) Die Bestellung eines Bevollmächtigten schließt nicht aus, daß der Vollmachtgeber im eigenen Namen Erklärungen abgibt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40095816","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 11","id":"NOR40205603","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
-§ 11. Soll von Amts wegen oder auf Antrag gegen einen handlungsunfähigen Beteiligten, der eines gesetzlichen Vertreters entbehrt, oder gegen eine Person, deren Aufenthalt unbekannt ist, eine Amtshandlung vorgenommen werden, so kann die Behörde, wenn die Wichtigkeit der Sache es erfordert, die Betrauung einer Person mit der Obsorge oder die Bestellung eines Sachwalters oder Kurators beim zuständigen Gericht (§ 109 JN) veranlassen.
+§ 11. Soll von Amts wegen oder auf Antrag gegen einen schutzberechtigten Beteiligten, der eines gesetzlichen Vertreters entbehrt, oder gegen eine Person, deren Aufenthalt unbekannt ist, eine Amtshandlung vorgenommen werden, so kann die Behörde, wenn die Wichtigkeit der Sache es erfordert, die Betrauung einer Person mit der Obsorge oder die Bestellung eines gerichtlichen Erwachsenenvertreters oder Kurators beim zuständigen Gericht (§ 109 JN) veranlassen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12062998","since":"1991-02-01"} -->
@@ -447,10 +447,10 @@ language_status: "official"
 - 3. mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betraute Organe sowie Organe anderer Körperschaften des öffentlichen Rechts, wenn der Gegenstand ihrer Aussage der Amtsverschwiegenheit unterliegt und sie von der Pflicht zur Amtsverschwiegenheit nicht entbunden worden sind.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40095832","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 49","id":"NOR40205609","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 § 49. (1) Die Aussage darf von einem Zeugen verweigert werden:
-- 1. über Fragen, deren Beantwortung dem Zeugen, einem seiner Angehörigen (§ 36a), einer mit seiner Obsorge betrauten Person, seinem Sachwalter oder einem seiner Pflegebefohlenen einen unmittelbaren Vermögensnachteil oder die Gefahr einer strafrechtlichen Verfolgung zuziehen oder zur Unehre gereichen würde;
+- 1. über Fragen, deren Beantwortung dem Zeugen, einem seiner Angehörigen (§ 36a), einer mit seiner Obsorge betrauten Person, seinem Erwachsenenvertreter, seinem Vorsorgebevollmächtigten nach Wirksamwerden der Vorsorgevollmacht oder der von ihm in einer dieser Eigenschaften vertretenen Person einen unmittelbaren Vermögensnachteil oder die Gefahr einer strafrechtlichen Verfolgung zuziehen oder zur Unehre gereichen würde;
 - 2. über Fragen, die er nicht beantworten könnte, ohne eine ihm obliegende gesetzlich anerkannte Pflicht zur Verschwiegenheit, von der er nicht gültig entbunden wurde, zu verletzen oder ein Kunst-, Betriebs- oder Geschäftsgeheimnis zu offenbaren;
 - 3. über Fragen, wie er sein Wahl- oder Stimmrecht ausgeübt hat, wenn dessen Ausübung gesetzlich für geheim erklärt ist.
 (2) Die zur berufsmäßigen Parteienvertretung befugten Personen können die Zeugenaussage auch darüber verweigern, was ihnen in ihrer Eigenschaft als Vertreter einer Partei von dieser anvertraut wurde.

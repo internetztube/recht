@@ -315,11 +315,11 @@ ist eine Revision wegen Verletzung in Rechten (Art. 133 Abs. 6 Z 1 B-VG) nicht z
 (3) Verspätete und unzulässige Vorlageanträge sind vom Verwaltungsgericht mit Beschluss zurückzuweisen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40148127","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 31","id":"NOR40205002","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Befangenheit**
 § 31. (1) Mitglieder des Gerichtshofes und Schriftführer haben sich unter Anzeige an den Präsidenten der Ausübung ihres Amtes wegen Befangenheit zu enthalten
-- 1. in Rechtssachen, an denen sie selbst, einer ihrer Angehörigen (§ 36a AVG) oder einer ihrer Pflegebefohlenen beteiligt sind;
+- 1. in Rechtssachen, an denen sie selbst, einer ihrer Angehörigen (§ 36a AVG) oder eine von ihnen vertretene schutzberechtigte Person beteiligt sind;
 - 2. in Rechtssachen, in denen sie als Bevollmächtigte einer Partei bestellt waren oder bestellt sind;
 - 3. wenn sie in einem dem Verfahren vor dem Verwaltungsgerichtshof vorangegangenen Verfahren mitgewirkt haben;
 - 4. wenn sonstige wichtige Gründe vorliegen, die geeignet sind, in ihre volle Unbefangenheit Zweifel zu setzen.

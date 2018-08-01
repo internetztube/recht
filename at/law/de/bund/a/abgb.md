@@ -545,10 +545,9 @@ language_status: "official"
 (2) Aus dem Vermögen sind jedenfalls die Kosten der Verwaltung einschließlich der für die Erhaltung des Vermögens und den ordentlichen Wirtschaftsbetrieb nötigen Aufwendungen und die fälligen Zahlungen zu berichtigen; weiter auch die Kosten des Unterhalts, soweit das Kind nach den §§ 231 und 232 zur Heranziehung seines Vermögens verpflichtet ist oder die Bedürfnisse des Kindes nicht in anderer Weise gedeckt sind.
 
 ## § 165
-<!-- {"label":"§ 165","id":"NOR40146777","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 165","id":"NOR40204921","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
-§ 165. (1) Die Eltern haben über das Vermögen des minderjährigen Kindes dem Gericht Rechnung zu legen; über die Erträgnisse jedoch nur, soweit sie nicht für den Unterhalt des Kindes verwendet worden sind. Näheres wird in den Verfahrensgesetzen bestimmt.
-(2) Das Gericht kann die Eltern von der Rechnungslegung ganz oder zum Teil befreien, soweit keine Bedenken bestehen, dass sie das Vermögen des Kindes ordentlich verwalten werden.
+§ 165. Die Eltern haben über das Vermögen des minderjährigen Kindes dem Gericht Rechnung zu legen, soweit dies das Gericht aus besonderen Gründen verfügt; über die Erträgnisse jedoch nur, soweit sie nicht für den Unterhalt des Kindes verwendet worden sind. Näheres wird in den Verfahrensgesetzen bestimmt.
 
 ## § 166
 <!-- {"label":"§ 166","id":"NOR40146778","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
@@ -901,11 +900,11 @@ Eine Äußerung nach Z 1 ist in jedem Fall zu berücksichtigen, wenn der darin a
 (2) Einer medizinischen Behandlung, die gewöhnlich mit einer schweren oder nachhaltigen Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit verbunden ist, kann die mit der Obsorge betraute Person nur zustimmen, wenn ein vom behandelnden Arzt unabhängiger Arzt in einem ärztlichen Zeugnis bestätigt, dass das Kind nicht über die erforderliche Entscheidungsfähigkeit verfügt und die Vornahme der Behandlung zur Wahrung seines Wohles erforderlich ist. Wenn ein solches Zeugnis nicht vorliegt oder das Kind zu erkennen gibt, dass es die Behandlung ablehnt, bedarf die Zustimmung der Genehmigung des Gerichts. Erteilt die mit der Obsorge betraute Person die Zustimmung zu einer medizinischen Behandlung nicht und wird dadurch das Wohl des Kindes gefährdet, so kann das Gericht die Zustimmung ersetzen oder die Obsorge an eine andere Person übertragen.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR40193008","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 214","id":"NOR40204922","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **b) in Angelegenheiten der Vermögensverwaltung**
 **Überwachung der Vermögensverwaltung**
-§ 214. (1) Die mit der gesetzlichen Vertretung in Angelegenheiten der Vermögensverwaltung betraute Person hat bei Antritt der Obsorge nach gründlicher Erforschung des Vermögensstandes dem Gericht gegenüber das Vermögen im Einzelnen anzugeben und in weiterer Folge Rechnung zu legen. Das Gericht hat die Tätigkeit des gesetzlichen Vertreters zur Vermeidung einer Gefährdung des Wohls des Kindes zu überwachen und die dazu notwendigen Aufträge zu erteilen. Näheres wird in den Verfahrensgesetzen bestimmt.
+§ 214. (1) Die mit der gesetzlichen Vertretung in Angelegenheiten der Vermögensverwaltung betraute Person hat bei Antritt der Obsorge nach gründlicher Erforschung des Vermögensstandes dem Gericht gegenüber das Vermögen im Einzelnen anzugeben und – ausgenommen ein Kinder- und Jugendhilfeträger – in weiterer Folge Rechnung zu legen. Das Gericht hat die Tätigkeit des gesetzlichen Vertreters zur Vermeidung einer Gefährdung des Wohls des Kindes zu überwachen und die dazu notwendigen Aufträge zu erteilen. Näheres wird in den Verfahrensgesetzen bestimmt.
 (2) Auf Vertretungshandlungen und Einwilligungen in Vermögensangelegenheiten ist § 167 Abs. 3 und § 168 sinngemäß anzuwenden.
 
 ## § 215
@@ -1155,11 +1154,11 @@ Für den Widerruf oder den Widerspruch der vertretenen Person genügt es, wenn s
 - 3. die Offenlegung zur Wahrung ihres Wohles erforderlich ist.
 
 ## § 249
-<!-- {"label":"§ 249","id":"NOR40193055","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 249","id":"NOR40204923","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Haftung und Aufwandersatz**
 § 249. (1) Ein Vorsorgebevollmächtigter oder Erwachsenenvertreter haftet der vertretenen Person für jeden durch sein Verschulden verursachten Schaden. Das Gericht kann die Ersatzpflicht insoweit mäßigen oder ganz erlassen, als sie den Vertreter unter Berücksichtigung aller Umstände, insbesondere des Grades des Verschuldens oder seines besonderen Naheverhältnisses zur vertretenen Person, unbillig hart träfe.
-(2) Die zur zweckentsprechenden Ausübung der Vertretung notwendigen Barauslagen, die tatsächlichen Aufwendungen und die angemessenen Kosten einer zur Deckung der Haftung nach Abs. 1 abgeschlossenen Haftpflichtversicherung sind dem gewählten und gesetzlichen Erwachsenenvertreter von der vertretenen Person zu erstatten, sofern dadurch nicht die Befriedigung ihrer Lebensbedürfnisse gefährdet wäre. Für den gerichtlichen Erwachsenenvertreter gilt § 276 Abs. 4.
+(2) Die zur zweckentsprechenden Ausübung der Vertretung notwendigen Barauslagen, die tatsächlichen Aufwendungen und die angemessenen Kosten einer zur Deckung der Haftung nach Abs. 1 abgeschlossenen Haftpflichtversicherung sind dem gewählten und gesetzlichen Erwachsenenvertreter von der vertretenen Person zu erstatten, soweit sie nach gesetzlichen Vorschriften nicht unmittelbar von Dritten getragen werden; ist der einzelne Nachweis dem Erwachsenenvertreter nicht zumutbar, so ist ein angemessener Pauschalbetrag zu erstatten. Für den gerichtlichen Erwachsenenvertreter gilt § 276 Abs. 4.
 
 ## § 250
 <!-- {"label":"§ 250","id":"NOR40193056","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
@@ -1215,10 +1214,10 @@ Für den Widerruf oder den Widerspruch der vertretenen Person genügt es, wenn s
 (2) Die Zustimmung des Vorsorgebevollmächtigten oder Erwachsenenvertreters bedarf der gerichtlichen Genehmigung.
 
 ## § 256
-<!-- {"label":"§ 256","id":"NOR40193062","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 256","id":"NOR40204924","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Forschung**
-§ 256. (1) Ebenso darf ein Vorsorgebevollmächtigter oder Erwachsenenvertreter einer medizinischen Forschung, die mit einer Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit der vertretenen nicht entscheidungsfähigen Person verbunden ist, nicht zustimmen, es sei denn, dass dieser für deren Gesundheit oder Wohlbefinden von unmittelbarem Nutzen sein kann und eine befürwortende Stellungnahme einer für die jeweilige Krankenanstalt eingerichteten Ethikkommission oder eine gerichtliche Genehmigung der Zustimmung des Vorsorgebevollmächtigten oder Erwachsenenvertreters vorliegt.
+§ 256. (1) Ebenso darf ein Vorsorgebevollmächtigter oder Erwachsenenvertreter einer medizinischen Forschung, die mit einer Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit der vertretenen nicht entscheidungsfähigen Person verbunden ist, nicht zustimmen, es sei denn, dass diese für deren Gesundheit oder Wohlbefinden von unmittelbarem Nutzen sein kann. Die Zustimmung bedarf der gerichtlichen Genehmigung, außer es liegt eine befürwortende Stellungnahme einer für die jeweilige Krankenanstalt eingerichteten Ethikkommission vor.
 (2) Gibt eine nicht entscheidungsfähige Person ihrem Vorsorgebevollmächtigten oder Erwachsenenvertreter oder dem Arzt gegenüber zu erkennen, dass sie die Forschung oder deren Fortsetzung ablehnt, so hat diese zu unterbleiben, es sei denn, das Wohl der vertretenen Person wäre sonst erheblich gefährdet. Die Zustimmung des gesetzlichen Vertreters bedarf diesfalls auch bei Vorliegen einer befürwortenden Stellungnahme einer Ethikkommission der gerichtlichen Genehmigung.
 
 ## § 257
@@ -3338,10 +3337,10 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 587. Unmündige Minderjährige, Personen, die auf Grund einer körperlichen oder geistigen Beeinträchtigung nicht fähig sind, entsprechend der jeweiligen Testamentsform einen letzten Willen zu bezeugen, sowie Personen, die die Sprache des letztwillig Verfügenden nicht verstehen, können nicht Zeugen letztwilliger Verfügungen sein. Mündige Minderjährige können nur Zeugen eines Nottestaments sein.
 
 ## § 588
-<!-- {"label":"§ 588","id":"NOR40172862","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 588","id":"NOR40204926","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 § 588. (1) Ein Erbe oder Vermächtnisnehmer ist für die ihm zugedachte Zuwendung kein fähiger Zeuge, ebenso wenig sein Ehegatte, eingetragener Partner oder Lebensgefährte, seine Eltern, Kinder, Geschwister sowie die Eltern, Kinder und Geschwister des Ehegatten, eingetragenen Partners oder Lebensgefährten des Erben oder Vermächtnisnehmers.
-(2) Zeugnisunfähig sind auch gesetzliche Vertreter, Vorsorgebevollmächtigte, vertretungsbefugte Organe, Gesellschafter, Machthaber und Dienstnehmer bedachter Personen oder rechtsfähiger Gesellschaften.
+(2) Zeugnisunfähig sind auch gesetzliche Vertreter, vertretungsbefugte Organe, Gesellschafter, Machthaber und Dienstnehmer bedachter Personen oder rechtsfähiger Gesellschaften.
 
 ## § 589
 <!-- {"label":"§ 589","id":"NOR40172863","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
