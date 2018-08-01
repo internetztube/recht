@@ -13,13 +13,12 @@ language_status: "official"
 # Verfahrenshilfeanträge-Übermittlungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40058208","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40205001","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **I. Abschnitt**
 **Übermittlung von Anträgen auf Verfahrenshilfe nach dem Europäischen Übereinkommen vom 27. Jänner 1977 über die Übermittlung von Anträgen auf Verfahrenshilfe**
 § 1. (1) Übermittlungsstellen im Sinn des Art. 2 Abs. 1 des Europäischen Übereinkommens vom 27. Jänner 1977, BGBl. Nr. 190/1982, über die Übermittlung von Anträgen auf Verfahrenshilfe sind die zur Ausübung der Gerichtsbarkeit in bürgerlichen Rechtssachen berufenen Bezirksgerichte.
-(2) Zuständig ist das Bezirksgericht, in dessen Sprengel der Antragsteller seinen Aufenthalt hat; ist der Antragsteller nicht eigenberechtigt, so ist auch das Bezirksgericht zuständig, in dessen Sprengel der gesetzliche Vertreter des Antragstellers seinen Aufenthalt hat.
-(Anm.: Abs. 3 aufgehoben durch Art. VII Z 3, BGBl. I Nr. 128/2004)
+(2) Zuständig ist das Bezirksgericht, in dessen Sprengel der Antragsteller seinen Aufenthalt hat; hat der Antragsteller einen gesetzlichen Vertreter (§ 1034 ABGB), so ist auch das Bezirksgericht zuständig, in dessen Sprengel der gesetzliche Vertreter des Antragstellers seinen Aufenthalt hat.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12032689","since":"1982-03-16"} -->
