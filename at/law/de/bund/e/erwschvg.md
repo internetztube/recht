@@ -138,6 +138,12 @@ jeweils zuzüglich allfälliger Barauslagen für die Registrierung in Rechnung z
 (2) Wer entgegen Abs. 1 Tatsachen offenbart oder verwertet und dadurch ein berechtigtes Interesse des Betroffenen verletzt, ist vom Gericht mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (3) Der Täter ist nicht zu bestrafen, wenn die Offenbarung oder Verwertung nach Inhalt und Form durch ein öffentliches oder ein berechtigtes privates Interesse gerechtfertigt ist.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40205010","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
+
+**Datenverarbeitung**
+§ 6a. Die Vereine sind ermächtigt, alle zur Erfüllung der gesetzlich übertragenen Aufgaben erforderlichen Daten, einschließlich der personenbezogenen Daten, zu verarbeiten.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40192771","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 

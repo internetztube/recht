@@ -72,10 +72,10 @@ language_status: "official"
 (4) Sind der Elternteil und das Kind gleichzeitig verstorben, so wird das Kind als Übernehmer des Erbhofs angesehen. An die Stelle des Kindes treten dessen gesetzliche Erben, unter denen der Übernehmer des ganzen Erbhofs nach § 6 zu bestimmen ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12034992","since":"1990-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40204972","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 § 8. (1) Ein nach § 6 berufener Anerbe ist von der Übernahme des Erbhofs durch das Verlassenschaftsgericht auszuschließen, wenn er
-- 1. infolge einer psychischen Krankheit, einer geistigen Behinderung oder eines körperlichen Gebrechens zur dauernden Bewirtschaftung des Erbhofs offenbar unfähig ist;
+- 1. infolge einer psychischen Krankheit, einer vergleichbaren Beeinträchtigung seiner Entscheidungsfähigkeit oder eines körperlichen Gebrechens zur dauernden Bewirtschaftung des Erbhofs offenbar unfähig ist;
 - 2. infolge seiner auffallenden und anhaltenden Neigung zur Verschwendung, zur Trunksucht oder zum Mißbrauch von Suchtgiften befürchten läßt, daß er den Erbhof abwirtschaftet;
 - 3. über zwei Jahre ohne Nachricht von seinem Aufenthalt unter solchen Umständen abwesend ist, die eine Rückkehr binnen angemessener Frist zweifelhaft machen, wobei eine Abwesenheit durch Krieg oder Kriegsgefangenschaft außer Betracht bleibt;
 - 4. durch seinen Beruf nicht nur vorübergehend verhindert ist, den Hof von der Hofstelle aus zu bewirtschaften.
@@ -136,12 +136,12 @@ language_status: "official"
 (2) Die §§ 11 Abs. 3, 12, 13 und 16 bis 20 gelten für Pflichtteilsberechtigte sinngemäß. Hiebei ist eine Aufschiebung der Fälligkeit ihrer Ansprüche nicht als Einschränkung oder Verkürzung des Pflichtteils anzusehen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40173215","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 16","id":"NOR40204973","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Versorgungsansprüche**
 § 16. (1) Minderjährige Nachkommen des Verstorbenen, die auf dem Erbhof aufwachsen und mit dem Anerben als Miterben eintreten, sind bis zu ihrer Volljährigkeit, längstens aber bis zu ihrer Selbsterhaltungsfähigkeit weiter angemessen auf dem Erbhof zu erhalten, soweit sie ihren Unterhalt ohne Berücksichtigung bereits ausgezahlter Abfindungen weder aus eigenem Einkommen oder Vermögen bestreiten noch von anderer Seite erhalten können.
 (2) Solange die minderjährigen Nachkommen auf dem Erbhof versorgt werden, können sie die Auszahlung ihrer Abfindungsansprüche nicht begehren. Sie sind bei sonstigem Verlust ihres Versorgungsrechts zu einer ihren Kräften entsprechenden üblichen Mithilfe auf dem Hof verpflichtet.
-(3) Die Abs. 1 und 2 sind auf volljährige Nachkommen des Verstorbenen, die sich wegen einer psychischen Krankheit, einer geistigen Behinderung oder eines körperlichen Gebrechens auch unter Berücksichtigung bereits ausgezahlter Abfindungen nicht selbst erhalten können, insoweit anzuwenden, als dies mit der Leistungsfähigkeit des Erbhofs vereinbar ist.
+(3) Die Abs. 1 und 2 sind auf volljährige Nachkommen des Verstorbenen, die sich wegen einer psychischen Krankheit, einer vergleichbaren Beeinträchtigung ihrer Entscheidungsfähigkeit oder eines körperlichen Gebrechens auch unter Berücksichtigung bereits ausgezahlter Abfindungen nicht selbst erhalten können, insoweit anzuwenden, als dies mit der Leistungsfähigkeit des Erbhofs vereinbar ist.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40173216","since":"2017-01-01","amended_by":"BGBl. I Nr. 87/2015"} -->
