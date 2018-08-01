@@ -20,7 +20,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz ist auf Landesvertragslehrpersonen an öffentlichen Volksschulen, Neuen Mittelschulen, Hauptschulen, Sonderschulen, Polytechnischen Schulen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40179042","since":"2015-09-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40205835","since":"2018-08-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **2. Abschnitt**
 **Pädagogischer Dienst**
@@ -43,6 +43,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (11) Das Prüfungstaxengesetz – Schulen/Pädagogische Hochschulen, BGBl. Nr. 314/1976, ist auf Landesvertragslehrpersonen nur insoweit anzuwenden, als es sich auf Vergütungen für Externistenprüfungen bezieht.
 (12) Auf Landesvertragslehrpersonen ist § 121 Abs. 1 Z 2 und 3 LDG 1984 anzuwenden.
 (13) § 6 ist auch auf Landeslehrer gemäß § 1 LDG 1984 und auf Landesvertragslehrpersonen im Sinne des § 26 Abs. 1a anzuwenden, wenn sie der Bestellung zur Mentorin oder zum Mentor zustimmen.
+(14) § 20c VBG ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf, wobei eine Werteinheit 1,2 Wochenstunden entspricht. Im Anwendungsbereich des § 8 Abs. 8 steht hinsichtlich der Heranziehung einer Landesvertragslehrperson zur anteiligen Supplierverpflichtung (gemäß § 23 Abs. 4) § 20c Abs. 3 VBG nicht entgegen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40205836","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
