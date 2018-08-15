@@ -35,7 +35,7 @@ language_status: "official"
 (4) Bei der Erfüllung dieser Aufgaben hat sich das Bundesamt für Soziales und Behindertenwesen nach Maßgabe der Bestimmungen der §§ 4 und 5 der Landesstellen zu bedienen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40202452","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 2a","id":"NOR40205399","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Kontaktdatenbank (KDB)**
 § 2a. (1) Das Bundesamt für Soziales und Behindertenwesen hat zur Erfüllung der ihm gesetzlich übertragenen Aufgaben eine Kontaktdatenbank zu führen. Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, die in der Kontaktdatenbank gespeicherten, personenbezogenen Daten zur Erfüllung dieser Aufgabe zu verarbeiten.
@@ -72,7 +72,7 @@ language_status: "official"
   - g. Firmensitz,
   - h. Kontaktinformation,
   - i. Bankverbindungen.
-(4) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, die in der Kontaktdatenbank enthaltenen personenbezogenen Daten zur Vollziehung des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, des Bundesbehindertengesetzes, BGBl. Nr. 283/1990, des § 29b der Straßenverkehrsordnung 1960, BGBl. Nr. 159/1960, des Bundes-Behindertengleichstellungsgesetzes, BGBl. I Nr. 82/2005, des Bundespflegegeldgesetzes, BGBl. Nr. 110/1993, des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152/1957, des Heeresentschädigungsgesetzes, BGBl. I Nr. 162/2015, des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, des Verbrechensopfergesetzes, BGBl. Nr. 288/1972, des Impfschadengesetzes, BGBl. Nr. 371/1973, des Kriegsgefangenenentschädigungsgesetzes, BGBl. I Nr. 142/2000, des Heimopferrentengesetzes, BGBl. I Nr. 69/2017, des Conterganhilfeleistungsgesetzes, BGBl. I Nr. 57/2015, des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, des Arbeit- und-Gesundheit-Gesetzes, BGBl. I Nr. 111/2010, und des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, zu verarbeiten.
+(4) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, die in der Kontaktdatenbank enthaltenen Daten zur Vollziehung des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, des Bundesbehindertengesetzes, BGBl. Nr. 283/1990, des § 29b der Straßenverkehrsordnung 1960, BGBl. Nr. 159/1960, des Bundes-Behindertengleichstellungsgesetzes, BGBl. I Nr. 82/2005, des Bundespflegegeldgesetzes, BGBl. Nr. 110/1993, des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152/1957, des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, des Verbrechensopfergesetzes, BGBl. Nr. 288/1972, des Impfschadengesetzes, BGBl. Nr. 371/1973, des Kriegsgefangenenentschädigungsgesetzes, BGBl. I Nr. 142/2000, des Versicherungssteuergesetzes 1953, BGBl. Nr. 133/1953, des Bundesstraßen-Mautgesetzes 2002, BGBl. I Nr. 109/2002, des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, des Arbeit-und-Gesundheit-Gesetzes, BGBl. I Nr. 111/2010, und des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, zu verwenden.
 (5) Die in der Kontaktdatenbank enthaltenen personenbezogenen Daten werden vom Bundesamt für Soziales und Behindertenwesen im Zuge der Antragstellung der Bürger/Bürgerinnen bzw. der Unternehmen ermittelt. Zur regelmäßigen Aktualisierung der in der Kontaktdatenbank enthaltenen Meldedaten ist nach Möglichkeit der Änderungsdienst des Bundesministeriums für Inneres gemäß § 16c des Meldegesetzes 1991 in Anspruch zu nehmen. Zur regelmäßigen Aktualisierung der in der Kontaktdatenbank enthaltenen Sterbedaten ist das Bundesministerium für Inneres ermächtigt, zusätzlich die Sterbedaten aus dem Zentralen Personenstandsregister im Rahmen des ZMR-Änderungsdienstes an das Bundesamt für Soziales und Behindertenwesen zu übermitteln. Die Aktualisierung der Unternehmensdaten erfolgt über das Unternehmensregister für Zwecke der Verwaltung nach § 25 des Bundesstatistikgesetzes 2000. Die betroffenen Personen und Unternehmen werden gemäß Art. 13 der Datenschutz-Grundverordnung über den Datenabgleich mit dem zentralen Melderegister, die Nutzung des Unternehmensregisters für Zwecke der Verwaltung und den Betrieb der Kontaktdatenbank vom Bundesamt für Soziales und Behindertenwesen informiert.
 (6) Alle in der Kontaktdatenbank gespeicherten, personenbezogenen Daten sind unverzüglich zu löschen, wenn sie zur Erfüllung der gesetzlichen Aufgaben nicht mehr erforderlich sind.
 (7) Es sind Aufzeichnungen über die tatsächlich durchgeführten Datenverwendungen zu führen, sodass deren Zulässigkeit im notwendigen Ausmaß nachvollzogen werden kann.
@@ -138,7 +138,7 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40202453","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40205400","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **In-Kraft-Treten**
 § 10. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2003 in Kraft.
@@ -150,6 +150,7 @@ language_status: "official"
 (7) § 2a in der Fassung des Bundesgesetzes, BGBl. I Nr. 66/2014, tritt mit Ablauf des Tages seiner Kundmachung in Kraft.
 (8) § 2a Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 18/2017 tritt mit 1. Jänner 2017 in Kraft.
 (9) § 2a Abs. 1 bis 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
+(10) § 2a Abs. 4 in der Fassung des Bundesgesetzes, BGBl. I Nr. 62/2018 tritt mit Ablauf des Tages seiner Kundmachung in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40035698","since":"2003-01-01"} -->
