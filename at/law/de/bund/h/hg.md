@@ -821,7 +821,7 @@ einzurichten.
 (3) Anlässlich der Übergabe der Masterarbeit ist die Verfasserin oder der Verfasser berechtigt, den Ausschluss der Benützung des abgelieferten Exemplars für längstens fünf Jahre nach der Übergabe zu beantragen. Dem Antrag ist vom für die studienrechtlichen Angelegenheiten zuständigen Organ stattzugeben, wenn die oder der Studierende glaubhaft macht, dass wichtige rechtliche oder wirtschaftliche Interessen der oder des Studierenden gefährdet sind.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40196587","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 50","id":"NOR40205582","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **3a. Abschnitt**
 **Beginn und Fortsetzung des Studiums, Aufnahmeverfahren**
@@ -853,7 +853,7 @@ Es ist zulässig, die Orientierungsveranstaltungen und die Orientierungsinformat
 (8) Das Rektorat ist berechtigt, die Verpflichtung zur Vorlage einzelner Unterlagen nachzusehen, wenn glaubhaft gemacht wird, dass deren Beibringung innerhalb einer angemessenen Frist unmöglich oder mit unverhältnismäßig großen Schwierigkeiten verbunden ist und die vorgelegten Unterlagen für eine Entscheidung ausreichen.
 (9) Bestehen Zweifel an der Echtheit der Urkunden, mit denen die Erfüllung der Zulassungsvoraussetzungen nachgewiesen wird, oder an deren inhaltlicher Richtigkeit oder reichen diese für eine Entscheidung nicht aus, kann das Rektorat die Überprüfung der Unterlagen oder der Kenntnisse vornehmen oder durch vom Rektorat bestellte Sachverständige vornehmen lassen. Dafür kann vom Rektorat eine Kaution in der Höhe von höchstens 500 Euro eingehoben werden, welche der Studienwerberin oder dem Studienwerber rückzuerstatten ist, wenn die Überprüfung die Echtheit und Richtigkeit der Unterlagen ergeben hat und diese oder dieser zu einem Studium zugelassen worden ist.
 (10) Mit der Zulassung wird die Studienwerberin oder der Studienwerber als ordentliche oder außerordentliche Studierende oder ordentlicher oder außerordentlicher Studierender Angehörige oder Angehöriger dieser Pädagogischen Hochschule.
-(11) Pädagogische Hochschulen haben auf Antrag Personen, die zur sichtvermerksfreien Einreise berechtigt sind oder über einen gültigen Aufenthaltstitel verfügen, den Zulassungsbescheid direkt zuzustellen. Langen an österreichischen Berufsvertretungsbehörden Anträge anderer ausländischer Personen auf Zulassung zum Studium zur Weiterleitung an die zuständige Pädagogische Hochschule ein, können die Berufsvertretungsbehörden auf die Vollständigkeit und Schlüssigkeit des Antrags sowie darauf hinwirken, dass die Zulassung zum Studium und der Erstaufenthaltstitel zeitgleich zugestellt werden können. Hiebei ist der ausländischen Studienwerberin oder dem ausländischen Studienwerber Gelegenheit zu geben, auf ihre oder seine Kosten Ergänzungen und Klarstellungen vorzunehmen.
+(11) Pädagogische Hochschulen haben auf Antrag Personen, die zur sichtvermerksfreien Einreise berechtigt sind oder über einen gültigen Aufenthaltstitel verfügen, den Zulassungsbescheid direkt zuzustellen. Langen an österreichischen Berufsvertretungsbehörden Anträge anderer ausländischer Personen auf Zulassung zum Studium zur Weiterleitung an die zuständige Pädagogische Hochschule ein, können die Berufsvertretungsbehörden auf die Vollständigkeit und Schlüssigkeit des Antrags sowie darauf hinwirken, dass die Zulassung zum Studium und der Erstaufenthaltstitel zeitgleich zugestellt werden können. Hiebei ist der ausländischen Studienwerberin oder dem ausländischen Studienwerber Gelegenheit zu geben, auf ihre oder seine Kosten Ergänzungen und Klarstellungen vorzunehmen. Die Vertretung ausländischer Studienwerberinnen und Studienwerber durch Personen, die nicht zur berufsmäßigen Parteienvertretung in Österreich zugelassen oder nicht durch Gesetz zur Vertretung berechtigt sind, ist nicht zulässig. Anträge, die diesen Anforderungen nicht entsprechen, sind zurückzuweisen.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40196589","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
@@ -875,13 +875,13 @@ Weitere Gründe können in der Satzung festgelegt werden.
 eine abweichende Regelung für die allgemeine Zulassungsfrist zu treffen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40196590","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 52","id":"NOR40205583","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Zulassung zu ordentlichen Studien**
 § 52. (1) Die Zulassung zu einem ordentlichen Studium setzt voraus:
 - 1. die allgemeine Universitätsreife,
 - 2. die besondere Universitätsreife für das gewählte Studium und
-- 3. die Kenntnis der deutschen Sprache, sofern und soweit diese für einen erfolgreichen Studienfortgang erforderlich ist.
+- 3. die für den erfolgreichen Studienfortgang notwendigen Kenntnisse der deutschen Sprache.
 (2) Die Zulassung zu einem Lehramtsstudium oder einem Studium für Berufstätigkeiten an elementarpädagogischen Bildungseinrichtungen setzt abweichend von Abs. 1 voraus:
 - 1. die allgemeine Universitätsreife,
 - 2. die besondere Universitätsreife für das gewählte Studium,
@@ -895,7 +895,7 @@ eine abweichende Regelung für die allgemeine Zulassungsfrist zu treffen.
 (8) Die Ablegung von Prüfungen für ein Studium an einer anderen österreichischen Pädagogischen Hochschule oder Universität als jene oder jener der Zulassung ist nur zulässig, wenn
 - 1. das Curriculum oder das Curriculum eines gemeinsam mit einer anderen Pädagogischen Hochschule oder Universität eingerichteten Studiums dies vorsieht, oder
 - 2. das für die studienrechtlichen Angelegenheiten zuständige Organ die Ablegung der Prüfung an der anderen Pädagogischen Hochschule oder Universität im Voraus genehmigt, weil die Ablegung der betreffenden Prüfung an der Pädagogischen Hochschule oder bei gemeinsam eingerichteten Studien an den beteiligten Pädagogischen Hochschulen und Universitäten nicht möglich ist.
-(9) Personen, deren Erstsprache nicht Deutsch ist, haben die Kenntnis der deutschen Sprache, sofern dies gem. Abs. 1 Z 3 oder Abs. 2 Z 3 erforderlich ist, nachzuweisen. Die Kenntnis der deutschen Sprache wird insbesondere durch ein Reifeprüfungszeugnis auf Grund des Unterrichts in deutscher Sprache nachgewiesen. Kann der Nachweis der deutschen Sprache nicht erbracht werden, so hat das Rektorat die Ablegung einer Ergänzungsprüfung vorzuschreiben, die vor der Zulassung abzulegen ist.
+(9) Personen, deren Erstsprache nicht Deutsch ist, haben die Kenntnis der deutschen Sprache nachzuweisen. Die Kenntnis der deutschen Sprache wird insbesondere durch ein Reifeprüfungszeugnis auf Grund des Unterrichts in deutscher Sprache nachgewiesen. Kann der Nachweis der deutschen Sprache nicht erbracht werden, so hat das Rektorat die Ablegung einer Ergänzungsprüfung vorzuschreiben, die vor der Zulassung abzulegen ist. Die Ergänzungsprüfung ist im Rahmen des Besuches eines dafür eingerichteten Hochschullehrganges oder Universitätslehrganges abzulegen. Für die Ablegung einer solchen Ergänzungsprüfung gilt § 63 Abs. 10b zweiter bis fünfter Satz UG sinngemäß.
 
 ## § 52a
 <!-- {"label":"§ 52a","id":"NOR40196632","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
@@ -1347,7 +1347,7 @@ um mehr als zwei Semester überschreiten, einen Studienbeitrag von 363,36 Euro f
 - 3. im Übrigen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40202616","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 80","id":"NOR40205584","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **In-Kraft-Treten**
 § 80. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
@@ -1389,6 +1389,7 @@ Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 129/2017 können bereits a
 (14) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten wie folgt in Kraft:
 - 1. § 12 Abs. 1 Z 1 und Abs. 2 Z 1 und 2, § 17 Abs. 3, § 24 Abs. 3, § 52d Abs. 3, § 53 Abs. 1, § 65 Abs. 7, § 69 Abs. 1 und 6, § 71 Abs. 6, § 74a Abs. 1, 2, 6 und 8, § 79 sowie die Anlage zu § 74a Abs. 1 Z 4 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 1 Abs. 3, § 21 Abs. 5 sowie § 33 Abs. 3 treten mit 25. Mai 2018 in Kraft.
+(15) Die §§ 50 Abs. 11, 52 Abs. 1 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 sind auf Anträge für die Zulassung zu Studien ab dem Sommersemester 2019 anzuwenden.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40075852","since":"2007-10-01"} -->
