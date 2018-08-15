@@ -143,11 +143,11 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 <!-- {"label":"§ 12","id":"NOR40215730","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Besoldungsdienstalter**
-§ 12. (1) Das Besoldungsdienstalter umfasst die Dauer der im Dienstverhältnis verbrachten für die Vorrückung wirksamen Zeiten zuzüglich der Dauer der anrechenbaren Vordienstzeiten.
+§ 12. (1) Das Besoldungsdienstalter umfasst die Dauer der im Dienstverhältnis verbrachten für die Vorrückung wirksamen Zeiten zuzüglich der Dauer der anrechenbaren Vordienstzeiten, soweit die Dauer all dieser Zeiten das Ausmaß eines allfälligen Vorbildungsausgleichs übersteigt.
 (2) Als Vordienstzeiten auf das Besoldungsdienstalter anzurechnen sind die zurückgelegten Zeiten
 - 1. in einem Dienstverhältnis zu einer Gebietskörperschaft oder zu einem Gemeindeverband eines Mitgliedstaats des Europäischen Wirtschaftsraums, der Türkischen Republik oder der Schweizerischen Eidgenossenschaft;
 - 2. in einem Dienstverhältnis zu einer Einrichtung der Europäischen Union oder zu einer zwischenstaatlichen Einrichtung, der Österreich angehört;
-- 3. in denen die Beamtin oder der Beamte auf Grund des Heeresversorgungsgesetzes Anspruch auf eine Beschädigtenrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90% hatte, sowie
+- 3. in denen die Beamtin oder der Beamte aufgrund des bis 30. Juni 2016 in Geltung gestandenen Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, oder des Heeresentschädigungsgesetzes – HEG, BGBl. I Nr. 162/2015, Anspruch auf eine Beschädigten- oder Versehrtenrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90% hatte, sowie
 - 4. der Leistung
   - a) des Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz 2001 – WG 2001, BGBl. I Nr. 146/2001, des Zivildienstes nach dem Zivildienstgesetz 1986 – ZDG, BGBl. Nr. 679/1986, eines Dienstes, aufgrund dessen der Beamte nach § 12c Abs. 2 ZDG nicht mehr zur Ableistung des Zivildienstes heranzuziehen ist, sowie die Zeit der Tätigkeit als Fachkraft der Entwicklungshilfe im Sinne des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983, oder
   - b) eines den in lit. a angeführten Diensten vergleichbaren militärischen Dienstes oder zivilen Ersatzpflichtdienstes in einem Mitgliedstaat des Europäischen Wirtschaftsraums, in der Türkischen Republik oder in der Schweizerischen Eidgenossenschaft.
@@ -6201,6 +6201,16 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 (90) § 30 Abs. 4a und 4b, § 74 Abs. 4a und 4b und § 91 Abs. 4a und 4b in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2017 treten mit 1. Jänner 2018 in Kraft und mit Ablauf des 31. Dezember 2018 außer Kraft.
 (91) § 31 Abs. 2 Z 3, § 36 Abs. 5 und 10 Z 2a und 3 sowie § 36b Abs. 1 und 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 treten mit 8. Jänner 2018 in Kraft.
 (92) § 171 samt Überschrift in der Fassung vor dem Materien-Datenschutz-Anpassungsgesetz 2018, BGBl. I Nr. 32/2018, tritt mit Ablauf des 24. Mai 2018 außer Kraft.
+(93) In der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten in Kraft:
+- 1. § 20c Abs. 1, § 54a Abs. 3, § 169c Abs. 2b und § 169e Abs. 4 mit 12. Februar 2015,
+- 2. § 58 Abs. 1 Z 8 und 9, § 59 Abs. 8 Z 2 lit. a, Abs. 9 Z 2 lit. a und Abs. 11 Z 3 lit. b, § 60 Abs. 3 Z 2 und § 63b Abs. 4 mit 1. September 2016,
+- 3. § 23 Abs. 4 und § 74 Abs. 1 mit 1. Jänner 2018,
+- 4. die Überschrift zu § 12i, § 12i Abs. 1 und 3, § 15 Abs. 2, 2a und 8, § 16a Abs. 3 und 5, § 17a Abs. 2, § 17b Abs. 4, § 18 Abs. 2, § 19a Abs. 2, § 19b Abs. 2, § 20a Abs. 2, § 20b Abs. 2, § 20d Abs. 2, § 21b Abs. 2, § 21g Abs. 3 und 4, § 21h Abs. 1, § 22a Abs. 3, Abs. 4 Z 2, Abs. 4a Z 2 und Abs. 5 Z 2, § 24 Abs. 1 und 2, § 24a Abs. 3 und 7, § 24b Abs. 7, § 25 Abs. 1, § 36b Abs. 1a, § 61 Abs. 19, § 61b Abs. 3, § 77a Abs. 1a, § 82 Abs. 3, § 94a Abs. 1a, § 101a Abs. 1, § 112f Abs. 2, § 112h, § 113b Abs. 1, § 113c Abs. 2, § 167 und § 171a mit 8. Jänner 2018,
+- 5. § 23a bis 23f samt Überschriften, § 34 Abs. 1, § 75 Abs. 1, § 92 Abs. 1 und § 169d Abs. 9 sowie der Entfall des § 83c samt Überschrift mit 1. Juli 2018,
+- 6. § 58 Abs. 9 in der Fassung des Art. 2 Z 18 mit 1. September 2018,
+- 7. § 7 Abs. 2, § 8 Abs. 3 und § 58 Abs. 9 in der Fassung des Art. 2 Z 19 mit 1. Jänner 2019,
+- 8. § 12 Abs. 1 und Abs. 2 Z 3, § 12a, § 55a, § 59e mit dem der Kundmachung folgenden Tag, wobei ein vor der Kundmachung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, bemessener Vorbildungsausgleich nur auf Antrag einer Beamtin oder eines Beamten neu zu bemessen ist, sofern die Neubemessung mit Wirksamkeit des Datums der vorherigen Bemessung erfolgt.
+- 9. § 139 Z 1 sowie der Entfall des § 74b samt Überschrift mit dem der Kundmachung folgenden Tag.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
