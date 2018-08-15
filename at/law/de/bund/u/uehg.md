@@ -93,3 +93,8 @@ language_status: "official"
 <!-- {"label":"Art. 3 § 13","id":"NOR40160155","since":"2013-12-28","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 § 13. § 1 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 tritt mit 1. Jänner 2013 in Kraft.
+
+## Art. 3 § 14
+<!-- {"label":"Art. 3 § 14","id":"NOR40205826","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+
+§ 14. § 10 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, tritt mit 8. Jänner 2018 in Kraft.
