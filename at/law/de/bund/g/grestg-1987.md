@@ -13,7 +13,7 @@ language_status: "official"
 # Grunderwerbsteuergesetz 1987
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40173902","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 1","id":"NOR40205216","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Erwerbsvorgänge**
 § 1. (1) Der Grunderwerbsteuer unterliegen die folgenden Rechtsvorgänge, soweit sie sich auf inländische Grundstücke beziehen:
@@ -23,15 +23,15 @@ language_status: "official"
 - 4. ein Rechtsgeschäft, das den Anspruch auf Abtretung der Rechte aus einem Kaufanbot begründet. Dem Kaufanbot steht ein Anbot zum Abschluß eines anderen Vertrages gleich, kraft dessen die Übereignung verlangt werden kann,
 - 5. der Erwerb eines der in den Z 3 und 4 bezeichneten Rechte, wenn kein Rechtsgeschäft vorausgegangen ist, das den Anspruch auf Erwerb der Rechte begründet.
 (2) Der Grunderwerbsteuer unterliegen auch Rechtsvorgänge, die es ohne Begründung eines Anspruches auf Übereignung einem anderen rechtlich oder wirtschaftlich ermöglichen, ein inländisches Grundstück auf eigene Rechnung zu verwerten.
-(2a) Gehört zum Vermögen einer Personengesellschaft ein inländisches Grundstück, unterliegt der Steuer eine Änderung des Gesellschafterbestandes dergestalt, dass innerhalb von fünf Jahren mindestens 95% der Anteile am Gesellschaftsvermögen auf neue Gesellschafter übergehen. Treuhändig gehaltene Gesellschaftsanteile sind dem Treugeber zuzurechnen.
+(2a) Gehört zum Vermögen einer Personengesellschaft ein inländisches Grundstück, unterliegt der Steuer eine Änderung des Gesellschafterbestandes dergestalt, dass innerhalb von fünf Jahren mindestens 95% der Anteile am Gesellschaftsvermögen auf neue Gesellschafter übergehen. Treuhändig gehaltene Gesellschaftsanteile sind dem Treugeber zuzurechnen. Ein inländisches Grundstück gehört zum Vermögen einer Personengesellschaft, wenn sie das Grundstück durch einen Rechtsvorgang gemäß Abs. 1 oder Abs. 2 erworben hat.
 (3) Gehört zum Vermögen einer Gesellschaft ein inländisches Grundstück, so unterliegen der Steuer, soweit eine Besteuerung nach Abs. 2a nicht in Betracht kommt, außerdem:
 - 1. ein Rechtsgeschäft, das den Anspruch auf Übertragung eines oder mehrerer Anteile am Gesellschaftsvermögen oder der Gesellschaft begründet, wenn durch die Übertragung mindestens 95% aller Anteile am Gesellschaftsvermögen oder der Gesellschaft in der Hand des Erwerbers allein oder in der Hand einer Unternehmensgruppe gemäß § 9 des Körperschaftsteuergesetzes 1988 vereinigt werden würden;
 - 2. die Vereinigung von mindestens 95% aller Anteile am Gesellschaftsvermögen oder der Gesellschaft, wenn kein schuldrechtliches Geschäft im Sinne der Z 1 vorausgegangen ist;
 - 3. ein Rechtsgeschäft, das den Anspruch auf Übertragung von mindestens 95% aller Anteile am Gesellschaftsvermögen oder der Gesellschaft begründet;
 - 4. der Erwerb von mindestens 95% aller Anteile am Gesellschaftsvermögen oder der Gesellschaft, wenn kein schuldrechtliches Geschäft im Sinne der Z 3 vorausgegangen ist.
-Treuhändig gehaltene Gesellschaftsanteile sind dem Treugeber zuzurechnen.
+Treuhändig gehaltene Gesellschaftsanteile sind dem Treugeber zuzurechnen. Ein inländisches Grundstück gehört zum Vermögen einer Gesellschaft, wenn sie das Grundstück durch einen Rechtsvorgang gemäß Abs. 1 oder Abs. 2 erworben hat.
 (4) Ein im Abs. 1 bezeichneter Rechtsvorgang unterliegt der Steuer auch dann, wenn ihm einer der in den Abs. 2 und 3 bezeichneten Rechtsvorgänge vorausgegangen ist. Ein im Abs. 2 bezeichneter Rechtsvorgang unterliegt der Steuer auch dann, wenn ihm einer der im Abs. 1 bezeichneten Rechtsvorgänge vorausgegangen ist. Die Steuer wird jedoch nur insoweit erhoben, als die Bemessungsgrundlage für den späteren Rechtsvorgang den Betrag übersteigt, von dem beim vorausgegangenen Rechtsvorgang die Steuer berechnet worden ist.
-(5) Ein im Abs. 3 bezeichneter Rechtsvorgang unterliegt der Steuer auch dann, wenn ein in Abs. 3 bezeichneter Rechtsvorgang vorausgegangen ist. Sofern die Rechtsvorgänge nach Abs. 3 in der gleichen Unternehmensgruppe verwirklicht werden, wird die Steuer nur insoweit erhoben, als die Bemessungsgrundlage für den späteren Rechtsvorgang den Betrag übersteigt, von dem beim vorausgegangenen Rechtsvorgang die Steuer berechnet worden ist.
+(5) Ein im Abs. 2a bezeichneter Rechtsvorgang unterliegt der Steuer auch dann, wenn ein in Abs. 2a oder Abs. 3 bezeichneter Rechtsvorgang vorausgegangen ist. Ein im Abs. 3 bezeichneter Rechtsvorgang unterliegt der Steuer auch dann, wenn ein in Abs. 2a oder Abs. 3 bezeichneter Rechtsvorgang vorausgegangen ist. Sofern die Rechtsvorgänge nach Abs. 2a oder Abs. 3 in der gleichen Unternehmensgruppe verwirklicht werden, wird die Steuer nur insoweit erhoben, als die Bemessungsgrundlage für den späteren Rechtsvorgang den Betrag übersteigt, von dem beim vorausgegangenen Rechtsvorgang die Steuer berechnet worden ist.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12049298","since":"1987-07-17"} -->
@@ -46,7 +46,7 @@ Treuhändig gehaltene Gesellschaftsanteile sind dem Treugeber zuzurechnen.
 (3) Bezieht sich ein Rechtsvorgang auf mehrere Grundstücke, die zu einer wirtschaftlichen Einheit gehören, so werden diese Grundstücke als ein Grundstück behandelt. Bezieht sich ein Rechtsvorgang auf einen oder mehrere Teile eines Grundstückes, so werden diese Teile als ein Grundstück behandelt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40178349","since":"2016-01-01","amended_by":"BGBl. I Nr. 160/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40205217","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Ausnahmen von der Besteuerung**
 § 3. (1) Von der Besteuerung sind ausgenommen:
@@ -82,7 +82,13 @@ Bei einem Erwerb durch mehrere Erwerber steht jedem Erwerber unter Berücksichti
 - 5. bei behördlichen Maßnahmen zur besseren Gestaltung von Bauland der Erwerb eines Grundstückes nach den für die bessere Gestaltung von Bauland geltenden Vorschriften,
 - 6. der Erwerb eines Grundstückes durch einen fremden Staat für Zwecke seiner ausländischen Vertretungsbehörden, soweit Gegenseitigkeit gewährleistet ist.
 - 7. Erwerbe eines Grundstückes unter Lebenden durch den Ehegatten oder eingetragenen Partner unmittelbar zum Zwecke der gleichteiligen Anschaffung oder Errichtung einer Wohnstätte zur Befriedigung des dringenden Wohnbedürfnisses der Ehegatten oder eingetragenen Partner, soweit die Wohnnutzfläche 150 m² nicht übersteigt. Die Steuerbefreiung tritt außer Kraft, wenn diese Wohnstätte nicht unter Aufgabe der Rechte an der bisherigen Ehewohnung oder der gemeinsamen Wohnung der eingetragenen Partner innerhalb von drei Monaten ab Übergabe zur Befriedigung des dringenden Wohnbedürfnisses bezogen und ohne Änderung der Eigentumsverhältnisse weitere fünf Jahre benützt wird; wird die Wohnstätte erst errichtet, muss die Benutzung zur Befriedigung des dringenden Wohnbedürfnisses innerhalb von drei Monaten ab Fertigstellung, längstens jedoch innerhalb von acht Jahren nach vertraglicher Begründung des Miteigentums – bei schon bestehendem, nicht nach dieser Bestimmung steuerfrei erworbenem Miteigentum ab Einreichung des Ansuchens um Erteilung der Baubewilligung – erfolgen; Umstände, die zur Nacherhebung der Steuer führen, sind innerhalb eines Monats nach ihrem Eintritt dem Finanzamt anzuzeigen,
-- 7a. der Erwerb einer Wohnstätte oder eines Anteiles an dieser durch Erbanfall, durch Vermächtnis, durch Erfüllung eines Pflichtteilsanspruchs, wenn die Leistung an Erfüllung Statt vor Beendigung des Verlassenschaftsverfahrens vereinbart wird, oder gemäß § 14 Abs. 1 Z 1 WEG durch den Ehegatten oder eingetragenen Partner, wenn das Grundstück dem Erwerber im Zeitpunkt des Todes als Hauptwohnsitz gedient hat und soweit die Wohnnutzfläche 150 m² nicht übersteigt.
+- 7a. der Erwerb einer Wohnstätte oder eines Anteiles an dieser
+  - – durch Erbanfall,
+  - – durch Vermächtnis,
+  - – durch Erfüllung eines Pflichtteilsanspruchs, wenn die Leistung an Erfüllung Statt vor Beendigung des Verlassenschaftsverfahrens vereinbart wird,
+  - – durch Schenkung auf den Todesfall oder
+  - – gemäß § 14 Abs. 1 Z 1 WEG
+durch den Ehegatten oder eingetragenen Partner, wenn das Grundstück dem Erwerber im Zeitpunkt des Todes als Hauptwohnsitz gedient hat und soweit die Wohnnutzfläche 150 m² nicht übersteigt.
 - 8. der Erwerb eines Grundstückes infolge eines behördlichen Eingriffs oder aufgrund eines Rechtsgeschäftes zur Vermeidung eines solchen nachweisbar unmittelbar drohenden Eingriffs,
 - 9. Zuwendungen öffentlich-rechtlicher Körperschaften.
 (2) Wird ein Grundstück, das mehreren Miteigentümern gehört, von diesen der Fläche nach geteilt, so wird die Steuer nicht erhoben, soweit der Wert des Teilgrundstückes, das der einzelne Erwerber erhält, dem Bruchteil entspricht, mit dem er am gesamten zu verteilenden Grundstück beteiligt ist.
@@ -138,7 +144,7 @@ die Entschädigung. Wird ein Grundstück enteignet, das zusammen mit anderen Gru
 (3) Haben sich die Verhältnisse zwischen dem unmittelbar vorausgegangenen Feststellungszeitpunkt und dem Zeitpunkt des Erwerbsvorganges (Stichtag) dergestalt geändert, dass nach den Vorschriften des Bewertungsgesetzes die Voraussetzungen für eine Wertfortschreibung oder eine Artfortschreibung oder spätestens durch den Erwerbsvorgang die Voraussetzungen für eine Nachfeststellung gegeben sind, so ist auf den Zeitpunkt des Erwerbsvorganges (Stichtag) ein besonderer Einheitswert unter sinngemäßer Anwendung der Grundsätze für Fortschreibungen oder Nachfeststellungen zu ermitteln; in den Fällen des Abs. 2 aber nur dann, wenn sich die Wertabweichung auch auf den Teil der wirtschaftlichen Einheit erstreckt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40178352","since":"2016-01-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 7","id":"NOR40205218","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Tarif**
 § 7. (1) 1. a) Ein Erwerb gilt als
@@ -160,7 +166,7 @@ Für die Ermittlung des anzuwendenden Steuersatzes sind von derselben Person an 
   - c) Die Steuer beträgt bei Vorgängen gemäß § 1 Abs. 2a und 3 oder bei Vorgängen nach dem Umgründungssteuergesetz, wenn die Steuer nicht vom Einheitswert zu berechnen ist, 0,5%.
   - d) Die Steuer beträgt bei Erwerben, bei denen die Steuer gemäß § 4 Abs. 2 Z 1 und 2 vom Einheitswert zu berechnen ist, 2%.
 - 3. In allen übrigen Fällen beträgt die Steuer 3,5%.
-(2) Bei unentgeltlichen oder teilentgeltlichen Erwerben durch eine privatrechtliche Stiftung oder durch eine damit vergleichbare Vermögensmasse erhöht sich die Steuer gemäß Abs. 1 um 2,5% des Unterschiedsbetrages zwischen dem Grundstückswert und einer allfälligen Gegenleistung (Stiftungseingangssteueräquivalent).
+(2) Fällt bei unentgeltlichen oder teilentgeltlichen Erwerben durch eine privatrechtliche Stiftung oder durch eine damit vergleichbare Vermögensmasse eine Steuer gemäß Abs. 1 an, erhöht sich diese Steuer um 2,5% des Unterschiedsbetrages zwischen dem Grundstückswert und einer allfälligen Gegenleistung (Stiftungseingangssteueräquivalent).
 (3) Die Steuer ist über Antrag statt in einem Betrag in höchstens fünf Jahresbeträgen festzusetzen, soweit sie nach Abs. 1 Z 2 lit. a, lit. b erster Satz oder lit. c berechnet und der Erwerbsvorgang mit einer Abgabenerklärung (§ 10) angezeigt wird. Der einzelne Jahresbetrag ist in der Weise zu ermitteln, dass bei einer Verteilung auf zwei, drei, vier oder fünf Jahre der Gesamtbetrag um vier, sechs, acht oder zehn Prozent zu erhöhen und in zwei, drei, vier oder fünf gleiche Teile aufzuteilen ist. Der erste Teil wird mit Ablauf eines Monats nach Zustellung des Steuerbescheides fällig. Die Fälligkeit der Jahresbeträge für die auf die Zustellung des Steuerbescheides folgenden Kalenderjahre tritt jeweils am 31. März jedes folgenden Kalenderjahres ein.
 
 ## § 8
@@ -250,7 +256,7 @@ die am Erwerbsvorgang beteiligten Personen.
 (5) Anträge nach Abs. 1 bis 4 sind bis zum Ablauf des fünften Kalenderjahres zu stellen, das auf das Jahr folgt, in dem das den Anspruch auf Nichtfestsetzung oder Abänderung der Steuer begründende Ereignis eingetreten ist. Die Frist endet keinesfalls jedoch vor Ablauf eines Jahres nach Wirksamwerden der Festsetzung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40178353","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 18","id":"NOR40218866","since":"2018-08-15","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Übergangsbestimmungen und Aufhebung bisheriger Rechtsvorschriften**
 § 18. (1) Die Bestimmungen dieses Bundesgesetzes sind auf alle Erwerbsvorgänge anzuwenden, die nach dem 30. Juni 1987 verwirklicht werden. Andere Rechtsvorschriften, die eine Grunderwerbsteuerbefreiung vorsehen, sind für Erwerbsvorgänge, die nach dem 30. Juni 1987 verwirklicht werden, nicht mehr anzuwenden. Die auf völkerrechtlichen Verträgen beruhenden sowie internationalen Organisationen eingeräumten grunderwerbsteuerlichen Begünstigungen bleiben unberührt. Die in den §§ 2 und 10 des Strukturverbesserungsgesetzes, BGBl. Nr. 69/1969, in der jeweils geltenden Fassung, enthaltenen Grunderwerbsteuerbefreiungen finden auf Erwerbsvorgänge Anwendung, bei welchen die der Verschmelzung oder Einbringung zugrunde zu legende Bilanz der übertragenden Gesellschaft oder des Einbringenden auf einen Zeitpunkt aufgestellt ist, der vor dem 1. Juli 1987 liegt.
