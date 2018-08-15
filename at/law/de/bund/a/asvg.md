@@ -1163,9 +1163,9 @@ Der Dienstgeber hat dafür zu sorgen, dass bei seiner Abwesenheit von der Betrie
 § 42a. Die Inhaber (Bevollmächtigten) von knappschaftlichen und diesen gleichgestellten Betrieben sind verpflichtet, der Versicherungsanstalt für Eisenbahnen und Bergbau jene nichtknappschaftlichen Betriebe bekanntzugeben, die mit Arbeiten im Bereich des knappschaftlichen oder gleichgestellten Betriebes befaßt sind; sie sind ferner verpflichtet, der Versicherungsanstalt für Eisenbahnen und Bergbau alle für die Feststellung der Versicherungszugehörigkeit nach § 15 Abs. 4 erforderlichen Auskünfte über die Art der im Bereich des knappschaftlichen oder gleichgestellten Betriebes vergebenen Arbeiten zu erteilen. § 42 gilt entsprechend.
 
 ## § 42b
-<!-- {"label":"§ 42b","id":"NOR40203994","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 42b","id":"NOR40206220","since":"2018-08-15","amended_by":"BGBl. I Nr. 53/2018"} -->
 
-**Risiko- und Auffälligkeitsanalyse-Tool**
+**Risiko- und Auffälligkeitsanalyse**
 § 42b. (1) Die Krankenversicherungsträger haben zur Ergreifung von Maßnahmen gegen den Versicherungsmissbrauch sowie zur Sicherstellung des Versicherungsschutzes Risiko- und Auffälligkeitsanalysen (Risiko- und Auffälligkeitsanalyse-Tool) im Dienstgeberbereich durchzuführen. Dabei ist unter Verarbeitung der in der Anlage 14 genannten Versicherten- und Dienstgeberdaten insbesondere nach folgenden Gesichtspunkten zu prüfen: Schwarzarbeitsverdacht, Scheinanmeldung, Versichertenströme, Dienstgeberzusammenhänge, Insolvenzgefahr sowie Melde- und Beitragszahlungsverhalten.
 (2) Die Oberösterreichische Gebietskrankenkasse hat als Kompetenzzentrum die in Abs. 1 genannten Analysen zu verknüpfen und die Ergebnisse dieser Verknüpfung allen beteiligten Krankenversicherungsträgern, den Abgabenbehörden des Bundes und dem Hauptverband zur Verfügung zu stellen. Soweit die Verarbeitung personenbezogener Daten nicht zwingend geboten ist, sind die Ergebnisse der Datenverarbeitungen zum technisch und organisatorisch frühestmöglichen Zeitpunkt zu pseudonymisieren.
 (3) Die Abgabenbehörden des Bundes sind verpflichtet, den Krankenversicherungsträgern zur Durchführung der in Abs. 1 genannten Analysen die Daten der Umsatzsteuer zu übermitteln. Der Bundesminister für Finanzen regelt im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz das Verfahren der Übermittlung, den Inhalt der Meldungen und das Verfahren des Datenträgeraustausches sowie der automationsunterstützten Datenübermittlung, mit Verordnung.
@@ -2267,7 +2267,7 @@ Alle personenbezogenen Daten sind vor der Übermittlung an die Bundesgesundheits
 (2) Bei Personen, die mit Dienstleistungsscheck entlohnt werden, entsteht ein Anspruch auf Leistungen der Krankenversicherung nur dann, wenn die für das Bestehen der Pflichtversicherung maßgeblichen Dienstleistungsschecks spätestens bis zum Ablauf des nächsten Kalendermonates an die zuständige Gebietskrankenkasse übermittelt wurden, es sei denn, dass der Dienstnehmer/die Dienstnehmerin schwer wiegende Gründe für die verspätete Übermittlung nachweist.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40200109","since":"2018-07-01","amended_by":"BGBl. I Nr. 2/2018"} -->
+<!-- {"label":"§ 86","id":"NOR40206234","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Anfall der Leistungen.**
 § 86. (1) Soweit nichts anderes bestimmt ist, fallen die sich aus den Leistungsansprüchen ergebenden Leistungen mit dem Entstehen des Anspruches (§ 85) an.
@@ -2479,7 +2479,7 @@ Alle personenbezogenen Daten sind vor der Übermittlung an die Bundesgesundheits
 (5) Ein schriftlicher Bescheid ist nur im Falle der Ablehnung und auch dann nur auf Begehren des Pensions(Renten)berechtigten zu erteilen.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40027879","since":"2002-01-01","amended_by":"BGBl. I Nr. 1/2002"} -->
+<!-- {"label":"§ 106","id":"NOR40206235","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Zahlungsempfänger.**
 § 106. (1) Leistungen werden an den Anspruchsberechtigten ausgezahlt. Ist der Anspruchsberechtigte minderjährig, so ist die Leistung dem gesetzlichen Vertreter auszuzahlen. Mündige Minderjährige sind jedoch für Leistungen, die ihnen auf Grund ihrer eigenen Versicherung zustehen, selbst empfangsberechtigt. In den Fällen des § 361 Abs. 2 dritter Satz ist die Leistung unmittelbar an den Antragsteller auszuzahlen. Ist für einen Anspruchsberechtigten ein Sachwalter bestellt, so ist diesem die Leistung auszuzahlen, wenn die Angelegenheiten, mit deren Besorgung er betraut worden ist, die Empfangnahme der Leistung umfassen.
@@ -11550,7 +11550,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 (4) §§ 34 Abs. 2 und Abs. 4, §§ 38a samt Überschrift, §§ 51d und 471m sowie § 689 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 treten mit 1. Jänner 2019 in Kraft.
 
 ## § 714
-<!-- {"label":"§ 714","id":"NOR40204001","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 714","id":"NOR40206245","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Schlussbestimmung zu Art. 74 des Bundesgesetzes BGBl. I Nr. 37/2018**
 § 714. Die §§ 31 Abs. 4 Z 10 und Abs. 11, 31a Abs. 2, 4 und 4a, 31b Abs. 1 und 2, 41a Abs. 5, 42b Abs. 1, 2, 4 und 5, 84a Abs. 5 Z 2, 186 Abs. 2, 321 Abs. 1, 360 Abs. 6, 418 Abs. 7 und 460e in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 treten mit 25. Mai 2018 in Kraft.
