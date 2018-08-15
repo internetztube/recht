@@ -186,10 +186,11 @@ BAO, BGBl Nr. 194/1961 gilt sinngemäß.
 § 17. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40200812","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 18","id":"NOR40205313","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Inkrafttreten**
-§ 18. § 1 Abs. 2, § 1 Z 3 lit. b und § 1 Z 4 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 treten mit 1. Juni 2018 in Kraft.
+§ 18. (1) § 1 Abs. 2, § 1 Z 3 lit. b und § 1 Z 4 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 treten mit 1. Juni 2018 in Kraft.
+(2) § 2, § 3 Abs. 4 erster Satz, § 5 und § 6 Abs. 4 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 treten mit 25. Mai 2018 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40200810","since":"2018-04-25"} -->
