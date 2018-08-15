@@ -499,7 +499,7 @@ haben binnen sechs Monaten ab Inkrafttreten dieses Bundesgesetzes eine kommissio
 - 1. das Inhaltsverzeichnis und § 2b samt Überschrift mit 25. Mai 2018;
 - 2. § 16 Abs. 5 und 6 mit 1. Juli 2018;
 - 3. §§ 19, 19a samt Überschrift und 35 Abs. 5 mit 1. Jänner 2019.
-Zugleich tritt § 11 Abs. 13 außer Kraft.
+(6) Mit 1. Juli 2018 treten § 9 Abs. 1 Z 1 und § 16 Abs. 6 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12142445","since":"1999-01-01"} -->
