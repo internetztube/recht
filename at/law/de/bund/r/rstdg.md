@@ -699,14 +699,19 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 § 58b. Die Richterin oder der Richter sowie die Staatsanwältin oder der Staatsanwalt, die oder der im guten Glauben den begründeten Verdacht einer in § 4 Abs. 1 des Bundesgesetzes über die Einrichtung und Organisation des Bundesamts zur Korruptionsprävention und Korruptionsbekämpfung, BGBl. I Nr. 72/2009, genannten strafbaren Handlung meldet, darf durch die Vertreterin oder den Vertreter des Dienstgebers als Reaktion auf eine solche Meldung nicht benachteiligt werden. Dasselbe gilt, wenn die Richterin oder der Richter sowie die Staatsanwältin oder der Staatsanwalt von ihrem oder seinem Melderecht gemäß § 5 des Bundesgesetzes über die Einrichtung und Organisation des Bundesamts zur Korruptionsprävention und Korruptionsbekämpfung Gebrauch macht.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40185736","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 59","id":"NOR40206049","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Verbot der Geschenkannahme**
-§ 59. (1) Der Richterin oder dem Richter ist es verboten, Geschenke oder andere Vorteile, die ihr oder ihm oder ihren oder seinen Angehörigen mit Rücksicht auf ihre oder seine Amtsführung mittelbar oder unmittelbar angeboten werden, anzunehmen. Ebenso ist es ihr oder ihm verboten, sich in Beziehung auf ihre oder seine Amtsführung Geschenke oder andere Vorteile zu verschaffen oder versprechen zu lassen.
-(2) Orts- oder landesübliche Aufmerksamkeiten von geringem Wert gelten nicht als Geschenke im Sinne des Abs. 1.
+§ 59. (1) Der Richterin oder dem Richter ist es verboten, im Hinblick auf ihre oder seine amtliche Stellung oder Amtsführung für sich oder eine Dritte oder einen Dritten ein Geschenk, einen anderen Vermögensvorteil oder einen sonstigen Vorteil zu fordern oder anzunehmen. Ebenso ist es der Richterin oder dem Richter verboten, im Hinblick auf ihre oder seine amtliche Stellung oder Amtsführung sich oder einer oder einem Dritten ein Geschenk, einen anderen Vermögensvorteil oder einen sonstigen Vorteil zu verschaffen oder versprechen zu lassen.
+(2) Eine orts- oder landesübliche Aufmerksamkeit von geringem Wert gilt nicht als Geschenk oder Vorteil im Sinne des Abs. 1, soweit die Richterin oder der Richter nicht die Absicht verfolgt, sich durch die wiederkehrende Begehung im Sinne des Abs. 1 eine fortlaufende Einnahme zu verschaffen.
 (3) Ehrengeschenke sind Gegenstände, die der Richterin oder dem Richter von Staaten, öffentlich-rechtlichen Körperschaften oder Traditionsinstitutionen für Verdienste oder aus Courtoisie übergeben werden.
-(4) Die Richterin oder der Richter darf Ehrengeschenke entgegennehmen. Sie oder er hat die Dienstbehörde umgehend davon in Kenntnis zu setzen. Diese hat das Ehrengeschenk als Bundesvermögen zu erfassen. Die eingegangenen Ehrengeschenke sind zu veräußern. Ihr Erlös ist zu vereinnahmen und für Wohlfahrtszwecke zugunsten der Bediensteten oder sonstiger karitativer Zwecke zu verwenden. Die näheren Bestimmungen darüber sind innerhalb jedes Ressorts durch Verordnung zu erlassen.
+(4) Die Richterin oder der Richter darf Ehrengeschenke entgegennehmen. Sie oder er hat die Dienstbehörde unverzüglich davon in Kenntnis zu setzen. Diese hat das Ehrengeschenk als Bundesvermögen zu erfassen. Die eingegangenen Ehrengeschenke sind unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu veräußern oder sonst zu verwerten. Ihr Erlös ist zu vereinnahmen und für Wohlfahrtszwecke zugunsten der Bediensteten oder sonstiger karitativer Zwecke zu verwenden. Die näheren Bestimmungen darüber sind innerhalb jedes Ressorts durch Verordnung zu erlassen.
 (5) Ehrengeschenke von geringfügigem oder lediglich symbolischem Wert können der Richterin oder dem Richter zur persönlichen Nutzung überlassen werden.
+(6) Ein Vorteil, der einer Richterin oder einem Richter im Rahmen einer Veranstaltung gewährt wird, an deren Teilnahme ein dienstlich oder sonst sachlich gerechtfertigtes Interesse besteht, darf von ihr oder ihm angenommen werden, wenn dieser Vorteil
+- 1. grundsätzlich allen Teilnehmenden im Rahmen dieser Veranstaltung gewährt wird,
+- 2. dem üblichen Standard vergleichbarer Veranstaltungen entspricht,
+- 3. einen inhaltlichen Bezug zu dieser Veranstaltung hat und
+- 4. abgesehen von Z 3 in keinem Konnex zu einem konkreten, gegenwärtigen oder zukünftigen Amtsgeschäft steht.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40048379","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -1112,7 +1117,7 @@ Eine teilweise Dienstfreistellung ist unzulässig.
 Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages des Richters gemäß § 22 GehG ändert sich der Prozentsatz des Deckungsbeitrages im gleichen Ausmaß.
 
 ## § 75e
-<!-- {"label":"§ 75e","id":"NOR40185739","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 75e","id":"NOR40206052","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Familienhospizfreistellung**
 § 75e. (1) Dem Richter ist auf sein Ansuchen die zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des § 75c Abs. 2 sowie eines Schwiegerkindes oder von Schwiegereltern, Wahl- oder Pflegeeltern oder von Kindern der Person, mit der der Richter in Lebensgemeinschaft lebt für einen bestimmten, drei Monate nicht übersteigenden Zeitraum erforderliche
@@ -1120,7 +1125,7 @@ Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu en
 - 2. gänzliche Dienstfreistellung gegen Entfall der Bezüge
 zu gewähren. Auf die Ermäßigung des regelmäßigen Dienstes ist § 76c Abs. 1 bis 3 und auf die gänzliche Dienstfreistellung ist § 76c Abs. 1 und 2 sinngemäß anzuwenden. Dem Richter ist auf sein Ansuchen eine Verlängerung der Maßnahme zu gewähren, wobei die Gesamtdauer der Maßnahmen pro Anlassfall sechs Monate nicht überschreiten darf.
 (2) Der Richter hat sowohl den Grund für die Maßnahme und deren Verlängerung als auch das Angehörigenverhältnis glaubhaft zu machen. Auf Verlangen des Dienstgebers ist eine schriftliche Bescheinigung über das Angehörigenverhältnis vorzulegen.
-(3) Die Abs. 1 und 2 sind auch bei der Betreuung von im gemeinsamen Haushalt lebenden schwersterkrankten Kindern (einschließlich Wahl-, Pflege- oder Stiefkindern oder leiblichen Kindern der Person, mit der der Richter in Lebensgemeinschaft lebt) des Richters anzuwenden. Abweichend von Abs. 1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum gewährt werden; bei einer Verlängerung darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten.
+(3) Die Abs. 1 und 2 sind auch bei der Betreuung von im gemeinsamen Haushalt lebenden schwersterkrankten Kindern (einschließlich Wahl-, Pflege- oder Stiefkindern oder leiblichen Kindern der Person, mit der der Richter in Lebensgemeinschaft lebt) des Richters anzuwenden. Abweichend von Abs. 1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum gewährt werden; bei einer Verlängerung darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten. Wurde die Maßnahme bereits voll ausgeschöpft, kann diese höchstens zweimal in der Dauer von jeweils höchstens neun Monaten verlangt werden, wenn die Maßnahme anlässlich einer weiteren medizinisch notwendigen Therapie für das schwersterkrankte Kind erfolgen soll.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 147/2013)
 
 ## § 75f
@@ -1327,12 +1332,23 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 **Versetzung in den Ruhestand von Amts wegen**
 § 88. Der Richter ist in den Ruhestand zu versetzen, wenn seine Gesamtbeurteilung für zwei aufeinander folgende Kalenderjahre auf nicht entsprechend lautet.
 
+## § 88a
+<!-- {"label":"§ 88a","id":"NOR40206074","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+
+**Versetzung in den Ruhestand durch Erklärung bei Vorliegen von Schwerarbeitszeiten („Schwerarbeitspension“)**
+§ 88a. (1) Die Richterin oder der Richter kann durch schriftliche Erklärung, aus dem Dienststand ausscheiden zu wollen, ihre oder seine Versetzung in den Ruhestand bewirken, wenn sie oder er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine nach dem vollendeten 18. Lebensjahr zurückgelegte ruhegenussfähige Gesamtdienstzeit („pensionswirksame Zeit“) von 504 Monaten aufweist, davon mindestens 120 Schwerarbeitsmonate innerhalb der letzten 240 Kalendermonate vor dem Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand. Die Versetzung in den Ruhestand kann frühestens mit Ablauf des Monats in Anspruch genommen werden, in dem das 60. Lebensjahr vollendet wird. Richterinnen oder Richtern, die die Anspruchsvoraussetzungen zum Zeitpunkt der Vollendung des 60. Lebensjahres oder danach erfüllen, bleiben diese auch bei einer späteren Ruhestandsversetzung gewahrt.
+(2) Ein Schwerarbeitsmonat ist jeder Kalendermonat, in dem mindestens 15 Tage Schwerarbeit nach der Verordnung der Bundesregierung über besonders belastende Berufstätigkeiten, BGBl. II Nr. 105/2006, vorliegen.
+(3) Richterinnen oder Richter des Dienststandes, die ihr 57. Lebensjahr vollendet haben, können eine bescheidmäßige Feststellung der Anzahl ihrer Schwerarbeitsmonate zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen. Dieses Antragsrecht wird mit Rechtskraft der Feststellung konsumiert.
+(4) Die Versetzung in den Ruhestand wird mit Ablauf des Monats wirksam, den die Richterin oder der Richter bestimmt, frühestens jedoch mit Ablauf des zweiten Monats, der der Abgabe der Erklärung folgt. Hat sie oder er keinen oder einen früheren Zeitpunkt bestimmt, so wird die Versetzung in den Ruhestand ebenfalls mit Ablauf des zweiten Monats wirksam, der der Abgabe der Erklärung folgt. Wurde die Anzahl der Schwerarbeitsmonate noch nicht gemäß Abs. 3 festgestellt, wird die Versetzung in den Ruhestand erst mit Ablauf des sechsten Monats wirksam, der der Abgabe der Erklärung folgt.
+(5) Während einer (einstweiligen) Suspendierung kann eine Erklärung nach Abs. 1 nicht wirksam werden. In diesem Fall wird die Erklärung frühestens mit Ablauf des Monats wirksam, in dem die (einstweilige) Suspendierung geendet hat.
+(6) Die Erklärung nach Abs. 1 kann frühestens zwölf Monate vor dem beabsichtigten Wirksamkeitstermin der Ruhestandsversetzung abgegeben und bis spätestens drei Monate vor ihrem Wirksamwerden widerrufen werden. Ein späterer Widerruf wird nur wirksam, wenn die Dienstbehörde ausdrücklich zugestimmt hat. Während einer (einstweiligen) Suspendierung kann jedoch die Richterin oder der Richter die Erklärung nach Abs. 1 jederzeit widerrufen.
+
 ## § 89a
-<!-- {"label":"§ 89a","id":"NOR40145671","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 89a","id":"NOR40206055","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Ärztliche Untersuchung und Wirksamkeit der Versetzung in den Ruhestand**
 § 89a. (1) Bei der Versetzung in den Ruhestand wegen Dienstunfähigkeit ist – soweit die Beurteilung eines Rechtsbegriffes von der Beantwortung von Fragen abhängt, die in das Gebiet ärztlichen oder berufskundlichen Fachwissens fallen – von der Versicherungsanstalt öffentlich Bediensteter Befund und Gutachten zu erstatten.
-(2) Die Versetzung in den Ruhestand wird mit Ablauf des Monates, in dem der Bescheid oder das Erkenntnis rechtskräftig wird, oder mit Ablauf des darin festgesetzten späteren Monatsletzten wirksam.
+(2) Die Versetzung in den Ruhestand wird mit Ablauf jenes Monats wirksam, in dem sie rechtskräftig wird.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12105238","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
@@ -1929,7 +1945,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 § 166c. Im Zeitpunkt des In-Kraft-Tretens dieser Bestimmung aufrechte Sonderurlaube, welche nach § 74 für eine drei Monate übersteigende Dauer gewährt wurden, enden spätestens mit Ablauf des 31. August 2002. Danach wirksam werdende, nach § 74 für eine drei Monate übersteigende Dauer gewährte Sonderurlaube enden jedenfalls mit Ablauf der Dauer von drei Monaten.
 
 ## § 166d
-<!-- {"label":"§ 166d","id":"NOR40185748","since":"2017-09-02","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 166d","id":"NOR40206058","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001**
 **Versetzung in den Ruhestand von vor 1954 geborenen Richterinnen und Richtern mit langer beitragsgedeckter Gesamtdienstzeit**
@@ -1938,7 +1954,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 - 1. die ruhegenussfähige Bundesdienstzeit gemäß § 6 Abs. 2 des Pensionsgesetzes 1965, wobei Teilbeschäftigungszeiten immer voll zu zählen sind,
 - 2. bedingt oder unbedingt angerechnete Ruhegenussvordienstzeiten, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die die Richterin oder der Richter einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
 - 2a. bei Richterinnen und Richtern, auf die § 1 Abs. 14 Pensionsgesetz 1965 anzuwenden ist: Zeiten, für die ein Überweisungsbetrag nach § 308 ASVG, nach § 172 GSVG oder nach § 164 BSVG in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist, oder für die die Richterin oder der Richter einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
-- 3. Zeiten des Präsenz- oder Zivildienstes bis zum Höchstausmaß von 30 Monaten,
+- 3. Zeiten des Präsenz- oder Zivildienstes,
 - 4. Zeiten der Kindererziehung im Sinne der §§ 8 Abs. 1 Z 2 lit. g bzw. 227a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3 sowie 5 und 6 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Bundesdienstzeit zählende Zeiten einer Karenz nach dem MSchG oder dem VKG oder entsprechenden Bestimmungen,
 - 5. Zeiten mit Anspruch auf Wochengeld (§ 227 Abs. 1 Z 3 ASVG),
 - 6. Zeiten eines Krankengeldbezuges (§ 227 Abs. 1 Z 6 ASVG) sowie
@@ -1971,7 +1987,7 @@ Diese Beträge erhöhen sich für Richterinnen und Richter, die den Antrag auf N
 § 166g. § 75a Abs. 2 Z 2 lit. e gilt nur für am 1. Jänner 2005 noch nicht beendete und nach dem 31. Dezember 2004 neu angetretene Karenzurlaube.
 
 ## § 166h
-<!-- {"label":"§ 166h","id":"NOR40220265","since":"2017-09-02","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 166h","id":"NOR40220255","since":"2018-08-15","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Versetzung in den Ruhestand von nach 1953 geborenen Richterinnen und Richtern mit langer beitragsgedeckter Gesamtdienstzeit**
 § 166h. (1) Nach dem 31. Dezember 1953 geborene Richterinnen und Richter können durch schriftliche Erklärung, aus dem Dienststand ausscheiden zu wollen, ihre Versetzung in den Ruhestand frühestens mit Ablauf des Monats bewirken, in dem sie das 62. Lebensjahr vollenden, wenn sie zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 42 Jahren aufweisen. § 87a Abs. 2 ist sinngemäß anzuwenden.
@@ -2617,7 +2633,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40202244","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 212","id":"NOR40206072","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2796,6 +2812,10 @@ anzuwenden und
 - 2. § 2 Abs. 1a, § 3 Abs. 1, 2 und 4, § 66 Abs. 1 und 12, § 67, § 68, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1 und 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Jänner 2017.
 (69) § 66 Abs. 1 und 12, § 67, § 68, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1 und 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2017 treten mit 1. Jänner 2018 in Kraft.
 (70) § 3 Abs. 1 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft; gleichzeitig tritt Art. VI außer Kraft.
+(71) In der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten in Kraft:
+- 1. § 72 Abs. 3 mit 1. Jänner 2018,
+- 2. § 3 Abs. 2, § 9 Abs. 3 und 4, § 18 Abs. 1, § 20 Abs. 1, § 25 Abs. 4, § 26 Abs. 3, § 30 Abs. 2 und 3, § 31 Abs. 3, § 32 Abs. 1 bis 4 und 7, § 45 Abs. 2 Z 2 und 3, § 46a Abs. 8, § 49 Abs. 9, § 50 Abs. 4, § 70 Abs. 5, § 78, § 85 Abs. 3, § 91 Abs. 3, § 112 Abs. 4, § 175 Abs. 3, § 177 Abs. 2 und 3, § 178 Abs. 3, § 179 Abs. 2, § 180 Abs. 1 bis 4, § 181 Abs. 1, § 182 Abs. 2 und Abs. 6 Z 1, § 185 Abs. 1, § 186 Abs. 6, § 203 Abs. 2 Z 3 und Abs. 4, die Überschrift zu § 205, § 205 Abs. 1, 4 und 6, § 207 Abs. 2 und 3 sowie § 213 Abs. 1 und 2 mit 8. Jänner 2018,
+- 3. § 59 samt Überschrift, § 75e Abs. 3, § 88a samt Überschrift, § 89a Abs. 2, § 166d Abs. 2 Z 3 und § 166h Abs. 2 Z 3 mit dem der Kundmachung folgenden Tag.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
