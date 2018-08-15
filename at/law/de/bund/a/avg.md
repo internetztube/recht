@@ -98,7 +98,7 @@ language_status: "official"
 § 12. Die Vorschriften dieses Bundesgesetzes über die Beteiligten sind auch auf deren gesetzliche Vertreter und Bevollmächtigte zu beziehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40132475","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
+<!-- {"label":"§ 13","id":"NOR40205604","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **3. Abschnitt: Verkehr zwischen Behörden und Beteiligten**
 **Anbringen**
@@ -109,7 +109,7 @@ language_status: "official"
 (5) Die Behörde ist nur während der Amtsstunden verpflichtet, schriftliche Anbringen entgegenzunehmen oder Empfangsgeräte empfangsbereit zu halten, und, außer bei Gefahr im Verzug, nur während der für den Parteienverkehr bestimmten Zeit verpflichtet, mündliche oder telefonische Anbringen entgegenzunehmen. Die Amtsstunden und die für den Parteienverkehr bestimmte Zeit sind im Internet und an der Amtstafel bekanntzumachen.
 (6) Die Behörde ist nicht verpflichtet, Anbringen, die sich auf keine bestimmte Angelegenheit beziehen, in Behandlung zu nehmen.
 (7) Anbringen können in jeder Lage des Verfahrens zurückgezogen werden.
-(8) Der verfahrenseinleitende Antrag kann in jeder Lage des Verfahrens geändert werden. Durch die Antragsänderung darf die Sache ihrem Wesen nach nicht geändert und die sachliche und örtliche Zuständigkeit nicht berührt werden.
+(8) Der verfahrenseinleitende Antrag kann in jeder Lage des Verfahrens bis zu einer allfälligen Schließung des Ermittlungsverfahrens (§ 39 Abs. 3) geändert werden. Durch die Antragsänderung darf die Sache ihrem Wesen nach nicht geändert und die sachliche und örtliche Zuständigkeit nicht berührt werden.
 (9) (Anm.: aufgehoben durch BGBl. I Nr. 10/2004)
 
 ## § 13a
@@ -280,7 +280,7 @@ language_status: "official"
 § 36. Die Ordnungs- und Mutwillensstrafen fließen der Gebietskörperschaft zu, die den Aufwand der Behörde zu tragen hat. Die Bestimmungen des Verwaltungsstrafgesetzes über den Strafvollzug sind sinngemäß anzuwenden.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40112951","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 36a","id":"NOR40205605","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **7. Abschnitt: Begriffsbestimmungen**
 **Angehörige**
@@ -291,8 +291,8 @@ language_status: "official"
 - 4. die Wahleltern und Wahlkinder und die Pflegeeltern und Pflegekinder,
 - 5. Personen, die miteinander in Lebensgemeinschaft leben, sowie Kinder und Enkel einer dieser Personen im Verhältnis zur anderen Person sowie
 - 6. der eingetragene Partner.
-(2) Die durch eine Ehe begründete Eigenschaft einer Person als Angehöriger bleibt aufrecht, auch wenn die Ehe nicht mehr besteht.
-(3) Abs. 1 Z 3 gilt für eingetragene Partner sinngemäß. Die durch eine eingetragene Partnerschaft begründete Eigenschaft einer Person als Angehöriger bleibt aufrecht, auch wenn die eingetragene Partnerschaft nicht mehr besteht.
+(2) Abs. 1 Z 3 gilt für eingetragene Partner sinngemäß.
+(3) Die durch eine Ehe, Lebensgemeinschaft oder eingetragene Partnerschaft begründete Eigenschaft einer Person als Angehöriger bleibt aufrecht, auch wenn die Ehe, die Lebensgemeinschaft oder die eingetragene Partnerschaft nicht mehr besteht.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12066794","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
@@ -314,12 +314,15 @@ language_status: "official"
 (2) Erachtet die Behörde die noch nicht ergangene Vorabentscheidung für ihre Entscheidung in der Sache als nicht mehr erforderlich, so hat sie ihren Antrag unverzüglich zurückzuziehen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40029414","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 39","id":"NOR40205606","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 § 39. (1) Für die Durchführung des Ermittlungsverfahrens sind die Verwaltungsvorschriften maßgebend.
 (2) Soweit die Verwaltungsvorschriften hierüber keine Anordnungen enthalten, hat die Behörde von Amts wegen vorzugehen und unter Beobachtung der in diesem Teil enthaltenen Vorschriften den Gang des Ermittlungsverfahrens zu bestimmen. Sie kann insbesondere von Amts wegen oder auf Antrag eine mündliche Verhandlung durchführen und mehrere Verwaltungssachen zur gemeinsamen Verhandlung und Entscheidung verbinden oder sie wieder trennen. Die Behörde hat sich bei allen diesen Verfahrensanordnungen von Rücksichten auf möglichste Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis leiten zu lassen.
-(2a) Sind nach den Verwaltungsvorschriften für ein Vorhaben mehrere Bewilligungen, Genehmigungen oder bescheidmäßige Feststellungen erforderlich und werden diese unter einem beantragt, so hat die Behörde die Verfahren zur gemeinsamen Verhandlung und Entscheidung zu verbinden und mit den von anderen Behörden geführten Verfahren zu koordinieren. Eine getrennte Verfahrensführung ist zulässig, wenn diese im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
-(3) Wenn die Sache zur Entscheidung reif ist, kann die Behörde das Ermittlungsverfahren für geschlossen erklären. Neue Tatsachen und Beweismittel sind von der Behörde nur zu berücksichtigen, wenn sie allein oder in Verbindung mit dem sonstigen Ergebnis des Verfahrens eine anderslautende Entscheidung der Sache herbeiführen könnten.
+(2a) Jede Partei hat ihr Vorbringen so rechtzeitig und vollständig zu erstatten, dass das Verfahren möglichst rasch durchgeführt werden kann (Verfahrensförderungspflicht).
+(2b) Sind nach den Verwaltungsvorschriften für ein Vorhaben mehrere Bewilligungen, Genehmigungen oder bescheidmäßige Feststellungen erforderlich und werden diese unter einem beantragt, so hat die Behörde die Verfahren zur gemeinsamen Verhandlung und Entscheidung zu verbinden und mit den von anderen Behörden geführten Verfahren zu koordinieren. Eine getrennte Verfahrensführung ist zulässig, wenn diese im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
+(3) Wenn die Sache zur Entscheidung reif ist, kann die Behörde das Ermittlungsverfahren durch Verfahrensanordnung für geschlossen erklären. Die Erklärung hat nach Möglichkeit in der mündlichen Verhandlung, in allen anderen Fällen schriftlich zu ergehen.
+(4) Das Ermittlungsverfahren ist auf Antrag fortzusetzen, wenn eine Partei glaubhaft macht, dass Tatsachen oder Beweismittel ohne ihr Verschulden nicht geltend gemacht werden konnten und allein oder in Verbindung mit dem sonstigen Ergebnis des Ermittlungsverfahrens voraussichtlich einen im Hauptinhalt des Spruches anders lautenden Bescheid herbeiführen würden. Die Entscheidung über den Antrag erfolgt durch Verfahrensanordnung. Die Behörde kann das Ermittlungsverfahren jederzeit von Amts wegen fortsetzen.
+(5) Soweit in den Verwaltungsvorschriften nicht anderes bestimmt ist, gilt das Ermittlungsverfahren als nicht geschlossen, wenn der Bescheid nicht binnen acht Wochen ab jenem Zeitpunkt, zu dem erstmals einer Partei gegenüber das Ermittlungsverfahren für geschlossen erklärt worden ist, gegenüber einer Partei erlassen wird.
 
 ## § 39a
 <!-- {"label":"§ 39a","id":"NOR40095827","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
@@ -329,17 +332,17 @@ language_status: "official"
 (2) Als Dolmetscher im Sinne dieses Bundesgesetzes gelten auch die Übersetzer.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40029415","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 40","id":"NOR40205607","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Mündliche Verhandlung**
-§ 40. (1) Mündliche Verhandlungen sind unter Zuziehung aller bekannten Beteiligten sowie der erforderlichen Zeugen und Sachverständigen vorzunehmen und, sofern sie mit einem Augenschein verbunden sind, womöglich an Ort und Stelle, sonst am Sitz der Behörde oder an dem Ort abzuhalten, der nach der Sachlage am zweckmäßigsten erscheint. Bei der Auswahl des Verhandlungsortes ist, sofern die mündliche Verhandlung nicht mit einem Augenschein verbunden ist, darauf zu achten, daß dieser für körperbehinderte Beteiligte gefahrlos und tunlichst ohne fremde Hilfe zugänglich ist. In verbundenen Verfahren (§ 39 Abs. 2a) abzuhaltende mündliche Verhandlungen sind von der Behörde tunlichst gemeinsam durchzuführen.
+§ 40. (1) Mündliche Verhandlungen sind unter Zuziehung aller bekannten Beteiligten sowie der erforderlichen Zeugen und Sachverständigen vorzunehmen und, sofern sie mit einem Augenschein verbunden sind, womöglich an Ort und Stelle, sonst am Sitz der Behörde oder an dem Ort abzuhalten, der nach der Sachlage am zweckmäßigsten erscheint. Bei der Auswahl des Verhandlungsortes ist, sofern die mündliche Verhandlung nicht mit einem Augenschein verbunden ist, darauf zu achten, daß dieser für körperbehinderte Beteiligte gefahrlos und tunlichst ohne fremde Hilfe zugänglich ist. In verbundenen Verfahren (§ 39 Abs. 2b) abzuhaltende mündliche Verhandlungen sind von der Behörde tunlichst gemeinsam durchzuführen.
 (2) Die Behörde hat darüber zu wachen, daß die Vornahme eines Augenscheins nicht zur Verletzung eines Kunst-, Betriebs- oder Geschäftsgeheimnisses mißbraucht werde.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40148219","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 41","id":"NOR40205608","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 § 41. (1) Die Anberaumung einer mündlichen Verhandlung hat durch persönliche Verständigung der bekannten Beteiligten zu erfolgen. Wenn noch andere Personen als Beteiligte in Betracht kommen, ist die Verhandlung überdies an der Amtstafel der Gemeinde, durch Verlautbarung in der für amtliche Kundmachungen der Behörde bestimmten Zeitung oder durch Verlautbarung im elektronischen Amtsblatt der Behörde kundzumachen.
-(2) Die Verhandlung ist so anzuberaumen, daß die Teilnehmer rechtzeitig und vorbereitet erscheinen können. Die Verständigung (Kundmachung) über die Anberaumung der Verhandlung hat die für Ladungen vorgeschriebenen Angaben einschließlich des Hinweises auf die gemäß § 42 eintretenden Folgen zu enthalten. Falls für Zwecke der Verhandlung Pläne oder sonstige Behelfe zur Einsicht der Beteiligten aufzulegen sind, ist dies bei der Anberaumung der Verhandlung unter Angabe von Zeit und Ort der Einsichtnahme bekanntzugeben.
+(2) Die Verhandlung ist so anzuberaumen, dass die Teilnehmer rechtzeitig und vorbereitet erscheinen können. Die Verständigung (Kundmachung) über die Anberaumung der Verhandlung hat die für Ladungen vorgeschriebenen Angaben einschließlich des Hinweises auf die gemäß § 42 eintretenden Folgen zu enthalten. Sie kann unter Hinweis auf die gemäß § 39 Abs. 4 eintretenden Folgen die Aufforderung an die Parteien enthalten, binnen einer angemessenen, vier Wochen möglichst nicht übersteigenden Frist alle ihnen bekannten Tatsachen und Beweismittel geltend zu machen. Falls für Zwecke der Verhandlung Pläne oder sonstige Behelfe zur Einsicht der Beteiligten aufzulegen sind, ist dies bei der Anberaumung der Verhandlung unter Angabe von Zeit und Ort der Einsichtnahme bekanntzugeben.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40148220","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -469,6 +472,12 @@ language_status: "official"
 **Vernehmung von Beteiligten**
 § 51. Die §§ 48 und 49 sind auch auf die Vernehmung von Beteiligten zum Zweck der Beweisführung anzuwenden, doch gilt der Weigerungsgrund des § 49 Abs. 1 Z 1 wegen Gefahr eines Vermögensnachteils nicht.
 
+## § 51a
+<!-- {"label":"§ 51a","id":"NOR40205612","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
+
+**Audiovisuelle Vernehmungen**
+§ 51a. Nach Maßgabe der technischen Möglichkeiten kann eine Vernehmung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchgeführt werden, es sei denn, das persönliche Erscheinen vor der Behörde ist unter Berücksichtigung der Verfahrensökonomie zweckmäßiger oder aus besonderen Gründen erforderlich.
+
 ## § 52
 <!-- {"label":"§ 52","id":"NOR12064988","since":"1998-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
@@ -535,9 +544,9 @@ language_status: "official"
 (3) Im übrigen gilt auch für Bescheide § 18 Abs. 4.
 
 ## § 58a
-<!-- {"label":"§ 58a","id":"NOR40029416","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 58a","id":"NOR40205610","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
 
-§ 58a. In verbundenen Verfahren (§ 39 Abs. 2a) hat die Behörde über die nach den Verwaltungsvorschriften erforderlichen Bewilligungen oder Genehmigungen in einem Bescheid zu entscheiden. Der Spruch des Bescheides ist nach den jeweils angewendeten Verwaltungsvorschriften in Spruchpunkte zu gliedern. Die Behörde kann über einzelne oder mehrere Bewilligungen oder Genehmigungen gesondert absprechen, wenn dies zweckmäßig erscheint.
+§ 58a. In verbundenen Verfahren (§ 39 Abs. 2b) hat die Behörde über die nach den Verwaltungsvorschriften erforderlichen Bewilligungen oder Genehmigungen in einem Bescheid zu entscheiden. Der Spruch des Bescheides ist nach den jeweils angewendeten Verwaltungsvorschriften in Spruchpunkte zu gliedern. Die Behörde kann über einzelne oder mehrere Bewilligungen oder Genehmigungen gesondert absprechen, wenn dies zweckmäßig erscheint.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12066814","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
@@ -669,10 +678,10 @@ language_status: "official"
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 33/2013)
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40148234","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 73","id":"NOR40205611","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **3. Abschnitt: Entscheidungspflicht**
-§ 73. (1) Die Behörden sind verpflichtet, wenn in den Verwaltungsvorschriften nicht anderes bestimmt ist, über Anträge von Parteien (§ 8) und Berufungen ohne unnötigen Aufschub, spätestens aber sechs Monate nach deren Einlangen den Bescheid zu erlassen. Sofern sich in verbundenen Verfahren (§ 39 Abs. 2a) aus den anzuwendenden Rechtsvorschriften unterschiedliche Entscheidungsfristen ergeben, ist die zuletzt ablaufende maßgeblich.
+§ 73. (1) Die Behörden sind verpflichtet, wenn in den Verwaltungsvorschriften nicht anderes bestimmt ist, über Anträge von Parteien (§ 8) und Berufungen ohne unnötigen Aufschub, spätestens aber sechs Monate nach deren Einlangen den Bescheid zu erlassen. Sofern sich in verbundenen Verfahren (§ 39 Abs. 2b) aus den anzuwendenden Rechtsvorschriften unterschiedliche Entscheidungsfristen ergeben, ist die zuletzt ablaufende maßgeblich.
 (2) Wird ein Bescheid, gegen den Berufung erhoben werden kann, nicht innerhalb der Entscheidungsfrist erlassen, so geht auf schriftlichen Antrag der Partei die Zuständigkeit zur Entscheidung auf die Berufungsbehörde über (Devolutionsantrag). Der Devolutionsantrag ist bei der Berufungsbehörde einzubringen. Er ist abzuweisen, wenn die Verzögerung nicht auf ein überwiegendes Verschulden der Behörde zurückzuführen ist.
 (3) Für die Berufungsbehörde beginnt die Entscheidungsfrist mit dem Tag des Einlangens des Devolutionsantrages zu laufen.
 
@@ -753,7 +762,7 @@ language_status: "official"
 § 81. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40154653","since":"2013-08-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 82","id":"NOR40206167","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Inkrafttreten**
 § 82. (1) § 78 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 866/1992 tritt mit 1. Jänner 1993 in Kraft.

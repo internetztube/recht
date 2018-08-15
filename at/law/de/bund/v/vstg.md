@@ -169,11 +169,11 @@ erlitten hat.
 (2) Hat jemand durch mehrere selbstständige Taten mehrere Verwaltungsübertretungen begangen oder fällt eine Tat unter mehrere einander nicht ausschließende Strafdrohungen, so sind die Strafen nebeneinander zu verhängen. Dasselbe gilt bei einem Zusammentreffen von Verwaltungsübertretungen mit anderen von einer Verwaltungsbehörde zu ahndenden strafbaren Handlungen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40147708","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 24","id":"NOR40205629","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **II. Teil: Verwaltungsstrafverfahren**
 **1. Abschnitt: Allgemeine Bestimmungen**
-§ 24. Soweit sich aus diesem Bundesgesetz nicht anderes ergibt, gilt das AVG auch im Verwaltungsstrafverfahren. Die §§ 2, 3, 4, 11, 12, 13 Abs. 8, 14 Abs. 3 zweiter Satz, 37 zweiter Satz, 39 Abs. 3, 41, 42, 44a bis 44g, 51, 57, 68 Abs. 2 und 3, 75 und 78 bis 82 AVG sind im Verwaltungsstrafverfahren nicht anzuwenden.
+§ 24. Soweit sich aus diesem Bundesgesetz nicht anderes ergibt, gilt das AVG auch im Verwaltungsstrafverfahren. Die §§ 2, 3, 4, 11, 12, 13 Abs. 8, 14 Abs. 3 zweiter Satz, 37 zweiter Satz, § 39 Abs. 3 bis 5, 41, 42, 44a bis 44g, 51, 57, 68 Abs. 2 und 3, 75 und 78 bis 82 AVG sind im Verwaltungsstrafverfahren nicht anzuwenden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40147709","since":"2013-07-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -253,20 +253,36 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (2) Verfolgungshandlung ist jede von einer Behörde gegen eine bestimmte Person als Beschuldigten gerichtete Amtshandlung (Ladung, Vorführungsbefehl, Vernehmung, Ersuchen um Vernehmung, Strafverfügung u. dgl.), und zwar auch dann, wenn die Behörde zu dieser Amtshandlung nicht zuständig war, die Amtshandlung ihr Ziel nicht erreicht oder der Beschuldigte davon keine Kenntnis erlangt hat.
 (3) Eine Verfolgungshandlung, die gegen einen zur Vertretung nach außen Berufenen (§ 9 Abs. 1) gerichtet ist, gilt auch als Verfolgungshandlung gegen die anderen zur Vertretung nach außen Berufenen und die verantwortlichen Beauftragten. Eine Verfolgungshandlung, die gegen den Unternehmer (§ 9 Abs. 3) gerichtet ist, gilt auch als Verfolgungshandlung gegen die verantwortlichen Beauftragten.
 
-## § 33
-<!-- {"label":"§ 33","id":"NOR40191002","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR40205662","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
 
+**Verteidiger**
+§ 32a. Beschuldigte haben in jeder Lage des Verfahrens das Recht, mit einem Verteidiger Kontakt aufzunehmen, ihn zu bevollmächtigen und sich mit ihm zu besprechen, ohne dabei überwacht zu werden. Als Verteidiger sind die in § 48 Abs. 1 Z 5 der Strafprozeßordnung 1975 – StPO, BGBl. Nr. 631/1975, genannten Personen zugelassen.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40205635","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
+
+**Vernehmung**
 § 33. (1) Jeder Beschuldigte ist bei Beginn seiner ersten Vernehmung über den Vornamen und den Familiennamen, Tag und Ort der Geburt, die Staatsangehörigkeit, den Personenstand, die Beschäftigung und den Wohnort sowie über die Einkommens- und Vermögensverhältnisse und allfällige Sorgepflichten zu befragen. Sind die Angaben darüber schon in den Akten enthalten, so sind sie dem Beschuldigten zur Anerkennung oder Richtigstellung vorzuhalten.
-(2) Der Beschuldigte kann zur Beantwortung der an ihn gestellten Fragen nicht gezwungen werden.
-(3) Eine Mutwillensstrafe darf gegen ihn nicht verhängt werden.
+(2) Der Beschuldigte ist, erforderlichenfalls unter Beiziehung eines Dolmetschers, in einer für ihn verständlichen Sprache über die gegen ihn erhobenen Anschuldigungen, über das Recht, sich zur Sache zu äußern oder nicht auszusagen, und über das Recht auf Beiziehung eines Verteidigers zu belehren. Der Umstand der Belehrung sowie der Verzicht auf Beiziehung eines Verteidigers sind schriftlich festzuhalten.
+(3) Der Beschuldigte darf zur Beantwortung der an ihn gestellten Fragen nicht gezwungen werden. Er darf nicht durch Zwangsmittel, Drohungen, Versprechungen oder Vorspiegelungen zu Äußerungen genötigt oder bewogen werden. Die Stellung von Fragen, in welchen eine nicht zugestandene Tatsache als bereits zugestanden angenommen wird, ist nicht zulässig. Fragen, wodurch Umstände vorgehalten werden, die erst durch die Antwort festgestellt werden sollen, dürfen erst dann gestellt werden, wenn der Befragte nicht in anderer Weise zu einer Erklärung über dieselben geführt werden konnte; die Fragen sind in solchen Fällen wörtlich in die Niederschrift aufzunehmen. Der Beschuldigte darf nicht durch Zwangsstrafen zur Herausgabe von Tatgegenständen und Beweismitteln verhalten werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40147718","since":"2013-07-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 34","id":"NOR40205636","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
 
+**Vorläufiges Absehen von der Einleitung oder Fortführung des Strafverfahrens**
 § 34. Die Behörde kann von der Einleitung oder Fortführung des Strafverfahrens vorläufig absehen, solange
 - 1. die Strafverfolgung voraussichtlich nicht möglich ist oder
 - 2. die Strafverfolgung voraussichtlich einen Aufwand verursachen würde, der gemessen an der Bedeutung des strafrechtlich geschützten Rechtsgutes und der Intensität seiner Beeinträchtigung durch die Tat unverhältnismäßig wäre.
 Bei einer wesentlichen Änderung der für diese Beurteilung maßgeblichen Umstände ist das Strafverfahren einzuleiten oder fortzuführen.
+
+## § 34a
+<!-- {"label":"§ 34a","id":"NOR40205664","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
+
+**Information der Medien**
+§ 34a. (1) Den Behörden obliegt die Information der Medien (§ 1 des Mediengesetzes – MedienG, BGBl. Nr. 314/1981) über die von ihnen geführten Ermittlungsverfahren nach Maßgabe der nachstehenden Absätze unter Berücksichtigung des Interesses der Öffentlichkeit an sachlicher Information über Verfahren von öffentlicher Bedeutung.
+(2) Eine Information der Medien ist nur zulässig, wenn durch ihren Zeitpunkt und Inhalt die Persönlichkeitsrechte der betroffenen Personen, der Grundsatz der Unschuldsvermutung sowie der Anspruch auf ein faires Verfahren nicht verletzt werden.
+(3) Auskünfte sind nicht zu erteilen, soweit schutzwürdige Geheimhaltungsinteressen entgegenstehen oder wenn durch die Auskunft der Zweck des Ermittlungsverfahrens gefährdet wäre.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12063119","since":"1991-02-01"} -->
@@ -279,12 +295,18 @@ Bei einer wesentlichen Änderung der für diese Beurteilung maßgeblichen Umstä
 - 3. der Betretene trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40132465","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
+<!-- {"label":"§ 36","id":"NOR40205637","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
 
-§ 36. (1) Jeder Festgenommene ist unverzüglich der nächsten sachlich zuständigen Behörde zu übergeben oder aber, wenn der Grund der Festnahme schon vorher wegfällt, freizulassen. Er ist ehestens, womöglich bei seiner Festnahme, in einer ihm verständlichen Sprache über die Gründe seiner Festnahme und die gegen ihn erhobenen Anschuldigungen zu unterrichten. Die Behörde hat den Angehaltenen unverzüglich zu vernehmen. Er darf keinesfalls länger als 24 Stunden angehalten werden.
+§ 36. (1) Jeder Festgenommene ist unverzüglich der nächsten sachlich zuständigen Behörde zu übergeben oder aber, wenn der Grund der Festnahme schon vorher wegfällt, freizulassen. Die Behörde hat den Angehaltenen unverzüglich zu vernehmen. Hat er von seinem Recht auf Beiziehung eines Verteidigers Gebrauch gemacht, so ist die Vernehmung bis zum Eintreffen des Verteidigers aufzuschieben, es sei denn, dass damit eine erhebliche Gefährdung der Ermittlungen oder eine Beeinträchtigung von Beweismitteln verbunden wäre; eine solche Beschränkung des Rechts auf Beiziehung eines Verteidigers ist schriftlich festzuhalten. Die Anhaltung darf keinesfalls länger als 24 Stunden dauern.
 (2) Bei der Festnahme und Anhaltung ist unter Achtung der Menschenwürde und mit möglichster Schonung der Person vorzugehen. Für die Anhaltung gilt § 53c Abs. 1 und 2 sinngemäß; das Erfordernis genügenden Tageslichtes kann jedoch entfallen, sofern ausreichende künstliche Beleuchtung vorhanden ist.
-(3) Dem Festgenommenen ist ohne unnötigen Aufschub zu gestatten, einen Angehörigen (§ 36a AVG) oder eine sonstige Person seines Vertrauens und einen Rechtsbeistand zu verständigen; über dieses Recht ist der Festgenommene zu belehren. Bestehen gegen eine Verständigung durch den Festgenommenen selbst Bedenken, so hat die Behörde die Verständigung vorzunehmen.
-(4) Der Angehaltene darf von Angehörigen (§ 36a AVG), von seinen Rechtsbeiständen sowie von den diplomatischen oder konsularischen Vertretern seines Heimatstaates besucht werden. Für den Brief- und Besuchsverkehr gilt § 53c Abs. 3 bis 5 sinngemäß.
+(3) Dem Festgenommenen ist ohne unnötigen Aufschub zu gestatten, einen Angehörigen (§ 36a AVG) oder eine sonstige Person seines Vertrauens zu verständigen und Kontakt mit einem Verteidiger aufzunehmen und diesen zu bevollmächtigen. Einem Festgenommenen, der nicht österreichischer Staatsbürger ist, ist ferner zu gestatten, die konsularische Vertretung seines Heimatstaates unverzüglich von der Festnahme zu verständigen und mit dieser Kontakt aufzunehmen. Bestehen gegen eine Verständigung durch den Festgenommenen selbst Bedenken, so hat die Behörde die Verständigung vorzunehmen.
+(4) Der Angehaltene darf von Angehörigen (§ 36a AVG), von seinem Verteidiger sowie von den konsularischen Vertretern seines Heimatstaates besucht werden. Für den Brief- und Besuchsverkehr gilt § 53c Abs. 3 bis 5 sinngemäß.
+
+## § 36a
+<!-- {"label":"§ 36a","id":"NOR40205667","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
+
+**Rechtsbelehrung**
+§ 36a. Der Beschuldigte ist sogleich oder unmittelbar nach seiner Festnahme schriftlich in einer für ihn verständlichen Sprache über die Gründe seiner Festnahme und die gegen ihn erhobenen Anschuldigungen, über sein Recht auf Akteneinsicht, über sonstige wesentliche Rechte im Verfahren (§ 33 Abs. 2, § 36 Abs. 1 letzter Satz, Abs. 3 erster und zweiter Satz) und darüber zu informieren, dass er berechtigt ist, Zugang zu dringender medizinischer Versorgung zu erhalten. Ist die schriftliche Belehrung in einer Sprache, die der Beschuldigte versteht, nicht verfügbar, so ist er mündlich unter Beiziehung eines Dolmetschers zu belehren und die schriftliche Übersetzung ist ihm nachzureichen. Der Umstand der Belehrung ist schriftlich festzuhalten.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40147720","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -333,11 +355,11 @@ Besondere Ermächtigungen in den Verwaltungsvorschriften bleiben unberührt. § 
 (6) Die Beschwerde beim Verwaltungsgericht gegen einen Bescheid gemäß Abs. 1 oder 3 hat keine aufschiebende Wirkung.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12063125","since":"1991-02-01"} -->
+<!-- {"label":"§ 40","id":"NOR40205641","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **3. Abschnitt: Ordentliches Verfahren**
 § 40. (1) Sieht die Behörde nicht schon auf Grund der Anzeige oder der darüber gepflogenen Erhebungen von der Verfolgung ab (§ 45), so hat sie dem Beschuldigten Gelegenheit zu geben, sich zu rechtfertigen.
-(2) Die Behörde kann den Beschuldigten zu diesem Zweck zur Vernehmung laden oder ihn auffordern, nach seiner Wahl entweder zu einem bestimmten Zeitpunkt zu seiner Vernehmung zu erscheinen oder sich bis zu diesem Zeitpunkt schriftlich zu rechtfertigen. Dabei ist der Beschuldigte auf sein Recht hinzuweisen, zur Vernehmung einen Rechtsbeistand seiner Wahl beizuziehen.
+(2) Die Behörde kann den Beschuldigten zu diesem Zweck zur Vernehmung laden oder ihn auffordern, nach seiner Wahl entweder zu einem bestimmten Zeitpunkt zu seiner Vernehmung zu erscheinen oder sich bis zu diesem Zeitpunkt schriftlich zu rechtfertigen. Dabei ist der Beschuldigte auf sein Recht hinzuweisen, zur Vernehmung einen Verteidiger seiner Wahl beizuziehen.
 (3) Hält sich der Beschuldigte nicht in der Gemeinde auf, in der die Behörde ihren Sitz hat, so kann sie die Vernehmung des Beschuldigten durch die Gemeinde seines Aufenthaltsortes veranlassen.
 
 ## § 41
@@ -357,26 +379,28 @@ Besondere Ermächtigungen in den Verwaltungsvorschriften bleiben unberührt. § 
 (2) Diese Aufforderung ist zu eigenen Handen zuzustellen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40147724","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 43","id":"NOR40205643","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 § 43. (1) Wird der Beschuldigte zur Vernehmung vor die erkennende Behörde geladen oder ihr vorgeführt, so ist das Strafverfahren in mündlicher Verhandlung durchzuführen und nach der Aufnahme der erforderlichen Beweise womöglich sogleich der Bescheid (Straferkenntnis oder Einstellung) zu verkünden.
 (2) Kann der Bescheid nicht sofort auf Grund der mündlichen Verhandlung erlassen werden, so ist dem Beschuldigten, der an der Verhandlung teilgenommen hat, sofern er nicht darauf verzichtet hat, vor der Erlassung des Straferkenntnisses Gelegenheit zu geben, sich zum Ergebnis der später vorgenommenen Erhebungen, wenn sie im Straferkenntnis berücksichtigt werden sollen, zu äußern.
 (3) Der Beschuldigte kann zur mündlichen Verhandlung eine an der Sache nicht beteiligte Person seines Vertrauens beiziehen.
+(4) Hat der Beschuldigte bei seiner Vernehmung einen Verteidiger beigezogen, so darf sich dieser an der Vernehmung beteiligen, indem er nach deren Abschluss oder nach thematisch zusammenhängenden Abschnitten ergänzende Fragen an den Beschuldigten richtet oder Erklärungen abgibt. Während der Vernehmung darf sich der Beschuldigte nicht mit dem Verteidiger über die Beantwortung einzelner Fragen beraten.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40191003","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 44","id":"NOR40205644","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 § 44. (1) Die Niederschrift über den Gang der mündlichen Verhandlung hat zu enthalten:
 - 1. die Behörde;
 - 2. den Vornamen und den Familiennamen, Tag und Ort der Geburt, die Staatsangehörigkeit, den Personenstand, die Beschäftigung und den Wohnort des Beschuldigten;
-- 3. die deutliche Bezeichnung der dem Beschuldigten zur Last gelegten Tat;
-- 4. die wesentlichen Aussagen der Zeugen und Sachverständigen und die sonstigen Beweisergebnisse;
-- 5. die Rechtfertigung oder das Geständnis des Beschuldigten;
-- 6. den Spruch;
-- 7. die Begründung (§ 60 AVG);
-- 8. die Rechtsmittelbelehrung;
-- 9. das Datum des Bescheides;
-- 10. das Datum der Verkündung.
+- 3. den Namen eines allfälligen Verteidigers des Beschuldigten;
+- 4. die deutliche Bezeichnung der dem Beschuldigten zur Last gelegten Tat;
+- 5. die wesentlichen Aussagen der Zeugen und Sachverständigen und die sonstigen Beweisergebnisse;
+- 6. die Rechtfertigung oder das Geständnis des Beschuldigten;
+- 7. den Spruch;
+- 8. die Begründung (§ 60 AVG);
+- 9. die Rechtsmittelbelehrung;
+- 10. das Datum des Bescheides;
+- 11. das Datum der Verkündung.
 (2) Alle Angaben in der Niederschrift sind mit möglichster Kürze abzufassen. Sind die in Abs. 1 Z 2 bis 5 bezeichneten Angaben bereits schriftlich in den Akten niedergelegt, so genügt in der Niederschrift ein kurzer Hinweis auf die bezüglichen Aktenstücke.
 (3) Von der Aufnahme der in Abs. 1 bezeichneten Niederschrift kann abgesehen werden,
 - 1. wenn der Beschuldigte einer nach § 41 Abs. 2 erfolgten Ladung oder einer nach § 42 Abs. 1 Z 2 ergangenen Aufforderung zur Rechtfertigung nicht Folge leistet und das Verfahren ohne Anhören des Beschuldigten durchgeführt wird. In diesem Fall ist ein Aktenvermerk über die Tatsache der erfolgten Ladung oder Aufforderung zur Rechtfertigung aufzunehmen;
@@ -392,6 +416,14 @@ Besondere Ermächtigungen in den Verwaltungsvorschriften bleiben unberührt. § 
 - 4. den etwaigen Ausspruch über privatrechtliche Ansprüche;
 - 5. im Fall eines Straferkenntnisses die Entscheidung über die Kosten.
 
+## § 44b
+<!-- {"label":"§ 44b","id":"NOR40205670","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
+
+§ 44b. (1) Jedes Straferkenntnis hat eine Belehrung über das Recht des Beschuldigten, im Verfahren vor dem Verwaltungsgericht einen Verfahrenshilfeverteidiger zu erhalten (§ 40 des Verwaltungsgerichtsverfahrensgesetzes – VwGVG, BGBl. I Nr. 33/2013), zu enthalten.
+(2) Abs. 1 ist nicht auf Verwaltungsübertretungen anzuwenden,
+- 1. die mit einer Geldstrafe von bis zu 7 500 Euro und keiner Freiheitsstrafe bedroht sind oder
+- 2. für die bereits ein Verfahren nach den Bestimmungen des 4. Abschnittes durchgeführt worden ist.
+
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40147732","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
 
@@ -406,10 +438,11 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 (2) Wird die Einstellung verfügt, so genügt ein Aktenvermerk mit Begründung, es sei denn, daß einer Partei gegen die Einstellung Beschwerde beim Verwaltungsgericht zusteht oder die Erlassung eines Bescheides aus anderen Gründen notwendig ist. Die Einstellung ist, soweit sie nicht bescheidmäßig erfolgt, dem Beschuldigten mitzuteilen, wenn er nach dem Inhalt der Akten von dem gegen ihn gerichteten Verdacht wußte.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40191004","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 46","id":"NOR40205645","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 § 46. (1) Den Parteien, denen gegen den Bescheid Beschwerde beim Verwaltungsgericht zusteht, ist von Amts wegen eine Ausfertigung des Bescheides zuzustellen, wenn ihnen der Bescheid nicht mündlich verkündet worden ist. Sonst ist eine schriftliche Ausfertigung nur auf Verlangen einer Partei zuzustellen.
-(2) Die schriftliche Ausfertigung des Bescheides hat die Bezeichnung der Behörde, den Vornamen und den Familiennamen sowie den Wohnort der Parteien, den Spruch, die Begründung, die Rechtsmittelbelehrung und das Datum des Bescheides zu enthalten.
+(1a) Ist der Beschuldigte der deutschen Sprache nicht hinreichend kundig, so ist dem Straferkenntnis eine Übersetzung in einer für den Beschuldigten verständlichen Sprache anzuschließen. Sofern dies einem fairen Verfahren nicht entgegensteht, kann die Übersetzung durch auszugsweise Darstellung des wesentlichen Inhalts ersetzt werden. Die Pflicht zur Übersetzung des Straferkenntnisses ist nicht auf Verwaltungsübertretungen anzuwenden, die mit einer Geldstrafe von bis zu 7 500 Euro und keiner Freiheitsstrafe bedroht sind oder wegen denen bereits ein Verfahren nach den Bestimmungen des 4. Abschnittes durchgeführt worden ist.
+(2) Die schriftliche Ausfertigung des Bescheides hat die Bezeichnung der Behörde, den Vornamen und den Familiennamen sowie den Wohnort der Parteien, den Spruch, die Begründung, die Rechtsmittelbelehrung, die Belehrung über das Recht auf Beigabe eines Verfahrenshilfeverteidigers im Verfahren vor dem Verwaltungsgericht gemäß § 44b und das Datum des Bescheides zu enthalten.
 (3) Wird über einen Soldaten eine Strafe verhängt, so ist davon dem Disziplinarvorgesetzten Mitteilung zu machen.
 
 ## § 47
@@ -508,14 +541,14 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 (2) Kommt der Bestrafte der Aufforderung zum Strafantritt nicht nach, so ist er zwangsweise vorzuführen. Dies ist ohne vorherige Aufforderung sofort zu veranlassen, wenn die begründete Sorge besteht, daß er sich durch Flucht dem Vollzug der Freiheitsstrafe entziehen werde. Solange eine solche Sorge nicht besteht, ist mit dem Vollzug bis zur Erledigung einer vor dem Verfassungsgerichtshof oder dem Verwaltungsgerichtshof in der Sache anhängigen Beschwerde zuzuwarten. § 36 Abs. 1 zweiter Satz und § 36 Abs. 3 sind anzuwenden.
 
 ## § 53c
-<!-- {"label":"§ 53c","id":"NOR40139124","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 53c","id":"NOR40205652","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Durchführung des Strafvollzuges**
 § 53c. (1) Häftlinge dürfen ihre eigene Kleidung tragen und sich, ohne dazu verpflichtet zu sein, angemessen beschäftigen. Sie dürfen sich selbst verköstigen, wenn dies nach den verfügbaren Einrichtungen weder die Aufsicht und Ordnung beeinträchtigt noch unverhältnismäßigen Verwaltungsmehraufwand verursacht. Sie sind tunlichst von Häftlingen, die nach anderen Bestimmungen als nach diesem Bundesgesetz angehalten werden, männliche Häftlinge jedenfalls von weiblichen Häftlingen getrennt zu halten.
 (2) Häftlinge sind in einfach und zweckmäßig eingerichteten Räumen mit ausreichendem Luftraum und genügend Tageslicht unterzubringen. Die Hafträume sind gut zu lüften und in der kalten Jahreszeit entsprechend zu heizen. Bei Dunkelheit sind sie außerhalb der Zeit der Nachtruhe so zu beleuchten, daß die Häftlinge ohne Gefährdung des Augenlichtes lesen und arbeiten können. Es ist dafür zu sorgen, daß die Häftlinge Vorfälle, die das unverzügliche Einschreiten eines Aufsichtsorgans erforderlich machen könnten, diesem jederzeit zur Kenntnis bringen können.
 (3) Ihr Briefverkehr darf nicht beschränkt, sondern nur durch Stichproben überwacht werden. Schriftstücke, die offenbar der Vorbereitung oder Weiterführung strafbarer Handlungen oder deren Verschleierung dienen, sind zurückzuhalten. Geld- oder Paketsendungen sind frei. Pakete sind in Gegenwart des Häftlings zu öffnen. Sachen, die die Sicherheit und Ordnung gefährden können, sind ihm jedoch erst bei der Entlassung auszufolgen, sofern sie nicht wegen ihrer Beschaffenheit vernichtet werden müssen.
 (4) Häftlinge dürfen innerhalb der Amtsstunden Besuche empfangen, soweit dies unter Berücksichtigung der erforderlichen Überwachung ohne Gefährdung der Sicherheit und Ordnung sowie ohne Beeinträchtigung des Dienstbetriebes möglich ist.
-(5) Der Brief- und Besuchsverkehr von Häftlingen mit inländischen Behörden und Rechtsbeiständen sowie mit Organen, die durch für Österreich verbindliche internationale Übereinkommen zum Schutz der Menschenrechte eingerichtet sind, darf weder beschränkt noch inhaltlich überwacht werden. Das gleiche gilt für den Verkehr ausländischer Häftlinge mit diplomatischen und konsularischen Vertretern ihres Heimatstaates.
+(5) Der Brief- und Besuchsverkehr von Häftlingen mit inländischen Behörden und Rechtsbeiständen sowie mit Organen, die durch für Österreich verbindliche internationale Übereinkommen zum Schutz der Menschenrechte eingerichtet sind, darf weder beschränkt noch inhaltlich überwacht werden. Das gleiche gilt für den Verkehr ausländischer Häftlinge mit konsularischen Vertretern ihres Heimatstaates.
 (6) Die obersten Behörden haben für den Strafvollzug in den Hafträumen der Bezirksverwaltungsbehörden oder Landespolizeidirektionen eine Hausordnung zu erlassen. Darin sind die Rechte und Pflichten der Häftlinge unter Bedachtnahme auf die Aufrechterhaltung der Ordnung sowie unter sinngemäßer Berücksichtigung der sich aus dem Strafvollzugsgesetz ergebenden Grundsätze des Strafvollzuges und der räumlichen und personellen Gegebenheiten zu regeln. Für diese Häftlinge gelten die §§ 76 ff. des Strafvollzugsgesetzes über die Unfallfürsorge sinngemäß. Über die gebührenden Leistungen entscheidet die oberste Behörde.
 
 ## § 53d
@@ -631,12 +664,12 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 § 63. (Entfällt; Art. III Abs. 2 der Kundmachung)
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40147744","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 64","id":"NOR40205661","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Kosten des Strafverfahrens**
 § 64. (1) In jedem Straferkenntnis ist auszusprechen, daß der Bestrafte einen Beitrag zu den Kosten des Strafverfahrens zu leisten hat.
 (2) Dieser Beitrag ist für das Verfahren erster Instanz mit 10% der verhängten Strafe, mindestens jedoch mit 10 Euro zu bemessen; bei Freiheitsstrafen ist zur Berechnung der Kosten ein Tag Freiheitsstrafe gleich 100 Euro anzurechnen. Der Kostenbeitrag fließt der Gebietskörperschaft zu, die den Aufwand der Behörde zu tragen hat.
-(3) Sind im Zuge des Verwaltungsstrafverfahrens Barauslagen erwachsen (§ 76 AVG), so ist dem Bestraften der Ersatz dieser Auslagen aufzuerlegen, sofern sie nicht durch Verschulden einer anderen Person verursacht sind; der hienach zu ersetzende Betrag ist, wenn tunlich, im Erkenntnis (der Strafverfügung), sonst durch besonderen Bescheid ziffernmäßig festzusetzen. Dies gilt nicht für Gebühren, die dem Dolmetscher zustehen, der dem Beschuldigten beigestellt wurde.
+(3) Sind im Zuge des Verwaltungsstrafverfahrens Barauslagen erwachsen (§ 76 AVG), so ist dem Bestraften der Ersatz dieser Auslagen aufzuerlegen, sofern sie nicht durch Verschulden einer anderen Person verursacht sind; der hienach zu ersetzende Betrag ist, wenn tunlich, im Erkenntnis (der Strafverfügung), sonst durch besonderen Bescheid ziffernmäßig festzusetzen. Dies gilt nicht für Gebühren, die dem Dolmetscher und Übersetzer zustehen, der dem Beschuldigten beigestellt wurde.
 (Anm.: Abs. 3a aufgehoben durch BGBl. I Nr. 33/2013)
 (4) Von der Eintreibung der Kostenbeiträge (Abs. 1 und § 54d) und der Barauslagen ist abzusehen, wenn mit Grund angenommen werden darf, daß sie erfolglos wäre.
 (5) Die §§ 14 und 54b Abs. 1 und 1a sind sinngemäß anzuwenden.
@@ -649,13 +682,13 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 (2) Dem Privatankläger sind in solchen Fällen nur die durch sein Einschreiten tatsächlich verursachten Kosten aufzuerlegen.
 
 ## § 66a
-<!-- {"label":"§ 66a","id":"NOR12066856","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 66a","id":"NOR12063173","since":"1991-02-01"} -->
 
 **Verweisungen**
 § 66a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 66b
-<!-- {"label":"§ 66b","id":"NOR40147747","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 66b","id":"NOR12064065","since":"1992-12-31","amended_by":"BGBl. Nr. 867/1992"} -->
 
 **Inkrafttreten**
 § 66b. (1) § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 867/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -683,15 +716,25 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 - 4. § 24 zweiter Satz, § 26 in der Fassung der Z 10, § 30 Abs. 3 zweiter Satz, § 37 Abs. 3, § 39 Abs. 6, § 45 Abs. 2 erster Satz, § 46 Abs. 1, die Abschnittsbezeichnung „5. Abschnitt:“, § 52a Abs. 1, § 53 Abs. 1 erster Satz, § 53a erster Satz, § 56 Abs. 3, § 57 Abs. 3, § 64 Abs. 1, § 64 Abs. 2 in der Fassung der Z 58 und § 66 Abs. 1 mit 1. Jänner 2014; gleichzeitig treten § 23, der 5. Abschnitt des II. Teiles samt Überschrift, § 52b samt Überschrift, § 56 Abs. 4, § 64 Abs. 3a und § 65 außer Kraft.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12063174","since":"1991-02-01"} -->
+<!-- {"label":"§ 67","id":"NOR40206170","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
 
-**Vollziehung**
-§ 67. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
+**Verweisungen**
+§ 67. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12063175","since":"1991-02-01"} -->
+<!-- {"label":"§ 68","id":"NOR40206173","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
 
-§ 68. (Entfällt; Art. III Abs. 2 der Kundmachung)
+**Umsetzung von Richtlinien der Europäischen Union**
+§ 68. (1) § 46 Abs. 1a und § 64 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 dienen der Umsetzung der Richtlinie 2010/64 EU über das Recht auf Dolmetschleistungen und Übersetzungen in Strafverfahren, ABl. Nr. L 280 vom 26.10.2010 S. 1.
+(2) § 33 Abs. 2, § 36a, § 44b und § 46 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 dienen der Umsetzung der Richtlinie 2012/13/EU über das Recht auf Belehrung und Unterrichtung in Strafverfahren, ABl. Nr. L 142 vom 01.06.2012 S. 1.
+(3) § 32a, § 33 Abs. 2, § 36, § 40 Abs. 2, § 43 Abs. 4 und § 44 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 dienen der Umsetzung der Richtlinie 2013/48/EU über das Recht auf Zugang zu einem Rechtsbeistand in Strafverfahren und in Verfahren zur Vollstreckung des Europäischen Haftbefehls sowie über das Recht auf Benachrichtigung eines Dritten bei Freiheitsentzug und das Recht auf Kommunikation mit Dritten und mit Konsularbehörden während des Freiheitsentzugs, ABl. Nr. L 294 vom 06. 11.2013 S. 1.
+(4) § 34a in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 dient der Umsetzung der Richtlinie 2016/343/EU über die Stärkung bestimmter Aspekte der Unschuldsvermutung und des Rechts auf Anwesenheit in der Verhandlung in Strafverfahren, ABl. Nr. L 65 vom 11.3.2016 S. 1.
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR40206172","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
+
+**Vollziehung**
+§ 70. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40096295","since":"2008-01-05"} -->
