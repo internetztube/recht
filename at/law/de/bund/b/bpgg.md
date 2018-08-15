@@ -903,7 +903,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 271,70 €)
 (4) § 3a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2015 ist anzuwenden, wenn der Antrag auf Zuerkennung des Pflegegeldes ab dem 1. Jänner 2015 einlangt.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40202373","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 49","id":"NOR40205193","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Inkrafttreten**
 § 49. (1) § 4 Abs. 1, § 5, § 9 Abs. 1 und Abs. 3 Z 2, § 12, § 13 Abs. 1, § 14a, § 17, § 25 Abs. 1, § 32 und § 47 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
@@ -942,6 +942,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 271,70 €)
 - 1. mit 1. Jänner 2015 das Inhaltsverzeichnis 1. Teil, die §§ 3 Abs. 1 Z 2, 3a Abs. 1, 4 Abs. 2, 21b Abs. 6 bis 12, 21c Abs. 4, 26 Abs. 1 Z 3 und 4, 33a, 33d und 33e samt Überschrift sowie 48f samt Überschrift;
 - 2. mit 1. Jänner 2016 die §§ 5, 44 Abs. 7 und 47 Abs. 1 letzter Satz.
 (26) § 21a Abs. 5, 6 und 7, § 21b Abs. 7, 8, 10 und 11, § 21e Abs. 5 und 6, § 32 samt Überschrift, § 33, § 33a Abs. 3 und 4 sowie § 45 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 21b Abs. 12 tritt mit Ablauf des 24. Mai 2018 außer Kraft.
+(27) § 10, § 16 Abs. 4, § 18 Abs. 1 und 1a erster Satz, § 25 Abs. 2 erster Satz, § 25a Abs. 1 erster Satz und § 33b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 treten mit 1. Juli 2018 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161597","since":"1995-07-01"} -->
