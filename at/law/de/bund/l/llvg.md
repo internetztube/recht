@@ -258,7 +258,7 @@ an Dienstleistung entfallen.
 (2) Die Inhaberin oder der Inhaber der Leitungsfunktion hat für ihre oder seine Vertretung eine Diensteinteilung dahingehend zu treffen, dass während ihrer oder seiner Abwesenheit eine dauernde Vertretung sicher gestellt ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40199793","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 19","id":"NOR40205849","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Entgelt**
 § 19. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
@@ -270,7 +270,7 @@ an Dienstleistung entfallen.
 | 5 | 4 112,1 |
 | 6 | 4 480,7 |
 | 7 | 4 708,5 |
-(2) Bei der Anwendung des § 15 Abs. 4 und 5 VBG gelten
+(2) Bei der Anwendung des § 15 VBG gelten
 - 1. Vertragsbedienstete im Pädagogischen Dienst, die einen Bachelor of Education im Ausmaß von 180 oder 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 erworben haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
 - 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen.
 (3) § 26 Abs. 3 VBG ist mit der Maßgabe anzuwenden, dass mit Wirkung für die Dauer der Zugehörigkeit zur Entlohnungsgruppe pd nach dieser Bestimmung Zeiten bis zum Höchstausmaß von zwölf Jahren berücksichtigt werden können.
@@ -374,7 +374,7 @@ an Dienstleistung entfallen.
 Auf die Fünfjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40199801","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 27","id":"NOR40205850","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **3. Abschnitt**
 **Übergangsbestimmungen**
@@ -399,8 +399,13 @@ Auf die Fünfjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
   - cc) der vorübergehenden Mitverwendung von Berufsschullehrpersonen an einer Berufsschule eines anderen Landes § 22 Abs. 1a,
 sowie § 22 Abs. 2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes anzuwenden sind,
 - j) bezüglich der Voraussetzungen für die Einreihung in die Entlohnungsgruppen Artikel II der Anlage zum Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz 1985 anzuwenden ist.
-- k) sich die Betrauung mit der Leitung bzw. die Besetzung von Leiterinnen- und Leiterstellen nach den für die Betrauung bzw. Bewerbung und Auswahl im Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz vorgesehenen Regelungen bestimmt. An die Stelle des Reihungskriteriums „Leistungsfeststellung“ tritt für Landesvertragslehrpersonen die bisherige Bewährung bei der Erfüllung pädagogischer Aufgaben (Erfolge im Unterricht und in der Erziehung) und administrativer Aufgaben an Schulen.
-- l) Für Abgeltungen im Zusammenhang mit abschließenden Prüfungen an land- und forstwirtschaftlichen Fachschulen ist § 47b VBG sinngemäß anzuwenden, sofern in den landesgesetzlichen Schulgesetzen vergleichbare Regelungen für Abschlussprüfungen festgelegt sind.
+- k) abweichend von Abs. 2 lit. j sind einzureihen:
+  - aa) Landesvertragslehrpersonen des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Fachschulen in allgemein bildenden Unterrichtsgegenständen verwendet werden,
+    - 1. in die Entlohnungsgruppe l 2a 2, wenn sie die Voraussetzungen gemäß § 3 Abs. 2 Z 1 erfüllen;
+    - 2. in die Entlohnungsgruppe l 1, wenn sie die Voraussetzungen gemäß § 3 Abs. 2 Z 1 und 2 erfüllen.
+  - bb) Landesvertragslehrpersonen des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Fachschulen in allgemein bildenden Unterrichtsgegenständen verwendet werden, sind in die Entlohnungsgruppe l 1 einzureihen, wenn sie die Voraussetzungen gemäß Artikel II Z 1.3 der Anlage zum LLDG 1985 erfüllen und eine Verwendung gemäß § 27a Z 1 oder 2 Unterrichtspraktikumsgesetz, BGBl. Nr. 145/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016, aufweisen.
+- l) sich die Betrauung mit der Leitung bzw. die Besetzung von Leiterinnen- und Leiterstellen nach den für die Betrauung bzw. Bewerbung und Auswahl im Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz vorgesehenen Regelungen bestimmt. An die Stelle des Reihungskriteriums „Leistungsfeststellung“ tritt für Landesvertragslehrpersonen die bisherige Bewährung bei der Erfüllung pädagogischer Aufgaben (Erfolge im Unterricht und in der Erziehung) und administrativer Aufgaben an Schulen.
+- m) Für Abgeltungen im Zusammenhang mit abschließenden Prüfungen an land- und forstwirtschaftlichen Fachschulen ist § 47b VBG sinngemäß anzuwenden, sofern in den landesgesetzlichen Schulgesetzen vergleichbare Regelungen für Abschlussprüfungen festgelegt sind.
 (3) Landesvertragslehrpersonen führen:
 - 1. in der Entlohnungsgruppe l 1 die Verwendungsbezeichnung „Professorin d. (unter Hinzufügung der Bezeichnung der Schule)“ oder „Professor d. (unter Hinzufügung der Bezeichnung der Schule)“,
 - 2. in der Entlohnungsgruppe l 2 je nach Verwendung die Verwendungsbezeichnung „Berufsschullehrerin“ oder „Berufsschullehrer“ oder „Fachschullehrerin“ oder „Fachschullehrer“ sowie
@@ -431,7 +436,7 @@ sowie § 22 Abs. 2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienst
 § 30. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40199802","since":"2017-12-29","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 31","id":"NOR40205852","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 § 31. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
@@ -471,6 +476,12 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 (17) In der Fassung des Bundesgesetzes BGBl. I Nr. 167/2017 treten in Kraft:
 - 1. § 12 Abs. 6a, § 19 Abs. 1, § 20 Abs. 5 bis 7, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 4, § 25 Abs. 1 und 2 und § 27 Abs. 5 mit 1. Jänner 2018,
 - 2. § 20 Abs. 4 mit 1. September 2019.
+(18) In der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten in Kraft:
+- 1. § 29 und § 29a mit 1. September 2017,
+- 2. § 2 Abs. 13, § 3 Abs. 6 und § 32 Abs. 1 und 2 mit 8. Jänner 2018,
+- 3. § 3 Abs. 10a und § 5 Abs. 11 mit 1. September 2019,
+- 4. § 19 Abs. 2 und § 27 Abs. 2 mit dem der Kundmachung folgenden Tag.
+(19) § 2 Abs. 14 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018 tritt mit 1. August 2018 in Kraft und mit Ablauf des 31. Dezember 2019 außer Kraft. Auf eine vor dem 1. Jänner 2020 wirksam gewordene Wiedereingliederungsteilzeitvereinbarung ist § 2 Abs. 14 in Verbindung mit § 20c VBG, jeweils in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, nach dem 31. Dezember 2019 weiterhin anzuwenden; die Vereinbarung einer Verlängerung der Wiedereingliederungsteilzeit ist jedoch ausgeschlossen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40205853","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
