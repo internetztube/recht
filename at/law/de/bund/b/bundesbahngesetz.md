@@ -432,7 +432,7 @@ erteilt.
 § 55. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 42 Abs. 3, § 47 Abs. 1 und § 48 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 47 Abs. 2, § 50, § 50a, § 52 Abs. 1a bis 1c und § 52a Abs. 2 der Bundesminister für Finanzen, hinsichtlich § 52 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz, hinsichtlich der übrigen Bestimmungen der Bundesminister für Verkehr, Innovation und Technologie betraut.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40171223","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 56","id":"NOR40205728","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Inkrafttreten**
 § 56. (1) Dieses Bundesgesetz tritt hinsichtlich der §§ 1, 4 bis 12, 14, 15, 18, 19 Abs. 1 und Abs. 3 bis 6, 20, 21 Abs. 1, 22 sowie 23 mit 1. Jänner 1993, hinsichtlich der §§ 2, 3, 13, 16, 17, 19 Abs. 2 sowie 21 Abs. 2 und 3 mit 1. Jänner 1994 in Kraft.
@@ -463,3 +463,4 @@ erteilt.
 (23) § 53a Abs. 1 bis 3 und 8 in der Fassung des Bundesgesetzes, BGBl. I Nr. 64/2015, tritt für Bedienstete, deren Vorrückungsstichtag auf Grundlage von § 35 der Allgemeinen Vertragsbedingungen für Dienstverträge bei den Österreichischen Bundesbahnen (AVB) berechnet wurde, mit dem 1. Jänner 1996 in Kraft.
 (24) § 53a Abs. 4 bis 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2015 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (25) § 52a und § 55 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten mit 1. Jänner 2016 in Kraft.
+(26) § 52 Abs. 2a in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, tritt mit 8. Jänner 2018 in Kraft.
