@@ -145,7 +145,7 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (5) Eine Überlassung zu Tätigkeiten, für die Eignungs- und Folgeuntersuchungen vorgeschrieben sind, darf nur erfolgen, wenn diese Untersuchungen durchgeführt wurden und keine Feststellung der Nichteignung erfolgt ist. Der Bund ist verpflichtet, sich nachweislich davon zu überzeugen, daß die Untersuchungen durchgeführt wurden und keine Feststellung der Nichteignung erfolgt ist. Die Pflichten nach § 58 Abs. 4 bis 7 des ArbeitnehmerInnenschutzgesetzes (ASchG), BGBl. Nr. 450/1994, oder vergleichbarer Bedienstetenschutzvorschriften der Länder, wenn der überlassene Arbeitnehmer ein Landes- oder Gemeindebediensteter ist, sind von den Überlassern zu erfüllen. Der Bund hat ihnen die erforderlichen Informationen und Unterlagen zur Verfügung zu stellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40160228","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40206016","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Bestellung von Sicherheitsvertrauenspersonen**
 § 10. (1) Der Dienstgeber hat nach Maßgabe der Abs. 2 bis 6 Sicherheitsvertrauenspersonen in ausreichender Anzahl zu bestellen. Die Mindestanzahl der Sicherheitsvertrauenspersonen ist unter Berücksichtigung der Anzahl der Bediensteten festzulegen. Sicherheitsvertrauenspersonen sind Vertreterinnen oder Vertreter der Bediensteten mit einer besonderen Funktion bei der Sicherheit und beim Gesundheitsschutz der Bediensteten.
@@ -163,6 +163,7 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (8) Der Dienstgeber ist verpflichtet, die Namen der Sicherheitsvertrauenspersonen dem Arbeitsinspektorat schriftlich mitzuteilen.
 (9) Die Bestellung von Sicherheitsvertrauenspersonen berührt nicht die Verantwortlichkeit des Dienstgebers für die Einhaltung der Bestimmungen dieses Bundesgesetzes und der dazu erlassenen Verordnungen. Den Sicherheitsvertrauenspersonen kann diese Verantwortlichkeit nicht rechtswirksam übertragen werden. § 15 gilt auch für Sicherheitsvertrauenspersonen.
 (10) Die oberste Dienstbehörde hat das Recht, sich über alle Gegenstände der Geschäftsführung der in ihrem Ressort tätigen Sicherheitsvertrauenspersonen zu unterrichten.
+(11) Sicherheitsfachkräfte oder Arbeitsmedizinerinnen und Arbeitsmediziner dürfen, sofern sie Bedienstete sind, gleichzeitig auch als Sicherheitsvertrauenspersonen bestellt sein.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40094198","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
@@ -1202,7 +1203,7 @@ Stunden.
 (6) Die oberste Dienstbehörde hat das Recht, sich über alle Gegenstände der Geschäftsführung der in ihrem Ressort tätigen Präventivfachkräfte zu unterrichten.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40160243","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 84","id":"NOR40206025","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Arbeitsschutzausschuss**
 § 84. (1) Der Dienstgeber ist verpflichtet, in Dienststellen, in denen er regelmäßig mindestens 100 Bedienstete beschäftigt, einen Arbeitsschutzausschuss einzurichten. Diese Verpflichtung gilt für Dienststellen mit einem geringen Gefährdungspotential erst ab der regelmäßigen Beschäftigung von mindestens 250 Bediensteten. Die auf auswärtigen Arbeitsstellen beschäftigten Bediensteten sind einzurechnen.
@@ -1216,7 +1217,7 @@ Stunden.
 - 6. ein vom zuständigen Dienststellenausschuss zu bestellender Vertreter.
 Sind an der Dienststelle mehrere Personalvertretungsorgane eingerichtet, ist der Vertreter nach Z 6 durch jenen Dienststellenausschuss zu bestellen, der bei der letzten Personalvertretungswahl die größte Zahl an Wahlberechtigten aufgewiesen hat.
 (4) Den Vorsitz im Arbeitsschutzausschuss führt der Dienststellenleiter oder eine von ihm beauftragte Person.
-(5) Der Dienststellenleiter oder die von ihm beauftragte Person hat den Arbeitsschutzausschuss nach Erfordernis, mindestens aber zweimal pro Kalenderjahr, einzuberufen. Eine Einberufung hat jedenfalls zu erfolgen, wenn es die besonderen Verhältnisse auf dem Gebiet des Bedienstetenschutzes in der Dienststelle erfordern oder wenn ein Drittel der Mitglieder des Arbeitsschutzausschusses eine Einberufung verlangt. Die Einladung zu den Sitzungen des Arbeitsschutzausschusses ist mindestens drei Wochen vor dem Sitzungstermin abzusenden und hat zu enthalten:
+(5) Der Dienststellenleiter oder die von ihm beauftragte Person hat den Arbeitsschutzausschuss nach Erfordernis, mindestens aber einmal pro Kalenderjahr, einzuberufen. Eine Einberufung hat jedenfalls zu erfolgen, wenn es die besonderen Verhältnisse auf dem Gebiet des Bedienstetenschutzes in der Dienststelle erfordern oder wenn ein Drittel der Mitglieder des Arbeitsschutzausschusses eine Einberufung verlangt. Die Einladung zu den Sitzungen des Arbeitsschutzausschusses ist mindestens drei Wochen vor dem Sitzungstermin abzusenden und hat zu enthalten:
 - 1. Ort und Zeit der Sitzung;
 - 2. die Tagesordnung, die jedenfalls Berichte der Sicherheitsvertrauenspersonen und der Präventivfachkräfte vorzusehen hat;
 - 3. die Unterlagen zu den Beratungsgegenständen.
@@ -1320,6 +1321,17 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 (3) Der zuständige Leiter der Zentralstelle hat zu den mitgeteilten Beanstandungen und empfohlenen Maßnahmen ehestmöglich unter Bekanntgabe der allenfalls bereits getroffenen Maßnahmen Stellung zu nehmen.
 (4) Handelt es sich bei den Beanstandungen um Mißstände, deren Beseitigung in den Wirkungsbereich des Bundesministeriums für Digitalisierung und Wirtschaftsstandort fällt, so hat der Dienststellenleiter eine Stellungnahme der für die Aufgaben des staatlichen Hochbaues in dieser Dienststelle zuständigen nachgeordneten Dienststelle des Bundesministeriums für Digitalisierung und Wirtschaftsstandort einzuholen und diese Stellungnahme dem zuständigen Leiter der Zentralstelle bekanntzugeben und darüber das zuständige Arbeitsinspektorat zu verständigen.
 
+## § 91a
+<!-- {"label":"§ 91a","id":"NOR40206034","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+
+**Dienstpflicht**
+§ 91a. Die Ausübung der den gemäß
+- 1. § 10 bestellten Sicherheitsvertrauenspersonen,
+- 2. § 25 Abs. 4 für die Brandbekämpfung und Evakuierung bestellten Personen,
+- 3. § 26 Abs. 3 für die Erste Hilfe bestellten Personen oder
+- 4. § 73 Abs. 1 Z 1 bestellten Bediensteten, die als Sicherheitsfachkräfte oder als deren Fach- oder Hilfspersonal beschäftigt sind,
+nach diesem Bundesgesetz übertragenen Tätigkeiten gilt als Dienstpflicht.
+
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40206028","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
 
@@ -1338,15 +1350,6 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 (2) Die erstmalige Durchführung der Ermittlung und Beurteilung der Gefahren, die Festlegung von Maßnahmen zur Gefahrenverhütung und die Erstellung der Sicherheits- und Gesundheitsschutzdokumente muß spätestens fertiggestellt sein:
 - 1. für Dienststellen (Dienststellenteile) mit einem hohen und mittleren Gefährdungspotential mit 31. Dezember 2000,
 - 2. für Dienststellen (Dienststellenteile) mit einem geringen Gefährdungspotential mit 30. Juni 2001.
-
-## § 94
-<!-- {"label":"§ 94","id":"NOR40160244","since":"2013-12-28"} -->
-
-**Beschäftigungsverbote und -beschränkungen für weibliche Bedienstete**
-§ 94. (1) Bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz über die Beschäftigungsverbote und -beschränkungen gelten die §§ 2 bis 7 der Verordnung über Beschäftigungsverbote und -beschränkungen für weibliche Arbeitnehmer, BGBl. Nr. 696/1976, nach Maßgabe der folgenden Bestimmungen als Bundesgesetz.
-(2) Die in Abs. 1 angeführten Bestimmungen gelten für die unter den Geltungsbereich dieses Bundesgesetzes fallende Beschäftigung von weiblichen Bediensteten, ausgenommen die Beschäftigung von Jugendlichen im Sinne des Bundesgesetzes über die Beschäftigung von Kindern und Jugendlichen 1987, BGBl. Nr. 599, und die Beschäftigung von Bediensteten, auf die das Mutterschutzgesetz 1979, BGBl. Nr. 221, anzuwenden ist.
-(3) § 3 der Verordnung des Bundesministers für soziale Verwaltung vom 29. November 1976 über Beschäftigungsverbote und -beschränkungen für weibliche Arbeitnehmer, BGBl. Nr. 696/1976, gilt mit der Maßgabe, dass der Verweis auf besondere ärztliche Untersuchungen gemäß der Verordnung des Bundesministers für soziale Verwaltung vom 14. Dezember 1973 über die gesundheitliche Eignung von Arbeitnehmern für bestimmte Tätigkeiten, BGBl. Nr. 39/1974, durch einen Verweis auf Eignungsuntersuchungen und Folgeuntersuchungen nach der Verordnung der Bundesregierung über die Gesundheitsüberwachung am Arbeitsplatz – B-VGÜ, BGBl. II Nr. 15/2000, ersetzt wird.
-(4) § 7 der Verordnung BGBl. Nr. 696/1976 gilt mit der Maßgabe, daß an die Stelle eines Bescheides des Arbeitsinspektorates die Entscheidung der vorgesetzten Dienststelle (Zentralstelle) nach Einholung einer Stellungnahme des zuständigen Arbeitsinspektorates oder auf dessen Anregung tritt.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR40048811","since":"2003-12-31","amended_by":"BGBl. I Nr. 131/2003"} -->
@@ -1393,7 +1396,7 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 (4) Die Verordnung der Bundesregierung über den Schutz von Bundesbediensteten in Dienststellen des Bundes in Tropenländern (Tropentauglichkeitsverordnung), BGBl. Nr. 630/1983, gilt als Verordnung zu § 59 dieses Bundesgesetzes.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40206293","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 101","id":"NOR40206029","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Arbeitsvorgänge und Arbeitsplätze**
 § 101. (1) Auf den Nachweis der erforderlichen Fachkenntnisse gemäß § 62 Abs. 1 Z 2 ist § 113 ASchG anzuwenden.
@@ -1452,7 +1455,7 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 § 105. Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze gelten als Verweisung auf die jeweils geltende Fassung, soweit in den einzelnen Verweisungen nicht auf eine bestimmte Fassung verwiesen wird.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40179133","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 107","id":"NOR40206031","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Inkrafttreten**
 § 107. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 69, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
@@ -1472,6 +1475,11 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 (13) In der Fassung des Bundesgesetzes BGBl. I Nr. 164/2015 treten
 - 1. § 40 Abs. 1 bis 5 (neu), 7 und 8, § 41 Abs. 2, der Einleitungsteil zu § 41 Abs. 4, § 41 Abs. 4 Z 1, § 42 Abs. 1 und 5, § 43 Abs. 1, § 44 Abs. 2 bis 4, § 47 Abs. 1, § 99 Abs. 5 und 6 und § 104 Abs. 2 sowie der Entfall der die §§ 96 und 97 betreffenden Einträge des Inhaltsverzeichnisses, des bisherigen § 40 Abs. 5, des § 40 Abs. 6, des § 41 Abs. 3, des § 97 samt Überschrift, des § 98 Abs. 1 und 6, des § 99 Abs. 1 letzter Satz und Abs. 2, des § 100 Abs. 1 und des § 101 Abs. 2 erster Satz mit dem der Kundmachung folgenden Tag in Kraft und
 - 2. § 40 Abs. 2a, 3a und 4a mit Ablauf des 31. Mai 2027 außer Kraft.
+(14) In der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten in Kraft:
+- 1. § 104 sowie der Entfall des den § 106 betreffenden Eintrages des Inhaltsverzeichnisses und des § 106 samt Überschrift mit 1. Juli 2017,
+- 2. die die §§ 52a und 56 betreffenden Einträge des Inhaltsverzeichnisses, § 16 Abs. 1 Z 2 und 3, § 52a samt Überschrift, § 56 samt Überschrift, § 62, § 75 Abs. 4 Z 5 und § 78 Abs. 4 Z 5 mit 1. August 2017,
+- 3. § 63 Abs. 1 Z 2 und 4, § 73 Abs. 1 Z 3 und Abs. 2, § 76 Abs. 3, § 90, § 91 Abs. 4, § 92, § 101 Abs. 6 und § 108 Abs. 2 mit 8. Jänner 2018,
+- 4. § 10 Abs. 11, § 84 Abs. 5, § 91a samt Überschrift und § 101 Abs. 5 sowie der Entfall des den § 94 betreffenden Eintrages des Inhaltsverzeichnisses und des § 94 samt Überschrift mit dem der Kundmachung folgenden Tag.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40206032","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
