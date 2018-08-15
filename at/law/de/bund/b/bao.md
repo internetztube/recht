@@ -181,10 +181,11 @@ Dies gilt nur insoweit, als der Erwerber im Zeitpunkt der Übereignung die in Be
 (2) Vom Abs. 1 abweichende Grundsätze der Abgabenvorschriften bleiben unberührt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12043793","since":"1962-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40205326","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
-§ 22. (1) Durch Mißbrauch von Formen und Gestaltungsmöglichkeiten des bürgerlichen Rechtes kann die Abgabepflicht nicht umgangen oder gemindert werden.
-(2) Liegt ein Mißbrauch (Abs. 1) vor, so sind die Abgaben so zu erheben, wie sie bei einer den wirtschaftlichen Vorgängen, Tatsachen und Verhältnissen angemessenen rechtlichen Gestaltung zu erheben wären.
+§ 22. (1) Durch Missbrauch von Gestaltungsmöglichkeiten des privaten Rechts kann die Abgabepflicht nicht umgangen oder gemindert werden.
+(2) Missbrauch liegt vor, wenn eine rechtliche Gestaltung, die einen oder mehrere Schritte umfassen kann, oder eine Abfolge rechtlicher Gestaltungen im Hinblick auf die wirtschaftliche Zielsetzung unangemessen ist. Unangemessen sind solche Gestaltungen, die unter Außerachtlassung der damit verbundenen Steuerersparnis nicht mehr sinnvoll erscheinen, weil der wesentliche Zweck oder einer der wesentlichen Zwecke darin besteht, einen steuerlichen Vorteil zu erlangen, der dem Ziel oder Zweck des geltenden Steuerrechts zuwiderläuft. Bei Vorliegen von triftigen wirtschaftlichen Gründen, die die wirtschaftliche Realität widerspiegeln, liegt kein Missbrauch vor.
+(3) Liegt Missbrauch vor, so sind die Abgaben so zu erheben, wie sie bei einer den wirtschaftlichen Vorgängen, Tatsachen und Verhältnissen angemessenen rechtlichen Gestaltung zu erheben wären.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12043794","since":"1962-01-01"} -->
@@ -320,16 +321,26 @@ Nebenzwecken, keine anderen als gemeinnützige, mildtätige oder kirchliche Zwec
 (2) Eine Körperschaft, die sich auf die Zusammenfassung, insbesondere Leitung ihrer Unterverbände beschränkt, dient gemeinnützigen, mildtätigen oder kirchlichen Zwecken, wenn alle Unterverbände gemeinnützigen, mildtätigen oder kirchlichen Zwecken dienen.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"NOR40178358","since":"2016-01-01","amended_by":"BGBl. I Nr. 160/2015"} -->
+<!-- {"label":"§ 40a","id":"NOR40205327","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
-§ 40a. Eine Körperschaft verliert ihre wegen Betätigung für gemeinnützige, mildtätige oder kirchliche Zwecke zustehenden Begünstigungen auf abgabenrechtlichem Gebiet nicht dadurch, dass sie
-- 1. Mittel (insbesondere Wirtschaftsgüter und wirtschaftliche Vorteile) begünstigten Einrichtungen im Sinn des § 4a Abs. 3 bis 6 und des § 4b EStG 1988 zur unmittelbaren Förderung derselben Zwecke wie die zuwendende Körperschaft zuwendet,
-- 2. Lieferungen oder sonstige Leistungen entgeltlich, aber ohne Gewinnerzielungsabsicht gegenüber Körperschaften erbringt, deren Tätigkeit dieselben Zwecke wie die leistungserbringende Körperschaft fördert.
+§ 40a. Eine Körperschaft verliert ihre wegen Betätigung für gemeinnützige, mildtätige oder kirchliche Zwecke zustehenden Begünstigungen auf abgabenrechtlichem Gebiet nicht dadurch, dass sie für die Verwirklichung zumindest eines der von ihr verfolgten begünstigten Zwecke
+- 1. teilweise oder ausschließlich Mittel (insbesondere Wirtschaftsgüter und wirtschaftliche Vorteile) begünstigten Einrichtungen im Sinne des § 4a Abs. 3 bis 6, des § 4b oder des § 4c EStG 1988 zur unmittelbaren Förderung dieses Zweckes zuwendet,
+- 2. teilweise, aber nicht überwiegend Lieferungen oder sonstige Leistungen entgeltlich, aber ohne Gewinnerzielungsabsicht an andere gemäß §§ 34 bis 47 abgabenrechtlich begünstigte Körperschaften erbringt.
+Dabei hat zumindest einer der von der empfangenden Körperschaft verfolgten Zwecke in einem der von der zuwendenden oder leistungserbringenden Körperschaft verfolgten Zwecke Deckung zu finden (Zwecküberschneidung). Eine abweichende territoriale Ausrichtung der beiden Körperschaften ist dabei unbeachtlich.
 
 ## § 40b
-<!-- {"label":"§ 40b","id":"NOR40178359","since":"2016-01-01","amended_by":"BGBl. I Nr. 160/2015"} -->
+<!-- {"label":"§ 40b","id":"NOR40205328","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
-§ 40b. Eine Körperschaft verliert ihre wegen Betätigung für gemeinnützige Zwecke zustehenden Begünstigungen auf abgabenrechtlichem Gebiet nicht dadurch, dass sie Mittel für Stipendien und Preise für der Wissenschaft dienende Forschungsaufgaben oder für der Erwachsenenbildung dienende Lehraufgaben sowie für damit verbundene wissenschaftliche Publikationen und Dokumentationen oder für Stipendien an Studierende an der betreffenden Einrichtung im Sinn des § 4a Abs. 3 Z 1 und 3 EStG 1988 oder einer Fachhochschule zur Verfügung stellt, soweit die Körperschaft die Entscheidung über solche Zuwendungen einer Einrichtung im Sinn des § 4a Abs. 3 Z 1 und 3 EStG 1988 oder einer Fachhochschule übertragen hat.
+§ 40b. (1) Eine Körperschaft verliert ihre wegen Betätigung für gemeinnützige Zwecke zustehenden Begünstigungen auf abgabenrechtlichem Gebiet nicht dadurch, dass sie für die Verwirklichung zumindest eines der von ihr verfolgten begünstigten Zwecke, Mittel teilweise oder ausschließlich für die Vergabe von Stipendien oder Preisen zum Zweck der Förderung
+- 1. von der Wissenschaft dienenden Forschungsaufgaben sowie von damit verbundenen wissenschaftlichen Publikationen und Dokumentationen,
+- 2. von der Erwachsenenbildung dienenden Lehraufgaben,
+- 3. von Studierenden an Einrichtungen im Sinne des § 4a Abs. 3 Z 1 oder 3 EStG 1988 oder an einer Fachhochschule,
+- 4. eines der in § 4a Abs. 2 Z 3 oder 5 EStG 1988 genannten Zwecke oder
+- 5. von Grund- und Menschenrechten oder von demokratischen Grundprinzipien,
+verwendet.
+(2) Die Entscheidung über die Vergabe von Stipendien oder Preisen hat durch ein Organ der Körperschaft zu erfolgen, das zumindest zu einem Drittel aus Personen zusammengesetzt ist, denen eine Lehrbefugnis gemäß § 103 UG 2002 (venia docendi), eine vergleichbare Lehrbefugnis durch eine akkreditierte Privatuniversität (§ 2 Privatuniversitätsgesetz) oder eine vergleichbare ausländische Lehrbefugnis erteilt wurde. Dem gleichzuhalten ist die Mitgliedschaft in der Österreichischen Akademie der Wissenschaften oder einer vergleichbaren ausländischen Einrichtung.
+(3) Abweichend von Abs. 2 kann die Entscheidung über die Vergabe von Stipendien oder Preisen gemäß Abs. 1 an Studierende oder Wissenschaftler an Einrichtungen im Sinne des § 4a Abs. 3 Z 1 oder 3 EStG 1988 oder an einer Fachhochschule, an eine solche Einrichtung übertragen werden.
+(4) Die Entscheidung über die Vergabe von Stipendien oder Preisen gemäß Abs. 1 Z 5 kann bei Stiftungen oder Fonds, auf die das Bundes-Stiftungs- und Fondsgesetz 2015 (BStFG 2015), BGBl. I Nr. 160/2015 anwendbar ist oder die nach diesem Bundesgesetz entsprechenden, landesgesetzlichen Regelungen errichtet wurden, auch durch ein nicht entsprechend Abs. 2 zusammengesetztes Organ der Körperschaft nach im Vorhinein schriftlich festgelegten, objektiven und transparenten Kriterien erfolgen. Eine solche Entscheidung bedarf einer schriftlichen Begründung, die den Entscheidungsprozess objektiv und transparent nachvollziehbar darstellt. Sowohl der Kriterienkatalog als auch die Entscheidung über die Vergabe samt Begründung sind im Internet zu veröffentlichen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12055710","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
@@ -796,13 +807,13 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 § 102a. Für Landes und Gemeindeabgaben gilt § 102 nicht.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40145054","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 103","id":"NOR40205332","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 § 103. (1) Ungeachtet einer Zustellungsbevollmächtigung sind Vorladungen (§ 91) dem Vorgeladenen zuzustellen. Im Einhebungsverfahren ergehende Erledigungen können aus Gründen der Zweckmäßigkeit, insbesondere zur Vereinfachung und Beschleunigung des Verfahrens, trotz Vorliegens einer Zustellungsbevollmächtigung wirksam dem Vollmachtgeber unmittelbar zugestellt werden.
 (2) Eine Zustellungsbevollmächtigung ist Abgabenbehörden und Verwaltungsgerichten gegenüber unwirksam, wenn sie
 - a) ausdrücklich auf nur einige dem Vollmachtgeber zugedachte Erledigungen eingeschränkt ist, die im Zuge eines Verfahrens ergehen, oder
 - b) ausdrücklich auf nur einige jener Abgaben eingeschränkt ist, deren Gebarung gemäß § 213 zusammengefasst verbucht wird.
-(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 71/2003)
+(3) Ungeachtet einer Zustellungsbevollmächtigung sind Vorabinformationen betreffend die Entrichtung von Abgaben im Wege der Einziehung (§ 211 Abs. 1 Z 2) dem Vollmachtgeber zuzustellen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 797/1996)
 
 ## § 104
@@ -1297,7 +1308,7 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 § 157. In Abgabenvorschriften enthaltene Bestimmungen über besondere Überwachungsmaßnahmen bleiben unberührt.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40192200","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 158","id":"NOR40205345","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **E. Beistandspflicht.**
 § 158. (1) Die Abgabenbehörden sind für Zwecke der Abgabenerhebung berechtigt, mit allen Dienststellen der Körperschaften des öffentlichen Rechtes (soweit sie nicht als gesetzliche Berufsvertretungen tätig sind) und mit der Oesterreichischen Nationalbank (in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung) unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartigen Ersuchschreiben ist mit möglichster Beschleunigung zu entsprechen oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
@@ -1312,10 +1323,15 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 - 6. in das automationsunterstützt geführte zentrale Zulassungsregister für Kraftfahrzeuge gemäß § 47 Abs. 4 und § 47 Abs. 4a des Kraftfahrgesetzes 1967 – KFG 1967;
 - 7. in die automationsunterstützt geführten KFZ-Genehmigungs- und Informationsregister der Landesregierungen oder der von den Landesregierungen beauftragten Stellen für Fahrzeuge gemäß §§ 28, 28a, 28b, 29, 31 bis 35 KFG 1967. Die Einsichtnahme in die KFZ-Genehmigungs- und Informationsregister der Landesregierungen oder der von ihnen beauftragten Stellen umfasst auch eine automationsunterstützte Weitergabe der Bescheiddaten (Name, Adresse, KFZ-Marke, Type, Fahrgestellnummer und Fahrzeugidentifikationsnummer);
 - 8. in das automationsunterstützt geführte Unternehmensregister (§ 25 des Bundesstatistikgesetzes 2000).
-(4a) Das Bundesministerium für Inneres ist verpflichtet, dem Bundesministerium für Finanzen in geeigneter elektronischer Form aus dem Zentralen Melderegister einmal die Identitätsdaten sowie die Daten zur Unterkunft aller im Bundesgebiet Angemeldeten und danach periodisch die Änderungen dieser Daten zu übermitteln. Daten, die nicht mehr die aktuelle Wohnsitzsituation eines Menschen wiedergeben oder für die Vollziehung dieses Bundesgesetzes nicht mehr benötigt werden, sind im Datenbestand des Bundesministeriums für Finanzen sofort zu löschen.
+(4a) Der Bundesminister für Inneres ist verpflichtet, dem Bundesminister für Finanzen zum Zweck der Erhebung von Abgaben in geeigneter elektronischer Form aus dem Zentralen Melderegister einmal die Identitätsdaten sowie die personenbezogenen Daten zur Unterkunft aller im Bundesgebiet Angemeldeten und danach periodisch die Änderungen dieser personenbezogenen Daten zu übermitteln. Die Stammzahlenregisterbehörde ist verpflichtet, dem Bundesminister für Finanzen zum Zweck der Erhebung von Abgaben in geeigneter elektronischer Form
+  - a) unverzüglich die Löschung einer Person aus dem Ergänzungsregister für natürliche Personen gemäß § 1 der Ergänzungsregisterverordnung 2009 – ERegV 2009, BGBl. II Nr. 331/2009, oder die Übernahme einer Person in das Melderegister gemäß § 14 des Meldegesetzes 1991, BGBl. Nr. 9/1992, sowie
+  - b) vierteljährlich die geänderten personenbezogenen Daten gemäß § 3 der ERegV 2009, betreffend Personen, für die ein bereichsspezifisches Personenkennzeichen für Steuern und Abgaben (bPK SA) gespeichert ist,
+zu übermitteln.
+Personenbezogene Daten, die nicht mehr die aktuelle Wohnsitzsituation eines Menschen wiedergeben oder für die Vollziehung der Abgabengesetze nicht mehr benötigt werden, sind im Datenbestand des Bundesministers für Finanzen sofort zu löschen.
 (4b) Das Bundesministerium für Inneres ist verpflichtet, in geeigneter elektronischer Form die im Kraftfahrzeugzentralregister nach Kraftfahrgesetz 1967 gespeicherten Daten über die Zulassung von Kraftfahrzeugen im Bundesgebiet dem Bundesministerium für Finanzen vierteljährlich zum Zwecke der Erhebung von Abgaben zu übermitteln.
 (4c) Der Verband der Versicherungsunternehmen Österreichs ist verpflichtet, in geeigneter elektronischer Form die in der Genehmigungsdatenbank und der Zulassungsevidenzdatenbank nach Kraftfahrgesetz 1967 geführten Daten über die Zulassung von Kraftfahrzeugen im Bundesgebiet dem Bundesministerium für Finanzen zum Zwecke der Erhebung von Abgaben vierteljährlich zu übermitteln.
 (4d) Zum Zweck der Durchführung von Abgaben- oder Monopolverfahren sind die Kriminalpolizei, die Staatsanwaltschaften und die Gerichte ermächtigt, nach der Strafprozeßordnung 1975 – StPO ermittelte personenbezogene Daten, die für solche Verfahren bedeutsam sind, an die Abgabenbehörde zu übermitteln, wenn Grund zur Annahme besteht, dass Abgabenvorschriften oder Monopolvorschriften verletzt worden sind oder sein können.
+(4e) Der Bundesminister für Finanzen ist zur Eintragung, Abfrage und Speicherung von personenbezogenen Daten gemäß § 3 ERegV 2009 im Ergänzungsregister für natürliche Personen berechtigt.
 (5) Die Vorschriften zum Schutz des Brief-, Post- und Fernmeldegeheimnisses bleiben unberührt.
 
 ## § 159
@@ -1645,11 +1661,12 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 § 203. Bei Abgaben, die nach den Abgabenvorschriften in Wertzeichen (Stempelmarken) zu entrichten sind, ist ein Abgabenbescheid nur zu erlassen, wenn die Abgabe in Wertzeichen nicht vorschriftsmäßig entrichtet worden ist.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40018892","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 204","id":"NOR40205348","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 § 204. (1) Der festgesetzte Abgabenbetrag oder die Summe der in einem Bescheid festgesetzten Abgabenbeträge ist auf volle Cent abzurunden oder aufzurunden. Hiebei sind Beträge unter 0,5 Cent abzurunden, Beträge ab 0,5 Cent aufzurunden.
 (2) Für die Selbstberechnung von Abgaben (§ 201) gilt Abs. 1 sinngemäß.
 (3) Obliegt einem abgabenrechtlich Haftungspflichtigen die Selbstberechnung und Abfuhr einbehaltener Steuerabzugsbeträge (§ 202), gilt Abs. 1 sinngemäß für die Endsumme des abzuführenden Betrages.
+(4) Zinsen, hinsichtlich derer der Abgabenanspruch laufend entsteht, sind mit einem Tageszinssatz zu berechnen, wobei ein Jahr mit 365 Tagen zugrunde zu legen ist. Der Tageszinssatz ist auf vier Kommastellen zu runden.
 
 ## § 205
 <!-- {"label":"§ 205","id":"NOR40145157","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -1750,23 +1767,19 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (6) Soweit eine Abgabe nur deswegen als nicht entrichtet anzusehen ist, weil vor dem Ablauf einer zur Entrichtung einer anderen Abgabenschuldigkeit zur Verfügung stehenden Zahlungsfrist eine Verrechnung gemäß § 214 auf diese andere Abgabenschuldigkeit erfolgte, steht dem Abgabepflichtigen für die Entrichtung der erstgenannten Abgabe eine Nachfrist bis zum Ablauf der später endenden Zahlungsfrist für eine der genannten Abgaben zu.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR40173933","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 211","id":"NOR40205350","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
-§ 211. (1) Abgaben gelten in nachstehend angeführten Fällen als entrichtet:
-- a) bei Barzahlungen am Tag der Zahlung, bei Abnahme von Bargeld durch den Vollstrecker am Tag der Abnahme;
-- b) bei Einzahlungen mit Erlagschein am Tag, der sich aus dem Tagesstempel des Aufgabepostamtes ergibt;
-- c) bei Einzahlung durch Postanweisung,
-  - 1. wenn der eingezahlte Betrag der empfangsberechtigten Kasse bar ausgezahlt wird, am Tag der Auszahlung,
-  - 2. wenn der eingezahlte Betrag auf das Postscheckkonto der empfangsberechtigten Kasse überwiesen wird, am Tag der Überweisung durch das Abgabepostamt;
-- d) bei Überweisung auf das Postscheckkonto oder ein sonstiges Konto der empfangsberechtigten Kasse am Tag der Gutschrift;
-- e) bei Einziehung einer Abgabe durch Postauftrag am Tag der Einlösung;
-- f) bei Zahlung mit Scheck an dem in lit. a oder lit. d bezeichneten Tag, je nachdem der Scheck bar oder im Verrechnungsweg eingelöst wird;
-- g) bei Umbuchung oder Überrechnung von Guthaben (§ 215) eines Abgabepflichtigen auf Abgabenschuldigkeiten desselben Abgabepflichtigen am Tag der Entstehung der Guthaben, auf Abgabenschuldigkeiten eines anderen Abgabepflichtigen am Tag der nachweislichen Antragstellung, frühestens jedoch am Tag der Entstehung der Guthaben;
-- h) bei Entrichtung in Wertzeichen (Stempelmarken) mit der vorschriftsmäßigen Verwendung der Wertzeichen.
-(2) Erfolgt in den Fällen des Abs. 1 lit. c die Auszahlung oder Überweisung durch das Abgabepostamt oder in den Fällen des Abs. 1 lit. d die Gutschrift auf dem Postscheckkonto oder dem sonstigen Konto der empfangsberechtigten Kasse zwar verspätet, aber noch innerhalb von drei Tagen nach Ablauf der zur Entrichtung einer Abgabe zustehenden Frist, so hat die Verspätung ohne Rechtsfolgen zu bleiben; in den Lauf der dreitägigen Frist sind Samstage, Sonntage, gesetzliche Feiertage, der Karfreitag und der 24. Dezember nicht einzurechnen.
-(3) Erfolgt in den Fällen des Abs. 1 lit. f die Gutschrift auf Grund eines Schecks im Verrechnungsweg, so gilt Abs. 2 sinngemäß.
-(4) Die Entrichtung von Abgaben durch Hingabe von Wechseln ist unzulässig.
-(5) Erfolgt die Entrichtung im Wege der Überweisung gemäß Abs. 1 lit. c oder d, so hat die Beauftragung mittels Electronic-Banking zu erfolgen, wenn dies dem Abgabepflichtigen zumutbar ist. Die nähere Regelung kann der Bundesminister für Finanzen durch Verordnung treffen. In der Verordnung kann auch festgelegt werden, dass bestimmte Formen einer Electronic-Banking-Überweisung zu verwenden sind.
+§ 211. (1) Unbeschadet besonderer landes- oder gemeinderechtlicher Vorschriften gelten Abgaben in nachstehend angeführten Fällen als entrichtet:
+- 1. bei Überweisung auf das Konto der empfangsberechtigten Kasse am Tag der Gutschrift;
+(Anm.: Z 2 tritt mit 1.7.2019 in Kraft)
+- 3. bei Einzahlungen mit Erlagschein an dem Tag, der sich aus dem Tagesstempel des kontoführenden Kreditinstituts der empfangsberechtigten Kasse ergibt;
+- 4. bei Umbuchung oder Überrechnung von Guthaben (§ 215) eines Abgabepflichtigen auf Abgabenschuldigkeiten desselben Abgabepflichtigen am Tag der Entstehung der Guthaben, auf Abgabenschuldigkeiten eines anderen Abgabepflichtigen am Tag der nachweislichen Antragstellung, frühestens jedoch am Tag der Entstehung der Guthaben;
+- 5. bei Barzahlungen am Tag der Zahlung, bei Abnahme von Bargeld durch den Vollstrecker am Tag der Abnahme.
+(2) Erfolgt in den Fällen des Abs. 1 Z 1 die Gutschrift auf dem Konto der empfangsberechtigten Kasse zwar verspätet, aber noch innerhalb von drei Tagen nach Ablauf der zur Entrichtung einer Abgabe zustehenden Frist, so bleibt die Verspätung ohne Rechtsfolgen; in den Lauf der dreitägigen Frist sind Samstage, Sonntage, gesetzliche Feiertage, der Karfreitag und der 24. Dezember nicht einzurechnen.
+(3) Erfolgt die Entrichtung im Wege der Überweisung gemäß Abs. 1 Z 1, so hat die Beauftragung mittels Electronic-Banking zu erfolgen, wenn dies dem Abgabepflichtigen zumutbar ist. Die nähere Regelung kann der Bundesminister für Finanzen durch Verordnung treffen. In der Verordnung kann auch festgelegt werden, dass bestimmte Formen einer Electronic-Banking-Überweisung zu verwenden sind.
+(Anm.: Abs. 4 und 5 treten mit 1.7.2019 in Kraft)
+(6) Die Entrichtung von Abgaben auf andere als in Abs. 1 angeführte Arten, mit Ausnahme der Verwendung sonstiger Gutschriften und Guthaben sowie der Aufrechnung (§ 1438 ff ABGB), ist unzulässig.
+(7) Zahlt oder überweist ein anderer als der Abgabepflichtige oder erfolgt die Entrichtung durch Umbuchung oder Überrechnung von Guthaben eines anderen Abgabepflichtigen, ist die Einlösung der Forderung (§ 1358 ABGB und § 1422 ABGB) ausgeschlossen.
 
 ## § 212
 <!-- {"label":"§ 212","id":"NOR40145073","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -1833,7 +1846,7 @@ Aussetzungszinsen in Höhe von zwei Prozent über dem jeweils geltenden Basiszin
 § 213a. Für Landes- und Gemeindeabgaben gilt § 213 nicht.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR40104675","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 214","id":"NOR40205352","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 § 214. (1) In den Fällen einer zusammengefaßten Verbuchung der Gebarung sind Zahlungen und sonstige Gutschriften, soweit im folgenden nicht anderes bestimmt ist, auf die dem Fälligkeitstag nach ältesten verbuchten Abgabenschuldigkeiten zu verrechnen; an die Stelle des Fälligkeitstages hat der davon abweichende zuletzt maßgebliche gesetzlich zustehende oder durch Bescheid zuerkannte Zahlungstermin zu treten. Haben mehrere Abgabenschuldigkeiten denselben Fälligkeitstag oder denselben davon abweichenden Zahlungstermin und reicht ein zu verrechnender Betrag zur Tilgung aller gleichzeitig zu entrichtenden Abgabenschuldigkeiten nicht aus, so hat die Verrechnung bei demselben Zahlungstermin auf die dem Fälligkeitstag nach ältesten verbuchten Abgabenschuldigkeiten und bei demselben Fälligkeitstag auf die früher verbuchten Abgabenschuldigkeiten zu erfolgen. Abgabenschuldigkeiten, für welche ein Pfandrecht besteht, gelten als dem Fälligkeitstag nach jüngste verbuchte Abgabenschuldigkeiten, es sei denn, das Pfandrecht wurde vertraglich eingeräumt. Die Verbuchung von Abgabenschuldigkeiten ist ohne unnötigen Aufschub und in einer von sachlichen Gesichtspunkten bestimmten Reihenfolge vorzunehmen.
 (2) In den Fällen einer gemäß § 201 Abs. 4 zusammengefaßten Festsetzung von Abgaben gilt Abs. 1 mit der Maßgabe, daß als Fälligkeitstag der gesamten Abgabennachforderung der Fälligkeitstag der jüngsten zusammengefaßt festgesetzten Abgabenschuldigkeit anzusehen ist.
@@ -1846,7 +1859,7 @@ betreffen.
 Dies gilt sinngemäß für die Verwendung sonstiger Gutschriften, soweit sie im Zusammenhang mit einer in den Abgabenvorschriften vorgesehenen Selbstbemessung oder Einbehaltung und Abfuhr von Abgaben entstehen.
 (5) Wurde eine Verrechnungsweisung im Sinn des Abs. 4 erteilt und wurde hiebei irrtümlich eine unrichtige Abgabenart oder ein unrichtiger Zeitraum angegeben, so sind über Antrag die Rechtsfolgen der irrtümlich erteilten Verrechnungsweisung aufzuheben oder nicht herbeizuführen; dies gilt nicht für die vor der Antragstellung durchgeführten Einbringungsmaßnahmen und die im Zusammenhang mit diesen angefallenen Nebengebühren. Der Antrag kann nur binnen drei Monaten ab Erteilung der unrichtigen Verrechnungsweisung gestellt werden.
 Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4 irrtümlich nicht erteilt wurde.
-(6) Zahlungen und sonstige Gutschriften, die unter Bezugnahme auf eine Mahnung oder im Zuge eines Vollstreckungsverfahrens erfolgen, sind in erster Linie auf die Abgabenschuldigkeiten zu verrechnen, die Gegenstand der Mahnung oder des Vollstreckungsverfahrens sind.
+(6) Zahlungen und sonstige Gutschriften, die unter Bezugnahme auf eine Mahnung, im Zuge eines Vollstreckungsverfahrens oder auf Grund eines SEPA-Lastschriftmandats erfolgen, sind in erster Linie mit Abgabenschuldigkeiten zu verrechnen, die Gegenstand der Mahnung, des Vollstreckungsverfahrens oder des SEPA-Lastschriftmandats sind.
 (7) In den Fällen einer zusammengefaßten Verbuchung der Gebarung gemäß § 213 Abs. 4 sind Zahlungen für Rechnung eines Gesamtschuldners, der nicht alle zusammengefaßt verbuchten Abgaben schuldet, ausschließlich auf die ihn betreffenden verbuchten Abgabenschuldigkeiten zu verrechnen, wenn auf dem Zahlungsbeleg ausdrücklich eine diesbezügliche Widmung verfügt wurde. Soweit sich durch nachträgliche Abänderung oder Aufhebung eines maßgeblichen Abgaben- oder Haftungsbescheides erweist, daß die für Rechnung eines Gesamtschuldners zu verrechnen gewesenen Beträge die Abgaben übersteigen, für die er in Anspruch zu nehmen war, ist der übersteigende Betrag durch Umbuchung aus der zusammengefaßten Verbuchung der Gebarung herauszulösen. Wurde eine Widmung irrtümlich nicht verfügt, so gilt Abs. 5 sinngemäß mit der Maßgabe, dass der Antrag binnen drei Monaten ab nachträglicher Abänderung oder Aufhebung des maßgeblichen Abgaben- oder Haftungsbescheides zulässig ist.
 (8) Eine sich aus einem Abgabenbescheid ergebende sonstige Gutschrift ist auf die den Gegenstand des Bescheides betreffenden verbuchten Abgabenschuldigkeiten zu verrechnen; ein sodann noch verbleibender Teil der sonstigen Gutschrift ist für den Fall, daß der Abgabenbescheid die Festsetzung von Vorauszahlungen für einen kürzeren Zeitraum als ein Kalenderjahr zum Gegenstand hat, auf gleichartige, dasselbe Kalenderjahr betreffende ältere verbuchte Vorauszahlungsschuldigkeiten zu verrechnen. Wird ein Abgabenbescheid ohne gleichzeitige Neufestsetzung der Abgabe aufgehoben oder wird durch Bescheid ausgesprochen, daß die Voraussetzungen für eine Abgabenfestsetzung nicht vorliegen, so ist eine sich daraus ergebende sonstige Gutschrift in gleicher Weise zu verrechnen.
 
@@ -1864,7 +1877,7 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 § 216. Mit Bescheid (Abrechnungsbescheid) ist über die Richtigkeit der Verbuchung der Gebarung (§ 213) sowie darüber, ob und inwieweit eine Zahlungsverpflichtung durch Erfüllung eines bestimmten Tilgungstatbestandes erloschen ist, auf Antrag des Abgabepflichtigen (§ 77) abzusprechen. Ein solcher Antrag ist nur innerhalb von fünf Jahren nach Ablauf des Jahres, in dem die betreffende Verbuchung erfolgt ist oder erfolgen hätte müssen, zulässig.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR40145076","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 217","id":"NOR40205353","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **2. Säumniszuschläge**
 § 217. (1) Wird eine Abgabe, ausgenommen Nebengebühren (§ 3 Abs. 2 lit. d), nicht spätestens am Fälligkeitstag entrichtet, so sind nach Maßgabe der folgenden Bestimmungen Säumniszuschläge zu entrichten.
@@ -1875,7 +1888,7 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 - b) ihre Einbringung gemäß § 230 Abs. 2, 3, 5 oder 6 gehemmt ist,
 - c) ein Zahlungsaufschub im Sinn des § 212 Abs. 2 zweiter Satz nicht durch Ausstellung eines Rückstandsausweises (§ 229) als beendet gilt,
 - d) ihre Einbringung gemäß § 231 ausgesetzt ist.
-(5) Die Verpflichtung zur Entrichtung eines Säumniszuschlages gemäß Abs. 2 entsteht nicht, soweit die Säumnis nicht mehr als fünf Tage beträgt und der Abgabepflichtige innerhalb der letzten sechs Monate vor dem Eintritt der Säumnis alle Abgabenschuldigkeiten, hinsichtlich derer die Gebarung (§ 213) mit jener der nicht zeitgerecht entrichteten Abgabenschuldigkeit zusammengefasst verbucht wird, zeitgerecht entrichtet hat. In den Lauf der fünftägigen Frist sind Samstage, Sonntage, gesetzliche Feiertage, der Karfreitag und der 24. Dezember nicht einzurechnen; sie beginnt in den Fällen des § 211 Abs. 2 und 3 erst mit dem Ablauf der dort genannten Frist.
+(5) Die Verpflichtung zur Entrichtung eines Säumniszuschlages gemäß Abs. 2 entsteht nicht, soweit die Säumnis nicht mehr als fünf Tage beträgt und der Abgabepflichtige innerhalb der letzten sechs Monate vor dem Eintritt der Säumnis alle Abgabenschuldigkeiten, hinsichtlich derer die Gebarung (§ 213) mit jener der nicht zeitgerecht entrichteten Abgabenschuldigkeit zusammengefasst verbucht wird, zeitgerecht entrichtet hat. In den Lauf der fünftägigen Frist sind Samstage, Sonntage, gesetzliche Feiertage, der Karfreitag und der 24. Dezember nicht einzurechnen; sie beginnt in den Fällen des § 211 Abs. 2 erst mit dem Ablauf der dort genannten Frist.
 (6) Wird vor dem Ende einer für die Entrichtung einer Abgabe zustehenden Frist ein Vollstreckungsbescheid (§ 230 Abs. 7) erlassen, so tritt die Verpflichtung zur Entrichtung des Säumniszuschlages gemäß Abs. 2 erst mit dem ungenützten Ablauf dieser Frist, spätestens jedoch einen Monat nach Erlassung des Vollstreckungsbescheides ein und beginnt erst ab diesem Zeitpunkt die Dreimonatsfrist des Abs. 3 erster Satz zu laufen.
 (7) Auf Antrag des Abgabepflichtigen sind Säumniszuschläge insoweit herabzusetzen bzw. nicht festzusetzen, als ihn an der Säumnis kein grobes Verschulden trifft, insbesondere insoweit bei nach Abgabenvorschriften selbst zu berechnenden Abgaben kein grobes Verschulden an der Unrichtigkeit der Selbstberechnung vorliegt.
 (8) Im Fall der nachträglichen Herabsetzung der Abgabenschuld hat die Berechnung der Säumniszuschläge unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen; dies gilt sinngemäß
@@ -1891,6 +1904,11 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 - 1. § 217 Abs. 3 ist nicht anzuwenden,
 - 2. Säumniszuschläge werden im Zeitpunkt der Zustellung des sie festsetzenden Bescheides fällig,
 - 3. abweichend von § 217 Abs. 10 erster Satz sind Säumniszuschläge, die den Betrag von fünf Euro nicht erreichen, nicht festzusetzen.
+
+## § 218
+<!-- {"label":"§ 218","id":"NOR40205354","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+
+§ 218. Kosten, die der Abgabenbehörde bei der Entrichtung gemäß § 211 Abs. 1 Z 2 aufgrund mangelnder Deckung des Kontos, bei Widerruf eines Zahlungsvorganges gemäß § 34 Abs. 2 Zahlungsdienstegesetz – ZaDiG, BGBl. I Nr. 66/2009, oder Erstattung gemäß § 45 ZaDiG entstehen, sind vom Abgabepflichtigen zu ersetzen.
 
 ## § 222
 <!-- {"label":"§ 222","id":"NOR40247346","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
@@ -2417,16 +2435,17 @@ so kann das Verwaltungsgericht mit Beschluss die Beschwerde durch Aufhebung des 
 (3) Im Verfahren betreffend Bescheide, die Erkenntnisse (Abs. 1) abändern, aufheben oder ersetzen, sind die Abgabenbehörden an die für das Erkenntnis maßgebliche, dort dargelegte Rechtsanschauung gebunden. Dies gilt auch dann, wenn das Erkenntnis einen kürzeren Zeitraum als der spätere Bescheid umfasst.
 
 ## § 280
-<!-- {"label":"§ 280","id":"NOR40189980","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 280","id":"NOR40205375","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
-§ 280. (1) Ausfertigungen von Erkenntnissen und Beschlüssen der Verwaltungsgerichte haben zu enthalten:
-- a) den Namen des Richters,
+§ 280. (1) Urschriften und Ausfertigungen von Erkenntnissen und Beschlüssen der Verwaltungsgerichte haben zu enthalten:
+- a) die Bezeichnung des Verwaltungsgerichtes und den Namen des Richters,
 - b) die Namen der Parteien des Beschwerdeverfahrens und ihrer Vertreter,
 - c) die Bezeichnung des angefochtenen Bescheides,
 - d) den Spruch, einschließlich der Entscheidung, ob eine Revision beim Verwaltungsgerichtshof nach Art. 133 Abs. 4 B-VG zulässig ist,
 - e) die Begründung,
-- f) im Verfahren eines Senates die Unterschrift des Senatsvorsitzenden, in den übrigen Fällen die Unterschrift des Einzelrichters.
-(2) Ausfertigungen von Erkenntnissen und Beschlüssen der Senate haben überdies die Namen der Senatsmitglieder und des etwa beigezogenen Schriftführers zu enthalten.
+- f) im Verfahren eines Senates die Unterschrift des Senatsvorsitzenden bzw. in den Fällen des § 272 Abs. 4 des Berichterstatters, in den übrigen Fällen die Unterschrift des Einzelrichters; bei schriftlichen Ausfertigungen kann an die Stelle der Unterschrift die Beglaubigung der Kanzlei treten, dass die Ausfertigung mit der Urschrift übereinstimmt und diese die eigenhändig beigesetzte Unterschrift aufweist; Ausfertigungen in Form von elektronischen Dokumenten müssen an Stelle der Unterschrift oder Beglaubigung mit einer Amtssignatur (§ 19 EGovernment-Gesetz) versehen sein; Ausfertigungen in Form von Ausdrucken von mit einer Amtssignatur versehenen elektronischen Dokumenten oder von Kopien solcher Ausdrucke brauchen keine weiteren Voraussetzungen erfüllen,
+- g) das Datum der mündlichen Verkündung, sonst das Datum der Unterfertigung.
+(2) Urschriften und Ausfertigungen von Erkenntnissen und Beschlüssen der Senate haben überdies die Namen der Senatsmitglieder und des etwa beigezogenen Schriftführers zu enthalten.
 (3) Erkenntnisse sind im Namen der Republik zu verkünden und auszufertigen
 (4) Ausfertigungen von Erkenntnissen und Beschlüssen haben eine Belehrung über die Möglichkeit der Erhebung einer Beschwerde an den Verfassungsgerichtshof und einer ordentlichen oder außerordentlichen Revision an den Verwaltungsgerichtshof zu enthalten. Das Verwaltungsgericht hat ferner hinzuweisen:
 - a) auf die bei der Einbringung einer solchen Beschwerde bzw. Revision einzuhaltenden Fristen;
@@ -2439,6 +2458,12 @@ so kann das Verwaltungsgericht mit Beschluss die Beschwerde durch Aufhebung des 
 § 281. (1) Im Beschwerdeverfahren können nur einheitliche Entscheidungen (Beschwerdevorentscheidungen, Erkenntnisse und gemäß § 278 aufhebende Beschlüsse) getroffen werden. Sie wirken für und gegen die gleichen Personen wie der angefochtene Bescheid.
 (2) Ein Erkenntnis über das Bestehen und die Höhe einer Abgabenschuld, das auf Grund einer vom Haftungspflichtigen eingebrachten Bescheidbeschwerde (§ 248) ergeht, wirkt auch für und gegen den Abgabepflichtigen.
 (3) Eine einheitliche Entscheidung unterbleibt abweichend von Abs. 1, wenn in einem Dokument, das Form und Inhalt eines Feststellungsbescheides (§ 188) hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet werden, die nicht oder nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht oder nicht mehr handlungsfähig sind (zB infolge eines Genehmigungsvorbehalts bei Bestellung eines gerichtlichen Erwachsenenvertreters). Dies steht der Wirksamkeit als Erkenntnis nicht entgegen. Ein solches Erkenntnis wirkt lediglich gegenüber den übrigen, denen im Spruch Einkünfte zugerechnet bzw. nicht zugerechnet werden.
+
+## § 281a
+<!-- {"label":"§ 281a","id":"NOR40205380","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+
+**18a. Verständigung**
+§ 281a. Wenn das Verwaltungsgericht nach einer Vorlage (§ 265) zur Auffassung gelangt, dass noch eine Beschwerdevorentscheidung zu erlassen ist oder ein Vorlageantrag nicht eingebracht wurde, hat es die Parteien darüber unverzüglich formlos in Kenntnis zu setzen.
 
 ## § 282
 <!-- {"label":"§ 282","id":"NOR40145115","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -2658,9 +2683,9 @@ gerichtet ist, als nicht zulässig zurückgewiesen, weil das Dokument kein Besch
 Abgabenbehörden im Sinn des § 299 im Anwendungsbereich des § 288 sind nur Abgabenbehörden erster Instanz.
 
 ## § 300
-<!-- {"label":"§ 300","id":"NOR40189983","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 300","id":"NOR40205377","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
-§ 300. (1) Ab Vorlage der Beschwerde (§ 265) bzw. ab Einbringung einer Vorlageerinnerung (§ 264 Abs. 6) bzw. in den Fällen des § 262 Abs. 2 bis 4 (Unterbleiben einer Beschwerdevorentscheidung) ab Einbringung der Bescheidbeschwerde können Abgabenbehörden beim Verwaltungsgericht mit Bescheidbeschwerde angefochtene Bescheide und allfällige Beschwerdevorentscheidungen bei sonstiger Nichtigkeit weder abändern noch aufheben. Sie können solche Bescheide, wenn sich ihr Spruch als nicht richtig erweist, nur dann aufheben,
+§ 300. (1) Ab Vorlage der Beschwerde (§ 265) bzw. ab Einbringung einer Vorlageerinnerung (§ 264 Abs. 6) bzw. in den Fällen des § 262 Abs. 2 bis 4 (Unterbleiben einer Beschwerdevorentscheidung) ab Einbringung der Bescheidbeschwerde können Abgabenbehörden beim Verwaltungsgericht mit Bescheidbeschwerde angefochtene Bescheide und allfällige Beschwerdevorentscheidungen bei sonstiger Nichtigkeit weder abändern noch aufheben. Die Verpflichtung zur Erlassung einer Beschwerdevorentscheidung (§ 262 Abs. 1) wird dadurch nicht berührt. Sie können solche Bescheide, wenn sich ihr Spruch als nicht richtig erweist, nur dann aufheben,
 - a) wenn der Beschwerdeführer einer solchen Aufhebung gegenüber dem Verwaltungsgericht nach Vorlage der Beschwerde zugestimmt hat und
 - b) wenn das Verwaltungsgericht mit Beschluss die Zustimmungserklärung an die Abgabenbehörde unter Setzung einer angemessenen Frist zur Aufhebung weitergeleitet hat und
 - c) wenn die Frist (lit. b) noch nicht abgelaufen ist.
@@ -2838,7 +2863,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40202627","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 323","id":"NOR40205379","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2899,6 +2924,15 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (51) Die §§ 264 Abs. 6 und 7, 272 Abs. 4, 280 Abs. 1 und 2, 283 Abs. 2, 291, 292 und 300, jeweils in der Fassung des Bundesgesetzes, BGBl. I Nr. 117/2016, treten mit 1. Jänner 2017 in Kraft.
 (52) § 48a Abs. 4, § 48b Abs. 3, § 114 Abs. 4 und § 158 Abs. 4 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, treten mit dem auf die Kundmachung folgenden Tag in Kraft. Der Bundesminister für Finanzen kann zur Vorbereitung einer umfassenden Umsetzung des § 48b Abs. 3 in einer Verordnung Pilotierungen mit Betreibern von in § 48b Abs. 3 Z 1 lit. a bis d genannten Institutionen vorsehen, wobei § 48b Abs. 3 sinngemäß zur Anwendung kommt. Zusätzlich zum vbPK-ZU kann ein indirekt personenbezogenes Identifikationsmerkmal übermittelt werden. Die Pilotierungsphase kann nach Maßgabe der technischen und organisatorischen Voraussetzungen auch zeitlich befristet werden.
 (53) § 48b Abs. 3 Z 1 lit. a, die §§ 48d bis 48i samt Unterabschnittsüberschrift, § 97 Abs. 3, § 97a Z 1 und § 114 Abs. 4, jeweils in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(54) Die §§ 76, 82, 83, 171, 188 und 281, jeweils in der Fassung des BGBl. I Nr. 62/2018, treten mit 1. Juli 2018 in Kraft.
+(55) 1. Die §§ 148 Abs. 3a und 153a bis 153g treten mit 1. Jänner 2019 in Kraft.
+- 2. Für Unternehmer, die am 31. Dezember 2018 am Pilotprojekt „Horizontal Monitoring“ teilgenommen und bis zum 30. Juni 2019 einen Antrag gemäß § 153b gestellt haben, ist das Pilotprojekt so lange fortzusetzen, bis die lückenlose Überführung in die begleitende Kontrolle gewährleistet ist, falls im Zeitpunkt der Antragstellung alle Voraussetzungen der §§ 153a bis 153g vorliegen; das Erfüllen der Voraussetzung des § 153b Abs. 4 Z 3 ist nicht erforderlich.
+- 3. Die begleitende Kontrolle ist laufend zu evaluieren. Spätestens am 31. Dezember 2024 ist ein Evaluationsbericht vorzulegen, der unter anderem genaue Angaben im Hinblick auf eine allfällige Absenkung der Umsatzerlösgrenze zu enthalten hat. Weiters ist die bisherige Auswirkung der begleitenden Kontrolle auf den Aufwand der Unternehmer und der Abgabenbehörden zu analysieren und die anzunehmende Auswirkung einer Absenkung der Umsatzerlösgrenze auf die Abgabenbehörden darzustellen.
+(56) § 118 Abs. 2 Z 1 bis 3 und Z 5, § 209a Abs. 2, § 240a und § 304, jeweils in der Fassung des BGBl. I Nr. 62/2018, treten mit 1. Jänner 2019 in Kraft.
+(57) § 22 in der Fassung des BGBl. I Nr. 62/2018 ist erstmals auf Sachverhalte anzuwenden, die nach dem 1. Jänner 2019 verwirklicht werden.
+(58) § 118 Abs. 5a, § 211 Abs. 1 Z 2, Abs. 4 und Abs. 5, jeweils in der Fassung des BGBl. I Nr. 62/2018, treten mit 1. Juli 2019 in Kraft. § 211 Abs. 6 ist auf Landes- und Gemeindeabgaben ab 1. Juli 2019 anzuwenden.
+(59) § 118 Abs. 2 Z 4 in der Fassung des BGBl. I Nr. 62/2018 tritt mit 1. Jänner 2020 in Kraft.
+(60) § 40b in der Fassung des BGBl. I Nr. 62/2018 ist auf alle offenen Verfahren anzuwenden. Ist zur Erfüllung der Voraussetzungen des § 40b eine Änderung der Rechtsgrundlage erforderlich, ist die geänderte Satzung entgegen § 43 für das offene Verfahren zu berücksichtigen, wenn die Änderung vor dem 30. Juni 2019 erfolgt.
 
 ## § 323a
 <!-- {"label":"§ 323a","id":"NOR40118966","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
