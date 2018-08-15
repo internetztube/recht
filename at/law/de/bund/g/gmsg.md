@@ -13,11 +13,11 @@ language_status: "official"
 # Gemeinsamer Meldestandard-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40174148","since":"2016-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40205315","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **1. Hauptstück**
 **Allgemeine Bestimmungen**
-**Umsetzung von Unionsrecht und einem Regierungsübereinkommen**
+**Umsetzung von Unionsrecht und der mehrseitigen Vereinbarung**
 § 1. (1) Dieses Bundesgesetz regelt die Durchführung der Amtshilfe zwischen Österreich und den anderen Mitgliedstaaten der Europäischen Union (Mitgliedstaaten) im Rahmen des globalen Standards für den automatischen Informationsaustausch über Finanzkonten in Steuersachen auf Grund der Richtlinie 2011/16/EU über die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung und zur Aufhebung der Richtlinie 77/799/EWG, ABl. Nr. L 64 vom 11.03.2011 S. 1, zuletzt geändert durch die Richtlinie 2014/107/EU, ABl. Nr. L 359 vom 16.12.2014 S. 1 (im Folgenden: Amtshilferichtlinie).
 (2) Dieses Bundesgesetz regelt weiters die Durchführung der Amtshilfe zwischen Österreich und anderen Staaten, die nicht Mitgliedstaaten sind, im Rahmen des globalen Standards für den automatischen Informationsaustausch über Finanzkonten in Steuersachen.
 
@@ -28,7 +28,7 @@ language_status: "official"
 § 2. Die Bestimmungen dieses Bundesgesetzes betreffend die Identifikation von meldepflichtigen Konten und die Meldung der entsprechenden Finanzinformationen sind ungeachtet anderer gesetzlicher Bestimmungen anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40174150","since":"2016-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40205316","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Allgemeine Meldepflichten**
 § 3. (1) Vorbehaltlich des § 6 meldet jedes meldende Finanzinstitut für jedes meldepflichtige Konto dieses meldenden Finanzinstitutes dem Finanzamt, das für die Erhebung der Körperschaftsteuer des meldenden Finanzinstituts zuständig ist, die folgenden Informationen:
@@ -36,18 +36,18 @@ language_status: "official"
   - a) Name,
   - b) Adresse,
   - c) Ansässigkeitsstaat(en),
-  - d) Steueridentifikationsnummer(n), sowie
+  - d) ausländische Steueridentifikationsnummer(n), sowie
   - e) Geburtsdatum und Geburtsort (bei natürlichen Personen),
 - 2. von jedem Rechtsträger, der Kontoinhaber ist und für den nach Anwendung der Verfahren zur Erfüllung der Sorgfaltspflichten nach den §§ 33 bis 53 eine oder mehrere beherrschende Person(en) ermittelt wurden, die meldepflichtige Personen sind
   - a) Name,
   - b) Adresse,
   - c) Ansässigkeitsstaat(en) und (sofern vorhanden) andere Ansässigkeitsstaaten und
-  - d) Steueridentifikationsnummer(n);
+  - d) ausländische Steueridentifikationsnummer(n);
   - e) sowie von jeder meldepflichtigen Person
     - aa) Name,
     - bb) Adresse,
     - cc) Ansässigkeitsstaat(en)
-    - dd) Steueridentifikationsnummer(n), sowie
+    - dd) ausländische Steueridentifikationsnummer(n), sowie
     - ee) Geburtsdatum und Geburtsort.
 (2) Weiters sind die folgenden Informationen zu melden:
 - 1. die Kontonummer oder deren funktionale Entsprechung, wenn keine Kontonummer vorhanden ist;
@@ -61,18 +61,22 @@ language_status: "official"
 (6) In den gemeldeten Informationen muss die Währung genannt werden, auf die die Beträge lauten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40174151","since":"2016-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40205317","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
-**Zeitpunkt und Form der Meldung**
-§ 4. (1) Meldende Finanzinstitute haben die Meldung jeweils bis Ende des Monates Juni eines Kalenderjahres für den davor liegenden Meldezeitraum zu übermitteln. Die Übermittlung hat elektronisch zu erfolgen. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung mit Verordnung festzulegen. Die Meldung gilt als Abgabenerklärung.
+**Zeitpunkt, Form und Übermittlung der Meldung**
+§ 4. (1) Meldende Finanzinstitute haben die Meldung jeweils bis Ende des Monates Juli eines Kalenderjahres für den davor liegenden Meldezeitraum zu übermitteln. Die Übermittlung hat elektronisch zu erfolgen. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung mit Verordnung festzulegen. Die Meldung gilt als Abgabenerklärung.
 (2) § 112 Abs. 2 ist sinngemäß anzuwenden.
+(3) Die meldenden Finanzinstitute melden dem Finanzamt gemäß § 3 Abs. 1 nur Informationen betreffend jene Staaten und Jurisdiktionen, die
+- 1. teilnehmende Staaten gemäß § 91 Z 1 und Z 3 sind, oder
+- 2. teilnehmende Staaten gemäß § 91 Z 2 sind, welche entweder die in § 7 der mehrseitigen Vereinbarung vom 29. Oktober 2014, BGBl. III Nr. 182/2017, über den automatischen Austausch von Informationen über Finanzkonten (OECD-MCAA) geforderten Voraussetzungen erfüllen oder ein anderes bilaterales Übereinkommen abgeschlossen haben. Eine Liste dieser Staaten und Jurisdiktionen findet sich in der Verordnung des Bundesministers für Finanzen zu § 91 Z 2 GMSG über die Liste der teilnehmenden Staaten in der jeweils gültigen Fassung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40174152","since":"2016-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40205318","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Identifikation von meldepflichtigen Konten und Information der zu meldenden Personen**
 § 5. (1) Zur Durchführung dieses Bundesgesetzes ist jedes meldende Finanzinstitut berechtigt, die in § 3 bzw. § 12 genannten Informationen für alle Kontoinhaber und sonstigen Kunden hinsichtlich aller bestehenden Konten und aller Neukonten zu ermitteln, zu erfassen, zu speichern und zu verarbeiten, unabhängig davon, ob es sich bei dem Kontoinhaber oder dem sonstigen Kunden um eine meldepflichtige Person im Sinne dieses Gesetzes handelt.
 (2) Jedes meldende Finanzinstitut teilt vor der erstmaligen Übermittlung der Informationen an das zuständige Finanzamt gemäß § 3 jeder betroffenen Person in allgemeiner Form mit oder macht dieser zugänglich, dass die gemäß diesem Gesetz ermittelten Informationen, soweit aufgrund dieses Bundesgesetzes erforderlich, an das Finanzamt übermittelt werden.
+(3) Jedes meldepflichtige Finanzinstitut hat die gemäß diesem Bundesgesetz übermittelten Informationen 5 Jahre nach Ablauf des Meldezeitraumes, auf den sich diese Informationen beziehen, zu löschen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40174153","since":"2016-01-01"} -->
@@ -245,12 +249,12 @@ language_status: "official"
 § 26. Ein meldendes Finanzinstitut muss Verfahren einrichten, mit denen sichergestellt wird, dass die Kundenbetreuer Änderungen der Gegebenheiten bei einem Konto erkennen. Wird ein Kundenbetreuer beispielsweise benachrichtigt, dass der Kontoinhaber eine neue Postadresse in einem teilnehmenden Staat hat, so muss das meldende Finanzinstitut die neue Adresse als eine Änderung der Gegebenheiten betrachten und ist, sofern es sich für die Anwendung von § 16 entscheidet, dazu verpflichtet, die entsprechenden Unterlagen vom Kontoinhaber zu beschaffen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40174174","since":"2016-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40205319","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **3. Abschnitt**
 **Überprüfungszeitraum**
 **Zeitpunkt der erstmaligen Überprüfung**
-§ 27. Die Überprüfung von bestehenden Konten von hohem Wert natürlicher Personen muss bis zum 31. Dezember 2017 abgeschlossen sein. Die Überprüfung von bestehenden Konten von geringerem Wert natürlicher Personen muss bis zum 31. Dezember 2018 abgeschlossen sein.
+§ 27. Die Überprüfung von bestehenden Konten von hohem Wert natürlicher Personen muss bis zum 31. Dezember 2017 abgeschlossen sein. Die Überprüfung von bestehenden Konten von geringerem Wert natürlicher Personen muss bis zum 31. Dezember 2018 abgeschlossen sein. Hinsichtlich teilnehmender Staaten, für die erstmals für den Meldezeitraum 2018 die in § 3 genannten Informationen zu erfassen sind, verschieben sich diese Fristen jedoch auf den 31. Dezember 2018 für bestehende Konten von hohem Wert und auf den 31. Dezember 2019 für bestehende Konten von geringerem Wert.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40174175","since":"2016-01-01"} -->
@@ -352,10 +356,10 @@ language_status: "official"
 § 41. Die Überprüfung bestehender Konten von Rechtsträgern, deren Gesamtkontosaldo oder wert zum 30. September 2016 einen Betrag im Gegenwert von 250 000 US-Dollar nicht übersteigt, zum 31. Dezember eines Folgejahres jedoch diesen Betrag übersteigt, muss innerhalb des Kalenderjahrs nach dem Jahr, in dem der Gesamtkontosaldo oder wert diesen Betrag übersteigt, abgeschlossen sein.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40174189","since":"2016-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR40205320","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Änderung der Gegebenheiten**
-§ 42. Tritt bei bestehenden Konten von Rechtsträgern eine Änderung der Gegebenheiten ein, aufgrund derer dem meldenden Finanzinstitut bekannt ist oder bekannt sein müsste, dass die Selbstauskunft oder andere kontobezogene Unterlagen nicht zutreffend oder unglaubwürdig sind, so muss es den Status des Kontos nach den in den §§ 37 bis 39 festgelegten Verfahren neu bestimmen.
+§ 42. Tritt bei bestehenden Konten von Rechtsträgern eine Änderung der Gegebenheiten ein, aufgrund derer dem meldenden Finanzinstitut bekannt ist oder bekannt sein müsste, dass die Selbstauskunft oder andere kontobezogene Unterlagen nicht zutreffend oder unglaubwürdig sind, so muss es den Status des Kontos nach den in den §§ 37 bis 39 festgelegten Verfahren neu bestimmen. Diese Bestimmung findet auf Neukonten von Rechtsträgern sinngemäß Anwendung.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40174190","since":"2016-01-01"} -->
@@ -810,12 +814,12 @@ Jedes meldende Finanzinstitut kann auf ruhende Konten auch die Bestimmungen für
 § 90. Der Ausdruck „Person eines teilnehmenden Staats“ bedeutet eine natürliche Person oder einen Rechtsträger, die beziehungsweise der nach dem Steuerrecht eines beliebigen teilnehmenden Staats in diesem ansässig ist, oder einen Nachlass eines Erblassers, der in einem beliebigen anderen teilnehmenden Staat ansässig war. In diesem Sinne gilt ein Rechtsträger, bei dem keine steuerliche Ansässigkeit vorliegt, beispielsweise eine Personengesellschaft, eine Limited Liability Partnership oder ein ähnliches Rechtsgebilde, als in dem Staat ansässig, in dem sich der Ort seiner tatsächlichen Geschäftsleitung befindet.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40174238","since":"2016-01-01"} -->
+<!-- {"label":"§ 91","id":"NOR40205321","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Teilnehmender Staat**
 § 91. Der Ausdruck „teilnehmender Staat“ bedeutet:
 - 1. einen anderen Mitgliedstaat der Europäischen Union;
-- 2. einen anderen Staat, mit dem ein Abkommen besteht, wonach der andere Staat die in § 3 genannten Informationen übermittelt. Der Bundesminister für Finanzen wird ermächtigt im Einvernehmen mit dem Hauptausschuss des Nationalrats mit Verordnung festzulegen welche Staaten als teilnehmende Staaten gemäß dem Regierungsübereinkommen vom 29. Oktober 2014 (OECD-MCAA) anzusehen sind. Die Liste der Staaten, die gemäß dieser Verordnung als teilnehmende Staaten anzusehen sind, wird der Europäischen Kommission mitgeteilt.
+- 2. einen anderen Staat, mit dem ein Abkommen besteht, wonach der andere Staat die in § 3 genannten Informationen übermittelt. Der Bundesminister für Finanzen wird ermächtigt, im Einvernehmen mit dem Hauptausschuss des Nationalrats mit Verordnung festzulegen, welche Staaten als teilnehmende Staaten gemäß der mehrseitigen Vereinbarung vom 29. Oktober 2014 (OECD-MCAA), BGBl. III Nr. 182/2017, oder einem anderen bilateralen Übereinkommen anzusehen sind und welche teilnehmenden Staaten die Voraussetzungen des § 7 OECD-MCAA erfüllen. Die Liste der Staaten, die gemäß dieser Verordnung als teilnehmende Staaten anzusehen sind, wird der Europäischen Kommission mitgeteilt.
 - 3. einen anderen Staat,
   - a) mit dem die Europäische Union ein Abkommen geschlossen hat, wonach der andere Staat die in § 3 und § 6 genannten Informationen übermittelt, und
   - b) der in einer von der Europäischen Kommission veröffentlichten Liste angeführt ist.
@@ -980,7 +984,7 @@ macht sich eines Finanzvergehens schuldig und ist mit Geldstrafe bis zu 200 000 
 § 111. Die Kontrolle der Einhaltung der Vorschriften der §§ 3 bis 53 obliegt den Abgabenbehörden des Bundes. Zuständig ist das Finanzamt, das für die Erhebung der Körperschaftsteuer des meldenden Finanzinstituts zuständig ist. Hierbei sind die für die Erhebung der Abgaben geltenden Bestimmungen, wie insbesondere die Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, sinngemäß anzuwenden. Die Meldungen (§ 3) gelten als Abgabenerklärungen.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40174259","since":"2016-01-01"} -->
+<!-- {"label":"§ 112","id":"NOR40205322","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **10. Hauptstück**
 **Übermittlung und Weiterleitung der Informationen**
@@ -996,6 +1000,7 @@ macht sich eines Finanzvergehens schuldig und ist mit Geldstrafe bis zu 200 000 
 - 6. bei Einlagenkonten der Gesamtbruttobetrag der Zinsen, die während des Kalenderjahrs auf das Konto eingezahlt oder dem Konto gutgeschrieben wurden, und
 - 7. bei allen anderen Konten, die nicht unter Z 5 oder Z 6 aufgeführt sind, der Gesamtbruttobetrag, der in Bezug auf das Konto während des Kalenderjahrs an den Kontoinhaber gezahlt oder ihm gutgeschrieben wurde und für den das meldende Finanzinstitut Schuldner ist, einschließlich der Gesamthöhe aller Einlösungsbeträge, die während des Kalenderjahrs an den Kontoinhaber geleistet wurden.
 (2) Die nach Abs. 1 zu übermittelnden Informationen beziehen sich auf Besteuerungszeiträume ab dem 1. Jänner 2017. Abweichend davon sind in Bezug auf Neukonten im Sinne der §§ 82 und 86 bereits Informationen erfasst, die den Zeitraum zwischen 1. Oktober 2016 und 31. Dezember 2016 betreffen.
+(3) Ungeachtet des Abs. 1 erfolgt eine Übermittlung der Informationen gemäß § 3 nur an die zuständige Behörde jener teilnehmenden Staaten gemäß § 91 Z 2, welche die in § 7 der mehrseitigen Vereinbarung vom 29. Oktober 2014, BGBl. III Nr. 182/2017, über den automatischen Austausch von Informationen über Finanzkonten (OECD-MCAA) geforderten Voraussetzungen erfüllen.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR40174260","since":"2016-01-01"} -->
@@ -1024,11 +1029,12 @@ macht sich eines Finanzvergehens schuldig und ist mit Geldstrafe bis zu 200 000 
 § 116. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40189928","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 117","id":"NOR40205323","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2016 in Kraft.
 (2) § 87 Z 7 lit. b und § 96 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft.
+(3) § 5 Abs. 1 in der Fassung des BGBl. I Nr. 62/2018 tritt mit 1. Jänner 2019 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40189929","since":"2016-12-31"} -->
