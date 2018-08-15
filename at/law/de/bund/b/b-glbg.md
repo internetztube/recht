@@ -570,6 +570,7 @@ behauptet,
 (Anm.: Abs. 5a aufgehoben durch BGBl. I Nr. 6/2011)
 (6) Die Geschäftsordnung der Senate der Kommission ist durch Verordnung der Bundeskanzlerin oder des Bundeskanzlers näher zu regeln.
 (7) Für die Sacherfordernisse der Kommission und für die Besorgung ihrer Kanzleigeschäfte hat das Bundeskanzleramt aufzukommen.
+(8) Für die Teilnahme an Verhandlungen oder Einvernahmen vor der Bundes-Gleichbehandlungskommission haben Personen gemäß § 1 Abs. 1 Anspruch auf Ersatz der Reisekosten nach Maßgabe der Reisegebührenvorschriften des Bundes.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40202267","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
