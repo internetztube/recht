@@ -453,14 +453,14 @@ erforderliche Zeitraum bereits verstrichen, so sind der Bundestheaterbedienstete
 (5) Die in den Abs. 3 und 4 genannten Beträge sowie der Divisor in Abs. 4 Z 1 sind mit dem jeweiligen Anpassungsfaktor gemäß § 108 Abs. 5 und § 108f ASVG zu vervielfachen.
 
 ## § 18g
-<!-- {"label":"§ 18g","id":"NOR40185823","since":"2017-09-02","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 18g","id":"NOR40205722","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Versetzung in den Ruhestand von vor 1954 geborenen Bundestheaterbediensteten mit langer beitragsgedeckter Gesamtdienstzeit**
 § 18g. (1) Vor dem 1. Jänner 1954 geborene Bundestheaterbedienstete können eine vorzeitige Versetzung in den Ruhestand frühestens mit Ablauf des Monats beantragen, in dem sie das 60. Lebensjahr vollenden, wenn sie zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 40 Jahren aufweisen. § 2e Abs. 4 ist sinngemäß anzuwenden.
 (2) Zur beitragsgedeckten Gesamtdienstzeit im Sinne des Abs. 1 zählen
 - 1. die anrechenbare Dienstzeit nach § 7 Abs. 1 Z 1 und Abs. 2 bis 6,
 - 2. bedingt oder unbedingt angerechnete Ruhegenussvordienstzeiten, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die die oder der Bundestheaterbedienstete einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
-- 3. Zeiten des Präsenz- oder Zivildienstes bis zum Höchstausmaß von 30 Monaten,
+- 3. Zeiten des Präsenz- oder Zivildienstes,
 - 4. Zeiten der Beschäftigung als Komparse, Statist, Kleindarsteller, Orchestersubstitut oder Zusatzchorsänger bei den Österreichischen Bundestheatern,
 - 5. Zeiten der Kindererziehung im Sinne der §§ 8 Abs. 1 Z 2 lit. g bzw. 227a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3, 6 und 7 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Bundesdienstzeit zählende Zeiten einer Karenz nach dem MSchG oder dem VKG oder entsprechenden Bestimmungen,
 - 6. Zeiten mit Anspruch auf Wochengeld (§ 227 Abs. 1 Z 3 ASVG),
@@ -554,7 +554,7 @@ beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfre
 § 18m. § 5b Abs. 2a gilt auch für Personen, die am 30. Juni 2007 Anspruch auf wiederkehrende Leistungen nach diesem Bundesgesetz haben.
 
 ## § 18n
-<!-- {"label":"§ 18n","id":"NOR40220096","since":"2017-09-02","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 18n","id":"NOR40220097","since":"2018-08-15","amended_by":"BGBl. I Nr. 112/2019"} -->
 
 **Versetzung in den Ruhestand von nach 1953 geborenen Bundestheaterbediensteten mit langer beitragsgedeckter Gesamtdienstzeit**
 § 18n. (1) Nach dem 31. Dezember 1953 geborene Bundestheaterbedienstete können eine vorzeitige Versetzung in den Ruhestand frühestens mit Ablauf des Monats beantragen, in dem sie das 62. Lebensjahr vollenden, wenn sie zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine beitragsgedeckte Gesamtdienstzeit von 42 Jahren aufweisen. § 2e Abs. 4 ist sinngemäß anzuwenden.
@@ -641,7 +641,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (8) Die Kontoerstgutschrift bzw. die Gesamtgutschrift für das Jahr 2013 ist bei nachträglichen Änderungen der für die Bemessung maßgebenden Werte neu zu berechnen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40202332","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 22","id":"NOR40205724","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **ABSCHNITT IV**
 **SCHLUSSBESTIMMUNGEN**
@@ -744,6 +744,11 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 - 3. § 19 Abs. 4 und der Entfall des § 19 Abs. 6 mit dem der Kundmachung folgenden Tag.
 (44) § 2b Abs. 1 erster Satz, § 2e Abs. 1 und 4, § 2f Abs. 1 und 2, § 5b Abs. 2, 2b und 7, § 18g Abs. 1, § 18k Abs. 1b und § 18n Abs. 1 sowie der Entfall der § 5b Abs. 6, § 18h, § 18o und § 18p samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2016 treten mit 2. September 2017 in Kraft.
 (45) § 1a Abs. 1 bis 3, die Überschrift zu § 21, § 21 Abs. 1 und 2 sowie § 21a Abs. 1 bis 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(46) In der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten in Kraft:
+- 1. § 18h mit 2. September 2017,
+- 2. § 1a Abs. 2 mit 1. Jänner 2018,
+- 3. § 23 mit 8. Jänner 2018,
+- 4. § 18g Abs. 2 Z 3 und § 18n Abs. 2 Z 3 mit dem der Kundmachung folgenden Tag.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40205725","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
