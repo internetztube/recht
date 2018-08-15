@@ -657,7 +657,7 @@ Anm. 1: Art. 2 Z 16 der Novelle BGBl. I Nr. 49/2024 lautet: „In … § 37 Abs.
 § 38. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister (die Bundesministerin) für Gesundheit, Familie und Jugend betraut.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40203536","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 39","id":"NOR40205105","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Inkrafttreten**
 § 39. (1) Dieses Bundesgesetz tritt mit 1. Juli 2009 in Kraft.
@@ -666,3 +666,4 @@ Anm. 1: Art. 2 Z 16 der Novelle BGBl. I Nr. 49/2024 lautet: „In … § 37 Abs.
 (4) Mit 25. Mai 2018 treten
 - 1. das Inhaltsverzeichnis, § 3a samt Überschrift und § 19 Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, in Kraft und
 - 2. § 30 Abs. 3 außer Kraft.
+(5) § 12 Abs. 2 Z 1, § 13 Abs. 2 Z 1, § 18 Abs. 1, 2, 3 und 4, § 27 Abs. 4 und 5, § 30 Abs. 1 Z 5, § 30 Abs. 2 und 6, § 31 Abs. 2 Z 1, § 32 Abs. 2, § 34 Abs. 5, § 36 Abs. 1 Z 3 und § 37 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 treten mit 1. Juli 2018 in Kraft.
