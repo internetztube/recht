@@ -5919,10 +5919,16 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 6) § 2 Abs. 1 Z 1 und Anlage 2 Z 1.1 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2018 treten rückwirkend am 18. Juli 2017 in Kraft. Im Zeitraum von 18. Juli 2017 bis 31. März 2018 besteht keine Beitragspflicht für diese Tätigkeiten.
 
 ## § 364
-<!-- {"label":"§ 364","id":"NOR40204042","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 364","id":"NOR40204965","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
-**Schlussbestimmung zu Art. 76 des Bundesgesetzes BGBl. I Nr. 37/2018**
+**Schlussbestimmung zu Art. 73 des Bundesgesetzes BGBl. I Nr. 37/2018**
 § 364. Die §§ 171 Abs. 1 und 219a in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 treten mit 25. Mai 2018 in Kraft.
+
+## § 365
+<!-- {"label":"§ 365","id":"NOR40204966","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
+
+**Schlussbestimmung zu Art. 12 des Bundesgesetzes BGBl. I Nr. 59/2018**
+§ 365. Die §§ 51 Abs. 2 Z 1 und 71 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 treten mit 1. Juli 2018 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
