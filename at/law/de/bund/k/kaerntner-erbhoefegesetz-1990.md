@@ -190,13 +190,14 @@ language_status: "official"
 § 23. Das Verlassenschaftsgericht hat vor allen Entscheidungen, die eine besondere Kenntnis der bäuerlichen Verhältnisse voraussetzen, eine Stellungnahme der Kammer für Land- und Forstwirtschaft in Kärnten einzuholen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40173221","since":"2015-07-31","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 24","id":"NOR40204974","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Schluß- und Übergangsbestimmungen**
 § 24. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft.
 (2) Dieses Bundesgesetz ist mit Ausnahme der §§ 21 und 22 nur dann anzuwenden, wenn der Verstorbene nach seinem Inkrafttreten verstirbt.
 (3) Die §§ 21 und 22 sind anzuwenden, wenn der Übernehmer nach dem Inkrafttreten dieses Bundesgesetzes durch ein oder mehrere Rechtsgeschäfte unter Lebenden das Eigentum an einem Erbhof oder an dessen Teilen auf einen anderen überträgt, ohne vorher über den ganzen Hof oder dessen Teile, die den Wert des restlichen Teils übersteigen, durch Rechtsgeschäft unter Lebenden verfügt zu haben. Dies gilt auch, wenn der Zuschlag des Erbhofs oder dessen Teile nach dem Inkrafttreten dieses Bundesgesetzes erteilt wurde. Die Erbhofeigenschaft eines landwirtschaftlichen Betriebes richtet sich in diesen Fällen nach den Feststellungen des Gerichtes im Verlassenschaftsverfahren.
 (4) Die §§ 1, 4, 6, 7, 9, 11, 14, 15, 16, 17, 18, 19, 21 und 22 in der Fassung des Erbrechts-Änderungsgesetzes 2015, BGBl. I Nr. 87/2015, treten mit 1. Jänner 2017 in Kraft.
+(5) Die §§ 8 und 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, treten mit 1. August 2018 in Kraft.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12035009","since":"1990-01-01"} -->
