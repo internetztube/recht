@@ -1266,7 +1266,7 @@ festzulegen.
 § 88. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Sicherheit und Generationen betraut.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40203384","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 89","id":"NOR40204911","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **In-Kraft-Treten**
 § 89. (1) Dieses Bundesgesetz, mit Ausnahme der §§ 11 Abs. 2, 41 Abs. 2 und 64 Abs. 3, tritt mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung folgenden Monatsersten, in Kraft.
@@ -1285,3 +1285,4 @@ festzulegen.
 - 1. das Inhaltsverzeichnis, § 1b samt Überschrift und § 34 Abs. 1 Z 2 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, in Kraft und
 - 2. § 3 Abs. 2 und 4 außer Kraft.
 (12) § 15 Abs. 5 und 6 und § 47 Abs. 5 und 6 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 1. Juli 2018 in Kraft.
+(13) Mit 1. Juli 2018 treten § 8 Abs. 1 Z 1, § 15 Abs. 6 Z 1, § 36 Z 1 und § 47 Abs.6 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
