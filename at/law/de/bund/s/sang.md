@@ -852,7 +852,7 @@ vor In-Kraft-Treten dieses Bundesgesetzes erfolgreich absolviert wurden, sind au
 § 63. Von Einrichtungen gemäß § 23 Abs. 1 an Sanitäter im Sinne dieses Bundesgesetzes ausgestellte Ausweise gelten als Berufs- bzw. Tätigkeitsausweis im Sinne des § 24 bis zum Ablauf des 31. Dezember 2010.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40203388","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 64","id":"NOR40204914","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **5. Hauptstück**
 **In-Kraft-Treten und Vollziehung**
@@ -864,6 +864,7 @@ vor In-Kraft-Treten dieses Bundesgesetzes erfolgreich absolviert wurden, sind au
 (5) Mit 18. Jänner 2016 treten § 2a, § 18 Abs. 1, Abs. 9 Z 4 und 4a, Abs. 10, 12 und 13 und § 25 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016 in Kraft.
 (6) Das Inhaltsverzeichnis und § 2b samt Überschrift in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (7) § 25 Abs. 6 und 7 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 1. Juli 2018 in Kraft.
+(8) Mit 1. Juli 2018 treten § 16 Abs. 1 Z 1 und § 25 Abs. 7 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40027506","since":"2002-07-01"} -->
