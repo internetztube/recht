@@ -306,7 +306,7 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
 § 24. (1) Den Sicherheitsbehörden obliegt die Ermittlung des Aufenhaltsortes eines Menschen, nach dem gesucht wird (Personenfahndung), weil
 - 1. eine Anordnung zur Festnahme nach Art. 4 Abs. 1, 2 oder 4 des Bundesverfassungsgesetzes über den Schutz der persönlichen Freiheit, BGBl. Nr. 684/1988, besteht;
 - 2. befürchtet wird, ein Abgängiger werde Selbstmord begehen oder sei Opfer einer Gewalttat oder eines Unfalles geworden;
-- 3. der Mensch auf Grund einer psychischen Behinderung hilflos ist oder Leben oder Gesundheit anderer ernstlich und erheblich gefährdet;
+- 3. der Mensch auf Grund einer psychischen Beeinträchtigung hilflos ist oder Leben oder Gesundheit anderer ernstlich und erheblich gefährdet;
 - 4. ein Ersuchen gemäß § 162 Abs. 1 ABGB oder § 111c Außerstreitgesetz – AußStrG, BGBl. I Nr. 111/2013, vorliegt, an der Ermittlung des Aufenthaltes eines Minderjährigen mitzuwirken.
 (2) Den Sicherheitsbehörden obliegt das Aufsuchen von Gegenständen, die einem Menschen durch einen gefährlichen Angriff gegen das Vermögen entzogen worden sind oder die für die Klärung eines gefährlichen Angriffes (§ 22 Abs. 3) benötigt werden (Sachenfahndung).
 
@@ -945,7 +945,7 @@ Vor Abschluss des Vertrages durch den Bundesminister für Inneres ist der Datens
 - 5. gegen den Betroffenen im Zusammenhang mit der Abwehr oder Aufklärung gefährlicher Angriffe oder mit der Abwehr krimineller Verbindungen ermittelt wird;
 - 6. gegen den Betroffenen Ermittlungen im Dienste der Strafrechtspflege eingeleitet worden sind;
 - 7. auf Grund bestimmter Tatsachen zu befürchten ist, der Betroffene, dessen Aufenthalt unbekannt ist, habe Selbstmord begangen oder sei Opfer einer Gewalttat oder eines Unfalles geworden;
-- 8. der Betroffene unbekannten Aufenthaltes und auf Grund einer psychischen Behinderung hilflos ist;
+- 8. der Betroffene unbekannten Aufenthaltes und auf Grund einer psychischen Beeinträchtigung hilflos ist;
 - 9. der Betroffene minderjährig und unbekannten Aufenthaltes ist, sofern ein Ersuchen gemäß § 162 Abs. 1 ABGB oder § 111c AußStrG vorliegt;
 - 10. der Betroffene Opfer einer gerichtlich strafbaren Handlung wurde und die Speicherung der Klärung der Tat oder der Verhinderung anderer Taten dient;
 - 10a. der Betroffene Opfer eines Missbrauchs seiner Identität durch einen nach Z 1 bis 4 ausgeschriebenen oder nach Z 5, 6, 11 und 11a von den dort aufgeführten Ermittlungsmaßnahmen betroffenen Menschen wurde und der Betroffene der Verarbeitung nach Maßgabe des § 68 Abs. 1 eingewilligt hat;
@@ -1461,7 +1461,9 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (41) § 5 Abs. 4 und 7, § 58e samt Überschrift sowie der Eintrag im Inhaltsverzeichnis zu § 58e in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2016 treten mit 1. Jänner 2017 in Kraft.
 (42) § 24 Abs. 1 Z 4, § 35 Abs. 1 Z 5 lit. a und § 57 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2017 treten mit 1. September 2017 in Kraft.
 (43) Die §§ 7 Abs. 4, 13a Abs. 2 bis 4, 25 Abs. 1, 35a Abs. 5, die Überschrift des 4. Teils, die §§ 51, 52, 53 Abs. 1, 2, 3a, 4 und 5, 53a Abs. 2, 5, 5a und 6 samt Überschrift, 53b, 54 Abs. 4b, 5, 6 und 7, 54b Abs. 1 und 3, 55 Abs. 4, 55a Abs. 4, 55b Abs. 1, 56 Abs. 1, 3 und 5, 57, 58, 58a, 58b Abs. 1, 58c, 58d Abs. 1, 58e samt Überschrift, 59 Abs. 1 und 3 samt Überschrift, 60 Abs. 2, 61, 63 samt Überschrift, 64 Abs. 2, 65 Abs. 2 und 6, 67, 68 samt Überschrift, 69 Abs. 2, 70 samt Überschrift, 71 Abs. 5, 73 Abs. 1 Z 5, 75 Abs. 1 und 2, 76, 80, 90, 91c Abs. 1 und 2, 91d Abs. 3, 92a Abs. 1 und 1a sowie die Einträge im Inhaltsverzeichnis zum 4. Teil und zu den §§ 53a, 58e, 59, 63, 68 und 70 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2018 treten mit 25. Mai 2018 in Kraft. Gleichzeitig treten die §§ 56 Abs. 2, 59 Abs. 2 und 65 Abs. 5 außer Kraft.
-(44) Die §§ 53 Abs. 5, 84 Abs. 1 und 93a samt Überschrift sowie der Eintrag im Inhaltsverzeichnis zu § 93a in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2018 treten mit 1. März 2019 in Kraft.
+(44) Die §§ 84 Abs. 1 und 93a samt Überschrift sowie der Eintrag im Inhaltsverzeichnis zu § 93a in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2018 treten mit 1. März 2019 in Kraft.
+(45) § 24 Abs. 1 Z 3 sowie § 57 Abs. 1 Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(46) Die §§ 36b samt Überschrift, 38 Abs. 1a, 54 Abs. 7a, 81 Abs. 1a, 84 Abs. 1, 91 Abs. 2 (Anm.: richtig: 91c Abs. 2) und 94 Abs. 44 sowie der Eintrag im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2018 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40060709","since":"2005-01-01","amended_by":"BGBl. I Nr. 151/2004"} -->
