@@ -185,10 +185,11 @@ language_status: "official"
 § 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40173195","since":"2015-07-31","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 17","id":"NOR40204962","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
 
-**Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 87/2015**
-§ 17. § 1 Abs. 1 Z 1 lit. c und d sowie § 11 Abs. 1 in der Fassung des Erbrechts-Änderungsgesetzes 2015 (ErbRÄG 2015), BGBl. I Nr. 87/2015, treten mit 17. August 2015 in Kraft und sind anzuwenden, wenn der Verstorbene an diesem Tag oder danach gestorben ist.
+**Inkrafttreten und Übergangsbestimmungen ab 2015**
+§ 17. (1) § 1 Abs. 1 Z 1 lit. c und d sowie § 11 Abs. 1 in der Fassung des Erbrechts-Änderungsgesetzes 2015 (ErbRÄG 2015), BGBl. I Nr. 87/2015, treten mit 17. August 2015 in Kraft und sind anzuwenden, wenn der Verstorbene an diesem Tag oder danach gestorben ist.
+(2) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, tritt mit 1. August 2018 in Kraft.
 
 ## Art. 11 § 12
 <!-- {"label":"Art. 11 § 12","id":"NOR40114188","since":"2009-12-31"} -->
