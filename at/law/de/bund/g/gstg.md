@@ -179,11 +179,11 @@ Mittel aus sonstigen Einnahmen können im Einvernehmen mit der Burghauptmannscha
 (5) Der Geschäftsführer hat dafür zu sorgen, dass ein Rechnungswesen und ein internes Kontrollsystem sowie ein Risikomanagement geführt werden, die den Anforderungen der Bundesanstalt entsprechen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40185597","since":"2017-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40205590","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Arbeitsprogramm und Budget**
 § 14. (1) Der Geschäftsführer erstellt nach Anhörung der Fachbeiräte (§ 15 Abs. 1) ein langfristiges Gedenkstättenkonzept, das vom Kuratorium zu genehmigen ist. Das langfristige Gedenkstättenkonzept wird durch den Bundesminister für Inneres und, soweit es Darstellungen von und allenfalls auch Auswirkungen auf eigentümerseitige Investitionen in die überlassenen Immobilien beinhaltet, auch durch den Bundesminister für Wissenschaft, Forschung und Wirtschaft genehmigt.
-(2) Der Geschäftsführer hat jährlich für das folgende Jahr und darüber hinaus für mindestens drei darauffolgende Kalenderjahre einen Vorhabensbericht inklusive eines Finanz-, Kosten- und Personalplans zu erstellen. Der Vorhabensbericht ist unter Beachtung der Grundsätze der Wirkungsorientierung zu erstellen. Der Vorhabensbericht ist nach Genehmigung des Kuratoriums dem Bundesminister für Inneres und gegebenenfalls (Abs. 1) auch dem Bundesminister für Wissenschaft, Forschung und Wirtschaft bis spätestens zu Beginn des dritten Quartals zur Genehmigung vorzulegen. Sofern der Bundesminister für Inneres und allenfalls der Bundesminister für Wissenschaft, Forschung und Wirtschaft die Genehmigung des Berichts nicht innerhalb von sechs Wochen ab Vorlage verweigert, gilt der Vorhabensbericht als genehmigt.
+(2) Der Geschäftsführer hat jährlich für das folgende Jahr und darüber hinaus für mindestens drei darauffolgende Kalenderjahre einen Vorhabensbericht inklusive eines Finanz-, Kosten- und Personalplans zu erstellen. Der Vorhabensbericht ist unter Beachtung der Grundsätze der Wirkungsorientierung zu erstellen. Der Vorhabensbericht ist nach Genehmigung des Kuratoriums dem Bundesminister für Inneres und gegebenenfalls (Abs. 1) auch dem Bundesminister für Wissenschaft, Forschung und Wirtschaft bis spätestens sechs Wochen vor Beginn des nächsten Kalenderjahres zur Genehmigung vorzulegen. Sofern der Bundesminister für Inneres und allenfalls der Bundesminister für Wissenschaft, Forschung und Wirtschaft die Genehmigung des Berichts nicht innerhalb von sechs Wochen ab Vorlage verweigert, gilt der Vorhabensbericht als genehmigt.
 (3) Der Geschäftsführer hat dem Bundesminister für Inneres und dem Kuratorium jährlich bis spätestens 31. Mai einen Bericht über das abgelaufene Geschäftsjahr sowie dem Kuratorium einen mit dem Prüfbericht und Bestätigungsvermerk eines Wirtschaftsprüfers versehenen Jahresabschluss samt Lagebericht vorzulegen.
 (4) Der Jahresabschluss ist unter sinngemäßer Anwendung der §§ 189 bis 243 des Unternehmensgesetzbuch – UGB, dRGBl. S 219/1897, zu erstellen. Dafür ist die Bundesanstalt wie eine kleine Kapitalgesellschaft im Sinn des § 221 Abs. 1 UGB zu behandeln.
 
@@ -394,12 +394,13 @@ konstituiert. Beide Beiräte sind bei ihrer Tätigkeit unabhängig und weisungsf
 § 36. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40202655","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 37","id":"NOR40205591","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Inkrafttreten**
 § 37. (1) Mit Ausnahme des § 33 tritt dieses Bundesgesetz mit 1. Jänner 2017 in Kraft.
 (2) Die für die Aufnahme der Tätigkeit der Bundesanstalt erforderlichen organisatorischen und personellen Maßnahmen können bereits mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes getroffen werden (§ 33).
 (3) § 29 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
+(4) § 14 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40185621","since":"2017-01-01"} -->
