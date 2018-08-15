@@ -13,12 +13,12 @@ language_status: "official"
 # EU-Amtshilfegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40185980","since":"2016-08-02","amended_by":"BGBl. I Nr. 77/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40205408","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Anwendungsbereich und anzuwendendes Recht**
-§ 1. (1) Dieses Bundesgesetz regelt die Durchführung der Amtshilfe zwischen Österreich und den anderen Mitgliedstaaten der Europäischen Union (Mitgliedstaaten) beim Austausch von Informationen, die für die Anwendung und Durchsetzung des innerstaatlichen Rechts der Mitgliedstaaten über die in Abs. 2 genannten Steuern auf Grund der Richtlinie 2011/16/EU über die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung und zur Aufhebung der Richtlinie 77/799/EWG, ABl. Nr. L 64 vom 11.03.2011 S. 1, zuletzt geändert durch die Richtlinie (EU) 2016/881, ABl. Nr. L 146 vom 03.06.2016 S. 8 (im Folgenden: Amtshilferichtlinie), voraussichtlich erheblich sind. Soweit in diesem Bundesgesetz, ausgenommen in § 4 Abs. 6, auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+§ 1. (1) Dieses Bundesgesetz regelt die Durchführung der Amtshilfe zwischen Österreich und den anderen Mitgliedstaaten der Europäischen Union (Mitgliedstaaten) beim Austausch von Informationen, die für die Anwendung und Durchsetzung des innerstaatlichen Rechts der Mitgliedstaaten über die in Abs. 2 genannten Steuern auf Grund der Richtlinie 2011/16/EU über die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung und zur Aufhebung der Richtlinie 77/799/EWG, ABl. Nr. L 64 vom 11.03.2011 S. 1, zuletzt geändert durch die Richtlinie (EU) 2016/2258, ABl. Nr. L 342 vom 16.12.2016 S. 1 (im Folgenden: Amtshilferichtlinie), voraussichtlich erheblich sind. Soweit in diesem Bundesgesetz, ausgenommen in § 4 Abs. 6, auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Steuern im Sinne dieses Bundesgesetzes sind Steuern aller Art, die von einem oder für einen Mitgliedstaat oder dessen gebiets- oder verwaltungsmäßigen Gliederungseinheiten, einschließlich der lokalen Behörden, erhoben werden.
 (3) Ungeachtet des Abs. 2 gilt dieses Bundesgesetz nicht für
 - 1. die Umsatzsteuer;
@@ -303,11 +303,12 @@ Die ersuchende Behörde übermittelt, soweit bekannt, Name und Anschrift jeder P
 § 21. Dieses Bundesgesetz steht der Anwendung bi- oder multilateraler Abkommen oder Verwaltungsübereinkommen mit anderen Mitgliedstaaten, die eine über den Rahmen der Amtshilferichtlinie hinausgehende umfassende Zusammenarbeit vorsehen, nicht entgegen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40144741","since":"2013-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40205410","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Inkrafttreten**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2013 in Kraft. Zugleich tritt das EG-Amtshilfegesetz – EG-AHG, BGBl. Nr. 657/1994, außer Kraft. § 7 ist erstmals ab dem 1. Jänner 2015 anzuwenden.
 (2) Dieses Bundesgesetz ist auch auf Ersuchen anzuwenden, die vor dem 1. Jänner 2013 gestellt werden, sofern diese zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch nicht erledigt sind.
+(3) § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 tritt mit 25. Mai 2018 in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40144742","since":"2013-01-01"} -->
