@@ -154,7 +154,7 @@ zu dokumentieren.
 § 10. Als Qualifikationsnachweis gilt ein Diplom über eine mit Erfolg abgeschlossene Ausbildung nach den Bestimmungen dieses Bundesgesetzes.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40179720","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 11","id":"NOR40203657","since":"2018-08-15","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Qualifikationsnachweis – EWR**
 § 11. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis im kardiotechnischen Dienst ausgestellt wurde, der einer Berufsqualifikation gemäß Artikel 11, ausgenommen lit. a, der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen entspricht, die der österreichischen Ausbildung gleichwertig ist, auf Antrag die Anerkennung im kardiotechnischen Dienst zu erteilen.
@@ -180,7 +180,7 @@ vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter a
 - 2. bei Änderungen aktualisierte Nachweise gemäß Abs. 9 Z 1 und 5
 vorzulegen. Unterbleibt ein Antrag auf Fortsetzung des Verfahrens, ist das Anerkennungsverfahren nach Ablauf von zwei Jahren ab Einbringung des Aussetzungsantrags ohne weiteres Verfahren formlos einzustellen.
 (12) Sofern im Rahmen des Verfahrens festgestellt wird, dass der Antragsteller gefälschte Berufsqualifikationsnachweise verwendet hat, hat der Bundesminister für Gesundheit die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
-(13) Der Bundesminister für Gesundheit hat im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
+(Anm.: Abs. 13 aufgehoben durch Art. 26 Z 4, BGBl. I Nr. 37/2018)
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40097308","since":"2007-10-20","amended_by":"BGBl. I Nr. 57/2008"} -->
@@ -488,7 +488,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 haben binnen sechs Monaten ab Inkrafttreten dieses Bundesgesetzes eine kommissionelle Diplomprüfung gemäß § 29 Abs. 5 vor dem Kardiotechnikerbeirat abzulegen. Die Berufsberechtigung wird erst durch Eintragung in die Kardiotechnikerliste erlangt. Bei Vorliegen rechtfertigender Gründe kann die Frist zur Ablegung der kommissionellen Diplomprüfung durch den Bundesminister für Arbeit, Gesundheit und Soziales erstreckt werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40203661","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 36","id":"NOR40204899","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1999 in Kraft.
