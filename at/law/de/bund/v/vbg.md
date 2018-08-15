@@ -643,11 +643,11 @@ worden ist.
 <!-- {"label":"§ 26","id":"NOR40216125","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Besoldungsdienstalter**
-§ 26. (1) Das Besoldungsdienstalter umfasst die Dauer der im Dienstverhältnis verbrachten für die Vorrückung wirksamen Zeiten zuzüglich der Dauer der anrechenbaren Vordienstzeiten.
+§ 26. (1) Das Besoldungsdienstalter umfasst die Dauer der im Dienstverhältnis verbrachten für die Vorrückung wirksamen Zeiten zuzüglich der Dauer der anrechenbaren Vordienstzeiten, soweit die Dauer all dieser Zeiten das Ausmaß eines allfälligen Vorbildungsausgleichs übersteigt.
 (2) Als Vordienstzeiten auf das Besoldungsdienstalter anzurechnen sind die zurückgelegten Zeiten
 - 1. in einem Dienstverhältnis zu einer Gebietskörperschaft oder zu einem Gemeindeverband eines Mitgliedstaats des Europäischen Wirtschaftsraums, der Türkischen Republik oder der Schweizerischen Eidgenossenschaft;
 - 2. in einem Dienstverhältnis zu einer Einrichtung der Europäischen Union oder zu einer zwischenstaatlichen Einrichtung, der Österreich angehört;
-- 3. in denen die oder der Vertragsbedienstete auf Grund des Heeresversorgungsgesetzes Anspruch auf eine Beschädigtenrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90% hatte, sowie
+- 3. in denen die oder der Vertragsbedienstete aufgrund des bis 30. Juni 2016 in Geltung gestandenen Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, oder des Heeresentschädigungsgesetzes – HEG, BGBl. I Nr. 162/2015, Anspruch auf eine Beschädigten- oder Versehrtenrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90% hatte, sowie
 - 4. der Leistung
 - a) des Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz 2001 – WG 2001, BGBl. I Nr. 146/2001, des Zivildienstes nach dem Zivildienstgesetz 1986 – ZDG, BGBl. Nr. 679/1986, eines Dienstes, aufgrund dessen der Vertragsbedienstete nach § 12c Abs. 2 ZDG nicht mehr zur Ableistung des Zivildienstes heranzuziehen ist, sowie die Zeit der Tätigkeit als Fachkraft der Entwicklungshilfe im Sinne des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983, oder
 - b) eines den in lit. a angeführten Diensten vergleichbaren militärischen Dienstes oder zivilen Ersatzpflichtdienstes in einem Mitgliedstaat des Europäischen Wirtschaftsraums, in der Türkischen Republik oder in der Schweizerischen Eidgenossenschaft.
@@ -4166,7 +4166,7 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 - 2. § 37a Abs. 1, § 90a Abs. 1 in der Fassung des Artikels 32 Z 29 des Bundesgesetzes BGBl. I Nr. 138/2017 und § 90a Abs. 2 mit 1. Jänner 2018,
 - 3. das Inhaltsverzeichnis, § 38 Abs. 3, 3a, 4, 6 und 8, § 38a Abs. 3, § 40 Abs. 1 und 2, § 40a Abs. 15a und Abs. 18a bis 18c, § 41 Abs. 1 und 4a, § 43a Abs. 1, § 43b samt Überschrift, § 44a Abs. 6 und 7, § 46a Abs. 11a, 11b und 12, die Überschrift zu § 46b, § 46b Abs. 1 und 5, § 46f samt Überschrift, § 48, § 90a Abs. 1 in der Fassung des Artikels 32 Z 30 des Bundesgesetzes BGBl. I Nr. 138/2017 und § 91b Abs. 2 mit 1. September 2018 und
 - 4. § 44 Abs. 1, 2, 3 und 5, § 90m Abs. 1 Z 1, § 91f und die Anlage 3 zu § 40a mit 1. Jänner 2019.
-§ 29b Abs. 2 Z 2 tritt mit Ablauf des 30. Juni 2018 und § 48n Abs. 6 tritt mit Ablauf des 31. August 2018 außer Kraft.
+§ 29b Abs. 2 Z 2 tritt mit Ablauf des 30. Juni 2018 und § 48n Abs. 6 tritt mit Ablauf des 31. August 2021 außer Kraft.
 (79) In der Fassung des Bundesgesetzes BGBl. I Nr. 167/2017 treten in Kraft:
 - 1. § 11, § 14 Abs. 1, § 22 Abs. 2, § 46 Abs. 1, § 46a Abs. 10 und 11, § 46b Abs. 3, § 46c Abs. 2, § 46e Abs. 2, § 47 Abs. 4, § 47a Abs. 1 und 2, § 47b Abs. 2, § 48o Abs. 3 und 5, § 48p Abs. 2, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54a Abs. 4 und 4a, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2, § 90e Abs. 1, § 90o, § 90p Abs. 2 bis 9, § 90q, § 90r Abs. 1 und § 95 samt Überschrift mit 1. Jänner 2018,
 - 2. § 46a Abs. 11a und § 46f mit 1. September 2018,
@@ -4174,6 +4174,18 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 (80) § 73 Abs. 3a und 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2017 tritt mit 1. Jänner 2018 in Kraft und mit Ablauf des 31. Dezember 2018 außer Kraft.
 (81) § 4a Abs. 1 Z 3 und 4, § 68 Abs. 1a und 7, § 69 Abs. 7 Z 1, § 74 Abs. 2 Z 3 sowie § 75 Abs. 1, 3, 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 treten mit 8. Jänner 2018 in Kraft.
 (82) Das Inhaltsverzeichnis sowie § 3 Abs. 4 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft; gleichzeitig treten die §§ 96 und 96a samt Überschriften außer Kraft.
+(83) In der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten in Kraft:
+- 1. § 8a Abs. 2 und § 36b Abs. 2 mit 1. Jänner 2012,
+- 2. § 48o Abs. 8 mit 12. Februar 2015,
+- 3. § 40a Abs. 18, § 45a Abs. 3 und 4, § 46c Abs. 2 Z 1 bis 3, § 90d Abs. 3 Z 2 lit. a, § 90e Abs. 5 Z 2 lit. a und Abs. 9 Z 3 lit. b mit 1. September 2016,
+- 4. § 29b Abs. 2 Z 2a mit 1. Jänner 2018,
+- 5. § 1 Abs. 4, § 2a Abs. 1, § 2e Abs. 1a und 1b, § 4b Abs. 3, § 35 Abs. 1 Z 1, § 36 Abs. 1 und 2, § 38 Abs. 6, § 40a Abs. 15, § 49f Abs. 8, § 59 Abs. 2, § 78a Abs. 3 und Abs. 6 Z 2, § 79a Abs. 1 und 2, § 87 Abs. 2 und § 96b mit 8. Jänner 2018,
+- 6. der den § 25a betreffende Eintrag des Inhaltsverzeichnisses, § 25a samt Überschrift und § 29b Abs. 2 Z 2 mit 1. Juli 2018,
+- 7. § 38 Abs. 5, § 40 Abs. 2 Z 2 lit. c, § 46 Abs. 6 und § 90e Abs. 3 mit 1. September 2018,
+- 8. § 4a Abs. 4 und § 18 Abs. 2 mit 1. Jänner 2019,
+- 9. § 15, § 26 Abs. 1 und Abs. 2 Z 3, § 46 Abs. 2 und § 90f mit dem der Kundmachung folgenden Tag, wobei ein vor der Kundmachung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, bemessener Vorbildungsausgleich nur auf Antrag einer oder eines Vertragsbediensteten neu zu bemessen ist, sofern die Neubemessung mit Wirksamkeit des Datums der vorherigen Bemessung erfolgt.
+- 10. § 27b Abs. 1 Z 1, § 29 Abs. 2 Z 1 und 2, § 29f Abs. 5, § 29k Abs. 4, § 30 Abs. 6a und § 48n Abs. 6 mit dem der Kundmachung folgenden Tag.
+(84) Der den § 20c betreffende Eintrag des Inhaltsverzeichnisses, § 20c samt Überschrift, § 22 Abs. 1, § 37 Abs. 12, § 84 Abs. 4a und § 90 Abs. 6, jeweils in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten mit 1. August 2018 in Kraft und mit Ablauf des 31. Dezember 2019 außer Kraft. Auf eine vor dem 1. Jänner 2020 wirksam gewordene Wiedereingliederungsteilzeitvereinbarung sind die genannten Bestimmungen in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, nach dem 31. Dezember 2019 weiterhin anzuwenden; die Vereinbarung einer Verlängerung der Wiedereingliederungsteilzeit ist jedoch ausgeschlossen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
