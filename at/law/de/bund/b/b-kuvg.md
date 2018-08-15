@@ -2932,10 +2932,16 @@ wenn die Versicherungspflicht nach § 1 Abs. 1 Z 7, 12 oder 14 lit. b im Jahr 20
 § 251. § 128 erster Satz sowie die Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2017 tritt mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 
 ## § 252
-<!-- {"label":"§ 252","id":"NOR40203963","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 252","id":"NOR40206263","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Schlussbestimmung zu Art. 77 des Bundesgesetzes BGBl. I Nr. 37/2018**
 § 252. Die §§ 119, 131 Abs. 4 und 159a in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 treten mit 25. Mai 2018 in Kraft.
+
+## § 253
+<!-- {"label":"§ 253","id":"NOR40206257","since":"2018-08-15","amended_by":"BGBl. I Nr. 54/2018"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 54/2018**
+§ 253. § 93 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2018 tritt mit 1. Juli 2018 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
