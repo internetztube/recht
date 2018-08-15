@@ -135,10 +135,11 @@ language_status: "official"
 § 17. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40077290","since":"2006-06-01"} -->
+<!-- {"label":"§ 18","id":"NOR40205089","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **In-Kraft-Treten**
-§ 18. Dieses Bundesgesetz tritt mit dem auf den Monat seiner Kundmachung folgenden Monatsersten in Kraft. Patientenverfügungen, die zu diesem Zeitpunkt bereits errichtet sind, sind hinsichtlich ihrer Wirksamkeit nach diesem Bundesgesetz zu beurteilen.
+§ 18. (1) Dieses Bundesgesetz tritt mit dem auf den Monat seiner Kundmachung folgenden Monatsersten in Kraft. Patientenverfügungen, die zu diesem Zeitpunkt bereits errichtet sind, sind hinsichtlich ihrer Wirksamkeit nach diesem Bundesgesetz zu beurteilen.
+(2) § 2 Abs. 1, § 3, § 5, § 7 Abs. 3 und § 14 Abs. 2 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 59/2018 treten mit 1. Juli 2018 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40077291","since":"2006-06-01"} -->
