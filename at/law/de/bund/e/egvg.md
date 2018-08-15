@@ -62,14 +62,14 @@ begeht, in den Fällen der Z 3 oder 4 dann, wenn die Tat nicht nach anderen Verw
 Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR40148197","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"Art. 5","id":"NOR40205600","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Artikel V**
 (1) Art. I Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2009 tritt mit 1. Jänner 2010 in Kraft.
 (2) Art. I Abs. 4 Z 4 und Art. II Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2012 treten mit 1. April 2012 in Kraft.
 (3) Art. I Abs. 2 Z 39 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Juli 2012 in Kraft.
 (4) Art. I Abs. 2 Z 7 und 42 sowie Art. III Abs. 1 erster Satz und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft; gleichzeitig treten Art. I Abs. 2 Z 6 und 11 außer Kraft.
-(5) Art. I Abs. 2 Z 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2012 tritt mit 1. Jänner 2014 in Kraft.
+(5) Art. I Abs. 2 Z 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2012 ist nicht in Kraft getreten.
 (6) In der Fassung des Art. 5 des Bundesgesetzes BGBl. I Nr. 33/2013 treten in Kraft:
 - 1. Art. I Abs. 2 Z 38 mit 1. September 2012;
 - 2. Art. III Abs. 1, 5 und 6 mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes;
@@ -78,3 +78,4 @@ Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
 - 1. Ordnen diese Bestimmungen die Anwendung eines Verwaltungsverfahrensgesetzes in seiner Gesamtheit, allenfalls auch in einer bestimmten Fassung, an und fallen sie nicht unter Z 3, so treten sie außer Kraft.
 - 2. Ordnen sie die Anwendung eines Verwaltungsverfahrensgesetzes insoweit an, als in dem Gesetz, in dem sie enthalten sind, nicht anderes bestimmt ist, und fallen sie nicht unter Z 3, so treten sie außer Kraft. Die gesetzlichen Bestimmungen, die anderes bestimmen als das Verwaltungsverfahrensgesetz, bleiben unberührt.
 - 3. Ordnen sie die Anwendung eines Verwaltungsverfahrensgesetzes mit Ausnahme bestimmter ausdrücklich genannter Bestimmungen dieses Verwaltungsverfahrensgesetzes an, bleiben sie unberührt.
+(8) Art. III Abs. 1 Z 2, Abs. 4 (neu) und Abs. 5 (neu) in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 treten mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft. Gleichzeitig tritt Art. III Abs. 4 außer Kraft.
