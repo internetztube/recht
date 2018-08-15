@@ -557,7 +557,7 @@ Die in Frage kommenden Datenarten sind:
 (4) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz, die Sozialversicherungsträger und das Arbeitsmarktservice dürfen nach gesetzlichen Vorschriften verarbeitete Daten des eigenen staatlichen Tätigkeitsbereichs, verknüpft mit dem verschlüsselten bereichspezifischen Personenkennzeichen „Amtliche Statistik“ der Bundesanstalt Statistik Österreich zum Zweck der Zusammenführung mit Daten betreffend Menschen mit Behinderungen und der nachfolgenden wissenschaftlichen oder statistischen Auswertung übermitteln. Eine Rückübermittlung zusammengeführter indirekt personenbezogener Daten oder die Rückführung auf einen direkten Personenbezug darf nicht erfolgen. Die Bundesanstalt erstellt die wissenschaftlichen oder statistischen Auswertungen nach Beauftragung durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz. Die Bundesanstalt erbringt ihre Leistungen nach diesem Bundesgesetz gegen Kostenersatz gemäß § 32 Abs. 4 Z 2 des Bundesstatistikgesetzes 2000. Die gemäß diesem Absatz übermittelten und für Zwecke wissenschaftlicher oder statistischer Auswertungen zusammengeführten indirekt personenbezogenen Daten sind nach drei Jahren jedenfalls zu löschen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40202321","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 54","id":"NOR40205184","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Inkrafttreten**
 § 54. (1) Dieses Bundesgesetz tritt mit 1. Juli 1990 in Kraft.
@@ -585,6 +585,7 @@ Die in Frage kommenden Datenarten sind:
 (20) § 8 Abs. 2 Z 4, § 13c samt Überschrift, Abschnitt IIc, § 39a und § 53 Abs. 4 in der Fassung des Bundesgesetzes BGBI. I Nr. 155/2017 (Anm.: richtig: BGBl. I Nr. 155/2017) treten mit 01. Jänner 2018 in Kraft. § 13 samt Überschrift tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
 (21) Organisatorische und personelle Maßnahmen im Zusammenhang mit der Neuorganisation des Monitoringausschusses können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an durchgeführt werden.
 (22) § 13c Abs. 5, § 13d Abs. 5, § 30 letzter Satz, § 52 Abs. 2 zweiter Satz, die Überschrift zu § 53 sowie § 53 Abs. 1 und 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 53 Abs. 2 und 3a tritt mit Ablauf des 24. Mai 2018 außer Kraft.
+(23 § 13d Abs. 3 erster Satz in der Fassung des Bundesgesetzes, BGBl. I Nr. 59/2018 tritt mit 1. Juli 2018 in Kraft.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40157310","since":"2014-06-01","amended_by":"BGBl. I Nr. 138/2013"} -->
