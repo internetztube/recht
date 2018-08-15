@@ -471,7 +471,7 @@ language_status: "official"
 § 44. (Anm.: Änderung des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896)
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40192664","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 45","id":"NOR40204992","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Inkrafttreten**
 § 45. (1) Dieses Bundesgesetz tritt am 1. Jänner 1986 in Kraft.
@@ -487,6 +487,7 @@ language_status: "official"
 (10) § 18 in der Fassung des Erbrechts-Änderungsgesetzes 2015 (ErbRÄG 2015), BGBl. I Nr. 87/2015, tritt mit 1. Jänner 2017 in Kraft.
 (12) § 17 Abs. 2 Z 4 und 5 sowie § 17 Abs. 3 treten mit 2. Jänner 2017 in Kraft. § 16 Abs. 1 Z 6, § 17a, § 18 Abs. 2 Z 1 lit. a, § 19 Abs. 2 Z 4, § 22 Abs. 1, Abs. 2 Z 1 lit. b und c, Z 2 lit. a, Z 3 lit. b, Z 4 lit. c und d sowie Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2016 treten mit 1. Jänner 2018 in Kraft. Gleichzeitig tritt § 18 Abs. 2 Z 1 lit. d außer Kraft.
 (13) § 2 Z 2 und § 19 Abs. 1 und Abs. 2 Z 1, 4 bis 9 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2017 treten mit 1. Juli 2018 in Kraft.
+(14) § 19 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, tritt mit 1. August 2018 in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40192665","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
