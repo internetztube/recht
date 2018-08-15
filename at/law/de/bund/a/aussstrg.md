@@ -2100,6 +2100,12 @@ Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurku
 **Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 130/2017**
 § 207n. Der 7a. Abschnitt in der Fassung des KindRückG 2017, BGBl. I Nr. 130/2017, tritt mit 1. September 2017 in Kraft.
 
+## § 207o
+<!-- {"label":"§ 207o","id":"NOR40204952","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
+
+**Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 58/2018**
+§ 207o. §§ 5, 120, 126, 128, 135, 137, 156, 157, 167, 176, 178 und 181 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, treten mit 1. August 2018 in Kraft.
+
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40046836","since":"2005-01-01"} -->
 
