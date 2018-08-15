@@ -1239,7 +1239,7 @@ zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zustän
 (6) Auch der Versuch gemäß Abs. 1 bis 5 ist strafbar.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40203395","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 90","id":"NOR40204919","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Inkrafttreten**
 § 90. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -1263,6 +1263,7 @@ außer Kraft.
 - 1. das Inhaltsverzeichnis, § 2a samt Überschrift, § 11 Abs. 6, § 19 Abs. 4 Z 2 sowie § 21 Abs. 3 und 5 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, in Kraft und
 - 2. § 21 Abs. 4 außer Kraft.
 (10) § 79 Abs. 7 und 8 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 1. Juli 2018 in Kraft.
+(11) Mit 1. Juli 2018 treten § 6 Abs. 1 Z 1, § 46 Abs. 1, Abs. 2 Z 1, Abs. 3 Z 1 und Abs. 4, § 76 Abs. 1 Z 1a und § 79 Abs. 8 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40135633","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
