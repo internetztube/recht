@@ -629,7 +629,7 @@ Bei Missbrauch kann diese Berechtigung vom Rektorat entzogen werden.
 (2) § 27 Abs. 4 und 5 gelten sinngemäß.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40202278","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 29","id":"NOR40204836","since":"2018-08-15","amended_by":"BGBl. I Nr. 52/2018"} -->
 
 **3. Unterabschnitt**
 **Sonderbestimmungen für die Klinischen Bereiche der Medizinischen Universitäten bzw. der Universitäten, an denen eine Medizinische Fakultät eingerichtet ist**
@@ -642,7 +642,7 @@ Bei Missbrauch kann diese Berechtigung vom Rektorat entzogen werden.
 - 2. Sie hat die notwendigen personenbezogenen Daten (Art. 4 Nr. 1 DSGVO) und sonstigen Informationen aller Organisationseinheiten über die Erfordernisse von Forschung und Lehre zur Ermittlung und Abwicklung des Klinischen Mehraufwandes nach betriebswirtschaftlichen Kriterien zu erheben, zu dokumentieren und zu bewerten. Die Medizinische Universität bzw. die Universität, an der eine Medizinische Fakultät eingerichtet ist, hat ab 1. Jänner 2007 das Ergebnis ihrer Ermittlung der Leistung des Kostenersatzes gemäß § 55 des Bundesgesetzes über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, zu Grunde zu legen, sofern nicht in einer Verordnung gemäß § 56 KAKuG oder in einer Vereinbarung gemäß Abs. 5 eine andere Regelung getroffen wird.
 - 3. Sie hat eine mittelfristige Planung für sämtliche Anlagen zu erstellen, die ganz oder teilweise dem Bedarf von Forschung und Lehre dienen und zu Mehrkosten im Sinne des § 55 KAKuG führen. Diese Planung sowie Neuanschaffungen sind nach Maßgabe des Bedarfs für Forschung und Lehre unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie in Abstimmung mit den sonstigen Einrichtungen und Anschaffungen der Krankenanstalt vorzunehmen.
 (5) Die Medizinische Universität bzw. die Universität, an der eine Medizinische Fakultät eingerichtet ist, hat mit dem Rechtsträger der Krankenanstalt nach Zustimmung der Bundesministerin oder des Bundesministers unter Bedachtnahme auf die Leistungsvereinbarung gemäß § 13 eine Vereinbarung über die Zusammenarbeit beim Betrieb der einzelnen zum Klinischen Bereich der Medizinischen Universität bzw. Medizinischen Fakultät gehörenden und gleichzeitig einen Teil der öffentlichen Krankenanstalt bildenden Organisationseinheiten zu treffen, die auch die wechselseitigen Leistungen und deren Bewertung enthält. In dieser Vereinbarung über die Zusammenarbeit ist auch festzulegen, dass Universitätsangehörige gemäß § 94 Abs. 1 Z 4 in ärztlicher oder zahnärztlicher Verwendung, mit Ausnahme der Ärztinnen und Ärzte in Facharztausbildung gemäß § 94 Abs. 2 Z 3, die mit der Mitwirkung an der Erfüllung der Aufgaben der Organisationseinheiten des Klinischen Bereichs als Einrichtungen der Krankenanstalt beauftragt sind, in einem Durchrechnungszeitraum von 26 Wochen mindestens 30vH der Normalarbeitszeit dieser Universitätsangehörigen, bezogen auf die Gesamtheit der Organisationseinheiten im Klinischen Bereich, für universitäre Lehre und Forschung verwenden.
-(6) Den Organisationseinheiten einer Medizinischen Universität bzw. einer Medizinischen Fakultät können gegen Ersatz der Kosten auch Aufgaben des öffentlichen Gesundheitswesens übertragen werden.
+(6) Den Organisationseinheiten einer Medizinischen Universität bzw. einer Medizinischen Fakultät können gegen Ersatz der Kosten auch Aufgaben des öffentlichen Gesundheitswesens übertragen werden. Die Medizinische Universität bzw. die Universität, an der eine Medizinische Fakultät eingerichtet ist, ist unbeschadet von § 27 berechtigt, Untersuchungen und Befundungen an Organisationseinheiten des Nichtklinischen Bereichs mittelbar für Patientinnen und Patienten durchzuführen, soweit sie der wissenschaftlichen Forschung dienen. Bei der Erfüllung dieser Aufgaben unterliegt die Universität nicht den Bestimmungen des KAKuG.
 (7) Die Leiterin oder der Leiter der Universitätsklinik für Zahn-, Mund- und Kieferheilkunde der Medizinischen Universität Wien ist berechtigt, im Namen der Medizinischen Universität Wien Verträge über die Erbringung zahnärztlicher Leistungen abzuschließen.
 (8) Die Wahrnehmung der Aufgaben im Rahmen einer öffentlichen Krankenanstalt und der allfälligen Aufgaben im Rahmen des Gesundheitswesens ist von der autonomen Besorgung durch die Medizinische Universität bzw. durch die Universität, an der eine Medizinische Fakultät eingerichtet ist, ausgenommen.
 (9) Die Medizinische Universität bzw. die Universität, an der eine Medizinische Fakultät eingerichtet ist, kann sich zur Erfüllung ihrer Aufgaben nach Abs. 1 auch der Bediensteten des Rechtsträgers der Krankenanstalt bedienen. Diesbezüglich ist nach Zustimmung der Bundesministerin oder des Bundesministers durch die Medizinische Universität bzw. die Universität, an der eine Medizinische Fakultät eingerichtet ist, unter Bedachtnahme auf die Leistungsvereinbarungen gemäß § 13 mit dem Rechtsträger der Krankenanstalt eine Vereinbarung zu treffen, die insbesondere sowohl die Eignung der Bediensteten, als auch das Ausmaß der Tätigkeit in Lehre und Forschung, den dafür notwendigen Kostenersatz und Ausführungen über das Weisungsrecht der Rektorin oder des Rektors hinsichtlich der für Aufgaben der Universität konkret betrauten Bediensteten des Rechtsträgers der Krankenanstalt enthält. Der Bedarf der Medizinischen Universität bzw. der Universität, an der eine Medizinische Fakultät eingerichtet ist, und die Qualifikation der Bediensteten sind zu berücksichtigen. Für die Tätigkeit dieser Bediensteten im Rahmen von Forschung und Lehre ist § 2 Z 1 bis 3 anzuwenden. Die konkrete Betrauung der oder des Bediensteten erfolgt durch die Rektorin oder den Rektor auf Basis der Qualifikation der betreffenden Person in Forschung und Lehre. Ein Arbeitsverhältnis zur Medizinischen Universität bzw. der Universität, an der eine Medizinische Fakultät eingerichtet ist, wird dadurch nichtbegründet. Die von der Rektorin oder dem Rektor konkret mit wissenschaftlichen Aufgaben betrauten Bediensteten des Rechtsträgers der Krankenanstalt sind den Angehörigen der Universität gemäß § 94 Abs. 2 Z 2 gleichgestellt. Vor Vorlage der Vereinbarung an die Bundesministerin oder den Bundesminister ist eine Stellungnahme des Senates einzuholen.
@@ -687,18 +687,27 @@ Bei Missbrauch kann diese Berechtigung vom Rektorat entzogen werden.
 § 34. Die im Klinischen Bereich einer Medizinischen Universität bzw. einer Medizinischen Fakultät tätigen Ärztinnen und Ärzte sowie Zahnärztinnen und Zahnärzte mit Ausnahme der Leiterinnen und Leiter von Organisationseinheiten (§ 32) haben zur Wahrnehmung der Aufgaben gemäß § 3 Abs. 3 des Krankenanstalten-Arbeitszeitgesetzes, BGBl. I Nr. 8/1997, aus ihrer Mitte fünf Vertreterinnen oder Vertreter zu wählen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40154635","since":"2013-08-07","amended_by":"BGBl. I Nr. 176/2013"} -->
+<!-- {"label":"§ 35","id":"NOR40204837","since":"2018-08-15","amended_by":"BGBl. I Nr. 52/2018"} -->
 
-**Lehrkrankenhaus**
-§ 35. Abteilungen von Krankenanstalten, die nicht zum Klinischen Bereich einer Medizinischen Universität bzw. einer Medizinischen Fakultät gehören, können von den Medizinischen Universitäten bzw. den Universitäten, an denen eine Medizinische Fakultät eingerichtet ist, mit Zustimmung des Rechtsträgers der Krankenanstalt zur Verbesserung und Intensivierung des praktisch-medizinischen Unterrichts herangezogen werden. Werden mehrere Abteilungen einer solchen Krankenanstalt zu diesem Zweck ständig herangezogen, kann dieser Krankenanstalt von der betreffenden Medizinischen Universität bzw. von der betreffenden Universität, an der eine Medizinische Fakultät eingerichtet ist, die Bezeichnung „Lehrkrankenhaus“ verliehen werden.
+**Lehreinrichtungen**
+§ 35. (1) Krankenanstalten oder Einrichtungen von Krankenanstalten, die nicht zum Klinischen Bereich einer Medizinischen Universität bzw. einer Medizinischen Fakultät gehören, können von den Medizinischen Universitäten bzw. den Universitäten, an denen eine Medizinische Fakultät eingerichtet ist, mit Zustimmung des Rechtsträgers der Krankenanstalt zur Verbesserung und Intensivierung des praktisch-medizinischen Unterrichts herangezogen werden. Diesen Krankenanstalten kann von der betreffenden Medizinischen Universität bzw. von der betreffenden Universität, an der eine Medizinische Fakultät eingerichtet ist, die Bezeichnung „Lehrkrankenhaus“ verliehen werden.
+(2) Ärztliche Einrichtungen im niedergelassenen Bereich können von den Medizinischen Universitäten bzw. den Universitäten, an denen eine Medizinische Fakultät eingerichtet ist, mit deren Zustimmung zur Verbesserung und Intensivierung des praktisch-medizinischen Unterrichts herangezogen werden. Diesen Einrichtungen kann von der betreffenden Medizinischen Universität bzw. von der betreffenden Universität, an der eine Medizinische Fakultät eingerichtet ist, die Bezeichnung „Lehrordination“ verliehen werden.
 
 ## § 35a
-<!-- {"label":"§ 35a","id":"NOR40175840","since":"2016-01-01","amended_by":"BGBl. I Nr. 131/2015"} -->
+<!-- {"label":"§ 35a","id":"NOR40204838","since":"2018-08-15","amended_by":"BGBl. I Nr. 52/2018"} -->
 
 **Klinisch-Praktisches Jahr**
 § 35a. (1) Das Klinisch-Praktische Jahr ist Teil des Studiums der Humanmedizin und dient dem Erwerb und der Vertiefung ärztlicher Fertigkeiten, insbesondere im Bereich des praktisch-medizinischen Unterrichts.
-(2) Die aktive Teilnahme an der Betreuung von Patientinnen und Patienten ist nach Maßgabe der Vorschriften des Ärztegesetzes 1998, BGBl. I Nr. 169/1998, möglich. Diese Teilnahme an der Betreuung von Patientinnen und Patienten ist dem Rechtsträger der Krankenanstalt und nicht der Medizinischen Universität bzw. der Universität, an der eine Medizinische Fakultät eingerichtet ist, oder den in Ausbildung stehenden Studierenden zuzurechnen. Ein Dienst- oder Arbeitsverhältnis zum Rechtsträger der Krankenanstalt wird dadurch nicht begründet.
-(3) Bloße Unterstützungsleistungen zur Lebensführung der Studierenden durch den Rechtsträger der Krankenanstalt begründen kein Dienst- oder Arbeitsverhältnis.
+(2) Die aktive Teilnahme an der Betreuung von Patientinnen und Patienten ist nach Maßgabe der Vorschriften des Ärztegesetzes 1998, BGBl. I Nr. 169/1998, möglich. Diese Teilnahme an der Betreuung von Patientinnen und Patienten ist dem Rechtsträger der Lehreinrichtung und nicht der Medizinischen Universität bzw. der Universität, an der eine Medizinische Fakultät eingerichtet ist, oder den in Ausbildung stehenden Studierenden zuzurechnen. Ein Dienst- oder Arbeitsverhältnis zum Rechtsträger der Lehreinrichtung wird dadurch nicht begründet.
+(3) Bloße Unterstützungsleistungen zur Lebensführung der Studierenden durch den Rechtsträger der Lehreinrichtung begründen kein Dienst- oder Arbeitsverhältnis.
+
+## § 35b
+<!-- {"label":"§ 35b","id":"NOR40204842","since":"2018-08-15","amended_by":"BGBl. I Nr. 52/2018"} -->
+
+**Zahnmedizinisch-Klinisches Praktikum**
+§ 35b. (1) Das Zahnmedizinisch-Klinische Praktikum ist Teil des Studiums der Zahnmedizin und dient dem Erwerb und der Vertiefung von zahnärztlichen Fertigkeiten, insbesondere im Bereich des praktisch-medizinischen Unterrichts.
+(2) Die aktive Teilnahme an der Betreuung von Patientinnen und Patienten ist nach Maßgabe der Vorschriften des Zahnärztegesetzes, BGBl. I Nr. 126/2005, möglich. Diese Teilnahme an der Betreuung von Patientinnen und Patienten ist dem Rechtsträger der Lehreinrichtung und nicht der Medizinischen Universität oder den in Ausbildung stehenden Studierenden zuzurechnen. Ein Dienst- oder Arbeitsverhältnis zum Rechtsträger der Lehreinrichtung wird dadurch nicht begründet.
+(3) Bloße Unterstützungsleistungen zur Lebensführung der Studierenden durch den Rechtsträger der Lehreinrichtung begründen kein Dienst- oder Arbeitsverhältnis.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40033930","since":"2002-10-01"} -->
@@ -1106,7 +1115,7 @@ erhebt.
 (5) Das Recht, als Vertreterin oder als Vertreter der Studierenden in Kollegialorganen tätig zu werden, richtet sich nach den Bestimmungen des HSG 2014.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40202283","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 60","id":"NOR40206143","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Zulassung zum Studium**
 § 60. (1) Das Rektorat hat Personen, welche die Zulassungsvoraussetzungen erfüllen, auf Grund ihres Antrages mit Bescheid zum jeweiligen Studium zuzulassen.
@@ -1170,7 +1179,7 @@ Weitere Gründe können in der Satzung festgelegt werden.
 (5) Die Meldung der Fortsetzung des Studiums ist im Studierendenausweis (§ 60 Abs. 4) zu vermerken.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40200474","since":"2018-02-01","amended_by":"BGBl. I Nr. 8/2018"} -->
+<!-- {"label":"§ 63","id":"NOR40206144","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Zulassung zu ordentlichen Studien**
 § 63. (1) Die Zulassung zu einem ordentlichen Studium setzt voraus:
@@ -2197,7 +2206,7 @@ oder dem Bundesminister nicht rechtzeitig vor, beträgt das Budget für das betr
 (15) Ordentliche Studierende, die Doktoratsstudien betreiben, welche mit einem Arbeitsaufwand von mindestens 120 ECTS-Anrechnungspunkten vor dem Inkrafttreten des § 54 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2006 eingerichtet wurden, sind berechtigt, diese Studien bis längstens 30. November 2017 nach diesen Vorschriften abzuschließen. Ab dem Studienjahr 2009/10 darf eine Zulassung zu einem Doktoratsstudium, dessen Mindeststudiendauer weniger als drei Jahre beträgt, nicht mehr erfolgen.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40175837","since":"2016-01-01","amended_by":"BGBl. I Nr. 131/2015"} -->
+<!-- {"label":"§ 125","id":"NOR40204840","since":"2018-08-15","amended_by":"BGBl. I Nr. 52/2018"} -->
 
 **4. Abschnitt**
 **Überleitung des Personals**
@@ -2213,7 +2222,7 @@ oder dem Bundesminister nicht rechtzeitig vor, beträgt das Budget für das betr
 (9) Dem „Amt der Universität ...“ zugewiesene Beamtinnen und Beamte gemäß Abs. 2, 4 und 5, die sich zum Stichtag im provisorischen Dienstverhältnis (§§ 10 und 177 BDG 1979) befinden, haben, wenn sie innerhalb von drei Jahren ab ihrer Definitivstellung ihren Austritt aus dem Bundesdienst erklären, mit Wirksamkeit von dem auf den Austritt folgenden Monatsersten Anspruch auf Aufnahme in ein Arbeitsverhältnis zur betreffenden Universität zu den zu diesem Zeitpunkt für neu eintretende Arbeitnehmerinnen und Arbeitnehmer geltenden Bestimmungen.
 (10) Die beim Bund zurückgelegte Dienstzeit ist in den Fällen der Abs. 8 und 9 für alle zeitabhängigen Ansprüche anzurechnen. Forderungen des Bundes gegenüber diesen Bediensteten aus ihrem öffentlich-rechtlichen Dienstverhältnis, die bis zum Austritt entstanden sind, gehen bei Begründung eines Arbeitsverhältnisses zur Universität auf die Universität über und sind von dieser dem Bund zu refundieren.
 (11) Eine Beamtin oder ein Beamter, die oder der in ein Arbeitsverhältnis zur Universität übertritt, hat keinen Anspruch auf Abfertigung gemäß § 26 und § 54 des Gehaltsgesetzes 1956, BGBl. Nr. 54. Wird eine Beamtin oder ein Beamter, die oder der gemäß § 21 BDG 1979 in Verbindung mit § 26 Abs. 3 Gehaltsgesetz 1956 aus dem Dienstverhältnis ausgetreten ist, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Arbeitsverhältnis zur Universität aufgenommen, hat sie oder er der Universität die anlässlich der Beendigung des bisherigen Dienstverhältnisses gemäß § 26 Abs. 3 Gehaltsgesetz 1956 erhaltene Abfertigung zu erstatten.
-(12) Für dem „Amt der Universität ...“ zugewiesene Beamtinnen und Beamten hat die Universität dem Bund den gesamten Aktivitätsaufwand samt Nebenkosten zu ersetzen und einen Beitrag zur Deckung des Pensionsaufwands zu leisten. Dieser Beitrag beträgt 31,8 vH des Aufwandes an Aktivbezügen. Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Die von den Beamtinnen und Beamten einzubehaltenden Pensionsbeiträge sind anzurechnen. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages der Bundesbeamtinnen und Bundesbeamten gemäß § 22 Gehaltsgesetz 1956 ändert sich der Prozentsatz des Deckungsbeitrages im gleichen Ausmaß. Ab 1. Jänner 2004 geleistete besondere Pensionsbeiträge und Überweisungsbeträge sind umgehend und in voller Höhe an den Bund zu überweisen. Die sonstigen Zahlungen an den Bund sind jeweils am 10. des betreffenden Monats fällig.
+(12) Für dem „Amt der Universität ...“ zugewiesene Beamtinnen und Beamten hat die Universität dem Bund den gesamten Aktivitätsaufwand samt Nebenkosten zu ersetzen und einen Beitrag zur Deckung des Pensionsaufwands zu leisten. Dieser Beitrag beträgt 31,8 vH des Aufwandes an Aktivbezügen. Als Aktivbezüge gelten alle Geldleistungen, von denen ein Pensionsbeitrag zu entrichten ist. Die von den Beamtinnen und Beamten einzubehaltenden Pensionsbeiträge sind anzurechnen. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages der Bundesbeamtinnen und Bundesbeamten gemäß § 22 Gehaltsgesetz 1956 ändert sich der Prozentsatz des Deckungsbeitrages im gleichen Ausmaß. Ab 1. Jänner 2004 geleistete besondere Pensionsbeiträge und Überweisungsbeträge sind umgehend und in voller Höhe an den Bund zu überweisen. Die sonstigen Zahlungen an den Bund sind jeweils am 10. des betreffenden Monats fällig. Sozialversicherungsrechtliche Überweisungsbeträge anlässlich des Ausscheidens aus einem pensionsversicherungsfreien Dienstverhältnis sind von der Universität zu leisten. Die dafür erforderlichen Mittel sind der Universität durch den Bund im Globalbudget zur Verfügung zu stellen.
 (13) Für Beamtinnen und Beamte an den Universitäten gilt das ArbeitnehmerInnenschutzgesetz, BGBl. Nr. 450/1994.
 (14) Beamtinnen und Beamte, die einer Einrichtung für Gerichtliche Medizin zugeordnet sind, haben im Rahmen ihrer Dienstpflichten an der Erstellung von Gutachten und Befunden in gerichtlichen Verfahren mitzuwirken. Auftraggeberin ist die jeweils zuständige Ermittlungs- oder Justizbehörde.
 (15) Soll eine Universitätsdozentin oder ein Universitätsdozent an jener Universität, der sie oder er zur Dienstleistung zugewiesen ist, in ein Arbeitsverhältnis als Universitätsprofessorin oder Universitätsprofessor gemäß §§ 97 ff aufgenommen werden, ist die Anwendung des § 160 BDG 1979 zulässig. Im Falle der Gewährung einer Freistellung unter Beibehaltung der Bezüge gelten aus dem Arbeitsverhältnis gebührende, den fortgezahlten Bezug übersteigende Leistungen als Entgelt.
@@ -2449,7 +2458,7 @@ und damit die quantitativen Entwicklungen dieser Aspekte zu dokumentieren und na
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40202298","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 143","id":"NOR40206142","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
