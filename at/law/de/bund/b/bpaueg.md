@@ -156,7 +156,7 @@ im Jahr 2011 in Höhe von 14 082 900 Euro.
 § 14. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40202189","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 15","id":"NOR40205767","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **In-Kraft-Treten**
 § 15. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2007 in Kraft.
@@ -165,6 +165,7 @@ im Jahr 2011 in Höhe von 14 082 900 Euro.
 (4) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2013 tritt mit 1. Jänner 2014 in Kraft.
 (5) § 5 Abs. 2 und der Entfall von § 5 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten mit 1. Jänner 2016 in Kraft.
 (6) Die Überschrift zu § 5 sowie § 5 Abs. 3 bis 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(7) § 2 Abs. 4 und § 16 Z 1 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten mit 8. Jänner 2018 in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40205768","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
