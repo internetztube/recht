@@ -1844,7 +1844,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 (2) Berufsausweise gemäß § 10, die Angehörigen der Gesundheits- und Krankenpflegeberufe vor dem 1. Juli 2018 ausgestellt wurden, verlieren mit Ausstellung eines Berufsausweises nach dem Gesundheitsberuferegister-Gesetz, spätestens aber mit Ablauf des 31. Dezember 2019, ihre Gültigkeit.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40203710","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 117","id":"NOR40204892","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1916,6 +1916,7 @@ Die zum Ablauf des 31. Dezember 2019 anhängigen Verfahren gemäß § 32 sind na
 (29) § 90 Abs. 1 Z 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2017 tritt mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 (30) Das Inhaltsverzeichnis und § 2b samt Überschrift in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (31) § 40 Abs. 5 und 6 und § 91 Abs. 5 und 6 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 1. Juli 2018 in Kraft.
+(32) Mit 1. Juli 2018 treten § 3b Abs. 3 Z 2, § 3c Abs. 2 Z 1, § 27 Abs. 1 Z 1, § 40 Abs. 6 Z 1, § 67 Abs. 2 Z 16, § 85 Z 1 und § 91 Abs. 6 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
