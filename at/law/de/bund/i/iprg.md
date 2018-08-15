@@ -298,7 +298,7 @@ language_status: "official"
 (3) Versagt auch die im Abs. 2 vorgesehene Anknüpfung, so ist das Recht des Staates maßgebend, in dem der Stellvertreter tätig wird.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40173201","since":"2015-07-31","amended_by":"BGBl. I Nr. 87/2015"} -->
+<!-- {"label":"§ 50","id":"NOR40204971","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **ABSCHNITT 8**
 **SCHLUSSBESTIMMUNGEN**
@@ -309,6 +309,7 @@ language_status: "official"
 (5) Die §§ 27a bis 27d in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 treten mit 1. Jänner 2010 in Kraft.
 (6) § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2013 tritt mit 1. November 2013 in Kraft.
 (7) Die Aufhebung der §§ 28 bis 30 tritt mit 17. August 2015 in Kraft. Sie sind jedoch weiterhin anzuwenden, sofern der Verstorbene vor dem 17. August 2015 gestorben ist und soweit die EuErbVO nicht das maßgebende Recht bestimmt.
+(8) §§ 26 und 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, treten mit 1. August 2018 in Kraft.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12031337","since":"1979-01-01"} -->
