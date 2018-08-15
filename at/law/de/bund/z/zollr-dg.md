@@ -95,23 +95,24 @@ Davon ausgenommen sind Anwendungsfälle des Art. 87 Abs. 4 des Zollkodex.
 § 5a. Eine unrichtige Bezeichnung einer Partei in einer Entscheidung ist auf Antrag oder von Amts wegen zu berichtigen, wenn nach dem Inhalt der Entscheidung und nach den tatsächlich gegebenen Umständen, insbesondere durch die Anführung der Bezeichnung eines Unternehmens der Partei in deren Anbringen, über die Nämlichkeit der Partei kein Zweifel besteht. Die Entscheidung wird durch die Berichtigung für die Partei rückwirkend auf den Zeitpunkt ihrer Bekanntgabe wirksam.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40119044","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
+<!-- {"label":"§ 6","id":"NOR40205381","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Abschnitt B**
 **Zollverwaltung**
 **Aufgaben der Zollverwaltung**
 § 6. (1) Aufgaben der Zollverwaltung sind insbesondere
 - – die Vollziehung des Zollrechts,
-- – die Vollziehung der Gemeinsamen Marktordnungsorganisation einschließlich der Ausfuhrerstattungen, soweit die Zollbehörden zuständig sind,
+- – die Vollziehung der Gemeinsamen Marktordnungsorganisation, soweit die Zollbehörden zuständig sind,
 - – die Vollziehung der Verbrauchsteuervorschriften,
 - – die Erhebung des Altlastenbeitrages,
+- – die Überwachung des grenzüberschreitenden Barmittelverkehrs,
 - – die Vollziehung der gemäß § 9 übertragenen Kontrollbefugnisse,
 - – die Vollziehung der Verbote und Beschränkungen im Sinn des § 29,
 - – die Betrugsbekämpfung (§ 4 Abs. 2 Z 15),
 - – die zwischenstaatliche Amtshilfe (Abschnitt G),
 - – die Erhebung der Punzierungskontrollgebühr.
 (2) Die Organisation der Zollbehörden und Zollstellen sowie ihre sachlichen und örtlichen Zuständigkeiten bestimmen sich nach dem Abgabenverwaltungsorganisationsgesetz 2010, BGBl. I Nr. 9/2010, soweit in diesem Bundesgesetz oder in den Verbrauchsteuergesetzen nicht besondere Regelungen getroffen werden. Ergibt sich nach diesen Bestimmungen keine örtliche Zuständigkeit, so gilt § 2b.
-(3) Für Zwecke der Betrugsbekämpfung haben die Zollbehörden eine regelmäßige Analyse der ihnen im Rahmen ihrer Tätigkeit zur Kenntnis gelangten Daten vorzunehmen, um die Zollkontrollen auf jene Maßnahmen zu beschränken, die notwendig sind, um die Einhaltung des Zollrechts und die Zollaufsicht (Abschnitt C) zu gewährleisten.
+(3) Für Zwecke der Betrugsbekämpfung haben die Zollbehörden eine regelmäßige Analyse der ihnen bei ihrer Tätigkeit zur Kenntnis gelangten Daten im Rahmen eines automationsunterstützten Risikomanagements vorzunehmen, um die Zollkontrollen auf jene Maßnahmen zu beschränken, die notwendig sind, um die Einhaltung des Zollrechts und die Zollaufsicht (Abschnitt C) zu gewährleisten.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR40166824","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
@@ -119,18 +120,18 @@ Davon ausgenommen sind Anwendungsfälle des Art. 87 Abs. 4 des Zollkodex.
 § 6a. Die Zollbehörden können die operationelle Abwicklung bei der Bestätigung des Ausgangs im Sinn des § 7 Abs. 6 Z 1 Umsatzsteuergesetz bescheidmäßig ganz oder teilweise auf Antrag privaten Unternehmen übertragen, sofern diese die entsprechenden Voraussetzungen in Hinblick auf die technischen Anforderungen erfüllen. Die erforderlichen Voraussetzungen werden vom Bundesminister für Finanzen mit Verordnung festgesetzt. Zuständig für die bescheidmäßige Übertragung ist das Zollamt, in dessen Bereich der Antragsteller seinen Sitz hat, in Ermangelung eines Sitzes im Anwendungsgebiet das Zollamt Innsbruck.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40130732","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 7","id":"NOR40205382","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
-**Datenermittlung, Mitteilungspflichten**
-§ 7. (1) Soweit es zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist, dürfen die Zollbehörden personenbezogene Daten ermitteln und verarbeiten, die ihnen im Rahmen ihrer Zuständigkeit entweder aufgrund gesetzlicher Verpflichtungen oder freiwillig überlassen oder sonst bei Vollziehung des Zollrechts und der Wahrnehmung ihrer Aufgaben gewonnen werden.
+**Datenverarbeitung und Übermittlungspflichten**
+§ 7. (1) Soweit es zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist, dürfen die Zollbehörden, die für sie tätigen Organe und der Bundesminister für Finanzen personenbezogene Daten verarbeiten, die ihnen im Rahmen ihrer Zuständigkeit entweder aufgrund gesetzlicher Verpflichtungen oder freiwillig überlassen oder sonst bei Vollziehung des Zollrechts und der Wahrnehmung ihrer Aufgaben gewonnen werden. Diese Ermächtigung umfasst auch die Verarbeitung dieser Daten zur Unterstützung von damit zusammenhängenden behördeninternen Verwaltungsabläufen, insbesondere die Dokumentation von Amtshandlungen, die Aufsicht sowie die Führung statistischer Aufzeichnungen. Die Verarbeitung personenbezogener Daten zu einem anderen Zweck als zu demjenigen, zu dem sie erhoben wurden, ist zulässig, wenn dies zur Erfüllung anderer gesetzlichen Aufgaben der Zollverwaltung oder zur Aufdeckung und Ermittlung von Zuwiderhandlungen gegen abgabenrechtliche Vorschriften erforderlich ist.
 (2) Bei der Ermittlung von personenbezogenen Daten nach den Abs. 3, 4 und 5 lit. c ist der Grundsatz der Verhältnismäßigkeit zum Anlass und zum angestrebten Erfolg zu wahren. Dazu haben die Zollbehörden und die Zollorgane
 - a) von mehreren zielführenden Maßnahmenbefugnissen jene auszuwählen, die voraussichtlich die Betroffenen am wenigsten beeinträchtigt;
 - b) darauf Bedacht zu nehmen, ob sich die Maßnahme gegen einen Unbeteiligten oder gegen denjenigen richtet, von dem die Gefahr eines Finanzvergehens ausgeht oder dem sie zuzurechnen ist;
 - c) darauf Bedacht zu nehmen, dass der angestrebte Erfolg in einem vertretbaren Verhältnis zu den beabsichtigten Finanzvergehen steht;
 - d) auch während der Ausübung von Befugnissen der Absätze 3 und 4 auf die Schonung der Rechte und der schutzwürdigen Interessen der Betroffenen Bedacht zu nehmen;
 - e) die Ausübung der Befugnisse der Absätze 3 und 4 zu beenden, sobald der angestrebte Erfolg erreicht wurde oder sich zeigt, dass er auf diesem Wege nicht erreicht werden kann.
-(3) Die Zollbehörden sind ermächtigt, personenbezogene Daten durch Beobachten (Observation) bestimmter Personen oder Warenbewegungen bereits während der Vorbereitung einer Zollzuwiderhandlung zu ermitteln, wenn dies nach der Lage des Einzelfalles unter Berücksichtigung des Grundsatzes der Verhältnismäßigkeit (Abs. 2) geboten ist, wenn ansonsten die Verhinderung der Zollzuwiderhandlung gefährdet oder wesentlich erschwert würde. Wenn ein gerichtlich strafbares Finanzvergehen nach den §§ 38 Abs. 1, 38a Abs. 1 und 39 Abs. 1 FinStrG verhindert werden soll, können sich die Zollbehörden, unter Mitwirkung des Bundesministeriums für Inneres, technischer Hilfsmittel zur Peilung von Beförderungsmitteln bedienen.
-(4) Darüber hinaus ist das Einholen von Auskünften ohne Hinweis auf einen amtlichen Charakter und die bestehenden abgabenrechtlichen Auskunftspflichten sowie die Observation zulässig, wenn sonst die Aufdeckung von Finanzvergehen nach den §§ 38 Abs. 1, 38a Abs. 1 und 39 Abs. 1 FinStrG gefährdet oder erheblich erschwert werden würde.
+(3) Zur Verhinderung von Zollzuwiderhandlungen sind die Zollbehörden ermächtigt, personenbezogene Daten durch Beobachten (Observation) bestimmter Personen oder Warenbewegungen bereits während der Vorbereitung einer Zollzuwiderhandlung zu ermitteln, wenn dies nach der Lage des Einzelfalles unter Berücksichtigung des Grundsatzes der Verhältnismäßigkeit (Abs. 2) geboten ist, wenn ansonsten die Verhinderung der Zollzuwiderhandlung gefährdet oder wesentlich erschwert würde. Wenn ein gerichtlich strafbares Finanzvergehen nach den §§ 38 Abs. 1, 38a Abs. 1 und 39 Abs. 1 FinStrG verhindert werden soll, können sich die Zollbehörden, unter Mitwirkung des Bundesministeriums für Inneres, technischer Hilfsmittel zur Peilung von Beförderungsmitteln bedienen.
+(4) Darüber hinaus ist zur Aufdeckung von Finanzvergehen nach den §§ 38 Abs. 1, 38a Abs. 1 und 39 Abs. 1 FinStrG das Einholen von Auskünften ohne Hinweis auf einen amtlichen Charakter und die bestehenden abgabenrechtlichen Auskunftspflichten sowie die Observation zulässig, wenn sonst die Aufdeckung gefährdet oder erheblich erschwert werden würde.
 (5) Zur Ausübung der zollamtlichen Aufsicht im grenzüberschreitenden Warenverkehr darf die Ermittlung personenbezogener Daten mit Bildaufzeichnungsgeräten erfolgen
 - a) an grenzüberschreitenden Verkehrswegen in Grenznähe hinsichtlich von Beförderungsmitteln;
 - b) auf Amtsplätzen von Zollstellen, in Verkehrseinrichtungen (Bahnhöfe, Flugplätze, Schiffsanlegeplätze) und Umschlagseinrichtungen, wo Grund zur Annahme besteht, dass Waren vorhanden sind, die der zollamtlichen Überwachung unterliegen, hinsichtlich von Beförderungsmitteln, Personen und Waren;
@@ -139,18 +140,17 @@ Eine über den Zeitraum von 48 Stunden hinausgehende Bildspeicherung darf nur da
 (6) Die Zollbehörden sind berechtigt, von den Betreibern öffentlicher Kommunikationsdienste und von Universaldiensten (Abschnitte 3 und 4 des Telekommunikationsgesetzes 2003-TKG 2003, BGBl. I Nr. 70/2003), die einen öffentlichen Telefondienst gemäß § 3 Z 16 TKG 2003 erbringen, Auskunft über Namen, Anschrift und Teilnehmernummer zu verlangen, wenn sie diese Daten als wesentliche Voraussetzung für die Erfüllung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben benötigen. Die ersuchte Stelle ist verpflichtet, diese Auskunft unverzüglich zu erteilen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40178623","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40205383","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
-§ 8. (1) Die Zollbehörden haben die ihnen im Rahmen ihrer Tätigkeit zur Kenntnis gelangten Daten über Art, Beschaffenheit, Menge, Wert, Ursprung, Herkunft und Bestimmung von Waren sowie über die am betreffenden Warenverkehr unmittelbar oder mittelbar beteiligten Personen von Amts wegen bekannt zu geben:
+§ 8. (1) Die Zollbehörden haben die ihnen im Rahmen ihrer Tätigkeit zur Kenntnis gelangten Daten über Art, Beschaffenheit, Menge, Wert, Ursprung, Herkunft und Bestimmung von Waren sowie über die am betreffenden Warenverkehr unmittelbar oder mittelbar beteiligten Personen von Amts wegen zu übermitteln:
 - 1. den zur Verfolgung von Verletzungen von Rechtsvorschriften über die Einfuhr, Ausfuhr und Durchfuhr von Waren oder über die Verwendung eingeführter Waren im Anwendungsgebiet zuständigen Behörden, soweit die Daten für eine solche Verfolgung erforderlich sind,
 - 2. den Behörden oder sonstigen Einrichtungen, die Bewilligungen, Zeugnisse oder sonstige im Zollverfahren vorgeschriebene Unterlagen ausgestellt haben oder zu deren Ausstellung zuständig gewesen wären, soweit die Daten Aufschluss über die Heranziehung oder das Fehlen der Unterlage im Zollverfahren geben,
 - 3. den Behörden oder sonstigen Einrichtungen, die in anderen als von den Zollbehörden verwalteten Bereichen für Abgaben, Erstattungen, Förderungen oder sonstigen Leistungen im Bereich landwirtschaftlicher Marktordnungen zuständig sind, soweit die Daten für die Wahrnehmung der Aufgaben dieser Behörden oder Einrichtungen erforderlich sind,
 wenn der Empfänger der Daten sich diese auf andere Weise nicht, nicht mit ausreichender Verlässlichkeit oder nur mit unverhältnismäßig höherem Aufwand verschaffen könnte; die Mitteilung kann auch automationsunterstützt erfolgen.
 (2) Sofern sich im Rahmen der Verpflichtungen der Zollorgane zur Verhinderung von Zollzuwiderhandlungen die Verpflichtung zur Abwehr gefährlicher Angriffe nach § 16 des Sicherheitspolizeigesetzes ergibt, sind die zuständigen Organe des öffentlichen Sicherheitsdienstes unverzüglich davon in Kenntnis zu setzen. § 78 der Strafprozessordnung bleibt unberührt.
 (3) Der Bundesminister für Finanzen ist weiters befugt, aus den ihm über die Tätigkeit der Zollbehörden zur Verfügung stehenden Unterlagen auf Antrag Daten bekannt zu geben, wenn sie keine Rückschlüsse auf Betroffene zulassen, keine gesetzliche Verpflichtung zur Geheimhaltung entgegensteht und die Erfüllung der sonstigen Aufgaben des Bundesministeriums für Finanzen dadurch nicht beeinträchtigt wird.
-(4) Das Auskunftsrecht von Betroffenen richtet sich nach § 26 des Datenschutzgesetzes-DSG 2000, BGBl. I Nr. 165/1999.
-(5) In Fällen, in denen die Behörde keine Daten des Antragstellers verarbeitet hat oder das Wissen des Betroffenen um die Existenz oder den Inhalt des Datensatzes die Betrugsbekämpfung unter den Gesichtspunkten des § 26 Abs. 2 Z 4 und 5 des DSG gefährden oder erheblich erschweren würde, hat die Auskunft zu lauten: „Es wurden keine der Auskunftspflicht unterliegenden Daten verwendet.“ Die Zulässigkeit dieser Vorgangsweise unterliegt der Kontrolle durch die Datenschutzbehörde nach § 30 Abs. 3 DSG und dem besonderen Beschwerdeverfahren vor der Datenschutzbehörde nach § 31 Abs. 4 DSG.
-(6) In jenen Fällen, in denen die Behörde über die Daten des Betroffenen vollständig oder nur in dem Umfang Auskunft erteilt, in dem kein Sachverhalt nach Absatz 2 vorliegt, hat die Auskunft mit dem Satz zu enden: „Im übrigen wurden keine der Auskunftspflicht unterliegenden Daten verwendet.“ Abs. 2 letzter Satz ist anwendbar.
+(4) In Fällen, in denen die Behörde keine Daten des Antragstellers verarbeitet hat oder das Wissen der betroffenen Person um die Existenz oder den Inhalt des Datensatzes die Betrugsbekämpfung unter den Gesichtspunkten des Artikel 23 Abs. 1 lit. d und e DSGVO gefährden oder erheblich erschweren würde, hat die Auskunft zu lauten: „Es wurden keine der Auskunftspflicht unterliegenden Daten verwendet.“ Die Zulässigkeit dieser Vorgangsweise unterliegt der Kontrolle durch die Datenschutzbehörde nach § 22 Abs. 1 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999 in der Fassung Datenschutz-Anpassungsgesetz 2018, BGBl. I Nr. 120/2017, (im Folgenden DSG) und dem Beschwerdeverfahren vor der Datenschutzbehörde nach § 24 DSG.
+(5) In jenen Fällen, in denen die Behörde über die Daten des Betroffenen vollständig oder nur in dem Umfang Auskunft erteilt, in dem kein Sachverhalt nach Absatz 2 vorliegt, hat die Auskunft mit dem Satz zu enden: „Im übrigen wurden keine der Auskunftspflicht unterliegenden Daten verwendet.“ Abs. 2 letzter Satz ist anwendbar.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40119045","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->
@@ -268,10 +268,10 @@ Eine zollamtliche Überwachung im Sinn dieser Bestimmung darf nur dann angeordne
 (4) Im Umfang und nach Maßgabe des § 15 Abs. 1 und 3 kommt die Wahrnehmung der Überwachung des grenzüberschreitenden Bargeldverkehrs über die Außengrenze der Gemeinschaft den Organen des öffentlichen Sicherheitsdienstes zu.
 
 ## § 17c
-<!-- {"label":"§ 17c","id":"NOR40130733","since":"2011-08-02","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 17c","id":"NOR40205384","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 § 17c. (1) Wenn bestimmte Tatsachen darauf schließen lassen, dass Bargeld oder gleichgestellte Zahlungsmittel zum Zweck der Geldwäsche oder der Finanzierung des Terrorismus verbracht werden, so sind die Zollorgane bei Gefahr im Verzug befugt, das Bargeld oder die Zahlungsmittel vorläufig sicherzustellen. Von der Sicherstellung haben sie unverzüglich der zuständigen Staatsanwaltschaft zu berichten. Erklärt diese, dass die Voraussetzungen für eine Sicherstellung gemäß den §§ 109 Z 1, 110 Abs. 1 StPO nicht bestehen, ist die Sicherstellung sogleich aufzuheben. Im Übrigen tritt die vorläufige Sicherstellung außer Kraft, sobald die Staatsanwaltschaft die Sicherstellung anordnet oder das Gericht über einen Antrag auf Beschlagnahme rechtskräftig entschieden hat.
-(2) Im Zusammenhang mit der Durchführung der Kontrolle von Bargeld oder gleichgestellten Zahlungsmitteln, die in das, durch das oder aus dem Anwendungsgebiet verbracht werden, dürfen die Zollbehörden personenbezogene Daten erheben, verarbeiten und nutzen. Die Zollbehörden haben die Daten an die Geldwäschemeldestelle (§ 4 Abs. 2 des Bundeskriminalamt-Gesetzes, BGBl. I Nr. 22/2002) zur Erfüllung deren gesetzlicher Aufgaben zu melden.
+(2) Im Zusammenhang mit der Durchführung der Kontrolle von Bargeld oder gleichgestellten Zahlungsmitteln, die in das, durch das oder aus dem Anwendungsgebiet verbracht werden, dürfen die Zollbehörden personenbezogene Daten zur Aufdeckung und Ermittlung von Verletzungen der Auskunftspflicht gemäß § 17b Abs. 2 verarbeiten. Die Zollbehörden haben die Daten an die Geldwäschemeldestelle (§ 4 Abs. 2 des Bundeskriminalamt-Gesetzes, BGBl. I Nr. 22/2002) zur Erfüllung deren gesetzlicher Aufgaben zu melden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12053822","since":"1995-01-01"} -->
@@ -323,7 +323,7 @@ Eine zollamtliche Überwachung im Sinn dieser Bestimmung darf nur dann angeordne
 (4) Ist die Ausübung der Befugnis nach Abs. 2 oder 3 an Ort und Stelle nicht tunlich, so hat sie bei der nächstgelegenen der Zollverwaltung zur Verfügung stehenden Einrichtung zu erfolgen, welche die dafür erforderlichen Voraussetzungen bietet. Dies gilt für körperliche Durchsuchungen auch dann, wenn es die angehaltene Person verlangt. Bei der Durchsuchung von Personen sind § 31 Abs. 2 Z 6 und § 40 Abs. 4 des Sicherheitspolizeigesetzes sinngemäß anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40178629","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 23","id":"NOR40205385","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Führung von Aufzeichnungen**
 § 23. (1) Unbeschadet Art. 51 des Zollkodex treffen Personen,
@@ -333,7 +333,7 @@ Eine zollamtliche Überwachung im Sinn dieser Bestimmung darf nur dann angeordne
 - 4. die im Rahmen ihrer gewerblichen oder beruflichen Tätigkeit im Auftrag der Zollbehörden Waren, die der zollamtlichen Überwachung unterliegen, zur Aufbewahrung, Bearbeitung oder Veräußerung übernehmen,
 besondere Aufzeichnungspflichten.
 (2) Die in Abs. 1 Z 1 bis 3 genannten Personen haben alle Belege über die Durchführung des Zollverfahrens, die von der Zollbehörde mit Mitteln der Datenverarbeitung übermittelten Daten und ihre die zollrechtlich bedeutsamen Vorgänge betreffenden kaufmännischen und sonstigen Belege (wie Handelsrechnungen, Frachtrechnungen, Präferenznachweise, Lieferantenerklärungen) sowie die diesbezüglichen Bücher und Aufzeichnungen nach einer zeitlichen und sachlichen Ordnung so zu bezeichnen und fünf Jahre aufzubewahren, daß deren Vollständigkeit und Zusammengehörigkeit ohne besonderen Aufwand und ohne wesentliche zeitliche Verzögerung festgestellt werden kann. Werden Belege einem anderen weitergegeben, so ist dies in den Aufzeichnungen festzuhalten; von Belegen, die in das Ausland weitergegeben werden, sind Kopien aufzubewahren. Für die in Abs. 1 Z 4 genannten Personen gelten die vorstehenden Sätze im Hinblick auf die ihnen zur Verfügung stehenden zollrechtlichen, kaufmännischen und sonstigen Belege.
-(2a) Belege und Aufzeichnungen im Sinne des Abs. 2 sind für den Fall anhängiger Verfahren, in denen diejenigen Personen Parteistellung haben, die Aufzeichnungspflichten treffen, über die Dauer von 3 Jahren hinausgehend so lange aufzubewahren, als sie für das jeweilige Verfahren von Bedeutung sind.
+(2a) Belege und Aufzeichnungen im Sinne des Abs. 2 sind für den Fall anhängiger Verfahren, in denen diejenigen Personen Parteistellung haben, die Aufzeichnungspflichten treffen, über die Dauer von 5 Jahren hinausgehend so lange aufzubewahren, als sie für das jeweilige Verfahren von Bedeutung sind.
 (3) Der Anmelder hat den inländischen Versendern oder Empfängern von Waren, denen er keine Belege über die Durchführung des Zollverfahrens weitergeben kann, die Daten der zollrechtlichen Behandlung der Waren schriftlich oder elektronisch bekanntzugeben.
 (4) Sofern die Anmeldung mit Mitteln der Datenverarbeitung abgegeben wird, haben die in Abs. 1 genannten Personen auf Anforderung der Zollbehörden die in Abs. 2 genannten Belege papiermäßig oder elektronisch zu übermitteln. Die Abs. 2 und 3 gelten im Falle einer Anmeldung, die mittels Datenverarbeitung abgegeben wird, sinngemäß.
 (5) Das Führen von Aufzeichnungen mit Mitteln der Datenverarbeitung ist zulässig, sofern sich aus den anwendbaren Rechtsvorschriften nicht gegenteiliges ergibt. Die Aufbewahrung von Belegen auf Datenträgern ist zulässig, sofern die Anmeldung im Informatikverfahren abgegeben wird und die im Einzelfall anwendbaren Rechtsvorschriften keine Aufbewahrung der Originale erforderlich machen.
@@ -482,23 +482,25 @@ benutzbaren Verbindung stehen.
 § 36. Soweit der Inhalt der mit Mitteln der Datenverarbeitung oder schriftlich abgegebenen Anmeldung nicht bereits durch die Durchführungsbestimmungen zum Zollkodex festgelegt ist, hat der Bundesminister für Finanzen diese Festlegung mit Verordnung zu treffen; dabei hat er auch die für eine automationsunterstützte Bearbeitung notwendigen Codes zu bestimmen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40178644","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 37","id":"NOR40205386","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
-§ 37. (1) Der Bundesminister für Finanzen hat unter Berücksichtigung des Standes der Datentechnik zur Wahrung der Sicherheit und des Schutzes der Daten mit Verordnung zu bestimmen, welche schriftlich zu erledigenden Förmlichkeiten auf der Grundlage des Informatikverfahrens durchgeführt werden können. In dieser Verordnung ist weiters zu bestimmen:
-- 1. die Art des Informatikverfahrens (Datenübertragung oder Übergabe von Datenträgern) und
-- 2. der Aufbau der übermittelten Nachrichten, welche ausschließlich bei den Zollbehörden abzugeben sind.
-(2) Die Teilnahme am Informatikverfahren im Sinn des Abs. 1 bedarf der Zuteilung einer Zugangskennung. Für die Zuteilung ist das Zollamt zuständig, in dessen Bereich der Wirtschaftsbeteiligte seinen normalen Wohnsitz oder Sitz hat.
-(3) Nachrichten im Informatikverfahren bedürfen nicht der eigenhändigen Unterschrift, müssen aber eine Angabe darüber enthalten, wer sie abgefasst hat.
-(4) Erledigungen von in einem Informatikverfahren übermittelten Schriften erfolgen im selben Verfahren. Sie gelten als zugestellt, sobald ihre Daten in den elektronischen Verfügungsbereich des Empfängers gelangt sind. Die Daten der so bekannt gegebenen Erledigungen dürfen nicht verändert werden. Durch die Teilnehmer am Verfahren hergestellte Ausdrucke solcher Erledigungen gelten als von der Zollstelle ausgestellte schriftliche Ausfertigungen der Erledigung (öffentliche Urkunde).
-(5) Wenn übermittelte Daten wiederholt zur automationsunterstützten Verarbeitung ungeeignet sind, oder die ausgedruckten Daten mit den übermittelten Daten nicht übereinstimmen, ist dies dem Teilnehmer am Verfahren unverzüglich mitzuteilen. Der Teilnehmer hat unverzüglich Maßnahmen zur Behebung des Mangels zu setzen.
+§ 37. (1) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung die Einzelheiten des mit Mitteln der elektronischen Datenverarbeitung durchgeführten Informationsaustausches im Sinn des Art. 6 Abs. 1 Zollkodex (zollrechtliches Informatikverfahren) zu regeln, soweit diese nicht bereits durch das Zollrecht (§ 1) festgelegt sind.
+(2) Die Teilnahme am zollrechtlichen Informatikverfahren erfolgt über das Unternehmensserviceportal (USP) oder andere Portale der österreichischen Verwaltung. Es gelten die Regelungen des Unternehmensserviceportalgesetzes – USPG, BGBl. I Nr. 52/2009, und die USP-Nutzungsbedingungenverordnung – USP-NuBeV, BGBl. II Nr. 34/2016, beziehungsweise die Regelungen für das verwendete Portal. Für die Teilnahme am zollrechtlichen Informatikverfahren ist eine Registrierung und Authentifizierung erforderlich. Es ist dabei die Rollen- und Rechteverwaltung des USP oder des jeweils verwendeten Portals zu nutzen. Die Teilnahme am zollrechtlichen Informatikverfahren im Rahmen von e-zoll bedarf zusätzlich einer Zugangskennung aus dem USP.
+(3) Nachrichten im zollrechtlichen Informatikverfahren bedürfen nicht der eigenhändigen Unterschrift. Nachrichten im Rahmen von e-zoll müssen jedoch eine Angabe darüber enthalten, wer sie abgefasst hat. Sonstige Nachrichten werden jener Benutzerin/jenem Benutzer zugerechnet, der/dem die im Nachrichtenaustausch verwendete Benutzeridentifikation zuzuordnen ist.
+(4) Zollrechtliche Erledigungen erfolgen im zollrechtlichen Informatikverfahren, außer es besteht in den zollrechtlichen Vorschriften eine anderslautende Regelung oder die technischen Voraussetzungen sind nicht gegeben. Es gelten bezüglich des Inhaltes der Erledigungen im zollrechtlichen Informatikverfahren die besonderen zollrechtlichen Vorschriften.
+(5) Sofern die zollrechtlichen Vorschriften nichts anderes vorsehen, gelten elektronische Nachrichten und Erledigungen im zollrechtlichen Informatikverfahren in dem Zeitpunkt als zugestellt, in dem sie im jeweiligen elektronischen System hinterlegt sind und somit in den elektronischen Verfügungsbereich des Empfängers gelangt sind.
+(6) Für elektronische Erledigungen der Zollbehörden im Bereich der §§ 1 und 2 Abs. 1 ist kein Zustellnachweis erforderlich.
+(7) Im zollrechtlichen Informatikverfahren ergangene Entscheidungen der Zollbehörden gelten als Abgabenbescheide.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40178639","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 38","id":"NOR40205387","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Zu Art. 18 bis 19 des Zollkodex**
 **Vertretung**
-§ 38. (1) Im Sinn von Art. 19 Abs. 2 des Zollkodex hat der direkte Vertreter durch eine schriftliche Vollmacht und der indirekte Vertreter durch einen schriftlichen Auftrag seine Vertretungsmacht nachzuweisen, wenn sie nicht Amts bekannt ist oder für den betreffenden Vertreter eine abweichende gesetzliche Regelung gilt. Für die indirekte Vertretung zur Abgabe einer Anmeldung genügt die Glaubhaftmachung der Vertretungsmacht durch Vorlage der auf den Vertretenen lautenden Frachtpapiere und sonstigen die Waren betreffenden Papiere.
-(2) Personen, die im Rahmen eines Unternehmens zur Besorgung von Geschäften eingesetzt sind, mit denen gewöhnlich auch Abfertigungen verbunden sind, gelten ohne Vorliegen einer schriftlichen Vollmacht als zur Vertretung des Unternehmens bei der Abfertigung bevollmächtigt und befugt; das Fehlen oder eine Beschränkung der Vollmacht braucht die Zollbehörde nur dann gegen sich gelten lassen, wenn sie davon wusste oder vernünftigerweise wissen musste.
+§ 38. (1) Im Sinn von Art. 19 Abs. 2 des Zollkodex hat der direkte Vertreter durch eine schriftliche Vollmacht und der indirekte Vertreter durch einen schriftlichen Auftrag seine Vertretungsmacht nachzuweisen, wenn sie nicht Amts bekannt ist oder für den betreffenden Vertreter eine abweichende gesetzliche Regelung gilt.
+(2) Für die indirekte Vertretung zur Abgabe einer Anmeldung genügt die Glaubhaftmachung der Vertretungsmacht durch Vorlage der auf den Vertretenen lautenden Frachtpapiere und sonstigen die Waren betreffenden Unterlagen. Für die indirekte Vertretung im zollrechtlichen Informatikverfahren über das USP oder andere Portale gelten die Regelungen des Vertretungsmanagements des USPG (§ 2) und der USP-NuBeV (§ 9) oder des jeweiligen Portals. Zur Anwendung gelangende Vollmachten sind im Vertretungsmanagement des USP bzw. des jeweiligen Portals zu hinterlegen.
+(3) Personen, die im Rahmen eines Unternehmens zur Besorgung von Geschäften eingesetzt sind, mit denen gewöhnlich auch Zollabfertigungen verbunden sind, gelten ohne Vorliegen einer schriftlichen Vollmacht als zur Vertretung des Unternehmens bei der Zollabfertigung bevollmächtigt und befugt; das Fehlen oder eine Beschränkung der Vollmacht braucht die Zollbehörde nur dann gegen sich gelten lassen, wenn sie davon wusste oder vernünftigerweise wissen musste.
+(4) Personen, die im Rahmen eines Unternehmens zum elektronischen Nachrichtenaustausch im zollrechtlichen Informatikverfahren eingesetzt werden, gelten ohne Vorliegen einer schriftlichen oder hinterlegten Vollmacht als zur Vertretung des Unternehmens beim elektronischen Datenaustausch bevollmächtigt und befugt; die Teilnehmer haben diesbezüglich eigenverantwortlich Berechtigungen und Rollen zu warten. Das Fehlen oder eine Beschränkung der Vollmacht braucht die Zollbehörde nur dann gegen sich gelten lassen, wenn sie davon wusste oder vernünftigerweise hätte wissen müssen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40178645","since":"2016-05-01"} -->
@@ -528,10 +530,10 @@ benutzbaren Verbindung stehen.
 § 42. Für das Rechtsbehelfsverfahren im Sinn des Art. 44 des Zollkodex kommen im Geltungsbereich des § 2 Abs. 1 nachfolgende besondere Regelungen zur Anwendung.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40178646","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 43","id":"NOR40205388","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 § 43. (1) Gegen Entscheidungen von Zollbehörden steht als Rechtsbehelf der ersten Stufe (Art. 44 Abs. 2 Buchstabe a des Zollkodex) die Beschwerde zu.
-(2) Die §§ 284 bis 286 BAO gelten mit der Maßgabe, dass an die Stelle der in § 284 Abs. 1 BAO genannten Frist von sechs Monaten die in Art. 22 Abs. 2 des Zollkodex oder in einer sonstigen Regelung des Zollrechts festgelegte Frist für die Entscheidung über einen Antrag tritt.
+(2) Die §§ 284 bis 286 BAO gelten mit der Maßgabe, dass bei zollrechtlichen Entscheidungen an die Stelle der in § 284 Abs. 1 BAO genannten Frist von sechs Monaten die in Art. 22 Abs. 3 des Zollkodex oder in einer sonstigen Regelung des Zollrechts festgelegte Frist für die Entscheidung über einen Antrag tritt.
 (3) Bei einer Entscheidung im Zusammenhang mit der Feststellung der Einfuhrabgabenfreiheit gemäß § 87 Abs. 1 Z 1 lit. b ist die Regelung des § 249 Abs. 1 BAO nicht anzuwenden und die Beschwerde bei dem für die Feststellung der Einfuhrabgabenfreiheit zuständigen Zollamt einzubringen, das auch über die Beschwerde zu entscheiden hat. Wird die Beschwerde innerhalb der Frist des § 245 BAO bei dem Zollamt, das die Entscheidung erlassen hat, eingebracht, gilt dies als rechtzeitige Einbringung; das Zollamt hat die bei ihr eingebrachte Beschwerde unverzüglich an das für die Feststellung der Einfuhrabgabenfreiheit zuständige Zollamt weiterzuleiten.
 
 ## § 44
@@ -545,9 +547,9 @@ benutzbaren Verbindung stehen.
 § 45. Die Regelungen des § 262 Abs. 2 bis 4 BAO sind nicht anzuwenden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40178648","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 46","id":"NOR40205389","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
-§ 46. Das Verfahren vor dem Bundesfinanzgericht bildet das Rechtsbehelfsverfahren der zweiten Stufe (Art. 44 Abs. 2 Buchstabe b des Zollkodex).
+§ 46. Das Verfahren vor dem Bundesfinanzgericht bildet das Rechtsbehelfsverfahren der zweiten Stufe (Art. 44 Abs. 2 Buchstabe b des Zollkodex). Zur Vertretung im Verfahren vor dem Bundesfinanzgericht sind auch Spediteure, Frachtführer, sowie dem Eisenbahnverkehr oder Postverkehr dienende Einrichtungen befugt.
 Entscheidungen im Sinn der zollrechtlichen Vorschriften, die keine Bescheide im Sinn der BAO sind, unterliegen ebenfalls der Zuständigkeit des Bundesfinanzgerichtes im Sinn des Art. 130 Abs. 2 Z 1 B-VG.
 
 ## § 47
@@ -725,9 +727,10 @@ hat der Bundesminister für Finanzen durch Aufnahme in den Gebrauchszolltarif in
 (2) Sollen die Erstattung oder der Erlass gemäß Art. 116 Abs. 1 Buchstabe a des Zollkodex im Zusammenhang mit der Feststellung der Einfuhrabgabenfreiheit gemäß § 87 Abs. 1 Z 1 lit. b erfolgen, ist abweichend von Abs. 1 das für die Feststellung der Einfuhrabgabenfreiheit zuständige Zollamt auch zuständig für die Erstattung oder den Erlass.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40178674","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 73","id":"NOR40205390","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 § 73. Im Falle einer Erstattung oder eines Erlasses der sonstigen Eingangs- und Ausgangsabgaben in sinngemäßer Anwendung des Art. 120 des Zollkodex und der dazu ergangenen Durchführungsvorschriften liegt ein besonderer Fall dann vor, wenn sich die Abgabenbelastung als unbillig nach Lage der Sache erweist oder wenn die Existenz des Abgabenschuldners durch die Abgabenbelastung ernsthaft gefährdet ist. Letzteren Falls stellt die betrügerische Absicht oder offensichtliche Fahrlässigkeit des Beteiligten keinen Ausschließungsgrund für die Gewährung einer Erstattung oder eines Erlasses dar, sofern alle sonstigen Voraussetzungen vorliegen und eine Gesamtbetrachtung für eine Entscheidung zugunsten des Antragstellers spricht.
+Im Fall der Billigkeit wegen Existenzgefährdung des Abgabenschuldners im Sinn dieser Bestimmung kann der Antrag auf Erstattung oder Erlass auch über die in Art. 121 Abs. 1 Buchstabe a des Zollkodex angeführte Frist hinaus gestellt werden.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40178675","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
@@ -1000,12 +1003,12 @@ In den Fällen der Z 2 und 3 ist dem Bundesminister für Finanzen unverzüglich 
 - 4. Zuwiderhandlungen, die im Hinblick auf ihre wirtschaftliche, humanitäre, soziale oder politische Bedeutung auch Interessen der Republik Österreich gefährden, insbesondere über Zuwiderhandlungen im Zusammenhang mit Suchtmitteln, Waffen, Schiess- und Sprengmittel, gefährliche Abfälle oder Kunst- und Kulturgüter.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40051439","since":"2004-04-28","amended_by":"BGBl. I Nr. 26/2004"} -->
+<!-- {"label":"§ 112","id":"NOR40205391","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Erledigung von Amtshilfeersuchen**
 § 112. (1) Ausländischen Zollbehörden darf Amtshilfe nur gewährt werden, soweit hierdurch die öffentliche Ordnung oder andere wesentliche Interessen Österreichs sowie schutzwürdige Interessen an der Geheimhaltung, insbesondere von Handels-, Industrie-, Gewerbe- oder Berufsgeheimnissen, nicht verletzt werden. Der Umstand, dass Daten automationsunterstützt verarbeitet worden sind, sowie die abgabenrechtliche Geheimhaltungspflicht (§ 48a BAO) stehen der Leistung von Amtshilfe nicht entgegen.
 (2) Einer ausländischen Zollbehörde darf Amtshilfe überdies nur gewährt werden, wenn gewährleistet ist, dass
-- 1. die ausländische Zollbehörde die im Wege der Amtshilfe mitgeteilten personenbezogenen Daten (§ 4 Z 1 des DSG) nur solchen Personen, Behörden oder Gerichten, die mit dem Verfahren, für das die Amtshilfe gewährt werden soll, oder mit einem mit diesem Verfahren im unmittelbaren Zusammenhang stehenden anderen Verfahren befasst sind, zugänglich machen und im übrigen geheim halten wird, es sei denn, dass der Bundesminister für Finanzen der Weitergabe für Zwecke eines Verfahrens zustimmt, dessen Durchführung im Zusammenhang mit strafbaren Handlungen notwendig und im Hinblick auf die wirtschaftliche, humanitäre, soziale oder politische Bedeutung auch im Interesse der Republik Österreich gelegen ist;
+- 1. die ausländische Zollbehörde die im Wege der Amtshilfe mitgeteilten personenbezogenen Daten (Art. 4 Z 1 DSGVO) nur solchen Personen, Behörden oder Gerichten, die mit dem Verfahren, für das die Amtshilfe gewährt werden soll, oder mit einem mit diesem Verfahren im unmittelbaren Zusammenhang stehenden anderen Verfahren befasst sind, zugänglich machen und im übrigen geheim halten wird, es sei denn, dass der Bundesminister für Finanzen der Weitergabe für Zwecke eines Verfahrens zustimmt, dessen Durchführung im Zusammenhang mit strafbaren Handlungen notwendig und im Hinblick auf die wirtschaftliche, humanitäre, soziale oder politische Bedeutung auch im Interesse der Republik Österreich gelegen ist;
 - 2. die ausländische Zollbehörde einem gleichartigen österreichischen Ersuchen entsprechen und allfällige an die Gewährung der Amtshilfe geknüpfte Bedingungen beachten wird;
 und
 - 3. die ausländische Zollbehörde die aus Leistung von Amtshilfe entstandenen Kosten für Sachverständige oder für auf Ersuchen einer ausländischen Zollbehörde als Zeugen oder Sachverständige in das Ausland entsendete Behördenorgane ersetzt.
@@ -1138,7 +1141,7 @@ Weiters muss gewährleistet sein, dass die ausländische Zollbehörde im Falle e
 Die Daten, die in die Kategorien Z 1 bis 8 eingegeben werden, werden mit Verordnung des Bundesministers für Finanzen festgelegt.
 
 ## § 119d
-<!-- {"label":"§ 119d","id":"NOR40191010","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 119d","id":"NOR40205392","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 § 119d. (1) In der in § 119c Z 5 genannten Kategorie dürfen keine Daten zu Personen verarbeitet werden.
 (2) In den in § 119c Z 1 bis 4 genannten Kategorien dürfen nur folgende Daten zu Personen verarbeitet werden:
@@ -1160,7 +1163,7 @@ Die Daten, die in die Kategorien Z 1 bis 8 eingegeben werden, werden mit Verordn
 - 3. Staatsangehörigkeit;
 - 4. Geschlecht;
 - 5. Anschrift.
-(5) Sensible Daten im Sinne des § 4 Z 2 DSG 2000 dürfen nicht im Zollinformationssystem und nicht im Aktennachweissystem verarbeitet werden.
+(5) Im Zollinformationssystem und im Aktennachweissystem dürfen keine besonderen Kategorien personenbezogener Daten im Sinn des Art. 9 Abs. 1 DSGVO verarbeitet werden.
 
 ## § 119e
 <!-- {"label":"§ 119e","id":"NOR40166829","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
@@ -1182,12 +1185,12 @@ Die Daten, die in die Kategorien Z 1 bis 8 eingegeben werden, werden mit Verordn
 - 7. die näheren Umstände der Auffindung der Ware, des Transportmittels, des Unternehmens oder der Person.
 
 ## § 119g
-<!-- {"label":"§ 119g","id":"NOR40166831","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 119g","id":"NOR40205393","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
-§ 119g. (1) Das Bundesministerium für Finanzen und die Zollämter sind ermächtigt, Daten in dem mit Beschluss 2009/917/JI über den Einsatz der Informationstechnologie im Zollbereich errichteten Zollinformationssystem und Aktennachweissystem zur Erreichung des Zwecks gemäß § 119a zu verwenden.
-(2) Dem Bundesministerium für Finanzen kommt beim Betrieb des Zollinformationssystems und des Aktennachweissystems die Aufgabe des Auftraggebers gemäß DSG 2000 zu.
-(3) Der Bundesminister für Finanzen kann durch Verordnung im Einvernehmen mit dem jeweils in seinem Wirkungsbereich berührten Bundesminister auch andere Behörden ermächtigen, Daten im Zollinformationssystem und Aktennachweissystem zu verwenden, sofern und in dem Umfang diese im Rahmen ihrer gesetzlichen Aufgaben zur Erreichung des Zwecks gemäß § 119a tätig werden.
-(4) Eine Verwendung für andere als in § 119a genannte Zwecke ist nur mit vorheriger Zustimmung des eingebenden Mitgliedstaates zulässig. Ist die Verwendung der Daten an bestimmte Auflagen gebunden, darf von diesen Auflagen ohne Zustimmung des eingebenden Mitgliedstaates nicht abgegangen werden.
+§ 119g. (1) Das Bundesministerium für Finanzen und die Zollämter sind ermächtigt, Daten in dem mit Beschluss 2009/917/JI über den Einsatz der Informationstechnologie im Zollbereich errichteten Zollinformationssystem und Aktennachweissystem zur Erreichung des Zwecks gemäß § 119a zu verarbeiten.
+(2) Dem Bundesminister für Finanzen kommt beim Betrieb des Zollinformationssystems und des Aktennachweissystems die Aufgabe des Verantwortlichen gemäß Art. 4 Z 7 DSGVO zu.
+(3) Der Bundesminister für Finanzen kann durch Verordnung im Einvernehmen mit dem jeweils in seinem Wirkungsbereich berührten Bundesminister auch andere Behörden ermächtigen, Daten im Zollinformationssystem und Aktennachweissystem zu verarbeiten, sofern und in dem Umfang diese im Rahmen ihrer gesetzlichen Aufgaben zur Erreichung des Zwecks gemäß § 119a tätig werden.
+(4) Eine Verwendung für andere als in § 119a genannte Zwecke ist nur mit vorheriger Zustimmung des eingebenden Mitgliedstaates insoweit zulässig, als dies zur Erfüllung der gesetzlichen Aufgaben der ermächtigten Behörde erforderlich ist. Ist die Verwendung der Daten an bestimmte Auflagen gebunden, darf von diesen Auflagen ohne Zustimmung des eingebenden Mitgliedstaates nicht abgegangen werden.
 (5) Die gemäß Abs. 1 und 3 ermächtigten Behörden dürfen Daten aus dem Zollinformationssystem nach vorhergehender Zustimmung des eingebenden Mitgliedstaates an andere nicht gemäß Abs. 3 ermächtigte nationale Behörden, sofern diese Daten zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich sind, sowie an Drittstaaten, internationale oder regionale Organisationen nach den Bestimmungen des Unterabschnitts 1 dieses Abschnitts übermitteln. Ist die Verwendung dieser Daten an bestimmte Auflagen gebunden, darf von diesen Auflagen ohne Zustimmung des eingebenden Mitgliedstaates nicht abgegangen werden.
 (6) Das Bundesministerium für Finanzen kann der Verwendung von Daten, die von einer gemäß Abs. 1 und 3 ermächtigten Behörde im Zollinformationssystem verarbeitet wurden, durch Europol und Eurojust zustimmen. Die Zustimmung kann an Auflagen gebunden werden. Die Zustimmung ist nicht zu erteilen, wenn die Verwendung der Daten durch Europol und Eurojust die öffentliche Ordnung, andere wesentliche Interessen oder eine laufende Ermittlung beeinträchtigen würde.
 
@@ -1257,10 +1260,10 @@ Die in Z 1 bis 3 genannten Daten werden für jede Person oder jedes Unternehmen 
 (3) Wird in einem Verfahren nach Abs. 2 der Beschuldigte rechtskräftig freigesprochen oder die Anberaumung der mündlichen Verhandlung gegen ihn unanfechtbar abgelehnt oder das Verfahren nicht nur vorläufig eingestellt, sind seine Daten unverzüglich zu löschen.
 
 ## § 119n
-<!-- {"label":"§ 119n","id":"NOR40166838","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 119n","id":"NOR40205394","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Datenschutz für personenbezogene Daten**
-§ 119n. Daten zu Personen, die von ermächtigten Behörden anderer Mitgliedstaaten in das Zollinformationssystem eingegeben worden sind, dürfen nicht in nationalen Datenanwendungen vervielfältigt werden. Das Bundesministerium für Finanzen und die Zollämter sind berechtigt, soweit dies für konkrete Fälle oder Ermittlungen erforderlich ist, derartige Daten für das automatisationsunterstützte Risikomanagement oder die operative Analyse zu verwenden. Diese Daten sind nur so lange aufzubewahren, als dies für die Erreichung des Zwecks, für den sie verwendet wurden, erforderlich ist. Die Erforderlichkeit der Aufbewahrung wird einmal jährlich vom Bundesministerium für Finanzen überprüft. Die Speicherdauer darf zehn Jahre nicht überschreiten. Personenbezogene Daten, die für das Risikomanagement oder die operative Analyse nicht mehr benötigt werden, sind unverzüglich zu löschen oder zu anonymisieren.
+§ 119n. Daten zu Personen, die von ermächtigten Behörden anderer Mitgliedstaaten in das Zollinformationssystem eingegeben worden sind, dürfen nicht in nationalen Datenverarbeitungen vervielfältigt werden. Das Bundesministerium für Finanzen und die Zollämter sind berechtigt, soweit dies für konkrete Fälle oder Ermittlungen erforderlich ist, derartige Daten für das automatisationsunterstützte Risikomanagement oder die operative Analyse zu verwenden. Diese Daten sind nur so lange aufzubewahren, als dies für die Erreichung des Zwecks, für den sie verwendet wurden, erforderlich ist. Die Erforderlichkeit der Aufbewahrung wird einmal jährlich vom Bundesministerium für Finanzen überprüft. Die Speicherdauer darf zehn Jahre nicht überschreiten. Personenbezogene Daten, die für das Risikomanagement oder die operative Analyse nicht mehr benötigt werden, sind unverzüglich zu löschen oder zu anonymisieren.
 
 ## § 119o
 <!-- {"label":"§ 119o","id":"NOR40166839","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
@@ -1270,12 +1273,12 @@ Die in Z 1 bis 3 genannten Daten werden für jede Person oder jedes Unternehmen 
 (2) Der Bund hat einem Mitgliedstaat auf dessen Verlangen jenen Betrag zu erstatten, den der Mitgliedstaat an die Geschädigten zu leisten hatte, wenn durch die Verwendung von unrichtigen Daten, die von gemäß § 119g ermächtigten Behörden im Zollinformationssystem oder Aktennachweissystem verarbeitet worden, sind ein Schaden entstanden ist. Dabei ist ein etwaiges Verschulden des Empfängermitgliedstaats zu berücksichtigen.
 
 ## § 119p
-<!-- {"label":"§ 119p","id":"NOR40166840","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 119p","id":"NOR40205395","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Unterabschnitt 5**
 **Durchführung der VO (EG) 515/97 über die gegenseitige Amtshilfe**
 **Zu den Art. 29, 30, 31 und 41a der VO (EG) 515/97**
-§ 119p. Das Bundesministerium für Finanzen und die Zollämter sind ermächtigt, Daten in dem mit der Verordnung (EG) Nr. 515/97 über die gegenseitige Amtshilfe zwischen Verwaltungsbehörden der Mitgliedstaaten und die Zusammenarbeit dieser Behörden mit der Kommission im Hinblick auf die ordnungsgemäße Anwendung der Zoll- und der Agrarregelung, ABl. Nr. L 82 vom 22.03.1997 S. 1, in der Fassung der Berichtigung ABl. Nr. L 123 vom 15.05.1997 S. 25, zuletzt geändert durch die VO (EG) Nr. 766/2008, ABl. Nr. L 218 vom 13.08.2008 S. 48, errichteten Zollinformationssystem und Aktennachweissystem zur Verhinderung, Ermittlung und Verfolgung von Handlungen, die der Zoll- oder Agrarregelung zuwiderlaufen, zu verwenden.
+§ 119p. Das Bundesministerium für Finanzen und die Zollämter sind ermächtigt, Daten in dem mit der Verordnung (EG) Nr. 515/97 über die gegenseitige Amtshilfe zwischen Verwaltungsbehörden der Mitgliedstaaten und die Zusammenarbeit dieser Behörden mit der Kommission im Hinblick auf die ordnungsgemäße Anwendung der Zoll- und der Agrarregelung, ABl. Nr. L 82 vom 22.03.1997 S. 1, in der Fassung der Berichtigung ABl. Nr. L 123 vom 15.05.1997 S. 25, zuletzt geändert durch die VO (EG) Nr. 766/2008, ABl. Nr. L 218 vom 13.08.2008 S. 48, errichteten Zollinformationssystem und Aktennachweissystem zur Verhinderung, Ermittlung und Verfolgung von Handlungen, die der Zoll- oder Agrarregelung zuwiderlaufen, zu verarbeiten.
 
 ## § 119q
 <!-- {"label":"§ 119q","id":"NOR40166841","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->

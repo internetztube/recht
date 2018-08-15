@@ -96,7 +96,7 @@ language_status: "official"
 (7) (Anm.: aufgehoben durch BGBl. I Nr. 59/2001)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40168832","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40206265","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Steuersatz**
 § 6. (1) Die Steuer beträgt:
@@ -113,8 +113,8 @@ wenn keine laufende, im Wesentlichen gleichbleibende Prämienzahlung vereinbart 
   - – 2,5 vH des Deckungserfordernisses oder Übertragungsbetrages, wenn die Leistungszusage (§ 1 BPG) allen oder bestimmten Gruppen von bei diesen Unternehmen Beschäftigten gewährt wurde. Die Mitglieder von Vertretungsorganen juristischer Personen stellen allein jedenfalls keine bestimmte Gruppe von Beschäftigten dar.
   - – 4 vH des Deckungserfordernisses oder Übertragungsbetrages, wenn die Leistungszusage (§ 1 BPG) nicht allen oder bestimmten Gruppen von Beschäftigten eines Unternehmens gewährt wurde.
 (1a) Bei Lebensversicherungen unterliegt das gezahlte Versicherungsentgelt nachträglich einer weiteren Steuer von 7 v. H., wenn
-- 1. das Versicherungsverhältnis in welcher Weise immer in eine in Abs. 1 Z 1 lit. a bezeichnete Versicherung verändert wird;
-- 2. bei einem Versicherungsverhältnis, bei dem keine laufende, im Wesentlichen gleichbleibende Prämienzahlung vereinbart ist,
+- 1. das Versicherungsverhältnis in welcher Weise immer in eine in Abs. 1 Z 1 lit. a bezeichnete Versicherung verändert wird; im Fall einer Prämienfreistellung gilt dies nur dann, wenn sie innerhalb von drei Jahren ab Vertragsabschluss auf einen Zeitraum von mehr als einem Jahr erfolgt;
+- 2. bei einem Versicherungsverhältnis, bei dem bei Vertragsabschluss keine laufende, im Wesentlichen gleichbleibende Prämienzahlung vereinbart war oder bei dem innerhalb von drei Jahren ab Vertragsabschluss eine Prämienfreistellung auf einen Zeitraum von mehr als einem Jahr erfolgt,
   - a) im Fall einer Kapitalversicherung einschließlich fondsgebundener Lebensversicherung oder einer Rentenversicherung vor Ablauf
     - – von zehn Jahren ab Vertragsabschluss, wenn der Versicherungsnehmer und die versicherten Personen im Zeitpunkt des Abschlusses des Versicherungsvertrages jeweils das 50. Lebensjahr vollendet haben, beziehungsweise
     - – von fünfzehn Jahren ab Vertragsabschluss in allen anderen Fällen
@@ -123,6 +123,8 @@ ein Rückkauf erfolgt und die Versicherung dem Steuersatz des Abs. 1 Z 1 lit. b 
     - – von zehn Jahren ab Vertragsabschluss, wenn der Versicherungsnehmer oder eine der versicherten Personen im Zeitpunkt des Abschlusses des Vertrages jeweils das 50. Lebensjahr vollendet haben, beziehungsweise
     - – von fünfzehn Jahren ab Vertragsabschluss in allen anderen Fällen
 vereinbart ist, diese mit einer Kapitalzahlung abgefunden wird. Ist der Versicherungsnehmer keine natürliche Person, gilt das Erfordernis der Vollendung des 50. Lebensjahres nur für die versicherten Personen.
+Als Prämienfreistellung gilt für die Frage der Versicherungssteuerpflicht gemäß Z 1 und 2 jede Nichtbezahlung der Prämie, es sei denn, die Nichtbezahlung betrifft ein Versicherungsverhältnis, bei dem der Arbeitgeber Prämien im Rahmen der betrieblichen Altersvorsorge für seine Arbeitnehmer auf der Grundlage eines Kollektivvertrages, einer Betriebsvereinbarung oder einer zwischen ihm und einem Arbeitnehmer abgeschlossenen Vereinbarung leistet.
+Prämienherabsetzungen sind wie Prämienfreistellungen zu beurteilen, wenn sie mehr als 50% des vereinbarten laufenden Versicherungsentgeltes umfassen.
 Im Übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehenden Versicherungsvertrages, der dem Steuersatz des Abs. 1 Z 1 lit. b unterliegt, auf insgesamt mehr als das Zweifache der ursprünglichen Versicherungssumme gegen eine nicht laufende, im Wesentlichen gleichbleibende Prämienzahlung für die Frage der Versicherungssteuerpflicht gemäß Abs. 1 Z 1 lit. a als selbständiger Abschluss eines neuen Versicherungsvertrages. Wird das Zweifache der Versicherungssumme erst nach mehrmaligen Aufstockungen überschritten, so unterliegt das gezahlte Versicherungsentgelt für die vorangegangenen Aufstockungen nachträglich einer weiteren Versicherungssteuer von 7 v. H.
 (2) Bei der Hagelversicherung und bei der im Betrieb der Landwirtschaft oder Gärtnerei genommenen Versicherung von Glasdeckungen über Bodenerzeugnissen gegen Hagelschaden beträgt die Steuer für jedes Versicherungsjahr 0,2 Promille der Versicherungssumme.
 (3) 1. Bei der Kraftfahrzeug-Haftpflichtversicherung für im Inland zum Verkehr zugelassene Kraftfahrzeuge erhöht sich die nach § 5 Abs. 1 Z 1 ergebende Steuer für jeden Monat des Bestehens eines Versicherungsvertrages über die Kraftfahrzeug-Haftpflichtversicherung gemäß § 59 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung (motorbezogene Versicherungssteuer), wenn das Versicherungsentgelt jährlich zu entrichten ist, bei
@@ -136,15 +138,15 @@ mindestens um 6,20 Euro, bei anderen Kraftfahrzeugen als Personenkraftwagen und 
   - – halbjährlich zu entrichten ist, um 6%;
   - – vierteljährlich zu entrichten ist, um 8%;
   - – monatlich zu entrichten ist, um 10%.
-- 2a. (Anm.: aufgehoben durch BGBl. I Nr. 59/2001)
+(Anm.: Z 2a aufgehoben durch BGBl. I Nr. 59/2001)
 - 3. Für Zeiträume, die kürzer sind als ein Monat, ist die motorbezogene Versicherungssteuer für den von einem vollen Monat abweichenden Zeitraum anteilig zu entrichten. Hiebei ist der Monat mit 30 Tagen anzusetzen.
 - 4. Wird für zwei oder drei Kraftfahrzeuge nur eine Zulassungsbescheinigung ausgefertigt (Wechselkennzeichen), so ist die Steuer gemäß Z 1 bis 3 nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt; dabei bleiben Kraftfahrzeuge, die gemäß § 4 Abs. 3 steuerbefreit sind oder gemäß Z 1 der motorbezogenen Versicherungssteuer nicht unterliegen, unberücksichtigt.
 - 5. Im Versicherungsschein sind die Bemessungsgrundlage und die Steuer gesondert auszuweisen.
 - 6. Der Versicherungsnehmer hat dem Versicherer alle für den Bestand und Umfang der Abgabepflicht bedeutsamen Umstände vollständig und wahrheitsgemäß darzulegen.
 - 7. Der Versicherer hat unrichtige Berechnungen der motorbezogenen Versicherungssteuer zu berichtigen. Berichtigungen können nur für das laufende und die zwei vorangegangenen Kalenderjahre erfolgen. Nachforderungen auf Grund von Berichtigungen sind vom Versicherungsnehmer ab Aufforderung zu entrichten. Die §§ 38 und 39 Versicherungsvertragsgesetz, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung, gelten entsprechend. Lehnt der Versicherer eine vom Versicherungsnehmer verlangte Berichtigung ab, hat er dem Versicherungsnehmer eine Bescheinigung über die von ihm entrichtete motorbezogene Versicherungssteuer auszustellen. Der Versicherungsnehmer kann vom Finanzamt für Gebühren, Verkehrsteuern und Glücksspiel die Rückzahlung einer zu Unrecht entrichteten motorbezogenen Versicherungssteuer beantragen. Anträge können bis zum Ablauf des zweiten Jahres gestellt werden, in welchem das Verlangen auf Richtigstellung schriftlich gestellt wurde.
 - 8. Für die motorbezogene Versicherungssteuer gelten, sofern sich nichts anderes ergibt, die Bestimmungen über die vom Versicherungsentgelt zu berechnende Steuer.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 33/2003)
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 33/2003)
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 33/2003)
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 33/2003)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40168833","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
@@ -187,10 +189,10 @@ mindestens um 6,20 Euro, bei anderen Kraftfahrzeugen als Personenkraftwagen und 
 (2) Der Steueraufsicht unterliegen auch diejenigen Personen und Personenvereinigungen, die Versicherungsverträge im Sinne des § 2 Abs. 1 geschlossen haben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40189725","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 12","id":"NOR40205271","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Vollziehung und Aufhebung bisher geltender Rechtsvorschriften**
-§ 12. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+§ 12. (1) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 4 Abs. 3 Z 9 lit. b, f, g und h in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 und des § 12 Abs. 3 Z 27 der Bundesminister für Finanzen, der Bundesminister für Verkehr, Innovation und Technologie sowie die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut; hinsichtlich der übrigen Bestimmungen ist der Bundesminister für Finanzen betraut.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Versicherungsteuergesetz vom 9. Juli 1937, Deutsches RGBl. I S. 793, in der Fassung der Verordnung zur Änderung des Versicherungsteuergesetzes vom 31. August 1944, Deutsches RGBl. I S. 208, der Verkehrsteuernovelle 1948, BGBl. Nr. 57/1948, und der Versicherungsteuernovelle 1952, BGBl. Nr. 109/1952, außer Kraft.
 - (3) 1. Der § 8 in der Fassung des Bundesgesetzes BGBl. Nr. 449/1992 ist ab dem 1. Jänner 1993 anzuwenden.
 - 2. Die §§ 4 Abs. 3; 5 Abs. 1, 5 und 6; 6 Abs. 3 bis 5; 7 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 449/1992, unter Berücksichtigung der durch das Bundesgesetz BGBl. Nr. 254/1993 getroffenen Änderung (§ 6 Abs. 3 Z 1 lit. b), sowie § 6 Abs. 3 Z 8 in der Fassung des Bundesgesetzes BGBl. Nr. 254/1993, sind hinsichtlich der motorbezogenen Versicherungssteuer auf alle Zahlungen von Versicherungsentgelten anzuwenden, die nach dem 30. April 1993 fällig werden.
@@ -234,6 +236,19 @@ bei Aufforderung an den Versicherer zu entrichten.
 Die §§ 38 und 39 des Versicherungsvertragsgesetzes 1958, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung gelten entsprechend. Abweichend von § 8 Abs. 1 hat der Versicherer die motorbezogene Versicherungssteuer gemäß lit. c erster und zweiter Teilstrich spätestens am 15. August 2014 (Fälligkeitstag) zu entrichten. Der Versicherer haftet für die auf diese Versicherungszeiträume entfallende motorbezogene Versicherungssteuer; die Haftung entfällt, wenn der Versicherer gemäß § 38 des Versicherungsvertragsgesetzes 1958, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung vom Versicherungsvertrag zurückgetreten ist oder dem Versicherungsnehmer eine Zahlungsfrist im Sinne des § 39 Abs. 1 des Versicherungsvertragsgesetzes 1958 bestimmt hat. Bescheide über die Bewilligung auf Pauschalbesteuerung (§ 5 Abs. 4) der motorbezogenen Versicherungssteuer gelten mit der Maßgabe weiter, dass auf die Zahlung des Versicherungsentgeltes für Kraftfahrzeuge, die in das Pauschalverfahren einbezogen sind, lit. a und b entsprechend anzuwenden sind.
 - 25. § 6 Abs. 1 Z 2 und 5, § 7 Abs. 1a und § 12 Abs. 3 Z 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 treten mit 1. Jänner 2016 in Kraft.
 - 26. § 4 Abs. 1 Z 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2016 tritt mit 1. Jänner 2017 in Kraft.
+- 27. Für Kraftfahrzeuge, die gemäß § 4 Abs. 3 Z 9 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 62/2018 befreit waren, haben
+  - – das Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) sowie
+  - – der Versicherer, der für die Erhebung der Versicherungssteuer für das befreiungsgegenständliche Kraftfahrzeug zuständig ist,
+jene Daten, die für den Vollzug der Befreiung gemäß Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 und der Bestimmungen des § 13 Abs. 3 bis 9 des Bundesstraßen-Mautgesetzes 2002, BGBl. I Nr. 109/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018, notwendig sind, der Gemeinschaftseinrichtung der zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung berechtigten Versicherer in geeigneter Form zur Verfügung zu stellen. Die Daten sind abzugleichen und in die Zulassungsevidenz gemäß § 47 Abs. 4a des Kraftfahrgesetzes 1967, BGBl. Nr. 267/1967, in der geltenden Fassung, zu überführen (Initialbefüllung).
+Die Gemeinschaftseinrichtung der zum Betrieb der Kraftfahrzeug-Haftpflichtversicherung berechtigten Versicherer hat die in die Zulassungsevidenz überführten Daten
+  - – dem Versicherer, der für die Erhebung der Versicherungssteuer für das befreiungsgegenständliche Kraftfahrzeug zuständig ist sowie
+  - – der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,
+in geeigneter Form zur Verfügung zu stellen.
+Die Daten dürfen ausschließlich für den Zweck des Vollzuges der Befreiung gemäß Z 9 und der Bestimmungen des § 13 Abs. 3 bis 9 des Bundesstraßen-Mautgesetzes 2002, BGBl. I Nr. 109/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018, verarbeitet werden.
+Der Bundesminister für Finanzen hat gemeinsam mit dem Bundesminister für Verkehr, Innovation und Technologie sowie der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz in einer Verordnung sowohl die notwendigen Daten und deren Überführung in die Zulassungsevidenz als auch die Form, den Inhalt und das Verfahren der elektronischen Zurverfügungstellung der Daten durch die Gemeinschaftseinrichtung festzulegen.
+- 28. § 4 Abs. 3 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 tritt mit 1. Dezember 2019 in Kraft. Der Bundesminister für Finanzen wird ermächtigt, im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie und der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz durch Verordnung das Inkrafttreten des § 4 Abs. 3 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 bis zum 1. Dezember 2020 zu verschieben, wenn die notwendigen organisatorischen und technischen Voraussetzungen für die Vollziehung dieser Bestimmungen noch nicht gegeben sind.
+- 29. § 6 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 ist auf Nachversteuerungstatbestände anzuwenden, die nach dem 11. September 2017 verwirklicht werden.
+- 30. § 5 Abs. 1 Z 2 und Abs. 3 sowie § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 treten mit 1. Jänner 2019 in Kraft und sind anzuwenden, wenn der Versicherer die Prämie oder einen Prämienteilbetrag nach dem 31. Dezember 2018 empfängt.
 (4) Die §§ 1, 6 Abs. 4 und 5, 7 Abs. 1 bis 3, 8 Abs. 6 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten unter Berücksichtigung der im § 6 Abs. 4 durch das Bundesgesetz BGBl. Nr. 818/1993 getroffenen Änderung gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum 1) in Kraft.
 ______________________________________
 1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
