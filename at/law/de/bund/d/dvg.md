@@ -146,7 +146,7 @@ angehört hat. Hat eine nachgeordnete Dienstbehörde einen Bescheid erlassen und
 (2) Verordnungen, die gemäß § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2010 erlassen wurden, gelten weiter.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40185836","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40205823","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Inkrafttreten**
 § 19. (1) § 15a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 tritt mit 1. Jänner 1994 in Kraft.
@@ -160,6 +160,7 @@ angehört hat. Hat eine nachgeordnete Dienstbehörde einen Bescheid erlassen und
 (9) § 9 Abs. 5 sowie § 18 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 treten mit 1. Jänner 2014 in Kraft.
 (10) § 1 Abs. 3, § 2, § 5, § 9 Abs. 5, § 13 Abs. 4 und 5, § 18 Abs. 1 und § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (11) § 2 Abs. 2 bis 3a und 4, § 18 und § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(12) § 2 Abs. 3, 3a und 9 und § 20 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten mit 8. Jänner 2018 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40205824","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
