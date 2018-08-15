@@ -95,13 +95,14 @@ unentgeltlich zur Verfügung. Andere Behörden oder Personen haben für die Ausk
 § 7. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40171014","since":"2015-06-19","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40205489","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Inkrafttreten**
 § 8. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
 (2) § 2a samt Überschrift, § 9 samt Überschrift und das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2013 treten mit 1. Jänner 2014 in Kraft.
 (3) Die Anordnungen des Bundesgesetzes BGBl. I Nr. 68/2013 sind so zu verstehen, dass sie sich auf jene Fassung dieses Bundesgesetzes beziehen, die es durch das Fremdenbehördenneustrukturierungsgesetz – FNG, BGBl. I Nr. 87/2012, erhalten würde.
 (4) Die § 2 Abs. 5 und 6 sowie § 5 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2015 treten mit 20. Juli 2015 in Kraft.
+(5) Die §§ 2 Abs. 5 und 5a samt Überschrift sowie der Eintrag im Inhaltsverzeichnis zu § 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit 1. September 2018 in Kraft.
 
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR40148936","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
