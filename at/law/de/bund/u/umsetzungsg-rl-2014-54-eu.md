@@ -35,12 +35,13 @@ language_status: "official"
 § 3. Für die in § 2 genannten Bediensteten und Personen wird als Stelle zur Förderung der Gleichbehandlung und zur Unterstützung im Sinne des Art. 4 der Richtlinie 2014/54/EU das Bundesministerium für öffentlichen Dienst und Sport benannt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40189593","since":"2016-05-21"} -->
+<!-- {"label":"§ 4","id":"NOR40205885","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **3. Abschnitt**
 **Schlussbestimmungen**
 **Inkrafttreten**
-§ 4. Dieses Bundesgesetz tritt mit 21. Mai 2016 in Kraft.
+§ 4. (1) Dieses Bundesgesetz tritt mit 21. Mai 2016 in Kraft.
+(2) § 3 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, tritt mit 8. Jänner 2018 in Kraft.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40189594","since":"2016-05-21"} -->
