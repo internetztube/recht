@@ -798,7 +798,7 @@ verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetz
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40185814","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 77","id":"NOR40205883","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 77. (1) § 21 Abs. 1 und § 25c Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
@@ -877,6 +877,7 @@ Mit Ablauf des 31. Juli 1999 tritt § 62 samt Überschrift in der bis zu diesem 
 (37) § 7a und die Anlage zu § 7a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015, treten mit 14. Dezember 2014 in Kraft und mit 31. Dezember 2015 außer Kraft.
 (38) Art. 9 Z 1a der Dienstrechts-Novelle 2015, BGBl. I Nr. 65/2015, tritt mit dem auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 164/2015 folgenden Tag außer Kraft. § 5 Abs. 3, § 7 Abs. 3, § 7a, § 72a und § 75a Abs. 3 sowie der Entfall des § 75a Abs. 4 in der Fassung des BGBl. I Nr. 164/2015 treten mit 1. Jänner 2016 in Kraft.
 (39) § 7 Abs. 4 sowie der Entfall der § 7a und § 75a Abs. 3 in der Fassung des BGBl. I Nr. 64/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(40) § 2 Abs. 5, § 20 Abs. 4, § 21 Abs. 1, § 25c Abs. 4, § 40, § 45 Abs. 1, § 49a Abs. 1, § 67 Abs. 2 und § 68 Abs. 1 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten mit 8. Jänner 2018 in Kraft.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
