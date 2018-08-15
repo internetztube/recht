@@ -561,7 +561,7 @@ beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfre
 (2) Zur beitragsgedeckten Gesamtdienstzeit im Sinne des Abs. 1 zählen
 - 1. die anrechenbare Dienstzeit nach § 7 Abs. 1 Z 1 und Abs. 2 bis 6,
 - 2. bedingt oder unbedingt als Ruhegenussvordienstzeiten angerechnete Zeiten einer Erwerbstätigkeit, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von mindestens 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die die oder der Bundestheaterbedienstete einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
-- 3. Zeiten des Präsenz- oder Zivildienstes bis zum Höchstausmaß von 30 Monaten,
+- 3. Zeiten des Präsenz- oder Zivildienstes,
 - 4. Zeiten der Beschäftigung als Komparse, Statist, Kleindarsteller, Orchestersubstitut oder Zusatzchorsänger bei den Österreichischen Bundestheatern,
 - 5. Zeiten der Kindererziehung im Sinne der §§ 8 Abs. 1 Z 2 lit. g bzw. 227a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3 und 6 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Bundesdienstzeit zählende Zeiten einer Karenz nach dem MSchG oder dem VKG oder entsprechenden Bestimmungen,
 - 6. Zeiten mit Anspruch auf Wochengeld (§ 227 Abs. 1 Z 3 ASVG) sowie
