@@ -1455,11 +1455,11 @@ können diese Angelegenheiten nicht durch einen anderen Vertreter wahrgenommen w
 (2) Der Kurator haftet der vertretenen Person für jeden durch sein Verschulden verursachten Schaden. Das Gericht kann die Ersatzpflicht insoweit mäßigen oder ganz erlassen, als sie den Kurator unter Berücksichtigung aller Umstände, insbesondere des Grades des Verschuldens oder seines besonderen Naheverhältnisses zur vertretenen Person, unbillig hart träfe.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR40193038","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 283","id":"NOR40204925","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Entschädigung, Entgelt und Aufwandersatz**
-§ 283. (1) Dem Kurator gebührt eine angemessene jährliche Entschädigung zuzüglich der allenfalls zu entrichtenden Umsatzsteuer. Die Entschädigung beträgt fünf Prozent des von der Kuratel erfassten Vermögens. Ist der Kurator kürzer als ein volles Jahr tätig, so vermindert sich der Anspruch auf Entschädigung entsprechend.
-(2) Das Gericht hat die so berechnete Entschädigung zu mindern, wenn es dies aus besonderen Gründen, insbesondere wenn die Tätigkeit nach Art oder Umfang mit einem bloß geringen Aufwand an Zeit und Mühe verbunden ist oder die vertretene Person ein besonders hohes Vermögen hat, für angemessen hält. Das Gericht kann die Entschädigung auch mit bis zu zehn Prozent des von der Kuratel erfassten Vermögens bemessen, wenn sich der Kurator um die Erhaltung oder Vermehrung des Vermögens besonders verdient gemacht oder er ausschließlich aufgrund der Art der ihm übertragenen Angelegenheit nur für eine besonders kurze Zeit tätig war und deshalb die nach Abs. 1 berechnete Entschädigung unangemessen niedrig ist. Bei der Ermittlung des Wertes des Vermögens nach Abs. 1 sind Verbindlichkeiten ausnahmsweise dann nicht zu berücksichtigen, wenn die Tätigkeit des Kurators wegen der bestehenden Verbindlichkeiten mit einem besonderen Aufwand verbunden war.
+§ 283. (1) Dem Kurator gebührt eine angemessene jährliche Entschädigung zuzüglich der allenfalls zu entrichtenden Umsatzsteuer. Die Entschädigung beträgt fünf Prozent des von der Kuratel erfassten Vermögens. Bei der Ermittlung des Wertes des Vermögens sind Verbindlichkeiten nicht zu berücksichtigen. Ist der Kurator kürzer als ein volles Jahr tätig, so vermindert sich der Anspruch auf Entschädigung entsprechend.
+(2) Das Gericht hat die so berechnete Entschädigung zu mindern, wenn es dies aus besonderen Gründen, insbesondere wenn die Tätigkeit nach Art oder Umfang mit einem bloß geringen Aufwand an Zeit und Mühe verbunden ist oder die vertretene Person ein besonders hohes Vermögen hat, für angemessen hält. Das Gericht kann die Entschädigung auch mit bis zu zehn Prozent des von der Kuratel erfassten Vermögens bemessen, wenn sich der Kurator um die Erhaltung oder Vermehrung des Vermögens besonders verdient gemacht oder er ausschließlich aufgrund der Art der ihm übertragenen Angelegenheit nur für eine besonders kurze Zeit tätig war und deshalb die nach Abs. 1 berechnete Entschädigung unangemessen niedrig ist.
 (3) Nützt der Kurator für Angelegenheiten, deren Besorgung sonst einem Dritten entgeltlich übertragen werden müsste, seine besonderen beruflichen Kenntnisse und Fähigkeiten, so hat er hiefür einen Anspruch auf angemessenes Entgelt. Dieser Anspruch besteht für die Kosten einer rechtsfreundlichen Vertretung jedoch nicht, soweit bei der Person, für die der Kurator bestellt wurde, die Voraussetzungen für die Bewilligung der Verfahrenshilfe gegeben sind oder diese Kosten nach gesetzlichen Vorschriften vom Gegner ersetzt werden.
 (4) Die zur zweckentsprechenden Ausübung der Kuratel notwendigen Barauslagen, die tatsächlichen Aufwendungen und die angemessenen Kosten einer zur Deckung der Haftung nach § 282 Abs. 2 abgeschlossenen Haftpflichtversicherung sind dem Kurator zu erstatten, soweit sie nach gesetzlichen Vorschriften nicht unmittelbar von Dritten getragen werden. Ist dem Kurator der einzelne Nachweis nicht zumutbar, so ist ein angemessener Pauschalbetrag zu erstatten.
 
@@ -8327,7 +8327,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40198686","since":"2017-11-14","amended_by":"BGBl. I Nr. 153/2017"} -->
+<!-- {"label":"§ 1503","id":"NOR40204920","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
@@ -8385,6 +8385,7 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 - 19. Kuratoren, die vor dem 1. Juli 2018 bestellt worden sind, bleiben wirksam bestellt. Auf ihre Rechte und Pflichten sind nach dem 30. Juni 2018 die §§ 281 bis 284 in der Fassung des 2. ErwSchG anzuwenden. Z 13 gilt sinngemäß.
 - 20. Die §§ 1494 und 1495 in der Fassung des 2. ErwSchG sind anzuwenden, wenn eine Ersitzungs- und Verjährungszeit am 1. Juli 2018 noch nicht geendet hat oder nach dem 30. Juni 2018 zu laufen beginnt.
 (10) § 1164 Abs. 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 153/2017, tritt mit 1. Juli 2018 in Kraft. Mit Ablauf des 30. Juni 2018 tritt § 1154b Abs. 6 außer Kraft. § 1159 in der Fassung des Bundesgesetzes, BGBl. I Nr. 153/2017, tritt mit 1. Jänner 2021 in Kraft und ist auf Beendigungen anzuwenden, die nach dem 31. Dezember 2020 ausgesprochen werden. Mit diesem Zeitpunkt treten auch § 1158 Abs. 4 und § 1159a bis § 1159c dieses Bundesgesetzes sowie § 77 der Gewerbeordnung 1859, RGBl. Nr. 227/1859, außer Kraft. Sie sind jedoch weiterhin auf Beendigungen anzuwenden, die vor dem 1. Jänner 2021 ausgesprochen wurden.
+(11) §§ 165, 214, 249, 256 und 588 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, treten mit 1. August 2018 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->

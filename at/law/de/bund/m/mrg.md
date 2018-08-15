@@ -960,6 +960,12 @@ gemäß BGBl. II Nr. 170/2023 ab 1.7.2023: 4,47 Euro)
 (2) § 3 Abs. 2 und § 8 Abs. 2 jeweils in der Fassung der Wohnrechtsnovelle 2015 sind auch in gerichtlichen Verfahren anzuwenden, die am 1. Jänner 2015 bereits anhängig geworden, aber noch nicht rechtskräftig entschieden worden sind.
 (3) Im Übrigen ist die Wohnrechtsnovelle 2015 ab ihrem Inkrafttreten auch auf Mietverträge anzuwenden, die vor dem 1. Jänner 2015 geschlossen wurden.
 
+## § 49h
+<!-- {"label":"§ 49h","id":"NOR40204984","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
+
+**Übergangsregelung zum Bundesgesetz BGBl I Nr. 58/2018**
+§ 49h. § 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, tritt mit 1. August 2018 in Kraft und ist auf Verfahren anzuwenden, die nach dem 31. Juli 2018 anhängig sind oder anhängig werden.
+
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12032540","since":"1982-01-01"} -->
 

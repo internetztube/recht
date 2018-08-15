@@ -228,7 +228,7 @@ language_status: "official"
 (3) Die nach Abs. 1 und 2 einzutragenden Personen haben ihre Unterschrift persönlich zur Aufbewahrung bei Gericht zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40204999","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
+<!-- {"label":"§ 32","id":"NOR40205325","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Eintragung der Bestellung eines Sachwalters oder eines Nachlassvertreters**
 § 32. (1) Ist für einen in das Firmenbuch eingetragenen Einzelunternehmer oder einen vertretungsbefugten Gesellschafter einer offenen Gesellschaft oder Kommanditgesellschaft ein Genehmigungsvorbehalt (§ 242 Abs. 2 ABGB) angeordnet, der die Führung eines Unternehmens oder die Ausübung von Gesellschafterrechten ganz oder teilweise umfasst, so ist dieser von Amts wegen in das Firmenbuch einzutragen. § 15 ist nicht anzuwenden.
@@ -5702,7 +5702,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40200916","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 906","id":"NOR40205000","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
@@ -5752,6 +5752,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (45) Durch § 243b, § 243c, § 267a, § 267b, § 269 Abs. 3, § 273 Abs. 1, § 277 Abs. 1 und 4, § 280 Abs. 1 und § 282 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2017 wird die Richtlinie 2014/95/EU zur Änderung der Richtlinie 2013/34/EU im Hinblick auf die Angabe nichtfinanzieller und die Diversität betreffender Informationen durch bestimmte große Unternehmen und Gruppen, ABl. Nr. L 330 vom 22.10.2014, S. 1, umgesetzt.
 (46) § 243a Abs. 1, § 243c Abs. 1, § 267 Abs. 3a und § 267b in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
 (47) § 243c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 tritt mit 3. Jänner 2018 in Kraft.
+(48) § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, tritt mit 1. August 2018 in Kraft.
 
 ## § 907
 <!-- {"label":"§ 907","id":"NOR40098026","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->

@@ -547,7 +547,7 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40192490","since":"2017-04-25","amended_by":"BGBl. I Nr. 50/2017"} -->
+<!-- {"label":"§ 41a","id":"NOR40206141","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 § 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
 (2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
@@ -584,6 +584,8 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 (30) § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2015 tritt mit 9. Jänner 2016 in Kraft.
 (31) § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2016 tritt mit 18. September 2016 in Kraft.
 (32) § 3 Abs. 3, § 5a Abs. 2 Z 9, § 13a Abs. 1 Z 3 und § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2017 sowie die Aufhebung der §§ 31b bis 31f treten mit 1. Juli 2018 in Kraft. Die §§ 31b bis 31f sind jedoch weiterhin auf Verträge über Reiseveranstaltungen anzuwenden, die vor dem 1. Juli 2018 geschlossen wurden.
+(33) § 3 Abs. 1 und 3, § 3a Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2018 treten mit 1. Jänner 2019 in Kraft und sind auf Verträge anzuwenden, die nach dem 31. Dezember 2018 geschlossen werden.
+(33) § 27d in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, tritt mit 1. August 2018 in Kraft.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40050352","since":"2004-07-01","amended_by":"BGBl. I Nr. 12/2004"} -->
