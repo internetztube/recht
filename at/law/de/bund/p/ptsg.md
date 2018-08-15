@@ -209,7 +209,7 @@ Den Personalämtern laut Z 7 bis 12 kommen Zuständigkeiten in Dienstrechtsangel
 § 23a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40177220","since":"2015-12-29","amended_by":"BGBl. I Nr. 147/2015"} -->
+<!-- {"label":"§ 24","id":"NOR40205828","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Inkrafttreten**
 § 24. (1) Dieses Bundesgesetz tritt mit 1. Mai 1996 in Kraft. § 11 Abs. 3 und § 14 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 treten mit 1. Mai 1996 in Kraft.
@@ -227,3 +227,4 @@ Den Personalämtern laut Z 7 bis 12 kommen Zuständigkeiten in Dienstrechtsangel
 (9) § 17 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2013 tritt mit 1. Jänner 2014 in Kraft. § 17 Abs. 10 tritt mit 1. Jänner 2014 außer Kraft.
 (10) Der Entfall von § 17 Abs. 7d tritt mit 1. Jänner 2016 in Kraft.
 (11) § 17 Abs. 2, 7 und 8 sowie der Entfall von § 17 Abs. 7a treten mit 1. Jänner 2017 in Kraft. Im Zeitpunkt des Inkrafttretens anhängige Verfahren sind von der BVA weiterzuführen.
+(12) § 17 Abs. 1 und Abs. 7b Z 2 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten mit 8. Jänner 2018 in Kraft.
