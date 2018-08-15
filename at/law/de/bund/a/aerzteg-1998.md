@@ -3222,6 +3222,12 @@ in Lehrpraxen oder Lehrgruppenpraxen niedergelassener Ärzte sowie in Lehrambula
 **Inkrafttreten des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018**
 § 239. § 3b, § 27 Abs. 1, § 51 Abs. 2 und 4, § 54 Abs. 3, die Überschrift zu § 66b, § 66b Abs. 1, 2 und 3, die Überschrift zu § 117d sowie § 117d Abs. 1, 2 und 3 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 
+## § 240
+<!-- {"label":"§ 240","id":"NOR40205094","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
+
+**Inkrafttreten des Bundesgesetzes BGBl. I Nr. 59/2018**
+§ 240. § 4 Abs. 2 Z 1, § 52d Abs. 7, § 62 Abs. 1, 2, 3 und 4 sowie § 67 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 treten mit 1. Juli 2018 in Kraft.
+
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40094009","since":"2007-12-29"} -->
 
