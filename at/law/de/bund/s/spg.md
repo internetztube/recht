@@ -300,7 +300,7 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
 (3) Die Sicherheitsbehörde hat Menschen, denen durch den Aufschub des Einschreitens ein Schaden entstanden ist, über diesen sowie über die ihnen gemäß § 92 Z 1 offenstehende Möglichkeit zu informieren.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40194059","since":"2017-09-01","amended_by":"BGBl. I Nr. 130/2017"} -->
+<!-- {"label":"§ 24","id":"NOR40206145","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Fahndung**
 § 24. (1) Den Sicherheitsbehörden obliegt die Ermittlung des Aufenhaltsortes eines Menschen, nach dem gesucht wird (Personenfahndung), weil
@@ -474,6 +474,14 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
 (3) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einem Menschen, von dem auf Grund bestimmter Tatsachen, insbesondere wegen vorangegangener gefährlicher Angriffe, anzunehmen ist, dass er im Anwendungsbereich der Verordnung nach Abs. 1 strafbare Handlungen nach dem Strafgesetzbuch, dem Verbotsgesetz oder gerichtlich strafbare Handlungen nach dem Suchtmittelgesetz begehen werde, das Betreten der Schutzzone nach Abs. 1 zu verbieten und ihn gegebenenfalls aus derselben wegzuweisen. Dem Betroffenen ist die Dauer dieses Betretungsverbotes bekannt zu geben. Kann er berechtigte Interessen für die Notwendigkeit des Betretens der Schutzzone glaubhaft machen, ist darauf entsprechend Bedacht zu nehmen.
 (4) Die Anordnung eines Betretungsverbotes ist der Sicherheitsbehörde unverzüglich zur Kenntnis zu bringen und von dieser binnen 48 Stunden zu überprüfen. Liegen die Voraussetzungen für die Anordnung des Betretungsverbotes nicht mehr vor, so hat die Sicherheitsbehörde dieses dem Betroffenen gegenüber unverzüglich aufzuheben und ihm die Aufhebung mitzuteilen. Das Betretungsverbot endet jedenfalls mit Ablauf des 30. Tages nach seiner Anordnung.
 
+## § 36b
+<!-- {"label":"§ 36b","id":"NOR40204855","since":"2018-08-15","amended_by":"BGBl. I Nr. 55/2018"} -->
+
+**Waffenverbotszone**
+§ 36b. (1) Ist auf Grund bestimmter Tatsachen, insbesondere wegen vorangegangener gefährlicher Angriffe, zu befürchten, dass es an bestimmten öffentlichen Orten (§ 27 Abs. 2) zu gefährlichen Angriffen gegen Leben, Gesundheit oder Eigentum von Menschen kommen wird, sind die Sicherheitsbehörden ermächtigt, zur Vorbeugung solcher Angriffe mit Verordnung zu verbieten, diese Orte mit Waffen oder mit Gegenständen, die geeignet sind und den Umständen nach dazu dienen, Gewalt gegen Menschen oder Sachen auszuüben, zu betreten. Das Verbot gilt nicht für Menschen, die Waffen in Ausübung ihres Berufes oder auf Grund einer waffenrechtlichen Bewilligung an diesen Orten mit sich führen.
+(2) Verordnungen nach Abs. 1 haben die genaue Bezeichnung der Verbotszone in ihrem örtlichen und zeitlichen Umfang und den Tag ihres In-Kraft-Tretens zu enthalten. Ihre Wirksamkeit ist auf bestimmte Zeiträume einzuschränken, wenn dies die Gewährleistung eines wirksamen Schutzes nicht beeinträchtigt. Sie sind auf eine Weise kundzumachen, die geeignet erscheint, einen möglichst weiten Kreis potentiell Betroffener zu erreichen. Sie sind aufzuheben, sobald eine Gefährdung nicht mehr zu befürchten ist, und treten jedenfalls drei Monate nach ihrem Wirksamwerden außer Kraft.
+(3) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, im Anwendungsbereich der Verordnung nach Abs. 1 die Kleidung von Menschen und von diesen mitgeführte Fahrzeuge und Behältnisse zu durchsuchen, wenn auf Grund konkreter Anhaltspunkte der dringende Verdacht besteht, dass der Verordnung gemäß Abs. 1 zuwidergehandelt wird. Hat jemand Waffen oder Gegenstände entgegen der Verordnung nach Abs. 1 bei sich, sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, diese sicherzustellen. Dem Betroffenen ist darüber eine Bescheinigung auszustellen.
+
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12063339","since":"1993-05-01"} -->
 
@@ -485,11 +493,11 @@ Die Sicherheitsbehörde hat in diesen Fällen die Organe des öffentlichen Siche
 (2) Sobald eine Besetzung für aufgelöst erklärt ist, sind alle Anwesenden verpflichtet, den Ort der Besetzung sofort zu verlassen und auseinanderzugehen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40185356","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
+<!-- {"label":"§ 38","id":"NOR40204848","since":"2018-08-15","amended_by":"BGBl. I Nr. 55/2018"} -->
 
 **Wegweisung**
 § 38. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen Menschen, der durch ein Verhalten, das geeignet ist, berechtigtes Ärgernis zu erregen, die öffentliche Ordnung stört, vom Ort der Störung wegzuweisen, es sei denn, das Verhalten ist gerechtfertigt, insbesondere durch die Inanspruchnahme eines verfassungsgesetzlich gewährleisteten Rechts.
-(1a) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Unbeteiligte wegzuweisen, die durch ihre Anwesenheit am Vorfallsort oder in dessen unmittelbarer Umgebung die Erfüllung der ersten allgemeinen Hilfeleistungspflicht oder die nach einem gefährlichen Angriff gebotene Klärung der maßgeblichen Umstände behindern. Dies gilt auch für Unbeteiligte, die durch ihre Anwesenheit die Privatsphäre jener Menschen unzumutbar beeinträchtigen, die von dem Vorfall betroffen sind.
+(1a) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Unbeteiligte wegzuweisen, die durch ihr Verhalten oder ihre Anwesenheit am Ort einer ersten allgemeinen oder sonstigen Hilfeleistung oder in dessen unmittelbarer Umgebung die öffentliche Ordnung stören, indem sie die Erfüllung der ersten allgemeinen Hilfeleistungspflicht oder eine sonstige Hilfeleistung im Zusammenhang mit einem Unglücksfall behindern oder die Privatsphäre jener Menschen unzumutbar beeinträchtigen, die von dem Vorfall betroffen sind.
 (2) Besteht an einem bestimmten Ort eine allgemeine Gefahr für Leben oder Gesundheit mehrerer Menschen oder für Eigentum oder Umwelt in großem Ausmaß, so sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, jedermann aus dem Gefahrenbereich zu weisen, solange die Sicherheitsbehörde nicht selbst gemäß § 36 Abs. 2 einschreitet.
 (3) Die Organe des öffentlichen Sicherheitsdienstes sind außerdem ermächtigt, jedermann aus einem Gefahrenbereich zu weisen, dessen Leben und Gesundheit dadurch gefährdet sind, daß einem gefährlichen Angriff ein Ende gesetzt wird.
 (4) Schließlich sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, Menschen von Stellen einer Einrichtung oder Anlage wegzuweisen, die für gefährliche Angriffe gegen Leben oder Gesundheit einer größeren Zahl von Menschen besonders anfällig ist, wenn diese Stelle nicht allgemein zugänglich und für einen solchen gefährlichen Angriff auch tatsächlich geeignet ist.
@@ -814,7 +822,7 @@ sowie tat- und fallbezogene Informationen und Verwaltungsdaten verarbeiten.
 § 53b. Die Fundbehörde ist ermächtigt, alle für die Ausfolgung des Fundes an den Eigentümer oder rechtmäßigen Besitzer oder allenfalls an den Finder maßgeblichen personenbezogenen Daten zu verarbeiten.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40202120","since":"2018-05-25","amended_by":"BGBl. I Nr. 29/2018"} -->
+<!-- {"label":"§ 54","id":"NOR40204849","since":"2018-08-15","amended_by":"BGBl. I Nr. 55/2018"} -->
 
 **Besondere Bestimmungen für die Ermittlung**
 § 54. (1) Sollen personenbezogene Daten durch Einholen von Auskünften ermittelt werden, so haben die Sicherheitsbehörden auf den amtlichen Charakter sowie auf die Freiwilligkeit der Mitwirkung hinzuweisen. Der Hinweis kann unterbleiben, wenn wegen wiederholter Kontakte über diese Umstände kein Zweifel besteht.
@@ -833,6 +841,7 @@ sowie tat- und fallbezogene Informationen und Verwaltungsdaten verarbeiten.
 (5) Ist zu befürchten, daß es bei oder im Zusammenhang mit einer Zusammenkunft zahlreicher Menschen zu gefährlichen Angriffen gegen Leben, Gesundheit oder Eigentum von Menschen kommen werde, so dürfen die Sicherheitsbehörden zur Vorbeugung solcher Angriffe personenbezogene Daten Anwesender mit Bild- und Tonaufzeichnungsgeräten ermitteln; sie haben dies jedoch zuvor auf solche Weise anzukündigen, daß es einem möglichst weiten Kreis potentieller Betroffener bekannt wird. Die auf diese Weise ermittelten Daten dürfen auch zur Abwehr und Verfolgung gefährlicher Angriffe sowie zur Verfolgung strafbarer Handlungen in Angelegenheiten der Sicherheitsverwaltung, nach Art. III Abs. 1 Z 4 EGVG, § 3 AbzeichenG sowie § 3 Symbole-Gesetz, BGBl. I Nr. 103/2014, die sich im Zusammenhang mit oder während der Zusammenkunft ereignen, verarbeitet werden.
 (6) Ist auf Grund bestimmter Tatsachen, insbesondere wegen vorangegangener gefährlicher Angriffe, zu befürchten, dass es an öffentlichen Orten (§ 27 Abs. 2) zu gefährlichen Angriffen gegen Leben, Gesundheit oder Eigentum von Menschen kommen wird, dürfen die Sicherheitsbehörden zur Vorbeugung solcher Angriffe personenbezogene Daten Anwesender mit Bild- und Tonaufzeichnungsgeräten ermitteln. Sie haben dies jedoch zuvor auf solche Weise anzukündigen, dass es einem möglichst weiten Kreis potentieller Betroffener bekannt wird. Die auf diese Weise ermittelten Daten dürfen auch zur Abwehr und Aufklärung gefährlicher Angriffe, die sich an diesen öffentlichen Orten ereignen, sowie für Zwecke der Fahndung (§ 24) verarbeitet werden. Soweit diese Aufzeichnungen nicht zur weiteren Verfolgung auf Grund eines Verdachts strafbarer Handlungen (§ 22 Abs. 3) erforderlich sind, sind sie nach längstens 48 Stunden zu löschen.
 (7) Die Sicherheitsbehörden sind ermächtigt, an öffentlichen Orten (§ 27 Abs. 2) personenbezogene Daten mittels Bild- und Tonaufzeichnungsgeräten zu ermitteln, wenn an diesen Orten oder in deren unmittelbarer Nähe nationale oder internationale Veranstaltungen unter Teilnahme von besonders zu schützenden Vertretern ausländischer Staaten, internationaler Organisationen oder anderer Völkerrechtssubjekte (§ 22 Abs. 1 Z 3) stattfinden. Diese Maßnahme darf nur in unmittelbarem zeitlichen Zusammenhang mit der Veranstaltung und bei Vorliegen einer Gefährdungssituation gesetzt werden und ist auf eine Weise anzukündigen, dass sie einem möglichst weiten Kreis potentiell Betroffener bekannt wird. Die ermittelten Daten dürfen auch zur Abwehr und Aufklärung gefährlicher Angriffe und zur Abwehr krimineller Verbindungen sowie für Zwecke der Fahndung (§ 24) verarbeitet werden. Soweit sie nicht zur weiteren Verfolgung aufgrund eines Verdachts strafbarer Handlungen erforderlich sind, sind sie nach längstens 48 Stunden zu löschen.
+(7a) Soweit der Republik Österreich auf Grund völkerrechtlicher Verpflichtungen der besondere Schutz bestimmter Objekte obliegt und dies auf Grundlage einer ortsbezogenen Risikoanalyse erforderlich ist, sind die Sicherheitsbehörden ermächtigt, zur Vorbeugung gefährlicher Angriffe gegen diese an öffentlichen Orten (§ 27 Abs. 2) personenbezogene Daten Anwesender mit Bild- und Tonaufzeichnungsgeräten zu ermitteln. Diese Maßnahme ist auf den unbedingt notwendigen räumlichen Bereich zu beschränken und auf solche Weise anzukündigen, dass sie einem möglichst weiten Kreis potentiell Betroffener bekannt wird. Die auf diese Weise ermittelten Daten dürfen auch zur Abwehr und Aufklärung anderer gefährlicher Angriffe, die sich an diesen öffentlichen Orten ereignen, sowie für Zwecke der Fahndung (§ 24) verarbeitet werden. Soweit diese Aufzeichnungen nicht zur weiteren Verfolgung auf Grund eines Verdachts strafbarer Handlungen (§ 22 Abs. 3) erforderlich sind, sind sie nach längstens 48 Stunden zu löschen.
 (8) Die Sicherheitsbehörden sind ermächtigt, zur Echtzeitüberwachung Bildübertragungsgeräte einzusetzen, sofern sie zum Einsatz von Bildaufzeichnungsgeräten befugt sind oder dies zur Erfüllung einer sicherheitspolizeilichen Aufgabe oder zur Unterstützung des Streifendienstes erforderlich ist.
 
 ## § 54a
@@ -925,7 +934,7 @@ Für die Übermittlung personenbezogener Daten für Zwecke der internationalen p
 Vor Abschluss des Vertrages durch den Bundesminister für Inneres ist der Datenschutzrat zu hören. Von der Behörde gemäß Abs. 1 Z 3a übermittelte Daten sowie vom Vertragspartner gemäß Z 4 angefertigte Protokolle sind vom Österreichischen Fußballbund und der Österreichischen Fußball-Bundesliga mit Ablauf eines gemäß Abs. 1 Z 3a verhängten Sportstättenbetretungsverbotes, spätestens aber nach Ablauf von zwei Jahren ab dem Zeitpunkt der Übermittlung zu löschen. Hat der jeweilige Vertragspartner innerhalb von sechs Monaten ab dem Zeitpunkt der Übermittlung kein Sportstättenbetretungsverbot gegen den Betroffenen verhängt, sind die Daten und Protokolle mit Ablauf dieser Frist zu löschen. Der Betroffene ist von der Sicherheitsbehörde von Datenübermittlungen nach Abs. 1 Z 3a schriftlich zu verständigen. Sicherheitsbehörden sind ermächtigt zu überprüfen, ob die Vertragspartner ihren Pflichten nach Z 1 bis 4 nachkommen. Kommt ein Vertragspartner einer Pflicht nach Z 1 bis 5 nicht nach, ist eine erneute Datenübermittlung an diesen erst nach Ablauf von drei Jahren ab Feststellung der Vertragsverletzung zulässig.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40202126","since":"2018-05-25","amended_by":"BGBl. I Nr. 29/2018"} -->
+<!-- {"label":"§ 57","id":"NOR40206146","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Zentrale Informationssammlung; Zulässigkeit der Ermittlung, Verarbeitung und Übermittlung**
 § 57. (1) Soweit dies jeweils für die Erreichung des Zweckes der Datenverarbeitung erforderlich ist, dürfen die Sicherheitsbehörden als gemeinsam Verantwortliche Namen, Geschlecht, frühere Namen, Staatsangehörigkeit, Geburtsdatum, Geburtsort und Wohnanschrift, Namen der Eltern und Aliasdaten sowie ein Lichtbild eines Menschen ermitteln und im Rahmen einer Zentralen Informationssammlung samt dem für die Speicherung maßgeblichen Grund, einer allenfalls vorhandenen Beschreibung des Aussehens eines Menschen und seiner Kleidung sowie einem Hinweis auf bereits vorhandene, gemäß § 75 Abs. 1 verarbeitete erkennungsdienstliche Daten und einem allenfalls erforderlichen Hinweis auf das gebotene Einschreiten für Auskünfte auch an andere Behörden gemeinsam verarbeiten, wenn
@@ -1217,12 +1226,13 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (2) Die Auskunft über erkennungsdienstliche Daten gemäß §§ 42 und 44 DSG ist von jener Landespolizeidirektion zu erteilen, in deren Wirkungsbereich die erkennungsdienstlichen Daten verarbeitet werden, wurden die Daten vom Bundesminister für Inneres verarbeitet, von diesem.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40185368","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
+<!-- {"label":"§ 81","id":"NOR40204850","since":"2018-08-15","amended_by":"BGBl. I Nr. 55/2018"} -->
 
 **5. Teil**
 **Strafbestimmungen**
 **Störung der öffentlichen Ordnung**
 § 81. (1) Wer durch ein Verhalten, das geeignet ist, berechtigtes Ärgernis zu erregen, die öffentliche Ordnung stört, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro zu bestrafen, es sei denn, das Verhalten ist gerechtfertigt, insbesondere durch die Inanspruchnahme eines verfassungsgesetzlich gewährleisteten Rechts. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu einer Woche, im Wiederholungsfall bis zu zwei Wochen verhängt werden.
+(1a) Wer durch sein Verhalten oder seine Anwesenheit am Ort einer ersten allgemeinen oder sonstigen Hilfeleistung oder in dessen unmittelbarer Umgebung trotz Abmahnung die öffentliche Ordnung stört, indem er die Erfüllung der ersten allgemeinen Hilfeleistungspflicht oder eine sonstige Hilfeleistung im Zusammenhang mit einem Unglücksfall behindert oder die Privatsphäre jener Menschen unzumutbar beeinträchtigt, die von dem Vorfall betroffen sind, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro zu bestrafen. Anstelle einer Geldstrafe kann bei Vorliegen erschwerender Umstände eine Freiheitsstrafe bis zu einer Woche, im Wiederholungsfall bis zu zwei Wochen verhängt werden.
 (2) Von der Festnahme eines Menschen, der bei einer Störung der öffentlichen Ordnung auf frischer Tat betreten wurde und der trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht (§ 35 Z 3 VStG), haben die Organe des öffentlichen Sicherheitsdienstes abzusehen, wenn die Fortsetzung oder Wiederholung der Störung durch Anwendung eines oder beider gelinderer Mittel (Abs. 3) verhindert werden kann.
 (3) Als gelindere Mittel kommen folgende Maßnahmen der unmittelbaren Befehls- und Zwangsgewalt in Betracht:
 - 1. die Wegweisung des Störers vom öffentlichen Ort;
@@ -1262,7 +1272,7 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (2) Der Bundesminister für Inneres bezeichnet durch Verordnung die im Sinne des Abs. 1 geschützten grafischen Darstellungen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40185372","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
+<!-- {"label":"§ 84","id":"NOR40204852","since":"2018-08-15","amended_by":"BGBl. I Nr. 55/2018"} -->
 
 **Sonstige Verwaltungsübertretungen**
 § 84. (1) Wer
@@ -1270,9 +1280,10 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 - 2. trotz eines Betretungsverbotes nach § 38a den vom Betretungsverbot gemäß § 38a Abs. 1 umfassten Bereich betritt oder
 - 3. einer mit Verordnung gemäß § 49 Abs. 1 getroffenen Maßnahme, deren Nichtbefolgung mit Verwaltungsstrafe bedroht ist, zuwiderhandelt oder
 - 4. trotz eines Betretungsverbotes eine Schutzzone nach § 36a betritt oder
+- 4a. einem mit Verordnung gemäß § 36b Abs. 1 angeordnetem Waffenverbot zuwiderhandelt oder
 - 5. trotz eines Betretungsverbotes einen Sicherheitsbereich bei Sportgroßveranstaltungen nach § 49a betritt oder
 - 6. einem mit Verordnung gemäß § 37 Abs. 1 angeordneten Betretungsverbot zuwiderhandelt,
-begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
+begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen. Waffen und Gegenstände einer Verwaltungsübertretung gemäß Z 4a sind nach Maßgabe des § 17 VStG für verfallen zu erklären.
 (1a) Wer einer präventiven Rechtsaufklärung nach § 38a Abs. 6a, einer Meldeverpflichtung zur Normverdeutlichung nach § 38b, einer Meldeauflage nach § 49c, einer Gefährderansprache zur Deradikalisierung nach § 49d oder einer Meldeverpflichtung nach § 49e nicht nachkommt oder die amtliche Belehrung nach § 38a Abs. 6a, § 38b, § 49c oder § 49d behindert oder stört, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im Wiederholungsfall mit Geldstrafe bis zu 2 300 Euro, im Falle ihrer Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 (2) Von der Festnahme eines Menschen, der bei einer Verwaltungsübertretung gemäß Abs. 1 auf frischer Tat betreten wurde und der trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht (§ 35 Z 3 VStG), haben die Organe des öffentlichen Sicherheitsdienstes abzusehen, wenn weiteres gleichartiges strafbares Handeln durch Anwendung eines oder beider gelinderer Mittel nach § 81 Abs. 3 verhindert werden kann. In solchen Fällen ist § 81 Abs. 4 bis 6 sinngemäß anzuwenden.
 
@@ -1353,11 +1364,11 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 Euro, im F
 (3) Der Bundesminister für Inneres stellt dem Rechtsschutzbeauftragten und seinen Stellvertretern die zur Bewältigung der administrativen Tätigkeit notwendigen Personal- und Sacherfordernisse zur Verfügung, wobei diese den jeweiligen gesetzlichen Aufgaben adäquat anzupassen sind. Zur Gewährung der Unabhängigkeit sind dem Rechtsschutzbeauftragten Büroräumlichkeiten außerhalb des Raumverbundes der Generaldirektion für die öffentliche Sicherheit oder einer ihr nachgeordneten Sicherheitsbehörde zur Verfügung zu stellen. Dem Rechtsschutzbeauftragten und seinen Stellvertretern gebührt für die Erfüllung ihrer Aufgaben eine Entschädigung. Der Bundesminister für Inneres ist ermächtigt, mit Verordnung Pauschalsätze für die Bemessung dieser Entschädigung festzusetzen.
 
 ## § 91c
-<!-- {"label":"§ 91c","id":"NOR40202150","since":"2018-05-25","amended_by":"BGBl. I Nr. 29/2018"} -->
+<!-- {"label":"§ 91c","id":"NOR40204853","since":"2018-08-15","amended_by":"BGBl. I Nr. 55/2018"} -->
 
 **Befassung des Rechtsschutzbeauftragten**
 § 91c. (1) Die Sicherheitsbehörden sind verpflichtet, den Rechtsschutzbeauftragten von jeder Ermittlung personenbezogener Daten durch Observation (§ 54 Abs. 2) und deren technische Unterstützung (§ 54 Abs. 2a), durch verdeckte Ermittlung (§ 54 Abs. 3 und 3a), durch den verdeckten Einsatz von Bild- oder Tonaufzeichnungsgeräten (§ 54 Abs. 4), durch Verarbeiten von Daten, die andere mittels Einsatz von Bild- und Tonaufzeichnungsgeräten er- und übermittelt haben (§ 53 Abs. 5 erster Satz) unter Angabe der für die Ermittlung wesentlichen Gründe in Kenntnis zu setzen. Darüber hinaus ist der Rechtsschutzbeauftragte über Auskunftsverlangen (§ 53 Abs. 3a Z 2 bis 4 und 3b), die Information Betroffener (§ 53 Abs. 3c), den Einsatz technischer Mittel zur Lokalisierung einer Endeinrichtung (§ 53 Abs. 3b) sowie den Einsatz von bildverarbeitenden technischen Einrichtungen (§ 54 Abs. 4b) ehestmöglich zu informieren. Dem Rechtschutzbeauftragten obliegt die Prüfung der nach diesem Absatz erstatteten Meldungen.
-(2) Sicherheitsbehörden, die die Überwachung öffentlicher Orte mit Bild- und Tonaufzeichnungsgeräten im Sinne des § 54 Abs. 6 und 7 oder die Führung einer Datenverarbeitung gemäß § 53a Abs. 2 und 6 beabsichtigen, haben unverzüglich den Bundesminister für Inneres zu verständigen. Dieser hat dem Rechtsschutzbeauftragten Gelegenheit zur Äußerung binnen drei Tagen zu geben. Der tatsächliche Einsatz der Bild- und Tonaufzeichnungsgeräte oder die Aufnahme der Datenverarbeitung darf erst nach Ablauf dieser Frist oder Vorliegen einer entsprechenden Äußerung des Rechtsschutzbeauftragten erfolgen.
+(2) Sicherheitsbehörden, die die Überwachung öffentlicher Orte mit Bild- und Tonaufzeichnungsgeräten im Sinne des § 54 Abs. 6 bis 7a oder die Führung einer Datenverarbeitung gemäß § 53a Abs. 2 und 6 beabsichtigen, haben unverzüglich den Bundesminister für Inneres zu verständigen. Dieser hat dem Rechtsschutzbeauftragten Gelegenheit zur Äußerung binnen drei Tagen zu geben. Der tatsächliche Einsatz der Bild- und Tonaufzeichnungsgeräte oder die Aufnahme der Datenverarbeitung darf erst nach Ablauf dieser Frist oder Vorliegen einer entsprechenden Äußerung des Rechtsschutzbeauftragten erfolgen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 5/2016)
 
 ## § 91d
@@ -1402,7 +1413,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (2) Der Sicherheitsbericht enthält einen Bericht über die Vollziehung dieses Bundesgesetzes im abgelaufenen Jahre, der über die Schwerpunkte der Tätigkeit der Sicherheitsbehörden, der Sicherheitsakademie und der Organe des öffentlichen Sicherheitsdienstes Aufschluß gibt. Darüber hinaus enthält der Sicherheitsbericht die Kriminal- und Verurteiltenstatistik dieses Jahres, Angaben über kriminalpolitisch wesentliche Entwicklungen aus der Sicht der Bundesminister für Inneres und für Justiz, das Ergebnis der stichprobenweise vorgenommenen Überprüfung der Gesetzmäßigkeit einzelner DNA-Untersuchungen (§ 67), statistische Angaben über die in diesem Jahr gemäß den §§ 88 bis 90 geführten Verfahren sowie über die gegen Organe des öffentlichen Sicherheitsdienstes erhobenen Vorwürfe aus disziplinar- und strafrechtlicher Sicht. Des Weiteren enthält der Sicherheitsbericht einen Bericht über die Tätigkeiten und Wahrnehmungen des Bundesamtes zur Korruptionsprävention und Korruptionsbekämpfung.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40202153","since":"2018-05-17","amended_by":"BGBl. I Nr. 29/2018"} -->
+<!-- {"label":"§ 94","id":"NOR40206147","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
