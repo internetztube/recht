@@ -11555,6 +11555,12 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 **Schlussbestimmung zu Art. 74 des Bundesgesetzes BGBl. I Nr. 37/2018**
 § 714. Die §§ 31 Abs. 4 Z 10 und Abs. 11, 31a Abs. 2, 4 und 4a, 31b Abs. 1 und 2, 41a Abs. 5, 42b Abs. 1, 2, 4 und 5, 84a Abs. 5 Z 2, 186 Abs. 2, 321 Abs. 1, 360 Abs. 6, 418 Abs. 7 und 460e in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 treten mit 25. Mai 2018 in Kraft.
 
+## § 715
+<!-- {"label":"§ 715","id":"NOR40206233","since":"2018-08-15","amended_by":"BGBl. I Nr. 54/2018"} -->
+
+**Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 54/2018**
+§ 715. Die §§ 88 Abs. 1a und 2, 100 Abs. 4, 104 Abs. 1, 138 Abs. 2 lit. i und j, 143 Abs. 1 Z 7 und 8, 143d Abs. 3 und 4, 204 Abs. 1 und 1a, 306 Abs. 4 erster Satz und 472 Abs. 2 Z 5 lit. b bis d in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2018 treten mit 1. Juli 2018 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
