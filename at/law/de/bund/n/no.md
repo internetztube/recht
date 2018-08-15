@@ -2070,7 +2070,7 @@ begeht eine Standespflichtverletzung.
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR40203018","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 189","id":"NOR40204987","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **XIII. Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 2015**
@@ -2082,6 +2082,7 @@ begeht eine Standespflichtverletzung.
 (6) §§ 134 und 134a in der Fassung des 2. Erwachsenenschutz-Gesetzes, BGBl. I Nr. 59/2017 (2. ErwSchG), treten mit 1. Jänner 2018, §§ 6 Abs. 1, 140h, 154 Abs. 1a und 180 in der Fassung des 2. Erwachsenenschutz-Gesetzes, BGBl. I Nr. 59/2017 (2. ErwSchG), treten mit 1. Juli 2018 in Kraft. Ein Notar kann sich nach dem 31. Dezember 2017 in die Liste nach § 134 Abs. 2 Z 16 eintragen lassen. Die Notariatskammer hat nach dem 30. Juni 2018 die Prüfung im Sinn des § 154 Abs. 1a in der Fassung des 2. ErwSchG vorzunehmen. § 140h in der Fassung des 2. ErwSchG ist auf Eintragungen im Österreichischen Zentralen Vertretungsverzeichnis nach dem 30. Juni 2018 anzuwenden.
 (7) § 36b Abs. 6 dritter Satz und § 36f Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2017 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 (8) § 37 Abs. 3a, § 55 Abs. 4, § 82 Abs. 1, § 113 lit. f und g, § 134 Abs. 4, § 140a Abs. 2 Z 11 und Abs. 3, § 140b Abs. 1 Z 5, 6 und 7 sowie Abs. 7, § 140i, § 140j, § 140k und § 168 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(9) §§ 19 Abs 1 lit. g und 140h Abs. 2 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, treten mit 1. August 2018 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40196785","since":"2017-09-16"} -->
