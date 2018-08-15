@@ -267,7 +267,7 @@ an Dienstleistung entfallen.
 (3) Soweit für den Bereich der Berufsschulen eine Stellvertretung für die Leiterin oder den Leiter bestellt ist, übt diese oder dieser die teilweise Vertretung gemäß Abs. 1 aus. Sofern durch die Maßnahme die Stellvertreterin oder der Stellvertreter mehr als eine volle Freistellung aufweisen würde, ist für die aus Anlass der Vertretung anfallenden zusätzlichen Abzugsstunden eine Landesvertragslehrperson mit der zusätzlichen Unterstützung zu betrauen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40199676","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 18","id":"NOR40206280","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Entgelt**
 § 18. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
@@ -279,7 +279,7 @@ an Dienstleistung entfallen.
 | 5 | 4 112,1 |
 | 6 | 4 480,7 |
 | 7 | 4 708,5 |
-(2) Bei der Anwendung des § 15 Abs. 4 und 5 VBG gelten
+(2) Bei der Anwendung des § 15 VBG gelten
 - 1. Vertragsbedienstete im Pädagogischen Dienst, die einen Bachelor of Education im Ausmaß von 180 oder 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 erworben haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
 - 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen.
 (3) § 26 Abs. 3 VBG ist mit der Maßgabe anzuwenden, dass mit Wirkung für die Dauer der Zugehörigkeit zur Entlohnungsgruppe pd nach dieser Bestimmung Zeiten bis zum Höchstausmaß von zwölf Jahren berücksichtigt werden können. Durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers können berufliche Tätigkeiten, die wegen ihrer Einschlägigkeit die inhaltlichen Erfordernisse des § 26 Abs. 3 erfüllen, festgelegt werden.
@@ -466,7 +466,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 31. Auf Berufsschullehrpersonen, welche im Studienjahr 2017/18 die Ausbildung für das Bachelor-Studium „Lehramt an Berufsschulen“ im Rahmen des 180 ECTS-Lehramtsstudiums absolvieren, ist § 30 in der bis 31. August 2017 geltenden Fassung weiterhin anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40199693","since":"2017-12-29","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 32","id":"NOR40205840","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 § 32. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
 (2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
@@ -518,6 +518,12 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 1. § 12 Abs. 7, § 18 Abs. 1, § 19 Abs. 9 und 10, § 20 Abs. 2, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 4, § 24 Abs. 1 und 2 und § 26 Abs. 8 mit 1. Jänner 2018,
 - 2. § 21b mit 1. September 2018,
 - 3. § 19 Abs. 8 mit 1. September 2019.
+(24) In der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten in Kraft:
+- 1. § 22 Abs. 1 Z 2 mit 1. September 2016,
+- 2. § 3 Abs. 6 und § 33 Abs. 1 und 2 mit 8. Jänner 2018,
+- 3. § 3 Abs. 3 Z 3, § 18 Abs. 5 und § 25 Z 2 und 5 mit 1. September 2018,
+- 4. § 18 Abs. 2 mit dem der Kundmachung folgenden Tag.
+(25) § 2 Abs. 14 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018 tritt mit 1. August 2018 in Kraft und mit Ablauf des 31. Dezember 2019 außer Kraft. Auf eine vor dem 1. Jänner 2020 wirksam gewordene Wiedereingliederungsteilzeitvereinbarung ist § 2 Abs. 14 in Verbindung mit § 20c VBG, jeweils in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, nach dem 31. Dezember 2019 weiterhin anzuwenden; die Vereinbarung einer Verlängerung der Wiedereingliederungsteilzeit ist jedoch ausgeschlossen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40205841","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->

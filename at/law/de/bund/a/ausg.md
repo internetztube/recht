@@ -104,7 +104,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 § 4a. Eine Ausschreibung nach den §§ 2 bis 4 hat auch dann stattzufinden, wenn sich mehr als die Hälfte der Aufgaben des von einer Organisationsänderung betroffenen Arbeitsplatzes (Funktion) ändert.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40205774","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40205789","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Abschnitt III**
 **Ausschreibung und Bewerbung**
@@ -305,7 +305,7 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 (2) Macht der Inhaber der Funktion im Fall des § 17 Abs. 1 von seinem Antragsrecht innerhalb der Frist von zwei Wochen keinen Gebrauch, lehnt er eine neuerliche Betrauung mit der Funktion schriftlich ab oder entscheidet der Leiter der zuständigen Zentralstelle nach Abgabe des Gutachtens der Weiterbestellungskommission neuerdings auf Nichtweiterbestellung, so ist ein Ausschreibungsverfahren nach Abschnitt III durchzuführen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40205786","since":"2018-05-25","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40205787","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Abschnitt VII**
 **Aufnahme in den Bundesdienst**
@@ -343,7 +343,7 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 (6) Betrifft die Ausschreibung einen Arbeitsplatz einer in Funktionsgruppen gegliederten Verwendungsgruppe des Allgemeinen Verwaltungsdienstes, des Exekutivdienstes oder des Militärischen Dienstes und soll dieser Arbeitsplatz von Beginn an im Rahmen eines öffentlich-rechtlichen Dienstverhältnisses besetzt werden, so ist in der Ausschreibung auch bekanntzugeben, welcher Funktionsgruppe der Arbeitsplatz zugeordnet ist oder ob es sich um einen der Grundlaufbahn zugeordneten Arbeitsplatz handelt. Ebenso ist in der Ausschreibung auf Art und Dauer der abweichenden Einstufung des Beamten in der Ausbildungsphase hinzuweisen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40205778","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 23","id":"NOR40205788","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Verlautbarung**
 § 23. (1) Die Ausschreibung ist auf der beim Bundesministerium für öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ zu veröffentlichen.
@@ -1051,7 +1051,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40201499","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 90","id":"NOR40205785","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Inkrafttreten**
 § 90. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 28, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
@@ -1120,6 +1120,10 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 - 2. § 3 Z 1, 2, 3, 5, 10 und 11 mit dem der Kundmachung folgenden Tag.
 (11) § 25 Z 2 tritt mit Ablauf des 31. Dezember 2018 außer Kraft.
 (12) § 82 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 tritt mit 8. Jänner 2018 in Kraft.
+(13) In der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten in Kraft:
+- 1. § 3 samt Überschrift, § 4 Abs. 1a, § 5 Abs. 2, § 5 Abs. 4 in der Fassung des Art. 18 Z 2 lit. c, § 7 Abs. 1a, § 10 Abs. 1 Z 2, § 20 Abs. 1 in der Fassung des Art. 18 Z 2 lit. c, § 23 Abs. 1 in der Fassung des Art. 18 Z 2 lit. c, § 41 Abs. 1, § 42 Abs. 2 und 3, § 44 Abs. 1, § 49 Abs. 5 und § 83 Abs. 1 Z 3 mit 8. Jänner 2018,
+- 2. § 20 Abs. 1 in der Fassung des Art. 18 Z 5, § 41 Abs. 4, § 66 Abs. 4 und § 88a samt Überschrift mit 25. Mai 2018,
+- 3. § 5 Abs. 1 sowie § 5 Abs. 4, § 20 Abs. 1 und § 23 Abs. 1 jeweils in der Fassung des Art. 18 Z 4 mit dem der Kundmachung folgenden Tag.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12105113","since":"1991-07-11","amended_by":"BGBl. Nr. 366/1991"} -->
