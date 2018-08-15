@@ -332,12 +332,12 @@ vorgelegt haben.
 (BGBl. Nr. 496/1980, Art. II Z 22)
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40122086","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
+<!-- {"label":"§ 22","id":"NOR40205597","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Abschnitt V**
 **Pflichten und Rechte des Zivildienstpflichtigen**
 § 22. (1) Der Zivildienstpflichtige hat seinen Dienst zu dem im Zuweisungsbescheid angegebenen Zeitpunkt anzutreten.
-(1a) Tritt der Zivildienstpflichtige seinen Dienst nach Abs. 1 nicht innerhalb von 30 Tagen an, ohne durch Krankheit, Behinderung oder sonstige begründete Hindernisse abgehalten zu sein, so hat die Zivildienstserviceagentur den Zuweisungsbescheid zu beheben. § 15 Abs. 2 Z 2 gilt mit der Maßgabe, dass eine gesonderte Feststellung der nicht einrechenbaren Zeit gemäß § 15 Abs. 3 unterbleibt.
+(1a) Tritt der Zivildienstpflichtige seinen Dienst nach Abs. 1 nicht innerhalb von 30 Tagen an, ohne durch Krankheit, Beeinträchtigung oder sonstige begründete Hindernisse abgehalten zu sein, so hat die Zivildienstserviceagentur den Zuweisungsbescheid zu beheben. § 15 Abs. 2 Z 2 gilt mit der Maßgabe, dass eine gesonderte Feststellung der nicht einrechenbaren Zeit gemäß § 15 Abs. 3 unterbleibt.
 (2) Der Zivildienstleistende hat die ihm von der Einrichtung im Rahmen des Zuweisungsbescheides aufgetragene Dienstleistung gewissenhaft zu verrichten und die dienstlichen Weisungen seiner Vorgesetzten (§ 38 Abs. 5) pünktlich und genau zu befolgen. Er darf die Befolgung einer Weisung nur dann ablehnen, wenn die Weisung von einem unzuständigen Organ erteilt wurde oder die Befolgung gegen strafgesetzliche Vorschriften verstoßen würde.
 (3) Der Zivildienstleistende hat sich vom Rechtsträger der Einrichtung oder von dessen Beauftragten schulen zu lassen, soweit dies nötig ist, um die Zivildienstleistung ordnungsgemäß erbringen zu können.
 (4) Er hat sich in die Gemeinschaft, in der er seine Dienstleistung erbringt, einzufügen und darf durch sein Verhalten das friedliche Zusammenleben mit anderen Beschäftigten nicht gefährden.
@@ -985,7 +985,7 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (12) Soweit das Religionsbekenntnis vor Inkrafttreten des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, automationsunterstützt verarbeitet wurde, ist es umgehend zu löschen.
 
 ## § 76c
-<!-- {"label":"§ 76c","id":"NOR40202754","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 76c","id":"NOR40206183","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 § 76c. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 23, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt.)
 (2) § 3, § 4 Abs. 1, § 4 Abs. 5 und 5a, § 5 Abs. 1 bis 4 und 6, § 5a, § 6 Abs. 1 bis 4, § 7 Abs. 2 bis 5, § 14 Z 3, § 21 Abs. 1, 4 und 5, § 23a Abs. 1 Z 2, § 34b, § 43 Abs. 2 Z 4, § 51 Abs. 1, § 56 Abs. 1, Abschnitt IXa und § 76 in der Fassung des Bundesgesetzes, BGBl. Nr. 187/1994, treten rückwirkend mit 1. Jänner 1994 in Kraft.
