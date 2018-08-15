@@ -584,12 +584,12 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 (6) Scheiden Mitglieder der Aufsichtsbehörde während der Bestellungsdauer aus, so sind, soweit erforderlich, für den Rest der Bestellungsdauer andere Aufsichtsbehördenmitglieder zu bestellen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40172049","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 41","id":"NOR40205955","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 § 41. (1) Der Aufsichtsbehörde obliegt die Aufsicht über die Personalvertretungsorgane, welche insbesondere die Sorge um die Gesetzmäßigkeit der Geschäftsführung der Organe der Personalvertretung umfasst. Die Aufsicht erfolgt von Amts wegen oder auf Antrag einer Person oder eines Organs der Personalvertretung, die oder das die Verletzung ihrer oder seiner Rechte durch rechtswidrige Geschäftsführung behauptet. Bescheide und Verordnungen der Organe der Personalvertretung unterliegen nicht der Aufsicht.
 (2) Die Aufsichtsbehörde ist bei Handhabung ihres Aufsichtsrechts insbesondere berechtigt, erforderliche Auskünfte von den betroffenen Personalvertretungsorganen einzuholen, rechtswidrige Beschlüsse der Personalvertretungsorgane aufzuheben und ein Personalvertretungsorgan aufzulösen, wenn es seine Pflichten dauernd verletzt. Die Aufhebung von Beschlüssen und die Auflösung eines Personalvertretungsorgans erfolgt durch Bescheid.
 (3) Die betroffenen Personalvertretungsorgane haben der Aufsichtsbehörde die verlangten Auskünfte umgehend zu erteilen. Bei diesen Auskünften gilt die Verschwiegenheitspflicht gemäß § 26 nicht.
-(4) Ein Organ der Personalvertretung kann sich bei der Aufsichtsbehörde wegen behaupteter Verletzung dieses Bundesgesetzes innerhalb des letzten Jahres durch ein Organ des Dienstgebers beschweren. Jede solche Beschwerde ist von der Aufsichtsbehörde zu prüfen.
+(4) Ein Organ der Personalvertretung (§ 3 Abs. 1) kann sich bei der Aufsichtsbehörde wegen behaupteter Verletzung dieses Bundesgesetzes innerhalb des letzten Jahres durch ein Organ des Dienstgebers beschweren. Jede solche Beschwerde ist von der Aufsichtsbehörde zu prüfen.
 (5) Beschwerden nach Abs. 4 sind im Wege des Zentralausschusses einzubringen. Gelangt der Zentralausschuss zu der Ansicht, dass die Beschwerde unbegründet ist, so hat er sich mit dem Dienststellen(Fach)ausschuss zu beraten. Kommt ein Einvernehmen nicht zustande, so hat der Zentralausschuss die Beschwerde an die Aufsichtsbehörde weiterzuleiten.
 (6) Das Ergebnis der Prüfung gemäß Abs. 4 ist mitzuteilen:
 - 1. den betroffenen Organen der Personalvertretung,
@@ -868,7 +868,7 @@ ist.
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung, sofern aber Landeslehrerinnen oder Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, die Bundesministerin oder der Bundesminister für Nachhaltigkeit und Tourismus betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40202226","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 45","id":"NOR40205960","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -943,6 +943,11 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 - 3. § 4 Abs. 1a, § 11 Abs. 1a, § 13 Abs. 1a, die Neugliederung des § 42 in Z 1 bis 9, § 42 Z 1, 4 bis 7 und 9 und § 42s samt Überschriften mit 1. September 2018,
 - 4. § 11 Abs. 1 Z 5 Einleitungsteil und lit. a bis c in der Fassung des Art. 38 Z 3 des Bundesgesetzes BGBl. I Nr. 138/2017, § 35 Abs. 4 Z 2 und § 42 Z 2, 3 und 8 mit 1. Jänner 2019.
 (43) § 9 Abs. 2 lit. f, n und o sowie Abs. 3 lit. i, n und o, § 10a Abs. 1 und 3 sowie § 14 Abs. 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(44) In der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten in Kraft:
+- 1. § 4 Abs. 4, § 35 Abs. 4 Z 1, § 36 Abs. 1, § 39 Abs. 1 und 5, § 41a, § 41b Abs. 1 bis 3, § 41d Abs. 3 und 4, § 41f, § 42t und § 44 Abs. 2 mit 8. Jänner 2018,
+- 2. § 9 Abs. 1 lit. p in der Fassung des Art. 19 Z 3 und § 9 Abs. 1 lit. q mit 1. August 2018,
+- 3. § 9 Abs. 1 lit. p in der Fassung des Art. 19 Z 2 mit 1. Jänner 2019,
+- 4. § 41 Abs. 4 mit dem der Kundmachung folgenden Tag.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40053727","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
