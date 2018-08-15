@@ -55,7 +55,7 @@ der für die Gewährung der Pension, des Ruhegenusses oder die Feststellung des 
 (4) Bestehen über die Zuständigkeit Zweifel, bestimmt der Bundesminister für Arbeit, Soziales und Konsumentenschutz, welcher Entscheidungsträger zuständig ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40206247","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40206248","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Antragstellung, Beginn und Ende der Leistung**
 § 5. (1) Die Rentenleistung ist beim Entscheidungsträger zu beantragen. Wird sie innerhalb eines Jahres ab dem Inkrafttreten dieses Bundesgesetzes beantragt, gebührt sie bei Zutreffen der Voraussetzungen ab dem Inkrafttreten dieses Bundesgesetzes. Bei späterer Antragstellung ist die Rentenleistung mit dem auf die Antragstellung folgenden Monat zu erbringen. Diese Regelung gilt sinngemäß auch, wenn die in § 1 normierten Anfallszeitpunkte erst nach dem Inkrafttreten eintreten. Die Anspruchsvoraussetzungen sind vom Antragsteller durch Vorlage entsprechender Unterlagen zu belegen. Die Leistung erlischt mit dem Ende des Monates, in dem das Opfer verstirbt.
@@ -192,10 +192,13 @@ soweit es sich um Fälle gemäß § 1 Abs. 2 handelt
 § 19b. Bei Anträgen nach der neuen Rechtslage des § 1 Abs. 1, 2, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2018 beginnt der einjährige Fristenlauf des § 5 Abs. 1 mit 1. Juli 2018. Verfahren, die aufgrund der bisherigen Rechtslage abweisend entschieden wurden, sind, sofern sich aus der nunmehrigen Rechtslage ein Anspruch erkennen lässt, von amtswegen vom ursprünglichen Entscheidungsträger neu zu entscheiden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40202400","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40206250","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Inkrafttreten**
 § 20. (1) (Verfassungsbestimmung) § 2 Abs. 3 und § 15 samt Überschrift dieses Bundesgesetzes treten mit 1. Juli 2017 in Kraft.
 (2) Die übrigen Bestimmungen dieses Bundesgesetzes treten mit 1. Juli 2017 in Kraft.
 (3) Organisatorische und personelle Maßnahmen sowie Durchführungsmaßnahmen, die für die Vollziehung erforderlich sind, können bereits mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes getroffen werden.
 (4) Die Überschrift zu § 11, § 11 Abs. 1, 3 und 4 Z 2 bis 5 sowie § 12 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(5) § 5 Abs. 3 erster Satz und § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 treten mit 1. Juli 2018 in Kraft.
+(6) § 1 Abs. 1, 2, 3 und 4, § 2 Abs. 1 zweiter Satz, § 3 Abs. 1 Z 1, § 11 Abs. 1, 3, 4 Z 2 lit a und b und § 19b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2018 treten mit 1. Juli 2017 in Kraft.“
+„(7) (Verfassungsbestimmung) § 15 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2018 tritt mit 1. Juli 2017 in Kraft.
