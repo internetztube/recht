@@ -147,7 +147,7 @@ Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewich
 (4) Eine gemäß § 2 Abs. 2 Kraftfahrzeugsteuergesetz 1952 zuerkannte Steuerbefreiung gilt hinsichtlich des in der darüber ausgestellten Bescheinigung angeführten Kraftfahrzeuges mit Wirksamkeit ab 1. Mai 1993 auch als Befreiung gemäß § 2 Abs. 1 Z 12, wenn die Bescheinigung dem Finanzamt überreicht wird.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40161361","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 11","id":"NOR40205274","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Inkrafttreten und Vollziehung**
 § 11. (1) 1. Die §§ 1 bis 9 sind unter Berücksichtigung der durch das Bundesgesetz BGBl. Nr. 254/1993 getroffenen Änderungen (§ 2 Abs. 1 Z 12 und § 5 Abs. 1 Z 2) für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 30. April 1993 anzuwenden.
@@ -158,6 +158,7 @@ Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewich
 - 6. § 2 Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2005 ist auf die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 31. Dezember 2005 anzuwenden.
 - 7. §§ 2 Abs. 1 Z 10 und Abs. 2, 5 Abs. 2 sowie 7 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2012, treten mit 1. Jänner 2013 in Kraft.
 - 8. § 5 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2014 sind für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 28. Februar 2014 anzuwenden.
+- 9. § 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 tritt mit 1. Jänner 2019 in Kraft und ist auf die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 31. Dezember 2018 anzuwenden.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 8 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## Art. 18
