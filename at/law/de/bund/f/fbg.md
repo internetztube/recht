@@ -406,7 +406,7 @@ bei eingetragenen Personengesellschaften außerdem:
 (3) Bei Privatstiftungen haben die Benachrichtigungen und Zustellungen nach § 41 statt an die Gesellschafter an die zuletzt im Firmenbuch eingetragen gewesenen oder noch aktuell eingetragenen Mitglieder des Vorstands und gegebenenfalls des Aufsichtsrats sowie an den derzeitigen oder letzten Stiftungsprüfer zu erfolgen. Soweit Stifter vorhanden sind, sind diese ebenfalls zu verständigen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40192673","since":"2017-04-25","amended_by":"BGBl. I Nr. 60/2017"} -->
+<!-- {"label":"§ 43","id":"NOR40204954","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **In-Kraft-Treten**
 § 43. (1) §§ 5a, 6 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 treten am 18. August 2006 in Kraft.“
@@ -422,6 +422,7 @@ bei eingetragenen Personengesellschaften außerdem:
 (11) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2015 tritt mit 1. Jänner 2016 in Kraft.
 (12) Die §§ 25 und 34 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2015 treten mit 1. Jänner 2016 in Kraft.
 (13) § 13 Abs. 2, § 22 Abs. 2, § 33 Abs. 5, § 34 Abs. 1b, § 37, § 40 Abs. 1, § 41 und § 42 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2017 treten mit 1. Juni 2017 in Kraft. In Verfahren, die vor diesem Zeitpunkt eingeleitet wurden, sind § 40 Abs. 1, § 41 und § 42 in der bisher geltenden Fassung weiter anzuwenden. Die Verordnung nach § 37 Abs. 4 darf bereits vor dem 1. Juni 2017 erlassen, jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
+(14) § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, tritt mit 1. August 2018 in Kraft. Eintragungen über die Bestellung eines Sachwalters sind nach Ablauf des 30. Juni 2019 über Auftrag des Bundesministers für Verfassung, Reformen, Deregulierung und Justiz automatisiert zu löschen.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168754","since":"2015-02-21"} -->
