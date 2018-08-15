@@ -140,7 +140,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
 (5) Die Hemmung nach Abs. 1 Z 5 tritt nicht ein, wenn die Freiheitsstrafe durch Anhaltung im elektronisch überwachten Hausarrest nach dem Fünften Abschnitt des Strafvollzugsgesetzes (STVG), BGBl. Nr. 144/1969, vollzogen wird.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40215731","since":"2015-02-12","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 12","id":"NOR40215730","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Besoldungsdienstalter**
 § 12. (1) Das Besoldungsdienstalter umfasst die Dauer der im Dienstverhältnis verbrachten für die Vorrückung wirksamen Zeiten zuzüglich der Dauer der anrechenbaren Vordienstzeiten.
@@ -165,39 +165,48 @@ Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll f�
 (8) Die mehrfache Anrechnung ein und desselben Zeitraumes ist nicht zulässig.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40185637","since":"2016-07-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 12a","id":"NOR40206468","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Überstellung und Vorbildungsausgleich**
-§ 12a. (1) Überstellung ist die Ernennung zur Beamtin oder zum Beamten einer anderen Besoldungs- oder Verwendungsgruppe. Das Besoldungsdienstalter einer Beamtin oder eines Beamten ändert sich anlässlich einer Überstellung nicht, insoweit nicht ausdrücklich anderes bestimmt ist. Bei der Überstellung in eine akademische Verwendungsgruppe sowie bei der erstmaligen Ernennung in eine Besoldungs- oder Verwendungsgruppe ist jedoch nach Maßgabe der folgenden Bestimmungen ein Vorbildungsausgleich beim Besoldungsdienstalter in Abzug zu bringen, wenn die Beamtin oder der Beamte die Studien, die zur Erfüllung der mit einem solchen Arbeitsplatz verbundenen Aufgaben üblicherweise benötigt werden, nicht vor Beginn des Dienstverhältnisses abgeschlossen hat.
-(2) Akademische Verwendungsgruppen sind
+§ 12a. (1) Die vor Beginn des Dienstverhältnisses zurückgelegten Studien- und Ausbildungszeiten sind mit dem jeweils für die erste Gehaltsstufe vorgesehenen Betrag pauschal abgegolten. Hat eine Beamtin oder ein Beamter diese Studienzeiten nicht oder nicht vollständig absolviert, so ist als Ausgleich für diese fehlenden Zeiten einer Vorbildung ein entsprechender Zeitraum beim Besoldungsdienstalter in Abzug zu bringen (fester Vorbildungsausgleich). Soweit die bereits pauschal abgegoltenen Studienzeiten der Beamtin oder des Beamten hinsichtlich ihrer zeitlichen Lage mit den für das Besoldungsdienstalter berücksichtigten Zeiten zusammenfallen, sind diese beim Besoldungsdienstalter in Abzug zu bringen, um eine doppelte Abgeltung ein und desselben Zeitraums zu vermeiden (individueller Vorbildungsausgleich). Der feste und der individuelle Vorbildungsausgleich bilden gemeinsam den Vorbildungsausgleich. Ein Vorbildungsausgleich ist anlässlich
+- 1. der Begründung des Dienstverhältnisses,
+- 2. der Überstellung in eine akademische Besoldungs- oder Verwendungsgruppe sowie
+- 3. des Abschlusses eines Studiums, mit dem das Erfordernis der Hochschulbildung gemäß Z 1.12 („Master-Studium“) oder Z 1.12a („Bachelor-Studium“) der Anlage 1 zum BDG 1979 erfüllt wird, wenn die Beamtin oder der Beamte in diesem Zeitpunkt bereits einer akademischen Besoldungs- oder Verwendungsgruppe angehört,
+nach Maßgabe der Abs. 2 bis 5 zu bemessen. Überstellung ist die Ernennung zur Beamtin oder zum Beamten einer anderen Besoldungs- oder Verwendungsgruppe.
+(2) Ein Vorbildungsausgleich ist nur dann zu bemessen, wenn die Beamtin oder der Beamte einer akademischen Besoldungs- oder Verwendungsgruppe angehört. Ein bereits bemessener Vorbildungsausgleich entfällt mit der Überstellung in eine nicht akademische Besoldungs- oder Verwendungsgruppe. Akademische Besoldungs- bzw. Verwendungsgruppen sind
 - 1. im Master-Bereich
-  - a) im allgemeinen Verwaltungsdienst die Verwendungsgruppe A 1 und die Prokuraturanwältinnen und –anwälte,
-  - b) im militärischen Dienst die Verwendungsgruppen MBO 1 und MZO 1,
+  - a) im allgemeinen Verwaltungsdienst die Verwendungsgruppe A 1, wenn das Erfordernis der Hochschulbildung nicht ausschließlich durch ein Bachelor-Studium erfüllt wird, sowie die Prokuraturanwältinnen und Prokuraturanwälte,
+  - b) im militärischen Dienst die Verwendungsgruppen M BO 1 und M ZO 1,
   - c) bei den Lehrpersonen die Verwendungsgruppen L PH und L 1,
   - d) bei den Hochschullehrpersonen die Verwendungsgruppen PH 1 und PH 2,
   - e) Universitätsassistentinnen und Universitätsassistenten sowie Universitätsdozentinnen und Universitätsdozenten,
   - f) Richteramtsanwärterinnen und Richteramtsanwärter, Richterinnen und Richter sowie Staatsanwältinnen und Staatsanwälte,
   - g) im Post- und Fernmeldewesen die Verwendungsgruppe PT 1,
   - h) in der Post- und Fernmeldehoheitsverwaltung die Gehaltsgruppe PF 1 und
-  - i) bei Bundesbediensteten der Dienstklassen die Verwendungsgruppe A und H1, und
+  - i) bei Bundesbediensteten der Dienstklassen die Verwendungsgruppen A und H1, und
 - 2. im Bachelor-Bereich
-  - a) bei den Lehrpersonen die Verwendungsgruppen L 2a 1 und L 2a 2,
-  - b) im militärischen Dienst die Verwendungsgruppen M BO 2 und M ZO 2,
-  - c) bei den Hochschullehrpersonen die Verwendungsgruppe PH 3 und
-  - d) im Krankenpflegedienst die Verwendungsgruppen K 1 und K 2.
-(3) Die Übernahme in das öffentlich-rechtliche Dienstverhältnis aus einem vertraglichen Dienstverhältnis ist einer Überstellung gleichzuhalten. Die Bestimmungen über die Zuordnung der Entlohnungsgruppen zum akademischen Bereich nach § 15 VBG sind sinngemäß anzuwenden.
-(4) Schließt die Beamtin oder der Beamte ein Studium gemäß Z 1.12 oder Z 1.12a der Anlage 1 zum BDG 1979 nach dem Zeitpunkt des erstmaligen Eintritts in ein Bundesdienstverhältnis ab und
-- 1. wird sie oder er anschließend von einer nicht akademischen Verwendungsgruppe in eine akademische überstellt oder
-- 2. befindet sie oder er sich im Zeitpunkt des Abschlusses bereits in einer akademischen Verwendungsgruppe,
-erfolgt ein Vorbildungsausgleich im Ausmaß von fünf Jahren im Master-Bereich und drei Jahren im Bachelor-Bereich. Schließt jedoch eine Beamtin oder ein Beamter des Master-Bereichs gemäß Z 2 das Master-Studium gemäß Z 1.12 der Anlage 1 zum BDG 1979 ab oder schließt eine Beamtin oder ein Beamter des Bachelor-Bereichs ein solches Studium ab und wird anschließend in den Master-Bereich überstellt, so beträgt der Vorbildungsausgleich nur zwei Jahre, wenn zuvor auch ein Bachelor-Studium nach Z 1.12a der Anlage 1 zum BDG 1979 abgeschlossen wurde. Dieser Vorbildungsausgleich reduziert sich auf nur ein Jahr, wenn das zuvor abgeschlossene Bachelor-Studium zumindest 240-ECTS-Anrechnungspunkte umfasst. In all diesen Fällen ist das Ausmaß des Vorbildungsausgleichs mit dem Besoldungsdienstalter im Zeitpunkt des Studienabschlusses begrenzt.
-(4a) Abweichend von Abs. 4 beträgt der Vorbildungsausgleich für die Verwendungsgruppe A 1 nur drei Jahre, wenn der Beamtin oder dem Beamten nach dem Studienabschluss ein Gehalt nach § 28 Abs. 3 („A 1 Bachelor“) gebührt. Schließt eine solche Beamtin oder ein solcher Beamter ein Studium gemäß Z 1.12 der Anlage 1 zum BDG 1979 ab und gebührt ihr oder ihm in Folge das Gehalt nach § 28 Abs. 1, so erhöht sich der Vorbildungsausgleich auf insgesamt fünf Jahre.
-(5) Solange die Beamtin oder der Beamte einer akademischen Verwendungsgruppe keine Hochschulbildung gemäß Z 1.12 oder Z 1.12a der Anlage 1 zum BDG 1979 aufweist, ist bei ihrem oder seinem Besoldungsdienstalter ein Vorbildungsausgleich im Ausmaß von drei Jahren in Abzug zu bringen. Zusätzlich ist im Master-Bereich mit Ausnahme der Verwendungsgruppe A 1, solange die Beamtin oder der Beamte keine Hochschulbildung oder eine Hochschulbildung ausschließlich gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweist, ein Vorbildungsausgleich im Ausmaß
-- 1. von einem Jahr, wenn das abgeschlossene Bachelor-Studium zumindest 240 ECTS-Anrechnungspunkten umfasst, oder
-- 2. von zwei Jahren in den übrigen Fällen
-beim Besoldungsdienstalter in Abzug zu bringen.
-(6) Wird die Beamtin oder der Beamte in eine niedrigere Verwendungsgruppe überstellt, so ändern sich ihr oder sein Besoldungsdienstalter und ihr oder sein Vorrückungstermin nur insoweit, als die Voraussetzungen für einen Vorbildungsausgleich nach Abs. 5 nach der Überstellung nicht mehr gegeben sind oder eine Verbesserung nach Abs. 7 zu erfolgen hat.
-(7) Wurde bei einer Beamtin oder einem Beamten nach Abs. 4 ein Vorbildungsausgleich in Abzug gebracht und wird sie oder er später in eine nicht akademische Verwendungsgruppe überstellt, ist ihr oder sein Besoldungsdienstalter um die zuvor nach Abs. 4 in Abzug gebrachten Zeiten zu verbessern.
-(Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 65/2015)
+  - a) im allgemeinen Verwaltungsdienst die Verwendungsgruppe A 1, wenn das Erfordernis der Hochschulbildung lediglich durch ein Bachelor-Studium erfüllt wird,
+  - b) bei den Lehrpersonen die Verwendungsgruppen L 2a 1 und L 2a 2,
+  - c) im militärischen Dienst die Verwendungsgruppen M BO 2 und M ZO 2,
+  - d) bei den Hochschullehrpersonen die Verwendungsgruppe PH 3 und
+  - e) im Krankenpflegedienst die Verwendungsgruppen K 1 und K 2.
+(3) Der Vorbildungsausgleich ist anlässlich eines Ereignisses nach Abs. 1 Z 1 bis 3 jedes Mal vollständig neu zu bemessen. Die Bemessung erfolgt durch Ermittlung des individuellen Vorbildungsausgleichs nach Abs. 4 und des festen Vorbildungsausgleichs nach Abs. 5, wobei deren Gesamtausmaß den Vorbildungsausgleich bildet. Der Vorbildungsausgleich ist im Master-Bereich mit insgesamt höchstens fünf Jahren und im Bachelor-Bereich mit insgesamt höchstens drei Jahren begrenzt. In der Verwendungsgruppe A 1 ist zusätzlich zum allgemeinen Vorbildungsausgleich nach Abs. 4 und Abs. 5 ein allfälliger besonderer Vorbildungsausgleich gemäß § 40 zu berücksichtigen, das Höchstausmaß des Vorbildungsausgleichs erhöht sich in diesem Fall von fünf auf sieben Jahre.
+(4) Vom individuellen Vorbildungsausgleich umfasst sind alle angerechneten Vordienstzeiten sowie alle für die Vorrückung wirksamen Dienstzeiten der Beamtin oder des Beamten, die zwischen dem im Jahr der Studienzulassung liegenden 1. Oktober bei Studienbeginn in einem Wintersemester oder dem 1. März bei Studienbeginn in einem Sommersemester und dem Tag der Beurteilung der letzten Prüfung, Lehrveranstaltung oder wissenschaftlichen Arbeit des Studiums liegen. Die Ermittlung erfolgt für das abgeschlossene Bachelor-Studium und für das abgeschlossene Master-Studium (Abs. 1 Z 3) jeweils gesondert. Studien, die im Hinblick auf das Erfordernis der Hochschulbildung gemäß Z 1.12 und Z 1.12a der Anlage 1 zum BDG 1979 für die Verwendung der Beamtin oder des Beamten nicht von Bedeutung sind, sowie weitere nach dem erstmaligen Abschluss des Bachelor-Studiums oder des Master-Studiums abgeschlossene vergleichbare Studien nach Abs. 1 Z 3 bleiben dabei außer Betracht. Das Gesamtausmaß der für jedes Studium ermittelten in Abzug zu bringenden Zeiten bildet insgesamt den individuellen Vorbildungsausgleich. Vergleichbare Studien an unterschiedlichen Hochschulen sind als einheitliche Studienzeit zu behandeln, sie beginnen mit der ersten Zulassung zum ersten Studium und enden mit dem ersten Abschluss. Zeiten einer Unterbrechung des Studiums ohne aufrechte Zulassung bleiben außer Betracht. Der individuelle Vorbildungsausgleich ist begrenzt
+- 1. für das Bachelor-Studium im Bachelor-Bereich mit drei Jahren,
+- 2. für das Bachelor-Studium im Master-Bereich mit
+  - a) vier Jahren, wenn das abgeschlossene Bachelor-Studium zumindest 240 ECTS-Anrechnungspunkte umfasst,
+  - b) drei Jahren, wenn das abgeschlossene Bachelor-Studium weniger als 240 ECTS-Anrechnungspunkte umfasst,
+- 3. für das Master-Studium im Master-Bereich mit
+  - a) fünf Jahren, wenn ein Diplomstudium oder ein vergleichbares anerkanntes ausländisches Studium abgeschlossen wurde,
+  - b) zwei Jahren, wenn ein Master-Studium und zuvor ein Bachelor-Studium mit weniger als 240 ECTS-Anrechnungspunkten abgeschlossen wurden,
+  - c) einem Jahr, wenn ein Master-Studium und zuvor ein Bachelor-Studium mit zumindest 240 ECTS-Anrechnungspunkten abgeschlossen wurden.
+(5) Ein fester Vorbildungsausgleich ist bei einer Beamtin oder einem Beamten einer akademischen Verwendungs- oder Besoldungsgruppe in Abzug zu bringen, wenn sie oder er kein Studium gemäß Z 1.12 oder Z 1.12a der Anlage 1 zum BDG 1979 oder im Master-Bereich ausschließlich das Bachelor-Studium gemäß Z 1.12a der Anlage 1 zum BDG 1979 abgeschlossen hat. Dieser feste Vorbildungsausgleich beträgt
+- 1. im Master-Bereich, wenn die Beamtin oder der Beamte kein Master-Studium abgeschlossen hat,
+  - a) ein Jahr, wenn sie oder er zumindest ein Bachelor-Studium mit zumindest 240 ECTS-Anrechnungspunkten abgeschlossen hat,
+  - b) zwei Jahre, wenn sie oder er zumindest ein Bachelor-Studium mit weniger als 240 ECTS-Anrechnungspunkten abgeschlossen hat, und
+  - c) fünf Jahre, wenn sie oder er auch kein Bachelor-Studium abgeschlossen hat,
+- 2. im Bachelor-Bereich drei Jahre, wenn die Beamtin oder der Beamte kein Bachelor-Studium abgeschlossen hat.
+(6) Die Bemessung des Vorbildungsausgleichs kann gemeinsam mit der Feststellung der Dauer der anrechenbaren Vordienstzeiten erfolgen, diesfalls ist das Ausmaß des Vorbildungsausgleichs bescheidmäßig gesondert auszuweisen. Wurde das Ausmaß des Vorbildungsausgleichs nicht gesondert ausgewiesen oder ist dieser nachträglich nach Abs. 1 Z 2 oder 3 neu zu bemessen, hat die Bemessung durch gesonderten Bescheid zu erfolgen.
 
 ## § 12b
 <!-- {"label":"§ 12b","id":"NOR40137655","since":"2012-07-01","amended_by":"BGBl. I Nr. 35/2012"} -->
@@ -1789,22 +1798,19 @@ Für Lehrveranstaltungsstunden, mit denen kein ganzzahliges Vielfaches von 32 er
 (3) § 10 Abs. 1 Z 1 und § 10 Abs. 3 sind auf Lehrer mit der Abweichung anzuwenden, daß an die Stelle des Kalenderjahres das Schuljahr tritt. Als Schuljahr gilt der Zeitraum vom 1. September bis zum 31. August.
 
 ## § 55a
-<!-- {"label":"§ 55a","id":"NOR40179021","since":"2015-02-12","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 55a","id":"NOR40206492","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Überstellung**
-§ 55a. (1) Bei der Überstellung einer Lehrperson der Verwendungsgruppe L 2a 2 oder L 2a 1 in die Verwendungsgruppe L 1 ist abweichend von den Bestimmungen über den Vorbildungsausgleich nach § 12a Abs. 4 zusätzlich zu einem allenfalls bereits in Abzug gebrachten Vorbildungsausgleich folgender Vorbildungsausgleich in Abzug zu bringen:
+§ 55a. (1) Bei der Überstellung einer Lehrperson der Verwendungsgruppe L 2a 2 oder L 2a 1 in die Verwendungsgruppe L 1 ist abweichend von den Bestimmungen über den Vorbildungsausgleich nach § 12a zusätzlich zu einem allenfalls bereits in Abzug gebrachten Vorbildungsausgleich folgender Vorbildungsausgleich in Abzug zu bringen:
 - 1. vier Jahre, wenn das Ernennungserfordernis lediglich nach Z 23.3 Abs. 2 lit. a oder Z 23.6 Abs. 2 der Anlage 1 zum BDG 1979 erfüllt wird, oder wenn das Ernennungserfordernis der Z 23.2 der Anlage 1 zum BDG 1979 lediglich durch Erwerb zweier Bachelorgrade erfüllt wird, oder
 - 2. zwei Jahre in allen anderen Fällen.
 (2) Bei der erstmaligen Ernennung in die Verwendungsgruppe L 2a 2 oder anlässlich einer Überstellung in diese Verwendungsgruppe gelten Lehrpersonen, die
 - 1. einen Bachelor of Education im Ausmaß von 180 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 – HG, BGBl. I Nr. 30/2006, erworben haben, oder
 - 2. ein Diplom einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Pädagogischen, Berufspädagogischen, Land- und forstwirtschaftlichen berufspädagogischen oder Religionspädagogischen Akademie gemäß Akademien-Studiengesetz 1999 – AStG, BGBl. I Nr. 94/1999, erworben haben, oder
 - 3. die in Z 24 der Anlage 1 zum BDG 1979 normierten Erfordernisse erfüllen,
-bei der Anwendung des § 12a Abs. 4 und 5 als Beamtinnen und Beamte, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen.
+bei der Anwendung des § 12a als Beamtinnen und Beamte, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen.
 (3) Bei der erstmaligen Ernennung in die Verwendungsgruppe L 2a 1 oder anlässlich einer Überstellung in diese Verwendungsgruppe ist abweichend von den Bestimmungen über den Vorbildungsausgleich nach § 12a Abs. 4 und 5 kein Vorbildungsausgleich in Abzug zu bringen, wenn das Ernennungserfordernis gemäß Z 25.1. Abs. 3 oder 4 der Anlage 1 zum BDG 1979 erfüllt wird. In allen anderen Fällen ist ein Vorbildungsausgleich von drei Jahren in Abzug zu bringen.
-(4) Der im Verlauf des Dienstverhältnisses nach den Abs. 1 bis 3 in Abzug gebrachte Vorbildungsausgleich darf
-- 1. in den Verwendungsgruppen L 2a 2 und L 2a 1 insgesamt das Ausmaß von drei Jahren sowie
-- 2. in der Verwendungsgruppe L 1 insgesamt das Ausmaß von fünf Jahren
-nicht überschreiten.
+(Anm.: Abs. 4 aufgehoben durch Art. 2 Z 15, BGBl. I Nr. 60/2018)
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40200033","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
@@ -2128,6 +2134,14 @@ der Dienstzulage, die dem Lehrer gemäß § 57 gebühren würde, wenn er Leiter 
 <!-- {"label":"§ 59d","id":"NOR40072608","since":"2007-10-01","amended_by":"BGBl. I Nr. 165/2005"} -->
 
 § 59d. Die Dienstzulagen nach den §§ 57 bis 59c, 71 und 71a und die Ergänzungszulagen nach § 58 Abs. 8 sind ruhegenussfähig.
+
+## § 59e
+<!-- {"label":"§ 59e","id":"NOR40206497","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+
+**Differenzzulagen**
+§ 59e. Bei der Ermittlung der Höhe von Dienstzulagen, für deren Bemessung die Differenz zwischen dem Gehalt der Verwendungsgruppe L 2a 2 zum Gehalt maßgebend ist, das im Falle der Überstellung in die Verwendungsgruppe L 1 gebühren würde, beträgt der beim Besoldungsdienstalter in Abzug zu bringende Vorbildungsausgleich abweichend von § 12a
+- 1. zwei Jahre, wenn die Beamtin oder der Beamte das Erfordernis der abgeschlossenen Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 erfüllt, und
+- 2. vier Jahre in allen anderen Fällen.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40206498","since":"2018-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
@@ -2635,12 +2649,6 @@ Es gebührt die jeweils höchste Funktionsstufe, zumindest aber die Funktionsstu
   - b) im Bundesdienst außerhalb dieser Besoldungsgruppe in einer Verwendung zurückgelegt worden sind, die der Funktionsgruppe des Beamten oder einer höheren Funktionsgruppe zuzuordnen wäre.
 (4) Durch das Fixgehalt gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 13,65% des Fixgehaltes gelten als Abgeltung für zeitliche Mehrleistungen.
 (5) Wird ein Beamter der Funktionsgruppe 12 der Verwendungsgruppe E 1 auf eine andere Planstelle ernannt oder übergeleitet, so kommt für ihn eine allfällige Ergänzungszulage nach § 12b nicht in Betracht.
-
-## § 74b
-<!-- {"label":"§ 74b","id":"NOR40038894","since":"2002-12-31"} -->
-
-**Ruhegenussfähigkeit des Fixgehaltes**
-§ 74b. § 32 in der am 31. 12. 2002 geltenden Fassung ist mit der Maßgabe anzuwenden, dass an die Stelle der in § 32 Abs. 2 angeführten Funktionsgruppe 5 der Verwendungsgruppe A 1 die Funktionsgruppe 8 der Verwendungsgruppe E 1 tritt.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40206505","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
@@ -4940,11 +4948,11 @@ wirksam sind.
   - b) in der Gehaltsstufe 21 statt dem in der Tabelle angeführten Betrag 2 682,9 € beträgt.
 
 ## § 139
-<!-- {"label":"§ 139","id":"NOR40172432","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 139","id":"NOR40206515","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Dienstalterszulage, Verwendungszulage und Verwendungsabgeltung**
 § 139. Es sind anzuwenden:
-- 1. § 119 Einleitung und Z 1 auf die Wachebeamtinnen und Wachebeamten der Verwendungsgruppen W 1 und W 2,
+- 1. § 119 Abs. 1 Einleitung und Z 1 auf die Wachebeamtinnen und Wachebeamten der Verwendungsgruppen W 1 und W 2,
 - 2. § 121 und § 122 auf Wachebeamtinnen und Wachebeamte aller Verwendungsgruppen.
 
 ## § 140
@@ -5760,7 +5768,7 @@ mit 1. Jänner 2018 um 2,33 v.H. und werden sodann kaufmännisch auf ganze Cent 
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40215738","since":"2018-05-18","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 175","id":"NOR40215737","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
