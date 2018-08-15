@@ -160,11 +160,12 @@ language_status: "official"
 § 14. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40195281","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 15","id":"NOR40205308","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Inkrafttreten**
 § 15. (1) § 2 Abs. 2 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 tritt mit 1. Jänner 2017 in Kraft.
 (2) § 1 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 3. Jänner 2018 in Kraft.
+(3) § 1 Abs. 1, § 2 Abs. 4 und Abs. 8, § 3 Abs. 2 erster Satz, § 5 Abs. 2 erster Satz, § 5 Abs.3, § 8 Abs. 1 Z 1 (Anm.: richtig wäre: § 8 Abs. 1) und § 9 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 treten mit 25. Mai 2018 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195279","since":"2017-07-27"} -->
