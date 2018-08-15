@@ -838,7 +838,7 @@ in österreichisches Recht umgesetzt.
 Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40203845","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 68a","id":"NOR40204982","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 § 68a. (1) § 2, § 3 Abs. 1 bis 6, § 3a Abs. 2 und 3, § 4, § 17b Abs. 2, § 20 Abs. 2, § 22 Abs. 2 und § 38 in der Fassung des Bundesgesetzes BGBl. Nr. 96/1993 treten mit Inkrafttreten des EWR-Abkommens *) für Österreich in Kraft. § 8 Abs. 2 und Abs. 5a sowie § 36 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2002 treten einen Monat nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 33/2002 folgenden Monatsersten in Kraft.
 § 36 Abs. 3 tritt zum gleichen Zeitpunkt außer Kraft.
@@ -852,6 +852,7 @@ Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 (8) Als Nachfolger im Sinne des § 29 Abs. 1a gilt ein Arzt für Allgemeinmedizin, der die Planstelle eines Arztes für Allgemeinmedizin mit Hausapothekenbewilligung nach dem 30. April 2015 angetreten hat.
 (9) § 8 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2017 tritt mit. 1. Jänner 2018 in Kraft. Verordnungen der Bezirksverwaltungsbehörden gemäß § 8 unter Berücksichtigung des § 8 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2017 können bereits vor diesem Zeitpunkt erlassen werden, sie sind frühestens mit 1. Jänner 2018 in Kraft zu setzen.
 (10) § 6a samt Überschrift und § 31 Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+(11) § 3 Abs. 1 Z 4 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 59/2018 tritt mit 1. Juli 2018 in Kraft.
 ___________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
