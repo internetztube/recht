@@ -13,7 +13,7 @@ language_status: "official"
 # Bundes-Gleichbehandlungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40126070","since":"2011-03-01","amended_by":"BGBl. I Nr. 6/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40205685","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **I. Teil**
 **Gleichbehandlung**
@@ -24,20 +24,20 @@ language_status: "official"
 - 3. Lehrlinge des Bundes,
 - 4. Teilnehmerinnen und Teilnehmer am Verwaltungspraktikum nach Abschnitt Ia des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86,
 - 5. Personen im Ausbildungsdienst und
-- 6. Personen, die sich um Aufnahme in ein solches Dienst- oder Ausbildungsverhältnis zum Bund bewerben.
+- 6. Personen, die sich um Aufnahme in ein Dienst- oder Ausbildungsverhältnis zum Bund bewerben oder sich in einem Ausbildungsverhältnis befinden.
 (2) Das 1. bis 3. Hauptstück des I. Teiles dieses Bundesgesetzes sind auf die Besetzung von Planstellen für Verwendungen nicht anzuwenden, für die ein bestimmtes Geschlecht oder ein bestimmtes Merkmal unverzichtbare Voraussetzung für die Ausübung der vorgesehenen Tätigkeit darstellt.
 (3) Der II. Teil dieses Bundesgesetzes gilt nur für die Dienststellen des Bundes, der 5. Abschnitt des II. Teiles nur für die im Inland gelegenen Dienststellen des Bundes.
 (4) § 5 Z 3 dieses Bundesgesetzes ist auf eingetragene Partnerinnen und Partner von Bewerberinnen oder Bewerbern nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40159864","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40205686","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Dienststellen im Sinne dieses Bundesgesetzes sind die Behörden, Ämter und anderen Verwaltungsstellen sowie die Anstalten und Betriebe des Bundes, die nach ihrem organisatorischen Aufbau eine verwaltungs- oder betriebstechnische Einheit darstellen.
 (2) Zentralstellen im Sinne dieses Bundesgesetzes sind das Bundeskanzleramt, die übrigen Bundesministerien sowie jene Dienststellen, die keinem Bundesministerium nachgeordnet sind.
 (3) Ressorts im Sinne dieses Bundesgesetzes sind die Zentralstellen mit den ihnen nachgeordneten Dienststellen und die Dienststellen, die keinem Bundesministerium nachgeordnet sind.
 (4) Vertreterin oder Vertreter des Dienstgebers im Sinne dieses Bundesgesetzes ist jede Bundesministerin, jeder Bundesminister, jede Dienststellenleiterin, jeder Dienststellenleiter, jede und jeder Vorgesetzte sowie jede und jeder Bedienstete, soweit die betreffende Person auf Seiten des Dienstgebers maßgebenden Einfluss auf Personalangelegenheiten oder Regelungen gegenüber den Bediensteten hat.
-(5) Dienstnehmerin oder Dienstnehmer im Sinne dieses Bundesgesetzes sind Bedienstete, Personen mit einem freien Dienstvertrag zum Bund, Lehrlinge des Bundes, Teilnehmerinnen und Teilnehmer am Verwaltungspraktikum nach Abschnitt Ia des Vertragsbedienstetengesetzes 1948 Personen in einer Gerichtspraxis nach dem Rechtspraktikantengesetz, BGBl. Nr. 644/1987, sowie Frauen im Ausbildungsdienst.
+(5) Dienstnehmerin oder Dienstnehmer im Sinne dieses Bundesgesetzes sind die in § 1 Abs. 1 genannten Personen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40052814","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
@@ -243,12 +243,12 @@ im Wirkungsbereich der jeweiligen Dienstbehörde 50% beträgt. § 11 Abs. 2 zwei
 § 12a. Die Bundesregierung hat dem Nationalrat bis zum 1. Oktober jedes zweiten Jahres unter Bedachtnahme auf die Berichte nach § 12 einen umfassenden Bericht über den Stand der Verwirklichung des 1. Hauptstückes des I. Teiles dieses Bundesgesetzes (Gleichbehandlungsbericht) vorzulegen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40052831","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 13","id":"NOR40205689","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **2. Hauptstück**
 **Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung (Antidiskriminierung)**
 **Gleichbehandlungsgebote im Zusammenhang mit einem Dienst- oder Ausbildungsverhältnis**
-§ 13. (1) Auf Grund der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung darf im Zusammenhang mit einem Dienst- oder Ausbildungsverhältnis gemäß § 1 Abs. 1 niemand unmittelbar oder mittelbar diskriminiert werden, insbesondere nicht
+§ 13. (1) Auf Grund der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung – insbesondere unter Bedachtnahme auf den Familienstand oder den Umstand, ob jemand Kinder hat – darf im Zusammenhang mit einem Dienst- oder Ausbildungsverhältnis gemäß § 1 Abs. 1 niemand unmittelbar oder mittelbar diskriminiert werden, insbesondere nicht
 - 1. bei der Begründung des Dienst- oder Ausbildungsverhältnisses,
 - 2. bei der Festsetzung des Entgelts,
 - 3. bei der Gewährung freiwilliger Sozialleistungen, die kein Entgelt darstellen,
@@ -408,7 +408,7 @@ zwischen dem Monatsbezug, den die Beamtin oder der Beamte bei erfolgter Betrauun
 § 19b. Die Höhe der Entschädigung für die erlittene persönliche Beeinträchtigung ist so zu bemessen, dass dadurch die Beeinträchtigung tatsächlich und wirksam ausgeglichen wird und die Entschädigung der erlittenen Beeinträchtigung angemessen ist sowie solche Diskriminierungen verhindert.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40159865","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 20","id":"NOR40205691","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **2. Abschnitt**
 **Geltendmachung von Ansprüchen**
@@ -420,7 +420,7 @@ zwischen dem Monatsbezug, den die Beamtin oder der Beamte bei erfolgter Betrauun
 (4) Der Antrag auf Erklärung der Rechtsunwirksamkeit der Kündigung und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung einer provisorischen Beamtin oder eines provisorischen Beamten gemäß § 18c Abs. 1 oder § 20b ist binnen 14 Tagen bei der für sie oder ihn zuständigen Dienstbehörde zu stellen. Der Antrag auf Ersatz des Vermögensschadens und auf eine Entschädigung für die erlittene persönliche Beeinträchtigung einer provisorischen Beamtin oder eines provisorischen Beamten gemäß § 18c Abs. 3 ist binnen sechs Monaten bei der für sie oder ihn zuständigen Dienstbehörde zu stellen. Die Frist beginnt mit Ablauf des Tages, an dem die Beamtin oder der Beamte von der Kündigung Kenntnis erlangt hat.
 (5) Die Zuständigkeit der Dienstbehörden in Verfahren über die Geltendmachung von Ersatzansprüchen durch Beamtinnen oder Beamte richtet sich nach dem Dienstrechtsverfahrensgesetz 1984, BGBl. Nr. 29/1984, und den dazu ergangenen Verordnungen.
 (5a) In einem Verfahren wegen Verletzung des Gleichbehandlungsgebotes hat sich die Dienstbehörde oder das Gericht mit einem Gutachten der Bundes-Gleichbehandlungskommission im Einzelfall zu befassen und ein davon abweichendes Ergebnis zu begründen.
-(6) Die Einbringung des Antrages auf Prüfung der Verletzung des Gleichbehandlungsgebotes bei der Gleichbehandlungskommission bewirkt die Hemmung der Fristen nach Abs. 1 bis 4 bis zur Entscheidung der Bundes-Gleichbehandlungskommission.
+(6) Die Einbringung des Antrages auf Prüfung der Verletzung des Gleichbehandlungsgebotes bei der Gleichbehandlungskommission bewirkt die Hemmung der Fristen nach Abs. 1 bis 4 bis zur Entscheidung der Bundes-Gleichbehandlungskommission. Die Zustellung des Gutachtens der Kommission oder einer schriftlichen Verständigung, wonach die Voraussetzungen für die Prüfung einer Verletzung des Gleichbehandlungsgebotes nicht oder nicht mehr vorliegen, beendet die Hemmung der Fristen.
 (7) Ansprüche nach den §§ 17 bis 19, die neben einem in diesem Bundesgesetz erfassten Diskriminierungsgrund auch auf den Diskriminierungsgrund der Behinderung gestützt werden, können bei den ordentlichen Gerichten oder bei Behörden nur nach vorheriger Durchführung eines Schlichtungsverfahrens beim Bundesamt für Soziales und Behindertenwesen geltend gemacht werden. Für die Geltendmachung dieser Ansprüche gelten die §§ 7k bis 7m und 7o des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970.
 
 ## § 20a
@@ -557,7 +557,7 @@ behauptet,
 (10) Der befasste Senat hat Gutachten im Sinne des Abs. 1, sofern keine Rückschlüsse auf Einzelfälle gezogen werden können, im vollen Wortlaut, jedoch in anonymisierter Form, auf der Website des Bundeskanzleramtes kostenlos zu veröffentlichen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40205697","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 24","id":"NOR40205702","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Geschäftsführung der Gleichbehandlungskommission**
 § 24. (1) Die oder der Senatsvorsitzende und im Falle ihrer oder seiner Verhinderung ihre oder seine Stellvertreterin oder ihr oder sein Stellvertreter hat den Senat nach Bedarf einzuberufen.
@@ -851,7 +851,7 @@ tritt.
 § 46. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40202268","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 47","id":"NOR40205701","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Inkrafttreten**
 § 47. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag, § 21 mit 1. März 1993 in Kraft.
@@ -891,6 +891,11 @@ tritt.
 - 2. § 2 Abs. 5, § 20 Abs. 5, 5a und 6 sowie § 20a mit 1. Jänner 2014 .
 (24) Die Änderungen bei § 12 im Inhaltsverzeichnis, die Überschrift zu § 12, § 12 Abs. 1, Abs. 2 zweiter Satz und Abs. 3, § 16b, § 18c Abs. 2, § 20c, § 20d, § 22 Abs. 1, § 22 Abs. 2 Z 1 und 3, § 22 Abs. 4 und 5, § 22b Abs. 2 Z 1 und 3 und Abs. 3, § 23a Abs. 10, § 24 Abs. 6 und 7, § 30 Abs. 2, § 32 Abs. 1 und 4 und § 40 Z 11 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (25) § 12 Abs. 2 und § 25 Abs. 6 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(26) In der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, treten in Kraft:
+- 1. der den § 12 betreffenden Eintrag des Inhaltsverzeichnisses, § 6a Abs. 1 und 3, die Überschrift zu § 12, § 12 Abs. 1 bis 3, § 16b, § 20c, § 20d, § 22 Abs. 1, 2, 4 und 5, § 22b Abs. 2 und 3, § 23a Abs. 10, § 24 Abs. 6 und 7, § 30 Abs. 2, § 32 Abs. 1 und § 40 Z 11, 13 und 14 mit 8. Jänner 2018,
+- 2. § 32 Abs. 4 mit 9. Jänner 2018,
+- 3. § 40 Z 15 mit 1. Jänner 2019,
+- 4. § 1 Abs. 1 Z 6, § 2 Abs. 5, § 13 Abs. 1, § 20 Abs. 6 und § 24 Abs. 8 mit dem der Kundmachung folgenden Tag.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40052880","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
