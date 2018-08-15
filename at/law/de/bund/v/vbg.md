@@ -382,11 +382,15 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 (4) Ergibt sich die Notwendigkeit, einen Vertragsbediensteten des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Vertragsbediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihm für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das er in der höheren Entlohnungsgruppe Anspruch hätte, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40185702","since":"2016-07-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 15","id":"NOR40206085","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Überstellung und Vorbildungsausgleich**
-§ 15. (1) Überstellung ist die Einreihung einer oder eines Vertragsbediensteten in eine andere Entlohnungsgruppe. Das Besoldungsdienstalter einer oder eines Vertragsbediensteten ändert sich anlässlich einer Überstellung nicht. Bei der Überstellung in eine akademische Entlohnungsgruppe sowie bei der erstmaligen Einreihung in eine Entlohnungsgruppe ist jedoch nach Maßgabe der folgenden Bestimmungen ein Vorbildungsausgleich beim Besoldungsdienstalter in Abzug zu bringen, wenn die oder der Vertragsbedienstete die Studien, die zur Erfüllung der mit einem solchen Arbeitsplatz verbundenen Aufgaben üblicherweise benötigt werden, nicht vor Beginn des Dienstverhältnisses abgeschlossen hat.
-(2) Akademische Entlohnungsgruppen sind
+§ 15. (1) Die vor Beginn des Dienstverhältnisses zurückgelegten Studien- und Ausbildungszeiten sind mit dem jeweils für die erste Entlohnungsstufe vorgesehenen Betrag pauschal abgegolten. Hat eine Vertragsbedienstete oder ein Vertragsbediensteter diese Studienzeiten nicht oder nicht vollständig absolviert, so ist als Ausgleich für diese fehlenden Zeiten einer Vorbildung ein entsprechender Zeitraum beim Besoldungsdienstalter in Abzug zu bringen (fester Vorbildungsausgleich). Soweit die bereits pauschal abgegoltenen Studienzeiten der oder des Vertragsbediensteten hinsichtlich ihrer zeitlichen Lage mit den für das Besoldungsdienstalter berücksichtigten Zeiten zusammenfallen, sind diese beim Besoldungsdienstalter in Abzug zu bringen, um eine doppelte Abgeltung ein und desselben Zeitraums zu vermeiden (individueller Vorbildungsausgleich). Der feste und der individuelle Vorbildungsausgleich bilden gemeinsam den Vorbildungsausgleich. Ein Vorbildungsausgleich ist anlässlich
+- 1. der Begründung des Dienstverhältnisses,
+- 2. der Überstellung in eine akademische Entlohnungsgruppe sowie
+- 3. des Abschlusses eines Studiums, mit dem das Erfordernis der Hochschulbildung gemäß Z 1.12 („Master-Studium“) oder Z 1.12a („Bachelor-Studium“) der Anlage 1 zum BDG 1979 erfüllt wird, wenn die oder der Vertragsbedienstete in diesem Zeitpunkt bereits einer akademischen Entlohnungsgruppe angehört,
+nach Maßgabe der Abs. 2 bis 5 zu bemessen. Überstellung ist die Einreihung einer oder eines Vertragsbediensteten in eine andere Entlohnungsgruppe.
+(2) Ein Vorbildungsausgleich ist nur dann zu bemessen, wenn die oder der Vertragsbedienstete einer akademischen Entlohnungsgruppe angehört. Ein bereits bemessener Vorbildungsausgleich entfällt mit der Überstellung in eine nicht akademische Entlohnungsgruppe. Akademische Entlohnungsgruppen sind
 - 1. im Master-Bereich
   - a) im Verwaltungsdienst die Entlohnungsgruppe v1 und die Prokuraturanwältinnen und Prokuraturanwälte im vertraglichen Dienstverhältnis,
   - b) im Entlohnungsschema I die Entlohnungsgruppe a,
@@ -399,17 +403,23 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
   - a) bei den Vertragsbediensteten im Lehramt die Entlohnungsgruppen l 2a 1 und l 2a 2,
   - b) im Krankenpflegedienst die Entlohnungsgruppen k 1 und k 2,
   - c) bei den Vertragshochschullehrpersonen die Entlohnungsgruppe ph 3.
-(3) Anlässlich einer weiteren Überstellung ist derselbe Vorbildungsausgleich nicht mehrfach beim Besoldungsdienstalter in Abzug zu bringen.
-(4) Schließt die oder der Vertragsbedienstete das Studium gemäß Z 1.12 oder Z 1.12a der Anlage 1 zum BDG 1979 nach dem Zeitpunkt des erstmaligen Eintritts in ein Bundesdienstverhältnis ab und
-- 1. wird sie oder er anschließend von einer nicht akademischen Entlohnungsgruppe in eine akademische überstellt oder
-- 2. befindet sie oder er sich im Zeitpunkt des Abschlusses bereits in einer akademischen Entlohnungsgruppe,
-erfolgt ein Vorbildungsausgleich im Ausmaß von fünf Jahren im Master-Bereich und drei Jahren im Bachelor-Bereich. Schließt jedoch eine Vertragsbedienstete oder ein Vertragsbediensteter des Master-Bereichs gemäß Z 2 das Master-Studium gemäß Z 1.12 der Anlage 1 zum BDG 1979 ab oder schließt eine Vertragsbedienstete oder ein Vertragsbediensteter des Bachelor-Bereichs ein solches Studium ab und wird anschließend in den Master-Bereich überstellt, so beträgt der Vorbildungsausgleich nur zwei Jahre, wenn zuvor auch ein Bachelor-Studium nach Z 1.12a der Anlage 1 zum BDG 1979 abgeschlossen wurde. Dieser Vorbildungsausgleich reduziert sich auf nur ein Jahr, wenn das zuvor abgeschlossene Bachelor-Studium zumindest 240-ECTS-Anrechnungspunkte umfasst. In all diesen Fällen ist das Ausmaß des Vorbildungsausgleichs mit dem Besoldungsdienstalter im Zeitpunkt des Studienabschlusses begrenzt.
-(5) Solange die oder der Vertragsbedienstete einer akademischen Entlohnungsgruppe keine Hochschulbildung gemäß Z1.12 oder Z 1.12a der Anlage 1 zum BDG 1979 aufweist, ist bei ihrem oder seinem Besoldungsdienstalter ein Vorbildungsausgleich im Ausmaß von drei Jahren in Abzug zu bringen. Zusätzlich ist im Master-Bereich, solange die oder der Vertragsbedienstete keine Hochschulbildung oder eine Hochschulbildung ausschließlich gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweist, ein Vorbildungsausgleich im Ausmaß von
-- 1. einem Jahr, wenn das abgeschlossene Bachelor-Studium zumindest 240 ECTS-Anrechnungspunkte umfasst, oder
-- 2. von zwei Jahren in den übrigen Fällen
-beim Besoldungsdienstalter in Abzug zu bringen.
-(6) Wird die oder der Vertragsbedienstete in eine niedrigere Entlohnungsgruppe überstellt, so ändern sich ihr oder sein Besoldungsdienstalter und ihr oder sein Vorrückungstermin nur insoweit, als die Voraussetzungen für einen Vorbildungsausgleich nach Abs. 5 nach der Überstellung nicht mehr gegeben sind oder eine Verbesserung nach Abs. 7 zu erfolgen hat.
-(7) Wurde bei einer oder einem Vertragsbediensteten nach Abs. 4 ein Vorbildungsausgleich in Abzug gebracht und wird sie oder er später in eine nicht akademische Entlohnungsgruppe überstellt, ist ihr oder sein Besoldungsdienstalter um die zuvor nach Abs. 4 in Abzug gebrachten Zeiten zu verbessern.
+(3) Der Vorbildungsausgleich ist anlässlich eines Ereignisses nach Abs. 1 Z 1 bis 3 jedes Mal vollständig neu zu bemessen. Die Bemessung erfolgt durch Ermittlung des individuellen Vorbildungsausgleichs nach Abs. 4 und des festen Vorbildungsausgleichs nach Abs. 5, wobei deren Gesamtausmaß den Vorbildungsausgleich bildet. Der Vorbildungsausgleich ist im Master-Bereich mit insgesamt höchstens fünf Jahren und im Bachelor-Bereich mit insgesamt höchstens drei Jahren begrenzt. In der Entlohnungsgruppe v1 ist zusätzlich zum allgemeinen Vorbildungsausgleich nach Abs. 4 und Abs. 5 ein allfälliger besonderer Vorbildungsausgleich gemäß § 77 zu berücksichtigen, das Höchstausmaß des Vorbildungsausgleichs erhöht sich in diesem Fall von fünf auf sieben Jahre.
+(4) Vom individuellen Vorbildungsausgleich umfasst sind alle angerechneten Vordienstzeiten sowie alle für die Vorrückung wirksamen Dienstzeiten der oder des Vertragsbediensteten, die zwischen dem im Jahr der Studienzulassung liegenden 1. Oktober bei Studienbeginn in einem Wintersemester oder dem 1. März bei Studienbeginn in einem Sommersemester und dem Tag der Beurteilung der letzten Prüfung, Lehrveranstaltung oder wissenschaftlichen Arbeit des Studiums liegen. Die Ermittlung erfolgt für das abgeschlossene Bachelor-Studium und für das abgeschlossene Master-Studium (Abs. 1 Z 3) jeweils gesondert. Studien, die im Hinblick auf das Erfordernis der Hochschulbildung gemäß Z 1.12 und Z 1.12a der Anlage 1 zum BDG 1979 für die Verwendung der Beamtin oder des Beamten nicht von Bedeutung sind, sowie weitere nach dem erstmaligen Abschluss des Bachelor-Studiums oder des Master-Studiums abgeschlossene vergleichbare Studien nach Abs. 1 Z 3 bleiben dabei außer Betracht. Das Gesamtausmaß der für jedes Studium ermittelten in Abzug zu bringenden Zeiten bildet insgesamt den individuellen Vorbildungsausgleich. Vergleichbare Studien an unterschiedlichen Hochschulen sind als einheitliche Studienzeit zu behandeln, sie beginnen mit der ersten Zulassung zum ersten Studium und enden mit dem ersten Abschluss. Zeiten einer Unterbrechung des Studiums ohne aufrechte Zulassung bleiben außer Betracht. Der individuelle Vorbildungsausgleich ist begrenzt
+- 1. für das Bachelor-Studium im Bachelor-Bereich mit drei Jahren,
+- 2. für das Bachelor-Studium im Master-Bereich mit
+  - a) vier Jahren, wenn das abgeschlossene Bachelor-Studium zumindest 240 ECTS-Anrechnungspunkte umfasst,
+  - b) drei Jahren, wenn das abgeschlossene Bachelor-Studium weniger als 240 ECTS-Anrechnungspunkte umfasst,
+- 3. für das Master-Studium im Master-Bereich mit
+  - a) fünf Jahren, wenn ein Diplomstudium oder ein vergleichbares anerkanntes ausländisches Studium abgeschlossen wurde,
+  - b) zwei Jahren, wenn ein Master-Studium und zuvor ein Bachelor-Studium mit weniger als 240 ECTS-Anrechnungspunkten abgeschlossen wurden,
+  - c) einem Jahr, wenn ein Master-Studium und zuvor ein Bachelor-Studium mit zumindest 240 ECTS-Anrechnungspunkten abgeschlossen wurden.
+(5) Ein fester Vorbildungsausgleich ist bei einer oder einem Vertragsbediensteten einer akademischen Entlohnungsgruppe in Abzug zu bringen, wenn sie oder er kein Studium gemäß Z 1.12 oder Z 1.12a der Anlage 1 zum BDG 1979 oder im Master-Bereich ausschließlich das Bachelor-Studium gemäß Z 1.12a der Anlage 1 zum BDG 1979 abgeschlossen hat. Dieser feste Vorbildungsausgleich beträgt
+- 1. im Master-Bereich, wenn die oder der Vertragsbedienstete kein Master-Studium abgeschlossen hat,
+  - a) ein Jahr, wenn sie oder er zumindest ein Bachelor-Studium mit zumindest 240 ECTS-Anrechnungspunkten abgeschlossen hat,
+  - b) zwei Jahre, wenn sie oder er zumindest ein Bachelor-Studium mit weniger als 240 ECTS-Anrechnungspunkten abgeschlossen hat, und
+  - c) fünf Jahre, wenn sie oder er auch kein Bachelor-Studium abgeschlossen hat,
+- 2. im Bachelor-Bereich drei Jahre, wenn die oder der Vertragsbedienstete kein Bachelor-Studium abgeschlossen hat.
+(6) Die Bemessung des Vorbildungsausgleichs kann gemeinsam mit der Feststellung der Dauer der anrechenbaren Vordienstzeiten erfolgen, diesfalls ist das Ausmaß des Vorbildungsausgleichs gesondert mitzuteilen. Bei einem Ereignis nach Abs. 1 Z 2 oder 3 sowie anlässlich der Begründung eines unmittelbar anschließenden Bundesdienstverhältnisses ist das Ausmaß des Vorbildungsausgleichs mitzuteilen, wobei die Dauer der anrechenbaren Vordienstzeiten nicht neuerlich festzustellen ist.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR40133902","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
@@ -630,7 +640,7 @@ worden ist.
 § 25a. Erleidet eine Vertragsbedienstete oder ein Vertragsbediensteter einen Dienstunfall gemäß § 90 Abs. 1 des Beamten-Kranken- und Unfallversicherungsgesetzes – B-KUVG, BGBl. Nr. 200/1967, oder einen Arbeitsunfall gemäß § 175 Abs. 1 ASVG in unmittelbarer Ausübung ihrer oder seiner dienstlichen Pflichten, bestehen Ansprüche auf besondere Hilfeleistungen nach Maßgabe der Bestimmungen der §§ 23a bis 23f GehG.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40216126","since":"2015-02-12","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 26","id":"NOR40216125","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Besoldungsdienstalter**
 § 26. (1) Das Besoldungsdienstalter umfasst die Dauer der im Dienstverhältnis verbrachten für die Vorrückung wirksamen Zeiten zuzüglich der Dauer der anrechenbaren Vordienstzeiten.
@@ -671,11 +681,11 @@ Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll f�
 (5) Der Verbrauch der Urlaubsstunden ist nur tageweise zulässig. Der oder dem Vertragsbediensteten sind für die Zeit des Erholungsurlaubs so viele Urlaubsstunden als verbraucht anzurechnen, als sie oder er in diesem Zeitraum nach dem Dienstplan Dienst zu leisten hätte. Ergibt sich bei der Ermittlung des Urlaubsausmaßes gemäß Abs. 2 oder gemäß § 27c ein Rest an Urlaubsstunden, der nicht tageweise verbraucht werden kann, kann dieser auch stundenweise verbraucht werden.
 
 ## § 27b
-<!-- {"label":"§ 27b","id":"NOR40172466","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 27b","id":"NOR40206092","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Erhöhung des Urlaubsausmaßes für Menschen mit Behinderung**
 § 27b. (1) Der Vertragsbedienstete hat Anspruch auf Erhöhung des ihm gemäß § 27a gebührenden Urlaubsausmaßes um 16 Stunden, wenn am 1. Juli des jeweiligen Kalenderjahres eine der folgenden Voraussetzungen gegeben ist:
-- 1. Bezug einer Rente auf Grund des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, oder des Heeresversorgungsgesetzes, BGBl. Nr. 27/ 1964, wegen Minderung der Erwerbsfähigkeit;
+- 1. Bezug einer Rente auf Grund des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, oder des HEG wegen Minderung der Erwerbsfähigkeit;
 - 2. Bezug einer Rente als Folge eines Dienstunfalles oder einer Berufskrankheit im Dienste einer Gebietskörperschaft;
 - 3. Besitz eines Bescheides gemäß § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes;
 - 4. Besitz einer Gleichstellungsbescheinigung gemäß § 13 Abs. 2 des Invalideneinstellungsgesetzes 1953, BGBl. Nr. 21, in der Fassung des Bundesgesetzes BGBl. Nr. 55/1958 oder gemäß § 13 Abs. 2 des Invalideneinstellungsgesetzes 1969 in der Fassung vor dem Inkrafttreten des Bundesgesetzes BGBl. Nr. 329/1973.
@@ -762,13 +772,13 @@ ist der Berechnung der Ersatzleistung im Sinne des Abs. 2 jenes Beschäftigungsa
 (8) Eine vor der Kundmachung des Bundesgesetzes BGBl. I Nr. 64/2016 bemessene Urlaubsersatzleistung, bei der die Beträge nach Abs. 2 Z 2 bis 4 nicht in die Bemessungsbasis eingerechnet wurden, ist nur auf Antrag neu zu bemessen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40145414","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 29","id":"NOR40206093","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Heimaturlaub**
 § 29. (1) Der Vertragsbedienstete, der an einer Dienststelle des Bundes außerhalb Europas oder als Vertreter (Beobachter) Österreichs bei einer zwischenstaatlichen Einrichtung außerhalb Europas verwendet wird, hat Anspruch auf Heimaturlaub nach Maßgabe der Abs. 2 bis 8.
 (2) Heimaturlaub gebührt an Stelle des Erholungsurlaubes nach einer ununterbrochenen Verwendungsdauer
-- 1. von jeweils zwölf Monaten in Abidjan, Abu Dhabi, Abuja, Addis Abeba, Astana, Bagdad, Bangkok, Brasilia, Dakar, Damaskus, Doha, Guatemala City, Hanoi, Havanna, Hongkong, Islamabad, Jakarta, Kuala Lumpur, Kuwait, Manila, Maskat, Mexiko, New Delhi, Peking, Rio de Janeiro, Riyadh, Sao Paulo, Shanghai, Teheran oder Tripolis,
-- 2. von jeweils 18 Monaten in Algier, Amman, Ankara, Beirut, Buenos Aires, Caracas, Harare, Kairo, Lima, Nairobi, Rabat, Santa Fe de Bogota, Santiago, Seoul oder Tokio oder
+- 1. von jeweils zwölf Monaten in Abu Dhabi, Abuja, Addis Abeba, Astana, Bagdad, Bangkok, Brasilia, Dakar, Damaskus, Doha, Guatemala City, Hanoi, Havanna, Hongkong, Islamabad, Jakarta, Kuala Lumpur, Kuwait, Manila, Mexiko, New Delhi, Peking, Riyadh, Sao Paulo, Shanghai, Singapur, Teheran oder Tripolis,
+- 2. von jeweils 18 Monaten in Algier, Amman, Ankara, Beirut, Buenos Aires, Caracas, Kairo, Lima, Nairobi, Rabat, Santa Fe de Bogota, Santiago, Seoul oder Tokio oder
 - 3. von jeweils 24 Monaten an einem sonstigen Dienstort außerhalb Europas.
 Die Verwendungsdauer wird durch einen Urlaub unter Entfall der Bezüge (Karenzurlaub) unterbrochen.
 (3) Wird ein außerhalb Europas verwendeter Vertragsbediensteter unmittelbar an einen anderen außerhalb Europas gelegenen Dienstort versetzt, ist eine seit dem Dienstantritt oder seit dem letzten Heimaturlaub verbliebene restliche Verwendungsdauer am früheren Dienstort der Verwendungsdauer am neuen Dienstort im Verhältnis der nach Abs. 2 Z 1 bis 3 jeweils in Betracht kommenden Monate hinzuzuzählen.
@@ -864,7 +874,7 @@ Der gemeinsame Haushalt nach Z 1 besteht weiter, wenn sich das behinderte Kind n
 - 3. keine wichtigen dienstlichen Interessen entgegenstehen.
 
 ## § 29f
-<!-- {"label":"§ 29f","id":"NOR40154500","since":"2013-08-01","amended_by":"BGBl. I Nr. 147/2013"} -->
+<!-- {"label":"§ 29f","id":"NOR40206097","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Pflegefreistellung**
 § 29f. (1) Der Vertragsbedienstete hat unbeschadet des § 29a Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
@@ -876,7 +886,7 @@ Der gemeinsame Haushalt nach Z 1 besteht weiter, wenn sich das behinderte Kind n
 (4) Darüber hinaus besteht unbeschadet des § 29a Anspruch auf Pflegefreistellung bis zum Höchstausmaß einer weiteren Woche der im Abs. 3 angeführten Dienstzeit im Kalenderjahr, wenn der Vertragsbedienstete
 - 1. den Anspruch auf Pflegefreistellung nach Abs. 1 verbraucht hat und
 - 2. wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (einschließlich Wahl-, Pflege- oder Stiefkindes oder Kindes der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt), das das zwölfte Lebensjahr noch nicht überschritten hat, an der Dienstleistung neuerlich verhindert ist.
-(5) Die Pflegefreistellung kann tageweise oder stundenweise in Anspruch genommen werden. Verrichtet der Vertragsbedienstete jedoch Schicht- oder Wechseldienst oder unregelmäßigen Dienst, ist die Pflegefreistellung in vollen Stunden zu verbrauchen.
+(5) Die Pflegefreistellung kann tageweise oder stundenweise in Anspruch genommen werden. Ein nicht in einer vollen Stunde verbrauchbarer Restanspruch kann im Stundenbruchteil verbraucht werden.
 (6) Ändert sich das Beschäftigungsausmaß des Vertragsbediensteten während des Kalenderjahres, so ist die in diesem Kalenderjahr bereits verbrauchte Zeit der Pflegefreistellung in dem Ausmaß umzurechnen, das der Änderung des Beschäftigungsausmaßes entspricht. Bruchteile von Stunden sind hiebei auf volle Stunden aufzurunden.
 (7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit dem Dienstgeber angetreten werden.
 (8) Die Dauer einer Urlaubsunterbrechung gemäß § 27g Abs. 6 ist auf das Ausmaß nach den Abs. 3 und 4 anzurechnen.
@@ -940,7 +950,7 @@ Eine teilweise Dienstfreistellung ist unzulässig.
 (4) Der Ersatz hat den dem Ausmaß der Dienstfreistellung entsprechenden laufenden Aktivitätsaufwand samt Nebenkosten für den Vertragsbediensteten zu umfassen.
 
 ## § 29k
-<!-- {"label":"§ 29k","id":"NOR40185708","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 29k","id":"NOR40206098","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Familienhospizfreistellung**
 § 29k. (1) Dem Vertragsbediensteten ist auf sein Ansuchen die zum Zwecke der Sterbebegleitung eines nahen Angehörigen im Sinne des § 29f Abs. 2 für einen bestimmten, drei Monate nicht übersteigenden Zeitraum erforderliche
@@ -950,7 +960,7 @@ Eine teilweise Dienstfreistellung ist unzulässig.
 zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwiegereltern, Schwiegerkindern und Wahl- und Pflegeeltern sowie von Kindern der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt zu gewähren. Dienstplanerleichterungen dürfen nicht zu einer erheblichen Beeinträchtigung des Dienstbetriebes führen. Auf die Herabsetzung der regelmäßigen Wochendienstzeit sind die §§ 50c und 50d Abs. 1 und 2 BDG 1979 anzuwenden. Dem Vertragsbediensteten ist auf sein Ansuchen eine Verlängerung der Maßnahme zu gewähren, wobei die Gesamtdauer der Maßnahmen pro Anlassfall sechs Monate nicht überschreiten darf.
 (2) Der Vertragsbedienstete hat sowohl den Grund für die Maßnahme und deren Verlängerung als auch das Angehörigenverhältnis glaubhaft zu machen. Auf Verlangen der Personalstelle ist eine schriftliche Bescheinigung über das Angehörigenverhältnis vorzulegen.
 (3) Die Personalstelle hat über die vom Vertragsbediensteten beantragte Maßnahme innerhalb von fünf Arbeitstagen, über die Verlängerung innerhalb von zehn Arbeitstagen ab Einlangen des Ansuchens zu entscheiden.
-(4) Die Abs. 1 bis 3 sind auch bei der Betreuung von im gemeinsamen Haushalt lebenden schwersterkrankten Kindern (einschließlich Wahl-, Pflege- oder Stiefkindern oder leiblichen Kindern der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt) des Vertragsbediensteten anzuwenden. Abweichend von Abs. 1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum gewährt werden; bei einer Verlängerung darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten.
+(4) Die Abs. 1 bis 3 sind auch bei der Betreuung von im gemeinsamen Haushalt lebenden schwersterkrankten Kindern (einschließlich Wahl-, Pflege- oder Stiefkindern oder leiblichen Kindern der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt) des Vertragsbediensteten anzuwenden. Abweichend von Abs. 1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum gewährt werden; bei einer Verlängerung darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten. Wurde die Maßnahme bereits voll ausgeschöpft, kann diese höchstens zweimal in der Dauer von jeweils höchstens neun Monaten verlangt werden, wenn die Maßnahme anlässlich einer weiteren medizinisch notwendigen Therapie für das schwersterkrankte Kind erfolgen soll.
 (5) Auf die Zeit der Herabsetzung der regelmäßigen Wochendienstzeit nach Abs. 1 Z 2 ist § 12e Abs. 1 GehG und auf die Zeit der gänzlichen Dienstfreistellung nach Abs. 1 Z 3 sind § 12c Abs. 4 GehG und § 29c Abs. 2 anzuwenden.
 (6) Die Abs. 1 bis 5 sind abweichend von § 1 auf alle vertraglichen Bediensteten des Bundes anzuwenden.
 (7) Die oder der Vertragsbedienstete hat den Wegfall des Grundes für eine Maßnahme nach Abs. 1, 4 oder 6 innerhalb von zwei Wochen zu melden. Auf Antrag der oder des Vertragsbediensteten kann die Personalstelle die vorzeitige Beendigung der Dienstplanerleichterung oder der gänzlichen Dienstfreistellung verfügen, wenn keine dienstlichen Interessen entgegenstehen.
@@ -986,7 +996,7 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 (7) Die Inanspruchnahme eines Frühkarenzurlaubs durch eine Person für dasselbe Kind (dieselben Kinder) ist nur einmal zulässig.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40185709","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 30","id":"NOR40206099","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Enden des Dienstverhältnisses**
 § 30. (1) Das Dienstverhältnis des Vertragsbediensteten endet
@@ -1011,6 +1021,7 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 - 2. die Kosten, die dem Bund aus Anlaß der Vertretung des Vertragsbediensteten während der Ausbildung erwachsen sind, und
 - 3. die dem Vertragsbediensteten während der Ausbildung zugeflossenen Bezüge, mit Ausnahme der durch die Teilnahme an der Ausbildung verursachten Reisegebühren,
 nicht zu berücksichtigen.
+(6a) Jene Ausbildungskosten, die im Fall des Endens des Dienstverhältnisses gemäß Abs. 5 zu ersetzen wären, sind am Ende der Ausbildung festzustellen und der oder dem Vertragsbediensteten bekannt zu geben.
 (7) Bei der Reduktion des Ersatzes der Ausbildungskosten nach Abs. 5 zweiter Satz sind Zeiten eines Karenzurlaubs, mit Ausnahme einer Karenz nach dem MSchG oder VKG, nicht zu berücksichtigen.
 
 ## § 30a
@@ -1454,7 +1465,7 @@ an Dienstleistung entfallen.
 (2) Die Inhaberin oder der Inhaber der Leitungsfunktion hat für ihre oder seine Vertretung eine Diensteinteilung dahingehend zu treffen, dass während ihrer oder seiner Abwesenheit eine dauernde Vertretung sicher gestellt ist.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40199952","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 46","id":"NOR40206298","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Entgelt**
 § 46. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
@@ -1466,7 +1477,7 @@ an Dienstleistung entfallen.
 | 5 | 4 112,1 |
 | 6 | 4 480,7 |
 | 7 | 4 708,5 |
-(2) Bei der Anwendung des § 15 Abs. 4 und 5 gelten
+(2) Bei der Anwendung des § 15 gelten
 - 1. Vertragsbedienstete im Pädagogischen Dienst, die einen Bachelor of Education im Ausmaß von 180 oder 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 erworben haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
 - 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen.
 (3) § 26 Abs. 3 ist mit der Maßgabe anzuwenden, dass mit Wirkung für die Dauer der Zugehörigkeit zur Entlohnungsgruppe pd nach dieser Bestimmung Zeiten bis zum Höchstausmaß von zwölf Jahren berücksichtigt werden können. Durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers können berufliche Tätigkeiten, die wegen ihrer Einschlägigkeit die inhaltlichen Erfordernisse des § 26 Abs. 3 erfüllen, festgelegt werden.
@@ -1737,7 +1748,7 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 (2) Die Vertragshochschullehrperson hat das Recht, eigene wissenschaftlich-berufsfeldbezogene Arbeiten selbstständig zu veröffentlichen. Soweit jedoch die Veröffentlichung unter Berufung auf seine Zugehörigkeit zur Pädagogischen Hochschule erfolgen soll, ist hiefür die Zustimmung des Institutsleiters erforderlich.
 
 ## § 48n
-<!-- {"label":"§ 48n","id":"NOR40197775","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 48n","id":"NOR40206304","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Sonderbestimmungen**
 § 48n. (1) Auf Vertragshochschullehrpersonen ist § 27a Abs. 4 nicht anzuwenden.
@@ -1750,7 +1761,7 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 (3) Auf Vertragshochschullehrpersonen ist § 83 Abs. 3 (Lehrervermittlungs- und Austauschprogramm) anzuwenden.
 (4) Bei der Festlegung der Aufgaben in der Lehre der Vertragshochschullehrpersonen, die überwiegend in der Fortbildung eingesetzt sind, darf die Zahl von 320 Lehrveranstaltungsstunden (§ 48h Abs. 2 zweiter Satz) um bis zu 160 Lehrveranstaltungsstunden unterschritten werden, wenn dies aus Gründen, die in der fachlichen Spezialisierung in Verbindung mit dem Bedarf gelegen sind, erforderlich ist.
 (5) Bei der Festlegung der Aufgaben in der Lehre der Vertragshochschullehrpersonen der Entlohnungsgruppen ph 2 und ph 3 darf die Zahl von 320 Lehrveranstaltungsstunden (§ 48h Abs. 2 zweiter Satz) um bis zu 160 Lehrveranstaltungsstunden unterschritten werden, wenn die Vertragshochschullehrperson überwiegend für die Begleitung von Schulentwicklungsprozessen verwendet wird.
-(6) Für Zeiträume, die vor dem 1. September 2018 liegen, darf bei der Festlegung der Aufgaben in der Lehre der Vertragshochschullehrpersonen, die vor dem 1. September 2012 in ein (nunmehr) der Pädagogischen Hochschule zugeordnetes Dienstverhältnis aufgenommen worden sind und seit diesem Zeitpunkt ununterbrochen in einem solchen Dienstverhältnis stehen, die Zahl von 320 Lehrveranstaltungsstunden (§ 48h Abs. 2 zweiter Satz) aus besonderen fachlichen oder organisatorischen Gründen unterschritten werden.
+(6) Für Zeiträume, die vor dem 1. September 2021 liegen, darf bei der Festlegung der Aufgaben in der Lehre der Vertragshochschullehrpersonen, die vor dem 1. September 2012 in ein (nunmehr) der Pädagogischen Hochschule zugeordnetes Dienstverhältnis aufgenommen worden sind und seit diesem Zeitpunkt ununterbrochen in einem solchen Dienstverhältnis stehen, die Zahl von 320 Lehrveranstaltungsstunden (§ 48h Abs. 2 zweiter Satz) aus besonderen fachlichen oder organisatorischen Gründen unterschritten werden.
 (7) Das Ausmaß des Erholungsurlaubes beträgt für Vertragshochschullehrpersonen, die vor dem 1. September 2013 in ein (nunmehr) der Pädagogischen Hochschule zugeordnetes Dienstverhältnis aufgenommen worden sind und seit diesem Zeitpunkt ununterbrochen in einem solchen Dienstverhältnis stehen, in jedem Kalenderjahr 240 Stunden.
 
 ## § 48o
@@ -3316,25 +3327,22 @@ aufweisen.
 - 5. Berufspraxis gemäß Anlage 1 Z 24.1 Abs. 3 BDG 1979.
 
 ## § 90f
-<!-- {"label":"§ 90f","id":"NOR40179093","since":"2015-09-01","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 90f","id":"NOR40206425","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Überstellung**
 § 90f. (1) Wird ein Vertragslehrer aus dem Entlohnungsschema II L in ein anderes Entlohnungsschema überstellt, so ist das für die neue Entlohnungsgruppe geltende Besoldungsdienstalter so zu ermitteln, als ob der Vertragsbedienstete bzw. Vertragslehrer in diesem Zeitpunkt in die neue Entlohnungsgruppe aufgenommen worden wäre.
 (2) Für die Ermittlung einer allfälligen Ergänzungszulage nach § 15a ist als Vergleichsbezug der bisherigen Einstufung anstelle des Entgelts, das dem Vertragslehrer im Entlohnungsschema II L gebührt, jenes Monatsentgelt heranzuziehen, das dem Vertragslehrer in seiner Einstufung im Entlohnungsschema II L gebührt hätte, wenn auf dieses Schema die für das Entlohnungsschema I L maßgebenden Entlohnungsvorschriften anzuwenden wären.
 (3) Wird aus Anlaß der Überstellung das Beschäftigungsausmaß herabgesetzt oder lag das bisherige Beschäftigungsausmaß über der für Vollbeschäftigung im Entlohnungsschema I L vorgeschriebenen Höchstwochenstundenzahl, ist für die Ermittlung einer allfälligen Ergänzungszulage das gemäß Abs. 2 für die bisherige Verwendung heranzuziehende Monatsentgelt unter Zugrundelegung des neuen Beschäftigungsausmaßes, höchstens jedoch des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes heranzuziehen.
-(4) Bei der Überstellung einer Vertragslehrperson der Entlohnungsgruppe l 2a 2 oder l 2a 1 in die Entlohnungsgruppe l 1 ist abweichend von den Bestimmungen über den Vorbildungsausgleich nach § 15 Abs. 4 zusätzlich zu einem allenfalls bereits in Abzug gebrachten Vorbildungsausgleich folgender Vorbildungsausgleich in Abzug zu bringen:
+(4) Bei der Überstellung einer Vertragslehrperson der Entlohnungsgruppe l 2a 2 oder l 2a 1 in die Entlohnungsgruppe l 1 ist abweichend von den Bestimmungen über den Vorbildungsausgleich nach § 15 zusätzlich zu einem allenfalls bereits in Abzug gebrachten Vorbildungsausgleich folgender Vorbildungsausgleich in Abzug zu bringen:
 - 1. vier Jahre, wenn die Voraussetzung für die Einreihung lediglich nach Z 23.3 Abs. 2 lit. a oder Z 23.6 Abs. 2 der Anlage 1 zum BDG 1979 erfüllt wird, oder wenn die Voraussetzung für die Einreihung der Z 23.2 der Anlage 1 zum BDG 1979 lediglich durch Erwerb zweier Bachelorgrade erfüllt wird, oder
 - 2. zwei Jahre in allen anderen Fällen.
 (5) Bei der erstmaligen Einreihung in die Entlohnungsgruppe l 2a 2 oder anlässlich einer Überstellung in diese Entlohnungsgruppe gelten Vertragslehrpersonen, die
 - 1. einen Bachelor of Education im Ausmaß von 180 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 – HG, BGBl. I Nr. 30/2006, erworben haben, oder
 - 2. ein Diplom einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Pädagogischen, Berufspädagogischen, Land- und forstwirtschaftlichen berufspädagogischen oder Religionspädagogischen Akademie gemäß Akademien-Studiengesetz 1999 – AStG, BGBl. I Nr. 94/1999, erworben haben, oder
 - 3. die in Z 24 der Anlage 1 zum BDG 1979 normierten Voraussetzungen für die Einreihung erfüllen,
-bei der Anwendung des § 15 Abs. 4 und 5 als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen.
+bei der Anwendung des § 15 als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen.
 (6) Bei der erstmaligen Einreihung in die Entlohnungsgruppe l 2a 1 oder anlässlich einer Überstellung in diese Entlohnungsgruppe ist abweichend von den Bestimmungen über den Vorbildungsausgleich nach § 15 Abs. 4 und 5 kein Vorbildungsausgleich in Abzug zu bringen, wenn die Voraussetzung für die Einreihung gemäß Z 25.1. Abs. 3 oder 4 der Anlage 1 zum BDG 1979 erfüllt wird. In allen anderen Fällen ist ein Vorbildungsausgleich von drei Jahren in Abzug zu bringen.
-(7) Der im Verlauf des Dienstverhältnisses nach den Abs. 1 bis 3 in Abzug gebrachte Vorbildungsausgleich darf
-- 1. in den Entlohnungsgruppen l 2a 2 und l 2a 1 insgesamt das Ausmaß von drei Jahren sowie
-- 2. in der Entlohnungsgruppe l 1 insgesamt das Ausmaß von fünf Jahren
-nicht überschreiten.
+(Anm.: Abs. 7 aufgehoben durch Art. 3 Z 38, BGBl. I Nr. 60/2018)
 
 ## § 90g
 <!-- {"label":"§ 90g","id":"NOR40160556","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -3860,7 +3868,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40216152","since":"2018-05-18","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 100","id":"NOR40216151","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
