@@ -924,7 +924,7 @@ zu übermitteln.
 - 2. Die Durchführungsverordnung zum Bauarbeiter-Urlaubsgesetz vom 26. Mai 1946, BGBl. Nr. 114, in der Fassung der Verordnungen BGBl. Nr. 192/1946, 260/1956 und 445/1971.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40202456","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 40","id":"NOR40205161","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
 **Wirksamkeitsbeginn**
 § 40. (1) Dieses Bundesgesetz tritt am 1. Jänner 1973 in Kraft. §§ 13a Abs. 1 Z 5 und 5a, 13e Abs. 1 erster Satz und Abs. 3, 13f Abs. 2, 25a Abs. 7 und 29 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -977,6 +977,7 @@ zu übermitteln.
 (33) § 17a in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2017 tritt mit 1. Jänner 2017 in Kraft.
 (34) § 3c, § 9 Abs. 3, § 10, § 13a, § 13f, § 13m Abs. 1 und § 31 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2017 treten mit 1. August 2017 in Kraft. § 8 Abs. 6, § 13o Abs. 1, § 19 Abs. 7 bis 9, § 21a Abs. 4 und 4a, § 22 Abs. 2a, 2b und 5a und § 25 Abs. 2 treten mit 1. Jänner 2018 in Kraft. § 22 Abs. 1a tritt mit 31. Dezember 2017 außer Kraft. § 3c ist auf Todesfälle anzuwenden, die nach dem 31. Juli 2017 eintreten. § 22 Abs. 5a gilt für Meldeverstöße, die sich auf Zuschlagszeiträume nach dem 31. Dezember 2017 beziehen.
 (35) § 31a Abs. 2, 4 und 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft. § 33g Abs. 1 und 2 letzter Satz in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(36) § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 tritt mit 1. Juli 2018 in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40040313","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
