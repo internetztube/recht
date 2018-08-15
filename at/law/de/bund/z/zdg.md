@@ -1022,6 +1022,8 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (33) (Verfassungsbestimmung) § 12c in der Fassung des Bundesgesetzes BGBl. I Nr. 146/2015 tritt mit 1. Jänner 2016 in Kraft. Gleichzeitig tritt § 12b außer Kraft. Auf Personen, die am 31. Dezember 2015 einen Auslandsdienst nach § 12b des Zivildienstgesetzes 1986 leisten, ist § 12b in der an diesem Tag geltenden Fassung weiterhin anzuwenden.
 (34) § 77 Abs. 1 Z 5a tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
 (35) § 5 Abs. 2 bis 4, § 6 Abs. 4 und 5, § 31 Abs. 3, § 34b Abs. 1, die Überschrift zu Abschnitt IXa, § 57a Abs. 1, 1a, 2, 3 und 5 bis 7 sowie § 76b Abs. 12 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. Gleichzeitig treten § 8 Abs. 7, § 21 Abs. 5 und § 34b Abs. 3 außer Kraft.
+(36) § 22 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(36) § 24a samt Überschrift in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, tritt mit 1. Juli 2018 in Kraft.
 
 ## § 76d
 <!-- {"label":"§ 76d","id":"NOR12065711","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
