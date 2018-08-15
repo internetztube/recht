@@ -73,7 +73,7 @@ Vaterschaftsanerkenntnisse gemäß Z 3 oder gerichtliche Feststellungen der Vate
 - 2. sie ansonsten staatenlos sein würden.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40154202","since":"2013-08-01","amended_by":"BGBl. I Nr. 136/2013"} -->
+<!-- {"label":"§ 7a","id":"NOR40205573","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Legitimation**
 § 7a. (1) Ein minderjähriger, lediger Fremder, der unehelich geboren wurde und die Staatsbürgerschaft nicht bereits gemäß § 7 erworben hat, erwirbt die Staatsbürgerschaft im Zeitpunkt der Eheschließung seiner Eltern oder im Zeitpunkt der Ehelicherklärung, wenn sein Vater in diesem Zeitpunkt Staatsbürger ist oder, falls er vorher verstorben ist, am Tag seines Ablebens Staatsbürger war.
@@ -81,7 +81,7 @@ Vaterschaftsanerkenntnisse gemäß Z 3 oder gerichtliche Feststellungen der Vate
 - 1. er und sein gesetzlicher Vertreter dem Erwerb der Staatsbürgerschaft binnen drei Jahren ab Eheschließung oder Ehelicherklärung zustimmen, und
 - 2. er im Zeitpunkt der Zustimmung noch ledig ist.
 Die Zustimmung ist der Evidenzstelle (§ 49 Abs. 2) schriftlich zu erklären.
-(3) Wird die Zustimmung gemäß Abs. 2 verweigert, so kann sie durch das Gericht ersetzt werden, wenn der Erwerb der Staatsbürgerschaft aus erzieherischen, beruflichen oder anderen wichtigen Gründen dem Wohl des mündigen Minderjährigen dient. Gleiches gilt, wenn der mündige Minderjährige keinen gesetzlichen Vertreter hat oder sein gesetzlicher Vertreter nicht erreichbar ist und die Bestellung eines gesetzlichen Vertreters auf unüberwindliche Hindernisse stößt; gleiches gilt ferner, wenn der mündige Minderjährige unbekannten Aufenthaltes oder sonst nicht erreichbar ist. Zuständig ist jenes inländische Gericht, das als Vormundschafts- oder Pflegschaftsgericht einzuschreiten hätte, wenn der mündige Minderjährige die Staatsbürgerschaft besäße. Die Frist für die Abgabe der Zustimmung gilt als gewahrt, sofern das Gericht vor ihrem Ablauf angerufen wurde und der mündige Minderjährige noch ledig ist, wenn der Evidenzstelle die Entscheidung des Gerichtes zukommt.
+(3) Wird die Zustimmung gemäß Abs. 2 verweigert, so kann sie durch das Gericht ersetzt werden, wenn der Erwerb der Staatsbürgerschaft aus erzieherischen, beruflichen oder anderen wichtigen Gründen dem Wohl des mündigen Minderjährigen dient. Gleiches gilt, wenn der mündige Minderjährige keinen gesetzlichen Vertreter hat oder sein gesetzlicher Vertreter nicht erreichbar ist und die Bestellung eines gesetzlichen Vertreters auf unüberwindliche Hindernisse stößt; gleiches gilt ferner, wenn der mündige Minderjährige unbekannten Aufenthaltes oder sonst nicht erreichbar ist. Zuständig ist jenes inländische Gericht, das als Pflegschaftsgericht einzuschreiten hätte, wenn der mündige Minderjährige die Staatsbürgerschaft besäße. Die Frist für die Abgabe der Zustimmung gilt als gewahrt, sofern das Gericht vor ihrem Ablauf angerufen wurde und der mündige Minderjährige noch ledig ist, wenn der Evidenzstelle die Entscheidung des Gerichtes zukommt.
 (4) Der Erwerb der Staatsbürgerschaft gemäß Abs. 1 erstreckt sich auf uneheliche Kinder
 - 1. der legitimierten Frau, oder
 - 2. des legitimierten Mannes, sofern dieser die Voraussetzung gemäß § 7 Abs. 1 Z 3 oder 4 erfüllt.
@@ -202,13 +202,13 @@ Die Tätigkeit des Fremden, mit der die nachhaltige persönliche Integration nac
 (3) Die Verleihung ist von der Behörde binnen sechs Wochen ab Antragstellung vorzunehmen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40154205","since":"2013-08-01","amended_by":"BGBl. I Nr. 136/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40205575","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 § 12. (1) Einem Fremden ist unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8, Abs. 2 und 3 die Staatsbürgerschaft zu verleihen, wenn er
 - 1. nicht infolge der Entziehung der Staatsbürgerschaft (§§ 32 bis 34) oder des Verzichts auf die Staatsbürgerschaft (§ 37) Fremder ist und entweder
   - a) seit mindestens 30 Jahren ununterbrochen seinen Hauptwohnsitz im Bundesgebiet hat oder
   - b) seit mindestens 15 Jahren seinen rechtmäßigen und ununterbrochenen Aufenthalt im Bundesgebiet hat und seine nachhaltige persönliche und berufliche Integration nachweist;
-- 2. die Staatsbürgerschaft zu einer Zeit, da er nicht eigenberechtigt war, auf andere Weise als durch Entziehung nach §§ 32 oder 33 verloren hat, seither Fremder ist, sich rechtmäßig im Bundesgebiet aufhält und die Verleihung der Staatsbürgerschaft binnen zwei Jahren nach Erlangung der Eigenberechtigung beantragt oder
+- 2. die Staatsbürgerschaft zu einer Zeit, da er nicht voll handlungsfähig war, auf andere Weise als durch Entziehung nach §§ 32 oder 33 verloren hat, seither Fremder ist, sich rechtmäßig im Bundesgebiet aufhält und die Verleihung der Staatsbürgerschaft binnen zwei Jahren nach Erlangung der vollen Handlungsfähigkeit beantragt oder
 - 3. die Staatsbürgerschaft nach § 17 durch Erstreckung der Verleihung nur deshalb nicht erwerben kann, weil der hierfür maßgebliche Elternteil (Wahlelternteil) bereits Staatsbürger ist und die Voraussetzungen nach § 16 Abs. 1 Z 2 vorliegen. Vom Erfordernis der Niederlassung nach § 16 Abs. 1 Z 2 lit. a ist abzusehen, wenn der maßgebliche Elternteil (Wahlelternteil) nachweislich den Mittelpunkt der Lebensinteressen und seinen ständigen und rechtmäßigen Aufenthalt seit mindestens zwölf Monaten im Ausland hat.
 (2) Einem unmündigen minderjährigen Fremden ist unter den Voraussetzungen des § 10 Abs. 1 Z 5 und 6 die Staatsbürgerschaft zu verleihen, wenn
 - 1. dieser zum Zeitpunkt der Antragstellung rechtmäßig niedergelassen war (§ 2 Abs. 2 NAG),
@@ -306,10 +306,10 @@ die Staatsbürgerschaft verliehen wird.
 (5) Die Bestimmungen der Abs. 1 bis 4 gelten auch für die Erstreckung der Verleihung.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40154207","since":"2013-08-01","amended_by":"BGBl. I Nr. 136/2013"} -->
+<!-- {"label":"§ 21","id":"NOR40205577","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 § 21. (1) Die Verleihung der Staatsbürgerschaft hat in einem diesem Anlass angemessenen, feierlichen Rahmen zu erfolgen, dem durch das gemeinsame Absingen der Bundeshymne und das sichtbare Vorhandensein der Fahnen der Republik Österreich, des jeweiligen Bundeslandes, und der Europäischen Union Ausdruck verliehen wird.
-(2) Ein Fremder, der eigenberechtigt ist oder der das 18. Lebensjahr vollendet hat und nur infolge seines Alters nicht eigenberechtigt ist, hat vor der Verleihung der Staatsbürgerschaft (Erstreckung der Verleihung) folgendes Gelöbnis abzulegen:
+(2) Ein Fremder, der voll handlungsfähig ist oder der das 18. Lebensjahr vollendet hat und nur infolge seines Alters nicht voll handlungsfähig ist, hat vor der Verleihung der Staatsbürgerschaft (Erstreckung der Verleihung) folgendes Gelöbnis abzulegen:
 „Ich gelobe, dass ich der Republik Österreich als getreuer Staatsbürger angehören, ihre Gesetze stets gewissenhaft beachten und alles unterlassen werde, was den Interessen und dem Ansehen der Republik abträglich sein könnte und bekenne mich zu den Grundwerten eines europäischen demokratischen Staates und seiner Gesellschaft.“
 
 ## § 22
@@ -351,22 +351,22 @@ die Staatsbürgerschaft verliehen wird.
 - 4. Verzicht (§§ 37 und 38). (BGBl. Nr. 170/1983, Art. I Z 21)
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12061375","since":"1985-07-31"} -->
+<!-- {"label":"§ 27","id":"NOR40205578","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Erwerb einer fremden Staatsangehörigkeit**
 § 27. (1) Die Staatsbürgerschaft verliert, wer auf Grund seines Antrages, seiner Erklärung oder seiner ausdrücklichen Zustimmung eine fremde Staatsangehörigkeit erwirbt, sofern ihm nicht vorher die Beibehaltung der Staatsbürgerschaft bewilligt worden ist.
-(2) Ein nicht eigenberechtigter Staatsbürger verliert die Staatsbürgerschaft nur dann, wenn die auf den Erwerb der fremden Staatsangehörigkeit gerichtete Willenserklärung (Abs. 1) für ihn entweder von seinem gesetzlichen Vertreter oder mit dessen ausdrücklicher Zustimmung von ihm selbst oder einer dritten Person abgegeben wird. Die Zustimmung des gesetzlichen Vertreters muß vor dem Erwerb der fremden Staatsangehörigkeit vorliegen. Ist jemand anderer als die Eltern oder die Wahleltern gesetzlicher Vertreter, so tritt der Verlust der Staatsbürgerschaft überdies nur dann ein, wenn das Vormundschafts- oder Pflegschaftsgericht die Willenserklärung (Zustimmung) des gesetzlichen Vertreters vor dem Erwerb der fremden Staatsangehörigkeit genehmigt hat. (BGBl. Nr. 403/1977, Art. XIV Z 1)
+(2) Ein nicht voll handlungsfähiger Staatsbürger verliert die Staatsbürgerschaft nur dann, wenn die auf den Erwerb der fremden Staatsangehörigkeit gerichtete Willenserklärung (Abs. 1) für ihn entweder von seinem gesetzlichen Vertreter oder mit dessen ausdrücklicher Zustimmung von ihm selbst oder einer dritten Person abgegeben wird. Die Zustimmung des gesetzlichen Vertreters muß vor dem Erwerb der fremden Staatsangehörigkeit vorliegen. Ist jemand anderer als die Eltern oder die Wahleltern gesetzlicher Vertreter, so tritt der Verlust der Staatsbürgerschaft überdies nur dann ein, wenn das Pflegschaftsgericht die Willenserklärung (Zustimmung) des gesetzlichen Vertreters vor dem Erwerb der fremden Staatsangehörigkeit genehmigt hat. (BGBl. Nr. 403/1977, Art. XIV Z 1)
 (3) Ein minderjähriger Staatsbürger, der das 14. Lebensjahr vollendet hat, verliert die Staatsbürgerschaft außerdem nur, wenn er der auf den Erwerb der fremden Staatsangehörigkeit gerichteten Willenserklärung (Abs. 1) seines gesetzlichen Vertreters oder der dritten Person (Abs. 2) vor dem Erwerb der fremden Staatsangehörigkeit ausdrücklich zugestimmt hat. (BGBl. Nr. 202/1985, Art. I Z 13)
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40154208","since":"2013-08-01","amended_by":"BGBl. I Nr. 136/2013"} -->
+<!-- {"label":"§ 28","id":"NOR40205579","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 § 28. (1) Einem Staatsbürger ist für den Fall des Erwerbes einer fremden Staatsangehörigkeit (§ 27) die Beibehaltung der Staatsbürgerschaft zu bewilligen, wenn
 - 1. sie wegen der von ihm bereits erbrachten und von ihm noch zu erwartenden Leistungen oder aus einem besonders berücksichtigungswürdigen Grund im Interesse der Republik liegt, und – soweit Gegenseitigkeit besteht – der fremde Staat, dessen Staatsangehörigkeit er anstrebt, der Beibehaltung zustimmt sowie die Voraussetzungen des § 10 Abs. 1 Z 2 bis 6 und 8 sinngemäß erfüllt sind, oder
 - 2. es im Fall von Minderjährigen dem Kindeswohl entspricht.
 (2) Dasselbe gilt für Staatsbürger, wenn sie die Staatsbürgerschaft durch Abstammung erworben haben und in ihrem Privat- und Familienleben ein für die Beibehaltung besonders berücksichtigungswürdiger Grund vorliegt.
 (3) Die Beibehaltung der Staatsbürgerschaft darf nur auf schriftlichen Antrag und unter der Bedingung bewilligt werden, daß die fremde Staatsangehörigkeit binnen zwei Jahren erworben wird.
-(4) Der Antrag ist vom eigenberechtigten Staatsbürger persönlich zu unterfertigen. Ist der Staatsbürger nicht eigenberechtigt, so ist der Antrag für ihn entweder von seinem gesetzlichen Vertreter persönlich oder mit dessen schriftlicher Zustimmung von ihm selbst oder einer dritten Person zu unterfertigen. Der vom gesetzlichen Vertreter oder mit dessen schriftlicher Zustimmung von einer dritten Person gestellte Antrag bedarf der schriftlichen Zustimmung des minderjährigen Staatsbürgers, sofern dieser das 14. Lebensjahr vollendet hat. Ist jemand anderer als die Eltern oder die Wahleltern gesetzlicher Vertreter, so bedarf der Antrag oder die Zustimmung des gesetzlichen Vertreters ferner der Genehmigung des Vormundschafts- oder Pflegschaftsgerichts.
+(4) Der Antrag ist vom voll handlungsfähigen Staatsbürger persönlich zu unterfertigen. Ist der Staatsbürger nicht voll handlungsfähig, so ist der Antrag für ihn entweder von seinem gesetzlichen Vertreter persönlich oder mit dessen schriftlicher Zustimmung von ihm selbst oder einer dritten Person zu unterfertigen. Der vom gesetzlichen Vertreter oder mit dessen schriftlicher Zustimmung von einer dritten Person gestellte Antrag bedarf der schriftlichen Zustimmung des minderjährigen Staatsbürgers, sofern dieser das 14. Lebensjahr vollendet hat. Ist jemand anderer als die Eltern oder die Wahleltern gesetzlicher Vertreter, so bedarf der Antrag oder die Zustimmung des gesetzlichen Vertreters ferner der Genehmigung des Pflegschaftsgerichts.
 (5) Der Bescheid, mit dem die Beibehaltung der Staatsbürgerschaft bewilligt wird, ist schriftlich zu erlassen.
 
 ## § 29
@@ -379,10 +379,10 @@ die Staatsbürgerschaft verliert, es sei denn der andere Elternteil ist weiterhi
 (2) Der Verlust der Staatsbürgerschaft ist auf die Wahlkinder des Fremden, sofern sie minderjährig und ledig sind und ihm von Rechts wegen in die fremde Staatsangehörigkeit folgen oder folgen würden, zu erstrecken, wenn der Wahlelternteil die Staatsbürgerschaft verliert, es sei denn der andere Elternteil oder Wahlelternteil ist weiterhin Staatsbürger. § 27 Abs. 3 ist sinngemäß anzuwenden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12061378","since":"1985-07-31"} -->
+<!-- {"label":"§ 30","id":"NOR40205580","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 § 30. (1) Strebt ein Staatsbürger eine fremde Staatsangehörigkeit an und ist ihm die Beibehaltung der Staatsbürgerschaft nicht bewilligt worden, so hat ihm die Behörde auf seinen Antrag zu bestätigen, daß er im Falle des Erwerbes der fremden Staatsangehörigkeit aus dem österreichischen Staatsverband ausscheidet. In dieser Bestätigung sind auf seinen Antrag gegebenenfalls auch die minderjährigen Kinder anzuführen, auf die sich der Verlust der Staatsbürgerschaft nach § 29 erstreckt. (BGBl. Nr. 170/1983, Art. I Z 23)
-(2) Für einen nicht eigenberechtigten Staatsbürger darf die Bestätigung nach Abs. 1 nur ausgestellt oder er in dieser nur angeführt werden, wenn die Zustimmung des gesetzlichen Vertreters und des Minderjährigen, der das 14. Lebensjahr vollendet hat, und gegebenenfalls die Genehmigung des Gerichtes (§ 27 Abs. 2 und § 29 Abs. 2) bereits vorliegen. (BGBl. Nr. 202/1985, Art. I Z 17)
+(2) Für einen nicht voll handlungsfähigen Staatsbürger darf die Bestätigung nach Abs. 1 nur ausgestellt oder er in dieser nur angeführt werden, wenn die Zustimmung des gesetzlichen Vertreters und des Minderjährigen, der das 14. Lebensjahr vollendet hat, und gegebenenfalls die Genehmigung des Gerichtes (§ 27 Abs. 2 und § 29 Abs. 2) bereits vorliegen. (BGBl. Nr. 202/1985, Art. I Z 17)
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40128738","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
@@ -724,7 +724,7 @@ gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Da
 § 64. Wer sich unter Berufung auf eine gemäß § 63c Abs. 1 erschlichene Staatsbürgerschaft, Bestätigung oder Urkunde soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung oder Leistungen aus dem Titel der Sozialhilfe, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40202998","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 64a","id":"NOR40206181","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -758,6 +758,8 @@ Die Anzeige ist binnen neun Monaten ab Inkrafttreten dieser Bestimmung schriftli
 (25) Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 68/2017 anhängige Verfahren sind nach den Bestimmungen in der Fassung vor dem Bundesgesetz BGBl. I Nr. 68/2017 zu Ende zu führen.
 (26) § 10a Abs. 1 Z 1 und Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2017 tritt mit 1. Oktober 2017 in Kraft.
 (27) § 39a, § 56a Abs. 1, 1a und 2, § 56b Abs. 4, 6 und 8 sowie § 66 Abs. 1 lit. c in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(Anm.: Abs. 28 tritt mit 1.9.2018 in Kraft)
+(29) Die §§ 11a Abs. 7, 15 Abs. 1 Z 4 und 64a Abs. 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit 1. September 2018 in Kraft. Die §§ 7a Abs. 3, 12 Abs. 1 Z 2, 21 Abs. 2, 27 Abs. 2, 28 Abs. 4 und 30 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit dem Ablauf des Tages der Kundmachung in Kraft. § 11a Abs. 4 Z 1 tritt mit Ablauf des 31. August 2018 außer Kraft.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40202999","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
