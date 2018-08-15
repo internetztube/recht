@@ -296,7 +296,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 5 000 Euro, be
 (4) Für die Untersuchung und Bestrafung von Verwaltungsübertretungen nach den vorstehenden Bestimmungen ist der Landeshauptmann zuständig.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40203415","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 26","id":"NOR40204958","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
 
 **7. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
@@ -308,6 +308,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 5 000 Euro, be
 (5) Die §§ 22, 23, 24 und 25 in der Fassung des Fortpflanzungsmedizinrechts-Änderungsgesetzes 2015, BGBl. I Nr. 35/2015, sind auf strafbare Handlungen anzuwenden, die nach dem Inkrafttreten begangen werden.
 (6) § 19 tritt mit 30. Juni 2016 außer Kraft. Die Meldungen nach § 21 Abs. 1 sind erstmals für das Jahr 2016 zu erstatten.
 (7) Das Inhaltsverzeichnis, § 15 Abs. 3 sowie § 19 samt Überschrift in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+(7) Die §§ 8, 13 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, treten mit 1. August 2018 in Kraft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40168516","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
