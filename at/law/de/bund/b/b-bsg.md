@@ -1409,7 +1409,7 @@ nach diesem Bundesgesetz übertragenen Tätigkeiten gilt als Dienstpflicht.
 - 3. § 62 Abs. 2 zweiter Satz und Abs. 3 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 64 die Handhabung von Lasten regelt,
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 210/2013)
 - 5. § 16 Abs. 1 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die § 66 Abs. 2 näher durchführt,
-- 6. § 66, 67 Abs. 3 sowie §§ 68 bis 72 AAV mit der Maßgabe, dass in §§ 70 Abs. 1 erster Halbsatz und 71 Abs. 1 erster Halbsatz jeweils die Wortfolge „infektiöse,“ entfällt, bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz über persönliche Schutzausrüstungen,
+(Anm. Z 6 aufgehoben durch Art. 21 Z 15, BGBl. I Nr. 60/2018)
 - 7. § 73 AAV bis zum Inkrafttreten einer Verordnung nach diesem Bundesgesetz, die in Durchführung des § 71 Abs. 1 die Arbeitskleidung regelt.
 (6) Die von der Bundesministerin oder vom Bundesminister für Verkehr, Innovation und Technologie gemäß § 63 Abs. 1 Z 3 dieses Bundesgesetzes vor dem 1. Juli 2012 erteilten Ermächtigungen zur Ausstellung von Zeugnissen zum Nachweis der Fachkenntnisse bleiben bis zu einem allfälligen Widerruf gemäß § 14 Abs. 4 der Fachkenntnisnachweis-Verordnung – FKV, BGBl. II Nr. 13/2007, durch die Bundesministerin oder den Bundesminister für Arbeit, Soziales und Konsumentenschutz unberührt.
 
