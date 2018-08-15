@@ -1615,7 +1615,7 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 - 2. Auf Gruppenversicherte, die vor dem 1. Jänner 1995 in eine Gruppenversicherung eingetreten sind, ist er mit der Maßgabe anzuwenden, daß bei der Berechnung der Einzelversicherungsprämie die Versicherungsdauer im Gruppenversicherungsvertrag nur im Ausmaß der in der Prämienkalkulation der Gruppenversicherung enthaltenen Alterungsrückstellung zu berücksichtigen ist. Diese Versicherten haben überdies nach dem 31. Dezember 1994 das Recht, die volle Anwendung des § 178m gegen Zahlung einer höheren Prämie zu verlangen, die für diese Fälle vom Versicherer in seinem Tarif angemessen festzusetzen ist.
 
 ## § 191c
-<!-- {"label":"§ 191c","id":"NOR40200800","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 191c","id":"NOR40204677","since":"2018-08-15","amended_by":"BGBl. I Nr. 51/2018"} -->
 
 § 191c. (1) § 178c Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 447/1996 tritt mit 1. September 1996 in Kraft.
 (2) Die Aufhebung des § 5a und die §§ 5b, 165a sowie 191b Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1997 treten mit 1. Jänner 1997 in Kraft.
@@ -1639,13 +1639,15 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 (19) § 5a Abs. 3, 5, 9, 10 und 11, § 5b Abs. 2 Z 3, § 5c Abs. 2 Z 2, § 43, § 44, § 45, § 47 und § 48, § 165a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2018 treten mit 1. Oktober 2018 in Kraft. § 5a Abs. 6 und 8, § 43a und § 46 treten mit Ablauf des 30. September 2018 außer Kraft.
 (20) § 11a Abs. 1 und 2, § 11b Abs. 2 und § 11c in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2018 treten mit 25. Mai 2018 in Kraft.
 (21) § 159 Abs. 2 und § 179 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2018 treten mit 1. Juli 2018 in Kraft.
+(22) § 5a Abs. 2, § 5c, § 15a Abs. 2, § 176 Abs. 1a, § 176 Abs. 5 und Abs. 6, § 178 Abs. 1 und Anlage A in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2018 treten mit 01.01.2019 in Kraft. § 5b Abs. 2 bis 6 und § 165a treten mit Ablauf des 31.12.2018 außer Kraft. § 5c, § 176 Abs. 1a und Anlage A sind auf Versicherungsverträge anzuwenden, die nach dem 31.12.2018 geschlossen werden. § 5b Abs. 2 bis 6, § 5c und § 165a in der Fassung vor dem Bundegesetz BGBl. I Nr. 51/2018 sind – vorbehaltlich des Abs. 23 – auf Versicherungsverträge weiterhin anzuwenden, die vor dem 01.01.2019 abgeschlossen wurden.
+(23) Für einen Rücktritt von einer Kapitalversicherung nach den §§ 5b, 5c und 165a in der Fassung vor dem Bundesgesetzblatt BGBl. I Nr. 51/2018, der ab dem 01.01.2019 erklärt wird, gelten die Rechtsfolgen gemäß § 176 Abs. 1a.
 
 ## § 191d
-<!-- {"label":"§ 191d","id":"NOR40200798","since":"2018-04-25","amended_by":"BGBl. I Nr. 16/2018"} -->
+<!-- {"label":"§ 191d","id":"NOR40204678","since":"2018-08-15","amended_by":"BGBl. I Nr. 51/2018"} -->
 
 **Verhältnis zum Recht der Europäischen Union**
 § 191d. (1) § 5a, § 44, § 45 Abs. 2 und § 176 Abs. 2a und 2b sind Rechtsvorschriften, die in den Anwendungsbereich der Richtlinie 2016/97/EU über Versicherungsvertrieb, ABl. Nr. L 26 vom 2. 2. 2016 S. 19, in der Fassung der Berichtigung ABl. Nr. L 222 vom 17. 8. 2016 S. 114 fallen.
-(2) §§ 158j bis 158l und § 165a sind Rechtsvorschriften, die in den Anwendungsbereich der Richtlinie 2009/138/EG betreffend die Aufnahme der Versicherungs- und Rückversicherungstätigkeit (Solvabilität II) ABl. Nr. L 335 vom 17. 12. 2009 S. 1 fallen.
+(2) § 5c, 158j bis 158l und § 176 Abs. 1a sind Rechtsvorschriften, die in den Anwendungsbereich der Richtlinie 2009/138/EG betreffend die Aufnahme der Versicherungs- und Rückversicherungstätigkeit (Solvabilität II) ABl. Nr. L 335 vom 17. 12. 2009 S. 1 fallen.
 
 ## § 192
 <!-- {"label":"§ 192","id":"NOR12026632","since":"1959-04-06"} -->
