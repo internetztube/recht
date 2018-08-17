@@ -13,14 +13,14 @@ language_status: "official"
 # Namensänderungsverordnung 1997
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40191890","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40206272","since":"2018-08-17","amended_by":"BGBl. II Nr. 209/2018"} -->
 
 **Antrag auf Namensänderung**
 § 1. (1) Der Antrag auf Änderung des Familien- oder Vornamens hat zu enthalten:
 - 1. den Familiennamen, die Vornamen, die Wohnanschrift, das Datum und den Ort der Geburt sowie die Staatsangehörigkeit (Staatenlosigkeit oder ungeklärte Staatsangehörigkeit, Rechtsstellung eines Flüchtlings) des Antragstellers;
 - 2. die Gründe, aus denen die Änderung des Familien- oder Vornamens beantragt wird, es sei denn, für die Änderung wäre § 2 Abs. 1 Z 11 NÄG maßgeblich;
 - 3. den Familiennamen und die Vornamen, deren Bewilligung beantragt wird, gegebenenfalls auch die Vornamen, die entfallen sollen oder deren Reihenfolge geändert werden soll;
-- 4. die Unterschrift des Antragstellers oder des gesetzlichen Vertreters, insoweit der Antragsteller in seiner Geschäftsfähigkeit beschränkt ist.
+- 4. die Unterschrift des Antragstellers, des Erziehungsberechtigten oder des gesetzlichen Vertreters, insoweit der Antragsteller nicht entscheidungsfähig ist.
 (2) Soweit der Antragsteller dazu in der Lage ist, soll der Antrag auch die Familiennamen, die Vornamen und die Wohnanschrift von Parteien im Sinne des § 8 Abs. 1 Z 2 NÄG enthalten.
 
 ## § 2
@@ -52,7 +52,7 @@ language_status: "official"
 - 5. die Behörde, die den Bescheid erlassen hat, den Tag und die Geschäftszahl sowie den Tag der Wirksamkeit der Entscheidung.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40191892","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40206273","since":"2018-08-17","amended_by":"BGBl. II Nr. 209/2018"} -->
 
 **Inkrafttreten**
 § 4. (1) Diese Verordnung tritt am 1. Jänner 1998 in Kraft.
@@ -60,3 +60,4 @@ language_status: "official"
 (3) § 3 Abs. 1 Z 5 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 287/2012 treten mit 1. September 2012 in Kraft.
 (4) Die §§ 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 322/2013 treten mit 1. November 2013 in Kraft; die Anlage in der bis zu diesem Zeitpunkt geltenden Fassung tritt mit 31. Oktober 2014 außer Kraft. Solange die Personenstandsbücher gemäß § 61 Abs. 4 des Personenstandsgesetzes 2013 (PStG 2013), BGBl. I Nr. 16/2013, weiterzuführen sind, erfolgt das Zur-Verfügung-Stellen im Wege des ZPR durch schriftliche Mitteilungen.
 (5) § 1 sowie § 3 Abs. 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 87/2017 treten mit 1. April 2017 in Kraft.
+(6) § 1 Abs. 1 Z 4 in der Fassung der Verordnung BGBl. II Nr. 209/2018 tritt mit Ablauf des Tages der Kundmachung in Kraft.
