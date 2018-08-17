@@ -960,7 +960,7 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 (4) Der Schutz nach diesem Abschnitt berührt nicht die am Inhalt der Datenbank etwa bestehenden Rechte.
 
 ## § 76d
-<!-- {"label":"§ 76d","id":"NOR40041645","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+<!-- {"label":"§ 76d","id":"NOR40204810","since":"2018-08-17","amended_by":"BGBl. I Nr. 63/2018"} -->
 
 **Schutzrecht**
 § 76d. (1) Wer die Investition im Sinne des § 76c vorgenommen hat (Hersteller), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, die ganze Datenbank oder einen nach Art oder Umfang wesentlichen Teil derselben zu vervielfältigen, zu verbreiten, durch Rundfunk zu senden, öffentlich wiederzugeben und der Öffentlichkeit zur Verfügung zu stellen. Diesen Verwertungshandlungen stehen die wiederholte und systematische Vervielfältigung, Verbreitung, Rundfunksendung und öffentliche Wiedergabe von unwesentlichen Teilen der Datenbank gleich, wenn diese Handlungen der normalen Verwertung der Datenbank entgegenstehen oder die berechtigten Interessen des Herstellers der Datenbank unzumutbar beeinträchtigen.
@@ -969,7 +969,7 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 - 1. für private Zwecke; dies gilt nicht für eine Datenbank, deren Elemente einzeln mit Hilfe elektronischer Mittel zugänglich sind;
 - 2. zu Zwecken der Wissenschaft oder des Unterrichts in einem durch den Zweck gerechtfertigten Umfang, wenn dies ohne Erwerbszweck geschieht und die Quelle angegeben wird.
 (4) Das Schutzrecht an Datenbanken erlischt 15 Jahre nach Abschluß der Herstellung der Datenbank, wenn aber die Datenbank vor dem Ablauf dieser Frist veröffentlicht wird, 15 Jahre nach der Veröffentlichung. Die Fristen sind nach § 64 zu berechnen.
-(5) Die §§ 8, 9, 11 bis 13, 14 Abs. 2, § 15 Abs. 1, §§ 16, 16a Abs. 1 und 3, §§ 17, 17a, 17b, § 23 Abs. 2 und 4, §§ 24, 25 Abs. 2, 3 und 5, §§ 26, 27 Abs. 1 und 3 bis 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2 und § 41 gelten entsprechend.
+(5) Die §§ 8, 9, 11 bis 13, 14 Abs. 2, § 15 Abs. 1, §§ 16, 16a Abs. 1 und 3, §§ 17, 17a, 17b, § 23 Abs. 2 und 4, §§ 24, 25 Abs. 2, 3 und 5, §§ 26, 27 Abs. 1 und 3 bis 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, § 41 und § 42d gelten entsprechend.
 
 ## § 76e
 <!-- {"label":"§ 76e","id":"NOR12040047","since":"1998-01-01","amended_by":"BGBl. I Nr. 25/1998"} -->
@@ -1380,7 +1380,7 @@ hat, auch wenn ihn kein Verschulden trifft, dem Verletzten, dessen Einwilligung 
 (3) Auf Grund dieses Bundesgesetzes können Verordnungen von dem auf seine Kundmachung folgenden Tag an erlassen werden; doch treten sie frühestens mit diesem Gesetz in Kraft.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR40173341","since":"2015-08-14","amended_by":"BGBl. I Nr. 99/2015"} -->
+<!-- {"label":"§ 115","id":"NOR40204812","since":"2018-08-17","amended_by":"BGBl. I Nr. 63/2018"} -->
 
 **Verhältnis zum Recht der Europäischen Union**
 § 115. (1) Mit § 60 Abs. 2, § 67 Abs. 1 sowie § 76 Abs. 5 und 7 bis 9 und § 116 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2013 wird die Richtlinie 2011/77/EU zur Änderung der Richtlinie 2006/116/EG über die Schutzdauer des Urheberrechts und bestimmter verwandter Schutzrechte (kodifizierte Fassung) umgesetzt.
@@ -1400,9 +1400,11 @@ fallen.
 - 1. der Richtlinie 2001/29/EG und
 - 2. der Richtlinie 2004/48/EG zur Durchsetzung der Rechte des geistigen Eigentums ABl. Nr. L 157 vom 30.04.2004 S. 45, zuletzt geändert durch die Verordnung (EG) Nr. 219/2009, ABl. Nr. L 87 vom 31.03.2009 S. 109,
 fallen.
+(7) Mit § 42d, § 71 Abs. 6, § 74 Abs. 7, § 76 Abs. 3 und 6, § 76a Abs. 5 und § 90c Abs. 6 bis 8 in der Fassung der Urheberrechtsgesetz-Novelle 2018, BGBl. I Nr. 63/2018, wird die Richtlinie (EU) 2017/1564 über bestimmte zulässige Formen der Nutzung bestimmter urheberrechtlich oder durch verwandte Schutzrechte geschützter Werke und sonstiger Schutzgegenstände zugunsten blinder, sehbehinderter oder anderweitig lesebehinderter Personen und zur Änderung der Richtlinie 2001/29/EG zur Harmonisierung bestimmter Aspekte des Urheberrechts und der verwandten Schutzrechte in der Informationsgesellschaft, ABl. Nr. L 242 vom 20.9.2017, S. 6, umgesetzt.
+(8) § 43 Abs. 1 und § 90c Abs. 6 bis 8 in der Fassung der Urheberrechtsgesetz-Novelle 2018, BGBl. I Nr. 63/2018, sind Rechtsvorschriften, die überdies in den Anwendungsbereich der Richtlinie 2001/29/EG zur Harmonisierung bestimmter Aspekte des Urheberrechts und der verwandten Schutzrechte in der Informationsgesellschaft, ABl. Nr. L 167 vom 22.6.2001, S. 10, fallen.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40173342","since":"2015-08-14","amended_by":"BGBl. I Nr. 99/2015"} -->
+<!-- {"label":"§ 116","id":"NOR40204813","since":"2018-08-17","amended_by":"BGBl. I Nr. 63/2018"} -->
 
 **Inkrafttreten von Novellen**
 § 116. (1) §§ 60, 67 Abs. 1 und 1a, § 76 Abs. 5 und 7 bis 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2013 treten mit 1. November 2013 in Kraft.
@@ -1416,6 +1418,7 @@ fallen.
 (9) § 37a, § 38 Abs. 1 und die Überschrift zu § 38, § 42 Abs. 5 bis 8, § 42a, § 42b Abs. 1, Abs. 3 Z 1, Abs. 4, Abs. 6 bis 9, §§ 42d bis 42g, § 57 Abs. 2 und 3a, §§ 59, 59a Abs. 2, die Abschnittsüberschrift vor § 59c, § 59c, § 60 Abs. 1, § 61, §§ 66 bis 72 und die Überschrift des I. Abschnitts des II. Hauptstücks, § 74 Abs. 7 und 8, § 76 Abs. 3, 4 und 6, § 76a Abs. 5, § 86 Abs. 1 und 2, § 87 Abs. 4, § 90a und § 97 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2015 treten mit 1. Oktober 2015 in Kraft; §§ 46, 52, 54 Abs. 1 Z 3a und 4, §§ 61a bis 61c treten mit 30. September 2015 außer Kraft.
 (10) Das vom Bundesminister für Justiz geführte Urheberregister ist mit dem Tag des Inkrafttretens dieses Bundesgesetzes abzuschließen und nicht fortzuführen. § 60 Abs. 1 und § 61 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2015 gelten für alle Werke, deren Schutzdauer am Tag des Inkrafttretens dieses Bundesgesetzes noch nicht abgelaufen ist. Die Schutzfrist von Werken, für die vor dem Inkrafttreten dieses Bundesgesetzes die Eintragung des Urhebers im Amtsblatt zur Wiener Zeitung gemäß § 61c öffentlich bekanntgemacht wurde, ist weiterhin nach § 60 zu bemessen.
 (11) Für die Jahre 2016 bis 2019 sollen die Einnahmen aus der Speichermedienvergütung und der Reprographievergütung insgesamt den Richtwert von 29 Millionen Euro vor Abzug der Rückerstattungen am jährlichen Gesamtaufkommen nicht übersteigen.
+(12) § 42d, § 43 Abs. 1, § 71 Abs. 6, § 74 Abs. 7, § 76 Abs. 3 und 6, § 76a Abs. 5 und § 90c Abs. 6 bis 8 in der Fassung der Urheberrechtsgesetz-Novelle 2018, BGBl. I Nr. 63/2018 treten mit 12. Oktober 2018 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40078178","since":"2006-06-22"} -->
