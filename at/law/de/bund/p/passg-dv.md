@@ -68,7 +68,7 @@ language_status: "official"
 (8) Wird für Minderjährige, die das zwölfte Lebensjahr noch nicht vollendet haben, ein Reisepass beantragt, ist von der Abnahme von Papillarlinien Abstand zu nehmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40079180","since":"2006-06-16"} -->
+<!-- {"label":"§ 5","id":"NOR40206274","since":"2018-08-17","amended_by":"BGBl. II Nr. 209/2018"} -->
 
 **Nachweis der Obsorge**
 § 5. (1) Bei unehelichen Minderjährigen hat der Vater die gemeinsame Obsorge durch einen mit einem Rechtskraftvermerk versehenen Obsorgebeschluss nachzuweisen.
@@ -76,7 +76,7 @@ language_status: "official"
 - 1. eines mit einem Rechtskraftvermerk versehenen Obsorgebeschlusses;
 - 2. eines mit einem Rechtskraftvermerk versehenen Nachweises über die pflegschaftsgerichtlich genehmigte Vereinbarung oder den Vergleich der gemeinsamen Obsorge;
 - 3. einer Obsorgeentscheidung einer ausländischen Behörde oder
-- 4. einer Pflegebewilligung des Jugendwohlfahrtsträgers zur Pflege und Erziehung des Pflegekindes (hinsichtlich einer Miteintragung gemäß § 9 PassG).
+- 4. einer Pflegebewilligung des Kinder- und Jugendhilfeträgers zur Pflege und Erziehung des Pflegekindes.
 (3) Rechtfertigen Tatsachen die Annahme, dass die vorgelegten Urkunden nicht den tatsächlichen Verhältnissen entsprechen, so hat der Passwerber eine aktuelle Amtsbestätigung des Pflegschaftsgerichts über die Obsorge beizubringen.
 
 ## § 6
@@ -152,9 +152,10 @@ language_status: "official"
 § 16. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40125468","since":"2010-12-30","amended_by":"BGBl. II Nr. 480/2010"} -->
+<!-- {"label":"§ 17","id":"NOR40206275","since":"2018-08-17","amended_by":"BGBl. II Nr. 209/2018"} -->
 
 **In-Kraft-Treten**
 § 17. (1) Diese Verordnung tritt mit 16. Juni 2006 in Kraft.
 (2) Die §§ 4a samt Überschrift, 6 Abs. 2 und 14 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 79/2009 treten mit 30. März 2009 in Kraft.
 (3) Die §§ 1 Abs. 1a und 2 Abs. 1, die Überschrift des § 3 sowie die §§ 3 Abs. 1 und 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 480/2010 treten mit 1. Jänner 2011 in Kraft.
+(4) § 5 Abs. 2 Z 4 in der Fassung der Verordnung BGBl. II Nr. 209/2018 tritt mit Ablauf des Tages der Kundmachung in Kraft.
