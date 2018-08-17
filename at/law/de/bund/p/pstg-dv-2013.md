@@ -67,17 +67,17 @@ language_status: "official"
 - 2. die für die Ermittlung der Ehefähigkeit oder der Fähigkeit eine eingetragene Partnerschaft zu begründen benötigten Daten der verfahrensführenden Behörde zur Verfügung stehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40157687","since":"2013-11-01"} -->
+<!-- {"label":"§ 6","id":"NOR40206276","since":"2018-08-17","amended_by":"BGBl. II Nr. 209/2018"} -->
 
 **Urkundenvorlage**
 § 6. (1) Verlobte oder Partnerschaftswerber mit österreichischem Personalstatut haben zur Beurteilung ihrer Ehefähigkeit oder ihrer Fähigkeit, eine eingetragene Partnerschaft begründen zu können, vorzulegen:
 - 1. wenn ihre Geburt nicht im Inland beurkundet oder eingetragen ist, eine einer Abschrift aus dem Geburtenbuch entsprechende Urkunde;
 - 2. einen Nachweis der Staatsangehörigkeit;
 - 3. wenn der Hauptwohnsitz im Ausland liegt, den Nachweis des Hauptwohnsitzes;
-- 4. wenn sie beschränkt geschäftsfähig oder nicht ehemündig sind, außer den in Z 1 bis 3 angeführten Urkunden:
-  - a) Verlobte zwischen dem 16. und 18. Lebensjahr den Gerichtsbeschluss über die Ehemündigerklärung,
-  - b) minderjährige Verlobte die Einwilligung des gesetzlichen Vertreters und der Person, der die Pflege und Erziehung zustehen oder den Gerichtsbeschluss, mit dem die Einwilligung ersetzt wird,
-  - c) Verlobte oder Partnerschaftswerber, denen in Österreich ein Sachwalter oder von Behörden ihres gewöhnlichen Aufenthaltes wirksam ein Vertreter bestellt wurde, dessen Einwilligung oder den Gerichtsbeschluss, mit dem die Einwilligung ersetzt wird;
+- 4. wenn sie minderjährig sind, außer den in Z 1 bis 3 angeführten Urkunden:
+  - a) Verlobte zwischen dem 16. und 18. Lebensjahr den Gerichtsbeschluss über die Ehefähigkeitserklärung,
+  - b) minderjährige Verlobte die Zustimmung des gesetzlichen Vertreters oder den Gerichtsbeschluss, mit dem die Zustimmung ersetzt wird,
+(Anm.: lit. c aufgehoben durch Art. 3 Z 5, BGBl. II Nr. 209/2018)
 - 5. wenn sie bereits verheiratet waren oder in einer eingetragenen Partnerschaft lebten weiters die Heiratsurkunde der letzten Ehe oder die Partnerschaftsurkunde der letzten eingetragenen Partnerschaft sowie den Nachweis über deren Auflösung oder Nichtigerklärung; im Falle einer ausländischen Entscheidung über deren Auflösung oder Nichtigerklärung die mit der Rechtskraftbestätigung versehene gerichtliche Entscheidung über die Anerkennung, sofern nicht die Brüssel IIa-Verordnung anwendbar ist oder die ausländische Eheentscheidung inzident anerkannt werden kann;
 - 6. auf Verlangen weitere Urkunden oder Nachweise, wenn dies zur Beurteilung der Ehefähigkeit oder der Fähigkeit, eine eingetragene Partnerschaft begründen zu können, oder für Eintragungen in das ZPR im Zusammenhang mit der Eheschließung oder der Begründung einer eingetragenen Partnerschaft erforderlich ist.
 (2) Verlobte oder Partnerschaftswerber, deren Personalstatut nicht das österreichische Recht ist, haben außer den in Abs. 1 Z 1 bis 3 und 5 angeführten Urkunden vorzulegen:
@@ -356,12 +356,13 @@ language_status: "official"
 § 37. Die Personenstandsbücher sind gemäß § 61 Abs. 4 PStG 2013 bis 1. November 2014 weiterzuführen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40202393","since":"2018-05-19","amended_by":"BGBl. II Nr. 104/2018"} -->
+<!-- {"label":"§ 38","id":"NOR40206277","since":"2018-08-17","amended_by":"BGBl. II Nr. 209/2018"} -->
 
 **Inkrafttreten**
 § 38. (1) Diese Verordnung tritt mit 1. November 2013 in Kraft. Für die Weiterführung der Personenstandsbücher nach § 37 gilt die Verordnung des Bundesministers für Inneres vom 14. November 1983 zur Durchführung des Personenstandsgesetzes (Personenstandsverordnung – PStV), BGBl. Nr. 629/1983, einschließlich der Anlagen. Dies gilt insbesondere auch für die damit im Zusammenhang stehenden Verständigungen und Übermittlungen, wie etwa an die Bundesanstalt Statistik Österreich.
 (2) § 5 Abs. 3, § 11 Abs. 2, § 13 Abs. 1 Z 2, § 14, § 28 Abs. 1 und 4 und § 33 Abs. 1 Z 2 sowie die Anlagen 1 bis 10a in der Fassung der Verordnung BGBl. II Nr. 87/2017 treten mit 1. April 2017 in Kraft.
 (3) § 2 Abs. 6, § 14, § 15 Abs. 2, § 16 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 17 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 18 Abs. 1, §§ 19 bis 21, § 22 Abs. 1 und 2, § 23 Abs. 3, § 24 Abs. 1 und 4, § 25 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 26 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 27, § 33 Abs. 1, 2 und 5 sowie § 34 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 104/2018 treten mit 25. Mai 2018 in Kraft.
+(4) § 6 Abs. 1 Z 4 in der Fassung der Verordnung BGBl. II Nr. 209/2018 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40191907","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
