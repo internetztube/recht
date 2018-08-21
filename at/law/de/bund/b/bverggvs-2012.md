@@ -28,15 +28,15 @@ language_status: "official"
 - 3. die Vorgangsweise im Zusammenhang mit der außerstaatlichen Kontrolle von Vergabeverfahren gemäß Z 1 und bestimmte zivilrechtliche Konsequenzen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40136354","since":"2012-04-01"} -->
+<!-- {"label":"§ 2","id":"NOR40207149","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **Vergabeverfahren, die unterschiedlichen Regelungen unterliegen**
-§ 2. (1) Unterliegt ein Teil der Leistung eines Vergabeverfahrens den Bestimmungen des Bundesgesetzes über die Vergabe von Aufträgen, BVergG 2006, BGBl. I Nr. 17, der andere Teil der Leistung jedoch den Bestimmungen dieses Bundesgesetzes, so ist das Vergabeverfahren gemäß den Bestimmungen dieses Bundesgesetzes durchzuführen, sofern die Vergabe eines einzigen Vertrages aus objektiven Gründen gerechtfertigt ist.
-(2) Unterliegt ein Teil der Leistung eines Vergabeverfahrens den Bestimmungen dieses Bundesgesetzes und der andere Teil der Leistung weder den Bestimmungen dieses Bundesgesetzes noch den Bestimmungen des BVergG 2006, so gelten die Bestimmungen dieses Bundesgesetzes nicht, sofern die Vergabe eines einzigen Vertrages aus objektiven Gründen gerechtfertigt ist.
-(3) Die Entscheidung über die Vergabe eines einzigen Vertrages darf nicht mit der Zielsetzung erfolgen, die Anwendung des BVergG 2006 oder dieses Bundesgesetzes zu umgehen.
+§ 2. (1) Unterliegt ein Teil der Leistung eines Vergabeverfahrens den Bestimmungen des Bundesvergabegesetzes 2018 – BVergG 2018, BGBl. I Nr. 65/2018, der andere Teil der Leistung jedoch den Bestimmungen dieses Bundesgesetzes, so ist das Vergabeverfahren gemäß den Bestimmungen dieses Bundesgesetzes durchzuführen, sofern die Vergabe eines einzigen Vertrages aus objektiven Gründen gerechtfertigt ist.
+(2) Unterliegt ein Teil der Leistung eines Vergabeverfahrens den Bestimmungen dieses Bundesgesetzes und der andere Teil der Leistung weder den Bestimmungen dieses Bundesgesetzes noch den Bestimmungen des BVergG 2018, so gelten die Bestimmungen dieses Bundesgesetzes nicht, sofern die Vergabe eines einzigen Vertrages aus objektiven Gründen gerechtfertigt ist.
+(3) Die Entscheidung über die Vergabe eines einzigen Vertrages darf nicht mit der Zielsetzung erfolgen, die Anwendung des BVergG 2018 oder dieses Bundesgesetzes zu umgehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40180227","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40207150","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Geltungsbereich dieses Bundesgesetzes sind folgende Begriffsbestimmungen maßgebend:
@@ -61,6 +61,7 @@ language_status: "official"
 - 13. Bieter ist ein Unternehmer oder ein Zusammenschluss von Unternehmern, der ein Angebot eingereicht hat.
 - 14. Bietergemeinschaft ist ein Zusammenschluss mehrerer Unternehmer zum Zweck des Einreichens eines gemeinsamen Angebotes, das Leistungen auf dem Gebiet gleicher oder verschiedener Fachrichtungen zum Inhalt haben kann.
 - 15. Elektronisch ist ein Verfahren, bei dem elektronische Geräte für die Verarbeitung (einschließlich digitaler Kompression) und Speicherung von Daten zum Einsatz kommen und bei dem Informationen über Kabel, über Funk, mit optischen Verfahren oder mit anderen elektromagnetischen Verfahren übertragen, weitergeleitet und empfangen werden.
+- 15a. Elektronische Rechnung ist eine Rechnung, die in einem strukturierten elektronischen Format, das ihre automatische und elektronische Verarbeitung ermöglicht, ausgestellt, übermittelt und empfangen wird.
 - 16. Entscheidung ist jede Festlegung eines Auftraggebers im Vergabeverfahren.
   - a) Gesondert anfechtbar sind folgende, nach außen in Erscheinung tretende Entscheidungen:
     - aa) im nicht offenen Verfahren mit vorheriger Bekanntmachung: die Ausschreibung (Aufforderung zur Abgabe eines Teilnahmeantrages); die Nicht-Zulassung zur Teilnahme; die Aufforderung zur Angebotsabgabe; sonstige Festlegungen während der Angebotsfrist; das Ausscheiden eines Angebotes; die Widerrufsentscheidung; die Zuschlagsentscheidung;
@@ -89,26 +90,28 @@ language_status: "official"
   - a) Europäische Norm: Norm, die von einem europäischen Normungsgremium angenommen wird und der Öffentlichkeit zugänglich ist.
   - b) Internationale Norm: Norm, die von einem internationalen Normungsgremium angenommen wird und der Öffentlichkeit zugänglich ist.
   - c) Nationale Norm: Norm, die von einem nationalen Normungsgremium angenommen wird und der Öffentlichkeit zugänglich ist.
-- 27. Qualifizierte elektronische Signatur ist eine elektronische Signatur, die den Anforderungen von § 2 Z 3a des Signaturgesetzes (SigG), BGBl. I Nr. 190/1999, entspricht.
+- 27. Qualifizierte elektronische Signatur ist eine elektronische Signatur, die den Anforderungen von Art. 3 Z 12 der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.08.2014 S. 73, entspricht.
+- 27a. Qualifiziertes elektronisches Siegel ist ein elektronisches Siegel, das den Anforderungen von Art. 3 Z 27 der Verordnung (EU) Nr. 910/2014 entspricht.
 - 28. Regierung ist jede nationale, regionale oder lokale Gebietskörperschaft eines Mitgliedstaates der EU, einer sonstigen Vertragspartei des EWR-Abkommens oder eines Drittlands.
 - 29. Schriftlich bedeutet jede aus Wörtern und Ziffern bestehende Darstellung, die gelesen, reproduziert und mitgeteilt werden kann. Darin können auch elektronisch übermittelte und gespeicherte Informationen enthalten sein. Sofern in diesem Bundesgesetz das Erfordernis der Schriftlichkeit vorgesehen ist, wird diesem Erfordernis auch durch elektronische Form entsprochen.
 - 30. Sensible Ausrüstung, sensible Bau- oder Dienstleistungen sind Ausrüstung, Bau- oder Dienstleistungen für Sicherheitszwecke, bei denen Verschlusssachen verwendet werden oder die Verschlusssachen erfordern und/oder beinhalten.
 - 31. Sicheres Verketten ist die Verknüpfung eines Angebotsbestandteiles in elektronischer Form mit dem Angebotshauptteil durch Eintragung des jeweiligen Dateinamens und des aus dieser Datei gebildeten Hashwertes im Angebotsinhaltsverzeichnis und nachfolgendes sicheres elektronisches Signieren des Angebotshauptteiles.
 - 32. Subauftrag ist ein entgeltlicher Vertrag über die Ausführung eines Teiles des an den Auftragnehmer erteilten Auftrages.
 - 32a. Subunternehmer ist ein Unternehmer, der Teile des an den Auftragnehmer erteilten Auftrages ausführt. Die bloße Lieferung von Waren oder Bestandteilen, die zur Erbringung einer Leistung erforderlich sind, ist keine Subunternehmerleistung.
+- 32b. Syntax ist die maschinenlesbare Sprache oder der Dialekt einer maschinenlesbaren Sprache, die bzw. der für die Darstellung der in einer elektronischen Rechnung enthaltenen Datenelemente verwendet wird.
 - 33. Technische Bezugsgröße ist jeder Bezugsrahmen, der keine offizielle Norm ist und von den europäischen Normungsgremien nach den an die Bedürfnisse des Marktes angepassten Verfahren erarbeitet wurde.
 - 34. Technische Spezifikationen:
   - a) Technische Spezifikationen sind bei Bauaufträgen sämtliche, insbesondere in den Ausschreibungsunterlagen enthaltene technische Anforderungen an eine Bauleistung, ein Material, ein Erzeugnis oder eine Lieferung, mit deren Hilfe die Bauleistung, das Material, das Erzeugnis oder die Lieferung so bezeichnet werden können, dass sie ihren durch den Auftraggeber festgelegten Verwendungszweck erfüllen. Zu diesen technischen Anforderungen gehören Umweltleistungsstufen, die Konzeption für alle Anforderungen (einschließlich des Zuganges für Menschen mit Behinderung) sowie Konformitätsbewertung, Vorgaben für die Gebrauchstauglichkeit, Sicherheit oder Abmessungen, einschließlich Konformitätsbewertungsverfahren, Terminologie, Symbole, Versuchs- und Prüfmethoden, Verpackung, Kennzeichnung und Beschriftung, Gebrauchsanleitungen sowie Produktionsprozesse und methoden. Außerdem gehören dazu auch die Vorschriften für die Planung und die Berechnung von Bauwerken, die Bedingungen für die Prüfung, Inspektion und Abnahme von Bauwerken, die Konstruktionsmethoden oder verfahren und alle anderen technischen Anforderungen, die der Auftraggeber für fertige Bauwerke oder der dazu notwendigen Materialien oder Teile durch allgemeine oder spezielle Vorschriften anzugeben in der Lage ist.
   - b) Technische Spezifikationen sind bei Liefer- und Dienstleistungsaufträgen Spezifikationen, die in einem Schriftstück enthalten sind, das Merkmale für ein Erzeugnis oder eine Dienstleistung vorschreibt, wie Qualitätsstufen, Umweltleistungsstufen, die Konzeption für alle Anforderungen (einschließlich des Zuganges für Menschen mit Behinderung) sowie Konformitätsbewertung, Vorgaben für die Gebrauchstauglichkeit, Verwendung, Sicherheit oder Abmessungen des Erzeugnisses, einschließlich der Vorschriften über Verkaufsbezeichnung, Terminologie, Symbole, Prüfungen und Prüfverfahren, Verpackung, Kennzeichnung und Beschriftung, Gebrauchsanleitungen, Produktionsprozesse und methoden sowie über Konformitätsbewertungsverfahren.
 - 35. Unternehmer sind Rechtsträger wie natürliche oder juristische Personen, öffentliche Einrichtungen oder Zusammenschlüsse dieser Personen und/oder Einrichtungen, eingetragene Personengesellschaften oder Arbeits- und Bietergemeinschaften, die auf dem Markt die Ausführung von Bauleistungen, die Lieferung von Waren oder die Erbringung von Dienstleistungen anbieten.
-- 36. Verbundenes Unternehmen ist jedes Unternehmen, dessen Jahresabschluss gemäß § 228 des Unternehmensgesetzbuches (UGB), dRGBl. S 219/1897, mit demjenigen des Auftraggebers, Bewerbers oder Bieters konsolidiert ist; im Fall von Auftraggebern, Bewerbern oder Bietern, die nicht unter diese Bestimmung fallen, sind verbundene Unternehmen diejenigen, auf die der Auftraggeber, Bewerber oder Bieter unmittelbar oder mittelbar einen beherrschenden Einfluss ausüben kann oder die einen beherrschenden Einfluss auf den Auftraggeber, Bewerber oder Bieter ausüben können oder die ebenso wie der Auftraggeber, Bewerber oder Bieter dem beherrschenden Einfluss eines anderen Unternehmens unterliegen, sei es auf Grund der Eigentumsverhältnisse, der finanziellen Beteiligung oder der für das Unternehmen geltenden sonstigen Vorschriften. Ein beherrschender Einfluss ist zu vermuten, wenn ein Unternehmen unmittelbar oder mittelbar die Mehrheit des gezeichneten Kapitals eines anderen Unternehmens besitzt oder über die Mehrheit der mit den Anteilen eines anderen Unternehmens verbundenen Stimmrechte verfügt oder mehr als die Hälfte der Mitglieder des Verwaltungs-, Leitungs- oder Aufsichtsorgans eines anderen Unternehmens bestellen kann.
+- 36. Verbundene Unternehmen sind Unternehmen gemäß § 189a Z 8 des Unternehmensgesetzbuches – UGB, dRGBl. S 219/1897, deren Jahresabschluss mit demjenigen des Auftraggebers, Bewerbers oder Bieters konsolidiert ist; ferner gelten als verbundene Unternehmen im Sinne dieses Bundesgesetzes diejenigen Unternehmen, auf die der Auftraggeber, Bewerber oder Bieter unmittelbar oder mittelbar einen beherrschenden Einfluss ausüben kann oder die einen beherrschenden Einfluss auf den Auftraggeber, Bewerber oder Bieter ausüben können oder die gemeinsam mit dem Auftraggeber, Bewerber oder Bieter dem beherrschenden Einfluss eines anderen Unternehmens unterliegen, sei es aufgrund der Eigentumsverhältnisse, der finanziellen Beteiligung oder der für das Unternehmen geltenden sonstigen Vorschriften. Ein beherrschender Einfluss ist zu vermuten, wenn ein Unternehmen unmittelbar oder mittelbar die Mehrheit des gezeichneten Kapitals eines anderen Unternehmens hält oder über die Mehrheit der mit den Anteilen eines anderen Unternehmens verbundenen Stimmrechte verfügt oder mehr als die Hälfte der Mitglieder des Verwaltungs-, Leitungs- oder Aufsichtsorgans eines anderen Unternehmens bestellen kann.
 - 37. Vergabekontrollbehörden sind die zur Kontrolle der Vergabe von diesem Bundesgesetz unterliegenden Leistungen durch diesem Bundesgesetz unterliegende Auftraggeber berufenen Verwaltungsbehörden oder Verwaltungsgerichte.
 - 38. Vergebende Stelle ist jene Organisationseinheit oder jener Bevollmächtigter des Auftraggebers, die bzw. der das Vergabeverfahren für den Auftraggeber durchführt.
 - 39. Verschlusssachen (klassifizierte Informationen) sind Informationen bzw. Material, denen (dem) unabhängig von Form, Beschaffenheit oder Art der Übermittlung ein Geheimhaltungsgrad zugewiesen ist oder für die (das) eine Schutzbedürftigkeit anerkannt wurde und die (das) im Interesse der nationalen Sicherheit und nach den geltenden Rechts- und Verwaltungsvorschriften gegen Missbrauch, Zerstörung, Entfernung, Bekanntgabe, Verlust oder Zugriff durch Unbefugte oder jede andere Art der Preisgabe an Unbefugte geschützt werden müssen (muss).
 - 40. Verteidigungsnorm (militärische Norm) ist eine technische Spezifikation, die von einem Normungsgremium, das auf die Ausarbeitung technischer Spezifikationen für die wiederholte oder ständige Anwendung im Verteidigungsbereich spezialisiert ist, gebilligt wurde und deren Einhaltung nicht zwingend vorgeschrieben ist.
 - 41. Widerrufsentscheidung ist die an Unternehmer abgegebene, nicht verbindliche Absichtserklärung, ein Vergabeverfahren widerrufen zu wollen.
 - 42. Widerrufserklärung (Widerruf) ist die an Unternehmer abgegebene Erklärung des Auftraggebers, ein Vergabeverfahren ohne Zuschlagserteilung bzw. ohne Ermittlung des oder der Gewinner(s) bzw. des oder der Teilnehmer(s) zu beenden.
-- 43. Zeitstempel ist eine elektronische Bescheinigung, dass bestimmte elektronische Daten zu einem bestimmten Zeitpunkt vorgelegen sind
+- 43. Zeitstempel ist ein qualifizierter elektronischer Zeitstempel, der den Anforderungen von Art. 3 Z 34 der Verordnung (EU) Nr. 910/2014 entspricht.
 - 44. Zentrale Beschaffungsstelle ist ein Auftraggeber gemäß § 4 Z 1 bis 3 bzw. ein Auftraggeber eines anderen Mitgliedstaates der EU oder einer sonstigen Vertragspartei des EWR-Abkommens, der die in diesen Rechtsvorschriften enthaltenen Anforderungen erfüllt, oder eine europäische öffentliche Einrichtung, der bzw. die
   - a) für Auftraggeber bestimmte Waren und/oder Dienstleistungen erwirbt oder
   - b) für Auftraggeber Aufträge vergibt oder für Auftraggeber Rahmenvereinbarungen über Bau-, Liefer- oder Dienstleistungen abschließt.
@@ -117,7 +120,7 @@ language_status: "official"
 - 47. Zuschlagserteilung (Zuschlag) ist die an den Bieter abgegebene schriftliche Erklärung, sein Angebot anzunehmen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40136356","since":"2012-04-01"} -->
+<!-- {"label":"§ 4","id":"NOR40207151","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **2. Teil**
 **Vergabeverfahren für Auftraggeber**
@@ -133,8 +136,8 @@ language_status: "official"
   - b) zumindest teilrechtsfähig sind und
   - c) überwiegend von Auftraggebern gemäß Z 1 oder anderen Einrichtungen im Sinne der Z 2 finanziert werden oder die hinsichtlich ihrer Leitung der Aufsicht durch letztere unterliegen oder deren Verwaltungs-, Leitungs- oder Aufsichtsorgan mehrheitlich aus Mitgliedern besteht, die von Auftraggebern gemäß Z 1 oder anderen Einrichtungen im Sinne der Z 2 ernannt worden sind,
 - 3. Verbände, die aus einem oder mehreren Auftraggebern gemäß Z 1 oder 2 bestehen,
-- 4. öffentliche Unternehmen gemäß § 165 Abs. 2 BVergG 2006, die eine Sektorentätigkeit gemäß den §§ 167 bis 172 BVergG 2006 ausüben,
-- 5. private Auftraggeber, die nicht unter Z 1 bis 4 fallen und eine Sektorentätigkeit gemäß den §§ 167 bis 172 BVergG 2006 auf der Grundlage von besonderen oder ausschließlichen Rechten gemäß § 166 Abs. 2 BVergG 2006 ausüben.
+- 4. öffentliche Unternehmen gemäß § 168 Abs. 2 BVergG 2018, die eine Sektorentätigkeit gemäß den §§ 170 bis 175 BVergG 2018 ausüben,
+- 5. private Auftraggeber, die nicht unter Z 1 bis 4 fallen und eine Sektorentätigkeit gemäß den §§ 170 bis 175 BVergG 2018 auf der Grundlage von besonderen oder ausschließlichen Rechten gemäß § 169 Abs. 2 BVergG 2018 ausüben.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40136357","since":"2012-04-01"} -->
@@ -285,11 +288,11 @@ ab 1.1.2026: 5 404 000 Euro)
 § 15. Der geschätzte Auftragswert einer Rahmenvereinbarung ist der für ihre gesamte Laufzeit geschätzte Gesamtwert aller auf Grund dieser Rahmenvereinbarung voraussichtlich zu vergebenden Aufträge.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40136368","since":"2012-04-01"} -->
+<!-- {"label":"§ 16","id":"NOR40207152","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **Änderung der Schwellen- oder Loswerte**
-§ 16. (1) Der Bundeskanzler kann durch Verordnung anstelle der in den §§ 10 Abs. 1, 13 Abs. 4 und 5, 14 Abs. 5 und 6, 30 Abs. 1 und 9, 32 Abs. 2, 33 Abs. 2, 104 Abs. 5, 117 sowie 123 Abs. 3, 5 und 6 festgesetzten Schwellen- oder Loswerte, soweit dies auf Grund von völkerrechtlichen Verpflichtungen Österreichs oder von unionsrechtlichen Vorschriften erforderlich oder zulässig ist oder dies im Interesse einer einheitlichen oder wirtschaftlicheren Vorgangsweise bei der Vergabe von Aufträgen zweckmäßig ist, andere Schwellen- oder Loswerte festsetzen.
-(2) Sofern die in den §§ 10 Abs. 1 und 117 festgesetzten Schwellenwerte an die von der Kommission gemäß dem Verfahren des Art. 68 der Richtlinie 2009/81/EG geänderten Schwellenwerte angeglichen werden sollen, hat der Bundeskanzler die neu festgesetzten Schwellenwerte im Bundesgesetzblatt kundzumachen.
+§ 16. (1) Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz kann durch Verordnung anstelle der in den §§ 10 Abs. 1, 13 Abs. 4 und 5, 14 Abs. 5 und 6, 30 Abs. 1 und 9, 32 Abs. 2, 33 Abs. 2, 104 Abs. 5, 117 sowie 123 Abs. 3, 5 und 6 festgesetzten Schwellen- oder Loswerte, soweit dies auf Grund von völkerrechtlichen Verpflichtungen Österreichs oder von unionsrechtlichen Vorschriften erforderlich oder zulässig ist oder dies im Interesse einer einheitlichen oder wirtschaftlicheren Vorgangsweise bei der Vergabe von Aufträgen zweckmäßig ist, andere Schwellen- oder Loswerte festsetzen.
+(2) Die Angleichung der Schwellenwerte gemäß den §§ 10 Abs. 1 und 117 an die von der Kommission gemäß dem Verfahren des Art. 68 der Richtlinie 2009/81/EG neu festgesetzten Schwellenwerte ist vom Bundesminister für Verfassung, Reformen, Deregulierung und Justiz im Bundesgesetzblatt kundzumachen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40136369","since":"2012-04-01"} -->
@@ -503,7 +506,7 @@ nicht erreicht.
 (3) Bei einer Direktvergabe mit vorheriger Bekanntmachung sind alle wesentlichen Festlegungen und Vorgänge im Vergabeverfahren schriftlich festzuhalten.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40136387","since":"2012-04-01"} -->
+<!-- {"label":"§ 35","id":"NOR40207153","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **3. Hauptstück**
 **Bestimmungen für die Durchführung von Vergabeverfahren**
@@ -513,26 +516,26 @@ nicht erreicht.
 § 35. (1) Die Übermittlung von Ausschreibungsunterlagen, Mitteilungen, Anträgen, Aufforderungen und Benachrichtigungen sowie jeder sonstige Informationsaustausch zwischen Auftraggebern und Unternehmern kann, sofern in diesem Bundesgesetz nicht anderes bestimmt ist oder der Auftraggeber nicht ausnahmsweise anderes festlegt, wahlweise per Telefax oder elektronisch – in begründeten Ausnahmefällen auch brieflich – erfolgen. Minder bedeutsame Mitteilungen, Aufforderungen, Benachrichtigungen und Informationen können auch mündlich oder telefonisch übermittelt werden.
 (2) Die zur Informationsübermittlung ausgewählten Kommunikationsmittel müssen allgemein verfügbar sein und dürfen nicht zu Diskriminierungen führen. Bei elektronischen Kommunikationsmitteln dürfen überdies die technischen Merkmale keinen diskriminierenden Charakter haben und die Kommunikationsmittel müssen mit den allgemein verbreiteten Erzeugnissen der Informations- und Kommunikationstechnologie kompatibel sein.
 (3) Die Zulässigkeit der Abgabe elektronischer Angebote ist möglichst frühzeitig, spätestens jedoch in den Ausschreibungsunterlagen bekannt zu geben.
-(4) Eine elektronische Übermittlung von Ausschreibungsunterlagen, Angeboten und Dokumenten, die im Zusammenhang mit der Angebotsbewertung stehen, hat unter Verwendung einer qualifizierten elektronischen Signatur bzw. so zu erfolgen, dass die Überprüfbarkeit der Vollständigkeit, Echtheit und Unverfälschtheit der übermittelten Datensätze mit der Qualität einer qualifizierten elektronischen Signatur gewährleistet ist.
+(4) Bei Übermittlung von Ausschreibungsunterlagen und Angeboten sind diese mit einer qualifizierten elektronischen Signatur, einem qualifizierten elektronischen Siegel oder einer Amtssignatur gemäß § 19 Abs. 1 des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004, zu versehen bzw. hat die Übermittlung so zu erfolgen, dass die Vollständigkeit, Echtheit und Unverfälschtheit der Datensätze mit einer Qualität gewährleistet ist, die mit der Qualität einer qualifizierten elektronischen Signatur bzw. eines qualifizierten elektronischen Siegels vergleichbar ist.
 (5) Die gewählte Art der elektronischen Informationsübermittlung gemäß Abs. 4 hat jedenfalls sicherzustellen, dass die Vollständigkeit, Echtheit, Unverfälschtheit und die Vertraulichkeit der übermittelten Informationen gewährleistet ist. Die Anforderungen an die Vorrichtungen für die Entgegennahme von elektronisch übermittelten Datensätzen im Zusammenhang mit einem Vergabeverfahren müssen den Anforderungen des Anhanges X entsprechen.
 (6) Auftraggeber und Unternehmer haben zwingend eine Faxnummer oder eine elektronische Adresse bekannt zu geben, an die sämtliche Unterlagen und Informationen rechtsgültig übermittelt werden können. Elektronisch übermittelte Sendungen gelten als übermittelt, sobald ihre Daten in den elektronischen Verfügungsbereich des Empfängers gelangt sind.
 (7) Niederschriften, Auskunftsersuchen von Unternehmern, Auskünfte des Auftraggebers sowie sämtliche der Vergabeentscheidung zu Grunde liegenden Erklärungen und Dokumente (zB Angebote, Nachweise) sind, sofern sie ausschließlich in elektronischer Form erstellt bzw. übermittelt werden, in jener Form und mit jenem Inhalt, die oder den sie zum Zeitpunkt des Verfassens oder des Absendens vom bzw. Einlangens beim Auftraggeber aufweisen, so eindeutig zu kennzeichnen, dass ein nachträgliches Verändern des Inhaltes sowie des Zeitpunktes des Verfassens, des Absendens vom bzw. des Einlangens beim Auftraggeber feststellbar ist.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40136388","since":"2012-04-01"} -->
+<!-- {"label":"§ 36","id":"NOR40207154","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **Statistische Verpflichtungen der Auftraggeber**
-§ 36. (1) Auftraggeber haben bis zum 31. August jedes Jahres – bei Auftraggebern, die in den Vollziehungsbereich eines Landes fallen, im Wege der jeweiligen Landesregierung – dem Bundesminister für Wirtschaft, Familie und Jugend zur Weiterleitung an die Kommission statistische Aufstellungen über die im vorangegangenen Jahr im Oberschwellenbereich vergebenen Aufträge zu übermitteln.
+§ 36. (1) Auftraggeber haben bis zum 31. August jedes Jahres – bei Auftraggebern, die in den Vollziehungsbereich eines Landes fallen, im Wege der jeweiligen Landesregierung – dem Bundesminister für Digitalisierung und Wirtschaftsstandort zur Weiterleitung an die Kommission statistische Aufstellungen über die im vorangegangenen Jahr im Oberschwellenbereich vergebenen Aufträge zu übermitteln.
 (2) Die statistischen Aufstellungen gemäß Abs. 1 haben jedenfalls die nachfolgenden Angaben für Verfahren im Oberschwellenbereich zu enthalten:
 - 1. die Anzahl und den Wert der vergebenen Aufträge aufgeschlüsselt nach den Warenbereichen, nach den Bauarbeiten bzw. nach den Dienstleistungen gemäß den entsprechenden Kategorien des Gemeinsamen Vokabulars für das öffentliche Auftragswesen (CPV), sowie
 - 2. Anzahl und Wert der Vergabeverfahren, die ohne vorherige Bekanntmachung durchgeführt wurden, aufgeschlüsselt nach den Ziffern gemäß § 25.
-(3) Soweit die Kommission im dafür vorgesehenen Verfahren festlegt, dass die statistischen Aufstellungen weitere, gegebenenfalls auch den Unterschwellenbereich betreffende Angaben zu enthalten haben, hat der Bundeskanzler durch Verordnung nähere Bestimmungen über diese, nach den Festlegungen der Kommission erforderlichen, weiteren Angaben zu erlassen.
+(3) Soweit die Kommission im dafür vorgesehenen Verfahren festlegt, dass die statistischen Aufstellungen weitere, gegebenenfalls auch den Unterschwellenbereich betreffende Angaben zu enthalten haben, hat der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz durch Verordnung nähere Bestimmungen über diese, nach den Festlegungen der Kommission erforderlichen, weiteren Angaben zu erlassen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40136389","since":"2012-04-01"} -->
+<!-- {"label":"§ 37","id":"NOR40207155","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **Übermittlung von sonstigen Unterlagen**
-§ 37. Soweit dieses Bundesgesetz, mit Ausnahme der Mitteilungs- oder Übermittlungspflichten im Rahmen des Korrekturmechanismus bzw. eines Verfahrens der Republik Österreich mit der Kommission gemäß § 138, Mitteilungs- oder Berichtspflichten an die Kommission, an andere Mitgliedstaaten der EU oder an sonstige Vertragsparteien des EWR-Abkommens vorsieht, hat bei Vergabeverfahren, die in den Vollziehungsbereich des Bundes fallen, der Auftraggeber, bei Vergabeverfahren, die in den Vollziehungsbereich eines Landes fallen, der Auftraggeber im Wege der jeweiligen Landesregierung dem Bundesminister für Wirtschaft, Familie und Jugend die erforderlichen Unterlagen zur Verfügung zu stellen. Dieser hat die Unterlagen im Wege der Ständigen Vertretung Österreichs bei der EU an die Kommission, an andere Mitgliedstaaten der EU oder an sonstige Vertragsparteien des EWR-Abkommens weiterzuleiten und den Bundeskanzler davon zu unterrichten.
+§ 37. Soweit dieses Bundesgesetz, mit Ausnahme des § 138, Mitteilungs- oder Berichtspflichten an die Kommission oder Vertragsparteien des EWR-Abkommens vorsieht, hat der Auftraggeber bei Vergabeverfahren – bei jenen, die in den Vollziehungsbereich eines Landes fallen, im Wege der jeweiligen Landesregierung – dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz die erforderlichen Unterlagen zur Verfügung zu stellen. Dieser hat die Unterlagen an die Kommission und an die anderen Vertragsparteien des EWR-Abkommens weiterzuleiten.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40136390","since":"2012-04-01"} -->
@@ -565,20 +568,20 @@ nicht erreicht.
 (2) Das Beschafferprofil kann Bekanntmachungen, Angaben über laufende Vergabeverfahren, geplante Aufträge, vergebene Aufträge, widerrufene Verfahren sowie alle sonstigen Informationen betreffend ein Vergabeverfahren oder Informationen von allgemeinem Interesse wie Kontaktstelle, Telefon- oder Faxnummer, Postanschrift und elektronische Adresse enthalten.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40180232","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
+<!-- {"label":"§ 41","id":"NOR40207156","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **Freiwillige Bekanntmachungen auf Unionsebene**
 § 41. (1) Der Auftraggeber kann Bekanntmachungen und Mitteilungen, die nicht einer Bekanntmachungsverpflichtung gemäß diesem Bundesgesetz unterliegen, der Kommission unter Verwendung allenfalls existierender einschlägiger Standardformulare für Bekanntmachungen übermitteln.
 (2) Sofern ein Auftraggeber der Ansicht ist, dass die Durchführung eines Vergabeverfahrens ohne vorherige Bekanntmachung im Oberschwellenbereich zulässig ist, kann der Auftraggeber der Kommission unter Verwendung des einschlägigen Standardformulars für Bekanntmachungen die Entscheidung bekannt geben, welchem Bieter der Zuschlag erteilt werden soll.
-(3) Die Übermittlung der Bekanntmachungen und Mitteilungen gemäß Abs. 1 und 2 hat auf elektronischem Weg nach den vom Bundeskanzler gemäß § 42 kundgemachten Verfahren für die Übermittlung von Bekanntmachungen und Mitteilungen zu erfolgen. Der Auftraggeber muss den Tag der Absendung der Bekanntmachung nachweisen können.
+(3) Die Übermittlung der Bekanntmachungen und Mitteilungen gemäß Abs. 1 und 2 hat auf elektronischem Weg nach den vom Bundesminister für Verfassung, Reformen, Deregulierung und Justiz gemäß § 42 kundgemachten Verfahren für die Übermittlung von Bekanntmachungen und Mitteilungen zu erfolgen. Der Auftraggeber muss den Tag der Absendung der Bekanntmachung nachweisen können.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40136394","since":"2012-04-01"} -->
+<!-- {"label":"§ 42","id":"NOR40207157","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **2. Unterabschnitt**
 **Besondere Bekanntmachungsbestimmungen für den Oberschwellenbereich**
 **Bekanntmachungen auf Unionsebene**
-§ 42. Der Auftraggeber hat Bekanntmachungen und Mitteilungen der Kommission unter Verwendung der einschlägigen Standardformulare für Bekanntmachungen und gemäß den Anforderungen des Anhanges IX zu übermitteln. Als Übermittlung gilt auch die zur Verfügung Stellung der Daten der Bekanntmachungen und Mitteilungen im online-Verfahren. Die Übermittlung der Bekanntmachungen und Mitteilungen hat auf elektronischem Weg, in Ausnahmefällen auch per Fax, zu erfolgen. Der Bundeskanzler hat die von der Kommission festgelegten Verfahren für die Übermittlung von Bekanntmachungen und Mitteilungen im Bundesgesetzblatt kundzumachen. Der Auftraggeber muss den Tag der Absendung der Bekanntmachung nachweisen können. Falls Daten online zur Verfügung gestellt werden, gilt als Absendung die Eintragung der Daten im online-System.
+§ 42. Der Auftraggeber hat Bekanntmachungen und Mitteilungen der Kommission unter Verwendung der einschlägigen Standardformulare für Bekanntmachungen und gemäß den Anforderungen des Anhanges IX zu übermitteln. Als Übermittlung gilt auch die zur Verfügung Stellung der Daten der Bekanntmachungen und Mitteilungen im online-Verfahren. Die Übermittlung der Bekanntmachungen und Mitteilungen hat auf elektronischem Weg, in Ausnahmefällen auch per Fax, zu erfolgen. Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz hat die von der Kommission festgelegten Verfahren für die Übermittlung von Bekanntmachungen und Mitteilungen im Bundesgesetzblatt kundzumachen. Der Auftraggeber muss den Tag der Absendung der Bekanntmachung nachweisen können. Falls Daten online zur Verfügung gestellt werden, gilt als Absendung die Eintragung der Daten im online-System.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40136395","since":"2012-04-01"} -->
@@ -587,10 +590,10 @@ nicht erreicht.
 § 43. Bei Bekanntmachungen haben die Auftraggeber zur Beschreibung des Auftragsgegenstandes die Bezeichnungen und Codes des Gemeinsamen Vokabulars für das öffentliche Auftragswesen (CPV) zu verwenden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40136396","since":"2012-04-01"} -->
+<!-- {"label":"§ 44","id":"NOR40207158","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **Bekanntmachungen in Österreich und in sonstigen Medien**
-§ 44. (1) Der Bundeskanzler und die Landesregierungen haben für den jeweiligen Vollziehungsbereich durch Verordnung jeweils ein elektronisches Publikationsmedium festzulegen, in welchem die Auftraggeber zusätzliche Bekanntmachungen im Oberschwellenbereich veröffentlichen können oder jedenfalls zu veröffentlichen haben. In dieser Verordnung sind nähere Festlegungen hinsichtlich der Übermittlung der Bekanntmachungen an das Publikationsmedium sowie der im Zuge der Übermittlung und der Veröffentlichung der Bekanntmachungen zu beachtenden Modalitäten und zu erbringenden Leistungen zu treffen.
+§ 44. (1) Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz und die Landesregierungen haben für den jeweiligen Vollziehungsbereich durch Verordnung jeweils ein elektronisches Publikationsmedium festzulegen, in welchem die Auftraggeber zusätzliche Bekanntmachungen im Oberschwellenbereich veröffentlichen können oder jedenfalls zu veröffentlichen haben. In dieser Verordnung sind nähere Festlegungen hinsichtlich der Übermittlung der Bekanntmachungen an das Publikationsmedium sowie der im Zuge der Übermittlung und der Veröffentlichung der Bekanntmachungen zu beachtenden Modalitäten und zu erbringenden Leistungen zu treffen.
 (2) Bei einer Bekanntmachung gemäß Abs. 1 muss die Verfügbarkeit der Inhalte zumindest bis zum Ablauf der Bewerbungs- oder Angebotsfrist gewährleistet sein.
 (3) Weitere Bekanntmachungen in sonstigen geeigneten Publikationsmedien stehen den Auftraggebern frei.
 (4) Bekanntmachungen gemäß Abs. 1 oder 3 in amtlichen oder privaten Publikationsmedien dürfen nicht vor dem Tag der Absendung der Bekanntmachung an die Kommission veröffentlicht werden. Die Bekanntmachungen dürfen ausschließlich jene Informationen enthalten, die in den an die Kommission abgesendeten Bekanntmachungen enthalten sind oder die als Vorinformation in einem Beschafferprofil veröffentlicht wurden. Die Bekanntmachungen haben das Datum der Absendung der Bekanntmachung an die Kommission bzw. das Datum der Veröffentlichung im Beschafferprofil anzugeben.
@@ -684,20 +687,20 @@ Die Vorinformation ist so bald als möglich nach Genehmigung des Vorhabens für 
 § 53. Die in § 52 vorgesehene Frist für den Eingang der Angebote im nicht offenen Verfahren mit vorheriger Bekanntmachung kann auf 22 Tage verkürzt werden, sofern der Auftraggeber mindestens 52 Tage, höchstens aber zwölf Monate vor dem Zeitpunkt der Absendung einer Bekanntmachung gemäß den §§ 38 und 42 der Kommission eine Vorinformation gemäß § 45 zur Veröffentlichung übermittelt hat. Die Angebotsfrist beginnt bei nicht offenen Verfahren mit vorheriger Bekanntmachung mit dem Tag der Absendung der Aufforderung zur Abgabe von Angeboten. Die Vorinformation muss die in Anhang VI angeführten Angaben für die Bekanntmachung einer Vorinformation enthalten, soweit diese zum Zeitpunkt der Veröffentlichung der Vorinformation vorliegen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40136406","since":"2012-04-01"} -->
+<!-- {"label":"§ 54","id":"NOR40207159","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **Verkürzte Angebots- und Teilnahmefristen bei Verwendung elektronischer Medien**
-§ 54. (1) Sofern Bekanntmachungen unter Verwendung des einschlägigen Standardformulars elektronisch erstellt und auf elektronischem Weg nach den vom Bundeskanzler gemäß § 42 kundgemachten Verfahren für die Übermittlung von Bekanntmachungen und Mitteilungen übermittelt werden, kann im nicht offenen Verfahren mit vorheriger Bekanntmachung, im Verhandlungsverfahren mit vorheriger Bekanntmachung und beim wettbewerblichen Dialog die Frist für den Eingang der Anträge auf Teilnahme am Vergabeverfahren (§ 51) um sieben Tage verkürzt werden.
+§ 54. (1) Sofern Bekanntmachungen unter Verwendung des einschlägigen Standardformulars elektronisch erstellt und auf elektronischem Weg nach den vom Bundesminister für Verfassung, Reformen, Deregulierung und Justiz gemäß § 42 kundgemachten Verfahren für die Übermittlung von Bekanntmachungen und Mitteilungen übermittelt werden, kann im nicht offenen Verfahren mit vorheriger Bekanntmachung, im Verhandlungsverfahren mit vorheriger Bekanntmachung und beim wettbewerblichen Dialog die Frist für den Eingang der Anträge auf Teilnahme am Vergabeverfahren (§ 51) um sieben Tage verkürzt werden.
 (2) Die Angebotsfristen im nicht offenen Verfahren mit vorheriger Bekanntmachung (§ 52) kann um fünf Tage verkürzt werden, wenn der Auftraggeber ab dem Zeitpunkt der erstmaligen Verfügbarkeit der jeweiligen Bekanntmachung die Ausschreibungsunterlagen und alle zusätzlichen das Vergabeverfahren betreffende Unterlagen auf elektronischem Weg frei, direkt und vollständig verfügbar gemacht hat. In der Bekanntmachung ist die Internet-Adresse anzugeben, unter der diese Unterlagen abrufbar sind.
 (3) Die Fristverkürzungen gemäß Abs. 1 und 2 sind kumulierbar.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40136407","since":"2012-04-01"} -->
+<!-- {"label":"§ 55","id":"NOR40207160","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **Verkürzte Teilnahme- und Angebotsfristen im beschleunigten Verfahren bei Dringlichkeit**
 § 55. Der Auftraggeber kann, sofern aus Gründen der Dringlichkeit die Einhaltung der regulären oder der verkürzten Fristen gemäß den §§ 51 bis 54 nicht möglich ist, im nicht offenen Verfahren mit vorheriger Bekanntmachung und im Verhandlungsverfahren mit vorheriger Bekanntmachung folgende Fristen vorsehen:
 - 1. mindestens 15 Tage für den Eingang der Anträge auf Teilnahme am Vergabeverfahren, gerechnet vom Tag der Absendung der Bekanntmachung;
-- 2. mindestens 10 Tage für den Eingang der Anträge auf Teilnahme am Vergabeverfahren, gerechnet vom Tag der Absendung der Bekanntmachung, sofern die Bekanntmachung unter Verwendung des einschlägigen Standardformulars elektronisch erstellt und auf elektronischem Weg nach den vom Bundeskanzler gemäß § 42 kundgemachten Verfahren für die Übermittlung von Bekanntmachungen und Mitteilungen übermittelt wurde;
+- 2. mindestens 10 Tage für den Eingang der Anträge auf Teilnahme am Vergabeverfahren, gerechnet vom Tag der Absendung der Bekanntmachung, sofern die Bekanntmachung unter Verwendung des einschlägigen Standardformulars elektronisch erstellt und auf elektronischem Weg nach den vom Bundesminister für Verfassung, Reformen, Deregulierung und Justiz gemäß § 42 kundgemachten Verfahren für die Übermittlung von Bekanntmachungen und Mitteilungen übermittelt wurde;
 - 3. im nicht offenen Verfahren mit vorheriger Bekanntmachung mindestens 10 Tage für den Eingang der Angebote, gerechnet vom Tag der Absendung der Aufforderung zur Angebotsabgabe.
 
 ## § 56
@@ -769,7 +772,7 @@ zu belegen haben. Nachweise dürfen nur so weit festgelegt werden, wie es durch 
 (2) Der Auftraggeber hat überdies über für die Zuschlagserteilung in Betracht kommende Bewerber, Bieter und deren Subunternehmer eine Auskunft aus der Verwaltungsstrafevidenz der Wiener Gebietskrankenkasse als Kompetenzzentrum Lohn und Sozialdumping Bekämpfung (Kompetenzzentrum LSDB) gemäß § 7n des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, einzuholen, ob diesen eine rechtskräftige Entscheidung gemäß § 7k AVRAG zuzurechnen ist. Diese Auskunft darf nicht älter als sechs Monate sein.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40180236","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
+<!-- {"label":"§ 61","id":"NOR40207161","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **Nachweis der beruflichen Zuverlässigkeit**
 § 61. (1) Der Auftraggeber hat als Nachweis für die berufliche Zuverlässigkeit gemäß § 59 Abs. 1 Z 2 festzulegen, dass die Unternehmer zu belegen haben, dass kein Ausschlussgrund gemäß § 57 Abs. 1 vorliegt. Der Auftraggeber hat überdies über für die Zuschlagserteilung in Betracht kommende Bewerber, Bieter und deren Subunternehmer eine Auskunft aus der zentralen Verwaltungsstrafevidenz des Bundesministers für Finanzen gemäß § 28b des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, und eine Auskunft aus der Verwaltungsstrafevidenz des Kompetenzzentrums LSDB gemäß § 7n AVRAG einzuholen, ob diesen eine rechtskräftige Bestrafung gemäß § 28 Abs. 1 Z 1 AuslBG oder gemäß § 7i Abs. 4 oder 5 AVRAG zuzurechnen ist. Diese Auskünfte dürfen nicht älter als sechs Monate sein.
@@ -778,7 +781,7 @@ zu belegen haben. Nachweise dürfen nur so weit festgelegt werden, wie es durch 
 - 2. gemäß § 57 Abs. 1 Z 7 durch Vorlage des letztgültigen Kontoauszuges der zuständigen Sozialversicherungsanstalt oder die letztgültige Rückstandsbescheinigung gemäß § 229a Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, oder gleichwertiger Dokumente der zuständigen Behörden des Herkunftslandes des Unternehmers
 erbracht werden.
 (3) Werden die in Abs. 2 genannten Bescheinigungen, Rückstandsbescheinigungen, Kontoauszüge oder Dokumente im Herkunftsland des Unternehmers nicht ausgestellt oder werden darin nicht alle in § 57 Abs. 1 Z 1 bis 4 und 7 vorgesehenen Fälle erwähnt, kann der Auftraggeber eine eidesstattliche Erklärung oder eine entsprechende, vor einer dafür zuständigen Gerichts- oder Verwaltungsbehörde, vor einem Notar oder vor einer dafür qualifizierten Berufsorganisation des Herkunftslandes des Unternehmers abgegebene Erklärung des Unternehmers verlangen, dass kein Ausschlussgrund gemäß § 57 Abs. 1 Z 1 bis 4 und 7 vorliegt.
-(4) Die Behörden und Stellen, welche Bescheinigungen gemäß Abs. 2 und 3 ausstellen, sind vom Bundesminister für Wirtschaft, Familie und Jugend dem Bundesminister für europäische und internationale Angelegenheiten zur Weiterleitung an die Kommission, die anderen Mitgliedstaaten der EU und die sonstigen Vertragspartei des EWR-Abkommens bekannt zu geben. Der Bundesminister für Wirtschaft, Familie und Jugend hat den Bundeskanzler über den Inhalt dieses Schreibens zu informieren.
+(4) Die Behörden und Stellen, welche Bescheinigungen gemäß Abs. 2 und 3 ausstellen, sind vom Bundesminister für Digitalisierung und Wirtschaftsstandort dem Bundesminister für Europa, Integration und Äußeres zur Weiterleitung an die Kommission, die anderen Mitgliedstaaten der EU und die sonstigen Vertragspartei des EWR-Abkommens bekannt zu geben. Der Bundesminister für Digitalisierung und Wirtschaftsstandort hat den Bundesminister für Verfassung, Reformen, Deregulierung und Justiz über den Inhalt dieses Schreibens zu informieren.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40180237","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
@@ -1277,7 +1280,7 @@ Sind die zusätzlichen Unterlagen im Sinne der Z 1 nicht beim Auftraggeber verf�
 - 5. ob das Angebot den sonstigen Bestimmungen der Ausschreibung entspricht, insbesondere ob es formrichtig und vollständig ist.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40136456","since":"2012-04-01"} -->
+<!-- {"label":"§ 104","id":"NOR40207169","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **Prüfung der Angemessenheit der Preise – vertiefte Angebotsprüfung**
 § 104. (1) Die Angemessenheit der Preise ist in Bezug auf die ausgeschriebene oder alternativ angebotene Leistung und unter Berücksichtigung aller Umstände, unter denen sie zu erbringen sein wird, zu prüfen.
@@ -1287,7 +1290,7 @@ Sind die zusätzlichen Unterlagen im Sinne der Z 1 nicht beim Auftraggeber verf�
 - 2. nach Prüfung gemäß Abs. 2 begründete Zweifel an der Angemessenheit von Preisen bestehen.
 (4) Bei einer vertieften Angebotsprüfung ist zu prüfen, ob die Preise betriebswirtschaftlich erklär- und nachvollziehbar sind.
 (5) Im Zuge der vertieften Angebotsprüfung muss der Auftraggeber vom Bieter eine verbindliche schriftliche – bei minder bedeutsamen Unklarheiten auch mündliche oder telefonische – Aufklärung verlangen. Die anschließende Prüfung hat unter Berücksichtigung der eingegangenen Erläuterungen bzw. der vom Bieter allenfalls vorgelegten Nachweise zu erfolgen. Der Auftraggeber hat insbesondere Erläuterungen in Bezug auf die Wirtschaftlichkeit des gewählten Fertigungs- oder Bauverfahrens bzw. der Erbringung der Dienstleistung, die gewählten technischen Lösungen, außergewöhnlich günstige Bedingungen, über die der Bieter bei der Erbringung der Leistung verfügt, die Originalität der vom Bieter angebotenen Leistung, die am Ort der Leistungserbringung geltenden arbeits- und sozialrechtlichen Bestimmungen oder die etwaige Gewährung einer staatlichen Beihilfe an den Bieter bei der Überprüfung entsprechend zu berücksichtigen. Die vom Bieter erteilten Auskünfte sind der Niederschrift über die Prüfung der Angebote beizuschließen. Bei Vergabeverfahren im Unterschwellenbereich kann von der Vorgehensweise gemäß diesem Absatz abgesehen werden.
-(6) Stellt der Auftraggeber bei einem Vergabeverfahren im Oberschwellenbereich fest, dass ein Angebotspreis im Verhältnis zur Leistung ungewöhnlich niedrig ist, weil der betreffende Bieter eine staatliche Beihilfe erhalten hat, so darf er das Angebot allein aus diesem Grund nur dann ausscheiden, wenn der Bieter nach Aufforderung durch den Auftraggeber nicht innerhalb einer vom Auftraggeber festgesetzten angemessenen Frist nachweisen kann, dass die betreffende Beihilfe rechtmäßig gewährt wurde. Sofern ein Auftraggeber aus diesem Grund ein Angebot ausscheidet, hat er dies der Kommission im Wege des Bundesministers für Wirtschaft, Familie und Jugend bekannt zu geben.
+(6) Stellt der Auftraggeber bei einem Vergabeverfahren im Oberschwellenbereich fest, dass ein Angebotspreis im Verhältnis zur Leistung ungewöhnlich niedrig ist, weil der betreffende Bieter eine staatliche Beihilfe erhalten hat, so darf er das Angebot allein aus diesem Grund nur dann ausscheiden, wenn der Bieter nach Aufforderung durch den Auftraggeber nicht innerhalb einer vom Auftraggeber festgesetzten angemessenen Frist nachweisen kann, dass die betreffende Beihilfe rechtmäßig gewährt wurde. Sofern ein Auftraggeber aus diesem Grund ein Angebot ausscheidet, hat er dies der Kommission im Wege des Bundesministers für Digitalisierung und Wirtschaftsstandort bekannt zu geben.
 
 ## § 105
 <!-- {"label":"§ 105","id":"NOR40136457","since":"2012-04-01"} -->
@@ -1342,12 +1345,12 @@ vorliegt.
 § 109. Während der Zuschlagsfrist kommt das Vertragsverhältnis zu dem Zeitpunkt zustande, zu dem der Bieter die schriftliche Verständigung von der Annahme seines Angebotes erhält. Wird die Zuschlagsfrist überschritten, so entsteht das Vertragsverhältnis erst mit der schriftlichen Erklärung des Bieters, dass er den Auftrag annimmt. Zur Abgabe dieser Erklärung ist dem Bieter eine angemessene Frist zu setzen.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40136462","since":"2012-04-01"} -->
+<!-- {"label":"§ 110","id":"NOR40207170","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **Form des Vertragsabschlusses**
 § 110. (1) Der Zuschlag ist durch Auftragsschreiben zu erteilen. Der Auftraggeber kann vom Auftragnehmer eine unterfertigte Auftragsbestätigung verlangen.
 (2) Sofern sich der Inhalt des Vertrags außer aus dem Angebot auch aus anderen Schriftstücken, die Zusatzvereinbarungen enthalten, ergibt, sind sämtliche Schriftstücke im Auftragsschreiben und, wenn eine Auftragsbestätigung verlangt wurde, auch in dieser anzuführen.
-(3) Der Bundeskanzler hat, sofern dies im Interesse der Sicherung des freien und lauteren Wettbewerbes, des Rechtsschutzes der Bieter sowie im Interesse einer einheitlichen und rechtssicheren Vorgangsweise erforderlich ist, durch Verordnung nähere Bestimmungen zum Vertragsabschluss auf elektronischem Weg, insbesondere zur Sicherstellung der Echtheit und Unverfälschtheit der elektronisch übermittelten Daten durch qualifizierte elektronische Signaturen sowie zur Sicherstellung der Vertraulichkeit, zu erlassen.
+(3) Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz hat, sofern dies im Interesse der Sicherung des freien und lauteren Wettbewerbes, des Rechtsschutzes der Bieter sowie im Interesse einer einheitlichen und rechtssicheren Vorgangsweise erforderlich ist, durch Verordnung nähere Bestimmungen zum Vertragsabschluss auf elektronischem Weg, insbesondere zur Sicherstellung der Echtheit und Unverfälschtheit der elektronisch übermittelten Daten durch qualifizierte elektronische Signaturen sowie zur Sicherstellung der Vertraulichkeit, zu erlassen.
 
 ## § 111
 <!-- {"label":"§ 111","id":"NOR40136463","since":"2012-04-01"} -->
@@ -1669,12 +1672,12 @@ Die in den Z 4 bis 6 vorgesehenen Angaben können abweichend davon auch in einer
 (6) Für den Widerruf eines wettbewerblichen Dialogs gilt § 114 sinngemäß.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40150667","since":"2014-01-01","amended_by":"BGBl. I Nr. 128/2013"} -->
+<!-- {"label":"§ 135","id":"NOR40207171","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **3. Teil**
 **Rechtsschutz vor dem Bundesverwaltungsgericht**
 **Allgemeines**
-§ 135. Der 4. Teil des BVergG 2006 gilt auch für Rechtsschutzverfahren gemäß diesem Bundesgesetz. Verweisungen im 4. Teil des BVergG 2006 auf das BVergG 2006 gelten als Verweisungen auf dieses Bundesgesetz bzw. als Verweisungen auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
+§ 135. Der 4. Teil des BVergG 2018 gilt auch für Rechtsschutzverfahren gemäß diesem Bundesgesetz. Verweisungen im 4. Teil des BVergG 2018 auf das BVergG 2018 gelten als Verweisungen auf dieses Bundesgesetz bzw. als Verweisungen auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 136
 <!-- {"label":"§ 136","id":"NOR40150668","since":"2014-01-01","amended_by":"BGBl. I Nr. 128/2013"} -->
@@ -1688,35 +1691,35 @@ Die in den Z 4 bis 6 vorgesehenen Angaben können abweichend davon auch in einer
 (6) Das Bundesverwaltungsgericht ist, sofern dies zum Schutz klassifizierter Informationen erforderlich, wirtschaftlich geboten und für die in Anspruch genommene Dienststelle zumutbar ist, berechtigt, für die Behandlung von Rechtsschutzverfahren gemäß diesem Bundesgesetz Infrastruktureinrichtungen von Dienststellen des Bundes im dafür erforderlichen Umfang zu nutzen.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR40150669","since":"2014-01-01","amended_by":"BGBl. I Nr. 128/2013"} -->
+<!-- {"label":"§ 137","id":"NOR40207172","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **Zusätzliche verfahrensrechtliche Vorschriften**
 § 137. (1) Die Öffentlichkeit ist von der mündlichen Verhandlung auszuschließen, soweit dies zur Wahrung der nationalen Sicherheit oder dem Schutz klassifizierter Informationen geboten ist. Beteiligte, Parteien oder deren Vertreter sind von der mündlichen Verhandlung insoweit auszuschließen, als in einem Verfahren vor dem Bundesverwaltungsgericht klassifizierte Informationen betroffen sind und der Beteiligte, die Partei oder deren Vertreter nicht die vorgeschriebene Sicherheitsstufe für die betroffenen klassifizierten Informationen aufweist.
 (2) Der Ausschluss der Öffentlichkeit und von Beteiligten, Parteien oder deren Vertreter erfolgt durch verfahrensleitenden Beschluss entweder von Amts wegen oder auf Antrag einer Partei oder eines Zeugen.
 (3) Unmittelbar nach der Verkündung des Beschlusses über den Ausschluss der Öffentlichkeit und von Beteiligten, Parteien oder deren Vertreter haben sich alle Zuhörer bzw. die betroffenen Personen zu entfernen. Ausgeschlossene Parteien können jedoch verlangen, dass einer Person ihres Vertrauens, die die vorgeschriebene Sicherheitsstufe für die betroffenen klassifizierten Informationen aufweist, die Teilnahme an der Verhandlung gestattet wird.
 (4) Wenn die Öffentlichkeit von einer Verhandlung ausgeschlossen wurde, ist es soweit untersagt, daraus Umstände weiterzuverbreiten, als dies aus den in Abs. 1 angeführten Gründen geboten ist.
-(5) Falls in einem Verfahren vor dem Bundesverwaltungsgericht klassifizierte Informationen betroffen sind, hat ein Antrag gemäß den §§ 322, 328 und 332 BVergG 2006 jedenfalls auch Angaben darüber zu enthalten, welcher Vertreter des Antragstellers einer Sicherheitsüberprüfung bzw. Verlässlichkeitsprüfung gemäß den §§ 55 bis 55b SPG bzw. 23 und 24 MBG oder einer gleichwertigen Sicherheitsüberprüfung eines anderen Mitgliedstaates unterzogen worden ist und daher die vorgeschriebene Sicherheitsstufe für die betroffenen klassifizierten Informationen aufweist.
+(5) Falls in einem Verfahren vor dem Bundesverwaltungsgericht klassifizierte Informationen betroffen sind, hat ein Antrag gemäß den §§ 344, 350 und 354 BVergG 2018 jedenfalls auch Angaben darüber zu enthalten, welcher Vertreter des Antragstellers einer Sicherheitsüberprüfung bzw. Verlässlichkeitsprüfung gemäß den §§ 55 bis 55b SPG bzw. 23 und 24 MBG oder einer gleichwertigen Sicherheitsüberprüfung eines anderen Mitgliedstaates unterzogen worden ist und daher die vorgeschriebene Sicherheitsstufe für die betroffenen klassifizierten Informationen aufweist.
 (6) Falls in einem Verfahren vor dem Bundesverwaltungsgericht klassifizierte Informationen betroffen sind, hat der Auftraggeber unverzüglich einen Vertreter bekannt zu geben, der einer Sicherheitsüberprüfung bzw. Verlässlichkeitsprüfung gemäß den §§ 55 bis 55b SPG bzw. 23 und 24 MBG unterzogen worden ist und daher die vorgeschriebene Sicherheitsstufe für die betroffenen klassifizierten Informationen aufweist.
 (7) Über Anträge auf Erlassung einstweiliger Verfügungen im Anwendungsbereich dieses Bundesgesetzes ist unverzüglich, längstens jedoch binnen zehn Werktagen nach Einlangen des Antrages zu entscheiden. Musste der Antrag zur Verbesserung zurückgestellt werden, ist über ihn längstens binnen vierzehn Werktagen zu entscheiden.
-(8) Als zwingende Gründe eines Allgemeininteresses gemäß § 334 Abs. 2 BVergG 2006 gelten im Anwendungsbereich dieses Bundesgesetzes insbesondere zwingende Gründe im Zusammenhang mit Verteidigungs- und/oder Sicherheitsinteressen. Das Bundesverwaltungsgericht hat überdies von einer Nichtigerklärung des Vertrages oder einer Aufhebung des Vertrages gemäß § 334 Abs. 4 oder 5 BVergG 2006 abzusehen, wenn der Auftraggeber dies beantragt hat und die Folgen der Nichtigkeit oder Aufhebung die Existenz eines umfassenderen Verteidigungs- oder Sicherheitsprogrammes, das für die Sicherheitsinteressen eines Mitgliedstaates der Europäischen Union von grundlegender Bedeutung ist, erheblich gefährden würde.
+(8) Als zwingende Gründe eines Allgemeininteresses gemäß § 356 Abs. 2 BVergG 2018 gelten im Anwendungsbereich dieses Bundesgesetzes insbesondere zwingende Gründe im Zusammenhang mit Verteidigungs- und/oder Sicherheitsinteressen. Das Bundesverwaltungsgericht hat überdies von einer Nichtigerklärung des Vertrages oder einer Aufhebung des Vertrages gemäß § 356 Abs. 4 oder 5 BVergG 2018 abzusehen, wenn der Auftraggeber dies beantragt hat und die Folgen der Nichtigkeit oder Aufhebung die Existenz eines umfassenderen Verteidigungs- oder Sicherheitsprogrammes, das für die Sicherheitsinteressen eines Mitgliedstaates der Europäischen Union von grundlegender Bedeutung ist, erheblich gefährden würde.
 (9) Für Anträge in Rechtsschutzverfahren gemäß diesem Bundesgesetz und die diesbezüglichen Verfahren vor dem Bundesverwaltungsgericht fallen keine Gebühren nach dem Gebührengesetz an.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40136490","since":"2012-04-01"} -->
+<!-- {"label":"§ 138","id":"NOR40207173","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **4. Teil**
 **Außerstaatliche Kontrolle und zivilrechtliche Bestimmungen**
 **Korrekturmechanismus und Verfahren der Republik Österreich mit der Kommission**
 § 138. (1) Wenn die Kommission in Angelegenheiten des öffentlichen Auftragswesens im Zusammenhang mit diesem Bundesgesetz die Republik Österreich zur Stellungnahme auffordert, oder die Republik Österreich auffordert, einen vermeintlichen Verstoß gegen die im Unionsrecht enthaltenen Vergabevorschriften zu beseitigen, so ist nach Maßgabe der folgenden Absätze vorzugehen.
-(2) Der Bundesminister für europäische und internationale Angelegenheiten hat für die rasche Weiterleitung von Informationen im Verkehr zwischen der Republik Österreich einerseits und der Kommission andererseits zu sorgen. Schreiben der Kommission in Angelegenheiten des Abs. 1 sind vom Bundesminister für europäische und internationale Angelegenheiten unverzüglich an den Bundeskanzler weiterzuleiten. Sofern es sich um Auftraggeber handelt, die in den Vollziehungsbereich eines Landes fallen, ist die jeweilige Landesregierung zu informieren. Österreichische Stellungnahmen gegenüber der Kommission sind auf der Grundlage der vom Auftraggeber und von allenfalls betroffenen Unternehmern vorzulegenden schriftlichen Unterlagen des Vergabeverfahrens, gegebenenfalls nach Anhörung des Auftraggebers bzw. allfällig beteiligter Unternehmer, vom Bundeskanzler vorzubereiten und im Wege der Ständigen Vertretung Österreichs bei der EU abzugeben.
-(3) Soweit der Republik Österreich nach den Vorschriften des Unionsrechtes Mitteilungspflichten gegenüber der Kommission obliegen, hat der betroffene Auftraggeber bzw. die vergebende Stelle oder der betroffene Unternehmer dem Bundeskanzler spätestens 15 Tage nach Eingang der genannten Aufforderung zwecks Weiterleitung an die Kommission folgende Unterlagen vorzulegen:
+(2) Der Bundesminister für Europa, Integration und Äußeres hat für die rasche Weiterleitung von Informationen im Verkehr zwischen der Republik Österreich einerseits und der Kommission andererseits zu sorgen. Schreiben der Kommission in Angelegenheiten des Abs. 1 sind vom Bundesminister für Europa, Integration und Äußeres unverzüglich an den Bundeskanzler und den Bundesminister für Verfassung, Reformen, Deregulierung und Justiz weiterzuleiten. Sofern es sich um Auftraggeber handelt, die in den Vollziehungsbereich eines Landes fallen, ist die jeweilige Landesregierung zu informieren. Österreichische Stellungnahmen gegenüber der Kommission sind auf der Grundlage der vom Auftraggeber und von allenfalls betroffenen Unternehmern vorzulegenden schriftlichen Unterlagen des Vergabeverfahrens, gegebenenfalls nach Anhörung des Auftraggebers bzw. allfällig beteiligter Unternehmer, vom Bundesminister für Verfassung, Reformen, Deregulierung und Justiz vorzubereiten und vom Bundeskanzler abzugeben.
+(3) Soweit der Republik Österreich nach den Vorschriften des Unionsrechtes Mitteilungspflichten gegenüber der Kommission obliegen, hat der betroffene Auftraggeber bzw. die vergebende Stelle oder der betroffene Unternehmer dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz spätestens 15 Tage nach Eingang der genannten Aufforderung zwecks Weiterleitung an die Kommission folgende Unterlagen vorzulegen:
 - 1. vollständige Unterlagen betreffend das bemängelte Vergabeverfahren und die von der Kommission gemäß Abs. 1 behauptete oder festgestellte Rechtswidrigkeit, allfällige sonstige zweckdienliche Unterlagen und
 - 2. entweder
   - a) einen Nachweis, dass die Rechtswidrigkeit beseitigt wurde, oder
   - b) eine ausführliche Begründung dafür, weshalb die Rechtswidrigkeit nicht beseitigt wurde, oder
   - c) die Mitteilung, dass das betreffende Vergabeverfahren entweder auf Betreiben des Auftraggebers oder aber im Rahmen eines Nachprüfungsverfahrens ausgesetzt wurde.
-(4) In einer Begründung gemäß Abs. 3 Z 2 lit. b kann insbesondere geltend gemacht werden, dass die behauptete Rechtswidrigkeit bereits Gegenstand eines Nachprüfungsverfahrens ist. In diesem Fall hat der Auftraggeber den Bundeskanzler unverzüglich vom Ausgang dieses Verfahrens zwecks Verständigung der Kommission zu unterrichten.
-(5) Nach einer Mitteilung gemäß Abs. 3 Z 2 lit. c hat der Auftraggeber dem Bundeskanzler gegebenenfalls unverzüglich die Beendigung der Aussetzung oder die Eröffnung eines neuen Vergabeverfahrens, das sich ganz oder teilweise auf das frühere Vergabeverfahren bezieht, zwecks Verständigung der Kommission bekannt zu geben. In einer derartigen neuerlichen Mitteilung ist entweder zu bestätigen, dass die behauptete Rechtswidrigkeit beseitigt wurde oder eine ausführliche Begründung dafür zu geben, weshalb die Rechtswidrigkeit nicht beseitigt wurde.
+(4) In einer Begründung gemäß Abs. 3 Z 2 lit. b kann insbesondere geltend gemacht werden, dass die behauptete Rechtswidrigkeit bereits Gegenstand eines Nachprüfungsverfahrens ist. In diesem Fall hat der Auftraggeber den Bundesminister für Verfassung, Reformen, Deregulierung und Justiz unverzüglich vom Ausgang dieses Verfahrens zwecks Verständigung der Kommission zu unterrichten.
+(5) Nach einer Mitteilung gemäß Abs. 3 Z 2 lit. c hat der Auftraggeber dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz gegebenenfalls unverzüglich die Beendigung der Aussetzung oder die Eröffnung eines neuen Vergabeverfahrens, das sich ganz oder teilweise auf das frühere Vergabeverfahren bezieht, zwecks Verständigung der Kommission bekannt zu geben. In einer derartigen neuerlichen Mitteilung ist entweder zu bestätigen, dass die behauptete Rechtswidrigkeit beseitigt wurde oder eine ausführliche Begründung dafür zu geben, weshalb die Rechtswidrigkeit nicht beseitigt wurde.
 
 ## § 139
 <!-- {"label":"§ 139","id":"NOR40136491","since":"2012-04-01"} -->
@@ -1755,23 +1758,17 @@ Dies gilt auch für die in § 139 Abs. 3 genannten Ansprüche sowie für Ansprü
 (3) Abweichend von Abs. 2 ist eine Schadenersatzklage zulässig, wenn die Erklärung des Widerrufs eines Vergabeverfahrens zulässig war, aber vom Auftraggeber durch einen hinreichend qualifizierten Verstoß gegen andere Bestimmungen dieses Bundesgesetz, die hierzu ergangenen Verordnungen oder gegen unmittelbar anwendbares Unionsrecht verursacht wurde.
 (4) Ist die Entscheidung des Rechtsstreites von der Frage der Rechtswidrigkeit einer Entscheidung einer Vergabekontrollbehörde abhängig und hält das ordentliche Gericht die Entscheidung für rechtswidrig, so hat es das Verfahren zu unterbrechen und beim Verwaltungsgerichtshof mit Antrag gemäß Art. 133 Abs. 2 BVG die Feststellung der Rechtswidrigkeit der Entscheidung zu begehren. Nach Einlangen des Erkenntnisses des Verwaltungsgerichtshofes hat das ordentliche Gericht das Verfahren fortzusetzen und den Rechtsstreit unter Bindung an die Rechtsanschauung des Verwaltungsgerichtshofes zu entscheiden.
 
-## § 143
-<!-- {"label":"§ 143","id":"NOR40150671","since":"2014-01-01"} -->
-
-**Wirkung eines aufhebenden Erkenntnisses auf den abgeschlossenen Vertrag**
-§ 143. Wird eine Entscheidung einer Vergabekontrollbehörde vom Verfassungs- oder Verwaltungsgerichtshof aufgehoben und wurde vor der Entscheidung des Verfassungs- oder des Verwaltungsgerichtshofes der Zuschlag erteilt, so haben sowohl das aufhebende Erkenntnis als auch die gegebenenfalls nachfolgende Feststellung der Vergabekontrollbehörde, dass die angefochtene Entscheidung des Auftraggebers rechtswidrig war, keine Auswirkungen auf den abgeschlossenen Vertrag.
-
 ## § 144
-<!-- {"label":"§ 144","id":"NOR40150672","since":"2013-07-12","amended_by":"BGBl. I Nr. 128/2013"} -->
+<!-- {"label":"§ 144","id":"NOR40207174","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **5. Teil**
-**Straf-, Schluss und Übergangsbestimmungen**
+**Straf-, Schluss- und Übergangsbestimmungen**
 **Strafbestimmungen**
-§ 144. (1) Wer als Auftraggeber, dessen Organe nicht gemäß Art. 20 B-VG weisungsgebunden sind, oder als von einem Verfahren im Anwendungsbereich dieses Bundesgesetzes zwischen der Republik Österreich und der Kommission betroffene vergebende Stelle oder betroffener Unternehmer seine Mitteilungs-, Auskunfts- oder Vorlagepflichten gemäß den §§ 36, 37 oder 138 oder gemäß dem § 313 Abs. 1 BVergG 2006 verletzt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
+§ 144. (1) Wer als Auftraggeber, dessen Organe nicht gemäß Art. 20 B-VG weisungsgebunden sind, oder als von einem Verfahren im Anwendungsbereich dieses Bundesgesetzes zwischen der Republik Österreich und der Kommission betroffene vergebende Stelle oder betroffener Unternehmer seine Mitteilungs-, Auskunfts- oder Vorlagepflichten gemäß den §§ 36, 37 oder 138 oder gemäß dem § 336 Abs. 1 BVergG 2018 verletzt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 (2) Verwaltungsstrafen gemäß Abs. 1 sind von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, zu verhängen.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40180239","since":"2016-02-27","amended_by":"BGBl. I Nr. 7/2016"} -->
+<!-- {"label":"§ 145","id":"NOR40207175","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **Inkrafttretens- und Übergangsvorschriften**
 § 145. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung zweitfolgenden Monatsersten in Kraft.
@@ -1785,6 +1782,9 @@ Dies gilt auch für die in § 139 Abs. 3 genannten Ansprüche sowie für Ansprü
 (5) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 7/2016 neu gefassten Bestimmungen gilt Folgendes:
 - 1. Die Neufassung des Eintrages zu Anhang V im Inhaltsverzeichnis, § 3 Z 32 und 32a, § 9 Abs. 1 Z 3, § 12 Abs. 3 dritter Satz, § 13 Abs. 4 dritter Satz, § 14 Abs. 5 dritter Satz, § 41 Abs. 2, § 47 Abs. 5 erster Satz, § 48 Abs. 1, in § 60 die Absatzbezeichnung des Abs. 1, § 60 Abs. 2, § 61 Abs. 1 zweiter und dritter Satz, § 62 Abs. 1 und Abs. 3 zweiter und dritter Satz, § 68 Abs. 2, § 150 Z 4 und die Überschrift zu Anhang V treten mit 1. März 2016 in Kraft.
 - 2. Die im Zeitpunkt des In- bzw. Außerkrafttretens gemäß Z 1 bereits eingeleiteten Vergabeverfahren sind nach der zum Zeitpunkt der Einleitung des jeweiligen Vergabeverfahrens geltenden Rechtslage zu Ende zu führen. Die im Zeitpunkt des In- bzw. Außerkrafttretens gemäß Z 1 beim Bundesverwaltungsgericht anhängigen Verfahren sind vom Bundesverwaltungsgericht nach der zum Zeitpunkt der Einleitung des jeweiligen Vergabeverfahrens geltenden Rechtslage fortzuführen. Hinsichtlich der Vergabeverfahren, die zum Zeitpunkt gemäß Z 1 bereits beendet sind, richtet sich die Durchführung von Feststellungsverfahren nach der zum Zeitpunkt der Einleitung des jeweiligen Vergabeverfahrens geltenden Rechtslage.
+(6) Für das Inkrafttreten der durch das Vergaberechtsreformgesetz 2018, BGBl. I Nr. 65/2018, neu gefassten Bestimmungen gilt folgendes:
+- 1. Die Einträge zu § 138a und zum 5. Teil im Inhaltsverzeichnis, § 2, § 3 Z 15a, 27, 27a, 32b, 36 und 43, § 4 Z 4 und 5, § 16, § 35 Abs. 4, § 36 Abs. 1 und 3, § 37 samt Überschrift, § 41 Abs. 3, § 42, § 44 Abs. 1, § 54 Abs. 1, § 55 Z 2, § 61 Abs. 4, § 104 Abs. 6, § 110 Abs. 3, § 135, § 137 Abs. 5 und 8, § 138 Abs. 2 bis 5, die Überschrift des 5. Teiles, § 144 Abs. 1, § 148, § 150 und Anhang V lit. A treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten der Eintrag zu § 143 im Inhaltsverzeichnis und § 143 samt Überschrift außer Kraft.
+- 2. § 138a samt Überschrift tritt für Auftraggeber im Bereich der Bundesvollziehung mit 18. April 2019, für alle übrigen Auftraggeber mit 18. April 2020 in Kraft.
 
 ## § 146
 <!-- {"label":"§ 146","id":"NOR40136498","since":"2012-04-01"} -->
@@ -1799,21 +1799,25 @@ Dies gilt auch für die in § 139 Abs. 3 genannten Ansprüche sowie für Ansprü
 § 147. Soweit in anderen Rechtsvorschriften des Bundes auf Bestimmungen des BVergG 2006 verwiesen wird, treten für Verfahren im Anwendungsbereich dieses Bundesgesetzes an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR40136500","since":"2012-04-01"} -->
+<!-- {"label":"§ 148","id":"NOR40207176","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **Vollziehung**
 § 148. (1) Soweit die Vollziehung der in diesem Bundesgesetz geregelten Angelegenheiten nicht Landessache ist, ist mit der Vollziehung
-- 1. der §§ 16, 36 Abs. 3, 42, 44 Abs. 1, 47 Abs. 2, 110 Abs. 3 und 148 Abs. 2 und 3 der Bundeskanzler,
-- 2. des § 138 Abs. 2 vierter Satz der Bundeskanzler und der Bundesminister für europäische und internationale Angelegenheiten,
-- 3. des § 138 Abs. 2 erster und zweiter Satz der Bundesminister für europäische und internationale Angelegenheiten,
-- 4. der §§ 37 und 61 Abs. 4 erster Satz der Bundesminister für europäische und internationale Angelegenheiten und der Bundesminister für Wirtschaft, Familie und Jugend,
-- 5. der §§ 139 bis 142 die Bundesministerin für Justiz,
-- 6. der §§ 36 Abs. 1, 61 Abs. 4 zweiter Satz und 104 Abs. 6 der Bundesminister für Wirtschaft, Familie und Jugend,
-- 7. der übrigen Bestimmungen dieses Bundesgesetzes, soweit nur der Wirkungsbereich eines Bundesministers betroffen ist, dieser Bundesminister, und
+- 1. des § 138 Abs. 2 vierter Satz der Bundeskanzler und der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz,
+- 2. des § 138 Abs. 2 erster bis dritter Satz der Bundesminister für Europa, Integration und Äußeres,
+- 3. des § 61 Abs. 4 erster Satz der Bundesminister für Europa, Integration und Äußeres und der Bundesminister für Digitalisierung und Wirtschaftsstandort,
+- 4. der §§ 61 Abs. 4 letzter Satz und 104 Abs. 6 der Bundesminister für Digitalisierung und Wirtschaftsstandort,
+- 5. des § 148 Abs. 4 der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz,
+- 6. der §§ 16, 36 Abs. 1 und 3, 37, 42, 44 Abs. 1, 110 Abs. 3, 138 Abs. 3 bis 5, 142 und 148 Abs. 2 und 3 der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz,
+- 7. der übrigen Bestimmungen dieses Bundesgesetzes, soweit nur der Wirkungsbereich eines Bundesministers betroffen ist, dieser Bundesminister und
 - 8. im Übrigen die Bundesregierung
 betraut.
-(2) Soweit völkerrechtliche Verpflichtungen Österreichs oder die Änderung unionsrechtlicher Vorschriften dies erfordern oder dies auf Grund von unionsrechtlichen Vorschriften zulässig ist, kann der Bundeskanzler durch Verordnung bestimmen, dass anstelle der Anhänge I bis X andere Abgrenzungen des Geltungsbereiches maßgeblich oder anstelle der aus den Anhängen ersichtlichen andere Listen der Berufsbezeichnungen oder Unionsvorschriften bzw. Angaben für Bekanntmachungen zu verwenden sind oder andere Merkmale für die Veröffentlichung bzw. andere Anforderungen an die Vorrichtungen für die Entgegennahme von elektronisch übermittelten Datensätzen gelten. Soweit dies im Interesse einer einheitlichen und sachgerechten Vorgangsweise bei der Vergabe von Aufträgen erforderlich ist, kann der Bundeskanzler durch Verordnung bestimmen, dass anstelle des Anhanges VIII andere Muster zur Bekanntmachung zu verwenden sind.
-(3) Sofern der Verweis in Anhang I Teil B auf die Militärgüterliste der EU an eine neue Fassung dieser Militärgüterliste angeglichen werden soll, hat der Bundeskanzler die Fundstelle der neuen Fassung der Militärgüterliste der EU im Bundesgesetzblatt kundzumachen.
+(2) Soweit völkerrechtliche Verpflichtungen Österreichs oder die Änderung unionsrechtlicher Vorschriften dies erfordern oder dies auf Grund von unionsrechtlichen Vorschriften zulässig ist, kann der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz durch Verordnung bestimmen, dass anstelle der Anhänge I bis X andere Abgrenzungen des Geltungsbereiches maßgeblich oder anstelle der aus den Anhängen ersichtlichen andere Listen der Berufsbezeichnungen oder Unionsvorschriften bzw. Angaben für Bekanntmachungen zu verwenden sind oder andere Merkmale für die Veröffentlichung bzw. andere Anforderungen an die Vorrichtungen für die Entgegennahme von elektronisch übermittelten Datensätzen gelten. Soweit dies im Interesse einer einheitlichen und sachgerechten Vorgangsweise bei der Vergabe von Aufträgen erforderlich ist, kann der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz durch Verordnung bestimmen, dass anstelle des Anhanges VIII andere Muster zur Bekanntmachung zu verwenden sind.
+(3) Sofern der Verweis in Anhang I Teil B auf die Militärgüterliste der EU an eine neue Fassung dieser Militärgüterliste angeglichen werden soll, hat der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz die Fundstelle der neuen Fassung der Militärgüterliste der EU im Bundesgesetzblatt kundzumachen.
+(4) Der Bundesminister für Landesverteidigung ist im Einvernehmen mit dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz ermächtigt, mit obersten Behörden im Verteidigungsbereich von anderen Mitgliedstaaten der Europäischen Union oder von Drittstaaten Verwaltungsübereinkommen zur Festlegung
+- 1. besonderer Verfahrensregelungen über die Durchführung von bestimmten Vergabeverfahren oder
+- 2. von Maßnahmen zur Verbesserung der Transparenz bei und des Zuganges zu Vergabeverfahren der Vertragsparteien
+im Anwendungsbereich dieses Bundesgesetzes abzuschließen.
 
 ## § 149
 <!-- {"label":"§ 149","id":"NOR40136501","since":"2012-04-01"} -->
@@ -1823,14 +1827,16 @@ betraut.
 (2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40180240","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
+<!-- {"label":"§ 150","id":"NOR40207177","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **Bezugnahme auf Rechtsakte der Union**
-§ 150. Durch dieses Bundesgesetz werden folgende Rechtsakte der Europäischen Union umgesetzt bzw. berücksichtigt:
-- 1. Richtlinie 2009/81/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Koordinierung der Verfahren zur Vergabe bestimmter Bau-, Liefer- und Dienstleistungsaufträge in den Bereichen Verteidigung und Sicherheit und zur Änderung der Richtlinien 2004/17/EG und 2004/18/EG, ABl. Nr. L 216 vom 20. August 2009 S. 76.
-- 2. Verordnung (EG) Nr. 1177/2009 zur Änderung der Richtlinien 2004/17/EG, 2004/18/EG und 2009/81/EG im Hinblick auf die Schwellenwerte für Auftragsvergabeverfahren, ABl. Nr. L 314 vom 01.12.2009 S. 64.
-- 3. Durchführungsverordnung (EU) Nr. 842/2011 zur Einführung von Standardformularen für die Veröffentlichung von Vergabebekanntmachungen auf dem Gebiet der öffentlichen Aufträge und zur Aufhebung der Verordnung (EG) Nr. 1564/2005, ABl. Nr. L 222 vom 27. August 2011 S. 1.
-- 4. Richtlinie 2013/16/EU des Rates vom 13. Mai 2013 zur Anpassung einiger Richtlinien im Bereich der Vergabe öffentlicher Aufträge aufgrund des Beitritts der Republik Kroatien, ABl. Nr. L 158 vom 10.06.2013, S. 184.
+§ 150. Durch dieses Bundesgesetz werden folgende Rechtsakte der Union umgesetzt bzw. berücksichtigt:
+- 1. Verordnung (EWG, EURATOM) Nr. 1182/71 zur Festlegung der Regeln für die Fristen, Daten und Termine, ABl. Nr. L 124 vom 08.06.1971 S. 1.
+- 2. Verordnung (EG) Nr. 2195/2002 über das Gemeinsame Vokabular für öffentliche Aufträge (CPV), ABl. Nr. L 340 vom 16.12.2002 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 569/2009 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikels 251 des Vertrags gilt, an den Beschluss 1999/468/EG in Bezug auf das Regelungsverfahren mit Kontrolle; Anpassung an das Regelungsverfahren mit Kontrolle – Vierter Teil, ABl. Nr. L 188 vom 18.07.2009 S. 14.
+- 3. Richtlinie 2009/81/EG über die Koordinierung der Verfahren zur Vergabe bestimmter Bau-, Liefer- und Dienstleistungsaufträge in den Bereichen Verteidigung und Sicherheit und zur Änderung der Richtlinien 2004/17/EG und 2004/18/EG, ABl. Nr. L 216 vom 20.08.2009 S. 76, zuletzt geändert durch die Verordnung (EU) 2017/2367 zur Änderung der Richtlinie 2009/81/EG im Hinblick auf die Schwellenwerte für Auftragsvergabeverfahren, ABl. Nr. L 337 vom 19.12.2017 S. 22.
+- 4. Richtlinie 2014/55/EU über die elektronische Rechnungsstellung bei öffentlichen Aufträgen, ABl. Nr. L 133 vom 06.05.2014 S. 1.
+- 5. Durchführungsverordnung (EU) 2015/1986 zur Einführung von Standardformularen für die Veröffentlichung von Vergabebekanntmachungen für öffentliche Aufträge und zur Aufhebung der Durchführungsverordnung (EU) Nr. 842/2011, ABl. Nr. L 296 vom 12.11.2015 S. 1.
+- 6. Durchführungsbeschluss (EU) 2017/1870 über die Veröffentlichung der Fundstelle der europäischen Norm für die elektronische Rechnungsstellung und die Liste von Syntaxen gemäß der Richtlinie 2014/55/EU, ABl. Nr. L 266 vom 17.10.2017 S. 19.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40181856","since":"2016-06-16","amended_by":"BGBl. II Nr. 148/2016"} -->
@@ -1959,7 +1965,7 @@ __________________
 1) Mit Ausnahme von Arbeitsverträgen.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40180241","since":"2016-03-01","amended_by":"BGBl. I Nr. 7/2016"} -->
+<!-- {"label":"Anl. 5","id":"NOR40207178","since":"2018-08-21","amended_by":"BGBl. I Nr. 65/2018"} -->
 
 **Anhang V**
 **Liste der einschlägigen Berufs- und Handelsregister bzw. Bescheinigungen und eidesstattlichen Erklärungen gemäß den §§ 60 Abs. 1 Z 1 und 61 Abs. 2 Z 1 *)**
@@ -1970,7 +1976,7 @@ __________________
 - – für Deutschland das „Handelsregister“ und die „Handwerksrolle“;
 - – für Griechenland das „Μητρώο Εργοληπτικών Επιχειρήσεων“ MEEΠ des Ministeriums für Umwelt, Raumordnung und öffentliche Arbeiten (ΥΠΕΧΩΔΕ)/„Mitróo Ergoliptikón Epichiríseon“ – M.E.E.P. des Ministeriums für Umwelt, Raumordnung und öffentliche Arbeiten (YPECHODE);
 - – für Spanien das „Registro oficial de Empresas Clasificadas del Ministerio de Hacienda“;
-- – für Frankreich das „Registre du commerci et des sociétés“ und das „Répertoire des métiers“;
+- – für Frankreich das „Registre du commerce et des sociétés“ und das „Répertoire des métiers“;
 - – für Kroatien das „Sudski registar trgovačkih društava u Republici Hrvatskoj or Obrtni registar Republike Hrvatske“;
 - – im Fall Irlands kann der Unternehmer aufgefordert werden, eine Bescheinigung des „Registrar of Companies“ oder des „Registrar of Friendly Societies“ oder über die von ihm abgegebene eidesstattliche Erklärung vorzulegen, dass er den betreffenden Beruf in dem Lande, in dem er niedergelassen ist, an einem bestimmten Ort und unter einer bestimmten Firmenbezeichnung ausübt;
 - – für Italien das „Registro della Camera di commercio, industria, agricoltura e artigianato“;
