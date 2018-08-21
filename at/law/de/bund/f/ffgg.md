@@ -13,10 +13,10 @@ language_status: "official"
 # Forschungsförderungsgesellschaftsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40202235","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40204750","since":"2018-08-21","amended_by":"BGBl. I Nr. 66/2018"} -->
 
 **Errichtung der Österreichischen Forschungsförderungsgesellschaft mbH**
-§ 1. (1) Zur Durchführung von Maßnahmen, die der Forschung, Technologieentwicklung und Innovation in Österreich dienen, wird die Österreichische Forschungsförderungsgesellschaft mbH (in weiterer Folge „Gesellschaft“) errichtet. Die Gesellschaft entsteht mit In-Kraft-Treten dieses Bundesgesetzes. § 2 Abs. 1 des Gesetzes über Gesellschaften mit beschränkter Haftung (GmbH-Gesetz – GmbHG), RGBl. Nr. 58/1906, ist nicht anzuwenden. Sämtliche Geschäftsanteile der Gesellschaft stehen im Eigentum des Bundes.
+§ 1. (1) Zur Durchführung von Maßnahmen, die der Forschung, Technologieentwicklung, Innovation und Digitalisierung (FTEI+D) in Österreich dienen, wird die Österreichische Forschungsförderungsgesellschaft mbH (in weiterer Folge „Gesellschaft“) errichtet. Die Gesellschaft entsteht mit In-Kraft-Treten dieses Bundesgesetzes. § 2 Abs. 1 des Gesetzes über Gesellschaften mit beschränkter Haftung (GmbH-Gesetz – GmbHG), RGBl. Nr. 58/1906, ist nicht anzuwenden. Sämtliche Geschäftsanteile der Gesellschaft stehen im Eigentum des Bundes.
 (2) Die Gesellschafterrechte sind von der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie und von der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort gemeinsam auszuüben. In Angelegenheiten, die die europäischen Rahmenprogramme für Forschung und Entwicklung sowie deren Begleitprogramme behandeln, ist das Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung herzustellen.
 (3) Das Stammkapital der Gesellschaft beträgt 35 000,-- Euro und ist vor Anmeldung der Gesellschaft je zur Hälfte von der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie und von der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort einzuzahlen. Das Stammkapital wird mit Eintragung der Übertragungen des Vermögens gemäß § 2 Abs. 1 bis 4 in das Firmenbuch der Gesellschaft von 35 000,-- Euro um 14 535 000,-- Euro auf 14 570 000,-- Euro erhöht. Die durch die Erhöhung des Stammkapitals neu geschaffene Stammeinlage im Nennbetrag von 14 535 000,-- Euro ist durch die Übertragung des Vermögens gemäß § 2 Abs. 1 bis 4 zur Gänze aufgebracht.
 (4) Der Sitz der Gesellschaft ist Wien. Das Geschäftsjahr ist das Kalenderjahr. Die Gesellschaft ist berechtigt, ihrer Firma oder der Abkürzung ihrer Firma (einschließlich Logo) das Bundeswappen beizusetzen.
@@ -37,18 +37,20 @@ language_status: "official"
 (7) Für Zwecke der Eintragung der Kapitalerhöhung in das Firmenbuch sind die nach handelsrechtlichen Grundsätzen aufgestellten und geprüften Jahresabschlüsse der TIG, des FFF und des BIT vorzulegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40163081","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
+<!-- {"label":"§ 3","id":"NOR40204751","since":"2018-08-21","amended_by":"BGBl. I Nr. 66/2018"} -->
 
 **Aufgaben der Gesellschaft**
-§ 3. (1) Aufgabe der Gesellschaft ist die Förderung von Forschung, Technologie, Entwicklung und Innovation (FTE) zum Nutzen Österreichs.
-(2) Die Gesellschaft ist zur Durchführung und Abwicklung von jeglichen Maßnahmen und Tätigkeiten auf nationaler und internationaler Ebene, die der FTE-Förderung dienen, berechtigt. Dazu zählen insbesondere:
-- 1. Förderung von Forschungs- und Entwicklungsvorhaben natürlicher und juristischer Personen;
-- 2. Durchführung strategischer Fördermaßnahmen und -programme für FTE;
+§ 3. (1) Aufgabe der Gesellschaft ist die Förderung von Forschung, Technologie, Entwicklung, Innovation und Digitalisierung (FTEI+D) zum Nutzen Österreichs.
+(2) Die Gesellschaft ist zur Durchführung und Abwicklung von jeglichen Maßnahmen und Tätigkeiten auf nationaler und internationaler Ebene, die der FTEI+D dienen, berechtigt. Dazu zählen insbesondere:
+- 1. Förderung von FTEI+D-Vorhaben natürlicher und juristischer Personen;
+- 2. Durchführung strategischer Fördermaßnahmen und -programme für FTEI+D;
 - 3. Förderung der Kooperation von Wissenschaft und Wirtschaft;
-- 4. Unterstützung der österreichischen Wirtschaft und Wissenschaft in allen Belangen der Teilnahme an europäischen und internationalen Forschungs- und Technologiekooperationen;
+- 4. Unterstützung der österreichischen Wirtschaft und Wissenschaft in allen Belangen der Teilnahme an europäischen und internationalen Forschungs- und Technologiekooperationen sowie der Digitalisierung;
 - 5. Vertretung der österreichischen Interessen gegenüber den relevanten europäischen und internationalen Institutionen im Auftrag des Bundes;
-- 6. Unterstützung des Bundes bei der Konzeption und Weiterentwicklung von FTE-Förderungsmaßnahmen und -programmen;
-- 7. Sensibilisierung der Öffentlichkeit für die Bedeutung von FTE.
+- 6. Unterstützung des Bundes bei der Konzeption und Weiterentwicklung von FTEI+D-Förderungsmaßnahmen und -programmen;
+- 7. Sensibilisierung der Öffentlichkeit für die Bedeutung von FTEI+D;
+- 8. Unterstützung des Bundes bei Beratungsleistungen, Mittlungsleistungen sowie durch Entwicklung, Umsetzung und Monitoring von strategischen und operativen Maßnahmen.
+Die Gesellschaft hat bis zum 30. Juni eines jeden Kalenderjahres über die Maßnahmen und Tätigkeiten im Bereich der Digitalisierung des abgelaufenen Kalenderjahres dem Nationalrat Bericht zu erstatten.
 (3) Die Gesellschaft hat bei Erfüllung ihrer Aufgaben die Grundsätze der Wirtschaftlichkeit, Sparsamkeit und Zweckmäßigkeit zu beachten.
 (4) Bei der Bestellung der Organe und Beiräte ist der Frage eines ausgewogenen Geschlechterverhältnisses besondere Beachtung zu schenken.
 (5) Von Ruhe- und Versorgungsgenüssen aus direkten Leistungszusagen der Gesellschaft, soweit diese die Höhe der jeweils geltenden monatlichen Höchstbeitragsgrundlage (§ 45 ASVG) überschreiten, ist von der Gesellschaft, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, ein Pensionssicherungsbeitrag nach Maßgabe folgender Bestimmungen einzubehalten:
@@ -60,11 +62,11 @@ Dies gilt auch für Sonderzahlungen.
 (6) Bezugsberechtigte von Ruhe- und Versorgungsbezügen aus direkten Leistungszusagen von Tochtergesellschaften der Gesellschaft, die der Kontrolle des Rechnungshofs unterliegen, haben, soweit diese Ruhe- und Versorgungsbezüge die Höhe der jeweils geltenden monatlichen Höchstbeitragsgrundlage (§ 45 ASVG) überschreiten, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, einen Pensionssicherungsbeitrag an jene Tochtergesellschaft zu leisten, von der sie diese Bezüge beziehen. Dieser Pensionssicherungsbeitrag ist von der auszahlenden Tochtergesellschaft einzubehalten, seine Höhe bestimmt sich nach Abs. 6.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40201967","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40204752","since":"2018-08-21","amended_by":"BGBl. I Nr. 66/2018"} -->
 
 **Förderungsmaßnahmen**
 § 4. (1) Die Förderungen werden nach den Grundsätzen der Transparenz, Unabhängigkeit und Fairness vergeben.
-(2) Für die Durchführung und Abwicklung von Förderungsmaßnahmen sind von den zuständigen Bundesministerinnen oder Bundesministern für ihren Wirkungsbereich im Einvernehmen mit mit der Bundesministerin oder dem Bundesminister für Finanzen Richtlinien zu erlassen, die auf die spezifischen Anforderungen von FTE-Vorhaben Bedacht nehmen. Die Förderungsrichtlinien haben jedenfalls Bestimmungen zu enthalten über den Gegenstand der Förderung, die förderbaren Kosten, persönliche und sachliche Voraussetzungen für das Erlangen der Förderung, Art und Ausmaß der Förderung, die Höhe eines allfälligen Entgeltes (insbesondere Haftungs- oder Bearbeitungsentgelt), das Verfahren sowie den Gerichtsstand. Dabei sind die wettbewerbsrechtlichen Regeln der Europäischen Union zu beachten. Die Richtlinien sind in geeigneter Form, jedenfalls aber im Amtsblatt zur Wiener Zeitung kundzumachen. Aus besonderen, in der Eigenart der betreffenden Förderung gelegenen Gründen, insbesondere wegen des Umfangs solcher Richtlinien, kann die Kundmachung auf den Hinweis beschränkt werden, dass Richtlinien erlassen wurden und wo in diese Einsicht genommen werden kann oder wo solche erhältlich sind.
+(2) Für die Durchführung und Abwicklung von Förderungsmaßnahmen sind von den zuständigen Bundesministerinnen oder Bundesministern für ihren Wirkungsbereich im Einvernehmen mit mit der Bundesministerin oder dem Bundesminister für Finanzen Richtlinien zu erlassen, die auf die spezifischen Anforderungen von FTEI+D-Vorhaben Bedacht nehmen. Die Förderungsrichtlinien haben jedenfalls Bestimmungen zu enthalten über den Gegenstand der Förderung, die förderbaren Kosten, persönliche und sachliche Voraussetzungen für das Erlangen der Förderung, Art und Ausmaß der Förderung, die Höhe eines allfälligen Entgeltes (insbesondere Haftungs- oder Bearbeitungsentgelt), das Verfahren sowie den Gerichtsstand. Dabei sind die wettbewerbsrechtlichen Regeln der Europäischen Union zu beachten. Die Richtlinien sind in geeigneter Form, jedenfalls aber im Amtsblatt zur Wiener Zeitung kundzumachen. Aus besonderen, in der Eigenart der betreffenden Förderung gelegenen Gründen, insbesondere wegen des Umfangs solcher Richtlinien, kann die Kundmachung auf den Hinweis beschränkt werden, dass Richtlinien erlassen wurden und wo in diese Einsicht genommen werden kann oder wo solche erhältlich sind.
 (3) Die Gesellschaft übernimmt im Zuge der Gesamtrechtsnachfolge auch die zum Zeitpunkt der Vermögensübertragung (§ 2) bestehenden Richtlinien der übertragenden Einrichtungen. Die auf Grund bestehender Richtlinien der übertragenden Einrichtungen durchgeführten Maßnahmen sind zu übernehmen und fortzuführen.
 (4) Die Gesellschaft, deren Errichtungserklärung die Gewährung langfristiger Investitionskredite für Forschungszwecke an die gewerbliche Wirtschaft in Österreich als einen Hauptzweck der Gesellschaft vorzusehen hat, ist berechtigt, Darlehen gemäß § 5 Abs. 2 Z 2 des Bundesgesetzes über die Verwaltung der ERP-Counterpart-Mittel (ERP-Fonds-Gesetz), BGBl. Nr. 207/1962, zuletzt geändert durch BGBl. I Nr. 133/2003, zu erhalten.
 
