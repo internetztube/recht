@@ -246,6 +246,16 @@ Die Bestimmungen der §§ 88 und 90 LTWO 1995 über die Fristen und die Wahlkost
 **Verweisungen auf Landesgesetze**
 Sofern in diesem Gesetz auf andere Landesgesetze verwiesen wird, so sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
+## § 23
+<!-- {"label":"§ 23","id":"LBG40020085","since":"2018-08-25","amended_by":"LGBl. Nr. 40/2018"} -->
+
+**§ 23**
+**Inkrafttreten**
+(1) Dieses Gesetz tritt am 4. Oktober 1982 in Kraft.
+(2) § 9 Abs. 3 und § 21 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(3) § 19 in der Fassung des Gesetzes LGBl. Nr. 83/2016 tritt mit 1. Jänner 2017 in Kraft.
+(4) § 2a in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40011954","since":"2005-07-27","amended_by":"LGBl. Nr. 58/2005"} -->
 
