@@ -92,7 +92,7 @@ ___________________________
 3 Im Schuljahr 2017/18 kann durch die unterrichtende Lehrerin oder den unterrichtenden Lehrer für die 5. und 6. Klasse auch folgende Regelung festgelegt werden: „Gesamtdauer pro Unterrichtsjahr: 200 bis 400 Minuten; Anzahl der Schularbeiten pro Unterrichtsjahr: 3 bis 5, mindestens eine Schularbeit pro Semester; Dauer pro Schularbeit: 50 bis 100 Minuten“
 
 ## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR40201125","since":"2018-04-20","amended_by":"BGBl. II Nr. 71/2018"} -->
+<!-- {"label":"Art. 3 § 2","id":"NOR40207232","since":"2018-08-29","amended_by":"BGBl. II Nr. 216/2018"} -->
 
 § 2. (1) Die Aufhebung des Artikel I § 2, Artikel II und die Änderungen der Anlagen dieser Verordnung durch die Verordnung BGBl. Nr. 555/1993 treten mit 1. September 1993 in Kraft.
 (2) Die Anlage A dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 699/1994 tritt wie folgt in Kraft:
@@ -154,6 +154,9 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 - 1. Anlage A Dritter und Sechster Teil tritt mit 1. September 2018 in Kraft;
 - 2. Anlage A Vierter Teil Abschnitt I Z 1 (Ermächtigung für schulautonome Lehrplanbestimmungen) hinsichtlich der Unterstufe des Gymnasiums, der Unterstufe des Realgymnasiums und der Unterstufe des Wirtschaftskundlichen Realgymnasiums, Anlage A/w Vierter Teil Abschnitt I Z 1, Anlage A/m1 Vierter Teil Abschnitt Unterstufe Z 1, Anlage A/m2 Vierter Teil Abschnitt Unterstufe Z 1, Anlage A/m3 Vierter Teil Abschnitt Unterstufe Z 1, Anlage A/sp Vierter Teil Abschnitt Unterstufe Z 1 sowie Anlage A/sl Vierter Teil Abschnitt I Z 1 treten hinsichtlich der 1., 2. und 3. Klassen mit 1. September 2018 und hinsichtlich der 4. Klassen mit 1. September 2019 in Kraft;
 - 3. Anlage A Vierter Teil Abschnitt I Z 2 (Soweit keine schulautonomen Lehrplanbestimmungen bestehen) hinsichtlich der Unterstufe des Gymnasiums, der Unterstufe des Realgymnasiums und der Unterstufe des Wirtschaftskundlichen Realgymnasiums, Anlage A/w Vierter Teil Abschnitt I Z 2, Anlage A/m1 Vierter Teil Abschnitt Unterstufe Z 2, Anlage A/m2 Vierter Teil Abschnitt Unterstufe Z 2, Anlage A/m3 Vierter Teil Abschnitt Unterstufe Z 2, Anlage A/sp Vierter Teil Abschnitt Unterstufe Z 2 sowie Anlage A/sl Vierter Teil Abschnitt I Z 2 treten hinsichtlich der 1. und 2. Klassen mit 1. September 2018 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft.
+(24) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 216/2018 treten wie folgt in Kraft:
+- 1. Anlage A Sechster Teil Abschnitt A Z 2 lit. a tritt hinsichtlich der 6. und 7. Klassen mit 1. September 2018 und hinsichtlich der 8. Klassen mit 1. September 2019 in Kraft.
+- 2. Anlage D tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht) hinsichtlich des 1. bis 3. Semesters mit 1. September 2018 und hinsichtlich der weiteren Semester jeweils mit 1. Februar bzw. mit 1. September der Folgejahre semesterweise aufsteigend in Kraft.
 
 ## Art. 3 § 3
 <!-- {"label":"Art. 3 § 3","id":"NOR40070508","since":"1993-02-27","amended_by":"BGBl. Nr. 146/1993"} -->
