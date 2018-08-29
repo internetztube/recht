@@ -13,7 +13,7 @@ language_status: "official"
 # Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinnes bei nichtbuchführenden Gewerbetreibenden
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40206445","since":"2018-01-01","amended_by":"BGBl. II Nr. 215/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40206450","since":"2018-08-29","amended_by":"BGBl. II Nr. 215/2018"} -->
 
 § 1. (1) Die folgenden Durchschnittssätze für die Ermittlung der nicht von § 2 umfassten Betriebsausgaben können bei Gewerbetreibenden der angeführten Gewerbezweige unter folgenden Voraussetzungen angewendet werden:
 - 1. Es besteht keine Buchführungspflicht und es werden keine ordnungsmäßigen Bücher geführt, die eine Gewinnermittlung durch Betriebsvermögensvergleich ermöglichen.
@@ -76,24 +76,23 @@ language_status: "official"
 (Anm.: Abs. 2 bis 4 treten mit 29.8.2018 in Kraft)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12050697","since":"1990-02-01"} -->
+<!-- {"label":"§ 2","id":"NOR40206446","since":"2018-08-29","amended_by":"BGBl. II Nr. 215/2018"} -->
 
 § 2. Neben den mittels eines Durchschnittssatzes (§ 1) berechneten Betriebsausgaben sind bei der Gewinnermittlung noch nachstehende Posten - ausgenommen Aufwendungen für betriebsfremde Zwecke (Entnahmen, § 4 Abs. 1 Einkommensteuergesetz 1988) - als Betriebsausgaben zu berücksichtigen:
-- 1. Wareneingang an Rohstoffen, Halberzeugnissen, Hilfsstoffen und Zutaten (laut Wareneingangsbuch),
+- 1. Wareneingang an Rohstoffen, Halberzeugnissen, Hilfsstoffen und Zutaten,
 - 2. Lohnaufwand (laut Lohnkonto, § 76 Einkommensteuergesetz 1988), Arbeitgeberanteil zur gesetzlichen Sozialversicherung, Wohnbauförderungsbeitrag des Dienstgebers, Dienstgeberbeitrag zum Ausgleichsfonds für Familienbeihilfe,
 - 3. Fremdlöhne, soweit diese in die gewerbliche Leistung eingehen,
 - 4. Absetzung für Abnutzung nach §§ 7 und 8 Einkommensteuergesetz 1988 (laut Anlagekartei), allenfalls der Restbuchwert (bei Verkauf, Tausch oder Entnahme),
 - 5. Anschaffungs- oder Herstellungskosten geringwertiger Wirtschaftsgüter (§ 13 Einkommensteuergesetz 1988),
-- 6. steuerfreier Betrag nach § 9 Abs. 3 Einkommensteuergesetz 1988 (laut Verzeichnis),
-- 7. Investitionsfreibetrag nach § 10 Einkommensteuergesetz 1988 (laut Verzeichnis),
+(Anm.: Z 6 und Z 7 aufgehoben durch Z 2, BGBl. II Nr. 215/2018)
 - 8. steuerfreier Betrag nach § 12 Abs. 7 und 8 Einkommensteuergesetz 1988 (laut Verzeichnis),
-- 9. steuerfreier Betrag nach § 14 Abs. 6 Einkommensteuergesetz 1988 (laut Verzeichnis),
-- 10. vorzeitige Abschreibung nach § 115 Abs. 1 Einkommensteuergesetz 1988 (laut Verzeichnis),
+- 9. steuerfreier Betrag nach § 14 Abs. 5 Einkommensteuergesetz 1988 (laut Verzeichnis),
+(Anm.: Z 10 aufgehoben durch Z 2, BGBl. II Nr. 215/2018)
 - 11. Ausgaben für Miete oder Pacht, Energie, Beheizung, Post und Telefon (laut Zahlungsbelegen),
-- 12. abgeführte Umsatzsteuer - abzüglich Umsatzsteuer vom Eigenverbrauch - und Umsatzsteuer (Vorsteuer) für aktivierungspflichtige Aufwendungen sowie Gewerbesteuer einschließlich Lohnsummensteuer, Dienstgeberabgabe nach dem Landesgesetz LGBl. für Wien Nr. 17/1970 (laut Zahlungsbelegen),
-- 13. Beiträge zur Pflichtversicherung in der gesetzlichen Kranken-, Unfall- und Pensionsversicherung.
+- 12. abgeführte Umsatzsteuer - abzüglich Umsatzsteuer vom Eigenverbrauch - und Umsatzsteuer (Vorsteuer) für aktivierungspflichtige Aufwendungen sowie Kommunalsteuer, Dienstgeberabgabe nach dem Landesgesetz LGBl. für Wien Nr. 17/1970 (laut Zahlungsbelegen),
+- 13. Beiträge zur Pflichtversicherung in der gesetzlichen Kranken-, Unfall- und Pensionsversicherung sowie Beiträge zur gesetzlichen Arbeitslosenversicherung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40201446","since":"2018-04-28","amended_by":"BGBl. II Nr. 81/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40206447","since":"2018-08-29","amended_by":"BGBl. II Nr. 215/2018"} -->
 
-§ 3. Die Verordnung ist erstmalig bei der Veranlagung für das Kalenderjahr 1989 anzuwenden. § 1 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 81/2018 tritt mit 1. Jänner 2018 in Kraft und ist bereits auf alle zum Zeitpunkt der Kundmachung der Verordnung noch nicht rechtskräftig veranlagten Fälle anzuwenden.
+§ 3. Die Verordnung ist erstmalig bei der Veranlagung für das Kalenderjahr 1989 anzuwenden. § 1 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 215/2018 tritt mit 1. Jänner 2018 in Kraft und ist auf alle zum Zeitpunkt der Kundmachung der Verordnung noch nicht rechtskräftig veranlagten Fälle anzuwenden.
