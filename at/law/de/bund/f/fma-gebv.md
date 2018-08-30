@@ -44,7 +44,7 @@ language_status: "official"
 § 5. Die Gebühr ist auch dann zu entrichten, wenn die bei der in Betracht kommenden Tarifpost angegebenen Rechtsvorschriften zwar geändert wurden, die gebührenpflichtige Tätigkeit jedoch ihrem Wesen und Inhalt nach unverändert geblieben ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40199804","since":"2017-12-21","amended_by":"BGBl. II Nr. 388/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40206695","since":"2018-08-30","amended_by":"BGBl. II Nr. 220/2018"} -->
 
 § 6. (1) Diese Verordnung tritt mit 1. Juli 2004 in Kraft. Sie ist auf zum Zeitpunkt ihres In-Kraft-Tretens anhängige Verwaltungsverfahren nicht anzuwenden.
 (2) Z 9, Z 51a, Z 52, Z 52a sowie die Z 73 bis 76 im 2. Teil 2. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 234/2005 treten mit 10. August 2005 in Kraft.
@@ -60,9 +60,10 @@ language_status: "official"
 (12) 1. Teil § 3 Abs. 1 sowie 2. Teil 2. Abschnitt TP I.B.1., I.C.1., I.F.1. und I.G.1., TP 1.H.1. und I.H.2. samt Überschrift, TP III.A.1., III.B.1., III.C.1., III.D.1., III.F.1. und III.H.1., TP III.J.1. bis III.J.14. samt Überschrift und schließlich TP IV.A.1. in der Fassung der Verordnung BGBl. II Nr. 219/2015 treten mit 1. September 2015 in Kraft.
 (13) 1. Teil § 3 sowie 2. Teil 2. Abschnitt TP I.J.1. bis I.J.3. samt Überschrift, III.C.1., III.E.1., III.E.4 bis III.E.6. sowie III.E.8. und III.E.9. in der Fassung der Verordnung BGBl. II Nr. 206/2017 treten mit 16. August 2017 in Kraft; 2. Teil 2. Abschnitt TP III.K.1. bis III.K.8. samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 206/2017 treten mit 1. Jänner 2018 in Kraft; 2. Teil 2. Abschnitt dTP I.B.1., I.C.1., I.D.1., I.E.1., I.F.1., I.G.1., I.H.1., II.A.1., III.A.1. bis III.A.15. samt Überschrift, III.B.1. bis III.B.6. samt Überschrift, III.D.1., III.F.1, III.H.1. bis III.H.4. samt Überschrift, und III.J.3. bis III.J.5. in der Fassung der Verordnung BGBl. II Nr. 206/2017 treten mit 3. Jänner 2018 in Kraft.
 (14) 1. Teil § 1 Abs. 3, 2. Teil 1. Abschnitt TP 6. sowie 2. Abschnitt TP I.B.3. bis I.B.5., I.B.9., I.B.88., I.B.90. und I.B.91, I.C.1. bis I.C.3., I.D.1., I.E.1., III.B.2. sowie 3. Teil samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 388/2017 treten mit 3. Jänner 2018 in Kraft. 2. Teil 2. Abschnitt TP III.E.12. in der Fassung der Verordnung BGBl. II Nr. 388/2017 tritt mit dem Tag in Kraft, der auf den Tag folgt, welcher als Zeitpunkt des Inkrafttretens von Vorschriften des AIFMG in der Fassung des Mittelstandsfinanzierungsgesellschaftengesetzes 2017 – MiFiGG 2017, BGBl. I Nr. 106/2017, gemäß § 74 Abs. 9 AIFMG kundgemacht worden ist.
+(15) 2. Teil 2. Abschnitt TP I.B.1., I.F.1. bis I.F.6., I.G.1., II.A.1., III.A.1., III.B.1., III.C.1., III.C.22., III.E.1. und III.E.15 bis III.E.24. in der Fassung der Verordnung BGBl. II Nr. 220/2018 treten mit 1. September 2018 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40199805","since":"2018-01-03","amended_by":"BGBl. II Nr. 388/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40206696","since":"2018-08-30","amended_by":"BGBl. II Nr. 220/2018"} -->
 
 | 2. Teil Gebühren 1. Abschnitt Allgemeine Gebühren |
 | Euro |
@@ -176,7 +177,7 @@ language_status: "official"
 | I.D.1. | Genehmigung der Änderung der Satzung (§ 1 des Hypothekenbankgesetzes, dRGBl. S. 375/1899, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 107/2017) | 500 |
 | Pfandbriefgesetz | Euro |
 | I.E.1. | Gestattung der Führung von besonderen Registern (§ 3 Abs. 2 des Pfandbriefgesetzes, dRGBl. I S. 492/1927, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 107/2017) | 500 |
-| Zahlungsdienstegesetz |
+| Zahlungsdienstegesetz 2018 |
 | I.F.1. | Erteilung der Konzession zur Erbringung von Zahlungsdiensten (§ 5 Abs. 1 in Verbindung mit § 7 Abs. 3 des Zahlungsdienstegesetzes – ZaDiG, BGBl. I Nr. 66/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017) | 8 000 |
 | I.F.2. | Erweiterung der Konzession zur Erbringung von Zahlungsdiensten (§ 5 Abs. 1 in Verbindung mit § 7 Abs. 3 ZaDiG) | 1 750 |
 | I.F.3. | Ausstellung eines Bescheides über die Nichtuntersagung des Erwerbs einer qualifizierten Beteiligung pro interessiertem Erwerber (§ 11 Abs. 2 ZaDiG in Verbindung mit § 20a Abs. 2 BWG) | 500 |
@@ -210,7 +211,7 @@ language_status: "official"
 | b) | eines Versicherungsunternehmens gemäß § 5 Z 1 oder eines Rückversicherungsunternehmens gemäß § 5 Z 2 oder eines kleinen Versicherungsunternehmens gemäß § 5 Z 3 oder einer Zweigniederlassung im Inland von einem Drittland-Versicherungs- oder Drittland-Rückversicherungsunternehmens gemäß § 5 Z 18 VAG 2016 | 2 000 |
 | II.A.4. | Genehmigung der Erleichterung bei Konzessionserteilung in mehreren Mitgliedstaaten (§ 15 VAG 2016) | 500 |
 | II.A.5. | Genehmigung der Änderung der Satzung (§ 11 Abs. 1, § 54 Abs. 3 und § 63 Abs. 3 VAG 2016) |
-| a) | eines kleinen Versicherungsvereines gemäß § 5 Z 4 VAG 2016 | 50 |
+| a) | eines kleinen Versicherungsvereins gemäß § 5 Z 4 VAG 2016 oder eines vermögensverwaltenden Versicherungsvereins gemäß § 1 Abs. 1 Z 7 VAG 2016 | 50 |
 | b) | eines Versicherungsunternehmens gemäß § 5 Z 1 oder eines Rückversicherungsunternehmens gemäß § 5 Z 2 oder eines kleinen Versicherungsunternehmens gemäß § 5 Z 3 VAG 2016 | 500 |
 | II.A.6. | Genehmigung des Geschäftsplans bei Überschreitung der in § 83 Abs. 2 VAG 2016 festgelegten Beträge oder Feststellung, dass die Konzession des Unternehmens als eine Konzession gemäß § 6 Abs. 1 VAG 2016 gilt (§ 83 Abs. 5 VAG 2016) | 500 |
 | II.A.7. | Entscheidung über die Einstufung als kleines Versicherungsunternehmen (§ 83 Abs. 6 VAG 2016) | 500 |
