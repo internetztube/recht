@@ -194,7 +194,7 @@ erlaubt nach 18 Monaten Ausbildung unter Aufsicht ist die Betreuung solcher Tier
 § 10. Durch diese Verordnung wird die Richtlinie 94/33/EG über den Jugendarbeitsschutz, ABl. Nr. L 216/12 vom 20.8.1994, S. 12, in der Fassung der Änderungsrichtlinie 2014/27/EU zwecks ihrer Anpassung an die Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 65 vom 5.3.2014, S. 1, umgesetzt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40196919","since":"2017-09-06","amended_by":"BGBl. II Nr. 241/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40206700","since":"2018-08-31","amended_by":"BGBl. II Nr. 221/2018"} -->
 
 **Schluss- und Übergangsbestimmungen**
 § 11. (1) Diese Verordnung tritt mit 1. Jänner 1999 in Kraft.
@@ -203,3 +203,4 @@ erlaubt nach 18 Monaten Ausbildung unter Aufsicht ist die Betreuung solcher Tier
 (4) Die §§ 1 Abs. 8, § 3, § 10 samt Überschrift und § 11 Abs. 3 und Abs. 4 samt Überschrift zu § 11, jeweils in der Fassung des BGBl. II Nr. 185/2015, treten mit dem ihrer Kundmachung folgenden Tag in Kraft; gleichzeitig tritt der bisherige § 3 Abs. 1 Z 4 bis 6 außer Kraft.
 (5) § 4 Abs. 2 Z 1 in der Fassung der Verordnung BGBl. II Nr. 179/2016 tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (6) § 9 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 241/2017 tritt am 1. Juli 2017 in Kraft.
+(7) § 7a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 221/2018 tritt mit 1. September 2018 in Kraft.
