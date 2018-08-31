@@ -118,7 +118,7 @@ language_status: "official"
 § 8. Staatsangehörige von Syrien benötigen auf Grundlage des Art. 3 Abs. 2 Visakodex (§ 2 Abs. 4 Z 22 FPG) zur Durchreise durch die internationalen Transitzonen der im Hoheitsgebiet von Österreich gelegenen Flughäfen ein Visum für den Flughafentransit.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40196716","since":"2018-04-01","amended_by":"BGBl. II Nr. 229/2017"} -->
+<!-- {"label":"§ 9","id":"NOR40207167","since":"2018-08-31","amended_by":"BGBl. II Nr. 227/2018"} -->
 
 **Ausnahmen von der Visumspflicht im öffentlichen Interesse**
 § 9. (1) Von der Visumspflicht sind Drittstaatsangehörige, die Inhaber eines Diplomaten-, Dienst-, Amts- oder Sonderpasses im Sinne des Art. 4 Abs. 1 lit. a Visumpflichtverordnung (§ 2 Abs. 4 Z 20 FPG 2005) für die Dauer einer Reise ausgenommen,
@@ -136,7 +136,7 @@ language_status: "official"
 - 3. Inhaber von Ausweisen der Europäischen Gemeinschaften;
 - 4. Inhaber von türkischen Spezialpässen und
 - 5. Inhaber von Diplomatenpässen des Souveränen Malteser Ritterordens.
-(Anm.: Abs. 5 tritt mit Ablauf des 31.3.2018 außer Kraft)
+(5) Personen, die während ihres Aufenthalts in Österreich unter die in § 2 Abs. 1 Z 1, 2, 4 und 5 der Verordnung des Bundesministers für Europa, Integration und Äußeres über die Ausstellung von Lichtbildausweisen an Angehörige jener Personengruppen, die in Österreich Privilegien und Immunitäten genießen, BGBl. II Nr. 60/2017, genannten Kategorien fallen, und deren Familienangehörige gemäß § 3 der Verordnung BGBl. II Nr. 60/2017 sind in Verfahren zur Erteilung eines Visums D nach § 11 Abs. 1 FPG von der Erfassung biometrischer Daten ausgenommen, sofern diese Inhaber eines biometrischen Dienst- oder Diplomatenpasses, der im Einklang mit den Normen der Internationalen Zivilluftfahrt-Organisation (ICAO) ausgestellt wurde, und im Sinne der Visumpflichtverordnung (§ 2 Abs. 4 Z 20 FPG) für die Einreise nach Österreich von der Visumpflicht ausgenommen sind.
 
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR40172700","since":"2015-07-20","amended_by":"BGBl. II Nr. 201/2015"} -->
@@ -233,7 +233,7 @@ language_status: "official"
 § 20. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40196718","since":"2017-08-30","amended_by":"BGBl. II Nr. 229/2017"} -->
+<!-- {"label":"§ 21","id":"NOR40207168","since":"2018-08-31","amended_by":"BGBl. II Nr. 227/2018"} -->
 
 **Schlussbestimmung**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
@@ -251,6 +251,7 @@ außer Kraft.
 (9) § 9a Abs. 4 in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 143/2015, tritt mit Ablauf des Tages der Kundmachung in Kraft. § 9a Abs. 4 tritt mit Ablauf des 19. Juli 2015 außer Kraft.
 (10) §§ 9 Abs. 1, 9a Abs. 1 bis 3, 10 Abs. 1, 14 und 19 Abs. 2 in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 201/2015, treten mit 20. Juli 2015 in Kraft.
 (11) Die Promulgationsklausel und § 10 Abs. 1 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 229/2017, treten mit Ablauf des Tages der Kundmachung in Kraft. §§ 1 und 9 Abs. 5 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 229/2017, treten mit 1. Oktober 2017 in Kraft. § 9 Abs. 5 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 229/2017, tritt mit Ablauf des 31. März 2018 außer Kraft.
+(12) § 9 Abs. 5 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 227/2018, tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40129669","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
