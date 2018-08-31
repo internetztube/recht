@@ -124,7 +124,7 @@ language_status: "official"
 (2) Aufenthaltstitel gemäß § 3 Abs. 1 können im Zeitraum vom 1. Jänner 2014 bis zum Ablauf des 31. Dezember 2014 auch nach dem Muster der Anlage G ausgestellt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40196725","since":"2017-08-30","amended_by":"BGBl. II Nr. 230/2017"} -->
+<!-- {"label":"§ 12","id":"NOR40207181","since":"2018-08-31","amended_by":"BGBl. II Nr. 228/2018"} -->
 
 **In-Kraft-Treten**
 § 12. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
@@ -135,6 +135,7 @@ language_status: "official"
 (6) Die Anlage B in der Fassung der Verordnung der Bundesministerin für Inneres, BGBl. II Nr. 202/2015, tritt mit 20. Juli 2015 in Kraft.
 (7) Die Anlagen A, C, D und G in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 133/2016, treten mit Ablauf des Tages der Kundmachung in Kraft.
 (8) Die Promulgationsklausel, § 1 Abs. 1, die Überschrift des § 2, die §§ 3 Abs. 1, 5 Abs. 1, 8 Abs. 2 Z 1 sowie die Anlage A in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 230/2017, treten mit 1. November 2017 in Kraft.
+(9) § 11 Abs. 3 sowie die Anlage F in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 228/2018, treten mit 1. September 2018 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40196726","since":"2017-11-01"} -->
