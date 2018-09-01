@@ -25,7 +25,7 @@ language_status: "official"
 - 4. die besonderen Verfahrensbestimmungen zur Erlangung einer Entscheidung gemäß Z 1 bis 3.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40198434","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40205450","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes ist
@@ -53,7 +53,7 @@ language_status: "official"
 - 20b. Drittstaatsangehöriger: ein Fremder, der nicht EWR-Bürger oder Schweizer Bürger ist;
 - 20c. begünstigter Drittstaatsangehöriger: der Ehegatte, eingetragene Partner, eigene Verwandte und Verwandte des Ehegatten oder eingetragenen Partners eines EWR-Bürgers oder Schweizer Bürgers oder Österreichers, die ihr unionsrechtliches oder das ihnen auf Grund des Freizügigkeitsabkommens EG-Schweiz zukommende Aufenthaltsrecht von mehr als drei Monaten in Anspruch genommen haben, in gerader absteigender Linie bis zur Vollendung des 21. Lebensjahres, darüber hinaus, sofern ihnen Unterhalt tatsächlich gewährt wird, sowie eigene Verwandte und Verwandte des Ehegatten oder eingetragenen Partners in gerader aufsteigender Linie, sofern ihnen Unterhalt tatsächlich gewährt wird, insofern dieser Drittstaatsangehörige den unionsrechtlich aufenthaltsberechtigten EWR-Bürger oder Schweizer Bürger, von dem sich seine unionsrechtliche Begünstigung herleitet, begleitet oder ihm nachzieht;
 - 21. EWR-Bürger: jedermann, der Staatsangehöriger eines EWR-Staates (Z 19) ist;
-- 22. Familienangehöriger: wer Elternteil eines minderjährigen Kindes, Ehegatte oder zum Zeitpunkt der Antragstellung minderjähriges lediges Kind eines Asylwerbers oder eines Fremden ist, dem der Status des subsidiär Schutzberechtigten oder des Asylberechtigten zuerkannt wurde, sofern die Ehe bei Ehegatten bereits vor der Einreise des subsidiär Schutzberechtigten oder des Asylberechtigten bestanden hat, sowie der gesetzliche Vertreter der Person, der internationaler Schutz zuerkannt worden ist, wenn diese minderjährig und nicht verheiratet ist, sofern dieses rechtserhebliche Verhältnis bereits vor der Einreise des subsidiär Schutzberechtigten oder des Asylberechtigten bestanden hat; dies gilt weiters auch für eingetragene Partner, sofern die eingetragene Partnerschaft bereits vor der Einreise des subsidiär Schutzberechtigten oder des Asylberechtigten bestanden hat;
+- 22. Familienangehöriger: wer Elternteil eines minderjährigen Kindes, Ehegatte oder zum Zeitpunkt der Antragstellung minderjähriges lediges Kind eines Asylwerbers oder eines Fremden ist, dem der Status des subsidiär Schutzberechtigten oder des Asylberechtigten zuerkannt wurde, sofern die Ehe bei Ehegatten bereits vor der Einreise bestanden hat, sowie der gesetzliche Vertreter der Person, der internationaler Schutz zuerkannt worden ist, wenn diese minderjährig und nicht verheiratet ist, sofern dieses rechtserhebliche Verhältnis bereits vor der Einreise bestanden hat; dies gilt weiters auch für eingetragene Partner, sofern die eingetragene Partnerschaft bereits vor der Einreise bestanden hat;
 - 23. ein Folgeantrag: jeder einem bereits rechtskräftig erledigten Antrag nachfolgender weiterer Antrag;
 - 24. Zivilperson: jede Person, die Teil der Zivilbevölkerung im Sinne der Art. 50 Abs. 1 des Zusatzprotokolls vom 10. Dezember 1977, BGBl. Nr. 527/1982, zu den Genfer Abkommen vom 12. August 1949 über den Schutz der Opfer internationaler bewaffneter Konflikte, BGBl. Nr. 155/1953, ist;
 - 25. multifaktorielle Untersuchungsmethodik: ein auf drei individuellen medizinischen Untersuchungen (insbesondere körperliche, zahnärztliche und Röntgenuntersuchung) basierendes Modell zur Altersdiagnose nach dem Stand der Wissenschaft;
@@ -64,6 +64,7 @@ language_status: "official"
 - 1. wegen einer vorsätzlich begangenen gerichtlich strafbaren Handlung, die in die Zuständigkeit des Landesgerichtes fällt, oder
 - 2. mehr als einmal wegen einer sonstigen vorsätzlich begangenen gerichtlich strafbaren Handlung, die von Amts wegen zu verfolgen ist
 rechtskräftig verurteilt worden ist.
+(4) Abweichend von § 5 Z 10 des Jugendgerichtsgesetzes 1988 – JGG, BGBl. Nr. 599/1988, liegt eine nach diesem Bundesgesetz maßgebliche gerichtliche Verurteilung auch vor, wenn sie wegen einer Jugendstraftat erfolgt ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40180781","since":"2016-06-01","amended_by":"BGBl. I Nr. 24/2016"} -->
@@ -102,7 +103,7 @@ rechtskräftig verurteilt worden ist.
 (5) Kann ein Drittstaatsangehöriger, dessen Antrag auf internationalen Schutz gemäß Abs. 1 als unzulässig zurückgewiesen wurde, aus faktischen Gründen, die nicht in seinem Verhalten begründet sind, nicht binnen drei Monaten nach Durchsetzbarkeit der Entscheidung zurückgeschoben oder abgeschoben werden, tritt die Entscheidung außer Kraft.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40198435","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 4a","id":"NOR40205451","since":"2018-09-01"} -->
 
 **Schutz im EWR-Staat oder in der Schweiz**
 § 4a. Ein Antrag auf internationalen Schutz ist als unzulässig zurückzuweisen, wenn dem Fremden in einem anderen EWR-Staat oder der Schweiz der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zuerkannt wurde und er dort Schutz vor Verfolgung gefunden hat. Mit der Zurückweisungsentscheidung ist auch festzustellen, in welchen Staat sich der Fremde zurück zu begeben hat. § 4 Abs. 5 gilt sinngemäß.
@@ -129,15 +130,15 @@ rechtskräftig verurteilt worden ist.
 (2) Wenn ein Ausschlussgrund nach Abs. 1 vorliegt, kann der Antrag auf internationalen Schutz in Bezug auf die Zuerkennung des Status des Asylberechtigten ohne weitere Prüfung abgewiesen werden. § 8 gilt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40198436","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 7","id":"NOR40205452","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Aberkennung des Status des Asylberechtigten**
 § 7. (1) Der Status des Asylberechtigten ist einem Fremden von Amts wegen mit Bescheid abzuerkennen, wenn
 - 1. ein Asylausschlussgrund nach § 6 vorliegt;
 - 2. einer der in Art. 1 Abschnitt C der Genfer Flüchtlingskonvention angeführten Endigungsgründe eingetreten ist oder
 - 3. der Asylberechtigte den Mittelpunkt seiner Lebensbeziehungen in einem anderen Staat hat.
-(2) In den Fällen des § 27 Abs. 3 Z 1 bis 4 ist ein Verfahren zur Aberkennung des Status des Asylberechtigten jedenfalls einzuleiten, sofern das Vorliegen der Voraussetzungen gemäß Abs. 1 wahrscheinlich ist. Ein Verfahren gemäß Satz 1 ist, wenn es auf Grund des § 27 Abs. 3 Z 1 eingeleitet wurde, längstens binnen einem Monat nach Einlangen der Verständigung über den Eintritt der Rechtskraft der strafgerichtlichen Verurteilung gemäß § 30 Abs. 5 BFA-VG, in den übrigen Fällen schnellstmöglich, längstens jedoch binnen einem Monat ab seiner Einleitung zu entscheiden, sofern bis zum Ablauf dieser Frist jeweils der entscheidungsrelevante Sachverhalt feststeht. Eine Überschreitung der Frist gemäß Satz 2 steht einer späteren Aberkennung des Status des Asylberechtigten nicht entgegen.
-(2a) Unbeachtlich der in § 3 Abs. 4 genannten Gültigkeitsdauer der Aufenthaltsberechtigung ist ein Verfahren zur Aberkennung des Status des Asylberechtigten jedenfalls einzuleiten, wenn sich aus der Analyse gemäß § 3 Abs. 4a ergibt, dass es im Herkunftsstaat des Asylberechtigten zu einer wesentlichen, dauerhaften Veränderung der spezifischen, insbesondere politischen, Verhältnisse, die für die Furcht vor Verfolgung maßgeblich sind, gekommen ist. Das Bundesamt hat von Amts wegen dem Asylberechtigten die Einleitung des Verfahrens zur Aberkennung des Status des Asylberechtigten formlos mitzuteilen.
+(2) In den Fällen des § 27 Abs. 3 Z 1 bis 4 und bei Vorliegen konkreter Hinweise, dass ein in Art. 1 Abschnitt C Z 1, 2 oder 4 der Genfer Flüchtlingskonvention angeführter Endigungsgrund eingetreten ist, ist ein Verfahren zur Aberkennung des Status des Asylberechtigten jedenfalls einzuleiten, sofern das Vorliegen der Voraussetzungen gemäß Abs. 1 wahrscheinlich ist. Ein Verfahren gemäß Satz 1 ist, wenn es auf Grund des § 27 Abs. 3 Z 1 eingeleitet wurde, längstens binnen einem Monat nach Einlangen der Verständigung über den Eintritt der Rechtskraft der strafgerichtlichen Verurteilung gemäß § 30 Abs. 5 BFA-VG, in den übrigen Fällen schnellstmöglich, längstens jedoch binnen einem Monat ab seiner Einleitung zu entscheiden, sofern bis zum Ablauf dieser Frist jeweils der entscheidungsrelevante Sachverhalt feststeht. Eine Überschreitung der Frist gemäß Satz 2 steht einer späteren Aberkennung des Status des Asylberechtigten nicht entgegen. Als Hinweise gemäß Satz 1 gelten insbesondere die Einreise des Asylberechtigten in seinen Herkunftsstaat oder die Beantragung und Ausfolgung eines Reisepasses seines Herkunftsstaates.
+(2a) Ungeachtet der in § 3 Abs. 4 genannten Gültigkeitsdauer der Aufenthaltsberechtigung ist ein Verfahren zur Aberkennung des Status des Asylberechtigten jedenfalls einzuleiten, wenn sich aus der Analyse gemäß § 3 Abs. 4a ergibt, dass es im Herkunftsstaat des Asylberechtigten zu einer wesentlichen, dauerhaften Veränderung der spezifischen, insbesondere politischen, Verhältnisse, die für die Furcht vor Verfolgung maßgeblich sind, gekommen ist. Das Bundesamt hat von Amts wegen dem Asylberechtigten die Einleitung des Verfahrens zur Aberkennung des Status des Asylberechtigten formlos mitzuteilen.
 (3) Das Bundesamt kann einem Fremden, der nicht straffällig geworden ist (§ 2 Abs. 3), den Status eines Asylberechtigten gemäß Abs. 1 Z 2 nicht aberkennen, wenn die Aberkennung durch das Bundesamt – wenn auch nicht rechtskräftig – nicht innerhalb von fünf Jahren nach Zuerkennung erfolgt und der Fremde seinen Hauptwohnsitz im Bundesgebiet hat. Kann nach dem ersten Satz nicht aberkannt werden, hat das Bundesamt die nach dem Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, zuständige Aufenthaltsbehörde vom Sachverhalt zu verständigen. Teilt diese dem Bundesamt mit, dass sie dem Fremden einen Aufenthaltstitel rechtskräftig erteilt hat, kann auch einem solchen Fremden der Status eines Asylberechtigten gemäß Abs. 1 Z 2 aberkannt werden.
 (4) Die Aberkennung nach Abs. 1 Z 1 und 2 ist mit der Feststellung zu verbinden, dass dem Betroffenen die Flüchtlingseigenschaft kraft Gesetzes nicht mehr zukommt. Dieser hat nach Rechtskraft der Aberkennung der Behörde Ausweise und Karten, die den Status des Asylberechtigten oder die Flüchtlingseigenschaft bestätigen, zurückzustellen.
 
@@ -307,28 +308,28 @@ Der Verlust des Aufenthaltsrechtes ist dem Asylwerber mit Verfahrensanordnung (�
 (2) Zur Erfüllung der Meldeverpflichtung gemäß Abs. 1 haben sich Fremde, die nicht in einer Betreuungseinrichtung des Bundes versorgt werden, in periodischen, 48 Stunden nicht unterschreitenden, Abständen bei einer zu bestimmenden Dienststelle einer Landespolizeidirektion zu melden. Die dafür notwendigen Angaben, wie insbesondere die zuständige Dienststelle einer Landespolizeidirektion sowie Zeitraum und Zeitpunkt der Meldung, sind dem Fremden vom Bundesamt mit Verfahrensanordnung (§ 7 Abs. 1 VwGVG) mitzuteilen. Für Fremde, die in einer Betreuungseinrichtung des Bundes versorgt werden, gilt die Abwesenheit von mindestens 48 Stunden von der Betreuungseinrichtung als Verletzung der Meldeverpflichtung. Die Abwesenheit von der Betreuungsstelle ist auf geeignete nachvollziehbare Weise zu dokumentieren. Eine Verletzung der Meldeverpflichtung liegt nicht vor, wenn deren Erfüllung für den Fremden nachweislich nicht möglich oder nicht zumutbar war.
 
 ## § 15b
-<!-- {"label":"§ 15b","id":"NOR40198442","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 15b","id":"NOR40205453","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Anordnung der Unterkunftnahme**
-§ 15b. (1) Einem Asylwerber kann nach Zulassung zum Verfahren mittels Verfahrensanordnung (§ 7 Abs. 1 VwGVG) des Bundesamtes aus Gründen des öffentlichen Interesses, der öffentlichen Ordnung oder aus Gründen der zügigen Bearbeitung und wirksamen Überwachung des Antrags auf internationalen Schutz aufgetragen werden, in einem von der für die Grundversorgung zuständigen Gebietskörperschaft zur Verfügung gestellten Quartier durchgängig Unterkunft zu nehmen. Über die Verfahrensanordnung ist im verfahrensabschließenden Bescheid abzusprechen.
+§ 15b. (1) Einem Asylwerber kann mittels Verfahrensanordnung (§ 7 Abs. 1 VwGVG) des Bundesamtes aus Gründen des öffentlichen Interesses, der öffentlichen Ordnung oder aus Gründen der zügigen Bearbeitung und wirksamen Überwachung des Antrags auf internationalen Schutz aufgetragen werden, in einem von der für die Grundversorgung zuständigen Gebietskörperschaft zur Verfügung gestellten Quartier durchgängig Unterkunft zu nehmen. Über die Verfahrensanordnung ist im verfahrensabschließenden Bescheid abzusprechen.
 (2) Bei der Beurteilung, ob Gründe des öffentlichen Interesses oder der öffentlichen Ordnung vorliegen, ist insbesondere zu berücksichtigen, ob
 - 1. Voraussetzungen zum Verlust des Aufenthaltsrechts gemäß § 13 Abs. 2 oder für eine Entscheidung gemäß § 2 Abs. 4 GVG-B 2005 vorliegen,
 - 2. der Antrag auf internationalen Schutz sich auf einen Staat gemäß § 19 BFA-VG bezieht oder
 - 3. vor Stellung des Antrags auf internationalen Schutz eine Rückkehrentscheidung gegen den Drittstaatsangehörigen rechtskräftig erlassen wurde.
-(3) Bei der Beurteilung, ob aus Gründen der zügigen Bearbeitung und wirksamen Überwachung des Antrags auf internationalen Schutz die Unterkunftnahme anzuordnen ist, ist insbesondere zu berücksichtigen, ob der Asylwerber seinen Mitwirkungsverpflichtungen gemäß § 15 nachgekommen ist.
-(4) Die Anordnung der Unterkunftnahme gilt bis zur Rechtskraft der Entscheidung über den Antrag auf internationalen Schutz, solange dem Asylwerber das Quartier zur Verfügung gestellt wird.
+(3) Bei der Beurteilung, ob aus Gründen der zügigen Bearbeitung und wirksamen Überwachung des Antrags auf internationalen Schutz die Unterkunftnahme anzuordnen ist, ist insbesondere zu berücksichtigen, ob der Asylwerber seinen Mitwirkungsverpflichtungen gemäß § 15 nachgekommen ist oder ob weitere Erhebungen zur Identität erforderlich sind.
+(4) Die Anordnung der Unterkunftnahme gilt bis zur Rechtskraft der Entscheidung über den Antrag auf internationalen Schutz, solange dem Asylwerber das Quartier zur Verfügung gestellt wird, es sei denn, dem Asylwerber wurde der Status des subsidiär Schutzberechtigten zuerkannt oder ein Aufenthaltstitel nach dem 7. Hauptstück erteilt. Bezieht sich die Anordnung auf eine Betreuungseinrichtung des Bundes, so tritt sie mit Zuweisung des Asylwerbers an eine Betreuungsstelle eines Bundeslandes außer Kraft.
 (5) Dem Asylwerber sind die Anordnung gemäß Abs. 1 und die Folgen einer allfälligen Missachtung nachweislich zur Kenntnis zu bringen.
 
 ## § 15c
-<!-- {"label":"§ 15c","id":"NOR40198443","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 15c","id":"NOR40205454","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Wohnsitzbeschränkung**
-§ 15c. (1) Ein Asylwerber darf seinen Wohnsitz oder, in Ermangelung eines solchen, seinen gewöhnlichen Aufenthalt nicht außerhalb des Bundeslandes begründen, das ihm Grundversorgung gemäß der Grundversorgungsvereinbarung gewährt oder zur Verfügung stellt. Die Wohnsitzbeschränkung bleibt im Falle des Entzugs der Grundversorgung unberührt, es sei denn, dem Asylwerber wird von einem anderen Bundesland Grundversorgung gewährt oder zur Verfügung gestellt. Diesfalls gilt Satz 1.
+§ 15c. (1) Ein Asylwerber darf seinen Wohnsitz oder, in Ermangelung eines solchen, seinen gewöhnlichen Aufenthalt nicht außerhalb des Bundeslandes begründen, das ihm Grundversorgung gemäß der Grundversorgungsvereinbarung gewährt oder zur Verfügung stellt, es sei denn, dem Asylwerber wurde der Status des subsidiär Schutzberechtigten zuerkannt oder ein Aufenthaltstitel nach dem 7. Hauptstück erteilt. Die Wohnsitzbeschränkung bleibt im Falle des Entzugs der Grundversorgung unberührt, es sei denn, dem Asylwerber wird von einem anderen Bundesland Grundversorgung gewährt oder zur Verfügung gestellt. Diesfalls gilt Satz 1.
 (2) Die Verpflichtung ruht, wenn und solange eine Anordnung der Unterkunftnahme gemäß § 15b gilt.
 (3) Dem Asylwerber sind die Wohnsitzbeschränkung nach Abs. 1 und die Folgen einer allfälligen Missachtung nachweislich zur Kenntnis zu bringen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40180783","since":"2016-06-01","amended_by":"BGBl. I Nr. 24/2016"} -->
+<!-- {"label":"§ 17","id":"NOR40205449","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **4. Hauptstück**
 **Asylverfahrensrecht**
@@ -337,7 +338,7 @@ Der Verlust des Aufenthaltsrechtes ist dem Asylwerber mit Verfahrensanordnung (�
 **Verfahrensablauf**
 § 17. (1) Ein Antrag auf internationalen Schutz ist gestellt, wenn ein Fremder in Österreich vor einem Organ des öffentlichen Sicherheitsdienstes oder einer Sicherheitsbehörde um Schutz vor Verfolgung ersucht.
 (2) Der Antrag auf internationalen Schutz gilt mit Anordnung des Bundesamtes gemäß § 43 Abs. 1 BFA-VG als eingebracht, soweit sich aus diesem Bundesgesetz oder dem BFA-VG nichts anderes ergibt.
-(3) Ein Antrag auf internationalen Schutz von einem in Österreich nachgeborenen Kind eines Asylwerbers oder Fremden, dem der Status des Asylberechtigten oder der Status des subsidiär Schutzberechtigten zukommt, kann auch bei einer Regionaldirektion oder einer Außenstelle der Regionaldirektion eingebracht werden; diese Anträge können auch schriftlich gestellt und eingebracht werden. Das Familienverfahren (§ 34) eines minderjährigen, ledigen Kindes eines Fremden, dem der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zukommt oder dessen Verfahren zugelassen und noch nicht rechtskräftig entschieden wurde, ist mit Einbringen des Antrags zugelassen.
+(3) Ein Antrag auf internationalen Schutz von einem in Österreich nachgeborenen Kind eines Fremden, dem der Status des Asylberechtigten oder der Status des subsidiär Schutzberechtigten zukommt, kann auch bei einer Regionaldirektion oder einer Außenstelle der Regionaldirektion eingebracht werden; diese Anträge können auch schriftlich gestellt und eingebracht werden. Das Familienverfahren (§ 34) eines minderjährigen, ledigen Kindes eines Fremden, dem der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zukommt oder dessen Verfahren zugelassen und noch nicht rechtskräftig entschieden wurde, ist mit Einbringen des Antrags zugelassen.
 (4) Nach Einbringung des Antrages auf internationalen Schutz ist das Verfahren mit dem Zulassungsverfahren zu beginnen.
 (5) Ersucht ein Fremder vor einer Behörde im Inland, die nicht in Abs. 1 genannt ist, um internationalen Schutz, hat diese Behörde die örtlich zuständige Sicherheitsbehörde oder das nächste Organ des öffentlichen Sicherheitsdienstes zu verständigen.
 (6) In den Fällen des § 43 Abs. 2 BFA-VG gilt der Antrag auf internationalen Schutz nach Durchführung der Befragung und gegebenenfalls der Durchsuchung und der erkennungsdienstlichen Behandlung als eingebracht; dem Asylwerber ist binnen drei Tagen eine Verfahrenskarte auszustellen. Die 20-Tages-Frist nach § 28 Abs. 2 beginnt diesfalls mit der Setzung einer Verfahrenshandlung durch das Bundesamt.
@@ -441,7 +442,7 @@ Der Verlust des Aufenthaltsrechtes ist dem Asylwerber mit Verfahrensanordnung (�
 § 27a. In den in § 18 Abs. 1 BFA-VG genannten Fällen kann das Verfahren beschleunigt geführt werden. Diese Verfahren sind längstens innerhalb von fünf Monaten zu entscheiden. Diese Frist kann jedoch überschritten werden, sofern dies zur angemessenen und vollständigen Prüfung des Antrages auf internationalen Schutz erforderlich ist. Diesfalls gilt die Entscheidungsfrist nach § 73 Abs. 1 AVG.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40171179","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 28","id":"NOR40205455","since":"2018-09-01"} -->
 
 **2. Abschnitt**
 **Sonderbestimmungen für das Zulassungsverfahren**
@@ -551,7 +552,7 @@ einen Antrag auf internationalen Schutz, gilt dieser als Antrag auf Gewährung d
 - 3. im Fall einer Aufenthaltsehe, Aufenthaltspartnerschaft oder Aufenthaltsadoption (§ 30 NAG).
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40198445","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 35","id":"NOR40205456","since":"2018-09-01"} -->
 
 **Anträge auf Einreise bei Vertretungsbehörden**
 § 35. (1) Der Familienangehörige gemäß Abs. 5 eines Fremden, dem der Status des Asylberechtigten zuerkannt wurde und der sich im Ausland befindet, kann zwecks Stellung eines Antrages auf internationalen Schutz gemäß § 34 Abs. 1 Z 1 iVm § 2 Abs. 1 Z 13 einen Antrag auf Erteilung eines Einreisetitels bei der mit konsularischen Aufgaben betrauten österreichischen Vertretungsbehörde im Ausland (Vertretungsbehörde) stellen. Erfolgt die Antragstellung auf Erteilung eines Einreisetitels mehr als drei Monate nach rechtskräftiger Zuerkennung des Status des Asylberechtigten, sind die Voraussetzungen gemäß § 60 Abs. 2 Z 1 bis 3 zu erfüllen.
@@ -671,12 +672,12 @@ Gegen den Entzug ist ein Rechtsmittel nicht zulässig.
 (5) Die Bestimmungen des 7. Hauptstückes gelten nicht für begünstigte Drittstaatsangehörige.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40193310","since":"2017-10-01","amended_by":"BGBl. I Nr. 68/2017"} -->
+<!-- {"label":"§ 55","id":"NOR40205461","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Aufenthaltstitel aus Gründen des Art. 8 EMRK**
 § 55. (1) Im Bundesgebiet aufhältigen Drittstaatsangehörigen ist von Amts wegen oder auf begründeten Antrag eine „Aufenthaltsberechtigung plus“ zu erteilen, wenn
 - 1. dies gemäß § 9 Abs. 2 BFA-VG zur Aufrechterhaltung des Privat- und Familienlebens im Sinne des Art. 8 EMRK geboten ist und
-- 2. der Drittstaatsangehörige das Modul 1 der Integrationsvereinbarung gemäß § 9 Integrationsgesetz (IntG), BGBl. I Nr. 68/2017, erfüllt hat oder zum Entscheidungszeitpunkt eine erlaubte Erwerbstätigkeit ausübt, mit deren Einkommen die monatliche Geringfügigkeitsgrenze (§ 5 Abs. 2 Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. I Nr. 189/1955) erreicht wird.
+- 2. der Drittstaatsangehörige das Modul 1 der Integrationsvereinbarung gemäß § 9 Integrationsgesetz (IntG), BGBl. I Nr. 68/2017, erfüllt hat oder zum Entscheidungszeitpunkt eine erlaubte Erwerbstätigkeit ausübt, mit deren Einkommen die monatliche Geringfügigkeitsgrenze (§ 5 Abs. 2 Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955) erreicht wird.
 (2) Liegt nur die Voraussetzung des Abs. 1 Z 1 vor, ist eine „Aufenthaltsberechtigung“ zu erteilen.
 
 ## § 56
@@ -820,7 +821,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (2) Wird ein Verfahren zur Erlassung einer Rückkehrentscheidung gemäß § 10 Abs. 1 Z 4 oder 5 eingeleitet, können das Bundesamt und das Bundesverwaltungsgericht beim Österreichischen Integrationsfonds Auskunft über die Teilnahme des Fremden an Maßnahmen im Rahmen der Integrationsförderung des Österreichischen Integrationsfonds, insbesondere an Sprachkursen und Kursen über die Grundkenntnisse der demokratischen Ordnung der Republik Österreich und der sich daraus ableitbaren Grundprinzipien, sowie über allfällige Kursergebnisse verlangen. Die Auskunft kann bei der Beurteilung des Grades der Integration im Rahmen der Beurteilung des Privat- und Familienlebens im Sinne des Art. 8 EMRK (§ 9 Abs. 2 Z 4 BFA-VG) entsprechend berücksichtigt werden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40193313","since":"2018-01-01","amended_by":"BGBl. I Nr. 68/2017"} -->
+<!-- {"label":"§ 68","id":"NOR40205462","since":"2018-09-01"} -->
 
 **Integrationshilfe**
 § 68. (1) Einem Fremden, dem der Status eines Asylberechtigten oder eines subsidiär Schutzberechtigten zuerkannt wurde, kann Integrationshilfe gewährt werden. Durch Integrationshilfe soll ihre volle Einbeziehung in das österreichische wirtschaftliche, kulturelle und gesellschaftliche Leben und eine möglichst weitgehende Chancengleichheit mit österreichischen Staatsbürgern in diesen Bereichen herbeigeführt werden. Maßnahmen der Integrationshilfe gemäß Abs. 2 Z 1 sind auch zum Verfahren zugelassenen Asylwerbern zu gewähren, bei denen die Zuerkennung des internationalen Schutzes unter Berücksichtigung vorliegender Erfahrungswerte sehr wahrscheinlich ist, sofern deren Identität bei der Durchführung der Integrationshilfe nachgewiesen wird. Darüber sind diese mit Zulassung des Verfahrens in Kenntnis zu setzen. Bei Asylwerbern aus sicheren Herkunftsstaaten sowie im Falle einer Zurück- oder Abweisung des Antrages auf internationalen Schutz ist jedenfalls nicht von einer sehr hohen Wahrscheinlichkeit hinsichtlich der Zuerkennung des internationalen Schutzes im Sinne des Satzes 3 auszugehen.
@@ -855,14 +856,14 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 § 71. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40198448","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 72","id":"NOR40205464","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Vollziehung**
 § 72. Mit der Vollziehung ist betraut:
 (Anm.: Z 1 aufgehoben durch BGBl. I Nr. 87/2012)
 - 2. hinsichtlich des § 75 Abs. 7 und 16 der Bundeskanzler,
 - 3. hinsichtlich des § 70, soweit es sich um Gebühren handelt, der Bundesminister für Finanzen,
-- 4. hinsichtlich des § 68 der jeweils sachlich zuständige Bundesminister, hingegen hinsichtlich § 68 Abs. 1 dritter und vierter Satz der Bundesminister für Inneres,
+- 4. hinsichtlich des § 68 der jeweils sachlich zuständige Bundesminister, hingegen hinsichtlich § 68 Abs. 1 dritter Satz der Bundesminister für Europa, Integration und Äußeres und hinsichtlich Abs. 1 vierter Satz der Bundesminister für Inneres,
 - 5. hinsichtlich des § 35 Abs. 1 und 2 der Bundesminister für Europa, Integration und Äußeres,
 (Anm.: Z 6 aufgehoben durch BGBl. I Nr. 87/2012)
 - 7. im Übrigen der Bundesminister für Inneres, und zwar
@@ -901,7 +902,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 § 74. Die Bestimmungen der Genfer Flüchtlingskonvention bleiben unberührt.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40180801","since":"2016-06-01","amended_by":"BGBl. I Nr. 24/2016"} -->
+<!-- {"label":"§ 75","id":"NOR40205467","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Übergangsbestimmungen**
 § 75. (1) Alle am 31. Dezember 2005 anhängigen Verfahren sind nach den Bestimmungen des Asylgesetzes 1997 mit der Maßgabe zu Ende zu führen, dass in Verfahren, die nach dem 31. März 2009 beim Bundesasylamt anhängig sind oder werden, § 10 in der Fassung BGBl. I Nr. 29/2009 mit der Maßgabe anzuwenden ist, dass eine Abweisung des Asylantrages, wenn unter einem festgestellt wurde, dass die Zurückweisung, Zurückschiebung oder Abschiebung des Asylwerbers in seinen Herkunftsstaat zulässig ist, oder eine Zurückweisung des Asylantrages als Entscheidung nach dem Asylgesetz 2005 gilt. § 44 AsylG 1997 gilt. Die §§ 24, 26, 54 bis 57 und 60 dieses Bundesgesetzes sind auf diese Verfahren anzuwenden. § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2009 ist auf diese Verfahren mit der Maßgabe anzuwenden, dass das Bundesasylamt oder der Asylgerichtshof zur Erlassung einer Ausweisung zuständig ist und der Sachverhalt, der zur Einleitung des Ausweisungsverfahrens führen würde, nach dem 31. Dezember 2005 verwirklicht wurde. § 57 Abs. 5 und 6 ist auf diese Verfahren mit der Maßgabe anzuwenden, dass nur Sachverhalte, die nach dem 31. Dezember 2005 verwirklicht wurden, zur Anwendung dieser Bestimmungen führen.
@@ -944,6 +945,7 @@ so hat das Bundesverwaltungsgericht in jedem Verfahren zu entscheiden, ob in die
 (24) Auf Fremde, denen der Status des Asylberechtigten bereits vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 24/2016 zuerkannt wurde und auf Fremde, die einen Antrag auf internationalen Schutz vor dem 15. November 2015 gestellt haben, sind die §§ 2 Abs. 1 Z 15, 3 Abs. 4 bis 4b, 7 Abs. 2a und 51a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2016 nicht anzuwenden. Für diese Fremden gilt weiter § 2 Abs. 1 Z 15 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 24/2016. §§ 17 Abs. 6 und 35 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2016 sind auf Verfahren, die bereits vor dem 1. Juni 2016 anhängig waren, nicht anzuwenden. Auf Verfahren gemäß § 35, die bereits vor dem 1. Juni 2016 anhängig waren, ist § 35 Abs. 1 bis 4 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 24/2016 weiter anzuwenden. Handelt es sich bei einem Antragsteller auf Erteilung des Einreisetitels gemäß § 35 Abs. 1 um den Familienangehörigen eines Fremden, dem der Status des Asylberechtigten bereits vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 24/2016 rechtskräftig zuerkannt wurde, sind die Voraussetzungen gemäß § 60 Abs. 2 Z 1 bis 3 nicht zu erfüllen, wenn der Antrag auf Erteilung des Einreisetitels innerhalb von drei Monaten nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 24/2016 gestellt wurde. § 22 Abs. 1 gilt für Verfahren, die mit Ablauf des 31. Mai 2018 bereits anhängig waren, auch noch nach dem 31. Mai 2018 weiter.
 (25) Liegen bei Inkrafttreten dieses Bundesgesetzes die technischen Voraussetzungen für eine Ausstellung der Karte für Asylberechtigte noch nicht vor, ist diese nach Wegfall des Hinderungsgrundes auszufolgen.
 (26) Für Beschwerden gegen eine Hinderung an der Einreise, eine Zurückweisung oder eine Zurückschiebung gemäß § 40 iVm §§ 41 oder 45 FPG und die Rechtsfolgen in Bezug auf den Antrag auf internationalen Schutz (§ 41 Abs. 2 und 3) gelten die Bestimmungen des 5. Abschnittes des 4. Hauptstückes auch nach Ende seiner Anwendbarkeit (§ 36 Abs. 1) weiter.
+(27) § 17a in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 ist auf im Bundesgebiet aufhältige drittstaatszugehörige minderjährige ledige Kinder, deren Vertreter einen Antrag auf internationalen Schutz vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 56/2018 eingebracht haben, sowie auf vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 56/2018 im Bundesgebiet nachgeborene drittstaatszugehörige Kinder und deren Vertreter nicht anzuwenden.
 
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR40112966","since":"2009-12-31"} -->
