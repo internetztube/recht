@@ -1825,7 +1825,7 @@ bei der Anwendung des § 12a als Beamtinnen und Beamte, die eine Hochschulbildun
 Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40200035","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 57","id":"NOR40200034","since":"2018-09-01","amended_by":"BGBl. I Nr. 167/2017"} -->
 
 **Dienstzulagen**
 § 57. (1) Den Leitern von Unterrichtsanstalten gebührt eine Dienstzulage, die durch die Verwendungsgruppe, die Dienstzulagengruppe und die Dienstzulagenstufe bestimmt wird. Die Dienstzulagengruppe richtet sich nach Bedeutung und Umfang der Anstalt. Die Einreihung der Anstalten in die Dienstzulagengruppen ist vom zuständigen Bundesminister durch Verordnung festzusetzen.
@@ -1891,7 +1891,7 @@ Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung a
 (11) Die Dienstzulage eines Leiters, dessen Funktion gemäß § 207k BDG 1979 oder § 26a LDG 1984 oder § 26a LLDG 1985 endet, gebührt im Ausmaß von 50 vH des niedrigsten für die jeweilige Verwendungsgruppe und Gehaltsstufe im Abs. 2 in Verbindung mit Abs. 3 oder 4 vorgesehenen Betrages. Eine weitere Erhöhung gemäß Abs. 3 oder 4 findet nicht statt. Der Anspruch auf Dienstzulage erlischt mit Ablauf des zwölften auf das Enden der Funktion folgenden Kalendermonates.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40206494","since":"2018-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 58","id":"NOR40206493","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 § 58. (1) Eine Dienstzulage gebührt
 - 1. den Direktorstellvertretern an Höheren Internatsschulen des Bundes,
@@ -1928,7 +1928,7 @@ Die Zulagenstufe 2 gebührt in der Verwendungsgruppe L 2b 1 ab der Gehaltsstufe 
 (Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40206496","since":"2018-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 59","id":"NOR40206495","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 § 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
 (2) Lehrern, die mit der Leitung einer Praxisschule, die einer Pädagogischen Hochschule eingegliedert ist, betraut sind, gebührt eine Dienstzulage in der Höhe von 609,0 €.
@@ -2123,12 +2123,15 @@ von 42,0 €. Die Dienstzulage gebührt je Sonderschule nur einem Lehrer. Je Son
 von 128,1 €. Die Dienstzulage gebührt je Polytechnischer Schule nur einem Lehrer. An einer Polytechnischen Schule darf nur ein Lehrer als Schülerberater verwendet werden.
 
 ## § 59c
-<!-- {"label":"§ 59c","id":"NOR40013880","since":"2003-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 59c","id":"NOR40197595","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-§ 59c. Einem Lehrer, der nach § 9 BLVG zur Unterstützung des Schulleiters bestellt ist, gebührt an Schulen mit mindestens zwölf Klassen eine Dienstzulage. Sie beträgt, wenn an einer solchen Schule
+§ 59c. (1) Einem Lehrer, der nach § 9 Abs. 1 BLVG zur Unterstützung des Schulleiters bestellt ist, gebührt an Schulen mit mindestens zwölf Klassen eine Dienstzulage. Sie beträgt, wenn an einer solchen Schule
 - 1. auch ein Fachvorstand vorgesehen ist, 33 vH,
 - 2. kein Fachvorstand vorgesehen ist, 50 vH
 der Dienstzulage, die dem Lehrer gemäß § 57 gebühren würde, wenn er Leiter seiner Schule wäre.
+(2) Einer Lehrperson, die nach § 207n Abs. 7 BDG 1979 oder nach § 207n Abs. 8 BDG 1979 in Verbindung mit § 207p Abs. 1 BDG 1979 mit der Administration betraut ist, gebührt eine Dienstzulage in der Höhe, die sich aus Abs. 1 ergibt, wenn die Einrechnung für diese Tätigkeit mindestens 6,3 Werteinheiten beträgt und die Zuordnung zu einer Schule mit mindestens zwölf Klassen erfolgt.
+(3) Ist in den Fällen des Abs. 2 eine Lehrperson durch die Schulcluster-Leitung laut Organisationsplan mit der Administration mehrerer Schulen betraut, so sind für die Gebührlichkeit und die Höhe der Dienstzulage die Klassen der Schulen zusammenzuzählen. Bei der Betrauung mehrerer Lehrpersonen mit der Administration gebührt die Dienstzulage in dem Ausmaß, das dem Anteil an der Verwendung in der Administration entspricht.
+(4) Der Bereichsleitung gemäß § 207p Abs. 2 BDG 1979 gebührt eine Dienstzulage in der Höhe, wie sie gemäß § 57 Abs. 2 lit. b in Verbindung mit Abs. 2a für die Dienstzulagengruppe V in der jeweiligen Dienstzulagenstufe vorgesehen ist. § 57 Abs. 3 und 4 ist mit der Maßgabe anzuwenden, dass der Zeit der Ausübung der Funktion Bereichsleitung Zeiten der Ausübung der dort genannten Funktionen gleichzuhalten sind. In den Fällen des § 207n Abs. 11 letzter Satz BDG 1979 gebührt keine Dienstzulage für die Bereichsleitung. Dienstzulagen für leitende Funktionen und für Funktionen im Schulcluster gebühren nur in dem Ausmaß, in dem sie die gemäß § 57 Abs. 12 gebührende Dienstzulage übersteigen. Die vorstehenden Sätze finden auf die Bereichsleitung gemäß § 26e LDG 1984 mit der Maßgabe Anwendung, dass an die Stelle der in § 57 Abs. 2 lit. b für die Dienstzulagengruppe V vorgesehenen Dienstzulagen die in § 106 Abs. 2 Z 9 LDG 1984 für die Dienstzulagengruppe VI vorgesehenen Dienstzulagen treten.
 
 ## § 59d
 <!-- {"label":"§ 59d","id":"NOR40072608","since":"2007-10-01","amended_by":"BGBl. I Nr. 165/2005"} -->
@@ -2308,7 +2311,7 @@ gemäß Abs. 2 unter Zugrundelegung der besoldungsrechtlichen Stellung im Zeitpu
 (5) Bei Schularten mit einem gemäß Schulzeitgesetz abweichendem Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
 
 ## § 61b
-<!-- {"label":"§ 61b","id":"NOR40206501","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 61b","id":"NOR40206500","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Vergütung für Kustodiate und Nebenleistungen**
 § 61b. (1) Einem Lehrer, der für ein Schuljahr eine der angeführten organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlungen (Kustodiate) verwaltet oder eine der angeführten Nebenleistungen erbringt, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
@@ -2353,7 +2356,7 @@ Maßgebend für die Bestimmung ist die aus der Nebenleistung erwachsende zusätz
 (5) Bei Schulen mit einem gemäß Schulzeitgesetz abweichenden Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
 
 ## § 61d
-<!-- {"label":"§ 61d","id":"NOR40200049","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 61d","id":"NOR40200048","since":"2018-09-01","amended_by":"BGBl. I Nr. 167/2017"} -->
 
 **Vergütung für die Verwaltung von Sammlungen (Kustodiate) bei Landeslehrern**
 § 61d. (1) Für die in der Anlage 5 angeführte Verwaltung einer organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlung (Kustodiat) sowie für die in dieser Anlage angeführten Nebenleistungen gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung von 55,7 €.
@@ -6378,145 +6381,3 @@ Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist dessen
 **(Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 4 und 5, BGBl. Nr. 54/1956)**
 (1) Art. 2 (Änderung des Allgemeinen Bürgerlichen Gesetzbuchs), Art. 3 (Änderung des Ehegesetzes), Art. 4 (Änderung des Fortpflanzungsmedizingesetzes), Art. 6 (Änderung der Jurisdiktionsnorm), Art. 7 (Änderung des Strafgesetzbuches), Art. 27 (Änderung des Einkommensteuergesetzes 1988), Art. 28 (Änderung des Körperschaftsteuergesetzes 1988), Art. 29 (Änderung des Umsatzsteuergesetzes 1994), Art. 30 (Änderung des Bewertungsgesetzes 1955), Art. 31 (Änderung des Gebührengesetzes 1957), Art. 33 (Änderung der Bundesabgabenordnung), Art. 34 (Änderung des Alkoholsteuergesetzes), Art. 61 (Änderung des Ärztegesetzes 1998), Art. 62 (Änderung des Gehaltskassengesetzes 2002), Art. 63 (Änderung des Apothekengesetzes), Art. 72 (Änderung des Studienförderungsgesetzes), Art. 76 (Änderung des Entwicklungshelfergesetzes), Art. 77 (Änderung des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut) und Art. 78 (Bundesgesetz über die Einräumung von Privilegien und Immunitäten an internationale Organisationen) treten mit 1. Jänner 2010 in Kraft.
 (2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40089017","since":"2007-10-01"} -->
-
-**Anlage 2**
-**Nebenleistungen gemäß § 61b Abs. 1 Z 1 des Gehaltsgesetzes 1956**
-- A. Die Verwaltung der
-- 1. Lehrerbücherei,
-- 2. Schülerbücherei,
-- 3. Fachbücherei (soweit sie von der Lehrerbücherei getrennt verwaltet wird und mindestens 1 000 Bände umfaßt),
-- 4. audio-visuellen Unterrichtsbehelfe (ausgenommen an Pädagogischen Hochschulen),
-- 5. Laboratorien an höheren technischen und gewerblichen Lehranstalten und an gewerblichen, technischen und kunstgewerblichen Fachschulen sowie an der Bundesfachschule für Technik.
-- B. Die Verwaltung der Lehrmittelsammlung für
-- 1. Geographie einschließlich Wirtschaftsgeographie und Geschichte einschließlich Sozialkunde und Staatsbürgerkunde,
-- 2. Physik (Naturlehre) oder Physik und angewandte Physik oder Physik (einschließlich Wetterkunde),
-- 3. Chemie oder Chemie und angewandte Chemie oder Chemie und chemische Technologie,
-- 4. Naturgeschichte,
-- 5. Waren- und Verkaufskunde oder Warenkunde und Technologie an Handelsschulen und Handelsakademien sowie an der Bundesfachschule für Technik,
-- 6. betriebswirtschaftliche (wirtschaftliche) Unterrichtsgegenstände an Handelsakademien und Handelsschulen, an höheren technischen und gewerblichen Lehranstalten und an gewerblichen, technischen und kunstgewerblichen Fachschulen, an der Bundesfachschule für Technik, an höheren Lehranstalten und an Fachschulen für wirtschaftliche Frauenberufe, an berufspädagogischen Lehranstalten, sowie an höheren land- und forstwirtschaftlichen Lehranstalten,
-- 7. fachtheoretische Unterrichtsgegenstände an höheren technischen und gewerblichen Lehranstalten, an gewerblichen, technischen und kunstgewerblichen Fachschulen, an der Bundesfachschule für Technik, an höheren Lehranstalten und Fachschulen für wirtschaftliche Frauenberufe, an Fachschulen für Sozialarbeit, an höheren land- und forstwirtschaftlichen Lehranstalten, sowie an Bundesförsterschulen,
-- 8. berufskundliche Unterrichtsgegenstände an höheren technischen und gewerblichen Lehranstalten und an gewerblichen, technischen und kunstgewerblichen Fachschulen und an der Bundesfachschule für Technik,
-- 9. lebens- und berufskundliche Unterrichtsgegenstände an höheren Lehranstalten für wirtschaftliche Frauenberufe und Fachschulen für Sozialarbeit,
-- 10. fachkundliche Unterrichtsgegenstände an berufspädagogischen Lehranstalten und am Bundesseminar für das landwirtschaftliche Bildungswesen.
-
-## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40014475","since":"2001-09-01"} -->
-
-**Anlage 3**
-**Nebenleistungen gemäß § 61b Abs. 1 Z 2 des Gehaltsgesetzes 1956**
-- A. Die Verwaltung der
-- 1. Turnsaaleinrichtung (Turn- und Sportgeräte),
-- 2. Schreib- und Büromaschinen,
-- 3. Büromaschinen an Abteilungen für Bürotechnik (Lehrbüro),
-- 4. Mustersammlung (Materialiensammlung) an der Höheren Bundeslehr- und Versuchsanstalt für Textilindustrie Wien V und an der Bundesfachschule für Textilindustrie Dornbirn.
-- B. Die Verwaltung der Lehrmittelsammlung für
-- 1. Mathematik (Mathematik und angewandte Mathematik) und Darstellende Geometrie,
-- 2. Musikerziehung (Musik),
-- 3. Bildnerische Erziehung (Zeichnen), Kunstpflege an allgemeinbildenden höheren Schulen,
-- 4. Handarbeit (Handarbeit und Werkerziehung) an allgemeinbildenden höheren Schulen,
-- 5. Landwirtschaftslehre an Lehrerbildungsanstalten,
-- 6. fraulich-lebenskundliche Unterrichtsgegenstände an wirtschaftskundlichen Realgymnasien für Mädchen (Frauenoberschulen), an Handelsakademien und Handelsschulen, an den für Mädchen bestimmten gewerblichen, technischen und kunstgewerblichen Fachschulen, an Fachschulen für wirtschaftliche Frauenberufe und an berufspädagogischen Lehranstalten, sowie an höheren land- und forstwirtschaftlichen Lehranstalten, Fachrichtung landwirtschaftliche Frauenberufe.
-
-## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40139641","since":"2012-06-15"} -->
-
-**Anlage 4**
-**Nebenleistungen gemäß § 61b Abs. 1 Z 3 und 4 des Gehaltsgesetzes 1956**
-- A. An Praxisvolksschulen die Verwaltung der
-- 1. Lehrmittelsammlung für den Sachunterricht und die Bildnerische Erziehung,
-- 2. Lehrmittelsammlung für die Musikerziehung und der audio-visuellen Unterrichtsbehelfe,
-- 3. Bücherei,
-- 4. Schulwerkstätte,
-- 5. Turnsaaleinrichtung.
-- B. An Pädagogischen Hochschulen eingegliederten Neuen Mittelschulen oder an Praxishauptschulen die Verwaltung der
-- 1. Sammlung für Geschichte und Sozialkunde sowie Geographie und Wirtschaftskunde,
-- 2. Sammlung für Biologie und Umweltkunde,
-- 3. Sammlung für Physik und Chemie,
-- 4. Bücherei,
-- 5. Schulwerkstätte,
-- 6. Lehrküche,
-- 7. Lehrgarten,
-- 8. audio-visuelle Unterrichtsbehelfe (Bild- und Tonträger),
-- 9. Turnsaaleinrichtung einschließlich der Sportgeräte.
-- C. An mittleren und höheren Schulen die Verwaltung, Vorbereitung (Zurichtung) und Ausgabe des Arbeitsmaterials, soweit dies für den betreffenden Unterrichtsgegenstand vorgesehen und diese Aufgabe nicht von einem anderen Bediensteten zu besorgen ist, durch einen Lehrer, der Unterrichtsgegenstände der Lehrverpflichtungsgruppe VI
-- 1. mit mehr als der Hälfte der Lehrverpflichtung oder
-- 2. in einem geringeren Ausmaß
-unterrichtet.
-
-## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40139642","since":"2012-06-15"} -->
-
-**Anlage 5**
-**Kustodiate und Nebenleistungen der Landeslehrer gemäß § 61d des Gehaltsgesetzes 1956**
-Folgende Kustodiate und Nebenleistungen sind durch Vergütung nach § 61d des Gehaltsgesetzes 1956 abzugelten:
-- 1. für Lehrer an Volksschulen
-die Verwaltung
-- 1.1 der Lehrmittelsammlungen für den Sachunterricht und die Bildnerische Erziehung,
-- 1.2 der Lehrmittelsammlungen für die Musikerziehung und der audiovisuellen Unterrichtsbehelfe,
-- 1.3 der Bücherei,
-- 1.4 der Schulwerkstätte,
-- 1.5 der Turnsaaleinrichtung,
-- 1.6 der Lehrküche,
-wenn diese Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden. Die in Z 1.4 und 1.6 angeführten Tätigkeiten sollen nur jenen Lehrern zugewiesen werden, die einen entsprechenden Unterricht erteilen.
-- 2. Für Lehrpersonen an Neuen Mittelschulen oder an Hauptschulen, ferner für Lehrer an Sonderschulen an Klassen mit einem dem Unterricht an der Neuen Mittelschule oder Hauptschule vergleichbaren Fachunterricht
-die Verwaltung
-- 2.1 der Sammlung für Geschichte und Sozialkunde sowie Geographie und Wirtschaftskunde,
-- 2.2 der Sammlung für Biologie und Umweltkunde,
-- 2.3 der Sammlung für Physik und Chemie,
-- 2.4 der Bücherei,
-- 2.5 der Schulwerkstätte,
-- 2.6 der Lehrküche,
-- 2.7 des Lehrgartens,
-- 2.8 der audiovisuellen Unterrichtsbehelfe (Bild- und Tonträger),
-- 2.9 der Sammlung für Musikerziehung an Neuen Mittelschulen oder Hauptschulen unter besonderer Berücksichtigung der musischen Ausbildung,
-- 2.10 der Turnsaaleinrichtung einschließlich der Sportgeräte,
-- 2.11 (nur für Lehrer an Sonderschulen) der einschlägigen Sonderunterrichtsmittel und der Behelfe für therapeutische und funktionelle Übungen,
-wenn diese Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden.
-- 2.12 An Neuen Mittelschulen oder Hauptschulen unter besonderer Berücksichtigung des sportlichen Schwerpunktes gebührt die Vergütung für die Verwaltung der Turnsaaleinrichtung einschließlich der Sportgeräte (Z 2.10) im Ausmaß von 200%.
-- 2.13 Sind die für die besondere Berücksichtigung der sportlichen Ausbildung zusätzlich erforderlichen Sportgeräte in einer eigenen Sammlung zusammengefasst und wird diese nicht von einem anderen Bediensteten besorgt, kann anstelle der Erhöhung auf 200% die Verwaltung einem anderen Lehrer übertragen werden, dem hiefür ebenfalls eine Vergütung nach § 61d gebührt. Als Neue Mittelschulen oder Hauptschulen unter besonderer Berücksichtigung der musischen bzw. sportlichen Ausbildung gelten auch Hauptschulen mit mindestens drei Klassen unter besonderer Berücksichtigung der musischen bzw. sportlichen Ausbildung.
-- 3. Für Lehrer an Sonderschulen, soweit sie nicht unter Z 2 fallen, die Verwaltung
-- 3.1 der Lehrmittelsammlung für den Sachunterricht einschließlich der Sonderunterrichtsmittel,
-- 3.2 der audiovisuellen Unterrichtsbehelfe (Bild- und Tonträger) einschließlich der einschlägigen Behelfe für therapeutische und funktionelle Übungen,
-- 3.3 der Bücherei,
-- 3.4 Verwaltung der Schulwerkstätte,
-- 3.5 Verwaltung der Turnsaaleinrichtung und der Behelfe für therapeutische und funktionelle Übungen, soweit sie nicht unter eine der vorstehenden Verwaltungstätigkeiten fallen,
-- 3.6 Verwaltung der Lehrküche,
-wenn diese Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden. Die in Z 3.4 bis 3.6 angeführten Tätigkeiten sollen nur jenen Lehrern zugewiesen werden, die einen entsprechenden Unterricht erteilen.
-- 4. Für die für Kinder mit sonderpädagogischem Förderbedarf an Volksschulen, Neuen Mittelschulen, Hauptschulen und in der Unterstufe der allgemeinbildenden höheren Schulen zusätzlich eingesetzten Lehrer
-die Verwaltung einer organisationsmäßig vorgesehenen und tatsächlich vorhandenen Sammlung von sonderpädagogischen Unterrichtsmitteln an Neuen Mittelschulen oder Hauptschulen mit mindestens drei Klassen mit Kindern mit sonderpädagogischem Förderbedarf.
-- 5. Für Lehrer an Polytechnischen Schulen
-die Verwaltung
-- 5.1 der Bücherei,
-- 5.2 der Schulwerkstätte Metall (Materialien, Werkzeuge, Maschinen für den Fachbereich Metall),
-- 5.3 der Laboreinrichtung Elektro (Materialien, Werkzeuge, Maschinen für den Fachbereich Elektro),
-- 5.4 der Schulwerkstätte Holz (Materialien, Werkzeuge, Maschinen für den Fachbereich Holz),
-- 5.5 der Schulwerkstätte Bau (Materialien, Werkzeuge, Maschinen für den Fachbereich Bau),
-- 5.6 der Lehrbüroeinrichtungen (Materialien, Geräte für den Fachbereich Handel Büro),
-- 5.7 der Lehrküche (inklusive Materialien, Geräte für den Fachbereich Tourismus),
-- 5.8 der Sammlung für den berufs- und wirtschaftskundlichen Bereich,
-- 5.9 der Sammlung für den Bereich Naturkunde, Ökologie und Gesundheitslehre,
-- 5.10 der Sammlungen für den Fachbereich Dienstleistungen inklusive der audiovisuellen Unterrichtsbehelfe,
-- 5.11 der Turnsaaleinrichtung einschließlich der Sportgeräte, wenn diese Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden.
-- 6. Für Lehrer an Berufsschulen
-die Verwaltung
-- 6.1 der Sammlung für Fachkunde,
-- 6.2 der Sammlung für Warenkunde,
-- 6.3 der Sammlung für Fachzeichnen,
-- 6.4 der betriebswirtschaftlichen Lehrmittelsammlung,
-- 6.5 der Laboratoriumseinrichtungen,
-- 6.6 der Einrichtungen für
-  - a) Stenotypie und Phonotypie oder
-  - b) Maschinschreiben,
-- 6.7 der Einrichtungen für Bürotechnik (Lehrbüro),
-- 6.8 der Einrichtungen für Werbetechnik,
-- 6.9 der Turnsaaleinrichtung einschließlich der Sportgeräte,
-- 6.10 der Bücherei,
-- 6.11 der audiovisuellen Unterrichtsbehelfe,
-- 6.12 einer organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrwerkstätte,
-wenn diese Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden. Für die in Z 6.12 angeführte Nebenleistung gebührt die Vergütung im Ausmaß von 189,7%.
-- 6.13 Für die Verwaltung von Laboratoriumseinrichtungen an Berufsschulen ohne Lehrwerkstätte erhöht sich die Vergütung auf 200%.
-- 7. Gemeinsame Bestimmung
-Soweit nicht ausdrücklich ein abweichender Prozentsatz angeführt ist, gebührt die monatliche Vergütung in der Höhe von 100% des im § 61d des Gehaltsgesetzes 1956 angeführten Ansatzes. Dieser Prozentsatz entspricht einer zeitlichen Inanspruchnahme von einer halben Wochenstunde einer Lehrverpflichtung von 23 Wochenstunden.
