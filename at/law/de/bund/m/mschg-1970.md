@@ -157,9 +157,10 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 (6) Das Markenregister und die über seinen Inhalt anzulegenden Kataloge stehen jedermann zur Einsicht offen. Von den Eintragungen ist auf Verlangen eine beglaubigte Abschrift auszustellen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40059552","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 19","id":"NOR40194825","since":"2018-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
 
-§ 19. Das Markenrecht entsteht mit dem Tag der Eintragung in das Markenregister (Registrierung). Die Schutzdauer endet zehn Jahre nach dem Ende des Monates, in dem die Marke registriert worden ist. Sie kann durch rechtzeitige Zahlung einer Erneuerungsgebühr immer wieder um zehn Jahre verlängert werden. Die neue Schutzdauer ist ohne Rücksicht auf den Tag der Erneuerung vom Ende der unmittelbar vorangegangenen Schutzdauer an zu berechnen.
+§ 19. (1) Das Markenrecht entsteht mit dem Tag der Eintragung in das Markenregister (Registrierung). Die Schutzdauer beträgt zehn Jahre ab dem Tag der Anmeldung. Sie kann durch rechtzeitige Zahlung einer Erneuerungsgebühr immer wieder um zehn Jahre verlängert werden. Die neue Schutzdauer ist ohne Rücksicht auf den Tag der Erneuerung vom Ende der unmittelbar vorangegangenen Schutzdauer an zu berechnen.
+(2) Über die Verlängerung ist ein Hinweis in das Register einzutragen.
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR40194829","since":"2018-03-01","amended_by":"BGBl. I Nr. 124/2017"} -->
@@ -850,6 +851,21 @@ macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbeh�
 (2) Das Ende einer im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 126/2013 laufenden Einspruchsfrist gemäß § 68a Abs. 1 bestimmt sich nach § 68a Abs. 1 in der vor Inkrafttreten des genannten Bundesgesetzes geltenden Fassung.
 (3) Die §§ 56a, 60a Abs. 2 und § 68j in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2013 sind auf Verfahren anzuwenden, bei denen die Klage oder Privatanklage nach dem 31. Dezember 2013 eingebracht wurde.
 (4) § 69c Abs. 2 und § 70 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2013 sind – soweit sie den Ausschluss umgewandelter Unionsmarken und umgewandelter internationaler Registrierungen vom Widerspruch betreffen – ausschließlich auf nach dem Inkrafttreten dieses Bundesgesetzes veröffentlichte nationale Marken anzuwenden.
+
+## § 77d
+<!-- {"label":"§ 77d","id":"NOR40194875","since":"2018-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
+
+§ 77d. (1) Auf vor dem Inkrafttreten des § 19 in der Fassung des BGBl. I Nr. 124/2017 registrierte Marken ist § 19 in der davor geltenden Fassung für die Berechnung der nächstfolgenden Fälligkeit der Erneuerungsgebühr vorbehaltlich des Abs. 2 weiter anzuwenden.
+(2) Die Höhe der gemäß Abs. 1 zu entrichtenden Erneuerungsgebühr reduziert sich um den im Folgenden angegebenen Prozentsatz, wenn die darauf folgende Zeitdauer bis zur nächsten Fälligkeit gemäß § 19 in der Fassung des BGBl. I Nr. 124/2017 weniger als folgendes Ausmaß beträgt:
+- 1. bei weniger als 9 Jahren reduziert sich die Erneuerungsgebühr um 10 vH,
+- 2. bei weniger als 8 Jahren reduziert sich die Erneuerungsgebühr um 20 vH,
+- 3. bei weniger als 7 Jahren reduziert sich die Erneuerungsgebühr um 30 vH,
+- 4. bei weniger als 6 Jahren reduziert sich die Erneuerungsgebühr um 40 vH,
+- 5. bei weniger als 5 Jahren reduziert sich die Erneuerungsgebühr um 50 vH,
+- 6. bei weniger als 4 Jahren reduziert sich die Erneuerungsgebühr um 60 vH,
+- 7. bei weniger als 3 Jahren reduziert sich die Erneuerungsgebühr um 70 vH,
+- 8. bei weniger als 2 Jahren reduziert sich die Erneuerungsgebühr um 80 vH,
+- 9. bei weniger als 1 Jahr reduziert sich die Erneuerungsgebühr um 90 vH.
 
 ## § 77e
 <!-- {"label":"§ 77e","id":"NOR40194876","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
