@@ -167,7 +167,7 @@ Haben sie das 14. Lebensjahr bereits vollendet, so gelten die Abs. 2 und 3 sinng
 § 11. Bei Entscheidungen nach diesem Bundesgesetz ist das Gesamtverhalten des Fremden im Hinblick auf das allgemeine Wohl, die öffentlichen Interessen und das Ausmaß seiner Integration zu berücksichtigen. Zu dieser zählt insbesondere die Orientierung des Fremden am gesellschaftlichen, wirtschaftlichen und kulturellen Leben in Österreich sowie das Bekenntnis zu den Grundwerten eines europäischen demokratischen Staates und seiner Gesellschaft.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40154245","since":"2014-01-01","amended_by":"BGBl. I Nr. 136/2013"} -->
+<!-- {"label":"§ 11a","id":"NOR40205574","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 § 11a. (1) Einem Fremden ist nach einem rechtmäßigen und ununterbrochenen Aufenthalt von mindestens sechs Jahren im Bundesgebiet und unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8, Abs. 2 und 3 die Staatsbürgerschaft zu verleihen, wenn
 - 1. sein Ehegatte Staatsbürger ist und bei fünfjähriger aufrechter Ehe im gemeinsamen Haushalt mit ihm lebt;
@@ -181,7 +181,7 @@ Haben sie das 14. Lebensjahr bereits vollendet, so gelten die Abs. 2 und 3 sinng
 - 1. mit dem Ehegatten das zweite Mal verheiratet ist und
 - 2. diesem Ehegatten die Staatsbürgerschaft nach Scheidung der ersten gemeinsamen Ehe auf Grund der Heirat mit einem Staatsbürger verliehen wurde.
 (4) Einem Fremden ist nach einem rechtmäßigen und ununterbrochenen Aufenthalt von mindestens sechs Jahren im Bundesgebiet und unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8, Abs. 2 und 3 die Staatsbürgerschaft zu verleihen, wenn
-- 1. ihm der Status als Asylberechtigter zukommt, sofern das Bundesamt für Fremdenwesen und Asyl auf Anfrage mitteilt, dass weder ein Verfahren nach § 7 AsylG 2005 eingeleitet wurde, noch die Voraussetzungen für die Einleitung eines solchen Verfahrens vorliegen;
+(Anm.: Z 1 aufgehoben durch Art. 7 Z 2, BGBl. I Nr. 56/2018)
 - 2. er im Besitz der Staatsangehörigkeit eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen), BGBl. Nr. 909/1993, ist;
 - 3. er im Bundesgebiet geboren wurde oder
 - 4. die Verleihung auf Grund der vom Fremden bereits erbrachten und zu erwartenden außerordentlichen Leistungen auf wissenschaftlichem, wirtschaftlichem, künstlerischem oder sportlichem Gebiet im Interesse der Republik liegt.
@@ -193,6 +193,7 @@ Haben sie das 14. Lebensjahr bereits vollendet, so gelten die Abs. 2 und 3 sinng
   - b) eine mindestens dreijährige Ausübung eines Berufes im Bildungs-, Sozial- oder Gesundheitsbereich, sofern das daraus erzielte Einkommen durchgängig die monatliche Geringfügigkeitsgrenze gemäß § 5 Abs. 2 ASVG erreicht hat, oder
   - c) die Bekleidung einer Funktion in einem Interessenverband oder einer Interessenvertretung für mindestens drei Jahre hindurch.
 Die Tätigkeit des Fremden, mit der die nachhaltige persönliche Integration nachgewiesen werden soll, muss dem Allgemeinwohl in besonderer Weise dienen und einen integrationsrelevanten Mehrwert für seine Integration in Österreich darstellen. Dies ist vom Fremden und der jeweiligen Institution jeweils im Rahmen einer schriftlichen Stellungnahme ausführlich zu begründen.
+(7) Einem Fremden ist nach einem rechtmäßigen und ununterbrochenen Aufenthalt von mindestens zehn Jahren im Bundesgebiet und unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8, Abs. 2 und 3 die Staatsbürgerschaft zu verleihen, wenn ihm der Status als Asylberechtigter zukommt, sofern das Bundesamt für Fremdenwesen und Asyl auf Anfrage mitteilt, dass weder ein Verfahren nach § 7 AsylG 2005 eingeleitet wurde noch die Voraussetzungen für die Einleitung eines solchen Verfahrens vorliegen.
 
 ## § 11b
 <!-- {"label":"§ 11b","id":"NOR40154215","since":"2013-08-01","amended_by":"BGBl. I Nr. 136/2013"} -->
@@ -245,13 +246,13 @@ Vom Erfordernis der Niederlassung gemäß Z 1 ist abzusehen, wenn der Vater nach
 (2) Eine Person, die an Bord eines die Seeflagge der Republik führenden Schiffes oder eines Luftfahrzeuges mit österreichischer Staatszugehörigkeit geboren wurde, gilt bei der Anwendung des Abs. 1 Z 1 als im Gebiet der Republik geboren.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40141141","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 15","id":"NOR40205576","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 § 15. (1) Die Frist des rechtmäßigen und ununterbrochenen Aufenthalts nach diesem Bundesgesetz sowie der Lauf der Wohnsitzfristen nach den §§ 12 Z 1 lit. a und 14 Abs. 1 Z 2 werden unterbrochen
 - 1. durch eine durchsetzbare Rückkehrentscheidung gemäß § 52 FPG oder durch ein rechtskräftiges Aufenthaltsverbot gemäß § 67 FPG;
 - 2. durch einen mehr als sechsmonatigen Aufenthalt in einer Anstalt zum Vollzug von Freiheitsstrafen, in einer Anstalt für geistig abnorme Rechtsbrecher, einer Anstalt für entwöhnungsbedürftige Rechtsbrecher oder einer Anstalt für gefährliche Rückfallstäter des Inlandes oder diesen gleich zu wertenden Anstalten des Auslandes infolge Verurteilung wegen einer nach österreichischem Recht gerichtlich strafbaren Handlung; hierbei sind der Aufenthalt in einer Anstalt zum Vollzug von Freiheitsstrafen und die Zeit des Vollzuges einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme zusammenzurechnen;
 - 3. wenn sich der Fremde innerhalb dieser Frist insgesamt länger als 20 v.H. der Zeitspanne außerhalb des Bundesgebietes aufgehalten hat; in diesen Fällen beginnt die Frist ab der letzten rechtmäßigen Einreise neuerlich zu laufen oder
-- 4. wenn sich der Fremde im Fall des § 11a Abs. 4 Z 1 als Asylwerber dem Verfahren gemäß § 24 Abs. 1 AsylG 2005 entzogen hat und das Verfahren eingestellt wurde.
+- 4. wenn sich der Fremde im Fall des § 11a Abs. 7 als Asylwerber dem Verfahren gemäß § 24 Abs. 1 AsylG 2005 entzogen hat und das Verfahren eingestellt wurde.
 (2) Eine Unterbrechung des Fristenlaufes gemäß Abs. 1 Z 1 ist nicht zu beachten, wenn die Rückkehrentscheidung oder das Aufenthaltsverbot deshalb aufgehoben wurde, weil sich seine Erlassung in der Folge als unbegründet erwiesen hat.
 
 ## § 16
@@ -724,7 +725,7 @@ gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Da
 § 64. Wer sich unter Berufung auf eine gemäß § 63c Abs. 1 erschlichene Staatsbürgerschaft, Bestätigung oder Urkunde soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung oder Leistungen aus dem Titel der Sozialhilfe, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40206181","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 64a","id":"NOR40206182","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
