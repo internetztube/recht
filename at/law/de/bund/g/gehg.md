@@ -1884,11 +1884,31 @@ Es gebührt die jeweils höchste Dienstzulagenstufe, zumindest aber die Dienstzu
 Die im zweiten Satz angeführten Klassenzahlen erhöhen sich bei der Anwendung auf Leiter von Berufsschulen um jeweils 20. Soweit diese Erhöhung das Ausmaß von 15 vH übersteigt, ist sie bei der Bemessung von Dienstzulagenansprüchen für Inhaber der im § 58 Abs. 1 bis 3 (gegebenenfalls in Verbindung mit § 59 Abs. 1) und im § 59c angeführten Funktionen nicht zu berücksichtigen.
 (7) In ganztägigen Schulformen ist der Bemessung von Dienstzulagenansprüchen für Inhaber der im § 58 Abs. 1 bis 3 (gegebenenfalls in Verbindung mit § 59 Abs. 1) angeführten Funktionen jene Dienstzulagengruppe zugrunde zu legen, die sich ohne Einrechnung der Gruppen des Betreuungsteiles ergeben hätte.
 (8) Die Abs. 1 bis 7 sind auf die zu Direktoren ernannten fachlichen Leiter von Universitätsinstituten und auf die zu Direktoren ernannten Leiter von Bundeskonvikten sinngemäß anzuwenden.
-(Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 65/2015)
+(9) Der Schulcluster-Leitung gemäß § 207o BDG 1979 gebührt eine Dienstzulage in der Höhe, wie sie gemäß Abs. 2 lit. b in Verbindung mit Abs. 2a in der Dienstzulagengruppe I in der jeweiligen Dienstzulagenstufe vorgesehen ist. Abs. 3 und 4 ist anzuwenden. Abs. 6 erster Satz ist mit der Maßgabe anzuwenden, dass bezüglich der Erhöhung der Dienstzulage um bis zu 15vH alle Merkmale heranzuziehen sind, die bei der Ermittlung der Dienstzulagen der Schulleitungen zu berücksichtigen wären. Abs. 6 zweiter Satz ist mit folgender Maßgabe anzuwenden: An die Stelle der für die Erhöhung der Dienstzulage erforderlichen Zahl von Klassen tritt die Zahl der Gruppen von jeweils 25 Schülerinnen und Schülern der jeweiligen Schule; bei der Berechnung der Zahl der Gruppen ist das Ergebnis der Division auf die nächste ganze Zahl aufzurunden; diese für jede Schule ermittelten Zahlen sind zu summieren; § 207n Abs. 3 letzter Satz BDG 1979 ist für die Ermittlung der Anzahl der Schülerinnen und Schüler anzuwenden.
+(9a) Der Schulcluster-Leitung gemäß § 26d LDG 1984 gebührt eine Dienstzulage in der Höhe, wie sie gemäß § 106 Abs. 2 Z 9 LDG 1984 in Verbindung mit Abs. 2a vorgesehen ist, wobei Schulcluster mit mehr als 200 Schülerinnen und Schülern der Dienstzulagengruppe I sowie Schulcluster mit bis zu 200 Schülerinnen und Schülern der Dienstzulagengruppe IV zugeordnet werden. Abs. 3 und 4 ist anzuwenden. Abs. 6 zweiter Satz ist mit folgender Maßgabe anzuwenden:
+- 1. An die Stelle der für die Erhöhung der Dienstzulage erforderlichen Zahl von Klassen tritt die Zahl der Gruppen von jeweils 6,5 Schülerinnen und Schülern der Sonderschule und von je 20 Schülerinnen und Schülern der übrigen allgemein bildenden Pflichtschulen.
+- 2. Bei der Berechnung der Zahl der Gruppen ist das Ergebnis der Division auf die nächste ganze Zahl aufzurunden; diese für jede Schule ermittelten Zahlen sind zu summieren.
+- 3. § 207n Abs. 3 letzter Satz BDG 1979 gilt für die Ermittlung der Anzahl der Schülerinnen und Schüler.
 (10) Die Dienstzulage des Leiters einer aufgelassenen Unterrichtsanstalt gebührt im Ausmaß von 50 vH des niedrigsten für die jeweilige Verwendungsgruppe und Gehaltsstufe im Abs. 2 in Verbindung mit Abs. 3 oder 4 vorgesehenen Betrages. Eine weitere Erhöhung gemäß Abs. 3 oder 4 findet nicht statt. Der Anspruch auf Dienstzulage erlischt
 - 1. mit Ablauf des zwölften auf die Auflassung der Unterrichtsanstalt folgenden Kalendermonates, wenn sich der Leiter während dieser zwölf Monate nicht um eine Leiter- oder Lehrerplanstelle beworben hat,
 - 2. ansonsten mit Ablauf des zwölften auf die letzte Bewerbung des Leiters um eine Leiter- oder Lehrerplanstelle folgenden Kalendermonates.
-(11) Die Dienstzulage eines Leiters, dessen Funktion gemäß § 207k BDG 1979 oder § 26a LDG 1984 oder § 26a LLDG 1985 endet, gebührt im Ausmaß von 50 vH des niedrigsten für die jeweilige Verwendungsgruppe und Gehaltsstufe im Abs. 2 in Verbindung mit Abs. 3 oder 4 vorgesehenen Betrages. Eine weitere Erhöhung gemäß Abs. 3 oder 4 findet nicht statt. Der Anspruch auf Dienstzulage erlischt mit Ablauf des zwölften auf das Enden der Funktion folgenden Kalendermonates.
+(11) Die Dienstzulage einer Leiterin oder eines Leiters, deren oder dessen Funktion
+- 1. gemäß § 207k BDG 1979 oder § 26a LDG 1984 jeweils in der bis 31. Dezember 2018 geltenden Fassung,
+- 2. gemäß § 26a LLDG 1985 oder
+- 3. gemäß § 207i BDG 1979 oder § 26b Abs. 5 LDG 1984
+endet, gebührt im Ausmaß von 50 vH des niedrigsten für die jeweilige Verwendungsgruppe und Gehaltsstufe im Abs. 2 in Verbindung mit Abs. 3 oder 4 vorgesehenen Betrages. Eine weitere Erhöhung gemäß Abs. 3 oder 4 findet nicht statt. Der Anspruch auf Dienstzulage erlischt mit Ablauf des zwölften auf das Enden der Funktion folgenden Kalendermonates.
+(12) Lehrpersonen, die auf eine leitende Funktion ernannt worden sind und deren leitende Funktion gemäß § 207n Abs. 11 BDG 1979 oder § 26c Abs. 12 LDG 1984 geendet hat, gebührt für die ersten sechs Jahre nach Beendigung dieser Funktion die Dienstzulage, die am Tag vor der Errichtung des Schulclusters gebührt hat, mit nachfolgenden Maßgaben:
+- 1. Eine weitere Erhöhung gemäß Abs. 3 oder 4 findet nicht statt.
+- 2. Die Dienstzulage reduziert sich
+  - a) im vierten Jahr auf 90%,
+  - b) im fünften Jahr auf 75% und
+  - c) im sechsten Jahr auf 50%.
+- 3. Der Anspruch endet vorzeitig zu dem Zeitpunkt, mit dem eine der folgenden Maßnahmen wirksam wird:
+  - a) Ernennung auf eine Planstelle für leitende Funktionen im Schulwesen (§ 207 Abs. 2 BDG 1979, §§ 26 und 26a LDG 1984) oder Betrauung mit einer solchen Funktion,
+  - b) Ernennung auf eine Planstelle eines Schul- oder Fachinspektors (§ 225 BDG 1979) oder Betrauung mit einer solchen Funktion,
+  - c) Betrauung der Lehrperson mit der Leitung einer Praxisschule gemäß § 22 Abs. 1 des Hochschulgesetzes 2005,
+  - d) Überstellung in eine andere Besoldungsgruppe.
+(13) Wird eine Leiterin oder ein Leiter mit der zusätzlichen Leitung einer weiteren Schule oder mehrerer weiterer Schulen betraut, so gebührt eine Dienstzulage. Diese Dienstzulage ist in der Weise zu bemessen, wie die Dienstzulage einer Schulleitung zu bemessen wäre, wenn die geleiteten Schulen eine einzelne Schule wären.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40206493","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
@@ -1925,12 +1945,12 @@ Lehrern, die auf den in Z 3 und 4 angeführten Arbeitsplätzen verwendet werden 
 Die Zulagenstufe 2 gebührt in der Verwendungsgruppe L 2b 1 ab der Gehaltsstufe 5 (7. Monat), die Zulagenstufe 3 ab der Gehaltsstufe 11 (7. Monat). In der Verwendungsgruppe L 3 erhöht sich die erforderliche Verweildauer in der jeweiligen Gehaltsstufe um sechs Monate. In der Verwendungsgruppe L 3 erhöht sich diese Dienstzulage bei den im Abs. 5 Z 1 genannten Fremdsprachenlehrpersonen an Polytechnischen Schulen und bei den im Abs. 5 Z 3 genannten Lehrpersonen für Werkerziehung an Polytechnischen Schulen um 46,3 €. In der Verwendungsgruppe L 2b 1 erhöht sich die im ersten Satz angeführte Dienstzulage bei den im Abs. 5 Z 3 genannten Lehrpersonen für Werkerziehung an Polytechnischen Schulen um 13,7 €.
 (7) Wird ein Lehrer, auf den die Bestimmungen der Abs. 4 bis 6 anzuwenden sind, nur zum Teil in einer den Anspruch auf die Dienstzulage begründenden Verwendung oder in Verwendungen beschäftigt, die den Anspruch auf verschiedene Dienstzulagen begründen, so gebührt die jeweilige Dienstzulage nur im Verhältnis des Beschäftigungsausmaßes in der den Anspruch begründenden Verwendung zur vollen Lehrverpflichtung in dieser Verwendung.
 (8) Lehrern der Verwendungsgruppe L 1 an Praxisschulen an Pädagogischen Hochschulen und Religionslehrern der Verwendungsgruppe L1 an Praxisschulen an Pädagogischen Hochschulen gebührt eine Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen ihrem Bezug als Lehrer der Verwendungsgruppe L 1 und dem Bezug, der ihnen gebühren würde, wenn sie in der vor der Ernennung zu Lehrern der Verwendungsgruppe L 1 innegehabten Verwendungsgruppe geblieben wären und als Lehrer an Praxisschulen an Pädagogischen Hochschulen oder als Religionslehrer an Praxisschulen an Pädagogischen Hochschulen verwendet würden (§ 59a Abs. 4 Z 3 lit. b).
-(Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 138/1997)
+(9) Der Koordinatorin oder dem Koordinator im Fachbereich Inklusiv- und Sonderpädagogik an einem Landesschulrat gebührt eine Dienstzulage in der Höhe von 904,9 €. Schulleiterinnen und Schulleitern gebührt die Dienstzulage nur soweit, als sie die ihnen gebührende Zulage für die Leitung der Schule übersteigt.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40206495","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
-§ 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
+§ 59. (1) Lehrern, die mit der Leitung von Unterrichtsanstalten, mit der pädagogischen Leitung eines Schulclusters oder einer Expositur oder mit den im § 58 Abs. 1 angeführten Funktionen betraut sind, gebührt für die Dauer dieser Verwendung eine Dienstzulage, deren Höhe sich nach den Bestimmungen der §§ 57 bzw. 58 richtet; bei Anwendung des § 57 Abs. 1 sind hiebei die Klassen einer Expositur wie die Klassen einer selbständigen Schule zu zählen.
 (2) Lehrern, die mit der Leitung einer Praxisschule, die einer Pädagogischen Hochschule eingegliedert ist, betraut sind, gebührt eine Dienstzulage in der Höhe von 609,0 €.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 55/2012)
 (4) Lehrern der Verwendungsgruppe L 2a 2, die an Pädagogischen Hochschulen, privaten Pädagogischen Hochschulen, Studiengängen, Hochschullehrgängen oder Lehrgängen mitverwendet werden und die Ernennungserfordernisse für die Verwendungsgruppe PH 2 gemäß Anlage 1 Z 22b BDG 1979 erfüllen, gebührt für die Dauer einer solchen Mitverwendung eine Dienstzulage. Die Dienstzulage ist ausgehend von § 59 Abs. 4a zu bemessen und gebührt in dem dem Anteil dieser Mitverwendung entsprechenden Ausmaß.
@@ -2314,33 +2334,22 @@ gemäß Abs. 2 unter Zugrundelegung der besoldungsrechtlichen Stellung im Zeitpu
 <!-- {"label":"§ 61b","id":"NOR40206500","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Vergütung für Kustodiate und Nebenleistungen**
-§ 61b. (1) Einem Lehrer, der für ein Schuljahr eine der angeführten organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlungen (Kustodiate) verwaltet oder eine der angeführten Nebenleistungen erbringt, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
-- 1. für die in der Anlage 2 angeführten Tätigkeiten jeweils im Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe II
-  - a) für Lehrer der Verwendungsgruppe L 1 und L PH 159,6 €,
-  - b) für Lehrer der übrigen Verwendungsgruppen 135,5 €,
-- 2. für die in der Anlage 3 angeführten Tätigkeiten jeweils im Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe V
-  - a) für Lehrer der Verwendungsgruppe L 1 und L PH 124,9, €,
-  - b) für Lehrer der übrigen Verwendungsgruppe 110,3 €,
-- 3. für die in der Anlage 4 Abschnitt A und B angeführten Tätigkeiten an allgemein bildenen Praxisschulen, die einer Pädagogischen Hochschule eingegliedert sind, sowie die in der Anlage 4 Abschnitt C Z 1 angeführten Tätigkeiten an mittleren und höheren Schulen jeweils im Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe VI
-  - a) für Lehrer der Verwendungsgruppe L 1 und L PH 110,3 €,
-  - b) für Lehrer der übrigen Verwendungsgruppen 90,3 €,
-- 4. für die in der Anlage 4 Abschnitt C Z 2 angeführten Tätigkeiten an mittleren und höheren Schulen im Ausmaß einer halben Wochenstunde der Lehrverpflichtungsgruppe VI
-  - a) für Lehrer der Verwendungsgruppe L 1 55,7 €,
-  - b) für Lehrer der übrigen Verwendungsgruppen 45,2 €.
-(2) Zusätzlich zu den gemäß Abs. 1 sowie auf Grund einer Verordnung gemäß Abs. 3 an einer Schule zustehenden Vergütungen kann der Schulleiter für besondere Nebenleistungen an mittleren und höheren Schulen
-- 1. mit mindestens 11 Klassen Tätigkeiten im Ausmaß von einer Wochenstunde
-- 2. mit mindestens 20 Klassen Tätigkeiten im Ausmaß von zwei Wochenstunden
-- 3. mit mindestens 30 Klassen Tätigkeiten im Ausmaß von drei Wochenstunden
-- 4. mit mindestens 40 Klassen Tätigkeiten im Ausmaß von vier Wochenstunden
-der Lehrverpflichtungsgruppe II einem Lehrer oder mehreren Lehrern zuweisen. Für diese Tätigkeiten gebührt ausschließlich eine Vergütung in der in Abs. 1 Z 1 vorgesehenen Höhe. Ferner kann der Schulleiter unter Berücksichtigung der unterschiedlichen Belastung der Lehrer durch die Nebenleistungen eine andere Verteilung der für die betreffende Schule nach den vorstehenden Bestimmungen vorgesehenen Tätigkeiten vornehmen. Der Schulleiter hat hiebei im Einvernehmen mit dem Dienststellenausschuss vorzugehen.
-(3) Der zuständige Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen, inwieweit für die nachstehend angeführten Nebenleistungen, die durch Abs. 1 und 2 nicht erfasst sind und vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden, monatliche Vergütungen im Sinne des Abs. 1 vorgesehen werden:
+§ 61b. (1) Einer Lehrperson, der von der Schulleitung im Rahmen der der Schule zugewiesenen Ressourcen die Verwaltung eines Kustodiates oder die Erbringung einer Nebenleistung übertragen wird, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
+- 1. wenn das Kustodiat oder die Nebenleistung von der Schulleitung mit einer Wochenstunde der Lehrverpflichtungsgruppe II bewertet ist,
+  - a) in der Höhe von 159,6 € für Lehrpersonen der Verwendungsgruppen L 1 und L PA,
+  - b) in der Höhe von 135,5 € für Lehrpersonen der übrigen Verwendungsgruppen;
+- 2. wenn das Kustodiat oder die Nebenleistung von der Schulleitung mit einer halben Wochenstunde der Lehrverpflichtungsgruppe II bewertet ist,
+  - a) in der Höhe von 79,8 € für Lehrpersonen der Verwendungsgruppen L 1 und L PA,
+  - b) in der Höhe von 67,7 € für Lehrpersonen der übrigen Verwendungsgruppen.
+(Anm.: Abs. 2 aufgehoben durch Art. 31 Z 120, BGBl. I Nr. 138/2017)
+(3) Der zuständige Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen, inwieweit für die nachstehend angeführten Nebenleistungen, die durch Abs. 1 nicht erfasst sind und vom Lehrer außerhalb der mit dem Unterricht verbundenen Pflichten erbracht werden, monatliche Vergütungen im Sinne des Abs. 1 vorgesehen werden:
 - 1. Nebenleistungen, die in keinem inhaltlichen Zusammenhang mit den nach dem Bundeslehrer-Lehrverpflichtungsgesetz durch Einrechnungen in die Lehrverpflichtung abzugeltenden Nebenleistungen stehen,
 - 2. Nebenleistungen, die in der Verwaltung einer Schüler-, Lehrer- oder Fachbücherei bestehen,
 - 3. sonstige Nebenleistungen, die in einem Ausmaß bemessen sind, das höchstens einer Einrechnung von zwei Wochenstunden der Lehrverpflichtungsgruppe II in die Lehrverpflichtung entspricht, und die Nebenleistungen, die im § 3 Abs. 1 Z 2 und 3 und im § 4 der Verordnung über die Einrechnung von Nebenleistungen in die Lehrverpflichtung der Bundeslehrer, BGBl. Nr. 346/1973, in der am 1. Oktober 2000 geltenden Fassung geregelt sind.
 Maßgebend für die Bestimmung ist die aus der Nebenleistung erwachsende zusätzliche Belastung des Lehrers im Vergleich zu den in Abs. 1 angeführten Leistungen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 119/2002)
-(5) Wird während eines Monates ein anderer Lehrer mit Tätigkeiten im Sinne der Absätze 1 bis 3 betraut, ist die Vergütung für diesen Monat unter den betreffenden Lehrern entsprechend der Dauer der Betrauung aufzuteilen. Für Kalendermonate, in denen diese Tätigkeit nicht ausgeübt wird, entfällt die Vergütung zur Gänze.
-(6) Bei Schularten mit einem gemäß Schulzeitgesetz abweichendem Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 oder 2 oder auf Grund einer Verordnung gemäß Abs. 3 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
+(5) Wird während eines Monates ein anderer Lehrer mit Tätigkeiten im Sinne der Absätze 1 und 3 betraut, ist die Vergütung für diesen Monat unter den betreffenden Lehrern entsprechend der Dauer der Betrauung aufzuteilen. Für Kalendermonate, in denen diese Tätigkeit nicht ausgeübt wird, entfällt die Vergütung zur Gänze.
+(6) Bei Schularten mit einem gemäß Schulzeitgesetz abweichendem Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 oder auf Grund einer Verordnung gemäß Abs. 3 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
 
 ## § 61c
 <!-- {"label":"§ 61c","id":"NOR40200047","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
@@ -2358,12 +2367,14 @@ Maßgebend für die Bestimmung ist die aus der Nebenleistung erwachsende zusätz
 ## § 61d
 <!-- {"label":"§ 61d","id":"NOR40200048","since":"2018-09-01","amended_by":"BGBl. I Nr. 167/2017"} -->
 
-**Vergütung für die Verwaltung von Sammlungen (Kustodiate) bei Landeslehrern**
-§ 61d. (1) Für die in der Anlage 5 angeführte Verwaltung einer organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlung (Kustodiat) sowie für die in dieser Anlage angeführten Nebenleistungen gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung von 55,7 €.
-(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 119/2002)
-(3) Wird während eines Monats ein anderer Lehrer mit Tätigkeiten im Sinne des Abs. 1 betraut, ist die Vergütung für diesen Monat unter den betreffenden Lehrern entsprechend der Dauer der Betrauung aufzuteilen. Für Kalendermonate, in denen diese Tätigkeit nicht ausgeübt wird, entfällt die Vergütung zur Gänze.
-(4) Das landesgesetzlich zuständige Organ kann unter Berücksichtigung der unterschiedlichen Belastung der Lehrer durch die Nebenleistungen eine von Z 1 bis 6 in Verbindung mit Z 7 der Anlage 5 abweichende Verteilung der für die betreffende Schule vorgesehenen Tätigkeiten vornehmen. In diesem Fall ändert sich die Höhe der Vergütung entsprechend.
-(5) Bei Schulen mit einem gemäß Schulzeitgesetz abweichenden Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
+**Vergütung für die Verwaltung von Kustodiaten bei Lehrpersonen an Berufsschulen**
+§ 61d. (1) Einer Lehrperson an Berufsschulen, der von der Schulleitung im Rahmen der der Schule zugewiesenen Ressourcen die Verwaltung einer Sammlung, einer Lehrwerkstätte oder einer Laboratoriumseinrichtung (Kustodiat) übertragen wird, gebührt in den Monaten September bis Juni eine monatliche Vergütung in Höhe
+- 1. von 111,3 €, wenn es sich um eine Lehrwerkstätte oder in Lehrberufen ohne Lehrwerkstätte um eine Laboratoriumseinrichtung handelt,
+- 2. von 55,7 € in den übrigen Fällen.
+Kustodiate im Sinne der Z 1 sind mit einer Wochenstunde einer Lehrverpflichtung von 23 Wochenstunden, Kustodiate im Sinne der Z 2 mit einer halben Wochenstunde einer Lehrverpflichtung von 23 Wochenstunden bewertet. Einer Lehrperson dürfen auch mehrere Kustodiate übertragen werden.
+(2) Wird während eines Monats eine andere Lehrperson mit Tätigkeiten im Sinne des Abs. 1 betraut, ist die Vergütung für diesen Monat unter den betreffenden Lehrpersonen entsprechend der Dauer der Betrauung aufzuteilen. Für Kalendermonate, in denen diese Tätigkeit nicht ausgeübt wird, entfällt die Vergütung zur Gänze.
+(3) Bei Schulen mit einem gemäß Schulzeitgesetz abweichenden Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
+(4) Die Leiterin oder der Leiter einer Berufsschule darf ab dem Schuljahr 2018/19 im Rahmen der von der landesgesetzlich zuständigen Behörde zugeteilten Ressourcen und höchstens bis zur Gesamtzahl der in Anlage 5 Ziffer 6 in der bis 31. August 2018 geltenden Fassung an Berufsschulen vorgesehenen und eingerichteten Kustodiate einzelnen Lehrpersonen Kustodiate übertragen (Abs. 1).
 
 ## § 61e
 <!-- {"label":"§ 61e","id":"NOR40200050","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
