@@ -13,12 +13,13 @@ language_status: "official"
 # Schulorganisationsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40182156","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40197604","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **I. HAUPTSTÜCK.**
 **Allgemeine Bestimmungen über die Schulorganisation.**
 **§ 1. Geltungsbereich.**
-Dieses Bundesgesetz gilt für die allgemeinbildenden und berufsbildenden Pflichtschulen, mittleren Schulen und höheren Schulen. Ausgenommen vom Geltungsbereich dieses Bundesgesetzes sind die land- und forstwirtschaftlichen Schulen.
+(1) Dieses Bundesgesetz gilt für die allgemeinbildenden und berufsbildenden Pflichtschulen, mittleren Schulen und höheren Schulen. Ausgenommen vom Geltungsbereich dieses Bundesgesetzes sind die land- und forstwirtschaftlichen Schulen.
+(2) (Verfassungsbestimmung) Die Bestimmungen der §§ 8a, 8b, 8e, 14, 21, 21h, 27, 33 und 51 gelten hinsichtlich der dort zu treffenden Festlegungen als unmittelbar anzuwendendes Bundesrecht.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40169411","since":"2015-03-26","amended_by":"BGBl. I Nr. 38/2015"} -->
@@ -90,7 +91,7 @@ Sonstige Schulgebühren dürfen nicht eingehoben werden.
 (3) Die Beiträge für Schülerheime und den Betreuungsteil ganztägiger Schulformen gemäß Abs. 2 Z 2 sind durch Verordnung festzulegen, wobei diese höchstens kostendeckend sein dürfen, auf die finanzielle Leistungsfähigkeit der Schüler und der Unterhaltspflichtigen Bedacht zu nehmen ist und eine Durchschnittsberechnung für alle in Betracht kommenden Schularten zulässig ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40197605","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40203716","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Lehrpläne**
 § 6. (1) Der zuständige Bundesminister oder die zuständige Bundesministerin hat für die in diesem Bundesgesetz geregelten Schulen Lehrpläne (einschließlich der Betreuungspläne für ganztägige Schulformen) durch Verordnung festzusetzen. Die Bildungsdirektionen sind vor Erlassung solcher Verordnungen zu hören. In den Lehrplänen kann bei Bedarf vorgesehen werden, dass die Bildungsdirektionen zusätzliche Lehrplanbestimmungen zu erlassen haben; für Berufsschulen kann diese Ermächtigung generell, für die anderen Schularten nur in bestimmten Angelegenheiten sowie für den Fall der Aufhebung schulautonomer Lehrplanbestimmungen erfolgen.
@@ -135,7 +136,7 @@ An zumindest dreijährigen mittleren und höheren Schulen haben die Lehrpläne d
 (6) Die Anzahl der Klassen an Unterstufen von allgemein bildenden höheren Schulen, an denen Modellversuche durchgeführt werden, darf 10 vH der Anzahl der Klassen an Unterstufen von allgemein bildenden höheren Schulen im Bundesgebiet nicht übersteigen. Dieser Absatz gilt sinngemäß für private allgemein bildende höhere Schulen mit Öffentlichkeitsrecht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40182183","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 8","id":"NOR40197607","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **§ 8. Begriffsbestimmungen**
 Im Sinne dieses Bundesgesetzes sind zu verstehen:
@@ -155,15 +156,16 @@ Im Sinne dieses Bundesgesetzes sind zu verstehen:
   - aa) gegenstandsbezogene Lernzeit, die sich auf bestimmte Pflichtgegenstände bezieht und durch Lehrer zu besorgen ist,
   - bb) individuelle Lernzeit, die durch Lehrer, Erzieher oder Erzieher für die Lernhilfe zu besorgen ist, sowie
   - cc) jedenfalls Freizeit (einschließlich Verpflegung), die durch Lehrer, Erzieher, Erzieher für die Lernhilfe, Freizeitpädagogen oder Personen mit anderer durch Verordnung des zuständigen Bundesministers festzulegender, für die Aufgaben im Rahmen der Freizeitbetreuung an ganztägigen Schulformen befähigender Qualifikation zu besorgen ist;
-- k) unter Richtwert jene Klassenschülerzahl, welche durch landesausführungsgesetzliche Regelungen unter Bedachtnahme auf Über- und Unterschreitungen anzustreben ist. Der Richtwert bildet zugleich eine der Grundlagen für die im Rahmen der Stellenpläne vom Bund zur Verfügung zu stellenden Ressourcen, die bei Überschreitung des Richtwertes auch für andere Maßnahmen der Förderung am jeweiligen Schulstandort zum Einsatz kommen können;
+(Anm.: lit. k aufgehoben durch Art. 9 Z 6, BGBl. I Nr. 138/2017)
 - l) unter Erziehern Personen, die die Reife- und Diplomprüfung bzw. die Diplomprüfung einer Bildungsanstalt für Sozialpädagogik oder einer Bildungsanstalt für Elementarpädagogik (Zusatzausbildung Hortpädagogik) erfolgreich abgelegt haben;
 - m) unter Erziehern für die Lernhilfe Personen, die über die allgemeine Universitätsreife verfügen und den Hochschullehrgang zur Qualifikation für die Erteilung von Lernhilfe an ganztägigen Schulformen im Ausmaß von zumindest 60 ECTS-Anrechnungspunkten erfolgreich abgelegt haben;
 - n) unter Freizeitpädagogen (Erziehern für die Freizeit an ganztägigen Schulformen) Personen mit erfolgreichem Abschluss des Hochschullehrganges für Freizeitpädagogik gemäß dem Hochschulgesetz 2005, BGBl. I Nr. 30/2006;
 - o) unter differenzierten Pflichtgegenständen die Unterrichtsgegenstände Deutsch, Mathematik und Lebende Fremdsprache, in denen an der Neuen Mittelschule ab der 7. Schulstufe eine Unterscheidung nach grundlegender und vertiefter Allgemeinbildung erfolgt, wobei die Inhalte der vertieften Allgemeinbildung eine Auseinandersetzung mit den grundlegenden Bildungsinhalten in einer über die Grundanforderungen hinausgehenden Art auf einem höheren Komplexitätsgrad vorzusehen haben;
-- p) unter ergänzender differenzierender Leistungsbeschreibung eine verbale Beschreibung der Leistungsstärken des Schülers, die ihm gemeinsam mit der Schulnachricht und dem Zeugnis auszustellen ist.
+- p) unter ergänzender differenzierender Leistungsbeschreibung eine verbale Beschreibung der Leistungsstärken des Schülers, die ihm gemeinsam mit der Schulnachricht und dem Zeugnis auszustellen ist;
+- q) unter Schulleiter der Leiter des Schulclusters, wenn mehrere Schulen im organisatorischen Verbund mit anderen Schulen geführt werden. Dieser kann bestimmte Angelegenheiten im Einzelfall allenfalls bestellten Bereichsleitern der am Schulcluster beteiligten Schulen übertragen.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40150854","since":"2017-09-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 8a","id":"NOR40203717","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Führung von alternativen Pflichtgegenständen, Freigegenständen, unverbindlichen Übungen und eines Förderunterrichtes sowie Teilung des Unterrichtes bei einzelnen Unterrichtsgegenständen in Schülergruppen**
 § 8a. (1) Der zuständige Bundesminister hat für die öffentlichen Schulen, ausgenommen Schulen für Berufstätige mit modularer Unterrichtsorganisation, unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, insbesondere in Klassen mit einer Klassenschülerzahl von mehr als 30 Schülern, sowie auf die personellen und räumlichen Möglichkeiten durch Verordnung zu bestimmen,
@@ -183,15 +185,13 @@ Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltunge
 (4) Für Privatschulen steht die Festlegung der Mindestzahlen nach Abs. 1 dem Schulerhalter zu. Wenn der Bund verpflichtet ist, den Lehrer-Personalaufwand in einem Ausmaß von mindestens der Hälfte zu tragen und durch Maßnahmen des Schulerhalters ein höherer Lehrer-Personalaufwand entsteht, verkürzt sich diese Verpflichtung, und zwar im Verhältnis zu dem an vergleichbaren öffentlichen Schulen erforderlichen Lehrer-Personalaufwand.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40150841","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 8b","id":"NOR40197609","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Führung des Unterrichtsgegenstandes Bewegung und Sport**
-§ 8b. (1) Der Unterricht in Bewegung und Sport ist ab der 5. Schulstufe getrennt nach Geschlechtern zu erteilen. Bei nach Geschlechtern getrennter Unterrichtserteilung können Schüler mehrerer Klassen zusammengefasst werden, soweit hierdurch die festgelegte Klassenschülerhöchstzahl nicht überschritten wird.
-(2) Im Freigegenstand und in der unverbindlichen Übung Bewegung und Sport sowie in den sportlichen Schwerpunkten in Sonderformen darf der Unterricht auch ohne Trennung nach Geschlechtern erteilt werden, sofern diese Unterrichtsveranstaltungen auf Sportarten beschränkt sind, bei denen vom Standpunkt der unterschiedlichen Leistungsfähigkeit und der koedukativen Führung kein Einwand besteht; unter den gleichen Voraussetzungen darf mit Genehmigung der zuständigen Schulbehörde der Unterricht im Pflichtgegenstand Bewegung und Sport ohne Trennung nach Geschlechtern erteilt werden, wenn bei Trennung nach Geschlechtern wegen zu geringer Schülerzahl nicht für alle Schüler der lehrplanmäßige Unterricht im Pflichtgegenstand Bewegung und Sport erteilt werden könnte. Ferner kann der Unterricht in Bewegung und Sport ohne Trennung nach Geschlechtern erteilt werden, wenn der Unterricht gleichzeitig durch mehrere Lehrer (im Falle des Unterrichts für mehrere Klassen oder Schülergruppen) erfolgt und wenn dies aus inhaltlichen Gründen (zB Tanz, Schwimmen, Freizeitsportarten) zweckmäßig ist.
-(2a) Die Bestimmungen der Abs. 1 und 2 finden an Schulen für Berufstätige mit modularer Unterrichtsorganisation insofern nicht Anwendung, als sie sich auf die Organisation des Unterrichts in Klassen beziehen.
-(3) (Grundsatzbestimmung) Anstelle des Abs. 1 hat die Ausführungsgesetzgebung hinsichtlich der öffentlichen Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, zu bestimmen,
-- 1. ab welcher Schulstufe der öffentlichen Volksschulen und der öffentlichen Sonderschulen in Bewegung und Sport der Unterricht getrennt nach Geschlechtern zu erteilen ist, wobei im Freigegenstand und in der unverbindlichen Übung Bewegung und Sport der Unterricht auch ohne Trennung nach Geschlechtern für zulässig erklärt werden kann, und
-- 2. dass an den übrigen öffentlichen Pflichtschulen der Unterricht in Bewegung und Sport getrennt nach Geschlechtern zu erteilen ist, wobei dem Abs. 2 entsprechende Regelungen getroffen werden können.
+§ 8b. (1) Der Unterricht in Bewegung und Sport ist ab der 5. Schulstufe getrennt nach Geschlechtern zu erteilen, sofern im Folgenden nicht anderes bestimmt wird. Bei nach Geschlechtern getrennter Unterrichtserteilung können Schülerinnen und Schüler mehrerer Klassen zusammengefasst werden.
+(2) Wenn bei Trennung nach Geschlechtern wegen zu geringer Schülerzahl nicht für alle Schülerinnen und Schüler der lehrplanmäßige Unterricht im Pflichtgegenstand Bewegung und Sport erteilt werden könnte, darf der Unterricht auch ohne Trennung nach Geschlechtern erteilt werden. Dasselbe gilt im Freigegenstand und in der unverbindlichen Übung Bewegung und Sport sowie in den sportlichen Schwerpunkten in Sonderformen, sofern diese Unterrichtsveranstaltungen auf Sportarten beschränkt sind, bei denen vom Standpunkt der unterschiedlichen Leistungsfähigkeit und der koedukativen Führung kein Einwand besteht. Ferner kann der Unterricht in Bewegung und Sport ohne Trennung nach Geschlechtern erteilt werden, wenn der Unterricht gleichzeitig durch mehrere Lehrerinnen und Lehrer (im Falle des Unterrichts für mehrere Klassen oder Schülergruppen) erfolgt und wenn dies aus inhaltlichen Gründen (zB Tanz, Schwimmen, Freizeitsportarten) zweckmäßig ist.
+(3) Die Bestimmungen der Abs. 1 und 2 finden an Schulen für Berufstätige mit modularer Unterrichtsorganisation insofern nicht Anwendung, als sie sich auf die Organisation des Unterrichts in Klassen beziehen.
+(4) Die Festlegungen gemäß Abs. 1 bis 3 sind vom Schulleiter oder von der Schulleiterin zu treffen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 8c
 <!-- {"label":"§ 8c","id":"NOR40163182","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
@@ -224,7 +224,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (3) (Grundsatzbestimmung) Öffentliche allgemein bildende Pflichtschulen, die keine Praxisschulen gemäß § 33a Abs. 1 sind, können als ganztägige Schulformen (Schulen mit Tagesbetreuung) geführt werden. Die Festlegung der Standorte solcher ganztägiger Schulformen hat auf Grund der Vorschriften über die Schulerhaltung zu erfolgen, wobei auf die Zahl der Anmeldungen von Schülern zur Tagesbetreuung abzustellen ist, die Schulerhalter zu befassen sind und unter Bedachtnahme auf die räumlichen Voraussetzungen und auf andere regionale Betreuungsangebote eine klassen-, schulstufen-, schul- oder schulartenübergreifende Tagesbetreuung jedenfalls ab 15, bei sonstigem Nichtzustandekommen einer schulischen Tagesbetreuung auch bei schulartenübergreifender Führung jedenfalls ab 12 angemeldeten Schülern zu führen ist.
 
 ## § 8e
-<!-- {"label":"§ 8e","id":"NOR40203719","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 8e","id":"NOR40203718","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Sprachstartgruppen und Sprachförderkurse**
 § 8e. (1) Schülerinnen und Schülern von allgemein bildenden Pflichtschulen (Praxisschulen) sowie von mittleren und höheren Schulen, die gemäß § 4 Abs. 2 lit. a oder Abs. 5 des Schulunterrichtsgesetzes wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schülerinnen oder Schüler aufgenommen wurden, sind in den Schuljahren 2016/17, 2017/18 und 2018/19 in Sprachstartgruppen und Sprachförderkursen jene Sprachkenntnisse zu vermitteln, die sie befähigen, dem Unterricht der betreffenden Schulstufe zu folgen.
@@ -239,8 +239,40 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 - 1. auch für Schülerinnen und Schüler, die als ordentliche oder gemäß § 4 Abs. 5 des Schulunterrichtsgesetzes als außerordentliche Schülerinnen und Schüler aufgenommen wurden, eingerichtet werden können und
 - 2. das Ausmaß an lehrgangs- oder saisonmäßig geführten Berufsschulen höchstens vier Wochenstunden und an ganzjährig geführten Berufsschulen höchstens zwei Wochenstunden umfasst.
 
+## § 8f
+<!-- {"label":"§ 8f","id":"NOR40197661","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+**Bundes-Schulcluster**
+§ 8f. (1) Die im II. Hauptstück genannten öffentlichen Praxisschulen, mittleren und höheren Schulen sowie weiters die in Art. V Z 1 und 2 der 5. SchOG-Novelle, BGBl. Nr. 323/1975, genannten öffentlichen Schulen können nach Maßgabe der folgenden Absätze auch im organisatorischen Verbund mit anderen vom Bund erhaltenen Schulen geführt werden (Schulcluster). Diese Schulcluster sind als „Bundes-Schulcluster“ (allenfalls mit einem auf die Region, auf die inhaltlichen Ausrichtungen, auf den kooperativen Zusammenschluss mehrerer Schulcluster unter einem Schulclusterverbund oder als Campus oder auf andere Gegebenheiten hinweisenden Zusatz) zu bezeichnen. Zuständig ist die Bildungsdirektion desjenigen Bundeslandes, in dem die Schulen gelegen sind; bei landesübergreifender Bildung von Schulclustern haben die betreffenden Bildungsdirektionen einvernehmlich vorzugehen.
+(2) Die Bildung von Schulclustern gemäß Abs. 3 und 4 hat zur Voraussetzung, dass die beteiligten Schulen von 200 bis 2 500 Schülerinnen und Schülern besucht werden. Mehrere Schulcluster können zu einem Schulclusterverbund zusammengefasst oder als Campus geführt werden. Für die Bildung von Schulclustern mit mehr als 1 300 Schülerinnen und Schülern oder mit mehr als drei am Schulcluster beteiligten Schulen ist die Zustimmung der Zentralausschüsse für Lehrerinnen und Lehrer der betroffenen Schulen erforderlich.
+(3) Die Bildung von Schulclustern ist unbeschadet des Abs. 2 jedenfalls dann anzustreben, wenn
+- 1. die in Betracht kommenden Schulen nicht weiter als fünf Straßenkilometer voneinander entfernt sind und
+- 2. zumindest eine dieser Schulen weniger als 200 Schülerinnen und Schüler umfasst und
+- 3. an zumindest einer dieser Schulen innerhalb der letzten drei Jahre die Zahl der Schülerinnen und Schüler tendenziell und merklich abgenommen hat.
+(4) Schulcluster können unbeschadet des Abs. 2 auch bei Nichtvorliegen der in Abs. 3 genannten Voraussetzungen von Amts wegen oder auf Anregung des Leiters oder der Leiterin oder des Dienststellenausschusses einer der in Betracht kommenden Schulen gebildet werden, wenn
+- 1. die Schulkonferenzen jeder der in Betracht kommenden Schulen nach Beratung mit den jeweiligen Schulgemeinschaftsausschüssen der Schulclusterbildung zustimmen und
+- 2. ein Entwurf eines Organisationsplans vorliegt, der die Schulclusterbildung pädagogisch und organisatorisch zweckmäßig erscheinen lässt.
+(5) Für jeden Bundes-Schulcluster ist ein Leiter oder eine Leiterin des Schulclusters zu bestellen.
+(6) Der Leiter oder die Leiterin des Schulclusters hat in einem Organisationsplan festzulegen, wie die ihm oder ihr von der zuständigen Schulbehörde für die Besorgung der Verwaltungs- und Managementaufgaben im Schulcluster zugeteilten Personalressourcen (Verwaltungsplanstellen und Lehrerwochenstunden) einzusetzen sind. Dabei ist § 207n Abs. 11 des Beamten-Dienstrechtsgesetzes 1979 zu beachten. In diesem Zusammenhang sind im Höchstausmaß der durch die Minderung der Lehrverpflichtung zur Verfügung gestellten Lehrpersonenwochenstunden auch Bereichsleiterinnen und Bereichsleiter zu bestellen. Die im Cluster für die Clusterleitung, die Bereichsleitung oder die Umwandlung in administratives Unterstützungspersonal nicht eingesetzten Lehrerwochenstunden werden für die Durchführung von pädagogischen und fachdidaktischen Projekten der Unterrichtsorganisation und Schulentwicklung verwendet.
+
+## § 8g
+<!-- {"label":"§ 8g","id":"NOR40197662","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+**Schulcluster mit Bundes- und Pflichtschulen**
+§ 8g. (1) (Verfassungsbestimmung) Die im II. Hauptstück genannten öffentlichen Praxisschulen, mittleren und höheren Schulen sowie weiters die in Art. V Z 1 und 2 der 5. SchOG-Novelle, BGBl. Nr. 323/1975, genannten öffentlichen Schulen können auch im organisatorischen Verbund mit anderen öffentlichen allgemein bildenden und berufsbildenden Pflichtschulen als Schulcluster mit Bundes- und Pflichtschulen geführt werden, mit der Maßgabe, dass
+- 1. die Schulerhalter zustimmen,
+- 2. für jeden solchen Schulcluster ein Leiter oder eine Leiterin des Schulclusters zu bestellen ist,
+- 3. der Leiter oder die Leiterin des Schulclusters einen Organisationsplan festzulegen hat und
+- 4. die von der zuständigen Schulbehörde für die Besorgung der Verwaltungs- und Managementaufgaben im Schulcluster zuzuteilenden Personalressourcen (Verwaltungsplanstellen und Lehrerwochenstunden) sich für die an einem solchen Schulcluster beteiligten allgemein bildenden und berufsbildenden Pflichtschulen, ausgenommen Praxisschulen und die in Art. V Z 1 der 5. SchOG-Novelle, BGBl. Nr. 323/1975, genannten öffentlichen Schulen nach den Bestimmungen des Pflichtschulerhaltungs-Grundsatzgesetzes und für die übrigen beteiligten Schulen nach den Bestimmungen dieses Bundesgesetzes richten.
+(2) Die Bildung von Schulclustern gemäß Abs. 1 hat zur Voraussetzung, dass die beteiligten Schulen von 200 bis 2 500 Schülerinnen und Schülern besucht werden. § 8f Abs. 2 zweiter Satz findet Anwendung. Für die Bildung von Schulclustern mit Bundes- und Pflichtschulen mit mehr als 1 300 Schülerinnen und Schülern oder mit mehr als drei am Schulcluster beteiligten Schulen ist die Zustimmung der Zentralausschüsse für Lehrerinnen und Lehrer der betroffenen Schulen erforderlich.
+(3) Die Bildung von Schulclustern gemäß Abs. 1 hat weiters zur Voraussetzung, dass
+- 1. diese von den Leitern und Leiterinnen der beteiligten Schulen angeregt wurde,
+- 2. ein Entwurf eines Organisationsplans vorliegt, der die Schulclusterbildung pädagogisch und organisatorisch zweckmäßig erscheinen lässt und
+- 3. die Schulkonferenzen jeder beteiligten Schule nach Beratung mit den jeweiligen Schulforen oder Schulgemeinschaftsausschüssen der Schulclusterbildung zustimmen.
+Diese Schulcluster sind als „Schulcluster“ mit einem auf die Region, auf die inhaltlichen Ausrichtungen oder auf andere Gegebenheiten hinweisenden Zusatz zu bezeichnen. Zuständig ist die Bildungsdirektion desjenigen Bundeslandes, in dem die Schulen gelegen sind; bei landesübergreifender Bildung von Schulclustern haben die betreffenden Bildungsdirektionen einvernehmlich vorzugehen.
+
 ## § 8h
-<!-- {"label":"§ 8h","id":"NOR40203726","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 8h","id":"NOR40203727","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 § 8h. (Anm.: Abs. 1 bis 5 treten mit 1.9.2018 in Kraft)
 (6) (Grundsatzbestimmung) Die Abs. 1 bis 3 und 5 gelten hinsichtlich der Regelungen der äußeren Organisation an öffentlichen Pflichtschulen (ausgenommen Praxisschulen und die in Art. V Z 1 und 2 der 5. SchOG-Novelle, BGBl. Nr. 323/1975, genannten öffentlichen Schulen) als Grundsatzbestimmungen.
@@ -320,7 +352,7 @@ zu führen.
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40197617","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 14","id":"NOR40197664","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Klassenschülerzahl**
 § 14. (Grundsatzbestimmung) (1) Die Zahl der Schüler in einer Volksschulklasse – ausgenommen die Vorschulklasse – hat 25 als Richtwert zu betragen und darf 10 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten oder der höheren Schulorganisation) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters und des Landesschulrates zu entscheiden. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Kinder mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
@@ -337,7 +369,7 @@ zu führen.
 (3) Unter Beachtung des Prinzips der sozialen Integration ist Schülern mit sonderpädagogischem Förderbedarf eine der Aufgabe der Sonderschule (§ 22) entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen des Schülers die Unterrichtsziele der Hauptschule anzustreben sind.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40150842","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 16","id":"NOR40197620","since":"2018-09-01"} -->
 
 **§ 16. Lehrplan der Hauptschule**
 (1) Im Lehrplan (§ 6) der Hauptschule sind vorzusehen:
@@ -390,7 +422,7 @@ Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörun
 (3) § 13 Abs. 2a und 3 ist anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40197625","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 21","id":"NOR40197666","since":"2018-09-01"} -->
 
 **Klassenschülerzahl**
 § 21. (Grundsatzbestimmung) Die Klassenschülerzahl an der Hauptschule hat 25 als Richtwert zu betragen und soll 20 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters und des Landesschulrates zu entscheiden. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Schüler mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
@@ -404,7 +436,7 @@ Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörun
 (2) Unter Beachtung des Prinzips der inklusiven Pädagogik ist Schülern mit sonderpädagogischem Förderbedarf, die in eine Neue Mittelschule aufgenommen wurden, eine der Aufgabe der Sonderschule (§ 22) entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen des Schülers die Unterrichtsziele der Neuen Mittelschule anzustreben sind.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40150843","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 21b","id":"NOR40197627","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Lehrplan der Neuen Mittelschule**
 § 21b. (1) Im Lehrplan (§ 6) der Neuen Mittelschule sind vorzusehen:
@@ -413,7 +445,7 @@ Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörun
   - b) naturwissenschaftlicher und mathematischer Schwerpunktbereich,
   - c) ökonomischer und lebenskundlicher (einschließlich praxisbezogener) Schwerpunktbereich,
   - d) musisch-kreativer Schwerpunktbereich;
-- 2. als verbindliche Übung: Berufsorientierung in der 3. und 4. Klasse;
+- 2. als verbindliche Übungen: Digitale Grundbildung sowie in der 3. und 4. Klasse Berufsorientierung;
 - 3. als unverbindliche Übung: Informatik.
 (2) Im Lehrplan ist für die 7. und 8. Schulstufe in den differenzierten Pflichtgegenständen eine Unterscheidung nach grundlegender und vertiefter Allgemeinbildung vorzusehen. Die Anforderungen der Vertiefung haben jenen der Unterstufe der allgemein bildenden höheren Schule zu entsprechen. Der Lehrplan hat weiters förderdidaktische Maßnahmen vorzusehen, um die Schüler nach Möglichkeit zum Bildungsziel der vertieften Allgemeinbildung zu führen.
 (3) Im Lehrplan für Sonderformen der Neuen Mittelschule (§ 21f) ist auf den Schwerpunkt der Ausbildung Bedacht zu nehmen.
@@ -460,7 +492,7 @@ Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörun
 (3) § 13 Abs. 2a und 3 ist anzuwenden.
 
 ## § 21h
-<!-- {"label":"§ 21h","id":"NOR40197632","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 21h","id":"NOR40197669","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Klassenschülerzahl**
 § 21h. (Grundsatzbestimmung) Die Klassenschülerzahl an der Neuen Mittelschule hat 25 als Richtwert zu betragen und soll 20 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters und des Landesschulrates zu entscheiden. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Schüler mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
@@ -519,7 +551,7 @@ Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet
 (Grundsatzbestimmung) Die Vorschriften der §§ 13 und 20 finden unter Bedachtnahme auf die Organisationsform der Sonderschule sinngemäß Anwendung.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40197637","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 27","id":"NOR40197670","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **§ 27. Klassenschülerzahl**
 (Grundsatzbestimmung) (1) Die Zahl der Schüler in einer Klasse in einer Sonderschule für blinde Kinder, einer Sonderschule für Gehörlose und einer Sonderschule für Kinder mit erhöhtem Förderbedarf darf 8, die Zahl der Schüler in einer Klasse einer Sonderschule für sehbehinderte Kinder, einer Sonderschule für schwerhörige Kinder und einer Heilstättenschule darf 10 und die Zahl der Schüler in einer Klasse einer sonstigen Sonderschule darf 13 nicht übersteigen.
@@ -527,15 +559,6 @@ Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 323/1993)
 (4) Die Zahl der Schüler in einer Vorschulklasse darf 8, in einer Vorschulklasse an einer Sonderschule für blinde Kinder und an einer Sonderschule für Gehörlose jedoch 6 nicht unterschreiten und die Zahl gemäß Abs. 1 nicht übersteigen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 323/1993)
-
-## § 27a
-<!-- {"label":"§ 27a","id":"NOR40163189","since":"2014-08-01"} -->
-
-**c) Verfassungsbestimmungen**
-**Zentren für Inklusiv- und Sonderpädagogik**
-§ 27a. (1) Zentren für Inklusiv- und Sonderpädagogik sind Sonderschulen, die die Aufgabe haben, durch Bereitstellung und Koordination sonderpädagogischer Maßnahmen in anderen Schularten dazu beizutragen, dass Kinder mit sonderpädagogischem Förderbedarf in bestmöglicher Weise auch in allgemeinen Schulen unterrichtet werden können.
-(2) Der Landesschulrat (Kollegium) hat bestimmte Sonderschulen als Zentren für Inklusiv- und Sonderpädagogik festzulegen oder, wenn geeignete Sonderschulen nicht in ausreichender Zahl und an geeigneten Orten bestehen, die Aufgaben des Zentrums für Inklusiv- und Sonderpädagogik Pädagogik selbst wahrzunehmen. Vor der Festlegung einer Sonderschule als Zentrum für Inklusiv- und Sonderpädagogik ist das Einvernehmen mit dem Schulerhalter herzustellen.
-(3) Landeslehrer, die an allgemein bildenden Schulen für Kinder mit sonderpädagogischem Förderbedarf zusätzlich eingesetzt werden, sind durch Zentren für Inklusiv- und Sonderpädagogik zu betreuen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40197639","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -587,19 +610,19 @@ Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörun
 (3) § 13 Abs. 2a und 3 ist anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40197643","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 33","id":"NOR40197672","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **§ 33. (Grundsatzbestimmung) Klassenschülerzahl**
 Die Klassenschülerzahl an der Polytechnischen Schule hat 25 als Richtwert zu betragen und soll 20 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters und des Landesschulrates zu entscheiden. Für Polytechnische Schulen, die einer Sonderschule angeschlossen sind, gelten die im § 27 genannten Klassenschülerzahlen entsprechend der Behinderungsart. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Schüler mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40138337","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 33a","id":"NOR40197644","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **5. Praxisschulen**
 **Organisation der Praxisschulen**
 § 33a. (1) In öffentliche Pädagogische Hochschulen als Praxisschulen eingegliederte Volksschulen, Hauptschulen oder Neue Mittelschulen sind Bundesschulen.
 (2) Neben den in Abs. 1 genannten Praxisschulen können mit Zustimmung des Schulerhalters auch andere öffentliche Schulen oder Schulen mit Öffentlichkeitsrecht als Praxisschulen herangezogen werden.
-(3) Für Praxisschulen gemäß Abs. 1 finden die für die betreffende Schulart geltenden Bestimmungen dieses Teiles mit der Maßgabe Anwendung, dass die näheren Festlegungen über den Aufbau, die Organisationsform, die Lehrer und die Klassenschülerzahl unter Bedachtnahme auf die landesgesetzlichen Bestimmungen desjenigen Bundeslandes, in dem die Pädagogische Hochschule ihren Sitz hat, sowie weiters unter Bedachtnahme auf die zusätzlichen Aufgaben der Praxisschulen gemäß § 23 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, durch den Rektor der Pädagogischen Hochschule zu treffen sind. Diese Festlegungen haben im Ziel- und Leistungsplan sowie im Ressourcenplan (§§ 30 und 31 des Hochschulgesetzes 2005) ihre Deckung zu finden und sind durch Anschlag in der Praxisschule kund zu machen.
+(3) Für Praxisschulen gemäß Abs. 1 finden die für die betreffende Schulart geltenden Bestimmungen dieses Teiles mit der Maßgabe Anwendung, dass die näheren Festlegungen über den Aufbau, die Organisationsform und die Lehrer unter Bedachtnahme auf die landesgesetzlichen Bestimmungen desjenigen Bundeslandes, in dem die Pädagogische Hochschule ihren Sitz hat, sowie weiters unter Bedachtnahme auf die zusätzlichen Aufgaben der Praxisschulen gemäß § 23 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, durch den Rektor der Pädagogischen Hochschule zu treffen sind. Diese Festlegungen haben im Ziel- und Leistungsplan sowie im Ressourcenplan (§§ 30 und 31 des Hochschulgesetzes 2005) ihre Deckung zu finden und sind durch Anschlag in der Praxisschule kund zu machen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40019372","since":"2001-07-13","amended_by":"BGBl. I Nr. 77/2001"} -->
@@ -648,12 +671,13 @@ Die Klassenschülerzahl an der Polytechnischen Schule hat 25 als Richtwert zu be
 (6) Das Werkschulheim umfasst eine fünfjährige Oberstufe, in der neben der höheren Allgemeinbildung eine Handwerksausbildung zu vermitteln ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40138338","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 39","id":"NOR40197646","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **§ 39. Lehrplan der allgemeinbildenden höheren Schulen**
 (1) In den Lehrplänen (§ 6) der im § 36 genannten Formen der allgemein bildenden höheren Schulen sind als Pflichtgegenstände vorzusehen:
 Religion, Deutsch, eine lebende Fremdsprache, Latein (im Gymnasium, in den anderen Formen alternativ zur weiteren lebenden Fremdsprache), eine weitere Fremdsprache, Geschichte und Sozialkunde, Geschichte und Politische Bildung, Geographie und Wirtschaftskunde, Mathematik, Biologie und Umweltkunde, Physik, Chemie, Psychologie und Philosophie, Informations- und Kommunikationstechnologie, Musikerziehung, Bildnerische Erziehung, Werken (alternativ Technisches Werken oder Textiles Werken) – ausgenommen am Oberstufenrealgymnasium, Bewegung und Sport, ferner die für die einzelnen Formen der allgemein bildenden höheren Schulen im Hinblick auf deren spezifische Bildungsinhalte (§ 36) erforderlichen Pflichtgegenstände. In den Lehrplänen aller Formen der Oberstufe sind weiters in der 6. bis 8. Klasse Wahlpflichtgegenstände als alternative Pflichtgegenstände in einem solchen Stundenausmaß vorzusehen, dass unter Einbeziehung der sonstigen Pflichtgegenstände das Gesamtstundenausmaß der Pflichtgegenstände in der Oberstufe für alle Schüler gleich ist. Die Wahlpflichtgegenstände dienen der Ergänzung, Erweiterung oder Vertiefung der im ersten Satz angeführten Pflichtgegenstände und der spezifischen Bildungsinhalte der einzelnen Formen der allgemein bildenden höheren Schulen (§ 36).
-(1a) Im Lehrplan (§ 6) der im § 36 Z 1 genannten Formen der allgemeinbildenden höheren Schulen ist überdies in allen Formen in der 3. und 4. Klasse die verbindliche Übung Berufsorientierung vorzusehen.
+(1a) Im Lehrplan (§ 6) der in § 36 Z 1 genannten Formen der allgemein bildenden höheren Schule sind überdies als verbindliche Übungen vorzusehen:
+Digitale Grundbildung sowie in der 3. und 4. Klasse Berufsorientierung.
 (2) Eine unterschiedliche Gestaltung der Lehrpläne der Unterstufe der allgemein bildenden höheren Schule und der Hauptschule oder der Neuen Mittelschule darf den Übertritt von Schülern der Hauptschule oder der Neuen Mittelschule in die allgemein bildende höhere Schule (§ 40 Abs. 2 bis 3a) nicht erschweren. § 16 Abs. 2 zweiter Satz und § 21b Abs. 2 zweiter Satz sind anzuwenden.
 (3) In der Unterstufe findet für Schüler mit sonderpädagogischem Förderbedarf der Lehrplan der allgemeinbildenden höheren Schule insoweit Anwendung, als erwartet werden kann, daß ohne Überforderung die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird; im übrigen findet der der Behinderung entsprechende Lehrplan der Sonderschule Anwendung. In der Unter- und Oberstufe hat die Schulbehörde erster Instanz für körperbehinderte und sinnesbehinderte Schüler, die nach Erfüllung der Aufnahmsvoraussetzungen im Sinne des § 40 in die allgemeinbildende höhere Schule aufgenommen werden, unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der allgemeinbildenden höheren Schule (§ 34 Abs. 1) Abweichungen vom Lehrplan festzulegen.
 (4) Die Lehrpläne der Sonderformen (§ 37) haben sich unter Bedachtnahme auf die besonderen Aufgaben dieser Schulen im wesentlichen nach den Lehrplänen der entsprechenden im § 36 genannten Formen zu richten, wobei das Angebot von Wahlpflichtgegenständen entfallen kann; bei Entfall von Wahlpflichtgegenständen können entsprechende Freigegenstände geführt werden.
@@ -692,14 +716,11 @@ Haben Aufnahmsbewerber einen Gegenstand, der in der angestrebten Klasse der allg
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40150855","since":"2017-09-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 43","id":"NOR40197647","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-**§ 43. Klassenschülerzahl.**
-(1) Die Klassenschülerzahl an der allgemein bildenden höheren Schule darf in der Unterstufe 25 und in der Oberstufe 30 nicht übersteigen und soll jeweils 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20 vH überschritten werden; darüber hat die zuständige Schulbehörde zu entscheiden. An Sonderformen für Berufstätige mit modularer Unterrichtsorganisation ist die Zahl der ein Modul besuchenden Studierenden unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit sowie auf die personellen und räumlichen Möglichkeiten durch den Schulleiter festzulegen, wobei für die Höchstzahl der Studierenden in einem Modul die Bestimmungen über die Klassenschülerhöchstzahl in der Oberstufe von Tagesformen gelten.
-(1a) Sofern in Klassen der allgemeinbildenden höheren Schulen ein integrativer Unterricht von Kindern mit und ohne sonderpädagogischem Förderbedarf erfolgt, sind im Durchschnitt (bezogen auf das Bundesland) mindestens fünf Schüler mit sonderpädagogischem Förderbedarf zu unterrichten. Bei der Feststellung der Klassenschülerzahl gemäß Abs. 1 zählt jedes Kind mit sonderpädagogischem Förderbedarf doppelt.
-(1b) Abs. 1 gilt in den Fällen der Teilnahme am Unterricht einzelner Unterrichtsgegenstände in einem anderen Semester gemäß den §§ 26b und 26c des Schulunterrichtsgesetzes mit der Maßgabe, dass sich die auf Klassen bezogenen Schülerzahlen auf die einzelnen Unterrichtsgegenstände einer Klasse beziehen und dass eine Überschreitung der Höchstzahl von 30 Schülern in einzelnen Unterrichtsgegenständen einer Klasse durch den Schulleiter festzulegen ist.
-(2) Für die Wahlpflichtgegenstände sind ab der 10. Schulstufe Schülergruppen zu bilden. Eine Schülergruppe darf nur geführt werden, wenn sich auf der betreffenden Schulstufe einer Schule mindestens 5 Schüler für den betreffenden Pflichtgegenstand angemeldet haben. Die Gesamtzahl der Schülergruppen an einer Schule darf die vierfache Anzahl der an dieser Schule geführten Klassen ab der 10. Schulstufe nicht übersteigen. Die Schülergruppen können klassenübergreifend geführt werden. Auf der 10. und 11. Schulstufe dürfen Schülergruppen nur insoweit gebildet werden, als gesichert ist, daß die Schüler der 12. Schulstufe das vorgeschriebene Gesamtstundenausmaß an Wahlpflichtgegenständen erfüllen können. Ferner ist darauf zu achten, daß für die Schüler entsprechend deren Interessen ein möglichst differenziertes Angebot an Wahlpflichtgegenständen besteht. Wenn ein Wahlpflichtgegenstand wegen Nichterreichens der Mindestschülerzahl an einer Schule nicht geführt werden kann, darf der betreffende Wahlpflichtgegenstand schulübergreifend bei einer Anmeldung von mindestens 5 Schülern geführt werden, sofern das Einvernehmen der beteiligten Schulleiter hergestellt ist; in diesem Fall darf die Gesamtzahl der Schülergruppen der Schulen, aus denen Schüler an diesem Wahlpflichtgegenstand teilnehmen, die sich aus dem dritten Satz dieses Absatzes ergebende Zahl an Schülergruppen nicht übersteigen. An Sonderformen für Berufstätige mit modularer Unterrichtsorganisation ist die Zahl der Studierenden einer Gruppe eines Wahlpflichtgegenstandes unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit sowie auf die personellen und räumlichen Möglichkeiten durch den Schulleiter festzulegen.
-(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. Nr. 323/1993)
+**Klassenschülerzahl**
+§ 43. (1) Die Klassenschülerzahl an der allgemein bildenden höheren Schule sowie an Sonderformen mit modularer Unterrichtsorganisation die Zahl der ein Modul besuchenden Studierenden sind vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
+(2) Für die Wahlpflichtgegenstände sind ab der 10. Schulstufe Schülergruppen zu bilden, die auch klassen-, schulstufen- oder schulübergreifend geführt werden können. Abs. 1 ist anzuwenden.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40074657","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
@@ -769,7 +790,7 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (3) Die Bestimmung des § 13 Abs. 3 findet Anwendung.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40197651","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 51","id":"NOR40197673","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **§ 51. (Grundsatzbestimmung) Klassenschülerzahl.**
 (1) Die Klassenschülerzahl an der Berufsschule darf 30 nicht übersteigen und soll 20 nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung der Verfachlichung oder zur Aufnahme der Berufsschulpflichtigen) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters und des Landesschulrates zu entscheiden.
@@ -777,13 +798,13 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 323/1993)
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40182166","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 52","id":"NOR40197652","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Abschnitt II.**
 **Berufsbildende mittlere Schulen.**
 **Allgemeine Bestimmungen.**
 **§ 52. Aufgabe der berufsbildenden mittleren Schulen.**
-(1) Die berufsbildenden mittleren Schulen haben die Aufgabe, den Schülern jenes fachliche grundlegende Wissen und Können zu vermitteln, das unmittelbar zur Ausübung eines Berufes auf gewerblichem, technischem, kunstgewerblichem, kaufmännischem oder hauswirtschaftlichem und sonstigem wirtschaftlichen oder sozialem Gebiet befähigt. Zugleich haben sie die erworbene Allgemeinbildung in einer der künftigen Berufstätigkeit des Schülers angemessenen Weise zu erweitern und zu vertiefen.
+(1) Die berufsbildenden mittleren Schulen haben die Aufgabe, den Schülern jenes fachliche grundlegende Wissen und Können zu vermitteln, das unmittelbar zur Ausübung eines Berufes auf gewerblichem, technischem, kunstgewerblichem, kaufmännischem oder hauswirtschaftlichem und sonstigem wirtschaftlichen oder sozialem oder pädagogischem Gebiet befähigt. Zugleich haben sie die erworbene Allgemeinbildung in einer der künftigen Berufstätigkeit des Schülers angemessenen Weise zu erweitern und zu vertiefen.
 (2) Zur Vorbereitung auf die Berufsreifeprüfung sind interessierte Schüler nach Möglichkeit durch Differenzierungsmaßnahmen im Unterricht und durch Freigegenstände zu fördern.
 (3) Unter Beachtung des Prinzips der sozialen Integration ist Schülern mit sonderpädagogischem Förderbedarf, die in eine einjährige Fachschule für wirtschaftliche Berufe gemäß § 62 Abs. 2 lit. a aufgenommen wurden, eine der Aufgabe der Sonderschule entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen des Schülers die Unterrichtsziele der einjährigen Fachschule für wirtschaftliche Berufe anzustreben sind.
 
@@ -797,7 +818,7 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (4) Zur Ermöglichung eines zeitweisen gemeinsamen Unterrichtes von Schülern ohne sonderpädagogischen Förderbedarf und Schülern mit sonderpädagogischem Förderbedarf können zeitweise Klassen der einjährigen Fachschule für wirtschaftliche Berufe und Sonderschulklassen gemeinsam geführt werden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12118463","since":"1987-09-01","amended_by":"BGBl. Nr. 335/1987"} -->
+<!-- {"label":"§ 54","id":"NOR40197653","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **§ 54. Arten der berufsbildenden mittleren Schulen.**
 (1) Berufsbildende mittlere Schulen sind:
@@ -805,7 +826,8 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 - b) Handelsschulen,
 - c) Fachschulen für wirtschaftliche Berufe,
 - d) Fachschulen für Sozialberufe,
-- e) Sonderformen der in a bis d genannten Arten.
+- e) Fachschulen für pädagogische Assistenzberufe,
+- f) Sonderformen der in lit. a bis e genannten Arten.
 (2) Berufsbildende mittlere Schulen können aus dem Grunde der fachlichen Zusammengehörigkeit berufsbildenden höheren Schulen eingegliedert werden.
 
 ## § 55
@@ -834,12 +856,10 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (3) Die Bestimmung des § 42 Abs. 3 ist anzuwenden. Darüber hinaus können in berufsbildenden mittleren Schulen bei Bedarf auf bestimmte Zeit Lehrbeauftragte bestellt werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet, allenfalls bestehende Dienstverhältnisse bleiben durch den Lehrauftrag unberührt.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40182171","since":"2017-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 57","id":"NOR40197654","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Klassenschülerzahl**
-§ 57. (1) Die Klassenschülerzahl an einer berufsbildenden mittleren Schule darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20 vH überschritten werden; darüber hat die zuständige Schulbehörde zu entscheiden. An Sonderformen mit modularer Unterrichtsorganisation ist die Zahl der ein Modul besuchenden Studierenden unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit sowie auf die personellen und räumlichen Möglichkeiten durch den Schulleiter festzulegen, wobei für die Höchstzahl der Studierenden in einem Modul die Bestimmungen des ersten und zweiten Satzes gelten.
-(2) Abs. 1 gilt in den Fällen der Teilnahme am Unterricht einzelner Unterrichtsgegenstände in einem anderen Semester gemäß den §§ 26b und 26c des Schulunterrichtsgesetzes mit der Maßgabe, dass sich die auf Klassen bezogenen Schülerzahlen auf die einzelnen Unterrichtsgegenstände einer Klasse beziehen und dass eine Überschreitung der Höchstzahl von 30 Schülern in einzelnen Unterrichtsgegenständen einer Klasse durch den Schulleiter festzulegen ist.
-(3) Sofern in Klassen der einjährigen Fachschule für wirtschaftliche Berufe ein integrativer Unterricht von Schülern mit sonderpädagogischem Förderbedarf und Schülern ohne sonderpädagogischen Förderbedarf erfolgt, zählt bei der Feststellung der Klassenschülerzahl gemäß Abs. 1 jeder Schüler mit sonderpädagogischem Förderbedarf doppelt.
+§ 57. Die Klassenschülerzahl an einer berufsbildenden mittleren Schule sowie an Sonderformen mit modularer Unterrichtsorganisation die Zahl der ein Modul besuchenden Studierenden sind vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12126518","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
@@ -926,8 +946,23 @@ Für die Aufnahme in die Sonderformen ist die Ablegung einer Aufnahmsprüfung ni
 **Sonderform der Fachschule für Sozialberufe**
 § 63a. Fachschulen für Sozialberufe können auch als Schulen für Berufstätige geführt werden, welche in Semester zu gliedern und in Modulen zu organisieren sind. Sie haben die Aufgabe, Personen, welche die 8. Schulstufe erfolgreich abgeschlossen haben und das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden sowie eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel der Fachschule für Sozialberufe zu führen. Für den Lehrplan sind die Bestimmungen des § 63 Abs. 4 anzuwenden.
 
+## § 63b
+<!-- {"label":"§ 63b","id":"NOR40197674","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+**Fachschulen für pädagogische Assistenzberufe**
+§ 63b. (1) Die Fachschulen für pädagogische Assistenzberufe umfassen einen dreijährigen Bildungsgang und dienen der Erwerbung (elementar)pädagogischer Fachkenntnisse sowie der Vermittlung jenes Berufswissens und jenes Berufskönnens, die für Assistenzaufgaben in (elementar)pädagogischen Bildungseinrichtungen erforderlich sind.
+(2) Die Aufnahme in eine Fachschule für pädagogische Assistenzberufe setzt die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht voraus. Es ist durch eine Eignungsprüfung festzustellen, ob die Aufnahmsbewerberin oder der Aufnahmsbewerber den Anforderungen der zu vermittelnden Berufsausbildung in pädagogischer und administrativer Hinsicht entspricht.
+(3) In den Lehrplänen (§ 6) der Fachschulen für pädagogische Assistenzberufe sind neben den im § 55a Abs. 1 genannten Pflichtgegenständen die im Hinblick auf die künftige Berufstätigkeit erforderlichen pädagogisch-geisteswissenschaftlichen, didaktischen, fachtheoretischen, musisch-kreativen, bewegungserziehlichen, praktischen, administrativen sowie rechts- und berufskundlichen Pflichtgegenstände sowie Praktika vorzusehen.
+(4) Die Ausbildung an den Fachschulen für pädagogische Assistenzberufe wird durch die Abschlussprüfung beendet.
+
+## § 63c
+<!-- {"label":"§ 63c","id":"NOR40197675","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+**Sonderform der Fachschule für pädagogische Assistenzberufe**
+§ 63c. Die Fachschulen für pädagogische Assistenzberufe können auch als Schulen für Berufstätige geführt werden, welche in Semester zu gliedern und in Modulen zu organisieren sind. Sie haben die Aufgabe, Personen, welche die 8. Schulstufe erfolgreich abgeschlossen haben und das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden sowie eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel der Fachschule für pädagogische Assistenzkräfte zu führen. Für den Lehrplan sind die Bestimmungen des § 63b Abs. 3 anzuwenden.
+
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12118475","since":"1993-09-01","amended_by":"BGBl. Nr. 323/1993"} -->
+<!-- {"label":"§ 64","id":"NOR40197655","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **§ 64. Berufsbildende mittlere Bundesschulen.**
 (1) Die öffentlichen berufsbildenden mittleren Schulen sind als „Berufsbildende mittlere Bundesschulen“ zu bezeichnen.
@@ -938,7 +973,9 @@ Bundeshandelsschule;
 Bundesfachschule für wirtschaftliche Berufe;
 Bundes-Meisterschule;
 Bundes-Bauhandwerkerschule;
-Bundes-Werkmeisterschule.
+Bundes-Werkmeisterschule;
+Bundesfachschule für Sozialberufe;
+Bundesfachschule für pädagogische Assistenzberufe.
 (3) Zur näheren Kennzeichnung einer der im Abs. 2 angeführten Schulen kann überdies die Fachrichtung, bei Bundesfachschulen für wirtschaftliche Berufe die im § 62 Abs. 2 genannte Schulart angeführt werden.
 (4) Bei berufsbildenden mittleren Bundesschulen für Berufstätige ist der im Abs. 2 angeführten Bezeichnung der Ausdruck „für Berufstätige“ anzufügen.
 
@@ -1008,11 +1045,10 @@ Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, 
 (3) Die Bestimmungen des § 42 Abs. 3 und des § 56 Abs. 3 finden Anwendung.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40150856","since":"2017-09-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 71","id":"NOR40197656","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Klassenschülerzahl**
-§ 71. (1) Die Klassenschülerzahl an einer berufsbildenden höheren Schule darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20 vH überschritten werden; darüber hat die zuständige Schulbehörde zu entscheiden. An Sonderformen mit modularer Unterrichtsorganisation ist die Zahl der ein Modul besuchenden Studierenden unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit sowie auf die personellen und räumlichen Möglichkeiten durch den Schulleiter festzulegen, wobei für die Höchstzahl der Studierenden in einem Modul die Bestimmungen des ersten und zweiten Satzes gelten.
-(2) Abs. 1 gilt in den Fällen der Teilnahme am Unterricht einzelner Unterrichtsgegenstände in einem anderen Semester gemäß den §§ 26b und 26c des Schulunterrichtsgesetzes mit der Maßgabe, dass sich die auf Klassen bezogenen Schülerzahlen auf die einzelnen Unterrichtsgegenstände einer Klasse beziehen und dass eine Überschreitung der Höchstzahl von 30 Schülern in einzelnen Unterrichtsgegenständen einer Klasse durch den Schulleiter festzulegen ist.
+§ 71. Die Klassenschülerzahl an einer berufsbildenden höheren Schule sowie an Sonderformen mit modularer Unterrichtsorganisation die Zahl der ein Modul besuchenden Studierenden sind vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12126530","since":"1997-09-01","amended_by":"BGBl. Nr. 766/1996"} -->
@@ -1211,7 +1247,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 § 130b. Schulversuche auf der Grundlage des § 7 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 138/2017 enden zu dem in der Bewilligung des Schulversuches vorgesehenen Zeitpunkt, spätestens jedoch mit Ablauf des 31. August 2025. § 7 Abs. 4 ist anzuwenden.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40203722","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 131","id":"NOR40203721","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1381,7 +1417,7 @@ Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2
 § 132. An zumindest dreijährigen mittleren und höheren Schulen können die Bestimmungen zur neuen Oberstufe (§§ 8a, 43, 57, 71, 100, 108) dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2012 in den Schuljahren 2013/14 bis 2016/17 im Wege von Schulversuchen probeweise angewendet werden. Auf solche Schulversuche findet § 7 mit der Maßgabe Anwendung, dass keine zahlenmäßige Beschränkung besteht.
 
 ## § 132a
-<!-- {"label":"§ 132a","id":"NOR40182192","since":"2016-07-12"} -->
+<!-- {"label":"§ 132a","id":"NOR12127785","since":"1998-09-01","amended_by":"BGBl. I Nr. 20/1998"} -->
 
 **Übergangsrecht betreffend die neue Oberstufe**
 § 132a. (1) Durch Verordnung der Schulleiterin oder des Schulleiters kann nach Anhörung des Schulgemeinschaftsausschusses einmalig festgelegt werden, dass abweichend von § 131 Abs. 25 Z 6 die die neue Oberstufe betreffenden Bestimmungen hinsichtlich der 10. Schulstufe erst mit 1. September 2018 oder 2019 und hinsichtlich der weiteren Schulstufen jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend in Kraft treten, wenn dies im Hinblick auf die erforderlichen pädagogischen und organisatorischen Maßnahmen zur Vorbereitung der Umsetzung der neuen Oberstufe an der betreffenden Schule dringend geboten erscheint. Die Verordnung ist von der Schulleiterin oder vom Schulleiter bis spätestens 1. Dezember 2016 zu erlassen, gemäß § 129 kundzumachen und unverzüglich der zuständigen Schulbehörde zur Kenntnis zu bringen.
