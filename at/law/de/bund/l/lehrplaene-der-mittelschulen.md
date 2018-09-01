@@ -39,6 +39,7 @@ language_status: "official"
 - 1. Anlage 1 Dritter und Sechster Teil tritt mit 1. September 2018 in Kraft;
 - 2. Anlage 1 Vierter Teil Z 1 und Z 2 hinsichtlich der Fußnote *9, Anlage 2 Vierter Teil Z 1, Anlage 3 Vierter Teil Z 1, Anlage 4 Vierter Teil Z 1 sowie Anlage 5 Vierter Teil Z 1 und Z 2 hinsichtlich der Fußnote *9 treten hinsichtlich der 1., 2. und 3. Klassen mit 1. September 2018 und hinsichtlich der 4. Klassen mit 1. September 2019 in Kraft;
 - 3. Anlage 1 Vierter Teil Z 2 hinsichtlich der Stundentafeln und der Fußnote *10, Anlage 2 Vierter Teil Z 2, Anlage 3 Vierter Teil Z 2, Anlage 4 Vierter Teil Z 2 sowie Anlage 5 Vierter Teil Z 2 hinsichtlich der Stundentafeln und der Fußnote *10 treten hinsichtlich der 1. und 2. Klassen mit 1. September 2018 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft.
+(6) Anlage 1, 2, 3 und 4, jeweils Vierter und Sechster Teil, in der Fassung der Verordnung BGBl. II Nr. 230/2018 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40140153","since":"2012-05-31"} -->
@@ -258,7 +259,7 @@ Kern- und Erweiterungsbereich sind sowohl inhaltlich als auch organisatorisch mi
 **3. Schulautonome Lehrplanbestimmungen**
 Der Lehrplan eröffnet besonders gekennzeichnete Freiräume, für deren Nutzung schulautonome Lehrplanbestimmungen erforderlich sind. Auszugehen ist von den spezifischen Bedarfs- und Problemsituationen in einzelnen Klassen oder an der gesamten Schule. Die Nutzung von Freiräumen im Rahmen der Schulautonomie soll sich nicht in isolierten Einzelmaßnahmen erschöpfen, sondern erfordert ein auch auf die Bedürfnisse der Schülerinnen und Schüler ausgerichtetes Gesamtkonzept. Dies ist in einer sachlich fundierten Auseinandersetzung, in die grundsätzlich alle am Schulleben Beteiligten einzubeziehen sind, unter Berücksichtigung der räumlichen, ausstattungsmäßigen und personellen Standortbedingungen sicherzustellen. Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
 Im Rahmen der Schulautonomie können Freigegenstände bzw. unverbindliche Übungen in Pflichtgegenstände umgewandelt werden. Soweit schulautonom Unterrichtsgegenstände eingeführt werden, die in diesem Lehrplan nicht enthalten sind, müssen die schulautonomen Lehrplanbestimmungen neben Lehrstoffumschreibungen auch Bildungs- und Lehraufgaben und didaktische Grundsätze enthalten.
-Wird schulautonom das Stundenausmaß für einen bestehenden Unterrichtsgegenstand im Vergleich zur subsidiären Stundentafel erhöht, sind jedenfalls die Lehrstoffe und gegebenenfalls die Bildungs- und Lehraufgabe sowie die Didaktischen Grundsätze entsprechend zu ergänzen.
+Wird schulautonom das Stundenausmaß für einen bestehenden Unterrichtsgegenstand im Vergleich zur subsidiären Stundentafel erhöht, sind jedenfalls die Lehrstoffe und gegebenenfalls die Bildungs- und Lehraufgabe sowie die Didaktischen Grundsätze entsprechend zu ergänzen. Das gilt nicht für die verbindliche Übung Digitale Grundbildung. Bei einer schulautonomen Erhöhung auf 3 oder auf 4 Wochenstunden ist nach den im Lehrplan enthaltenen schulautonomen Vertiefungslehrstoffen zu unterrichten.
 **Bei der Festlegung schulautonomer Lehrplanbestimmungen ist auf Folgendes zu achten:**
 - – Abstimmung der inhaltlichen Angebote und der angestrebten Kompetenzen und Aufgaben des allgemein bildenden Schulwesens und insbesondere mit dem Bildungsziel der allgemein bildenden höheren Schule
 - – Sicherstellung eines breit gefächerten Bildungsangebots, das die Vielfalt der Begabungen und Interessen berücksichtigt
@@ -376,10 +377,11 @@ An ganztägigen Schulformen hat die Angebotspalette insbesondere folgende Bereic
 | Physik | 3,5 – 10 |
 | Musikerziehung | 5 – 10 |
 | Bildnerische Erziehung | 5,5 – 12 |
-| Technisches und textiles Werken *4) | 5,5 – 12 |
+| Technisches und textiles Werken | 5,5 – 12 |
 | Bewegung und Sport | 13 – 19 |
 | Ernährung und Haushalt | 1 – 4 |
 | Verbindliche Übung Berufsorientierung | 0-1 | 0-1 | 1-2 | 1-2 | 2 – 4 *3) |
+| Verbindliche Übung Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-4*9) |
 | Sonstige verbindliche Übungen | 0-1 | 0-1 | 0-1 | 0-1 | 0 – 4 |
 | Gesamtwochenstundenzahl | 26-30 | 28-32 | 28-32 | 30-34 | 120 |
 **Freigegenstände und unverbindliche Übungen:**
@@ -387,7 +389,7 @@ Wie in Ziffer 2, wobei in Übereinstimmung mit dem Allgemeinen Bildungsziel zus�
 **Förderunterricht:**
 Wie in Ziffer 2.
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
-  - a) Pflichtgegenstände und verbindliche Übung bei Führung eines Schwerpunktes, der dem sprachlichen, humanistischen und geisteswissenschaftlichen Schwerpunktbereich zuzuordnen ist:
+  - a) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem sprachlichen, humanistischen und geisteswissenschaftlichen Schwerpunktbereich zuzuordnen ist:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 | Religion | 2 | 2 | 2 | 2 | 8 |
@@ -402,12 +404,13 @@ Wie in Ziffer 2.
 | Physik | - | 1 | 2 | 1 | 4 |
 | Musikerziehung | 2 | 2 | 1 | 1 | 6 |
 | Bildnerische Erziehung | 2 | 2 | 1 | 2 | 7 |
-| Technisches und textiles Werken *4) | 2 | 2 | 1 | 2 | 7 |
+| Technisches und textiles Werken | 2 | 2 | 1 | 2 | 7 |
 | Bewegung und Sport | 4 | 3 | 3 | 3 | 13 |
 | Ernährung und Haushalt | - | 1 | - | - | 1 |
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
+| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
 | Gesamtwochenstundenzahl | 28 | 30 | 30-31 | 31-32 | 120 |
-  - b) Pflichtgegenstände und verbindliche Übung bei Führung eines Schwerpunktes, der dem naturwissenschaftlichen und mathematischen Schwerpunktbereich zuzuordnen ist:
+  - b) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem naturwissenschaftlichen und mathematischen Schwerpunktbereich zuzuordnen ist:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 | Religion | 2 | 2 | 2 | 2 | 8 |
@@ -422,12 +425,13 @@ Wie in Ziffer 2.
 | Physik | - | 1 | 2 | 2 | 5 |
 | Musikerziehung | 2 | 2 | 1 | 1 | 6 |
 | Bildnerische Erziehung | 2 | 2 | 2 | 1 | 7 |
-| Technisches und textiles Werken *4) | 2 | 2 | 2 | 2 | 8 |
+| Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 |
 | Bewegung und Sport | 4 | 3 | 3 | 3 | 13 |
 | Ernährung und Haushalt | - | 1 | - | - | 1 |
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
+| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
 | Gesamtwochenstundenzahl | 28 | 30 | 30-31 | 31-32 | 120 |
-  - c) Pflichtgegenstände und verbindliche Übung bei Führung eines Schwerpunktes, der dem ökonomischen und lebenskundlichen (einschließlich praxisbezogenen) Schwerpunktbereich zuzuordnen ist:
+  - c) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem ökonomischen und lebenskundlichen (einschließlich praxisbezogenen) Schwerpunktbereich zuzuordnen ist:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 | Religion | 2 | 2 | 2 | 2 | 8 |
@@ -441,12 +445,13 @@ Wie in Ziffer 2.
 | Physik | - | 1 | 2 | 2 | 5 |
 | Musikerziehung | 2 | 2 | 1 | 1 | 6 |
 | Bildnerische Erziehung | 2 | 2 | 2 | 1 | 7 |
-| Technisches und textiles Werken *4) | 2 | 2 | 2 | 2 | 8 |
+| Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 |
 | Bewegung und Sport | 4 | 3 | 3 | 4 | 14 |
 | Ernährung und Haushalt | - | 1 | 2 | - | 3 |
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
+| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
 | Gesamtwochenstundenzahl | 28 | 30 | 30-31 | 31-32 | 120 |
-  - d) Pflichtgegenstände und verbindliche Übung bei Führung eines Schwerpunktes, der dem musisch-kreativen Schwerpunktbereich zuzuordnen ist:
+  - d) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem musisch-kreativen Schwerpunktbereich zuzuordnen ist:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 | Religion | 2 | 2 | 2 | 2 | 8 |
@@ -460,12 +465,13 @@ Wie in Ziffer 2.
 | Physik | - | 1 | 2 | 2 | 5 |
 | Musikerziehung | 2 | 2 | 2 | 2 | 8 |
 | Bildnerische Erziehung | 2 | 2 | 3 | 3 | 10 |
-| Technisches und textiles Werken *4) | 2 | 2 | 2 | 2 | 8 |
+| Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 |
 | Bewegung und Sport | 4 | 3 | 3 | 3 | 13 |
 | Ernährung und Haushalt | - | 1 | - | - | 1 |
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
+| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
 | Gesamtwochenstundenzahl | 28 | 30 | 30-31 | 31-32 | 120 |
-  - e) Pflichtgegenstände und verbindliche Übung ohne Führung eines Schwerpunktes:
+  - e) Pflichtgegenstände und verbindliche Übungen ohne Führung eines Schwerpunktes:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 | Religion | 2 | 2 | 2 | 2 | 8 |
@@ -479,10 +485,11 @@ Wie in Ziffer 2.
 | Physik | - | 1 | 2 | 2 | 5 |
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 |
-| Technisches und textiles Werken *4) | 2 | 2 | 2 | 2 | 8 |
+| Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 |
 | Bewegung und Sport | 4 | 3 | 3 | 4 | 14 |
 | Ernährung und Haushalt | - | 1 | - | - | 1 |
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
+| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
 | Gesamtwochenstundenzahl | 28 | 30 | 30-31 | 31-32 | 120 |
   - f) Freigegenstände und unverbindliche Übungen:
 Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Schüler eine Auswahl insbesondere aus dem naturwissenschaftlich-technischen, musisch-kreativen, sprachlichen, sportlichen und spielerisch-forschenden Bereich vorfinden. Auf die Schwerpunktsetzung ist jedenfalls Bedacht zu nehmen. Wird ein Unterrichtsgegenstand mit entsprechenden Anforderungen für besonders begabte, interessierte bzw. vorgebildete Schülerinnen und Schüler geführt, kann dies in einem entsprechenden Zusatz zur Gegenstandsbezeichnung ausgewiesen werden.
@@ -502,7 +509,7 @@ Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Sch�
 | Maschinschreiben | 2-8 |
 | Schach | 2-8 |
 | Spielmusik (Instrumentalmusik) | 2-8 |
-| Technisches Werken bzw. Textiles Werken | 2-8 |
+| Technisches und textiles Werken | 2-8 |
 | Verkehrserziehung | 2-8 |
 | Freigegenstand Fremdsprache | 6-12 |
 | Englisch |
@@ -525,16 +532,31 @@ Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt „För
 - *1) Bei Führung des Pflichtgegenstandes „Zweite lebende Fremdsprache“ sind mindestens sechs Wochenstunden über zwei Jahre vorzusehen und der Pflichtgegenstand „Lebende Fremdsprache“ ist als „Erste lebende Fremdsprache“ zu bezeichnen.
 - *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil.
 - *3) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
-- *4) Eine abwechselnde Führung der Gegenstandsteile „technisches Werken“ und „textiles Werken“ ist bei Bedarf möglich. Dabei ist darauf zu achten, dass innerhalb eines Schuljahres beide Gegenstandsteile gleich stark vertreten sind.
+(Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 - *5) Anstelle der Zweiten lebenden Fremdsprache kann auch eine Volksgruppensprache gewählt werden.
 - *6) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4 Klasse integriert in den Unterricht von Pflichtgegenständen.
 - *7) Es ist sowohl die ganzjährige als auch eine kürzere, auf aktuelle Anlässe reagierende, kursmäßige, allenfalls geblockte Führung möglich.
 - *8) Für Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch
+- *9) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+- *10) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
 i) Bemerkungen zu den Stundentafeln:
 - 1) Unterrichtsgegenstände mit weniger als 2 Wochenstunden können in größeren Einheiten geblockt geführt werden.
 - 2) Für Schülerinnen und Schüler, die die allgemeine Schulpflicht in der 2. oder 3. Klasse vollenden, kann in der 1. und 2. Klasse bzw. in der 2. Klasse ein bestimmtes Angebot an zusätzlichen Freigegenständen vorgesehen werden (z. B. Ernährung und Haushalt, Berufsorientierung).
 - 3) Für außerordentliche Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch kann zum Erwerb der Unterrichtssprache zusätzlich zum Förderunterrichtsangebot ein besonderer Förderunterricht im Ausmaß von bis zu zwölf Wochenstunden angeboten werden, der bei besonderen Lernproblemen bis auf achtzehn Wochenstunden erweitert werden kann. Dieser Förderunterricht kann sowohl parallel zum Unterricht in den Pflichtgegenständen als auch mit diesem gemeinsam geführt werden. Sofern die Organisation des besonderen Förderunterrichts nur zusätzlich zum Unterricht in den Pflichtgegenständen möglich ist, ist – allenfalls auch durch entsprechende Kürzungen in anderen Unterrichtsgegenständen – dafür Sorge zu tragen, dass die zusätzliche Belastung höchstens sechs Wochenstunden beträgt. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichts zulässig.
 - 4) Für ordentliche Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch kann zusätzlich zum Förderunterrichtsangebot ein besonderer Förderunterricht im Ausmaß von bis zu sechs Wochenstunden angeboten werden. Dieser Förderunterricht kann sowohl parallel zum Unterricht in den Pflichtgegenständen als auch mit diesem gemeinsam geführt werden. Bei Bedarf ist eine ganzjährige Führung dieses Förderunterrichts zulässig. Sofern dieser Unterricht mehr als zwei Wochenstunden umfasst, kann für die teilnehmenden Schülerinnen und Schüler die Gesamtwochenstundenanzahl der Pflichtgegenstände um bis zu drei Wochenstunden gekürzt werden.
+- 3. Stundentafel der Deutschförderklassen
+Pflichtgegenstände und verbindliche Übungen
+| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester |
+| Deutsch in der Deutschförderklasse | 20 |
+| Religion | 2 |
+| Weitere Pflichtgegenstände und verbindliche Übungen*1) | x*2) |
+| Gesamtwochenstundenzahl | x*3) |
+Freigegenstände und unverbindliche Übungen:
+Wie Stundentafel der Neuen Mittelschule (Ziffer 2 Abschnitt f)
+___________________________
+*1) Wie Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen der Stundentafeln der Neuen Mittelschule entsprechend dem jeweiligen Schwerpunkt; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+*2) Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe des jeweiligen Schwerpunkts gemäß der Stundentafel der Neuen Mittelschule.
 **FÜNFTER TEIL**
 **LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 **(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)**
@@ -2014,196 +2036,302 @@ Aufgabenstellungen zunehmend durch die eigenständige Wahl der Technik und der G
 **Erweiterungsbereich:**
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt „Kern- und Erweiterungsbereich“ im dritten Teil).
 **TECHNISCHES UND TEXTILES WERKEN**
-Der Unterrichtsgegenstand Technisches und textiles Werken setzt sich aus zwei Teilen zusammen. Diese können – unter Berücksichtigung der Qualifikation der eingesetzten Lehrkräfte – im gleichmäßigen Wechsel innerhalb eines Schuljahres geführt werden. Eigentliches Ziel ist es allerdings, technisches und textiles Werken miteinander verbunden zu unterrichten, unter Einbeziehung von projektorientiertem, fächerübergreifendem Unterricht, offenen Lernformen u.Ä. Diese Unterrichtsformen bieten die Möglichkeit, technisches und textiles Werken nicht als Gegensatz aufzufassen, sondern die Inhalte aufeinander abzustimmen, Schnittpunkte von technischem und textilem Werken zu nützen, um Neues zu entwickeln. Durch die Verbindung von technischem und textilem Werken mit einer entsprechenden Gewichtung der Lehrplaninhalte können in Abstimmung mit anderen Gegenständen innovative Zugänge entstehen.
-Die Verknüpfung der beiden Teile ermöglicht auch, dass sogenannte männliche und weibliche Tätigkeiten gleichermaßen Platz finden und ein Diskurs über geschlechterstereotype Zuweisungen sowie Chancen und Möglichkeiten, diese aufzubrechen, geführt werden kann. Eine – allerdings nur kurzzeitige! – Einrichtung von geschlechtshomogenen Gruppen kann Raum schaffen, um an einem veränderten Rollenbild zu arbeiten und um die Schwellenangst vor geschlechtsuntypischen Tätigkeiten abzubauen.
-Damit eröffnen sich für Burschen und Mädchen neue Chancen: die gleichwertige technische und gestalterische Kompetenzentwicklung für beide Geschlechter und damit auch eine Erweiterung der beruflichen Perspektiven. Berufsorientierung hat einen hohen Stellenwert in der Neuen Mittelschule, und dem Werkunterricht fällt hier eine zentrale Rolle zu. Werken kann durch das Aufbrechen der Trennung von textilem und technischem Werken, durch Zusammenarbeit mit Betrieben, durch Vermittlung von Arbeitsprozessen usw. einen verstärkten Bezug zur Arbeitswelt herstellen und auch einen Beitrag zum Abbau der segregierten Ausbildungs- und Berufswahl leisten.
-Teil „Technisches Werken“
 **Bildungs- und Lehraufgabe:**
-Durch die Auseinandersetzung mit den Sachbereichen „Gebaute Umwelt“, „Technik“ und „Produktgestaltung/Design“ sollen die Schülerinnen und Schüler befähigt werden, das Leben in einer hochtechnisierten Welt in ökologischer, ökonomischer und sozialer Hinsicht zu bewältigen. Dazu soll Technisches Werken durch entdeckendes, problemlösendes und handelndes Lernen beitragen. Dabei sind neben der Schwerpunktsetzung auf technische Aspekte auch Elemente des textilen Bereiches zu beachten.
-**Entwicklung und Anwendung von Strategien zum Erkennen und Lösen von technischen und gestalterischen Problemen:**
-Einsichten gewinnen in Zusammenhänge von Ursache und Wirkung bei technischen Sachverhalten; Förderung von Kreativität und Innovationsfähigkeit durch systematisches und divergierendes Denken; eigenständige Durchführung von Problemlösungs- und Gestaltungsprozessen; ökonomisches Organisieren von Herstellungsprozessen.
-**Entwicklung von Fähigkeiten und Fertigkeiten durch die Umsetzung kognitiver Lernprozesse in Produkte und Ergebnisse:**
-Fähigkeiten und Begabungen entwickeln zur Lebens- und Freizeitgestaltung; Sicherheitsbewusstsein aufbauen und werkgerechten Einsatz von Maschinen und Werkzeugen kennen lernen; genaue und materialgerechte Verarbeitung von Werkstoffen nach funktionalen und gestalterischen Kriterien; Einblicke in die Berufs- und Arbeitswelt als wichtigen Beitrag zur Berufsorientierung gewinnen.
-**Entwicklung von Kompetenzen durch Sammeln von Erfahrungen aus der praktischen Arbeit:**
-Steigerung der Sensibilität durch sinnliches Erleben beim Verarbeiten verschiedener Werkstoffe; Entwicklung von Zielstrebigkeit und Konsequenz beim Lösen gestellter Aufgaben; Entwicklung von kritischer Selbsteinschätzung, Frustrationstoleranz und Kritikfähigkeit als Grundlage für Entscheidungsfindungen; Erwerb von Urteilsvermögen und Qualitätsbewusstsein bei der Bewertung von Produkten.
-**Ermöglichen von sozialen Erfahrungen und Hinführen zu verantwortungsvollem Handeln für eine menschengerechte Umweltgestaltung:**
-Kooperationsbereitschaft und Teamfähigkeit bei Planungs- und Herstellungsprozessen aufbauen; Mitgestaltung des gemeinschaftlichen Lebensraumes; Gesundheitsaspekte bei der Auswahl von Materialien und Technologien bei baubiologischen und ökologischen Überlegungen berücksichtigen.
-**Beitrag zu den Aufgabenbereichen der Schule:**
-- – Durch die Abschätzung der Technikfolgen entsteht moralische und ethische Kompetenz für die Auswirkungen menschlichen Tuns.
-- – Verantwortungsbewusster Umgang mit den begrenzten Ressourcen der Erde.
+Im Fach Technisches und textiles Werken eröffnet die Förderung der Selbstständigkeit und Selbsttätigkeit ein Entwicklungs- und Bewährungsfeld für Eigeninitiative und Innovationsbereitschaft von Schülerinnen und Schülern.
+Die Lernenden werden befähigt, ihr Leben in einer technisierten und sich rasch wandelnden Alltags, Berufs- und Wirtschaftswelt kompetent, selbstbewusst, selbstständig und in ökologischer, ökonomischer und sozio-kultureller Hinsicht verantwortungsvoll in die Hand zu nehmen. Damit besitzt das Fach Technisches und textiles Werken große Relevanz für die momentanen und zukünftigen Erlebniswirklichkeiten und Lebensrealitäten, sowie für die zukünftige Berufs- und Arbeitswelt sowie Berufs- und Bildungswegorientierung von Schülerinnen und Schülern.
+Sie finden in diesem Fach vielfältige Zugänge zu unterschiedlichen Materialien, Werkzeugen, Maschinen, Verfahren und Gestaltungsmöglichkeiten. Dadurch können sie ihre individuellen Fähigkeiten, Fertigkeiten und Kompetenzen frei von stereotypen geschlechtsspezifischen Zuschreibungen entwickeln.
+Der experimentierende Prozess und die Herstellung von funktionalen Produkten stehen im Mittelpunkt des Faches. Gerade durch das Experimentieren wird eine Vielzahl an Lernerfahrungen möglich, die das Suchen und Finden von kreativen und innovativen Lösungswegen unterstützen.
+Schülerinnen und Schüler erlangen ein Bewusstsein von der Gestaltung der Welt der Dinge, nehmen dieser gegenüber eine forschende und kritische Haltung ein und loten das Verhältnis zwischen Menschen und Dingen aus. Sie erkennen, erproben und verstehen in Designprozessen, inwieweit der Mensch Materialien, Gegenstände, technische Hilfsmittel und Räume prägt und umgekehrt.
+Die Herstellung von Produkten entspricht dem menschlichen Bedürfnis, selbst Dinge zu schaffen sowie sich selbsttätig und aktiv gestaltend zu erleben. Dadurch werden Sinnzusammenhänge zwischen der Auswahl der Materialien, deren Ursprung, deren Be- und Verarbeitung und Verwendung deutlich. Eine wertschätzende Haltung in Bezug auf das selbst Geschaffene wird entwickelt und das Bewusstsein für Nachhaltigkeit geschärft.
+Mit den Inhalten aus den drei Bereichen TECHNIK, KÖRPER und RAUM werden durch forschendes, entdeckendes und problemlösendes Lernen und Arbeiten Kompetenzen in den Bereichen ENTWICKLUNG, HERSTELLUNG und REFLEXION ausgebildet.
+Durch den vom praktischen Handeln ausgehenden Zugang zu Kenntnissen, Wissen und Kompetenzen muss das Fach Technisches und textiles Werken als Trägerfach im Bildungskanon gesehen werden.
+**Beiträge zu den Aufgabenbereichen der Schule:**
+Technisches und textiles Werken steht durch die Ausrichtung an praktischem Tun sowie durch ästhetisch-forschendes Selbsterfinden in einem ganz wesentlichen Zusammenhang zu den unterschiedlichen Aufgabenbereichen der Schule.
+Der Kompetenzerwerb anhand prozessorientierter Aufgabenstellungen ermöglicht Schülerinnen und Schülern, sich theoretische Lehrinhalte auch anderer Pflichtfächer konkret handelnd zu erschließen, diese auf zusätzlichen Ebenen einzuordnen, Muster zu erkennen, Inhalte zu vernetzen und auf andere Anwendungsfelder zu übertragen sowie einen ganzheitlichen Blick auf die Welt zu entwickeln. Parallel in verschiedenen Fächern oder auch zeitversetzt behandelte Inhalte werden hier durch direktes Tun und Einüben auf einer greifbaren Ebene anschaulich.
+Durch eine gestalterisch/ästhetisch-forschende Haltung werden auch auf einer allgemeinen Ebene Handlungs-, Sozial- und Methodenkompetenzen geschult.
 **Beiträge zu den Bildungsbereichen:**
-**Sprache und Kommunikation:**
-Aneignung entsprechender Fachterminologie und Förderung der Kommunikationsfähigkeit bei der Analyse von Werkstücken.
-**Mensch und Gesellschaft:**
-Förderung der Teamfähigkeit, Berufsorientierung, Entwicklung von Kompetenz und Verantwortung für die Gestaltung des Lebensraums durch modellhaftes Lösen von gestalterischen und technischen Aufgaben, Förderung von Toleranz und gegenseitiger Achtung durch interkulturelle Werkbetrachtung.
-**Natur und Technik:**
-Förderung systematischen Denkens durch die Entwicklung von Problemlösungsstrategien, Umsetzung und Erprobung von theoretischen Lösungen in der Realität, Auseinandersetzung mit naturwissenschaftlichen Inhalten und Methoden, Nutzung zeitgemäßer Technologien.
-**Kreativität und Gestaltung:**
-Förderung von Kreativität und gestalterischen Fähigkeiten durch individuelle Ausdrucksmöglichkeiten und innovative Problemlösungen, Entwicklung des Darstellungsvermögens durch die systematische Auseinandersetzung mit Entwurf und Planung von Objekten.
-**Gesundheit und Bewegung:**
-Entwicklung von Gesundheits- und Sicherheitsbewusstsein beim Einsatz von Werkzeugen, Werkstoffen und Technologien, Ausbau der Feinmotorik.
+Lernen in Technischem und textilem Werken findet primär auf der praktischen Ebene statt. Die nachfolgenden Ausführungen zeigen, welche bedeutende Rolle diese praktischen Erfahrungen und die dadurch entwickelten Kompetenzen der Schülerinnen und Schüler im Fächerkanon der Allgemeinbildung spielen.
+Natur und Technik:
+Durch das Lösen von Aufgabenstellungen und deren praktische Umsetzung werden Denkprozesse vor allem im Kontext naturwissenschaftlich-technischer Fachbereiche gefördert.
+Technische, ökonomische und ökologische Bedingungen finden bei der Auswahl der Materialien bis hin zum Re- und Upcycling Berücksichtigung. Das Bewusstsein über die Auswirkungen technischer Systeme auf Mensch und Natur wird über Themenstellungen und Fachinhalte entwickelt und legt die Basis für eine Technikfolgeabschätzung.
+Zudem werden Möglichkeiten zur persönlichen Entfaltung und zu persönlichen Erfahrungen gegeben, um in Folge auch die Nutzung eines breiten Spektrums beruflicher Chancen zu ermöglichen.
+Mathematik und Geometrisch Zeichnen:
+Schülerinnen und Schüler üben das Konstruieren von Rissen mit Bleistift und Lineal bzw. Geodreieck und Zirkel. Sie konstruieren geometrische Formen, berechnen Abstände, stellen Größenverhältnisse her, lernen Materialstärken zu berücksichtigen und sammeln Erfahrungen mit der Erstellung von Schnittmustern, Netzen, Netzplänen, Fließbildern oder dem Lesen von Explosionszeichnungen.
+Das Lesen von Plänen, der Umgang mit Codierungen und Plansymbolen spielt ebenso eine Rolle wie die Planung von Arbeitsprozessen, die die Erstellung von Materiallisten, Berechnungen zu Materialverbrauch und Kostenrechnungen beinhalten.
+Physik:
+Die Anwendung physikalischer Grundgesetze beginnt schon bei der Verwendung von Werkzeugen und Maschinen, setzt sich aber auch in der Verwendung physikalischer Grundprinzipien in der Erarbeitung exemplarischer Inhalte wie auch bei der Erkundung unterschiedlicher Materialeigenschaften fort. So wird z. B. in Bezug auf die Elastizität von Materialien, Statik, Strömungstechnik, Elektronik und vieles mehr experimentiert.
+Informatik:
+Digitale Kompetenzen werden im Rahmen der Planung und Durchführung entwickelt. Durch den Einsatz digital ansteuerbarer Maschinen können 3D-Druck, Laser Cut, Robotik, Stickmaschinen sowie digitale Musterbildung und die digitale Weiterverarbeitung von Entwürfen in den Unterricht einbezogen werden.
+Biologie und Umweltkunde:
+Schülerinnen und Schüler sammeln Erfahrungen mit den Materialeigenschaften natürlicher Rohstoffe wie zum Beispiel Holz, Wolle, Pflanzenfasern und Mineralien. Sie bekommen einen Bezug zu Lebensräumen von Pflanzen, Tieren und Menschen sowie der Gewinnung von Rohstoffen. Nachhaltigkeit und die Bedeutung natürlicher Ressourcen nehmen dabei einen wesentlichen Platz im Lernen ein. So können z. B. Aufgabenstellungen aus dem Bereich der Bionik im Rahmen der Produktentwicklung den Blick auf Funktionsaspekte in der Tier- und Pflanzenwelt schärfen
+Chemie:
+Schülerinnen und Schüler kommen direkt in Berührung mit Kunststoffen oder High Tech Textilien, deren Materialeigenschaften und Bearbeitbarkeit sowie deren Einsatz in handelsüblichen Produkten. Sie lernen mit Veredelungsmitteln wie chemischen Farben, Pigmenten, Binde- und Lösungsmitteln, Lasuren, Lacken und anderen Schutzanstrichen umzugehen.
+Geografie und Wirtschaftskunde:
+Ökologie und Ökonomie, Globalisierung am Beispiel von Mode- und Textilproduktion oder die Gewinnung und Herstellung verwendeter Materialien, die Berücksichtigung regionaler und kultureller Gegebenheiten, Stadt- und Ortsentwicklung können im Rahmen von Aufgabenstellungen behandelt werden.
+Mensch und Gesellschaft:
+Kompetenz und Verantwortung für die am Prinzip der Nachhaltigkeit orientierte Gestaltung von Lebensräumen werden durch modellhaftes Lösen von gestalterischen und technischen Aufgaben entwickelt. Die kritisch-konstruktive Betrachtung eigener und fremder Artefakte fördert gegenseitige Achtung, Kritikfähigkeit und Teamfähigkeit. In Hinblick auf unterschiedliche Begabungen im Sinne der Inklusion wird Hilfestellung gegeben, sowie Rücksicht genommen.
+Historische und gegenwärtige Kulturtechniken werden ebenso erforscht wie die Komplexität wirtschaftlicher Zusammenhänge. Dadurch werden die Lernenden zur Arbeits- und Wirtschaftswelt auch im Sinne der Berufsorientierung hingeführt.
+Geschichte, Sozialkunde und politische Bildung:
+Mode, Design, Architektur, Kunst- und Kulturtechniken, Handwerk und Technik werden in historische Kontexte und Traditionen gestellt, um deren Bedeutungsebenen für die Gegenwart und Zukunft zu erschließen. Im Bereich Moden können Bekleidungscodes ebenso thematisiert und bearbeitet werden wie deren Formen und Funktionen. Darüber hinaus werden Moden und Styles und ihre identitätsstiftende Wirkung für die Gesellschaft erörtert.
+Berufsorientierung:
+Einblicke in die Berufs- und Arbeitswelt werden geboten, der Zugang von Mädchen und Burschen zu allen Berufsfeldern gefördert und berufsnahe Informationen über die Vorgänge in Betrieben und Ausbildungseinrichtungen sowie eine Reflexion der Berufs- und Bildungswahlentscheidung gegeben. (z. B. Berufspraktische Tage, Betriebsbesichtigungen, Kooperationen mit Firmen und Institutionen, Arbeitshaltung, Arbeitsplatz und Arbeitsabläufe).
+Kreativität und Gestaltung:
+Die Auseinandersetzung mit Ideen, Entwürfen und Planungen führt zur Weiterentwicklung des Darstellungsvermögens und der Ausdrucksmöglichkeiten. Designprozesse fördern Kreativität und Innovation. Das Erkennen von individuellen Interessen und die Förderung der Experimentierfreude tragen zur persönlichen Bildung bei.
+Bildnerische Erziehung:
+Der Einsatz von Zeichnungen bis hin zur digitalen Visualisierung für Entwürfe, Skizzen, Pläne, unterschiedliche Risse, perspektivische Ansichten ist zur Kommunikation von Planungsschritten unabdingbar. Gestaltungsaspekte werden für die Erarbeitung von Werkstücken angewendet. Schülerinnen und Schüler loten in Technischem und textilem Werken die ästhetischen, visuellen und haptischen Botschaften von Produkten als Medium der nonverbalen Kommunikation aus.
+Sprache und Kommunikation:
+Schülerinnen und Schüler eignen sich Fachvokabular und eine adäquate Fachsprache an, um praktische Arbeitsprozesse, technische Abläufe, technologische Zusammenhänge und deren Ergebnisse kommunizieren zu können. Dies bildet einen wesentlichen Beitrag zum allgemeinen Spracherwerb.
+Gesundheit und Bewegung:
+Der handlungsorientierte Unterricht bildet im Umgang mit unterschiedlichen Werkstoffen, Werkzeugen und Verfahren eine differenzierte Feinmotorik sowie Gesundheit und Sicherheitsbewusstsein aus. Die Einhaltung von standortspezifischen Werkraumordnungen und die Ordnung am Arbeitsplatz fördern längerfristig das Bewusstsein für Unfallverhütung.
 **Didaktische Grundsätze:**
-Werken soll ein kreativer Prozess sein, in dem die Eigenständigkeit bei der Entwicklung von Problemlösungsstrategien gefördert wird.
-Bei der Auswahl und Vermittlung der Inhalte ist auf den Motivationscharakter und auch auf den unmittelbaren Lebensraum der Schülerinnen und Schüler bedacht zu nehmen. Wichtigstes Ziel der Unterrichtsarbeit ist wegen seines starken Motivationscharakters das Herstellen eines konkreten Produkts.
-Bei der Planung des Unterrichts ist sicherzustellen, dass alle Lehrplanbereiche ausreichend berücksichtigt werden, wobei auch Querverbindungen zwischen den verschiedenen Bereichen und zu anderen Unterrichtsgegenständen anzustreben sind. Schwerpunktsetzungen durch spezielle Neigungen und Fähigkeiten der Lehrkraft, situative Gegebenheiten und das Aufgreifen aktueller Anlässe sind möglich.
-Die Planung soll die Anfertigung von altersgemäßen Entwürfen, Skizzen, Werkzeichnungen, gegebenenfalls auch die Herstellung von Modellen, die Auswahl der Materialien, die Planung von Fertigung und Prozessabläufen umfassen. Zur Unterstützung der Planung, Darstellung und Herstellung von Werkstücken sollen zeitgemäße Technologien und Medien eingesetzt werden.
-Einsichten in Zusammenhänge können gelegentlich durch experimentierendes und prozesshaftes Erarbeiten geeigneter Lehrplaninhalte gewonnen werden, wobei in diesem Fall keine fertigen Endprodukte erzielt werden müssen. Ergebnisse von solchen Auseinandersetzungen sollen in geeigneter Form dargestellt oder präsentiert werden, um zur Festigung des Gelernten beizutragen.
-Die kritische Reflexion von Lösungen und allfällige Korrekturen sind wichtige Bestandteile von Herstellungsprozessen und dienen zur Festigung des Gelernten.
-Exkursionen und Lehrausgänge stellen wesentliche Ergänzungen des Unterrichts dar, offene Unterrichtsformen sind unverzichtbar.
-Bei der Entwicklung von Werkstücken soll durch Material-, Form- und Farbauswahl Gestaltungsabsicht angestrebt werden und im Endprodukt erkennbar sein. Die geforderte Eigenständigkeit bei der Problemlösung schließt die Verwendung von fertigen Bausätzen und rezeptartigen Anleitungen weitgehend aus.
-Bei der Herstellung der Werkstücke sollen die Schülerinnen und Schüler handwerkliche Grundfertigkeiten erlernen und anwenden können. In der 1. und 2. Klasse sollen die Grundbegriffe der Material- und Werkzeugkunde, in der 3. und 4. Klasse darüber hinaus spezielle Anwendungsmöglichkeiten erarbeitet werden.
-Maschinen, Geräte und Materialien sind in den Werkräumen so zu verwenden bzw. aufzustellen, dass eine Gefährdung oder Beeinträchtigung der Gesundheit nach menschlichem Ermessen ausgeschlossen ist. Individuelle Voraussetzungen und der Entwicklungsstand von einzelnen Schülerinnen und Schülern sind zu berücksichtigen.
-Folgende Werkzeuge und Maschinen dürfen von Schülerinnen und Schülern in keinem Fall benützt werden: Kreissägen, Hobelmaschinen, Fräsmaschinen, Winkelschleifer.
-Auf die Gefahren beim Arbeiten mit elektrischem Strom und auf Maßnahmen zur Unfallverhütung ist jedenfalls und eindringlich hinzuweisen. Werkstücke dürfen nur mit maximal 24 Volt Stromspannung betrieben werden.
-Das praktische Arbeiten der Schülerinnen und Schüler als zentrales Anliegen der Werkerziehung und die komplexe Auseinandersetzung mit den Inhalten erfordern ein hohes Maß an Flexibilität bei der Unterrichtsplanung über größere Zeiträume.
-Für den praxisorientierten Unterricht empfiehlt sich die Nutzung von geeigneten Sonderunterrichtsräumen mit entsprechender Ausstattung.
+Nahtstellen:
+Der Unterricht in Technischem und textilem Werken in der Sekundarstufe baut auf den in der Primarstufe erworbenen Erfahrungen und Kompetenzen auf.
+Weiterführende Schulen und Lehrausbildungen müssen verlässlich auf die Fähigkeiten, Fertigkeiten und Kompetenzen, die bis zur 4. Klasse im Fach Technisches und textiles Werken erworben worden sind, aufbauen können.
+Praktische Arbeit:
+Die Übertragung von Gedanken in Materie sowie die Arbeit am Material sind die Herzstücke des Faches Technisches und textiles Werken. Erfinden, Konstruieren und Gestalten bilden die Basis von Designprozessen. Design versteht sich hier als vernetzte Entwicklung und geht über die rein äußerliche Form- und Farbgestaltung eines Endprodukts hinaus.
+In der Umsetzung von prozessorientierten Aufgabenstellungen werden handwerkliche Grundfertigkeiten erworben, geübt und Handlungskompetenzen entwickelt.
+Motivation, Sinnlichkeit und die Freude am Tun gehören dabei zu den essentiellen Grunderfahrungen.
+Um dies zu ermöglichen bedarf es vor allem auch der kompetenten Vermittlung von fachgerechtem Werkstoff-, Werkzeug- und Maschineneinsatz sowie von den entsprechenden Verfahrenstechniken durch die Lehrenden.
+Anhand der Aufgabenstellungen lernen Schülerinnen und Schüler die Eigenschaften von Werkstoffen kennen und damit in Verbindung stehend die Anwendungsmöglichkeiten von Werkzeugen und Maschinen, die für die Umsetzung unterschiedlicher Verfahren benötigt werden.
+Bei der Auswahl der Werkstoffe sind sowohl die Eignung für den Designprozess als auch Körperkraft, Alter und inklusionsspezifische Anforderungen der Lernenden zu berücksichtigen. In jedem Jahrgang müssen verschiedene Werkstoffe, Werkzeuge, Maschinen und Verfahren zum Einsatz kommen.
+Werkstoffe:
+Zum Beispiel: Papier, Karton, Holz, Metall, Kunststoff, keramische Massen, Textilien, Stein, Gips, Baustoffe, industrielle Halbzeuge
+Werkzeuge, Geräte, Maschinen:
+Verwendung werkstoffspezifischer Werkzeuge und Geräte
+Geräte und Maschinen zur Bearbeitung der unterschiedlichen Werkstoffe
+Zum Beispiel: Bohrmaschinen, Nähmaschine, Dekupiersäge, Hartschaumstoffschneider, Lötkolben, Heißluftföhn, Overlockmaschine, Bügeleisen, Biegevorrichtungen für thermoplastische Materialien, Lasercutter, 3D-Drucker, Schneideplotter
+Verfahren:
+Messen
+Urformen: z. B. gießen, modellieren
+Trennen: z. B. schneiden, sägen, bohren, feilen, schleifen, raspeln, schnitzen, reißen, Laser Cut
+Verbinden: z. B. kleben, nieten, schrauben, nageln, löten, nähen, weben, stricken, häkeln, knoten, filzen, flechten, schmelzen, applizieren, sticken
+Umformen: z. B. nähen, biegen, thermoplastisch verformen, füllen, dehnen, bügeln
+Oberflächen gestalten: z. B. batiken, lasieren, drucken, glasieren, beschichten, färben, falten, einbrennen
+Materialeigenschaften ändern: z. B. brennen, glühen, härten, belichten, magnetisieren
+Die Neugier der Schülerinnen und Schüler beim Entdecken von Materialien und deren Eigenschaften, beim Verwenden von Werkzeugen und Maschinen sowie beim Einsetzen unterschiedlicher Verfahren sollte genützt werden und erhalten bleiben, da diese für die Entwicklung von Selbstvertrauen, Selbstständigkeit und Selbstsicherheit innerhalb von Designprozessen notwendig ist.
+Die praktische Arbeit soll insgesamt die sensomotorische, kognitive und affektive Dimension des Lernens ansprechen.
+Für die Umsetzung von Produkten sind Verfahren anzuwenden, die auch einen experimentellen Zugang der Schülerinnen und Schülern ermöglichen. Designprozesse sollen entweder selbständig oder im Team geplant und durchführt werden.
+Forschendes und prozesshaftes Lernen:
+Lernen soll im Fach Technisches und textiles Werken weitgehend in Handlungsprozessen stattfinden. Die Aufgabenstellungen ermöglichen es den Schülerinnen und Schülern ausgehend von einem definierten Bedürfnis über die eigene Idee bis zur Fertigstellung des eigenen Produkts oder zur Lösung eines spezifischen Problems zu gelangen.
+Die so in Gang gesetzten Prozesse beinhalten es zu forschen, zu planen, zu gestalten, zu tun, zu erleben sowie Phänomene und Sachlagen zu erkennen und zu analysieren. Entlang dieses Weges werden Entwürfe, Skizzen, Pläne, Fantasien, Modelle und Produkte erstellt, die die Auswahl von Materialien sowie die Planung von Fertigungs- und Prozessabläufen umfassen.
+Die kritische Reflexion und Analyse von Ideen, Entwürfen, Experimenten sowie Lösungen und deren Dokumentation und damit auch Kommunikation sind ein wichtiger Bestandteil dieser forschenden Praxis und dienen zur Festigung des Gelernten.
+Im Kontext des forschenden und prozesshaften Lernens sind Eigeninitiative und Selbstständigkeit der Lernenden zu fördern. Dies schließt die Verwendung von fertigen Bausätzen und rezeptartigen Anleitungen weitgehend aus. Reste- und Experimentierkisten, Forscherlabor und Baukästen können unter anderem in diesem Zusammenhang durchaus eingesetzt werden.
+Die Schülerinnen und Schüler sind in ihren Lernprozessen fachkundig zu unterstützen und zu begleiten.
+Der Unterricht soll Schülerinnen und Schüler motivieren, ermutigen, anregen und befähigen, eigenständig Projekte im Alltagsleben zu bewältigen. Die Fähigkeit zu problemlösendem Denken, Improvisation, Toleranz und Teamfähigkeit sowie manueller Geschicklichkeit und Ausdauer werden durch diesen Zugang entwickelt.
+Im Kontext des forschenden und prozesshaften Lernens sollte über den Weg von Produktion, Konstruktion, Destruktion und Dekonstruktion die Produkt- und Konsumwelt bis hin zur Obsoleszenz hinterfragt werden.
+Zur Recherche, Planung, Darstellung, Herstellung, Dokumentation und Präsentation von Produkten werden je nach Bedarf analoge oder digitale Technologien aber auch beide in verschränkter Weise eingesetzt.
+Lernen durch Versuch und Irrtum:
+Im Experimentieren ist durch Versuch und Irrtum eine Vielzahl an Lernerfahrungen möglich, die das Suchen und Finden von kreativen und innovativen Lösungswegen unterstützt. Der experimentierende Prozess wird durch die Lehrenden verantwortungsbewusst begleitet.
+Unterrichtsplanung:
+Im Fach Technisches und textiles Werken findet der Kompetenzerwerb im Wesentlichen in ganzheitlichen Werkprozessen statt, für deren Verlauf die Art der Aufgabenstellungen eine entscheidende Rolle spielt. Die den drei Kompetenzbereichen zugeordneten Kompetenzen sind durch komplexer werdende Inhalte und Aufgabenstellungen im Laufe der vier Schulstufen weiter zu entwickeln.
+Komplexe Aufgabenstellungen fordern Schülerinnen und Schüler in ihrem strategischen Denken, erfordern eine Erweiterung des Denkens und helfen kognitive Fähigkeiten auszubauen. In diesem Kontext ist es der Auftrag an die Lehrenden, die Lernenden entsprechend individuell zu fördern, zu fordern und keinesfalls zu unterfordern.
+In seinem Kern beschäftigt sich das Fach Technisches und textiles Werken im weitesten Sinne mit der Welt der Dinge, die sich in den drei Inhaltsbereichen TECHNIK, KÖRPER und RAUM abbilden.
+Aufgabenstellungen sind aus diesen drei Bereichen so zu formulieren, dass die Schülerinnen und Schüler ihre Kompetenzen aus den drei Bereichen ENTWICKLUNG, HERSTELLUNG und REFLEXION erweitern können. Aus funktionaler, technischer und gestalterischer Sicht sollten die Aufgaben immer anspruchsvoller werden.
+Der Einsatz von Werkzeugen, Geräten und Maschinen sowie die Verfahren zur Bearbeitung der unterschiedlichen Werkstoffe sind den Schülerinnen und Schülern fachkundig zu vermitteln.
+Bei der Auswahl und Vermittlung von Inhalten sind der unmittelbare und aktuelle Lebensraum und die Erfahrungen sowie die Motivation der Schülerinnen und Schüler zu berücksichtigen. Schülerinnen und Schüler sollen befähigt werden, einfache technische Alltagssituationen zu meistern und zu bewältigen. Dabei spielen auch die Auswahl von Materialien und Verfahren, sowie die Möglichkeit nach eigenen Ideen, selbst angefertigten Skizzen, Werkzeichnungen und Plänen zu arbeiten, eine wesentliche Rolle.
+Einsichten in physikalische und materialtechnische Zusammenhänge werden durch experimentierendes und prozesshaftes Erarbeiten gewonnen, wobei in diesem Fall nicht unbedingt fertige Endprodukte erzielt werden müssen. Ergebnisse solcher Auseinandersetzungen sollen in jeweils geeigneter Form dargestellt, dokumentiert und präsentiert werden.
+Praxis, Reflexion und Kontextwissen sind so miteinander zu verknüpfen, dass dadurch vernetztes Denken gefördert wird. Offene Unterrichtsformen sind dafür unverzichtbar.
+Die unterschiedlichen Inhalte bieten interessante Ansatzpunkte für fächerverbindende/fächerübergreifende Prozesse.
+Bei der Planung des Unterrichts ist sicherzustellen, dass im Laufe eines Jahres Inhalte aus den drei Bereichen TECHNIK, KÖRPER und RAUM in einem sinnvollen Ablauf berücksichtigt werden.
+Durch spezielle Neigungen und Fähigkeiten der Lehrenden, situative Gegebenheiten und aktuelle Anlässe können auch Schwerpunkte gesetzt werden.
+Im Planungs- und Arbeitsprozess ist es im Sinne der Digitalisierung durchaus wünschenswert, analoge und digitale Verfahren einzusetzen und diese auch miteinander zu verschränken. Dabei kann ein spielerisches Hin- und Herwechseln zwischen den Systemen als Strategie zur Aneignung neuer Technologien gesehen werden.
+Im Gegensatz zur handwerklichen Arbeit kann auch die serielle Produktion oder Massenproduktion als Simulation industrieller Arbeit im Unterricht erlebbar gemacht werden.
+Sicherheit:
+Für den praxisorientierten Unterricht ist die Nutzung von geeigneten Sonderunterrichtsräumen mit entsprechender Ausstattung Voraussetzung.
+Maschinen, Geräte und Materialien sind in den Werkräumen so zu verwenden bzw. aufzustellen, dass eine Gefährdung oder Beeinträchtigung der Gesundheit nach menschlichem Ermessen ausgeschlossen ist.
+Der Einsatz von Werkzeugen und Maschinen darf erst nach entsprechender Einschulung erfolgen. Individuelle Voraussetzungen und der Entwicklungsstand von einzelnen Schülerinnen und Schülern sind zu berücksichtigen.
+Auf die Gefahren beim Arbeiten mit elektrischem Strom und auf Maßnahmen zur Unfallverhütung ist jedenfalls und eindringlich hinzuweisen. Werkstücke dürfen nur mit maximal 24 Volt Spannung betrieben werden.
+Folgende Maschinen dürfen von Schülerinnen und Schülern in keinem Fall benützt werden: Kreissäge, Hobelmaschine, Fräsmaschinen, Winkelschleifer.
+Ein zentrales Absperrsystem für alle Stromauslässe bzw. Notschalter ist nach Möglichkeit sowohl im Maschinenraum als auch in den Sonderunterrichtsräumen für Technisches und textiles Werken zu beachten und den Schülerinnen und Schülern zur Kenntnis zu bringen.
+Die Sicherheit der Schülerinnen und Schüler muss in jedem Fall durch Bereitstellung entsprechender Rahmenbedingungen wie ausreichende Arbeitsplätze gewährleistet sein.
+Standortspezifische Werkraumordnungen sind von den Schülerinnen und Schülern sowie von den Unterrichtenden einzuhalten.
+Nutzen außerschulischer Lernorte:
+In Exkursionen bzw. durch Kooperationen mit Institutionen aus den Bereichen Architektur und Technik, Kunst- und Kultur werden Einblicke in aktuelle und historische Entwicklungen gegeben.
+Reflexive Koedukation und gendersensible Pädagogik:
+Eine besondere didaktische Herausforderung im gemischtgeschlechtlichen/koedukativen Unterricht liegt darin, dass Schülerinnen und Schüler gleichermaßen frei von stereotypen gegenseitigen Zuschreibungen vielfältige Zugänge zum Fachbereich finden und ihre Kompetenzen entsprechend breit aufbauen können.
+Geschlechterbezogene Stereotypisierungen (z. B. bei Aufgabenstellungen, in der Kommunikation und Interaktion) sind zu vermeiden bzw. im Sinne des Unterrichtsprinzips „Erziehung zur Gleichstellung“ mit den Schülerinnen und Schülern kritisch zu reflektieren.
+Eine reflexive Koedukation und gendersensible Pädagogik in diesem Rahmen setzt auf jeden Fall eine gendersensible Haltung der Lehrenden voraus. Unabhängig vom Geschlecht soll von den Schülerinnen und Schülern Selbstvertrauen in werktechnischen Belangen erworben werden.
+Inklusion, Differenzierung:
+Individualisierung und innere Differenzierung ermöglichen, dass Schülerinnen und Schüler ihre oft durch stereotype Zuschreibungen eingeschränkten Selbstkonzepte und Handlungsspielräume erweitern können.
+Inklusion erfordert auf jeden Fall einen differenzierten Unterricht. Der wesentliche Teil eines inklusiven-didaktischen Verständnisses ist es, die Entwicklung der Lernenden und deren mögliche Beeinträchtigungen in Bezug auf Motorik, Kognition, Wahrnehmung zu berücksichtigen.
 **Lehrstoff:**
-**Kernbereich:**
-**Gebaute Umwelt:**
-Durch die Auseinandersetzung mit den Inhalten „Der Ort“, „Das Bauwerk“, „Das Wohnen“ sollen die Schülerinnen und Schüler befähigt werden, an der Gestaltung ihres unmittelbaren Lebensbereiches verantwortungsvoll mitzuwirken bzw. Fantasien und Denkmodelle für die Zukunft zu entwickeln.
-Sie sollen elementare Grundlagen für die Gestaltung und Nutzung von Bauwerken kennen und anwenden lernen. Dabei sollen die Wechselwirkungen zwischen Mensch und Architektur erkannt, die daraus resultierenden Probleme analysiert und Lösungsmöglichkeiten entwickelt werden.
-Neben dem Erleben gebauter Architektur können auch aus der Fertigung von Modellen Erkenntnisse gewonnen werden.
-- 1. und 2. Klasse:
-**Der Ort:**
-Auseinandersetzung mit der Lage eines Bauwerks, seinem Außenraum, seiner unmittelbaren Umgebung und seinem größeren Umfeld durch Erkundung von realen Situationen und geeigneten Plandarstellungen.
-**Das Bauwerk:**
-**Kennenlernen von Kategorien zur Unterscheidung nach:**
-- – Nutzung und Raumbedarf: Wohnbau, Industrie- und Bürobau, Sonderbau (Kirche, Schule, Krankenhaus, ...);
-- – Gestaltung und Form;
-- – Konstruktionen: Massivbauweise, Skelettbauweise;
-- – Baumaterialien.
-**Das Wohnen:**
-Erleben und verbalisieren unterschiedlicher Raumeindrücke sowie individuelles und gemeinsames Entwickeln von Fantasien und Modellen.
-- 3. und 4. Klasse:
-**Der Ort:**
-Erkennen und Erfassen von städtebaulichen, raumplanerischen und infrastrukturellen Zusammenhängen durch Auseinandersetzung mit konkreten Anlässen aus dem engeren Erlebnisbereich der Schülerinnen und Schüler.
-**Das Bauwerk:**
-Einsichten gewinnen in grundlegende Gestaltungsprinzipien und funktionale Anforderungen durch Erleben und Vergleichen von unterschiedlichen Gebäudetypen. Auseinandersetzung mit zukunftsorientierten Technologien im Bau- und Energiebereich.
-**Das Wohnen:**
-Entwickeln von Konzepten für das Wohnen von Menschen mit ähnlichen oder unterschiedlichen Bedürfnissen. Auseinandersetzung mit Ausstattung und Funktionalität von Wohnräumen.
-**Produktgestaltung – Design:**
-Bei der Auseinandersetzung mit den Inhalten „Gebrauchsgut“ und „Werkzeug“ sollen die Schülerinnen und Schüler Einsichten und Kompetenzen für die Herstellung und Nutzung von Produkten gewinnen. Durch das Erarbeiten eines Anforderungskatalogs am Beginn jeder Aufgabe sollen sie Kriterien für die Beurteilung von Produkten entwickeln. Beim Erstellen einer Produktanalyse sollen Zusammenhänge zwischen Form, Funktion, Werkstoff, Ökologie und Ökonomie hergestellt werden und zu konsumkritischem Verhalten führen.
-- 1. und 2. Klasse:
-**Werkzeug:**
-Herstellen einfacher Werkzeuge aus leicht zu bearbeitenden Materialien.
-**Gebrauchsgut:**
-Herstellen von einfachen, funktionstüchtigen Produkten für Alltag und Spiel. Erarbeiten und Herstellen von Gefäßen und Behältern aus leicht formbaren Werkstoffen.
-- 3. und 4. Klasse:
-**Werkzeug:**
-Herstellen von anspruchsvolleren Werkzeugen aus Materialien mit höheren Anforderungen nach selbst angefertigten Werkzeichnungen.
-**Gebrauchsgut:**
-Anfertigen von Werkstücken mit höheren funktionalen und gestalterischen Ansprüchen für Freizeit, Sport bzw. soziale Bereiche. Planen, Gestalten und Herstellen von Gebrauchsgütern in Einzel- oder Serienfertigung.
-**Technik:**
-Durch die Auseinandersetzung mit Inhalten der Teilbereiche „Mechanik“, „Strömungs- und Elektrotechnik“ sollen die Schülerinnen und Schüler systematische Denkprozesse bei der Problemerkennung, Analyse und Zielformulierung entwickeln. Sie sollen auch durch experimentelle Verfahren kreative Lösungsansätze suchen, Entscheidungen treffen und so zu einer Problemlösung finden können.
-- 1. und 2. Klasse:
-**Mechanik:**
-Gewinnen von Einsichten in einfache mechanische Vorgänge an Maschinen durch Untersuchen, Bauen und Erproben; Herstellen von einfachen Fahrzeugen, eventuell mit Lenk- und Bremsvorrichtung.
-**Strömungstechnik:**
-Durch Fertigung von Flug- oder Schiffsmodellen, Wind- oder Wasserrädern sollen Einsichten in Grundprinzipien von Maschinen, die Luft- und Wasserströmungen nutzen, gewonnen werden.
-**Elektrotechnik:**
-Gewinnen von Einsichten in einfache elektrische Schaltungen oder Anlagen und Erarbeiten einfacher Schaltpläne; Anwendung verschiedener Arten von Stromquellen und Verbrauchern – vor allem auch in Verbindung mit Aufgaben aus anderen Lehrplanbereichen.
-- 3. und 4. Klasse
-**Mechanik:**
-Gewinnen von Einsichten in verschiedene Antriebs-, Lenkungs- und Steuerungssysteme; Erkennen der Problematik von Energieeinsatz und Wirkungsgrad bei Fahrzeugen und Maschinen.
-**Strömungstechnik:**
-Erweitern und Vertiefen des Verständnisses für verschiedene Funktionsweisen aus dem Bereich der Hydro- und Aerodynamik. Einsatz verschiedener Antriebs- und Steuerungssysteme bei Schiffs- und Flugmodellen, Kraft- und Energiemaschinen – gegebenenfalls unter Einbeziehung der Elektrotechnik.
-**Elektrotechnik:**
-Lesen und Verstehen von elektrischen und einfachen elektronischen Schaltplänen. Erarbeiten der Funktionsweise von Bauteilen und Anwenden bei einfachen Grundschaltungen insbesondere zum Regeln und Steuern.
-**Erweiterungsbereich:**
-Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt „Kern- und Erweiterungsbereich“ im dritten Teil).
-**Teil „Textiles Werken“**
-**Bildungs- und Lehraufgabe:**
-Der Textilunterricht soll die Tätigkeitsbereiche Kleiden, Wohnen, Gestalten, Arbeiten bzw. Produzieren und Konsumieren erschließen. Auf Grund der gesellschaftlichen Bedeutung dieser Bereiche trägt der Unterrichtsgegenstand Textiles Werken zu wichtigen Grundanliegen unserer Kultur bei.
-Der Unterricht hat das Ziel, alle Schülerinnen und Schüler auf die Bewältigung der in diesen Bereichen auftretenden Alltagssituationen vorzubereiten und sie zu befähigen, diese selbstständig, kritisch und kreativ zu meistern. Dabei sind neben der Schwerpunktsetzung im textilen Bereich auch technische Aspekte zu beachten.
-Die handlungsorientierte Methode des Faches soll die Vernetzung links- und rechtssphäriger Fähigkeiten, also intellektuellen Faktenwissens und vernetzt-konzeptuellen Denkens, ermöglichen. Auf Grund des lebenspraktischen Bezuges des Faches sollen Qualifikationen vermittelt werden, die es den Schülerinnen und Schüler ermöglichen, an der aktiven, kritischen und kreativen Gestaltung ihrer Umwelt teilzunehmen, Teamfähigkeit, Genauigkeit, Konzentration und Ausdauer zu schulen und dabei Wege zur Selbstverwirklichung zu finden. Dem Interesse der Schüler und Schülerinnen am Experimentieren mit textilen Materialien und Arbeitstechniken, an der spontanen Gestaltungsfreude, an der eigenen sowie an der Kleidung der Mitmenschen, am Verkleiden und am Spielen sollen entsprechende Freiräume zur Entfaltung schöpferischer Fähigkeiten gewährt werden.
-**Folgende Kompetenzen sollen vermittelt werden:**
-- – Fähigkeiten zur Informationsbeschaffung auf dem Textilsektor, zur Feststellung eigener Bedürfnisse, zur individuellen Auswahl von Textilien, zur nonverbalen Kommunikation und zum kritischen Konsumverhalten.
-**Das kann unter anderem erreicht werden durch:**
-- – Entwicklung emotionaler, imaginativer und manueller Fähigkeiten;
-- – Entwicklung der Sensibilität für Farbe, Musterung, Kontrast, Material, Form, Proportion;
-- – Entfaltung der subjektiven Kulturfähigkeit in den Bereichen Kleidung und Wohnen;
-- – Aufbau eines Problembewusstseins für gesellschaftliche und psychologische Zwänge und für die Komplexität technisch-ökonomischer Zusammenhänge;
-- – Erleben von eigenen Werthaltungen und Wertentscheidungen, Begründung von Werturteilen;
-- – Fertigkeiten in den textilen Grundtechniken unter Berücksichtigung funktionaler, soziologischer, ökologischer und ökonomischer Gesichtspunkte in den Bereichen Kleidung – Mode, Raumgestaltung – Wohnen, Produktgestaltung – Produktanalyse;
-- – Kenntnisse der Eigenschaften, Einsatzmöglichkeiten und Gestaltungskriterien textiler Materialien sowie Kenntnisse bezüglich textilen Kulturgutes der eigenen und anderer Kulturen.
-**Beitrag zu den Aufgabenbereichen der Schule:**
-- – Näherbringen von Symbolen;
-- – Wertschätzung der Arbeit, Werthaltungen;
-- – verantwortliches Handeln.
-**Beiträge zu den Bildungsbereichen:**
-**Sprache und Kommunikation:**
-Möglichkeiten der nonverbalen Kommunikation vom „Be-Greifen“ bis zur Auseinandersetzung mit Textilien als Medium visueller Botschaften; Entwickeln einer Fachsprache.
-**Mensch und Gesellschaft:**
-Textiles Kulturgut als materiale Basis für den Erziehungs- und Bildungsprozess; Komplexität wirtschaftlicher Zusammenhänge; Hinführung zur Arbeits- und Wirtschaftswelt; Beschäftigung mit neuen Technologien; Aufgeschlossenheit für historische und gegenwärtige Kulturen; Mode, Kult, Werbung.
-**Natur und Technik:**
-Berücksichtigung von technischen, ökonomischen und ökologischen Voraussetzungen; Auswahl der Materialien, Recycling.
-**Kreativität und Gestaltung:**
-Ausformung des Geschmacks, des persönlichen Stils und Erkennen eigener Interessen; emotionale Bildung; Sicherheit bei ästhetischen Entscheidungen, Wahl unkonventioneller Formen, Farben, Materialien und Techniken; Einzigartigkeit des eigenen Produkts.
-**Gesundheit und Bewegung:**
-Sinnvolle und richtige Wahl der Materialien und Formen von Bekleidung; Schulung der Motorik.
-**Didaktische Grundsätze:**
-Der Unterricht soll auf den in der Grundschule erworbenen Erfahrungen, Kenntnissen und Fertigkeiten aufbauen. Lernen soll weitgehend in Handlungsprozessen stattfinden, in Kombination mit kulturhistorischer Entwicklung, Interpretation oder Reflexion.
-Die Verflechtung von praktischer Arbeit und intellektueller Bildung soll sowohl die sensomotorische als auch die kognitive und emotionale Dimension des Lernens ansprechen und zu umfassenden Lernerfahrungen führen.
-Mehrere Ziele und Lehrplaninhalte können an einem Werkstück erarbeitet werden; dafür bildet die Zusammenfassung des Lehrstoffes der 1. und 2. Klasse bzw. der 3. und 4. Klasse die Voraussetzung.
-Sowohl moderne Wahrnehmungs- und Gestalttheorien als auch Kreativitäts- und Kommunikationstheorien sollen die Grundlagen der Aufgabenstellungen bilden.
-Die schülerzentrierten Aufgabenstellungen sollen unterschiedliche Aktionsformen wie planendes Entwickeln, problemlösendes, entdeckendes, experimentierendes und spielerisches Lernen ermöglichen.
-Dabei soll die Steigerung der differenzierten Wahrnehmungsfähigkeit, des kreativen Ausdrucksvermögens und der Kritikfähigkeit als Priorität gesehen werden.
-Fähigkeiten zum selbstständigen Planen, rationellen Arbeiten und kritischen Konsumverhalten sollen entwickelt werden.
-Textiles Werken soll auch einen Beitrag zur sinnvollen Gestaltung der Freizeit leisten. Den Schülerinnen und Schülern sollen Kenntnisse vermittelt werden, die sie dazu motivieren, Textiltechniken zum Selbsttun, zum kreativen Tätigsein und zur Kultivierung eigener Möglichkeiten bei der Gestaltung ihrer Kleidung und ihrer engeren Umwelt zu gebrauchen.
-Die Beschäftigung mit Textilien, das Betrachten von textilen Schöpfungen aus Vergangenheit und Gegenwart, der Umgang mit textilen Materialien und den dafür notwendigen Geräten soll elementare Einblicke in die Wirtschafts-, Sozial- und Kulturgeschichte gewähren.
-Durch die Auseinandersetzung mit textilen Materialien und Techniken sollen problemlösendes Denken, flexibles Verhalten, Toleranz und Teamfähigkeit sowie manuelle Geschicklichkeit und Ausdauer gefördert werden.
-Für den praxisorientierten Unterricht empfiehlt sich die Nutzung von geeigneten Spezialunterrichtsräumen mit entsprechender Ausstattung.
-**Lehrstoff:**
-**Kernbereich:**
-**Faser – Faden – Textile Flächen/Textiltechnologie:**
-Erwerb von grundlegenden Kenntnissen über die Herstellung und Gewinnung textiler Rohstoffe, textile Verfahrens-, Fertigungs- und Produktionstechniken, manuelle und maschinelle Techniken, Eigenschaften und Pflege der Fasern; Gewinnen von Einsichten in ökonomische und ökologische Zusammenhänge.
-Erwerb von Kenntnissen zur Analyse, Auswahl und Beurteilung von Textilien; Einkaufsquellen und ihre Beurteilung hinsichtlich Qualität, Auswahl und Preis; Entwicklung eines kritischen Konsumverhaltens.
-- 1. und 2. Klasse:
-  - – Gewinnung der Fasern und ihre Verarbeitung;
-  - – Kennenlernen und Erprobung fadenbildender oder fadenverstärkender Verfahren;
-  - – praktisches Anwenden flächenbildender Verfahren mit Fasern und Fäden;
-  - – Eigenschaften der Fasern, Pflege und Pflegekennzeichen im Hinblick auf die sachgerechte Auswahl von Textilien erarbeiten.
-- 3. und 4. Klasse:
-  - – Anwenden von fadenbildenden, fadenverstärkenden oder flächenbildenden Verfahren;
-  - – Planen und Erproben der Einzel- und Serienfertigung;
-  - – Einsatzmöglichkeiten neuer technologischer Hilfsmittel kennen lernen;
-  - – textile Prüfverfahren anwenden;
-  - – Textilveredelung praktisch erfahren.
-**Design/Gestaltungstechniken:**
-Erarbeitung von Gestaltungsgrundlagen des Designs wie Farbe, Form, Struktur, Musterung, Rhythmus, Harmonie, Kontrast und Proportion zur Entwicklung der Wahrnehmungs- und Gestaltungsfähigkeit. Umsetzen eigener Entwürfe unter Berücksichtigung elementarer Gestaltungskriterien für das Design. Experimentelles und sachkundiges Umgehen mit Materialien und Arbeitstechniken. Reflexion im Hinblick auf Funktion, Gestaltung und Technik von Produkten.
-- 1. und 2. Klasse:
-  - – Kennenlernen, Umsetzen und praktisches Anwenden von flächenverbindenden oder flächengestaltenden Verfahren;
-  - – einfache Schnitte entwickeln;
-  - – Grundformen und ihre Abwandlungen kennen lernen.
-- 3. und 4. Klasse:
-  - – Praktisches Anwenden von flächengestaltenden oder flächenverbindenden Verfahren;
-  - – Schnitte aus Vorlagen gewinnen und einfache Abänderungen konstruieren;
-  - – Reflexion der Planungs- und Durchführungsarbeiten sowie der Erscheinungsform und Funktionalität des Produkts.
-**Kultur/Textilgeschichte:**
-- 1. bis 4. Klasse:
-  - – Kennenlernen textiler Verfahren und Sachkultur im Kontext der Kulturtechniken der Menschheitsgeschichte;
-  - – Betrachten und Analysieren textiler Kunst- und Gebrauchsgegenstände aus der Vergangenheit;
-  - – Erschließung der multikulturellen Welt durch Kulturvergleiche;
-  - – Erkennen ästhetischer Normen und ihrer Wandelbarkeit.
-**Kleidung/Mode/Bekleidungsphysiologie:**
-Erkennen der Funktion der Kleidung; psychologische und soziologische Aspekte von Kleidung und Mode; Bedeutung der Kleidung in den jeweiligen Gesellschaftsformen; Thematisierung des Spannungsfeldes Individualität und Gruppenzugehörigkeit. Kennenlernen der Grundregeln der Bekleidungsphysiologie. Erarbeitung von Modemerkmalen: Änderungen in Farbe, Design und Schnitt als Mittel zur Aktualisierung sich rasch wandelnder Modekonzeptionen. Sich Erscheinungsformen und den Wandel der Mode, ästhetische Normen und ihre Wandelbarkeit, Zielgruppen der Werbung und Klischeevorstellungen bewusst machen.
-- 1. und 2. Klasse:
-  - – Kenntnisse über Funktionen der Kleidung erwerben;
-  - – sich mit den Möglichkeiten individueller Gestaltung und Aktualisierung von Kleidungsstücken unter Berücksichtigung funktionaler und ästhetisch-gestalterischer Gesichtspunkte auseinander setzen;
-  - – Herstellung oder Veränderung von Kleidung und Accessoires unter Anwendung textiler Techniken.
-- 3. und 4. Klasse:
-  - – Erkennen von Unterschieden selbst gefertigter und industriell hergestellter Produkte im Hinblick auf Qualität, Originalität und Kosten;
-  - – Einblicke gewinnen in die Phänomene der Mode;
-  - – Analyse und Bewertung von Material, Schnitt und Ausführung hinsichtlich des Verwendungszweckes, der Gesundheit und des Wohlbefindens;
-  - – Planung und Herstellung oder Veränderung von Kleidung und Accessoires unter Anwendung textiler Techniken mit erhöhten Anforderungen.
-**Wohnen/Raumgestaltung:**
-Erkunden der Nutzung verschiedener Räume, Einrichtungsgegenstände und textiler Elemente der Innenraumgestaltung. Schärfung der Wahrnehmung durch Beobachten und Vergleichen; Gestaltungsmittel im Raum wie zB Licht, Form, Farbe, Muster. Erkennen funktionaler und ästhetischer Aspekte von Räumen sowie individueller Bedürfnisse als Prämisse für die persönliche Gestaltung und das subjektive Wohlbefinden. Kennenlernen von Raumfunktionen und Raumgestaltung in verschiedenen Epochen und Kulturen.
-- 1. bis 4. Klasse:
-  - – Erwerben von Einsichten über das Wohnen als Grundbedürfnis der Menschen;
-  - – Erwerben elementarer Kenntnisse über Räume, Raumfunktionen und Darstellung von Räumen (Grundriss, Maße, Maßstab, Plansymbole);
-  - – Gewinnen von Beurteilungskompetenz bezüglich Einrichtungsgegenständen und Textilien des Innenraums durch selbstständiges Lösen von Gestaltungsaufgaben.
-**Erweiterungsbereich:**
-Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt „Kern- und Erweiterungsbereich“ im dritten Teil).
+**Kompetenzmodell:**
+Der Lehrstoff im Fach Technisches und textiles Werken gliedert sich in die drei Kompetenzbereiche ENTWICKLUNG, HERSTELLUNG, REFLEXION und die drei Inhaltsbereiche TECHNIK, KÖRPER, RAUM. Der Kompetenzerwerb ist nicht unmittelbar an spezifische Inhalte gebunden, sondern die Inhalte dienen dazu, die verschiedenen Kompetenzen innerhalb der drei Kompetenzbereiche ausbilden zu können.
+So werden im Bereich ENTWICKLUNG Kompetenzen zu Wahrnehmung, Recherche, Erforschung, Planung und Gestaltung, im Bereich HERSTELLUNG Kompetenzen zu Werkstoffen, Werkzeugen und Maschinen, Verfahren und Sicherheit und im Bereich REFLEXION Kompetenzen zu Dokumentation und Kontexte auf- und ausgebaut.
+Im Kompetenzbereich HERSTELLUNG werden Fähigkeiten und Fertigkeiten im Umgang mit Werkstoffen, Werkzeugen, Maschinen und Verfahren erworben. Aber erst wenn diese Fähigkeiten und Fertigkeiten selbständig in einem spezifischen Kontext angewandt werden können, lässt sich von Kompetenz sprechen.
+Im Anschluss an die Kompetenzbereiche und Kompetenzen werden zu den drei Bereichen TECHNIK, KÖRPER, RAUM exemplarische Inhalte angeführt, anhand derer der Kompetenzerwerb stattfinden kann. Im Laufe der Sekundarstufe sollen die an den Inhalten orientierten Aufgabenstellungen zu einer immer größer werdenden Komplexität der Kompetenzen von Schülerinnen und Schülern führen.
+**1. und 2. Klasse:**
+KOMPETENZBEREICHE UND KOMPETENZEN
+1. ENTWICKLUNG
+1.1. Wahrnehmung
+- – Die Relation des eigenen Körpers zu umgebenden Räumen und den Dingen herstellen
+- – Mit allen Sinnen Materialien, Gegenstände und Räume wahrnehmen und diese Eindrücke beschreiben
+- – Sachverhalte und Anforderungen für ein Projekt und innerhalb eines Projekts benennen
+1.2. Recherche
+- – Analoge und digitale Recherchemöglichkeiten kennen
+- – Verschiedene Methoden zur Ideenfindung kennen
+- – Im Kontext der Aufgabenstellung und deren Anforderungen Informationen recherchieren
+1.3. Erforschung
+- – Mit unterschiedlichen Materialien in Bezug auf Materialeigenschaften und Bearbeitungsmöglichkeiten experimentieren
+- – Die in Experimenten gewonnenen Material- und Körpererfahrungen für das eigene Projekt nutzen
+- – Technische Prinzipien und Phänomene verstehen
+- – Ergebnisse prüfen, testen, optimieren
+- – Kreative Lösungsansätze bzw. Lösungswege finden
+1.4. Planung
+- – Im Kontext der Aufgabenstellung Konzepte zur Lösung von Themenstellungen entwickeln
+- – 2-dimensionale und 3-dimensionale Darstellungsformen anwenden
+- – Arbeitsschritte selbstständig organisieren und planen
+1.5. Gestaltung
+- – Allgemeine Gestaltungskriterien kennen und anwenden
+- – Form und Funktion als sich bedingende Gestaltungsfaktoren verstehen
+- – Ästhetische und funktionale Gestaltungskriterien für ein konkretes Projekt erstellen und bewusst einsetzen
+2. HERSTELLUNG
+2.1. Werkstoffe
+- – Werkstoffe in ihren sinnlichen Qualitäten erleben und für Produktentwicklungen einsetzen
+- – Eigenschaften und Einsatzmöglichkeiten von Werkstoffen erkennen, benennen und nützen
+- – Werkstoffe dem Entwurf entsprechend fach- und werkstoffgerecht verarbeiten und nachhaltig einsetzen
+- – Bezugsquellen und Entsorgungssysteme kennen
+2.2. Werkzeuge und Maschinen
+- – Werkzeuge, Geräte und Maschinen in Funktionsweise und Einsatzmöglichkeiten kennen, auswählen und diese sachgemäß und verantwortungsbewusst einsetzen
+- – Eigenes Verhalten im Umgang mit Werkzeugen, Geräten und Maschinen auf Sicherheits- und Gefahrenaspekte abstimmen
+2.3. Verfahren
+- – Unterschiedliche Verfahren kennen und anwenden
+- – Für das Projekt notwendige Verfahren auswählen und sachkundig sowie materialgerecht einsetzen
+- – Die für die jeweiligen Verfahren erforderlichen Werkzeuge, Geräte und Maschinen auswählen und fachgerecht benützen
+2.4. Sicherheit
+- – Die Werkraumordnung sowie Sicherheitsbestimmungen zur Unfallverhütung kennen und umsetzen
+- – Schutzmaßnahmen – wenn erforderlich – treffen (z.B. Schutzbrille, Gehörschutz, Schutzbekleidung)
+- – Den eigenen Arbeitsplatz übersichtlich organisieren
+3. REFLEXION
+3.1. Kontexte
+- – Alltagsrelevanz von Technik, Körper und Raum verstehen
+- – Bezüge zur Lebens- und Arbeitswelt herstellen
+- – Kulturelle, ökologische, ökonomische, gestalterische und technische Zusammenhänge in Projekten erfassen und kommunizieren
+3.2. Dokumentation
+- – Den Prozess, die verwendeten Materialien, Werkzeuge, Maschinen und Verfahren nachvollziehbar unter Verwendung des fachspezifischen Wortschatzes dokumentieren oder präsentieren
+- – Ästhetische Wirkung und Bedeutung von Gestaltung im eigenen Projekt beschreiben und Entscheidungen begründen
+EXEMPLARISCHE INHALTE
+Die grundlegenden Kompetenzen im Fach Technisches und textiles Werken werden anhand der drei Inhaltsbereiche entwickelt.
+TECHNIK
+- – Werkzeuge
+- – Maschinen
+- – Mobilität, Hydro- und Aerodynamik
+- – Energieformen
+- – Elektrizität
+KÖRPER
+- – Gebrauchsgegenstände
+- – Hüllen-, Körperbildung
+- – Kleidung
+- – Schmuck und Accessoires
+- – Mode, Medien, Werbung
+- – Mode, Wirtschaft und Konsum
+RAUM
+- – Körper und Raum
+- – Lebensräume
+- – Gebrauchstextilien
+- – Textile Objekte
+- – Textile Raumkonzepte
+- – Baukonstruktion
+Kompetenzen am Ende der 2. Klasse:
+Alle Schülerinnen und Schüler können am Ende der 2. Klasse:
+- – mit Papier, Karton, Holz, Metall, Kunststoff, keramische Massen und Textilien fach- und werkstoffgerecht umgehen
+- – Materialien bewusst und sparsam einsetzen
+- – die richtigen Werkzeuge auswählen und diese sachgemäß und verantwortungsbewusst einsetzen
+- – Bohr- und Nähmaschine selbstständig sachgerecht in Betrieb nehmen und korrekt einsetzen
+- – Sicherheitsbestimmungen und Werkstattordnungen einhalten
+- – im Kontext einer Aufgabenstellung Informationen recherchieren, Ideen entwickeln und Arbeitsschritte planen
+- – im Rahmen eines Herstellungsprozesses Verfahren dem Werkstoff entsprechend auswählen und einsetzen
+- – Materialien, Werkzeuge, Maschinen und Verfahren korrekt benennen
+- – kleinere praktische Alltagsprobleme selbstständig bewältigen
+**3. und 4. Klasse:**
+KOMPETENZBEREICHE UND KOMPETENZEN:
+1. ENTWICKLUNG
+1.1. Wahrnehmung
+- – Sich in Bezug zu Räumen und zu Gegenständen wahrnehmen und diese Erfahrungen kommunizieren
+- – Eigene und/oder fremde Bedürfnisse, Sachverhalte und Anforderungen für ein herzustellendes Werkstück wahrnehmen und berücksichtigen
+1.2. Recherche
+- – Recherchemethoden erweitern und verfeinern sowie Quellen hinterfragen
+- – Historische und kulturelle, soziale und ökologische Aspekte zu Produkten und Produktionsbedingungen von Gütern recherchieren
+- – Ideen entwickeln und diese auf innovatives Potential hin prüfen
+1.3. Erforschung
+- – Vielfältige Bearbeitungsmöglichkeiten und Eigenschaften von Werkstoffen erforschen und im Experiment erproben
+- – Physikalische und technische Prinzipien ausprobieren und verstehen
+- – Technische Geräte demontieren und untersuchen, die damit verknüpften Gefahren erkennen
+- – Ungewöhnliche Lösungsansätze bzw. Lösungswege finden und daraus innovative Konzepte entwickeln
+- – Testverfahren organisieren und durchführen
+1.4. Planung
+- – Erfahrungen und Erkenntnisse bei neuen Aufgabenstellungen anwenden
+- – Technische Zeichnungen lesen und für die Umsetzung eigener Werkvorstellungen als Kommunikationsmittel nutzen – z. B. durch Netzpläne, Fließbilder, Explosionszeichnungen
+- – Analoge und digitale Darstellungstechniken nutzen
+- – Arbeitsschritte selbstständig organisieren und planen
+- – Eigene Schnitte, Schablonen und Netze für Projekte entwickeln
+1.5. Gestaltung
+- – Individuelle Gestaltungsabsichten entwickeln
+- – Gestaltungskriterien selbständig auf neue Zusammenhänge, Materialien und Aufgaben übertragen
+- – Form und Funktion als sich bedingende Gestaltungsfaktoren verstehen und bewusst einsetzen
+2. HERSTELLUNG
+2.1. Werkstoffe
+- – Werkstoffe fachgerecht verarbeiten und anforderungsbezogen auswählen bzw. einsetzen
+- – Eigenschaften und Einsatzmöglichkeiten von Materialien wie Belastbarkeit, Verformbarkeit, Haltbarkeit, Inhaltsstoffe, Toxizität, Dämpfe nennen und begründen
+- – Werkstoffe/Werkstücke nach ihrer Verwendung fachgerecht entsorgen
+2.2. Werkzeug Maschinen
+- – Werkzeuge, Geräte und Maschinen in Funktionsweise und Einsatzmöglichkeiten kennen, auswählen und diese sachgemäß und verantwortungsbewusst einsetzen
+- – Eigenes Verhalten im Umgang mit Werkzeugen, Geräten und Maschinen auf Sicherheits- und Gefahrenaspekte abstimmen
+- – Werkzeuge pflegen und instand halten
+2.3. Verfahren
+- – Manuelle und technische Verfahren bewusst einsetzen und auf neue Aufgabenstellungen oder neue Materialien übertragen
+- – Verfahren kennen und Arbeitsschritte organisieren und durchführen
+- – physikalische und chemische Phänomene verstehen und diese in Werkprozessen einsetzen können
+2.4. Sicherheit
+- – Den eigenen Arbeitsplatz übersichtlich organisieren
+- – Eigenes Verhalten in den Werkräumen auf Sicherheits- und Gefahrenaspekte abstimmen
+- – Schadhafte Werkzeuge und Geräte erkennen
+3. REFLEXION
+3.1. Kontexte
+- – Alltagsrelevanz von Technik und Design erklären
+- – Kulturelle, ökologische, ökonomische, gestalterische und technische Zusammenhänge in Projekten erfassen und kommunizieren
+- – Zusammenhänge zwischen Produktion – Transport – Verarbeitung – Nutzung – Entsorgung als Stoffkreislauf beschreiben
+- – Überlegungen zum eigenen Konsumverhalten anstellen und Konsumentscheidungen verantwortungsvoll treffen
+3.2. Dokumentation
+- – Testen und bewerten der selbst hergestellten Produkte
+- – Den Herstellungsprozess erläutern und Entscheidungen in Bezug auf Material, Gestaltungsidee, Formensprache und Technik begründen, dokumentieren und präsentieren
+- – Den eigenen Lernprozess reflektieren, eigene Leistungen einschätzen und bewerten
+EXEMPLARISCHE INHALTE
+Aufbauend auf die Basiskompetenzen der 1. und 2. Klasse entwickeln Schülerinnen und Schüler komplexere Kompetenzen in der Auseinandersetzung mit den drei Inhaltsbereichen.
+TECHNIK
+- – Maschinen
+- – Mobilität, Hydro- und Aerodynamik
+- – Elektrotechnik
+- – Energieformen
+- – Bionik
+- – Robotik
+- – Demontage und Untersuchung technischer Geräte, Obsoleszenz und Nachhaltigkeit
+KÖRPER
+- – Identität, Klischee, Konstruktion, Inszenierung
+- – Kleidung, Mode, Modephänomene, Modekonzeptionen, Modenormen
+- – Mode, Wirtschaft und Konsum
+- – Schmuck und Accessoires
+- – Gebrauchsgegenstände, Spiele
+- – Smart-Textiles
+RAUM
+- – Lebensräume und Wohnkonzepte
+- – Möbel
+- – Gebrauchstextilien
+- – Gestaltung/Dekor
+- – Bauwerk, Gebäude, Architektur
+- – Baukonstruktion, Statik und Technologie
+- – Städtebau, Raumplanung und Infrastruktur
+- – Ökologie und Nachhaltigkeit
+Kompetenzen am Ende der 4. Klasse:
+Alle Schülerinnen und Schüler können am Ende der 4. Klasse:
+- – Aufgabenstellungen selbständig lösen
+- – Materialien wie Papier, Karton, Holz, Metall, Kunststoff, keramische Massen, Textilien, Stein, Gips, Baustoffe, industrielle Halbzeuge fach- und werkstoffgerecht verarbeiten
+- – Materialien für eigene Vorhaben bewusst und sparsam einsetzen
+- – Grundlegende, zeitgemäße und alltagsrelevante handwerkliche, maschinelle und digitale Technologien anwenden
+- – Arbeitsschritte planen
+- – Sicherheitsbestimmungen und Werkraumordnungen bei der Erarbeitung von Projekten einhalten
+- – Problemstellungen und Herausforderungen im Alltag bewältigen
+- – Verbindungen zur Berufs- und Arbeitswelt herstellen
 **BEWEGUNG UND SPORT**
 **Bildungs- und Lehraufgabe:**
 Der Unterrichtsgegenstand Bewegung und Sport soll gleichrangig zur Entwicklung der Sach-, Selbst- und Sozialkompetenz beitragen: durch vielseitiges Bewegungskönnen und vielfältige Bewegungserfahrung; verantwortungsbewusstes Bewegungshandeln; handlungsleitendes und wertbezogenes Wissen; Wahrnehmungsfähigkeit für den eigenen Körper und das eigene Bewegungsverhalten; Selbstvertrauen; Entfaltung von Leistungsbereitschaft, Spielgesinnung, Kreativität, Bewegungsfreude und Gesundheitsbewusstsein; Umgang mit Geschlechterrollen im Sport und Berücksichtigung geschlechtsspezifischer Interessen und Bedürfnisse; partnerschaftliches Handeln; Übernehmen von Aufgaben; Teamfähigkeit; Durchsetzungsvermögen unter Beachtung fairen Handelns; Regelbewusstsein und interkulturelles Verständnis.
@@ -2334,7 +2462,7 @@ Unfallvorsorgemaßnahmen im Wohn-, Arbeits- und Freizeitbereich anwenden bzw. ke
 Bedürfnisse, Werte und Normen für die persönliche Lebensgestaltung reflektieren. Einstellungen und Verhaltensweisen, die der sozialen Integration dienlich sind, entwickeln.
 **Erweiterungsbereich:**
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt „Kern- und Erweiterungsbereich“ im dritten Teil).
-**B. VERBINDLICHE ÜBUNG**
+**B. Verbindliche Übungen**
 **BERUFSORIENTIERUNG**
 **Bildungs- und Lehraufgabe:**
 Berufsorientierung findet viele Ansatzpunkte in den anderen Unterrichtsgegenständen, verfolgt jedoch darüber hinausgehende, eigenständige Ziele.
@@ -2420,6 +2548,274 @@ Behinderteneinstellgesetz;
 Förderung des Integrationsgedankens.
 **Erweiterungsbereich:**
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt „Kern- und Erweiterungsbereich“ im dritten Teil).
+**DIGITALE GRUNDBILDUNG**
+**Bildungs- und Lehraufgabe:**
+Digitale Grundbildung umfasst digitale Kompetenz, Medienkompetenz sowie politische Kompetenzen. Diese sind – vor dem Hintergrund der zunehmenden Bedeutung von Medien und der über Medien vermittelten Wirklichkeit für die Gesellschaft – grundlegend für die Bildung junger Menschen.
+Digitale Kompetenz, Medienkompetenz sowie politische Kompetenzen bedingen bzw. ergänzen einander. Sie haben das Ziel eines informierten, souveränen und verantwortlichen Umgangs mit Medien und Technik durch mündige Bürgerinnen und Bürger in der Demokratie und einer zunehmend von Digitalisierung beeinflussten Gesellschaft. Im Mittelpunkt steht dabei die reflektierte Verwendung von Medien und Technik.
+Digitale Kompetenz: Die Vermittlung digitaler Kompetenzen befähigt Schülerinnen und Schüler, auf Basis eines breiten Überblicks über aktuelle digitale Werkzeuge (Hard- und Software) für bestimmte Einsatzszenarien im schulischen, beruflichen sowie privaten Kontext jeweils passende Werkzeuge und Methoden auszuwählen, diese zu reflektieren und anzuwenden.
+Der Erwerb von Handlungskompetenzen im Bereich digitaler Technologien erfolgt stets reflektiert und hat dabei auch Voraussetzungen und Folgen, Vor- und Nachteile bzw. gesellschaftliche Auswirkungen des Technikeinsatzes im Blickfeld.
+Medienkompetenz ist eine Schlüsselkompetenz. Sie umfasst die Aspekte der Produktion, der Repräsentation, der Mediensprache und der Mediennutzung. Die Vermittlung von Medienkompetenz umfasst die Fähigkeit, Medien zu nutzen, die verschiedenen Aspekte der Medien und Medieninhalte zu verstehen und kritisch zu bewerten sowie selbst in vielfältigen Kontexten zu kommunizieren. Kritisches und kreatives Denken sind zentrale Aspekte der Medienbildung.
+Politische Kompetenzen fördern die Demokratie und die aktive Teilhabe der Bürgerinnen und Bürger. Freie digitale Informations- und Kommunikationsnetze bieten dazu weitreichende kommunikative, soziale und kreative Möglichkeiten, bergen aber auch Risiken und Gefahren für den Einzelnen. Analytische Fähigkeiten ermöglichen ein besseres Verständnis von Demokratie und Meinungsfreiheit sowie die aktive Teilhabe an netzwerkbasierter, medial vermittelter Kommunikation.
+**Beitrag zu den Aufgabenbereichen der Schule:**
+Schülerinnen und Schüler wachsen mit digitalen Medien auf und nutzen diese meist unbefangen und vielseitig. Zudem sind zeitgemäße Bildungs- und Arbeitsprozesse ohne die Nutzung digitaler Technologien kaum denkbar, ebenso wenig wie die Teilhabe an unserer Gesellschaft.
+Wissen über gesellschaftliche Zusammenhänge strukturiert sich aus der Einsicht, dass gesellschaftliche Entwicklungen unter anderem von der Kommunikation der Menschen untereinander abhängig sind. Dazu bedienen sich diese bestimmter Zeichensysteme und Medien. Zudem ist unser Wissen über die politische Gegenwart auch von den Interpretationen von Menschen (Politiker/innen, Medienmacher/innen etc.) abhängig.
+Im Rahmen der Digitalen Grundbildung werden Schülerinnen und Schülern alle notwendigen Kompetenzen vermittelt, um Technologien bewusst, produktiv und reflektiert für die eigene Weiterentwicklung einzusetzen oder in entsprechenden zukunftsträchtigen Berufsfeldern Fuß zu fassen. Dabei ist ethisches Denken und Handeln im politischen, sozialen, wirtschaftlichen, kulturellen und weltanschaulichen Umfeld im Dienste der Förderung von Chancen- und Geschlechtergerechtigkeit anzustreben.
+**Beiträge zu den Bildungsbereichen:**
+Sprache und Kommunikation: Digitale Grundbildung ermöglicht Schülerinnen und Schülern, sich selbstwirksam zu erleben, indem sie digitale Technologien kreativ und vielfältig nutzen, um sich auszudrücken. Darüber hinaus werden Schülerinnen und Schüler befähigt, zielgerichtet und selbstständig Informationen zu suchen, zu finden und diese zu vergleichen und zu bewerten. Sie erlernen den Umgang mit widersprüchlichen Wahrheitsansprüchen in digitalen Medien und beteiligen sich an der demokratischen Kommunikationskultur durch öffentliche Äußerungen unter Verwendung digitaler Technologien.
+Mensch und Gesellschaft: Digitale Grundbildung regt Schülerinnen und Schüler dazu an, gesellschaftliche Folgen und ethische Fragen in Bezug auf technische Innovationen zu reflektieren und zu beurteilen. Sie erkennen die Dynamik und Bedeutung von Werten, Normen und unterschiedlichen Interessen für die Nutzung von digitalen Medien und lernen, problematische Inhalte kritisch zu reflektieren. Schülerinnen und Schüler entwickeln ein verantwortungsvolles Verbraucher/innenverhalten durch bewusste Nutzung von Technologien und Medien.
+Natur und Technik: Schülerinnen und Schüler erkennen die Wechselwirkung zwischen Natur, Technik und Gesellschaft und erwerben moralische und ethische Kompetenz zur Abschätzung von Technikfolgen und für die Auswirkungen menschlichen Tuns. Weiters erlangen sie Grundkenntnisse zu Bestandteilen und Funktionsweise unterschiedlicher digitaler Geräte und deren Einsatzmöglichkeiten. Digitale Grundbildung steigert die Problemlösekompetenz bei Schülerinnen und Schülern.
+Kreativität und Gestaltung: Digitale Grundbildung eröffnet Schülerinnen und Schülern die Möglichkeit, sich über digitale Medien und mit digitalen Medien kreativ und vielfältig zu äußern. Sie nehmen die Gestaltung digitaler Medien und damit verbundenes kommunikatives Handeln reflektiert wahr. Schülerinnen und Schüler sind in der Lage, mediale Gestaltungselemente (Bild, Ton, Bewegtbild, Text) zu analysieren und auch einzusetzen. Dazu erwerben sie u.a. Kenntnisse zu Bildbearbeitung, Videoerstellung bzw. Audioerstellung.
+Gesundheit und Bewegung: Digitale Grundbildung sensibilisiert Schülerinnen und Schüler für die Möglichkeiten, digitale Technologien zur Förderung der eigenen Gesundheit und des eigenen Wohlbefindens einzusetzen. Schülerinnen und Schüler werden aber auch angeregt, zu reflektieren, welche gesundheitlichen Probleme die übermäßige Nutzung von digitalen Medien nach sich ziehen kann und wie diese vermieden werden.
+**Didaktische Grundsätze:**
+Bei der Erarbeitung der unterschiedlichen Themen ist jeweils von der Alltagssituation und den Vorkenntnissen der Schülerinnen und Schüler unter Berücksichtigung der Heterogenität individueller Medienbiographien auszugehen. In koedukativen Gruppen ist es wichtig, besonders darauf zu achten, dass Buben und Mädchen gleichberechtigte Zugänge und Teilhabemöglichkeiten erhalten. Die Dynamik der digitalen Welt erfordert es, Inhalte und Methoden ständig zu evaluieren und anzupassen. Die Förderung der Chancengleichheit und der Abbau von stereotypen Zuschreibungen sind hierbei stets im Blick zu behalten.
+Das Konzept der Selbstwirksamkeitserwartung bezeichnet die Erwartung, auf Grund eigener Kompetenzen gewünschte Handlungen selbst ausführen zu können. Das Ermöglichen von Selbstwirksamkeitserfahrungen ist daher wichtig im Lernprozess.
+Schülerinnen und Schüler sind zu kritischem, reflektiertem und verantwortungsvollem Umgang mit eigenen und fremden Daten in digitalen Medien und insbesondere in sozialen Netzwerken zu motivieren und zu befähigen. Im Mittelpunkt muss dabei das fundierte Fällen selbstständiger Urteile stehen. Dazu ist die Bearbeitung exemplarischer Fälle einschließlich der eigenen Recherche von Informationen besonders relevant.
+Lebensweltbezug und Subjektorientierung ermöglichen es, ein gesellschaftspolitisches Thema als relevant für die Schülerinnen und Schüler darzustellen. Als Lebenswelt ist jener soziale Raum zu bezeichnen, der dem Menschen Handlungs- und Verhaltensmöglichkeiten vorgibt, die er aber auch – in Kommunikation mit seinem Mitmenschen – verändern kann. Um Lebensweltrelevanz im Unterricht zu erhöhen, ist es notwendig, Darstellungen kritisch einzubringen, mit denen die Schülerinnen und Schüler in ihrer Lebenswelt konfrontiert werden (z. B. Social Media, digitale Spiele). Besondere Bedeutung kommt der Dialogfähigkeit in der privaten und öffentlichen Kommunikation zu. Hier soll ein respektvoller Umgang mit anderen Meinungen vermittelt werden.
+Die Themenbereiche sind durch handlungsorientierte Methoden und die Verwendung verschiedener Gestaltungs- und Ausdrucksmittel, Medien und Methoden zu behandeln.
+Neben der Fähigkeit, Inhalte analysieren und beurteilen zu können, kommt der Fähigkeit zur eigenständigen Produktion von digitalen Äußerungen zentrale Bedeutung zu.
+**Lehrstoff:**
+**Gesellschaftliche Aspekte von Medienwandel und Digitalisierung**
+Digitalisierung im Alltag:
+Schülerinnen und Schüler
+- – können die Nutzung digitaler Geräte in ihrem persönlichen Alltag gestalten,
+- – reflektieren die eigene Medienbiografie sowie Medienerfahrungen im persönlichen Umfeld,
+- – beschreiben mögliche Folgen der zunehmenden Digitalisierung im persönlichen Alltag.
+Chancen und Grenzen der Digitalisierung:
+Schülerinnen und Schüler
+- – kennen wichtige Anwendungsgebiete der Informationstechnologie und informationstechnologische Berufe,
+- – sind sich gesellschaftlicher und ethischer Fragen im Zusammenhang mit technischen Innovationen bewusst,
+- – können die gesellschaftliche Entwicklung durch die Teilnahme am öffentlichen Diskurs mitgestalten.
+Gesundheit und Wohlbefinden:
+Schülerinnen und Schüler
+- – reflektieren, welche gesundheitlichen Probleme die übermäßige Nutzung von digitalen Medien nach sich ziehen kann,
+- – vermeiden Gesundheitsrisiken und Bedrohungen für das körperliche und seelische Wohlbefinden in Bezug auf digitale Technologien.
+**Informations-, Daten- und Medienkompetenz**
+Suchen und finden:
+Schülerinnen und Schüler
+- – formulieren ihre Bedürfnisse für die Informationssuche,
+- – planen zielgerichtet und selbstständig die Suche nach Informationen, Daten und digitalen Inhalten mit Hilfe geeigneter Strategien und Methoden (z. B. Suchbegriffe), passender Werkzeuge bzw. nützlicher Quellen.
+Vergleichen und bewerten:
+Schülerinnen und Schüler
+- – wenden Kriterien an, um die Glaubwürdigkeit und Verlässlichkeit von Quellen zu bewerten (Quellenkritik, Belegbarkeit von Wissen),
+- – erkennen und reflektieren klischeehafte Darstellungen und Zuschreibungen in der medialen Vermittlung,
+- – können mit automatisiert aufbereiteten Informationsangeboten eigenverantwortlich umgehen.
+Organisieren:
+Schülerinnen und Schüler
+- – speichern Informationen, Daten und digitale Inhalte sowohl im passenden Format als auch in einer sinnvollen Struktur, in der diese gefunden und verarbeitet werden können.
+Teilen:
+Schülerinnen und Schüler
+- – teilen Informationen, Daten und digitale Inhalte mit anderen durch geeignete digitale Technologien,
+- – kennen die Grundzüge des Urheberrechts sowie des Datenschutzes (insb. das Recht am eigenen Bild) und wenden diese Bestimmungen an.
+**Betriebssysteme und Standard-Anwendungen**
+Grundlagen des Betriebssystems:
+Schülerinnen und Schüler
+- – nutzen die zum Normalbetrieb notwendigen Funktionen eines Betriebssystems einschließlich des Dateimanagements sowie der Druckfunktion.
+Textverarbeitung:
+Schülerinnen und Schüler
+- – geben Texte zügig ein,
+- – strukturieren und formatieren Texte unter Einbeziehung von Bildern, Grafiken und anderen Objekten,
+- – führen Textkorrekturen durch (ggf. unter Zuhilfenahme von Überarbeitungsfunktionen, Rechtschreibprüfung oder Wörterbuch).
+Präsentationssoftware:
+Schülerinnen und Schüler
+- – gestalten Präsentationen unter Einbeziehung von Bildern, Grafiken und anderen Objekten,
+- – beachten Grundregeln der Präsentation (z. B. aussagekräftige Bilder, kurze Texte).
+Tabellenkalkulation:
+Schülerinnen und Schüler
+- – beschreiben den grundlegenden Aufbau einer Tabelle,
+- – legen Tabellen an, ändern und formatieren diese,
+- – führen mit einer Tabellenkalkulation einfache Berechnungen durch und lösen altersgemäße Aufgaben,
+- – stellen Zahlenreihen in geeigneten Diagrammen dar.
+**Mediengestaltung**
+Digitale Medien rezipieren:
+Schülerinnen und Schüler
+- – kennen mediale Gestaltungselemente und können medienspezifische Formen unterscheiden,
+- – erkennen Medien als Wirtschaftsfaktor (z. B. Finanzierung, Werbung),
+- – nehmen die Gestaltung digitaler Medien und damit verbundenes kommunikatives Handeln reflektiert wahr: den Zusammenhang von Inhalt und Gestaltung (z. B. Manipulation), problematische Inhalte (z. B. sexualisierte, gewaltverherrlichende) sowie stereotype Darstellungen in Medien.
+Digitale Medien produzieren:
+Schülerinnen und Schüler
+- – erleben sich selbstwirksam, indem sie digitale Technologien kreativ und vielfältig nutzen,
+- – gestalten digitale Medien mittels aktueller Technologien, ggf. unter Einbeziehung anderer Medien: Texte, Präsentationen, Audiobeiträge, Videobeiträge sowie multimediale Lernmaterialien,
+- – beachten Grundregeln der Mediengestaltung,
+- – veröffentlichen Medienprodukte in geeigneten Ausgabeformaten auf digitalen Plattformen (z. B. Blog).
+Inhalte weiterentwickeln:
+Schülerinnen und Schüler
+- – können Informationen und Inhalte aktualisieren, verbessern sowie zielgruppen-, medienformat- und anwendungsgerecht aufarbeiten.
+**Digitale Kommunikation und Social Media**
+Interagieren und kommunizieren:
+Schülerinnen und Schüler
+- – kennen verschiedene digitale Kommunikationswerkzeuge,
+- – beschreiben Kommunikationsbedürfnisse und entsprechende Anforderungen an digitale Kommunikationswerkzeuge,
+- – schätzen die Auswirkungen des eigenen Verhaltens in virtuellen Welten ab und verhalten sich entsprechend,
+- – erkennen problematische Mitteilungen und nutzen Strategien, damit umzugehen (z. B. Cybermobbing, Hasspostings).
+An der Gesellschaft teilhaben:
+Schülerinnen und Schüler
+- – begreifen das Internet als öffentlichen Raum und erkennen damit verbundenen Nutzen und Risiken.
+Digitale Identitäten gestalten:
+Schülerinnen und Schüler
+- – gestalten und schützen eigene digitale Identitäten reflektiert,
+- – erkennen Manipulationsmöglichkeiten durch digitale Identitäten (z. B. Grooming),
+- – verfolgen den Ruf eigener digitaler Identitäten und schützen diesen.
+Zusammenarbeiten:
+Schülerinnen und Schüler
+- – wissen, wie cloudbasierte Systeme grundsätzlich funktionieren und achten auf kritische Faktoren (z. B. Standort des Servers, Datensicherung),
+- – nutzen verantwortungsvoll passende Werkzeuge und Technologien (etwa Wiki, cloudbasierte Werkzeuge, Lernplattform, ePortfolio).
+**Sicherheit**
+Geräte und Inhalte schützen:
+Schülerinnen und Schüler
+- – sind sich Risiken und Bedrohungen in digitalen Umgebungen bewusst,
+- – überprüfen den Schutz ihrer digitalen Geräte und wenden sich im Bedarfsfall an die richtigen Stellen,
+- – treffen entsprechende Vorkehrungen, um ihre Geräte und Inhalte vor Viren bzw. Schadsoftware/Malware zu schützen.
+Persönliche Daten und Privatsphäre schützen:
+Schülerinnen und Schüler
+- – verstehen, wie persönlich nachvollziehbare Informationen verwendet und geteilt werden können,
+- – treffen Vorkehrungen, um ihre persönlichen Daten zu schützen,
+- – kennen Risiken, die mit Geschäften verbunden sind, die im Internet abgeschlossen werden.
+**Technische Problemlösung**
+Technische Bedürfnisse und entsprechende Möglichkeiten identifizieren:
+Schülerinnen und Schüler
+- – kennen die Bestandteile und Funktionsweise eines Computers und eines Netzwerks,
+- – kennen gängige proprietäre und offene Anwendungsprogramme und zugehörige Dateitypen.
+Digitale Geräte nutzen:
+Schülerinnen und Schüler
+- – schließen die wichtigsten Komponenten eines Computers richtig zusammen und identifizieren Verbindungsfehler,
+- – verbinden digitale Geräte mit einem Netzwerk und tauschen Daten zwischen verschiedenen elektronischen Geräten aus.
+Technische Probleme lösen:
+Schülerinnen und Schüler
+- – erkennen technische Probleme in der Nutzung von digitalen Geräten und melden eine konkrete Beschreibung des Fehlers an die richtigen Stellen.
+**Computational Thinking**
+Mit Algorithmen arbeiten:
+Schülerinnen und Schüler
+- – nennen und beschreiben Abläufe aus dem Alltag,
+- – verwenden, erstellen und reflektieren Codierungen (z. B. Geheimschrift, QR-Code),
+- – vollziehen eindeutige Handlungsanleitungen (Algorithmen) nach und führen diese aus,
+- – formulieren eindeutige Handlungsanleitungen (Algorithmen) verbal und schriftlich.
+Kreative Nutzung von Programmiersprachen:
+Schülerinnen und Schüler
+- – erstellen einfache Programme oder Webanwendungen mit geeigneten Tools, um ein bestimmtes Problem zu lösen oder eine bestimmte Aufgabe zu erfüllen,
+- – kennen unterschiedliche Programmiersprachen und Produktionsabläufe.
+**Schulautonomer Vertiefungslehrstoff (eine Wochenstunde):**
+**Gesellschaftliche Aspekte von Medienwandel und Digitalisierung**
+Chancen und Grenzen der Digitalisierung:
+Schülerinnen und Schüler
+- – erkennen die Wechselwirkungen zwischen Natur, Technik und Gesellschaft,
+- – erkennen Chancen und Risiken der Mediennutzung und geschlechtsspezifische Aspekte.
+Gesundheit und Wohlbefinden:
+Schülerinnen und Schüler
+- – erkennen, wie digitale Technologien soziales Wohlbefinden und Inklusion fördern.
+**Informations-, Daten- und Medienkompetenz**
+Vergleichen und bewerten:
+Schülerinnen und Schüler
+- – erkennen unterschiedliche, auch widersprüchliche Wahrheitsansprüche,
+- – vergleichen, analysieren und bewerten Informationen und digitale Inhalte kritisch (manipulative und monoperspektivische Darstellungen).
+Teilen:
+Schülerinnen und Schüler
+- – kennen Lizenzmodelle, insb. offene (Creative Commons, Open Educational Resources).
+**Betriebssysteme und Standard-Anwendungen**
+Präsentationssoftware:
+Schülerinnen und Schüler
+- – kennen unterschiedliche Präsentationsansichten und wissen, wann man diese einsetzt,
+- – nutzen verschiedene Folienlayouts und Foliendesigns.
+Tabellenkalkulation:
+Schülerinnen und Schüler
+- – erfassen Daten; speichern, ändern und sortieren diese,
+- – suchen gezielt nach Daten und selektieren diese.
+**Mediengestaltung**
+Digitale Medien rezipieren:
+Schülerinnen und Schüler
+- – analysieren Interessen und Bedingungen der Medienproduktion und Medienverbreitung.
+**Digitale Kommunikation und Social Media**
+Interagieren und kommunizieren:
+Schülerinnen und Schüler
+- – wählen zielgerichtet geeignete digitale Technologien für konkrete Kommunikationsszenarien aus und bedenken bei der Auswahl die Interessen der Anbieter von Social Media, den Einfluss von Social Media auf ihre Wahrnehmung der Welt und Art und Umfang der Daten, die durch die Nutzung entstehen.
+An der Gesellschaft teilhaben:
+Schülerinnen und Schüler
+- – nutzen die demokratische Kommunikationskultur durch öffentliche Äußerungen unter Verwendung digitaler Technologien.
+**Technische Problemlösung**
+Technische Bedürfnisse und entsprechende Möglichkeiten identifizieren:
+Schülerinnen und Schüler
+- – formulieren Bedürfnisse für den Einsatz digitaler Geräte,
+- – bewerten mögliche technologische Lösungen und wählen eine passende aus, auch unter Berücksichtigung proprietärer und freier Software.
+Digitale Geräte nutzen:
+Schülerinnen und Schüler
+- – nutzen unterschiedliche digitale Geräte entsprechend ihrer Einsatzmöglichkeiten,
+- – nutzen verschiedene Arten von Speichermedien und Speichersystemen.
+Technische Probleme lösen:
+Schülerinnen und Schüler
+- – nutzen Hilfesysteme bei der Problemlösung,
+- – führen Datensicherungen und -wiederherstellungen aus.
+**Computational Thinking**
+Mit Algorithmen arbeiten:
+Schülerinnen und Schüler
+- – entdecken Gemeinsamkeiten und Regeln (Muster) in Handlungsanleitungen,
+- – erkennen die Bedeutung von Algorithmen in automatisierten digitalen Prozessen (z. B. automatisiertes Vorschlagen von potenziell interessanten Informationen).
+Kreative Nutzung von Programmiersprachen:
+Schülerinnen und Schüler
+- – beherrschen grundlegende Programmierstrukturen (Verzweigung, Schleifen, Prozeduren).
+**Schulautonomer Vertiefungslehrstoff (eine Wochenstunde):**
+**Gesellschaftliche Aspekte von Medienwandel und Digitalisierung**
+Digitalisierung im Alltag:
+Schülerinnen und Schüler
+- – kennen die Dynamik und Bedeutung von Werten, Normen und unterschiedlichen Interessen im Hinblick auf die Nutzung von digitalen Medien (ökonomisch, religiös, politisch, kulturell),
+- – wissen, inwieweit die Nutzung digitaler Technologien der Umwelt schadet oder zum Umweltschutz beiträgt.
+Chancen und Grenzen der Digitalisierung:
+Schülerinnen und Schüler
+- – erkennen Entwicklungen, die eine Gefahr für Chancengleichheit bei der Nutzung von Informationstechnologien darstellen, und nennen Handlungsoptionen.
+Geschichtliche Entwicklung:
+Schülerinnen und Schüler
+- – kennen die geschichtliche Entwicklung der Informations- und Kommunikationstechnologie und Informatik insb. von Social Media unter Berücksichtigung menschenrechtlicher und ethischer Fragestellungen.
+**Informations-, Daten- und Medienkompetenz**
+Vergleichen und bewerten:
+Schülerinnen und Schüler
+- – entwickeln ein Verständnis für die Konstruktion von Medienwirklichkeit durch die Erhebung und Analyse von Informationen und Daten bzw. die Mechanismen der Bild- und Datenmanipulation.
+**Betriebssysteme und Standard-Anwendungen**
+Grundlagen des Betriebssystems:
+Schülerinnen und Schüler
+- – kennen die wichtigsten Aufgaben eines Betriebssystems und die wichtigsten Betriebssysteme.
+Präsentationssoftware:
+Schülerinnen und Schüler
+- – erstellen und formatieren Diagramme,
+- – fügen Effekte wie Animation und Übergang zu Präsentationen hinzu.
+**Mediengestaltung**
+Digitale Medien rezipieren:
+Schülerinnen und Schüler
+- – erkennen und benennen Medieneinflüsse und Wertvorstellungen.
+Digitale Medien produzieren:
+Schülerinnen und Schüler
+- – setzen Wissen über Techniken und Ästhetiken populärer Medienkulturen eigenverantwortlich um,
+- – planen die Produktion von Medien hinsichtlich Inhalt, Format und Zielgruppe.
+Inhalte weiterentwickeln:
+Schülerinnen und Schüler
+- – binden Informationen inhaltlich, organisatorisch und sprachlich in bestehende Wissensorganisationsformate ein.
+**Digitale Kommunikation und Social Media**
+Interagieren und kommunizieren:
+Schülerinnen und Schüler
+- – adaptieren Kommunikationsstrategien für spezifische Zielgruppen,
+- – wenden Verhaltensregeln für die Nutzung digitaler Technologien und zur Interaktion in digitalen Umgebungen an („Netiquette“).
+Digitale Identitäten gestalten:
+Schülerinnen und Schüler
+- – entwickeln ein Bewusstsein für die Pluralität von Onlineidentitäten und die Differenz zur eigenen Persönlichkeit.
+Zusammenarbeiten:
+Schülerinnen und Schüler
+- – formulieren Bedürfnisse für die gemeinsame Erarbeitung von Inhalten und Wissen mit Hilfe digitaler Technologien,
+- – wählen zielgerichtet geeignete Werkzeuge und Technologien für Prozesse der Zusammenarbeit aus.
+**Sicherheit**
+Geräte und Inhalte schützen:
+Schülerinnen und Schüler
+- – verwenden Software zur Verschlüsselung von Daten.
+Persönliche Daten und Privatsphäre schützen:
+Schülerinnen und Schüler
+- – verstehen, wie Anbieter digitaler Services darüber informieren, auf welche Art und Weise persönliche Daten verwendet werden.
+**Technische Problemlösung**
+Technische Bedürfnisse und entsprechende Möglichkeiten identifizieren:
+Schülerinnen und Schüler
+- – passen digitale Umgebungen an die eigenen Bedürfnisse an und treffen persönliche Einstellungen (z. B. barrierefreie Einstellungen im Betriebssystem).
+**Computational Thinking**
+Mit Algorithmen arbeiten:
+Schülerinnen und Schüler
+- – können intuitiv nutzbare Benutzeroberflächen und dahinterstehende technische Abläufe einschätzen.
+Kreative Nutzung von Programmiersprachen:
+Schülerinnen und Schüler
+- – reflektieren die Grenzen und Möglichkeiten von Simulationen.
 **C. FREIGEGENSTÄNDE**
 **VERTIEFUNG BZW. ERGÄNZUNG EINES PFLICHTGEGENSTANDES**
 Siehe die Lehrpläne der einzelnen Pflichtgegenstände im Abschnitt A mit Ausnahme des Erweiterungsbereiches.
@@ -2459,8 +2855,8 @@ Die Schülerinnen und Schüler sollen im Zehn-Finger-Blindschreiben (Grundstellu
 Durch das Erlernen des „königlichen Spieles“ sollen die Schülerinnen und Schüler logisch-systematisches Denken unter Betonung sachgesetzlicher, ökonomischer und ästhetisch-kreativer Gesichtspunkte entwickeln.
 **Spielmusik:**
 Durch das gemeinsame Spielen auf Musikinstrumenten sollen die Schülerinnen und Schüler Freude am Musizieren und musikalisches Verständnis entwickeln und auf das Hören größerer Musikwerke vorbereitet sein. Bei der Wahl der Instrumente ist nach Möglichkeit auf die Eignung zum Zusammenspiel zu achten.
-**Technisches Werken bzw. Textiles Werken:**
-Jener Unterrichtsgegenstand, der von den Schülerinnen und Schülern im Zuge der Alternativstellung nicht gewählt wurde, kann hier im unverbindlichen Bereich angeboten werden. Die Inhalte entsprechen dem jeweiligen Pflichtgegenstand, mit Schwerpunktsetzungen gemäß den Interessen und Bedürfnissen der Schülerinnen und Schüler.
+**Technisches und textiles Werken:**
+Die Inhalte entsprechen dem Pflichtgegenstand, mit Schwerpunktsetzungen gemäß den Interessen und Bedürfnissen der Schülerinnen und Schüler.
 **Verkehrserziehung:**
 Die Schülerinnen und Schüler sollen eine kritische und verantwortungsbewusste Einstellung zum Straßenverkehr erwerben und zu bewusstem Wahrnehmen und überlegtem Handeln in Verkehrssituationen fähig sein.
 **FREMDSPRACHEN**
@@ -2519,6 +2915,174 @@ Siehe Abschnitt C (Freigegenstände).
 Siehe Abschnitt C (Freigegenstände).
 **E. FÖRDERUNTERRICHT**
 Siehe zweiter Teil Abschnitt „Förderunterricht
+**F. UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN**
+**DEUTSCH IN DER DEUTSCHFÖRDERKLASSE**
+**Bildungs- und Lehraufgabe:**
+In Deutschförderklassen soll sichergestellt werden, dass jene Schülerinnen und Schüler, die aufgrund mangelnder Kenntnisse der Unterrichtssprache gemäß § 16 des Schulunterrichtsgesetzes (SchUG), BGBl. Nr. 472/1986, dem Unterricht nicht folgen können und gemäß § 4 Abs. 2 lit. a SchUG bei Einschulung den außerordentlichen Status erhalten haben, diese frühzeitig erlernen und möglichst bald gemeinsam im Klassenverband dem Lehrplan der jeweiligen Schulstufe als außerordentliche Schülerinnen und Schüler mit Deutschförderkurs oder ordentliche Schülerinnen und Schüler folgen können.
+Um einen schnellen Übergang in den Regelunterricht zu gewährleisten, sind Deutschförderklassen grundsätzlich auf ein Semester ausgerichtet. Wenn das Lehrziel laut gesetzlich vorgeschriebenem Testverfahren von der jeweiligen Schülerin oder dem jeweiligen Schüler nicht erreicht wurde, kann die Deutschförderklasse ein weiteres Semester, maximal jedoch vier Semester lang besucht werden.
+Der Lehrplan beschreibt Zielkompetenzen, die für den Wechsel in die Regelklasse notwendig sind. Darüber hinaus gibt der Lehrplan einen Rahmen vor, der den Pädagoginnen und Pädagogen jenen Gestaltungsspielraum bietet, der erforderlich ist, um jedes Kind nach den jeweils eigenen Fähigkeiten und Begabungen zu fördern. Im Sinne eines schnellen Übergangs ist es daher sinnvoll, Bildungssprache (zB Fachwortschatz) anhand bestimmter Gegenstände etwa Mathematik, Geschichte und Sozialkunde/Politische Bildung oder Geographie und Wirtschaftskunde zu erarbeiten und die Förderung der Kinder und Jugendlichen je nach individuellen Lernvoraussetzungen und organisatorischer Umsetzbarkeit auch in diesen Gegenständen zu gewährleisten.
+Für die Unterrichtsgestaltung sind folgende Aspekte zu berücksichtigen:
+- – Aufbau von Sprachkompetenzen in der Alltags- und Bildungssprache, wenn möglich in Bezugnahme auf den Fachwortschatz einzelner Unterrichtsgegenstände der jeweiligen Schulstufe;
+- – Sicherstellung der kontinuierlichen Förderung und der Beachtung einer angemessenen Progression sowohl innerhalb eines Semesters als auch beim Besuch der Deutschförderklasse über mehrere Semester;
+- – Einsatz von Diagnoseinstrumenten, die den kontinuierlichen Sprachaufbau in Deutsch sicherstellen.
+**Didaktische Grundsätze:**
+Ausgangssituation
+Deutsch wird in der Deutschförderklasse gesteuert und zudem in vielen außerschulischen (Lern)Situationen in der zielsprachlichen Umgebung ungesteuert erlernt. Der Unterricht hat an diese besondere sprachliche Ausgangssituation der Schülerinnen und Schüler anzuknüpfen: Es werden Sprechanlässe geboten, die geeignet sind, Kommunikationsmöglichkeiten außerhalb des Unterrichts zu eröffnen. Die soziale Verschränkung mit der Regelklasse von Anfang an ist für den Lernerfolg der Schülerinnen und Schüler von besonderer Bedeutung; jede Möglichkeit die Zweitsprache Deutsch zu sprechen, zu üben und zu festigen sollte ergriffen werden; und Lernorte außerhalb des Klassenzimmers bieten dem Spracherwerb besonders wirkungsvolle Impulse.
+Positive Lernatmosphäre/Geschützter Raum
+Der Unterricht geht vom Sprachhandlungsbedarf der Schülerinnen und Schüler aus und greift ihre aktuellen Erfahrungen mit dem Deutschen als Zweitsprache auf. Dabei wird die Deutschförderklasse zu einem geschützten Lernraum, der eine wertschätzende und respektvolle Lernatmosphäre bietet und in dem die Schülerinnen und Schüler das Gelernte erproben können. Es ist zu beachten, dass sich die Lernenden in ihrer Zweitsprache Deutsch auf einer niedrigeren Stufe bewegen als es ihrem Alter angemessen wäre und so ein Missverhältnis zwischen ihren intellektuellen Fähigkeiten und der sprachlichen Ausdrucksfähigkeit besteht. Wo es sich anbietet, wird der Bezug zu der/den jeweiligen Erst- bzw. Familiensprache/n hergestellt und es können unterschiedliche Erfahrungen und Einstellungen reflektiert werden. Dazu sind Kontakte, Kooperationen und Absprachen wichtig und hilfreich, sowohl mit den Fachlehrpersonen und weiteren Betreuungspersonen als auch nach Möglichkeit mit den muttersprachlichen Lehrkräften und mit den Eltern der Lernenden. Die zeitlich abgestimmte Erarbeitung eines Themas in Deutsch und der jeweiligen Erstsprache bzw. den jeweiligen Erstsprachen der Schülerinnen und Schüler ist sinnvoll und soll bei vorhandenem Angebot des muttersprachlichen Unterrichts anlassbezogen erfolgen. Auch für die Entwicklung der Sprachlernkompetenz, der Selbstkompetenz, der sozialen Kompetenz und der interkulturellen Handlungsfähigkeit ist Kooperation von großer Bedeutung.
+Mehrsprachigkeit
+Die Lehrperson der Deutschförderklasse hat spezifische Aufgaben als Wissensvermittlerin, Sprachlernberaterin und Brückenbauerin zwischen den Sprach-, Bildungs- und Lebenserfahrungen der Schülerinnen und Schüler. Die Schülerinnen und Schüler werden in ihrer Entwicklung der individuellen lebensweltlichen Mehrsprachigkeit und in der Ausbildung von Sprach(en)bewusstsein (language awareness) unterstützt. Ihr gesamtes sprachliches Repertoire wird für den Erwerb der (neuen) Sprache Deutsch genutzt: Sprachenvergleiche, die Nutzung von vorhandenen Fremdsprachenkenntnissen und Reflexionen des Spracherwerbs erweitern die Prozesse der Sprachentwicklung. Sprachliche und kulturelle Gemeinsamkeiten und Unterschiede sind positiv besetzt und werden als Lernanlass gesehen. Sie werden als Möglichkeit zum Austausch genutzt. Die Lehrperson führt die Schülerinnen und Schüler in den Besuch der Schulbibliotheken und – wenn möglich – von öffentlichen Bibliotheken und Mediatheken ein, wo diese die Angebote auch in ihrer Erstsprache nutzen können.
+Alltagssprache vs. Bildungssprache
+Neben der Entwicklung der sprachlichen Handlungsfähigkeit für den (außer-)schulischen Kommunikationsbedarf werden im Rahmen der Sprachförderung in Deutschförderklassen auch die bildungs- und fachsprachlichen Kompetenzen der Lernenden (ua. mündliche und schriftliche Textkompetenz) altersgerecht ausgebildet. Der Weg von der Alltagssprache bis zur Bildungs- und Fachsprache bedarf einer kontinuierlichen Begleitung. Insbesondere in der Sekundarstufe sind Kenntnisse in der Bildungs- und Fachsprache Voraussetzung für eine erfolgreiche Teilnahme am Regelunterricht. Die Deutschförderklasse kann nur einen ersten Grundstein legen für eine sprachliche Entwicklung, die in weiterer Folge sowohl durch weitere Sprachförderung als auch in hohem Maß durch sprachsensiblen Unterricht in allen Fächern unterstützt wird. Dabei orientieren sich die Aussprache und Intonation aller Lehrpersonen an der Standardsprache. Die Schülerinnen und Schüler erhalten (in der Deutschförderklasse) auch die Möglichkeit, ein Bewusstsein für die sprachliche Variation des Deutschen in Österreich zu entwickeln.
+Sprachförderung als Teamarbeit
+Die Sprachentwicklung der Schülerinnen und Schüler, insbesondere die der Bildungssprache, liegt in der Verantwortung aller Lehrpersonen. Sprachsensibler Unterricht und Sprachförderung werden als integrative Bestandteile jeden Unterrichts gesehen, da die Unterrichtssprache Deutsch als zentrales Werkzeug des Lernens und Kommunikationsmittel in allen Fächern von großer Bedeutung ist. Jeder Unterricht ist auch als eine Sprachlernsituation aufzufassen und alle beteiligten Lehrpersonen fungieren als Sprachvorbilder. Die Kooperation aller beteiligten Lehrpersonen mit Unterstützung der Schulleitung ist dabei von großer Bedeutung.
+Methodische Erläuterungen
+Insbesondere die Lehrpersonen, die die Schülerinnen und Schüler in ihrer Sprachentwicklung unterstützen, setzen ihre Sprache gezielt und systematisch ein (auch durch die Versprachlichung von Tätigkeiten), um Wortschatz sowie sprachliche Muster und Strukturen anzubieten. Sie verstehen den Spracherwerb als Prozess, in dessen Verlauf die Schülerin/der Schüler befähigt wird, sprachliche Mittel selbstständig einzusetzen. Das Wissen um die (grammatische) Progression ist dabei grundlegend. Die Lehrperson der Deutschförderklasse setzt Methoden zur Bewusstmachung grammatischer Strukturen ein, dabei wird auch sprachvergleichend gearbeitet. Sie weiß um die Bedeutung von Fehlern als Ausdruck einer individuellen Lernersprache, zB durch Übergeneralisierungen und Übertragungen von Strukturen der Erstsprache auf das Deutsche (Interferenzen). Korrektives Feedback und ein Anleiten zur Selbstkorrektur sind Möglichkeiten darauf zu reagieren. Das Wissen um die Erstsprachen der Schülerinnen und Schüler ermöglicht es, besonderes Augenmerk auf Strukturen und Laute zu legen, die sich von denen in der deutschen Sprache unterscheiden. Gezielte Ausspracheübungen unterstützen die Schülerinnen und Schüler in der Aneignung dieser Laute. In Phasen des freien Sprechens sind Fehler, auch in der Aussprache, zu vernachlässigen, solange die Aussage verständlich ist und das kommunikative Ziel erreicht wird.
+Die Lehrperson ermutigt zum Gebrauch des Deutschen und stellt sprachliche Mittel zur Verfügung, um die Schwierigkeit eines Sprechanlasses, einer (Schreib)Aufgabe oder eines Textes zu reduzieren. Die Wortschatzarbeit ist in engem Zusammenhang mit dem Aufbau von Konzepten zu sehen. Sie steht nicht isoliert, sondern wird immer in eine kommunikative Situation eingebettet. Auf methodische Vielfalt, von strukturiertgelenkten bis sehr offenenspielerischen Übungsformen, ist ebenso zu achten wie auf ganzheitliche Aufgabenstellungen, die unterschiedliche Lerntypen ansprechen. Die Arbeit mit altersgemäßen literarischen Texten unterstützt die Schülerinnen und Schüler in ihrer Sprachentwicklung, indem sie neue Wörter im Textzusammenhang erschließen, schriftsprachliche Ausdrucksweisen hören/lesen und bei vorgelesenen Texten die korrekte Aussprache erfahren. Über literarisches Lernen wird bedeutungsvolles und vertiefendes Lernen zugänglich gemacht. Auch kreative Lese- und Schreibaufgaben, Musik und theaterpädagogische Elemente ermöglichen einen abwechslungsreichen Zugang zur deutschen Sprache und fördern neben dem Ausdruck die Aufmerksamkeit, die Wahrnehmung, die Kooperation und den Selbstwert. Die Lehrperson sorgt dabei für eine klare Trennung von Lern- und Prüfungssituationen. Sprachlernstrategien werden bewusst gemacht und die Selbstkompetenz im Hinblick auf eigenständiges Lernen gestärkt (selbstverantwortliche Lernorganisation).
+Alphabetisierung und Zweitschrifterwerb
+Der Erwerb von Schrift und Rechtschreibung (Orthografie) geht den schriftlichen Fertigkeiten Lesen und Schreiben voraus und verlangt eine intensive Begleitung seitens der Lehrperson von Anfang an. Von großem Vorteil wäre hierbei die Möglichkeit einer zweisprachigen Alphabetisierung. Mit der Alphabetisierung bzw. dem Zweitschrifterwerb (Schreib und Druckschrift) geht der Aufbau phonologischer Bewusstheit (auch in den Erstsprachen) einher, ehe das Schreiben selbst, insbesondere das orthografisch korrekte Schreiben, in den Mittelpunkt rückt. Die Rechtschreibung hat im Verhältnis zu den anderen Kompetenzbereichen einen geringen Stellenwert.
+Umgang mit Heterogenität
+Unterschiedliche Altersgruppen, Vorkenntnisse/-erfahrungen, Lernbiografien, mitgebrachte Sprachen und Schrift sowie unterschiedlicher Sprachstand führen u. U. zu einer sehr heterogenen Lernergruppe, der die Lehrperson mit Binnendifferenzierung begegnet. Dabei müssen auch Unterschiede im Lernalter, im Lerntempo und im Unterstützungsbedarf berücksichtigt werden. Inhaltlich und methodisch differenzierte Lernangebote unterstützen alle Lernenden in ihrer Kompetenzentwicklung: Arbeitsaufträge werden unterschiedlich formuliert und streben verschiedene Lernziele an, zB beim Lernen an Stationen oder durch das Variieren von Fragestellungen im Gespräch. Kooperative Lernformen ermöglichen sprachliche Interaktion und Hilfestellung. Verfügbare Unterrichtsmaterialien können dabei nicht immer passgenau sein, sondern werden als Baukasten genutzt, aus denen Bilder, (Hör)Texte, Übungen und Aufgaben ausgewählt werden. Die Nutzung digitaler Medien ist zu begrüßen, da sie die Individualisierung von Lernangeboten und ein Mehr an Sprachlernanlässen (zB wiederholbare Hörtexte) ermöglichen.
+Einsatz von Diagnoseinstrumenten
+Um möglichst zielgerichtet fördern zu können, sind Sprachstandsbeobachtungen unerlässlich, sobald der Sprachstand Beobachtungen zulässt. Daran schließt die Erstellung individueller Förderpläne an. Wenn möglich sollte auch der Sprachstand in der Erstsprache in Zusammenarbeit mit muttersprachlichen Lehrkräften festgestellt werden.
+**Lehrstoff:**
+Die in der Deutschförderklasse zu erwerbenden Kompetenzen werden in vier Lernbereiche gegliedert, deren Nummerierung keine Hierarchie ausdrückt:
+Lernbereich 1: Mündliche/schriftliche Sprachhandlungskompetenz zur Bewältigung kommunikativer Situationen (=Pragmatik) und mündliche/schriftliche Textkompetenz zur Bewältigung bildungssprachlicher Anforderungen, realisiert mit Hilfe der vier Fertigkeiten:
+- – Hörverstehen und Hör/Sehverstehen
+- – Sprechen/Mündliches Sprachhandeln
+- – Lesen und Leseverstehen
+- – Schreiben/Schriftliches Sprachhandeln
+Lernbereich 2: Linguistische Kompetenzen
+- – Wortschatz
+- – Strukturen: Wortformen (Morphologie), Satzbau (Syntax)
+- – Aussprache
+- – Schrift: Alphabetisierung bzw. Zweitschrifterwerb
+- – Rechtschreibung (Orthografie)
+Lernbereich 3: Sprachlernkompetenz (Sprachlernstrategien)
+Lernbereich 4: Selbstkompetenz, soziale Kompetenz, interkulturelle Handlungsfähigkeit
+Für die Realisierung der kommunikativen Kompetenzen des Lernbereichs 1 mit Hilfe der vier Fertigkeiten sind die sprachlichen Mittel des Lernbereichs 2 die Grundlage und sie haben somit dienende Funktion.
+Sich eine Sprache anzueignen, bedeutet zuallererst, den eigenen Handlungsraum zu erweitern. Im Mittelpunkt der Sprachförderung in der Deutschförderklasse steht deshalb zunächst die Ausbildung der mündlichen und erst in weiterer Folge der schriftlichen kommunikativen Handlungsfähigkeit. Dabei werden die rezeptiven Fertigkeiten („Hörverstehen und Hör/Sehverstehen“ und „Lesen und Leseverstehen“) vor den produktiven Fertigkeiten („Sprechen/Mündliches Sprachhandeln“ und „Schreiben/Schriftliches Sprachhandeln“) entwickelt.
+Für das Lesen und Schreiben sind schriftsprachliche Kenntnisse grundlegend. Die Vermittlung der Schreib und Lesefähigkeit ob als Alphabetisierung für Schülerinnen und Schüler, die bislang nicht lesen und schreiben gelernt haben, oder als Zweitschrifterwerb für Schülerinnen und Schüler, die bereits in ihrer Erstsprache alphabetisiert sind geht diesen Prozessen voraus.
+Schulische Lernangebote wecken die Motivation, das erworbene Wissen und Können in vielfältigen Kontexten anzuwenden. Um eine systematische Kompetenzentwicklung jeder Schülerin und jedes Schülers zu ermöglichen, werden je nach Alter und Entwicklungsstand der Kinder unterschiedliche inhaltliche und methodische Schwerpunkte gesetzt. Die Themen und Lernsituationen beziehen sich sowohl auf Lebens- bzw. Handlungsbereiche der Schülerinnen und Schüler, wie Familie, Freizeit oder Öffentlichkeit, als auch auf die Lehrpläne der Unterrichtsgegenstände der jeweiligen Schulstufe. So ist kompetenzorientiertes Lernen einerseits an der Lebenswelt der Schülerinnen und Schüler ausgerichtet und eröffnet andererseits allen Schülerinnen und Schülern Zugänge zum fachlichen Lernen. Letzteres kann durch die konkrete Erarbeitung der sprachlichen Grundlagen der Unterrichtsgegenstände (wie Fachwortschatz und fachsprachliche Strukturen) auf die Teilnahme vorbereiten, wodurch eine sinnvolle Verknüpfung von Sprach- und Fachlernen sichergestellt wird. Dafür ist eine intensive Kooperation zwischen der Lehrperson der Deutschförderklasse und den Fachlehrpersonen notwendig. Die Vermittlung sprachlicher Kompetenzen soll deshalb auch über die Vermittlung der fachlichen Grundlagen in den Grundkompetenzen (zB Mathematik oder Englisch) erfolgen.
+Die im Folgenden tabellarisch aufgeführten Anforderungen benennen Kompetenzen, die die Schülerin bzw. der Schüler erwirbt und in altersgemäßen Kommunikationssituationen nachweisen muss. Im Unterricht werden die Kompetenzbereiche nicht isoliert behandelt, sondern sind Bestandteile eines Gesamtzusammenhangs.
+Kommunikative Kompetenzen
+Lernbereich 1:
+Mündliche/schriftliche Sprachhandlungskompetenz zur Bewältigung kommunikativer Situationen (=Pragmatik) und mündliche/schriftliche Textkompetenz zur Bewältigung bildungssprachlicher Anforderungen
+Kompetenzbereich Hörverstehen und Hör-/Sehverstehen
+Die Schülerin/der Schüler versteht wesentliche Informationen in Gesprächen und sehr einfachen gesprochenen Texten zu vertrauten und konkreten Themen in Alltagssituationen sowie unterrichts- und sachbezogene mündliche Sprachhandlungen in der Standardsprache, vorausgesetzt es wird deutlich und langsam gesprochen. Sie/Er kann darauf sach- und situationsgerecht reagieren und bei Bedarf nachfragen.
+Die Schülerin/der Schüler
+- – versteht unterrichtstypische Sprachhandlungen (Fragen, Arbeitsanweisungen, Aufforderungen, Ankündigungen, Erklärungen).
+- – versteht das Thema von kurzen Gesprächen, an denen sie/er nur als Zuhörer/in beteiligt ist.
+- – erschließt die Hauptaussage einfacher sprachlicher Äußerungen und Gespräche im Unterrichtsalltag bzw. einfacher Sachdarstellungen aus dem Sprechkontext und entnimmt ihnen gezielt wesentliche Informationen
+- – versteht die Hauptaussage einfacher und kurzer (auch literarischer) gesprochener Texte sowie klar strukturierter Situationen (zB Rollenspiele).
+- – folgt kurzen und sprachlich einfachen Medienausschnitten zu bekannten Alltags- sowie Sachthemen (Hörtexte bzw. Hör-/Sehtexte wie Radio, Fernsehen, Film) und versteht deren Hauptaussage.
+Kompetenzbereich Sprechen/Mündliches Sprachhandeln
+Die Schülerin/der Schüler kann über vertraute Themen ihrer/seiner Lebenswelt und Sachverhalte mit einem begrenzten Repertoire an Wörtern und Strukturen zusammenhängend kommunizieren (mündliche Textkompetenz). Sie/Er bewältigt zunehmend komplexer werdende Sprachhandlungen in der mündlichen schulischen Interaktion. Dabei kann sie/er noch elementare und das Verständnis störende Fehler machen.
+Die Schülerin/der Schüler
+- – reagiert auf einfache Sprachhandlungen anderer und stellt selbst sprachliche Kontakte in vertrauten Situationen her, kann diese weiterführen und beenden.
+- – wendet in kurzen, zielorientierten Alltagsgesprächen erlernte Wendungen und Ausdrücke an, kann sie an unterschiedliche Sprechsituationen anpassen und neu kombinieren, sofern es sich um einen vertrauten Kontext handelt.
+- – bewältigt in einfacher Form Gespräche mit berichtendem, beschreibendem und erzählendem Charakter zu vertrauten Themen (Erfahrungen, Erlebnisse, Beobachtungen, Sachverhalte).
+- – holt in kurzen und einfachen Dialogen Informationen ein und gibt Informationen weiter.
+- – benennt und beschreibt Gegenstände, Personen, Lebewesen, Tätigkeiten, einfache Sachverhalte und Ereignisse (zB persönliche Daten, Familie, Schule, Essen, Wohnen, Freizeit, Natur und Umwelt).
+- – drückt in kurzen, einfachen Sätzen konkrete Bedürfnisse, Beobachtungen, Meinungen, Gefühle und Stimmungen in vertrauten Situationen aus (zustimmen, ablehnen, Vorlieben äußern, fragen, nachfragen, auffordern, bitten, wünschen, danken, ua.).
+- – begründet in einfacher Form Handlungen, Meinungen, Wünsche, Ziele, Absichten.
+- – erzählt eine einfache zusammenhängende Geschichte anhand von Bildern, Stichwörtern oder anderen Impulsen bzw. gibt in einfachen zusammenhängenden Sätzen die Handlung von Geschichten, Büchern, Filmen wieder.
+- – fasst in einfachen zusammenhängenden Sätzen die Hauptaussage von Sachtexten zu vertrauten Themen zusammen.
+- – trägt eine vorbereitete Präsentation zu einem vertrauten Thema (Familie, Freizeit, Ausbildung) bzw. Arbeitsergebnisse zu einem vertrauten Sachthema vor und beantwortet einfache Informationsfragen.
+- – bewältigt einfache und kurze mündliche Sprachhandlungen in formellen Situationen.
+- – kennt und versteht basale Gesprächsregeln (zB anderen aufmerksam zuhören, andere aussprechen lassen, Blickkontakt aufnehmen bzw. erwidern, Redebedarf anzeigen, je nach Situation leise oder laut sprechen), versucht diese einzuhalten und besitzt das Wissen um Konventionen.
+- – wendet stimmliche (Lautstärke, Betonung, Pause, Sprechtempo) und körpersprachliche (Mimik, Gestik) Mittel der Kommunikation an.
+- – wendet im Fall von Nichtverstehen Strategien wie zB Nachfragen, Bitten um sprachliche Hilfe oder Klärung an und kann auch ihre/seine Erstsprache oder weitere Sprachen als Brücken-sprache(n) nutzen.
+Kompetenzbereich Lesen und Leseverstehen
+Die Schülerin/der Schüler liest und versteht kurze, einfache Texte (unterschiedliche Textsorten) zu vertrauten und konkreten Themen. Sie/Er erschließt sich deren Hauptaussage/n und entnimmt ihnen gezielt wesentliche Detailinformationen. Sie/Er nutzt dabei Hilfestellungen zur Texterschließung (zB Wortschatzliste, Bilder, Fragen).
+Die Schülerin/der Schüler
+  - – verfügt über grundlegendes Leseverständnis auf der Wort und Satzebene.
+  - – versteht wesentliche Informationen kurzer, konkreter schriftlicher Äußerungen und Arbeitsanweisungen.
+  - – liest einfache (auch literarische) Texte zu vertrauten Themen mit vorwiegend bekanntem Wortschatz, versteht sie global und entnimmt ihnen gezielt die wesentlichen Informationen.
+  - – versteht kurze und einfache authentische Texte zu vertrauten Themen global und entnimmt ihnen gezielt Detailinformationen (zB Texte aus Jugendzeitschriften, Zeitungsartikel, Fernseh-/Veranstaltungsprogramme, Gebrauchsanweisungen, Formulare, Prospekte, Broschüren, Fahrpläne u. Ä.).
+  - – liest einen kurzen einfachen Text möglichst ausspracherichtig vor.
+  - – erschließt sich den Wortschatz und den Inhalt von kurzen, einfachen Texten mit Hilfe geeigneter Techniken, zB mittels (elektronischer) Nachschlagewerke.
+  - – nutzt Textsignale (Überschrift, Zwischenüberschrift, Hervorhebungen, Absätze, Einrückungen, Gliederungszeichen, begleitende Bildelemente) zum Textverständnis.
+  - – erschließt sich, mit Unterstützung, das Internet als Lesequelle.
+Kompetenzbereich Schreiben/Schriftliches Sprachhandeln
+Die Schülerin/der Schüler verfasst kurze, einfache Texte (unterschiedliche, aber bekannte Textsorten) zu vertrauten Themen ihrer/seiner Lebenswelt mit einem begrenzten Repertoire an Wörtern und Strukturen. Sie/Er nutzt dabei sprachliche Vorgaben als Hilfestellung. Sie/Er kann dabei noch elementare Fehler machen, dennoch wird klar, was sie/er ausdrücken möchte.
+Die Schülerin/der Schüler
+- – verfügt über grundlegende Kenntnisse der Schreibweise von Wörtern und Sätzen.
+- – benennt und beschreibt Gegenstände, Personen, Lebewesen, Tätigkeiten, einfache Sachverhalte und Ereignisse mit einem begrenzten Wortschatz und einfachen Strukturen (zB persönliche Daten, Familie, Schule, Essen, Wohnen, Freizeit, Natur und Umwelt).
+- – verfasst einfache persönliche Mitteilungen (Notizen, Einladungen, E-Mails, SMS, Nachrichten in Social Media ua.).
+- – verfasst kurze und einfache Geschichten anhand von Bildern, Stichwörtern oder anderen Impulsen und stellt dabei einfache Satzverbindungen her (und, aber, weil, zuerst, dann, und dann).
+- – bewältigt in einfacher Form schriftliche Sprachhandlungen mit berichtendem, beschreibendem und erzählendem Charakter zu vertrauten Themen (Erfahrungen, Erlebnisse, Beobachtungen, Sachverhalte).
+- – verfasst einfache, kurze zusammenhängende Texte zu vertrauten Themen (Notizen, Beschreibungen, Zusammenfassungen).
+- – hält gehörte, gelesene und medial vermittelte einfache und kurze Informationen stichwortartig fest.
+- – verfasst einfache Präsentationen zu bekannten Themen und fasst Arbeitsergebnisse in einfacher Form schriftlich zusammen (Mind-Maps, Cluster u. Ä.).
+- – gestaltet einfache kreative Aufgaben zu Textvorlagen, wie Reime, Gedichte, Lieder, Sachtexte, Leserbriefe.
+- – verwendet die wichtigsten Satzzeichen sinnbezogen (Punkt, Frage-, Ruf- und Redezeichen).
+- – nutzt unter Anleitung einfache Überarbeitungsstrategien, um eigene Texte weiterzuentwickeln (sprachlich, inhaltlich, orthografisch).
+Lernbereich 2: Linguistische Kompetenzen
+Kompetenzbereich Wortschatz
+Die Schülerin/der Schüler verfügt über einen gesicherten altersgemäßen Grundwortschatz (rezeptiv und produktiv) zur Ausführung der im Lernbereich 1 genannten Sprachhandlungen sowie über Ausschnitte aus dem Aufbauwortschatz und Fachwortschatz, die für ein Folgen des Unterrichts in der Regelklasse gebraucht werden.
+Die Schülerin/der Schüler
+- – verfügt in aktiver Sprachverwendung über grundlegende idiomatische Wendungen und einen standardsprachlich korrekten Grundwortschatz, der sich auf sein/ihr unmittelbares Lebensumfeld bezieht, muss aber noch nach Worten suchen.
+- – erweitert in Ansätzen ihren/seinen passiven Aufbauwortschatz und Fachwortschatz über den Grundwortschatz hinaus, um verschiedene sach und fachbezogene Unterrichtsaufgaben erledigen zu können.
+- – verfügt in Alltagssituationen und im Unterricht über einige wichtige memorierte Wendungen (chunks).
+- – erweitert ihren/seinen Wortschatz in vernetzter Form auf verschiedenen Ebenen kontinuierlich (ua. Wortbedeutung, Wortfeld, Wortfamilie, Oberbegriffe, Stilebenen).
+- – fragt aktiv nach Bezeichnungen, Bedeutungen, Zusammenhängen und erschließt sich Bedeutungen aus dem Kontext sowie mit Hilfe von Wortbildungsregeln.
+- – nutzt Hilfsmittel effektiv (zB ein- und zweisprachiges Wörterbuch, Bildwörterbuch, Bild-Wort-Kartei, digitale Wörterbücher und Lern-Apps etc.).
+Kompetenzbereich Strukturen
+Die Schülerin/der Schüler verfügt über ein Repertoire häufig verwendeter Strukturen zur Ausführung der im Lernbereich 1 genannten Sprachhandlungen. Sie/Er kann reguläre grammatische Formen erkennen und anwenden. Sie/Er kann noch elementare Fehler machen, zum Beispiel Subjekt-Verb-Kongruenz, Verbstellung oder Verwendung von Zeitformen.
+Die Schülerin/der Schüler
+- – verwendet einfache Satzmuster und Wendungen, um über sich selbst, andere Personen, Situationen oder Orte zu informieren.
+- – beschreibt ihr/ihm vertraute Handlungen, Ereignisse und Sachverhalte als gegenwärtig, vergangen oder zukünftig.
+- – drückt Bitten, Wünsche, Erlaubnisse, Verbote, Möglichkeiten, Fähigkeiten, Erwartungen, Verneinungen und Verpflichtungen aus.
+- – drückt Modalitäten aus, zB mit Modalverben.
+- – verbindet Wortgruppen und einfache Sätze mit Konnektoren (zB und, und dann, dann, wenn, aber, weil).
+- – formuliert Fragen und Antworten.
+- – stellt in spielerischer Form einfache Sprachvergleiche (auf Wort- und Satzebene) Formen und Strukturen (auch zwischen Sprachen, zB Verbstellung, Verbformen, Verneinung, Wochentage in mehreren Sprachen) an.
+Kompetenzbereich Aussprache
+Die Schülerin/der Schüler verwendet Artikulation und Intonation, die sich an der Standardsprache orientieren, weitgehend richtig, es kommt jedoch noch zu Interferenzen mit dem Lautsystem der Erstsprache.
+Die Schülerin/der Schüler
+- – bildet die meisten Laute und Lautgruppen korrekt.
+- – bildet und unterscheidet ähnlich klingende Laute.
+- – bildet kurze und lange, offene und geschlossene Vokale (zB in hoffen/Hof).
+- – bildet Konsonantenhäufungen (zB in Herbst, springst, ängstlich).
+- – macht unterschiedliche Sprechabsichten wie Aussage, Frage oder Aufforderung durch den richtigen Einsatz der Prosodie deutlich.
+- – wendet Artikulation und Intonation in Lautgedichten, Wortspielen, Zungenbrechern u. Ä. an.
+Kompetenzbereich Schrift
+Die Schülerin/der Schüler kennt die grundlegenden Laut-Buchstaben-Verbindungen der Standardsprache und kann alle Buchstaben der Schreib- und Druckschrift richtig schreiben.
+Die Schülerin/der Schüler
+- – entwickelt Fähigkeiten im Bereich der phonologischen Bewusstheit, beispielsweise werden Reime, Silben, Anlaute, Endlaute, Wortlängen und Lautsynthesen unabhängig von ihrer Schreibweise richtig erkannt.
+- – erkennt Laute und Buchstaben als kleinste bedeutungsunterscheidende Elemente (Haus/Maus, Hase/Hose).
+- – kennt den Unterschied zwischen Buchstabe und Laut.
+- – wandelt Buchstaben in Laute um.
+- – stellt Verbindungen zwischen den Lauten her (Lautverschmelzung).
+- – ordnet einem bestimmten Laut den korrekten Buchstaben zu und schreibt ihn auf.
+- – ordnet einem bestimmten Laut die korrekten Buchstabengruppe zu und schreibt sie richtig (ei, ie, eu, äu, au, sch, st, sp, qu, ck, ch, usw.).
+- – schreibt Wörter des erlernten Wortschatzes, einfache Sätze und kurze, einfache Texte in gut lesbarer Schrift.
+- – verwendet beim Schreiben eine ökonomische Stifthaltung und erreicht ein möglichst zügiges Schreibtempo.
+- – kennt und nutzt die Vorteile einer ordentlichen Heftführung, beispielsweise Hinzufügen des Datums, Beachten von Rändern, Einsatz typographischer Mittel, Schreibrichtung, Orientierung im Heft.
+Kompetenzbereich Rechtschreibung
+Die Schülerin/der Schüler verfügt über Einsicht in erste orthografische Prinzipien innerhalb ihres/seines produktiven Wortschatzes.
+Die Schülerin/der Schüler
+- – kennt und verwendet orthografische und grammatische Regel- und Merkelemente, wobei es zum Teil noch zu Übergeneralisierungen kommt.
+- – kennt die elementaren Regeln der Groß- und Kleinschreibung und die wichtigsten Interpunktionszeichen.
+- – fragt aktiv nach einer bestimmten Schreibung und verfügt über Nachschlagetechniken (analog und digital).
+Überfachliche Kompetenzen
+Lernbereich 3: Sprachlernkompetenz (Sprachlernstrategien)
+Kompetenzbereich Sprachlernkompetenz
+Die Schülerin/der Schüler wendet Sprachlernstrategien mit Unterstützung und/oder selbstständig an, um Wortschatz und Sprachhandlungsfähigkeit zu erweitern.
+Konkrete Sprachlernstrategien finden sich als Kompetenzbeschreibungen der Fertigkeiten und der sprachlichen Mittel (Lernbereiche 1 und 2).
+Lernbereich 4: Selbstkompetenz, Soziale Kompetenz, Interkulturelle Handlungsfähigkeit
+Kompetenzbereich Selbstkompetenz
+Die Schülerin/der Schüler kann ihre/seine Stärken und Fähigkeiten realistisch einschätzen und entsprechend einbringen, übernimmt Eigenverantwortung, zeigt Eigeninitiative und Engagement, hat Zutrauen zu sich selbst und in ihre/seine Sprach(lern)fähigkeiten und ist motiviert, Neues zu lernen oder zu schaffen. Siehe auch Soziale und personale Kompetenzen. Lehrplanbezüge
+Kompetenzbereich Soziale Kompetenz
+Die Schülerin/der Schüler lernt mit und von anderen, hilft anderen und bittet selbst um Unterstützung, hält vereinbarte Regeln ein, übernimmt Verantwortung und ist konfliktfähig.
+Siehe auch Soziale und personale Kompetenzen. Lehrplanbezüge
+Kompetenzbereich Interkulturelle Handlungsfähigkeit
+Die Schülerin/der Schüler ist zum Umgang mit gesellschaftlicher Vielfalt befähigt.
+**WEITERE PFLICHTGEGENSTÄNDE UND VERBINDLICHE ÜBUNGEN**
+Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten A und B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**FREIGEGENSTÄNDE UND UNVERBINDLICHE ÜBUNGEN**
+Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40207229","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
@@ -2536,8 +3100,8 @@ Siehe Anlage 1.
 DRITTER TEIL
 SCHUL- UND UNTERRICHTSPLANUNG
 Siehe Anlage 1.
-VIERTER TEIL
-STUNDENTAFEL
+**VIERTER TEIL**
+**STUNDENTAFELN**
 - 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 Pflichtgegenstände und verbindliche Übungen:
 | Pflichtgegenstände *1) | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
@@ -2552,10 +3116,11 @@ Pflichtgegenstände und verbindliche Übungen:
 | Physik | 3,5-10 |
 | Musikerziehung | 20-24 *10) |
 | Bildnerische Erziehung | 5,5-12 |
-| Technisches und textiles Werken *4) | 5,5-12 |
+| Technisches und textiles Werken | 5,5-12 |
 | Bewegung und Sport | 11-19 |
 | Ernährung und Haushalt | 1-4 |
 | Verbindliche Übung Berufsorientierung | 0-1 | 0-1 | 1-2 | 1-2 | 2-4 *3) |
+| Verbindliche Übung Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-4*11) |
 | Sonstige verbindliche Übungen | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 | Gesamtwochenstundenzahl | 29-33 | 30-34 | 31-35 | 32-36 | 127-131 |
 Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln wie Anlage 1.
@@ -2563,8 +3128,9 @@ __________________________
 - *1) Bei Führung des Pflichtgegenstandes „Zweite lebende Fremdsprache“ sind mindestens sechs Wochenstunden über zwei Jahre vorzusehen und der Pflichtgegenstand „Lebende Fremdsprache“ ist als „Erste lebende Fremdsprache“ zu bezeichnen.
 - *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Musikerziehung die Wochenstundenanzahl aus Z 2 der Anlage 2 zu Grunde zu legen.
 - *3) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden
-- *4) Eine abwechselnde Führung der Gegenstandsteile „technisches Werken“ und „textiles Werken“ ist bei Bedarf möglich. Dabei ist darauf zu achten, dass innerhalb eines Schuljahres beide Gegenstandsteile gleich stark vertreten sind.
+(Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 - *10) Pro Schulstufe einschließlich einer Wochenstunde Instrumentalunterricht sowie einer Wochenstunde instrumentales oder vokales Musizieren im Ensemble.
+- *11) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 Pflichtgegenstände und verbindliche Übungen:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
@@ -2579,18 +3145,33 @@ Pflichtgegenstände und verbindliche Übungen:
 | Physik | - | 1 | 2 | 2 | 5 |
 | Musikerziehung | 7 | 6 | 5 | 5 | 23 *10) |
 | Bildnerische Erziehung | 2 | 1 | 2 | 2 | 7 |
-| Technisches und textiles Werken *4) | 2 | 2 | 2 | 2 | 8 |
+| Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 |
 | Bewegung und Sport | 3 | 3 | 3 | 2 | 11 |
 | Ernährung und Haushalt | - | 1 | - | - | 1 |
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
+| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*11) |
 | Gesamtwochenstundenzahl | 32 | 33 | 32-33 | 33-34 | 131 |
 Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln wie Anlage 1.
 _______________________
 - *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Musikerziehung die Wochenstundenanzahl aus Z 2 der Anlage 2 zu Grunde zu legen.
-- *4) Eine abwechselnde Führung der Gegenstandsteile „technisches Werken“ und „textiles Werken“ ist bei Bedarf möglich. Dabei ist darauf zu achten, dass innerhalb eines Schuljahres beide Gegenstandsteile gleich stark vertreten sind.
+(Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 - *6) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4 Klasse integriert in den Unterricht von Pflichtgegenständen.
 - *10) Pro Schulstufe einschließlich einer Wochenstunde Instrumentalunterricht sowie einer Wochenstunde instrumentales oder vokales Musizieren im Ensemble.
+- *11) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
 _____________________________
+- 3. Stundentafel der Deutschförderklassen
+Pflichtgegenstände und verbindliche Übungen:
+| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester |
+| Deutsch in der Deutschförderklasse | 20 |
+| Religion | 2 |
+| Weitere Pflichtgegenstände und verbindliche Übungen*1) | x*2) |
+| Gesamtwochenstundenzahl | x*3) |
+Freigegenstände und unverbindliche Übungen:
+Wie Stundentafel der Neuen Mittelschule (Ziffer 2 Abschnitt f)
+__________________________
+*1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Neuen Musikmittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+*2) Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Neuen Musikmittelschule.
 **FÜNFTER TEIL**
 **LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 Siehe Anlage 1.
@@ -2678,6 +3259,13 @@ Siehe Anlage 1.
 Siehe Anlage 1.
 **D. UNVERBINDLICHE ÜBUNGEN**
 Siehe Anlage 1.
+**E. UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN**
+**DEUTSCH IN DER DEUTSCHFÖRDERKLASSE**
+Wie Anlage 1 Sechster Teil Abschnitt F
+**WEITERE PFLICHTGEGENSTÄNDE UND VERBINDLICHE ÜBUNGEN**
+Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten A und B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**FREIGEGENSTÄNDE UND UNVERBINDLICHE ÜBUNGEN**
+Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40207230","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
@@ -2696,8 +3284,7 @@ Siehe Anlage 1.
 **SCHUL- UND UNTERRICHTSPLANUNG**
 Siehe Anlage 1.
 **VIERTER TEIL**
-**VIERTER TEIL**
-**STUNDENTAFEL**
+**STUNDENTAFELN**
 - 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 Pflichtgegenstände und verbindliche Übungen:
 | Pflichtgegenstände *1) | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
@@ -2712,10 +3299,11 @@ Pflichtgegenstände und verbindliche Übungen:
 | Physik | 3,5-10 |
 | Musikerziehung | 5- 10 |
 | Bildnerische Erziehung | 5,5-12 |
-| Technisches und textiles Werken *4) | 5,5-12 |
+| Technisches und textiles Werken | 5,5-12 |
 | Bewegung und Sport (einschließlich speziellem Konditions- und Skitraining) | 28-30 |
 | Ernährung und Haushalt | 1-4 |
 | Verbindliche Übung Berufsorientierung | 0-1 | 0-1 | 1-2 | 1-2 | 2-4 *3) |
+| Verbindliche Übung Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-4*5) |
 | Sonstige verbindliche Übungen | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 | Gesamtwochenstundenzahl | 29-33 | 30-34 | 31-35 | 32-36 | 127-131 |
 Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln wie Anlage 1.
@@ -2723,7 +3311,8 @@ _________________________
 - *1) Bei Führung des Pflichtgegenstandes „Zweite lebende Fremdsprache“ sind mindestens sechs Wochenstunden über zwei Jahre vorzusehen und der Pflichtgegenstand „Lebende Fremdsprache“ ist als „Erste lebende Fremdsprache“ zu bezeichnen.
 - *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 3 zu Grunde zu legen.
 - *3) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden
-- *4) Eine abwechselnde Führung der Gegenstandsteile „technisches Werken“ und „textiles Werken“ ist bei Bedarf möglich. Dabei ist darauf zu achten, dass innerhalb eines Schuljahres beide Gegenstandsteile gleich stark vertreten sind.
+(Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
+- *5) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 Pflichtgegenstände und verbindliche Übungen:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
@@ -2738,17 +3327,32 @@ Pflichtgegenstände und verbindliche Übungen:
 | Physik | - | 1 | 2 | 2 | 5 |
 | Musikerziehung | 2 | 1 | 1 | 1 | 5 |
 | Bildnerische Erziehung | 2 | 2 | 1 | 2 | 7 |
-| Technisches und textiles Werken *4) | 2 | 2 | 2 | 2 | 8 |
+| Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 |
 | Bewegung und Sport (einschließlich speziellem Konditions- und Skitraining) | 8 | 7 | 7 | 7 | 29 |
 | Ernährung und Haushalt | - | 1 | - | - | 1 |
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
+| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*7) |
 | Gesamtwochenstundenzahl | 32 | 33 | 33 | 33 | 131 |
 Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln wie Anlage 1.
 ___________________________
 - *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 3 zu Grunde zu legen.
-- *4) Eine abwechselnde Führung der Gegenstandsteile „technisches Werken“ und „textiles Werken“ ist bei Bedarf möglich. Dabei ist darauf zu achten, dass innerhalb eines Schuljahres beide Gegenstandsteile gleich stark vertreten sind.
+(Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 - *6) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4 Klasse integriert in den Unterricht von Pflichtgegenständen.
+- *7) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
 ___________________________________
+- 3. Stundentafel der Deutschförderklassen
+Pflichtgegenstände und verbindliche Übungen:
+| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester |
+| Deutsch in der Deutschförderklasse | 20 |
+| Religion | 2 |
+| Weitere Pflichtgegenstände und verbindliche Übungen*1) | x*2) |
+| Gesamtwochenstundenzahl | x*3) |
+Freigegenstände und unverbindliche Übungen:
+Wie Stundentafel der Neuen Mittelschule (Ziffer 2 Abschnitt f )
+_________________________
+*1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Neuen Sportmittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+*2) Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Neuen Sportmittelschule.
 **FÜNFTER TEIL**
 **LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 Siehe Anlage 1.
@@ -2830,6 +3434,13 @@ Siehe Anlage 1.
 Siehe Anlage 1.
 **D. UNVERBINDLICHE ÜBUNGEN**
 Siehe Anlage 1.
+**E. UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN**
+**DEUTSCH IN DER DEUTSCHFÖRDERKLASSE**
+Wie Anlage 1 Sechster Teil Abschnitt F
+**WEITERE PFLICHTGEGENSTÄNDE UND VERBINDLICHE ÜBUNGEN**
+Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten A und B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**FREIGEGENSTÄNDE UND UNVERBINDLICHE ÜBUNGEN**
+Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40207231","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
@@ -2848,7 +3459,7 @@ Siehe Anlage 1.
 **SCHUL- UND UNTERRICHTSPLANUNG**
 Siehe Anlage 1.
 **VIERTER TEIL**
-**STUNDENTAFEL**
+**STUNDENTAFELN**
 - 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
 Pflichtgegenstände und verbindliche Übungen:
 | Pflichtgegenstände *1) | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
@@ -2863,10 +3474,11 @@ Pflichtgegenstände und verbindliche Übungen:
 | Physik | 3,5-10 |
 | Musikerziehung | 3- 10 |
 | Bildnerische Erziehung | 2- 12 |
-| Technisches und textiles Werken *4) | 2- 12 |
+| Technisches und textiles Werken | 2- 12 |
 | Bewegung und Sport (einschließlich speziellem Konditions- und Skitraining) *10) | 46-48 |
 | Ernährung und Haushalt | 1-4 |
 | Verbindliche Übung Berufsorientierung | 0-1 | 0-1 | 1-2 | 1-2 | 2-4 *3) |
+| Verbindliche Übung Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-4*11) |
 | Sonstige verbindliche Übungen | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 | Gesamtwochenstundenzahl | 30-34 | 31-35 | 32-36 | 33-37 | 130-137 |
 Freigegenstände und unverbindliche Übungen wie Anlage 1.
@@ -2875,8 +3487,9 @@ _________________________
 - *1) Bei Führung des Pflichtgegenstandes „Zweite lebende Fremdsprache“ sind mindestens sechs Wochenstunden über zwei Jahre vorzusehen und der Pflichtgegenstand „Lebende Fremdsprache“ ist als „Erste lebende Fremdsprache“ zu bezeichnen.
 - *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 4 zu Grunde zu legen.
 - *3) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden
-- *4) Eine abwechselnde Führung der Gegenstandsteile „technisches Werken“ und „textiles Werken“ ist bei Bedarf möglich. Dabei ist darauf zu achten, dass innerhalb eines Schuljahres beide Gegenstandsteile gleich stark vertreten sind.
+(Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 - *10) Dem unterschiedlichen Stundenerfordernis in der Vorbereitungs- (September bis November), Wettkampf- (Dezember bis März) und Übergangsperiode (April bis Juni) kann durch eine Anpassung der Wochenstundenanzahl in diesen Abschnitten nachgekommen werden. Übers ganze Jahr betrachtet ist die vorgegebene Wochenstundenanzahl jedoch einzuhalten. Die Jahresplanung hat darauf Bedacht zu nehmen und ist der Schulbehörde 1. Instanz verbindliche vorzulegen.
+- *11) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 Pflichtgegenstände und verbindliche Übungen:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) 1. Kl. 2. Kl. 3. Kl. 4. Kl. | Summe |
@@ -2891,28 +3504,43 @@ Pflichtgegenstände und verbindliche Übungen:
 | Physik | - | 1 | 2 | 2 | 5 |
 | Musikerziehung | 1 | - | 1 | 1 | 3 |
 | Bildnerische Erziehung | - | 1 | - | 1 | 2 |
-| Technisches und textiles Werken *4) | 1 | 1 | 1 | 1 | 4 |
+| Technisches und textiles Werken | 1 | 1 | 1 | 1 | 4 |
 | Bewegung und Sport (einschließlich speziellem Konditions- und Skitraining) *10) | 12 | 12 | 11 | 12 | 47 |
 | Ernährung und Haushalt | - | 1 | - | - | 1 |
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
+| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*11) |
 | Gesamtwochenstundenzahl | 32 | 34 | 34-35 | 36-37 | 137 |
 Freigegenstände und unverbindliche Übungen wie Anlage 1.
 Förderunterricht: Siehe den Abschnitt Förderunterricht im zweiten Teil der Anlage 1. Im Hinblick auf die saisonalen Schwankungen der Wochenstundenanzahl in Bewegung und Sport kann das Ausmaß des Förderunterrichts auf maximal das Doppelte des angegebenen Stundenausmaßes erhöht werden, um die Schülerinnen und Schüler beim Nachholen des versäumten Lehrstoffes zu unterstützen.
 ___________________________
 - *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Neuen Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 4 zu Grunde zu legen.
-- *4) Eine abwechselnde Führung der Gegenstandsteile „technisches Werken“ und „textiles Werken“ ist bei Bedarf möglich. Dabei ist darauf zu achten, dass innerhalb eines Schuljahres beide Gegenstandsteile gleich stark vertreten sind.
+(Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 - *6) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4 Klasse integriert in den Unterricht von Pflichtgegenständen.
 - *10) Dem unterschiedlichen Stundenerfordernis in der Vorbereitungs- (September bis November), Wettkampf- (Dezember bis März) und Übergangsperiode (April bis Juni) kann durch eine Anpassung der Wochenstundenanzahl in diesen Abschnitten nachgekommen werden. Übers ganze Jahr betrachtet ist die vorgegebene Wochenstundenanzahl jedoch einzuhalten. Die Jahresplanung hat darauf Bedacht zu nehmen und ist der Schulbehörde 1. Instanz verbindlich vorzulegen.
+- *11) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
 _______________________________________________________________
 Bemerkungen zu den Stundentafeln: Wie in Anlage 1, mit dem Zusatz:
 - 5) Die Schülerinnen und Schüler von Neuen Skimittelschulen können in die Regelklassen der Neuen Mittelschule voll oder teilweise integriert sein oder in eigenen Skiklassen zusammengefasst werden.
+- 3. Stundentafel der Deutschförderklassen
+Pflichtgegenstände und verbindliche Übungen:
+| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester |
+| Deutsch in der Deutschförderklasse | 20 |
+| Religion | 2 |
+| Weitere Pflichtgegenstände und verbindliche Übungen*1) | x*2) |
+| Gesamtwochenstundenzahl | x*3) |
+Freigegenstände und unverbindliche Übungen:
+Wie Stundentafel der Neuen Mittelschule (Ziffer 2 Abschnitt f)
+____________________
+*1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Neuen Skimittelschule; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+*2) Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+*3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe der Stundentafel der Neuen Skimittelschule.
 **FÜNFTER TEIL**
 **LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 Siehe Anlage 1.
 **SECHSTER TEIL**
 **LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE**
 **A. PFLICHTGEGENSTÄNDE**
-Siehe Anlage 1 (ausgenommen Pflichtgegenstand Bewegung und Sport). Im Hinblick auf die gegenüber der Normalform stark reduzierte Stundenanzahl der Unterrichtsgegenstände Musikerziehung, Bildnerische Erziehung, Technisches bzw. Textiles Werken sowie Ernährung und Haushalt sind die Lehrpläne dieser Unterrichtsgegenstände sinngemäß anzuwenden und eine entsprechende Auswahl und Gewichtung zu treffen. Darüber hinaus sind im Schwerpunktfach Bewegung und Sport Querverbindungen vor allem zu den genannten Unterrichtsgegenständen zu nützen, um das geringere Stundenausmaß auszugleichen.
+Siehe Anlage 1 (ausgenommen Pflichtgegenstand Bewegung und Sport). Im Hinblick auf die gegenüber der Normalform stark reduzierte Stundenanzahl der Unterrichtsgegenstände Musikerziehung, Bildnerische Erziehung, Technisches und textiles Werken sowie Ernährung und Haushalt sind die Lehrpläne dieser Unterrichtsgegenstände sinngemäß anzuwenden und eine entsprechende Auswahl und Gewichtung zu treffen. Darüber hinaus sind im Schwerpunktfach Bewegung und Sport Querverbindungen vor allem zu den genannten Unterrichtsgegenständen zu nützen, um das geringere Stundenausmaß auszugleichen.
 Der Lehrplan für den Pflichtgegenstand Bewegung und Sport lautet:
 **BEWEGUNG UND SPORT**
 Bildungs- und Lehraufgabe:
@@ -3002,6 +3630,13 @@ Siehe Anlage 1.
 Siehe Anlage 1.
 **D. UNVERBINDLICHE ÜBUNGEN**
 Siehe Anlage 1.
+**E. UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN**
+**DEUTSCH IN DER DEUTSCHFÖRDERKLASSE**
+Wie Anlage 1 Sechster Teil Abschnitt F
+**WEITERE PFLICHTGEGENSTÄNDE UND VERBINDLICHE ÜBUNGEN**
+Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten A und B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+**FREIGEGENSTÄNDE UND UNVERBINDLICHE ÜBUNGEN**
+Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR40201124","since":"2018-09-01","amended_by":"BGBl. II Nr. 71/2018"} -->
