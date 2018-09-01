@@ -19,24 +19,24 @@ language_status: "official"
 **Allgemeine Bestimmungen**
 **§ 1**
 **Öffentliche Pflichtschulen und öffentliche Schülerheime**
-(1) Öffentliche Pflichtschulen im Sinne dieses Gesetzes sind die vom gesetzlichen Schulerhalter errichteten und erhaltenen Volks- und Hauptschulen, Neue Mittelschulen, Sonderschulen, Polytechnischen Schulen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen. Die Bezeichnung einer öffentlichen Pflichtschule wird von der gesetzlichen Schulerhalterin oder dem gesetzlichen Schulerhalter im Einvernehmen mit dem Landesschulrat festgelegt. Sie hat jedenfalls die Schulart(-form) zu enthalten und kann auch eine eigennamenähnliche Bezeichnung aufweisen. Schulen mit schulautonomen Schwerpunkten können zusätzlich eine auf die schulautonome Schwerpunktsetzung hinweisende Bezeichnung führen.
+(1) Im Sinne dieses Gesetzes sind unter öffentlichen Pflichtschulen jene Pflichtschulen zu verstehen, die von gesetzlichen Schulerhaltern (Gemeinden oder Land) errichtet und erhalten werden. Allgemeinbildende Pflichtschulen haben die in diesem Gesetz vorgesehenen Schulartbezeichnungen (Volksschule, Neue Mittelschule, Sonderschule, Polytechnische Schule sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen) und den Standort zu führen. Für Sonderschulen gilt darüber hinaus § 19 Abs. 3. Die Bezeichnung einer öffentlichen Pflichtschule wird von der gesetzlichen Schulerhalterin oder dem gesetzlichen Schulerhalter im Einvernehmen mit der Bildungsdirektion festgelegt. Sie hat jedenfalls die Schulart(-form) zu enthalten und kann auch eine eigennamenähnliche Bezeichnung aufweisen. Schulen mit schulautonomen Schwerpunkten können zusätzlich eine auf die schulautonome Schwerpunktsetzung hinweisende Bezeichnung führen.
 (2) Öffentliche Schülerheime im Sinne dieses Gesetzes sind die vom gesetzlichen Heimerhalter errichteten und erhaltenen Schülerheime, die ausschließlich oder vorwiegend für Schüler von Pflichtschulen bestimmt sind.
-(3) Nicht unter die Bestimmungen dieses Gesetzes fallen öffentliche Praxisschulen und öffentliche Übungsschülerheime, die einer öffentlichen Schule zum Zwecke lehrplanmäßig vorgesehener Übungen eingegliedert sind, sowie öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler solcher Praxisschulen bestimmt sind.
+(3) Nicht unter die Bestimmungen dieses Gesetzes fallen öffentliche Praxisschulen und öffentliche Praxisschülerheime, die einer öffentlichen Schule zum Zwecke lehrplanmäßig vorgesehener Übungen eingegliedert sind, sowie öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler solcher Praxisschulen bestimmt sind.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40020748","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 2**
 **Gesetzliche Schulerhalter und gesetzliche Heimerhalter**
-(1) Die Errichtung, Erhaltung und Auflassung der öffentlichen Pflichtschulen sowie die Bestimmung und Aufhebung der Bestimmung einer öffentlichen Volks- oder Hauptschule, Neuen Mittelschule oder Sonderschule oder einer öffentlichen Polytechnischen Schule als ganztägige Schulform obliegt den gesetzlichen Schulerhaltern. Die Errichtung, Erhaltung und Auflassung der öffentlichen Schülerheime kommt den gesetzlichen Heimerhaltern zu.
+(1) Die Errichtung, Erhaltung und Auflassung der öffentlichen Pflichtschulen sowie die Bestimmung und Aufhebung der Bestimmung einer öffentlichen Volksschule, Neuen Mittelschule oder Sonderschule oder einer öffentlichen Polytechnischen Schule als ganztägige Schulform obliegt den gesetzlichen Schulerhaltern. Die Errichtung, Erhaltung und Auflassung der öffentlichen Schülerheime kommt den gesetzlichen Heimerhaltern zu.
 (2) Gesetzliche Schulerhalter sind
 - a) das Land für die Landesberufsschulen Eisenstadt und Pinkafeld sowie für öffentliche Sonderschulen, wenn sich deren Schulsprengel auf das gesamte Landesgebiet erstreckt;
 - b) die Gemeinde oder ein Gemeindeverband für die öffentlichen Pflichtschulen, soferne diese nicht unter lit. a fallen.
-(3) Die gesetzlichen Schulerhalter haben, unbeschadet der in diesem Gesetz vorgesehenen Beitragsleistungen, für die Kosten der Errichtung, Erhaltung und Auflassung der öffentlichen Pflichtschulen aufzukommen.
+(3) Die gesetzlichen Schulerhalter haben, vorbehaltlich anderer Formen der (gemeinsamen) Kostentragung bei in Schulclustern geführten Schulen und unbeschadet der in diesem Gesetz vorgesehenen Beitragsleistungen, für die Kosten der Errichtung, Erhaltung und Auflassung der öffentlichen Pflichtschulen aufzukommen.
 (4) Gesetzlicher Heimerhalter ist der gesetzliche Schulerhalter jener öffentlichen Pflichtschulen, für deren Schüler das öffentliche Schülerheim ausschließlich oder vorwiegend bestimmt ist.
 (5) Die Beistellung der für die öffentlichen Pflichtschulen erforderlichen Lehrer obliegt dem Land.
-(6) Die gesetzlichen Schulerhalter haben für die Beistellung von Schulärzten sowie an ganztägigen Schulformen für die Beistellung der für die Tagesbetreuung (ausgenommen Lernzeiten) erforderlichen Lehrerinnen und Lehrer, Erzieherinnen und Erzieher oder Erzieherinnen und Erzieher für die Lernhilfe oder Freizeitpädagoginnen und Freizeitpädagogen in einer Weise vorzusorgen, daß die ihnen auf Grund schulrechtlicher Vorschriften obliegenden Aufgaben durchgeführt werden können.
-(7) Zum Zwecke der Besorgung von Aufgaben, die ihnen als gesetzliche Schulerhalter obliegen, können sich Gemeinden durch Vereinbarung zu einem Gemeindeverband (Schulgemeinde) zusammenschließen; aus den gleichen Gründen kann die Landesregierung einen solchen Gemeindeverband durch Verordnung bilden. Hiefür gelten die Bestimmungen des Gemeindeverbandsgesetzes, LGBl. Nr. 20/1987, in der jeweils geltenden Fassung sinngemäß.
+(6) Die gesetzlichen Schulerhalter haben für die Beistellung von Schulärzten sowie an ganztägigen Schulformen für die Beistellung der für die Tagesbetreuung (ausgenommen Lernzeiten) erforderlichen Lehrerinnen und Lehrer, Erzieherinnen und Erzieher oder Erzieherinnen und Erzieher für die Lernhilfe oder Freizeitpädagoginnen und Freizeitpädagogen oder auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeigneten Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 138/2017) in einer Weise vorzusorgen, dass die ihnen auf Grund schulrechtlicher Vorschriften obliegenden Aufgaben durchgeführt werden können.
+(7) Zum Zwecke der Besorgung von Aufgaben, die ihnen als gesetzliche Schulerhalter obliegen, können sich Gemeinden durch Vereinbarung zu einem Gemeindeverband (Schulgemeinde) zusammenschließen; aus den gleichen Gründen kann die Bildungsdirektion einen solchen Gemeindeverband durch Verordnung bilden. Hiefür gelten die Bestimmungen des Gemeindeverbandsgesetzes, LGBl. Nr. 20/1987, in der jeweils geltenden Fassung sinngemäß.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG12005254","since":"1995-06-23"} -->
@@ -79,13 +79,18 @@ entgegenzunehmen und darüber zu verfügen. Im Rahmen dieser Teilrechtsfähigkei
 <!-- {"label":"§ 5","id":"LBG40020750","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 5**
-**Führung von alternativen Pflichtgegenständen, Freigegenständen, unverbindlichen Übungen und eines Förderunterrichtes; Festlegung von Eröffnungs- und Teilungszahlen; Sprachstartgruppen und Sprachförderkurse**
-(1) Über die Führung von alternativen Pflichtgegenständen, Freigegenständen, unverbindlichen Übungen und eines Förderunterrichtes sowie die Teilung des Unterrichtes bei einzelnen Unterrichtsgegenständen einschließlich des leistungsdifferenzierten Unterrichtes in Schülerinnen- und Schülergruppen entscheidet der Landesschulrat für Burgenland nach Maßgabe der sich aus den vom Bund gemäß Art. IV Abs. 2 des Bundesverfassungsgesetzes, BGBl. Nr. 215/1962, genehmigten Landeslehrerinnen- und Landeslehrerstellenplanes ergebenden Lehrerinnen- und Lehrerwochenstunden sowie unter Bedachtnahme auf die Erfordernisse der Sicherheit, der Pädagogik und der räumlichen Verhältnisse an der betreffenden Schule. Zur Erreichung von Mindestschülerinnen- und Mindestschülerzahlen können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schulen zusammengefasst werden; auch in diesem Fall darf die für die betreffende Schulart geltende Klassenschülerinnen- und Klassenschülerhöchstzahl nicht überschritten werden.
-(2) Ein Freigegenstand oder eine unverbindliche Übung ist bei den Sprachen Kroatisch, Romanes, Slowakisch, Slowenisch, Tschechisch und Ungarisch bei mindestens fünf Anmeldungen abzuhalten.
-(3) In den Schuljahren 2016/2017, 2017/2018 und 2018/2019 können an öffentlichen Volksschulen, Hauptschulen, Neuen Mittelschulen und Polytechnischen Schulen, die keine Praxisschulen gemäß § 1 Abs. 3 sind, jedenfalls ab einer Zahl von acht Schülerinnen und Schülern, die wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schülerin oder Schüler aufgenommen wurden (§ 4 Abs. 2 lit. a des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung des Gesetzes BGBl. I Nr. 120/2016), Sprachstartgruppen und Sprachförderkurse im Ausmaß von elf Wochenstunden eingerichtet werden. Sie dauern höchstens zwei Unterrichtsjahre und können auch klassen-, schulstufen-, schul- oder schulartübergreifend geführt werden. Über die Einrichtung von Sprachstartgruppen und Sprachförderkursen entscheidet nach Maßgabe des hiefür verfügbaren Lehrpersonals (Lehrerinnen- und Lehrerplanstellen) der Landesschulrat.
-(4) Für Berufsschulen gilt Abs. 3 mit der Maßgabe, dass Sprachstartgruppen und Sprachförderkurse
-- 1. auch für Schülerinnen und Schüler, die als ordentliche oder gemäß § 4 Abs. 5 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung des Gesetzes BGBl. I Nr. 120/2016, als außerordentliche Schülerinnen und Schüler aufgenommen wurden, eingerichtet werden können und
-- 2. das Ausmaß an lehrgangs- oder saisonmäßig geführten Berufsschulen höchstens vier Wochenstunden und an ganzjährig geführten Berufsschulen höchstens zwei Wochenstunden umfasst.
+**Deutschförderklassen und Deutschförderkurse**
+(1) Schülerinnen und Schülern von allgemein bildenden Pflichtschulen, die gemäß § 4 Abs. 2 lit. a oder Abs. 5 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018, wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schülerinnen oder Schüler aufgenommen wurden, sind nach Maßgabe der Testergebnisse gemäß den § 4 Abs. 2a und § 18 Abs. 14 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018, in Deutschförderklassen und Deutschförderkursen jene Sprachkenntnisse zu vermitteln, die sie befähigen, dem Unterricht der betreffenden Schulstufe zu folgen.
+(2) Deutschförderklassen sind der Schulleiterin oder vom Schulleiter von jedenfalls ab einer Schülerzahl von acht Schülerinnen und Schülern (auch klassen-, schulstufen- oder schulartübergreifend) einzurichten, bei denen die Feststellung der Kenntnisse der Unterrichtssprache gemäß den § 4 Abs. 2a oder § 18 Abs. 14 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018, ergeben hat, dass sie weder als ordentliche Schüler aufgenommen werden können noch über jene Kenntnisse verfügen, die eine besondere Förderung in Deutschförderkursen erlauben. Sie dauern ein Semester und sind so oft, längstens jedoch vier Mal, zu besuchen, bis auf Grund der Testergebnisse gemäß § 18 Abs. 14 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018, eine Sprachförderung in Deutschförderkursen erfolgen kann oder der Unterricht ohne besondere Sprachförderung besucht werden kann. Bei einer zu geringen Schülerzahl sind die betreffenden Schülerinnen und Schüler in der jeweiligen Klasse grundsätzlich integrativ nach dem Deutschförderplan, sechs Wochenstunden jedoch parallel zum Unterricht in der Klasse zu unterrichten. In der Primarstufe erhalten die Schülerinnen und Schüler 15 Wochenstunden und in der Sekundarstufe 20 Wochenstunden intensives Sprachtraining im Rahmen der jeweiligen Gesamtwochenstundenanzahl laut Stundentafel.
+(3) Deutschförderkurse sind von der Schulleiterin oder vom Schulleiter jedenfalls ab einer Schülerzahl von acht Schülerinnen und Schülern (auch klassen-, schulstufen- oder schulartübergreifend) einzurichten, bei denen die Feststellung der Kenntnisse der Unterrichtssprache gemäß den § 4 Abs. 2a oder § 18 Abs. 14 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018, ergeben hat, dass sie zwar nicht als ordentliche Schüler aufgenommen werden können, aber keine besondere Förderung in Deutschförderklassen benötigen. Sie dauern ein oder höchstens zwei Unterrichtsjahre und können nach Erreichen der erforderlichen Sprachkompetenz durch die Schülerin oder den Schüler auch nach kürzerer Dauer beendet werden. In Deutschförderkursen ist im Ausmaß von sechs Wochenstunden parallel zum Unterricht von Pflichtgegenständen nach dem im betreffenden Lehrplan verordneten Pflichtgegenstand Deutsch (gegebenenfalls mit den Schwerpunkten oder Lehrplan-Zusätzen „für Schülerinnen und Schüler mit nichtdeutscher Muttersprache“ oder „Deutsch als Zweitsprache“) zu unterrichten. Bei einer zu geringen Schülerzahl sind die betreffenden Schülerinnen und Schüler in der jeweiligen Klasse integrativ zu unterrichten.
+(4) Bei der Durchführung von Deutschförderklassen und Deutschförderkursen sind im Sinne der Qualitätssicherung und -entwicklung verpflichtend Diagnoseinstrumente einzusetzen, auf deren Grundlage individuelle Förderpläne zu erstellen sind. Der Einsatz von Förderinstrumenten und das Erreichen der Förderziele sind zu dokumentieren.
+(5) Abs. 1, 3 und 4 gelten für Berufsschulen mit der Maßgabe, dass
+- 1. Deutschförderkurse auch für Schülerinnen und Schüler, die als ordentliche oder gemäß § 4 Abs. 5 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018, als außerordentliche Schülerinnen und Schüler aufgenommen wurden, eingerichtet werden können und
+- 2. das Ausmaß der Deutschförderkurse höchstens vier Wochenstunden umfasst.
+(6) Im Schuljahr 2018/19 ist § 5 anzuwenden, wobei zur stufenweisen Einführung der Deutschförderklassen und der Deutschförderkurse davon abweichend Folgendes gilt:
+- 1. alle wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schülerinnen und Schüler aufgenommenen Schülerinnen und Schüler sind gemäß § 5 Abs. 2 in Deutschförderklassen zu unterrichten,
+- 2. die Feststellung der Kenntnisse der Unterrichtssprache hat durch die Schulleiterin oder den Schulleiter zu erfolgen,
+- 3. der Unterricht in den Deutschförderklassen hat gemäß der am Schulstandort autonom von der Schulleiterin oder vom Schulleiter zu treffenden Entscheidung nach dem Lehrplan-Zusatz „für Schülerinnen und Schüler mit nichtdeutscher Muttersprache“ oder nach einem bereits verordneten Lehrplan für die Deutschförderklasse zu erfolgen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG40020148","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
@@ -150,14 +155,14 @@ Mit Pflichtschulen verbundene Schulpatronate sind aufgehoben und können nicht n
 - 2. mit einem gemeinsamen Angebot von Schulstufen
 zu führen.
 (3) Volksschulen sind grundsätzlich als selbständige Volksschulen zu führen. Je nach den örtlichen Erfordernissen können Volksschulklassen auch als
-- 1. Klassen, die einer Hauptschule, Neuen Mittelschule oder einer Sonderschule angeschlossen sind, oder
+- 1. Klassen, die einer Neuen Mittelschule oder einer Sonderschule angeschlossen sind, oder
 - 2. Expositurklassen einer selbständigen Volksschule geführt werden.
 (4) Neben diesen allgemeinen Formen der österreichischen Volksschule mit deutscher Unterrichtssprache sind insbesondere für die kroatische Volksgruppe und die ungarische Volksgruppe folgende Formen von Volksschulen oder Klassen an Volksschulen zu führen:
 - 1. Volksschulen mit kroatischer oder ungarischer Unterrichtssprache,
 - 2. Volksschulen oder Klassen an Volksschulen mit
   - a) kroatischer und deutscher Unterrichtssprache oder
   - b) ungarischer und deutscher Unterrichtssprache (zweisprachige Volksschulen oder Volksschulklassen).
-(5) Über die Organisationsform gemäß Abs. 3 Z 1 und 2 und Abs. 4 entscheidet nach den örtlichen Verhältnissen die Landesregierung nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates (Kollegium). Die Festsetzung der Organisationsform gemäß Abs. 2 erfolgt nach Maßgabe des hiefür verfügbaren Lehrpersonals (Lehrerinnen- und Lehrerplanstellen) durch die Schulleitung nach Anhörung des Schulforums und nach Zustimmung des Landesschulrates. Im Falle, dass sich ein zusätzlicher Bedarf an Schulräumen ergibt, ist auch die Zustimmung des Schulerhalters erforderlich.
+(5) Über die Organisationsform gemäß Abs. 3 Z 1 und 2 und Abs. 4 entscheidet nach den örtlichen Verhältnissen die Bildungsdirektion nach Anhörung des Schulforums und des Schulerhalters. Die Festsetzung der Organisationsform gemäß Abs. 2 erfolgt nach Maßgabe des hiefür verfügbaren Lehrpersonals (Lehrerinnen- und Lehrerplanstellen) durch die Schulleitung nach Anhörung des Schulforums und nach Zustimmung des Landesschulrates. Im Falle, dass sich ein zusätzlicher Bedarf an Schulräumen ergibt, ist auch die Zustimmung des Schulerhalters erforderlich.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40020151","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
@@ -181,53 +186,28 @@ zu führen.
 ## § 14
 <!-- {"label":"§ 14","id":"LBG40020753","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
-**B. Hauptschulen und Neue Mittelschulen**
-**1. Hauptschulen**
+**B. Neue Mittelschulen**
+**Neue Mittelschulen**
 **§ 14**
-**Aufbau**
-(1) Die Hauptschule umfaßt vier Schulstufen (5. bis 8. Schulstufe).
-(2) Die Schüler der Hauptschule sind ohne Berücksichtigung ihrer Leistungsfähigkeit in Klassen zusammenzufassen. Jeder Schulstufe hat eine Klasse zu entsprechen.
-(3) Die Schüler jeder Schulstufe sind in den Pflichtgegenständen Deutsch, Mathematik, Kroatisch oder Ungarisch und Lebende Fremdsprachen entsprechend der Einstufung in Leistungsgruppen nach Möglichkeit in Schülergruppen zusammenzufassen. Die Zusammenfassung in Schülergruppen kann bei einem gemeinsamen Unterricht von Schülern mit und Schülern ohne sonderpädagogischem Förderbereich entfallen.
-(4) Zur Ermöglichung eines zeitweisen gemeinsamen Unterrichtes von nicht behinderten Schülern und Schülern mit sonderpädagogischem Förderbedarf können zeitweise Hauptschulklassen und Sonderschulklassen gemeinsam geführt werden.
-(5) Hauptschulen können als ganztägige Hauptschulen geführt werden.
+(Anm.: entfallen mit LGBl. Nr. 25/2019)
 
 ## § 15
 <!-- {"label":"§ 15","id":"LBG40020754","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 15**
-**Organisationsformen**
-(1) Hauptschulen sind grundsätzlich als selbständige Hauptschulen zu führen. Je nach den örtlichen Erfordernissen können Hauptschulklassen auch als
-- 1. Klassen, die einer Volksschule, einer Sonderschule oder einer Polytechnischen Schule angeschlossen sind, oder
-- 2. Expositurklassen einer selbständigen Hauptschule geführt werden.
-(2) Hauptschulen oder einzelne ihrer Klassen können als Sonderformen unter besonderer Berücksichtigung vor allem der musischen oder der sportlichen Ausbildung geführt werden.
-(3) Neben den allgemeinen Formen der Hauptschule mit deutscher Unterrichtssprache sind insbesondere für die kroatische Volksgruppe und die ungarische Volksgruppe folgende Formen von Hauptschulen oder Klassen an Hauptschulen zu führen:
-- 1. Hauptschulen mit kroatischer oder ungarischer Unterrichtssprache,
-- 2. Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache, die in Hauptschulen mit deutscher Unterrichtssprache eingerichtet sind,
-- 3. eine Hauptschule mit kroatischer und deutscher Unterrichtssprache (zweisprachige Hauptschule) in Großwarasdorf,
-- 4. Klassen mit kroatischer und deutscher Unterrichtssprache (zweisprachige Klassen) an der Hauptschule Sankt Michael im Burgenland.
-Die in Z 3 genannte Hauptschule und die in Z 4 genannten Hauptschulklassen dürfen nur geführt werden, wenn die Voraussetzungen der äußeren Organisation (insbesondere der Schülerzahlen) im wesentlichen jenen des bis zum Schuljahr 1993/94 geführten zweisprachigen Schulversuchs entsprechen.
-(4) Über die Organisationsform gemäß Abs. 1 Z 1 und 2 sowie Abs. 2 und 3 entscheidet die Landesregierung nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates (Kollegium).
+(Anm.: entfallen mit LGBl. Nr. 25/2019)
 
 ## § 16
 <!-- {"label":"§ 16","id":"LBG40020755","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 16**
-**Lehrer**
-(1) Der Unterricht in den Hauptschulklassen ist durch Fachlehrerinnen oder Fachlehrer zu erteilen. Für den Unterricht von Schülerinnen oder Schülern mit sonderpädagogischem Förderbedarf sind entsprechend ausgebildete Lehrerinnen oder Lehrer zusätzlich einzusetzen; für einzelne Unterrichtsgegenstände dürfen mit ihrer Zustimmung auch Lehrerinnen oder Lehrer eingesetzt werden, die keine besondere Ausbildung zur sonderpädagogischen Förderung besitzen. In Klassen, in denen Schülerinnen oder Schüler mit sonderpädagogischem Förderbedarf unterrichtet werden, sind zusätzliche Planstellen für Lehrerinnen oder Lehrer vorzusehen. Dabei ist auf Art und Ausmaß der Behinderung der Schülerinnen oder Schüler mit sonderpädagogischem Förderbedarf Rücksicht zu nehmen. Benötigt eine Schülerin oder ein Schüler bloß pflegerische Hilfe, dürfen keine zusätzlichen Planstellen für Lehrerinnen oder Lehrer vorgesehen werden.
-(2) Für jede Hauptschule sind ein Leiter und die erforderlichen weiteren Lehrer zu bestellen. An ganztägigen Schulformen kann für die Leitung der Tagesbetreuung eine Lehrerin bzw. ein Lehrer oder eine Erzieherin bzw. ein Erzieher vorgesehen werden; für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrerinnen und Lehrer, für die individuelle Lernzeit die erforderlichen Lehrerinnen und Lehrer oder Erzieherinnen und Erzieher oder Erzieherinnen und Erzieher für die Lernhilfe sowie für die Freizeit die erforderlichen Lehrerinnen und Lehrer, Erzieherinnen und Erzieher oder Erzieherinnen und Erzieher für die Lernhilfe oder Freizeitpädagoginnen und Freizeitpädagogen zu bestellen. Für die Freizeit können auch andere auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeignete Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 129/2017) bestellt werden. Der Einsatz solcher qualifizierter Personen ist auch dann zulässig, wenn diese nicht Bedienstete einer Gebietskörperschaft oder eines Gemeindeverbandes sind und durch diese Personen der Nachweis über das Nichtvorliegen einer strafrechtlichen Verurteilung oder Eintragung durch Vorlage von Bescheinigungen nach § 10 Abs. 1 und 1a Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Gesetzes BGBl. I Nr. 107/2014, erbracht wird.
-(3) Die Bestimmungen des § 12 Abs. 2 zweiter Satz und Abs. 3 sind anzuwenden.
+(Anm.: entfallen mit LGBl. Nr. 25/2019)
 
 ## § 17
 <!-- {"label":"§ 17","id":"LBG40020756","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 17**
-**Klassenschülerzahl**
-(1) Die Zahl der Schülerinnen oder Schüler in einer Klasse der Hauptschule darf, abgesehen von Abs. 6, 25 (in einer zweisprachigen Hauptschulklasse 18) nicht übersteigen und soll 20 (in einer zweisprachigen Hauptschulklasse 9) nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die Landesregierung nach Anhörung des Schulerhalters und des Landesschulrates (Kollegium) zu entscheiden.
-(2) In Hauptschulklassen können bis zu sechs Schülerinnen oder Schüler mit sonderpädagogischem Förderbedarf mit aufgenommen werden. In Klassen, in denen Kinder ohne sonderpädagogischen Förderbedarf gemeinsam mit Kindern mit sonderpädagogischem Förderbedarf unterrichtet werden, darf die Höchstzahl der Schülerinnen oder Schüler von 25 (in einer zweisprachigen Hauptschulklasse 18) nicht überschritten werden. Sofern hievon ausnahmsweise eine Herabsetzung der Zahl der Schülerinnen oder Schüler in einer Klasse erforderlich ist, hat hierüber der Landesschulrat zu entscheiden, wobei auf die Anzahl der Kinder mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung, das Ausmaß des zusätzlichen Einsatzes von Lehrerinnen oder Lehrern und die örtlichen (räumlichen) Möglichkeiten Rücksicht zu nehmen ist.
-(3) Im Hinblick auf die Leistungsgruppen in Deutsch, Mathematik, Kroatisch oder Ungarisch und Lebender Fremdsprache sind eigene Schülergruppen einzurichten. Die Anzahl der Schülergruppen darf in den einzelnen Schulen auf jeder Schulstufe und in jedem Pflichtgegenstand die Anzahl der Klassen um 1 und ab sechs Klassen um 2 überschreiten. Wenn bei dieser Relation auf Schulstufen mit Parallelklassen mehrere Leistungsgruppen in einer Schülergruppe geführt werden müßten, darf die Anzahl der Schülergruppen in den einzelnen Schulen auf jeder Schulstufe und in jedem Pflichtgegenstand die Anzahl der Klassen um 2 und ab sechs Klassen um 3 überschreiten. Die Schülerzahl in den Schülergruppen darf an der betreffenden Schule im Durchschnitt 10 nicht unterschreiten. Abweichend von den vorstehenden Bestimmungen dürfen an Hauptschulen mit nur einer einzigen vierten Klasse für diese ab 21 Schülern drei Schülergruppen vorgesehen werden; in diesem Fall bezieht sich die Durchschnittszahl 10 nur auf die fünfte bis siebente Schulstufe der betreffenden Schule. Die Zahl der Schülerinnen oder Schüler in den Gruppen von Schülerinnen oder Schülern darf 25 nicht übersteigen.
-(4) Der Unterricht ist in Technischem Werken und Textilem Werken ab der Schülerzahl 20, in Geometrischem Zeichnen und in Hauswirtschaft ab der Schülerzahl 16 und in Einführung in die Informatik ab der Schülerzahl 19 statt für die gesamte Klasse in Schülergruppen zu erteilen. In Einführung in die Informatik darf die Teilungszahl 19 unterschritten werden, wenn am betreffenden Standort insgesamt nicht soviele Geräte vorhanden sind, daß höchstens zwei Schüler an einem Gerät arbeiten müssen; in diesem Falle darf die Teilungszahl 13 Schüler nicht unterschreiten.
-(5) In den Pflichtgegenständen Geometrisches Zeichnen, Technisches Werken, Textiles Werken und Hauswirtschaft sowie bei der Trennung nach Geschlechtern in Bewegung und Sport können Schüler mehrerer Klassen einer oder mehrerer Schulen zusammengefaßt werden, soweit die auf Grund der Abs. 1 und 3 bestimmte Schülerzahl nicht überschritten wird.
-(6) Ändert sich die Zahl der Klassenschülerinnen oder Klassenschüler gemäß Abs. 1 und 2 um weniger als fünf Klassenschülerinnen oder Klassenschüler nach dem 1. Oktober des jeweiligen Unterrichtsjahres, dürfen keine Klassenteilungen oder Klassenzusammenlegungen während dieses Unterrichtsjahres vorgenommen werden.
+(Anm.: entfallen mit LGBl. Nr. 25/2019)
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"LBG40019611","since":"2016-09-01","amended_by":"LGBl. Nr. 63/2017"} -->
@@ -283,7 +263,7 @@ Die in Z 3 genannte Neue Mittelschule und die in Z 4 genannten Klassen der Neuen
 **Aufbau**
 (1) Die Sonderschule umfasst neun Schulstufen. Die letzte Schulstufe ist das Berufsvorbereitungsjahr.
 (2) Die Einteilung der Klassen richtet sich nach dem Alter und der Bildungsfähigkeit der Schüler. In den Unterrichtsgegenständen Deutsch und Mathematik ist die Teilnahme am Unterricht der nächstniedrigeren oder nächsthöheren Schulstufe zu ermöglichen, wenn dadurch der individuellen Lernsituation der Schüler besser entsprochen werden kann.
-(3) Für Sonderschulen, die nach dem Lehrplan der Volksschule, der Hauptschule, der Neuen Mittelschule oder der Polytechnischen Schule geführt werden, finden die Vorschriften über den Aufbau der Volksschule (§ 10), der Hauptschule (§ 14), der Neuen Mittelschule (§ 17a) und der Polytechnischen Schule (§ 22) insoweit Anwendung, als dies die Aufgabe der Sonderschule zulässt.
+(3) Für Sonderschulen, die nach dem Lehrplan der Volksschule, der Neuen Mittelschule oder der Polytechnischen Schule geführt werden, finden die Vorschriften über den Aufbau der Volksschule (§ 10), der Neuen Mittelschule (§ 17a) und der Polytechnischen Schule (§ 22) insoweit Anwendung, als die die Aufgabe der Sonderschule zulässt.
 (4) Sonderschulen können als ganztägige Sonderschulen geführt werden.
 
 ## § 19
@@ -293,7 +273,7 @@ Die in Z 3 genannte Neue Mittelschule und die in Z 4 genannten Klassen der Neuen
 **Organisationsformen**
 (1) Sonderschulen sind je nach den örtlichen Erfordernissen zu führen
 - a) als selbständige Schulen oder
-- b) als Sonderschulklassen, die einer Volks- oder Hauptschule, einer Neuen Mittelschule oder einer Polytechnischen Schule oder einer Sonderschule andere Art angeschlossen sind.
+- b) als Sonderschulklassen, die einer Volksschule, einer Neuen Mittelschule oder einer Polytechnischen Schule oder einer Sonderschule andere Art angeschlossen sind.
 Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet § 11 Abs. 2 Anwendung. Im Falle der lit. b ist bei ganztägigen Schulformen in der Tagesbetreuung eine integrative Gruppenbildung anzustreben. Ferner können in einer Sonderschulklasse Abteilungen eingerichtet werden, die verschiedenen Sonderschularten entsprechen.
 (2) Folgende Arten von Sonderschulen kommen in Betracht:
 - a) Allgemeine Sonderschule (für leistungsbehinderte oder lernschwache Kinder);
@@ -305,11 +285,11 @@ Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet
 - g) Sonderschule für blinde Kinder (Blindeninstitut);
 - h) Sondererziehungsschule (für erziehungsschwierige Kinder);
 - i) Sonderschule für Kinder mit erhöhtem Förderbedarf.
-(3) Die im Absatz 2 unter lit. b bis h angeführten Sonderschulen tragen unter Bedachtnahme auf den Lehrplan, nach dem sie geführt werden, die Bezeichnung “Volksschule”, “Hauptschule”, “Neue Mittelschule“ oder “Polytechnische Schule”, in den Fällen der lit. b bis g unter Beifügung der Art der Behinderung; dies gilt sinngemäß für derartige Sonderschulklassen.
-(4) In Krankenanstalten und ähnlichen Einrichtungen können für schulpflichtige Kinder nach Maßgabe der gesundheitlichen Voraussetzungen Klassen oder ein kursmäßiger Unterricht nach dem Lehrplan der Volksschule, der Hauptschule, der Neuen Mittelschule, des Polytechnischen Lehrganges oder einer Sonderschule eingerichtet werden. Unter der Voraussetzung einer entsprechenden Anzahl solcher Klassen und Kurse können auch “Heilstättenschulen” eingerichtet werden.
+(3) Die im Absatz 2 unter lit. b bis h angeführten Sonderschulen tragen unter Bedachtnahme auf den Lehrplan, nach dem sie geführt werden, die Bezeichnung “Volksschule”, “Neue Mittelschule“ oder “Polytechnische Schule”, in den Fällen der lit. b bis g unter Beifügung der Art der Behinderung; dies gilt sinngemäß für derartige Sonderschulklassen.
+(4) In Krankenanstalten und ähnlichen Einrichtungen können für schulpflichtige Kinder nach Maßgabe der gesundheitlichen Voraussetzungen Klassen oder ein kursmäßiger Unterricht nach dem Lehrplan der Volksschule, der Neuen Mittelschule, des Polytechnischen Lehrganges oder einer Sonderschule eingerichtet werden. Unter der Voraussetzung einer entsprechenden Anzahl solcher Klassen und Kurse können auch “Heilstättenschulen” eingerichtet werden.
 (5) Den im Abs. 2 angeführten Arten von Sonderschulen können Klassen für mehrfach behinderte Kinder angeschlossen werden. Unter der Voraussetzung einer entsprechenden Anzahl solcher Klassen können auch Sonderschulen für mehrfach behinderte Kinder geführt werden.
-(6) An Volks- und Hauptschulen, Neuen Mittelschulen und Sonderschulen sowie an Polytechnischen Schulen können therapeutische und funktionelle Übungen in Form von Kursen durchgeführt werden. Ferner können für Schüler an Volks- und Hauptschulen sowie Neuen Mittelschulen, bezüglich deren ein Verfahren gemäß § 8 des Schulpflichtgesetzes 1985, BGBl. Nr. 76/1985 in der Fassung des Gesetzes BGBl. I Nr. 56/2016 eingeleitet wurde, Kurse zur Überprüfung des sonderpädagogischen Förderbedarf durchgeführt werden.
-(7) Über die Organisationsform entscheidet die Landesregierung nach Anhörung des Schulerhalters und des Landesschulrates (Kollegium). Bei Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, hat die Landesregierung vor der Entscheidung über die Organisationsform gemäß § 11 Abs. 2 das Schulforum, den Schulerhalter und den Landesschulrat (Kollegium) anzuhören.
+(6) An Volksschulen, Neuen Mittelschulen und Sonderschulen sowie an Polytechnischen Schulen können therapeutische und funktionelle Übungen in Form von Kursen durchgeführt werden. Ferner können für Schüler an Volksschulen sowie Neuen Mittelschulen, bezüglich deren ein Verfahren gemäß § 8 des Schulpflichtgesetzes 1985, BGBl. Nr. 76/1985 eingeleitet wurde, Kurse zur Überprüfung des sonderpädagogischen Förderbedarf durchgeführt werden.
+(7) Über die Organisationsform entscheidet die Bildungsdirektion nach Anhörung des Schulerhalters. Bei Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, hat die Bildungsdirektion vor der Entscheidung über die Organisationsform gemäß § 11 Abs. 2 das Schulforum und den Schulerhalter anzuhören.
 
 ## § 20
 <!-- {"label":"§ 20","id":"LBG40018223","since":"2015-09-01","amended_by":"LGBl. Nr. 67/2016"} -->
@@ -343,12 +323,12 @@ Die Zahl der Schülerinnen und Schüler in einer Klasse einer Sonderschule ist v
 **§ 23**
 **Organisationsformen**
 (1) Polytechnische Schulen sind grundsätzlich als selbständige Polytechnische Schulen zu führen. Je nach den örtlichen Erfordernissen können Klassen der Polytechnischen Schule auch als
-- 1. Klassen die einer Volksschule, einer Hauptschule, einer Neuen Mittelschule oder einer Sonderschule angeschlossen sind, oder
+- 1. Klassen die einer Volksschule, einer Neuen Mittelschule oder einer Sonderschule angeschlossen sind, oder
 - 2. Expositurklassen einer selbständigen Polytechnischen Schule geführt werden.
 (2) Neben den allgemeinen Formen der Polytechnischen Schule mit deutscher Unterrichtssprache sind insbesondere für die kroatische Volksgruppe und die ungarische Volksgruppe folgende Formen von Polytechnischen Schulen oder Klassen an Polytechnischen Schulen zu führen:
 - 1. Polytechnische Schule mit kroatischer oder ungarischer Unterrichtssprache,
 - 2. Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache, die an Polytechnischen Schulen mit deutscher Unterrichtssprache eingerichtet sind.
-(3) Über die Organisationsform gemäß Abs. 1 Z 1 und 2 sowie Abs. 2 entscheidet die Landesregierung nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates (Kollegium).
+(3) Über die Organisationsform gemäß Abs. 1 Z 1 und 2 sowie Abs. 2 entscheidet die Bildungsdirektion nach Anhörung des Schulforums und des Schulerhalters.
 
 ## § 24
 <!-- {"label":"§ 24","id":"LBG40020162","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
@@ -442,11 +422,11 @@ Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schul
 <!-- {"label":"§ 33","id":"LBG40020760","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 33**
-**Errichtung öffentlicher Hauptschulen und Neuer Mittelschulen**
-(1) Öffentliche Hauptschulen und Neue Mittelschulen haben an solchen Orten zu bestehen, wo in einer Gemeinde oder in mehreren in Nachbarschaft gelegenen Gemeinden oder in Teilen von solchen nach einem fünfjährigen Durchschnitt mindestens 120 für den Besuch einer Hauptschule oder einer Neuen Mittelschule in Betracht kommende Kinder wohnen, welche sonst eine mehr als eineinhalb Gehstunden, bei Benützbarkeit von öffentlichen Verkehrsmitteln eine mehr als dreiviertel Fahrstunden entfernte Hauptschule oder Neue Mittelschule besuchen müssten.
-(2) Hauptschulen bzw. Neue Mittelschulen mit kroatischer oder ungarischer Unterrichtssprache haben an solchen Orten zu bestehen, dass möglichst alle Kinder österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören und zum Besuch einer solchen Schule angemeldet werden, diese besuchen können. Voraussetzung für die Errichtung einer solchen Schule ist das Vorhandensein einer für die Schulführung erforderlichen Mindestschülerinnen- und Mindestschülerzahl von angemeldeten Kindern österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören, und der gesicherte Bestand dieser Schule.
-(3) An den im Einzugsbereich der in § 32 Abs. 3 genannten Volksschulen liegenden Hauptschulen und Neuen Mittelschulen sind Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache gemäß § 15 Abs. 3 Z 2 bzw. § 17b Abs. 3 Z 2 einzurichten. Die hiefür in Betracht kommenden Hauptschulen bzw. Neuen Mittelschulen und die Volksschulen nach § 32 Abs. 3 erster Satz sind im Anhang C zu diesem Gesetz aufgezählt. Der Anhang C bildet einen Bestandteil dieses Gesetzes.
-(4) Neben den in Abs. 3 genannten Schulen kommen jene Schulen als für die kroatische oder ungarische Volksgruppe in Betracht, bei denen ein nachhaltiger Bedarf zum Gebrauch der kroatischen oder ungarischen Sprache als Unterrichtssprache oder zu deren Erlernen als Pflichtgegenstand besteht. Hiebei genügt ein Bedarf an einer Klasse auf jeder Schulstufe für Schulen gemäß § 15 Abs. 2 Z 1 und der Bedarf einer Abteilung auf jeder Schulstufe für Schulen gemäß § 15 Abs. 2 Z 2. Ab neun Anmeldungen darf eine Klasse und ab fünf Anmeldungen eine Abteilung geführt werden.
+**Errichtung Neuer Mittelschulen**
+(1) Öffentliche Neue Mittelschulen haben an solchen Orten zu bestehen, wo in einer Gemeinde oder in mehreren in Nachbarschaft gelegenen Gemeinden oder in Teilen von solchen nach einem fünfjährigen Durchschnitt mindestens 120 für den Besuch einer Neuen Mittelschule in Betracht kommende Kinder wohnen, welche sonst eine mehr als eineinhalb Gehstunden, bei Benützbarkeit von öffentlichen Verkehrsmitteln eine mehr als dreiviertel Fahrstunden entfernte Neue Mittelschule besuchen müssten.
+(2) Neue Mittelschulen mit kroatischer oder ungarischer Unterrichtssprache haben an solchen Orten zu bestehen, dass möglichst alle Kinder österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören und zum Besuch einer solchen Schule angemeldet werden, diese besuchen können. Voraussetzung für die Errichtung einer solchen Schule ist das Vorhandensein einer für die Schulführung erforderlichen Mindestschülerinnen- und Mindestschülerzahl von angemeldeten Kindern österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören, und der gesicherte Bestand dieser Schule.
+(3) An den im Einzugsbereich der in § 32 Abs. 3 genannten Volksschulen liegenden Neuen Mittelschulen sind Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache gemäß § 17b Abs. 3 Z 2 einzurichten. Die hiefür in Betracht kommenden Neuen Mittelschulen und die Volksschulen nach § 32 Abs. 3 erster Satz sind im Anhang C zu diesem Gesetz aufgezählt. Der Anhang C bildet einen Bestandteil dieses Gesetzes.
+(4) Neben den in Abs. 3 genannten Schulen kommen jene Schulen als für die kroatische oder ungarische Volksgruppe in Betracht, bei denen ein nachhaltiger Bedarf zum Gebrauch der kroatischen oder ungarischen Sprache als Unterrichtssprache oder zu deren Erlernen als Pflichtgegenstand besteht. Hiebei genügt ein Bedarf an einer Klasse auf jeder Schulstufe für Schulen gemäß § 17b Abs. 3 Z 1 und der Bedarf einer Abteilung auf jeder Schulstufe für Schulen gemäß § 17b Abs. 3 Z 2. Ab neun Anmeldungen darf eine Klasse und ab fünf Anmeldungen eine Abteilung geführt werden.
 
 ## § 34
 <!-- {"label":"§ 34","id":"LBG40020169","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
@@ -489,27 +469,27 @@ Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schul
 **§ 38**
 **Schulsprengel**
 (1) Für jede öffentliche Pflichtschule hat ein Schulsprengel zu bestehen. Für Vorschulklassen an Volksschulen können von den anderen Stufen der Volksschule abweichende Schulsprengel festgelegt werden.
-(2) Der Schulsprengel kann für Hauptschulen, Neue Mittelschulen und Sonderschulen - unbeschadet der die Schulpflicht regelnden Vorschriften - in einen Pflichtsprengel und einen Berechtigungssprengel geteilt werden. Für die zweisprachigen Volksschulen (§ 32 Abs. 3) sind Pflichtsprengel festzusetzen, wobei für Schüler, die nicht im Pflichtsprengel wohnen und die zum zweisprachigen Unterricht angemeldet werden, ein über den Pflichtsprengel hinausgehender Berechtigungssprengel festgelegt werden kann. Ansonsten sind für die in § 32 Abs. 2 und 4 genannten Volksschulen oder Volksschulklassen Berechtigungssprengel so festzulegen, daß der gesamte Bereich des Burgenlandes erfaßt wird.
-(3) Die Schulsprengel der Volksschulen (soweit nicht Abs. 2 in Betracht kommt) und der Polytechnischen Schulen sowie zumindest die Berechtigungssprengel der Hauptschulen, Neuen Mittelschulen und der einzelnen Arten der Sonderschulen, ferner die Schulsprengel der für die einzelnen Lehrberufe in Betracht kommenden Berufsschulen haben lückenlos aneinanderzugrenzen. Für die Polytechnischen Schulen gemäß § 23 Abs. 2 sind Berechtigungssprengel so festzulegen, daß der gesamte Bereich des Burgenlandes erfaßt wird. Um Schülern der Polytechnischen Schulen die Wahlmöglichkeit für verschiedene Fachbereiche einzuräumen, können für Polytechnische Schulen eigene Schulsprengel (Berechtigungssprengel) vorgesehen werden, für die Abs. 3 erster Satz nicht gilt.
-(4) Für Hauptschulen und Hauptschulklassen sowie Neue Mittelschulen und Klassen der Neuen Mittelschule, können eigene Schulsprengel (Berechtigungssprengel) vorgesehen werden, für die Abs. 3 erster Satz nicht gilt. Für die Hauptschulen gemäß § 15 Abs. 3 und Neue Mittelschulen gemäß § 17b Abs. 3 sind Berechtigungssprengel so festzulegen, dass der gesamte Bereich des Burgenlandes erfasst wird.
+(2) Der Schulsprengel kann für Neue Mittelschulen und Sonderschulen - unbeschadet der die Schulpflicht regelnden Vorschriften - in einen Pflichtsprengel und einen Berechtigungssprengel geteilt werden. Für die zweisprachigen Volksschulen (§ 32 Abs. 3) sind Pflichtsprengel festzusetzen, wobei für Schüler, die nicht im Pflichtsprengel wohnen und die zum zweisprachigen Unterricht angemeldet werden, ein über den Pflichtsprengel hinausgehender Berechtigungssprengel festgelegt werden kann. Ansonsten sind für die in § 32 Abs. 2 und 4 genannten Volksschulen oder Volksschulklassen Berechtigungssprengel so festzulegen, daß der gesamte Bereich des Burgenlandes erfaßt wird.
+(3) Die Schulsprengel der Volksschulen (soweit nicht Abs. 2 in Betracht kommt) und der Polytechnischen Schulen sowie zumindest die Berechtigungssprengel der Neuen Mittelschulen und der einzelnen Arten der Sonderschulen, ferner die Schulsprengel der für die einzelnen Lehrberufe in Betracht kommenden Berufsschulen haben lückenlos aneinanderzugrenzen. Für die Polytechnischen Schulen gemäß § 23 Abs. 2 sind Berechtigungssprengel so festzulegen, daß der gesamte Bereich des Burgenlandes erfaßt wird. Um Schülern der Polytechnischen Schulen die Wahlmöglichkeit für verschiedene Fachbereiche einzuräumen, können für Polytechnische Schulen eigene Schulsprengel (Berechtigungssprengel) vorgesehen werden, für die Abs. 3 erster Satz nicht gilt.
+(4) Für Neue Mittelschulen und Klassen der Neuen Mittelschule, können eigene Schulsprengel (Berechtigungssprengel) vorgesehen werden, für die Abs. 3 erster Satz nicht gilt. Für die Neue Mittelschulen gemäß § 17b Abs. 3 sind Berechtigungssprengel so festzulegen, dass der gesamte Bereich des Burgenlandes erfasst wird.
 (5) Bestehen in einer Gemeinde oder im Gebiet eines Gemeindeverbandes mehrere Schulen derselben Schulart, so kann für mehrere oder alle Schulen derselben Schulart ein gemeinsamer Schulsprengel festgelegt werden. Die Entscheidung darüber, welche dieser Schulen die sprengelangehörigen Schüler zu besuchen haben, fällt in die Zuständigkeit der Gemeinde (des Gemeindeverbandes).
-(6) Soferne sich ein Schulsprengel über das Landesgebiet hinaus oder in das Landesgebiet hinein erstrecken soll, hat die Landesregierung mit den beteiligten Bundesländern das Einvernehmen herzustellen.
-(7) Die Festsetzung (Bildung, Änderung und Aufhebung) der Schulsprengel erfolgt durch Verordnung der Landesregierung nach Anhörung des Landesschulrates (Kollegium), aller betroffenen gesetzlichen Schulerhalter und Gebietskörperschaften.
+(6) Sofern sich ein Schulsprengel über das Landesgebiet hinaus oder in das Landesgebiet hinein erstrecken soll, haben die Bildungsdirektionen der beteiligten Bundesländer das Einvernehmen herzustellen.
+(7) Die Festsetzung (Bildung, Änderung und Aufhebung) der Schulsprengel erfolgt durch Verordnung der Bildungsdirektion nach Anhörung, aller betroffenen gesetzlichen Schulerhalter und Gebietskörperschaften.
 (8) Jeder Schulpflichtige ist in die für ihn nach der Schulart in Betracht kommende Schule, deren Schulsprengel er angehört, aufzunehmen. Die Aufnahme eines dem Schulsprengel nicht angehörigen Schulpflichtigen kann vom gesetzlichen Schulerhalter der um die Aufnahme ersuchten Schule verweigert werden. Nicht verwehrt werden kann die Aufnahme
 - a) einem Schulpflichtigen einer sprachlichen Minderheit, wenn die Gemeinde seines Wohnortes einem Volksschulsprengel für diese sprachliche Minderheit nicht angehört,
 - b) einem Kind mit sonderpädagogischem Förderbedarf, das die Aufnahme in eine außerhalb des eigenen Schulsprengels liegende allgemeine Schule deshalb anstrebt, weil im eigenen Schulsprengel eine allgemeine Schule, an der die entsprechende Förderung erfolgen kann, in zumutbarer Entfernung nicht besteht, und
-- c) einem Schulpflichtigen, der gemäß § 49 Abs. 1 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 120/2016, vom Besuch einer Schule ausgeschlossen wurde und den Besuch einer außerhalb des eigenen Schulsprengels liegenden allgemeinen Pflichtschule anstrebt.
-(9) Sprengelangehörig sind jene Schulpflichtigen, die im Schulsprengel, wenn auch nur zum Zwecke des Schulbesuches wohnen. Bei Lehrlingen ist statt des Wohnortes der Betriebsstandort, bei mehreren Betriebsstätten die im Lehrvertrag als Hauptbetriebsstätte genannte Betriebsstätte maßgeblich; bei berufsschulpflichtigen Personen in Ausbildungsverhältnissen sowie bei Personen, die gemäß § 20 Abs. 2 und § 21 Abs. 2 Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Gesetzes BGBl. I Nr. 56/2016, zum Besuch der Berufsschule berechtigt sind, ist der Wohnort maßgeblich.
+- c) einem Schulpflichtigen, der gemäß § 49 Abs. 1 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, vom Besuch einer Schule ausgeschlossen wurde und den Besuch einer außerhalb des eigenen Schulsprengels liegenden allgemeinen Pflichtschule anstrebt.
+(9) Sprengelangehörig sind jene Schulpflichtigen, die im Schulsprengel, wenn auch nur zum Zwecke des Schulbesuches wohnen. Bei Lehrlingen ist statt des Wohnortes der Betriebsstandort, bei mehreren Betriebsstätten die im Lehrvertrag als Hauptbetriebsstätte genannte Betriebsstätte maßgeblich; bei berufsschulpflichtigen Personen in Ausbildungsverhältnissen sowie bei Personen, die gemäß § 20 Abs. 2 und § 21 Abs. 2 Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, zum Besuch der Berufsschule berechtigt sind, ist der Wohnort maßgeblich.
 (10) Den Schulpflichtigen sind jene Personen gleichzuhalten, die nach den die Schulpflicht regelnden Vorschriften zum freiwilligen Besuch einer Pflichtschule berechtigt sind.
-(11) Die Erziehungsberechtigten haben einen beabsichtigten sprengelfremden Schulbesuch des Schulpflichtigen an einer allgemeinbildenden Pflichtschule spätestens zwei Monate vorher der Bezirksverwaltungsbehörde anzuzeigen. Diese hat hiezu von der Leitung und dem Schulerhalter sowohl der sprengelmäßig zuständigen als auch der sprengelfremden Schule je eine Stellungnahme einzuholen sowie den Landesschulrat anzuhören.
-(12) Der sprengelfremde Schulbesuch nach Abs. 11 ist von der Bezirksverwaltungsbehörde zu untersagen, wenn
+(11) Die Erziehungsberechtigten haben einen beabsichtigten sprengelfremden Schulbesuch des Schulpflichtigen an einer allgemeinbildenden Pflichtschule spätestens zwei Monate vorher der Bildungsdirektion anzuzeigen. Diese hat hiezu von der Leitung und dem Schulerhalter sowohl der sprengelmäßig zuständigen als auch der sprengelfremden Schule je eine Stellungnahme einzuholen.
+(12) Der sprengelfremde Schulbesuch nach Abs. 11 ist von der Bildungsdirektion zu untersagen, wenn
 - a) der gesetzliche Schulerhalter die Aufnahme des dem Schulsprengel nicht angehörigen Schulpflichtigen verweigert (Abs. 8),
 - b) in der sprengelmäßig zuständigen Schule eine Klassenzusammenlegung eintreten,
-- c) in der sprengelmäßig zuständigen Schule eine gesetzlich festgelegte Mindestanzahl von Klassenschülerinnen oder Klassenschülern unterschritten oder
+- c) in der sprengelmäßig zuständigen Schule die für die Führung einer Klasse erforderliche Mindestzahl an Schülerinnen und Schülern unterschritten würde oder
 - d) in der um die Aufnahme ersuchten sprengelfremden Schule eine Vermehrung der Anzahl der Klassen eintreten
 würde.
-(13) Der sprengelfremde Schulbesuch nach Abs. 11 kann von der Bezirksverwaltungsbehörde untersagt werden, wenn der beabsichtigte Schulwechsel nicht mit dem Beginn des Schuljahres zusammenfällt oder die mit dem sprengelfremden Schulbesuch für den Schulpflichtigen verbundenen Vorteile die bei der Schulsprengelfestsetzung berücksichtigten Interessen nicht überwiegen.
-(14) Zur Entscheidung nach Abs. 12 und 13 berufen ist diejenige Bezirksverwaltungsbehörde, in deren Bereich die Schule liegt, deren Sprengel der Schulpflichtige angehört. Erstreckt sich der Schulsprengel auf den Bereich mehrerer Verwaltungsbezirke oder liegt die um Aufnahme ersuchte Schule in einem anderen Verwaltungsbezirk, so ist die Landesregierung zur Entscheidung berufen.
+(13) Der sprengelfremde Schulbesuch nach Abs. 11 kann von der Bildungsdirektion untersagt werden, wenn der beabsichtigte Schulwechsel nicht mit dem Beginn des Schuljahres zusammenfällt oder die mit dem sprengelfremden Schulbesuch für den Schulpflichtigen verbundenen Vorteile die bei der Schulsprengelfestsetzung berücksichtigten Interessen nicht überwiegen.
+(14) Zur Entscheidung nach Abs. 12 und 13 berufen ist, auch dann, wenn sich der Schulsprengel auf den Bereich mehrerer Verwaltungsbezirke erstreckt oder die um Aufnahme ersuchte Schule in einem anderen Verwaltungsbezirk liegt, die Bildungsdirektion.
 
 ## § 38a
 <!-- {"label":"§ 38a","id":"LBG40020186","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
@@ -543,7 +523,7 @@ würde.
 **Bauliche Gestaltung und Einrichtung**
 (1) In jeder Schule ist eine der Anzahl der Klassen entsprechende Zahl von Unterrichts- und Nebenräumen einzurichten.
 (2) Jede Schule hat in ihrer baulichen Gestaltung und in ihrer Einrichtung den Grundsätzen der Pädagogik und der Schulhygiene zu entsprechen und jene Lehrmittel aufzuweisen, die nach dem Lehrplan für die betreffende Schulart notwendig sind. Als staatliche Symbole sind in jedem Klassenraum das Bundes- und das Landeswappen und in jeder Schule ein Bild des Bundespräsidenten anzubringen. In jedem Klassenraum ist überdies ein Kreuz anzubringen.
-(3) Die Schulen, insbesondere die Volks-, Hauptschulen, Neuen Mittelschulen und Sonderschulen, die Polytechnischen Schulen sowie die Berufsschulen, haben nach Tunlichkeit mit einem Turn- und Spielplatz und - vor allem die Hauptschulen und Neuen Mittelschulen - mit einem Turnsaal, ferner nach Bedarf mit einer Schulküche, einer Schulwerkstätte und einem Schulgarten, die Polytechnischen Schulen sowie die Berufsschulen mit den für die praktischen Unterrichtsgegenstände erforderlichen Lehrwerkstätten und Unterrichtsräumen ausgestattet zu sein. Die Landesregierung hat nähere Vorschriften über den Bau und die Einrichtung der öffentlichen Pflichtschulen durch Verordnung zu regeln; diese Vorschriften haben Bestimmungen über Lage, Ausmaß und Anlage der Gebäude und sonstigen Schulliegenschaften sowie über Art, Größe, Belichtung, Beleuchtung, Belüftung, Beheizung und Einrichtung der Räume sowie über die Wasserversorgung und behindertengerechte Gestaltung zu enthalten.
+(3) Die Schulen, insbesondere die Volksschulen, Neuen Mittelschulen und Sonderschulen, die Polytechnischen Schulen sowie die Berufsschulen, haben nach Tunlichkeit mit einem Turn- und Spielplatz und - vor allem die Neuen Mittelschulen - mit einem Turnsaal, ferner nach Bedarf mit einer Schulküche, einer Schulwerkstätte und einem Schulgarten, die Polytechnischen Schulen sowie die Berufsschulen mit den für die praktischen Unterrichtsgegenstände erforderlichen Lehrwerkstätten und Unterrichtsräumen ausgestattet zu sein. Die Bildungsdirektion hat nähere Vorschriften über den Bau und die Einrichtung der öffentlichen Pflichtschulen durch Verordnung zu regeln; diese Vorschriften haben Bestimmungen über Lage, Ausmaß und Anlage der Gebäude und sonstigen Schulliegenschaften sowie über Art, Größe, Belichtung, Beleuchtung, Belüftung, Beheizung und Einrichtung der Räume sowie über die Wasserversorgung und behindertengerechte Gestaltung zu enthalten.
 
 ## § 40
 <!-- {"label":"§ 40","id":"LBG40020196","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
@@ -602,11 +582,11 @@ dies gilt auch für Schüler, deren Hauptwohnsitz in einem anderen Bundesland li
 (4) Die Zustimmung des Schulerhalters der sprengelmäßig zuständigen Schule nach Abs. 3 Z 2 lit. b entfällt, wenn
 - a) ein Schulpflichtiger einer sprachlichen Minderheit eine außerhalb des eigenen Schulsprengels liegende zweisprachige Volksschule (§ 11 Abs. 4 Z 2) deshalb besucht, weil im eigenen Schulsprengel eine solche Schule nicht eingerichtet ist;
 - b) Kinder mit sonderpädagogischem Förderbedarf statt einer entsprechenden Sonderschule eine außerhalb des eigenen Schulsprengels liegende allgemeine Schule deshalb besuchen, weil an der allgemeinen Schule des eigenen Schulsprengels eine entsprechende Förderung nicht in gleicher Weise erfolgen kann;
-- c) ein der allgemeinen Schulpflicht unterliegender Schüler gemäß § 49 Abs. 1 des Schulunterrichtsgesetzes, BGBl. Nr 472/1986, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 120/2016, vom Besuch einer Schule ausgeschlossen wurde und eine außerhalb des eigenen Schulsprengels liegende allgemeinbildende Pflichtschule besucht.
+- c) ein der allgemeinen Schulpflicht unterliegender Schüler gemäß § 49 Abs. 1 des Schulunterrichtsgesetzes, BGBl. Nr 472/1986, vom Besuch einer Schule ausgeschlossen wurde und eine außerhalb des eigenen Schulsprengels liegende allgemeinbildende Pflichtschule besucht.
 (5) Für die Ermittlung der Schulerhaltungsbeiträge hat der ordentliche Schulsachaufwand zur Gänze und der außerordentliche Schulsachaufwand zur Hälfte als Grundlage zu dienen.
 (6) Die Aufteilung der Schulerhaltungsbeiträge nach Abs. 2 und 5 auf die beitragspflichtigen Gebietskörperschaften erfolgt im Verhältnis der Anzahl der am 1. Jänner eingeschriebenen Schülerinnen und Schüler zur Anzahl der in den beitragspflichtigen Gebietskörperschaften wohnhaften Schülerinnen und Schüler. Bei Berufsschulen ist für die Ermittlung der Schülerinnen- und Schülerzahl die Gesamtzahl der in den beitragspflichtigen Gebietskörperschaften beschäftigten Lehrlingen und wohnhaften berufsschulpflichtigen Personen in Ausbildungsverhältnissen und Personen, die zum Besuch der Berufsschule berechtigt sind, maßgeblich, die im Kalenderjahr die Berufsschule besucht haben.
-(7) Bei Hauptschulen und Klassen an Hauptschulen (§ 15 Abs. 1 bis 3), Neuen Mittelschulen und Klassen an Neuen Mittelschulen (§ 17b Abs. 1 bis 3) sowie bei Polytechnischen Schulen oder Klassen an Polytechnischen Schulen nach § 23 Abs. 2 mit eigenem Berechtigungssprengel sind die Beiträge zum außerordentlichen und ordentlichen Schulsachaufwand hinsichtlich der dem Berechtigungssprengel angehörenden Gebietskörperschaften ausgehend von einer um 50% verminderten Berechnungsquote (Abs. 6) zu ermitteln. Die gesetzlichen Schulerhalter der Schulen des Pflichtsprengels haben diesen Gebietskörperschaften gegenüber Anspruch auf zusätzliche Beiträge zum außerordentlichen und ordentlichen Schulsachaufwand. Diese Beiträge sind ausgehend von der Zahl der Schülerinnen und Schüler der betreffenden Schule für die die jeweilige Gebietskörperschaft beitragspflichtig ist, und der um 50% verminderten Berechnungsquote (Abs. 6) für die jeweilige Schule des Pflichtsprengels zu ermitteln. Die gesetzlichen Schulerhalter haben einander die für die Abrechnung des Schulsachaufwandes nach dieser Bestimmung erforderlichen Informationen und Daten bis spätestens 31. Jänner zur Verfügung zu stellen.
-(8) Bei ganztägigen Schulformen sind - ausgehend von der Zahl der Schülerinnen und Schüler, die am 1. Jänner für die Tagesbetreuung angemeldet waren - die Beiträge für den ordentlichen Schulsachaufwand, der sich im Freizeitbereich der Tagesbetreuung durch die Bereitstellung der erforderlichen Lehrerinnen oder Lehrer, Erzieherinnen oder Erzieher, Freizeitpädagoginnen oder Freizeitpädagogen und anderen auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeigneten Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 129/2017) sowie die Vorsorge für die Verpflegung abzüglich der hiefür eingehobenen Beiträge ergibt, gesondert zu ermitteln.
+(7) Bei Neuen Mittelschulen und Klassen an Neuen Mittelschulen (§ 17b Abs. 1 bis 3) sowie bei Polytechnischen Schulen oder Klassen an Polytechnischen Schulen nach § 23 Abs. 2 mit eigenem Berechtigungssprengel sind die Beiträge zum außerordentlichen und ordentlichen Schulsachaufwand hinsichtlich der dem Berechtigungssprengel angehörenden Gebietskörperschaften ausgehend von einer um 50% verminderten Berechnungsquote (Abs. 6) zu ermitteln. Die gesetzlichen Schulerhalter der Schulen des Pflichtsprengels haben diesen Gebietskörperschaften gegenüber Anspruch auf zusätzliche Beiträge zum außerordentlichen und ordentlichen Schulsachaufwand. Diese Beiträge sind ausgehend von der Zahl der Schülerinnen und Schüler der betreffenden Schule für die die jeweilige Gebietskörperschaft beitragspflichtig ist, und der um 50% verminderten Berechnungsquote (Abs. 6) für die jeweilige Schule des Pflichtsprengels zu ermitteln. Die gesetzlichen Schulerhalter haben einander die für die Abrechnung des Schulsachaufwandes nach dieser Bestimmung erforderlichen Informationen und Daten bis spätestens 31. Jänner zur Verfügung zu stellen.
+(8) Bei ganztägigen Schulformen sind - ausgehend von der Zahl der Schülerinnen und Schüler, die am 1. Jänner für die Tagesbetreuung angemeldet waren - die Beiträge für den ordentlichen Schulsachaufwand, der sich im Freizeitbereich der Tagesbetreuung durch die Bereitstellung der erforderlichen Lehrerinnen oder Lehrer, Erzieherinnen oder Erzieher, Freizeitpädagoginnen oder Freizeitpädagogen und anderen auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeigneten Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962) sowie die Vorsorge für die Verpflegung abzüglich der hiefür eingehobenen Beiträge ergibt, gesondert zu ermitteln.
 (9) Die Beiträge zum ordentlichen Schulsachaufwand für Sonderschulen sind im Falle des Abs. 4 lit. a jeweils zur Hälfte in sinngemäßer Anwendung des Abs. 6 zu ermitteln.
 (10) Gehört das Land ganz oder teilweise zum Sprengel einer öffentlichen Pflichtschule außerhalb des Landes, an deren gesetzliche Schulerhalterin oder gesetzlichen Schulerhalter es auf Grund von Vereinbarungen vorschussweise für die verpflichteten Gemeinden Schulerhaltungsbeiträge zum Schulsachaufwand leistet, kann es sich die vorschussweise geleisteten Beiträge von diesen Gemeinden ersetzen lassen. Die verpflichteten Gemeinden haben diesfalls innerhalb eines Monats nach Zustellung der Vorschreibung die anteiligen Beiträge zu entrichten. Im Übrigen finden die Bestimmungen dieses Gesetzes auf eine allfällige Beitragsleistung zum Schulsachaufwand für öffentliche Pflichtschulen außerhalb des Landes keine Anwendung.
 (11) Wenn für Gebietskörperschaften, die Schulerhaltungsbeiträge zum außerordentlichen Schulsachaufwand geleistet haben, durch eine nachträgliche Änderung in der Errichtung oder Erhaltung öffentlicher Pflichtschulen eine Unbilligkeit entsteht, kann die Landesregierung zum Ausgleich solcher Härten im Einzelfall durch Bescheid in angemessener Weise eine Rückerstattung geleisteter Schulerhaltungsbeiträge verfügen.
@@ -687,24 +667,22 @@ zu treffen.
 
 **Abschnitt IV**
 **Unterrichtszeit**
-**Unterrichtszeit für Volks- und Hauptschulen, Neue Mittelschulen, Sonderschulen und Polytechnische Schulen**
+**Unterrichtszeit für Volksschulen, Neue Mittelschulen, Sonderschulen und Polytechnische Schulen**
 **§ 48**
 **Schuljahr**
 (1) Das Schuljahr beginnt am ersten Montag im September und dauert bis zum Beginn des nächsten Schuljahres. Es besteht aus dem Unterrichtsjahr und den Hauptferien.
-(2) Das Unterrichtsjahr besteht aus zwei Semestern und den Semsterferien. Das erste Semester beginnt mit dem Schuljahr und endet mit dem Beginn der Semesterferien. Die Semesterferien dauern eine Woche und beginnen am zweiten Montag im Februar. Das zweite Semester beginnt an dem den jeweiligen Semesterferien folgenden Montag und endet mit Beginn der Hauptferien.
+(2) Das Unterrichtsjahr besteht aus zwei Semestern und den Semesterferien. Das erste Semester beginnt mit dem Schuljahr und endet mit dem Beginn der Semesterferien. Die Semesterferien dauern eine Woche und beginnen am zweiten Montag im Februar. Das zweite Semester beginnt an dem den jeweiligen Semesterferien folgenden Montag und endet mit Beginn der Hauptferien.
 (3) Die Hauptferien beginnen an dem Samstag, der frühestens am 28. Juni und spätestens am 4. Juli liegt; sie enden mit dem Beginn des nächsten Schuljahres.
 (4) Alle Tage des Unterrichtsjahres, die nicht nach den folgenden Bestimmungen schulfrei sind, sind Schultage.
 (5) Schulfrei sind die folgenden Tage des Unterrichtsjahres:
 - a) die Samstage, die Sonntage und die gesetzlichen Feiertage, der Allerseelentag, der 11. November;
-- b) die Tage vom 24. Dezember bis einschließlich 6. Jänner (Weihnachtsferien); der 23. Dezember, sofern er auf einen Montag fällt; überdies können der 23. Dezember sowie der 7. Jänner, wenn es für einzelne Schulen aus Gründen der Ab- oder Anreise der Schüler zweckmäßig ist, von der Landesregierung durch Verordnung schulfrei erklärt werden;
+- b) die Tage vom 24. Dezember bis einschließlich 6. Jänner (Weihnachtsferien); der 23. Dezember, sofern er auf einen Montag fällt; überdies können der 23. Dezember sowie der 7. Jänner, wenn es für einzelne Schulen aus Gründen der Ab- oder Anreise der Schüler zweckmäßig ist, von der Bildungsdirektion durch Verordnung schulfrei erklärt werden;
 - c) der einem gemäß lit. a oder b schulfreien Freitag unmittelbar folgende Samstag;
 - d) die Tage von Montag bis einschließlich Samstag der Semesterferien (Abs. 1 und 2);
 - e) die Tage vom Samstag vor dem Palmsonntag bis einschließlich Dienstag nach Ostern (Osterferien);
 - f) die Tage vom Samstag vor bis einschließlich Dienstag nach Pfingsten (Pfingstferien).
-(6) Der Landesschulrat hat in jedem Unterrichtsjahr zwei Schultage durch Verordnung schulfrei zu erklären; soweit zwingende örtliche Notwendigkeiten nicht entgegenstehen, sind hiebei jene Tage zu wählen, die gemäß § 2 Abs. 5 dritter Satz Schulzeitgesetz 1985, BGBl. Nr. 77, zuletzt geändert durch das Gesetz BGBl. I Nr. 29/2008, für Bundesschulen schulfrei erklärt wurden. Außerdem kann das Klassen- oder Schulforum (der Schulgemeinschaftsausschuss) in jedem Unterrichtsjahr aus Anlässen des schulischen oder sonstigen öffentlichen Lebens zwei Tage, in besonderen Fällen weitere zwei Tage schulfrei erklären. Bei Privatschulen mit Öffentlichkeitsrecht ist hiebei das Einvernehmen mit dem Schulerhalter herzustellen.
-(7) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen ist die unumgänglich notwendige Zeit bis zu drei Tagen von der Bezirksverwaltungsbehörde und darüber hinaus von der Landesregierung durch Verordnung schulfrei zu erklären. Beträgt die Zahl der schulfrei erklärten Tage mehr als sechs, so hat die Landesregierung die Einbringung der hiedurch entfallenden Schultage durch Verringerung der in den Abs. 3, 5, 6, 8 und 9 vorgesehenen schulfreien Tage - mit Ausnahme der im Abs. 5 lit. a genannten Tage, des 24. und 31. Dezembers und der letzten drei Tage der Karwoche - anzuordnen; die Hauptferien dürfen jedoch zu diesem Zweck um nicht mehr als zwei Wochen verkürzt werden. Ist die Zahl der schulfrei erklärten Tage geringer, so kann die Landesregierung eine derartige Anordnung treffen.
-(8) Das Klassen- oder Schulforum (der Schulgemeinschaftsausschuss) kann nach Anhörung der betroffenen Erziehungsberechtigten und Lehrerinnen oder Lehrer den Samstag auf Grund besonderer regionaler Erfordernisse zum Schultag erklären. Abs. 6 zweiter Satz gilt sinngemäß.
-(9) Aus Gründen der Organisation oder der Schüler- beförderung kann für allgemeinbildende Pflichtschulen ein Tag je Unterrichtswoche durch Verordnung der Landesregierung schulfrei erklärt werden, sofern nicht bereits auf Grund des Abs. 8 eine Schulfreierklärung erfolgt ist. Die Schulfreierklärung kann sich auf einzelne Schulen, Schulstufen oder Klassen erstrecken.
+(6) Ferner kann die Bildungsdirektion in besonderen Fällen des schulischen oder sonstigen öffentlichen Lebens zwei weitere Tage durch Verordnung schulfrei erklären.
+(7) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder im öffentlichen Interesse gelegenen Gründen kann die unumgänglich notwendige Zeit von der Bildungsdirektion durch Verordnung schulfrei erklärt werden. In dieser Verordnung kann bestimmt werden, inwieweit diese Tage einzubringen sind. Beträgt die Zahl der schulfrei erklärten Tage mehr als sechs, so hat die Bildungsdirektion die Einbringung der hiedurch entfallenden Schultage durch Verringerung der in den Abs. 3, 5 und 6 vorgesehenen schulfreien Tage - mit Ausnahme der im Abs. 5 lit. a genannten Tage, des 24. und 31. Dezembers und der letzten drei Tage der Karwoche - anzuordnen. Die Hauptferien dürfen jedoch zu diesem Zweck um nicht mehr als zwei Wochen verkürzt werden. Ist die Zahl der schulfrei erklärten Tage geringer, so kann die Bildungsdirektion eine derartige Anordnung treffen.
 
 ## § 49
 <!-- {"label":"§ 49","id":"LBG40020177","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
@@ -725,19 +703,17 @@ zu treffen.
 **§ 51**
 **Schuljahr**
 (1) Das Schuljahr beginnt grundsätzlich am ersten Montag im September und dauert bis zum Beginn des nächsten Schuljahres. Es besteht aus dem Unterrichtsjahr und den Hauptferien. Das Unterrichtsjahr beginnt mit dem Schuljahr und endet mit dem Beginn der Hauptferien. Die Semesterferien dauern eine Woche und beginnen grundsätzlich am zweiten Montag im Februar.
-(2) Die Bestimmungen des § 48 Abs. 3 bis 5 sind mit der Maßgabe anzuwenden, dass der Samstag Schultag ist und die Schultage innerhalb der Lehrgangsdauer liegen.
-(3) Der Landesschulrat kann durch Verordnung zwei zwischen unterrichtsfreien Tagen fallende Schultage in jedem Unterrichtsjahr schulfrei erklären. Darüber hinaus kann der Landesschulrat durch Verordnung in besonderen Fällen zwei weitere Schultage schulfrei erklären.
-(4) Die Landesregierung hat nach Anhörung des Landesschulrates die Dauer der Lehrgänge zu bestimmen. Wenn die im Lehrplan vorgesehene Zahl an Unterrichtsstunden für die jeweilige Schulstufe um mehr als ein Zehntel durch Ferien, allenfalls im Zusammenhang mit anderen schulfreien Tagen, unterschritten würde, hat die Landesregierung nach Anhörung des Landesschulrates
+(2) Die Bestimmung der Schultage an ganzjährigen Berufsschulen hat darüber hinaus so zu erfolgen, dass unter Berücksichtigung der nach § 48 Abs. 3 bis 5 sowie § 10 Abs. 6 erster Satz Schulzeitgesetz 1985 schulfreien oder schulfrei erklärten Tage sowie der nach § 10 Abs. 8 letzter Satz Schulzeitgesetz 1985 festgelegten Höchstzahl der Unterrichtsstunden an einem Tag, die nach dem Lehrplan vorgesehene Zahl an Unterrichtsstunden für die jeweilige Schulstufe nicht um mehr als ein Zehntel unterschritten wird.
+(3) Ferner kann die Bildungsdirektion in besonderen Fällen zwei weitere Tage durch Verordnung schulfrei erklären.
+(4) Die Bildungsdirektion hat nach Anhörung des Schulerhalters die Dauer der Lehrgänge zu bestimmen. Bei einer Unterbrechung des Lehrganges aus Anlass von Ferien oder aus sonstigen organisatorischen Gründen ist die volle Gesamtdauer des lehrplanmäßig vorgesehenen Unterrichts anzustreben. Wenn die im Lehrplan vorgesehene Zahl an Unterrichtsstunden für die jeweilige Schulstufe um mehr als ein Zehntel durch Ferien, allenfalls im Zusammenhang mit anderen schulfreien Tagen, oder aus sonstigen organisatorischen Gründen unterschritten würde, hat die Bildungsdirektion
 - a) die Einbringung der fehlenden Unterrichtsstunden, abweichend von § 48 Abs. 3 und 5, durch
   - aa) die Vorverlegung des Beginns des Schuljahres auf den ersten Werktag im September für alle oder einzelne Lehrberufe,
   - bb) die Erklärung des Dienstags nach Ostern sowie nach Pfingsten zu Schultagen,
   - cc) die Verlegung der Semesterferien sowie des Endes des Unterrichtsjahres um höchstens fünf Schultage sowie
-  - dd) die Erhöhung der Zahl der Unterrichtsstunden an einzelnen Schultagen bis zur Höchstzahl der Unterrichtsstunden gemäß § 52
-oder
+  - dd) die Erhöhung der Zahl der Unterrichtsstunden an einzelnen Schultagen bis zur Höchstzahl der Unterrichtsstunden gemäß § 10 Abs. 8 Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018, oder
 - b) die Verlängerung der Lehrgänge
 anzuordnen.
 (5) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen ist die unumgänglich notwendige Zeit von der Landesregierung durch Verordnung schulfrei zu erklären. Beträgt die Zahl der schulfrei erklärten Tage mehr als vier, so hat die Landesregierung die Einbringung der hiedurch entfallenden Schulzeit durch Verringerung der in Abs. 6 und in § 48 Abs. 3 und 5 vorgesehenen schulfreien Tage - mit Ausnahme der in § 48 Abs. 5 lit. a genannten Tage, des 24. und 31. Dezembers und der letzten drei Tage der Karwoche - anzuordnen. Ist die Zahl der schulfrei erklärten Tage geringer, so kann die Landesregierung eine derartige Verordnung erlassen. Die Einbringung ist von der Landesregierung jedenfalls zu verordnen, wenn die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für eine Schulstufe um mehr als ein Zehntel unterschritten werden würde. Durch die Anordnung der Einbringung von Schulzeit dürfen die Hauptferien um nicht mehr als zwei Wochen verkürzt werden.
-(6) Der Samstag kann durch Verordnung der Landesregierung schulfrei erklärt werden. Die Schulfreierklärung kann für den Bereich des Landes, für einzelne Schulen, einzelne Schulstufen oder einzelne Klassen erfolgen.
 
 ## § 52
 <!-- {"label":"§ 52","id":"LBG40020180","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
@@ -822,6 +798,16 @@ hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
 (12) Hinsichtlich des Inkrafttretens des Gesetzes LGBl. Nr. 63/2017 wird Folgendes festgelegt:
 - 1. Die Überschrift des § 5, § 5 Abs. 3 und 4, § 10 Abs. 4, § 11 Abs. 2 und 5, § 12 Abs. 1 und § 17a Abs. 2 sowie § 2 Abs. 6, § 12 Abs. 2, § 16 Abs. 2, § 17c Abs. 2 und § 24 Abs. 2 in der Fassung der Z 1 treten mit 1. September 2016 in Kraft;
 - 2. § 7 Abs. 4, § 19 Abs. 6, § 26 Abs. 1, § 34, § 38 Abs. 4, 8 und 9, § 41 Abs. 1 und 4, § 42 Abs. 4 und § 57 sowie § 12 Abs. 2, § 16 Abs. 2, § 17c Abs. 2, § 24 Abs. 2 und § 42 Abs. 8 in der Fassung der Z 10, treten mit dem der Kundmachung folgenden Tag in Kraft.
+(13) Soweit in dem Gesetz in der Fassung LGBl. Nr. 44/2018 auf die Bildungsdirektion abgestellt wird, tritt bis zum Ablauf des 31. Dezember 2018 an die Stelle der Bildungsdirektion die Landesregierung; sie hat in ihren Verfahren den Landesschulrat anzuhören
+(14) In der Fassung des Gesetzes LGBl. Nr. 44/2018 treten in Kraft:
+- 1. § 47 Abs. 4a mit dem der Kundmachung folgenden Tag;
+- 2. § 51 Abs. 4 mit 1. Jänner 2018;
+- 3. § 2 Abs. 3, § 4a, § 7 Abs. 4, § 12 Abs. 2 und Abs. 2a, §§ 13, 16 Abs. 2 und 2a, §§ 17, 17c Abs. 2 und 2a, §§ 17d, 19 Abs. 6, §§ 21, 24 Abs. 2 und 2a, §§ 25, 28 Abs. 2a, §§ 29, 34, 38 Abs. 8 lit. c und Abs. 9, §§ 38a, 40 Abs. 4 letzter Satz, § 41 Abs. 1 und 4, § 42 Abs. 4 lit. c und Abs. 8, § 47 Abs. 3 und 4, §§ 47a, 48 Abs. 2, sowie § 59 mit 1. September 2018; gleichzeitig treten §§ 5, 6, 48 Abs. 8 und 9, §§ 49, 50, 51 Abs. 6, § 52 und § 53 außer Kraft;
+- 4. § 1 Abs. 1 und 3, § 2 Abs. 6 und 7, § 3 Abs. 3, § 7 Abs. 4 und 5, § 11 Abs. 5, § 15 Abs. 4, § 17b Abs. 4, § 19 Abs. 7, § 23 Abs. 3, § 27 Abs. 4, § 30 Abs. 3, § 31 Abs. 1, § 38 Abs. 6, 7, 11 bis 14, § 38b, § 39 Abs. 3, § 40 Abs. 1, 2, 4 erster, zweiter und dritter Satz und Abs. 5 erster und zweiter Satz, § 42 Abs. 11, § 47 Abs. 1, 2 sowie Abs. 5 und 6, § 48 Abs. 5 lit. b, Abs. 6 sowie Abs. 7, § 51 Abs. 2 und 3 und § 55 mit 1. Jänner 2019;
+- 5. §§ 56 und 56a mit dem der Kundmachung folgenden Monatsersten.
+(15) In der Fassung des Gesetzes LGBl. Nr. 25/2019 treten in Kraft:
+- 1. § 1 Abs. 1, § 2 Abs. 1, § 4a Abs. 5, §§ 5, 11 Abs. 3 Z 1, die Überschrift nach § 13,§ 18 Abs. 3, § 19 Abs. 1 lit b, Abs. 3, 4 und 6, § 23 Abs. 1, §§ 33, 38 Abs. 2, 3 und 4, § 39 Abs. 3, § 42 Abs. 7, die Überschrift des Abschnitt IV, § 51 Abs. 4a lit. dd und Anhang C mit 1. September 2018; gleichzeitig treten §§ 14, 15, 16, 17 außer Kraft;
+- 2. § 1 Abs. 1a mit 1. September 2019.
 
 ## § 59
 <!-- {"label":"§ 59","id":"LBG40020190","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
@@ -930,46 +916,7 @@ Oberpullendorf
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"LBG40020767","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
-**Anhang C zum Bgld. Pflichtschul- gesetz (§ 33 Abs. 3)**
-**Hauptschulen bzw. Neue Mittelschulen im Einzugsbereich zweisprachiger Volksschulen:**
-| 1. | in den politischen Bezirken Eisenstadt-Stadt, Rust und Eisenstadt-Umgebung: |
-| Hauptschule/Neue Mittelschule Eisenstadt |
-| mit den Volksschulen Hornstein, Trausdorf an der Wulka und Wulkaprodersdorf, |
-| Hauptschule/Neue Mittelschule Rust |
-| mit der Volksschule Oslip, |
-| Hauptschule/Neue Mittelschule Neufeld an der Leitha |
-| mit der Volksschule Steinbrunn, |
-| Hauptschule/Neue Mittelschule Siegendorf |
-| mit den Volksschulen Klingenbach und Siegendorf; |
-| 2. | im politischen Bezirk Güssing: |
-| Hauptschule/Neue Mittelschule Sankt Michael im Burgenland |
-| mit den Volksschulen Güttenbach und Neuberg im Burgenland, |
-| Hauptschule/Neue Mittelschule Stegersbach |
-| mit der Volksschule Stinatz; |
-| 3. | im politischen Bezirk Mattersburg: |
-| Hauptschule/Neue Mittelschule Schattendorf |
-| mit der Volksschule Draßburg, |
-| Hauptschule/Neue Mittelschule Mattersburg |
-| mit der Volksschule Antau; |
-| 4. | im politischen Bezirk Neusiedl am See: |
-| Hauptschule/Neue Mittelschule Kittsee |
-| mit der Volksschule Pama, |
-| Hauptschule/Neue Mittelschule Neusiedl am See |
-| mit den Volksschulen Neudorf und Parndorf; |
-| 5. | im politischen Bezirk Oberpullendorf: |
-| Hauptschule/Neue Mittelschule Großwarasdorf |
-| mit den Volksschulen Großwarasdorf, Kleinwarasdorf, Nebersdorf, Nikitsch, Kroatisch Geresdorf und Kroatisch Minihof, |
-| Hauptschule/Neue Mittelschule Oberpullendorf |
-| mit den Volksschulen Frankenau, Kleinmutschen und Unterpullendorf, |
-| Hauptschule/Neue Mittelschule Stoob |
-| mit den Volksschulen Kaisersdorf und Weingraben; |
-| 6. | im politischen Bezirk Oberwart: |
-| Hauptschule/Neue Mittelschule Oberwart |
-| mit den Volksschulen Siget in der Wart, Spitzzicken und Unterwart, |
-| Hauptschule/Neue Mittelschule Rechnitz |
-| mit der Volksschule Dürnbach, |
-| Hauptschule/Neue Mittelschule Großpetersdorf |
-| mit der Volksschule Weiden bei Rechnitz. |
+**Anhang C**
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"LBG12006526","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
