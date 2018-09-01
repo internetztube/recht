@@ -1163,7 +1163,7 @@ Der Dienstgeber hat dafür zu sorgen, dass bei seiner Abwesenheit von der Betrie
 § 42a. Die Inhaber (Bevollmächtigten) von knappschaftlichen und diesen gleichgestellten Betrieben sind verpflichtet, der Versicherungsanstalt für Eisenbahnen und Bergbau jene nichtknappschaftlichen Betriebe bekanntzugeben, die mit Arbeiten im Bereich des knappschaftlichen oder gleichgestellten Betriebes befaßt sind; sie sind ferner verpflichtet, der Versicherungsanstalt für Eisenbahnen und Bergbau alle für die Feststellung der Versicherungszugehörigkeit nach § 15 Abs. 4 erforderlichen Auskünfte über die Art der im Bereich des knappschaftlichen oder gleichgestellten Betriebes vergebenen Arbeiten zu erteilen. § 42 gilt entsprechend.
 
 ## § 42b
-<!-- {"label":"§ 42b","id":"NOR40206220","since":"2018-08-15","amended_by":"BGBl. I Nr. 53/2018"} -->
+<!-- {"label":"§ 42b","id":"NOR40206221","since":"2018-09-01","amended_by":"BGBl. I Nr. 53/2018"} -->
 
 **Risiko- und Auffälligkeitsanalyse**
 § 42b. (1) Die Krankenversicherungsträger haben zur Ergreifung von Maßnahmen gegen den Versicherungsmissbrauch sowie zur Sicherstellung des Versicherungsschutzes Risiko- und Auffälligkeitsanalysen (Risiko- und Auffälligkeitsanalyse-Tool) im Dienstgeberbereich durchzuführen. Dabei ist unter Verarbeitung der in der Anlage 14 genannten Versicherten- und Dienstgeberdaten insbesondere nach folgenden Gesichtspunkten zu prüfen: Schwarzarbeitsverdacht, Scheinanmeldung, Versichertenströme, Dienstgeberzusammenhänge, Insolvenzgefahr sowie Melde- und Beitragszahlungsverhalten.
@@ -12123,10 +12123,10 @@ Die Dienstverhältnisse nachstehender Personen sind öffentlich-rechtlichen Dien
 /Dokumente/Bundesnormen/NOR40060076/hauptdokument.img4is.png
 
 ## Anl. 14
-<!-- {"label":"Anl. 14","id":"NOR40174087","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"Anl. 14","id":"NOR40206222","since":"2018-09-01","amended_by":"BGBl. I Nr. 53/2018"} -->
 
 **Anlage 14**
 **Datenverwendung bei der Risiko- und Auffälligkeitsanalyse**
 Folgende Daten können bei der Erstellung der Auswertungen nach § 42b Abs. 1 verwendet werden:
 im Dienstgeberbereich: Stammdaten, Beitragskontodaten, GPLA-Daten, Prüfakte-Daten, Beitragsabrechnungsdaten, ÖNACE-Daten und Meldedaten;
-im DienstnehmerInnenbereich: Stammdaten und Versicherungsdaten.
+im DienstnehmerInnenbereich: Stammdaten, Versicherungsdaten und Leistungsdaten.

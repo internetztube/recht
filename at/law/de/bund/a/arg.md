@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsruhegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40123065","since":"2011-01-01","amended_by":"BGBl. I Nr. 100/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40206216","since":"2018-09-01","amended_by":"BGBl. I Nr. 53/2018"} -->
 
 **1. ABSCHNITT**
 **Geltungsbereich**
@@ -23,9 +23,13 @@ language_status: "official"
   - a) in Betrieben eines Landes, einer Gemeinde oder eines Gemeindeverbandes beschäftigt sind,
   - b) in Betrieben des Bundes beschäftigt sind;
 - 2. Arbeitnehmer von Kraftfahrlinienunternehmungen im Sinne des Kraftfahrliniengesetzes (KfLG), BGBl. I Nr. 203/1999, soweit für diese Arbeitnehmer zwingende dienstrechtliche Vorschriften über die wöchentliche Ruhezeit gelten;
-(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 159/2004)
+- 3. nahe Angehörige der Arbeitgeberin bzw. des Arbeitgebers (Eltern, volljährige Kinder, im gemeinsamen Haushalt lebende Ehegattin oder Ehegatte, eingetragene Partnerin oder Partner, sowie Lebensgefährtin oder Lebensgefährte, wenn seit mindestens drei Jahren ein gemeinsamer Haushalt besteht), deren gesamte Arbeitszeit auf Grund der besonderen Merkmale der Tätigkeit
+  - a) nicht gemessen oder im Voraus festgelegt wird, oder
+  - b) von diesen Arbeitnehmerinnen bzw. Arbeitnehmern hinsichtlich Lage und Dauer selbst festgelegt werden kann;
 - 4. Lehr- und Erziehungskräfte an Unterrichts- und Erziehungsanstalten, soweit sie nicht bereits unter Z 1 fallen;
-- 5. leitende Angestellte, denen maßgebliche Führungsaufgaben selbstverantwortlich übertragen sind;
+- 5. leitende Angestellte oder sonstige Arbeitnehmerinnen und Arbeitnehmer, denen maßgebliche selbständige Entscheidungsbefugnis übertragen ist und deren gesamte Arbeitszeit auf Grund der besonderen Merkmale der Tätigkeit
+  - a) nicht gemessen oder im Voraus festgelegt wird, oder
+  - b) von diesen Arbeitnehmerinnen bzw. Arbeitnehmern hinsichtlich Lage und Dauer selbst festgelegt werden kann;
 - 6. Arbeitnehmer, für die folgende Vorschriften gelten:
   - a) das Hausbesorgergesetz, BGBl. Nr. 16/1970;
   - b) das Hausgehilfen- und Hausangestelltengesetz, BGBl. Nr. 235/1962;
@@ -179,6 +183,15 @@ language_status: "official"
 **Ausnahmen durch Kollektivvertrag**
 § 12a. (1) Der Kollektivvertrag kann weitere Ausnahmen von der Wochenend- und Feiertagsruhe zulassen, wenn dies zur Verhinderung eines wirtschaftlichen Nachteils sowie zur Sicherung der Beschäftigung erforderlich ist.
 (2) Soweit dies nach der Art der Tätigkeit zweckmäßig ist, hat der Kollektivvertrag die nach Abs. 1 zulässigen Arbeiten einzeln anzuführen und das für die Durchführung notwendige Zeitausmaß festzulegen.
+
+## § 12b
+<!-- {"label":"§ 12b","id":"NOR40206217","since":"2018-09-01","amended_by":"BGBl. I Nr. 53/2018"} -->
+
+**Vorübergehend auftretender besonderer Arbeitsbedarf**
+§ 12b. (1) Bei vorübergehend auftretendem besonderem Arbeitsbedarf können durch Betriebsvereinbarung Ausnahmen von der Wochenend- und Feiertagsruhe an vier Wochenenden oder Feiertagen pro Arbeitnehmerin bzw. Arbeitnehmer und Jahr zugelassen werden. Eine Ausnahme von der Wochenendruhe kann nicht an vier auf einander folgenden Wochenenden erfolgen.
+(2) Für Verkaufstätigkeiten nach dem Öffnungszeitengesetz gilt Abs. 1 nicht.
+(3) In Betrieben ohne Betriebsrat kann Wochenend- und Feiertagsarbeit nach Abs. 1 und 2 schriftlich mit den einzelnen Arbeitnehmerinnen und Arbeitnehmern vereinbart werden. In diesem Fall steht es den Arbeitnehmerinnen und Arbeitnehmern frei, solche Wochenend- und Feiertagsarbeit ohne Angabe von Gründen abzulehnen. Sie dürfen deswegen nicht benachteiligt werden, insbesondere hinsichtlich des Entgelts, der Aufstiegsmöglichkeiten und der Versetzung. Werden Arbeitnehmerinnen und Arbeitnehmer deswegen gekündigt, können sie die Kündigung innerhalb einer Frist von zwei Wochen bei Gericht anfechten. § 105 Abs. 5 des Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974 gilt sinngemäß.
+(4) Die Betriebsvereinbarung bzw. die schriftliche Einzelvereinbarung muss, sofern sie für wiederkehrende Ereignisse abgeschlossen wird, den Anlass umschreiben.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40115231","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
