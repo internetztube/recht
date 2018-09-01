@@ -55,7 +55,7 @@ Dieses Bundesgesetz regelt die Errichtung und Führung von Privatschulen – mit
 (5) Der Schulerhalter hat sich der Einflußnahme auf die nach den schulrechtlichen Vorschriften dem Leiter der Schule – sofern er nicht selbst Leiter der Schule ist (§ 5 Abs. 2) – und den Lehrern zukommenden Aufgaben zu enthalten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12118586","since":"1994-01-01","amended_by":"BGBl. Nr. 448/1994"} -->
+<!-- {"label":"§ 5","id":"NOR40204183","since":"2018-09-01","amended_by":"BGBl. I Nr. 43/2018"} -->
 
 **§ 5. Leiter und Lehrer.**
 (1) Für die pädagogische und schuladministrative Leitung der Privatschule ist ein Leiter zu bestellen,
@@ -142,7 +142,7 @@ Werden die im § 11 Abs. 2 genannten Voraussetzungen nicht mehr voll erfüllt, s
 - c) auf die Schule finden die für die entsprechenden öffentlichen Schulen geltenden schulrechtlichen Vorschriften Anwendung, soweit gesetzlich nicht anderes bestimmt ist und soweit sie nicht die Errichtung, Erhaltung und Auflassung, die Sprengel und das Schulgeld betreffen. Bei der Anwendung von landesgesetzlichen Vorschriften betreffend die äußere Organisation der öffentlichen Pflichtschulen treten an die Stelle der dort vorgesehenen Behördenzuständigkeiten jene des § 23.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40163036","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 14","id":"NOR40197041","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **§ 14. Verleihung des Öffentlichkeitsrechtes.**
 (1) Privatschulen, die gemäß § 11 eine gesetzlich geregelte Schulartbezeichnung führen, ist das Öffentlichkeitsrecht zu verleihen, wenn
@@ -150,8 +150,9 @@ Werden die im § 11 Abs. 2 genannten Voraussetzungen nicht mehr voll erfüllt, s
 - b) der Unterrichtserfolg jenem an einer gleichartigen öffentlichen Schule entspricht.
 (2) Privatschulen, die keiner öffentlichen Schulart entsprechen, ist das Öffentlichkeitsrecht zu verleihen, wenn
 - a) die Voraussetzungen nach Abs. 1 lit. a vorliegen,
-- b) die Organisation, der Lehrplan und die Ausstattung der Schule sowie die Lehrbefähigung des Leiters und der Lehrer mit einem vom zuständigen Bundesminister erlassenen oder genehmigten Organisationsstatut übereinstimmen und
-- c) die Privatschule sich hinsichtlich ihrer Unterrichtserfolge bewährt hat.
+- b) die Organisation, der Lehrplan und die Ausstattung der Schule sowie die Lehrbefähigung des Leiters und der Lehrer mit einem vom zuständigen Bundesminister erlassenen oder genehmigten Organisationsstatut übereinstimmen,
+- c) die Privatschule sich hinsichtlich ihrer Unterrichtserfolge bewährt hat und
+- d) die Privatschule über für die Erfüllung der Aufgaben der österreichischen Schule geeignete Unterrichtsmittel verfügt.
 (3) Bei Gebietskörperschaften, gesetzlich anerkannten Kirchen und Religionsgesellschaften und sonstigen Körperschaften des öffentlichen Rechts wird die Erfüllung der Voraussetzungen des Abs. 1 lit. a und des Abs. 2 lit. a von Gesetzes wegen angenommen.
 
 ## § 15
@@ -281,7 +282,7 @@ Im Zeitpunkte des Inkrafttretens dieses Bundesgesetzes bestehende Privatschulen,
 (2) Die im Abs. 1 genannten Schulen gelten als mit dem Öffentlichkeitsrecht im Sinne dieses Bundesgesetzes ausgestattet.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40182245","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 27","id":"NOR40204184","since":"2018-09-01","amended_by":"BGBl. I Nr. 43/2018"} -->
 
 **§ 27.**
 (1) Bereits vor Inkrafttreten dieses Bundesgesetzes vom Bund an Privatschulen gewährte Subventionen zum Personalaufwand, die in diesem Zeitpunkt noch aufrecht sind, sowie im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Verträge über die Subventionierung von Privatschulen werden durch dieses Bundesgesetz nicht berührt. Diese Subventionen sind jedoch auf Subventionen nach diesem Bundesgesetz anzurechnen.
@@ -330,7 +331,7 @@ ist vom Fortbestand der Schule auszugehen. Für diese privaten Schulen bestehend
 (10) § 5 Abs. 1 und 4, § 27 Abs. 5, § 27a sowie § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2018 treten mit 1. September 2018 in Kraft.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40197045","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 30","id":"NOR40204186","since":"2018-09-01","amended_by":"BGBl. I Nr. 43/2018"} -->
 
 **§ 30.**
 Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Bildung betraut.
