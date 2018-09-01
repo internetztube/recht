@@ -13,12 +13,13 @@ language_status: "official"
 # Lehrpläne – Handelsakademie und Handelsschule
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40012097","since":"2000-10-04","amended_by":"BGBl. II Nr. 325/2000"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40202462","since":"2018-09-01","amended_by":"BGBl. II Nr. 105/2018"} -->
 
 **Artikel I**
 § 1. Für die Handelsakademien sowie deren Sonderformen werden die in den jeweils angeführten Anlagen enthaltenen Lehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen:
 - 1. Handelsakademie (Anlage A1)
 - 2. Handelsakademie für Berufstätige (Anlage A1B)
+- 2a. Handelsakademie Digital Business (Anlage A1DB)
 - 3. Zweisprachige Handelsakademie (Anlage A2)
 - 4. Aufbaulehrgang an Handelsakademien (Anlage A3)
 - 5. Kolleg an Handelsakademien (Anlage A4)
