@@ -115,12 +115,12 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
 (2) Abweichend von Abs. 1 hat die erstmalige Abgabe der Abschlussarbeit an dreieinhalbjährigen Fachschulen mit Betriebspraxis spätestens zwei Wochen vor Beginn der Klausurprüfung (§ 11 Abs. 1 zweiter Satz) zu erfolgen. Die Zeiträume für die Abgabe im Falle der Wiederholung der abschließenden Arbeit sind die letzte Woche im Mai, die erste Unterrichtswoche und die ersten fünf Unterrichtstage im Dezember.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40171581","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40207336","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **2. Unterabschnitt**
 **Klausurprüfung**
 **Prüfungstermine der Klausurprüfung**
-§ 11. (1) Die Klausurprüfung findet, soweit Abs. 2 nicht anderes anordnet, an den in § 36 des Schulunterrichtsgesetzes genannten Prüfungsterminen statt. Abweichend davon findet die Klausurprüfung an dreieinhalbjährigen Fachschulen mit Betriebspraxis im Haupttermin innerhalb der ersten neun Wochen des zweiten Semesters der letzten Schulstufe und in den übrigen Terminen an den in § 36 Abs. 1 Z 3 des Schulunterrichtsgesetzes genannten Terminen statt.
+§ 11. (1) Die Klausurprüfung findet, soweit Abs. 2 nicht anderes anordnet, an den in § 36 des Schulunterrichtsgesetzes genannten Prüfungsterminen statt. Abweichend davon findet die Klausurprüfung an dreieinhalbjährigen Fachschulen mit Betriebspraxis im Haupttermin innerhalb der ersten neun Wochen des zweiten Semesters der letzten Schulstufe und in den übrigen Terminen an den in § 36 Abs. 2 Z 3 des Schulunterrichtsgesetzes genannten Terminen statt.
 (2) Die Prüfungstermine für die standardisierten Prüfungsgebiete (Klausurarbeiten und mündliche Kompensationsprüfungen) werden gemäß § 36 Abs. 4 Z 2 und 3 des Schulunterrichtsgesetzes gesondert verordnet.
 
 ## § 12
@@ -174,12 +174,12 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
 (3) Bei der Bearbeitung beider Aufgabenbereiche sind der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von approbierten Formelsammlungen und elektronischen Hilfsmitteln zulässig. Die Minimalanforderungen an elektronische Hilfsmittel sind grundlegende Funktionen zur Darstellung von Funktionsgrafen, zum numerischen Lösen von Gleichungen und Gleichungssystemen, zur Matrizenrechnung, zur numerischen Integration sowie zur Unterstützung bei Methoden und Verfahren in der Stochastik.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40171587","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 18","id":"NOR40207337","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Durchführung der Klausurprüfung**
 § 18. (1) Die Schulleiterin oder der Schulleiter hat die für die ordnungsgemäße Durchführung der Klausurarbeiten notwendigen Vorkehrungen zu treffen. Im Rahmen der Aufsichtsführung sind insbesondere auch Maßnahmen gegen die Verwendung unerlaubter Hilfsmittel zu setzen. Prüfungskandidatinnen und Prüfungskandidaten, die den ordnungsgemäßen Ablauf der Prüfung stören und Anordnungen der aufsichtsführenden Person nicht Folge leisten, sind von der (weiteren) Ablegung der Prüfung auszuschließen.
 (2) Der genaue Zeitpunkt von Klausurarbeiten ist den Prüfungskandidatinnen und Prüfungskandidaten spätestens eine Woche vor deren Beginn bekannt zu geben.
-(3) Klausurarbeiten im Prüfungsgebiet „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 an höheren Schulen sowie Klausurarbeiten in den Prüfungsgebieten „Lebende Fremdsprache“, „Englisch“ und „Zweite lebende Fremdsprache“ an mittleren Schulen sind in der betreffenden Fremdsprache abzulegen. Darüber hinaus können im Einvernehmen zwischen der Prüferin oder dem Prüfer sowie der Prüfungskandidatin oder dem Prüfungskandidaten Klausurarbeiten in anderen, nicht standardisierten Prüfungsgebieten zur Gänze oder in wesentlichen Teilen in einer lebenden Fremdsprache abgelegt werden; in diesem Fall haben mangelnde Kenntnisse in der lebenden Fremdsprache bei der Beurteilung der Leistungen außer Betracht zu bleiben und ist die Verwendung der lebenden Fremdsprache (ohne Beurteilungsrelevanz) im Zeugnis über die abschließende Prüfung beim betreffenden Prüfungsgebiet zu vermerken.
+(3) Klausurarbeiten im Prüfungsgebiet „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 an höheren Schulen sowie Klausurarbeiten in den Prüfungsgebieten „Lebende Fremdsprache“, „Englisch“ und „Zweite lebende Fremdsprache“ an mittleren Schulen sind in der betreffenden Fremdsprache abzulegen. Darüber hinaus können im Einvernehmen zwischen der Prüferin oder dem Prüfer sowie der Prüfungskandidatin oder dem Prüfungskandidaten Klausurarbeiten in anderen, nicht standardisierten Prüfungsgebieten zur Gänze oder in wesentlichen Teilen in einer besuchten lebenden Fremdsprache abgelegt werden; in diesem Fall haben mangelnde Kenntnisse in der lebenden Fremdsprache bei der Beurteilung der Leistungen außer Betracht zu bleiben und ist die Verwendung der lebenden Fremdsprache (ohne Beurteilungsrelevanz) im Zeugnis über die abschließende Prüfung beim betreffenden Prüfungsgebiet zu vermerken.
 (4) Sofern eine Teilbeurteilung der Klausurprüfung mit „Nicht genügend“ festgesetzt wird, ist diese Entscheidung der Prüfungskandidatin und dem Prüfungskandidaten frühestmöglich, spätestens jedoch eine Woche vor dem festgesetzten Termin für die mündliche Kompensationsprüfung nachweislich bekannt zu geben.
 (5) Über den Verlauf der Prüfung ist von der aufsichtsführenden Person ein Protokoll zu führen, in welchem jedenfalls der Beginn und das Ende der Prüfung, Abwesenheiten vom Prüfungsraum, die Zeitpunkte der Abgabe der Arbeiten und allfällige besondere Vorkommnisse zu verzeichnen sind.
 
@@ -192,12 +192,12 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
 (3) Für die Durchführung gilt § 23 Abs. 2, 3 und 4 mit der Maßgabe, dass zur Vorbereitung eine angemessene, mindestens 30 Minuten umfassende Frist einzuräumen ist und die Prüfungsdauer 25 Minuten nicht überschreiten darf.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40171595","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 19a","id":"NOR40207338","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **3. Unterabschnitt**
 **Mündliche Prüfung**
 **Prüfungstermine der mündlichen Prüfung**
-§ 19a. Die mündliche Prüfung findet an den in § 36 des Schulunterrichtsgesetzes genannten Prüfungsterminen statt. Abweichend davon findet die mündliche Prüfung an dreieinhalbjährigen Fachschulen mit Betriebspraxis im Haupttermin innerhalb der ersten neun Wochen des zweiten Semesters der letzten Schulstufe und in den übrigen Terminen an den in § 36 Abs. 1 Z 3 des Schulunterrichtsgesetzes genannten Terminen statt.
+§ 19a. Die mündliche Prüfung findet an den in § 36 des Schulunterrichtsgesetzes genannten Prüfungsterminen statt. Abweichend davon findet die mündliche Prüfung an dreieinhalbjährigen Fachschulen mit Betriebspraxis im Haupttermin innerhalb der ersten neun Wochen des zweiten Semesters der letzten Schulstufe und in den übrigen Terminen an den in § 36 Abs. 2 Z 3 des Schulunterrichtsgesetzes genannten Terminen statt.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40171588","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
@@ -222,14 +222,14 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
 (3) In den fremdsprachigen Prüfungsgebieten haben die Aufgabenstellungen je eine monologische und eine dialogische Aufgabe zu enthalten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40190859","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
+<!-- {"label":"§ 23","id":"NOR40207339","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Durchführung der mündlichen Prüfung**
-§ 23. (1) In der unterrichtsfreien Zeit vor dem Prüfungstermin der mündlichen Prüfung gemäß § 36 Abs. 2 Z 2 des Schulunterrichtsgesetzes sowie außerhalb des lehrplanmäßigen Unterrichts vor dem Prüfungstermin der mündlichen Prüfung gemäß § 36 Abs. 2 Z 3 lit. a leg. cit. können für erstmalig zur Hauptprüfung antretende Prüfungskandidatinnen und Prüfungskandidaten Arbeitsgruppen zur Vorbereitung auf die mündliche Prüfung eingerichtet werden. Dies gilt nicht für vorgezogene Teilprüfungen auf der Grundlage des § 23b des Schulunterrichtsgesetzes. Die Vorbereitung in den Arbeitsgruppen hat bis zu vier Unterrichtseinheiten pro Prüfungsgebiet zu umfassen. In den Arbeitsgruppen sind die prüfungsrelevanten Kompetenzanforderungen im jeweiligen Prüfungsgebiet zu behandeln, Prüfungssituationen zu analysieren und lerntechnische Hinweise zur Bewältigung der Lerninhalte zu geben.
+§ 23. (1) In der unterrichtsfreien Zeit vor dem Prüfungstermin der mündlichen Prüfung gemäß § 36 Abs. 2 Z 2 des Schulunterrichtsgesetzes sowie außerhalb des lehrplanmäßigen Unterrichts vor dem Prüfungstermin der mündlichen Prüfung gemäß § 36 Abs. 2 Z 3 lit. a in Verbindung mit § 36 Abs. 3 des Schulunterrichtsgesetzes können für erstmalig zur Hauptprüfung antretende Prüfungskandidatinnen und Prüfungskandidaten Arbeitsgruppen zur Vorbereitung auf die mündliche Prüfung eingerichtet werden. Dies gilt nicht für vorgezogene Teilprüfungen auf der Grundlage des § 23b des Schulunterrichtsgesetzes. Die Vorbereitung in den Arbeitsgruppen hat bis zu vier Unterrichtseinheiten pro Prüfungsgebiet zu umfassen. In den Arbeitsgruppen sind die prüfungsrelevanten Kompetenzanforderungen im jeweiligen Prüfungsgebiet zu behandeln, Prüfungssituationen zu analysieren und lerntechnische Hinweise zur Bewältigung der Lerninhalte zu geben.
 (2) Die Schulleiterin oder der Schulleiter hat die für die ordnungsgemäße Durchführung der mündlichen Prüfung notwendigen Vorkehrungen zu treffen. Über den Verlauf der mündlichen Prüfung ist ein Prüfungsprotokoll zu führen.
 (3) Die oder der Vorsitzende hat für einen rechtskonformen Ablauf der Prüfung zu sorgen.
 (4) Zur Vorbereitung auf jede mündliche Teilprüfung ist eine im Hinblick auf das Prüfungsgebiet und die Aufgabenstellung angemessene Frist von mindestens 20 Minuten einzuräumen. Für jede mündliche Teilprüfung ist nicht mehr Zeit zu verwenden, als für die Gewinnung einer sicheren Beurteilung erforderlich ist. Die Prüfungsdauer darf dabei zehn Minuten nicht unterschreiten und 20 Minuten nicht überschreiten.
-(5) Im Einvernehmen zwischen Prüferin und Prüfer sowie Prüfungskandidatin und Prüfungskandidat können mündliche Teilprüfungen, ausgenommen in sprachlichen Prüfungsgebieten, zur Gänze oder in wesentlichen Teilen in einer lebenden Fremdsprache abgehalten werden; in diesem Fall haben mangelnde Kenntnisse in der lebenden Fremdsprache bei der Beurteilung der Leistungen außer Betracht zu bleiben und ist die Verwendung der lebenden Fremdsprache (ohne Beurteilungsrelevanz) im Zeugnis über die abschließende Prüfung beim betreffenden Prüfungsgebiet zu vermerken.
+(5) Im Einvernehmen zwischen Prüferin und Prüfer sowie Prüfungskandidatin und Prüfungskandidat können mündliche Teilprüfungen, ausgenommen in sprachlichen Prüfungsgebieten, zur Gänze oder in wesentlichen Teilen in einer besuchten lebenden Fremdsprache abgehalten werden; in diesem Fall haben mangelnde Kenntnisse in der lebenden Fremdsprache bei der Beurteilung der Leistungen außer Betracht zu bleiben und ist die Verwendung der lebenden Fremdsprache (ohne Beurteilungsrelevanz) im Zeugnis über die abschließende Prüfung beim betreffenden Prüfungsgebiet zu vermerken.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40140017","since":"2012-09-01"} -->
@@ -329,18 +329,19 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
 (3) Die Prüfungsgebiete „Fachkolloquium“ und „Kolloquium zu Betriebstechnik und Mitarbeiterführung“ gemäß Abs. 1 Z 2 lit. a und b umfassen jeweils nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Lehrstoff von höchstens drei Pflichtgegenständen, die in einem Gesamtausmaß von mindestens 80 Unterrichtseinheiten unterrichtet wurden und nicht Gegenstand des Prüfungsgebietes gemäß Abs. 2 sind.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40171662","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 33","id":"NOR40207340","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **4. Unterabschnitt**
 **Reife- und Diplomprüfung an der Höheren Lehranstalt für Mode (einschließlich des Aufbaulehrganges)**
 **Diplomarbeit**
 § 33. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. den besuchten Ausbildungsschwerpunkt oder
-- 2. den besuchten Ausbildungsschwerpunkt und den Pflichtgegenstand „Betriebswirtschaft, Modemarketing und Verkaufsmanagement“ oder
-- 3. höchstens zwei Pflichtgegenstände des Bereiches „Produktentwicklung und Produktion“ und einen weiteren Pflichtgegenstand.
+- 1. die besuchte schulautonome Vertiefung oder
+- 2. die besuchte schulautonome Vertiefung und den Pflichtgegenstand „Betriebswirtschaft, Modemarketing und Verkaufsmanagement“ oder
+- 3. zwei Pflichtgegenstände aus dem Cluster „Produktentwicklung und Produktion“ oder
+- 4. höchstens zwei Pflichtgegenstände aus dem Cluster „Produktentwicklung und Produktion“ und einen weiteren Pflichtgegenstand.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40171663","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 34","id":"NOR40207341","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Klausurprüfung**
 § 34. (1) Die Klausurprüfung umfasst
@@ -350,48 +351,89 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
   - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 oder
   - c) „Angewandte Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
 (2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst den Pflichtgegenstand „Englisch“.
-(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Rechnungswesen“ und die Lehrstoffbereiche „Kaufvertrag“, „Personalwesen“, „Mitarbeiterführung“, „Unternehmensführung“, „Rechtliche Grundlagen der Unternehmensführung“, „Gewerbe“, „Finanzierung und Investition“, „Kreditinstitute“, „Wertpapiere“, „Vertriebscontrolling“ und „Marketing“ des Pflichtgegenstandes „Betriebswirtschaft, Modemarketing und Verkaufsmanagement“.
+(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst die Pflichtgegenstände „Rechnungswesen“ und „Betriebswirtschaft, Modemarketing und Verkaufsmanagement“.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40171664","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 35","id":"NOR40207342","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Mündliche Prüfung**
 § 35. (1) Die mündliche Prüfung umfasst
-- 1. wenn gemäß § 34 Abs. 1 Z 2 zwei Klausurarbeiten gewählt wurden, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 34 Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
-- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium“ (mit einem auf den Pflichtgegenstand oder die Pflichtgegenstände gemäß Abs. 2 hinweisenden Zusatz) und
-- 3. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
-  - a) „Wahlfach“ (mit einem auf den Pflichtgegenstand gemäß Abs. 3 hinweisenden Zusatz) oder
-  - b) „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ oder
-  - c) „Geschichte und Trendforschung“ (nur, wenn der Pflichtgegenstand „Designtheorie, Modegeschichte und Trendforschung“ nicht zum Schwerpunktfach Fachkolloquium gewählt wurde) oder
-  - d) „Geschichte und Politische Bildung“ oder
-  - e) „Prozessgestaltung und Qualitätsmanagement“ (nur, wenn keiner der Pflichtgegenstände „Projekt- und Qualitätsmanagement“ und „Prozessgestaltung und Prozessdatenmanagement“ zum Schwerpunktfach Fachkolloquium gewählt wurde) oder
-  - f) „Kultur und gesellschaftliche Reflexion“.
-(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. den fachtheoretischen Lehrstoffbereich des besuchten Ausbildungsschwerpunktes oder
-- 2. den Pflichtgegenstand „Betriebswirtschaft, Modemarketing und Verkaufsmanagement“ und einen fachtheoretischen Pflichtgegenstand des Bereiches „Produktentwicklung und Produktion“ oder
-- 3. zwei oder drei fachtheoretische Pflichtgegenstände des Bereiches „Produktentwicklung und Produktion“.
-(3) Das Prüfungsgebiet „Wahlfach“ gemäß Abs. 1 Z 3 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. einen mindestens vier Wochenstunden, im Pflichtgegenstand „Zweite lebende Fremdsprache“ jedoch mindestens sechs Wochenstunden unterrichteten und nicht bereits gemäß § 34 zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung oder gemäß Abs. 1 Z 2 zum „Schwerpunktfach Fachkolloquium“ gewählten Pflichtgegenstand des Stammbereiches, ausgenommen die Pflichtgegenstände „Betriebswirtschaft, Modemarketing und Verkaufsmanagement“, „Fertigungsverfahren und Verarbeitungstechniken“ sowie „Bewegung und Sport“, oder
-- 2. den fachtheoretischen Lehrstoffbereich des besuchten Ausbildungsschwerpunktes, sofern dieser nicht bereits gemäß Abs. 1 Z 2 zum „Schwerpunktfach Fachkolloquium“ gewählt wurde.
-(4) Das Prüfungsgebiet „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 1 Z 3 lit. b umfasst die Pflichtgegenstände „Englisch“ und „Zweite lebende Fremdsprache“.
-(5) Das Prüfungsgebiet „Geschichte und Trendforschung“ gemäß Abs. 1 Z 3 lit. c umfasst die Pflichtgegenstände „Geschichte und Kultur“ und „Designtheorie, Modegeschichte und Trendforschung“.
-(6) Das Prüfungsgebiet „Geschichte und Politische Bildung“ gemäß Abs. 1 Z 3 lit. d umfasst die Pflichtgegenstände „Geschichte und Kultur“ und „Politische Bildung und Recht“.
-(7) Das Prüfungsgebiet „Prozessgestaltung und Qualitätsmanagement“ gemäß Abs. 1 Z 3 lit. e umfasst die Pflichtgegenstände „Projekt- und Qualitätsmanagement“ und „Prozessgestaltung und Prozessdatenmanagement“.
-(8) Das Prüfungsgebiet „Kultur und gesellschaftliche Reflexion“ gemäß Abs. 1 Z 3 lit. f umfasst die Bereiche „Literatur und Kultur“ sowie „Medien“ des Pflichtgegenstandes „Deutsch“.
-(9) Für die Kombination von Pflichtgegenständen gemäß Abs. 2 Z 2 und 3 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
-(10) Am Aufbaulehrgang ist das Prüfungsgebiet „Geschichte und Politische Bildung“ gemäß Abs. 1 Z 3 lit. d nicht wählbar.
-(11) Am Aufbaulehrgang für Hörbehinderte sind die Prüfungsgebiete „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 1 Z 3 lit. b und „Geschichte und Politische Bildung“ gemäß Abs. 1 Z 3 lit. d nicht wählbar.
+- 1. wenn gemäß § 34 Abs. 1 Z 2 zwei Klausurarbeiten gewählt wurden, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 34 Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde,
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 2) und
+- 3. eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach…“ (mit Bezeichnung des Pflichtgegenstandes gemäß Abs. 3 Z 1 oder 2 oder mit der Bezeichnung gemäß Abs. 3 Z 3 bis 7).
+(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. die besuchte schulautonome Vertiefung oder
+- 2. den Pflichtgegenstand „Mode- und Kunstgeschichte, Trendforschung“ und den Pflichtgegenstand „Betriebswirtschaft, Modemarketing und Verkaufsmanagement“ oder
+- 3. den Pflichtgegenstand „Mode- und Kunstgeschichte, Trendforschung“ und einen fachtheoretischen Pflichtgegenstand aus dem Cluster „Produktentwicklung und Produktion“ oder
+- 4. den Pflichtgegenstand „Betriebswirtschaft, Modemarketing und Verkaufsmanagement“ und einen fachtheoretischen Pflichtgegenstand aus dem Cluster „Produktentwicklung und Produktion“ oder
+- 5. zwei oder drei fachtheoretische Pflichtgegenstände aus dem Cluster „Produktentwicklung und Produktion“.
+(3) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. einen im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand des Stammbereiches, ausgenommen die bereits gemäß § 34 zur Klausurprüfung oder gemäß Abs. 1 Z 1 und 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Entwurf- und Modezeichnen“, „Fertigungsverfahren und Verarbeitungstechniken“ und „Bewegung und Sport“, oder
+- 2. die besuchte schulautonome Vertiefung, sofern diese nicht bereits gemäß Abs. 1 Z 2 zum Schwerpunktfach Fachkolloquium gewählt wurde, oder
+- 3. „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ oder
+- 4. „Geschichte und Trendforschung“ oder
+- 5. „Politische Bildung und Recht“ oder
+- 6. „Prozessgestaltung und Qualitätsmanagement“ oder
+- 7. „Kultur und gesellschaftliche Reflexion“.
+(4) Das Prüfungsgebiet „Wahlfach Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 3 Z 3 umfasst die Pflichtgegenstände „Englisch“ und „Zweite lebende Fremdsprache“.
+(5) Das Prüfungsgebiet „Wahlfach Geschichte und Trendforschung“ gemäß Abs. 3 Z 4 umfasst den Bereich „Geschichte“ des Pflichtgegenstandes „Geschichte und Politische Bildung“ und den Pflichtgegenstand „Mode- und Kunstgeschichte, Trendforschung“.
+(6) Das Prüfungsgebiet „Wahlfach Politische Bildung und Recht“ gemäß Abs. 3 Z 5 umfasst die Bereiche „Grundlagen und Aufgaben des Staates“, „Moderne Demokratie am Beispiel Österreich“, „Österreichische Verfassung“ und „Europäische Union“ des Pflichtgegenstandes „Geschichte und Politische Bildung“ und den Pflichtgegenstand „Recht“.
+(7) Das Prüfungsgebiet „Wahlfach Prozessgestaltung und Qualitätsmanagement“ gemäß Abs. 3 Z 6 umfasst an der Höheren Lehranstalt die Pflichtgegenstände „Projekt- und Qualitätsmanagement“ und „Prozessgestaltung und Prozessdatenmanagement“ und am Aufbaulehrgang den Pflichtgegenstand „Prozessgestaltung, Prozessdatenmanagement und Qualitätsmanagement“ und darf nur gewählt werden, wenn keiner dieser Pflichtgegenstände zum Schwerpunktfach Fachkolloquium gewählt wurde.
+(8) Das Prüfungsgebiet „Wahlfach Kultur und gesellschaftliche Reflexion“ gemäß Abs. 3 Z 7 umfasst die Bereiche „Zuhören und Sprechen“ und „Reflexion“ des Pflichtgegenstandes „Deutsch“.
+(9) Am Aufbaulehrgang ist das Prüfungsgebiet „Wahlfach Politische Bildung und Recht“ gemäß Abs. 3 Z 5 nicht wählbar.
+(10) Für die Kombination von Pflichtgegenständen gemäß Abs. 2 Z 3, 4 und 5 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
+
+## § 35a
+<!-- {"label":"§ 35a","id":"NOR40207386","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+
+**4a. Unterabschnitt Reife- und Diplomprüfung an der Höheren Lehranstalt für Modedesign und Produktgestaltung**
+**Diplomarbeit**
+§ 35a. Das Prüfungsgebiet „Diplomarbeit“ umfasst die Pflichtgegenstände des besuchten Ausbildungsschwerpunktes und nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen weiteren Pflichtgegenstand.
+
+## § 35b
+<!-- {"label":"§ 35b","id":"NOR40207387","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+
+**Klausurprüfung**
+§ 35b. (1) Die Klausurprüfung umfasst
+- 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1 und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten zwei oder drei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 oder
+  - c) „Angewandte Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst den Pflichtgegenstand „Englisch“.
+(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Rechnungswesen“ und die betriebswirtschaftlichen Lehrstoffbereiche (einschließlich „Modemarketing“) des Pflichtgegenstandes „Betriebs- und Volkswirtschaft, Modemarketing
+
+## § 35c
+<!-- {"label":"§ 35c","id":"NOR40207388","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+
+**Mündliche Prüfung**
+§ 35c. (1) Die mündliche Prüfung umfasst
+- 1. wenn gemäß § 35b Abs. 1 Z 2 zwei Klausurarbeiten gewählt wurden, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 35b Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde,
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ (mit Bezeichnung der Pflichtgegenstände gemäß Abs. 2) und
+- 3. eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach…“ (mit Bezeichnung des Pflichtgegenstandes gemäß Abs. 3 Z 1 bis 4 oder mit der Bezeichnung gemäß Abs. 3 Z 5 oder 6).
+(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst die fachtheoretischen Pflichtgegenstände des besuchten Ausbildungsschwerpunktes und nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Pflichtgegenstand
+- 1. „Modeentwurf“ oder
+- 2. „Modegrafik und Mediendesign“.
+(3) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Religion“ oder
+- 2. den Pflichtgegenstand „Zweite lebende Fremdsprache (mit Bezeichnung der Fremdsprache)“ oder
+- 3. den Pflichtgegenstand „Textiltechnologie“ oder
+- 4. den Pflichtgegenstand „Kulturgeschichte und Modetheorie“ oder
+- 5. „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ oder
+- 6. „Kultur und gesellschaftliche Reflexion“.
+(4) Das Prüfungsgebiet „Wahlfach Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 3 Z 5 umfasst die Pflichtgegenstände „Englisch“ und „Zweite lebende Fremdsprache“.
+(5) Das Prüfungsgebiet „Wahlfach Kultur und gesellschaftliche Reflexion“ gemäß Abs. 3 Z 6 umfasst die Bereiche „Zuhören und Sprechen“ sowie „Reflexion“ des Pflichtgegenstandes „Deutsch“.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40171665","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 36","id":"NOR40207343","since":"2018-09-01"} -->
 
 **5. Unterabschnitt**
 **Abschlussprüfung an der Fachschule für Mode**
 **Abschlussarbeit**
 § 36. Das Prüfungsgebiet „Abschlussarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. einen Pflichtgegenstand aus dem Bereich „Produktentwicklung und Produktion“, ausgenommen den Pflichtgegenstand „Fertigungsverfahren und Verarbeitungstechniken“, oder
-- 2. den Pflichtgegenstand „Betriebswirtschaft“ oder
-- 3. den besuchten Ausbildungsschwerpunkt oder
+- 1. den Pflichtgegenstand „Betriebswirtschaft“ oder
+- 2. einen Pflichtgegenstand aus dem Cluster „Produktentwicklung und Produktion“, ausgenommen den Pflichtgegenstand „Fertigungsverfahren und Verarbeitungstechniken“, oder
+- 3. die besuchte schulautonome Vertiefung oder
 - 4. das Pflichtpraktikum.
 
 ## § 37
@@ -405,33 +447,32 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
 - 4. eine Klausurarbeit im Prüfungsgebiet „Fertigungsverfahren und Verarbeitungstechniken“ (960 Minuten, praktisch).
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40171667","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 38","id":"NOR40207344","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Mündliche Prüfung**
-§ 38. (1) Die mündliche Prüfung umfasst eine mündliche Teilprüfung im Prüfungsgebiet „Fachkolloquium“ (mit einem auf den Pflichtgegenstand oder die Pflichtgegenstände gemäß Abs. 2 hinweisenden Zusatz).
-(2) Das Prüfungsgebiet „Fachkolloquium“ gemäß Abs. 1 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten, sofern der vom Prüfungsgebiet umfasste Pflichtgegenstand oder die vom Prüfungsgebiet umfassten Pflichtgegenstände insgesamt mindestens vier Wochenstunden unterrichtet wurde bzw. unterrichtet wurden,
-- 1. den fachtheoretischen Lehrstoffbereich des besuchten Ausbildungsschwerpunktes oder
+§ 38. (1) Die mündliche Prüfung umfasst eine mündliche Teilprüfung im Prüfungsgebiet „Fachkolloquium…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 2).
+(2) Das Prüfungsgebiet „Fachkolloquium…“ gemäß Abs. 1 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. die Pflichtgegenstände „Geschichte und Politische Bildung“ und „Recht“ oder
 - 2. den Pflichtgegenstand „Englisch“ oder
 - 3. den Pflichtgegenstand „Betriebswirtschaft“ oder
-- 4. den Pflichtgegenstand „Textiltechnologie (und Warenlehre)“ oder
+- 4. den Pflichtgegenstand „Textiltechnologie“ oder
 - 5. den Pflichtgegenstand „Entwurf und Design“ oder
-- 6. eine Kombination der Pflichtgegenstände „Geschichte und Kultur“ und „Politische Bildung und Recht“ oder
-- 7. eine Kombination der Pflichtgegenstände „Prozessgestaltung“ und „Projektmanagement und Produktpräsentation“.
+- 6. den Pflichtgegenstand „Methoden des Projektmanagements und Prozessgestaltung“ oder
+- 7. die besuchte schulautonome Vertiefung.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40171668","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 39","id":"NOR40207345","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
-**6. Unterabschnitt**
-**Reife- und Diplomprüfung an der Höheren Lehranstalt für künstlerische Gestaltung**
+**6. Unterabschnitt Reife- und Diplomprüfung an der Höheren Lehranstalt für Kunst und Gestaltung**
 **Diplomarbeit**
 § 39. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. den besuchten Ausbildungsschwerpunkt oder
-- 2. den besuchten Ausbildungsschwerpunkt und höchstens zwei weitere Pflichtgegenstände oder
+- 1. den besuchten schulautonomen Schwerpunkt oder
+- 2. den besuchten schulautonomen Schwerpunkt und höchstens zwei weitere Pflichtgegenstände oder
 - 3. den Pflichtgegenstand „Mediale Darstellungsverfahren“ oder
 - 4. den Pflichtgegenstand „Mediale Darstellungsverfahren“ und höchstens zwei weitere Pflichtgegenstände.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40171669","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 40","id":"NOR40207346","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Klausurprüfung**
 § 40. (1) Die Klausurprüfung umfasst
@@ -441,56 +482,55 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
   - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 oder
   - c) „Angewandte Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
 (2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst den Pflichtgegenstand „Englisch“.
-(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Rechnungswesen“ und die Lehrstoffbereiche „Kaufvertrag“, „Personalwesen“, „Unternehmensführung“, „Rechtliche Grundlagen der Unternehmensführung“, „Gewerbe“, „Kreditinstitute“ und „Bausteine eines Businessplanes“ des Pflichtgegenstandes „Betriebs- und Volkswirtschaft“.
+(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Rechnungswesen“ und die betriebswirtschaftlichen Lehrstoffbereiche des Pflichtgegenstandes „Betriebswirtschaft, Kultur- und Projektmanagement“.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40171670","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 41","id":"NOR40207347","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Mündliche Prüfung**
 § 41. (1) Die mündliche Prüfung umfasst
-- 1. wenn gemäß § 40 Abs. 1 Z 2 zwei Klausurarbeiten gewählt wurden, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 40 Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
-- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium“ (mit einem auf die Pflichtgegenstände gemäß Abs. 2 hinweisenden Zusatz) und
-- 3. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
-  - a) „Wahlfach“ (mit einem auf den Pflichtgegenstand oder die Pflichtgegenstände gemäß Abs. 3 hinweisenden Zusatz) oder
-  - b) „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ oder
-  - c) „Kultur und gesellschaftliche Reflexion“.
-(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium“ gemäß Abs. 1 Z 2 umfasst den besuchten Ausbildungsschwerpunkt und den Pflichtgegenstand „Kunst- und Kulturgeschichte“.
-(3) Das Prüfungsgebiet „Wahlfach“ gemäß Abs. 1 Z 3 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. einen mindestens vier Wochenstunden, im Pflichtgegenstand „Zweite lebende Fremdsprache“ jedoch mindestens sechs Wochenstunden unterrichteten und nicht bereits gemäß § 40 zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung oder gemäß Abs. 1 Z 2 zum „Schwerpunktfach Fachkolloquium“ gewählten Pflichtgegenstand des Stammbereiches, ausgenommen die Pflichtgegenstände „Betriebs- und Volkswirtschaft“, „Atelier für räumliches Gestalten“, „Atelier für flächiges Gestalten“ sowie „Bewegung und Sport“, oder
-- 2. zwei insgesamt mindestens vier Wochenstunden unterrichtete und nicht bereits gemäß § 40 zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung oder gemäß Abs. 1 Z 2 zum „Schwerpunktfach Fachkolloquium“ gewählte Pflichtgegenstände des Stammbereiches, ausgenommen die Pflichtgegenstände „Betriebs- und Volkswirtschaft“, „Atelier für räumliches Gestalten“, „Atelier für flächiges Gestalten“ sowie „Bewegung und Sport“.
-(4) Das Prüfungsgebiet „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 1 Z 3 lit. b umfasst die Pflichtgegenstände „Englisch“ und „Zweite lebende Fremdsprache“.
-(5) Das Prüfungsgebiet „Kultur und gesellschaftliche Reflexion“ gemäß Abs. 1 Z 3 lit. c umfasst die Bereiche „Literatur und Kultur“ sowie „Medien“ des Pflichtgegenstandes „Deutsch“.
-(6) Für die Kombination von Pflichtgegenständen gemäß Abs. 3 Z 2 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
+- 1. wenn gemäß § 40 Abs. 1 Z 2 zwei Klausurarbeiten gewählt wurden, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 40 Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde,
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ (mit Bezeichnung der Pflichtgegenstände gemäß Abs. 2) und
+- 3. eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 3 Z 1 oder 2 oder mit der Bezeichnung gemäß Abs. 3 Z 3 bis 5).
+(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst den besuchten schulautonomen Schwerpunkt und den Pflichtgegenstand „Kunst- und Kulturgeschichte“.
+(3) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. einen im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand, ausgenommen die bereits gemäß § 40 zur Klausurprüfung oder gemäß Abs. 1 Z 1 und 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Betriebswirtschaft, Kultur- und Projektmanagement“, „Atelier für räumliches Gestalten“, „Atelier für flächiges Gestalten“ und „Bewegung und Sport“, oder
+- 2. zwei im Ausmaß von insgesamt mindestens vier Wochenstunden unterrichtete Pflichtgegenstände, ausgenommen die bereits gemäß § 40 zur Klausurprüfung oder gemäß Abs. 1 Z 1 und 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Betriebswirtschaft, Kultur- und Projektmanagement“, „Atelier für räumliches Gestalten“, „Atelier für flächiges Gestalten“ und „Bewegung und Sport“, oder
+- 3. „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ oder
+- 4. „Kultur und gesellschaftliche Reflexion“ oder
+- 5. „Politische Bildung und Recht“.
+(4) Das Prüfungsgebiet „Wahlfach Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 3 Z 3 umfasst die Pflichtgegenstände „Englisch“ und „Zweite lebende Fremdsprache“.
+(5) Das Prüfungsgebiet „Wahlfach Kultur und gesellschaftliche Reflexion“ gemäß Abs. 3 Z 4 umfasst die Bereiche „Zuhören und Sprechen“ und „Reflexion“ des Pflichtgegenstandes „Deutsch“.
+(6) Das Prüfungsgebiet „Wahlfach Politische Bildung und Recht“ gemäß Abs. 3 Z 5 umfasst die Bereiche „Grundlagen der politichen Bildung“, „Entwicklung, Grundlagen und Aufgaben moderner Staaten“, „Moderne Demokratie am Beispiel Österreich“, „Machtstrukturen im Staat“, „Österreichische Verfassung“, „Österreich und EU“ und „Europäische Integration und Europäische Union“ des Pflichtgegenstandes „Geschichte und Politische Bildung“ und den Pflichtgegenstand „Recht“.
+(7) Für die Kombination von Pflichtgegenständen gemäß Abs. 3 Z 2 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40171671","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 42","id":"NOR40207348","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **7. Unterabschnitt**
 **Reife- und Diplomprüfung an der Höheren Lehranstalt für Tourismus (einschließlich des Aufbaulehrganges)**
 **Vorprüfung**
-§ 42. (1) Die Vorprüfung umfasst die Prüfungsgebiete:
-- 1. „Küche“ (300 Minuten, praktisch) und
-- 2. „Restaurant“ (300 Minuten, praktisch).
-(2) Das Prüfungsgebiet „Küche“ gemäß Abs. 1 Z 1 umfasst den Pflichtgegenstand „Küchenorganisation und Kochen“.
-(3) Das Prüfungsgebiet „Restaurant“ gemäß Abs. 1 Z 2 umfasst den Pflichtgegenstand „Serviceorganisation und Servieren“.
+§ 42. (1) Die Vorprüfung umfasst die Prüfungsgebiete
+- 1. „Küche“ (300 Minuten einschließlich Vorarbeiten, praktisch) und
+- 2. „Restaurant“ (300 Minuten einschließlich Vorarbeiten, praktisch).
+(2) Das Prüfungsgebiet „Küche“ gemäß Abs. 1 Z 1 umfasst an der Höheren Lehranstalt den Pflichtgegenstand „Küchenorganisation und Kochen“ und am Aufbaulehrgang die Lehrstoffbereiche „Küchenorganisation“ und „Kochen“ des Pflichtgegenstandes „Küchenorganisation, Kochen und Ernährung“.
+(3) Das Prüfungsgebiet „Restaurant“ gemäß Abs. 1 Z 2 umfasst den Pflichtgegenstand „Serviceorganisation, Servieren und Getränke“.
+(4) Am Aufbaulehrgang entfällt für Prüfungskandidatinnen und Prüfungskandidaten, die den Lehrberuf Koch/Köchin erfolgreich absolviert haben, die Teilprüfung im Prüfungsgebiet „Küche“ gemäß Abs. 1 Z 1 und für Prüfungskandidatinnen und Prüfungskandidaten, die den Lehrberuf Restaurantfachmann/Restaurantfachfrau erfolgreich absolviert haben, die Teilprüfung im Prüfungsgebiet „Restaurant“ gemäß Abs. 1 Z 2.
+(5) Am Aufbaulehrgang entfällt die Vorprüfung für Prüfungskandidatinnen und Prüfungskandidaten, die den alternativen Pflichtbereich „Tourismusmanagement und Seminare“ besucht haben.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40171672","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 43","id":"NOR40207349","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Diplomarbeit**
 § 43. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. den besuchten Ausbildungsschwerpunkt oder
-- 2. den Pflichtgegenstand „Betriebs- und Volkswirtschaft“ oder
-- 3. den Pflichtgegenstand „Tourismusgeografie und Reisewirtschaft“ oder
-- 4. den Pflichtgegenstand „Tourismus, Marketing und Reisebüro“ oder
-- 5. einen Pflichtgegenstand, ausgenommen die Pflichtgegenstände „Betriebspraktikum“ und „Bewegung und Sport; Sportliche Animation“, und den Pflichtgegenstand
-  - a) „Betriebs- und Volkswirtschaft“ oder
-  - b) „Tourismusgeografie und Reisewirtschaft“ oder
-  - c) „Tourismus, Marketing und Reisebüro“.
-Z 1 findet nicht Anwendung für Prüfungskandidatinnen und Prüfungskandidaten mit dem Ausbildungsschwerpunkt „Fremdsprachenschwerpunkt“.
+- 1. den Pflichtgegenstand „Tourismusgeografie und Reisebüro“ oder
+- 2. den Pflichtgegenstand „Tourismusmarketing und Kundenmanagement“ oder
+- 3. den Pflichtgegenstand „Betriebs- und Volkswirtschaft“ oder
+- 4. einen schulautonom eingeführten, im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand oder
+- 5. einen Pflichtgegenstand gemäß Z 1, 2, 3 oder 4 in Kombination mit einem zweiten Pflichtgegenstand.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40171673","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 44","id":"NOR40207350","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Klausurprüfung**
 § 44. (1) Die Klausurprüfung umfasst
@@ -499,68 +539,61 @@ Z 1 findet nicht Anwendung für Prüfungskandidatinnen und Prüfungskandidaten m
   - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
   - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 oder
   - c) „Angewandte Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
-(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Pflichtgegenstand „Englisch“ oder „Weitere lebende Fremdsprache(n) (mit Bezeichnung der Fremdsprache)“.
-(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Rechnungswesen und Controlling“ und die Lehrstoffbereiche „Kaufvertrag“, „Unternehmensführung inkl. Personalmanagement“, „Unternehmen“, „Finanzierung und Investition“ und „Inner- und außerbetriebliche Kontrollinstrumente“ des Pflichtgegenstandes „Betriebs- und Volkswirtschaft“.
+(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Pflichtgegenstand „Englisch“ oder „Zweite lebende Fremdsprache (mit Bezeichnung der Fremdsprache)“.
+(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Rechnungswesen und Controlling“ und die betriebswirtschaftlichen Lehrstoffbereiche des Pflichtgegenstandes „Betriebs- und Volkswirtschaft“.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40171674","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 45","id":"NOR40207351","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Mündliche Prüfung**
 § 45. (1) Die mündliche Prüfung umfasst
-- 1. wenn gemäß § 44 Abs. 1 Z 2 zwei Klausurarbeiten gewählt wurden, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 44 Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
+- 1. wenn gemäß § 44 Abs. 1 Z 2 zwei Klausurarbeiten gewählt wurden, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 44 Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde,
 - 2. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
-  - a) „Schwerpunktfach Fachkolloquium“ (mit einem auf den Pflichtgegenstand oder die Pflichtgegenstände gemäß Abs. 2 oder Abs. 3 hinweisenden Zusatz) oder
+  - a) „Schwerpunktfach Fachkolloquium…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 2) oder
   - b) „Berufsbezogene Kommunikation in der Fremdsprache (mit Bezeichnung der Fremdsprache)“ und
-- 3. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
-  - a) „Wahlfach“ (mit einem auf den Pflichtgegenstand oder die Pflichtgegenstände gemäß Abs. 5 hinweisenden Zusatz) oder
-  - b) „Mehrsprachigkeit (mit Bezeichnung der lebenden Fremdsprachen)“ oder
-  - c) „Kultur und gesellschaftliche Reflexion“.
-(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium“ gemäß Abs. 1 Z 2 lit. a umfasst für Prüfungskandidatinnen und Prüfungskandidaten mit dem Ausbildungsschwerpunkt „Fremdsprachenschwerpunkt“ nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. den besuchten Ausbildungsschwerpunkt oder
-- 2. die nicht bereits gemäß § 44 Abs. 1 Z 2 lit. a zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung gewählte Fremdsprache oder
-- 3. den besuchten Ausbildungsschwerpunkt und den Pflichtgegenstand
-  - a) „Tourismusgeografie und Reisewirtschaft“ oder
-  - b) „Tourismus, Marketing und Reisebüro“ oder
-  - c) „Betriebs- und Volkswirtschaft“ oder
-- 4. die nicht bereits gemäß § 44 Abs. 1 Z 2 lit. a zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung gewählte Fremdsprache und den Pflichtgegenstand
-  - a) „Tourismusgeografie und Reisewirtschaft“ oder
-  - b) „Tourismus, Marketing und Reisebüro“ oder
-  - c) „Betriebs- und Volkswirtschaft“.
-(3) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium“ gemäß Abs. 1 Z 2 lit. a umfasst für Prüfungskandidatinnen und Prüfungskandidaten mit einem anderen als dem in Abs. 2 genannten Ausbildungsschwerpunkt nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. den besuchten Ausbildungsschwerpunkt oder
-- 2. den Pflichtgegenstand „Tourismusgeografie und Reisewirtschaft“, sofern dieser mindestens vier Wochenstunden unterrichtet wurde, oder
-- 3. den Pflichtgegenstand „Tourismus, Marketing und Reisebüro“ oder
-- 4. einen nicht bereits gemäß § 44 zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung gewählten Pflichtgegenstand, ausgenommen die Pflichtgegenstände, „Küchenorganisation und Kochen“, „Serviceorganisation und Servieren“, „Betriebspraktikum“ sowie „Bewegung und Sport; Sportliche Animation“, und den Pflichtgegenstand
-  - a) „Tourismusgeografie und Reisewirtschaft“ oder
-  - b) „Tourismus, Marketing und Reisebüro“ oder
-  - c) „Betriebs- und Volkswirtschaft“.
-Z 4 ist nur wählbar, wenn die kombinierten Pflichtgegenstände insgesamt mindestens vier Wochenstunden unterrichtet wurden.
-(4) Das Prüfungsgebiet „Berufsbezogene Kommunikation in der Fremdsprache (mit Bezeichnung der Fremdsprache)“ gemäß Abs. 1 Z 2 lit. b umfasst den Teilbereich „Berufsbezogene Kommunikation“ des Pflichtgegenstandes
-- 1. „Englisch“ oder
-- 2. „Weitere lebende Fremdsprache(n)“,
-wobei die gemäß § 44 Abs. 1 Z 2 lit. a zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung gewählte Fremdsprache ausgenommen ist.
-(5) Das Prüfungsgebiet „Wahlfach“ gemäß Abs. 1 Z 3 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. einen mindestens vier Wochenstunden unterrichteten und nicht bereits gemäß § 44 zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung oder gemäß Abs. 1 Z 2 lit. a zum „Schwerpunktfach Fachkolloquium“ gewählten Pflichtgegenstand, ausgenommen die Pflichtgegenstände „Betriebs- und Volkswirtschaft“, „Küchenorganisation und Kochen“, „Serviceorganisation und Servieren“, „Betriebspraktikum“ sowie „Bewegung und Sport; Sportliche Animation“, oder
-- 2. zwei insgesamt mindestens vier Wochenstunden unterrichtete und nicht bereits gemäß § 44 zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung oder gemäß Abs. 1 Z 2 lit. a zum „Schwerpunktfach Fachkolloquium“ gewählte Pflichtgegenstände, ausgenommen die Pflichtgegenstände „Betriebs- und Volkswirtschaft“, „Küchenorganisation und Kochen“, „Serviceorganisation und Servieren“, „Betriebspraktikum“ sowie „Bewegung und Sport; Sportliche Animation“.
-(6) Das Prüfungsgebiet „Mehrsprachigkeit (mit Bezeichnung der lebenden Fremdsprachen)“ gemäß Abs. 1 Z 3 lit. b umfasst die Pflichtgegenstände „Englisch“ und „Weitere lebende Fremdsprache(n)“.
-(7) Das Prüfungsgebiet „Kultur und gesellschaftliche Reflexion“ gemäß Abs. 1 Z 3 lit. c umfasst die Bereiche „Literatur und Kultur“, „Medien“ sowie „Gesellschaft und Politik“ des Pflichtgegenstandes „Deutsch“.
-(8) Für die Kombination von Pflichtgegenständen gemäß Abs. 3 Z 4 und Abs. 5 Z 2 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
+- 3. eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 4 Z 1 oder 2 oder mit der Bezeichnung gemäß Abs. 4 Z 3 bis 5).
+(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Tourismusgeografie und Reisebüro“ oder
+- 2. den Pflichtgegenstand „Tourismusmarketing und Kundenmanagement“ oder
+- 3. einen im Cluster „Tourismus und Wirtschaft“ schulautonom eingeführten, am Aufbaulehrgang im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand oder
+- 4. eine schulautonom eingeführte, im Ausmaß von mindestens sechs Wochenstunden unterrichtete Fremdsprache oder
+- 5. einen Pflichtgegenstand, ausgenommen die bereits gemäß § 44 zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Küchenorganisation und Kochen“, „Küchenorganisation, Kochen und Ernährung“, „Serviceorganisation, Servieren und Getränke“, „Betriebspraktikum und angewandtes Projektmanagement“ und „Bewegung und Sport; Sportliche Animation“, und
+  - a) den Pflichtgegenstand „Tourismusgeografie und Reisebüro“ oder
+  - b) den Pflichtgegenstand „Tourismusmarketing und Kundenmanagement“ oder
+  - c) den Pflichtgegenstand „Betriebs- und Volkswirtschaft“ oder
+  - d) einen im Cluster „Tourismus und Wirtschaft“ schulautonom eingeführten Pflichtgegenstand.
+(3) Das Prüfungsgebiet „Berufsbezogene Kommunikation in der Fremdsprache (mit Bezeichnung der Fremdsprache)“ gemäß Abs. 1 Z 2 lit. b umfasst den Teilbereich „Berufsbezogene Kommunikation“
+- 1. des Pflichtgegenstandes „Englisch“ oder
+- 2. des Pflichtgegenstandes „Zweite lebende Fremdsprache“ oder
+- 3. einer schulautonom eingeführten, im Ausmaß von mindestens sechs Wochenstunden unterrichteten Fremdsprache.
+Die Wahl des Pflichtgegenstandes gemäß Z 1 bis 3 obliegt der Prüfungskandidatin oder dem Prüfungskandidaten, wobei die gemäß § 44 Abs. 1 Z 2 lit. a zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung gewählte Fremdsprache ausgenommen ist.
+(4) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. einen im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand, ausgenommen die bereits gemäß § 44 zur Klausurprüfung oder gemäß Abs. 1 Z 1 und 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Betriebs- und Volkswirtschaft“, „Küchenorganisation und Kochen“, „Küchenorganisation, Kochen und Ernährung“, „Serviceorganisation, Servieren und Getränke“, „Betriebspraktikum und angewandtes Projektmanagement“ und „Bewegung und Sport; Sportliche Animation“, oder
+- 2. zwei im Ausmaß von insgesamt mindestens vier Wochenstunden unterrichtete Pflichtgegenstände, ausgenommen die bereits gemäß § 44 zur Klausurprüfung oder gemäß Abs. 1 Z 1 und 2 zur mündlichen Prüfung gewählte Pflichtgegenstände sowie die Pflichtgegenstände „Betriebs- und Volkswirtschaft“, „Küchenorganisation und Kochen“, „Küchenorganisation, Kochen und Ernährung“, „Serviceorganisation, Servieren und Getränke“, „Betriebspraktikum und angewandtes Projektmanagement“ und „Bewegung und Sport; Sportliche Animation“, oder
+- 3. „Mehrsprachigkeit (mit Bezeichnung der lebenden Fremdsprachen)“ oder
+- 4. „Kultur und gesellschaftliche Reflexion“ oder
+- 5. „Politische Bildung und Recht“.
+(5) Das Prüfungsgebiet „Wahlfach Mehrsprachigkeit (mit Bezeichnung der lebenden Fremdsprachen)“ gemäß Abs. 4 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. die Pflichtgegenstände „Englisch“ und „Zweite lebende Fremdsprache“ oder
+- 2. den Pflichtgegenstand „Englisch“ und eine schulautonom eingeführte, im Ausmaß von mindestens sechs Wochenstunden unterrichtete Fremdsprache.
+(6) Das Prüfungsgebiet „Wahlfach Kultur und gesellschaftliche Reflexion“ gemäß Abs. 4 Z 4 umfasst die Bereiche „Zuhören und Sprechen“ und „Reflexion“ des Pflichtgegenstandes „Deutsch“.
+(7) Das Prüfungsgebiet „Wahlfach Politische Bildung und Recht“ gemäß Abs. 4 Z 5 umfasst an der Höheren Lehranstalt die Bereiche „Entwicklung des modernen Staates“, „Grundlagen und Aufgaben des Staates“, „Moderne Demokratie am Beispiel Österreich“, „Österreichische Verfassung“ und „Europäische Union“ des Pflichtgegenstandes „Geschichte und Politische Bildung“ sowie den Pflichtgegenstand „Recht“ und am Aufbaulehrgang die Bereiche „Internationale Organisationen“, „Grundlagen der österreichischen Verfassung“ und „Medien und ihre Bedeutung in Gesellschaft und Politik“ des Pflichtgegenstandes „Geschichte und Politische Bildung“ sowie den Pflichtgegenstand „Recht“.
+(8) Für die Kombination von Pflichtgegenständen gemäß Abs. 2 Z 5 und Abs. 4 Z 2 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40171675","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 46","id":"NOR40207352","since":"2018-09-01"} -->
 
 **8. Unterabschnitt**
 **Abschlussprüfung an der Tourismusfachschule**
 **Abschlussarbeit**
 § 46. Das Prüfungsgebiet „Abschlussarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. den Pflichtgegenstand „Tourismusgeografie“ oder
-- 2. den Pflichtgegenstand „Tourismus, Marketing, Destinationsmanagement“ oder
-- 3. den Pflichtgegenstand „Betriebs- und Volkswirtschaft“ oder
-- 4. den Pflichtgegenstand „Reisebüro“ oder
-- 5. den Pflichtgegenstand „Betriebswirtschaftliche Übungen und touristisches Projektmanagement“ oder
-- 6. den besuchten Ausbildungsschwerpunkt oder
+- 1. den Pflichtgegenstand „Betriebs- und Volkswirtschaft mit Betriebswirtschaftlichen Übungen“ oder
+- 2. den Pflichtgegenstand „Tourismusgeografie“ oder
+- 3. den Pflichtgegenstand „Tourismusmarketing und angewandtes Projektmanagement“ oder
+- 4. den Pflichtgegenstand „Reisewirtschaft“ oder
+- 5. den Pflichtgegenstand „Rezeption und Hotelmanagement“ oder
+- 6. einen schulautonom eingeführten Pflichtgegenstand oder
 - 7. das Pflichtpraktikum.
-Z 6 findet nicht Anwendung für Prüfungskandidatinnen und Prüfungskandidaten mit dem Ausbildungsschwerpunkt „Fremdsprachenschwerpunkt“.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40171676","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
@@ -574,87 +607,152 @@ Z 6 findet nicht Anwendung für Prüfungskandidatinnen und Prüfungskandidaten m
 - 3. eine Klausurarbeit im Prüfungsgebiet „Rechnungswesen“ (180 Minuten, schriftlich).
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40171677","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 48","id":"NOR40207353","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Mündliche Prüfung**
-§ 48. (1) Die mündliche Prüfung umfasst:
-- 1. Eine mündliche Teilprüfung im Prüfungsgebiet
+§ 48. (1) Die mündliche Prüfung umfasst
+- 1. eine mündliche Teilprüfung im Prüfungsgebiet
   - a) „Englisch“, wenn die Prüfungskandidatin oder der Prüfungskandidat gemäß § 47 Z 2 für die Klausurprüfung das Prüfungsgebiet „Zweite lebende Fremdsprache (mit Bezeichnung der Fremdsprache)“ gewählt hat, oder
   - b) „Zweite lebende Fremdsprache (mit Bezeichnung der Fremdsprache)“, wenn die Prüfungskandidatin oder der Prüfungskandidat gemäß § 47 Z 2 für die Klausurprüfung das Prüfungsgebiet „Englisch“ gewählt hat, und
-- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Fachkolloquium“ (mit einem auf den Pflichtgegenstand gemäß Abs. 2 hinweisenden Zusatz).
-(2) Das Prüfungsgebiet „Fachkolloquium“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten, sofern der vom Prüfungsgebiet umfasste Pflichtgegenstand mindestens vier Wochenstunden unterrichtet wurde, den Pflichtgegenstand
-- 1. „Tourismusgeografie“ oder
-- 2. „Tourismus, Marketing, Destinationsmanagement“ oder
-- 3. „Betriebs- und Volkswirtschaft“ oder
-- 4. „Reisebüro“ oder
-- 5. „Betriebswirtschaftliche Übungen und touristisches Projektmanagement“.
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Fachkolloquium…“ (mit Bezeichnung des Pflichtgegenstandes gemäß Abs. 2).
+(2) Das Prüfungsgebiet „Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Pflichtgegenstand
+- 1. „Betriebs- und Volkswirtschaft mit Betriebswirtschaftlichen Übungen“ oder
+- 2. „Tourismusgeografie“ oder
+- 3. „Tourismusmarketing und angewandtes Projektmanagement“ oder
+- 4. „Reisewirtschaft“ oder
+- 5. „Rezeption und Hotelmanagement“.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40171678","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 49","id":"NOR40207354","since":"2018-09-01"} -->
 
 **9. Unterabschnitt**
 **Abschlussprüfung an der Hotelfachschule**
 **Abschlussarbeit**
 § 49. Das Prüfungsgebiet „Abschlussarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. den Pflichtgegenstand „Tourismus und Marketing“ oder
-- 2. den Pflichtgegenstand „Betriebs- und Volkswirtschaft“ oder
-- 3. den besuchten Ausbildungsschwerpunkt oder
-- 4. das Pflichtpraktikum.
-Z 3 findet nicht Anwendung für Prüfungskandidatinnen und Prüfungskandidaten mit dem Ausbildungsschwerpunkt „Fremdsprachenschwerpunkt“.
+- 1. die Pflichtgegenstände „Tourismusgeografie“ und „Kultur- und Tourismusland Österreich“ oder
+- 2. den Pflichtgegenstand „Tourismusmarketing“ oder
+- 3. den Pflichtgegenstand „Betriebs- und Volkswirtschaft“ oder
+- 4. den Pflichtgegenstand „Serviceorganisation, Servieren und Getränke“ oder
+- 5. einen schulautonom eingeführten Pflichtgegenstand oder
+- 6. das Pflichtpraktikum.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40171679","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 50","id":"NOR40207355","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Klausurprüfung**
 § 50. (1) Die Klausurprüfung umfasst
 - 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ (180 Minuten, schriftlich) und
 - 2. eine Klausurarbeit im Prüfungsgebiet „Rechnungswesen“ (180 Minuten, schriftlich) und
-- 3. eine Klausurarbeit im Prüfungsgebiet „Küche“ (300 Minuten einschließlich Vorbereitungszeit, praktisch) und
-- 4. eine Klausurarbeit im Prüfungsgebiet „Restaurant“ (300 Minuten einschließlich Vorbereitungszeit, praktisch).
+- 3. eine Klausurarbeit im Prüfungsgebiet „Küche“ (300 Minuten einschließlich Vorarbeiten, praktisch) und
+- 4. eine Klausurarbeit im Prüfungsgebiet „Restaurant“ (300 Minuten einschließlich Vorarbeiten, praktisch).
 (2) Das Prüfungsgebiet „Küche“ gemäß Abs. 1 Z 3 umfasst den Pflichtgegenstand „Küchenorganisation und Kochen“.
-(3) Das Prüfungsgebiet „Restaurant“ gemäß Abs. 1 Z 4 umfasst den Pflichtgegenstand „Serviceorganisation und Servieren“.
+(3) Das Prüfungsgebiet „Restaurant“ gemäß Abs. 1 Z 4 umfasst den Pflichtgegenstand „Serviceorganisation, Servieren und Getränke“.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40171687","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 51","id":"NOR40207356","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Mündliche Prüfung**
 § 51. (1) Die mündliche Prüfung umfasst
 - 1. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
   - a) „Englisch“ oder
   - b) „Zweite lebende Fremdsprache (mit Bezeichnung der Fremdsprache)“ und
-- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Fachkolloquium“ (mit einem auf den Pflichtgegenstand oder die Pflichtgegenstände gemäß Abs. 2 hinweisenden Zusatz).
-(2) Das Prüfungsgebiet „Fachkolloquium“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. einen mindestens vier Wochenstunden unterrichteten Pflichtgegenstand aus dem Bereich „Tourismus, Wirtschaft und Recht“, ausgenommen der Pflichtgegenstand „Rechnungswesen“, oder
-- 2. zwei insgesamt mindestens vier Wochenstunden unterrichtete Pflichtgegenstände aus dem Bereich „Tourismus, Wirtschaft und Recht“, ausgenommen der Pflichtgegenstand „Rechnungswesen“.
-(3) Das Prüfungsgebiet „Zweite lebende Fremdsprache (mit Bezeichnung der Fremdsprache)“ gemäß Abs. 1 Z 1 lit. b darf nur gewählt werden, wenn „Zweite lebende Fremdsprache“ als Pflichtgegenstand des Erweiterungsbereiches mit mindestens sechs Wochenstunden unterrichtet wurde.
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Fachkolloquium…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 2)
+(2) Das Prüfungsgebiet „Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. einen im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand aus dem Cluster „Tourismus und Wirtschaft“, ausgenommen der Pflichtgegenstand „Rechnungswesen“, oder
+- 2. zwei im Ausmaß von insgesamt mindestens vier Wochenstunden unterrichtete Pflichtgegenstände aus dem Cluster „Tourismus und Wirtschaft“, ausgenommen der Pflichtgegenstand „Rechnungswesen“.
+(3) Das Prüfungsgebiet „Zweite lebende Fremdsprache (mit Bezeichnung der Fremdsprache)“ gemäß Abs. 1 Z 1 lit. b ist nur wählbar, wenn eine schulautonom eingeführte zweite lebende Fremdsprache im Ausmaß von mindestens sechs Wochenstunden unterrichtet wurde.
+
+## § 51a
+<!-- {"label":"§ 51a","id":"NOR40207389","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+
+**9a. Unterabschnitt Reife- und Diplomprüfung an der Höheren Lehranstalt für Produktmanagement und Präsentation**
+**Diplomarbeit**
+§ 51a. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten zwei oder drei der folgenden Pflichtgegenstände:
+- 1. „Betriebswirtschaft“,
+- 2. „Werkstofflehre und -analyse“,
+- 3. „Präsentation“,
+- 4. „Produktdesign“,
+- 5. „Medienwerkstatt“ und
+- 6. „Produktmanagement und Projektatelier
+
+## § 51b
+<!-- {"label":"§ 51b","id":"NOR40207390","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+
+**Klausurprüfung**
+§ 51b. (1) Die Klausurprüfung umfasst
+- 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1 und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten zwei oder drei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 oder
+  - c) „Angewandte Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst den Pflichtgegenstand „Englisch“.
+(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst die Pflichtgegenstände „Rechnungswesen“ und „Betriebswirtschaft
+
+## § 51c
+<!-- {"label":"§ 51c","id":"NOR40207391","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+
+**Mündliche Prüfung**
+§ 51c. (1) Die mündliche Prüfung umfasst
+- 1. wenn gemäß § 51b Abs. 1 Z 2 zwei Klausurarbeiten gewählt wurden, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 51b Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde,
+- 2. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
+  - a) „Schwerpunktfach Fachkolloquium…“ (mit Bezeichnung der Pflichtgegenstände gemäß Abs. 2) oder
+  - b) „Berufsbezogene Kommunikation in der Fremdsprache (mit Bezeichnung der Fremdsprache)“ und
+- 3. eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 4 Z 1 oder 2 oder mit der Bezeichnung gemäß Abs. 4 Z 3 bis 5).
+(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten zwei der folgenden Pflichtgegenstände:
+- 1. „Werkstofflehre und -analyse“,
+- 2. „Präsentation“,
+- 3. „Produktdesign“,
+- 4. „Medienwerkstatt“ und
+- 5. „Produktmanagement und Projektatelier“, wobei hier nur die fachtheoretischen Lehrinhalte umfasst sind.
+(3) Das Prüfungsgebiet „Berufsbezogene Kommunikation in der Fremdsprache (mit Bezeichnung der Fremdsprache)“ gemäß Abs. 1 Z 2 lit. b umfasst den Teilbereich „Berufsbezogene Kommunikation“ des Pflichtgegenstandes
+- 1. „Zweite lebende Fremdsprache“ oder
+- 2. „Dritte lebende Fremdsprache“.
+Die Wahl des Pflichtgegenstandes gemäß Z 1 und 2 obliegt der Prüfungskandidatin oder dem Prüfungskandidaten.
+(4) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. einen im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand, ausgenommen die bereits gemäß § 51b zur Klausurprüfung oder gemäß Abs. 1 Z 1 und 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Produktmanagement und Projektatelier“ und „Bewegung und Sport“ oder
+- 2. zwei im Ausmaß von insgesamt mindestens vier Wochenstunden unterrichtete Pflichtgegenstände, ausgenommen die bereits gemäß § 51b zur Klausurprüfung oder gemäß Abs. 1 Z 1 und 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Produktmanagement und Projektatelier“ und „Bewegung und Sport“, oder
+- 3. „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ oder
+- 4. „Kultur und gesellschaftliche Reflexion“ oder
+- 5. „Politische Bildung und Recht“.
+(5) Das Prüfungsgebiet „Wahlfach Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 4 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten die Pflichtgegenstände
+- 1. „Englisch“ und „Zweite lebende Fremdsprache“ oder
+- 2. „Englisch“ und „Dritte lebende Fremdsprache“.
+(6) Das Prüfungsgebiet „Wahlfach Kultur und gesellschaftliche Reflexion“ gemäß Abs. 4 Z 4 umfasst die Bereiche „Zuhören und Sprechen“ und „Reflexion“ des Pflichtgegenstandes „Deutsch“.
+(7) Das Prüfungsgebiet „Wahlfach Politische Bildung und Recht“ gemäß Abs. 4 Z 5 umfasst die Bereiche „Grundlagen und Aufgaben des Staates“, „Moderne Demokratie am Beispiel Österreich“, „Österreichische Verfassung“ und „Europäische Union“ des Pflichtgegenstandes „Geschichte und Politische Bildung“ und den Pflichtgegenstand „Recht“
+(8) Für die Kombination von Pflichtgegenständen gemäß Abs. 4 Z 2 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40171688","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 52","id":"NOR40207357","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
-**10. Unterabschnitt**
-**Reife- und Diplomprüfung an der Höheren Lehranstalt für wirtschaftliche Berufe (einschließlich des Aufbaulehrganges; ausgenommen die Ausbildungszweige „Kultur- und Kongressmanagement“ sowie „Umwelt und Wirtschaft“)**
+**10. Unterabschnitt Reife- und Diplomprüfung an der Höheren Lehranstalt für wirtschaftliche Berufe**
+**(einschließlich des Aufbaulehrganges und des Aufbaulehrganges für Hörbeeinträchtigte; ausgenommen die Fachrichtungen „Kommunikations- und Mediendesign“, „Sozialmanagement“, „Kultur- und Kongressmanagement“ sowie „Umwelt und Wirtschaft“)**
 **Vorprüfung**
-§ 52. (1) Die Vorprüfung umfasst die Prüfungsgebiete:
-- 1. „Küche“ (300 Minuten einschließlich Arbeitsplanung und Vorarbeiten, praktisch) und
-- 2. „Service“ (210 Minuten, praktisch).
-(2) Das Prüfungsgebiet „Küche“ gemäß Abs. 1 Z 1 umfasst
-- 1. den Teilbereich „Küche“ des Pflichtgegenstandes „Küche und Service“ und
-- 2. den Teilbereich „Arbeitsorganisation (Arbeitsplanung, Zeitmanagement)“ des Pflichtgegenstandes „Betriebsorganisation“.
-(3) Das Prüfungsgebiet „Service“ gemäß Abs. 1 Z 2 umfasst die Teilbereiche „Service“ und „Getränke“ des Pflichtgegenstandes „Küche und Service“.
-(4) Am Aufbaulehrgang entfällt die Vorprüfung.
+§ 52. (1) Die Vorprüfung umfasst die Prüfungsgebiete
+- 1. „Küchenmanagement“ (300 Minuten einschließlich Arbeitsplanung und Vorarbeiten, praktisch) und
+- 2. „Restaurantmanagement“ (210 Minuten einschließlich Vorarbeiten, praktisch).
+(2) Das Prüfungsgebiet „Küchenmanagement“ gemäß Abs. 1 Z 1 umfasst
+- 1. den Teilbereich „Küche“ des Pflichtgegenstandes „Küchen- und Restaurantmanagement“ und
+- 2. den Teilbereich „Arbeitsorganisation (Arbeitsplanung, Zeitmanagement)“ des Pflichtgegenstandes „Betriebsorganisation (mit Übungen)“.
+(3) Das Prüfungsgebiet „Restaurantmanagement“ gemäß Abs. 1 Z 2 umfasst
+- 1. den Teilbereich „Restaurant“ des Pflichtgegenstandes „Küchen- und Restaurantmanagement“ und
+- 2. den Teilbereich „Gast und Gastlichkeit“ des Pflichtgegenstandes „Betriebsorganisation (mit Übungen)“.
+- (4) Am Aufbaulehrgang und am Aufbaulehrgang für Hörbeeinträchtigte entfällt die Vorprüfung.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40171689","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 53","id":"NOR40207358","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Diplomarbeit**
 § 53. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. den besuchten Ausbildungsschwerpunkt oder
-- 2. den Pflichtgegenstand „Betriebs- und Volkswirtschaft“ und einen weiteren Pflichtgegenstand, ausgenommen die Pflichtgegenstände „Küche und Service“ sowie „Bewegung und Sport“, oder
-- 3. den Pflichtgegenstand „Ernährung“ und einen weiteren Pflichtgegenstand, ausgenommen die Pflichtgegenstände „Küche und Service“ sowie „Bewegung und Sport“.
-Z 1 findet nicht Anwendung für Prüfungskandidatinnen und Prüfungskandidaten mit den Ausbildungsschwerpunkten „Internationale Kommunikation in der Wirtschaft“ und „Fremdsprachenschwerpunkt“.
+- 1. den Pflichtgegenstand „Globalwirtschaft, Wirtschaftsgeografie und Volkswirtschaft“ oder
+- 2. den Pflichtgegenstand „Betriebswirtschaft und Projektmanagement“ oder
+- 3. den Pflichtgegenstand „Naturwissenschaften“ oder
+- 4. den Pflichtgegenstand „Ernährung und Lebensmitteltechnologie“ oder
+- 5. den Pflichtgegenstand „Unternehmens- und Dienstleistungsmanagement“ oder
+- 6. einen schulautonom eingeführten, im Ausmaß von mindestens vier Wochenstunden, bei Fremdsprachen im Ausmaß von mindestens sechs Wochenstunden unterrichteten Pflichtgegenstand oder
+- 7. einen Pflichtgegenstand gemäß Z 1, 2, 3, 4, 5 oder 6 in Kombination mit einem zweiten Pflichtgegenstand.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40171690","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 54","id":"NOR40207359","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Klausurprüfung**
 § 54. (1) Die Klausurprüfung umfasst
@@ -663,61 +761,174 @@ Z 1 findet nicht Anwendung für Prüfungskandidatinnen und Prüfungskandidaten m
   - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
   - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 oder
   - c) „Angewandte Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
-(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Pflichtgegenstand „Englisch“ oder „Zweite lebende Fremdsprache (mit Bezeichnung der Fremdsprache)“.
-(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Rechnungswesen und Controlling“ und die Lehrstoffbereiche „Kaufvertrag“, „Unternehmensführung inkl. Personalentwicklung“, „Rechtliche Grundlagen der Unternehmensführung“, „Rechtsformen der Unternehmung“, „Kreditinstitute“, „Wertpapiere“, „Investition und Finanzierung“, „Marketing“ und „Außenhandel“ des Pflichtgegenstandes „Betriebs- und Volkswirtschaft“.
+(2) Am Aufbaulehrgang umfasst die Klausurprüfung für Prüfungskandidatinnen und Prüfungskandidaten mit dem alternativen Pflichtgegenstandsbereich „Gastronomie und Hotellerie“ zusätzlich zu den Klausurarbeiten gemäß Abs. 1
+- 1. eine Klausurarbeit im Prüfungsgebiet „Küchenmanagement“ (300 Minuten einschließlich Arbeitsplanung und Vorarbeiten, praktisch) und
+- 2. eine Klausurarbeit im Prüfungsgebiet „Restaurantmanagement“ (210 Minuten einschließlich Vorarbeiten, praktisch),
+wobei für Prüfungskandidatinnen und Prüfungskandidaten, die den Lehrberuf Koch/Köchin erfolgreich absolviert haben, die Klausurarbeit im Prüfungsgebiet „Küchenmanagement“ gemäß Z 1 und für Prüfungskandidatinnen und Prüfungskandidaten, die den Lehrberuf Restaurantfachmann/Restaurantfachfrau erfolgreich absolviert haben, die Klausurarbeit im Prüfungsgebiet „Restaurantmanagement“ gemäß Z 2 entfällt.
+(3) Am Aufbaulehrgang für Hörbeeinträchtigte umfasst die Klausurprüfung für Prüfungskandidatinnen und Prüfungskandidaten mit dem alternativen Pflichtgegenstandsbereich „Gastronomie und Hotellerie“ zusätzlich zu den Klausurarbeiten gemäß Abs. 1 eine Klausurarbeit im Prüfungsgebiet „Küchenmanagement“ (300 Minuten einschließlich Arbeitsplanung und Vorarbeiten, praktisch).
+(4) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Pflichtgegenstand „Englisch“ oder „Zweite lebende Fremdsprache (mit Bezeichnung der Fremdsprache)“ bzw. den Pflichtgegenstand „Englisch“ am Aufbaulehrgang für Hörbeeinträchtigte.
+(5) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Rechnungswesen und Controlling“ und die betriebswirtschaftlichen Lehrstoffbereiche des Pflichtgegenstandes „Betriebswirtschaft und Projektmanagement“.
+(6) Das Prüfungsgebiet „Küchenmanagement“ gemäß Abs. 2 Z 1 und Abs. 3 umfasst die Teilbereiche „Küche“ und „Arbeitsorganisation (Arbeitsplanung, Zeitmanagement)“ des Pflichtgegenstandes „Küchen- und Restaurantmanagement“.
+(7) Das Prüfungsgebiet „Restaurantmanagement“ gemäß Abs. 2 Z 2 umfasst den Teilbereich „Restaurant“ des Pflichtgegenstandes „Küchen- und Restaurantmanagement“.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40171691","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 55","id":"NOR40207360","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Mündliche Prüfung**
 § 55. (1) Die mündliche Prüfung umfasst
 - 1. wenn gemäß § 54 Abs. 1 Z 2 zwei Klausurarbeiten gewählt wurden, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 54 Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
 - 2. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
-  - a) „Schwerpunktfach Fachkolloquium“ (mit einem auf den Pflichtgegenstand oder die Pflichtgegenstände gemäß Abs. 2 hinweisenden Zusatz) oder
+  - a) „Schwerpunktfach Fachkolloquium…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 2) oder
   - b) „Berufsbezogene Kommunikation in der Fremdsprache (mit Bezeichnung der Fremdsprache)“ und
-- 3. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
-  - a) „Wahlfach“ (mit einem auf den Pflichtgegenstand oder die Pflichtgegenstände gemäß Abs. 4 hinweisenden Zusatz) oder
-  - b) „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ oder
-  - c) „Kultur und gesellschaftliche Reflexion“.
-Lit. b findet nicht Anwendung für jene Prüfungskandidatinnen und Prüfungskandidaten mit dem Ausbildungsschwerpunkt „Internationale Kommunikation in der Wirtschaft“, die das Prüfungsgebiet „Schwerpunktfach Fachkolloquium“ gemäß Z 2 lit. a gewählt haben.
-(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium“ gemäß Abs. 1 Z 2 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. den besuchten Ausbildungsschwerpunkt oder
-- 2. den Pflichtgegenstand „Betriebs- und Volkswirtschaft“ und einen weiteren, nicht bereits gemäß § 54 zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung gewählten Pflichtgegenstand, ausgenommen die Pflichtgegenstände „Küche und Service“ sowie „Bewegung und Sport“ oder
-- 3. den Pflichtgegenstand „Ernährung“ und einen weiteren, nicht bereits gemäß § 54 zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung gewählten Pflichtgegenstand, ausgenommen die Pflichtgegenstände „Küche und Service“ sowie „Bewegung und Sport“.
-Z 2 und 3 finden nicht Anwendung für Prüfungskandidatinnen und Prüfungskandidaten mit den Ausbildungsschwerpunkten „Internationale Kommunikation in der Wirtschaft“ und „Fremdsprachenschwerpunkt“.
-(3) Das Prüfungsgebiet „Berufsbezogene Kommunikation in der Fremdsprache (mit Bezeichnung der Fremdsprache)“ gemäß Abs. 1 Z 2 lit. b umfasst den Teilbereich „Berufsbezogene Kommunikation“ des Pflichtgegenstandes
-- 1. „Englisch“ oder
-- 2. „Zweite lebende Fremdsprache“,
-wobei die gemäß § 54 Abs. 1 Z 2 lit. a zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung gewählte Fremdsprache ausgenommen ist.
-(4) Das Prüfungsgebiet „Wahlfach“ gemäß Abs. 1 Z 3 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. einen mindestens vier Wochenstunden unterrichteten und nicht bereits gemäß § 54 zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung oder gemäß Abs. 1 Z 2 lit. a zum „Schwerpunktfach Fachkolloquium“ gewählten Pflichtgegenstand, ausgenommen die Pflichtgegenstände „Betriebs- und Volkswirtschaft“, „Küche und Service“ sowie „Bewegung und Sport“, oder
-- 2. zwei insgesamt mindestens vier Wochenstunden unterrichtete und nicht bereits gemäß § 54 zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung oder gemäß Abs. 1 Z 2 lit. a zum „Schwerpunktfach Fachkolloquium“ gewählte Pflichtgegenstände, ausgenommen die Pflichtgegenstände „Betriebs- und Volkswirtschaft“, „Küche und Service“ sowie „Bewegung und Sport“.
-(5) Das Prüfungsgebiet „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 1 Z 3 lit. b umfasst die Pflichtgegenstände „Englisch“ und „Zweite lebende Fremdsprache“.
-(6) Das Prüfungsgebiet „Kultur und gesellschaftliche Reflexion“ gemäß Abs. 1 Z 3 lit. c umfasst die Bereiche „Literatur und Kultur“, „Medien und Wirtschaft“ sowie „Gesellschaft und Politik“ des Pflichtgegenstandes „Deutsch“.
-(7) Für die Kombination von Pflichtgegenständen gemäß Abs. 2 Z 2 und 3 sowie Abs. 4 Z 2 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
+- 3. eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 4 Z 1 oder 2 oder mit der Bezeichnung gemäß Abs. 4 Z 3 bis 5).
+(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Globalwirtschaft, Wirtschaftsgeografie und Volkswirtschaft“ oder
+- 2. den Pflichtgegenstand „Naturwissenschaften“ oder
+- 3. den Pflichtgegenstand „Ernährung und Lebensmitteltechnologie“ oder
+- 4. einen im Cluster „Wirtschaft“ oder „Mathematik, Naturwissenschaften und Ernährung“ schulautonom eingeführten Pflichtgegenstand, wobei dieser am Aufbaulehrgang und am Aufbaulehrgang für Hörbeeinträchtigte nur gewählt werden kann, wenn er im Ausmaß von mindestens vier Wochenstunden unterrichtet wurde, oder
+- 5. eine schulautonom eingeführte, im Ausmaß von mindestens sechs Wochenstunden unterrichtete Fremdsprache oder
+- 6. einen Pflichtgegenstand, ausgenommen die bereits gemäß § 54 zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Küchen- und Restaurantmanagement“ und „Bewegung und Sport“, und
+  - a) den Pflichtgegenstand „Globalwirtschaft, Wirtschaftsgeografie und Volkswirtschaft“ oder
+  - b) den Pflichtgegenstand „Betriebswirtschaft und Projektmanagement“ oder
+  - c) den Pflichtgegenstand „Naturwissenschaften“ oder
+  - d) den Pflichtgegenstand „Ernährung und Lebensmitteltechnologie“ oder
+  - e) einen im Cluster „Wirtschaft“ oder „Mathematik, Naturwissenschaften und Ernährung“ schulautonom eingeführten Pflichtgegenstand.
+(3) Das Prüfungsgebiet „Berufsbezogene Kommunikation in der Fremdsprache (mit Bezeichnung der Fremdsprache)“ gemäß Abs. 1 Z 2 lit. b umfasst den Teilbereich „Berufsbezogene Kommunikation“
+- 1. des Pflichtgegenstandes „Englisch“ oder
+- 2. des Pflichtgegenstandes „Zweite lebende Fremdsprache“ oder
+- 3. einer schulautonom eingeführten, im Ausmaß von mindestens sechs Wochenstunden unterrichteten Fremdsprache.
+Die Wahl des Pflichtgegenstandes gemäß Z 1 bis 3 obliegt der Prüfungskandidatin oder dem Prüfungskandidaten, wobei die zur Klausurprüfung gemäß § 54 Abs. 1 Z 2 lit. a oder zur mündlichen Prüfung gemäß Abs. 1 Z 1 gewählte Fremdsprache ausgenommen ist.
+(4) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. einen im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand, ausgenommen die bereits gemäß § 54 zur Klausurprüfung oder gemäß Abs. 1 Z 1 und 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Betriebswirtschaft und Projektmanagement“, „Küchen- und Restaurantmanagement“ und „Bewegung und Sport“, oder
+- 2. zwei im Ausmaß von insgesamt mindestens vier Wochenstunden unterrichtete Pflichtgegenstände, ausgenommen die bereits gemäß § 54 zur Klausurprüfung oder gemäß Abs. 1 Z 1 und 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Betriebswirtschaft und Projektmanagement“, „Küchen- und Restaurantmanagement“ und „Bewegung und Sport“, oder
+- 3. „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ oder
+- 4. „Kultur und gesellschaftliche Reflexion“ oder
+- 5. „Politische Bildung und Recht“.
+(5) Das Prüfungsgebiet „Wahlfach Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 4 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. die Pflichtgegenstände „Englisch“ und „Zweite lebende Fremdsprache“ oder
+- 2. den Pflichtgegenstand „Englisch“ und eine schulautonom eingeführte, im Ausmaß von mindestens sechs Wochenstunden unterrichtete Fremdsprache.
+(6) Das Prüfungsgebiet „Wahlfach Kultur und gesellschaftliche Reflexion“ gemäß Abs. 4 Z 4 umfasst die Bereiche „Zuhören und Sprechen“ und „Reflexion“ des Pflichtgegenstandes „Deutsch“.
+(7) Das Prüfungsgebiet „Wahlfach Politische Bildung und Recht“ gemäß Abs. 4 Z 5 umfasst die Bereiche „Entwicklung des modernen Staates“, „Grundlagen und Aufgaben des Staates“, „Moderne Demokratie am Beispiel Österreich“, „Österreichische Verfassung“ und „Europäische Union“ des Pflichtgegenstandes „Geschichte und Politische Bildung“ sowie den Pflichtgegenstand „Recht“.
+(8) Am Aufbaulehrgang und am Aufbaulehrgang für Hörbeeinträchtigte sind die Prüfungsgebiete „Schwerpunktfach Fachkolloquium Globalwirtschaft, Wirtschaftsgeografie und Volkswirtschaft“ gemäß Abs. 2 Z 1 sowie „Wahlfach Politische Bildung und Recht“ gemäß Abs. 4 Z 5 nicht wählbar.
+(9) Am Aufbaulehrgang für Hörbeeinträchtigte sind die Prüfungsgebiete „Berufsbezogene Kommunikation in der Fremdsprache (mit Bezeichnung der Fremdsprache)“ gemäß Abs. 1 Z 2 lit. b und „Wahlfach Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 4 Z 3 nicht wählbar.
+(10) Für die Kombination von Pflichtgegenständen gemäß Abs. 2 Z 6 und Abs. 4 Z 2 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
+
+## § 55a
+<!-- {"label":"§ 55a","id":"NOR40207392","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+
+**10a. Unterabschnitt Reife- und Diplomprüfung an der Höheren Lehranstalt für wirtschaftliche Berufe – Fachrichtung „Kommunikations- und Mediendesign“**
+**Diplomarbeit**
+§ 55a. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Kommunikations- und Mediendesign“ oder
+- 2. den Pflichtgegenstand „Angewandte Informatik“ oder
+- 3. den Pflichtgegenstand gemäß Z 1 oder 2 und einen zweiten Pflichtgegenstand.
+
+## § 55b
+<!-- {"label":"§ 55b","id":"NOR40207393","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+
+**Klausurprüfung**
+§ 55b. (1) Die Klausurprüfung umfasst
+- 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1 und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten zwei oder drei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 oder
+  - c) „Kommunikations- und Mediendesign“ (300 Minuten; schriftlich).
+(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst den Pflichtgegenstand „Englisch“.
+(3) Für Prüfungskandidatinnen und Prüfungskandidaten, die für die Diplomarbeit nicht den Pflichtgegenstand „Kommunikations- und Mediendesign“ gemäß § 55a Z 1 oder 3 gewählt haben, ist das Prüfungsgebiet „Kommunikations- und Mediendesign“ im Rahmen der Klausurprüfung verpflichtend.
+
+## § 55c
+<!-- {"label":"§ 55c","id":"NOR40207394","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+
+**Mündliche Prüfung**
+§ 55c. (1) Die mündliche Prüfung umfasst
+- 1. wenn gemäß § 55b Abs. 1 Z 2 zwei Klausurarbeiten gewählt wurden, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 55b Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde,
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Fachkolloquium Angewandte Betriebswirtschaft und Rechnungswesen“ und
+- 3. eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 3 Z 1 oder 2 oder mit der Bezeichnung gemäß Abs. 3 Z 3 bis 5).
+(2) Das Prüfungsgebiet „Fachkolloquium Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 umfasst die Pflichtgegenstände „Betriebswirtschaft und Projektmanagement“ und „Rechnungswesen und Controlling“.
+(3) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. einen im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand, ausgenommen die bereits gemäß § 55b zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Betriebswirtschaft und Projektmanagement“, „Rechnungswesen und Controlling“ und „Bewegung und Sport“, oder
+- 2. zwei im Ausmaß von insgesamt mindestens vier Wochenstunden unterrichtete Pflichtgegenstände, ausgenommen die bereits gemäß § 55b zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Betriebswirtschaft und Projektmanagement“, „Rechnungswesen und Controlling“ und „Bewegung und Sport“, oder
+- 3. „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ oder
+- 4. „Kultur und gesellschaftliche Reflexion“ oder
+- 5. „Politische Bildung und Recht“.
+(4) Das Prüfungsgebiet „Wahlfach Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 3 Z 3 umfasst die Pflichtgegenstände „Englisch“ und „Zweite lebende Fremdsprache“.
+(5) Das Prüfungsgebiet „Wahlfach Kultur und gesellschaftliche Reflexion“ gemäß Abs. 3 Z 4 umfasst die Bereiche „Zuhören und Sprechen“ und „Reflexion“ des Pflichtgegenstandes „Deutsch“.
+(6) Das Prüfungsgebiet „Wahlfach Politische Bildung und Recht“ gemäß Abs. 3 Z 5 umfasst die Bereiche „Entwicklung des modernen Staates“, „Grundlagen und Aufgaben des Staates“, „Moderne Demokratie am Beispiel Österreich“, „Österreichische Verfassung“ und „Europäische Union“ des Pflichtgegenstandes „Geschichte und Politische Bildung“ und den Pflichtgegenstand „Recht“.
+(7) Für die Kombination von Pflichtgegenständen gemäß Abs. 3 Z 2 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
+
+## § 55d
+<!-- {"label":"§ 55d","id":"NOR40207395","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+
+**10b. Unterabschnitt Reife- und Diplomprüfung an der Höheren Lehranstalt für wirtschaftliche Berufe – Fachrichtung „Sozialmanagement“**
+**Diplomarbeit**
+§ 55d. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Sozialmanagement und angewandtes Projektmanagement“ oder
+- 2. den Pflichtgegenstand „Psychologie, Pädagogik, Philosophie und Soziologie“ oder
+- 3. den Pflichtgegenstand „Biologie, Gesundheit, Hygiene und Ernährung“ oder
+- 4. den Pflichtgegenstand gemäß Z 1, 2 oder 3 und einen zweiten Pflichtgegenstand.
+
+## § 55e
+<!-- {"label":"§ 55e","id":"NOR40207396","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+
+**Klausurprüfung**
+§ 55e. (1) Die Klausurprüfung umfasst
+- 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1 und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten zwei oder drei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 oder
+  - c) „Angewandte Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst den Pflichtgegenstand „Englisch“.
+(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst die Pflichtgegenstände „Rechnungswesen und Controlling“ und „Betriebswirtschaft“.
+
+## § 55f
+<!-- {"label":"§ 55f","id":"NOR40207397","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+
+**Mündliche Prüfung**
+§ 55f. (1) Die mündliche Prüfung umfasst
+- 1. wenn gemäß § 55e Abs. 1 Z 2 zwei Klausurarbeiten gewählt wurden, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 55e Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde,
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 2) und
+- 3. eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 4 Z 1 oder 2 oder mit der Bezeichnung gemäß Abs. 4 Z 3 bis 5).
+(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Sozialmanagement und angewandtes Projektmanagement“ oder
+- 2. den Pflichtgegenstand „Psychologie, Pädagogik, Philosophie und Soziologie“ oder
+- 3. den Pflichtgegenstand „Biologie, Gesundheit, Hygiene und Ernährung“ oder
+- 4. den Pflichtgegenstand gemäß Z 1, 2 oder 3 und einen zweiten Pflichtgegenstand, ausgenommen die Pflichtgegenstände „Haushaltsökonomie“ sowie „Bewegung und Sport“.
+(3) Für Prüfungskandidatinnen oder Prüfungskandidaten ist die Wahl des Pflichtgegenstandes „Sozialmanagement und angewandtes Projektmanagement“ gemäß Abs. 2 Z 1 oder gemäß Abs. 2 Z 4 verpflichtend, wenn dieser Pflichtgegenstand nicht für die Diplomarbeit gemäß § 55d Z 1 oder 4 gewählt wurde.
+(4) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. einen im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand, ausgenommen die bereits gemäß § 55e zur Klausurprüfung oder gemäß Abs. 1 Z 1 und 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Haushaltsökonomie“ und „Bewegung und Sport“, oder
+- 2. zwei im Ausmaß von insgesamt mindestens vier Wochenstunden unterrichtete Pflichtgegenstände, ausgenommen die bereits gemäß § 55e zur Klausurprüfung oder gemäß Abs. 1 Z 1 und 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Haushaltsökonomie“ und „Bewegung und Sport“, oder
+- 3. „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ oder
+- 4. „Kultur und gesellschaftliche Reflexion“ oder
+- 5. „Politische Bildung und Recht“.
+(5) Das Prüfungsgebiet „Wahlfach Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 4 Z 3 umfasst die Pflichtgegenstände „Englisch“ und „Zweite lebende Fremdsprache“.
+(6) Das Prüfungsgebiet „Wahlfach Kultur und gesellschaftliche Reflexion“ gemäß Abs. 4 Z 4 umfasst die Bereiche „Zuhören und Sprechen“ und „Reflexion“ des Pflichtgegenstandes „Deutsch“.
+(7) Das Prüfungsgebiet „Wahlfach Politische Bildung und Recht“ gemäß Abs. 4 Z 5 umfasst die Bereiche „Entwicklung des modernen Staates“, „Grundlagen und Aufgaben des Staates“, „Moderne Demokratie am Beispiel Österreich“, „Österreichische Verfassung“ und „Europäische Union“ des Pflichtgegenstandes „Geschichte und Politische Bildung“ und den Pflichtgegenstand „Recht“.
+(8) Für die Kombination von Pflichtgegenständen gemäß Abs. 2 Z 4 und Abs. 4 Z 2 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40171692","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 56","id":"NOR40207361","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **11. Unterabschnitt**
-**Reife- und Diplomprüfung an der Höheren Lehranstalt für wirtschaftliche Berufe (Ausbildungszweig „Kultur- und Kongressmanagement“)**
+**Reife- und Diplomprüfung an der Höheren Lehranstalt für wirtschaftliche Berufe (Fachrichtung „Kultur- und Kongressmanagement“)**
 **Diplomarbeit**
 § 56. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. den Pflichtgegenstand „Kulturmanagement“ oder
-- 2. den Pflichtgegenstand „Tagungs- und Kongressmanagement“ oder
-- 3. den Pflichtgegenstand gemäß Z 1 oder Z 2 und den Pflichtgegenstand
-  - a) „Religion“ oder
-  - b) „Deutsch“ oder
-  - c) „Geschichte und Kultur“ oder
-  - d) „Musikerziehung“ oder
-  - e) „Bildnerische Erziehung“ oder
-  - f) „Wirtschaftsgeographie“ oder
-  - g) „Betriebs- und Volkswirtschaft“ oder
-  - h) „Politische Bildung und Recht“ oder
-  - i) „Food Beverage Cateringmanagement“.
+- 1. den Pflichtgegenstand „Kultur- und Eventmanagement“ oder
+- 2. den Pflichtgegenstand „Tagungs-, Seminar- und Kongressmanagement“ oder
+- 3. den Pflichtgegenstand „Globalwirtschaft, Wirtschaftsgeografie und Volkswirtschaft“ oder
+- 4. einen schulautonom eingeführten, im Ausmaß von vier Wochenstunden unterrichteten Pflichtgegenstand oder
+- 5. den Pflichtgegenstand gemäß Z 1 oder 2 und
+  - a) den Pflichtgegenstand „Religion“ oder
+  - b) den Pflichtgegenstand „Deutsch“ oder
+  - c) den Pflichtgegenstand „Globalwirtschaft, Wirtschaftsgeografie und Volkswirtschaft“ oder
+  - d) den Pflichtgegenstand „Betriebswirtschaft“ oder
+  - e) den Pflichtgegenstand „Recht“ oder
+  - f) den Pflichtgegenstand „Geschichte und Politische Bildung“ oder
+  - g) den Pflichtgegenstand „Musik, Bildnerische Erziehung und kreativer Ausdruck“ oder
+  - h) den Pflichtgegenstand „Food, Beverage und Cateringmanagement“ oder
+  - i) einen schulautonom eingeführten Pflichtgegenstand.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40171693","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 57","id":"NOR40207362","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Klausurprüfung**
 § 57. (1) Die Klausurprüfung umfasst
@@ -727,52 +938,57 @@ wobei die gemäß § 54 Abs. 1 Z 2 lit. a zur Klausurprüfung oder gemäß Abs. 
   - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 oder
   - c) „Angewandte Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
 (2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Pflichtgegenstand „Englisch“ oder „Zweite lebende Fremdsprache (mit Bezeichnung der Fremdsprache)“.
-(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Rechnungswesen und Controlling“ und die Lehrstoffbereiche „Kaufvertrag“, „Unternehmensführung inkl. Personalentwicklung“, „Rechtliche Grundlagen der Unternehmensführung“, „Rechtsformen der Unternehmung“, „Kreditinstitute“, „Wertpapiere“, „Investition und Finanzierung“, „Marketing“ und „Außenhandel“ des Pflichtgegenstandes „Betriebs- und Volkswirtschaft“.
+(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst die Pflichtgegenstände „Rechnungswesen und Controlling“ und „Betriebswirtschaft“.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40171694","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 58","id":"NOR40207363","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Mündliche Prüfung**
 § 58. (1) Die mündliche Prüfung umfasst
 - 1. wenn gemäß § 57 Abs. 1 Z 2 zwei Klausurarbeiten gewählt wurden, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 57 Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
 - 2. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
-  - a) „Schwerpunktfach Fachkolloquium“ (mit einem auf den Pflichtgegenstand gemäß Abs. 2 hinweisenden Zusatz) oder
+  - a) „Schwerpunktfach Fachkolloquium…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 2) oder
   - b) „Berufsbezogene Kommunikation in der Fremdsprache (mit Bezeichnung der Fremdsprache)“ und
-- 3. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
-  - a) „Wahlfach“ (mit einem auf den Pflichtgegenstand oder die Pflichtgegenstände gemäß Abs. 4 hinweisenden Zusatz) oder
-  - b) „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ oder
-  - c) „Kultur und gesellschaftliche Reflexion“.
-(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium“ gemäß Abs. 1 Z 2 lit. a umfasst
-- 1. den Pflichtgegenstand „Kulturmanagement“, sofern dieser nicht gemäß § 56 Z 1 oder Z 3 zur Diplomarbeit gewählt wurde, oder
-- 2. den Pflichtgegenstand „Tagungs- und Kongressmanagement“, sofern dieser nicht gemäß § 56 Z 2 oder Z 3 zur Diplomarbeit gewählt wurde.
+- 3. eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 4 Z 1 oder 2 oder mit der Bezeichnung gemäß Abs. 4 Z 3 bis 5).
+(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Kultur- und Eventmanagement“ oder
+- 2. den Pflichtgegenstand „Tagungs-, Seminar- und Kongressmanagement“, sofern dieser im Ausmaß von mindestens fünf Wochenstunden unterrichtet wurde, oder
+- 3. den Pflichtgegenstand „Globalwirtschaft, Wirtschaftsgeografie und Volkswirtschaft“ oder
+- 4. einen Pflichtgegenstand gemäß Z 1, 2 oder 3 oder einen im Cluster „Wirtschaft“ oder „Kultur-, Kongress-, Eventmanagement“ schulautonom eingeführten Pflichtgegenstand in Kombination mit einem zweiten Pflichtgegenstand, ausgenommen der Pflichtgegenstand „Bewegung und Sport“.
 (3) Das Prüfungsgebiet „Berufsbezogene Kommunikation in der Fremdsprache (mit Bezeichnung der Fremdsprache)“ gemäß Abs. 1 Z 2 lit. b umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Teilbereich „Berufsbezogene Kommunikation“ des Pflichtgegenstandes
 - 1. „Englisch“ oder
 - 2. „Zweite lebende Fremdsprache“ oder
 - 3. „Dritte lebende Fremdsprache“,
 wobei die zur Klausurarbeit gemäß § 57 Abs. 1 Z 2 lit. a oder zur mündlichen Prüfung gemäß Abs. 1 Z 1 gewählte Fremdsprache ausgenommen ist.
-(4) Das Prüfungsgebiet „Wahlfach“ gemäß Abs. 1 Z 3 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. einen mindestens vier Wochenstunden unterrichteten und nicht bereits gemäß § 57 zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung oder gemäß Abs. 1 Z 2 lit. a zum „Schwerpunktfach Fachkolloquium“ gewählten Pflichtgegenstand des Stammbereiches, ausgenommen die Pflichtgegenstände „Betriebs- und Volkswirtschaft“, „Food Beverage Cateringmanagement“ sowie „Bewegung und Sport“, oder
-- 2. zwei insgesamt mindestens vier Wochenstunden unterrichtete und nicht bereits gemäß § 57 zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung oder gemäß Abs. 1 Z 2 lit. a zum „Schwerpunktfach Fachkolloquium“ gewählte Pflichtgegenstände des Stammbereiches, ausgenommen die Pflichtgegenstände „Betriebs- und Volkswirtschaft“, „Food Beverage Cateringmanagement“ sowie „Bewegung und Sport“.
-(5) Das Prüfungsgebiet „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 1 Z 3 lit. b umfasst die Pflichtgegenstände „Englisch“ und „Zweite lebende Fremdsprache“.
-(6) Das Prüfungsgebiet „Kultur und gesellschaftliche Reflexion“ gemäß Abs. 1 Z 3 lit. c umfasst die Bereiche „Literatur und Kultur“, „Medien und Wirtschaft“ sowie „Gesellschaft und Politik“ des Pflichtgegenstandes „Deutsch“.
-(7) Für die Kombination von Pflichtgegenständen gemäß Abs. 4 Z 2 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
+(4) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. einen im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand, ausgenommen die bereits gemäß § 57 zur Klausurprüfung oder gemäß Abs. 1 Z 1 und 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Food, Beverage und Cateringmanagement“ und „Bewegung und Sport“, oder
+- 2. zwei im Ausmaß von insgesamt mindestens vier Wochenstunden unterrichtete Pflichtgegenstände, ausgenommen die bereits gemäß § 57 zur Klausurprüfung oder gemäß Abs. 1 Z 1 und 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Food, Beverage und Cateringmanagement“ und „Bewegung und Sport“, oder
+- 3. „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ oder
+- 4. „Kultur und gesellschaftliche Reflexion“ oder
+- 5. „Politische Bildung und Recht“.
+(5) Das Prüfungsgebiet „Wahlfach Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 4 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten die Pflichtgegenstände
+- 1. „Englisch“ und „Zweite lebende Fremdsprache“ oder
+- 2. „Englisch“ und „Dritte lebende Fremdsprache“.
+(6) Das Prüfungsgebiet „Wahlfach Kultur und gesellschaftliche Reflexion“ gemäß Abs. 4 Z 4 umfasst die Bereiche „Zuhören und Sprechen“ und „Reflexion“ des Pflichtgegenstandes „Deutsch“.
+(7) Das Prüfungsgebiet „Wahlfach Politische Bildung und Recht“ gemäß Abs. 4 Z 5 umfasst die Bereiche „Entwicklung des modernen Staates“, „Grundlagen und Aufgaben des Staates“, „Moderne Demokratie am Beispiel Österreich“, „Österreichische Verfassung“ und „Europäische Union“ des Pflichtgegenstandes „Geschichte und Politische Bildung“ und den Pflichtgegenstand „Recht“.
+(8) Für die Kombination von Pflichtgegenständen gemäß Abs. 2 Z 4 und Abs. 4 Z 2 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40171695","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 59","id":"NOR40207364","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **12. Unterabschnitt**
-**Reife- und Diplomprüfung an der Höheren Lehranstalt für wirtschaftliche Berufe (Ausbildungszweig „Umwelt und Wirtschaft“)**
+**Reife- und Diplomprüfung an der Höheren Lehranstalt für wirtschaftliche Berufe (Fachrichtung „Umwelt und Wirtschaft“)**
 **Diplomarbeit**
-§ 59. Das Prüfungsgebiet „Diplomarbeit“ umfasst einen Pflichtgegenstand des Stammbereiches, ausgenommen den Pflichtgegenstand „Bewegung und Sport“, und nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen der nachstehend genannten, jeweils mindestens vier Wochenstunden unterrichteten Pflichtgegenstände:
-- 1. „Betriebs- und Volkswirtschaft, Qualitäts- und Umweltmanagement“ oder
+§ 59. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen Pflichtgegenstand, ausgenommen der Pflichtgegenstand „Bewegung und Sport“, und den Pflichtgegenstand
+- 1. „Betriebswirtschaft und Umweltmanagement“ oder
 - 2. „Angewandte Biologie und ökologische Umweltanalytik“ oder
 - 3. „Angewandte Chemie und chemische Umweltanalytik“ oder
-- 4. „Angewandte Physik, physikalische Umweltanalytik, Mess- und Regeltechnik“ oder
-- 5. „Umwelttechnologien und Innovation“ oder
+- 4. „Angewandte Physik und physikalische Umweltanalytik, Mess- und Regeltechnik“ oder
+- 5. „Umwelttechnologie und Innovation“ oder
 - 6. „Lebensraumgestaltung und Raumplanung“.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40171696","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 60","id":"NOR40207365","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Klausurprüfung**
 § 60. (1) Die Klausurprüfung umfasst
@@ -782,65 +998,84 @@ wobei die zur Klausurarbeit gemäß § 57 Abs. 1 Z 2 lit. a oder zur mündlichen
   - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 oder
   - c) „Angewandte Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
 (2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst den Pflichtgegenstand „Englisch“.
-(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Rechnungswesen und Controlling“ und die Lehrstoffbereiche „Kaufvertrag“, „Unternehmensführung inkl. Personalentwicklung“, „Rechtsformen der Unternehmung“, „Kreditinstitute“, „Wertpapiere“, „Investition und Finanzierung“, „Marketing“ und „Außenhandel“ des Pflichtgegenstandes „Betriebs- und Volkswirtschaft, Qualitäts- und Umweltmanagement“.
+(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Rechnungswesen und Ökocontrolling“ und die betriebswirtschaftlichen Lehrstoffbereiche des Pflichtgegenstandes „Betriebswirtschaft und Umweltmanagement“.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40171697","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 61","id":"NOR40207366","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Mündliche Prüfung**
 § 61. (1) Die mündliche Prüfung umfasst
 - 1. wenn gemäß § 60 Abs. 1 Z 2 zwei Klausurarbeiten gewählt wurden, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 60 Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
-- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium“ (mit einem auf die Pflichtgegenstände gemäß Abs. 2 hinweisenden Zusatz) und
-- 3. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
-  - a) „Wahlfach“ (mit einem auf den Pflichtgegenstand oder die Pflichtgegenstände gemäß Abs. 3 hinweisenden Zusatz) oder
-  - b) „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ oder
-  - c) „Kultur und gesellschaftliche Reflexion“.
-(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen mindestens vier Wochenstunden unterrichteten und nicht bereits gemäß § 60 zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung gewählten Pflichtgegenstand des Stammbereiches, ausgenommen der Pflichtgegenstand „Bewegung und Sport“, und den Pflichtgegenstand
-- 1. „Angewandte Biologie und ökologische Umweltanalytik“ oder
-- 2. „Angewandte Chemie und chemische Umweltanalytik“ oder
-- 3. „Angewandte Physik, physikalische Umweltanalytik, Mess- und Regeltechnik“ oder
-- 4. „Umwelttechnologien und Innovation“ oder
-- 5. „Lebensraumgestaltung und Raumplanung“.
-(3) Das Prüfungsgebiet „Wahlfach“ gemäß Abs. 1 Z 3 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. einen mindestens vier Wochenstunden unterrichteten und nicht bereits gemäß § 60 zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung oder gemäß Abs. 1 Z 2 im Rahmen des Prüfungsgebietes „Schwerpunktfach Fachkolloquium“ gewählten Pflichtgegenstand des Stammbereiches, ausgenommen der Pflichtgegenstand „Bewegung und Sport“, oder
-- 2. zwei insgesamt mindestens vier Wochenstunden unterrichtete und nicht bereits gemäß § 60 zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung oder gemäß Abs. 1 Z 2 zum „Schwerpunktfach Fachkolloquium“ gewählte Pflichtgegenstände des Stammbereiches, ausgenommen der Pflichtgegenstand „Bewegung und Sport“.
-(4) Das Prüfungsgebiet „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 1 Z 3 lit. b umfasst die Pflichtgegenstände „Englisch“ und „Zweite lebende Fremdsprache“.
-(5) Das Prüfungsgebiet „Kultur und gesellschaftliche Reflexion“ gemäß Abs. 1 Z 3 lit. c umfasst die Bereiche „Literatur und Kultur“, „Medien und Wirtschaft“ sowie „Gesellschaft und Politik“ des Pflichtgegenstandes „Deutsch“.
-(6) Für die Kombination von Pflichtgegenständen gemäß Abs. 2 und Abs. 3 Z 2 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 2) und
+- 3. eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 3 Z 1 oder 2 oder mit der Bezeichnung gemäß Abs. 3 Z 3 bis 5).
+(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Angewandte Biologie und ökologische Umweltanalytik“ oder
+- 2. den Pflichtgegenstand „Angewandte Chemie und chemische Umweltanalytik“ oder
+- 3. den Pflichtgegenstand „Angewandte Physik und physikalische Umweltanalytik, Mess- und Regeltechnik“ oder
+- 4. einen Pflichtgegenstand, ausgenommen die bereits gemäß § 60 zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie der Pflichtgegenstand „Bewegung und Sport“, und den Pflichtgegenstand
+  - a) „Betriebswirtschaft und Umweltmanagement“, wobei die betriebswirtschaftlichen Lehrstoffbereiche ausgenommen sind, oder
+  - b) „Angewandte Biologie und ökologische Umweltanalytik“ oder
+  - c) „Angewandte Chemie und chemische Umweltanalytik“ oder
+  - d) „Angewandte Physik und physikalische Umweltanalytik, Mess- und Regeltechnik“ oder
+  - e) „Umwelttechnologie und Innovation“ oder
+  - f) „Lebensraumgestaltung und Raumplanung“.
+(3) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. einen im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand, ausgenommen die bereits gemäß § 60 zur Klausurprüfung oder gemäß Abs. 1 Z 1 und 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Betriebswirtschaft und Umweltmanagement“ und „Bewegung und Sport“, oder
+- 2. zwei im Ausmaß von insgesamt mindestens vier Wochenstunden unterrichtete Pflichtgegenstände, ausgenommen die bereits gemäß § 60 zur Klausurprüfung oder gemäß Abs. 1 Z 1 und 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Betriebswirtschaft und Umweltmanagement“ und „Bewegung und Sport“, oder
+- 3. „Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ oder
+- 4. „Kultur und gesellschaftliche Reflexion“ oder
+- 5. „Politische Bildung und Recht“..
+(4) Das Prüfungsgebiet „Wahlfach Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 3 Z 3 umfasst die Pflichtgegenstände „Englisch“ und „Zweite lebende Fremdsprache“.
+(5) Das Prüfungsgebiet „Wahlfach Kultur und gesellschaftliche Reflexion“ gemäß Abs. 3 Z 4 umfasst die Bereiche „Zuhören und Sprechen“ und „Reflexion“ des Pflichtgegenstandes „Deutsch“.
+(6) Das Prüfungsgebiet „Wahlfach Politische Bildung und Recht“ gemäß Abs. 3 Z 5 umfasst die Bereiche „Entwicklung des modernen Staates“, „Grundlagen und Aufgaben des Staates“, „Moderne Demokratie am Beispiel Österreich“, „Österreichische Verfassung“ und „Europäische Union“ des Pflichtgegenstandes „Geschichte und Politische Bildung“ und den Pflichtgegenstand „Recht und Umweltrecht“.
+(7) Für die Kombination von Pflichtgegenständen gemäß Abs. 2 Z 4 und Abs. 3 Z 2 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40171698","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 62","id":"NOR40207367","since":"2018-09-01"} -->
 
 **13. Unterabschnitt**
-**Abschlussprüfung an der Fachschule für wirtschaftliche Berufe**
+**Abschlussprüfung an der dreijährigen Fachschule für wirtschaftliche Berufe**
+**(einschließlich der dreijährigen Fachschule für Hörbeeinträchtigte)**
 **Abschlussarbeit**
-§ 62. Das Prüfungsgebiet „Abschlussarbeit“ umfasst den besuchten Ausbildungsschwerpunkt.
+§ 62. Das Prüfungsgebiet „Abschlussarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. die Pflichtgegenstände „Naturwissenschaften“ und „Ernährung“ oder
+- 2. den Pflichtgegenstand „Volkswirtschaft und Wirtschaftsgeografie“ oder
+- 3. den Pflichtgegenstand „Betriebswirtschaft“ oder
+- 4. den Pflichtgegenstand „Wirtschaftswerkstatt“ oder
+- 5. einen schulautonom eingeführten Pflichtgegenstand oder
+- 6. das Pflichtpraktikum.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40171699","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 63","id":"NOR40207368","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Klausurprüfung**
 § 63. (1) Die Klausurprüfung umfasst
-- 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ (180 Minuten, schriftlich) und
-- 2. eine Klausurarbeit im Prüfungsgebiet „Rechnungswesen“ (180 Minuten, schriftlich) und
-- 3. eine Klausurarbeit im Prüfungsgebiet „Küche“ (300 Minuten einschließlich Arbeitsplanung und Vorarbeiten, praktisch) und
-- 4. eine Klausurarbeit im Prüfungsgebiet „Service“ (210 Minuten einschließlich Vorbereitungszeit, praktisch).
-(2) Das Prüfungsgebiet „Küche“ gemäß Abs. 1 Z 3 umfasst
-- 1. den Teilbereich „Küche“ des Pflichtgegenstandes „Küche und Service“ und
-- 2. den Teilbereich „Arbeitsorganisation (Arbeitsplanung, Zeitmanagement)“ des Pflichtgegenstandes „Betriebsorganisation“.
-(3) Das Prüfungsgebiet „Service“ gemäß Abs. 1 Z 4 umfasst die Teilbereiche „Service“ und „Getränke“ des Pflichtgegenstandes „Küche und Service“.
+- 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ (180 Minuten, schriftlich),
+- 2. eine Klausurarbeit im Prüfungsgebiet „Rechnungswesen und wirtschaftliches Rechnen“ (180 Minuten, schriftlich),
+- 3. eine Klausurarbeit im Prüfungsgebiet „Küchenmanagement“ (300 Minuten einschließlich Arbeitsplanung und Vorarbeiten, praktisch) und
+- 4. eine Klausurarbeit im Prüfungsgebiet „Restaurantmanagement“ (210 Minuten einschließlich Vorarbeiten, praktisch).
+(2) Das Prüfungsgebiet „Küchenmanagement“ gemäß Abs. 1 Z 3 umfasst
+- 1. den Teilbereich „Küche“ des Pflichtgegenstandes „Küchen- und Restaurantmanagement“ bzw. des Pflichtgegenstandes „Küche“ an der Fachschule für Hörbeeinträchtigte und
+- 2. die Teilbereiche „Arbeitsorganisation (Arbeitsplanung, Zeitmanagement)“, „Ergonomie“ und „Hygienemanagement“ des Pflichtgegenstandes „Betriebsorganisation (mit Übungen)“.
+(3) Das Prüfungsgebiet „Restaurantmanagement“ gemäß Abs. 1 Z 4 umfasst
+- 1. den Teilbereich „Restaurant“ des Pflichtgegenstandes „Küchen- und Restaurantmanagement“ und
+- 2. den Teilbereich „Gast und Gastlichkeit“ des Pflichtgegenstandes „Betriebsorganisation (mit Übungen)“.
+(4) An der Fachschule für Hörbeeinträchtigte entfällt die Klausurarbeit gemäß Abs. 1 Z 4.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40171700","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 64","id":"NOR40207369","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Mündliche Prüfung**
 § 64. (1) Die mündliche Prüfung umfasst
-- 1. eine mündliche Teilprüfung im Prüfungsgebiet „Englisch“ und
-- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Fachkolloquium“ (mit einem auf den Pflichtgegenstand gemäß Abs. 2 hinweisenden Zusatz).
-(2) Das Prüfungsgebiet „Fachkolloquium“ gemäß Abs. 1 Z 2 umfasst den besuchten Ausbildungsschwerpunkt.
+- 1. eine mündliche Teilprüfung im Prüfungsgebiet „Englisch“ bzw. an der Fachschule für Hörbeeinträchtigte nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet „Englisch“ oder „Österreichische Gebärdensprache“ und
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Fachkolloquium…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 2).
+(2) Das Prüfungsgebiet „Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. einen mindestens vier Wochenstunden unterrichteten Pflichtgegenstand aus dem Cluster „Wirtschaftliche Grundlagen und Zusammenhänge“, ausgenommen der Pflichtgegenstand „Rechnungswesen und wirtschaftliches Rechnen“, oder
+- 2. den Pflichtgegenstand „Ernährung“, sofern dieser im Ausmaß von mindestens vier Wochenstunden unterrichtet wurde, oder
+- 3. die Pflichtgegenstände „Ernährung“ und „Naturwissenschaften“, wobei beim Pflichtgegenstand „Naturwissenschaften“ die Lehrstoffbereiche „(Ver)bindung schafft Neues“ (inklusive Modellbildung), „Gesundheit und Hygiene, Prophylaxe“, „Überblick über die Organsysteme“ und „Energie und Umwelt“ umfasst sind.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40171701","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 65","id":"NOR40207370","since":"2018-09-01"} -->
 
 **14. Unterabschnitt**
 **Abschlussprüfung an der Fachschule für Sozialberufe**
@@ -849,8 +1084,8 @@ wobei die zur Klausurarbeit gemäß § 57 Abs. 1 Z 2 lit. a oder zur mündlichen
 - 1. „Psychologie und Pädagogik“ oder
 - 2. „Soziale Handlungsfelder“ oder
 - 3. „Somatologie und Pathologie“ oder
-- 4. „Pflege, Hygiene und Erste Hilfe“ oder
-- 5. „Pflichtpraxis“.
+- 4. Einführung in Pflege, Hygiene und Erste Hilfe“ oder
+- 5. „Fachpraxis während des Unterrichtsjahres“.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40171702","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
@@ -861,30 +1096,25 @@ wobei die zur Klausurarbeit gemäß § 57 Abs. 1 Z 2 lit. a oder zur mündlichen
 - 2. eine Klausurarbeit im Prüfungsgebiet „Betriebswirtschaft und Rechnungswesen“ (180 Minuten, schriftlich).
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40171703","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 67","id":"NOR40207371","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Mündliche Prüfung**
 § 67. (1) Die mündliche Prüfung umfasst
 - 1. eine mündliche Teilprüfung im Prüfungsgebiet „Englisch“ und
-- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Fachkolloquium“ (mit einem auf die Pflichtgegenstände gemäß Abs. 2 hinweisenden Zusatz).
-(2) Das Prüfungsgebiet „Fachkolloquium“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. die Pflichtgegenstände „Psychologie und Pädagogik“ und „Pflichtpraxis“ oder
-- 2. die Pflichtgegenstände „Soziale Handlungsfelder“ und „Pflichtpraxis“ oder
-- 3. die Pflichtgegenstände „Pflege, Hygiene und Erste Hilfe“ und „Pflichtpraxis“ oder
-- 4. eine Kombination der Pflichtgegenstände gemäß Z 1, 2 oder 3 mit einem der folgenden Pflichtgegenstände:
-  - a) „Bildnerische Erziehung und kreatives Gestalten“ oder
-  - b) „Musikalisch-rhythmische Erziehung“ oder
-  - c) „Somatologie und Pathologie“ oder
-  - d) „Reflexion und Dokumentation“ oder
-  - e) „Politische Bildung und Recht“ oder
-  - f) „Ernährung und Diät“ oder
-  - g) „Seminare“.
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Fachkolloquium…“ (mit Bezeichnung der Pflichtgegenstände gemäß Abs. 2).
+(2) Das Prüfungsgebiet „Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. die Pflichtgegenstände „Psychologie und Pädagogik“ und „Fachpraxis während des Unterrichtsjahres“ oder
+- 2. die Pflichtgegenstände „Soziale Handlungsfelder“ und „Fachpraxis während des Unterrichtsjahres“ oder
+- 3. die Pflichtgegenstände „Somatologie und Pathologie“ und „Fachpraxis während des Unterrichtsjahres“ oder
+- 4. die Pflichtgegenstände „Einführung in Pflege, Hygiene und Erste Hilfe“ und „Fachpraxis während des Unterrichtsjahres“ oder
+- 5. eine Kombination der Pflichtgegenstände gemäß Z 1, 2, 3 oder 4 mit einem dritten Pflichtgegenstand.
+(3) Für die Kombination von Pflichtgegenständen gemäß Abs. 2 Z 5 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40171711","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 68","id":"NOR40207372","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
-**15. Unterabschnitt**
-**Reife- und Diplomprüfung an der Handelsakademie (einschließlich des Aufbaulehrganges)**
+**15. Unterabschnitt Reife- und Diplomprüfung an der Handelsakademie**
+**(einschließlich des Aufbaulehrganges; ausgenommen die Handelsakademie Digital Business)**
 **Diplomarbeit**
 § 68. (1) Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
 - 1. einen oder mehrere Pflichtgegenstände des Clusters „Entrepreneurship – Wirtschaft und Management“ oder
@@ -948,6 +1178,61 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
 (9) Das Prüfungsgebiet „Seminar (mit Bezeichnung des Seminars)“ gemäß Abs. 1 Z 3 lit. l umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten ein mindestens vier Wochenstunden, beim Fremdsprachenseminar jedoch ein mindestens sechs Wochenstunden unterrichtetes Seminar.
 (10) Das Prüfungsgebiet „Freigegenstand (mit Bezeichnung des Freigegenstandes)“ gemäß Abs. 1 Z 3 lit. m umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen mindestens vier Wochenstunden, im Freigegenstand „Lebende Fremdsprache“ jedoch einen mindestens sechs Wochenstunden unterrichteten Freigegenstand.
 
+## § 70a
+<!-- {"label":"§ 70a","id":"NOR40207398","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+
+**15a. Unterabschnitt Reife- und Diplomprüfung an der Handelsakademie Digital Business**
+**Diplomarbeit**
+§ 70a. (1) Das Prüfungsgebiet „Diplomarbeit“ umfasst einen oder mehrere Pflichtgegenstände des „Erweiterungsbereichs – Digital Business“.
+(2) Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten kann das Prüfungsgebiet „Diplomarbeit“ zusätzlich einen Pflichtgegenstand des Stammbereiches (ausgenommen den Pflichtgegenstand „Bewegung und Sport“) umfassen.
+
+## § 70b
+<!-- {"label":"§ 70b","id":"NOR40207399","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+
+**Klausurprüfung**
+§ 70b. (1) Die Klausurprüfung umfasst
+- 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1 und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten eine oder zwei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 und
+- 3. eine Klausurarbeit im Prüfungsgebiet „Betriebswirtschaftliche Fachklausur“ (360 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a. umfasst den Pflichtgegenstand „Englisch einschließlich Wirtschaftssprache“.
+(3) Das Prüfungsgebiet „Angewandte Mathematik“ gemäß Abs. 1 Z 2 lit. b. umfasst den Pflichtgegenstand „Mathematik und angewandte Mathematik“.
+(4) Das Prüfungsgebiet „Betriebswirtschaftliche Fachklausur“ gemäß Abs. 1 Z 3 umfasst
+- 1. den Pflichtgegenstand „Betriebswirtschaft“ und
+- 2. den Pflichtgegenstand „Unternehmensrechnung“ und
+- 3. die Teilbereiche „E-Business-Center (Übungsfirma)“ und „Case Studies“ des Pflichtgegenstandes „E-Business und E-Business-Center (Übungsfirma), Case Studies“.
+
+## § 70c
+<!-- {"label":"§ 70c","id":"NOR40207400","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+
+**Mündliche Prüfung**
+§ 70c. (1) Die mündliche Prüfung umfasst
+- 1. wenn gemäß § 70b Abs. 1 Z 2 nur eine Klausurarbeit gewählt wurde, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 70b Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde,
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach: Informationstechnisches Kolloquium vertiefend aus …“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände des Erweiterungsbereiches – Digital Business, ausgenommen der Pflichtgegenstand „E-Business und E-Business-Center (Übungsfirma), Case Studies“) und
+- 3. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
+  - a) „Religion“ oder
+  - b) „Kultur“ oder
+  - c) „Geschichte und Internationale Wirtschafts- und Kulturräume“ oder
+  - d) „Geografie und Internationale Wirtschafs- und Kulturräume“ oder
+  - e) „Naturwissenschaften“ oder
+  - f) „Wirtschaftsrecht und E-Businessrecht“ oder
+  - g) „Volkswirtschaft“ oder
+  - h) jene Pflichtgegenstände des Erweiterungsbereiches – Digital Business (ausgenommen der Pflichtgegenstand „E-Business und E-Business-Center (Übungsfirma), Case Studies“), die nicht Teil des Prüfungsfaches „Informationstechnisches Kolloquium vertiefend aus …“ sind oder
+  - i) „Wirtschaftsinformatik“ oder
+  - j) „Seminar (mit Bezeichnung des Seminars)“ oder
+  - k) „Freigegenstand (mit Bezeichnung des Freigegenstandes)“.
+(2) Das Prüfungsgebiet „Schwerpunktfach: Informationstechnisches Kolloquium vertiefend aus …“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände des Erweiterungsbereiches – Digital Business gemäß Abs. 1 Z 2 umfasst
+- 1. bis zu zwei Pflichtgegenstände des Erweiterungsbereiches – Digital Business nach Wahl der Schule: „Betriebssysteme und Netzwerkmanagement“, „Internet, Multimedia und Contentmanagement“, „Angewandte Programmierung“ oder den Teilbereich „Softwareentwicklung“ des Pflichtgegenstandes „Softwareentwicklung und Projektmanagement“ und
+- 2. den Pflichtgegenstand „Betriebswirtschaft“.
+(3) Das Prüfungsgebiet „Kultur“ gemäß Abs. 1 Z 3 lit. b umfasst den Teilbereich „Reflexion über gesellschaftliche Realität“ des Pflichtgegenstandes „Deutsch“.
+(4) Das Prüfungsgebiet „Geschichte und Internationale Wirtschaftsräume“ gemäß Abs. 1 Z 3 lit. c umfasst die Pflichtgegenstände „Politische Bildung und Geschichte (Wirtschafts- und Sozialgeschichte)“ und „Internationale Wirtschafts- und Kulturräume“.
+(5) Das Prüfungsgebiet „Geografie und Internationale Wirtschafts- und Kulturräume“ gemäß Abs. 1 Z 3 lit. d umfasst die Pflichtgegenstände „Geografie (Wirtschaftsgeografie)“ und „Internationale Wirtschafts- und Kulturräume“.
+(6) Das Prüfungsgebiet „Wirtschaftsrecht und E-Businessrecht“ gemäß Abs. 1 Z 3 lit. f umfasst den Pflichtgegenstand „Recht“.
+(7) Das Prüfungsgebiet „Wirtschaftsinformatik“ gemäß Abs. 1 Z 3 lit. j umfasst den Pflichtgegenstand „Wirtschaftsinformatik und Datenbanksysteme“.
+(8) Das Prüfungsgebiet „Seminar (mit Bezeichnung des Seminars)“ gemäß Abs. 1 Z 3 lit. j umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten ein mindestens vier Wochenstunden, beim Fremdsprachenseminar jedoch ein mindestens sechs Wochenstunden unterrichtetes Seminar.
+(9) Das Prüfungsgebiet „Freigegenstand (mit Bezeichnung des Freigegenstandes)“ gemäß Abs. 1 Z 3 lit. k umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen mindestens vier Wochenstunden, im Freigegenstand.
+
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40171714","since":"2015-06-23"} -->
 
@@ -975,194 +1260,140 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
 (2) Das Prüfungsgebiet „Betriebswirtschaftliches Kolloquium“ gemäß Abs. 1 Z 1 umfasst den Pflichtgegenstand „Betriebswirtschaft, Wirtschaftliches Rechnen, Rechnungswesen“ und den Pflichtgegenstand „Betriebswirtschaftliche Übungen einschließlich Übungsfirma, Projektmanagement und Projektarbeit“, ausgenommen die Teilbereiche „Übungsfirma“ und „Projektarbeit“.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40190861","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
+<!-- {"label":"§ 74","id":"NOR40207373","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
-**17. Unterabschnitt**
-**Reife- und Diplomprüfung an der Bildungsanstalt für Elementarpädagogik**
-§ 74. (1) Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen oder zwei Pflichtgegenstände oder Freigegenstände des Freigegenstandsbereiches „Früherziehung“, wobei mindestens ein Unterrichtsgegenstand einem Prüfungsgebiet der mündlichen Prüfung gemäß § 76 Abs. 1 Z 2, 3 oder 4 zugeordnet sein muss.
-(2) Für die Kombination von Unterrichtsgegenständen gemäß Abs. 1 hat die Schulleiterin oder der Schulleiter spätestens zu Beginn des Sommersemesters der vorletzten Schulstufe geeignete Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
+**Diplomarbeit**
+§ 74. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen oder zwei Pflichtgegenstände oder den Freigegenstand „Volksgruppensprache“.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40171718","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 75","id":"NOR40207374","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Klausurprüfung**
 § 75. (1) Die Klausurprüfung umfasst
 - 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1 und
-- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-  - a) zwei Klausurarbeiten in den Prüfungsgebieten
-    - aa) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 und
-    - bb) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 und
-eine Klausurarbeit im Prüfungsgebiet
-    - cc) „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ oder
-    - dd) „Didaktik“ oder
-  - b) eine Klausurarbeit im Prüfungsgebiet
-    - aa) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
-    - bb) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 und
-eine Klausurarbeit im Prüfungsgebiet
-    - cc) „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ oder
-    - dd) „Didaktik“ oder
-  - c) zwei Klausurarbeiten in den Prüfungsgebieten
-    - aa) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 und
-    - bb) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3.
-(2) Das Prüfungsgebiet „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ gemäß Abs. 1 Z 2 darf nur gewählt werden, wenn der vom Prüfungsgebiet umfasste Pflichtgegenstand nicht bereits gemäß § 74 zur Diplomarbeit gewählt wurde.
-(3) Das Prüfungsgebiet „Didaktik“ gemäß Abs. 1 Z 2 darf nur gewählt werden, wenn der vom Prüfungsgebiet umfasste Pflichtgegenstand nicht bereits gemäß § 74 zur Diplomarbeit gewählt wurde.
-(4) Die Wahl der Prüfungsgebiete gemäß Abs. 1 Z 2 lit. c ist nur dann zulässig, wenn zumindest ein einem Prüfungsgebiet gemäß § 76 Abs. 1 Z 2 korrespondierender Pflichtgegenstand gemäß § 74 zur Diplomarbeit gewählt wurde.
+- 2. eine Klausurarbeit im Prüfungsgebiet „Fachtheorie…“ (mit Bezeichnung des Pflichtgegenstandes gemäß Abs. 3) (300 Minuten, schriftlich) und
+- 3. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten eine oder zwei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3.
+(2) Das Prüfungsgebiet „Deutsch“ gemäß Abs. 1 Z 1 umfasst den Pflichtgegenstand „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur)“, ausgenommen Sprecherziehung, Kinder- und Jugendliteratur.
+(3) Das Prüfungsgebiet „Fachtheorie…“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Pflichtgegenstand „Pädagogik (einschließlich Psychologie, Philosophie)“ oder „Didaktik“.
+(4) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 3 lit. a umfasst den Pflichtgegenstand „Englisch“.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40171719","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 76","id":"NOR40207375","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Mündliche Prüfung**
 § 76. (1) Die mündliche Prüfung umfasst
-- 1. im Fall des § 75 Abs. 1 Z 2 lit. b eine mündliche Teilprüfung in demjenigen Prüfungsgebiet gemäß § 75 Abs. 1 Z 2 lit. b sublit. aa oder bb, in dem im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
-- 2. nach Maßgabe des Abs. 2 eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
-  - a) „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ oder
-  - b) „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ und „Heil- und Sonderpädagogik“ oder
-  - c) „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ und „Pädagogik der Früherziehung“ (Teilbereich des Freigegenstandes „Pädagogik und Didaktik der Früherziehung“), wenn der Freigegenstandsbereich „Früherziehung“ besucht wurde, oder
-  - d) „Didaktik“ oder
-  - e) „Didaktik“ und „Heil- und Sonderpädagogik“ oder
-  - f) „Didaktik“ und „Seminar: Organisation, Management und Recht“ oder
-  - g) „Didaktik“ und „Didaktik der Früherziehung“ (eigener Freigegenstand und Teilbereich des Freigegenstandes „Pädagogik und Didaktik der Früherziehung“), wenn der Freigegenstandsbereich „Früherziehung“ besucht wurde, und
-- 3. nach Maßgabe der Abs. 3 und 5 eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet „Wahlfach“ (mit einem auf das gewählte, mindestens vier Wochenstunden besuchte Fach hinweisenden Zusatz)
-  - a) im geisteswissenschaftlichen Prüfungsbereich in den Fächern
-    - aa) „Religion“ oder
-    - bb) „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur)“ oder
-    - cc) „Lebende Fremdsprache“, sofern nicht gemäß Abs. 1 Z 1 als mündliche Teilprüfung festgelegt, oder
-    - dd) „Geschichte und Sozialkunde, Politische Bildung“ oder
-  - b) im naturwissenschaftlichen Prüfungsbereich in den Fächern
-    - aa) „Geographie und Wirtschaftskunde“ oder
-    - bb) „Angewandte Mathematik“, sofern nicht gemäß Abs. 1 Z 1 als mündliche Teilprüfung festgelegt, oder
-    - cc) „Physik“ oder
-    - dd) „Chemie“ oder
-    - ee) „Biologie und Umweltkunde (einschließlich Gesundheit und Ernährung)“ oder
-  - c) in einem schulautonomen Unterrichtsgegenstand, der zumindest bis einschließlich zur vorletzten Schulstufe besucht wurde und
-- 4. nach Maßgabe der Abs. 4 und 5 eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet „Berufsspezifisches Prüfungsgebiet“ (mit einem auf den oder die gewählten, mindestens vier Wochenstunden besuchten Pflichtgegenstand bzw. Pflichtgegenstände hinweisenden Zusatz)
-  - a) im musikalischen Prüfungsbereich in den Fächern
-    - aa) „Musikerziehung“ oder
-    - bb) „Musikerziehung“ und „Instrumentalmusik“ oder
-    - cc) „Musikerziehung“ und „Rhythmisch-musikalische Erziehung“ oder
-    - dd) „Rhythmisch-musikalische Erziehung“ oder
-    - ee) „Rhythmisch-musikalische Erziehung“ und „Instrumentalmusik“ oder
-  - b) im künstlerisch-kreativen Prüfungsbereich im Fach „Seminar Bildnerische Erziehung, Werkerziehung und Textiles Gestalten“ unter Berücksichtigung des gewählten Schwerpunkts in
-    - aa) „Bildnerische Erziehung“ oder
-    - bb) „Werkerziehung“ oder
-    - cc) „Textiles Gestalten“ oder
-  - c) im bewegungserziehlichen Prüfungsbereich in den Fächern
-    - aa) „Bewegungserziehung“ (Teilbereich des Pflichtgegenstandes „Bewegungserziehung; Bewegung und Sport“) oder
-    - bb) „Bewegungserziehung“ (Teilbereich „Bewegungserziehung“ des Pflichtgegenstandes „Bewegungserziehung; Bewegung und Sport“) und „Rhythmisch-musikalische Erziehung“.
-(2) Die in Abs. 1 Z 2 vorgesehene Wahl des Prüfungsgebietes durch die Prüfungskandidatin oder den Prüfungskandidaten bezieht sich auf die Prüfungsgebiete innerhalb der Gruppen von Prüfungsgebieten gemäß Abs. 1 Z 2 lit. a, b und c bzw. Abs. 1 Z 2 lit. d, e, f und g. Die mündliche Teilprüfung gemäß Abs. 1 Z 2 ist aus derjenigen Gruppe von Prüfungsgebieten abzulegen, hinsichtlich derer nicht bereits
-- 1. das Prüfungsgebiet „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ bzw. „Didaktik“ gemäß § 75 Abs. 1 Z 2 zur Klausurprüfung gewählt wurde oder
-- 2. der korrespondierende Pflichtgegenstand „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ bzw. „Didaktik“ gemäß § 74 zur Diplomarbeit gewählt wurde.
-Wurden der Pflichtgegenstand „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ bzw. „Didaktik“ gemäß § 74 zur Diplomarbeit gewählt und wurde das komplementäre Prüfungsgebiet „Didaktik“ bzw. „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ gemäß § 75 Abs. 1 Z 2 zur Klausurprüfung gewählt, so entfällt die mündliche Teilprüfung gemäß Abs. 1 Z 2.
-(3) Das Prüfungsgebiet „Wahlfach“ gemäß Abs. 1 Z 3 entfällt für Prüfungskandidatinnen und Prüfungskandidaten, die ein Fach oder mehrere Fächer gemäß Abs. 1 Z 3 zur Diplomarbeit gemäß § 74 gewählt haben. Wenn jedoch ein Fach gemäß Z 3 in Kombination mit einem Prüfungsgebiet gemäß Abs. 1 Z 2 korrespondierenden Pflichtgegenstand zur Diplomarbeit gemäß § 74 gewählt wurde, so entfällt nur der Bereich des gewählten Faches gemäß Z 3.
-(4) Das Prüfungsgebiet „Berufsspezifisches Prüfungsgebiet“ gemäß Abs. 1 Z 4 entfällt für Prüfungskandidatinnen und Prüfungskandidaten, die ein Fach oder mehrere Fächer gemäß Abs. 1 Z 4 zur Diplomarbeit gemäß § 74 gewählt haben. Wenn jedoch ein Fach gemäß Z 4 in Kombination mit einem Prüfungsgebiet gemäß Abs. 1 Z 2 korrespondierenden Pflichtgegenstand zur Diplomarbeit gemäß § 74 gewählt wurde, so entfällt nur der Bereich des gewählten Faches gemäß Z 4.
-(5) Wenn aus den beiden Prüfungsgebieten „Wahlfach“ gemäß Abs. 1 Z 3 und „Berufsspezifisches Prüfungsgebiet“ gemäß Abs. 1 Z 4 jeweils ein Fach gemäß § 74 zur Diplomarbeit gewählt wurde, dann entfällt nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten eines der beiden Prüfungsgebiete gemäß Abs. 1 Z 3 und 4. Im verbleibenden Prüfungsgebiet stehen diejenigen Fächer gemäß Abs. 1 Z 3 bzw. Z 4 nicht zur Wahl, aus deren Bereichen (Abs. 1 Z 3 lit. a oder lit. b bzw. Abs. 1 Z 4 lit. a, lit. b oder lit. c) dieses Fach zur Diplomarbeit gewählt wurde.
+- 1. wenn gemäß § 75 Abs. 1 Z 3 nur eine Klausurarbeit gewählt wurde, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 75 Abs. 1 Z 3 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 2 oder 3) und
+- 3. eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach…“ (mit Bezeichnung des Unterrichtsgegenstandes oder der Unterrichtsgegenstände gemäß Abs. 4).
+(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst für Prüfungskandidatinnen und Prüfungskandidaten, die gemäß § 75 Abs. 3 den Pflichtgegenstand „Pädagogik (einschließlich Psychologie, Philosophie)“ gewählt haben, nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Didaktik“ oder
+- 2. die Pflichtgegenstände „Didaktik“ und „Inklusive Pädagogik“ oder
+- 3. die Pflichtgegenstände „Didaktik“ und „Organisation, Management und Recht, wissenschaftliches Arbeiten“.
+(3) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst für Prüfungskandidatinnen und Prüfungskandidaten, die gemäß § 75 Abs. 3 den Pflichtgegenstand „Didaktik“ gewählt haben, nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Pädagogik (einschließlich Psychologie, Philosophie)“ oder
+- 2. die Pflichtgegenstände „Pädagogik (einschließlich Psychologie, Philosophie)“ und „Inklusive Pädagogik“.
+(4) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur)“ oder
+- 2. einen im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand oder den Freigegenstand „Volksgruppensprache“, ausgenommen die bereits gemäß § 75 zur Klausurprüfung oder gemäß Abs. 1 Z 1 und Z 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Praxis“ und „Instrumentalunterricht“, oder
+- 3. den Pflichtgegenstand „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur)“ in Kombination mit einem weiteren Pflichtgegenstand oder dem Freigegenstand „Volksgruppensprache“, ausgenommen die bereits gemäß § 75 zur Klausurprüfung oder gemäß Abs. 1 Z 1 und Z 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie der Pflichtgegenstand „Praxis“, oder
+- 4. zwei im Ausmaß von insgesamt mindestens vier Wochenstunden unterrichtete Pflichtgegenstände einschließlich des Freigegenstandes „Volksgruppensprache“, ausgenommen die bereits gemäß § 75 zur Klausurprüfung oder gemäß Abs. 1 Z 1 und Z 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Praxis“ und „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur)“.
+(5) Wird zum Wahlfach gemäß Abs. 4 der Pflichtgegenstand „Bewegungserziehung; Bewegung und Sport“ gewählt, so ist der Bereich „Bewegung und Sport“ dieses Pflichtgegenstandes vom Prüfungsgebiet nicht umfasst.
+(6) Für die Kombination von Unterrichtsgegenständen gemäß Abs. 4 Z 3 und Z 4 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40190862","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
+<!-- {"label":"§ 77","id":"NOR40207376","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **18. Unterabschnitt**
 **Reife- und Diplomprüfung für Elementarpädagogik (Zusatzausbildung Hortpädagogik) an der Bildungsanstalt für Elementarpädagogik**
 **Diplomarbeit**
-§ 77. § 74 findet mit der Maßgabe Anwendung, dass der Freigegenstandsbereich „Früherziehung“ nicht gewählt werden kann.
+§ 77. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen oder zwei Pflichtgegenstände oder den Freigegenstand „Volksgruppensprache“.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40171721","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 78","id":"NOR40207377","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Klausurprüfung**
-§ 78. § 75 findet Anwendung.
+§ 78. (1) Die Klausurprüfung umfasst
+- 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1 und
+- 2. eine Klausurarbeit im Prüfungsgebiet „Fachtheorie…“ (mit Bezeichnung des Pflichtgegenstandes gemäß Abs. 3) (300 Minuten, schriftlich) und
+- 3. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten eine oder zwei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3.
+(2) Das Prüfungsgebiet „Deutsch“ gemäß Abs. 1 Z 1 umfasst den Pflichtgegenstand „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur)“, ausgenommen Sprecherziehung, Kinder- und Jugendliteratur.
+(3) Das Prüfungsgebiet „Fachtheorie…“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Pflichtgegenstand „Pädagogik (einschließlich Psychologie, Philosophie)“ oder „Didaktik“.
+(4) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 3 lit. a umfasst den Pflichtgegenstand „Englisch“.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40171722","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 79","id":"NOR40207378","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Mündliche Prüfung**
-§ 79. § 76 findet mit der Maßgabe Anwendung, dass
-- 1. die Prüfungsgebiete gemäß § 76 Abs. 1 Z 2 lit. c und f nicht gewählt werden können und
-- 2. zwei weitere mündliche Teilprüfungen in folgenden Prüfungsgebieten der „Zusatzausbildung Hortpädagogik“ abzulegen sind:
-  - a) „Didaktik der Horterziehung“ und
-  - b) nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-    - aa) „Deutsch (Lernhilfe)“ oder
-    - bb) „Lebende Fremdsprache (Lernhilfe)“ oder
-    - cc) „Mathematik (Lernhilfe)“.
+§ 79. (1) Die mündliche Prüfung umfasst
+- 1. wenn gemäß § 78 Abs. 1 Z 3 nur eine Klausurarbeit gewählt wurde, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 78 Abs. 1 Z 3 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 2 oder 3) und
+- 3. eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach…“ (mit Bezeichnung des Unterrichtsgegenstandes oder der Unterrichtsgegenstände gemäß Abs. 4) und
+- 4. eine mündliche Teilprüfung im Prüfungsgebiet „Didaktik der Horterziehung und Lernhilfe“.
+(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst für Prüfungskandidatinnen und Prüfungskandidaten, die gemäß § 78 Abs. 3 den Pflichtgegenstand „Pädagogik (einschließlich Psychologie, Philosophie)“ gewählt haben, nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Didaktik“ oder
+- 2. die Pflichtgegenstände „Didaktik“ und „Inklusive Pädagogik“ oder
+- 3. die Pflichtgegenstände „Didaktik“ und „Organisation, Management und Recht, wissenschaftliches Arbeiten“.
+(3) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst für Prüfungskandidatinnen und Prüfungskandidaten, die gemäß § 78 Abs. 3 den Pflichtgegenstand „Didaktik“ gewählt haben, nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Pädagogik (einschließlich Psychologie, Philosophie)“ oder
+- 2. die Pflichtgegenstände „Pädagogik (einschließlich Psychologie, Philosophie)“ und „Inklusive Pädagogik“.
+(4) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur)“ oder
+- 2. einen im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand oder den Freigegenstand „Volksgruppensprache“, ausgenommen die bereits gemäß § 78 zur Klausurprüfung oder gemäß Abs. 1 Z 1, Z 2 und Z 4 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Praxis“, „Hortpraxis“ und „Instrumentalunterricht“, oder
+- 3. den Pflichtgegenstand „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur)“ in Kombination mit einem weiteren Pflichtgegenstand oder dem Freigegenstand „Volksgruppensprache“, ausgenommen die bereits gemäß § 78 zur Klausurprüfung oder gemäß Abs. 1 Z 1, Z 2 und Z 4 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Praxis“ und „Hortpraxis“, oder
+- 4. zwei im Ausmaß von insgesamt mindestens vier Wochenstunden unterrichtete Pflichtgegenstände einschließlich des Freigegenstandes „Volksgruppensprache“, ausgenommen die bereits gemäß § 78 zur Klausurprüfung oder gemäß Abs. 1 Z 1, Z 2 und Z 4 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Praxis“, „Hortpraxis“ und „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur)“.
+(5) Wird zum Wahlfach gemäß Abs. 4 der Pflichtgegenstand „Bewegungserziehung; Bewegung und Sport“ gewählt, so ist der Bereich „Bewegung und Sport“ dieses Pflichtgegenstandes vom Prüfungsgebiet nicht umfasst.
+(6) Das Prüfungsgebiet „Didaktik der Horterziehung und Lernhilfe“ gemäß Abs. 1 Z 4 umfasst den Pflichtgegenstand „Didaktik der Horterziehung“ und nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Pflichtgegenstand
+- 1. „Deutsch (Lernhilfe)“ oder
+- 2. „Englisch (Lernhilfe)“ oder
+- 3. „Mathematik (Lernhilfe)“.
+(7) Für die Kombination von Unterrichtsgegenständen gemäß Abs. 4 Z 3 und Z 4 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40171723","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 80","id":"NOR40207379","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **19. Unterabschnitt**
 **Reife- und Diplomprüfung an der Bildungsanstalt für Sozialpädagogik Diplomarbeit**
-§ 80. (1) Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen oder zwei Pflichtgegenstände.
-(2) Für die Kombination von Pflichtgegenständen gemäß Abs. 1 hat die Schulleiterin oder der Schulleiter spätestens zu Beginn des Sommersemesters der vorletzten Schulstufe geeignete Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
+§ 80. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen oder zwei Pflichtgegenstände.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40171724","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 81","id":"NOR40207380","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Klausurprüfung**
 § 81. (1) Die Klausurprüfung umfasst
 - 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1 und
-- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-  - a) zwei Klausurarbeiten in den Prüfungsgebieten
-    - aa) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 und
-    - bb) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 und
-eine Klausurarbeit im Prüfungsgebiet
-    - cc) „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ oder
-    - dd) „Didaktik (insbesondere Didaktik der Hort- und Heimerziehung)“ oder
-  - b) eine Klausurarbeit im Prüfungsgebiet
-    - aa) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
-    - bb) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 und
-eine Klausurarbeit im Prüfungsgebiet
-    - cc) „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ oder
-    - dd) „Didaktik (insbesondere Didaktik der Hort- und Heimerziehung)“ oder
-  - c) zwei Klausurarbeiten in den Prüfungsgebieten
-    - aa) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 und
-    - bb) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3.
-(2) Das Prüfungsgebiet „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ gemäß Abs. 1 Z 2 darf nur gewählt werden, wenn der vom Prüfungsgebiet umfasste Pflichtgegenstand nicht bereits gemäß § 80 zur Diplomarbeit gewählt wurde.
-(3) Das Prüfungsgebiet „Didaktik (insbesondere Didaktik der Hort- und Heimerziehung)“ gemäß Abs. 1 Z 2 darf nur gewählt werden, wenn der vom Prüfungsgebiet umfasste Pflichtgegenstand nicht bereits gemäß § 80 zur Diplomarbeit gewählt wurde.
-(4) Die Wahl der Prüfungsgebiete gemäß Abs. 1 Z 2 lit. c ist nur dann zulässig, wenn zumindest ein einem Prüfungsgebiet gemäß § 82 Abs. 1 Z 2 korrespondierender Pflichtgegenstand gemäß § 80 zur Diplomarbeit gewählt wurde.
+- 2. eine Klausurarbeit im Prüfungsgebiet „Fachtheorie...“ (mit Bezeichnung des Pflichtgegenstandes gemäß Abs. 3) (300 Minuten, schriftlich) und
+- 3. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten eine oder zwei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3.
+(2) Das Prüfungsgebiet „Deutsch“ gemäß Abs. 1 Z 1 umfasst den Pflichtgegenstand „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur, Lernhilfe)“, ausgenommen Sprecherziehung, Kinder- und Jugendliteratur, Lernhilfe.
+(3) Das Prüfungsgebiet „Fachtheorie…“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Pflichtgegenstand „Pädagogik (einschließlich Sozialpädagogik, Entwicklungspsychologie, Soziologie)“ oder den Pflichtgegenstand „Didaktik (Handlungskonzepte und -felder der Sozialpädagogik)“ des Stammbereiches.
+(4) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 3 lit. a umfasst den Pflichtgegenstand „Englisch“.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40171725","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 82","id":"NOR40207381","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Mündliche Prüfung**
 § 82. (1) Die mündliche Prüfung umfasst
-- 1. im Fall des § 81 Abs. 1 Z 2 lit. b eine mündliche Teilprüfung in demjenigen Prüfungsgebiet gemäß § 81 Abs. 1 Z 2 lit. b sublit. aa oder bb, in dem im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
-- 2. nach Maßgabe des Abs. 3 eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
-  - a) „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ oder
-  - b) „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ und „Heil- und Sonderpädagogik“ oder
-  - c) „Didaktik (insbesondere Didaktik der Hort- und Heimerziehung)“ oder
-  - d) „Didaktik“ und „Heil- und Sonderpädagogik“ und
-- 3. nach Maßgabe der Abs. 4 und 6 eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet „Wahlfach“ (mit einem auf das gewählte, mindestens vier Wochenstunden besuchte Fach hinweisenden Zusatz)
-  - a) im geisteswissenschaftlichen Prüfungsbereich in den Fächern
-    - aa) „Religion“ oder
-    - bb) „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur)“ oder
-    - cc) „Lebende Fremdsprache (Englisch)“, sofern nicht gemäß Abs. 1 Z 1 als mündliche Teilprüfung festgelegt, oder
-    - dd) „Geschichte und Sozialkunde“ oder
-  - b) im naturwissenschaftlichen Prüfungsbereich in den Fächern
-    - aa) „Geographie und Wirtschaftskunde“ oder
-    - bb) „Angewandte Mathematik“, sofern nicht gemäß Abs. 1 Z 1 als mündliche Teilprüfung festgelegt, oder
-    - cc) „Physik“ oder
-    - dd) „Chemie“ oder
-    - ee) „Biologie und Umweltkunde“ oder
-  - c) in einem schulautonomen Unterrichtsgegenstand, der zumindest bis einschließlich zur vorletzten Schulstufe besucht wurde und
-- 4. nach Maßgabe der Abs. 5 und 6 eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet „Berufsspezifisches Prüfungsgebiet“ (mit einem auf den oder die gewählten, mindestens vier Wochenstunden besuchten Pflichtgegenstand bzw. Pflichtgegenstände hinweisenden Zusatz)
-  - a) im musikalischen Prüfungsbereich in den Fächern
-    - aa) „Musikerziehung“ oder
-    - bb) „Musikerziehung“ und „Instrumentalunterricht“ oder
-    - cc) „Musikerziehung“ und „Rhythmisch-musikalische Erziehung“
-    - dd) „Rhythmisch-musikalische Erziehung“ oder
-    - ee) „Rhythmisch-musikalische Erziehung“ und „Instrumentalmusik“ oder
-  - b) im künstlerisch-kreativen Prüfungsbereich in den Fächern
-    - aa) „Bildnerische Erziehung“ oder
-    - bb) „Werkerziehung“ oder
-  - c) im bewegungserziehlichen Prüfungsbereich in den Fächern
-    - aa) „Leibeserziehung“ oder
-    - bb) „Leibeserziehung“ und „Rhythmisch-musikalische Erziehung“.
-(2) Das Prüfungsgebiet „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur)“ gemäß Abs. 1 Z 3 lit. a sublit. cc umfasst den Pflichtgegenstand „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur)“ ohne den Lehrstoffbereich „Sprachpflege und Sprecherziehung“.
-(3) Die mündliche Teilprüfung gemäß Abs. 1 Z 2 ist aus demjenigen Prüfungsgebiet abzulegen, hinsichtlich dessen nicht bereits
-- 1. das Prüfungsgebiet „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ bzw. „Didaktik (insbesondere Didaktik der Hort- und Heimerziehung)“ gemäß § 81 Abs. 1 Z 2 zur Klausurprüfung gewählt wurde oder
-- 2. der korrespondierende Pflichtgegenstand „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ bzw. „Didaktik (insbesondere Didaktik der Hort- und Heimerziehung)“ gemäß § 80 zur Diplomarbeit gewählt wurde.
-Wurden der Pflichtgegenstand „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ bzw. „Didaktik (insbesondere Didaktik der Hort- und Heimerziehung)“ gemäß § 80 zur Diplomarbeit gewählt und wurde das komplementäre Prüfungsgebiet „Didaktik (insbesondere Didaktik der Hort- und Heimerziehung)“ bzw. „Pädagogik (einschließlich Pädagogische Psychologie, Pädagogische Soziologie, Philosophie)“ gemäß § 81 Abs. 1 Z 2 zur Klausurprüfung gewählt, so entfällt die mündliche Teilprüfung gemäß Abs. 1 Z 2.
-(4) Das Prüfungsgebiet „Wahlfach“ gemäß Abs. 1 Z 3 entfällt für Prüfungskandidatinnen und Prüfungskandidaten, die ein Fach oder mehrere Fächer gemäß Abs. 1 Z 3 zur Diplomarbeit gemäß § 80 gewählt haben. Wenn jedoch ein Fach gemäß Z 3 in Kombination mit einem Prüfungsgebiet gemäß Abs. 1 Z 2 korrespondierenden Pflichtgegenstand zur Diplomarbeit gemäß § 80 gewählt wurde, so entfällt nur der Bereich des gewählten Faches gemäß Z 3.
-(5) Das Prüfungsgebiet „Berufsspezifisches Prüfungsgebiet“ gemäß Abs. 1 Z 4 entfällt für Prüfungskandidatinnen und Prüfungskandidaten, die ein Fach oder mehrere Fächer gemäß Abs. 1 Z 4 zur Diplomarbeit gemäß § 80 gewählt haben. Wenn jedoch ein Fach gemäß Z 4 in Kombination mit einem Prüfungsgebiet gemäß Abs. 1 Z 2 korrespondierenden Pflichtgegenstand zur Diplomarbeit gemäß § 56 gewählt wurde, so entfällt nur der Bereich des gewählten Faches gemäß Z 4.
-(6) Wenn aus den beiden Prüfungsgebieten „Wahlfach“ gemäß Abs. 1 Z 3 und „Berufsspezifisches Prüfungsgebiet“ gemäß Abs. 1 Z 4 jeweils ein Fach gemäß § 80 zur Diplomarbeit gewählt wurde, dann entfällt nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten eines der beiden Prüfungsgebiete gemäß Abs. 1 Z 3 und 4. Im verbleibenden Prüfungsgebiet stehen diejenigen Fächer gemäß Abs. 1 Z 3 bzw. Z 4 nicht zur Wahl, aus deren Bereichen (Abs. 1 Z 3 lit. a oder lit. b bzw. Abs. 1 Z 4 lit. a, lit. b oder lit. c) dieses Fach zur Diplomarbeit gewählt wurde.
+- 1. wenn gemäß § 81 Abs. 1 Z 3 nur eine Klausurarbeit gewählt wurde, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 81 Abs. 1 Z 3 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde,
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 2 oder 3) und
+- 3. eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 4).
+(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst für Prüfungskandidatinnen und Prüfungskandidaten, die gemäß § 81 Abs. 3 den Pflichtgegenstand „Pädagogik (einschließlich Sozialpädagogik, Entwicklungspsychologie, Soziologie)“ gewählt haben, nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Didaktik (Handlungskonzepte und -felder der Sozialpädagogik)“ des Stammbereiches oder
+- 2. den Pflichtgegenstand „Didaktik (Handlungskonzepte und -felder der Sozialpädagogik)“ des Stammbereiches und den Pflichtgegenstand „Inklusive Pädagogik“.
+(3) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst für Prüfungskandidatinnen und Prüfungskandidaten, die gemäß § 81 Abs. 3 den Pflichtgegenstand „Didaktik (Handlungskonzepte und -felder der Sozialpädagogik)“ gewählt haben, nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Pädagogik (einschließlich Sozialpädagogik, Entwicklungspsychologie, Soziologie)“ oder
+- 2. die Pflichtgegenstände „Pädagogik (einschließlich Sozialpädagogik, Entwicklungspsychologie, Soziologie)“ und „Inklusive Pädagogik“.
+(4) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur, Lernhilfe)“ oder
+- 2. einen im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand des Stammbereiches, ausgenommen die bereits gemäß § 81 zur Klausurprüfung oder gemäß Abs. 1 Z 1 und Z 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Praxis der Sozialpädagogik“, „Seminar BE, WE, TG“ und „Instrumentalunterricht“, oder
+- 3. den Pflichtgegenstand „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur, Lernhilfe)“ in Kombination mit einem weiteren Pflichtgegenstand, ausgenommen die bereits gemäß § 81 zur Klausurprüfung oder gemäß Abs. 1 Z 1 und Z 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie der Pflichtgegenstand „Praxis der Sozialpädagogik“, oder
+- 4. zwei im Ausmaß von insgesamt mindestens vier Wochenstunden unterrichtete Pflichtgegenstände des Stammbereiches, ausgenommen die bereits gemäß § 81 zur Klausurprüfung oder gemäß Abs. 1 Z 1 und Z 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Praxis der Sozialpädagogik“ und „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur, Lernhilfe)“, oder
+- 5. den Pflichtgegenstand „Seminar BE, WE, TG“ in Kombination mit dem Pflichtgegenstand „Bildnerische Erziehung“, „Werkerziehung“ oder „Textiles Gestalten“.
+(5) Für die Kombination von Pflichtgegenständen gemäß Abs. 4 Z 3 und Z 4 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40190863","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
@@ -1231,15 +1462,15 @@ Wurden der Pflichtgegenstand „Pädagogik (einschließlich Pädagogische Psycho
   - c) „Aspekte der Sozialpädagogik“.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40171732","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 89","id":"NOR40207382","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **22. Unterabschnitt**
 **Reife- und Diplomprüfung an der Höheren land- und forstwirtschaftlichen Lehranstalt (einschließlich des Aufbaulehrganges)**
 **Diplomarbeit**
-§ 89. Das Prüfungsgebiet „Diplomarbeit“ umfasst die fachtheoretischen Pflichtgegenstände der jeweiligen Fachrichtung oder des jeweiligen Ausbildungsschwerpunktes sowie die Einbeziehung von Laboratorien.
+§ 89. Das Prüfungsgebiet „Diplomarbeit“ umfasst einen Pflichtgegenstand oder mehrere Pflichtgegenstände aus dem fachtheoretischen, fachpraktischen, naturwissenschaftlichen und betriebswirtschaftlichen Bereich einschließlich des alternativen Pflichtgegenstandes „… – Spezialgebiete“ der jeweiligen Fachrichtung.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40171733","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 90","id":"NOR40207383","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Klausurprüfung**
 § 90. (1) Die Klausurprüfung umfasst
@@ -1248,37 +1479,38 @@ Wurden der Pflichtgegenstand „Pädagogik (einschließlich Pädagogische Psycho
   - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
   - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 und
 - 3. eine Klausurarbeit im Prüfungsgebiet „Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
-(2) Das Prüfungsgebiet „Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 3 umfasst
-- 1. den Pflichtgegenstand „Betriebswirtschaft und Rechnungswesen“ oder
-- 2. bei schulautonomer Zusammenfassung mit anderen Pflichtgegenständen die Teilbereiche „Betriebswirtschaft“ und „Rechnungswesen“ dieses schulautonomen Pflichtgegenstandes oder dieser schulautonomen Pflichtgegenstände.
+(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst den Pflichtgegenstand „Englisch“.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40171734","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 91","id":"NOR40207384","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Mündliche Prüfung**
 § 91. (1) Die mündliche Prüfung umfasst
-- 1. wenn gemäß § 90 Abs. 1 Z 2 nur eine Klausurarbeit gewählt wurde, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 90 Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
-- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Fachkolloquium“ (mit Bezeichnung der Pflichtgegenstände) und
+- 1. wenn gemäß § 90 Abs. 1 Z 2 nur eine Klausurarbeit gewählt wurde, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 90 Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde,
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Fachkolloquium…“ (mit Bezeichnung der Pflichtgegenstände) und
 - 3. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
-  - a) „Komplementärfach“ (mit Bezeichnung des Pflichtgegenstandes) oder
+  - a) „Komplementärfach…“ (mit Bezeichnung des Pflichtgegenstandes) oder
   - b) „Religion“ oder
   - c) „Kultur und gesellschaftliche Reflexion“ oder
   - d) „Zweite lebende Fremdsprache (mit Bezeichnung der Fremdsprache)“, sofern der entsprechende Unterrichtsgegenstand im Ausmaß von mindestens sechs Wochenstunden unterrichtet wurde, oder
-  - e) „Geschichte und Politische Bildung“.
-(2) Das Prüfungsgebiet „Fachkolloquium“ gemäß Abs. 1 Z 2 umfasst zwei im Gesamtausmaß von mindestens zehn Wochenstunden unterrichtete fachtheoretische Pflichtgegenstände gemäß Abs. 5.
-(3) Das Prüfungsgebiet „Komplementärfach“ gemäß Abs. 1 Z 3 lit. a umfasst einen mindestens vier Wochenstunden unterrichteten und nicht gemäß Abs. 2 zum Fachkolloquium gewählten fachtheoretischen Pflichtgegenstand gemäß Abs. 5.
-(4) Das Prüfungsgebiet „Kultur und gesellschaftliche Reflexion“ gemäß Abs. 1 Z 3 lit. c umfasst die Bereiche „Literarische Bildung“ sowie „Medien“ des Pflichtgegenstandes „Deutsch“.
-(5) Die Festlegung der gemäß Abs. 1 Z 2 für das Fachkolloquium und gemäß Abs. 1 Z 3 lit. a für das Komplementärfach zur Wahl stehenden Pflichtgegenstände erfolgt durch die Schulleiterin oder den Schulleiter aus den im III., IV. und/oder V. Jahrgang (im Aufbaulehrgang aus den im I., II. und/oder III. Jahrgang) unterrichteten Pflichtgegenständen der nachstehenden Lehrplanbereiche:
-- 1. An allen Höheren land- und forstwirtschaftlichen Lehranstalten mit einem Ausbildungsschwerpunkt aus dem Lehrplanbereich „Unternehmensführung und Recht“ die in diesem Lehrplanbereich schulautonom eingeführten Pflichtgegenstände,
-- 2. an der Höheren Lehranstalt für Landwirtschaft der Lehrplanbereich „Land- und Forstwirtschaft“,
-- 3. an der Höheren Lehranstalt für Wein- und Obstbau die Lehrplanbereiche „Biochemische und technische Grundlagen“ sowie „Produktion und Technologie“,
-- 4. an der Höheren Lehranstalt für Garten- und Landschaftsgestaltung der Lehrplanbereich „Garten- und Landschaftsgestaltung“,
-- 5. an der Höheren Lehranstalt für Gartenbau der Lehrplanbereich „Gartenbau“,
-- 6. an der Höheren Lehranstalt für Landtechnik die Lehrplanbereiche „Landwirtschaft“ sowie „Technik“,
-- 7. an der Höheren Lehranstalt für Forstwirtschaft die Lehrplanbereiche „Forstliche Produktion und Naturraummanagement“ sowie „Forstliches Ingenieurwesen“,
-- 8. an der Höheren Lehranstalt für Land- und Ernährungswirtschaft die Lehrplanbereiche „Landwirtschaft“ sowie „Ernährung“ und
-- 9. an der Höheren Lehranstalt für Lebensmittel- und Biotechnologie die Lehrplanbereiche „Landwirtschaft“ und „Technologie und Laboratorium“ sowie aus dem Lehrplanbereich „Naturwissenschaften“ die Pflichtgegenstände „Angewandte Chemie“, „Mikrobiologie und Hygiene“ und „Lebensmittel- und Biochemie“.
-(6) Die Prüfungsgebiete und die Pflichtgegenstände in den einzelnen Lehrplanbereichen gemäß Abs. 5 Z 1 bis 9 sind von der Schulleiterin oder vom Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe durch Anschlag in der Schule bekannt zu machen.
+  - e) „Geschichte und Politische Bildung, Recht“ oder
+  - f) „Wirtschaftsgeografie und Globale Entwicklung, Volkswirtschaft“, sofern der Pflichtgegenstand im Ausmaß von mindestens vier Wochenstunden unterrichtet wurde.
+(2) Das Prüfungsgebiet „Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten zwei im Gesamtausmaß von mindestens acht Wochenstunden unterrichtete fachtheoretische (alternative) Pflichtgegenstände gemäß Abs. 5.
+(3) Das Prüfungsgebiet „Komplementärfach…“ gemäß Abs. 1 Z 3 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen mindestens vier Wochenstunden unterrichteten und nicht gemäß Abs. 2 zum Fachkolloquium gewählten fachtheoretischen (alternativen) Pflichtgegenstand gemäß Abs. 5.
+(4) Das Prüfungsgebiet „Kultur und gesellschaftliche Reflexion“ gemäß Abs. 1 Z 3 lit. c umfasst den Bereich „Kultur und gesellschaftliche Reflexion, Literarische Bildung, Medien“ des Pflichtgegenstandes „Deutsch“.
+(5) Die Festlegung der gemäß Abs. 2 für das Prüfungsgebiet „Fachkolloquium…“ und gemäß Abs. 3 für das Prüfungsgebiet „Komplementärfach…“ zur Wahl stehenden Pflichtgegenstände erfolgt durch die Schulleiterin oder den Schulleiter aus den folgenden Pflichtgegenständen:
+- 1. an allen Höheren land- und forstwirtschaftlichen Lehranstalten (einschließlich der dreijährigen Aufbaulehrgänge) aus den schulautonom eingeführten Pflichtgegenständen im Lehrplanbereich „Wirtschaft und Unternehmensführung, Personale und soziale Kompetenzen“,
+- 2. an allen Höheren land- und forstwirtschaftlichen Lehranstalten (einschließlich der dreijährigen Aufbaulehrgänge) aus dem alternativen Pflichtgegenstand „… – Spezialgebiete“ der jeweiligen Fachrichtung,
+- 3. an der Höheren Lehranstalt für Landwirtschaft (einschließlich des dreijährigen Aufbaulehrganges) aus den Pflichtgegenständen des Lehrplanbereiches „Landwirtschaft“,
+- 4. an der Höheren Lehranstalt für Wein- und Obstbau aus den Pflichtgegenständen des Lehrplanbereiches „Wein- und Obstbau, Technologie“,
+- 5. an der Höheren Lehranstalt für Garten- und Landschaftsgestaltung aus den Pflichtgegenständen des Lehrplanbereiches „Garten- und Landschaftsgestaltung“,
+- 6. an der Höheren Lehranstalt für Gartenbau aus den Pflichtgegenständen des Lehrplanbereiches „Gartenbau“,
+- 7. an der Höheren Lehranstalt für Landtechnik aus den Pflichtgegenständen des Lehrplanbereiches „Landtechnik“,
+- 8. an der Höheren Lehranstalt für Forstwirtschaft (einschließlich des dreijährigen Aufbaulehrganges) aus den Pflichtgegenständen des Lehrplanbereiches „Forstwirtschaft und Naturraummanagement“,
+- 9. an der Höheren Lehranstalt für Landwirtschaft und Ernährung (einschließlich des dreijährigen Aufbaulehrganges) aus den Pflichtgegenständen des Lehrplanbereiches „Landwirtschaft und Ernährung“,
+- 10. an der Höheren Lehranstalt für Lebensmittel- und Biotechnologie aus den Pflichtgegenständen des Lehrplanbereiches „Lebensmittel- und Biotechnologie“ und
+- 11. an der Höheren Lehranstalt für Umwelt- und Ressourcenmanagement aus den Pflichtgegenständen des Lehrplanbereiches „Umwelt- und Ressourcenmanagement“ und dem Pflichtgegenstand „Angewandte Mikrobiologie“.
+(6) Die Pflichtgegenstände gemäß Abs. 5 sind von der Schulleiterin oder vom Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe durch Anschlag in der Schule bekannt zu machen.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40190865","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
@@ -1310,7 +1542,7 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 § 94. Auf Abschlussprüfungen an der Handelsschule sind bis zum Wirksamwerden der Bestimmungen des 4. Abschnittes Unterabschnitt 16 (§§ 71 bis 73) gemäß § 95 Abs. 2 Z 5 auf abschließende Prüfungen ab dem Haupttermin 2017 die Übergangsbestimmungen gemäß Anlage 2 auf abschließende Prüfungen im Haupttermin 2016 (sowie auf Wiederholungen dieser Prüfungen auch nach diesem Zeitpunkt) anzuwenden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40190867","since":"2017-01-24","amended_by":"BGBl. II Nr. 30/2017"} -->
+<!-- {"label":"§ 95","id":"NOR40207385","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
 
 **Inkrafttreten**
 § 95. (1) Diese Verordnung, die §§ 10, 25 Abs. 1 Z 1 und 2, § 28 Abs. 1, § 31 Abs. 1, § 35 Abs. 1, § 39 Abs. 1, § 42 Abs. 1, § 45 Abs. 1, § 48 Abs. 1 Z 1 und 2, § 51 Abs. 1, § 57 Abs. 1 sowie § 66 Abs. 1 Z 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 265/2012, tritt mit 1. September 2012 in Kraft und findet abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2016 Anwendung.
@@ -1322,6 +1554,15 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 - 4a. Unterabschnitt 15 des 4. Abschnittes tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist abweichend von diesem Zeitpunkt auf abschließende Prüfungen an den Aufbaulehrgängen der Handelsakademie mit Haupttermin ab 2017 anzuwenden;
 - 5. Unterabschnitt 16 des 4. Abschnittes tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2017 anzuwenden.
 (3) Der Titel, das Inhaltsverzeichnis, § 1 Abs. 1 Z 6, § 2 Abs. 1 Z 1 und 2, Abs. 4 Z 1 lit. a, Abs. 4 letzter Satz und Abs. 5, § 3 Abs. 1, § 8 Abs. 3, § 10 Abs. 1, § 12 Abs. 1 und 2, § 15 Abs. 1, § 19 Abs. 1, § 23 Abs. 1, § 70 Abs. 1 Z 2, Abs. 2 und Abs. 4, die Überschriften der Unterabschnitte 17, 18, 20 und 21, § 92, §§ 93 und 93a jeweils samt Überschrift sowie Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 30/2017 treten mit 1. September 2016 in Kraft. Gleichzeitig tritt § 1 Abs. 1 Z 3 außer Kraft.
+(4) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 231/2018 treten wie folgt in Kraft:
+- 1. § 11 Abs. 1 zweiter Satz, § 18 Abs. 3 erster Teilsatz des zweiten Satzes, § 19a zweiter Satz, § 23 Abs. 1 und Abs. 5 erster Teilsatz des ersten Satzes sowie der 4. Abschnitt des Inhaltsverzeichnisses treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 36 samt Überschrift, § 38 Abs. 1 und Abs. 2, § 46 samt Überschrift, § 48 samt Überschrift, § 49 samt Überschrift, § 50 Abs. 1 Z 3 und Z 4 sowie Abs. 3, § 51 Abs. 1 Z 2 sowie Abs. 2 und Abs. 3, der 13. Unterabschnitt des. 4. Abschnittes, § 65 Z 4 und Z 5, § 67 Abs. 1 Z 2 und § 67 Abs. 2 und Abs. 3 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2019 Anwendung;
+- 3. der 4a. Unterabschnitt des 4. Abschnittes, die Überschrift des 6. Unterabschnittes des 4. Abschnittes, § 39 Z 1 und Z 2, § 40 Abs. 3, § 41 samt Überschrift, der 9a. Unterabschnitt des 4. Abschnittes, der 10a. Unterabschnitt des 4. Abschnittes, der 10b. Unterabschnitt des 4. Abschnittes, die Überschrift des 11. Unterabschnittes des 4. Abschnittes, § 56 samt Überschrift, § 57 Abs. 3, § 58 samt Überschrift, die Überschrift des 12. Unterabschnittes des 4. Abschnittes, § 59 samt Überschrift, § 60 Abs. 3, § 61 samt Überschrift, § 74 samt Überschrift, § 75 samt Überschrift, § 76 samt Überschrift, § 77 samt Überschrift, § 78 samt Überschrift, § 79 samt Überschrift, § 80, § 81 samt Überschrift sowie § 82 samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2021 Anwendung;
+- 4. § 33 samt Überschrift, § 34 Abs. 3 sowie § 35 samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen des Aufbaulehrganges der Höheren Lehranstalt für Mode mit Haupttermin ab 2019 und auf abschließende Prüfungen der Höheren Lehranstalt für Mode mit Haupttermin ab 2021 Anwendung;
+- 5. § 42 samt Überschrift, § 43 samt Überschrift, § 44 Abs. 2 und Abs. 3 sowie § 45 samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen des Aufbaulehrganges der Höheren Lehranstalt für Tourismus mit Haupttermin ab 2019 und auf abschließende Prüfungen der Höheren Lehranstalt für Tourismus mit Haupttermin ab 2021 Anwendung;
+- 6. der 10. Unterabschnitt des 4. Abschnittes tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und findet abweichend von diesem Zeitpunkt auf abschließende Prüfungen des Aufbaulehrganges und des Aufbaulehrganges für Hörbeeinträchtige der Höheren Lehranstalt für wirtschaftliche Berufe mit Haupttermin ab 2019 und auf abschließende Prüfungen der Höheren Lehranstalt für wirtschaftliche Berufe (ausgenommen die Fachrichtungen „Kommunikations- und Mediendesign“, „Sozialmanagement“, „Kultur- und Kongressmanagement“ sowie „Umwelt und Wirtschaft“) mit Haupttermin ab 2021 Anwendung;
+- 7. § 89 samt Überschrift, § 90 Abs. 2 und § 91 samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen des Aufbaulehrganges der Höheren Land- und Forstwirtschaftlichen Lehranstalten mit Haupttermin ab 2020 und auf abschließende Prüfungen der Höheren Land- und Forstwirtschaftlichen Lehranstalten mit Haupttermin ab 2021 Anwendung;
+- 8. die Überschrift des 15. Unterabschnittes des 4. Abschnittes und der 15a. Unterabschnitt des 4. Abschnittes treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin 2023 Anwendung.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40190868","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
