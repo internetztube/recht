@@ -88,23 +88,24 @@ language_status: "official"
 (4) Soweit der fachpraktische Unterricht an den in Abs. 1, 2 und 3 genannten Schulen ein Abweichen von § 3 Abs. 2 des Schulzeitgesetzes 1985 erfordert, ist dies mit Zustimmung der zuständigen Schulbehörde zulässig. Die Zustimmung darf für Schülerinnen und Schüler bis zum vollendeten 15. Lebensjahr nur bis 20.00 Uhr und für Schülerinnen und Schüler bis zum vollendeten 18. Lebensjahr nur bis 22.00 Uhr erteilt werden. Für ältere Schülerinnen und Schüler darf die Zustimmung nach 22.00 Uhr nur ausnahmsweise und unter gleichzeitiger Festlegung eines entsprechend späteren Unterrichtsbeginnes am nächsten Tag erteilt werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40186442","since":"2017-09-01","amended_by":"BGBl. II Nr. 223/2016"} -->
+<!-- {"label":"§ 9","id":"NOR40186443","since":"2018-09-01","amended_by":"BGBl. II Nr. 223/2016"} -->
 
 **Sonderbestimmungen für die Schulen für wirtschaftliche Berufe**
 § 9. (1) An den Fachschulen für wirtschaftliche Berufe beginnen die Hauptferien für die Schülerinnen und Schüler der 2. Klasse am 1. Juni.
-(Anm.: Abs. 2 und 3 treten jahrgangsweise mit 1.9.2018 bzw. 1.9.2019 in Kraft.)
+(2) An den höheren Lehranstalten für wirtschaftliche Berufe, einschließlich der Fachrichtung „Umwelt und Wirtschaft“, ausgenommen die Fachrichtungen „Kultur- und Kongressmanagement“, „Sozialmanagement“ sowie „Kommunikations- und Mediendesign“, beginnen die Hauptferien für Schülerinnen und Schüler des III. Jahrganges am 1. Juni. Das Schuljahr des IV. Jahrganges beginnt am 1. Montag im Oktober.
+(3) An den höheren Lehranstalten für wirtschaftliche Berufe, Fachrichtung „Sozialmanagement“, beginnen die Hauptferien für Schülerinnen und Schüler des III. und IV. Jahrganges am 1. Juni.
 (4) An Kollegs für wirtschaftliche Berufe, ausgenommen die Fachrichtung „Kommunikations- und Mediendesign“, beginnen die Hauptferien für Studierende des 2. Semesters am 1. Juni.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40194202","since":"2017-07-05","amended_by":"BGBl. II Nr. 178/2017"} -->
+<!-- {"label":"§ 10","id":"NOR40194204","since":"2018-09-01","amended_by":"BGBl. II Nr. 178/2017"} -->
 
 **Sonderbestimmungen für die höheren land- und forstwirtschaftlichen Lehranstalten**
 § 10. (1) Für die höheren land- und forstwirtschaftlichen Lehranstalten gelten hinsichtlich des Schuljahres folgende Sonderbestimmungen:
 - 1. Für die Schüler der II. Jahrgänge endet das Unterrichtsjahr in den Fachrichtungen „Garten- und Landschaftsgestaltung“ und „Gartenbau“ zwei Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 (Anm.: Z 2 aufgehoben durch BGBl. II Nr. 178/2017)
 - 3. Für die Schüler der III. Jahrgänge endet das Unterrichtsjahr in den Fachrichtungen
-  - a) „Landwirtschaft“, „Landtechnik“ und „Lebensmittel- und Biotechnologie“ vier Wochen,
-  - b) „Wein- und Obstbau“ und „Land- und Ernährungswirtschaft“ fünf Wochen sowie
+  - a) „Landwirtschaft“, „Landtechnik“, „Lebensmittel- und Biotechnologie“ und „Umwelt- und Ressourcenmanagement“ vier Wochen,
+  - b) „Landwirtschaft und Ernährung“ fünf Wochen sowie
   - c) „Garten- und Landschaftsgestaltung“, „Gartenbau“ und „Forstwirtschaft“ sechs Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 - 4. Für die Schüler der IV. Jahrgänge beginnt das Unterrichtsjahr in den Fachrichtungen
   - a) „Landwirtschaft“ und „Landtechnik“ sechs Wochen sowie
