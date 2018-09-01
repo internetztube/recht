@@ -21,10 +21,10 @@ language_status: "official"
 (2) Ein Schüler kann gegen den Willen seiner Erziehungsberechtigten nicht verhalten werden, die kroatische oder ungarische Sprache als Unterrichtssprache zu gebrauchen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12125545","since":"1994-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40196872","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 § 2. (1) Für die in diesem Bundesgesetz genannten Schulen gelten die für die allgemeinen Formen dieser Schulen vorgesehenen gesetzlichen Regelungen, soweit im Folgenden nicht anderes bestimmt wird.
-(2) (Grundsatzbestimmung) Für die in diesem Bundesgesetz genannten öffentlichen Pflichtschulen gelten hinsichtlich der äußeren Organisation die für die allgemeinen Formen dieser Schulen vorgesehenen Grundsatzbestimmungen, soweit im folgenden keine besonderen Grundsatzbestimmungen bestehen.
+(2) (Verfassungsbestimmung) Für die in diesem Bundesgesetz genannten öffentlichen Pflichtschulen gelten hinsichtlich der äußeren Organisation die für die allgemeinen Formen dieser Schulen vorgesehenen Verfassungs- und Grundsatzbestimmungen, soweit im Folgenden keine besonderen Verfassungs- oder Grundsatzbestimmungen bestehen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12125546","since":"1994-09-01"} -->
