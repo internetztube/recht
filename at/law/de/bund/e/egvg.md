@@ -40,20 +40,19 @@ language_status: "official"
 (3) Verwaltungsübertretungen im Sinne des VStG sind die von den in Art. I Abs. 2 Z 2 genannten Behörden zu ahndenden Übertretungen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40148196","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"Art. 3","id":"NOR40205599","since":"2018-09-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Artikel III**
 (1) Wer
 - 1. in Angelegenheiten, in denen er nicht zur berufsmäßigen Parteienvertretung befugt ist, gewerbsmäßig für den Gebrauch vor inländischen oder ausländischen Gerichten oder Verwaltungsbehörden schriftliche Anbringen oder Urkunden verfasst, einschlägige Auskünfte erteilt, vor inländischen Gerichten oder Verwaltungsbehörden Parteien vertritt oder sich zu einer dieser Tätigkeiten in schriftlichen oder mündlichen Kundgebungen anbietet (Winkelschreiberei) oder
-- 2. sich die Beförderung durch eine dem öffentlichen Verkehr dienende Einrichtung verschafft, ohne das nach den Tarifbestimmungen und Beförderungsbedingungen dieser Einrichtungen festgesetzte Entgelt ordnungsgemäß zu entrichten, oder
+- 2. sich die Beförderung durch eine dem öffentlichen Verkehr dienende Einrichtung verschafft, ohne das nach den Tarifbestimmungen und Beförderungsbedingungen dieser Einrichtungen festgesetzte Entgelt ordnungsgemäß zu entrichten, und bei der Betretung im Beförderungsmittel auf Aufforderung den Fahrpreis und einen allfälligen in den Tarifbestimmungen oder Beförderungsbedingungen vorgesehenen Zuschlag entweder nicht unverzüglich oder, wenn seine Identität feststeht, nicht binnen zwei Wochen zahlt, oder
 - 3. einen anderen aus dem Grund der Rasse, der Hautfarbe, der nationalen oder ethnischen Herkunft, des religiösen Bekenntnisses oder einer Behinderung diskriminiert oder ihn hindert, Orte zu betreten oder Dienstleistungen in Anspruch zu nehmen, die für den allgemeinen öffentlichen Gebrauch bestimmt sind, oder
 - 4. nationalsozialistisches Gedankengut im Sinne des Verbotsgesetzes, StGBl. Nr. 13/1945, in der Fassung des Bundesverfassungsgesetzes BGBl. Nr. 25/1947, verbreitet,
 begeht, in den Fällen der Z 3 oder 4 dann, wenn die Tat nicht nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, in den Fällen der Z 2 und 4 für das Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, in den Fällen der Z 1 und 2 mit einer Geldstrafe von bis zu 218 Euro, im Fall der Z 3 mit einer Geldstrafe von bis zu 1 090 Euro und im Fall der Z 4 mit einer Geldstrafe von bis zu 2 180 Euro zu bestrafen. Im Fall der Z 4 ist der Versuch strafbar und können Gegenstände, mit denen die strafbare Handlung begangen wurde, für verfallen erklärt werden.
 (2) Die Organe der Bundespolizei haben bei der Vollziehung des Abs. 1 als Hilfsorgane der zuständigen Bezirksverwaltungsbehörde einzuschreiten.
 (3) Abs. 1 Z 1 ist nicht anzuwenden, soweit besondere Vorschriften gegen die unbefugte Parteienvertretung bestehen.
-(4) Die Tat nach Abs. 1 Z 2 wird straflos, wenn der Täter bei der Betretung, wenngleich auf Aufforderung, den Fahrpreis und einen in den Tarifbestimmungen oder Beförderungsbedingungen etwa vorgesehenen Zuschlag unverzüglich zahlt. Dies gilt auch, wenn der Täter den Fahrpreis und einen in den Tarifbestimmungen oder Beförderungsbedingungen etwa vorgesehenen Zuschlag innerhalb von drei Tagen zahlt, sofern er sich bei der Zahlungsaufforderung im Beförderungsmittel durch eine mit einem Lichtbild ausgestattete öffentliche Urkunde ausweist.
-(5) Ist ein gerichtliches Strafverfahren wegen einer Tat nach Abs. 1 Z 4 anders als durch Rücktritt von der Verfolgung (Diversion) oder durch rechtskräftigen Schuldspruch beendet worden, so ist dies der Behörde mitzuteilen. Die Mitteilung obliegt im Fall der Einstellung des Ermittlungsverfahrens der Staatsanwaltschaft, in allen anderen Fällen dem Gericht.
-(6) Die Zeit von der Erstattung der Strafanzeige wegen einer Tat nach Abs. 1 Z 4 bis zum Einlangen der Mitteilung gemäß Abs. 5 bei der Behörde ist in die Verjährungsfrist (§ 31 Abs. 1 VStG) nicht einzurechnen.
+(4) Ist ein gerichtliches Strafverfahren wegen einer Tat nach Abs. 1 Z 4 anders als durch Rücktritt von der Verfolgung (Diversion) oder durch rechtskräftigen Schuldspruch beendet worden, so ist dies der Behörde mitzuteilen. Die Mitteilung obliegt im Fall der Einstellung des Ermittlungsverfahrens der Staatsanwaltschaft, in allen anderen Fällen dem Gericht.
+(5) Die Zeit von der Erstattung der Strafanzeige wegen einer Tat nach Abs. 1 Z 4 bis zum Einlangen der Mitteilung gemäß Abs. 4 bei der Behörde ist in die Verjährungsfrist (§ 31 Abs. 1 VStG) nicht einzurechnen.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40099731","since":"2008-07-01"} -->
