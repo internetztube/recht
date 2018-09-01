@@ -25,7 +25,7 @@ language_status: "official"
 - 5. Lehrplan der Abteilungen für den Unterricht in slowenischer Sprache, die in Neuen Mittelschulen mit deutscher Unterrichtssprache eingerichtet sind (Anlage 5).
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40201119","since":"2018-04-20","amended_by":"BGBl. II Nr. 71/2018"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40207227","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
 
 § 2. (1) Diese Verordnung sowie die Anlagen zu dieser Verordnung (mit Ausnahme der Lehrpläne für den Religionsunterricht) treten mit 1. September 2012 in Kraft und finden auf
 - 1. die jeweils ersten Klassen der Hauptschulen, die gemäß § 130a Abs. 1 und 3 des Schulorganisationsgesetzes als Neue Mittelschulen geführt werden, schulstufenweise aufsteigend Anwendung,
@@ -48,7 +48,7 @@ language_status: "official"
 Die im Fünften Teil der Anlage 1 enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2012, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40192800","since":"2017-04-19","amended_by":"BGBl. II Nr. 111/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40207228","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
 
 **Anlage 1**
 **LEHRPLAN DER NEUEN MITTELSCHULE**
@@ -2521,7 +2521,7 @@ Siehe Abschnitt C (Freigegenstände).
 Siehe zweiter Teil Abschnitt „Förderunterricht
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40172655","since":"2015-09-01","amended_by":"BGBl. II Nr. 174/2015"} -->
+<!-- {"label":"Anl. 2","id":"NOR40207229","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
 
 **Anlage 2**
 **LEHRPLAN DER NEUEN MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER**
@@ -2680,7 +2680,7 @@ Siehe Anlage 1.
 Siehe Anlage 1.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40140149","since":"2012-09-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40207230","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
 
 **Anlage 3**
 **LEHRPLAN DER NEUEN MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER**
@@ -2832,7 +2832,7 @@ Siehe Anlage 1.
 Siehe Anlage 1.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40140150","since":"2012-09-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR40207231","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
 
 **Anlage 4**
 **LEHRPLAN DER NEUEN MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER**
@@ -3004,7 +3004,7 @@ Siehe Anlage 1.
 Siehe Anlage 1.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40172656","since":"2015-09-01","amended_by":"BGBl. II Nr. 174/2015"} -->
+<!-- {"label":"Anl. 5","id":"NOR40201124","since":"2018-09-01","amended_by":"BGBl. II Nr. 71/2018"} -->
 
 **Anlage 5**
 **LEHRPLAN DER ABTEILUNGEN FÜR DEN UNTERRICHT IN SLOWENISCHER SPRACHE, DIE IN NEUEN MITTELSCHULEN MIT DEUTSCHER UNTERRICHTSSPRACHE EINGERICHTET SIND**
@@ -3035,10 +3035,11 @@ Siehe Anlage 1.
 | Physik | 3,5-10 |
 | Musikerziehung | 5-10 |
 | Bildnerische Erziehung | 5,5-12 |
-| Technisches und textiles Werken *4) | 5,5-12 |
+| Technisches und textiles Werken | 5,5-12 |
 | Bewegung und Sport | 11-19 |
 | Ernährung und Haushalt | 1-4 |
 | Verbindliche Übung Berufsorientierung | 0-1 | 0-1 | 1-2 | 1-2 | 2-4 *3) |
+| Verbindliche Übung Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-4*9) |
 | Sonstige verbindliche Übungen | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 | Gesamtwochenstundenzahl | 26-30 | 28-32 | 28-32 | 30-34 | 120 |
 **Freigegenstände und unverbindliche Übungen:**
@@ -3046,7 +3047,7 @@ Wie in Ziffer 2, wobei in Übereinstimmung mit dem Allgemeinen Bildungsziel zus�
 **Förderunterricht:**
 Wie in Ziffer 2.
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
-  - a) Pflichtgegenstände und verbindliche Übung bei Führung eines Schwerpunktes, der dem sprachlichen, humanistischen und geisteswissenschaftlichen Schwerpunktbereich zuzuordnen ist:
+  - a) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem sprachlichen, humanistischen und geisteswissenschaftlichen Schwerpunktbereich zuzuordnen ist:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 | Religion | 2 | 2 | 2 | 2 | 8 |
@@ -3061,12 +3062,13 @@ Wie in Ziffer 2.
 | Physik | - | 1 | 2 | 1 | 4 |
 | Musikerziehung | 2 | 1 | 1 | 1 | 5 |
 | Bildnerische Erziehung | 1 | 1 | 1 | 1 | 4 |
-| Technisches und textiles Werken *4) | 2 | 2 | 1 | 1 | 6 |
+| Technisches und textiles Werken | 2 | 2 | 1 | 1 | 6 |
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 |
 | Ernährung und Haushalt | - | 1 | - | - | 1 |
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
+| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
 | Gesamtwochenstundenzahl | 29 | 30 | 30-31 | 30-32 | 120 |
-  - b) Pflichtgegenstände und verbindliche Übung bei Führung eines Schwerpunktes, der dem naturwissenschaftlichen und mathematischen Schwerpunktbereich zuzuordnen ist:
+  - b) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem naturwissenschaftlichen und mathematischen Schwerpunktbereich zuzuordnen ist:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 | Religion | 2 | 2 | 2 | 2 | 8 |
@@ -3082,12 +3084,13 @@ Wie in Ziffer 2.
 | Physik | - | 1 | 2 | 2 | 5 |
 | Musikerziehung | 1 | 1 | 1 | 1 | 4 |
 | Bildnerische Erziehung | 2 | 1 | 1 | 1 | 5 |
-| Technisches und textiles Werken *4) | 1 | 1 | 1 | 2 | 5 |
+| Technisches und textiles Werken | 1 | 1 | 1 | 2 | 5 |
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 |
 | Ernährung und Haushalt | - | 1 | - | - | 1 |
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
+| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
 | Gesamtwochenstundenzahl | 28 | 29 | 30-31 | 32-33 | 120 |
-  - c) Pflichtgegenstände und verbindliche Übung bei Führung eines Schwerpunktes, der dem ökonomischen und lebenskundlichen (einschließlich praxisbezogenen) Schwerpunktbereich zuzuordnen ist:
+  - c) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem ökonomischen und lebenskundlichen (einschließlich praxisbezogenen) Schwerpunktbereich zuzuordnen ist:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 | Religion | 2 | 2 | 2 | 2 | 8 |
@@ -3102,12 +3105,13 @@ Wie in Ziffer 2.
 | Physik | 1 | 2 | 1 | 4 |
 | Musikerziehung | 1 | 1 | 1 | 1 | 4 |
 | Bildnerische Erziehung | 1 | 1 | 1 | 1 | 4 |
-| Technisches und textiles Werken *4) | 2 | 1 | 1 | 2 | 6 |
+| Technisches und textiles Werken | 2 | 1 | 1 | 2 | 6 |
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 |
 | Ernährung und Haushalt | - | 1 | 2 | - | 3 |
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
+| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
 | Gesamtwochenstundenzahl | 28 | 28 | 31-32 | 32-33 | 120 |
-  - d) Pflichtgegenstände und verbindliche Übung bei Führung eines Schwerpunktes, der dem musisch-kreativen Schwerpunktbereich zuzuordnen ist:
+  - d) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem musisch-kreativen Schwerpunktbereich zuzuordnen ist:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 | Religion | 2 | 2 | 2 | 2 | 8 |
@@ -3122,12 +3126,13 @@ Wie in Ziffer 2.
 | Physik | - | 1 | 2 | 1 | 4 |
 | Musikerziehung | 2 | 2 | 2 | 2 | 8 |
 | Bildnerische Erziehung | 2 | 1 | 2 | 2 | 7 |
-| Technisches und textiles Werken *4) | 1 | 2 | 2 | 2 | 7 |
+| Technisches und textiles Werken | 1 | 2 | 2 | 2 | 7 |
 | Bewegung und Sport | 3 | 3 | 2 | 2 | 10 |
 | Ernährung und Haushalt | - | 1 | - | - | 1 |
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
+| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
 | Gesamtwochenstundenzahl | 29 | 30 | 29-30 | 31-32 | 120 |
-  - e) Pflichtgegenstände und verbindliche Übung ohne Führung eines Schwerpunktes:
+  - e) Pflichtgegenstände und verbindliche Übungen ohne Führung eines Schwerpunktes:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
 | Religion | 2 | 2 | 2 | 2 | 8 |
@@ -3142,10 +3147,11 @@ Wie in Ziffer 2.
 | Physik | - | 1 | 2 | 1 | 4 |
 | Musikerziehung | 1 | 1 | 1 | 1 | 4 |
 | Bildnerische Erziehung | 2 | 1 | 1 | 2 | 6 |
-| Technisches und textiles Werken *4) | 2 | 2 | 1 | 1 | 6 |
+| Technisches und textiles Werken | 2 | 2 | 1 | 1 | 6 |
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 |
 | Ernährung und Haushalt | - | 1 | - | - | 1 |
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
+| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
 | Gesamtwochenstundenzahl | 29 | 29 | 30-31 | 31-32 | 120 |
 Beim Erlernen einer Volksgruppensprache können — anders als beim Erlernen einer Fremdsprache — besonders die lokalen Ressourcen genützt werden. Dies gelingt insbesondere im Rahmen von Projekten und Kooperationen mit außerschulischen Bereichen (zB Großeltern, Eltern, Vereine, Dorf, Stadtviertel, Wirtschaft …). Die dafür notwendigen Voraussetzungen schafft eine moderne, als „Community Education“ bezeichnete Pädagogik.
   - f) Freigegenstände und unverbindliche Übungen:
@@ -3166,7 +3172,7 @@ Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Sch�
 | Maschinschreiben | 2-8 |
 | Schach | 2-8 |
 | Spielmusik (Instrumentalmusik) | 2-8 |
-| Technisches Werken bzw. Textiles Werken | 2-8 |
+| Technisches und textiles Werken | 2-8 |
 | Verkehrserziehung | 2-8 |
 | Freigegenstand Fremdsprache | 6-12 |
 | Englisch |
@@ -3189,10 +3195,12 @@ Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt „För
 - *1) Bei Führung des Pflichtgegenstandes „Zweite lebende Fremdsprache“ sind mindestens sechs Wochenstunden über zwei Jahre vorzusehen und der Pflichtgegenstand „Lebende Fremdsprache“ ist als „Erste lebende Fremdsprache“ zu bezeichnen.
 - *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil.
 - *3) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
-- *4) Eine abwechselnde Führung der Gegenstandsteile „technisches Werken“ und „textiles Werken“ ist bei Bedarf möglich. Dabei ist darauf zu achten, dass innerhalb eines Schuljahres beide Gegenstandsteile gleich stark vertreten sind.
+(Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 - *6) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4 Klasse integriert in den Unterricht von Pflichtgegenständen.
 - *7) Es ist sowohl die ganzjährige als auch eine kürzere, auf aktuelle Anlässe reagierende, kursmäßige, allenfalls geblockte Führung möglich.
 - *8) Für Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch
+- *9) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+- *10) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
 - i) Bemerkungen zu den Stundentafeln:
 - 1) Unterrichtsgegenstände mit weniger als 2 Wochenstunden können in größeren Einheiten geblockt geführt werden.
 - 2) Für Schülerinnen und Schüler, die die allgemeine Schulpflicht in der 2. oder 3. Klasse vollenden, kann in der 1. und 2. Klasse bzw. in der 2. Klasse ein bestimmtes Angebot an zusätzlichen Freigegenständen vorgesehen werden (z. B. Ernährung und Haushalt, Berufsorientierung).
