@@ -27,7 +27,7 @@ language_status: "official"
 - 3. nach § 24 FPG zur Ausübung einer bloß vorübergehenden Erwerbstätigkeit berechtigt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40202973","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40205355","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes ist
@@ -51,7 +51,8 @@ language_status: "official"
 (Anm.: Z 18 aufgehoben durch BGBl. I Nr. 87/2012)
 - 19. Freizügigkeitsrichtlinie: die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG, 90/365/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77 in der Fassung der Berichtigung ABl. Nr. L 229 vom 29.06.2004 S. 35;
 - 20. Freizügigkeitsabkommen EG-Schweiz: das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6 und BGBl. III Nr. 133/2002;
-- 21. DSGVO: die Verordnung (EU) Nr. 679/2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DatenschutzGrundverordnung), ABl. L 119 vom 04.05.2016 S. 1, in der geltenden Fassung.
+- 21. DSGVO: die Verordnung (EU) Nr. 679/2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DatenschutzGrundverordnung), ABl. L 119 vom 04.05.2016 S. 1, in der geltenden Fassung;
+- 22. Unions- oder multilaterale Programme mit Mobilitätsmaßnahmen: von der Europäischen Union oder der Republik Österreich finanzierte Programme, die die Mobilität von Drittstaatsangehörigen in der Europäischen Union oder in Österreich fördern.
 (2) Niederlassung ist der tatsächliche oder zukünftig beabsichtigte Aufenthalt im Bundesgebiet zum Zweck
 - 1. der Begründung eines Wohnsitzes, der länger als sechs Monate im Jahr tatsächlich besteht;
 - 2. der Begründung eines Mittelpunktes der Lebensinteressen oder
@@ -63,7 +64,7 @@ language_status: "official"
 - 3. ein Unterhaltsanspruch zum Nachweis der Unterhaltsmittel nicht nur nach dessen Rechtgrundlage, sondern auch nach der tatsächlichen Höhe und der tatsächlichen Leistung
 zu beurteilen.
 (5) Im Sinne dieses Bundesgesetzes sind erkennungsdienstliche Daten: Lichtbilder, Papillarlinienabdrücke der Finger, äußerliche körperliche Merkmale und die Unterschrift.
-(6) Für einen Antrag auf Erteilung oder Verlängerung eines Aufenthaltstitels ist die Vorlage nur jeweils einer Haftungserklärung (Abs. 2 Z 15) zulässig. Treten mehrere Personen als Verpflichtete in einer Erklärung auf, dann haftet jeder von ihnen für den vollen Haftungsbetrag zur ungeteilten Hand.
+(6) Für einen Antrag auf Erteilung oder Verlängerung eines Aufenthaltstitels ist die Vorlage nur jeweils einer Haftungserklärung (Abs. 1 Z 15) zulässig. Treten mehrere Personen als Verpflichtete in einer Erklärung auf, dann haftet jeder von ihnen für den vollen Haftungsbetrag zur ungeteilten Hand.
 (7) Kurzfristige Inlands- und Auslandsaufenthalte, insbesondere zu Besuchszwecken, unterbrechen nicht die anspruchsbegründende oder anspruchsbeendende Dauer eines Aufenthalts oder einer Niederlassung. Gleiches gilt für den Fall, dass der Fremde das Bundesgebiet in Folge einer nachträglich behobenen Entscheidung nach dem FPG verlassen hat.
 
 ## § 3
@@ -161,14 +162,14 @@ betrauen und als dezentrale Informationszentren bezeichnen.
 (3) Inhabern von Anmeldebescheinigungen (Abs. 1 Z 1) oder Bescheinigungen des Daueraufenthalts (Abs. 2 Z 1) kann auf Antrag ein „Lichtbildausweis für EWR-Bürger“ mit fünfjähriger Gültigkeitsdauer ausgestellt werden. Der Lichtbildausweis für EWR-Bürger, die Aufenthaltskarte und die Daueraufenthaltskarte gelten als Identitätsdokumente. Form und Inhalt der Anmeldebescheinigung, der Bescheinigung des Daueraufenthalts, des Lichtbildausweises für EWR-Bürger, der Aufenthaltskarte und der Daueraufenthaltskarte legt der Bundesminister für Inneres durch Verordnung fest.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40198391","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 10","id":"NOR40205356","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Ungültigkeit und Gegenstandslosigkeit von Aufenthaltstiteln und Dokumentationen des unionsrechtlichen Aufenthaltsrechts**
 § 10. (1) Aufenthaltstitel und Dokumentationen des unionsrechtlichen Aufenthaltsrechts werden ungültig, wenn gegen Fremde eine Rückkehrentscheidung, ein Aufenthaltsverbot oder eine Ausweisung durchsetzbar oder rechtskräftig wird. Solche Fremde verlieren ihr Recht auf Aufenthalt. Ein Aufenthaltstitel oder eine Dokumentation des unionsrechtlichen Aufenthaltsrechts lebt von Gesetzes wegen wieder auf, sofern innerhalb ihrer ursprünglichen Geltungsdauer die Rückkehrentscheidung, das Aufenthaltsverbot oder die Ausweisung im Rechtsweg nachträglich behoben wird.
 (1a) Aufenthaltstitel gemäß §§ 41a Abs. 3 und 9 und 43 Abs. 3 werden ungültig, wenn dem Drittstaatsangehörigen im Rechtsweg nachträglich der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zuerkannt wird.
 (2) Aufenthaltstitel werden auch ungültig, wenn die Behörde mit Bescheid festgestellt hat, dass ein Drittstaatsangehöriger, ausgenommen Inhaber eines Aufenthaltstitels „Daueraufenthalt – EU“ (§ 45), nicht mehr in Österreich aufhältig oder niedergelassen ist.
 (3) Aufenthaltstitel und Dokumentationen des unionsrechtlichen Aufenthaltsrechts werden gegenstandslos, wenn
-- 1. dem Fremden ein weiterer Aufenthaltstitel oder eine weitere Dokumentation des unionsrechtlichen Aufenthaltsrechts nach diesem Bundesgesetz mit überschneidender Gültigkeit erteilt wird;
+- 1. dem Fremden ein weiterer Aufenthaltstitel oder eine weitere Dokumentation des unionsrechtlichen Aufenthaltsrechts nach diesem Bundesgesetz mit überschneidender Gültigkeit oder ein Visum D für Praktikanten gemäß § 20 Abs. 1 Z 10 FPG mit überschneidender Gültigkeit erteilt wird;
 - 2. der Fremde Österreicher, EWR-Bürger oder Schweizer Bürger wird;
 - 3. dem Fremden ein Aufenthaltstitel „Daueraufenthalt – EU“ eines anderen Mitgliedstaates erteilt wird;
 - 4. der Fremde im Besitz eines Aufenthaltstitels „Daueraufenthalt – EU“ ist und seit sechs Jahren nicht mehr in Österreich, aber innerhalb des EWR-Gebietes niedergelassen ist;
@@ -254,7 +255,7 @@ in dem Kalenderjahr, für das die Verordnung erlassen wird (Quotenjahr), höchst
 (8) Sofern eine wesentliche Änderung der Umstände dies notwendig macht, hat die Bundesregierung die Niederlassungsverordnung auch während ihrer Geltungsdauer unter Beachtung der Abs. 2 und 6 abzuändern.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40198594","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 19","id":"NOR40205357","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **6. Hauptstück**
 **Verfahren**
@@ -265,7 +266,7 @@ in dem Kalenderjahr, für das die Verordnung erlassen wird (Quotenjahr), höchst
 (4) Bei der Antragstellung hat der Fremde die erforderlichen erkennungsdienstlichen Daten zur Verfügung zu stellen und gegebenenfalls an der Ermittlung und Überprüfung dieser nach Maßgabe des § 35 Abs. 3 mitzuwirken; andernfalls ist sein Antrag zurückzuweisen. Bei Verlängerungsanträgen sind erkennungsdienstliche Daten nur mehr insoweit zu ermitteln, als diese bei der Behörde nicht vorliegen oder zur Feststellung der Identität des Betroffenen erforderlich sind.
 (5) Sofern bei der Erstantragsstellung die Ermittlung der erforderlichen erkennungsdienstlichen Daten auf Grund fehlender technischer Voraussetzungen nicht bereits bei Antragstellung bei der Berufsvertretungsbehörde erfolgte, hat dies durch die zuständige Inlandsbehörde zu erfolgen. Bei Verlängerungsanträgen erfolgt die Abnahme der erforderlichen erkennungsdienstlichen Daten bei jeder Antragstellung jedenfalls durch die zuständige Inlandsbehörde. Wenn dies im Interesse der Einfachheit, Zweckmäßigkeit und Sparsamkeit gelegen ist, kann der Landeshauptmann mit Verordnung einzelne oder mehrere Bezirksverwaltungsbehörden in seinem Wirkungsbereich beauftragen, die Erfassung dieser Daten auch von örtlich nicht zuständigen Bezirksverwaltungsbehörden vornehmen zu lassen; deren Handlungen sind der sachlich und örtlich zuständigen Behörde zuzurechnen.
 (6) Der Fremde hat der Behörde eine Zustelladresse und im Fall ihrer Änderung während des Verfahrens die neue Zustelladresse unverzüglich bekannt zu geben. Bei Erstanträgen, die im Ausland gestellt wurden, ist die Zustelladresse auch der Berufsvertretungsbehörde bekannt zu geben. Ist die persönliche Zustellung einer Ladung oder einer Verfahrensanordnung zum wiederholten Mal nicht möglich, kann das Verfahren eingestellt werden, wenn der Fremde bei Antragstellung über diesen Umstand belehrt wurde.
-(7) Aufenthaltstitel und Dokumentationen des unionsrechtlichen Aufenthaltsrechts dürfen Fremden, die das 14. Lebensjahr vollendet haben, nur persönlich ausgefolgt werden. Aufenthaltstitel und Dokumentationen des unionsrechtlichen Aufenthaltsrechts für unmündige Minderjährige dürfen nur an deren gesetzlichen Vertreter persönlich ausgefolgt werden. Anlässlich der Ausfolgung ist der Fremde nachweislich über die Vorschriften im Verfahren zur Verlängerung eines Aufenthaltstitels (§ 24) zu belehren. Fremden, die das 14. Lebensjahr vollendet haben, und den gesetzlichen Vertretern von unmündigen minderjährigen Fremden, kannabweichend von Satz 1 und 2 der Aufenthaltstitel oder die Dokumentation des unionsrechtlichen Aufenthaltsrechts auch zu eigenen Handen zugestellt (§ 21 Zustellgesetz, BGBl. Nr. 200/1982) werden, sofern sie im Inland rechtmäßig aufhältig sind, über eine Zustelladresse im Inland verfügen und § 21 Abs. 1 dem nicht entgegensteht.
+(7) Aufenthaltstitel und Dokumentationen des unionsrechtlichen Aufenthaltsrechts dürfen Fremden, die das 14. Lebensjahr vollendet haben, nur persönlich ausgefolgt werden. Aufenthaltstitel und Dokumentationen des unionsrechtlichen Aufenthaltsrechts für unmündige Minderjährige dürfen nur an deren gesetzlichen Vertreter persönlich ausgefolgt werden. Anlässlich der Ausfolgung ist der Fremde nachweislich über die Vorschriften im Verfahren zur Verlängerung eines Aufenthaltstitels (§ 24) zu belehren. Fremden, die das 14. Lebensjahr vollendet haben, und den gesetzlichen Vertretern von unmündigen minderjährigen Fremden, kann abweichend von Satz 1 und 2 der Aufenthaltstitel oder die Dokumentation des unionsrechtlichen Aufenthaltsrechts auch zu eigenen Handen zugestellt (§ 21 Zustellgesetz, BGBl. Nr. 200/1982) werden, sofern sie im Inland rechtmäßig aufhältig sind, über eine Zustelladresse im Inland verfügen und § 21 Abs. 1 dem nicht entgegensteht.
 (8) Die Behörde kann auf begründeten Antrag von Drittstaatsangehörigen die Heilung eines Mangels nach Abs. 1 bis 3 und 7 zulassen:
 - 1. im Fall eines unbegleiteten Minderjährigen (§ 2 Abs. 1 Z 17) zur Wahrung des Kindeswohls;
 - 2. zur Aufrechterhaltung des Privat- und Familienlebens im Sinne des Art. 8 EMRK (§ 11 Abs. 3) oder
@@ -277,11 +278,11 @@ Die Stellung eines solchen Antrages ist nur bis zur Erlassung des Bescheides zul
 (12) Unbeschadet des § 24 VwGVG kann eine mündliche Verhandlung durch das Verwaltungsgericht des Landes unterbleiben, wenn der Sachverhalt abschließend feststeht und der Beschwerdeführer im Ausland aufhältig und nicht zur Einreise in das oder zum Aufenthalt im Bundesgebiet berechtigt ist.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40198394","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 20","id":"NOR40205358","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Gültigkeitsdauer von Aufenthaltstiteln**
-§ 20. (1) Sofern nicht anderes bestimmt ist, sind befristete Aufenthaltstitel für die Dauer von zwölf Monaten beginnend mit dem Ausstellungsdatum auszustellen, es sei denn, es wurde eine kürzere Dauer der Aufenthaltstitel beantragt oder das Reisedokument weist nicht die entsprechende Gültigkeitsdauer auf.
-(1a) Aufenthaltstitel gemäß § 8 Abs. 1 Z 2, 4, 5, 6, 8, 9, 10 oder 11 sind für die Dauer von drei Jahren auszustellen, wenn der Fremde
+§ 20. (1) Befristete Aufenthaltstitel sind für die Dauer von zwölf Monaten oder für die in diesem Bundesgesetz bestimmte längere Dauer auszustellen, es sei denn, es wurde jeweils eine kürzere Dauer des Aufenthaltstitels beantragt oder das Reisedokument weist nicht die entsprechende Gültigkeitsdauer auf.
+(1a) Aufenthaltstitel gemäß § 8 Abs. 1 Z 2, 4, 5, 6, 8, 9 oder 10 sind für die Dauer von drei Jahren auszustellen, wenn der Fremde
 - 1. das Modul 1 der Integrationsvereinbarung (§ 9 IntG) erfüllt hat und
 - 2. in den letzten zwei Jahren durchgehend rechtmäßig im Bundesgebiet niedergelassen war,
 es sei denn, es wurde eine kürzere Dauer des Aufenthaltstitels beantragt oder das Reisedokument weist nicht die entsprechende Gültigkeitsdauer auf.
@@ -295,7 +296,7 @@ es sei denn, es wurde eine kürzere Dauer des Aufenthaltstitels beantragt oder d
 er die beabsichtigte Aufgabe der Niederlassung (§ 2 Abs. 2) der Behörde vorher mitgeteilt hat. Das Vorliegen der Voraussetzungen gemäß Z 1 oder 2 hat der Fremde nachzuweisen. Der Aufenthaltstitel „Daueraufenthalt – EU“ ist auch nach Aufgabe der Niederlassung auf Antrag zu verlängern.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40198395","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 21","id":"NOR40205359","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Verfahren bei Erstanträgen**
 § 21. (1) Erstanträge sind vor der Einreise in das Bundesgebiet bei der örtlich zuständigen Berufsvertretungsbehörde im Ausland einzubringen. Die Entscheidung ist im Ausland abzuwarten.
@@ -305,11 +306,11 @@ er die beabsichtigte Aufgabe der Niederlassung (§ 2 Abs. 2) der Behörde vorher
 - 3. Fremde bis längstens sechs Monate nach Verlust der österreichischen Staatsbürgerschaft, oder der Staatsangehörigkeit der Schweiz oder eines EWR-Staates;
 - 4. Kinder im Fall der Familienzusammenführung binnen sechs Monaten nach der Geburt, soweit der Zusammenführende, dem die Pflege und Erziehung zukommt, rechtmäßig aufhältig ist;
 - 5. Fremde, die zur visumfreien Einreise berechtigt sind, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts;
-- 6. Fremde, die eine „Niederlassungsbewilligung – Forscher“ (§ 43c) beantragen, und deren Familienangehörige jeweils nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts;
+- 6. Fremde, die eine „Niederlassungsbewilligung – Forscher“ (§ 43c) beantragen, und deren Familienangehörige sowie Fremde, die eine Aufenthaltsbewilligung „Student“ oder eine Aufenthaltsbewilligung „Freiwilliger“ beantragen, jeweils nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts;
 - 7. Drittstaatsangehörige, die einen Aufenthaltstitel „Rot-Weiß-Rot – Karte“ gemäß § 41 Abs. 1 beantragen, während ihres rechtmäßigen Aufenthaltes im Bundesgebiet mit einem Visum gemäß § 24a FPG;
-- 8. Drittstaatsangehörige, die gemäß § 1 Abs. 2 lit. i oder j AuslBG oder § 1 Z 5, 7 oder 9 AuslBVO vom Anwendungsbereich des AuslBG ausgenommen sind oder die unter § 1 Z 4 Personengruppenverordnung 2014 – PersGV 2014, BGBl. II Nr. 340/2013, fallen und die eine „Niederlassungsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“, eine Aufenthaltsbewilligung „Sonderfälle unselbständiger Erwerbstätigkeit“ oder eine Aufenthaltsbewilligung „Studierender“ beantragen, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts;
+- 8. Drittstaatsangehörige, die gemäß § 1 Abs. 2 lit. i oder j AuslBG oder § 1 Z 5, 7 oder 9 AuslBVO vom Anwendungsbereich des AuslBG ausgenommen sind oder die unter § 1 Z 4 Personengruppenverordnung 2014 – PersGV 2014, BGBl. II Nr. 340/2013, fallen und die eine „Niederlassungsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“ oder eine Aufenthaltsbewilligung „Sonderfälle unselbständiger Erwerbstätigkeit“ beantragen, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts;
 - 9. Drittstaatsangehörige, die über ein österreichisches Reife-, Reifeprüfungs- oder Diplomprüfungszeugnis einer in- oder ausländischen Schule verfügen, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts und
-- 10. Drittstaatsangehörige, die über einen gültigen Aufenthaltstitel „ICT“ eines anderen Mitgliedstaates (§ 58a) verfügen.
+- 10. Drittstaatsangehörige, die über einen gültigen Aufenthaltstitel „ICT“ eines anderen Mitgliedstaates (§ 58a) oder einen gültigen Aufenthaltstitel „Forscher“ eines anderen Mitgliedstaates (§ 61) verfügen.
 (3) Abweichend von Abs. 1 kann die Behörde auf begründeten Antrag die Antragstellung im Inland zulassen, wenn kein Erteilungshindernis gemäß § 11 Abs. 1 Z 1, 2 oder 4 vorliegt und die Ausreise des Fremden aus dem Bundesgebiet zum Zweck der Antragstellung nachweislich nicht möglich oder nicht zumutbar ist:
 - 1. im Fall eines unbegleiteten Minderjährigen (§ 2 Abs. 1 Z 17) zur Wahrung des Kindeswohls oder
 - 2. zur Aufrechterhaltung des Privat- und Familienlebens im Sinne des Art. 8 EMRK (§ 11 Abs. 3).
@@ -320,7 +321,7 @@ Die Stellung eines solchen Antrages ist nur bis zur Erlassung des Bescheides zul
 (7) Abs. 2 bis 6 gelten nicht für Drittstaatsangehörige, die einen Antrag auf erstmalige Erteilung einer Aufenthaltsbewilligung als unternehmensintern transferierter Arbeitnehmer (§ 58) beantragen.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40198396","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 21a","id":"NOR40205360","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Nachweis von Deutschkenntnissen**
 § 21a. (1) Drittstaatsangehörige haben mit der Stellung eines Erstantrages auf Erteilung eines Aufenthaltstitels gemäß § 8 Abs. 1 Z 2, 4, 5, 6, 8, 9 oder 10 Kenntnisse der deutschen Sprache nachzuweisen. Dieser Nachweis hat mittels eines allgemein anerkannten Sprachdiploms einer durch Verordnung gemäß Abs. 6 oder 7 bestimmten Einrichtung zu erfolgen, in welchem diese schriftlich bestätigt, dass der Drittstaatsangehörige über Kenntnisse der deutschen Sprache zumindest zur elementaren Sprachverwendung auf einfachstem Niveau verfügt. Das Sprachdiplom darf zum Zeitpunkt der Vorlage nicht älter als ein Jahr sein.
@@ -338,6 +339,7 @@ Die Stellung eines solchen Antrages ist nur bis zur Erlassung des Bescheides zul
 - 1. im Fall eines unbegleiteten Minderjährigen (§ 2 Abs. 1 Z 17) zur Wahrung des Kindeswohls, oder
 - 2. zur Aufrechterhaltung des Privat- und Familienlebens im Sinne des Art. 8 EMRK (§ 11 Abs. 3).
 Die Stellung eines solchen Antrages ist nur bis zur Erlassung des Bescheides zulässig. Über diesen Umstand ist der Drittstaatsangehörige zu belehren; § 13 Abs. 3 AVG gilt.
+(5a) Beabsichtigt die Behörde den Antrag nach Abs. 5 zurück- oder abzuweisen, so hat die Behörde darüber im verfahrensabschließenden Bescheid abzusprechen.
 (6) Durch Verordnung des Bundesministers für Inneres sind jene Einrichtungen zu bestimmen, deren Sprachdiplome als Nachweis gemäß Abs. 1 gelten.
 (7) Der Bundesminister für Europa, Integration und Äußeres kann im Einvernehmen mit dem Bundesminister für Inneres für den örtlichen Wirkungsbereich einer österreichischen Berufsvertretungsbehörde im Ausland durch Verordnung auch andere als in der Verordnung gemäß Abs. 6 genannte Einrichtungen bestimmen, deren Sprachdiplome als Nachweis gemäß Abs. 1 gelten, wenn diese Einrichtungen mit den in der Verordnung gemäß Abs. 6 genannten Einrichtungen vergleichbare Standards einhalten. Solche Verordnungen sind durch Anschlag an der Amtstafel der jeweiligen Berufsvertretungsbehörde kundzumachen und gelten für den Zeitraum eines Jahres ab Kundmachung.
 
@@ -555,7 +557,7 @@ vorliegt.
 (5) Der Aufenthaltstitel „Rot-Weiß-Rot – Karte“ ist für die Dauer von zwei Jahren auszustellen. Weist der Arbeitsvertrag im Falle des Abs. 1 oder Abs. 2 Z 1 bis 3 eine kürzere Dauer auf, ist der Aufenthaltstitel für einen um drei Monate über die Dauer des Arbeitsvertrags hinausgehenden Zeitraum, längstens jedoch für zwei Jahre auszustellen.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40206174","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 41a","id":"NOR40206175","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“**
 § 41a. (1) Drittstaatsangehörigen kann in einem Verfahren gemäß § 24 Abs. 4 oder § 26 ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ erteilt werden, wenn
@@ -646,22 +648,30 @@ verfügen.
 - 3. die zuständige regionale Geschäftsstelle des Arbeitsmarktservice bei begründeten Zweifeln auf Anfrage der Behörde das Vorliegen einer Tätigkeit gemäß Z 2 festgestellt hat.
 
 ## § 43c
-<!-- {"label":"§ 43c","id":"NOR40198409","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 43c","id":"NOR40205361","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **„Niederlassungsbewilligung – Forscher“**
-§ 43c. (1) Drittstaatsangehörigen kann eine „Niederlassungsbewilligung – Forscher“ mit bis zu zweijähriger Gültigkeitsdauer ausgestellt werden, wenn
-- 1. sie die Voraussetzungen des 1. Teiles erfüllen,
-- 2. eine Tätigkeit, die vom sachlichen Geltungsbereich des AuslBG ausgenommen ist, für eine Forschungseinrichtung ausüben und
-- 3. sie eine mit einer Forschungseinrichtung (§ 71 Abs. 1) abgeschlossene Aufnahmevereinbarung (§ 43d) nachweisen.
+§ 43c. (1) Drittstaatsangehörigen ist eine „Niederlassungsbewilligung – Forscher“ zu erteilen, wenn
+- 1. sie die Voraussetzungen des 1. Teiles mit Ausnahme des § 11 Abs. 2 Z 2 erfüllen,
+- 2. sie eine Tätigkeit, die gemäß § 1 Abs. 2 lit. h AuslBG vom sachlichen Geltungsbereich des AuslBG ausgenommen ist, für eine Forschungseinrichtung ausüben,
+- 3. sie eine mit einer Forschungseinrichtung (§ 71 Abs. 1) abgeschlossene Aufnahmevereinbarung (§ 43d) nachweisen und
+- 4. die zuständige regionale Geschäftsstelle des Arbeitsmarktservice bei begründeten Zweifeln auf Anfrage der Behörde das Vorliegen einer Tätigkeit gemäß Z 2 festgestellt hat.
+(2) Drittstaatsangehörigen, die eine Forschungstätigkeit gemäß Abs. 1 Z 2 abgeschlossen haben und die nochmalige Erteilung eines Aufenthaltstitels gemäß § 43c oder die Erteilung eines Aufenthaltstitels gemäß § 41 oder § 42 anstreben, kann die „Niederlassungsbewilligung – Forscher“ im Rahmen eines Verfahrens nach § 24 Abs. 1 einmalig zum Zweck der Arbeitssuche oder der Unternehmensgründung für die Dauer von zwölf Monaten (§ 20 Abs. 1) verlängert werden, sofern die Voraussetzungen des 1. Teiles mit Ausnahme des § 11 Abs. 2 Z 2 weiter vorliegen.
+(3) Die Änderung des Aufenthaltszwecks als Inhaber einer „Niederlassungsbewilligung – Forscher“ gemäß Abs. 2 im Rahmen eines Zweckänderungsverfahrens (§ 26) oder eines Verfahrens gemäß § 24 Abs. 4 ist nur in den Fällen der §§ 41, 42, 43c oder 47 Abs. 2 zulässig.
+(4) Entscheidungen über die Erteilung einer „Niederlassungsbewilligung – Forscher“ sind von der zuständigen Niederlassungs- und Aufenthaltsbehörde unverzüglich, längstens jedoch binnen acht Wochen zu treffen.
+(5) Die „Niederlassungsbewilligung – Forscher“ ist für die Dauer von zwei Jahren auszustellen, es sei denn, die Aufnahmevereinbarung weist eine kürzere Dauer auf. In diesen Fällen ist der Aufenthaltstitel für einen um drei Monate über die Dauer der Aufnahmevereinbarung hinausgehenden Zeitraum auszustellen.
 
 ## § 43d
-<!-- {"label":"§ 43d","id":"NOR40198410","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 43d","id":"NOR40205362","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Aufnahmevereinbarung**
 § 43d. Die Forschungseinrichtung hat vor Abschluss einer Aufnahmevereinbarung die Qualifikation des Forschers für das konkrete Forschungsprojekt zu prüfen. Diese hat jedenfalls zu enthalten:
 - 1. die Vertragspartner;
-- 2. den Zweck, die Dauer, den Umfang und die Finanzierung des konkreten Forschungsprojektes;
-- 3. Angaben über das monatliche Bruttoentgelt oder diesem gleichzusetzende Einkünfte.
+- 2. den Zweck, die Dauer und die Finanzierung des konkreten Forschungsprojektes;
+- 3. Angaben über das monatliche Bruttoentgelt oder diesem gleichzusetzende Einkünfte;
+- 4. die Zusage der Forschungseinrichtung zur Aufnahme des Drittstaatsangehörigen;
+- 5. die Zusage des Forschers, dass er sich bemühen wird, die Forschungstätigkeit abzuschließen;
+- 6. gegebenenfalls Angaben zu einem beabsichtigten Aufenthalt als Forscher in einem weiteren Mitgliedstaat, falls dieser zum Zeitpunkt der Antragstellung bereits bekannt ist.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40198411","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
@@ -708,11 +718,11 @@ er die beabsichtigte Aufgabe der Niederlassung (§ 2 Abs. 2) der Behörde vorher
 Der Zeitraum zwischen Einbringung des Antrages auf internationalen Schutz (§ 17 Abs. 2 AsylG 2005) und Zuerkennung des Status des Asylberechtigten oder des subsidiär Schutzberechtigten ist zur Hälfte, sofern dieser Zeitraum 18 Monate übersteigt zur Gänze, auf die Fünfjahresfrist anzurechnen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40198414","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 46","id":"NOR40205363","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Bestimmungen über die Familienzusammenführung**
 § 46. (1) Familienangehörigen von Drittstaatsangehörigen ist ein Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ zu erteilen, wenn sie die Voraussetzungen des 1. Teiles erfüllen, und
-- 1. der Zusammenführende einen Aufenthaltstitel „Rot-Weiß-Rot – Karte“ gemäß § 41, einen Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ gemäß § 41a Abs. 1, 4 oder 7a, eine Niederlassungsbewilligung gemäß § 43 Abs. 1, eine „Niederlassungsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“, sofern dieser Niederlassungsbewilligung eine Tätigkeit gemäß § 1 Abs. 2 lit. i AuslBG zu Grunde liegt, oder eine „Niederlassungsbewilligung – Forscher“ gemäß § 43c innehat,
+- 1. der Zusammenführende einen Aufenthaltstitel „Rot-Weiß-Rot – Karte“ gemäß § 41, einen Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ gemäß § 41a Abs. 1, 4 oder 7a, eine Niederlassungsbewilligung gemäß § 43 Abs. 1, eine „Niederlassungsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“, sofern dieser Niederlassungsbewilligung eine Tätigkeit gemäß § 1 Abs. 2 lit. f und i AuslBG zu Grunde liegt, oder eine „Niederlassungsbewilligung – Forscher“ gemäß § 43c innehat,
 - 1a. der Zusammenführende als nunmehriger Inhaber eines Aufenthaltstitels „Daueraufenthalt – EU“ ursprünglich einen Aufenthaltstitel nach Z 1 innehatte,
 - 2. ein Quotenplatz vorhanden ist und der Zusammenführende
   - a) einen Aufenthaltstitel „Daueraufenthalt – EU“ innehat,
@@ -724,10 +734,11 @@ Der Zeitraum zwischen Einbringung des Antrages auf internationalen Schutz (§ 17
 (4) Familienangehörigen von Drittstaatsangehörigen ist eine „Niederlassungsbewilligung“ zu erteilen, wenn
 - 1. sie die Voraussetzungen des 1. Teiles erfüllen,
 - 2. ein Quotenplatz vorhanden ist und
-- 3. der Zusammenführende eine „Niederlassungsbewilligung“, eine „Niederlassungsbewilligung – Angehöriger“, eine „Niederlassungsbewilligung – Künstler“ oder eine „Niederlassungsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“, es sei denn der „Niederlassungsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“ liegt eine Tätigkeit gemäß § 1 Abs. 2 lit. i AuslBG zu Grunde, innehat.
+- 3. der Zusammenführende eine „Niederlassungsbewilligung“, eine „Niederlassungsbewilligung – Angehöriger“, eine „Niederlassungsbewilligung – Künstler“ oder eine „Niederlassungsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“, es sei denn der „Niederlassungsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“ liegt eine Tätigkeit gemäß § 1 Abs. 2 lit. f und i AuslBG zu Grunde, innehat.
 (5) Familienangehörigen von Drittstaatsangehörigen gemäß §§ 43 Abs. 2 oder 44 kann eine „Niederlassungsbewilligung – ausgenommen Erwerbstätigkeit“ erteilt werden, wenn
 - 1. sie die Voraussetzungen des 1. Teiles erfüllen und
 - 2. im Fall von Familienangehörigen von Drittstaatsangehörigen im Sinne des § 44 Abs. 1 ein Quotenplatz vorhanden ist.
+(6) Entscheidungen über die Erteilung eines Aufenthaltstitels „Rot-Weiß-Rot – Karte plus“ an Familienangehörige von Inhabern einer „Niederlassungsbewilligung – Forscher“ gemäß § 43c sind von der zuständigen Niederlassungs- und Aufenthaltsbehörde unverzüglich, längstens jedoch binnen acht Wochen zu treffen. Die Geltungsdauer des Aufenthaltstitels „Rot-Weiß-Rot – Karte plus“ richtet sich dabei nach der Geltungsdauer des Aufenthaltstitels des Zusammenführenden.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40149042","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
@@ -796,7 +807,7 @@ Erwächst die negative Entscheidung der regionalen Geschäftsstelle des Arbeitsm
 (3) Anträge gemäß Abs. 1 und 2 sind binnen einer Frist von einem Monat ab Einreise zu stellen, sofern sie nicht im Ausland eingebracht werden. Der Antragsteller ist bis zur rechtskräftigen Entscheidung über den Antrag rechtmäßig im Bundesgebiet aufhältig. In solchen Fällen hat die Behörde binnen einer Frist von vier Monaten zu entscheiden. Die Antragstellung ist auf Antrag zu bestätigen. Der Bundesminister für Inneres ist ermächtigt, Form und Inhalt der Bestätigung durch Verordnung festzulegen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40128787","since":"2011-07-01","amended_by":"BGBl. I Nr. 38/2011"} -->
+<!-- {"label":"§ 51","id":"NOR40205364","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **4. Hauptstück**
 **Unionsrechtliches Aufenthaltsrecht**
@@ -808,7 +819,7 @@ Erwächst die negative Entscheidung der regionalen Geschäftsstelle des Arbeitsm
 (2) Die Erwerbstätigeneigenschaft als Arbeitnehmer oder Selbständiger gemäß Abs. 1 Z 1 bleibt dem EWR-Bürger, der diese Erwerbstätigkeit nicht mehr ausübt, erhalten, wenn er
 - 1. wegen einer Krankheit oder eines Unfalls vorübergehend arbeitsunfähig ist;
 - 2. sich als Arbeitnehmer bei ordnungsgemäß bestätigter unfreiwilliger Arbeitslosigkeit nach mehr als einjähriger Beschäftigung der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice zur Verfügung stellt;
-- 3. sich als Arbeitnehmer bei ordnungemäß bestätigter unfreiwilliger Arbeitslosigkeit nach Ablauf seines auf weniger als ein Jahr befristeten Arbeitsvertrages oder bei im Laufe der ersten zwölf Monate eintretender unfreiwilliger Arbeitslosigkeit der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice zur Verfügung stellt, wobei in diesem Fall die Erwerbstätigeneigenschaft während mindestens sechs Monaten erhalten bleibt, oder
+- 3. sich als Arbeitnehmer bei ordnungsgemäß bestätigter unfreiwilliger Arbeitslosigkeit nach Ablauf seines auf weniger als ein Jahr befristeten Arbeitsvertrages oder bei im Laufe der ersten zwölf Monate eintretender unfreiwilliger Arbeitslosigkeit der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice zur Verfügung stellt, wobei in diesem Fall die Erwerbstätigeneigenschaft während mindestens sechs Monaten erhalten bleibt, oder
 - 4. eine Berufsausbildung beginnt, wobei die Aufrechterhaltung der Erwerbstätigeneigenschaft voraussetzt, dass zwischen dieser Ausbildung und der früheren beruflichen Tätigkeit ein Zusammenhang besteht, es sei denn, der Betroffene hat zuvor seinen Arbeitsplatz unfreiwillig verloren.
 (3) Der EWR-Bürger hat diese Umstände, wie auch den Wegfall der in Abs. 1 Z 1 bis 3 genannten Voraussetzungen der Behörde unverzüglich, bekannt zu geben. Der Bundesminister für Inneres ist ermächtigt, die näheren Bestimmungen zur Bestätigung gemäß Abs. 2 Z 2 und 3 mit Verordnung festzulegen.
 
@@ -919,6 +930,12 @@ Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstäti
 **Schweizer Bürger und deren Angehörige sowie Angehörige von Österreichern**
 § 57. Die Bestimmungen der §§ 51 bis 56 finden auch auf Schweizer Bürger, die das ihnen auf Grund des Freizügigkeitsabkommens EG-Schweiz zukommende Aufenthaltsrecht von mehr als drei Monaten in Anspruch genommen haben, und deren Angehörige Anwendung. Für Angehörige von Österreichern gelten die Bestimmungen der §§ 52 bis 56 sinngemäß, sofern der Österreicher sein unionsrechtliches oder das ihm auf Grund des Freizügigkeitsabkommens EG-Schweiz zukommende Aufenthaltsrecht von mehr als drei Monaten in einem anderen EWR-Mitgliedstaat oder in der Schweiz in Anspruch genommen hat und im Anschluss an diesen Aufenthalt nach Österreich nicht bloß vorübergehend zurückkehrt.
 
+## § 57a
+<!-- {"label":"§ 57a","id":"NOR40205371","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+
+**Verordnungsermächtigung zur Durchführung eines Austrittsabkommens gemäß Art. 50 EUV**
+§ 57a. Der Bundesminister für Inneres ist ermächtigt, die zur Durchführung eines Austrittsabkommens gemäß Art. 50 EUV im Geltungsbereich dieses Bundesgesetzes erforderlichen Bestimmungen, insbesondere zum Verfahren, mit Verordnung festzulegen.
+
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40198417","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
 
@@ -968,6 +985,19 @@ Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstäti
 § 2 Abs. 4 AuslBG bleibt unberührt.
 (2) Nach Erteilung einer Aufenthaltsbewilligung nach Abs. 1 hat die Behörde die Bewilligungen und jeweils eine Kopie des Vertrages und der Feststellung der regionalen Geschäftsstelle des Arbeitsmarktservice der für die Vollziehung des Ausländerbeschäftigungsgesetzes zuständigen Abgabenbehörde nach Maßgabe der Bestimmungen des Abgabenverwaltungsorganisationsgesetzes AVOG, BGBl. Nr. 18/1975, zu übermitteln, in deren örtlichen Zuständigkeitsbereich der Auftraggeber seinen Sitz hat. Hat der Auftraggeber keinen Sitz im Inland, sind diese der nach dem Wohnsitz des Drittstaatsangehörigen zuständigen Abgabenbehörde nach Maßgabe der Bestimmungen des AVOG zu übermitteln. Die Behörde hat den Drittstaatsangehörigen bei der Antragstellung von dieser Übermittlung nachweislich in Kenntnis zu setzen.
 
+## § 61
+<!-- {"label":"§ 61","id":"NOR40205372","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+
+**Drittstaatsangehörige mit einem Aufenthaltstitel „Forscher“ eines anderen Mitgliedstaates**
+§ 61. (1) Drittstaatsangehörigen, die einen gültigen Aufenthaltstitel „Forscher“ eines anderen Mitgliedstaates besitzen, ist eine Aufenthaltsbewilligung als mobiler Forscher („Forscher-Mobilität“) auszustellen, wenn
+- 1. sie die Voraussetzungen des 1. Teiles mit Ausnahme des § 11 Abs. 2 Z 2 erfüllen,
+- 2. sie eine Tätigkeit, die gemäß § 1 Abs. 2 lit. h AuslBG vom sachlichen Geltungsbereich des AuslBG ausgenommen ist, für eine Forschungseinrichtung ausüben,
+- 3. sie eine mit einer Forschungseinrichtung (§ 71 Abs. 1) abgeschlossene Aufnahmevereinbarung (§ 43d) nachweisen,
+- 4. die zuständige regionale Geschäftsstelle des Arbeitsmarktservice bei begründeten Zweifeln auf Anfrage der Behörde das Vorliegen einer Tätigkeit gemäß Z 2 festgestellt hat und
+- 5. die Gesamtaufenthaltsdauer gemäß Abs. 2 nicht überschritten wird.
+(2) Die Aufenthaltsbewilligung als mobiler Forscher ist grundsätzlich mit der Dauer der im Bundesgebiet ausgeübten Forschungstätigkeit, längstens jedoch mit der Gültigkeitsdauer des Aufenthaltstitels „Forscher“ des anderen Mitliedstaates zu befristen und kann bis zu einer Gesamtaufenthaltsdauer von zwei Jahren im Bundesgebiet verlängert werden.
+(3) Entscheidungen über die Erteilung einer Aufenthaltsbewilligung als mobiler Forscher sind von der zuständigen Niederlassungs- und Aufenthaltsbehörde unverzüglich, längstens jedoch binnen acht Wochen zu treffen.
+
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40198420","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
 
@@ -993,18 +1023,24 @@ Eine Haftungserklärung ist zulässig.
 (3) Dient der Aufenthalt des Drittstaatsangehörigen dem Besuch einer Schule im Sinne des Abs. 1, ist die Verlängerung einer Aufenthaltsbewilligung für diesen Zweck nur zulässig, wenn der Drittstaatsangehörige einen Nachweis über den Schulerfolg und in den Fällen des Abs. 1 Z 5 darüber hinaus über die Aufnahme als ordentlicher Schüler erbringt. Wurde die Aufnahme als außerordentlicher Schüler gemäß § 4 Abs. 3 zweiter Satz des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, von der Schulbehörde um weitere zwölf Monate verlängert, kann in den Fällen des Abs. 1 Z 5 trotz fehlendem Nachweis über die Aufnahme als ordentlicher Schüler die Aufenthaltsbewilligung einmalig verlängert werden. Liegen Gründe vor, die der Einflusssphäre des Drittstaatsangehörigen entzogen, unabwendbar oder unvorhersehbar sind, kann trotz Fehlens des Schulerfolges eine Aufenthaltsbewilligung verlängert werden.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40198422","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 64","id":"NOR40205365","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
-**Studierende**
-§ 64. (1) Drittstaatsangehörigen kann eine Aufenthaltsbewilligung für Studierende ausgestellt werden, wenn sie
-- 1. die Voraussetzungen des 1. Teiles erfüllen und
-- 2. ein ordentliches oder außerordentliches Studium an einer Universität, Fachhochschule, akkreditierten Privatuniversität, Pädagogischen Hochschule, anerkannten privaten Pädagogischen Hochschule oder einen anerkannten privaten Studiengang oder anerkannten privaten Hochschullehrgang absolvieren und im Fall eines Universitätslehrganges dieser nicht ausschließlich der Vermittlung einer Sprache dient.
+**Studenten**
+§ 64. (1) Drittstaatsangehörigen ist eine Aufenthaltsbewilligung als Student auszustellen, wenn sie
+- 1. die Voraussetzungen des 1. Teiles mit Ausnahme des § 11 Abs. 2 Z 2 erfüllen und
+- 2. ein ordentliches Studium an einer Universität, Fachhochschule, akkreditierten Privatuniversität, öffentlichen oder privaten Pädagogischen Hochschule gemäß dem Hochschulgesetz 2005, BGBl. I Nr. 30/2006, absolvieren,
+- 3. ein außerordentliches Studium im Rahmen eines Universitätslehrganges gemäß § 56 Universitätsgesetz 2002, eines Lehrganges zur Weiterbildung gemäß § 9 Fachhochschul-Studiengesetz, eines Universitätslehrganges gemäß § 3 Abs. 4 Privatuniversitätengesetz, BGBl. I Nr. 74/2011, oder eines Hochschullehrganges gemäß § 39 Hochschulgesetz 2005 absolvieren, dieses mindestens 40 ECTS-Anrechnungspunkte umfasst und nicht ausschließlich der Vermittlung einer Sprache dient,
+- 4. ein außerordentliches Studium im Rahmen eines Universitätslehrganges gemäß § 56 Universitätsgesetz 2002, eines Lehrganges zur Weiterbildung gemäß § 9 Fachhochschul-Studiengesetz, eines Universitätslehrganges gemäß § 3 Abs. 4 Privatuniversitätengesetz oder eines Hochschullehrganges gemäß § 39 Hochschulgesetz 2005 absolvieren, welches auf die in der Zulassungsentscheidung vorgeschriebene Ergänzungsprüfung vorbereitet,
+- 5. ein außerordentliches Studium zur Herstellung der Gleichwertigkeit ihres ausländischen Studienabschlusses gemäß § 90 Abs. 4 Universitätsgesetz 2002, § 6 Abs. 6 Fachhochschul-Studiengesetz oder § 68 Abs. 4 Hochschulgesetz 2005 absolvieren,
+- 6. ein außerordentliches Studium zum Besuch einzelner Lehrveranstaltungen aus wissenschaftlichen Fächern, sofern das in Z 4 genannte außerordentliche Studium erfolgreich abgeschlossen wurde und das Aufnahme- oder Eignungsverfahren aus nicht vom Drittstaatsangehörigen zu vertretenden Gründen erst im darauffolgenden Semester absolviert werden kann, oder
+- 7. ein in Z 2 angeführtes Studium abgeschlossen haben und im Anschluss daran eine für die Berufsausübung gesetzlich verpflichtende fachliche Ausbildung absolvieren.
 Eine Haftungserklärung ist zulässig.
-(2) Die Ausübung einer Erwerbstätigkeit richtet sich nach dem Ausländerbeschäftigungsgesetz. Diese Erwerbstätigkeit darf das Erfordernis des Studiums als ausschließlicher Aufenthaltszweck nicht beeinträchtigen.
-(3) Dient der Aufenthalt des Drittstaatsangehörigen der Durchführung eines ordentlichen oder außerordentlichen Studiums, ist die Verlängerung einer Aufenthaltsbewilligung für diesen Zweck nur zulässig, wenn dieser nach den maßgeblichen studienrechtlichen Vorschriften einen Studienerfolgsnachweis der Universität, Fachhochschule, akkreditierten Privatuniversität, Pädagogischen Hochschule oder anerkannten privaten Pädagogischen Hochschule erbringt. Gleiches gilt beim Besuch eines anerkannten privaten Studienganges oder anerkannten privaten Hochschullehrganges. Liegen Gründe vor, die der Einflusssphäre des Drittstaatsangehörigen entzogen, unabwendbar oder unvorhersehbar sind, kann trotz Fehlens des Studienerfolges eine Aufenthaltsbewilligung verlängert werden.
-(4) Drittstaatsangehörigen, die ein Studium gemäß Abs. 1 Z 2 erfolgreich abgeschlossen haben und die Erteilung eines Aufenthaltstitels gemäß § 41 anstreben, kann die Aufenthaltsbewilligung für Studierende im Rahmen eines Verfahrens nach § 24 Abs. 1 einmalig zum Zweck der Arbeitssuche für die Dauer von zwölf Monaten (§ 20 Abs. 1) verlängert werden, sofern die Voraussetzungen des 1. Teils weiter vorliegen.
-(5) Die Änderung des Aufenthaltszwecks als Inhaber einer Aufenthaltsbewilligung für Studierende gemäß Abs. 4 im Rahmen eines Zweckänderungsverfahrens (§ 26) oder eines Verfahrens gemäß § 24 Abs. 4 ist nur in den Fällen des § 41 oder § 47 Abs. 2 zulässig.
-(Anm.: Abs. 6 aufgehoben durch Art. 1 Z 74, BGBl. I Nr. 145/2017)
+(2) Dient der Aufenthalt des Drittstaatsangehörigen der Durchführung eines ordentlichen oder außerordentlichen Studiums, ist die Verlängerung einer Aufenthaltsbewilligung für diesen Zweck nur zulässig, wenn dieser nach den maßgeblichen studienrechtlichen Vorschriften einen Studienerfolgsnachweis der Universität, Fachhochschule, akkreditierten Privatuniversität oder Pädagogischen Hochschule erbringt und in den Fällen des Abs. 1 Z 4 darüber hinaus spätestens innerhalb von zwei Jahren die Zulassung zu einem Studium gemäß Abs. 1 Z 2 nachweist. Dient der Aufenthalt des Drittstaatsangehörigen der Durchführung einer gesetzlich verpflichtenden fachlichen Ausbildung gemäß Abs. 1 Z 7, ist die Verlängerung einer Aufenthaltsbewilligung zu diesem Zweck nur zulässig, wenn der Drittstaatsangehörige einen angemessenen Ausbildungsfortschritt nach Maßgabe der der jeweiligen Ausbildung zugrundeliegenden gesetzlichen Vorschriften erbringt. Liegen Gründe vor, die der Einflusssphäre des Drittstaatsangehörigen entzogen, unabwendbar oder unvorhersehbar sind, kann trotz Fehlens des Studienerfolges oder Ausbildungsfortschrittes eine Aufenthaltsbewilligung verlängert werden.
+(3) Die Ausübung einer Erwerbstätigkeit richtet sich nach dem AuslBG. Diese Erwerbstätigkeit darf das Erfordernis des Studiums als ausschließlichen Aufenthaltszweck nicht beeinträchtigen.
+(4) Drittstaatsangehörigen, die ein Studium oder eine Ausbildung gemäß Abs. 1 Z 2, 3, 5 oder 7 erfolgreich abgeschlossen haben und die Erteilung eines Aufenthaltstitels gemäß §§ 41, 42 oder 43c anstreben, kann die Aufenthaltsbewilligung als Student im Rahmen eines Verfahrens nach § 24 Abs. 1 einmalig zum Zweck der Arbeitssuche oder der Unternehmensgründung für die Dauer von zwölf Monaten (§ 20 Abs. 1) verlängert werden, sofern die Voraussetzungen des 1. Teiles mit Ausnahme des § 11 Abs. 2 Z 2 weiter vorliegen.
+(5) Die Änderung des Aufenthaltszwecks als Inhaber einer Aufenthaltsbewilligung als Student gemäß Abs. 4 im Rahmen eines Zweckänderungsverfahrens (§ 26) oder eines Verfahrens gemäß § 24 Abs. 4 ist nur in den Fällen der §§ 41, 42, 43c oder 47 Abs. 2 zulässig.
+(6) Entscheidungen über die Erteilung einer Aufenthaltsbewilligung als Student sind von der zuständigen Niederlassungs- und Aufenthaltsbehörde unverzüglich, längstens jedoch binnen 90 Tagen zu treffen.
+(7) Die Aufenthaltsbewilligung als Student ist an Drittstaatsangehörige, die an einem Unions- oder multilateralen Programm mit Mobilitätsmaßnahmen (§ 2 Abs. 1 Z 22) teilnehmen oder für die eine Vereinbarung zwischen zwei oder mehreren Hochschuleinrichtungen gilt, für die Dauer von zwei Jahren auszustellen.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40149050","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
@@ -1025,21 +1061,39 @@ Eine Haftungserklärung ist zulässig.
 - 6. der Fremde in den letzten drei Jahren vor der Antragstellung keine Aufenthaltsbewilligung Sozialdienstleistende innegehabt hat.
 (2) Die Aufenthaltsbewilligung ist befristet für höchstens ein Jahr auszustellen und nicht verlängerbar. Die Änderung des Aufenthaltszwecks oder des Aufenthaltstitels im Rahmen eines Zweckänderungsverfahrens (§ 26) oder eines Verfahrens gemäß § 24 Abs. 4 ist, ausgenommen in den Fällen des § 47 Abs. 2, nicht zulässig. Ebenso wenig darf Inhabern einer Aufenthaltsbewilligung mit anderem Zweckumfang oder eines anderen Aufenthaltstitels eine Aufenthaltsbewilligung für Sozialdienstleistende im Rahmen dieser Verfahren (§§ 24 Abs. 4 und 26) erteilt werden.
 
+## § 67
+<!-- {"label":"§ 67","id":"NOR40205373","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+
+**Freiwillige**
+§ 67. (1) Drittstaatsangehörigen ist eine Aufenthaltsbewilligung als Freiwilliger auszustellen, wenn
+- 1. sie die Voraussetzungen des 1. Teiles mit Ausnahme des § 11 Abs. 2 Z 2 erfüllen,
+- 2. sie eine Tätigkeit im Rahmen des Europäischen Freiwilligendienstes im Sinne des § 2 Abs. 2 letzter Satz Freiwilligengesetz, BGBl. I Nr. 17/2012, ausüben, die gemäß § 1 Abs. 2 lit. j AuslBG vom sachlichen Geltungsbereich des AuslBG ausgenommen ist,
+- 3. sie eine abgeschlossene Vereinbarung über die Ableistung des Freiwilligendienstes mit einer aufnehmenden Organisation nachweisen und
+- 4. die zuständige regionale Geschäftsstelle des Arbeitsmarktservice bei begründeten Zweifeln auf Anfrage der Behörde das Vorliegen einer Tätigkeit gemäß Z 2 festgestellt hat.
+Eine Haftungserklärung ist zulässig.
+(2) Eine Vereinbarung nach Abs. 1 Z 3 hat jedenfalls zu enthalten:
+- 1. eine Beschreibung des Freiwilligendienstes und Angaben zu dessen Dauer;
+- 2. Angaben zu den Bedingungen der Tätigkeit, insbesondere zu Betreuung und Dienstzeiten des Freiwilligen;
+- 3. Angaben zu den zur Verfügung stehenden Mitteln, um für den Unterhalt und die Unterkunft des Freiwilligen zu sorgen, inklusive Taschengeld des Freiwilligen;
+- 4. gegebenenfalls Angaben zur Ausbildung, die der Freiwillige zur ordnungsgemäßen Ausübung seines Freiwilligendienstes erhält.
+(3) Entscheidungen über die Erteilung einer Aufenthaltsbewilligung als Freiwilliger sind von der zuständigen Niederlassungs- und Aufenthaltsbehörde unverzüglich, längstens jedoch binnen 90 Tagen zu treffen.
+
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40198424","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 69","id":"NOR40205366","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Familiengemeinschaft**
 § 69. (1) Familienangehörigen von Zusammenführenden (§ 2 Abs. 1 Z 10), die eine Aufenthaltsbewilligung besitzen, kann eine abgeleitete Aufenthaltsbewilligung erteilt werden, wenn sie die Voraussetzungen des 1. Teiles erfüllen. Die Geltungsdauer der Aufenthaltsbewilligung richtet sich nach der Geltungsdauer der Aufenthaltsbewilligung des Drittstaatsangehörigen.
-(2) Abs. 1 gilt nicht für Familienangehörige von Drittstaatsangehörigen, denen eine Aufenthaltsbewilligung für Betriebsentsandte (§ 59), für Selbständige (§ 60), für Schüler (§ 63), für Sonderfälle unselbständiger Erwerbstätigkeit (§ 62), sofern der Aufenthaltsbewilligung für Sonderfälle unselbständiger Erwerbstätigkeit eine Tätigkeit gemäß § 1 Z 10 AuslBVO zu Grunde liegt, oder Sozialdienstleistende (§ 66) erteilt wurde.
-(3) Entscheidungen über die Erteilung einer Aufenthaltsbewilligung an Familienangehörige von Drittstaatsangehörigen mit einer Aufenthaltsbewilligung als unternehmensintern transferierter Arbeitnehmer (§ 58) oder einer Aufenthaltsbewilligung als mobiler unternehmensintern transferierter Arbeitnehmer (§ 58a) sind von der zuständigen Niederlassungs- und Aufenthaltsbehörde unverzüglich, längstens jedoch binnen acht Wochen zu treffen.
+(1a) Abweichend von Abs. 1 erster Satz entfällt bei Familienangehörigen von Inhabern einer Aufenthaltsbewilligung als mobiler Forscher (§ 61) die Voraussetzung des § 11 Abs. 2 Z 2, wenn nachgewiesen wird, dass sie sich als Familienangehörige des Inhabers der Aufenthaltsbewilligung als mobiler Forscher bereits im anderen Mitgliedstaat aufgehalten haben.
+(2) Abs. 1 gilt nicht für Familienangehörige von Drittstaatsangehörigen, denen eine Aufenthaltsbewilligung für Betriebsentsandte (§ 59), für Selbständige (§ 60), für Schüler (§ 63), für Sonderfälle unselbständiger Erwerbstätigkeit (§ 62), sofern der Aufenthaltsbewilligung für Sonderfälle unselbständiger Erwerbstätigkeit eine Tätigkeit gemäß § 1 Z 10 AuslBVO zu Grunde liegt, für Sozialdienstleistende (§ 66) oder für Freiwillige (§ 67) erteilt wurde.
+(3) Entscheidungen über die Erteilung einer Aufenthaltsbewilligung an Familienangehörige von Drittstaatsangehörigen mit einer Aufenthaltsbewilligung als unternehmensintern transferierter Arbeitnehmer (§ 58), einer Aufenthaltsbewilligung als mobiler unternehmensintern transferierter Arbeitnehmer (§ 58a) oder einer Aufenthaltsbewilligung als mobiler Forscher (§ 61) sind von der zuständigen Niederlassungs- und Aufenthaltsbehörde unverzüglich, längstens jedoch binnen acht Wochen zu treffen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40068001","since":"2006-01-01"} -->
+<!-- {"label":"§ 70","id":"NOR40205367","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **6. Hauptstück**
 **Zertifizierung von Einrichtungen**
 **Zertifizierte nichtschulische Bildungseinrichtung**
-§ 70. (1) Der Bundesminister für Inneres hat nichtschulischen Bildungseinrichtungen auf begründeten Antrag mit Bescheid ein Zertifikat mit einer Gültigkeitsdauer von fünf Jahren auszustellen, wenn diese den Aufgaben und dem Wesen einer Schule im Sinne des § 2 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, und den Aufgaben nach Art und Umfang ihres Bestehens entsprechen. Zertifizierte nichtschulische Bildungseinrichtungen sind mindestens einmal jährlich in geeigneter Weise, insbesondere im Internet, zu veröffentlichen. Nichtschulische Bildungseinrichtungen, die von Rechtsträgern im Sinne des § 1 Abs. 1 des Amtshaftungsgesetzes (AHG), BGBl. Nr. 20/1949, betrieben werden, bedürfen keiner Zertifizierung.
+§ 70. (1) Der Bundesminister für Inneres hat nichtschulischen Bildungseinrichtungen auf begründeten Antrag mit Bescheid ein Zertifikat mit einer Gültigkeitsdauer von fünf Jahren auszustellen, wenn diese den Aufgaben und dem Wesen einer Schule im Sinne des § 2 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, und den Aufgaben nach Art und Umfang ihres Bestehens entsprechen, und es sich dabei nicht um Bildungseinrichtungen handelt, denen das Recht zur Schulführung gemäß § 8 Abs. 2 oder 3 Privatschulgesetz oder das Öffentlichkeitsrecht gemäß § 16 Abs. 1 Privatschulgesetz innerhalb der letzten fünf Jahre entzogen wurde. Zertifizierte nichtschulische Bildungseinrichtungen sind mindestens einmal jährlich in geeigneter Weise, insbesondere im Internet, zu veröffentlichen. Nichtschulische Bildungseinrichtungen, die von Rechtsträgern im Sinne des § 1 Abs. 1 des Amtshaftungsgesetzes (AHG), BGBl. Nr. 20/1949, betrieben werden, bedürfen keiner Zertifizierung.
 (2) Eine Verlängerung des Zertifikates ist mit Bescheid zu verweigern und ein bestehendes Zertifikat ist zu entziehen, wenn die Voraussetzungen der Zertifizierung nicht oder nicht mehr vorliegen oder die Zertifizierung erschlichen wurde.
 (3) Die Verlängerung des Zertifikates kann mit Bescheid verweigert oder ein bestehendes Zertifikat kann entzogen werden, wenn Verantwortliche einer nichtschulischen Bildungseinrichtung mehr als einmal wegen einer Verwaltungsübertretung nach § 77 Abs. 2 Z 1 oder 2 rechtskräftig bestraft wurden.
 (4) Verantwortliche von zertifizierten nichtschulische Bildungseinrichtungen haben unverzüglich
@@ -1048,7 +1102,7 @@ Eine Haftungserklärung ist zulässig.
 in Kenntnis zu setzen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40198425","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 71","id":"NOR40205368","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Zertifizierte Forschungseinrichtung**
 § 71. (1) Der Bundesminister für Inneres hat auf begründeten Antrag mit Bescheid ein Zertifikat mit einer Gültigkeitsdauer von fünf Jahren auszustellen, wenn
@@ -1057,7 +1111,7 @@ in Kenntnis zu setzen.
 - 4. die Voraussetzungen sonstiger bundes- oder landesgesetzlicher Vorschriften zum Betrieb der Forschungseinrichtung erfüllt sind.
 Dem Antrag ist ein Gutachten der Österreichischen Forschungsförderungsgesellschaft mbH über den Forschungszweck der Einrichtung beizuschließen. Zertifizierte Forschungseinrichtungen sind mindestens einmal jährlich in geeigneter Weise, insbesondere im Internet, zu veröffentlichen. Forschungseinrichtungen, die von Rechtsträgern im Sinne des § 1 Abs. 1 AHG betrieben werden, bedürfen keiner Zertifizierung zum Abschluss von Aufnahmevereinbarungen.
 (2) Eine Verlängerung des Zertifikates ist mit Bescheid zu verweigern und ein bestehendes Zertifikat ist zu entziehen, wenn die Voraussetzungen der Zertifizierung nicht oder nicht mehr vorliegen oder die Zertifizierung erschlichen wurde.
-(3) Die Verlängerung des Zertifikates kann mit Bescheid verweigert oder ein bestehendes Zertifikat entzogen werden, wenn Verantwortliche einer Forschungseinrichtung mehr als einmal wegen einer Verwaltungsübertretung nach § 77 Abs. 2 Z 1 oder 2 rechtskräftig bestraft wurden.
+(3) Die Verlängerung des Zertifikates kann mit Bescheid verweigert oder ein bestehendes Zertifikat entzogen werden, wenn Verantwortliche einer Forschungseinrichtung mehr als einmal wegen einer Verwaltungsübertretung nach § 77 Abs. 2 Z 1 rechtskräftig bestraft wurden.
 (4) Verantwortliche einer zertifizierten Forschungseinrichtungen haben unverzüglich
 - 1. die örtlich zuständige Behörde über jede vorzeitige Beendigung einer Aufnahmevereinbarung, über jeden in der Person des Forschers gelegenen Umstand, der seine weitere Mitwirkung im Rahmen des Forschungsprojektes nicht erwarten lässt, oder innerhalb von zwei Monaten über die Beendigung des Forschungsprojektes und die vereinbarte Beendigung der Aufnahmevereinbarung;
 - 2. den Bundesminister für Inneres über jeden sonstigen Umstand, der die Durchführung des Forschungsprojektes verhindert;
@@ -1100,7 +1154,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (2) Soweit in diesem Bundesgesetz auf die AuslBVO oder die PersGV 2014 verwiesen wird, bezieht sich dies auf die Rechtsnorm zum Zeitpunkt des Inkrafttretens des Verweises nach diesem Bundesgesetz.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40198428","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 81","id":"NOR40205369","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Übergangsbestimmungen**
 § 81. (1) Verfahren auf Erteilung von Aufenthalts- und Niederlassungsberechtigungen, die bei In-Kraft-Treten dieses Bundesgesetzes anhängig sind, sind nach den Bestimmungen dieses Bundesgesetzes zu Ende zu führen.
@@ -1157,6 +1211,8 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (43) Fremde, deren Aufenthaltstitel gemäß Abs. 42 Z 1, 2 und 4 bis 6 als Aufenthaltstitel, der zur Niederlassung berechtigt, weitergilt, sind mit erstmaliger Verlängerung der nunmehr als Niederlassungsbewilligung weitergeltenden Aufenthaltsbewilligung zur Erfüllung des Moduls 1 der Integrationsvereinbarung verpflichtet. § 9 Abs. 1 letzter Satz IntG gilt.
 (44) Abweichend von § 45 Abs. 2 erster Satz ist die Zeit eines unmittelbar vorangehenden rechtmäßigen Aufenthalts im Bundesgebiet auf Grund eines gemäß Abs. 42 zur Niederlassung berechtigenden Aufenthaltstitels zur Gänze auf die Fünfjahresfrist gemäß § 45 Abs. 1 anzurechnen.
 (45) Vor dem 1. Oktober 2017 ausgestellte Bestätigungen gemäß § 64 Abs. 4 gelten innerhalb ihrer Gültigkeitsdauer und ihres Berechtigungsumfanges als Bestätigungen gemäß § 64 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 145/2017 bis 31. März 2018 weiter. § 21 Abs. 2 Z 8 in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 145/2017 gilt für Inhaber solcher Bestätigungen bis 31. März 2018 weiter.
+(46) Vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 56/2018, erteilte Aufenthaltsbewilligungen „Studierender“ gelten innerhalb ihrer Gültigkeitsdauer als Aufenthaltsbewilligungen „Student“ weiter.
+(47) Vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 56/2018, anhängige Verfahren zur Erteilung einer „Niederlassungsbewilligung – Forscher“ oder einer Aufenthaltsbewilligung „Studierender“ sind ehestmöglich, längstens jedoch binnen acht Wochen nach Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 56/2018, oder binnen sechs Monaten nach Antragstellung, je nachdem welcher Zeitpunkt früher Eintritt, zu Ende zu führen.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40205370","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
