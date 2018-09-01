@@ -31,7 +31,7 @@ language_status: "official"
 (5) Ausgenommen vom Aufgabenbereich der Schülervertretungen ist die Beratung von Angelegenheiten, die Belange der Schüler der Schulen für Berufstätige betreffen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12122927","since":"1990-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR40204213","since":"2018-09-01","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **Erfüllung der Aufgaben**
 § 3. (1) Im Rahmen der ihnen gemäß § 2 übertragenen Aufgaben stehen den Schülervertretungen insbesondere zu:
@@ -43,7 +43,8 @@ language_status: "official"
 - 6. Beratung in Fragen der überregionalen Koordination von schulbezogenen Veranstaltungen, Schulveranstaltungen und in Fragen der Durchführung von Veranstaltungen der Schulbahnberatung;
 - 7. Herausgabe von Rundschreiben und von Informationsblättern in schulischen Angelegenheiten;
 - 8. Planung und Durchführung von Fortbildungsveranstaltungen für Schülervertreter;
-- 9. Vorbringen von Anliegen und Beschwerden.
+- 9. Vorbringen von Anliegen und Beschwerden;
+- 10. Planung und Durchführung von Schülerparlamenten.
 (2) Die Schülervertretungen haben sich bei der Wahrnehmung der ihnen übertragenen Aufgaben (§§ 2 und 3) von der Aufgabe der österreichischen Schule (§ 2 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der jeweils geltenden Fassung) leiten zu lassen.
 
 ## § 4
@@ -246,12 +247,12 @@ language_status: "official"
 § 28. Die Zentrallehranstaltenschülervertretung hat zu Beginn der ersten internen Sitzung aus ihrer Mitte einen Vorsitzenden (Zentrallehranstaltensprecher) und dessen Stellvertreter bei Anwesenheit von mindestens zwei Dritteln der Mitglieder mit einfacher Mehrheit der abgegebenen gültigen Stimmen zu wählen. Bei Stimmengleichheit entscheidet das vom Wahlvorsitzenden zu ziehende Los. Den Wahlvorsitz führt das älteste anwesende Mitglied. Sind weniger als zwei Drittel der Wahlberechtigten zu Sitzungsbeginn anwesend, so kann nach dem Verstreichen einer Stunde die Wahl bei Anwesenheit von mindestens der Hälfte der Wahlberechtigten durchgeführt werden, wenn mindestens ein Wahlberechtigter aus jedem Schulartbereich (§ 25) anwesend ist. Die Durchführung von Wahlen ist bis zum Ende der internen Sitzung zulässig.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12122953","since":"1990-09-01"} -->
+<!-- {"label":"§ 29","id":"NOR40204221","since":"2018-09-01","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **5. ABSCHNITT**
 **Verfahren der Schülervertretungen**
 **Beratungen**
-§ 29. (1) Die Schülervertretungen haben die ihnen übertragenen Aufgaben (§§ 2 und 3) in internen Sitzungen und in gemeinsamen Sitzungen mit Vertretern der Schulbehörden zu beraten.
+§ 29. (1) Die Schülervertretungen haben die ihnen übertragenen Aufgaben (§§ 2 und 3) in internen Sitzungen, in gemeinsamen Sitzungen mit Vertretern der Schulbehörden und im Rahmen von Schülerparlamenten zu beraten und zu erfüllen.
 (2) Die Schülervertretungen können durch Beschluß (§ 33) im Rahmen der ihnen übertragenen Aufgaben die Erledigung einzelner Angelegenheiten, die nur jeweils eine Schulart betreffen, spezifischen Bereichsausschüssen übertragen. Über die Tätigkeit dieser Ausschüsse ist in den internen Sitzungen der jeweiligen Schülervertretung zu berichten.
 (3) Die Sitzungen sind nicht öffentlich.
 
@@ -262,6 +263,14 @@ language_status: "official"
 § 30. (1) Die erste interne Sitzung einer Landesschülervertretung ist vom Präsidenten des Landesschulrates bis spätestens 20. September des jeweiligen Schuljahres einzuberufen. Die erste interne Sitzung der Bundesschülervertretung und die erste interne Sitzung der Zentrallehranstaltenschülervertretung sind von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung bis zum 15. Oktober des jeweiligen Schuljahres einzuberufen.
 (2) Interne Sitzungen einer Schülervertretung sind von ihrem Vorsitzenden, im Falle der Verhinderung von dessen Stellvertreter, nach Bedarf, unter Bekanntgabe des Tagungsortes, des Tagungszeitpunktes und der Tagesordnung einzuberufen. Eine Sitzung, mit Ausnahme der ersten internen Sitzung, ist innerhalb von zwei Wochen einzuberufen, wenn dies schriftlich unter Bekanntgabe des Beratungsgegenstandes wenigstens von einem Drittel der Mitglieder verlangt wird.
 (3) In einem Schuljahr sind höchstens vier gemeinsame Sitzungen einer Landesschülervertretung mit Vertretern des Landesschulrates vom Präsidenten des Landesschulrates, höchstens vier gemeinsame Sitzungen der Zentrallehranstaltenschülervertretung mit Vertretern des Bundesministeriums für Bildung, Wissenschaft und Forschung und höchstens vier gemeinsame Sitzungen der Bundesschülervertretung mit Vertretern des Bundesministeriums für Bildung, Wissenschaft und Forschung von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung einzuberufen. Tagungsort, Tagungszeit und Tagesordnung sind mit der Einberufung bekanntzugeben.
+
+## § 30a
+<!-- {"label":"§ 30a","id":"NOR40204223","since":"2018-09-01","amended_by":"BGBl. I Nr. 41/2018"} -->
+
+**Schülerparlament**
+§ 30a. (1) Ein Mal pro Schuljahr hat der Bundesschulsprecher oder die Bundesschulsprecherin das Schülerparlament einzuberufen. Dem Schülerparlament gehören die Mitglieder der Landesschülervertretungen und der Zentrallehranstaltenschülervertretung an. Der Bundesschulsprecher oder die Bundesschulsprecherin führt den Vorsitz.
+(2) Mit Beschluss (§ 33) können die Landesschülervertretungen und die Zentrallehranstaltenschülervertretung vorsehen, dass vorübergehend verhinderte Mitglieder im Schülerparlament durch für die jeweilige Schülervertretung wählbare Schülervertreter (§ 8 Abs. 2) vertreten werden.
+(3) Dem Schülerparlament obliegt die Beratung des Bundesschulsprechers oder der Bundesschulsprecherin in allen Angelegenheiten der überschulischen Interessenvertretung von allgemeiner Bedeutung.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40204226","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
@@ -283,6 +292,12 @@ language_status: "official"
 § 33. (1) Eine Schülervertretung ist im Rahmen ihrer internen Sitzungen beschlußfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist. Für einen Beschluß ist die einfache Mehrheit der abgegebenen gültigen Stimmen erforderlich. Nach dem Verstreichen einer Stunde ab Sitzungsbeginn genügt für das Zustandekommen eines Beschlusses die Anwesenheit eines Drittels der Mitglieder, wenn mindestens je ein Mitglied aus jedem Schulartbereich anwesend ist sowie die einfache Mehrheit der abgegebenen Stimmen.
 (2) Auf die Beschlußfassung in Bereichsausschüssen ist Abs. 1 erster und zweiter Satz anzuwenden.
 
+## § 33a
+<!-- {"label":"§ 33a","id":"NOR40204224","since":"2018-09-01","amended_by":"BGBl. I Nr. 41/2018"} -->
+
+**Berichtswesen**
+§ 33a. Die Bundesschülervertretung kann jährlich einen Tätigkeitsbericht erstellen und diesen dem Bundesminister für Bildung, Wissenschaft und Forschung übermitteln. In diesem Bericht sind insbesondere die Beschlüsse der Bundesschülervertretung, die Ergebnisse des Schülerparlaments und sonstige Tätigkeiten der überschulischen Schülervertretung darzustellen. Der Bericht ist vom Bundesminister für Bildung, Wissenschaft und Forschung dem Nationalrat vorzulegen und darüber hinaus durch die Bundeschülervertretung in geeigneter Weise zu veröffentlichen.
+
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40204228","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
 
@@ -300,10 +315,10 @@ language_status: "official"
 (2) Die Mitglieder und die Ersatzmitglieder der Schülervertretungen haben Anspruch auf Reisegebühren im Sinne der Reisegebührenvorschrift 1955, BGBl. Nr. 133, in der jeweils geltenden Fassung, gemäß der Gebührenstufe 1. Die Nächtigungsgebühr entfällt bei amtlicher Beistellung unentgeltlicher Unterkunft.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12122960","since":"1990-09-01"} -->
+<!-- {"label":"§ 36","id":"NOR40204232","since":"2018-09-01","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **Geschäftsordnung**
-§ 36. Jede Schülervertretung hat unter Anwendung des § 33 eine Geschäftsordnung zu beschließen, die die näheren Bestimmungen über die Geschäftsführung der Schülervertretung und der Bereichsausschüsse zu enthalten hat.
+§ 36. Jede Schülervertretung hat unter Anwendung des § 33 eine Geschäftsordnung zu beschließen, die die näheren Bestimmungen über die Geschäftsführung der Schülervertretung und der Bereichsausschüsse zu enthalten hat. Die Geschäftsordnung der Bundesschülervertretung hat auch die Geschäftsführung des Schülerparlaments zu regeln.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40204230","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
