@@ -92,7 +92,7 @@ ___________________________
 3 Im Schuljahr 2017/18 kann durch die unterrichtende Lehrerin oder den unterrichtenden Lehrer für die 5. und 6. Klasse auch folgende Regelung festgelegt werden: „Gesamtdauer pro Unterrichtsjahr: 200 bis 400 Minuten; Anzahl der Schularbeiten pro Unterrichtsjahr: 3 bis 5, mindestens eine Schularbeit pro Semester; Dauer pro Schularbeit: 50 bis 100 Minuten“
 
 ## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR40207232","since":"2018-08-29","amended_by":"BGBl. II Nr. 216/2018"} -->
+<!-- {"label":"Art. 3 § 2","id":"NOR40207243","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
 
 § 2. (1) Die Aufhebung des Artikel I § 2, Artikel II und die Änderungen der Anlagen dieser Verordnung durch die Verordnung BGBl. Nr. 555/1993 treten mit 1. September 1993 in Kraft.
 (2) Die Anlage A dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 699/1994 tritt wie folgt in Kraft:
@@ -175,7 +175,7 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 Die in den Anlagen jeweils im fünften Teil wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40197914","since":"2017-09-30","amended_by":"BGBl. II Nr. 264/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40207245","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
 
 **Anlage A**
 **LEHRPLAN DER ALLGEMEINBILDENDEN HÖHEREN SCHULE**
@@ -7243,7 +7243,7 @@ Ziel des Förderunterrichtes ist die Wiederholung und Einübung des vorauszusetz
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes im betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 1/lF
-<!-- {"label":"Anl. 1/lF","id":"NOR40186535","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
+<!-- {"label":"Anl. 1/lF","id":"NOR40207246","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
 
 **Anlage A/lF**
 **LEHRPLAN DES GYMNASIUMS MIT DRITTER LEBENDER FREMDSPRACHE AM ÖFFENTLICHEN GYMNASIUM DER STIFTUNG THERESIANISCHE AKADEMIE IN WIEN**
@@ -7419,7 +7419,7 @@ Wie Anlage A mit folgender Ergänzung in den Didaktischen Grundsätzen: Die Stun
 Wie Anlage A mit folgender Ergänzung in den Didaktischen Grundsätzen: Die Stundensumme in der Oberstufe ist niedriger als in Anlage A, was bei der Planung des Unterrichtes und durch die jeweilige zeitliche Gewichtung und konkrete Umsetzung der Vorgaben zu berücksichtigen ist.
 
 ## Anl. 1/m1
-<!-- {"label":"Anl. 1/m1","id":"NOR40186536","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
+<!-- {"label":"Anl. 1/m1","id":"NOR40207248","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
 
 **Anlage A/m 1**
 **LEHRPLAN DES GYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG**
@@ -8454,7 +8454,7 @@ Wie Anlage A.
 Wie Anlage A ohne Darstellendes Spiel.
 
 ## Anl. 1/m2
-<!-- {"label":"Anl. 1/m2","id":"NOR40197915","since":"2017-09-30","amended_by":"BGBl. II Nr. 264/2017"} -->
+<!-- {"label":"Anl. 1/m2","id":"NOR40207250","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
 
 **Anlage A/m2**
 **LEHRPLAN DES REALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG**
@@ -8842,7 +8842,7 @@ Exemplarische Inhalte
 - – Coverversionen und Arrangements
 
 ## Anl. 1/m3
-<!-- {"label":"Anl. 1/m3","id":"NOR40186563","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
+<!-- {"label":"Anl. 1/m3","id":"NOR40207252","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
 
 **Anlage A/m3**
 **LEHRPLAN DES REALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG FÜR STUDIERENDE DER MUSIK**
@@ -9304,7 +9304,7 @@ Wie Anlage A unter sinngemäßer Aufteilung des Lehrstoffes gemäß der Stundent
 Wie Anlage A unter sinngemäßer Aufteilung des Lehrstoffes gemäß der Stundentafel.
 
 ## Anl. 1/sl
-<!-- {"label":"Anl. 1/sl","id":"NOR40186564","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
+<!-- {"label":"Anl. 1/sl","id":"NOR40201276","since":"2018-09-01","amended_by":"BGBl. II Nr. 71/2018"} -->
 
 **Anlage A/sl**
 **LEHRPLAN DES BUNDESGYMNASIUMS FÜR SLOWENEN**
@@ -9339,10 +9339,11 @@ Wie Anlage A.
 | Physik | 5-9 | (III) |
 | Musikerziehung | 6-11 | (IVa) |
 | Bildnerische Erziehung | 7-12 | (IVa) |
-| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40186564/image001.png | – | – | 3-6 | IV |
+| Technisches Werken 4) Textiles Werken 4) | /Dokumente/Bundesnormen/NOR40201276/image001.png | – | – | 3-6 | IV |
 | Bewegung und Sport | 13-19 | (IVa) |
 | Verbindliche Übungen |
 | Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-4 5) | III 6) |
+| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-47) | III6) |
 | sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
 | Gesamtwochenstundenzahl | 30-32 | 30-33 | 30-33 | 31-34 | 123-126 |
 **Freigegenstände und unverbindliche Übungen:**
@@ -9356,6 +9357,7 @@ ________________________
 4) Als alternativer Pflichtgegenstand.
 5) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 6) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
+7) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
 **2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:**
 **Pflichtgegenstände und verbindliche Übung:**
 | Pflichtgegenstände | Klassen und Wochenstunden 1) | Summe | Lehrverpflichtungsgruppe |
@@ -9372,10 +9374,11 @@ ________________________
 | Physik | 1 | 2 | 2 | 5 | (III) |
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
-| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40186564/image001.png | 2 | 2 | – | – | 4 | IV |
+| Technisches Werken 2) Textiles Werken 2) | /Dokumente/Bundesnormen/NOR40201276/image001.png | 2 | 2 | – | – | 4 | IV |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übung |
 | Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
+| Digitale Grundbildung | - | x | x | - | x6) | III4) |
 | Gesamtwochenstundenzahl | 31 | 32 | 31 | 32 | 126 |
 **Freigegenstände und unverbindliche Übungen:**
 Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Schüler eine Auswahl insbesondere aus dem naturwissenschaftlich-technischen, musisch-kreativen, sprachlichen, sportlichen und spielerisch-forschenden Bereich vorfinden. Auf eine Schwerpunktsetzung im Rahmen des Schulprogrammes ist jedenfalls Bedacht zu nehmen. Wird ein Unterrichtsgegenstand mit entsprechenden Anforderungen für besonders begabte, interessierte bzw. vorgebildete Schülerinnen und Schüler geführt, kann dies in einem entsprechenden Zusatz zur Gegenstandsbezeichnung ausgewiesen werden.
@@ -9417,6 +9420,7 @@ ___________________________
 3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 5) Es ist sowohl die ganzjährige als auch eine kürzere, auf aktuelle Anlässe reagierende, kursmäßige, allenfalls geblockte Führung möglich.
+6) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
 **Oberstufe**
 **a) PFLICHTGEGENSTÄNDE**
 **1. Gymnasium**
@@ -9435,11 +9439,11 @@ ___________________________
 | Physik | – | 3 | 2 | 2 | 7 | (III) |
 | Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 | Informatik | 2 | – | – | – | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40186564/image002.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40186564/image002.png | +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40201276/image002.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40201276/image002.png | +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
-| /Dokumente/Bundesnormen/NOR40186564/image003.png |
+| /Dokumente/Bundesnormen/NOR40201276/image003.png |
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) | 130 |
 **2. Realgymnasium**
@@ -9459,11 +9463,11 @@ ___________________________
 | Darstellende Geometrie | – | – | –/2 | –/2 | -4 | (II) |
 | Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 | Informatik | 2 | – | – | – | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40186564/image002.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40186564/image002.png | +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40201276/image002.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40201276/image002.png | +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 30 | 28 | 32 | 32 | 122 |
-| /Dokumente/Bundesnormen/NOR40186564/image003.png |
+| /Dokumente/Bundesnormen/NOR40201276/image003.png |
 | bb) Wahlpflichtgegenstände | 8 | 8 |
 | Gesamtwochenstundenzahl aa) + bb) | 130 |
 ________________________
@@ -9848,7 +9852,7 @@ Darüber hinaus:
 - – kreative Bearbeitung verschiedener Bereiche des Slowenischunterrichts
 
 ## Anl. 1/sp
-<!-- {"label":"Anl. 1/sp","id":"NOR40186565","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
+<!-- {"label":"Anl. 1/sp","id":"NOR40207254","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
 
 **Anlage A/sp**
 **LEHRPLAN DES REALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG**
@@ -10279,7 +10283,7 @@ Lehrstoff:
 Es sind vorzugsweise solche Themen gemeinsam mit den Schülerinnen und Schülern festzulegen, die im Pflichtgegenstand nur in geringem Umfang oder nicht behandelt wurden. Der Unterricht im Wahlpflichtgegenstand hat darüber hinaus im Sinne der Erweiterung sowohl auf die Themenvielfalt als auch auf Umfang und Schwierigkeitsgrad der berücksichtigten Bereiche zu achten. Wissenschaftliche Arbeitsweisen sind verstärkt anzuwenden.
 
 ## Anl. 1/w
-<!-- {"label":"Anl. 1/w","id":"NOR40186534","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
+<!-- {"label":"Anl. 1/w","id":"NOR40207236","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
 
 **Anlage A/w**
 **LEHRPLAN DES WERKSCHULHEIMS**
@@ -11546,7 +11550,7 @@ Die Möbelbaugrundkonstruktionen wie Bretterbau, Rahmenbau, Stollenbau, Plattenb
 Siehe aa) Maschinenbautechnik
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40197916","since":"2017-09-30","amended_by":"BGBl. II Nr. 264/2017"} -->
+<!-- {"label":"Anl. 2","id":"NOR40207255","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
 
 **Anlage B**
 **LEHRPLAN DES OBERSTUFENREALGYMNASIUMS**
@@ -12262,7 +12266,7 @@ Wie Anlage A.
 Wie Anlage A.
 
 ## Anl. 2/m1
-<!-- {"label":"Anl. 2/m1","id":"NOR40186568","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
+<!-- {"label":"Anl. 2/m1","id":"NOR40207256","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
 
 **Anlage B/m1**
 **LEHRPLAN DES OBERSTUFENREALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG**
@@ -12396,7 +12400,7 @@ Schwerpunktsetzungen aufgrund lokaler Gegebenheiten und infolge der Interessen u
 - – mittels Werkpräsentationen ihre Leistungen darstellen lernen und Feedback und Reflexion erfahren können
 
 ## Anl. 2/m2
-<!-- {"label":"Anl. 2/m2","id":"NOR40186569","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
+<!-- {"label":"Anl. 2/m2","id":"NOR40207257","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
 
 **Anlage B/m2**
 **LEHRPLAN DES OBERSTUFENREALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG FÜR STUDIERENDE DER MUSIK**
@@ -12748,7 +12752,7 @@ Schreiben
 - – detailliert über Erfahrungen, Gefühle und Ereignisse berichten können*
 
 ## Anl. 2/sp
-<!-- {"label":"Anl. 2/sp","id":"NOR40082249","since":"2006-08-26","amended_by":"BGBl. II Nr. 321/2006"} -->
+<!-- {"label":"Anl. 2/sp","id":"NOR40207259","since":"2018-09-01","amended_by":"BGBl. II Nr. 230/2018"} -->
 
 **Anlage B/sp**
 **LEHRPLAN DES OBERSTUFENREALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG**
@@ -13180,7 +13184,7 @@ Schreiben
 - – über Erfahrungen, Gefühle und Ereignisse berichten können*
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40110418","since":"2009-09-01","amended_by":"BGBl. II Nr. 273/2009"} -->
+<!-- {"label":"Anl. 4","id":"NOR40207235","since":"2018-09-01","amended_by":"BGBl. II Nr. 216/2018"} -->
 
 **Anlage D**
 **LEHRPLÄNE DES GYMNASIUMS, DES REALGYMNASIUMS UND DES WIRTSCHAFTSKUNDLICHEN REALGYMNASIUMS FÜR BERUFSTÄTIGE**
