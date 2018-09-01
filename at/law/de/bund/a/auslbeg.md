@@ -13,7 +13,7 @@ language_status: "official"
 # Ausländerbeschäftigungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40127888","since":"2011-07-01","amended_by":"BGBl. I Nr. 25/2011"} -->
+<!-- {"label":"§ 1","id":"NOR40205585","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Abschnitt I**
 **Allgemeine Bestimmungen**
@@ -27,7 +27,7 @@ language_status: "official"
 - e) Ausländer hinsichtlich ihrer Tätigkeit als Besatzungsmitglieder (§ 4 der Schiffsbesatzungsverordnung, BGBl. II Nr. 518/2004) in der grenzüberschreitenden See- und Binnenschifffahrt;
 - f) besondere Führungskräfte (§ 2 Abs. 5a), ihre Ehegatten und Kinder sowie ihre ausländischen Bediensteten, die seit mindestens einem Jahr in einem direkten und rechtmäßigen Arbeitsverhältnis zur besonderen Führungskraft stehen und deren Weiterbeschäftigung unter Einhaltung der geltenden Lohn- und Arbeitsbedingungen sowie der sozialversicherungsrechtlichen Vorschriften zur Unterstützung der Führungskraft erforderlich ist;
 - g) Ausländer hinsichtlich ihrer Tätigkeiten als Berichterstatter für ausländische Medien in Wort, Ton und Bild für die Dauer ihrer Akkreditierung als Auslandskorrespondenten beim Bundeskanzleramt sowie Ausländer hinsichtlich ihrer für die Erfüllung der Aufgaben dieser Berichterstatter unbedingt erforderlichen Tätigkeiten für die Dauer ihrer Notifikation beim Bundeskanzleramt;
-(Anm.: lit. h aufgehoben durch BGBl. I Nr. 78/1997)
+- (h) Ausländer hinsichtlich ihrer Tätigkeit als Forscher gemäß § 2 Abs. 17 sowie deren Ehegatten und Kinder;
 - i) Ausländer in öffentlichen und privaten Einrichtungen und Unternehmen hinsichtlich ihrer wissenschaftlichen Tätigkeit in der Forschung und Lehre, in der Entwicklung und der Erschließung der Künste sowie in der Lehre der Kunst und deren Ehegatten und Kinder;
 - j) Ausländer hinsichtlich ihrer Tätigkeit im Rahmen von Aus- und Weiterbildungs- oder Forschungsprogrammen der Europäischen Union;
 (Anm.: lit. k aufgehoben durch BGBl. I Nr. 78/1997)
@@ -38,7 +38,7 @@ language_status: "official"
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 25/2011)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40193148","since":"2017-10-01","amended_by":"BGBl. I Nr. 66/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40205586","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Als Ausländer im Sinne dieses Bundesgesetzes gilt, wer nicht die österreichische Staatsbürgerschaft besitzt.
@@ -72,9 +72,13 @@ Arbeitsleistungen für die Gesellschaft erbringt, die typischerweise in einem Ar
 - 2. als Spezialist, der über unerlässliche Spezialkenntnisse für die Tätigkeitsbereiche, die Verfahren oder die Verwaltung der aufnehmenden Niederlassung und über ein hohes Qualifikationsniveau für bestimmte Arbeiten oder Tätigkeiten mit spezifischen technischen Kenntnissen, einschließlich einer angemessenen Berufserfahrung, verfügt, oder
 - 3. als Trainee mit einem Hochschulabschluss, der in seiner beruflichen Entwicklung gefördert wird oder sich branchenspezifisch, technisch oder methodisch fortbildet,
 in eine oder mehrere Niederlassungen, die zum gleichen Unternehmen oder zur gleichen Unternehmensgruppe gehören und ihren Sitz im Bundesgebiet haben, vorübergehend abgestellt und dort entsprechend tätig werden. Ausländer, die von Arbeitsvermittlern, Arbeitskräfteüberlassern oder sonstigen Unternehmen, die Arbeitnehmer zur Arbeit unter der Aufsicht und Leitung eines anderen Unternehmens zur Verfügung stellen, abgestellt werden, gelten nicht als unternehmensintern transferierte Arbeitnehmer.
+(14) Als Volontäre gelten Ausländer, die ausschließlich zum Zwecke der Erweiterung und Anwendung von Kenntnissen zum Erwerb von Fertigkeiten für die Praxis ohne Arbeitspflicht und ohne Entgeltanspruch bis zu drei Monaten im Kalenderjahr beschäftigt werden und dabei keine Hilfsarbeiten, einfache angelernte Tätigkeiten oder Arbeiten auf Baustellen verrichten.
+(15) Als Ferial- oder Berufspraktikanten gelten Schüler, die eine im Rahmen eines geregelten Lehr- oder Studienganges an einer inländischen Bildungseinrichtung mit Öffentlichkeitsrecht vorgeschriebene Tätigkeit verrichten.
+(16) Als Praktikanten im Sinne der Richtlinie (EU) 2016/801 über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zu Forschungs- oder Studienzwecken, zur Absolvierung eines Praktikums, zur Teilnahme an einem Freiwilligendienst, Schüleraustauschprogrammen oder Bildungsvorhaben und zur Ausübung einer Au-pair-Tätigkeit (im Folgenden: Forscher- und Studenten-Richtlinie), ABl. Nr. L 132 vom 21.05.2016 S. 21 gelten Ausländer, die in einem Drittstaat ein Studium absolvieren, das zu einem Hochschulabschluss führt, oder vor nicht mehr als zwei Jahren einen Hochschulabschluss erlangt haben und im Rahmen einer Vereinbarung eines studienbezogenen Praktikums mit einer aufnehmenden Einrichtung auf entsprechendem Qualifikationsniveau für die Dauer von 91 bis 180 Tagen beschäftigt werden, um sich Wissen, praktische Kenntnisse und Erfahrungen in einem beruflichen Umfeld anzueignen.
+(17) Als Forscher im Sinne der Forscher- und Studenten-Richtlinie gelten Ausländer, die über einen Doktorgrad oder einen geeigneten Hochschulabschluss, der diesen den Zugang zu Doktoratsprogrammen ermöglicht, verfügen und im Rahmen einer Forschungseinrichtung eine wissenschaftliche Tätigkeit verrichten, für die normalerweise ein solcher Abschluss erforderlich ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40193149","since":"2017-10-01","amended_by":"BGBl. I Nr. 66/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40205587","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Voraussetzungen für die Beschäftigung von Ausländern**
 § 3. (1) Ein Arbeitgeber darf, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, einen Ausländer nur beschäftigen, wenn ihm für diesen eine Beschäftigungsbewilligung oder Entsendebewilligung erteilt oder eine Anzeigebestätigung ausgestellt wurde oder wenn der Ausländer eine für diese Beschäftigung gültige „Rot-Weiß-Rot – Karte“, „Blaue Karte EU, Aufenthaltsbewilligung als unternehmensintern transferierter Arbeitnehmer („ICT“), Aufenthaltsbewilligung als mobiler unternehmensintern transferierter Arbeitnehmer („mobile ICT“), Aufenthaltsbewilligung „Familiengemeinschaft“ mit Zugang zum Arbeitsmarkt (§ 20f Abs. 4)“ oder „Niederlassungsbewilligung – Künstler“ oder eine „Rot-Weiß-Rot – Karte plus“, eine „Aufenthaltsberechtigung plus“, einen Befreiungsschein (§ 4c) oder einen Aufenthaltstitel „Familienangehöriger“ oder „Daueraufenthalt – EU“ besitzt.
@@ -84,10 +88,7 @@ in eine oder mehrere Niederlassungen, die zum gleichen Unternehmen oder zur glei
 - a) einen Tag oder
 - b) vier Wochen im Rahmen einer künstlerischen Gesamtproduktion zur Sicherung eines Konzerts, einer Veranstaltung, einer Vorstellung, einer laufenden Filmproduktion, einer Rundfunk- oder Fernsehlivesendung
 ohne Beschäftigungsbewilligung beschäftigt werden. Die Beschäftigung ist vom Veranstalter bzw. Produzenten am Tag der Arbeitsaufnahme der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice anzuzeigen.
-(5) Ausländer, die
-- a) ausschließlich zum Zwecke der Erweiterung und Anwendung von Kenntnissen zum Erwerb von Fertigkeiten für die Praxis ohne Arbeitspflicht und ohne Entgeltanspruch (Volontäre) bis zu drei Monaten im Kalenderjahr oder
-- b) als Ferial- oder Berufspraktikanten
-beschäftigt werden, bedürfen keiner Beschäftigungsbewilligung. Verrichten Ausländer Hilfsarbeiten, einfache angelernte Tätigkeiten oder Arbeiten auf Baustellen, liegt kein Volontariat im Sinne dieses Bundesgesetzes vor. Als Ferial- oder Berufspraktikum im Sinne dieses Bundesgesetzes gilt nur eine Tätigkeit, welche Schülern eines geregelten Lehr- oder Studienganges an einer inländischen Bildungseinrichtung mit Öffentlichkeitsrecht vorgeschrieben ist. Die Beschäftigung eines ausländischen Volontärs oder Ferial- oder Berufspraktikanten ist vom Inhaber des Betriebs, in dem der/die Ausländer/in beschäftigt wird, spätestens zwei Wochen vor Beginn der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice und der zuständigen Abgabenbehörde nach Maßgabe der Bestimmungen des Abgabenverwaltungsorganisationsgesetzes AVOG, BGBl. Nr. 18/1975, anzuzeigen. Die zuständige regionale Geschäftsstelle des Arbeitsmarktservice hat binnen zweier Wochen eine Anzeigebestätigung auszustellen. Nach Ablauf dieser Frist darf die Beschäftigung aber auch vor Ausstellung der Anzeigebestätigung aufgenommen werden. Bei einer allfälligen Ablehnung der Anzeigebestätigung nach Ablauf dieser Frist ist die bereits begonnene Beschäftigung umgehend, spätestens jedoch binnen einer Woche nach Zustellung der Ablehnung, zu beenden. Die Anzeigebestätigung ist nur auszustellen, wenn die Gewähr gegeben ist, daß der wahre wirtschaftliche Gehalt der beabsichtigten Beschäftigung dem eines Volontariates oder Ferial- oder Berufspraktikums entspricht.
+(5) Ausländer, die als Volontäre (§ 2 Abs. 14), Ferial- oder Berufspraktikanten (§ 2 Abs. 15) oder Praktikanten (§ 2 Abs. 16) beschäftigt werden, bedürfen keiner Beschäftigungsbewilligung. Die Beschäftigung ist vom Inhaber des Betriebs, in dem der/die AusländerIn beschäftigt wird, spätestens drei Wochen vor Beginn der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice und der zuständigen Abgabenbehörde nach Maßgabe der Bestimmungen des Abgabenverwaltungsorganisationsgesetzes – AVOG, BGBl. Nr. 18/1975, anzuzeigen. Die zuständige regionale Geschäftsstelle des Arbeitsmarktservice hat binnen zweier Wochen eine Anzeigebestätigung auszustellen. Nach Ablauf dieser Frist darf die Beschäftigung aber auch vor Ausstellung der Anzeigebestätigung aufgenommen werden. Bei einer allfälligen Ablehnung der Anzeigebestätigung nach Ablauf dieser Frist ist die bereits begonnene Beschäftigung umgehend, spätestens jedoch binnen einer Woche nach Zustellung der Ablehnung, zu beenden. Die Anzeigebestätigung ist nur auszustellen, wenn die Gewähr gegeben ist, dass der wahre wirtschaftliche Gehalt der beabsichtigten Beschäftigung dem eines Volontariates (§ 2 Abs. 14) oder eines Praktikums (§ 2 Abs. 15 oder 16) entspricht.
 (6) Der Arbeitgeber hat die ihm nach diesem Bundesgesetz erteilten Bewilligungen oder Bestätigungen im Betrieb, der Ausländer die ihm nach diesem Bundesgesetz und nach dem NAG erteilten Bewilligungen oder Bestätigungen an seiner Arbeitsstelle zur Einsichtnahme bereitzuhalten.
 (7) Ein Arbeitgeber darf einen Ausländer, auf den zum Zeitpunkt der Beschäftigungsaufnahme die Bestimmungen dieses Bundesgesetzes nicht anzuwenden waren, auch nach dem Wegfall der dafür maßgeblichen persönlichen Umstände des Ausländers bis zum Ende des Beschäftigungsverhältnisses weiter beschäftigen.
 (8) Die regionale Geschäftsstelle des Arbeitsmarktservice hat Ausländern, die gemäß § 1 Abs. 2 oder aufgrund einer Verordnung gemäß § 1 Abs. 4 vom Geltungsbereich dieses Bundesgesetzes ausgenommen sind, auf deren Antrag eine Bestätigung darüber auszustellen.
@@ -103,7 +104,7 @@ beschäftigt werden, bedürfen keiner Beschäftigungsbewilligung. Verrichten Aus
 (10) Die Anzeigebestätigung gemäß Abs. 5 ist zu widerrufen, wenn der Antragsteller anläßlich der Anzeige des Volontariates oder des Ferial- oder Berufspraktikums über wesentliche Tatsachen wissentlich falsche Angaben gemacht oder solche Tatsachen verschwiegen hat oder wenn der Ausländer Tätigkeiten verrichtet, die nicht einem Volontariat gemäß Abs. 5 oder Abs. 9 oder dem von der Bildungseinrichtung vorgeschriebenen Ferial- oder Berufspraktikum entsprechen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40193150","since":"2017-10-01","amended_by":"BGBl. I Nr. 66/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40205588","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Abschnitt II**
 **Beschäftigungsbewilligung**
@@ -128,7 +129,7 @@ es sei denn, er macht glaubhaft, dass die Kündigung oder die Ablehnung der Eins
 - 1. der Regionalbeirat die Erteilung einhellig befürwortet oder
 (Anm.: Z 2 bis 4 aufgehoben durch BGBl. I Nr. 72/2013)
 - 5. der Ausländer gemäß § 5 befristet beschäftigt werden soll oder
-- 6. der Ausländer Schüler oder Studierender (§§ 63 und 64 Abs. 1 NAG) oder Inhaber eines Aufenthaltstitels nach § 64 Abs. 4 NAG ist oder
+- 6. der Ausländer über eine Aufenthaltsbewilligung als Schüler (§ 63 NAG) oder Student (§ 64 Abs. 1 und 4 NAG) verfügt oder Inhaber eines gültigen Aufenthaltstitels „Student“ eines anderen Mitgliedstaates der Europäischen Union ist und im Rahmen eines Unions- oder multilateralen Programms mit Mobilitätsmaßnahmen oder einer Vereinbarung zwischen zwei oder mehreren Hochschuleinrichtungen einen Teil des Studiums in einer inländischen Hochschuleinrichtung absolviert oder
 - 7. der Ausländer Betriebsentsandter ist (§ 18) oder
 (Anm.: Z 8 aufgehoben durch Art. 1 Z 8, BGBl. I Nr. 66/2017)
 - 9. der Ausländer gemäß § 57 AsylG 2005 besonderen Schutz genießt oder
@@ -142,7 +143,7 @@ es sei denn, er macht glaubhaft, dass die Kündigung oder die Ablehnung der Eins
 (6) Bei der Beschäftigung eines Gesellschafters gemäß § 2 Abs. 4 gilt Abs. 1 Z 2 nur dann als erfüllt, wenn die Beschäftigung die Lohn- und Arbeitsbedingungen inländischer Arbeitnehmer nicht gefährdet. Eine Gefährdung ist anzunehmen, wenn die Einkünfte des Gesellschafters, beginnend mit der Aufnahme seiner Tätigkeit, unter dem ortsüblichen Entgelt inländischer Arbeitnehmer liegen, die eine vergleichbare Tätigkeit ausüben.
 (7) Die Arbeitsmarktprüfung gemäß Abs. 1 und 2 entfällt bei
 (Anm.: Z 1 aufgehoben durch Art. 1 Z 9, BGBl. I Nr. 66/2017)
-- 2. Schülern und Studierenden (§§ 63 und 64 Abs. 1 NAG) sowie Inhabern eines Aufenthaltstitels nach § 64 Abs. 4 NAG für eine Beschäftigung, die 20 Wochenstunden nicht überschreitet,
+- 2. Schülern und Studenten (Abs. 3 Z 6) für eine Beschäftigung, die 20 Wochenstunden nicht überschreitet,
 - 3. Studienabsolventen (§ 12b Z 2),
 - 4. Fachkräften hinsichtlich einer Beschäftigung in einem in der Fachkräfteverordnung (§ 13) festgelegten Mangelberuf,
 - 5. Ausländern, die besonderen Schutz genießen (Abs. 3 Z 9) und
