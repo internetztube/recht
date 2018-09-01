@@ -87,7 +87,7 @@ den österreichischen Vertretungsbehörden.
 § 8. Gegen Erkenntnisse oder Beschlüsse des Bundesverwaltungsgerichtes über Beschwerden gegen Bescheide des Bundesamtes steht dem Bundesminister für Inneres das Recht zu, beim Verwaltungsgerichtshof nach Zustellung des Erkenntnisses an das Bundesamt Revision zu erheben.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40171230","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 9","id":"NOR40205469","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **3. Hauptstück**
 **Allgemeine Verfahrensbestimmungen**
@@ -104,9 +104,7 @@ den österreichischen Vertretungsbehörden.
 - 8. die Frage, ob das Privat- und Familienleben des Fremden in einem Zeitpunkt entstand, in dem sich die Beteiligten ihres unsicheren Aufenthaltsstatus bewusst waren,
 - 9. die Frage, ob die Dauer des bisherigen Aufenthaltes des Fremden in den Behörden zurechenbaren überlangen Verzögerungen begründet ist.
 (3) Über die Zulässigkeit der Rückkehrentscheidung gemäß § 52 FPG ist jedenfalls begründet, insbesondere im Hinblick darauf, ob diese gemäß Abs. 1 auf Dauer unzulässig ist, abzusprechen. Die Unzulässigkeit einer Rückkehrentscheidung gemäß § 52 FPG ist nur dann auf Dauer, wenn die ansonsten drohende Verletzung des Privat- und Familienlebens auf Umständen beruht, die ihrem Wesen nach nicht bloß vorübergehend sind. Dies ist insbesondere dann der Fall, wenn die Rückkehrentscheidung gemäß § 52 FPG schon allein auf Grund des Privat- und Familienlebens im Hinblick auf österreichische Staatsbürger oder Personen, die über ein unionsrechtliches Aufenthaltsrecht oder ein unbefristetes Niederlassungsrecht (§ 45 oder §§ 51 ff Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005) verfügen, unzulässig wäre.
-(4) Gegen einen Drittstaatsangehörigen, der sich auf Grund eines Aufenthaltstitels rechtmäßig im Bundesgebiet aufhält, darf eine Rückkehrentscheidung nicht erlassen werden, wenn
-- 1. ihm vor Verwirklichung des maßgeblichen Sachverhaltes die Staatsbürgerschaft gemäß § 10 Abs. 1 des Staatsbürgerschaftsgesetzes 1985 (StbG), BGBl. Nr. 311, verliehen hätte werden können, es sei denn, eine der Voraussetzungen für die Erlassung eines Einreiseverbotes von mehr als fünf Jahren gemäß § 53 Abs. 3 Z 6, 7 oder 8 FPG liegt vor, oder
-- 2. er von klein auf im Inland aufgewachsen und hier langjährig rechtmäßig niedergelassen ist.
+(Anm.: Abs. 4 aufgehoben durch Art. 4 Z 5, BGBl. I Nr. 56/2018)
 (5) Gegen einen Drittstaatsangehörigen, der vor Verwirklichung des maßgeblichen Sachverhaltes bereits fünf Jahre, aber noch nicht acht Jahre ununterbrochen und rechtmäßig im Bundesgebiet niedergelassen war, darf mangels eigener Mittel zu seinem Unterhalt, mangels ausreichenden Krankenversicherungsschutzes, mangels eigener Unterkunft oder wegen der Möglichkeit der finanziellen Belastung einer Gebietskörperschaft eine Rückkehrentscheidung gemäß §§ 52 Abs. 4 iVm 53 FPG nicht erlassen werden. Dies gilt allerdings nur, wenn der Drittstaatsangehörige glaubhaft macht, die Mittel zu seinem Unterhalt und seinen Krankenversicherungsschutz durch Einsatz eigener Kräfte zu sichern oder eine andere eigene Unterkunft beizubringen, und dies nicht aussichtslos scheint.
 (6) Gegen einen Drittstaatsangehörigen, der vor Verwirklichung des maßgeblichen Sachverhaltes bereits acht Jahre ununterbrochen und rechtmäßig im Bundesgebiet niedergelassen war, darf eine Rückkehrentscheidung gemäß § 52 Abs. 4 FPG nur mehr erlassen werden, wenn die Voraussetzungen gemäß § 53 Abs. 3 FPG vorliegen. § 73 Strafgesetzbuch (StGB), BGBl. Nr. 60/1974 gilt.
 
@@ -177,18 +175,18 @@ den österreichischen Vertretungsbehörden.
 (5) Für die Berechnung von Beginn, Lauf und Ende von Fristen (§ 33 AVG) gelten die Wochenend- und Feiertagsregelungen des Empfangsstaates.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40198331","since":"2017-10-17","amended_by":"BGBl. I Nr. 140/2017"} -->
+<!-- {"label":"§ 16","id":"NOR40205472","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **5. Hauptstück**
 **Beschwerdeverfahren**
 **Beschwerdefrist und Wirkung von Beschwerden**
-§ 16. (1) Die Frist zur Erhebung einer Beschwerde gegen einen Bescheid des Bundesamtes beträgt in den Fällen des § 3 Abs. 2 Z 7 zwei Wochen, sofern nichts anderes bestimmt ist. § 7 Abs. 4 erster Satz Bundesgesetz über das Verfahren der Verwaltungsgerichte (Verwaltungsgerichtsverfahrensgesetz – VwGVG), BGBl. I Nr. 33/2013 ist, sofern es sich bei dem Fremden im Zeitpunkt der Bescheiderlassung nicht um einen unbegleiteten Minderjährigen handelt, diesfalls nicht anwendbar.
+§ 16. (1) Die Frist zur Erhebung einer Beschwerde gegen einen Bescheid des Bundesamtes in den Fällen des Abs. 2 und des § 7 Abs. 2 AsylG 2005, sofern der Status des Asylberechtigten aberkannt und die Aberkennung mit einer aufenthaltsbeendenden Maßnahme verbunden wurde, beträgt abweichend von § 7 Abs. 4 erster Satz des Verwaltungsgerichtsverfahrensgesetzes – VwGVG, BGBl. I Nr. 33/2013, zwei Wochen. Dies gilt nicht, wenn es sich bei dem Fremden im Zeitpunkt der Bescheiderlassung um einen unbegleiteten Minderjährigen (§ 2 Abs. 1 Z 17 NAG) handelt oder die aufenthaltsbeendende Maßnahme mit der Feststellung verbunden ist, dass die Zurückweisung, Zurückschiebung oder Abschiebung des Fremden unzulässig ist.
 (2) Einer Beschwerde gegen eine Entscheidung, mit der
 - 1. ein Antrag auf internationalen Schutz zurückgewiesen wird und diese mit einer aufenthaltsbeendenden Maßnahme verbunden ist,
 - 2. ein Antrag auf internationalen Schutz zurückgewiesen wird und eine durchsetzbare Rückkehrentscheidung bereits besteht oder
 - 3. eine Anordnung zur Außerlandesbringung gemäß § 61 Abs. 1 Z 2 FPG erlassen wird,
 sowie einem diesbezüglichen Vorlageantrag kommt die aufschiebende Wirkung nicht zu, es sei denn, sie wird vom Bundesverwaltungsgericht zuerkannt.
-(3) Wird gegen eine zurückweisende oder abweisende Entscheidung im Familienverfahren gemäß dem 4. Abschnitt des 4. Hauptstückes des AsylG 2005 auch nur von einem betroffenen Familienmitglied Beschwerde erhoben, gilt diese auch als Beschwerde gegen die die anderen Familienangehörigen (§ 2 Z 22 AsylG 2005) betreffenden Entscheidungen; keine dieser Entscheidungen ist dann der Rechtskraft zugänglich. Allen Beschwerden gegen Entscheidungen im Familienverfahren kommt aufschiebende Wirkung zu, sobald zumindest einer Beschwerde im selben Familienverfahren aufschiebende Wirkung zukommt.
+(3) Wird gegen eine zurückweisende oder abweisende Entscheidung im Familienverfahren gemäß dem 4. Abschnitt des 4. Hauptstückes des AsylG 2005 auch nur von einem betroffenen Familienmitglied Beschwerde erhoben, gilt diese auch als Beschwerde gegen die die anderen Familienangehörigen (§ 2 Z 22 AsylG 2005) betreffenden Entscheidungen; keine dieser Entscheidungen ist dann der Rechtskraft zugänglich.
 (4) Kommt einer Beschwerde gegen eine Entscheidung, mit der ein Antrag auf internationalen Schutz zurückgewiesen oder abgewiesen wurde, oder mit der eine Anordnung zur Außerlandesbringung gemäß § 61 Abs. 1 Z 2 FPG erlassen wurde, die aufschiebende Wirkung nicht zu, ist diese durchsetzbar. Mit der Durchführung der mit einer solchen Entscheidung verbundenen aufenthaltsbeendenden Maßnahme oder der die bereits bestehende Rückkehrentscheidung umsetzenden Abschiebung ist bis zum Ende der Rechtsmittelfrist, wird ein Rechtsmittel ergriffen bis zum Ablauf des siebenten Tages ab Einlangen der Beschwerdevorlage, zuzuwarten. Das Bundesverwaltungsgericht hat das Bundesamt unverzüglich vom Einlangen der Beschwerdevorlage und von der Gewährung der aufschiebenden Wirkung in Kenntnis zu setzen.
 (5) Eine Beschwerde gegen eine Entscheidung über einen Antrag auf Erteilung eines Aufenthaltstitels nach dem 7. Hauptstück des AsylG 2005 oder ein diesbezüglicher Vorlageantrag begründet kein Aufenthalts- oder Bleiberecht. § 58 Abs. 13 AsylG 2005 gilt.
 (6) Die §§ 13 Abs. 2 bis 5 und 22 VwGVG sind in den Fällen der Abs. 2 bis 4 nicht anwendbar.
@@ -206,13 +204,13 @@ sowie der Beschwerde gegen eine Anordnung zur Außerlandesbringung gemäß § 61
 (4) Ein Ablauf der Frist nach Abs. 1 steht der Zuerkennung der aufschiebenden Wirkung nicht entgegen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40198453","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 18","id":"NOR40205473","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Aberkennung der aufschiebenden Wirkung einer Beschwerde**
 § 18. (1) Einer Beschwerde gegen eine abweisende Entscheidung über einen Antrag auf internationalen Schutz kann das Bundesamt die aufschiebende Wirkung aberkennen, wenn
 - 1. der Asylwerber aus einem sicheren Herkunftsstaat (§ 19) stammt,
 - 2. schwerwiegende Gründe die Annahme rechtfertigen, dass der Asylwerber eine Gefahr für die öffentliche Sicherheit oder Ordnung darstellt,
-- 3. der Asylwerber das Bundesamt über seine wahre Identität, seine Staatsangehörigkeit oder die Echtheit seiner Dokumente trotz Belehrung über die Folgen zu täuschen versucht hat,
+- 3. der Asylwerber das Bundesamt durch falsche Angaben oder Dokumente oder durch Verschweigen wichtiger Informationen oder durch Zurückhalten von Dokumenten über seine Identität oder seine Staatsangehörigkeit zu täuschen versucht hat,
 - 4. der Asylwerber Verfolgungsgründe nicht vorgebracht hat,
 - 5. das Vorbringen des Asylwerbers zu seiner Bedrohungssituation offensichtlich nicht den Tatsachen entspricht,
 - 6. gegen den Asylwerber vor Stellung des Antrags auf internationalen Schutz eine durchsetzbare Rückkehrentscheidung, eine durchsetzbare Ausweisung oder ein durchsetzbares Aufenthaltsverbot erlassen worden ist, oder
@@ -333,13 +331,13 @@ notwendig und verhältnismäßig ist.
 - 3. zehn Jahre nach rechtskräftiger Entscheidung eines Verfahrens vor dem Bundesamt oder dem Bundesverwaltungsgericht oder nach Zurückziehung, Einstellung oder Gegenstandslosigkeit eines Antrages. Dies gilt nicht, wenn gegen den Betroffenen ein unbefristetes Einreiseverbot oder ein unbefristetes Aufenthaltsverbot besteht. Endet die Gültigkeit einer zeitlich befristeten aufenthaltsbeendenden Maßnahme nach dem im ersten Satz genannten Zeitpunkt, sind die Daten erst mit Ablauf dieser Gültigkeit zu löschen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40202906","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 24","id":"NOR40205474","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Erkennungsdienstliche Behandlung**
 § 24. (1) Das Bundesamt ist ermächtigt, einen Fremden, der das 14. Lebensjahr vollendet hat, zum Zweck der Feststellung seiner Identität erkennungsdienstlich zu behandeln, wenn
 - 1. er einen Antrag auf internationalen Schutz stellt,
 - 2. ihm der Status des Asylberechtigten oder subsidiär Schutzberechtigten gemäß § 3a AsylG 2005 zuerkannt werden soll,
-- 3. ihm ein Aufenthaltstitel gemäß den Bestimmungen des 7. Hauptstückes des AsylG 2005 erteilt werden soll,
+- 3. ihm ein Aufenthaltstitel gemäß den Bestimmungen des AsylG 2005 erteilt werden soll,
 - 4. er sich in Schubhaft befindet,
 - 5. er nach diesem Bundesgesetz festgenommen wurde,
 - 6. gegen ihn eine aufenthaltsbeendende Maßnahme erlassen wurde,
@@ -404,10 +402,10 @@ notwendig und verhältnismäßig ist.
 (5) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40202909","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 28","id":"NOR40205475","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Zentrale Verfahrensdatei**
-§ 28. (1) Das Bundesamt ist ermächtigt, die von ihm ermittelten Informationen zum Verfahrensstand (Verfahrensdaten), insbesondere über Anträge, Entscheidungen, Rechtsmittel, Abschiebungen und freiwillige Rückkehren, zu verarbeiten (Zentrale Verfahrensdatei).
+§ 28. (1) Das Bundesamt ist ermächtigt, die von ihm ermittelten Informationen zum Verfahrensstand (Verfahrensdaten), insbesondere über Anträge, Entscheidungen, Rechtsmittel, Abschiebungen und freiwillige Rückkehren, einschließlich der für die Erlassung eines Bescheides gemäß § 2 Abs. 1c oder 1e GVGB 2005 erforderlichen Angaben, zu verarbeiten (Zentrale Verfahrensdatei).
 (2) Der Bundesminister für Inneres übt die Funktion des Auftragsverarbeiters gemäß Art. 4 Z 8 in Verbindung mit Art. 28 Abs. 1 DSGVO aus. Er ist in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen. Zudem ist er berechtigt, weitere Auftragsverarbeiter in Anspruch zu nehmen.
 (3) Das Bundesamt ist ermächtigt, von den Behörden nach dem NAG sowie von den Landespolizeidirektionen verarbeitete Verfahrensdaten zu ermitteln, wenn dies zur Erfüllung seiner Aufgaben unbedingt erforderlich ist.
 (4) Abfragen aus der Zentralen Verfahrensdatei sind nur zulässig, wenn der Fremde zumindest nach dem Namen, einer ihm zugeordneten Zahl oder einem Papillarlinienabdruck bestimmt wird. Soweit nicht ein Papillarlinienabdruck als Auswahlkriterium verwendet wird, dürfen Papillarlinienabdrücke und die Unterschrift nur beauskunftet werden, wenn dies eine notwendige Voraussetzung für die Erfüllung einer behördlichen Aufgabe darstellt.
@@ -502,13 +500,13 @@ das Bundesamt zum frühestmöglichen Zeitpunkt zu verständigen. Nach Maßgabe d
 Der Umstand, dass ein Antrag auf internationalen Schutz gestellt wurde, darf bei einer solchen Übermittlung keinesfalls hervorkommen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40198461","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 34","id":"NOR40205477","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **2. TEIL: BESONDERER TEIL**
 **1. Hauptstück:**
 **Behördenauftrag und Organbefugnisse**
 **1. Abschnitt:**
-**Festnahme- und Durchsuchungsauftrag**
+**Behördenaufträge**
 **Festnahmeauftrag**
 § 34. (1) Das Bundesamt kann die Festnahme eines Fremden anordnen (Festnahmeauftrag), wenn dieser
 - 1. Auflagen gemäß §§ 56 Abs. 2 oder 71 Abs. 2 FPG verletzt, oder
@@ -538,6 +536,13 @@ Der Umstand, dass ein Antrag auf internationalen Schutz gestellt wurde, darf bei
 § 35. (1) Ist auf Grund bestimmter Tatsachen anzunehmen, dass sich ein Fremder, gegen den ein Festnahmeauftrag erlassen worden ist oder Schubhaft verhängt werden soll, in bestimmten Räumlichkeiten aufhält, kann das Bundesamt, sofern es zur Durchsetzung des Festnahmeauftrages oder zur Vollstreckung des Schubhaftbescheides erforderlich erscheint, den Organen des öffentlichen Sicherheitsdienstes den Auftrag erteilen, die Räumlichkeiten zu betreten und zu durchsuchen.
 (2) Der Auftrag gemäß Abs. 1 ergeht in Ausübung verwaltungsbehördlicher Befehlsgewalt. Die erfolgte Durchsuchung ist vom einschreitenden Organ des öffentlichen Sicherheitsdienstes dem Betroffenen auf Verlangen so bald wie möglich, jedenfalls binnen 24 Stunden, schriftlich zu bestätigen.
 
+## § 35a
+<!-- {"label":"§ 35a","id":"NOR40205485","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+
+**Auftrag zur Auswertung von Datenträgern**
+§ 35a. (1) Das Bundesamt kann die Auswertung von sichergestellten Datenträgern eines Asylwerbers anordnen, sofern die Voraussetzungen des § 39a vorliegen und eine Auswertung nicht bereits erfolgt ist.
+(2) Der Auftrag zur Auswertung von sichergestellten Datenträgern ergeht in Ausübung verwaltungsbehördlicher Befehlsgewalt; er ist aktenkundig zu machen.
+
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40198462","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
 
@@ -558,28 +563,37 @@ Der Umstand, dass ein Antrag auf internationalen Schutz gestellt wurde, darf bei
 (2) In den Fällen des Abs. 1 ist dem Beteiligten auf sein Verlangen sogleich oder binnen der nächsten 24 Stunden eine Bescheinigung über das Betreten und die Gründe des Betretens zuzustellen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40171267","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 38","id":"NOR40205478","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Durchsuchen von Personen**
-§ 38. (1) Die Organe des öffentlichen Sicherheitsdienstes sind zum Zwecke der Sicherstellung von Beweismitteln (§ 39) ermächtigt, die Kleidung und die mitgeführten Behältnisse eines Fremden zu durchsuchen, wenn
+§ 38. (1) Die Organe des öffentlichen Sicherheitsdienstes sind zum Zwecke der Sicherstellung von Beweismitteln und Bargeld (§ 39) ermächtigt, die Kleidung und die mitgeführten Behältnisse eines Fremden zu durchsuchen, wenn
 - 1. dieser nach diesem Bundesgesetz festgenommen worden ist,
 - 2. der Verdacht besteht, dass dieser sich nicht rechtmäßig im Bundesgebiet aufhält und Beweismittel bei sich hat, die für dessen Abschiebung von Bedeutung sind,
-- 3. (Anm.: aufgehoben durch BGBl. I Nr. 70/2015)
-- 4. dieser einen Antrag gemäß § 42 Abs. 1 stellt oder
-- 5. dieser einen Antrag auf internationalen Schutz einbringt,
-soweit in den Fällen der Z 4 und 5 nicht ausgeschlossen werden kann, dass der Fremde Gegenstände und Dokumente, die Aufschluss über seine Identität, seine Staatsangehörigkeit, seinen Reiseweg oder seine Fluchtgründe geben können, mit sich führt und diese auch nicht auf Aufforderung vorlegt. Vor einer Durchsuchung ist der Fremde aufzufordern, alle mitgeführten Beweismittel freiwillig herauszugeben.
-(2) Darüber hinaus sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, die Kleidung und mitgeführten Behältnisse eines Asylwerbers zu durchsuchen, wenn auf Grund bestimmter Tatsachen in Verbindung mit einer Einvernahme anzunehmen ist, dass der Asylwerber Dokumente und Gegenstände mit sich führt, zu deren Herausgabe er gemäß § 15 Abs. 1 Z 5 AsylG 2005 verpflichtet ist und diese auch über Aufforderung nicht freiwillig heraus gibt.
+- 3. dieser einen Antrag gemäß § 42 Abs. 1 stellt oder
+- 4. dieser einen Antrag auf internationalen Schutz einbringt,
+soweit in den Fällen der Z 3 und 4 nicht ausgeschlossen werden kann, dass der Fremde Gegenstände und Dokumente, die Aufschluss über seine Identität, seine Staatsangehörigkeit, seine Reiseroute oder seine Fluchtgründe geben können, oder Bargeld mit sich führt und auch nicht auf Aufforderung vorlegt. Vor einer Durchsuchung ist der Fremde aufzufordern, alle mitgeführten Beweismittel und das mitgeführte Bargeld freiwillig herauszugeben.
+(2) Darüber hinaus sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, die Kleidung und mitgeführten Behältnisse eines Asylwerbers zu durchsuchen, wenn auf Grund bestimmter Tatsachen in Verbindung mit einer Einvernahme anzunehmen ist, dass der Asylwerber Dokumente und Gegenstände mit sich führt, zu deren Herausgabe er gemäß § 15 Abs. 1 Z 5 AsylG 2005 verpflichtet ist, oder er Datenträger mit sich führt, die als Beweismittel gemäß § 39 sichergestellt werden sollen, und diese auch über Aufforderung nicht freiwillig heraus gibt.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40141953","since":"2014-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR40205479","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
-**Sicherstellen von Beweismitteln**
-§ 39. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Gegenstände und Dokumente, die für ein Verfahren vor dem Bundesamt oder für eine Abschiebung gemäß § 46 FPG als Beweismittel benötigt werden, vorläufig sicherzustellen.
+**Sicherstellen von Beweismitteln und Bargeld**
+§ 39. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Gegenstände und Dokumente, die für ein Verfahren vor dem Bundesamt oder für eine Abschiebung gemäß § 46 FPG als Beweismittel benötigt werden, vorläufig sicherzustellen. Im Falle einer Anordnung gemäß § 43 Abs. 1 sind die Organe des öffentlichen Sicherheitsdienstes auch ermächtigt, jenen Teil des mitgeführten Bargeldes, der einen dem Fremden jedenfalls zu belassenden Betrag von 120 Euro oder EuroGegenwert, nicht aber einen Höchstbetrag von 840 Euro oder EuroGegenwert überschreitet, sicherzustellen. Wird Bargeld sichergestellt, so ist der Fremde nachweislich über die Beitragspflicht, den Anspruch auf Ausfolgung eines allfälligen Differenzbetrages und das Recht, dessen Feststellung zu beantragen, sowie die Rechtsfolge des Verfalls gemäß § 2 Abs. 1b bis 1e GVGB 2005 zu informieren.
+(1a) Ist im Rahmen der Sicherstellung von Bargeld in Fremdwährung die Ermittlung des Euro-Gegenwertes oder die Ausfolgung der in Abs. 1 genannten Beträge für die Organe des öffentlichen Sicherheitsdienstes mit einem unverhältnismäßigen Aufwand verbunden, so ist das mitgeführte Bargeld zur Gänze sicherzustellen und dem Bundesamt zu übermitteln. Das Bundesamt hat dem Fremden den ihm zu belassenden Betrag sowie einen über den Höchstbetrag allenfalls hinausgehenden Restbetrag ohne unnötigen Aufschub von Amts wegen auszufolgen.
+(1b) Ist der Fremde auch für einen oder mehrere unterhaltsberechtigte Familienangehörige beitragspflichtig (§ 2 Abs. 1b GVG-B 2005), so erhöhen sich die in Abs. 1 genannten Beträge für diesen um 100 vH für jeden unterhaltsberechtigten Familienangehörigen. Dies gilt hinsichtlich des in Abs. 1 genannten, dem Fremden jedenfalls zu belassenden Betrags nur, wenn dieser nicht bereits im Rahmen einer Sicherstellung des vom unterhaltsberechtigten Familienangehörigen mitgeführten Bargeldes gemäß Abs. 1 berücksichtigt wurde. Unterhaltspflichten und Unterhaltsberechtigungen bestimmen sich für Zwecke dieses Bundesgesetzes nach österreichischem Recht.
 (2) Als Beweismittel gelten auch Gegenstände oder Dokumente, die im Zuge der Vollziehung einer Rückkehrentscheidung, einer Ausweisung oder eines Aufenthaltsverbotes, insbesondere zur Erlangung eines Ersatzreisedokuments für die Abschiebung, benötigt werden.
-(3) Über die Sicherstellung von Beweismitteln ist dem Betroffenen eine schriftliche Bestätigung auszufolgen; die Beweismittel sind dem Bundesamt zu übergeben und von diesem, sobald sie nicht mehr für Verfahren oder für eine Abschiebung benötigt werden, dem Betroffenen zurückzustellen, es sei denn, sie wären nach einem anderen Bundesgesetz sicherzustellen.
+(3) Über eine Sicherstellung gemäß Abs. 1 und 1a ist dem Betroffenen eine schriftliche Bestätigung auszufolgen, aus der, wenn Bargeld sichergestellt wird, die Höhe des sichergestellten Betrages hervorgehen muss. Die Beweismittel sind dem Bundesamt zu übergeben und von diesem, sobald sie nicht mehr für Verfahren oder für eine Abschiebung benötigt werden, dem Betroffenen zurückzustellen, es sei denn, sie wären nach einem anderen Bundesgesetz sicherzustellen. Im Falle der Sicherstellung von Datenträgern sind nicht diese, sondern die Ergebnisse der Auswertung samt Sicherungskopie (§ 39a) dem Bundesamt zu übermitteln. Im Falle der Sicherstellung von Bargeld sind dem Bundesamt der sichergestellte Bargeldbetrag und eine Kopie der dem Asylwerber ausgefolgten Bestätigung zu übermitteln.
+
+## § 39a
+<!-- {"label":"§ 39a","id":"NOR40205486","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+
+**Auswertung von Datenträgern**
+§ 39a. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, von Daten, die sich auf sichergestellten Datenträgern befinden, zum Zweck der Identitätsfeststellung eine Sicherungskopie herzustellen und diese auszuwerten, wenn ein Fremder einen Antrag auf internationalen Schutz gestellt hat und eine Feststellung der Identität anhand der vorliegenden Beweismittel nicht möglich ist oder ein Auftrag gemäß § 35a vorliegt.
+(2) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, von Daten, die sich auf sichergestellten Datenträgern befinden, zum Zweck der Bestimmung des für die Prüfung des Antrages auf internationalen Schutz zuständigen Staates eine Sicherungskopie herzustellen und diese auszuwerten, sofern die Reiseroute des Fremden anhand der vorliegenden Beweismittel nicht festgestellt werden kann oder ein Auftrag gemäß § 35a vorliegt.
+(3) Die Datenträger sind dem Fremden unverzüglich zurückzustellen, sobald sie für die Auswertung nicht mehr erforderlich sind. § 23 gilt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40171268","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 40","id":"NOR40205480","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Festnahme**
 § 40. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, einen Fremden zum Zweck der Vorführung vor das Bundesamt festzunehmen,
@@ -594,7 +608,7 @@ soweit in den Fällen der Z 4 und 5 nicht ausgeschlossen werden kann, dass der F
 - 5. auf Grund des Ergebnisses der Befragung, der Durchsuchung und der erkennungsdienstlichen Behandlung anzunehmen ist, dass der Antrag des Fremden auf internationalen Schutz mangels Zuständigkeit Österreichs zur Prüfung zurückgewiesen werden wird.
 (3) In den Fällen der Abs. 1 und 2 kann die Festnahme unterbleiben, wenn gewährleistet ist, dass der Fremde das Bundesgebiet unverzüglich über eine Außengrenze verlässt.
 (4) Das Bundesamt ist ohne unnötigen Aufschub über die erfolgte Festnahme zu verständigen. Die Anhaltung eines Fremden ist in den Fällen der Abs. 1 Z 2 und 3 und Abs. 2 bis zu 48 Stunden und in den Fällen des Abs. 1 Z 1 bis zu 72 Stunden zulässig; darüber hinaus ist Freiheitsentziehung nur gemäß § 77 Abs. 5 FPG oder in Schubhaft gemäß § 76 FPG möglich. Dem festgenommenen Fremden ist die Vornahme der Festnahme über sein Verlangen schriftlich zu bestätigen.
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 70/2015)
+(5) Stellt ein Fremder während einer Anhaltung auf Grund eines Festnahmeauftrags gemäß § 34 Abs. 3 Z 1 oder 3 einen Antrag auf internationalen Schutz, kann diese aufrechterhalten werden, wenn Gründe zur Annahme bestehen, dass der Antrag zur Verzögerung der Vollstreckung einer aufenthaltsbeendenden Maßnahme gestellt wurde. Das Vorliegen der Voraussetzungen ist mit Aktenvermerk festzuhalten; dieser ist dem Fremden zur Kenntnis zu bringen. § 11 Abs. 8 und § 12 Abs. 1 gelten dabei sinngemäß.
 (6) Während der Zulässigkeit der Sicherung der Zurückweisung im Flughafenverfahren sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, zu verhindern, dass ein zurückgewiesener Asylwerber in das Bundesgebiet einreist, soweit es ihm nicht gestattet ist.
 
 ## § 41
@@ -605,20 +619,20 @@ soweit in den Fällen der Z 4 und 5 nicht ausgeschlossen werden kann, dass der F
 (2) Auf Verlangen eines solchen Festgenommenen ist die konsularische Vertretung seines Heimatstaates unverzüglich von seiner Anhaltung zu unterrichten. § 36 Abs. 4 VStG und § 47 SPG gelten.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40171269","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 42","id":"NOR40205481","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Antragstellung bei einer Sicherheitsbehörde oder bei Organen des öffentlichen Sicherheitsdienstes, Befragung und Befugnis zur erkennungsdienstlichen Behandlung**
 § 42. (1) Stellt ein Fremder einen Antrag auf internationalen Schutz bei einer Sicherheitsbehörde oder einem Organ des öffentlichen Sicherheitsdienstes, haben die Organe des öffentlichen Sicherheitsdienstes eine erste Befragung gemäß § 19 Abs. 1 AsylG 2005 durchzuführen und den Fremden erkennungsdienstlich zu behandeln, sofern dies nicht bereits erfolgt ist und dieser das 14. Lebensjahr vollendet hat.
-(2) Nach Durchführung der in Abs. 1 genannten Maßnahmen haben die Organe des öffentlichen Sicherheitsdienstes dem Bundesamt das Protokoll der Befragung sowie einen Bericht, aus dem sich Zeit, Ort und Umstände der Antragstellung, Angaben über Hinweise auf die Staatsangehörigkeit und den Reiseweg, insbesondere den Ort des Grenzübertritts, sowie das Ergebnis der erkennungsdienstlichen Behandlung (Abs. 1) und gegebenenfalls einer Durchsuchung (§ 38), zu übermitteln und eine Anordnung zur weiteren Vorgangsweise beim Bundesamt einzuholen.
+(2) Nach Durchführung der in Abs. 1 genannten Maßnahmen haben die Organe des öffentlichen Sicherheitsdienstes dem Bundesamt das Protokoll der Befragung sowie einen Bericht, aus dem sich Zeit, Ort und Umstände der Antragstellung, Angaben über Hinweise auf die Staatsangehörigkeit und die Reiseroute, insbesondere den Ort des Grenzübertritts, sowie das Ergebnis der erkennungsdienstlichen Behandlung (Abs. 1) und gegebenenfalls einer Durchsuchung (§ 38) ergeben, zu übermitteln und eine Anordnung zur weiteren Vorgangsweise beim Bundesamt einzuholen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40171270","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 43","id":"NOR40205482","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Anordnung zur weiteren Vorgangsweise**
 § 43. (1) Das Bundesamt hat auf Basis der gemäß § 42 übermittelten Information unverzüglich anzuordnen, dass
 - 1. im Falle eines zum Aufenthalt berechtigten Fremden dieser aufzufordern ist, sich binnen vierzehn Tagen in einer Erstaufnahmestelle oder Regionaldirektion einzufinden oder
 - 2. im Falle eines nicht zum Aufenthalt berechtigten Fremden
-  - a. dieser zur Sicherung einer aufenthaltsbeendenden Maßnahme einer Erstaufnahmestelle oder einer Regionaldirektion vorzuführen ist oder
+  - a. dieser zur weiteren Verfahrensführung einer Erstaufnahmestelle, einer Regionaldirektion oder einer Außenstelle vorzuführen ist oder
   - b. sofern die Vorführung zur weiteren Verfahrensführung nicht erforderlich ist, diesem die kostenlose Anreise in eine bestimmte Betreuungseinrichtung des Bundes zu ermöglichen ist; darüber ist der Fremde in geeigneter Weise zu informieren. § 2 Abs. 1a GVG-B 2005 gilt sinngemäß.
 (2) Das Bundesamt kann von einer Anordnung gemäß Abs. 1 Z 1 oder 2 absehen, wenn
 - 1. der betreffende Fremde in Schub-, Straf-, Untersuchungs-, oder einer sonstigen Haft angehalten wird oder
@@ -648,11 +662,11 @@ soweit in den Fällen der Z 4 und 5 nicht ausgeschlossen werden kann, dass der F
 Abgenommene Karten sind dem Bundesamt vorzulegen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40171273","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 47","id":"NOR40205483","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Ausübung unmittelbarer Zwangsgewalt**
 § 47. (1) Zur Durchsetzung der Befugnisse nach diesem Hauptstück sind die Organe des öffentlichen Sicherheitsdienstes zur Ausübung von unmittelbarer Zwangsgewalt ermächtigt; die Organe des öffentlichen Sicherheitsdienstes haben den Betroffenen die Ausübung unmittelbarer Zwangsgewalt anzudrohen und anzukündigen. Sie haben deren Ausübung zu beenden, sobald der angestrebte Erfolg erreicht wurde, sich zeigt, dass er auf diesem Wege nicht erreicht werden kann oder der angestrebte Erfolg außer Verhältnis zu dem für die Durchsetzung erforderlichen Eingriff steht. Eine Gefährdung des Lebens oder eine nachhaltige Gefährdung der Gesundheit ist jedenfalls unzulässig.
-(2) Wäre zur Durchsetzung einer Befugnis gemäß §§ 38 Abs. 1 Z 4 und 5 und Abs. 2, 39 Abs. 1 sowie 42 Abs. 1 die Überwindung eines Widerstands des Betroffenen erforderlich, haben die ermächtigten Organe des Bundesamtes (§ 2 Abs. 5 BFA-G) ein Organ des öffentlichen Sicherheitsdienstes um die Vornahme der Amtshandlung zu ersuchen.
+(2) Wäre zur Durchsetzung einer Befugnis gemäß §§ 38 Abs. 1 Z 3 und 4 und Abs. 2, 39 Abs. 1 sowie 42 Abs. 1 die Überwindung eines Widerstands des Betroffenen erforderlich, haben die ermächtigten Organe des Bundesamtes (§ 2 Abs. 5 BFA-G) ein Organ des öffentlichen Sicherheitsdienstes um die Vornahme der Amtshandlung zu ersuchen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40141962","since":"2014-01-01"} -->
