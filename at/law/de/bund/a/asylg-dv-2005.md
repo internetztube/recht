@@ -117,11 +117,12 @@ language_status: "official"
 § 10. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40160347","since":"2014-01-01","amended_by":"BGBl. II Nr. 492/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40207180","since":"2018-09-01","amended_by":"BGBl. II Nr. 228/2018"} -->
 
 **Übergangsbestimmungen**
 § 11. (1) Vor dem 1. Jänner 2014 ausgestellte Karten für Asylwerber und subsidiär Schutzberechtigte (§§ 50 bis 52 AsylG 2005) gelten innerhalb der Gültigkeitsdauer und ihres Berechtigungsumfanges weiter.
 (2) Aufenthaltstitel gemäß § 3 Abs. 1 können im Zeitraum vom 1. Jänner 2014 bis zum Ablauf des 31. Dezember 2014 auch nach dem Muster der Anlage G ausgestellt werden.
+(3) Bestätigungen über die rechtzeitige Stellung eines Verlängerungsantrages gemäß § 9 können im Zeitraum vom 1. September 2018 bis zum Ablauf des 31. Dezember 2019 auch nach dem Muster der Anlage F in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 228/2018, ausgestellt werden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40207181","since":"2018-08-31","amended_by":"BGBl. II Nr. 228/2018"} -->
@@ -177,10 +178,10 @@ language_status: "official"
 /Dokumente/Bundesnormen/NOR40160376/image001.png
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40160377","since":"2014-01-01","amended_by":"BGBl. II Nr. 492/2013"} -->
+<!-- {"label":"Anl. 6","id":"NOR40207182","since":"2018-09-01","amended_by":"BGBl. II Nr. 228/2018"} -->
 
 **Anlage F**
-/Dokumente/Bundesnormen/NOR40160377/image001.png
+/Dokumente/Bundesnormen/NOR40207182/hauptdokument.img1is.png
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR40181561","since":"2016-06-04"} -->
