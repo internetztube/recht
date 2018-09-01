@@ -57,12 +57,16 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
   - 1. a) den Erwerb eines Bachelorgrades nach Abschluss eines der Verwendung entsprechenden Lehramtsstudiums im Ausmaß von mindestens 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG oder
   - b) eine der Verwendung entsprechende abgeschlossene Hochschulbildung gemäß Z 1.12 der Anlage 1 bzw. § 235 BDG 1979 und
 - 2. eine nach dem Erwerb eines Bachelorgrades bzw. Diplomgrades zurückzulegende erforderliche Lehr- oder Berufspraxis sowie
-- 3. eine für die Verwendung erforderliche universitäre oder hochschulische ergänzende Lehramtsausbildung im Ausmaß von mindestens 60 ECTS-Anrechnungspunkten; dieses Erfordernis entfällt, wenn die der Verwendung entsprechende abgeschlossene Hochschulbildung (Z 1 lit. b) durch den Abschluss eines polyvalenten Diplom- oder Masterstudiums, das für pädagogische und außerpädagogische Berufsfelder qualifiziert, im Ausmaß von mindestens 270 ECTS-Anrechnungspunkten erworben worden ist.
-(4) Die Nichterfüllung der Voraussetzungen gemäß Abs. 3 Z 3 steht einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Landesvertragslehrperson sich verpflichtet, die ergänzende Lehramtsausbildung innerhalb von fünf Jahren berufsbegleitend zu absolvieren.
+- 3. eine für die Verwendung erforderliche universitäre oder hochschulische oder eine sonstige gleichzuhaltende ergänzende pädagogisch-didaktische Ausbildung im Ausmaß von 60 ECTS-Anrechnungspunkten; dieses Erfordernis entfällt, wenn die der Verwendung entsprechende abgeschlossene Hochschulbildung (Z 1 lit. b) durch den Abschluss eines polyvalenten Diplom- oder Masterstudiums, das für pädagogische und außerpädagogische Berufsfelder qualifiziert, im Ausmaß von mindestens 270 ECTS-Anrechnungspunkten erworben worden ist.
+(3a) Bei einer Verwendung in allgemein bildenden Unterrichtsgegenständen im Bereich der Sekundarstufe werden die Zuordnungsvoraussetzungen gemäß Abs. 2 auch erfüllt durch
+- 1. eine der Verwendung entsprechende abgeschlossene Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 und
+- 2. eine nach dem Erwerb des Bachelorgrades zurückzulegende erforderliche Berufspraxis sowie
+- 3. ein für die Verwendung erforderliches abgeschlossenes Masterstudium für das Lehramt Sekundarstufe (Allgemeinbildung) in nur einem Unterrichtsfach im Ausmaß von 120 ECTS-Anrechnungspunkten.
+(4) Die Nichterfüllung der Voraussetzungen gemäß Abs. 3 Z 3 und Abs. 3a Z 3 steht einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Landesvertragslehrperson sich verpflichtet, die pädagogisch-didaktische Ausbildung innerhalb von fünf Jahren berufsbegleitend zu absolvieren.
 (5) Bei einer Verwendung an Berufsschulen kann die erforderliche Berufspraxis gemäß Abs. 3 Z 2 auch vor dem Studium zurückgelegt werden und das Erfordernis gemäß Abs. 3 Z 1 lit. a berufsbegleitend absolviert werden.
-(6) Die zuständige Bundesministerin oder der zuständige Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport Art und Ausmaß der im Hinblick auf die Anforderungen des Lehrplans erforderlichen Lehr- oder Berufspraxis gemäß Abs. 3 Z 2 in einem Rahmen von einem Jahr bis zu vier Jahren durch Verordnung festzulegen sowie jene Verwendungen zu bezeichnen, bei denen die ergänzende Lehramtsausbildung gemäß Abs. 3 Z 3 entfallen kann.
+(6) Die zuständige Bundesministerin oder der zuständige Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport Art und Ausmaß der im Hinblick auf die Anforderungen des Lehrplans erforderlichen Lehr- oder Berufspraxis gemäß Abs. 3 Z 2 und Abs. 3a Z 2 in einem Rahmen von einem Jahr bis zu vier Jahren durch Verordnung festzulegen sowie jene Verwendungen zu bezeichnen, bei denen die pädagogisch-didaktische Ausbildung gemäß Abs. 3 Z 3 entfallen kann.
 (7) Landesvertragslehrpersonen, die nach den am 31. August 2015 in Geltung stehenden Bestimmungen die für ihre Verwendung vorgesehenen Einreihungsvoraussetzungen in die Entlohnungsgruppe l 1 oder in die Entlohnungsgruppe l 2a 2 (Anlage Art. II zum LDG 1984) erfüllen, erfüllen auch die Zuordnungserfordernisse zur Entlohnungsgruppe pd.
-(8) Zuordnungsvoraussetzung für Landesvertragslehrpersonen für Religion ist ergänzend zu Abs. 2 oder 3 die kirchlich oder religionsgesellschaftlich erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen oder religionsgesellschaftlichen Vorschriften.
+(8) Zuordnungsvoraussetzung für Landesvertragslehrpersonen für Religion ist ergänzend zu Abs. 2, 3 oder 3a die kirchlich oder religionsgesellschaftlich erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen oder religionsgesellschaftlichen Vorschriften.
 (9) Landesvertragslehrpersonen an zweisprachigen Schulen oder Klassen sowie an Schulen oder Klassen mit einer anderen als der deutschen Sprache als Unterrichtssprache haben die der Schulart entsprechende Befähigung zur Erteilung des Unterrichtes auch in der betreffenden Unterrichtssprache nachzuweisen, sofern sie in dieser Unterrichtssprache tatsächlich Unterricht zu erteilen haben. Dies gilt auch für von der Unterrichtsverpflichtung befreite Landesvertragslehrpersonen in der Funktion Schulleitung.
 (10) Die in Anlage Art. I Abs. 6 bis 11c LDG 1984 enthaltenen Bestimmungen gelten als Bestimmungen über die Voraussetzungen für die Zuordnung.
 (11) Solange geeignete Personen, die die für ihre Verwendung vorgeschriebenen Zuordnungsvoraussetzungen erfüllen, trotz Ausschreibung der Planstelle nicht gefunden werden, dürfen auch Personen aufgenommen werden, die den Nachweis der Zuordnungsvoraussetzungen nicht zur Gänze erbringen, wenn zu erwarten ist, dass sie die Zuordnungsvoraussetzungen erfüllen werden.
@@ -313,7 +317,7 @@ an Dienstleistung entfallen.
 - 4. in die Entlohnungsstufe 5 sechs Jahre,
 - 5. in die Entlohnungsstufe 6 sechs Jahre,
 - 6. in die Entlohnungsstufe 7 sechs Jahre.
-(5) Während der Dauer einer Ausbildungsphase gemäß § 7 Abs. 2 Z 2 lit. c gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
+(5) Während der Dauer einer Ausbildungsphase gemäß § 7 Abs. 2 Z 2 lit. d gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40199678","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
@@ -340,8 +344,8 @@ an Dienstleistung entfallen.
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40199680","since":"2018-09-01","amended_by":"BGBl. I Nr. 167/2017"} -->
 
-**Dienstzulage für Schulleitung**
-§ 20. (1) Landesvertragslehrpersonen, die zur Schulleiterin oder zum Schulleiter bestellt oder mit der Schulleitungsfunktion provisorisch betraut sind (§ 14 Abs. 1 erster Satz), gebührt eine Dienstzulage. Die Schulen (Leitungsfunktionen) sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers den Kategorien A bis D zuzuweisen; dabei ist auf die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte in Vollbeschäftigungsäquivalenten und die Komplexität der Struktur der Schule (der Schulen) Bedacht zu nehmen.
+**Dienstzulage für Schulcluster-Leitung und Schulleitung**
+§ 20. (1) Landesvertragslehrpersonen, die zur Schulcluster-Leiterin oder zum Schulcluster-Leiter, zur Schulleiterin oder zum Schulleiter bestellt oder mit der Schulcluster-Leitung oder mit der Schulleitung (§ 14 Abs. 1 erster Satz) provisorisch betraut sind, gebührt eine Dienstzulage. Die Schulen (Leitungsfunktionen) sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers den Kategorien A bis D zuzuweisen; dabei ist auf die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte in Vollbeschäftigungsäquivalenten und die Komplexität der Struktur der Schule (der Schulen) Bedacht zu nehmen.
 (2) Die Dienstzulage beträgt
 | Funktionsdauer | bei Zuordnung der Schule/Leitungsfunktion zur Kategorie |
 | A | B | C | D |
@@ -349,15 +353,30 @@ an Dienstleistung entfallen.
 | bis zu 5 Jahre | 654,2 | 1 145,7 | 1 363,0 | 1 581,4 |
 | mehr als 5 Jahre | 763,5 | 1 363,0 | 1 581,4 | 1 799,9 |
 (3) Bei Leitung mehrerer Schulen ist die Dienstzulage nach der den Schulen insgesamt zugewiesenen Lehrkräften in Vollbeschäftigungsäquivalenten und der Komplexität der Struktur der Schulen zu bemessen.
+(4) Landesvertragslehrpersonen, die gemäß § 37a VBG zur Schulleiterin oder zum Schulleiter bestellt worden sind und deren Schulleitungsfunktion gemäß § 43b Abs. 1 VBG geendet hat, gebührt für die ersten sechs Jahre nach Beendigung der Funktion nach Maßgabe der folgenden Bestimmungen eine Dienstzulage in Höhe des im Abs. 2 oder im § 19 Abs. 10 für sie vorgesehenen Betrages:
+- 1. Eine Erhöhung aufgrund der Funktionsdauer findet nicht statt.
+- 2. Die Dienstzulage reduziert sich
+  - a) im vierten Jahr auf 90%,
+  - b) im fünften Jahr auf 75% und
+  - c) im sechsten Jahr auf 50%.
+- 3. Der Anspruch endet vorzeitig zu dem Zeitpunkt, mit dem eine der folgenden Maßnahmen wirksam wird:
+  - a) Bestellung in eine leitende Funktion im Sinne des § 43a Abs. 1 oder Betrauung mit einer solchen Funktion,
+  - b) Betrauung mit einer Schulaufsichtsfunktion,
+  - c) Betrauung der Lehrperson mit der Leitung einer Praxisschule gemäß § 22 Abs. 1 des Hochschulgesetzes 2005,
+  - d) Überstellung in eine andere Entlohnungsgruppe.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40199685","since":"2018-09-01","amended_by":"BGBl. I Nr. 167/2017"} -->
 
-**Dienstzulage für die Funktion Stellvertretung der Leitung an Berufsschulen**
-§ 21. (1) Landesvertragslehrpersonen, die mit der Funktion Stellvertretung der Leitung an Berufsschulen betraut sind, gebührt eine Dienstzulage.
-(2) Die Dienstzulage gemäß Abs. 1 beträgt
+**Dienstzulage für die Funktion Stellvertretung der Leitung an Berufsschulen und Bereichsleitung**
+§ 21. (1) Landesvertragslehrpersonen, die mit der Funktion
+- 1. Stellvertretung der Leitung an Berufsschulen oder
+- 2. Bereichsleitung an allgemein bildenden Pflichtschulen im Schulcluster
+betraut sind, gebührt eine Dienstzulage. In den Fällen des § 14a Abs. 1 gebührt keine Dienstzulage für die Bereichsleitung. Dienstzulagen für leitende Funktionen und für Funktionen im Schulcluster gebühren nur in dem Ausmaß, in dem sie die gemäß § 20 Abs. 4 gebührende Dienstzulage übersteigen.
+(2) Die Dienstzulage gemäß Abs. 1 Z 1 beträgt
 - 1. wenn die Minderung der Unterrichtsverpflichtung zwölf Wochenstunden beträgt: 546,0 €,
 - 2. wenn die Minderung der Unterrichtsverpflichtung 24 Wochenstunden beträgt: 654,2 €.
+(3) Einer Landesvertragslehrperson, die mit der Funktion Bereichsleitung betraut ist, gebührt eine Dienstzulage nach Maßgabe des § 19 Abs. 10.
 
 ## § 21a
 <!-- {"label":"§ 21a","id":"NOR40159352","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
