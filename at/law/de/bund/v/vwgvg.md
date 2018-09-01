@@ -245,7 +245,7 @@ belangte Behörde ist.
 (5) Das Verwaltungsgericht kann von der Durchführung (Fortsetzung) einer Verhandlung absehen, wenn die Parteien ausdrücklich darauf verzichten. Ein solcher Verzicht kann bis zum Beginn der (fortgesetzten) Verhandlung erklärt werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40189040","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 25","id":"NOR40205674","since":"2018-09-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Öffentlichkeit der Verhandlung und Beweisaufnahme**
 § 25. (1) Die Öffentlichkeit darf von der Verhandlung nur so weit ausgeschlossen werden, als dies aus Gründen der Sittlichkeit, der öffentlichen Ordnung oder der nationalen Sicherheit, der Wahrung von Geschäfts- und Betriebsgeheimnissen sowie im Interesse des Schutzes Jugendlicher oder des Privatlebens einer Partei, eines Opfers, eines Zeugen oder eines Dritten geboten ist.
@@ -254,7 +254,9 @@ belangte Behörde ist.
 (4) Wenn die Öffentlichkeit von einer Verhandlung ausgeschlossen wurde, ist es so weit untersagt, daraus Umstände weiterzuverbreiten, als dies aus den in Abs. 1 angeführten Gründen geboten ist.
 (5) Der Verhandlungsleiter eröffnet und leitet die Verhandlung und handhabt die Sitzungspolizei. Der Verhandlungsleiter hat von Amts wegen für die vollständige Erörterung der Rechtssache zu sorgen. Ist durch Bundes- oder Landesgesetz bestimmt, dass das Verwaltungsgericht durch den Senat entscheidet, sind auch die sonstigen Mitglieder des Senates befugt, Fragen zu stellen. Über Einwendungen gegen Anordnungen, die das Verfahren betreffen, sowie über Anträge, die im Laufe des Verfahrens gestellt werden, entscheidet das Verwaltungsgericht durch verfahrensleitenden Beschluss.
 (6) In der Verhandlung sind die zur Entscheidung der Rechtssache erforderlichen Beweise aufzunehmen.
-(6a) Das Verwaltungsgericht kann nach Maßgabe der technischen Möglichkeiten eine Einvernahme unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchführen, es sei denn, das persönliche Erscheinen vor dem Gericht ist unter Berücksichtigung der Verfahrensökonomie zweckmäßiger oder aus besonderen Gründen erforderlich.
+(6a) Eine Verlesung von Aktenstücken kann unterbleiben, wenn diese Aktenstücke von der Partei, die die Verlesung verlangt, selbst stammen oder wenn es sich um Aktenstücke handelt, die der die Verlesung begehrenden Partei nachweislich zugestellt wurden.
+(6b) Das Verwaltungsgericht kann nach Maßgabe der technischen Möglichkeiten eine Vernehmung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchführen, es sei denn, das persönliche Erscheinen vor dem Gericht ist unter Berücksichtigung der Verfahrensökonomie zweckmäßiger oder aus besonderen Gründen erforderlich.
+(6c) Niederschriften bedürfen nicht der Unterschrift der Zeugen.
 (7) Das Erkenntnis kann nur von denjenigen Mitgliedern des Verwaltungsgerichtes gefällt werden, die an der Verhandlung teilgenommen haben. Ändert sich die Zusammensetzung des Senates oder wurde die Rechtssache einem anderen Richter zugewiesen, ist die Verhandlung zu wiederholen. Bei Fällung des Erkenntnisses ist nur auf das Rücksicht zu nehmen, was in dieser Verhandlung vorgekommen ist.
 (8) Die Beratung und Abstimmung der Senate ist nicht öffentlich.
 
@@ -322,12 +324,12 @@ und jedermann die Einsichtnahme in das Erkenntnis gewährleistet ist.
 - 4. auf die Möglichkeit, auf die Revision beim Verwaltungsgerichtshof und die Beschwerde beim Verfassungsgerichtshof zu verzichten, und die Folgen des Verzichts.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40189043","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 31","id":"NOR40205675","since":"2018-09-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Beschlüsse**
 § 31. (1) Soweit nicht ein Erkenntnis zu fällen ist, erfolgen die Entscheidungen und Anordnungen durch Beschluss.
 (2) An seine Beschlüsse ist das Verwaltungsgericht insoweit gebunden, als sie nicht nur verfahrensleitend sind.
-(3) Auf die Beschlüsse des Verwaltungsgerichtes sind § 29 Abs. 1 zweiter Satz, 2a, 2b, 4 und 5 und § 30 sinngemäß anzuwenden. Dies gilt nicht für verfahrensleitende Beschlüsse.
+(3) Auf die Beschlüsse des Verwaltungsgerichtes sind § 29 Abs. 1 zweiter Satz, 2a, 2b, 4 und 5, § 30, § 38a Abs. 3 und § 50 Abs. 3 sinngemäß anzuwenden. Dies gilt nicht für verfahrensleitende Beschlüsse.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40190188","since":"2017-01-11","amended_by":"BGBl. I Nr. 2/2017"} -->
@@ -417,6 +419,17 @@ Gleichzeitig hat das Verwaltungsgericht dem Verwaltungsgerichtshof das Aussetzen
 **Anzuwendendes Recht**
 § 38. Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind auf das Verfahren über Beschwerden gemäß Art. 130 Abs. 1 B-VG in Verwaltungsstrafsachen die Bestimmungen des Verwaltungsstrafgesetzes 1991 – VStG, BGBl. Nr. 52/1991, mit Ausnahme des 5. Abschnittes des II. Teiles, und des Finanzstrafgesetzes – FinStrG, BGBl. Nr. 129/1958, und im Übrigen jene verfahrensrechtlichen Bestimmungen in Bundes- oder Landesgesetzen sinngemäß anzuwenden, die die Behörde in dem dem Verfahren vor dem Verwaltungsgericht vorangegangenen Verfahren angewendet hat oder anzuwenden gehabt hätte.
 
+## § 38a
+<!-- {"label":"§ 38a","id":"NOR40205682","since":"2018-09-01","amended_by":"BGBl. I Nr. 57/2018"} -->
+
+**Dolmetscher und Übersetzer**
+§ 38a. (1) Ist ein Beschuldigter der deutschen Sprache nicht hinreichend kundig, gehörlos oder hochgradig hör- oder sprachbehindert, hat er das Recht auf Beiziehung eines Dolmetschers. Dies gilt insbesondere für Beweisaufnahmen, an denen der Beschuldigte teilnimmt, für Verhandlungen und auf Verlangen auch für den Kontakt des Beschuldigten mit seinem Verteidiger, sofern dies in unmittelbarem Zusammenhang mit einer Verhandlung oder sonstigen Amtshandlung, an der der Beschuldigte teilnimmt, steht und im Interesse einer zweckentsprechenden Verteidigung erforderlich ist.
+(2) Können Dolmetschleistungen für die Sprache, die für den Beschuldigten verständlich ist, nicht binnen angemessener Zeit zur Verfügung gestellt werden und ist das persönliche Erscheinen des Dolmetschers für die Gewährleistung eines fairen Verfahrens nicht erforderlich, kann die Dolmetschleistung nach Maßgabe der technischen Möglichkeiten des Verwaltungsgerichtes unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung erbracht werden.
+(3) Soweit dies zur Wahrung der Verteidigungsrechte und eines fairen Verfahrens erforderlich ist, hat ein der deutschen Sprache nicht hinreichend kundiger Beschuldigter das Recht auf schriftliche Übersetzung der wesentlichen Aktenstücke innerhalb einer angemessenen Frist. Als wesentlich gelten insbesondere die zur Beschwerde erstatteten Äußerungen, die schriftliche Ausfertigung des Erkenntnisses und eine gegen das Erkenntnis von einer anderen Partei als dem Beschuldigten erhobene Revision. Auf Antrag des Beschuldigten sind ihm weitere konkret zu bezeichnende Aktenstücke schriftlich zu übersetzen, soweit die Erforderlichkeit einer Übersetzung hinreichend begründet wird oder offenkundig ist. Die schriftliche Übersetzung kann durch auszugsweise Darstellung des wesentlichen Inhalts, durch mündliche Übersetzung oder, wenn der Beschuldigte durch einen Verteidiger vertreten ist, durch mündliche Zusammenfassung ersetzt werden, sofern dies einem fairen Verfahren nicht entgegensteht.
+(4) Über sein Recht auf Beiziehung eines Dolmetschers und Übersetzers ist der Beschuldigte in einer für ihn verständlichen Sprache zu belehren. Der Umstand der Belehrung ist schriftlich festzuhalten.
+(5) Ein Verzicht des Beschuldigten auf schriftliche Übersetzung ist nur zulässig, wenn er zuvor über sein Recht und die Folgen des Verzichts in einer für ihn verständlichen Sprache belehrt wurde. Belehrung und Verzicht sind schriftlich festzuhalten.
+(6) Die Entscheidung über die Beiziehung eines Dolmetschers und Übersetzers erfolgt durch verfahrensleitenden Beschluss.
+
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40147952","since":"2014-01-01"} -->
 
@@ -487,19 +500,20 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Beschwer
 (4) Sonstige Beweismittel, wie Augenscheinsaufnahmen, Fotos oder Urkunden, müssen dem Beschuldigten vorgehalten werden. Es ist ihm Gelegenheit zu geben, sich dazu zu äußern.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40189050","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 47","id":"NOR40205676","since":"2018-09-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Schluss der Verhandlung**
-§ 47. (1) Das Verfahren ist möglichst in einer Verhandlung abzuschließen. Wenn sich die Einvernahme des der Verhandlung ferngebliebenen Beschuldigten oder die Aufnahme weiterer Beweise als notwendig erweist, dann ist die Verhandlung zu vertagen.
+§ 47. (1) Das Verfahren ist möglichst in einer Verhandlung abzuschließen. Wenn sich die Vernehmung des der Verhandlung ferngebliebenen Beschuldigten oder die Aufnahme weiterer Beweise als notwendig erweist, dann ist die Verhandlung zu vertagen.
 (2) Wenn die Rechtssache reif zur Entscheidung ist, dann ist die Beweisaufnahme zu schließen.
-(3) Nach Schluss der Beweisaufnahme ist den Parteien Gelegenheit zu ihren Schlussausführungen zu geben. Dem Beschuldigten steht das Recht zu, sich als letzter zu äußern. Niederschriften bedürfen nicht der Unterschrift der Zeugen.
+(3) Nach Schluss der Beweisaufnahme ist den Parteien Gelegenheit zu ihren Schlussausführungen zu geben. Dem Beschuldigten steht das Recht zu, sich als letzter zu äußern.
 (4) Hierauf ist die Verhandlung zu schließen. Im Verfahren vor dem Senat zieht sich dieser zur Beratung und Abstimmung zurück. Der Spruch des Erkenntnisses und seine wesentliche Begründung sind nach Möglichkeit sofort zu beschließen und zu verkünden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40147961","since":"2014-01-01"} -->
+<!-- {"label":"§ 48","id":"NOR40205677","since":"2018-09-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Unmittelbarkeit des Verfahrens**
-§ 48. Wenn eine Verhandlung durchgeführt wurde, dann ist bei der Fällung des Erkenntnisses nur auf das Rücksicht zu nehmen, was in dieser Verhandlung vorgekommen ist. Auf Aktenstücke ist nur insoweit Rücksicht zu nehmen, als sie bei der Verhandlung verlesen wurden, es sei denn, der Beschuldigte hätte darauf verzichtet, oder als es sich um Beweiserhebungen handelt, deren Erörterung infolge des Verzichts auf eine fortgesetzte Verhandlung gemäß § 44 Abs. 5 entfallen ist.
+§ 48. (1) Wenn eine Verhandlung durchgeführt wurde, dann ist bei der Fällung des Erkenntnisses nur auf das Rücksicht zu nehmen, was in dieser Verhandlung vorgekommen ist. Auf Aktenstücke ist nur insoweit Rücksicht zu nehmen, als sie bei der Verhandlung verlesen wurden, es sei denn, der Beschuldigte hätte darauf verzichtet, oder als es sich um Beweiserhebungen handelt, deren Erörterung infolge des Verzichts auf eine fortgesetzte Verhandlung gemäß § 44 Abs. 5 entfallen ist.
+(2) Eine Verlesung von Aktenstücken kann unterbleiben, wenn diese Aktenstücke von der Partei, die die Verlesung verlangt, selbst stammen oder wenn es sich um Aktenstücke handelt, die der die Verlesung begehrenden Partei nachweislich zugestellt wurden.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40147962","since":"2014-01-01"} -->
@@ -508,13 +522,14 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Beschwer
 § 49. § 26 gilt nicht für Beteiligte.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40189053","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 50","id":"NOR40205678","since":"2018-09-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Erkenntnisse**
 § 50. (1) Sofern die Beschwerde nicht zurückzuweisen oder das Verfahren einzustellen ist, hat das Verwaltungsgericht über Beschwerden gemäß Art. 130 Abs. 1 Z 1 B-VG in der Sache selbst zu entscheiden.
 (2) Die gekürzte Ausfertigung des Erkenntnisses hat überdies zu enthalten:
 - 1. im Fall der Verhängung einer Strafe die vom Verwaltungsgericht als erwiesen angenommenen Tatsachen in gedrängter Darstellung sowie die für die Strafbemessung maßgebenden Umstände in Schlagworten;
 - 2. im Fall des § 45 Abs. 1 VStG eine gedrängte Darstellung der dafür maßgebenden Gründe.
+(3) Jedes Erkenntnis hat einen Hinweis auf die Voraussetzungen für die Bewilligung der Verfahrenshilfe im Verfahren vor dem Verfassungsgerichtshof und im Verfahren vor dem Verwaltungsgerichtshof zu enthalten.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40147964","since":"2014-01-01"} -->
@@ -525,12 +540,12 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Beschwer
 - 2. die Zeit, während deren wegen der Tat gegen den Täter ein Strafverfahren bei der Staatsanwaltschaft, bei einem Gericht oder bei einer Verwaltungsbehörde geführt wird.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40147965","since":"2014-01-01"} -->
+<!-- {"label":"§ 52","id":"NOR40205679","since":"2018-09-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Kosten**
 § 52. (1) In jedem Erkenntnis des Verwaltungsgerichtes, mit dem ein Straferkenntnis bestätigt wird, ist auszusprechen, dass der Bestrafte einen Beitrag zu den Kosten des Strafverfahrens zu leisten hat.
 (2) Dieser Beitrag ist für das Beschwerdeverfahren mit 20% der verhängten Strafe, mindestens jedoch mit zehn Euro zu bemessen; bei Freiheitsstrafen ist zur Berechnung der Kosten ein Tag Freiheitsstrafe gleich 100 Euro anzurechnen. Der Kostenbeitrag fließt der Gebietskörperschaft zu, die den Aufwand des Verwaltungsgerichtes zu tragen hat.
-(3) Sind im verwaltungsgerichtlichen Verfahren Barauslagen erwachsen (§ 76 AVG), so ist dem Bestraften der Ersatz dieser Auslagen aufzuerlegen, soweit sie nicht durch Verschulden einer anderen Person verursacht sind; der hiernach zu ersetzende Betrag ist, wenn tunlich, im Erkenntnis, sonst durch besonderen Beschluss ziffernmäßig festzusetzen. Dies gilt nicht für Gebühren, die dem Dolmetscher zustehen, der dem Beschuldigten beigestellt wurde.
+(3) Sind im verwaltungsgerichtlichen Verfahren Barauslagen erwachsen (§ 76 AVG), so ist dem Bestraften der Ersatz dieser Auslagen aufzuerlegen, soweit sie nicht durch Verschulden einer anderen Person verursacht sind; der hiernach zu ersetzende Betrag ist, wenn tunlich, im Erkenntnis, sonst durch besonderen Beschluss ziffernmäßig festzusetzen. Dies gilt nicht für Gebühren, die dem Dolmetscher und Übersetzer zustehen, der dem Beschuldigten beigestellt wurde.
 (4) Einem nach § 40 beigegebenen Verfahrenshilfeverteidiger sind die Kosten eines Dolmetschers, soweit dessen Beiziehung zu den Besprechungen zwischen dem Verteidiger und dem Beschuldigten notwendig war, von jenem Rechtsträger, in dessen Vollziehungsbereich das Verwaltungsgericht in der Angelegenheit gehandelt hat, in der Höhe der für Dolmetscher geltenden Bestimmungen des GebAG, zu vergüten. Die Gebühr ist beim Verwaltungsgericht, das über den Antrag auf Beigebung eines Verteidigers entschieden hat, geltend zu machen.
 (5) Von der Eintreibung der Kostenbeiträge (Abs. 1 und § 54d VStG) und der Barauslagen ist abzusehen, wenn mit Grund angenommen werden darf, dass sie erfolglos wäre.
 (6) Die §§ 14 und 54b Abs. 1 und 1a VStG sind sinngemäß anzuwenden.
@@ -571,16 +586,28 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Beschwer
 § 56. Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40147970","since":"2014-01-01"} -->
+<!-- {"label":"§ 57","id":"NOR40205683","since":"2018-09-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
-**Vollziehung**
-§ 57. Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nicht anderes bestimmt ist, die Bundesregierung betraut.
+**Umsetzung von Richtlinien der Europäischen Union**
+§ 57. (1) § 38a Abs. 1, 2, 3, 5 und 6 und § 52 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 dienen der Umsetzung der Richtlinie 2010/64 EU über das Recht auf Dolmetschleistungen und Übersetzungen in Strafverfahren, ABl. Nr. L 280 vom 26.10.2010 S. 1.
+(2) § 31 Abs. 3, § 38a Abs. 3 und § 50 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 dienen der Umsetzung der Richtlinie 2012/13 EU über das Recht auf Belehrung und Unterrichtung in Strafverfahren, ABl. Nr. L 142 vom 01.06.2012 S. 1.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40206168","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
+<!-- {"label":"§ 58","id":"NOR40205680","since":"2018-09-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Inkrafttreten**
 § 58. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
+(2) Entgegenstehende Bestimmungen in Bundes- oder Landesgesetzen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits kundgemacht sind, bleiben unberührt.
+(3) § 3 samt Überschrift, § 13 Abs. 4 und § 15 Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2013 treten mit 1. Jänner 2014 in Kraft. Entgegenstehende Bestimmungen in Bundes- oder Landesgesetzen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits kundgemacht sind, bleiben unberührt.
+(4) Das Inhaltsverzeichnis, § 8a samt Überschrift, § 13 Abs. 3, § 24 Abs. 2 Z 2 und 3 und Abs. 4, § 25 Abs. 6a, § 29 Abs. 2a, 2b und 5, § 30 Z 3 und 4, § 31 Abs. 3, § 33 Abs. 4a, § 34 Abs. 1, § 40 samt Überschrift, § 44 Abs. 4, § 45 Abs. 1, § 46 Abs. 1, § 47 Abs. 2 und § 50 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2017 treten mit 1. Jänner 2017 in Kraft.
+(5) § 3 Abs. 2, § 7 Abs. 4, § 9 Abs. 1 bis 3, § 13, § 24 Abs. 2 Z 1, § 27 und § 54 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 treten mit 1. Jänner 2019 in Kraft; gleichzeitig treten § 14 Abs. 3 und § 28 Abs. 8 außer Kraft. Die mit Ablauf des 31. Dezember 2018 anhängigen Verfahren über Beschwerden gemäß Art. 130 Abs. 1 Z 4 BVG (Weisungsbeschwerden) in der bis zum Ablauf des 31. Dezember 2018 geltenden Fassung gelten als eingestellt.
+(5) Das Inhaltsverzeichnis, § 25 Abs. 6a bis 6c, § 31 Abs. 3, § 38a samt Überschrift, § 47 Abs. 1 und 3, § 48, § 50 Abs. 3, § 52 Abs. 3, § 57 (neu) samt Überschrift und die Paragraphenbezeichnungen der §§ 58 und 59 (neu) in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 treten mit Ablauf des Monats der Kundmachung in Kraft.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR40206169","since":"2018-09-01","amended_by":"BGBl. I Nr. 57/2018"} -->
+
+**Inkrafttreten**
+§ 59. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
 (2) Entgegenstehende Bestimmungen in Bundes- oder Landesgesetzen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits kundgemacht sind, bleiben unberührt.
 (3) § 3 samt Überschrift, § 13 Abs. 4 und § 15 Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2013 treten mit 1. Jänner 2014 in Kraft. Entgegenstehende Bestimmungen in Bundes- oder Landesgesetzen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits kundgemacht sind, bleiben unberührt.
 (4) Das Inhaltsverzeichnis, § 8a samt Überschrift, § 13 Abs. 3, § 24 Abs. 2 Z 2 und 3 und Abs. 4, § 25 Abs. 6a, § 29 Abs. 2a, 2b und 5, § 30 Z 3 und 4, § 31 Abs. 3, § 33 Abs. 4a, § 34 Abs. 1, § 40 samt Überschrift, § 44 Abs. 4, § 45 Abs. 1, § 46 Abs. 1, § 47 Abs. 2 und § 50 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2017 treten mit 1. Jänner 2017 in Kraft.
