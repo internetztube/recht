@@ -365,6 +365,12 @@ an Dienstleistung entfallen.
 **Vertretungsabgeltung für Landesvertragslehrpersonen**
 § 21a. Der mit Leitungsaufgaben teilbetrauten Landesvertragslehrperson (§ 17a Abs. 1) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 19 Abs. 10 oder § 20 und dem Ausmaß der Teilbetrauung zu bemessen.
 
+## § 21b
+<!-- {"label":"§ 21b","id":"NOR40199688","since":"2018-09-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+
+**Dienstzulage für die Koordination im Fachbereich Inklusiv- und Sonderpädagogik an der Bildungsdirektion**
+§ 21b. Der Koordinatorin oder dem Koordinator im Fachbereich Inklusiv- und Sonderpädagogik an der Bildungsdirektion gebührt eine Dienstzulage in der Höhe von 904,9 €.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40205845","since":"2018-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
