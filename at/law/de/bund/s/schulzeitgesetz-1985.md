@@ -13,14 +13,21 @@ language_status: "official"
 # Schulzeitgesetz 1985
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40079567","since":"2007-10-01","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 1","id":"NOR40196922","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **ABSCHNITT I**
 **Geltungsbereich**
-§ 1. Der Abschnitt I gilt für die im Schulorganisationsgesetz, BGBl. Nr. 242/1962, geregelten öffentlichen mittleren Schulen und höheren Schulen, für die im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, geregelten öffentlichen höheren land- und forstwirtschaftlichen Lehranstalten, für die land- und forstwirtschaftlichen Fachschulen des Bundes im Sinne des Art. 14a Abs. 2 lit. c B-VG sowie für die im Forstgesetz 1975, BGBl. Nr. 440, geregelte Forstfachschule. Ferner gilt der Abschnitt I für öffentliche Praxisschulen gemäß § 33a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, für das Bundes-Blindenerziehungsinstitut in Wien, das Bundesinstitut für Gehörlosenbildung in Wien sowie für die Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich.
+§ 1. (1) Der Abschnitt I gilt für die im Schulorganisationsgesetz, BGBl. Nr. 242/1962, geregelten öffentlichen mittleren Schulen und höheren Schulen, für die im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, geregelten öffentlichen höheren land- und forstwirtschaftlichen Lehranstalten, für die land- und forstwirtschaftlichen Fachschulen des Bundes im Sinne des Art. 14a Abs. 2 lit. c B-VG sowie für die im Forstgesetz 1975, BGBl. Nr. 440, geregelte Forstfachschule. Ferner gilt der Abschnitt I für öffentliche Praxisschulen gemäß § 33a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, für das Bundes-Blindenerziehungsinstitut in Wien, das Bundesinstitut für Gehörlosenbildung in Wien sowie für die Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich.
+(2) (Verfassungsbestimmung) Die Bestimmungen des § 8 Abs. 5 erster und zweiter Satz sowie Abs. 9, § 9 und § 10 Abs. 5a, 6 erster und zweiter Satz, 7, 8 und 11 gelten hinsichtlich der dort zu treffenden Festlegungen als unmittelbar anzuwendendes Bundesrecht.
+
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40196923","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+**Begriffsbestimmungen**
+§ 1a. Wenn Schulen im organisatorischen Verbund mit anderen Schulen als Schulcluster geführt werden, dann ist unter Schulleiter oder Schulleiterin der Leiter oder die Leiterin des Schulclusters zu verstehen, der oder die bestimmte Angelegenheiten im Einzelfall allenfalls bestellten Bereichsleitern oder Bereichsleiterinnen der am Schulcluster beteiligten Schulen übertragen kann.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40163031","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 2","id":"NOR40196925","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Schuljahr**
 § 2. (1) Das Schuljahr beginnt in den Bundesländern Burgenland, Niederösterreich und Wien am ersten Montag, in den Bundesländern Kärnten, Oberösterreich, Salzburg, Steiermark, Tirol und Vorarlberg am zweiten Montag im September und dauert bis zum Beginn des nächsten Schuljahres.
@@ -40,30 +47,31 @@ language_status: "official"
 - 5. die Tage vom Montag bis einschließlich Samstag der Semesterferien (Abs. 2);
 - 6. die Tage vom Samstag vor dem Palmsonntag bis einschließlich Dienstag nach Ostern (Osterferien);
 - 7. die Tage vom Samstag vor bis einschließlich Dienstag nach Pfingsten (Pfingstferien).
-(5) Aus Anlässen des schulischen oder sonstigen öffentlichen Lebens kann das Klassen- oder Schulforum bzw. der Schulgemeinschaftsausschuß höchstens fünf Tage in jedem Unterrichtsjahr schulfrei erklären. Ferner kann die zuständige Schulbehörde in besonderen Fällen des schulischen oder sonstigen öffentlichen Lebens einen weiteren Tag durch Verordnung schulfrei erklären. Für öffentliche Praxisschulen sowie für jene mit Unter- und Oberstufe geführten allgemein bildenden höheren Schulen, an denen für alle Klassen und Schulstufen der Samstag schulfrei ist, hat die zuständige Schulbehörde zwei zwischen unterrichtsfreie Tage fallende Schultage in jedem Unterrichtsjahr durch Verordnung schulfrei zu erklären. Diese schulfrei erklärten Tage vermindern die im ersten Satz für die Schulfreierklärung durch das Klassen- oder Schulforum bzw. den Schulgemeinschaftsausschuss vorgesehenen Tage. Verordnungen gemäß dem dritten Satz sind bis spätestens 30. September des vorangehenden Schuljahres zu erlassen.
+(5) Aus Anlässen des schulischen oder sonstigen öffentlichen Lebens kann das Schulforum bzw. der Schulgemeinschaftsausschuss höchstens fünf Tage in jedem Unterrichtsjahr schulfrei erklären. Bei der Beschlussfassung in den genannten Gremien haben der Schulleiter oder die Schulleiterin Stimmrecht. Ferner kann die zuständige Schulbehörde in besonderen Fällen des schulischen oder sonstigen öffentlichen Lebens einen weiteren Tag durch Verordnung schulfrei erklären. Für nicht an einem Schulcluster beteiligte öffentliche Praxisschulen sowie jene mit Unter- und Oberstufe geführten allgemein bildenden höheren Schulen, an denen für alle Klassen und Schulstufen der Samstag schulfrei ist, hat die zuständige Schulbehörde zwei zwischen unterrichtsfreie Tage fallende Schultage in jedem Unterrichtsjahr durch Verordnung schulfrei zu erklären. Diese schulfrei erklärten Tage vermindern die im ersten Satz für die Schulfreierklärung vorgesehenen Tage. Verordnungen gemäß dem vierten Satz sind bis spätestens 30. September des vorangehenden Schuljahres zu erlassen.
 (6) Wenn die für die Durchführung von kommissionellen Prüfungen notwendige Anzahl von aufeinanderfolgenden Schultagen in der in Betracht kommenden Zeit des Unterrichtsjahres nicht zur Verfügung steht oder die Durchführung solcher Prüfungen den Unterrichtsbetrieb wesentlich erschwert, können diese Prüfungen auch an sonst schulfreien Tagen – ausgenommen die in Abs. 4 Z 2 genannten Tage, der 24. und der 31. Dezember und die letzten drei Tage der Karwoche – abgehalten werden.
 (7) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen und aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann die zuständige Schulbehörde höchstens drei Tage oder der zuständige Bundesminister die unumgänglich notwendige Zeit durch Verordnung schulfrei erklären. Hiebei ist zu verordnen, daß die über sechs hinausgehenden schulfreien Tage durch Verringerung der in den Abs. 2, 4, 5 und 8 vorgesehenen schulfreien Tage – ausgenommen die im Abs. 4 Z 2 genannten Tage, der 24. und 31. Dezember und die letzten drei Tage der Karwoche – einzubringen sind, wobei die ersten sechs Tage in die Einbringung einbezogen werden können; die Hauptferien dürfen jedoch zu diesem Zweck um nicht mehr als zwei Wochen verkürzt werden. Ist die Zahl der schulfrei erklärten Tage sechs oder weniger, so kann die nach dem ersten Satz dieses Absatzes zuständige Behörde eine derartige Verfügung treffen.
-(8) Das Klassen- oder Schulforum bzw. der Schulgemeinschaftsausschuss kann auf Grund besonderer regionaler Erfordernisse den Samstag für die gesamte Schule, einzelne Schulstufen oder einzelne Klassen zum Schultag erklären. An Schulen, an denen der Samstag ein Schultag ist, kann der Schulgemeinschaftsausschuss auf Grund regionaler Erfordernisse den Samstag für die gesamte Schule, einzelne Schulstufen oder einzelne Klassen schulfrei erklären.
+(8) An Schulen, an denen der Samstag schulfrei ist, kann der Schulleiter oder die Schulleiterin auf Grund besonderer regionaler oder schulischer Erfordernisse den Samstag für die gesamte Schule, einzelne Schulstufen oder einzelne Klassen zum Schultag erklären. An Schulen, an denen der Samstag ein Schultag ist, kann der Schulleiter oder die Schulleiterin auf Grund regionaler Erfordernisse den Samstag für die gesamte Schule, einzelne Schulstufen oder einzelne Klassen schulfrei erklären. Diese Entscheidungen bedürfen des Einvernehmens mit dem Klassen- oder Schulforum bzw. dem Schulgemeinschaftsausschuss.
 (Anm.: Abs. 9 und 10 aufgehoben durch BGBl. Nr. 467/1995)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40074669","since":"2006-09-01","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 3","id":"NOR40196927","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Schultag**
 § 3. (1) Die durch den Lehrplan bestimmte Gesamtwochenstundenzahl ist vom Schulleiter möglichst gleichmäßig auf die einzelnen Tage der Woche aufzuteilen, wobei in den Lehrplänen unter Bedachtnahme auf die Art des Unterrichtsgegenstandes pädagogisch zweckmäßige Blockungen und darüber hinausgehend schulautonome Gestaltungsmöglichkeiten vorzusehen sind. Die Zahl der Unterrichtsstunden an einem Schultag darf einschließlich der Freigegenstände für Schüler der 5. bis 8. Schulstufe höchstens acht, für Schüler ab der 9. Schulstufe höchstens zehn betragen.
-(2) Der Unterricht darf in der Regel nicht vor 8.00 Uhr beginnen. Eine Vorverlegung des Unterrichtsbeginnes auf frühestens 7.00 Uhr durch den Schulgemeinschaftsausschuß oder das Schulforum oder das Klassenforum ist zulässig, wenn dies mit Rücksicht auf Fahrschüler oder aus anderen wichtigen Gründen, die durch die Stundenplangestaltung nicht beseitigt werden können, notwendig ist. Der Unterricht darf nicht länger als bis 18.00 Uhr, ab der 9. Schulstufe nicht länger als bis 19.00 Uhr dauern. Am Samstag darf der Unterricht längstens bis 12.45 Uhr dauern.
+(2) Der Unterricht darf in der Regel nicht vor 8.00 Uhr beginnen. Eine Vorverlegung des Unterrichtsbeginnes auf frühestens 7.00 Uhr durch das Schulforum bzw. den Schulgemeinschaftsausschuss ist zulässig, wenn dies mit Rücksicht auf Fahrschüler oder aus anderen wichtigen Gründen, die durch die Stundenplangestaltung nicht beseitigt werden können, notwendig ist. Bei der Beschlussfassung in den genannten Gremien hat der Schulleiter oder die Schulleiterin Stimmrecht. Der Unterricht darf nicht länger als bis 18.00 Uhr, ab der 9. Schulstufe nicht länger als bis 19.00 Uhr dauern. Am Samstag darf der Unterricht längstens bis 12.45 Uhr dauern.
+(3) An berufsbildenden mittleren und höheren Schulen kann der Schulgemeinschaftsausschuss festlegen, dass abweichend von Abs. 1 und 2 der Unterricht im Hinblick auf pädagogische Erfordernisse (zB praktischer Unterricht, Projekte, Projektunterricht) an allen oder einzelnen Schultagen vor 7.00 Uhr beginnt und nach 19.00 Uhr endet. Bei der Beschlussfassung hat der Schulleiter oder die Schulleiterin Stimmrecht.
+(4) Der Schulleiter oder die Schulleiterin kann nach den beruflichen Erfordernissen der Erziehungsberechtigten und nach infrastrukturellen Gegebenheiten vorsehen, dass vor Beginn des Unterrichts und nach dem Ende des Unterrichts sowie an den gemäß § 2 Abs. 5 schulfrei erklärten Tagen eine Beaufsichtigung von Schülerinnen und Schülern in der Schule durch geeignete Personen gemäß § 44a des Schulunterrichtsgesetzes erfolgt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40150828","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40196928","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Unterrichtstunden und Pausen**
-§ 4. (1) Eine Unterrichtsstunde hat 50 Minuten zu dauern. Aus zwingenden Gründen – insbesondere wegen der Erreichung von fahrplanmäßigen Verkehrsmitteln durch eine überwiegende Zahl von Schülern – kann die zuständige Schulbehörde die Dauer aller oder einzelner Unterrichtsstunden für einzelne Schulen durch Verordnung mit 45 Minuten festsetzen.
-(2) Zwischen den einzelnen Unterrichtsstunden sind ausreichende Pausen in der Dauer von mindestens fünf Minuten vorzusehen. In der Mittagszeit ist eine ausreichende Pause zur Einnahme eines Mittagessens und zur Vermeidung von Überanstrengung der Schüler festzusetzen. Wenn es die Art des Unterrichtsgegenstandes oder die Stundenplangestaltung erfordern, können bis zur 8. Schulstufe höchstens zwei, ab der 9. Schulstufe höchstens drei Unterrichtsstunden ohne Pause aneinander anschließen.
-(3) Unterrichtsstunden, in denen Schüler praktisch tätig sind, können in dem nach der Art des Unterrichtsgegenstandes notwendigen Ausmaß aneinander anschließen, wobei den Schülern die erforderlichen Ruhepausen entsprechend dem Arbeitsablauf einzeln oder in Gruppen zu gewähren sind.
-(4) In der Vorschulstufe, in der Grundschule sowie in Sonderschulen, die nicht nach dem Lehrplan der Hauptschule, der Neuen Mittelschule oder der Polytechnischen Schule geführt werden, dürfen Unterrichtseinheiten in Abweichung von Abs. 1 festgesetzt werden, wobei die Gesamtdauer der Unterrichtseinheiten für die einzelnen Unterrichtsgegenstände in einer Woche dem im Lehrplan jeweils vorgesehenen Wochenstundenausmaß zu entsprechen hat.
+§ 4. (1) Eine Unterrichtsstunde hat 50 Minuten zu dauern. Aus Gründen der pädagogischen Zweckmäßigkeit oder aus organisatorischen Gründen kann die Unterrichtsstunde in der Dauer von 50 Minuten durch den Schulleiter für einzelne oder alle Unterrichtsgegenstände an einzelnen oder allen Unterrichtstagen unter Beachtung der lehrplanmäßig vorgesehenen Wochenstundenzahl in den einzelnen Unterrichtsgegenständen auch als Unterrichtseinheit mit weniger oder mit mehr als 50 Minuten festgelegt werden.
+(2) Zwischen den einzelnen Unterrichtseinheiten sind ausreichende Pausen in der Dauer von mindestens fünf Minuten vorzusehen. In der Mittagszeit ist eine ausreichende Pause zur Einnahme eines Mittagessens und zur Vermeidung von Überanstrengung der Schüler festzusetzen.
+(Anm.: Abs. 3 und 4 aufgehoben durch Art. 12 Z 10, BGBl. I Nr. 138/2017)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40196929","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40196930","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Sonderbestimmungen für einzelne Schularten**
 § 5. (1) Für das Werkschulheim, für Schulen, deren Lehrplan Praktika (einschließlich praktischer Unterricht, ausgenommen Ferialpraktika) vorsieht, für die mittleren und höheren Schulen für Berufstätige sowie für die Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich sind die den §§ 2 bis 4 entsprechenden Regelungen durch Verordnung des zuständigen Bundesministers zu treffen, wobei vom Inhalt der genannten Bestimmungen nur insofern abgewichen werden darf, als es im Hinblick auf die besonderen Erfordernisse der betreffenden Schulart zweckmäßig und unter Berücksichtigung des Alters der Schüler vertretbar ist.
@@ -87,7 +95,7 @@ language_status: "official"
 § 7. Wenn sich Verordnungen nur auf einzelne Schulen beziehen, so sind sie abweichend von den sonst geltenden Bestimmungen über die Kundmachung solcher Verordnungen durch Anschlag in der betreffenden Schule kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Die Erziehungsberechtigten der Schüler sind in geeigneter Weise auf diese Kundmachung hinzuweisen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40197090","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40197091","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **ABSCHNITT II**
 **(Grundsatzbestimmungen)**
@@ -108,15 +116,17 @@ Für die Ausführungsgesetzgebung der Länder über die Unterrichtszeit an den �
 (10) Sofern die Entscheidung gemäß Abs. 5 und 9 an die Schule übertragen wird, ist die Zuständigkeit des Klassen- oder Schulforums bzw. des Schulgemeinschaftsausschusses festzulegen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40067231","since":"2005-08-11","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 9","id":"NOR40197092","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-§ 9. (1) Eine Unterrichtsstunde hat 50 Minuten zu dauern. Wenn es jedoch aus zwingenden Gründen erforderlich ist, kann die Dauer aller oder einzelner Unterrichtsstunden für einzelne Schulen mit 45 Minuten festgesetzt werden. In erforderlicher Anzahl sind ausreichende Pausen vorzusehen.
+§ 9. (1) Eine Unterrichtsstunde hat 50 Minuten zu dauern. Aus Gründen der pädagogischen Zweckmäßigkeit oder aus organisatorischen Gründen kann die Unterrichtsstunde in der Dauer von 50 Minuten durch den Schulleiter für einzelne oder alle Unterrichtsgegenstände an einzelnen oder allen Unterrichtstagen unter Beachtung der lehrplanmäßig vorgesehenen Wochenstundenzahl in den einzelnen Unterrichtsgegenständen auch als Unterrichtseinheit mit weniger oder mit mehr als 50 Minuten festgelegt werden. In erforderlicher Anzahl sind ausreichende Pausen vorzusehen.
 (2) Die Zahl der Unterrichtsstunden an einem Tag ist unter Bedachtnahme auf die im Lehrplan vorgesehene Wochenstundenzahl, die durchschnittliche Belastbarkeit der Schüler und die örtlichen Gegebenheiten festzusetzen.
-(3) Der Unterricht darf nicht vor 7 Uhr beginnen.
-(4) An ganztägigen Schulformen ist der Betreuungsteil an allen Schultagen mit Ausnahme des Samstags bis mindestens 16.00 Uhr anzubieten; während der Unterrichtsstunden (einschließlich der dazugehörenden Pausen) für die zum Betreuungsteil angemeldeten Schüler entfällt die Betreuung. Eine Stunde des Betreuungsteiles darf 50 Minuten nicht unterschreiten, wobei eine Teilung der Stunde zulässig ist.
+(3) Der Unterricht darf in der Regel nicht vor 8.00 Uhr beginnen. Eine Vorverlegung des Unterrichtsbeginnes auf frühestens 7.00 Uhr durch das Schulforum bzw. den Schulgemeinschaftsausschuss ist zulässig, wenn dies mit Rücksicht auf Fahrschüler oder aus anderen wichtigen Gründen, die durch die Stundenplangestaltung nicht beseitigt werden können, notwendig ist. Bei der Beschlussfassung in den genannten Gremien hat der Schulleiter oder die Schulleiterin Stimmrecht.
+(3a) Der Schulleiter oder die Schulleiterin kann nach den beruflichen Erfordernissen der Erziehungsberechtigten und nach infrastrukturellen Gegebenheiten vorsehen, dass vor Beginn des Unterrichts und nach dem Ende des Unterrichts sowie an den gemäß § 8 Abs. 5 schulfrei erklärten Tagen eine Beaufsichtigung von Schülerinnen und Schülern in der Schule durch geeignete Personen gemäß § 44a des Schulunterrichtsgesetzes erfolgt.
+(4) An ganztägigen Schulformen ist der Betreuungsteil bzw. der Unterrichts- und Betreuungsteil an allen Schultagen mit Ausnahme des Samstags bis mindestens 16.00 Uhr und längstens 18.00 Uhr anzubieten. Das Schulforum bzw. der Schulgemeinschaftsausschuss kann festlegen, dass die Unterrichts- und Lernzeiten am Freitag nur bis 14.00 Uhr vorgesehen sind; bei der Beschlussfassung in den genannten Gremien hat der Schulleiter oder die Schulleiterin Stimmrecht. Für einen anderen Tag als den Freitag kann eine solche Festlegung durch den Schulerhalter im Einvernehmen mit dem Schulleiter oder der Schulleiterin getroffen werden. Während der Unterrichtseinheiten (einschließlich der dazugehörigen Pausen) für die zum Betreuungsteil angemeldeten Schülerinnen und Schüler entfällt die Betreuung. Eine Betreuungseinheit umfasst 50 Minuten und die Dauer einer allenfalls vorangehenden Pause. Aus Gründen der pädagogischen Zweckmäßigkeit oder aus organisatorischen Gründen kann die Dauer einzelner oder aller Betreuungseinheiten durch den Schulleiter oder die Schulleiterin an einzelnen oder allen Unterrichtstagen unter Beachtung der lehrplanmäßig für den Betreuungsteil vorgesehenen Wochenstundenzahl auch mit weniger oder mit mehr als 50 Minuten festgelegt werden.
+(5) Die Festlegungen gemäß Abs. 1, 2, 3, 3a und 4 sind vom Schulleiter oder von der Schulleiterin zu treffen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40197094","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 10","id":"NOR40197095","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Unterabschnitt B**
 **Grundsätze für Berufsschulen**
@@ -166,11 +176,11 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 § 14. Das letzte Schuljahr der allgemeinen Schulpflicht im Sinne des Schulpflichtgesetzes, BGBl. Nr. 76/1985, endet für die betreffenden Schüler mit dem Ende des letzten Unterrichtsjahres.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40074673","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 15","id":"NOR40197096","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Anwendung auf Privatschulen**
 § 15. (1) Soweit gesetzliche Vorschriften über die Unterrichtszeit gemäß § 13 Abs. 2 lit. c des Privatschulgesetzes, BGBl. Nr. 244/1962, bzw. gemäß dieser Bestimmung in Verbindung mit § 1 des Land- und forstwirtschaftlichen Privatschulgesetzes, BGBl. Nr. 318/1975, auf Privatschulen mit Öffentlichkeitsrecht anzuwenden sind, gilt die Einschränkung, daß bei gleichem Ausmaß der tatsächlich gehaltenen Unterrichtsstunden geringfügige Abweichungen von den für öffentliche Schulen gleicher Art geltenden Bestimmungen zulässig sind.
-(2) An Privatschulen mit Öffentlichkeitsrecht bedarf ein vom Schulerhalter beabsichtigter Schulversuch bezüglich der Schulzeit der Bewilligung des zuständigen Bundesministers, um die im Wege des Landesschulrates anzusuchen ist. Die Bewilligung ist zu erteilen, wenn der Zweck des Schulversuches die Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen ist und die Anzahl der Klassen an privaten Schulen mit Öffentlichkeitsrecht, an denen Schulversuche durchgeführt werden, 5 vH der Anzahl der Klassen an gleichartigen privaten Schulen mit Öffentlichkeitsrecht im Bundesgebiet, wenn es sich aber um Pflichtschulen handelt, im jeweiligen Bundesland, nicht übersteigt.
+(Anm.: Abs. 2 aufgehoben durch Art. 12 Z 28, BGBl. I Nr. 138/2017)
 (3) An Privatschulen mit Öffentlichkeitsrecht dürfen Entscheidungen über die Schulfreierklärung einzelner Unterrichtstage und die Schulfreierklärung des Samstages oder eines anderen Tages je Unterrichtswoche nur im Einvernehmen mit dem Schulerhalter getroffen werden.
 
 ## § 15a
