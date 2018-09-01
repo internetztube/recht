@@ -74,22 +74,22 @@ Im Falle der beabsichtigten Ablegung der Teilprüfung über den Fachbereich in F
 (5) Nach der Zulassung zur Berufsreifeprüfung ist ein Wechsel der Prüfungskommission nicht mehr zulässig.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12127301","since":"1997-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40197021","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Prüfungskommission**
 § 5. (1) Die Prüfungskommission für die einzelnen Teilprüfungen besteht aus dem Vorsitzenden und dem Prüfer der Teilprüfung.
-(2) Vorsitzender ist der Leiter jener Schule, an der die Anmeldung zur Berufsreifeprüfung (§ 4 Abs. 1) erfolgt ist; dieser Leiter kann die Vorsitzführung einem anderen Lehrer der betreffenden Schule übertragen. Werden Teilprüfungen im Rahmen einer Reifeprüfung abgelegt (§ 6 Abs. 3), so obliegt dem Vorsitzenden der Reifeprüfungskommission auch bezüglich der Durchführung dieser Teilprüfung(en) die Vorsitzführung.
+(2) Vorsitzender ist der Leiter jener Schule, an der die Anmeldung zur Berufsreifeprüfung (§ 4 Abs. 1) erfolgt ist. Der Schulleiter oder bei Schulen, die an einem Schulcluster beteiligt sind, der Leiter des Schulclusters kann die Vorsitzführung einem Lehrer der betreffenden Schule übertragen. Werden Teilprüfungen im Rahmen einer Reifeprüfung abgelegt (§ 6 Abs. 3), so obliegt dem Vorsitzenden der Reifeprüfungskommission auch bezüglich der Durchführung dieser Teilprüfung(en) die Vorsitzführung.
 (3) Die Prüfer für die einzelnen Teilprüfungen sind vom Vorsitzenden (Abs. 2 erster Satz) zu bestellen. Bei Ablegung von Teilprüfungen im Rahmen einer Reifeprüfung gemäß § 6 Abs. 3 sind Lehrer zu Prüfern zu bestellen, die bereits der Reifeprüfungskommission angehören.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40192071","since":"2017-04-02","amended_by":"BGBl. I Nr. 47/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40197022","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Durchführung der Prüfung**
 § 6. (1) Die Teilprüfungen können nach Wahl des Prüfungskandidaten gemeinsam zu einem Termin oder getrennt abgelegt werden. Die Festlegung der Prüfungstermine von schriftlichen Klausurarbeiten hat hinsichtlich der Teilprüfungen „Deutsch“, „Mathematik (bzw. Mathematik und angewandte Mathematik)“ und „Lebende Fremdsprache“ (Englisch, Französisch, Spanisch, Italienisch; in weiteren Sprachen nach Maßgabe einer Verordnung des zuständigen Bundesministers) gemäß § 3 Abs. 1 Z 1 bis 3 durch den zuständigen Bundesminister, hinsichtlich der übrigen Teilprüfungen durch den Vorsitzenden zu erfolgen, welcher Wünschen des Prüfungskandidaten nach Möglichkeit zu entsprechen hat.
 (1a) Die Teilprüfungen der Berufsreifeprüfung sind – unbeschadet des § 3 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2015 und des § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2011 – innerhalb von fünf Jahren, gerechnet vom Zeitpunkt der Zulassung (§ 4 Abs. 4), nach den zu diesem Zeitpunkt geltenden Lehrplan- und Prüfungsvorschriften, danach nach den jeweils geltenden Vorschriften abzulegen.
 (2) Die Ablegung der mündlichen Prüfung(en) hat vor der Prüfungskommission (§ 5) zu erfolgen. Für die Beaufsichtigung während der schriftlichen Prüfung hat der Vorsitzende der Prüfungskommission Vorsorge zu treffen. Die Prüfungskommission kann die Prüfung auch am Standort einer Berufsschule oder einer mittleren Schule oder, wenn es wegen der Zahl der zur Prüfung antretenden Prüfungskandidaten notwendig ist, auch an einem anderen Prüfungsort durchführen.
 (3) Die Teilprüfungen können auch im Rahmen einer Reifeprüfung an der Schule, bei der sich der Prüfungswerber angemeldet hat, abgelegt werden.
-(4) Die mündliche Prüfung ist öffentlich. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.
+(4) Die mündliche Prüfung ist öffentlich. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter oder bei Schulen, die an einem Schulcluster beteiligt sind, der Leiter des Schulclusters hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40192072","since":"2017-04-02","amended_by":"BGBl. I Nr. 47/2017"} -->
