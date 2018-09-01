@@ -53,7 +53,7 @@ language_status: "official"
 (6) Personalvertreterinnen oder Personalvertreter im Sinne dieses Bundesgesetzes sind die Mitglieder der Dienststellenausschüsse, der Fachausschüsse und der Zentralausschüsse sowie die Vertrauenspersonen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40205951","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40205964","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Personalvertretung bei den Dienststellen**
 § 4. (1) Bei jeder Dienststelle ist eine Personalvertretung zu bilden. Für zwei oder mehrere Dienststellen kann eine gemeinsame Personalvertretung, für besonders große und organisatorisch trennbare und für örtlich getrennt untergebrachte Dienststellen sowie für Dienststellen, in denen Bedienstete verschiedener Besoldungsgruppen oder Verwendungen tätig sind, können mehrere Personalvertretungen gebildet werden, wenn dies unter Berücksichtigung der personalmäßigen Struktur der Dienststellen der Wahrung der Interessen der Bediensteten am besten entspricht; hiebei ist dafür zu sorgen, dass für Dienststellen mit weniger als fünf Bediensteten gemeinsam mit anderen Dienststellen eine Personalvertretung geschaffen wird. Unter der gleichen Voraussetzung kann auch für Teile mehrerer Dienststellen, denen Bedienstete gleicher Besoldungsgruppen angehören, eine gemeinsame Personalvertretung gebildet werden. Sind in einem Ressort mehrere Zentralausschüsse eingerichtet (§ 13 Abs. 1), so sind in den Dienststellen für jene Bediensteten, für die die Zentralausschüsse errichtet sind, eigene Dienststellenausschüsse zu bilden.
@@ -201,7 +201,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (3) Die Einsichtnahme in einen Personalakt und in mit Hilfe automatisierter Verfahren aufgezeichnete Daten der Bediensteten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung der oder des betroffenen Bediensteten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40211836","since":"2018-01-08","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40211835","since":"2018-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Fachausschüsse**
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
@@ -249,7 +249,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (2) Im Falle des Abs. 1 lit. a und e ist § 10 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40211837","since":"2018-01-08","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40211840","since":"2018-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Zentralausschüsse**
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -669,19 +669,24 @@ zu erstatten. Dieser Bericht ist von der Bundesministerin oder dem Bundesminster
 (3) Beschwerden und Anträge einschließlich der Beilagen an den Verfassungsgerichtshof in Personalvertretungsangelegenheiten nach diesem Bundesgesetz sind von der Entrichtung der Eingabengebühr gemäß § 17a Verfassungsgerichtshofgesetz 1953 – VfGG, BGBl. Nr. 85/1953, in der jeweils geltenden Fassung, befreit.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40149956","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
+<!-- {"label":"§ 42","id":"NOR40197189","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **ABSCHNITT V**
 **Sonderbestimmungen für Landeslehrerinnen oder Landeslehrer**
 § 42. Die Vorschriften der Abschnitte I und IV und des § 36 finden für Dienststellen, an denen Lehrerinnen oder Lehrer für öffentliche Pflichtschulen und für land- und forstwirtschaftliche Berufs- und Fachschulen (§ 1 des Landeslehrer-Dienstrechtsgesetzes 1984, BGBl. Nr. 302, § 1 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296, § 1 des Landesvertragslehrergesetzes 1966, BGBl. Nr. 172, und § 1 des Land- und forstwirtschaftlichen Landesvertragslehrergesetzes, BGBl. Nr. 244/1969) beschäftigt sind, mit der Abweichung sinngemäß Anwendung, dass
-- a) für die Landeslehrerinnen oder Landeslehrer für allgemeinbildende Pflichtschulen eines politischen Bezirkes der Dienststellenausschuss bei der Bezirksverwaltungsbehörde zu errichten ist; die Bestimmung des § 4 bezüglich der Bildung mehrerer Personalvertretungen für eine Dienststelle findet hiebei sinngemäße Anwendung, wobei der Sitz der einzelnen Personalvertretungen zu bestimmen ist;
-- b) für die Landeslehrerinnen oder Landeslehrer für allgemeinbildende Pflichtschulen, für die Landeslehrerinnen oder Landeslehrer für Berufsschulen und für die Landeslehrerinnen oder Landeslehrer für land- und forstwirtschaftliche Berufs- und Fachschulen je ein Zentralausschuss bei der Landesregierung zu errichten ist;
-- c) der Tätigkeitsbereich der Personalvertretung sich auch auf die Schulbehörden des Bundes erstreckt, soweit es sich um Angelegenheiten handelt, in denen den Schulbehörden des Bundes auf Grund gesetzlicher Vorschriften die Vollziehung zukommt;
-- d) insoweit nach Abschnitt I und IV obersten Bundesorganen (der Personalvertretungsaufsichtsbehörde) Zuständigkeiten zukommen, an deren Stelle soweit es sich nicht um die Erlassung von Verordnungen handelt die Landesregierung tritt;
-- e) die Erlassung der Wahl- und Geschäftsordnung der Landesregierung obliegt;
-- f) die Leiterinnen oder Leiter von Schulen in die Zentralausschüsse, die Leiterinnen oder Leiter von allgemeinbildenden Pflichtschulen auch in die Dienststellenausschüsse wählbar sind;
-- g) Landeslehrerinnen oder Landeslehrer, die nicht an öffentlichen Schulen verwendet werden, nur für den nach ihrer dienstrechtlichen Stellung zuständigen Zentralausschuss, die Lehrerinnen oder Lehrer für allgemeinbildende Pflichtschulen auch für den nach ihrem Dienstort zuständigen Dienststellenausschuss wahlberechtigt sind;
-- h) die Kosten gemäß § 29 Abs. 1 und 2 das Land zu tragen hat.
+- 1. für die Landeslehrerinnen und Landeslehrer für
+  - a) allgemein bildende Pflichtschulen und Schulcluster eines politischen Bezirkes der Dienststellenausschuss bei der Bezirksverwaltungsbehörde zu errichten ist,
+  - b) die Fälle, in denen ein Schulcluster allgemein bildende Pflichtschulen verschiedener politischer Bezirke umfasst, der Dienststellenausschuss bei jener Bezirksverwaltungsbehörde zuständig ist, in deren Wirkungsbereich diejenige Pflichtschule liegt, der zum Stichtag der letzten Personalvertretungswahl die meisten wahlberechtigten Landeslehrerinnen und Landeslehrer angehört haben,
+und die Bestimmung des § 4 bezüglich der Bildung mehrerer Personalvertretungen für eine Dienststelle hierbei sinngemäße Anwendung findet, wobei der Sitz der einzelnen Personalvertretungen zu bestimmen ist,
+  - c) allgemein bildende Pflichtschulen und Berufsschulen die jeweils zuständigen Zentralausschüsse abweichend von § 13 Abs. 1a selbstständig vorzugehen haben;
+- 2. für die Landeslehrerinnen oder Landeslehrer für allgemeinbildende Pflichtschulen, für die Landeslehrerinnen oder Landeslehrer für Berufsschulen und für die Landeslehrerinnen oder Landeslehrer für land- und forstwirtschaftliche Berufs- und Fachschulen je ein Zentralausschuss bei der Landesregierung zu errichten ist;
+- 3. der Tätigkeitsbereich der Personalvertretung sich auch auf die Schulbehörden des Bundes erstreckt, soweit es sich um Angelegenheiten handelt, in denen den Schulbehörden des Bundes auf Grund gesetzlicher Vorschriften die Vollziehung zukommt;
+- 4. insoweit nach Abschnitt I und IV obersten Bundesorganen (der Personalvertretungsaufsichtsbehörde) Zuständigkeiten zukommen, an deren Stelle soweit es sich nicht um die Erlassung von Verordnungen handelt die Landesregierung tritt;
+- 5. die Erlassung der Wahl- und Geschäftsordnung der Landesregierung obliegt;
+- 6. die Leiterinnen oder Leiter von Schulen in die Zentralausschüsse, die Leiterinnen oder Leiter von allgemeinbildenden Pflichtschulen auch in die Dienststellenausschüsse wählbar sind;
+- 7. Landeslehrerinnen oder Landeslehrer, die nicht an öffentlichen Schulen verwendet werden, nur für den nach ihrer dienstrechtlichen Stellung zuständigen Zentralausschuss, die Lehrerinnen oder Lehrer für allgemeinbildende Pflichtschulen auch für den nach ihrem Dienstort zuständigen Dienststellenausschuss wahlberechtigt sind;
+(Anm.: Z 8 tritt mit 1.1.2019 in Kraft)
+- 9. die Kosten gemäß § 29 Abs. 1 und 2 das Land zu tragen hat.
 
 ## § 42a
 <!-- {"label":"§ 42a","id":"NOR40066890","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
@@ -846,6 +851,15 @@ ist.
 
 **Weiterführung der Geschäfte anlässlich der Errichtung der „Höheren Bundeslehr- und Forschungsanstalt für Landwirtschaft und Ernährung sowie Lebensmittel- und Biotechnologie in Tirol“**
 § 42r. Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben die bis zum Zeitpunkt des Inkrafttretens der mit der Novelle BGBl. I Nr. 52/2016 erfolgten Zusammenführung der Bundesanstalt für Milchwirtschaft in Rotholz mit der Höheren Bundeslehranstalt für Ernährung und Landwirtschaft in Kematen zur Höheren Bundeslehr- und Forschungsanstalt für Landwirtschaft und Ernährung sowie Lebensmittel- und Biotechnologie in Tirol an den beiden betreffenden Bundesdienststellen eingerichteten Dienststellenausschüsse in ihrem bisherigen Wirkungsbereich aufrecht.
+
+## § 42s
+<!-- {"label":"§ 42s","id":"NOR40197199","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+**Übergangsbestimmung zur Novelle BGBl. I Nr. 138/2017**
+**Weiterführung der Geschäfte anlässlich der Errichtung von Schulclustern**
+§ 42s. (1) Für den Rest der laufenden gesetzlichen Tätigkeitsperiode bleiben die zum Zeitpunkt der Errichtung eines Schulclusters an den jeweiligen Schulen eingerichteten Dienststellenausschüsse in ihrem jeweiligen bisherigen Wirkungsbereich mit der Maßgabe aufrecht, dass zuständige Dienststellenleiterin oder zuständiger Dienststellenleiter die jeweilige Leiterin oder der jeweilige Leiter des Schulclusters ist.
+(2) Die Vorsitzenden der Dienststellenausschüsse der Schulen eines Schulclusters bilden ein Kollegium, wobei jene oder jener Dienststellenausschussvorsitzende die Funktion der Sprecherin oder des Sprechers wahrzunehmen hat, deren oder dessen Dienststellenausschuss die größte Anzahl an Mandaten aufweist. Bei gleicher Mandatsanzahl hat die oder der an Lebensjahren älteste Dienststellenausschussvorsitzende die Funktion der Sprecherin oder des Sprechers auszuüben.
+(3) Der Sprecherin oder dem Sprecher obliegt die Vertretung der von den einzelnen Dienststellenausschüssen gefassten Beschlüsse gegenüber der Leiterin oder dem Leiter des Schulclusters. Die der Dienststellenleiterin oder dem Dienststellenleiter nach diesem Bundesgesetz obliegende Verpflichtung zur Befassung des Dienststellenausschusses hat die Leiterin oder der Leiter des Schulclusters gegenüber der Sprecherin oder dem Sprecher des Kollegiums auszuüben. Diese oder dieser hat den betroffenen Dienststellenausschuss unverzüglich mit der an sie oder ihn herangetragenen Angelegenheit zu befassen. Das Kollegium hat sich um eine koordinierte Vorgehensweise der einzelnen Dienststellenausschüsse zu bemühen, wobei das Kollegium an die Beschlüsse der einzelnen Dienststellenausschüsse gebunden ist.
 
 ## § 42t
 <!-- {"label":"§ 42t","id":"NOR40205961","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
