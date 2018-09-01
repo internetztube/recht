@@ -53,7 +53,7 @@ language_status: "official"
 (4) Der Bundesminister für Nachhaltigkeit und Tourismus kann den Schülerheimbeitrag bei Bedürftigkeit im Einzelfalle ermäßigen oder nachlassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40197244","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40203747","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Lehrpläne für höhere land- und forstwirtschaftliche Lehranstalten**
 § 5. (1) Der zuständige Bundesminister oder die zuständige Bundesministerin hat für die in diesem Bundesgesetz geregelten höheren land- und forstwirtschaftlichen Lehranstalten Lehrpläne durch Verordnung festzusetzen.
@@ -112,7 +112,7 @@ Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den
 (6) Den im § 1 genannten öffentlichen Schulen sind bei Bedarf vom gesetzlichen Schulerhalter Schülerheime anzuschließen; diese gelten hinsichtlich der Errichtung und Erhaltung als Bestandteil der Schule. Mit der Aufnahme in die Schule ist in der Regel die internatsmäßige Unterbringung im Schülerheim verbunden.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40162961","since":"2017-09-01","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 8a","id":"NOR40203749","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Führung von alternativen Pflichtgegenständen, Freigegenständen, unverbindlichen Übungen und eines Förderunterrichtes sowie Teilung des Unterrichtes bei einzelnen Unterrichtsgegenständen in Schülergruppen**
 § 8a. (1) Der Bundesminister für Bildung und Frauen hat im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft für die öffentlichen höheren land- und forstwirtschaftlichen Lehranstalten unter Bedachtnahme auf die Erfordernisse der Sicherheit und der Pädagogik sowie auf die personellen und räumlichen Möglichkeiten durch Verordnung zu bestimmen,
@@ -127,14 +127,15 @@ Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltunge
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 113/2006)
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR40162962","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 8b","id":"NOR40197247","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Führung des Unterrichtsgegenstandes Bewegung und Sport**
-§ 8b. (1) Der Unterricht in Bewegung und Sport ist getrennt nach Geschlechtern zu erteilen; hiebei können Schüler mehrerer Klassen zusammengefasst werden, soweit hiedurch die gemäß § 15 festgelegten Klassenschülerhöchstzahlen nicht überschritten werden.
-(2) Im Freigegenstand und in der unverbindlichen Übung Bewegung und Sport sowie in sportlichen Schwerpunkten in Sonderformen darf der Unterricht auch ohne Trennung nach Geschlechtern erteilt werden, sofern diese Unterrichtsveranstaltungen auf Sportarten beschränkt sind, bei denen vom Standpunkt der unterschiedlichen Leistungsfähigkeit und der koedukativen Führung kein Einwand besteht; unter den gleichen Voraussetzungen darf mit Genehmigung des Bundesministers für Bildung und Frauen, die des Einvernehmens mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft bedarf, der Unterricht im Pflichtgegenstand Bewegung und Sport auch ohne Trennung nach Geschlechtern erteilt werden, wenn bei Trennung nach Geschlechtern wegen zu geringer Schülerzahl nicht für alle Schüler der lehrplanmäßige Unterricht in diesem Pflichtgegenstand erteilt werden könnte. Ferner kann der Unterricht in Bewegung und Sport ohne Trennung nach Geschlechtern erteilt werden, wenn der Unterricht gleichzeitig durch mehrere Lehrer (im Falle des Unterrichts für mehrere Klassen oder Schülergruppen) erfolgt und wenn dies aus inhaltlichen Gründen (zB Tanz, Schwimmen, Freizeitsportarten) zweckmäßig ist.
+§ 8b. (1) Der Unterricht in Bewegung und Sport ist getrennt nach Geschlechtern zu erteilen, sofern im Folgenden nicht anderes bestimmt wird. Bei nach Geschlechtern getrennter Unterrichtserteilung können Schülerinnen und Schüler mehrerer Klassen zusammengefasst werden.
+(2) Wenn bei Trennung nach Geschlechtern wegen zu geringer Schülerzahl nicht für alle Schülerinnen und Schüler der lehrplanmäßige Unterricht im Pflichtgegenstand Bewegung und Sport erteilt werden könnte, darf der Unterricht auch ohne Trennung nach Geschlechtern erteilt werden. Dasselbe gilt im Freigegenstand und in der unverbindlichen Übung Bewegung und Sport sowie in den sportlichen Schwerpunkten in Sonderformen, sofern diese Unterrichtsveranstaltungen auf Sportarten beschränkt sind, bei denen vom Standpunkt der unterschiedlichen Leistungsfähigkeit und der koedukativen Führung kein Einwand besteht. Ferner kann der Unterricht in Bewegung und Sport ohne Trennung nach Geschlechtern erteilt werden, wenn der Unterricht gleichzeitig durch mehrere Lehrerinnen und Lehrer (im Falle des Unterrichts für mehrere Klassen oder Schülergruppen) erfolgt und wenn dies aus inhaltlichen Gründen (zB Tanz, Schwimmen, Freizeitsportarten) zweckmäßig ist.
+(3) Die Festlegungen gemäß Abs. 1 und 2 sind vom Schulleiter oder von der Schulleiterin zu treffen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 8c
-<!-- {"label":"§ 8c","id":"NOR40182221","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 8c","id":"NOR40197248","since":"2018-09-01"} -->
 
 **Sprachstartgruppen und Sprachförderkurse**
 § 8c. (1) Schülerinnen und Schülern von höheren land- und forstwirtschaftlichen Lehranstalten, die gemäß § 4 Abs. 2 lit. a oder Abs. 5 des Schulunterrichtsgesetzes wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schülerinnen oder Schüler aufgenommen wurden, sind in den Schuljahren 2016/17, 2017/18 und 2018/19 in Sprachstartgruppen und Sprachförderkursen jene Sprachkenntnisse zu vermitteln, die sie befähigen, dem Unterricht der betreffenden Schulstufe zu folgen.
@@ -206,11 +207,10 @@ Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, 
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt. Darüber hinaus können bei Bedarf auf bestimmte Zeit Lehrbeauftragte bestellt werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet, allenfalls bestehende Dienstverhältnisse bleiben durch den Lehrauftrag unberührt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40162965","since":"2017-09-01","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 15","id":"NOR40197249","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-**§ 15. Klassenschülerzahl**
-(1) Die Klassenschülerzahl an höheren land- und forstwirtschaftlichen Lehranstalten darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20 vH überschritten werden; darüber hat der Bundesminister für Bildung und Frauen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu entscheiden.
-(2) Abs. 1 gilt in den Fällen der Teilnahme am Unterricht einzelner Unterrichtsgegenstände in einem anderen Semester gemäß den §§ 26b und 26c des Schulunterrichtsgesetzes mit der Maßgabe, dass sich die auf Klassen bezogenen Schülerzahlen auf die einzelnen Unterrichtsgegenstände einer Klasse beziehen und dass eine Überschreitung der Höchstzahl von 30 Schülern in einzelnen Unterrichtsgegenständen einer Klasse durch den Schulleiter festzulegen ist.
+**Klassenschülerzahl**
+§ 15. Die Klassenschülerzahl an höheren land- und forstwirtschaftlichen Lehranstalten ist vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12118767","since":"1967-09-01"} -->
