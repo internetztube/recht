@@ -36,7 +36,7 @@ language_status: "official"
 - 4. Vorauszahlungspflichtige: Jene natürlichen oder juristischen Personen, die die Voraussetzungen des § 9 Abs. 1 erfüllen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40196673","since":"2018-01-03","amended_by":"BGBl. II Nr. 223/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40207210","since":"2018-09-01","amended_by":"BGBl. II Nr. 218/2018"} -->
 
 **2. Abschnitt**
 **Ist-Kostenverrechnung**
@@ -48,9 +48,9 @@ language_status: "official"
       - – Kreditinstitute gemäß § 9 Abs. 1 BWG sind und Tätigkeiten in Österreich über eine Zweigstelle ausüben oder
       - – Finanzholdinggesellschaften gemäß Art. 4 Abs. 1 Nummer 20 CRR oder gemischte Finanzholdinggesellschaften gemäß § 2 Z 15 des Finanzkonglomerategesetzes – FKG, BGBl. I Nr. 70/2004, sind, sofern sie Teil einer Kreditinstitutsgruppe gemäß § 30 BWG sind,
     - bb) gemäß § 69a Abs. 8 BWG, die Repräsentanzen gemäß § 2 Z 17 BWG sind,
-    - cc) gemäß § 60 Abs. 1 ZaDiG, die
-      - – Zahlungsinstitute gemäß § 3 Z 4 lit. a ZaDiG sind oder
-      - – Zweigstellen gemäß § 12 ZaDiG sind,
+    - cc) gemäß § 89 Abs. 1 ZaDiG 2018, die
+      - – Zahlungsinstitute gemäß § 4 Z 4 lit. a ZaDiG 2018 sind oder
+      - – Zweigstellen gemäß § 27 ZaDiG 2018 sind,
     - dd) gemäß § 22 Abs. 2 des E-Geldgesetzes 2010, die
       - – E-Geld-Institute gemäß § 3 Abs. 2 des E-Geldgesetzes 2010 sind oder
       - – Zweigstellen gemäß § 9 des E-Geldgesetzes 2010 sind;
@@ -74,7 +74,7 @@ verfügen; ferner die
 - 3. Kostenpflichtige gemäß den in § 1 Z 3 genannten Bestimmungen,
   - a) die Geschäfte mit gegenüber der FMA meldepflichtigen Instrumenten gemäß Art. 26 Abs. 1 und 2 MiFIR getätigt haben (meldepflichtige Institute);
   - b) deren meldepflichtige Instrumente gemäß Art. 26 Abs. 2 MiFIR an einem geregelten Markt oder einer sonstigen Wertpapierbörse gemäß § 3 Abs. 2 BörseG 2018 zugelassen oder mit Zustimmung des Emittenten in den Handel an einem multilateralen Handelssystem (MTF) oder einem organisierten Handelssystem (OTF) einbezogen waren, jedoch mit Ausnahme des Bundes (Emittenten);
-  - c) die über eine Konzession als Wertpapierfirma gemäß § 3 Abs. 1 WAG 2018 oder als Wertpapierdienstleistungsunternehmen gemäß § 4 Abs. 1 WAG 2018 verfügen, oder über eine Zweigstelle gemäß § 19 WAG 2018 im Inland tätige Wertpapierfirmen, ferner Unternehmen der Vertragsversicherung, die Vermittlungsgeschäfte im Sinne von § 6 Abs. 3 VAG 2016 und fallweise in Verbindung mit § 69 Abs. 2 oder § 83 Abs. 1 VAG 2016 durchgeführt haben, Verwaltungsgesellschaften gemäß § 5 Abs. 1 InvFG 2011, die Dienstleistungen gemäß § 5 Abs. 2 Z 3 oder 4 InvFG 2011 erbracht haben, AIFM gemäß § 4 AIFMG, die Dienstleistungen gemäß § 4 Abs. 4 Z 1 oder Z 2 lit. a oder c AIFMG erbracht haben, und Zentralverwahrer, die Dienstleistungen erlaubterweise gemäß Art. 17 Abs. 5 in Verbindung mit Art. 18 CSDR erbracht haben (Erbringer von Wertpapierdienstleistungen);
+  - c) die über eine Konzession als Wertpapierfirma gemäß § 3 Abs. 1 WAG 2018 oder als Wertpapierdienstleistungsunternehmen gemäß § 4 Abs. 1 WAG 2018 verfügen, oder über eine Zweigstelle gemäß § 19 WAG 2018 im Inland tätige Wertpapierfirmen oder über eine Zweigstelle gemäß § 21 WAG 2018 im Inland tätige Drittlandfirmen, ferner Unternehmen der Vertragsversicherung, die Vermittlungsgeschäfte im Sinne von § 6 Abs. 3 VAG 2016 und fallweise in Verbindung mit § 69 Abs. 2 oder § 83 Abs. 1 VAG 2016 durchgeführt haben, Verwaltungsgesellschaften gemäß § 5 Abs. 1 InvFG 2011, die Dienstleistungen gemäß § 5 Abs. 2 Z 3 oder 4 InvFG 2011 erbracht haben, AIFM gemäß § 4 AIFMG, die Dienstleistungen gemäß § 4 Abs. 4 Z 1 oder Z 2 lit. a oder c AIFMG erbracht haben, und Zentralverwahrer, die Dienstleistungen erlaubterweise gemäß Art. 17 Abs. 5 in Verbindung mit Art. 18 CSDR erbracht haben (Erbringer von Wertpapierdienstleistungen);
   - d) die als Betreiber von Marktinfrastrukturen
     - aa) eine von der FMA beaufsichtigte Wertpapierbörse gemäß § 1 Z 1 BörseG 2018 betreiben, insbesondere Börseunternehmen, die über eine Konzession zum Betrieb einer Wertpapierbörse gemäß § 3 Abs. 1 BörseG 2018 oder den Vorgängerbestimmungen verfügen (Wertpapierbörsen);
     - bb) als zentrale Gegenpartei gemäß Art. 2 Nr. 1 EMIR im Inland niedergelassen sind (zentrale Gegenpartei);
@@ -100,13 +100,13 @@ verfügen; ferner die
 § 5. Die vorzuschreibenden Kostenbeträge sind auf einen vollen Eurobetrag ab- oder aufzurunden. Hierbei werden Beträge bis einschließlich 49 Cent abgerundet und Beträge ab 50 Cent aufgerundet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40196674","since":"2018-01-03","amended_by":"BGBl. II Nr. 223/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40207211","since":"2018-09-01","amended_by":"BGBl. II Nr. 218/2018"} -->
 
 **Datenmeldungen**
 § 6. (1) Grundlage der Kostenberechnung sind die an die FMA nach den anzuwendenden Aufsichtsgesetzen zu erstattenden Datenmeldungen; das sind:
 - 1. für den Rechnungskreis 1:
   - a) § 69a Abs. 2 BWG in Verbindung mit Art. 99 CRR sowie § 44 BWG,
-  - b) § 60 Abs. 2 ZaDiG in Verbindung mit § 20 Abs. 2 ZaDiG,
+  - b) § 89 Abs. 2 ZaDiG 2018 in Verbindung mit § 26 ZaDiG 2018,
   - c) § 22 Abs. 2 E-Geldgesetz 2010 in Verbindung mit § 60 Abs. 2 ZaDiG,
   - d) § 160 Abs. 1 BaSAG in Verbindung mit § 69a Abs. 2 BWG und Art. 99 CRR,
   - e) § 56 ESAEG in Verbindung mit § 69a Abs. 2 BWG und Art. 99 CRR,
@@ -125,7 +125,7 @@ verfügen; ferner die
 (4) Korrekturmeldungen von meldepflichtigen Instituten betreffend Daten des vorangegangenen Geschäftsjahres hat die FMA zu berücksichtigen, sofern sie bis längstens 10. Juni des Folgejahres bei der FMA einlangen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40196675","since":"2018-01-03","amended_by":"BGBl. II Nr. 223/2017"} -->
+<!-- {"label":"§ 7","id":"NOR40207212","since":"2018-09-01","amended_by":"BGBl. II Nr. 218/2018"} -->
 
 **Behördliche Festsetzung der Datenbasis**
 § 7. (1) Die FMA hat die Basis der Berechnung der Kosten festzusetzen, wenn die für die Kostenbemessung erforderlichen Datenmeldungen gemäß § 6
@@ -135,15 +135,14 @@ verfügen; ferner die
 - 1. eine Berechnung des Kostenanteils auf Basis der letztvorliegenden Datenmeldung gemäß § 6 oder den entsprechenden Vorgängerbestimmungen zuzüglich eines Zuschlages vorzunehmen oder
 - 2. hilfsweise den Kostenanteil in Höhe der Beträge gemäß Abs. 4 oder § 14 Abs. 3 Z 3 festzusetzen.
 (3) Der Zuschlag gemäß Abs. 2 Z 1 berechnet sich wie folgt:
-/Dokumente/Bundesnormen/NOR40196675/image001.png
+/Dokumente/Bundesnormen/NOR40207212/image001.png
 wobei Folgendes gilt:
 - 1. n ist die Anzahl der lückenlos aufeinander folgenden Jahre, für die die FMA die Basis der Berechnung der Kosten auf Basis der letztvorliegenden Datenmeldung festzusetzen hat;
 - 2. b ist die für die letzte Vorperiode für den jeweiligen Kostenpflichtigen errechenbare Bemessungsgrundlage.
 (4) Liegen für einen Kostenpflichtigen keine Datenmeldungen gemäß § 6 oder den entsprechenden Vorgängerbestimmungen aus Vorperioden vor, so hat die FMA den Kostenanteil
 - 1. eines Kreditinstituts oder sonstigen Kostenpflichtigen gemäß § 3 Abs. 1 Z 1 mit dem Mindestbetrag gemäß § 69a Abs. 4 BWG,
-- 2. eines Zahlungsinstitutes mit dem Mindestbetrag gemäß § 60 Abs. 4 ZaDiG,
-- 3. eines E-Geld-Institutes mit dem Mindestbetrag gemäß § 60 Abs. 4 ZaDiG,
-- 4. eines Kostenpflichtigen gemäß § 3 Abs. 1 Z 2 mit den betraglichen Mindestkosten gemäß § 12 Abs. 1,
+- 2. eines Zahlungsinstitutes mit dem Mindestbetrag gemäß § 89 Abs. 4 ZaDiG 2018,
+- 3. eines E-Geldinstitutes mit dem Mindestbetrag gemäß § 22 Abs. 2 E-Geldgesetz 2010 in Verbindung mit § 89 Abs. 4 ZaDiG 2018, 4. eines Kostenpflichtigen gemäß § 3 Abs. 1 Z 2 mit den betraglichen Mindestkosten gemäß § 12 Abs. 1,
 - 5. einer Pensionskasse mit dem sich aus § 35 Abs. 1 Z 1 PKG ergebenden Betrag,
 - 6. eines meldepflichtigen Instituts mit der Mindestpauschale gemäß § 14 Abs. 3 Z 1,
 - 7. eines Emittenten mit der Mindestpauschale gemäß § 14 Abs. 3 Z 2,
@@ -252,12 +251,13 @@ festzusetzen.
 (2) Das Börseunternehmen hat der FMA im Hinblick sowohl auf den konzessionierten Betrieb eines geregelten Marktes oder einer sonstigen Wertpapierbörse gemäß § 3 Abs. 2 BörseG 2018 als auch den bewilligten Betrieb eines MTF oder OTF gemäß § 3 Abs. 3 BörseG 2018 die entsprechenden Referenzdaten bis zum 30. Juni des Folgejahres unter Berücksichtigung von neuen erstmaligen öffentlichen Zulassungen zum amtlichen Handel (Initial Public Offerings, IPOs) sowie allfälligen zwischenzeitlich eingetretenen Veränderungen, insbesondere Änderungen der ISI-Nummern, Delistings und Kapitalmaßnahmen (insbesondere Bezugsrechte), zur Verfügung zu stellen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40196667","since":"2018-01-03","amended_by":"BGBl. II Nr. 223/2017"} -->
+<!-- {"label":"§ 17","id":"NOR40207213","since":"2018-09-01","amended_by":"BGBl. II Nr. 218/2018"} -->
 
 **Subrechnungskreis 3 (Erbringer von Wertpapierdienstleistungen)**
 § 17. (1) Die Kostenpflichtigen gemäß § 13 Z 3 haben der FMA die von Abschlussprüfern geprüften Referenzdaten des vorangegangenen Geschäftsjahres bis zum 30. Juni des Folgejahres zu übermitteln. Bei Wertpapierdienstleistungsunternehmen gemäß § 4 WAG 2007 entfällt das Erfordernis der Prüfung der Referenzdaten.
 (2) Als Referenzdaten gemäß Abs. 1 gelten Umsatzerlöse aus Wertpapierdienstleistungen für das betreffende FMA-Geschäftsjahr. Von diesen Umsatzerlösen sind jene Erlöse nicht umfasst, welche von einem Kostenpflichtigen gemäß § 13 Z 3 an andere Kostenpflichtige gemäß § 13 Z 3 weitergeleitet wurden und von letzteren als Referenzdaten gemäß Abs. 1 zu melden sind. Etwaige Fremdwährungsbeträge sind zum Wechselkurs, der im Zeitpunkt der Einhebung der Erlöse gültig gewesen ist, in Euro umzurechnen.
 (3) Der Kostenanteil einer Wertpapierfirma, eines Wertpapierdienstleistungsunternehmens oder eines sonstigen Kostenpflichtigen gemäß § 13 Z 3 für ein FMA-Geschäftsjahr ergibt sich aus dem Verhältnis der Umsatzerlöse aus Wertpapierdienstleistungsgeschäften des jeweiligen Kostenpflichtigen zu den gesamten Umsatzerlösen aller Kostenpflichtiger gemäß § 13 Z 3. Bei Unternehmen der Vertragsversicherung sind hierbei nur 67 vH der Erlöse aus Vermittlungsgeschäften gemäß § 6 Abs. 3 VAG 2016 zu berücksichtigen. Bei Verwaltungsgesellschaften sind hierbei nur 67 vH der Erlöse aus Dienstleistungen gemäß § 5 Abs. 2 Z 3 und 4 InvFG 2011 und bei AIFM nur 67 vH der Erlöse aus Dienstleistungen gemäß § 4 Abs. 4 Z 1 und 2 lit. a und c AIFMG zu berücksichtigen. Bei Zentralverwahrern sind die Erlöse aus Dienstleistungen zu berücksichtigen, die erlaubterweise gemäß Art. 17 Abs. 5 in Verbindung mit Art. 18 CSDR erbracht worden sind.
+(4) Bei einem Kostenpflichtigen im Ausland, der über eine Zweigstelle im Inland tätig wird, treten an die Stelle seiner Umsatzerlöse die Umsatzerlöse, die seiner Zweigstelle zuzurechnen wären, wenn sie ein hundertprozentiges Tochterunternehmen des Kostenpflichtigen wäre.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40196668","since":"2018-01-03","amended_by":"BGBl. II Nr. 223/2017"} -->
@@ -291,36 +291,36 @@ bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge
 (2) Maßgeblich für die Gewichtung gemäß Abs. 1 sind die Referenzwerte nach der Art, wie sie die FMA ihrer Aufsicht am 30. September des jeweiligen FMA-Geschäftsjahres auf Grund einer Nennung in einen Durchführungsrechtsakt gemäß Art. 20 Abs. 1 BMR, hilfsweise auf Grund einer Benachrichtigung gemäß Art. 24 Abs. 3 oder Art. 26 Abs. 2 BMR und wiederum hilfsweise auf Grund einer Einbeziehung in ein Zulassungs- oder Registrierungsverfahren gemäß Art. 34 BMR zugrunde zu legen hat.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40196671","since":"2017-08-24","amended_by":"BGBl. II Nr. 223/2017"} -->
+<!-- {"label":"§ 22","id":"NOR40207214","since":"2018-09-01","amended_by":"BGBl. II Nr. 218/2018"} -->
 
 **3. Hauptstück**
 **Schlussbestimmungen**
 **Verweise**
 § 22. (1) Für Verweise auf Bundesgesetze in dieser Verordnung gilt Folgendes:
-- 1. Soweit auf Bestimmungen des Finanzmarktaufsichtsbehördengesetzes – FMABG, BGBl. I Nr. 97/2001, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 anzuwenden;
-- 2. soweit auf Bestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 anzuwenden;
-- 3. soweit auf Bestimmungen des Zahlungsdienstegesetzes – ZaDiG, BGBl. I Nr. 66/2009, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 anzuwenden;
-- 4. soweit auf Bestimmungen des E-Geldgesetzes 2010, BGBl. I Nr. 107/2010, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 anzuwenden;
-- 5. soweit Bestimmungen des Sanierungs- und Abwicklungsgesetzes – BaSAG, BGBl. I Nr. 98/2014, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 anzuwenden;
-- 6. soweit auf Bestimmungen des Einlagensicherungs- und Anlegerentschädigungsgesetzes – ESAEG, BGBl. I Nr. 117/2015, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 anzuwenden;
-- 7. soweit auf Bestimmungen des Versicherungsaufsichtsgesetzes 2016 – VAG 2016, BGBl. I Nr. 34/2015, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 anzuwenden;
-- 8. soweit in dieser Verordnung auf Bestimmungen des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, verwiesen wird, ist dieses in seiner Stammfassung anzuwenden;
-- 9. soweit in dieser Verordnung auf Bestimmungen des Börsegesetzes 2018 – BörseG 2018, BGBl. I Nr. 107/2017, verwiesen wird, ist dieses in seiner Stammfassung anzuwenden;
+- 1. Soweit auf Bestimmungen des Finanzmarktaufsichtsbehördengesetzes – FMABG, BGBl. I Nr. 97/2001, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 anzuwenden;
+- 2. soweit auf Bestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 anzuwenden;
+- 3. soweit auf Bestimmungen des Zahlungsdienstegesetzes 2018 – ZaDiG 2018, BGBl. I Nr. 17/2018, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 anzuwenden;
+- 4. soweit auf Bestimmungen des E-Geldgesetzes 2010, BGBl. I Nr. 107/2010, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 anzuwenden;
+- 5. soweit Bestimmungen des Sanierungs- und Abwicklungsgesetzes – BaSAG, BGBl. I Nr. 98/2014, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 anzuwenden;
+- 6. soweit auf Bestimmungen des Einlagensicherungs- und Anlegerentschädigungsgesetzes – ESAEG, BGBl. I Nr. 117/2015, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 anzuwenden;
+- 7. soweit auf Bestimmungen des Versicherungsaufsichtsgesetzes 2016 – VAG 2016, BGBl. I Nr. 34/2015, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2018 anzuwenden;
+- 8. soweit in dieser Verordnung auf Bestimmungen des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 anzuwenden;
+- 9. soweit in dieser Verordnung auf Bestimmungen des Börsegesetzes 2018 – BörseG 2018, BGBl. I Nr. 107/2017, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 anzuwenden;
 - 10. soweit in dieser Verordnung auf Bestimmungen des Zentrale Gegenparteien-Vollzugsgesetzes – ZGVG, BGBl. I Nr. 97/2012, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 anzuwenden;
 - 11. soweit in dieser Verordnung auf Bestimmungen des Zentralverwahrer-Vollzugsgesetzes – ZvVG, BGBl. I Nr. 69/2015, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 anzuwenden;
-- 12. soweit in dieser Verordnung auf Bestimmungen des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77/2011, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 anzuwenden;
-- 13. soweit in dieser Verordnung auf Bestimmungen des Alternative Investmentfonds Manager-Gesetzes – AIFMG, BGBl. I Nr. 135/2013, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 anzuwenden;
-- 14. soweit in dieser Verordnung auf Bestimmungen des Immobilien-Investmentfondsgesetzes – ImmoInvFG, BGBl. I Nr. 80/2003, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 anzuwenden;
+- 12. soweit in dieser Verordnung auf Bestimmungen des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77/2011, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2018 anzuwenden;
+- 13. soweit in dieser Verordnung auf Bestimmungen des Alternative Investmentfonds Manager-Gesetzes – AIFMG, BGBl. I Nr. 135/2013, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2018 anzuwenden;
+- 14. soweit in dieser Verordnung auf Bestimmungen des Immobilien-Investmentfondsgesetzes – ImmoInvFG, BGBl. I Nr. 80/2003, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2018 anzuwenden;
 - 15. soweit in dieser Verordnung auf Bestimmungen des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes – BMSVG, BGBl. I Nr. 100/2002, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 anzuwenden;
 - 16. soweit in dieser Verordnung auf Bestimmungen des Pensionskassengesetzes – PKG, BGBl. Nr. 281/1990, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 anzuwenden;
-- 17. soweit in dieser Verordnung auf Bestimmungen des Finanzkonglomerategesetzes – FKG, BGBl. I Nr. 70/2004, verwiesen wird, ist dieses in der Fassung BGBl. I Nr. 107/2017 anzuwenden.
+- 17. soweit in dieser Verordnung auf Bestimmungen des Finanzkonglomerategesetzes – FKG, BGBl. I Nr. 70/2004, verwiesen wird, ist dieses in der Fassung BGBl. I Nr. 37/2018 anzuwenden.
 (2) Für Verweise auf Unionsrecht in dieser Verordnung gilt Folgendes:
-- 1. Soweit auf Bestimmungen der Verordnung (EU) Nr. 575/2013, in dieser Verordnung CRR genannt, verwiesen wird, so ist die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2016/1014, ABl. Nr. L 171 vom 29.06.2016 S. 153, und der Berichtigung ABl. Nr. L 20 vom 25.01.2017 S. 3 anzuwenden;
-- 2. soweit auf Bestimmungen der Verordnung (EU) Nr. 909/2014, in dieser Verordnung CSDR genannt, verwiesen wird, so ist die Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1, in der Fassung der Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 30.06.2016 S. 1, und der Berichtigung ABl. Nr. L 349 vom 21.12.2016 S. 5 anzuwenden;
-- 3. soweit auf Bestimmungen der Verordnung (EU) Nr. 648/2012, in dieser Verordnung EMIR genannt, verwiesen wird, so ist die Verordnung (EU) Nr. 648/2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister, ABl. Nr. L 201 vom 27.07.2012 S. 1, in der Fassung der Delegierten Verordnung (EU) 2017/610, ABl. Nr. L 86 vom 31.03.2017 S. 3, anzuwenden;
-- 4. soweit auf Bestimmungen der Verordnung (EU) Nr. 600/2014, in dieser Verordnung MiFIR genannt, verwiesen wird, so ist die Verordnung (EU) Nr. 648/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, in der Fassung der Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 30.06.2016 S. 1, anzuwenden;
-- 5. soweit auf Bestimmungen der Richtlinie 2014/65/EU, in der Verordnung MiFID II genannt, verwiesen wird, so ist die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente (Neufassung), ABl. Nr. L 173 vom 12.06.2014 S. 349, in der Fassung der Richtlinie 2016/1034/EU, ABl. Nr. L 175 vom 30.06.2016 S. 8, und der Berichtigung ABl. Nr. L 64 vom 10.03.2017 S. 116 anzuwenden;
-- 6. soweit auf Bestimmungen der Verordnung (EU) 2017/590, in dieser Verordnung Melde-RTS genannt, verwiesen wird, so ist die Verordnung (EU) 2017/590 zur Ergänzung der Verordnung (EU) Nr. 600/2014 durch technische Regulierungsstandards für die Meldung von Geschäften an die zuständigen Behörden, ABl. Nr. L 87 vom 31.03.2017 S. 449, in ihrer Stammfassung anzuwenden;
+- 1. Soweit auf Bestimmungen der Verordnung (EU) Nr. 575/2013, in dieser Verordnung CRR genannt, verwiesen wird, so ist die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, zuletzt geändert durch die Verordnung (EU) 2017/2401, ABl. Nr. L 347 vom 28.12.2017, S. 1 anzuwenden;
+- 2. soweit auf Bestimmungen der Verordnung (EU) Nr. 909/2014, in dieser Verordnung CSDR genannt, verwiesen wird, so ist die Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 30.06.2016 S. 1 anzuwenden;
+- 3. soweit auf Bestimmungen der Verordnung (EU) Nr. 648/2012, in dieser Verordnung EMIR genannt, verwiesen wird, so ist die Verordnung (EU) Nr. 648/2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister, ABl. Nr. L 201 vom 27.07.2012 S. 1, zuletzt geändert durch die Verordnung (EU) 2017/2402, ABl. Nr. L 347 vom 28.12.2017 S. 35 anzuwenden;
+- 4. soweit auf Bestimmungen der Verordnung (EU) Nr. 600/2014, in dieser Verordnung MiFIR genannt, verwiesen wird, so ist die Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 30.6.2016 S. 1 und in der Fassung der Berichtigung ABl. Nr. L 278 vom 27.10.2017 S. 54 anzuwenden;
+- 5. soweit auf Bestimmungen der Richtlinie 2014/65/EU, in der Verordnung MiFID II genannt, verwiesen wird, so ist die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie 2016/1034/EU, ABl. Nr. L 175 vom 30.06.2016 S. 8 und in der Fassung der Berichtigung ABl. Nr. L 278 vom 27.10.2017 S. 56 anzuwenden;
+- 6. soweit auf Bestimmungen der Delegierten Verordnung (EU) 2017/590, in dieser Verordnung Melde-RTS genannt, verwiesen wird, so ist die Delegierte Verordnung (EU) 2017/590 zur Ergänzung der Verordnung (EU) Nr. 600/2014 durch technische Regulierungsstandards für die Meldung von Geschäften an die zuständigen Behörden, ABl. Nr. L 87 vom 31.03.2017 S. 449, in der Fassung der Berichtigung ABl. Nr. L 250 vom 28.09.2017 S. 76 anzuwenden;
 - 7. soweit auf Bestimmungen der Verordnung (EU) 2016/1011, in der Verordnung BMR genannt, verwiesen wird, so ist die Verordnung (EU) 2016/1011 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden, und zur Änderung der Richtlinien 2008/48/EG und 2014/17/EG sowie der Verordnung (EU) Nr. 596/2014, ABl. Nr. L 171 vom 29.06.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 306 vom 15.11.2016 S. 43 anzuwenden.
 
 ## § 23
