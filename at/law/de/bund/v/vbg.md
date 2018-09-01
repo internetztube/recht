@@ -1593,6 +1593,12 @@ an Dienstleistung entfallen.
 (3) Für die Zeit der Hauptferien gebührt die Vergütung in dem Ausmaß, das dem Durchschnitt der im Unterrichtsjahr zustehenden Vergütung entspricht.
 (4) Auf die Vergütung ist § 15 Abs. 5 GehG sinngemäß mit der Maßgabe anzuwenden, dass an die Stelle der Monatsfrist ein Zeitraum von zwei Wochen tritt.
 
+## § 46f
+<!-- {"label":"§ 46f","id":"NOR40199959","since":"2018-09-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+
+**Dienstzulage für die Koordination im Fachbereich Inklusiv- und Sonderpädagogik an der Bildungsdirektion**
+§ 46f. Der Koordinatorin oder dem Koordinator im Fachbereich Inklusiv- und Sonderpädagogik an der Bildungsdirektion gebührt eine Dienstzulage in der Höhe von 904,9 €.
+
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40199960","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
 
