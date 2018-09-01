@@ -148,7 +148,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt;
 (Anm.: Z 76 aufgehoben durch BGBl. I Nr. 184/2013)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40198876","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40203196","since":"2018-09-01","amended_by":"BGBl. I Nr. 36/2018"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes und der Verordnung (EU) Nr. 575/2013 finden keine Anwendung auf
@@ -1192,7 +1192,7 @@ zu informieren, es sei denn, die FMA stimmt aus Gründen des Geschäftsgeheimnis
 (6) Ist für die Erbringung von Bankgeschäften mit dem Kunden die Verwendung von Fernkommunikationsmitteln vereinbart, so kann das Schriftlichkeitserfordernis für die Entbindung vom Bankgeheimnis durch den Kunden gemäß Abs. 2 Z 5 abweichend von § 886 ABGB durch die starke Kundenauthentifizierung gemäß § 4 Z 28 ZaDiG 2018 erfüllt werden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40198735","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
+<!-- {"label":"§ 39","id":"NOR40203198","since":"2018-09-01","amended_by":"BGBl. I Nr. 36/2018"} -->
 
 **X. Sorgfaltspflichten und Informationsweitergabe zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung**
 **Allgemeine Sorgfaltspflichten**
@@ -1292,7 +1292,7 @@ An der Spitze der Risikomanagementabteilung steht eine Führungskraft, die eigen
 (2) Kredit- und Finanzinstitute haben der Geldwäschemeldestelle auf deren Verlangen Auskünfte zu erteilen, soweit dies in § 16 Abs. 2 FM-GwG festgelegt ist.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40198738","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
+<!-- {"label":"§ 42","id":"NOR40203200","since":"2018-09-01","amended_by":"BGBl. I Nr. 36/2018"} -->
 
 **XI. Interne Revision**
 § 42. (1) Kreditinstitute und Finanzinstitute haben eine interne Revision einzurichten, die unmittelbar den Geschäftsleitern untersteht und ausschließlich der laufenden und umfassenden Prüfung der Gesetzmäßigkeit, Ordnungsmäßigkeit und Zweckmäßigkeit des gesamten Unternehmens dient. Die interne Revision muß unter Bedachtnahme auf den Geschäftsumfang so ausgestattet sein, daß sie ihre Aufgaben zweckentsprechend erfüllen kann. Mit Aufgaben der internen Revision dürfen Personen, bei denen Ausschließungsgründe vorliegen, nicht betraut werden.
@@ -1614,7 +1614,7 @@ zumindest mit einer negativen Zusicherung zu verbinden. Zu Abs. 4 Z 13 und 14 ha
 (8) Anzeigen des Bankprüfers gemäß Art. 7 Unterabsatz 2 der Verordnung (EU) Nr. 537/2014 sind an die FMA zu richten und den Geschäftsleitern sowie dem Aufsichtsrat oder dem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan des geprüften Unternehmens unverzüglich zur Kenntnis zu bringen und haben die dem Bankprüfer bekannten Tatsachen für die in Art. 7 Unterabsatz 1 genannten Unregelmäßigkeiten darzustellen.
 
 ## § 63a
-<!-- {"label":"§ 63a","id":"NOR40198741","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
+<!-- {"label":"§ 63a","id":"NOR40203201","since":"2018-09-01","amended_by":"BGBl. I Nr. 36/2018"} -->
 
 § 63a. (1) Der Aufsichtsrat oder das sonst nach Gesetz oder Satzung zuständige Aufsichtsorgan eines Kreditinstituts kann Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften mit der Durchführung von Prüfungen der Gesetzmäßigkeit und Ordnungsmäßigkeit des gesamten Unternehmens beauftragen oder zu diesem Zweck gesetzlich zuständige Prüfungseinrichtungen um die Bestellung eines Prüfers ersuchen. Sie sind mit einem entsprechenden Prüfungsauftrag zu versehen. Auf die im Auftrag des Aufsichtsorgans tätigen Prüfer ist § 61 Abs. 2 anzuwenden. Der im Auftrag des Aufsichtsorgans tätige Prüfer hat hierüber gemäß Abs. 3 an den Vorsitzenden des Aufsichtsorgans zu berichten. Der Prüfer hat den Vorsitzenden des Aufsichtsorgans unverzüglich zu verständigen, wenn hierbei gravierende Mängel in Bezug auf die Ordnungsmäßigkeit oder Gesetzmäßigkeit des Unternehmens festgestellt werden. Im Übrigen unterliegen die vom Aufsichtsorgan bestellten Prüfer der Verpflichtung zur Wahrung des Bankgeheimnisses gemäß § 38.
 (2) Die Kreditinstitute sind verpflichtet, den vom Aufsichtsorgan bestellten Prüfern Prüfungshandlungen gemäß § 71 Abs. 2 und Abs. 3 Z 1 bis 3 zu ermöglichen.
@@ -1923,7 +1923,7 @@ verlangen.
 (3) Der Bundesminister für Finanzen hat im Falle der Mitwirkung der Bundesrechenzentrum GmbH gemäß Abs. 2 durch Verordnung festzustellen, welche Bereiche davon erfaßt werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40163735","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 73","id":"NOR40203202","since":"2018-09-01","amended_by":"BGBl. I Nr. 36/2018"} -->
 
 **Anzeigen**
 § 73. (1) Die Kreditinstitute haben der FMA unverzüglich schriftlich anzuzeigen, wobei im Fall einer Beschlussfassung das Eintreten der Wirksamkeit des Beschlussgegenstandes nicht abzuwarten ist:
@@ -1971,7 +1971,7 @@ Repräsentanzen von Kreditinstituten aus Drittländern haben darüber hinaus der
 (Anm.: Abs. 7 aufgehoben durch Art. 3 Z 17, BGBl. I Nr. 107/2010)
 
 ## § 73a
-<!-- {"label":"§ 73a","id":"NOR40198744","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
+<!-- {"label":"§ 73a","id":"NOR40203203","since":"2018-09-01","amended_by":"BGBl. I Nr. 36/2018"} -->
 
 **Elektronische Übermittlung**
 § 73a. Die FMA kann nach Anhörung der Oesterreichischen Nationalbank durch Verordnung vorschreiben, dass die Anzeigen, Übermittlungen, Unterrichtungen, das Zur-Kenntnis-Bringen und das Vorlegen gemäß § 9 Abs. 5, § 10 Abs. 2, 5 und 6, § 11 Abs. 3 letzter Satz, § 13 Abs. 3, § 20 Abs. 3, § 25 Abs. 5, § 28a Abs. 4, § 63 Abs. 1, § 70a Abs. 5, § 73 Abs. 1 Z 1 bis 18, Abs. 1a, Abs. 2, Abs. 3, Abs. 4, Abs. 4a und Abs. 5 dieses Bundesgesetzes, gemäß § 12 Abs. 1 und § 21 Abs. 1 des Bundesgesetzes über die Sanierung und Abwicklung von Banken – BaSAG, BGBl. I Nr. 98/2014, gemäß § 2 Abs. 2 der Mündelsicherheitsverordnung, BGBl. Nr. 650/1993 in der Fassung der Verordnung BGBl. II Nr. 219/2003 sowie gemäß Art. 143 Abs. 4, Art. 312 Abs. 1 und 3, Art. 363 Abs. 3, Art. 366 Abs. 5 und Art. 396 Abs. 1 der Verordnung (EU) Nr. 575/2013, ausschließlich in elektronischer Form zu erfolgen sowie bestimmten Gliederungen, technischen Mindestanforderungen und Übermittlungsmodalitäten zu entsprechen haben. Die FMA hat sich dabei an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren und dafür zu sorgen, dass die jederzeitige elektronische Verfügbarkeit der Daten für die FMA und die OeNB gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Weiters kann die FMA in dieser Verordnung Bankprüfern für Bescheinigungen und Berichte gemäß § 63 Abs. 1c und § 63 Abs. 3 eine fakultative Teilnahme an dem elektronischen System der Übermittlung gemäß dem ersten Satz ermöglichen. Die FMA hat geeignete Vorkehrungen dafür zu treffen, dass sich die Meldepflichtigen oder gegebenenfalls ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
@@ -1999,18 +1999,6 @@ Repräsentanzen von Kreditinstituten aus Drittländern haben darüber hinaus der
   - b) Informationen zur Bilanz, zu Posten unter der Bilanz, zur Gewinn- und Verlustrechnung und zu Pflichtangaben des Anhangs und
   - c) Informationen, die eine Beurteilung und Überwachung der Einhaltung der risikospezifischen Sorgfaltspflichten gemäß den §§ 39, 39a und 39e ermöglichen.
 
-## § 74a
-<!-- {"label":"§ 74a","id":"NOR40156210","since":"2015-12-31"} -->
-
-**Meldeplattform**
-§ 74a. (1) Kreditinstitute haben nach Maßgabe der Verordnung gemäß Abs. 2 an die FMA zu melden:
-- 1. Höhe, Risikoinformationen und weitere Klassifikationsmerkmale hinsichtlich nicht verbriefter Forderungen und Anteilsrechte je Einzelkunde;
-- 2. Höhe, Risikoinformationen und weitere Klassifikationsmerkmale hinsichtlich verbriefter Forderungen, Verbindlichkeiten und Anteilsrechte auf Einzelwertpapierbasis;
-- 3. Höhe, Risikoinformationen und weitere Klassifikationsmerkmale hinsichtlich außerbilanzieller Geschäfte gemäß Anhang I und II der Verordnung (EU) Nr. 575/2013.
-(2) Die FMA hat mit Zustimmung des Bundesministers für Finanzen durch Verordnung für die Meldungen gemäß Abs. 1 Meldestichtage, Intervalle, Zeitpunkt, Umfang und Form sowie den Inhalt und die Gliederung der Meldungen festzusetzen und dabei auf eine aussagekräftige Ausweisung im Rahmen der laufenden Beaufsichtigung von Kreditinstituten zu achten; Meldungen nach Abs. 1 Z 1 und 3 zu Forderungen und Anteilsrechten, außerbilanziellen Geschäften und Derivaten unter 350 000 Euro sind nach von der FMA vorzugebenden Kriterien zusammenzufassen, bei den übrigen Meldungen nach Abs. 1 kann die FMA die Zusammenfassung von Einzelpositionen nach von ihr vorgegebenen Kategorien festsetzen.
-(3) Die Meldungen gemäß Abs. 1 sind in standardisierter Form mittels elektronischer Übermittlung zu erstatten. Die Übermittlung hat bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt zu gebenden, Mindestanforderungen zu entsprechen.
-(4) Die FMA kann vorsehen, dass die Übermittlung der Meldungen gemäß Abs. 1 ausschließlich an die Oesterreichische Nationalbank zu erfolgen haben, soweit sie dadurch in der Wahrnehmung ihrer Aufgaben nach diesem oder anderen Bundesgesetzen nicht beeinträchtigt wird.
-
 ## § 74b
 <!-- {"label":"§ 74b","id":"NOR40156211","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
 
@@ -2020,36 +2008,34 @@ Repräsentanzen von Kreditinstituten aus Drittländern haben darüber hinaus der
 (3) Kreditinstitute und Kreditinstitutsgruppen, die eine Bewertung von Aktiva und außerbilanziellen Posten nach den gemäß der Verordnung (EG) Nr. 1606/2002 anwendbaren internationalen Rechnungslegungsstandards vornehmen, haben § 64 Abs. 1 Z 16 und 17 anzuwenden.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40200737","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 75","id":"NOR40198755","since":"2018-09-01","amended_by":"BGBl. I Nr. 150/2017"} -->
 
-**Zentrales Kreditregister**
-§ 75. (1) Jedes Kreditinstitut, dessen Forderungen und Anteilsrechte gemäß Z 1 gegenüber einem Schuldner den Betrag von insgesamt mindestens 350 000 Euro oder Euro-Gegenwert erreichen, hat der Oesterreichischen Nationalbank monatlich zu melden:
-- 1. die Höhe der ungewichteten Forderungen, einschließlich Interbankforderungen, in Form von Aktivposten, außerbilanziellen Geschäften gemäß Anhang I der Verordnung (EU) Nr. 575/2013 aus Geschäften gemäß § 1 Abs. 1 Z 3, 4, 6, 8 und 12, § 1 Abs. 2 Z 1 und § 1 Abs. 2 Z 4 und 5 ZaDiG 2018 und Derivaten gemäß Anhang II der Verordnung (EU) Nr. 575/2013, sowie deren Forderungswert, gegenüber dem Schuldner bestehende titrierte Forderungen, die auszuweisenden Anteilsrechte am Schuldner und sonstige Kreditderivate gemäß Anhang I der Verordnung (EU) Nr. 575/2013;
-- 2. den Namen, die Anschrift und sonstige zur sicheren Identifikation des Schuldners erforderliche Angaben;
-- 3. die Höhe und den Forderungswert der sonstigen Forderungen gegenüber dem Schuldner in Form von Aktivposten und außerbilanzmäßigen Geschäften gemäß Anhang I der Verordnung (EU) Nr. 575/2013;
-- 4. den gewählten Ansatz zur Berechnung der Eigenmittel für das Kreditrisiko das Ratingsystem, die Bonitätsklasse, sowie je nach verwendetem Ansatz die Ausfallwahrscheinlichkeit und den erwarteten Verlust, weiters die vom Kreditinstitut gebildeten gewichteten Forderungsbeträge, aus den Forderungen nach Z 1 und 3, den Wert der Sicherheiten, die Höhe der Einzelwertberichtigung, und überfällige Forderungen sowie die wesentlichen Risikomerkmale der Verbriefungspositionen;
-- 5. die Gruppe verbundener Kunden (Art. 4 Abs. 1 Nummer 39 der Verordnung (EU) Nr. 575/2013), der der Schuldner angehört; der Umfang der Gruppe ist für Zwecke des Kreditregisters gemäß Verordnung der FMA nach Abs. 6 festzulegen und kann insbesondere auf Kunden eingeschränkt werden, die Kreditnehmer des meldenden Instituts sind; weiters kann nach dem jeweiligen Sitzstaat des Gruppenmitglieds differenziert werden.
-(1a) Jede Kreditinstitutsgruppe hat Verbriefungen (Art. 4 Abs. 1 Nummer 61 der Verordnung (EU) Nr. 575/2013) und Kreditderivate (Anhang I der Verordnung (EU) Nr. 575/2013), deren Referenzwert eine Verbriefung ist, quartalsweise auf konsolidierter Basis zu melden. In diese Meldung sind jene voll- oder anteilsmäßig konsolidierten Unternehmen einzubeziehen, bei denen der Buch- oder Marktwert der jeweiligen Summe der Forderungen aus Verbriefungen und Kreditderivaten, deren Referenzwert eine Verbriefung ist, den Betrag von 10 Millionen Euro oder Euro-Gegenwert erreicht oder der Quotient aus Buch- oder Marktwerten der Summe dieser Forderungen und der jeweiligen Bilanzsumme größer als 5vH ist.
-(2) Auf Finanzinstitute ist Abs. 1 mit der Maßgabe anzuwenden, dass die Meldepflicht gemäß Z 1 hinsichtlich Anteilsrechten und Derivaten gemäß Anhang II der Verordnung (EU) Nr. 575/2013, Z 3 und Z 5 entfällt und die Meldung gemäß Z 4 nur die Positionen Wert der Sicherheiten, Höhe der Einzelwertberichtigung, Bonitätsklasse und Ratingsystem beinhaltet.
-(3) Auf Unternehmen der Vertragsversicherung ist Abs. 1 mit der Maßgabe anzuwenden, dass sie im Rahmen der Meldungen gemäß Z 1 nur Einmalkredite, Kreditrahmen, Promessen, titrierte Forderungen und Kreditderivate zu melden haben und keine Meldepflicht gemäß Z 3 bis 5 besteht.
-(4) Die internen Grundsätze und Regelungen für die gemäß Abs. 1 Z 4 zu meldenden Daten sind der Oesterreichischen Nationalbank im Rahmen der erstmaligen Meldung und sodann bei jeder Änderung bekannt zu geben. Änderungen der Identifikationsdaten des Schuldners (Abs. 1 Z 2) und der Zusammensetzung der Gruppe verbundener Kunden (Abs. 1 Z 5) sind der Oesterreichischen Nationalbank unverzüglich zu melden; sofern dies für die Zwecke des Zentralen Kreditregisters erforderlich ist, sind auf Verlangen der Oesterreichischen Nationalbank weitere Auskünfte zu erteilen.
-(5) Die Oesterreichische Nationalbank hat den jederzeitigen Zugriff der FMA auf die gemäß Abs. 1 und im Rahmen der reziproken Anwendung von Abs. 8 von mit dem Zentralen Kreditregister vergleichbaren Einrichtungen in den Mitgliedstaaten gemeldeten Daten zu gewährleisten. Auf Anfrage
-- 1. eines Kredit- oder Finanzinstitutes,
-- 2. eines Unternehmens der Vertragsversicherung,
-- 3. der Prüfungsstelle des Sparkassen-Prüfungsverbandes,
-- 4. der genossenschaftlichen Prüfungsverbände,
-- 5. der bestellten Bankprüfer und
-- 6. der Sicherungseinrichtungen
-hat die Oesterreichische Nationalbank diesen die Angaben über einen Schuldner gemäß Abs. 1 Z 2, die Höhe der gemäß Abs. 1 Z 1 und Z 3 gemeldeten Forderungen gegenüber einem Schuldner ohne Berücksichtigung der Derivate gemäß Anhang II der Verordnung (EU) Nr. 575/2013 und Kreditderivate gemäß Anhang I der Verordnung (EU) Nr. 575/2013 sowie die Anzahl von dessen im Rahmen des Zentralen Kreditregisters meldenden Gläubigern bekannt zu geben. Auf Anfrage hat sie ferner einem Abfrageberechtigten gemäß Z 1 bis 6 diese Daten auch für Gruppen von Schuldnern, die eine Gruppe verbundener Kunden gemäß Abs. 1 Z 5 bilden, mitzuteilen. Anfragen von Abfrageberechtigten gemäß Z 1 und 2 sind ausschließlich auf elektronischem Weg zu stellen und im Wege gesicherter elektronischer Datenübermittlung zu beantworten.
-(6) Die FMA hat durch Verordnung die für die Meldungen gemäß Abs. 1 maßgebende Gliederung der Forderungsarten, Sicherheiten und Risikomerkmale, Zeitpunkt, Umfang und Form der Meldungen sowie die für die Erstattung der Meldungen erforderliche Informationsbereitstellung durch die Oesterreichische Nationalbank festzulegen; bei Erlassung der Verordnung hat sie auf das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen Bedacht zu nehmen.
-(7) Die FMA kann der zuständigen Behörde eines Mitgliedstaates Auskünfte im Sinne des Abs. 5 unter der Voraussetzung erteilen, dass
-- 1. auch in diesem Mitgliedstaat ein vergleichbares Zentrales Kreditregister geführt wird;
-- 2. gewährleistet ist, dass der betreffende Mitgliedstaat der FMA Auskünfte im gleichen Umfang erteilt;
-- 3. die Daten nur für bankaufsichtliche Zwecke verwendet werden und
-- 4. die erteilten Auskünfte dem Berufsgeheimnis gemäß Art. 53 der Richtlinie 2013/36/EU unterliegen.
-Die Weiterleitung dieser Auskünfte kann auch über die Europäische Zentralbank erfolgen. Die FMA kann die Oesterreichische Nationalbank mit der Erteilung solcher Auskünfte beauftragen.
-(8) Die FMA kann bei Vorliegen der Reziprozität die Oesterreichische Nationalbank mit Verordnung beauftragen, die Daten des Zentralen Kreditregisters vergleichbaren Einrichtungen in den Mitgliedstaaten in jenem Umfang zur Verfügung zu stellen, der den in Abs. 5 Z 1 bis 6 genannten Abfrageberechtigten zugänglich ist. Die Vergleichbarkeit ist gegeben, wenn das Informationssystem auf Daten von Großkunden beschränkt ist und der Zugang zum Informationssystem auf Aufsichtsbehörden und Institutionen, die den in Abs. 5 genannten Abfrageberechtigten vergleichbar sind, beschränkt ist und der Verwendungszweck des Informationssystems beschränkt ist auf die Ausübung der Finanzmarktaufsicht oder die Feststellung des Ausmaßes der Verschuldung. In der Verordnung der FMA sind die Einrichtungen namentlich zu bezeichnen, an welche zu übermitteln ist; weiters ist zu regeln, in welchen technisch-organisatorischen Verfahren die Übermittlung zu erfolgen hat.
-(9) Die Meldungen nach Abs. 1 und die Anzeigen nach Abs. 4 erster Satz sind in standardisierter Form mittels elektronischer Übermittlung zu erstatten. Die Übermittlung muss bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt zu gebenden Mindestanforderungen entsprechen.
+**Erhebung von Kreditdaten und Kreditrisikodaten**
+§ 75. (1) CRR-Kreditinstitute und CRR-Finanzinstitute, ausgenommen Finanzholdinggesellschaften und gemischte Finanzholdinggesellschaften, haben der Oesterreichischen Nationalbank monatlich folgende Informationen auf Einzelbasis zu melden:
+- 1. Instrumente gemäß Art. 1 Nummer 23 der Verordnung (EU) 2016/867 über die Erhebung granularer Kreditdaten und Kreditrisikodaten (EZB/2016/13), ABl. Nr. L 144 vom 01.06.2016 S. 44;
+- 2. nicht verbriefte Anteilsrechte;
+- 3. Wertpapiere;
+- 4. außerbilanzielle Geschäfte gemäß Anhang I der Verordnung (EU) Nr. 575/2013;
+- 5. Derivate gemäß Anhang II der Verordnung (EU) Nr. 575/2013;
+- 6. darüber hinausgehende, in Art. 271 Abs. 2 der Verordnung (EU) Nr. 575/2013 genannte Geschäfte und
+- 7. die mit diesen Positionen in Zusammenhang stehende Risikoinformationen.
+Die zu meldenden Risikoinformationen sollen eine Beurteilung der mit den zu meldenden Geschäften in Zusammenhang stehenden Kreditrisiken einschließlich Kreditrisikominderung ermöglichen. Sind sämtliche Schuldner eines Instruments natürliche Personen oder gehört der Meldepflichtige nicht zum Kreis der Berichtspflichtigen gemäß Art. 3 der Verordnung (EU) 2016/867, sind diese Informationen ab einer Gesamthöhe von 350 000 Euro oder Euro-Gegenwert zu melden. In allen anderen Fällen sind diese Informationen ab einer Gesamthöhe von 25 000 Euro oder Euro-Gegenwert zu melden. Für CRR-Finanzinstitute gilt, dass die Meldung hinsichtlich Anteilsrechten und Derivaten gemäß Anhang II der Verordnung (EU) Nr. 575/2013 sowie die Meldung gemäß Abs. 2 Z 2 entfällt.
+(1a) Jede Kreditinstitutsgruppe hat Verbriefungen (Art. 4 Abs. 1 Nummer 61 der Verordnung (EU) Nr. 575/2013) sowie damit in Zusammenhang stehende Risikoinformationen auf Einzelbasis quartalsweise zu melden. In diese Meldung sind jene voll- oder anteilsmäßig konsolidierten Unternehmen einzubeziehen, bei denen der Buch- oder Marktwert der jeweiligen Summe der Forderungen aus Verbriefungen den Betrag von zehn Millionen Euro oder Euro-Gegenwert erreicht oder der Quotient aus Buch- oder Marktwerten der Summe dieser Forderungen und der jeweiligen Bilanzsumme größer als 5vH ist.
+(2) Zusätzlich zu den Meldungen gemäß Abs. 1 haben CRR-Kreditinstitute und CRR-Finanzinstitute, ausgenommen Finanzholdinggesellschaften und gemischte Finanzholdinggesellschaften, folgende Stammdaten und deren allfällige Änderungen unverzüglich zu melden:
+- 1. den Namen, die Anschrift und sonstige zur sicheren Identifikation der Gegenpartei erforderliche Angaben und
+- 2. die Gruppe verbundener Kunden, der die Gegenpartei angehört.
+(3) Die Oesterreichische Nationalbank hat den jederzeitigen Zugriff der FMA auf die gemäß Abs. 1 bis 2 und im Rahmen der reziproken Anwendung von anderen Berichtsmitgliedstaaten gemäß der Verordnung (EU) 2016/867 gemeldeten Daten zu gewährleisten. Auf Anfrage
+- 1. eines Meldepflichtigen gemäß Abs. 1,
+- 2. der Prüfungsstelle des Sparkassen-Prüfungsverbandes,
+- 3. der genossenschaftlichen Prüfungsverbände,
+- 4. der bestellten Bankprüfer und
+- 5. der Sicherungseinrichtungen
+hat die Oesterreichische Nationalbank diesen im Einklang mit Art. 11 der Verordnung (EU) 2016/867 für Zwecke der Risikobeurteilung relevante, gemäß Abs. 1 bis 2 erhobene Angaben über eine Gegenpartei oder eine Gruppe verbundener Kunden sowie, bei Vorliegen von Reziprozität, von Berichtsmitgliedstaaten im Rahmen der Verordnung (EU) 2016/867 übermittelte Daten zur Verfügung zu stellen. Relevante Angaben sind die Gesamthöhe der gemeldeten Instrumente, der nicht verbrieften Anteilsrechte, Wertpapiere und außerbilanziellen Geschäfte gemäß Anhang I der Verordnung (EU) Nr. 575/2013 ohne Berücksichtigung der Kreditderivate gemäß Anhang I der Verordnung (EU) Nr. 575/2013 sowie die Anzahl der gemeldeten Gläubiger der Gegenpartei. Anfragen von Abfrageberechtigten gemäß Z 1 sind ausschließlich auf elektronischem Weg zu stellen und im Wege gesicherter elektronischer Datenübermittlung zu beantworten. Die Oesterreichische Nationalbank kann bei Vorliegen der Reziprozität den Gesamtbetrag des Engagements pro Instrument eines Schuldners sowie die Anzahl der gemeldeten Gläubiger anderen Berichtsmitgliedstaaten gemäß Verordnung (EU) 2016/867 zur Verfügung stellen.
+(4) Die FMA
+- 1. hat durch Verordnung die für die Meldungen gemäß Abs. 1 bis 2 maßgebende Gliederung der Forderungsarten, Sicherheiten und Risikoinformationen, Zeitpunkt, Umfang und Form der Meldungen sowie die für die Erstattung der Meldungen erforderliche Informationsbereitstellung durch die Oesterreichische Nationalbank festzulegen; bei Erlassung der Verordnung hat sie auf das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen Bedacht zu nehmen;
+- 2. kann durch Verordnung ein längeres Intervall als in Abs. 1 vorgesehen für die Meldungen einzelner Meldebereiche festsetzen;
+- 3. hat für die Zwecke der Erhebung von Kreditdaten und Kreditrisikodaten durch Verordnung den Umfang der Gruppe verbundener Kunden gemäß Abs. 2 Z 2 festzulegen. Der Umfang der Gruppe verbundener Kunden kann insbesondere auf Kunden eingeschränkt werden, die Kreditnehmer des meldenden Kreditinstituts sind; außerdem kann nach dem jeweiligen Sitzstaat des Gruppenmitglieds differenziert werden.
+(5) Die Meldungen auf Grund von Abs. 1 bis 2 sind in standardisierter Form mittels elektronischer Übermittlung zu erstatten.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40198745","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
@@ -3110,7 +3096,7 @@ Zu § 1 Abs. 1 Z 7a: Soweit – ohne Konzessionspflicht gemäß § 4 – der Han
 § 104. Die Worte „Bank“ und „öffentlich-rechtliche Kreditanstalt“ werden in allen Bundesgesetzlichen Regelungen durch die Worte „Kreditinstitut“ und „öffentlich-rechtliches Kreditinstitut“ ersetzt.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40203680","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 105","id":"NOR40203679","since":"2018-09-01","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Verweise und Verordnungen**
 § 105. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -3294,12 +3280,12 @@ ______________
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40200720","since":"2018-04-25"} -->
+<!-- {"label":"Art. 1","id":"NOR40198754","since":"2018-09-01"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 17/2018, zu den §§ 1, 9, 10a, 21, 34, 37, 38, 69a, 75, 98 und 103j, BGBl. Nr. 532/1993)**
-Mit diesem Bundesgesetz wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, umgesetzt.
+**(Anm.: aus BGBl. I Nr. 150/2017 zu den §§ 3, 75 und 105, BGBl. Nr. 532/1993)**
+Mit diesem Bundesgesetz werden die erforderlichen Voraussetzungen zur Anwendung der Verordnung (EU) 2016/867 über die Erhebung granularer Kreditdaten und Kreditrisikodaten (EZB/2016/13), ABl. Nr. L 144 vom 01.06.2016 S. 44, geschaffen.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160752","since":"1999-03-27"} -->
