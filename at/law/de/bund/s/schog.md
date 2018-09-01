@@ -371,7 +371,7 @@ zu führen.
 **§ 16. Lehrplan der Hauptschule**
 (1) Im Lehrplan (§ 6) der Hauptschule sind vorzusehen:
 - 1. als Pflichtgegenstände: Religion, Deutsch, Lebende Fremdsprache, Geschichte und Sozialkunde, Geschichte und Politische Bildung, Geographie und Wirtschaftskunde, Mathematik, Geometrisches Zeichnen, Biologie und Umweltkunde, Physik und Chemie, Musikerziehung, Bildnerische Erziehung, Technisches Werken, Textiles Werken, Ernährung und Haushalt, Bewegung und Sport;
-- 2. als verbindliche Übung: Berufsorientierung in der 3. und 4. Klasse.
+- 2. als verbindliche Übungen: Digitale Grundbildung sowie in der 3. und 4. Klasse Berufsorientierung.
 (2) Für den Unterricht in Deutsch, Mathematik und Lebender Fremdsprache sind drei Leistungsgruppen vorzusehen. Die Anforderungen der höchsten Leistungsgruppe haben jenen der Unterstufe der allgemeinbildenden höheren Schule zu entsprechen.
 (3) Im Lehrplan ist als unverbindliche Übung Einführung in die Informatik vorzusehen.
 (4) Im Lehrplan für Sonderformen der Hauptschule (§ 19) ist auf den Schwerpunkt der Ausbildung Bedacht zu nehmen.
@@ -422,7 +422,7 @@ Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörun
 <!-- {"label":"§ 21","id":"NOR40197666","since":"2018-09-01"} -->
 
 **Klassenschülerzahl**
-§ 21. (Grundsatzbestimmung) Die Klassenschülerzahl an der Hauptschule hat 25 als Richtwert zu betragen und soll 20 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters und des Landesschulrates zu entscheiden. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Schüler mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
+§ 21. Die Zahl der Schülerinnen und Schüler in einer Hauptschulklasse ist vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 21a
 <!-- {"label":"§ 21a","id":"NOR40197626","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
