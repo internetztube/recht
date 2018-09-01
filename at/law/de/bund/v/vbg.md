@@ -1273,13 +1273,14 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 <!-- {"label":"§ 40","id":"NOR40206110","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Ausbildungsphase**
-§ 40. (1) Vertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 38 Abs. 3 (allenfalls in Verbindung mit § 38 Abs. 4 und 5) oder gemäß § 38 Abs. 11 erfüllen, beginnen ihr Dienstverhältnis mit der Ausbildungsphase.
+§ 40. (1) Vertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 38 Abs. 3 (allenfalls in Verbindung mit § 38 Abs. 4 und 5) oder gemäß § 38 Abs. 3a (allenfalls in Verbindung mit § 38 Abs. 4) oder gemäß § 38 Abs. 11 erfüllen, beginnen ihr Dienstverhältnis mit der Ausbildungsphase.
 (2) Die Vertragslehrperson in der Ausbildungsphase hat
 - 1. eine möglichst vor Aufnahme der Tätigkeit anzubietende Einführung in die Strukturen und Rechtsgrundlagen des Schulwesens, die Methoden der Planung, die Durchführung und Auswertung von Unterricht im Ausmaß von mindestens einer Woche und
 - 2. berufsbegleitend
-  - a) in den Fällen des § 38 Abs. 3 Z 1 lit. b (Fachtheorie, allgemein bildende Unterrichtsgegenstände) die erforderliche ergänzende Lehramtsausbildung gemäß § 38 Abs. 3 Z 3,
-  - b) in den Fällen des § 38 Abs. 5 (Fachpraxis) das Studium gemäß § 38 Abs. 3 Z 1 lit. a,
-  - c) in den Fällen des § 38 Abs. 11 das Lehramtsstudium gemäß § 38 Abs. 2 Z 1
+  - a) in den Fällen des § 38 Abs. 3 Z 1 lit. b (Fachtheorie, allgemein bildende Unterrichtsgegenstände) die erforderliche ergänzende pädagogisch-didaktische Ausbildung gemäß § 38 Abs. 3 Z 3,
+  - b) in den Fällen des § 38 Abs. 3a (Allgemeinbildung) das erforderliche Masterstudium gemäß § 38 Abs. 3a Z 3,
+  - c) in den Fällen des § 38 Abs. 5 (Fachpraxis, Didaktik/Praxis, Soziales) das Studium gemäß § 38 Abs. 3 Z 1 lit. a,
+  - d) in den Fällen des § 38 Abs. 11 das Lehramtsstudium gemäß § 38 Abs. 2 Z 1
 zu absolvieren.
 (3) Die Ausbildungsphase endet mit Ablauf des Monates, in dem das Studium gemäß Abs. 2 Z 2 erfolgreich abgeschlossen worden ist.
 (4) Anschließend an die Ausbildungsphase ist in den Fällen des Abs. 2 Z 2 lit. c das auf das berufsbegleitend abzuschließende Lehramtsstudium aufbauende Masterstudium gemäß § 38 Abs. 2 Z 2 zu absolvieren.
