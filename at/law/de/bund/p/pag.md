@@ -269,19 +269,14 @@ der zu zahlenden Anmeldegebühr;
 § 23. Für den Widerspruch gegen die Markenregistrierung ist eine Gebühr von 150 Euro zu zahlen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40194993","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
+<!-- {"label":"§ 24","id":"NOR40194913","since":"2018-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
 
 **Erneuerungsgebühren**
-§ 24. (1) Die Erneuerungsgebühr beträgt vorbehaltlich der Abs. 1a und 1b
-- 1. für eine Marke 650 Euro,
-- 2. für eine Verbandsmarke 2 600 Euro.
+§ 24. (1) Die Erneuerungsgebühr beträgt
+- 1. für eine Marke 700 Euro,
+- 2. für eine Verbandsmarke 1 300 Euro,
 - 3. für eine Gewährleistungsmarke 1 300 Euro.
-(1a) Die zweite Erneuerungsgebühr beträgt
-- 1. für eine Marke 750 Euro,
-- 2. für eine Verbandsmarke 3 000 Euro.
-(1b) Die dritte und jede weitere Erneuerungsgebühr beträgt
-- 1. für eine Marke 850 Euro,
-- 2. für eine Verbandsmarke 3 400 Euro.
+(Anm.: Abs. 1a und 1b aufgehoben durch Art. 6 Z 8, BGBl. I Nr. 124/2017)
 (2) Die Erneuerungsgebühr kann frühestens ein Jahr vor dem Ende der Schutzdauer und spätestens sechs Monate nach deren Ende eingezahlt werden. Bei jeder Zahlung nach dem Ende der Schutzdauer ist außer der Erneuerungsgebühr ein Zuschlag von 20 vH dieser Gebühr zu zahlen.
 
 ## § 25
