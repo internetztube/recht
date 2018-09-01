@@ -1235,7 +1235,7 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 (2) Ist eine Planstelle unvorhergesehen frei geworden und ist sie so rasch zu besetzen, dass zuvor ein Ausschreibungs- und Bewerbungsverfahren nicht mehr durchführbar ist, kann sie bis zum Ende des laufenden Unterrichtsjahres auch ohne Durchführung eines solchen Verfahrens mit einer Vertragslehrperson besetzt werden. Solche Vertragslehrpersonen dürfen jedoch über das Ende des laufenden Unterrichtsjahres hinaus nur aufgrund des Ergebnisses eines Ausschreibungs- und Bewerbungsverfahrens gemäß Abs. 1 verwendet werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40206107","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 38","id":"NOR40206108","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Zuordnung**
 § 38. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Vertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
@@ -1262,15 +1262,15 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 (12) Das zur Aufnahme in die Entlohnungsgruppe pd erforderliche Lehramtsstudium hat die in Anlage 2 festgelegten Wissensgebiete zu enthalten.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40160593","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 38a","id":"NOR40197764","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Dienstvertrag**
 § 38a. (1) Das Dienstverhältnis gilt auch dann auf bestimmte Zeit eingegangen (§ 4 Abs. 3), wenn es von vornherein auf Unterrichtsperioden (zB Schuljahr, Semester) abgestellt ist.
 (2) Das Dienstverhältnis ist jedenfalls auf die Zeit der Absolvierung der Induktionsphase (§ 39) und im Fall des § 38 Abs. 11 auf die Zeit der Ausbildungsphase (§ 40) befristet.
-(3) § 4 Abs. 4 ist nicht anzuwenden. Übersteigt die Dauer der mit einer Vertragslehrperson aufeinanderfolgend eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis, soweit nicht § 39 Abs. 7 letzter Satz entgegensteht.
+(3) § 4 Abs. 4 ist nicht anzuwenden. Übersteigt die Dauer eines oder mehrerer mit einer Vertragslehrperson eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis, soweit nicht § 39 Abs. 7 letzter Satz entgegensteht.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40185716","since":"2016-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 40","id":"NOR40206110","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Ausbildungsphase**
 § 40. (1) Vertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 38 Abs. 3 (allenfalls in Verbindung mit § 38 Abs. 4 und 5) oder gemäß § 38 Abs. 11 erfüllen, beginnen ihr Dienstverhältnis mit der Ausbildungsphase.
@@ -1287,7 +1287,7 @@ zu absolvieren.
 (6) Die Zeit der Freistellungen ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"NOR40206113","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 40a","id":"NOR40206114","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Dienstpflichten**
 § 40a. (1) Die Vertragslehrperson ist zur gewissenhaften und engagierten Wahrnehmung der pädagogischen Kernaufgaben und zur sorgfältigen Erfüllung der sonstigen sich aus der lehramtlichen Stellung ergebenden Aufgaben verpflichtet.
@@ -1340,13 +1340,14 @@ auf die Unterrichtsverpflichtung anzurechnen.
 - 4. Die Aufsichtsführung an Tagesschulheimen, offenen Studiersälen und ähnlichen Einrichtungen ist für je zwei tatsächlich gehaltene Stunden als 1,26 Wochenstunden auf die Unterrichtsverpflichtung anzurechnen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40160598","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 41","id":"NOR40197767","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Verwendung, Dienstzuteilung und Mitverwendung**
-§ 41. (1) Voraussetzung für den Einsatz in allgemein bildenden Unterrichtsgegenständen in der Sekundarstufe 2 ist der Abschluss des Masterstudiums gemäß § 38 Abs. 2 Z 2 oder § 38 Abs. 3 Z 1 lit. b.
+§ 41. (1) Voraussetzung für den Einsatz in allgemein bildenden Unterrichtsgegenständen in der Sekundarstufe 2 ist der Abschluss des Masterstudiums gemäß § 38 Abs. 2 Z 2 oder § 38 Abs. 3 Z 1 lit. b oder § 38 Abs. 3a Z 3.
 (2) Die Vertragslehrperson kann aus wichtigen dienstlichen Gründen vorübergehend auch zur Erteilung des Unterrichtes in Unterrichtsgegenständen verhalten werden, für die sie nicht lehrbefähigt ist, wobei dies bei einem ein Semester übersteigenden Zeitraum der Zustimmung der Vertragslehrperson bedarf.
 (3) Als andere Dienststelle im Sinne des § 6a Abs. 1 kommt auch eine Privatschule oder eine öffentliche oder private Pädagogische Hochschule, eine in der Verwaltung eines anderen gesetzlichen Schulerhalters stehende Schule oder eine Dienststelle der Bundes- oder Landesverwaltung in Betracht.
 (4) Die Vertragslehrperson kann aus wichtigen dienstlichen Gründen im Auftrag der Personalstelle auch an einer anderen Schule oder an einer Pädagogischen Hochschule verwendet werden (Mitverwendung), wobei dies bei einem ein Schuljahr übersteigenden Zeitraum der Zustimmung der Vertragslehrperson bedarf.
+(4a) Vertragslehrpersonen können mit ihrer Zustimmung zur Koordination des Fachbereiches Inklusiv- und Sonderpädagogik an die Bildungsdirektion versetzt werden. Der Versetzung zum Fachbereich Inklusiv- und Sonderpädagogik hat eine Ausschreibung voranzugehen. Mit dem Wirksamwerden einer solchen Versetzung endet eine allfällige Schulleitungsfunktion. Auf die zur Koordination des Fachbereiches Inklusiv- und Sonderpädagogik an die Bildungsdirektion versetzte Vertragslehrperson ist Abs. 5 nicht anzuwenden. Eine Heranziehung zu einer bis zu dreiwöchigen Vorbereitungszeit außerhalb des Unterrichtsjahres ist jedoch zulässig.
 (5) Die Vertragslehrperson unterliegt für die Dauer einer Verwendung gemäß Abs. 3, soweit sie nicht in der Ausübung des Lehramtes besteht, den für die Bediensteten dieser Dienststelle geltenden Bestimmungen über die dienstliche Tätigkeit, die Pflichten, die Feiertagsruhe und den Urlaub.
 
 ## § 41a
@@ -1395,14 +1396,33 @@ an Dienstleistung entfallen.
 § 43. Vertragslehrpersonen führen die Verwendungsbezeichnung Professorin oder Professor.
 
 ## § 43a
-<!-- {"label":"§ 43a","id":"NOR40172504","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 43a","id":"NOR40197768","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Leitende Funktionen**
-§ 43a. (1) Leitende Funktionen an Bundesschulen sind die Schulleitung im Sinne des Abs. 2 erster Satz, die Abteilungsvorstehung und die Fachvorstehung.
+§ 43a. (1) Leitende Funktionen sind die
+- 1. einer Schulcluster-Leitung,
+- 2. einer Schulleitung im Sinne des Abs. 2 erster Satz an Schulen, die nicht zu einem Schulcluster zusammengefasst sind,
+- 3. einer Abteilungsvorstehung und Fachvorstehung.
 (2) Wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte in Vollbeschäftigungsäquivalenten (§ 40a Abs. 17 vorletzter Satz) mindestens zehn beträgt, ist eine Schulleitung einzurichten. Mit der Ausübung der Schulleitung in den übrigen Fällen hat die Personalstelle eine geeignete Lehrkraft zu betrauen (§ 40a Abs. 17).
 (3) Auf die Ausschreibung von Planstellen für leitende Funktionen sind die §§ 207 bis 207g und 207m BDG 1979 sinngemäß anzuwenden.
 (4) Wird eine Vertragslehrperson im Sinne dieses Abschnittes für die Schulleitung (Abs. 2 erster Satz) ausgewählt und bestellt, sind auf sie die §§ 44, 44a und 46b anzuwenden. Wird ein Lehrer im Sinne des § 2 Z 4 GehG für die Schulleitung (Abs. 2 erster Satz) ausgewählt und ernannt, sind auf ihn die Bestimmungen über die Besetzung von Planstellen für leitende Funktionen (7. Abschnitt 5. Unterabschnitt des Besonderen Teiles des BDG 1979) sowie § 3 BLVG und § 57 GehG anzuwenden. Wird eine Vertragslehrperson im Sinne des § 90 für die Schulleitung (Abs. 2 erster Satz) ausgewählt und bestellt, sind auf sie § 90a sowie § 3 BLVG und § 90e Abs. 2 anzuwenden.
 (5) Wird eine Vertragslehrperson im Sinne dieses Abschnittes mit der Schulleitung (Abs. 2 zweiter Satz) betraut, sind auf sie § 40a Abs. 11 und gegebenenfalls § 46a Abs. 4 anzuwenden. Wird ein Lehrer im Sinne des § 2 Z 4 GehG mit der Schulleitung (Abs. 2 zweiter Satz) betraut, ist auf ihn § 3 BLVG und § 59 GehG anzuwenden. Wird eine Vertragslehrperson im Sinne des § 90 mit der Schulleitung (Abs. 2 zweiter Satz) betraut, sind auf sie § 3 BLVG und § 90e Abs. 2 anzuwenden.
+
+## § 43b
+<!-- {"label":"§ 43b","id":"NOR40197781","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+**Schulcluster und Schulcluster-Leitung**
+§ 43b. (1) Mit dem Zeitpunkt der Errichtung des Schulclusters endet an den Schulen im Schulcluster (§ 207n BDG 1979) die Funktion Schulleitung; diese Funktion ist nicht nachzubesetzen; § 207i Abs. 2 und 3 BDG 1979 ist sinngemäß anzuwenden; weiters enden Betrauungen mit der Schulleitung und Betrauungen gemäß § 43a Abs. 2 zweiter Satz. Für das erste Schuljahr ab dem Zeitpunkt der Errichtung des Schulclusters ist jeweils die bisherige Vertragslehrperson in der Funktion Schulleitung mit der Funktion Bereichsleitung betraut. Für die Schule, an welcher die Schulcluster-Leitung eingerichtet ist, ist keine Bereichsleitung vorzusehen.
+(2) Wird eine Vertragslehrperson zur Schulcluster-Leiterin oder zum Schulcluster-Leiter bestellt, sind auf sie, soweit in den nachstehenden Absätzen nicht anderes bestimmt ist, die Bestimmungen über die Schulleitung anzuwenden. Die Zuordnungsvoraussetzungen gelten durch die Erfüllung der Voraussetzungen für eine Verwendung an einer der Schulen im Schulcluster als erfüllt.
+(3) Für die Auswahl für die Funktion Schulcluster-Leitung kommen nur Bewerberinnen und Bewerber in Betracht, die entweder am Schulmanagementkurs – Berufsbegleitender Weiterbildungslehrgang erfolgreich teilgenommen haben oder den Hochschullehrgang „Schulen professionell führen“ erfolgreich absolviert haben.
+(4) Sofern einem Schulcluster überwiegend Schulen gemäß dem Minderheiten-Schulgesetz für Kärnten, BGBl. Nr. 101/1959, oder dem Minderheiten-Schulgesetz für das Burgenland, BGBl. Nr. 641/1994, angehören, kommen nur Bewerberinnen und Bewerber in Betracht, die die Befähigung zur Erteilung des Unterrichts in der entsprechenden Minderheitensprache aufweisen. In den übrigen Fällen müssen Bewerberinnen und Bewerber Kenntnisse in der Minderheitensprache nach zumindest dem Referenzniveau B 1 des Gemeinsamen Europäischen Referenzrahmens für Sprachen entsprechend der Empfehlung des Ministerkomitees des Europarates an die Mitgliedsstaaten Nr. R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen - GER nachweisen.
+(5) Der Schulcluster-Leitung obliegt die Leitung des Schulclusters in pädagogischer, in rechtlich-organisatorisch-administrativer, in personeller und in wirtschaftlicher Hinsicht sowie die Vertretung der im Schulcluster zusammengefassten Schulen nach außen. Die Schulcluster-Leitung hat alle ihr aus dem Schul- und Dienstrecht zukommenden Aufgaben und die sonstigen sich aus der Leitungsfunktion ergebenden Aufgaben umsichtig und sorgfältig wahrzunehmen. Sie hat die Besetzung der Schulcluster-Administration und der Bereichsleitungen in geeigneter Weise schulclusterintern bekannt zu machen. Die Bekanntmachung hat insbesondere die für die zu besetzende Funktion vorgesehenen Aufgaben sowie die Bewerbungsfrist zu enthalten.
+(6) Die Vertragslehrperson in der Funktion Schulcluster-Leitung führt die Verwendungsbezeichnung „Schulcluster-Leiterin“ oder „Schulcluster-Leiter“.
+(7) Die Bereichsleitung beinhaltet die im § 55d des Schulunterrichtsgesetzes – SchUG, BGBl. Nr. 476/1986, umschriebenen Aufgaben; bei den Aufgaben gemäß § 55d Z 3 SchUG kommt ihr Vorgesetztenfunktion gegenüber den Lehrpersonen an der Schule zu. Die Schulcluster-Administration beinhaltet die verwaltungsmäßige Unterstützung der Schulcluster-Leitung (entsprechend § 56 Abs. 7 SchUG). Die Schulcluster-Leitung hat im Rahmen der Lehrfächerverteilung die Zuweisungen gemäß § 207n Abs. 4, 5 und 8 BDG 1979 vorzunehmen.
+(8) Lehrpersonen im Anwendungsbereich des § 40a Abs. 18c haben die Schulcluster-Leitung in ihrem gesamten Aufgabenbereich zu unterstützen, soweit die Einrechnung gemäß § 40a Abs. 18c das Ausmaß der Einrechnung aus anderen Funktionen übersteigt.
+(9) Die Unterrichtsverpflichtung der Vertragslehrperson in der Funktion Schulcluster-Leitung vermindert sich nach Maßgabe der Zuweisung gemäß § 207n Abs. 5 Z 1 BDG 1979, wobei jeder Werteinheit 1,1 Wochenstunden im Sinne des § 40a Abs. 3 zweiter Satz und 0,1 Wochenstunden im Sinne des § 40a Abs. 3 dritter Satz entsprechen.
+(10) Dienststelle ist der Schulcluster. Im reisegebührenrechtlichen Sinn gilt jedoch jene Schule als Dienststelle, an der die Lehrperson überwiegend verwendet wird. Für das aktive und passive Wahlrecht zum zuständigen Fachausschuss sowie zum zuständigen Zentralausschuss gelten die Schulen als Dienststellen, an welchen die Lehrperson verwendet wird.
+(11) Bei einem aus Bundes- und Pflichtschulen bestehenden Schulcluster ist § 207q BDG 1979 sinngemäß anzuwenden.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40160604","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -1415,7 +1435,7 @@ an Dienstleistung entfallen.
 (5) Abweichend von Abs. 2 dürfen bis zum Schuljahr 2029/2030 auch Vertragslehrpersonen als Schulleiterin und als Schulleiter bestellt werden, die einen einschlägigen Lehrgang im Umfang von 30 ECTS absolviert haben.
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40160605","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 44a","id":"NOR40197770","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Pflichten und Rechte der Schulleitung**
 § 44a. (1) Der Schulleiterin oder dem Schulleiter obliegt die Leitung der Schule (Schulmanagement) in pädagogischer Hinsicht, in rechtlich-organisatorisch-administrativer Hinsicht, in personeller und in wirtschaftlicher Hinsicht sowie die Vertretung der Schule nach außen. Die Vertragslehrperson in der Funktion Schulleitung hat alle ihr aus dem Schul- und Dienstrecht zukommenden Aufgaben und die sonstigen sich aus der Leitungsfunktion ergebenden Aufgaben umsichtig und sorgfältig wahrzunehmen.
@@ -1423,6 +1443,8 @@ an Dienstleistung entfallen.
 (3) Die Vertragslehrperson in der Funktion Schulleitung ist von der Unterrichtsverpflichtung befreit.
 (4) Die Vertragslehrperson in der Funktion Schulleitung führt die Verwendungsbezeichnung „Direktorin“ oder „Direktor“.
 (5) Die Vertragslehrperson in der Funktion Schulleitung hat bezüglich der an der Schule zu besetzenden Stellen das Recht, zu den Bewerbungen Stellung zu nehmen und der Personalstelle Vorschläge zu übermitteln.
+(6) Die Schulleitung (Schulcluster-Leitung) hat mit jeder Lehrperson regelmäßig einzeln oder in Kleingruppen Gespräche zur Planung der individuellen Fort- und Weiterbildung für die kommenden drei Schuljahre zu führen. Die Ergebnisse dieser Gespräche sind schriftlich zusammenzufassen und von der Schulleitung (Schulcluster-Leitung) sowie der Lehrperson zu unterfertigen. Eine Ausfertigung dieser Zusammenfassung verbleibt bei der Lehrperson.
+(7) Die Führung der Fort- und Weiterbildungsplanungsgespräche darf einer Abteilungsvorstehung oder einer Fachvorstehung bezüglich der diesen unterstehenden Lehrpersonen ganz oder zum Teil übertragen werden. Eine Ausfertigung der Zusammenfassungen ist der Schulleitung (Schulcluster-Leitung) zu übermitteln.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40160606","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -1465,7 +1487,7 @@ an Dienstleistung entfallen.
 (2) Die Inhaberin oder der Inhaber der Leitungsfunktion hat für ihre oder seine Vertretung eine Diensteinteilung dahingehend zu treffen, dass während ihrer oder seiner Abwesenheit eine dauernde Vertretung sicher gestellt ist.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40206298","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 46","id":"NOR40206299","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Entgelt**
 § 46. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
@@ -1492,7 +1514,7 @@ an Dienstleistung entfallen.
 (6) Während der Dauer einer Ausbildungsphase gemäß § 40 Abs. 2 Z 2 lit. c gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40199954","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 46a","id":"NOR40199819","since":"2018-09-01","amended_by":"BGBl. I Nr. 167/2017"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 46a. (1) Einer Vertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
@@ -1518,7 +1540,7 @@ an Dienstleistung entfallen.
 (12) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 bis 4 und gemäß Abs. 10 und 11 ist § 21 Abs. 1 nicht anzuwenden.
 
 ## § 46b
-<!-- {"label":"§ 46b","id":"NOR40199956","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 46b","id":"NOR40199955","since":"2018-09-01","amended_by":"BGBl. I Nr. 167/2017"} -->
 
 **Dienstzulage für Schulleitung**
 § 46b. (1) Vertragslehrpersonen, die zur Schulleiterin oder zum Schulleiter bestellt oder mit der Schulleitungsfunktion provisorisch betraut sind (§ 43a Abs. 2 erster Satz), gebührt eine Dienstzulage.
@@ -1601,14 +1623,15 @@ an Dienstleistung entfallen.
 - 2. der Zuschlag gemäß Abs. 8 26,2 € beträgt.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40160619","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 48","id":"NOR40197774","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Kündigung**
 § 48. Ein Grund, der den Dienstgeber zur Kündigung berechtigt, liegt auch vor, wenn die Vertragslehrperson aus Gründen, die sie zu vertreten hat oder die in ihrer Person gelegen sind,
 - 1. das in § 38 Abs. 2 Z 2 vorgeschriebene Masterstudium nicht innerhalb von fünf Jahren ab dem Zeitpunkt der erstmaligen Anstellung erfolgreich absolviert hat,
 - 2. das in § 38 Abs. 2 Z 2 vorgeschriebene Masterstudium in den Fällen des § 40 Abs. 2 Z 2 lit. c nicht innerhalb von fünf Jahren ab der Beendigung der Ausbildungsphase erfolgreich absolviert hat,
-- 3. die ergänzende Lehramtsausbildung (§ 38 Abs. 3 Z 3) entgegen der gemäß § 38 Abs. 4 übernommenen Verpflichtung nicht innerhalb von fünf Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat oder
-- 4. das in § 40 Abs. 2 Z 2 lit. b oder c vorgeschriebene Studium nicht innerhalb von fünf Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat.
+- 3. die ergänzende pädagogisch-didaktische Ausbildung (§ 38 Abs. 3 Z 3) entgegen der gemäß § 38 Abs. 4 übernommenen Verpflichtung nicht innerhalb von fünf Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat,
+- 4. das in § 38 Abs. 3a Z 3 vorgeschriebene Masterstudium nicht innerhalb von fünf Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat oder
+- 5. das in § 40 Abs. 2 Z 2 lit. b oder c vorgeschriebene Studium nicht innerhalb von fünf Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat.
 Auf die Fünfjahresfrist ist § 32 Abs. 3 sinngemäß anzuwenden.
 
 ## § 48a
@@ -3262,7 +3285,7 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 (6) § 20c ist auf Vertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf. Weiters steht im Rahmen des Anwendungsbereiches des § 213 Abs. 7 BDG 1979 hinsichtlich der Heranziehung der Lehrperson zu einer wöchentlichen Supplierstunde und der anteiligen Supplierverpflichtung (gemäß § 61 Abs. 8 GehG) § 20c Abs. 3 nicht entgegen.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR40197776","since":"2018-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 90a","id":"NOR40197784","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Ausschreibung und Besetzung freier Planstellen für Vertragslehrer**
 § 90a. (1) Der Besetzung einer freien Planstelle (einschließlich Leiterstellen) eines Vertragslehrers des Entlohnungsschemas I L oder II L hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren sind die §§ 203 bis 203f, 203h und die §§ 207 bis 207m BDG 1979 nach Maßgabe der folgenden Absätze sinngemäß anzuwenden.
@@ -3544,7 +3567,7 @@ des Gehaltsgesetzes 1956.
 (8) Die Bestimmungen des § 24a sind mit der Abweichung anzuwenden, daß die Dienstbefreiung als Dienstverhinderung im Sinne des § 91a Abs. 2 bis 6 gilt.
 
 ## § 91b
-<!-- {"label":"§ 91b","id":"NOR40185724","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 91b","id":"NOR40197778","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Verwendungsbezeichnung**
 § 91b. (1) Für Vertragslehrpersonen sind folgende Verwendungsbezeichnungen vorgesehen:
@@ -3552,10 +3575,11 @@ des Gehaltsgesetzes 1956.
 - 2. in den Entlohnungsgruppen l 2 und l 3 je nach Verwendung „Berufsschullehrerin“ oder „Berufsschullehrer“, „Erzieherin“ oder „Erzieher“, „Fachlehrerin“ oder „Fachlehrer“, „Kindergärtnerin“ oder „Kindergärtner“, „Sonderkindergärtnerin“ oder „Sonderkindergärtner“, „Sonderschullehrerin“ oder „Sonderschullehrer“ oder „Praxisschullehrerin“ oder „Praxisschullehrer“.
 Abweichend davon sind für Vertragslehrpersonen der Entlohnungsgruppen l 2a ab Erreichen eines Besoldungsdienstalters von 15 Jahren und sechs Monaten, für Vertragslehrpersonen der Entlohnungsgruppe l 2b 1 ab Erreichen eines Besoldungsdienstalters von 16 Jahren und sechs Monaten und für Vertragslehrpersonen der Entlohnungsgruppe l 3 ab Erreichen eines Besoldungsdienstalters von 17 Jahren je nach Verwendung die Verwendungsbezeichnungen „Berufsschuloberlehrerin“ oder „Berufsschuloberlehrer“, „Obererzieherin“ oder „Obererzieher“, „Fachoberlehrerin“ oder „Fachoberlehrer“, „Oberkindergärtnerin“ oder „Oberkindergärtner“, „Obersonderkindergärtnerin“ oder „Obersonderkindergärtner“, „Sonderschuloberlehrerin“ oder „Sonderschuloberlehrer“ oder „Praxisschuloberlehrerin“ oder „Praxisschuloberlehrer“ vorgesehen.
 (2) Abweichend von Abs. 1 sind folgende Verwendungsbezeichnungen vorgesehen:
-- 1. für die Leiterin oder den Leiter einer Schule oder eines Bundeskonvikts „Direktorin“ oder „Direktor“,
-- 2. für die Vorständin oder den Vorstand einer Abteilung einer Lehranstalt im Sinne schulrechtlicher Vorschriften „Abteilungsvorständin“ oder „Abteilungsvorstand“,
-- 3. für die Fachvorständin oder den Fachvorstand im Sinne schulrechtlicher Vorschriften „Fachvorständin“ oder „Fachvorstand“,
-- 4. für die Erziehungsleiterin oder den Erziehungsleiter an einer Internatsschule des Bundes „Erziehungsleiterin“ oder „Erziehungsleiter“.
+- 1. für die Leiterin oder den Leiter eines Schulclusters die Verwendungsbezeichnung Schulcluster-Leiterin oder Schulcluster-Leiter,
+- 2. für die Leiterin oder den Leiter einer Schule oder eines Bundeskonvikts „Direktorin“ oder „Direktor“,
+- 3. für die Vorständin oder den Vorstand einer Abteilung einer Lehranstalt im Sinne schulrechtlicher Vorschriften „Abteilungsvorständin“ oder „Abteilungsvorstand“,
+- 4. für die Fachvorständin oder den Fachvorstand im Sinne schulrechtlicher Vorschriften „Fachvorständin“ oder „Fachvorstand“,
+- 5. für die Erziehungsleiterin oder den Erziehungsleiter an einer Internatsschule des Bundes „Erziehungsleiterin“ oder „Erziehungsleiter“.
 
 ## § 91c
 <!-- {"label":"§ 91c","id":"NOR40185725","since":"2015-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
