@@ -56,8 +56,13 @@ language_status: "official"
 (12) Im Rahmen der Zuweisung zur Mitverwendung an einer (privaten) Pädagogischen Hochschule außerhalb der Praxisschule, an einem privaten Studiengang, Hochschullehrgang oder Lehrgang ist für 32 Lehrveranstaltungsstunden, die an der Pädagogischen Hochschule im Zeitraum 1. September bis 31. August des Folgejahres zu erbringen sind, eine Wochenstunde der Lehrverpflichtungsgruppe I für das jeweilige Schuljahr auf die Erfüllung der Lehrverpflichtung anzurechnen. Aus Anlass der Abhaltung und des Unterbleibens der Abhaltung solcher Lehrveranstaltungsstunden ist § 61 Abs. 5 und 8 GehG nicht anzuwenden.
 (13) Soweit im Rahmen der Zuweisung zur Mitverwendung an einer Pädagogischen Hochschule aus besonderen Gründen die Wahrnehmung von Aufgaben gemäß § 200d Abs. 2 Z 2 bis 6 BDG 1979 oder § 48g Abs. 2 Z 2 bis 6 VBG vorgesehen ist, sind je Werteinheit 80 Arbeitsstunden für die Diensteinteilung zu berücksichtigen.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40197104","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+§ 2a. Das Ausmaß der Lehrverpflichtung der Schulcluster-Leitung vermindert sich nach Maßgabe der Zuweisung gemäß § 207n Abs. 5 Z 1 BDG 1979.
+
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40205865","since":"2016-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40205872","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 § 3. (1) Das Ausmaß der Lehrverpflichtung der Leiter der unter § 1 Abs. 1 fallenden Schulen und der Leiter der Bundeskonvikte vermindert sich je nach der Zuweisung dieser Schulen und Bundeskonvikte zu den Dienstzulagengruppen im Sinne des § 57 des Gehaltsgesetzes 1956, BGBl. Nr. 54. Das Ausmaß der Verminderung der Lehrverpflichtung des Leiters beträgt bei Zuweisung der Schule zur
 - a) Dienstzulagengruppe V 8 Wochenstunden,
@@ -151,7 +156,7 @@ werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreff
 (Anm.: Abs. 8 und 9 aufgehoben durch BGBl. I Nr. 61/1997)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40205970","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40205873","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Einrechnung von Nebenleistungen**
 § 9. (1) Die Tätigkeit des Lehrers, der mit der verwaltungsmäßigen Unterstützung des Direktors betraut ist, wird als eine halbe Wochenstunde der Lehrverpflichtungsgruppe III je Klasse der Schule in die Lehrverpflichtung eingerechnet.
