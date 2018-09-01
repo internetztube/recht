@@ -119,9 +119,9 @@ language_status: "official"
 (2) Die Anmeldungen nach Abs. 1 und der allfällige Widerruf der Anmeldung sind beim Schulleiter vorzubringen und können schriftlich oder mündlich protokollarisch erfolgen; sie sind von bundesrechtlich geregelten Gebühren und Abgaben frei.
 
 ## Art. 3 § 14
-<!-- {"label":"Art. 3 § 14","id":"NOR12118256","since":"1959-04-15"} -->
+<!-- {"label":"Art. 3 § 14","id":"NOR40196882","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-§ 14. (1) Auf die im § 12 angeführten Schulen (Klassen, Abteilungen) finden hinsichtlich der Schulorganisation und der Führung des Unterrichtes die für die österreichischen Volks- und Hauptschulen allgemein geltenden Vorschriften mit den in den folgenden Bestimmungen dieses Artikels angeführten Abweichungen Anwendung.
+§ 14. (1) (Verfassungsbestimmung) Auf die im § 12 angeführten Schulen (Klassen, Abteilungen) finden hinsichtlich der Schulorganisation und der Führung des Unterrichtes die für die österreichischen Volks- und Hauptschulen allgemein geltenden Vorschriften mit den in den folgenden Bestimmungen dieses Artikels angeführten Abweichungen Anwendung.
 (2) Hinsichtlich der Schulpflicht der Kinder, welche die im § 12 angeführten Schulen besuchen, gelten die in Österreich allgemein geltenden Vorschriften über die Schulpflicht.
 
 ## Art. 3 § 15
