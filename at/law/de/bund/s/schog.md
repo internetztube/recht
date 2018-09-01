@@ -227,14 +227,11 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 § 8e. (1) Schülerinnen und Schülern von allgemein bildenden Pflichtschulen (Praxisschulen) sowie von mittleren und höheren Schulen, die gemäß § 4 Abs. 2 lit. a oder Abs. 5 des Schulunterrichtsgesetzes wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schülerinnen oder Schüler aufgenommen wurden, sind in den Schuljahren 2016/17, 2017/18 und 2018/19 in Sprachstartgruppen und Sprachförderkursen jene Sprachkenntnisse zu vermitteln, die sie befähigen, dem Unterricht der betreffenden Schulstufe zu folgen.
 (2) In den Sprachstartgruppen ist im Ausmaß von elf Wochenstunden an Stelle von für die jeweilige Schulart vorgesehenen Pflichtgegenständen nach dem im betreffenden Lehrplan verordneten Pflichtgegenstand Deutsch (gegebenenfalls mit den Schwerpunkten oder Lehrplan-Zusätzen „für Schülerinnen und Schüler mit nichtdeutscher Muttersprache“ oder „Deutsch als Zweitsprache“) zu unterrichten. Sprachstartgruppen können in geblockter Form sowie klassen-, schulstufen-, schul- oder schulartübergreifend geführt werden. Sprachstartgruppen können vorzeitig beendet und die Schülerinnen und Schüler darauf aufbauend in Sprachförderkurse übergeführt werden.
 (3) In den Sprachförderkursen, die an Stelle von oder aufbauend auf Sprachstartgruppen geführt werden können, ist im Ausmaß von elf Wochenstunden integrativ im Unterricht von Pflichtgegenständen nach dem im betreffenden Lehrplan verordneten Pflichtgegenstand Deutsch (gegebenenfalls mit den Schwerpunkten oder Lehrplan-Zusätzen „für Schülerinnen und Schüler mit nichtdeutscher Muttersprache“ oder „Deutsch als Zweitsprache“) zu unterrichten.
-(4) Sprachstartgruppen und Sprachförderkurse dauern ein oder höchstens zwei Unterrichtsjahre und können nach Erreichen der erforderlichen Sprachkompetenz durch die Schülerin oder den Schüler auch nach kürzerer Dauer beendet werden. Bei der Durchführung von Sprachstartgruppen und Sprachförderkursen sind im Sinne der Qualitätssicherung und -entwicklung verpflichtend Diagnose- und Förderinstrumente einzusetzen.
-(4a) Abs. 1 bis 4 gelten für die Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich mit der Maßgabe, dass Sprachstartgruppen und Sprachförderkurse
-- 1. auch für Schülerinnen und Schüler, die als ordentliche oder gemäß § 4 Abs. 5 des Schulunterrichtsgesetzes als außerordentliche Schülerinnen und Schüler aufgenommen wurden, eingerichtet werden können und
+(4) Sprachstartgruppen und Sprachförderkurse sind jedenfalls ab einer Schülerzahl von acht Schülern einzurichten; sie dauern ein oder höchstens zwei Unterrichtsjahre und können nach Erreichen der erforderlichen Sprachkompetenz durch die Schülerin oder den Schüler auch nach kürzerer Dauer beendet werden. Bei der Durchführung von Sprachstartgruppen und Sprachförderkursen sind im Sinne der Qualitätssicherung und -entwicklung verpflichtend Diagnose- und Förderinstrumente einzusetzen.
+(5) Abs. 1 bis 4 gelten für Berufsschulen mit der Maßgabe, dass
+- 1. Sprachstartgruppen und Sprachförderkurse auch für Schülerinnen und Schüler, die als ordentliche oder gemäß § 4 Abs. 5 des Schulunterrichtsgesetzes als außerordentliche Schülerinnen und Schüler aufgenommen wurden, eingerichtet werden können und
 - 2. das Ausmaß höchstens vier Wochenstunden umfasst.
-(5) (Grundsatzbestimmung) An öffentlichen allgemein bildenden Pflichtschulen (ausgenommen Sonderschulen), die keine Praxisschulen gemäß § 33a sind, können in den Schuljahren 2016/17, 2017/18 und 2018/19 (auch klassen-, schulstufen-, schul- oder schulartübergreifend geführte) Sprachstartgruppen im Sinne der Abs. 1 und 2 und integrativ geführte Sprachförderkurse im Sinne der Abs. 1 und 3 jedenfalls ab einer Schülerzahl von acht Schülerinnen und Schülern eingerichtet werden. Sie dauern jeweils höchstens zwei Unterrichtsjahre. Über die Einrichtung von Sprachstartgruppen und Sprachförderkursen entscheidet die nach dem Ausführungsgesetz zuständige Behörde. Es sind die erforderlichen Lehrerinnen und Lehrer zu bestellen sowie Diagnose- und Förderinstrumente einzusetzen.
-(6) (Grundsatzbestimmung) Für Berufsschulen (ausgenommen der Berufsschule für Uhrmacher in Karlstein in Niederösterreich) gilt Abs. 5 mit der Maßgabe, dass Sprachstartgruppen und Sprachförderkurse
-- 1. auch für Schülerinnen und Schüler, die als ordentliche oder gemäß § 4 Abs. 5 des Schulunterrichtsgesetzes als außerordentliche Schülerinnen und Schüler aufgenommen wurden, eingerichtet werden können und
-- 2. das Ausmaß an lehrgangs- oder saisonmäßig geführten Berufsschulen höchstens vier Wochenstunden und an ganzjährig geführten Berufsschulen höchstens zwei Wochenstunden umfasst.
+(6) Abs. 1 bis 4 gelten für als Sonderform für Berufstätige geführte Schulen, Kollegs und Vorbereitungslehrgänge mit der Maßgabe, dass Sprachstartgruppen und Sprachförderkurse für Studierende eingerichtet werden können, die dem Unterricht wegen mangelnder Kenntnis der Unterrichtssprache nicht oder nur unzureichend folgen können.
 
 ## § 8f
 <!-- {"label":"§ 8f","id":"NOR40197661","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -271,7 +268,14 @@ Diese Schulcluster sind als „Schulcluster“ mit einem auf die Region, auf die
 ## § 8h
 <!-- {"label":"§ 8h","id":"NOR40203727","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
-§ 8h. (Anm.: Abs. 1 bis 5 treten mit 1.9.2018 in Kraft)
+**Deutschförderklassen und Deutschförderkurse**
+§ 8h. (1) Schülerinnen und Schülern von allgemein bildenden Pflichtschulen sowie von mittleren und höheren Schulen, die gemäß § 4 Abs. 2 lit. a oder Abs. 5 des Schulunterrichtsgesetzes wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schülerinnen oder Schüler aufgenommen wurden, sind nach Maßgabe der Testergebnisse gemäß den §§ 4 Abs. 2a und 18 Abs. 14 des Schulunterrichtsgesetzes in Deutschförderklassen und Deutschförderkursen jene Sprachkenntnisse zu vermitteln, die sie befähigen, dem Unterricht der betreffenden Schulstufe zu folgen.
+(2) Deutschförderklassen sind vom Schulleiter oder von der Schulleiterin jedenfalls ab einer Schülerzahl von acht Schülerinnen und Schülern (auch klassen-, schulstufen- oder schulartübergreifend) einzurichten, bei denen die Feststellung der Kenntnisse der Unterrichtssprache gemäß den §§ 4 Abs. 2a oder 18 Abs. 14 des Schulunterrichtsgesetzes ergeben hat, dass sie weder als ordentliche Schüler aufgenommen werden können noch über jene Kenntnisse verfügen, die eine besondere Förderung in Deutschförderkursen erlauben. Sie dauern ein Semester und sind so oft, längstens jedoch vier Mal, zu besuchen, bis auf Grund der Testergebnisse gemäß § 18 Abs. 14 des Schulunterrichtsgesetzes eine Sprachförderung in Deutschförderkursen erfolgen kann oder der Unterricht ohne besondere Sprachförderung besucht werden kann. Bei einer zu geringen Schülerzahl sind die betreffenden Schülerinnen und Schüler in der jeweiligen Klasse grundsätzlich integrativ nach dem Deutschförderplan, sechs Wochenstunden jedoch parallel zum Unterricht in der Klasse zu unterrichten.
+(3) Deutschförderkurse sind vom Schulleiter oder von der Schulleiterin jedenfalls ab einer Schülerzahl von acht Schülerinnen und Schülern (auch klassen-, schulstufen- oder schulartübergreifend) einzurichten, bei denen die Feststellung der Kenntnisse der Unterrichtssprache gemäß den §§ 4 Abs. 2a oder 18 Abs. 14 des Schulunterrichtsgesetzes ergeben hat, dass sie zwar nicht als ordentliche Schüler aufgenommen werden können, aber keine besondere Förderung in Deutschförderklassen benötigen. Sie dauern ein oder höchstens zwei Unterrichtsjahre und können nach Erreichen der erforderlichen Sprachkompetenz durch die Schülerin oder den Schüler auch nach kürzerer Dauer beendet werden. In Deutschförderkursen ist im Ausmaß von sechs Wochenstunden parallel zum Unterricht von Pflichtgegenständen nach dem im betreffenden Lehrplan verordneten Pflichtgegenstand Deutsch (gegebenenfalls mit den Schwerpunkten oder Lehrplan-Zusätzen „für Schülerinnen und Schüler mit nichtdeutscher Muttersprache“ oder „Deutsch als Zweitsprache“) zu unterrichten. Bei einer zu geringen Schülerzahl sind die betreffenden Schülerinnen und Schüler in der jeweiligen Klasse integrativ zu unterrichten.
+(4) Bei der Durchführung von Deutschförderklassen und Deutschförderkursen sind im Sinne der Qualitätssicherung und -entwicklung verpflichtend Diagnoseinstrumente einzusetzen, auf deren Grundlage individuelle Förderpläne zu erstellen sind. Der Einsatz von Förderinstrumenten und das Erreichen der Förderziele sind zu dokumentieren.
+(5) Abs. 1, 3 und 4 gelten für Berufsschulen mit der Maßgabe, dass
+- 1. Deutschförderkurse auch für Schülerinnen und Schüler, die als ordentliche oder gemäß § 4 Abs. 5 des Schulunterrichtsgesetzes als außerordentliche Schülerinnen und Schüler aufgenommen wurden, eingerichtet werden können und
+- 2. das Ausmaß der Deutschförderkurse höchstens vier Wochenstunden umfasst.
 (6) (Grundsatzbestimmung) Die Abs. 1 bis 3 und 5 gelten hinsichtlich der Regelungen der äußeren Organisation an öffentlichen Pflichtschulen (ausgenommen Praxisschulen und die in Art. V Z 1 und 2 der 5. SchOG-Novelle, BGBl. Nr. 323/1975, genannten öffentlichen Schulen) als Grundsatzbestimmungen.
 
 ## § 9
@@ -352,9 +356,7 @@ zu führen.
 <!-- {"label":"§ 14","id":"NOR40197664","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Klassenschülerzahl**
-§ 14. (Grundsatzbestimmung) (1) Die Zahl der Schüler in einer Volksschulklasse – ausgenommen die Vorschulklasse – hat 25 als Richtwert zu betragen und darf 10 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten oder der höheren Schulorganisation) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters und des Landesschulrates zu entscheiden. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Kinder mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
-(2) Die Zahl der Schüler in einer Vorschulklasse darf 10 nicht unterschreiten und 20 nicht überschreiten.
-(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 323/1993)
+§ 14. Die Zahl der Schülerinnen und Schüler in einer Volksschulklasse ist vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40197618","since":"2017-09-16"} -->
@@ -492,7 +494,7 @@ Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörun
 <!-- {"label":"§ 21h","id":"NOR40197669","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Klassenschülerzahl**
-§ 21h. (Grundsatzbestimmung) Die Klassenschülerzahl an der Neuen Mittelschule hat 25 als Richtwert zu betragen und soll 20 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters und des Landesschulrates zu entscheiden. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Schüler mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
+§ 21h. Die Zahl der Schülerinnen und Schüler in einer Klasse einer Neuen Mittelschule ist vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40197633","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -550,12 +552,8 @@ Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40197670","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-**§ 27. Klassenschülerzahl**
-(Grundsatzbestimmung) (1) Die Zahl der Schüler in einer Klasse in einer Sonderschule für blinde Kinder, einer Sonderschule für Gehörlose und einer Sonderschule für Kinder mit erhöhtem Förderbedarf darf 8, die Zahl der Schüler in einer Klasse einer Sonderschule für sehbehinderte Kinder, einer Sonderschule für schwerhörige Kinder und einer Heilstättenschule darf 10 und die Zahl der Schüler in einer Klasse einer sonstigen Sonderschule darf 13 nicht übersteigen.
-(2) Die Schülerzahl in Klassen für mehrfach behinderte Kinder richtet sich je nach den vorliegenden Behinderungen der Schüler nach Abs. 1 mit der Maßgabe, daß sie jedenfalls 10 nicht übersteigen darf.
-(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 323/1993)
-(4) Die Zahl der Schüler in einer Vorschulklasse darf 8, in einer Vorschulklasse an einer Sonderschule für blinde Kinder und an einer Sonderschule für Gehörlose jedoch 6 nicht unterschreiten und die Zahl gemäß Abs. 1 nicht übersteigen.
-(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 323/1993)
+**Klassenschülerzahl**
+§ 27. Die Zahl der Schülerinnen und Schüler in einer Klasse einer Sonderschule ist vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40197639","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -609,8 +607,8 @@ Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörun
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40197672","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-**§ 33. (Grundsatzbestimmung) Klassenschülerzahl**
-Die Klassenschülerzahl an der Polytechnischen Schule hat 25 als Richtwert zu betragen und soll 20 nicht unterschreiten. Sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters und des Landesschulrates zu entscheiden. Für Polytechnische Schulen, die einer Sonderschule angeschlossen sind, gelten die im § 27 genannten Klassenschülerzahlen entsprechend der Behinderungsart. Die Ausführungsgesetzgebung hat zu bestimmen, unter welchen Voraussetzungen und in welchem Ausmaß die Klassenschülerhöchstzahl für Klassen, in denen sich Schüler mit sonderpädagogischem Förderbedarf befinden, niedriger als der Richtwert ist. Dabei ist auf die Anzahl der Schüler mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung sowie das Ausmaß des zusätzlichen Lehrereinsatzes Rücksicht zu nehmen.
+**Klassenschülerzahl**
+§ 33. Die Zahl der Schülerinnen und Schüler in einer Klasse einer Polytechnischen Schule ist vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 33a
 <!-- {"label":"§ 33a","id":"NOR40197644","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -789,10 +787,8 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40197673","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-**§ 51. (Grundsatzbestimmung) Klassenschülerzahl.**
-(1) Die Klassenschülerzahl an der Berufsschule darf 30 nicht übersteigen und soll 20 nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung der Verfachlichung oder zur Aufnahme der Berufsschulpflichtigen) ein Abweichen erforderlich ist, hat darüber die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters und des Landesschulrates zu entscheiden.
-(2) Die Ausführungsgesetzgebung hat zu bestimmen, daß der Unterricht in den sprachlichen und praktischen Unterrichtsgegenständen statt für die gesamte Klasse in Schülergruppen zu erteilen ist. Die Ausführungsgesetzgebung kann ferner weitere Unterrichtsgegenstände bestimmen, in denen der Unterricht statt für die gesamte Klasse in Schülergruppen zu erteilen ist. Hiebei ist auf die Möglichkeit von Angeboten zur Vorbereitung auf die Berufsreifeprüfung (§ 46 Abs. 3) Bedacht zu nehmen.
-(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 323/1993)
+**Klassenschülerzahl**
+§ 51. Die Zahl der Schülerinnen und Schüler in einer Klasse einer Berufsschule ist vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40197652","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -1357,7 +1353,7 @@ Verordnungen auf Grund der in Z 3 bis 6 genannten Bestimmungen können bereits v
 - 3. § 132 samt Überschrift tritt mit 1. September 2013 in Kraft,
 - 4. (Grundsatzbestimmung) § 24 Abs. 1, § 30 Abs. 3 und 3a, § 32 Abs. 1 und § 33 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen eines Jahres zu erlassen und mit 1. September 2012 in Kraft zu setzen,
 - 5. § 6 Abs. 2 tritt hinsichtlich der 10. Schulstufen von zumindest dreijährigen mittleren und höheren Schulen mit 1. September 2017 und hinsichtlich der weiteren Schulstufen dieser Schularten jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend in Kraft,
-- 6. § 8a Abs. 2b, § 43 Abs. 1b, § 57 Abs. 2, § 71 Abs. 2, § 100 Abs. 2 sowie § 108 Abs. 2 treten mit 1. September 2017 in Kraft,
+(Anm.: Z 6 aufgehoben durch Art. 9 Z 52, BGBl. I Nr. 138/2017)
 - 7. § 132a tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 Verordnungen auf Grund der in Z 1, 2, 3, 5 und 6 genannten Bestimmungen können bereits von dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 9/2012 folgenden Tag an erlassen werden, Verordnungen auf Grund der in Z 5 genannten Bestimmung allerdings bis spätestens zum Ablauf des 31. August 2016; sie treten frühestens mit den in Z 1, 2, 3 und 6 genannten Zeitpunkten bzw. mit den in Z 5 genannten Zeitpunkten in Kraft.
 (26) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2012 treten wie folgt in Kraft:
