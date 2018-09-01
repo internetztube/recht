@@ -13,14 +13,14 @@ language_status: "official"
 # Bildungsinvestitionsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40190309","since":"2017-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40202069","since":"2018-09-01","amended_by":"BGBl. I Nr. 26/2018"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Ziel und Zweck**
-§ 1. (1) Ziel ist es, das Angebot der ganztägigen Schulformen für Schülerinnen und Schüler an öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten allgemein bildenden Pflichtschulen in bedarfsgerechter Form weiter auszubauen. Dabei soll ein flächendeckendes Angebot an schulischer Tagesbetreuung auch in verschränkter Form in einem Umkreis von maximal 20 km zum Wohnort zur Verfügung stehen. Weiters sollen an ganztägigen Schulformen auch außerschulische Betreuungsangebote während der Ferienzeiten zur Verfügung stehen. Zu diesem Zweck gewährt der Bund
+§ 1. (1) Ziel ist es, das Angebot der ganztägigen Schulformen für Schülerinnen und Schüler an öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten ganztägigen Schulen mit gesetzlich geregelter Schulartbezeichnung in bedarfsgerechter Form weiter auszubauen. Dabei soll ein flächendeckendes Angebot an schulischer Tagesbetreuung auch in verschränkter Form in einem Umkreis von maximal 20 km zum Wohnort zur Verfügung stehen. Weiters sollen an ganztägigen Schulformen auch außerschulische Betreuungsangebote während der Ferienzeiten zur Verfügung stehen. Zu diesem Zweck gewährt der Bund
 - 1. den gesetzlichen Schulerhaltern öffentlicher Pflichtschulen, die nicht Praxisschulen sind, Zweckzuschüsse und
-- 2. den Schulerhaltern von mit dem Öffentlichkeitsrecht ausgestatteten allgemein bildenden Pflichtschulen Förderungen
+- 2. den Schulerhaltern von mit dem Öffentlichkeitsrecht ausgestatteten ganztägigen Schulen mit gesetzlich geregelter Schulartbezeichnung Förderungen
 zur Verbesserung der schulischen Infrastrukturen und zu Personalkosten im Freizeitbereich ganztägiger Schulformen. Daher sollen 750 Millionen Euro aus der Einmalzahlung insbesondere für den Ausbau von ganztägigen Schul- und Betreuungsangeboten zur Verfügung gestellt werden.
 (2) Der weitere Ausbau des Angebots ganztägiger Schulformen soll
 - 1. den Schülerinnen und Schülern eine qualitätsvolle schulische Betreuung bieten und diese in ihrer leistungsbezogenen und sozialen Entwicklung unterstützen,
@@ -28,7 +28,7 @@ zur Verbesserung der schulischen Infrastrukturen und zu Personalkosten im Freize
 - 3. ein ganzjähriges bedarfsorientiertes Angebot für die Erziehungsberechtigten darstellen und somit zu einer besseren Vereinbarkeit von Familie und Beruf beitragen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40202070","since":"2017-09-01","amended_by":"BGBl. I Nr. 26/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40202076","since":"2018-09-01","amended_by":"BGBl. I Nr. 26/2018"} -->
 
 **2. Abschnitt**
 **Arten von Zweckzuschüssen und Förderungen des Bundes**
@@ -106,12 +106,12 @@ den Schulerhaltern bereitgestellt.
 § 6. Die zuständige Bundesministerin oder der zuständige Bundesminister hat die näheren Vorkehrungen, die bei der Gewährung von Zweckzuschüssen und Förderungen nach diesem Bundesgesetz zu treffen sind, im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen durch Richtlinien festzulegen. Die Richtlinien haben insbesondere die Gestaltung des Formblattes, welches für die Beantragung der Zweckzuschüsse und Förderungen erforderlich ist, sowie die Kriterien des Qualitätscontrollings zu enthalten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40190315","since":"2017-09-01"} -->
+<!-- {"label":"§ 7","id":"NOR40202072","since":"2018-09-01","amended_by":"BGBl. I Nr. 26/2018"} -->
 
 **3. Abschnitt**
 **Mittelbereitstellung**
 **Antrag auf Zuweisung von Zweckzuschüssen und Förderungen**
-§ 7. Die Zuweisung von Zweckzuschüssen und Förderungen des Bundes erfolgt auf Antrag des jeweiligen Schulerhalters. Die Anträge sind hinsichtlich des fixen Anteils an die zuständige Bundesministerin oder den zuständigen Bundesminister und hinsichtlich des flexiblen an die zuständige Landesregierung zu richten und sind bis zum Ende des betreffenden Schuljahres bei der für die äußere Organisation der öffentlichen allgemein bildenden Pflichtschulen sowie für private allgemein bildende Pflichtschulen mit Öffentlichkeitsrecht zuständigen Behörde in dem Bundesland einzureichen, in dem der Standort der ganztägigen Schulform gelegen ist. Sie haben alle für die Beurteilung der Zuerkennung des jeweiligen Zweckzuschusses bzw. der jeweiligen Förderung erforderlichen Angaben samt Nachweisen zu enthalten. Für die Anträge sind Formblätter zu verwenden.
+§ 7. Die Zuweisung von Zweckzuschüssen und Förderungen des Bundes erfolgt auf Antrag des jeweiligen Schulerhalters. Die Anträge sind hinsichtlich des fixen Anteils an die zuständige Bundesministerin oder den zuständigen Bundesminister und hinsichtlich des flexiblen an die zuständige Landesregierung zu richten und sind bis zum Ende des betreffenden Schuljahres bei der für die äußere Organisation der öffentlichen allgemein bildenden Pflichtschulen sowie für mit dem Öffentlichkeitsrecht ausgestattete ganztägige Schulen mit gesetzlich geregelter Schulartbezeichnung zuständigen Behörde in dem Bundesland einzureichen, in dem der Standort der ganztägigen Schulform gelegen ist. Sie haben alle für die Beurteilung der Zuerkennung des jeweiligen Zweckzuschusses bzw. der jeweiligen Förderung erforderlichen Angaben samt Nachweisen zu enthalten. Für die Anträge sind Formblätter zu verwenden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40190316","since":"2017-09-01"} -->
