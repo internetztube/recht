@@ -196,7 +196,7 @@ In Angelegenheiten dieses Gesetzes ist gegenüber dem Landesschulrat die Landesr
 (9) Wenn es sich um die Leistungsfeststellung oder ein Disziplinarverfahren eines als Landeslehrer angestellten Religionslehrers handelt, steht der betreffenden gesetzlich anerkannten Kirche oder Religionsgesellschaft das Recht zu, anstelle eines durch das Los auszuscheidenden Vertreters der Landeslehrer einen eigenen Vertreter als Mitglied zu entsenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40016255","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
+<!-- {"label":"§ 17","id":"LBG40020204","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 17**
 **Inkrafttreten, Verweise, Außerkrafttreten**
@@ -208,3 +208,4 @@ In Angelegenheiten dieses Gesetzes ist gegenüber dem Landesschulrat die Landesr
 - 3. § 17 Abs. 2 mit dem auf die Kundmachung folgenden Tag.
 (4) § 7 samt Überschrift in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 7 Abs. 1 und 2, §§ 10, 11, 14 und 15 sowie § 16 Abs. 1 bis 3.
 (5) § 1 Abs. 2, § 2 Abs. 2, § 3 lit. e und f, §§ 6, 6a, 7, 8 Abs. 1 und 2 sowie § 12 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 32/2014 treten mit 1. August 2014 in Kraft; gleichzeitig entfallen §§ 4, 5 und 8 Abs. 3.
+(6) §§ 1, 2, 6, 7, 8 Abs. 1, 2 und 5, § 9 Abs. 1 und 2, § 12 Abs. 1, 2, 3 und § 13 Abs. 1, 2, 3 in der Fassung des Gesetzes LGBl. Nr. 44/2018 treten mit 1. Jänner 2019 in Kraft; gleichzeitig tritt § 3 außer Kraft.

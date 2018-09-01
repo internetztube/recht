@@ -26,7 +26,8 @@ language_status: "official"
 § 1 gilt auch für Berufsschulen, an denen kein ständiger Stellvertreter des Leiters gemäß § 52 Abs. 11 Landeslehrer-Dienstrechtsgesetz 1984, BGBl. Nr. 302/1984, zuletzt geändert mit Gesetz BGBl. I Nr. 8/2014, bestellt ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40016270","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
+<!-- {"label":"§ 3","id":"LBG40020213","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 3**
-Die Promulgationsklausel, §§1 und 2 in der Fassung des Gesetzes LGBl. Nr. 32/2014 treten mit 1. August 2014 in Kraft.
+(1) Die Promulgationsklausel, §§ 1 und 2 in der Fassung des Gesetzes LGBl. Nr. 32/2014 treten mit 1. August 2014 in Kraft.
+(2) § 1 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 44/2018 tritt mit 1. Jänner 2019 in Kraft.

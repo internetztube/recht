@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Pflichtschulgesetz 1995
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40014505","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
+<!-- {"label":"§ 1","id":"LBG40020747","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **Abschnitt I**
 **Allgemeine Bestimmungen**
@@ -24,7 +24,7 @@ language_status: "official"
 (3) Nicht unter die Bestimmungen dieses Gesetzes fallen öffentliche Praxisschulen und öffentliche Übungsschülerheime, die einer öffentlichen Schule zum Zwecke lehrplanmäßig vorgesehener Übungen eingegliedert sind, sowie öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler solcher Praxisschulen bestimmt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40019604","since":"2016-09-01","amended_by":"LGBl. Nr. 63/2017"} -->
+<!-- {"label":"§ 2","id":"LBG40020748","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 2**
 **Gesetzliche Schulerhalter und gesetzliche Heimerhalter**
@@ -60,8 +60,23 @@ language_status: "official"
 (3) An Berufsschulen sowie in der Tagesbetreuung sonstiger Pflichtschulen können in Höhe der Beschaffungskosten Lern- und Arbeitsmittelbeiträge eingehoben werden.
 (4) Die in den Absätzen 2 und 3 angeführten Beiträge haben jene Personen zu leisten, die für den Unterhalt des Schülers aufzukommen haben.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"LBG40020185","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
+
+**§ 4a**
+**Teilrechtsfähigkeit, Schulkonten**
+(1) Den vom Geltungsbereich dieses Gesetzes umfassten Schulen kommt insofern Rechtspersönlichkeit zu, als sie berechtigt sind, im eigenen Namen
+- a) durch unentgeltliche Rechtsgeschäfte erbrachte finanzielle Zuwendungen,
+- b) finanzielle Beiträge, mit denen der Aufwand für die Teilnahme von Schülern an Schulveranstaltungen und für sonstige Aktivitäten und Maßnahmen des schulischen Geschehens zu bedecken ist, sowie
+- c) sonstige schulbezogene Zahlungen
+entgegenzunehmen und darüber zu verfügen. Im Rahmen dieser Teilrechtsfähigkeit wird die Schule durch die Leiterin oder den Leiter, bei einem Schulcluster durch dessen Leiterin oder Leiter, vertreten. Die Zuwendungen nach lit. a dürfen nur für schulische Zwecke verwendet werden. Die Beiträge und Zahlungen nach lit. b und c sind zweckgebunden zu verwenden. Bei der Abwicklung von Zahlungsflüssen nach lit. b und c kann sich die Leiterin oder der Leiter von einer Lehrerin oder einem Lehrer, der oder dem die Besorgung der jeweiligen, mit finanziellen Transaktionen verbundenen Aufgabe obliegt, vertreten lassen. Ist der Schule eine Verwaltungskraft zugewiesen, so kann sich die Leiterin oder der Leiter auch von dieser oder diesem vertreten lassen.
+(2) Zur Verwahrung der Geldmittel nach Abs. 1 und zur Abwicklung eines damit verbundenen Zahlungsverkehrs kann die Leiterin oder der Leiter ein auf die Schule lautendes Konto bei einem Bankinstitut eröffnen und bedienen. Die mit der Kontoführung allenfalls verbundenen Gebühren und Entgelte sind Teil des Betriebsaufwands der Schule.
+(3) Die Leiterin oder der Leiter hat dafür zu sorgen, dass alle verrechnungsrelevanten Unterlagen mit einer fortlaufenden Belegnummer versehen, geordnet abgelegt und mindestens sieben Jahre gesichert aufbewahrt werden.
+(4) Der Schulerhalter kann die widmungsgemäße Verwendung der Geldmittel nach Abs. 1 sowie die Kontoführung jederzeit prüfen. Die Leiterin oder der Leiter hat dem Schulerhalter auf Verlangen alle verrechnungsrelevanten Unterlagen und Kontoauszüge vorzulegen und die erforderlichen Auskünfte zu erteilen. Im Fall der Feststellung von Unregelmäßigkeiten hat der Schulerhalter unverzüglich die Landesregierung zu verständigen.
+(5) Bei Auflassung einer Schule sind allenfalls vorhandene Guthaben eines Schulkontos an den Schulerhalter zu überweisen.
+
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40019605","since":"2016-09-01","amended_by":"LGBl. Nr. 63/2017"} -->
+<!-- {"label":"§ 5","id":"LBG40020750","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 5**
 **Führung von alternativen Pflichtgegenständen, Freigegenständen, unverbindlichen Übungen und eines Förderunterrichtes; Festlegung von Eröffnungs- und Teilungszahlen; Sprachstartgruppen und Sprachförderkurse**
@@ -73,15 +88,13 @@ language_status: "official"
 - 2. das Ausmaß an lehrgangs- oder saisonmäßig geführten Berufsschulen höchstens vier Wochenstunden und an ganzjährig geführten Berufsschulen höchstens zwei Wochenstunden umfasst.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40007432","since":"2006-09-01","amended_by":"LGBl. Nr. 65/2006"} -->
+<!-- {"label":"§ 6","id":"LBG40020148","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 6**
-**Führung des Unterrichtsgegenstandes Bewegung und Sport**
-(1) Der Unterricht in Bewegung und Sport ist mit Ausnahme der Vorschulstufe sowie der ersten bis vierten Schulstufe der öffentlichen Volksschulen und der öffentlichen Sonderschulen getrennt nach Geschlechtern zu erteilen. Bei nach Geschlechtern getrennter Unterrichtserteilung können Schüler mehrerer Klassen zusammengefaßt werden, soweit hiedurch die festgelegte Klassenschülerhöchstzahl nicht überschritten wird.
-(2) Im Freigegenstand und in der unverbindlichen Übung Bewegung und Sport sowie in den sportlichen Schwerpunkten in Sonderformen darf der Unterricht auch ohne Trennung nach Geschlechtern erteilt werden, sofern diese Unterrichtsveranstaltungen auf Sportarten beschränkt sind, bei denen vom Standpunkt der unterschiedlichen Leistungsfähigkeit und der koedukativen Führung kein Einwand besteht; unter den gleichen Voraussetzungen darf mit Genehmigung der Schulbehörde erster Instanz der Unterricht im Pflichtgegenstand Bewegung und Sport ohne Trennung nach Geschlechtern erteilt werden, wenn bei Trennung nach Geschlechtern wegen zu geringer Schülerzahl nicht für alle Schüler der lehrplanmäßige Unterricht in diesem Pflichtgegenstand erteilt werden könnte. Ferner kann der Unterricht in Bewegung und Sport ohne Trennung nach Geschlechtern erteilt werden, wenn der Unterricht gleichzeitig durch mehrere Lehrer (im Falle des Unterrichts für mehrere Klassen oder Schülergruppen) erfolgt und wenn dies aus inhaltlichen Gründen (zB Tanz, Schwimmen, Freizeitsportarten) zweckmäßig ist.
+(Anm.: entfallen mit LGBl. Nr. 44/2018)
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40019606","since":"2017-11-29","amended_by":"LGBl. Nr. 63/2017"} -->
+<!-- {"label":"§ 7","id":"LBG40020193","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 7**
 **Führung ganztägiger Schulformen (Schulen mit Tagesbetreuung)**
@@ -91,7 +104,7 @@ language_status: "official"
 - c) jedenfalls Freizeit (einschließlich Verpflegung).
 (2) Ganztägige Schulformen können mit verschränkter oder getrennter Abfolge des Unterrichtsteiles und der Tagesbetreuung geführt werden.
 (3) Für die Führung einer Klasse mit verschränkter Abfolge des Unterrichtsteils und der Tagesbetreuung ist erforderlich, dass alle Schülerinnen oder Schüler einer Klasse an der Tagesbetreuung während der ganzen Woche angemeldet sind und dass die Erziehungsberechtigten von mindestens zwei Drittel der betroffenen Schülerinnen oder Schüler und mindestens zwei Drittel der betroffenen Lehrerinnen oder Lehrer zustimmen.
-(4) Bei getrennter Abfolge des Unterrichtsteils und der Tagesbetreuung dürfen die Schülerinnen und Schüler für die Tagesbetreuung in klassen-, schulstufen-, schul- oder schulartenübergreifenden Gruppen zusammengefasst werden; die Tagesbetreuung darf auch an einzelnen Nachmittagen der Woche in Anspruch genommen werden. Eine Betreuungsgruppe darf ab einer Mindestanzahl von zehn (bei Sonderschulen: fünf) zur Tagesbetreuung angemeldeten Schülerinnen und Schülern geführt werden. Ab fünfzehn angemeldeten Schülerinnen und Schülern, bei sonstigem Nichtzustandekommen einer schulischen Tagesbetreuung auch bei schulartenübergreifender Führung ab zwölf angemeldeten Schülerinnen oder Schülern, ist jedenfalls eine Tagesbetreuung zu führen, sofern die räumlichen Voraussetzungen an der betreffenden Schule gegeben sind und in der betreffenden Gemeinde kein anderes geeignetes Betreuungsangebot (zB Hort, alterserweiterte Kindergartengruppe) bereits besteht. Die Höchstzahl der Schülerinnen und Schüler in einer Gruppe der Tagesbetreuung darf die für die betreffende Schule vorgesehene Höchstzahl für Klassenschülerinnen oder Klassenschüler nicht übersteigen. Wird die gesetzliche Mindestschülerinnen- und Mindestschülerzahl während des Schuljahres unterschritten, entscheidet die Landesregierung über die Fortführung der Tagesbetreuungsgruppe auf Antrag des Schulerhalters. Abweichend davon kann in Schulen gemäß § 11 Abs. 4 und § 17b Abs. 3 der Schulerhalter auch eine höhere Gruppenhöchstzahl festlegen, höchstens jedoch 25.
+(4) Bei getrennter Abfolge des Unterrichtsteils und der Tagesbetreuung dürfen die Schülerinnen und Schüler für die Tagesbetreuung in klassen-, schulstufen-, schul- oder schulartenübergreifenden Gruppen zusammengefasst werden; die Tagesbetreuung darf auch an einzelnen Nachmittagen der Woche in Anspruch genommen werden. Eine schulische Tagesbetreuung darf ab einer Mindestanzahl von zehn (bei Sonderschulen: fünf) zur Tagesbetreuung angemeldeten Schülerinnen und Schülern geführt werden. Ab fünfzehn angemeldeten Schülerinnen und Schülern, bei sonstigem Nichtzustandekommen einer schulischen Tagesbetreuung auch bei schulartenübergreifender Führung ab zwölf angemeldeten Schülerinnen oder Schülern, ist jedenfalls eine Tagesbetreuung zu führen, sofern die räumlichen Voraussetzungen an der betreffenden Schule gegeben sind und in der betreffenden Gemeinde kein anderes geeignetes Betreuungsangebot (zB Hort, alterserweiterte Kindergartengruppe) bereits besteht. Die Zahl der Schülerinnen und Schüler in einer Betreuungsgruppe ist von der Schulleiterin oder vom Schulleiter unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf die räumlichen Möglichkeiten, auf die mögliche Belastung der Lehr- und Betreuungspersonen und nach Maßgabe der der Schule zugeteilten Lehr- und Betreuungspersonalressourcen festzulegen.
 (5) Mit Genehmigung der Landesregierung kann eine Tagesbetreuung auch ab einer niedrigeren Eröffnungszahl als im Abs. 4 festgelegt eingerichtet werden. Die Genehmigung darf nur erteilt werden, wenn dadurch die vom Bund zur Verfügung gestellten Lehrerinnen- und Lehrerstunden für die schulische Tagesbetreuung nicht überschritten werden..
 
 ## § 8
@@ -127,7 +140,7 @@ Mit Pflichtschulen verbundene Schulpatronate sind aufgehoben und können nicht n
 (6) Volksschulen können als ganztägige Volksschulen geführt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40019608","since":"2016-09-01","amended_by":"LGBl. Nr. 63/2017"} -->
+<!-- {"label":"§ 11","id":"LBG40020751","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 11**
 **Organisationsformen**
@@ -147,29 +160,26 @@ zu führen.
 (5) Über die Organisationsform gemäß Abs. 3 Z 1 und 2 und Abs. 4 entscheidet nach den örtlichen Verhältnissen die Landesregierung nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates (Kollegium). Die Festsetzung der Organisationsform gemäß Abs. 2 erfolgt nach Maßgabe des hiefür verfügbaren Lehrpersonals (Lehrerinnen- und Lehrerplanstellen) durch die Schulleitung nach Anhörung des Schulforums und nach Zustimmung des Landesschulrates. Im Falle, dass sich ein zusätzlicher Bedarf an Schulräumen ergibt, ist auch die Zustimmung des Schulerhalters erforderlich.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40019622","since":"2017-11-29","amended_by":"LGBl. Nr. 63/2017"} -->
+<!-- {"label":"§ 12","id":"LBG40020151","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 12**
 **Lehrer**
 (1) Der Unterricht in jeder Volksschulklasse ist - abgesehen von einzelnen Unterrichtsgegenständen und einzelnen Unterrichtsstunden - durch einen Klassenlehrer zu erteilen. Für noch nicht schulreife Kinder (bei gemeinsamer Führung von Schulstufen der Grundschule), für Kinder mit sonderpädagogischem Förderbedarf sowie für Kinder mit nicht deutscher Muttersprache, welche die Unterrichtssprache nicht ausreichend beherrschen, kann ein entsprechend ausgebildeter Lehrer zusätzlich eingesetzt werden.
-(2) Für jede Volksschule sind ein Leiter, für jede Volksschulklasse ein Klassenlehrer und die erforderlichen Lehrer für einzelne Gegenstände zu bestellen. An ganztägigen Schulformen kann für die Leitung der Tagesbetreuung eine Lehrerin bzw. ein Lehrer oder eine Erzieherin bzw. ein Erzieher vorgesehen werden; für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrerinnen und Lehrer, für die individuelle Lernzeit die erforderlichen Lehrerinnen und Lehrer oder Erzieherinnen und Erzieher oder Erzieherinnen und Erzieher für die Lernhilfe sowie für die Freizeit die erforderlichen Lehrerinnen und Lehrer, Erzieherinnen und Erzieher oder Erzieherinnen und Erzieher für die Lernhilfe oder Freizeitpädagoginnen und Freizeitpädagogen zu bestellen. Für die Freizeit können auch andere auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeignete Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 129/2017) bestellt werden. Der Einsatz solcher qualifizierter Personen ist auch dann zulässig, wenn diese nicht Bedienstete einer Gebietskörperschaft oder eines Gemeindeverbandes sind und durch diese Personen der Nachweis über das Nichtvorliegen einer strafrechtlichen Verurteilung oder Eintragung durch Vorlage von Bescheinigungen nach § 10 Abs. 1 und 1a Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Gesetzes BGBl. I Nr. 107/2014, erbracht wird.
+(2) Für jede Volksschule sind ein Leiter, für jede Volksschulklasse ein Klassenlehrer und die erforderlichen Lehrer für einzelne Gegenstände zu bestellen. An ganztägigen Schulformen kann für die Leitung der Tagesbetreuung eine Lehrerin bzw. ein Lehrer oder eine Erzieherin bzw. ein Erzieher vorgesehen werden; für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrerinnen und Lehrer, für die individuelle Lernzeit die erforderlichen Lehrerinnen und Lehrer oder Erzieherinnen und Erzieher oder Erzieherinnen und Erzieher für die Lernhilfe sowie für die Freizeit die erforderlichen Lehrerinnen und Lehrer, Erzieherinnen und Erzieher oder Erzieherinnen und Erzieher für die Lernhilfe oder Freizeitpädagoginnen und Freizeitpädagogen zu bestellen. Für die Freizeit können auch andere auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeignete Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962) bestellt werden. Der Einsatz solcher qualifizierter Personen ist auch dann zulässig, wenn diese nicht Bedienstete einer Gebietskörperschaft oder eines Gemeindeverbandes sind und durch diese Personen der Nachweis über das Nichtvorliegen einer strafrechtlichen Verurteilung oder Eintragung durch Vorlage von Bescheinigungen nach § 10 Abs. 1 und 1a Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Gesetzes BGBl. I Nr. 107/2014, erbracht wird.
+(2a) Wenn Schulen im organisatorischen Verbund mit anderen Schulen als Schulcluster geführt werden, ist unter Leiter im Sinne des Abs. 2 die Leiterin oder der Leiter des Schulclusters zu verstehen, die oder der bestimmte Angelegenheiten im Einzelfall allenfalls bestellten Bereichsleiterinnen oder Bereichsleitern der am Schulcluster beteiligten Schulen übertragen kann.
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 (4) In Klassen, in denen Schülerinnen oder Schüler mit sonderpädagogischem Förderbedarf unterrichtet werden, sind zusätzliche Planstellen für Lehrerinnen oder Lehrer vorzusehen. Dabei ist auf Art und Ausmaß der Behinderung der Schülerinnen oder Schüler mit sonderpädagogischem Förderbedarf Rücksicht zu nehmen. Benötigt eine Schülerin oder ein Schüler bloß pflegerische Hilfe, dürfen keine zusätzlichen Planstellen für Lehrerinnen oder Lehrer vorgesehen werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40016234","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
+<!-- {"label":"§ 13","id":"LBG40020152","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 13**
-**Klassenschülerzahl**
-(1) Die Zahl der Schülerinnen oder Schüler in einer Volksschulklasse - ausgenommen in einer Vorschulklasse - darf, abgesehen von Abs. 6, 25 (in einer zweisprachigen Volksschulklasse 18) nicht übersteigen und 10 (in einer zweisprachigen Volksschulklasse 7) nicht unterschreiten. Soferne hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten oder der höheren Schulorganisation) ein Abweichen erforderlich ist, hat darüber die Landesregierung nach Anhörung des Schulerhalters und des Landesschulrates (Kollegium) zu entscheiden.
-(2) Die Zahl der Schüler in einer Vorschulklasse darf 10 (in einer zweisprachigen Vorschulklasse 7) nicht unterschreiten und 20 nicht übersteigen.
-(3) In Volksschulklassen können bis zu vier Kinder mit sonderpädagogischem Förderbedarf mit aufgenommen werden. In Klassen, in denen Kinder ohne sonderpädagogischen Förderbedarf gemeinsam mit Kindern mit sonderpädagogischem Förderbedarf unterrichtet werden, darf die Höchstzahl der Schülerinnen oder Schüler von 25 (in einer zweisprachigen Volksschulklasse die Höchstzahl von 18 Schülerinnen oder Schülern) nicht überschritten werden. Sofern hievon ausnahmsweise eine Herabsetzung der Zahl der Schülerinnen oder Schüler in einer Klasse erforderlich ist, hat hierüber der Landesschulrat zu entscheiden, wobei auf die Anzahl der Kinder mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung, das Ausmaß des zusätzlichen Einsatzes von Lehrerinnen oder Lehrern und die örtlichen (räumlichen) Möglichkeiten Rücksicht zu nehmen ist.
-(4) Der Landesschulrat für Burgenland hat nach Maßgabe der sich aus den vom Bund gemäß Art. IV Abs. 2 des Bundesverfassungsgesetzes, BGBl. Nr. 215/1962, genehmigten Landeslehrerinnen- und Landeslehrerstellenplanes ergebenden Lehrerwochenstunden zu bestimmen unter welchen Voraussetzungen bestimmte Unterrichtsgegenstände in Schülerinnen- und Schülergruppen zu teilen sind. Dabei können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schulen zusammengefasst werden, soweit die auf Grund der Abs. 1 und 3 bestimmte Schülerinnen- und Schülerzahl nicht überschritten wird.
-(5) (Anm.: entfallen mit LGBl. Nr. 35/2013)
-(6) Ändert sich die Zahl der Klassenschülerinnen oder Klassenschüler gemäß Abs. 1 bis 3 um weniger als fünf Klassenschülerinnen oder Klassenschüler nach dem 1. Oktober des jeweiligen Unterrichtsjahres, dürfen keine Klassenteilungen oder Klassenzusammenlegungen während dieses Unterrichtsjahres vorgenommen werden.
+**Klassenschülerinnen- und Klassenschülerzahl**
+(1) Die Zahl der Schülerinnen und Schüler in einer Volksschulklasse ist von der Schulleiterin oder vom Schulleiter unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 Schulorganisationsgesetz, BGBl. Nr. 242/1962, zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 Schulorganisationsgesetz, BGBl. Nr. 242/1962, ist anzuwenden.
+(2) Bei der Festlegung der Schülerinnen- und Schülerzahl von zweisprachigen Volksschulklassen ist von der Schulleiterin oder dem Schulleiter auf die in § 6 Abs. 4 Minderheiten-Schulgesetz für das Burgenland, BGBl. Nr. 641/1994, festgelegten Vorgaben Bedacht zu nehmen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40014578","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
+<!-- {"label":"§ 14","id":"LBG40020753","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **B. Hauptschulen und Neue Mittelschulen**
 **1. Hauptschulen**
@@ -182,7 +192,7 @@ zu führen.
 (5) Hauptschulen können als ganztägige Hauptschulen geführt werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40016235","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
+<!-- {"label":"§ 15","id":"LBG40020754","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 15**
 **Organisationsformen**
@@ -199,7 +209,7 @@ Die in Z 3 genannte Hauptschule und die in Z 4 genannten Hauptschulklassen dürf
 (4) Über die Organisationsform gemäß Abs. 1 Z 1 und 2 sowie Abs. 2 und 3 entscheidet die Landesregierung nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates (Kollegium).
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40019623","since":"2017-11-29","amended_by":"LGBl. Nr. 63/2017"} -->
+<!-- {"label":"§ 16","id":"LBG40020755","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 16**
 **Lehrer**
@@ -208,7 +218,7 @@ Die in Z 3 genannte Hauptschule und die in Z 4 genannten Hauptschulklassen dürf
 (3) Die Bestimmungen des § 12 Abs. 2 zweiter Satz und Abs. 3 sind anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40016236","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
+<!-- {"label":"§ 17","id":"LBG40020756","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 17**
 **Klassenschülerzahl**
@@ -248,26 +258,25 @@ Die in Z 3 genannte Neue Mittelschule und die in Z 4 genannten Klassen der Neuen
 (4) Über die Organisationsform gemäß Abs. 1 Z 1 und 2 sowie Abs. 2 und 3 entscheidet die Landesregierung nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates (Kollegium) sowie des beim Bundeskanzleramt eingerichteten Volksgruppenbeirats für die kroatische bzw. ungarische Volksgruppe.
 
 ## § 17c
-<!-- {"label":"§ 17c","id":"LBG40019624","since":"2017-11-29","amended_by":"LGBl. Nr. 63/2017"} -->
+<!-- {"label":"§ 17c","id":"LBG40020157","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 17c**
 **Lehrerinnen und Lehrer**
 (1) Der Unterricht in den Klassen der Neuen Mittelschule ist durch Fachlehrerinnen oder Fachlehrer zu erteilen. Für den Unterricht von Schülerinnen oder Schülern mit sonderpädagogischem Förderbedarf sind entsprechend ausgebildete Lehrerinnen oder Lehrer zusätzlich einzusetzen. Dabei ist auf Art und Ausmaß der Behinderung der Schülerinnen oder Schüler mit sonderpädagogischem Förderbedarf sowie auf die vorhandenen Ressourcen Rücksicht zu nehmen. Weiters können im Rahmen des genehmigten Stellenplanes in den Pflichtgegenständen Deutsch, Lebende Fremdsprache und Mathematik sowie bei Bedarf in Pflichtgegenständen eines (schulautonomen) Schwerpunktbereiches entsprechend ausgebildete Lehrerinnen und Lehrer zusätzlich eingesetzt werden.
-(2) Für jede Neue Mittelschule sind eine Leiterin oder ein Leiter und die erforderlichen weiteren Lehrerinnen und Lehrer zu bestellen. An ganztägigen Schulformen kann für die Leitung der Tagesbetreuung eine Lehrerin bzw. ein Lehrer oder eine Erzieherin bzw. ein Erzieher vorgesehen werden; für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrerinnen und Lehrer, für die individuelle Lernzeit die erforderlichen Lehrerinnen und Lehrer oder Erzieherinnen und Erzieher oder Erzieherinnen und Erzieher für die Lernhilfe sowie für die Freizeit die erforderlichen Lehrerinnen und Lehrer, Erzieherinnen und Erzieher oder Erzieherinnen und Erzieher für die Lernhilfe oder Freizeitpädagoginnen und Freizeitpädagogen zu bestellen. Für die Freizeit können auch andere auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeignete Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 129/2017) bestellt werden. Der Einsatz solcher qualifizierter Personen ist auch dann zulässig, wenn diese nicht Bedienstete einer Gebietskörperschaft oder eines Gemeindeverbandes sind und durch diese Personen der Nachweis über das Nichtvorliegen einer strafrechtlichen Verurteilung oder Eintragung durch Vorlage von Bescheinigungen nach § 10 Abs. 1 und 1a Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Gesetzes BGBl. I Nr. 107/2014, erbracht wird.
+(2) Für jede Neue Mittelschule sind eine Leiterin oder ein Leiter und die erforderlichen weiteren Lehrerinnen und Lehrer zu bestellen. An ganztägigen Schulformen kann für die Leitung der Tagesbetreuung eine Lehrerin bzw. ein Lehrer oder eine Erzieherin bzw. ein Erzieher vorgesehen werden; für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrerinnen und Lehrer, für die individuelle Lernzeit die erforderlichen Lehrerinnen und Lehrer oder Erzieherinnen und Erzieher oder Erzieherinnen und Erzieher für die Lernhilfe sowie für die Freizeit die erforderlichen Lehrerinnen und Lehrer, Erzieherinnen und Erzieher oder Erzieherinnen und Erzieher für die Lernhilfe oder Freizeitpädagoginnen und Freizeitpädagogen zu bestellen. Für die Freizeit können auch andere auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeignete Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962) bestellt werden. Der Einsatz solcher qualifizierter Personen ist auch dann zulässig, wenn diese nicht Bedienstete einer Gebietskörperschaft oder eines Gemeindeverbandes sind und durch diese Personen der Nachweis über das Nichtvorliegen einer strafrechtlichen Verurteilung oder Eintragung durch Vorlage von Bescheinigungen nach § 10 Abs. 1 und 1a Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Gesetzes BGBl. I Nr. 107/2014, erbracht wird.
+(2a) Wenn Schulen im organisatorischen Verbund mit anderen Schulen als Schulcluster geführt werden, ist unter Leiter im Sinne des Abs. 1 die Leiterin oder der Leiter des Schulclusters zu verstehen, die oder der bestimmte Angelegenheiten im Einzelfall allenfalls bestellten Bereichsleiterinnen oder Bereichsleitern der am Schulcluster beteiligten Schulen übertragen kann.
 (3) Die Bestimmungen des § 12 Abs. 2 zweiter Satz und Abs. 3 sind anzuwenden.
 
 ## § 17d
-<!-- {"label":"§ 17d","id":"LBG40016238","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
+<!-- {"label":"§ 17d","id":"LBG40020158","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 17d**
 **Klassenschülerinnen- und Klassenschülerzahl**
-(1) Die Zahl der Schülerinnen oder Schüler in einer Klasse der Neuen Mittelschule darf, abgesehen von Abs. 4, 25 (in einer zweisprachigen Neue Mittelschulklasse 18) nicht übersteigen und soll 20 (in einer zweisprachigen Neue Mittelschulklasse 9) nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die Landesregierung nach Anhörung des Schulerhalters und des Landesschulrates (Kollegium) zu entscheiden.
-(2) In Klassen der Neuen Mittelschule können bis zu sechs Schülerinnen oder Schüler mit sonderpädagogischem Förderbedarf mit aufgenommen werden. In Klassen, in denen Kinder ohne sonderpädagogischen Förderbedarf gemeinsam mit Kindern mit sonderpädagogischem Förderbedarf unterrichtet werden, darf die Höchstzahl der Schülerinnen oder Schüler von 25 (in einer zweisprachigen Neue Mittelschulklasse 18) nicht überschritten werden. Sofern hievon ausnahmsweise eine Herabsetzung der Zahl der Schülerinnen oder Schüler in einer Klasse erforderlich ist, hat hierüber der Landesschulrat zu entscheiden, wobei auf die Anzahl der Kinder mit sonderpädagogischem Förderbedarf, die Art und das Ausmaß der Behinderung, das Ausmaß des zusätzlichen Einsatzes von Lehrerinnen oder Lehrern und die örtlichen (räumlichen) Möglichkeiten Rücksicht zu nehmen ist.
-(3) Der Landesschulrat für Burgenland hat nach Maßgabe der sich aus den vom Bund gemäß Art. IV Abs. 2 des Bundesverfassungsgesetzes, BGBl. Nr. 215/1962, genehmigten Landeslehrerinnen- und Landeslehrerstellenplanes ergebenden Lehrerwochenstunden zu bestimmen unter welchen Voraussetzungen bestimmte Unterrichtsgegenstände in Schülerinnen- und Schülergruppen zu teilen sind. Dabei können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schulen zusammengefasst werden, soweit die auf Grund der Abs. 1 und 2 bestimmte Schülerinnen- und Schülerzahl nicht überschritten wird.
-(4) Ändert sich die Zahl der Klassenschülerinnen oder Klassenschüler gemäß Abs. 1 und 2 um weniger als fünf Klassenschülerinnen oder Klassenschüler nach dem 1. Oktober des jeweiligen Unterrichtsjahres, dürfen keine Klassenteilungen oder Klassenzusammenlegungen während dieses Unterrichtsjahres vorgenommen werden.
+(1) Die Zahl der Schülerinnen und Schüler in einer Klasse der Neuen Mittelschule ist von der Schulleiterin oder vom Schulleiter unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 Schulorganisationsgesetz, BGBl. Nr. 242/1962, zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 Schulorganisationsgesetz, BGBl. Nr. 242/1962, ist anzuwenden.
+(2) Bei der Festlegung der Schülerinnen- und Schülerzahl von zweisprachigen Klassen der Neuen Mittelschule durch die Schulleiterin oder den Schulleiter sind die Bestimmungen des § 6 Abs. 4 Minderheiten-Schulgesetz für das Burgenland, BGBl. Nr. 641/1994, sinngemäß anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40014512","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
+<!-- {"label":"§ 18","id":"LBG40020757","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **C Sonderschulen**
 **§ 18**
@@ -278,7 +287,7 @@ Die in Z 3 genannte Neue Mittelschule und die in Z 4 genannten Klassen der Neuen
 (4) Sonderschulen können als ganztägige Sonderschulen geführt werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40019613","since":"2017-11-29","amended_by":"LGBl. Nr. 63/2017"} -->
+<!-- {"label":"§ 19","id":"LBG40020758","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 19**
 **Organisationsformen**
@@ -310,16 +319,11 @@ Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet
 Die Vorschriften der §§ 12, 16 und 17c finden unter Bedachtnahme auf die Organisationsform der Sonderschule sinngemäß Anwendung.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40018224","since":"2015-09-01","amended_by":"LGBl. Nr. 67/2016"} -->
+<!-- {"label":"§ 21","id":"LBG40020160","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 21**
-**Klassenschülerzahl**
-(1) Die Zahl der Schülerinnen oder Schüler in einer Klasse in einer Sonderschule für blinde Kinder, einer Sonderschule für Gehörlose und einer Sonderschule für Kinder mit erhöhtem Förderbedarf darf 6, die Zahl der Schülerinnen oder Schüler in einer Klasse in einer Sonderschule für sehbehinderte Kinder, einer Sonderschule für schwerhörige Kinder und einer Heilstättenschule darf 8 und die Zahl der Schülerinnen oder Schüler in einer Klasse in einer sonstigen Sonderschule darf 8 nicht übersteigen.
-(2) Die Schülerzahl in Klassen für mehrfach behinderte Kinder richtet sich je nach den vorliegenden Behinderungen der Schüler nach Abs. 1 mit der Maßgabe, daß sie 8 nicht übersteigen darf.
-(3) Der Landesschulrat für Burgenland hat nach Maßgabe der sich aus den vom Bund gemäß Art. IV Abs. 2 des Bundesverfassungsgesetzes, BGBl. Nr. 215/1962, genehmigten Landeslehrerinnen- und Landeslehrerstellenplanes ergebenden Lehrerinnen- und Lehrerwochenstunden zu bestimmen unter welchen Voraussetzungen bestimmte Unterrichtsgegenstände in Schülerinnen- und Schülergruppen zu teilen sind. Dabei können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schulen zusammengefasst werden, soweit die auf Grund der Abs. 1 und 2 bestimmte Schülerinnen- und Schülerzahl nicht überschritten wird.
-(4) (Anm.: Abs. 4 entfallen mit LGBl. Nr. 35/2013)
-(5) Die Zahl der Schüler in einer Vorschulklasse darf 8, in einer Vorschulklasse an einer Sonderschule für blinde Kinder und an einer Sonderschule für Gehörlose jedoch 6 nicht unterschreiten und die Zahl gemäß Abs. 1 nicht übersteigen.
-(6) An den im § 19 Abs. 3 genannten Sonderschulen mit dem Lehrplan der Hauptschule oder der Polytechnischen Schule sind in Pflichtgegenständen mit Leistungsgruppen Schülergruppen einzurichten, deren Zahl die Anzahl der Klassen der betreffenden Behinderungsart auf einer Schulstufe um 1 überschreiten darf. Die Höchstzahl der Schüler in einer Schülergruppe darf die im Abs. 1 genannten Zahlen nicht übersteigen und die durchschnittliche Mindestzahl die Hälfte dieser Zahlen nicht unterschreiten.
+**Klassenschülerinnen- und Klassenschülerzahl**
+Die Zahl der Schülerinnen und Schüler in einer Klasse einer Sonderschule ist von der Schulleiterin oder vom Schulleiter unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 Schulorganisationsgesetz, BGBl. Nr. 242/1962, zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 Schulorganisationsgesetz, BGBl. Nr. 242/1962, ist anzuwenden.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG40014515","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
@@ -334,7 +338,7 @@ Die Vorschriften der §§ 12, 16 und 17c finden unter Bedachtnahme auf die Organ
 (5) Polytechnische Schulen können als ganztägige Polytechnische Schulen geführt werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40016240","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
+<!-- {"label":"§ 23","id":"LBG40020759","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 23**
 **Organisationsformen**
@@ -347,24 +351,21 @@ Die Vorschriften der §§ 12, 16 und 17c finden unter Bedachtnahme auf die Organ
 (3) Über die Organisationsform gemäß Abs. 1 Z 1 und 2 sowie Abs. 2 entscheidet die Landesregierung nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates (Kollegium).
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40019625","since":"2017-11-29","amended_by":"LGBl. Nr. 63/2017"} -->
+<!-- {"label":"§ 24","id":"LBG40020162","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 24**
 **Lehrer**
 (1) Der Unterricht in den Klassen des Polytechnischen Lehrganges ist durch Fachlehrer zu erteilen.
-(2) Für die Polytechnischen Schulen sind die erforderlichen Lehrer zu bestellen. Für Polytechnische Schulen, die als selbständige Schule geführt werden, ist überdies ein Leiter zu bestellen. An ganztägigen Schulformen kann für die Leitung der Tagesbetreuung eine Lehrerin bzw. ein Lehrer oder eine Erzieherin bzw. ein Erzieher vorgesehen werden; für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrerinnen und Lehrer, für die individuelle Lernzeit die erforderlichen Lehrerinnen und Lehrer oder Erzieherinnen und Erzieher oder Erzieherinnen und Erzieher für die Lernhilfe sowie für die Freizeit die erforderlichen Lehrerinnen und Lehrer, Erzieherinnen und Erzieher oder Erzieherinnen und Erzieher für die Lernhilfe oder Freizeitpädagoginnen und Freizeitpädagogen zu bestellen. Für die Freizeit können auch andere auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeignete Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 129/2017) bestellt werden. Der Einsatz solcher qualifizierter Personen ist auch dann zulässig, wenn diese nicht Bedienstete einer Gebietskörperschaft oder eines Gemeindeverbandes sind und durch diese Personen der Nachweis über das Nichtvorliegen einer strafrechtlichen Verurteilung oder Eintragung durch Vorlage von Bescheinigungen nach § 10 Abs. 1 und 1a Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Gesetzes BGBl. I Nr. 107/2014, erbracht wird.
+(2) Für die Polytechnischen Schulen sind die erforderlichen Lehrer zu bestellen. Für Polytechnische Schulen, die als selbständige Schule geführt werden, ist überdies ein Leiter zu bestellen. An ganztägigen Schulformen kann für die Leitung der Tagesbetreuung eine Lehrerin bzw. ein Lehrer oder eine Erzieherin bzw. ein Erzieher vorgesehen werden; für die gegenstandsbezogene Lernzeit sind die erforderlichen Lehrerinnen und Lehrer, für die individuelle Lernzeit die erforderlichen Lehrerinnen und Lehrer oder Erzieherinnen und Erzieher oder Erzieherinnen und Erzieher für die Lernhilfe sowie für die Freizeit die erforderlichen Lehrerinnen und Lehrer, Erzieherinnen und Erzieher oder Erzieherinnen und Erzieher für die Lernhilfe oder Freizeitpädagoginnen und Freizeitpädagogen zu bestellen. Für die Freizeit können auch andere auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeignete Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962) bestellt werden. Der Einsatz solcher qualifizierter Personen ist auch dann zulässig, wenn diese nicht Bedienstete einer Gebietskörperschaft oder eines Gemeindeverbandes sind und durch diese Personen der Nachweis über das Nichtvorliegen einer strafrechtlichen Verurteilung oder Eintragung durch Vorlage von Bescheinigungen nach § 10 Abs. 1 und 1a Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Gesetzes BGBl. I Nr. 107/2014, erbracht wird.
+(2a) Wenn Schulen im organisatorischen Verbund mit anderen Schulen als Schulcluster geführt werden, ist unter Leiter im Sinne des Abs. 1 die Leiterin oder der Leiter des Schulclusters zu verstehen, die oder der bestimmte Angelegenheiten im Einzelfall allenfalls bestellten Bereichsleiterinnen oder Bereichsleitern der am Schulcluster beteiligten Schulen übertragen kann.
 (3) Die Bestimmungen des § 12 Abs. 2 zweiter Satz und Abs. 3 sind anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40016241","since":"2014-08-01","amended_by":"LGBl. Nr. 32/2014"} -->
+<!-- {"label":"§ 25","id":"LBG40020163","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 25**
-**Klassenschülerzahl**
-(1) Die Zahl der Schülerinnen oder Schüler in der Polytechnischen Schule darf, abgesehen von Abs. 5, 25 nicht übersteigen und soll 20 nicht unterschreiten; sofern hievon aus besonderen Gründen (zB zur Erhaltung von Schulstandorten) ein Abweichen erforderlich ist, hat darüber die Landesregierung nach Anhörung des Schulerhalters und des Landesschulrates (Kollegium) zu entscheiden. Für Polytechnische Schulen, die einer Sonderschule angeschlossen sind, gelten die in § 21 genannten Schülerzahlen entsprechend der Behinderungsart.
-(2) Im Hinblick auf die Leistungsgruppen in Deutsch, Mathematik, Kroatisch oder Ungarisch und Lebender Fremdsprache sind eigene Schülergruppen einzurichten. Die Anzahl der Schülergruppen darf in den einzelnen Schulen in jedem Pflichtgegenstand die Anzahl der Klassen um 1, ab sechs Klassen um 2 und ab 11 Klassen um 3 überschreiten. Die Schülerzahl in den Schülergruppen darf in den einzelnen Schulen im Durchschnitt 10 nicht unterschreiten. Die Zahl der Schülerinnen oder Schüler in den Gruppen von Schülerinnen oder Schülern darf 25 nicht übersteigen.
-(3) Der Landesschulrat für Burgenland hat nach Maßgabe der sich aus den vom Bund gemäß Art. IV Abs. 2 des Bundesverfassungsgesetzes, BGBl. Nr. 215/1962, genehmigten Landeslehrerinnen- und Landeslehrerstellenplanes ergebenden Lehrerwochenstunden zu bestimmen unter welchen Voraussetzungen bestimmte Unterrichtsgegenstände in Schülerinnen- und Schülergruppen zu teilen und unter welchen Voraussetzungen in den leistungsdifferenzierten Pflichtgegenständen Schülerinnen- und Schülergruppen im Hinblick auf die Leistungsgruppen zu führen sind.
-(4) (Anm.: entfallen mit LGBl. Nr. 35/2013)
-(5) Ändert sich die Zahl der Klassenschülerinnen oder Klassenschüler gemäß Abs. 1 um weniger als fünf Klassenschülerinnen oder Klassenschüler nach dem 1. Oktober des jeweiligen Unterrichtsjahres, dürfen keine Klassenteilungen oder Klassenzusammenlegungen während dieses Unterrichtsjahres vorgenommen werden.
+**Klassenschülerinnen- und Klassenschülerzahl**
+Die Zahl der Schülerinnen und Schüler in einer Klasse einer Polytechnischen Schule ist von der Schulleiterin oder vom Schulleiter unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 Schulorganisationsgesetz, BGBl. Nr. 242/1962, zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 Schulorganisationsgesetz, BGBl. Nr. 242/1962, und § 10 Abs. 3 Minderheiten-Schulgesetz für das Burgenland, BGBl. Nr. 641/1994, zuletzt geändert durch das Gesetz BGBl. I. Nr. 138/2017, sind anzuwenden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"LBG40019615","since":"2017-11-29","amended_by":"LGBl. Nr. 63/2017"} -->
@@ -386,26 +387,27 @@ Die Vorschriften der §§ 12, 16 und 17c finden unter Bedachtnahme auf die Organ
 (4) Über die Organisationsform gemäß Abs. 1 und 2 entscheidet die Landesregierung nach Anhörung des Schulerhalters und des Landesschulrates (Kollegium).
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG12005267","since":"1995-06-23"} -->
+<!-- {"label":"§ 28","id":"LBG40020165","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 28**
 **Lehrer**
 (1) Der Unterricht in den Berufsschulklassen ist durch Fachlehrer zu erteilen.
 (2) Für jede Berufsschule sind ein Leiter, nach Maßgabe der dienstrechtlichen Vorschriften auch ein Stellvertreter des Leiters, sowie die erforderlichen weiteren Lehrer zu bestellen.
+(2a) Wenn Schulen im organisatorischen Verbund mit anderen Schulen als Schulcluster geführt werden, ist unter Leiter im Sinne des Abs. 1 die Leiterin oder der Leiter des Schulclusters zu verstehen, die oder der bestimmte Angelegenheiten im Einzelfall allenfalls bestellten Bereichsleiterinnen oder Bereichsleitern der am Schulcluster beteiligten Schulen übertragen kann.
 (3) Die Bestimmungen des § 12 Abs. 3 sind anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40007441","since":"2006-09-01","amended_by":"LGBl. Nr. 65/2006"} -->
+<!-- {"label":"§ 29","id":"LBG40020166","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 29**
-**Klassenschülerzahl**
-(1) Die Klassenschülerzahl an der Berufsschule darf 30 nicht übersteigen und soll 20 nicht unterschreiten; soferne hievon aus besonderen Gründen (zB zur Erhaltung der Verfachlichung oder zur Aufnahme der Berufsschulpflichtigen) ein Abweichen erforderlich ist, hat darüber die Landesregierung nach Anhörung des Schulerhalters und des Landesschulrates (Kollegium) zu entscheiden.
-(2) Der Unterricht ist
-- 1. in den sprachlichen Unterrichtsgegenständen statt für die gesamte Klasse in zwei Gruppen von Schülerinnen oder Schülern zu erteilen, wobei keine Gruppe weniger als zwölf Schülerinnen oder Schüler umfassen darf;
-- 2. in den konstruktiven, gestalterischen und lehrplanmäßig vorgesehenen kommunikativ orientierten Unterrichtsgegenständen sowie in warenkundlichen Unterrichtsgegenständen eines Fachbereichs statt für die gesamte Klasse in Gruppen von Schülerinnen oder Schülern zu erteilen, wobei keine Gruppe weniger als zehn Schülerinnen oder Schüler umfassen darf;
-- 3. in praktischen, laborpraktischen Übungen und in Unterrichtsgegenständen, in denen lehrplanmäßig der regelmäßige Einsatz von EDV-Anlagen und Textverarbeitungsgeräten erfolgt, sowie in warenkundlichen Unterrichtsgegenständen, wenn in einer Klasse unterschiedliche Fachbereiche unterrichtet werden, statt für die gesamte Klasse in Gruppen von Schülerinnen oder Schülern zu erteilen, wobei keine Gruppe weniger als acht Schülerinnen oder Schüler umfassen darf.
-(3) Im Hinblick auf die Führung von Leistungsgruppen sind ab der Schülerzahl 20 zwei Schülergruppen zu bilden; darüber hinaus darf jeweils eine weitere Schülergruppe bei mindestens 20 Schülern vorgesehen werden. Die Anzahl der Schülergruppen darf die Anzahl der Parallelklassen um nicht mehr als 1, ab sechs Parallelklassen um nicht mehr als 2, ab 11 Parallelklassen um nicht mehr als 3 und ab 16 Parallelklassen um nicht mehr als 4 übersteigen. Hiebei gelten als Parallelklassen die Klassen für einen Lehrberuf oder eine Gruppe von Lehrberufen eines Lehrganges auf einer Stufe.
-(4) Der Schulgemeinschaftsausschuss kann im Einzelfall von den Bestimmungen der Abs. 2 und 3 abweichende Gruppenteilungen von Schülerinnen oder Schülern festlegen bzw. von Gruppenteilungen Abstand nehmen. Derartige Entscheidungen dürfen nur auf Grundlage eines entsprechenden pädagogischen Konzeptes erfolgen und sind nur insoweit zulässig, als keine Bedenken im Hinblick auf Sicherheit der Schülerinnen oder Schüler vorliegen und der Stellenplan der Landeslehrerinnen oder Landeslehrer für Berufsschulen keine Veränderungen und Beeinträchtigungen erfährt.
+**Klassenschülerinnen- und Klassenschülerzahl**
+Die Schulleiterin oder der Schulleiter einer Berufsschule hat unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten, auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 Schulorganisationsgesetz, BGBl. Nr. 242/1962, zugeteilten Lehrpersonalressourcen festzulegen,
+- 1. bei welcher Mindestzahl von Anmeldungen ein alternativer Pflichtgegenstand zu führen ist,
+- 2. bei welcher Mindestzahl von Anmeldungen ein Freigegenstand oder eine unverbindliche Übung zu führen und beim Unterschreiten welcher Mindestzahl von teilnehmenden Schülerinnen und Schülern ein solcher Unterrichtsgegenstand ab dem Ende des laufenden Beurteilungsabschnittes nicht mehr weiterzuführen ist,
+- 3. bei welcher Mindestzahl von Schülerinnen und Schülern ein Förderunterricht abzuhalten ist,
+- 4. unter welchen Voraussetzungen Klassen und Schülergruppen zu bilden sind und
+- 5. bei welcher Mindestzahl von Schülerinnen und Schülern mit mangelnder Kenntnis der Unterrichtssprache Sprachstartgruppen und Sprachförderkurse zu führen sind.
+Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schulen zur Erreichung der Mindestzahl zusammengefasst werden. § 8a Abs. 2 Schulorganisationsgesetz, BGBl. Nr. 242/1962, ist anzuwenden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"LBG12005268","since":"1995-06-23"} -->
@@ -437,7 +439,7 @@ Die Vorschriften der §§ 12, 16 und 17c finden unter Bedachtnahme auf die Organ
 (4) Neben den in Abs. 3 genannten Schulen kommen jene Schulen als für die kroatische oder ungarische Volksgruppe in Betracht, bei denen ein nachhaltiger Bedarf zum Gebrauch der kroatischen oder ungarischen Sprache als Unterrichtssprache oder zu deren Erlernen als Pflichtgegenstand besteht. Hiebei genügt für Volksschulen ein nachhaltiger Bedarf an einer Klasse (auch Schulstufen übergreifend). Eine Vorschulklasse und eine Klasse ab der ersten bis zur vierten Schulstufe dürfen jeweils ab sieben Anmeldungen geführt werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40014519","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
+<!-- {"label":"§ 33","id":"LBG40020760","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 33**
 **Errichtung öffentlicher Hauptschulen und Neuer Mittelschulen**
@@ -447,7 +449,7 @@ Die Vorschriften der §§ 12, 16 und 17c finden unter Bedachtnahme auf die Organ
 (4) Neben den in Abs. 3 genannten Schulen kommen jene Schulen als für die kroatische oder ungarische Volksgruppe in Betracht, bei denen ein nachhaltiger Bedarf zum Gebrauch der kroatischen oder ungarischen Sprache als Unterrichtssprache oder zu deren Erlernen als Pflichtgegenstand besteht. Hiebei genügt ein Bedarf an einer Klasse auf jeder Schulstufe für Schulen gemäß § 15 Abs. 2 Z 1 und der Bedarf einer Abteilung auf jeder Schulstufe für Schulen gemäß § 15 Abs. 2 Z 2. Ab neun Anmeldungen darf eine Klasse und ab fünf Anmeldungen eine Abteilung geführt werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40019616","since":"2017-11-29","amended_by":"LGBl. Nr. 63/2017"} -->
+<!-- {"label":"§ 34","id":"LBG40020169","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 34**
 **Errichtung öffentlicher Sonderschulen**
@@ -482,7 +484,7 @@ Die Vorschriften der §§ 12, 16 und 17c finden unter Bedachtnahme auf die Organ
 (2) Die Bestimmungen der §§ 2 Abs. 3, 30 Abs. 1 und 39 Abs. 1, 2 und 4 sowie der §§ 40 bis 46 sind auf solche Schülerheime sinngemäß mit der Maßgabe anzuwenden, daß unter Erhaltung eines Schülerheimes auch die Beistellung der erforderlichen Erzieher zu verstehen ist.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40019617","since":"2017-11-29","amended_by":"LGBl. Nr. 63/2017"} -->
+<!-- {"label":"§ 38","id":"LBG40020761","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 38**
 **Schulsprengel**
@@ -509,8 +511,33 @@ würde.
 (13) Der sprengelfremde Schulbesuch nach Abs. 11 kann von der Bezirksverwaltungsbehörde untersagt werden, wenn der beabsichtigte Schulwechsel nicht mit dem Beginn des Schuljahres zusammenfällt oder die mit dem sprengelfremden Schulbesuch für den Schulpflichtigen verbundenen Vorteile die bei der Schulsprengelfestsetzung berücksichtigten Interessen nicht überwiegen.
 (14) Zur Entscheidung nach Abs. 12 und 13 berufen ist diejenige Bezirksverwaltungsbehörde, in deren Bereich die Schule liegt, deren Sprengel der Schulpflichtige angehört. Erstreckt sich der Schulsprengel auf den Bereich mehrerer Verwaltungsbezirke oder liegt die um Aufnahme ersuchte Schule in einem anderen Verwaltungsbezirk, so ist die Landesregierung zur Entscheidung berufen.
 
+## § 38a
+<!-- {"label":"§ 38a","id":"LBG40020186","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
+
+**§ 38a**
+**Schulcluster mit allgemeinbildenden und berufsbildenden Pflichtschulen (Pflichtschulcluster)**
+(1) Öffentliche allgemeinbildende und berufsbildende Pflichtschulen, ausgenommen öffentliche Praxisschulen gemäß § 33a Abs. 1 des Schulorganisationsgesetzes und die im Art. V Z 1 der 5. Schulorganisationsgesetz-Novelle, BGBl. Nr. 323/1975, genannten öffentlichen Schulen, können nach Maßgabe der folgenden Absätze auch im organisatorischen Verbund als Schulcluster geführt werden (Pflichtschulcluster). Diese Schulcluster werden von der Bildungsdirektion errichtet und sind als „Pflichtschulcluster“ (allenfalls mit einem auf die Region, auf die inhaltlichen Ausrichtungen oder auf andere Gegebenheiten hinweisenden Zusatz) zu bezeichnen. Bei landesübergreifender Bildung von Schulclustern haben die betreffenden Bildungsdirektionen einvernehmlich vorzugehen.
+(2) Die Bildung von Pflichtschulclustern gemäß Abs. 3 und 4 darf höchstens acht Schulen möglichst unterschiedlicher Schularten umfassen und hat zur Voraussetzung, dass die beteiligten Schulen von 200 bis 2 500 Schülerinnen und Schülern besucht werden. Eine Schulclusterbildung kann trotz Unterschreitung der Mindestschülerzahl von 200 Schülerinnen und Schülern vorgesehen werden, wenn die geografische Lage eine sinnvolle Schulclusterbildung mit mehr als 200 Schülerinnen und Schülern nicht zulässt und die Ausstattung der Schulen sowie ein zweckmäßiger Einsatz von Lehrpersonalressourcen gewährleistet ist. Zum Zweck der Inklusion sind nach Möglichkeit Sonderschulen einzubeziehen. Mehrere Schulcluster können zu einem Schulclusterverbund zusammengefasst oder als Campus geführt werden. Für die Bildung von Schulclustern mit weniger als 200 Schülerinnen und Schülern oder mit mehr als 1 300 Schülerinnen und Schülern oder mit mehr als drei am Schulcluster beteiligten Schulen ist die Zustimmung der Zentralausschüsse für Landeslehrerinnen und Landeslehrer der betroffenen Schulen erforderlich.
+(3) Die Bildung von Pflichtschulclustern ist unbeschadet des Abs. 2 jedenfalls dann anzustreben, wenn
+- 1. die in Betracht kommenden Schulen nicht weiter als fünf Straßenkilometer voneinander entfernt sind,
+- 2. zumindest eine dieser Schulen weniger als 100 Schülerinnen und Schüler umfasst,
+- 3. an zumindest einer dieser Schulen innerhalb der letzten drei Jahre die Zahl der Schülerinnen und Schüler tendenziell und merklich abgenommen hat und
+- 4. im Fall von in Betracht kommenden berufsbildenden Pflichtschulen die Schulkonferenzen jeder dieser Schulen nach Beratung mit den jeweiligen Schulgemeinschaftsausschüssen und die Schulerhalter jeder dieser Schulen der Schulclusterbildung zustimmen.
+(4) Pflichtschulcluster können unbeschadet des Abs. 2 auch bei Nichtvorliegen der im Abs. 3 genannten Voraussetzungen von Amts wegen oder auf Anregung des Schulerhalters, der Landesregierung oder des Zentralausschusses für die Landeslehrerinnen und Landeslehrer für allgemeinbildende Pflichtschulen und berufsbildende Pflichtschulen vorgesehen werden, wenn
+- 1. die Schulkonferenzen jeder der in Betracht kommenden Schulen nach Beratung mit den jeweiligen Schulforen bzw. Schulgemeinschaftsausschüssen der Schulclusterbildung zustimmen,
+- 2. die Schulerhalter jeder der in Betracht kommenden Schulen der Schulclusterbildung zustimmen und
+- 3. ein Entwurf eines Organisationsplans vorliegt, der die Schulclusterbildung pädagogisch und organisatorisch zweckmäßig erscheinen lässt.
+(5) Für jeden Pflichtschulcluster ist eine Leiterin oder ein Leiter des Schulclusters zu bestellen.
+(6) Die Leiterin oder der Leiter des Pflichtschulclusters hat in einem Organisationsplan festzulegen, wie die ihr oder ihm von der Bildungsdirektion für die Besorgung der Verwaltungs- und Managementaufgaben im Pflichtschulcluster zugeteilten Personalressourcen (Verwaltungsplanstellen und Lehrerwochenstunden) einzusetzen sind. Dabei ist § 26c Abs. 12 des Landeslehrer-Dienstrechtsgesetzes zu beachten. Im Rahmen dieser Personalressourcen hat sie oder er administratives Personal zur Unterstützung bei der Wahrnehmung der Verwaltungsaufgaben zu bestellen. Darüber hinaus kann die Clusterleitung Bereichsleiterinnen und Bereichsleiter bestellen. Die im Pflichtschulcluster für die Clusterleitung, die Bereichsleitung oder die Umwandlung in administratives Unterstützungspersonal nicht eingesetzten Lehrerwochenstunden sind für die Durchführung von pädagogischen und fachdidaktischen Projekten der Unterrichtsorganisation und Schulentwicklung zu verwenden.
+(7) Ein Pflichtschulcluster wird, wenn die Voraussetzungen von Abs. 1 bis 6 gegeben sind, durch Verordnung der Bildungsdirektion errichtet. Im Fall des Abs. 3 sind vor der Erlassung der Verordnung die jeweiligen Schulerhalter der beteiligten allgemeinbildenden Pflichtschulen zu hören.
+(8) In der Verordnung gemäß Abs. 7 ist festzulegen,
+- 1. welche Schulen zu einem Schulcluster zusammengefasst werden,
+- 2. die Bezeichnung des Schulclusters,
+- 3. an welcher Schule die Clusterleitung eingerichtet wird und
+- 4. zu welchem Zeitpunkt die Errichtung des Schulclusters wirksam wird.
+
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40014523","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
+<!-- {"label":"§ 39","id":"LBG40020762","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 39**
 **Bauliche Gestaltung und Einrichtung**
@@ -519,7 +546,7 @@ würde.
 (3) Die Schulen, insbesondere die Volks-, Hauptschulen, Neuen Mittelschulen und Sonderschulen, die Polytechnischen Schulen sowie die Berufsschulen, haben nach Tunlichkeit mit einem Turn- und Spielplatz und - vor allem die Hauptschulen und Neuen Mittelschulen - mit einem Turnsaal, ferner nach Bedarf mit einer Schulküche, einer Schulwerkstätte und einem Schulgarten, die Polytechnischen Schulen sowie die Berufsschulen mit den für die praktischen Unterrichtsgegenstände erforderlichen Lehrwerkstätten und Unterrichtsräumen ausgestattet zu sein. Die Landesregierung hat nähere Vorschriften über den Bau und die Einrichtung der öffentlichen Pflichtschulen durch Verordnung zu regeln; diese Vorschriften haben Bestimmungen über Lage, Ausmaß und Anlage der Gebäude und sonstigen Schulliegenschaften sowie über Art, Größe, Belichtung, Beleuchtung, Belüftung, Beheizung und Einrichtung der Räume sowie über die Wasserversorgung und behindertengerechte Gestaltung zu enthalten.
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG12006532","since":"1997-09-01","amended_by":"LGBl. Nr. 61/1997"} -->
+<!-- {"label":"§ 40","id":"LBG40020196","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 40**
 **Bauplatz-, Bauplan- und Verwendungsbewilligung; Widmung, widmungsgemäße Verwendung und Entwidmung**
@@ -527,14 +554,15 @@ würde.
 (2) Einer Bewilligung der Landesregierung nach Anhörung des Landesschulrates bedarf - unbeschadet der baurechtlichen Vorschriften - überdies der Bauplan der Herstellung sowie jeder baulichen Umgestaltung eines Schulgebäudes oder sonstiger Schulliegenschaften.
 (3) Nach erteilter Bewilligung gemäß Abs. 1 dürfen die in Betracht kommenden Baulichkeiten und Liegenschaften - soweit sich aus Abs. 4 und 5 nicht anderes ergibt - nur mehr für Schulzwecke verwendet werden.
 (4) Baulichkeiten und Liegenschaften, die gemäß Abs. 3 Schulzwecken gewidmet sind, darf der Schulerhalter - von Katastrophenfällen abgesehen - einer wenn auch nur vorübergehenden Mitverwendung für andere Zwecke nur mit vorheriger Bewilligung der Landesregierung nach Anhörung des Landesschulrates zuführen. Die Bewilligung ist zu versagen, wenn dadurch die Verwendung für Schulzwecke beeinträchtigt wird. Die Landesregierung kann die Mitverwendung von Schulliegenschaften, insbesondere für Zwecke der Volksbildung oder der körperlichen Ertüchtigung generell durch Verordnung bewilligen, soweit dadurch die Verwendung für Schulzwecke nicht beeinträchtigt wird.
+Anm.: laut LGBl. Nr. 44/2018 - (4) Baulichkeiten und Liegenschaften, die gemäß Abs. 3 Schulzwecken gewidmet sind, darf der Schulerhalter - von Katastrophenfällen abgesehen - einer wenn auch nur vorübergehenden Mitverwendung für andere Zwecke nur mit vorheriger Bewilligung der Bildungsdirektion zuführen. Die Bewilligung ist zu versagen, wenn dadurch die Verwendung für Schulzwecke beeinträchtigt wird. Die Bildungsdirektion kann die Mitverwendung von Schulliegenschaften, insbesondere für Zwecke der Volksbildung oder der körperlichen Ertüchtigung generell durch Verordnung bewilligen, soweit dadurch die Verwendung für Schulzwecke nicht beeinträchtigt wird. Das ist jedenfalls dann nicht der Fall, wenn Betreuungsangebote in den Ferienzeiten erfolgen.
 (5) Die Widmung von Baulichkeiten und Liegenschaften für Schulzwecke kann vom gesetzlichen Schulerhalter nur mit Bewilligung der Landesregierung nach Anhörung des Landesschulrates aufgehoben werden. Die Landesregierung kann nach Anhörung des Landesschulrates die Aufhebung der Widmung von Amts wegen anordnen, wenn die Baulichkeiten oder Liegenschaften für Schulzwecke nicht mehr geeignet sind.
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40019618","since":"2017-11-29","amended_by":"LGBl. Nr. 63/2017"} -->
+<!-- {"label":"§ 41","id":"LBG40020173","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 41**
 **Erhaltung**
-(1) Im Sinne dieses Gesetzes ist unter Erhaltung einer Schule die Bereitstellung und Instandhaltung des Schulgebäudes und der übrigen Schulliegenschaften, deren Reinigung, Beleuchtung und Beheizung, die Anschaffung und Instandhaltung der Einrichtung und Lehrmittel, die Deckung des sonstigen Sachaufwandes sowie die Beistellung des zur Betreuung des Schulgebäudes und der übrigen Schulliegenschaften allenfalls erforderlichen Hilfspersonals (wie Schulwart, Reinigungspersonal, Heizer), bei ganztägigen Schulformen auch die Vorsorge für die Verpflegung und die Beistellung der für die Tagesbetreuung (ausgenommen die Lernzeiten) erforderlichen Betreuungspersonen (§ 2 Abs. 6) sowie die Beistellung von Schulärzten zu verstehen.
+(1) Im Sinne dieses Gesetzes ist unter Erhaltung einer Schule die Bereitstellung und Instandhaltung des Schulgebäudes und der übrigen Schulliegenschaften, deren Reinigung, Beleuchtung und Beheizung, die Anschaffung und Instandhaltung der Einrichtung und Lehrmittel, die Deckung des sonstigen Sachaufwandes sowie die Beistellung des zur Betreuung des Schulgebäudes und der übrigen Schulliegenschaften allenfalls erforderlichen Hilfspersonals (zB Schulwart, Reinigungspersonal), bei ganztägigen Schulformen auch die Vorsorge für die Verpflegung und die Beistellung der für die Tagesbetreuung (ausgenommen die Lernzeiten) erforderlichen Betreuungspersonen (§ 2 Abs. 6) sowie die Beistellung von Schulärzten zu verstehen.
 (2) Die Kosten der Erhaltung einer öffentlichen Pflichtschule gliedern sich in den außerordentlichen und in den ordentlichen Schulsachaufwand.
 (3) Zum außerordentlichen Schulsachaufwand gehören die Kosten für
 - a) die Bereitstellung der Schulliegenschaften;
@@ -546,7 +574,7 @@ würde.
 - b) die Instandhaltung und Erneuerung der Schuleinrichtung;
 - c) die Instandhaltung der Lehrmittel und sonstigen Unterrichtsbehelfe;
 - d) die Reinigung, Beleuchtung und Beheizung und den sonstigen Betrieb der Schulliegenschaften mit Ausnahme der Wohnungen;
-- e) das zur Betreuung der Schulliegenschaften allenfalls erforderliche Hilfspersonal (zB Schulwart, Reinigungspersonal, Heizer, Kanzleikräfte etc.);
+- e) das zur Betreuung der Schulliegenschaften allenfalls erforderliche Hilfspersonal (zB Schulwart, Reinigungspersonal);
 - f) die Amts- und Kanzleierfordernisse der Schule, Post- und Rundfunkgebühren;
 - g) die Mieten, Steuern und sonstigen Abgaben für die Schulliegenschaften mit Ausnahme der Wohnungen;
 - h) den schulärztlichen Dienst nach § 2 Abs. 6;
@@ -555,7 +583,7 @@ würde.
 (5) Zu den Schulliegenschaften im Sinne dieses Gesetzes zählen insbesondere der Schulgrund, die Schulgebäude und die zur Schule gehörenden Nebengebäude, einzelne Schulräume, Lehrwerkstätten, Schulbauplätze, Turn- und Spielplätze, Pausenhöfe, Schulgärten, die im Schulgebäude oder in einem zur Schule gehörenden Nebengebäude untergebrachten Wohnungen für den Schulleiter, für die Lehrer und für den Schulwart sowie die öffentlichen Schülerheime.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40019619","since":"2017-11-29","amended_by":"LGBl. Nr. 63/2017"} -->
+<!-- {"label":"§ 42","id":"LBG40020763","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 42**
 **Schulerhaltungsbeiträge**
@@ -616,7 +644,7 @@ dies gilt auch für Schüler, deren Hauptwohnsitz in einem anderen Bundesland li
 Wenn ein gesetzlicher Schulerhalter oder eine zur Leistung von Schulerhaltungsbeiträgen verpflichtete Gebietskörperschaft den gesetzlichen Verpflichtungen nicht nachkommt, ist nach den Bestimmungen der Gemeindeordnung sowie des Eisenstädter und Ruster Stadtrechtes vorzugehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40018015","since":"2016-06-29","amended_by":"LGBl. Nr. 45/2016"} -->
+<!-- {"label":"§ 47","id":"LBG40020197","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 47**
 **Auflassung**
@@ -630,9 +658,32 @@ Wenn ein gesetzlicher Schulerhalter oder eine zur Leistung von Schulerhaltungsbe
 zu treffen.
 (5) Die Landesregierung hat die Auflassung einer Sonderschule zu verfügen, wenn die Voraussetzungen des § 34 nicht mehr gegeben sind; jeder Bezirk hat jedoch über einen Sonderschulstandort zu verfügen.
 (6) Die Landesregierung hat die Auflassung einer Polytechnischen Schule zu verfügen, wenn die Voraussetzungen des § 35 Abs. 1 nicht mehr gegeben sind; jeder Bezirk hat jedoch über einen Standort einer Polytechnischen Schule zu verfügen.
+Anm.: Laut LGBl. Nr. 44/2018
+**§ 47**
+**Auflassung**
+(1) Die Auflassung einer öffentlichen Pflichtschule sowie die Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform bedarf der Bewilligung der Bildungsdirektion. Im Verfahren zur Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform ist überdies das Schulforum (der Schulgemeinschaftsausschuss) zu hören.
+(2) Die Bildungsdirektion hat die Auflassung einer öffentlichen Pflichtschule sowie die Aufhebung der Bestimmung einer öffentlichen Schule als ganztägige Schulform von Amts wegen anzuordnen, wenn die Voraussetzungen für deren Bestand nicht mehr gegeben sind. Abs. 1 zweiter Satz ist anzuwenden.
+(3) Die Bildungsdirektion hat die Auflassung von Volksschulen mit weniger als 10 Schülerinnen und Schülern zu verfügen, außer der betroffene Schulstandort soll nachweislich als Teil eines Pflichtschulclusters gemäß § 38a oder eines Schulclusters mit Bundes- und Pflichtschulen gemäß§ 38b geführt werden. In diesem Fall kann der gesetzliche Schulerhalter unabhängig von der SchülerInnenzahl bei der Bildungsdirektion die Fortführung des betreffenden Schulstandortes beantragen. Im Falle der Auflassung des betreffenden Pflichtschulclusters gemäß § 47a hat die Bildungsdirektion die Auflassung des betreffenden Schulstandortes ab dem der Auflassung folgenden Schuljahr zu verfügen. Ausgenommen hievon sind die Volksschulen nach § 11 Abs. 4. Sofern eine Gemeinde nur mehr über einen Volksschulstandort verfügt, ist auf Antrag des Schulerhalters von der Auflassung dieser Volksschule abzusehen.
+(4) Die Bildungsdirektion hat ab dem Schuljahr 2016/2017 die Auflassung einer Neuen Mittelschule zu verfügen, wenn die Zahl der Schülerinnen und Schüler im vorangegangenen Unterrichtsjahr die Zahl 80 unterschritten hat, außer der betreffende Schulstandort soll nachweislich als Teil eines Pflichtschulclusters gemäß § 38a oder eines Schulclusters mit Bundes- und Pflichtschulen gemäß § 38b geführt werden. In diesem Fall kann der gesetzliche Schulerhalter unabhängig von der SchülerInnenzahl bei der Bildungsdirektion die Fortführung des betreffenden Schulstandortes beantragen. Im Falle der Auflassung des betreffenden Pflichtschulclusters gemäß § 47a hat die Bildungsdirektion die Auflassung des betreffenden Schulstandortes ab dem der Auflassung folgenden Schuljahr zu verfügen. Ausgenommen hievon sind die Neuen Mittelschulen nach § 17b Abs. 3. Wird in einem Verfahren hinsichtlich der Auflassung einer Neuen Mittelschule vom Schulerhalter der aufzulassenden Schule die Errichtung von Expositurklassen beantragt, kann die Bildungsdirektion bei Vorliegen der Voraussetzungen für die Errichtung von Expositurklassen (§ 17b Abs. 1 Z 2) einer in zumutbarer örtlicher Entfernung gelegenen Neuen Mittelschule die Auflassung bei gleichzeitiger Bewilligung der Expositurklassen bewilligen. § 17b Abs. 4 ist anzuwenden. Zusätzlich ist die Standortgemeinde der Expositurklassen zu hören.
+(4a) Die Erhaltung gemäß § 41 von Expositurklassen obliegt der Standortgemeinde, in welcher sich die jeweiligen Expositurklassen befinden. Bei der Errichtung von Expositurklassen gemäß § 17b Abs. 1 Z 2 ist
+- 1. eine schriftliche Vereinbarung zwischen dem gesetzlichen Schulerhalter, der Standortgemeinde der Expositurklassen und den beitragspflichtigen Gebietskörperschaften über die Aufteilung des Schulsachaufwandes und
+- 2. eine schriftliche Vereinbarung über einen Kostenbeitrag zur Erhaltung des Schulstandortes zwischen der Standortgemeinde der Expositurklassen und dem Land
+zu treffen.
+(5) Die Bildungsdirektion hat die Auflassung einer Sonderschule zu verfügen, wenn die Voraussetzungen des § 34 nicht mehr gegeben sind.
+(6) Die Bildungsdirektion hat die Auflassung einer Polytechnischen Schule zu verfügen, wenn die Voraussetzungen des § 35 Abs. 1 nicht mehr gegeben sind.
+
+## § 47a
+<!-- {"label":"§ 47a","id":"LBG40020188","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
+
+**§ 47a**
+**Auflassung von Pflichtschulclustern**
+(1) Pflichtschulcluster, die gemäß § 38a Abs. 3 errichtet wurden, sind von der Bildungsdirektion von Amts wegen aufzulassen, wenn die Voraussetzungen gemäß § 38a Abs. 2 und 3 nicht mehr vorliegen und die Beibehaltung des Schulclusters pädagogisch und organisatorisch nicht mehr zweckmäßig ist.
+(2) Pflichtschulcluster, die gemäß § 38a Abs. 4 errichtet wurden, sind auf Anregung des Schulerhalters, der Landesregierung oder des Zentralausschusses für die Landeslehrerinnen und Landeslehrer der betroffenen Schulen von der Bildungsdirektion aufzulassen, wenn die Beibehaltung des Schulclusters pädagogisch und organisatorisch nicht mehr zweckmäßig ist.
+(3) Die Auflassung eines Pflichtschulclusters erfolgt durch Verordnung der Bildungsdirektion. Die Schulerhalter sind vor Erlassung der Verordnung anzuhören. In dieser Verordnung ist der Zeitpunkt, zu dem die Auflassung des Pflichtschulclusters wirksam wird, festzulegen.
+(4) Wird eine öffentliche Pflichtschule, die einem Pflichtschulcluster gemäß § 38a Abs. 3 oder 4 angehört, aufgelassen und liegen hinsichtlich der verbleibenden Pflichtschulen die Voraussetzungen gemäß § 38a Abs. 2 und 3 oder gemäß § 38a Abs. 2 und 4 weiterhin vor, so hat die Bildungsdirektion mit Verordnung das Ausscheiden der betroffenen Pflichtschule aus dem Pflichtschulcluster und den Zeitpunkt, zu dem das Ausscheiden wirksam wird, festzustellen sowie die erforderlichen Anpassungen bei den Festlegungen gemäß § 38a Abs. 8 vorzunehmen. Die Schulerhalter sind vor Erlassung der Verordnung anzuhören. Ebenso hat die Bildungsdirektion vorzugehen, wenn zwar die Voraussetzungen gemäß § 38a Abs. 2 und 3 oder gemäß § 38a Abs. 2 und 4 nicht mehr gegeben sind, der Weiterbestand des Pflichtschulclusters aber aus organisatorischer und pädagogischer Sicht zweckmäßig ist. Andernfalls ist der Pflichtschulcluster von der Bildungsdirektion gemäß Abs. 3 aufzulassen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"LBG40014527","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
+<!-- {"label":"§ 48","id":"LBG40020764","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **Abschnitt IV**
 **Unterrichtszeit**
@@ -656,26 +707,19 @@ zu treffen.
 (9) Aus Gründen der Organisation oder der Schüler- beförderung kann für allgemeinbildende Pflichtschulen ein Tag je Unterrichtswoche durch Verordnung der Landesregierung schulfrei erklärt werden, sofern nicht bereits auf Grund des Abs. 8 eine Schulfreierklärung erfolgt ist. Die Schulfreierklärung kann sich auf einzelne Schulen, Schulstufen oder Klassen erstrecken.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG40007448","since":"2006-09-01","amended_by":"LGBl. Nr. 65/2006"} -->
+<!-- {"label":"§ 49","id":"LBG40020177","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 49**
-**Schultag**
-(1) Die Zahl der Unterrichtsstunden an einem Tag ist unter Bedachtnahme auf die im Lehrplan vorgesehene Wochenstundenzahl, die durchschnittliche Belastbarkeit der Schüler und die örtlichen Gegebenheiten festzusetzen, wobei sechs zusammenhängende Unterrichtsstunden pro Tag nicht überschritten werden dürfen.
-(2) Der Unterricht darf nicht vor 7 Uhr beginnen. Eine Ansetzung des Beginnes von Unterrichtsstunden vor 8 Uhr ist durch den Schulgemeinschaftsausschuß oder das Schulforum zulässig, wenn dies mit Rücksicht auf Fahrschüler oder aus anderen wichtigen Gründen, die durch die Stundenplangestaltung nicht beseitigt werden können, notwendig ist. Der Unterricht darf nicht nach 17.00 Uhr enden; in Ausnahmefällen darf er ab der 5. Schulstufe bis 18.00 Uhr dauern. Am Samstag darf der Unterricht längstens bis 12.30 Uhr dauern.
-(3) An ganztägigen Schulformen ist die Tagesbetreuung an allen Schultagen mit Ausnahme des Samstags bis mindestens 16.00 Uhr und längstens 18.00 anzubieten; während der Unterrichtsstunden (einschließlich der dazugehörigen Pausen) für die zur Tagesbetreuung angemeldeten Schüler entfällt die Betreuung. Eine Stunde der Tagesbetreuung umfaßt 50 Minuten und die Dauer einer allenfalls vorangehenden Pause, wobei eine Teilung der Stunde zulässig ist.
+(Anm.: entfallen mit LGBl. Nr. 44/2018)
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40014528","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
+<!-- {"label":"§ 50","id":"LBG40020178","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 50**
-**Unterrichtsstunden und Pausen**
-(1) Eine Unterrichtsstunde hat 50 Minuten zu dauern. Aus zwingenden Gründen - insbesondere wegen der Erreichung von fahrplanmäßigen Verkehrsmitteln durch eine überwiegende Zahl von Schülern - kann die Landesregierung die Dauer aller oder einzelner Unterrichtsstunden für einzelne Schulen durch Verordnung mit 45 Minuten festsetzen.
-(2) Zwischen den einzelnen Unterrichtsstunden sind ausreichende Pausen in der Dauer von mindestens fünf Minuten vorzusehen. In der Mittagszeit ist eine ausreichende Pause zur Einnahme eines Mittagessens und zur Vermeidung von Überanstrengung der Schüler festzusetzen. Wenn es die Art des Unterrichtsgegenstandes oder die Stundenplangestaltung erfordern, können bis zur 8. Schulstufe höchstens zwei, ab der 9. Schulstufe höchstens drei Unterrichtsstunden ohne Pause aneinander anschließen.
-(3) Unterrichtsstunden, in denen Schüler praktisch tätig sind, können in dem nach der Art des Unterrichtsgegenstandes notwendigen Ausmaß aneinander anschließen, wobei den Schülern die erforderlichen Ruhepausen entsprechend dem Arbeitsablauf einzeln oder in Gruppen zu gewähren sind.
-(4) In der Vorschulstufe, in der Grundschule sowie in Sonderschulen, die nicht nach dem Lehrplan der Hauptschule, der Neuen Mittelschule oder der Polytechnischen Schule geführt werden, dürfen Unterrichtseinheiten in Abweichung von Abs. 1 festgesetzt werden, wobei die Gesamtdauer der Unterrichtseinheiten für die einzelnen Unterrichtsgegenstände in einer Woche den im Lehrplan jeweils vorgesehenen Wochenstundenausmaß zu entsprechen hat.
+(Anm.: entfallen mit LGBl. Nr. 44/2018)
 
 ## § 51
-<!-- {"label":"§ 51","id":"LBG40012454","since":"2011-09-01","amended_by":"LGBl. Nr. 56/2011"} -->
+<!-- {"label":"§ 51","id":"LBG40020765","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **B. Unterrichtszeit für Berufsschulen**
 **§ 51**
@@ -696,18 +740,16 @@ anzuordnen.
 (6) Der Samstag kann durch Verordnung der Landesregierung schulfrei erklärt werden. Die Schulfreierklärung kann für den Bereich des Landes, für einzelne Schulen, einzelne Schulstufen oder einzelne Klassen erfolgen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG12005279","since":"1995-06-23"} -->
+<!-- {"label":"§ 52","id":"LBG40020180","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 52**
-**Schultag**
-Die Zahl der Unterrichtsstunden an einem Tag ist unter Bedachtnahme auf die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für eine Schulstufe, die durchschnittliche Belastbarkeit der Schüler und die örtlichen Gegebenheiten festzusetzen. Die Zahl der Unterrichtsstunden in den Pflichtgegenständen an einem Tag darf neun nicht übersteigen.
+(Anm.: entfallen mit LGBl. Nr. 44/2018)
 
 ## § 53
-<!-- {"label":"§ 53","id":"LBG12005280","since":"1995-06-23"} -->
+<!-- {"label":"§ 53","id":"LBG40020181","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **§ 53**
-**Unterrichtsstunden und Pausen**
-Die Bestimmungen des § 50 Abs. 1 bis 3 sind mit der Maßgabe anzuwenden, daß im Sinne des § 50 Abs. 2 drei Unterrichtsstunden ohne Pause aneinander anschließen können.
+(Anm.: entfallen mit LGBl. Nr. 44/2018)
 
 ## § 54
 <!-- {"label":"§ 54","id":"LBG12005281","since":"1995-06-23"} -->
@@ -726,24 +768,35 @@ Die Bestimmungen des § 50 Abs. 1 bis 3 sind mit der Maßgabe anzuwenden, daß i
 Die Landesregierung kann zur Erprobung von Schulzeitregelungen Schulversuche durchführen, bei denen von den Bestimmungen der Unterabschnitte A und B über die Unterrichtszeit abgewichen wird. Die Anzahl der Klassen, an denen solche Schulversuche durchgeführt werden, darf 5 v.H. der Anzahl der in der jeweiligen Schulart bestehenden Klassen nicht übersteigen. Derartige Schulversuche dürfen nur soweit durchgeführt werden, als dadurch in die Vollziehung des Bundes fallende Angelegenheiten nicht berührt werden.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40014529","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
+<!-- {"label":"§ 56","id":"LBG40020183","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
 **Abschnitt V**
-**Schlußbestimmungen**
+**Organe der Bildungsverwaltung**
 **§ 56**
-**Verordnungen**
-(1) Vor der Erlassung von Verordnungen auf Grund dieses Gesetzes ist der Landesschulrat (Kollegium) zu hören. Solche Verordnungen können bereits von dem der Kundmachung des Gesetzes folgenden Tag an erlassen werden, sie dürfen jedoch frühestens mit dem Inkrafttreten der ihr jeweils zugrundeliegenden Bestimmung dieses Gesetzes in Kraft gesetzt werden. Verordnungen zur Festsetzung von Schulsprengeln gemäß § 38 Abs. 7 können auch rückwirkend in Kraft gesetzt werden.
-(2) Beziehen sich die auf Grund des Abschnittes IV zu erlassenden Verordnungen nur auf einzelne Schulen, so sind sie abweichend von den sonst geltenden Bestimmungen über die Kundmachung solcher Verordnungen durch Anschlag in der betreffenden Schule kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Die Erziehungsberechtigten der Schüler sind in geeigneter Weise auf diese Kundmachung hinzuweisen.
+**Präsidentin oder Präsident der Bildungsdirektion**
+(1) Die Landeshauptfrau oder der Landeshauptmann steht der Bildungsdirektion als Präsident vor.
+(2) Die Funktion der Präsidentin oder des Präsidenten der Bildungsdirektion beginnt mit dem der Kundmachung des Gesetzes LGBl. Nr. 44/2018 folgenden Monatsersten.
+
+## § 56a
+<!-- {"label":"§ 56a","id":"LBG40020189","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
+
+**§ 56a**
+**Betrauung eines Mitglieds der Landesregierung durch Verordnung**
+(1) Die Landeshauptfrau oder der Landeshauptmann kann ein Mitglied der Landesregierung durch Verordnung mit der Ausübung der Funktion der Präsidentin oder des Präsidenten betrauen.
+(2) Eine Betrauung nach Abs. 1 beginnt frühestens mit dem der Kundmachung der Verordnung folgenden Monatsersten.
+(3) Eine Verordnung der Landeshauptfrau oder des Landeshauptmanns nach Abs. 1 ist im Landesgesetzblatt für Burgenland kundzumachen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40019620","since":"2017-11-29","amended_by":"LGBl. Nr. 63/2017"} -->
+<!-- {"label":"§ 57","id":"LBG40020191","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
 
+**Abschnitt VI**
+**Schlußbestimmungen**
 **§ 57**
 **Übergangsbestimmung**
 Die bestehenden Hauptschulen werden beginnend mit dem Schuljahr 2012/2013 nach Maßgabe des § 130a Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 129/2017, zu Neuen Mittelschulen weiterentwickelt. Dabei ist vom Fortbestand der bestehenden Schulen (Schulstandorte) auszugehen; jeweils bestehende Bewilligungen erstrecken sich fortan auf die Neue Mittelschule.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40019621","since":"2017-11-29","amended_by":"LGBl. Nr. 63/2017"} -->
+<!-- {"label":"§ 58","id":"LBG40020766","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **§ 58**
 **Wirksamkeitsbeginn, Außerkrafttreten früherer Rechtsvorschriften**
@@ -769,6 +822,20 @@ hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
 (12) Hinsichtlich des Inkrafttretens des Gesetzes LGBl. Nr. 63/2017 wird Folgendes festgelegt:
 - 1. Die Überschrift des § 5, § 5 Abs. 3 und 4, § 10 Abs. 4, § 11 Abs. 2 und 5, § 12 Abs. 1 und § 17a Abs. 2 sowie § 2 Abs. 6, § 12 Abs. 2, § 16 Abs. 2, § 17c Abs. 2 und § 24 Abs. 2 in der Fassung der Z 1 treten mit 1. September 2016 in Kraft;
 - 2. § 7 Abs. 4, § 19 Abs. 6, § 26 Abs. 1, § 34, § 38 Abs. 4, 8 und 9, § 41 Abs. 1 und 4, § 42 Abs. 4 und § 57 sowie § 12 Abs. 2, § 16 Abs. 2, § 17c Abs. 2, § 24 Abs. 2 und § 42 Abs. 8 in der Fassung der Z 10, treten mit dem der Kundmachung folgenden Tag in Kraft.
+
+## § 59
+<!-- {"label":"§ 59","id":"LBG40020190","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
+
+**§ 59**
+**Verweisungen**
+Soweit in diesem Landesgesetz auf Bundesgesetze verwiesen wird, sind diese, wenn nicht eine bestimmte Fassung angeführt ist, in folgender Fassung anzuwenden:
+- 1. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017;
+- 2. Pflichtschulerhaltungs-Grundsatzgesetz, BGBl. Nr. 163/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017;
+- 3. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2017;
+- 4. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017;
+- 5. Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017;
+- 6. Schulunterrichtsgesetz - SchUG, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017;
+- 7. Minderheiten-Schulgesetz für das Burgenland, BGBl. Nr. 641/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40016090","since":"1999-09-28","amended_by":"LGBl. Nr. 46/1996"} -->
@@ -861,7 +928,7 @@ Oberpullendorf
 (im ehem. Gemeinde- bzw. Ortsteil Mitterpullendorf).
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"LBG40014531","since":"2012-09-01","amended_by":"LGBl. Nr. 35/2013"} -->
+<!-- {"label":"Anl. 3","id":"LBG40020767","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
 
 **Anhang C zum Bgld. Pflichtschul- gesetz (§ 33 Abs. 3)**
 **Hauptschulen bzw. Neue Mittelschulen im Einzugsbereich zweisprachiger Volksschulen:**
