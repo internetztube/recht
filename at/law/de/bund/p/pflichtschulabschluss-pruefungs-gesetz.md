@@ -65,15 +65,15 @@ Die Prüfungsgebiete gemäß lit. a bis d können nach Wahl des Prüfungskandida
 (5) Der Entfall von Prüfungsgebieten ist nur in dem Maß zulässig, als – auch unter Bedachtnahme auf allfällige Anerkennungen gemäß § 9 Abs. 6 – zumindest eine Teilprüfung gemäß Abs. 1 vor der zuständigen Prüfungskommission (§ 4) abzulegen ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40141536","since":"2012-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR40197028","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Prüfungskommission der Pflichtschulabschluss-Prüfung**
 § 4. (1) Die Prüfungskommission der Pflichtschulabschluss-Prüfung sowie von Teilprüfungen derselben besteht jeweils aus dem oder der Vorsitzenden und einem Prüfer oder einer Prüferin pro Teilprüfung.
-(2) Vorsitzender oder Vorsitzende ist der Leiter oder die Leiterin der Schule, an welcher die Zulassung zur Pflichtschulabschluss-Prüfung erfolgt ist. Der Schulleiter oder die Schulleiterin kann die Vorsitzführung einem Lehrer oder einer Lehrerin der betreffenden Schule übertragen.
+(2) Vorsitzender oder Vorsitzende ist der Leiter oder die Leiterin der Schule, an welcher die Zulassung zur Pflichtschulabschluss-Prüfung erfolgt ist. Der Schulleiter oder die Schulleiterin oder bei Schulen, die an einem Schulcluster beteiligt sind, der Leiter oder die Leiterin des Schulclusters kann die Vorsitzführung einem Lehrer oder einer Lehrerin der betreffenden Schule übertragen.
 (3) Die Prüfer oder Prüferinnen für die einzelnen Teilprüfungen sind vom Vorsitzenden oder von der Vorsitzenden zu bestellende Lehrer oder Lehrerinnen der betreffenden Schule.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40141537","since":"2012-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40197029","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Durchführung der Pflichtschulabschluss-Prüfung**
 § 5. (1) Die Pflichtschulabschluss-Prüfung kann nach Wahl des Prüfungskandidaten oder der Prüfungskandidatin an einem Prüfungstermin oder in Teilprüfungen an verschiedenen Prüfungsterminen abgelegt werden. Die Festlegung der Prüfungstermine hat durch den Vorsitzenden oder die Vorsitzende zu erfolgen, wobei Wünschen des Prüfungskandidaten oder der Prüfungskandidatin nach Möglichkeit zu entsprechen ist.
@@ -81,7 +81,7 @@ Die Prüfungsgebiete gemäß lit. a bis d können nach Wahl des Prüfungskandida
 (3) Nicht oder mit „Nicht genügend“ beurteilte Teilprüfungen dürfen jeweils nach Ablauf zumindest eines Monats drei Mal wiederholt werden.
 (4) Dem Vorsitzenden oder der Vorsitzenden obliegt die Leitung der Prüfung. Er oder sie hat für einen ordnungsgemäßen Prüfungsablauf zu sorgen.
 (5) Mündliche Teilprüfungen sowie die Präsentation und Diskussion einer Projektarbeit gemäß § 3 Abs. 1 Z 4 sind öffentlich und vor der jeweiligen Prüfungskommission abzulegen.
-(6) Der Schulleiter oder die Schulleiterin hat einen Schriftführer oder eine Schriftführerin mit der Protokollführung zu beauftragen.
+(6) Der Schulleiter oder die Schulleiterin oder bei Schulen, die an einem Schulcluster beteiligt sind, der Leiter oder die Leiterin des Schulclusters hat einen Schriftführer oder eine Schriftführerin mit der Protokollführung zu beauftragen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40141538","since":"2012-09-01"} -->
