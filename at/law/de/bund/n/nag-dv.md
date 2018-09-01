@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Aufenthaltstitel (§ 8 Abs. 1 NAG) werden als Karte entsprechend der Verordnung (EG) Nr. 1030/2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatsangehörige, ABl. Nr. L 157 vom 15.06.2002 S. 1 in der Fassung der Änderung durch die Verordnung (EG) Nr. 380/2008, ABl. Nr. L 115 vom 29.4.2008 S. 1, erteilt und sind nach dem Muster der Anlage A auszustellen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40196728","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40207199","since":"2018-09-01","amended_by":"BGBl. II Nr. 229/2018"} -->
 
 **Aufenthaltstitel**
 § 2. (1) Ein Aufenthaltstitel zur Niederlassung kann erteilt werden als:
@@ -41,14 +41,17 @@ language_status: "official"
 - 2. „Mobiler unternehmensintern transferierter Arbeitnehmer („mobile ICT“)“ (§ 58a NAG);
 - 3. „Betriebsentsandter“ (§ 59 NAG);
 - 4. „Selbständiger“ (§ 60 NAG);
-- 5. „Sonderfälle unselbständiger Erwerbstätigkeit“ (§ 62 NAG);
-- 6. „Schüler“ (§ 63 NAG);
-- 7. „Studierender“ (§ 64 NAG);
-- 8. „Sozialdienstleistender“ (§ 66 NAG);
-- 9. „Familiengemeinschaft“ (§ 69 NAG).
+- 5. „Forscher-Mobilität“ (§ 61 NAG);
+- 6. „Sonderfälle unselbständiger Erwerbstätigkeit“ (§ 62 NAG);
+- 7. „Schüler“ (§ 63 NAG);
+- 8. „Student“ (§ 64 NAG);
+- 9. „Sozialdienstleistender“ (§ 66 NAG);
+- 10. „Freiwillige“ (§ 67 NAG);
+- 11. „Familiengemeinschaft“ (§ 69 NAG).
 (3) Der Bezeichnung der Aufenthaltstitel sind gegebenenfalls der jeweilige Aufenthaltszweck (Abs. 2) und eine diesem entsprechende Information über den Zugang zum Arbeitsmarkt beizufügen.
 (4) Der Bezeichnung der Aufenthaltsbewilligung „Familiengemeinschaft“ ist an Stelle der Information über den Zugang zum Arbeitsmarkt ein Hinweis auf den Aufenthaltszweck der Aufenthaltsbewilligung des Drittstaatsangehörigen, von der die Aufenthaltsbewilligung „Familiengemeinschaft“ abgeleitet wird (§ 69 NAG), beizufügen.
-(Anm.: Abs. 5 aufgehoben durch Z 5, BGBl. II Nr. 231/2017)
+(5) Der Bezeichnung der Niederlassungsbewilligung „Forscher“, die an Teilnehmer eines Unions- oder multilateralen Programms mit Mobilitätsmaßnahmen ausgestellt werden oder für die eine Vereinbarung zwischen zwei oder mehreren Hochschuleinrichtungen gilt, ist ein Hinweis auf das betreffende Programm oder die Vereinbarung beizufügen.
+(6) Der Bezeichnung der Aufenthaltsbewilligung „Student“, die an Teilnehmer eines Unions- oder multilateralen Programms mit Mobilitätsmaßnahmen ausgestellt werden oder für die eine Vereinbarung zwischen zwei oder mehreren Hochschuleinrichtungen gilt, ist ein Hinweis auf das betreffende Programm oder die Vereinbarung beizufügen.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40196729","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
@@ -122,7 +125,7 @@ language_status: "official"
 (4) Im Fall eines Verlängerungsantrages auf Ausstellung eines weiteren Aufenthaltstitels „Daueraufenthalt – EU“ entfällt das Erfordernis der Vorlage der Urkunden und Nachweise gemäß Abs. 1 Z 4 bis 7.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40196731","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40207200","since":"2018-09-01","amended_by":"BGBl. II Nr. 229/2018"} -->
 
 **Weitere Urkunden und Nachweise für Aufenthaltsbewilligungen**
 § 8. Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung einer Aufenthaltsbewilligung folgende weitere Urkunden und Nachweise anzuschließen:
@@ -144,25 +147,35 @@ language_status: "official"
   - g) Firmenbuchauszug, der darlegt, dass der Arbeitgeber oder die aufnehmende Niederlassung eine echte Geschäftstätigkeit ausübt und sich nicht in Insolvenz befindet;
 - 3. für eine Aufenthaltsbewilligung „Betriebsentsandter“: Sicherungsbescheinigung oder Beschäftigungsbewilligung als Betriebsentsandter oder Nachweis, dass ein Fall des § 18 Abs. 3 Z 2 oder 3, Abs. 3a oder Abs. 12 AuslBG vorliegt;
 - 4. für eine Aufenthaltsbewilligung„Selbständiger“: schriftlicher Werkvertrag über die Leistung einer bestimmten selbständigen Tätigkeit, die länger als sechs Monate bestehen wird;
-- 5. für eine Aufenthaltsbewilligung„Sonderfälle unselbständiger Erwerbstätigkeit“:
+- 5. für eine Aufenthaltsbewilligung „Forscher-Mobilität“:
+  - a) gültiger Aufenthaltstitel „Forscher“ eines anderen Mitgliedstaats;
+  - b) die mit der Forschungseinrichtung (§ 71 Abs. 1 NAG) abgeschlossene Aufnahmevereinbarung (§ 43d NAG);
+- 6. für eine Aufenthaltsbewilligung„Sonderfälle unselbständiger Erwerbstätigkeit“:
   - a) der dieser Tätigkeit zugrunde liegende Dienstvertrag;
   - b) erforderlichenfalls die Anzeigebestätigung des Arbeitsmarktservice nach dem Ausländerbeschäftigungsgesetz;
-- 6. für eine Aufenthaltsbewilligung„Schüler“:
-  - a) schriftliche Bestätigung der Schule oder der nichtschulischen Bildungseinrichtung über die Aufnahme des Schülers, sofern der Schüler nicht eine Pflichtschule besucht;
+- 7. für eine Aufenthaltsbewilligung„Schüler“:
+  - a) schriftliche Bestätigung der Schule oder der nichtschulischen Bildungseinrichtung über die Aufnahme des Schülers, sofern der Schüler nicht eine Pflichtschule besucht oder besuchen wird;
   - b) bei minderjährigen Schülern ein Nachweis über die Pflege und Erziehung des Schülers durch eine volljährige, in Österreich wohnhafte natürliche Person;
   - c) im Fall eines Verlängerungsantrages ein schriftlicher Nachweis der Schule oder der nichtschulischen Bildungseinrichtung über den Schulerfolg im vorangegangenen Schuljahr und in den Fällen des § 63 Abs. 1 Z 5 NAG darüber hinaus über die Aufnahme als ordentlicher Schüler;
-- 7. für eine Aufenthaltsbewilligung„Studierender“:
-  - a) Aufnahmebestätigung der Universität, der Fachhochschule, der akkreditierten Privatuniversität, der Pädagogischen Hochschule, der anerkannten privaten Pädagogischen Hochschule, des anerkannten privaten Studienganges oder des anerkannten privaten Hochschullehrganges;
-  - b) im Fall eines Verlängerungsantrages ein schriftlicher Nachweis der Universität, der Fachhochschule, der akkreditierten Privatuniversität, der Pädagogischen Hochschule, der anerkannten privaten Pädagogischen Hochschule, des anerkannten privaten Studienganges oder des anerkannten privaten Hochschullehrganges über den Studienerfolg im vorangegangenen Studienjahr, insbesondere ein Studienerfolgsnachweis gemäß § 75 Abs. 6 des Universitätsgesetzes 2002 (UG), BGBl. I Nr. 120 idF BGBl. I Nr. 131/2015 sowie ein aktuelles Studienblatt und eine Studienbestätigung gemäß § 62 Abs. 4 UG;
-  - c) im Fall eines Verlängerungsantrages nach § 64 Abs. 4 NAG ein schriftlicher Nachweis über den erfolgreichen Abschluss eines Studiums gemäß § 64 Abs. 1 Z 2 NAG;
-- 8. für eine Aufenthaltsbewilligung„Sozialdienstleistender“:
+- 8. für eine Aufenthaltsbewilligung „Student“:
+  - a) Aufnahmebestätigung der Universität, der Fachhochschule, der akkreditierten Privatuniversität oder der öffentlichen oder privaten Pädagogischen Hochschule;
+  - b) im Fall eines Verlängerungsantrages ein schriftlicher Nachweis der Universität, der Fachhochschule, der akkreditierten Privatuniversität oder der öffentlichen oder privaten Pädagogischen Hochschule über den Studienerfolg im vorangegangenen Studienjahr, insbesondere ein Studienerfolgsnachweis gemäß § 74 Abs. 6 des Universitätsgesetzes 2002 (UG), BGBl. I Nr. 120 idF BGBl. I Nr. 56/2018 sowie ein aktuelles Studienblatt und eine Studienbestätigung gemäß § 62 Abs. 4 UG; im Fall des § 64 Abs. 1 Z 4 NAG zusätzlich ein Nachweis über die Zulassung zu einem Studium gemäß § 64 Abs. 1 Z 2 NAG innerhalb von zwei Jahren;
+  - c) im Fall eines erstmaligen Antrages nach § 64 Abs. 1 Z 7 NAG ein schriftlicher Nachweis über den erfolgreichen Abschluss eines Studiums gemäß § 64 Abs. 1 Z 2 NAG, einen Nachweis über die Aufnahme zu einer gesetzlich verpflichtenden fachlichen Ausbildung sowie im Fall eines Verlängerungsantrages einen Nachweis über einen angemessenen Ausbildungsfortschritt nach Maßgabe der der jeweiligen Ausbildung zugrundeliegenden gesetzlichen Vorschrift;
+  - d) im Fall eines Verlängerungsantrages nach § 64 Abs. 4 NAG ein schriftlicher Nachweis über den erfolgreichen Abschluss eines Studiums oder einer Ausbildung gemäß § 64 Abs. 1 Z 2, 3, 5 oder 7 NAG;
+  - e) gegebenenfalls Nachweis über die Teilnahme an einem Unions- oder multilateralen Programm mit Mobilitätsmaßnahmen oder das Vorliegen einer Vereinbarung zwischen zwei oder mehreren Hochschuleinrichtungen;
+- 9. für eine Aufenthaltsbewilligung„Sozialdienstleistender“:
   - a) schriftliche Erklärung der Organisation über ihre Überparteilichkeit und Gemeinnützigkeit;
   - b) schriftliche Erklärung des Antragstellers, dass der zu erbringende Dienst nicht dem AuslBG unterliegt und bei einer überparteilichen und gemeinnützigen Organisation erbracht wird, die selbst keine Erwerbszwecke verfolgt;
   - c) Beschreibung der vom Antragsteller zu erbringenden Tätigkeit;
   - d) Haftungserklärung der Organisation.
+- 10. für eine Aufenthaltsbewilligung „Freiwillige“:
+  - a) die Vereinbarung über die Ableistung des Freiwilligendienstes mit der aufnehmenden Organisation;
+  - b) gegebenenfalls Haftungserklärung der Organisation;
+- 11. Für eine Aufenthaltsbewilligung „Familiengemeinschaft“:
+  - a) gegebenenfalls der Nachweis, dass sich der Antragsteller als Familienangehöriger des Inhabers der Aufenthaltsbewilligung „Forscher-Mobilität“ bereits im anderen Mitgliedstaat aufgehalten hat.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40196732","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
+<!-- {"label":"§ 9","id":"NOR40207201","since":"2018-09-01","amended_by":"BGBl. II Nr. 229/2018"} -->
 
 **Weitere Urkunden und Nachweise für Aufenthaltstitel gemäß § 8 Abs. 1 Z 1 bis 3 NAG**
 § 9. (1) Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels „Rot-Weiß-Rot – Karte“ gemäß §§ 41 Abs. 1 oder 49 Abs. 2 NAG folgende weitere Urkunden und Nachweise anzuschließen, sofern diese nicht bereits vor der Erteilung eines Visums gemäß § 24a Abs. 2 FPG eingereicht wurden:
@@ -236,10 +249,10 @@ Diese Bestimmung gilt auch für Fälle des § 49 Abs. 2 NAG, sofern gemäß § 4
   - a) Urkunde über den erfolgreichen Abschluss des Studiums;
   - b) Nachweis über den Status der Universität oder sonstigen tertiären Bildungseinrichtung;
 - 2. Arbeitgebererklärung nach dem Ausländerbeschäftigungsgesetz.
-(7) Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels „Rot-Weiß-Rot – Karte plus“ gemäß § 41a Abs. 10 NAG ein Nachweis, dass sich der Minderjährige auf Grund eines Gerichtsbeschlusses, kraft Gesetzes oder einer Vereinbarung nicht bloß vorübergehend in der Obhut von Pflegeeltern oder des Jugendwohlfahrtsträgers befindet, anzuschließen.
+(7) Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels „Rot-Weiß-Rot – Karte plus“ gemäß § 41a Abs. 10 NAG ein Nachweis, dass sich der Minderjährige auf Grund eines Gerichtsbeschlusses, kraft Gesetzes oder einer Vereinbarung nicht bloß vorübergehend in der Obhut von Pflegeeltern oder des Kinder- und Jugendhilfeträgers befindet, anzuschließen.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40196733","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
+<!-- {"label":"§ 9a","id":"NOR40207202","since":"2018-09-01","amended_by":"BGBl. II Nr. 229/2018"} -->
 
 **Weitere Urkunden und Nachweise für Aufenthaltstitel gemäß § 8 Abs. 1 Z 4 bis 6 und 9 bis 11 NAG**
 § 9a. Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels gemäß § 8 Abs. 1 Z 4 bis 6 und 9 bis 11 NAG folgende weitere Urkunden und Nachweise anzuschließen:
@@ -261,7 +274,9 @@ Diese Bestimmung gilt auch für Fälle des § 49 Abs. 2 NAG, sofern gemäß § 4
   - b) im Fall einer selbständigen künstlerischen Tätigkeit: der dieser Tätigkeit zugrunde liegende schriftliche Vertrag;
   - c) Nachweis über die künstlerische Ausbildung oder Beschreibung der bisherigen künstlerischen Tätigkeit;
 - 5. für eine „Niederlassungsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“: der dieser Tätigkeit zugrunde liegende Dienstvertrag;
-- 6. für eine „Niederlassungsbewilligung – Forscher“: die Aufnahmevereinbarung der zertifizierten Forschungseinrichtung;
+- 6. für eine „Niederlassungsbewilligung – Forscher“:
+  - a) die mit der Forschungseinrichtung (§ 71 Abs. 1 NAG) abgeschlossene Aufnahmevereinbarung (§ 43d NAG);
+  - b) im Fall eines Verlängerungsantrages gemäß § 43c Abs. 2 NAG ein schriftlicher Nachweis über den erfolgreichen Abschluss der Forschungstätigkeit gemäß § 43c Abs. 1 Z 2 NAG.
 
 ## § 9b
 <!-- {"label":"§ 9b","id":"NOR40196734","since":"2017-10-01","amended_by":"BGBl. II Nr. 231/2017"} -->
@@ -395,7 +410,7 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
   - b) bei Kindern über 18 Jahre und bei Angehörigen in aufsteigender Linie als Aufenthaltstitel „Daueraufenthalt – EG“.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40160273","since":"2014-01-01","amended_by":"BGBl. II Nr. 481/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40207203","since":"2018-09-01","amended_by":"BGBl. II Nr. 229/2018"} -->
 
 **6. Abschnitt**
 **Schlussbestimmungen**
@@ -405,6 +420,7 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (3) Bestätigungen über die rechtzeitige Stellung eines Verlängerungsantrages nach dem Muster der Anlage G in der Fassung vor der Verordnung der Bundesministerin für Inneres, BGBl. II Nr. 481/2013, dürfen bis zum Ablauf des 31. Dezember 2015 weiter verwendet werden.
 (4) Vor dem 1. Jänner 2014 oder gemäß § 81 Abs. 23 NAG nach Ablauf des 31. Dezember 2013 ausgestellte Aufenthaltsbewilligungen gemäß § 69a Abs. 1 Z 1 bis 3 NAG gelten innerhalb ihrer Gültigkeitsdauer als „Aufenthaltsberechtigung besonderer Schutz“ gemäß § 57 AsylG 2005 weiter.
 (5) Vor dem 1. Jänner 2014 ausgestellte Aufenthaltsbewilligungen gemäß § 69a Abs. 1 Z 4 NAG gelten innerhalb ihrer Gültigkeitsdauer und ihres Berechtigungsumfanges weiter.
+(6) Bestätigungen über die rechtzeitige Stellung eines Verlängerungsantrages gemäß § 10 können im Zeitraum vom 1. September 2018 bis zum Ablauf des 31. Dezember 2019 auch nach dem Muster der Anlage G in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 229/2018, ausgestellt werden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40207204","since":"2018-08-31","amended_by":"BGBl. II Nr. 229/2018"} -->
@@ -464,10 +480,10 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 /Dokumente/Bundesnormen/NOR40129627/image001.png
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40160276","since":"2014-01-01","amended_by":"BGBl. II Nr. 481/2013"} -->
+<!-- {"label":"Anl. 7","id":"NOR40207205","since":"2018-09-01","amended_by":"BGBl. II Nr. 229/2018"} -->
 
 **Anlage G**
-/Dokumente/Bundesnormen/NOR40160276/image001.png
+(Anm.: Anlage G als PDF dokumentiert)
 
 ## Anl. 8
 <!-- {"label":"Anl. 8","id":"NOR40115165","since":"2010-01-01","amended_by":"BGBl. II Nr. 498/2009"} -->
