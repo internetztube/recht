@@ -19,14 +19,14 @@ language_status: "official"
 § 1. Das Bundesamt für Fremdenwesen und Asyl (Bundesamt) besteht als eine dem Bundesminister für Inneres unmittelbar nachgeordnete Behörde mit bundesweiter Zuständigkeit.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40171012","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40205488","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Organisation**
 § 2. (1) An der Spitze des Bundesamtes steht der Direktor. Im Fall seiner Verhinderung sind die Aufgaben von einem seiner beiden Stellvertreter wahrzunehmen.
 (2) Das Bundesamt hat seinen Sitz in Wien und jeweils eine Regionaldirektion in jedem Bundesland. Darüber hinaus kann der Direktor des Bundesamtes Außenstellen der Regionaldirektionen einrichten, um alle anfallenden Verfahren in verwaltungsökonomischer Weise und ohne unnötigen Verzug durchführen und abschließen zu können.
 (3) Die Zahl der Organisationseinheiten im Bundesamt, in den Regionaldirektionen und in den Außenstellen sowie die Aufteilung der Geschäfte in diesen, sind in einer vom Direktor zu erlassenden Geschäftseinteilung im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung festzulegen.
 (4) Der Direktor hat durch Ausbildung und berufsbegleitende Fortbildung der Mitarbeiter des Bundesamtes deren Qualifikation sicherzustellen.
-(5) Der Direktor des Bundesamtes kann Bedienstete zur Ausübung von gemäß §§ 38 Abs. 1 Z 4 und 5 und Abs. 2, 39 Abs. 1 und 42 Abs. 1 BFA-Verfahrensgesetzes (BFA-VG), BGBl. I Nr. 87/2012 vorgesehener Befehls- und Zwangsgewalt ermächtigen, sofern diese dafür geeignet und besonders geschult sind. Für diese Organe gilt die Verordnung des Bundesministers für Inneres, mit der Richtlinien für das Einschreiten der Organe des öffentlichen Sicherheitsdienstes erlassen werden – RLV, BGBl. Nr. 266/1993.
+(5) Der Direktor des Bundesamtes kann Bedienstete zur Ausübung von gemäß §§ 38 Abs. 1 Z 3 und 4 und Abs. 2, 39 Abs. 1 und 42 Abs. 1 BFA-Verfahrensgesetzes (BFA-VG), BGBl. I Nr. 87/2012 vorgesehener Befehls- und Zwangsgewalt ermächtigen, sofern diese dafür geeignet und besonders geschult sind. Für diese Organe gilt die Verordnung des Bundesministers für Inneres, mit der Richtlinien für das Einschreiten der Organe des öffentlichen Sicherheitsdienstes erlassen werden – RLV, BGBl. Nr. 266/1993.
 (6) Die Organe des öffentlichen Sicherheitsdienstes haben das Bundesamt bei der Erfüllung seiner Aufgaben, insbesondere durch Wahrnehmung der ihnen gemäß §§ 36 bis 47 BFA-VG eingeräumten Aufgaben und Befugnisse, zu unterstützen.
 
 ## § 2a
@@ -81,6 +81,14 @@ Die gesammelten Tatsachen sind länderspezifisch zusammenzufassen, nach objektiv
 unentgeltlich zur Verfügung. Andere Behörden oder Personen haben für die Auskunftserteilung Verwaltungsabgaben zu entrichten, die vom Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzusetzen sind.
 (7) Stellt ein Benutzer nach Abs. 6 Z 1, 2, 3 oder 5 fest, dass eine in der Staatendokumentation enthaltene Information nicht oder nicht mehr den Tatsachen entspricht, ist dies dem Bundesamt mitzuteilen. Andere Personen sind berechtigt, diese Tatsachen dem Bundesamt mitzuteilen.
 (8) Das Bundesamt kann sich bei der Führung der Staatendokumentation Dritter bedienen.
+
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40205490","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+
+**Information der Medien**
+§ 5a. (1) Dem Bundesamt obliegt die Information der Medien (§ 1 Mediengesetz – MedienG, BGBl. Nr. 314/1981) über von diesem geführte Verfahren nach Maßgabe der nachstehenden Absätze unter Berücksichtigung des Interesses der Öffentlichkeit an sachlicher Information über Verfahren, die öffentliche Bedeutung erlangt haben.
+(2) Eine Information der Medien ist nur zulässig, wenn durch ihren Zeitpunkt und Inhalt die Persönlichkeitsrechte der betroffenen Personen sowie der Anspruch auf ein faires Verfahren nicht verletzt werden.
+(3) Auskünfte sind nicht zu erteilen, soweit schutzwürdige Geheimhaltungsinteressen, insbesondere der betroffenen Personen oder ihrer Familienangehörigen sowie der Schutz vor Bekanntgabe der Identität nach Maßgabe der Bestimmungen der §§ 7 bis 7b MedienG entgegenstehen oder ihr Inhalt als verbotene Veröffentlichung im Sinne des § 301 Strafgesetzbuch (StGB), BGBl Nr. 60/1974, zu würdigen wäre. Gleiches gilt, wenn durch die Auskunft das verwaltungsbehördliche Ermittlungsverfahren gefährdet wäre.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40141911","since":"2014-01-01"} -->
