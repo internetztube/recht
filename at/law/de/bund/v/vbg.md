@@ -1250,12 +1250,16 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
   - 1. a) den Erwerb eines Bachelorgrades nach Abschluss eines der Verwendung entsprechenden Lehramtsstudiums im Ausmaß von mindestens 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG oder
   - b) eine der Verwendung entsprechende abgeschlossene Hochschulbildung gemäß Z 1.12 der Anlage 1 bzw. § 235 BDG 1979 und
 - 2. eine nach dem Erwerb eines Bachelorgrades bzw. Diplomgrades zurückzulegende erforderliche Lehr- oder Berufspraxis sowie
-- 3. eine für die Verwendung erforderliche universitäre oder hochschulische ergänzende Lehramtsausbildung im Ausmaß von mindestens 60 ECTS-Anrechnungspunkten.
-(4) Die Nichterfüllung der Voraussetzungen gemäß Abs. 3 Z 3 steht einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Vertragslehrperson sich verpflichtet, die ergänzende Lehramtsausbildung innerhalb von fünf Jahren berufsbegleitend zu absolvieren.
-(5) Bei einer Verwendung in fachpraktischen Unterrichtsgegenständen kann die erforderliche Berufspraxis gemäß Abs. 3 Z 2 auch vor dem Studium zurückgelegt werden und das Erfordernis gemäß Abs. 3 Z 1 lit. a berufsbegleitend absolviert werden.
-(6) Die zuständige Bundesministerin oder der zuständige Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport Art und Ausmaß der im Hinblick auf die Anforderungen des Lehrplans erforderlichen Lehr- oder Berufspraxis gemäß Abs. 2 Z 3, Abs. 2a Z 2 und Abs. 3 Z 2 in einem Rahmen von einem Jahr bis zu vier Jahren durch Verordnung festzulegen sowie jene Verwendungen zu bezeichnen, bei denen die ergänzende Lehramtsausbildung gemäß Abs. 3 Z 3 entfallen kann.
+- 3. eine für die Verwendung erforderliche universitäre oder hochschulische oder eine sonstige gleichzuhaltende ergänzende pädagogisch-didaktische Ausbildung im Ausmaß von 60 ECTS-Anrechnungspunkten.
+(3a) Bei einer Verwendung in allgemein bildenden Unterrichtsgegenständen im Bereich der Sekundarstufe werden die Zuordnungsvoraussetzungen gemäß Abs. 2 auch erfüllt durch
+- 1. eine der Verwendung entsprechende abgeschlossene Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 und
+- 2. eine nach dem Erwerb des Bachelorgrades zurückzulegende erforderliche Berufspraxis sowie
+- 3. ein für die Verwendung erforderliches abgeschlossenes Masterstudium für das Lehramt Sekundarstufe (Allgemeinbildung) in einem Unterrichtsfach im Ausmaß von 120 ECTS-Anrechnungspunkten.
+(4) Die Nichterfüllung der Voraussetzungen gemäß Abs. 3 Z 3 und Abs. 3a Z 3 steht einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Vertragslehrperson sich verpflichtet, die ergänzende pädagogisch-didaktische Ausbildung innerhalb von fünf Jahren berufsbegleitend zu absolvieren.
+(5) Bei einer Verwendung in fachpraktischen Unterrichtsgegenständen, in den Unterrichtsgegenständen Didaktik oder Praxis an Bildungsanstalten für Elementarpädagogik und an Bildungsanstalten für Sozialpädagogik sowie im Fachbereich Soziales an Fachschulen für Sozialberufe kann die erforderliche Berufspraxis gemäß Abs. 3 Z 2 auch vor dem Studium zurückgelegt werden und das Erfordernis gemäß Abs. 3 Z 1 lit. a berufsbegleitend absolviert werden.
+(6) Die zuständige Bundesministerin oder der zuständige Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport Art und Ausmaß der im Hinblick auf die Anforderungen des Lehrplans erforderlichen Lehr- oder Berufspraxis gemäß Abs. 2 Z 3, Abs. 2a Z 2, Abs. 3 Z 2 und Abs. 3a Z 2 in einem Rahmen von einem Jahr bis zu vier Jahren durch Verordnung festzulegen sowie jene Verwendungen zu bezeichnen, bei denen die ergänzende pädagogisch-didaktische Ausbildung gemäß Abs. 3 Z 3 entfallen kann.
 (7) Vertragslehrpersonen, die nach den am 31. August 2015 in Geltung stehenden Bestimmungen die für ihre Verwendung vorgesehenen Einreihungsvoraussetzungen in die Entlohnungsgruppe l 1 oder in die Entlohnungsgruppe l 2a 2 (§ 90d Abs. 2) erfüllen, erfüllen auch die Zuordnungserfordernisse zur Entlohnungsgruppe pd.
-(8) Zuordnungsvoraussetzung für Vertragslehrpersonen für Religion ist ergänzend zu Abs. 2 oder 3 die kirchlich oder religionsgesellschaftlich erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen oder religionsgesellschaftlichen Vorschriften.
+(8) Zuordnungsvoraussetzung für Vertragslehrpersonen für Religion ist ergänzend zu Abs. 2, 3 oder 3a die kirchlich oder religionsgesellschaftlich erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen oder religionsgesellschaftlichen Vorschriften.
 (9) Vertragslehrpersonen an zweisprachigen Schulen oder Klassen sowie an Schulen oder Klassen mit einer anderen als der deutschen Sprache als Unterrichtssprache haben die der Schulart entsprechende Befähigung zur Erteilung des Unterrichtes auch in der betreffenden Unterrichtssprache nachzuweisen, sofern sie in dieser Unterrichtssprache tatsächlich Unterricht zu erteilen haben.
 (10) Die in den §§ 204 bis 206 BDG 1979 enthaltenen Bestimmungen gelten als Bestimmungen über die Voraussetzungen für die Zuordnung.
 (11) Solange geeignete Personen, die die für ihre Verwendung vorgeschriebenen Zuordnungsvoraussetzungen erfüllen, trotz Ausschreibung der Planstelle nicht gefunden werden, dürfen auch Personen aufgenommen werden, die den Nachweis der Zuordnungsvoraussetzungen nicht zur Gänze erbringen, wenn zu erwarten ist, dass sie die Zuordnungsvoraussetzungen erfüllen werden.
@@ -1320,6 +1324,7 @@ mit wöchentlich unterschiedlichem Beschäftigungsausmaß ist Abs. 3 zweiter Sat
 (13) Die Vertragslehrperson hat ihre Vorbildfunktion im Sinne der Aufgaben der Schule auszuüben, dabei hat sie insbesondere einen achtungsvollen Umgang mit den ihr anvertrauten jungen Menschen zu pflegen und das Schaffen von Arbeitsbedingungen zu unterlassen, die deren menschliche Würde verletzen oder dies bezwecken oder sonst diskriminierend sind.
 (14) Die Vertragslehrperson hat auf Anordnung Aufgaben im Rahmen von Spezialfunktionen zu erfüllen, wenn sie die dafür vorgesehene Aus- oder Fortbildung absolviert hat.
 (15) Inwieweit die Wahrnehmung von Nebenleistungen, die nicht von der Anlage 3 oder den Bestimmungen über die Gleichhaltung mit der Unterrichtserteilung oder die Minderung der Unterrichtsverpflichtung erfasst sind, der Unterrichtserteilung gleichzuhalten sind, hat die zuständige Bundesministerin oder der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen. Maßgebend hiefür ist die aus der Nebenleistung erwachsende Belastung der Vertragslehrperson im Vergleich zu den in diesem Bundesgesetz geregelten Pflichten.
+(15a) Die Tätigkeit der Vertragslehrperson, die im Schulcluster mit pädagogisch-didaktischen Projekten und Projekten der Unterrichtsorganisation und Schulentwicklung betraut ist, ist – soweit dafür nicht eine andere Form der Abgeltung oder Berücksichtigung im Rahmen der dienstlichen Pflichten vorgesehen ist – der Unterrichtserteilung in dem Ausmaß gleichzuhalten, die sich aus der Zuweisung gemäß § 207n Abs. 5 Z 3 BDG 1979 ergibt, wobei jeder Werteinheit 1,1 Wochenstunden entsprechen.
 (16) Bei der teilbeschäftigten Vertragslehrperson entspricht eine Wochenstunde der Unterrichtsverpflichtung 4,545% bzw. für die um den Faktor 1,1 aufgewerteten Wochenstunden 5% der Vollbeschäftigung. An die Stelle der weiteren zwei zu erbringenden Wochenstunden (Abs. 3 dritter Satz) tritt die dem Anteil des Beschäftigungsausmaßes an der Vollbeschäftigung entsprechende Zahl von Wochenstunden. Beauftragungen mit Aufgaben gemäß Abs. 3 Z 1 bis 4 dürfen nur bei einem Beschäftigungsausmaß von mindestens 50% erfolgen. Je Wochenstunde der Unterrichtsverpflichtung sind im Verlauf des Unterrichtsjahres 3,273 Stunden bzw. für die um den Faktor 1,1 aufgewerteten Wochenstunden 3,6 Stunden an Beratungstätigkeit zu erbringen.
 (17) Bei einer Vertragslehrperson, die gemäß § 43a Abs. 2 zweiter Satz mit der Leitung einer Schule oder mehrerer Schulen betraut ist, ist die Ausübung der Leitungsfunktion der Unterrichtserteilung in folgendem Ausmaß gleichzuhalten:
 - 1. sechs Wochenstunden, wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte bis 4,999 Vollbeschäftigungsäquivalente beträgt,
@@ -1330,6 +1335,9 @@ Eine volle Lehrverpflichtung (Abs. 3; § 2 Abs. 1 BLVG) entspricht einem Vollbes
 - 2. achtzehn Wochenstunden, wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte 40,000 bis 59,999 Vollbeschäftigungsäquivalente beträgt,
 - 3. zweiundzwanzig Wochenstunden (sowie zwei Wochenstunden im Sinne des Abs. 3 dritter Satz), wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte mindestens 60,000 Vollbeschäftigungsäquivalente beträgt.
 Eine Bestellung zur verwaltungsmäßigen Unterstützung und Vertretung der Schulleitung ist nur an einer höheren oder selbständig geführten mittleren Schule zulässig, die mindestens acht Klassen aufweist und an der kein Abteilungsvorstand bestellt ist; eine Bestellung ist auch zulässig zur Unterstützung und Vertretung einer Schulleitung, wenn diese mehrere solcher Schulen umfasst und diese insgesamt mindestens acht Klassen aufweisen. Eine Bestellung ist weiters zulässig an Bildungsanstalten für Elementarpädagogik und für Sozialpädagogik, wenn diese Anstalten mindestens acht Klassen aufweisen. Die Bestellung mehrerer Personen an einer Schule (zur Unterstützung und Vertretung einer Leitungsfunktion) ist unzulässig. Gruppen im Rahmen des Betreuungsteiles ganztägiger Schulformen und vergleichbarer Betreuungsteile sind bei der Ermittlung der Zahl der Klassen nicht zu berücksichtigen.
+(18a) Bei Ausübung der Funktion Administration im Schulcluster (§ 207n Abs. 7 und 8 BDG 1979) vermindert sich die Verpflichtung gemäß Abs. 3 zweiter Satz in dem Ausmaß, das sich aus § 9 Abs. 1 BLVG und der Zuweisung gemäß § 207n Abs. 8 Z 2 BDG 1979 ergibt, wobei jeder Werteinheit 1,1 Wochenstunden im Sinne des Abs. 3 zweiter Satz und 0,1 Wochenstunden im Sinne des Abs. 3 dritter Satz entsprechen.
+(18b) Bei Ausübung der Funktion Bereichsleitung (§ 207n Abs. 4 BDG 1979) vermindert sich die Verpflichtung gemäß Abs. 3 zweiter Satz in dem Ausmaß, das sich aus der Zuweisung gemäß § 207n Abs. 4 BDG 1979 ergibt, wobei jeder Werteinheit 1,1 Wochenstunden im Sinne des Abs. 3 zweiter Satz und 0,1 Wochenstunden im Sinne des Abs. 3 dritter Satz entsprechen.
+(18c) Die Verminderung der Unterrichtungsverpflichtung der Vertragslehrperson, die nach Beendigung der leitenden Funktion gemäß § 43b Abs. 1 die Schulcluster-Leitung in ihrem gesamten Aufgabenbereich unterstützt, beträgt im ersten Jahr nach der Beendigung 100%, im zweiten Jahr nach der Beendigung 70% und im dritten Jahr nach der Beendigung 50% des Ausmaßes, das der Minderung der Unterrichtsverpflichtung unmittelbar vor der Beendigung der leitenden Funktion entspricht.
 (19) Soweit dies aus zwingenden organisatorischen Gründen erforderlich ist, dürfen Vertragslehrpersonen bis zum halben Ausmaß ihrer Unterrichtsverpflichtung (Abs. 3 erster Satz) zu Erziehertätigkeiten an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Einrichtungen herangezogen werden; die Heranziehung zu einem Nachtdienst darf nur ausnahmsweise erfolgen, sofern keine für diese Tätigkeit in Betracht kommende Erzieherin oder kein Erzieher zur Verfügung steht. Diese Erziehertätigkeiten sind wie folgt auf die Unterrichtsverpflichtung anzurechnen:
 - 1. Die Erziehertätigkeit ist, soweit in den folgenden Ziffern nicht anderes bestimmt wird, je Beschäftigungsstunde in der Woche mit 0,6 Wochenstunden (an Sonn- und Feiertagen mit 0,9 Wochenstunden) auf die Unterrichtsverpflichtung anzurechnen.
 - 2. Der neunstündige Zeitraum eines dem dienstplanmäßigen Wecken der von der Vertragslehrperson zu betreuenden Jugendlichen vorangehenden Nachtdienstes ist mit 2,7 Wochenstunden auf die Unterrichtsverpflichtung anzurechnen.
@@ -1512,7 +1520,7 @@ an Dienstleistung entfallen.
 - 5. in die Entlohnungsstufe 6 sechs Jahre,
 - 6. in die Entlohnungsstufe 7 sechs Jahre.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 32/2015)
-(6) Während der Dauer einer Ausbildungsphase gemäß § 40 Abs. 2 Z 2 lit. c gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
+(6) Während der Dauer einer Ausbildungsphase gemäß § 40 Abs. 2 Z 2 lit. d gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
 
 ## § 46a
 <!-- {"label":"§ 46a","id":"NOR40199819","since":"2018-09-01","amended_by":"BGBl. I Nr. 167/2017"} -->
@@ -1538,13 +1546,18 @@ an Dienstleistung entfallen.
 - 1. im Fall des § 40a Abs. 18 Z 1: 436,8 €,
 - 2. im Fall des § 40a Abs. 18 Z 2: 654,2 €,
 - 3. im Fall des § 40a Abs. 18 Z 3: 785,5 €.
-(12) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 bis 4 und gemäß Abs. 10 und 11 ist § 21 Abs. 1 nicht anzuwenden.
+(11a) Einer Vertragslehrperson, die nach § 40a Abs. 18a mit der Funktion Administration im Schulcluster betraut ist, gebührt eine Dienstzulage
+- 1. im Fall einer Zuweisung von zehn bis unter 15 Werteinheiten (12,000 bis 17,999 Wochenstunden) in der Höhe von 349,5 €,
+- 2. im Fall einer Zuweisung von 15 bis unter 20 Werteinheiten (18,000 bis 23,999 Wochenstunden) in der Höhe von 523,3 € und
+- 3. im Fall einer Zuweisung von 20 Werteinheiten (24,000 Wochenstunden) in der Höhe von 628,4 €.
+(11b) Einer Vertragslehrperson, die nach § 40a Abs. 18b mit der Funktion Bereichsleitung betraut ist, gebührt eine Dienstzulage nach Maßgabe des Abs. 10. In den Fällen des § 43b Abs. 1 gebührt keine Dienstzulage für die Bereichsleitung. Dienstzulagen für leitende Funktionen und für Funktionen im Schulcluster gebühren nur in dem Ausmaß, in dem sie die gemäß § 46b Abs. 5 gebührende Dienstzulage übersteigen.
+(12) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 bis 4 und gemäß Abs. 10, 11, 11a und 11b ist § 21 Abs. 1 nicht anzuwenden.
 
 ## § 46b
 <!-- {"label":"§ 46b","id":"NOR40199955","since":"2018-09-01","amended_by":"BGBl. I Nr. 167/2017"} -->
 
-**Dienstzulage für Schulleitung**
-§ 46b. (1) Vertragslehrpersonen, die zur Schulleiterin oder zum Schulleiter bestellt oder mit der Schulleitungsfunktion provisorisch betraut sind (§ 43a Abs. 2 erster Satz), gebührt eine Dienstzulage.
+**Dienstzulage für Schulcluster-Leitung und Schulleitung**
+§ 46b. (1) Vertragslehrpersonen, die zur Schulcluster-Leiterin oder zum Schulcluster-Leiter, zur Schulleiterin oder zum Schulleiter bestellt oder mit der Schulcluster-Leitung oder mit der Schulleitung (§ 43a Abs. 2 erster Satz) provisorisch betraut sind, gebührt eine Dienstzulage.
 (2) Die Schulen (Leitungsfunktionen) sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers den Kategorien A bis D (Abs. 3 und 4) zuzuweisen; dabei ist auf die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte in Vollbeschäftigungsäquivalenten und die Komplexität der Struktur der Schule(n) Bedacht zu nehmen.
 (3) Die Dienstzulage beträgt
 | Funktionsdauer | bei Zuordnung der Schule/Leitungsfunktion zur Kategorie |
@@ -1553,6 +1566,17 @@ an Dienstleistung entfallen.
 | bis zu 5 Jahre | 654,2 | 1 145,7 | 1 363,0 | 1 581,4 |
 | mehr als 5 Jahre | 763,5 | 1 363,0 | 1 581,4 | 1 799,9 |
 (4) Bei Leitung mehrerer Schulen ist die Dienstzulage nach der den Schulen insgesamt zugewiesenen Lehrkräften in Vollbeschäftigungsäquivalenten und der Komplexität der Struktur der Schulen zu bemessen.
+(5) Vertragslehrpersonen, die gemäß § 37a zur Schulleiterin oder zum Schulleiter bestellt worden sind und deren Schulleitungsfunktion gemäß § 43b Abs. 1 geendet hat, gebührt für die ersten sechs Jahre nach Beendigung der Funktion nach Maßgabe der folgenden Bestimmungen eine Dienstzulage in Höhe des für sie im Abs. 3 oder im § 46a Abs. 10 vorgesehenen Betrages:
+- 1. Eine Erhöhung aufgrund der Funktionsdauer findet nicht statt.
+- 2. Die Dienstzulage reduziert sich
+  - a) im vierten Jahr auf 90%,
+  - b) im fünften Jahr auf 75% und
+  - c) im sechsten Jahr auf 50%.
+- 3. Der Anspruch endet vorzeitig zu dem Zeitpunkt, mit dem eine der folgenden Maßnahmen wirksam wird:
+  - a) Bestellung in eine leitende Funktion im Sinne des § 43a Abs. 1 oder Betrauung mit einer solchen Funktion,
+  - b) Betrauung mit einer Schulaufsichtsfunktion,
+  - c) Betrauung der Lehrperson mit der Leitung einer Praxisschule gemäß § 22 Abs. 1 des Hochschulgesetzes 2005,
+  - d) Überstellung in eine andere Entlohnungsgruppe.
 
 ## § 46c
 <!-- {"label":"§ 46c","id":"NOR40206303","since":"2018-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
@@ -3295,7 +3319,7 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 <!-- {"label":"§ 90a","id":"NOR40197784","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Ausschreibung und Besetzung freier Planstellen für Vertragslehrer**
-§ 90a. (1) Der Besetzung einer freien Planstelle (einschließlich Leiterstellen) eines Vertragslehrers des Entlohnungsschemas I L oder II L hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren sind die §§ 203 bis 203f, 203h und die §§ 207 bis 207m BDG 1979 nach Maßgabe der folgenden Absätze sinngemäß anzuwenden.
+§ 90a. (1) Der Besetzung einer freien Planstelle (einschließlich Leiterstellen) eines Vertragslehrers des Entlohnungsschemas I L oder II L hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren sind die §§ 203 bis 203f, 203h und die §§ 207 bis 207q BDG 1979 nach Maßgabe der folgenden Absätze sinngemäß anzuwenden.
 (2) Ist eine Planstelle unvorhergesehen frei geworden und ist sie so rasch zu besetzen, daß zuvor ein Ausschreibungs- und Bewerbungsverfahren nicht mehr durchführbar ist, kann sie bis zum Ende des laufenden Unterrichtsjahres auch ohne Durchführung eines solchen Verfahrens mit einem Vertragslehrer besetzt werden. Dabei sind Personen nach sinngemäßer Anwendung der Kriterien der § 203h BDG 1979 heranzuziehen.
 (3) Nach Abs. 2 aufgenommene Vertragslehrer dürfen jedoch über das Ende des laufenden Unterrichtsjahres hinaus nur auf Grund des Ergebnisses eines Ausschreibungs- und Bewerbungsverfahrens gemäß Abs. 1 verwendet werden.
 (4) Bewerben sich um eine ausgeschriebene Planstelle ausschließlich Personen, die die vorgeschriebenen Einreihungsvoraussetzungen nicht aufweisen, dürfen auch solche Personen als Vertragslehrer aufgenommen werden, wenn sie die Erfordernisse des Art. X des Bundesgesetzes BGBl. Nr. 350/1982 erfüllen. Unter mehreren solcher Personen sind zur Aufnahme heranzuziehen:
@@ -3355,6 +3379,85 @@ aufweisen.
 - 3. Berufspraxis gemäß Anlage 1 Z 23.1 Abs. 5 lit. b BDG 1979,
 - 4. Unterrichtspraktikum gemäß Anlage 1 Z 23.1 Abs. 7 BDG 1979,
 - 5. Berufspraxis gemäß Anlage 1 Z 24.1 Abs. 3 BDG 1979.
+
+## § 90e
+<!-- {"label":"§ 90e","id":"NOR40206423","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+
+**Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für Schul- und Unterrichtspraktika im Entlohnungsschema I L**
+§ 90e. (1) Das Monatsentgelt der Vertragslehrer des Entlohnungsschemas I L beträgt:
+| in der Entloh- nungs- stufe | in der |
+| Entlohnungsgruppe |
+| l ph | l 1 | l 2a 2 | l 2a 1 | l 2b 1 | l 3 |
+| Euro |
+| 1 | 2 676,6 | 2 521,2 | 2 291,3 | 2 145,3 | 1 921,7 | 1 724,2 |
+| 2 | 2 731,3 | 2 601,0 | 2 357,5 | 2 205,2 | 1 956,2 | 1 752,6 |
+| 3 | 2 951,7 | 2 710,3 | 2 421,5 | 2 266,1 | 1 992,1 | 1 779,8 |
+| 4 | 3 172,3 | 2 897,2 | 2 503,4 | 2 341,7 | 2 029,8 | 1 807,3 |
+| 5 | 3 393,9 | 3 092,5 | 2 642,0 | 2 465,5 | 2 111,7 | 1 843,9 |
+| 6 | 3 615,4 | 3 285,7 | 2 799,5 | 2 592,6 | 2 211,5 | 1 899,6 |
+| 7 | 3 839,0 | 3 475,7 | 2 964,4 | 2 724,9 | 2 311,2 | 1 968,9 |
+| 8 | 4 062,8 | 3 672,2 | 3 146,0 | 2 868,8 | 2 408,8 | 2 042,4 |
+| 9 | 4 285,4 | 3 868,5 | 3 328,7 | 3 014,7 | 2 507,5 | 2 119,0 |
+| 10 | 4 510,1 | 4 051,2 | 3 513,6 | 3 162,9 | 2 607,4 | 2 194,7 |
+| 11 | 4 735,8 | 4 245,5 | 3 698,4 | 3 308,8 | 2 732,3 | 2 271,3 |
+| 12 | 4 960,5 | 4 439,8 | 3 883,2 | 3 456,9 | 2 867,8 | 2 346,9 |
+| 13 | 5 184,2 | 4 635,0 | 4 068,0 | 3 604,9 | 3 003,3 | 2 424,6 |
+| 14 | 5 431,0 | 4 828,3 | 4 247,6 | 3 748,8 | 3 137,5 | 2 516,0 |
+| 15 | 5 740,8 | 5 032,0 | 4 414,6 | 3 880,0 | 3 262,6 | 2 621,0 |
+| 16 | 6 039,0 | 5 216,8 | 4 590,9 | 4 018,7 | 3 385,5 | 2 726,0 |
+| 17 | 6 336,2 | 5 308,2 | 4 769,4 | 4 161,5 | 3 517,8 | 2 828,9 |
+| 18 | 6 558,8 | 5 585,3 | 4 897,5 | 4 262,4 | 3 643,8 | 2 933,9 |
+| 19 | -- | -- | -- | -- | 3 673,2 | 2 986,5 |
+(2) Den Vertragslehrpersonen des Entlohnungsschemas I L gebühren Dienstzulagen, die Vertretungsabgeltung und die Erzieherzulage im Ausmaß der um 5 vH erhöhten Dienstzulagen bzw. Erzieherzulage oder Vertretungsabgeltung, auf die die vergleichbaren Lehrpersonen, die im öffentlich-rechtlichen Dienstverhältnis stehen, nach den §§ 57 bis 60b GehG, Anspruch haben. Hiebei ist § 60a Abs. 1 Z 2 und Abs. 5 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß die dort angeführte Erziehertätigkeit nicht neben einer unterrichtlichen Verwendung ausgeübt werden muß. § 17 bleibt unberührt. Die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 des Gehaltsgesetzes 1956 anzuwenden sind, und die Erzieherzulage bleiben vom § 21 unberührt.
+(3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem durchschnittlichen Beschäftigungsausmaß. Während der Hauptferien gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte.
+(4) Den Vertragslehrern des Entlohnungsschemas I L gebühren bei Vorliegen der gesetzlichen Voraussetzungen
+- 1. die Vergütung für die Führung der Klassenvorstandsgeschäfte nach den §§ 61a, 61c und 61e Abs. 1 Z 1 und Abs. 2 Z 1,
+- 2. die Vergütung für Kustodiate und Nebenleistungen nach den §§ 61b, 61d und 61e Abs. 1 Z 2 und 3 und Abs. 2 Z 2 bis 4,
+- 3. die Vergütungen für Schul- und Unterrichtspraktika nach den §§ 62 bis 63,
+- 4. die Abgeltung für mehrtägige Schulveranstaltungen nach § 63a,
+- 5. die Abgeltungen im Zusammenhang mit abschließenden Prüfungen nach § 63b und
+- 6. die Abgeltung für die individuelle Lernbegleitung nach § 63c
+des Gehaltsgesetzes 1956.
+(5) Kindergärtnerinnen und Horterzieherinnen der Entlohnungsgruppe l 2b 1 sowie Erzieher der Entlohnungsgruppe l 2b 1, die
+  - 1. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) oder eine Befähigungsprüfung für Erzieher oder
+  - b) eine Reife- und Befähigungsprüfung für Kindergärten (und Horte) oder eine Reife- und Befähigungsprüfung für Erzieher aufweisen und
+- 2. als
+  - a) Lehrer für Unterrichtsgegenstände der Didaktik und Praxis an Bildungsanstalten für Elementarpädagogik und an Bildungsanstalten für Sozialpädagogik oder
+  - b) Übungskindergärtnerinnen oder Übungshorterzieherinnen an Übungskindergärten oder Übungshorten oder Erzieher an Übungs(schüler)heimen oder Übungshorten oder
+  - c) Sonderkindergärtnerinnen mit Befähigungsprüfung für Sonderkindergärtnerinnen oder für Sonderkindergärten und Frühförderung in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten, Blindeninstituten oder Instituten für Gehörlosenbildung
+verwendet werden,
+gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage nach den Abs. 6 und 7. Abs. 2 ist nicht anzuwenden.
+(6) Die Dienstzulage nach Abs. 5 beträgt bei einer Verwendung gemäß Abs. 5 Z 2 lit. a oder b
+- 1. im Fall des Abs. 5 Z 1 lit. a
+  - a) 350% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wenn die Zusatzprüfung aus Didaktik abgelegt und eine vierjährige einschlägige Berufs- oder Lehrpraxis zurückgelegt wurde,
+  - b) 200% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wenn die Erfordernisse der lit. a nicht erfüllt werden;
+- 2. im Fall des Abs. 5 Z 1 lit. b 400% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage.
+(7) Die Dienstzulage nach Abs. 5 beträgt bei einer Verwendung gemäß Abs. 5 Z 2 lit. c 400% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage.
+(8) Erziehern der Entlohnungsgruppe l 2b 1, die
+- 1. eine Befähigungsprüfung für Erzieher aufweisen und
+- 2. als Sondererzieher mit Befähigungsprüfung für Sondererzieher in der Betreuung behinderter Kinder und Jugendlicher verwendet werden,
+gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage im Ausmaß von 400% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage. Die Aliquotierungsbestimmungen des § 58 Abs. 7 des Gehaltsgesetzes 1956 sind anzuwenden. Abs. 2 ist nicht anzuwenden.
+(9) Kindergärtnerinnen der Entlohnungsgruppe l 2a 1, die
+  - 1. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) gemeinsam mit einer Reife- und Diplomprüfung bzw. Reifeprüfung an einer höheren Schule oder
+  - b) eine Reife- und Befähigungsprüfung für Kindergärten (und Horte) aufweisen,
+- 2. eine Befähigungsprüfung für Sonderkindergärtnerinnen oder für Sonderkindergärten und Frühförderung abgelegt haben und
+  - 3. a) als Sonderkindergärtnerinnen in der qualifizierten Betreuung behinderter Kinder an Übungskindergärten, Blindeninstituten oder Instituten für Gehörlosenbildung (mit ausbildender Tätigkeit jeweils im Mindestausmaß von zwölf Wochenstunden) oder
+  - b) als Lehrer im Lehrgang für Inklusive Elementarpädagogik
+verwendet werden,
+gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage nach Abs. 10. Abs. 2 ist nicht anzuwenden.
+(10) Die Dienstzulage nach Abs. 9 beträgt
+- 1. 400% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wenn die Zusatzprüfung aus Didaktik abgelegt und eine vierjährige einschlägige Berufs- oder Lehrpraxis zurückgelegt wurde,
+- 2. 100% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wenn die Erfordernisse der Z 1 nicht erfüllt werden,
+wobei die Zulagenstufe 2 ab einem Besoldungsdienstalter von 5 Jahren und 6 Monaten und die Zulagenstufe 3 ab einem Besoldungsdienstalter von 17 Jahren und 6 Monaten gebührt.
+(11) Erziehern der Entlohnungsgruppe l 2a 1, die
+  - 1. a) eine Befähigungsprüfung für Erzieher gemeinsam mit einer Reife- und Diplomprüfung bzw. Reifeprüfung an einer höheren Schule oder
+  - b) eine Reife- und Befähigungsprüfung für Erzieher aufweisen,
+- 2. eine Befähigungsprüfung für Sondererzieher abgelegt haben,
+  - 3. a) als Sondererzieher in der Betreuung behinderter Kinder und Jugendlicher oder
+  - b) als Lehrer im Lehrgang für die Ausbildung von Erziehern zu Sondererziehern
+verwendet werden,
+gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie eine vierjährige einschlägige Berufspraxis, davon eine zweijährige Praxis an Sonderhorten oder Sonderheimen, zurückgelegt haben. Die Dienstzulage beträgt 50% der im § 58 Abs. 6 des Gehaltsgesetzes 1956 für die Verwendungsgruppe L 2b 1 vorgesehenen Dienstzulage, wobei die Zulagenstufe 2 ab einem Besoldungsdienstalter von 5 Jahren und 6 Monaten und die Zulagenstufe 3 ab einem Besoldungsdienstalter von 17 Jahren und 6 Monaten gebührt. Abs. 2 ist nicht anzuwenden.
+(12) Die Aliquotierungsbestimmungen des § 58 Abs. 7 des Gehaltsgesetzes 1956 sind auf die Dienstzulagen nach den Abs. 5 bis 11 anzuwenden.
 
 ## § 90f
 <!-- {"label":"§ 90f","id":"NOR40206425","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
