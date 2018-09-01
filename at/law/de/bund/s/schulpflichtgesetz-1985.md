@@ -52,7 +52,7 @@ language_status: "official"
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 20/2006)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40182238","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 6","id":"NOR40203793","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Aufnahme in die Volksschule zu Beginn der Schulpflicht**
 § 6. (1) Die schulpflichtig gewordenen Kinder sind von ihren Eltern oder sonstigen Erziehungsberechtigten zur Schülereinschreibung bei jener Volksschule anzumelden, die sie besuchen sollen. Hiebei sind die Kinder persönlich vorzustellen.
@@ -65,7 +65,7 @@ language_status: "official"
 (3) Die Frist für die Schülereinschreibung, die spätestens vier Monate vor Beginn der Hauptferien zu enden hat, und die bei der Schülereinschreibung vorzulegenden Personalurkunden sind vom Landesschulrat nach den örtlichen Erfordernissen durch Verordnung festzusetzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40150707","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40203794","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Vorzeitiger Besuch der Volksschule**
 § 7. (1) Kinder, die noch nicht schulpflichtig sind, sind auf Ansuchen ihrer Eltern oder sonstigen Erziehungsberechtigten zum Anfang des Schuljahres in die erste Schulstufe aufzunehmen, wenn sie bis zum 1. März des folgenden Kalenderjahres das sechste Lebensjahr vollenden, schulreif sind und über die für den Schulbesuch erforderliche soziale Kompetenz verfügen.
@@ -81,17 +81,17 @@ language_status: "official"
 (11) Im Falle des Widerrufes der vorzeitigen Aufnahme bzw. im Falle des Abmeldens vom Besuch der 1. Schulstufe (Abs. 8) können die Eltern oder sonstigen Erziehungsberechtigten das Kind zum Besuch der Vorschulstufe anmelden. Die Anmeldung ist beim Leiter der Volksschule, an der das Kind die Vorschulstufe besuchen soll, vorzunehmen. Die Dauer des Besuches der Vorschulstufe ist in die Dauer der allgemeinen Schulpflicht nur einzurechnen, wenn während der allgemeinen Schulpflicht die 9. Schulstufe erfolgreich abgeschlossen wird.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40163126","since":"2014-08-01","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 8","id":"NOR40197107","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Schulbesuch bei sonderpädagogischem Förderbedarf**
-§ 8. (1) Der Landesschulrat hat den sonderpädagogischen Förderbedarf für ein Kind auf Antrag der Eltern oder sonstigen Erziehungsberechtigten des Kindes, auf Antrag des Leiters der Schule, dem das Kind zur Aufnahme vorgestellt worden ist oder dessen Schule es besucht oder sonst von Amts wegen festzustellen, sofern dieses infolge physischer oder psychischer Behinderung dem Unterricht in der Volks- oder Hauptschule, Neuen Mittelschule oder Polytechnischen Schule ohne sonderpädagogische Förderung nicht zu folgen vermag. Zuständig zur Entscheidung ist der Landesschulrat, in dessen Bereich das Kind seinen Wohnsitz hat; wenn das Kind bereits eine Schule besucht, ist der Landesschulrat, in dessen Bereich die Schule gelegen ist, zuständig. Der Landesschulrat hat zur Feststellung, ob ein sonderpädagogischer Förderbedarf besteht, ein sonderpädagogisches Gutachten sowie erforderlichenfalls ein schul- oder amtsärztliches Gutachten und mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten des Kindes ein schulpsychologisches Gutachten einzuholen. Ferner können Eltern oder sonstige Erziehungsberechtigte im Rahmen des Verfahrens Gutachten von Personen, welche das Kind bisher pädagogisch, therapeutisch oder ärztlich betreut haben, vorlegen. Auf Antrag der Eltern oder sonstigen Erziehungsberechtigten ist eine mündliche Verhandlung anzuberaumen. Der Landesschulrat hat die Eltern oder sonstigen Erziehungsberechtigten auf die Möglichkeit der genannten Antragstellungen hinzuweisen.
+§ 8. (1) Auf Antrag oder von Amts wegen hat die Bildungsdirektion mit Bescheid den sonderpädagogischen Förderbedarf für ein Kind festzustellen, sofern dieses infolge einer Behinderung dem Unterricht in der Volksschule, Hauptschule, Neuen Mittelschule oder Polytechnischen Schule ohne sonderpädagogische Förderung nicht zu folgen vermag. Unter Behinderung ist die Auswirkung einer nicht nur vorübergehenden körperlichen, geistigen oder psychischen Funktionsbeeinträchtigung oder Beeinträchtigung der Sinnesfunktionen zu verstehen, die geeignet ist, die Teilhabe am Unterricht zu erschweren. Als nicht nur vorübergehend gilt ein Zeitraum von mehr als voraussichtlich sechs Monaten. Im Zuge der Feststellung des sonderpädagogischen Förderbedarfs ist auszusprechen, welche Sonderschule für den Besuch durch das Kind in Betracht kommt oder, wenn die Eltern oder sonstigen Erziehungsberechtigten es verlangen, welche allgemeine Schule in Betracht kommt. Unter Bedachtnahme auf diese Feststellung hat die Bildungsdirektion festzulegen, ob und in welchem Ausmaß der Schüler oder die Schülerin nach dem Lehrplan der Sonderschule oder einer anderen Schulart zu unterrichten ist. Bei dieser Feststellung ist anzustreben, dass der Schüler oder die Schülerin die für ihn oder sie bestmögliche Förderung erhält.
 (2) Im Rahmen der Verfahren gemäß Abs. 1 kann auf Verlangen oder mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten das Kind, sofern es die Volksschule oder Hauptschule oder Neue Mittelschule noch nicht besucht, für höchstens fünf Monate in die Volksschule oder die Hauptschule oder die Neue Mittelschule oder eine Sonderschule der beantragten Art, sofern es die Volksschule oder die Hauptschule oder die Neue Mittelschule bereits besucht, in eine Sonderschule der beantragten Art zur Beobachtung aufgenommen werden.
-(3) Sobald bei einem Kind auf die sonderpädagogische Förderung verzichtet werden kann, hat der Landesschulrat die Feststellung gemäß Abs. 1 aufzuheben. Für das Verfahren findet Abs. 1 Anwendung. Im Rahmen des Verfahrens kann auf Verlangen oder mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten das Kind für höchstens fünf Monate in die Volksschule oder die Hauptschule oder die Neue Mittelschule zur Beobachtung aufgenommen werden.
+(3) Sobald bei einem Kind auf die sonderpädagogische Förderung verzichtet werden kann, weil es – allenfalls trotz Weiterbestandes der Behinderung – dem Unterricht nach dem Lehrplan der betreffenden allgemeinen Schule zu folgen vermag, ist die Feststellung gemäß Abs. 1 erster Satz aufzuheben. Für den Fall, dass bei Fortbestand des sonderpädagogischen Förderbedarfs der Schüler oder die Schülerin dem Unterricht nach dem Lehrplan der betreffenden allgemeinen Schule zu folgen vermag, ist die Feststellung gemäß Abs. 1 zweiter und dritter Satz entsprechend abzuändern.
 (3a) Bei körperbehinderten und sinnesbehinderten Schülern, die in eine Sekundarschule nach Erfüllung der allgemeinen Aufnahmsvoraussetzungen der jeweiligen Schulart aufgenommen werden, ist die Feststellung gemäß Abs. 1 aufzuheben. Dies gilt nicht beim Besuch einer Sonderschule.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 75/2013)
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 75/2013)
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40203797","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 8a","id":"NOR40203796","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 § 8a. (1) Schulpflichtige Kinder mit sonderpädagogischem Förderbedarf (§ 8 Abs. 1) sind berechtigt, die allgemeine Schulpflicht entweder in einer für sie geeigneten Sonderschule oder Sonderschulklasse oder in einer den sonderpädagogischen Förderbedarf erfüllenden Volksschule, Hauptschule, Neuen Mittelschule, Polytechnischen Schule, Unterstufe einer allgemein bildenden höheren Schule oder einjährigen Fachschule für wirtschaftliche Berufe zu erfüllen, soweit solche Schulen (Klassen) vorhanden sind und der Schulweg den Kindern zumutbar oder der Schulbesuch auf Grund der mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten des Kindes erfolgten Unterbringung in einem der Schule angegliederten oder sonst geeigneten Schülerheim möglich ist.
 (2) Der Landesschulrat hat anläßlich der Feststellung des sonderpädagogischen Förderbedarfs sowie bei einem Übertritt in eine Sekundarschule die Eltern oder sonstigen Erziehungsberechtigten über die hinsichtlich der Behinderung bestehenden Fördermöglichkeiten in Sonderschulen und allgemeinen Schulen und den jeweils zweckmäßigsten Schulbesuch zu beraten. Die Gutachten gemäß § 8 Abs. 1 haben auch Aussagen für diese Beratung zu enthalten, sofern sie für einen sonderpädagogischen Förderbedarf sprechen. Wünschen die Eltern oder sonstigen Erziehungsberechtigten die Aufnahme in eine Volksschule, Hauptschule, Neue Mittelschule, Polytechnische Schule, Unterstufe einer allgemein bildenden höheren Schule oder einjährige Fachschule für wirtschaftliche Berufe, so hat der Landesschulrat zu informieren, an welcher nächstgelegenen allgemeinen Schule dem sonderpädagogischen Förderbedarf entsprochen werden kann.
@@ -119,7 +119,7 @@ language_status: "official"
 (6) Im übrigen kann die Erlaubnis zum Fernbleiben aus begründetem Anlaß für einzelne Stunden bis zu einem Tag der Klassenlehrer (Klassenvorstand) und für mehrere Tage bis zu einer Woche der Schulleiter erteilen. Die Entscheidung des Klassenlehrers (Klassenvorstandes) bzw. des Schulleiters ist durch Widerspruch nicht anfechtbar. Für die Erlaubnis zu längerem Fernbleiben ist die zuständige Schulbehörde, für die allgemeinbildenden Praxisschulen gemäß § 33a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der jeweils geltenden Fassung, jedoch der Landesschulrat zuständig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40163130","since":"2014-08-01","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 11","id":"NOR40203799","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **C. Erfüllung der allgemeinen Schulpflicht durch Teilnahme an einem gleichwertigen Unterricht**
 **Besuch von Privatschulen ohne Öffentlichkeitsrecht und häuslicher Unterricht**
@@ -147,13 +147,13 @@ language_status: "official"
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 75/2013)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40163132","since":"2014-08-01","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 15","id":"NOR40197112","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **D. Befreiung vom Schulbesuch**
 **Befreiung schulpflichtiger Kinder vom Schulbesuch**
 § 15. (1) Sofern medizinische Gründe dem Besuch der Schule entgegenstehen oder dieser dadurch zu einer für den Schüler unzumutbaren Belastung würde, ist der Schüler für die unumgänglich notwendige Dauer vom Besuch der Schule zu befreien.
 (2) Bei einer voraussichtlich über die Dauer eines Semesters hinausgehenden Zeit der Befreiung gemäß Abs. 1 hat der Landesschulrat die Eltern oder sonstigen Erziehungsberechtigten des Kindes darüber zu beraten, welche Fördermöglichkeiten außerhalb der Schule bestehen.
-(3) Auf das Verfahren findet § 8 sinngemäß Anwendung. Gemäß § 15 in der Fassung vor der Novelle BGBl. I Nr. 20/2006 erfolgte Befreiungen von der allgemeinen Schulpflicht wegen Schulunfähigkeit gelten für die festgestellte Dauer der Befreiung von der allgemeinen Schulpflicht als Befreiungen im Sinne des Abs. 1.
+(3) Befreiungen gemäß Abs. 1 sind von der Bildungsdirektion mit Bescheid auszusprechen. Gemäß § 15 in der Fassung vor der Novelle BGBl. I Nr. 20/2006 erfolgte Befreiungen von der allgemeinen Schulpflicht wegen Schulunfähigkeit gelten für die festgestellte Dauer der Befreiung von der allgemeinen Schulpflicht als Befreiungen im Sinne des Abs. 1.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40163133","since":"2014-08-01","amended_by":"BGBl. I Nr. 48/2014"} -->
@@ -222,7 +222,7 @@ besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in 
 (4) Ansuchen um Befreiung vom Besuch der Berufsschule gemäß Abs. 2a sind beim Schulleiter, allenfalls auch über den Leiter der Ausbildungseinrichtung im Zuge der Meldungspflicht gemäß § 24 Abs. 3 erster Satz, einzubringen. Zuständig zur Entscheidung ist der Leiter der Berufsschule, dessen Schulsprengel der Schüler angehört.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40163134","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 24","id":"NOR40203801","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **ABSCHNITT III**
 **Gemeinsame Bestimmungen**
@@ -233,7 +233,7 @@ besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in 
 (4) Die Nichterfüllung der in den Abs. 1 bis 3 angeführten Pflichten, hinsichtlich der Pflicht zum regelmäßigen Schulbesuch jedoch erst nach erfolgloser Durchführung der Maßnahmen gemäß § 25 Abs. 2 bis 6, stellt eine Verwaltungsübertretung dar und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 440 €, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40173385","since":"2015-09-01","amended_by":"BGBl. I Nr. 104/2015"} -->
+<!-- {"label":"§ 25","id":"NOR40203802","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Maßnahmen zur Erfüllung der Schulpflicht (Fünf-Stufen-Plan)**
 § 25. (1) Die nachstehenden Abs. 2 bis 6 regeln Maßnahmen für den Fall des nicht regelmäßigen Schulbesuches gemäß § 24 Abs. 4 in Verbindung mit § 9 Abs. 1 bis 5. Die Maßnahmen sind dann erfolglos im Sinne des § 24 Abs. 4, wenn die Überprüfung gemäß Abs. 7 ergeben hat, dass die Maßnahmen gemäß Abs. 2 bis 6 keine oder eine zu geringe Wirkung zeigen. In begründeten Fällen kann der Schulleiter von Abs. 4 bis 7 abweichende Fristen festsetzen.
@@ -251,10 +251,16 @@ besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in 
 § 26. Ansuchen, Bestätigungen und Bescheide auf Grund dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen sind von allen Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40163138","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 27","id":"NOR40203804","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Verfahren**
 § 27. Soweit zur Durchführung von Verfahren andere Organe (zB Schulleiter) als die Schulbehörden des Bundes berufen sind, finden die allgemeinen Verfahrensbestimmungen des AVG keine Anwendung.
+
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR40197119","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+**Schulleitung, Schulcluster-Leitung**
+§ 27a. Wenn Schulen im organisatorischen Verbund mit anderen Schulen als Schulcluster geführt werden, dann ist unter Schulleiter oder Schulleiterin der Leiter oder die Leiterin des Schulclusters zu verstehen, der oder die bestimmte Angelegenheiten im Einzelfall allenfalls bestellten Bereichsleitern oder Bereichsleiterinnen der am Schulcluster beteiligten Schulen übertragen kann.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40197117","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
