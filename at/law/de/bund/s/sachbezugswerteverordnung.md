@@ -31,10 +31,10 @@ language_status: "official"
 (3) Werden im Zusammenhang mit der Gewährung der vollen freien Station Kostenersätze durch den Arbeitnehmer geleistet, vermindert sich der Betrag von 196,20 Euro um den entsprechenden Anteilswert im Sinne des Abs. 1.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40176620","since":"2015-12-02","amended_by":"BGBl. II Nr. 395/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40207402","since":"2018-09-07","amended_by":"BGBl. II Nr. 237/2018"} -->
 
 § 2. (1) Stellt der Arbeitgeber seinem Arbeitnehmer Wohnraum kostenlos oder verbilligt zur Verfügung, ist als monatlicher Quadratmeterwert der jeweils am 31. Oktober des Vorjahres geltende Richtwert gemäß § 5 des Richtwertgesetzes, BGBl. Nr. 800/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2008, bezogen auf das Wohnflächenausmaß gemäß Abs. 5 anzusetzen. Kostenbeiträge des Arbeitnehmers vermindern den Sachbezugswert.
-(2) Der Quadratmeterwert gemäß Abs. 1 ist auf einen Wohnraum anzuwenden, der hinsichtlich der Ausstattung unabhängig vom Ausmaß der Nutzfläche der mietrechtlichen Normwohnung gemäß § 2 des Richtwertgesetzes entspricht.
+(2) Der Quadratmeterwert gemäß Abs. 1 ist auf einen Wohnraum anzuwenden, der hinsichtlich der Ausstattung – unabhängig vom Ausmaß der Nutzfläche – der mietrechtlichen Normwohnung gemäß § 2 des Richtwertgesetzes entspricht.
 (3) Der Wert gemäß Abs. 1 verändert sich folgendermaßen:
 - 1. Für Wohnraum, der den Standard der mietrechtlichen Normwohnung nicht erreicht, ist der Wert gemäß Abs. 1 um 30% zu vermindern.
 - 2. Bei Dienstwohnungen für Hausbesorger, Hausbetreuer und Portiere ist der Wert gemäß Abs. 1 in Verbindung mit Z 1 um 35% zu vermindern.
@@ -42,7 +42,7 @@ language_status: "official"
 (5) Die Ermittlung des Wohnflächenausmaßes ist im Sinne des § 17 Abs. 2 und 3 des Mietrechtsgesetzes BGBl. Nr. 520/1981, in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2006 vorzunehmen.
 (6) Die Quadratmeterwerte beinhalten auch die Betriebskosten im Sinne des § 21 des Mietrechtsgesetzes. Werden die Betriebskosten vom Arbeitnehmer getragen, ist von den Quadratmeterwerten ein Abschlag von 25% vorzunehmen.
 (7) Bei einer vom Arbeitgeber gemieteten Wohnung sind die Quadratmeterwerte gemäß Abs. 1 und 3 der um 25% gekürzten tatsächlichen Miete (samt Betriebskosten, exklusive Heizkosten) einschließlich der vom Arbeitgeber getragenen Betriebskosten gegenüberzustellen; der höhere Wert bildet den maßgeblichen Sachbezug.
-(7a) Liegt die rasche Verfügbarkeit des Arbeitnehmers am Arbeitsplatz nach der Natur des Dienstverhältnisses im besonderen Interesse des Arbeitgebers und überlässt der Arbeitgeber dem Arbeitnehmer kostenlos oder verbilligt eine arbeitsplatznahe Unterkunft (Wohnung, Appartement, Zimmer), gilt Folgendes:
+(7a) Überlässt der Arbeitgeber dem Arbeitnehmer kostenlos oder verbilligt eine arbeitsplatznahe Unterkunft (Wohnung, Appartement, Zimmer), die nicht den Mittelpunkt der Lebensinteressen bildet, gilt Folgendes:
 - 1. Bis zu einer Größe von 30 m2 ist kein Sachbezug anzusetzen.
 - 2. Bei einer Größe von mehr als 30 m2 aber nicht mehr als 40 m2 ist der Wert gemäß Abs. 1 oder der Wert gemäß Abs. 7 um 35% zu vermindern, wenn die arbeitsplatznahe Unterkunft durchgehend höchstens zwölf Monate vom selben Arbeitgeber zur Verfügung gestellt wird.
 (8) Trägt die Heizkosten der Arbeitgeber, ist ganzjährig ein Heizkostenzuschlag von 0,58 Euro pro m² anzusetzen. Kostenbeiträge des Arbeitnehmers kürzen diesen Zuschlag.
@@ -154,7 +154,7 @@ Unentgeltlich oder verbilligt bereitgestellte landwirtschaftliche Maschinen und 
 § 7. Der Wert von an Mitarbeiter kostenlos oder verbilligt abgegebenen Optionen, die Wirtschaftsgüter darstellen, zum Erwerb von Beteiligungen (zB Aktien) ist mit dem gemeinen Wert der Option anzusetzen. Bei Optionen, die an einer Börse notieren, entspricht der gemeine Wert dem Börsenkurs am Tag des Überganges der Verfügungsmacht (der Einräumung der Option). Notiert die Option nicht an der Börse, ist der Wert der Option unter Berücksichtigung des inneren Wertes und des Zeitwertes zu ermitteln. Der innere Wert der Option ergibt sich aus der Differenz des gemeinen Wertes der Beteiligung (bei börsenotierten Wertpapieren der Börsenkurs) zum Zeitpunkt der Einräumung der Option und des (niedrigeren) Ausübungspreises. Bei einem über dem Tageskurs liegenden Ausübungspreis ergibt sich ein negativer innerer Wert. Der Zeitwert der Option ist in Höhe eines Prozentsatzes pro Kalendermonat der Laufzeit der Option vom gemeinen Wert der Beteiligung (bei börsenotierten Wertpapieren der Börsenkurs) zum Zeitpunkt der Einräumung der Option anzusetzen. Dieser Prozentsatz berücksichtigt den nicht erforderlichen Kapitaleinsatz für das Halten der Beteiligung sowie den Ausschluss eines Kursrisikos unter Abzug einer allfälligen Dividendenzahlung während der Laufzeit der Option. Für die ersten zwölf Monate der Laufzeit beträgt der Prozentsatz 1,4% pro Kalendermonat, für die restliche Laufzeit 1% pro Kalendermonat. Der gemeine Wert ergibt sich aus der Summe des inneren Wertes und des Zeitwertes, wobei durch einen negativen inneren Wert der Zeitwert maximal auf ein Drittel reduziert werden kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40174613","since":"2015-09-02","amended_by":"BGBl. II Nr. 243/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40207403","since":"2018-09-07","amended_by":"BGBl. II Nr. 237/2018"} -->
 
 § 8. (1) Die Verordnung ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2001 enden. § 5 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 582/2003 ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2003 enden. § 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 467/2004 sowie § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 467/2004 ist anzuwenden, wenn
 - – die Einkommensteuer veranlagt wird, erstmals bei der Veranlagung für das Kalenderjahr 2005,
@@ -175,3 +175,6 @@ Unentgeltlich oder verbilligt bereitgestellte landwirtschaftliche Maschinen und 
 (6) § 4, § 5 und § 6, jeweils in der Fassung der Verordnung BGBl. II Nr. 243/2015, sind anzuwenden, wenn
 - 1. die Einkommensteuer veranlagt wird, erstmals bei der Veranlagung für das Kalenderjahr 2016,
 - 2. die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben wird, erstmals für Lohnzahlungszeiträume die nach dem 31. Dezember 2015 enden.
+(7) § 2 Abs. 7a in der Fassung der Verordnung BGBl. II Nr. 237/2018 ist anzuwenden, wenn
+- – die Einkommensteuer veranlagt wird, erstmals bei der Veranlagung für das Jahr 2018,
+- – die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben wird, erstmals für Lohnzahlungszeiträume, die nach dem 31. Dezember 2017 enden.
