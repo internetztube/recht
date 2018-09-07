@@ -61,6 +61,7 @@ language_status: "official"
 - Post Nr. 28 für jedes weitere Trennstück zusätzlich 23,00 Euro
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40187622","since":"2016-12-01"} -->
+<!-- {"label":"§ 2","id":"NOR40207273","since":"2018-09-07","amended_by":"BGBl. II Nr. 236/2018"} -->
 
-§ 2. Diese Verordnung tritt am 1. Dezember 2016 in Kraft. Mit dem Inkrafttreten dieser Verordnung tritt die Vermessungsgebührenverordnung 2011, BGBl. II Nr. 332/2011, außer Kraft.
+§ 2. (1) Diese Verordnung tritt am 1. Dezember 2016 in Kraft. Mit dem Inkrafttreten dieser Verordnung tritt die Vermessungsgebührenverordnung 2011, BGBl. II Nr. 332/2011, außer Kraft.
+(2) § 1 Tarif C in der Fassung der Verordnung BGBl. II Nr. 236/2018 tritt am 1. Oktober 2018 in Kraft.
