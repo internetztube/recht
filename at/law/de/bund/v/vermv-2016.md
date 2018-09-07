@@ -306,13 +306,14 @@ Diese Darstellung hat zu enthalten:
 § 20. Urkunden dürfen ausschließlich im Format PDF/A-1b und Signaturen ausschließlich im Format XML-DSig übermittelt werden. Die Koordinatendatei gemäß § 13 Abs. 4 ist als formatiertes Textdokument einzubringen. Die technische Spezifikation der Schnittstellen gemäß § 18 Abs. 2 und nähere Beschreibungen der zulässigen Formate und Signaturen sowie nähere technische Festlegungen bezüglich Anträge und Urkunden werden im Amtsblatt für das Vermessungswesen kundgemacht.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40187504","since":"2016-12-01"} -->
+<!-- {"label":"§ 21","id":"NOR40207281","since":"2018-09-07","amended_by":"BGBl. II Nr. 235/2018"} -->
 
 **5. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
 § 21. (1) Diese Verordnung tritt am 1. Dezember 2016 in Kraft. Gleichzeitig mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Wirtschaft, Familie und Jugend über Vermessungen und Pläne (Vermessungsverordnung 2010 – VermV) BGBl. II Nr. 115/2010 in der Fassung BGBl II Nr. 241/2010 außer Kraft.
 (2) Abweichend von Abs. 1 treten die § 1 Z 16 lit. a, § 3 Abs. 5 und § 15 mit 31. März 2017 in Kraft.
 (3) Pläne, die auf Grund der Bestimmungen der Vermessungsverordnung 2010, BGBl. II Nr. 115/2010, erstellt worden sind, dürfen bis längstens zwei Jahre nach Inkrafttreten dieser Verordnung eingebracht werden, wobei die Einbringung gemäß den Bestimmungen des § 18 zu erfolgen hat.
+(4) § 1 Z 18 und 24 bis 26, § 3 Abs. 3, § 8 Abs. 1 Z 2 lit. g, § 8 Abs. 1 Z 6, § 8 Abs. 3 und 8, § 15a, § 17, § 18 Abs. 1 und § 20 sowie der Anhang zur Vermessungsverordnung 2016 in der Fassung der Verordnung BGBl. II Nr. 235/2018 treten mit 1. Oktober 2018 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40187505","since":"2016-12-01"} -->
