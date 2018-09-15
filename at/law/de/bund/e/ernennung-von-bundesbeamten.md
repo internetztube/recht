@@ -13,7 +13,7 @@ language_status: "official"
 # Ernennung von Bundesbeamten
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12015376","since":"1995-01-01"} -->
+<!-- {"label":"Art. 1","id":"NOR40207637","since":"2018-09-15","amended_by":"BGBl. II Nr. 245/2018"} -->
 
 **Artikel I**
 (1) Auf Grund des Art. 66 Abs. 1 B-VG übertrage ich bis auf Widerruf den Mitgliedern der Bundesregierung das Recht, in ihrem Verwaltungsbereich Beamte auf folgende Planstellen zu ernennen:
@@ -24,14 +24,14 @@ language_status: "official"
 - 2. Beamte des Exekutivdienstes auf Planstellen
   - a) der Verwendungsgruppen E 2c, E 2b und E 2a,
   - b) der Verwendungsgruppe E 1 mit Ausnahme der Funktionsgruppen 8 bis 11,
-- 3. Beamte des militärischen Dienstes auf Planstellen
-  - a) der Verwendungsgruppen M ZCh, M ZUO 2, M ZUO 1, M BUO 2 und M BUO 1,
-  - b) der Verwendungsgruppen M ZO 2 und M BO 2 mit Ausnahme der Funktionsgruppen 8 und 9,
+- 3. Beamtinnen und Beamte des militärischen Dienstes auf Planstellen
+  - a) der Verwendungsgruppen M ZCh, M ZUO und M BUO,“
+  - b) der Verwendungsgruppen M ZO 3, M ZO 2 und M BO 2 mit Ausnahme der Funktionsgruppen 8 und 9,
   - c) der Verwendungsgruppen M ZO 1 und M BO 1 mit Ausnahme der Funktionsgruppen 5 bis 9,
-- 4. Richteramtsanwärter, Richter und Staatsanwälte auf Planstellen
-  - a) der Richteramtsanwärter,
-  - b) der Richter der Gehaltsgruppe I mit Ausnahme der Präsidenten und Vizepräsidenten der Gerichtshöfe erster Instanz,
-  - c) der Staatsanwälte der Gehaltsgruppe I mit Ausnahme der Leitenden und Ersten Staatsanwälte,
+- 4. Richteramtsanwärterinnen und Richteramtsanwärter, Richterinnen und Richter sowie Staatsanwältinnen und Staatsanwälte auf Planstellen (Anm. 1)
+  - a) der Richteramtsanwärterinnen und Richteramtsanwärter,
+  - b) der Richterinnen und Richter der Gehaltsgruppen I und R 1a und R 1b mit Ausnahme der Präsidentinnen und Präsidenten sowie Vizepräsidentinnen und Vizepräsidenten der Gerichtshöfe erster Instanz,
+  - c) der Staatsanwältinnen und Staatsanwälte der Gehaltsgruppen I und St 1 mit Ausnahme der Leitenden und Ersten Staatsanwältinnen und Staatsanwälte,
 - 5. Beamte des Schulaufsichtsdienstes auf Planstellen der Bezirksschulinspektoren,
 - 6. Beamte der Post- und Telegraphenverwaltung auf Planstellen
   - a) der Verwendungsgruppen PT 9 bis PT 3,
@@ -49,9 +49,9 @@ language_status: "official"
   - a) der Verwendungsgruppen E 2c und E 2b,
   - b) der Grundlaufbahn und der Funktionsgruppen 1 bis 4 der Verwendungsgruppe E 2a,
   - c) der Grundlaufbahn und der Funktionsgruppen 1 und 2 der Verwendungsgruppe E 1,
-- 3. Beamte des militärischen Dienstes auf Planstellen
-  - a) der Verwendungsgruppen M ZCh, M ZUO 2 und M BUO 2,
-  - b) der Grundlaufbahn und der Funktionsgruppen 1 und 2 der Verwendungsgruppen M ZUO 1, M BUO 1, M ZO 2 und M BO 2,
+- 3. Beamtinnen und Beamte des militärischen Dienstes auf Planstellen
+  - a) der Verwendungsgruppen M ZCh sowie der Grundlaufbahn und der Funktionsgruppen 1 und 2 der Verwendungsgruppen M ZUO und M BUO,“
+  - b) der Grundlaufbahn und der Funktionsgruppen 1 und 2 der Verwendungsgruppen M ZO 3, M ZO 2 und M BO 2,
   - c) der Grundlaufbahn und der Funktionsgruppe 1 der Verwendungsgruppen M ZO 1 und M BO 1,
 - 4. Beamte der Post- und Telegraphenverwaltung auf Planstellen
   - a) der Verwendungsgruppen PT 9 bis PT 3,
@@ -71,6 +71,8 @@ language_status: "official"
   - a) der Dienstklassen III bis VI der Verwendungsgruppe H 2,
   - b) der Dienstklassen III bis VII der Verwendungsgruppe H 1.
 (3) Die von den Mitgliedern der Bundesregierung mit der Ernennung betrauten Stellen haben die Ernennung im Namen des zuständigen Mitgliedes der Bundesregierung vorzunehmen.
+(________________
+Anm. 1: Die zweite Anweisung der Novelle BGBl. II Nr. 245/2018 lautet „Art. I Abs. 1 Z 4 lit. b und c lautet: „4. ...“.“ Gemeint war wohl: „Art. I Abs. 1 Z 4 lautet: „4. ...“.“)
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12015377","since":"1995-01-01"} -->
