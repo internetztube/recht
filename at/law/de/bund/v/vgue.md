@@ -176,7 +176,7 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher Lärmeinwirkung verbunden sind, auch beschäftigt werden, wenn Tonschwellenaudiogramme im Rahmen der Untersuchungen gemäß § 50 Abs. 2 ASchG von qualifizierten Bediensteten der Träger der Unfallversicherung unter der Verantwortung eines Arztes durchgeführt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40197711","since":"2017-09-20","amended_by":"BGBl. II Nr. 253/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40207638","since":"2018-09-18","amended_by":"BGBl. II Nr. 246/2018"} -->
 
 **Schlußbestimmungen**
 § 11. (1) § 5 Abs. 3 dieser Verordnung tritt mit 1. Februar 1997 in Kraft.
@@ -198,6 +198,7 @@ Arbeitnehmer/innen dürfen mit Tätigkeiten, die mit gesundheitsgefährlicher L�
 (14) Anlage 2 Teil II Punkt 1. in der Fassung der Verordnung BGBl. II Nr. 230/2015 tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (15) § 5 Abs. 1 Z 4 u. 5, § 8 Abs. 2 und § 11 Abs. 14 in der Fassung der Verordnung BGBl. II Nr. 179/2016, in Anlage 1 die Ergänzung der Tabelle III „Sonstige besondere Untersuchungen (§ 5)“ um elektromagnetische Felder, in Anlage 2 die Ergänzung des Inhaltsverzeichnisses zu Teil IV um „6. Elektromagnetische Felder“ sowie die Ergänzung in Teil IV um die Untersuchungsrichtlinien „6. Einwirkung durch elektromagnetische Felder“ treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (15) Der Titel der Verordnung und § 6 Abs. 7a bis 7c in der Fassung BGBl. II Nr. 253/2017 treten mit dem der Kundmachung folgenden Monatsersten in Kraft. Gleichzeitig tritt § 6 Abs. 9 außer Kraft.
+(16) Die Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz, mit der die Grenzwerteverordnung 2011 (GKV 2011) und die Verordnung über die Gesundheitsüberwachung am Arbeitsplatz 2017 (VGÜ 2017) geändert werden, BGBl. II Nr. 238/2018, ist nicht in Kraft getreten.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40184878","since":"2016-08-01","amended_by":"BGBl. II Nr. 179/2016"} -->
