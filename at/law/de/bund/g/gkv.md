@@ -471,7 +471,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (3) Vor dem 1. Januar 2012 bereits genehmigte Absauganlagen dürfen bis 1. Januar 2020 weiterverwendet werden, auch wenn sie die Bedingungen des § 17 Abs. 1 Z 2, 3 und 5 nicht erfüllen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40198636","since":"2017-10-25","amended_by":"BGBl. II Nr. 288/2017"} -->
+<!-- {"label":"§ 34","id":"NOR40207640","since":"2018-09-18","amended_by":"BGBl. II Nr. 246/2018"} -->
 
 **Schlussbestimmungen**
 § 34. (1) Gemäß § 125 Abs. 8 ASchG wird festgestellt, dass mit In-Kraft-Treten dieser Verordnung außer Kraft treten:
@@ -490,6 +490,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (12) Mit 1. Januar 2015 tritt § 16 Abs. 3 Z 9 außer Kraft.
 (13) § 5 Abs. 1 in der Fassung BGBl. II Nr. 186/2015 tritt mit dem seiner Kundmachung folgenden Tag in Kraft.
 (14) Mit dem ihrer Kundmachung folgenden Tag treten in Kraft: § 10 Abs. 1 Z 2, § 10a Abs. 1 Z 2, § 15 Abs. 4, weiters der Eintrag zu Formaldehyd in Anhang I/2011 sowie der Eintrag Formaldehyd im Abschnitt „A2 Stoffe“ des Anhangs III/2011, jeweils in der Fassung BGBl. II Nr. 288/2017. Gleichzeitig tritt der Eintrag Formaldehyd im Abschnitt „B-Stoffe“ des Anhangs III/2011, außer Kraft.
+(15) Die Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz, mit der die Grenzwerteverordnung 2011 (GKV 2011) und die Verordnung über die Gesundheitsüberwachung am Arbeitsplatz 2017 (VGÜ 2017) geändert werden, BGBl. II Nr. 238/2018, ist nicht in Kraft getreten.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40198637","since":"2017-10-25","amended_by":"BGBl. II Nr. 288/2017"} -->
