@@ -49,8 +49,9 @@ welche konkreten Gründe der vorgenommenen Prämienanpassung zugrunde liegen und
 dass gemäß § 178f Abs. 3 VersVG die Fortsetzung des Vertrags mit höchstens gleichbleibender Prämie und angemessen geänderten Leistungen verlangt werden kann.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40176216","since":"2016-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40207647","since":"2018-09-19","amended_by":"BGBl. II Nr. 248/2018"} -->
 
 **Inkrafttreten**
 § 6. (1) Diese Verordnung tritt mit 1. Jänner 2016 in Kraft und ist auf Versicherungsverträge anzuwenden, die nach dem 30. Juni 2016 abgeschlossen werden.
 (2) Abweichend von Abs. 1 ist § 5 auch auf Versicherungsverträge anzuwenden, die bereits vor dem 1. Jänner 2016 abgeschlossen wurden.
+(3) Die §§ 1 bis 5 in der Fassung der Verordnung BGBl. II Nr. 248/2018 treten mit 1. Oktober 2018 in Kraft.
