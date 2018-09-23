@@ -5487,6 +5487,14 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 **Schlussbestimmung zu Art. 11 des Bundesgesetzes BGBl. I Nr. 59/2018**
 § 372. Die §§ 55 Abs. 2 Z 1 und 75 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 treten mit 1. Juli 2018 in Kraft.
 
+## § 373
+<!-- {"label":"§ 373","id":"NOR40210916","since":"2018-09-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 100/2018 (46. Novelle)**
+§ 373. (1) Die §§ 3 Abs. 1 Z 3 und 4, 4 Abs. 3 Z 2, 5 Abs. 4, 14a Abs. 1 und 5, 14b Abs. 2, 27c Abs. 4, 35a Abs. 1, 35b Abs. 1, 36 Abs. 1, 3 und 4, 41 Abs. 3, 83 Abs. 6 lit. e, 86 Abs. 6 lit. b und c, 89 Abs. 1, 92 Abs. 5 und 6, 99a Abs. 7, 100 Abs. 4, 102d, 104a Abs.6, 127b Abs. 1, 2 und 4, 166 Abs. 3, 169 Abs. 2 Z 1, 171a Abs. 3 und 4, 189a, 189d, 228 Abs. 1 und 2, 229a Abs. 3 sowie 229g Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
+(2) Der Abschnitt III des Ersten Teiles samt Überschrift, die §§ 43 bis 44 samt Überschriften, der Abschnitt VI des Ersten Teiles samt Überschrift, § 127b Abs. 3, der Abschnitt IV des Dritten Teiles samt Überschrift, die Abschnitte I bis VI, VIII und IX des Vierten Teiles samt Überschriften sowie § 250 samt Überschrift treten mit Ablauf des 31. Dezember 2019 außer Kraft.
+(3) Für die Erstattung von Beiträgen, die vor dem 1. Jänner 2019 entrichtet wurden, sind weiterhin die §§ 36 und 127b in der am 31. Dezember 2019 geltenden Fassung anzuwenden; dies gilt nicht, soweit diese Beiträge zusammen mit Beiträgen, die ab 1. Jänner 2019 entrichtet wurden, für ein bestimmtes Kalenderjahr entrichtet wurden.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
