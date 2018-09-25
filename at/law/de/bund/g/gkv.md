@@ -461,7 +461,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (6) Abs. 1 bis Abs. 5 gilt nicht für Industriestaubsauger, die nur für die Abreinigung verwendet werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40135108","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
+<!-- {"label":"§ 33","id":"NOR40208133","since":"2018-09-25","amended_by":"BGBl. II Nr. 254/2018"} -->
 
 **6. Abschnitt**
 **Übergangs- und Schlussbestimmungen**
@@ -469,6 +469,14 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 § 33. (1) Bescheidmäßige Vorschreibungen über Messungen bleiben unberührt.
 (2) Vor dem 1. Januar 2012 bereits genehmigte Absauganlagen, Entstauber und Arbeitsmittel mit integrierter Absaugung dürfen bis 1. Januar 2020 weiterverwendet werden, auch wenn sie die Bedingungen des § 15 Abs. 3 erster Satz iVm § 15 Abs. 2 Z 1 nicht erfüllen. Soweit es sich dabei jedoch um Reinluftanlagen (Unterdruckanlagen), Entstauber und Arbeitsmittel mit integrierter Absaugung handelt, darf die Konzentration des Holzstaubes in der rückgeführten Luft ein Zehntel des TRK-Wertes nicht überschreiten.
 (3) Vor dem 1. Januar 2012 bereits genehmigte Absauganlagen dürfen bis 1. Januar 2020 weiterverwendet werden, auch wenn sie die Bedingungen des § 17 Abs. 1 Z 2, 3 und 5 nicht erfüllen.
+(4) Abweichend von Anhang I/2018 (Stoffliste) gelten bis zum 21. August 2023 in Arbeitsstätten im Untertagebau und im Tunnelbau für die folgenden Arbeitsstoffe folgende MAK-Werte:
+- 1. Stickstoffmonoxid: als Tagesmittelwert 25 ppm (30mg/m³).
+- 2. Stickstoffdioxid:
+  - a) als Tagesmittelwert 3 ppm (6mg/m³),
+  - b) als Kurzzeitwert 6 ppm (12 mg/m³), 5 Min (Mow) und 8x pro Schicht
+- 3. Kohlenstoffmonoxid:
+  - a) als Tagesmittelwert 30 ppm (33mg/m³),
+  - b) als Kurzzeitwert 60 ppm (66mg/m³), 15 Min (Miw) und 4x pro Schicht.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40207640","since":"2018-09-18","amended_by":"BGBl. II Nr. 246/2018"} -->
@@ -493,17 +501,16 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (15) Die Verordnung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz, mit der die Grenzwerteverordnung 2011 (GKV 2011) und die Verordnung über die Gesundheitsüberwachung am Arbeitsplatz 2017 (VGÜ 2017) geändert werden, BGBl. II Nr. 238/2018, ist nicht in Kraft getreten.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40198637","since":"2017-10-25","amended_by":"BGBl. II Nr. 288/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40208134","since":"2018-09-25","amended_by":"BGBl. II Nr. 254/2018"} -->
 
-**Anhang I/2011**
-**Stoffliste**
-**(MAK-Werte und TRK-Werte)**
-(Anm.: Anhang I/2011 als PDF dokumentiert)
+**Anhang I/2018**
+**STOFFLISTE (MAK-Werte und TRK-Werte)**
+(Anm.: Anhang I/2018 als PDF dokumentiert)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40198638","since":"2017-10-25","amended_by":"BGBl. II Nr. 288/2017"} -->
+<!-- {"label":"Anl. 3","id":"NOR40208135","since":"2018-09-25","amended_by":"BGBl. II Nr. 254/2018"} -->
 
-**Anhang III/2011**
+**Anhang III/2018**
 **LISTE KREBSERZEUGENDER ARBEITSSTOFFE**
 **A Eindeutig als krebserzeugend ausgewiesene Arbeitsstoffe**
 **A1 Stoffe, die beim Menschen erfahrungsgemäß bösartige Geschwülste zu verursachen vermögen:**
@@ -515,6 +522,7 @@ Tremolit) als Feinstaub und asbesthaltiger Feinstaub
 Benzidin und seine Salze
 Benzol
 Bis(chlormethyl)ether
+1,3 Butadien
 C.I. Pigment Black 25
 C.I. Pigment Yellow 157
 4-Chlor-o-toluidin
@@ -524,7 +532,7 @@ Erionit
 N-Methyl-bis(2-chlorethyl)amin
 Monochlordimethylether
 2-Naphthylamin und seine Salze
-Nickel (Stäube, Rauch oder Nebel von Nickelmetall, Nickelsulfid und sulfidischen Erzen, Nickeloxide und Nickelcarbonat) und Stäube, Rauch oder Nebel von Nickelverbindungen und Nickellegierungen
+Nickel (Stäube, Rauch oder Nebel von Nickelmetall, Nickelsulfid und sulfidischen Erzen, Nickeloxide, Nickelchromat und Nickelcarbonat) und Stäube, Rauch oder Nebel von Nickelverbindungen und Nickellegierungen
 Nickelsulfat (Schleime und Schlämme, elektrolytische Kupferraffination, entkupfert)
 Vinylchlorid
 Zinkchromat
@@ -540,6 +548,7 @@ o-Aminoazotoluol
 4-Amino-3-fluorphenol
 2-Amino-4-nitrotoluol
 Ammoniumdichromat
+Anthrachinon
 Antimontrioxid
 Auramin und seine Salze
 Azobenzol
@@ -555,7 +564,6 @@ Bleichromatmolybdatsulfatrot
 Bleisulfochromatgelb
 Bromethan
 Bromethen
-1,3-Butadien
 2,4-Butansulton
 C.I. Basic Red 9
 C.I. Direct Black 38
@@ -566,6 +574,9 @@ C.I. Disperse Blue 1
 C.I. Pigment Yellow 34
 Cadmium und seine Verbindungen, Cadmiumchlorid, Cadmiumoxid,
 Cadmiumsulfat, Cadmiumsulfid und andere bioverfügbare Verbindungen
+Cadmiumcarbonat
+Cadmiumhydroxid
+Cadmiumnitrat
 p-Chloranilin
 p-Chlorbenzotrichlorid
 2-Chlor-1,3-butadien
@@ -574,8 +585,8 @@ p-Chlorbenzotrichlorid
 Chlorfluormethan
 N-Chlorformyl-morpholin
 Chlorierte Dibenzodioxine und -furane α-Chlortoluol; siehe auch auch α-Chlortoluole in Anhang III C Ziffer 5
-Chrom(VI)-Verbindungen (in Form von Stäuben, Rauch oder Nebel); als Beispiele seien genannt: Alkalichromate, Calciumchromat, Chrom-III-chromat, Chromdioxidichlorid (Chromdioxychlorid, Chromoxychlorid, Chromylchlorid), Chromsäure, Chromsäureanhydrid, Chromtrioxid, Strontiumchromat.
-Ausgenommen die in Wasser praktisch unlöslichen, wie zB Bleichromat (s. III B), Bariumchromat [aber Zinkchromat in A 1].
+Chrom(VI)-Verbindungen (in Form von Stäuben, Rauch oder Nebel); als Beispiele seien genannt: Alkalichromate, Bleichromat, Calciumchromat, Chrom-III-chromat, Chromdioxidichlorid (Chromdioxychlorid, Chromoxychlorid, Chromylchlorid), Chromsäure, Chromsäureanhydrid, Strontiumchromat.
+Ausgenommen die in Wasser praktisch unlöslichen, wie zB Bariumchromat [aber zBZinkchromat in A 1].
 Chrysen
 Cobalt und seine Verbindungen
 Cobalt(II)-acetat
@@ -602,6 +613,7 @@ Dichloracetylen
 1,4-Dichlorbenzol
 1,4-Dichlor-2-buten
 1,2-Dichlorethan
+1,2-Dichlorpropan
 1,3-Dichlor-2-propanol
 E- und Z-1,3-Dichlorpropen (cis- und trans-)
 α,α-Dichlortoluol; s. auch α-Chlortoluole in Anhang III C Ziffer 5
@@ -622,12 +634,14 @@ Dinitrotoluole (Isomerengemische)
 1,2-Epoxypropan
 2,3-Epoxy-1-propanol
 R- 2,3 Epoxy-1-Propanol
+2,3 Epoxypropylmethacrylat
 Ethylcarbamat
 Ethyl-1-(2,4-dichlorphenyl)-5-(trichlormethyl)-1H-1,2,4-triazol-3-carboxylat
 Ethylenimin
 Ethylenoxid
 Formaldehyd
 Furan
+Galliumarsenid
 Glycidyltrimethylammoniumchlorid
 Hexachlorbenzol
 Hexamethylphosphorsäuretriamid
@@ -635,6 +649,7 @@ O-hexyl-N-ethoxycarbonyl-thiocarbamat
 Hydrazin, Hydrazinsalze und Verbindungen (z. B. Hydrazinbis(3-carboxy-4-hydroxybenzolsulfonat), Hydrazin-tri-nitromethan)
 Hydrazobenzol
 6-Hydroxy-1-(3-isopropoxypropyl)-4-methyl-2-oxo-5-[4-(phenylazo)phenylazo]-1,2-dihydro-3-pyridincarbonitril
+(6-(4-Hydroxy-3-(2-methoxyphenylazo)-2-sulfonato-7-naphthylamino)-1,3,5-triazin-2,4-diyl)bis[(amino-1-methylethyl)-ammonium]format
 Indeno[1,2,3-cd]pyren
 Iodmethan (Methyliodid)
 O-Isobutyl-N-ethoxy-carbonylthiocarbamat
@@ -648,6 +663,9 @@ Methylacrylamidomethoxy-acetat
 Methylazoxymethylacetat
 4,4’-Methylen-bis(2-chloranilin) und seine Salze
 4,4’-Methylen-bis(N,N-dimethylanilin)
+(Methylenbis(4,1-phenylenazo(1-(3-(dimethylamino)propyl)-1,2-dihydro-6-hydroxy-4-methyl-2-oxopyridin-5,3-diyl)))-1,1’- dipyridiniumdichloriddihydrochlorid
+N,N’-Methylendimorpholin
+Methylhydrazin
 1-Methyl-3-nitro-1-nitrosoguanidin
 Methylphenylendiamin
 Michlers Keton
@@ -709,6 +727,7 @@ Acetaldehyd
 Acetamid
 Acid Violet 49
 Aldrin
+Ammoniumnonadecafluordecanoat
 Anilin
 Anilin, Salze von
 Antu (ISO)
@@ -729,8 +748,9 @@ Brommethan
 C.I. Basic Violet 3
 C.I. Disperse Yellow 3
 C.I. Solvent Yellow 14
-Captan (ISO)
 Carbaryl (ISO)
+Carbetamid (ISO)
+Captan (ISO)
 Chloracetaldehyd
 Chloralkane C10-13
 Chlordan (ISO)
@@ -743,6 +763,7 @@ Chlormethan
 3-Chlor-2-methylpropen
 1-Chlor-2-nitrobenzol
 1-Chlor-4-nitrobenzol
+Chlorophen
 Chlorparaffine (bestimmte technische Produkte)
 3-Chlorpropen (Allylchlorid)
 Chlorpropham (ISO)
@@ -751,6 +772,7 @@ Chlorthalonil (ISO)
 Chlortoluron (ISO)
 Chromcarbonyl
 Cinidon-Ethyl (ISO)
+Cyanamid
 DDT (1,1,1-Trichlor-2,2 bis-(4-chlorphenyl)-ethan)
 2,2-Dibrom-2-nitroethanol
 2,2’-Dichlordiethylether
@@ -788,7 +810,6 @@ Heptachlorepoxid
 1,1,2,3,4,4-Hexachlor-1,3-butadien
 1,2,3,4,5,6-Hexachlorcyclohexan (techn. Gemisch aus α-HCH und β-HCH)
 Hydroxylamin und seine Salze (z. B. Hydroxylamindihydrogenphosphat, Hydroxylaminphosphat, Hydroxylammoniumhydrogensulfat, Hydroxylammoniumchlorid, Hydroxylammoniumnitrat, Hydroxylamin-4-methylbenzolsulfonat, Bis(hydroxylammonium)sulfat)
-(6-(4-Hydroxy-3-(2-methoxyphenylazo)-2-sulfonato-7-naphthylamino)-1,3,5-triazin-2,4-diyl)bis[(amino-1-methylethyl)-ammonium]format
 N-Hydroxymethyl-2-chloracetamid
 Iprodion (ISO)
 Isopropylglycidylether
@@ -800,8 +821,6 @@ Linuron (ISO)
 Mepanipyrim
 (Z)-2-Methoxyimino-2-[2-(tritylamino)thiazol-4-yl]essigsäure
 4,4’-Methylenbis(2-ethylanilin)
-8 von 9
-(Methylenbis(4,1-phenylenazo(1-(3-(dimethylamino)propyl)-1,2-dihydro-6-hydroxy-4-methyl-2-oxopyridin-5,3-diyl)))-1,1’- dipyridiniumdichloriddihydrochlorid
 Mirex
 Molinat (ISO)
 Molybdäntrioxid
@@ -810,14 +829,19 @@ Moschus-Xylol
 Naphthalin
 1,5-Naphthylendiamin
 1-(1-Naphthylmethyl)-quinolinium-chlorid
+Natriumnonadecafluordecanoat
 2-Nitro-4-aminophenol
 Nitrobenzol
 1-Nitronaphthalin
 2-Nitro-p-phenylendiamin
 Nitropyrene (Mono-, Di-, Tri-, Tetra) (Isomere)
 5-Nitro-o-toluidin-Hydrochlorid
+Nonadecafluordecansäure
 Ozon
 Pentachlorethan
+Perfluornonansäure
+Perfluornonansäure und ihre Natriumsalze
+Perflournonansäure und ihre Ammoniumsalze
 Perfluoroctansäure und ihre Salze, z. B.: Kaliumperfluoroctansulfonat, Diethanolaminperfluor-octansulfonat, Ammoniumperfluoroctansulfonat, Lithiumperfluoroctansulfonat
 (4-Phenylbutyl)-phosphinsäure
 m-Phenylendiamin
@@ -829,10 +853,13 @@ Pymetrozine (ISO)
 Tepraloxydim (ISO)
 1,1,2,2-Tetrachlorethan
 Tetrachlorethen
-Tetrachlormethan
+Tetrachlormethan (R 10)
 2,2’-((3,3’',5,5’'-Tetramethyl-(1,1’-biphenyl)-4,4’-diyl)-bis(oxymethylen))-bis-oxiran
+Tetrahydrofuran
+Thiacloprid (ISO)
 Thioharnstoff
-p-Toluidin p-Toluidin, Salze (z. B. p-Toluidiniumchlorid, p-Toluidinsulfat)
+p-Toluidin
+p-Toluidin, Salze (z. B. p-Toluidiniumchlorid, p-Toluidinsulfat)
 m-Tolylidendiisocyanat
 Tribrommethan
 Tri-n-butylphosphat
@@ -848,30 +875,30 @@ Vinylacetat
 2,4-Xylidin
 2,6-Xylidin
 **C Krebserzeugende Stoffgruppen und Stoffgemische**
-| 1) | Aromatenextrakte aus Erdöldestillaten gelten als eindeutig krebserzeugend. |
-| 2) | Arsen- oder teerhaltige Salben gelten als eindeutig krebserzeugend. |
-| 3) | Arzneimittel, denen ein gentoxischer therapeutischer Wirkungsmechanismus zugrunde liegt, wie insbesondere alkylierende Zytostatika, gelten als eindeutig krebserzeugend. |
-| 4) | Azofarbmittel, die eine im Stoffwechsel freisetzbare kanzerogene Arylaminkomponente enthalten, gelten entsprechend der Aminkomponente als krebserzeugend. |
-| 5) | Gemische aus α-Chlortoluol, α,α-Dichlortoluol, α,α,α-Trichlortoluol und Benzoylchlorid gelten als eindeutig krebserzeugende Arbeitsstoffe. |
-| 6) | Stäube von in Anhang V genannten Hölzern gelten als eindeutig krebserzeugend. Alle anderen Holzstäube gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential. |
-| 7) | Pyrolyseprodukte aus organischem Material, die eindeutig krebserzeugende polycyclische aromatische Kohlenwasserstoffe beinhalten, gelten als eindeutig krebserzeugend. Dazu gehören insbesondere Braunkohlenteere, Steinkohlenteere, Steinkohlenteerpeche, Steinkohlenteeröle, Kokereirohgase sowie Dieselmotoremissionen. Steinkohlenruß gilt ebenfalls als eindeutig krebserzeugend. |
-| 8) | Arbeitsstoffe gelten jedenfalls als eindeutig krebserzeugend, wenn sie entstehen |
-| 1. beim Starke-Säure-Verfahren bei der Herstellung von iso-Propanol oder 2. als Schwebstoffe beim Rösten oder bei der elektrolytischen Raffination von Nickelmatte. |
-| 9) | Isopropylöl (Rückstand aus der iso-Propanol-Herstellung) gilt als Arbeitsstoff mit begründetem Verdacht auf krebserzeugendes Potential, außer es trifft 8.1. zu. |
-| 10) | Kühlschmierstoffe, die Nitrit oder nitritliefernde Verbindungen und Reaktionspartner für die Nitrosaminbildung enthalten, gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential. |
-| 11) | Künstliche Mineralfasern gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential. Dies gilt nicht, wenn nachgewiesen wird, dass der Stoff eine der nachstehenden Voraussetzungen erfüllt: |
-| a) Mit einem kurzfristigen Inhalationsbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 μm weniger als zehn Tage beträgt. |
-| b) Mit einem kurzfristigen Intratrachealbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 μm weniger als 40 Tage beträgt. |
-| c) Ein geeigneter Intraperitonealtest hat keine Anzeichen von übermäßiger Karzinogenität zum Ausdruck gebracht. |
-| d) Abwesenheit von relevanter Pathogenität oder von neoplastischen Veränderungen bei einem geeigneten Langzeitinhalationstest. |
-| Die Einstufung als krebserzeugend ist nicht zwingend für Fasern, bei denen der längengewichtete mittlere geometrische Durchmesser abzüglich der zweifachen Standardabweichung größer ist als 6 μm. Abweichend vom ersten Satz gelten künstliche Mineralfasern, die gemäß der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 S. 1, in der Fassung der Berichtigung ABl. Nr. L 16 vom 20.01.2011 S. 1 als krebserzeugend einzustufen sind, als eindeutig krebserzeugend. |
-| 12) | o-Tolidin basierte Farbstoffe |
+- 1) Aromatenextrakte aus Erdöldestillaten gelten als eindeutig krebserzeugend.
+- 2) Arsen- oder teerhaltige Salben gelten als eindeutig krebserzeugend.
+- 3) Arzneimittel, denen ein gentoxischer therapeutischer Wirkungsmechanismus zugrunde liegt, wie insbesondere alkylierende Zytostatika, gelten als eindeutig krebserzeugend.
+- 4) Azofarbmittel, die eine im Stoffwechsel freisetzbare kanzerogene Arylaminkomponente enthalten, gelten entsprechend der Aminkomponente als krebserzeugend.
+- 5) Gemische aus α-Chlortoluol, α,α-Dichlortoluol, α,α,α-Trichlortoluol und Benzoylchlorid gelten als eindeutig krebserzeugende Arbeitsstoffe.
+- 6) Stäube von in Anhang V genannten Hölzern gelten als eindeutig krebserzeugend. Alle anderen Holzstäube gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential.
+- 7) Pyrolyseprodukte aus organischem Material, die eindeutig krebserzeugende polycyclische aromatische Kohlenwasserstoffe beinhalten, gelten als eindeutig krebserzeugend. Dazu gehören insbesondere Braunkohlenteere, Steinkohlenteere, Steinkohlenteerpeche, Steinkohlenteeröle, Kokereirohgase sowie Dieselmotoremissionen. Steinkohlenruß gilt ebenfalls als eindeutig krebserzeugend.
+- 8) Arbeitsstoffe gelten jedenfalls als eindeutig krebserzeugend, wenn sie entstehen
+- 1. beim Starke-Säure-Verfahren bei der Herstellung von iso-Propanol oder
+- 2. als Schwebstoffe beim Rösten oder bei der elektrolytischen Raffination von Nickelmatte.
+- 9) Isopropylöl (Rückstand aus der iso-Propanol-Herstellung) gilt als Arbeitsstoff mit begründetem Verdacht auf krebserzeugendes Potential, außer es trifft 8.1. zu.
+- 10) Kühlschmierstoffe, die Nitrit oder nitritliefernde Verbindungen und Reaktionspartner für die Nitrosaminbildung enthalten, gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential.
+- 11) Künstliche Mineralfasern gelten als Arbeitsstoffe mit begründetem Verdacht auf krebserzeugendes Potential. Dies gilt nicht, wenn nachgewiesen wird, dass der Stoff eine der nachstehenden Voraussetzungen erfüllt:
+  - a) Mit einem kurzfristigen Inhalationsbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 μm weniger als zehn Tage beträgt.
+  - b) Mit einem kurzfristigen Intratrachealbiopersistenztest wurde nachgewiesen, dass die gewichtete Halbwertszeit der Fasern mit einer Länge von über 20 μm weniger als 40 Tage beträgt.
+  - c) Ein geeigneter Intraperitonealtest hat keine Anzeichen von übermäßiger Karzinogenität zum Ausdruck gebracht.
+  - d) Abwesenheit von relevanter Pathogenität oder von neoplastischen Veränderungen bei einem geeigneten Langzeitinhalationstest. Die Einstufung als krebserzeugend ist nicht zwingend für Fasern, bei denen der längengewichtete mittlere geometrische Durchmesser abzüglich der zweifachen Standardabweichung größer ist als 6 μm. Abweichend vom ersten Satz gelten künstliche Mineralfasern, die gemäß der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, ABl. Nr. L 353 S. 1, in der Fassung der Berichtigung ABl. Nr. L 16 vom 20.01.2011 S. 1 als krebserzeugend einzustufen sind, als eindeutig krebserzeugend.
+- 12) o-Tolidin basierte Farbstoffe
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40135116","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
+<!-- {"label":"Anl. 5","id":"NOR40208136","since":"2018-09-25","amended_by":"BGBl. II Nr. 254/2018"} -->
 
-**Anhang V/2011**
-| LISTE VON HÖLZERN, DEREN STÄUBE ALS EINDEUTIG KREBSERZEUGEND GELTEN |
+**Anhang V/2018**
+| Liste von Hölzern, deren Stäube als eindeutig krebserzeugend gelten |
 | (Hölzer gemäß IARC-Monographie, Vol 62, Wood Dust and Formaldehyd, Lyon 1995) |
 Afrikanisches Mahagony (Khaya)
 Afrormosioa (Pericopis Elata)
@@ -906,15 +933,18 @@ Weide (Salix)
 Weißbuche (Carpinus)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40135117","since":"2011-12-20","amended_by":"BGBl. II Nr. 429/2011"} -->
+<!-- {"label":"Anl. 6","id":"NOR40208137","since":"2018-09-25","amended_by":"BGBl. II Nr. 254/2018"} -->
 
-**Anhang VI/2011**
+**Anhang VI/2018**
 **LISTE FORTPFLANZUNGSGEFÄHRDENDER (REPRODUKTIONSTOXISCHER) ARBEITSSTOFFE**
 **Eindeutig als fortpflanzungsgefährdend ausgewiesene Arbeitsstoffe**
 **Liste F: Kann die Fruchtbarkeit beeinträchtigen**
 Ammoniumdichromat
 Benomyl (ISO)
 Benzo[a]pyren
+1,2-Benzoldicarbonsäure, Di-C6–8-verzweigte Alkylester, C7-reich
+Bisphenol A
+Blei und seine Verbindungen außer Bleiarsenat, Bleichromat, Bleichromatoxid und Alylbleiverbindungen
 Boroxid
 Borsäure
 1-Brompropan
@@ -931,6 +961,7 @@ Cobalt(II)-carbonat
 Cobalt(II)-nitrat
 1,2-Dibrom-3-chlorpropan
 Dibutylzinndichlorid, DBTC
+Dibutylzinndilaurat
 Diethylenglykoldimethylether
 N-[6,9-Dihydro-9-[[2-hydroxy-1-(hydroxy-methyl)ethoxy]methyl]-6-oxo-1H-purin-2-yl]-acetamid
 1,2-Dimethoxyethan, EGDME
@@ -938,34 +969,43 @@ Dinatriumtetraborate
 Droloxifen
 2,3-Epoxypropan-1-ol,
 (R)-2,3-Epoxy-1-propanol
+2,3-Epoxypropylmethacrylat
 3-(1,2-Ethandiylacetale)-estra-5(10),9(11)-dien-3,17-dion, zyklisch
 2-Ethoxyethanol
 2-Ethoxyethylacetat
 4-Ethoxyphenyl(3-(4-fluor-3-phenoxyphenyl)-propyl)dimethylsilan, Silafluofen
 3-Ethyl-2-methyl-2-(3-methylbutyl)-1,3-oxazolidin
+Galliumarsenid
 4,4-Isobutylethyliden-diphenol
 Kaliumdichromat
 Ketoconazol
 Methoxyessigsäure
 2-Methoxyethanol
 2-Methoxyethylacetat
+2-Methyl-1-(4-methylthiophenyl)-2-morpholinopropan-1-on
 Natriumchromat
 Natriumdichromat
+Nitrobenzol
 Oxadiargyl (ISO)
 Dibutylphthalat
 Diisopentylphthalat
 Di-n-pentylphthalat
 Di-sec-octylphthalat
-Tri-n-butylzinn-verbindungen
+Thiacloprid (ISO)
+Triadimenol
+Tri-n-butylzinnverbindungen Bis(tributylzinn)oxid, Tributylzinnbenzoat, Tributylzinnchlorid, Tributylzinnfluorid, Tributylzinnlinoleat, Tributylzinnmethacrylat, Tributylzinnnaphthenat
 1,2,3-Trichlorpropan
+Tris(2-chlorethyl)phosphat
 Vinclozolin (ISO)
 **Liste D: Kann das Kind im Mutterleib schädigen**
 2-(2-Aminoethylamino)-ethanol, AEEA
 Ammoniumdichromat
+Ammoniumnonadecafluordecanoat
 Arsentrioxid und -pentoxid, arsenige Säure, Arsensäure und deren Salze
 Azafenidin (ISO)
 Benomyl (ISO)
 Benzo[a]pyren
+1,2-Benzoldicarbonsäure, Di-C7-11-verzweigte und lineare Alylester
 Binapacryl (ISO)
 Blei und seine Verbindungen
 Blei(II)-acetat
@@ -985,10 +1025,14 @@ Cadmiumchlorid
 Cadmiumfluorid
 Cadmiumsulfat
 Carbendazim (ISO)
+Carbetamid (ISO)
+Chinolin-8-ol
 Chlor-N,N-dimethyl-formiminiumchlorid
 Chlorierte Biphenyle
 Cycloheximid (ISO)
+Cyproconazol (ISO)
 Dibutylzinndichlorid, DBTC
+Dibutylzinndilaurat
 1,2-Diethoxyethan
 Diethylenglykoldimethylether
 N-[6,9-Dihydro-9-[[2-hydroxy-1-(hydroxy-methyl)ethoxy]methyl]-6-oxo-1H-purin-2-yl]-acetamid
@@ -1000,6 +1044,7 @@ Dinatriumtetraborate
 Dinocap (ISO)
 Dinoseb (ISO), seine Salze und Ester
 Dinoterb (ISO), seine Salze und Ester
+Epoxiconazol (ISO)
 Etacelasil (ISO)
 2-Ethoxyethanol
 2-Ethoxyethylacetat
@@ -1010,6 +1055,7 @@ Flumioxazin (ISO)
 Flusilazol (ISO)
 Formamid
 2-[2-hydroxy-3-(2-chlor-phenyl)carbamoyl-1-naphthylazo]-7-[2-hydroxy-3-(3-methyl-phenyl)carbamoyl-1-naphthylazo]fluoren-9-on
+Imidazol
 Kaliumdichromat
 Kalium-1-methyl-3-morpholinocarbonyl-4-[3-(1-methyl-3-morpholino-carbonyl-5-oxo-2-pyrazolin-4-yliden)-1-propenyl]¬pyrazol-5-olat
 Kohlenstoffmonoxid
@@ -1023,19 +1069,27 @@ Methoxyessigsäure
 N-Methylacetamid
 Methylazoxymethylacetat
 N-Methylformamid
+2-Methyl-1-(4-methylthiophenyl)-2-morpholinopropan-1-on
+N-Methyl-2-pyrrolidon
 Natriumchromat
 Natriumdichromat
+Natriumnonadecafluordecanoat
 Natriumperborat
 Nickelverbindungen (z. B. Nickeldichlorid, Nickeldifluorid)
 Nitrofen (ISO)
+Nonadecafluordecansäure
 Octabromdiphenylether
 Pentachlorphenol und seine Salze
+Perfluornonansäure
+Perfluornonansäure und ihre Natriumsalze
+Perfluornonansäure und ihre Ammoniumsalze
 Perfluoroctansäure und ihre Salze
 1,2-Benzoldicarbonsäure, Di-C6–8-verzweigte Alkylester, C7-reich
 1,2-Benzoldicarbonsäure Di-C7–11, verzweigte und lineare Alkylester
 Benzyl-n-butylphthalat
 Bis(2-methoxyethyl)-phthalat
 Dibutylphthalat
+Dicyclohexylphthalat
 Diisobutylphthalat
 Diisopentylphthalat
 Di-n-pentylphthalat
@@ -1044,10 +1098,14 @@ Quecksilber und anorganische Quecksilberverbindungen
 Nickelsulfat (Schleime und Schlämme, elektrolytische Kupferraffination, entkupfert)
 Tetrahydrofurfuryl (R)-2-[4-(6-chlorchinoxalin-2-yloxy)phenyloxy]propionat
 Tetrahydrothiopyran-3-carboxaldehyd
+Thiacloprid (ISO)
+Triadimenol
 Tridemorph (ISO)
 Triethylenglykol-Dimethylether, TEGDME
+Tri-n-butylzinnverbindungen Bis(tributylzinn)oxid, Tributylzinnbenzoat, Tributylzinnchlorid, Tributylzinnfluorid, Tributylzinnlinoleat, Tributylzinnmethacrylat, Tributylzinnnaphthenat
 Vinclozolin (ISO)
 Warfarin (ISO) und seine Isomere
+Zinnverbindungen, organische
 **Arbeitsstoffe mit begründetem Verdacht auf fortpflanzungsgefährdendes Potential**
 **Liste f: Kann vermutlich die Fruchtbarkeit beeinträchtigen**
 N-[2-(3-Acetyl-5-nitrothiophen-2-ylazo)-5-diethylaminophenyl]-acetamid
@@ -1056,14 +1114,14 @@ Acrylamid
 (R,S)-2-Amino-3,3-dimethylbutanamid
 2-(2-Aminoethylamino)-ethanol, AEEA
 2-{4-(2-Ammoniopropyl-amino)-6-[4-hydroxy-3-(5-methyl-2-methoxy-4-sulfamoylphenylazo)-2-sulfonatonaphth-7-ylamino]-1,3,5-triazin-2-ylamino}-2-aminopropyl-hydroformiat
+Ammoniumnonadecafluordecanoat
 Androsta-1,4,9(11)-trien-3,17-dion
 Arsentrioxid und -pentoxid, arsenige Säure, Arsensäure und deren Salze
 Azafenidin (ISO)
 Benfuracarb (ISO)
+1,2-Benzoldicarbonsäure Di-C7–11, verzweigte und lineare Alkylester
 Benzyl-2,4-dibrom-butanoat
 Bis(5cyclopenta-1,3-dienid-bis(2,6-difluor-3-(1H-pyrrol-1-yl)phenolid)titan(IV)
-Bisphenol A
-Blei und seine Verbindungen
 Blei(II)-acetat
 Bleiacetat, basisch
 Bleiazid
@@ -1075,6 +1133,7 @@ Bleitetraethyl
 Bleitetramethyl
 (R)-5-Brom-3-(1-methyl-2-pyrrolidinyl-methyl)-1H-indol
 Butroxydim (ISO)
+p-tert-Butylphenol
 2-(4-tert-Butylphenyl)-ethanol
 C.I. Pigment Yellow 34
 Cadmium
@@ -1086,8 +1145,10 @@ p-Chlorbenzotrichlorid
 5-Chlor-1,3-dihydro-2H-indol-2-on
 2-Chlor-6-fluorphenol
 1-Chlor-2-nitrobenzol
+Chlorophen
 4-[(3-Chlorphenyl)(1H-imidazol-1-yl)methyl]-1,2-benzoldiamin-dihydrochlorid
 Chromtrioxid (Chrom(VI)-oxid)
+Cyanamid
 Cyclohexylamin
 trans-4-Cyclohexyl-L-prolin monohydrochlorid
 1-Cyclopropyl-6,7-difluor-1,4-dihydro-4-oxo-chinolin-3-carbonsäure
@@ -1096,7 +1157,6 @@ Diammonium-1-hydroxy-2-(4-(4-carboxyphenylazo)-2,5-dimethoxyphenyl-azo)-7-amino-
 1,2-Diethoxyethan
 N,N’-Dihexadecyl-N,N’-bis(2-Hydroxyethyl)-propandiamid
 (S)-2,3-Dihydro-1H-indol-2-carbonsäure
-N,N-Dimethylacetamid
 Dimethylpropylenharnstoff
 Dinitrotoluole
 Dinoseb (ISO), seine Salze und Ester
@@ -1113,21 +1173,24 @@ Linuron (ISO)
 Mirex
 Molinat (ISO)
 Natriumperborat
-Nitrobenzol
+Natriumnonadecafluordecanoat
 2-Nitro-4-methylsulfonyl-toluol
 o-Nitrotoluol
+Nonadecafluordecansäure
 Nonylphenol
 4-Nonylphenol, verzweigt
 Octabromdiphenylether
 Octamethylcyclotetrasiloxan
 3-Oxoandrost-4-en-17-β-carbonsäure
 4,4’-Oxydianilin
+Perfluornonansäure
+Perfluornonansäure und ihre Natriumsalze
+Perfluornonansäure und ihre Ammoniumsalze
 Phenolphthalein
 4,4’-(1,3-Phenylen-bis(1-methylethyliden))bis-phenol
 (R)-α-Phenylethyl-ammonium-(–)-(1R,2S)-(1,2-epoxypropyl) phosphonatmonohydrat
 Trans-4-phenyl-L-prolin
 Phoxim (ISO)
-1,2-Benzoldicarbonsäure Di-C7–11, verzweigte und lineare Alkylester
 Benzyl-n-butylphthalat
 Bis(2-methoxyethyl)-phthalat
 Diisobutylphthalat
@@ -1154,9 +1217,8 @@ Cadmiumsulfid
 cis-1-(3-Chlorallyl)-3,5,7-triaza-1-azonia-adamantanchlorid
 α-Chlortoluol
 Chlortoluron (ISO)
-Cyproconazol (ISO)
+Cyanamid
 Dimoxystrobin (ISO)
-Epoxiconazol (ISO)
 2-Ethylhexansäure
 2-Ethylhexyl-2-ethylhexanoat
 Fenarimol (ISO)
@@ -1183,21 +1245,28 @@ Oxadiargyl (ISO)
 Piperazin und seine Salze
 Profoxydim (ISO)
 Propylenthioharnstoff
+Silber-Zink-Zeolith (Zeolith, Linde Typ A, Oberfläche mit Silber- und Zinkionen modifiziert) [Dieser Eintrag betrifft Zeolith vom Typ LTA (Linde Typ A), dessen Oberfläche mit Silber- und Zinkionen mit einem Gehalt von Ag+ 0,5 %-6 %, Zn2 + 5 %-16 % und möglicherweise Phospor, NH4 +, Mg2 + und/oder Ca2 + jeweils 3 % modifiziert wurde.]
+Spiroxamin (ISO)
+Styrol
 Tebuconazol (ISO)
 Tepraloxydim (ISO)
 Tetrachlorethen
 Thioharnstoff
 Toluol
 1,2,4-Triazol
-Tri-n-butylzinn-verbindungen
 Trichlormethan (R 20)
 1,3,5-Trioxan
 Vanadiumpentoxid
 **Arbeitsstoffe, die erwiesenermaßen das Kind schädigen können**
 **Liste L: Kann Säuglinge über die Muttermilch schädigen**
+Ammoniumnonadecafluordecanoat
+Blei und seine Verbindungen (außer Bleiarsenat, Bleichromat, Bleichromatoxid und Alkylbleiverbindungen)
 Chlorparaffine
 Fenarimol (ISO)
 Lindan (ISO)
 Mirex
+Natriumnonadecafluordecanoat
+Nonadecafluordecansäure
 Pentabromdiphenylether
 Perfluoroctansäure und ihre Salze
+Triadimenol (ISO)
