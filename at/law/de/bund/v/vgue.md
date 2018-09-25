@@ -111,7 +111,7 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 (4) Sonstige besondere Untersuchungen gemäß Abs. 1 und 3 dürfen nur von Ärzten/Ärztinnen vorgenommen werden, die den Anforderungen für Arbeitsmediziner/innen gemäß § 79 Abs. 2 ASchG entsprechen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40197710","since":"2017-10-01","amended_by":"BGBl. II Nr. 253/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40208138","since":"2018-09-25","amended_by":"BGBl. II Nr. 254/2018"} -->
 
 **Gemeinsame Bestimmungen**
 § 6. (1) Als Eignungsuntersuchung im Sinne dieser Verordnung gilt die für die erstmalige Aufnahme einer Tätigkeit durchgeführte Untersuchung betreffend eine bestimmte Einwirkung, unabhängig davon, in welchem Betrieb die Tätigkeit erfolgte.
@@ -127,7 +127,7 @@ sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der T
 (7b) Der/die untersuchende Arzt/Ärztin hat Befund und Beurteilung, sofern die Übermittlung elektronisch gemäß Abs. 7a erfolgt, mit einer qualifizierten elektronischen Signatur zu versehen.
 (7c) Zur Gewährleistung der Datensicherheit sind für die Arbeitsinspektion folgende Maßnahmen zu treffen:
 - 1. Es ist sicherzustellen, dass der Zugriff auf Befund und Beurteilung im Sinn des § 53 ASchG nur dem arbeitsinspektionsärztlichen Dienst und der Abteilung für Arbeitsmedizin im Zentral-Arbeitsinspektorat möglich ist. Die für die IT der Arbeitsinspektion zuständige Organisationseinheit hat für den Betrieb Zugriff auf die Daten zum Zweck der Bereitstellung sowie für Wartung und Pflege des Systems.
-- 2. Die Zugriffsberechtigungen für die Benutzer/innen sind individuell zuzuweisen und zu dokumentieren. Die Zugriffsberechtigten sind über die Bestimmungen nach § 6 Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, über den Inhalt dieser Verordnung sowie über das Datensicherheitskonzept nach Z 7 zu belehren.
+- 2. Die Zugriffsberechtigungen für die Benutzer/innen sind individuell zuzuweisen und zu dokumentieren. Die Zugriffsberechtigten sind über die Bestimmungen nach § 6 Datenschutzgesetz (DSG), BGBl. I Nr. 165/1999, in der jeweils geltenden Fassung,, über den Inhalt dieser Verordnung sowie über das Datensicherheitskonzept nach Z 7 zu belehren.
 - 3. Zugriffsberechtigte sind von der weiteren Benutzung ihrer Zugriffsberechtigung auszuschließen, wenn sie diese zur weiteren Erfüllung der ihnen übertragenen Aufgaben nicht mehr benötigen oder sie die Daten nicht entsprechend ihrer Zweckbestimmung verwenden.
 - 4. Der Zugang zu den Serverräumen des Zentral-Arbeitsinspektorates ist ausschließlich den Mitarbeiter/innen der für die IT der Arbeitsinspektion zuständigen Organisationseinheit sowie deren Vorgesetzten in aufsteigender Linie gestattet. Sind Service- und Wartungsarbeiten erforderlich, kann auch anderen Personen der Zugang zu den Serverräumen gewährt werden. Diese Personen sind von den Mitarbeiter/innen der für die IT der Arbeitsinspektion zuständigen Organisationseinheit während ihrer Tätigkeit im Serverraum zu beaufsichtigen. Ist es erforderlich, dass externen Personen zu Räumen mit einer Zugriffsmöglichkeit auf die Daten Zutritt zu gewähren ist, so ist jedenfalls sicherzustellen, dass eine Einsichtnahme in die Daten durch diese nicht möglich ist.
 - 5. Es ist sicherzustellen, dass geeignete, dem jeweiligen Stand der Technik entsprechende Vorkehrungen getroffen werden, um eine Vernichtung, Veränderung oder Abfrage der Daten durch unberechtigte Benutzer/innen oder Systeme zu verhindern.
