@@ -224,11 +224,12 @@ Bei der Überprüfung des konditionellen Zustands von Bewerbern und Bewerberinne
 (2) Aufnahmewerbende haben darüber hinaus keinen Anspruch auf Abgeltung aufgelaufener Reise- und Aufenthaltskosten, die aus Anlaß des Aufnahmeverfahrens entstanden sind.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40191889","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+<!-- {"label":"§ 19","id":"NOR40208185","since":"2018-09-29","amended_by":"BGBl. II Nr. 259/2018"} -->
 
 **Inkrafttreten**
 § 19. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
 (2) § 12 Abs. 1 Z 3 und § 15 Abs. 1 Z 2 in der Fassung der Verordnung BGBl. II Nr. 87/2017 treten mit 1. April 2017 in Kraft.
+(3) Die § 2 Abs. 3 bis 5, 3 Abs. 1, 4 Abs. 3, 5, 6 Abs. 1 und 2, 7 Abs. 2 bis 4, 8, 9, die Überschrift des 2. Abschnitts, die §§ 10 samt Überschrift, 11 samt Überschrift, 12 samt Überschrift, 13 samt Überschrift, 14, 15 Abs. 1 und 3, 16 Abs. 2 bis 5, 18 Abs. 3 sowie § 20 in der Fassung der Verordnung BGBl. II Nr. 259/2018 treten mit 1. Oktober 2018 in Kraft. Gleichzeitig treten die Anlagen 1 und 2 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40144022","since":"2013-01-01"} -->
