@@ -13,7 +13,7 @@ language_status: "official"
 # Vermessungsgebührenverordnung 2016
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40187621","since":"2016-12-01"} -->
+<!-- {"label":"§ 1","id":"NOR40207272","since":"2018-10-01","amended_by":"BGBl. II Nr. 236/2018"} -->
 
 § 1. Für die Ausstellung von Auszügen gemäß § 47 Abs. 2 Z 2 des Vermessungsgesetzes (VermG), BGBl. Nr. 306/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2016 sowie für Amtshandlungen und Beurkundungen gemäß § 47 Abs. 2 Z 3 VermG sind folgende Bauschbeträge als besondere Verwaltungsabgaben zu entrichten:
 **TARIF A**
@@ -58,7 +58,16 @@ language_status: "official"
 - Post Nr. 26 für jede angefangene ¼ Feldarbeitsstunde 30,00 Euro
 **Beurkundung gemäß § 13 des Liegenschaftsteilungsgesetzes, BGBl. Nr. 3/1930, in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2013**
 - Post Nr. 27 Grundaufwand je Antrag (ein Trennstück) 127,00 Euro
-- Post Nr. 28 für jedes weitere Trennstück zusätzlich 23,00 Euro
+**Post Nr. 28 für jedes weitere Trennstück zusätzlich 23,00 Euro**
+**TARIF C**
+**Gebühren für Anbringen mit strukturierten Dokumenten**
+Für Anbringen, die auf automationsunterstütztem Weg gemäß § 17 Vermessungsverordnung 2016 (VermV 2016), BGBl. II Nr. 307/2016, mit strukturierten Dokumenten gemäß § 15a VermV 2016, beide in der Fassung der Verordnung BGBl. II Nr. 235/2018, eingebracht werden, kommen abweichend zu Tarif B bei folgenden Tarifposten ermäßigte Beträge zur Anwendung:
+- Post Nr. 03 von 29,00 Euro auf 20,30 Euro
+- Post Nr. 04 von 6,00 Euro auf 4,20 Euro
+- Post Nr. 05 von 72,00 Euro auf 50,40 Euro
+- Post Nr. 06 von 16,00 Euro auf 11,20 Euro
+- Post Nr. 19 von 97,00 Euro auf 67,90 Euro
+- Post Nr. 20 von 17,00 Euro auf 11,90 Euro
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40207273","since":"2018-09-07","amended_by":"BGBl. II Nr. 236/2018"} -->
