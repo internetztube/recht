@@ -78,7 +78,7 @@ language_status: "official"
 (4) Eine Vereinbarung, durch welche der Versicherungsnehmer darauf verzichtet, den Vertrag wegen Irrtums anzufechten, ist unwirksam.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40200781","since":"2018-04-25","amended_by":"BGBl. I Nr. 16/2018"} -->
+<!-- {"label":"§ 5a","id":"NOR40200782","since":"2018-10-01","amended_by":"BGBl. I Nr. 16/2018"} -->
 
 **Elektronische Kommunikation**
 § 5a. (1) Die Vereinbarung der elektronischen Kommunikation bedarf der ausdrücklichen Zustimmung des Versicherungsnehmers, die gesondert erklärt werden muss. Sie kann von jeder der Vertragsparteien jederzeit widerrufen werden. Auf dieses Recht ist der Versicherungsnehmer vor Einholung seiner Zustimmung hinzuweisen.
@@ -100,25 +100,25 @@ language_status: "official"
 (11) Die Abs. 1 bis 9 gelten auch für die elektronische Kommunikation zwischen dem Versicherer und einem Versicherten oder einem sonstigen Dritten.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40168841","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 5b","id":"NOR40200783","since":"2018-10-01","amended_by":"BGBl. I Nr. 16/2018"} -->
 
 § 5b. (1) Gibt der Versicherungsnehmer seine Vertragserklärung dem Versicherer oder seinem Beauftragten persönlich ab, so hat dieser ihm unverzüglich eine Kopie dieser Vertragserklärung auszuhändigen.
 (2) Der Versicherungsnehmer kann binnen zweier Wochen vom Vertrag zurücktreten, sofern er
 - 1. entgegen Abs. 1 keine Kopie seiner Vertragserklärung erhalten hat,
 - 2. die Versicherungsbedingungen einschließlich der Bestimmungen über die Festsetzung der Prämie, soweit diese nicht im Antrag bestimmt ist, und über vorgesehene Änderungen der Prämie nicht vor Abgabe seiner Vertragserklärung erhalten hat oder
-- 3. die in den § 252, § 253 und § 255 VAG 2016 und, sofern die Vermittlung durch einen Versicherungsvermittler in der Form „Versicherungsagent“ erfolgte, die in den §§ 137f Abs. 7 bis 8 und 137g GewO 1994 unter Beachtung des § 137h GewO 1994 vorgesehenen Mitteilungen nicht erhalten hat.
+- 3. die in den § 130, § 135c und § 135e VAG 2016 und, sofern die Vermittlung durch einen Versicherungsvermittler in der Form „Versicherungsagent“ erfolgte, die in den §§ 137f Abs. 7 bis 8 und 137g GewO 1994 unter Beachtung des § 137h GewO 1994 vorgesehenen Mitteilungen nicht erhalten hat.
 (3) Dem Versicherer obliegt der Beweis, daß die in Abs. 2 Z 1 und 2 angeführten Urkunden rechtzeitig ausgefolgt und die in Abs. 2 Z 3 angeführten Mitteilungspflichten rechtzeitig erfüllt worden sind.
 (4) Die Frist zum Rücktritt nach Abs. 2 beginnt erst zu laufen, wenn die in Abs. 2 Z 3 angeführten Mitteilungspflichten erfüllt worden sind, dem Versicherungsnehmer der Versicherungsschein und die Versicherungsbedingungen ausgefolgt worden sind und er über sein Rücktrittsrecht belehrt worden ist.
 (5) Der Rücktritt bedarf zu seiner Rechtwirksamkeit der geschriebenen Form; es genügt, wenn die Erklärung innerhalb der Frist abgesendet wird. Das Rücktrittsrecht erlischt spätestens einen Monat nach Zugang des Versicherungsscheins einschließlich einer Belehrung über das Rücktrittsrecht. Hat der Versicherer vorläufige Deckung gewährt, so gebührt ihm hiefür die ihrer Dauer entsprechende Prämie.
 (6) Das Rücktrittsrecht gilt nicht, wenn die Vertragslaufzeit weniger als sechs Monate beträgt.
 
 ## § 5c
-<!-- {"label":"§ 5c","id":"NOR40168842","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 5c","id":"NOR40200784","since":"2018-10-01","amended_by":"BGBl. I Nr. 16/2018"} -->
 
 § 5c. (1) Ist der Versicherungsnehmer Verbraucher (§ 1 Abs. 1 Z 2 KSchG), so kann er vom Versicherungsvertrag oder seiner Vertragserklärung ohne Angabe von Gründen binnen 14 Tagen in geschriebener Form zurücktreten. Hat der Versicherer dem Versicherungsnehmer vorläufige Deckung gewährt, so gebührt ihm dafür die ihrer Dauer entsprechende Prämie.
 (2) Die Frist zur Ausübung des Rücktrittsrechts beginnt mit dem Tag zu laufen, an dem dem Versicherungsnehmer
 - 1. der Versicherungsschein und die Versicherungsbedingungen einschließlich der Bestimmungen über die Prämienfestsetzung oder änderung,
-- 2. die in § 252, § 253 und § 255 VAG 2016 sowie in den §§ 137f Abs. 7 und 8 und 137g in Verbindung mit § 137h GewO 1994 vorgesehenen Informationen und
+- 2. die in § 130, § 135c und § 135e VAG 2016 sowie in den §§ 137f Abs. 7 und 8 und 137g in Verbindung mit § 137h GewO 1994 vorgesehenen Informationen und
 - 3. eine Belehrung über das Rücktrittsrecht
 zugegangen sind.
 (3) Das Rücktrittsrecht nach Abs. 1 steht dem Versicherungsnehmer nicht zu, wenn die Vertragslaufzeit weniger als sechs Monate beträgt. Es erlischt spätestens einen Monat nach dem Zugang des Versicherungsscheins und einer Belehrung über das Rücktrittsrecht.
@@ -441,7 +441,7 @@ unerläßlich ist. Das Verbot der Verarbeitung von Daten aus genetischen Analyse
 § 42. Auf eine Vereinbarung, die von den Vorschriften der §§ 37 bis 41a zum Nachteil des Versicherungsnehmers abweicht, kann sich der Versicherer nicht berufen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40200813","since":"2018-04-25","amended_by":"BGBl. I Nr. 16/2018"} -->
+<!-- {"label":"§ 43","id":"NOR40200788","since":"2018-10-01","amended_by":"BGBl. I Nr. 16/2018"} -->
 
 **Viertes Kapitel.**
 **Versicherungsvertreter**
@@ -455,36 +455,27 @@ unerläßlich ist. Das Verbot der Verarbeitung von Daten aus genetischen Analyse
 (4) Der Versicherungsagent hat gegenüber dem Versicherungskunden die Pflicht, die Informationen gemäß § 137f Abs. 7 bis 8 und § 137g der GewO 1994 unter Beachtung des § 137h der GewO 1994 zu erteilen.
 (5) Vom Versicherungskunden für den Versicherer oder vom Versicherer für den Versicherungskunden bestimmte Geldbeträge sind stets über streng getrennte Kundenkonten (offene Treuhandkonten, Anderkonten) weiterzuleiten. Für diese Konten gelten zugunsten der berechtigten Versicherungskunden das Widerspruchsrecht gemäß § 37 EO sowie das Aussonderungsrecht gemäß § 44 IO.
 
-## § 43a
-<!-- {"label":"§ 43a","id":"NOR12037680","since":"1995-01-01"} -->
-
-§ 43a. Fällt ein Vermittler zwar nicht unter § 43 Abs. 1, steht er aber zum Versicherer in einem solchen wirtschaftlichen Naheverhältnis, das es zweifelhaft erscheinen läßt, ob er in der Lage ist, überwiegend die Interessen des Versicherungsnehmers zu wahren, so haftet der Versicherer dem Versicherungsnehmer für das Verschulden eines solchen Vermittlers wie für sein eigenes.
-
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12037681","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 44","id":"NOR40200789","since":"2018-10-01","amended_by":"BGBl. I Nr. 16/2018"} -->
 
-§ 44. Soweit nach den Vorschriften dieses Bundesgesetzes die Kenntnis des Versicherers erheblich ist, steht die Kenntnis eines nur mit der Vermittlung von Versicherungsgeschäften betrauten Agenten der Kenntnis des Versicherers nicht gleich. Dies gilt nicht für Erklärungen des Versicherungsnehmers, zu deren Entgegennahme für den Versicherer er gemäß § 43 bevollmächtigt ist.
+§ 44. (1) Steht ein Versicherungsmakler zum Versicherer in einem solchen wirtschaftlichen Naheverhältnis, das es zweifelhaft erscheinen lässt, ob er in der Lage ist, überwiegend die Interessen des Versicherungsnehmers zu wahren (Pseudomakler), so haftet der Versicherer dem Versicherungsnehmer für das Verschulden eines solchen Vermittlers wie für sein eigenes.
+(2) Der Versicherer haftet dem Versicherungsnehmer für das Verschulden eines Versicherungsagenten und eines Pseudomaklers auch bei der Erfüllung einer nur diesen treffenden Informations- oder Beratungspflicht wie für sein eigenes.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40200814","since":"2018-04-25","amended_by":"BGBl. I Nr. 16/2018"} -->
+<!-- {"label":"§ 45","id":"NOR40200790","since":"2018-10-01","amended_by":"BGBl. I Nr. 16/2018"} -->
 
 **Gesetzliche Vollmacht**
 § 45. Ist ein Versicherungsagent zum Abschluß von Versicherungsverträgen bevollmächtigt, so ist er auch befugt, die Änderung oder Verlängerung solcher Verträge zu vereinbaren sowie Kündigungs- und Rücktrittserklärungen abzugeben.
 
-## § 46
-<!-- {"label":"§ 46","id":"NOR12026465","since":"1959-04-06"} -->
-
-§ 46. Ist der Versicherungsagent ausdrücklich für einen bestimmten Bezirk bestellt, so beschränkt sich seine Vertretungsmacht auf Geschäfte und Rechtshandlungen, welche sich auf Versicherungsverträge über die in dem Bezirk befindlichen Sachen oder mit den im Bezirk sich gewöhnlich aufhaltenden Personen beziehen. In Ansehnung (Anm.: richtig: Ansehung) der von ihm vermittelten oder abgeschlossenen Verträge bleibt der Agent ohne Rücksicht auf diese Beschränkung zur Vornahme von Geschäften und Rechtshandlungen ermächtigt.
-
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12037682","since":"1995-01-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 47","id":"NOR40200791","since":"2018-10-01","amended_by":"BGBl. I Nr. 16/2018"} -->
 
-§ 47. Eine Beschränkung der dem Versicherungsagenten nach den Vorschriften der §§ 43 bis 46 zustehenden Vertretungsmacht braucht ein Dritter nur dann gegen sich gelten zu lassen, wenn er die Beschränkung bei der Vornahme des Geschäftes oder der Rechtshandlung kannte oder infolge grober Fahrlässigkeit nicht kannte. Auf eine abweichende Vereinbarung kann sich der Versicherer nicht berufen. § 10 KSchG bleibt unberührt.
+§ 47. Eine Beschränkung der dem Versicherungsvertreter nach § 45 zustehenden Vertretungsmacht braucht ein Dritter nur dann gegen sich gelten zu lassen, wenn er die Beschränkung bei der Vornahme des Geschäftes oder der Rechtshandlung kannte oder infolge grober Fahrlässigkeit nicht kannte. Auf eine abweichende Vereinbarung kann sich der Versicherer nicht berufen. § 10 KSchG bleibt unberührt.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12026467","since":"1959-04-06"} -->
+<!-- {"label":"§ 48","id":"NOR40200792","since":"2018-10-01","amended_by":"BGBl. I Nr. 16/2018"} -->
 
-§ 48. (1) Hat ein Versicherungsagent den Vertrag vermittelt oder abgeschlossen, so ist für Klagen aus dem Versicherungsverhältnis gegen den Versicherer das Gericht zuständig, in dessen Sprengel der Agent zur Zeit der Vermittlung oder des Abschlusses des Vertrages seine gewerbliche Niederlassung oder in deren Ermanglung seinen Wohnsitz hatte.
+§ 48. (1) Hat ein Versicherungsvertreter den Vertrag vermittelt oder abgeschlossen, so ist für Klagen aus dem Versicherungsverhältnis gegen den Versicherer das Gericht zuständig, in dessen Sprengel der Versicherungsvertreter zur Zeit der Vermittlung oder des Abschlusses des Vertrages seine gewerbliche Niederlassung oder in deren Ermanglung seinen Wohnsitz hatte.
 (2) Die nach Abs. 1 begründete Zuständigkeit kann durch Vereinbarung nicht ausgeschlossen werden.
 
 ## § 49
@@ -1309,10 +1300,10 @@ unerläßlich ist. Das Verbot der Verarbeitung von Daten aus genetischen Analyse
 (2) Ist eine Kapitalversicherung für den Todesfall in der Art genommen, daß der Eintritt der Verpflichtung des Versicherers zur Zahlung des vereinbarten Kapitals gewiß ist, so steht das Kündigungsrecht dem Versicherungsnehmer auch dann zu, wenn die Prämie in einer einmaligen Zahlung besteht.
 
 ## § 165a
-<!-- {"label":"§ 165a","id":"NOR40168845","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 165a","id":"NOR40200794","since":"2018-10-01"} -->
 
 § 165a. (1) Der Versicherungsnehmer ist berechtigt, binnen 30 Tagen nach seiner Verständigung vom Zustandekommen des Vertrags von diesem zurückzutreten. Hat der Versicherer vorläufige Deckung gewährt, so gebührt ihm hiefür die ihrer Dauer entsprechende Prämie.
-(2) Hat der Versicherer der Verpflichtung zur Bekanntgabe seiner Anschrift (§ 252 Abs. 1 Z 1 VAG 2016) nicht entsprochen, so beginnt die Frist zum Rücktritt nach Abs. 1 nicht zu laufen, bevor dem Versicherungsnehmer diese Anschrift bekannt wird.
+(2) Hat der Versicherer der Verpflichtung zur Bekanntgabe seiner Anschrift (§ 130 Abs. 1 Z 1 VAG 2016) nicht entsprochen, so beginnt die Frist zum Rücktritt nach Abs. 1 nicht zu laufen, bevor dem Versicherungsnehmer diese Anschrift bekannt wird.
 (2a) Ist der Versicherungsnehmer Verbraucher (§ 1 Abs. 1 Z 2 KSchG), so beginnt die Frist zum Rücktritt nach Abs. 1 und 2 erst dann zu laufen, wenn er auch über dieses Rücktrittsrecht belehrt worden ist.
 (3) Die vorstehenden Absätze gelten nicht für Gruppenversicherungsverträge und für Verträge mit einer Laufzeit von höchstens sechs Monaten.
 
