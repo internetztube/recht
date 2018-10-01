@@ -220,16 +220,20 @@ Bei den Codes 01 und 44 sind Untercodes jedenfalls zu verwenden.
 § 5. Der Antrag auf Erteilung oder Ausdehnung einer Lenkberechtigung ist mit einem Formblatt, das die in der Anlage 2 dargestellten Textblöcke enthält, einzubringen, der Antrag auf Umschreibung oder Verlängerung einer Lenkberechtigung, der Antrag auf Ausstellung eines neuen Führerscheines gemäß § 15 FSG oder der Antrag auf Eintragung des Zahlencodes 111 ist mit einem Formblatt, das die in der Anlage 3 dargestellten Textblöcke enthält, einzubringen. Der Antragsteller hat die von ihm auszufüllenden Rubriken dieses Formblattes vollständig und wahrheitsgetreu auszufüllen. Bei der Erteilung oder Ausdehnung einer Lenkberechtigung ist eine Anfrage an den Zentralnachweis für Lenkberechtigungen (§ 78 Abs. 2 KFG 1967) gemäß § 41 Abs. 4 letzter Satz FSG nicht mehr zu stellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40169658","since":"2015-03-13","amended_by":"BGBl. II Nr. 54/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40200876","since":"2018-10-01","amended_by":"BGBl. II Nr. 58/2018"} -->
 
 **Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen**
-§ 6. (1) Die Unterweisung in lebensrettenden Sofortmaßnahmen hat den Bewerbern um eine Lenkberechtigung für alle Klassen mit Ausnahme der Klassen AM und D(DE) durch theoretische Unterweisung und praktische Übungen in der Dauer von mindestens sechs Stunden die Grundzüge der Erstversorgung von Unfallverletzten im Straßenverkehr zu vermitteln. Sie hat folgende Sachgebiete zu umfassen:
+§ 6. (1) Die Unterweisung in lebensrettenden Sofortmaßnahmen hat den Bewerbern um eine Lenkberechtigung für alle Klassen mit Ausnahme der Klasse AM und D(DE) durch theoretische Unterweisung von mindestens einer Stunde und praktischen Übungen von mindestens vier Stunden die Grundzüge der Erstversorgung von Unfallverletzten im Straßenverkehr zu vermitteln; die Gesamtdauer der Unterweisung in lebensrettenden Sofortmaßnahmen darf jedoch sechs Stunden nicht unterschreiten. Sie hat folgende Sachgebiete zu umfassen:
 - 1. Bergung aus akuter Gefahr,
 - 2. Lagerung,
 - 3. Maßnahmen bei Atemstillstand,
 - 4. Maßnahmen bei Herzstillstand,
 - 5. Maßnahmen bei Blutungen,
 - 6. Schockbekämpfung.
+(1a) Die theoretische Unterweisung im Ausmaß von höchstens zwei Stunden kann durch Absolvieren eines computerunterstützten E-learning-Programmes ersetzt werden, mit dem alle wesentlichen Inhalte der theoretischen Unterweisung behandelt werden. Dieses E-learning Programm hat sicherzustellen, dass folgende Kriterien eingehalten werden:
+- 1. eine Identitätskontrolle durch eine entsprechend dem Stand der Technik anerkannte elektronische Authentifizierung oder Identifikation (2-Faktor-Authentifizierung, Bürgerkarte oä), mit der sichergestellt wird, dass der Bewerber persönlich das Programm durchgearbeitet hat,
+- 2. eine nachvollziehbare Dokumentation, dass das Programm vollständig durchgearbeitet wurde und
+- 3. die positive Absolvierung eines Abschlusstests.
 (2) Der Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen ist durch eine Bescheinigung einer Dienststelle, bei der die Unterweisung vorgenommen wurde, folgender Institutionen zu führen:
 - 1. des Österreichischen Roten Kreuzes,
 - 2. des Arbeiter-Samariter-Bundes Österreichs,
@@ -245,7 +249,7 @@ Bei den Codes 01 und 44 sind Untercodes jedenfalls zu verwenden.
 - 3. die Bestätigung einer der in Abs. 2 genannten Organisationen über die ordnungsgemäße Durchführung der Unterweisung und
 - 4. das Datum der Ausstellung.
 (4) Bei mangelnder Mitarbeit des Bewerbers um eine Lenkberechtigung bei der Unterweisung in lebensrettenden Sofortmaßnahmen ist keine Bescheinigung auszustellen.
-(5) Die Unterweisung ist durch Ärzte vorzunehmen. Die in Abs. 2 genannten Organisationen haben, wenn bei ihnen Ärzte für eine Unterweisung nicht in ausreichendem Maße zur Verfügung stehen, wegen der Namhaftmachung von Ärzten mit der örtlich zuständigen Ärztekammer und der ärztlichen Kraftfahrvereinigung Österreichs das Einvernehmen zu pflegen. Stehen Ärzte nicht zur Verfügung, so kann die Unterweisung auch durch Personen, die den in Abs. 2 angeführten Organisationen angehören und nicht Ärzte sind, erfolgen, wenn sie hiezu besonders ausgebildet sind. Die besondere Ausbildung solcher Personen hat nach den Richtlinien dieser Organisationen zu erfolgen.
+(5) Die Unterweisung ist, sofern sie nicht gemäß Abs. 1a durch ein E-learning-Programm ersetzt wird, durch Ärzte vorzunehmen. Die in Abs. 2 genannten Organisationen haben, wenn bei ihnen Ärzte für eine Unterweisung nicht in ausreichendem Maße zur Verfügung stehen, wegen der Namhaftmachung von Ärzten mit der örtlich zuständigen Ärztekammer und der ärztlichen Kraftfahrvereinigung Österreichs das Einvernehmen zu pflegen. Stehen Ärzte nicht zur Verfügung, so kann die Unterweisung auch durch Personen, die den in Abs. 2 angeführten Organisationen angehören und nicht Ärzte sind, erfolgen, wenn sie hiezu besonders ausgebildet sind. Die besondere Ausbildung solcher Personen hat nach den Richtlinien dieser Organisationen zu erfolgen.
 (6) Die in Abs. 2 genannte Bescheinigung wird ersetzt durch
 - 1. das Doktorat der gesamten Heilkunde,
 - 2. eine Bescheinigung der in Abs. 2 genannen (Anm.: richtig: genannten) Organisationen über eine abgeschlossene Ausbildung in Erster Hilfe,
