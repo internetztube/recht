@@ -83,21 +83,15 @@ language_status: "official"
 **Elektronische Kommunikation**
 § 5a. (1) Die Vereinbarung der elektronischen Kommunikation bedarf der ausdrücklichen Zustimmung des Versicherungsnehmers, die gesondert erklärt werden muss. Sie kann von jeder der Vertragsparteien jederzeit widerrufen werden. Auf dieses Recht ist der Versicherungsnehmer vor Einholung seiner Zustimmung hinzuweisen.
 (2) Bei Vereinbarung der elektronischen Kommunikation können sich die Vertragsparteien die Schriftform nur für Erklärungen, die Bestand oder Inhalt des Versicherungsverhältnisses betreffen, ausbedingen, sofern dies aus Gründen der Rechtssicherheit sachlich gerechtfertigt und für den Versicherungsnehmer nicht gröblich benachteiligend ist. Eine solche Vereinbarung der Schriftform bedarf der ausdrücklichen Zustimmung des Versicherungsnehmers, die gesondert erklärt werden muss.
-(3) Bei Vereinbarung der elektronischen Kommunikation kann der Versicherer Versicherungsbedingungen, Versicherungsscheine nach Maßgabe des § 3 Abs. 1, Erklärungen und andere Informationen, der Versicherungsnehmer Erklärungen und andere Informationen elektronisch übermitteln.
+(3) Bei Vereinbarung der elektronischen Kommunikation kann der Versicherer Versicherungsbedingungen, Versicherungsscheine nach Maßgabe des § 3 Abs. 1, Erklärungen und andere Informationen, der Versicherungsnehmer Erklärungen und andere Informationen elektronisch übermitteln. Die elektronische Übermittlung durch den Versicherer kann auf einem anderen dauerhaften Datenträger als Papier oder über eine Website (Abs. 9) erfolgen, wenn die übrigen Voraussetzungen des § 128a Abs. 2 Z 1 und Z 2 VAG 2016 erfüllt sind.
 (4) Auch bei Vereinbarung der elektronischen Kommunikation haben die Vertragsparteien das Recht, ihre Erklärungen und Informationen auf Papier zu übermitteln. Macht der Versicherer davon oder vom Recht des Widerrufs dieser Vereinbarung Gebrauch, so muss er den Versicherungsnehmer rechtzeitig elektronisch davon verständigen und ihn dabei auf die Rechtsfolgen des § 10 hinweisen.
-(5) Hat der Versicherungsnehmer Versicherungsbedingungen, Versicherungsscheine, Erklärungen oder andere Informationen nur elektronisch erhalten, so kann er jederzeit – jeweils einmalig kostenfrei – auch deren Ausfolgung auf Papier oder in einer anderen von ihm gewünschten und vom Versicherer allgemein zur Auswahl gestellten Art verlangen. Auf dieses Recht ist der Versicherungsnehmer vor Einholung seiner Zustimmung zur elektronischen Kommunikation hinzuweisen.
-(6) Von der Vereinbarung der elektronischen Kommunikation bleibt die Erfüllung der Informationspflichten nach den gemäß § 252, § 253, § 254 und § 255 VAG 2016 unberührt.
+(5) Hat der Versicherungsnehmer Versicherungsbedingungen, Versicherungsscheine, Erklärungen oder andere Informationen nur elektronisch erhalten, so ist ihm auf Verlangen unentgeltlich eine Papierfassung zu überlassen. Auf dieses Recht ist der Versicherungsnehmer vor Einholung seiner Zustimmung zur elektronischen Kommunikation hinzuweisen.
+(Anm.: Abs. 6 aufgehoben durch Art. 2 Z 4, BGBl. I Nr. 16/2018)
 (7) Bei elektronischer Übermittlung von vertragsrelevanten Inhalten ist der Versicherungsnehmer klar und deutlich darauf hinzuweisen, dass die Sendung einen Versicherungsschein oder eine bestimmte andere vertragsrelevante Information betrifft.
-(8) Die elektronische Übermittlung erfordert, dass
-- 1. die Vereinbarung über die elektronische Kommunikation die Übermittlungsart sowie die Verpflichtung beider Vertragspartner enthält, Angaben über ihren Zugang zum Internet zu machen und eine Änderung dieser Daten bekanntzugeben;
-- 2. der Versicherungsnehmer nachweislich über einen regelmäßigen Zugang zum Internet verfügt; dies gilt als nachgewiesen, wenn er bei seiner Zustimmung entsprechende Angaben gemacht hat und der Versicherer keinen Anhaltspunkt darauf hat, dass dem Zugang ein Hindernis entgegenstehen könnte;
-- 3. die vertragsrelevanten Inhalte direkt an den nach Z 1 angegebenen Zugang zum Internet übermittelt werden oder an diesen Zugang eine Mitteilung ergeht, die dem Versicherungsnehmer gemäß Abs. 9 Zugang zu den vertragsrelevanten Inhalten ermöglicht;
-- 4. es dem Versicherungsnehmer möglich ist, die jeweils von der Übermittlung betroffenen Inhalte (Versicherungsbedingungen, Versicherungsscheine, Erklärungen und andere Informationen) dauerhaft zu speichern und laufend wiederzugeben.
-(9) Bezieht der Versicherer Inhalte einer Website, die der Öffentlichkeit frei zur Verfügung gestellt werden oder die sich in einem nur dem Versicherungsnehmer zugänglichen Bereich der Website befinden, in die elektronische Übermittlung nach Abs. 8 mit ein, so muss er bei vertragsrelevanten Inhalten
-- 1. dem Versicherungsnehmer die Adresse der Website und die Stelle, an der diese Inhalte (Versicherungsbedingungen, Erklärungen und andere Informationen) auf dieser Website zu finden sind, klar und deutlich mitteilen und ihm einen leichten und einfachen Zugang darauf ermöglichen sowie
-- 2. Versicherungsbedingungen während der gesamten Vertragslaufzeit, Erklärungen und andere Informationen während der Zeit, in der sie bedeutend sind, unverändert auf der bekanntgegebenen Stelle dieser Website dauerhaft zur Abfrage bereitstellen und es dem Versicherungsnehmer auch ermöglichen, die Versicherungsbedingungen dauerhaft zu speichern und laufend wiederzugeben.
-(10) Sind die Erfordernisse der Abs. 8 und 9 erfüllt und bei der Übermittlung auch beachtet worden, so wird vermutet, dass die Sendung dem Empfänger elektronisch zugegangen ist.
-(11) Die Abs. 1 bis 9 gelten auch für die elektronische Kommunikation zwischen dem Versicherer und einem Versicherten oder einem sonstigen Dritten.
+(Anm.: Abs. 8 aufgehoben durch Art. 2 Z 5, BGBl. I Nr. 16/2018)
+(9) Bei Übermittlung von vertragsrelevanten Inhalten über eine Website muss der Versicherer Versicherungsbedingungen während der gesamten Vertragslaufzeit, Erklärungen und andere Informationen während der Zeit, in der sie bedeutend sind, unverändert auf der bekanntgegebenen Stelle dieser Website dauerhaft zur Abfrage bereitstellen und es dem Versicherungsnehmer auch ermöglichen, die Versicherungsbedingungen dauerhaft zu speichern und laufend wiederzugeben.
+(10) Sind die Erfordernisse der Abs. 3 und 9 erfüllt und bei der Übermittlung auch beachtet worden, so wird vermutet, dass die Sendung dem Empfänger elektronisch zugegangen ist.
+(11) Die Abs. 1 bis 10 gelten auch für die elektronische Kommunikation zwischen dem Versicherer und einem Versicherten oder einem sonstigen Dritten.
 
 ## § 5b
 <!-- {"label":"§ 5b","id":"NOR40200783","since":"2018-10-01","amended_by":"BGBl. I Nr. 16/2018"} -->
@@ -445,15 +439,7 @@ unerläßlich ist. Das Verbot der Verarbeitung von Daten aus genetischen Analyse
 
 **Viertes Kapitel.**
 **Versicherungsvertreter**
-§ 43. (1) Versicherungsagent ist, wer von einem Versicherer ständig damit betraut ist, für diesen Versicherungsverträge zu vermitteln oder zu schließen. Die Bestimmungen dieses Bundesgesetzes gelten überdies für den, der auch nur im Einzelfall vom Versicherer betraut ist, sowie für den, der mit nach den Umständen anzunehmender Billigung des Versicherers als Versicherungsagent auftritt.
-(2) Ein Versicherungsagent gilt, auch wenn er nur mit der Vermittlung von Versicherungsgeschäften betraut ist, als bevollmächtigt in dem Versicherungszweig, für den er bestellt ist:
-- 1. Anträge auf Abschluß, Verlängerung oder Änderung eines Versicherungsvertrages sowie den Widerruf solcher Anträge entgegenzunehmen;
-- 2. die Anzeigen, welche während der Dauer des Versicherungsverhältnisses zu machen sind, sowie Kündigungs- und Rücktrittserklärungen oder sonstige das Versicherungsverhältnis betreffende Erklärungen vom Versicherungsnehmer entgegenzunehmen;
-- 3. die vom Versicherer ausgefertigten Versicherungsscheine oder Verlängerungsscheine zu übermitteln;
-- 4. Prämien nebst Zinsen und Kosten anzunehmen, sofern er sich im Besitz einer vom Versicherer unterzeichneten Prämienrechnung befindet; zur Unterzeichnung genügt eine Nachbildung der eigenhändigen Unterschrift.
-(3) Hat ein Versicherungskunde dem Versicherungsagenten einen für den Versicherer bestimmten Geldbetrag gezahlt, so gilt die Zahlung als direkt an den Versicherer erfolgt. Geldbeträge, die der Versicherer dem Versicherungsagenten zur Weiterleitung an den Versicherungsnehmer zahlt, gelten erst dann als an den Versicherungsnehmer gezahlt, wenn dieser sie tatsächlich erhält.
-(4) Der Versicherungsagent hat gegenüber dem Versicherungskunden die Pflicht, die Informationen gemäß § 137f Abs. 7 bis 8 und § 137g der GewO 1994 unter Beachtung des § 137h der GewO 1994 zu erteilen.
-(5) Vom Versicherungskunden für den Versicherer oder vom Versicherer für den Versicherungskunden bestimmte Geldbeträge sind stets über streng getrennte Kundenkonten (offene Treuhandkonten, Anderkonten) weiterzuleiten. Für diese Konten gelten zugunsten der berechtigten Versicherungskunden das Widerspruchsrecht gemäß § 37 EO sowie das Aussonderungsrecht gemäß § 44 IO.
+§ 43. Versicherungsvertreter im Sinne der nachstehenden Bestimmungen ist, wer die Tätigkeit der Versicherungsvermittlung (§ 137 Abs. 1 GewO 1994) als selbständiger Versicherungsagent oder die Tätigkeit des Versicherungsvertriebs (§ 5 Z 59 VAG) als Angestellter des Versicherers durchführt. Als Versicherungsagent im Sinne der nachstehenden Bestimmungen gilt auch, wer mit nach den Umständen anzunehmender Billigung des Versicherers als solcher auftritt.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40200789","since":"2018-10-01","amended_by":"BGBl. I Nr. 16/2018"} -->
@@ -465,7 +451,13 @@ unerläßlich ist. Das Verbot der Verarbeitung von Daten aus genetischen Analyse
 <!-- {"label":"§ 45","id":"NOR40200790","since":"2018-10-01","amended_by":"BGBl. I Nr. 16/2018"} -->
 
 **Gesetzliche Vollmacht**
-§ 45. Ist ein Versicherungsagent zum Abschluß von Versicherungsverträgen bevollmächtigt, so ist er auch befugt, die Änderung oder Verlängerung solcher Verträge zu vereinbaren sowie Kündigungs- und Rücktrittserklärungen abzugeben.
+§ 45. (1) Ein Versicherungsvertreter gilt, auch wenn er nur mit der Vermittlung von Versicherungsgeschäften betraut ist, als bevollmächtigt in dem Versicherungszweig, für den er bestellt ist:
+- 1. Anträge auf Abschluss, Verlängerung oder Änderung eines Versicherungsvertrages sowie den Widerruf solcher Anträge entgegenzunehmen;
+- 2. die Anzeigen, welche während der Dauer des Versicherungsverhältnisses zu machen sind, sowie Kündigungs- und Rücktrittserklärungen oder sonstige das Versicherungsverhältnis betreffende Erklärungen vom Versicherungsnehmer entgegenzunehmen;
+- 3. die vom Versicherer ausgefertigten Versicherungsscheine oder Verlängerungsscheine zu übermitteln;
+- 4. Prämien nebst Zinsen und Kosten anzunehmen, sofern er sich im Besitz einer vom Versicherer unterzeichneten Prämienrechnung befindet; zur Unterzeichnung genügt eine Nachbildung der eigenhändigen Unterschrift.
+(2) Hat ein Versicherungskunde dem Versicherungsvertreter einen für den Versicherer bestimmten Geldbetrag gezahlt, so gilt die Zahlung als direkt an den Versicherer erfolgt. Geldbeträge, die der Versicherer dem Versicherungsvertreter zur Weiterleitung an den Versicherungsnehmer zahlt, gelten erst dann als an den Versicherungsnehmer gezahlt, wenn dieser sie tatsächlich erhält.
+(3) Ist ein Versicherungsvertreter zum Abschluss von Versicherungsverträgen bevollmächtigt, so ist er auch befugt, die Änderung oder Verlängerung solcher Verträge zu vereinbaren sowie Kündigungs- und Rücktrittserklärungen abzugeben.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40200791","since":"2018-10-01","amended_by":"BGBl. I Nr. 16/2018"} -->
