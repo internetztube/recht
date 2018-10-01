@@ -949,11 +949,12 @@ erhebt.
 - 32. Vortäuschen von wissenschaftlichen oder künstlerischen Leistungen liegt jedenfalls dann vor, wenn jemand unerlaubte Hilfsmittel benutzt oder sich bei der Verfassung einer schriftlichen Arbeit oder Ablegung einer Prüfung oder bei der Erstellung einer künstlerischen Arbeit unerlaubter Weise einer anderen Person bedient oder wenn Daten und Ergebnisse erfunden oder gefälscht werden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40196448","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 52","id":"NOR40204839","since":"2018-10-01","amended_by":"BGBl. I Nr. 52/2018"} -->
 
 **Einteilung des Studienjahres**
 § 52. (1) Das Studienjahr beginnt am 1. Oktober und endet am 30. September des Folgejahres. Es besteht aus dem Wintersemester und dem Sommersemester, jeweils einschließlich der lehrveranstaltungsfreien Zeit. Der Senat hat nähere Bestimmungen über Beginn und Ende der Semester und der lehrveranstaltungsfreien Zeit zu erlassen.
 (2) An den Medizinischen Universitäten bzw. an den Universitäten, an denen eine Medizinische Fakultät eingerichtet ist, kann der Senat nähere Bestimmungen über Beginn und Ende des Klinisch-Praktischen Jahres im Rahmen des Studiums der Humanmedizin (§ 35a) erlassen, wobei während der Dauer des Klinisch-Praktischen Jahres keine lehrveranstaltungsfreie Zeit möglich ist.
+(3) An den Medizinischen Universitäten kann der Senat nähere Bestimmungen über Beginn und Ende des Zahnmedizinisch-Klinischen Praktikums im Rahmen des Studiums der Zahnmedizin (§ 35b) erlassen, wobei während der Dauer des Zahnmedizinisch-Klinischen Praktikums keine lehrveranstaltungsfreie Zeit möglich ist.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40196449","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
@@ -1962,13 +1963,6 @@ Die vorgelegten künstlerischen Arbeiten müssen die Fähigkeit zur Vertretung d
 
 **Gesetzliche Sonderregelungen zur Arbeitsruhe für das allgemeine Universitätspersonal**
 § 111. Das allgemeine Universitätspersonal, dessen Mitarbeit zur Unterstützung und Aufrechterhaltung des Lehrbetriebs oder des Forschungs- oder Kunstbetriebs unbedingt erforderlich ist, darf während der Wochenend- und Feiertagsruhe gemäß §§ 3 und 7 Arbeitsruhegesetz beschäftigt werden.
-
-## § 112
-<!-- {"label":"§ 112","id":"NOR40034006","since":"2002-10-01"} -->
-
-**Arbeitsinspektion**
-§ 112. (1) Das Arbeitsinspektionsgesetz 1993 – ArbIG, BGBl. Nr. 27/1993, gilt mit der Maßgabe, dass das Arbeitsinspektorat bei der Festlegung einer Frist zur Herstellung des rechtmäßigen Zustandes gemäß § 9 Abs. 1 ArbIG bestehende Generalsanierungspläne zu berücksichtigen hat.
-(2) Die Bundesministerin oder der Bundesminister hat im Einvernehmen mit den Universitäten bis Ende 2004 den erforderlichen Aufwand für den Generalsanierungsbedarf zu erheben.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR40034007","since":"2002-10-01"} -->
