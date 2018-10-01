@@ -92,7 +92,7 @@ erstattet werden.
 (6) Buchungsbestätigungen haben einen ausdrücklichen Hinweis auf die Fundstelle der öffentlichen Abfrage des Gewerbeinformationssystems Austria (GISA) im Internet, eine Information, dass unter dieser Abfrage Details zur Reiseleistungsausübungsberechtigung zur Verfügung stehen, sowie die der Reiseleistungsausübungsberechtigung zugeordnete GISA-Zahl zu enthalten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40208190","since":"2018-09-29"} -->
+<!-- {"label":"§ 4","id":"NOR40208202","since":"2018-10-01"} -->
 
 **Höhe der Versicherungssumme**
 § 4. (1) Für die unter Bedachtnahme auf § 3 Abs. 1 zu ermittelnde Versicherungssumme sind die beabsichtigten Umsatzdaten des in Abs. 2 angeführten Kalenderjahres maßgebend. Die Versicherungssumme hat
@@ -100,7 +100,7 @@ erstattet werden.
 - 2. mindestens 18 vH des Umsatzes dieses Kalenderjahres oder
 - 3. mindestens 50 vH des Umsatzes des Spitzenmonats,
 zu betragen, wobei der jeweils höhere Betrag abzudecken ist.
-(Anm.: Letzter Satz tritt mit 1.10.2018 in Kraft.)
+Sofern die Bemessung ergibt, dass ein Betrag gemäß Z 3 abzudecken ist, kann anstelle dessen auf ausdrückliche Mitteilung in der Erstmeldung (§ 7 Abs. 1) oder der Folgemeldung (§ 7 Abs. 2) auch eine Bemessung der Abdeckung gemäß Z 2 erfolgen, wobei in diesem Fall die Versicherungssumme mindestens 500 000 Euro zu betragen hat und eine Verminderung gemäß Abs. 5 ausgeschlossen ist.
 (2) Reiseleistungsausübungsberechtigte, die im Rahmen der Folgemeldung (§ 7 Abs. 2) Umsatzdaten für
 - 1. das kommende Kalenderjahr gemeldet haben, haben für die Ermittlung der Versicherungssumme (Abs. 1) die Umsatzdaten dieses Kalenderjahres heranzuziehen;
 - 2. die kommenden zwei Kalenderjahre gemeldet haben, haben für die Ermittlung der Versicherungssumme (Abs. 1) die Umsatzdaten jenes Kalenderjahres heranzuziehen, für das bei Anwendung der Berechnungsregeln des Abs. 1 die höhere Versicherungssumme ermittelt wurde.
