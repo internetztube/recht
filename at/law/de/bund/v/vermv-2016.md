@@ -13,7 +13,7 @@ language_status: "official"
 # Vermessungsverordnung 2016
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40187484","since":"2016-12-01"} -->
+<!-- {"label":"§ 1","id":"NOR40207275","since":"2018-10-01","amended_by":"BGBl. II Nr. 235/2018"} -->
 
 **1. Abschnitt**
 **Begriffsbestimmungen**
@@ -58,7 +58,7 @@ u = übernommen
   - b) Festpunkte gemäß Z 8, welche bei der Transformation für den durchgreifend kontrollierten Anschluss die geforderte Genauigkeit nach § 6 Abs. 1 nicht erfüllen.
 Diese Punkte können nicht für den Anschluss an das Festpunktfeld gemäß § 3 verwendet werden.
 - 17. Lokale Anfelderung von Grenzpunkten: Die Anfelderung zwischen einem lokalen Koordinatensystem und dem geodätischen Bezugssystem ist eine zweidimensionale Helmert-Transformation mit einem Maßstabsfaktor kleiner als 100 parts per million (ppm). Dabei sind mindestens drei in ihrer Kennzeichnung unveränderte Grenz- oder sonstige Punkte zu verwenden.
-- 18. Messpunkt: Messpunkte sind vom Festpunktfeld durchgreifend kontrollierte, abgeleitete Punkte, die neben den Festpunkten als weitere Standpunkte für die Vermessung von Grenz- und sonstigen Punkten verwendet werden.
+- 18. Messpunkt: Messpunkte sind vom Festpunktfeld durchgreifend kontrolliert abgeleitete Punkte, die neben den Festpunkten als weitere Standpunkte für die Vermessung von Grenzpunkten und sonstigen Punkten verwendet werden.
 - 19. Nächstgelegene Festpunkte: Unter nächstgelegenen Festpunkten sind jene Punkte des Festpunktfeldes im Bereich des Vermessungsgebietes zu verstehen, die genauigkeitstheoretisch eine homogene Nachbarschaftsbeziehung gewährleisten.
 - 20. Netzbild: Das Netzbild ist die maßstäbliche Darstellung der verwendeten Fest- und Messpunkte einschließlich der gemessenen Richtungen und Strecken. Fernziele können im Netzbild unmaßstäblich dargestellt werden. Falls der Anschluss mit satellitengestützten Messverfahren erfolgt, enthält das Netzbild eine symbolhafte Darstellung des Messgebietes sowie die maßstäbliche Darstellung der verwendeten Fest- und Messpunkte.
 - 21. Sperrmaß, Maßzahlen und Bestimmungselemente:
@@ -67,6 +67,16 @@ Diese Punkte können nicht für den Anschluss an das Festpunktfeld gemäß § 3 
   - c) Bestimmungselemente eines Kreisbogens: Radius und Bogenlänge oder Radius und Sehnenlänge zwischen Anfangs- und Endpunkt des Kreisbogens.
 - 22. Standpunkt: Standpunkte sind Fest- oder Messpunkte, von denen aus Messungen vorgenommen werden.
 - 23. Trennstück: Trennstücke sind Grundstücksteile oder Grundstücke, die zum Zwecke der Teilung, Ab- oder Zuschreibung im Plan mit einer eindeutigen ganzzahligen Nummer zu bezeichnen sind.
+- 24. Anmerkungsgrund: Der Anmerkungsgrund gibt für jedes betroffene Grundstück an, wie sich das Grundstück durch den Geschäftsfall verändert:
+A = Änderung
+N = Neubezeichnung
+L = Löschung
+- 25. Punkttyp: Die für die Vermessung verwendeten Punkte werden in folgende Punkttypen unterteilt:
+FP = Festpunkte (Triangulierungs- und Einschaltpunkte)
+MP = Messpunkte
+GP = Grenzpunkte zur Festlegung von Grundstücksgrenzen
+SO = sonstige Punkte (alle übrigen im Plan dargestellten Punkte)
+- 26. Strukturiertes Dokument: Bei einem strukturierten Dokument handelt es sich um eine Urkunde im Format PDF, die Daten strukturiert für die Weiterverarbeitung zur Verfügung stellt. Das strukturierte Dokument enthält vorgegebene Formularfelder mit definierten Feldnamen, in welche die zur späteren Übernahme in das Geschäftsregister bestimmten Inhalte einzutragen und zu speichern sind.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40187485","since":"2016-12-01"} -->
@@ -91,12 +101,12 @@ Diese Punkte können nicht für den Anschluss an das Festpunktfeld gemäß § 3 
 (5) Die Festlegung und Kennzeichnung der Grenzpunkte abstoßender Grundstücksgrenzen, die koordinativ noch nicht festgelegt sind, kann entlang einer Geraden entfallen, sofern die Eigentümer dies ausdrücklich wünschen. Dazu muss die Festlegung der Grenze als Gerade im Protokoll gemäß § 13 mit der Unterschrift der Eigentümer dokumentiert sein. Sind die Grenzpunkte bereits koordinativ bestimmt, ist § 5 anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40187486","since":"2016-12-01"} -->
+<!-- {"label":"§ 3","id":"NOR40207276","since":"2018-10-01","amended_by":"BGBl. II Nr. 235/2018"} -->
 
 **Anschluss an das Festpunktfeld**
 § 3. (1) Die Koordinaten der Messpunkte, die für Vermessungen gemäß § 36 VermG erforderlich sind, sind durch einen durchgreifend kontrollierten und damit überbestimmten Anschluss an die den Grenzpunkten nächstgelegenen Festpunkte zu ermitteln. Dabei sind die nach dem Stand der Wissenschaft und Technik geeigneten Methoden zu wählen, die die Einhaltung der Genauigkeitsanforderungen des § 6 gewährleisten.
 (2) Werden bei der Bestimmung der Messpunkte beim Anschluss an das Festpunktfeld die unter § 6 angeführten Genauigkeitsgrenzen überschritten, so ist dem Plan das Ergebnis einer lokalen Anfelderung der Grenzpunkte anzuschließen.
-(3) Im Falle der Nutzung von APOS gemäß § 1 Z 1 genügt es, die vom BEV veröffentlichten ETRS89-Koordinaten der nächstgelegenen Festpunkte zur Transformation der gemessenen Punkte in das geodätische Bezugssystem MGI heranzuziehen, ohne auf diesen Punkten selbst eine Messung vorzunehmen. Sind von den nächstgelegenen Festpunkten keine amtlichen ETRS89-Koordinaten verfügbar, sind diese Punkte in den durchgreifend kontrollierten Anschluss einzubeziehen. Wird ein anderer Satelliten-Positionierungsdienst verwendet, so ist zumindest ein nächstgelegener Festpunkt mit amtlichen ETRS-Koordinaten zur Kontrolle in die Messung miteinzubeziehen.
+(3) Im Falle der Nutzung von APOS gemäß § 1 Z 1 sind die vom BEV veröffentlichten ETRS89-Koordinaten der nächstgelegenen Festpunkte zur Transformation der gemessenen Punkte in das geodätische Bezugssystem MGI zu verwenden. Sind von den nächstgelegenen Festpunkten keine amtlichen ETRS89-Koordinaten verfügbar, sind diese Punkte in den durchgreifend kontrollierten Anschluss einzubeziehen. Wird ein anderer Satelliten-Positionierungsdienst verwendet, so ist zumindest ein nächstgelegener Festpunkt mit amtlichen ETRS89-Koordinaten zur Kontrolle in die Messung miteinzubeziehen.
 (4) Die Stabilisierung der als Standpunkte verwendeten Festpunkte ist auf ihre unveränderte Lage in der Natur zu überprüfen.
 (5) Die Koordinaten der Messpunkte, die für Vermessungen gemäß § 36 Abs. 2 VermG erforderlich sind, sind durch einen durchgreifend kontrollierten und damit überbestimmten Anschluss unter Anwendung satellitengestützter oder hybrider Messverfahren zu bestimmen. Dabei sind die nach dem Stand der Wissenschaft und Technik geeigneten Methoden zu wählen, die die Einhaltung der Genauigkeitsanforderungen des § 6 gewährleisten. Ist aufgrund der örtlichen Gegebenheiten innerhalb des von den nächstgelegenen Festpunkten im Sinne von § 1 Z 5 lit. a umschlossenen Bereiches ein Empfang der Satellitensignale nicht möglich, so ist gemäß Abs. 1 und 2 vorzugehen.
 
@@ -148,7 +158,7 @@ g = grafisch ermittelte Fläche.
 Erfolgt keine Angabe (Feld in der Gegenüberstellung bleibt leer), dann bedeutet das, dass die Fläche aus dem Kataster übernommen wurde.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40187491","since":"2016-12-01"} -->
+<!-- {"label":"§ 8","id":"NOR40207277","since":"2018-10-01","amended_by":"BGBl. II Nr. 235/2018"} -->
 
 **3. Abschnitt**
 **Bestimmungen über Pläne**
@@ -165,12 +175,12 @@ Erfolgt keine Angabe (Feld in der Gegenüberstellung bleibt leer), dann bedeutet
   - g) die Angaben zur Flächenermittlung gemäß § 7:
 Katasterstand: „o“ oder „(leer)“
 Trennstück: „o“, „g“ oder „R“
-Neuer Stand: „o“, „R“ oder „Ro“,
+Neuer Stand: „o“, „g“, „R“ oder „Ro“,
   - h) die Namen der Eigentümer zum Zeitpunkt der Festlegung des Grenzverlaufes,
 - 3. die zeichnerische Darstellung gemäß § 9 unter Verwendung des im Anhang zu dieser Verordnung festgelegten Zeichenschlüssels,
 - 4. das Netzbild,
 - 5. die Angabe der Genauigkeit der Messpunkte, wobei im Fall der Anwendung von satellitengestützten Messverfahren für den Anschluss an das Festpunktfeld die Restklaffungen in Zentimeter (cm), die Angabe des Maßstabsfaktors in parts per million (ppm) und der verwendete Positionierungsdienst oder das verwendete alternative Verfahren anzuführen sind,
-- 6. das arithmetisch nach Punktnummern geordnete Verzeichnis der Koordinaten im geodätischen Bezugssystem MGI der in die Vermessung einbezogenen
+- 6. das arithmetisch nach Punkttypen und Punktnummern geordnete Verzeichnis der Koordinaten im geodätischen Bezugssystem MGI der in die Vermessung einbezogenen
   - a) Festpunkte,
   - b) Messpunkte,
   - c) Grenzpunkte mit den vom Vermessungsamt bekannt gegebenen Punktnummern, den Indikatoren und den vom Planverfasser zugeordneten Klassifizierungen, wobei die Klassifizierung beim einzelnen Punkt oder zusammengefasst in Punktgruppen vorgenommen werden kann,
@@ -178,11 +188,12 @@ Neuer Stand: „o“, „R“ oder „Ro“,
 - 7. zusätzlich im Verzeichnis gemäß Z 6 die ETRS89-Koordinaten (kartesisch) samt Messdatum im Falle der Verwendung von satellitengestützten Messverfahren für die einbezogenen Festpunkte und für die direkt mit Empfängern für satellitengestützte Verfahren gemessenen Mess-, Grenz- und sonstigen Punkte und
 - 8. der Hinweis auf angemerkte Geschäftsfälle gemäß § 37 Abs. 1 Z 4 VermG unter Angabe der Geschäftsfallnummer der Vermessungsbehörde.
 (2) Die Flächenausmaße und die Rundungsdifferenzen sind auf ganze Quadratmeter gerundet anzugeben.
-(3) Die Maßzahlen und die Koordinaten der Punkte sind mit zwei Dezimalstellen in Meter, die Bestimmungselemente der Kreisbögen sind auf die dritte Dezimalstelle gerundet anzugeben.
+(3) Die Maßzahlen und die Koordinaten der Punkte im geodätischen Bezugssystem MGI sind in Meter auf die zweite Dezimalstelle gerundet, die kartesischen ETRS89-Koordinaten und die Bestimmungselemente der Kreisbögen auf die dritte Dezimalstelle gerundet anzugeben.
 (4) Sind von einer Grenzvermessung mehrere Katastralgemeinden betroffen, so ist je Katastralgemeinde ein Plan vorzulegen. Dieser Plan hat in der Gegenüberstellung gemäß Abs. 1 Z 2 nur die Angaben zu der jeweils betroffenen Katastralgemeinde zu enthalten. Werden alle Grenzpunkte in einem gemeinsamen Koordinatenverzeichnis angeführt, so sind diese getrennt je Katastralgemeinde anzugeben. Grenzpunkte auf der Katastralgemeindegrenze sind jedenfalls in allen Plänen anzugeben. Zusätzliche Angaben in der zeichnerischen Darstellung gemäß § 9, die der Übersichtlichkeit von katastralgemeindeübergreifenden Informationen dienen, sind zulässig.
 (5) Soweit die erforderlichen vermessungstechnischen Angaben gemäß Abs. 1 Z 4, 5 und 7 in einem im Geschäftsregister vorhandenen Plan enthalten sind, können diese Angaben unter Verweis auf diesen Plan und die zugehörige Geschäftsfallnummer der Vermessungsbehörde entfallen.
 (6) Die einer Teilung vorausgehende Vereinigung von Grundstücken ist nicht im Plan darzustellen, sondern vorab gemäß § 12 VermG zu beantragen.
 (7) Im Falle einer vor der Teilung erforderlichen Flächenberichtigung (Berichtigung eines ursprünglichen Flächenfehlers) ist diese gesondert als eigene Beilage zum Plan zu übermitteln.
+(8) Direkt gemessene ETRS89-Koordinaten von bestehenden oder neuen Grenzpunkten können sich bei einer Transformation in das MGI-System von den ursprünglich im amtlichen System MGI bestimmten Koordinaten um maximal 5 cm in der Lage unterscheiden. Diese ETRS89-Koordinaten dienen zur Dokumentation der originären Messwerte und haben keine rechtliche Verbindlichkeit.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40187492","since":"2016-12-01"} -->
@@ -272,6 +283,22 @@ Diese Darstellung hat zu enthalten:
 - 5. Die zeichnerische Darstellung gemäß § 9 Abs. 1 Z 1 hat den Stand der Katastralmappe zu enthalten, in die die neu entstehenden Grenzen einzupassen sind.
 - 6. Eine weitere zeichnerische Darstellung hat den Stand in der Natur und die der aktuellen Vermessung entsprechenden Angaben im System der Landesvermessung zu enthalten.
 
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR40207283","since":"2018-10-01","amended_by":"BGBl. II Nr. 235/2018"} -->
+
+**Sonderbestimmungen für Anbringen mit strukturierten Dokumenten**
+§ 15a. Für die Erstellung und Einbringung von strukturierten Dokumenten sind die §§ 8, 13 und 14 nach Maßgabe der folgenden Bestimmungen anzuwenden:
+- 1. In der Gegenüberstellung gemäß § 8 Abs. 1 Z 2 und in der Flächenberichtigung gemäß § 8 Abs. 7 ist zusätzlich für jedes Grundstück der Anmerkungsgrund gemäß § 1 Z 24 anzuführen.
+- 2. Im Koordinatenverzeichnis gemäß § 8 Abs. 1 Z 6 ist für jeden Punkt der Punkttyp gemäß § 1 Z 25 anzuführen.
+- 3. Sind von einer Grenzvermessung mehrere Katastralgemeinden betroffen, so ist je Katastralgemeinde ein Plan zu erstellen. Abweichend von den Bestimmungen des § 8 Abs. 4 hat dieser Plan im Koordinatenverzeichnis gemäß § 8 Abs. 1 Z 6 nur jene Angaben für die Grenzpunkte und die sonstigen Punkte zu enthalten, die sich auf die Katastralgemeinde inklusive der Grenzpunkte und der sonstigen Punkte an der Katastralgemeindegrenze beziehen.
+- 4. Die Vorlage des Koordinatenverzeichnisses als eigene Beilage gemäß § 13 Abs. 4 und § 14 Abs. 5 in Verbindung mit § 20 entfällt.
+- 5. Bei Eingaben an die Vermessungsbehörde nach dieser Sonderbestimmung müssen folgende Urkunden, sofern sie für den jeweiligen Geschäftsfall relevant sind, als strukturierte Dokumente übermittelt werden:
+  - a) der Antrag, gegebenenfalls mit Verweis auf die Bevollmächtigung
+  - b) der Plan
+  - c) die Erklärung gemäß § 37 Abs. 1 Z 2 VermG
+  - d) die Mitteilung zur Flächenberichtigung gemäß § 8 Abs. 7
+  - e) weitere Dokumente der Agrarbehörden gemäß § 14 Abs. 2 Z 1 und Z 2 sowie Abs. 3.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40187499","since":"2016-12-01"} -->
 
@@ -279,18 +306,18 @@ Diese Darstellung hat zu enthalten:
 § 16. Sind in einem Plan oder in einer zugehörigen Beilage Änderungen oder Ergänzungen erforderlich, so ist dieser Plan oder die Beilage bei Wiedervorlage jeweils in verbesserter Form zur Gänze als neue Version mit neuem Ausfertigungsdatum und allenfalls versionierter Geschäftszahl entsprechend der technischen Beschreibung gemäß § 20 neu einzubringen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40187500","since":"2016-12-01"} -->
+<!-- {"label":"§ 17","id":"NOR40207278","since":"2018-10-01","amended_by":"BGBl. II Nr. 235/2018"} -->
 
 **4. Abschnitt**
 **Bestimmungen über die zulässigen Formate und die technischen Anforderungen für die automationsunterstützte Einbringung von Plänen**
 **Automationsunterstützte Einbringung von Urkunden**
-§ 17. Anbringen auf Durchführung von Amtshandlungen sowie zugehörige Urkunden (Pläne, Beilagen zu Plänen gemäß § 13), die von Vermessungsbefugten gestellt werden, sind in automationsunterstützter Form einzubringen.
+§ 17. Anbringen auf Durchführung von Amtshandlungen sowie zugehörige Urkunden (Pläne, Beilagen zu Plänen gemäß § 13), die von Vermessungsbefugten gestellt werden, sind in automationsunterstützter Form einzubringen. Wählt der Vermessungsbefugte die automationsunterstützte Einbringung unter Verwendung strukturierter Dokumente, so sind die Sonderbestimmungen des § 15a einzuhalten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40187501","since":"2016-12-01"} -->
+<!-- {"label":"§ 18","id":"NOR40207279","since":"2018-10-01","amended_by":"BGBl. II Nr. 235/2018"} -->
 
 **Form der Übermittlung**
-§ 18. (1) Die automationsunterstützte Übermittlung von Anbringen und zugehörigen Urkunden hat ausschließlich durch strukturierte Datenübertragung unter Verwendung des Webformulars, welches auf der Internetseite „www.bev.gv.at“ zur Verfügung gestellt wird, zu erfolgen.
+§ 18. (1) Die automationsunterstützte Übermittlung von Anbringen und zugehörigen Urkunden hat ausschließlich durch elektronische Datenübertragung unter Verwendung des Webformulars, welches auf der Internetseite „www.bev.gv.at“ zur Verfügung gestellt wird, oder nach Maßgabe der technischen Möglichkeiten über eine vom BEV zur Verfügung gestellte Systemschnittstelle zu erfolgen.
 (2) In einem Urkundenarchiv gemäß § 91c des Gerichtsorganisationsgesetz (GOG), RGBl. Nr. 217/1896 in der jeweils geltenden Fassung, gespeicherte elektronische Urkunden sind der Vermessungsbehörde entweder in ihrer mit der Archivsignatur oder Amtssignatur versehenen Version als Anhang zum Anbringen oder nach Maßgabe der technischen Möglichkeiten unter Bekanntgabe eines eindeutigen Urkundenidentifikationsbegriffes, der den unmittelbaren Zugriff auf die im Urkundenarchiv gespeicherten einzelnen Urkunden ermöglicht, zu übermitteln.
 
 ## § 19
@@ -300,10 +327,10 @@ Diese Darstellung hat zu enthalten:
 § 19. Zur Sicherstellung der Identität der Einbringer haben sich diese im Portal des Bundesamtes für Eich- und Vermessungswesen unter „www.bev.gv.at“ zu registrieren.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40187503","since":"2016-12-01"} -->
+<!-- {"label":"§ 20","id":"NOR40207280","since":"2018-10-01","amended_by":"BGBl. II Nr. 235/2018"} -->
 
 **Technische Bedingungen**
-§ 20. Urkunden dürfen ausschließlich im Format PDF/A-1b und Signaturen ausschließlich im Format XML-DSig übermittelt werden. Die Koordinatendatei gemäß § 13 Abs. 4 ist als formatiertes Textdokument einzubringen. Die technische Spezifikation der Schnittstellen gemäß § 18 Abs. 2 und nähere Beschreibungen der zulässigen Formate und Signaturen sowie nähere technische Festlegungen bezüglich Anträge und Urkunden werden im Amtsblatt für das Vermessungswesen kundgemacht.
+§ 20. Urkunden dürfen ausschließlich im Format PDF und Signaturen ausschließlich im Format XML-DSig übermittelt werden. Die Koordinatendatei gemäß § 13 Abs. 4 ist als formatiertes Textdokument einzubringen. Die technische Spezifikation der Schnittstellen gemäß § 18 Abs. 2 und nähere Beschreibungen der zulässigen Formate und Signaturen sowie nähere technische Festlegungen bezüglich Anträge und Urkunden werden im Amtsblatt für das Vermessungswesen kundgemacht.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40207281","since":"2018-09-07","amended_by":"BGBl. II Nr. 235/2018"} -->
@@ -316,7 +343,7 @@ Diese Darstellung hat zu enthalten:
 (4) § 1 Z 18 und 24 bis 26, § 3 Abs. 3, § 8 Abs. 1 Z 2 lit. g, § 8 Abs. 1 Z 6, § 8 Abs. 3 und 8, § 15a, § 17, § 18 Abs. 1 und § 20 sowie der Anhang zur Vermessungsverordnung 2016 in der Fassung der Verordnung BGBl. II Nr. 235/2018 treten mit 1. Oktober 2018 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40187505","since":"2016-12-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40207282","since":"2018-10-01","amended_by":"BGBl. II Nr. 235/2018"} -->
 
 **Anhang zur Vermessungsverordnung 2016 – Zeichenschlüssel**
-(Anm.: Anhang ist als PDF dokumentiert.)
+(Anm.: Anhang als PDF dokumentiert)
