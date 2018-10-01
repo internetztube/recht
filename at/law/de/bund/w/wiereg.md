@@ -98,7 +98,7 @@ Kontrolle liegt bei einem Aktienanteil von 50 vH zuzüglich einer Aktie oder ein
 § 4. Eigentümer und wirtschaftliche Eigentümer von Rechtsträgern haben diesen alle für die Erfüllung der Sorgfaltspflichten (§ 3) erforderlichen Dokumente und Informationen zur Verfügung zu stellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40203337","since":"2018-08-01","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40203341","since":"2018-10-01","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Meldung der Daten durch die Rechtsträger**
 § 5. (1) Die Rechtsträger haben die folgenden Daten über ihre wirtschaftlichen Eigentümer an die Bundesanstalt Statistik Österreich als Auftragsverarbeiterin der Registerbehörde zu melden:
@@ -159,7 +159,7 @@ von den jeweils zuständigen Behörden in den Fällen gemäß Z 1 bis 3 unverzü
 § 8. Der Bundesminister für Finanzen hat die Bundesanstalt Statistik Österreich und die Bundesrechenzentrum GmbH mit der Errichtung, inklusive der Herstellung der erforderlichen Anbindungen, dem Betrieb und der Weiterentwicklung des Registers zu beauftragen. Die Kooperation zwischen Bundesanstalt Statistik Österreich und der Bundesrechenzentrum GmbH hat in Abstimmung mit dem Bundesminister für Finanzen zu erfolgen. Die Leistungen der Bundesanstalt Statistik Österreich sind gemäß § 32 des Bundesstatistikgesetzes 2000 und die Leistungen der Bundesrechenzentrum GmbH sind gemäß § 5 BRZ GmbH zu erbringen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40203338","since":"2018-08-01","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40205443","since":"2018-10-01","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Einsicht der Verpflichteten in das Register**
 § 9. (1) Die nachfolgend Genannten gelten als Verpflichtete im Sinne dieses Bundesgesetzes und sind nach Maßgabe des Abs. 2 zur Einsicht in das Register berechtigt:
@@ -178,7 +178,7 @@ von den jeweils zuständigen Behörden in den Fällen gemäß Z 1 bis 3 unverzü
 - 13. Unternehmensberater gemäß § 365m1 Abs. 2 Z 3 GewO 1994;
 - 14. Versicherungsvermittler gemäß § 365m1 Abs. 2 Z 4 GewO 1994;
 - 15. die Österreichische Bundesfinanzierungsagentur.
-(2) Verpflichtete dürfen nur im Rahmen der Anwendung der Sorgfaltspflichten zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung gegenüber ihren Kunden Einsicht in das Register nehmen. Darüber hinaus dürfen Verpflichtete gemäß Abs. 1 Z 6 bis 10 Einsicht für die Zwecke der Beratung ihrer Mandanten im Hinblick auf die Feststellung, Überprüfung und Meldung der wirtschaftlichen Eigentümer ihrer Mandanten nehmen.
+(2) Verpflichtete dürfen nur im Rahmen der Anwendung der Sorgfaltspflichten zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung gegenüber ihren Kunden Einsicht in das Register nehmen. Darüber hinaus dürfen Verpflichtete gemäß Abs. 1 Z 6 bis 10 Einsicht für die Zwecke der Beratung ihrer Mandanten im Hinblick auf die Feststellung, Überprüfung und Meldung der wirtschaftlichen Eigentümer ihrer Mandanten nehmen und für die Zwecke der Beratung von wirtschaftlichen Eigentümern im Hinblick auf die Stellung von Anträgen gemäß § 10a und § 14 Abs. 5 WiEReG.
 (3) Die Einsicht in das Register hat über das Unternehmensserviceportal zu erfolgen und ist durch einen mit einer Amtssignatur der Registerbehörde versehenen Auszug gemäß Abs. 4 oder einen erweiterten Auszug gemäß Abs. 5 zu gewährleisten. Suchbegriffe dürfen nur konkrete Rechtsträger oder konkrete natürliche Personen sein. Eine Suche nach einer natürlichen Person ist nur für Verpflichtete gemäß § 9 Abs. 1 Z 1, 4 und 6 bis 10 zulässig. Zudem ist es erforderlich, dass die natürliche Person neben ihrem Namen durch die Eingabe eines oder mehrerer zusätzlicher Identifikatoren eindeutig bestimmt werden kann. Sämtliche Zugangsdaten sind geheim zu halten. Seitens der Verpflichteten ist sicherzustellen, dass unbefugte Dritte keinen Zugriff auf die Zugangsdaten und etwaige erforderliche Hilfsmittel haben. Die Einsicht in die gemäß § 5 Abs. 2 übermittelten Dokumente ist über das Unternehmensserviceportal zu gewährleisten. Sofern dies beantragt wird, sind in einen einfachen oder erweiterten Auszug auch historische Daten gemäß Abs. 4 Z 1 bis 4, 5 lit. a bis d, f und g, 6 lit. a bis d, f bis h, 7 und 8 sowie Abs. 5 Z 2 aufzunehmen.
 (4) Die Verpflichteten können über das Unternehmensserviceportal einen mit einer Amtssignatur der Registerbehörde versehenen Auszug aus dem Register anfordern, der ihnen im Wege einer automatisationsunterstützen Datenübertragung über das Unternehmensserviceportal zur Verfügung gestellt wird. Dieser Auszug enthält die folgenden Angaben:
 - 1. Name des Rechtsträgers und Adressmerkmale;
@@ -230,6 +230,23 @@ Bei Vorliegen einer Auskunftssperre gemäß VerG enthält der Auszug anstelle de
   - c) die Ausübung einer Funktion vermittelt wird, wenn ein Fall des § 2 Z 2 lit. a bis d, des § 2 Z 3 lit. a sublit. aa bis cc oder des § 2 Z 3 lit. b sublit. aa bis cc vorliegt oder
   - d) Kontrolle vermittelt wird, wenn ein Fall des § 2 Z 1 lit. a aufgrund des Vorliegens von Kontrolle gegeben ist, ein Fall des § 2 Z 2 lit. e, des § 2 Z 3 lit. a sublit. dd oder des § 2 Z 3 lit. b sublit. dd vorliegt.
 (3) Voraussetzung für das Vorliegen eines berechtigten Interesses im Zusammenhang mit der Verhinderung der Geldwäscherei und Terrorismusfinanzierung ist jedenfalls, dass sich der Antragsteller im Statut oder im Mission-Statement zu Tätigkeiten zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung verpflichtet hat, konkrete erfolgreiche Aktivitäten zur Verhinderung der Geldwäscherei oder Terrorismusfinanzierung nachweisen kann oder er selbst Verpflichteter gemäß der Richtlinie (EU) 2015/849 ist. Zusätzlich ist nachzuweisen, welchen konkreten Beitrag der beantragte Auszug zur Verhinderung der Geldwäscherei oder Terrorismusfinanzierung leisten kann.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40205447","since":"2018-10-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+
+**Einschränkung der Einsicht bei Vorliegen von außergewöhnlichen Umständen**
+§ 10a. (1) Auf schriftlichen Antrag eines wirtschaftlichen Eigentümers hat die Registerbehörde zu entscheiden, dass Daten über diesen wirtschaftlichen Eigentümer in Auszügen aus dem Register für Verpflichtete gemäß § 9 Abs. 1 Z 3 bis 6 und 8 bis 15 nicht angezeigt werden, wenn dieser nachweist, dass der Einsichtnahme unter Berücksichtigung aller Umstände des Einzelfalls überwiegende, schutzwürdige Interessen des wirtschaftlichen Eigentümers entgegenstehen (Einschränkung der Einsicht). Im Antrag sind die Rechtsträger zu bezeichnen, bei denen die Einsicht eingeschränkt werden soll. Die Einschränkung der Einsicht bewirkt, dass in Auszügen aus dem Register für die beantragten Rechtsträger die Daten über den wirtschaftlichen Eigentümer nicht angezeigt werden und stattdessen auf die Einschränkung der Einsicht gemäß diesem Paragrafen hingewiesen wird.
+(2) Überwiegende, schutzwürdige Interessen des wirtschaftlichen Eigentümers liegen vor, wenn Tatsachen die Annahme rechtfertigen, dass die Einsichtnahme den wirtschaftlichen Eigentümer dem unverhältnismäßigen Risiko aussetzen würde, Opfer einer der folgenden Straftaten zu werden:
+- 1. eines Betrugs gemäß § 146 bis 148 StGB,
+- 2. einer erpresserischen Entführung gemäß § 102 StGB oder einer Erpressung gemäß § 144 und § 145 StGB,
+- 3. einer strafbaren Handlung gegen Leib oder Leben gemäß § 75, § 76 und § 83 bis § 87 StGB oder
+- 4. einer Nötigung gemäß § 105 und § 106 StGB, einer gefährlichen Drohung gemäß § 107 StGB oder einer beharrliche Verfolgung gemäß § 107a StGB.
+Überwiegende schutzwürdige Interessen des wirtschaftlichen Eigentümers liegen jedenfalls dann vor, wenn der wirtschaftliche Eigentümer minderjährig oder geschäftsunfähig ist. Ein Risiko ist als unverhältnismäßig anzusehen, wenn die Eintrittswahrscheinlichkeit einer Straftat gegen den wirtschaftlichen Eigentümer aufgrund von Tatsachen deutlich höher erscheint, als bei durchschnittlichen wirtschaftlichen Eigentümern in vergleichbarer Position, insbesondere weil in der Vergangenheit bereits Straftaten gegen den wirtschaftlichen Eigentümer oder nahe Angehörige verübt oder angedroht wurden, oder weil aus sonstigen Umständen eine besondere Gefährdungslage hervorgeht. Der bloße Umstand, dass das wirtschaftliche Eigentum bekannt wird, stellt im Allgemeinen keine unverhältnismäßige Gefahr dar. Schutzwürdige Interessen des wirtschaftlichen Eigentümers liegen nicht vor, wenn sich die Daten bereits aus anderen öffentlichen Registern ergeben.
+(3) Die Registerbehörde hat binnen 14 Tagen ab Einlangen des Antrages zu verfügen, dass Daten über diesen wirtschaftlichen Eigentümer in Auszügen aus dem Register für die genannten Rechtsträger nicht angezeigt werden, es sei denn der Antrag ist offenkundig unbegründet. Binnen zwölf Monaten ab Einlangen des Antrages hat die Registerbehörde diesen bescheidmäßig unter eingehender Berücksichtigung aller Umstände des Einzelfalls zu erledigen. Dem Antrag auf Einschränkung der Einsicht kann ganz oder teilweise, insbesondere im Hinblick auf die Rechtsträger, für welche die Einsicht auf die Daten eines wirtschaftlichen Eigentümers eingeschränkt wird, entsprochen werden. Über Beschwerden gegen Entscheidungen der Registerbehörde erkennt das Bundesverwaltungsgericht.
+(4) Die Einschränkung der Einsicht wird für die Dauer von fünf Jahren gewährt. Bei minderjährigen wirtschaftlichen Eigentümern wird sie bis zur Erreichung der Volljährigkeit gewährt. Wenn die Voraussetzungen der Einschränkung der Einsicht vor Ablauf dieser Frist wegfallen, so hat der wirtschaftliche Eigentümer dies der Registerbehörde schriftlich anzuzeigen. Eine Verlängerung der Einschränkung der Einsicht ist zulässig, wenn der wirtschaftliche Eigentümer der Registerbehörde nachweist, dass weiterhin außergewöhnliche überwiegend schutzwürdige Interessen des wirtschaftlichen Eigentümers einer Einsicht entgegenstehen.
+(5) Wenn ein Verpflichteter nach einem wirtschaftlichen Eigentümer sucht, für den die Einsicht bei einem oder mehreren Rechtsträgern eingeschränkt wurde, so ist anstelle der Daten des Rechtsträgers der Hinweis anzuzeigen, dass die Einsicht gemäß dieser Bestimmung eingeschränkt wurde. Dies gilt nicht für Verpflichtete gemäß § 9 Abs. 1 Z 1, 2 und 7.
+(6) Wenn eine neue Meldung zu einer Änderung eines Datensatzes über einen wirtschaftlichen Eigentümer führt, für den die Einsicht eingeschränkt wurde, dann gilt auch für den geänderten Datensatz die Einschränkung der Einsicht, sofern der betreffende wirtschaftliche Eigentümer durch ein bereichsspezifisches Personenkennzeichen des Bereichs „Steuern und Abgaben – SA“ eindeutig identifiziert ist.
+(7) Die Registerbehörde hat auf der Homepage des Bundesministeriums für Finanzen jährlich statistische Daten über die Anzahl der gewährten Ausnahmen und in genereller Form deren Begründungen zu veröffentlichen und diese der Europäischen Kommission vorzulegen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40203329","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
@@ -298,13 +315,13 @@ Bei Vorliegen einer Auskunftssperre gemäß VerG enthält der Auszug anstelle de
 (8) Die Registerbehörde kann mit Bescheid feststellen, dass keine Berechtigung zur Einsicht gemäß § 9 besteht oder sie kann einen Verpflichteten mit Bescheid von der Einsicht gemäß § 9 auf bestimmte oder unbestimmte Dauer ausschließen, wenn dieser das Register unrechtmäßig oder missbräuchlich nützt oder genützt hat. Einem Rechtsmittel gegen solche Bescheide kommt keine aufschiebende Wirkung zu. Zwölf Monate nach Rechtskraft eines Bescheides, mit dem ein Verpflichteter von der Einsicht gemäß § 9 ausgeschlossen wurde, hat die Registerbehörde dem Verpflichteten auf Antrag wieder Einsicht in das Register zu gewähren, wenn zu erwarten ist, dass das unrechtmäßige oder missbräuchliche Verhalten nicht wiederholt werden wird.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40203333","since":"2018-08-01","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 15","id":"NOR40205444","since":"2018-10-01","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Strafbestimmungen**
 § 15. (1) Wer die Meldeverpflichtung gemäß § 5 vorsätzlich verletzt, macht sich eines Finanzvergehens schuldig und ist mit einer Geldstrafe bis zu 200 000 Euro zu bestrafen.
 (2) Wer die Tat nach Abs. 1 grob fahrlässig begeht, ist mit einer Geldstrafe bis zu 100 000 Euro zu bestrafen.
 (3) Eines Finanzvergehens macht sich weiters schuldig, wer vorsätzlich unbefugt Einsicht in das Register nimmt und ist mit einer Geldstrafe bis zu 30 000 Euro zu bestrafen.
-(4) Eines Finanzvergehens macht sich weiters schuldig, wer vorsätzlich Datensätze, die mit einer Auskunftssperre gekennzeichnet sind, an Dritte weitergibt und ist mit einer Geldstrafe von bis zu 30 000 Euro zu bestrafen.
+(4) Eines Finanzvergehens macht sich weiters schuldig, wer vorsätzlich Datensätze, die mit einer Auskunftssperre oder einer Einschränkung der Einsicht (§ 10a) gekennzeichnet sind, oder wer vorsätzlich Auszüge, in denen solche Datensätze enthalten sind, an Dritte weitergibt und ist mit einer Geldstrafe von bis zu 50 000 Euro zu bestrafen.
 (5) Die Finanzvergehen nach Abs. 1 bis 4 hat das Gericht niemals zu ahnden.
 
 ## § 16
@@ -350,7 +367,7 @@ Der Bundesminister für Finanzen hat jährlich zu prüfen, ob die Summe der vere
 (4) Die §§ 9 Abs. 2, 10a, 15 Abs. 4 und 20 Abs. 1 sowie die Änderung des Inhaltsverzeichnisses in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 treten mit 1. Oktober 2018 in Kraft.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40203340","since":"2018-08-01","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40205446","since":"2018-10-01","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Verweisungen**
 § 20. (1) Soweit in diesem Bundesgesetz auf folgende Gesetze verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden:
@@ -376,7 +393,8 @@ Der Bundesminister für Finanzen hat jährlich zu prüfen, ob die Summe der vere
 - 20. Bundes-Stiftungs- und Fondsgesetz 2015 (BStFG 2015), BGBl. I Nr. 160/2015;
 - 21. Finanzmarkt-Geldwäschegesetz (FM-GwG), BGBl. I Nr. 118/2016,
 - 22. Bundesgesetz zur Schaffung einer Abbaueinheit (GSA), BGBl. I Nr. 51/2014;
-- 23. Bundesgesetz über die Sanierung und Abwicklung von Banken (Sanierungs- und Abwicklungsgesetz – BaSAG), BGBl. I Nr. 98/2014.
+- 23. Bundesgesetz über die Sanierung und Abwicklung von Banken (Sanierungs- und Abwicklungsgesetz – BaSAG), BGBl. I Nr. 98/2014;
+- 24. Strafgesetzbuch (StGB), BGBl. Nr. 60/1974.
 (2) Soweit in diesem Bundesgesetz auf Richtlinien der Europäischen Union verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in der nachfolgend genannten Fassung anzuwenden:
 - 1. Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S.19, zuletzt geändert durch die Richtlinie 2014/102/EU, ABl. Nr. L 334 vom 21.11.2014 S. 86;
 - 2. Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015 S. 73.
