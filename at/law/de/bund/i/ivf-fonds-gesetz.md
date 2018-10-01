@@ -63,7 +63,7 @@ aufzubringen. Die Aufteilung der von den Krankenversicherungsträgern, den Krank
 (4) Der Fonds hat ausgeglichen zu gebaren. Seine Mittel sind derart anzulegen, dass sie zur Deckung des Aufwands jederzeit herangezogen werden können.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40168413","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40203408","since":"2018-10-01","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Anspruchsvoraussetzungen**
 § 4. (1) Ein Anspruch auf Kostentragung nach § 2 Abs. 2 besteht
@@ -82,8 +82,8 @@ Ursprungs oder
   - b) einer Krankenfürsorgeeinrichtung,
   - c) einer auf Grund einer Ausnahme gemäß § 5 Gewerbliches Sozialversicherungsgesetz, BGBl. Nr. 560/1978, durch einen Gruppenvertrag abgeschlossenen privaten Krankenversicherung oder
   - d) eines sonstigen privaten Versicherungsunternehmens und dessen Einverständnis zur Übernahme der anteilsmäßigen Kosten gemäß § 3 Abs. 2
-vorliegt.
-- 3. (Anm.: aufgehoben durch BGBl. I Nr. 3/2010)
+vorliegt und
+- 3. zumindest ein Partner des Paares den Hauptwohnsitz in Österreich hat.
 (4a) Ein Anspruch auf Kostentragung nach § 2 Abs. 2 und 2a besteht für
 - 1. Österreichische Staatsbürger/innen,
 - 2. Staatsbürger/innen eines EWR-Vertragsstaates,
@@ -91,12 +91,12 @@ vorliegt.
 - 4. Personen, die als Angehörige von freizügigkeitsberechtigten Staatsangehörigen eines EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft über ein unionsrechtliches Aufenthaltsrecht gemäß §§ 54 oder 54a Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, verfügen,
 - 5. Personen, die über Aufenthaltstitel gemäß § 8 Abs. 1 Z 1, 2, 3, 7 oder 8 Niederlassungs- und Aufenthaltsgesetz (NAG) verfügen,
 - 6. Personen, die über eine „Aufenthaltsberechtigung plus“ gemäß § 55 Abs. 1 und § 56 Abs. 1 Asylgesetz 2005, BGBl. I Nr. 100/2005, verfügen und
-- 7. Asylberechtigte gemäß § 3 Asylgesetz 2005.
+- 7. Asylberechtigte gemäß § 3 Asylgesetz 2005, die über ein dauerndes Einreise- und Aufenthaltsrecht verfügen.
 (5) Die Kostentragung nach § 2 Abs. 2 und 2a setzt weiters voraus, dass der Träger der Krankenanstalt
 - 1. eine Zulassung nach § 5 Abs. 2 Fortpflanzungsmedizingesetz besitzt,
 - 2. über einen rechtsgültigen Vertrag mit dem Fonds (§ 5) verfügt und
 - 3. einen Behandlungsvertrag mit den in Abs. 4 und Abs. 4a genannten Personen geschlossen hat, dem zumindest eine der in Abs. 1 genannten Anspruchsvoraussetzungen zu Grunde liegt.
-(6) Stellen private Versicherungsunternehmen keine Einverständniserklärung gemäß Abs. 4 Z 2 lit. d aus, so kann – sofern alle anderen Anspruchsvoraussetzungen gemäß Abs. 1 bis 4a für beide Partner des Paares vorliegen – dieser Anteil nach Prüfung und Zustimmung durch den Fonds vom Paar übernommen werden.
+(6) Stellen Versicherungsunternehmen gemäß § 4 Abs. 4 Z 2 keine Einverständniserklärung zur Kostenübernahme aus, so kann – sofern alle anderen Anspruchsvoraussetzungen gemäß Abs. 1 bis 4a für beide Partner des Paares vorliegen – dieser Anteil nach Prüfung und Zustimmung durch den Fonds vom Paar übernommen werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40168414","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
