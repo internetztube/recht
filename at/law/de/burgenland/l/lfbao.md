@@ -750,7 +750,7 @@ Ansuchen, Bestätigungen, Bescheide oder Zeugnisse auf Grund dieses Gesetzes ode
 (7) Personen, die ab dem Schuljahr 2011/2012 die Berufsbezeichnung „Meisterin der ländlichen Hauswirtschaft“ oder „Meister der ländlichen Hauswirtschaft“ erworben haben, haben die Berufsbezeichnung „Meisterin ländliches Betriebs- und Haushaltsmanagement“ oder „Meister ländliches Betriebs- und Haushaltsmanagement“ zu führen.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"LBG40017859","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+<!-- {"label":"§ 33a","id":"LBG40020245","since":"2018-10-02","amended_by":"LGBl. Nr. 51/2018"} -->
 
 **§ 33a**
 **Umsetzungshinweise**
@@ -765,10 +765,11 @@ Mit diesem Gesetz werden folgende Richtlinien umgesetzt:
 - 8. Richtlinie 2013/25/EU;
 - 9. Richtlinie 2013/55/EU;
 - 10. Richtlinie 2014/36/EU;
-- 11. Richtlinie 2014/66/EU.
+- 11. Richtlinie 2014/66/EU;
+- 12. Richtlinie 2016/801/EU.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40017860","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+<!-- {"label":"§ 34","id":"LBG40020246","since":"2018-10-02","amended_by":"LGBl. Nr. 51/2018"} -->
 
 **§ 34**
 **Inkrafttreten, Außerkrafttreten**
@@ -776,3 +777,4 @@ Mit diesem Gesetz werden folgende Richtlinien umgesetzt:
 (2) § 23 Abs. 1 und § 25 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (3) Die Änderungen im Inhaltsverzeichnis, § 1 Abs. 1 und 2, §§ 4, 7 Abs. 9, §§ 8, 9 Abs. 1 und 3, § 11a Abs. 1, §§ 11b und 11c, die Überschrift zu § 13, § 13 Abs. 1, §§ 14, 14b Abs. 5, §§ 14c, 15 Abs. 1, 4 und 5, § 18d Abs. 3 bis 6, § 18e Abs. 1 und 2, § 18f Abs. 1, § 18g Abs. 1 und 3, § 18h Abs. 1, §§ 19, 20, 21a, 24 Abs. 1a, § 26 Abs. 2, §§ 32a, 33 Abs. 4 bis 7 und § 33a in der Fassung des Gesetzes LGBl. Nr. 58/2015 treten mit dem auf die Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 13 Abs. 4 und § 18j.
 (4) §§ 30a und 33a in der Fassung des Gesetzes LGBl. Nr. 23/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(5) § 33a in der Fassung des Gesetzes LGBl. Nr. 51/2018 tritt mit dem der Kundmachung folgenden Tag in Kraft.

@@ -13,13 +13,13 @@ language_status: "official"
 # Burgenländisches EU-Berufsangelegenheiten-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40017663","since":"2016-01-18"} -->
+<!-- {"label":"§ 1","id":"LBG40020247","since":"2018-10-02","amended_by":"LGBl. Nr. 51/2018"} -->
 
 **I. Abschnitt**
 **Allgemeine Bestimmungen**
 **§ 1**
 **Anwendungsbereich**
-Die Bestimmungen dieses Gesetzes sind auf landesgesetzlich geregelte Berufe und auf Staatsangehörige eines EU-Mitgliedstaates, eines EWR-Vertragsstaates oder der Schweiz oder als deren begünstigte Angehörige sowie Staatsangehörige anderer Staaten, die Unionsbürgern aufgrund von Vorschriften der Europäischen Union hinsichtlich der Bedingungen der Niederlassung und Arbeitsbedingungen gleichgestellt sind, anzuwenden, die als Selbständige oder abhängig Beschäftigte, einschließlich der Angehörigen der freien Berufe, einen landesgesetzlich reglementierten Beruf ausüben wollen und die hierfür erforderlichen Berufsqualifikationen in einem anderen EU-Mitgliedstaat, einem anderen EWR-Vertragsstaat, in der Schweiz oder in Drittstaaten, sofern diese Qualifikationen nach den Rechtsvorschriften der Europäischen Union anzuerkennen sind, erworben haben.
+Die Bestimmungen dieses Gesetzes sind auf landesgesetzlich geregelte Berufe und auf Staatsangehörige eines EU-Mitgliedstaates, eines EWR-Vertragsstaates oder der Schweiz oder als deren begünstigte Angehörige sowie Staatsangehörige anderer Staaten, die Unionsbürgern aufgrund von Vorschriften der Europäischen Union hinsichtlich der Bedingungen der Niederlassung und Arbeitsbedingungen oder der Anerkennung von Diplomen, Zertifikaten und sonstigen Berufsqualifikationsnachweisen gleichgestellt sind, anzuwenden, die als Selbständige oder abhängig Beschäftigte, einschließlich der Angehörigen der freien Berufe, einen landesgesetzlich reglementierten Beruf ausüben wollen und die hierfür erforderlichen Berufsqualifikationen in einem anderen EU-Mitgliedstaat, einem anderen EWR-Vertragsstaat, in der Schweiz oder in Drittstaaten, sofern diese Qualifikationen nach den Rechtsvorschriften der Europäischen Union anzuerkennen sind, erworben haben.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40020036","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
@@ -161,7 +161,7 @@ Der Informationsaustausch zwischen der Behörde und den zuständigen Behörden d
 - 3. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Gesetzes BGBl. I Nr. 33/2013.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40017676","since":"2016-01-18"} -->
+<!-- {"label":"§ 14","id":"LBG40020248","since":"2018-10-02","amended_by":"LGBl. Nr. 51/2018"} -->
 
 **§ 14**
 **Umsetzungshinweise**
@@ -176,12 +176,14 @@ Durch dieses Gesetz werden in österreichisches Recht umgesetzt:
 - 8. die Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1;
 - 9. die Richtlinie 2013/55/EU zur Änderung der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen und der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems („IMI-Verordnung“), ABl. Nr. L 354 vom 28.12.2013 S. 132;
 - 10. die Richtlinie 2014/36/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zwecks Beschäftigung als Saisonarbeitnehmer, ABl. Nr. L 094 vom 28.03.2014 S. 375;
-- 11. die Richtlinie 2014/66/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen im Rahmen eines unternehmensinternen Transfers, ABl. Nr. L 157 vom 27.05.2014 S. 1.
+- 11. die Richtlinie 2014/66/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen im Rahmen eines unternehmensinternen Transfers, ABl. Nr. L 157 vom 27.05.2014 S. 1;
+- 12. die Richtlinie 2016/801/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zu Forschungs- oder Studienzwecken, zur Absolvierung eines Praktikums, zur Teilnahme an einem Freiwilligendienst, Schüleraustauschprogrammen oder Bildungsvorhaben und zur Ausübung einer Au-pair-Tätigkeit, ABl. Nr. L 132 vom 21.05.2016 S. 21.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40020040","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
+<!-- {"label":"§ 15","id":"LBG40020249","since":"2018-10-02","amended_by":"LGBl. Nr. 51/2018"} -->
 
 **§ 15**
 **Inkrafttreten, Außerkrafttreten**
 (1) Dieses Gesetz tritt am 18. Jänner 2016 in Kraft.
 (2) Das Inhaltsverzeichnis, § 2 Abs. 7, § 8 Abs. 2, § 9 Abs. 2 und § 13 Abs. 2 Z 3 in der Fassung des Gesetzes LGBl. Nr. 40/2018 treten mit 25. Mai 2018 in Kraft; gleichzeitig entfällt § 13 Abs. 2 Z 4.
+(2) §§ 1 und 14 in der Fassung des Gesetzes LGBl. Nr. 51/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
