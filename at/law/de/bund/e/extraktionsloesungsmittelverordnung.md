@@ -47,11 +47,12 @@ zur allgemeinen Verwendung unter Einhaltung der nach redlichem Herstellerbrauch 
 (2) Abweichend davon dürfen die in Abs. 1 Z 2, 4, 5 und 6 genannten Angaben auch nur in den die Ware begleitenden Geschäftspapieren aufscheinen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40132453","since":"2011-10-29","amended_by":"BGBl. II Nr. 345/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40208324","since":"2018-10-03","amended_by":"BGBl. II Nr. 262/2018"} -->
 
 § 5. Durch diese Verordnung werden folgende Richtlinien der Europäischen Union umgesetzt:
 - – Richtlinie 2009/32/EG vom 23. April 2009 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Extraktionslösungsmittel, die bei der Herstellung von Lebensmitteln und Lebensmittelzutaten verwendet werden, ABl. Nr. L 141 vom 6. 6. 2009, S. 3,
-- – Richtlinie 2010/59/EG vom 26. August 2010 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Extraktionslösungsmittel, die bei der Herstellung von Lebensmitteln und Lebensmittelzutaten verwendet werden, ABl. Nr. L 225 vom 27. 8. 2010, S. 10
+- – Richtlinie 2010/59/EG vom 26. August 2010 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Extraktionslösungsmittel, die bei der Herstellung von Lebensmitteln und Lebensmittelzutaten verwendet werden, ABl. Nr. L 225 vom 27. 8. 2010, S. 10,
+- – Richtlinie (EU) 2016/1855 zur Änderung der Richtlinie 2009/32/EG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Extraktionslösungsmittel, die bei der Herstellung von Lebensmitteln und Lebensmittelzutaten verwendet werden, ABl. Nr. L 284 vom 20.10.2016, S.19.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12142990","since":"1998-12-31","amended_by":"BGBl. II Nr. 465/1998"} -->
@@ -69,7 +70,7 @@ _________________
 *) Aceton darf nicht bei der Raffinierung von Oliventresteröl verwendet werden.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40132454","since":"2011-10-29","amended_by":"BGBl. II Nr. 345/2011"} -->
+<!-- {"label":"Anl. 2","id":"NOR40208325","since":"2018-10-03","amended_by":"BGBl. II Nr. 262/2018"} -->
 
 **Anlage 2**
 **Extraktionslösungsmittel mit festgelegten Verwendungsbedingungen und Rückstandshöchstwerten**
@@ -84,10 +85,13 @@ _________________
 | Dichlormethan | Extraktion von Inhaltsstoffen wie Koffein und Bitterstoffe aus Kaffee und Tee | 2 mg/kg in geröstetem Kaffee und 5 mg/kg im Tee |
 | Methanol | Lebensmittel und Verzehrprodukte allgemein | 10 mg/kg |
 | Propan-2-ol | Lebensmittel und Verzehrprodukte allgemein | 10 mg/kg |
-| Dimethylether | Herstellung von entfetteten tierischen Proteinerzeugnissen | 0,009 mg/kg im entfetteten Proteinerzeugnis |
+| Dimethylether | Herstellung von entfetteten tierischen Proteinerzeugnissen, einschließlich Gelatine 3) | 0,009 mg/kg in entfetteten tierischen Proteinerzeugnissen, einschließlich Gelatine |
+| Herstellung von Kollagen 4) und Kollagenderivaten, ausgenommen Gelatine | 3 mg/kg in Kollagen und Kollagenderivaten, ausgenommen Gelatine |
 _____________________________
 1) Erzeugnis, das hauptsächlich aus aliphatischen gesättigten Kohlenwasserstoffen mit 6 Kohlenstoffatomen besteht, die zwischen 64 ºC und 70 ºC destillieren.
 2) Die gleichzeitige Verwendung von Hexan und Ethylmethylketon ist unzulässig.
+3) „Gelatine“ bedeutet ein natürliches, lösliches Protein, gelierend oder nichtgelierend, das durch die teilweise Hydrolyse von Kollagen aus Knochen, Häuten und Fellen, Sehnen und Bändern von Tieren gemäß den Vorschriften der Verordnung (EG) Nr. 853/2004 gewonnen wird.
+4)„Kollagen“ bedeutet ein Erzeugnis auf Eiweißbasis aus tierischen Knochen, Häuten, Fellen und Sehnen, das gemäß den Vorschriften der Verordnung (EG) Nr. 853/2004 hergestellt worden ist.
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40132462","since":"2011-10-29","amended_by":"BGBl. II Nr. 345/2011"} -->
