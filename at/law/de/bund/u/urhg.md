@@ -541,16 +541,34 @@ Die den Rückzahlungsanspruch begründenden Tatsachen sind glaubhaft zu machen.
 § 42c. Zur Berichterstattung über Tagesereignisse dürfen Werke, die bei Vorgängen, über die berichtet wird, öffentlich wahrnehmbar werden, in einem durch den Informationszweck gerechtfertigten Umfang vervielfältigt, verbreitet, durch Rundfunk gesendet, der Öffentlichkeit zur Verfügung gestellt und zu öffentlichen Vorträgen, Aufführungen und Vorführungen benutzt werden.
 
 ## § 42d
-<!-- {"label":"§ 42d","id":"NOR40173319","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
+<!-- {"label":"§ 42d","id":"NOR40204804","since":"2018-10-12","amended_by":"BGBl. I Nr. 63/2018"} -->
 
 **Menschen mit Behinderungen**
-§ 42d. (1) Zulässig ist die nicht kommerzielle Benutzung eines erschienenen Werkes durch die Vervielfältigung für sowie die Verbreitung und öffentliche Zurverfügungstellung an Menschen mit Behinderungen in einer für sie geeigneten Form, soweit ihnen wegen ihrer Behinderung der Zugang zum Werk nicht möglich oder erheblich erschwert ist. Für die Zwecke dieser Bestimmung ist einem erschienenen Werk ein Werk gleichzuhalten, das mit Zustimmung des Urhebers der Öffentlichkeit in einer Weise zur Verfügung gestellt wurde, dass es für die Allgemeinheit zugänglich ist.
-(2) Zur Benutzung durch öffentliche Zurverfügungstellung an Menschen mit Behinderungen sind Organisationen berechtigt, die auf Grundlage einer staatlichen Anerkennung, Befugnis oder finanziellen Unterstützung Ausbildungen, Schulungen und adaptiven Lese- oder Informationszugang für Menschen mit Behinderungen auf gemeinnütziger Basis bereitstellen, sowie staatliche Einrichtungen oder gemeinnützige Organisationen, die im Rahmen ihrer Haupttätigkeiten oder institutionellen Verpflichtungen Menschen mit Behinderungen diese Dienste anbieten. Diese Organisationen sind für die Zwecke des Abs. 1 auch berechtigt, Werke in für Menschen mit Behinderungen zugänglichen Formaten untereinander auszutauschen.
-(3) Die befugten Organisationen haben Methoden festzulegen und zu befolgen, die
-- 1. sicherstellen, dass es sich bei den Menschen, die in den Genuss ihrer Dienste kommen, um Menschen mit Behinderungen handelt, und nur solchen Menschen oder anderen befugten Organisationen Vervielfältigungen von Werken zugänglich gemacht werden;
-- 2. die unbefugte Vervielfältigung, Verbreitung und öffentliche Zurverfügungstellung verhindern und
-- 3. die für die Handhabung der Werke erforderliche Sorgfalt und die Führung von Aufzeichnungen hierüber sicherstellen.
-(4) Für die Vervielfältigung, Verbreitung und öffentliche Zurverfügungstellung steht dem Urheber ein Anspruch auf angemessene Vergütung zu. Dieser Anspruch kann nur von Verwertungsgesellschaften geltend gemacht werden.
+§ 42d. (1) Seh- oder lesebehindert im Sinn dieser Bestimmung sind Menschen, die
+- 1. blind sind,
+- 2. an einer nicht ausgleichbaren Sehbehinderung, einer Wahrnehmungsstörung oder einer Lesebehinderung leiden, aufgrund derer sie nicht in der Lage sind, Druckwerke in im Wesentlichen gleicher Weise wie ein Mensch ohne eine solche Beeinträchtigung zu lesen, oder
+- 3. aufgrund einer körperlichen Behinderung nicht in der Lage sind, ein Buch zu halten oder handzuhaben oder ihre Augen in dem Umfang zu fokussieren oder zu bewegen, wie es für das Lesen normalerweise erforderlich wäre.
+(2) Befugte Stellen für Seh- und Lesebehinderungen sind Organisationen, die auf Grundlage einer staatlichen Anerkennung, Befugnis oder finanziellen Unterstützung für Menschen mit Seh- oder Lesebehinderungen Ausbildung, Schulung und adaptiven Lese- oder Informationszugang auf gemeinnütziger Basis bereitstellen, sowie öffentliche Einrichtungen oder gemeinnützige Organisationen, die als eine ihrer Kerntätigkeiten, institutionellen Aufgaben oder als Teil ihrer im Gemeinwohl liegenden Aufgaben Menschen mit Seh- oder Lesebehinderungen diese Dienste anbieten.
+(3) Ein Vervielfältigungsstück in einem barrierefreien Format ist ein Vervielfältigungsstück eines Werkes,
+- 1. das einem seh- oder lesebehinderten Menschen den Zugang zu dem Werk ermöglicht, einschließlich eines genauso leichten und komfortablen Zugangs wie ihn ein Mensch ohne eine Behinderung der Seh- oder Lesefähigkeit hat, und
+- 2. bei dem das vervielfältigte Werk davor in Form eines Buches, einer Zeitung, einer Zeitschrift, eines Magazins oder eines anderen Schriftstücks, einer Notation einschließlich von Notenblättern, und zugehöriger Illustrationen in einer beliebigen Medienform, auch in Audioformat wie Hörbüchern, und in digitaler Form veröffentlicht oder anderweitig rechtmäßig öffentlich zugänglich gemacht wurde.
+(4) Seh- oder lesebehinderte Menschen und in deren Namen handelnde Personen dürfen ein Vervielfältigungsstück in einem barrierefreien Format zur ausschließlichen Nutzung durch die seh- oder lesebehinderte Person herstellen, wenn diese rechtmäßigen Zugang zu dem Werk hat.
+(5) Befugte Stellen für Seh- und Lesebehinderungen dürfen
+- 1. ein Vervielfältigungsstück in einem barrierefreien Format herstellen, wenn sie rechtmäßigen Zugang zu dem Werk haben, und
+- 2. ein Vervielfältigungsstück in einem barrierefreien Format zugunsten von Menschen mit Seh- oder Lesebehinderungen und anderen befugten Stellen für Seh- und Lesebehinderungen, die ihren Wohnsitz oder Sitz im Inland oder in einem anderen Mitgliedstaat der EU oder Vertragsstaat des EWR haben, in gemeinnütziger Weise verbreiten, durch Rundfunk senden, der Öffentlichkeit zur Verfügung stellen, nach § 40g öffentlich wiedergeben und zu öffentlichen Vorträgen, Aufführungen und Vorführungen nutzen.
+(6) Befugte Stellen für Seh- und Lesebehinderungen, die nach Abs. 5 Z 2 grenzüberschreitende Handlungen vornehmen, haben Verfahren festzulegen und zu befolgen, die sicherstellen, dass
+- 1. es sich bei den Menschen, die in den Genuss ihrer Dienste kommen, um Menschen mit Seh- oder Lesebehinderungen handelt, und nur solchen Menschen oder anderen befugten Stellen für Seh- und Lesebehinderungen Vervielfältigungen von Werken zugänglich gemacht werden,
+- 2. der unbefugten Vervielfältigung, Verbreitung, Sendung, öffentlichen Zurverfügungstellung, öffentlichen Wiedergabe nach § 40g sowie Nutzung zu Vorträgen, Aufführungen und Vorführungen durch geeignete Schritte entgegengewirkt wird,
+- 3. die für die Handhabung der Werke und der Vervielfältigungsstücke in einem barrierefreien Format erforderliche Sorgfalt angewandt wird und darüber Aufzeichnungen geführt werden sowie
+- 4. Informationen darüber, wie sie den Verpflichtungen nach den Z 1 bis 3 nachkommen, soweit zweckmäßig auf ihrer Internetseite oder über sonstige Online- oder Offline-Kanäle veröffentlicht und auf dem neuesten Stand gehalten werden.
+(7) Befugte Stellen für Seh- und Lesebehinderungen im Sinn des Abs. 6 haben seh- oder lesebehinderten Menschen und anderen befugten Stellen für Seh- und Lesebehinderungen mit Wohnsitz oder Sitz im Inland, in einem anderen Mitgliedstaat der EU oder Vertragsstaat des EWR sowie Rechteinhabern auf Anfrage Auskunft über
+- 1. die Liste der Werke, von denen sie Vervielfältigungsstücke in einem barrierefreien Format besitzen,
+- 2. die Formate, über die sie für diese Werke verfügen, sowie
+- 3. die Namen und Kontaktangaben der befugten Stellen für Seh- und Lesebehinderungen, mit denen sie Vervielfältigungsstücke in einem barrierefreien Format grenzüberschreitend austauschen,
+in barrierefreier Form zu erteilen.
+(8) Für die Vervielfältigung, Verbreitung, Sendung, öffentliche Zurverfügungstellung, öffentliche Wiedergabe nach § 40g sowie Nutzung zu Vorträgen, Aufführungen und Vorführungen durch eine befugte Stelle für Seh- und Lesebehinderungen mit Sitz im Inland steht dem Urheber ein Anspruch auf einen finanziellen Ausgleich zu. Bei der Bestimmung der Höhe des Ausgleichs ist den besonderen Umständen des Einzelfalls und der Tatsache, dass die Tätigkeiten befugter Stellen für Seh- und Lesebehinderungen keinen Erwerbszweck haben, ebenso Rechnung zu tragen wie den mit dieser Bestimmung verfolgten im Gemeinwohl liegenden Zielen, den Interessen der Menschen mit Seh- oder Lesebehinderungen, dem eventuellen Schaden für Urheber und der Notwendigkeit, die grenzüberschreitende Verbreitung von Vervielfältigungsstücken in barrierefreien Formaten sicherzustellen. Dieser Anspruch kann nur von Verwertungsgesellschaften geltend gemacht werden.
+(9) Die freie Werknutzung nach Abs. 4 und 5 kann vertraglich nicht abbedungen werden.
+(10) Für Menschen mit anderen Behinderungen, die den Zugang zu Werken in vergleichbarer Weise erschweren, und für die Nutzung von anderen als den in Abs. 3 Z 2 genannten Werken durch oder zugunsten von Menschen mit Seh- und Lesebehinderungen gelten Abs. 2, Abs. 3 Z 1 und Abs. 4 bis 9 ohne die in Abs. 5 Z 2 vorgesehenen Beschränkungen auf bestimmte Staaten sinngemäß.
 
 ## § 42e
 <!-- {"label":"§ 42e","id":"NOR40173344","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
@@ -579,10 +597,10 @@ Die den Rückzahlungsanspruch begründenden Tatsachen sind glaubhaft zu machen.
 (3) Für die Vervielfältigung und die öffentliche Zurverfügungstellung nach Abs. 1 steht dem Urheber ein Anspruch auf angemessene Vergütung zu. Solche Ansprüche können nur von Verwertungsgesellschaften geltend gemacht werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40041621","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+<!-- {"label":"§ 43","id":"NOR40204805","since":"2018-10-12","amended_by":"BGBl. I Nr. 63/2018"} -->
 
 **Freie Werknutzungen an Werken der Literatur.**
-§ 43. (1) Reden, die in einer zur Besorgung öffentlicher Angelegenheiten zuständigen Versammlung oder in Verfahren vor den Gerichten oder anderen Behörden gehalten werden, sowie öffentlich gehaltene politische Reden dürfen zum Zweck der Berichterstattung vervielfältigt, verbreitet, öffentlich vorgetragen, durch Rundfunk gesendet und der Öffentlichkeit zugänglich gemacht werden.
+§ 43. (1) Reden, die in einer zur Besorgung öffentlicher Angelegenheiten zuständigen Versammlung oder in Verfahren vor den Gerichten oder anderen Behörden gehalten werden, sowie öffentlich gehaltene politische Reden dürfen für Informationszwecke vervielfältigt, verbreitet, öffentlich vorgetragen, durch Rundfunk gesendet und der Öffentlichkeit zugänglich gemacht werden.
 (2) Ist eine Rede dieser Art auf einem Schallträger festgehalten worden, so darf dieser nur mit Einwilligung des Urhebers verbreitet werden.
 (3) Die Vervielfältigung, die Verbreitung und die öffentliche Zurverfügungstellung der im Abs. 1 bezeichneten Reden in Sammlungen solcher Werke sind dem Urheber vorbehalten.
 
@@ -867,7 +885,7 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 (3) In Ermangelung eines gemeinsamen Vertreters hat das Bezirksgericht Innere Stadt Wien im Verfahren außer Streitsachen einen gemeinsamen Vertreter zu bestellen. Zur Antragstellung ist jeder berechtigt, der ein Interesse an der Verwertung der Darbietung glaubhaft macht.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40173332","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
+<!-- {"label":"§ 71","id":"NOR40204806","since":"2018-10-12","amended_by":"BGBl. I Nr. 63/2018"} -->
 
 **Freie Nutzungen**
 § 71. (1) Jede natürliche Person darf eine durch Rundfunk gesendete und der Öffentlichkeit zur Verfügung gestellte Darbietung sowie die mit Hilfe eines Bild- oder Schallträgers bewirkte Wiedergabe einer Darbietung auf einem Bild- oder Schallträger festhalten und von diesem einzelne Vervielfältigungsstücke herstellen, soweit dies zum privaten Gebrauch und weder für unmittelbare noch mittelbare kommerzielle Zwecke geschieht. § 42 Abs. 2 und 3 sowie 5 bis 7, § 42a und § 42b Abs. 1 und 3 bis 9 gelten entsprechend.
@@ -875,7 +893,7 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 (3) Die Benutzung einzelner Darbietungen zu Zwecken der Wissenschaft oder des Unterrichts in einem durch den nicht kommerziellen Zweck gerechtfertigten Umfang ist zulässig. In diesen Fällen ist die Quelle anzugeben, es sei denn, dass sich dies als unmöglich erweist. Dasselbe gilt für die Nutzung von Darbietungen zum Zweck des Zitats.
 (4) Darbietungen dürfen durch den Veranstalter auf einem Bild- oder Schallträger festgehalten und mit Hilfe eines solchen Bild- oder Schallträgers oder einer anderen technischen Einrichtung innerhalb des Gebäudes, in dem die Veranstaltung stattfindet, zu dem Zweck wiedergegeben werden, die Veranstaltung in einem anderen Raum wahrnehmbar zu machen.
 (5) Für den Vortrag einer der im § 43 bezeichneten Reden durch den Redner selbst gelten die Vorschriften der §§ 66 bis 70 und 72 nicht.
-(6) Im Übrigen gelten die §§ 41, 41a, 42e, 42g, § 56 Abs. 1 und 3 sowie die § 56a und § 56e für die an Darbietungen bestehenden Schutzrechte entsprechend.
+(6) Im Übrigen gelten die §§ 41, 41a, 42d, 42e, 42g, § 56 Abs. 1 und 3 sowie die §§ 56a und 56e für die an Darbietungen bestehenden Schutzrechte entsprechend.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40173333","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
@@ -900,7 +918,7 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 (2) Derart hergestellte Laufbilder (kinematographische Erzeugnisse) unterliegen, unbeschadet der urheberrechtlichen Vorschriften zum Schutze von Filmwerken, den für Lichtbilder geltenden Vorschriften.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40173334","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
+<!-- {"label":"§ 74","id":"NOR40204807","since":"2018-10-12","amended_by":"BGBl. I Nr. 63/2018"} -->
 
 **Schutzrecht.**
 § 74. (1) Wer ein Lichtbild aufnimmt (Hersteller), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, das Lichtbild zu vervielfältigen, zu verbreiten, durch optische Einrichtungen öffentlich vorzuführen, durch Rundfunk zu senden und der Öffentlichkeit zur Verfügung zu stellen. Bei gewerbsmäßig hergestellten Lichtbildern gilt der Inhaber des Unternehmens als Hersteller.
@@ -909,7 +927,7 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 (4) Bei den mit einer Herstellerbezeichnung versehenen Vervielfältigungsstücken darf auch die Gegenstandsbezeichnung von der vom Hersteller angegebenen nur so weit abweichen, als es der Übung des redlichen Verkehrs entspricht.
 (5) Nach dem Tode des Herstellers kommt der ihm durch die Absätze 3 und 4 gewährte Schutz den Personen zu, auf die die Verwertungsrechte übergehen. Werden die Verwertungsrechte auf einen anderen übertragen, so kann dem Erwerber auch das Recht eingeräumt werden, sich als Hersteller des Lichtbildes zu bezeichnen. In diesem Falle gilt der Erwerber fortan als Hersteller und genießt, wenn er als solcher auf den Lichtbildstücken genannt ist, auch Schutz nach den Vorschriften der Absätze 3 und 4.
 (6) Das Schutzrecht an Lichtbildern erlischt fünfzig Jahre nach der Aufnahme, wenn aber das Lichtbild vor dem Ablauf dieser Frist veröffentlicht wird, fünfzig Jahre nach der Veröffentlichung. Die Fristen sind nach § 64 zu berechnen.
-(7) Die §§ 5, 7 bis 9, 11 bis 13, § 14 Abs. 2, § 15 Abs. 1, die §§ 16, 16a, 17, 17a, 17b, § 18 Abs. 3, § 18a, § 23 Abs. 2 und 4, § 24, § 25 Abs. 2 bis 6, § 26, § 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, die §§ 36, 37, 41, 41a, 42, 42a, 42b, 42c, 42e bis 42g, § 54 Abs. 1 Z 3 und Abs. 2, die §§ 56, 56a, 56b und 56e, § 57 Abs. 3a Z 1, 2 und 4 sowie die §§ 59a und 59b gelten für Lichtbilder, die §§ 56c und 56d für kinematographische Erzeugnisse entsprechend; § 42a Abs. 1 Z 1 gilt jedoch nicht für die Vervielfältigung von gewerbsmäßig hergestellten Lichtbildern nach einer Vorlage, die in einem photographischen Verfahren hergestellt worden ist.
+(7) Die §§ 5, 7 bis 9, 11 bis 13, § 14 Abs. 2, § 15 Abs. 1, die §§ 16, 16a, 17, 17a, 17b, § 18 Abs. 3, § 18a, § 23 Abs. 2 und 4, § 24, § 25 Abs. 2 bis 6, § 26, § 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, die §§ 36, 37, 41, 41a, 42, §§ 42a bis 42g, § 54 Abs. 1 Z 3 und Abs. 2, die §§ 56, 56a, 56b und 56e, § 57 Abs. 3a Z 1, 2 und 4 sowie die §§ 59a und 59b gelten für Lichtbilder, die §§ 56c und 56d für kinematographische Erzeugnisse entsprechend; § 42a Abs. 1 Z 1 gilt jedoch nicht für die Vervielfältigung von gewerbsmäßig hergestellten Lichtbildern nach einer Vorlage, die in einem photographischen Verfahren hergestellt worden ist.
 (8) § 38 Abs. 1 gilt für die Rechte zur filmischen Verwertung der bei der Herstellung eines Filmwerkes entstandenen Lichtbilder entsprechend.
 
 ## § 75
@@ -920,28 +938,28 @@ Die Aufsichtsbehörde für Verwertungsgesellschaften hat diese Informationen unv
 (2) Vervielfältigungsstücke, deren Herstellung nach Absatz 1 zulässig ist, dürfen unentgeltlich verbreitet werden.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40173335","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
+<!-- {"label":"§ 76","id":"NOR40204808","since":"2018-10-12","amended_by":"BGBl. I Nr. 63/2018"} -->
 
 **2. Schallträger.**
 § 76. (1) Wer akustische Vorgänge zu ihrer wiederholbaren Wiedergabe auf einem Schallträger festhält (Hersteller), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, den Schallträger zu vervielfältigen, zu verbreiten und der Öffentlichkeit zur Verfügung zu stellen. Unter der Vervielfältigung wird auch die Benutzung einer mit Hilfe eines Schallträgers bewirkten Wiedergabe zur Übertragung auf einen anderen verstanden. Bei gewerbsmäßig hergestellten Schallträgern gilt der Inhaber des Unternehmens als Hersteller.
 (2) Dem Absatz 1 zuwider vervielfältigte oder verbreitete Schallträger dürfen zu einer Rundfunksendung (§ 17) oder öffentlichen Wiedergabe nicht benutzt werden.
-(3) Wird ein zu Handelszwecken hergestellter oder ein der Öffentlichkeit zur Verfügung gestellter Schallträger zu einer Rundfunksendung (§ 17) oder öffentlichen Wiedergabe benutzt, so hat der Benutzer dem Hersteller (Abs. 1), vorbehaltlich der § 68 Abs. 2 und § 72 Abs. 2 und des vorstehenden Abs. 2, eine angemessene Vergütung zu entrichten. Die ausübenden Künstler haben gegen den Hersteller einen Anspruch auf einen Anteil an dieser Vergütung. Dieser Anteil beträgt mangels Einigung der Berechtigten die Hälfte der dem Hersteller nach Abzug der Einhebungskosten verbleibenden Vergütung. Die Ansprüche des Herstellers und der ausübenden Künstler können nur von Verwertungsgesellschaften oder durch eine einzige Verwertungsgesellschaft geltend gemacht werden.
+(3) Wird ein zu Handelszwecken hergestellter oder ein der Öffentlichkeit zur Verfügung gestellter Schallträger zu einer Rundfunksendung (§ 17) oder öffentlichen Wiedergabe benutzt, so hat der Benutzer dem Hersteller (Abs. 1), vorbehaltlich der § 68 Abs. 2 und § 72 Abs. 2 und des vorstehenden Abs. 2, eine angemessene Vergütung zu entrichten. Die ausübenden Künstler haben gegen den Hersteller einen Anspruch auf einen Anteil an dieser Vergütung. Dieser Anteil beträgt mangels Einigung der Berechtigten die Hälfte der dem Hersteller nach Abzug der Einhebungskosten verbleibenden Vergütung. Die Ansprüche des Herstellers und der ausübenden Künstler können nur von Verwertungsgesellschaften oder durch eine einzige Verwertungsgesellschaft geltend gemacht werden. Für den Anspruch für die Sendung und öffentliche Wiedergabe zugunsten von Menschen mit Seh- oder Lesebehinderungen gilt § 42d Abs. 8.
 (4) Zum privaten Gebrauch und weder für unmittelbare noch mittelbare kommerzielle Zwecke darf jede natürliche Person eine mit Hilfe eines Schallträgers bewirkte Wiedergabe auf einem Schallträger festhalten und von diesem einzelne Vervielfältigungsstücke herstellen. § 42 Abs. 2 und 3 sowie 5 bis 7, § 42a, § 42b Abs. 1 und 3 bis 9 und § 56a gelten entsprechend.
 (5) Das Schutzrecht an Schallträgern erlischt 70 Jahre nach dem Erscheinen des Schallträgers. Ist der Schallträger innerhalb von 50 Jahren nach der Aufnahme nicht erschienen, aber rechtmäßig zur öffentlichen Wiedergabe (§§ 17, 18 und 18a) benutzt worden, so erlischt das Schutzrecht 70 Jahre nach dieser. Ist der Schallträger innerhalb dieser Frist weder erschienen noch rechtmäßig zur öffentlichen Wiedergabe benutzt worden, so erlischt das Schutzrecht 50 Jahre nach der Aufnahme. Die Fristen sind nach § 64 zu berechnen.
-(6) Die §§ 5, 7, 8, 9, 11, 12, 13, § 14 Abs. 2, § 15 Abs. 1, § 16 Abs. 1 und 3, die §§ 16a, 18a, § 23 Abs. 2 und 4, § 24, § 25 Abs. 2, 3 und 5, § 26, § 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, die §§ 41, 41a, 42c, 42e, 42g, 56, 56e, 57 Abs. 3a Z 1 und 4, § 71 Abs. 3 und § 74 Abs. 2 bis 5 gelten entsprechend.
+(6) Die §§ 5, 7, 8, 9, 11, 12, 13, § 14 Abs. 2, § 15 Abs. 1, § 16 Abs. 1 und 3, die §§ 16a, 18a, § 23 Abs. 2 und 4, § 24, § 25 Abs. 2, 3 und 5, § 26, § 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, die §§ 41, 41a, 42c, 42d, 42e, 42g, 56, 56e, 57 Abs. 3a Z 1 und 4, § 71 Abs. 3 und § 74 Abs. 2 bis 5 gelten entsprechend.
 (7) Bietet der Hersteller nach Ablauf von fünfzig Jahren nach dem Beginn des Laufs der Schutzfrist den Schallträger nicht in ausreichender Menge zum Verkauf an (§ 9) oder stellt er ihn nicht der Öffentlichkeit zur Verfügung (§ 18a), so hat die im § 66 Abs. 1 bezeichnete Person das unverzichtbare Recht, den Vertrag, mit dem sie ausschließliche Rechte an der Aufzeichnung ihrer Darbietung dem Hersteller eingeräumt hat, vorzeitig zu lösen. Die Auflösung wird wirksam, wenn der Hersteller nicht innerhalb eines Jahres ab dem Zugang der Auflösungserklärung den Schallträger in ausreichender Menge zum Verkauf anbietet und der Öffentlichkeit zur Verfügung stellt. In den Fällen des § 70 ist das Auflösungsrecht durch den gemeinsamen Vertreter wahrzunehmen. Wird der Vertrag nach diesem Absatz aufgelöst, so erlöschen die Rechte des Herstellers am Schallträger.
 (8) Eine im § 66 Abs. 1 bezeichnete Person, die ihre ausschließlichen Rechte dem Hersteller gegen ein pauschales Entgelt eingeräumt hat, hat einen unverzichtbaren Anspruch auf eine zusätzliche, jährlich vom Hersteller zu zahlende Vergütung für jedes vollständige Jahr ab dem 51. Jahr nach dem Beginn des Laufs der Schutzfrist. Der Hersteller hat für die Vergütung aller betroffenen Personen insgesamt 20% der Einnahmen aus der Vervielfältigung, der Verbreitung und der öffentlichen Zurverfügungstellung des betreffenden Schallträgers bereit zu stellen, die der Hersteller während des Vorjahres erzielt hat. Hersteller, die Schallträger ab dem 51. Jahr nach dem Beginn des Laufs der Schutzfrist vervielfältigen, verbreiten oder öffentlich zur Verfügung stellen, haben dem Berechtigten auf Verlangen richtig und vollständig alle Auskünfte zu geben, die für die Sicherung der Zahlung der Vergütung erforderlich sein können. Der Anspruch kann nur von einer Verwertungsgesellschaft geltend gemacht werden.
 (9) Hat eine im § 66 Abs. 1 bezeichnete Person ihre ausschließlichen Rechte dem Hersteller gegen ein nutzungsabhängiges Entgelt eingeräumt, so darf ein solches Entgelt ab dem 50. Jahr nach dem Beginn des Laufs der Schutzfrist weder durch den Abzug von Vorschüssen noch durch andere vertraglich vereinbarte Abzüge geschmälert werden.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR40173336","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
+<!-- {"label":"§ 76a","id":"NOR40204809","since":"2018-10-12","amended_by":"BGBl. I Nr. 63/2018"} -->
 
 **3. Rundfunksendungen**
 § 76a. (1) Wer Töne oder Bilder durch Rundfunk oder auf eine ähnliche Art sendet (§ 17, Rundfunkunternehmer), hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, die Sendung gleichzeitig über eine andere Sendeanlage zu senden und zu einer öffentlichen Wiedergabe im Sinne des § 18 Abs. 3 an Orten zu benutzen, die der Öffentlichkeit gegen Zahlung eines Eintrittsgeldes zugänglich sind; der Rundfunkunternehmer hat weiter das ausschließliche Recht, die Sendung auf einem Bild- oder Schallträger (insbesondere auch in Form eines Lichtbildes) festzuhalten, diesen zu vervielfältigen, zu verbreiten und zur öffentlichen Zurverfügungstellung zu benutzen. Unter der Vervielfältigung wird auch die Benutzung einer mit Hilfe eines Bild- oder Schallträgers bewirkten Wiedergabe zur Übertragung auf einen anderen verstanden.
 (2) Dem Abs. 1 zuwider vervielfältigte oder verbreitete Bild- oder Schallträger dürfen zu einer Rundfunksendung (§ 17) oder zu einer öffentlichen Wiedergabe nicht benutzt werden.
 (3) Zum privaten Gebrauch und weder für unmittelbare noch mittelbare kommerzielle Zwecke darf jede natürliche Person eine Rundfunksendung auf einem Bild- oder Schallträger festhalten und von diesem einzelne Vervielfältigungsstücke herstellen. § 42 Abs. 2 und 3 sowie 5 bis 7 und § 42a gelten entsprechend.
 (4) Das Schutzrecht an Rundfunksendungen erlischt fünfzig Jahre nach der Sendung. Die Frist ist nach § 64 zu berechnen.
-(5) Die §§ 5, 7, 8, 9, 11, 12 und 13, § 14 Abs. 2, § 15 Abs. 1, § 16 Abs. 1 und 3, §§ 16a und 18a, § 18 Abs. 2, § 23 Abs. 2 und 4, § 24, § 25 Abs. 2, 3 und 5, § 26, § 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, die §§ 41, 41a, 42c, 42e, 42g, 56, 56a und 56e, § 57 Abs. 3a Z 1 und 4, § 71 Abs. 3 und § 74 Abs. 2 bis 5 gelten entsprechend.
+(5) Die §§ 5, 7, 8, 9, 11, 12 und 13, § 14 Abs. 2, § 15 Abs. 1, § 16 Abs. 1 und 3, §§ 16a und 18a, § 18 Abs. 2, § 23 Abs. 2 und 4, § 24, § 25 Abs. 2, 3 und 5, § 26, § 27 Abs. 1, 3, 4 und 5, § 31 Abs. 1, § 32 Abs. 1, § 33 Abs. 2, die §§ 41, 41a, 42c, 42d, 42e, 42g, 56, 56a und 56e, § 57 Abs. 3a Z 1 und 4, § 71 Abs. 3 und § 74 Abs. 2 bis 5 gelten entsprechend.
 
 ## § 76b
 <!-- {"label":"§ 76b","id":"NOR12038423","since":"1996-04-01","amended_by":"BGBl. Nr. 151/1996"} -->
@@ -1152,7 +1170,7 @@ hat, auch wenn ihn kein Verschulden trifft, dem Verletzten, dessen Einwilligung 
 § 90b. Der Inhaber eines auf dieses Gesetz gegründeten Ausschließungsrechts an einem Computerprogramm, der sich technischer Mechanismen zum Schutz dieses Programms bedient, kann auf Unterlassung und Beseitigung des dem Gesetz widerstreitenden Zustands klagen, wenn Mittel in Verkehr gebracht oder zu Erwerbszwecken besessen werden, die allein dazu bestimmt sind, die unerlaubte Beseitigung oder Umgehung dieser technischen Mechanismen zu erleichtern. Die §§ 81, 82 Abs. 2 bis 6, §§ 85, 87 Abs. 1 und 2, § 87a Abs. 1, § 88 Abs. 2, §§ 89 und 90 gelten entsprechend.
 
 ## § 90c
-<!-- {"label":"§ 90c","id":"NOR40041654","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
+<!-- {"label":"§ 90c","id":"NOR40204811","since":"2018-10-12","amended_by":"BGBl. I Nr. 63/2018"} -->
 
 **Schutz technischer Maßnahmen**
 § 90c. (1) Der Inhaber eines auf dieses Gesetz gegründeten Ausschließungsrechts, der sich wirksamer technischer Maßnahmen bedient, um eine Verletzung dieses Rechts zu verhindern oder einzuschränken, kann auf Unterlassung und Beseitigung des dem Gesetz widerstreitenden Zustandes klagen,
@@ -1170,6 +1188,9 @@ hat, auch wenn ihn kein Verschulden trifft, dem Verletzten, dessen Einwilligung 
 - 3. die hauptsächlich entworfen, hergestellt, angepasst oder erbracht werden, um die Umgehung wirksamer technischer Maßnahmen zu ermöglichen oder zu erleichtern.
 (4) Die §§ 81, 82 Abs. 2 bis 6, §§ 85, 87 Abs. 1 und 2, § 87a Abs. 1, § 88 Abs. 2, §§ 89 und 90 gelten entsprechend.
 (5) Die Abs. 1 bis 4 gelten nicht mit Beziehung auf Rechte an Computerprogrammen.
+(6) Soweit sich ein Inhaber eines auf dieses Gesetz gegründeten Ausschließungsrechts technischer Maßnahmen im Sinn des Abs. 1 bedient, ist er verpflichtet, den durch § 42d Abs. 1 bis 9 Begünstigten, soweit sie rechtmäßig Zugang zu dem Werk oder Schutzgegenstand haben, die notwendigen Mittel zur Verfügung zu stellen, dass sie von dieser Bestimmung im erforderlichen Maß Gebrauch machen können.Vereinbarungen zum Ausschluss dieser Verpflichtung sind unwirksam.
+(7) Wer gegen das Gebot nach Abs. 6 verstößt, kann vom Begünstigen darauf in Anspruch genommen werden, die zur Verwirklichung der Befugnis benötigten Mittel zur Verfügung zu stellen.
+(8) Zur Erfüllung der Verpflichtungen aus Abs. 6 angewandte technische Maßnahmen, einschließlich der zur Umsetzung freiwilliger Vereinbarungen angewandten Maßnahmen, genießen Rechtsschutz nach den Abs. 1 bis 4.
 
 ## § 90d
 <!-- {"label":"§ 90d","id":"NOR40041655","since":"2003-07-01","amended_by":"BGBl. I Nr. 32/2003"} -->
