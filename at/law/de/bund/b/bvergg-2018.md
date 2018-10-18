@@ -718,7 +718,7 @@ nicht erreicht.
 (8) Der öffentliche Auftraggeber hat alle wesentlichen Festlegungen und Vorgänge im Vergabeverfahren, den Gegenstand und Wert des vergebenen Auftrages, den Namen des Auftragnehmers sowie, sofern der Dokumentationsaufwand wirtschaftlich vertretbar ist, die Prüfung der Preisangemessenheit zu dokumentieren.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40206749","since":"2018-08-21"} -->
+<!-- {"label":"§ 48","id":"NOR40207187","since":"2018-10-18"} -->
 
 **3. Hauptstück**
 **Bestimmungen für die Durchführung von Vergabeverfahren**
@@ -726,8 +726,8 @@ nicht erreicht.
 **Wege der Informationsübermittlung, Dokumentation**
 **Elektronische Kommunikation**
 § 48. (1) Der öffentliche Auftraggeber kann, sofern in den nachfolgenden Absätzen nicht anderes bestimmt wird, zwischen der elektronischen Kommunikation, der Kommunikation über den Postweg oder über einen anderen geeigneten Weg oder einer Kombination dieser Kommunikationswege wählen. Soweit die Kommunikation zwischen öffentlichem Auftraggeber und Unternehmer in einem Vergabeverfahren nicht elektronisch erfolgt, gilt Abs. 7 für minder bedeutsame Kommunikation.
-(2) Soweit die Kommunikation zwischen öffentlichem Auftraggeber und Unternehmer in einem Vergabeverfahren elektronisch erfolgt oder zu erfolgen hat, gelten die folgenden Absätze.
-(2a) Die Kommunikation zwischen Unternehmer und zentraler Beschaffungsstelle hat im Oberschwellenbereich nach Maßgabe der folgenden Absätze elektronisch zu erfolgen.
+(2) Im Oberschwellenbereich hat die Kommunikation zwischen öffentlichem Auftraggeber und Unternehmer nach Maßgabe der folgenden Absätze elektronisch zu erfolgen. Soweit die Kommunikation zwischen öffentlichem Auftraggeber und Unternehmer in einem Vergabeverfahren elektronisch erfolgt oder zu erfolgen hat, gelten die folgenden Absätze.
+(Anm.: Abs. 2a aufgehoben durch Art. 2 Z 4, BGBl. I Nr. 65/2018)
 (3) Der öffentliche Auftraggeber hat unter Beachtung der folgenden Absätze in der Ausschreibung nähere Festlegungen hinsichtlich der zu beachtenden Anforderungen an die elektronische Kommunikation zu treffen.
 (4) Der Unternehmer hat Informationen elektronisch zu übermitteln. Der öffentliche Auftraggeber kann Informationen elektronisch übermitteln oder elektronisch bereitstellen; der Unternehmer ist von der Bereitstellung unverzüglich zu verständigen. Informationen gelten als übermittelt, sobald die Daten in den elektronischen Verfügungsbereich des Empfängers gelangt sind. Informationen gelten als bereitgestellt, sobald die Daten für den Empfänger abrufbar sind.
 (5) Die für die elektronische Kommunikation zu verwendenden Kommunikationsmittel sowie deren technische Merkmale dürfen keinen diskriminierenden Charakter haben, müssen allgemein verfügbar sowie mit den allgemein verbreiteten Erzeugnissen der Informations und Kommunikationstechnologie kompatibel sein und dürfen den Zugang des Unternehmers zum Vergabeverfahren nicht beschränken.
@@ -1616,11 +1616,17 @@ Die in den Z 3 bis 7 vorgesehenen Angaben können abweichend davon auch in den A
 (8) Während der Angebotsfrist kann der Bieter durch eine zusätzliche Erklärung sein Angebot ändern, ergänzen oder von demselben zurücktreten. Ergibt sich bei der Angebotsänderung oder ergänzung ein neuer Gesamtpreis, ist auch dieser anzugeben. Die Angebotsänderung oder ergänzung ist nach den für Angebote geltenden Vorschriften dem öffentlichen Auftraggeber zu übermitteln und von diesem wie ein Angebot zu behandeln. Der Rücktritt ist dem öffentlichen Auftraggeber bekannt zu geben.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40206827","since":"2018-08-21"} -->
+<!-- {"label":"§ 126","id":"NOR40207190","since":"2018-10-18"} -->
 
 **Form der Angebote**
 § 126. (1) Angebote müssen die in der Ausschreibung vorgeschriebene Form aufweisen.
-(2) Angebote sind elektronisch abzugeben, wenn eine elektronische Auktion durchgeführt wird, ein Angebot unter Verwendung eines elektronischen Kataloges abzugeben ist oder ein Auftrag im Wege eines dynamischen Beschaffungssystems vergeben werden soll. Wenn eine zentrale Beschaffungsstelle einen Auftrag vergibt oder eine Rahmenvereinbarung abschließt, sind elektronische Angebote abzugeben, außer die Kommunikation zwischen zentraler Beschaffungsstelle und Bieter muss ausnahmsweise nicht elektronisch erfolgen. Im Übrigen ist die Abgabe von elektronischen Angeboten nicht zulässig, falls der öffentliche Auftraggeber dies in den Ausschreibungsunterlagen nicht ausdrücklich für zulässig erklärt hat.
+(2) Angebote sind elektronisch abzugeben, wenn
+- 1. ein Vergabeverfahren im Oberschwellenbereich durchgeführt wird oder
+- 2. eine elektronische Auktion durchgeführt wird oder
+- 3. ein Auftrag im Wege eines dynamischen Beschaffungssystems vergeben werden soll oder
+- 4. ein Angebot unter Verwendung eines elektronischen Kataloges abgegeben werden soll oder
+- 5. ein Auftrag oder eine Rahmenvereinbarung von einer zentralen Beschaffungsstelle vergeben bzw. abgeschlossen werden soll.
+Im Falle der Z 1 und 5 gilt dies nicht, sofern die Kommunikation zwischen öffentlichem Auftraggeber und Bieter ausnahmsweise nicht elektronisch erfolgen muss. Im Übrigen ist die Abgabe von elektronischen Angeboten zulässig, falls der öffentliche Auftraggeber dies in den Ausschreibungsunterlagen nicht ausdrücklich für unzulässig erklärt hat.
 (3) Ein Bieter darf nur ein elektronisches Angebot oder ein Angebot in Papierform abgeben.
 (4) Angebote sind vollständig sowie frei von Zahlen- und Rechenfehlern abzugeben.
 (5) Der Bieter hat eigenständige Bestandteile des Angebotes mit dem Namen zu versehen, als zum Angebot gehörend zu kennzeichnen und mit diesem zu übermitteln.
@@ -2760,7 +2766,7 @@ nicht erreicht.
 (2) Sofern dem Sektorenauftraggeber genügend geeignete Unternehmer bekannt sind, ist die Durchführung eines geladenen Wettbewerbes zulässig.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR40206918","since":"2018-08-21"} -->
+<!-- {"label":"§ 217","id":"NOR40207193","since":"2018-10-18"} -->
 
 **3. Hauptstück**
 **Bestimmungen für die Durchführung von Vergabeverfahren**
@@ -2768,8 +2774,8 @@ nicht erreicht.
 **Wege der Informationsübermittlung, Dokumentation**
 **Elektronische Kommunikation**
 § 217. (1) Der Sektorenauftraggeber kann, sofern in den nachfolgenden Absätzen nicht anderes bestimmt wird, zwischen der elektronischen Kommunikation, der Kommunikation über den Postweg oder über einen anderen geeigneten Weg oder einer Kombination dieser Kommunikationswege wählen. Soweit die Kommunikation zwischen Sektorenauftraggeber und Unternehmer in einem Vergabeverfahren nicht elektronisch erfolgt, gilt Abs. 7 für minder bedeutsame Kommunikation.
-(2) Soweit die Kommunikation zwischen Sektorenauftraggeber und Unternehmer in einem Vergabeverfahren elektronisch erfolgt oder zu erfolgen hat, gelten die folgenden Absätze.
-(2a) Die Kommunikation zwischen Unternehmer und zentraler Beschaffungsstelle hat im Oberschwellenbereich nach Maßgabe der folgenden Absätze elektronisch zu erfolgen.
+(2) Im Oberschwellenbereich hat die Kommunikation zwischen Sektorenauftraggeber und Unternehmer nach Maßgabe der folgenden Absätze elektronisch zu erfolgen. Soweit die Kommunikation zwischen Sektorenauftraggeber und Unternehmer in einem Vergabeverfahren elektronisch erfolgt oder zu erfolgen hat, gelten die folgenden Absätze.
+(Anm.: Abs. 2a aufgehoben durch Art. 2 Z 11, BGBl. I Nr. 65/2018)
 (3) Der Sektorenauftraggeber hat unter Beachtung der folgenden Absätze in der Ausschreibung nähere Festlegungen hinsichtlich der zu beachtenden Anforderungen an die elektronische Kommunikation zu treffen.
 (4) Der Unternehmer hat Informationen elektronisch zu übermitteln. Der Sektorenauftraggeber kann Informationen elektronisch übermitteln oder elektronisch bereitstellen; der Unternehmer ist von der Bereitstellung unverzüglich zu verständigen. Informationen gelten als übermittelt, sobald die Daten in den elektronischen Verfügungsbereich des Empfängers gelangt sind. Informationen gelten als bereitgestellt, sobald die Daten für den Empfänger abrufbar sind.
 (5) Die für die elektronische Kommunikation zu verwendenden Kommunikationsmittel sowie deren technische Merkmale dürfen keinen diskriminierenden Charakter haben, müssen allgemein verfügbar sowie mit den allgemein verbreiteten Erzeugnissen der Informations und Kommunikationstechnologie kompatibel sein und dürfen den Zugang des Unternehmers zum Vergabeverfahren nicht beschränken.
@@ -3612,11 +3618,17 @@ Die in den Z 3 bis 7 vorgesehenen Angaben können abweichend davon auch in den A
 (8) Während der Angebotsfrist kann der Bieter durch eine zusätzliche Erklärung sein Angebot ändern, ergänzen oder von demselben zurücktreten. Ergibt sich bei der Angebotsänderung oder ergänzung ein neuer Gesamtpreis, ist auch dieser anzugeben. Die Angebotsänderung oder ergänzung ist nach den für Angebote geltenden Vorschriften dem Sektorenauftraggeber zu übermitteln und von diesem wie ein Angebot zu behandeln. Der Rücktritt ist dem Sektorenauftraggeber bekannt zu geben.
 
 ## § 293
-<!-- {"label":"§ 293","id":"NOR40206994","since":"2018-08-21"} -->
+<!-- {"label":"§ 293","id":"NOR40207196","since":"2018-10-18"} -->
 
 **Form der Angebote**
 § 293. (1) Angebote müssen die in der Ausschreibung vorgeschriebene Form aufweisen.
-(2) Angebote sind elektronisch abzugeben, wenn eine elektronische Auktion durchgeführt wird, ein Angebot unter Verwendung eines elektronischen Kataloges abzugeben ist oder ein Auftrag im Wege eines dynamischen Beschaffungssystems vergeben werden soll. Wenn eine zentrale Beschaffungsstelle einen Auftrag vergibt oder eine Rahmenvereinbarung abschließt, sind elektronische Angebote abzugeben, außer die Kommunikation zwischen zentraler Beschaffungsstelle und Bieter muss ausnahmsweise nicht elektronisch erfolgen. Im Übrigen ist die Abgabe von elektronischen Angeboten nicht zulässig, falls der Sektorenauftraggeber dies in den Ausschreibungsunterlagen nicht ausdrücklich für zulässig erklärt hat.
+(2) Angebote sind elektronisch abzugeben, wenn
+- 1. ein Vergabeverfahren im Oberschwellenbereich durchgeführt wird oder
+- 2. eine elektronische Auktion durchgeführt wird oder
+- 3. ein Auftrag im Wege eines dynamischen Beschaffungssystems vergeben werden soll oder
+- 4. ein Angebot unter Verwendung eines elektronischen Kataloges abgegeben werden soll oder
+- 5. ein Auftrag oder eine Rahmenvereinbarung von einer zentralen Beschaffungsstelle vergeben bzw. abgeschlossen werden soll.
+Im Falle der Z 1 und 5 gilt dies nicht, sofern die Kommunikation zwischen Sektorenauftraggeber und Bieter ausnahmsweise nicht elektronisch erfolgen muss. Im Übrigen ist die Abgabe von elektronischen Angeboten zulässig, falls der Sektorenauftraggeber dies in den Ausschreibungsunterlagen nicht ausdrücklich für unzulässig erklärt hat.
 (3) Ein Bieter darf nur ein elektronisches Angebot oder ein Angebot in Papierform abgeben.
 (4) Angebote sind vollständig sowie frei von Zahlen- und Rechenfehlern abzugeben.
 (5) Der Bieter hat eigenständige Bestandteile des Angebotes mit dem Namen zu versehen, als zum Angebot gehörend zu kennzeichnen und mit diesem zu übermitteln.
