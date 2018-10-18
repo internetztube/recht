@@ -466,7 +466,7 @@ Im Fall der Z 1 hat der Auftraggeber der Kommission auf Verlangen einen Bericht 
 § 29. Ist eine Berichtigung einer Bekanntmachung erforderlich, so ist diese ebenso bekannt zu machen wie die ursprüngliche Bekanntmachung.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40206589","since":"2018-08-21"} -->
+<!-- {"label":"§ 30","id":"NOR40206698","since":"2018-10-18"} -->
 
 **Veröffentlichung und Standardisierung von Meta- bzw. Kerndaten**
 § 30. (1) Der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz kann im Einvernehmen mit dem Bundesminister für Digitalisierung und Wirtschaftsstandort durch Verordnung nähere Festlegungen hinsichtlich der Standardisierung des Kerndatenformates insbesondere in Bezug auf Darstellung, Struktur und Form der Kerndaten gemäß Anhang VII sowie hinsichtlich der Befüllung der Metadatenfelder erlassen.
@@ -503,6 +503,13 @@ Im Fall der Z 1 hat der Auftraggeber der Kommission auf Verlangen einen Bericht 
 § 34. (1) Der Auftraggeber hat nach Durchführung eines Konzessionsvergabeverfahrens dem Amt für Veröffentlichungen jeden vergebenen Konzessionsvertrag gemäß § 31 bekannt zu geben. Die Bekanntgabe ist dem Amt für Veröffentlichungen unter Verwendung des einschlägigen Standardformulars spätestens 48 Tage nach Zuschlagserteilung zu übermitteln.
 (2) Abweichend zu Abs. 1 letzter Satz kann der Auftraggeber die Vergabe von besonderen Dienstleistungskonzessionen gebündelt spätestens 48 Tage nach Ende des jeweiligen Jahresquartals gemäß Abs. 1 bekannt geben.
 
+## § 35
+<!-- {"label":"§ 35","id":"NOR40206594","since":"2018-10-18"} -->
+
+**Bekanntgaben in Österreich**
+§ 35. (1) Der Auftraggeber hat nach Durchführung eines Konzessionsvergabeverfahrens jeden vergebenen Konzessionsvertrag bekannt zu geben, indem er die Metadaten der Kerndaten von Konzessionsvergabeverfahren https://www.data.gv.at/ bereitstellt und darin auf die Informationen gemäß dem 2. Abschnitt des Anhanges VII (Kerndaten für Bekanntgaben) verweist. Der Auftraggeber hat die Metadaten der Kerndaten von Konzessionsvergabeverfahren für mindestens 5 Jahre bereitzustellen und die Kerndaten für Bekanntgaben in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig für mindestens 5 Jahre zur Verfügung zu stellen. Die Bekanntgabe hat spätestens 48 Tage nach Zuschlagserteilung zu erfolgen.
+(2) Abweichend zu Abs. 1 letzter Satz kann der Auftraggeber die Vergabe von besonderen Dienstleistungskonzessionen gleichzeitig spätestens 48 Tage nach Ende des jeweiligen Jahresquartals gemäß Abs. 1 bekannt geben.
+
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40206595","since":"2018-08-21"} -->
 
@@ -513,6 +520,13 @@ Im Fall der Z 1 hat der Auftraggeber der Kommission auf Verlangen einen Bericht 
 (2) Die Verfügbarkeit der Inhalte von Bekanntmachungen gemäß Abs. 1 muss zumindest bis zum Ablauf der Angebotsfrist gewährleistet sein.
 (3) Der Auftraggeber kann Bekanntmachungen zusätzlich gemäß § 33 Abs. 3 bekannt machen.
 (4) Sofern der Auftraggeber der Ansicht ist, dass die Durchführung eines Konzessionsvergabeverfahrens ohne vorherige Bekanntmachung im Unterschwellenbereich zulässig ist, kann der Auftraggeber die Entscheidung, welchem Bieter der Zuschlag erteilt werden soll, bekanntmachen.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40206596","since":"2018-10-18"} -->
+
+**Bekanntgaben in Österreich**
+§ 37. (1) Ein Auftraggeber im Vollziehungsbereich des Bundes hat nach Durchführung eines Konzessionsvergabeverfahrens, dessen Wert mindestens 50 000 Euro beträgt, jeden vergebenen Konzessionsvertrag bekannt zu geben, indem er die Metadaten der Kerndaten von Konzessionsvergabeverfahren https://www.data.gv.at/ bereitstellt und darin auf die Kerndaten für Bekanntgaben verweist. Der Auftraggeber hat die Metadaten der Kerndaten von Konzessionsvergabeverfahren für mindestens 5 Jahre bereitzustellen und die Kerndaten für Bekanntgaben in einem offenen und maschinenlesbaren standardisierten Format unter einer freien Lizenz vollständig für mindestens 5 Jahre zur Verfügung zu stellen. Die Bekanntgabe hat spätestens 48 Tage nach Zuschlagserteilung zu erfolgen.
+(2) Abweichend zu Abs. 1 letzter Satz kann der Auftraggeber die Vergabe von besonderen Dienstleistungskonzessionen gleichzeitig spätestens 48 Tage nach Ende des jeweiligen Jahresquartals gemäß Abs. 1 bekannt geben.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40206597","since":"2018-08-21"} -->
@@ -1304,6 +1318,19 @@ Sofern es sich um Konzessionsverträge handelt, die von einem Auftraggeber, der 
 - 1. der Konzessionär zum Zeitpunkt der Zuschlagserteilung gemäß § 44 Abs. 1 Z 1 vom Konzessionsverfahren auszuschließen gewesen wäre oder
 - 2. der Konzessionsvertrag aufgrund einer schweren Verletzung der Verpflichtungen gemäß dem AEUV, der Verordnung (EG) Nr. 1370/2007 oder der Richtlinie 2014/23/EU, die der Gerichtshof der Europäischen Union in einem Verfahren nach Art. 258 AEUV festgestellt hat, nicht an den Konzessionär hätte vergeben werden dürfen.
 
+## § 110
+<!-- {"label":"§ 110","id":"NOR40206669","since":"2018-10-18"} -->
+
+**Meldepflichten bei Baukonzessionen**
+§ 110. (1) Unmittelbar nach Erteilung des Zuschlages einer Baukonzession, deren Wert 1 Million Euro übersteigt, hat der Auftraggeber elektronisch mittels Webanwendung folgende Daten in die Baustellendatenbank (§ 31a des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes – BUAG, BGBl. Nr. 414/1972) der Bauarbeiter-Urlaubs- und Abfertigungskasse einzutragen:
+- 1. Name und Anschrift des Konzessionärs,
+- 2. Wert der Konzession, Kurzbeschreibung des Gegenstandes der Konzession, Ausführungsort und voraussichtlicher Ausführungsbeginn sowie voraussichtliche Ausführungsdauer der Bauleistung und
+- 3. sofern für eine bestimmte Bauleistung nur ein Subunternehmer im Angebot angegeben wurde, folgende Daten hinsichtlich dieser Bauleistung: Name und Anschrift des bei der Ausführung der Bauleistung eingesetzten Subunternehmers sowie Kurzbeschreibung des Gegenstandes der Bauleistung.
+(2) Auftraggeber haben überdies elektronisch mittels Webanwendung folgende Daten in die Baustellendatenbank der Bauarbeiter-Urlaubs- und Abfertigungskasse einzutragen:
+- 1. sofern für einen bestimmten Bauleistungsteil mehrere Subunternehmer im Angebot angegeben wurden, vor Beginn der Leistungserbringung: Kennzahl des Auftrages, Name und Anschrift des bei der Ausführung der Bauleistung tatsächlich eingesetzten Subunternehmers sowie Kurzbeschreibung des Gegenstandes der Bauleistung;
+- 2. unmittelbar nach Erteilung der Zustimmung des Auftraggebers zum Einsatz eines nicht im Angebot des Konzessionärs bekannt gegebenen Subunternehmers: Kennzahl des Auftrages, Name und Anschrift des bei der Ausführung der Bauleistung tatsächlich eingesetzten Subunternehmers sowie Kurzbeschreibung des Gegenstandes der Bauleistung;
+- 3. sonstige allfällige Berichtigungen oder Ergänzungen.
+
 ## § 112
 <!-- {"label":"§ 112","id":"NOR40206671","since":"2018-08-21"} -->
 
@@ -2053,7 +2080,7 @@ Sektorentätigkeiten sind Tätigkeiten zur Nutzung eines geographisch abgegrenzt
 - Format und Verfahren für die elektronische Übermittlung von Bekanntmachungen sind unter der Internetadresse „http://simap.europa.eu“ abrufbar.
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40206689","since":"2018-08-21"} -->
+<!-- {"label":"Anl. 7","id":"NOR40206699","since":"2018-10-18"} -->
 
 **Anhang VII**
 **Kerndaten**
