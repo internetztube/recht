@@ -69,7 +69,7 @@ wobei ausschließlich Studierende der Erstausbildungen zu zählen sind.
 § 6. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40192160","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
+<!-- {"label":"§ 7","id":"NOR40208631","since":"2018-10-19","amended_by":"BGBl. II Nr. 268/2018"} -->
 
 § 7. (1) Diese Verordnung tritt am 1. September 2001 in Kraft.
 (2) Die Promulgationsklausel sowie § 5 Z 1 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 24/2003 treten mit 1. Februar 2003 in Kraft.
@@ -81,3 +81,4 @@ wobei ausschließlich Studierende der Erstausbildungen zu zählen sind.
 - 1. ab dem Schuljahr 2010/2011 auf jene Schulen, für die die Änderungen des Schulunterrichtsgesetzes für Berufstätige, BGBl. I Nr. 33/1997, durch das Bundesgesetz BGBl. I Nr. 53/2010 gemäß Verordnung der Bundesministerin für Unterricht, Kunst und Kultur ab dem Schuljahr 2010/2011 Anwendung finden,
 - 2. ab dem Schuljahr 2011/2012 auf die übrigen Schulen.
 (6) §1 Abs. 1, § 4 und § 6a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(7) Die §§ 1, 4 und 6 treten mit Ablauf des 31. August 2018 außer Kraft. Die §§ 1, 2, 3, 4, 5 und 6 in der Fassung der Verordnung BGBl. II Nr. 268/2018 treten mit 1. September 2018 in Kraft.
