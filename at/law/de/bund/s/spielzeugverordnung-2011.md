@@ -197,18 +197,18 @@ vorzulegen. Weiters sind die Unabhängigkeit, Unparteilichkeit, der Ausschluss j
 § 15. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40190249","since":"2017-01-12","amended_by":"BGBl. II Nr. 13/2017"} -->
+<!-- {"label":"§ 16","id":"NOR40208789","since":"2018-10-25","amended_by":"BGBl. II Nr. 272/2018"} -->
 
 **Inkrafttreten und Übergangsbestimmung**
 § 16. (1) Diese Verordnung tritt mit 20. Juli 2011 in Kraft. Mit dem Inkrafttreten dieser Verordnung tritt die Spielzeugverordnung, BGBl. Nr. 823/1994, geändert durch BGBl. II Nr. 245/2003, außer Kraft.
-(2) Spielzeug, das hinsichtlich der Stoffe Formamid und 1,2-Benzisothiazol-3(2H)-on nicht Anlage 2 Anhang C dieser Verordnung, sondern den bisher geltenden Bestimmungen entspricht, darf noch bis 24. Mai 2017 in Verkehr gebracht und belassen werden. Spielzeug, das hinsichtlich der Stoffe mit den CAS-Nummern 55965-84-9, 26172-55-4 und 2682-20-4 nicht Anlage 2 Anhang C dieser Verordnung, sondern den bisher geltenden Bestimmungen entspricht, darf noch bis 24. November 2017 in Verkehr gebracht und belassen werden.
+(2) Spielzeug, das hinsichtlich Blei nicht der Anlage 2 Teil III Z 12 dieser Verordnung, sondern den bisher geltenden Bestimmungen entspricht, darf noch bis 28. Oktober 2018 in Verkehr gebracht und belassen werden. Spielzeug, das hinsichtlich Phenol nicht der Anlage 2 Anhang C dieser Verordnung, sondern den bisher geltenden Bestimmungen entspricht, darf noch bis 4. November 2018 in Verkehr gebracht und belassen werden. Spielzeug, das hinsichtlich Bisphenol A nicht der Anlage 2 Anhang C dieser Verordnung, sondern den bisher geltenden Bestimmungen entspricht, darf noch bis 26. November 2018 in Verkehr gebracht und belassen werden.
 (3) Spielzeug, das mit Ausnahme der Anforderungen in Anlage 2 Teil III sämtliche Anforderungen dieser Verordnung erfüllt, sofern dieses Spielzeug die Anforderungen in Anlage 2 Teil II Z 3 der Spielzeugverordnung, BGBl. Nr. 823/1994 erfüllt, darf bis zum Abbau der Bestände in Verkehr belassen werden, sofern es vor dem 20. Juli 2013 erstmalig in Verkehr gebracht wurde.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40190250","since":"2017-01-12","amended_by":"BGBl. II Nr. 13/2017"} -->
+<!-- {"label":"§ 17","id":"NOR40208790","since":"2018-10-25","amended_by":"BGBl. II Nr. 272/2018"} -->
 
 **Umsetzungshinweis**
-§ 17. Durch diese Verordnung wird die Richtlinie 2009/48/EG über die Sicherheit von Spielzeug, ABl. Nr. L 170 vom 30. Juni 2009, zuletzt geändert durch die Richtlinie (EU) 2015/2117, ABl. Nr. L 306 vom 24. November 2015, in österreichisches Recht umgesetzt.
+§ 17. Durch diese Verordnung wird die Richtlinie 2009/48/EG über die Sicherheit von Spielzeug, ABl. Nr. L 170 vom 30. Juni 2009 in der Fassung der Richtlinien (EU) 2017/738, ABl. Nr. L 110 vom 27.4.2017, S. 6, 2017/774, ABl. Nr. L 115 vom 4.5.2017, S. 47 und 2017/898, ABl. Nr. L 138 vom 25.5.2017, S. 128, in österreichisches Recht umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40172517","since":"2015-07-10","amended_by":"BGBl. II Nr. 195/2015"} -->
@@ -241,7 +241,7 @@ vorzulegen. Weiters sind die Unabhängigkeit, Unparteilichkeit, der Ausschluss j
 - 19. Mode-Accessoires für Kinder, die nicht für den Gebrauch beim Spielen gedacht sind.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40190251","since":"2017-01-12","amended_by":"BGBl. II Nr. 13/2017"} -->
+<!-- {"label":"Anl. 2","id":"NOR40208791","since":"2018-10-25","amended_by":"BGBl. II Nr. 272/2018"} -->
 
 **Anlage 2**
 **Besondere Sicherheitsanforderungen**
@@ -385,7 +385,7 @@ Ferner müssen die Bezeichnungen der folgenden allergenen Duftstoffe auf dem Spi
 | Chrom (VI) | 0,02 | 0,005 | 0,2 |
 | Cobalt | 10,5 | 2,6 | 130 |
 | Kupfer | 622,5 | 156 | 7 700 |
-| Blei | 13,5 | 3,4 | 160 |
+| Blei | 2,0 | 0,5 | 23 |
 | Mangan | 1 200 | 300 | 15 000 |
 | Quecksilber | 7,5 | 1,9 | 94 |
 | Nickel | 75 | 18,8 | 930 |
@@ -460,12 +460,13 @@ Ab dem 1. Juni 2015 gilt Artikel 46 Absatz 3 der Richtlinie 2009/48/EG für Gemi
 | TCEP | 115-96-8 | 5 mg/kg (Gehaltsgrenzwert) |
 | TCPP | 13674-84-5 | 5 mg/kg (Gehaltsgrenzwert) |
 | TDCP | 13674-87-8 | 5 mg/kg (Gehaltsgrenzwert) |
-| Bisphenol A | 80-05-7 | 0,1 mg/l (Migrationsgrenzwert) entsprechend den Verfahren nach EN 71-10:2005 und EN 71-11:2005 |
+| Bisphenol A | 80-05-7 | 0,04 mg/l (Migrationsgrenzwert) entsprechend den Verfahren nach EN 71-10:2005 und EN 71-11:2005 |
 | Formamid | 75-12-7 | 20 μg/m3 (Emissionsgrenzwert) nach höchstens 28 Tagen ab Beginn der Emissionsprüfungen bei Spielzeugmaterialien aus Schaumstoff, die mehr als 200 mg/kg (Schwellenwert, der sich auf den Gehalt bezieht) enthalten. |
 | 1,2-Benzisothiazol-3(2H)-on | 2634-33-5 | 5 mg/kg (Gehaltsgrenzwert) in wässrigem Spielzeugmaterial, entsprechend den Verfahren nach EN 71-10:2005 und EN 71-11:2005 |
 | Reaktionsmasse aus: 5-Chlor-2-methyl-4-isothiazolin-3-on [EG-Nr. 247-500-7] und 2-Methyl-2H-isothiazol-3-on [EG-Nr. 220-239-6] (3:1) | 55965-84-9 | 1 mg/kg (Gehaltsgrenzwert) in wässrigem Spielzeugmaterial |
 | 5-Chlor-2-methylisothiazolin-3(2H)-on | 26172-55-4 | 0,75 mg/kg (Gehaltsgrenzwert) in wässrigem Spielzeugmaterial |
 | 2-Methylisothiazolin-3(2H)-on | 2682-20-4 | 0,25 mg/kg (Gehaltsgrenzwert) in wässrigem Spielzeugmaterial |
+| Phenol | 108-95-2 | 5 mg/l (Migrationsgrenzwert) in polymeren Materialien entsprechend den Verfahren nach EN 71-10:2005 und EN 71-11:2005 10 mg/kg (Gehaltsgrenzwert) als Konservierungsmittel entsprechend den Verfahren nach EN 71-10:2005 und EN 71-11:2005 |
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40129607","since":"2011-07-20"} -->
