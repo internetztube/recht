@@ -381,7 +381,7 @@ language_status: "official"
 (2) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen ist, die mit dem Inkrafttreten dieses Bundesgesetzes aufgehoben oder geändert werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40181429","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40208416","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 32. (1) § 10 Abs. 2 und § 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2000 treten mit 1. Jänner 2002 in Kraft.
@@ -396,6 +396,7 @@ language_status: "official"
 (10) § 4 Abs. 3 und § 7 Abs. 1 in der Fassung des Aktienrechts-Änderungsgesetzes 2009, BGBl. I Nr. 71/2009, treten mit 1. August 2009 in Kraft.
 (11) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015 tritt mit 20. Juli 2015 in Kraft und ist erstmalig auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. Auf Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, ist § 1 Abs. 2 in der Fassung vor dem Bundesgesetzes BGBl. I Nr. 22/2015 weiterhin anzuwenden.
 (12) § 2 Abs. 3, § 3 Abs. 3 und § 9 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 treten mit 17. Juni 2016 in Kraft.
+(13) § 19a und § 26 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2018 treten mit 1. Jänner 2019 in Kraft.
 
 ## Art. 5 § 1
 <!-- {"label":"Art. 5 § 1","id":"NOR40065528","since":"2005-07-05","amended_by":"BGBl. I Nr. 59/2005"} -->
@@ -484,10 +485,10 @@ language_status: "official"
 - 4. das Bundesgesetz, womit die Genossenschaftsnovelle 1934 ergänzt wird, BGBl. Nr. 386/1936.
 
 ## Art. 5 § 13
-<!-- {"label":"Art. 5 § 13","id":"NOR40065529","since":"2006-01-01","amended_by":"BGBl. I Nr. 59/2005"} -->
+<!-- {"label":"Art. 5 § 13","id":"NOR40208417","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
 
 **Vollziehung**
-§ 13. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des Artikels I §§ 1 bis 12 sowie 21 und §§ 24 bis 30 und der Artikel II und III der Bundesminister für Justiz, hinsichtlich des Artikels I §§ 13 bis 18 der Bundesminister für Wirtschaft und Arbeit, hinsichtlich des Artikels I §§ 19, 20, 22 und 23 der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der Artikel IV sowie V § 11 Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+§ 13. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des Artikels I §§ 1 bis 12 sowie 21 und §§ 24 bis 30 und der Artikel II und III der Bundesminister für Justiz, hinsichtlich des Artikels I §§ 13 bis 18a der Bundesminister für Wirtschaft und Arbeit, hinsichtlich des Artikels I §§ 19, 19a, 20, 22 und 23 der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der Artikel IV sowie V § 11 Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## Art. 11 § 1
 <!-- {"label":"Art. 11 § 1","id":"NOR40098250","since":"2008-05-08"} -->
