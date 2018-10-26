@@ -23,9 +23,9 @@ language_status: "official"
 (3) Soweit in diesem Bundesgesetz auf einen „Mitgliedstaat“ verwiesen wird, sind darunter die Mitgliedstaaten der Europäischen Union und die Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum zu verstehen. Veranlassung der Bekanntmachung der Europäischen Genossenschaft (SCE) im Amtsblatt der EG
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40078698","since":"2006-08-18"} -->
+<!-- {"label":"§ 2","id":"NOR40208423","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
 
-§ 2. Das Gericht hat die nach Art. 13 der Verordnung zu veröffentlichenden Angaben binnen eines Monats nach der Bekanntmachung in der Ediktsdatei (§ 10 Abs. 1 des Handelsgesetzbuches, dRGBl. S. 219/1897) dem Amt für amtliche Veröffentlichungen der Europäischen Gemeinschaften mitzuteilen. Erwerb der Mitgliedschaft
+§ 2. Das Gericht hat die nach Art. 13 der Verordnung zu veröffentlichenden Angaben binnen eines Monats nach der Bekanntmachung in der Ediktsdatei (§ 10 Abs. 1 des Unternehmensgesetzbuchs, dRGBl. S. 219/1897) dem Amt für amtliche Veröffentlichungen der Europäischen Gemeinschaften mitzuteilen. Erwerb der Mitgliedschaft
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40078699","since":"2006-08-18"} -->
@@ -88,12 +88,12 @@ language_status: "official"
 (5) Sobald die Verlegung des Sitzes in das neue Register eingetragen ist, hat der Vorstand unter Anschluss der Mitteilung des Registers des neuen Sitzes die Eintragung der Durchführung der Sitzverlegung und der Löschung der Europäischen Genossenschaft (SCE) zum Firmenbuch anzumelden. Ist diese Mitteilung nicht in deutscher Sprache verfasst, so ist eine beglaubigte Übersetzung in die deutsche Sprache beizufügen. Die Durchführung der Sitzverlegung und Löschung der Europäischen Genossenschaft (SCE) im Firmenbuch kann erst nach Eingang der Meldung des Registers des neuen Sitzes über die neue Eintragung der SCE (Art. 7 Abs. 11 der Verordnung) eingetragen werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40078706","since":"2006-08-18"} -->
+<!-- {"label":"§ 10","id":"NOR40208424","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
 
 **Anmeldung der Verlegung des Sitzes aus einem anderen Mitgliedstaat nach Österreich**
 § 10. (1) Sämtliche Mitglieder des Vorstands haben die Verlegung des Sitzes der Europäischen Genossenschaft (SCE) nach Österreich zur Eintragung in das Firmenbuch anzumelden.
 (2) Die Mitglieder des Vorstands haben ihre Namensunterschrift zur Aufbewahrung beim Gericht zu zeichnen.
-(3) Bei der Anmeldung ist das Bestehen der Europäischen Genossenschaft (SCE) als solche nachzuweisen. In die Anmeldung sind die in das Firmenbuch gemäß §§ 3, 5b und 6 FBG einzutragenden Tatsachen aufzunehmen.
+(3) Bei der Anmeldung ist das Bestehen der Europäischen Genossenschaft (SCE) als solche nachzuweisen. In die Anmeldung sind die in das Firmenbuch gemäß §§ 3, 5a und 6 FBG einzutragenden Tatsachen aufzunehmen.
 (4) Der Anmeldung sind in Urschrift, Ausfertigung oder beglaubigter Abschrift und, sofern die Dokumente nicht in deutscher Sprache erstellt sind, unter Anschluss von beglaubigten Übersetzungen in die deutsche Sprache beizufügen:
 - 1. die Satzung in der geltenden und in der zur Eintragung vorgesehenen Fassung; die zur Eintragung vorgesehene Fassung der Satzung muss mit der Beurkundung eines Notars versehen sein, dass die geänderten Bestimmungen der Satzung mit dem Beschluss über die Satzungsänderung und die unveränderten Bestimmungen mit dem Wortlaut der Satzung in der geltenden Fassung übereinstimmen;
 - 2. der Verlegungsplan (Art. 7 Abs. 2 der Verordnung);
@@ -107,7 +107,7 @@ language_status: "official"
 (5) Weiters haben sämtliche Mitglieder des Vorstands dem Gericht gegenüber zu erklären, dass gegen die Europäische Genossenschaft (SCE) weder ein Verfahren wegen Auflösung, Liquidation, Zahlungsunfähigkeit oder vorläufiger Zahlungseinstellung, noch ein ähnliches Verfahren anhängig ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40078707","since":"2006-08-18"} -->
+<!-- {"label":"§ 11","id":"NOR40208425","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
 
 **3. Hauptstück**
 **Gründung einer Europäischen Genossenschaft (SCE)**
@@ -115,7 +115,7 @@ language_status: "official"
 **Gründung einer Europäischen Genossenschaft (SCE) durch Verschmelzung**
 **Prüfung der Verschmelzung**
 § 11. (1) Der Verschmelzungsprüfer (Art. 26 Abs. 1 der Verordnung) wird für jede der beteiligten Genossenschaften vom Aufsichtsrat oder, wenn kein Aufsichtsrat besteht, von der Generalversammlung bestellt.
-(2) Die Prüfung durch einen gemeinsamen Prüfer für alle beteiligten Genossenschaften (Art. 26 Abs. 2 der Verordnung) ist zulässig, wenn dieser Prüfer auf gemeinsamen Antrag der Leitungs- oder Verwaltungsorgane durch das Gericht, in dessen Sprengel eine der beteiligten Genossenschaften ihren Sitz hat, bestellt wird. In diesem Fall gilt § 270 Abs. 5 HGB sinngemäß.
+(2) Die Prüfung durch einen gemeinsamen Prüfer für alle beteiligten Genossenschaften (Art. 26 Abs. 2 der Verordnung) ist zulässig, wenn dieser Prüfer auf gemeinsamen Antrag der Leitungs- oder Verwaltungsorgane durch das Gericht, in dessen Sprengel eine der beteiligten Genossenschaften ihren Sitz hat, bestellt wird. In diesem Fall gilt § 270 Abs. 5 UGB sinngemäß.
 (3) Die beabsichtigte Verschmelzung ist für jede beteiligte Genossenschaft mit Sitz im Inland durch einen gemäß §§ 2 und 3 des Genossenschaftsrevisionsgesetzes 1997, BGBl. I Nr. 127/1999, zu bestellenden Revisor daraufhin zu prüfen, ob sie mit den Belangen der Mitglieder und den Belangen der Gläubiger der Genossenschaft vereinbar ist. Der Revisor hat über das Ergebnis seiner Prüfung schriftlich zu berichten. Der Bericht ist in der Generalversammlung zu verlesen. Der Revisor ist berechtigt, an der Generalversammlung beratend teilzunehmen.
 
 ## § 12
