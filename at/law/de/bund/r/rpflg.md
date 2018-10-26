@@ -242,7 +242,7 @@ language_status: "official"
 (2) Der Wirkungskreis in Schiffsregistersachen umfaßt die Geschäfte des Seeschiffahrts-, Binnenschiffahrts- und Schiffbauregisters.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40187860","since":"2018-01-01","amended_by":"BGBl. I Nr. 98/2016"} -->
+<!-- {"label":"§ 22","id":"NOR40208431","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
 
 **Wirkungskreis in Sachen des Firmenbuchs**
 § 22. (1) Der Wirkungskreis in Sachen des Firmenbuchs umfaßt alle mit seiner Führung zusammenhängenden Geschäfte, einschließlich der Verfahren nach § 280a UGB, wenn der Rechtsträger seinen Sitz in einem EU-Mitgliedstaat hat.
@@ -263,7 +263,7 @@ language_status: "official"
   - a) Verschmelzungen und Vermögensübertragungen nach dem neunten und zehnten Teil des AktG, nach § 96 GmbHG, nach dem Genossenschaftsverschmelzungsgesetz, nach § 60 und § 66 des Versicherungsaufsichtsgesetzes 2016 (VAG 2016), BGBl. I Nr. 34/2015, nach § 27c SpG und nach dem EU-VerschG,
   - b) Umwandlungen nach dem elften Teil des AktG, nach dem Bundesgesetz über die Umwandlung von Handelsgesellschaften, nach § 61 und § 66 VAG 2016 und nach § 27a SpG,
   - c) Vorgänge, durch die ein Betrieb oder Teilbetrieb übertragen wird (§ 3 Abs. 1 Z 15 FBG),
-  - d) Angelegenheiten nach dem SpaltG;
+  - d) Angelegenheiten nach dem SpaltG und nach dem GenSpaltG;
 - 5. Angelegenheiten nach dem EWIVG;
 - 6. Angelegenheiten nach dem SEG und dem SCEG, ausgenommen Beschlüsse über Eintragungen nach § 3 Abs. 1 Z 8, 9, 12, 13 und 14 sowie § 5a Z 3 FBG;
 - 7. Angelegenheiten nach dem GesAusG.
