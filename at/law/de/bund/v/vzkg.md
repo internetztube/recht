@@ -81,12 +81,6 @@ language_status: "official"
 § 4. Soweit in Vereinbarungen zum Nachteil des Verbrauchers von den Bestimmungen dieses Bundesgesetzes abgewichen wird, sind sie unwirksam.
 (2) Eine Vereinbarung, nach welcher der Verbraucher ein Entgelt für einzelne Bargeldabhebungen von seinem Zahlungskonto an Geldautomaten mit einer vom kontoführenden Zahlungsdienstleister zum Zahlungskonto ausgegebenen Zahlungskarte zu zahlen hat, ist unwirksam, es sei denn der Zahlungsdienstleister beweist, dass die Vertragsbestimmung mit dem Verbraucher im Einzelnen ausgehandelt worden ist.
 
-## § 4a
-<!-- {"label":"§ 4a","id":"NOR40198295","since":"2018-01-13"} -->
-
-**Entgeltansprüche unabhängiger Betreiber von Geldautomaten**
-§ 4a. Der Zahlungsdienstleister hat den Verbraucher von der Zahlung von Entgelten zu befreien, die ein Dienstleister gemäß § 2 Abs. 3 Z 15 ZaDiG vom Verbraucher für Bargeldabhebungen mit der zum Zahlungskonto des Verbrauchers ausgegebenen Zahlungskarte beansprucht.
-
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40181581","since":"2016-09-18"} -->
 
