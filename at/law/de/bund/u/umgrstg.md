@@ -476,13 +476,13 @@ Dies gilt sinngemäß für nicht zum Betriebsvermögen gehörende Grundstücke, 
 (3) Werden auf Grund einer Realteilung nach § 27 Erwerbsvorgänge nach § 1 des Grunderwerbsteuergesetzes 1987 verwirklicht, so ist die Grunderwerbsteuer gemäß § 4 in Verbindung mit § 7 des Grunderwerbsteuergesetzes 1987 zu berechnen, sofern diese Grundstücke nicht innerhalb der letzten drei Jahre Gegenstand eines nach diesem Bundesgesetz begünstigten Erwerbsvorganges waren.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40043797","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 32","id":"NOR40208438","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
 
 **Artikel VI**
 **Spaltung**
 **Anwendungsbereich**
 § 32. (1) Spaltungen im Sinne dieses Bundesgesetzes sind
-- 1. Auf- und Abspaltungen zur Neugründung oder zur Aufnahme auf Grund des Bundesgesetzes über die Spaltung von Kapitalgesellschaften, BGBl. Nr. 304/1996, und
+- 1. Auf- und Abspaltungen zur Neugründung oder zur Aufnahme auf Grund des Bundesgesetzes über die Spaltung von Kapitalgesellschaften, BGBl. Nr. 304/1996, oder auf Grund des Bundesgesetzes über die Spaltung von Genossenschaften (GenSpaltG), BGBl. I Nr. 69/2018, und
 - 2. Spaltungen ausländischer Körperschaften im Ausland auf Grund vergleichbarer Vorschriften,
 wenn nur Vermögen im Sinne der Abs. 2 und/oder 3 auf die neuen oder übernehmenden Körperschaften tatsächlich übertragen wird und soweit das Besteuerungsrecht der Republik Österreich hinsichtlich der stillen Reserven einschließlich eines allfälligen Firmenwertes beim Rechtsnachfolger nicht eingeschränkt wird.
 (2) Zum Vermögen zählen Betriebe, Teilbetriebe, Mitunternehmeranteile und Kapitalanteile im Sinne des § 12 Abs. 2.
@@ -509,13 +509,13 @@ in der Zeit zwischen dem Spaltungsstichtag und dem Tag des Spaltungsbeschlusses.
 (7) Bei einer Abspaltung bleiben Buchverluste oder Buchgewinne bei der Gewinnermittlung außer Ansatz. § 20 Abs. 4 Z 1 ist anzuwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40072180","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 34","id":"NOR40208439","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
 
 **Neue oder übernehmende Körperschaften**
 § 34. (1) Die neue oder übernehmende Körperschaft hat die zum Spaltungsstichtag steuerlich maßgebenden Buchwerte im Sinne des § 33 fortzuführen. § 33 Abs. 3 gilt für die neue oder übernehmende Körperschaft mit dem Beginn des auf den Spaltungsstichtag folgenden Tages. § 18 Abs. 3 ist anzuwenden.
 (2) Für übernehmende Körperschaften gilt folgendes:
 - 1. Buchgewinne und Buchverluste bleiben bei der Gewinnermittlung außer Ansatz.
-- 2. Besitzt die übernehmende Körperschaft Anteile an der abspaltenden Körperschaft, ist Z 1 mit der Maßgabe anzuwenden, daß bei der Ermittlung des Buchgewinnes oder Buchverlustes der steuerlich maßgebende Buchwert der Anteile an der abspaltenden Körperschaft in dem Verhältnis zu vermindern ist, in dem sich der Wert der abspaltenden Körperschaft durch die Abspaltung vermindert hat.
+- 2. Besitzt die übernehmende Körperschaft Anteile an der abspaltenden Körperschaft, ist Z 1 mit der Maßgabe anzuwenden, daß bei der Ermittlung des Buchgewinnes oder Buchverlustes der steuerlich maßgebende Buchwert der Anteile an der abspaltenden Körperschaft in dem Verhältnis zu vermindern ist, in dem sich der Wert der abspaltenden Körperschaft durch die Abspaltung vermindert hat. Bei Nominalwertspaltungen im Sinne des § 2 Abs. 2 GenSpaltG ist für die Verminderung des Wertes der Anteile an der spaltenden Genossenschaft das gemäß § 2 Abs. 2 GenSpaltG festgelegte Umtauschverhältnis maßgeblich, wenn die übernehmende Körperschaft eine Genossenschaft ist.
 - 3. Unabhängig vom Vorliegen eines Buchgewinnes oder verlustes sind Veränderungen des Betriebsvermögens, die aus der Vereinigung von Aktiven und Passiven (Confusio) stammen, in dem dem Spaltungsstichtag folgenden Wirtschaftsjahr zu berücksichtigen.
 (3) Für internationale Schachtelbeteiligungen im Sinne des § 10 Abs. 2 des Körperschaftsteuergesetzes 1988 gilt folgendes:
 - 1. Entsteht durch die Spaltung bei der übernehmenden Körperschaft eine internationale Schachtelbeteiligung oder wird ihr Ausmaß erweitert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten auf den Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten § 10 Abs. 3 erster Satz des Körperschaftsteuergesetzes 1988 nicht anzuwenden.
@@ -528,16 +528,17 @@ in der Zeit zwischen dem Spaltungsstichtag und dem Tag des Spaltungsbeschlusses.
 § 35. § 8 Abs. 4 Z 2 des Körperschaftsteuergesetzes 1988 ist nach Maßgabe des § 21 anzuwenden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40178818","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 36","id":"NOR40208440","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
 
 **Behandlung der Anteilsinhaber bei einer verhältniswahrenden Spaltung**
 § 36. (1) Bei den Anteilsinhabern der spaltenden Körperschaft und im Falle der Spaltung zur Aufnahme auch bei den Anteilsinhabern übernehmender Körperschaften gilt der dem Spaltungsplan oder Spaltungs- und Übernahmevertrag entsprechende Austausch von Anteilen nicht als Tausch. Die Anteile an den neuen oder übernehmenden Körperschaften gelten mit Beginn des dem Spaltungsstichtag folgenden Tages als erworben. Für neue Anteile sind die Anschaffungszeitpunkte der alten Anteile maßgeblich.
 (2) Für Spaltungen zur Neugründung gilt folgendes:
-- 1. Bei einer Aufspaltung haben die Anteilsinhaber den Buchwert oder die Anschaffungskosten der Anteile an der spaltenden Körperschaft, abzüglich erhaltener Zuzahlungen der beteiligten Körperschaften (§ 2 Abs. 1 Z 3 SpaltG) fortzuführen und den gewährten Anteilen entsprechend den Wertverhältnissen zuzuordnen.
+- 1. Bei einer Aufspaltung haben die Anteilsinhaber den Buchwert oder die Anschaffungskosten der Anteile an der spaltenden Körperschaft, abzüglich erhaltener Zuzahlungen der beteiligten Körperschaften (§ 2 Abs. 1 Z 3 SpaltG und § 2 Abs. 2 GenSpaltG) fortzuführen und den gewährten Anteilen entsprechend den Wertverhältnissen zuzuordnen.
 - 2. Bei einer Abspaltung ist für die Bewertung der Anteile an der spaltenden und den neuen Körperschaften § 20 Abs. 4 Z 3 anzuwenden.
 (3) Abweichend von Abs. 1 gilt Folgendes:
 - 1. Soweit das Besteuerungsrecht der Republik Österreich hinsichtlich der Anteile der übertragenden Körperschaft an der übernehmenden Körperschaft eingeschränkt wird, sind diese bei der übernehmenden Körperschaft mit den nach § 6 Z 6 lit. a des Einkommensteuergesetzes 1988 maßgebenden Werte anzusetzen, wobei § 6 Z 6 lit. c bis e des Einkommensteuergesetzes 1988 sinngemäß anzuwenden sind.
 - 2. Werden ausländischen Anteilsinhabern eigene Anteile der übernehmenden Körperschaft gewährt, sind diese mit den nach § 6 Z 6 lit. a des Einkommensteuergesetzes 1988 maßgebenden Werte anzusetzen, wobei § 6 Z 6 lit. c bis e des Einkommensteuergesetzes 1988 sinngemäß anzuwenden sind.
+Bei Nominalwertspaltungen im Sinne des § 2 Abs. 2 GenSpaltG ist für die Verschiebung des Wertes der Anteile das gemäß § 2 Abs. 2 GenSpaltG festgelegte Umtauschverhältnis maßgeblich, wenn die übernehmende Körperschaft eine Genossenschaft ist.
 (4) Bei Auf- und Abspaltungen zur Aufnahme gilt, soweit auf Anteilsinhaber nicht § 33 Abs. 7 und § 34 Abs. 2 anzuwenden ist, die spaltungs- und übernahmsvertragsmäßige Anteilsaufteilung zunächst als Austausch von Anteilen auf Grund einer Auf- oder Abspaltung zur Neugründung, auf den Abs. 2 anzuwenden ist, und nachfolgend als Austausch von Anteilen auf Grund einer Verschmelzung, auf den § 5 anzuwenden ist.
 (5) Für internationale Schachtelbeteiligungen im Sinne des § 10 Abs. 2 des Körperschaftsteuergesetzes 1988 gilt folgendes:
 - 1. Entsteht durch eine Spaltung im Sinne des § 32 Abs. 1 Z 2 bei einer Körperschaft als Anteilsinhaber eine internationale Schachtelbeteiligung oder wird ihr Ausmaß durch neue Anteile oder durch Zurechnung zur bestehenden Beteiligung verändert, ist hinsichtlich der bisher nicht steuerbegünstigten Beteiligungsquoten auf den Unterschiedsbetrag zwischen den Buchwerten und den höheren Teilwerten § 10 Abs. 3 erster Satz des Körperschaftsteuergesetzes 1988 nicht anzuwenden.
@@ -553,11 +554,11 @@ in der Zeit zwischen dem Spaltungsstichtag und dem Tag des Spaltungsbeschlusses.
 (4) Zuzahlungen von Anteilsinhabern sind nicht wesentlich, wenn sie ein Drittel des gemeinen Wertes der in Anteilen empfangenen Gegenleistung des Zahlungsempfängers nicht übersteigen. Abweichend von Abs. 2 gilt in diesem Fall die Zahlung beim Empfänger als Veräußerungsentgelt und beim Leistenden als Anschaffung.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40173867","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 38","id":"NOR40208441","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
 
 **Sonstige Rechtsfolgen der Spaltung**
 § 38. (1) Die spaltende Körperschaft bleibt bis zur Eintragung der Spaltung in das Firmenbuch Arbeitgeber im Sinne des § 47 des Einkommensteuergesetzes 1988. Dies gilt auch für die Beurteilung von Tätigkeitsvergütungen als solche im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
-(2) Die Annahme eines Barabfindungsangebotes (§ 9 SpaltG) gilt als Anteilsveräußerung. Beim Erwerber gilt der Spaltungsstichtag als Anschaffungstag der Anteile.
+(2) Die Annahme eines Barabfindungsangebotes (§ 9 SpaltG) sowie die Auseinandersetzung anlässlich der Kündigung (§ 9 Abs. 1 Z 1 iVm § 10 Abs. 2 GenSpaltG) gelten als Anteilsveräußerung. Beim Erwerber gilt der Spaltungsstichtag als Anschaffungstag der Anteile.
 (3) Spaltungen gelten nicht als steuerbare Umsätze im Sinne des Umsatzsteuergesetzes 1994; neue oder übernehmende Körperschaften treten für den Bereich der Umsatzsteuer unmittelbar in die Rechtsstellung der übertragenden Körperschaft ein.
 (4) Erfolgen die spaltungsplanmäßigen Anteilstauschvorgänge außerhalb des § 37 Abs. 2 nicht wertgleich, ist § 6 Abs. 2 anzuwenden.
 (5) Spaltungen nach § 32 sind von den Kapitalverkehrsteuern befreit, wenn
@@ -708,7 +709,7 @@ Das Umgründungssteuergesetz, BGBl. Nr. 699/1991, zuletzt geändert durch das Bu
 - 3. Der 3. Teil Z 4 lit. a tritt mit 31. Dezember 2000 außer Kraft. Der nach Abzug der auf die Jahre bis einschließlich 2000 entfallenden Fünfzehntel verbleibende Restbetrag eines Firmenwertes auf Grund einer Umgründung auf einen Stichtag vor dem 1. Jänner 1996 kann vom anspruchsberechtigten Steuerpflichtigen in den nach dem 31. Dezember 2000 endenden Wirtschaftsjahren mit je einem Dreißigstel des Firmenwertes geltend gemacht werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40205141","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"Anl. 1","id":"NOR40208442","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
 
 **3. TEIL**
 **ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
@@ -765,6 +766,7 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
 - 30. § 1 Abs. 2, § 3 Abs. 1, § 5 Abs. 1 Z 3 bis 5, § 7 Abs. 2, § 9 Abs. 1 Z 2 und 3, § 16 Abs. 1, 1a und 2, § 18 Abs. 1 Z 3, § 20 Abs. 2 Z 5 und Abs. 7 Z 1, § 21, § 24 Abs. 1 Z 3, § 25 Abs. 1 Z 2, § 29 Abs. 1 Z 3, § 30 Abs. 1 Z 2 und § 36 Abs. 3 Z 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2015, sind erstmals auf Umgründungen anzuwenden, die nach dem 31. Dezember 2015 beschlossen oder vertraglich unterfertigt werden.
 - 31. Für Umgründungen mit einem Stichtag nach dem 31. Dezember 2018 ist § 6 Z 6 des Einkommensteuergesetzes 1988 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 erstmals anzuwenden. Dabei gilt § 124b Z 331 des Einkommensteuergesetzes 1988 sinngemäß für Umgründungen, denen ein Stichtag vor dem 1. Jänner 2019 zu Grunde liegt.
 - 32. § 16 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 ist auf Umgründungen anzuwenden, die nach dem 31. Juli 2018 beschlossen oder vertraglich unterfertigt werden.
+- 33. § 32 Abs. 1 Z 1, § 34 Abs. 2 Z 2, § 36 Abs. 2 sowie § 38 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2018, sind erstmals auf Umgründungen anzuwenden, die nach dem 1. Jänner 2019 beschlossen oder vertraglich unterfertigt werden.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12051018","since":"1991-12-31"} -->
