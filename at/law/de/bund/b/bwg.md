@@ -548,7 +548,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 (4) Werden der FMA zwei oder mehrere Vorhaben betreffend den Erwerb oder die Erhöhung von qualifizierten Beteiligungen an ein und demselben Kreditinstitut angezeigt, so hat die FMA alle interessierten Erwerber auf nicht diskriminierende Art und Weise zu behandeln.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40200731","since":"2018-04-25","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40208443","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
 
 **Bewilligungen**
 § 21. (1) Eine besondere Bewilligung der FMA ist erforderlich:
@@ -557,7 +557,7 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 - 3. für jede Änderung der Rechtsform eines Kreditinstitutes;
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 124/2005)
 - 5. für die Errichtung von Zweigstellen in einem Drittland;
-- 6. für die Spaltung von Kreditinstituten gemäß § 1 des Bundesgesetzes über die Spaltung von Kapitalgesellschaften – SpaltG, BGBl. Nr. 304/1996 und für die grenzüberschreitende Spaltung von Kreditinstituten und in einem Mitgliedstaat zugelassenen CRR-Kreditinstituten, bei denen zumindest eines der beteiligten Kreditinstitute oder CRR-Kreditinstitute ein Kreditinstitut gemäß § 1 Abs. 1 ist;
+- 6. für die Spaltung von Kreditinstituten gemäß § 1 des Bundesgesetzes über die Spaltung von Kapitalgesellschaften – SpaltG, BGBl. Nr. 304/1996, oder gemäß § 1 des Genossenschaftsspaltungsgesetzes – GenSpaltG, BGBl. I Nr. 69/2018 und für die grenzüberschreitende Spaltung von Kreditinstituten und in einem Mitgliedstaat zugelassenen CRR-Kreditinstituten, bei denen zumindest eines der beteiligten Kreditinstitute oder CRR-Kreditinstitute ein Kreditinstitut gemäß § 1 Abs. 1 ist;
 - 7. für jede Verschmelzung oder Vereinigung von Kreditinstituten mit Nichtbanken, ausgenommen Tochterunternehmen gemäß § 59 Abs. 3;
 - 8. für jede Erweiterung des Geschäftsgegenstandes um Tätigkeiten der Versicherungsvermittlung gemäß § 137 GewO;
 - 9. für jede Erweiterung des Geschäftsgegenstandes durch in Österreich zugelassene Kreditinstitute im Sinne des Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 um die Tätigkeit der Einstellung von Geboten im Sinne von Art. 3 Z 5 der Verordnung (EU) Nr. 1031/2010 im Namen von Kunden.
