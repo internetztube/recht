@@ -67,11 +67,12 @@ so gelten – frühestens mit Wirkung ab 1. Jänner 1994 – die Bestimmungen di
 § 4. Der Genossenschaftsvertrag, der Gesellschaftsvertrag oder die Satzung muß diesem Bundesgesetz entsprechen und den örtlichen Geschäftsbereich festlegen.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR12159388","since":"1999-09-01","amended_by":"BGBl. I Nr. 147/1999"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR40208436","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
 
 **Zugehörigkeit zu einem Revisionsverband**
 § 5. (1) Die Bauvereinigung hat ohne Rücksicht auf die Rechtsform, in der sie errichtet wurde, einem nach dem Genossenschaftsrevisionsrechtsänderungsgesetz 1997, BGBl. I Nr. 127, zulässigen Revisionsverband anzugehören, dessen Tätigkeitsbereich sich auf das gesamte Bundesgebiet erstreckt und dessen Satzung vorsieht, daß die Aufnahme einer als gemeinnützig anerkannten Bauvereinigung nicht abgelehnt werden kann und die Prüfung auch die Einhaltung der Bestimmungen dieses Bundesgesetzes einschließt. Unter diesen Voraussetzungen kommt einem Revisionsverband hinsichtlich der Gebühren- und Abgabenbefreiung sowie der Bestimmung über die Nichtanwendung der Gewerbeordnung 1994 die Rechtsstellung einer gemeinnützigen Bauvereinigung zu.
 (2) Der Bundesminister für wirtschaftliche Angelegenheiten kann durch Verordnung Prüfungsrichtlinien erlassen, die Regelungen über den Gegenstand, die Durchführung und die Auswertung der Prüfung, insbesondere Vorschriften über die Feststellung der wirtschaftlichen Verhältnisse und der Ordnungsmäßigkeit der Geschäftsgebarung, die Vorbereitung und den Verlauf der Prüfung sowie die Art und den Umfang der Berichterstattung zu enthalten haben. In der Verordnung ist insbesondere die Prüfung der Einhaltung des gesetzlichen Wirkungsbereiches der Bauvereinigung vorzusehen. Vor Erlassung der Verordnung ist auch jeder Revisionsverband im Sinne des Abs. 1 anzuhören.
+(3) Auf einen Revisionsverband im Sinne des Abs. 1 ist § 19a Genossenschaftsrevisionsgesetz 1997, BGBl. I Nr. 127/1997, nicht anzuwenden.
 
 ## Art. 1 § 6
 <!-- {"label":"Art. 1 § 6","id":"NOR40177528","since":"2016-01-01","amended_by":"BGBl. I Nr. 157/2015"} -->
@@ -210,13 +211,13 @@ dürfen, bei sonstiger Rechtsunwirksamkeit, nur abgeschlossen werden, wenn der A
 (4) Die Zustimmung gemäß Abs. 1 ist jedenfalls zu versagen, solange die Bauvereinigung festgestellte Mängel nicht behoben hat, insbesondere einer behördlichen Anordnung zur Abstellung von Mängeln gemäß § 29 nicht nachgekommen ist.
 
 ## Art. 1 § 11
-<!-- {"label":"Art. 1 § 11","id":"NOR40080548","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
+<!-- {"label":"Art. 1 § 11","id":"NOR40208437","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
 
 **Behandlung des Vermögens bei Auflösung der Bauvereinigung**
 § 11. (1) Bei Auflösung einer Bauvereinigung ist das nach Rückzahlung der Anteile an die Mitglieder (Gesellschafter, Genossenschafter) verbleibende Restvermögen für Zwecke des gemeinnützigen Wohnungswesens zu verwenden.
 (2) Die Bestimmungen über die Verwendung des Restvermögens trifft die Landesregierung nach Anhörung der Organe der zu liquidierenden Bauvereinigung, des zuständigen Revisionsverbandes und der nach dem Sitz der zu liquidierenden Bauvereinigung zuständigen Finanzbehörde unter Bedachtnahme auf die Bestimmungen des Genossenschaftsvertrages (Gesellschaftsvertrag, Satzung). Der Rechtsträger, dem das Restvermögen zufällt, hat Rechte und Verpflichtungen, insbesondere jene, die sich aus den §§ 14 und 17 ergeben, zu übernehmen.
 (3) Verschmelzungsverträge einer Bauvereinigung mit anderen Unternehmungen sind rechtsunwirksam, wenn die aufnehmende oder neugebildete Unternehmung nicht gemeinnützig auf Grund dieses Bundesgesetzes ist.
-(4) Artikel I des Gesellschaftsrechtsänderungsgesetzes 1993, BGBl. Nr. 458, ist auf gemeinnützige Bauvereinigungen nicht anzuwenden.
+(4) Auf gemeinnützige Bauvereinigungen sind das Spaltungsgesetz – SpaltG, BGBl. Nr. 304/1996, sowie das Genossenschaftsspaltungsgesetz – GenSpaltG, BGBl. I Nr. 69/2018, nicht anzuwenden.
 
 ## Art. 1 § 12
 <!-- {"label":"Art. 1 § 12","id":"NOR12148578","since":"1979-03-31"} -->
