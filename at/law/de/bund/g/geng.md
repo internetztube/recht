@@ -145,10 +145,10 @@ Das Rechtsverhältniß der Genossenschafter unter einander richtet sich zunächs
 (3) Sieht der Genossenschaftsvertrag die Bestellung des Vorstands durch den Aufsichtsrat vor und legt er für Vorstandsmitglieder jeweils eine Funktionsperiode fest, so kann er auch vorsehen, dass deren Bestellung vom Aufsichtsrat nur aus wichtigem Grund widerrufen werden kann. Ein in diesem Fall ohne Vorliegen eines wichtigen Grundes ausgesprochener Widerruf ist dennoch wirksam, solange nicht über seine Unwirksamkeit rechtskräftig entschieden ist. Die Generalversammlung kann die Entscheidung über den Widerruf der Bestellung auch bei einer solchen Satzungsregelung an sich ziehen und Vorstandsmitglieder ohne Vorliegen eines wichtigen Grundes abberufen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12019876","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 16","id":"NOR40208422","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
 
 § 16. (1) Name und Geburtsdatum der Mitglieder des Vorstandes, ihre Stellvertreter und deren Vertretungsbefugnis sind unverzüglich zur Eintragung in das Firmenbuch anzumelden. Der Anmeldung ist ihre Legitimation beizufügen. Sie haben ihre Namensunterschrift zur Aufbewahrung bei Gericht (§ 120 JN) zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
-(2) Eine vorläufige Entbindung durch den Aufsichtsrat (§ 24 Abs. 4) gilt als Änderung der Vertretungsbefugnis.
+(2) Eine vorläufige Entbindung durch den Aufsichtsrat (§ 24e Abs. 2) gilt als Änderung der Vertretungsbefugnis.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12019877","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
