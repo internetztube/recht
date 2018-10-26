@@ -103,13 +103,13 @@ bei eingetragenen Personengesellschaften außerdem:
 - 3. bei der Eintragung der Mitglieder des Verwaltungsrats (§ 3 Z 8) auch eine allfällige Funktion als Vorsitzender, Stellvertreter des Vorsitzenden oder geschäftsführender Direktor.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40078459","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 6","id":"NOR40208427","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
 
 § 6. (1) Bei Erwerbs- und Wirtschaftsgenossenschaften sind ferner einzutragen:
 - 1. das Datum des Genossenschaftsvertrags;
 - 2. die Höhe des Geschäftsanteils und des Haftungsbetrags sowie die Art der Haftung der Genossenschafter;
 - 3. die Art und Weise der von der Genossenschaft ausgehenden Bekanntmachungen;
-- 4. die Verschmelzung nach dem Genossenschaftsverschmelzungsgesetz;
+- 4. die Verschmelzung nach dem Genossenschaftsverschmelzungsgesetz und die Spaltung nach dem Genossenschaftsspaltungsgesetz;
 - 4a. die beabsichtigte Verschmelzung durch Übertragung des Vermögens der Genossenschaft auf eine Europäische Genossenschaft (SCE) mit Sitz im Ausland;
 - 5. die Zugehörigkeit zu einem bestimmten Revisionsverband oder die Befreiung von der Verbandspflicht;
 - 6. die Durchführung der Revision und die Zeit, während welcher sie vorgenommen wurde, sowie der Tag der Einreichung eines Mängelberichts;
