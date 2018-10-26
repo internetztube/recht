@@ -3612,13 +3612,12 @@ C. Die durch lit. A dieses Artikels geänderten Strafbestimmungen sind in Strafs
 § 165 Abs. 1 und § 278c Abs. 1 Z 2 StGB in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2017 dienen der Umsetzung der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40110135","since":"2009-08-19"} -->
+<!-- {"label":"Art. 4","id":"NOR40208387","since":"2018-10-26"} -->
 
 **Artikel 4**
-**Inkrafttreten und Übergangsbestimmung**
-**(Anm.: aus BGBl. I Nr. 98/2009, zu den §§ 48, 64, 74, 117, 153b, 153d, 153e, 161, 168c, 304, 305, 306, 307, 307a bis 307c und 308, BGBl. Nr. 60/1974)**
-(1) Artikel 1 tritt mit Ausnahme der Z 4 (§ 117 Abs. 5 StGB), die mit 1. Jänner 2010 in Kraft tritt, mit 1. September 2009 in Kraft.
-(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+**Umsetzung von Richtlinien der Europäischen Union**
+**(Anm.: aus BGBl. I Nr. 70/2018, zu den §§ 64 Abs. 1 Z 9 und 10, 177a Abs. 1, 177b Abs. 3, 278c Abs. 1 Z 6 und Abs. 3, 278d Abs. 1 Z 9 sowie 278g, BGBl. Nr. 60/1974)**
+Artikel 1 Z 1 bis 3 und 6 bis 11 dieses Bundesgesetzes dient der Umsetzung der Richtlinie 2017/541/EU des Europäischen Parlaments und des Rates vom 15. März 2017 zur Terrorismusbekämpfung und zur Ersetzung des Rahmenbeschlusses 2002/475/JI des Rates und zur Änderung des Beschlusses 2005/671/JI des Rates, ABl. Nr. L 88 vom 31.03.2017 S 6.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12160370","since":"1998-10-01"} -->
