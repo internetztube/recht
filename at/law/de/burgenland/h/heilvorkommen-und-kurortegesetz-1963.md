@@ -213,12 +213,11 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 (2) Bezüglich der für die Erstellung der Gutachten (Klimabeschreibungen) zugelassenen Institute, Laboratorien und Untersuchungsanstalten ist § 8 Abs. 3, bezüglich der Bereithaltung der Gutachten ist § 8 Abs. 4 sinngemäß anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40010537","since":"1969-10-15","amended_by":"LGBl. Nr. 37/1969"} -->
+<!-- {"label":"§ 16","id":"LBG40020256","since":"2018-10-26","amended_by":"LGBl. Nr. 54/2018"} -->
 
 **§ 16**
 **Kurbezirk**
-(1) Wird ein Gebiet als Kurort anerkannt, so ist sein Umfang (Kurbezirk) nach Anhören der beteiligten Gemeinde (Gemeinden) von der Landesregierung durch Verordnung genau festzusetzen.
-(2) Der Kurbezirk hat das gesamte Gebiet zu umfassen, auf dem Einrichtungen bestehen, die der Nutzung eines Heilvorkommens dienen. Die Grenzen des Kurbezirkes sind grundsätzlich vom Verlauf der Gemeindegrenzen unabhängig, sollen aber nach Möglichkeit über die Gemeindegrenzen nicht hinausgehen.
+(Anm.: entfallen mit LGBl. Nr. 54/2018)
 
 ## § 17
 <!-- {"label":"§ 17","id":"LBG40018151","since":"2016-07-01","amended_by":"LGBl. Nr. 55/2016"} -->
@@ -557,7 +556,7 @@ Folgende in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigen
 - d) Stellung eines Antrages auf Enteignung zugunsten einer Gemeinde (§ 36 Abs. 1).
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40018157","since":"2016-07-01","amended_by":"LGBl. Nr. 55/2016"} -->
+<!-- {"label":"§ 41","id":"LBG40020257","since":"2018-10-26","amended_by":"LGBl. Nr. 54/2018"} -->
 
 **5. Abschnitt**
 **Schlußbestimmungen**
@@ -573,6 +572,7 @@ Folgende in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigen
 - 3. Die Kurordnungen für die bestehenden Kurorte gemäß § 29 können im Hinblick auf die Einhebung der Kurtaxe bereits vor dem 1. Jänner 2012 erlassen werden. Diese Verordnungen dürfen frühestens mit 1. Jänner 2012 in Kraft treten.
 (6) § 33 Abs. 3, § 36 Abs. 4, § 39 Abs. 9, § 40a sowie die Überschrift zu § 41 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 31 Abs. 6, § 31a Abs. 3 und § 32 Abs. 4.
 (7) § 2 Abs. 4, § 14 Abs. 2, § 17 Abs. 3 lit. d, § 17 Abs. 5 und 6, § 17a Abs. 1 und 2, § 18 Abs. 2 lit. h, § 21 Abs. 2, 3 und 6, § 27 und § 31 Abs. 4 lit. f und g in der Fassung des Gesetzes LGBl. Nr. 55/2016 treten mit 1. Juli 2016 in Kraft.
+(8) § 16 in der Fassung des Gesetzes LGBl. Nr. 55/2016 tritt mit dem der Kundmachung folgenden Tag außer Kraft.
 
 ## § 42
 <!-- {"label":"§ 42","id":"LBG12004923","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
