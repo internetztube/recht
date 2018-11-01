@@ -619,12 +619,12 @@ aufzuheben.
 (4) Die Kriminalpolizei hat im Ermittlungsverfahren den beantragten Beweis aufzunehmen oder den Antrag mit Anlassbericht (§ 100 Abs. 2 Z 2) der Staatsanwaltschaft vorzulegen. Die Staatsanwaltschaft hat ihrerseits die Beweisaufnahme zu veranlassen oder den Beschuldigten zu verständigen, aus welchen Gründen sie unterbleibt.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40181023","since":"2016-06-01","amended_by":"BGBl. I Nr. 26/2016"} -->
+<!-- {"label":"§ 56","id":"NOR40208398","since":"2018-11-01","amended_by":"BGBl. I Nr. 70/2018"} -->
 
 **Übersetzungshilfe**
 § 56. (1) Ein Beschuldigter, der die Verfahrenssprache nicht spricht oder versteht, hat das Recht auf Dolmetschleistungen (Abs. 2). Soweit dies zur Wahrung der Verteidigungsrechte und eines fairen Verfahrens erforderlich ist, hat der Beschuldigte darüber hinaus das Recht auf schriftliche Übersetzung der wesentlichen Aktenstücke (Abs. 3), die innerhalb einer angemessen festzusetzenden Frist vorzunehmen ist. Für das Verfahren zur Geltendmachung dieses Rechts gilt § 53 Abs. 1 erster Satz sinngemäß.
 (2) Dolmetschleistungen sind mündlich zu erbringen und insbesondere für Beweisaufnahmen, an denen der Beschuldigte teilnimmt, für Verhandlungen und auf Verlangen auch für den Kontakt des Beschuldigten mit seinem Verteidiger, sofern dieser Kontakt in einem unmittelbaren Zusammenhang mit einer Beweisaufnahme, einer Verhandlung, der Erhebung eines Rechtsmittels oder einem sonstigen Antrag steht, zu gewährleisten. Wenn Dolmetschleistungen für die Sprache, die der Beschuldigte spricht oder versteht, am Ort der Vernehmung nicht binnen angemessener Zeit zur Verfügung gestellt werden können, so kann die Dolmetschleistung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung erbracht werden, es sei denn, die persönliche Anwesenheit des Dolmetschers ist für die Gewährleistung eines fairen Verfahrens erforderlich.
-(3) Wesentliche Aktenstücke sind die Anordnung und gerichtliche Bewilligung der Festnahme, im Falle des § 171 Abs. 2 die schriftliche Begründung der Kriminalpolizei, der Beschluss auf Verhängung oder Fortsetzung der Untersuchungshaft, die Anklage sowie die Ausfertigung des noch nicht rechtskräftigen Urteils. Diese Aktenstücke sind, soweit nicht nach Abs. 5 oder 6 vorgegangen wird, im Fall des § 171 Abs. 2 durch die Kriminalpolizei, im Übrigen jedoch durch die Staatsanwaltschaft oder im Fall der Verhängung oder Fortsetzung der Untersuchungshaft und im Hauptverfahren (§ 210 Abs. 2) durch das Gericht schriftlich übersetzen zu lassen.
+(3) Wesentliche Aktenstücke sind die Anordnung und gerichtliche Bewilligung der Festnahme, im Falle des § 171 Abs. 2 die schriftliche Begründung der Kriminalpolizei, der Beschluss auf Verhängung oder Fortsetzung der Untersuchungshaft, die Anklage sowie die Ausfertigung des noch nicht rechtskräftigen Urteils und der noch nicht rechtskräftigen Strafverfügung (§ 491). Diese Aktenstücke sind, soweit nicht nach Abs. 5 oder 6 vorgegangen wird, im Fall des § 171 Abs. 2 durch die Kriminalpolizei, im Übrigen jedoch durch die Staatsanwaltschaft oder im Fall der Verhängung oder Fortsetzung der Untersuchungshaft und im Hauptverfahren (§ 210 Abs. 2) durch das Gericht schriftlich übersetzen zu lassen.
 (4) Auf Verlangen des Beschuldigten sind ihm weitere konkret zu bezeichnende Aktenstücke schriftlich zu übersetzen, soweit die Erforderlichkeit einer Übersetzung im Sinne des Abs. 1 begründet wird oder offenkundig ist. Die Übersetzung der wesentlichen Aktenstücke (Abs. 3 und 4) kann auf jenen Teil des zu übersetzenden Aktenstückes beschränkt werden, der dafür maßgeblich ist, dass der Beschuldigte weiß, was ihm zur Last gelegt wird.
 (5) Die schriftliche Übersetzung darf durch mündliche Übersetzung oder, wenn der Beschuldigte durch einen Verteidiger vertreten ist, durch mündliche Zusammenfassung ersetzt werden, soweit eine solche mündliche Übersetzung oder mündliche Zusammenfassung einem fairen Verfahren nicht entgegensteht.
 (6) Ein Verzicht des Beschuldigten auf schriftliche Übersetzung ist nur zulässig, wenn er zuvor über sein Recht und die Folgen des Verzichts belehrt wurde. Belehrung und Verzicht sind schriftlich festzuhalten (§§ 95 und 96). Für den Verzicht eines festgenommenen Beschuldigten gilt § 57 Abs. 2 letzter Satz.
@@ -728,7 +728,7 @@ aufzuheben.
 - 4. „Subsidiarankläger“ jeder Privatbeteiligte, der eine von der Staatsanwaltschaft zurückgezogene Anklage aufrecht hält.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40181027","since":"2016-06-01","amended_by":"BGBl. I Nr. 26/2016"} -->
+<!-- {"label":"§ 66","id":"NOR40208399","since":"2018-11-01","amended_by":"BGBl. I Nr. 70/2018"} -->
 
 **2. Abschnitt**
 **Opfer und Privatbeteiligte**
@@ -744,7 +744,7 @@ aufzuheben.
 - 6. an einer kontradiktorischen Vernehmung von Zeugen und Beschuldigten (§ 165) und an einer Tatrekonstruktion (§ 150 Abs. 1) teilzunehmen,
 - 7. während der Hauptverhandlung anwesend zu sein und Angeklagte, Zeugen und Sachverständige zu befragen sowie zu ihren Ansprüchen gehört zu werden,
 - 8. die Fortführung eines durch die Staatsanwaltschaft eingestellten Verfahrens zu verlangen (§ 195 Abs. 1).
-(2) Opfern im Sinne des § 65 Z 1 lit. a oder b ist auf ihr Verlangen psychosoziale und juristische Prozessbegleitung zu gewähren, soweit dies zur Wahrung der prozessualen Rechte der Opfer unter größtmöglicher Bedachtnahme auf ihre persönliche Betroffenheit erforderlich ist. Opfern, die in ihrer sexuellen Integrität verletzt worden sein könnten und das vierzehnte Lebensjahr noch nicht vollendet haben, ist jedenfalls psychosoziale Prozessbegleitung zu gewähren. Psychosoziale Prozessbegleitung umfasst die Vorbereitung der Betroffenen auf das Verfahren und die mit ihm verbundenen emotionalen Belastungen sowie die Begleitung zu Vernehmungen im Ermittlungs- und Hauptverfahren, juristische Prozessbegleitung die rechtliche Beratung und Vertretung durch einen Rechtsanwalt. Die Bundesministerin für Justiz ist ermächtigt, bewährte geeignete Einrichtungen vertraglich zu beauftragen, Opfern im Sinne des § 65 Z 1 lit. a oder b nach Prüfung der gesetzlichen Voraussetzungen Prozessbegleitung zu gewähren.
+(2) Opfern im Sinne des § 65 Z 1 lit. a oder b sowie Opfern (§ 65 Z 1) terroristischer Straftaten (§ 278c StGB) ist auf ihr Verlangen psychosoziale und juristische Prozessbegleitung zu gewähren, soweit dies zur Wahrung der prozessualen Rechte der Opfer unter größtmöglicher Bedachtnahme auf ihre persönliche Betroffenheit erforderlich ist. Opfern, die in ihrer sexuellen Integrität verletzt worden sein könnten und das vierzehnte Lebensjahr noch nicht vollendet haben, ist jedenfalls psychosoziale Prozessbegleitung zu gewähren. Psychosoziale Prozessbegleitung umfasst die Vorbereitung der Betroffenen auf das Verfahren und die mit ihm verbundenen emotionalen Belastungen sowie die Begleitung zu Vernehmungen im Ermittlungs- und Hauptverfahren, juristische Prozessbegleitung die rechtliche Beratung und Vertretung durch einen Rechtsanwalt. Die Bundesministerin für Justiz ist ermächtigt, bewährte geeignete Einrichtungen vertraglich zu beauftragen, Opfern im Sinne des § 65 Z 1 lit. a oder b sowie Opfern (§ 65 Z 1) terroristischer Straftaten (§ 278c StGB) nach Prüfung der gesetzlichen Voraussetzungen Prozessbegleitung zu gewähren.
 (3) Übersetzungshilfe ist in sinngemäßer Anwendung der Bestimmungen des § 56 zu gewähren. Als wesentliche Aktenstücke, die auf Verlangen des Opfers zu übersetzen sind, gelten die schriftliche Bestätigung der Anzeige (§ 80 Abs. 1), die Verständigung von der Einstellung des Ermittlungsverfahrens und deren Begründung (§ 194 Abs. 2) sowie eine Ausfertigung des Urteils und der Strafverfügung (§ 491); bei der Prüfung der Erforderlichkeit tritt an Stelle der Erforderlichkeit zur Wahrung der Verteidigungsrechte jene zur Wahrung der Rechte und Interessen des Opfers (§ 10).
 (4) Der Bundesminister für Justiz ist ermächtigt, nähere Bestimmungen über die Voraussetzungen der Beauftragung einer Einrichtung nach Abs. 2 und im Einvernehmen mit der Bundesministerin für Bildung und Frauen sowie der Bundesministerin für Familien und Jugend über Qualitätsstandards der Prozessbegleitung, insbesondere über die Aus- und Weiterbildung von Prozessbegleitern, im Verordnungsweg zu erlassen.
 
@@ -803,10 +803,10 @@ aufzuheben.
 (3) Im Fall einer Sicherstellung nach § 110 Abs. 1 Z 2 hat die Staatsanwaltschaft die Rückgabe des Gegenstandes an das Opfer anzuordnen, wenn eine Beschlagnahme aus Beweisgründen nicht erforderlich ist und in die Rechte Dritter dadurch nicht eingegriffen wird.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40181028","since":"2016-06-01","amended_by":"BGBl. I Nr. 26/2016"} -->
+<!-- {"label":"§ 70","id":"NOR40208400","since":"2018-11-01","amended_by":"BGBl. I Nr. 70/2018"} -->
 
 **Recht auf Information**
-§ 70. (1) Sobald ein Ermittlungsverfahren gegen einen bestimmten Beschuldigten geführt wird, hat die Kriminalpolizei oder die Staatsanwaltschaft Opfer über ihre wesentlichen Rechte (§§ 66 bis 67) zu informieren. Dies darf nur solange unterbleiben, als dadurch der Zweck der Ermittlungen gefährdet wäre. Opfer im Sinn des § 65 Z 1 lit. a oder b sind spätestens vor ihrer ersten Befragung über die Voraussetzungen der Prozessbegleitung und besonders schutzbedürftige Opfer über ihre Rechte nach § 66a zu informieren. Opfer im Sinn des § 65 Z 1 sind überdies spätestens im Zeitpunkt ihrer Vernehmung im Sinne der §§ 172, Abs. 4, 177 Abs. 5 und 181a sowie darüber zu informieren, dass sie berechtigt sind, auf Antrag unverzüglich von der Flucht und Wiederergreifung des Geflohenen (§ 106 Abs. 4 StVG) sowie vom ersten unbewachten Verlassen der Anstalt oder von der bevorstehenden oder erfolgten Entlassung des Strafgefangenen (§ 149 Abs. 5 StVG) verständigt zu werden. § 50 Abs. 2 gilt sinngemäß.
+§ 70. (1) Sobald ein Ermittlungsverfahren gegen einen bestimmten Beschuldigten geführt wird, hat die Kriminalpolizei oder die Staatsanwaltschaft Opfer über ihre wesentlichen Rechte (§§ 66 bis 67) zu informieren. Dies darf nur solange unterbleiben, als dadurch der Zweck der Ermittlungen gefährdet wäre. Opfer im Sinn des § 65 Z 1 lit. a oder b sowie Opfer (§ 65 Z 1) terroristischer Straftaten (§ 278c StGB) sind spätestens vor ihrer ersten Befragung über die Voraussetzungen der Prozessbegleitung und besonders schutzbedürftige Opfer über ihre Rechte nach § 66a zu informieren. Opfer im Sinn des § 65 Z 1 sind überdies spätestens im Zeitpunkt ihrer Vernehmung im Sinne der §§ 172, Abs. 4, 177 Abs. 5 und 181a sowie darüber zu informieren, dass sie berechtigt sind, auf Antrag unverzüglich von der Flucht und Wiederergreifung des Geflohenen (§ 106 Abs. 4 StVG) sowie vom ersten unbewachten Verlassen der Anstalt oder von der bevorstehenden oder erfolgten Entlassung des Strafgefangenen (§ 149 Abs. 5 StVG) verständigt zu werden. § 50 Abs. 2 gilt sinngemäß.
 (2) Nach erfolgter Belehrung kann das Opfer in jeder Lage des Verfahrens erklären, auf weitere Verständigungen und Ladungen zu verzichten, in welchem Fall von einer weiteren Beteiligung des Opfers am Verfahren Abstand zu nehmen ist.
 
 ## § 71
@@ -1310,13 +1310,13 @@ erforderlich scheint.
 (2) Wenn der Grund für die weitere Verwahrung sichergestellter Gegenstände wegfällt, sind diese sogleich jener Person auszufolgen, in deren Verfügungsmacht sie sichergestellt wurden, es sei denn, dass diese Person offensichtlich nicht berechtigt ist. In diesem Fall sind sie der berechtigten Person auszufolgen oder, wenn eine solche nicht ersichtlich ist und nicht ohne unverhältnismäßigen Aufwand festgestellt werden kann, nach § 1425 ABGB gerichtlich zu hinterlegen. Die hievon betroffenen Personen sind zu verständigen.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR40164023","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 115","id":"NOR40208401","since":"2018-11-01","amended_by":"BGBl. I Nr. 70/2018"} -->
 
 **Beschlagnahme**
 § 115. (1) Beschlagnahme ist zulässig, wenn die sichergestellten Gegenstände voraussichtlich
 - 1. im weiteren Verfahren als Beweismittel erforderlich sein werden,
 - 2. privatrechtlichen Ansprüchen unterliegen oder
-- 3. dazu dienen werden, eine gerichtliche Entscheidung auf Konfiskation (§ 19a StGB), auf Verfall (§ 20 StGB), auf erweiterten Verfall (§ 20b StGB), auf Einziehung (§ 26 StGB) oder einer anderen gesetzlich vorgesehenen vermögensrechtlichen Anordnung zu sichern, deren Vollstreckung andernfalls gefährdet oder wesentlich erschwert würde.
+- 3. dazu dienen werden, eine gerichtliche Entscheidung auf Konfiskation (§ 19a StGB), auf Verfall (§ 20 StGB), auf erweiterten Verfall (§ 20b StGB), auf Einziehung (§ 26 StGB) oder eine andere gesetzlich vorgesehene vermögensrechtliche Anordnung zu sichern.
 (2) Über die Beschlagnahme hat das Gericht auf Antrag der Staatsanwaltschaft oder einer von der Sicherstellung betroffenen Person unverzüglich zu entscheiden.
 (3) § 110 Abs. 4 gilt sinngemäß. Gegebenenfalls ist die Beschlagnahme auf die dort angeführten Aufnahmen und Kopien zu beschränken.
 (4) Für eine Beschlagnahme durch Drittverbot und Veräußerungs- oder Belastungsverbot (§ 109 Z 2 lit. b) gelten, sofern in diesem Gesetz nichts anderes bestimmt wird, die Bestimmungen der Exekutionsordnung über einstweilige Verfügungen sinngemäß.
@@ -1783,13 +1783,13 @@ _________________
 (2) Zeugen sind verpflichtet, richtig und vollständig auszusagen.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR40181040","since":"2016-06-01","amended_by":"BGBl. I Nr. 26/2016"} -->
+<!-- {"label":"§ 155","id":"NOR40208402","since":"2018-11-01","amended_by":"BGBl. I Nr. 70/2018"} -->
 
 **Verbot der Vernehmung als Zeuge**
 § 155. (1) Als Zeugen dürfen bei sonstiger Nichtigkeit nicht vernommen werden:
 - 1. Geistliche über das, was ihnen in der Beichte oder sonst unter dem Siegel geistlicher Amtsverschwiegenheit anvertraut wurde,
 - 2. Beamte (§ 74 Abs. 1 Z 4 bis 4c StGB) über Umstände, die der Amtsverschwiegenheit unterliegen, soweit sie nicht von der Verschwiegenheitspflicht entbunden wurden,
-- 3. Personen, denen Zugang zu klassifizierten Informationen des Nationalrates oder des Bundesrates gewährt wurde, soweit sie gemäß § 18 Abs. 1 des Bundesgesetzes über die Informationsordnung des Nationalrates und des Bundesrates, BGBl. I Nr. 101/2014, zur Verschwiegenheit verpflichtet sind,
+- 3. Personen, denen Zugang zu klassifizierten Informationen des Nationalrates oder des Bundesrates gewährt wurde, soweit sie gemäß § 18 Abs. 1 des Bundesgesetzes über die Informationsordnung des Nationalrates und des Bundesrates, BGBl. I Nr. 102/2014, zur Verschwiegenheit verpflichtet sind,
 - 4. Personen, die wegen einer psychischen Krankheit, wegen einer geistigen Behinderung oder aus einem anderen Grund unfähig sind, die Wahrheit anzugeben.
 (2) Eine Verpflichtung zur Verschwiegenheit nach Abs. 1 Z 2 besteht jedenfalls nicht, soweit der Zeuge im Dienste der Strafrechtspflege Wahrnehmungen zum Gegenstand des Verfahrens gemacht hat oder Anzeigepflicht (§ 78) besteht.
 
@@ -4641,7 +4641,7 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (10) Die Bestimmungen der § 32 Abs. 1 und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 sind in Strafverfahren nicht anzuwenden, in denen vor ihrem Inkrafttreten Anklage eingebracht wurde. Die Bestimmung des § 108a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 ist in jenen Strafverfahren anzuwenden, die nach ihrem Inkrafttreten beginnen (§ 1 Abs. 2).
 
 ## § 516a
-<!-- {"label":"§ 516a","id":"NOR40202530","since":"2018-06-01","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 516a","id":"NOR40208404","since":"2018-11-01","amended_by":"BGBl. I Nr. 70/2018"} -->
 
 **Umsetzung von Richtlinien der Europäischen Union**
 § 516a. (1) §§ 50, 171 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 dienen der Umsetzung der Richtlinie 2012/13/EU über das Recht auf Belehrung und Unterrichtung in Strafverfahren ABl. Nr. L 142 vom 01. 06. 2012 S 1.
@@ -4652,8 +4652,9 @@ Anm. 1: Art. I Z 198 lit. b der Novelle BGBl. I Nr. 93/2007 lautet: „Im Abs. 1
 (5) § 409 Abs. 2 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 26/2016 dient der Umsetzung der Richtlinie 2014/42/EU über die Sicherstellung und Einziehung von Tatwerkzeugen und Erträgen aus Straftaten in der Europäischen Union, ABl. Nr. L 127 vom 29.04.2014 S 39, in der Fassung der Berichtigung ABl. Nr. L 138 vom 13.05.2014 S 114.
 (6) §§ 59 Abs. 1 und 4 und 174 Abs. 1 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 121/2016 dienen der Umsetzung der Richtlinie 2013/48/EU über das Recht auf Zugang zu einem Rechtsbeistand in Strafverfahren und in Verfahren zur Vollstreckung des Europäischen Haftbefehls sowie über das Recht auf Benachrichtigung eines Dritten bei Freiheitsentzug und das Recht auf Kommunikation mit Dritten und mit Konsularbehörden während des Freiheitsentzugs, ABl. Nr. L 294 vom 06.11.2013 S. 1.
 (7) §§ 20a Abs. 3 und 99 Abs. 5 in der Fassung des BGBl. I Nr. 28/2018 dienen der Umsetzung der Richtlinie (EU) 2014/41 über die Europäische Ermittlungsanordnung, ABl. Nr. L 130 vom 01.05.2014, S. 1.
-(7) § 221 Abs. 1 und § 430 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2018 dienen der Umsetzung der Richtlinie (EU) 2016/343 über die Stärkung bestimmter Aspekte der Unschuldsvermutung und des Rechts auf Anwesenheit in der Verhandlung im Strafverfahren, ABl. Nr. L 65 vom 11.03.2016 S. 1.
-(8) § 135a, § 136 Abs. 1 Z 3, § 137 Abs. 1, § 138 Abs. 1 und 2, § 140 Abs. 1 Z 2 und 4, § 144 Abs. 3, § 145 Abs. 3 und 4, § 147 Abs. 1 Z 2a und 5 und Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2018 dienen der Umsetzung der Richtlinie (EU) 2017/541 zur Terrorismusbekämpfung und zur Ersetzung des Rahmenbeschlusses 2002/475/JI des Rates und zur Änderung des Beschlusses 2005/671/JI des Rates, ABl. Nr. L 88 vom 15.03.2017 S. 6.
+(8) § 221 Abs. 1 und § 430 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2018 dienen der Umsetzung der Richtlinie (EU) 2016/343 über die Stärkung bestimmter Aspekte der Unschuldsvermutung und des Rechts auf Anwesenheit in der Verhandlung im Strafverfahren, ABl. Nr. L 65 vom 11.03.2016 S. 1.
+(9) § 135a, § 136 Abs. 1 Z 3, § 137 Abs. 1, § 138 Abs. 1 und 2, § 140 Abs. 1 Z 2 und 4, § 144 Abs. 3, § 145 Abs. 3 und 4, § 147 Abs. 1 Z 2a und 5 und Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2018 dienen der Umsetzung der Richtlinie (EU) 2017/541 zur Terrorismusbekämpfung und zur Ersetzung des Rahmenbeschlusses 2002/475/JI des Rates und zur Änderung des Beschlusses 2005/671/JI des Rates, ABl. Nr. L 88 vom 15.03.2017 S. 6.
+(10) § 66 Abs. 2 und § 70 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2018 dienen der Umsetzung der Richtlinie (EU) 2017/541 zur Terrorismusbekämpfung und zur Ersetzung des Rahmenbeschlusses 2002/475/JI des Rates und zur Änderung des Beschlusses 2005/671/JI des Rates, ABl. Nr. L 88 vom 15.03.2017 S. 6.
 
 ## § 517
 <!-- {"label":"§ 517","id":"NOR40050678","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->

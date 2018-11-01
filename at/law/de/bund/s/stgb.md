@@ -663,7 +663,7 @@ in allen übrigen Fällen.
 § 63. Die österreichischen Strafgesetze gelten auch für Taten, die auf einem österreichischen Schiff oder Luftfahrzeug begangen worden sind, unabhängig davon, wo sich dieses befindet.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40173608","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 64","id":"NOR40208388","since":"2018-11-01","amended_by":"BGBl. I Nr. 70/2018"} -->
 
 **Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze des Tatorts bestraft werden**
 § 64. (1) Die österreichischen Strafgesetze gelten unabhängig von den Strafgesetzen des Tatorts für folgende im Ausland begangene Taten:
@@ -678,7 +678,7 @@ in allen übrigen Fällen.
   - a) der Täter oder das Opfer Österreicher ist oder seinen gewöhnlichen Aufenthalt im Inland hat,
   - b) durch die Tat sonstige österreichische Interessen verletzt worden sind oder
   - c) der Täter zur Zeit der Tat Ausländer war, sich in Österreich aufhält und nicht ausgeliefert werden kann;
-- 4b. Herstellung und Verbreitung von Massenvernichtungswaffen (§ 177a), wenn der Täter Österreicher ist, in bezug auf die Entwicklung atomarer Kampfmittel jedoch nur, soweit die Tat nicht im Auftrag oder unter der Verantwortung einer Vertragspartei des Vertrages über die Nichtweiterverbreitung von Atomwaffen, BGBl. Nr. 258/1970, die Atomwaffenstaat ist, begangen worden ist;
+- 4b. Herstellung und Verbreitung von Massenvernichtungswaffen (§ 177a), wenn der Täter Österreicher ist, in bezug auf die Entwicklung nuklearer oder radiologischer Kampfmittel jedoch nur, soweit die Tat nicht im Auftrag oder unter der Verantwortung einer Vertragspartei des Vertrages über die Nichtweiterverbreitung von Atomwaffen, BGBl. Nr. 258/1970, die Atomwaffenstaat ist, begangen worden ist;
 - 4c. Folter (§ 312a), Verschwindenlassen einer Person (§ 312b) und strafbare Handlungen nach dem fünfundzwanzigsten Abschnitt, wenn
   - a) der Täter oder das Opfer Österreicher ist,
   - b) durch die Tat sonstige österreichische Interessen verletzt worden sind oder
@@ -691,16 +691,14 @@ in allen übrigen Fällen.
 - 6. sonstige strafbare Handlungen, zu deren Verfolgung Österreich, auch wenn sie im Ausland begangen worden sind, unabhängig von den Strafgesetzen des Tatorts verpflichtet ist;
 - 7. strafbare Handlungen, die ein Österreicher gegen einen Österreicher begeht, wenn beide ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland haben;
 - 8. Beteiligung (§ 12) an einer strafbaren Handlung, die der unmittelbare Täter im Inland begangen hat, sowie Hehlerei (§ 164) und Geldwäscherei (§ 165) in bezug auf eine im Inland begangene Tat;
-- 9. terroristische Vereinigung (§ 278b) und terroristische Straftaten (§ 278c) sowie damit im Zusammenhang begangene strafbare Handlungen nach den §§ 128 bis 131, 144 und 145 sowie 223 und 224, ferner Ausbildung für terroristische Zwecke (§ 278e) und Anleitung zur Begehung einer terroristischen Straftat (§ 278f) wenn
+- 9. terroristische Vereinigung (§ 278b) und terroristische Straftaten (§ 278c) sowie damit im Zusammenhang begangene strafbare Handlungen nach den §§ 128 bis 131, 144 und 145 sowie 223 und 224, ferner Terrorismusfinanzierung (§ 278d), Ausbildung für terroristische Zwecke (§ 278e), Anleitung zur Begehung einer terroristischen Straftat (§ 278f), Reisen für terroristische Zwecke (§ 278g) und damit im Zusammenhang begangene strafbare Handlungen nach den §§ 223 und 224 sowie Aufforderung zu terroristischen Straftaten und Gutheißung terroristischer Straftaten (§ 282a), wenn
   - a) der Täter zur Zeit der Tat Österreicher war oder wenn er die österreichische Staatsbürgerschaft später erworben hat und zur Zeit der Einleitung des Strafverfahrens noch besitzt,
-  - b) der Täter seinen Wohnsitz oder gewöhnlichen Aufenthalt im Inland hat,
+  - b) der Täter zur Zeit der Tat oder der Einleitung des Strafverfahrens seinen Wohnsitz oder gewöhnlichen Aufenthalt im Inland hatte oder hat,
   - c) die Tat zugunsten einer juristischen Person mit Sitz in Österreich begangen wurde,
   - d) die Tat gegen den Nationalrat, den Bundesrat, die Bundesversammlung, die Bundesregierung, einen Landtag, eine Landesregierung, den Verfassungsgerichtshof, den Verwaltungsgerichtshof, den Obersten Gerichtshof, sonst ein Gericht oder eine Behörde oder gegen die Bevölkerung der Republik Österreich begangen wurde,
   - e) die Tat gegen ein Organ der Europäischen Union oder eine gemäß den Verträgen zur Gründung der Europäischen Gemeinschaften oder dem Vertrag über die Europäische Union geschaffene Einrichtung mit Sitz in der Republik Österreich begangen wurde oder
   - f) der Täter zur Zeit der Tat Ausländer war, sich in Österreich aufhält und nicht ausgeliefert werden kann;
-- 10. Terrorismusfinanzierung (§ 278d), wenn
-  - a) der Täter zur Zeit der Tat Österreicher war oder wenn er die österreichische Staatsbürgerschaft später erworben hat und zur Zeit der Einleitung des Strafverfahrens noch besitzt oder
-  - b) der Täter zur Zeit der Tat Ausländer war, sich in Österreich aufhält und nicht ausgeliefert werden kann;
+(Anm.: Z 10 aufgehoben durch Art. 1 Z 4, BGBl. I Nr. 70/2018)
 - 11. Unvertretbare Darstellung wesentlicher Informationen über bestimmte Verbände (§ 163a) und Unvertretbare Berichte von Prüfern bestimmter Verbände (§ 163b), wenn die Hauptniederlassung oder der Sitz des Verbandes im Inland liegt.
 (2) Können die im Abs. 1 genannten Strafgesetze bloß deshalb nicht angewendet werden, weil sich die Tat als eine mit strengerer Strafe bedrohte Handlung darstellt, so ist die im Ausland begangene Tat gleichwohl unabhängig von den Strafgesetzen des Tatorts nach den österreichischen Strafgesetzen zu bestrafen.
 
@@ -1921,10 +1919,10 @@ ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tage
 (2) Hat die Tat eine der im § 170 Abs. 2 genannten Folgen, so sind die dort angedrohten Strafen zu verhängen.
 
 ## § 177a
-<!-- {"label":"§ 177a","id":"NOR12039052","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 177a","id":"NOR40208389","since":"2018-11-01","amended_by":"BGBl. I Nr. 70/2018"} -->
 
 **Herstellung und Verbreitung von Massenvernichtungswaffen**
-§ 177a. (1) Wer zur Massenvernichtung bestimmte und geeignete atomare, biologische oder chemische Kampfmittel
+§ 177a. (1) Wer zur Massenvernichtung bestimmte und geeignete nukleare, radiologische, biologische oder chemische Kampfmittel
 - 1. herstellt, verarbeitet oder zum Zweck der Herstellung entwickelt,
 - 2. in das Inland einführt, aus dem Inland ausführt oder durch das Inland durchführt oder
 - 3. erwirbt, besitzt oder einem anderen überläßt oder verschafft,
@@ -1932,7 +1930,7 @@ ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 (2) Weiß der Täter, daß die Kampfmittel in ein Gebiet gelangen sollen, in dem ein Krieg oder ein bewaffneter Konflikt ausgebrochen ist oder unmittelbar auszubrechen droht, so ist er mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, weiß er aber, daß die Kampfmittel zum Einsatz gelangen sollen, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
 
 ## § 177b
-<!-- {"label":"§ 177b","id":"NOR40132522","since":"2012-01-01","amended_by":"BGBl. I Nr. 103/2011"} -->
+<!-- {"label":"§ 177b","id":"NOR40208390","since":"2018-11-01","amended_by":"BGBl. I Nr. 70/2018"} -->
 
 **Unerlaubter Umgang mit Kernmaterial, radioaktiven Stoffen oder Strahleneinrichtungen**
 § 177b. (1) Wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag Kernmaterial herstellt, bearbeitet, verarbeitet, verwendet, besitzt, beseitigt, befördert, in das Inland einführt, aus dem Inland ausführt oder durch das Inland durchführt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
@@ -1942,7 +1940,7 @@ ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 - 3. eine lange Zeit andauernde Verschlechterung des Zustands eines Gewässers, des Bodens oder der Luft oder
 - 4. ein Beseitigungsaufwand, der 50 000 Euro übersteigt,
 entstehen kann.
-(3) Wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag Kernmaterial oder radioaktive Stoffe herstellt, bearbeitet, verarbeitet, verwendet, besitzt, beseitigt, befördert, in das Inland einführt, aus dem Inland ausführt oder durch das Inland durchführt und dadurch die Gefahr herbeiführt, dass Kernmaterial oder radioaktive Stoffe der Herstellung oder Verarbeitung von zur Massenvernichtung geeigneten atomaren Kampfmitteln zugänglich werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Ebenso ist zu bestrafen, wer eine der in Abs. 1 oder Abs. 2 erwähnten Handlungen gewerbsmäßig begeht.
+(3) Wer entgegen einer Rechtsvorschrift oder einem behördlichen Auftrag Kernmaterial oder radioaktive Stoffe herstellt, bearbeitet, verarbeitet, verwendet, besitzt, beseitigt, befördert, in das Inland einführt, aus dem Inland ausführt oder durch das Inland durchführt und dadurch die Gefahr herbeiführt, dass Kernmaterial oder radioaktive Stoffe der Herstellung oder Verarbeitung von zur Massenvernichtung geeigneten nuklearen oder radiologischen Kampfmitteln zugänglich werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Ebenso ist zu bestrafen, wer eine der in Abs. 1 oder Abs. 2 erwähnten Handlungen gewerbsmäßig begeht.
 (4) Wird durch eine der im Abs. 1 oder Abs. 2 erwähnten Handlungen die im § 171 Abs. 1 genannte Gefahr herbeigeführt, der Tier- oder Pflanzenbestand erheblich geschädigt oder eine lange Zeit andauernde Verschlechterung des Zustands eines Gewässers, des Bodens oder der Luft bewirkt, so ist der Täter mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen. Hat die Tat eine der im § 169 Abs. 3 genannten Folgen, so sind die dort angedrohten Strafen zu verhängen.
 (5) Der Begriff Kernmaterial bezeichnet Ausgangsmaterial und besonderes spaltbares Material sowie Ausrüstung, Technologie und Material, die dem Sicherheitskontrollsystem nach dem Sicherheitskontrollgesetz 1991, BGBl. Nr. 415/1992, unterliegen. Der Begriff radioaktive Stoffe bezeichnet Stoffe, die ein oder mehrere Radionuklide enthalten, sofern deren Aktivität oder Konzentration nach dem Stand der Technik im Zusammenhang mit dem Strahlenschutz nicht außer Acht gelassen werden kann; Gegenstände, die radioaktive Stoffe enthalten oder an deren Oberfläche sich solche Stoffe befinden, stehen radioaktiven Stoffen gleich. Unter Strahleneinrichtungen sind solche Geräte oder Anlagen zu verstehen, die, ohne radioaktive Stoffe zu enthalten, imstande sind, ionisierende Strahlung auszusenden, und deren Betrieb einer Bewilligungspflicht nach dem Strahlenschutzgesetz, BGBl. Nr. 227/1969 in der jeweils geltenden Fassung, unterliegt.
 
@@ -2968,15 +2966,15 @@ so ist der Täter mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu b
 ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. § 278 Abs. 4 gilt entsprechend.
 
 ## § 278b
-<!-- {"label":"§ 278b","id":"NOR40118725","since":"2010-07-01","amended_by":"BGBl. I Nr. 38/2010"} -->
+<!-- {"label":"§ 278b","id":"NOR40208391","since":"2018-11-01","amended_by":"BGBl. I Nr. 70/2018"} -->
 
 **Terroristische Vereinigung**
-§ 278b. (1) Wer eine terroristische Vereinigung (Abs. 3) anführt, ist mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen. Wer eine terroristische Vereinigung anführt, die sich auf die Drohung mit terroristischen Straftaten (§ 278c Abs. 1) oder Terrorismusfinanzierung (§ 278d) beschränkt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+§ 278b. (1) Wer eine terroristische Vereinigung (Abs. 3) anführt, ist mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen.
 (2) Wer sich als Mitglied (§ 278 Abs. 3) an einer terroristischen Vereinigung beteiligt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 (3) Eine terroristische Vereinigung ist ein auf längere Zeit angelegter Zusammenschluss von mehr als zwei Personen, der darauf ausgerichtet ist, dass von einem oder mehreren Mitgliedern dieser Vereinigung eine oder mehrere terroristische Straftaten (§ 278c) ausgeführt werden oder Terrorismusfinanzierung (§ 278d) betrieben wird.
 
 ## § 278c
-<!-- {"label":"§ 278c","id":"NOR40194053","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
+<!-- {"label":"§ 278c","id":"NOR40208392","since":"2018-11-01","amended_by":"BGBl. I Nr. 70/2018"} -->
 
 **Terroristische Straftaten**
 § 278c. (1) Terroristische Straftaten sind
@@ -2985,7 +2983,7 @@ ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. § 2
 - 3. erpresserische Entführung (§ 102),
 - 4. schwere Nötigung (§ 106),
 - 5. gefährliche Drohung nach § 107 Abs. 2,
-- 6. schwere Sachbeschädigung (§ 126) und Datenbeschädigung (§ 126a), wenn dadurch eine Gefahr für das Leben eines anderen oder für fremdes Eigentum in großem Ausmaß entstehen kann,
+- 6. schwere Sachbeschädigung (§ 126), Datenbeschädigung (§ 126a) und Störung der Funktionsfähigkeit eines Computersystems (§ 126b), wenn dadurch eine Gefahr für das Leben eines anderen oder für fremdes Eigentum in großem Ausmaß entstehen kann oder viele Computersysteme (§§ 126a Abs. 3, 126b Abs. 3) oder wesentliche Bestandteile der kritischen Infrastruktur (§§ 126a Abs. 4 Z 2, 126b Abs. 4 Z 2) beeinträchtigt werden,
 - 7. vorsätzliche Gemeingefährdungsdelikte (§§ 169, 171, 173, 175, 176, 177a, 177b, 178) oder vorsätzliche Beeinträchtigung der Umwelt (§ 180),
 - 8. Luftpiraterie (§ 185),
 - 9. vorsätzliche Gefährdung der Sicherheit der Luftfahrt (§ 186),
@@ -2996,7 +2994,7 @@ wenn die Tat geeignet ist, eine schwere oder längere Zeit anhaltende Störung d
 (3) Die Tat gilt nicht als terroristische Straftat, wenn sie auf die Herstellung oder Wiederherstellung demokratischer und rechtsstaatlicher Verhältnisse oder die Ausübung oder Wahrung von Menschenrechten ausgerichtet ist.
 
 ## § 278d
-<!-- {"label":"§ 278d","id":"NOR40153564","since":"2013-07-30","amended_by":"BGBl. I Nr. 134/2013"} -->
+<!-- {"label":"§ 278d","id":"NOR40208393","since":"2018-11-01","amended_by":"BGBl. I Nr. 70/2018"} -->
 
 **Terrorismusfinanzierung**
 § 278d. (1) Wer Vermögenswerte mit dem Vorsatz bereitstellt oder sammelt, dass sie, wenn auch nur zum Teil, zur Ausführung
@@ -3008,6 +3006,7 @@ wenn die Tat geeignet ist, eine schwere oder längere Zeit anhaltende Störung d
 - 6. einer strafbaren Handlung, die auf eine in den §§ 185 oder 186 geschilderte Weise gegen ein Schiff oder eine feste Plattform, gegen eine Person, die sich an Bord eines Schiffes oder auf einer festen Plattform befindet, gegen die Ladung eines Schiffes oder eine Schifffahrtseinrichtung begangen wird,
 - 7. der Beförderung eines Sprengsatzes oder einer anderen tödlichen Vorrichtung an einen öffentlichen Ort, zu einer staatlichen oder öffentlichen Einrichtung, einem öffentlichen Verkehrssystem oder einer Versorgungseinrichtung oder des Einsatzes solcher Mittel mit dem Ziel, den Tod oder eine schwere Körperverletzung eines anderen oder eine weitgehende Zerstörung des Ortes, der Einrichtung oder des Systems zu verursachen, sofern die Zerstörung geeignet ist, einen erheblichen wirtschaftlichen Schaden herbeizuführen,
 - 8. einer strafbaren Handlung, die den Tod oder eine schwere Körperverletzung einer Zivilperson oder einer anderen Person, die in einem bewaffneten Konflikt nicht aktiv an den Feindseligkeiten teilnimmt, herbeiführen soll, wenn diese Handlung auf Grund ihres Wesens oder der Umstände darauf abzielt, eine Bevölkerungsgruppe einzuschüchtern oder eine Regierung oder eine internationale Organisation zu einem Tun oder Unterlassen zu nötigen,
+- 9. einer sonstigen strafbaren Handlung nach § 278c Abs. 1, einer strafbaren Handlung nach den §§ 278e, 278f oder 278g oder der Anwerbung eines anderen zur Begehung einer terroristischen Straftat nach § 278c Abs. 1 Z 1 bis 9 oder 10,
 verwendet werden, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 (1a) Ebenso ist zu bestrafen, wer Vermögenswerte für
 - 1. eine andere Person, von der er weiß, dass sie Handlungen nach Abs. 1 begeht, oder
@@ -3028,6 +3027,12 @@ bereitstellt oder sammelt.
 **Anleitung zur Begehung einer terroristischen Straftat**
 § 278f. (1) Wer ein Medienwerk, das nach seinem Inhalt dazu bestimmt ist, zur Begehung einer terroristischen Straftat (§ 278c Abs. 1 Z 1 bis 9 oder 10) mit den im § 278e genannten Mitteln anzuleiten, oder solche Informationen im Internet in einer Art anbietet oder einer anderen Person zugänglich macht, um zur Begehung einer terroristischen Straftat aufzureizen, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer sich ein Medienwerk im Sinne des Abs. 1 oder solche Informationen aus dem Internet verschafft, um eine terroristische Straftat (§ 278c Abs. 1 Z 1 bis 9 oder 10) zu begehen.
+
+## § 278g
+<!-- {"label":"§ 278g","id":"NOR40208394","since":"2018-11-01","amended_by":"BGBl. I Nr. 70/2018"} -->
+
+**Reisen für terroristische Zwecke**
+§ 278g. Wer in einen anderen Staat reist, um eine strafbare Handlung nach den §§ 278b, 278c, 278e oder 278f zu begehen, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Die Strafe darf jedoch nach Art und Maß nicht strenger sein, als sie das Gesetz für die beabsichtigte Tat androht.
 
 ## § 279
 <!-- {"label":"§ 279","id":"NOR12029828","since":"1975-01-01"} -->
