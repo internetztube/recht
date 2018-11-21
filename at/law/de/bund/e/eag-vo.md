@@ -685,7 +685,7 @@ zB Staubsauger, Teppichkehrmaschinen, Geräte zum Nähen, Leuchten, Mikrowelleng
 zB Mobiltelefone, GPS-Geräte, Taschenrechner, Router, PCs, Drucker, Telefone.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40205499","since":"2018-07-06","amended_by":"BGBl. II Nr. 185/2018"} -->
+<!-- {"label":"Anl. 2","id":"NOR40205501","since":"2018-11-21","amended_by":"BGBl. II Nr. 185/2018"} -->
 
 **Anhang 2**
 **Von der Beschränkung des § 4 Abs. 1 ausgenommene Verwendungen**
@@ -773,7 +773,7 @@ zB Mobiltelefone, GPS-Geräte, Taschenrechner, Router, PCs, Drucker, Telefone.
 | 36. | Quecksilber als Inhibitor zur Vermeidung von Kathodensputtering bei DC-Plasmadisplays mit einem Gehalt von bis zu 30 mg pro Display | Am 1. Juli 2010 abgelaufen. |
 | 37. | Blei in der Beschichtung von Hochspannungsdioden auf der Grundlage eines Zinkborat-Glasgehäuses |
 | 38. | Cadmium und Cadmiumoxid in Dickschichtpasten, die auf Aluminium-gebundenem Berylliumoxid eingesetzt werden |
-| 39. | Cadmium in farbkonvertierenden II–VI-basierten LEDs ( 10 μg Cd je mm2 Licht emittierende Fläche) zur Verwendung in Halbleiter-Beleuchtungen oder Display-Systemen | Läuft am 1. Juli 2014 ab. |
+| 39a. | Cadmiumselenid in cadmiumhaltigen Halbleiter-Nanokristall-Quantenpunkten zur Wellenlängenwandlung in Anwendungen in Display-Beleuchtungen ( 0,2 μg Cd je mm2 Bildschirmfläche) | Läuft für alle Kategorien ab am 31. Oktober 2019. |
 | 40. | Cadmium in Fotowiderständen für analoge Optokoppler in professionellen Audioanlagen | Am 31. Dezember 2013 abgelaufen. |
 | 41. | Blei in Loten und Anschlussbeschichtungen von elektrischen und elektronischen Bauteilen und Beschichtungen von Leiterplatten zur Verwendung in Zündungsmodulen und anderen elektrischen und elektronischen Motorsteuerungssystemen, die aus technischen Gründen direkt auf dem oder im Kurbelgehäuse oder Zylinder von handgeführten Verbrennungsmotoren (Klassen SH:1, SH:2, SH:3 der Richtlinie 97/68/EG des Europäischen Parlaments und des Rates) angebracht werden müssen | Läuft am 31. Dezember 2018 ab.“ |
 
