@@ -52,9 +52,9 @@ language_status: "official"
 § 5. Hat die Abgabenbehörde die Grunderwerbsteuer mittels Bescheid nach § 201 BAO festgesetzt (§ 16 GrEStG 1987), so hat sie diese Tatsache der Justiz ohne unnötigen Aufschub elektronisch mitzuteilen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40171464","since":"2015-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40209477","since":"2018-11-22","amended_by":"BGBl. II Nr. 287/2018"} -->
 
-§ 6. Die Selbstberechnungserklärung nach § 12 GrEStG 1987 erfolgt im elektronischen Rechtsverkehr durch Bekanntgabe einer Vorgangsnummer (§ 1 Abs. 2) durch den Parteienvertreter.
+§ 6. Die Selbstberechnungserklärung nach § 12 GrEStG 1987 erfolgt im elektronischen Rechtsverkehr durch Bekanntgabe einer Vorgangsnummer (§ 1 Abs. 2) durch den Parteienvertreter. Wenn die Vorgangsnummer nicht durch den Parteienvertreter, der die Selbstberechnung vorgenommen hat, sondern durch einen anderen Parteienvertreter oder die Partei selbst dem Grundbuchsgericht bekannt gegeben wird, gilt auch das als wirksame Selbstberechnungserklärung.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40171465","since":"2015-07-01"} -->
