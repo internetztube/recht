@@ -100,12 +100,12 @@ language_status: "official"
 - 4. Prüfung der Einhaltung und Umsetzung des Standes der Technik gemäß § 7 Z 5 ArbeitnehmerInnenschutzgesetz, BGBl. Nr. 450/1994, insbesondere hinsichtlich bestehender schriftlicher Betriebsanweisungen gemäß § 14 Abs. 5 ArbeitnehmerInnenschutzgesetz zur Einhaltung des Arbeitnehmerschutzes im Eisenbahnbereich (zB „Schriftliche Betriebsanweisung Arbeitnehmerschutz – ÖBB 40“ der Österreichischen Bundesbahnen).
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40135663","since":"2012-01-24"} -->
+<!-- {"label":"§ 8","id":"NOR40209479","since":"2018-11-22","amended_by":"BGBl. II Nr. 288/2018"} -->
 
 **3. Teil**
 **Seilbahnrechtliches Verfahren**
 **Sicherheitsbericht**
-§ 8. (1) Im Rahmen eines Sicherheitsberichtes gemäß §§ 59 zweiter Satz und 60 des Seilbahngesetzes ist auch die Einhaltung der Anforderungen des Arbeitnehmerschutzes zu überprüfen und nachzuweisen.
+§ 8. (1) Im Rahmen eines Sicherheitsberichtes gemäß § 33 des Seilbahngesetzes ist auch die Einhaltung der Anforderungen des Arbeitnehmerschutzes zu überprüfen und nachzuweisen.
 (2) Sicherheitsberichte gemäß Abs. 1 haben zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmerschutzes insbesondere zu umfassen:
 - 1. Prüfung der Einhaltung der Sicherheits- und Gesundheitsschutzdokumente gemäß § 5 des ArbeitnehmerInnenschutzgesetzes, BGBl. Nr. 450/1994,
 - 2. Prüfung der Einhaltung der Unterlage für spätere Arbeiten gemäß § 8 des Bauarbeitenkoordinationsgesetzes (BauKG), BGBl. I Nr. 37/1999,
@@ -129,10 +129,10 @@ language_status: "official"
 - 7. Nachweis der Einhaltung und Umsetzung der Voraussetzungen gemäß § 8 Abs. 2 Z 6.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40135665","since":"2012-01-24"} -->
+<!-- {"label":"§ 10","id":"NOR40209480","since":"2018-11-22","amended_by":"BGBl. II Nr. 288/2018"} -->
 
-**Konzessionsverlängerung**
-§ 10. (1) Im Rahmen des Nachweises des sicheren und ordnungsgemäßen Betriebes gemäß § 28 Abs. 2 des Seilbahngesetzes ist jeweils auch die Einhaltung der Anforderungen des Arbeitnehmerschutzes zu überprüfen und nachzuweisen.
+**Konzessionsverlängerung, Generalrevision**
+§ 10. (1) Im Rahmen des Nachweises des sicheren und ordnungsgemäßen Betriebes gemäß § 28 Abs. 2 des Seilbahngesetzes oder im Rahmen der Generalrevision gemäß § 49a des Seilbahngesetzes ist jeweils auch die Einhaltung der Anforderungen des Arbeitnehmerschutzes zu überprüfen und nachzuweisen.
 (2) Nachweise gemäß Abs. 1 haben zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmerschutzes insbesondere zu umfassen:
 - 1. Prüfung der Aktualisierung und Umsetzung der Sicherheits- und Gesundheitsschutzdokumente gemäß § 5 ArbeitnehmerInnenschutzgesetz, BGBl. Nr. 450/1994, der Unterlage für spätere Arbeiten gemäß § 8 Bauarbeitenkoordinationsgesetz (BauKG), BGBl. I Nr. 37/1999 und der Explosionsschutzdokumente gemäß Verordnung explosionsfähige Atmosphären (VEXAT), BGBl. II Nr. 309/2004,
 - 2. Prüfung der Einhaltung und Umsetzung der Arbeitnehmerschutzvorschriften, insbesondere des ArbeitnehmerInnenschutzgesetzes, BGBl. Nr. 450/1994, und der Verordnungen in Durchführung des ArbeitnehmerInnenschutzgesetzes,
@@ -142,14 +142,14 @@ language_status: "official"
 - 6. Prüfung der Prüfbefunde über Abnahmeprüfungen und wiederkehrenden Prüfungen, insbesondere gemäß §§ 7 bis 11 Arbeitsmittelverordnung (AM-VO), BGBl. II Nr. 164/2000.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40198860","since":"2017-12-01","amended_by":"BGBl. II Nr. 307/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40209481","since":"2018-11-22","amended_by":"BGBl. II Nr. 288/2018"} -->
 
 **4. Teil**
 **Umweltverträglichkeitsprüfungsverfahren**
 **Umweltverträglichkeitsprüfung**
 § 11. (1) Im Rahmen eines Genehmigungsantrages gemäß § 5 Abs. 1 oder § 24a Abs. 1 des Umweltverträglichkeitsprüfungsgesetzes 2000 ist auch die Einhaltung der Anforderungen des Arbeitnehmerschutzes nachzuweisen.
 (2) Soweit im Rahmen des Genehmigungsantrages gemäß Abs. 1 eisenbahnrechtliche Verwaltungsvorschriften berührt sind und daher Gutachten gemäß §§ 31a Abs. 1, 32a Abs. 3 und 33a Abs. 1 des Eisenbahngesetzes vorzulegen sind, ist zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmerschutzes § 5 Abs. 2 Z 1 bis Z 6 anzuwenden.
-(3) Soweit im Rahmen des Genehmigungsantrages gemäß Abs. 1 seilbahnrechtliche Verwaltungsvorschriften berührt sind und daher Sicherheitsberichte gemäß §§ 59 zweiter Satz und 60 des Seilbahngesetzes vorzulegen sind, ist zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmerschutzes § 8 Abs. 2 Z 1 bis Z 6 anzuwenden.
+(3) Soweit im Rahmen des Genehmigungsantrages gemäß Abs. 1 seilbahnrechtliche Verwaltungsvorschriften berührt sind und daher Sicherheitsberichte gemäß § 33 des Seilbahngesetzes vorzulegen sind, ist zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmerschutzes § 8 Abs. 2 Z 1 bis Z 6 anzuwenden.
 (4) Soweit im Rahmen des Genehmigungsantrages gemäß Abs. 1 Verwaltungsvorschriften über die Binnenschifffahrt berührt sind und daher Nachweise gemäß § 48 des Schifffahrtsgesetzes vorzulegen sind, ist zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmerschutzes § 14 Abs. 2 Z 1 bis 6 anzuwenden.
 (5) Soweit im Rahmen des Genehmigungsantrages gemäß Abs. 1 Verwaltungsvorschriften über die Zivilluftfahrt berührt sind und daher Nachweise gemäß § 69 Abs. 1, § 78 Abs. 1, § 80b Abs. 1 und § 122 Abs. 1 LFG vorzulegen sind, ist zum Nachweis der Einhaltung der Anforderungen des Arbeitnehmer/innenschutzes § 17 Abs. 2 Z 1 bis 6 anzuwenden.
 
