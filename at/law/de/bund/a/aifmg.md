@@ -1214,7 +1214,7 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 § 73. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Finanzen betraut.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40195155","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 74","id":"NOR40208809","since":"2018-11-23","amended_by":"BGBl. I Nr. 76/2018"} -->
 
 **Inkrafttreten**
 § 74. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 35 bis 37, §§ 39 bis 46, § 56 Abs. 5 und 6 und § 60 mit 22. Juli 2013 in Kraft. § 60 tritt mit dem der Kundmachung folgenden Tag in Kraft. §§ 35 bis 37 und §§ 39 bis 46 gelten gemäß dem von der Europäischen Kommission nach Artikel 67 Abs. 6 der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte und erst ab dem darin bestimmten Zeitpunkt.
@@ -1226,6 +1226,7 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 (7) § 19 Abs. 6 Z 3, § 35 Abs. 3 Z 2, § 36 Abs. 3 Z 2, § 38 Abs. 1 Z 3, § 39 Abs. 5 Z 4, § 42 Abs. 2 Z 2 und § 47 Abs. 5 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 treten mit 1. Jänner 2017 in Kraft. § 10 Abs. 3 und § 60 Abs. 3 und 4 treten mit Ablauf des 31. Dezember 2016 außer Kraft.
 (8) § 2 Abs. 1 Z 36, § 2 Abs. 1 Z 42 lit. a und e, § 4 Abs. 6 und 8, § 7 Abs. 5 und § 10 Abs. 2, § 48 Abs. 8a Z 8 und Abs. 8c Z 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft. § 60 Abs. 8 tritt mit Ablauf des 2. Jänner 2018 außer Kraft.
 (9) § 1 Abs. 5, § 2 Abs. 1 Z 42, § 48 Abs. 1 Z 6 und 7, Abs. 1a, Abs. 5 Z 7 bis 9, Abs. 7 Z 11 bis 13, Abs. 8a Z 1, 2, 7 bis 10, Abs. 8c Z 11 bis 14, Abs. 8e, Abs. 8f und 12, § 49 Abs. 1 Z 3 lit. d, § 58 und § 67 Abs. 9 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2017 treten am ersten Tag des zweitfolgenden Monats nach der Nichtuntersagung durch die Europäische Kommission in Kraft. Der Bundesminister für Finanzen hat diesen Zeitpunkt im Bundesgesetzblatt kundzumachen.
+(10) § 15 und § 71 Abs. 2 Z 23 und 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2018 treten mit 1. Jänner 2019 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195157","since":"2017-07-27"} -->
