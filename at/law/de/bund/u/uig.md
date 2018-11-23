@@ -74,7 +74,7 @@ language_status: "official"
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 95/2015)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40173088","since":"2015-08-04","amended_by":"BGBl. I Nr. 95/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40209172","since":"2018-11-23","amended_by":"BGBl. I Nr. 74/2018"} -->
 
 **Mitteilungsschranken und Ablehnungsgründe**
 § 6. (1) Die Mitteilung von Umweltinformationen darf unterbleiben, wenn
@@ -85,7 +85,7 @@ language_status: "official"
 (2) Andere als die in § 4 Abs. 2 genannten Umweltinformationen sind unbeschadet der Mitteilungsschranken des Abs. 1 mitzuteilen, sofern ihre Bekanntgabe keine negativen Auswirkungen hätte auf:
 - 1. internationale Beziehungen, die Aufrechterhaltung der öffentlichen Sicherheit oder die umfassende Landesverteidigung;
 - 2. den Schutz von Umweltbereichen, auf die sich die Informationen beziehen;
-- 3. die Vertraulichkeit personenbezogener Daten, sofern ein schutzwürdiges Interesse an der Geheimhaltung im Sinne des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, besteht;
+- 3. die Vertraulichkeit personenbezogener Daten, sofern ein schutzwürdiges Interesse an der Geheimhaltung im Sinne der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, sowie des Datenschutzgesetzes, BGBl. I Nr. 165/1999 idF BGBl. I Nr. 24/2018, besteht;
 - 4. Geschäfts- oder Betriebsgeheimnisse, sofern diese durch innerstaatliches oder gemeinschaftliches Recht geschützt sind, um berechtigte wirtschaftliche Interessen, einschließlich des öffentlichen Interesses an der Wahrung der Geheimhaltung von statistischen Daten und des Steuergeheimnisses, zu schützen;
 - 5. Rechte an geistigem Eigentum;
 - 6. die Vertraulichkeit der Beratungen von informationspflichtigen Stellen, sofern eine derartige Vertraulichkeit gesetzlich vorgesehen ist;
@@ -138,10 +138,10 @@ oder
 - 3. Listen und Verzeichnisse betreffend in ihrem Besitz befindliche Umweltinformationen führen.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40113753","since":"2009-12-31","amended_by":"BGBl. I Nr. 128/2009"} -->
+<!-- {"label":"§ 9a","id":"NOR40209173","since":"2018-11-23","amended_by":"BGBl. I Nr. 74/2018"} -->
 
 **Nationales Schadstofffreisetzungs- und verbringungsregister (nationales PRTR)**
-§ 9a. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend ein der Öffentlichkeit frei und unentgeltlich zugängliches, internetgestütztes Schadstofffreisetzungs- und –verbringungsregister (nationales PRTR) einzurichten und zu führen. Er bedient sich der Umweltbundesamt GmbH (im Folgenden: Umweltbundesamt) als Dienstleister. Die Form der Übermittlung und die Aktualisierung der Informationen werden durch Verordnung geregelt.
+§ 9a. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend ein der Öffentlichkeit frei und unentgeltlich zugängliches, internetgestütztes Schadstofffreisetzungs- und –verbringungsregister (nationales PRTR) einzurichten und zu führen. Er bedient sich der Umweltbundesamt GmbH (im Folgenden: Umweltbundesamt) als Auftragsverarbeiter. Die Form der Übermittlung und die Aktualisierung der Informationen werden durch Verordnung geregelt.
 (2) Das nationale PRTR enthält:
 - 1. Informationen über die Freisetzungen der in Artikel 5 Abs. 1 Buchstabe a der Verordnung (EG) Nr. 166/2006 über die Schaffung eines Europäischen Schadstofffreisetzungs- und verbringungsregisters und zur Änderung der Richtlinien 91/689/EWG und 96/61/EG, ABl. Nr. L 33 vom 04.02.2006 S. 1 (im Folgenden als „EG-PRTR-V“ bezeichnet) genannten Schadstoffe, die von Betriebseinrichtungen (Art. 2 Z 4 EG-PRTR-V) mitgeteilt werden müssen, in denen eine oder mehrere der in Anhang I EG-PRTR-V genannten Tätigkeiten ausgeübt werden,
 - 2. Informationen über die Verbringung außerhalb des Standortes von in Artikel 5 Abs. 1 Buchstabe b EG-PRTR-V genannten Abfällen und von in Artikel 5 Abs. 1 Buchstabe c EG-PRTR-V genannten Schadstoffen in Abwasser, die von Betriebseinrichtungen mitgeteilt werden müssen, in denen eine oder mehrere der in Anhang I EG-PRTR-V genannten Tätigkeiten ausgeübt werden,
@@ -248,7 +248,7 @@ oder
 (6) Die Mitteilung von Umweltinformationen nach diesem Bundesgesetz ist soweit im eigenen Wirkungsbereich der Gemeinden und anderer Einrichtungen der Selbstverwaltung zu besorgen, als diese im Rahmen im eigenen Wirkungsbereich zu besorgender Angelegenheiten bundesgesetzlich übertragene Aufgaben im Bereich des Umweltschutzes wahrnehmen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40151694","since":"2013-06-19","amended_by":"BGBl. I Nr. 97/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40209174","since":"2018-11-23","amended_by":"BGBl. I Nr. 74/2018"} -->
 
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 10 Abs. 2 mit 1. Juli 1993 in Kraft. § 10 Abs. 2 tritt mit 1. Jänner 1995 in Kraft.
@@ -259,6 +259,7 @@ oder
 (6) § 1, § 2 samt Überschrift, § 3 samt Überschrift, § 4 samt Überschrift, § 5, § 6 samt Überschrift, § 7, § 8 Abs. 1, Abs. 3 und Abs. 5, § 9 samt Überschrift, § 10 samt Überschrift, § 11, § 12, § 16 sowie § 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2005 treten mit 14. Februar 2005 in Kraft.
 (7) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (8) § 8 Abs. 4 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig tritt § 8 Abs. 6 außer Kraft.
+(9) § 6 Abs. 2 Z 3 und § 9a Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2018 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40173094","since":"2015-08-04","amended_by":"BGBl. I Nr. 95/2015"} -->

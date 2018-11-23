@@ -40,12 +40,12 @@ language_status: "official"
 (3) Dieses Bundesgesetz gilt weder für Tätigkeiten, deren Hauptzweck die Landesverteidigung oder die internationale Sicherheit ist, noch für Tätigkeiten, deren alleiniger Zweck der Schutz vor Naturkatastrophen ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40105865","since":"2009-06-20"} -->
+<!-- {"label":"§ 4","id":"NOR40209167","since":"2018-11-23","amended_by":"BGBl. I Nr. 74/2018"} -->
 
 **Begriffsbestimmungen**
 § 4. Für dieses Bundesgesetz gelten folgende Begriffsbestimmungen:
 - 1. Als Umweltschaden gilt
-  - a) jede erhebliche Schädigung der Gewässer, das ist jeder Schaden, der erhebliche nachteilige Auswirkungen auf den ökologischen, chemischen oder mengenmäßigen Zustand oder das ökologische Potenzial der betreffenden Gewässer im Sinn des Wasserrechtsgesetzes 1959 (WRG 1959), BGBl. Nr. 215, hat und nicht durch eine Bewilligung in Anwendung des WRG 1959 gedeckt ist, und
+  - a) jede erhebliche Schädigung der Gewässer, das ist jeder Schaden, der erhebliche nachteilige Auswirkungen auf den ökologischen, chemischen oder mengenmäßigen Zustand oder das ökologische Potenzial der betreffenden Gewässer im Sinn des Wasserrechtsgesetzes 1959 (WRG 1959), BGBl. Nr. 215/1959, hat, mit Ausnahme der nachteiligen Auswirkungen, die in Anwendung des § 104a WRG 1959 bewilligt wurden, und
   - b) jede Schädigung des Bodens, das ist jede Bodenverunreinigung, die ein erhebliches Risiko einer Beeinträchtigung der menschlichen Gesundheit auf Grund der direkten oder indirekten Einbringung von Stoffen, Zubereitungen, Organismen oder Mikroorganismen in, auf oder unter den Grund verursacht.
 - 2. Als Schaden oder Schädigung gilt eine direkt oder indirekt eintretende feststellbare nachteilige Veränderung einer natürlichen Ressource oder Beeinträchtigung der Funktion einer natürlichen Ressource.
 - 3. Die unmittelbare Gefahr eines Umweltschadens ist gegeben, wenn die hinreichende Wahrscheinlichkeit besteht, dass ein solcher Schaden in naher Zukunft eintreten wird.
@@ -128,13 +128,17 @@ Der Betreiber hat unter denselben Voraussetzungen Anspruch auf Ersatz der ihm f�
 (4) Besondere staatsvertragliche Regelungen bleiben unberührt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40105872","since":"2009-06-20"} -->
+<!-- {"label":"§ 11","id":"NOR40209168","since":"2018-11-23","amended_by":"BGBl. I Nr. 74/2018"} -->
 
 **Umweltbeschwerde**
-§ 11. (1) Natürliche oder juristische Personen, die durch einen eingetretenen Umweltschaden in ihren Rechten verletzt werden können, können die Bezirksverwaltungsbehörde, in deren örtlichem Wirkungsbereich der behauptete Umweltschaden eingetreten ist, in einer schriftlichen Beschwerde dazu auffordern, im Sinn des § 6 und des § 7 Abs. 2 tätig zu werden. Das Recht zur Umweltbeschwerde steht auch dem Umweltanwalt (§ 2 Abs. 4 des Umweltverträglichkeitsprüfungsgesetzes 2000 UVP-G 2000, BGBl. Nr. 697/1993) und jenen Umweltorganisationen zu, die gemäß § 19 Abs. 7 UVP-G 2000 anerkannt sind, und zwar jeweils im Rahmen ihrer örtlichen Anerkennung.
+§ 11. (1) Natürliche oder juristische Personen, die durch einen eingetretenen Umweltschaden
+- 1. in ihren Rechten verletzt werden können,
+- 2. insofern betroffen sind, als sie in der Nutzung der natürlichen Ressourcen Gewässer oder Boden oder in der Nutzung der Funktionen dieser Ressourcen erheblich eingeschränkt werden können, oder
+- 3. ein ausreichendes Interesse an einem Verfahren gemäß § 6 und § 7 Abs. 2 haben,
+können die Bezirksverwaltungsbehörde, in deren örtlichem Wirkungsbereich der behauptete Umweltschaden eingetreten ist, in einer schriftlichen Beschwerde dazu auffordern, im Sinn des § 6 und des § 7 Abs. 2 tätig zu werden. Das Recht zur Umweltbeschwerde steht auch dem Umweltanwalt (§ 2 Abs. 4 des Umweltverträglichkeitsprüfungsgesetzes 2000 – UVP-G 2000, BGBl. Nr. 697/1993) und jenen Umweltorganisationen zu, die gemäß § 19 Abs. 7 UVP-G 2000 anerkannt sind, und zwar jeweils im Rahmen ihrer örtlichen Anerkennung. Ausreichendes Interesse im Sinn der Z 3 haben die in § 19 Abs. 1 Z 1 UVP-G 2000 genannten Personen.
 (2) Als Rechte im Sinn von Abs. 1 erster Satz gelten
 - 1. der Schutz des Lebens und der Gesundheit von Menschen sowie
-- 2. in Bezug auf Gewässer: bestehende Rechte im Sinn von § 12 Abs. 2 WRG 1959 und
+- 2. in Bezug auf Gewässer: bestehende Rechte im Sinn von § 12 Abs. 2 WRG 1959 sowie die Rechte des Fischereiberechtigten und
 - 3. in Bezug auf den Boden: das Eigentum oder sonstige dingliche Rechte an einer betroffenen Liegenschaft, nicht jedoch die Möglichkeit einer bloßen Minderung des Verkehrswerts.
 (3) In der Beschwerde ist unter Beifügung der sachlichen Informationen und Daten das Vorliegen der Voraussetzungen gemäß Abs. 1 glaubhaft zu machen. Sofern sie nicht selbst zuständig ist, hat die angerufene Bezirksverwaltungsbehörde diese Beschwerde unverzüglich an die nach § 9 zuständige Behörde weiterzuleiten und den Beschwerdeführer davon zu unterrichten.
 (4) Gelangt die Behörde zur Auffassung, dass keine Beschwerdeberechtigung im Sinn der Abs. 1 und 2 gegeben ist, kein Umweltschaden vorliegt oder alle erforderlichen Vorkehrungen oder Sanierungsmaßnahmen bereits getroffen wurden, so ist hierüber ein Bescheid zu erlassen.
@@ -189,13 +193,14 @@ Der Betreiber hat unter denselben Voraussetzungen Anspruch auf Ersatz der ihm f�
 § 17. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40105879","since":"2009-06-20"} -->
+<!-- {"label":"§ 18","id":"NOR40209169","since":"2018-11-23","amended_by":"BGBl. I Nr. 74/2018"} -->
 
 **Übergangsbestimmungen**
 § 18. Dieses Bundesgesetz ist nicht anzuwenden
 - 1. auf Schäden, die durch Emissionen, Ereignisse oder Vorfälle verursacht wurden, die vor dem Inkrafttreten dieses Bundesgesetzes stattgefunden haben,
 - 2. auf Schäden, die durch Emissionen, Ereignisse oder Vorfälle verursacht wurden, die nach dem Inkrafttreten dieses Bundesgesetzes stattgefunden haben, sofern sie auf eine Tätigkeit zurückzuführen sind, die unzweifelhaft vor dem Inkrafttreten dieses Bundesgesetzes beendet war, und
 - 3. auf Schäden, wenn seit den schadensverursachenden Emissionen, Ereignissen oder Vorfällen mehr als 30 Jahre vergangen sind.
+Bei Wasserkörpern, die sich am 30. April 2007 aufgrund von Tätigkeiten, die vor diesem Datum stattgefunden haben, nicht im Zielzustand nach der Richtlinie 2000/60/EG zur Schaffung eines Ordnungsrahmens für Maßnahmen der Gemeinschaft im Bereich der Wasserpolitik, Abl. Nr. L 327 vom 22.12.2000 S. 1 befanden, ist insoweit entsprechend den Vorgaben zur stufenweisen Zielerreichung gemäß Art. 4 dieser Richtlinie vorzugehen, als diese Tätigkeiten nicht weitere Emissionen, Ereignisse oder Vorfälle verursachen und daher keine weitere Verschlechterung des Zustands des betreffenden Wasserkörpers im Sinne des Art. 4 Abs. 5 lit. c der Richtlinie 2000/60/EG erfolgt
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40134816","since":"2011-12-29","amended_by":"BGBl. I Nr. 144/2011"} -->
@@ -211,10 +216,11 @@ Der Betreiber hat unter denselben Voraussetzungen Anspruch auf Ersatz der ihm f�
 (2) Mit der Vollziehung der §§ 2 Abs. 4 und 8 Abs. 6 ist der Bundesminister für Justiz betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40151697","since":"2013-06-19","amended_by":"BGBl. I Nr. 97/2013"} -->
+<!-- {"label":"§ 21","id":"NOR40209170","since":"2018-11-23","amended_by":"BGBl. I Nr. 74/2018"} -->
 
 **Inkrafttreten**
-§ 21. § 8 Abs. 1 erster Satz und § 13 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2013 treten mit 1. Jänner 2014 in Kraft.
+§ 21. (1) § 8 Abs. 1 erster Satz und § 13 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2013 treten mit 1. Jänner 2014 in Kraft.
+(2) § 4 Z 1 lit. a, § 11 Abs. 1 und 2 sowie § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2018 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40134817","since":"2011-12-29","amended_by":"BGBl. I Nr. 144/2011"} -->
