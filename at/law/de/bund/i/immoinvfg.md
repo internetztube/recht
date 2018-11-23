@@ -404,14 +404,14 @@ Erträge des Immobilienfonds dürfen insoweit nicht ausgeschüttet werden, als s
 § 39. Verletzt eine Depotbank Bestimmungen dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung oder eines Bescheides, so sind die §§ 70 Abs. 4 und 96 BWG mit der Maßgabe anzuwenden, dass an die Stelle des Konzessionsentzuges gemäß § 70 Abs. 4 Z 3 BWG, die Rücknahme der Bewilligung gemäß § 35 tritt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40204801","since":"2018-08-21","amended_by":"BGBl. I Nr. 67/2018"} -->
+<!-- {"label":"§ 40","id":"NOR40208817","since":"2018-11-23","amended_by":"BGBl. I Nr. 76/2018"} -->
 
 **Steuern**
 § 40. (1)
 - 1. Nach Maßgabe der Z 2 gelten
-  - a) Gewinne gemäß § 14 und
-  - b) entsprechend dem § 14 ermittelte Gewinne von AIF in Immobilien im Sinne des AIFMG, einschließlich Immobilienspezialfonds im Sinne des § 1 Abs. 3, deren Herkunftsmitgliedstaat Österreich ist, und die nicht unter § 7 Abs. 3 des Körperschaftsteuergesetzes 1988 fallen,
-an die Anteilinhaber in dem aus dem Anteilrecht sich ergebenden Ausmaß als ausgeschüttet (ausschüttungsgleiche Erträge). § 186 Abs. 1 letzter Satz und Abs. 5 des Investmentfondsgesetzes 2011 gelten sinngemäß. Die ausschüttungsgleichen Erträge sind steuerpflichtige Einnahmen und gelten bei nicht in einem Betriebsvermögen gehaltenen Anteilen als Einkünfte aus Kapitalvermögen. Nicht zu den steuerpflichtigen Einnahmen gehören Gewinne ausländischer Immobilien, wenn auf Grund eines Doppelbesteuerungsabkommens oder einer Maßnahme gemäß § 48 der Bundesabgabenordnung die Einkünfte dieser Immobilien von der Besteuerung ausgenommen sind. Ansonsten hat sowohl beim Ausgleich von Verlusten innerhalb als auch zwischen den einzelnen Gewinnarten gemäß § 14 Abs. 2 Z 1 bis 3 zunächst vorrangig der Gewinn mit Verlusten aus Immobilien desselben Staates und danach ein Ausgleich mit Immobilien eines anderen Staates zu erfolgen, sofern es sich nicht um Verluste aus Immobilien handelt, die in einem Staat gelegen sind, von denen die Einkünfte dieser Immobilie auf Grund eines Doppelbesteuerungsabkommens oder einer Maßnahme gemäß § 48 der Bundesabgabenordnung ausgenommen sind. Ein Ausgleich von Verlusten ausländischer Immobilien mit Gewinnen aus inländischen Immobilien oder mit Gewinnen aus Vermögen gemäß den §§ 32 und 33 ist jedenfalls unzulässig. Tatsächliche Ausschüttungen und die Auszahlung der Kapitalertragsteuer (§ 14 zweiter Satz) führen nicht zu Einkünften.
+  - a) Gewinne gemäß § 14 Abs. 2 Z 1 bis 2 und
+  - b) entsprechend dem § 14 Abs. 2 Z 1 bis 2 ermittelte Gewinne von AIF in Immobilien im Sinne des AIFMG, einschließlich Immobilienspezialfonds im Sinne des § 1 Abs. 3, deren Herkunftsmitgliedstaat Österreich ist, und die nicht unter § 7 Abs. 3 des Körperschaftsteuergesetzes 1988 fallen,
+an die Anteilinhaber in dem aus dem Anteilrecht sich ergebenden Ausmaß als ausgeschüttet (ausschüttungsgleiche Erträge). Die ausschüttungsgleichen Erträge sind steuerpflichtige Einnahmen und gelten bei nicht in einem Betriebsvermögen gehaltenen Anteilen als Einkünfte aus Kapitalvermögen. Nicht zu den steuerpflichtigen Einnahmen gehören Gewinne ausländischer Immobilien, wenn auf Grund eines Doppelbesteuerungsabkommens oder einer Maßnahme gemäß § 48 der Bundesabgabenordnung die Einkünfte dieser Immobilien von der Besteuerung ausgenommen sind. Ansonsten hat sowohl beim Ausgleich von Verlusten innerhalb als auch zwischen den einzelnen Gewinnarten gemäß § 14 Abs. 2 Z 1 bis 2 zunächst vorrangig der Gewinn mit Verlusten aus Immobilien desselben Staates und danach ein Ausgleich mit Immobilien eines anderen Staates zu erfolgen, sofern es sich nicht um Verluste aus Immobilien handelt, die in einem Staat gelegen sind, von denen die Einkünfte dieser Immobilie auf Grund eines Doppelbesteuerungsabkommens oder einer Maßnahme gemäß § 48 der Bundesabgabenordnung ausgenommen sind. Ein Ausgleich von Verlusten ausländischer Immobilien mit Gewinnen aus inländischen Immobilien ist jedenfalls unzulässig. Ein Ausgleich zwischen den Einkünften gemäß lit. a und b und anderen Einkünften ist unzulässig. Tatsächliche Ausschüttungen und die Auszahlung der Kapitalertragsteuer (§ 14 zweiter Satz) führen nicht zu Einkünften.
 - 2. Die ausschüttungsgleichen Erträge gelten beim Anteilinhaber unabhängig von der Art der Einkünfteermittlung zu folgenden Zeitpunkten als steuerpflichtige Einnahmen:
   - a) bei Auszahlung der Kapitalertragsteuer (§ 14 zweiter Satz) am Auszahlungstag;
   - b) ansonsten zum Zeitpunkt der Veröffentlichung der für die ertragsteuerliche Behandlung relevanten Daten durch die Meldestelle auf Grund einer fristgerechten Meldung;
@@ -433,8 +433,8 @@ durch Verordnung näher zu regeln.
 (4) Werden Anteilscheine oder Anteile an einem AIF in Immobilien nicht in tatsächlicher und rechtlicher Hinsicht an einen unbestimmten Personenkreis angeboten, und erfolgt eine Veranlagung, sind die Ausschüttungen oder als ausgeschüttet geltende Gewinne gemäß 14 Abs. 4 um ein Viertel zu erhöhen.
 (5) Bei der erstmaligen Anwendung der Abs. 1 bis 4 auf bereits bestehende Organismen sind der Ermittlung der dem § 14 Abs. 4 entsprechenden Aufwertungsgewinne die steuerlichen Anschaffungskosten der Immobilien zu Grunde zu legen, wobei § 30 Abs. 3 zweiter und dritter Satz des Einkommensteuergesetzes 1988 sinngemäß anzuwenden sind. Die bis zur erstmaligen Anwendung der Abs. 1 bis 4 entstandenen Aufwertungsgewinne können gleichmäßig auf das Jahr der erstmaligen Anwendung und die vier nächsten Geschäftsjahre verteilt werden.
 (6) Für Erträge, die nicht unter Abs. 1 Z 1 lit. a oder b fallen, gilt Folgendes:
-- 1. Für Einkünfte im Sinne des § 27 des Einkommensteuergesetzes 1988 ist § 186 Abs. 1 bis 4 des Investmentfondsgesetzes 2011 sinngemäß anzuwenden.
-- 2. Für andere Einkünfte ist § 186 Abs. 5 Z 2 bis 3 des Investmentfondsgesetzes 2011 sinngemäß anzuwenden.
+- 1. Für Einkünfte im Sinne des § 27 des Einkommensteuergesetzes 1988 sind § 186 Abs. 1 bis 4 und Abs. 6 und § 58 Abs. 2 zweiter Satz des Investmentfondsgesetzes 2011 sinngemäß anzuwenden.
+- 2. Für andere Einkünfte ist § 186 Abs. 5 Z 2 bis 3 und Abs. 6 des Investmentfondsgesetzes 2011 sinngemäß anzuwenden.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40173503","since":"2015-08-15","amended_by":"BGBl. I Nr. 115/2015"} -->
@@ -468,7 +468,7 @@ Bei AIF in Immobilien im Sinne des AIFMG gilt das Vermögen stets als nach den G
 § 43a. Kapitalanlagegesellschaften für Immobilien, die vor dem 22. Juli 2013 Tätigkeiten nach diesem Bundesgesetz ausüben, haben alle erforderlichen Maßnahmen zu setzen, um den aufgrund des AIFM-Gesetzes erlassenen Vorschriften nachzukommen und haben binnen eines Jahres nach Ablauf dieses Datums einen Antrag auf Konzession als AIFM zu stellen. Ansonsten entfällt die Berechtigung zur Verwaltung der Immobilienfonds.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40204802","since":"2018-08-21","amended_by":"BGBl. I Nr. 67/2018"} -->
+<!-- {"label":"§ 44","id":"NOR40208818","since":"2018-11-23","amended_by":"BGBl. I Nr. 76/2018"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. September 2003 in Kraft.
@@ -489,6 +489,7 @@ Bei AIF in Immobilien im Sinne des AIFMG gilt das Vermögen stets als nach den G
 (15) § 41 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2015 ist erstmals auf Erwerbsvorgänge nach dem 31. Dezember 2015 anzuwenden.
 (16) § 7 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 1. Jänner 2018 in Kraft. § 2 Abs. 12 und § 38 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft. § 38 Abs. 3 tritt mit Ablauf des 2. Jänner 2018 außer Kraft.
 (17) § 40 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2018 gilt für Geschäftsjahre von den §§ 40 oder 42 ImmoInvFG unterliegenden Gebilden, die nach dem 31. Dezember 2018 beginnen. Sind in den Einkünften nach § 40 Abs. 6 Wertsteigerungen enthalten, sind diese nur insoweit zu erfassen, als sie in Geschäftsjahren entstanden sind, die nach dem 31. Dezember 2018 beginnen.
+(18) § 40 Abs. 1 und Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2018 gilt für Geschäftsjahre von den §§ 40 oder 42 ImmoInvFG unterliegenden Gebilden, die nach dem 31. Dezember 2018 beginnen.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195249","since":"2017-07-27"} -->
