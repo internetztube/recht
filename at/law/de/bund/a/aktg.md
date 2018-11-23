@@ -2459,7 +2459,7 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 § 260. Für Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, gelten die §§ 201 bis 211, 260, 274 und 275 UGB sinngemäß, die §§ 268 bis 273 und 276 UGB gelten nicht.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40194649","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 262","id":"NOR40209520","since":"2018-11-23","amended_by":"BGBl. I Nr. 76/2018"} -->
 
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
@@ -2504,6 +2504,7 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 (38) § 86 Abs. 7 bis 9, § 108 Abs. 1 und 2 sowie § 110 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2017 treten mit 1. Jänner 2018 in Kraft. § 86 Abs. 7 bis 9 ist auf Wahlen und Entsendungen in den Aufsichtsrat anzuwenden, die nach dem 31. Dezember 2017 erfolgen. Bestehende Aufsichtsratsmandate bleiben davon unberührt; das Mindestanteilsgebot ist bei einem Nachrücken von vor dem 1. Jänner 2018 gewählten oder entsandten Ersatzmitgliedern zu beachten.
 (38) § 66a in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2017 tritt mit 1. Jänner 2018 in Kraft.
 (39) § 3, § 95 Abs. 5, § 107 Abs. 3, § 148 Abs. 2a, § 221a Abs. 4, § 225 Abs. 2a und § 240 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
+(40) § 10 und § 111 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2018 treten mit 1. Jänner 2019 in Kraft. § 262 Abs. 30 tritt mit Ablauf des 31. Dezember 2018 außer Kraft.
 
 ## § 266
 <!-- {"label":"§ 266","id":"NOR40109421","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
