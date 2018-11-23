@@ -2746,7 +2746,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40203210","since":"2018-06-15","amended_by":"BGBl. I Nr. 36/2018"} -->
+<!-- {"label":"§ 200","id":"NOR40208805","since":"2018-11-23","amended_by":"BGBl. I Nr. 76/2018"} -->
 
 **Inkrafttreten**
 § 200. (1) Dieses Bundesgesetz tritt mit 1. September 2011 in Kraft.
@@ -2776,7 +2776,8 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 (22) § 164 Abs. 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 1. Jänner 2018 in Kraft. § 3 Abs. 2 Z 18, § 3 Abs. 2 Z 34, § 5 Abs. 2 Z 3, § 6 Abs. 2 Z 12 lit. a bis c, § 8 Abs. 2, § 10 Abs. 5, § 18 Abs. 1 Z 1, § 18 Abs. 1 Z 1 lit. c, § 18 Abs. 1 Z 2 und 3, § 18 Abs. 1 Z 3 lit. a, § 18 Abs. 2 Z 1 bis 3, § 18 Abs. 3, § 19 Abs. 3, § 42 Abs. 1 Z 2 und Z 3, § 42 Abs. 2 lit. b, § 46 Abs. 1, § 67 Abs. 2 Z 1, § 134 Abs. 4, § 145 Abs. 1 Z 9 und 10, § 145 Abs. 2 Z 3 lit. d, § 145 Abs. 4, § 147 Abs. 2, § 190 Abs. 2 Z 11, Abs. 3 Z 6 und Abs. 4 Z 6 und § 195 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft. § 190a Abs. 5 und § 193 Abs. 2 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 (23) § 10 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2017 tritt mit 1. September 2018 in Kraft.
 (24) § 193 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 tritt mit 1. Juni 2018 in Kraft.
-(26) § 10 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2018 tritt mit 1. September 2018 in Kraft.
+(25) § 10 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2018 tritt mit 1. September 2018 in Kraft.
+(26) Das Inhaltsverzeichnis zu § 84a, § 84a samt Überschrift, § 166 Abs. 2 und § 196 Abs. 2 Z 21 und 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2018 treten mit 1. Jänner 2019 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40200808","since":"2018-04-25"} -->
