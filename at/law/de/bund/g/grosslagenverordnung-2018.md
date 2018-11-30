@@ -13,7 +13,7 @@ language_status: "official"
 # Großlagenverordnung 2018
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40205526","since":"2018-07-24"} -->
+<!-- {"label":"§ 1","id":"NOR40209763","since":"2018-11-30","amended_by":"BGBl. II Nr. 299/2018"} -->
 
 **Großlagen**
 § 1. Für die Weinbauflächen innerhalb der nachfolgend angeführten Weinbaugebiete werden folgende Großlagen festgesetzt:
@@ -49,9 +49,7 @@ language_status: "official"
   - w) Kremser Sandgrube: die Rieden Thalland, Obere Sandgrube, Weinzierlberg, Holzgasse, Thurnerberg, Gebling, Marthal, Kapuzinerberg, Steinbad und Wolfsgraben;
   - x) Kremser Kreuzberg: die Rieden Steiner Hund, Hinters Kirchl, Grillenparz, Schreck, Braunsdorfer, Steiner Goldberg, Wachtberg, Kögl, Faucha, Spiegel und Kremserl;
   - y) Kremser Sommerleithen: die Rieden Obere Sommerleiten, Lemberg, Aufeneck, Satzen, Retter, Groß Rehberg, Küberg, Leithaus, Frauenberg und Im Berg.
-- 3. Weinbaugebiet Südsteiermark:
-  - a) Eichberg: im politischen Bezirk Leibnitz die Gemeinden: Leutschach an der Weinstraße mit den Katastralgemeinden Eichberg-Trautenburg und Kranach, von der Gemeinde St. Johann/Saggautal die Katastralgemeinden Eichberg-Arnfels und St. Johann/Saggautal, von der Gemeinde Großklein die Katastralgemeinden Oberfahrenbach, Nestelberg b. Großklein, Mattelsberg und Nestelbach und von der Gemeinde Heimschuh die Katastralgemeinden Nestelberg b. Heimschuh und Unterfahrenbach;
-  - b) Sausal: im politischen Bezirk Leibnitz die Gemeinden Kitzeck im Sausal, Lang, Lebring-St. Margarethen, Pistorf, St. Andrä-Höch, St. Nikolai im Sausal, Tillmitsch, Weitendorf, Wildon, von der Gemeinde Gleinstätten die Katastralgemeinde Sausal bei Pistorf, von der Gemeinde Heimschuh die Weinbauflächen links der Sulm, von der Gemeinde Leibnitz die Katastralgemeinden Grottenhofen, Kaindorf an der Sulm und Kogelberg.
+(Anm.: Z 3 aufgehoben durch BGBl. II Nr. 299/2018)
 - 4. Weinbaugebiet Vulkanland Steiermark:
   - a) Oststeiermark: politische Bezirke Hartberg-Fürstenfeld und Weiz.
   - 5. Weinbaugebiet Wien:
