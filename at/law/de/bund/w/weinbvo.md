@@ -13,12 +13,12 @@ language_status: "official"
 # Weinbezeichnungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40205515","since":"2018-07-24","amended_by":"BGBl. II Nr. 184/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40205525","since":"2018-11-30","amended_by":"BGBl. II Nr. 184/2018"} -->
 
 **Bezeichnungen für Qualitätswein und Landwein**
 § 1. (1) Folgend Bezeichnungen dürfen auf den Etiketten von Qualitätswein angegeben werden:
 (Anm.: Z 1 aufgehoben durch Art. 1 Z 1, BGBl. II Nr. 184/2018)
-- 2. Begriffe wie „Selection“ („Selektion“), „Tradition“, „Auswahl“, „Ausstich“, „Classic“ („Klassik“) oder „Jubiläumswein“: für Qualitätswein, soweit das Etikett Informationen über die Auswahlkriterien enthält; diese Bezeichnungen dürfen nur für Jahrgangsweine mit besten erkennbaren Eigenschaften hinsichtlich ihrer sortentypischen Eigenart und Herkunft verwendet werden (in Verbindung mit „Schilcher“ ist Z 10 anzuwenden);
+- 2. Begriffe wie „Selection“ („Selektion“), „Tradition“, „Auswahl“, „Ausstich“, „Classic“ („Klassik“) oder „Jubiläumswein“; diese Bezeichnungen dürfen nur für Jahrgangsweine mit besten erkennbaren Eigenschaften hinsichtlich ihrer sortentypischen Eigenart und Herkunft verwendet werden; bei Prädikatsweinen sind diese Begriffe sowie die Begriffe (große) Reserve und Premium unzulässig. Begriffe wie „Classic“ oder „Klassik“ sind ausschließlich bei Weinen mit der Bezeichnung „Weststeiermark DAC“ der Kategorie Gebietswein mit der traditionellen Bezeichnung Schilcher zulässig.
 - 3. Begriffe wie „Jungfernwein“ oder „Erste Lese“: für Qualitätswein, der aus Trauben erstmals ertragsfähiger Weingärten gewonnen wurde;
 - 4. Begriffe wie „Martiniwein“, „Leopoldiwein“, „Nikolowein“, „Weihnachtswein“, „Stefaniwein“ oder „Dreikönigswein“ oder „...lese“: für Qualitätswein, der aus Trauben gewonnen wurde, die an den betreffenden Tagen gelesen wurden, soweit das Etikett Informationen über das Lesedatum enthält;
 - 5. die Angabe einer Weinbauregion als Zusatzbezeichnung für Qualitätswein, wobei die Schriftzeichen höchstens so hoch sein dürfen wie die für die Bezeichnung des Weinbaugebiets verwendeten; zulässig sind die Angaben „steirischer Qualitätswein“ sowie „steirischer Landwein“ zusätzlich zur Angabe des Weinbaugebietes Steiermark bzw. der Weinbauregion Steirerland;
