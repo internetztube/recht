@@ -156,7 +156,7 @@ Neuanpflanzungen sind nur für folgende Zwecke zulässig:
 Werden auf Grund von Vereinbarungen der Länder nach Artikel 15a B-VG in Angelegenheiten des Weinbaues Kommissionen mit Kontrollaufgaben betraut, so haben die Behörden und die Weinbautreibenden diesen Kommissionen, aber auch den einzelnen von den Vertragspartner bestellten Kommissionsmitgliedern, alle erforderlichen Auskünfte zu erteilen und Beweise vorzulegen oder zugänglich zu machen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40016534","since":"2014-11-05","amended_by":"LGBl. Nr. 46/2014"} -->
+<!-- {"label":"§ 11","id":"LBG40020362","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
 
 **§ 11**
 **Weinbaukataster**
@@ -185,7 +185,7 @@ Werden auf Grund von Vereinbarungen der Länder nach Artikel 15a B-VG in Angeleg
 | Neigungsklasse 4 | über 40 % und für Terrassenweingärten, wenn ihre Terrassenabstützungen durch bauliche Vorkehrungen, wie zB durch Steinmauern, gesichert sind und die Hangneigung mehr als 26 % beträgt |
 | Neigungsklasse 5 | für Weingärten mit einer Hangneigung über 50 % und für Terrassenweingärten, wenn ihre Terrassenabstützungen durch bauliche Vorkehrungen, wie zB durch Steinmauern, gesichert sind und die Hangneigung mehr als 40 % beträgt. |
 Höhere Neigungsklassen, die auf Teilflächen in einer Länge von unter 30 m auftreten, sind der angrenzenden niedrigeren Neigungsklasse zuzuzählen.
-(4) Die Bezirksverwaltungsbehörde hat sich bei der Führung des Bezirksweinbaukatasters der automationsunterstützten Datenverarbeitung zu bedienen.
+(4) Die im Bezirksweinbaukataster enthaltenen personenbezogenen Daten dürfen automationsunterstützt verarbeitet werden.
 (5) Die Weinbautreibenden haben bei der nach Lage der Weingarten- oder Rodungsflächen zuständigen Bezirksverwaltungsbehörde mittels Meldebogens die für die Fortführung des Bezirksweinbaukatasters erforderlichen Angaben gemäß Abs. 2 binnen dreier Monate nach Eintritt einer Änderung in den Weinbau-, Besitz- oder Bewirtschaftungsverhältnissen zu machen.
 Bei Änderung in den Besitz- oder Bewirtschaftungsverhältnissen ist die Meldung von jener Person zu erstatten, die den Weingarten in Hinkunft bewirtschaften wird. Ist sie nicht Eigentümerin des Weingartens, ist die Meldung von der Eigentümerin oder dem Eigentümer mit zu unterfertigen.
 (6) Die Betreiberinnen und Betreiber von Schnittweingärten zur Gewinnung von Unterlagsreben haben der Bezirksverwaltungsbehörde binnen dreier Monate nach dem Pflanzen Ort, Größe (und Rebsorten) des Schnittweingartens zu melden.
@@ -193,11 +193,11 @@ Bei Änderung in den Besitz- oder Bewirtschaftungsverhältnissen ist die Meldung
 (8) Die Landesregierung hat ein Muster des Meldebogens mit Verordnung kundzumachen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40016535","since":"2014-11-05","amended_by":"LGBl. Nr. 46/2014"} -->
+<!-- {"label":"§ 12","id":"LBG40020363","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
 
 **§ 12**
-**Übermittlung von Daten**
-(1) Die Daten des Bezirksweinbaukatasters können
+**Übermittlung von personenbezogenen Daten**
+(1) Die personenbezogenen Daten des Bezirksweinbaukatasters können
 - 1. zum Zwecke des Vollzuges des Weingesetzes 2009, BGBl. I Nr. 111/2009, in der Fassung des Gesetzes BGBl. I Nr. 189/2013, an die für den Vollzug des Weingesetzes zuständige Bezirksverwaltungsbehörde beziehungsweise Bundeskellereiinspektion sowie
 - 2. an andere Dienststellen, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben eine wesentliche Voraussetzung bildet, übermittelt werden.
 (2) Die Bezirksverwaltungsbehörde hat auf Antrag dem zuständigen Vermessungsamt Auskunft über jede Änderung der Benützungsart der Grundstücke des Bezirksweinbaukatasters zu erteilen.
@@ -265,8 +265,9 @@ Durch dieses Gesetz werden folgende Verordnungen der Europäischen Union ausgef�
 Die Verordnung der Landesregierung LGBl. Nr. 54/1982, mit der ein Muster des Meldebogens nach dem Weinbaugesetz 1980 festgelegt wurde, gilt als Verordnung im Sinne dieses Gesetzes.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40016540","since":"2014-11-05","amended_by":"LGBl. Nr. 46/2014"} -->
+<!-- {"label":"§ 17","id":"LBG40020364","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
 
 **§ 17**
 **Inkrafttreten, Außerkrafttreten**
-§ 2 Abs. 1, 2, 2a, 3, 5 und 6, § 3 Abs. 1 und 5, §§ 4 und 4a, § 5 Abs. 1 bis 3, § 7 Abs. 1, § 11 Abs. 2, 5 und 6, § 12 Abs. 1, § 13 Abs. 2, 3 und 5, §§ 15 und 16 in der Fassung des Gesetzes LGBl. Nr. 46/2014 treten mit dem auf die Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 5 Abs. 6.
+(1) § 2 Abs. 1, 2, 2a, 3, 5 und 6, § 3 Abs. 1 und 5, §§ 4 und 4a, § 5 Abs. 1 bis 3, § 7 Abs. 1, § 11 Abs. 2, 5 und 6, § 12 Abs. 1, § 13 Abs. 2, 3 und 5, §§ 15 und 16 in der Fassung des Gesetzes LGBl. Nr. 46/2014 treten mit dem auf die Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 5 Abs. 6.
+(2) § 11 Abs. 4 und § 12 in der Fassung des Gesetzes LGBl. Nr. 63/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.

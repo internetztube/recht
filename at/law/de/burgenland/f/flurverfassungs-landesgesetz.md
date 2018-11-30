@@ -1276,6 +1276,15 @@ begeht eine Verwaltungsübertretung und wird unbeschadet einer allfälligen stra
 **§ 107**
 Alle Amtshandlungen und schriftlichen Ausfertigungen in Angelegenheiten dieses Gesetzes sind von den durch landesrechtliche Vorschriften vorgesehenen Gebühren und Verwaltungsabgaben befreit.
 
+## § 107a
+<!-- {"label":"§ 107a","id":"LBG40020347","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
+
+**Verwendung personenbezogener Daten**
+**§ 107a**
+(1) Die Agrarbehörde ist im Rahmen ihrer Zuständigkeit bei der Durchführung von Zusammenlegungsverfahren land- und forstwirtschaftlicher Grundstücke und Flurbereinigungsverfahren berechtigt, die für die Vollziehung dieses Gesetzes erforderlichen personenbezogenen Daten (insbesondere Name, Kontaktdaten, Geburtsdaten, Grundbuchsdaten und Bankverbindungsdaten der betroffenen Grundeigentümerinnen und Grundeigentümer) zu verarbeiten.
+(2) Die Agrargemeinschaften sind berechtigt, die zum Zweck der Wahrnehmung ihrer gesetzlichen Aufgaben erforderlichen personenbezogenen Daten (insbesondere Name, Kontaktdaten, Geburtsdaten, Grundbuchsdaten und Bankverbindungsdaten der betroffenen Grundeigentümerinnen und Grundeigentümer) zu verarbeiten.
+(3) Die in Abs. 2 genannten personenbezogenen Daten sind an die Agrarbehörde zum Zweck der Wahrnehmung ihrer Aufgaben als Aufsichtsbehörde zu übermitteln. Die Agrarbehörde ist ermächtigt, diese personenbezogenen Daten mittels automationsunterstützter Datenverarbeitung zu verarbeiten.
+
 ## § 108
 <!-- {"label":"§ 108","id":"LBG12001497","since":"1970-10-22"} -->
 
@@ -1285,9 +1294,10 @@ Alle Amtshandlungen und schriftlichen Ausfertigungen in Angelegenheiten dieses G
 (2) Die Agrarbehörde hat innerhalb von drei Monaten nach Inkrafttreten dieses Gesetzes für sämtliche Agrargemeinschaften Satzungen zu erlassen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"LBG40016016","since":"2014-01-01","amended_by":"LGBl. Nr. 1/2014"} -->
+<!-- {"label":"§ 109","id":"LBG40020348","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 **§ 109**
 (1) § 14 Abs. 3, § 16b Abs. 8 bis 10, § 20 Abs. 5, § 26 Abs. 1, § 27b Abs. 1, § 88 Abs. 2 bis 4, §§ 88a, 95 Abs. 3, § 98 Abs. 1 und 2, §§ 99 und 100 Abs. 1, 4 und 5 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 30 Abs. 2.
 (2) § 88a in der Fassung des Gesetzes LGBl. Nr. 1/2014 tritt mit 1. Jänner 2014 in Kraft.
+(3) § 107a in der Fassung des Gesetzes LGBl. Nr. 63/2018 tritt mit dem der Kundmachung folgenden Tag in Kraft.

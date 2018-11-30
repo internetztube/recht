@@ -736,6 +736,14 @@ Ansuchen, Bestätigungen, Bescheide oder Zeugnisse auf Grund dieses Gesetzes ode
 - 7. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1;
 - 8. Richtlinie 2013/25/EU zur Anpassung bestimmter Richtlinien im Bereich des Niederlassungsrechts und des freien Dienstleistungsverkehrs aufgrund des Beitritts der Republik Kroatien, ABl. Nr. L 158 vom 10.06.2013 S. 368.
 
+## § 32b
+<!-- {"label":"§ 32b","id":"LBG40020356","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
+
+**§ 32b**
+**Verwendung personenbezogener Daten**
+(1) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle ist berechtigt, die zum Zweck der Wahrnehmung ihrer gesetzlichen Aufgaben erforderlichen personenbezogenen Daten zu verarbeiten.
+(2) Die in Abs. 1 genannten personenbezogenen Daten sind an die Landesregierung zum Zweck der Wahrnehmung ihrer Aufgaben als Aufsichtsbehörde zu übermitteln. Die Landesregierung ist ermächtigt, diese mittels automationsunterstützter Datenverarbeitung zu verarbeiten.
+
 ## § 33
 <!-- {"label":"§ 33","id":"LBG40017562","since":"2015-12-11","amended_by":"LGBl. Nr. 58/2015"} -->
 
@@ -769,7 +777,7 @@ Mit diesem Gesetz werden folgende Richtlinien umgesetzt:
 - 12. Richtlinie 2016/801/EU.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40020246","since":"2018-10-02","amended_by":"LGBl. Nr. 51/2018"} -->
+<!-- {"label":"§ 34","id":"LBG40020355","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
 
 **§ 34**
 **Inkrafttreten, Außerkrafttreten**
@@ -778,3 +786,4 @@ Mit diesem Gesetz werden folgende Richtlinien umgesetzt:
 (3) Die Änderungen im Inhaltsverzeichnis, § 1 Abs. 1 und 2, §§ 4, 7 Abs. 9, §§ 8, 9 Abs. 1 und 3, § 11a Abs. 1, §§ 11b und 11c, die Überschrift zu § 13, § 13 Abs. 1, §§ 14, 14b Abs. 5, §§ 14c, 15 Abs. 1, 4 und 5, § 18d Abs. 3 bis 6, § 18e Abs. 1 und 2, § 18f Abs. 1, § 18g Abs. 1 und 3, § 18h Abs. 1, §§ 19, 20, 21a, 24 Abs. 1a, § 26 Abs. 2, §§ 32a, 33 Abs. 4 bis 7 und § 33a in der Fassung des Gesetzes LGBl. Nr. 58/2015 treten mit dem auf die Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 13 Abs. 4 und § 18j.
 (4) §§ 30a und 33a in der Fassung des Gesetzes LGBl. Nr. 23/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) § 33a in der Fassung des Gesetzes LGBl. Nr. 51/2018 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(5) Die Änderung des Inhaltsverzeichnisses und § 32b in der Fassung des Gesetzes LGBl. Nr. 63/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.

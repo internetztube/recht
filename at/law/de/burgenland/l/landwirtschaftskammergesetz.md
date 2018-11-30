@@ -138,13 +138,13 @@ Die Landesregierung hat Entwürfe zu Landesgesetzen zeitgerecht zur Begutachtung
 (7) Die Geschäftsordnung, die Dienst- und Besoldungsordnung sowie die Vorschriften über den Pensionsfonds bedürfen zu ihrer Gültigkeit der Genehmigung der Landesregierung. Wird die Genehmigung erteilt, so wird der Beschluss mit dem Zeitpunkt der Beschlussfassung wirksam.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40015706","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 10","id":"LBG40020358","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
 
 **§ 10**
-**Daten**
-(1) Die Landwirtschaftskammer ist ermächtigt, persönliche, auf die Ausübung der Tätigkeit, insbesondere auch auf das Dienst- oder Beschäftigungsverhältnis bezogene Daten der Mitglieder, soweit sie eine wesentliche Voraussetzung zur Wahrnehmung der der Landwirtschaftskammer gesetzlich übertragenen Aufgaben bilden, automationsunterstützt zu ermitteln und zu verarbeiten. Dazu zählen auch die für die Durchführung von Wahlen und Befragungen erforderlichen Daten nach Abs. 4.
+**Personenbezogene Daten**
+(1) Die Landwirtschaftskammer ist ermächtigt, personenbezogene, auf die Ausübung der Tätigkeit, insbesondere auch auf das Dienst- oder Beschäftigungsverhältnis bezogene Daten der Mitglieder, soweit sie eine wesentliche Voraussetzung zur Wahrnehmung der der Landwirtschaftskammer gesetzlich übertragenen Aufgaben bilden, automationsunterstützt zu ermitteln und zu verarbeiten. Dazu zählen auch die für die Durchführung von Wahlen und Befragungen erforderlichen personenbezogenen Daten nach Abs. 4.
 (2) Die Übermittlung von Daten nach Abs. 1 an die land- und forstwirtschaftlichen Interessenvertretungen anderer Länder sowie an Dachorganisationen gesetzlicher Interessenvertretungen (§ 6 Abs. 3) ist zulässig.
-(3) Die Landwirtschaftskammer darf den kollektivvertragsfähigen freiwilligen Berufsvereinigungen zur eigenen Verwendung bei der Vertretung ihrer Mitglieder Daten über Name, Anschrift, Art der Tätigkeit, Geburtsdatum, Beschäftigungsart und Sozialversicherungsnummer und weitere Daten nach Abs. 1 mitteilen. Wenn Gesamtinteressen der Mitglieder vertreten werden sollen, sind die Daten in einer Form, bei der eine Zuordnung zu bestimmten Personen nicht möglich ist, mitzuteilen.
+(3) Die Landwirtschaftskammer darf den kollektivvertragsfähigen freiwilligen Berufsvereinigungen zur eigenen Verwendung bei der Vertretung ihrer Mitglieder personenbezogene Daten über Name, Anschrift, Art der Tätigkeit, Geburtsdatum, Beschäftigungsart und Sozialversicherungsnummer und weitere Daten nach Abs. 1 mitteilen. Wenn Gesamtinteressen der Mitglieder vertreten werden sollen, sind die personenbezogenen Daten in einer Form, bei der eine Zuordnung zu bestimmten Personen nicht möglich ist, mitzuteilen.
 (4) Die Landwirtschaftskammer ist ermächtigt, bei Anlegung des Mitgliederverzeichnisses jene personenbezogenen Daten, die eine wesentliche Voraussetzung zur Wahrnehmung der den Wahlbehörden gesetzlich übertragenen Aufgaben bilden, wie Name, Anschrift, Art der Tätigkeit, Geburtsdatum, Beschäftigungsart, Sozialversicherungsnummer, Name des Ehegatten oder des eingetragenen Partners sowie der Eltern und der Kinder, Aktenzeichen des Einheitswertbescheides, Höhe des Einheitswertes und landwirtschaftlich genutzte Fläche automationsunterstützt zu ermitteln und zu verarbeiten. Diese Daten sind auch zur Anlage des Wählerverzeichnisses (§ 49) heranzuziehen.
 
 ## § 11
@@ -1282,7 +1282,7 @@ Der Befragungstag kann mit dem Tag der Wahl der Mitglieder der Vollversammlung z
 (6) § 21 Abs. 7 und § 23 Abs. 6 gelten sinngemäß auch für solche Personen, die im Zeitpunkt des Inkrafttretens dieser Bestimmung bereits einen Anspruch auf Leistungen, etwa auch aufgrund einer Vereinbarung gemäß § 23 Abs. 5 oder § 110 Abs. 5, erworben oder solche Leistungen bereits bezogen haben oder daraus eine entsprechende Anwartschaft auf eine künftige Ruhegenussleistung erworben haben.
 
 ## § 111
-<!-- {"label":"§ 111","id":"LBG40019554","since":"2017-10-26","amended_by":"LGBl. Nr. 58/2017"} -->
+<!-- {"label":"§ 111","id":"LBG40020359","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
 
 **§ 111**
 **Inkrafttreten, Außerkrafttreten**
@@ -1292,6 +1292,7 @@ Der Befragungstag kann mit dem Tag der Wahl der Mitglieder der Vollversammlung z
 (4) § 3 Abs. 1, § 10 Abs. 4, § 25 Abs. 8 und 10 sowie § 26 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (5) § 21 Abs. 2 und 7 sowie § 23 Abs. 6 und § 110 Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 68/2014 treten mit 1. Jänner 2015 in Kraft.
 (6) Die Änderung des Inhaltsverzeichnisses, § 50 Abs. 3, § 51 Abs. 2 und 5 sowie § 53 in der Fassung des Gesetzes LGBl. Nr. 58/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(7) Die Änderung des Inhaltsverzeichnisses, die Überschrift des § 10 sowie § 10 Abs. 1 und 3 in der Fassung des Gesetzes LGBl. Nr. 63/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40005486","since":"2002-07-16"} -->

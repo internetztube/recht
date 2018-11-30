@@ -190,12 +190,14 @@ Die Aufzeichnungen sind 10 Jahre hindurch, gerechnet nach der letzten Eintragung
 (2) Die gemäß Abs. 1 erarbeiteten Versuchs- und Untersuchungsergebnisse sind im Rahmen der landwirtschaftlichen Aus- und Weiterbildung sowie durch die landwirtschaftliche Fachberatung den Eigentümern oder Nutzungsberechtigten landwirtschaftlicher Böden insbesondere durch Demonstrationsversuche zu vermitteln.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG12003794","since":"1990-12-21"} -->
+<!-- {"label":"§ 14","id":"LBG40020345","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
 
 **5. Abschnitt**
 **Behörden; Strafbestimmungen**
 **§ 14**
-Behörde im Sinne dieses Gesetzes ist die Bezirksverwaltungsbehörde.
+(1) Behörde im Sinne dieses Gesetzes ist die Bezirksverwaltungsbehörde.
+(2) Die Bezirksverwaltungsbehörden und die Landesregierung sind im Rahmen ihrer Zuständigkeiten berechtigt, die für die Vollziehung dieses Gesetzes erforderlichen Daten gemeinsam zu verarbeiten. Die Erfüllung von Informations-, Auskunfts-, Berichtigungs-, Löschungs- und sonstigen Pflichten nach der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, obliegt jedem Verantwortlichen hinsichtlich jener personenbezogenen Daten, die im Zusammenhang mit den von ihm wahrgenommenen Aufgaben verarbeitet werden. Nimmt eine betroffene Person ein Recht nach der Datenschutz-Grundverordnung gegenüber einem gemäß dem zweiten Satz unzuständigen Verantwortlichen wahr, ist sie an den zuständigen Verantwortlichen zu verweisen.
+(3) Auf Grund dieses Gesetzes erhobene personenbezogene Daten im Zusammenhang mit Bodenuntersuchungsergebnissen gemäß § 12 (insbesondere Name und Kontaktdaten der betroffenen Grundstückseigentümerinnen und Grundstückseigentümer sowie anlassbezogene Grundstücks- und Bewirtschaftungsdaten) dürfen an die Burgenländische Landwirtschaftskammer zur Erfüllung der Aufgaben nach diesem Gesetz übermittelt werden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"LBG40002033","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
@@ -223,7 +225,7 @@ zuwiderhandelt;
 (3) der Versuch ist strafbar.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG12003796","since":"1990-12-21"} -->
+<!-- {"label":"§ 16","id":"LBG40020346","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
 
 **6. Abschnitt**
 **Inkrafttreten**
@@ -231,3 +233,4 @@ zuwiderhandelt;
 (1) Dieses Gesetz tritt - ausgenommen die §§ 6, 8 und 9 - nach Ablauf des Tages der Verlautbarung im Landesgesetzblatt in Kraft.
 (2) Die §§ 6, 8 und 9 treten am 1. 1. 1991 in Kraft.
 (3) Die Verordnungen gemäß § 10 können bereits vor dem in Abs. 2 genannten Zeitpunkt erlassen werden, sie dürfen jedoch erst am 1. 1. 1991 in Kraft treten.
+(4) § 14 in der Fassung des Gesetzes LGBl. Nr. 63/2018 tritt mit dem der Kundmachung folgenden Tag in Kraft.

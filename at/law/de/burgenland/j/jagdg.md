@@ -1083,14 +1083,14 @@ beauftragen. Die Beauftragung hat auch die Verpflichtung zur Führung von Aufzei
 (3) Kümmerndes, offensichtlich krankes oder sichtbar verletztes Wild darf unbeschadet der Bestimmungen des Tierseuchengesetzes - TSG, RGBl. Nr. 177/1909, in der Fassung des Gesetzes BGBl. I Nr. 163/2015 über den genehmigten Abschussplan selbst während der Schonzeit erlegt werden, wenn dies zur Gesunderhaltung des Bestandes oder zur Behebung von Qualen des Wildes unerlässlich ist. Die Erlegung ist unverzüglich nach dem Abschuss unter Darlegung der hiefür maßgebenden Gründe der Hegeringleiterin oder dem Hegeringleiter bekannt zu geben und ihr oder ihm auf Verlangen vorzulegen. Für verletzte Stücke ist ein tierärztliches Gutachten über die Art und Ursache der Verletzung der Anzeige anzuschließen.
 
 ## § 85
-<!-- {"label":"§ 85","id":"LBG40018973","since":"2017-05-01"} -->
+<!-- {"label":"§ 85","id":"LBG40020349","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
 
 **§ 85**
 **Abschussliste**
 (1) Die oder der Jagdausübungsberechtigte ist verpflichtet, das während des Jagdjahres in ihrem oder seinem Jagdgebiet erlegte, verendete oder gefallene Wild aller Art in einer für jedes Jagdgebiet gesondert geführten Abschussliste unverzüglich zu verzeichnen. Angeschossenes Wild, das in einem fremden Jagdgebiet zur Strecke gekommen ist, ist in der Abschussliste für jenes Jagdgebiet zu verzeichnen, dessen Jagdausübungsberechtigten das Wildstück, bei Trophäenträgern die Trophäe, zufällt. Bei jedem abschussplanpflichtigen Wildstück ist ferner der Tag der Erlegung, das Gewicht, - davon ausgenommen sind das Auer- und Trappwild - bei Trophäenträgern die Altersklasse, Name und Anschrift der Erlegerin oder des Erlegers sowie Art der Verwertung bzw. die Unverwertbarkeit des Wildstückes zu vermerken. Die Landesregierung hat durch Verordnung die Art und den näheren Inhalt der zu führenden Abschusslisten festzulegen.
 (2) Zur Führung der Abschussliste ist ausschließlich die durch Verordnung festgelegte Form zu verwenden und vollständig auszufüllen.
-(3) Die Abschussliste hat während des Jagdjahres bei der oder dem Jagdausübungsberechtigten, falls sich deren oder dessen Wohnsitz außerhalb des Verwaltungsbezirkes befindet, in dem das Jagdgebiet gelegen ist, bei den für dieses Jagdgebiet bestellten Jagdschutzorganen aufzuliegen. Die Bezirksverwaltungsbehörde ist berechtigt, durch ihre Amtsorgane jederzeit in die Abschussliste Einsicht zu nehmen. Zur Einsichtnahme in die Abschussliste sind ferner die Bezirksjägermeisterin oder der Bezirksjägermeister und die Hegeringleiterin oder der Hegeringleiter berechtigt.
-(4) Die Abschussliste ist mit Ablauf des Jagdjahres abzuschließen. Bis spätestens 1. Februar jeden Jahres ist der Bezirksverwaltungsbehörde die Abschlussliste schriftlich in zweifacher Ausfertigung oder in digitaler Form über den Jagdkataster vorzulegen.
+(3) Die Abschussliste ist während des Jagdjahres von der Jagdleiterin oder dem Jagdleiter in der von der Landesregierung bereit gestellten Form gemäß § 158 Abs. 4 zu führen. Die Eintragungen gemäß Abs. 1 sind unverzüglich vorzunehmen, können aber binnen 14 Tagen noch von der Jagdleiterin oder dem Jagdleiter verändert werden, nach Ablauf dieser 14 Tage nur mehr von der Bezirksverwaltungsbehörde auf Grund einer Mitteilung der Jagdleiterin oder des Jagdleiters. Danach können Änderungen nur mehr von Amts wegen durch die Bezirksverwaltungsbehörde erfolgen. Die Bezirksverwaltungsbehörde ist berechtigt, durch ihre Amtsorgane jederzeit in die Abschussliste Einsicht zu nehmen. Zur Einsichtnahme in die Abschussliste während des jeweilig laufenden Jagdjahres sind ferner die Bezirksjägermeisterin oder der Bezirksjägermeister, die Hegeringleiterin oder der Hegeringleiter und die Vertrauenspersonen in ihrem jeweiligen Zuständigkeitsbereich berechtigt.
+(4) Die Abschussliste ist mit Ablauf des Jagdjahres abzuschließen und bis spätestens 1. Februar jeden Jahres der Bezirksverwaltungsbehörde im Wege der Datenbank gemäß § 158 Abs. 4 zu übermitteln.
 (5) Für umfriedete Eigenjagdgebiete gilt ausschließlich die Bestimmung des § 10 Abs. 4.
 
 ## § 86
@@ -1938,11 +1938,26 @@ Konkretisierende Bestimmungen über die Durchführung der Wahlen können durch V
 Soweit der Geltungsbereich dieses Gesetzes betroffen ist, ist zuständige Behörde für Maßnahmen nach der Verordnung (EU) Nr. 1143/2014 über die Prävention und das Management der Einbringung und Ausbreitung invasiver gebietsfremder Arten, ABl. Nr. L 317 vom 04.11.2014 S. 35, die Landesregierung. Die Landesregierung kann mit Verordnung einzelne Aufgaben an die Bezirksverwaltungsbehörden delegieren, wenn dies im Interesse der Zweckmäßigkeit, Einfachheit und Sparsamkeit gelegen ist.
 
 ## § 158
-<!-- {"label":"§ 158","id":"LBG40019046","since":"2017-05-01"} -->
+<!-- {"label":"§ 158","id":"LBG40020350","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
 
 **§ 158**
-**Jagdkataster und Jagdstatistik**
-Die Bezirksverwaltungsbehörden haben einen Jagdkataster über sämtliche Eigen- und Genossenschaftsjagdgebiete zu führen und alljährlich jagdstatistische Daten zusammenzustellen, die die Jagdausübungsberechtigten beizubringen haben. Der Jagdkataster ist getrennt für Genossenschafts- und Eigenjagdgebiete anzulegen und hat für jedes Jagdgebiet insbesondere das Flächenausmaß, die Pächterinnen und Pächter, die Höhe des Pachtbetrages, die Dauer der Pachtzeit, die Daten des Bescheides über die Genehmigung bzw. die Kenntnisnahme der Verpachtung, die Jagdschutzorgane und bei Eigenjagdgebieten überdies die Jagdausübungsberechtigte oder den Jagdausübungsberechtigten zu enthalten. Jagdstatistische Daten sind über den Wildstand, den festgesetzten und tatsächlichen Abschuss, die Jagdkarten, die Jagdprüfungen und den Wildschaden zusammenzustellen. Die näheren Bestimmungen über die Einrichtung des Jagdkatasters und über die Zusammenstellung jagdstatistischer Daten sowie die Übermittlung von Abschusslisten gemäß § 85 Abs. 4 und Jagderlaubnisscheine gemäß § 66 durch die Jagdausübungsberechtigten hat die Landesregierung durch Verordnung zu treffen.
+**Jagdkataster, digitale Abschusserfassung und Jagdstatistik**
+(1) Die Bezirksverwaltungsbehörden haben einen Jagdkataster über sämtliche Eigen- und Genossenschaftsjagdgebiete elektronisch zu führen, wobei die Datenbank von der Landesregierung zur Verfügung gestellt wird. Dabei hat der Kataster zwischen Genossenschafts- und Eigenjagdgebiet zu unterscheiden und hat für jedes Jagdgebiet insbesondere das Flächenausmaß (gegliedert nach Jagdfläche, Jagdruhensfläche, Abrundungen und Vorpachtflächen), die räumliche Lage der Flächen, die Pächterinnen und Pächter oder Jagdverwalterinnen oder Jagdverwalter oder die Eigenjagdberechtigten bei unverpachteten Eigenjagdgebieten, allenfalls die Höhe des Pachtbetrages, die Dauer der Pachtzeit, die Daten des Bescheides über die Genehmigung oder die Kenntnisnahme der Verpachtung, die Jagdschutzorgane und bei Eigenjagdgebieten überdies die Jagdausübungsberechtigten zu enthalten.
+(2) Ebenso haben die Bezirksverwaltungsbehörden zur elektronischen Erfassung der Abschusslisten gemäß § 85 eine Datenbank, die durch die Landesregierung zur Verfügung gestellt wird, zu führen.
+(3) Diese Datenbank kann insbesondere folgende Daten enthalten:
+- 1. Jagdkartendaten (Name, Geburtsdaten, Adresse, Ausstellungsdaten, Entziehungsdaten, Jagdkartennummer, ausstellende Behörde)
+- 2. Jagdschutzorgane (Name der Jagdschutzorgane, Datum der Bestellung, bestellende Behörde, Jagdgebiet)
+- 3. Jagderlaubnisschein (Ausstellende oder Ausstellender, Name der Inhaberin oder des Inhabers des Jagderlaubnisscheines, Gültigkeitsdauer, Tag der Ausstellung, Jagdgebiet)
+- 4. Daten zum Jagdgebiet (Jagdausübungsberechtigte, Hegering, Verwaltungsgebiet, Datum zu Änderungen im Jagdgebiet, Art des Jagdgebietes, Anzahl der Jagdhunde gemäß § 92)
+- 5. Abschusslistendaten (laufende Nummer, Wildart und Kategorie, Datum und Uhrzeit der Erlegung/Auffindung, Gewicht in Kilogramm, Name der Erlegerin/Finderin oder des Erlegers/Finders, Gründe für die Nichterfüllung des Abschussplanes)
+- 6. Daten zur Wildfleischuntersuchung (Name, Anschrift und Nummer der kundigen Person nach dem Lebensmittelsicherheits- und Verbraucherschutzgesetz - LMSVG, BGBl. I Nr. 13/2006, in der Fassung des Gesetzes BGBl. I Nr. 37/2018, Tag und Uhrzeit der Besichtigung/Untersuchung durch kundige Person, Beanstandungen, Art der Verwertung, Abnehmerinnen und Abnehmer, Daten zu veterinärfachlichen Untersuchungen)
+- 7. Wildschäden (Höhe der Wildschäden, Verursacherinnen und Verursacher und Art der Schäden), Angaben über die Art und Anzahl der Schadensfälle
+(4) Die Jagdausübungsberechtigten, vertreten durch die Jagdleiterin oder den Jagdleiter, oder die oder der Eigenjagdberechtigte oder die Jagdverwalterin oder der Jagdverwalter oder die Einzelpächterin oder der Einzelpächter haben die im Abs. 3 Z 3, 5, 6 und 7 genannten Daten in die von der Landesregierung bereit gestellte Datenbank einzugeben, wobei den dazu Verpflichteten ein Online-Zugang eingeräumt wird. Ebenso hat der Burgenländische Landesjagdverband die Mitteilungen gemäß § 68 Abs. 4 in diese Datenbank einzugeben.
+(5) Die Bezirksverwaltungsbehörden sind im Rahmen ihrer Zuständigkeiten nach dem Gesetz ermächtigt, die Daten gemäß Abs. 3 gemeinsam zu verarbeiten. Die Erfüllung von Informations-, Auskunfts-, Berichtigungs-, Löschungs- und sonstigen Pflichten nach der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, obliegt jedem Verantwortlichen hinsichtlich jener personenbezogenen Daten, die im Zusammenhang mit den von ihm wahrgenommenen Aufgaben verarbeitet werden. Nimmt eine betroffene Person ein Recht nach der Datenschutz- Grundverordnung gegenüber einem gemäß dem zweiten Satz unzuständigen Verantwortlichen wahr, ist sie an den zuständigen Verantwortlichen zu verweisen.
+(6) Die Bezirksverwaltungsbehörde kann die in der Jagddatenbank verarbeiteten Daten zur Erhebung und Bekämpfung von Seuchen und Krankheiten an die zuständigen Behörden gemäß den Bestimmungen des Lebensmittelsicherheits- und Verbraucherschutzgesetzes - LMSVG, BGBl. I Nr. 13/2006, in der Fassung des Gesetzes BGBl. I Nr. 37/2018, übermitteln. Ebenso dürfen die gemäß Abs. 3 Z 4, 5 und 7 erhobenen und verarbeiteten Daten an den Burgenländischen Landesjagdverband zur jährlichen Erstellung des „Jagdlichen Berichtes“ übermittelt werden.
+(7) Die Bezirksverwaltungsbehörde kann zusätzlich zu den Daten gemäß § 119 Abs. 7 die in der Jagddatenbank verarbeiteten Daten gemäß Abs. 3 an den Burgenländischen Landesjagdverband zur Erfüllung seiner gesetzlichen Aufgaben übermitteln. Zusätzlich kann die Bezirksverwaltungsbehörde Daten betreffend Jagdgebiete gemäß Abs. 3 Z 4 an die Organe des öffentlichen Sicherheitsdienstes aus Gründen der Verkehrssicherheit sowie die Daten des Abs. 3 Z 7 an die Forstbehörden gemäß den Bestimmungen des Forstgesetzes 1975, BGBl. Nr. 440/1975, in der Fassung des Gesetzes BGBl. I Nr. 56/2016, übermitteln.
+(8) Sowohl die Jagdgenossenschaft als auch die Gemeinden sind berechtigt jene Daten, die zur Durchführung der Wahlen gemäß § 23 erforderlich sind, zu verarbeiten.
+(9) Der Burgenländische Landesjagdverband ist berechtigt, die auf Grund dieses Gesetzes von ihm erhobenen Daten und die ihm von den Bezirksverwaltungsbehörden auf Grund dieses Gesetzes übermittelten Daten zu verarbeiten.
 
 ## § 159
 <!-- {"label":"§ 159","id":"LBG40019047","since":"2017-05-01"} -->
@@ -2101,7 +2116,7 @@ zu verwenden.
 (4) Die bis zum Ende der Jagdperiode nicht verbrauchten Mittel sind dem Land abzuführen.
 
 ## § 170
-<!-- {"label":"§ 170","id":"LBG40019058","since":"2017-05-01"} -->
+<!-- {"label":"§ 170","id":"LBG40020351","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
 
 **XVI. Hauptstück**
 **Schlussbestimmungen**
@@ -2114,17 +2129,19 @@ zu verwenden.
 (5) Hinsichtlich der Wildstandsregulierung in § 82 Abs. 2 und 6 wird die dreijährige Abschussplanung für alle Schalenwildarten außer Schwarzwild für die Jahre 2018 und 2019 auf eine zweijährige Abschussplanung verkürzt.
 (6) § 50 Abs. 2 tritt mit 1. Jänner 2018 in Kraft.
 (7) Gesellschaftsverträge, die vor Inkrafttreten dieses Gesetzes abgeschlossen wurden, behalten auch ohne bestellte Stellvertretung der Jagdleitung gemäß § 35 Abs. 2 ihre Gültigkeit.
+(8) Die Änderung des Inhaltsverzeichnisses, § 85 Abs. 3 und 4, § 158 sowie § 171 Abs. 4 und 9 in der Fassung des Gesetzes LGBl. Nr. 63/2018 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 171
-<!-- {"label":"§ 171","id":"LBG40019059","since":"2017-05-01"} -->
+<!-- {"label":"§ 171","id":"LBG40020352","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
 
 **§ 171**
 **Funktionsperioden, Bescheide, Verfahren**
 (1) Die mit Inkrafttreten des Gesetzes laufenden Funktionsperioden der Jagdausschüsse und der Organe des Burgenländischen Landesjagdverbandes werden durch dieses Gesetz nicht berührt.
 (2) Bescheide nach dem Bgld. Jagdgesetz 2004, LGBl. Nr. 11/2005, in der Fassung des Gesetzes LGBl. Nr. 17/2016, nach dem Bgld. Jagdgesetz 1988, LGBl. Nr. 8/1989, in der Fassung des Gesetzes LGBl. Nr. 94/2002, und Prüfungen nach dem Bgld. Jagdgesetz 2004, LGBl. Nr. 11/2005, in der Fassung des Gesetzes LGBl. Nr. 17/2016, nach dem Bgld. Jagdgesetz 1988, LGBl. Nr. 8/1989, in der Fassung des Gesetzes LGBl. Nr. 94/2002, nach dem Jagdgesetz, LGBl. Nr. 30/1970, in der Fassung des Gesetzes LGBl. Nr. 27/1988 oder nach dem Jagdgesetz, LGBl. Nr. 2/1951, werden durch dieses Gesetz nicht berührt.
 (3) Die zum Zeitpunkt des Inkrafttretens dieses Gesetzes bei den Bezirksschiedskommissionen anhängigen Verfahren sind nach den Bestimmungen des Bgld. Jagdgesetzes 2004, LGBl. Nr. 11/2005, fortzuführen.
-(4) Dieses Gesetz ist auf die im Zeitpunkt seines Inkrafttretens anhängige Verfahren, ausgenommen Verfahren gemäß Abs. 2, anzuwenden.
+(4) Dieses Gesetz ist auf die im Zeitpunkt seines Inkrafttretens anhängige Verfahren, ausgenommen Verfahren gemäß Abs. 3 und 6, anzuwenden.
 (5) Vor dem Inkrafttreten dieses Gesetzes auf Grund des Bgld. Jagdgesetzes 2004, LGBl. Nr. 11/2005, ausgegebene und noch nicht gebrauchte Jagdgastkarten können bis 31. Jänner 2018 weiter verwendet werden.
 (6) Ab Inkrafttreten dieses Gesetzes bei einem Landesverwaltungsgericht anhängigen Entschädigungsverfahren sind nach den Vorschriften des Bgld. Jagdgesetzes 2004, LGBl. Nr. 11/2005, fortzuführen.
 (7) Hasendichte Zäune mit einer Höhe von mindestens 120 cm, die am 1. Mai 2017 bereits bestanden haben, gelten bis 1. Jänner 2023 als Vorkehrungen im Sinne des § 109 Abs. 3.
 (8) Auf vor Inkrafttreten dieses Gesetzes laufende Wahlen gemäß Abschnitt 2 des XI. Hauptstückes (Wahl der Organe des Burgenländischen Landesjagdverbandes im Jagdbezirk) sind die Bestimmungen des Bgld. Jagdgesetzes 2004, LGBl. Nr. 11/2005, anzuwenden.
+(9) Ab Inkrafttreten des Gesetzes LGBl. Nr. 63/2018 beim Landesverwaltungsgericht Burgenland anhängige Entschädigungsverfahren sind nach den Vorschriften des Bgld. JagdG 2017, LGBl. Nr. 24/2017, fortzuführen.
