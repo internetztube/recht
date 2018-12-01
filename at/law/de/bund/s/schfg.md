@@ -13,7 +13,7 @@ language_status: "official"
 # Schifffahrtsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40125611","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40208830","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **1. Teil**
 **Allgemeine Bestimmungen**
@@ -21,14 +21,14 @@ language_status: "official"
 § 1. (1) Dieses Bundesgesetz gilt für öffentliche fließende Gewässer (§ 2 des Wasserrechtsgesetzes 1959, BGBl. Nr. 215) sowie für die in der Anlage 1 zu diesem Bundesgesetz angeführten öffentlichen Gewässer und Privatgewässer.
 (2) Dieses Bundesgesetz gilt für sonstige schiffbare Privatgewässer, soweit in den §§ 3 Abs. 2, 45 Abs. 2, 90 Abs. 2, 99 Abs. 2 und 116 Abs. 2 nichts anderes bestimmt ist.
 (3) Der 4. und 7. Teil gelten nach Maßgabe der §§ 74 bzw. 116 Abs. 1 auch für ausländische Binnengewässer.
-(4) Der 2., 6. und 7. Teil – ausgenommen die §§ 6 Abs. 2 bis 6, 26 Abs. 3 und 4, 37 Abs. 1 und 2, 38 Abs. 1 bis 3, 107, 109 Abs. 7, 122 Abs. 1 und 135 – gelten nicht für den Bodensee und den Alten Rhein von seiner Mündung bis zur Straßenbrücke Rheineck-Gaissau sowie für den Neuen Rhein von der Mündung in den Bodensee bis zur Straßenbrücke Hard-Fussach.
+(4) Der 2., 6. und 7. Teil – ausgenommen die §§ 6 Abs. 2 bis 8, 26 Abs. 3 und 4, 37 Abs. 1 und 2, 38 Abs. 1 bis 3, 107, 109 Abs. 7, 122 Abs. 1 und 135 – gelten nicht für den Bodensee und den Alten Rhein von seiner Mündung bis zur Straßenbrücke Rheineck-Gaissau sowie für den Neuen Rhein von der Mündung in den Bodensee bis zur Straßenbrücke Hard-Fussach.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40155127","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40208831","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes gelten als
-- 1. „Fahrzeuge“: Binnenschiffe einschließlich Kleinfahrzeuge, Fahrgastschiffe, Sportfahrzeuge, Fähren, schwimmende Geräte und Seeschiffe (§ 2 Z 2 des Seeschifffahrtsgesetzes, BGBl. Nr. 174/1981);
+- 1. „Fahrzeuge“: Binnenschiffe einschließlich Kleinfahrzeuge, Fahrgastschiffe, Sportfahrzeuge und Fähren sowie schwimmende Geräte und Seeschiffe (§ 2 Z 2 des Seeschifffahrtsgesetzes – SeeSchFG, BGBl. Nr. 174/1981 in der geltenden Fassung);
 - 2. „Fahrgastschiffe“: Fahrzeuge, die zur Beförderung von mehr als zwölf Fahrgästen zugelassen sind;
 - 3. „Kleinfahrzeuge“: Fahrzeuge, deren Länge gemessen am Schiffskörper, weniger als 20 m beträgt, ausgenommen Fahrgastschiffe;
 - 4. „Sportfahrzeug“: Fahrzeug, das für Sport- oder Erholungszwecke bestimmt ist, und kein Fahrgastschiff ist;
@@ -73,7 +73,9 @@ Schwimmkörper mit weniger als 4 m Länge, der mit einem Verbrennungsmotor mit S
 - 42. „Richtlinie 2006/87/EG“: die Richtlinie 2006/87/EG über die technischen Vorschriften für Binnenschiffe und zur Aufhebung der Richtlinie 82/714/EG des Rates, ABl. Nr. L 389 vom 30. Dezember 2006, S. 1-260, in der jeweils geltenden Fassung;
 - 43. „Gemeinschaftszeugnis“: die von der zuständigen Behörde für ein Binnenschiff ausgestellte Zulassungsurkunde, die die Einhaltung der Bestimmungen der Richtlinie 2006/87/EG dokumentiert;
 - 44. „Sportboot-Richtlinie“: die Richtlinie 94/25/EG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über Sportboote, ABl. Nr. L 164 vom 30. Juni 1994, S. 15-38, in der Fassung der Richtlinie 2003/44/EG zur Änderung der Richtlinie 94/25/EG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über Sportboote, ABl. Nr. L 214 vom 26. August 2003, S. 18-35;
-- 45. „Richtlinie 2008/68/EG“: die Richtlinie 2008/68/EG über die Beförderung gefährlicher Güter im Binnenland, ABl. Nr. L 260 vom 30. September 2008, S. 13-59, in der jeweils geltenden Fassung.
+- 45. „Richtlinie 2008/68/EG“: die Richtlinie 2008/68/EG über die Beförderung gefährlicher Güter im Binnenland, ABl. Nr. L 260 vom 30. September 2008, S. 13-59, in der jeweils geltenden Fassung;
+- 46. „Richtlinie (EU) 2016/1629“: die Richtlinie (EU) 2016/1629 zur Festlegung technischer Vorschriften für Binnenschiffe, zur Änderung der Richtlinie 2009/100/EG und zur Aufhebung der Richtlinie 2006/87/EG, ABl. Nr. L 252 S. 118, in der jeweils geltenden Fassung;
+- 47. „Unionszeugnis“: die von der zuständigen Behörde für ein Binnenschiff ausgestellte Urkunde, die die Einhaltung der Bestimmungen der Richtlinie (EU) 2016/1629 dokumentiert.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40104728","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
@@ -132,20 +134,22 @@ verfügen sowie das 18. Lebensjahr vollendet haben. Im Fall von geführten Toure
 - 6. die Altersgrenzen zur Führung von Fahrzeugen und Schwimmkörpern, sofern sie im 7. Teil nicht bestimmt sind.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40139103","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40208832","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Besondere Sicherungsmaßnahmen gegen Beeinträchtigung der geistigen oder körperlichen Eignung, insbesondere durch Alkohol**
-§ 6. (1) Als zur Führung eines Fahrzeuges, Schwimmkörpers oder Verbandes geistig und körperlich geeignet (§ 5 Abs. 2) gilt insbesondere nicht, wer sich in einem durch Alkohol oder sonstige psychotrope Substanzen oder durch außergewöhnliche Erregung oder Ermüdung beeinträchtigten Zustand befindet. Bei einem Alkoholgehalt des Blutes von 0,5 g/l (0,5 Promille) oder darüber oder bei einem Alkoholgehalt der Atemluft von 0,25 mg/l oder darüber gilt der Zustand einer Person jedenfalls als von Alkohol beeinträchtigt; abweichend davon gilt der Zustand des Führers eines Fahrzeuges, Schwimmkörpers oder Verbandes der gewerbsmäßigen Schifffahrt bei einem Alkoholgehalt des Blutes von 0,1 g/l (0,1 Promille) oder darüber oder bei einem Alkoholgehalt der Atemluft von 0,05 mg/l oder darüber als von Alkohol beeinträchtigt.
-(2) Besonders geschulte, von der Behörde hiezu ermächtigte Organe gemäß § 38 Abs. 2 sind berechtigt, Personen, die sich offenbar in einem durch Alkohol oder sonstige psychotrope Substanzen oder durch außergewöhnliche Erregung oder Ermüdung beeinträchtigten Zustand befinden, an der Führung oder Inbetriebnahme eines Fahrzeuges, Schwimmkörpers oder Verbandes zu hindern; sie sind weiters berechtigt, solche Personen sowie Personen, die verdächtig sind, in einem durch Alkohol oder sonstige psychotrope Substanzen oder durch außergewöhnliche Erregung oder Ermüdung beeinträchtigten Zustand eine Havarie verursacht zu haben,
+§ 6. (1) Die Mitglieder der diensthabenden Besatzung und sonstige Personen an Bord, die vorübergehend an der Führung eines Fahrzeugs, Schwimmkörpers oder Verbandes beteiligt sind, gelten insbesondere dann nicht als geistig und körperlich geeignet (§ 5 Abs. 2), wenn sie sich in einem durch Alkohol oder sonstige psychotrope Substanzen oder durch außergewöhnliche Erregung oder Ermüdung beeinträchtigten Zustand befinden. Bei einem Alkoholgehalt des Blutes von 0,5 g/l (0,5 Promille) oder darüber oder bei einem Alkoholgehalt der Atemluft von 0,25 mg/l oder darüber gilt der Zustand einer Person jedenfalls als von Alkohol beeinträchtigt; abweichend davon gilt der Zustand des Führers eines Fahrzeuges, Schwimmkörpers oder Verbandes der gewerbsmäßigen Schifffahrt bei einem Alkoholgehalt des Blutes von 0,1 g/l (0,1 Promille) oder darüber oder bei einem Alkoholgehalt der Atemluft von 0,05 mg/l oder darüber als von Alkohol beeinträchtigt.
+(2) Organe gemäß § 38 Abs. 2 sind berechtigt, im Rahmen des Vollzugs von Aufgaben gemäß § 38 Abs. 1 Z 1 in Form von routine- und schwerpunktmäßigen Verkehrskontrollen und im Zuge der Erhebungen nach Havarien den Alkoholgehalt der Atemluft mit einem Alkohol-Vortestgerät zu messen.
+(3) Besonders geschulte, von der Behörde hiezu ermächtigte Organe gemäß § 38 Abs. 2 sind berechtigt, Personen, bei denen die Messung gemäß Abs. 2 den Verdacht eines durch Alkohol beeinträchtigten Zustands ergeben hat, sowie Personen, die verdächtig sind, in einem durch Alkohol oder sonstige psychotrope Substanzen oder durch außergewöhnliche Erregung oder Ermüdung beeinträchtigten Zustand eine Havarie verursacht zu haben,
 - 1. auf Alkoholgehalt der Atemluft zu untersuchen oder
-- 2. einem im öffentlichen Sanitätsdienst stehenden oder bei einer Landespolizeidirektion tätigen Arzt oder – sofern dieser eine Physikatsprüfung gemäß der Verordnung des Ministers des Innern vom 21. März 1873 betreffend die Prüfung der Ärzte und Tierärzte zur Erlangung einer bleibenden Anstellung im öffentlichen Sanitätsdienst bei den politischen Behörden, RGBl. Nr. 37/1873 in der Fassung des Bundesgesetzes BGBl. Nr. 294/1986, abgelegt hat – zum diensthabenden Arzt einer öffentlichen Krankenanstalt zur Durchführung einer Untersuchung hinsichtlich einer Beeinträchtigung der geistigen oder körperlichen Eignung vorzuführen, wenn
-  - a) eine Untersuchung gemäß Z 1 aus in der Person des Probanden gelegenen Gründen nicht möglich war oder
+- 2. einem im öffentlichen Sanitätsdienst stehenden oder bei einer Landespolzeidirektion tätigen Arzt oder – sofern dieser eine Physikatsprüfung gemäß der Verordnung des Ministers des Innern vom 21. März 1873 betreffend die Prüfung der Ärzte und Tierärzte zur Erlangung einer bleibenden Anstellung im öffentlichen Sanitätsdienst bei den politischen Behörden, RGBl. Nr. 37/1873 in der Fassung des Bundesgesetzes BGBl. Nr. 294/1986, abgelegt hat – zum diensthabenden Arzt einer öffentlichen Krankenanstalt zur Durchführung einer Untersuchung hinsichtlich einer Beeinträchtigung der geistigen oder körperlichen Eignung vorzuführen, wenn
+  - a) eine Untersuchung gemäß Z 1 aus in der Person der bzw. des zu Untersuchenden gelegenen Gründen nicht möglich war oder
   - b) eine Untersuchung gemäß Z 1 keinen den gesetzlichen Grenzwert gemäß Abs. 1 übersteigenden Wert ergeben hat oder
   - c) eine Beeinträchtigung, wenn auch nicht wegen Alkoholisierung, gegeben ist.
-(3) Die Untersuchung der Atemluft auf Alkoholgehalt (Abs. 2 Z 1) ist mit einem Gerät vorzunehmen, das den Alkoholgehalt der Atemluft mißt und entsprechend anzeigt (Alkomat).
-(4) Wer zu einer Untersuchung der Atemluft aufgefordert wird (Abs. 2 Z 1) oder einem in Abs. 2 Z 2 genannten Arzt zur Untersuchung hinsichtlich einer Beeinträchtigung der geistigen oder körperlichen Eignung vorgeführt worden ist (Abs. 2 Z 2), hat sich dieser Untersuchung zu unterziehen.
-(5) Die in Abs. 2 Z 2 genannten Ärzte sind verpflichtet, auf Ersuchen der Organe gemäß § 38 Abs. 2 Untersuchungen gemäß Abs. 2 Z 2 durchzuführen und ein ärztliches Gutachten über eine allfällige Beeinträchtigung der geistigen oder körperlichen Eignung zu erstatten. Mit Zustimmung des Probanden kann diese Untersuchung auch eine Blutabnahme zur Bestimmung des Blutalkoholgehaltes umfassen; auf Verlangen des Probanden ist sie jedenfalls durchzuführen. Die Kosten einer Untersuchung gemäß Abs. 2 Z 2 sind vom Untersuchten zu tragen, wenn dabei eine Beeinträchtigung der geistigen oder körperlichen Eignung festgestellt wurde.
-(6) Die Art der Schulung der Organe gemäß § 38 Abs. 2 sowie die für eine Untersuchung der Atemluft geeigneten Geräte sind unter Bedachtnahme auf den Zweck der Untersuchung gemäß Abs. 2 sowie den jeweiligen Stand der Technik durch Verordnung zu bestimmen.
+(4) Die Untersuchung der Atemluft auf Alkoholgehalt (Abs. 3 Z 1) ist mit einem Gerät vorzunehmen, das den Alkoholgehalt der Atemluft misst und entsprechend anzeigt (gemäß Maß- und Eichgesetz, BGBl. Nr. 152/1950 in der geltenden Fassung, eichfähiger und geeichter Alkomat).
+(5) Wer gemäß Abs. 2 oder Abs. 3 Z 1 zu einer Untersuchung der Atemluft aufgefordert wird oder gemäß Abs. 3 Z 2 einem der genannten Ärzte zur Untersuchung hinsichtlich einer Beeinträchtigung der geistigen oder körperlichen Eignung vorgeführt worden ist, hat sich dieser Untersuchung zu unterziehen.
+(6) Organe gemäß § 38 Abs. 2 sind berechtigt, Personen, die sich offenbar in einem durch Alkohol oder sonstige psychotrope Substanzen oder durch außergewöhnliche Erregung oder Ermüdung beeinträchtigten Zustand befinden, an der Führung oder Inbetriebnahme eines Fahrzeugs, Schwimmkörpers oder Verbandes zu hindern.
+(7) Die in Abs. 3 Z 2 genannten Ärzte sind verpflichtet, auf Ersuchen der Organe gemäß § 38 Abs. 2 Untersuchungen gemäß Abs. 3 Z 2 durchzuführen und ein ärztliches Gutachten über eine allfällige Beeinträchtigung der geistigen oder körperlichen Eignung zu erstatten. Mit Zustimmung der zu untersuchenden Person kann diese Untersuchung auch eine Blutabnahme zur Bestimmung des Blutalkoholgehaltes umfassen; auf Verlangen der zu untersuchenden Person ist sie jedenfalls durchzuführen. Die Kosten einer Untersuchung gemäß Abs. 3 Z 2 sind von der untersuchten Person zu tragen, wenn dabei eine Beeinträchtigung der geistigen oder körperlichen Eignung festgestellt wurde.
+(8) Die Art der Schulung der Organe gemäß § 38 Abs. 2 sowie die für eine Untersuchung der Atemluft geeigneten Geräte sind unter Bedachtnahme auf den Zweck der Untersuchung gemäß Abs. 3 sowie den jeweiligen Stand der Technik durch Verordnung zu bestimmen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40155129","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
@@ -275,14 +279,14 @@ verfügen sowie das 18. Lebensjahr vollendet haben. Im Fall von geführten Toure
 (4) Zur Vermeidung einer Gefährdung von Personen oder Sachen können durch Verordnung bestimmte Gewässerteile der Ausübung bestimmter Arten des Wassersportes mit Verwendung von Fahrzeugen oder Schwimmkörpern vorbehalten werden (Sportzonen, wie zB Start- und Landegassen). Diese Anordnungen können ohne Begrenzung der Dauer oder für bestimmte Zeiträume getroffen werden. In derartige Gewässerteile dürfen, ausgenommen in Notfällen, nur Fahrzeuge oder Schwimmkörper einfahren, die dem Wassersport dienen, dem sie vorbehalten sind, ferner Fahrzeuge im Linienverkehr sowie die im Einsatz befindlichen Fahrzeuge des Bundesheeres, des öffentlichen Sicherheitsdienstes, der Zollverwaltung, der Wasserbauverwaltung sowie des Rettungs-, Hilfeleistungs- und Feuerlöschdienstes. Das Baden in Sportzonen ist verboten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40125613","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 18","id":"NOR40208833","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Veranstaltungen**
 § 18. (1) Durch Verordnung kann unter den Voraussetzungen des § 16 Abs. 1 Z 1 bis 6 sowie 11 die Abhaltung von Veranstaltungen an und auf Wasserstraßen, insbesondere solcher, die zu einer Ansammlung von Fahrzeugen oder Schwimmkörpern führen können (Wassersportveranstaltungen, Wasserfeste und ähnliches), einschließlich Proben und Übungen an eine behördliche Bewilligung unter Vorschreibung entsprechender Auflagen gebunden werden.
 (2) Auf Teilen von Wasserstraßen, die Arme, Seitenkanäle oder Verzweigungen sind, sowie auf anderen Gewässern als Wasserstraßen kann unter den Voraussetzungen des § 16 Abs. 1 Z 1 bis 6 sowie 11 durch Verordnung die Abhaltung von im Abs. 1 bezeichneten Veranstaltungen gleichfalls an eine behördliche Bewilligung unter Vorschreibung entsprechender Auflagen gebunden werden.
 (3) Im Zusammenhang mit der Bewilligung von Veranstaltungen gemäß Abs. 1 und 2 kann durch Verordnung festgelegt werden, daß die Behörde im Einzelfall Ausnahmen von einzelnen Verkehrsvorschriften zu gestatten hat, sofern der Veranstaltungszweck auf andere Weise nicht erreicht werden kann.
 (4) Die Behörde hat, wenn dies aus Gründen der Sicherheit der Schifffahrt oder von Personen im Zusammenhang mit der Abhaltung von Veranstaltungen erforderlich ist, eine schifffahrtspolizeiliche Überwachung mit Bescheid vorzuschreiben. Dafür sind Überwachungsgebühren (§§ 5a. und 5b. SPG) zu entrichten. Abweichend davon ist für Wasserstraßen, ausgenommen in die Landesvollziehung fallende, die Höhe der Überwachungsgebühren nach dem Grundsatz der Deckung der für die Behörde entstehenden Personal- und Sachkosten durch Verordnung festzulegen.
-(5) Die Bestimmungen des Abs. 4 finden auf Vorhaben der gesetzlich anerkannten Kirchen und Religionsgesellschaften, der politischen Parteien und der ausländischen in Österreich akkreditierten Vertretungsbehörden keine Anwendung.
+(5) Die Bestimmungen des Abs. 4 sind hinsichtlich Überwachungsgebühren auf Vorhaben der Gebietskörperschaften im Rahmen ihres öffentlich-rechtlichen Wirkungskreises, der gesetzlich anerkannten Kirchen und Religionsgesellschaften, der politischen Parteien und der ausländischen in Österreich akkreditierten Vertretungsbehörden nicht anzuwenden.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40125614","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -293,17 +297,17 @@ verfügen sowie das 18. Lebensjahr vollendet haben. Im Fall von geführten Toure
 (3) Die Behörde hat, wenn dies aus Gründen der Sicherheit der Schifffahrt oder von Personen im Zusammenhang mit einem Sondertransport erforderlich ist, eine schifffahrtspolizeiliche Überwachung mit Bescheid vorzuschreiben. Dafür sind Überwachungsgebühren (§§ 5a. und 5b. SPG) zu entrichten. Abweichend davon ist für Wasserstraßen, ausgenommen in die Landesvollziehung fallende, die Höhe der Überwachungsgebühren nach dem Grundsatz der Deckung der für die Behörde entstehenden Personal- und Sachkosten durch Verordnung festzulegen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12158379","since":"1997-07-01"} -->
+<!-- {"label":"§ 20","id":"NOR40208834","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Bevorrechtigte Fahrzeuge**
-§ 20. (1) Auf Wasserstraßen ist Fahrzeugen, die zur Rettung und Hilfeleistung bestimmt sind, sowie solchen, deren ungehinderte Fahrt aus Gründen der Sicherheit oder wegen eines dringenden Verkehrsbedürfnisses im öffentlichen Interesse liegt, durch Verordnung oder, soweit solche Fahrzeuge nach der Art ihrer Verwendung nicht allgemein bestimmt werden können, im Einzelfall durch die Behörde ein Vorrecht bei der Durchfahrt durch Stellen, an denen eine bestimmte Reihenfolge gilt, zuzuerkennen.
+§ 20. (1) Fahrzeugen, die zur Rettung und Hilfeleistung bestimmt sind, sowie solchen, deren ungehinderte Fahrt aus Gründen der Sicherheit oder wegen eines dringenden Verkehrsbedürfnisses im öffentlichen Interesse liegt, ist durch Verordnung oder, soweit solche Fahrzeuge nach der Art ihrer Verwendung nicht allgemein bestimmt werden können, im Einzelfall durch die Behörde ein Vorrecht bei der Durchfahrt durch Stellen, an denen eine bestimmte Reihenfolge gilt, zuzuerkennen.
 (2) Durch Verordnung ist festzulegen, welche Zeichen die im Einzelfall bevorrechtigten Fahrzeuge zu führen haben.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12158380","since":"1997-07-01"} -->
+<!-- {"label":"§ 21","id":"NOR40208835","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Schutzbedürftige Fahrzeuge**
-§ 21. (1) Auf Wasserstraßen ist Fahrzeugen, die wegen ihres Zustandes oder wegen ihrer Verwendung eines besonderen Schutzes vor der schädlichen Wirkung von Wellenschlag und Sog vorbeifahrender Fahrzeuge oder Schwimmkörper bedürfen, im Einzelfall durch die Behörde die Erlaubnis zum Führen entsprechender Zeichen zu erteilen.
+§ 21. (1) Fahrzeugen, die wegen ihres Zustandes oder wegen ihrer Verwendung eines besonderen Schutzes vor der schädlichen Wirkung von Wellenschlag und Sog vorbeifahrender Fahrzeuge oder Schwimmkörper bedürfen, ist durch Verordnung oder, soweit solche Fahrzeuge nach der Art ihrer Verwendung nicht allgemein bestimmt werden können, im Einzelfall durch die Behörde die Erlaubnis zum Führen entsprechender Zeichen zu erteilen.
 (2) Durch Verordnung ist festzulegen, welche Zeichen diese schutzbedürftigen Fahrzeuge zu führen haben und welche Maßnahmen die Schiffsführer vorbeifahrender Fahrzeuge oder Schwimmkörper zu treffen haben.
 
 ## § 22
@@ -315,14 +319,14 @@ verfügen sowie das 18. Lebensjahr vollendet haben. Im Fall von geführten Toure
 (3) Im Falle eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a oder b des Wehrgesetzes 2001 oder eines Einsatzes von Organen des öffentlichen Sicherheitsdienstes gemäß § 13 Abs. 5 haben die Organe der Schifffahrtsaufsicht die in Abs. 2 genannten Maßnahmen auf Ersuchen des zuständigen Militärkommandos oder der zuständigen Sicherheitsbehörde zu treffen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40104746","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 23","id":"NOR40208836","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Verordnungen, die nicht durch Schifffahrtszeichen kundgemacht werden**
 § 23. (1) Läßt sich der Inhalt von Verordnungen durch Schifffahrtszeichen nicht ausdrücken oder widerspricht eine Kundmachung durch Schifffahrtszeichen den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit, so sind Verordnungen des Bundesministers für Verkehr, Innovation und Technologie im Bundesgesetzblatt, Verordnungen eines Landeshauptmannes im jeweiligen Landesgesetzblatt kundzumachen.
-(2) Verordnungen gemäß §§ 12 Abs. 1 und 16 Abs. 1 Z 1 bis 4 können abweichend von den Bestimmungen des Abs. 1 von der Behörde durch Anschlag an der Amtstafel kundgemacht werden, sofern die Geltungsdauer der Verordnung weniger als ein Jahr beträgt und der Verordnungsinhalt sich durch Schifffahrtszeichen nicht ausdrücken läßt. Solche Verordnungen treten, sofern darin kein späterer Zeitpunkt bestimmt ist, zwei Wochen nach dem Tag des Anschlages in Kraft; dieser Tag ist auf dem Anschlag zu vermerken. Der Anschlag muß, sofern die Geltungsdauer der Verordnung nicht früher endet, zwei Wochen ab Inkrafttreten der Verordnung an der Amtstafel belassen werden. Die Verordnung ist, wenn sie sich auf Wasserstraßen bezieht, überdies durch Anschlag an den Amtstafeln der Strom-, Schleusen- und Hafenaufsichten während der gleichen Zeit kundzumachen. Die Wirtschaftskammer Österreich ist zu benachrichtigen. In den Fällen des § 16 Abs. 2 Z 7 ist die Verordnung auch der betroffenen Ufergemeinde zur ortsüblichen Verlautbarung bekanntzugeben. Bezieht sich die Verordnung auf andere Gewässer als Wasserstraßen, so ist sie durch Anschlag an den Amtstafeln der betroffenen Ufergemeinden kundzumachen; die örtlich zuständige Landeskammer der Wirtschaftskammer Österreich ist zu benachrichtigen. Die Dienststellen der im § 38 Abs. 2 Z 2 genannten Organe sind gleichfalls zu verständigen.
+(2) Verordnungen gemäß §§ 12 Abs. 1 und 16 Abs. 1 Z 1 bis 4 können abweichend von den Bestimmungen des Abs. 1 von der Behörde durch Anschlag an der Amtstafel kundgemacht werden, sofern die Geltungsdauer der Verordnung weniger als ein Jahr beträgt und der Verordnungsinhalt sich durch Schifffahrtszeichen nicht ausdrücken läßt. Solche Verordnungen treten, sofern darin kein späterer Zeitpunkt bestimmt ist, zwei Wochen nach dem Tag des Anschlages in Kraft; dieser Tag ist auf dem Anschlag zu vermerken. Der Anschlag muß, sofern die Geltungsdauer der Verordnung nicht früher endet, zwei Wochen ab Inkrafttreten der Verordnung an der Amtstafel belassen werden. Die Wirtschaftskammer Österreich ist zu benachrichtigen. In den Fällen des § 16 Abs. 2 Z 7 ist die Verordnung auch der betroffenen Ufergemeinde zur ortsüblichen Verlautbarung bekanntzugeben. Bezieht sich die Verordnung auf andere Gewässer als Wasserstraßen, so ist sie durch Anschlag an den Amtstafeln der betroffenen Ufergemeinden kundzumachen; die örtlich zuständige Landeskammer der Wirtschaftskammer Österreich ist zu benachrichtigen. Die Dienststellen der im § 38 Abs. 2 Z 2 genannten Organe sind gleichfalls zu verständigen.
 (3) Muß eine Verordnung gemäß Abs. 2 im Falle der Unaufschiebbarkeit, insbesondere bei Elementarereignissen, Unfällen, dringenden Arbeiten in den Gewässern oder an ihren Ufern, wegen eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a oder b des Wehrgesetzes 2001 oder eines Einsatzes von Organen des öffentlichen Sicherheitsdienstes gemäß § 13 Abs. 5, ausnahmsweise früher als zwei Wochen nach ihrer Kundmachung in Kraft treten, so ist darauf in der Verordnung ausdrücklich hinzuweisen und auf Wasserstraßen ihr Inhalt den Schiffsführern vor der Befahrung des Teiles der Wasserstraße, auf den sich die Verordnung bezieht, durch Aushändigung eines schriftlichen Fahrbefehles bekanntzugeben.
 (4) Der Fahrbefehl, der den Inhalt der Verordnung in gedrängter Form zu enthalten hat, ist von den Organen der Schifffahrtsaufsicht und im Falle einer Betrauung gemäß § 38 Abs. 7 auch von den Organen der Zollverwaltung an Plätzen, an denen Fahrzeuge üblicherweise anhalten müssen (zB Schleusen, Abfertigungsstellen für Grenzkontrollen), während der ersten zwei Wochen der Geltungsdauer der Verordnung gegen Übernahmsbestätigung auszuhändigen.
-(5) Eine Kundmachung durch „Nachrichten für die Binnenschifffahrt“ im Wege eines Binnenschifffahrts-Informationsdienstes gilt als Fahrbefehl.
+(5) Eine Kundmachung durch „Nachrichten für die Binnenschifffahrt“ im Wege eines Binnenschifffahrts-Informationsdienstes gilt als Anschlag an einer Amtstafel, als Benachrichtigung der Wirtschaftskammer Österreich, der örtlich zuständigen Landeskammern der Wirtschaftskammer Österreich und der Dienststellen der im § 38 Abs. 2 Z 2 genannten Organe sowie als Fahrbefehl.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40203744","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
@@ -389,12 +393,12 @@ verfügen sowie das 18. Lebensjahr vollendet haben. Im Fall von geführten Toure
 (5) Die Bestimmungen der Abs. 1 und 2 gelten nicht für Maßnahmen zu Zwecken der Landesverteidigung, sofern für die Sicherheit und Ordnung der Schifffahrt in geeigneter Weise gesorgt ist.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40155132","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 29","id":"NOR40208837","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Beseitigung von Schifffahrtshindernissen**
 § 29. (1) Verursacht ein in einem Gewässer festgefahrenes oder gesunkenes Fahrzeug oder ein zur Ausrüstung oder Ladung eines Fahrzeugs gehörender und in das Gewässer gefallener Gegenstand eine Beeinträchtigung der Sicherheit der Schifffahrt oder von Personen oder eine Verunreinigung des Gewässers, auf Wasserstraßen auch eine Beeinträchtigung der Ordnung der Schifffahrt, der Flüssigkeit des Verkehrs der gewerbsmäßigen Schifffahrt oder nachteilige Veränderungen der Gewässersohle oder bestehender Wasserbauten oder ist anzunehmen, dass dadurch eine derartige Beeinträchtigung entsteht, sind der Schiffsführer und der Verfügungsberechtigte verpflichtet, unverzüglich alle erforderlichen Vorkehrungen zu treffen, um das Hindernis zu beseitigen. Führt auf Wasserstraßen ein festgefahrenes oder gesunkenes Fahrzeug zu einer Beeinträchtigung der Sicherheit der Schifffahrt oder von Personen oder der Flüssigkeit des Verkehrs der gewerbsmäßigen Schifffahrt, die eine Verkehrsregelung durch die Schifffahrtsaufsicht an Ort und Stelle erforderlich macht, sind ab dem vierten Kalendertag nach dem Entstehen des Hindernisses vom Verfügungsberechtigten Überwachungsgebühren gemäß § 66 Abs. 5 zu entrichten.
 (2) Kommt der Verfügungsberechtigte seiner Pflicht zur Beseitigung des Hindernisses nicht umgehend nach, hat ihm die Behörde unter Setzung einer dem Ausmaß der Behinderung der Schifffahrt oder dem Ausmaß nachteiliger Veränderungen der Stromsohle oder bestehender Wasserbauten entsprechenden, nicht erstreckbaren Frist die Beseitigung des Hindernisses mit Bescheid aufzutragen. Werden durch das Hindernis auf Wasserstraßen die Sicherheit der Schifffahrt oder von Personen oder die Flüssigkeit des Verkehrs der gewerbsmäßigen Schifffahrt beeinträchtigt, das Gewässer verunreinigt oder die Gewässersohle oder bestehende Wasserbauten nachteilig verändert, auf anderen Gewässern die Sicherheit der Schifffahrt oder von Personen beeinträchtigt, ist der Bescheid gemäß § 57 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51/1991 in der jeweils geltenden Fassung, zu erlassen.
-(3) Bei Gefahr im Verzug, auf Wasserstraßen bei Nichtbefolgung der bescheidmäßigen Verpflichtungen gemäß Abs. 2 auch bei einer Beeinträchtigung der Sicherheit der Schifffahrt oder von Personen oder einer Verunreinigung des Gewässers, einer erheblichen Beeinträchtigung der Ordnung der Schifffahrt oder der Flüssigkeit des Verkehrs der gewerbsmäßigen Schifffahrt oder bei nachteiligen Veränderungen der Gewässersohle oder bestehender Wasserbauten, hat die Behörde die Beseitigung sowie erforderlichenfalls den Abtransport sowie die Entsorgung des Hindernisses unverzüglich zu veranlassen, auf Wasserstraßen mittels Auftrags gemäß § 10 Abs. 1 Z 2 lit. f des Wasserstraßengesetzes, BGBl. I Nr. 177/2004. Der Verfügungsberechtigte hat auf Wasserstraßen der beauftragten Gesellschaft, ansonsten der Behörde die Kosten zu ersetzen; für diese Kosten haftet auch der Eigentümer des Fahrzeugs bzw. Gegenstands zur ungeteilten Hand. Wenn in der Zwischenzeit ein Eigentumsübergang eingetreten ist, haftet unbesehen der Haftung des Verfügungsberechtigten für die Kosten der Veräußerer unbeschränkt, der Erwerber bis zur Höhe des Verkehrswerts des Fahrzeugs bzw. Gegenstands. Abweichend von § 1 Abs. 1 und 2 des Verwaltungsvollstreckungsgesetzes 1991 – VVG, BGBl. Nr. 53/1991 in der jeweils geltenden Fassung, kann die Behörde auf Wasserstraßen über Ersuchen der beauftragten Gesellschaft unter den Voraussetzungen gemäß § 8 VVG einstweilige Verfügungen treffen.
+(3) Bei Gefahr im Verzug, auf Wasserstraßen bei Nichtbefolgung der bescheidmäßigen Verpflichtungen gemäß Abs. 2 auch bei einer Beeinträchtigung der Sicherheit der Schifffahrt oder von Personen oder einer Verunreinigung des Gewässers, einer erheblichen Beeinträchtigung der Ordnung der Schifffahrt oder der Flüssigkeit des Verkehrs der gewerbsmäßigen Schifffahrt oder bei nachteiligen Veränderungen der Gewässersohle oder bestehender Wasserbauten, hat die Behörde die Beseitigung sowie erforderlichenfalls den Abtransport sowie die Entsorgung des Hindernisses unverzüglich zu veranlassen, auf Wasserstraßen, ausgenommen in die Landesvollziehung fallende, mittels Auftrags gemäß § 10 Abs. 1 Z 2 lit. f des Wasserstraßengesetzes, BGBl. I Nr. 177/2004. Der Verfügungsberechtigte hat auf Wasserstraßen, ausgenommen in die Landesvollziehung fallende, der beauftragten Gesellschaft, ansonsten der Behörde die Kosten zu ersetzen; für diese Kosten haftet auch der Eigentümer des Fahrzeugs bzw. Gegenstands sowie der Eigentümer der Ladung zur ungeteilten Hand. Wenn in der Zwischenzeit ein Eigentumsübergang eingetreten ist, haftet unbesehen der Haftung des Verfügungsberechtigten für die Kosten der Veräußerer unbeschränkt, der Erwerber bis zur Höhe des Verkehrswerts des Fahrzeugs bzw. Gegenstands. Der Eigentümer der Ladung haftet bis zur Höhe des Verkehrswerts der Ladung. Abweichend von § 1 Abs. 1 und 2 des Verwaltungsvollstreckungsgesetzes 1991 – VVG, BGBl. Nr. 53/1991 in der jeweils geltenden Fassung, kann die Behörde auf Wasserstraßen über Ersuchen der beauftragten Gesellschaft unter den Voraussetzungen gemäß § 8 VVG einstweilige Verfügungen treffen.
 (4) Bei Maßnahmen gemäß Abs. 3 besteht nach Maßgabe der Bestimmungen des § 4 VVG im Falle einer Beschädigung des Fahrzeugs bzw. Gegenstands einschließlich seiner Ladung kein Anspruch auf Entschädigung. Auf Wasserstraßen hat die Behörde, wenn keine wirtschaftlich vertretbare andere Möglichkeit besteht, im Zuge der Beseitigung des Hindernisses auch dessen gänzliche oder teilweise Zerstörung zu veranlassen, ohne dass dem Verpflichteten eine Entschädigung zusteht.
 (5) Die in den Abs. 1 bis 4 und 7 vorgesehenen Maßnahmen sind auch auf Schwimmkörper, schwimmende Anlagen und Schifffahrtsanlagen, die gesunken oder festgefahren sind, und auf sonst in das Gewässer gelangte Sachen anzuwenden, wenn dadurch eine in Abs. 1 angeführte Beeinträchtigung entsteht.
 (6) Die in den Abs. 1 bis 4 und 7 vorgesehenen Maßnahmen sind auch auf Fahrzeuge und Schwimmkörper anzuwenden, für die keine Zulassung (6. Teil dieses Bundesgesetzes) besteht und die im Fahrwasser, insbesondere an öffentlichen Länden, die in der Verwaltung des Bundes stehen, so still liegen, dass sie die Sicherheit der Schifffahrt oder von Personen, die Ordnung der Schifffahrt oder die Flüssigkeit des Verkehrs der gewerbsmäßigen Schifffahrt beeinträchtigen oder eine Verunreinigung des Gewässers herbeiführen oder dass bei einer Änderung der Wasserführung eine derartige Beeinträchtigung oder Verunreinigung befürchtet werden muss.
@@ -409,18 +413,22 @@ verfügen sowie das 18. Lebensjahr vollendet haben. Im Fall von geführten Toure
 (3) Die über Ufergrundstücke und Schifffahrtsanlagen Verfügungsberechtigten haben das Begehen von Ufergrundstücken, Dämmen und Schifffahrtsanlagen sowie das Befahren von Wegen auf Ufergrundstücken mit Kraftfahrzeugen durch Organe der Schifffahrtsaufsicht oder des öffentlichen Sicherheitsdienstes, der Schifffahrtsbehörde, der Wasserbauverwaltung oder der Zollverwaltung sowie das Landen von Fahrzeugen, die Zwecken dieser Organe dienen, an jeder beliebigen Stelle des Ufers und der Schifffahrtsanlage ohne Anspruch auf Entgelt im zeitlich und räumlich für die Erfüllung ihrer dienstlichen Aufgaben unbedingt notwendigen Ausmaß zu dulden und diesen Organen erforderlichenfalls Ufergrundstücke sowie darauf befindliche Wege, Dämme und Schifffahrtsanlagen zugänglich zu machen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40139102","since":"2012-05-16","amended_by":"BGBl. I Nr. 40/2012"} -->
+<!-- {"label":"§ 31","id":"NOR40208838","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Havarien**
-§ 31. (1) Ist auf einer Wasserstraße, ausgenommen eine in die Landesvollziehung fallende, ein Fahrzeug oder Schwimmkörper festgefahren, gesunken oder mit einem anderen Fahrzeug oder Schwimmkörper oder einer Anlage zusammengestoßen, so hat dies der Schiffsführer umgehend, unbeschadet seiner sonstigen Verpflichtungen, dem nächsten erreichbaren Organ der Schifffahrtsaufsicht zu melden; dieses hat bei Vorliegen des Verdachtes einer gerichtlich strafbaren Handlung für die unverzügliche Verständigung der nächsten erreichbaren Sicherheitsdienststelle zu sorgen. Die Meldung kann unterbleiben, wenn nur Sachschaden eingetreten ist, kein Fahrzeug oder Schwimmkörper festgefahren oder gesunken ist, die Gefahr einer Gewässerverunreinigung nicht besteht und nur Fahrzeuge, Schwimmkörper oder Anlagen ein und desselben Verfügungsberechtigten betroffen sind. Eine Meldung an betraute Personen gemäß § 38 Abs. 8 (Schleusenaufsicht) ist der Meldung an ein Organ der Schifffahrtsaufsicht gleichzuhalten.
+§ 31. (1) Ist auf einer Wasserstraße, ausgenommen eine in die Landesvollziehung fallende, ein Fahrzeug oder Schwimmkörper festgefahren, gesunken oder mit einem anderen Fahrzeug oder Schwimmkörper oder einer Anlage oder einem schwimmenden Schifffahrtszeichen zusammengestoßen, so hat dies der Schiffsführer umgehend, unbeschadet seiner sonstigen Verpflichtungen, dem nächsten erreichbaren Organ der Schifffahrtsaufsicht zu melden; dieses hat bei Vorliegen des Verdachtes einer gerichtlich strafbaren Handlung für die unverzügliche Verständigung der nächsten erreichbaren Sicherheitsdienststelle zu sorgen. Die Meldung kann unterbleiben, wenn nur Sachschaden eingetreten ist, kein Fahrzeug oder Schwimmkörper festgefahren oder gesunken ist, die Gefahr einer Gewässerverunreinigung nicht besteht und nur Fahrzeuge, Schwimmkörper oder Anlagen ein und desselben Verfügungsberechtigten betroffen sind. Eine Meldung an betraute Personen gemäß § 38 Abs. 8 (Schleusenaufsicht) ist der Meldung an ein Organ der Schifffahrtsaufsicht gleichzuhalten.
 (2) Ist ein Fahrzeug oder ein Schwimmkörper auf anderen als den in Abs. 1 genannten Gewässern festgefahren, gesunken oder mit einem anderen Fahrzeug oder Schwimmkörper oder einer Anlage zusammengestoßen, so hat dies der Schiffsführer, unbeschadet seiner sonstigen Verpflichtungen, der nächsten erreichbaren Sicherheitsdienststelle zu melden. Die Meldung kann unterbleiben, wenn nur Sachschaden eingetreten ist, die Gefahr eine Gewässerverunreinigung nicht besteht und die Beteiligten einander ihren Namen und ihre Anschrift nachgewiesen haben.
 (3) In der Meldung sind alle zur Aufklärung der Havarie erforderlichen Angaben zu machen; insbesondere sind vorzulegen:
 - 1. auf Wasserstraßen eine Skizze des Abschnittes, auf dem sich die Havarie ereignet hat, mit Einzeichnung der Positionen der beteiligten Fahrzeuge;
 - 2. sofern der Schiffsführer zur Führung eines Schiffstagebuches verpflichtet ist, ein entsprechender Auszug daraus;
 - 3. ein Verzeichnis und eine Beschreibung der durch die Havarie entstandenen Schäden, wenn möglich ergänzt durch Lichtbilder.
-(3a) Die gemäß Abs. 1 der Schifffahrtsaufsicht erstatteten Meldungen sind von dieser unverzüglich an die Sicherheitsuntersuchungsstelle des Bundes weiterzuleiten.
+(3a) Die gemäß Abs. 1 der Schifffahrtsaufsicht erstatteten Meldungen sind von dieser unverzüglich an die Sicherheitsuntersuchungsstelle des Bundes weiterzuleiten. Insbesondere folgende Kategorien von personenbezogenen Daten sind zu diesem Zweck zu verarbeiten:
+- 1. Identitäts- und Kontaktdaten;
+- 2. Kopien von Identifikationsnachweisen und Schifffahrtsdokumenten;
+- 3. das Ergebnis einer allfälligen Untersuchung gemäß § 6.
+Die von der Verarbeitung betroffenen Personen sind hinsichtlich Z 1 bis 3 Verfügungsberechtigte und sonstige von der Havarie betroffene Personen, hinsichtlich Z 1 können auch personenbezogene Daten von Sachbearbeitern der Schifffahrts- oder Schleusenaufsicht verarbeitet werden.
 (4) Die Behörde hat auf Grund der Erhebungen ihrer Organe die näheren Umstände der Havarie, insbesondere deren Ursachen und Folgen, soweit wie möglich zu klären und erforderlichenfalls Verwaltungsstrafverfahren einzuleiten.
-(5) Wenn auf andere Weise eine ausreichende Ermittlung des Sachverhalts nicht vorgenommen werden kann, ist umgehend an Ort und Stelle oder in dem Hafen oder an dem Landeplatz, den das Fahrzeug oder der Schwimmkörper nach der Havarie erreicht hat, eine Havarieuntersuchung zu führen. Eine Teilnahme der Verfügungsberechtigten der an der Havarie beteiligten Fahrzeuge oder Schwimmkörper darf die Durchführung der Untersuchung nicht verzögern.
+(5) Wenn auf andere Weise eine ausreichende Ermittlung des Sachverhalts nicht vorgenommen werden kann, ist umgehend an Ort und Stelle oder in dem Hafen oder an dem Landeplatz, den das Fahrzeug oder der Schwimmkörper nach der Havarie erreicht hat, eine Havarieuntersuchung zu führen. Verfügungsberechtigte über die an der Havarie beteiligten Fahrzeuge, Schwimmkörper, Anlagen oder schwimmenden Schifffahrtszeichen, die an der Untersuchung teilnehmen, dürfen deren Durchführung nicht mutwillig verzögern.
 (6) Die Behörde hat den in Abs. 5 genannten Verfügungsberechtigten über deren Antrag Gleichschriften des Untersuchungsprotokolls, soweit wie möglich Abschriften des sonstigen Erhebungsmaterials und nach rechtskräftigem Abschluß allfälliger Verwaltungsstrafverfahren auch Abschriften der erlassenen Bescheide gegen Ersatz der Kosten zu überlassen.
 
 ## § 32
@@ -473,7 +481,7 @@ bestimmt; sie dienen nicht dem öffentlichen Verkehr.
 (6) Die Kosten der Aufstellung, Instandhaltung und Entfernung der Tafelzeichen sind von der Bundeswasserstraßenverwaltung zu tragen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40151210","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
+<!-- {"label":"§ 37","id":"NOR40208839","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **7. Hauptstück**
 **Behörden und Organe**
@@ -483,12 +491,12 @@ bestimmt; sie dienen nicht dem öffentlichen Verkehr.
 - 2. die Bezirksverwaltungsbehörde für alle nicht unter Z 1 fallenden Gewässer sowie für Verwaltungsstrafverfahren.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 96/2013)
 (3) Für die Erlassung von Verordnungen nach diesem Teil ist der Bundesminister für Verkehr, Innovation und Technologie zuständig, sofern in Abs. 5 nicht anderes bestimmt ist.
-(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 17/2009)
+(4) Erstreckt sich eine bewilligungspflichtige Veranstaltung über den Zuständigkeitsbereich von zwei oder mehr Bezirksverwaltungsbehörden, so ist zur Erteilung der Bewilligung gemäß § 18 Abs. 1 diejenige Bezirksverwaltungsbehörde zuständig, in deren Zuständigkeitsbereich die Veranstaltung beginnt; das Einvernehmen mit den übrigen in Betracht kommenden Bezirksverwaltungsbehörden ist herzustellen.
 (5) Soweit es sich nicht um Wasserstraßen oder um Grenzstrecken sonstiger Grenzgewässer handelt, ist für die Erlassung von Verordnungen gemäß § 17 Abs. 2 und 4 sowie von Verordnungen gemäß § 16 Abs. 2, deren Inhalt sich durch Schifffahrtszeichen ausdrücken läßt, der Landeshauptmann, für die Erlassung derartiger Verordnungen auf dem Neusiedlersee der Landeshauptmann von Burgenland zuständig.
 (6) Für Betrauungen gemäß § 41 Abs. 1 Z 6 ist der Landeshauptmann zuständig.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40125619","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 38","id":"NOR40208840","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Organe der Schifffahrtspolizei**
 § 38. (1) Schifffahrtspolizeiliche Aufgaben sind:
@@ -500,13 +508,13 @@ bestimmt; sie dienen nicht dem öffentlichen Verkehr.
 - 1. auf Wasserstraßen, ausgenommen in die Landesvollziehung fallende, den Organen der Schifffahrtsaufsicht;
 - 2. auf allen übrigen Gewässern den Organen des öffentlichen Sicherheitsdienstes.
 (3) Die in Abs. 2 genannten Organe sind in Wahrnehmung ihrer Aufgaben berechtigt, Fahrzeuge, Schwimmkörper, Schifffahrtsanlagen und schwimmende Anlagen zu betreten und den Schiffsführern, anderen an Bord von Fahrzeugen oder auf Schwimmkörpern befindlichen Personen, Personen, unter deren Obhut Fahrzeuge, Schwimmkörper, Schifffahrtsanlagen oder schwimmende Anlagen gestellt sind, Benützern von Schifffahrtsanlagen oder schwimmenden Anlagen oder anderen Benützern der Gewässer oder ihrer Ufer für den Einzelfall Anordnungen zu erteilen. Derartige Anordnungen können insbesondere getroffen werden, wenn es die Sicherheit der Schifffahrt oder von Personen, die Flüssigkeit des Verkehrs, die Ordnung an Bord oder beim Stilliegen oder die Überwachung der Einhaltung der oben genannten Verwaltungsvorschriften erfordern. Diese Anordnungen dürfen, wenn es die Sicherheit der Schifffahrt oder von Personen erfordert, von den Bestimmungen der auf Grund dieses Teiles erlassenen Verordnungen abweichen; sie können auch durch Zeigen geeigneter Schifffahrtszeichen gegeben werden.
-(4) Organe der Schifffahrtsaufsicht sind Bedienstete des Bundesministeriums für Verkehr, Innovation und Technologie, die mit schifffahrtspolizeilichen Aufgaben gemäß Abs. 1 betraut sind; sie führen auf ihrer Dienstkleidung ein Dienstabzeichen. Dienstbekleidung und Dienstabzeichen sind durch Verordnung festzulegen.
+(4) Organe der Schifffahrtsaufsicht gemäß Abs. 2 Z 1 sind Bedienstete des Bundesministeriums für Verkehr, Innovation und Technologie, die mit schifffahrtspolizeilichen Aufgaben gemäß Abs. 1 betraut sind; sie führen Dienstausweise mit sich, die sie als Organe der Schifffahrsaufsicht ausweisen, und tragen Dienstbekleidung mit Dienstabzeichen. Die Ausgestaltung der Dienstausweise, der Dienstbekleidung und der Dienstabzeichen ist durch Verordnung festzulegen.
 (5) Zur Wahrnehmung der schifffahrtspolizeilichen Aufgaben auf Wasserstraßen sind Schifffahrtsaufsichten einzurichten; deren Sitz und Aufsichtsbereich sind durch Verordnung festzulegen.
 (6) Die Organe der Schifffahrtsaufsicht sind in Wahrnehmung ihrer Aufgaben berechtigt, erforderlichenfalls von den in den §§ 35, 36 und 37a VStG erwähnten Befugnissen unter den dort festgelegten Voraussetzungen Gebrauch zu machen. Im Falle der Widersetzlichkeit des Festzunehmenden haben die Organe des öffentlichen Sicherheitsdienstes den Organen der Schifffahrtsaufsicht auf deren Ersuchen Hilfe zu leisten.
 (7) Durch Verordnung können für Wasserstraßen außer den Organen der Schifffahrtsaufsicht auch Organe des öffentlichen Sicherheitsdienstes, Zollorgane, Angehörige des Bundesheeres oder der Heeresverwaltung sowie Bedienstete der Bundeswasserstraßenverwaltung mit bestimmten schifffahrtspolizeilichen Aufgaben betraut werden, sofern dies im Interesse der Zweckmäßigkeit und der Kostenersparnis gelegen ist und die Betrauten nach Art ihrer Ausbildung und Verwendung für die ihnen zu übertragenden Aufgaben geeignet sind. Die Betrauten sind berechtigt, Anordnungen gemäß Abs. 3 im Rahmen der ihnen übertragenen Aufgaben zu erteilen. Durch Verordnung ist eine besondere Kennzeichnung der betrauten Personen bzw. der von ihnen verwendeten Fahrzeuge festzulegen.
 (8) Ein mit der schifffahrtspolizeilichen Verkehrsregelung bei den Schleusen der Staustufen auf der Wasserstraße Donau (Schleusenaufsicht) bundesgesetzlich betrautes Unternehmen darf zur Schleusenaufsicht nur Bedienstete verwenden, die
 - 1. Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind (EWR-Staatsangehörige);
-- 2. die erforderliche geistige und körperliche Eignung gemäß § 126 Abs. 2 und die persönliche Verlässlichkeit gemäß § 127 Abs. 3 besitzen;
+- 2. die erforderliche geistige und körperliche Eignung und die persönliche Verlässlichkeit für die Führung eines Fahrzeugs bis zu 10 m Länge gemäß § 124 Abs. 2 besitzen;
 - 3. in den technischen Grundlagen der Schleusenanlagen sowie in der Handhabung der Bedienungs- und Signalisierungseinrichtungen unterwiesen wurden und die erforderlichen Kenntnisse und Fähigkeiten durch eine Prüfung nachgewiesen haben;
 - 4. mit den die Schifffahrt und die Reinhaltung der Gewässer betreffenden Verwaltungsvorschriften, soweit sie für die Ausübung ihres Dienstes in Betracht kommen, vertraut sind und dies durch eine behördliche Prüfung nachgewiesen haben.
 Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologie nach gemäß Z 3 und 4 bestandener Prüfung zu bestellen, auf ihre Dienstpflichten zu vereidigen und mit Dienstausweis und Dienstabzeichen zu versehen.
@@ -522,16 +530,16 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 (2) Durch Verordnung sind nähere Bestimmungen über die Kostentragung gemäß Abs. 1 zu erlassen, insbesondere über Art und Umfang der zu tragenden Kosten, den Zeitpunkt der Fälligkeit und die Form der Kostentragung.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40104757","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 40","id":"NOR40208841","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Hafenmeister**
 § 40. (1) Wenn es in einem öffentlichen Hafen die Sicherheit, Flüssigkeit und Ordnung der Schifffahrt, der besondere Umfang des Schiffsverkehrs oder die Vermeidung von Verunreinigungen der Gewässer durch die Schifffahrt erfordern, kann zur Entlastung der in § 38 Abs. 2 genannten Organe durch Verordnung bestimmt werden, daß geeignete Bedienstete der die Verwaltung des Hafens ausübenden Stelle mit der Überwachung der für die Schifffahrt im Bereich des Hafens geltenden Verwaltungsvorschriften betraut werden und Anordnungen gemäß § 38 Abs. 3 erteilen können (Hafenmeister).
 (2) Hafenmeister sind Hilfsorgane der in § 38 Abs. 2 genannten Organe und in Ausübung ihrer schifffahrtspolizeilichen Aufgaben an deren Weisungen gebunden.
 (3) Hafenmeister können nur Personen sein, die
 - 1. Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind (EWR-Staatsangehöriger);
-- 2. die erforderliche geistige und körperliche Eignung (§ 126) und die persönliche Verläßlichkeit (§ 127) besitzen;
+- 2. die erforderliche geistige und körperliche Eignung (§ 124 Abs. 2 Z 2) und die persönliche Verläßlichkeit (§ 124 Abs. 2 Z 3) besitzen;
 - 3. mit den die Schifffahrt und die Reinhaltung der Gewässer betreffenden Verwaltungsvorschriften, soweit sie für die Ausübung ihres Dienstes in Betracht kommen, vertraut sind und dies durch eine Prüfung nachgewiesen haben;
-- 4. Inhaber eines Befähigungsausweises gemäß § 123 Abs. 1 Z 1 oder 2 oder eines Befähigungsausweises gemäß § 123 Abs. 1 Z 3 oder 4 für das betreffende Gewässer, an dem der Hafen liegt, sind.
+- 4. Inhaber eines Befähigungsausweises gemäß § 119 Abs. 2, der zur selbständigen Führung von Fahrzeugen mit einer Länge von mehr als 10 m berechtigt, für das betreffende Gewässer, an dem der Hafen liegt, sind.
 (4) Hafenmeister sind von der Behörde zu prüfen (Abs. 3 Z 3), nach bestandener Prüfung zu bestellen, auf ihre Dienstpflichten zu vereidigen und mit Dienstausweis und Dienstabzeichen zu versehen.
 (5) Durch Verordnung sind Vorschriften über die Überprüfung der Voraussetzungen des Abs. 3, die Bestellung und Abberufung, den Dienstausweis und das Dienstabzeichen zu erlassen.
 
@@ -550,7 +558,7 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 (3) Betraute Personen sind Hilfsorgane der in § 38 Abs. 2 genannten Organe und in Ausübung ihrer schifffahrtspolizeilichen Aufgaben an deren Weisungen gebunden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40155133","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 42","id":"NOR40208842","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **8. Hauptstück**
 **Schlußbestimmungen**
@@ -559,6 +567,7 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 (2) Eine Verwaltungsübertretung gemäß Abs. 1 begeht insbesondere, wer
 - 1. als Verfügungsberechtigter ein Fahrzeug oder einen Schwimmkörper ohne nach Zahl und Befähigung ausreichende Besatzung einsetzt (§ 5 Abs. 1);
 - 2. als Schiffsführer ein Fahrzeug oder einen Schwimmkörper ohne entsprechende geistige und körperliche Eignung oder ohne entsprechende Befähigung führt (§ 5 Abs. 2 bis 2d und § 6 Abs. 1); der Versuch ist strafbar;
+- 2a. als Mitglied der diensthabenden Besatzung oder sonstige Person an Bord, die vorübergehend an der Führung eines Fahrzeugs, Schwimmkörpers oder Verbandes beteiligt ist, ohne entsprechende geistige und körperliche Eignung eine im Zusammenhang mit der Schiffsführung stehende Tätigkeit ausführt (§ 6 Abs. 1); der Versuch ist strafbar;
 - 3. bei Vorliegen der Voraussetzungen des § 6 sich nicht einer Untersuchung der Atemluft auf Alkoholgehalt unterzieht, sich nicht einem Arzt vorführen läßt oder sich nicht der ärztlichen Untersuchung hinsichtlich einer Beeinträchtigung seiner geistigen oder körperlichen Eignung unterzieht (§ 6 Abs. 2 und 4);
 - 4. als Schiffsführer nicht für die sichere Durchführung des Schiffsbetriebes und die Aufrechterhaltung der Ordnung auf seinem Fahrzeug sorgt (§ 5 Abs. 3);
 - 5. als Schiffsführer nicht dafür sorgt, daß die Bestimmungen dieses Teiles und der nach diesem Teil erlassenen Verordnungen von der Besatzung und allen übrigen Personen an Bord befolgt werden (§ 5 Abs. 4);
@@ -581,6 +590,7 @@ Die Bediensteten sind vom Bundesminister für Verkehr, Innovation und Technologi
 - 19. als Verfügungsberechtigter eines Ufergrundstückes dieses den im § 30 Abs. 3 genannten Organen nicht zugänglich macht;
 - 20. als Schiffsführer auf Wasserstraßen, ausgenommen in die Landesvollziehung fallende, eine Havarie nicht umgehend dem nächsten erreichbaren Organ der Schifffahrtsaufsicht meldet (§ 31 Abs. 1);
 - 21. als Schiffsführer auf anderen Gewässern eine Havarie nicht umgehend der nächsten erreichbaren Sicherheitsdienststelle meldet (§ 31 Abs. 2);
+- 21a. als Verfügungsberechtigte oder Verfügungsberechtigter über an einer Havarie beteiligte Fahrzeuge, Schwimmkörper oder Anlagen die Durchführung der Untersuchung mutwillig verzögert (§ 31 Abs. 5);
 - 22. als Verfügungsberechtigter über im Bereich eines öffentlichen Hafens oder einer öffentlichen Lände an einer Wasserstraße gelegene Umschlageinrichtungen, Gerätschaften, Magazine, Lagerplätze und ähnliche Einrichtungen keine Vereinbarungen über deren Benützung für Fahrzeuge oder Schwimmkörper, die in den Hafen einlaufen, abschließt (§ 34 Abs. 3 und 4);
 - 23. die gemäß § 36 Abs. 2 erlassenen Bestimmungen über die Benützung der Treppelwege nicht einhält;
 - 24. gegen Anordnungen von im § 38 Abs. 2, 6 und 7 genannten Organen, Hafenmeistern (§ 40) oder betrauten Personen (§ 41) verstößt.
@@ -933,7 +943,7 @@ werden.
 (4) Bei der Streitbeilegung ist die im Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte festgelegte Verfahrensweise anzuwenden.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40170217","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
+<!-- {"label":"§ 72","id":"NOR40208843","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **8. Hauptstück**
 **Schlußbestimmungen**
@@ -943,7 +953,7 @@ werden.
 - 1. ohne Bewilligung bewilligungspflichtige Schifffahrtsanlagen neu errichtet, bestehende Schifffahrtsanlagen wesentlich ändert oder frühere Schifffahrtsanlagen nach Erlöschen oder Widerruf der Bewilligung wiederverwendet (§ 47 Abs. 1);
 - 2. als Bewilligungsinhaber eine von der Behörde im Bewilligungsbescheid festgesetzte Bedingung, Auflage oder Einschränkung nicht einhält (§ 49 Abs. 2);
 - 3. als Bewilligungsinhaber eine Schifffahrtsanlage nicht für den von der Behörde im Bewilligungsbescheid festgesetzten Verwendungszweck verwendet (§ 49 Abs. 2);
-- 4. als neuer Bewilligungsinhaber die Übertragung einer Schifffahrtsanlage der Behörde nicht anzeigt (§ 49 Abs. 10);
+- 4. als neuer Bewilligungsinhaber die Übertragung einer Schifffahrtsanlage der Behörde nicht anzeigt (§ 49 Abs. 9);
 - 5. als Bewilligungsinhaber Baubeginn oder Bauvollendung der Behörde nicht anzeigt (§ 51 Abs. 2);
 - 6. eine Schifffahrtsanlage benützt oder betreibt, bevor die Behörde die erstmalige Überprüfung vorgenommen und die Benützungsbewilligung erteilt hat (§ 52 Abs. 1);
 - 7. ungeachtet der Untersagung des Betriebes einer Schifffahrtsanlage diese weiter betreibt oder benützt (§ 53 Abs. 2);
@@ -1051,11 +1061,11 @@ Die Einstellung des Betriebs sowie Änderungen, die die vorstehenden Merkmale be
 (2) Die Konzessionen gemäß Abs. 1 können einzeln oder nebeneinander erteilt werden.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40155139","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 78","id":"NOR40208844","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Voraussetzungen für die Erteilung einer Konzession**
 § 78. (1) Die Konzession darf nur erteilt werden
-- 1. einer natürlichen, eigenberechtigten Person, wenn sie
+- 1. einer natürlichen, volljährigen Person, wenn sie
   - a) Staatsangehörige bzw. -angehöriger eines Mitgliedstaats der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft ist;
   - b) in Bezug auf die Ausübung der Schifffahrt verlässlich ist;
 - 2. einer Personengesellschaft, wenn die Mehrheit ihrer persönlich haftenden und zur Vertretung berechtigten Gesellschafter die Voraussetzungen gemäß Z 1 lit. a und b erfüllen; stehen Anteilsrechte an der Personengesellschaft einer juristischen Person oder einer Personengesellschaft zu, so hat diese nach den Vorschriften einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Staat) errichtet zu sein und ihren Sitz in einem EWR-Staat zu haben;
@@ -1331,22 +1341,22 @@ Bei Fahrzeugen, die nicht der Pflicht zur Eintragung in ein Schiffsregister unte
 (3) Die Bestimmungen des § 107 gelten auch für Schwimmkörper; für Flöße, die der gewerbsmäßigen Schifffahrt oder anderen gewerblichen Zwecken dienen, gelten darüber hinaus die §§ 100, 102 bis 106, 108 Abs. 1, 2 und 6, 109 bis 115.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40104800","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 100","id":"NOR40208845","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 § 100. (1) Fahrzeuge auf den im § 99 genannten Gewässern bedürfen einer Zulassung durch die Behörde.
-(2) Ein von einem Mitgliedstaat der Europäischen Union gemäß der Richtlinie 2006/87/EG ausgestelltes Gemeinschaftszeugnis gilt als Zulassungsurkunde gemäß § 103 Abs. 1.
+(2) Ein von einem Mitgliedstaat der Europäischen Union gemäß der Richtlinie 2006/87/EG ausgestelltes Gemeinschaftszeugnis sowie ein von einem Mitgliedstaat der Europäischen Union gemäß der Richtlinie (EU) 2016/1629 ausgestelltes Unionszeugnis gelten als Zulassungsurkunde gemäß § 103 Abs. 1.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40155146","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 101","id":"NOR40208846","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Ausnahme**
 § 101. (1) Eine Zulassung nach § 100 ist unter den Voraussetzungen der Abs. 2 bis 7 nicht erforderlich für:
 - 1. im Ausland zugelassene Fahrzeuge, die Wasserstraßen, den österreichischen Teil des Neusiedlersees oder Grenzstrecken sonstiger Grenzgewässer befahren;
 - 2. im Ausland zugelassene Sportfahrzeuge;
-- 3. Ruderfahrzeuge mit einer Länge des Schiffskörpers bis zu 20 m;
-- 4. Segelfahrzeuge mit einer Länge des Schiffskörpers bis zu 10 m;
-- 5. Segelfahrzeuge ohne Aufbauten und Wohneinrichtungen mit einer Länge des Schiffskörpers bis zu 15 m;
-- 6. Motorfahrzeuge, die ausschließlich mit einem durch Akkumulatoren gespeisten elektrischen Maschinenantrieb mit einer Antriebsleistung von weniger als 4,4 kW ausgestattet sind;
+- 3. Ruderfahrzeuge mit einer Länge des Schiffskörpers bis zu 20 m, ausgenommen Fahrgastschiffe;
+- 4. Segelfahrzeuge mit einer Länge des Schiffskörpers bis zu 10 m, ausgenommen Fahrgastschiffe;
+- 5. Segelfahrzeuge ohne Aufbauten und Wohneinrichtungen mit einer Länge des Schiffskörpers bis zu 15 m, ausgenommen Fahrgastschiffe;
+- 6. Motorfahrzeuge, die ausschließlich mit einem durch Akkumulatoren gespeisten elektrischen Maschinenantrieb mit einer Antriebsleistung von weniger als 4,4 kW ausgestattet sind, ausgenommen Fahrzeuge, die zur gewerbsmäßigen Personenbeförderung verwendet werden;
 - 7. Rettungs- oder sonstige Beiboote von Fahrzeugen;
 - 8. Motorfahrzeuge, die ausschließlich Zwecken des Rennsportes dienen, für die Dauer einer behördlich bewilligten Wassersportveranstaltung einschließlich der bewilligten Vorbereitungs- und Übungszeiten;
 - 9. Fahrzeuge der Schifffahrtsaufsicht, des öffentlichen Sicherheitsdienstes und der Zollverwaltung;
@@ -1361,36 +1371,36 @@ Bei Fahrzeugen, die nicht der Pflicht zur Eintragung in ein Schiffsregister unte
 (7) Die in Abs. 1 und 6 bezeichneten Fahrzeuge dürfen nur dann verwendet werden, wenn sie sich in einem fahrtauglichen Zustand gemäß § 107 befinden.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40104802","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 102","id":"NOR40208847","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **2. Hauptstück**
 **Zulassung und amtliches Kennzeichen**
 **Zulassung**
 § 102. (1) Die Zulassung eines Fahrzeuges wird über Antrag des Verfügungsberechtigten durch die Behörde erteilt; sie ist an den Verfügungsberechtigten und das Fahrzeug gebunden.
-(2) Die Zulassung darf nur erteilt werden, wenn die Fahrtauglichkeit des Fahrzeuges bei einer Überprüfung nachgewiesen wurde.
-(3) Die Zulassung ist befristet zu erteilen; eine Verlängerung der Geltungsdauer der Zulassung nach Überprüfung der Fahrtauglichkeit ist zulässig.
+(2) Die Zulassung darf nur erteilt werden, wenn die Fahrtauglichkeit des Fahrzeuges bei einer Untersuchung nachgewiesen wurde.
+(3) Die Zulassung ist befristet zu erteilen; eine Verlängerung der Geltungsdauer der Zulassung nach Untersuchung der Fahrtauglichkeit ist zulässig.
 (4) Die Behörde kann zur Wahrung der Erfordernisse des § 107 die Zulassung bedingt, unter Auflagen und Einschränkungen, insbesondere auf bestimmte Gewässer oder Gewässerteile, auf bestimmte nautische Verhältnisse (höchstzulässige Wellenhöhe und Windstärke) sowie unter Festsetzung bestimmter Verwendungszwecke erteilen.
 (5) Durch Verordnung sind im Interesse der Raschheit, Zweckmäßigkeit und Kostenersparnis Art, Form und Inhalt des Antrages um Zulassung (Abs. 1) zu regeln.
 (6) Die erstmalige Zulassung eines Fahrzeuges darf nur erteilt werden, wenn vom Verfügungsberechtigten eine Bescheinigung des Finanzamtes vorgelegt wird, aus der hervorgeht, daß gegen die Zulassung des Fahrzeuges aus steuerlichen Gründen keine Bedenken bestehen; dies gilt nur für Fahrzeuge,
 - 1. die eine Länge von mehr als 7,5 m aufweisen und zur Personen- oder Güterbeförderung bestimmt sind (Art. 1 Abs. 8 Z 2 des Anhanges zum Umsatzsteuergesetz 1994 – UStG 1994, BGBl. Nr. 663),
 - 2. deren erste Inbetriebnahme im Zeitpunkt des Erwerbs nicht mehr als drei Monate zurückliegt oder die nicht mehr als 100 Betriebsstunden auf dem Wasser zurückgelegt haben (Art. 1 Abs. 9 Z 2 des Anhanges zum UStG 1994) und
 - 3. die aus einem anderen Mitgliedstaat der Europäischen Union erworben wurden.
-(7) Bei der erstmaligen Zulassung eines Fahrzeuges, ausgenommen Sportfahrzeuge mit einer Länge von weniger als 20 m, ist ein bevollmächtigter Vertreter des Verfügungsberechtigten mit Sitz bzw. Hauptwohnsitz in Österreich namhaft zu machen, wenn der Sitz bzw. Hauptwohnsitz des Verfügungsberechtigten nicht in Österreich liegt. Dies gilt auch für Zulassungsverfahren zur erstmaligen Erteilung eines Gemeinschaftszeugnisses.
-(8) Die Zulassungsurkunde für Fahrzeuge, die unter die Zuständigkeitsbestimmung des § 113 Abs. 1 Z 1 fallen, darf nur ausgestellt werden, wenn für das Fahrzeug weder ein Gemeinschaftszeugnis gemäß § 100 Abs. 2 noch eine gemäß § 101 für die Fahrt auf österreichischen Gewässern anerkannte Zulassung vorliegt. Die Behörde kann vom Verfügungsberechtigten über diesen Sachverhalt eine eidesstattliche Erklärung verlangen.
-(9) Bei wiederkehrenden Überprüfungen, Sonderüberprüfungen oder freiwilligen Überprüfungen gemäß § 109 Abs. 2 Z 2, 3 und 5 von Fahrzeugen, die bereits über ein Gemeinschaftszeugnis gemäß § 100 Abs. 2 verfügen, hat der Antragsteller gegebenenfalls seine Antragsberechtigung durch Vorlage einer Bestätigung des im Gemeinschaftszeugnis eingetragenen Eigentümers bzw. dessen Bevollmächtigten nachzuweisen.
+(7) Bei der erstmaligen Zulassung eines Fahrzeuges, ausgenommen Sportfahrzeuge mit einer Länge von weniger als 20 m, ist ein bevollmächtigter Vertreter des Verfügungsberechtigten mit Sitz bzw. Hauptwohnsitz in Österreich namhaft zu machen, wenn der Sitz bzw. Hauptwohnsitz des Verfügungsberechtigten nicht in Österreich liegt. Dies gilt auch für Zulassungsverfahren zur erstmaligen Erteilung eines Unionszeugnisses.
+(8) Die Zulassungsurkunde für Fahrzeuge, die unter die Zuständigkeitsbestimmung des § 113 Abs. 1 Z 1 fallen, darf nur ausgestellt werden, wenn für das Fahrzeug weder ein Gemeinschaftszeugnis oder Unionszeugnis gemäß § 100 Abs. 2 noch eine gemäß § 101 für die Fahrt auf österreichischen Gewässern anerkannte Zulassung vorliegt. Die Behörde kann vom Verfügungsberechtigten über diesen Sachverhalt eine eidesstattliche Erklärung verlangen.
+(9) Bei wiederkehrenden Überprüfungen, Sonderuntersuchungen oder freiwilligen Untersuchungen gemäß § 109 Abs. 2 Z 2, 3 und 5 von Fahrzeugen, die bereits über ein Gemeinschaftszeugnis oder Unionszeugnis gemäß § 100 Abs. 2 verfügen, hat der Antragsteller gegebenenfalls seine Antragsberechtigung durch Vorlage einer Bestätigung des im Gemeinschaftszeugnis oder Unionszeugnis eingetragenen Eigentümers bzw. dessen Bevollmächtigten nachzuweisen.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40155147","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 103","id":"NOR40208848","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Zulassungsurkunde**
 § 103. (1) Die Zulassung ist mit einer Urkunde (Zulassungsurkunde) zu erteilen; diese gilt als Bescheid.
 (2) Die Zulassung für den Transport gefährlicher Güter ist in einer die Urkunde gemäß Abs. 1 ergänzenden Urkunde (Gefahrgut-Zulassungszeugnis) zu erteilen; diese gilt als Bescheid.
-(3) In die Urkunden gemäß Abs. 1 und 2 sind behördliche Vorschreibungen gemäß § 102 Abs. 4, die Ergebnisse von Überprüfungen des Fahrzeuges sowie Verlängerungen deren Geltungsdauer einzutragen.
+(3) In die Urkunden gemäß Abs. 1 und 2 sind behördliche Vorschreibungen gemäß § 102 Abs. 4, die Ergebnisse von Untersuchungen des Fahrzeuges sowie Verlängerungen deren Geltungsdauer einzutragen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 111/2010)
 (5) Die Urkunden gemäß Abs. 1 und 2 sind stets im Original an Bord mitzuführen.
 (6) Durch Verordnung sind Art, Form und Inhalt der Zulassungsurkunden sowie der Gefahrgut-Zulassungszeugnisse unter Bedachtnahme auf die von internationalen Organisationen geschaffenen Richtlinien für die Vereinheitlichung der Anforderungen für die Zulassung von Fahrzeugen und der Zulassungsurkunden zu regeln, soweit sie nicht den Bestimmungen von internationalen Übereinkommen unterliegen; dabei sind für Fahrzeuge, die der gewerbsmäßigen Schifffahrt, der Vermietung oder anderen gewerblichen Zwecken dienen, sowie für Fahrzeuge der Feuerwehren Erleichterungen hinsichtlich der Verpflichtung zum Mitführen der Zulassungsurkunde vorzusehen.
 (7) Sofern für ein Fahrzeug mehrere verschiedene gültige Zulassungsurkunden, die zur Fahrt auf österreichischen Gewässern berechtigen, vorliegen, sind diese bei Widersprüchen oder Unterschieden hinsichtlich der darin angegebenen Bedingungen, Auflagen, Einschränkungen und anderen Vorschreibungen in folgender Reihenfolge anzuwenden:
-- 1. von einem anderen Mitgliedstaat der Europäischen Union ausgestellte Gemeinschaftszeugnisse (§ 100 Abs. 2);
+- 1. von einem anderen Mitgliedstaat der Europäischen Union ausgestellte Unionszeugnisse (§ 100 Abs. 2);
 - 2. gemäß Artikel 22 der Revidierten Rheinschifffahrtsakte erteilte Schiffsatteste (§ 101 Abs. 2);
 - 3. andere ausländische Zulassungsurkunden gemäß § 101 Abs. 2.
 
@@ -1403,18 +1413,18 @@ Bei Fahrzeugen, die nicht der Pflicht zur Eintragung in ein Schiffsregister unte
 (3) Durch Verordnung sind unter Bedachtnahme auf die Klarheit und Erkennbarkeit der Kennzeichen sowie die Einfachheit und Kostenersparnis Art, Form, Inhalt, Anbringung und Entfernung oder Unkenntlichmachung des Kennzeichens und des Probekennzeichens sowie die Voraussetzungen für die Zuweisung eines Probekennzeichens zu regeln.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40104804","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 105","id":"NOR40208849","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Änderungen**
 § 105. (1) Der Verfügungsberechtigte eines zugelassenen Fahrzeuges hat jede Änderung seines Namens, seines Hauptwohnsitzes (Sitzes), jede Änderung in der Verfügungsberechtigung, jede wesentliche technische oder bauliche Änderung des Fahrzeuges sowie jede Änderung des Verwendungszweckes oder Namens des Fahrzeuges unter Beischluss der entsprechenden Nachweise und der Zulassung unverzüglich der Behörde anzuzeigen.
-(2) Gemeinschaftszeugnisse können, ausgenommen im Fall der Änderung der Verfügungsberechtigung, anstelle der Behörde, die das Gemeinschaftszeugnis ausgestellt hat, jeder für die Ausstellung von Gemeinschaftszeugnissen zuständigen Behörde eines Mitgliedstaates der Europäischen Union zur Eintragung von Änderungen oder zur Verlängerung der Geltungsdauer vorgelegt werden.
-(3) Gemeinschaftszeugnisse, die von einer anderen für die Ausstellung von Gemeinschaftszeugnissen zuständigen Behörde eines Mitgliedstaates der Europäischen Union ausgestellt wurden, können der Behörde gemäß § 113 Abs. 1 Z 1 zur Eintragung von Änderungen oder zur Verlängerung der Geltungsdauer vorgelegt werden. In diesen Fällen hat der Antragsteller gegebenenfalls seine Antragsberechtigung durch Vorlage einer Bestätigung des im Gemeinschaftszeugnis eingetragenen Eigentümers bzw. dessen Bevollmächtigten nachzuweisen.
-(4) Die Änderung eines Gemeinschaftszeugnisses ist der Behörde, die das Gemeinschaftszeugnis ausgestellt hat, mitzuteilen.
-(5) Zulassungsurkunden für Sportfahrzeuge können, ausgenommen im Fall der Änderung der Verfügungsberechtigung, anstelle der Behörde, die die Zulassungsurkunde ausgestellt hat, der Behörde gemäß § 113 Abs. 1 Z 2, in deren örtlichem Zuständigkeitsbereich sich der ständige Liegeplatz des Fahrzeuges befindet, zur Eintragung von Änderungen oder zur Verlängerung der Geltungsdauer vorgelegt werden.
+(2) Unionszeugnisse können, ausgenommen im Fall der Änderung der Verfügungsberechtigung, anstelle der Behörde, die das Unionszeugnis ausgestellt hat, jeder für die Ausstellung von Unionszeugnissen zuständigen Behörde eines Mitgliedstaates der Europäischen Union zur Eintragung von Änderungen oder zur Verlängerung der Geltungsdauer vorgelegt werden.
+(3) Unionszeugnisse, die von einer anderen für die Ausstellung von Unionszeugnissen zuständigen Behörde eines Mitgliedstaates der Europäischen Union ausgestellt wurden, können der Behörde gemäß § 113 Abs. 1 Z 1 zur Eintragung von Änderungen oder zur Verlängerung der Geltungsdauer vorgelegt werden. In diesen Fällen hat der Antragsteller gegebenenfalls seine Antragsberechtigung durch Vorlage einer Bestätigung des im Unionszeugnis eingetragenen Eigentümers bzw. dessen Bevollmächtigten nachzuweisen.
+(4) Die Änderung eines Unionszeugnisses ist der Behörde, die das Unionszeugnis ausgestellt hat, mitzuteilen.
+(5) Zulassungsurkunden für Kleinfahrzeuge und Sportfahrzeuge können, ausgenommen im Fall der Änderung der Verfügungsberechtigung, anstelle der Behörde, die die Zulassungsurkunde ausgestellt hat, der Behörde gemäß § 113 Abs. 1 Z 2, in deren örtlichem Zuständigkeitsbereich sich der ständige Liegeplatz des Fahrzeuges befindet, zur Eintragung von Änderungen oder zur Verlängerung der Geltungsdauer vorgelegt werden.
 (6) Die Änderung einer Zulassung für Sportfahrzeuge ist der Behörde, die die Zulassungsurkunde ausgestellt hat, mitzuteilen.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40125625","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 106","id":"NOR40208850","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Erlöschen und Widerruf der Zulassung**
 § 106. (1) Die Zulassung eines Fahrzeuges erlischt
@@ -1423,12 +1433,12 @@ Bei Fahrzeugen, die nicht der Pflicht zur Eintragung in ein Schiffsregister unte
 - 3. durch Verlust der Verfügungsberechtigung;
 - 4. mit rechtskräftiger Beendigung des Verlassenschaftsverfahrens im Falle des Todes des Verfügungsberechtigten;
 - 5. durch Erlöschen der Rechtspersönlichkeit des Verfügungsberechtigten;
-- 6. bei Erteilung eines Gemeinschaftszeugnisses gemäß § 100 Abs. 2 durch die zuständige Behörde eines anderen Mitgliedstaates der Europäischen Union sowie bei Erteilung einer Zulassung, die gemäß § 101 zur Fahrt auf österreichischen Gewässern berechtigt.
+- 6. bei Erteilung eines Unionszeugnisses gemäß § 100 Abs. 2 durch die zuständige Behörde eines anderen Mitgliedstaates der Europäischen Union sowie bei Erteilung einer Zulassung, die gemäß § 101 zur Fahrt auf österreichischen Gewässern berechtigt.
 (2) Die Zulassung ist mit Bescheid zu widerrufen
 - 1. bei wiederholter Nichteinhaltung der gemäß § 102 Abs. 4 von der Behörde erteilten Vorschreibungen;
 - 2. bei Nichteinhaltung der gemäß § 109 Abs. 4 von der Behörde erteilten Vorschreibungen;
 - 3. bei dauernder Fahruntauglichkeit (§ 109 Abs. 5);
-- 4. wenn der Verfügungsberechtigte wiederholt der Aufforderung zur Vorführung eines Fahrzeuges zu einer Überprüfung gemäß § 109 Abs. 2 Z 4 (Überprüfung von Amts wegen) nicht Folge leistet.
+- 4. wenn der Verfügungsberechtigte wiederholt der Aufforderung zur Vorführung eines Fahrzeuges zu einer Untersuchung gemäß § 109 Abs. 2 Z 4 (Untersuchung von Amts wegen) nicht Folge leistet.
 (3) Der Verfügungsberechtigte eines Fahrzeuges ist im Falle des Erlöschens, ausgenommen im Fall des Erlöschens gemäß Abs. 1 Z 1, oder Widerrufes der Zulassung verpflichtet, binnen zwei Wochen die Zulassungsurkunde und gegebenenfalls das Gefahrgut-Zulassungszeugnis der Behörde zurückzustellen.
 
 ## § 107
@@ -1440,81 +1450,94 @@ Bei Fahrzeugen, die nicht der Pflicht zur Eintragung in ein Schiffsregister unte
 § 107. Fahrzeuge müssen fahrtauglich sein. Jedes Fahrzeug muß in seinen Abmessungen, seiner Bauart, Festigkeit, Schwimmfähigkeit, Stabilität und Manövrierfähigkeit, seiner Einrichtung und Ausrüstung, der Konstruktion und Leistung seiner Antriebsmaschinen sowie der sonstigen mechanischen und elektrischen Anlagen so beschaffen und ausgestattet sein und sich in einem solchen Erhaltungszustand befinden, daß es im Hinblick auf den beabsichtigten Verwendungszweck und unter Berücksichtigung der Eigenart, der Verkehrsverhältnisse und der sonstigen Benützung des zu befahrenden Gewässers betriebs- und verkehrssicher ist, die Voraussetzungen des § 16 Abs. 1 Z 1, 3 und 4 unter Bedachtnahme auf die wirtschaftliche Verhältnismäßigkeit dem Stand der Technik entsprechend erfüllt und, sofern Arbeitnehmer an Bord beschäftigt sind, den Erfordernissen des Arbeitnehmerschutzes entspricht.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40104806","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 108","id":"NOR40208851","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
-**Überprüfung**
-§ 108. (1) Die Überprüfung der Fahrtauglichkeit erfolgt durch die Behörde.
-(2) Die Behörde kann im Einzelfall zur Überprüfung gemäß Abs. 1
-- 1. anerkannte Klassifikationsgesellschaften gemäß Anhang VII der Richtlinie 2006/87/EG,
-- 2. vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid anerkannte sonst hiefür geeignete Einrichtungen oder
-- 3. Ingenieurkonsulenten für Maschinenbau (Schiffstechnik) bzw. Zivilingenieure für Schiffstechnik
-als Sachverständige heranziehen, sofern dies im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit gelegen ist. Abweichend davon sind für Überprüfungen gemäß § 109 Abs. 2 Z 1 bis 3 und 5 von Fahrzeugen, die unter die Zuständigkeitsbestimmung des § 113 Abs. 1 Z 1 fallen, sowie von Fahrgastschiffen, die unter die Zuständigkeitsbestimmung des § 113 Abs. 1 Z 2 fallen, die genannten Sachverständigen in jedem Fall heranzuziehen.
-(3) Für die Ausstellung von Gefahrgut-Zulassungszeugnissen gemäß § 103 Abs. 2 sind zur Überprüfung gemäß Abs. 1
-- 1. gemäß den Bestimmungen des Übereinkommens über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen (ADN), BGBl. III Nr. 67/2008 in der geltenden Fassung, empfohlene Klassifikationsgesellschaften, die vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid anerkannt wurden,
-- 2. vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid anerkannte sonst hiefür geeignete Einrichtungen oder
-- 3. Ingenieurkonsulenten für Maschinenbau (Schiffstechnik) bzw. Zivilingenieure für Schiffstechnik
+**Untersuchung**
+§ 108. (1) Die Untersuchung der Fahrtauglichkeit erfolgt durch die Behörde.
+(2) Die Behörde kann im Einzelfall zur Untersuchung gemäß Abs. 1
+- 1. anerkannte Klassifikationsgesellschaften gemäß Artikel 21 der Richtlinie (EU) 2016/1629,
+- 2. von der Bundesministerin bzw. vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid anerkannte sonst hiefür geeignete Einrichtungen oder
+- 3. Ziviltechnikerinnen bzw. Ziviltechniker für Schiffstechnik bzw. Maschinenbau (Schiffstechnik)
+als Sachverständige heranziehen, sofern dies im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit gelegen ist. Abweichend davon sind für Untersuchungen gemäß § 109 Abs. 2 Z 1 bis 3 und 5 von Fahrzeugen, die unter die Zuständigkeitsbestimmung des § 113 Abs. 1 Z 1 fallen, sowie von Fahrgastschiffen, die unter die Zuständigkeitsbestimmung des § 113 Abs. 1 Z 2 fallen, die genannten Sachverständigen in jedem Fall heranzuziehen.
+(3) Für die Ausstellung von Gefahrgut-Zulassungszeugnissen gemäß § 103 Abs. 2 sind zur Untersuchung gemäß Abs. 1
+- 1. gemäß den Bestimmungen des Übereinkommens über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen (ADN), BGBl. III Nr. 67/2008 in der geltenden Fassung, empfohlene Klassifikationsgesellschaften, die von der Bundesministerin bzw. vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid anerkannt wurden,
+- 2. von der Bundesministerin bzw. vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid als Untersuchungsstelle gemäß den Bestimmungen des ADN anerkannte sonst hiefür geeignete Einrichtungen oder
+- 3. von der Bundesministerin bzw. vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid als Untersuchungsstelle gemäß den Bestimmungen des ADN anerkannte Ziviltechnikerinnen bzw. Ziviltechniker für Schiffstechnik bzw. Maschinenbau (Schiffstechnik)
 als Sachverständige heranzuziehen.
 (4) Fahrgastschiffe, Fahrzeuge für die Güterbeförderung und schwimmende Geräte müssen nach den Vorschriften einer anerkannten Klassifikationsgesellschaft gebaut sein.
 (5) Die Bestimmungen der Abs. 3 und 4 gelten nur für Fahrzeuge, deren Kiel nach dem 1. Jänner 1990 gelegt wurde.
-(6) Die Kosten für Mühewaltung und Sachaufwand der in Abs. 2 bis 4 bezeichneten Einrichtungen bzw. Personen sind vom Verfügungsberechtigten des Fahrzeuges zu tragen.
+(6) Die Kosten für Mühewaltung und Sachaufwand der in Abs. 2 bis 4 bezeichneten Einrichtungen bzw. Personen sind von der bzw. vom Verfügungsberechtigten des Fahrzeuges zu tragen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40104807","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 109","id":"NOR40208852","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
-**Zweck und Art der Überprüfung**
-§ 109. (1) Die Überprüfung dient
+**Zweck und Art der Untersuchung**
+§ 109. (1) Die Untersuchung dient
 - 1. der Feststellung der Fahrtauglichkeit eines Fahrzeuges, seiner Eignung für besondere Verwendungszwecke sowie gegebenenfalls zur Wahrung der Erfordernisse des § 107 notwendiger Auflagen und Einschränkungen hinsichtlich der Verwendung und des Betriebes;
 - 2. der Feststellung der Fortdauer der gemäß Z 1 ermittelten Umstände an zugelassenen Fahrzeugen;
 - 3. der Feststellung der vorschriftsmäßigen Anbringung der für die Kennzeichnung des Fahrzeuges und die schifffahrtspolizeiliche Überwachung vorgeschriebenen Einrichtungen, insbesondere der Tiefgangsanzeiger, Tragfähigkeitsangaben und amtlichen Kennzeichen.
-(2) Eine Überprüfung ist durchzuführen
-- 1. vor der erstmaligen Zulassung eines Fahrzeuges (Erstüberprüfung);
-- 2. in regelmäßigen Zeitabständen nach der Zulassung (Wiederkehrende Überprüfung);
-- 3. nach Vollendung von Reparaturen oder Umbauten am Fahrzeug, welche Änderungen der Festigkeit oder Änderungen wesentlicher technischer Merkmale zur Folge haben, ferner bei Änderungen des Verwendungszweckes oder Änderung der Einschränkung der Zulassung auf bestimmte Gewässer oder Gewässerteile (Sonderüberprüfung);
-- 4. über Anordnung der Behörde, wenn der Verdacht besteht, daß ein Fahrzeug nicht mehr fahrtauglich ist (Überprüfung von Amts wegen);
-- 5. jederzeit auf Antrag des Verfügungsberechtigten (Freiwillige Überprüfung).
-(2a) Fahrzeuge, die über ein Gemeinschaftszeugnis oder ein gemäß Artikel 22 der Revidierten Rheinschifffahrtsakte erteiltes Schiffsattest verfügen, können von der Behörde jederzeit dahingehend überprüft werden, ob sie den Angaben dieses Zeugnisses entsprechen oder ob sie eine offenkundige Gefahr für die an Bord befindlichen Personen, die Umwelt oder die Schifffahrt darstellen (Zusätzliche Überprüfung – Uferstaatskontrolle).
-(3) Abweichend von den Bestimmungen der §§ 108 Abs. 1 und 2 sowie 109 Abs. 2 Z 1 wird die Erstüberprüfung eines Sportfahrzeuges durch eine CE-Kennzeichnung gemäß der Sportboot-Richtlinie ersetzt. Für sicherheitsrelevante Bauteile, Einrichtungen oder Ausrüstungen, die nicht in den Geltungsbereich der Sportboot-Richtlinie fallen, ist der Umfang der Überprüfung durch Verordnung festzulegen.
-(4) Werden bei einer Überprüfung an einem Fahrzeug Mängel festgestellt, so kann die Behörde geeignet erscheinende Verwendungsbeschränkungen, Auflagen, Betriebsbedingungen oder sonstige Maßnahmen zur Behebung der festgestellten Mängel innerhalb einer bestimmten Frist vorschreiben und im Fall wesentlicher Mängel die weitere Verwendung des Fahrzeuges zur Schifffahrt bis zu dem Zeitpunkt untersagen, zu dem die Beseitigung der Mängel nachgewiesen ist.
+(2) Eine Untersuchung ist durchzuführen
+- 1. vor der erstmaligen Zulassung eines Fahrzeuges (Erstuntersuchung);
+- 2. in regelmäßigen Zeitabständen nach der Zulassung (Wiederkehrende Untersuchung);
+- 3. nach wesentlichen Havarien, nach Vollendung von Reparaturen oder Umbauten am Fahrzeug, welche Änderungen der Festigkeit oder Änderungen wesentlicher technischer Merkmale zur Folge haben, ferner bei Änderungen des Verwendungszweckes oder Änderung der Einschränkung der Zulassung auf bestimmte Gewässer oder Gewässerteile (Sonderuntersuchung);
+- 4. über Anordnung der Behörde, wenn der Verdacht besteht, daß ein Fahrzeug nicht mehr fahrtauglich ist (Untersuchung von Amts wegen);
+- 5. jederzeit auf Antrag des Verfügungsberechtigten (Freiwillige Untersuchung).
+(2a) Fahrzeuge, die über ein Unionszeugnis oder ein gemäß Artikel 22 der Revidierten Rheinschifffahrtsakte erteiltes Schiffsattest verfügen, können von der Behörde jederzeit dahingehend überprüft werden, ob sie den Angaben dieses Zeugnisses entsprechen oder ob sie eine offenkundige Gefahr für die an Bord befindlichen Personen, die Umwelt oder die Schifffahrt darstellen (Zusätzliche Untersuchung – Uferstaatskontrolle).
+(3) Abweichend von den Bestimmungen der §§ 108 Abs. 1 und 2 sowie 109 Abs. 2 Z 1 wird die Erstuntersuchung eines Sportfahrzeuges durch eine CE-Kennzeichnung gemäß der Sportboot-Richtlinie ersetzt. Für sicherheitsrelevante Bauteile, Einrichtungen oder Ausrüstungen, die nicht in den Geltungsbereich der Sportboot-Richtlinie fallen, ist der Umfang der Untersuchung durch Verordnung festzulegen.
+(4) Werden bei einer Untersuchung an einem Fahrzeug Mängel festgestellt, so kann die Behörde geeignet erscheinende Verwendungsbeschränkungen, Auflagen, Betriebsbedingungen oder sonstige Maßnahmen zur Behebung der festgestellten Mängel innerhalb einer bestimmten Frist vorschreiben und im Fall wesentlicher Mängel die weitere Verwendung des Fahrzeuges zur Schifffahrt bis zu dem Zeitpunkt untersagen, zu dem die Beseitigung der Mängel nachgewiesen ist.
 (5) Ist eine Wiederherstellung der Fahrtauglichkeit nicht möglich, so hat die Behörde die Zulassung zu widerrufen oder für nicht zulassungspflichtige Fahrzeuge die Verwendung des Fahrzeuges auf Dauer zu verbieten.
-(6) Eine Überprüfung kann unterbleiben, wenn eine neuerliche Zulassung des Fahrzeuges innerhalb des Zeitabstandes für die Nachüberprüfung (Abs. 2 Z 2) beantragt wird.
-(7) Durch Verordnung sind unter Bedachtnahme auf die Erfordernisse des § 107, insbesondere auf Verwendungszweck, Größe und Fahrgastanzahl bzw. Tragfähigkeit der Fahrzeuge sowie auf die Besonderheit der Gewässer Bestimmungen hinsichtlich der Art und Durchführung der Überprüfung der Fahrtauglichkeit von Fahrzeugen zu erlassen, insbesondere über deren Bau, Einrichtung und Ausrüstung, die Stellung der Fahrzeuge zur Überprüfung sowie über die Zeitabstände für Nachüberprüfungen gemäß Abs. 2 Z 2. In dieser Verordnung kann vorgesehen werden, daß die Überprüfung eines Fahrzeuges über Antrag des Verfügungsberechtigten durch die Behörde durchgeführt werden kann, in deren örtlichem Zuständigkeitsbereich sich der ständige Liegeplatz des Fahrzeuges befindet.
+(6) Eine Untersuchung kann unterbleiben, wenn eine neuerliche Zulassung des Fahrzeuges innerhalb des Zeitabstandes für die Nachuntersuchung (Abs. 2 Z 2) beantragt wird.
+(7) Durch Verordnung sind unter Bedachtnahme auf die Erfordernisse des § 107, insbesondere auf Verwendungszweck, Größe und Fahrgastanzahl bzw. Tragfähigkeit der Fahrzeuge sowie auf die Besonderheit der Gewässer Bestimmungen hinsichtlich der Art und Durchführung der Untersuchung der Fahrtauglichkeit von Fahrzeugen zu erlassen, insbesondere über deren Bau, Einrichtung und Ausrüstung, die Stellung der Fahrzeuge zur Untersuchung sowie über die Zeitabstände für Nachuntersuchungen gemäß Abs. 2 Z 2. In dieser Verordnung kann vorgesehen werden, daß die Untersuchung eines Fahrzeuges über Antrag des Verfügungsberechtigten durch die Behörde durchgeführt werden kann, in deren örtlichem Zuständigkeitsbereich sich der ständige Liegeplatz des Fahrzeuges befindet.
 (8) Durch Verordnung kann im Interesse der Sicherheit der Schifffahrt die Verwendung bestimmter Schiffbauteile oder Ausrüstungsteile an eine behördliche Bewilligung gebunden werden. Dabei sind im Interesse der Raschheit, Zweckmäßigkeit und Kostenersparnis Erleichterungen für den Fall vorzusehen, daß eine vergleichbare Bewilligung einer zuständigen ausländischen Stelle vorliegt.
 (9) Durch Verordnung können auf Fahrzeuge bezugnehmende ÖNORMEN (Normengesetz 1971) und elektrotechnische Sicherheitsvorschriften (Elektrotechnikgesetz 1992) ganz oder teilweise für verbindlich erklärt werden.
-(10) Der Bundesminister für Verkehr, Innovation und Technologie kann von einzelnen Bestimmungen der auf Grund dieses Teiles erlassenen Verordnungen Nachsicht erteilen, wenn durch geeignete Maßnahmen eine gleichwertige Sicherheit sowie die Erfordernisse des § 107 gewährleistet sind. Bei Fahrzeugen, für die ein Gemeinschaftszeugnis ausgestellt werden soll, dürfen Abweichungen von den Bestimmungen der auf Grund dieses Teiles erlassenen Verordnungen nur zugelassen werden, wenn dafür eine Empfehlung des Ausschusses nach Artikel 19 der Richtlinie 2006/87/EG vorliegt.
+(10) Der Bundesminister für Verkehr, Innovation und Technologie kann von einzelnen Bestimmungen der auf Grund dieses Teiles erlassenen Verordnungen Nachsicht erteilen, wenn durch geeignete Maßnahmen eine gleichwertige Sicherheit sowie die Erfordernisse des § 107 gewährleistet sind. Bei Fahrzeugen, für die ein Unionszeugnis ausgestellt werden soll, dürfen Abweichungen von den Bestimmungen der auf Grund dieses Teiles erlassenen Verordnungen nur zugelassen werden, wenn dafür eine Empfehlung des Ausschusses nach Artikel 19 der Richtlinie 2006/87/EG vorliegt.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR12158466","since":"1997-07-01"} -->
+<!-- {"label":"§ 110","id":"NOR40208853","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Maßnahmen bei Fahruntauglichkeit**
-§ 110. Die Organe gemäß § 113 Abs. 5 haben den Einsatz eines Fahrzeuges, das nicht fahrtauglich ist, zu untersagen und unverzüglich die Behörde zu verständigen, die eine Überprüfung des Fahrzeuges gemäß § 109 Abs. 2 Z 4 zu veranlassen hat; bei einem in § 101 Abs. 1 Z 9 oder 10 genannten Fahrzeug ist die jeweils für die Dienstaufsicht zuständige Behörde zu verständigen, die die Behebung der Mängel zu veranlassen hat.
+§ 110. Die Organe gemäß § 113 Abs. 5 haben den Einsatz eines Fahrzeuges, das nicht fahrtauglich ist, zu untersagen und unverzüglich die Behörde zu verständigen, die eine Untersuchung des Fahrzeuges gemäß § 109 Abs. 2 Z 4 zu veranlassen hat; bei einem in § 101 Abs. 1 Z 9 oder 10 genannten Fahrzeug ist die jeweils für die Dienstaufsicht zuständige Behörde zu verständigen, die die Behebung der Mängel zu veranlassen hat.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40104808","since":"2009-03-26","amended_by":"BGBl. I Nr. 17/2009"} -->
+<!-- {"label":"§ 111","id":"NOR40208854","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **4. Hauptstück**
 **Besatzung**
 **Besatzung**
 § 111. (1) Gleichzeitig mit der Zulassung eines für die gewerbsmäßige Schifffahrt oder den Werkverkehr bestimmten Fahrzeuges oder Schwimmkörpers ist eine Mindestbesatzung nach Zahl und Befähigung festzulegen.
 (2) Durch Verordnung sind unter Berücksichtigung des § 5 Abs. 1, weiters der Art, Größe, Antriebsleistung, des Verwendungszweckes und des Fahrtbereiches von Fahrzeugen und Schwimmkörpern sowie der Erfordernisse des Arbeitnehmerschutzes Vorschriften über deren Mindestbesatzung zu erlassen.
-(3) Bei Überprüfungen gemäß § 109 Abs. 2 sind bei der Festlegung der Besatzung unabhängig vom Sitz bzw. Hauptwohnsitz des Verfügungsberechtigten die österreichischen arbeitnehmerschutzrechtlichen Bestimmungen, insbesondere das Arbeitszeit- und Arbeitsruhegesetz sowie allfällige Kollektivverträge, anzuwenden.
-(4) Abweichend von Abs. 1 und 3 unterbleibt bei wiederkehrenden Überprüfungen, Sonderüberprüfungen oder freiwilligen Überprüfungen von Fahrzeugen, die über ein von der zuständigen Behörde eines anderen Mitgliedstaates der Europäischen Union erteiltes Gemeinschaftszeugnis gemäß § 100 Abs. 2 verfügen, die Festlegung der Besatzung.
+(3) Bei Untersuchungen gemäß § 109 Abs. 2 sind bei der Festlegung der Besatzung unabhängig vom Sitz bzw. Hauptwohnsitz des Verfügungsberechtigten die österreichischen arbeitnehmerschutzrechtlichen Bestimmungen, insbesondere das Arbeitszeit- und Arbeitsruhegesetz sowie allfällige Kollektivverträge, anzuwenden.
+(4) Abweichend von Abs. 1 und 3 unterbleibt bei wiederkehrenden Untersuchungen, Sonderuntersuchungen oder freiwilligen Untersuchungen von Fahrzeugen, die über ein von der zuständigen Behörde eines anderen Mitgliedstaates der Europäischen Union erteiltes Unionszeugnis gemäß § 100 Abs. 2 verfügen, die Festlegung der Besatzung.
 (5) Bei Fahrzeugen, deren Besatzung von einer ausländischen Behörde festgelegt wurde, muss die Besatzung den in der Zulassungsurkunde eingetragenen Angaben einschließlich deren Rechtsgrundlage entsprechen. Sofern in der Zulassungsurkunde eines Fahrzeugs keine Mindestbesatzung eingetragen ist, sind für die Beurteilung der nach Zahl und Befähigung ausreichenden Besatzung gemäß § 5 Abs. 1 die Bestimmungen der Abs. 2 und 3 sinngemäß anzuwenden.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40125626","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 112","id":"NOR40208855","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **5. Hauptstück**
 **Verzeichnis**
 **Verzeichnis**
 § 112. (1) Die Behörde hat ein Verzeichnis über die zugelassenen Fahrzeuge zu führen.
-(2) Das Verzeichnis gemäß Abs. 1 besteht aus einer nach den Namen der Verfügungsberechtigten alphabetisch geordneten Sammlung der Zulassungsurkunden für Fahrzeuge und einer nach der Reihenfolge der Kennzeichen geordneten Aufstellung.
+(2) Das Verzeichnis gemäß Abs. 1 besteht aus einer Sammlung der Zulassungsurkunden.
+(2a) Für Fahrzeuge, für die eine einheitliche europäische Schiffsnummer gemäß Richtlinie (EU) 2016/1629 beantragt wurde, besteht das Verzeichnis zusätzlich aus einer Datenbank, in der
+- 1. die Daten zur Identifizierung und Beschreibung des Fahrzeugs im Einklang mit dieser Richtlinie,
+- 2. die Daten in Bezug auf die erteilten, erneuerten, ersetzten und entzogenen Zeugnisse sowie die zuständige Behörde, die das Zeugnis erteilt, im Einklang mit dieser Richtlinie,
+- 3. eine digitale Kopie aller Zeugnisse, die von den zuständigen Behörden im Einklang mit dieser Richtlinie erteilt wurden,
+- 4. die Daten zu allen abgelehnten oder laufenden Anträgen auf Zeugnisse im Einklang mit dieser Richtlinie und
+- 5. alle Änderungen der unter Z 1 bis 4 genannten Angaben
+erfasst werden und von der diese Daten an die europäische Schiffsdatenbank gemäß Richtlinie (EU) 2016/1629 übermittelt werden. Genauere Bestimmungen hinsichtlich dieser Daten sind unter Berücksichtigung der Richtlinie und der auf Grund dieser Richtlinie erlassenen delegierten Rechtsakte durch Verordnung festzulegen.
+(2b) Die Daten gemäß Abs. 2a können zu folgenden Zwecken verarbeitet werden:
+- 1. Anwendung der Richtlinie (EU) 2016/1629 und der Richtlinie 2005/44/EG;
+- 2. Gewährleistung der Binnenschifffahrt und des Infrastrukturbetriebs;
+- 3. Aufrechterhaltung oder Durchsetzung der Sicherheit der Schifffahrt;
+- 4. statistische Datenerfassung.
+(2c) Die Daten werden aus der Datenbank gemäß Abs. 2a gelöscht, wenn das Fahrzeug verschrottet wird.
 (3) Personen, die ein rechtliches Interesse glaubhaft machen, ist über die Person des Verfügungsberechtigten, das Kennzeichen und die technischen Daten eines Fahrzeuges Auskunft zu geben.
-(4) Den für die Erteilung der Zulassung (Schiffsattest, Gemeinschaftszeugnis, Gefahrgut-Zulassungszeugnis) sowie den für die Aufrechterhaltung von Sicherheit und Leichtigkeit des Schiffsverkehrs zuständigen Behörden von EWR-Staaten, Vertragsstaaten der Revidierten Rheinschifffahrtsakte sowie Vertragsparteien des Übereinkommens über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen (ADN) ist nach Maßgabe der Gegenseitigkeit Zugang zum Zulassungsverzeichnis zu gewähren.
+(4) Den für die Erteilung der Zulassung (Schiffsattest, Unionszeugnis, Gefahrgut-Zulassungszeugnis) sowie den für die Aufrechterhaltung von Sicherheit und Leichtigkeit des Schiffsverkehrs zuständigen Behörden von EWR-Staaten, Vertragsstaaten der Revidierten Rheinschifffahrtsakte sowie Vertragsparteien des Übereinkommens über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen (ADN) ist nach Maßgabe der Gegenseitigkeit Zugang zu den Verzeichnissen gemäß Abs. 2 und 2a zu gewähren.
 (5) Organen des öffentlichen Sicherheitsdienstes ist für Zwecke der Sicherheitspolizei und der Strafrechtspflege die jederzeitige Einsicht in das Verzeichnis der Zulassungsurkunden für Sportfahrzeuge im Wege des Datenfernverkehrs zu gewähren; die Abfrage darf nur unter Verwendung einer vollständigen Fahrzeugidentifikationsnummer oder Motoridentifikationsnummer oder eines vollständigen amtlichen Kennzeichens erfolgen.
 (6) Den Abgabenbehörden des Bundes ist für Zwecke der Abgabenerhebung die jederzeitige Einsicht in das Verzeichnis der Zulassungsurkunden für Sportfahrzeuge im Wege des Datenfernverkehrs zu gewähren; die Abfrage darf nur unter Verwendung einer vollständigen Fahrzeugidentifikationsnummer oder einer Motoridentifikationsnummer oder eines vollständigen amtlichen Kennzeichens oder eines Namens eines Verfügungsberechtigten erfolgen.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40151214","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
+<!-- {"label":"§ 113","id":"NOR40208856","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **6. Hauptstück**
 **Behörden und Organe**
@@ -1525,7 +1548,7 @@ als Sachverständige heranzuziehen.
   - b) deren Produkt aus Länge (L), Breite (B) und Tiefgang (T) 100 m³ oder mehr beträgt,
   - c) die zur Beförderung von mehr als 12 Fahrgästen bestimmt sind (Fahrgastschiffe),
   - d) die als Schlepp- und Schubschiffe dazu bestimmt sind, andere Fahrzeuge als Kleinfahrzeuge zu schleppen, zu schieben oder beigekoppelt mitzuführen oder
-  - e) die nicht unter lit. a bis d fallen und für die die Ausstellung eines Gemeinschaftszeugnisses beantragt wurde;
+  - e) die nicht unter lit. a bis d fallen und für die die Ausstellung eines Unionszeugnisses beantragt wurde, sowie für schwimmende Geräte;
 - 2. der Landeshauptmann, in dessen Bereich der jeweilige Hauptwohnsitz oder Sitz des Verfügungsberechtigten eines Fahrzeuges liegt, für die nicht in Z 1 genannten Fahrzeuge sowie für nicht frei fahrende Fähren; bei Sportfahrzeugen ist in Ermangelung eines Wohnsitzes der Landeshauptmann zuständig, in dessen Bereich der Aufenthaltsort des Verfügungsberechtigten liegt;
 - 3. die Bezirksverwaltungsbehörde für Verwaltungsstrafverfahren.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 96/2013)
@@ -1617,10 +1640,10 @@ als Sachverständige heranzuziehen.
 § 120. Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie hat Inhaberinnen und Inhabern eines Befähigungsausweises zur selbstständigen Führung von Fahrzeugen des Bundesheeres über Antrag einen Befähigungsausweis gemäß diesem Teil auszustellen, wenn der Berechtigungsumfang des Befähigungsausweises des Bundesheeres zumindest dem des Befähigungsausweises gemäß diesem Teil entspricht.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40155153","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 121","id":"NOR40208857","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Anerkennung ausländischer Befähigungsausweise**
-§ 121. (1) Von einem anderen EU- oder EWR-Staat ausgestellte, zu Recht bestehende Befähigungsausweise entsprechend der Richtlinie 91/672/EWG über die gegenseitige Anerkennung der einzelstaatlichen Schifferpatente für den Binnenschiffsgüter- und -personenverkehr, ABl. Nr. L 373 vom 31.12.1991 S. 29, zuletzt geändert durch Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1, sowie von einem EU- oder EWR-Staat ausgestellte, zu Recht bestehende Befähigungsausweise entsprechend der Richtlinie 96/50/EG über die Harmonisierung der Bedingungen für den Erwerb einzelstaatlicher Schifferpatente für den Binnenschiffsgüter- und -personenverkehr in der Gemeinschaft, ABl. Nr. L 235 vom 17.09.1996 S. 31, zuletzt geändert durch Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1, gelten, sofern die Inhaberin bzw. der Inhaber das 21. Lebensjahr vollendet hat, entsprechend dem eingetragenen Berechtigungsumfang als Befähigungsausweis gemäß diesem Teil.
+§ 121. (1) Zu Recht bestehende Befähigungsausweise entsprechend der Richtlinie 91/672/EWG über die gegenseitige Anerkennung der einzelstaatlichen Schifferpatente für den Binnenschiffsgüter- und -personenverkehr, ABl. Nr. L 373 vom 31.12.1991 S. 29, zuletzt geändert durch Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1, sowie von einem EU- oder EWR-Staat ausgestellte, zu Recht bestehende Befähigungsausweise entsprechend der Richtlinie 96/50/EG über die Harmonisierung der Bedingungen für den Erwerb einzelstaatlicher Schifferpatente für den Binnenschiffsgüter- und -personenverkehr in der Gemeinschaft, ABl. Nr. L 235 vom 17.09.1996 S. 31, zuletzt geändert durch Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1, gelten, sofern die Inhaberin bzw. der Inhaber das 21. Lebensjahr vollendet hat, entsprechend dem eingetragenen Berechtigungsumfang als Befähigungsausweis gemäß diesem Teil.
 (2) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie hat bei Gewährleistung der Gegenseitigkeit im Einzelfall österreichischen Inhaberinnen und Inhabern eines ausländischen, auf die Berechtigung zur selbstständigen Führung von Fahrzeugen lautenden Ausweises auf Antrag einen entsprechenden Befähigungsausweis gemäß diesem Teil auszustellen, wenn die Inhaberin bzw. der Inhaber zum Zeitpunkt des Erwerbs ihren bzw. seinen Hauptwohnsitz gemäß § 1 Abs. 7 Meldegesetz 1991, BGBl. Nr. 9/1992, in dem Staat gehabt hat, der den ausländischen Befähigungsausweis ausgestellt hat, und wenn der ausländische Befähigungsausweis unter Voraussetzungen erlangt wurde, die den Anforderungen gemäß § 123 bis § 125 entsprechen.
 (3) Streckenzeugnisse gemäß den Empfehlungen der Donaukommission über Schiffsführerzeugnisse, die österreichische Streckenabschnitte enthalten, und Befähigungsausweise gemäß Abs. 1, deren eingetragener örtlicher Geltungsbereich österreichische Streckenabschnitte enthält, sind Streckenzeugnissen gemäß den auf Grund dieses Teils erlassenen Verordnungen gleichzuhalten.
 
@@ -1647,7 +1670,7 @@ eingeschränkt werden. Durch Verordnung sind die näheren Bestimmungen zur Einsc
 (4) Besteht Anlass zur Annahme, dass die Inhaberin bzw. der Inhaber eines Befähigungsausweises zur Führung von Fahrzeugen geistig oder körperlich nicht mehr voll geeignet ist, kann die Vorlage eines ärztlichen Gutachtens verlangt werden.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40155156","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 124","id":"NOR40208858","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **3. Hauptstück**
 **Verfahren**
@@ -1660,6 +1683,8 @@ eingeschränkt werden. Durch Verordnung sind die näheren Bestimmungen zur Einsc
 - 4. die erforderliche Fahrpraxis für die Führung eines Fahrzeugs;
 - 5. die Ausbildung für die Leistung Erster Hilfe bzw. die Unterweisung in lebensrettenden Sofortmaßnahmen gemäß § 3 Abs. 1 Z 5 des Führerscheingesetzes – FSG, BGBl. I Nr. 120/1997.
 Durch Verordnung sind nähere Bestimmungen über diese Voraussetzungen unter Berücksichtigung des angestrebeten Berechtigungsumfanges zu erlassen.
+(3) Unbesehen der Voraussetzungen gemäß Abs. 2 besteht ein Anspruch auf Zulassung zur Prüfung für Befähigungsausweise, ausgenommen Streckenzeugnisse, nur dann, wenn die Bewerberin bzw. der Bewerber noch keinen Befähigungsausweis besitzt, der unter anderem zur selbständigen Führung von Fahrzeugen auf österreichischen Gewässern im selben Umfang berechtigt. Dies ist über Verlangen der Behörde mittels eidesstattlicher Erklärung glaubhaft zu machen.
+(4) Unbesehen der Voraussetzungen gemäß Abs. 2 besteht ein Anspruch auf Zulassung zur Prüfung für Streckenzeugnisse nur dann, wenn die Bewerberin bzw. der Bewerber noch keinen für die betroffenen Streckenabschnitte anerkannten Befähigungsausweis besitzt. Dies ist über Verlangen der Behörde mittels eidesstattlicher Erklärung glaubhaft zu machen.
 
 ## § 125
 <!-- {"label":"§ 125","id":"NOR40155157","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
@@ -1701,13 +1726,15 @@ einschließt, besteht aus einer rechtskundigen Prüferin bzw. einem rechtskundig
 (2) Die Höhe der jeweiligen Prüfungstaxe ist entsprechend dem Berechtigungsumfang des angestrebten Befähigungsausweises und dem damit verbundenen Prüfungsaufwand durch Verordnung festzusetzen.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40155161","since":"2014-07-01","amended_by":"BGBl. I Nr. 180/2013"} -->
+<!-- {"label":"§ 129","id":"NOR40208859","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Entziehung des Befähigungsausweises**
 § 129. (1) Der Befähigungsausweis ist zu entziehen, wenn die Inhaberin bzw. der Inhaber
 - 1. eines der im § 124 Abs. 2 Z 2 und 3 angeführten Erfordernisse nicht mehr erfüllt;
 - 2. wiederholt grobe Verletzungen der schifffahrtsrechtlichen Vorschriften begangen hat;
-- 3. sich einer gemäß § 126 Abs. 2 von der Behörde verfügten Nachprüfung nicht unterzieht oder die Nachprüfung nicht bestanden hat.
+- 3. sich einer gemäß § 126 Abs. 2 von der Behörde verfügten Nachprüfung nicht unterzieht oder die Nachprüfung nicht bestanden hat;
+- 4. einen anderen Befähigungsausweis mit vergleichbarem Berechtigungsumfang erwirbt, der zur selbständigen Führung von Fahrzeugen auf österreichischen Gewässern berechtigt;
+- 5. die Nachweise gemäß § 123 Abs. 4 nicht vorlegt.
 (2) Die Inhaberin bzw. der Inhaber eines Befähigungsausweises ist im Falle der Entziehung des Befähigungsausweises verpflichtet, diesen der Behörde unverzüglich nach Zustellung des Entziehungsbescheids zurückzustellen; das Ergreifen von Rechtsmitteln hat keine aufschiebende Wirkung.
 (3) Inhaberinnen und Inhabern ausländischer Befähigungsausweise ist unter den Voraussetzungen des Abs. 1 Z 2 das Recht zur Führung von Fahrzeugen auf österreichischen Gewässern abzuerkennen; die Aberkennung ist im Befähigungsausweis einzutragen, sofern dies ohne Zerstörung oder Beschädigung des Ausweises möglich ist.
 (4) Hat die Inhaberin bzw. der Inhaber des Befähigungsausweises
@@ -1788,7 +1815,7 @@ Schiffsführerschulen
 § 148a. Die nach den Bestimmungen der mit Bundesgesetz BGBl. Nr. 535/1978 auf Gesetzesstufe gestellten Schiffsführerschulenverordnung, BGBl. Nr. 353/1936, des Schiffahrtsgesetzes 1990, BGBl. Nr. 87/1989 in der Fassung des Bundesgesetzes BGBl. Nr. 429/1995, sowie des 8. Teils in der bis zum Inkrafttreten des Bundesgesetzes BGBl. I Nr. 180/2013 geltenden Fassung erteilten Bewilligungen ersetzen die Anzeige gemäß § 76 Abs. 3a.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40203745","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 149","id":"NOR40208860","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1805,7 +1832,9 @@ Schiffsführerschulen
 (10) Die §§ 37, 71, 86, 96, 113, 134, 137, und 146 jeweils in der Fassung BGBl. I Nr. 96/2013 treten mit 1. Jänner 2014 in Kraft.
 (11) Der 7. Teil samt Inhaltsverzeichnis in der Fassung BGBl. I Nr. 180/2013 tritt mit 1. Juli 2014 in Kraft. § 52 Abs. 2 in der Fassung BGBl. I Nr. 180/2013 tritt mit 1. Jänner 2015 in Kraft. § 2 Z 12, § 5 Abs. 2 bis 2d, § 7, § 24 Abs. 14, § 26 Abs. 1, 3 und 5, § 29, § 42 Abs. 2 Z 2, § 45 Abs. 2, § 49 Abs. 7, § 52 Abs. 1, § 76 Abs. 1, 3a, 3b und 4, § 78 Abs. 1 Z 1 und Abs. 3, § 83 Abs. 5, § 88 Abs. 2 Z 2a und 2b, § 89, § 90 Abs. 2, § 93 Abs. 2a, § 99 Abs. 2 und 3, § 101 Abs. 3 und 5, § 103 Abs. 6, § 148a sowie Anlage 1 Z 2 in der Fassung BGBl. I Nr. 180/2013 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (12) § 55 Abs. 2, § 76 Abs. 1 Z 4 sowie § 118 Abs. 1 bis 3 und 5 in der Fassung BGBl. I Nr. 55/2015 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(12a) § 71a samt Überschrift und Eintrag im Inhaltsverzeichnis, § 72 Abs. 2, § 85 Abs. 2 Z 2, § 87a samt Überschrift und Eintrag im Inhaltsverzeichnis sowie § 88 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2015 treten mit 28. Mai 2015 in Kraft.
 (13) § 24 Abs. 17 und 19 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
+(14) Das Inhaltsverzeichnis, § 1 Abs. 4, § 2 Z 1, 46 und 47, § 6, § 18 Abs. 5, § 20 Abs. 1, § 21 Abs. 1, § 23 Abs. 2 und 5, § 29 Abs. 3, § 31 Abs. 1, 3a und 5, § 37 Abs. 4, § 38 Abs. 4 und Abs. 8 Z 2, § 40 Abs. 3 Z 2 und 4, § 42 Abs. 2 Z 2a und 21a, § 78 Abs. 1 Z 1, § 100 Abs. 2, § 101 Abs. 1 Z 3, 4, 5 und 6, § 102 Abs.2, 3 sowie 7 bis 9, § 103 Abs. 3 und Abs. 7 Z 1, § 105 Abs. 2 bis 5, § 106 Abs. 1 Z 6 und Abs. 2 Z 4, § 108, § 109 Abs. 1, 2, 2a, 3, 4, 6, 7 und 10, § 110, § 111 Abs. 3 und 4, § 112 Abs. 2, 2a bis 2c und 4, § 113 Abs. 1 lit. e, § 121 Abs. 1, § 124 Abs. 3 und 4, § 129 Abs. 1 Z 4 und 5, § 149 und § 153 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2018 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 150
 <!-- {"label":"§ 150","id":"NOR40155169","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
@@ -1840,11 +1869,11 @@ Schiffsführerschulen
 - 7. die Richtlinie 2009/100/EG über die gegenseitige Anerkennung von Schiffsattesten für Binnenschiffe, ABl. Nr. L 259 vom 02.10.2009 S. 8.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR40064699","since":"2005-06-10","amended_by":"BGBl. I Nr. 41/2005"} -->
+<!-- {"label":"§ 153","id":"NOR40208861","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Vollziehung**
 § 153. (1) Mit der Vollziehung des 1., 5., 7. und 8. Teiles dieses Bundesgesetzes ist der Bundesminister für Verkehr, Innovation und Technologie, soweit Organe des öffentlichen Sicherheitsdienstes zur Überwachung der Einhaltung der Bestimmungen heranzuziehen sind, im Einvernehmen mit dem Bundesminister für Inneres, betraut.
-(2) Mit der Vollziehung des 2. Teiles dieses Bundesgesetzes sind hinsichtlich Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer der Bundesminister für Verkehr, Innovation und Technologie, und zwar, soweit Angelegenheiten der Wasserreinhaltung, des Schutzes von Personen vor Lärmbelästigungen und des Schutzes der Luft vor Verunreinigungen berührt werden, im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, soweit militärische Angelegenheiten berührt werden, im Einvernehmen mit dem Bundesminister für Landesverteidigung, soweit Organe des öffentlichen Sicherheitsdienstes zur Erfüllung schifffahrtspolizeilicher Aufgaben heranzuziehen sind, im Einvernehmen mit dem Bundesminister für Inneres, soweit Zollorgane bzw. die Zollverwaltung mit der Vollziehung befasst sind, im Einvernehmen mit dem Bundesminister für Finanzen, bezüglich der §§ 28 Abs. 3 und 4 sowie 30 Abs. 2 im Einvernehmen mit dem Bundesminister für Justiz, soweit Verordnungen gemäß den §§ 15 Abs. 2 und 36 zu erlassen sind, im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit, hinsichtlich der übrigen Gewässer die Landesregierungen, soweit Organe des öffentlichen Sicherheitsdienstes zur Erfüllung schifffahrtspolizeilicher Aufgaben heranzuziehen sind, im Einvernehmen mit dem Bundesminister für Inneres, bezüglich der §§ 28 Abs. 3 und 4 sowie 30 Abs. 2 im Einvernehmen mit dem Bundesminister für Justiz, betraut. Die gemäß § 38 Abs. 7 vorgesehene Verordnung ist im Einvernehmen mit der obersten Dienstbehörde der ermächtigten Organe zu erlassen.
+(2) Mit der Vollziehung des 2. Teiles dieses Bundesgesetzes sind hinsichtlich Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie, und zwar, soweit Angelegenheiten der Wasserreinhaltung, des Schutzes von Personen vor Lärmbelästigungen und des Schutzes der Luft vor Verunreinigungen berührt werden, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Nachhaltigkeit und Tourismus, soweit militärische Angelegenheiten berührt werden, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Landesverteidigung, soweit Organe des öffentlichen Sicherheitsdienstes zur Erfüllung schifffahrtspolizeilicher Aufgaben heranzuziehen sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Inneres, soweit Zollorgane bzw. die Zollverwaltung mit der Vollziehung befasst sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen, bezüglich der §§ 28 Abs. 3 und 4 sowie 30 Abs. 2 im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz, hinsichtlich der übrigen Gewässer die Landesregierungen, soweit Organe des öffentlichen Sicherheitsdienstes zur Erfüllung schifffahrtspolizeilicher Aufgaben heranzuziehen sind, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Inneres, bezüglich der §§ 28 Abs. 3 und 4 sowie 30 Abs. 2 im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Verfassung, Reformen, Deregulierung und Justiz, betraut. Die gemäß § 38 Abs. 7 vorgesehene Verordnung ist im Einvernehmen mit der obersten Dienstbehörde der ermächtigten Organe zu erlassen.
 (3) Mit der Vollziehung des 3. Teiles dieses Bundesgesetzes sind hinsichtlich Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer der Bundesminister für Verkehr, Innovation und Technologie, soweit militärische Angelegenheiten berührt werden, im Einvernehmen mit dem Bundesminister für Landesverteidigung, soweit Organe des öffentlichen Sicherheitsdienstes zur Überwachung der Einhaltung der Bestimmungen heranzuziehen sind, im Einvernehmen mit dem Bundesminister für Inneres, bezüglich der Entschädigung für vermögensrechtliche Nachteile im Zusammenhang mit Zwangsrechten (§§ 61 bis 65) im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich der übrigen Gewässer die Landesregierungen, soweit Organe des öffentlichen Sicherheitsdienstes zur Überwachung der Einhaltung der Bestimmungen heranzuziehen sind, im Einvernehmen mit dem Bundesminister für Inneres, bezüglich der Entschädigung für vermögensrechtliche Nachteile im Zusammenhang mit Zwangsrechten (§§ 61 bis 65) im Einvernehmen mit dem Bundesminister für Justiz, betraut.
 (4) Mit der Vollziehung des 4. Teiles dieses Bundesgesetzes sind hinsichtlich Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer der Bundesminister für Verkehr, Innovation und Technologie, hinsichtlich der übrigen Gewässer die Landesregierungen betraut.
 (5) Mit der Vollziehung des 6. Teiles dieses Bundesgesetzes ist der Bundesminister für Verkehr, Innovation und Technologie, soweit Organe des öffentlichen Sicherheitsdienstes zur Überwachung der Einhaltung der Bestimmungen heranzuziehen sind, im Einvernehmen mit dem Bundesminister für Inneres, soweit Angelegenheiten der Bedienung und Wartung von Schiffsmaschinen berührt werden, im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit, betraut.
