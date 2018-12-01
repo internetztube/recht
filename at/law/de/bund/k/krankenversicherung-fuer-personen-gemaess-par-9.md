@@ -154,9 +154,9 @@ language_status: "official"
 - 3. die Verordnungen BGBl. Nr. 90/1962 über die Einbeziehung weiterer Gruppen von Personen in die Krankenversicherung, in der Fassung der Verordnungen BGBl. Nr. 172/1964 und 179/1968.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40189753","since":"2016-12-31","amended_by":"BGBl. II Nr. 439/2016"} -->
+<!-- {"label":"§ 8","id":"NOR40209784","since":"2018-12-01","amended_by":"BGBl. II Nr. 301/2018"} -->
 
 **Wirksamkeitsbeginn**
 § 8. (1) Diese Verordnung tritt mit 1. Jänner 1970 in Kraft.
 (2) Die §§ 1 Z 19 und 20, 2 Abs. 1 lit. n und o sowie Abs. 2 lit. k und l, 3 lit. m und n, 4 Abs. 1 und 2 lit. p und q, 5 Abs. 1a und 4a sowie 6 Abs. 8 in der Fassung der Verordnung BGBl. II Nr. 262/2010 treten mit dem Tag in Kraft, an dem § 75a (Aufwandersatz des Bundes für die in die Krankenversicherung einbezogenen Bezieher/innen von Leistungen der Bedarfsorientierten Mindestsicherung) (Anm.: ASVG) in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2010 in Kraft tritt.
-(3) § 1 Z 20 in der Fassung der Verordnung BGBl. II Nr. 439/2016 tritt mit 1. Jänner 2017 in Kraft und mit Ablauf des 31. Dezember 2018 außer Kraft.
+(3) § 1 Z 20 in der Fassung der Verordnung BGBl. II Nr. 439/2016 tritt mit 1. Jänner 2017 in Kraft und mit Ablauf des 31. Dezember 2019 außer Kraft.
