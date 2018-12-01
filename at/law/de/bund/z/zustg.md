@@ -252,7 +252,7 @@ zu erlassen.
 (2) Die elektronische Zustellung der ordentlichen Gerichte richtet sich nach den §§ 89a ff des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40192232","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 29","id":"NOR40192240","since":"2018-12-01","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Leistungen der Zustelldienste**
 § 29. (1) Jeder Zustelldienst hat nach den näheren Bestimmungen dieses Bundesgesetzes die Zustellung behördlicher Dokumente an seine Kunden vorzunehmen (Zustellleistung). Die Zustellleistung umfasst folgende, nach dem jeweiligen Stand der Technik zu erbringende Leistungen:
@@ -270,7 +270,8 @@ an den Ermittlungs- und Zustelldienst;
 - 8. die unverzügliche Verständigung des Absenders, wenn ein Dokument nicht abgeholt wird;
 - 9. die Beratung des Empfängers, wenn bei der Abholung von Dokumenten technische Probleme auftreten;
 - 10. die Erstellung von Ausdrucken oder Kopien des zuzustellenden Dokuments auf Papier oder Kopien dieses Dokuments auf Datenträgern sowie die Übermittlung dieser Ausdrucke und Datenträger an den Empfänger auf dessen Verlangen;
-- 11. sofern der Zustelldienst diese Leistung anbietet, die Weiterleitung eines zuzustellenden Dokuments zur elektronischen Übermittlung nach den §§ 89a ff GOG auf Verlangen des Empfängers sowie die Mitteilung an den Absender, wann das zuzustellende Dokument in den elektronischen Verfügungsbereich des Empfängers (§ 89d GOG) gelangt ist.
+- 11. sofern der Zustelldienst diese Leistung anbietet, die Weiterleitung eines zuzustellenden Dokuments zur elektronischen Übermittlung nach den §§ 89a ff GOG auf Verlangen des Empfängers sowie die Mitteilung an den Absender, wann das zuzustellende Dokument in den elektronischen Verfügungsbereich des Empfängers (§ 89d GOG) gelangt ist;
+- 12. die Weiterleitung der das Dokument beschreibenden Daten sowie die elektronische Information für die technische Möglichkeit der elektronischen identifizierten und authentifizierten Abholung des Dokuments an das Anzeigemodul (§ 37b).
 Die Behörde hat für die Erbringung der Leistungen gemäß Z 1 bis 9 ein Entgelt zu entrichten, dessen Höhe dem Entgelt entspricht, das dem Zuschlagsempfänger gemäß § 32 Abs. 1 für die Erbringung dieser Leistungen zusteht. Das Entgelt für die Erbringung der Leistung gemäß Z 10 ist vom Empfänger zu entrichten.
 (2) Einer der Zustelldienste hat außerdem folgende Leistungen zu erbringen:
 - 1. die Speicherung der gemäß Abs. 1 Z 1 weitergeleiteten Daten,
@@ -364,12 +365,13 @@ Soweit dies erforderlich ist, hat die Bundesregierung durch Verordnung nähere B
 § 36. Für die Zustellung ohne Zustellnachweis durch einen Zustelldienst gilt § 35 mit der Maßgabe, dass die gemäß Abs. 3 letzter Satz übermittelten Daten nicht als Zustellnachweis gelten.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40192236","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 37","id":"NOR40192241","since":"2018-12-01","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Zustellung an einer elektronischen Zustelladresse oder über das elektronische Kommunikationssystem der Behörde**
 § 37. (1) Zustellungen ohne Zustellnachweis können auch an einer elektronischen Zustelladresse oder über das elektronische Kommunikationssystem der Behörde erfolgen. Das Dokument gilt mit dem Zeitpunkt des Einlangens bzw. nach dem erstmaligen Bereithalten des Dokuments beim bzw. für den Empfänger als zugestellt. Bestehen Zweifel darüber, ob bzw. wann das Dokument beim Empfänger eingelangt ist bzw. für ihn bereitgehalten wird, hat die Behörde Tatsache und Zeitpunkt des Einlangens bzw. der Bereithaltung von Amts wegen festzustellen.
 (1a) Das elektronische Kommunikationssystem der Behörde hat den Empfänger unverzüglich davon zu verständigen, dass ein Dokument für ihn zur Abholung bereitliegt. Diese elektronische Verständigung ist an die dem Kommunikationssystem der Behörde bekanntgegebene elektronische Adresse des Empfängers zu versenden. Hat der Empfänger mehrere solcher Adressen bekanntgegeben, so ist die elektronische Verständigung an alle Adressen zu versenden.
 (2) Bevor eine Zustellung über das elektronische Kommunikationssystem erfolgt, hat die Behörde einen Auftrag gemäß § 34 Abs. 1 zu erteilen. Die Zustellung über das elektronische Kommunikationssystem ist unzulässig, wenn sich ergibt, dass die Voraussetzungen für die Zustellung durch einen Zustelldienst vorliegen.
+(3) Das elektronische Kommunikationssystem der Behörde hat die Weiterleitung der das Dokument beschreibenden Daten sowie die elektronische Information für die technische Möglichkeit der elektronischen identifizierten und authentifizierten Abholung des Dokuments dem Anzeigemodul (§ 37b) anzubieten.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR40096053","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
@@ -406,7 +408,7 @@ Soweit dies erforderlich ist, hat die Bundesregierung durch Verordnung nähere B
 § 39. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 30 bis 32 der Bundeskanzler, hinsichtlich § 37b Abs. 1 bis 5, 7 und 8 die Bundesministerin oder der Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen die Bundesregierung betraut.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40192238","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 40","id":"NOR40192242","since":"2018-12-01","amended_by":"BGBl. I Nr. 40/2017"} -->
 
 **Inkrafttreten**
 § 40. (1) § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1998 in Kraft. Die §§ 1 Abs. 2, 2a samt Überschrift, 7 samt Überschrift, die Überschrift vor § 8a, die §§ 8a, 9, 10, 24 samt Überschrift, 26 Abs. 2 und 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 treten mit 1. Jänner 1999 in Kraft. § 1 Abs. 3, § 1a und die Überschrift zu § 10 treten mit Ablauf des 31. Dezember 1998 außer Kraft.
@@ -414,13 +416,15 @@ Soweit dies erforderlich ist, hat die Bundesregierung durch Verordnung nähere B
 (3) § 1 Abs. 2 letzter Satz und § 17a samt Überschrift in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des genannten Gesetzes folgenden Tag, in Kraft.
 (4) Der Titel, §§ 1 bis 7 und 9 samt Überschriften, die Überschrift des Abschnitts II und die §§ 26 und 27 samt Überschriften, Abschnitt III, die Bezeichnungen des nunmehrigen Abschnitt IV und der nunmehrigen §§ 38, 39 und 40 sowie § 40 Abs. 4 und 5 (Anm.: in der Aufzählung fehlt Abs. 6) in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2004 treten mit 1. März 2004 in Kraft. Zugleich treten § 8a, § 13 Abs. 5 und 6, § 17a und § 26a, in der zu diesem Zeitpunkt geltenden Fassung, außer Kraft.
 (5) Die Bezeichnung des 1. Abschnitts, § 2 Z 2, Z 4, 5, 6 und 8 (Z 3 bis 6 neu) und Z 7 bis 9, die §§ 3 bis 5 samt Überschriften, § 7, § 9 Abs. 1 bis 3 und 6, § 10 samt Überschrift, § 12 samt Überschrift, die Bezeichnung und die Überschrift des 2. Abschnitts, § 13, § 14, § 16 Abs. 1, 3 und 4, § 17, § 18, § 19, § 20 Abs. 1 und 2, § 21 samt Überschrift, § 22 Abs. 2 bis 4, § 23 Abs. 1, 2 und 4, § 24 samt Überschrift, § 24a samt Überschrift, § 25 Abs. 1, § 26 Abs. 1, § 27 samt Überschrift, der 3. Abschnitt, die Bezeichnung des 4. Abschnitts, § 39, § 40 Abs. 5 und § 41 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2008 treten mit 1. Jänner 2008 in Kraft; gleichzeitig treten § 2 Z 3 und 7, die Überschriften nach § 8 (zum früheren § 8a) und nach § 17 (zum früheren § 17a) außer Kraft. § 37 samt Überschrift in der Fassung des Art. 4 Z 48 des Bundesgesetzes BGBl. I Nr. 5/2008 tritt mit 1. Jänner 2009 in Kraft. Die Zustelldiensteverordnung – ZustDV, BGBl. II Nr. 233/2005, gilt in ihrer am 31. Dezember 2007 geltenden Fassung weiter.
-(6) Das Vergabeverfahren gemäß § 32 Abs. 1 ist spätestens neun Monate, nachdem zumindest drei elektronische Zustelldienste zugelassen worden sind, einzuleiten. Bis zur Erteilung des Zuschlags nach § 32 Abs. 1 beträgt das den zugelassenen elektronischen Zustelldiensten zu entrichtende Entgelt für die Leistungen gemäß § 29 Abs. 1 Z 1 bis 9 die Hälfte des in den allgemeinen Geschäftsbedingungen für den reservierten Postdienst (§ 9 Abs. 1 des Postgesetzes 1997) vorgesehenen Standardtarifs für Briefsendungen; erfolgt die Versendung einer Verständigung an die Abgabestelle, erhöht sich das zu entrichtende Entgelt um den Betrag dieses Tarifs.
+(6) Das Vergabeverfahren gemäß § 32 Abs. 1 ist spätestens neun Monate, nachdem zumindest drei elektronische Zustelldienste zugelassen worden sind, einzuleiten. Bis zur Erteilung des Zuschlags nach § 32 Abs. 1 beträgt das den zugelassenen elektronischen Zustelldiensten zu entrichtende Entgelt für die Leistungen gemäß § 29 Abs. 1 Z 1 bis 9 die Hälfte des in den allgemeinen Geschäftsbedingungen für den reservierten Postdienst (§ 9 Abs. 1 des Postgesetzes 1997) vorgesehenen Standardtarifs für Briefsendungen. Zusätzlich können die aufgrund § 37b Abs. 7 anfallenden Kosten mit dem zu entrichtenden Entgelt weiterverrechnet werden.
 (7) § 22 Abs. 3, § 27 Z 3, § 28 Abs. 2, § 29 Abs. 1 Z 10 und 11, § 33 Abs. 1 und § 35 Abs. 9 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (8) § 2 Z 1, 6 und 7, § 10 samt Überschrift, § 11 Abs. 2, § 18 Abs. 1 Z 1, § 19 samt Überschrift, § 22 Abs. 2 und 4, § 25 Abs. 1, § 27 Z 2, § 29 Abs. 1 Z 7, 8 und 11 und § 35 Abs. 3 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013 treten mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft.
 (9) In der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, treten in Kraft:
 - 1. § 11 Abs. 2 mit 1. März 2014,
 - 2. § 2 Z 7 bis 9, die Überschrift zu § 10, § 28 Abs. 2, § 29 Abs. 5, § 32 Abs. 1, § 35 Abs. 1 Z 4, Abs. 2, 3 erster Satz, 6 bis 8, § 36, § 37 Abs. 1 und 1a, § 37b samt Überschrift sowie § 39 mit Ablauf des Tages der Kundmachung und
-- 3. § 29 Abs. 1 Z 11 und 12, § 37 Abs. 3 sowie § 40 Abs. 6 zweiter Satz mit Beginn des siebenten auf den Tag der Kundmachung der Verfügbarkeit des Anzeigemoduls gemäß § 37b Abs. 8 folgenden Monats.
+- 3. § 29 Abs. 1 Z 11 und 12, § 37 Abs. 3 sowie § 40 Abs. 6 zweiter Satz mit Beginn des siebenten auf den Tag der Kundmachung der Verfügbarkeit des Anzeigemoduls gemäß § 37b Abs. 8 folgenden Monats.(Anm. 1)
+__________________
+(Anm. 1: Die Kundmachung erfolgte am 30.5.2018 mit BGBl. I Nr. 33/2018.)
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40096058","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
