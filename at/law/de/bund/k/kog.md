@@ -498,6 +498,47 @@ ist nicht zulässig.
 (3a) In Ergänzung zu den Mitteln nach Abs. 1 stehen dem Fonds in den Jahren 2011 bis 2014 auch Mittel für die Vertriebsförderung nach Abschnitt II des PresseFG 2004 zur Verfügung. Dazu sind von der RTRGmbH für das Jahr 2011 1,4 Millionen Euro, für das Jahr 2012 2,6 Millionen Euro und für das Jahr 2013 2 Millionen Euro jeweils bis zum 15. Jänner des Jahres aus der nach § 23 Abs. 5 gebildeten Rücklage des Digitalisierungsfonds an die KommAustria zu übertragen. Die Mittel nach Abs. 1 und nach diesem Absatz sind auf getrennten Konten zu veranlagen. Die KommAustria hat die Mittel nach diesem Absatz ausschließlich für die Vertriebsförderung nach Abschnitt II des PresseFG 2004 und unbeschadet der zusätzlich nach Maßgabe des jeweiligen Bundesfinanzgesetzes für denselben Zweck vorgesehenen Mittel zu verwenden.
 (4) Das Prüfungsrecht des Rechnungshofes bestimmt sich nach § 13 Abs. 3 des Rechnungshofgesetzes.
 
+## § 33a
+<!-- {"label":"§ 33a","id":"NOR40208881","since":"2018-12-01","amended_by":"BGBl. I Nr. 78/2018"} -->
+
+**3a. Abschnitt**
+**Frequenzwechsel**
+**Kostenerstattung bei Frequenzwechsel**
+§ 33a. (1) Den Inhabern von Multiplex-Zulassungen gebührt ein Kostenersatz für die aus der Umwidmung von Rundfunkfrequenzen im Frequenzbereich 694 bis 790 MHz nachweislich entstandenen Umstellungskosten, wobei ein Betrag von höchstens 3,55 Millionen Euro zur Verfügung steht. Die RTR-GmbH, Fachbereich Medien, hat die Kosten nach Maßgabe der folgenden Bestimmungen zu erstatten. § 21 Abs. 2 gilt sinngemäß.
+(2) Als erstattungsfähige Umstellungskosten sind anzusehen:
+- 1. Anschaffungskosten für technische Einrichtungen;
+- 2. Kosten der Umstellung an technischen Einrichtungen;
+- 3. Kosten für Projektmanagement und Frequenzplanung für die Umstellung;
+- 4. Kosten für Informationskampagnen zu ausschließlich aufgrund der Umstellung erforderlichen Frequenzumstellungen;
+- 5. Kosten für den aufgrund der Umstellung erforderlichen Serviceaufwand.
+(3) Kosten nach Abs. 1 und 2 sind jedenfalls nur insoweit zu erstatten als sie für die Planung und Umsetzung des der Räumung des Frequenzbereichs 694 bis 790 MHz dienenden Frequenzwechsels in den Frequenzbereich 470 bis 694 MHz bzw. für daraus resultierende technische Umstellungen innerhalb des Frequenzbereiches 470 bis 694 MHz unter Berücksichtigung der Grundsätze der Sparsamkeit, Zweckmäßigkeit und Wirtschaftlichkeit unbedingt erforderlich sind.
+(4) Der Bundesminister für Verkehr, Innovation und Technologie hat der RTR-GmbH aus den bereits vorhandenen Erlösen an Frequenznutzungsentgelten für Frequenzzuteilungen gemäß § 55 Abs. 1 TKG 2003 die für die Erstattung der einem Berechtigten (§ 33b) nachweislich entstandenen Umstellungskosten (Abs. 2) erforderlichen Mittel innerhalb von zwei Monaten nach einer Bedarfsmeldung der RTR-GmbH zu überweisen.
+
+## § 33b
+<!-- {"label":"§ 33b","id":"NOR40208882","since":"2018-12-01","amended_by":"BGBl. I Nr. 78/2018"} -->
+
+**Geltendmachung**
+§ 33b. (1) Zur Geltendmachung der Kostenerstattung sind nur Inhaber von über den 30. Juni 2020 hinaus befristeten Multiplex-Zulassungen gemäß § 25 AMD-G (MUX-Betreiber) berechtigt, denen aufgrund der in der Frequenznutzungsverordnung, BGBl. II Nr. 63/2014, in der Fassung der Verordnung BGBl. II Nr. 390/2016, normierten Änderung der Frequenznutzung im Frequenzbereich 694 bis 790 MHz mit 1. Juli 2020 Umstellungskosten im Sinne dieses Abschnitts entstehen oder seit dem 26. Oktober 2016 bereits entstanden sind.
+(2) Voraussetzung für eine Kostenerstattung sind der Abschluss der Umstellung innerhalb der in der Frequenznutzungsverordnung, BGBl. II Nr. 63/2014, in der Fassung der Verordnung BGBl. II Nr. 390/2016, vorgesehenen Frist (30. Juni 2020) und die Aufrechterhaltung der in der Multiplex-Zulassung vorgesehenen Versorgungsverpflichtung, wobei auch ein von einem Berechtigten aufgrund der internationalen Koordinierung nicht zu vertretender verspäteter Umstieg und dadurch entstehende Kosten bei der Erstattung nach den Bestimmungen dieses Abschnitts berücksichtigt werden können.
+
+## § 33c
+<!-- {"label":"§ 33c","id":"NOR40208883","since":"2018-12-01","amended_by":"BGBl. I Nr. 78/2018"} -->
+
+**Festlegung der Modalitäten für die Erstattung**
+§ 33c. (1) Die erstattungsfähigen Kosten sind insgesamt auf den in § 33a Abs. 1 genannten Betrag beschränkt und nur bis zur Höhe der tatsächlich entstandenen Aufwendungen erstattungsfähig.
+(2) Für die Abwicklung der Erstattung von Umstellungskosten hat die RTR-GmbH, Fachbereich Medien, im Einvernehmen mit der KommAustria Richtlinien zu erstellen. Die Richtlinien haben insbesondere Bestimmungen zu enthalten über:
+- 1. Präzisierung der erstattungsfähigen Kosten (abhängig von der Art der Kosten);
+- 2. Festlegung des Zeitpunktes, ab dem die angefallenen Kosten erstattet werden, wobei als frühester Zeitpunkt der 26. Oktober 2016 anzusetzen ist;
+- 3. Festlegung des Zeitpunktes, bis zu dem die angefallenen Kosten erstattet werden;
+- 4. Art und Inhalt der zum Beleg der entstandenen Kosten erforderlichen Dokumente oder Vorlage spezifischer Nachweise und Belege;
+- 5. Modus für die Einbringung der Ansuchen;
+- 6. Auszahlungsmodus und Auszahlungszeitpunkte;
+- 7. Rückforderung von Erstattungsbeträgen;
+- 8. Kontrollrechte der RTR-GmbH;
+- 9. die der RTR-GmbH für die Erstattung nach den Bestimmungen dieses Abschnitts gebührenden Verwaltungskosten.
+(3) Der die Erstattung begehrende MUX-Betreiber hat der RTR-GmbH binnen einer von dieser zu bestimmenden Frist auf Verlangen allfällige weitere erforderliche Unterlagen vorzulegen, die entsprechenden Auskünfte zu erteilen oder Einsicht in die Dokumentationen zu gewähren.
+(4) Für Rechtsstreitigkeiten über Grund und Höhe der Kostenerstattung sowie allfälliger Rückforderungen sind die ordentlichen Gerichte zuständig.
+
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40176224","since":"2015-11-27","amended_by":"BGBl. I Nr. 134/2015"} -->
 
@@ -610,7 +651,7 @@ ist nicht zulässig.
 § 43. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40182046","since":"2016-07-09","amended_by":"BGBl. I Nr. 50/2016"} -->
+<!-- {"label":"§ 44","id":"NOR40208880","since":"2018-12-01","amended_by":"BGBl. I Nr. 78/2018"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -641,6 +682,7 @@ entfallen.
 (18) § 3, § 4, § 19, § 22, § 24, § 30, §§ 36 bis 39 und § 41 sowie alle Abschnittsbezeichnungen und Paragraphenüberschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013 treten mit 1. Jänner 2014 in Kraft. Die Funktionsperiode der im Zeitpunkt der Kundmachung des Bundesgesetzes BGBl. I Nr. 84/2013 tätigen Mitglieder- und Ersatzmitglieder des Bundeskommunikationssenates wird bis zum Ablauf des 31. Dezember 2013 erstreckt.
 (19) § 2 Abs. 1, § 13 Abs. 3, 4 und 6, § 30 Abs. 4, § 39 Abs. 1 und § 40 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2015 treten mit 1. August 2015 in Kraft.
 (20) § 17 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft.
+(21) §§ 33a, 33b und 33c in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2018 treten mit 1. Dezember 2018 in Kraft.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40176225","since":"2015-11-27","amended_by":"BGBl. I Nr. 134/2015"} -->
