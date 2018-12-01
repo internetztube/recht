@@ -25,16 +25,16 @@ language_status: "official"
 - 6. für den Geschäftsbereich des Obersten Gerichtshofs das Konto mit der Bezeichnung „OGH/GP“ mit dem BIC: BUNDATWW und dem IBAN-Code: AT360100000005490017.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40147995","since":"2013-02-01","amended_by":"BGBl. II Nr. 56/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40209431","since":"2018-12-01","amended_by":"BGBl. II Nr. 284/2018"} -->
 
 **Eingaben**
-§ 5. Der Gebührenentrichter hat in der Eingabe das Konto, von dem die Gerichtsgebühren einzuziehen sind, sowie das kontoführende Kreditinstitut oder den Anschriftcode (§ 7 ERV 2005, BGBl. II Nr. 481/2005), unter dem ein Konto zur Einziehung der Gerichtsgebühren gespeichert ist, anzugeben. Das Konto ist durch Angabe der IBAN (International Bank Account Number) und das kontoführende Kreditinstitut durch Angabe des BIC (Business Identifier Code) zu bezeichnen. Gibt aber der Gebührenentrichter sowohl den Anschriftcode, unter dem ein Konto zur Einziehung der Gerichtsgebühren gespeichert ist, als auch ein Konto zur Einziehung der Gerichtsgebühren an, so sind die Gerichtsgebühren von diesem Konto einzuziehen.
+§ 5. Der Gebührenentrichter hat in der Eingabe das Konto, von dem die Gerichtsgebühren einzuziehen sind, sowie das kontoführende Kreditinstitut oder den Anschriftcode (§ 7 ERV 2005, BGBl. II Nr. 481/2005), unter dem ein Konto zur Einziehung der Gerichtsgebühren gespeichert ist, anzugeben. Das Konto ist durch Angabe der IBAN (International Bank Account Number) und bei nicht im Europäischen Wirtschaftsraum angesiedelten ausländischen Kreditinstituten das kontoführende Kreditinstitut durch Angabe des BIC (Business Identifier Code) zu bezeichnen. Gibt aber der Gebührenentrichter sowohl den Anschriftcode, unter dem ein Konto zur Einziehung der Gerichtsgebühren gespeichert ist, als auch ein Konto zur Einziehung der Gerichtsgebühren an, so sind die Gerichtsgebühren von diesem Konto einzuziehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40147996","since":"2013-02-01","amended_by":"BGBl. II Nr. 56/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40209432","since":"2018-12-01","amended_by":"BGBl. II Nr. 284/2018"} -->
 
 § 6. (1) Außerhalb des elektronischen Rechtsverkehrs hat der Gebührenentrichter in der Eingabe zusätzlich (neben den Angaben nach § 5) auf die erteilte Abbuchungsermächtigung (etwa durch die Vermerke „Gebühreneinzug!“ oder „AEV!“) und allenfalls auf den höchstens abzubuchenden Betrag hinzuweisen. Wenn auch andere Gerichtsgebühren als Pauschal- und Eingabengebühren, insbesondere Eintragungsgebühren, abgebucht und eingezogen werden sollen, so hat der Gebührenentrichter darauf zusätzlich hinzuweisen.
-(2) Die Hinweise nach Abs. 1 sowie die Angaben nach § 5 sind auf der ersten Seite der für das Gericht bestimmten Eingabe deutlich ersichtlich zu machen. Dadurch gilt die Ermächtigung zum Gebühreneinzug im Sinne des § 34 ZaDiG als erteilt. Sofern der Gebührenentrichter über einen Anschriftcode verfügt, hat er auch diesen dort anzuführen.
+(2) Die Hinweise nach Abs. 1 sowie die Angaben nach § 5 sind auf der ersten Seite der für das Gericht bestimmten Eingabe deutlich ersichtlich zu machen. Dadurch gilt die Ermächtigung zum Gebühreneinzug im Sinne des § 58 ZaDiG 2018 als erteilt. Sofern der Gebührenentrichter über einen Anschriftcode verfügt, hat er auch diesen dort anzuführen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12034865","since":"1989-12-16"} -->
@@ -48,13 +48,13 @@ language_status: "official"
 § 11. Die Gerichtsgebühren werden im Auftrag des Bundes von der BAWAG P.S.K. Bank für Arbeit und Wirtschaft und Österreichische Postsparkasse Aktiengesellschaft abgebucht und eingezogen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40147998","since":"2013-02-01","amended_by":"BGBl. II Nr. 56/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40209433","since":"2018-12-01","amended_by":"BGBl. II Nr. 284/2018"} -->
 
 § 12. Der Einziehungsauftrag des Bundes an die BAWAG P.S.K. Bank für Arbeit und Wirtschaft und Österreichische Postsparkasse Aktiengesellschaft hat zu enthalten:
 - 1. den abzubuchenden und einzuziehenden Betrag,
 - 2. den Namen, das Konto sowie das kontoführende Kreditinstitut des Gebührenentrichters,
 - 3. ein Justizkonto (§ 1) sowie
-- 4. das Gericht, die Geschäftszahl der Eingabe, die Bezeichnung der Rechtssache und, soweit eine solche vorhanden ist, die Bemessungsgrundlage für die Gerichtsgebühren.
+- 4. das Gericht, die Geschäftszahl der Eingabe und, soweit eine solche vorhanden ist, die Bemessungsgrundlage für die Gerichtsgebühren.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40160020","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
