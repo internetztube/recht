@@ -97,7 +97,7 @@ Die Jahrespauschalbeträge gemäß Z 1 lit. b und Z 2 lit. b unterliegen einer j
 (3) Die Datenübermittlung durch den Bundesminister für Inneres gemäß Abs. 1 Z 3 und durch das Bundesamt für Eich- und Vermessungswesen gemäß Abs. 1 Z 4 kann je nach Zweckmäßigkeit auch auf anderem elektronischen Wege erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40144765","since":"2013-01-01","amended_by":"BGBl. I Nr. 1/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40208879","since":"2018-12-01","amended_by":"BGBl. I Nr. 78/2018"} -->
 
 **Zugriffsrechte zum Register**
 § 7. (1) Die Bundesanstalt hat den jeweiligen Gemeinden einen unentgeltlichen Online-Zugriff auf alle Daten des betreffenden lokalen Gebäude- und Wohnungsregisters gemäß § 1 Abs. 3 zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben einzuräumen.
@@ -110,9 +110,12 @@ Die Jahrespauschalbeträge gemäß Z 1 lit. b und Z 2 lit. b unterliegen einer j
 - 6. dem Zentralen Melderegister auf die Daten gemäß Abschnitt C der Anlage;
 - 7. den zur Ausstellung von Energieausweisen Berechtigten auf die Daten gemäß Abschnitt B Z 1, 3 und 7 und Abschnitt C der Anlage, soweit diese Daten – ungeachtet des Einleitungssatzes - für die Ausstellung von Energieausweisen erforderlich sind, wenn ein derartiger Online-Zugriff nach landesrechtlichen Vorschriften vorgesehen ist;
 - 8. der Bundesministerin für Justiz auf die Daten gemäß Abschnitt A Z 1 bis 9, Abschnitt B Z 1 bis 7, Abschnitt C Z 1 und 2, Abschnitt D Z 1 bis 7, 10, 11 und 13, Abschnitt E Z 1 bis 3 und 5 bis 8, Abschnitt F Z 1 bis 6, 7 (eingeschränkt auf die Daten des Abschnitts D Z 1 bis 7, 10, 11 und 13, des Abschnitts E Z 1 bis 3 und 5 bis 8 und des Abschnitts G Z 1, 2, 4 und 5), 8 und 9, Abschnitt G Z 1, 2, 4 und 5 sowie Abschnitt H Z 4 der Anlage;
-- 9. dem Hauptverband der Sozialversicherungsträger auf die Daten gemäß Abschnitt B Z 1, 3, 4, 6, 7, Abschnitt D Z 2, 3, 5 bis 7, 9 bis 11, 13, Abschnitt E Z 1, Abschnitt F Z 1 bis 6, 7 (eingeschränkt auf die Daten des Abschnittes D Z 2, 3, 5 bis 7, 9 bis 11, 13, des Abschnittes E Z 1 und des Abschnittes G Z 1 der Bauvorhaben), Z 8 und 9 sowie Abschnitt G Z 1 der Anlage;
-- 10. dem Bundesdenkmalamt auf die Daten gemäß Abschnitt A Z 1 bis 7 und 9, Abschnitt B Z 1 bis 3 und 7, Abschnitt C Z 1 und 2, Abschnitt D Z 1, 3, 5 bis 7 und 12, Abschnitt F Z 1 bis 4, 6 und 8 sowie Abschnitt H Z 1 bis 25 der Anlage.
+- 9. dem Hauptverband der Sozialversicherungsträger (Anm. 1) auf die Daten gemäß Abschnitt B Z 1, 3, 4, 6, 7, Abschnitt D Z 2, 3, 5 bis 7, 9 bis 11, 13, Abschnitt E Z 1, Abschnitt F Z 1 bis 6, 7 (eingeschränkt auf die Daten des Abschnittes D Z 2, 3, 5 bis 7, 9 bis 11, 13, des Abschnittes E Z 1 und des Abschnittes G Z 1 der Bauvorhaben), Z 8 und 9 sowie Abschnitt G Z 1 der Anlage;
+- 10. dem Bundesdenkmalamt auf die Daten gemäß Abschnitt A Z 1 bis 7 und 9, Abschnitt B Z 1 bis 3 und 7, Abschnitt C Z 1 und 2, Abschnitt D Z 1, 3, 5 bis 7 und 12, Abschnitt F Z 1 bis 4, 6 und 8 sowie Abschnitt H Z 1 bis 25 der Anlage;
+- 11. dem Bundesminister für Verkehr, Innovation und Technologie auf die Daten gemäß Abschnitt A, Abschnitt B, Abschnitt D Z 1 bis 6 und 11 bis 13, Abschnitt F Z 1 bis 7 der Anlage.
 (3) Fallen mit der Einrichtung des Online-Zugriffes gemäß Abs. 2 Z 1 bis Z 5 bei der Bundesanstalt nachweislich zusätzliche Implementierungskosten an, so sind diese von dem, für den der Zugriff eingerichtet werden soll, der Bundesanstalt zu ersetzen.
+(__________________
+Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40112778","since":"2010-01-01","amended_by":"BGBl. I Nr. 125/2009"} -->
