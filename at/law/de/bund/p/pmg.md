@@ -34,7 +34,7 @@ language_status: "official"
 - b) durch ein Unternehmen erfolgen, das ausschließlich im Eigentum von Medieninhabern oder Verlegern steht und dessen Zweck der Transport und die Zustellung von Zeitungen oder Zeitschriften an Empfängerinnen oder Empfänger ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40112358","since":"2011-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40208874","since":"2018-12-01","amended_by":"BGBl. I Nr. 78/2018"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieses Bundesgesetzes bedeutet:
@@ -42,6 +42,7 @@ language_status: "official"
 - 2. „Postdienste“ die Dienste im Zusammenhang mit der Abholung, dem Sortieren, dem Transport und der Zustellung von Postsendungen;
 - 3. „Postdiensteanbieter“ Unternehmen, die einen oder mehrere Postdienste erbringen;
 - 4. „Universaldienstbetreiber“ ein oder mehrere benannte Universaldienstbetreiber gemäß § 12 Abs. 1 oder ein oder mehrere benannte Postdiensteanbieter gemäß § 12 Abs. 2;
+- 4a. Kurierdienst: die Beförderung von Postsendungen in einer Weise, dass einzelne nachgewiesene Sendungen im Interesse einer schnellen und zuverlässigen Beförderung auf dem Weg von der Absenderin oder vom Absender zur Empfängerin oder zum Empfänger ständig begleitet werden und die Begleitperson die Möglichkeit hat, jederzeit auf die einzelne Sendung zuzugreifen und die erforderlichen Dispositionen zu treffen.
 - 5. „Postnetz“ die Gesamtheit der Organisation und der Mittel jeglicher Art, die von dem Anbieter bzw. den Anbietern von Universaldienstleistungen eingesetzt werden, so dass insbesondere folgende Leistungen erbracht werden können:
 die Abholung der unter die Universaldienstpflichten fallenden Postsendungen von Zugangspunkten im gesamten Bundesgebiet;
 die Weiterleitung und Bearbeitung dieser Postsendungen vom Zugangspunkt des Postnetzes bis zum Zustellzentrum;
@@ -262,11 +263,12 @@ Diese Information ist jährlich bis 1. März des Folgejahres vorzulegen.
 (2) Auf das Anbieten von Postdiensten findet die Gewerbeordnung 1994, BGBl. Nr. 194/1994, keine Anwendung.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40112380","since":"2011-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40208875","since":"2018-12-01","amended_by":"BGBl. I Nr. 78/2018"} -->
 
 **Anzeigepflicht**
 § 25. (1) Postdiensteanbieter haben die beabsichtigte Erbringung eines Postdienstes sowie Änderungen des Betriebes und dessen Einstellung vor Betriebsaufnahme, Änderung oder Einstellung der Regulierungsbehörde anzuzeigen. Die Anzeige hat schriftlich unter Angabe der Art des Dienstes sowie der technischen und betrieblichen Merkmale zu erfolgen.
 (2) Die Liste der angezeigten Postdienste samt Bezeichnung der Postdiensteanbieter ist von der Regulierungsbehörde im Internet zu veröffentlichen.
+(3) Auf Anbieter von Kurierdiensten finden die §§ 26, 32 Abs. 1, 2, 4, 5 und 6, 33 sowie 35 keine Anwendung.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40112381","since":"2011-01-01"} -->
@@ -545,20 +547,19 @@ zu entsenden. Für jeden Vertreter ist ein Ersatzmitglied zu bestellen. Die Tät
 (5) Partei in diesem Verfahren ist der Postdiensteanbieter, auf den sich die Aufsichtsmaßnahmen nach Abs. 1 bis 3 beziehen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40112407","since":"2011-01-01"} -->
+<!-- {"label":"§ 52","id":"NOR40208877","since":"2018-12-01","amended_by":"BGBl. I Nr. 78/2018"} -->
 
 **Anordnung und Durchführung statistischer Erhebungen**
-§ 52. (1) Für die Beobachtung und Überwachung der Markt- und Wettbewerbsentwicklung auf dem Gebiet des Postwesens wird die Bundesministerin für Verkehr, Innovation und Technologie ermächtigt, die Erstellung von Statistiken anzuordnen.
-(2) Die Anordnung der statistischen Erhebungen hat durch Verordnung der Bundesministerin für Verkehr, Innovation und Technologie zu erfolgen. Die Verordnung hat neben der Anordnung von statistischen Erhebungen insbesondere zu enthalten:
+§ 52. (1) Für die Beobachtung und Überwachung der Markt- und Wettbewerbsentwicklung auf dem Gebiet des Postwesens hat die Regulierungsbehörde quartalsweise Statistiken zu erstellen. Hierzu wird die Regulierungsbehörde ermächtigt, durch Verordnung nähere Einzelheiten über die zu erhebenden Daten festzulegen. Die Verordnung hat insbesondere zu enthalten:
 - 1. die Erhebungsmasse;
 - 2. statistische Einheiten;
 - 3. die Erhebungsart;
 - 4. Erhebungsmerkmale;
-- 5. Häufigkeit und Zeitabstände der Datenerhebung;
+- 5. Häufigkeit und Zeitabstände der Datenerhebung
 - 6. die Bestimmung des Personenkreises, der zur Auskunft verpflichtet ist;
 - 7. ob und in welchem Umfang die Ergebnisse der statistischen Erhebungen zu veröffentlichen sind, wobei die Bestimmungen des § 19 Abs. 2 Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, zu beachten sind.
-(3) Die Weitergabe von Einzeldaten an die Bundesanstalt „Statistik Österreich“ für Zwecke der Bundesstatistik ist zulässig.
-(4) Die Erstellung von Statistiken hat unter sinngemäßer Anwendung der Bestimmungen des Bundesstatistikgesetzes 2000 zu erfolgen.
+(2) Die Weitergabe von Einzeldaten an die Bundesanstalt „Statistik Österreich“ für Zwecke der Bundesstatistik ist zulässig.
+(3) Die Erstellung von Statistiken hat unter sinngemäßer Anwendung der Bestimmungen des Bundesstatistikgesetzes 2000 zu erfolgen.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40112408","since":"2011-01-01"} -->
@@ -667,7 +668,7 @@ zu entsenden. Für jeden Vertreter ist ein Ersatzmitglied zu bestellen. Die Tät
 (6) Die Verordnung des Bundesministers für Verkehr, Innovation und Technologie über den Universaldienst für Postdienstleistungen (Post-Universaldienstverordnung) BGBl. II Nr. 100/2002 in der Fassung BGBl. II Nr. 446/2008, tritt mit Ablauf des 31. Dezember 2010 außer Kraft.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40204043","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 64","id":"NOR40208878","since":"2018-12-01","amended_by":"BGBl. I Nr. 78/2018"} -->
 
 **Inkrafttreten**
 § 64. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2011 in Kraft.
@@ -676,3 +677,4 @@ zu entsenden. Für jeden Vertreter ist ein Ersatzmitglied zu bestellen. Die Tät
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 (4) Das Inhaltsverzeichnis und § 37 Abs. 4 sowie § 44 Abs. 3 und § 44a in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013 treten am 1. Jänner 2014 in Kraft.
 (5) § 47 Abs. 1, § 62 Abs. 2 sowie die Absatzbezeichnung „(4)“ des bisherigen § 64 Abs. 7 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+(6) § 37 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2018 tritt mit 1. Jänner 2020 in Kraft.
