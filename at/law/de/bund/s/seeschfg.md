@@ -22,15 +22,15 @@ language_status: "official"
 (2) Anderen Seeschiffen als Jachten werden keine Rechte als österreichisches Seeschiff erteilt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40138794","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40208821","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes gilt als
 - 1. „Österreichisches Seeschiff“: ein Seeschiff, das nach diesem Bundesgesetz zur Seeschifffahrt zugelassen ist;
-- 2. „Seeschiff“: ein Fahrzeug, das nach Größe, Bauart und Ausrüstung für Fahrten auf See verwendet werden kann (Fahrgastschiff, Frachtschiff, Jacht, Sonderfahrzeug). Als solches gilt nicht ein Ruder- und Paddelboot, Schlauchboot sowie ein Bootstyp, der in der Regel nur für Fahrten in unmittelbarer Nähe der Küste verwendbar ist;
+- 2. „Seeschiff“: ein Fahrzeug, das nach Größe, Bauart und Ausrüstung für Fahrten auf See verwendet werden kann (Fahrgastschiff, Frachtschiff, Jacht, Sonderfahrzeug). Als solches gilt nicht ein Ruder- und Paddelboot sowie ein Bootstyp, der in der Regel nur für Fahrten in unmittelbarer Nähe der Küste verwendbar ist;
 - 3. „Fahrgastschiff“: ein Fahrzeug, das für die Beförderung von mehr als zwölf Fahrgästen bestimmt ist;
 - 4. „Frachtschiff“: ein Fahrzeug, das für die Beförderung von Gütern bestimmt ist;
-- 5. „Jacht“: ein Fahrzeug mit einer Länge bis zu 24 m und einer Bruttoraumzahl von weniger als 300, das für Sport- oder Vergnügungszwecke bestimmt ist;
+- 5. „Jacht“: ein Fahrzeug mit einer Länge von weniger als 24 m und einer Bruttoraumzahl von weniger als 300, das für Sport- oder Vergnügungszwecke bestimmt ist;
 - 6. „Sonderfahrzeug“: ein Fahrzeug, das nicht unter Z 3 bis 5 fällt, insbesondere
   - a) ein Fahrzeug, das für die Beförderung von zwölf oder weniger Fahrgästen bestimmt ist,
   - b) ein Fahrzeug ohne eigenen Antrieb, wie Leichter, Prahm,
@@ -76,18 +76,18 @@ language_status: "official"
 (3) Ist eine strafbare Handlung auf einem österreichischen Seeschiff oder mit Bezug auf ein österreichisches Seeschiff begangen worden und ist nicht bereits die Zuständigkeit eines anderen inländischen Gerichtes begründet, so steht das Strafverfahren dem Gericht zu, an dessen Sitz das Seeschiffsregister geführt wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40138798","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40208822","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **II. ABSCHNITT**
 **Zulassung zur Seeschifffahrt und Eintragung**
 **Allgemeines**
 § 7. (1) Die Zulassung zur Seeschifffahrt ist mit Bescheid des Bundesministers für Verkehr, Innovation und Technologie auf bestimmte oder unbestimmte Zeit auszusprechen; sie ist an die Person des Eigentümers und das Seeschiff gebunden.
 (2) Mit der Zulassung zur Seeschifffahrt ist das Recht und die Pflicht zur Führung der Seeflagge verbunden.
-(3) Das Bundesministerium für Verkehr, Innovation und Technologie hat über die Zulassung zur Seeschifffahrt eine Urkunde auszustellen, welche die Bezeichnung Seebrief führt.
+(3) Das Bundesministerium für Verkehr, Innovation und Technologie hat über die Zulassung zur Seeschifffahrt eine Urkunde auszustellen, welche die Bezeichnung Seebrief führt. Diese Urkunde gilt als Bescheid.
 (4) Der Eigentümer eines österreichischen Seeschiffes hat dafür Sorge zu tragen, daß der Seebrief im Original stets an Bord mitgeführt wird.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40138799","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
+<!-- {"label":"§ 8","id":"NOR40208823","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Zulassung zur Seeschifffahrt**
 § 8. (1) Die Zulassung zur Seeschifffahrt darf nur erteilt werden,
@@ -106,7 +106,7 @@ language_status: "official"
 - 4. das Seeschiff nur für friedliche Zwecke bestimmt ist;
 - 5. das Seeschiff entsprechend den Bestimmungen des § 4 Abs. 1 bis 4 gekennzeichnet ist;
 (Anm.: Z 6 bis 9aufgehoben durch BGBl. I Nr. 46/2012)
-(3) Einer nicht eigenberechtigten Person darf die Zulassung gemäß Abs. 1 nur erteilt werden, wenn die Voraussetzungen des Abs. 1 Z 1 lit. a bis c und e auf deren gesetzlichen Vertreter zutreffen.
+(3) Einer nicht voll handlungsfähigen Person darf die Zulassung gemäß Abs. 1 nur erteilt werden, wenn die Voraussetzung des Abs. 1 Z 1 lit. a auf deren gesetzlichen Vertreter (§ 1034 ABGB) zutrifft.
 (4) Stehen einer Person die in Abs. 1 Z 1 bis 3 und Abs. 2 Z 1 erwähnten Rechtsstellungen nur als Treuhänder zu, so muß auch der Treugeber die im Abs. 1 Z 1 lit. a bis c und e angeführten Voraussetzungen erfüllen. Ist in den Fällen des Abs. 1 Z 2 und 3 ein Gesellschafter keine natürliche Person, so muß auch diese die Voraussetzungen des Abs. 1 Z 2 bis 4 erfüllen; bei einer Zwischenschaltung weiterer juristischer Personen muß letztlich die erforderliche Mehrheit von Beteiligten die Voraussetzungen des Abs. 1 Z 1 lit. a bis c und e bzw. 4 erfüllen.
 (Anm.: Abs. 5 und 6 aufgehoben durch BGBl. I Nr. 46/2012)
 (7) Der Eigentümer eines österreichischen Seeschiffes hat dem Bundesminister für Verkehr, Innovation und Technologie jede Änderung in den Zulassungsvoraussetzungen innerhalb von vier Wochen zu melden.
@@ -119,7 +119,7 @@ language_status: "official"
 § 9. Eine Verpflichtung zur Eintragung von Jachten in das Seeschiffsregister besteht nicht.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40138801","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40208824","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Erlöschen und Widerruf der Zulassung**
 § 10. (1) Die Zulassung erlischt
@@ -141,7 +141,7 @@ language_status: "official"
 (Anm.: Abs. 3 bis 5 aufgehoben durch BGBl. I Nr. 46/2012)
 (6) Das Erlöschen bzw. der Widerruf der Zulassung ist mit Bescheid des Bundesministers für Verkehr, Innovation und Technologie auszusprechen. Eine Bescheidausfertigung ist dem Seeschiffsregister zuzustellen.
 (7) Das Seeschiffsregister hat dem Bundesministerium für Verkehr, Innovation und Technologie von der Löschung eines österreichischen Seeschiffes eine Beschlußausfertigung zu übersenden.
-(8) Der Eigentümer eines österreichischen Seeschiffes ist im Falle des Erlöschens bzw. des Widerrufes der Zulassung verpflichtet, binnen sechs Wochen den Seebrief dem Bundesministerium für Verkehr, Innovation und Technologie zurückzustellen.
+(8) Der Eigentümer eines österreichischen Seeschiffes ist im Falle des Widerrufes der Zulassung verpflichtet, binnen sechs Wochen den Seebrief dem Bundesministerium für Verkehr, Innovation und Technologie zurückzustellen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40155123","since":"2013-08-07","amended_by":"BGBl. I Nr. 180/2013"} -->
@@ -173,16 +173,17 @@ language_status: "official"
 (4) Bei der Zulassung von Jachten ist die erforderliche Ausrüstung im Zulassungsbescheid vorzuschreiben.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40203757","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 15","id":"NOR40208825","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **Internationale Zertifikate für die Führung von Jachten**
-§ 15. (1) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie hat unter den Voraussetzungen gemäß Abs. 2 über Antrag einer natürlichen, eigenberechtigten oder gemäß § 8 Gewerbeordnung 1994, BGBl. Nr. 194/1994 in der jeweils geltenden Fassung, nicht eigenberechtigten Person, einer Personengesellschaft oder einer juristischen Person (im Folgenden: Prüfungsorganisation) mit Bescheid festzustellen, dass die von dieser im privaten Rechtsverhältnis ausgestellten Befähigungsausweise für die selbstständige Führung von Jachten auf See als Grundlage zur Ausstellung von Internationalen Zertifikaten für die Führung von Jachten gemäß den Empfehlungen der Europäischen Wirtschaftskommission der Vereinten Nationen (UNECE) im Umfang der Resolution Nr. 40 vom 16. Oktober 1998 geeignet sind. Die Gültigkeit der Feststellung ist mit fünf Jahren zu befristen. Die wiederholte Feststellung bedarf eines neuerlichen Antrags.
+§ 15. (1) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie hat unter den Voraussetzungen gemäß Abs. 2 über Antrag eines Vereins gemäß § 1 Vereinsgesetz, BGBl. I Nr. 66/2002 in der geltenden Fassung, (im Folgenden: Prüfungsorganisation) mit Bescheid festzustellen, dass die von diesem im privaten Rechtsverhältnis ausgestellten Befähigungsausweise für die selbstständige Führung von Jachten auf See als Grundlage zur Ausstellung von Internationalen Zertifikaten für die Führung von Jachten gemäß den Empfehlungen der Europäischen Wirtschaftskommission der Vereinten Nationen (UNECE) im Umfang der Resolution Nr. 40 vom 16. Oktober 1998 geeignet sind. Die Gültigkeit der Feststellung ist mit fünf Jahren zu befristen. Die wiederholte Feststellung bedarf eines neuerlichen Antrags.
 (2) Eine Feststellung gemäß Abs. 1 hat zu erfolgen, wenn die Prüfungsorganisation die Beurteilung der Befähigung von die Voraussetzungen gemäß Abs. 3 Z 3 erfüllenden Bewerberinnen und Bewerbern um Befähigungsausweise zur Führung von Jachten auf See durch theoretische und praktische Prüfungen sicherstellen kann. Dies gilt als gegeben, wenn die Prüfungsorganisation
 - 1. eine Regelung für die Bestellung von Prüferinnen und Prüfern nachweist, die deren fachliche Qualifikation, insbesondere hinsichtlich seemännischer Ausbildung und Praxis sowie Ausbildung für die Leistung Erster Hilfe gemäß Abs. 12, sicherstellt;
 - 2. eine Regelung für die Einteilung von Prüferinnen und Prüfern nachweist, die eine objektive Beurteilung der Kenntnisse der Bewerberinnen und Bewerber sicherstellt und insbesondere gewährleistet, dass sich die Prüfungstätigkeit von Prüferinnen und Prüfern nicht auf von ihnen zuvor zur selbstständigen Führung von Jachten auf See maßgeblich ausgebildete Bewerberinnen und Bewerber bezieht;
 - 3. eine administrative Infrastruktur für die Abwicklung der Prüfungszulassungen und der Prüfungen, für die Dokumentation und Evidenthaltung der ausgestellten Befähigungsausweise, für die Bestellung der Prüferinnen und Prüfer sowie für die Führung des Verzeichnisses der Prüferinnen und Prüfer nachweist;
 - 4. das Vorhandensein einer Prüfungsordnung einschließlich eines Lernzielkatalogs nachweist.
 Mit Aufnahme einer Tätigkeit zum Zwecke der Ausstellung von Befähigungsausweisen, auf deren Grundlage Internationale Zertifikate gemäß Abs. 1 ausgestellt werden sollen, hat die Prüfungsorganisation einen Sitz oder eine nicht nur vorübergehende Niederlassung in Österreich nachzuweisen.
+(2a) Die wiederholte Feststellung gemäß Abs. 1 hat zusätzlich zu den Voraussetzungen gemäß Abs. 2 nur unter der Voraussetzung zu erfolgen, dass im Rahmen vorangehend geltender Feststellung mindestens 150 im privaten Rechtsverhältnis ausgestellte Befähigungsausweise zur Ausstellung von Internationalen Zertifikaten gemäß Abs. 11 geführt haben.
 (3) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung Vorschriften über die Erlangung und Ausstellung des Internationalen Zertifikats zu erlassen, insbesondere über
 - 1. Form und Inhalt des Internationalen Zertifikats (Abs. 1);
 - 2. Berechtigungsumfang der Zertifikate, insbesondere nach Motor- bzw. Segeljacht und nach Fahrtbereichen;
@@ -190,7 +191,7 @@ Mit Aufnahme einer Tätigkeit zum Zwecke der Ausstellung von Befähigungsausweis
 - 4. Mindestanforderungen an die Prüfungsordnung, insbesondere hinsichtlich Inhalt und Umfang der Prüfung betreffend Gesetzeskunde, Nautik und Seemannschaft, die praktische Anwendung dieser Kenntnisse sowie die Schiffsführung;
 - 5. Mindestanforderungen an die fachliche Qualifikation der Prüferinnen und Prüfer, insbesondere hinsichtlich seemännischer Ausbildung und Praxis.
 (4) Die Prüfungsorganisationen gemäß Abs. 1 haben jede Änderung der Prüfungsordnung gemäß Abs. 2 Z 4 der Bundesministerin bzw. dem Bundesminister für Verkehr, Innovation und Technologie zur Genehmigung vorzulegen.
-(5) Die Prüfungsorganisationen gemäß Abs. 1 haben in den von ihnen ausgestellten Befähigungsausweisen, auf deren Grundlage Internationale Zertifikate gemäß Abs. 1 ausgestellt werden sollen, unter Anführung der Geschäftszahl des Feststellungsbescheids gemäß Abs. 1 den Vermerk anzubringen, dass die genehmigte Prüfungsordnung, im Falle des Bestehens einer gemäß Abs. 8 mit Verordnung der Bundesministerin bzw. des Bundesministers für Verkehr, Innovation und Technologie erlassenen Prüfungsordnung diese, eingehalten wurde.
+(5) Die Prüfungsorganisationen gemäß Abs. 1 haben in den von ihnen ausgestellten Befähigungsausweisen, auf deren Grundlage Internationale Zertifikate gemäß Abs. 1 ausgestellt werden sollen, unter Anführung der Geschäftszahl des Feststellungsbescheids gemäß Abs. 1 den Vermerk anzubringen, dass die genehmigte Prüfungsordnung, im Falle des Bestehens einer gemäß Abs. 8 mit Verordnung der Bundesministerin bzw. des Bundesministers für Verkehr, Innovation und Technologie erlassenen Prüfungsordnung diese, eingehalten wurde. Der Vermerk ist ausschließlich auf der Grundlage von Prüfungen anzubringen, die von Prüferinnen bzw. Prüfern durchgeführt wurden, welche durch die Prüfungsorganisation bestellt wurden.
 (6) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie hat
 - 1. das Verzeichnis der Prüfungsorganisationen gemäß Abs. 1 sowie
 - 2. die gemäß Abs. 4 genehmigten Prüfungsordnungen der Prüfungsorganisationen gemäß Abs. 1
@@ -199,7 +200,7 @@ im Internet auf der Webseite des Bundesministeriums für Verkehr, Innovation und
 (8) Die Prüfungsorganisationen gemäß Abs. 1 haben mit den anderen derartigen Prüfungsorganisationen im Interesse der Weiterentwicklung des Prüfungswesens sowie der weitestgehenden Vereinheitlichung der Prüfungsordnungen zusammenzuarbeiten und gemeinsam jährlich der Bundesministerin bzw. dem Bundesminister für Verkehr, Innovation und Technologie zu berichten, widrigenfalls drei Monate nach erfolgloser Ermahnung durch die Bundesministerin bzw. den Bundesminister für Verkehr, Innovation und Technologie diese bzw. dieser durch Verordnung eine einheitliche Prüfungsordnung zu erlassen hat. Diesfalls haben die Prüfungsorganisationen gemäß Abs. 1 für Tätigkeiten zum Zwecke der Austellung von Befähigungsausweisen, auf deren Grundlage Internationale Zertifikate gemäß Abs. 1 ausgestellt werden sollen, die verordnete Prüfungsordnung anzuwenden.
 (9) Die Prüfungsorganisationen gemäß Abs. 1 unterliegen hinsichtlich der Voraussetzungen gemäß Abs. 2 und der Erfüllung von mit der Feststellung verbundenen Pflichten gemäß Abs. 4, 5 und 7 der Kontrolle durch die Bundesministerin bzw. den Bundesminister für Verkehr, Innovation und Technologie. Zu diesem Zweck haben die Prüfungsorganisationen gemäß Abs. 1 für die Dauer von drei Jahren Dokumentationen über die abgehaltenen Prüfungen einschließlich der Prüfungsarbeiten der theoretischen Prüfungen und der Logbücher bzw. Aufzeichnungen der praktischen Prüfungen aufzubewahren und zur Einsicht bereitzuhalten.
 (10) Die Feststellung gemäß Abs. 1 ist mit Bescheid zu widerrufen, wenn eine der Voraussetzungen gemäß Abs. 2, die Erfüllung von mit der Feststellung verbundenen Pflichten gemäß Abs. 4, 5 und 7 nicht mehr gegeben ist oder die betreffende Prüfungsorganisation bzw. eines ihrer Organe in Ausübung dieser Funktion wettbewerbsrechtliche Vorschriften wiederholt verletzt hat.
-(11) Die „via donau – Österreichische Wasserstraßen-Gesellschaft m. b. H.“ (§ 4 Abs. 1 Wasserstraßengesetz, BGBl. I Nr. 177/2004) hat auf Grundlage von im privaten Rechtsverhältnis von Prüfungsorganisationen gemäß Abs. 1 ausgestellten Befähigungsausweisen, welche den Vermerk gemäß Abs. 5 enthalten, bei gleichzeitiger Vorlage eines Nachweises über die Ausbildung für die Leistung Erster Hilfe Internationale Zertifikate gemäß Abs. 1 auszustellen. Diese gelten als amtlich anerkannte Befähigungsausweise zur selbstständigen Führung von Jachten auf See.
+(11) Die „via donau – Österreichische Wasserstraßen-Gesellschaft m. b. H.“ (§ 4 Abs. 1 Wasserstraßengesetz, BGBl. I Nr. 177/2004) hat auf Grundlage von im privaten Rechtsverhältnis von Prüfungsorganisationen gemäß Abs. 1 ausgestellten Befähigungsausweisen, welche den Vermerk gemäß Abs. 5 enthalten, bei gleichzeitiger Vorlage eines Nachweises über die Ausbildung für die Leistung Erster Hilfe österreichischen Staatsbürgerinnen und Staatsbürgern sowie anderen Personen mit Hauptwohnsitz im Inland Internationale Zertifikate gemäß Abs. 1 auszustellen. Diese gelten als amtlich anerkannte Befähigungsausweise zur selbstständigen Führung von Jachten auf See. Die via donau – Österreichische Wasserstraßen-Gesellschaft m. b. H. hat zum Zwecke der Ausstellung von Duplikaten nach Verlust von Internationalen Zertifikaten die deren Ausstellung zu Grunde liegenden Dokumente 90 Jahre gesichert in analoger oder digitalisierter Form aufzubewahren. Im Falle des Verlustes oder Diebstahls sind Duplikate nur bei Vorlage einer durch die Berechtigte bzw. den Berechtigten eines Internationalen Zertifikats bei einer Polizeidienststelle eingebrachten Verlust- bzw. Diebstahlsanzeige auszufolgen.
 (12) Der Nachweis über die Ausbildung für die Leistung Erster Hilfe gilt durch ein Kapitänspatent, das Schiffsführerpatent – 20 m oder das Schiffsführerpatent – 20 m – Seen und Flüsse gemäß 7. Teil des Schifffahrtsgesetzes – SchFG, BGBl. I Nr. 62/1997 in der jeweils geltenden Fassung, eine inländische, zu Recht bestehende Lenkberechtigung für Kraftfahrzeuge der Klasse D gemäß § 2 des Führerscheingesetzes – FSG, BGBl. I Nr. 120/1997 in der jeweils geltenden Fassung, eine gemäß § 1 Abs. 4 FSG gleichgestellte Lenkberechtigung oder durch eine entsprechende Bescheinigung einer der gemäß § 3 Abs. 3 FSG benannten Institutionen, bei der die Ausbildung vorgenommen wurde, als erbracht.
 (13) Als Ersatz für die mit der Ausstellung Internationaler Zertifikate ursächlich im Zusammenhang stehenden Kosten haben Bewerberinnen und Bewerber vor Ausfolgung eines Internationalen Zertifikats einen pauschalierten Geldbetrag an die „via donau – Österreichische Wasserstraßen-Gesellschaft m. b. H.“ zu entrichten, welcher die Umsatzsteuer und die mit dem Antrag zur Ausstellung des Internationalen Zertifikats anfallenden Gebühren und Verwaltungsabgaben beinhaltet. Der Pauschalbetrag ist von der „via donau – Österreichische Wasserstraßen-Gesellschaft m. b. H.“ nach ihrem Aufwand unter Berücksichtigung steuer-, gebühren- und abgabenrechtlicher Vorschriften zu bemessen und von der Bundesministerin bzw. dem Bundesminister für Verkehr, Innovation und Verkehr zu genehmigen.
 (14) Die Bundesministerin bzw. der Bundesminister für Verkehr, Innovation und Technologie hat Internationale Zertifikate zu entziehen, wenn die geistige und körperliche Eignung gemäß Abs. 3 Z 3 nicht bzw. nicht mehr gegeben ist.
@@ -325,7 +326,7 @@ zu erlassen.
 § 53. Wer, wenn auch nur fahrlässig, ein Seeschiff einer von der zuständigen österreichischen Behörde verfügten Beschlagnahme, Versteigerung oder Enteignung entzieht oder die Verwendung eines Seeschiffes für die Versorgung des Landes in Krisenzeiten vereitelt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40138812","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
+<!-- {"label":"§ 54","id":"NOR40208826","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **IX. ABSCHNITT**
 **Verwaltungsstrafen**
@@ -349,7 +350,7 @@ zu erlassen.
 (3) Verwaltungsübertretungen gemäß Abs. 1 sind von der Behörde nicht zu ahnden, wenn sie den Tatbestand einer in die Zuständigkeit der Gerichte fallenden Handlung bilden.
 (4) Wurde gegen ein Besatzungsmitglied eines österreichischen Seeschiffes ein Verwaltungsstrafverfahren wegen einer Verwaltungsübertretung gemäß Abs. 1 eingeleitet, so gilt der Eigentümer als Vertreter im Sinne des § 10 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51/1991, und als Zustellungsbevollmächtigter im Sinne des § 9 des Zustellgesetzes – ZustG, BGBl. Nr. 200/1982. Dies gilt nicht, soweit sich das Besatzungsmitglied im Einzelfall durch eine andere Person mit Wohnsitz im Inland vertreten lässt oder einer solchen Person eine Zustellungsvollmacht erteilt hat.
 (5) Die Durchführung eines Verwaltungsstrafverfahrens gemäß Abs. 1 steht der Erlassung und Vollstreckung eines Bescheides, mit dem der Auftrag erteilt wird, einen den Vorschriften dieses Bundesgesetzes zuwiderlaufenden Zustand zu beseitigen, nicht entgegen.
-(6) Die wegen Verwaltungsübertretungen nach diesem Bundesgesetz eingehobenen Strafgelder fließen dem Bund zu und sind zur Fürsorge für Seeleute zu verwenden.
+(Anm.: Abs. 6 aufgehoben durch Art. 2 Z 10, BGBl. I Nr. 82/2018)
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40151219","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
@@ -359,7 +360,7 @@ zu erlassen.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 96/2013)
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40138813","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
+<!-- {"label":"§ 56","id":"NOR40208827","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **X. ABSCHNITT**
 **Übergangsbestimmungen**
@@ -373,6 +374,7 @@ zu erlassen.
 - 1. die Befähigungsausweise unter den für eine Feststellung gemäß § 15 Abs. 1 erforderlichen Voraussetzungen ausgestellt wurden und
 - 2. die Feststellung gemäß § 15 Abs. 1 spätestens sechs Monate nach Inkrafttreten des Bundesgesetzes, mit dem das Seeschiffahrtsgesetz und das Bundesgesetz zur Erfüllung des Internationalen Schiffsvermessungs-Übereinkommens von 1969 geändert werden, BGBl. I Nr. 46/2012, beantragt wird.
 Die Bestimmung gemäß Z 1 gilt als erfüllt, wenn der Nachweis der Voraussetzung gemäß § 15 Abs. 2 Z 4 nicht als bei Einbringung des Antrags gemäß § 15 Abs. 1 inhaltlich wesentlich mangelhaft zu beurteilen ist.
+(8) § 15 Abs. 2a ist auf die zum Zeitpunkt seines Inkrafttretens gemäß § 15 Abs. 1 geltenden Feststellungen nicht auzuwenden.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12148887","since":"1981-04-15"} -->
@@ -445,7 +447,7 @@ Die Bestimmung gemäß Z 1 gilt als erfüllt, wenn der Nachweis der Voraussetzun
 (2) § 3 Abs. 4, § 4 Abs. 1, § 7 Abs. 1 letzter Satz, § 8 Abs. 1 Z 1 lit. b, c und e, § 8 Abs. 2 Z 1 und Z 6 bis 9, § 8 Abs. 5 und 6, § 10 Abs. 1 Z 5, § 10 Abs. 2 Z 3, 5, 7 und 8, § 10 Abs. 3 bis 5, § 11 Abs. 1, §§ 16 und 17 samt Überschriften, §§ 19 bis 21 samt Überschriften, § 23 samt Überschrift, §§ 25 bis 33 samt Überschriften, § 34 Z 3 bis 5, §§ 35 bis 44 samt Überschriften, § 54 Abs. 2 Z 8 bis 13, 16 bis 25 und 27 bis 30 sowie § 60 Abs. 1 Z 1 und 5 treten mit Ablauf des Tages der Kundmachung des Bundesgesetzes, mit dem das Seeschiffahrtsgesetz und das Bundesgesetz zur Erfüllung des Internationalen Schiffsvermessungs-Übereinkommens von 1969 geändert werden, BGBl. I Nr. 46/2012, außer Kraft.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40203758","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 59","id":"NOR40208828","since":"2018-12-01","amended_by":"BGBl. I Nr. 82/2018"} -->
 
 **XIII. ABSCHNITT**
 **Inkrafttreten**
@@ -456,6 +458,7 @@ Die Bestimmung gemäß Z 1 gilt als erfüllt, wenn der Nachweis der Voraussetzun
 (5) § 55 in der Fassung BGBl. I Nr. 96/2013 tritt mit 1. Jänner 2014 in Kraft.
 (6) § 11 Abs. 4 und § 33 in der Fassung BGBl. I Nr. 180/2013 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (7) § 15 Abs. 6 und 10 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
+(8) § 2 Z 2 und 5, § 7 Abs. 3, § 8 Abs. 3, § 10 Abs. 8, § 15 Abs. 1, 2a, 5 und 11 sowie § 56 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2018 treten mit Ablauf des Tages der Kundmachung in Kraft; zugleich tritt § 54 Abs. 6 außer Kraft.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40138816","since":"2012-05-17","amended_by":"BGBl. I Nr. 46/2012"} -->
