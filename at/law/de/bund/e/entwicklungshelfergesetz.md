@@ -69,13 +69,13 @@ Fassung vorgegebenen Höchstgrenzen vereinbart werden.
 (4) Kommt die Entwicklungshilfeorganisation der Verpflichtung zum Abschluss einer Versicherung gemäß Abs. 1 und 2 bzw. gegebenenfalls auch der Verpflichtung zum Abschluss einer Versicherung gemäß Abs. 3 nicht nach, so ist sie verpflichtet, unbeschadet sonstiger Ersatzansprüche die durch die Versicherung im Normalfall abgedeckten Risken für die Fachkraft einschließlich deren allfällig mitreisenden Ehegatten, Kindern und Stiefkindern sowie allfällig mitreisender eingetragener Partner zu tragen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40155245","since":"2013-08-09","amended_by":"BGBl. I Nr. 187/2013"} -->
+<!-- {"label":"§ 8","id":"NOR40209079","since":"2018-12-05","amended_by":"BGBl. I Nr. 83/2018"} -->
 
 § 8. (1) Die gemäß § 4 Z 5 zu erstattenden Reisekosten haben die Kosten aller Reisen zu umfassen, die die Fachkraft im Auftrag oder mit Zustimmung der Entwicklungshilfeorganisation unternimmt. Hält sich die Fachkraft schuldhaft nicht an die entsprechenden Anordnungen der Entwicklungshilfeorganisation, so entfällt der Ersatzanspruch.
 (2) Weiters haben die Reisekosten die Kosten der Reise für den Ehegatten, die Kinder und die Stiefkinder der Fachkraft sowie für den eingetragenen Partner vom Wohnsitz zum Einsatzort und zurück zu umfassen, falls der Ehegatte oder der eingetragene Partner und die Kinder nicht selbst einen Einsatzvertrag als Fachkraft oder ein anderes bezahltes Arbeitsverhältnis im Einsatzland mit einem Einkommen, das monatlich die doppelte Höhe des in § 5 Abs. 2 Z 2 ASVG, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung genannten Betrags übersteigt, eingehen. Reisekosten für Ehegatten, eingetragene Partner, Kinder und Stiefkinder, die im Heimatland der Fachkraft bleiben und nur vorübergehend mit der Fachkraft zusammenleben, sind nicht zu erstatten.
 (3) Der Anspruch der Fachkraft auf Ersatz der Kosten gemäß Abs. 1 und 2 besteht auch dann, wenn das Beschäftigungsverhältnis aus Verschulden der Fachkraft vorzeitig aufgelöst wurde.
 (4) Die Reisekosten für den Ehegatten, die Kinder und die Stiefkinder der Fachkraft sowie für den eingetragenen Partner sind nur dann zu ersetzen, wenn der Einsatz mindestens ein Jahr dauert bzw. im Falle der Verehelichung bzw. der Begründung einer eingetragenen Partnerschaft während des Einsatzes dieser Einsatz nach der Eheschließung bzw. der Begründung einer eingetragenen Partnerschaft noch mindestens ein halbes Jahr andauert.
-(5) Die Reisekosten und die Nebenkosten zu den Reisekosten für die Kinder sind nur dann zu ersetzen, wenn die Kinder mit der Fachkraft im gemeinsamen Haushalt leben und soweit für die Kinder außerdem Anspruch auf Familienbeihilfe besteht. Vom Erfordernis des gemeinsamen Haushaltes kann abgesehen werden, wenn dieser aus Gründen einer Ausbildung im Einsatzland nicht besteht.
+(5) Die Reisekosten und die Nebenkosten zu den Reisekosten für die Kinder sind nur dann zu ersetzen, wenn die Kinder mit der Fachkraft im gemeinsamen Haushalt leben und soweit die Kinder das 24. Lebensjahr noch nicht vollendet haben. Vom Erfordernis des gemeinsamen Haushaltes kann abgesehen werden, wenn dieser aus Gründen einer Ausbildung im Einsatzland nicht besteht.
 (6) Die Nebenkosten zu den Reisekosten, die der Fachkraft, ihrem Ehegatten, ihren Kindern und Stiefkindern sowie ihrem eingetragenen Partner erwachsen, wie insbesondere die Kosten für die notwendigen Sichtvermerke sowie für die notwendigen und empfohlenen medizinischen Untersuchungen und Impfungen, sind der Fachkraft zu erstatten.
 
 ## § 9
@@ -123,10 +123,11 @@ Fassung vorgegebenen Höchstgrenzen vereinbart werden.
 § 16. Dieses Bundesgesetz ist mit Ausnahme der §§ 4, 5, 7 und 8 auch auf Dienstverträge anzuwenden, die vor dem Inkrafttreten dieses Bundesgesetzes abgeschlossen wurden.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40155249","since":"2013-08-09","amended_by":"BGBl. I Nr. 187/2013"} -->
+<!-- {"label":"§ 16a","id":"NOR40209081","since":"2018-12-05","amended_by":"BGBl. I Nr. 83/2018"} -->
 
 § 16a. (1) § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit 1. Juli 1997 in Kraft.
 (2) § 2, § 6a, § 7 Abs. 1 und 2, § 8 Abs. 2 und 5, § 9 Abs. 1 und die §§ 13, 14, 16a und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 187/2013 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
+(3) § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2018 tritt mit 1. Jänner 2019 in Kraft.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40155250","since":"2013-08-09","amended_by":"BGBl. I Nr. 187/2013"} -->
