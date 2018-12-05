@@ -168,6 +168,13 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (7) Die Abs. 4 bis 6 gelten sinngemäß für Vollwaisen, die gemäß § 6 Anspruch auf Familienbeihilfe haben.
 (8) Für jedes Kind, das in einem Kalenderjahr das 6. Lebensjahr bereits vollendet hat oder vollendet und das 16. Lebensjahr noch nicht vollendet hat, erhöht sich die Familienbeihilfe für den September dieses Kalenderjahres um 100 €.
 
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40209074","since":"2018-12-05"} -->
+
+§ 8a. (1) Die Beträge an Familienbeihilfe (§ 8) für Kinder, die sich ständig in einem anderen Mit-gliedstaat der EU oder Hoheitsgebiet einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz aufhalten, sind auf Basis der vom Statistischen Amt der Europäischen Union veröffentlichten vergleichenden Preisniveaus für jeden einzelnen Mitgliedstaat der EU, jede Vertragspartei des Europäischen Wirtschaftsraumes und die Schweiz im Verhältnis zu Österreich zu bestimmen.
+(2) Die Beträge an Familienbeihilfe nach Abs. 1 gelten erstmals ab 1. Jänner 2019 auf Basis der zum Stichtag 1. Juni 2018 zuletzt veröffentlichten Werte nach Abs. 1. Die Beträge sind in der Folge jedes zweite Jahr auf Basis der zum Stichtag 1. Juni des Vorjahres zuletzt veröffentlichten Werte anzupassen.
+(3) Die Bundesministerin für Frauen, Familien und Jugend oder der Bundesminister für Frauen, Familien und Jugend hat gemeinsam mit der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen die Berechnungsgrundlagen und die Beträge nach Abs. 1 und 2 sowie die Beträge nach § 33 Abs. 3 Z 2 EStG 1988 mit Verordnung kundzumachen.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40124755","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
@@ -721,13 +728,14 @@ gewährleisten, auf Ansuchen fördern.
 (2) Die erstmalig anfallenden notwendigen Kosten der Hard- und Software für die Einbindung der Schüler- und Lehrlingsfreifahrten in die Verkehrsverbünde sind je zur Hälfte aus Mitteln des Ausgleichsfonds für Familienbeihilfen und aus Mitteln des Bundesministeriums für Verkehr, Innovation und Technologie zu ersetzen. Der Ersatz hat gegen Rechnungslegung innerhalb eines halben Jahres im Nachhinein zu erfolgen.
 
 ## § 39g
-<!-- {"label":"§ 39g","id":"NOR40182458","since":"2016-07-09","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 39g","id":"NOR40209072","since":"2018-12-05","amended_by":"BGBl. I Nr. 83/2018"} -->
 
 § 39g. (1) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesminister für Finanzen) in den Jahren 2009 und 2010 jeweils bis zum 1. Juli ein Pauschalbetrag von 20 Millionen € sowie ab dem Jahr 2011 jeweils bis zum 1. Juli ein Pauschalbetrag von 10 Millionen € jährlich zu zahlen, der für den Verwaltungsaufwand bei Vollziehung dieses Bundesgesetzes durch die Finanzverwaltung zu verwenden ist.
 (2) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesministerium für Finanzen) bis zum 1. September 2013 einmalig ein Pauschalbetrag von 300 000 € für die technische Umsetzung der Direktauszahlung nach § 14 zu zahlen.
 (3) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesministerium für Finanzen) bis zum 1. Dezember 2014 ein Pauschalbetrag von 250 000 € und ab dem Jahr 2015 jeweils bis zum 1. Juli ein Pauschalbetrag von einer Million € für die zusätzlichen Kosten, die durch die monatliche Auszahlung der Familienbeihilfe gemäß § 11 Abs. 1 entstehen, zu zahlen.
 (4) Die Kosten für die technische Umsetzung der automationsunterstützten Auszahlung der Familienbeihilfe nach § 10a werden aus Mitteln des Ausgleichsfonds für Familienbeihilfen als einmaliger Pauschalbetrag in Höhe von 784.540 € getragen. Die Auszahlung dieses Pauschalbetrages hat direkt an den vom Bundesministerium für Finanzen beauftragten IT-Dienstleister, nach Prüfung der Rechnung des IT-Dienstleisters durch das Bundesministerium für Finanzen, zu erfolgen.
 (5) Für die technische Umsetzung des neuen automationsunterstützten Familienbeihilfenverfahrens FABIAN werden die tatsächlichen Kosten bis maximal 13 Millionen € aus Mitteln des Ausgleichsfonds für Familienbeihilfen getragen. Die Auszahlung hat direkt an den vom Bundesministerium für Finanzen beauftragten IT-Dienstleister, nach Prüfung der Rechnungen des IT-Dienstleisters durch das Bundesministerium für Finanzen, zu erfolgen.
+(6) Für die technische Umsetzung der Anpassung der Beträge an Familienbeihilfe nach § 8a Abs. 1 bis 3 ist dem Bund (Bundesminister für Finanzen) einmalig ein Pauschalbetrag von 125 000 Euro aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu zahlen.
 
 ## § 39i
 <!-- {"label":"§ 39i","id":"NOR40073547","since":"2006-01-01","amended_by":"BGBl. I Nr. 3/2006"} -->
@@ -1122,11 +1130,13 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 52. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40124773","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 53","id":"NOR40209073","since":"2018-12-05","amended_by":"BGBl. I Nr. 83/2018"} -->
 
 § 53. (1) Staatsbürger von Vertragsparteien des Übereinkommens über den Europäischen Wirtschaftsraum (EWR) sind, soweit es sich aus dem genannten Übereinkommen ergibt, in diesem Bundesgesetz österreichischen Staatsbürgern gleichgestellt. Hiebei ist der ständige Aufenthalt eines Kindes in einem Staat des Europäischen Wirtschaftsraums nach Maßgabe der gemeinschaftsrechtlichen Bestimmungen dem ständigen Aufenthalt eines Kindes in Österreich gleichzuhalten.
 (2) Die Gleichstellung im Sinne des Abs. 1 gilt auch im Bereich der Amtssitzabkommen sowie Privilegienabkommen, soweit diese für Angestellte internationaler Einrichtungen und haushaltszugehörige Familienmitglieder nicht österreichischer Staatsbürgerschaft einen Leistungsausschluss aus dem Familienlastenausgleich vorsehen.
 (3) § 41 ist im Rahmen der Koordinierung der sozialen Sicherheit im Europäischen Wirtschaftsraum mit der Maßgabe anzuwenden, dass ein Dienstnehmer im Bundesgebiet als beschäftigt gilt, wenn er den österreichischen Rechtsvorschriften über soziale Sicherheit unterliegt.
+(4) Abs. 1 zweiter Satz findet in Bezug auf § 8a Abs. 1 bis 3 keine Anwendung.
+(5) § 26 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, findet in Bezug auf Leistungen nach diesem Bundesgesetz bis 31. Dezember 2018 Anwendung. Ab 1. Jänner 2019 ist für Leistungen nach diesem Bundesgesetz § 26 Abs. 3 BAO nur für Personen mit Dienstort im Ausland, die im Auftrag einer Gebietskörperschaft tätig werden, sowie für deren Ehegatten und Kinder anwendbar.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40013690","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -1134,7 +1144,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40209540","since":"2018-11-27","amended_by":"BGBl. I Nr. 77/2018"} -->
+<!-- {"label":"§ 55","id":"NOR40209845","since":"2018-12-05","amended_by":"BGBl. I Nr. 83/2018"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1205,7 +1215,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (35) § 13 erster Satz in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, tritt mit 1. Jänner 2018 in Kraft.
 (36) §§ 2 Abs. 1 lit. d und e sowie 6 Abs. 2 lit. b und c in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2017 treten mit 1. Jänner 2018 in Kraft.
 (37) Die Überschrift zu Abschnitt IIIa sowie § 46a Abs. 1 und 2 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
-(Anm.: Abs. 38 wurde nicht vergeben)
+(38) §§ 8a, 39g Abs. 6 und 53 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2018 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 (39) § 6 Abs. 2 lit. d, Abs. 5 und Abs. 6 in der Fassung des BGBl. I Nr. 77/2018 tritt mit 1. Jänner 2016 in Kraft.
 
 ## Art. 2
