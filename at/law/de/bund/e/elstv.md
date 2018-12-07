@@ -43,13 +43,13 @@ für Kalenderjahre zu erstellen und zu veröffentlichen. Die Erstellung der Stat
 § 4. Statistische Einheiten sind Privathaushalte und deren Mitglieder.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40121480","since":"2010-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40209953","since":"2018-12-07","amended_by":"BGBl. II Nr. 313/2018"} -->
 
 **Erhebungsmerkmale**
 § 5. Es sind von den Mitgliedern der Privathaushalte folgende Merkmale zu erheben:
 - 1. die gemäß den Durchführungsverordnungen der Kommisssion zu Art. 15 Abs. 2 lit. a der Verordnung (EG) Nr. 1177/2003 verpflichtend zu erhebenden Merkmale;
 - 2. die gemäß den Durchführungsverordnungen der Kommisssion zu Art. 15 Abs. 2 lit. f der Verordnung (EG) Nr. 1177/2003 im jeweiligen Kalenderjahr verpflichtend zu erhebenden Merkmale;
-- 3. Dienstgebernummer, persönliche Zufriedenheit, die finanziellen Möglichkeiten, die Leistbarkeit von Konsumgütern, die Teilhabemöglichkeiten von im Haushalt lebenden Kindern sowie Kinderbetreuungskosten, Art, Stundenausmaß und Kostentragung für Aus- und Weiterbildung im Jahr vor der Erhebung, Kursteilnahmen im Jahr vor der Erhebung, Jahr der Zuwanderung, ehemalige Staatsbürgerschaft, Geburtsland der Eltern.
+- 3. Art der Heizung, Dienstgebernummer, persönliche Zufriedenheit, aktuelles Haushaltseinkommen, Entwicklung des Haushaltseinkommens in der Vergangenheit, zukünftige Entwicklung des Haushaltseinkommens, die finanziellen Möglichkeiten, die Leistbarkeit von Konsumgütern, die Teilhabemöglichkeiten von im Haushalt lebenden Kindern sowie Kinderbetreuungskosten, Besuch von Kindergarten oder Vorschule und Schulform bei Abschluss der Unterstufe von im Haushalt lebenden Kindern, Art, Stundenausmaß und Kostentragung für Aus- und Weiterbildung sowie Kursteilnahmen in den letzten zwölf Monaten, ehemalige Staatsbürgerschaft, Geburtsland der Eltern.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40121481","since":"2010-09-01"} -->
@@ -102,11 +102,11 @@ durch Beschaffung von Verwaltungsdaten der Meldebehörden im Wege des zentralen 
 § 7. Die Bundesanstalt hat für die jährliche Erhebung der Merkmale gemäß § 6 Abs. 2 eine Stichprobe von Haushalten entsprechend Art. 8 und 9 der Verordnung (EG) Nr. 1177/2003 festzulegen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40121483","since":"2010-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR40209954","since":"2018-12-07","amended_by":"BGBl. II Nr. 313/2018"} -->
 
 **Durchführung der Erhebung**
 § 8. (1) Für die Durchführung der Erhebung gemäß § 6 Abs. 1 gilt § 6 Abs. 1 bis 3, 7 und Abs. 8 Z 1 bis 3 des Registerzählungsgesetzes sinngemäß.
-(2) Für die Befragung im Rahmen der Stichprobe (§ 6 Abs. 2) hat die Bundesanstalt entsprechend § 6 die Haushalte aus den gemäß § 16b Abs. 7 des Meldegesetzes 1991 für die Wanderungsstatistik erhaltenen Meldedaten auszuwählen und die verschlüsselten bPK-ZP der Angehörigen der ausgewählten Haushalte dem Zentralen Melderegister in elektronischer Form zu übermitteln, das zum jeweiligen verschlüsselten bPK-ZP verknüpft mit dem zugehörigen verschlüsselten bPK-AS Namen, Geburtsdatum, Geschlecht und Adresse des Hauptwohnsitzes der betreffenden Person der Bundesanstalt in elektronischer Form bekannt zu geben hat. Die für die Durchführung der Befragung benötigten Daten der betreffenden Personen (Name, Geburtsdatum, Geschlecht und Adresse des Hauptwohnsitzes) sind, sobald die Erhebung der Querschnittdaten abgeschlossen ist, getrennt von den Quer- und Längsschnittdaten aufzubewahren und unmittelbar nach Erstellung der Längsschnittdaten zu löschen.
+(2) Für die Befragung im Rahmen der Stichprobe (§ 6 Abs. 2) hat die Bundesanstalt entsprechend § 6 die Haushalte aus den gemäß § 16b Abs. 1 des Meldegesetzes 1991 für die Wanderungsstatistik erhaltenen Meldedaten auszuwählen und die verschlüsselten bPK-ZP der Angehörigen der ausgewählten Haushalte dem Zentralen Melderegister in elektronischer Form zu übermitteln, das zum jeweiligen verschlüsselten bPK-ZP verknüpft mit dem zugehörigen verschlüsselten bPK-AS Namen, Geburtsdatum, Geschlecht und Adresse des Hauptwohnsitzes der betreffenden Person der Bundesanstalt in elektronischer Form bekannt zu geben hat. Die für die Durchführung der Befragung benötigten Daten der betreffenden Personen (Name, Geburtsdatum, Geschlecht und Adresse des Hauptwohnsitzes) sind, sobald die Erhebung der Querschnittdaten abgeschlossen ist, getrennt von den Quer- und Längsschnittdaten aufzubewahren und unmittelbar nach Erstellung der Längsschnittdaten zu löschen.
 (3) Die Befragung der statistischen Einheiten unterliegt nicht der Auskunftspflicht, sondern erfolgt durch freiwillige Auskunftserteilung. Eine Befragung von Haushaltsmitgliedern, die jünger als 16 Jahre sind, darf nur erfolgen, wenn die in § 5 Z 1 und 2 genannten Durchführungsverordnungen dies verpflichtend vorsehen.
 (4) Die Befragungen sind entweder durch persönliche Vorsprache von Interviewern (Face-to-Face-Interviews) oder im Wege telefonischer Interviews oder schriftlich durchzuführen. Die Auswahl aus diesen Erhebungsmethoden ist von der Bundesanstalt nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit, Zweckmäßigkeit und den Qualitätsanforderungen der Verordnung (EG) Nr. 1177/2003 zu treffen.
 
@@ -136,11 +136,11 @@ durch Beschaffung von Verwaltungsdaten der Meldebehörden im Wege des zentralen 
 § 12. Gemäß Art. 16 der Verordnung (EG) Nr. 1177/2003 hat die Bundesanstalt bis Ende des der Erhebung folgenden Jahres einen Qualitätsbericht als Zwischenbericht und bis Ende des der Erhebung zweitfolgenden Jahres einen Qualitätsbericht als Abschlussbericht der Europäischen Kommission vorzulegen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40154185","since":"2013-08-06","amended_by":"BGBl. II Nr. 230/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40209955","since":"2018-12-07","amended_by":"BGBl. II Nr. 313/2018"} -->
 
 **Kostenersatz**
-§ 13. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat der Bundesanstalt den mit den Erhebungen und der Erstellung der Statistiken nach dieser Verordnung verbundenen Aufwand gemäß § 32 des Bundesstatistikgesetzes 2000 abzugelten. Der pauschale Kostenersatz dafür beträgt ab dem Erhebungsjahr 2013 1.074.000 Euro. Der genannte Kostenersatz ist auf der Basis des von der Bundesanstalt ermittelten „Verbraucherpreisindex 2010“ (bzw. des allenfalls an dessen Stelle tretenden Index) wertgesichert, wobei die Indexzahl für den Monat September 2013 die Ausgangsbasis bildet. Diese Wertsicherungsklausel wird jedoch nur jeweils dann angewendet, wenn durch ihre Anwendung eine Erhöhung oder Verminderung des Kostenersatzes um mindestens 5 % eintritt. Der bei einer solchen Anwendung der Wertsicherungsklausel zugrundeliegende Indexwert gilt dann für die nächste Berechnung als Basiszahl. Die Bezahlung erfolgt in drei Teilraten. Die erste Rate ist im Jahr vor dem Erhebungsjahr bis 31. Dezember im Ausmaß von 10% des Gesamtbetrages zu leisten, die zweite Rate ist bis 31. Dezember des Erhebungsjahres im Ausmaß von 60% des Gesamtbetrages zu leisten, die dritte Rate ist bis 31. Dezember des auf das Erhebungsjahr folgenden Jahres im Ausmaß von 30% des Gesamtbetrages zu leisten.
-(2) Im Jahr 2018 sind die Kosten für die Durchführung der Statistiken nach dieser Verordnung einer Evaluierung zu unterziehen und bei Bedarf durch den Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen für die Erhebungsjahre ab 2018 neu festzulegen. Für die Evaluierung hat die Bundesanstalt die Unterlagen der internen Kostenrechnung gemäß § 32 Abs. 2 Bundesstatistikgesetz 2000 offen zu legen.
+§ 13. (1) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat der Bundesanstalt den mit den Erhebungen und der Erstellung der Statistiken nach dieser Verordnung verbundenen Aufwand gemäß § 32 des Bundesstatistikgesetzes 2000 abzugelten. Der pauschale Kostenersatz dafür beträgt ab dem Erhebungsjahr 2018 1.149.000 Euro. Der genannte Kostenersatz ist auf der Basis des von der Bundesanstalt ermittelten „Verbraucherpreisindex 2015“ (bzw. des allenfalls an dessen Stelle tretenden Index) wertgesichert, wobei die Indexzahl des Monats in dem diese Verordnung in Kraft tritt die Ausgangsbasis bildet. Diese Wertsicherungsklausel wird jedoch nur jeweils dann angewendet, wenn durch ihre Anwendung eine Erhöhung oder Verminderung des Kostenersatzes um mindestens 5 % eintritt. Der bei einer solchen Anwendung der Wertsicherungsklausel zugrundeliegende Indexwert gilt dann für die nächste Berechnung als Basiszahl. Die Bezahlung erfolgt in drei Teilraten. Die erste Rate ist im Jahr vor dem Erhebungsjahr bis 31. Dezember im Ausmaß von 10% des Gesamtbetrages zu leisten, die zweite Rate ist bis 31. Dezember des Erhebungsjahres im Ausmaß von 60% des Gesamtbetrages zu leisten, die dritte Rate ist bis 31. Dezember des auf das Erhebungsjahr folgenden Jahres im Ausmaß von 30% des Gesamtbetrages zu leisten.
+(2) Im Jahr 2023 sind die Kosten für die Durchführung der Statistiken nach dieser Verordnung einer Evaluierung zu unterziehen und bei Bedarf durch die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen für die Erhebungsjahre ab 2023 neu festzulegen. Für die Evaluierung hat die Bundesanstalt die Unterlagen der internen Kostenrechnung gemäß § 32 Abs. 2 Bundesstatistikgesetz 2000 offen zu legen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40121489","since":"2010-09-01"} -->
@@ -149,22 +149,22 @@ durch Beschaffung von Verwaltungsdaten der Meldebehörden im Wege des zentralen 
 § 14. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40121490","since":"2010-09-01"} -->
+<!-- {"label":"§ 15","id":"NOR40209956","since":"2018-12-07","amended_by":"BGBl. II Nr. 313/2018"} -->
 
 **Verweisungen**
 § 15. Soweit in dieser Verordnung auf andere Rechtsvorschriften verwiesen wird, sind diese in der folgenden Fassung anzuwenden:
-- 1. Verordnung (EG) Nr. 1177/2003 für die Gemeinschaftsstatistik über Einkommen und Lebensbedingungen (EU-SILC), ABl. Nr. L 165 vom 3.7.2003 S. 1, in der jeweils geltenden Fassung;
-- 2. Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2010;
-- 3. Arbeitsmarktservicegesetz, BGBl. Nr. 313/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009;
-- 4. Bildungsdokumentationsgesetz, BGBl. I Nr. 12/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2008;
-- 5. Bundesgesetz über das Gebäude- und Wohnungsregister (GWR-Gesetz), BGBl. I Nr. 9/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2009;
-- 6. Bundesgesetz über Regelungen zur Erleichterung des elektronischen Verkehrs mit öffentlichen Stellen (EGovernment-Gesetz - E-GovG), BGBl. I Nr. 10/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2009;
-- 7. Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2009;
-- 8. EGovernment-Bereichsabgrenzungsverordnung (E-Gov-BerAbgrV), BGBl. II Nr. 289/2004;
-- 9. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2009;
-- 10. Kinderbetreuungsgeldgesetz, BGBl. I Nr. 103/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009;
-- 11. Meldegesetz 1991, BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2006;
+- 1. Verordnung (EG) Nr. 1177/2003 für die Gemeinschaftsstatistik über Einkommen und Lebensbedingungen (EU-SILC), ABl. Nr. L 165 vom 3.7.2003 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1;
+- 2. Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2010 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018;
+- 3. Arbeitsmarktservicegesetz, BGBl. Nr. 313/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2009 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018;
+- 4. Bildungsdokumentationsgesetz, BGBl. I Nr. 12/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2008 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018;
+- 5. Bundesgesetz über das Gebäude- und Wohnungsregister (GWR-Gesetz), BGBl. I Nr. 9/2004, in der Fassung des Bundesgesetzes zuletzt geändert durch BGBl. I Nr. 1/2013;
+- 6. Bundesgesetz über Regelungen zur Erleichterung des elektronischen Verkehrs mit öffentlichen Stellen (EGovernment-Gesetz – E-GovG), BGBl. I Nr. 10/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018;
+- 7. Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018;
+- 8. EGovernment-Bereichsabgrenzungsverordnung (E-Gov-BerAbgrV), BGBl. II Nr. 289/2004 in der Fassung der Verordnung BGBl. II Nr. 213/2013;
+- 9. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018;
+- 10. Kinderbetreuungsgeldgesetz, BGBl. I Nr. 103/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018;
+- 11. Meldegesetz 1991, BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2006 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018;
 - 12. Registerzählungsgesetz, BGBl. I Nr. 33/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2009;
-- 13. Schülerbeihilfengesetz 1983, BGBl. Nr. 455, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2007;
-- 14. Steuerstatistik-Verordnung, BGBl. II Nr. 229/2003
-- 15. Studienförderungsgesetz 1992, BGBl. Nr. 305, in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2008;
+- 13. Schülerbeihilfengesetz 1983, BGBl. Nr. 455, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2007 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018;
+- 14. Steuerstatistik-Verordnung, BGBl. II Nr. 229/2003 in der Fassung der Verordnung BGBl. II Nr. 252/2011;
+- 15. Studienförderungsgesetz 1992, BGBl. Nr. 305, in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2018.
