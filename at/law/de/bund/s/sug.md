@@ -210,11 +210,3 @@ Gleiches gilt in den Fällen der Z 1 auch wenn die Personen am 31. März 1996 ni
 (24) § 5 Abs. 4, § 7 Abs. 3 sowie § 18 Abs. 1, 3 und 4 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (25) § 1 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, tritt mit 1. Jänner 2011 in Kraft und gilt ausnahmslos für Ansprüche auf Sonderunterstützung, die erstmals für Zeitraume nach Ablauf des 31. Dezember 2010 zuerkannt werden.
 (26) § 7 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 tritt rückwirkend mit 1. Jänner 2013 in Kraft und mit dem durch Verordnung des Bundesministers für Gesundheit gemäß § 675 Abs. 3 ASVG festgestellten Zeitpunkt außer Kraft.
-
-## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12096613","since":"1974-01-01"} -->
-
-**Artikel VI**
-**Vollziehung**
-(1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Verwaltung betraut.
-(2) Mit der Wahrung der sich aus Artikel II ergebenden Rechte des Bundes als Träger von Privatrechten ist der Bundesminister für soziale Verwaltung betraut.
