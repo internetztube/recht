@@ -120,7 +120,7 @@ language_status: "official"
 (2) Alle gehaltenen Vögel der Ordnung Eulen (Strigiformes) und Greifvögel (Falconiformes) sind mittels Beinring oder Transponder identifizierbar zu kennzeichnen. Ebenfalls so zu kennzeichnen sind jene nicht domestizierten Vögel der Ordnung Papageien (Psittaciformes), welche im Anhang A der Verordnung (EG) Nr. 338/97 des Rates genannt sind. Anlässlich der Anzeige gemäß Abs. 1 ist der Behörde die Kennzeichnung zur Identifizierung mitzuteilen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40061194","since":"2005-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40210198","since":"2018-12-19","amended_by":"BGBl. II Nr. 341/2018"} -->
 
 **Verbot der Haltung bestimmter Wildtiere**
 § 9. Außerhalb von Zoos, die über eine Bewilligung gemäß § 26 Abs. 1 des Tierschutzgesetzes verfügen, sowie von wissenschaftlichen Einrichtungen, die ihre Wildtierhaltung gemäß § 25 Abs. 1 des Tierschutzgesetzes anzeigen, ist die Haltung folgender Wildtiere verboten:
@@ -135,7 +135,7 @@ language_status: "official"
 - 9. Großkatzen (Pantherini), alle Arten;
 - 10. Kleinkatzen (Felini), alle Arten mit Ausnahme der Wildkatze (Felis silvestris) und des Luchses (Lynx lynx);
 - 11. Gepard (Acinonyx jubatus);
-- 12. Großbären (Ursidae), alle Arten mit Ausnahme des Braunbären (Ursus arctos);
+- 12. Großbären (Ursidae), alle Arten;
 - 13. Katzenbär (Ailurus fulgens);
 - 14. Bambusbär (Ailuropoda melanoleuca);
 - 15. Robben (Pinnipedia), alle Arten;
@@ -155,12 +155,13 @@ language_status: "official"
 § 10. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40180424","since":"2016-03-25","amended_by":"BGBl. II Nr. 68/2016"} -->
+<!-- {"label":"§ 11","id":"NOR40210199","since":"2018-12-19","amended_by":"BGBl. II Nr. 341/2018"} -->
 
 **In-Kraft-Treten**
 § 11. (1) Diese Verordnung tritt am 1. Jänner 2005 jedoch nicht vor dem Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
 (2) Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 57/2012 tritt mit 1. März 2012 in Kraft.
 (3) § 2 Abs. 9 sowie die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 68/2016 treten mit 1. April 2016 in Kraft.
+(4) § 9 Z 12 sowie Punkt 3. der Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 341/2018 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40180425","since":"2016-03-25","amended_by":"BGBl. II Nr. 68/2016"} -->
@@ -170,7 +171,7 @@ language_status: "official"
 (2) Vom Tierhalter/Von der Tierhalterin bereits vor Inkrafttreten der Verordnung BGBl. II Nr. 68/2016 verwendete Boxen für den Transport und die Unterbringung von Schlittenhunden, die den Vorgaben von Anlage 1 Punkt 1.8. Abs. 2 lit. b) nicht entsprechen, dürfen bis zum 31. Dezember 2016 weiter verwendet werden. Vom Tierhalter/Von der Tierhalterin vor Inkrafttreten der Verordnung BGBl. II Nr. 68/2016 verwendete Haltungseinrichtungen für Tauben haben jedenfalls ab 1. Jänner 2017 Anlage 2 Punkt 3 der Verordnung BGBl. II Nr. 68/2016 zu entsprechen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40180426","since":"2016-04-01","amended_by":"BGBl. II Nr. 68/2016"} -->
+<!-- {"label":"Anl. 1","id":"NOR40210200","since":"2018-12-19","amended_by":"BGBl. II Nr. 341/2018"} -->
 
 **Anlage 1**
 **Mindestanforderungen an die Haltung von Säugetieren**
@@ -297,8 +298,7 @@ language_status: "official"
 (1) Die Tiere sind paarweise oder in Gruppen, jedoch nicht zusammen mit Kaninchen, zu halten.
 (2) Die Käfiggröße für 1 bis 2 Tiere muss mindestens 100 x 60 x 50 cm (Länge x Breite x Höhe), die Grundfläche für jedes weitere erwachsene Tier mindestens 2000 cm2 betragen.
 (3) Den Tieren sind eine Schlafhöhle und erhöhte Liegeflächen anzubieten.
-**3.7. Mindestanforderungen für die Haltung von Kaninchen (Oryctolagus):**
-siehe 1. Tierhaltungsverordnung
+(Anm.: Punkt 3.7. aufgehoben durch Z 2, BGBl. I Nr. 341/2018)
 **3.8. Mindestanforderungen für die Haltung von Ratten (Rattus):**
 (1) Die Tiere sind paarweise oder in Gruppen zu halten.
 (2) Die Käfiggröße muss pro Paar mindestens 80 x 40 x 50 cm (Länge x Breite x Höhe) betragen. Für jedes weitere adulte Tier sind 20% der Bodenfläche hinzuzurechnen
