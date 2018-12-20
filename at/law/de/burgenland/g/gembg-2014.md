@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Gemeindebedienstetengesetz 2014
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40019164","since":"2017-05-25","amended_by":"LGBl. Nr. 32/2017"} -->
+<!-- {"label":"§ 1","id":"LBG40020489","since":"2018-12-20","amended_by":"LGBl. Nr. 74/2018"} -->
 
 **I. HAUPTSTÜCK**
 **Allgemeine Bestimmungen**
@@ -21,12 +21,12 @@ language_status: "official"
 **Anwendungsbereich, Zuständigkeit, Begriffsbestimmung**
 **§ 1**
 **Anwendungsbereich**
-(1) Dieses Gesetz ist, soweit Abs. 2 und das Gemeindebediensteten-Überleitungsgesetz 2014 - GemBÜG 2014, LGBl. Nr. 44/2014, nicht anderes bestimmen, auf Personen anzuwenden, die in einem privatrechtlichen Dienstverhältnis zu einer Gemeinde, einem Gemeindeverband einer Verwaltungsgemeinschaft oder einer Stadt mit eigenem Statut stehen (Gemeindebedienstete).
+(1) Dieses Gesetz ist, soweit Abs. 2 und das Gemeindebediensteten-Überleitungsgesetz 2014 - GemBÜG 2014, LBGl. Nr. 44/2014 nicht anderes bestimmen, auf Personen anzuwenden, die in einem privatrechtlichen Dienstverhältnis zu einer Gemeinde, einem Gemeindeverband einer Verwaltungsgemeinschaft oder einer Stadt mit eigenem Statut stehen (Gemeindebedienstete).
 (2) Dieses Gesetz ist, unbeschadet der Bestimmung des Abs. 3, nicht anzuwenden
 - 1. auf Lehrlinge,
 - 2. auf die Magistratsdirektorin oder den Magistratsdirektor der Freistädte Eisenstadt und Rust.
 (3) Die in Abs. 1 angeführten Dienstgeberinnen und Dienstgeber dürfen kein öffentlich-rechtliches Dienstverhältnis begründen. Ein Bescheid, mit dem dennoch ein öffentlich-rechtliches Dienstverhältnis begründet wird, ist unwirksam. Dies gilt nicht für die Begründung eines öffentlich-rechtlichen Dienstverhältnisses mit den in Abs. 2 Z 2 angeführten Personen.
-(4) Folgende Bestimmungen dieses Gesetzes sind auf eingetragene Partnerinnen und Partner von Gemeindebediensteten nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009) zwingend anzuwenden: § 44 Abs. 1 Z 3, § 106 Abs. 4 Z 1 lit. c, § 113 Abs. 2 und § 130 Abs. 3 und 4.
+(4) (Anm.: entfallen mit LGBl. Nr. 74/2018)
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40016361","since":"2015-01-01"} -->
@@ -857,7 +857,7 @@ Sind diese Tage keine Arbeitstage, so ist die Sonderzahlung am vorhergehenden Ar
 (2) Die Vorrückung in die nächsthöhere Entlohnungsstufe erfolgt mit dem ersten Tag jenes Monats, der auf den Tag folgt, an dem die Gemeindebediensteten weitere vier Jahre ihres Besoldungsdienstalters vollenden (Vorrückungstermin). Ebenso werden Maßnahmen und Ansprüche, die sich aus der Vollendung eines bestimmten Besoldungsdienstalters ergeben, mit dem ersten Tag des auf die Vollendung folgenden Monats wirksam. Jede Änderung des Besoldungsdienstalters, ob durch tatsächlichen Zeitablauf oder durch rechtliche Anordnung, wird unmittelbar für die Einstufung und für die Verweildauer in der sich aus dem Besoldungsdienstalter ergebenden Entlohnungsstufe wirksam.
 
 ## § 67
-<!-- {"label":"§ 67","id":"LBG40019169","since":"2015-11-01","amended_by":"LGBl. Nr. 32/2017"} -->
+<!-- {"label":"§ 67","id":"LBG40020495","since":"2018-12-20","amended_by":"LGBl. Nr. 74/2018"} -->
 
 **§ 67**
 **Besoldungsdienstalter**
@@ -865,7 +865,7 @@ Sind diese Tage keine Arbeitstage, so ist die Sonderzahlung am vorhergehenden Ar
 (2) Als Vordienstzeiten auf das Besoldungsdienstalter anzurechnen sind die zurückgelegten Zeiten
 - 1. in einem Dienstverhältnis zu einer Gebietskörperschaft oder zu einem Gemeindeverband eines Mitgliedstaats des Europäischen Wirtschaftsraums, der Türkischen Republik oder der Schweizerischen Eidgenossenschaft;
 - 2. in einem Dienstverhältnis zu einer Einrichtung der Europäischen Union oder zu einer zwischenstaatlichen Einrichtung, der Österreich angehört;
-- 3. in denen die Gemeindebediensteten auf Grund des Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, Anspruch auf eine Beschädigtenrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90% hatte, sowie
+- 3. in denen die Gemeindebediensteten aufgrund des bis 20. Juni 2016 in Geltung gestandenen Heeresversorgungsgesetzes, BGBl. Nr. 27/1964, oder des Heeresentschädigungsgesetzes - HEG, BGBl. I Nr. 162/2015, Anspruch auf eine Beschädigten- oder Versehrtenrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 90% hatte, sowie
 - 4. der Leistung:
   - a) des Grundwehrdienstes nach § 20 Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001,
   - b) des Ausbildungsdienstes nach § 37 Abs. 1 WG 2001,
@@ -1509,7 +1509,7 @@ betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienstst
 (9) Im Fall der notwendigen Pflege ihres erkrankten Kindes (Wahl- oder Pflegekindes) haben auch jene Gemeindebediensteten Anspruch auf Pflegefreistellung nach Abs. 1 Z 1, Abs. 4 und 7, die nicht mit ihrem erkrankten Kind (Wahl- oder Pflegekind) im gemeinsamen Haushalt leben.
 
 ## § 114
-<!-- {"label":"§ 114","id":"LBG40019176","since":"2017-05-25","amended_by":"LGBl. Nr. 32/2017"} -->
+<!-- {"label":"§ 114","id":"LBG40020497","since":"2018-12-20","amended_by":"LGBl. Nr. 74/2018"} -->
 
 **§ 114**
 **Familienhospizfreistellung**
@@ -1520,7 +1520,7 @@ betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienstst
 zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwiegereltern, Schwiegerkindern und Wahl- und Pflegeeltern zu gewähren. Dienstplanerleichterungen dürfen nicht zu einer erheblichen Beeinträchtigung des Dienstbetriebs führen. Auf die Herabsetzung der regelmäßigen Wochendienstzeit sind die §§ 45 und 46 Abs. 1 und 2 anzuwenden. Den Gemeindebediensteten ist auf ihr Ansuchen eine Verlängerung der Maßnahme zu gewähren, wobei die Gesamtdauer der Maßnahmen pro Anlassfall sechs Monate nicht überschreiten darf.
 (2) Die Gemeindebediensteten haben sowohl den Grund für die Maßnahme und deren Verlängerung als auch das Angehörigenverhältnis glaubhaft zu machen. Auf Verlangen der Gemeinde ist eine schriftliche Bescheinigung über das Angehörigenverhältnis vorzulegen.
 (3) Über die von den Gemeindebediensteten beantragte Maßnahme ist innerhalb von fünf Arbeitstagen, über die Verlängerung innerhalb von zehn Arbeitstagen ab Einlangen des Ansuchens zu entscheiden.
-(4) Die Abs. 1 bis 3 sind auch bei der Betreuung von im gemeinsamen Haushalt lebenden schwersterkrankten Kindern der Gemeindebediensteten (einschließlich Wahl-, Pflege- oder Stiefkindern oder leiblichen Kindern der Person, mit der die Gemeindebediensteten in Lebensgemeinschaft leben) anzuwenden. Abweichend von Abs. 1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum gewährt werden; bei einer Verlängerung darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten.
+(4) Die Abs. 1 bis 3 sind auch bei der Betreuung von im gemeinsamen Haushalt lebenden schwersterkrankten Kindern der Gemeindebediensteten (einschließlich Wahl-, Pflege- oder Stiefkindern oder leiblichen Kindern der Person, mit der die Gemeindebediensteten in Lebensgemeinschaft leben) anzuwenden. Abweichend von Abs. 1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum gewährt werden; bei einer Verlängerung darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten. Wurde die Maßnahme bereits voll ausgeschöpft, kann diese höchstens zweimal in der Dauer von jeweils höchstens neun Monaten verlangt werden, wenn die Maßnahme anlässlich einer weiteren medizinisch notwendigen Therapie für das schwersterkrankte Kind erfolgen soll.
 (5) Die Gemeindebediensteten haben den Wegfall des Grundes für eine Maßnahme nach Abs. 1 oder 4 innerhalb von zwei Wochen zu melden. Auf Antrag der Gemeindebediensteten kann die Gemeinde die vorzeitige Beendigung der Dienstplanerleichterung oder der gänzlichen Dienstfreistellung verfügen, wenn keine dienstlichen Interessen entgegenstehen.
 (6) Auf die Zeit der gänzlichen Dienstfreistellung gemäß Abs. 1 Z 3 ist § 109 Abs. 2 anzuwenden.
 
@@ -1618,11 +1618,11 @@ Die Einführung und Verwendung von Kontrollmaßnahmen und technischen Systemen, 
 Auf Gemeindebedienstete, die zum Ausbildungs- oder Präsenzdienst einberufen oder zum Zivildienst zugewiesen werden, ist das Arbeitsplatz-Sicherungsgesetz 1991 sinngemäß anzuwenden.
 
 ## § 124
-<!-- {"label":"§ 124","id":"LBG40016483","since":"2015-01-01"} -->
+<!-- {"label":"§ 124","id":"LBG40020498","since":"2018-12-20","amended_by":"LGBl. Nr. 74/2018"} -->
 
 **§ 124**
 **Eingetragene Partnerschaft**
-Folgende Bestimmungen dieses Gesetzes sind auf eingetragene Partnerinnen und Partner von Gemeindebediensteten nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz - EPG) sinngemäß anzuwenden: § 112 Abs. 4 und 6, § 113 Abs. 2, § 130 Abs. 3 und 4.
+Folgende Bestimmungen dieses Gesetzes sind auf eingetragene Partnerinnen und Partner von Gemeindebediensteten nach dem Eingetragene Partnerschaft-Gesetz - EPG sinngemäß anzuwenden: § 44 Abs. 1 Z 3, § 106 Abs. 4 Z 1 lit. c, § 112 Abs. 4 und 6, § 113 Abs. 2, § 130 Abs. 3 und 4.
 
 ## § 125
 <!-- {"label":"§ 125","id":"LBG40019177","since":"2017-05-25","amended_by":"LGBl. Nr. 32/2017"} -->
@@ -1930,7 +1930,7 @@ Hinsichtlich der Gemeindebediensteten-Eisenstadt, Rust richtet sich die Organzus
 Die Betreuungspersonen sind nach Maßgabe der §§ 150b bis 151 in das Entlohnungsschema IL oder in das Entlohnungsschema gb einzureihen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"LBG40018065","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 143","id":"LBG40020499","since":"2018-12-20","amended_by":"LGBl. Nr. 74/2018"} -->
 
 **§ 143**
 **Entlohnungsgruppen des Entlohnungsschemas IL und des Entlohnungsschemas gb**
@@ -1938,11 +1938,12 @@ Die Betreuungspersonen sind nach Maßgabe der §§ 150b bis 151 in das Entlohnun
 (2) Voraussetzung für die Einreihung in die Entlohnungsgruppe l2b1 oder gb1 ist
 - 1. die Verwendung als Betreuungsperson im Betreuungsteil (individuelle Lernzeit oder Freizeit) ganztägiger Schulformen und
   - 2. a) die Erfüllung der Erfordernisse für die Verwendungsgruppen L2a2, L2a1 oder L2b1 (ArtikelI und II Z 2 bis 4 der Anlage zum LDG 1984) oder
-  - b) die Ablegung der Reife- und Diplomprüfung bzw. der Diplomprüfung einer Bildungsanstalt für Sozialpädagogik oder einer Bildungsanstalt für Kindergartenpädagogik (Zusatzausbildung Hortpädagogik).
+  - b) die Ablegung der Reife- und Diplomprüfung bzw. der Diplomprüfung einer Bildungsanstalt für Sozialpädagogik oder einer Bildungsanstalt für Kindergartenpädagogik (Zusatzausbildung Hortpädagogik) oder
+  - c) der erfolgreiche Abschluss des Hochschullehrganges für Erzieherinnen und Erzieher für die Lernhilfe gemäß dem Hochschulgesetz 2005.
 (3) Voraussetzung für die Einreihung in die Entlohnungsgruppe l3 oder gb2 ist
 - 1. die Verwendung als Betreuungsperson (im Freizeitteil ganztägiger Schulformen) und
   - 2. a) der erfolgreiche Abschluss des Hochschullehrganges für Freizeitpädagogik gemäß dem Hochschulgesetz 2005 oder
-  - b) der Nachweis der Befähigung zur Ausübung von Erziehungstätigkeiten im Rahmen der Freizeit an ganztägigen Schulformen (Schulische Freizeit-Betreuungsverordnung, BGBl. II Nr. 159/2015).
+  - b) der Nachweis der Befähigung zur Ausübung von Erziehungstätigkeiten im Rahmen der Freizeit an ganztägigen Schulformen (Schulische-Freizeit-Betreuungsverordnung 2017, BGBl. II Nr. 374/2017).
 (4) Die Nichterfüllung des Erfordernisses nach Abs. 3 Z 2 kann aus dienstlichen Gründen nachgesehen werden, wenn eine gleichgeeignete Bewerberin oder ein gleichgeeigneter Bewerber, die oder der allen Erfordernissen entspricht, nicht vorhanden ist. In diesem Fall ist das Dienstverhältnis auf längstens drei Jahre zu befristen. Nach Erfüllung des Erfordernisses gemäß Abs. 3 Z 2 kann das Dienstverhältnis in ein unbefristetes umgewandelt oder als befristetes unter Beachtung des § 145 Abs. 3 fortgesetzt werden.
 (5) Für von § 6 Abs. 1 Z 1 lit. b erfasste Personen mit einem Ausbildungsnachweis, der zum unmittelbaren Zugang zu einem solchen Beruf im öffentlichen Dienst des Herkunftslandes berechtigt, der einer der in den Abs. 2 und 3 angeführten Verwendungen im Wesentlichen entspricht, gilt zusätzlich folgendes:
 - 1. Im Fall des Abs. 2 Z 2 lit. a ist ein Bescheid gemäß Artikel I Abs. 11 der Anlage zum LDG 1984 vorzulegen.
@@ -2487,7 +2488,7 @@ Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach �
 Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 157a Abs. 6 oder 8 erhöhen sich bei übergeleiteten Gemeindebediensteten mit 1. Jänner 2018 um 2,33% und werden sodann kaufmännisch auf ganze Cent gerundet. Die bereits erfolgte Überleitung bleibt davon unberührt.
 
 ## § 158
-<!-- {"label":"§ 158","id":"LBG40019188","since":"2017-05-25","amended_by":"LGBl. Nr. 32/2017"} -->
+<!-- {"label":"§ 158","id":"LBG40020504","since":"2018-12-20","amended_by":"LGBl. Nr. 74/2018"} -->
 
 **X. HAUPTSTÜCK**
 **Schlussbestimmungen**
@@ -2495,37 +2496,38 @@ Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach �
 **Verweise**
 (1) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich etwas anderes bestimmt wird, sind diese Landesgesetze in der jeweils geltenden Fassung anzuwenden.
 (2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I. Nr. 75/2016 und der Kundmachung BGBl. II Nr. 260/2016,
-- 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013,
-- 3. Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2016,
-- 4. Arbeitsplatz-Sicherungsgesetz 1991, BGBl. Nr. 683/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013,
-- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2016,
-- 6. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2016,
-- 7. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2016,
-- 8. Gesetz über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung - BAK-G, BGBl. I Nr. 72/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2015,
-- 9. Bundespflegegeldgesetz, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2015,
-- 10. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2013 und der Kundmachung BGBl. I Nr. 25/2015,
-- 11. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2016,
-- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2016,
-- 13. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2016,
-- 14. Heeresversorgungsgesetz, BGBl. Nr. 27/1964, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015,
-- 15. Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016,
-- 16. Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015 und der Kundmachung BGBl. II Nr. 424/2015,
-- 17. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2016,
-- 18. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015,
-- 19. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015 und der Kundmachung BGBl. II Nr. 424/2015,
-- 20. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016,
-- 21. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016,
-- 22. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2015,
-- 23. Strafprozeßordnung 1975 - StPO, BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2016 und der Kundmachung BGBl. I Nr. 92/2016,
-- 24. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2014,
-- 25. Universitätsgesetz 2002, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2015,
-- 26. Unvereinbarkeits- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2013,
-- 27. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2016,
-- 28. Volksgruppengesetz - VoGrG, BGBl. Nr. 396/1976, in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013,
-- 29. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015,
-- 30. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 146/2015,
-- 31. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013.
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I. Nr. 59/2018,
+- 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018,
+- 3. Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018,
+- 4. Arbeitsplatz-Sicherungsgesetz 1991 - APSG, BGBl. Nr. 683/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2017,
+- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2018,
+- 6. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018,
+- 7. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2018,
+- 8. Gesetz über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung - BAK-G, BGBl. I Nr. 72/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2017,
+- 9. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018,
+- 10. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2017 und der Kundmachung BGBl. I Nr. 161/2017,
+- 11. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2018,
+- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018,
+- 13. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2018,
+- 14. Heeresentschädigungsgesetz - HEG, BGBl. I Nr. 162/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018,
+- 15. Heeresversorgungsgesetz, BGBl. Nr. 27/1964, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015,
+- 16. Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018,
+- 17. Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018,
+- 18. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2018,
+- 19. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2017,
+- 20. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2017,
+- 21. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2018,
+- 22. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2018,
+- 23. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2017,
+- 24. Strafprozeßordnung 1975 - StPO, BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018,
+- 25. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018,
+- 26. Universitätsgesetz 2002 - UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018,
+- 27. Unvereinbarkeits- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017,
+- 28. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018,
+- 29. Volksgruppengesetz - VoGrG, BGBl. Nr. 396/1976, in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013,
+- 30. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018,
+- 31. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2018,
+- 32. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2017 und der Kundmachung BGBl. I Nr. 33/2018.
 
 ## § 159
 <!-- {"label":"§ 159","id":"LBG40017474","since":"2016-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
@@ -2566,7 +2568,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40020219","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 162","id":"LBG40020505","since":"2018-12-20","amended_by":"LGBl. Nr. 74/2018"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
@@ -2614,6 +2616,12 @@ zum Gegenstand haben.
 - 7. § 1 Abs. 4, § 6 Abs. 1 Z 2 und Abs. 4, § 114 Abs. 5, § 125 Abs. 5, § 131 Abs. 8, § 132 Abs. 2 Z 2, § 151o Abs. 1, § 158 Abs. 2 und § 160 mit dem auf die Kundmachung folgenden Tag,
 - 8. § 6 Abs. 6 mit 1. September 2017.
 (13) § 102 Z 1 und § 106 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 44/2018 treten mit 1. Jänner 2019 in Kraft.
+(14) In der Fassung des Gesetzes LGBl. Nr. 74/2018 treten in Kraft:
+- 1. § 1 Abs. 1 mit 1. Jänner 2015,
+- 2. § 54 Abs. 3 mit 25. Mai 2018,
+- 3. das Inhaltsverzeichnis, §§ 57, 58 Abs. 1, § 62 Abs. 1, § 88 Abs. 2, § 150c Abs. 1, §§ 151, 151c Abs. 1a, § 151e Abs. 1, 3 und 6, § 157m mit 1. Jänner 2018,
+- 4. § 67 Abs. 2 Z 3, § 114 Abs. 4, §§ 124, 143 Abs. 2 Z 2 und Abs. 3 Z 2, § 158 Abs. 2 mit dem auf die Kundmachung folgenden Tag; gleichzeitig tritt § 1 Abs. 4 außer Kraft,
+- 5. § 11 Abs. 5 mit 1. Jänner 2019.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->
