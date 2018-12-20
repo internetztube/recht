@@ -607,7 +607,7 @@ Die Kursbesuchsbestätigung hat Ort und Datum der Absolvierung des Verkehrscoach
 In diesen Preisen sind alle Zuschläge enthalten („Inklusivpreise“). Im Fall von fremdsprachigen Kursteilnehmern kann von der organisierenden Institution ein Dolmetscher beigezogen werden. Die Kosten dafür sind von dem oder den Kursteilnehmern zu tragen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40200878","since":"2018-03-31","amended_by":"BGBl. II Nr. 58/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40210292","since":"2018-12-20","amended_by":"BGBl. II Nr. 349/2018"} -->
 
 **VIII. Abschnitt**
 **Inkrafttreten**
@@ -626,7 +626,7 @@ Führerscheine, die nicht dem § 1 und dem Muster der Anlage 1 in der Fassung BG
 (10) Anlage 1 in der Fassung BGBl. II Nr. 290/2013 tritt mit 1. November 2013 in Kraft. Führerscheine nach dem Muster der bisherigen Rechtslage dürfen bis 1. März 2014 ausgegeben (versendet) werden.
 (11) § 2 Abs. 1, § 6 Abs. 6, § 9 Abs. 1, § 13b Abs. 5 und 6, § 13c Abs. 3 und § 15 Abs. 3 jeweils in der Fassung BGBl. II Nr. 54/2015 treten mit Ablauf des Tages der Kundmachung in Kraft. § 13a Abs. 3a in der Fassung BGBl. II Nr. 54/2015 tritt mit 16. März 2015 in Kraft und gilt für alle Perfektionsfahrten, die ab diesem Zeitpunkt durchgeführt werden. Berechtigungen gemäß § 13b Abs. 6 über die vor dem Inkrafttreten des § 13b Abs. 6 in der Fassung der Verordnung BGBl II. Nr. 54/2015 entschieden wurde, bleiben nach dem Inkrafttreten für weitere 10 Jahre aufrecht.
 (12) § 2 Abs. 3 und 5, § 3 Abs. 2 und 3, § 4, § 6a Abs. 1 bis 5, § 9 Abs. 1 und 2, § 13a Abs. 3a und Abs. 4 bis 4b und § 13f Abs. 1 jeweils in der Fassung BGBl. II Nr. 46/2017 treten am Tag nach der Kundmachung der genannten Verordnung in Kraft.
-(13) § 2 Abs. 4, § 7a und§ 9 Abs. 1 jeweils in der Fassung BGBl. II Nr. 282/2017 treten mit Ablauf des Tages der Kundmachung dieser Verordnung in Kraft. § 11 Abs. 1, 4, 5 und 6 jeweils in der Fassung BGBl. II Nr. 282/2017 treten am 1. November 2017 in Kraft. § 11 Abs. 2 in der Fassung BGBl. II Nr. 282/2017 tritt am 1. Jänner 2019 in Kraft. § 7a samt Überschrift tritt am 1. März 2022 außer Kraft.
+(13) § 2 Abs. 4, § 7a und§ 9 Abs. 1 jeweils in der Fassung BGBl. II Nr. 282/2017 treten mit Ablauf des Tages der Kundmachung dieser Verordnung in Kraft. § 11 Abs. 1, 4, 5 und 6 jeweils in der Fassung BGBl. II Nr. 282/2017 treten am 1. November 2017 in Kraft. § 11 Abs. 2 in der Fassung BGBl. II Nr. 282/2017 tritt am 1. März 2019 in Kraft. § 7a samt Überschrift tritt am 1. März 2022 außer Kraft.
 (14) § 6 Abs. 1, 1a und 5 jeweils in der Fassung BGBl. II Nr. 58/2018 treten am 1. Oktober 2018 in Kraft. § 13a Abs. 4a und § 16 Abs. 13 jeweils in der Fassung BGBl. II Nr. 58/2018 treten mit Ablauf des Tages der Kundmachung dieser Verordnung in Kraft.
 
 ## Anl. 1
