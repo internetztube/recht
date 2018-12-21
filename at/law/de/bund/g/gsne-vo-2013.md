@@ -308,7 +308,7 @@ Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Maxima 
 - 3. Marktgebiet Vorarlberg: Die Vorarlberger Energienetze GmbH zahlt an Austrian Gas Grid Management AG: 3.258,2
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40199945","since":"2018-01-01","amended_by":"BGBl. II Nr. 399/2017"} -->
+<!-- {"label":"§ 15","id":"NOR40210363","since":"2018-12-21","amended_by":"BGBl. II Nr. 355/2018"} -->
 
 **Entgelt für Messleistungen**
 § 15. (1) Die gemäß § 77 GWG 2011 festgesetzten Entgelte für Messleistungen sind Höchstpreise, sofern nicht anders ausgewiesen je Monat und gelten für die jeweils eingesetzte Art der Messung, welche die Gasmenge in m3, Nm3 oder kWh erfasst. Soweit Messeinrichtungen von Kunden mit Lastprofilzählern selbst beigestellt werden, ist das Entgelt für Messleistungen entsprechend zu vermindern. Für Geräte im Zusammenhang mit Messleistungen, die nicht in Abs. 6 genannt werden und die im Eigentum des Netzbetreibers stehen, dürfen höchstens 1,5 % des Wertes dieser Geräte je Monat als Entgelt für die Beistellung, den Betrieb und die Eichung der Messgeräte verrechnet werden. Messleistungen sind im Rahmen dieser Höchstpreise aufwandsorientiert zu verrechnen. Ist der Abrechnungszeitraum kürzer oder länger als ein Monat, ist das Messentgelt tageweise zu aliquotieren.
@@ -352,6 +352,9 @@ Für Drehkolbengaszähler welche als intelligentes Messgerät Verwendung finden,
 | Kompaktmengenumwerter ohne LPZ | 40,00 |
 | Kompaktmengenumwerter mit LPZ und Übertragung | 55,00 |
 | Temperaturumwerter elektronisch | 5,00 |
+- 5. Höchstpreise für Verbrauchsaufzeichnungsmessgeräte gemäß § 2 Z 10 Lastprofilverordnung 2018 mit Übertragung in Euro:
+  - a) einkanalige Ausführung 7,00;
+  - b) Ausführung mit zwei oder mehr Kanälen 10,00.
 (7) Für die Errichtung oder Demontage von Messeinrichtungen, welche im Eigentum des Netzbetreibers stehen, werden folgende Höchstpreise bestimmt:
 - 1. Höchstpreise für die Errichtung oder Demontage von Balgengaszählern und intelligenten Messgeräten bis zur Größe G 65:
 | Größe (inkl.Zählerregler) | Errichtung [€] | Demontage [€] |
@@ -450,7 +453,7 @@ Die Stadtwerke Bregenz GmbH zahlt an Vorarlberger Energienetze GmbH: 288,9.
 (5) Die Multiplikatoren gemäß § 3 Abs. 9 Z 3 und Z 4 sind erstmals für day-ahead-Kapazitäten sowie für Rest of the Day- und Within Day-Produkte mit einem Laufzeitbeginn ab 1. Oktober 2017, 6 Uhr, anwendbar; bis zu diesem Zeitpunkt gilt der Multiplikator 1.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40201457","since":"2018-04-28","amended_by":"BGBl. II Nr. 85/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40210366","since":"2018-12-21","amended_by":"BGBl. II Nr. 355/2018"} -->
 
 **Inkrafttreten**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
@@ -467,6 +470,7 @@ Die Stadtwerke Bregenz GmbH zahlt an Vorarlberger Energienetze GmbH: 288,9.
 (12) Die Bestimmungen der GSNE-VO 2013 – 2. Novelle 2017, BGBl. II Nr. 243/2017, treten mit dem der Kundmachung folgenden Gastag in Kraft.
 (13) Die Bestimmungen der GSNE-VO 2013 – Novelle 2018, BGBl. II Nr. 399/2017, treten mit Beginn des Gastages 1. Jänner 2018 in Kraft.
 (14) Die Bestimmungen der GSNE-VO 2013 – 2. Novelle 2018, BGBl. II Nr. 85/2018, treten mit dem der Kundmachung folgenden Gastag in Kraft.
+(15) § 2 Abs. 1 Z 1 und Z 13 zweiter Satz, § 10 Abs. 6c letzter Satz, § 10 Abs. 8 Z 1 und 2, § 11 Abs. 3 Z 6, § 12 Abs. 2, § 13 Abs. 2 Z 2 und 3, § 14 Abs. 7 Z 1, § 14 Abs. 7 Z 2 lit. a und b, § 14 Abs. 7 Z 3, § 15 Abs. 3, § 17 Abs. 2 bis Abs. 6 und § 19 Z 1 bis Z 3, jeweils in der Fassung der GSNE-VO 2013 – Novelle 2019, BGBl. II Nr. 355/2018, treten mit Beginn des Gastages 1. Jänner 2019 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40142408","since":"2013-01-01"} -->
