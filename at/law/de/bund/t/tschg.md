@@ -43,7 +43,7 @@ in der jeweils geltenden Fassung nicht berührt.
 - 3. die Haltung von Fischen zu anderen Zwecken als der Fischerei.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40192427","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40209525","since":"2018-12-22","amended_by":"BGBl. I Nr. 86/2018"} -->
 
 **Begriffsbestimmungen**
 § 4. Die nachstehenden Begriffe haben in diesem Bundesgesetz jeweils folgende Bedeutung:
@@ -66,7 +66,9 @@ in der jeweils geltenden Fassung nicht berührt.
   - a) gemeinsames Halten geschlechtsreifer Tiere verschiedenen Geschlechts oder
   - b) gezielte oder nicht verhinderte Anpaarung oder
   - c) das Heranziehen eines bestimmten Tieres zum Decken oder
-  - d) durch Anwendung von Techniken der Reproduktionsmedizin.
+  - d) durch Anwendung von Techniken der Reproduktionsmedizin;
+(Anm.: Z 15 tritt mit 1.1.2019 in Kraft)
+- 16. sonstige wirtschaftliche Tätigkeit: jede Tätigkeit, die darin besteht, Güter oder Dienstleistungen auf einem bestimmten Markt anzubieten und weder ein Gewerbe noch gewerblich ist, unabhängig davon, ob die Tätigkeit gewinnorientiert oder gemeinnützig ausgeübt wird.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40192428","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
@@ -350,13 +352,13 @@ Dies gilt auch für derartige Aktivitäten im Internet.
 (3) Sind innerhalb von sechs Monaten nach Abnahme von Tieren gemäß Abs. 2 die Voraussetzungen für eine ordnungsgemäße Haltung geschaffen oder die erforderliche Genehmigung erwirkt, so sind sie zurückzustellen. Ist dies nicht der Fall oder ist bereits vor Ablauf dieser Frist – frühestens aber zwei Monate nach der Abnahme – erkennbar, dass die Voraussetzungen bis dahin nicht vorliegen werden, so sind die Tiere als verfallen anzusehen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40192441","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 24","id":"NOR40209528","since":"2018-12-22","amended_by":"BGBl. I Nr. 86/2018"} -->
 
 **2. Abschnitt**
 **Besondere Bestimmungen**
 **Tierhaltungsverordnung**
 § 24. (1) Unter Berücksichtigung der Zielsetzung und der sonstigen Bestimmungen dieses Bundesgesetzes sowie unter Bedachtnahme auf den anerkannten Stand der wissenschaftlichen Erkenntnisse und die ökonomischen Auswirkungen hat die Bundesministerin/der Bundesminister für Gesundheit und Frauen, in Bezug auf Tiere gemäß Z 1 im Einvernehmen mit der Bundesministerin/dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, für die Haltung
-- 1. von Pferden und Pferdeartigen, Schweinen, Rindern, Schafen, Ziegen, Schalenwild, Lamas, Kaninchen, Hausgeflügel, Straußen und Nutzfischen sowie
+- 1. von Pferden und Pferdeartigen, Schweinen, Rindern, Schafen, Ziegen, Schalenwild, Neuweltkameliden, Kaninchen, Hausgeflügel, Straußen und Nutzfischen sowie
 - 2. anderer Wirbeltiere
 durch Verordnung die Mindestanforderungen für die in § 13 Abs. 2 genannten Haltungsbedingungen und erforderlichenfalls Bestimmungen hinsichtlich zulässiger Eingriffe sowie sonstiger zusätzlicher Haltungsanforderungen zu erlassen.
 (2) Für Tierarten, deren Haltung einer Bewilligung bedarf, jedoch nicht durch Verordnung geregelt ist, hat die Behörde aus Anlass eines Antrages (§ 23 Z 1) eine Stellungnahme des Tierschutzrates (§ 42) über die nach dem anerkannten Stand der wissenschaftlichen Erkenntnisse einzuhaltenden Mindestanforderungen einzuholen. Die Bundesministerin/der Bundesminister für Gesundheit und Frauen hat die Stellungnahme des Tierschutzrates nach Anhörung des Vollzugsbeirates (§ 42a) in den Amtlichen Veterinärnachrichten (AVN) zu verlautbaren. Liegt eine solche Verlautbarung vor, so hat die Behörde keine Stellungnahme des Tierschutzrates einzuholen.
@@ -715,7 +717,7 @@ Die Mitglieder werden der Bundesministerin/dem Bundesminister für Gesundheit un
 (2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40203890","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 44","id":"NOR40209531","since":"2018-12-22","amended_by":"BGBl. I Nr. 86/2018"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2005, jedoch nicht vor dem Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt, in Kraft.
@@ -732,7 +734,7 @@ Soweit dies zur Durchführung von Rechtsakten im Rahmen der Europäischen Union 
 - 4. Anlagen und Haltungseinrichtungen zur Haltung
   - a) von Rindern sowie von Hausgeflügel, unbeschadet der Regelung für die Käfighaltung von Legehennen (§ 18 Abs. 3), jedenfalls ab 1. Jänner 2012,
   - b) von Schweinen jedenfalls ab 1. Jänner 2013,
-  - c) von Pferden, Schafen, Ziegen, Lamas und Nutzfischen jedenfalls ab 1. Jänner 2020;
+  - c) von Pferden. Pferdeartigen, Schafen, Ziegen, Neuweltkameliden und Nutzfischen jedenfalls 2020;
   - d) von Kaninchen zur Fleischgewinnung, soweit diese zwischen dem 1. Jänner 2005 und dem 31. Dezember 2007 eingerichtet wurden, entsprechend lit. c.
 soweit diese Anlagen und Haltungseinrichtungen jedoch zum In-Kraft-Tretens-Zeitpunkt (Abs. 1) den Anforderungen der Vereinbarung über den Schutz von Nutztieren in der Landwirtschaft1 oder den landesrechtlichen Anforderungen entsprechen, jedenfalls mit 1. Jänner 2020;
 - 5. Anlagen und Haltungseinrichtungen zur Haltung anderer Tiere gemäß § 24 Abs. 1 Z 1 nach Maßgabe der Verordnungen.
@@ -761,7 +763,9 @@ soweit diese Anlagen und Haltungseinrichtungen jedoch zum In-Kraft-Tretens-Zeitp
 (23) Das Inhaltsverzeichnis, § 4 Z 9, 9a, 9b und 14, § 5 Abs. 2 Z 1 lit. m und Schlusssatz, Abs. 2 Z 3 und Z 13 und Abs. 3 Z 4, § 7 Abs. 3 und 6, § 8a Abs. 2, § 10, § 12 Abs. 3, § 16 Abs. 5, § 18a samt Überschrift, § 20 Abs. 3, § 21 Abs. 1, § 23, § 24a Abs. 5, § 25 Abs. 1, § 28 Abs. 1, 2 und 4, § 29 samt Überschrift, § 31 samt Überschrift, § 31a samt Überschrift, § 37, § 38 Abs. 3, § 39 Abs. 3, § 40 Abs. 1 und 3, § 41 samt Überschrift, die Überschrift zu § 42, § 42 Abs. 2 Z 3, § 42a Abs. 2 Z 3 und § 44 Abs. 17 in der Fassung BGBl I Nr. 61/2017 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 (24) § 24a Abs. 1 bis 4a, 6 und 7 samt Überschrift in der Fassung BGBl I Nr. 61/2017 tritt mit 1. Jänner 2018 in Kraft. Die bei Kundmachung dieses Bundesgesetzes bestehenden Haltungen, welche auf Grund dieses Bundesgesetzes erstmals einer Bewilligung bedürfen, gelten vorläufig als bewilligt. Die vorläufige Bewilligung erlischt, wenn nicht bis zum 1. Juli 2018 die Erteilung der endgültigen Bewilligung beantragt wird oder, im Falle rechtzeitiger Antragstellung, mit Eintritt der Rechtskraft der Entscheidung über den Antrag.
 (25) Meldepflichten für Haltungen, die durch das Bundesgesetz BGBl. I Nr. 61/2017 neu entstehen, sowie die Pflicht zur Kennzeichnung und Registrierung von Zuchtkatzen (§ 24a Abs. 3a) müssen bis zum 31. Dezember 2018 erfüllt werden.
-(23) Die §§ 18a Abs. 12 bis 14, 24a Abs. 1, 4b und 7 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+(26) Die §§ 18a Abs. 12 bis 14, 24a Abs. 1, 4b und 7 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+(27) § 4 Z 15, § 6 Abs. 4 und 5, § 8a Abs. 2, § 31 Abs. 5 und § 31a in der Fassung von BGBl. I Nr. 86/2018 tritt am 1. Jänner 2019 in Kraft.
+(28) Zoofachhandlungen und andere gewerbliche Einrichtungen, die am 30. September 2018 eine aufrechte Bewilligung nach den bis dahin geltenden Bestimmungen zur Haltung von Hunden und/oder Katzen zum Zwecke des Verkaufs haben, dürfen von dieser Bewilligung bis zum Ablauf des 31. Dezember 2019 Gebrauch machen, wobei die Haltungsbestimmungen der Tierschutz-Sonderhaltungsverordnung in der Fassung von BGBl. II Nr. 139/2018 einzuhalten sind.
 ____________________________________________________________________
 1 LGBl. für Burgenland Nr. 33/1996, LGBl. für Kärnten Nr. 39/1994 idF Nr. 72/1995, LGBl. für Niederösterreich 0812, LGBl. für Oberösterreich Nr. 71/1995, LGBl. für Salzburg Nr. 119/1995, LGBl. für Steiermark Nr. 65/1995 idF Nr. 66/1995, LGBl. für Tirol Nr. 72/1995 idF Nr. 73/1995, LGBl. für Vorarlberg Nr. 34/1995 idF Nr. 68/1995, LGBl. für Wien Nr. 23/1994 idF Nr. 10/1995.
 
