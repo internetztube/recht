@@ -79,12 +79,14 @@ language_status: "official"
 (5) Die Behörde kann von der Beibringung einzelner der im Abs. 2 genannten Angaben und Unterlagen absehen, wenn die übrigen Unterlagen zur einwandfreien Beurteilung der geplanten Leitungsanlage ausreichen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12001600","since":"1971-03-16"} -->
+<!-- {"label":"§ 7","id":"LBG40020481","since":"2018-12-22","amended_by":"LGBl. Nr. 79/2018"} -->
 
 **§ 7**
 **Bewilligung zur Errichtung und zum Betrieb**
 (1) Die Behörde hat die Bewilligung zur Errichtung und zum Betrieb zu erteilen, wenn die elektrische Leitungsanlage dem öffentlichen Interesse an der Versorgung der Bevölkerung oder eines Teiles derselben mit elektrischer Energie nicht widerspricht. In dieser Bewilligung hat die Behörde durch Auflagen zu bewirken, daß die elektrischen Leitungsanlagen diesen Voraussetzungen entsprechen. Dabei hat eine Abstimmung mit den bereits vorhandenen oder bewilligten anderen Energieversorgungseinrichtungen und mit den Erfordernissen der Landeskultur, des Forstwesens, der Wildbach- und Lawinenverbauung, der Raumplanung, des Natur- und Denkmalschutzes, der Wasserwirtschaft und des Wasserrechtes, des öffentlichen Verkehrs, der sonstigen öffentlichen Versorgung, der Landesverteidigung, der Sicherheit des Luftraumes und des Dienstnehmerschutzes zu erfolgen. Die zur Wahrung dieser Interessen berufenen Behörden und öffentlich-rechtlichen Körperschaften sind, soweit sie betroffen werden, im Ermittlungsverfahren zu hören.
 (2) Die Behörde hat bei Auflagen, deren Einhaltung aus Sicherheitsgründen vor Inbetriebnahme einer Überprüfung bedarf, zunächst nur die Bewilligung zur Errichtung zu erteilen und sich die Erteilung der Bewilligung zum Betriebe vorzubehalten.
+(3) Sind dem vollständigen Antrag auf Errichtung, Änderung oder Erweiterung einer Erdkabelleitung bis 45 000 Volt sämtliche Zustimmungserklärungen der Eigentümer sowie der sonstigen dinglich Berechtigten der vom Vorhaben betroffenen Grundstücke angeschlossen, ist kein Verfahren durchzuführen. In diesem Fall gilt die Bewilligung von Gesetzes wegen als erteilt. Die Behörde hat mittels Feststellungsbescheid den Eintritt dieser Rechtsfolge (Bewilligungsfiktion) ohne unnötigen Aufschub dem Antragsteller, den betroffenen Grundeigentümern und den sonstigen dinglich Berechtigten zu bestätigen.
+(4) In den Verfahren nach den Abs. 1 sind bei allen elektrischen Leitungsanlagen und Abs. 3 bei Erdkabelleitungen bis 45 000 Volt neben den starkstromwegerechtlichen Bestimmungen auch die Genehmigungsvoraussetzungen des Gesetzes vom November 1990 über den Schutz und die Pflege der Natur und Landschaft im Burgenland (Burgenländisches Naturschutz- und Landschaftspflegegesetz - NG 1990) sowie der auf Basis dieses Gesetzes erlassenen Verordnungen anzuwenden (mitanzuwendende Vorschriften), vorausgesetzt, dass dem Ansuchen um Bewilligung auch die nach dem Burgenländischen Naturschutz- und Landschaftspflegegesetz erforderlichen Unterlagen angeschlossen sind. Die Erteilung der Bewilligung gilt im Sinne des Abs. 3 für den Fall, dass die Errichtung, Änderung oder Erweiterung ohne Vorschreibung von Auflagen, Bedingungen oder Befristungen bewilligungsfähig ist, auch als Naturschutzbewilligung. Sind Auflagen, Bedingungen oder Befristungen notwendig oder hat die Versagung einer Bewilligung nach diesem Gesetz zu erfolgen, kommt weder für die starkstromrechtliche Bewilligung noch für die mitanzuwendenden Vorschriften die Bewilligungsfiktion im Sinne des Abs. 3 zur Anwendung.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG12001601","since":"1971-03-16"} -->
@@ -272,8 +274,9 @@ Unabhängig von Bestrafung und Schadenersatzpflicht ist derjenige, der die Besti
 Mit dem Inkrafttreten dieses Gesetzes verlieren - unbeschadet des § 25 - nachstehende Bestimmungen des vorläufigen Elektrizitätslandesgesetzes 1961, LGBl. Nr. 4/1962, soweit sie elektrische Leitungsanlagen betreffen, ihre Wirksamkeit: § 1 Abs. 1, § 3, § 9, § 10 Z 2, §§ 11 - 17 sowie §§ 19 - 20.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40015491","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 27","id":"LBG40020482","since":"2018-12-22","amended_by":"LGBl. Nr. 79/2018"} -->
 
 **§ 27**
 **Inkrafttreten**
-§§ 20, 22 und 23 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(1) §§ 20, 22 und 23 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(2) § 7 Abs. 3 und 4 treten mit dem der Kundmachung folgenden Tag in Kraft.
