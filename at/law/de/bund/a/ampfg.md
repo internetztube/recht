@@ -174,7 +174,7 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40202012","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40209539","since":"2018-12-22","amended_by":"BGBl. I Nr. 87/2018"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
@@ -245,6 +245,7 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 (65) § 13 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2017 tritt mit 1. Juli 2017 in Kraft.
 (66) § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2018 tritt mit 1. Juli 2018 in Kraft und gilt ab der Beitragsperiode Juli 2018.
 (67) § 13, § 14 Abs. 1 und § 15 Abs. 1, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 treten mit 8. Jänner 2018 in Kraft.
+(68) § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2018 tritt mit 1. Juli 2018 in Kraft und gilt ab der Beitragsperiode Juli 2018.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40202013","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
