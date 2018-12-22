@@ -266,13 +266,14 @@ Züchtung und Prüfung neuer und Erhaltung wertvoller alter Trauben- und Obstsor
 - 8. Pflege der historischen Pflanzensammlungen, insbesondere im Hinblick auf Artenschutz und Erhaltung bedrohter Pflanzenarten, in Sammlungen sowie Pflanzenschauhäusern und -gärten.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40192272","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
+<!-- {"label":"§ 22","id":"NOR40209556","since":"2018-12-22","amended_by":"BGBl. I Nr. 90/2018"} -->
 
 **IV. TEIL**
 **Schlussbestimmungen**
 **In-Kraft-Treten, Aufhebung von Rechtsvorschriften und Übergangsbestimmungen**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2005 in Kraft.
 (2) Mit Ablauf des 31. Dezember 2004 tritt das Bundesgesetz über die Bundesämter für Land- und Forstwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. Nr. 515/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 59/2002, außer Kraft.
+(2a) § 2 Abs. 1 Z 1 und 5, § 3 Abs. 1, § 4 Abs. 3, § 5 Abs. 9, § 6 Abs. 2, § 8, § 9 Abs. 2, § 10 Abs. 2, § 11 Abs. 1 und 3, § 13 Abs. 3, § 14 Abs. 3, § 14a Abs. 5 Z 1, § 16 samt Überschrift, § 18 Abs. 3, die Überschrift zu § 20, § 20 Abs. 2 und 3, § 21 Abs. 3 Z 7 und 8, § 22 Abs. 3a und 7 sowie § 23 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2018 treten mit 1. Jänner 2019 in Kraft; gleichzeitig treten § 2 Abs. 1 Z 4 und § 19 samt Überschrift außer Kraft.
 (3) Die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehenden Geschäfts- und Personaleinteilungen, Geschäftsordnungen und Tarife bleiben bis zu deren Neuerlassung weiter in Geltung.
 (4) § 22 Abs. 4 bis 7 in der Fassung vor dem Bundesgesetz BGBl. Nr. 104/2013 (Anm.: richtig: BGBl. I Nr. 104/2013) tritt mit Ablauf des 30. Juni 2013 außer Kraft.
 (5) § 2 Abs. 1 Z 3, § 2 Abs. 2 und § 18 samt Überschrift in der Fassung BGBl. I Nr. 52/2016 treten mit 1. September 2016 in Kraft.
