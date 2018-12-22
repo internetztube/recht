@@ -103,16 +103,17 @@ language_status: "official"
 § 12. Die §§ 7 bis 11 gelten auch für erwachsene Strafgefangene und Untergebrachte, die dem Jugendstraf- oder maßnahmenvollzug unterstellt sind.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40189189","since":"2016-12-29","amended_by":"BGBl. II Nr. 435/2016"} -->
+<!-- {"label":"§ 13","id":"NOR40210991","since":"2018-12-22","amended_by":"BGBl. II Nr. 360/2018"} -->
 
 **Schlussbestimmung**
 § 13. (1) Diese Verordnung tritt mit 1. Mai 2013 in Kraft.
 (2) Mit Ablauf des 30. April 2013 tritt die Sprengelverordnung für den Strafvollzug, BGBl. II Nr. 74/1997 in der Fassung der Verordnung BGBl. II Nr. 305/1998 außer Kraft.
 (3) Die §§ 2 Abs. 1, 6 Abs. 3, 7 Abs. 2, 9 Abs. 2 und 11 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 164/2015 treten mit 1. Juli 2015 in Kraft.
 (4) Die §§ 6 Abs. 2 und 11 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 435/2016 treten mit 1. Jänner 2017 in Kraft.
+(5) Die §§ 6 Abs. 1 und 2 sowie 11 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 360/2018 treten mit 1. Jänner 2019 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40150384","since":"2013-05-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40210992","since":"2018-12-22","amended_by":"BGBl. II Nr. 360/2018"} -->
 
 **Anlage**
 zu den §§ 2 und 3 der Sprengelverordnung für den Strafvollzug
@@ -139,8 +140,8 @@ zu den §§ 2 und 3 der Sprengelverordnung für den Strafvollzug
 | allgemeinen Strafvollzug | Vollzug an Fahrlässigkeitstätern (§ 128 StVG) |
 | Oberlandesgericht Linz |
 | Landesgericht Linz |
-| Männer | Linz | Linz (Außenstelle Asten) |
-| Frauen | Strafzeit bis drei Monate Linz (Außenstelle Asten) Strafzeit über drei Monate: Linz | Linz (Außenstelle Asten) |
+| Männer | Linz | Linz |
+| Frauen | Strafzeit bis drei Monate Linz Strafzeit über drei Monate: Linz | Linz |
 | Landesgericht Ried/Innkreis |
 | Männer | Ried | Ried |
 | Frauen | Ried | Ried |
@@ -148,10 +149,10 @@ zu den §§ 2 und 3 der Sprengelverordnung für den Strafvollzug
 | Männer | Salzburg | Salzburg |
 | Frauen | Salzburg | Salzburg |
 | Landesgericht Steyr |
-| Männer | Linz | Linz (Außenstelle Asten) |
-| Frauen | Strafzeit bis drei Monate: Linz (Außenstelle Asten) Strafzeit über drei Monate: Linz | Linz (Außenstelle Asten) |
+| Männer | Linz | Linz |
+| Frauen | Strafzeit bis drei Monate: Linz Strafzeit über drei Monate: Linz | Linz |
 | Landesgericht Wels |
-| Männer | Wels | Linz (Außenstelle Asten) |
+| Männer | Wels | Linz |
 | Frauen | Wels | Wels |
 | Oberlandesgericht Wien |
 | Landesgericht Eisenstadt |
