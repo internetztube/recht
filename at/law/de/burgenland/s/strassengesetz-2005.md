@@ -94,13 +94,14 @@ Als Bestandteil der Straßen gelten neben den unmittelbar dem Verkehr dienenden 
 (5) Werden Grundflächen aufgelassener Straßen veräußert, so sind Angebote von Eigentümerinnen und Eigentümern der an die aufgelassene Straße angrenzenden Grundstücke vor anderen Angeboten zu berücksichtigen, wenn sie inhaltlich gleichwertig sind.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40005843","since":"2005-10-01"} -->
+<!-- {"label":"§ 6","id":"LBG40020483","since":"2018-12-22","amended_by":"LGBl. Nr. 80/2018"} -->
 
 **§ 6**
 **Bestimmung des Straßenverlaufes**
 (1) Vor dem Bau einer neuen Straße und vor der Umlegung von Teilen einer bestehenden Straße, wenn dabei die Straßenachse von ihrem früheren Verlauf um mehr als 25 m abweicht, hat die Straßenverwaltung den Straßenverlauf nach den Erfordernissen des Verkehrs durch Festlegung der Straßenachse in horizontaler Lage planlich darzustellen und schriftlich zu erläutern. Hiebei ist auf die Bestimmungen der §§ 7 und 8, die Wirtschaftlichkeit des Bauvorhabens, den Denkmalschutz, den Naturschutz, die Umweltverträglichkeit, den Bergbau und die funktionelle Bedeutung des Straßenzuges Bedacht zu nehmen.
 (2) Die Planunterlagen und Erläuterungen sind bei der zuständigen Behörde und den berührten Gemeinden im Rahmen eines Anhörungsverfahrens sechs Wochen lang zur öffentlichen Einsicht aufzulegen, und bei Landesstraßen gleichzeitig der Burgenländischen Landesumweltanwaltschaft zu übermitteln. Zeit und Ort der Auflage sind gleichzeitig durch Anschlag an der jeweiligen Amtstafel kundzumachen. Bei Landesstraßen hat auch eine Kundmachung durch eine einmalige Veröffentlichung im Landesamtsblatt für das Burgenland zu erfolgen.
 (3) Innerhalb dieser Auflagefrist kann jeder, der berechtigte Interessen glaubhaft macht, schriftlich eine Äußerung bei jener Gemeinde einbringen, auf deren Gebiet sich die Äußerung bezieht. Bezüglich der Landesstraßen sind die berührten Gemeinden zu hören; diese haben eingelangte Äußerungen binnen acht Tagen nach Ablauf der Auflagefrist gesammelt der Landesregierung zu übermitteln.
+(3a) Das Anhörungsverfahren gemäß Abs. 2 kann entfallen, wenn die Verlegung der Straße im Zusammenhang mit einem Straßenbauvorhaben des Bundes erforderlich ist und in dem Genehmigungsverfahren für die Bundesstraße die Verlegung der Landes-, Gemeinde- oder Privatstraße dargestellt und die Öffentlichkeit eingebunden wurde.
 (4) Bei der Erklärung von Straßen zu Landesstraßen, Gemeindestraßen oder öffentlichen Güterwegen durch Verordnung gemäß § 4 Abs. 5 ist auf die Ergebnisse der Anhörung Bedacht zu nehmen. Subjektive Rechte werden dadurch nicht begründet.
 
 ## § 7
@@ -448,19 +449,19 @@ Auf Antrag der Straßenverwaltung kann die Behörde, wenn es Rücksichten des Be
 (3) Die gemäß Abs. 1 und 2 festgestellten Hauptverkehrsstraßen und die aktualisierten Feststellungen sind spätestens einen Monat nach den genannten Terminen der Kommission der Europäischen Gemeinschaften im Wege der Bundesdienststellen mitzuteilen.
 
 ## § 37b
-<!-- {"label":"§ 37b","id":"LBG40007627","since":"2007-02-10","amended_by":"LGBl. Nr. 11/2007"} -->
+<!-- {"label":"§ 37b","id":"LBG40020484","since":"2018-12-22","amended_by":"LGBl. Nr. 80/2018"} -->
 
 **§ 37b**
 **Strategische Lärmkarten**
 (1) Die Landesregierung hat strategische Lärmkarten zur Bewertung der auf den Verkehr zurückzuführenden Lärmbelastung auszuarbeiten, und zwar
 - a) bis spätestens 31. Mai 2007: eine Karte zur Gesamtbewertung der Belastung, die auf den Lärm von Hauptverkehrsstraßen gemäß § 37a Abs. 1 zurückzuführen ist;
 - b) bis spätestens 31. Mai 2012: eine Karte zur Gesamtbewertung der Belastung, die auf den Lärm von Hauptverkehrsstraßen gemäß § 37a Abs. 2 zurückzuführen ist.
-(2) Die strategischen Lärmkarten (Abs. 1) haben den Anforderungen der Anhänge IV und VI der Richtlinie 2002/49/EG zu entsprechen. Die Lärmsituation ist mittels eines Tag-Abend-Nacht-Lärmindexes sowie eines Nachtlärmindexes darzustellen. Falls die Lärmbelastung ein Ausmaß erreicht, das zu gesundheitsschädlichen Auswirkungen oder unzumutbaren Belästigungen führen könnte, ist diese Überschreitung der Schwellenwerte gesondert darzustellen und die davon betroffene Wohnbevölkerung auszuweisen.
+(2) Die strategischen Lärmkarten (Abs. 1) haben den Anforderungen der Richtlinie 2002/49/EG in der Fassung der Richtlinie 2015/996/EU zu entsprechen. Die Lärmsituation ist mittels eines Tag-Abend-Nacht-Lärmindexes sowie eines Nachtlärmindexes darzustellen. Falls die Lärmbelastung ein Ausmaß erreicht, das zu gesundheitsschädlichen Auswirkungen oder unzumutbaren Belästigungen führen könnte, ist diese Überschreitung der Schwellenwerte gesondert darzustellen und die davon betroffene Wohnbevölkerung auszuweisen.
 (3) Im Rahmen der Ausarbeitung der Lärmkarten sind die betroffenen Gemeinden auf Verlangen der Landesregierung verpflichtet,
 - a) die betroffene Wohnbevölkerung zu erheben und die diesbezüglichen Daten zu übermitteln;
 - b) vorhandene Daten zu übermitteln, sofern sie für die Ausarbeitung der Lärmkarten erforderlich sind;
 - c) sonstige Daten zu erheben und zu übermitteln, soweit sie für die Darstellung der Lärmsituation aufgrund des Verkehrs auf Gemeindestraßen erforderlich sind.
-(4) Die Landesregierung hat unter Berücksichtigung der Erfordernisse der Richtlinie 2002/49/EG durch Verordnung nähere Bestimmungen über die Erstellung der Lärmkarten zu erlassen, insbesondere über
+(4) Die Landesregierung hat unter Berücksichtigung der Erfordernisse der Richtlinie 2002/49/EG in der Fassung der Richtlinie 2015/996/EU durch Verordnung nähere Bestimmungen über die Erstellung der Lärmkarten zu erlassen, insbesondere über
 - a) die Lärmindizes sowie die hiefür anzuwendenden Bewertungsmethoden;
 - b) die Schwellenwerte für Straßenlärm;
 - c) die Mindestanforderungen für die Ausarbeitung strategischer Lärmkarten.
@@ -587,11 +588,11 @@ Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen
 (4) § 8 Abs. 3, § 25 Abs. 2, § 30 Abs. 1 bis 5, § 31 Abs. 1 bis 3, § 38 Z 3 und 4, § 41 Abs. 1, § 42 Abs. 6, die Überschrift zu § 43 und § 43 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 
 ## § 44
-<!-- {"label":"§ 44","id":"LBG40007632","since":"2007-02-10","amended_by":"LGBl. Nr. 11/2007"} -->
+<!-- {"label":"§ 44","id":"LBG40020485","since":"2018-12-22","amended_by":"LGBl. Nr. 80/2018"} -->
 
 **§ 44**
 **Umsetzungshinweise**
 Durch dieses Gesetz werden folgende Richtlinien der Europäischen Gemeinschaften umgesetzt:
 - a) Richtlinie 2001/42/EG über die Prüfung der Umweltauswirkungen bestimmter Pläne und Programme, ABl. Nr. L 197 vom 21. 07. 2001
 S. 30;
-- b) Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18. 07. 2002 S. 12.
+- b) Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18. 07. 2002 S. 12 in der Fassung der Richtlinie 2015/996/EU, ABL. Nr. L168 vom 1.7.2015 S.1.
