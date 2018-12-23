@@ -101,7 +101,7 @@ Wer im Sinne dieses Bundesgesetzes als Leiterin oder Leiter der zusammengefasste
 (4) Bundesbedienstete (ausgenommen Lehrlinge des Bundes) gehören im Sinne dieses Bundesgesetzes jener Dienststelle an, der sie zur dauernden Dienstleistung zugewiesen sind. Vom Dienst befreite, enthobene, vorübergehend einer anderen Dienststelle zur Dienstleistung zugewiesene oder sonst abwesende Bundesbedienstete bleiben Angehörige dieser Dienststelle. Ein Lehrling gehört jener Dienststelle an, in der er überwiegend ausgebildet wird.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40205952","since":"2018-08-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40211838","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 § 9. (1) Der Dienststellenausschuss ist zur Erfüllung aller jener im § 2 umschriebenen Aufgaben berufen, die nicht ausdrücklich anderen Einrichtungen der Personalvertretung vorbehalten sind. Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung mit dem Ziel einer Verständigung gemäß § 10 rechtzeitig und eingehend mit dem Dienststellenausschuss zu verhandeln. In diesem Sinne obliegt dem Dienststellenausschuss insbesondere die Mitwirkung:
 - a) bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz und die Sozialversicherung; in diesen Belangen kann erforderlichenfalls die zuständige Aufsichtsbehörde angerufen werden;
@@ -123,7 +123,7 @@ bei der Anordnung von mehr als zwölf Überstunden für eine Bedienstete oder ei
 - m) bei der Feststellung der Verpflichtung zum Ersatz von Übergenüssen und der Verpflichtung zum Schadenersatz;
 - n) bei der Auswahl von Bediensteten für eine nicht bloß vorübergehende Verwendung an Bildschirmarbeitsplätzen;
 - o) bei der Errichtung und beim Umbau von Amtsgebäuden bereits im Planungsstadium;
-- p) bei Entwicklungsplänen und Zielvereinbarungen gemäß § 18 Bundes-Schulaufsichtsgesetz;
+- p) bei Entwicklungsplänen und Zielvereinbarungen gemäß § 6 Bildungsdirektionen-Einrichtungsgesetz – BD-EG, BGBl. I Nr. 138/2017;
 - q) bei der Gewährung der Wiedereingliederungsteilzeit.
 (2) Mit dem Dienststellenausschuss ist im Sinne des § 10 das Einvernehmen herzustellen:
 - a) in allgemeinen Personalangelegenheiten, die nach ihrer Bedeutung nicht über den Wirkungsbereich des Dienststellenausschusses hinausgehen;
@@ -156,7 +156,7 @@ bei der Anordnung von mehr als zwölf Überstunden für eine Bedienstete oder ei
 - l) die beabsichtigte Ausgliederung, Auflassung oder Zusammenlegung von Dienststellen oder die beabsichtigte Auflassung von Arbeitsplätzen;
 - m) die Absicht, einer oder einem Bediensteten Telearbeit anzuordnen;
 - n) welche Arten von personenbezogenen Daten oder besonderen Kategorien personenbezogener Daten der Bediensteten mit Hilfe automatisierter Verfahren aufgezeichnet und welche Verarbeitungen oder Übermittlungen vorgesehen werden;
-- o) der Zeitpunkt der Information im Sinne des § 79g Abs. 3 Z 2 des Beamten-Dienstrechtsgesetzes (BDG 1979), BGBl. Nr. 333, die namentliche Auswertung der IKT-Nutzungen nach § 79g Abs. 6 BDG 1979 und die Datenverarbeitung nach § 79g Abs. 7 BDG 1979 im Rahmen der Kontrolle bei begründetem Verdacht einer gröblichen Dienstpflichtverletzung.
+- o) der Zeitpunkt der Information im Sinne des § 79g Abs. 3 Z 2 des Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979, die namentliche Auswertung der IKT-Nutzungen nach § 79g Abs. 6 BDG 1979 und die Datenverarbeitung nach § 79g Abs. 7 BDG 1979 im Rahmen der Kontrolle bei begründetem Verdacht einer gröblichen Dienstpflichtverletzung.
 Die Mitteilung einer beabsichtigten Aufnahme, Versetzung oder Betrauung mit einer Vorgesetztenfunktion hat spätestens zwei Wochen vor ihrer Durchführung zu erfolgen; in den übrigen Fällen der lit. a sowie in den Fällen der lit. b und e hat die Mitteilung spätestens zwei Wochen vor ihrer Durchführung, in Dringlichkeitsfällen jedoch spätestens am Tage ihres Wirksamkeitsbeginns zu erfolgen. Im Fall der lit. l hat die Mitteilung ehestmöglich, jedenfalls aber so rechtzeitig vor der Maßnahme zu erfolgen, dass eine Beratung über deren Gestaltung noch durchgeführt werden kann.
 (4) Weiters obliegt es dem Dienststellenausschuss:
 - a) Anregungen zu geben und Vorschläge zu erstatten, mit dem Ziele, zum allgemeinen Nutzen und im Interesse der Bediensteten den Dienstbetrieb zu fördern;
@@ -885,7 +885,7 @@ ist.
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung, sofern aber Landeslehrerinnen oder Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, die Bundesministerin oder der Bundesminister für Nachhaltigkeit und Tourismus betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40205960","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 45","id":"NOR40211841","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -965,6 +965,10 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 - 2. § 9 Abs. 1 lit. p in der Fassung des Art. 19 Z 3 und § 9 Abs. 1 lit. q mit 1. August 2018,
 - 3. § 9 Abs. 1 lit. p in der Fassung des Art. 19 Z 2 mit 1. Jänner 2019,
 - 4. § 41 Abs. 4 mit dem der Kundmachung folgenden Tag.
+(45) In der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018, treten in Kraft:
+- 1. § 11 Abs. 1 Z 6 bis 8 und § 13 Abs. 1 und 2 sowie der Entfall der § 11 Abs. 1 Z 9 und Z 14 mit 8. Jänner 2018,
+- 2. § 42u samt Überschrift mit 1. Jänner 2019,
+- 3. § 9 Abs. 3 lit. o mit dem der Kundmachung folgenden Tag.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40053727","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
