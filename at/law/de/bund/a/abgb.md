@@ -6328,13 +6328,12 @@ wenn bei einem Dienstverhältnisse, das keine Dienste höherer Art zum Gegenstan
 § 1159c. Die Kündigungsfrist muß immer für beide Teile gleich sein. Wurden ungleiche Fristen vereinbart, so gilt für beide Teile die längere Frist.
 
 ## § 1160
-<!-- {"label":"§ 1160","id":"NOR40009452","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+<!-- {"label":"§ 1160","id":"NOR40210623","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Freizeit während der Kündigungsfrist**
 § 1160. (1) Bei Kündigung durch den Dienstgeber ist dem Dienstnehmer während der Kündigungsfrist auf sein Verlangen wöchentlich mindestens ein Fünftel der regelmäßigen wöchentlichen Arbeitszeit ohne Schmälerung des Entgelts freizugeben.
 (2) Ansprüche nach Abs. 1 bestehen nicht, wenn der Dienstnehmer einen Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung hat, sofern eine Bescheinigung über die vorläufige Krankenversicherung vom Pensionsversicherungsträger ausgestellt wurde.
-(3) Abs. 2 gilt nicht bei Kündigung wegen Inanspruchnahme einer Gleitpension gemäß § 253c ASVG.
-(4) Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
+(3) Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 
 ## § 1161
 <!-- {"label":"§ 1161","id":"NOR40120165","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->

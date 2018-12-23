@@ -712,7 +712,7 @@ beschäftigt.
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40205589","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 34","id":"NOR40210442","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -760,6 +760,8 @@ beschäftigt.
 (43) Eine Verordnung gemäß § 4 Abs. 4 in der Fassung dieses Bundesgesetzes kann bereits ab dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 72/2013 folgenden Tag erlassen werden; sie darf jedoch frühestens mit 1. Jänner 2014 in Kraft gesetzt werden.
 (44) § 2 Abs. 3, 11 und 13, § 3 Abs. 1, 2 und 3, § 4 Abs. 1, Abs. 3 Z 6 und Abs. 7 Z 2 und Z 6, § 4b Abs. 3, § 5 samt Überschrift, § 9 Abs. 1, § 11 Abs. 1, die Anlage B, § 12b Z 2, die Überschrift des § 18, § 18 Abs. 3, 3a, 12 und 13, § 18a samt Überschrift, § 20 Abs. 2, § 20b Abs. 4, § 20d Abs. 1, § 20e Abs. 1 und 3, § 20f samt Überschrift, § 20g, § 24 samt Überschrift sowie Anlage D, § 27 Abs. 4, § 27a Abs. 3 Z 1, § 28 Abs. 1 und 8, § 32a Abs. 11a und § 35 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 66/2017 treten mit 1. Oktober 2017 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 30. September 2017 ereignen. § 2 Abs. 10 und § 4 Abs. 3 Z 8, Abs. 7 Z 1 und die Überschrift des Abschnitts IV treten mit Ablauf des 30. September 2017 außer Kraft. Verordnungen gemäß § 5 Abs. 1 können bereits ab dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit 1. Oktober 2017 in Kraft gesetzt werden.
 (45) § 1 Abs. 2 lit. h, § 2 Abs. 14 bis 17, § 3 Abs. 5 sowie § 4 Abs. 3 Z 6 und Abs. 7 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018 treten mit 1. September 2018 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. August 2018 ereignen.
+(46) § 12b Z 1, § 13 Abs. 1,3 und 4, § 20d Abs. 5, § 27a Abs. 3 Z 1 und die Anlagen A, B, C und D in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2018 treten mit 1. Jänner 2019 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2018 ereignen.
+(46) § 27 Abs. 1 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 tritt mit 1. Jänner 2020 in Kraft.
 ________________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
