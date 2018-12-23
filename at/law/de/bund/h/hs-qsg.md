@@ -405,10 +405,10 @@ language_status: "official"
 (4) Um Studierenden einen Studienabschluss gemäß Abs. 3 zu ermöglichen, kann das Board eine einmalig befristete Programmakkreditierung für die betroffenen Studien erteilen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40201946","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 27","id":"NOR40210450","since":"2018-12-23","amended_by":"BGBl. I Nr. 95/2018"} -->
 
 **5. Abschnitt**
-**Grenzüberschreitende Studien**
+**Studien ausländischer Bildungseinrichtungen**
 **Meldeverfahren**
 § 27. (1) Bildungseinrichtungen, die in ihrem jeweiligen Herkunfts- bzw. Sitzstaat als postsekundär im Sinne des § 51 Abs. 2 Z 1 UG anerkannt sind, dürfen in Österreich ihre Studien durchführen, soweit diese in ihrem Herkunfts- bzw. Sitzstaat anerkannte Ausbildungen im Sinne des § 51 Abs. 2 Z 1 UG darstellen und diese Studien und akademischen Grade mit österreichischen Studien und akademischen Graden vergleichbar sind. Die Durchführung der Studien ist zu melden. Die Studien an Universitäten nach UG und der Universität für Weiterbildung Krems nach DUK-Gesetz 2004, am Institute of Science and Technology Austria gemäß dem Bundesgesetz über das Institute of Science and Technology Austria, BGBl. I Nr. 69/2006, und die Studien an öffentlichen und privaten Pädagogischen Hochschulen oder private Studienangebote nach Hochschulgesetz 2005, BGBl. I Nr. 30/2006 sowie Lehrgänge zur Weiterbildung nach FHStG, unterliegen auf Grund der genannten Bundesgesetze, die Studien an Privatuniversitäten und die Fachhochschul-Studiengänge aufgrund der Akkreditierung nach §§ 23 und 24 keiner Meldepflicht. Das Anbieten von Studien, welche mit österreichischen Studien nicht vergleichbar sind, ist unzulässig. Bildungseinrichtungen, die in ihrem jeweiligen Herkunfts- bzw. Sitzstaat nicht als postsekundär im Sinne des § 51 Abs. 2 Z 1 UG anerkannt sind, dürfen Studien in Österreich nicht anbieten.
 (2) Mit der Meldung sind Urkunden vorzulegen, aus denen hervorgeht, dass die Bildungseinrichtung in ihrem jeweiligen Herkunfts- bzw. Sitzstaat als postsekundär im Sinne des § 51 Abs. 2 Z 1 UG anerkannt ist sowie die Rechtsgrundlage dieser Anerkennung und der Anerkennung des jeweiligen Studiums im Herkunfts- bzw. Sitzstaat.
@@ -582,7 +582,7 @@ Soweit erforderlich, ist auch die Verarbeitung besonderer Kategorien personenbez
 (6) Bildungseinrichtungen, die am 1. Juli 2014 Studien im Sinne des § 27 Abs. 5 anbieten, haben bis längstens 31. Dezember 2015 die Bestätigung gemäß § 27 Abs. 5 beizubringen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40201951","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 37","id":"NOR40210452","since":"2018-12-23","amended_by":"BGBl. I Nr. 95/2018"} -->
 
 **Inkrafttreten**
 § 37. (1) Die §§ 4 bis 13 und § 36 Abs. 1 dieses Bundesgesetzes treten mit Ablauf des Tages der Freigabe zur Abfrage im Rechtsinformationssystem des Bundes in Kraft.
@@ -591,6 +591,7 @@ Soweit erforderlich, ist auch die Verarbeitung besonderer Kategorien personenbez
 (4) § 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl I Nr. 45/2014 tritt mit 1. Juli 2015 in Kraft.
 (5) § 23 Abs. 4a und § 24 Abs. 5a und die Anlage zu § 30a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2017 treten mit 1. Oktober 2017 in Kraft. Die Anlage zu § 30 Abs. 1 Z 4 tritt mit Ablauf des 30. Septembers 2017 außer Kraft.
 (6) § 1 Abs. 4, § 18 Abs. 4 sowie die §§ 31 und 35a in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
+(7) § 3 Abs. 3 Z 10 und 11, § 9 Abs. 1 Z 14 und 15, §§ 27 bis 27b sowie § 36 Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2018 treten mit 1. Jänner 2019 in Kraft.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40201952","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
