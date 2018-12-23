@@ -198,7 +198,7 @@ Bei gleichrangigen Ansprüchen ist der Träger zuständig, gegenüber dem der h�
 § 22. Die Vollziehung dieses Bundesgesetzes obliegt der Bundesregierung.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40205201","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 23","id":"NOR40210618","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Inkrafttreten**
 § 23. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
@@ -212,3 +212,4 @@ Bei gleichrangigen Ansprüchen ist der Träger zuständig, gegenüber dem der h�
 (9) § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2017 tritt mit 1. Jänner 2017 in Kraft.
 (10) § 17 samt Überschrift und § 18 Abs. 1 und 2 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (11) § 6, § 9 Abs. 1 und § 15 Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 treten mit 1. Juli 2018 in Kraft.
+(12) Die §§ 11 Abs. 1 Z 2 und 5, 12 Abs. 2 Z 2 bis 4, 13 Abs. 1 erster Satz und der Entfall der bisherigen Z 3 des § 12 Abs. 2, der Absatzbezeichnung des bisherigen § 19 Abs. 1 und des § 19 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
