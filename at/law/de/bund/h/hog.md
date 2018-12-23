@@ -192,6 +192,12 @@ soweit es sich um Fälle gemäß § 1 Abs. 2 handelt
 **Übergangsrecht**
 § 19b. Bei Anträgen nach der neuen Rechtslage des § 1 Abs. 1, 2, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2018 beginnt der einjährige Fristenlauf des § 5 Abs. 1 mit 1. Juli 2018. Verfahren, die aufgrund der bisherigen Rechtslage abweisend entschieden wurden, sind, sofern sich aus der nunmehrigen Rechtslage ein Anspruch erkennen lässt, von amtswegen vom ursprünglichen Entscheidungsträger neu zu entscheiden.
 
+## § 19c
+<!-- {"label":"§ 19c","id":"NOR40209788","since":"2018-12-23","amended_by":"BGBl. I Nr. 99/2018"} -->
+
+**Anpassung 2019**
+§ 19c. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung der Rentenleistung für das Jahr 2019 mit dem Faktor 1,026 vorzunehmen.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40206250","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
 
