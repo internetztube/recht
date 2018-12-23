@@ -252,7 +252,7 @@ Die Schulen, die Lehrlingsstellen und die nicht vom AMS oder SMS beauftragten Tr
 (4) Betreffend die Meldeverpflichtungen von Schulen gemäß § 13 Abs. 2 ist, soweit es sich um land- und forstwirtschaftliche Bundesschulen handelt, der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit der Vollziehung betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40202546","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40210610","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Inkrafttreten**
 § 21. (1) Dieses Bundesgesetz tritt, mit Ausnahme der §§ 4, 13 und 17, mit 1. August 2016 in Kraft und gilt in Bezug auf Jugendliche, die frühestens mit Ende des Schuljahres 2016/2017 ihre allgemeine Schulpflicht erfüllt haben. Vorbereitungshandlungen zur Durchführung dieses Bundesgesetzes, einschließlich des Abschlusses entsprechender Vereinbarungen und Verträge, können bereits ab dem Tag nach der Kundmachung dieses Bundesgesetzes begonnen werden.
@@ -260,3 +260,4 @@ Die Schulen, die Lehrlingsstellen und die nicht vom AMS oder SMS beauftragten Tr
 (3) § 13 tritt mit 1. Juli 2017, hinsichtlich der Pflichtschulen mit 1. Juli 2018, in Kraft.
 (4) § 17 tritt auf Grund der Tatsache, dass erst ab diesem Zeitpunkt ein ausreichendes Unterstützungsangebot für das Verfahren bei Nichterfüllung der Ausbildungspflicht (§ 14) bereit gestellt werden kann, mit 1. Juli 2018 in Kraft und gilt für Sachverhalte, die sich nach dem 30. Juni 2018 ereignet haben.
 (5) § 13 Abs. 7 und § 15 Abs. 1 bis 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(6) § 5 Abs. 2 und § 13 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
