@@ -952,7 +952,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 § 78. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40201799","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40210715","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1101,7 +1101,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (144) § 12 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 tritt rückwirkend mit 1. Jänner 2014 in Kraft.
 (145) § 14 Abs. 4 lit. b und § 18 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 treten mit 1. Jänner 2015 in Kraft.
 (146) § 12 Abs. 6 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 tritt mit 1. Jänner 2017 in Kraft.
-(147) Die Überschrift vor § 21 sowie § 21 Abs. 1 und Abs. 2 in der Fassung des Meldepflicht-Änderungsgesetzes, BGBl. I Nr. 79/2015, und des Steuerreformgesetzes 2015/2016, BGBl. I Nr. 118/2015, treten mit 1. Juli 2019 in Kraft und gelten für die Geltendmachung von Ansprüchen nach Ablauf des 30. Juni 2019. Liegen keine monatlichen Beitragsgrundlagen, sondern nur Jahresbeitragsgrundlagen vor, so ist § 21 Abs. 1 und Abs. 2 weiterhin in der vor diesen Änderungen geltenden Fassung anzuwenden.
+(147) Die Überschrift vor § 21 sowie § 21 Abs. 1 und Abs. 2 in der Fassung des Meldepflicht-Änderungsgesetzes, BGBl. I Nr. 79/2015, des Steuerreformgesetzes 2015/2016, BGBl. I Nr. 118/2015, und des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Juli 2020 in Kraft und gelten für die Geltendmachung von Ansprüchen nach Ablauf des 30. Juni 2020. Liegen keine monatlichen Beitragsgrundlagen, sondern nur Jahresbeitragsgrundlagen vor, so ist § 21 Abs. 1 und Abs. 2 weiterhin in der vor diesen Änderungen geltenden Fassung anzuwenden.
 (148) § 1 Abs. 1, § 6 Abs. 1 Z 6a, § 23 Abs. 3, § 25 Abs. 1, § 27 Abs. 3 und 8, § 27a, § 47 Abs. 2, § 49 Abs. 1, § 51 Abs. 2 und 3, § 55 Abs. 2, § 70 Abs. 2, § 78 und § 84 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2015 treten mit 1. Jänner 2016 in Kraft. Für § 70 Abs. 2 (Z 13 dieses Bundesgesetzes) gilt dies mit der Maßgabe, dass der zu ersetzende Ausdruck statt „§§ 76 und 78 des AVG 1950“ richtig „§§ 76 bis 78 des AVG 1950“ lautet.
 (149) § 15 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015 tritt mit 1. Jänner 2016 in Kraft.
 (150) § 1 Abs. 1 lit. b in der Fassung des Steuerreformgesetzes 2015/2016, BGBl. I Nr. 118/2015, tritt mit 1. Jänner 2016 in Kraft und gilt für Lehrlinge auf Grund von Lehrverträgen, deren Laufzeit nach Ablauf des 31. Dezember 2015 begonnen hat.
@@ -1117,6 +1117,8 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (160) § 47 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2017 tritt mit 1. Mai 2017 in Kraft und gilt für Ansprüche, die nach Ablauf des 30. April 2017 mit Bescheid oder Mitteilung erledigt werden; auf vor dem 1. Mai 2017 mit Bescheid oder Mitteilung erledigte Ansprüche ist § 47 Abs. 1 weiterhin in der Fassung vor dem Bundesgesetz BGBl. I Nr. 38/2017 anzuwenden.
 (161) § 6 Abs. 2, § 36 Abs. 1, Abs. 2, Abs. 3, Abs. 5 und Abs. 6, § 42 sowie § 43 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2017 treten mit 1. Juli 2018 in Kraft und gelten für Zeiträume nach dem 31. Juni 2018. Für Zeiträume vor dem 1. Juli 2018 gelten § 6 Abs. 2, § 36 Abs. 1, Abs. 2, Abs. 3 und Abs. 5 bis 8, § 42 sowie § 43 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 157/2017 weiter.
 (162) § 27 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 tritt mit 1. Jänner 2019 in Kraft.
+(163) §§ 3 Abs. 8, 14 Abs. 3, 15 Abs. 6, 16 Abs. 5, 42 Abs. 4, 43a Abs. 1, 46 Abs. 4, 54, 66a Abs. 4, 5 und 6 zweiter Satz, 69 Abs. 1 zweiter Satz (hinsichtlich der Änderung durch Z 13) und Abs. 4, 78 sowie 80 Abs. 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 8. Jänner 2018 in Kraft.
+(164) §§ 3 Abs. 2, Abs. 3, Abs. 5 bis 7 und Abs. 8 letzter Satz, 23 Abs. 7, 29 Abs. 5, 31 Abs. 3, 32 Abs. 5, 36 Abs. 3, 40 Abs. 1 und Abs. 2, 44 Abs. 2, 51 Abs. 4, 66a Abs. 6 erster Satz sowie § 69 Abs. 1 zweiter Satz (hinsichtlich der Änderung durch Z 6) und letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40210716","since":"2018-01-08","amended_by":"BGBl. I Nr. 100/2018"} -->
