@@ -855,7 +855,7 @@ in unmittelbarer Ausübung ihrer oder seiner dienstlichen Pflichten erleidet, un
 - 3. der Beamtin oder dem Beamten dadurch Heilungskosten erwachsen oder ihre oder seine Erwerbsfähigkeit voraussichtlich durch mindestens zehn Kalendertage gemindert ist.
 
 ## § 23b
-<!-- {"label":"§ 23b","id":"NOR40206523","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 23b","id":"NOR40212222","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Vorschuss zur besonderen Hilfeleistung**
 § 23b. (1) Der Bund leistet als besondere Hilfeleistung einen Vorschuss (vorläufige Übernahme von Ansprüchen), wenn
@@ -863,7 +863,7 @@ in unmittelbarer Ausübung ihrer oder seiner dienstlichen Pflichten erleidet, un
 - 2. solche Ersatzansprüche der Beamtin oder des Beamten im Zivilrechtsweg nach Prüfung des Bestandes der Ansprüche rechtskräftig zugesprochen werden.
 (2) Ein Vorschuss nach Abs. 1 Z 1 und Z 2 ist höchstens bis zum 27-fachen Referenzbetrag gemäß § 3 Abs. 4 für Heilungskosten, Schmerzengeld sowie für jenes Einkommen, das der Beamtin oder dem Beamten wegen der erlittenen Körperverletzung oder Gesundheitsschädigung entgangen ist oder künftig entgeht, zu leisten.
 (3) Das Schmerzengeld und das Einkommen gemäß Abs. 2 umfassen auch die jeweils bis zur rechtskräftigen Entscheidung über Ersatzansprüche anfallenden Zinsen.
-(4) Ist eine gerichtliche Entscheidung über die Ansprüche gemäß Abs. 2 unzulässig oder kann diese nicht erfolgen, hat der Bund nach Prüfung des Bestandes der Ansprüche die Heilungskosten sowie jenes Einkommen, das der Beamtin oder dem Beamten wegen der erlittenen Körperverletzung oder Gesundheitsschädigung entgangen ist oder künftig entgeht, zu ersetzen. Die Zahlung von Schmerzengeld ist nach Prüfung des Bestandes der Ansprüche höchstens bis zum fünffachen Referenzbetrag gemäß § 3 Abs. 4 möglich. Die Gesamtkosten dürfen jedoch jene gemäß Abs. 2 nicht überschreiten.
+(4) Ist eine gerichtliche Entscheidung über die Ansprüche gemäß Abs. 2 unzulässig, kann diese nicht erfolgen oder ist diese ohne Prüfung des Bestandes der Ansprüche erfolgt, hat die Dienstbehörde nach Prüfung des Bestandes der Ansprüche die Heilungskosten sowie jenes Einkommen, das der Beamtin oder dem Beamten wegen der erlittenen Körperverletzung oder Gesundheitsschädigung entgangen ist oder künftig entgeht, zu ersetzen. Die Zahlung von Schmerzengeld ist nach Prüfung des Bestandes der Ansprüche höchstens bis zum fünffachen Referenzbetrag gemäß § 3 Abs. 4 möglich. Die Gesamtkosten dürfen jedoch jene gemäß Abs. 2 nicht überschreiten.
 (5) Die vorläufige Leistungspflicht des Bundes besteht nur insoweit, als die Ansprüche der Beamtin oder des Beamten nicht durch die gesetzliche Unfallversicherung oder nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972, gedeckt sind.
 (6) Die Ansprüche der Beamtin oder des Beamten gegen die Täterin oder den Täter gehen, soweit sie vom Bund bezahlt werden, durch Legalzession auf den Bund über.
 
@@ -1156,7 +1156,7 @@ Abweichend von lit. a und b gebührt der Beamtin oder dem Beamten der Funktionsg
 (5) Wird ein Beamter der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe A 1 auf eine andere Planstelle ernannt oder übergeleitet, so kommt für ihn eine allfällige Ergänzungszulage nach § 12b nicht in Betracht.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40206489","since":"2018-07-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 34","id":"NOR40212278","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Verwendungszulage**
 § 34. (1) Der Beamtin oder dem Beamten des Allgemeinen Verwaltungsdienstes gebührt eine ruhegenussfähige Verwendungszulage, wenn sie oder er dauernd auf einem Arbeitsplatz der nächsthöheren Verwendungsgruppe des Allgemeinen Verwaltungsdienstes verwendet wird, ohne in diese Verwendungsgruppe ernannt zu sein. Die Verwendungszulage bemisst sich nach der Verwendungsgruppe, in welche die Beamtin oder der Beamte ernannt ist, sowie ihrer oder seiner Gehaltsstufe und beträgt
@@ -1213,7 +1213,7 @@ Abweichend von lit. a und b gebührt der Beamtin oder dem Beamten der Funktionsg
 (7) Abweichend von den Abs. 1 bis 6 gebührt die Verwendungszulage auch, wenn
 - 1. der Beamte
   - a) für einen sechs Monate übersteigenden Zeitraum eine befristete Verwendung gemäß § 36b ausübt oder
-  - b) im Kabinett eines Bundesministers oder im Büro eines Staatssekretärs oder im Büro eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes angeführten obersten Organs des Bundes verwendet wird und
+  - b) im Kabinett einer Bundesministerin oder eines Bundesministers, in einer sonstigen Einrichtung gemäß § 7 Abs. 3 BMG, die der Bundeskanzlerin oder dem Bundeskanzler oder der Vizekanzlerin oder dem Vizekanzler zur Beratung und Unterstützung auf dem Gebiet der allgemeinen Regierungspolitik insbesondere im Bereich Strategie, Analyse und Planung direkt unterstellt ist, im Büro einer Staatssekretärin oder eines Staatssekretärs oder eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes, BGBl. 273/1972, angeführten obersten Organs des Bundes oder im Büro der Sprecherin der Bundesregierung oder des Sprechers der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG verwendet wird und
 - 2. diese Verwendung einer höheren Verwendungsgruppe zugeordnet ist als jener, der der Beamte angehört.
 
 ## § 35
@@ -5782,7 +5782,7 @@ mit 1. Jänner 2018 um 2,33 v.H. und werden sodann kaufmännisch auf ganze Cent 
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40215737","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 175","id":"NOR40215736","since":"2018-12-23","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
