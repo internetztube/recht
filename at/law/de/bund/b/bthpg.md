@@ -125,6 +125,7 @@ language_status: "official"
 **Vorzeitige Versetzung in den dauernden Ruhestand auf Antrag**
 § 2f. (1) Der Bundestheaterbedienstete ist auf seinen schriftlichen Antrag frühestens mit Ablauf des Monats, in dem er sein 62. Lebensjahr vollendet, in den dauernden Ruhestand zu versetzen, sofern er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine anrechenbare Dienstzeit nach § 7 (pensionswirksame Zeit) von 480 Monaten aufweist.
 (2) § 2e Abs. 4 ist sinngemäß anzuwenden.
+(3) Die nach Abs. 1 erforderliche ruhegenussfähige Gesamtdienstzeit verringert sich um die Zeiten der Kindererziehung gemäß § 25a Abs. 3 und 7 Pensionsgesetz 1965, die nicht ruhegenussfähig sind, jedoch um höchstens sechs Monate pro Kind. Sich überlagernde Zeiten der Kindererziehung zählen für jedes Kind gesondert.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40134070","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
@@ -755,6 +756,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 - 2. § 1a Abs. 2 mit 1. Jänner 2018,
 - 3. § 23 mit 8. Jänner 2018,
 - 4. § 18g Abs. 2 Z 3 und § 18n Abs. 2 Z 3 mit dem der Kundmachung folgenden Tag.
+(47) § 2f Abs. 3 in der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40205725","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
