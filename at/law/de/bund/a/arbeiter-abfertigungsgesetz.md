@@ -34,10 +34,10 @@ in der jeweils geltenden Fassung anzuwenden ist.
 (4) Im Regelungsbereich des Kollektivvertrages gemäß § 13 Abs. 6 des Bundesforstegesetzes, BGBl. Nr. 793/1996, sind die Bestimmungen dieses Bundesgesetzes nicht anzuwenden.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40185942","since":"2016-08-02","amended_by":"BGBl. I Nr. 72/2016"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40210567","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Abfertigung**
-§ 2. (1) Dem Arbeitnehmer gebührt eine Abfertigung, wenn das Arbeitsverhältnis aufgelöst oder unter Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung beim selben Arbeitgeber mit einem im § 253c Abs. 2 ASVG genannten verminderten Arbeitszeitausmaß fortgesetzt wird. Auf diese Abfertigung sind die §§ 23 und 23a des Angestelltengesetzes, BGBl. Nr. 292/1921, in der jeweils geltenden Fassung, anzuwenden.
+§ 2. (1) Dem Arbeitnehmer gebührt eine Abfertigung, wenn das Arbeitsverhältnis aufgelöst wird. Auf diese Abfertigung sind die §§ 23 und 23a des Angestelltengesetzes, BGBl. Nr. 292/1921, in der jeweils geltenden Fassung, anzuwenden.
 (2) Arbeitnehmern und Arbeitnehmerinnen von Eisenbahnen im Sinne des § 1 Z 1 und 2 des Eisenbahngesetzes 1957, BGBl. Nr. 60, die in der zusätzlichen Pensionsversicherung des Pensionsinstitutes für Verkehr und öffentliche Einrichtungen versichert sind, werden zusätzliche Pensionsleistungen, die über die aus der gesetzlichen Pensionsversicherung gebührenden Leistungen hinausgehen, in die Abfertigung eingerechnet. Davon abweichend werden Arbeitnehmern und Arbeitnehmerinnen von Eisenbahnen im Sinne des § 1 Z 1 und 2 des Eisenbahngesetzes 1957 zusätzliche Pensionsleistungen
 - 1. ab 1. Jänner 2014 aus Anwartschaften gemäß § 481 ASVG,
 - 2. ab 1. Jänner 2021 aus auf Beitragsleistungen der Arbeitgeber/innen beruhenden Anwartschaften gemäß § 481 ASVG,
