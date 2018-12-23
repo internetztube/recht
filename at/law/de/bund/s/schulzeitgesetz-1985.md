@@ -27,7 +27,7 @@ language_status: "official"
 § 1a. Wenn Schulen im organisatorischen Verbund mit anderen Schulen als Schulcluster geführt werden, dann ist unter Schulleiter oder Schulleiterin der Leiter oder die Leiterin des Schulclusters zu verstehen, der oder die bestimmte Angelegenheiten im Einzelfall allenfalls bestellten Bereichsleitern oder Bereichsleiterinnen der am Schulcluster beteiligten Schulen übertragen kann.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40196925","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40212196","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Schuljahr**
 § 2. (1) Das Schuljahr beginnt in den Bundesländern Burgenland, Niederösterreich und Wien am ersten Montag, in den Bundesländern Kärnten, Oberösterreich, Salzburg, Steiermark, Tirol und Vorarlberg am zweiten Montag im September und dauert bis zum Beginn des nächsten Schuljahres.
@@ -37,10 +37,10 @@ language_status: "official"
   - b) die Semesterferien in der Dauer einer Woche, welche in den Bundesländern Niederösterreich und Wien am ersten Montag im Februar, in den Bundesländern Burgenland, Kärnten, Salzburg, Tirol und Vorarlberg am zweiten Montag im Februar und in den Bundesländern Oberösterreich und Steiermark am dritten Montag im Februar beginnen;
   - c) das zweite Semester, welches an dem den Semesterferien folgenden Montag beginnt und mit dem Beginn der Hauptferien endet; für die letzte Stufe von Schulen, in welchen Reife-, Diplom-, Befähigungs- oder Abschlußprüfungen vorgesehen sind, endet das zweite Semester mit dem Tag vor dem Beginn der Klausurprüfung.
 - 2. Die Hauptferien beginnen in den Bundesländern Burgenland, Niederösterreich und Wien an dem Samstag, der frühestens auf den 28. Juni und spätestens auf den 4. Juli fällt, in den Bundesländern Kärnten, Oberösterreich, Salzburg, Steiermark, Tirol und Vorarlberg an dem Samstag, der frühestens auf den 5. Juli und spätestens auf den 11. Juli fällt; sie enden mit dem Beginn des nächsten Schuljahres.
-(2a) Abweichend von Abs. 2 Z 1 lit. b kann der zuständige Bundesminister, wenn der Landesschulrat und das Land aus fremdenverkehrspolitischen Gründen gleichlautende Anträge stellen, durch Verordnung den Beginn der Semesterferien um eine Woche verlegen, sofern verkehrspolitische Gründe oder überregionale Interessen nicht entgegenstehen. Eine solche Verordnung ist vor Beginn des Kalenderjahres zu erlassen, das den Semesterferien vorangeht.
+(2a) Abweichend von Abs. 2 Z 1 lit. b kann der zuständige Bundesminister, wenn die Bildungsdirektion und das Land aus fremdenverkehrspolitischen Gründen gleichlautende Anträge stellen, durch Verordnung den Beginn der Semesterferien um eine Woche verlegen, sofern verkehrspolitische Gründe oder überregionale Interessen nicht entgegenstehen. Eine solche Verordnung ist vor Beginn des Kalenderjahres zu erlassen, das den Semesterferien vorangeht.
 (3) Alle Tage des Unterrichtsjahres, die nicht nach den folgenden Bestimmungen schulfrei sind, sind Schultage.
 (4) Schulfrei sind die folgenden Tage des Unterrichtsjahres:
-- 1. die Samstage (ausgenommen in der Oberstufe der allgemein bildenden höheren Schule, in den berufsbildenden mittleren und höheren Schulen sowie in den höheren Anstalten der Lehrer- und Erzieherbildung);
+- 1. die Samstage (ausgenommen in der Oberstufe der allgemein bildenden höheren Schule, in den berufsbildenden mittleren und höheren Schulen);
 - 2. die Sonntage und gesetzlichen Feiertage, der Allerseelentag, in jedem Bundesland der Festtag des Landespatrons sowie der Landesfeiertag, wenn ein solcher in dem betreffenden Bundesland arbeitsfrei begangen wird;
 - 3. die Tage vom 24. Dezember bis einschließlich 6. Jänner (Weihnachtsferien); der 23. Dezember, sofern er auf einen Montag fällt; überdies können der 23. Dezember sowie der 7. Jänner, wenn es für einzelne Schulen aus Gründen der Ab- oder Anreise der Schüler zweckmäßig ist, von der zuständigen Schulbehörde durch Verordnung schulfrei erklärt werden;
 - 4. der einem gemäß Z 1 oder 2 schulfreien Freitag unmittelbar folgende Samstag;
@@ -95,13 +95,13 @@ language_status: "official"
 § 7. Wenn sich Verordnungen nur auf einzelne Schulen beziehen, so sind sie abweichend von den sonst geltenden Bestimmungen über die Kundmachung solcher Verordnungen durch Anschlag in der betreffenden Schule kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Die Erziehungsberechtigten der Schüler sind in geeigneter Weise auf diese Kundmachung hinzuweisen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40197091","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40212197","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **ABSCHNITT II**
 **(Grundsatzbestimmungen)**
 Für die Ausführungsgesetzgebung der Länder über die Unterrichtszeit an den öffentlichen Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) gelten folgende Grundsätze:
 **Unterabschnitt A**
-**Grundsätze für Volks- und Hauptschulen, Neue Mittelschulen, Sonderschulen und Polytechnische Schulen**
+**Grundsätze für Volksschulen, Mittelschulen, Sonderschulen und Polytechnische Schulen**
 § 8. (1) Das Schuljahr hat zwischen dem 16. August und dem 30. September zu beginnen und bis zum Beginn des nächsten Schuljahres zu dauern. Es besteht aus dem Unterrichtsjahr und den Hauptferien. Das Unterrichtsjahr beginnt mit dem Schuljahr und endet mit dem Beginn der Hauptferien. Es besteht aus zwei Semestern.
 (2) Die Hauptferien dauern mindestens sieben, und, sofern nicht Abs. 6 anzuwenden ist, höchstens neun zusammenhängende Wochen am Ende des Schuljahres. Wird die Dauer der Hauptferien mit weniger als neun Wochen bestimmt, so sind die auf neun Wochen fehlenden Tage in einem anderen Teil des Schuljahres zusammenhängend als schulfreie Zeit vorzusehen (Sonderferien).
 (3) Schulfrei sind außer den Hauptferien die Samstage, die Sonntage und die gesetzlichen Feiertage, der Allerseelentag, der 24. und 31. Dezember, die letzten drei Tage der Karwoche, in jedem Bundesland der Festtag des Landespatrons sowie der Landesfeiertag, wenn ein solcher in dem betreffenden Bundesland arbeitsfrei begangen wird.
@@ -199,7 +199,7 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 gelten bezüglich der öffentlichen Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) als Grundsatzbestimmungen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40197098","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 16a","id":"NOR40212198","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 § 16a. (1) Die folgenden Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 516/1993 treten wie folgt in Kraft:
 - 1. § 2 Abs. 5 und 7 bis 10, § 5 Abs. 1, 2 und 3, § 6, § 13 Abs. 3, § 15 Abs. 2 und § 17 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
@@ -238,6 +238,9 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 - 4. § 2 Abs. 2a und § 5 Abs. 3a treten mit 1. Jänner 2019 in Kraft;
 - 5. (Grundsatzbestimmung) § 8 Abs. 5 letzter Satz und Abs. 7 sowie § 10 Abs. 6 letzter Satz treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Die Ausführungsgesetze sind binnen einem Jahr zu erlassen und mit 1. Jänner 2019 in Kraft zu setzen;
 - 6. (Grundsatzbestimmung) § 8 Abs. 10 sowie § 15 Abs. 2 treten mit Ablauf des 31. August 2018 außer Kraft. § 12 tritt mit Ablauf des 31. Dezember 2018 außer Kraft.
+(13) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 101/2018, geänderten oder eingefügten Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. § 2 Abs. 4 Z 1 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetz in Kraft.
+- 2. (Grundsatzbestimmung) Die Überschrift betreffend den Unterabschnitt A im Abschnitt II in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung in Kraft; sofern auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
 
 ## § 16b
 <!-- {"label":"§ 16b","id":"NOR40197099","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
