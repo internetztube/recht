@@ -326,7 +326,7 @@ Die Bildungs- und Lehraufgaben sowie der Lehrstoff haben sich je nach den örtli
 (7) Volksschulen können als ganztägige Volksschulen geführt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40197615","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 12","id":"NOR40212151","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Organisationsformen der Volksschule**
 § 12. (Grundsatzbestimmung) (1) Volksschulen sind
@@ -339,9 +339,9 @@ zu führen.
 zu führen.
 (2a) Volksschulen sind je nach den örtlichen Erfordernissen zu führen
 - 1. als selbständige Volksschulen oder
-- 2. als Volksschulklassen, die einer Hauptschule, einer Neuen Mittelschule oder einer Sonderschule angeschlossen sind, oder
+- 2. als Volksschulklassen, die einer Mittelschule oder einer Sonderschule angeschlossen sind, oder
 - 3. als Expositurklassen einer selbständigen Volksschule.
-(3) Über die Organisationsform gemäß Abs. 1 und 2a entscheidet nach den örtlichen Gegebenheiten die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates. Die Entscheidung über die Organisationsform gemäß Abs. 2 ist dem Schulforum oder der Schulleitung nach Anhörung des Schulforums zu übertragen, wobei die Anhörung oder die Zustimmung des Schulerhalters, des Landesschulrates und der zuständigen Schulbehörde des Landes vorgesehen werden kann.
+(3) Über die Organisationsform gemäß Abs. 1 und 2a entscheidet die Bildungsdirektion nach Anhörung des Schulforums und des Schulerhalters. Die Entscheidung über die Organisationsform gemäß Abs. 2 ist dem Schulforum oder der Schulleitung nach Anhörung des Schulforums zu übertragen, wobei die Anhörung oder die Zustimmung des Schulerhalters und der Bildungsdirektion vorgesehen werden kann.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40197616","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -451,20 +451,21 @@ Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörun
 (4) Für Schüler mit sonderpädagogischem Förderbedarf findet der Lehrplan der Neuen Mittelschule insoweit Anwendung, als erwartet werden kann, dass ohne Überforderung die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird; im Übrigen findet der der Behinderung entsprechende Lehrplan der Sonderschule Anwendung. Für körperbehinderte und sinnesbehinderte Schüler, die nach erfolgreichem Abschluss der 4. Schulstufe einer Volksschule oder einer nach dem Lehrplan der Volksschule geführten Sonderschule in die Neue Mittelschule aufgenommen werden, hat die zuständige Schulbehörde unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Aufgabe der Neuen Mittelschule (§ 21a) Abweichungen vom Lehrplan festzulegen.
 
 ## § 21c
-<!-- {"label":"§ 21c","id":"NOR40138326","since":"2012-09-01","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 21c","id":"NOR40212154","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Aufnahmsvoraussetzungen**
-§ 21c. (1) Die Aufnahme in die Neue Mittelschule setzt den erfolgreichen Abschluss der 4. Stufe der Volksschule voraus. Die Aufnahme von Schülern mit sonderpädagogischem Förderbedarf setzt den Besuch der 4. Stufe der Volksschule oder der entsprechenden Stufe der Sonderschule voraus.
-(2) Die Aufnahme in eine Neue Mittelschule unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung setzt die im Hinblick auf die besondere Aufgabe der Sonderform erforderliche Eignung voraus, die durch eine Eignungsprüfung festzustellen ist.
+§ 21c. (1) Die Aufnahme in die Mittelschule setzt den erfolgreichen Abschluss der 4. Stufe der Volksschule voraus. Die Aufnahme von Schülern mit sonderpädagogischem Förderbedarf setzt den Besuch der 4. Stufe der Volksschule oder der entsprechenden Stufe der Sonderschule voraus.
+(2) Die Aufnahme in eine Mittelschule unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung setzt die im Hinblick auf die besondere Aufgabe der Sonderform erforderliche Eignung voraus, die durch eine Eignungsprüfung festzustellen ist.
 
 ## § 21d
-<!-- {"label":"§ 21d","id":"NOR40197628","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 21d","id":"NOR40212155","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
-**Aufbau der Neuen Mittelschule**
-§ 21d. (Grundsatzbestimmung) (1) Die Neue Mittelschule umfasst vier Schulstufen (5. bis 8. Schulstufe).
-(2) Die Schüler der Neuen Mittelschule sind in Klassen zusammenzufassen. Jeder Schulstufe hat eine Klasse zu entsprechen. Nach Maßgabe pädagogischer oder organisatorischer Anforderungen (zB geringe Schülerzahl) können mehrere Schulstufen in einer Klasse zusammengefasst werden.
-(3) Zur Ermöglichung eines zeitweisen gemeinsamen Unterrichtes von nicht behinderten Schülern und Schülern mit sonderpädagogischem Förderbedarf können zeitweise Klassen der Neuen Mittelschule und Sonderschulklassen gemeinsam geführt werden.
-(4) Neue Mittelschulen können als ganztägige Schulen geführt werden.
+**Aufbau der Mittelschule**
+§ 21d. (Grundsatzbestimmung) (1) Die Mittelschule umfasst vier Schulstufen (5. bis 8. Schulstufe).
+(2) Die Schüler der Mittelschule sind in Klassen zusammenzufassen. Jeder Schulstufe hat eine Klasse zu entsprechen. Nach Maßgabe pädagogischer oder organisatorischer Anforderungen (zB geringe Schülerzahl) können mehrere Schulstufen in einer Klasse zusammengefasst werden.
+(2a) Schülerinnen und Schüler der 6. bis 8. Schulstufe können in den Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache entsprechend ihrem Leistungsniveau zeitweise oder dauernd in Schülergruppen zusammengefasst werden. Diese Entscheidung ist der Schulleiterin oder dem Schulleiter zu übertragen.
+(3) Zur Ermöglichung eines zeitweisen gemeinsamen Unterrichtes von nicht behinderten Schülern und Schülern mit sonderpädagogischem Förderbedarf können zeitweise Klassen der Mittelschule und Sonderschulklassen gemeinsam geführt werden.
+(4) Mittelschulen können als ganztägige Schulen geführt werden.
 
 ## § 21e
 <!-- {"label":"§ 21e","id":"NOR40197629","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -511,21 +512,21 @@ Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörun
 (2) Soweit für einzelne Arten der Sonderschule eigene Lehrpläne erlassen werden, ist in diesen vorzusehen, daß Schüler in jenen Unterrichtsgegenständen nach dem Lehrplan der Volksschule, der Hauptschule, der Neuen Mittelschule oder der Polytechnischen Schule unterrichtet werden können, in denen ohne Überforderung die Erreichung des Lehrzieles erwartet werden kann.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40197634","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 24","id":"NOR40212162","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Aufbau der Sonderschule**
 § 24. (Grundsatzbestimmung) (1) Die Sonderschule umfasst neun Schulstufen. Die letzte Schulstufe ist das Berufsvorbereitungsjahr.
 (2) Die Einteilung der Klassen richtet sich nach dem Alter und der Bildungsfähigkeit der Schüler. In den Unterrichtsgegenständen Deutsch und Mathematik ist die Teilnahme am Unterricht der nächstniedrigeren oder nächsthöheren Schulstufe zu ermöglichen, wenn dadurch der individuellen Lernsituation der Schüler besser entsprochen werden kann.
-(3) Für Sonderschulen, die nach dem Lehrplan der Volksschule, der Hauptschule, der Neuen Mittelschule oder der Polytechnischen Schule geführt werden, finden die §§ 11, 18, 21d und 30 insoweit Anwendung, als dies die Aufgabe der Sonderschule zulässt.
+(3) Für Sonderschulen, die nach dem Lehrplan der Volksschule, der Mittelschule oder der Polytechnischen Schule geführt werden, finden die §§ 11, 21d und 30 insoweit Anwendung, als dies die Aufgabe der Sonderschule zulässt.
 (4) Sonderschulen können als ganztägige Sonderschulen geführt werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40197635","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 25","id":"NOR40212163","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **§ 25. Organisationsformen der Sonderschule.**
 (Grundsatzbestimmung) (1) Sonderschulen sind je nach den örtlichen Erfordernissen zu führen
 - a) als selbständige Schulen oder
-- b) als Sonderschulklassen, die einer Volks- oder Hauptschule, einer Neuen Mittelschule oder einer Polytechnischen Schule oder einer Sonderschule anderer Art angeschlossen sind.
+- b) als Sonderschulklassen, die einer Volksschule, einer Mittelschule oder einer Polytechnischen Schule oder einer Sonderschule anderer Art angeschlossen sind.
 Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet § 12 Abs. 2 und 3 Anwendung. Im Falle der lit. b ist bei ganztägigen Schulformen im Betreuungsteil eine integrative Gruppenbildung anzustreben. Ferner können in einer Sonderschulklasse Abteilungen eingerichtet werden, die verschiedenen Sonderschularten entsprechen.
 (2) Folgende Arten von Sonderschulen kommen in Betracht:
 - a) Allgemeine Sonderschule (für leistungsbehinderte oder lernschwache Kinder);
@@ -538,16 +539,16 @@ Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet
 - h) Sondererziehungsschule (für erziehungsschwierige Kinder);
 - i) Sonderschule für Kinder mit erhöhtem Förderbedarf;
 (Anm.: lit. j aufgehoben durch BGBl. Nr. 323/1975)
-(3) Die im Abs. 2 unter lit. b bis h angeführten Sonderschulen tragen unter Bedachtnahme auf den Lehrplan, nach dem sie geführt werden, die Bezeichnung „Volksschule“, „Hauptschule“, „Neue Mittelschule“ bzw. „Polytechnische Schule“ in den Fällen der lit. b bis g unter Beifügung der Art der Behinderung; dies gilt sinngemäß für derartige Sonderschulklassen.
-(4) In Krankenanstalten und ähnlichen Einrichtungen könnnen für schulpflichtige Kinder nach Maßgabe der gesundheitlichen Voraussetzungen Klassen bzw. ein kursmäßiger Unterricht nach dem Lehrplan der Volksschule, der Hauptschule, der Neuen Mittelschule, der Polytechnischen Schule oder einer Sonderschule eingerichtet werden. Unter der Voraussetzung einer entsprechenden Anzahl solcher Klassen und Kurse können auch „Heilstättenschulen“ eingerichtet werden.
-(5) Den im Abs. 2 angeführten Arten von Sonderschulen könnnen Klassen für mehrfach behinderte Kinder angeschlossen werden. Unter der Voraussetzung einer entsprechenden Anzahl solcher Klassen können auch Sonderschulen für mehrfach behinderte Kinder geführt werden.
-(6) An Volks- und Hauptschulen, Neuen Mittelschulen und Sonderschulen sowie an Polytechnischen Schulen können therapeutische und funktionelle Übungen in Form von Kursen durchgeführt werden. Ferner können für Schüler an Volksschulen, Hauptschulen und Neuen Mittelschulen, bezüglich deren ein Verfahren gemäß § 8 des Schulpflichtgesetzes 1985 eingeleitet wurde, Kurse zur Überprüfung des sonderpädagogischen Förderbedarfs durchgeführt werden.
+(3) Die im Abs. 2 unter lit. b bis h angeführten Sonderschulen tragen unter Bedachtnahme auf den Lehrplan, nach dem sie geführt werden, die Bezeichnung „Volksschule“, „Mittelschule“ bzw. „Polytechnische Schule“ in den Fällen der lit. b bis g unter Beifügung der Art der Behinderung; dies gilt sinngemäß für derartige Sonderschulklassen.
+(4) In Krankenanstalten und ähnlichen Einrichtungen könnnen für schulpflichtige Kinder nach Maßgabe der gesundheitlichen Voraussetzungen Klassen bzw. ein kursmäßiger Unterricht nach dem Lehrplan der Volksschule, der Mittelschule, der Polytechnischen Schule oder einer Sonderschule eingerichtet werden. Unter der Voraussetzung einer entsprechenden Anzahl solcher Klassen und Kurse können auch „Heilstättenschulen“ eingerichtet werden.
+(5) Den im Abs. 2 angeführten Arten von Sonderschulen können Klassen für mehrfach behinderte Kinder angeschlossen werden. Unter der Voraussetzung einer entsprechenden Anzahl solcher Klassen können auch Sonderschulen für mehrfach behinderte Kinder geführt werden.
+(6) An Volksschulen, Mittelschulen und Sonderschulen sowie an Polytechnischen Schulen können therapeutische und funktionelle Übungen in Form von Kursen durchgeführt werden. Ferner können für Schülerinnen und Schüler an Volksschulen und Mittelschulen, bezüglich deren ein Verfahren gemäß § 8 des Schulpflichtgesetzes 1985 eingeleitet wurde, Kurse zur Überprüfung des sonderpädagogischen Förderbedarfs durchgeführt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40197636","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 26","id":"NOR40212164","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **§ 26. Lehrer.**
-(Grundsatzbestimmung) Die Vorschriften der §§ 13 und 20 finden unter Bedachtnahme auf die Organisationsform der Sonderschule sinngemäß Anwendung.
+(Grundsatzbestimmung) Die Vorschriften der §§ 13 und 21g finden unter Bedachtnahme auf die Organisationsform der Sonderschule sinngemäß Anwendung.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40197670","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -577,22 +578,22 @@ die im Hinblick auf die Berufsgrundbildung sowie zur Erweiterung und Vertiefung 
 (2) Für Schüler mit sonderpädagogischem Förderbedarf findet der Lehrplan der Polytechnischen Schule insoweit Anwendung, als erwartet werden kann, dass ohne Überforderung die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird; im Übrigen findet der der Behinderung entsprechende Lehrplan der Sonderschule Anwendung. Für körperbehinderte und sinnesbehinderte Schüler hat die zuständige Schulbehörde unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der Polytechnischen Schule (§ 28) Abweichungen vom Lehrplan festzulegen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40197640","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 30","id":"NOR40212166","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **§ 30. (Grundsatzbestimmung) Aufbau der Polytechnischen Schule.**
 (1) Die Polytechnische Schule umfaßt ein Schuljahr (9. Schulstufe).
 (2) Die Schüler der Polytechnischen Schule sind unter Bedachtnahme auf eine für die Unterrichtsführung erforderliche Mindestschülerzahl in Klassen zusammenzufassen.
-(3) Die Schüler mehrerer Klassen sind in den Pflichtgegenständen Deutsch, Lebende Fremdsprache und Mathematik entsprechend der Einstufung in Leistungsgruppen nach Möglichkeit in Schülergruppen zusammenzufassen. Die Zusammenfassung in Schülergruppen kann bei einem gemeinsamen Unterricht von Schülern mit sonderpädagogischem Förderbedarf und Schülern ohne sonderpädagogischen Förderbedarf entfallen.
+(3) Sofern in den Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache eine Differenzierung nach zwei Leistungsniveaus erfolgt, sind die Schüler mehrerer Klassen entsprechend ihrem Leistungsniveau unter Anwendung des § 8a nach Möglichkeit in Schülergruppen zusammenzufassen. Die Zusammenfassung in Schülergruppen kann bei einem gemeinsamen Unterricht von Schülern mit sonderpädagogischem Förderbedarf und Schülern ohne sonderpädagogischen Förderbedarf entfallen.
 (3a) Zur Ermöglichung eines zeitweisen gemeinsamen Unterrichtes von Schülern ohne sonderpädagogischen Förderbedarf und Schülern mit sonderpädagogischem Förderbedarf können zeitweise Klassen der Polytechnischen Schule und Sonderschulklassen gemeinsam geführt werden.
 (4) Polytechnische Schulen können als ganztägige Polytechnische Schulen geführt werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40197641","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 31","id":"NOR40212690","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Organisationsformen der Polytechnischen Schule**
 § 31. (Grundsatzbestimmung) Polytechnische Schulen sind je nach den örtlichen Erfordernissen zu führen
 - 1. als selbständige Polytechnische Schulen oder
-- 2. als Klassen von Polytechnischen Schulen, die einer Volksschule, einer Hauptschule, einer Neuen Mittelschule oder einer Sonderschule angeschlossen sind, oder
+- 2. als Klassen von Polytechnischen Schulen, die einer Volksschule, einer Mittelschule oder einer Sonderschule angeschlossen sind, oder
 - 3. als Expositurklassen einer selbständigen Polytechnischen Schule.
 Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulgemeinschaftsausschusses, des Schulerhalters und des Landesschulrates zu entscheiden.
 
@@ -1165,12 +1166,12 @@ Bundes-Bildungsanstalt für Sozialpädagogik.
 (4) Bei berufsbildenden höheren Bundesschulen für Berufstätige ist der im Abs. 2 angeführten Bezeichnung der Ausdruck „für Berufstätige“ anzufügen.
 
 ## § 128a
-<!-- {"label":"§ 128a","id":"NOR40182190","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 128a","id":"NOR40212175","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **IIa. HAUPTSTÜCK**
 **Zweckgebundene Gebarung, Teilrechtsfähigkeit**
 **Schulraumüberlassung**
-§ 128a. (1) Die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, sind ermächtigt, Teile der Schul- bzw. der Heimliegenschaft samt Inventar für nichtschulische Zwecke an Dritte zu überlassen, sofern dadurch die Erfüllung der Aufgaben der österreichischen Schule (§ 2) nicht beeinträchtigt wird. Dabei sind Überlassungen für kreative, künstlerische, musische und sportliche Zwecke sowie für Zwecke der Erwachsenenbildung und des Volksbüchereiwesens im Sinne des Bundes-Sportförderungsgesetzes 2013, BGBl. I Nr. 100/2013, des Kunstförderungsgesetzes, BGBl. Nr. 146/1988, und des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, des Bundes-Jugendförderungsgesetzes, BGBl. I Nr. 126/2000, jeweils in der geltenden Fassung, sowie Überlassungen für Zwecke im Rahmen der Teilrechtsfähigkeit gemäß § 128c vorrangig zu behandeln.
+§ 128a. (1) Die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, sind ermächtigt, Teile der Schul- bzw. der Heimliegenschaft samt Inventar für nichtschulische Zwecke an Dritte zu überlassen, sofern dadurch die Erfüllung der Aufgaben der österreichischen Schule (§ 2) nicht beeinträchtigt wird. Dabei sind Überlassungen für kreative, künstlerische, musische und sportliche Zwecke sowie für Zwecke der Erwachsenenbildung und des Volksbüchereiwesens im Sinne des Bundes-Sportförderungsgesetzes 2017, BGBl. I Nr. 100/2017, des Kunstförderungsgesetzes, BGBl. Nr. 146/1988, und des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, des Bundes-Jugendförderungsgesetzes, BGBl. I Nr. 126/2000, jeweils in der geltenden Fassung, sowie Überlassungen für Zwecke im Rahmen der Teilrechtsfähigkeit gemäß § 128c vorrangig zu behandeln.
 (2) Für die Überlassung von Teilen der Liegenschaft gemäß Abs. 1 ist ein mindestens angemessenes Entgelt (insbesondere Mietzins, Beiträge für den Betriebsaufwand, Umsatzsteuer) einzuheben.
 (3) Abweichend von Abs. 2 ist bei Überlassung von Teilen der Schulliegenschaft für Zwecke gemäß Abs. 1 zweiter Satz ein Beitrag in der Höhe des durch die Überlassung entstandenen Mehraufwandes einzuheben. § 22 des Bundes-Sportförderungsgesetzes 2013 betreffend die Überlassung gegen jederzeitigen Widerruf bleibt unberührt.
 (4) Abweichend von Abs. 2 und 3 kann die Überlassung von Teilen der Schulliegenschaft für Zwecke, die im Interesse der Schule oder des Schülerheimes, insbesondere im kreativen, künstlerischen, musischen und sportlichen Bereich, gelegen sind, unentgeltlich erfolgen. Ein allenfalls dennoch eingehobener Überlassungsbeitrag darf jedoch den Betriebsaufwand nicht übersteigen.
@@ -1239,8 +1240,15 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 **Übergangsbestimmung betreffend Schulversuche**
 § 130b. Schulversuche auf der Grundlage des § 7 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 138/2017 enden zu dem in der Bewilligung des Schulversuches vorgesehenen Zeitpunkt, spätestens jedoch mit Ablauf des 31. August 2025. § 7 Abs. 4 ist anzuwenden.
 
+## § 130c
+<!-- {"label":"§ 130c","id":"NOR40212177","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+
+**Stufenweise Umsetzung Mittelschule**
+§ 130c. (1) An Neuen Mitteschulen können die §§ 8a, 21a sowie 21b dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018 bereits im Schuljahr 2019/20 angewendet werden. Dabei ist § 7 Abs. 1 erster Satz, 2, 3 erster Satz, 5 und 6 anzuwenden. Darüber hinaus darf eine Durchführung an einer Schule nur erfolgen, wenn die Erziehungsberechtigten von mindestens der Hälfte der Schülerinnen und Schüler und mindestens die Hälfte der Lehrerinnen und Lehrer der betreffenden Schule zustimmen. Die zuständige Schulbehörde hat die Durchführung zu betreuen und zu beaufsichtigen.
+(2) Für Aufnahmsbewerberinnen und Aufnahmsbewerber an allgemeinbildenden höheren und berufsbildenden mittleren und höheren Schulen, die die Hauptschule bis Ablauf des Schuljahres 2018/19 oder die Neue Mittelschule bis Ablauf des Schuljahres 2019/20 oder die Pflichtschulabschluss-Prüfung nach dem Pflichtschulabschluss-Prüfungs-Gesetz, BGBl. I Nr. 72/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 oder einer früheren Fassung, bis Ablauf des Schuljahres 2022/23 abgeschlossen haben, gelten die §§ 40, 55 und 68 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2018.
+
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40203721","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 131","id":"NOR40212176","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1402,6 +1410,12 @@ Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2
   - a) Alle wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schüler aufgenommene Schüler sind gemäß § 8h Abs. 2 in Deutschförderklassen zu unterrichten,
   - b) die Feststellung der Kenntnisse der Unterrichtssprache hat durch den Schulleiter zu erfolgen,
   - c) der Unterricht in den Deutschförderklassen hat gemäß der am Schulstandort autonom vom Schulleiter zu treffenden Entscheidung nach dem Lehrplan-Zusatz „für Schülerinnen und Schüler mit nichtdeutscher Muttersprache“ oder nach einem bereits verordneten Lehrplan für die Deutschförderklasse zu erfolgen.
+(38) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 101/2018 geänderten oder eingefügten Bestimmungen und das Außerkrafttreten der durch dieses Bundesgesetz entfallenen Bestimmungen gilt Folgendes:
+- 1. Der Schlussteil des § 31, § 128a Abs. 1 sowie § 130c samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 3 Abs. 4 Z 2 (in der Fassung der Z 1) und Abs. 6 Z 1 (in der Fassung der Z 3), § 8 lit. g sublit. cc sowie lit. p, § 10 Abs. 3, § 22, § 23 Abs. 1 und 2, § 33a Abs. 1, § 39 Abs. 2 sowie § 130d samt Überschrift treten mit 1. September 2019 in Kraft; gleichzeitig treten § 3 Abs. 4 Z 2 und der 2. Unterabschnitt im II. Hauptstück Teil A Abschnitt I außer Kraft,
+- 3. (Grundsatzbestimmung) § 12 Abs. 2a Z 2, § 24 Abs. 3, § 25 Abs. 1 lit. b sowie Abs. 3, 4 und 6, § 26 sowie § 31 Z 2 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind innerhalb eines Jahres zu erlassen und mit 1. September 2020 in Kraft zu setzen; abweichend davon sind die Regelungen zum Entfall der Hauptschule spätestens mit 1. September 2019 in Kraft zu setzen,
+- 4. die Überschrift des Unterabschnittes 2a im II. Hauptstück Teil A Abschnitt I, § 3 Abs. 4 Z 2 (in der Fassung der Z 2) und Abs. 6 Z 1 (in der Fassung der Z 2), § 8 lit. o, § 8a Abs. 1 Z 5, § 21a samt Überschrift, die Überschrift betreffend § 21b, § 21b Abs. 1, 2, 3 und 4, die Überschrift betreffend § 21d, § 21d Abs. 1, 2, 2a, 3 und 4, § 21e samt Überschrift, § 21f samt Überschrift, § 21g Abs. 1 und 2, § 21h, § 23 Abs. 1 und 2, § 40 Abs. 2 und 3, § 46 Abs. 2, § 47 Abs. 3, § 55 Abs. 1 und 1a, § 68 Abs. 1 sowie § 131a Abs. 1 treten mit 1. September 2020 in Kraft; gleichzeitig tritt § 40 Abs. 3a außer Kraft,
+- 5. (Grundsatzbestimmung) § 28 Abs. 2 und § 30 Abs. 3 erster Satz treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen eines Jahres zu erlassen und mit 1. September 2020 in Kraft zu setzen.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR40136134","since":"2013-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
@@ -1434,17 +1448,17 @@ Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2
 Am Öffentlichen Gymnasium der Stiftung Theresianische Akademie in Wien darf in der 6. bis 8. Klasse eine dritte lebende Fremdsprache als Pflichtgegenstand geführt werden.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR40163232","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"Art. 5","id":"NOR40212014","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Artikel V**
 **(Anm.: aus BGBl. Nr. 323/1975, zu BGBl. Nr. 242/1962)**
 Für das Bundes-Blindenerziehungsinstitut in Wien, das Bundesinstitut für Gehörlosenbildung in Wien und die Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich wird in Abweichung vom II. Hauptstück Teil A Abschnitt I Z. 3 lit. b und Teil B Abschnitt I lit. b des Schulorganisationsgesetzes als unmittelbar anzuwendendes Bundesrecht bestimmt:
 - 1. Für das Bundes-Blindenerziehungsinstitut und das Bundesinstitut für Gehörlosenbildung in Wien:
   - a) Das Bundes-Blindenerziehungsinstitut in Wien ist eine Sonderschule für blinde Kinder, das Bundesinstitut für Gehörlosenbildung in Wien eine Sonderschule für Gehörlose. Diesen Sonderschulen können auch Klassen für mehrfach behinderte Kinder angeschlossen werden.
-  - b) Diese Sonderschulen umfassen 8 Schulstufen; der Anschluß der 9. Schulstufe in der Form des Polytechnischen Lehrganges ist möglich. Die Einteilung in Klassen hat sich nach dem Alter und der Bildungsfähigkeit der Schüler zu richten. Insoweit der Unterricht nach dem Lehrplan der Volksschule oder der Hauptschule oder des Polytechnischen Lehrganges erfolgt, hat jeder Schulstufe eine Klasse zu entsprechen. Sofern hiefür nicht genügend Schüler zur Verfügung stehen, kann der Unterricht nach dem Lehrplan der Volksschule für mehrere Schulstufen jeweils in einer Klasse erfolgen; wird der Unterricht für mehrere Schulstufen in einer Klasse zusammengefaßt, so sind solche Klassen in Abteilungen zu gliedern, wobei eine Abteilung eine oder mehrere – in der Regel aufeinanderfolgende – Schulstufen zu umfassen hat.
-  - c) Der Unterricht nach dem Lehrplan der Hauptschule und des Polytechnischen Lehrganges ist durch Fachlehrer, der übrige Unterricht – abgesehen von einzelnen Unterrichtsgegenständen und einzelnen Unterrichtsstunden – durch einen Klassenlehrer zu erteilen. Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, werden hiedurch nicht berührt.
+  - b) Diese Sonderschulen umfassen 8 Schulstufen; der Anschluß der 9. Schulstufe in der Form der Polytechnischen Schule oder eines Berufsvorbereitungsjahres ist möglich. Die Einteilung in Klassen hat sich nach dem Alter und der Bildungsfähigkeit der Schüler zu richten. Insoweit der Unterricht nach dem Lehrplan der Volksschule oder der Hauptschule oder der Polytechnischen Schule erfolgt, hat jeder Schulstufe eine Klasse zu entsprechen. Sofern hiefür nicht genügend Schüler zur Verfügung stehen, kann der Unterricht nach dem Lehrplan der Volksschule für mehrere Schulstufen jeweils in einer Klasse erfolgen; wird der Unterricht für mehrere Schulstufen in einer Klasse zusammengefaßt, so sind solche Klassen in Abteilungen zu gliedern, wobei eine Abteilung eine oder mehrere – in der Regel aufeinanderfolgende – Schulstufen zu umfassen hat.
+  - c) Der Unterricht nach dem Lehrplan der Hauptschule und der Polytechnischen Schule ist durch Fachlehrer, der übrige Unterricht – abgesehen von einzelnen Unterrichtsgegenständen und einzelnen Unterrichtsstunden – durch einen Klassenlehrer zu erteilen. Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, werden hiedurch nicht berührt.
   - d) Für das Bundes-Blindenerziehungsinstitut und das Bundes-Taubstummeninstitut sind je ein Leiter und die erforderlichen weiteren Lehrer zu bestellen.
-  - e) Die Zahl der Schüler in einer Klasse darf 8 nicht übersteigen. Soweit der Unterricht nach dem Lehrplan der Hauptschule oder des Polytechnischen Lehrganges erfolgt, sind in Pflichtgegenständen mit Leistungsgruppen Schülergruppen einzurichten, deren Zahl die Anzahl der Klassen der betreffenden Behinderungsart auf einer Schulstufe um 1 überschreiten darf. Die durchschnittliche Mindestzahl der Schüler für die Einrichtung von Schülergruppen hat der zuständige Bundesminister unter Bedachtnahme auf die Behinderungsart und die Anforderungen im betreffenden Pflichtgegenstand sowie die regionalen Verhältnisse durch Verordnung festzulegen. Die Höchstzahl der Schüler in einer Schülergruppe darf die Zahl 8 nicht übersteigen.
+  - e) Die Zahl der Schüler in einer Klasse darf 8 nicht übersteigen. Soweit der Unterricht nach dem Lehrplan der Hauptschule oder der Polytechnischen Schule erfolgt, sind in Pflichtgegenständen mit Leistungsgruppen Schülergruppen einzurichten, deren Zahl die Anzahl der Klassen der betreffenden Behinderungsart auf einer Schulstufe um 1 überschreiten darf. Die durchschnittliche Mindestzahl der Schüler für die Einrichtung von Schülergruppen hat der zuständige Bundesminister unter Bedachtnahme auf die Behinderungsart und die Anforderungen im betreffenden Pflichtgegenstand sowie die regionalen Verhältnisse durch Verordnung festzulegen. Die Höchstzahl der Schüler in einer Schülergruppe darf die Zahl 8 nicht übersteigen.
   - f) Insoweit die Ausführungsgesetzgebung keine Trennung des Unterrichtes in Bewegung und Sport nach Geschlechtern an Sonderschulen vorsieht (§ 8b des Schulorganisationsgesetzes), kann der Leiter den gemeinsamen Unterricht von Knaben und Mädchen in Bewegung und Sport anordnen.
 - 2. Für die Bundes-Berufsschule für Uhrmacher in Karlstein:
   - a) Die Bundes-Berufsschule für Uhrmacher umfaßt so viele Schulstufen wie es der Dauer des Lehrverhältnisses für den Lehrberuf „Uhrmacher“ entspricht, wobei jeder Schulstufe, soweit es die Schülerzahl zuläßt, eine Klasse zu entsprechen hat. Bei zu geringer Schülerzahl können mehrere Schulstufen in einer Klasse zusammengefaßt werden; solche Klassen sind in Abteilungen zu gliedern, wobei eine Abteilung eine oder mehrere – in der Regel aufeinanderfolgende – Schulstufen zu umfassen hat.
@@ -1454,19 +1468,8 @@ Für das Bundes-Blindenerziehungsinstitut in Wien, das Bundesinstitut für Gehö
   - e) Die Schüler sind im betriebswirtschaftlichen und fachtheoretischen Unterricht durch die Einrichtung von Leistungsgruppen zu fördern, sofern hiefür eigene Schülergruppen eingerichtet werden. Die Voraussetzungen für die Einrichtung von Schülergruppen hat der zuständige Bundesminister unter Bedachtnahme auf die im § 51 Abs. 3 des Schulorganisationsgesetzes genannten Mindestvoraussetzungen sowie die regionalen Verhältnisse durch Verordnung festzulegen.
 - 3. § 4 Abs. 4 und § 8a Abs. 3 des Schulorganisationsgesetzes finden keine Anwendung.
 
-## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161640","since":"1993-09-01"} -->
-
-**Artikel VI**
-**(Anm.: aus BGBl. Nr. 323/1975, zu BGBl. Nr. 242/1962)**
-(1) Am Bundesrealgymnasium in Reutte/Tirol darf in der Oberstufe eine Sonderform mit zusätzlicher Ausbildung in Metallurgie geführt werden.
-(2) Auf die Sonderform gemäß Abs. 1 finden die Bestimmungen des II. Hauptstückes Abschnitt II des Schulorganisationsgesetzes mit der Maßgabe sinngemäß Anwendung, daß
-- a) als zusätzliche Aufgabe eine Ausbildung in Metallurgie tritt,
-- b) der Lehrplan auf diese zusätzliche Aufgabe Bedacht zu nehmen hat und
-- c) der Ausbildungsgang um eine Schulstufe gegenüber der Normalform verlängert ist.
-
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40212100","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"Art. 7","id":"NOR40212125","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Artikel VII**
 **(Anm.: aus BGBl. Nr. 323/1975 zu BGBl. Nr. 242/1962)**
@@ -1477,5 +1480,9 @@ Für das Bundes-Blindenerziehungsinstitut in Wien, das Bundesinstitut für Gehö
   - d) im übrigen mit 1. September 1976.
 (1a) Artikel V Z 1 lit. f dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 tritt mit 1. September 2006 in Kraft.
 (1b) Artikel V Z 1 lit. d und e sowie Z 2 lit. e in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2014 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(1c) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 101/2018 geänderten oder eingefügten Bestimmungen und das Außerkrafttreten der durch dieses Bundesgesetz entfallenen Bestimmungen gilt Folgendes:
+- 1. Artikel V Z 1 lit. b (in der Fassung der Z 1 und 2), c und e (in der Fassung der Z 2) tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft, gleichzeitig tritt Artikel VI außer Kraft,
+- 2. Artikel V Z 1 lit. b, c und e (in der Fassung der Z 3) tritt mit 1. September 2019 in Kraft,
+- 3. Artikel V Z 1 lit. e (in der Fassung der Z 4) sowie Z 2 lit. e tritt mit 1. September 2020 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, sowie mit der Wahrnehmung der dem Bund gemäß Artikel 14 Abs. 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte auf dem durch dieses Bundesgesetz geregelten Gebiet ist der Bundesminister für Bildung und Frauen betraut, soweit Abs. 3 nicht anderes bestimmt.
 (3) Mit der Vollziehung des Art. I Z. 23 und 41, soweit diese die Vorbereitung und Erlassung von Verordnungen auf Grund der §§ 41 Abs. 2 und 69 Abs. 2 betreffen, ist der Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung betraut.
