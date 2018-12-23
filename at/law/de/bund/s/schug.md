@@ -222,10 +222,10 @@ Ein Ausschluss gemäß Z 2 darf nur dann erfolgen, wenn auf Grund des bisherigen
 (4) Schüler, die aus dem Grunde des Abs. 3 Z 2 und 3 an einer Schulveranstaltung nicht teilnehmen, sind vom Schulleiter nach Möglichkeit einer anderen Klasse zu einem ersatzweisen Schulbesuch zuzuweisen. Die Beurteilung der Erreichung des Lehrzieles der betreffenden Schulstufe hat ohne Rücksicht auf die Nichtteilnahme an der Schulveranstaltung zu erfolgen.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40196943","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 13a","id":"NOR40212045","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Schulbezogene Veranstaltungen**
-§ 13a. (1) Veranstaltungen, die nicht Schulveranstaltungen im Sinne des § 13 sind, können zu schulbezogenen Veranstaltungen erklärt werden, wenn sie auf einem lehrplanmäßigen Unterricht aufbauen und der Erfüllung der Aufgabe der österreichischen Schule gemäß § 2 des Schulorganisationsgesetzes dienen und eine Gefährdung der Schüler weder in sittlicher noch in körperlicher Hinsicht zu befürchten ist. Die Erklärung einer Veranstaltung zu einer schulbezogenen Veranstaltung obliegt dem Klassen- bzw. Schulforum (§ 63a) bzw. dem Schulgemeinschaftsausschuss (§ 64) und darf nur erfolgen, sofern die hiefür erforderlichen Lehrer sich zur Durchführung bereit erklären, die Finanzierung sichergestellt ist und allenfalls erforderliche Zustimmungen anderer Stellen eingeholt worden sind; das Vorliegen der Voraussetzungen ist vom Schulleiter festzustellen.
+§ 13a. (1) Veranstaltungen, die nicht Schulveranstaltungen im Sinne des § 13 sind, können zu schulbezogenen Veranstaltungen erklärt werden, wenn sie auf einem lehrplanmäßigen Unterricht aufbauen und der Erfüllung der Aufgabe der österreichischen Schule gemäß § 2 des Schulorganisationsgesetzes dienen und eine Gefährdung der Schüler weder in sittlicher noch in körperlicher Hinsicht zu befürchten ist. Die Erklärung einer Veranstaltung zu einer schulbezogenen Veranstaltung obliegt dem Klassen- bzw. Schulforum (§ 63a) bzw. dem Schulgemeinschaftsausschuss (§ 64) und darf nur erfolgen, sofern die hiefür erforderlichen Lehrer sich zur Durchführung bereit erklären, die Finanzierung sichergestellt ist und allenfalls erforderliche Zustimmungen anderer Stellen eingeholt worden sind; das Vorliegen der Voraussetzungen ist vom Schulleiter festzustellen. Darüber hinaus kann die zuständige Schulbehörde eine Veranstaltung zu einer schulbezogenen Veranstaltung erklären, sofern mehr als eine Schule davon betroffen ist.
 (2) Die Teilnahme an schulbezogenen Veranstaltungen bedarf der vorhergehenden Anmeldung durch den Schüler. Die Teilnahme ist zu untersagen, wenn
 - 1. der Schüler die für die Teilnahme an der schulbezogenen Veranstaltung erforderlichen Voraussetzungen nicht erbringt oder
 - 2. wenn auf Grund des bisherigen Verhaltens des Schülers eine Gefährdung der Sicherheit des Schülers oder anderer Personen mit großer Wahrscheinlichkeit zu erwarten ist oder
@@ -332,7 +332,7 @@ geben.
 (7) Das zuständige Regierungsmitglied hat durch Verordnung die näheren Bestimmungen über Form, Inhalt und Durchführung der Bewertungsgespräche sowie über die Gestaltung der Semester- und Jahresinformationen zu erlassen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40196946","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 19","id":"NOR40213097","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Information der Erziehungsberechtigten von Schülerinnen und Schülern ab der 4. Schulstufe sowie der Lehrberechtigten**
 § 19. (1) Die Erziehungsberechtigten von Schülern ab der 4. Schulstufe sind von der Beurteilung der Leistungen des Schülers durch Schulnachrichten im Sinne der folgenden Bestimmungen in Kenntnis zu setzen. Darüber hinaus ist den Erziehungsberechtigten dieser Schüler an allgemeinbildenden Pflichtschulen durch zwei Sprechtage im Unterrichtsjahr, an allen anderen Schularten – ausgenommen an Berufsschulen – durch die wöchentliche Sprechstunde des einzelnen Lehrers sowie bei Bedarf durch Sprechtage Gelegenheit zu Einzelaussprachen zu geben. An allgemeinbildenden Pflichtschulen haben die Lehrer den Erziehungsberechtigten, an Berufsschulen den Erziehungsberechtigten und den Lehrberechtigten auf deren Verlangen zu Einzelaussprachen zur Verfügung zu stehen.
@@ -345,7 +345,7 @@ geben.
 (3b) Wenn darüber hinaus die Leistungen eines Schülers in der 7. und 8. Schulstufe der Neuen Mittelschule in der Vertiefung eines differenzierten Pflichtgegenstandes in dem Ausmaß nachlassen, dass er am Ende des Jahres nur mehr nach den Anforderungen der grundlegenden Allgemeinbildung zu beurteilen wäre, ist dies den Erziehungsberechtigten unverzüglich mitzuteilen und dem Schüler sowie den Erziehungsberechtigten vom Klassenvorstand oder vom unterrichtenden Lehrer Gelegenheit zu einem beratenden Gespräch über die Fördermöglichkeiten im Sinne des Abs. 3a zu geben. § 12 Abs. 6a ist zu beachten.
 (4) Wenn das Verhalten eines Schülers auffällig ist, wenn der Schüler seine Pflichten gemäß § 43 Abs. 1 in schwer wiegender Weise nicht erfüllt oder wenn es die Erziehungssituation sonst erfordert, ist dies den Erziehungsberechtigten unverzüglich mitzuteilen und dem Schüler sowie den Erziehungsberechtigten vom Klassenvorstand oder vom unterrichtenden Lehrer im Sinne des § 48 Gelegenheit zu einem beratenden Gespräch zu geben (Frühinformationssystem). Dabei sind insbesondere Fördermaßnahmen zur Verbesserung der Verhaltenssituation (zB individuelles Förderkonzept, Ursachenklärung und Hilfestellung durch die Schulpsychologie-Bildungsberatung und den schulärztlichen Dienst) zu erarbeiten und zu beraten. Dies gilt für Berufsschulen mit der Maßgabe, dass die Verständigung auch an den Lehrberechtigten zu ergehen hat; diese Verständigungspflicht besteht nicht an lehrgangsmäßigen Berufsschulen mit einer geringeren Dauer als acht Wochen.
 (5) An Schularten mit Leistungsgruppen ist den Erziehungsberechtigten die Umstufung in eine andere Leistungsgruppe während des Unterrichtsjahres innerhalb von einer Woche mitzuteilen.
-(6) In den Fällen der vorstehenden Absätze treten an die Stelle der Erziehungsberechtigten die Schüler selbst, wenn sie eigenberechtigt sind.
+(6) In den Fällen der vorstehenden Absätze treten an die Stelle der Erziehungsberechtigten die Schülerin oder der Schüler selbst, wenn sie volljährig sind.
 (7) Die Verständigungen gemäß den Abs. 1 bis 6 haben ausschließlich Informationscharakter.
 (8) In der 4. Schulstufe (ausgenommen an Sonderschulen mit eigenem Lehrplan) und in der 8. Schulstufe, in der Neuen Mittelschule auch bereits in der 7. Schulstufe, sind die Erziehungsberechtigten gegen Ende des ersten Semesters oder am Beginn des zweiten Semesters des Unterrichtsjahres über den nach den Interessen und Leistungen des Schülers empfehlenswerten weiteren Bildungsweg mündlich zu informieren. Die Erziehungsberechtigten sind von der Informationsmöglichkeit nachweislich in Kenntnis zu setzen. Sofern eine mündliche Information nicht möglich ist und eine Information dennoch geboten erscheint, kann diese schriftlich erfolgen. Die Information hat an Schulen mit Klassenlehrersystem auf Grund einer Beratung der Schulkonferenz und an den übrigen Schulen auf Grund einer Beratung der Klassenkonferenz zu erfolgen.
 (9) Ist ein Fernbleiben des Schülers vom Unterricht in besonderer Weise gegeben, ist mit den Erziehungsberechtigten Verbindung aufzunehmen.
@@ -359,13 +359,13 @@ geben.
 (3) Im Rahmen der individuellen Lernbegleitung sind methodisch-didaktische Anleitungen und Beratungen zu geben sowie Unterstützung zur Bewältigung der Lehrplananforderungen bereitzustellen. Bei der Planung von Lernsequenzen und der Sicherstellung einer geeigneten individuellen Lernorganisation ist im Besonderen auch auf die Festlegung von lernökonomisch sinnvoll abgestimmten Prüfungsterminen (insbesondere von Semesterprüfungen) zu achten. Der Lernprozess des Schülers ist laufend zu beobachten und durch didaktische Hinweise zu unterstützen. In periodischen Abständen sind Beratungsgespräche in der erforderlichen Zahl, allenfalls unter Hinzuziehung anderer Lehrer, der Erziehungsberechtigten oder sonstiger Personen zu führen und Lernüberprüfungen durchzuführen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40203767","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40213098","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Leistungsbeurteilung für eine Schulstufe**
 § 20. (1) Der Beurteilung der Leistungen eines Schülers in einem Unterrichtsgegenstand auf einer ganzen Schulstufe hat der Lehrer alle in dem betreffenden Unterrichtsjahr erbrachten Leistungen (§ 18) zugrunde zu legen, wobei dem zuletzt erreichten Leistungsstand das größere Gewicht zuzumessen ist. Dabei sind die fachliche Eigenart des Unterrichtsgegenstandes und der Aufbau des Lehrstoffes zu berücksichtigen.
 (2) Wenn sich bei längerem Fernbleiben des Schülers vom Unterricht und in ähnlichen Ausnahmefällen auf Grund der nach § 18 Abs. 1 gewonnenen Beurteilung eine sichere Beurteilung für die ganze Schulstufe nicht treffen läßt, hat der Lehrer eine Prüfung durchzuführen, von der der Schüler zwei Wochen vorher zu verständigen ist (Feststellungsprüfung). Dabei ist im Fall des Besuches einer Deutschförderklasse während des ersten Semesters und der Fortsetzung des Schulbesuches als ordentlicher Schüler ohne besondere Sprachförderung im zweiten Semester das Ergebnis des standardisierten Testverfahrens gemäß § 18 Abs. 14 nach Maßgabe der lehrplanmäßigen Übereinstimmung in die Leistungsbeurteilung für die betreffende Schulstufe einzubeziehen.
 (3) Wenn ein Schüler ohne eigenes Verschulden so viel vom Unterricht versäumt, daß die erfolgreiche Ablegung der Prüfung (Abs. 2) nicht zu erwarten ist, ist sie ihm vom Schulleiter auf mindestens acht, höchstens zwölf Wochen bei lehrgangsmäßigen Berufsschulen höchstens bis zum Beginn des nächsten der Schulstufe entsprechenden Lehrganges im nächsten Schuljahr zu stunden (Nachtragsprüfung). Hat der Schüler die Nachtragsprüfung nicht bestanden, ist er auf Antrag innerhalb von zwei Wochen zu einer Wiederholung der Nachtragsprüfung zuzulassen; der Antrag ist spätestens am dritten Tag nach Ablegung dieser Prüfung zu stellen.
-(4) Wenn ein Schüler an einer berufsbildenden mittleren oder höheren Schule im praktischen Unterricht oder an einer Bildungsanstalt für Elementarpädagogik oder für Sozialpädagogik in Kindergarten-, Hort- oder Heimpraxis oder Leibeserziehung oder Bewegungserziehung; Bewegung und Sport mehr als das Achtfache der wöchentlichen Stundenzahl eines Pflichtgegenstandes in einem Unterrichtsjahr versäumt, ist ihm Gelegenheit zu geben, die in diesem Pflichtgegenstand geforderten Kenntnisse und Fertigkeiten durch eine Prüfung nachzuweisen, sofern er die Versäumnisse durch eine facheinschlägige praktische Tätigkeit nachgeholt hat. Ist das Nachholen dieser praktischen Tätigkeit während des Unterrichtsjahres nicht möglich, so hat dies in Form einer vierwöchigen facheinschlägigen Ferialpraxis zu erfolgen; in diesem Fall kann die Prüfung zu Beginn des folgenden Schuljahres abgelegt werden. Bei Nichtablegen der Prüfung ist der Schüler in diesem Pflichtgegenstand nicht zu beurteilen.
+(4) Wenn ein Schüler an einer berufsbildenden mittleren oder höheren Schule im praktischen Unterricht oder an einer Bildungsanstalt für Elementarpädagogik oder für Sozialpädagogik in praktischem Unterricht (Praxis, Kindergartenpraxis, Hortpraxis, Heimpraxis ua.) oder Leibeserziehung oder Bewegungserziehung; Bewegung und Sport mehr als das Achtfache der wöchentlichen Stundenzahl eines Pflichtgegenstandes in einem Unterrichtsjahr versäumt, ist ihm Gelegenheit zu geben, die in diesem Pflichtgegenstand geforderten Kenntnisse und Fertigkeiten durch eine Prüfung nachzuweisen, sofern er die Versäumnisse durch eine facheinschlägige praktische Tätigkeit nachgeholt hat. Ist das Nachholen dieser praktischen Tätigkeit während des Unterrichtsjahres nicht möglich, so hat dies in Form einer vierwöchigen facheinschlägigen Ferialpraxis zu erfolgen; in diesem Fall kann die Prüfung zu Beginn des folgenden Schuljahres abgelegt werden. Bei Nichtablegen der Prüfung ist der Schüler in diesem Pflichtgegenstand nicht zu beurteilen.
 (5) Über den Verlauf einer Feststellungsprüfung, einer Nachtragsprüfung und einer Prüfung gemäß Abs. 4, hat der Lehrer eine schriftliche Aufzeichnung zu führen.
 (6) Im Zeitraum von Mittwoch bis Freitag der zweiten Woche vor Ende des Unterrichtsjahres hat eine Klassenkonferenz zur Beratung über die Leistungsbeurteilung der Schüler stattzufinden. Die Entscheidungen der Klassenkonferenz über die Nichtberechtigung zum Aufsteigen in die nächsthöhere Schulstufe oder den nicht erfolgreichen Abschluß der letzten Stufe der besuchten Schulart (§ 25) sind spätestens am folgenden Tag unter Angabe der Gründe und Beifügung einer Belehrung über die Widerspruchsmöglichkeit dem Schüler bekanntzugeben.
 (6a) Weiters hat die Klassenkonferenz gemäß Abs. 6 an der Neuen Mittelschule in der 8. Schulstufe nach Maßgabe der Aufnahmsvoraussetzungen des Schulorganisationsgesetzes festzustellen, ob die Berechtigungen zum Übertritt in eine mindestens dreijährige mittlere Schule oder in eine höhere Schule – allenfalls unter der Bedingung der erfolgreichen Ablegung einer Wiederholungsprüfung – vorliegt. Dabei sind die Beurteilungen in den übrigen Unterrichtsgegenständen sowie die ergänzende differenzierende Leistungsbeschreibung gemäß § 22 Abs. 1a zu berücksichtigen. Die Entscheidungen der Klassenkonferenz über die Nichtberechtigung zum Übertritt in eine der genannten Schulen sind spätestens am folgenden Tag unter Angabe der Gründe dem Schüler bekanntzugeben.
@@ -738,7 +738,7 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 (8) Auf Ansuchen des Schülers kann der Schulleiter die Verlängerung der Dauer für den Abschluß einer mindestens dreistufigen mittleren oder höheren Schule um ein weiteres Schuljahr bewilligen, wenn der längere Schulbesuch durch Krankheit, Wiederholung einer Schulstufe gemäß § 27 Abs. 2 oder gleichwertige Gründe bedingt ist.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40185144","since":"2017-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 33","id":"NOR40213099","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Beendigung des Schulbesuches**
 § 33. (1) Ein Schüler hört auf, Schüler einer Schule zu sein, wenn er die lehrplanmäßig letzte Schulstufe abgeschlossen hat. Wenn ein Schüler zur Wiederholung der lehrplanmäßig letzten Schulstufe berechtigt ist (§ 27) und von diesem Recht Gebrauch macht, bleibt er bis zum Abschluß der Wiederholung weiterhin Schüler.
@@ -749,7 +749,7 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 - d) mit dem Zeitpunkt, in dem feststeht, daß ein Schüler im Falle des Weiterbesuches die gemäß § 32 zulässige Höchstdauer des Schulbesuches überschreitet;
 - e) mit dem Eintritt der Rechtskraft eines Ausschlusses (§ 49) oder eines Widerrufes der vorzeitigen Aufnahme in die Volksschule bzw. der Abmeldung vom Besuch der 1. Schulstufe (§ 7 Abs. 8 des Schulpflichtgesetzes 1985);
 - f) wenn er die 1. Stufe einer berufsbildenden mittleren oder höheren Schule mit vier oder mehr „Nicht genügend“ in Pflichtgegenständen abgeschlossen hat;
-- g) wenn er als Schüler einer zumindest dreijährigen mittleren oder höheren Schule in mehr als drei Pflichtgegenständen der 10. bis einschließlich der vorletzten Schulstufe gemäß § 23a Abs. 3 zweiter Satz eine Semesterprüfung (bis zu dritte Wiederholung) zwischen der Beurteilungskonferenz der letzten Schulstufe (§ 20 Abs. 6) und dem Beginn der Klausurprüfung oder an den für die Durchführung der Wiederholungsprüfungen (§ 23) vorgesehenen Tagen abzulegen hätte.
+- g) wenn er als Schüler einer zumindest dreijährigen mittleren oder höheren Schule in mehr als drei Pflichtgegenständen der 10. bis einschließlich der vorletzten Schulstufe gemäß § 23a Abs. 3 dritter Satz eine Semesterprüfung (bis zu dritte Wiederholung) zwischen der Beurteilungskonferenz der letzten Schulstufe (§ 20 Abs. 6) und dem Beginn der Klausurprüfung oder an den für die Durchführung der Wiederholungsprüfungen (§ 23) vorgesehenen Tagen abzulegen hätte.
 (3) Der Zeitpunkt und der Grund der Beendigung des Schulbesuches sind auf dem Jahreszeugnis (§ 22 Abs. 1) oder dem Semesterzeugnis (§ 22a Abs. 1), wenn jedoch das Ende des Schulbesuches nicht mit dem Abschluß einer Schulstufe zusammenfällt, auf der Schulbesuchsbestätigung (§ 22 Abs. 10) ersichtlich zu machen.
 (4) Wenn ein Schüler den Besuch einer allgemeinbildenden höheren Schule gemäß Abs. 2 lit. d beendet, darf er in eine andere allgemeinbildende höhere Schule nicht aufgenommen werden, ausgenommen in ein Aufbaugymnasium oder realgymnasium. Die erwähnte Ausnahme findet jedoch auf Schüler, die die zulässige Höchstdauer des Schulbesuches in einem Aufbaugymnasium oder realgymnasium überschreiten, keine Anwendung.
 (5) Wenn ein Schüler den Besuch einer berufsbildenden mittleren oder höheren Schule gemäß Abs. 2 lit. d und f beendet, darf er in eine Schule gleicher Fachrichtung nicht aufgenommen werden.
@@ -1430,25 +1430,25 @@ Maßnahmen gemäß Z 1 und 3 bedürfen der Zustimmung der einsichts- und urteils
 (3) Die Maßnahmen nach Abs. 1 Z 1, 3 und 4 werden im Wege der Privatwirtschaftsverwaltung durchgeführt.
 
 ## § 66b
-<!-- {"label":"§ 66b","id":"NOR40196976","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 66b","id":"NOR40212113","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Ausübung ärztlicher Tätigkeiten nach § 50a Abs. 1 des Ärztegesetzes 1998 durch Lehrpersonen**
-§ 66b. (1) Die Ausübung einzelner gemäß § 50a Abs. 1 des Ärztegesetzes 1998 (ÄrzteG 1998), BGBl. I Nr. 169/1998, übertragener ärztlicher Tätigkeiten durch Lehrpersonen, in Bezug auf Schülerinnen und Schüler, die an einer Schule im Sinne dieses Bundesgesetzes in deren Obhut stehen, gilt als Ausübung von deren Dienstpflichten. Die Ausübung ärztlicher Tätigkeiten gemäß § 50a ÄrzteG 1998 durch Lehrpersonen erfolgt auf freiwilliger Basis und darf Lehrpersonen nicht angeordnet werden. Neben der Erfüllung sämtlicher Voraussetzungen gemäß § 50a ÄrzteG 1998 ist zusätzlich die Zustimmung der einsichts- und urteilsfähigen Schülerin bzw. des einsichts- und urteilsfähigen Schülers (§ 173 ABGB) oder bei einer nicht einsichts- und urteilsfähigen Schülerin bzw. einem nicht einsichts- und urteilsfähigen Schüler deren bzw. dessen Erziehungsberechtigten erforderlich.
+§ 66b. (1) Die Ausübung einzelner gemäß § 50a Abs. 1 des Ärztegesetzes 1998 (ÄrzteG 1998), BGBl. I Nr. 169/1998, übertragener ärztlicher Tätigkeiten durch Lehrpersonen, in Bezug auf Schülerinnen und Schüler, die an einer Schule im Sinne dieses Bundesgesetzes in deren Obhut stehen, gilt als Ausübung von deren Dienstpflichten. Die Ausübung ärztlicher Tätigkeiten gemäß § 50a ÄrzteG 1998 durch Lehrpersonen erfolgt auf freiwilliger Basis und darf Lehrpersonen nicht angeordnet werden. Neben der Erfüllung sämtlicher Voraussetzungen gemäß § 50a ÄrzteG 1998 ist zusätzlich die Einwilligung der entscheidungsfähigen Schülerin bzw. des entscheidungsfähigen Schülers (§ 173 ABGB) oder bei einer nicht entscheidungsfähigen Schülerin bzw. einem nicht entscheidungsfähigen Schüler deren bzw. dessen Erziehungsberechtigten erforderlich.
 (2) Im Übrigen dürfen Lehrpersonen im Rahmen ihrer dienstlichen Tätigkeiten Schülerinnen und Schülern gegenüber nur dann medizinische Tätigkeiten erbringen, wenn es sich um Tätigkeiten, die jeder Laie erbringen darf, oder um einen Notfall handelt.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12121794","since":"1986-09-06"} -->
+<!-- {"label":"§ 67","id":"NOR40212114","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **16. ABSCHNITT**
 **VERFAHRENSBESTIMMUNGEN**
 **Vertretung durch die Erziehungsberechtigten**
-§ 67. In den Angelegenheiten dieses Bundesgesetzes werden Schüler (Prüfungskandidaten), die nicht eigenberechtigt sind, soweit im folgenden nicht anderes bestimmt ist, von den Erziehungsberechtigten vertreten.
+§ 67. In den Angelegenheiten dieses Bundesgesetzes werden Schüler (Prüfungskandidaten), die nicht volljährig sind, soweit im folgenden nicht anderes bestimmt ist, von den Erziehungsberechtigten vertreten.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40185161","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 68","id":"NOR40212115","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
-**Handlungsfähigkeit des nichteigenberechtigten Schülers**
-§ 68. Ab der 9. Schulstufe ist der nichteigenberechtigte Schüler (Prüfungskandidat) zum selbständigen Handeln in nachstehenden Angelegenheiten befugt, sofern die Kenntnisnahme durch die Erziehungsberechtigten nachgewiesen wird. Die Kenntnisnahme hat an lehrgangsmäßigen Berufsschulen zu entfallen. Die Erziehungsberechtigten können durch Erklärung dem Klassenvorstand gegenüber auf die Kenntnisnahme in allen oder einzelnen in lit. a bis w genannten Angelegenheiten schriftlich verzichten, diesen Verzicht jedoch jederzeit schriftlich widerrufen.
+**Handlungsfähigkeit des minderjährigen Schülers**
+§ 68. Ab der 9. Schulstufe ist der minderjährige Schüler (Prüfungskandidat) zum selbständigen Handeln in nachstehenden Angelegenheiten befugt, sofern er entscheidungsfähig ist und die Kenntnisnahme durch die Erziehungsberechtigten nachgewiesen wird. Die Kenntnisnahme hat an lehrgangsmäßigen Berufsschulen zu entfallen. Die Erziehungsberechtigten können durch Erklärung dem Klassenvorstand gegenüber auf die Kenntnisnahme in allen oder einzelnen in lit. a bis w genannten Angelegenheiten schriftlich verzichten, diesen Verzicht jedoch jederzeit schriftlich widerrufen.
 - a) Ansuchen um Befreiung vom Besuch einzelner Pflichtgegenstände (§ 4 Abs. 4),
 - b) Ansuchen um Bewilligung zur Ablegung der Aufnahms- oder Eignungsprüfung im Herbsttermin oder zu einem späteren Zeitpunkt (§ 6 Abs. 3),
 - c) Verlangen auf Ausstellung eines Zeugnisses gemäß § 8 Abs. 3,
@@ -1465,7 +1465,7 @@ Maßnahmen gemäß Z 1 und 3 bedürfen der Zustimmung der einsichts- und urteils
 - n) Ansuchen um Bewilligung zur Wiederholung einer Schulstufe (§ 27 Abs. 2),
 - o) Ansuchen um Aufschub der Aufnahmsprüfung anläßlich des Übertrittes in eine andere Schulart oder eine andere Form oder Fachrichtung einer Schulart (§ 29 Abs. 5, auch im Zusammenhalt mit § 30),
 - p) Ansuchen um Verlängerung der Höchstdauer für den Abschluss einer mindestens dreistufigen mittleren oder höheren Schule (§ 32 Abs. 8),
-- q) Ansuchen um Bewilligung zum erstmaligen Antreten zur abschließenden Prüfung in dem dem Haupttermin nächstfolgenden Termin (§ 36a Abs. 3),
+- q) Ansuchen um Bewilligung zum erstmaligen Antreten zur abschließenden Prüfung in dem dem Haupttermin nächstfolgenden Termin (§ 36a Abs. 2),
 - r) Ansuchen um Zulassung zur Wiederholung von Teilprüfungen der abschließenden Prüfung (§ 40),
 - s) Anmeldung zur Ablegung von Zusatzprüfungen zur Reifeprüfung (§ 41 Abs. 1) und Ansuchen gemäß § 41 Abs. 2,
 - t) Ansuchen um Zulassung zur Ablegung einer Externistenprüfung (§ 42 Abs. 5), Ansuchen um Zulassung zur Wiederholung der im § 42 Abs. 12 genannten Prüfungen,
@@ -1475,10 +1475,10 @@ Maßnahmen gemäß Z 1 und 3 bedürfen der Zustimmung der einsichts- und urteils
 - x) Zustimmung zur Umstufung in die niedrigere Leistungsgruppe gemäß § 31c Abs. 2 letzter Satz.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12121796","since":"1986-09-06"} -->
+<!-- {"label":"§ 69","id":"NOR40212116","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
-**Untätigbleiben des nichteigenberechtigten Schülers**
-§ 69. Macht der nichteigenberechtigte Schüler von der ihm eingeräumten Befugnis zum selbständigen Handeln in den im § 68 angeführten Angelegenheiten keinen Gebrauch, so sind die Erziehungsberechtigten zum Handeln befugt. In den Fällen des § 68, in denen Handlungen des nichteigenberechtigten Schülers an Fristen gebunden sind, erlischt die Befugnis der Erziehungsberechtigten zum Handeln nach Ablauf von drei Werktagen, gerechnet vom Zeitpunkt des Fristablaufes. Im Falle eines Tätigwerdens der Erziehungsberechtigten gemäß der ihnen im ersten Satz eingeräumten Befugnis sind deren Handlungen ausschlaggebend; dies gilt nicht für die Anmeldung zur Teilnahme am Freigegenstand Religion an Berufsschulen.
+**Untätigbleiben der minderjährigen Schülerin oder des minderjährigen Schülers**
+§ 69. Macht die minderjährige Schülerin oder der minderjährige Schüler von der ihr oder ihm eingeräumten Befugnis zum selbständigen Handeln in den im § 68 angeführten Angelegenheiten keinen Gebrauch, so sind die Erziehungsberechtigten zum Handeln befugt. In den Fällen des § 68, in denen Handlungen der minderjährigen Schülerin oder des minderjährigen Schülers an Fristen gebunden sind, erlischt die Befugnis der Erziehungsberechtigten zum Handeln nach Ablauf von drei Werktagen, gerechnet vom Zeitpunkt des Fristablaufes. Im Falle eines Tätigwerdens der Erziehungsberechtigten gemäß der ihnen im ersten Satz eingeräumten Befugnis sind deren Handlungen ausschlaggebend; dies gilt nicht für die Anmeldung zur Teilnahme am Freigegenstand Religion an Berufsschulen.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40151046","since":"2017-09-01","amended_by":"BGBl. I Nr. 75/2013"} -->
@@ -1536,10 +1536,10 @@ Wenn eine Einigung über die Beurteilung des Ergebnisses dieser Prüfung nicht z
 (9) Gegen andere als in Abs. 1 und 2 genannte Entscheidungen von schulischen Organen ist ein Widerspruch an die zuständige Schulbehörde nicht zulässig.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12121797","since":"1986-09-06"} -->
+<!-- {"label":"§ 72","id":"NOR40212118","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Zustellung**
-§ 72. (1) Schriftliche Ausfertigungen von in den Fällen des § 70 Abs. 1 und des § 71 Abs. 2 erlassenen Entscheidungen sind den Schülern, sofern sie jedoch nicht eigenberechtigt sind und Abs. 3 nicht anzuwenden ist, den Erziehungsberechtigten nachweislich zuzustellen.
+§ 72. (1) Schriftliche Ausfertigungen von in den Fällen des § 70 Abs. 1 und des § 71 Abs. 2 erlassenen Entscheidungen sind den Schülern, sofern sie jedoch nicht volljährig sind und Abs. 3 nicht anzuwenden ist, den Erziehungsberechtigten nachweislich zuzustellen.
 (2) Die Zustellung an die Erziehungsberechtigten kann auch in der Weise erfolgen, daß die Ausfertigungen dem Schüler (Aufnahmsbewerber, Prüfungskandidaten) zur Übergabe an die Erziehungsberechtigten ausgehändigt werden und diese die Empfangnahme schriftlich bestätigen.
 (3) Ist der Schüler (Prüfungskandidat) zum selbständigen Handeln befugt (§ 68), so hat die Zustellung durch Übergabe der Ausfertigungen an ihn zu erfolgen. Die Erziehungsberechtigten können jedoch jeweils innerhalb von zwei Wochen nach Beginn des Schuljahres verlangen, daß in diesen Fällen die Zustellung neben der Zustellung an den Schüler (Prüfungskandidaten) auch an sie zu erfolgen hat.
 (BGBl. Nr. 231/1977, Art. I Z 28)
@@ -1691,7 +1691,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40203778","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 82","id":"NOR40212120","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1815,6 +1815,12 @@ Anwendung.
 - 7. Im Schuljahr 2018/19 sind die in Z 3 genannten Bestimmungen mit folgenden Abweichungen anzuwenden:
   - a) Die Feststellung der Kenntnisse der Unterrichtssprache gemäß § 4 Abs. 2 lit. a und Abs. 2a sowie § 18 Abs. 14 hat durch den Schulleiter zu erfolgen,
   - b) alle wegen mangelnder Kenntnis der Unterrichtssprache als außerordentliche Schüler aufgenommene Schüler sind in Deutschförderklassen zu unterrichten.
+(12) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 101/2018, geänderten oder eingefügten Bestimmungen und das Außerkrafttreten der durch dieses Bundesgesetz entfallenen Bestimmungen gilt Folgendes:
+- 1. § 13a Abs. 1, § 19 Abs. 6, § 20 Abs. 4, § 33 Abs. 2 lit. g, § 33 Abs. 7, § 66b Abs. 1 letzter Satz, § 67, die Überschrift betreffend § 68, § 68 erster Satz, § 68 lit. q, die Überschrift betreffend § 69, § 69 erster und zweiter Satz, § 72 Abs. 1, § 82h samt Überschrift sowie § 82i samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 12 Abs. 6 und 7, § 18 Abs. 1 erster Satz und Abs. 2 zweiter und dritter Satz, § 18a samt Überschrift, die Überschrift betreffend § 19 sowie § 19 Abs. 1, 1b, 3, 3a, 4, 7, 8 und 9, § 20 Abs. 1 zweiter Satz, § 22 Abs. 1 zweiter Satz und Abs. 1a, § 23 Abs. 3, § 25 Abs. 3 und 4, § 26a Abs. 2, § 28 Abs. 1, 3, 4 und 6, § 29 Abs. 1 (in der Fassung der Z 33) und Abs. 7, § 31e Abs. 2, § 32 Abs. 2, 2a erster Satz, Abs. 2b und 7, § 56 Abs. 2 letzter Satz, § 59 Abs. 2 Z 2, § 63 Abs. 4, § 63a Abs. 1, der Einleitungssatz des § 63a Abs. 2, § 63a Abs. 2 Z 1 lit. e, f und g sowie § 68 lit. o treten mit 1. September 2019 in Kraft; gleichzeitig treten § 12 Abs. 6a, § 17 Abs. 5 zweiter Satz, § 30 samt Überschrift sowie § 63a Abs. 2 Z 1 lit. p außer Kraft,
+- 3. § 17 Abs. 1b, § 19 Abs. 5, § 22 Abs. 2 lit. d und f sublit. ab und bb sowie lit. g und h, § 23 Abs. 1 Z 1 bis 3, § 25 Abs. 5, § 26 Abs. 2, die Überschrift betreffend § 28, § 29 Abs. 1 (in der Fassung der Z 34) und Abs. 2 vorletzter und letzter Satz, Abs. 5b und 5c, § 31a samt Überschrift, § 31b samt Überschrift, § 31c (neu), § 54a Abs. 1 lit. a und Abs. 2 lit. a, § 58 Abs. 2 Z 1 lit. d, § 61 Abs. 2 Z 1 lit. d, § 63a Abs. 2 Z 1 lit. q und r, § 68 lit. x, § 71 Abs. 2 lit. c, d und e, § 77a Abs. 2 Z 11 treten mit 1. September 2020 in Kraft; gleichzeitig treten § 18 Abs. 2a, § 20 Abs. 6a, § 30a samt Überschrift, § 30b samt Überschrift sowie § 31c samt Überschrift außer Kraft,
+- 4. § 19 Abs. 1a und 2 tritt hinsichtlich der Volks- und Sonderschulen mit 1. September 2019, hinsichtlich aller anderen Schularten mit 1. September 2020 in Kraft; davon abweichend tritt § 19 Abs. 2 vierter Satz hinsichtlich der Berufsschulen sowie § 19 Abs. 2 letzter Satz hinsichtlich der Neuen Mittelschulen mit 1. September 2019 in Kraft,
+- 5. § 37 Abs. 2 Z 2 tritt mit 1. September 2019 in Kraft und findet abweichend von diesem Zeitpunkt auf Reife- und Diplomprüfungen, Diplomprüfungen und Abschlussprüfungen mit dem Haupttermin ab 2020 sowie auf Reifeprüfungen mit dem Haupttermin ab 2021 Anwendung.
 
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40185164","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
@@ -1865,6 +1871,19 @@ und hinsichtlich der weiteren Schulstufen jeweils mit 1. September der Folgejahr
 
 **Übergangsbestimmung betreffend Protokolle und Aufzeichnungen, die bis 31. August 2016 angefertigt wurden**
 § 82g. § 77 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 56/2016 ist für Protokolle und Aufzeichnungen, die bis 31. August 2016 angefertigt wurden, weiter anzuwenden.
+
+## § 82h
+<!-- {"label":"§ 82h","id":"NOR40212121","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+
+**Übergangsrecht betreffend die Neue Mittelschule**
+§ 82h. (1) Sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
+(2) Für Aufnahmsbewerberinnen und Aufnahmsbewerber an allgemeinbildenden höheren und berufsbildenden mittleren und höheren Schulen, die die Hauptschule bis Ablauf des Schuljahres 2018/19 oder die Neue Mittelschule bis Ablauf des Schuljahres 2019/20 oder die Pflichtschulabschluss-Prüfung nach dem Pflichtschulabschluss-Prüfungs-Gesetz, BGBl. I Nr. 72/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 oder einer früheren Fassung, bis Ablauf des Schuljahres 2022/23 abgeschlossen haben, gelten die Bestimmungen über die Aufnahme in diese Schulen in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2018.
+
+## § 82i
+<!-- {"label":"§ 82i","id":"NOR40212122","since":"2018-12-23"} -->
+
+**Stufenweise Umsetzung Mittelschule**
+§ 82i. An Neuen Mitteschulen können die die Mitteschule betreffenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018 bereits im Schuljahr 2019/20 angewendet werden. Dabei sind § 78 erster Satz dieses Bundesgesetzes sowie § 7 Abs. 1 erster Satz, 2, 3 erster Satz, 5 und 6 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, anzuwenden. Darüber hinaus darf eine Durchführung an einer Schule nur erfolgen, wenn die Erziehungsberechtigten von mindestens der Hälfte der Schülerinnen und Schüler und mindestens die Hälfte der Lehrerinnen und Lehrer der betreffenden Schule zustimmen. Die zuständige Schulbehörde hat die Durchführung zu betreuen und zu beaufsichtigen.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40203780","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
