@@ -601,7 +601,7 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (24) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 tritt mit 1. Jänner 2010 in Kraft und ist auf Geburten nach dem 30. September 2009 anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40202061","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 50","id":"NOR40210518","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 § 50. (1) §§ 24a Abs. 1, 25 Abs. 2 und 3, 31 Abs. 4, 32 Abs. 1 und 3, 36 Abs. 2, 37 Abs. 1, 38 Abs. 2 und 3, 42 und 43 samt Überschriften sowie 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft.
 (2) §§ 8 Abs. 1 Z 2, 8b Abs. 1 Z 1 und 2, 24 Abs 1 Z 2 und Abs. 2 sowie 24a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft und sind für Geburten nach dem 31. Dezember 2011 anzuwenden.
@@ -624,3 +624,4 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (19) § 2 Abs. 6 und 8 in der Fassung BGBl. I Nr. 53/2016 tritt mit 1. Jänner 2017 in Kraft und gilt für Bezugszeiträume ab 1. Jänner 2017.
 (20) § 38 Abs. 3 zweiter Satz in der Fassung BGBl. I Nr. 35/2014 tritt mit 1. Jänner 2017 außer Kraft.
 (21) § 25 Abs. 2, § 36 samt Überschrift, § 37 sowie die §§ 37a und 37b samt Überschriften in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(22) Die §§ 25 Abs. 2 bis 4, 28 Abs. 1 Z 3, 31 Abs. 2, 35 Abs. 1 Z 3 und Abs. 3, 3a, 4, 5, 8 und 9, 36 Abs. 3, 37 Abs. 2 bis 4, 37a Abs. 2 bis 4, 37b, 38 Abs. 1 bis 3 sowie 39 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
