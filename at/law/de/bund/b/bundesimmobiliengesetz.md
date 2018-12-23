@@ -419,10 +419,10 @@ Bei Veräußerungen ist darüber hinaus § 47 des 1. Staatsvertragsdurchführung
 betraut.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40201420","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 48","id":"NOR40210487","since":"2018-12-23","amended_by":"BGBl. I Nr. 96/2018"} -->
 
 **In-Kraft-Treten**
-§ 48. Die §§ 4 Abs. 4, 16, 17, 19 Abs. 1 und 22 samt Anlagen in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit Ablauf des 31. Dezember 2002 in Kraft. Der § 24 Abs. 1 in der Fassung BGBl. I Nr. 30/2018 tritt mit dem der Kundmachung folgenden Tag in Kraft
+§ 48. Die §§ 4 Abs. 4, 16, 17, 19 Abs. 1 und 22 samt Anlagen in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit Ablauf des 31. Dezember 2002 in Kraft. Der § 24 Abs. 1 in der Fassung BGBl. I Nr. 30/2018 tritt mit dem der Kundmachung folgenden Tag in Kraft. § 2 Abs. 1 und § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2018 treten mit 1. Jänner 2019 in Kraft.
 
 ## Anl. 1/1
 <!-- {"label":"Anl. 1/1","id":"NOR40165366","since":"2014-10-31","amended_by":"BGBl. I Nr. 75/2014"} -->
