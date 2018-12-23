@@ -175,7 +175,7 @@ auf die Unterrichtsverpflichtung anzurechnen.
 - 3. Während der Freistellung gebühren die in Z 2 angeführten Zulagen nicht.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40199792","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 12","id":"NOR40211729","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Ferien und Urlaub, Pflegefreistellung, Karenzurlaub**
 § 12. (1) An Stelle der §§ 27 bis 28b VBG sind auf die Ferien und den Urlaub der Landesvertragslehrpersonen die folgenden Abs. 2 bis 5 anzuwenden.
@@ -190,8 +190,8 @@ auf die Unterrichtsverpflichtung anzurechnen.
   - b) der Pflegefreistellung nach § 29f Abs. 4 VBG dürfen je Schuljahr nicht mehr als 24 weitere Wochenstunden
 an Dienstleistung entfallen.
 - 3. Diese Zahl vermindert sich entsprechend, wenn die Landesvertragslehrperson nicht vollbeschäftigt ist. Die Zahl erhöht sich entsprechend, wenn das Ausmaß der Unterrichtsverpflichtung überschritten wird.
-- 4. Bei der Anwendung des § 29f Abs. 6 erster Satz VBG tritt an die Stelle des Kalenderjahres das Schuljahr.
-- 5. § 29f Abs. 6 zweiter Satz, Abs. 7 und 8 VBG sind nicht anzuwenden.
+- 4. Bei der Anwendung des § 29f Abs. 6 VBG tritt an die Stelle des Kalenderjahres das Schuljahr.
+- 5. § 29f Abs. 7 und 8 VBG sind nicht anzuwenden.
 (6a) Eine Landesvertragslehrperson, die zur Bildungsdirektorin oder zum Bildungsdirektor gemäß § 7 des Bundesgesetzes über die Einrichtung von Bildungsdirektionen in den Ländern (Bildungsdirektionen-Einrichtungsgesetz – BD-EG), BGBl. I Nr. 138/2017, bestellt wird, ist für die Dauer der Funktion gegen Entfall des Monatsentgelts beurlaubt; diese Beurlaubung gilt als Beurlaubung im Sinne des § 29b Abs. 2 VBG.
 (7) § 13e GehG ist auf Landesvertragslehrpersonen mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle des gesetzlichen Pensionsalters das Regelpensionsalter nach § 253 ASVG tritt.
 
@@ -436,7 +436,7 @@ sowie § 22 Abs. 2 bis 4 des Land- und forstwirtschaftlichen Landeslehrer-Dienst
 § 30. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40205852","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40211738","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 § 31. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
@@ -482,6 +482,10 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 3. § 3 Abs. 10a und § 5 Abs. 11 mit 1. September 2019,
 - 4. § 19 Abs. 2 und § 27 Abs. 2 mit dem der Kundmachung folgenden Tag.
 (19) § 2 Abs. 14 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018 tritt mit 1. August 2018 in Kraft und mit Ablauf des 31. Dezember 2019 außer Kraft. Auf eine vor dem 1. Jänner 2020 wirksam gewordene Wiedereingliederungsteilzeitvereinbarung ist § 2 Abs. 14 in Verbindung mit § 20c VBG, jeweils in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, nach dem 31. Dezember 2019 weiterhin anzuwenden; die Vereinbarung einer Verlängerung der Wiedereingliederungsteilzeit ist jedoch ausgeschlossen.
+(20) In der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018, treten in Kraft:
+- 1. § 19 Abs. 1, § 20 Abs. 5, Abs. 6 und Abs. 7 Z 1 bis 3, § 21 Abs. 2, § 22 Abs. 2 Z 1 und 2, § 23 Abs. 2 Z 1 und 2, § 24 Abs. 4 sowie § 25 Abs. 1 und 2 mit 1. Jänner 2019,
+- 2. § 20 Abs. 4 Z 1 bis 3 mit 1. September 2019,
+- 3. § 12 Abs. 6 Z 4 und 5 mit dem der Kundmachung folgenden Tag.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40205853","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
