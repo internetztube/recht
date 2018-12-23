@@ -212,9 +212,10 @@ heranzuziehen. Bei der Auswahl ist sicher zu stellen, dass durch den Vertragsabs
 (2) Mit der Wahrnehmung der Rechte des Bundes nach Art. 15 Abs. 8 B-VG für § 10 ist die Bundesministerin für Gesundheit und Frauen betraut.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40195984","since":"2017-08-03"} -->
+<!-- {"label":"§ 17","id":"NOR40210507","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **In-Kraft-Treten**
 § 17. (1) Dieses Bundesgesetz tritt mit dem auf den Tag der Kundmachung des Bundesgesetzes, BGBl. I Nr. 131/2017, folgenden Tag in Kraft.
 (2) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 10 innerhalb von sechs Monaten zu erlassen.
 (3) Im Zuge der Implementierung von Primärversorgungseinheiten nach diesem Bundesgesetz haben Gruppenpraxen die eine zum 31. Dezember 2017 bestehende, mit Zustimmung der zuständigen Ärztekammer zustande gekommene Sondervereinbarung zu einem Gruppenpraxis-Einzelvertrag nach § 343 Abs. 1 ASVG mit Zielsetzung auf eine multiprofessionelle und interdisziplinäre Primärversorgung mit einer Gebietskrankenkasse abgeschlossen haben, das Recht auf Abschluss eines Primärversorgungsvertrags nach diesem Bundesgesetz, wobei § 14 nicht anzuwenden ist.
+(4) Die §§ 2 Abs. 4 und 14 Abs. 2 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
