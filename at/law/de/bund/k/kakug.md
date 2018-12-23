@@ -1307,7 +1307,7 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 (4) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 2 Abs. 1 Z 6, § 2 Abs. 2 lit. f, § 2 Abs. 4, § 2a Abs. 2, § 2a Abs. 5 Z 1, § 2b Abs. 2 Z 1, § 3 Abs. 1 und 6, § 3a Abs. 1, 5 und 8, § 3b Abs. 2, § 3c, § 4 Abs. 2, § 5b Abs. 4, § 6 Abs. 1 lit. i und Abs. 4, § 6a Abs. 2, § 7 Abs. 4a, § 7b Abs. 2, § 8 Abs. 1 Z 2 und Z 8, § 8c Abs. 8, § 8g samt Überschrift, § 10 Abs. 1 Z 3, § 10a Abs. 4, § 19a Abs. 3 Z 4, § 26 Abs. 1 Z 5 sowie zum Hauptstück G in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2016 innerhalb von sechs Monaten zu erlassen.
 
 ## § 65b
-<!-- {"label":"§ 65b","id":"NOR40203842","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 65b","id":"NOR40210573","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 § 65b. (1) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den Änderungen in § 3 Abs. 2a, § 3a Abs. 4, § 5a Abs. 1 Z 2, § 5b Abs. 6, § 10a Abs. 1, § 19a Abs. 3 und § 27b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 innerhalb von sechs Monaten zu erlassen.
 (2) Die §§ 56a, 59, 59a, 59c, 59e, 59g und 59j in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten mit 1. Jänner 2013 in Kraft.
@@ -1318,6 +1318,8 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 (7) Das Vermögen der mit Bundesgesetz BGBl. I Nr. 81/2013 eingerichteten Bundesgesundheitsagentur geht mit allen Rechten und Verbindlichkeiten auf die aufgrund dieses Gesetzes einzurichtende Bundesgesundheitsagentur über.
 (8) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den Änderungen in § 3a Abs. 2 letzter Satz, Abs. 9 vorletzter Satz und Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2017 innerhalb von sechs Monaten zu erlassen.
 (9) § 5a Abs. 2, § 8a Abs. 4 (Anm.: richtig: Abs. 4a), § 9a sowie § 10 Abs. 1 Z 4a und Abs. 5 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft. Die Landesgesetzgebung hat die Ausführungsbestimmungen dazu innerhalb von sechs Monaten zu erlassen.
+(10) Die §§ 3 Abs. 2a, 3a Abs. 4 und 9, 19a Abs. 4 Z 3 sowie § 24 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft. Die Landesgesetzgebung hat die Ausführungsbestimmungen dazu innerhalb von sechs Monaten zu erlassen und mit 1. Jänner 2020 in Kraft zu setzen.
+(11) § 57 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 tritt mit 1. Jänner 2020 in Kraft.
 
 ## § 65c
 <!-- {"label":"§ 65c","id":"NOR40161736","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
