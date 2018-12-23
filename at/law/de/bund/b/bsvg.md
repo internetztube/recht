@@ -5947,6 +5947,14 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 (4) Bei Hinterbliebenenpensionen, für die sich am 31. Dezember 2018 durch die Anwendung des § 136 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, ist abweichend von den Abs. 1 und 2 die mit dem Hundertsatz von 60 bemessene Pension mit dem Anpassungsfaktor für das Kalenderjahr 2019 zu vervielfachen.
 (5) Abweichend von den §§ 141 Abs. 2 und 357 Abs. 2 sind die Ausgleichszulagenrichtsätze einschließlich der Richtsatzerhöhung für Kinder für das Kalenderjahr 2019 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,026 zu vervielfachen.
 
+## § 366
+<!-- {"label":"§ 366","id":"NOR40211484","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 100/2018 (46. Novelle)**
+§ 366. (1) Die §§ 4 Z 3 und 4, 5 Abs. 3, 24b Abs. 4, 33a Abs. 1, 33b Abs. 1, 33c Abs. 1, 3 bis 5, 40 Abs. 3, 78 Abs. 6 lit. e, 82 Abs. 1, 86 Abs. 5 und 6, 96a Abs. 7, 99b, 100 Abs. 4, 118b Abs. 1, 2 und 4, 149l Abs. 2, 149m Abs. 4, 158 Abs. 3, 161 Abs. 2 Z 1, 163a Abs. 3 und 4 sowie 208 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
+(2) Der Abschnitt III des Ersten Teiles samt Überschrift, die §§ 41 bis 42 samt Überschriften, der Abschnitt VI des Ersten Teiles samt Überschrift, § 118b Abs. 3, der Abschnitt IV des Dritten Teiles samt Überschrift sowie die Abschnitte I bis VI, VIII und IX des Vierten Teiles samt Überschriften treten mit Ablauf des 31. Dezember 2019 außer Kraft.
+(3) Für die Erstattung von Beiträgen, die vor dem 1. Jänner 2019 entrichtet wurden, sind weiterhin die §§ 33c und 118b in der am 31. Dezember 2019 geltenden Fassung anzuwenden; dies gilt nicht, soweit diese Beiträge zusammen mit Beiträgen, die ab 1. Jänner 2019 entrichtet wurden, für ein bestimmtes Kalenderjahr entrichtet wurden.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
