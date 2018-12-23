@@ -125,10 +125,10 @@ language_status: "official"
 - 3. die für die zweckmäßige und rasche Abwicklung der Grenzkontrolle getroffenen Anordnungen zu befolgen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40202986","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40210079","since":"2018-12-23","amended_by":"BGBl. I Nr. 93/2018"} -->
 
 **Durchführung der Grenzkontrolle**
-§ 12. (1) Die Grenzkontrolle obliegt der Behörde. Sie ist Organen des öffentlichen Sicherheitsdienstes vorbehalten, soweit sie durch die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt zu besorgen ist. Amtshandlungen im Rahmen der Grenzkontrolle sind entsprechend den Erfordernissen der Zweckmäßigkeit, Einfachheit, Raschheit und Kostenersparnis vorzunehmen. Die Grenzüberwachung ist so durchzuführen, dass Personen daran gehindert werden, die Kontrolle an den Grenzübergangsstellen zu umgehen.
+§ 12. (1) Die Grenzkontrolle obliegt der Behörde. Sie ist Organen des öffentlichen Sicherheitsdienstes und der Landespolizeidirektion (§ 12b) vorbehalten, soweit sie durch die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt zu besorgen ist. Amtshandlungen im Rahmen der Grenzkontrolle sind entsprechend den Erfordernissen der Zweckmäßigkeit, Einfachheit, Raschheit und Kostenersparnis vorzunehmen. Die Grenzüberwachung ist so durchzuführen, dass Personen daran gehindert werden, die Kontrolle an den Grenzübergangsstellen zu umgehen.
 (2) Die Behörde ist ermächtigt, im Bereich von Grenzübergangsstellen zur Durchführung der Grenzkontrolle
 - 1. Bild- und Tonaufzeichnungsgeräte sowie
 - 2. elektronische Abfertigungsgeräte
@@ -158,6 +158,13 @@ Die Organe des öffentlichen Sicherheitsdienstes sind dabei ermächtigt, die von
 - 2. die Ausstellung eines in Z 1 genannten Dokumentes gemäß § 14 PassG, § 19 Abs. 2 PassG iVm § 14 PassG, § 92 FPG oder § 94 Abs. 5 iVm § 92 FPG versagt wurde,
 den Grenzübertritt zu verwehren. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, die von ihnen getroffenen Anordnungen nach Maßgabe des § 50 Abs. 2 und 3 SPG mit unmittelbarer Befehls- und Zwangsgewalt durchzusetzen.
 (7) Zur Durchführung der erkennungsdienstlichen Behandlung dürfen nur geeignete und besonders geschulte Bedienstete, welche der Verschwiegenheitspflicht unterliegen, ermächtigt werden. Die erkennungsdienstliche Behandlung hat unter Achtung der Menschenwürde und mit möglichster Schonung der Person zu erfolgen.
+
+## § 12b
+<!-- {"label":"§ 12b","id":"NOR40210081","since":"2018-12-23","amended_by":"BGBl. I Nr. 93/2018"} -->
+
+**Befugnisse der Organe der Landespolizeidirektionen**
+§ 12b. (1) Der Landespolizeidirektor kann Bedienstete, die nicht Organe des öffentlichen Sicherheitsdienstes sind, zur Ausübung von nach § 12a vorgesehener Befehls- und Zwangsgewalt an der Außengrenze ermächtigen, sofern diese dafür geeignet und besonders geschult sind.
+(2) Die Befugnisse des § 12a stehen auch dazu ermächtigten Organen der Landespolizeidirektionen (Abs. 1) an der Außengrenze zu. Für diese Organe gilt die Verordnung des Bundesministers für Inneres, mit der Richtlinien für das Einschreiten der Organe des öffentlichen Sicherheitsdienstes erlassen werden – RLV, BGBl. Nr. 266/1993. § 47 Abs. 2 BFA-VG gilt für diese Organe sinngemäß.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40149076","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2013"} -->
@@ -229,7 +236,7 @@ begeht, sofern die Tat nicht nach einer anderen Rechtsvorschrift mit einer stren
 (3) Die im Abs. 2 genannten und die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes auf Grund zwischenstaatlicher Vereinbarungen bestehenden Grenzübergänge sind, soweit dies gemäß § 5 in Betracht kommt, innerhalb von zwei Jahren ab dem Inkrafttreten dieses Bundesgesetzes mit den hiefür vorgesehenen Tafeln zu kennzeichnen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40202989","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 18","id":"NOR40210080","since":"2018-12-23","amended_by":"BGBl. I Nr. 93/2018"} -->
 
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt am 1. September 1996 in Kraft.
@@ -244,6 +251,7 @@ begeht, sofern die Tat nicht nach einer anderen Rechtsvorschrift mit einer stren
 (8) § 12a Abs. 1a und 6 sowie § 16 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2014 treten mit 1. Jänner 2015 in Kraft.
 (9) § 12a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2016 tritt mit 1. Juni 2016 in Kraft.
 (10) § 12 Abs. 2, § 12a Abs. 2, 3 und 7 sowie § 15 samt Überschrift und Eintrag im Inhaltsverzeichnis in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(11) § 12 Abs. 1 und § 12b sowie der Eintrag im Inhaltsverzeichnis zu § 12b in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2018 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12065631","since":"1996-09-01"} -->
