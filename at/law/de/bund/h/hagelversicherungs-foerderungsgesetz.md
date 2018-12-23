@@ -13,17 +13,20 @@ language_status: "official"
 # Hagelversicherungs-Förderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40181252","since":"2016-06-14","amended_by":"BGBl. I Nr. 46/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40209534","since":"2018-12-23","amended_by":"BGBl. I Nr. 92/2018"} -->
 
-§ 1. Der Bund gewährt zu den Hagel- und Frostversicherungsprämien für landwirtschaftliche Kulturen sowie zu den Versicherungsprämien für Schäden an landwirtschaftlichen Kulturen infolge ungünstiger Witterungsverhältnisse, das sind Dürre, Stürme sowie starke oder anhaltende Regenfälle, eine Förderung im Ausmaß von 25 % der Versicherungsprämien unter der Voraussetzung, dass die Länder für das jeweilige Land jeweils eine Förderung in gleicher Höhe wie der Bund leisten. Die Förderungsmaßnahme des Bundes erfolgt aus Mitteln des Katastrophenfonds. Die Zuweisung der Mittel aus dem Katastrophenfonds ist an den Nachweis der Leistung der Landesmittel geknüpft.
+§ 1. Der Bund gewährt den Versicherungsnehmerinnen und Versicherungsnehmern für die Versicherungsprämien gegen Schäden
+- 1. an landwirtschaftlichen Kulturen infolge widriger Witterungsverhältnisse wie Hagel, Frost, Dürre, Stürme sowie starke oder anhaltende Regenfälle und
+- 2. an landwirtschaftlichen Nutztieren auf Grund von Tierseuchen und Tierkrankheiten, die in der Liste der Weltorganisation für Tiergesundheit (OIE) enthalten oder unionsrechtlich oder in nationalen Tierseuchen- und Tiergesundheitsbestimmungen geregelt sind, sowie sonstigen Infektionskrankheiten,
+eine Förderung im Ausmaß von 27,5 % der Versicherungsprämien unter der Voraussetzung, dass das jeweilige Land jeweils eine Förderung in gleicher Höhe wie der Bund leistet. Die Förderungsmaßnahme des Bundes erfolgt aus Mitteln des Katastrophenfonds. Die Zuweisung der Mittel aus dem Katastrophenfonds ist an den Nachweis der Leistung der Landesmittel geknüpft.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40181253","since":"2016-06-14","amended_by":"BGBl. I Nr. 46/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40209535","since":"2018-12-23","amended_by":"BGBl. I Nr. 92/2018"} -->
 
 § 2. (1) Die Abwicklung dieser Förderungen erfolgt über Versicherungsunternehmen, die Versicherungen gemäß § 1 bundesweit anbieten.
-(2) Die Geltendmachung der Zuschüsse gemäß § 1 durch das Versicherungsunternehmen hat bis zum 30. Juni jeden Jahres beim jeweiligen Land und beim Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu erfolgen.
+(2) Die Geltendmachung der Zuschüsse gemäß § 1 durch das Versicherungsunternehmen hat bis zum 30. Juni jeden Jahres beim jeweiligen Land und beim Bundesminister oder der Bundesministerin für Nachhaltigkeit und Tourismus zu erfolgen.
 (3) Die Länder haben die Förderung gemäß § 1 den Versicherungsunternehmen bis längstens 31. Juli jeden Jahres zur Verfügung zu stellen.
-(4) Die Zuweisung der Mittel des Bundesministers für Finanzen gemäß § 1 erfolgt unverzüglich nach Mitteilung des Versicherungsunternehmens über die Leistung der Landesmittel, welche an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu richten ist. Die Förderungsmittel dürfen ausschließlich zur Verbilligung der Versicherungsprämien der Versicherungsnehmer und nur in Entsprechung der jeweils geltenden EU-beihilfenrechtlichen Bestimmungen verwendet werden. Der Betrag, um den die einzelne Prämie verbilligt wird, ist in der Prämienabrechnung zahlenmäßig auszuweisen. Gebietskörperschaften und deren Betriebe erhalten keine Verbilligung der Prämie.
+(4) Die Zuweisung der Mittel des Bundesministers für Finanzen gemäß § 1 erfolgt unverzüglich nach Mitteilung des Versicherungsunternehmens über die Leistung der Landesmittel, welche an den Bundesminister oder die Bundesministerin für Nachhaltigkeit und Tourismus zu richten ist. Die Förderungsmittel dürfen ausschließlich zur Verbilligung der Versicherungsprämien der Versicherungsnehmer und nur in Entsprechung der jeweils geltenden EU-beihilfenrechtlichen Bestimmungen verwendet werden. Der Betrag, um den die einzelne Prämie verbilligt wird, ist in der Prämienabrechnung zahlenmäßig auszuweisen. Gebietskörperschaften und deren Betriebe erhalten keine Verbilligung der Prämie.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40181254","since":"2016-06-14","amended_by":"BGBl. I Nr. 46/2016"} -->
@@ -38,12 +41,13 @@ language_status: "official"
 (2) Die in der Bilanz der Österreichischen Hagelversicherung, Versicherungsverein auf Gegenseitigkeit ausgewiesene Verlustrücklage ist auf die Rücklage gemäß Abs. 1 anzurechnen. Die vor Inkrafttreten dieses Bundesgesetzes erfolgten Zuführungen zu dieser Verlustrücklage sind im Jahre ihrer Zuführung bei Ermittlung des steuerpflichtigen Einkommens abzugsfähig.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40181255","since":"2016-06-14","amended_by":"BGBl. I Nr. 46/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40209536","since":"2018-12-23","amended_by":"BGBl. I Nr. 92/2018"} -->
 
 § 5. (1) Die §§ 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997 sind erstmals auf die Versicherungsperiode anzuwenden, die im Jahr 1998 endet.
 (2) Die §§ 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2016 sind erstmals auf die Versicherungsperiode anzuwenden, die im Jahr 2016 endet.
+(3) § 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2018 ist erstmals auf Versicherungsverträge, die im Jahr 2019 abgeschlossen werden oder bei davor abgeschlossenen Versicherungsverträgen auf den Prämienanteil der im Jahr 2019 liegenden Versicherungsperiode anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40181256","since":"2016-06-14","amended_by":"BGBl. I Nr. 46/2016"} -->
+<!-- {"label":"§ 6","id":"NOR40209537","since":"2018-12-23","amended_by":"BGBl. I Nr. 92/2018"} -->
 
-§ 6. Mit der Vollziehung dieses Bundesgesetzes in der Fassung des Bundesgesetztes (Anm.: richtig: Bundesgesetzes) BGBl. I Nr. 46/2016 ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
+§ 6. Mit der Vollziehung dieses Bundesgesetzes in der Fassung des Bundesgesetztes (Anm.: richtig: Bundesgesetzes) BGBl. I Nr. 46/2016 ist der Bundesminister oder die Bundesministerin für Nachhaltigkeit und Tourismus betraut.
