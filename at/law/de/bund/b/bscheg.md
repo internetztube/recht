@@ -175,7 +175,7 @@ Brunnenmeisterbetriebe.
 (8) Die §§ 1 Abs. 4, 4 Abs. 5 und 7, 8 Abs. 2, 12 Abs. 5, 6 und 8 sowie 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2004 treten mit 1. August 2004 in Kraft.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40194427","since":"2017-08-01","amended_by":"BGBl. I Nr. 114/2017"} -->
+<!-- {"label":"§ 19","id":"NOR40210288","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Inkrafttreten**
 § 19. (1) § 12 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/1998 tritt mit 1. Juli 1998 in Kraft. Für das Kalenderjahr 1998 ist der Pauschalbetrag gemäß § 12 Abs. 5 letzter Satz gesondert unter Berücksichtigung bereits einbehaltener Einhebungsvergütungen festzusetzen.
@@ -191,6 +191,7 @@ Brunnenmeisterbetriebe.
 (11) §§ 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2016 treten mit 1. Jänner 2017 in Kraft.
 (12) § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2017 tritt mit 1. Jänner 2017 in Kraft.
 (13) § 2 lit. h in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2017 tritt mit 1. August 2017 in Kraft.
+(14) § 12 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 tritt mit 1. Jänner 2020 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40190580","since":"2017-01-01","amended_by":"BGBl. I Nr. 32/2017"} -->
