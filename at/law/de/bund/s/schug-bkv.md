@@ -667,12 +667,12 @@ abzulegen.
 (3) Bei gemeinsamer Führung einer berufsbildenden Schule für Berufstätige mit einer dem Geltungsbereich des Schulunterrichtsgesetzes unterliegenden berufsbildenden mittleren oder höheren Schule hat die Aufgaben gemäß Abs. 1 nur ein Kuratorium wahrzunehmen, welches von der zuständigen Schulbehörde errichtet wird.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12126986","since":"1997-03-01"} -->
+<!-- {"label":"§ 60","id":"NOR40212181","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **13. ABSCHNITT**
 **Verfahrensbestimmungen**
-**Handlungsfähigkeit des nichteigenberechtigten Studierenden**
-§ 60. In den Angelegenheiten dieses Bundesgesetzes ist der nichteigenberechtigte Studierende (Aufnahmsbewerber, Prüfungskandidat) zum selbständigen Handeln befugt.
+**Handlungsfähigkeit der oder des minderjährigen Studierenden**
+§ 60. In den Angelegenheiten dieses Bundesgesetzes ist die oder der minderjährige Studierende (Aufnahmsbewerberin oder Aufnahmsbewerber, Prüfungskandidatin oder Prüfungskandidat) zum selbständigen Handeln befugt, sofern sie oder er entscheidungsfähig ist.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40150789","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
@@ -782,7 +782,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (2) Die Bestimmungen des Religionsunterrichtsgesetzes bleiben unberührt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40202560","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 69","id":"NOR40212182","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Inkrafttreten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft.
@@ -816,6 +816,9 @@ Anwendung. Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmu
 - 1. § 70 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 55a Abs. 1 und 2 sowie § 65 Abs. 2 und 3 treten mit 25. Mai 2018 in Kraft.
 § 55a Abs. 3 tritt mit Ablauf des 24. Mai 2018 außer Kraft.
+(13) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018 treten wie folgt in Kraft:
+- 1. Das Inhaltsverzeichnis betreffend den § 60 und § 60 samt Überschrift treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 37 Abs. 2 Z 2 tritt mit 1. September 2019 in Kraft und findet abweichend von diesem Zeitpunkt auf Reife- und Diplomprüfungen, Diplomprüfungen und Abschlussprüfungen mit dem Haupttermin ab 2020 sowie auf Reifeprüfungen mit dem Haupttermin ab 2021 Anwendung.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40202561","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
