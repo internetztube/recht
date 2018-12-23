@@ -116,12 +116,12 @@ Das Entgelt der Dienstnehmer darf aus Anlaß der gemäß den vorstehenden Z 1 od
 § 8. Der Dienstgeber hat bei der Regelung der einzelnen Dienstleistungen dafür zu sorgen, daß weder die verlangten Verrichtungen noch die Arbeitsgeräte und Arbeitsräume das Leben, die Gesundheit, die Sittlichkeit und das Eigentum des Dienstnehmers gefährden. Bei Erfüllung dieser Pflicht hat der Dienstgeber auf das Lebensalter, das Geschlecht und den allgemeinen Zustand des Dienstnehmers entsprechend Rücksicht zu nehmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12094862","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 9","id":"NOR40210105","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Urlaub.**
 § 9. (1) Dem Dienstnehmer gebührt in jedem Dienstjahr ein ununterbrochener Urlaub, auf den, soweit im folgenden nicht anderes bestimmt ist, die Vorschriften des Art. I Abschnitt 1 des Bundesgesetzes vom 7. Juli 1976 betreffend die Vereinheitlichung des Urlaubsrechtes und die Einführung einer Pflegefreistellung, BGBl. Nr. 390, anzuwenden sind.
 (2) Während des Urlaubes gebührt dem Dienstnehmer neben den auf die Urlaubszeit entfallenden, nach § 3 Abs. 2 abzugeltenden Sachleistungen und auf den gleichen Zeitraum entfallenden Geldbezügen ein Urlaubszuschuß. Dieser Zuschuß beträgt bei einer für den Urlaubsanspruch anrechenbaren Dienstzeit von weniger als 20 Jahren das Zweifache und nach Vollendung des 20. Jahres das Zweieinhalbfache der monatlichen Geldbezüge.
-(2a) Dem Dienstnehmer, dessen Arbeitszeit bei demselben Dienstgeber wegen Inanspruchnahme der Gleitpension auf ein im § 253c Abs. 2 ASVG genanntes Ausmaß vermindert wird, gebühren im Kalenderjahr der Umstellung sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988 in dem der Vollzeitbeschäftigung und der Beschäftigung mit verminderter Arbeitszeit entsprechenden Ausmaß im Kalenderjahr.
+(Anm.: Abs. 2a aufgehoben durch Art. 48 Z 1, BGBl. I Nr. 100/2018)
 (3) Wird der Urlaub an einem Montag angetreten oder endet er an einem Samstag, so hat dem Urlaubsbeginn oder dem Urlaubsende der arbeitsfreie Sonntag (§ 6 Abs. 1) voranzugehen oder nachzufolgen. An Sonntagen oder gesetzlichen Feiertagen, die in den Urlaub fallen, ist der Dienstnehmer von der Dienstleistung befreit.
 
 ## § 10
@@ -175,21 +175,21 @@ Das Entgelt der Dienstnehmer darf aus Anlaß der gemäß den vorstehenden Z 1 od
 (2) Tritt ein Dienstnehmer vor Beginn der Vertragszeit ohne wichtigen Grund vom Dienstvertrag zurück, so kann der Dienstgeber den Ersatz des Schadens verlangen, den er durch die Nichterfüllung des Vertrages erlitten hat.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40009480","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+<!-- {"label":"§ 16","id":"NOR40210106","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Freizeit während der Kündigungsfrist**
 § 16. (1) Bei Kündigung durch den Dienstgeber sind die in die Hausgemeinschaft des Dienstgebers aufgenommenen Dienstnehmer während der Kündigungsfrist auf Verlangen eine angemessene Zeit, mindestens jedoch wöchentlich ein Fünftel der regelmäßigen wöchentlichen Arbeitszeit, ohne Schmälerung des Entgelts von ihrer Arbeitsleistung freizustellen.
 (2) Die Vorschrift des Abs. 1 gilt für nicht in die Hausgemeinschaft des Dienstgebers aufgenommene Dienstnehmer mit der Maßgabe, daß sie wöchentlich in einem Ausmaß von ihrer Arbeitsleistung freizustellen sind, das einem Sechstel ihrer Wochenarbeitszeit entspricht, mindestens jedoch vier Stunden beträgt.
 (3) Ansprüche nach Abs. 1 und 2 bestehen nicht, wenn der Dienstnehmer einen Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung hat, sofern eine Bescheinigung über die vorläufige Krankenversicherung vom Pensionsversicherungsträger ausgestellt wurde (§ 10 Abs. 7 ASVG).
-(4) Abs. 3 gilt nicht bei Kündigung wegen Inanspruchnahme einer Gleitpension gemäß § 253c ASVG.
+(Anm.: Abs. 4 aufgehoben durch Art. 48 Z 1, BGBl. I Nr. 100/2018)
 (5) Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12094871","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 17","id":"NOR40210107","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Außerordentliches Entgelt**
-§ 17. Wird das Dienstverhältnis nach einer ununterbrochenen mindestens zehnjährigen Dauer gelöst oder unter Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung mit einem im § 253c Abs. 2 ASVG genannten verminderten Arbeitsausmaß beim selben Dienstgeber fortgesetzt, gebührt dem Dienstnehmer ein außerordentliches Entgelt, das nach den für den letzten Monat des Dienstverhältnisses (für den letzten Monat vor Änderung des Arbeitszeitausmaßes) gebührenden Geldbezügen, einschließlich der darauf entfallenden Anteile von Sonderzahlungen (Weihnachtsremuneration usw.), zu bemessen ist (Bemessungsgrundlage). Das außerordentliche Entgelt beträgt nach einer ununterbrochen mindestens zehnjährigen Dienstdauer das Dreifache der Bemessungsgrundlage; es erhöht sich für jedes weitere vollendete Dienstjahr um drei Fünftel der Bemessungsgrundlage, jedoch höchstens bis zum Zwölffachen derselben.
-(1a) Der Anspruch auf das außerordentliche Entgelt wegen Inanspruchnahme einer Gleitpension entsteht, wenn das Dienstverhältnis bei demselben Dienstgeber fortgesetzt wird, mit dem Zeitpunkt der Herabsetzung der Arbeitszeit auf ein im § 253c Abs. 2 ASVG genanntes Ausmaß. Die Inanspruchnahme der Gleitpension ist hinsichtlich der Ansprüche auf außerordentliches Entgelt, die auf Normen der kollektiven Rechtsgestaltung beruhen, der Inanspruchnahme einer vorzeitigen Alterspension bei langer Versicherungsdauer gleichzuhalten. Hat der Dienstnehmer bei Inanspruchnahme der Gleitpension Anspruch auf außerordentliches Entgelt im Höchstausmaß des auf Grund Gesetz, Normen der kollektiven Rechtsgestaltung oder Einzelarbeitsvertrag gebührenden außerordentlichen Entgelts erhalten, so entsteht während des bei demselben Dienstgeber mit verminderter Arbeitszeit fortgesetzten Dienstverhältnisses kein weiterer Anspruch auf außerordentliches Entgelt. Sofern der Dienstnehmer bei Inanspruchnahme einer Gleitpension im Zeitpunkt der Herabsetzung der Arbeitszeit auf ein im § 253c Abs. 2 ASVG genanntes Ausmaß ein außerordentliches Entgelt erhalten hat, sind die bis zu diesem Zeitpunkt zurückgelegten Dienstzeiten für einen weiteren Anspruch auf außerordentliches Entgelt nicht zu berücksichtigen.
+§ 17. Wird das Dienstverhältnis nach einer ununterbrochenen mindestens zehnjährigen Dauer gelöst, gebührt dem Dienstnehmer ein außerordentliches Entgelt, das nach den für den letzten Monat des Dienstverhältnisses (für den letzten Monat vor Änderung des Arbeitszeitausmaßes) gebührenden Geldbezügen, einschließlich der darauf entfallenden Anteile von Sonderzahlungen (Weihnachtsremuneration usw.), zu bemessen ist (Bemessungsgrundlage). Das außerordentliche Entgelt beträgt nach einer ununterbrochen mindestens zehnjährigen Dienstdauer das Dreifache der Bemessungsgrundlage; es erhöht sich für jedes weitere vollendete Dienstjahr um drei Fünftel der Bemessungsgrundlage, jedoch höchstens bis zum Zwölffachen derselben.
+(Anm.: Abs. 1a aufgehoben durch Art. 48 Z 1, BGBl. I Nr. 100/2018)
 (2) Ein Anspruch auf das außerordentliche Entgelt gemäß Abs. 1 besteht nicht, wenn das Dienstverhältnis infolge Verschuldens des Dienstnehmers vorzeitig aufgelöst wird.
 (3) Ein Dienstverhältnis gilt auch dann als ununterbrochen, wenn eine Unterbrechung als Folge einer Dienstverhinderung (§ 10) erfolgte und das Dienstverhältnis nach Wegfall des zur Dienstverhinderung führenden Umstandes, spätestens aber nach Ablauf eines halben Jahres, fortgesetzt wurde, wobei die Zeit der Unterbrechung nicht für die Berechnung der für das außerordentliche Entgelt maßgeblichen Dauer des Dienstverhältnisses zählt.
 (4) Wird das Dienstverhältnis durch den Tod des Dienstnehmers beendet, so gebührt das halbe außerordentliche Entgelt den gesetzlichen Erben des Dienstnehmers, zu deren Erhaltung er gesetzlich verpflichtet war.
