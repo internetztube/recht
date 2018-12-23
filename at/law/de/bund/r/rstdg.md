@@ -699,11 +699,11 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 § 58b. Die Richterin oder der Richter sowie die Staatsanwältin oder der Staatsanwalt, die oder der im guten Glauben den begründeten Verdacht einer in § 4 Abs. 1 des Bundesgesetzes über die Einrichtung und Organisation des Bundesamts zur Korruptionsprävention und Korruptionsbekämpfung, BGBl. I Nr. 72/2009, genannten strafbaren Handlung meldet, darf durch die Vertreterin oder den Vertreter des Dienstgebers als Reaktion auf eine solche Meldung nicht benachteiligt werden. Dasselbe gilt, wenn die Richterin oder der Richter sowie die Staatsanwältin oder der Staatsanwalt von ihrem oder seinem Melderecht gemäß § 5 des Bundesgesetzes über die Einrichtung und Organisation des Bundesamts zur Korruptionsprävention und Korruptionsbekämpfung Gebrauch macht.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40206049","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 59","id":"NOR40212317","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Verbot der Geschenkannahme**
-§ 59. (1) Der Richterin oder dem Richter ist es verboten, im Hinblick auf ihre oder seine amtliche Stellung oder Amtsführung für sich oder eine Dritte oder einen Dritten ein Geschenk, einen anderen Vermögensvorteil oder einen sonstigen Vorteil zu fordern oder anzunehmen. Ebenso ist es der Richterin oder dem Richter verboten, im Hinblick auf ihre oder seine amtliche Stellung oder Amtsführung sich oder einer oder einem Dritten ein Geschenk, einen anderen Vermögensvorteil oder einen sonstigen Vorteil zu verschaffen oder versprechen zu lassen.
-(2) Eine orts- oder landesübliche Aufmerksamkeit von geringem Wert gilt nicht als Geschenk oder Vorteil im Sinne des Abs. 1, soweit die Richterin oder der Richter nicht die Absicht verfolgt, sich durch die wiederkehrende Begehung im Sinne des Abs. 1 eine fortlaufende Einnahme zu verschaffen.
+§ 59. (1) Der Richterin oder dem Richter ist es verboten, im Hinblick auf ihre oder seine amtliche Stellung oder Amtsführung für sich oder eine Dritte oder einen Dritten ein Geschenk oder einen sonstigen Vorteil zu fordern oder anzunehmen. Ebenso ist es der Richterin oder dem Richter verboten, im Hinblick auf ihre oder seine amtliche Stellung oder Amtsführung sich oder einer oder einem Dritten ein Geschenk oder einen sonstigen Vorteil zu verschaffen oder versprechen zu lassen.
+(2) Eine orts- oder landesübliche Aufmerksamkeit von geringem Wert gilt nicht als Geschenk oder sonstiger Vorteil im Sinne des Abs. 1, soweit die Richterin oder der Richter nicht die Absicht verfolgt, sich oder einer oder einem Dritten durch die wiederkehrende Begehung im Sinne des Abs. 1 eine fortlaufende Einnahme zu verschaffen.
 (3) Ehrengeschenke sind Gegenstände, die der Richterin oder dem Richter von Staaten, öffentlich-rechtlichen Körperschaften oder Traditionsinstitutionen für Verdienste oder aus Courtoisie übergeben werden.
 (4) Die Richterin oder der Richter darf Ehrengeschenke entgegennehmen. Sie oder er hat die Dienstbehörde unverzüglich davon in Kenntnis zu setzen. Diese hat das Ehrengeschenk als Bundesvermögen zu erfassen. Die eingegangenen Ehrengeschenke sind unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu veräußern oder sonst zu verwerten. Ihr Erlös ist zu vereinnahmen und für Wohlfahrtszwecke zugunsten der Bediensteten oder sonstiger karitativer Zwecke zu verwenden. Die näheren Bestimmungen darüber sind innerhalb jedes Ressorts durch Verordnung zu erlassen.
 (5) Ehrengeschenke von geringfügigem oder lediglich symbolischem Wert können der Richterin oder dem Richter zur persönlichen Nutzung überlassen werden.
@@ -711,7 +711,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 - 1. grundsätzlich allen Teilnehmenden im Rahmen dieser Veranstaltung gewährt wird,
 - 2. dem üblichen Standard vergleichbarer Veranstaltungen entspricht,
 - 3. einen inhaltlichen Bezug zu dieser Veranstaltung hat und
-- 4. abgesehen von Z 3 in keinem Konnex zu einem konkreten, gegenwärtigen oder zukünftigen Amtsgeschäft steht.
+- 4. abgesehen von Z 3 in keinem Konnex zu einem konkreten Amtsgeschäft steht.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40048379","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -1025,7 +1025,7 @@ so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in 
 (4) Die Gesamtdauer der für ein Kalenderjahr gewährten Sonderurlaube darf die auf zwölf Wochen entfallende Zahl an Werktagen nicht übersteigen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40010328","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 75","id":"NOR40212321","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Karenzurlaub**
 § 75. (1) Dem Richter kann auf Antrag ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
@@ -1033,9 +1033,7 @@ so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in 
 - 1. befristet zum Mitglied eines Organes einer zwischenstaatlichen Einrichtung über Vorschlag der oder im Einvernehmen mit der Republik Österreich bestellt wird oder
 - 2. durch Dienstvertrag mit der Funktion eines Generalsekretärs gemäß § 7 Abs. 11 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, betraut wird,
 ist für die Dauer der Mitgliedschaft zu diesem Organ oder der Betrauung mit der Funktion eines Generalsekretärs gegen Entfall der Bezüge beurlaubt.
-(3) Ein Karenzurlaub endet
-- 1. spätestens mit Ablauf des Kalendermonates, in dem er gemeinsam mit früheren Karenzurlauben eine Gesamtdauer von zehn Jahren erreicht, oder
-- 2. spätestens mit Ablauf des Jahres, in dem der Richter sein 64. Lebensjahr vollendet.
+(3) Ein Karenzurlaub endet spätestens mit Ablauf des Kalendermonates, in dem er gemeinsam mit früheren Karenzurlauben eine Gesamtdauer von zehn Jahren erreicht.
 (4) Abs. 3 gilt nicht für Karenzurlaube,
 - 1. die zur Betreuung
   - a) eines eigenen Kindes,
@@ -1270,10 +1268,16 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 (2) Ein Praktikum gemäß Abs. 1 kann zur Vertiefung des Verständnisses für wirtschaftliche und betriebswirtschaftliche Abläufe und Zusammenhänge auch bei einer nichtöffentlichen Einrichtung absolviert werden.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12111933","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"§ 79","id":"NOR40212324","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
-**Außerdienststellung**
-§ 79. Die §§ 17 bis 19 BDG 1979 sind auf Richteramtsanwärter zur Gänze und auf Richter mit der Maßgabe anzuwenden, daß anstelle der Bestimmungen über die Verfügung im § 17 Abs. 4 BDG 1979 § 82 anzuwenden ist und bei Anwendung des § 17 Abs. 5 BDG 1979 als Dienstbehörde das im § 82 angeführte Dienstgericht tätig wird.
+**Außerdienststellung und Gewährung der erforderlichen freien Zeit**
+§ 79. (1) Die Richterin oder der Richter der ordentlichen Gerichtsbarkeit, des Bundesverwaltungsgerichts oder des Bundesfinanzgerichts sowie die Richteramtsanwärterin oder der Richteramtsanwärter, die oder der
+- 1. das Amt der Bundespräsidentin oder des Bundespräsidenten, eines Mitglieds der Bundesregierung, einer Staatssekretärin oder eines Staatssekretärs, der Präsidentin oder des Präsidenten des Rechnungshofs, der Präsidentin oder des Präsidenten des Nationalrats, der Obfrau oder des Obmanns eines Klubs des Nationalrats, eines Mitglieds der Volksanwaltschaft, eines Mitglieds einer Landesregierung, einer Landesvolksanwältin oder eines Landesvolksanwalts, einer Landesrechnungshofdirektorin oder eines Landesrechnungshofdirektors, einer Bürgermeisterin oder eines Bürgermeisters oder eines Mitglieds der Europäischen Kommission bekleidet oder
+- 2. ein Mandat des Nationalrats, des Bundesrats, eines Landtags oder des Europäischen Parlaments innehat,
+ist für die Dauer dieser Funktion oder Mandatsausübung unter Entfall der Bezüge außer Dienst zu stellen.
+(2) Der Richterin oder dem Richter und der Richteramtsanwärterin oder dem Richteramtsanwärter, die oder der sich um das Amt der Bundespräsidentin oder des Bundespräsidenten oder um ein Mandat im Nationalrat, im Europäischen Parlament oder in einem Landtag bewirbt, ist ab der Einbringung des Wahlvorschlags bei der zuständigen Wahlbehörde bis zur Bekanntgabe des amtlichen Wahlergebnisses die erforderliche freie Zeit zu gewähren.
+(3) Für Mitglieder eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments dauert die Unvereinbarkeit auch bei vorzeitigem Verzicht auf das Mandat bis zum Ablauf der Gesetzgebungs- oder Funktionsperiode fort.
+(4) Zur Vorsteherin oder zum Vorsteher eines Bezirksgerichts, zur Präsidentin oder zum Präsidenten oder zur Vizepräsidentin oder zum Vizepräsidenten eines Gerichtshofs erster Instanz oder eines Oberlandesgerichts, des Obersten Gerichtshofs, des Bundesverwaltungsgerichts und des Bundesfinanzgerichts kann überdies nicht ernannt werden, wer eine der in Abs. 1 bezeichneten Funktionen in den letzten fünf Jahren ausgeübt hat.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR12116604","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -1320,11 +1324,12 @@ hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter
 (2) Wurde der Richter mit Abfertigung in den zeitlichen Ruhestand versetzt und während des der Berechnung der Abfertigung zugrunde gelegten Zeitraumes reaktiviert, so ist der Mehrbezug binnen zwei Jahren im Wege der Aufrechnung hereinzubringen.
 
 ## § 87a
-<!-- {"label":"§ 87a","id":"NOR40185741","since":"2017-09-02","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 87a","id":"NOR40212325","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Vorzeitige Versetzung in den Ruhestand auf Antrag**
 § 87a. (1) Der Richter ist auf seinen Antrag in den Ruhestand zu versetzen, wenn er sein 62. Lebensjahr vollendet hat und er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit (pensionswirksame Zeit) von 480 Monaten aufweist.
 (2) Der Antrag nach Abs. 1 kann frühestens zwölf Monate vor dem beabsichtigten Wirksamkeitstermin der Ruhestandsversetzung abgegeben werden. Die Richterin oder der Richter kann ihn bis spätestens einen Monat vor dem Wirksamwerden der Versetzung in den Ruhestand widerrufen. Der Widerruf ist nicht mehr zulässig, wenn die Planstelle der Richterin oder des Richters bereits im „Amtsblatt zur Wiener Zeitung“ zur Besetzung ausgeschrieben worden ist.
+(3) Die nach Abs. 1 erforderliche ruhegenussfähige Gesamtdienstzeit verringert sich um die Zeiten der Kindererziehung gemäß § 25a Abs. 3 und 7 Pensionsgesetz 1965, die nicht ruhegenussfähig sind, jedoch um höchstens sechs Monate pro Kind. Sich überlagernde Zeiten der Kindererziehung zählen für jedes Kind gesondert.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40145670","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
@@ -2560,10 +2565,10 @@ Es beträgt:
 (6) § 175 ist auf Staatsanwälte, die auf Planstellen im Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz ernannt sind, nicht anzuwenden.
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR40185753","since":"2016-01-18","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 206","id":"NOR40212334","since":"2018-12-23"} -->
 
 **Ergänzende Bestimmungen**
-§ 206. Im Übrigen ist der Allgemeine Teil des BDG 1979 mit Ausnahme des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts sinngemäß anzuwenden. Nicht anzuwenden sind die §§ 4, 22, 43, 43a, 53a, 65 und 78e BDG 1979.
+§ 206. Im Übrigen ist der Allgemeine Teil des BDG 1979 mit Ausnahme des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts sinngemäß anzuwenden. Nicht anzuwenden sind die §§ 4, 17 bis 19, 22, 43, 43a, 53a, 65 und 78e BDG 1979.
 
 ## § 207
 <!-- {"label":"§ 207","id":"NOR40206071","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
@@ -2580,13 +2585,6 @@ Es beträgt:
 (2) Vor der Ernennung der Präsidentin oder des Präsidenten oder der Vizepräsidentin oder des Vizepräsidenten ist die betreffende Planstelle von der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport, vor der Ernennung einer Richterin oder eines Richters von der Präsidentin oder vom Präsidenten zur allgemeinen Bewerbung auszuschreiben. Die Ausschreibung hat möglichst drei Monate vor, spätestens jedoch innerhalb eines Monats nach Freiwerden der Planstelle zu erfolgen.
 (3) Die Ausschreibung ist auf der beim Bundesministerium für öffentlichen Dienst und Sport eingerichteten Website „Karriere Öffentlicher Dienst“ und zusätzlich im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen. Die Ausschreibung kann daneben auch auf andere geeignete Weise verlautbart werden.
 (4) Spätere Ernennungen gemäß § 25 Abs. 1 können bei Vorliegen der Voraussetzungen gemäß Abs. 1 Z 1 und Z 2 erfolgen, wenn die Richterin oder der Richter des Bundesverwaltungs- oder des Bundesfinanzgerichtes, eines Landesverwaltungsgerichtes oder des Verwaltungsgerichtshofes eine tatsächliche Dienstzeit von fünf Jahren als Richterin oder Richter zurückgelegt hat. Die in § 72 Abs. 5 angeführten Zeiten sind nicht einzurechnen.
-
-## § 208
-<!-- {"label":"§ 208","id":"NOR40159757","since":"2014-01-01"} -->
-
-**Unvereinbarkeit**
-§ 208. (1) Dem Bundesverwaltungsgericht und dem Bundesfinanzgericht dürfen Mitglieder der Bundesregierung, einer Landesregierung, des Nationalrates, des Bundesrates, eines Landtages oder des Europäischen Parlaments nicht angehören. Für Mitglieder eines allgemeinen Vertretungskörpers oder des Europäischen Parlaments dauert die Unvereinbarkeit auch bei vorzeitigem Verzicht auf das Mandat bis zum Ablauf der Gesetzgebungs- oder Funktionsperiode fort.
-(2) Zur Präsidentin oder zum Präsidenten oder zur Vizepräsidentin oder zum Vizepräsidenten des Bundesverwaltungsgerichts und des Bundesfinanzgerichts darf überdies nicht bestellt werden, wer eine der in Abs. 1 bezeichneten Funktionen in den letzten fünf Jahren ausgeübt hat.
 
 ## § 209
 <!-- {"label":"§ 209","id":"NOR40145684","since":"2014-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
@@ -2633,7 +2631,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40206072","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 212","id":"NOR40212335","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2816,6 +2814,9 @@ anzuwenden und
 - 1. § 72 Abs. 3 mit 1. Jänner 2018,
 - 2. § 3 Abs. 2, § 9 Abs. 3 und 4, § 18 Abs. 1, § 20 Abs. 1, § 25 Abs. 4, § 26 Abs. 3, § 30 Abs. 2 und 3, § 31 Abs. 3, § 32 Abs. 1 bis 4 und 7, § 45 Abs. 2 Z 2 und 3, § 46a Abs. 8, § 49 Abs. 9, § 50 Abs. 4, § 70 Abs. 5, § 78, § 85 Abs. 3, § 91 Abs. 3, § 112 Abs. 4, § 175 Abs. 3, § 177 Abs. 2 und 3, § 178 Abs. 3, § 179 Abs. 2, § 180 Abs. 1 bis 4, § 181 Abs. 1, § 182 Abs. 2 und Abs. 6 Z 1, § 185 Abs. 1, § 186 Abs. 6, § 203 Abs. 2 Z 3 und Abs. 4, die Überschrift zu § 205, § 205 Abs. 1, 4 und 6, § 207 Abs. 2 und 3 sowie § 213 Abs. 1 und 2 mit 8. Jänner 2018,
 - 3. § 59 samt Überschrift, § 75e Abs. 3, § 88a samt Überschrift, § 89a Abs. 2, § 166d Abs. 2 Z 3 und § 166h Abs. 2 Z 3 mit dem der Kundmachung folgenden Tag.
+(72) In der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018, treten in Kraft:
+- 1. § 9 Abs. 3, § 10 Abs. 1, § 13 Abs. 2, § 66 Abs. 1 und 12, § 67 Z 1 und 2, § 68, § 76c Abs. 2 und 3, § 77 Abs. 3 Z 2, Abs. 6 und Abs. 8, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1 und 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Jänner 2019,
+- 2. Artikel IIa Abs. 2, § 59 Abs. 1, 2 und Abs. 6 Z 4, § 75 Abs. 3, § 79 samt Überschrift, § 87a Abs. 3 und § 206 sowie der Entfall des § 208 samt Überschrift mit dem der Kundmachung folgenden Tag.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
@@ -2849,12 +2850,12 @@ anzuwenden und
 Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 des Bundes-Verfassungsgesetzes zur Ausübung der Gerichtsbarkeit ernannten Organe.
 
 ## Art. 2a
-<!-- {"label":"Art. 2a","id":"NOR40159733","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"Art. 2a","id":"NOR40212313","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Artikel IIa**
 **Staatsanwälte**
 (1) Staatsanwälte im Sinne dieses Bundesgesetzes sind die in Art. 90a des Bundes-Verfassungsgesetzes genannten Organe.
-(2) Soweit dieses Bundesgesetz oder andere dienstrechtliche Bestimmungen nicht besondere Vorschriften für die Staatsanwälte enthalten, sind die für die Richter geltenden Vorschriften auf die Staatsanwälte sinngemäß anzuwenden; besondere Vorschriften für Staatsanwälte enthält insbesondere der 4. Teil dieses Bundesgesetzes. Nicht anzuwenden sind aus dem 1. Teil der III. Abschnitt mit Ausnahme der §§ 26 und 32b, der IV. Abschnitt, § 52, der VI. Abschnitt mit Ausnahme der §§ 57, 57a, 58a und 58b, der VII. Abschnitt mit Ausnahme der §§ 68a, 72 und 76f bis 76h, der VIII. Abschnitt, sowie der 3. Teil mit Ausnahme des § 170b.
+(2) Soweit dieses Bundesgesetz oder andere dienstrechtliche Bestimmungen nicht besondere Vorschriften für die Staatsanwälte enthalten, sind die für die Richter geltenden Vorschriften auf die Staatsanwälte sinngemäß anzuwenden; besondere Vorschriften für Staatsanwälte enthält insbesondere der 4. Teil dieses Bundesgesetzes. Nicht anzuwenden sind aus dem 1. Teil der III. Abschnitt mit Ausnahme der §§ 26 und 32b, der IV. Abschnitt, § 52, der VI. Abschnitt mit Ausnahme der §§ 57, 57a, 58a und 58b, der VII. Abschnitt mit Ausnahme der §§ 68a, 72 und 76f bis 76h, der VIII. Abschnitt mit Ausnahme des § 79, sowie der 3. Teil mit Ausnahme des § 170b.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40159734","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
