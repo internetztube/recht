@@ -151,7 +151,7 @@ gebührt eine Abgeltung gemäß dem Prüfungstaxengesetz – Schulen/Pädagogisc
 § 12. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40197033","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 13","id":"NOR40212142","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Inkrafttreten**
 § 13. (1) Dieses Bundesgesetz sowie die Anlagen 1 und 2 zu diesem Bundesgesetz treten mit 1. September 2012 in Kraft.
@@ -160,12 +160,17 @@ gebührt eine Abgeltung gemäß dem Prüfungstaxengesetz – Schulen/Pädagogisc
 - 1. § 14 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 4 Abs. 2 und § 5 Abs. 6 treten mit 1. September 2018 in Kraft;
 - 3. § 8 Abs. 4, § 9 Abs. 1 und 4 sowie § 11 Z 3 treten mit 1. Jänner 2019 in Kraft.
+(4) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 101/2018, geänderten oder eingefügten Bestimmungen und das Außerkrafttreten der durch dieses Bundesgesetz entfallenen Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. § 14 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 1 Abs. 4 Z 2 sowie § 8 Abs. 2 Z 2 treten mit 1. September 2019 in Kraft;
+- 3. § 2 Abs. 1 und 2, § 3 Abs. 2 erster Satz, § 6 Abs. 2 und 3 letzter Satz, § 12a samt Überschrift sowie Anlagen 1 und 2 treten mit 1. September 2020; gleichzeitig tritt § 6 Abs. 6 letzter Satz außer Kraft;
+- 4. sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40197034","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 14","id":"NOR40212143","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Vollziehung**
-§ 14. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister oder die Bundesministerin für Bildung betraut.
+§ 14. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister oder die Bundesministerin für Bildung, Wissenschaft und Forschung betraut.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40141547","since":"2012-09-01"} -->
