@@ -2617,7 +2617,8 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 1,073)
 - a) alle Pensionen aus der Pensionsversicherung, für die der Stichtag (§ 223 Abs. 2) vor dem 1. Jänner dieses Jahres liegt,
 - b) alle Hinterbliebenenpensionen, für die der Stichtag (§ 223 Abs. 2) am 1. Jänner dieses Jahres liegt, wenn diese Pensionen von der Pension bemessen wurden, auf die der Verstorbene am Todestag Anspruch hatte,
 mit dem Anpassungsfaktor zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der Stichtag für die Pension des Verstorbenen gleichfalls am 1. Jänner dieses Jahres liegt. Handelt es sich um eine erstmalige Anpassung, so ist diese erst mit Wirksamkeit ab 1. Jänner des dem Stichtag (§ 223 Abs. 2) zweitfolgenden Kalenderjahres vorzunehmen; abweichend davon ist für die erstmalige Anpassung von Hinterbliebenenpensionen, die aus einer bereits zuerkannten Leistung abgeleitet sind, der Stichtag dieser Leistung maßgebend.
-(2) Der Anpassung nach Abs. 1 ist die Pension zugrunde zu legen, auf die nach den am 31. Dezember des vorangegangenen Jahres in Geltung gestandenen Vorschriften Anspruch bestand, jedoch mit Ausnahme der Kinderzuschüsse und der Ausgleichszulage und vor Anwendung von Ruhensbestimmungen. Sie erfaßt im gleichen Ausmaß alle Pensionsbestandteile.
+(2) Der Anpassung nach Abs. 1 ist die Pension zugrunde zu legen, auf die nach den am 31. Dezember des vorangegangenen Jahres in Geltung gestandenen Vorschriften Anspruch bestand, jedoch mit Ausnahme der Kinderzuschüsse und der Ausgleichszulage und vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 86 Abs. 3 Z 2 dritter und vierter Satz. Sie erfaßt im gleichen Ausmaß alle Pensionsbestandteile.
+(2a) Abweichend von Abs. 2 ist bei Hinterbliebenenpensionen, für die sich am 31. Dezember des vorangegangenen Jahres durch die Anwendung des § 264 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, die mit dem Hundertsatz von 60 bemessene Pension der Anpassung nach Abs. 1 zugrunde zu legen.
 (3) Zu der nach Abs. 1 und 2 gebührenden Pension treten die Kinderzuschüsse und die Ausgleichszulage nach den hiefür geltenden Vorschriften.
 (4) An die Stelle des Betrages der Bemessungsgrundlage aus einem früheren Versicherungsfall tritt der Betrag, der sich aus der Vervielfachung dieser Bemessungsgrundlage mit dem Anpassungsfaktor ergibt, der auf die entzogene (erloschene) Pension im Falle ihrer Weitergewährung anzuwenden gewesen wäre. Sind in zeitlicher Folge mehrere Anpassungsfaktoren anzuwenden, ist die Vervielfachung in der Weise vorzunehmen, daß ihr jeweils der für das vorangegangene Jahr ermittelte Betrag zugrunde zu legen ist. Als Anpassungsfaktor für das Jahr 1990 ist das Produkt der Faktoren 1,030 und 1,010 heranzuziehen.
 (5) Abs. 4 gilt entsprechend bei der Anwendung des § 267.
@@ -11578,6 +11579,28 @@ nur befristet (wieder)bestellen, und zwar längstens bis zum Ablauf des 31. Deze
 (6) Höherreihungen außerhalb der am 30. Juni 2018 gültigen Dienstpostenpläne sind bis zum Ablauf des Jahres 2019 unzulässig.
 (7) Für die nach § 342 abzuschließenden Gesamtverträge oder bei Änderungen von Gesamtverträgen ist bis zum Ablauf des 31. Dezember 2019 der nachhaltig ausgeglichenen Gebarung gegenüber den im § 342 Abs. 2a sonst angeführten Zielsetzungen der Vorrang zu geben. Dies gilt auch für alle anderen Gesamtverträge und sonstigen Vereinbarungen mit Anbieter/inne/n von Gesundheitsdienstleistungen. Honorarabschlüsse, durch die das Honorarvolumen (einschließlich Frequenzentwicklung) stärker ansteigt als die prognostizierte Beitragseinnahmenentwicklung des jeweiligen Trägers, sind unzulässig. Kommt im Falle eines befristeten Ablaufes kein neuer Gesamtvertrag zustande, so bleibt der bisherige Gesamtvertrag bis zum Ablauf des 31. Dezember 2019 aufrecht.
 (8) Rückwirkend mit 1. Jänner 2014 treten die §§ 143a Abs. 1, 255b, 273b und 280b in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
+
+## § 717
+<!-- {"label":"§ 717","id":"NOR40209619","since":"2018-12-23","amended_by":"BGBl. I Nr. 99/2018"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 53/2018**
+§ 717. § 42b Abs. 1 bis 4 und die Anlage 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2018 treten mit 1. September 2018 in Kraft.
+
+## § 717a
+<!-- {"label":"§ 717a","id":"NOR40209620","since":"2018-12-23","amended_by":"BGBl. I Nr. 99/2018"} -->
+
+**Pensionsanpassung 2019**
+§ 717a. (1) Abweichend von § 108h Abs. 1 erster Satz sowie Abs. 2 und 2a ist die Pensionserhöhung für das Kalenderjahr 2019 nicht mit dem Anpassungsfaktor, sondern wie folgt vorzunehmen: Das Gesamtpensionseinkommen (Abs. 2) ist zu erhöhen
+- 1. wenn es nicht mehr als 1 115 € monatlich beträgt, um 2,6%;
+- 2. wenn es über 1 115 € bis zu 1 500 € monatlich beträgt, um jenen Prozentsatz, der zwischen den genannten Werten von 2,6% auf 2% linear absinkt;
+- 3. wenn es über 1 500 € bis zu 3 402 € monatlich beträgt, um 2%;
+- 4. wenn es über 3 402 € monatlich beträgt, um 68 €.
+(2) Das Gesamtpensionseinkommen einer Person ist die Summe aller ihrer Pensionen aus der gesetzlichen Pensionsversicherung, auf die nach den am 31. Dezember 2018 in Geltung gestandenen Vorschriften Anspruch bestand, jedoch vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 86 Abs. 3 Z 2 dritter und vierter Satz. Ausgenommen sind Kinderzuschüsse, die Ausgleichszulage, Pensionen, die nach § 108h Abs. 1 letzter Satz für das Kalenderjahr 2019 nicht anzupassen sind, befristete Pensionen, deren Anspruchsdauer mit Ablauf des 31. Dezember 2018 endet, sowie Hinterbliebenenpensionen, für die sich am 31. Dezember 2018 durch die Anwendung des § 264 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt. Zum Gesamtpensionseinkommen sind heranzuziehen:
+- 1. eine Hinterbliebenenpension in der Höhe, in der sie im Dezember 2018 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer Erhöhung nach § 264 Abs. 6 oder einer Verminderung nach § 264 Abs. 6a gebührt hat;
+- 2. eine Invaliditäts(Berufsunfähigkeits)pension in der Höhe, in der sie im Dezember 2018 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer sich nach § 254 Abs. 6 und 7 ergebenden Teilpension gebührt hat.
+(3) Bezieht eine Person zwei oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, die zum Gesamtpensionseinkommen nach Abs. 2 zählen, so ist der Erhöhungsbetrag nach Abs. 1 auf die einzelne Pension im Verhältnis der Pensionen zueinander aufzuteilen.
+(4) Bei Hinterbliebenenpensionen, für die sich am 31. Dezember 2018 durch die Anwendung des § 264 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, ist abweichend von den Abs. 1 und 2 die mit dem Hundertsatz von 60 bemessene Pension mit dem Anpassungsfaktor für das Kalenderjahr 2019 zu vervielfachen.
+(5) Abweichend von den §§ 293 Abs. 2 und 700 Abs. 5 sind die Ausgleichszulagenrichtsätze einschließlich der Richtsatzerhöhung für Kinder für das Kalenderjahr 2019 nicht mit dem Anpassungsfaktor, sondern mit dem Faktor 1,026 zu vervielfachen.
 
 ## § 721
 <!-- {"label":"§ 721","id":"NOR40210431","since":"2018-12-23","amended_by":"BGBl. I Nr. 98/2018"} -->
