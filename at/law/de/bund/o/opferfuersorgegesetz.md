@@ -571,6 +571,11 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 
 § 17l. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung von Versorgungsleistungen und Beträgen für das Jahr 2018 mit dem Faktor 1,022 vorzunehmen.
 
+## § 17m
+<!-- {"label":"§ 17m","id":"NOR40209629","since":"2018-12-23","amended_by":"BGBl. I Nr. 99/2018"} -->
+
+§ 17m. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung von Versorgungsleistungen und Beträgen für das Jahr 2019 mit dem Faktor 1,026 vorzunehmen.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40136932","since":"2012-04-01"} -->
 
@@ -597,7 +602,7 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 (21) Mit der Vollziehung dieses Bundesgesetzes sind der Bundesminister für Soziales und Konsumentenschutz und die beteiligten Bundesminister betraut.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40170131","since":"2015-05-21","amended_by":"BGBl. I Nr. 57/2015"} -->
+<!-- {"label":"§ 19","id":"NOR40210620","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 § 19. (1) Der Abs. 5 des § 11 und der Abs. 2 des § 11a in der Fassung des Bundesgesetzes BGBl. Nr. 17/1993 treten mit 1. Jänner 1993 in Kraft.
 (2) § 6 Z 4 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 tritt mit 1. Juli 1994 in Kraft.
