@@ -85,12 +85,12 @@ zu erfolgen. Die Aufnahme schulpflichtiger, jedoch auch gemäß Abs. 2b Z 2 nich
 (11) Im Falle des Widerrufes der vorzeitigen Aufnahme bzw. im Falle des Abmeldens vom Besuch der 1. Schulstufe (Abs. 8) können die Eltern oder sonstigen Erziehungsberechtigten das Kind zum Besuch der Vorschulstufe anmelden. Die Anmeldung ist beim Leiter der Volksschule, an der das Kind die Vorschulstufe besuchen soll, vorzunehmen. Die Dauer des Besuches der Vorschulstufe ist in die Dauer der allgemeinen Schulpflicht nur einzurechnen, wenn während der allgemeinen Schulpflicht die 9. Schulstufe erfolgreich abgeschlossen wird.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40197107","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40212187","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Schulbesuch bei sonderpädagogischem Förderbedarf**
 § 8. (1) Auf Antrag oder von Amts wegen hat die Bildungsdirektion mit Bescheid den sonderpädagogischen Förderbedarf für ein Kind festzustellen, sofern dieses infolge einer Behinderung dem Unterricht in der Volksschule, Hauptschule, Neuen Mittelschule oder Polytechnischen Schule ohne sonderpädagogische Förderung nicht zu folgen vermag. Unter Behinderung ist die Auswirkung einer nicht nur vorübergehenden körperlichen, geistigen oder psychischen Funktionsbeeinträchtigung oder Beeinträchtigung der Sinnesfunktionen zu verstehen, die geeignet ist, die Teilhabe am Unterricht zu erschweren. Als nicht nur vorübergehend gilt ein Zeitraum von mehr als voraussichtlich sechs Monaten. Im Zuge der Feststellung des sonderpädagogischen Förderbedarfs ist auszusprechen, welche Sonderschule für den Besuch durch das Kind in Betracht kommt oder, wenn die Eltern oder sonstigen Erziehungsberechtigten es verlangen, welche allgemeine Schule in Betracht kommt. Unter Bedachtnahme auf diese Feststellung hat die Bildungsdirektion festzulegen, ob und in welchem Ausmaß der Schüler oder die Schülerin nach dem Lehrplan der Sonderschule oder einer anderen Schulart zu unterrichten ist. Bei dieser Feststellung ist anzustreben, dass der Schüler oder die Schülerin die für ihn oder sie bestmögliche Förderung erhält.
 (2) Im Rahmen der Verfahren gemäß Abs. 1 kann auf Verlangen oder mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten das Kind, sofern es die Volksschule oder Hauptschule oder Neue Mittelschule noch nicht besucht, für höchstens fünf Monate in die Volksschule oder die Hauptschule oder die Neue Mittelschule oder eine Sonderschule der beantragten Art, sofern es die Volksschule oder die Hauptschule oder die Neue Mittelschule bereits besucht, in eine Sonderschule der beantragten Art zur Beobachtung aufgenommen werden.
-(3) Sobald bei einem Kind auf die sonderpädagogische Förderung verzichtet werden kann, weil es – allenfalls trotz Weiterbestandes der Behinderung – dem Unterricht nach dem Lehrplan der betreffenden allgemeinen Schule zu folgen vermag, ist die Feststellung gemäß Abs. 1 erster Satz aufzuheben. Für den Fall, dass bei Fortbestand des sonderpädagogischen Förderbedarfs der Schüler oder die Schülerin dem Unterricht nach dem Lehrplan der betreffenden allgemeinen Schule zu folgen vermag, ist die Feststellung gemäß Abs. 1 zweiter und dritter Satz entsprechend abzuändern.
+(3) Sobald bei einem Kind auf die sonderpädagogische Förderung verzichtet werden kann, weil es – allenfalls trotz Weiterbestandes der Behinderung – dem Unterricht nach dem Lehrplan der betreffenden allgemeinen Schule zu folgen vermag, ist die Feststellung gemäß Abs. 1 erster Satz aufzuheben. Für den Fall, dass bei Fortbestand des sonderpädagogischen Förderbedarfs der Schüler oder die Schülerin dem Unterricht nach dem Lehrplan der betreffenden allgemeinen Schule zu folgen vermag, ist die Feststellung gemäß Abs. 1 vierter und fünfter Satz entsprechend abzuändern.
 (3a) Bei körperbehinderten und sinnesbehinderten Schülern, die in eine Sekundarschule nach Erfüllung der allgemeinen Aufnahmsvoraussetzungen der jeweiligen Schulart aufgenommen werden, ist die Feststellung gemäß Abs. 1 aufzuheben. Dies gilt nicht beim Besuch einer Sonderschule.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 75/2013)
 
@@ -179,10 +179,10 @@ zu erfolgen. Die Aufnahme schulpflichtiger, jedoch auch gemäß Abs. 2b Z 2 nich
 § 17. Kinder, die sich in Österreich nur vorübergehend aufhalten, sind unter den gleichen sonstigen Voraussetzungen, wie sie für Schulpflichtige vorgesehen sind, zum Schulbesuch berechtigt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40150701","since":"2013-06-01","amended_by":"BGBl. I Nr. 76/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40212273","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Weiterbesuch der allgemein bildenden Pflichtschule im 9. und in einem freiwilligen 10. Schuljahr**
-§ 18. Schüler der Volksschuloberstufe, der Hauptschule und der Neuen Mittelschule, die im 8. Jahr der allgemeinen Schulpflicht eine oder mehrere Stufen der besuchten Schule nicht erfolgreich abgeschlossen haben, sind berechtigt, im 9. und in einem freiwilligen 10. Schuljahr die besuchte Schule weiter zu besuchen oder die Polytechnische Schule zu besuchen. Gleiches gilt für Kinder mit sonderpädagogischem Förderbedarf, die gemäß § 8a Abs. 1 eine allgemeine Pflichtschule besuchen.
+§ 18. (1) Schüler der Volksschuloberstufe, der Hauptschule und der Neuen Mittelschule, die im 8. Jahr der allgemeinen Schulpflicht eine oder mehrere Stufen der besuchten Schule nicht erfolgreich abgeschlossen haben, sind berechtigt, im 9. und in einem freiwilligen 10. Schuljahr die besuchte Schule weiter zu besuchen oder die Polytechnische Schule zu besuchen. Gleiches gilt für Kinder mit sonderpädagogischem Förderbedarf, die gemäß § 8a Abs. 1 eine allgemeine Pflichtschule besuchen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40182241","since":"2016-07-12","amended_by":"BGBl. I Nr. 56/2016"} -->
@@ -295,7 +295,7 @@ besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in 
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40203805","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 30","id":"NOR40212191","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
@@ -363,6 +363,11 @@ besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in 
 - 5. Im Schuljahr 2018/19 sind die in Z 2 genannten Bestimmungen mit folgenden Abweichungen anzuwenden:
   - a) Die Feststellung der Schulreife gemäß § 6 Abs. 2b Z 1 hat durch den Schulleiter zu erfolgen,
   - b) § 6 Abs. 2e Z 2 ist nicht anzuwenden.
+(24) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 101/2018, geänderten oder eingefügten Bestimmungen sowie für den Übergang zur neuen Rechtslage gilt Folgendes:
+- 1. § 8 Abs. 3 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. das Inhaltverzeichnis betreffend § 18, § 5 Abs. 2, § 8 Abs. 1 und 2, § 8a Abs. 1, 2 und 3, § 8b, die Überschrift betreffend § 18 sowie § 18 (in der Fassung der Z 8) und Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018 treten mit 1. September 2019 in Kraft,
+- 3. § 18 (in der Fassung der Z 9) tritt mit 1. September 2020 in Kraft,
+- 4. sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40203808","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
