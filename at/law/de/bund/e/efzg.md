@@ -103,6 +103,7 @@ in der jeweils geltenden Fassung, unterliegt, sofern die Artikel II, III und IV 
 ## Art. 1 § 20
 <!-- {"label":"Art. 1 § 20","id":"NOR40256375","since":"2018-12-23","amended_by":"BGBl. I Nr. 153/2017"} -->
 
+**ABSCHNITT 2**
 **Inkrafttreten**
 § 20. (1) § 8 Abs. 7 und § 19 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 tritt mit 1. Jänner 1993 in Kraft.
 (2) § 17 Abs. 1 erster bis dritter Satz, Abs. 1 Z 3 und Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 411/1996 tritt rückwirkend mit 1. Jänner 1996 in Kraft.
