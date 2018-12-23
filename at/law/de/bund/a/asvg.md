@@ -2610,7 +2610,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 1,073)
 (6) Bei der Anwendung des Abs. 5 und der §§ 207 Abs. 1, 210 Abs. 2, 213 Abs. 2 und 220 sowie in Fällen des § 183, die mit einer Änderung der Bemessungsgrundlage gemäß § 181 Abs. 2 in Verbindung stehen, tritt an die Stelle der Bemessungsgrundlage der mit dem Anpassungsfaktor vervielfachte Betrag der Bemessungsgrundlage. Diese Vervielfachung ist ab 1. Jänner eines jeden Jahres in der Weise vorzunehmen, daß der Vervielfachung der für das vorangegangene Jahr ermittelte Betrag zugrunde zu legen ist.
 
 ## § 108h
-<!-- {"label":"§ 108h","id":"NOR40124974","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 108h","id":"NOR40209618","since":"2018-12-23","amended_by":"BGBl. I Nr. 99/2018"} -->
 
 **Anpassung der Pensionen aus der Pensionsversicherung**
 § 108h. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres sind
@@ -11578,6 +11578,12 @@ nur befristet (wieder)bestellen, und zwar längstens bis zum Ablauf des 31. Deze
 (6) Höherreihungen außerhalb der am 30. Juni 2018 gültigen Dienstpostenpläne sind bis zum Ablauf des Jahres 2019 unzulässig.
 (7) Für die nach § 342 abzuschließenden Gesamtverträge oder bei Änderungen von Gesamtverträgen ist bis zum Ablauf des 31. Dezember 2019 der nachhaltig ausgeglichenen Gebarung gegenüber den im § 342 Abs. 2a sonst angeführten Zielsetzungen der Vorrang zu geben. Dies gilt auch für alle anderen Gesamtverträge und sonstigen Vereinbarungen mit Anbieter/inne/n von Gesundheitsdienstleistungen. Honorarabschlüsse, durch die das Honorarvolumen (einschließlich Frequenzentwicklung) stärker ansteigt als die prognostizierte Beitragseinnahmenentwicklung des jeweiligen Trägers, sind unzulässig. Kommt im Falle eines befristeten Ablaufes kein neuer Gesamtvertrag zustande, so bleibt der bisherige Gesamtvertrag bis zum Ablauf des 31. Dezember 2019 aufrecht.
 (8) Rückwirkend mit 1. Jänner 2014 treten die §§ 143a Abs. 1, 255b, 273b und 280b in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
+
+## § 721
+<!-- {"label":"§ 721","id":"NOR40210431","since":"2018-12-23","amended_by":"BGBl. I Nr. 98/2018"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 98/2018**
+§ 721. § 41a in der Fassung des Bundesgesetzes, BGBl. I Nr. 98/2018, tritt mit 1. Jänner 2020 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
