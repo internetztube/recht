@@ -90,19 +90,19 @@ Ferner sind die im Schuljahr 1993/94 im Rahmen von Schulversuchen zweisprachig g
 (3) § 5 ist anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40138434","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 10","id":"NOR40212128","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
-§ 10. (Grundsatzbestimmung) (1) Hauptschulen, Neue Mittelschulen und Polytechnische Schulen mit kroatischer oder ungarischer Unterrichtssprache haben an solchen Orten zu bestehen, daß möglichst alle Kinder österreichischer Staatsbürgerschaft, die der kroatischen bzw. ungarischen Volksgruppe angehören und zum Besuch einer solchen Schule angemeldet werden, diese besuchen können. Voraussetzung für die Errichtung einer solchen Schule ist das Vorhandensein einer für die Schulführung erforderlichen Mindestschülerzahl von angemeldeten Kindern österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören und die Sicherung des Bestandes dieser Schule.
-(2) An Hauptschulen, Neuen Mittelschulen und Polytechnischen Schulen, die im Einzugsbereich von gemäß § 7 des Burgenländischen Landesschulgesetzes 1937 über die Regelung des Volksschulwesens im Burgenland geführten zweisprachigen Volksschulen liegen, sind Abteilungen gemäß § 8 Abs. 1 Z 2 einzurichten.
-(3) Neben den gemäß Abs. 2 festgelegten Schulen sind jene Schulen als für die kroatische oder ungarische Volksgruppe in Betracht kommende Hauptschulen, Neue Mittelschulen und Polytechnische Schulen festzulegen, bei denen ein nachhaltiger Bedarf an der Befriedigung des im § 1 Abs. 1 festgelegten Rechtsanspruches besteht. Hiebei genügt ein Bedarf an einer Klasse auf jeder Schulstufe für Hauptschulen, Neue Mittelschulen und Polytechnische Schulen gemäß § 8 Abs. 1 Z 1 und einer Abteilung auf jeder Schulstufe für Hauptschulen, Neue Mittelschulen und Polytechnische Schulen gemäß § 8 Abs. 1 Z 2. Bei der Feststellung des Bedarfes ist davon auszugehen, dass ab der folgenden Anzahl von Anmeldungen geführt werden darf:
+§ 10. (Grundsatzbestimmung) (1) Mittelschulen und Polytechnische Schulen mit kroatischer oder ungarischer Unterrichtssprache haben an solchen Orten zu bestehen, daß möglichst alle Kinder österreichischer Staatsbürgerschaft, die der kroatischen bzw. ungarischen Volksgruppe angehören und zum Besuch einer solchen Schule angemeldet werden, diese besuchen können. Voraussetzung für die Errichtung einer solchen Schule ist das Vorhandensein einer für die Schulführung erforderlichen Mindestschülerzahl von angemeldeten Kindern österreichischer Staatsbürgerschaft, die der kroatischen oder ungarischen Volksgruppe angehören und die Sicherung des Bestandes dieser Schule.
+(2) An Mittelschulen und Polytechnischen Schulen, die im Einzugsbereich von gemäß § 7 des Burgenländischen Landesschulgesetzes 1937 über die Regelung des Volksschulwesens im Burgenland geführten zweisprachigen Volksschulen liegen, sind Abteilungen gemäß § 8 Abs. 1 Z 2 einzurichten.
+(3) Neben den gemäß Abs. 2 festgelegten Schulen sind jene Schulen als für die kroatische oder ungarische Volksgruppe in Betracht kommende Mittelschulen und Polytechnische Schulen festzulegen, bei denen ein nachhaltiger Bedarf an der Befriedigung des im § 1 Abs. 1 festgelegten Rechtsanspruches besteht. Hiebei genügt ein Bedarf an einer Klasse auf jeder Schulstufe für Mittelschulen und Polytechnische Schulen gemäß § 8 Abs. 1 Z 1 und einer Abteilung auf jeder Schulstufe für Mittelschulen und Polytechnische Schulen gemäß § 8 Abs. 1 Z 2. Bei der Feststellung des Bedarfes ist davon auszugehen, dass ab der folgenden Anzahl von Anmeldungen geführt werden darf:
 - 1. eine Klasse ab neun Anmeldungen,
-- 2. eine Abteilung an Hauptschulen oder an Neuen Mittelschulen ab fünf Anmeldungen.
-(4) Die im Schuljahr 1993/94 im Rahmen von Schulversuchen zweisprachig geführten Hauptschulen oder Hauptschulklassen sind weiterhin als Hauptschulen oder Neue Mittelschulen zu führen, sofern die Voraussetzungen der äußeren Organisation (insbesondere der Schülerzahlen) im wesentlichen jenen des Schulversuches entsprechen.
+- 2. eine Schülergruppe an Mittelschulen ab fünf Anmeldungen.
+(4) Die im Schuljahr 1993/94 im Rahmen von Schulversuchen zweisprachig geführten Hauptschulen oder Hauptschulklassen sind weiterhin als Mittelschulen zu führen, sofern die Voraussetzungen der äußeren Organisation (insbesondere der Schülerzahlen) im Wesentlichen jenen des Schulversuches entsprechen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40138435","since":"2012-04-25","amended_by":"BGBl. I Nr. 36/2012"} -->
+<!-- {"label":"§ 11","id":"NOR40212129","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
-§ 11. (Grundsatzbestimmung) Für die Hauptschulen, Neuen Mittelschulen und Polytechnischen Schulen gemäß § 8 sind Berechtigungssprengel so festzulegen, daß der gesamte Bereich Burgenlands erfaßt wird.
+§ 11. (Grundsatzbestimmung) Für die Mittelschulen und Polytechnischen Schulen gemäß § 8 sind Berechtigungssprengel so festzulegen, daß der gesamte Bereich Burgenlands erfaßt wird.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12125555","since":"1994-09-01"} -->
@@ -168,7 +168,7 @@ einzurichten.
 (2) (Grundsatzbestimmung) Soweit § 7 des Burgenländischen Landesschulgesetzes 1937 Bestimmungen der äußeren Schulorganisation enthält, ist er außer Kraft zu setzen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40196876","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 19","id":"NOR40212134","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 § 19. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 53, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (2) Der § 2 Abs. 1, die §§ 3 bis 5, 8, 9, 12 bis 17 und der § 18 Abs. 1 treten mit 1. September 1994 in Kraft.
@@ -186,10 +186,15 @@ einzurichten.
 - 1. § 5 Abs. 1, § 13 Abs. 1 und 4 sowie § 20 Abs. 2 und 3 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. (Verfassungsbestimmung) § 2 Abs. 2 tritt mit 1. September 2018 in Kraft;
 - 3. § 15 tritt mit 1. Jänner 2019 in Kraft.
+(8) Für das Inkrafttreten der durch das Bundesgesetz BGBl. I Nr. 101/2018, geänderten oder eingefügten Bestimmungen sowie für den Übergang in die neue Rechtslage gilt Folgendes:
+- 1. Die Überschriften betreffend den 3. und den 5. Abschnitt, § 8, § 9, § 13 Abs. 2 und 4, § 14 Abs. 3, § 15 Z 1 und 2 und § 16 Abs. 1 treten mit 1. September 2019 in Kraft,
+- 2. (Grundsatzbestimmung) § 10 Abs. 1 bis 4 sowie § 11 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind innerhalb eines Jahres zu erlassen und mit 1. September 2020 in Kraft zu setzen; abweichend davon sind die Regelungen zum Entfall der Hauptschule spätestens mit 1. September 2019 in Kraft zu setzen,
+- 3. § 20 Abs. 2 und 3 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 4. sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40196877","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 20","id":"NOR40212135","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 § 20. (1) (Verfassungsbestimmung) Mit der Vollziehung des § 1 und des § 19 Abs. 1 dieses Bundesgesetzes ist die Bundesregierung betraut.
-(2) Mit der Vollziehung des § 2 Abs. 1, der §§ 3 bis 5, 8, 9, 12 bis 17 und des § 18 Abs. 1 dieses Bundesgesetzes ist der Bundesminister für Bildung betraut.
-(3) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes zustehenden Rechte ist der Bundesminister für Bildung betraut.
+(2) Mit der Vollziehung des § 2 Abs. 1, der §§ 3 bis 5, 8, 9, 12 bis 17 und des § 18 Abs. 1 dieses Bundesgesetzes ist der Bundesminister für Bildung, Wissenschaft und Forschung betraut.
+(3) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 des Bundes-Verfassungsgesetzes zustehenden Rechte ist der Bundesminister für Bildung, Wissenschaft und Forschung betraut.
