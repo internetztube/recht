@@ -202,7 +202,7 @@ Eine volle Lehrverpflichtung (§ 8 Abs. 3; § 43, §§ 52 und 53 LDG 1984) entsp
 - 3. Während der Freistellung gebühren die in Z 2 angeführten Zulagen nicht.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40199675","since":"2018-01-01","amended_by":"BGBl. I Nr. 167/2017"} -->
+<!-- {"label":"§ 12","id":"NOR40211717","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Ferien und Urlaub, Pflegefreistellung, Karenzurlaub**
 § 12. (1) An Stelle der §§ 27 bis 28b VBG sind auf die Ferien und den Urlaub der Landesvertragslehrpersonen die folgenden Abs. 2 bis 5 anzuwenden.
@@ -217,8 +217,8 @@ Eine volle Lehrverpflichtung (§ 8 Abs. 3; § 43, §§ 52 und 53 LDG 1984) entsp
   - b) der Pflegefreistellung nach § 29f Abs. 4 VBG dürfen je Schuljahr nicht mehr als 24 (an Schulen gemäß § 8 Abs. 3 nicht mehr als 22 Wochenstunden) weitere Wochenstunden
 an Dienstleistung entfallen.
 - 3. Diese Zahl vermindert sich entsprechend, wenn die Landesvertragslehrperson nicht vollbeschäftigt ist. Die Zahl erhöht sich entsprechend, wenn das Ausmaß der Unterrichtsverpflichtung überschritten wird.
-- 4. Bei der Anwendung des § 29f Abs. 6 erster Satz VBG tritt an die Stelle des Kalenderjahres das Schuljahr.
-- 5. § 29f Abs. 6 zweiter Satz, Abs. 7 und 8 VBG sind nicht anzuwenden.
+- 4. Bei der Anwendung des § 29f Abs. 6 VBG tritt an die Stelle des Kalenderjahres das Schuljahr.
+- 5. § 29f Abs. 7 und 8 VBG sind nicht anzuwenden.
 (7) Eine Landesvertragslehrperson, die zur Bildungsdirektorin oder zum Bildungsdirektor gemäß § 7 des Bundesgesetzes über die Einrichtung von Bildungsdirektionen in den Ländern (Bildungsdirektionen-Einrichtungsgesetz – BD-EG), BGBl. I Nr. 138/2017, bestellt wird, ist für die Dauer der Funktion gegen Entfall des Monatsentgelts beurlaubt; diese Beurlaubung gilt als Beurlaubung im Sinne des § 29b Abs. 2 VBG. Verwendungen als Lehrkraft in Vollbeschäftigung an einer Schule im Ausland im Rahmen eines Lehrervermittlungs- und -austauschprogrammes aufgrund einer zwischenstaatlichen Vereinbarung sind Fällen des § 29c Abs. 4 Z 2 VBG gleichzuhalten.
 (8) § 13e GehG ist auf Landesvertragslehrpersonen mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle des gesetzlichen Pensionsalters das Regelpensionsalter nach § 253 ASVG tritt.
 
@@ -515,7 +515,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 31. Auf Berufsschullehrpersonen, welche im Studienjahr 2017/18 die Ausbildung für das Bachelor-Studium „Lehramt an Berufsschulen“ im Rahmen des 180 ECTS-Lehramtsstudiums absolvieren, ist § 30 in der bis 31. August 2017 geltenden Fassung weiterhin anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40205840","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 32","id":"NOR40211728","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 § 32. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
 (2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
@@ -573,6 +573,11 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 3. § 3 Abs. 3 Z 3, § 18 Abs. 5 und § 25 Z 2 und 5 mit 1. September 2018,
 - 4. § 18 Abs. 2 mit dem der Kundmachung folgenden Tag.
 (25) § 2 Abs. 14 in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018 tritt mit 1. August 2018 in Kraft und mit Ablauf des 31. Dezember 2019 außer Kraft. Auf eine vor dem 1. Jänner 2020 wirksam gewordene Wiedereingliederungsteilzeitvereinbarung ist § 2 Abs. 14 in Verbindung mit § 20c VBG, jeweils in der Fassung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, nach dem 31. Dezember 2019 weiterhin anzuwenden; die Vereinbarung einer Verlängerung der Wiedereingliederungsteilzeit ist jedoch ausgeschlossen.
+(26) In der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018, treten in Kraft:
+- 1. § 3b Abs. 5 mit 1. September 2018,
+- 2. § 9 Abs. 4b bis 4d, § 18 Abs. 1, § 19 Abs. 9, 10 und 10a, § 20 Abs. 2, § 21 Abs. 2 Z 1 und 2, § 21b, § 22 Abs 2 Z 1 und 2, § 23 Abs. 4 sowie § 24 Abs. 1 und 2 mit 1. Jänner 2019,
+- 3. der Langtitel, § 1, § 3 Abs. 11a, § 5 Abs. 10, § 19 Abs. 8 und 11 sowie § 26 Abs. 6 Z 2 mit 1. September 2019,
+- 4. § 12 Abs. 6 Z 4 und 5 mit dem der Kundmachung folgenden Tag.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40205841","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->

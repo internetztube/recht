@@ -153,14 +153,14 @@ einzurichten.
 (8) Die Leiterin oder der Leiter der Zentralstelle hat das Recht, sich über alle Gegenstände der Geschäftsführung einer im Bereich ihres oder seines Ressorts eingerichteten Begutachtungskommission zu unterrichten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40089058","since":"2008-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
+<!-- {"label":"§ 8","id":"NOR40211826","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Ständige Begutachtungskommission**
 § 8. Für die ständigen Begutachtungskommissionen (§ 7 Abs. 1 Z 2) gilt ferner:
 - 1. Die Funktionsdauer beträgt fünf Jahre.
 - 2. Für jedes Mitglied ist für den Fall seiner Verhinderung und um eine dem § 7 Abs. 2 zweiter und dritter Satz entsprechende Zusammensetzung der Begutachtungskommission zu ermöglichen die erforderliche Zahl von Ersatzmitgliedern zu bestellen.
-- 3. Die Mitgliedschaft zur Begutachtungskommission ruht von der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluß, während der Zeit der Suspendierung, der Außerdienststellung, der Erteilung eines Urlaubes von mehr als drei Monaten und der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes.
-- 4. Die Mitgliedschaft zur Begutachtungskommission endet mit dem Ablauf der Funktionsdauer, mit der rechtskräftigen Verhängung einer Disziplinarstrafe, mit der Versetzung ins Ausland sowie mit dem Ausscheiden aus dem Dienststand oder aus dem Personalstand des Ressorts.
+- 3. Die Mitgliedschaft zur Begutachtungskommission ruht von der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluß, während der Zeit der Suspendierung, der Außerdienststellung, der Erteilung eines Urlaubes oder einer Dienstzuteilung in den Bereich einer anderen Dienstbehörde von mehr als drei Monaten und der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes.
+- 4. Die Mitgliedschaft zur Begutachtungskommission endet mit dem Ablauf der Funktionsdauer, mit der rechtskräftigen Verhängung einer Disziplinarstrafe, mit der Versetzung ins Ausland oder mit dem Wechsel der Dienstbehörde innerhalb desselben Ressorts sowie mit dem Ausscheiden aus dem Dienststand oder aus dem Personalstand des Ressorts.
 - 5. Bei Bedarf ist die Begutachtungskommission durch Neubestellung von Kommissionsmitgliedern (Ersatzmitgliedern) für den Rest der Funktionsdauer zu ergänzen.
 
 ## § 9
@@ -365,12 +365,12 @@ Diese Veröffentlichungen haben unverzüglich nach Erstattung des Gutachtens an 
 - 6. bei Verwendungen in einer Organisationseinheit des Bundesheeres mit hohem Bereitschaftsgrad im Sinne des § 101a des Gehaltsgesetzes 1956, BGBl. Nr. 54.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40115486","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 25","id":"NOR40211827","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Fälle, in denen eine Ausschreibung nicht einzuleiten ist**
 § 25. Eine Ausschreibung ist nicht einzuleiten:
-- 1. für Tätigkeiten im Rahmen des Kabinetts eines Bundesministers oder des Büros eines Staatssekretärs oder eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes, BGBl. Nr. 273/1972, angeführten obersten Organs,
-- 2. für Bedienstete des Büros eines (Amtsführenden) Präsidenten des Landesschulrates oder des Stadtschulrates für Wien,
+- 1. für Tätigkeiten im Rahmen des Kabinetts einer Bundesministerin oder eines Bundesministers, einer sonstigen Einrichtung gemäß § 7 Abs. 3 des Bundesministeriengesetzes 1986, die der Bundeskanzlerin oder dem Bundeskanzler oder der Vizekanzlerin oder dem Vizekanzler zur Beratung und Unterstützung auf dem Gebiet der allgemeinen Regierungspolitik insbesondere im Bereich Strategie, Analyse und Planung direkt unterstellt ist, des Büros einer Staatssekretärin oder eines Staatssekretärs oder eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes, BGBl. Nr. 273/1972, angeführten obersten Organs,
+(Anm.: Z 2 aufgehoben durch Art. 8 Z 1, BGBl. I Nr. 138/2017)
 - 3. für Bedienstete nach Art. 30 Abs. 5 B-VG,
 - 4. bei Besetzung einer Planstelle mit einem oder einer geeigneten Bediensteten einer inländischen Gebietskörperschaft oder eines Gemeindeverbandes,
 - 5. bei Besetzung einer Planstelle mit einem Teilnehmer oder einer Teilnehmerin am Verwaltungspraktikum nach Abschnitt Ia des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86 oder mit einer Person, die ihre Lehre beim Bund erfolgreich absolviert hat (ausgebildeter Lehrling) und sich im Zeitraum der Weiterverwendung gemäß § 18 des Berufsausbildungsgesetzes (BAG), BGBl. Nr. 142/1969 befindet,
@@ -459,7 +459,7 @@ entspricht.
 - 3. gegen wen ein Disziplinarverfahren eingeleitet ist.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40115490","since":"2010-01-01","amended_by":"BGBl. I Nr. 153/2009"} -->
+<!-- {"label":"§ 34","id":"NOR40211828","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Mitgliedschaft zur Aufnahmekommission**
 § 34. (1) Die Mitglieder der Aufnahmekommission sind in Ausübung dieses Amtes selbständig und unabhängig.
@@ -468,7 +468,7 @@ entspricht.
 - 2. während der Zeit
   - a) der Suspendierung,
   - b) der Außerdienststellung,
-  - c) eines Urlaubes von mehr als drei Monaten und
+  - c) eines Urlaubes oder einer Dienstzuteilung zu einer anderen Dienstbehörde von mehr als drei Monaten und
   - d) der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes.
 (3) Die Mitgliedschaft zur Aufnahmekommission endet
 - 1. mit dem Ablauf der Funktionsdauer,
@@ -966,7 +966,7 @@ sind anstelle dieses Bundesgesetzes anzuwenden.
 (2) Hinsichtlich der Betrauung als Generalsekretärin oder Generalsekretär im Sinne des § 7 Abs. 11 BMG, als Sprecherin der Bundesregierung oder Sprecher der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG, als Leiterin oder Leiter des Büros des Generalsekretariats oder als Leiterin oder Leiter des Büros der Sprecherin der Bundesregierung oder des Sprechers der Bundesregierung findet dieses Bundesgesetz keine Anwendung.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40205784","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 83","id":"NOR40211829","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Ausnahmen von der Anwendung des Abschnittes VII**
 § 83. (1) Abschnitt VII ist auf die Besetzung von Planstellen für folgende Verwendungen nicht anzuwenden:
@@ -990,7 +990,7 @@ sind anstelle dieses Bundesgesetzes anzuwenden.
 (5) Für die Anwendung des Abs. 3 Z 2 kommen nur Personen in Betracht, die
 - 1. einen mindestens vierjährigen Wehrdienst als Zeitsoldat geleistet haben, wenn dieser Wehrdienst noch aufrecht ist oder – ausgehend vom Tag der Aufnahme – vor nicht mehr als drei Monaten geendet hat, und
 - 2. die für die vorgesehene Tätigkeit erforderliche Ausbildung aufweisen.
-(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 153/2009)
+(6) Für die Aufnahme in den Exekutivdienst kann eine von § 44 Abs. 4 Z 3 abweichende Frist durch Verordnung der Bundesministerin oder des Bundesministers für Inneres oder der Bundesministerin oder des Bundesministers für Verfassung, Reformen, Deregulierung und Justiz jeweils im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport festgelegt werden, sofern die Gründe eines effizienten Recruitings dies erfordern.
 
 ## § 83a
 <!-- {"label":"§ 83a","id":"NOR12116662","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
@@ -1008,10 +1008,16 @@ sind anstelle dieses Bundesgesetzes anzuwenden.
 - 2. die Gültigkeit der auf Grund der Eignungsprüfung festgestellten Eignung nach § 24 Abs. 2 in der bis zum Ablauf des 31. August 1991 geltenden Fassung.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12105107","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 85","id":"NOR40211830","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
-**Gültige Bewerbungen**
-§ 85. Für Ausschreibungsverfahren nach Abschnitt VII in der ab 1. September 1991 geltenden Fassung sind nur Bewerbungen gültig, die gerechnet vom Tag der Ausschreibung nicht länger als ein Jahr zurückliegen.
+**Zuweisung eines Arbeitsplatzes in bestimmten Fällen**
+§ 85. (1) Bei Beamtinnen und Beamten ist die Zuweisung eines niedriger oder gleich bewerteten Arbeitsplatzes abweichend von einer allfälligen Ausschreibungspflicht nach diesem Gesetz ohne Ausschreibung zulässig, wenn sie nach den Abs. 1 oder 3 der §§ 141a, 145b oder 152c BDG 1979 erfolgt. Dieser Absatz gilt nicht für die Zuweisung einer zeitlich begrenzten Funktion.
+(2) Bei Vertragsbediensteten ist die Zuweisung eines niedriger bewerteten Arbeitsplatzes abweichend von einer allfälligen Ausschreibungspflicht nach diesem Gesetz ohne Ausschreibung zulässig, wenn sie nach § 69 Abs. 2 oder 3 VBG erfolgt. Die Ausnahme von einer allfälligen Ausschreibungspflicht gilt auch im Falle einer Verwendungsänderung einer oder eines Vertragsbediensteten, bei der die neue Verwendung abweichend von § 69 Abs. 1 VBG derselben Entlohnungs- und Bewertungsgruppe zugeordnet ist wie die bisherige Verwendung der oder des Vertragsbediensteten, sofern sie nicht von § 69 Abs. 9 VBG erfasst ist. Dieser Absatz gilt nicht für die Zuweisung einer zeitlich begrenzten Funktion.
+(3) Die erstmalige Übertragung eines Arbeitsplatzes an
+- 1. Beamtinnen oder Beamte der Verwendungsgruppen A 1, E 1, M BO 1 und M ZO 1 in der gemäß § 141 Abs. 6, 7 oder 8, § 145d Abs. 3 oder § 152b Abs. 6, 7 oder 8 BDG 1979 anfallenden Funktionsgruppe,
+- 2. im Abs. 9 der § 141 oder § 152b BDG 1979 angeführte Beamtinnen oder Beamten in der Verwendungs- und Funktionsgruppe, in die sie bei Beendigung ihrer befristeten Funktion ernannt sind, und
+- 3. Vertragsbedienstete der Entlohnungsgruppe v1 in der nach § 68 Abs. 3 VBG anfallenden Bewertungsgruppe
+ist abweichend von einer allfälligen Ausschreibungspflicht nach diesem Gesetz ohne Ausschreibung zulässig. Dieser Absatz gilt nicht für die Zuweisung einer zeitlich begrenzten Funktion und in Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist die Bediensteten nach einiger Zeit zu einer anderen Dienststelle zu versetzen.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12116663","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
@@ -1051,7 +1057,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40205785","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 90","id":"NOR40211831","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Inkrafttreten**
 § 90. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 28, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
@@ -1124,6 +1130,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 - 1. § 3 samt Überschrift, § 4 Abs. 1a, § 5 Abs. 2, § 5 Abs. 4 in der Fassung des Art. 18 Z 2 lit. c, § 7 Abs. 1a, § 10 Abs. 1 Z 2, § 20 Abs. 1 in der Fassung des Art. 18 Z 2 lit. c, § 23 Abs. 1 in der Fassung des Art. 18 Z 2 lit. c, § 41 Abs. 1, § 42 Abs. 2 und 3, § 44 Abs. 1, § 49 Abs. 5 und § 83 Abs. 1 Z 3 mit 8. Jänner 2018,
 - 2. § 20 Abs. 1 in der Fassung des Art. 18 Z 5, § 41 Abs. 4, § 66 Abs. 4 und § 88a samt Überschrift mit 25. Mai 2018,
 - 3. § 5 Abs. 1 sowie § 5 Abs. 4, § 20 Abs. 1 und § 23 Abs. 1 jeweils in der Fassung des Art. 18 Z 4 mit dem der Kundmachung folgenden Tag.
+(14) § 8 Z 3 und 4, § 25 Z 1, § 34 Abs. 2 Z 2 lit. c, § 83 Abs. 6 und § 85 samt Überschrift in der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018, treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12105113","since":"1991-07-11","amended_by":"BGBl. Nr. 366/1991"} -->
