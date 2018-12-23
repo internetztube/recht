@@ -473,9 +473,9 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Nation
 § 30a. Auf die nach diesem Artikel zustehenden Ansprüche sind § 38 und § 43 Abs. 2 sinngemäß mit der Maßgabe anzuwenden, daß der im § 38 vorgesehenen Vergleichsberechnung die Ermittlungsgrundlage für den Ruhebezug eines Mitgliedes der Bundesregierung gemäß § 35 Abs. 2 zugrunde zu legen ist.
 
 ## Art. 4 § 31
-<!-- {"label":"Art. 4 § 31","id":"NOR40198589","since":"2017-11-11","amended_by":"BGBl. I Nr. 151/2017"} -->
+<!-- {"label":"Art. 4 § 31","id":"NOR40209794","since":"2018-12-23","amended_by":"BGBl. I Nr. 99/2018"} -->
 
-§ 31. Die §§ 11, 13, 16 Abs. 1, 20, 21, 23, 27, 28, 33 bis 40, 41 Abs. 1 bis 4 und 42 bis 45 des Pensionsgesetzes 1965 sind anzuwenden.
+§ 31. Die §§ 11, 13, 16 Abs. 1, 20, 21, 23, 27, 28, 33 bis 40, 41 und 42 bis 45 des Pensionsgesetzes 1965 sind anzuwenden.
 
 ## Art. 4 § 32
 <!-- {"label":"Art. 4 § 32","id":"NOR12007580","since":"1981-08-01","amended_by":"BGBl. Nr. 351/1981"} -->
@@ -489,13 +489,13 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Nation
 (2) Zeiträume der früheren Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates, für die Beiträge einem Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates nur dann bei der Ermittlung des Ruhe-(Versorgungs-)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Bund vom Land rückerstattet werden.
 
 ## Art. 5 § 34
-<!-- {"label":"Art. 5 § 34","id":"NOR40198590","since":"2017-11-11","amended_by":"BGBl. I Nr. 151/2017"} -->
+<!-- {"label":"Art. 5 § 34","id":"NOR40209795","since":"2018-12-23","amended_by":"BGBl. I Nr. 99/2018"} -->
 
 **Artikel V**
 § 34. (1) Dem Bundespräsidenten gebührt nach Beendigung seiner Amtstätigkeit, solange er weder eine öffentliche Amtstätigkeit ausübt noch einer Erwerbstätigkeit nachgeht, ein Ruhebezug im Ausmaß von 80 v. H. seines Bezuges.
 (2) Die Hinterbliebenen des Bundespräsidenten haben nach Maßgabe der Bestimmungen des § 28 Abs. 2 und 3 und des § 29c Anspruch auf Versorgungsbezüge.
 (3) Bei der Bemessung des Witwen- und Witwerversorgungsbezuges nach Abs. 2 sind die §§ 15 bis 15e des Pensionsgesetzes 1965 mit der Maßgabe anzuwenden, dass der verstorbene Bundespräsident oder die verstorbene Bundespräsidentin an die Stelle des verstorbenen Beamten oder der verstorbenen Beamtin tritt.
-(4) Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 21, 23, 27, 28, 33 bis 40, 41 Abs. 1 bis 4 und 42 bis 45 des Pensionsgesetzes 1965 sind sinngemäß anzuwenden.
+(4) Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 21, 23, 27, 28, 33 bis 40, 41 und 42 bis 45 des Pensionsgesetzes 1965 sind sinngemäß anzuwenden.
 (5) Auf die nach Abs. 1 bis 4 zustehenden Ansprüche sind § 38 und § 43 Abs. 2 sinngemäß anzuwenden.
 
 ## Art. 6
@@ -590,9 +590,9 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit
 (2) Auf die Versorgungsbezüge des überlebenden Ehegatten und der Waisen ist § 38 mit der Maßgabe anzuwenden, daß bei der im § 38 vorgesehenen Vergleichsberechnung jener Hundertsatz des Bezuges nach § 35 Abs. 2 zugrunde zu legen ist, der dem Hundertsatz des nach Abs. 1 bemessenen Versorgungsbezuges entspricht.
 
 ## Art. 6 § 44
-<!-- {"label":"Art. 6 § 44","id":"NOR40198591","since":"2017-11-11","amended_by":"BGBl. I Nr. 151/2017"} -->
+<!-- {"label":"Art. 6 § 44","id":"NOR40209796","since":"2018-12-23","amended_by":"BGBl. I Nr. 99/2018"} -->
 
-§ 44. (1) Auf die in diesem Artikel geregelte Versorgung sind die §§ 11, 13, 16 Abs. 1, 20, 21, 23, 27, 28, 33 bis 40, 41 Abs. 1 bis 4 und 42 bis 45 des Pensionsgesetzes 1965 anzuwenden.
+§ 44. (1) Auf die in diesem Artikel geregelte Versorgung sind die §§ 11, 13, 16 Abs. 1, 20, 21, 23, 27, 28, 33 bis 40, 41 und 42 bis 45 des Pensionsgesetzes 1965 anzuwenden.
 (2) Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, dass das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat.
 
 ## Art. 6 § 44a
@@ -666,9 +666,9 @@ des Ruhebezuges, der der ruhegenußfähigen Gesamtzeit des Mitgliedes des Europ�
 § 44j. Auf die nach diesem Artikel zustehenden Ansprüche sind § 38 und § 43 Abs. 2 mit der Maßgabe anzuwenden, daß der im § 38 vorgesehenen Vergleichsberechnung die Ermittlungsgrundlage für den Ruhebezug eines Mitgliedes der Bundesregierung gemäß § 35 Abs. 2 zugrunde zu legen ist.
 
 ## Art. 6 § 44k
-<!-- {"label":"Art. 6 § 44k","id":"NOR40198592","since":"2017-11-11","amended_by":"BGBl. I Nr. 151/2017"} -->
+<!-- {"label":"Art. 6 § 44k","id":"NOR40209797","since":"2018-12-23","amended_by":"BGBl. I Nr. 99/2018"} -->
 
-§ 44k. Die §§ 11, 13, 16 Abs. 1, 20, 21, 23, 27, 28, 33 bis 40, 41 Abs. 1 bis 4 und 42 bis 45 des Pensionsgesetzes 1965 sind anzuwenden.
+§ 44k. Die §§ 11, 13, 16 Abs. 1, 20, 21, 23, 27, 28, 33 bis 40, 41 und 42 bis 45 des Pensionsgesetzes 1965 sind anzuwenden.
 
 ## Art. 6 § 44l
 <!-- {"label":"Art. 6 § 44l","id":"NOR40011028","since":"2000-10-01","amended_by":"BGBl. I Nr. 97/2000"} -->
