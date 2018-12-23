@@ -269,6 +269,13 @@ Näheres zu den Abs. 4 und 5 wird insbesondere durch die Krankenordnung entsprec
 (2) § 8c ist auch in jenen Fällen anzuwenden, in denen die betreffende Person aus der Pflichtversicherung in der österreichischen Pensionsversicherung bereits vor dem 1. Jänner 2016 ausgeschieden ist, wobei für die Geltendmachung des Rechts auf freiwillige Weiterversicherung der 1. Jänner 2016 als Tag des Ausscheidens aus der Pflichtversicherung gilt und die verlangten zwölf Monate der Pflichtversicherung in der österreichischen Pensionsversicherung auf Grund einer Erwerbstätigkeit nicht unmittelbar vor dem 1. Jänner 2016 liegen müssen.
 (3) Auf Antrag der betroffenen Person ist § 8d auch auf Fälle anzuwenden, in denen ein vor dem 1. Jänner 2016 gestellter Antrag mangels Erfüllung der erforderlichen Anzahl der Versicherungszeiten abgewiesen wurde. Die Rechtskraft der früheren Entscheidung steht einer neuerlichen Entscheidung nach § 8d nicht entgegen. Wird der Antrag innerhalb von zwei Jahren nach dem 1. Jänner 2016 gestellt, so werden die Ansprüche mit Wirkung von diesem Zeitpunkt erworben, ohne dass der betreffenden Person Ausschluss- oder Verjährungsfristen entgegengehalten werden können.
 
+## § 9m
+<!-- {"label":"§ 9m","id":"NOR40210504","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+
+§ 9m. (1) Die §§ 1 Abs. 1 Z 8, 4 Abs. 1 bis 7, 5 Abs. 1 bis 5 sowie 7 und 9, 6 Abs. 1, 2 und 4, 7 Abs. 5, 7a Abs. 1, 2 und 4 sowie 7b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
+(2) § 7 Abs. 1 tritt mit Ablauf des 31. Dezember 2019 außer Kraft.
+(3) Aufgaben, die in Abkommen dem Hauptverband bzw. einer Gebietskrankenkasse zugewiesen sind, werden ab 1. Jänner 2020 vom Dachverband bzw. von der Österreichischen Gesundheitskasse wahrgenommen.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40134502","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
 
