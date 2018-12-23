@@ -138,3 +138,13 @@ language_status: "official"
 <!-- {"label":"§ 16","id":"NOR40161707","since":"2014-04-25","amended_by":"BGBl. I Nr. 30/2014"} -->
 
 § 16. § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2014 tritt mit 1. Juli 2014 in Kraft.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40210872","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+
+§ 17. § 5 Abs. 2 (hinsichtlich der Änderung durch Z 6) und § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 8. Jänner 2018 in Kraft.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40210873","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+
+§ 18. § 2 Abs. 6, § 3 Abs. 2 und Abs. 4, § 4 Abs. 5, § 5 (hinsichtlich der Änderungen durch Z 3, 5 und 7), § 6 Abs. 1 und Abs. 2 sowie § 7 Abs. 1, Abs. 2 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
