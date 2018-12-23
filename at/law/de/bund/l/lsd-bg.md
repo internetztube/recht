@@ -800,7 +800,7 @@ Das gemäß § 40 Abs. 4 örtlich zuständige Amt der Landesregierung hat nach �
 - 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40202458","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 72","id":"NOR40210091","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Inkrafttreten**
 § 72. (1) Dieses Bundesgesetzes tritt mit 1. Jänner 2017 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2016 ereignen.
@@ -808,3 +808,4 @@ Das gemäß § 40 Abs. 4 örtlich zuständige Amt der Landesregierung hat nach �
 (3) Die §§ 53 Abs. 1, 53 Abs. 2 und 67 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2017 treten mit 1. Jänner 2017 in Kraft.
 (4) § 13 Abs. 2 Z 6, § 19 Abs. 7, § 20 Abs. 1 und 2, § 21 Abs. 1 Z 2 und 3, § 22 Abs. 1 und 1a, § 23 letzter Satz und § 28 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2017 treten mit 1. Juni 2017 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 31. Mai 2017 ereignen. Meldungen gemäß § 19 für mobile Arbeitnehmer im Transportbereich in der Fassung vor dem Bundesgesetz BGBl. I Nr. 64/2017, die vor dem 1. Juni 2017 erstattet wurden, gelten weiter. § 22 Abs. 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 64/2017 gilt für Entsendungen von mobilen Arbeitnehmern im Transportbereich, die vor dem 1. Juni 2017 gemeldet wurden.
 (5) § 11 Abs. 2 bis 4 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
+(6) Die §§ 11 Abs. 1, 13 Abs. 7, 14 samt Überschrift, 20 Abs. 1, 32 Abs. 1 und 35 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft. Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Prüfverfahren nach § 14 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 100/2018 sind vom Prüfdienst für lohnabhängige Abgaben und Beiträge fortzuführen.
