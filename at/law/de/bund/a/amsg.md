@@ -1076,7 +1076,7 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 - 1. Satz, § 62 Abs. 1, 2 und 3 und § 70 der Bundesminister für Finanzen, hinsichtlich § 61 Abs. 2, § 62 Abs. 4 und § 66 Abs. 2 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich § 61 Abs. 1, soweit es Gerichts- und Justizverwaltungsabgaben betrifft, und § 62 Abs. 5 der Bundesminister für Justiz, hinsichtlich § 61 Abs. 1, soweit es Bundesverwaltungsabgaben betrifft, und § 65 der Bundeskanzler, hinsichtlich § 40 Abs. 2, § 43 Abs. 4, 5 und 6, § 44 Abs. 2, § 45 Abs. 2, § 47 Abs. 2 und 3 und § 48 Abs. 2 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40202476","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 78","id":"NOR40210599","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 5 Abs. 4, 7 Abs. 4 Z 5 und 6, 13 Abs. 1, 15 Abs. 2, 20 Abs. 2, 54 Abs. 3 und 4, 62 Abs. 2 bis 4, 69 und 75 am 1. Juli 1994 in Kraft.
@@ -1114,6 +1114,7 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 (33) § 38f samt Überschrift und die Ergänzung des Inhaltsverzeichnisses in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2016, treten mit 1. August 2016 in Kraft.
 (34) § 37b Abs. 3 und Abs. 4 sowie § 37c Abs. 4 und Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2017 treten mit 1. Jänner 2017 in Kraft und gelten für Begehren auf Beihilfen, die nach Ablauf des 31. Dezember 2016 gestellt werden.
 (35) § 25 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
+(36) § 26 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 tritt mit 1. Jänner 2020 in Kraft.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR40190633","since":"2017-01-19","amended_by":"BGBl. I Nr. 31/2017"} -->
