@@ -94,6 +94,7 @@ Ein solches Ansuchen kann rechtswirksam frühestens zwölf Monate vor dem beabsi
 **Vorzeitige Versetzung in den Ruhestand auf Antrag**
 § 2b. (1) Der Beamte ist auf seinen schriftlichen Antrag frühestens mit Ablauf des Monats, in dem er sein 62. Lebensjahr vollendet, in den Ruhestand zu versetzen, sofern er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine ruhegenussfähige Gesamtdienstzeit (pensionswirksame Zeit) von 480 Monaten (einschließlich bedingt angerechneter Ruhegenussvordienstzeiten) aufweist.
 (2) § 2a Abs. 4 ist sinngemäß anzuwenden.
+(3) Die nach Abs. 1 erforderliche ruhegenussfähige Gesamtdienstzeit verringert sich um die Zeiten der Kindererziehung gemäß § 25a Abs. 3 und 7 Pensionsgesetz 1965 – PG 1965, BGBl. Nr. 340/1965, die nicht ruhegenussfähig sind, jedoch um höchstens sechs Monate pro Kind. Sich überlagernde Zeiten der Kindererziehung zählen für jedes Kind gesondert.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40115918","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
@@ -1110,6 +1111,7 @@ der Vollpension nicht überschreiten.
 - 1. § 9 Abs. 3, § 16 Abs. 11 lit. a und § 24 Abs. 4 lit. c mit 1. Juli 2016,
 - 2. § 1a Abs. 2 mit 1. Jänner 2018,
 - 3. § 32 Abs. 1, 3 und 4 mit 1. Juli 2018. § 32 Abs. 4 ist auch auf vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 60/2018 bestehende Konten oder Zeichnungs- und Verfügungsberechtigungen anzuwenden.
+(37) § 2b Abs. 3 in der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40172018","since":"2016-01-01","amended_by":"BGBl. I Nr. 65/2015"} -->
