@@ -174,7 +174,7 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40209539","since":"2018-12-22","amended_by":"BGBl. I Nr. 87/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40210723","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
@@ -246,15 +246,17 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 (66) § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2018 tritt mit 1. Juli 2018 in Kraft und gilt ab der Beitragsperiode Juli 2018.
 (67) § 13, § 14 Abs. 1 und § 15 Abs. 1, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 treten mit 8. Jänner 2018 in Kraft.
 (68) § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2018 tritt mit 1. Juli 2018 in Kraft und gilt ab der Beitragsperiode Juli 2018.
+(69) § 1 Abs. 2 Z 12, § 2 Abs. 7, § 5 Abs. 2 und 5, § 14 Abs. 2 und § 15 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40202013","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40210724","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Außerkrafttreten**
 § 11. (1) § 5d in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 tritt mit Ablauf des 30. September 2000 außer Kraft.
 (2) Der durch das Bundesgesetz BGBl. I Nr. 90/2009 bestimmte Entfall der §§ 5a bis 5c in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2004 tritt mit 1. September 2009 in Kraft und gilt für Einstellungen und Freisetzungen Älterer nach dem Ablauf des 31. August 2009.
 (3) § 1a samt Überschrift und § 17 Abs. 4 bis 8 treten mit Ablauf des 30. Juni 2018 außer Kraft.
 (4) § 2b samt Überschrift tritt mit Ablauf des 31. Dezember 2019 außer Kraft. § 17 Abs. 1 bis 3 samt Überschrift tritt hinsichtlich der zu leistenden Vorauszahlungen mit Ablauf des 31. Dezember 2019 und hinsichtlich der Abrechnung mit Ablauf des 30. Juni 2020 außer Kraft.
+(5) § 18 und § 19 treten mit Ablauf des 31. Dezember 2018 außer Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40099664","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
