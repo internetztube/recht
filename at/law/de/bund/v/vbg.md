@@ -134,13 +134,13 @@ Die Partieführer sind durch die Bundesministerin oder den Bundesminister für N
 (7) Der Dienstgeber hat Vertragsbedienstete mit einem auf bestimmte Zeit eingegangenen Dienstverhältnis über im Bereich der Dienststelle frei werdende Dienstverhältnisse auf unbestimmte Zeit zu informieren. Die Information kann durch allgemeine Bekanntgabe an einer geeigneten, für den Vertragsbediensteten leicht zugänglichen Stelle im Bereich der Dienststelle erfolgen.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40201506","since":"2018-01-08","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 4a","id":"NOR40212715","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Befristung von Dienstverhältnissen in besonderen Fällen**
 § 4a. (1) Im Falle eines befristeten Dienstverhältnisses, das im Zusammenhang mit
-- 1. Tätigkeiten im Rahmen des Kabinetts eines Bundesministers oder des Büros eines Staatssekretärs oder eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes, BGBl. Nr. 273/1972, angeführten obersten Organes oder
+- 1. Tätigkeiten im Rahmen des Kabinetts einer Bundesministerin oder eines Bundesministers, einer sonstigen Einrichtung gemäß § 7 Abs. 3 des Bundesministeriengesetzes 1986 – BMG, BGBl. Nr. 76/1986, die der Bundeskanzlerin oder dem Bundeskanzler oder der Vizekanzlerin oder dem Vizekanzler zur Beratung und Unterstützung auf dem Gebiet der allgemeinen Regierungspolitik insbesondere im Bereich Strategie, Analyse und Planung direkt unterstellt ist, des Büros einer Staatssekretärin oder eines Staatssekretärs oder eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes, BGBl. 273/1972, angeführten obersten Organs des Bundes oder des Büros der Sprecherin der Bundesregierung oder des Sprechers der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG oder
 - 2. einer Zuweisung gemäß Art. 30 Abs. 5 B-VG nach dem 1. Mai 1995 oder
-- 3. einer Betrauung mit der Funktion eines Generalsekretärs gemäß § 7 Abs. 11 des Bundesministeriengesetzes 1986 – BMG, BGBl. Nr. 76/1986, durch Dienstvertrag oder
+- 3. einer Betrauung mit der Funktion eines Generalsekretärs gemäß § 7 Abs. 11 BMG durch Dienstvertrag oder
 - 4. einer Betrauung mit der Funktion der Sprecherin der Bundesregierung oder des Sprechers der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG
 eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nicht als eine Verlängerung der Dienstverhältnisse nach § 4 Abs. 4 oder gleichartiger Rechtsvorschriften.
 (2) § 4 Abs. 4 gilt ferner nicht, wenn
@@ -874,10 +874,10 @@ Der gemeinsame Haushalt nach Z 1 besteht weiter, wenn sich das behinderte Kind n
 - 3. keine wichtigen dienstlichen Interessen entgegenstehen.
 
 ## § 29f
-<!-- {"label":"§ 29f","id":"NOR40206097","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 29f","id":"NOR40212493","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Pflegefreistellung**
-§ 29f. (1) Der Vertragsbedienstete hat unbeschadet des § 29a Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
+§ 29f. (1) Der Vertragsbedienstete hat – unbeschadet des § 29a – Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
 - 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder Kindes der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt oder
 - 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt oder
 - 3. wegen der Begleitung seines erkrankten Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der er in Lebensgemeinschaft lebt, bei einem stationären Aufenthalt in einer Heil- und Pflegeanstalt, sofern das Kind das zehnte Lebensjahr noch nicht vollendet hat.
@@ -886,8 +886,8 @@ Der gemeinsame Haushalt nach Z 1 besteht weiter, wenn sich das behinderte Kind n
 (4) Darüber hinaus besteht unbeschadet des § 29a Anspruch auf Pflegefreistellung bis zum Höchstausmaß einer weiteren Woche der im Abs. 3 angeführten Dienstzeit im Kalenderjahr, wenn der Vertragsbedienstete
 - 1. den Anspruch auf Pflegefreistellung nach Abs. 1 verbraucht hat und
 - 2. wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (einschließlich Wahl-, Pflege- oder Stiefkindes oder Kindes der Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt), das das zwölfte Lebensjahr noch nicht überschritten hat, an der Dienstleistung neuerlich verhindert ist.
-(5) Die Pflegefreistellung kann tageweise oder stundenweise in Anspruch genommen werden. Ein nicht in einer vollen Stunde verbrauchbarer Restanspruch kann im Stundenbruchteil verbraucht werden.
-(6) Ändert sich das Beschäftigungsausmaß des Vertragsbediensteten während des Kalenderjahres, so ist die in diesem Kalenderjahr bereits verbrauchte Zeit der Pflegefreistellung in dem Ausmaß umzurechnen, das der Änderung des Beschäftigungsausmaßes entspricht. Bruchteile von Stunden sind hiebei auf volle Stunden aufzurunden.
+(Anm.: Abs. 5 aufgehoben durch Art. 3 Z 8, BGBl. I Nr. 102/2018)
+(6) Ändert sich das Beschäftigungsausmaß des Vertragsbediensteten während des Kalenderjahres, so ist die in diesem Kalenderjahr bereits verbrauchte Zeit der Pflegefreistellung in dem Ausmaß umzurechnen, das der Änderung des Beschäftigungsausmaßes entspricht.
 (7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit dem Dienstgeber angetreten werden.
 (8) Die Dauer einer Urlaubsunterbrechung gemäß § 27g Abs. 6 ist auf das Ausmaß nach den Abs. 3 und 4 anzurechnen.
 (9) Im Fall der notwendigen Pflege ihres oder seines erkrankten Kindes (Wahl- oder Pflegekindes) hat auch jene Vertragsbedienstete oder jener Vertragsbediensteter Anspruch auf Pflegefreistellung nach Abs. 1 Z 1, Abs. 4 und 7, die oder der nicht mit ihrem oder seinem erkrankten Kind (Wahl- oder Pflegekind) im gemeinsamen Haushalt lebt.
@@ -938,13 +938,14 @@ ist, ist für die Dauer dieser Funktion unter Entfall der Bezüge außer Dienst 
 (2) Abweichend vom § 1 gilt Abs. 1 auch für alle übrigen Bundesbediensteten, die nicht Beamte sind, für Landesvertragslehrer nach § 1 des Landesvertragslehrergesetzes 1966, BGBl. Nr. 172, und für land- und forstwirtschaftliche Landesvertragslehrer nach § 1 des Land- und forstwirtschaftlichen Landesvertragslehrergesetzes, BGBl. Nr. 244/1969.
 
 ## § 29j
-<!-- {"label":"§ 29j","id":"NOR40172467","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 29j","id":"NOR40212478","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Allgemeine Dienstfreistellung gegen Refundierung**
 § 29j. (1) Dem Vertragsbediensteten kann auf Antrag eine im öffentlichen Interesse liegende volle Dienstfreistellung unter Fortzahlung der laufenden Bezüge gewährt werden, wenn
 - 1. keine wichtigen dienstlichen Gründe entgegenstehen und
 - 2. dem Bund von der Einrichtung, für die der Vertragsbedienstete tätig werden soll, Ersatz nach Abs. 4 geleistet wird.
 Eine teilweise Dienstfreistellung ist unzulässig.
+(1a) Ein öffentliches Interesse im Sinne des Abs. 1 liegt insbesondere auch dann vor, wenn die Dienstfreistellung dem Wissenstransfer oder der Förderung der beruflichen Mobilität zwischen dem Bundesdienst und der Privatwirtschaft oder zwischen den Gebietskörperschaften dient.
 (2) Für die Dauer der Ausübung einer Funktion in einer auf freiwilliger Mitgliedschaft beruhenden kollektivvertragsfähigen Berufsvereinigung öffentlich Bediensteter ist auf Antrag eine Dienstfreistellung unter Fortzahlung der vollen Bezüge zu gewähren, wenn dem Bund Ersatz nach Abs. 4 geleistet wird.
 (3) Eine teilweise Dienstfreistellung aus dem im Abs. 2 angeführten Anlass ist auf Antrag gegen anteiligen Ersatz zu gewähren, wenn der Verwendung im beantragten Ausmaß keine wichtigen dienstlichen Gründe entgegenstehen. Auf die teilweise Freistellung sind die §§ 50c und 50d Abs. 1 und 2 BDG 1979 anzuwenden. Die gleichzeitige oder aufeinander folgende Gewährung einer Freistellung und von Sonderurlaub aus diesem Anlass ist unzulässig.
 (4) Der Ersatz hat den dem Ausmaß der Dienstfreistellung entsprechenden laufenden Aktivitätsaufwand samt Nebenkosten für den Vertragsbediensteten zu umfassen.
@@ -1378,7 +1379,7 @@ auf die Unterrichtsverpflichtung anzurechnen.
 - 3. Während der Freistellung gebühren die in Z 2 angeführten Zulagen nicht.
 
 ## § 42a
-<!-- {"label":"§ 42a","id":"NOR40185719","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 42a","id":"NOR40212498","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Ferien und Urlaub, Pflegefreistellung, Karenzurlaub**
 § 42a. (1) An Stelle der §§ 27 bis 28c sind auf die Ferien und den Urlaub der Vertragslehrpersonen die folgenden Abs. 2 bis 5 anzuwenden.
@@ -1393,8 +1394,8 @@ auf die Unterrichtsverpflichtung anzurechnen.
   - b) der Pflegefreistellung nach § 29f Abs. 4 dürfen je Schuljahr nicht mehr als 24 weitere Wochenstunden
 an Dienstleistung entfallen.
 - 3. Diese Zahl vermindert sich entsprechend, wenn die Vertragslehrperson nicht vollbeschäftigt ist. Die Zahl erhöht sich entsprechend, wenn das Ausmaß der Unterrichtsverpflichtung überschritten wird.
-- 4. Bei der Anwendung des § 29f Abs. 6 erster Satz tritt an die Stelle des Kalenderjahres das Schuljahr.
-- 5. § 29f Abs. 6 zweiter Satz, Abs. 7 und 8 sind nicht anzuwenden.
+- 4. Bei der Anwendung des § 29f Abs. 6 tritt an die Stelle des Kalenderjahres das Schuljahr.
+- 5. § 29f Abs. 7 und 8 sind nicht anzuwenden.
 (7) Verwendungen als Lehrperson in Vollbeschäftigung im Ausland im Rahmen eines Lehrervermittlungs- und austauschprogrammes aufgrund einer zwischenstaatlichen Vereinbarung sind Fällen des § 29c Abs. 4 Z 2 lit. a gleichzuhalten.
 (8) § 13e GehG ist auf Vertragsbedienstete im Pädagogischen Dienst mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle des gesetzlichen Pensionsalters das Regelpensionsalter nach § 253 ASVG tritt.
 
@@ -2669,7 +2670,7 @@ der Verwendungsgruppe A 7 die Entlohnungsgruppe h5.
 (7) Ein Vertragsbediensteter des Verwaltungsdienstes, der mit einer Leitungsfunktion gemäß § 9 des Bundesministeriengesetzes betraut wird, hat in der Regel die für die Ernennung von Beamten auf die betreffende Planstelle im Zusammenhang mit der Vor- und Ausbildung vorgeschriebenen gesetzlichen Ernennungserfordernisse zu erfüllen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40168544","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
+<!-- {"label":"§ 66","id":"NOR40212520","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Ausbildungsphase**
 § 66. (1) Unabhängig von der Zuordnung des Arbeitsplatzes zu einer Bewertungsgruppe sind die Vertragsbediensteten der Entlohnungsgruppen v1 bis v4, h1 und h2 am Beginn des Dienstverhältnisses bis zum Abschluß der Ausbildungsphase in die niedrigste Bewertungsgruppe ihrer Entlohnungsgruppe einzustufen.
@@ -2683,7 +2684,7 @@ des Dienstverhältnisses.
 (5) Der Ablauf der Ausbildungsphase wird gehemmt, solange der Vertragsbedienstete eine für seine gegenwärtige Verwendung vorgeschriebene Grundausbildung noch nicht erfolgreich absolviert hat. Dies gilt nicht hinsichtlich der im § 21 der Verordnung über die Grundausbildung für die Verwendungsgruppe A, BGBl. Nr. 468/1980, für die Verwendung im Rechnungshof vorgesehenen zusätzlichen Ausbildung.
 (6) Die Abs. 1 bis 5 sind nicht anzuwenden auf
 - 1. Vertragsbedienstete, die im Wege eines Ausschreibungsverfahrens mit einer Leitungsfunktion betraut sind, oder
-- 2. Vertragsbedienstete während ihrer Verwendung im Kabinett eines Bundesministers oder im Büro eines Staatssekretärs oder im Büro eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes angeführten obersten Organs des Bundes.
+- 2. Vertragsbedienstete während ihrer Verwendung gemäß § 4a Abs. 1 Z 1.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40093698","since":"2007-07-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -2727,7 +2728,7 @@ An die Stelle der Verwendungsbezeichnungen „Hofrätin“ oder „Hofrat“ tre
 (3) Vertragsbedienstete, die bei den österreichischen Vertretungsbehörden im Ausland oder im höheren auswärtigen Dienst im Inland Dienst versehen, haben für die Dauer dieser Verwendung die ihrer Verwendung entsprechende, gemäß § 140 Abs. 4 BDG 1979 von der Bundesministerin oder vom Bundesminister für Europa, Integration und Äußeres durch Verordnung bestimmte Verwendungsbezeichnung zu führen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40201507","since":"2018-01-08","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 68","id":"NOR40212521","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Zeitlich begrenzte Funktionen**
 § 68. (1) Die Arbeitsplätze der Bewertungsgruppen v1/5 bis v1/7, ausgenommen die Fälle des § 4a Abs. 1, sind befristet für einen Zeitraum von jeweils fünf Jahren zu besetzen. Befristete Weiterbestellungen in der angegebenen Dauer sind zulässig.
@@ -2735,8 +2736,8 @@ An die Stelle der Verwendungsbezeichnungen „Hofrätin“ oder „Hofrat“ tre
 - 1. gemäß § 4a Abs. 1 Z 3 sind befristet auf die Dauer der Funktionsausübung der jeweiligen Bundesministerin oder des jeweiligen Bundesministers
 - 2. gemäß § 4a Abs. 1 Z 4 sind befristet auf die Dauer der Funktionsausübung der jeweiligen Bundeskanzlerin oder des jeweiligen Bundeskanzlers zu besetzen.
 (2) Endet der Zeitraum der befristeten Funktionsausübung ohne Weiterbestellung oder wird der Vertragsbedienstete von seinem Arbeitsplatz der Bewertungsgruppe v1/5, v1/6 oder v1/7 abberufen und verbleibt er im Dienstverhältnis, ist ihm, sofern ihm nicht bereits ein anderer Arbeitsplatz dauernd oder gemäß Abs. 1 zugewiesen ist, ein solcher zuzuweisen. Eine Einstufung in die im § 73 angeführte Bewertungsgruppe, der er zuletzt vor der Betrauung mit einer zeitlich begrenzten Funktion angehört hat, darf dabei nur mit schriftlicher Zustimmung des Vertragsbediensteten unterschritten werden. Unterbleibt eine solche Zuweisung des Arbeitsplatzes, ist der Vertragsbedienstete kraft Gesetzes auf eine Planstelle jener Einstufung übergeleitet, der er zuletzt vor der Betrauung mit einer zeitlich begrenzten Funktion angehört hat.
-(3) Die erstmalige Übertragung eines Arbeitsplatzes an den Vertragsbediensteten der Entlohnungsgruppe v1 in der nach Abs. 2 anfallenden Bewertungsgruppe ausgenommen die Bewertungsgruppen v1/5 bis v1/7 ist abweichend von einer allfälligen Ausschreibungspflicht nach dem Ausschreibungsgesetz 1989 ohne Ausschreibung zulässig.
-(4) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Vertragsbediensteten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt an die Stelle einer auf fünf Jahre befristeten Betrauung eine befristete Betrauung. Befristete Weiterbestellungen sind in diesen Dienstbereichen nicht zulässig. Abs. 3 ist in diesen Dienstbereichen nicht anzuwenden.
+(Anm.. Abs. 3 aufgehoben durch Art. 3 Z 23, BGBl. I Nr. 102/2018)
+(4) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Vertragsbediensteten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt an die Stelle einer auf fünf Jahre befristeten Betrauung eine befristete Betrauung. Befristete Weiterbestellungen sind in diesen Dienstbereichen nicht zulässig.
 (5) Arbeitsplätze der Bewertungsgruppen v 1/5 bis v 1/7 für Verwendungen
 - 1. nach § 4a Abs. 1 Z 1 sind befristet für die Dauer der Funktionsausübung des jeweiligen im § 4a Abs. 1 Z 1 angeführten Organs oder
 - 2. nach § 4a Abs. 1 Z 2 sind befristet für die Dauer der jeweiligen Legislaturperiode
@@ -2745,7 +2746,7 @@ zu besetzen.
 (7) Der Vertragsbedienstete kann von einem im Abs. 1a oder 5 angeführten Arbeitsplatz jederzeit ohne Angabe von Gründen abberufen werden.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40201508","since":"2018-01-08","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 69","id":"NOR40212522","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Einstufungsänderung als Folge einer Verwendungsänderung**
 § 69. (1) Ändert sich die Verwendung des Vertragsbediensteten in einem von § 68 oder von Abs. 9 nicht erfassten Fall und ist die neue Verwendung
@@ -2754,11 +2755,11 @@ zu besetzen.
 ändert sich die Einstufung des Vertragsbediensteten nach Maßgabe der Abs. 2 bis 5.
 (2) Bei einem Vertragsbediensteten, der das 50. Lebensjahr vollendet und bereits zehn Jahre in diesem Dienstverhältnis zugebracht hat, bedarf die Einstufung in eine niedrigere Bewertungsgruppe seiner Entlohnungsgruppe nicht des Einverständnisses des Vertragsbediensteten. Eine Einstufung in eine niedrigere Entlohnungsgruppe bedarf des Einvernehmens mit dem Vertragsbediensteten.
 (3) Bei einem Vertragsbediensteten, der die Voraussetzungen des Abs. 2 nicht erfüllt, bedarf eine Unterschreitung seiner bisherigen Einstufung des Einvernehmens mit dem Vertragsbediensteten über eine entsprechende Änderung des Dienstvertrages.
-(4) Die Zuweisung eines niedriger bewerteten Arbeitsplatzes nach Abs. 2 oder 3 ist abweichend von einer allfälligen Ausschreibungspflicht nach dem Ausschreibungsgesetz 1989 ohne Ausschreibung zulässig. Dies gilt nicht für die Zuweisung einer zeitlich begrenzten Funktion.
+(Anm.. Abs. 4 aufgehoben durch Art. 3 Z 23, BGBl. I Nr. 102/2018)
 (5) In Dienstbereichen, in denen es nach der Natur des Dienstes notwendig ist, die Vertragsbediensteten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, bedarf eine Verwendungsänderung, mit der die bisherige Einstufung in eine andere Bewertungsgruppe derselben Entlohnungsgruppe geändert wird, nicht des Einverständnisses des Vertragsbediensteten. An die Stelle der bisherigen Einstufung tritt von Gesetzes wegen die Einstufung in jene Bewertungsgruppe, der der neue Arbeitsplatz zugeordnet ist. Abs. 3 ist in diesen Fällen nicht anzuwenden.
 (6) Eine Einstufungsänderung nach den Abs. 1 bis 5 oder 9 oder nach § 68 bewirkt unmittelbar eine entsprechende Änderung der Entlohnung. Für die Anwendung dieser Bestimmungen ist es unmaßgeblich, ob die Verwendungsänderung im Zuge einer Versetzung erfolgt oder nicht.
 (7) Ein Vertragsbediensteter bleibt in seiner bisherigen Einstufung, wenn er
-- 1. mit einem Arbeitsplatz in einem Kabinett eines Bundesministers oder in einem Büro eines Staatssekretärs oder in einem Büro eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes angeführten obersten Organs des Bundes oder im Büro der Sprecherin der Bundesregierung oder des Sprechers der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG oder mit dem Arbeitsplatz des Leiters des Büros einer Generalsekretärin oder eines Generalsekretärs gemäß § 7 Abs. 11 BMG betraut wird, der nicht einer der Bewertungsgruppen v1/5 bis v1/7 angehört, und
+- 1. mit einem Arbeitsplatz für eine Verwendung gemäß § 4a Abs. 1 Z 1 oder mit dem Arbeitsplatz des Leiters des Büros einer Generalsekretärin oder eines Generalsekretärs gemäß § 7 Abs. 11 BMG betraut wird und der Arbeitsplatz nicht einer der Bewertungsgruppen v1/5 bis v1/7 angehört, und
 - 2. während dieser Zeit mit keinem anderen Arbeitsplatz dauernd oder gemäß § 68 Abs. 1 betraut ist.
 Verbleibt der Vertragsbedienstete im Fall einer Betrauung nach Z 1 weiterhin im Personalstand einer anderen Dienststelle, gilt er mit der Betrauung als an die Dienststelle dienstzugeteilt, in der sich der neue Arbeitsplatz befindet.
 (8) Eine Betrauung gemäß Abs. 7 Z 1 gilt während der ersten drei Jahre solcher Verwendungen nicht als dauernde Betrauung im Sinne der dienst- und besoldungsrechtlichen Bestimmungen. Nach Ablauf dieser Frist ist eine dauernde Betrauung mit dem Arbeitsplatz zulässig, wenn der Vertragsbedienstete nicht mit einem anderen Arbeitsplatz dauernd oder gemäß § 68 Abs. 1 betraut ist.
@@ -2940,7 +2941,7 @@ Abweichend davon gebührt der oder dem Vertragsbediensteten bei Verwendung als G
 (5) Wird ein Vertragsbediensteter der Bewertungsgruppe v1/5, v1/6 oder v1/7 in eine andere Entlohnungsgruppe eingestuft, kommt für ihn eine allfällige Ergänzungszulage nach § 15a nicht in Betracht.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40201510","since":"2018-01-08","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 75","id":"NOR40212527","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Ergänzungszulage aus Anlaß einer Einstufungsänderung**
 § 75. (1) Wird ein Vertragsbediensteter in eine niedrigere Bewertungsgruppe seiner Entlohnungsgruppe eingestuft oder von einem Arbeitsplatz gemäß § 68 Abs. 1a abberufen, gebührt ihm eine Ergänzungszulage, wenn das jeweilige Monatsentgelt in der neuen Verwendung niedriger ist als das Monatsentgelt, auf das der Vertragsbedienstete bisher Anspruch gehabt hat.
@@ -2975,12 +2976,12 @@ sind 86,35% des bisherigen fixen Monatsentgelts der Bemessung der Ergänzungszul
 - 4. die oder der Vertragsbedienstete von
   - a) einer Funktion gemäß § 68 Abs. 1a oder
   - b) dem Arbeitsplatz der Leiterin oder des Leiters des Büros einer Generalsekretärin oder eines Generalsekretärs gemäß § 7 Abs. 11 BMG oder
-  - c) einem Arbeitsplatz im Kabinett einer Bundesministerin oder eines Bundesministers oder im Büro einer Staatssekretärin oder eines Staatssekretärs oder im Büro eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes angeführten obersten Organs des Bundes oder im Büro der Sprecherin der Bundesregierung oder des Sprechers der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG
+  - c) einem Arbeitsplatz für eine Verwendung gemäß § 4a Abs. 1 Z 1
 abberufen wird, wenn sie oder er nicht am Tag der Wirksamkeit der Abberufung Verwendungszeiten nach Abs. 9 von mindestens drei Jahren aufweist oder
 - 5. eine oder ein Vertragsbediensteter von einer Funktion gemäß § 68 Abs. 1a abberufen wird, wenn sie oder er die vor der Betrauung mit dieser Funktion ausgeübte Funktion während dieser Betrauung weiterhin ausgeübt oder weiterhin dem Personalstand einer anderen Dienststelle angehört hat.
 (9) Verwendungszeiten im Sinne des Abs. 8 Z 4 sind bei Abberufung von einem
 - 1. im § 68 Abs. 1a oder 5 angeführten Arbeitsplatz alle Verwendungen auf Arbeitsplätzen der Bewertungsgruppen v1/5, v1/6 oder v1/7 oder auf zumindest gleichwertigen Arbeitsplätzen im Dienst einer inländischen Gebietskörperschaft,
-- 2. im § 69 Abs. 7 Z 1 angeführten Arbeitsplatz alle Verwendungen auf Arbeitsplätzen im Kabinett eines Bundesministers oder im Büro eines Staatssekretärs oder im Büro eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes angeführten obersten Organs des Bundes oder im Büro der Sprecherin der Bundesregierung oder des Sprechers der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG,
+- 2. im § 69 Abs. 7 Z 1 mit Ausnahme des Falls des Abs. 8 Z 4 lit. b angeführten Arbeitsplatz alle Verwendungen auf Arbeitsplätzen im Kabinett einer Bundesministerin oder eines Bundesministers, einer sonstigen Einrichtung gemäß § 7 Abs. 3 BMG, die der Bundeskanzlerin oder dem Bundeskanzler oder der Vizekanzlerin oder dem Vizekanzler zur Beratung und Unterstützung auf dem Gebiet der allgemeinen Regierungspolitik insbesondere im Bereich Strategie, Analyse und Planung direkt unterstellt ist, oder im Büro einer Staatssekretärin oder eines Staatssekretärs oder eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes angeführten obersten Organs des Bundes oder im Büro der Sprecherin der Bundesregierung oder des Sprechers der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG,
 - 3. im Abs. 8 Z 4 lit. b angeführten Arbeitsplatz alle Verwendungen auf Arbeitsplätzen als Leiterin oder Leiter des Büros einer Generalsekretärin oder eines Generalsekretärs nach § 7 Abs. 11 BMG.
 (10) Ist ein Anspruch auf Ergänzungszulage nach den Abs. 1 bis 7 in einem befristeten Dienstverhältnis entstanden, endet dieser Anspruch spätestens mit der Umwandlung dieses Dienstverhältnisses in ein unbefristetes.
 (11) Ist ein Vertragsbediensteter des Entlohnungsschemas v dauernd mit einem im § 254 Abs. 16 BDG 1979 angeführten Arbeitsplatz betraut, gebührt ihm eine Ergänzungszulage. Diese Ergänzungszulage ist unter Berücksichtigung der ausgeübten Funktion und des Unterschiedes der hiefür gemäß § 36a des Gehaltsgesetzes 1956 gebührenden Vergleichsbezüge zu bemessen. Sie darf die durchschnittliche Höhe nicht übersteigen, in der sie einem Beamten einer der Entlohnungsgruppe des Vertragsbediensteten gleichwertigen Verwendungsgruppe in der betreffenden Verwendung für die Dauer des Zeitraumes gebühren würde, in dem der Bezug dieses Beamten gemäß § 36a des Gehaltsgesetzes 1956 mit dem alten Bezug im Laufbahndurchschnitt zu vergleichen ist.
@@ -3692,7 +3693,7 @@ Abweichend davon sind für Vertragslehrpersonen der Entlohnungsgruppen l 2a ab E
 - 5. für die Erziehungsleiterin oder den Erziehungsleiter an einer Internatsschule des Bundes „Erziehungsleiterin“ oder „Erziehungsleiter“.
 
 ## § 91c
-<!-- {"label":"§ 91c","id":"NOR40185725","since":"2015-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 91c","id":"NOR40212537","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Ferien und Urlaub**
 § 91c. (1) An Stelle der §§ 27 bis 28c ist auf die Ferien und den Urlaub der Vertragslehrer § 219 Abs. 1 bis 5 BDG 1979 anzuwenden.
@@ -3704,8 +3705,8 @@ Abweichend davon sind für Vertragslehrpersonen der Entlohnungsgruppen l 2a ab E
 im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
 - 3. Diese Zahl vermindert sich entsprechend, wenn der Vertragslehrer nicht vollbeschäftigt ist. Die Zahl erhöht sich entsprechend, wenn das Ausmaß der Lehrverpflichtung aus den im § 61 Abs. 1 des Gehaltsgesetzes 1956 angeführten Gründen überschritten wird.
 - 4. Entfallen durch die Pflegefreistellung Zeiten einer Verwaltungstätigkeit, die in die Lehrverpflichtung einzurechnen ist, so ist jede Stunde als halbe Wochenstunde auf die Höchstdauer nach den Z 2 und 3 anzurechnen.
-- 5. Bei der Anwendung des § 29f Abs. 6 Satz 1 tritt an die Stelle des Kalenderjahres das Schuljahr.
-- 6. § 29f Abs. 6 Satz 2, Abs. 7 und 8 sind nicht anzuwenden.
+- 5. Bei der Anwendung des § 29f Abs. 6 tritt an die Stelle des Kalenderjahres das Schuljahr.
+- 6. § 29f Abs. 7 und 8 sind nicht anzuwenden.
 (3) § 13e GehG ist auf Vertragslehrpersonen mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle des gesetzlichen Pensionsalters das Regelpensionsalter nach § 253 ASVG tritt. Wurde das Monatsentgelt einer Vertragslehrperson nach § 90s Abs. 4 ausbezahlt (Jahreszehntel), ist nach Endigung ihres Dienstverhältnisses die Zeit der Hauptferien bei der Bemessung ihrer Urlaubsersatzleistung in jenem Ausmaß zu berücksichtigen, das dem Verhältnis der Dauer des Dienstverhältnisses zur Dauer des Unterrichtsjahrs entspricht.
 
 ## § 91d
@@ -4002,7 +4003,7 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40216151","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2019"} -->
+<!-- {"label":"§ 100","id":"NOR40216150","since":"2018-12-23","amended_by":"BGBl. I Nr. 58/2019"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -4449,7 +4450,7 @@ im Sinne des Abschnittes IV des Vertragsbedienstetengesetzes 1948.
 (2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40160620","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"Anl. 2","id":"NOR40212540","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Anlage 2 zu § 38**
 (1) Das Lehramtsstudium im Bereich der Allgemeinbildung hat einen Arbeitsaufwand von zumindest 300 ECTS-Anrechnungspunkte zu umfassen. Davon abweichend hat das Lehramtsstudium im Bereich der Berufsbildung in den dafür festgelegten Einsatzbereichen zumindest 240 ECTS-Anrechnungspunkte zu umfassen.
@@ -4475,6 +4476,7 @@ im Sinne des Abschnittes IV des Vertragsbedienstetengesetzes 1948.
 - 8. Kommunikation und Elternarbeit.
 Der Nachweis der Kenntnisse ist durch positiv abgelegte Prüfungen und/oder positiv beurteilte schriftliche Arbeiten einschließlich der Arbeit nach Abs. 6 zu erbringen, wobei der Gegenstand der Prüfung oder Arbeit jeweils auch mehreren Wissensgebieten entnommen sein kann.
 (6) Der Nachweis der Fähigkeit zum selbständigen pädagogischen Arbeiten ist im Rahmen des Studiums auch durch eine schriftliche positiv beurteilte Arbeit zu erbringen, deren inhaltlicher Schwerpunkt auf einem oder mehreren der in Abs. 2 genannten Gebiete gelegen sein muss.
+(7) Für die Verwendung an mittleren und höheren Schulen gilt mit einem nach Abschluss eines Lehramtsstudiums im Ausmaß von mindestens 240 ECTS-Anrechnungspunkten bis spätestens zum 31. Dezember 2019 erworbenen Bachelorgrad in zwei Unterrichtsfächern gemäß § 87 Abs. 1 UG die Einreihungsvoraussetzung gemäß § 38 Abs. 2 Z 1 und mit einem auf einen solchen Bachelorgrad aufbauenden bis spätestens zum 31. Dezember 2019 erworbenen Mastergrad gemäß § 87 Abs. 1 UG im Ausmaß von mindestens 60 ECTS-Anrechnungspunkten überdies die Einreihungsvoraussetzung gemäß § 38 Abs. 2 Z 2 als erfüllt.
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40172500","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
