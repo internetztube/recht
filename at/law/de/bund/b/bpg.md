@@ -326,16 +326,10 @@ Für die Dauer einer Karenz im Sinne des MSchG oder des VKG, einer Bildungskaren
 (2) Der Wert des vom Arbeitgeber zu erbringenden Teils der Gesamtversorgung, der sich im Zeitpunkt des Leistungsfalls ergibt, darf durch eine spätere Erhöhung von anrechenbaren Versorgungsleistungen nicht gemindert werden.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40177197","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
+<!-- {"label":"§ 16a","id":"NOR40210286","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
-§ 16a. (1) Sofern Einzelvereinbarungen oder Normen, die den Anspruch auf Betriebspension begründen, nicht anderes vorsehen, ist hinsichtlich der betrieblichen Pensionszusagen
-- 1. die Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung der Beendigung des Arbeitsverhältnisses wegen Inanspruchnahme einer vorzeitigen Alterspension bei langer Versicherungsdauer aus einer gesetzlichen Pensionsversicherung und
-- 2. die Beendigung des Arbeitsverhältnisses wegen Inanspruchnahme einer vorzeitigen Alterspension wegen geminderter Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung der Beendigung des Arbeitsverhältnisses wegen Inanspruchnahme einer Invaliditätspension aus einer gesetzlichen Pensionsversicherung gleichgestellt.
-Wird das Arbeitsverhältnis unter Inanspruchnahme einer Gleitpension fortgesetzt, endet der Erwerb neuer Pensionsanwartschaften mit der Herabsetzung der Arbeitszeit auf ein im § 253c Abs. 2 ASVG genanntes Ausmaß.
-(2) Bei betrieblichen Pensionszusagen, die auf eine Gesamtversorgung unter Anrechnung von Leistungen aus einer gesetzlichen Pensionsversicherung gerichtet sind, ist mangels einer für den Arbeitnehmer günstigeren Vereinbarung von der zugesagten Gesamtversorgung die sich zum Zeitpunkt der Inanspruchnahme der Gleitpension ergebende vorzeitige Alterspension bei langer Versicherungsdauer in Abzug zu bringen.
-(3) Wird das Arbeitsverhältnis bei Inanspruchnahme einer Gleitpension mit einer im Sinne des § 253c Abs. 2 ASVG verminderten Arbeitszeit fortgesetzt, so kann abweichend von der betrieblichen Pensionszusage vereinbart werden, daß die Betriebspension längstens bis zur Beendigung des Arbeitsverhältnisses ganz oder teilweise ruht.
-(3a) Sofern betriebliche Pensionszusagen einen Leistungsanspruch für den Fall des Bezugs einer befristeten Invaliditäts- oder Berufsunfähigkeitspension vorsehen, gebührt dieser Anspruch auch bei Feststellung einer mindestens sechsmonatigen Invalidität oder Berufsunfähigkeit durch den Versicherungsträger gemäß § 367 Abs. 4 ASVG für die Dauer des Bezuges von Rehabilitationsgeld nach § 143a ASVG oder Umschulungsgeld nach § 39b des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609/1977.
-(4) Die Abs. 1 bis 3 gelten auch für Leistungszusagen und Leistungen im Sinne des § 1 Abs. 3 Z 2.
+§ 16a. (1) Sofern betriebliche Pensionszusagen einen Leistungsanspruch für den Fall des Bezugs einer befristeten Invaliditäts- oder Berufsunfähigkeitspension vorsehen, gebührt dieser Anspruch auch bei Feststellung einer mindestens sechsmonatigen Invalidität oder Berufsunfähigkeit durch den Versicherungsträger gemäß § 367 Abs. 4 ASVG für die Dauer des Bezuges von Rehabilitationsgeld nach § 143a ASVG oder Umschulungsgeld nach § 39b des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609/1977.
+(2) Abs. 1 gilt auch für Leistungszusagen und Leistungen im Sinne des § 1 Abs. 3 Z 2.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40204771","since":"2018-05-21","amended_by":"BGBl. I Nr. 54/2018"} -->
