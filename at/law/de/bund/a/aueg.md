@@ -434,7 +434,7 @@ des Betriebes zulässig ist;
 (2) Bei grenzüberschreitender Überlassung gilt die Verwaltungsübertretung als in dem Sprengel der Bezirksverwaltungsbehörde begangen, in dem der Arbeits(Einsatz)ort der nach Österreich entsandten Arbeitnehmer liegt, bei wechselnden Arbeits(Einsatz)orten am Ort der Kontrolle.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40191796","since":"2017-03-30","amended_by":"BGBl. I Nr. 38/2017"} -->
+<!-- {"label":"§ 23","id":"NOR40210602","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Abschnitt VI**
 **Schlussbestimmungen**
@@ -461,6 +461,7 @@ des Betriebes zulässig ist;
 (20) § 22 Abs. 1 Z 2 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2014 tritt mit 1. Jänner 2015 in Kraft und ist auf Sachverhalte, die sich nach Ablauf des 31. Dezember 2014 ereignen, anzuwenden.
 (21) § 22 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2016 tritt mit 1. Jänner 2017 in Kraft.
 (22) § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2017 tritt mit 1. April 2017 in Kraft.
+(23) § 13 Abs. 7 Z 2 und § 22c Abs. 6 und Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
 
 ## § 23a
 <!-- {"label":"§ 23a","id":"NOR40181292","since":"2016-06-14","amended_by":"BGBl. I Nr. 44/2016"} -->

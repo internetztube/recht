@@ -353,6 +353,12 @@ Die §§ 119 und 119a Abs. 2 GSVG (§ 233 Abs. 2 ASVG, § 110a Abs. 2 BSVG) sind
 **Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 162/2015**
 § 34. § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015 tritt mit 1. Jänner 2016 in Kraft.
 
+## § 35
+<!-- {"label":"§ 35","id":"NOR40210496","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+
+**Schlussbestimmung zu Art. 6 des Bundesgesetzes BGBl. I Nr. 100/2018**
+§ 35. Die §§ 3 Abs. 1, 15, 17 Abs. 1, 20 Abs. 3 und 20g in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161953","since":"1985-01-01","amended_by":"BGBl. Nr. 114/1986"} -->
 
