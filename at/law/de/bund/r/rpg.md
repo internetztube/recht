@@ -229,7 +229,7 @@ ausgebildet werden.
 § 28a. Auf Zulassungswerber, die bis spätestens 30. Juni 2011 einen Antrag auf Zulassung zur Gerichtspraxis gestellt und zum Zeitpunkt der Antragstellung sämtliche Zulassungsvoraussetzungen nach § 1 Abs. 1 und § 2 erfüllt haben, ist (auch im Fall späterer Unterbrechungen) die bis zum Ablauf des 30. Juni 2011 geltende Rechtslage weiter anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40202314","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 29","id":"NOR40211892","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Aufhebung von Rechtsvorschriften, Inkrafttreten und Vollziehung**
 § 29. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1988 in Kraft.
@@ -252,6 +252,7 @@ ausgebildet werden.
 (2j) § 6 Abs. 2, § 17 Abs. 1, § 27 und § 29 Abs. 2e in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2016 treten mit 1. Jänner 2017 in Kraft.
 (2k) § 2 Abs. 3 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2016 tritt mit 1. Jänner 2017 in Kraft.
 (2l) § 2 Abs. 3a in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft; gleichzeitig tritt § 26a samt Überschrift außer Kraft.
+(2m) § 6 Abs. 2 und § 26 Abs. 2 in der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018, treten mit 1. Jänner 2019 in Kraft.
 (3) Folgende Rechtsvorschriften werden aufgehoben:
 - 1. §§ 16 und 17 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896,
 - 2. das Gesetz RGBl. Nr. 1/1911 über die Gerichtspraxis der nicht im richterlichen Vorbereitungsdienste stehenden Rechtspraktikanten und
