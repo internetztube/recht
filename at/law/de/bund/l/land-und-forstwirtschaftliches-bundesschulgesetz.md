@@ -21,10 +21,11 @@ language_status: "official"
 § 1. Dieses Bundesgesetz gilt für die höheren land- und forstwirtschaftlichen Lehranstalten einschließlich der Schülerheime, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12118749","since":"1994-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
+<!-- {"label":"§ 2","id":"NOR40212009","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **§ 2. Aufgabe der land- und forstwirtschaftlichen Lehranstalten des Bundes**
 (1) Die land- und forstwirtschaftlichen Lehranstalten des Bundes haben die Aufgabe, an der Entwicklung der Anlagen der Jugend nach den sittlichen, religiösen und sozialen Werten sowie nach den Werten des Wahren, Guten und Schönen durch einen ihrer Entwicklungsstufe und ihrem Bildungsweg entsprechenden Unterricht mitzuwirken. Sie haben die Jugend mit dem für das Leben und den künftigen Beruf erforderlichen Wissen und Können auszustatten und zum selbsttätigen Bildungserwerb zu erziehen. Die jungen Menschen sollen zu gesunden, arbeitstüchtigen, pflichttreuen und verantwortungsbewußten Gliedern der Gesellschaft und Bürgern der demokratischen und bundesstaatlichen Republik Österreich herangebildet werden. Sie sollen zu selbständigem Urteil und sozialem Verständnis geführt, dem politischen und weltanschaulichen Denken anderer aufgeschlossen sowie befähigt werden, am Wirtschafts- und Kulturleben Österreichs, Europas und der Welt Anteil zu nehmen und in Freiheits- und Friedensliebe an den gemeinsamen Aufgaben der Menschheit mitzuwirken.
+(1a) Schülerinnen und Schüler sowie deren Erziehungsberechtigte sind über die Aufgaben und Voraussetzungen der verschiedenen Schularten zu informieren sowie vor dem Abschluss einer Schulart über den nach den Interessen und Leistungen der Schülerin oder des Schülers empfehlenswerten weiteren Bildungsweg zu beraten.
 (2) Die besonderen Aufgaben der einzelnen Schularten ergeben sich aus den Bestimmungen des II. Hauptstückes.
 (3) Durch die Erziehung an Schülerheimen ist zur Erfüllung der Aufgabe der land- und forstwirtschaftlichen Lehranstalten gemäß Abs. 1 beizutragen.
 
@@ -220,13 +221,14 @@ Aufnahmsbewerber mit dem erfolgreichen Abschluß der 4. Klasse der Hauptschule, 
 (2) Der gesetzliche Schulerhalter hat Vorsorge zu treffen, daß der praktische Unterricht in Lehreinrichtungen (wie Lehrbetrieb, Lehrhaushalt, Lehrwerkstätte) durchgeführt werden kann.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40067450","since":"2006-09-01","amended_by":"BGBl. I Nr. 91/2005"} -->
+<!-- {"label":"§ 17","id":"NOR40212011","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **§ 17. Lehrpläne**
 (1) In den Lehrplänen der höheren land- und forstwirtschaftlichen Lehranstalten sind als Pflichtgegenstände vorzusehen:
 - a) Religion, Deutsch, Lebende Fremdsprache(n), Geschichte, Geographie, Politische Bildung, Bewegung und Sport;
 - b) die im Hinblick auf die künftige Berufstätigkeit erforderlichen mathematischen, naturwissenschaftlichen, fachtheoretischen, praktischen, wirtschaftlichen, berufskundlichen, lebenskundlichen und musischen Unterrichtsgegenstände.
 (2) Zur Ergänzung des praktischen Unterrichtes kann in den Lehrplänen zwischen den einzelnen Schulstufen eine Pflichtpraxis bis zum Ausmaß von viereinhalb Monaten vorgesehen werden.
+(3) Für körperbehinderte und sinnesbehinderte Schülerinnen und Schüler hat die zuständige Schulbehörde unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der betreffenden Art und Fachrichtung der höheren land- und forstwirtschaftlichen Lehranstalt Abweichungen vom Lehrplan festzulegen, sofern nicht mit der Befreiung von Pflichtgegenständen gemäß § 11 Abs. 6 SchUG das Auslangen gefunden wird.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40019458","since":"2001-09-01","amended_by":"BGBl. I Nr. 79/2001"} -->
@@ -319,7 +321,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40203755","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 35","id":"NOR40212012","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Inkrafttreten**
 § 35. (1) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 647/1994 treten in Kraft:
@@ -378,6 +380,10 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 - 1. § 4 Abs. 3 und 4, § 6 Abs. 5 und 8, § 8a Abs. 2, § 13 Abs. 2, § 19 Abs. 1 Z 2, § 31c Abs. 4, § 32 Abs. 1 und 2 sowie § 36 Z 1, 2, 4, 5 und 6 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 36 Z 3 außer Kraft;
 - 2. § 5 Abs. 2 tritt hinsichtlich der 10. und 11. Schulstufen mit 1. September 2018 und hinsichtlich der weiteren Schulstufen jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend in Kraft;
 - 3. § 39 samt Überschrift und die auf der Grundlage des § 39 ergangenen Verordnungen treten mit Ablauf des 31. August 2018 außer Kraft.
+(12) Die nachstehend genannten Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018 treten wie folgt in Kraft:
+- 1. § 2 Abs. 1a sowie § 17 Abs. 3 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. § 41 samt Überschrift tritt mit 1. September 2019 in Kraft.
+- 3. § 12 samt Überschrift tritt mit 1. September 2020 in Kraft.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40203756","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
