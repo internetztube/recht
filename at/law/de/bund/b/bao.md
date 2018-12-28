@@ -431,7 +431,7 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 - d) soweit sie nach § 48b Abs. 3 befugt ist.
 
 ## § 48b
-<!-- {"label":"§ 48b","id":"NOR40202623","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 48b","id":"NOR40211772","since":"2018-12-28","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 § 48b. (1) Die Abgabenbehörden sind verpflichtet, von ihnen aufgegriffene Umstände über Personen, die unter § 4 Abs. 4 oder 5 ASVG fallen könnten, im Wege des Austausches von Nachrichten für Zwecke der Durchführung des Versicherungs-, Melde- und Beitragswesens den örtlich zuständigen Gebietskrankenkassen mitzuteilen.
 (2) Die Abgabenbehörden sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu einem begründeten Verdacht gelangen, dass eine Übertretung arbeitsrechtlicher, sozialversicherungsrechtlicher, gewerberechtlicher oder berufsrechtlicher Vorschriften oder eine Übertretung der vorgeschriebenen Auflagen für die Zulassung oder Bewilligung einer Probe- oder Überstellungsfahrt oder eine widerrechtliche Verwendung von Kraftfahrzeugen und Anhängern mit ausländischem Kennzeichen vorliegt.
@@ -441,9 +441,12 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
     - c) ein Unternehmen, das einen Universaldienst (§ 3 Z 4 des Postmarktgesetzes, BGBl. I Nr. 123/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2015) betreibt, und
     - d) einen Betreiber eines Anzeigemoduls (§ 37b ZustG)
 berechtigt. Voraussetzung dafür ist, dass der Bundesminister für Finanzen zur Anforderung und Übermittlung des vbPK-ZU unter Verwendung der einem Teilnehmer an FinanzOnline von den Abgabenbehörden gemäß § 1 der FinanzOnline-Verordnung 2006 – FOnV 2006, BGBl. II Nr. 97/2006, in der Fassung der Verordnung BGBl. II Nr. 46/2016, erteilten Teilnehmeridentifikation, Benutzeridentifikation und des persönlichen Passworts in der dafür vorgesehenen Weise elektronisch aufgefordert wurde.
-  - 2. Der Bundesminister für Finanzen ist für Zwecke der Durchführung elektronischer Zustellungen zur Übermittlung an den Ermittlungs- und Zustelldienst, der die Leistungen gemäß § 29 Abs. 2 Z 1 und Z 2 ZustG erbringt, von in den Datenbeständen der Finanzverwaltung erfassten elektronischen Verständigungsadressen berechtigt. Nähere Regelungen können durch eine Verordnung des Bundesministers für Finanzen erfolgen.
+- 2. Der Bundesminister für Finanzen ist für Zwecke der Durchführung elektronischer Zustellungen zur Übermittlung an den Ermittlungs- und Zustelldienst, der die Leistungen gemäß § 29 Abs. 2 Z 1 und Z 2 ZustG erbringt, von in den Datenbeständen der Finanzverwaltung erfassten elektronischen Verständigungsadressen berechtigt. Nähere Regelungen können durch eine Verordnung des Bundesministers für Finanzen erfolgen.
   - 3. Im Zug einer elektronischen Zustellung kann der Bundesminister für Finanzen dem Betreiber eines Anzeigemoduls die in den Datenbeständen der Finanzverwaltung aktuell erfassten elektronischen Verständigungsadressen des Empfängers übermitteln.
-  - 4. Der Betreiber des Anzeigemoduls hat dem Bundesminister für Finanzen das verschlüsselte bPK-ZU einer Person zu übermitteln, sobald sich diese Person gegenüber dem Anzeigemodul identifiziert. Der Bundesminister für Finanzen hat dem Betreiber des Anzeigemoduls die das Dokument beschreibenden Daten rückzuübermitteln und die Anzeige dieses Dokuments direkt an diese Person zuzulassen.
+- 4. Wird ein Dokument über FinanzOnline elektronisch zugestellt, hat der Bundesminister für Finanzen zum Zweck der Anzeige der das Dokument beschreibenden Daten und der Abholung des Dokuments im Anzeigemodul (§ 37b ZustG) nach Maßgabe der technischen Voraussetzungen dem Betreiber des Anzeigemoduls die das Dokument beschreibenden Daten sowie die elektronische Information für die technische Möglichkeit der elektronischen identifizierten und authentifizierten Abholung des Dokuments zu übermitteln und die Anzeige des Dokuments direkt an zur Abholung berechtigte Personen zuzulassen. In diesem Fall gilt Folgendes:
+  - a) Zur Abholung berechtigte Personen sind der Empfänger und, soweit dies nicht ausgeschlossen worden ist, eine zur Empfangnahme bevollmächtigte Person.
+  - b) Der Betreiber des Anzeigemoduls ist gesetzlicher Auftragsverarbeiter im Sinn des Art. 4 Z 8 DSGVO für den Bundesminister für Finanzen insbesondere zum Zweck der Identifikation und Authentifikation von zur Abholung berechtigten Personen.
+  - c) Das Anzeigemodul hat sämtliche Daten über die Abholung durch den Empfänger zu protokollieren und an den Bundesminister für Finanzen elektronisch zu übermitteln.
 
 ## § 48c
 <!-- {"label":"§ 48c","id":"NOR40104633","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
@@ -2863,7 +2866,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40205379","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 323","id":"NOR40211775","since":"2018-12-28","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -2922,7 +2925,7 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (49) § 131 Abs. 4 Z 1, § 131b Abs. 3 und § 132b, jeweils in der Fassung BGBl. I Nr. 77/2016, treten mit 1. Jänner 2016 in Kraft.
 (50) § 131b Abs. 2, 4 und 5, jeweils in der Fassung BGBl. I Nr. 77/2016, treten mit 1. Juli 2016 in Kraft.
 (51) Die §§ 264 Abs. 6 und 7, 272 Abs. 4, 280 Abs. 1 und 2, 283 Abs. 2, 291, 292 und 300, jeweils in der Fassung des Bundesgesetzes, BGBl. I Nr. 117/2016, treten mit 1. Jänner 2017 in Kraft.
-(52) § 48a Abs. 4, § 48b Abs. 3, § 114 Abs. 4 und § 158 Abs. 4 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, treten mit dem auf die Kundmachung folgenden Tag in Kraft. Der Bundesminister für Finanzen kann zur Vorbereitung einer umfassenden Umsetzung des § 48b Abs. 3 in einer Verordnung Pilotierungen mit Betreibern von in § 48b Abs. 3 Z 1 lit. a bis d genannten Institutionen vorsehen, wobei § 48b Abs. 3 sinngemäß zur Anwendung kommt. Zusätzlich zum vbPK-ZU kann ein indirekt personenbezogenes Identifikationsmerkmal übermittelt werden. Die Pilotierungsphase kann nach Maßgabe der technischen und organisatorischen Voraussetzungen auch zeitlich befristet werden.
+(52) § 48a Abs. 4, § 48b Abs. 3, § 114 Abs. 4 und § 158 Abs. 4 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, treten mit dem auf die Kundmachung folgenden Tag in Kraft. Der Bundesminister für Finanzen kann zur Vorbereitung einer umfassenden Umsetzung des § 48b Abs. 3 in einer Verordnung Pilotierungen mit Betreibern von in § 48b Abs. 3 Z 1 lit. a bis d genannten Institutionen vorsehen, wobei § 48b Abs. 3 in der Fassung des Jahressteuergesetzes 2018, BGBl. I Nr. 62/2018, sinngemäß zur Anwendung kommt. Zusätzlich zum vbPK-ZU kann ein indirekt personenbezogenes Identifikationsmerkmal übermittelt werden. Die Pilotierungsphase kann nach Maßgabe der technischen und organisatorischen Voraussetzungen auch zeitlich befristet werden.
 (53) § 48b Abs. 3 Z 1 lit. a, die §§ 48d bis 48i samt Unterabschnittsüberschrift, § 97 Abs. 3, § 97a Z 1 und § 114 Abs. 4, jeweils in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (54) Die §§ 76, 82, 83, 171, 188 und 281, jeweils in der Fassung des BGBl. I Nr. 62/2018, treten mit 1. Juli 2018 in Kraft.
 (55) 1. Die §§ 148 Abs. 3a und 153a bis 153g treten mit 1. Jänner 2019 in Kraft.
@@ -2933,6 +2936,11 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (58) § 118 Abs. 5a, § 211 Abs. 1 Z 2, Abs. 4 und Abs. 5, jeweils in der Fassung des BGBl. I Nr. 62/2018, treten mit 1. Juli 2019 in Kraft. § 211 Abs. 6 ist auf Landes- und Gemeindeabgaben ab 1. Juli 2019 anzuwenden.
 (59) § 118 Abs. 2 Z 4 in der Fassung des BGBl. I Nr. 62/2018 tritt mit 1. Jänner 2020 in Kraft.
 (60) § 40b in der Fassung des BGBl. I Nr. 62/2018 ist auf alle offenen Verfahren anzuwenden. Ist zur Erfüllung der Voraussetzungen des § 40b eine Änderung der Rechtsgrundlage erforderlich, ist die geänderte Satzung entgegen § 43 für das offene Verfahren zu berücksichtigen, wenn die Änderung vor dem 30. Juni 2019 erfolgt.
+(61) Mit Beginn des siebenten auf den Tag der Kundmachung der Verfügbarkeit des Teilnehmerverzeichnisses gemäß § 28a Abs. 3 ZustG durch den Bundesminister für Digitalisierung und Wirtschaftsstandort folgenden Monats treten
+- 1. § 98 Abs. 1, § 100 und § 102, jeweils in der Fassung des Bundesgesetzes, BGBl. I Nr. 104/2018, in Kraft;
+- 2. § 48b Abs. 3 Z 2 und § 99 außer Kraft (Anm. 1).
+(______________
+Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit BGBl. II Nr. 140/2019 kundgemacht.)
 
 ## § 323a
 <!-- {"label":"§ 323a","id":"NOR40118966","since":"2010-06-16","amended_by":"BGBl. I Nr. 34/2010"} -->

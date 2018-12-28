@@ -251,6 +251,21 @@ zu erlassen.
 § 28. (1) Soweit die für das Verfahren geltenden Vorschriften nicht anderes bestimmen, ist eine elektronische Zustellung nach den Bestimmungen dieses Abschnitts vorzunehmen.
 (2) Die elektronische Zustellung der ordentlichen Gerichte richtet sich nach den §§ 89a ff des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896.
 
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR40211394","since":"2018-12-28","amended_by":"BGBl. I Nr. 104/2018"} -->
+
+**Teilnehmerverzeichnis**
+§ 28a. (1) Der Bundesminister für Digitalisierung und Wirtschaftsstandort stellt ein elektronisches Teilnehmerverzeichnis mit hoher Zuverlässigkeit zur Verfügung. In diesem elektronischen Teilnehmerverzeichnis ist die Speicherung von Daten über Teilnehmer (Empfänger) vorzunehmen. Der Bundesminister für Digitalisierung und Wirtschaftsstandort hat im elektronischen Teilnehmerverzeichnis folgende Leistungen nach dem jeweiligen Stand der Technik zu erbringen:
+- 1. die Schaffung der technischen Voraussetzungen für die Verarbeitung der Daten der Teilnehmer gemäß § 28b unter Einhaltung der technischen Schnittstellen und Spezifikationen;
+- 2. die Ermittlung, ob Daten eines Teilnehmers im Teilnehmerverzeichnis enthalten sind und der Teilnehmer somit adressierbar ist;
+- 3. die Rückmeldung der Daten gemäß § 34 Abs. 1;
+- 4. die elektronische Versendung von einer Information gemäß § 34 Abs. 4 und
+- 5. die Protokollierung von Anfragen und der übermittelten Ergebnisse.
+(2) Die Leistungen des Teilnehmerverzeichnisses sind durch ein kostendeckendes Entgelt dem Zustellsystem, das die Zustellleistung erbringt, in Rechnung zu stellen.
+(3) Die Verfügbarkeit des Teilnehmerverzeichnisses ist vom Bundesminister für Digitalisierung und Wirtschaftsstandort im Bundesgesetzblatt kundzumachen Anm. 1.
+(________________________
+Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 kundgemacht (vgl. BGBl. II Nr. 140/2019).
+
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40192240","since":"2018-12-01","amended_by":"BGBl. I Nr. 40/2017"} -->
 
@@ -380,7 +395,7 @@ Soweit dies erforderlich ist, hat die Bundesregierung durch Verordnung nähere B
 § 37a. Versandbereite Dokumente können dem Empfänger unmittelbar elektronisch ausgefolgt werden, wenn dieser bei der Antragstellung seine Identität und die Authentizität der Kommunikation nachgewiesen hat und die Ausfolgung in einem so engen zeitlichen Zusammenhang mit der Antragstellung steht, dass sie von diesem Nachweis umfasst ist. Wenn mit Zustellnachweis zuzustellen ist, sind die Identität und die Authentizität der Kommunikation mit der Bürgerkarte (§ 2 Z 10 E-GovG) nachzuweisen.
 
 ## § 37b
-<!-- {"label":"§ 37b","id":"NOR40192239","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 37b","id":"NOR40211391","since":"2018-12-28","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Anzeigemodul**
 § 37b. (1) Das Anzeigemodul ermöglicht Empfängern online die Anzeige der das Dokument beschreibenden Daten von zur Abholung für sie bereitgehaltenen Dokumenten sowie die Abholung dieser Dokumente.
@@ -389,7 +404,7 @@ Soweit dies erforderlich ist, hat die Bundesregierung durch Verordnung nähere B
 (4) Die Bundesministerin oder der Bundesminister für Finanzen stellt ein Anzeigemodul zur Verfügung. Dieses kann auf Internetportalen von Behörden unter der Maßgabe der Einhaltung der technischen Schnittstellen und Spezifikationen angebunden werden. Die Bundesministerin oder der Bundesminister für Finanzen hat diese Schnittstellen und Spezifikationen im Internet auf ihrer oder seiner Website bekannt zu geben. Das Unternehmensserviceportal und das Bürgerserviceportal gemäß § 3 des Unternehmensserviceportalgesetzes, BGBl. I Nr. 52/2009, haben das Anzeigemodul für Unternehmen bzw. Bürgerinnen und Bürger einzubinden.
 (5) Die Leistungen des Anzeigemoduls (Abs. 1) sind so zu erbringen, dass für Menschen mit Behinderung ein barrierefreier Zugang zu dieser Leistung nach dem jeweiligen Stand der Technik gewährleistet ist.
 (6) Soweit dies erforderlich ist, hat die Bundesregierung durch Verordnung nähere Bestimmungen über die beschreibenden Daten von Dokumenten gemäß Abs. 1 zu erlassen.
-(7) Die Bundesministerin oder der Bundesminister für Finanzen hat den einliefernden Systemen die Kosten für das Anzeigemodul entsprechend ihrem Einlieferungsvolumen zu verrechnen. Abweichend davon kann die Bundesministerin oder der Bundesminister für Finanzen in einer Verordnung auch die Verrechnung von Pauschalbeträgen festsetzen. Der IT-Dienstleister des Bundes, die Bundesrechenzentrum GmbH, kann als Zahlstelle eingerichtet werden.
+(7) Der Bundesminister für Digitalisierung und Wirtschaftsstandort hat den einliefernden Systemen die Kosten für das Anzeigemodul entsprechend ihrem Einlieferungsvolumen kostendeckend zu verrechnen. Werden Daten im Anzeigemodul eingeliefert, die nach diesem Bundesgesetz keine Rechtswirkungen auslösen, sind die halben Verrechnungssätze anzuwenden. Die Bundesrechenzentrum GmbH kann als Zahlstelle eingerichtet werden.
 (8) Die Verfügbarkeit des Anzeigemoduls ist von der Bundesministerin oder dem Bundesminister für Finanzen im Bundesgesetzblatt kundzumachen.
 
 ## § 38
@@ -408,9 +423,9 @@ Soweit dies erforderlich ist, hat die Bundesregierung durch Verordnung nähere B
 § 39. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 30 bis 32 der Bundeskanzler, hinsichtlich § 37b Abs. 1 bis 5, 7 und 8 die Bundesministerin oder der Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen die Bundesregierung betraut.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40192242","since":"2018-12-01","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 40","id":"NOR40211393","since":"2018-12-28","amended_by":"BGBl. I Nr. 104/2018"} -->
 
-**Inkrafttreten**
+**Inkrafttretens- und Übergangsbestimmungen**
 § 40. (1) § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1998 in Kraft. Die §§ 1 Abs. 2, 2a samt Überschrift, 7 samt Überschrift, die Überschrift vor § 8a, die §§ 8a, 9, 10, 24 samt Überschrift, 26 Abs. 2 und 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 treten mit 1. Jänner 1999 in Kraft. § 1 Abs. 3, § 1a und die Überschrift zu § 10 treten mit Ablauf des 31. Dezember 1998 außer Kraft.
 (2) § 1 Abs. 2 letzter Satz, § 2a Abs. 2, § 11 Abs. 3 und § 12 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2001 treten mit 1. Jänner 2002 in Kraft.
 (3) § 1 Abs. 2 letzter Satz und § 17a samt Überschrift in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des genannten Gesetzes folgenden Tag, in Kraft.
@@ -423,8 +438,11 @@ Soweit dies erforderlich ist, hat die Bundesregierung durch Verordnung nähere B
 - 1. § 11 Abs. 2 mit 1. März 2014,
 - 2. § 2 Z 7 bis 9, die Überschrift zu § 10, § 28 Abs. 2, § 29 Abs. 5, § 32 Abs. 1, § 35 Abs. 1 Z 4, Abs. 2, 3 erster Satz, 6 bis 8, § 36, § 37 Abs. 1 und 1a, § 37b samt Überschrift sowie § 39 mit Ablauf des Tages der Kundmachung und
 - 3. § 29 Abs. 1 Z 11 und 12, § 37 Abs. 3 sowie § 40 Abs. 6 zweiter Satz mit Beginn des siebenten auf den Tag der Kundmachung der Verfügbarkeit des Anzeigemoduls gemäß § 37b Abs. 8 folgenden Monats.(Anm. 1)
-__________________
-(Anm. 1: Die Kundmachung erfolgte am 30.5.2018 mit BGBl. I Nr. 33/2018.)
+(10) Elektronische Zustelldienste, die gemäß § 30 in der Fassung vor der Novelle BGBl. I Nr. 104/2018 zugelassen wurden, gelten als elektronische Zustelldienste gemäß § 30 in der Fassung dieser Novelle und haben spätestens nach Ablauf von zwei Jahren ab Inkrafttreten der genannten Bestimmung in der Fassung der genannten Novelle ein Konformitätsbewertungsgutachten gemäß § 30 Abs. 1 vorzulegen.
+(11) Die Kosten des Teilnehmerverzeichnisses gemäß § 28a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018 und jene des Anzeigemoduls gemäß § 37b in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018 sind bis zu einem Einlieferungsvolumen von 25 Millionen pro Jahr nicht zu verrechnen und vom Bundesminister für Digitalisierung und Wirtschaftsstandort zu tragen. Wird diese Menge überschritten, hat der Bundesminister für Digitalisierung und Wirtschaftsstandort ab dem Beginn des übernächsten Jahres die Kosten zu verrechnen, wobei pro Einlieferung in Summe höchstens 7 Cent für die Kosten des Teilnehmerverzeichnisses und des Anzeigemoduls verrechnet werden dürfen.
+(12) § 28a samt Überschrift und § 37b Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018 treten mit Ablauf des Tages der Kundmachung in Kraft. § 28 Abs. 2 bis 4, § 28b Abs. 1 bis 3 und 6, § 29 Abs. 1 und 3 bis 5, § 30 Abs. 1, 3 bis 5, § 31, § 34 samt Überschrift, § 35 Abs. 1 bis 5, § 36 samt Überschrift, § 37 Abs. 1a bis 5, § 37b Abs. 1, 2, 4, 6 und 8 sowie § 39 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018 treten mit Beginn des siebenten auf den Tag der Kundmachung der Verfügbarkeit des Teilnehmerverzeichnisses gemäß § 28a Abs. 3 folgenden Monats in Kraft. Zugleich treten § 29 Abs. 2 und 6, § 32 samt Überschrift, § 33 samt Überschrift, § 35 Abs. 9 und § 40 Abs. 6 außer Kraft. Die Überschrift zu § 28b und § 28b Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018 treten mit Beginn des zweiten auf den Tag der Kundmachung der Verfügbarkeit des Teilnehmerverzeichnisses gemäß § 28a Abs. 3 folgenden Monats in Kraft.
+(__________________
+Anm. 1: Die Kundmachung erfolgte am 30.5.2018 mit BGBl. I Nr. 33/2018.)
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40096058","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
