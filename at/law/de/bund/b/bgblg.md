@@ -144,7 +144,7 @@ www.ris.bka.gv.at
 zur Abfrage bereit gehalten werden. Für die Richtigkeit und Vollständigkeit dieser nicht authentischen Daten wird nicht gehaftet.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40147752","since":"2013-02-14","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 14","id":"NOR40211669","since":"2018-12-28","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Inkrafttreten**
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2004 in Kraft. Zugleich tritt das Bundesgesetz über das Bundesgesetzblatt 1996, BGBl. Nr. 660, in der Fassung der Bundesgesetze BGBl. I Nr. 158/1998 und BGBl. I Nr. 47/2001 und der Kundmachungen BGBl. I Nr. 35/1998 und BGBl. I Nr. 24/2003 außer Kraft.
@@ -154,6 +154,7 @@ zur Abfrage bereit gehalten werden. Für die Richtigkeit und Vollständigkeit di
 - 2. die sonstigen Bestimmungen mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes.
 (4) § 4 Abs. 1 Z 6a, § 5 und § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2012 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 (5) § 4 Abs. 1 Z 6a und § 5 Abs. 4 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013 treten mit 1. Juli 2012 in Kraft.
+(6) § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018 tritt mit Ablauf des Monats der Kundmachung in Kraft.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40045918","since":"2004-01-01"} -->
