@@ -505,7 +505,7 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 (2) Der Öffentlichkeit zugängliche Einrichtungen, die Werkstücke sammeln, dürfen auf Bestellung unentgeltlich oder gegen ein die Kosten nicht übersteigendes Entgelt Vervielfältigungsstücke auf beliebigen Trägern zum eigenen Schulgebrauch oder zum eigenen oder privaten Gebrauch für Zwecke der Forschung herstellen.
 
 ## § 42b
-<!-- {"label":"§ 42b","id":"NOR40173347","since":"2015-10-01","amended_by":"BGBl. I Nr. 99/2015"} -->
+<!-- {"label":"§ 42b","id":"NOR40210997","since":"2018-12-28","amended_by":"BGBl. I Nr. 105/2018"} -->
 
 § 42b. (1) Ist von einem Werk, das durch Rundfunk gesendet, der Öffentlichkeit zur Verfügung gestellt oder auf einem zu Handelszwecken hergestellten Speichermedium festgehalten worden ist, seiner Art nach zu erwarten, dass es durch Festhalten auf einem Speichermedium nach § 42 Abs. 2 bis 7 zum eigenen oder privaten Gebrauch vervielfältigt wird, so hat der Urheber Anspruch auf eine angemessene Vergütung (Speichermedienvergütung), wenn Speichermedien jeder Art, die für solche Vervielfältigungen geeignet sind, im Inland gewerbsmäßig in Verkehr kommen.
 (2) Ist von einem Werk seiner Art nach zu erwarten, daß es mit Hilfe reprographischer oder ähnlicher Verfahren zum eigenen Gebrauch vervielfältigt wird, so hat der Urheber Anspruch auf eine angemessene Vergütung (Reprographievergütung),
@@ -523,7 +523,7 @@ gilt nicht als neue Rundfunksendung. Im übrigen gilt die gleichzeitige, vollst�
 - 5. auf das Ausmaß, in dem die Speichermedien und Geräte durchschnittlich für Vervielfältigungen zum eigenen oder privaten Gebrauch genutzt werden und auf das Gesamtausmaß solcher Nutzungen, wobei auch die Auswirkungen der Anwendung technischer Schutzmaßnahmen auf die Nutzung der betreffenden Werke für vergütungspflichtige Vervielfältigungen zu berücksichtigen sind;
 - 6. auf die nutzungsrelevanten Eigenschaften der Speichermedien und Geräte, insbesondere die Leistungsfähigkeit von Geräten sowie die Speicherkapazität und Mehrfachbeschreibbarkeit von Speichermedien;
 - 7. auf die wirtschaftlichen Interessen der Hersteller, Händler und Importeure von Geräten und Speichermedien, die nicht unzumutbar beeinträchtigt werden dürfen;
-- 8. auf ein wirtschaftlich angemessenes Verhältnis der Vergütung zum typischen Preisniveau der Geräte oder der Speichermedien, wobei die Speichermedienvergütung 6% dieses Preisniveaus für Speichermedien und die Gerätevergütung 11% dieses Preisniveaus für Geräte nicht übersteigen soll; soweit aufgrund empirischer Nachweise eine fast ausschließliche Nutzung eines Gerätes und eines Speichermediums nach Abs. 1 oder 2 nachgewiesen wird, ist ein Überschreiten dieser Grenze zulässig;
+- 8. auf ein wirtschaftlich angemessenes Verhältnis der Vergütung zum typischen Preisniveau der Geräte oder der Speichermedien, wobei die Gerätevergütung 11% dieses Preisniveaus für Geräte nicht übersteigen soll; soweit aufgrund empirischer Nachweise eine fast ausschließliche Nutzung eines Gerätes und eines Speichermediums nach Abs. 1 oder 2 nachgewiesen wird, ist ein Überschreiten dieser Grenze zulässig;
 - 9. bei der Betreibervergütung auf die Art und den Umfang der Nutzung des Vervielfältigungsgeräts, die nach den Umständen, insbesondere nach der Art des Betriebs, dem Standort des Geräts und der üblichen Verwendung wahrscheinlich ist.
 (5) Vergütungsansprüche nach den Abs. 1 und 2 können nur von Verwertungsgesellschaften geltend gemacht werden.
 (6) Die Verwertungsgesellschaft hat bezahlte Vergütungen zurückzuzahlen
