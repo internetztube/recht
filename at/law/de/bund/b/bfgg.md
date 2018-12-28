@@ -339,11 +339,14 @@ language_status: "official"
 § 26. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40189655","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 27","id":"NOR40211707","since":"2018-12-28","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Inkrafttreten**
 § 27. (1) § 1 tritt mit 1. Jänner 2014 in Kraft. Gleichzeitig tritt das Bundesgesetz über den unabhängigen Finanzsenat (UFS-Gesetz – UFSG), BGBl. I Nr. 97/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 51/2012, außer Kraft.
 (2) § 24 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2016 tritt mit 1. Jänner 2017 in Kraft.
+(3) § 24 in der Fassung des Bundesgesetzes, BGBl. I Nr. 104/2018, tritt mit Beginn des siebenten auf den Tag der Kundmachung der Verfügbarkeit des Teilnehmerverzeichnisses gemäß § 28a Abs. 3 ZustG durch den Bundesminister für Digitalisierung und Wirtschaftsstandort folgenden Monats in Kraft (Anm. 1).
+(________________
+Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit BGBl. II Nr. 140/2019 kundgemacht.)
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40149222","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
