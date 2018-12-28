@@ -90,7 +90,7 @@ können von der Teilnahme am Unternehmensserviceportal ausgeschlossen werden.
 § 7. Bei der Ausarbeitung von Entwürfen für ein Gesetz, eine Verordnung oder eine Maßnahme grundsätzlicher Art, welche eine Informationsverpflichtung für Bürgerinnen und Bürger oder Unternehmen enthalten soll, ist von der jeweils zuständigen Bundesministerin/vom jeweils zuständigen Bundesminister beim Betreiber der Informationsverpflichtungsdatenbank anzufragen, ob eine diesbezügliche oder ähnliche Informationsverpflichtung bereits von einem bestehenden Gesetz, von einer bestehenden Verordnung oder von einer bestehenden Maßnahme grundsätzlicher Art begründet wird. Diesfalls hat die mit der Ausarbeitung des Entwurfs betraute Bundesministerin/der mit der Ausarbeitung des Entwurfs betraute Bundesminister zu prüfen, ob eine gemeinsame Nutzung der Informationsverpflichtung möglich ist und gegebenenfalls dies ihrem/seinem Entwurf zugrunde zu legen. Ist eine gemeinsame Nutzung nicht möglich, so ist zu prüfen, ob die für seinen Entwurf erforderliche Informationsverpflichtung auf die bereits bestehende abgestimmt werden kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40202672","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40211673","since":"2018-12-28","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Verweisungen und Inkrafttreten**
 § 8. (1) Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen, soweit in den einzelnen Verweisungen nicht auf eine bestimmte Fassung verwiesen wird.
@@ -98,7 +98,8 @@ können von der Teilnahme am Unternehmensserviceportal ausgeschlossen werden.
 (3) § 3 Abs. 1 und 3a, § 4 Abs. 1 und 2 sowie § 5 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
 (4) § 2 Z 3, 6, 7 und 8, § 3 Abs. 1 und 3, § 4 Abs. 1 und 3 sowie § 5 Abs. 1 Z 2 und 3 in der Fassung des Budgetbegleitgesetzes 2016, BGBl. I Nr. 144/2015, treten mit 1. Februar 2016 in Kraft. Gleichzeitig verlieren die auf der Grundlage des § 3 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, erlassenen Nutzungsbedingungen ihre Gültigkeit.
 (5) § 2 Z 9, § 3 Abs. 1 letzter Satz und § 4 Abs. 3 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, treten mit dem der Kundmachung folgenden Tag in Kraft.
-(7) Die Überschrift zu § 4 und § 4 Abs. 1 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(6) Die Überschrift zu § 4 und § 4 Abs. 1 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(7) § 3 Abs. 1, 2, 4 und 5, § 4 Abs. 1, § 6 Abs. 3 und § 9 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018 treten am 8. Jänner 2018 in Kraft.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40211674","since":"2018-01-08","amended_by":"BGBl. I Nr. 104/2018"} -->
