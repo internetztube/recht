@@ -381,7 +381,7 @@ begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine
 (2) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, der Landespolizeidirektion.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40202670","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 25","id":"NOR40211757","since":"2018-12-28","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 25. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1993 in Kraft. Die §§ 3, 4a, 5, 6, 9, 10a, 11a, 13, 14, 15, 15a, 16, 19, 20, 22, 22a, 22b, 22c, 24, 25, 25a und 25b in der Fassung des Bundesgesetzes BGBl. Nr. 507/1995 treten mit 1. Jänner 1996 in Kraft.
@@ -403,6 +403,7 @@ begeht, sofern die Tat nicht eine gerichtlich strafbare Handlung darstellt, eine
 (15) Die §§ 5 Abs. 1 und 3, 6, 15 Abs. 4 und 24 Abs. 1 Z 1 bis Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2012 treten mit Ablauf des Tages ihrer Kundmachung in Kraft. Diplomatenpässe, die vor Inkrafttreten dieses Bundesgesetzes ausgestellt wurden und bei denen die Voraussetzungen für eine Ausstellung nach § 6 in der Fassung dieses Bundesgesetzes nicht mehr vorliegen, verlieren mit Ablauf von drei Monaten nach diesem Zeitpunkt ihre Gültigkeit.
 (16) § 17 Abs. 1, § 22 samt Überschrift, § 22b Abs. 4 sowie der Eintrag im Inhaltsverzeichnis zu § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit 1. Jänner 2014 in Kraft.
 (17) Der Eintrag im Inhaltsverzeichnis zu § 22c, § 3 Abs. 5a bis 9, § 16 Abs. 3 und 6, § 17 Abs. 2, die Überschrift zu § 22a samt Eintrag im Inhaltsverzeichnis, § 22a Abs. 1, 3, 4 und 6, die Überschrift zu § 22b samt Eintrag im Inhaltsverzeichnis, § 22b Abs. 1 bis 4 und 6, § 22c Abs. 4 sowie § 22d Abs. 2 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(18) § 22b Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018 treten mit 1. März 2019 in Kraft. Sofern hinsichtlich § 22b Abs. 7 die technischen und organisatorischen Voraussetzungen zu diesem Zeitpunkt noch nicht vorliegen, ist der Bundesminister für Inneres ermächtigt, durch Verordnung einen späteren Zeitpunkt für das Inkrafttreten festzulegen.
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR12065323","since":"1996-01-01","amended_by":"BGBl. Nr. 507/1995"} -->
