@@ -762,6 +762,14 @@ Hiezu gehören insbesondere:
 (3) Miet- und Pachtverträge, die zwischen der juristischen Person des privaten oder öffentlichen Rechts als Vermieterin und der übertragenden Organisation der gewerblichen Wirtschaft als Mieterin unmittelbar anlässlich der Übertragung bezüglich der zu übertragenden Objekte abgeschlossen werden, sind von den Stempel- und Rechtsgebühren befreit.
 (4) Unbeschadet Abs. 1 können die Organisationen der gewerblichen Wirtschaft bestimmte Aufgabenbereiche an juristische Personen des privaten Rechts mit der Maßgabe übertragen, dass die juristischen Personen ausschließlich und unmittelbar für die übertragenden Organisationen tätig werden.
 
+## § 65c
+<!-- {"label":"§ 65c","id":"NOR40211804","since":"2018-12-29","amended_by":"BGBl. I Nr. 108/2018"} -->
+
+**Gemeinschaftliche Wahrnehmung von Aufgaben innerhalb der Wirtschaftskammerorganisation**
+§ 65c. (1) Die Organisationen der gewerblichen Wirtschaft können einzelne ihrer im eigenen Wirkungsbereich zu besorgenden gesetzlichen und satzungsmäßigen öffentlichen Aufgaben unter Einschluss der spezifisch mit diesen verbundenen administrativen Tätigkeiten auch gemeinschaftlich wahrnehmen.
+(2) Zu dem in Abs. 1 genannten Zweck können Arbeitsgemeinschaften gemäß § 16 errichtet werden. Durch übereinstimmende Beschlüsse der zuständigen Organe (Präsidien der Kammern, Ausschüsse der Fachorganisationen) können einzelne der Aufgaben der Organisationen der gewerblichen Wirtschaft von diesen aufeinander oder auf eine Arbeitsgemeinschaft übertragen werden, wenn dies jeweils aus den Gründen der Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit im Interesse der beteiligten Körperschaften gelegen ist.
+(3) Mit Gestaltungen gemäß Abs. 1 und 2 dürfen nur Zuständigkeiten zur Aufgabenwahrnehmung innerhalb der Wirtschaftskammerorganisation dergestalt verschoben werden, dass der übernehmenden Arbeitsgemeinschaft oder Körperschaft diese Aufgaben übertragen werden. Dafür wird von der übertragenden Organisation lediglich der jeweilige genaue Anteil an den gemeinsamen Kosten erstattet.
+
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40025923","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
 
@@ -889,13 +897,13 @@ Hiezu gehören insbesondere:
 (3) Über die interne Aufteilung der Kosten der Wahl hat das Erweiterte Präsidium der jeweiligen Kammer zu entscheiden.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40182099","since":"2016-07-01","amended_by":"BGBl. I Nr. 50/2016"} -->
+<!-- {"label":"§ 78","id":"NOR40211795","since":"2018-12-29","amended_by":"BGBl. I Nr. 108/2018"} -->
 
 **2. Abschnitt**
 **Wahlbehörden, Zustellungsbevollmächtigter**
 **Hauptwahlkommission**
 § 78. (1) Zur Durchführung und Leitung der Wahlen ist bei jeder Landeskammer und bei der Bundeskammer jeweils eine Hauptwahlkommission einzurichten.
-(2) Die Hauptwahlkommission hat aus einem Vorsitzenden, seinem Stellvertreter und sieben Mitgliedern zu bestehen. Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Der Vorsitzende und sein Stellvertreter sind auf Vorschlag des Erweiterten Präsidiums der jeweiligen Wirtschaftskammer vom Bundesminister für Wirtschaft und Arbeit zu ernennen. Die sieben Mitglieder und die sieben Ersatzmitglieder sind auf Vorschlag des Erweiterten Präsidiums der jeweiligen Wirtschaftskammer vom Bundesminister für Wirtschaft und Arbeit aus dem Kreise der wählbaren Personen zu bestellen. Die im Wirtschaftsparlament mit Sitz und Stimme vertretenen Wählergruppen sind im Verhältnis ihrer bei den letzten Urwahlen erzielten Mandate auch in der jeweiligen Hauptwahlkommission zu berücksichtigen.
+(2) Die Hauptwahlkommission hat aus einem Vorsitzenden, seinem Stellvertreter und sieben weiteren Mitgliedern zu bestehen. Für die Mitglieder der Hauptwahlkommission ist mit Ausnahme des Vorsitzenden und seines Stellvertreters jeweils ein Ersatzmitglied zu bestellen. Der Vorsitzende und sein Stellvertreter sind auf Vorschlag des Erweiterten Präsidiums der jeweiligen Wirtschaftskammer vom Bundesminister für Wirtschaft und Arbeit zu ernennen. Die sieben Mitglieder und die sieben Ersatzmitglieder sind auf Vorschlag des Erweiterten Präsidiums der jeweiligen Wirtschaftskammer vom Bundesminister für Wirtschaft und Arbeit aus dem Kreise der wählbaren Personen zu bestellen. Die im Wirtschaftsparlament mit Sitz und Stimme vertretenen Wählergruppen sind im Verhältnis ihrer bei den letzten Urwahlen erzielten Mandate auch in der jeweiligen Hauptwahlkommission zu berücksichtigen.
 (3) Der Vorsitzende und der Stellvertreter der Hauptwahlkommission müssen rechtskundige Verwaltungsbeamte sein.
 (4) Der Hauptwahlkommission obliegt insbesondere:
 - 1. die Bestellung der Wahl- und Zweigwahlkommissionen sowie deren Vorsitzenden und dessen Stellvertretern,
@@ -984,7 +992,7 @@ Hiezu gehören insbesondere:
 (3) Eine Änderung in der Person des Zustellungsbevollmächtigten ist von der Wählergruppe der Hauptwahlkommission anzuzeigen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40152451","since":"2013-07-12","amended_by":"BGBl. I Nr. 120/2013"} -->
+<!-- {"label":"§ 84","id":"NOR40211796","since":"2018-12-29","amended_by":"BGBl. I Nr. 108/2018"} -->
 
 **3. Abschnitt**
 **Ausschreibung der Wahlen, aktives und passives Wahlrecht**
@@ -1003,16 +1011,13 @@ Hiezu gehören insbesondere:
   - c) den Hinweis, dass Kammermitglieder, deren Berechtigung zum Stichtag der Wahl ruhend gemeldet ist, über ihren Antrag in die Wählerliste aufgenommen werden;
   - d) die Aufforderung, dass Wahlvorschläge für die Urwahlen schriftlich bei der Hauptwahlkommission spätestens sieben Wochen vor dem ersten möglichen Wahltag eingebracht werden können;
   - e) die Bestimmung, dass Wahlvorschläge von wahlberechtigten Mitgliedern der jeweiligen Fachorganisation unterstützt werden müssen. Die Zahl der Unterstützer hat zu betragen:
-| Bei einer Anzahl von bis zu 25 Wahlberechtigten | 1 |
-| von 26 bis zu 100 Wahlberechtigten | 2 |
-| von 101 bis zu 200 Wahlberechtigten | 3 |
-| von 201 bis zu 300 Wahlberechtigten | 4 |
-| von 301 bis zu 400 Wahlberechtigten | 5 |
-| von 401 bis zu 500 Wahlberechtigten | 6 |
-| von 501 bis zu 600 Wahlberechtigten | 7 |
-| von 601 bis zu 700 Wahlberechtigten | 8 |
-| von 701 bis zu 800 Wahlberechtigten | 9 |
-| über 800 Wahlberechtigten | 10 |
+| bei bis zu | 25 Wahlberechtigten | 1 |
+| von | 26 bis zu 200 Wahlberechtigten | 2 |
+| von | 201 bis zu 400 Wahlberechtigten | 3 |
+| von | 401 bis zu 500 Wahlberechtigten | 4 |
+| von | 501 bis zu 600 Wahlberechtigten | 5 |
+| von | 601 bis zu 700 Wahlberechtigten | 6 |
+| über | 700 Wahlberechtigten | 7 |
   - f) die Anzahl der Wahlberechtigten je Fachgruppe und Fachvertretung.
 - 2. Für die Besetzung der Spartenvertretungen und der Spartenkonferenzen der Landeskammer:
 Die Inhalte der Bestimmungen des § 101 Abs. 2 und 3 und § 102 Abs. 2 und 3.
@@ -1041,25 +1046,24 @@ Die Inhalte der Bestimmungen des § 107 Abs. 2 und 3.
 (6) Nach dem Stichtag bestimmen sich die Voraussetzungen des aktiven und passiven Wahlrechts.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40025940","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 86","id":"NOR40211797","since":"2018-12-29","amended_by":"BGBl. I Nr. 108/2018"} -->
 
 **4. Abschnitt**
 **Fachgruppen und Fachvertretungen**
 **Wählerlisten**
 § 86. (1) Für jede Fachgruppe und Fachvertretung ist eine Wählerliste zu erstellen.
 (2) In der Wahlordnung sind nähere Bestimmungen über die Anlage der Wählerlisten und ihre Verlautbarung zu treffen.
-(3) Jede Landeskammer hat auf Verlangen den in ihrem Wirtschaftsparlament vertretenen Wählergruppen jene Daten zu übermitteln, die zur laufenden Führung der Listen der wahlberechtigten Kammermitglieder notwendig sind. Der Kostenersatz ist vom Präsidium der Landeskammer zu regeln. Den Wählergruppen ist eine Weitergabe dieser Daten untersagt.
+(3) Jede Landeskammer hat auf Verlangen den in ihrem Wirtschaftsparlament vertretenen Wählergruppen für den Zweck der umfassenden Beeinflussung der Willensbildung der Organisationen der gewerblichen Wirtschaft, insbesondere durch die Teilnahme an Wahlen zu deren Organen, sowie für Zwecke der Statistik jene Daten zu übermitteln, die zur laufenden Führung der Listen der wahlberechtigten Kammermitglieder notwendig sind. Der Empfänger hat den betroffenen Personenkreis in geeigneter Weise zu informieren. Der Kostenersatz ist vom Präsidium der Landeskammer zu regeln. Den Wählergruppen ist eine Weitergabe dieser Daten untersagt.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40135128","since":"2012-01-11","amended_by":"BGBl. I Nr. 3/2012"} -->
+<!-- {"label":"§ 87","id":"NOR40211798","since":"2018-12-29","amended_by":"BGBl. I Nr. 108/2018"} -->
 
 **Einspruch gegen die Wählerlisten und Anträge auf Aufnahme in die Wählerlisten**
 § 87. (1) Einsprüche wegen der Aufnahme vermeintlich Nichtwahlberechtigter oder wegen der Nichtaufnahme vermeintlich Wahlberechtigter in die Wählerliste können von jedem in der betreffenden Fachgruppe oder Fachvertretung Wahlberechtigten oder von den Zustellungsbevollmächtigten jener Wählergruppen, die in der abgelaufenen Funktionsperiode im Wirtschaftsparlament der betreffenden Kammer vertreten waren, schriftlich an die Wahlkommission gerichtet werden und müssen dort binnen zehn Tagen nach Verlautbarung der Wählerlisten eingelangt sein. Die Wahlkommission hat Personen, gegen deren Aufnahme in die Wählerliste Einspruch erhoben wurde, hievon nur dann zu verständigen, wenn dem Einspruch aufgrund der Aktenlage stattzugeben wäre. Einwendungen der Betroffenen können nur berücksichtigt werden, wenn sie bis spätestens am letzten Werktag vor dem Ablauf der Entscheidungsfrist gemäß Abs. 3 bei der Wahlkommission schriftlich einlangen.
 (2) Anträge von Kammermitgliedern auf ihre Aufnahme in die Wählerliste gemäß § 73 Abs. 3 müssen binnen zehn Tagen nach Verlautbarung der Wählerlisten bei der zuständigen Wahlkommission eingelangt sein.
 (3) Die Wahlkommission hat binnen zehn Tagen nach Ablauf der Frist gemäß Abs. 1 und 2 über die Einsprüche und Anträge zu entscheiden.
-(4) Gegen die Entscheidung der Wahlkommission gemäß Abs. 3 ist ein weiteres ordentliches Rechtsmittel nicht zulässig.
-(5) Bei offensichtlichen Verfahrensfehlern kann die Hauptwahlkommission jedoch eine amtswegige Berichtigung der Entscheidung einer Wahlkommission vornehmen.
-(6) Änderungen in der Anzahl der Wahlberechtigten durch Einsprüche oder Anträge auf Aufnahme in die Wählerliste sowie durch natürliche Zu- und Abgänge haben keinen Einfluss auf die gemäß § 84 Abs. 3 Z 1 lit. e und f erforderliche Anzahl an Unterstützern.
+(4) Bei offensichtlichen Verfahrensfehlern kann die Hauptwahlkommission jedoch eine amtswegige Berichtigung der Entscheidung einer Wahlkommission vornehmen.
+(5) Änderungen in der Anzahl der Wahlberechtigten durch Einsprüche oder Anträge auf Aufnahme in die Wählerliste sowie durch natürliche Zu- und Abgänge haben keinen Einfluss auf die gemäß § 84 Abs. 3 Z 1 lit. e und f erforderliche Anzahl an Unterstützern.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40152452","since":"2013-07-12","amended_by":"BGBl. I Nr. 120/2013"} -->
@@ -1076,10 +1080,10 @@ Die Inhalte der Bestimmungen des § 107 Abs. 2 und 3.
 (6) Bereits eingereichte gültige Wahlvorschläge bleiben gültig, auch wenn nachträglich eine Verminderung der im Wahlvorschlag bezeichneten Bewerber oder Unterstützer eintritt.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40135130","since":"2012-01-11","amended_by":"BGBl. I Nr. 3/2012"} -->
+<!-- {"label":"§ 89","id":"NOR40211799","since":"2018-12-29","amended_by":"BGBl. I Nr. 108/2018"} -->
 
 **Prüfung, Abänderung und Verlautbarung der Wahlvorschläge**
-§ 89. (1) Die Hauptwahlkommission hat die innerhalb der Einreichungsfrist eingereichten Wahlvorschläge zu prüfen und vorhandene Mängel innerhalb von zwei Wochen nach Ablauf der Einreichfrist dem Zustellungsbevollmächtigten der Wählergruppe mitzuteilen. Zur Behebung der Mängel ist eine Frist von einer Woche zu setzen. Änderungen im Wahlvorschlag oder dessen Zurückziehung sind spätestens bis zum Ablauf des 36. Tages vor dem ersten möglichen Wahltag der Hauptwahlkommission schriftlich anzuzeigen. Änderungen im Wahlvorschlag durch Neuaufnahme von Wahlwerbern und die Zurückziehung des Wahlvorschlages müssen von mehr als der Hälfte der Unterstützer gefertigt sein.
+§ 89. (1) Die Hauptwahlkommission hat die innerhalb der Einreichungsfrist eingereichten Wahlvorschläge zu prüfen und vorhandene Mängel innerhalb von zwei Wochen nach Ablauf der Einreichfrist dem Zustellungsbevollmächtigten der Wählergruppe mitzuteilen. Zur Behebung der Mängel ist eine Frist von einer Woche zu setzen. Änderungen im Wahlvorschlag oder dessen Zurückziehung sind spätestens bis zum Ablauf des 43. Tages vor dem ersten möglichen Wahltag der Hauptwahlkommission schriftlich anzuzeigen. Änderungen im Wahlvorschlag durch Neuaufnahme von Wahlwerbern und die Zurückziehung des Wahlvorschlages müssen von mehr als der Hälfte der Unterstützer gefertigt sein.
 (2) Die Mitteilung der Mängel gemäß Abs. 1 erster Satz erfolgt durch die Bereithaltung des Mitteilungsschreibens für den jeweiligen Zustellungsbevollmächtigten oder eine von diesem bevollmächtigte Person zur persönlichen und zur elektronischen Abholung in der Geschäftsstelle der Hauptwahlkommission ab dem in der Wahlkundmachung gemäß § 84 Abs. 3 Z 5 lit. b) angeführten Zeitpunkt. Die Zustellung des Mitteilungsschreibens gilt als mit diesem Zeitpunkt bewirkt.
 (3) Zum Prüfverfahren zuzulassen sind nur Wahlvorschläge, die
 - 1. rechtzeitig eingereicht wurden und
@@ -1088,16 +1092,17 @@ Die Inhalte der Bestimmungen des § 107 Abs. 2 und 3.
 (4) Wird kein Wahlvorschlag eingereicht oder können sämtliche eingereichte Wahlvorschläge wegen Mangelhaftigkeit nicht zugelassen werden, so hat die Hauptwahlkommission über eine neuerliche Wahlausschreibung zu entscheiden.
 (5) Wird nur ein gültiger Wahlvorschlag eingebracht, hat die Hauptwahlkommission von der Fortsetzung des Wahlverfahrens abzusehen, diese Tatsache zu verlautbaren und die Wahlwerber des Wahlvorschlages mit dem Wahltag als gewählt zu erklären.
 (6) Die eingereichten gültigen Wahlvorschläge sind von der Hauptwahlkommission in der von ihr festgestellten Reihenfolge mit fortlaufender Nummerierung der Wahlwerber zu verlautbaren. Die Reihenfolge, in der die Wahlvorschläge zu verlautbaren sind, richtet sich bei jenen Wählergruppen, die im Wirtschaftsparlament der Bundeskammer vertreten sind, nach der Zahl der Mandate, die die Wählergruppe, in deren Nachfolge eine Wählergruppe nunmehr auftritt, bei den letzten Urwahlen im Bereich aller Landeskammern erreicht hat. Die Reihenfolge dieser Wahlvorschläge ist von der Hauptwahlkommission der Bundeskammer für alle Landeskammern verbindlich festzulegen. Die übrigen Wahlvorschläge sind danach entsprechend dem Zeitpunkt ihres Einlangens bei der Geschäftsstelle der Hauptwahlkommission anzuführen. Bei gleichzeitigem Einlangen entscheidet das Los.
-(7) Die Verlautbarung der Wahlvorschläge muss spätestens eine Woche vor dem ersten möglichen Wahltag erfolgen, wobei der Tag der Verlautbarung in der Wahlkundmachung anzuführen ist. Die Wahlvorschläge müssen außerdem während dreier Tage vor dem ersten Wahltag an den in der Wahlkundmachung bezeichneten Stellen zur Einsichtnahme aufliegen.
+(7) Kommt für zwei gültige Wahlvorschläge die Vergabe ein und desselben Listenplatzes in Betracht, der sich aus der von der bei der Bundeskammer eingerichteten Hauptwahlkommission verbindlich festgelegten Reihung gemäß Abs. 6 ergibt, so ist bei der Entscheidung über die Zuweisung dieses Listenplatzes insbesondere auf das Naheverhältnis der hinter dem jeweiligen Wahlvorschlag stehenden Wählergruppe (wie finanzielle, organisatorische oder vereinsrechtliche Beziehungen) zur Bundesorganisation der im Wirtschaftsparlament der Bundeskammer vertretenen Wählergruppe abzustellen, deren zuletzt erreichte Mandatszahl ausschlaggebend für die Zuweisung des strittigen Listenplatzes an sie bei der Fassung des Reihungsbeschlusses war.
+(8) Die Verlautbarung der Wahlvorschläge muss spätestens eine Woche vor dem ersten möglichen Wahltag erfolgen, wobei der Tag der Verlautbarung in der Wahlkundmachung anzuführen ist. Die Wahlvorschläge müssen außerdem während dreier Tage vor dem ersten Wahltag an den in der Wahlkundmachung bezeichneten Stellen zur Einsichtnahme aufliegen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40135131","since":"2012-01-11","amended_by":"BGBl. I Nr. 3/2012"} -->
+<!-- {"label":"§ 90","id":"NOR40211800","since":"2018-12-29","amended_by":"BGBl. I Nr. 108/2018"} -->
 
 **Wahlkarten**
 § 90. (1) Wahlberechtigte haben, sofern die Wahl nicht auf elektronischem Weg erfolgt, Anspruch auf Ausstellung einer Wahlkarte für die Urwahlen. Mit der Wahlkarte ist die Berechtigung zur Stimmabgabe im Wege der Rückmittlung der verschlossenen Wahlkarte an die zuständige Hauptwahlkommission oder an die von dieser bezeichneten Stelle verbunden. Wahlberechtigte, deren Wahlkarte bei der Hauptwahlkommission oder bei der von dieser bestimmten Stelle nicht rechtzeitig eingelangt ist, können die Stimmabgabe bei der zuständigen Zweigwahlkommission vornehmen (§ 93 WKG).
 (2) Der Anspruch auf Ausstellung einer Wahlkarte ist bei der Hauptwahlkommission der für den Wahlberechtigten zuständigen Landeskammer oder der von dieser bestimmten Stelle innerhalb des von der Hauptwahlkommission in der Wahlkundmachung festgesetzten Zeitraumes schriftlich oder persönlich geltend zu machen.
 (3) Angeforderte Wahlkarten sind bei der Hauptwahlkommission oder der von dieser bestimmten Stelle vom Inhaber des Einzelunternehmens persönlich, bei juristischen Personen und sonstigen Rechtsträgern durch den stimmberechtigten Bevollmächtigten im Sinne des § 85 Abs. 2 WKG abzuholen oder diesen Personen auf Antrag postalisch zu übermitteln. Eine solche Übermittlung hat im Wege einer gesicherten Zusendung an die Zustelladresse des Antragstellers zu erfolgen. Das Risiko des verspäteten Einlangens bei einer verlangten postalischen Übermittlung von Wahlkarten trägt der Antragsteller.
-(4) Die Wahlkarte ist als verschließbarer Briefumschlag herzustellen und hat die in einer Anlage zur Wirtschaftskammer-Wahlordnung festzulegenden Aufdrucke zu tragen. Durch entsprechende technische Vorkehrungen ist sicherzustellen, dass die den Wahlberechtigten betreffenden persönlichen Daten, insbesondere dessen Unterschrift, vor Weiterleitung an die Hauptwahlkommission oder an die von dieser bestimmten Stelle durch eine verschließbare Lasche abgedeckt sind und dass es nach Verschließen der Wahlkarte möglich ist, die persönlichen Daten des Wählers sowie dessen eidesstattliche Erklärung bei der Hauptwahlkommission oder bei der von dieser bestimmten Stelle sichtbar zu machen, ohne dass dadurch die Wahlkarte bereits geöffnet wird. Auf der Wahlkarte können entsprechend ihrer technischen Beschaffenheit Aufdrucke mit Hinweisen zu ihrer Handhabung angebracht werden.
+(4) Die Wahlkarte ist als verschließbarer Briefumschlag herzustellen und hat die in einer Anlage zur Wirtschaftskammer-Wahlordnung festzulegenden Aufdrucke zu tragen. Das Anbringen eines Barcodes oder QR-Codes durch die Wahlbehörde ist zulässig. Auf der Wahlkarte können entsprechend ihrer technischen Beschaffenheit Aufdrucke mit Hinweisen zu ihrer Handhabung angebracht werden.
 (5) Die Hauptwahlkommission hat für die Stimmabgabe mittels einer Wahlkarte folgende Unterlagen in einem verschlossenen Kuvert bereitzustellen:
 - 1. Die Wahlkarte in Form eines Kuverts. Die Wahlkarte hat dem in einer Anlage zur Wirtschaftskammer-Wahlordnung festzulegenden Muster sinngemäß zu entsprechen und muss mit folgenden Angaben versehen sein:
   - a. Name und Adresse des wahlberechtigten Mitgliedes,
@@ -1137,12 +1142,12 @@ Die Inhalte der Bestimmungen des § 107 Abs. 2 und 3.
 (4) Im Falle der Durchführung der Wahl auf elektronischem Weg ist dem Wahlberechtigten die Abgabe der Stimme auf elektronischem Weg im Sinne des Abs. 3 zu ermöglichen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40025947","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 93","id":"NOR40211801","since":"2018-12-29","amended_by":"BGBl. I Nr. 108/2018"} -->
 
 **Stimmabgabe**
 § 93. (1) Zur Stimmabgabe sind nur die in den Wählerlisten eingetragenen Wahlberechtigten berechtigt.
 (2) Die Stimmabgabe hat mit dem auf Anordnung der Hauptwahlkommission hergestellten Stimmzettel zu erfolgen.
-(3) Das Wahlrecht ist durch den Wahlberechtigten persönlich oder den gemäß § 85 Abs. 2 Bevollmächtigten auszuüben. Blinde und gebrechliche Personen können sich von einer Begleitperson führen und diese für sich abstimmen lassen.
+(3) Das Wahlrecht ist durch den Wahlberechtigten oder den gemäß § 85 Abs. 2 Bevollmächtigten persönlich auszuüben. Körper- oder sinnesbehinderte Wähler dürfen sich von einer Person, die sie selbst auswählen können und gegenüber dem Wahlleiter bestätigen müssen, führen und sich bei der Wahlhandlung helfen lassen. Von diesen Fällen abgesehen, darf eine Wahlzelle jeweils nur von einer Person betreten werden. Jede Stimmabgabe mit Hilfe einer Begleitperson ist in der Niederschrift festzuhalten. Über die Zulässigkeit der Inanspruchnahme einer Begleitperson entscheidet im Zweifelsfall die Wahlbehörde.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40025948","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
@@ -1163,14 +1168,14 @@ Die Inhalte der Bestimmungen des § 107 Abs. 2 und 3.
 (6) Vorzugsstimmen sowie Ziffern, die einer Wählergruppe angefügt werden und ihr nicht zuzuordnen sind, gelten als nicht beigesetzt.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40025950","since":"2002-01-01","amended_by":"BGBl. I Nr. 153/2001"} -->
+<!-- {"label":"§ 96","id":"NOR40211802","since":"2018-12-29","amended_by":"BGBl. I Nr. 108/2018"} -->
 
 **Organisatorische Maßnahmen nach der Wahl und Stimmenzählung**
 § 96. (1) Wenn die für die Wahlhandlung festgesetzte Zeit abgelaufen ist und alle bis dahin im Wahllokal erschienenen Wähler abgestimmt haben, hat der Wahlleiter die Stimmabgabe für geschlossen zu erklären.
 (2) Die näheren Bestimmungen über die Übermittlung der Wahlunterlagen, die Übernahme dieser durch die Hauptwahlkommission, die Verteilung der Wahlkuverts an die Wahlkommissionen und die Entnahme der Stimmzettel hat die Wahlordnung zu treffen.
 (3) Die Stimmenzählung im gesamten Bundesgebiet darf erst dann eingeleitet werden, wenn die Stimmabgabe im Bereich aller Landeskammern beendet ist.
-(4) Bei der Verwendung von Einrichtungen der elektronischen Datenverarbeitung für die Stimmenzählung kann eine Entnahme der Stimmzettel aus den Wahlkuverts und die Erfassung in unveränderbaren Stimmzettel-Bilddateien auch durch eine von den Wahlkommissionen ermächtigte, in der betreffenden Wirtschaftskammer eingerichtete zentrale Stelle erfolgen.
-(5) Die Wahlkommission oder die dazu ermächtigte zentrale Stelle hat für jede Fachgruppe (Fachvertretung) festzustellen:
+(4) Bei der Verwendung von Einrichtungen der elektronischen Datenverarbeitung für die Stimmenzählung kann eine Entnahme der Stimmzettel aus den Wahlkuverts und die Erfassung in unveränderbaren Stimmzettel-Bilddateien auch durch eine von den Wahlkommissionen ermächtigte, in der betreffenden Wirtschaftskammer eingerichtete zentrale Stelle in Anwesenheit und unter Aufsicht der Hauptwahlkommission erfolgen.
+(5) Die Wahlkommission hat für jede Fachgruppe (Fachvertretung) festzustellen:
 - a) die Gesamtsumme der abgegebenen ungültigen und gültigen Stimmen,
 - b) die Summe der ungültigen Stimmen,
 - c) die Summe der gültigen Stimmen,
@@ -1743,7 +1748,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (3) Im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehende Verordnungen (Satzungen), die auf Grund des Handelskammergesetzes, BGBl. Nr. 182/1946, in der Fassung BGBl. Nr. 661/1994 erlassen wurden, bleiben aufrecht, soweit sie nicht im Widerspruch zu den Bestimmungen dieses Bundesgesetzes stehen.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40202736","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 150","id":"NOR40211803","since":"2018-12-29","amended_by":"BGBl. I Nr. 108/2018"} -->
 
 **Inkrafttreten**
 § 150. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1999 in Kraft.
@@ -1754,6 +1759,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (5a) § 74 Abs. 2 und 4 sowie § 78 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2014 treten mit 1. Juli 2016 in Kraft.
 (6) Verordnungen auf Grund dieses Bundesgesetzes können bereits mit dem seiner Kundmachung folgenden Tag erlassen werden; sie treten frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft.
 (7) § 72 Abs. 1 und 6 sowie § 74 Abs. 2 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 72 Abs. 3 tritt mit Ablauf des 24. Mai 2018 außer Kraft.
+(8) § 20 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2018, tritt mit 1. Juli 2019 in Kraft.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40078119","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
