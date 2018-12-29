@@ -382,6 +382,13 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 
 § 33c. Wer den Bestimmungen der §§ 33a Abs. 1, 5 und 6 und 33b Abs. 1 und 3 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2900 € zu bestrafen.
 
+## § 33d
+<!-- {"label":"§ 33d","id":"NOR40212417","since":"2018-12-29","amended_by":"BGBl. I Nr. 109/2018"} -->
+
+**4b. Verbot von Geoblocking**
+§ 33d. (1) Wer den Bestimmungen der Artikel 3 bis 5 der Verordnung (EU) 2018/302 über Maßnahmen gegen ungerechtfertigtes Geoblocking und andere Formen der Diskriminierung aufgrund der Staatsangehörigkeit, des Wohnsitzes oder des Ortes der Niederlassung des Kunden innerhalb des Binnenmarkts und zur Änderung der Verordnungen (EG) Nr. 2006/2004 und (EU) 2017/2394 sowie der Richtlinie 2009/22/EG, ABl. Nr. L 60 vom 02.03.2018 S. 1, zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2900 € zu bestrafen.
+(2) Auf Übertretungen des Abs. 1 durch Unternehmer im Sinne des Art. 2 des Anhangs der Empfehlung der Kommission 2003/361/EG betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen, ABl. Nr. L 124 vom 20.05.2003 S. 36, ist § 371c Abs. 1 und 2 GewO 1994, BGBl. I Nr. 194/1994, in der jeweils geltenden Fassung sinngemäß anzuwenden.
+
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40169935","since":"2015-04-23","amended_by":"BGBl. I Nr. 49/2015"} -->
 
@@ -451,7 +458,7 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (2) Der Erlassung einer Verordnung auf Grund des zweiten Abschnittes dieses Gesetzes hat die Anhörung der Körperschaften voranzugehen, denen gesetzlich die Vertretung der in Betracht kommenden Interessen obliegt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40187730","since":"2016-12-01","amended_by":"BGBl. I Nr. 99/2016"} -->
+<!-- {"label":"§ 44","id":"NOR40212405","since":"2018-12-29","amended_by":"BGBl. I Nr. 109/2018"} -->
 
 **Inkrafttreten**
 § 44. (1) Die §§ 2 Abs. 1 bis 6, 28a, 29 Abs. 2 und 43 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. April 2000 in Kraft.
@@ -464,14 +471,16 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (8) § 9a samt seiner Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2013 tritt mit dem der Kundmachung folgenden Tag außer Kraft. § 14 Abs. 1, § 18, § 21 Abs. 1 sowie Z 6 des Anhangs in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2013 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (9) § 30 samt Überschrift tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt, frühestens jedoch mit Ablauf des 30. Mai 2015 außer Kraft.
 (10) § 1a Abs. 4 und Z 32 des Anhanges in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2016 treten mit dem Ablauf eines Monats nach der Kundmachung in Kraft und sind auch auf Verträge anzuwenden, die vor diesem Zeitpunkt abgeschlossen wurden.
+(11) Die §§ 13, 25 Abs. 3 und 26a bis 26j in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2018 treten mit Ablauf eines Monats nach der Kundmachung in Kraft.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40091906","since":"2007-12-12","amended_by":"BGBl. I Nr. 79/2007"} -->
+<!-- {"label":"§ 45","id":"NOR40212406","since":"2018-12-29","amended_by":"BGBl. I Nr. 109/2018"} -->
 
 **Bezugnahme auf Gemeinschaftsrecht**
 § 45. Durch dieses Bundesgesetz werden folgende Richtlinien in österreichisches Recht umgesetzt:
 - 1. Richtlinie 2005/29/EG über unlautere Geschäftspraktiken, ABl. Nr. L 149 vom 11.06.2005 S. 22.
 - 2. Richtlinie 2006/114/EG vom 12. Dezember 2006 über irreführende und vergleichende Werbung (kodifizierte Fassung), ABl. Nr. L 376 vom 27.12.2006 S. 21.
+- 3. Richtlinie 2016/943/EU über den Schutz vertraulichen Know-hows und vertraulicher Geschäftsinformationen (Geschäftsgeheimnisse) vor rechtswidrigem Erwerb sowie rechtswidriger Nutzung und Offenlegung, ABl. Nr. L 157 vom 15.06.2016 S. 1.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161818","since":"1999-08-20"} -->
