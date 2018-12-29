@@ -27,13 +27,13 @@ language_status: "official"
 § 2. Zentrale Verbindungsstelle nach Art. 3 lit. d der Verordnung (EG) über die Zusammenarbeit im Verbraucherschutz ist die Bundesministerin für soziale Sicherheit, Generationen und Konsumentenschutz.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40170261","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40212438","since":"2018-12-29","amended_by":"BGBl. I Nr. 109/2018"} -->
 
 **Zuständige Behörden**
 § 3. (1) Zuständige Behörden nach Art. 3 lit. c der Verordnung (EG) über die Zusammenarbeit im Verbraucherschutz sind
 - 1. der Bundeskartellanwalt für die Vorschriften zur Umsetzung der im Anhang unter Z 1 angeführten Richtlinien,
 - 2. die in § 1 des Bundesgesetzes über die Agentur für Passagier- und Fahrgastrechte, BGBl. I Nr. 61/2015, eingerichtete Agentur für Passagier- und Fahrgastrechte für die im Anhang unter Z 2 angeführten Verordnungen und die zu deren Ausführung ergangenen Vorschriften,
-- 3. die Bundeswettbewerbsbehörde für die Vorschriften zur Umsetzung der im Anhang unter Z 3 angeführten Richtlinien,
+- 3. die Bundeswettbewerbsbehörde für die Vorschriften zur Umsetzung der im Anhang unter Z 3 angeführten Richtlinien sowie für die im Anhang unter Z 3 angeführte Verordnung und die zu deren Ausführung ergangenen Vorschriften,
 - 4. die Kommunikationsbehörde Austria („KommAustria“) für die Vorschriften zur Umsetzung der im Anhang unter Z 4 angeführten Richtlinie und
 - 5. das Bundesamt für Sicherheit im Gesundheitswesen für die Vorschriften zur Umsetzung der im Anhang unter Z 5 angeführten Richtlinie.
 - 6. Die in § 113 Abs. 2 des Telekommunikationsgesetzes 2003 – TKG 2003, BGBl. I Nr. 70/2003, genannten Fernmeldebüros für die Vorschrift zur Umsetzung der im Anhang unter Z 6 angeführten Richtlinie, wobei die Zuständigkeitsbestimmung des § 113 Abs. 3 TKG 2003 sinngemäß anzuwenden ist.
@@ -148,7 +148,7 @@ language_status: "official"
 § 15. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40192496","since":"2018-07-01","amended_by":"BGBl. I Nr. 50/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40212439","since":"2018-12-29","amended_by":"BGBl. I Nr. 109/2018"} -->
 
 **Anhang**
 Richtlinien und Verordnungen nach § 3:
@@ -172,7 +172,7 @@ Richtlinien und Verordnungen nach § 3:
 - a) Artikel 1, 2 Buchstabe c, 4, 5, 6, 7 und 8 der Richtlinie 2006/114/EG über irreführende und vergleichende Werbung, ABl. L 376 vom 27. Dezember 2006, S. 21;
 - b) Richtlinie 2008/48/EG über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG, ABl. L 133 vom 22. Mai 2008, S. 66, soweit diese Richtlinie auch gewerberechtliche Bestimmungen über die Vermittlung von Personalkrediten und Finanzierungen betrifft.
 - c) Richtlinie (EU) 2015/2302 über Pauschalreisen und verbundene Reiseleistungen, zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2011/83/EU sowie zur Aufhebung der Richtlinie 90/314/EWG, ABl. Nr. L 326 vom 11.12.2015 S. 1, soweit diese Richtlinie auch gewerberechtliche Informationspflichten und die Sicherung der Ansprüche von Reisenden betrifft;
-(Anm.: lit. d) aufgehoben durch BGBl. I Nr. 2/2012)
+- d) Verordnung (EU) 2018/302 über Maßnahmen gegen ungerechtfertigtes Geoblocking und andere Formen der Diskriminierung aufgrund der Staatsangehörigkeit, des Wohnsitzes oder des Ortes der Niederlassung des Kunden innerhalb des Binnenmarkts und zur Änderung der Verordnungen (EG) Nr. 2006/2004 und (EU) 2017/2394 sowie der Richtlinie 2009/22/EG, ABl. Nr. L 60 vom 02.03.2018 S. 1, nur, wenn der Kunde ein Verbraucher im Sinne des Artikels 2 Nummer 12 der Verordnung (EU) 2018/302 ist;
 - e) Richtlinie 98/6/EG über den Schutz der Verbraucher bei der Angabe der Preise der ihnen angebotenen Erzeugnisse, ABl. Nr. L 80 vom 18. März 1998, S. 27;
 - f) Richtlinie 2005/29/EG über unlautere Geschäftspraktiken im binnenmarktinternen Geschäftsverkehr zwischen Unternehmen und Verbrauchern und zur Änderung der Richtlinie 84/450/EWG des Rates, der Richtlinie 97/7/EG, 98/27/EG und 2002/65/EG des Europäischen Parlamentes und des Rates sowie der Verordnung Nr. (EG) 2006/2004 des Europäischen Parlamentes und des Rates (Richtlinie über unlautere Geschäftspraktiken), ABl. Nr. L 149 vom 11. Juni 2005, S. 22.
 **4.**
