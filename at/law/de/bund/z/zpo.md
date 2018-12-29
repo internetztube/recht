@@ -1220,11 +1220,11 @@ Wenn bei einer zur mündlichen Verhandlung anberaumten Tagsatzung keine der Part
 (3) Unmündigen kann der Zutritt als Zuhörer verweigert werden, sofern durch ihre Anwesenheit eine Gefährdung ihrer persönlichen Entwicklung zu besorgen wäre.
 
 ## § 172
-<!-- {"label":"§ 172","id":"NOR12020305","since":"1898-01-01"} -->
+<!-- {"label":"§ 172","id":"NOR40212437","since":"2018-12-29","amended_by":"BGBl. I Nr. 109/2018"} -->
 
 **§. 172.**
 (1) Die Öffentlichkeit ist auszuschließen, wenn durch sie die Sittlichkeit oder die öffentliche Ordnung gefährdet erscheint, oder wenn die begründete Besorgnis besteht, dass die Öffentlichkeit der Verhandlung zum Zwecke der Störung der Verhandlung oder der Erschwerung der Sachverhaltsfeststellung missbraucht werden würde.
-(2) Überdies kann das Gericht auf Antrag auch nur einer der Parteien die Öffentlichkeit ausschließen, wenn zum Zwecke der Entscheidung des Rechtsstreites Thatsachen des Familienlebens erörtert und bewiesen werden müssen.
+(2) Überdies kann das Gericht auf Antrag auch nur einer der Parteien die Öffentlichkeit ausschließen, wenn zum Zwecke der Entscheidung des Rechtsstreites Thatsachen des Familienlebens oder Geschäftsgeheimnisse erörtert und bewiesen werden müssen.
 (3) Der Ausschluss der Öffentlichkeit kann für die ganze Verhandlung oder für einzelne Theile derselben stattfinden; auf die Verkündung des Urtheiles darf er sich in keinem Falle erstrecken. Insoweit die Öffentlichkeit einer Verhandlung ausgeschlossen wird, ist die öffentliche Verlautbarung des Inhaltes der Verhandlung untersagt.
 
 ## § 173
