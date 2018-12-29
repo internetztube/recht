@@ -217,19 +217,19 @@ sie haben die im § 21 Abs. 1 bezeichneten Angaben zu enthalten. Das Eingetragen
 (4) Die Bestimmungen über Schlußnoten und Tagebücher sind auf den Versicherungsmakler nicht anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40058540","since":"2005-01-15","amended_by":"BGBl. I Nr. 131/2004"} -->
+<!-- {"label":"§ 27","id":"NOR40212703","since":"2018-12-29","amended_by":"BGBl. I Nr. 112/2018"} -->
 
 **Doppeltätigkeit mit überwiegender Interessenwahrung; Vermittlungspflicht**
 § 27. (1) Der Versicherungsmakler hat trotz Tätigkeit für beide Parteien des Versicherungsvertrags überwiegend die Interessen des Versicherungskunden zu wahren.
-(2) Der Versicherungsmakler hat gegenüber dem Versicherungskunden die Pflicht, die Informationen gemäß § 137f Abs. 7 bis 8 und § 137g der GewO 1994 unter Beachtung des § 137h der GewO 1994 zu erteilen und sich nach Kräften um die Geschäftsvermittlung zu bemühen.
+(2) Der Versicherungsmakler hat gegenüber dem Versicherungskunden die Pflicht, die in den Standesregeln zu dessen Schutz vorgesehene Information und Beratung samt Dokumentation zu erteilen und sich nach Kräften um die Geschäftsvermittlung zu bemühen.
 (3) Der Versicherungsmakler ist mangels abweichender Vereinbarung mit dem Versicherer nicht befugt, Erklärungen und Zahlungen des Versicherungskunden für den Versicherer rechtswirksam entgegenzunehmen. § 2 Abs. 2 bleibt unberührt. Er hat kein Aufrechnungs- oder Zurückbehaltungsrecht an Zahlungen, die er für den Versicherungskunden oder für den Versicherer entgegennimmt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40138362","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
+<!-- {"label":"§ 28","id":"NOR40212704","since":"2018-12-29","amended_by":"BGBl. I Nr. 112/2018"} -->
 
 **Wahrung der Interessen des Versicherungskunden**
 § 28. Die Interessenwahrung gemäß § 3 Abs. 1 und Abs. 3 und gemäß § 27 Abs. 1 umfaßt die Aufklärung und Beratung des Versicherungskunden über den zu vermittelnden Versicherungsschutz sowie insbesondere auch folgende Pflichten des Versicherungsmaklers:
-- 1. Erstellung einer angemessenen Risikoanalyse und eines angemessenen Deckungskonzeptes sowie Erfüllung der Dokumentationspflicht gemäß § 137g GewO 1994;
+- 1. Erstellung einer angemessenen Risikoanalyse und eines angemessenen Deckungskonzeptes sowie Erfüllung der in den Standesregeln zum Schutz des Versicherungskunden vorgesehenen Dokumentationspflicht;
 - 2. Beurteilung der Solvenz des Versicherers im Rahmen der zugänglichen fachlichen Informationen, soweit dies bei der Auswahl des Versicherers zur sorgfältigen Wahrung der Interessen des Versicherungskunden im Einzelfall notwendig ist;
 - 3. Vermittlung des nach den Umständen des Einzelfalls bestmöglichen Versicherungsschutzes, wobei sich die Interessenwahrung aus sachlich gerechtfertigten Gründen auf bestimmte örtliche Märkte oder bestimmte Versicherungsprodukte beschränken kann, sofern der Versicherungsmakler dies dem Versicherungskunden ausdrücklich bekanntgibt;
 - 4. Bekanntgabe der für den Versicherungskunden durchgeführten Rechtshandlungen sowie Aushändigung einer Durchschrift der Vertragserklärung des Versicherungskunden, sofern sie schriftlich erfolgte; Aushändigung des Versicherungsscheins (Polizze) sowie der dem Vertrag zugrundeliegenden Versicherungsbedingungen einschließlich der Bestimmungen über die Festsetzung der Prämie;
@@ -333,11 +333,12 @@ sie haben die im § 21 Abs. 1 bezeichneten Angaben zu enthalten. Das Eingetragen
 § 40. Von § 4 Abs. 2, § 6, § 7 und § 13 kann nicht zum Nachteil des Auftraggebers abgegangen werden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40195288","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 41","id":"NOR40212705","since":"2018-12-29","amended_by":"BGBl. I Nr. 112/2018"} -->
 
 § 41. (1) § 26 Abs. 2, § 27 Abs. 2, § 28 Z 1 und § 31a in der Fassung BGBl. I Nr. 131/2004 treten mit 15. Jänner 2005 in Kraft.
 (2) § 28 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2012 tritt mit 1. Juli 2012 in Kraft.
 (3) § 19 Abs. 2 tritt mit Ablauf des 2. Jänner 2018 außer Kraft.
+(4) § 27 Abs. 2 und § 28 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2018 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195286","since":"2017-07-27"} -->
