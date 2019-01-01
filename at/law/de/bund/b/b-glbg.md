@@ -752,7 +752,7 @@ behauptet,
 - 2. die mit ihrer oder seiner Funktion verbundenen Pflichten grob verletzt oder dauernd vernachlässigt hat.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40205700","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 40","id":"NOR40205703","since":"2019-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **III. Teil**
 **Sonderbestimmungen**
@@ -774,7 +774,7 @@ behauptet,
 - 12. soweit gemäß den §§ 17 bis 20b Ersatzansprüche an den Bund eingeräumt sind, diese vom Land zu tragen sind,
 - 13. an die Stelle der Bundeskanzlerin oder des Bundeskanzlers jene Behörde tritt, die durch die gemäß Art. 14 Abs. 4 lit. a und Art. 14a Abs. 3 B-VG erlassenen Landesgesetze zur Ausübung der Diensthoheit berufen ist,
 - 14. an die Stelle der Veröffentlichung des Einkommensberichts auf der Website des Bundesministeriums für öffentlichen Dienst und Sport die Veröffentlichung auf der Website jene Behörde tritt, die durch die gemäß Art. 14 Abs. 4 lit. a und Art. 14a Abs. 3 B-VG erlassenen Landesgesetze zur Ausübung der Diensthoheit berufen ist und
-- 15. an die Stelle der Übermittlung des Einkommensberichts an die Leiterin oder den Leiter der Zentralstelle die Übermittlung an das gemäß § 42 lit. b des Bundes-Personalvertretungsgesetzes-PVG, BGBl. Nr. 133/1967, zuständige Personalvertretungsorgan zu erfolgen hat.
+- 15. an die Stelle der Übermittlung des Einkommensberichts an die Leiterin oder den Leiter der Zentralstelle die Übermittlung an das gemäß § 42 Z 2 des Bundes-Personalvertretungsgesetzes-PVG, BGBl. Nr. 133/1967, zuständige Personalvertretungsorgan zu erfolgen hat.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40134214","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
