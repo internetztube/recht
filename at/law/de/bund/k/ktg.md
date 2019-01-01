@@ -294,19 +294,45 @@ für einen Berufsangehörigen zu verständigen.
 (4) Die Mitglieder des Kardiotechnikerbeirates üben ihre Funktion ehrenamtlich aus.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40161781","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 19","id":"NOR40203659","since":"2019-01-01","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Kardiotechnikerliste**
-§ 19. (1) Der Bundesminister für Arbeit, Gesundheit und Soziales hat eine Liste der zur Ausübung des Berufes des diplomierten Kardiotechnikers berechtigten Personen zu führen (Kardiotechnikerliste).
-(2) Angehörige des kardiotechnischen Dienstes haben sich vor Aufnahme der Ausübung des Berufes als Kardiotechniker beim Bundesminister für Arbeit, Gesundheit und Soziales zur Eintragung in die Liste anzumelden und die erforderlichen Nachweise gemäß § 9 Abs. 1 Z 1 bis 4 vorzulegen.
-(3) Der Nachweis der für die Erfüllung der Berufspflichten eines diplomierten Kardiotechnikers erforderlichen gesundheitlichen Eignung ist durch ein ärztliches Zeugnis zu erbringen. Der Nachweis der Vertrauenswürdigkeit ist durch Vorlage einer Strafregisterauskunft zu erbringen. Das ärztliche Zeugnis und die Strafregisterauskunft dürfen im Zeitpunkt der Anmeldung zur Eintragung nicht älter als drei Monate sein.
-(4) Wer die Voraussetzungen des § 9 Abs. 1 Z 1 bis 4 erfülllt (Anm.: richtig: erfüllt), ist vom Bundesminister für Arbeit, Gesundheit und Soziales nach Anhörung des Kardiotechnikerbeirates in die Liste der Kardiotechniker einzutragen. Personen, die sich gemäß Abs. 2 zur Eintragung in die Kardiotechnikerliste angemeldet haben und diese Voraussetzungen nicht erfüllen, ist die Eintragung durch den Bundesminister für Arbeit, Gesundheit und Soziales mit Bescheid zu versagen.
-(5) Die Ausübung des Berufes des diplomierten Kardiotechnikers darf erst nach Eintragung in die Kardiotechnikerliste aufgenommen werden.
-(6) Die Kardotechnikerliste ist hinsichtlich Namen, Berufsbezeichnung und sonstiger Titel öffentlich. Die Einsichtnahme in den öffentlichen Teil der Kardiotechnikerliste sowie die Anfertigung von Abschriften ist jedermann gestattet.
-(7) Der Bundesminister für Gesundheit hat den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft die zur Anwendung
+§ 19. (1) Der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat zur Wahrung des öffentlichen Interesses an einer geordneten Erfassung eine elektronische Liste der zur Ausübung des Berufes des diplomierten Kardiotechnikers berechtigten Personen zu führen (Kardiotechnikerliste), die folgende Daten zu enthalten hat:
+- 1. Eintragungsnummer,
+- 2. Vor- und Familiennamen, gegebenenfalls Geburtsname,
+- 3. gegebenenfalls akademischer Grad,
+- 4. Geburtsdatum und Geburtsort,
+- 5. Staatsangehörigkeit,
+- 6. Qualifikationsnachweis,
+- 7. Hauptwohnsitz bzw. gewöhnlicher Aufenthalt,
+- 8. Telefonnummer und Emailadresse,
+- 9. Dienstgeber einschließlich Adresse,
+- 10. Beginn der Berufsausübung,
+- 11. Beendigung der Berufsausübung.
+(2) Die in Abs. 1 Z 1 bis 3, 10 und 11 angeführten Daten sind öffentlich und in geeigneter Weise im Internet allgemein zugänglich kundzumachen. Jeder ist berechtigt, in den öffentlichen Teil der Kardiotechnikerliste Einsicht zu nehmen.
+(3) Die Daten gemäß Abs. 1 sind bis zum Ablauf von zehn Jahren nach der Streichung aus der Kardiotechnikerliste aufzubewahren.
+(4) Angehörige des kardiotechnischen Dienstes haben sich vor Aufnahme der Tätigkeit beim Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz zur Eintragung in die Kardiotechnikerliste anzumelden und die erforderlichen Nachweise gemäß § 9 Abs. 1 Z 1 bis 4 vorzulegen.
+(5) Der Nachweis der für die Erfüllung der Berufspflichten eines diplomierten Kardiotechnikers erforderlichen gesundheitlichen Eignung ist durch ein ärztliches Zeugnis zu erbringen. Der Nachweis der Vertrauenswürdigkeit ist durch Vorlage einer Strafregisterauskunft zu erbringen. Das ärztliche Zeugnis und die Strafregisterauskunft dürfen im Zeitpunkt der Anmeldung zur Eintragung nicht älter als drei Monate sein.
+(6) Sofern sich die für die Berufsausübung erforderlichen Kenntnisse der deutschen Sprache nicht aus den vorgelegten Personal- und Ausbildungsnachweisen oder dem Lebens- und Berufsweg ergeben, sind die Sprachkenntnisse, insbesondere durch Bestätigungen bzw. Zeugnisse über die Absolvierung von Sprachkursen nachzuweisen.
+(7) Wer die Voraussetzungen des § 9 Abs. 1 Z 1 bis 4 erfüllt, ist vom Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz nach Anhörung des Kardiotechnikerbeirates in die Kardiotechnikerliste einzutragen. Personen, die sich gemäß Abs. 4 zur Eintragung angemeldet haben und diese Voraussetzungen nicht erfüllen, ist die Eintragung durch den Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz mit Bescheid zu versagen.
+(8) Die Ausübung des Berufes des diplomierten Kardiotechnikers darf erst nach Eintragung in die Kardiotechnikerliste aufgenommen werden.
+(9) Der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft die zur Anwendung
 - 1. der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen sowie
 - 2. der Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung
 erforderlichen Auskünfte betreffend Kardiotechniker, die in Österreich in die Kardiotechnikerliste eingetragen sind oder waren, insbesondere über das Vorliegen von strafrechtlichen oder verwaltungsstrafrechtlichen Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die Berufsausübung als Kardiotechniker auswirken könnten, insbesondere im Wege des Binnenmarktinformationssystems (IMI) zu erteilen.
+
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40203663","since":"2019-01-01","amended_by":"BGBl. I Nr. 37/2018"} -->
+
+**Änderungsmeldungen**
+§ 19a. (1) Diplomierte Kardiotechniker, die in die Kardiotechnikerliste eingetragen sind, haben folgende schriftliche Meldungen samt den entsprechenden Nachweisen binnen eines Monats zu erstatten:
+- 1. Namensänderung,
+- 2. Änderung oder Erwerb von akademischen Graden,
+- 3. Änderung der Staatsangehörigkeit,
+- 4. Änderung des Hauptwohnsitzes oder des gewöhnlichen Aufenthalts,
+- 5. Dienstgeberwechsel,
+- 6. Beendigung der Berufsausübung.
+(2) Der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat die erforderlichen Änderungen und Ergänzungen in der Kardiotechnikerliste vorzunehmen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12142428","since":"1999-01-01"} -->
@@ -476,7 +502,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (2) Der Versuch ist strafbar.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12142443","since":"1999-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR40203660","since":"2019-01-01","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Übergangs- und Schlußbestimmungen**
 § 35. (1) Eine vor dem Inkrafttreten dieses Bundesgesetzes im Inland zurückgelegte Ausbildung für die Tätigkeit im kardiotechnischen Dienst beziehungsweise Tätigkeit als Kardiotechniker ist anzuerkennen, sofern diese zumindest 18 Monate beträgt.
@@ -486,6 +512,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 - 1. die Voraussetzungen gemäß Abs. 1 nicht erfüllen oder
 - 2. einen Antrag gemäß Abs. 2 nicht bis zum Ablauf des 31. März 1999 einbringen,
 haben binnen sechs Monaten ab Inkrafttreten dieses Bundesgesetzes eine kommissionelle Diplomprüfung gemäß § 29 Abs. 5 vor dem Kardiotechnikerbeirat abzulegen. Die Berufsberechtigung wird erst durch Eintragung in die Kardiotechnikerliste erlangt. Bei Vorliegen rechtfertigender Gründe kann die Frist zur Ablegung der kommissionellen Diplomprüfung durch den Bundesminister für Arbeit, Gesundheit und Soziales erstreckt werden.
+(5) Die Daten von Berufsangehörigen, die am 31. Dezember 2018 in die Kardiotechnikerliste gemäß § 19 in der Fassung vor der Novelle BGBl. I Nr. 37/2018 eingetragen sind, werden mit 1. Jänner 2019 in die Kardiotechnikerliste gemäß § 19 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, übernommen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40204899","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
