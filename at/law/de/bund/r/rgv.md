@@ -33,7 +33,7 @@ erwächst.
 (5) Auszahlungsbeträge oder ihre einzelnen Bestandteile sind nötigenfalls auf ganze Cent kaufmännisch zu runden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40205874","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40211748","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 § 2. (1) Eine Dienstreise im Sinne dieser Verordnung liegt vor, wenn sich ein Beamter zur Ausführung eines ihm erteilten Dienstauftrages oder auf Grund einer Dienstinstruktion an einen außerhalb des Dienstortes (außerhalb des Ortes der Dienstzuteilung) gelegenen Ort begibt und die Wegstrecke von der Dienststelle zu diesem Ort mehr als 2 Kilometer beträgt. Als Dienstreise gilt auch
 - a) die Reise zur Ablegung dienstrechtlich vorgesehener Fachprüfungen,
@@ -45,7 +45,7 @@ erwächst.
 (5) Dienstort im Sinne dieser Verordnung ist die Ortsgemeinde, in der die Dienststelle liegt, der der Beamte dauernd zur Dienstleistung zugewiesen ist. Bei Ortsgemeinden mit besonders großer räumlicher Ausdehnung kann die Bundesministerin oder der Bundesminister für öffentlichen Dienst und Sport festsetzen, daß als Dienstort nur bestimmte Ortsteile der Ortsgemeinde gelten.
 (6) Haushaltsmitglieder im Sinne dieses Bundesgesetzes sind
 - 1. der Ehegatte der Beamtin oder die Ehegattin des Beamten,
-- 2. Kinder, Wahl-, Pflege- und Stiefkinder der Beamtin oder des Beamten, für die Familienbeihilfe nach dem Familienlastenausgleichsgesetz, BGBl. Nr. 376/1967, oder eine gleichartige ausländische Beihilfe bezogen wird,
+- 2. Kinder, Wahl-, Pflege- und Stiefkinder der Beamtin oder des Beamten, für die ein Kinderzuschuss nach § 4 GehG bezogen wird,
 - 3. die eingetragene Partnerin der Beamtin oder der eingetragene Partner des Beamten nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009,
 wenn sie dem Haushalt der Beamtin oder des Beamten angehören.
 
