@@ -433,11 +433,11 @@ bereits in Bildungsteilzeit befinden und Bildungsteilzeitgeld beziehen, besteht 
 (6) Zeiträume, in denen Wiedereingliederungsgeld bezogen wurde, sind hinsichtlich der Beurteilung der Voraussetzungen des Abs. 1 Z 3 so zu behandeln, als ob keine Herabsetzung der Arbeitszeit und keine Verminderung des Entgelts vorgelegen wären.
 
 ## Art. 2 § 27
-<!-- {"label":"Art. 2 § 27","id":"NOR40190608","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
+<!-- {"label":"Art. 2 § 27","id":"NOR40201798","since":"2019-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Altersteilzeitgeld**
 § 27. (1) Ein Arbeitgeber, der ältere ArbeitnehmerInnen beschäftigt, die ihre Arbeitszeit verringern, und diesen einen Lohnausgleich gewährt, hat Anspruch auf Altersteilzeitgeld.
-(2) Altersteilzeitgeld gebührt für längstens fünf Jahre für Personen, die nach spätestens sieben Jahren das Regelpensionsalter vollenden und die
+(2) Altersteilzeitgeld gebührt für längstens fünf Jahre für Personen, die das Regelpensionsalter vor Ablauf des Jahres 2018 nach spätestens sieben Jahren, ab 2019 nach spätestens sechs Jahren und ab 2020 nach spätestens fünf Jahren vollenden sowie
 - 1. in den letzten 25 Jahren vor der Geltendmachung des Anspruches (Rahmenfrist) 780 Wochen arbeitslosenversicherungspflichtig beschäftigt waren, wobei auf die Anwartschaft anzurechnende Zeiten gemäß § 14 Abs. 4 und 5 berücksichtigt und die Rahmenfrist um arbeitslosenversicherungsfreie Zeiten der Betreuung von Kindern bis zur Vollendung des 15. Lebensjahres erstreckt werden,
 - 2. auf Grund einer vertraglichen Vereinbarung ihre Normalarbeitszeit, die im letzten Jahr der gesetzlichen oder kollektivvertraglich geregelten Normalarbeitszeit entsprochen oder diese höchstens um 40 vH unterschritten hat, auf 40 bis 60 vH verringert haben,
 - 3. auf Grund eines Kollektivvertrages, einer Betriebsvereinbarung oder einer vertraglichen Vereinbarung
