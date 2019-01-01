@@ -13,7 +13,7 @@ language_status: "official"
 # Einlagensicherungs- und Anlegerentschädigungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40174629","since":"2018-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40174296","since":"2019-01-01"} -->
 
 **1. Teil**
 **Allgemeine Bestimmungen**
@@ -30,7 +30,10 @@ language_status: "official"
 - 4. Wertpapierfirmen gemäß § 48 Abs. 3 und
 - 5. Fachverbände.
 Gesellschafter der Haftungsgesellschaft haben neben der Wirtschaftskammer Österreich jedenfalls jene Fachverbände zu sein, deren Mitglieder der einheitlichen Sicherungseinrichtung überwiegend angehören. Die Satzung der Haftungsgesellschaft kann weitere Regelungen über die Ausübung von Gesellschafterrechten vorsehen, soweit dies einer ausgewogenen Vertretung der Mitgliedsinstitute der einheitlichen Sicherungseinrichtung dient.
-(Anm.: Abs. 3 tritt mit 1.1.2019 in Kraft)
+(3) Die einheitliche Sicherungseinrichtung gemäß Abs. 2 hat aufzunehmen:
+- 1. Kreditinstitute, die gemäß § 8 Abs. 1 oder gemäß § 45 Abs. 1 der einheitlichen Sicherungseinrichtung angehören müssen,
+- 2. Kreditinstitute gemäß § 48 Abs. 2 und
+- 3. Wertpapierfirmen gemäß § 48 Abs. 3.
 (4) Alle Sicherungseinrichtungen haben im Rahmen eines Frühwarnsystems zusammenzuarbeiten und die hierfür erforderlichen Informationen untereinander auszutauschen. Die Sicherungseinrichtungen haben Informationen, die sie für die Wahrnehmung ihrer Aufgaben im Rahmen des Frühwarnsystems benötigen, von ihren Mitgliedsinstituten nach Maßgabe des § 93 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, einzuholen.
 
 ## § 2
@@ -392,7 +395,7 @@ haben abweichend von § 24 alle Sicherungseinrichtungen unverzüglich der Sicher
 (2) Abs. 1 ist nicht anzuwenden, wenn die zuständige Sicherungseinrichtung beschließt, das Mitgliedsinstitut von der Anwendung der zehnjährigen Frist des Abs. 1 zu entbinden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40174630","since":"2015-08-15"} -->
+<!-- {"label":"§ 28","id":"NOR40174323","since":"2019-01-01"} -->
 
 **3. Abschnitt**
 **Verwendung von Finanzmitteln**
@@ -403,7 +406,7 @@ haben abweichend von § 24 alle Sicherungseinrichtungen unverzüglich der Sicher
 - 3. die Aufwendungen für Finanzmittel,
 - 4. die Bedienung von Verpflichtungen aus Kreditoperationen gemäß § 25,
 - 5. die Vergabe von Krediten nach Maßgabe des § 29 und
-(Anm.: Z 6 tritt mit 1.1.2019 in Kraft)
+- 6. Stützungsmaßnahmen innerhalb eines institutsbezogenen Sicherungssystems gemäß § 30.
 (2) Die Sicherungseinrichtung hat von ihren Mitgliedsinstituten eingehobene Sonderbeiträge, die nicht für einen der in Abs. 1 genannten Zwecke verwendet wurden, nach Abschluss des Entschädigungsverfahrens zurück zu erstatten.
 
 ## § 29
@@ -472,7 +475,7 @@ Die FMA hat hiezu ein Gutachten der Oesterreichischen Nationalbank einzuholen. V
 (2) Meldungen von Sicherungseinrichtungen gemäß Abs. 1 sind in standardisierter Form mittels elektronischer Übermittlung oder elektronischer Datenträger zu erstatten. Die Übermittlung muss bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt zu gebenden technischen Anforderungen entsprechen. Die FMA hat durch Verordnung Umfang und Form sowie den Inhalt und die Gliederung für Meldungen von Sicherungseinrichtungen gemäß Abs. 1 festzusetzen. Die FMA kann dabei vorsehen, dass die Meldungen gemäß Abs. 1 ausschließlich an die Oesterreichische Nationalbank zu übermitteln sind, soweit die FMA dadurch in der Wahrnehmung ihrer Aufgaben nach diesem oder anderen Bundesgesetzen nicht beeinträchtigt wird.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40174631","since":"2015-08-15"} -->
+<!-- {"label":"§ 34","id":"NOR40174329","since":"2019-01-01"} -->
 
 **Anzeigen**
 § 34. Sicherungseinrichtungen haben der FMA unverzüglich schriftlich anzuzeigen:
@@ -486,7 +489,9 @@ Die FMA hat hiezu ein Gutachten der Oesterreichischen Nationalbank einzuholen. V
 - 8. den geplanten Zusammenschluss von Sicherungseinrichtungen;
 - 9. den Wechsel eines Mitgliedsinstituts in eine andere Sicherungseinrichtung und die Höhe des dabei zu übertragenden Anteils am Fondsvermögen;
 - 10. den Abschluss von Kooperationsvereinbarungen mit einem Einlagensicherungssystem;
-(Anm.: Z 11 tritt mit 1.1.2019 in Kraft)
+- 11. bei institutsbezogenen Sicherungssystemen, die als Einlagensicherungs- und Anlegerentschädigungssystem anerkannt wurden:
+  - a) Änderungen ihrer Satzung oder Änderungen der Satzung oder sonstiger vertraglicher Vereinbarungen betreffend das institutsbezogene Sicherungssystem, die sich auf die Tätigkeit des institutsbezogenen Sicherungssystems als Einlagensicherungs- und Anlegerentschädigungssystem auswirken könnten;
+  - b) die Absicht des institutsbezogenen Sicherungssystems, eine Entscheidung über die Aufgabe der Anerkennung als Einlagensicherungs- und Anlegerentschädigungssystem oder die Auflösung des institutsbezogenen Sicherungssystems herbeizuführen;
 - 12. jede Änderung in der Person der Geschäftsleiter unter Angabe der Erfüllung der Voraussetzungen nach § 2 Abs. 7;
 - 13. jede Änderung in der Person eines Aufsichtsratsmitgliedes.
 
