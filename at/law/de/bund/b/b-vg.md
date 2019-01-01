@@ -92,7 +92,7 @@ Artikel 9a. (1) Österreich bekennt sich zur umfassenden Landesverteidigung. Ihr
 (4) Wer die Erfüllung der Wehrpflicht aus Gewissensgründen verweigert und hievon befreit wird, hat die Pflicht, einen Ersatzdienst (Zivildienst) zu leisten.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR40185385","since":"2016-08-01","amended_by":"BGBl. I Nr. 62/2016"} -->
+<!-- {"label":"Art. 10","id":"NOR40197290","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
 - 1. Bundesverfassung, insbesondere Wahlen zum Nationalrat, und Volksbegehren, Volksabstimmungen und Volksbefragungen auf Grund der Bundesverfassung; Verfassungsgerichtsbarkeit; Verwaltungsgerichtsbarkeit mit Ausnahme der Organisation der Verwaltungsgerichte der Länder;
@@ -108,7 +108,8 @@ Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgende
 - 10. Bergwesen; Forstwesen einschließlich des Triftwesens; Wasserrecht; Regulierung und Instandhaltung der Gewässer zum Zweck der unschädlichen Ableitung der Hochfluten oder zum Zweck der Schifffahrt und Flößerei; Wildbachverbauung; Bau und Instandhaltung von Wasserstraßen; Normalisierung und Typisierung elektrischer Anlagen und Einrichtungen, Sicherheitsmaßnahmen auf diesem Gebiet; Starkstromwegerecht, soweit sich die Leitungsanlage auf zwei oder mehrere Länder erstreckt; Dampfkessel- und Kraftmaschinenwesen; Vermessungswesen;
 - 11. Arbeitsrecht, soweit es nicht unter Art. 12 fällt; Sozial- und Vertragsversicherungswesen; Pflegegeldwesen; Sozialentschädigungsrecht; Ausbildungspflicht für Jugendliche; Kammern für Arbeiter und Angestellte, mit Ausnahme solcher auf land- und forstwirtschaftlichem Gebiet;
 - 12. Gesundheitswesen mit Ausnahme des Leichen- und Bestattungswesens sowie des Gemeindesanitätsdienstes und Rettungswesens, hinsichtlich der Heil- und Pflegeanstalten, des Kurortewesens und der natürlichen Heilvorkommen jedoch nur die sanitäre Aufsicht; Maßnahmen zur Abwehr von gefährlichen Belastungen der Umwelt, die durch Überschreitung von Immissionsgrenzwerten entstehen; Luftreinhaltung, unbeschadet der Zuständigkeit der Länder für Heizungsanlagen; Abfallwirtschaft hinsichtlich gefährlicher Abfälle, hinsichtlich anderer Abfälle nur soweit ein Bedürfnis nach Erlassung einheitlicher Vorschriften vorhanden ist; Veterinärwesen; Ernährungswesen einschließlich der Nahrungsmittelkontrolle; Regelung des geschäftlichen Verkehrs mit Saat- und Pflanzgut, Futter-, Dünge- und Pflanzenschutzmitteln sowie mit Pflanzenschutzgeräten, einschließlich der Zulassung und bei Saat- und Pflanzgut auch der Anerkennung;
-- 13. wissenschaftlicher und fachtechnischer Archiv- und Bibliotheksdienst; Angelegenheiten der künstlerischen und wissenschaftlichen Sammlungen und Einrichtungen des Bundes; Angelegenheiten der Bundestheater mit Ausnahme der Bauangelegenheiten; Denkmalschutz; Angelegenheiten des Kultus; Volkszählungswesen sowie unter Wahrung der Rechte der Länder, im eigenen Land jegliche Statistik zu betreiben sonstige Statistik, soweit sie nicht nur den Interessen eines einzelnen Landes dient; Stiftungs- und Fondswesen, soweit es sich um Stiftungen und Fonds handelt, die nach ihren Zwecken über den Interessenbereich eines Landes hinausgehen und nicht schon bisher von den Ländern autonom verwaltet wurden;
+- 12a. Universitäts- und Hochschulwesen sowie das Erziehungswesen betreffend Studentenheime in diesen Angelegenheiten;
+- 13. wissenschaftlicher und fachtechnischer Archiv- und Bibliotheksdienst; Angelegenheiten der künstlerischen und wissenschaftlichen Sammlungen und Einrichtungen des Bundes; Angelegenheiten der Bundestheater mit Ausnahme der Bauangelegenheiten; Denkmalschutz; Angelegenheiten des Kultus; Volkszählungswesen sowie – unter Wahrung der Rechte der Länder, im eigenen Land jegliche Statistik zu betreiben – sonstige Statistik, soweit sie nicht nur den Interessen eines einzelnen Landes dient; Stiftungs- und Fondswesen, soweit es sich um Stiftungen und Fonds handelt, die nach ihren Zwecken über den Interessenbereich eines Landes hinausgehen und nicht schon bisher von den Ländern autonom verwaltet wurden;
 - 14. Organisation und Führung der Bundespolizei; Regelung der Errichtung und der Organisierung sonstiger Wachkörper mit Ausnahme der Gemeindewachkörper; Regelung der Bewaffnung der Wachkörper und des Rechtes zum Waffengebrauch;
 - 15. militärische Angelegenheiten; Angelegenheiten des Zivildienstes; Kriegsschadenangelegenheiten; Fürsorge für Kriegsgräber; aus Anlass eines Krieges oder im Gefolge eines solchen zur Sicherung der einheitlichen Führung der Wirtschaft notwendig erscheinende Maßnahmen, insbesondere auch hinsichtlich der Versorgung der Bevölkerung mit Bedarfsgegenständen;
 - 16. Einrichtung der Bundesbehörden und sonstigen Bundesämter; Dienstrecht und Personalvertretungsrecht der Bundesbediensteten;
@@ -161,17 +162,16 @@ Artikel 13. (1) Die Zuständigkeiten des Bundes und der Länder auf dem Gebiet d
 (3) Bund, Länder und Gemeinden haben bei der Haushaltsführung die tatsächliche Gleichstellung von Frauen und Männern anzustreben.
 
 ## Art. 14
-<!-- {"label":"Art. 14","id":"NOR40154561","since":"2014-08-01","amended_by":"BGBl. I Nr. 164/2013"} -->
+<!-- {"label":"Art. 14","id":"NOR40197291","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-Artikel 14. (1) Bundessache ist die Gesetzgebung und die Vollziehung auf dem Gebiet des Schulwesens sowie auf dem Gebiet des Erziehungswesens in den Angelegenheiten der Schüler- und Studentenheime, soweit in den folgenden Absätzen nicht anderes bestimmt ist. Zum Schul- und Erziehungswesen im Sinne dieses Artikels zählen nicht die im Art. 14a geregelten Angelegenheiten.
+Artikel 14. (1) Bundessache ist die Gesetzgebung und die Vollziehung auf dem Gebiet des Schulwesens sowie auf dem Gebiet des Erziehungswesens in den Angelegenheiten der Schülerheime, soweit in den folgenden Absätzen nicht anderes bestimmt ist. Zum Schul- und Erziehungswesen im Sinne dieses Artikels zählen nicht die im Art. 14a geregelten Angelegenheiten.
 (2) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in den Angelegenheiten des Dienstrechtes und des Personalvertretungsrechtes der Lehrer für öffentliche Pflichtschulen, soweit im Abs. 4 lit. a nicht anderes bestimmt ist. In diesen Bundesgesetzen kann die Landesgesetzgebung ermächtigt werden, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen; hiebei finden die Bestimmungen des Art. 15 Abs. 6 sinngemäß Anwendung. Durchführungsverordnungen zu diesen Bundesgesetzen sind, soweit darin nicht anderes bestimmt ist, vom Bund zu erlassen.
 (3) Bundessache ist die Gesetzgebung über die Grundsätze, Landessache die Erlassung von Ausführungsgesetzen und die Vollziehung in folgenden Angelegenheiten:
-- a) Zusammensetzung und Gliederung der Kollegien, die im Rahmen der Schulbehörden des Bundes zu bilden sind, einschließlich der Bestellung der Mitglieder dieser Kollegien und ihrer Entschädigung;
-- b) äußere Organisation (Aufbau, Organisationsformen, Errichtung, Erhaltung, Auflassung, Sprengel, Klassenschülerzahlen und Unterrichtszeit) der öffentlichen Pflichtschulen;
-- c) äußere Organisation der öffentlichen Schülerheime, die ausschließlich oder vorwiegend für Schüler von Pflichtschulen bestimmt sind;
-- d) fachliche Anstellungserfordernisse für die von den Ländern, Gemeinden oder von Gemeindeverbänden anzustellenden Kindergärtnerinnen und Erzieher an Horten und an Schülerheimen, die ausschließlich oder vorwiegend für Schüler von Pflichtschulen bestimmt sind.
+- a) äußere Organisation (Aufbau, Organisationsformen, Errichtung, Erhaltung, Auflassung, Sprengel, Klassenschülerzahlen und Unterrichtszeit) der öffentlichen Pflichtschulen;
+- b) äußere Organisation der öffentlichen Schülerheime, die ausschließlich oder vorwiegend für Schüler von Pflichtschulen bestimmt sind;
+- c) fachliche Anstellungserfordernisse für die von den Ländern, Gemeinden oder von Gemeindeverbänden anzustellenden Kindergärtnerinnen und Erzieher an Horten und an Schülerheimen, die ausschließlich oder vorwiegend für Schüler von Pflichtschulen bestimmt sind.
 (4) Landessache ist die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
-- a) Behördenzuständigkeit zur Ausübung der Diensthoheit über die Lehrer für öffentliche Pflichtschulen auf Grund der gemäß Abs. 2 ergehenden Gesetze; in den Landesgesetzen ist hiebei zu bestimmen, dass die Schulbehörden des Bundes bei Ernennungen, sonstigen Besetzungen von Dienstposten und bei Auszeichnungen sowie im Qualifikations- und Disziplinarverfahren mitzuwirken haben. Die Mitwirkung hat bei Ernennungen, sonstigen Besetzungen von Dienstposten und bei Auszeichnungen jedenfalls ein Vorschlagsrecht der Schulbehörde erster Instanz des Bundes zu umfassen; in den Landesgesetzen kann vorgesehen werden, dass die Diensthoheit über die Lehrer für öffentliche Pflichtschulen von der jeweiligen Schulbehörde des Bundes ausgeübt wird, die dabei an die Weisungen der Landesregierung gebunden ist;
+- a) Behördenzuständigkeit zur Ausübung der Diensthoheit über die Lehrer für öffentliche Pflichtschulen auf Grund der gemäß Abs. 2 ergehenden Gesetze;
 - b) Kindergartenwesen und Hortwesen.
 (5) Abweichend von den Bestimmungen der Abs. 2 bis 4 ist Bundessache die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
 - a) Öffentliche Praxisschulen, Übungskindergärten, Übungshorte und Übungsschülerheime, die einer öffentlichen Schule zum Zweck lehrplanmäßig vorgesehener Übungen eingegliedert sind;
@@ -188,9 +188,9 @@ Artikel 14. (1) Bundessache ist die Gesetzgebung und die Vollziehung auf dem Geb
 (Anm.: Abs. 11 aufgehoben durch Art. I Z 2 BVG, BGBl. Nr. 316/1975.)
 
 ## Art. 14a
-<!-- {"label":"Art. 14a","id":"NOR40152499","since":"2013-08-01","amended_by":"BGBl. I Nr. 114/2013"} -->
+<!-- {"label":"Art. 14a","id":"NOR40197292","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-Artikel 14a. (1) Auf dem Gebiet des land- und forstwirtschaftlichen Schulwesens sowie auf dem Gebiet des land- und forstwirtschaftlichen Erziehungswesens in den Angelegenheiten der Schülerheime, ferner in den Angelegenheiten des Dienstrechtes und des Personalvertretungsrechtes der Lehrer und Erzieher an den unter diesen Artikel fallenden Schulen und Schülerheimen sind Gesetzgebung und Vollziehung Landessache, soweit in den folgenden Absätzen nicht anderes bestimmt ist. Angelegenheiten des Universitäts- und Hochschulwesens gehören nicht zum land- und forstwirtschaftlichen Schulwesen.
+Artikel 14a. (1) Auf dem Gebiet des land- und forstwirtschaftlichen Schulwesens sowie auf dem Gebiet des land- und forstwirtschaftlichen Erziehungswesens in den Angelegenheiten der Schülerheime, ferner in den Angelegenheiten des Dienstrechtes und des Personalvertretungsrechtes der Lehrer und Erzieher an den unter diesen Artikel fallenden Schulen und Schülerheimen sind Gesetzgebung und Vollziehung Landessache, soweit in den folgenden Absätzen nicht anderes bestimmt ist.
 (2) Bundessache ist die Gesetzgebung und Vollziehung in folgenden Angelegenheiten:
 - a) höhere land- und forstwirtschaftliche Lehranstalten sowie Anstalten für die Ausbildung und Fortbildung der Lehrer an land- und forstwirtschaftlichen Schulen;
 - b) Fachschulen für die Ausbildung von Forstpersonal;
@@ -316,9 +316,9 @@ von der Bindung an Weisungen der ihnen vorgesetzten Organe freigestellt werden. 
 (4) Alle mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betrauten Organe sowie die Organe anderer Körperschaften des öffentlichen Rechts haben über Angelegenheiten ihres Wirkungsbereiches Auskünfte zu erteilen, soweit eine gesetzliche Verschwiegenheitspflicht dem nicht entgegensteht; berufliche Vertretungen sind nur gegenüber den ihnen jeweils Zugehörigen auskunftspflichtig und dies insoweit, als dadurch die ordnungsgemäße Erfüllung ihrer gesetzlichen Aufgaben nicht verhindert wird. Die näheren Regelungen sind hinsichtlich der Organe des Bundes sowie der durch die Bundesgesetzgebung zu regelnden Selbstverwaltung in Gesetzgebung und Vollziehung Bundessache, hinsichtlich der Organe der Länder und Gemeinden sowie der durch die Landesgesetzgebung zu regelnden Selbstverwaltung in der Grundsatzgesetzgebung Bundessache, in der Ausführungsgesetzgebung und in der Vollziehung Landessache.
 
 ## Art. 21
-<!-- {"label":"Art. 21","id":"NOR40139662","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 21","id":"NOR40197293","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-Artikel 21. (1) Den Ländern obliegt die Gesetzgebung und Vollziehung in den Angelegenheiten des Dienstrechtes einschließlich des Dienstvertragsrechtes und des Personalvertretungsrechtes der Bediensteten der Länder, der Gemeinden und der Gemeindeverbände, soweit für alle diese Angelegenheiten in Abs. 2, in Art. 14 Abs. 2, Abs. 3 lit. d und Abs. 5 lit. c und in Art. 14a Abs. 2 lit. e und Abs. 3 lit. b nicht anderes bestimmt ist. Über Streitigkeiten aus vertraglichen Dienstverhältnissen entscheiden die ordentlichen Gerichte.
+Artikel 21. (1) Den Ländern obliegt die Gesetzgebung und Vollziehung in den Angelegenheiten des Dienstrechtes einschließlich des Dienstvertragsrechtes und des Personalvertretungsrechtes der Bediensteten der Länder, der Gemeinden und der Gemeindeverbände, soweit für alle diese Angelegenheiten in Abs. 2, in Art. 14 Abs. 2, Abs. 3 lit. c und Abs. 5 lit. c und in Art. 14a Abs. 2 lit. e und Abs. 3 lit. b nicht anderes bestimmt ist. Über Streitigkeiten aus vertraglichen Dienstverhältnissen entscheiden die ordentlichen Gerichte.
 (2) Den Ländern obliegt die Gesetzgebung und Vollziehung in den Angelegenheiten des Arbeitnehmerschutzes der Bediensteten (Abs. 1) und der Personalvertretung der Bediensteten der Länder, soweit die Bediensteten nicht in Betrieben tätig sind. Soweit nach dem ersten Satz nicht die Zuständigkeit der Länder gegeben ist, fallen die genannten Angelegenheiten in die Zuständigkeit des Bundes.
 (3) Soweit in diesem Gesetz nicht anderes bestimmt ist, wird die Diensthoheit gegenüber den Bediensteten des Bundes von den obersten Organen des Bundes ausgeübt. Die Diensthoheit gegenüber den Bediensteten der Länder wird von den obersten Organen der Länder ausgeübt; soweit dieses Gesetz entsprechende Ausnahmen hinsichtlich der Bediensteten des Bundes vorsieht, kann durch Landesverfassungsgesetz bestimmt werden, dass die Diensthoheit gegenüber den Bediensteten des Landes von gleichartigen Organen ausgeübt wird.
 (4) Die Möglichkeit des Wechsels zwischen dem Dienst beim Bund, bei den Ländern, bei den Gemeinden und bei den Gemeindeverbänden bleibt den öffentlich Bediensteten jederzeit gewahrt. Gesetzliche Bestimmungen, wonach die Anrechnung von Dienstzeiten davon abhängig unterschiedlich erfolgt, ob sie beim Bund, bei einem Land, bei einer Gemeinde oder bei einem Gemeindeverband zurückgelegt worden sind, sind unzulässig. Um eine gleichwertige Entwicklung des Dienstrechtes, des Personalvertretungsrechtes und des Arbeitnehmerschutzes bei Bund, Ländern und Gemeinden zu ermöglichen, haben Bund und Länder einander über Vorhaben in diesen Angelegenheiten zu informieren.
@@ -1061,35 +1061,10 @@ Artikel 80. (1) Den Oberbefehl über das Bundesheer führt der Bundespräsident.
 
 Artikel 81. Durch Bundesgesetz wird geregelt, inwieweit die Länder bei der Ergänzung, Verpflegung und Unterbringung des Heeres und der Beistellung seiner sonstigen Erfordernisse mitwirken.
 
-## Art. 81a
-<!-- {"label":"Art. 81a","id":"NOR40154563","since":"2014-08-01"} -->
-
-**5. Schulbehörden des Bundes**
-Artikel 81a. (1) Die Verwaltung des Bundes auf dem Gebiet des Schulwesens und auf dem Gebiet des Erziehungswesens in den Angelegenheiten der Schülerheime ist vom zuständigen Bundesminister und – soweit es sich nicht um das Universitäts- und Hochschulwesen, um das land- und forstwirtschaftliche Schulwesen einschließlich des land- und forstwirtschaftlichen Erziehungswesens in den Angelegenheiten der Schülerheime sowie um Zentrallehranstalten handelt – von den dem zuständigen Bundesminister unterstehenden Schulbehörden des Bundes zu besorgen. Zur Führung von Verzeichnissen der Schulpflichtigen können im übertragenen Wirkungsbereich des Bundes die Gemeinden herangezogen werden.
-(2) Für den Bereich jedes Landes ist eine als Landesschulrat zu bezeichnende Schulbehörde einzurichten. Im Land Wien hat der Landesschulrat die Bezeichnung „Stadtschulrat für Wien“ zu führen. Der sachliche Wirkungsbereich der Landesschulräte ist durch Bundesgesetz zu regeln.
-(3) Für die durch Gesetz zu regelnde Einrichtung der Schulbehörden des Bundes gelten folgende Richtlinien:
-- a) Im Rahmen der Landesschulräte sind Kollegien einzurichten, deren stimmberechtigte Mitglieder nach dem Stärkeverhältnis der Parteien im Landtag zu bestellen sind. Die Bestellung aller oder eines Teiles der Mitglieder der Kollegien durch den Landtag ist zulässig.
-- b) Präsident des Landesschulrates ist der Landeshauptmann. Wird die Bestellung eines Amtsführenden Präsidenten des Landesschulrates gesetzlich vorgesehen, so tritt dieser in allen Angelegenheiten, die sich der Präsident nicht selbst vorbehält, an dessen Stelle. Wird die Bestellung eines Vizepräsidenten gesetzlich vorgesehen, so steht diesem das Recht der Akteneinsicht und Beratung zu; ein solcher Vizepräsident ist jedenfalls in jenen fünf Ländern zu bestellen, die nach dem Ergebnis der letzten vor dem Inkrafttreten dieses Bundesverfassungsgesetzes durchgeführten amtlichen Volkszählung die meisten Einwohner haben.
-- c) Die Aufgabenbereiche der Kollegien und der Präsidenten der Landesschulräte sind durch Gesetz zu bestimmen. Zur Erlassung von Verordnungen und allgemeinen Weisungen, zur Bestellung von Funktionären und zur Erstattung von Ernennungsvorschlägen sowie zur Erstattung von Gutachten zu Gesetz- und Verordnungsentwürfen sind die Kollegien zu berufen.
-- d) In dringenden Fällen, die einen Aufschub bis zur nächsten Sitzung des Kollegiums nicht zulassen, hat der Präsident auch in den dem Wirkungsbereich des Kollegiums zugewiesenen Angelegenheiten Erledigungen zu treffen und hierüber ohne Verzug dem Kollegium zu berichten.
-- e) Ist ein Kollegium durch mehr als zwei Monate beschlussunfähig, so gehen die Aufgaben des Kollegiums für die weitere Dauer der Beschlussunfähigkeit auf den Präsidenten über. Der Präsident tritt in diesen Fällen an die Stelle des Kollegiums.
-(4) In den Angelegenheiten, die in den Wirkungsbereich der Kollegien fallen, können Weisungen (Art. 20 Abs. 1) nicht erteilt werden. Dies gilt nicht für Weisungen, mit denen wegen Gesetzwidrigkeit die Durchführung des Beschlusses eines Kollegiums untersagt oder die Aufhebung einer vom Kollegium erlassenen Verordnung angeordnet wird. Solche Weisungen sind zu begründen.
-(5) Der zuständige Bundesminister kann sich persönlich oder durch Organe des von ihm geleiteten Bundesministeriums vom Zustand und von den Leistungen auch jener Schulen und Schülerheime überzeugen, die dem Bundesministerium im Wege der Landesschulräte unterstehen. Festgestellte Mängel – soweit es sich nicht um solche im Sinne des Art. 14 Abs. 8 handelt – sind dem Landesschulrat zum Zweck ihrer Abstellung bekanntzugeben.
-
-## Art. 81b
-<!-- {"label":"Art. 81b","id":"NOR40154582","since":"2014-08-01"} -->
-
-Artikel 81b. (1) Die Landesschulräte haben gereihte Dreiervorschläge zu erstatten
-- a) für die Besetzung der Dienstposten des Bundes für Schulleiter, sonstige Lehrer und Erzieher an den den Landesschulräten unterstehenden Schulen und Schülerheimen,
-- b) für die Besetzung der Dienstposten des Bundes für die bei den Landesschulräten tätigen Schulaufsichtsbeamten sowie für die Betrauung von Lehrern mit Schulaufsichtsfunktionen.
-(Anm.: lit. c aufgehoben durch BGBl. I Nr. 164/2013)
-(2) Die Vorschläge nach Abs. 1 sind an den gemäß Art. 66 Abs. 1 oder Art. 67 Abs. 1 oder auf Grund sonstiger Bestimmungen zuständigen Bundesminister zu erstatten. Die Auswahl unter den vorgeschlagenen Personen obliegt dem Bundesminister.
-(3) Bei jedem Landesschulrat sind Qualifikations- und Disziplinarkommissionen für Schulleiter und sonstige Lehrer sowie für Erzieher einzurichten, die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehen und an einer dem Landesschulrat unterstehenden Schule (Schülerheim) verwendet werden. Das Nähere ist durch Bundesgesetz zu regeln.
-
 ## Art. 81c
-<!-- {"label":"Art. 81c","id":"NOR40139670","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 81c","id":"NOR40197294","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-**6. Universitäten**
+**5. Universitäten**
 Artikel 81c. (1) Die öffentlichen Universitäten sind Stätten freier wissenschaftlicher Forschung, Lehre und Erschließung der Künste. Sie handeln im Rahmen der Gesetze autonom und können Satzungen erlassen. Die Mitglieder universitärer Kollegialorgane sind weisungsfrei.
 (2) Bundesgesetzlich kann vorgesehen werden, dass die Tätigkeit an der Universität sowie die Mitwirkung in Organen der Universität und der Studierendenvertretung von Personen, die nicht die österreichische Staatsbürgerschaft besitzen, zulässig ist.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 51/2012)
@@ -1246,11 +1221,11 @@ Artikel 101. (1) Die Vollziehung jedes Landes übt eine vom Landtag zu wählende
 Artikel 101a. Die Kundmachung der im Landesgesetzblatt zu verlautbarenden Rechtsvorschriften kann im Rahmen des Rechtsinformationssystems des Bundes erfolgen.
 
 ## Art. 102
-<!-- {"label":"Art. 102","id":"NOR40185386","since":"2016-08-01","amended_by":"BGBl. I Nr. 62/2016"} -->
+<!-- {"label":"Art. 102","id":"NOR40197295","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 Artikel 102. (1) Im Bereich der Länder üben die Vollziehung des Bundes, soweit nicht eigene Bundesbehörden bestehen (unmittelbare Bundesverwaltung), der Landeshauptmann und die ihm unterstellten Landesbehörden aus (mittelbare Bundesverwaltung). Soweit in Angelegenheiten, die in mittelbarer Bundesverwaltung besorgt werden, Bundesbehörden mit der Vollziehung betraut sind, unterstehen diese Bundesbehörden in den betreffenden Angelegenheiten dem Landeshauptmann und sind an dessen Weisungen (Art. 20 Abs. 1) gebunden; ob und inwieweit solche Bundesbehörden mit Akten der Vollziehung betraut werden, bestimmen die Bundesgesetze; sie dürfen, soweit es sich nicht um die Betrauung mit der Vollziehung von im Abs. 2 angeführten Angelegenheiten handelt, nur mit Zustimmung der beteiligten Länder kundgemacht werden.
 (2) Folgende Angelegenheiten können im Rahmen des verfassungsmäßig festgestellten Wirkungsbereiches unmittelbar von Bundesbehörden besorgt werden:
-Grenzvermarkung; Waren- und Viehverkehr mit dem Ausland; Zollwesen; Regelung und Überwachung des Eintrittes in das Bundesgebiet und des Austrittes aus ihm; Aufenthaltsrecht aus berücksichtigungswürdigen Gründen; Passwesen; Aufenthaltsverbot, Ausweisung und Abschiebung; Asyl; Auslieferung; Bundesfinanzen; Monopolwesen; Geld-, Kredit-, Börse- und Bankwesen; Maß- und Gewichts-, Normen- und Punzierungswesen; Justizwesen; Pressewesen; Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit einschließlich der ersten allgemeinen Hilfeleistung, jedoch mit Ausnahme der örtlichen Sicherheitspolizei; Vereins- und Versammlungsrecht; Fremdenpolizei und Meldewesen; Waffen-, Munitions- und Sprengmittelwesen, Schießwesen; Kartellrecht; Patentwesen sowie Schutz von Mustern, Marken und anderen Warenbezeichnungen; Verkehrswesen; Strom- und Schifffahrtspolizei; Post- und Fernmeldewesen; Bergwesen; Regulierung und Instandhaltung der Donau; Wildbachverbauung; Bau und Instandhaltung von Wasserstraßen; Vermessungswesen; Arbeitsrecht; Sozial- und Vertragsversicherungswesen; Pflegegeldwesen; Sozialentschädigungsrecht; geschäftlicher Verkehr mit Saat- und Pflanzgut, Futter-, Dünge- und Pflanzenschutzmitteln sowie mit Pflanzenschutzgeräten, einschließlich der Zulassung und bei Saat- und Pflanzgut auch der Anerkennung; Denkmalschutz; Organisation und Führung der Bundespolizei; militärische Angelegenheiten; Angelegenheiten des Zivildienstes; Bevölkerungspolitik, soweit sie die Gewährung von Kinderbeihilfen und die Schaffung eines Lastenausgleiches im Interesse der Familie zum Gegenstand hat; Schulwesen sowie Erziehungswesen in den Angelegenheiten der Schüler- und Studentenheime, ausgenommen das land- und forstwirtschaftliche Schulwesen und das land- und forstwirtschaftliche Erziehungswesen in den Angelegenheiten der Schülerheime; Ausbildungspflicht für Jugendliche; öffentliches Auftragswesen.
+Grenzvermarkung; Waren- und Viehverkehr mit dem Ausland; Zollwesen; Regelung und Überwachung des Eintrittes in das Bundesgebiet und des Austrittes aus ihm; Aufenthaltsrecht aus berücksichtigungswürdigen Gründen; Passwesen; Aufenthaltsverbot, Ausweisung und Abschiebung; Asyl; Auslieferung; Bundesfinanzen; Monopolwesen; Geld-, Kredit-, Börse- und Bankwesen; Maß- und Gewichts-, Normen- und Punzierungswesen; Justizwesen; Pressewesen; Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit einschließlich der ersten allgemeinen Hilfeleistung, jedoch mit Ausnahme der örtlichen Sicherheitspolizei; Vereins- und Versammlungsrecht; Fremdenpolizei und Meldewesen; Waffen-, Munitions- und Sprengmittelwesen, Schießwesen; Kartellrecht; Patentwesen sowie Schutz von Mustern, Marken und anderen Warenbezeichnungen; Verkehrswesen; Strom- und Schifffahrtspolizei; Post- und Fernmeldewesen; Bergwesen; Regulierung und Instandhaltung der Donau; Wildbachverbauung; Bau und Instandhaltung von Wasserstraßen; Vermessungswesen; Arbeitsrecht; Sozial- und Vertragsversicherungswesen; Pflegegeldwesen; Sozialentschädigungsrecht; geschäftlicher Verkehr mit Saat- und Pflanzgut, Futter-, Dünge- und Pflanzenschutzmitteln sowie mit Pflanzenschutzgeräten, einschließlich der Zulassung und bei Saat- und Pflanzgut auch der Anerkennung; Denkmalschutz; Organisation und Führung der Bundespolizei; militärische Angelegenheiten; Angelegenheiten des Zivildienstes; Bevölkerungspolitik, soweit sie die Gewährung von Kinderbeihilfen und die Schaffung eines Lastenausgleiches im Interesse der Familie zum Gegenstand hat; land- und forstwirtschaftliches Schul- und Erziehungswesen in den Angelegenheiten des Art. 14a Abs. 2 sowie Zentrallehranstalten; Universitäts- und Hochschulwesen sowie das Erziehungswesen betreffend Studentenheime in diesen Angelegenheiten; Ausbildungspflicht für Jugendliche; öffentliches Auftragswesen.
 (3) Dem Bund bleibt es vorbehalten, auch in den im Abs. 2 aufgezählten Angelegenheiten den Landeshauptmann mit der Vollziehung des Bundes zu beauftragen.
 (4) Die Errichtung von eigenen Bundesbehörden für andere als die im Abs. 2 bezeichneten Angelegenheiten kann nur mit Zustimmung der beteiligten Länder erfolgen.
 (5) Wenn in einem Land in Angelegenheiten der unmittelbaren Bundesverwaltung die sofortige Erlassung von Maßnahmen zur Abwehr eines offenkundigen, nicht wieder gutzumachenden Schadens für die Allgemeinheit zu einer Zeit notwendig wird, zu der die obersten Organe der Verwaltung des Bundes wegen höherer Gewalt dazu nicht in der Lage sind, hat der Landeshauptmann an deren Stelle die Maßnahmen zu treffen.
@@ -1293,14 +1268,30 @@ Artikel 108. Für die Bundeshauptstadt Wien als Land hat der Gemeinderat auch di
 Artikel 109. Art. 102 Abs. 1 gilt für die Bundeshauptstadt Wien mit der Maßgabe, dass die Vollziehung des Bundes, soweit nicht eigene Bundesbehörden bestehen (unmittelbare Bundesverwaltung), der Bürgermeister als Landeshauptmann und der ihm unterstellte Magistrat als Bezirksverwaltungsbehörde ausüben (mittelbare Bundesverwaltung).
 
 ## Art. 112
-<!-- {"label":"Art. 112","id":"NOR40139685","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 112","id":"NOR40197296","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-Artikel 112. Nach Maßgabe der Art. 108 und 109 gelten für die Bundeshauptstadt Wien im Übrigen die Bestimmungen des Abschnittes A des fünften Hauptstückes mit Ausnahme des Art. 117 Abs. 6 zweiter Satz, des Art. 119 Abs. 4 und des Art. 119a. Art. 142 Abs. 2 lit. e findet auch auf die Führung des vom Bund der Bundeshauptstadt Wien übertragenen Wirkungsbereiches Anwendung.
+Artikel 112. Nach Maßgabe der Art. 108 und 109 gelten für die Bundeshauptstadt Wien im Übrigen die Bestimmungen des Abschnittes A des sechsten Hauptstückes mit Ausnahme des Art. 117 Abs. 6 zweiter Satz, des Art. 119 Abs. 4 und des Art. 119a. Art. 142 Abs. 2 lit. e findet auch auf die Führung des vom Bund der Bundeshauptstadt Wien übertragenen Wirkungsbereiches Anwendung.
 
-## Art. 115
-<!-- {"label":"Art. 115","id":"NOR40139686","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+## Art. 113
+<!-- {"label":"Art. 113","id":"NOR40197308","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Fünftes Hauptstück**
+**Vollziehung auf dem Gebiet des Schul- und Erziehungswesens**
+Artikel 113. (1) Die Vollziehung auf dem Gebiet des Schulwesens und auf dem Gebiet des Erziehungswesens in Angelegenheiten der Schülerheime gemäß Art. 14, jedoch mit Ausnahme des Kindergartenwesens und Hortwesens gemäß Art. 14 Abs. 4 lit. b, ist vom zuständigen Bundesminister und – soweit es sich nicht um Zentrallehranstalten handelt – von den dem zuständigen Bundesminister unterstellten Bildungsdirektionen zu besorgen.
+(2) Abweichend von Abs. 1 tritt in den Angelegenheiten der Vollziehung gemäß Art. 14 Abs. 2, Abs. 3 lit. a und b sowie Abs. 4 lit. a nach den näheren Bestimmungen der Landesverfassung die Landesregierung oder einzelne Mitglieder derselben (Art. 101 Abs. 1) an die Stelle des Bundesministers.
+(3) Für jedes Land wird eine als Bildungsdirektion zu bezeichnende gemeinsame Behörde des Bundes und des Landes eingerichtet.
+(4) Den Bildungsdirektionen obliegen die Vollziehung des Schulrechtes für öffentliche Schulen gemäß Art. 14, einschließlich der Qualitätssicherung, der Schulaufsicht sowie des Bildungscontrollings, und die Vollziehung des Dienstrechtes und des Personalvertretungsrechtes der Lehrer für öffentliche Schulen und der sonstigen Bundesbediensteten an öffentlichen Schulen. Durch Bundesgesetz können sonstige Angelegenheiten der Bundesvollziehung, durch Landesgesetz sonstige Angelegenheiten der Landesvollziehung auf die Bildungsdirektion übertragen werden oder kann die Mitwirkung der Bildungsdirektion bei deren Vollziehung vorgesehen werden. Diese Angelegenheiten müssen in sachlichem Zusammenhang mit den in Abs. 1 und 2 genannten Angelegenheiten stehen. In den Angelegenheiten der Bundesvollziehung dürfen Bundesgesetze gemäß dem zweiten Satz nur mit Zustimmung der Länder kundgemacht werden. In diesen Angelegenheiten ist die Bildungsdirektion dem Bundesminister unterstellt. Für Landesgesetze gemäß dem zweiten Satz gilt Art. 97 Abs. 2 sinngemäß. In den Angelegenheiten der Landesvollziehung ist die Bildungsdirektion der Landesregierung (oder einem einzelnen Mitglied derselben) unterstellt.
+(5) Unbeschadet der Abs. 1 und 2 können Aufgaben auf dem Gebiet der Vollziehung des Dienstrechtes und des Personalvertretungsrechtes der Lehrer, insbesondere Aufgaben auf den Gebieten des Disziplinarrechts, der Leistungsfeststellung, der Gleichbehandlung und des Bedienstetenschutzes durch Gesetz auf andere Organe übertragen werden. Die Erhaltung öffentlicher Pflichtschulen kann auf Gemeinden oder Gemeindeverbände übertragen werden.
+(6) An der Spitze der Bildungsdirektion steht der Bildungsdirektor. Der zuständige Bundesminister bestellt den Bildungsdirektor im Einvernehmen mit dem Landeshauptmann auf dessen Vorschlag. Die Bestellung des Bildungsdirektors ist auf fünf Jahre befristet. Wiederbestellungen sind zulässig. Kommt kein Einvernehmen zustande, kann der Landeshauptmann vorläufig eine Person mit der Funktion des Bildungsdirektors betrauen. Nähere Bestimmungen trifft das Bundesgesetz gemäß Abs. 10.
+(7) Der Bildungsdirektor ist bei der Erfüllung seiner Aufgaben in den Angelegenheiten der Bundesvollziehung an die Weisungen des zuständigen Bundesministers und in den Angelegenheiten der Landesvollziehung an die Weisungen der Landesregierung (oder eines einzelnen Mitgliedes derselben) gebunden. In übergreifenden Angelegenheiten ist der Bildungsdirektor an die Weisungen des zuständigen Bundesministers im Einvernehmen mit der Landesregierung (oder einem einzelnen Mitglied derselben) gebunden.
+(8) Durch Landesgesetz kann vorgesehen werden, dass der Landeshauptmann der Bildungsdirektion als Präsident vorsteht. Der Landeshauptmann kann in diesem Fall das in Betracht kommende Mitglied der Landesregierung durch Verordnung mit der Ausübung dieser Funktion betrauen. Sieht ein Landesgesetz einen Präsidenten vor, gilt Abs. 7 für den Präsidenten. In einem solchen Fall ist der Bildungsdirektor an die Weisungen des Präsidenten gebunden. Weisungen des zuständigen Bundesministers bzw. der Landesregierung (oder eines einzelnen Mitgliedes derselben) können auch unmittelbar an den Bildungsdirektor gerichtet werden. Der Präsident hat Weisungen an den Bildungsdirektor in Angelegenheiten der Bundesvollziehung unverzüglich dem zuständigen Bundesminister zur Kenntnis zu bringen.
+(9) Bund und Land haben der Bildungsdirektion die zur Besorgung ihrer Aufgaben erforderliche Zahl an Bediensteten des Bundes bzw. des Landes zuzuweisen. Der Bildungsdirektor übt die Dienst- und Fachaufsicht über alle Bundes- und Landesbediensteten in der Bildungsdirektion aus.
+(10) Die näheren Bestimmungen über die Einrichtung, die Organisation und die Kundmachung von Verordnungen der Bildungsdirektion einschließlich der Anforderungen an die persönliche und fachliche Eignung des Bildungsdirektors sowie dessen Bestellung werden durch Bundesgesetz getroffen. Dieses Bundesgesetz kann vorsehen, dass der zuständige Bundesminister in einzelnen Angelegenheiten das Einvernehmen mit der Landesregierung (oder einem einzelnen Mitglied derselben) herzustellen hat. Der Bund hat den Ländern Gelegenheit zu geben, an der Vorbereitung solcher Gesetzesvorhaben mitzuwirken; das Gesetz darf nur mit Zustimmung der Länder kundgemacht werden.
+
+## Art. 115
+<!-- {"label":"Art. 115","id":"NOR40197297","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+
+**Sechstes Hauptstück**
 **Selbstverwaltung**
 **A. Gemeinden**
 Artikel 115. (1) Soweit in den folgenden Artikeln von Gemeinden die Rede ist, sind darunter die Ortsgemeinden zu verstehen.
@@ -1425,9 +1416,9 @@ Artikel 120c. (1) Die Organe der Selbstverwaltungskörper sind aus dem Kreis ihr
 (3) Die Selbstverwaltungskörper sind selbständige Wirtschaftskörper. Sie können im Rahmen der Gesetze zur Erfüllung ihrer Aufgaben Vermögen aller Art erwerben, besitzen und darüber verfügen.
 
 ## Art. 121
-<!-- {"label":"Art. 121","id":"NOR40094635","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 121","id":"NOR40197298","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-**Sechstes Hauptstück**
+**Siebentes Hauptstück**
 **Rechnungs- und Gebarungskontrolle**
 Artikel 121. (1) Zur Überprüfung der Gebarung des Bundes, der Länder, der Gemeindeverbände, der Gemeinden und anderer durch Gesetz bestimmter Rechtsträger ist der Rechnungshof berufen.
 (2) Der Rechnungshof verfasst den Bundesrechnungsabschluss und legt ihn dem Nationalrat vor.
@@ -1546,15 +1537,15 @@ Artikel 127c. Ist in einem Land ein Landesrechnungshof eingerichtet, können dur
 Artikel 128. Die näheren Bestimmungen über die Einrichtung und Tätigkeit des Rechnungshofes werden durch Bundesgesetz getroffen.
 
 ## Art. 129
-<!-- {"label":"Art. 129","id":"NOR40139691","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 129","id":"NOR40197299","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-**Siebentes Hauptstück**
+**Achtes Hauptstück**
 **Garantien der Verfassung und Verwaltung**
 **A. Verwaltungsgerichtsbarkeit**
 Artikel 129. Für jedes Land besteht ein Verwaltungsgericht des Landes. Für den Bund bestehen ein als Bundesverwaltungsgericht zu bezeichnendes Verwaltungsgericht des Bundes und ein als Bundesfinanzgericht zu bezeichnendes Verwaltungsgericht des Bundes für Finanzen.
 
 ## Art. 130
-<!-- {"label":"Art. 130","id":"NOR40201323","since":"2018-05-25","amended_by":"BGBl. I Nr. 22/2018"} -->
+<!-- {"label":"Art. 130","id":"NOR40201322","since":"2019-01-01","amended_by":"BGBl. I Nr. 22/2018"} -->
 
 Artikel 130. (1) Die Verwaltungsgerichte erkennen über Beschwerden
 - 1. gegen den Bescheid einer Verwaltungsbehörde wegen Rechtswidrigkeit;
@@ -1575,7 +1566,7 @@ vorgesehen werden. In den Angelegenheiten der Vollziehung des Bundes, die nicht 
 (5) Von der Zuständigkeit der Verwaltungsgerichte ausgeschlossen sind Rechtssachen, die zur Zuständigkeit der ordentlichen Gerichte oder des Verfassungsgerichtshofes gehören sofern nicht in diesem Gesetz anderes bestimmt ist.
 
 ## Art. 131
-<!-- {"label":"Art. 131","id":"NOR40139716","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 131","id":"NOR40197301","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 Artikel 131. (1) Soweit sich aus Abs. 2 und 3 nicht anderes ergibt, erkennen über Beschwerden nach Art. 130 Abs. 1 die Verwaltungsgerichte der Länder.
 (2) Soweit sich aus Abs. 3 nicht anderes ergibt, erkennt das Verwaltungsgericht des Bundes über Beschwerden gemäß Art. 130 Abs. 1 in Rechtssachen in den Angelegenheiten der Vollziehung des Bundes, die unmittelbar von Bundesbehörden besorgt werden. Sieht ein Gesetz gemäß Art. 130 Abs. 2 Z 2 eine Zuständigkeit der Verwaltungsgerichte vor, erkennt das Verwaltungsgericht des Bundes über Beschwerden in Rechtssachen in den Angelegenheiten des öffentlichen Auftragswesens, die gemäß Art. 14b Abs. 2 Z 1 in Vollziehung Bundessache sind. Sieht ein Gesetz gemäß Art. 130 Abs. 2 Z 3 eine Zuständigkeit der Verwaltungsgerichte vor, erkennt das Verwaltungsgericht des Bundes über Streitigkeiten in dienstrechtlichen Angelegenheiten der öffentlich Bediensteten des Bundes.
@@ -1584,25 +1575,25 @@ Artikel 131. (1) Soweit sich aus Abs. 2 und 3 nicht anderes ergibt, erkennen üb
 - 1. eine Zuständigkeit der Verwaltungsgerichte der Länder vorgesehen werden: in Rechtssachen in den Angelegenheiten gemäß Abs. 2 und 3;
 - 2. eine Zuständigkeit der Verwaltungsgerichte des Bundes vorgesehen werden:
   - a) in Rechtssachen in den Angelegenheiten der Umweltverträglichkeitsprüfung für Vorhaben, bei denen mit erheblichen Auswirkungen auf die Umwelt zu rechnen ist (Art. 10 Abs. 1 Z 9 und Art. 11 Abs. 1 Z 7);
-  - b) in sonstigen Rechtssachen in den Angelegenheiten der Vollziehung des Bundes, die nicht unmittelbar von Bundesbehörden besorgt werden, sowie in den Angelegenheiten der Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3.
-Bundesgesetze gemäß Z 1 und Z 2 lit. b dürfen nur mit Zustimmung der Länder kundgemacht werden.
+  - b) in Rechtssachen in den Angelegenheiten des Art. 14 Abs. 1 und 5;
+  - c) in sonstigen Rechtssachen in den Angelegenheiten der Vollziehung des Bundes, die nicht unmittelbar von Bundesbehörden besorgt werden, sowie in den Angelegenheiten der Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3.
+Bundesgesetze gemäß Z 1 und Z 2 lit. c dürfen nur mit Zustimmung der Länder kundgemacht werden.
 (5) Durch Landesgesetz kann in Rechtssachen in den Angelegenheiten des selbständigen Wirkungsbereiches der Länder eine Zuständigkeit der Verwaltungsgerichte des Bundes vorgesehen werden. Art. 97 Abs. 2 gilt sinngemäß.
 (6) Über Beschwerden in Rechtssachen, in denen ein Gesetz gemäß Art. 130 Abs. 2 Z 1 eine Zuständigkeit der Verwaltungsgerichte vorsieht, erkennen die in dieser Angelegenheit gemäß den Abs. 1 bis 4 dieses Artikels zuständigen Verwaltungsgerichte. Ist gemäß dem ersten Satz keine Zuständigkeit gegeben, erkennen über solche Beschwerden die Verwaltungsgerichte der Länder.
 
 ## Art. 132
-<!-- {"label":"Art. 132","id":"NOR40154583","since":"2014-08-01","amended_by":"BGBl. I Nr. 164/2013"} -->
+<!-- {"label":"Art. 132","id":"NOR40197302","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 Artikel 132. (1) Gegen den Bescheid einer Verwaltungsbehörde kann wegen Rechtswidrigkeit Beschwerde erheben:
 - 1. wer durch den Bescheid in seinen Rechten verletzt zu sein behauptet;
-- 2. der zuständige Bundesminister in Rechtssachen in einer Angelegenheit der Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3 und 4 oder in Rechtssachen, in denen dem Bescheid eines Landesschulrates ein kollegialer Beschluss zugrunde liegt.
+- 2. der zuständige Bundesminister in Rechtssachen in einer Angelegenheit der Art. 11, 12, 14 Abs. 2 und 3 und 14a Abs. 3 und 4.
 (2) Gegen die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt kann wegen Rechtswidrigkeit Beschwerde erheben, wer durch sie in seinen Rechten verletzt zu sein behauptet.
 (3) Wegen Verletzung der Entscheidungspflicht kann Beschwerde erheben, wer im Verwaltungsverfahren als Partei zur Geltendmachung der Entscheidungspflicht berechtigt zu sein behauptet.
-(4) Gegen Weisungen gemäß Art. 81a Abs. 4 kann der Landesschulrat auf Grund eines Beschlusses des Kollegiums Beschwerde erheben.
-(5) Wer in anderen als den in Abs. 1 und 2 genannten Fällen und in den Fällen, in denen ein Gesetz gemäß Art. 130 Abs. 2 eine Zuständigkeit der Verwaltungsgerichte vorsieht, wegen Rechtswidrigkeit Beschwerde erheben kann, bestimmen die Bundes- oder Landesgesetze.
-(6) In den Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde kann Beschwerde beim Verwaltungsgericht erst nach Erschöpfung des Instanzenzuges erhoben werden.
+(4) Wer in anderen als den in Abs. 1 und 2 genannten Fällen und in den Fällen, in denen ein Gesetz gemäß Art. 130 Abs. 2 eine Zuständigkeit der Verwaltungsgerichte vorsieht, wegen Rechtswidrigkeit Beschwerde erheben kann, bestimmen die Bundes- oder Landesgesetze.
+(5) In den Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde kann Beschwerde beim Verwaltungsgericht erst nach Erschöpfung des Instanzenzuges erhoben werden.
 
 ## Art. 133
-<!-- {"label":"Art. 133","id":"NOR40201325","since":"2018-05-25","amended_by":"BGBl. I Nr. 22/2018"} -->
+<!-- {"label":"Art. 133","id":"NOR40201324","since":"2019-01-01","amended_by":"BGBl. I Nr. 22/2018"} -->
 
 Artikel 133. (1) Der Verwaltungsgerichtshof erkennt über
 - 1. Revisionen gegen das Erkenntnis eines Verwaltungsgerichtes wegen Rechtswidrigkeit;
@@ -1775,7 +1766,7 @@ Die Anfechtung gemäß lit. a, b, h, i und j kann auf die behauptete Rechtswidri
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 51/2012)
 
 ## Art. 142
-<!-- {"label":"Art. 142","id":"NOR40180905","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
+<!-- {"label":"Art. 142","id":"NOR40197304","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 Artikel 142. (1) Der Verfassungsgerichtshof erkennt über die Anklage, mit der die verfassungsmäßige Verantwortlichkeit der obersten Bundes- und Landesorgane für die durch ihre Amtstätigkeit erfolgten schuldhaften Rechtsverletzungen geltend gemacht wird.
 (2) Die Anklage kann erhoben werden:
@@ -1786,10 +1777,10 @@ Artikel 142. (1) Der Verfassungsgerichtshof erkennt über die Anklage, mit der d
 - e) gegen einen Landeshauptmann, dessen Stellvertreter (Art. 105 Abs. 1) oder ein Mitglied der Landesregierung (Art. 103 Abs. 2 und 3) wegen Gesetzesverletzung sowie wegen Nichtbefolgung der Verordnungen oder sonstigen Anordnungen (Weisungen) des Bundes in Angelegenheiten der mittelbaren Bundesverwaltung, wenn es sich um ein Mitglied der Landesregierung handelt, auch der Weisungen des Landeshauptmannes in diesen Angelegenheiten: durch Beschluss der Bundesregierung;
 - f) gegen Organe der Bundeshauptstadt Wien, soweit sie Aufgaben aus dem Bereich der Bundesvollziehung im eigenen Wirkungsbereich besorgen, wegen Gesetzesverletzung: durch Beschluss der Bundesregierung;
 - g) gegen einen Landeshauptmann wegen Nichtbefolgung einer Weisung gemäß Art. 14 Abs. 8: durch Beschluss der Bundesregierung;
-- h) gegen einen Präsidenten oder Amtsführenden Präsidenten des Landesschulrates wegen Gesetzesverletzung sowie wegen Nichtbefolgung der Verordnungen oder sonstigen Anordnungen (Weisungen) des Bundes: durch Beschluss der Bundesregierung;
+- h) gegen einen Präsidenten der Bildungsdirektion oder das mit der Ausübung dieser Funktion betraute Mitglied der Landesregierung wegen Gesetzesverletzung sowie wegen Nichtbefolgung der Verordnungen oder sonstigen Anordnungen (Weisungen) des Bundes: durch Beschluss der Bundesregierung; wegen Nichtbefolgung sonstiger Anordnungen (Weisungen) des Landes: durch Beschluss des zuständigen Landtages;
 - i) gegen die Mitglieder einer Landesregierung wegen Gesetzesverletzung sowie wegen Behinderung der Befugnisse gemäß Art. 11 Abs. 7, soweit sie Angelegenheiten des Art. 11 Abs. 1 Z 8 betreffen: durch Beschluss des Nationalrates oder der Bundesregierung.
 (3) Wird von der Bundesregierung gemäß Abs. 2 lit. e die Anklage nur gegen einen Landeshauptmann oder dessen Stellvertreter erhoben, und erweist es sich, dass einem nach Art. 103 Abs. 2 mit Angelegenheiten der mittelbaren Bundesverwaltung befassten anderen Mitglied der Landesregierung ein Verschulden im Sinne des Abs. 2 lit. e zur Last fällt, so kann die Bundesregierung jederzeit bis zur Fällung des Erkenntnisses ihre Anklage auch auf dieses Mitglied der Landesregierung ausdehnen.
-(4) Das verurteilende Erkenntnis des Verfassungsgerichtshofes hat auf Verlust des Amtes, unter besonders erschwerenden Umständen auch auf zeitlichen Verlust der politischen Rechte, zu lauten; bei geringfügigen Rechtsverletzungen in den in Abs. 2 unter c, e, g und h erwähnten Fällen kann sich der Verfassungsgerichtshof auf die Feststellung beschränken, dass eine Rechtsverletzung vorliegt. Der Verlust des Amtes des Präsidenten des Landesschulrates hat auch den Verlust jenes Amtes zur Folge, mit dem das Amt des Präsidenten gemäß Art. 81a Abs. 3 lit. b verbunden ist.
+(4) Das verurteilende Erkenntnis des Verfassungsgerichtshofes hat auf Verlust des Amtes, unter besonders erschwerenden Umständen auch auf zeitlichen Verlust der politischen Rechte, zu lauten; bei geringfügigen Rechtsverletzungen in den in Abs. 2 unter c, e, g und h erwähnten Fällen kann sich der Verfassungsgerichtshof auf die Feststellung beschränken, dass eine Rechtsverletzung vorliegt. Der Verlust des Amtes des Präsidenten der Bildungsdirektion hat auch den Verlust jenes Amtes zur Folge, mit dem das Amt des Präsidenten gemäß Art. 113 Abs. 8 verbunden ist.
 (5) Der Bundespräsident kann von dem ihm nach Art. 65 Abs. 2 lit. c zustehenden Recht nur auf Antrag des Vertretungskörpers oder der Vertretungskörper, von dem oder von denen die Anklage beschlossen worden ist, wenn aber die Bundesregierung die Anklage beschlossen hat, nur auf deren Antrag Gebrauch machen, und zwar in allen Fällen nur mit Zustimmung des Angeklagten.
 
 ## Art. 143
@@ -1835,9 +1826,9 @@ Artikel 147. (1) Der Verfassungsgerichtshof besteht aus einem Präsidenten, eine
 Artikel 148. Die näheren Bestimmungen über die Organisation und das Verfahren des Verfassungsgerichtshofes werden durch ein besonderes Bundesgesetz und auf Grund dieses durch eine vom Verfassungsgerichtshof zu beschließende Geschäftsordnung geregelt.
 
 ## Art. 148a
-<!-- {"label":"Art. 148a","id":"NOR40139708","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 148a","id":"NOR40197305","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-**Achtes Hauptstück**
+**Neuntes Hauptstück**
 **Volksanwaltschaft**
 Artikel 148a. (1) Jedermann kann sich bei der Volksanwaltschaft wegen behaupteter Missstände in der Verwaltung des Bundes einschließlich dessen Tätigkeit als Träger von Privatrechten, insbesondere wegen einer behaupteten Verletzung in Menschenrechten, beschweren, sofern er von diesen Missständen betroffen ist und soweit ihm ein Rechtsmittel nicht oder nicht mehr zur Verfügung steht. Jede solche Beschwerde ist von der Volksanwaltschaft zu prüfen. Dem Beschwerdeführer sind das Ergebnis der Prüfung sowie die allenfalls getroffenen Veranlassungen mitzuteilen.
 (2) Die Volksanwaltschaft ist berechtigt, von ihr vermutete Missstände in der Verwaltung des Bundes einschließlich dessen Tätigkeit als Träger von Privatrechten, insbesondere von ihr vermutete Verletzungen in Menschenrechten, von Amts wegen zu prüfen.
@@ -1903,9 +1894,9 @@ Artikel 148i. (1) Durch Landesverfassungsgesetz können die Länder die Volksanw
 Artikel 148j. Nähere Bestimmungen zur Ausführung dieses Hauptstückes sind bundesgesetzlich zu treffen.
 
 ## Art. 149
-<!-- {"label":"Art. 149","id":"NOR40094651","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"Art. 149","id":"NOR40197306","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
-**Neuntes Hauptstück**
+**Zehntes Hauptstück**
 **Schlussbestimmungen**
 Artikel 149. (1) Neben diesem Gesetz haben im Sinne des Art. 44 Abs. 1 unter Berücksichtigung der durch dieses Gesetz bedingten Änderungen als Verfassungsgesetze zu gelten:
 Staatsgrundgesetz vom 21. Dezember 1867, RGBl. Nr. 142, über die allgemeinen Rechte der Staatsbürger für die im Reichsrate vertretenen Königreiche und Länder (Anm.: Art. 8 aufgehoben durch Art. 8, BGBl. Nr. 684/1988);
