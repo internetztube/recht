@@ -362,7 +362,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (4) Das zuständige Regierungsmitglied hat für die betreffenden Schularten (Schulformen, Fachrichtungen) nach deren Aufgaben und Lehrplänen sowie unter Bedachtnahme auf die Gleichwertigkeit der Prüfung durch Verordnung nähere Festlegungen über die Prüfungsform zu treffen. Im Fall von Übergangslehrplänen oder -lehrplanabweichungen gemäß § 6 Abs. 1a des Schulorganisationsgesetzes sind entsprechend abgeänderte Prüfungsordnungen zu erlassen und gemäß § 66 an den betroffenen Schulen kundzumachen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40173238","since":"2015-09-01","amended_by":"BGBl. I Nr. 97/2015"} -->
+<!-- {"label":"§ 34","id":"NOR40196896","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Prüfungskommission**
 § 34. (1) Bei der Vorprüfung gehören den Prüfungskommissionen der einzelnen Prüfungsgebiete als Mitglieder an:
@@ -370,7 +370,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 - 2. der Fachvorstand oder die Fachvorständin oder, wenn kein Fachvorstand oder keine Fachvorständin bestellt ist, ein vom Schulleiter oder von der Schulleiterin zu bestimmender fachkundiger Lehrer oder eine von diesem oder von dieser zu bestimmende fachkundige Lehrerin und
 - 3. jener Lehrer oder jene Lehrerin, der oder die den das jeweilige Prüfungsgebiet bildenden Unterrichtsgegenstand in der betreffenden Klasse unterrichtet hat (Prüfer/Prüferin).
 (2) Bei der Hauptprüfung gehören den Prüfungskommissionen der einzelnen Prüfungsgebiete gemäß § 33 Abs. 3 Z 1 bis 3 als Mitglieder an:
-- 1. der oder die nach der Geschäftsverteilung des Amtes des Landesschulrates zuständige Landesschulinspektor oder Landesschulinspektorin oder ein anderer von der zuständigen Schulbehörde zu bestellender Experte oder eine andere von dieser zu bestellende Expertin des mittleren bzw. des höheren Schulwesens oder externer Fachexperte oder externe Fachexpertin als Vorsitzender oder Vorsitzende,
+- 1. der oder die nach der Geschäftsordnung der Bildungsdirektion zuständige Bedienstete der Schulaufsicht oder ein anderer von der zuständigen Schulbehörde zu bestellender Experte oder eine andere von dieser zu bestellende Expertin des mittleren bzw. des höheren Schulwesens oder externer Fachexperte oder externe Fachexpertin als Vorsitzender oder Vorsitzende,
 - 2. der Schulleiter oder die Schulleiterin oder ein oder eine von ihm oder von ihr zu bestellender Abteilungsvorstand oder zu bestellende Abteilungsvorständin oder Lehrer oder Lehrerin,
 - 3. der Fachvorstand oder die Fachvorständin oder, wenn kein Fachvorstand oder keine Fachvorständin bestellt ist, ein vom Schulleiter oder von der Schulleiterin zu bestimmender fachkundiger Lehrer oder eine fachkundige Lehrerin oder der Studienkoordinator oder die Studienkoordinatorin,
 - 4. jener Lehrer oder jene Lehrerin, der oder die die abschließende Arbeit gemäß § 33 Abs. 3 Z 1 betreut hat oder der oder die den oder die das jeweilige Prüfungsgebiet der Klausurprüfung oder der mündlichen Prüfung bildenden Unterrichtsgegenstand oder Unterrichtsgegenstände in der betreffenden Klasse unterrichtet hat (Prüfer/Prüferin) und
@@ -675,10 +675,10 @@ abzulegen.
 § 60. In den Angelegenheiten dieses Bundesgesetzes ist die oder der minderjährige Studierende (Aufnahmsbewerberin oder Aufnahmsbewerber, Prüfungskandidatin oder Prüfungskandidat) zum selbständigen Handeln befugt, sofern sie oder er entscheidungsfähig ist.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40150789","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 61","id":"NOR40196902","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Verfahren**
-§ 61. (1) Für Entscheidungen auf Grund dieses Bundesgesetzes, die von anderen Organen als den Schulbehörden des Bundes (Schulleiter, Abteilungsvorstand, Lehrerkonferenz, Prüfungskommission usw.) zu erlassen sind, finden die allgemeinen Verfahrensbestimmungen des AVG keine Anwendung und sind die Absätze 2 bis 4 anzuwenden.
+§ 61. (1) Für Entscheidungen auf Grund dieses Bundesgesetzes, die von anderen Organen als den Schulbehörden (Schulleiter, Abteilungsvorstand, Lehrerkonferenz, Prüfungskommission usw.) zu erlassen sind, finden die allgemeinen Verfahrensbestimmungen des AVG keine Anwendung und sind die Absätze 2 bis 4 anzuwenden.
 (2) Der Erlassung einer Entscheidung hat die Feststellung des maßgebenden Sachverhaltes, soweit er nicht von vornherein klar gegeben ist, durch Beweise voranzugehen. Als Beweismittel kommt alles in Betracht, was zur Feststellung des maßgebenden Sachverhaltes geeignet und nach Lage des einzelnen Falles zweckdienlich ist. Dem Studierenden (Aufnahmsbewerber, Prüfungskandidaten) ist, sofern der Sachverhalt nicht von vornherein klar gegeben ist oder seinem Standpunkt nicht vollinhaltlich Rechnung getragen werden soll, Gelegenheit zu geben, zu den Sachverhaltsfeststellungen Stellung zu nehmen.
 (3) Entscheidungen können sowohl mündlich als auch schriftlich erlassen werden. Sofern einem Antrag nicht vollinhaltlich stattgegeben wird, kann innerhalb der Widerspruchsfrist (§ 62 Abs. 1) eine schriftliche Ausfertigung der Entscheidung verlangt werden.
 (4) Die schriftliche Ausfertigung einer Entscheidung hat zu enthalten:

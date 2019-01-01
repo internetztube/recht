@@ -98,7 +98,7 @@ anzuerkennen. Z 2 gilt nur für Hochschullehrgänge, die an öffentlichen Pädag
 (2) Zur Heranbildung von Lehrerinnen und Lehrern an Schulen gemäß dem Minderheiten-Schulgesetz für das Burgenland, BGBl. Nr. 641/1994, ist je ein zusätzliches Studienangebot in kroatischer und ungarischer Sprache und ein entsprechendes zusätzliches Angebot im Bereich der pädagogisch-praktischen Studien einzurichten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40196548","since":"2017-10-01","amended_by":"BGBl. I Nr. 129/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40196869","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Anerkennungsverfahren**
 § 6. (1) Über einen Antrag auf Anerkennung und über das Erlöschen der Anerkennung hat das zuständige Regierungsmitglied durch Bescheid zu erkennen. Der Anerkennungsbescheid hat jedenfalls zu beinhalten:
@@ -107,7 +107,7 @@ anzuerkennen. Z 2 gilt nur für Hochschullehrgänge, die an öffentlichen Pädag
 - 3. im Falle der Anerkennung privater Hochschullehrgänge die Bezeichnung der Hochschullehrgänge,
 - 4. Bezeichnung des akademischen Grades bzw. der akademischen Bezeichnung, der bzw. die nach Abschluss des Studiums verliehen werden soll,
 - 5. Dauer der Anerkennung.
-(2) Das zuständige Regierungsmitglied hat im Rahmen des Verfahrens zur Anerkennung einer privaten Pädagogischen Hochschule jedenfalls den örtlich zuständigen Landesschulrat und die Landesregierung anzuhören.
+(2) Das zuständige Regierungsmitglied hat im Rahmen des Verfahrens zur Anerkennung einer privaten Pädagogischen Hochschule jedenfalls die örtlich zuständige Bildungsdirektion und die Landesregierung anzuhören.
 (3) Änderungen von für die Anerkennung maßgeblichen Umständen oder Sachverhalten sind dem zuständigen Regierungsmitglied ohne Aufschub mitzuteilen.
 (4) Im Übrigen sind auf das Anerkennungsverfahren die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, anzuwenden.
 
@@ -185,7 +185,7 @@ anzuerkennen. Z 2 gilt nur für Hochschullehrgänge, die an öffentlichen Pädag
 wahrzunehmen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40202604","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40202622","since":"2019-01-01","amended_by":"BGBl. I Nr. 32/2018"} -->
 
 **Hochschulrat**
 § 12. (1) Der Hochschulrat besteht aus fünf Mitgliedern, die in verantwortungsvollen Positionen in der Gesellschaft, insbesondere der Pädagogik, der (Berufs-)bildung und der Wissenschaft tätig sind oder waren und auf Grund ihrer hervorragenden Kenntnisse und Erfahrungen einen Beitrag zur Erreichung der Ziele und Aufgaben der Pädagogischen Hochschule leisten können. Mitglieder des Hochschulrates sind
