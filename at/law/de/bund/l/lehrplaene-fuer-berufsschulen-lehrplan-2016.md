@@ -229,17 +229,17 @@ language_status: "official"
 <!-- {"label":"§ 3","id":"NOR40207918","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Zusätzliche Lehrplanbestimmungen**
-§ 3. (1) Soweit dies nicht bereits durch die in § 1 genannten Rahmenlehrpläne erfolgt, haben die Landesschulräte das Stundenausmaß sowie den Lehrstoff der einzelnen Unterrichtsgegenstände der in § 1 genannten Lehrpläne durch zusätzliche Lehrplanbestimmungen im vorgesehenen Rahmen auf die einzelnen Schulstufen aufzuteilen. Der Lehrstoff ist möglichst auf alle vorgesehenen Schulstufen aufzuteilen und kann näher detailliert werden. Darüber hinaus können auch die in den Bildungs- und Lehraufgaben definierten Lernergebnisse auf die einzelnen Schulstufen aufgeteilt und unter Berücksichtigung der Kompetenzstufen „Wiedergeben“, „Verstehen“, „Anwenden“, „Analysieren und Interpretieren“ sowie „Entwickeln“ näher detailliert werden.
-(1a) Die Landesschulräte werden ermächtigt, bei der Aufteilung des Stundenausmaßes das in den Rahmenlehrplänen vorgesehene Mindeststundenausmaß pro Schulstufe zu unterschreiten, wenn dies aus organisatorischen oder pädagogischen Gründen erforderlich ist. Es sind jedoch jedenfalls zumindest 280 Unterrichtsstunden pro Schulstufe vorzusehen.
-(2) Im Falle von zu geringen Schülerinnen- und Schülerzahlen werden die Landesschulräte ermächtigt, in Modul- oder Schwerpunktlehrberufen zusätzliche Lehrplanbestimmungen zu erlassen, durch die die Bildungs- und Lehraufgabe sowie der Lehrstoff der einzelnen Unterrichtsgegenstände von mehreren Modulen oder Schwerpunkten zusammengefasst wird.
-(3) Im Rahmen der zusätzlichen Lehrplanbestimmungen im Sinne des Abs. 1 haben die Landesschulräte für den oder die praktischen Unterrichtsgegenstand bzw. -gegenstände zusammen bis zu einem Drittel der Gesamtstundenzahl ohne Religionsunterricht vorzusehen. Die praktischen Unterrichtsgegenstände können jedoch zu Gunsten des fachtheoretischen Unterrichts entfallen, wenn eine betriebliche Ausbildung in Lehrwerkstätten erfolgt.
-(4) Die Landesschulräte werden ermächtigt, vom Gesamtstundenausmaß geringfügig abzuweichen, wenn dies aus organisatorischen Gründen erforderlich ist.
-(5) Die Landesschulräte werden ermächtigt, Lehrpläne für Berufsschulpflichtige zu erlassen, die gleichzeitig in zwei Lehrberufen ausgebildet werden. Dabei ist auf die für die einzelnen Lehrberufe vorgesehenen Lehrpläne Bedacht zu nehmen und vorzusehen, dass die Bildungs- und Lehraufgaben der Lehrpläne für beide Lehrberufe erreicht werden.
-(6) Im Rahmen der zusätzlichen Lehrplanbestimmungen im Sinne des Abs. 1 haben die Landesschulräte für jeden Lehrplan festzulegen, in welchen Pflichtgegenständen die gemäß § 46 Abs. 2 des Schulorganisationsgesetzes vorgesehenen Leistungsgruppen mit vertieftem und erweitertem Bildungsangebot zu führen sind. Dabei dürfen höchstens drei Pflichtgegenstände bestimmt werden. Wird für Leistungsgruppen ein erweitertes Bildungsangebot vorgesehen, ist die Führung des im Rahmenlehrplan jeweils unter „Erweitertes Bildungsangebot“ angegebenen Pflichtgegenstandes mit 40 Stunden vorzusehen; dieser ist in Verbindung mit dem in der Stundentafel festgelegten Pflichtgegenstand zu führen, wobei die Stundenzahl des zuletzt genannten Pflichtgegenstandes unter Beachtung der Gesamtstundenzahl entsprechend zu vermindern ist. Wird für Leistungsgruppen ein vertieftes Bildungsangebot vorgesehen, sind im Rahmen der zusätzlichen Lehrplanbestimmungen in den im Rahmenlehrplan dafür vorgesehenen Pflichtgegenständen die Bildungs- und Lehraufgabe sowie der Lehrstoff der Vertiefung vorzusehen. Werden in mehr als einem Pflichtgegenstand Leistungsgruppen geführt, ist die Kombination von vertieftem und erweitertem Bildungsangebot zulässig.
-(7) Die Landesschulräte werden ermächtigt, für körper- und sinnesbehinderte Schülerinnen und Schüler unter Berücksichtigung der Behinderung und der Förderungsmöglichkeiten sowie der grundsätzlichen Aufgabe der Berufsschule Abweichungen von den Lehrplänen vorzunehmen.
-(8) Die Landesschulräte werden ermächtigt, Lehrpläne für Berufsschulpflichtige zu erlassen, die in einer verkürzten Lehrzeit ausgebildet werden. Dabei ist auf den für den Lehrberuf verordneten Lehrplan Bedacht zu nehmen und vorzusehen, dass die Bildungs- und Lehraufgaben des verordneten Lehrplans erreicht werden.
-(9) Die Landesschulräte werden ermächtigt, nach den örtlichen Erfordernissen Lehrpläne für Freigegenstände und unverbindliche Übungen zu erlassen, wobei ein Freigegenstand oder eine unverbindliche Übung maximal 120 Unterrichtsstunden bezogen auf die Gesamtausbildungszeit umfassen darf.
-(10) Die Bildungsdirektion wird ermächtigt, für Schülerinnen und Schüler mit mangelnder Kenntnis der Unterrichtssprache Abweichungen von den Lehrplänen unter Berücksichtigung der sprachlichen Einschränkung, geeigneter Förderungsmöglichkeiten sowie der grundsätzlichen Aufgabe der Berufsschule vorzunehmen. Für den Unterricht im Rahmen von Deutschförderkursen werden die Landesschulräte ermächtigt, festzulegen, dass die Vermittlung der Kenntnis der Unterrichtssprache auf Basis des pädagogisch-didaktischen Konzepts des Pflichtgegenstandes Berufsbezogene Fremdsprache zu erfolgen hat.
+§ 3. (1) Soweit dies nicht bereits durch die in § 1 genannten Rahmenlehrpläne erfolgt, hat die Bildungsdirektion das Stundenausmaß sowie den Lehrstoff der einzelnen Unterrichtsgegenstände der in § 1 genannten Lehrpläne durch zusätzliche Lehrplanbestimmungen im vorgesehenen Rahmen auf die einzelnen Schulstufen aufzuteilen. Der Lehrstoff ist möglichst auf alle vorgesehenen Schulstufen aufzuteilen und kann näher detailliert werden. Darüber hinaus können auch die in den Bildungs- und Lehraufgaben definierten Lernergebnisse auf die einzelnen Schulstufen aufgeteilt und unter Berücksichtigung der Kompetenzstufen „Wiedergeben“, „Verstehen“, „Anwenden“, „Analysieren und Interpretieren“ sowie „Entwickeln“ näher detailliert werden.
+(1a) Die Bildungsdirektion wird ermächtigt, bei der Aufteilung des Stundenausmaßes das in den Rahmenlehrplänen vorgesehene Mindeststundenausmaß pro Schulstufe zu unterschreiten, wenn dies aus organisatorischen oder pädagogischen Gründen erforderlich ist. Es sind jedoch jedenfalls zumindest 280 Unterrichtsstunden pro Schulstufe vorzusehen.
+(2) Im Falle von zu geringen Schülerinnen- und Schülerzahlen wird die Bildungsdirektion ermächtigt, in Modul- oder Schwerpunktlehrberufen zusätzliche Lehrplanbestimmungen zu erlassen, durch die die Bildungs- und Lehraufgabe sowie der Lehrstoff der einzelnen Unterrichtsgegenstände von mehreren Modulen oder Schwerpunkten zusammengefasst wird.
+(3) Im Rahmen der zusätzlichen Lehrplanbestimmungen im Sinne des Abs. 1 hat die Bildungsdirektion für den oder die praktischen Unterrichtsgegenstand bzw. gegenstände zusammen bis zu einem Drittel der Gesamtstundenzahl ohne Religionsunterricht vorzusehen. Die praktischen Unterrichtsgegenstände können jedoch zu Gunsten des fachtheoretischen Unterrichts entfallen, wenn eine betriebliche Ausbildung in Lehrwerkstätten erfolgt.
+(4) Die Bildungsdirektion wird ermächtigt, vom Gesamtstundenausmaß geringfügig abzuweichen, wenn dies aus organisatorischen Gründen erforderlich ist.
+(5) Die Bildungsdirektion wird ermächtigt, Lehrpläne für Berufsschulpflichtige zu erlassen, die gleichzeitig in zwei Lehrberufen ausgebildet werden. Dabei ist auf die für die einzelnen Lehrberufe vorgesehenen Lehrpläne Bedacht zu nehmen und vorzusehen, dass die Bildungs- und Lehraufgaben der Lehrpläne für beide Lehrberufe erreicht werden.
+(6) Im Rahmen der zusätzlichen Lehrplanbestimmungen im Sinne des Abs. 1 hat die Bildungsdirektion für jeden Lehrplan festzulegen, in welchen Pflichtgegenständen die gemäß § 46 Abs. 2 des Schulorganisationsgesetzes vorgesehenen Leistungsgruppen mit vertieftem und erweitertem Bildungsangebot zu führen sind. Dabei dürfen höchstens drei Pflichtgegenstände bestimmt werden. Wird für Leistungsgruppen ein erweitertes Bildungsangebot vorgesehen, ist die Führung des im Rahmenlehrplan jeweils unter „Erweitertes Bildungsangebot“ angegebenen Pflichtgegenstandes mit 40 Stunden vorzusehen; dieser ist in Verbindung mit dem in der Stundentafel festgelegten Pflichtgegenstand zu führen, wobei die Stundenzahl des zuletzt genannten Pflichtgegenstandes unter Beachtung der Gesamtstundenzahl entsprechend zu vermindern ist. Wird für Leistungsgruppen ein vertieftes Bildungsangebot vorgesehen, sind im Rahmen der zusätzlichen Lehrplanbestimmungen in den im Rahmenlehrplan dafür vorgesehenen Pflichtgegenständen die Bildungs- und Lehraufgabe sowie der Lehrstoff der Vertiefung vorzusehen. Werden in mehr als einem Pflichtgegenstand Leistungsgruppen geführt, ist die Kombination von vertieftem und erweitertem Bildungsangebot zulässig.
+(7) Die Bildungsdirektion wird ermächtigt, für körper- und sinnesbehinderte Schülerinnen und Schüler unter Berücksichtigung der Behinderung und der Förderungsmöglichkeiten sowie der grundsätzlichen Aufgabe der Berufsschule Abweichungen von den Lehrplänen vorzunehmen.
+(8) Die Bildungsdirektion wird ermächtigt, Lehrpläne für Berufsschulpflichtige zu erlassen, die in einer verkürzten Lehrzeit ausgebildet werden. Dabei ist auf den für den Lehrberuf verordneten Lehrplan Bedacht zu nehmen und vorzusehen, dass die Bildungs- und Lehraufgaben des verordneten Lehrplans erreicht werden.
+(9) Die Bildungsdirektion wird ermächtigt, nach den örtlichen Erfordernissen Lehrpläne für Freigegenstände und unverbindliche Übungen zu erlassen, wobei ein Freigegenstand oder eine unverbindliche Übung maximal 120 Unterrichtsstunden bezogen auf die Gesamtausbildungszeit umfassen darf.
+(10) Die Bildungsdirektion wird ermächtigt, für Schülerinnen und Schüler mit mangelnder Kenntnis der Unterrichtssprache Abweichungen von den Lehrplänen unter Berücksichtigung der sprachlichen Einschränkung, geeigneter Förderungsmöglichkeiten sowie der grundsätzlichen Aufgabe der Berufsschule vorzunehmen. Für den Unterricht im Rahmen von Deutschförderkursen wird die Bildungsdirektion ermächtigt, festzulegen, dass die Vermittlung der Kenntnis der Unterrichtssprache auf Basis des pädagogisch-didaktischen Konzepts des Pflichtgegenstandes Berufsbezogene Fremdsprache zu erfolgen hat.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40207719","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
@@ -269,7 +269,7 @@ festzulegen. Darüber hinaus können zur Erlangung der festgelegten Ausbildungsz
 <!-- {"label":"§ 6","id":"NOR40207919","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Inkrafttreten; Außerkraftreten**
-§ 6. (1) Die Landesschulräte werden gemäß § 6 Abs. 1 des Schulorganisationsgesetzes ermächtigt, die in den nachstehenden Absätzen vorgesehenen Inkrafttretenstermine um bis zu einem Jahr zu verschieben, soweit dies aus organisatorischen Gründen (zB aus Gründen der Lehrerinnen- und Lehrerversorgung oder aus räumlichen Gründen) erforderlich ist. Gleichzeitig ist ein in diesem Zusammenhang allenfalls erforderliches Verschieben des Außerkrafttretens von Anlagen gemäß den nachstehenden Absätzen vorzunehmen.
+§ 6. (1) Die Bildungsdirektion wird gemäß § 6 Abs. 1 des Schulorganisationsgesetzes ermächtigt, die in den nachstehenden Absätzen vorgesehenen Inkrafttretenstermine um bis zu einem Jahr zu verschieben, soweit dies aus organisatorischen Gründen (zB aus Gründen der Lehrerinnen- und Lehrerversorgung oder aus räumlichen Gründen) erforderlich ist. Gleichzeitig ist ein in diesem Zusammenhang allenfalls erforderliches Verschieben des Außerkrafttretens von Anlagen gemäß den nachstehenden Absätzen vorzunehmen.
 (2) Diese Verordnung sowie die in den Anlagen enthaltenen Rahmenlehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) in der Fassung der Verordnung BGBl. II Nr. 211/2016 treten hinsichtlich der 1. Klasse mit 1. September 2016, hinsichtlich der 2. Klasse mit 1. September 2017, hinsichtlich der 3. Klasse mit 1. September 2018 und hinsichtlich der 4. Klasse mit 1. September 2019 in Kraft.
 (3) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 212/2017 treten wie folgt in Kraft:
 - 1. § 1, die Anlagen 65, 129, 158 und 166 bis 196 (mit Ausnahme der Lehrpläne für den Religionsunterricht) treten hinsichtlich der 1. Klasse mit 1. September 2017, hinsichtlich der 2. Klasse mit 1. September 2018, hinsichtlich der 3. Klasse mit 1. September 2019 und hinsichtlich der 4. Klasse mit 1. September 2020 klassenweise aufsteigend in Kraft.
@@ -344,7 +344,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 120 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Archiv-, Bibliotheks- und Informationswesen“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -1101,7 +1101,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Optik“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -1907,7 +1907,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 – 1 440 Unterrichtsstunden
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 200 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Bankbetriebslehre“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -2641,7 +2641,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Bautechnik“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -3369,7 +3369,7 @@ Gesamtstundenzahl: 2 Schulstufen zu insgesamt 800 Unterrichtsstunden (ohne Relig
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 20 Unterrichtsstunden vorzusehen.
@@ -4109,7 +4109,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht sowohl in der Stundentafel I als auch in der Stundentafel II in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -5010,7 +5010,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fotografie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -5686,7 +5686,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Technische Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -6490,7 +6490,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachtechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -7178,7 +7178,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Technologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -7939,7 +7939,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 200 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Betriebsdienstleistungsorganisation“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -8644,7 +8644,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 200 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Logistik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -9402,7 +9402,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -10119,7 +10119,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 500 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Schiffstouristik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -10929,7 +10929,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachtechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -11652,7 +11652,7 @@ Gesamtstundenzahl: 2 Schulstufen zu insgesamt 800 Unterrichtsstunden (ohne Relig
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde und Produktionstechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 20 Unterrichtsstunden vorzusehen.
@@ -12340,7 +12340,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -13123,7 +13123,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -13889,7 +13889,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 120 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Literatur und Kultur“ und „Buchmarkt und Medien“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -14666,7 +14666,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 120 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Literatur und Kultur“ und „Buchmarkt und Medien“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -15442,7 +15442,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 120 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Literatur und Kultur“ und „Buchmarkt und Medien“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -16222,7 +16222,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Waffentechnik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -16957,7 +16957,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 200 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Organisation und Management“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -18425,7 +18425,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Mechanische Technologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -19156,7 +19156,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachtechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -19908,7 +19908,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -20628,7 +20628,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 120 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Somatologie und Gesundheitslehre“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -21456,7 +21456,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 380 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Drucktechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -22282,7 +22282,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 380 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Druckvorstufentechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -23070,7 +23070,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 200 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Einkaufsmanagement“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -23805,7 +23805,7 @@ Gesamtstundenzahl: 4 Schulstufen zu insgesamt 1 620 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Angewandte Elektrotechnik und Elektronik“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in der Stundentafel I in Summe mindestens 40 Unterrichtsstunden und in der Stundentafel II in Summe mindestens 80 Unterrichtsstunden vorzusehen.
@@ -24911,7 +24911,7 @@ Gesamtstundenzahl: 4 Schulstufen zu insgesamt 1 620 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Elektrotechnik und Angewandte Mathematik“ und „Spezielle Technologie“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in der Stundentafel I in Summe mindestens 40 Unterrichtsstunden und in der Stundentafel II in Summe mindestens 80 Unterrichtsstunden vorzusehen.
@@ -25822,7 +25822,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Entsorgungs- und Umwelttechnik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -26609,7 +26609,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Entsorgungs- und Umwelttechnik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -27395,7 +27395,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachtechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -28117,7 +28117,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachkunde“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -28851,7 +28851,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Technologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -29617,7 +29617,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 200 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Finanz- und Rechnungswesen“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -30323,7 +30323,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 – 1 440 Unterrichtsstunden
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 200 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Finanzdienstleistungskunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -31057,7 +31057,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Bewegungs- und Trainingslehre“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -31831,7 +31831,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 320 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 120 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Foto- und Multimediatechnik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -32561,7 +32561,7 @@ Gesamtstundenzahl: 2 Schulstufen zu insgesamt 800 Unterrichtsstunden (ohne Relig
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 20 Unterrichtsstunden vorzusehen.
@@ -33246,7 +33246,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachtechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -33942,7 +33942,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -34607,7 +34607,7 @@ Gesamtstundenzahl: 4 Schulstufen zu insgesamt 1 620 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Gießtechnik“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 80 Unterrichtsstunden vorzusehen.
@@ -35364,7 +35364,7 @@ Gesamtstundenzahl: 4 Schulstufen zu insgesamt 1 620 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachtechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in der Stundentafel I in Summe mindestens 40 Unterrichtsstunden und in der Stundentafel II in Summe mindestens 80 Unterrichtsstunden vorzusehen.
@@ -36301,7 +36301,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachtechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -36996,7 +36996,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachtechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -37692,7 +37692,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Gleisbautechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -38445,7 +38445,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -39164,7 +39164,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachtechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -39893,7 +39893,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachtechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -40558,7 +40558,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachtechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -41223,7 +41223,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachtechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -41940,7 +41940,7 @@ Gesamtstundenzahl: 4 Schulstufen zu insgesamt 1 620 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Holztechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Der Pflichtgegenstand „Produktgestaltung und Konstruktion“ ist ausschließlich für das Spezialmodul „Design und Konstruktion“ in der vierten Schulstufe zu führen.
@@ -42727,7 +42727,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -43438,7 +43438,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 180 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Betriebsorganisation, Tourismus und Marketing“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -44223,7 +44223,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Mechanische Technologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -44977,7 +44977,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 200 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Immobilienmanagement“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -45684,7 +45684,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 200 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Warensystematik und -management“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -46393,7 +46393,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 560 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Angewandte Physik und Angewandte Mathematik“ und „Informatik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -47166,7 +47166,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 560 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Angewandte Physik und Angewandte Mathematik“ und „Netzwerktechnik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -47942,7 +47942,7 @@ Gesamtstundenzahl: 4 Schulstufen zu insgesamt 1 620 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Angewandte Installationstechnik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in der Stundentafel I in Summe mindestens 40 Unterrichtsstunden und in der Stundentafel II in Summe mindestens 80 Unterrichtsstunden vorzusehen.
@@ -48951,7 +48951,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -49693,7 +49693,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Kälte- und Klimatechnik“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -50496,7 +50496,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachtechnologie und Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -51209,7 +51209,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachtechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -52005,7 +52005,7 @@ Gesamtstundenzahl: 2 Schulstufen zu insgesamt 840 Unterrichtsstunden (ohne Relig
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachtechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 20 Unterrichtsstunden vorzusehen.
@@ -52673,7 +52673,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 380 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Naturwissenschaftliche Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -53388,7 +53388,7 @@ Gesamtstundenzahl: 4 Schulstufen zu insgesamt 1 620 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Technologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -54286,7 +54286,7 @@ Gesamtstundenzahl: 2 Schulstufen zu insgesamt 800 Unterrichtsstunden (ohne Relig
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 20 Unterrichtsstunden vorzusehen.
@@ -55015,7 +55015,7 @@ Gesamtstundenzahl: 4 Schulstufen zu insgesamt 1 620 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachtechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Der Pflichtgegenstand „Kraftfahrzeugtechnisches Labor“ kann zu Gunsten der Pflichtgegenstände „Fachpraktikum“ und „Projektpraktikum“ gekürzt werden, wobei 200 Unterrichtsstunden nicht unterschritten werden dürfen.
@@ -56091,7 +56091,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Technologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -56880,7 +56880,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachtechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -57637,7 +57637,7 @@ Gesamtstundenzahl: 4 Schulstufen zu insgesamt 1 620 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachtechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 80 Unterrichtsstunden vorzusehen.
@@ -58398,7 +58398,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachkunde“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -59126,7 +59126,7 @@ Gesamtstundenzahl: 4 Schulstufen zu insgesamt 1 620 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Laborkunde“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei zumindest einer dieser Pflichtgegenstände in zwei Leistungsgruppen zu führen ist.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -60014,7 +60014,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachtechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -60705,7 +60705,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß §47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Technologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -61692,7 +61692,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Lebensmitteltechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -62536,7 +62536,7 @@ Gesamtstundenzahl: 2 Schulstufen zu insgesamt 800 Unterrichtsstunden (ohne Relig
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde und Produktionstechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 20 Unterrichtstunden vorzusehen.
@@ -63226,7 +63226,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -64043,7 +64043,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 500 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachtechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -64905,7 +64905,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachtechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 60 Unterrichtsstunden vorzusehen.
@@ -65598,7 +65598,7 @@ Gesamtstundenzahl: 2 Schulstufen zu insgesamt 800 Unterrichtsstunden (ohne Relig
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Anatomie und Physiologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 20 Unterrichtsstunden vorzusehen.
@@ -66289,7 +66289,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Bautechnik“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -67114,7 +67114,7 @@ Gesamtstundenzahl: 4 Schulstufen zu insgesamt 1 620 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Mechatronische Technologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -68258,7 +68258,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 380 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Multimediatechnik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -68968,7 +68968,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 380 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Multimediatechnik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -69673,7 +69673,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 380 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Multimediatechnik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -70378,7 +70378,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 120 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Medizinprodukteberatung“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -71120,7 +71120,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Mechanische Technologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Der Pflichtgegenstand „Laboratoriumsübungen“ kann zu Gunsten des Pflichtgegenstandes „Fachpraktikum“ gekürzt werden, wobei 160 Unterrichtsstunden nicht unterschritten werden dürfen.
@@ -71860,7 +71860,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -72602,7 +72602,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Gießtechnik“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -73338,7 +73338,7 @@ Gesamtstundenzahl: 4 Schulstufen zu insgesamt 1 620 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Mechanische Technologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Der Pflichtgegenstand „Laboratoriumsübungen“ kann zu Gunsten des Pflichtgegenstandes „Fachpraktikum“ gekürzt werden, wobei 160 Unterrichtsstunden nicht unterschritten werden dürfen.
@@ -74785,7 +74785,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Mechanische Technologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -75479,7 +75479,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -76363,7 +76363,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 120 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Mobilitätsmanagement“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -77116,7 +77116,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Mechanische Technologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -77852,7 +77852,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 600 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Physikalische und chemische Technologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 80 Unterrichtsstunden vorzusehen.
@@ -78636,7 +78636,7 @@ Gesamtstundenzahl: 2 Schulstufen zu insgesamt 840 Unterrichtsstunden (ohne Relig
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 20 Unterrichtsstunden vorzusehen.
@@ -79318,7 +79318,7 @@ Gesamtstundenzahl: 2 Schulstufen zu insgesamt 800 Unterrichtsstunden (ohne Relig
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 20 Unterrichtsstunden vorzusehen.
@@ -80003,7 +80003,7 @@ Gesamtstundenzahl: 4 Schulstufen zu insgesamt 1 620 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachtechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -80749,7 +80749,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 380 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Naturwissenschaftliche Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -81462,7 +81462,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -82148,7 +82148,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Technologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -82932,7 +82932,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 620 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Papiertechnik“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -83634,7 +83634,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 200 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Personaldienstleistungen und -management“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -84344,7 +84344,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -85054,7 +85054,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Pharmatechnik“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -85832,7 +85832,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 120 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Gesundheitslehre“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -86673,7 +86673,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Werkstoffkunde“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -87372,7 +87372,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachtechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -88101,7 +88101,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachtechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 60 Unterrichtsstunden vorzusehen.
@@ -88786,7 +88786,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Technologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtstunden vorzusehen.
@@ -89581,7 +89581,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachtechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -90396,7 +90396,7 @@ Gesamtstundenzahl: 2 Schulstufen zu insgesamt 840 Unterrichtsstunden (ohne Relig
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 20 Unterrichtsstunden vorzusehen.
@@ -91056,7 +91056,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 200 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Rechtskanzleiorganisation und Management“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -91764,7 +91764,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachkunde“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -92561,7 +92561,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 120 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Reisebüromanagement“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -93355,7 +93355,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Chemikalien- und Hilfsmittelkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -94895,7 +94895,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Mechanische Technologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -95630,7 +95630,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -96315,7 +96315,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -97002,7 +97002,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 480 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Mechanische Technologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -97813,7 +97813,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -98558,7 +98558,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachtechnologie und Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -99394,7 +99394,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 120 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Speditionsmanagement“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -100174,7 +100174,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 120 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Logistikmanagement“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -100955,7 +100955,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachtechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -101689,7 +101689,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 200 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Sportadministration und Management“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -102396,7 +102396,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Bautechnik“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -103208,7 +103208,7 @@ Gesamtstundenzahl: 2 Schulstufen zu insgesamt 800 Unterrichtsstunden (ohne Relig
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 20 Unterrichtsstunden vorzusehen.
@@ -103861,7 +103861,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 200 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Abgabe- und Finanzwesen“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -104570,7 +104570,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachtechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -105401,7 +105401,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -106166,7 +106166,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachtechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 60 Unterrichtsstunden vorzusehen.
@@ -106886,7 +106886,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 500 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Technologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektlabor“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -107654,7 +107654,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -108360,7 +108360,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -109186,7 +109186,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachtechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -109898,7 +109898,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachtechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 120 Unterrichtsstunden vorzusehen.
@@ -111415,7 +111415,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 280 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Tiermedizin“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -112253,7 +112253,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachtechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -113039,7 +113039,7 @@ Gesamtstundenzahl: 4 Schulstufen zu insgesamt 1 620 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachtechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 100 Unterrichtsstunden vorzusehen.
@@ -113865,7 +113865,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Technologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -114605,7 +114605,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 500 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -115431,7 +115431,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 560 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -116238,7 +116238,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Geräte- und Maschinenkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -117008,7 +117008,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachtechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -117688,7 +117688,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Vermessungskunde“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -118423,7 +118423,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Verpackungstechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -119285,7 +119285,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 200 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Versicherungslehre“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -120023,7 +120023,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 200 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Verwaltungsorganisation“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -120730,7 +120730,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachtechnologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -121447,7 +121447,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Mechanische Technologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -122144,7 +122144,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Waffentechnik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -122885,7 +122885,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Holzbearbeitungstechnik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -123600,7 +123600,7 @@ Gesamtstundenzahl: 3 ½ Schulstufen zu insgesamt 1 440 Unterrichtsstunden (ohne 
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Werkstoffkunde“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektlabor“ sind im Fachunterricht in der Stundentafel I in Summe mindestens 40 Unterrichtsstunden und in der Stundentafel II in Summe mindestens 60 Unterrichtsstunden vorzusehen.
@@ -125146,7 +125146,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Technologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -125899,7 +125899,7 @@ Gesamtstundenzahl: 4 Schulstufen zu insgesamt 1 620 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Technologie“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -126675,7 +126675,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde und Bäckereitechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -127364,7 +127364,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Naturwissenschaftliche Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -128070,7 +128070,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Chemie und Physik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -128851,7 +128851,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -129553,7 +129553,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Chemie und Physik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -130232,7 +130232,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 120 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „IT-Systemkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Bei einer Gesamtstundenanzahl von mehr als 1 080 Unterrichtsstunden ist der Kompetenzbereich „Projektpraktikum“ zu führen und hat in Summe mindestens 40 Unterrichtsstunden zu umfassen.
@@ -131006,7 +131006,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 120 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Verkaufskompetenz und Persönlichkeitsentwicklung“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -131889,7 +131889,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fleischtechnologie“ und „Tier- und Fleischkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -132607,7 +132607,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fleischtechnologie“ und „Tier- und Fleischkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -133330,7 +133330,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Fachkunde“ und „Pflanzenkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 100 Unterrichtsstunden vorzusehen.
@@ -134023,7 +134023,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -134714,7 +134714,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -135406,7 +135406,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -136133,7 +136133,7 @@ Gesamtstundenzahl: 4 Schulstufen zu insgesamt 1 620 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Für den Pflichtgegenstand „Interkulturelle Kompetenz und Professionalität“ sind zumindest 40 Unterrichtsstunden in der ersten Schulstufe vorzusehen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
@@ -136913,7 +136913,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -137629,7 +137629,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 120 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Beschaffungs-, Lager- und Absatzmanagement“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -138385,7 +138385,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -139105,7 +139105,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Naturwissenschaftliche Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -139818,7 +139818,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Naturwissenschaftliche Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -140529,7 +140529,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 120 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Betriebsorganisation, Tourismus und Marketing“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -141310,7 +141310,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -142001,7 +142001,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Für den Pflichtgegenstand „Interkulturelle Kompetenz und Professionalität“ sind zumindest 40 Unterrichtsstunden in der ersten Schulstufe vorzusehen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
@@ -142722,7 +142722,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde und Konditoreitechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -143423,7 +143423,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtstunden vorzusehen.
@@ -144118,7 +144118,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -144813,7 +144813,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Das Stundenausmaß für die Freigegenstände „Lebende Fremdsprache“, „Deutsch“ und „Angewandte Mathematik“ sowie für die Unverbindlichen Übungen „Bewegung und Sport“ und „Angewandte Informatik“ beträgt an
@@ -145592,7 +145592,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Für den Pflichtgegenstand „Interkulturelle Kompetenz und Professionalität“ sind zumindest 40 Unterrichtsstunden in der ersten Schulstufe vorzusehen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
@@ -146309,7 +146309,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Unterrichtsgegenstand „Fachtechnologie“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -147026,7 +147026,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Naturwissenschaftliche Fachkunde“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -147751,7 +147751,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Für den Pflichtgegenstand „Interkulturelle Kompetenz und Professionalität“ sind zumindest 40 Unterrichtsstunden in der ersten Schulstufe vorzusehen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Ernährungslehre und Produktkunde“ und „Betriebs-, Hygiene- und Qualitätsmanagement“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
@@ -148499,7 +148499,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 120 Unterrichtsstunden.
 Im Fachunterricht ist der Pflichtgegenstand „Verkaufskompetenz und Persönlichkeitsentwicklung“ in Leistungsgruppen mit vertieftem Bildungsangebot zu führen.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
