@@ -210,12 +210,12 @@ language_status: "official"
 § 43. Wird jemandem das Recht zur Führung seines Namens bestritten oder wird er durch unbefugten Gebrauch seines Namens (Decknamens) beeinträchtigt, so kann er auf Unterlassung und bei Verschulden auf Schadenersatz klagen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12017734","since":"1812-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR40199479","since":"2019-01-01","amended_by":"BGBl. I Nr. 161/2017"} -->
 
 **Zweytes Hauptstück.**
 **Von dem Eherechte.**
 **Begriff der Ehe,**
-§ 44. Die Familien-Verhältnisse werden durch den Ehevertrag gegründet. In dem Ehevertrage erklären zwey Personen verschiedenen Geschlechtes gesetzmäßig ihren Willen, in unzertrennlicher Gemeinschaft zu leben, Kinder zu zeugen, sie zu erziehen, und sich gegenseitigen Beystand zu leisten.
+§ 44. Die Familien-Verhältnisse werden durch den Ehevertrag gegründet. In dem Ehevertrage erklären zwey Personen gesetzmäßig ihren Willen, in unzertrennlicher Gemeinschaft zu leben, Kinder zu zeugen, sie zu erziehen, und sich gegenseitigen Beystand zu leisten.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12017735","since":"1812-01-01"} -->
