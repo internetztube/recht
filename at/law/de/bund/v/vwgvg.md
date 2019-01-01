@@ -27,15 +27,14 @@ language_status: "official"
 § 2. Soweit die Bundes- oder Landesgesetze nicht die Entscheidung durch den Senat vorsehen, entscheidet das Verwaltungsgericht durch Einzelrichter (Rechtspfleger).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40153318","since":"2014-01-01","amended_by":"BGBl. I Nr. 122/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40196843","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Örtliche Zuständigkeit**
 § 3. (1) Sofern die Rechtssache nicht zur Zuständigkeit des Bundesverwaltungsgerichtes gehört, ist in Rechtssachen in den Angelegenheiten, in denen die Vollziehung Landessache ist, das Verwaltungsgericht im Land zuständig.
 (2) Im Übrigen richtet sich die örtliche Zuständigkeit in Rechtssachen, die nicht zur Zuständigkeit des Bundesverwaltungsgerichtes gehören,
 - 1. in den Fällen des Art. 130 Abs. 1 Z 1 und 3 des Bundes-Verfassungsgesetzes – B-VG, BGBl. Nr. 1/1930, nach § 3 Z 1, 2 und 3 mit Ausnahme des letzten Halbsatzes des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51/1991, in Verwaltungsstrafsachen jedoch nach dem Sitz der Behörde, die den Bescheid erlassen bzw. nicht erlassen hat;
 - 2. in den Fällen des Art. 130 Abs. 1 Z 2 B-VG nach dem Ort, an dem die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt begonnen wurde, wenn diese jedoch im Ausland ausgeübt wurde, danach, wo das ausübende Organ die Bundesgrenze überschritten hat;
-- 3. in den Fällen des Art. 130 Abs. 1 Z 4 B-VG nach dem Sitz der Behörde, deren Organ die Weisung erteilt hat;
-- 4. in den Fällen des Art. 130 Abs. 2 Z 1 B-VG nach dem Ort, an dem das Verhalten gesetzt wurde.
+- 3. in den Fällen des Art. 130 Abs. 2 Z 1 B-VG nach dem Ort, an dem das Verhalten gesetzt wurde.
 (3) Lässt sich die Zuständigkeit nicht gemäß Abs. 1 oder 2 bestimmen, ist das Verwaltungsgericht im Land Wien zuständig.
 
 ## § 4
@@ -64,7 +63,7 @@ language_status: "official"
 § 6. Mitglieder des Verwaltungsgerichtes, fachkundige Laienrichter und Rechtspfleger haben sich unter Anzeige an den Präsidenten der Ausübung ihres Amtes wegen Befangenheit zu enthalten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40147920","since":"2014-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40235305","since":"2019-01-01","amended_by":"BGBl. I Nr. 109/2021"} -->
 
 **2. Hauptstück**
 **Verfahren**
@@ -106,11 +105,11 @@ language_status: "official"
 (10) Der Aufwand ist von jenem Rechtsträger zu tragen, in dessen Namen das Verwaltungsgericht in der Angelegenheit handelt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40147922","since":"2014-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40196845","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Inhalt der Beschwerde**
 § 9. (1) Die Beschwerde hat zu enthalten:
-- 1. die Bezeichnung des angefochtenen Bescheides, der angefochtenen Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt oder der angefochtenen Weisung,
+- 1. die Bezeichnung des angefochtenen Bescheides oder der angefochtenen Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt,
 - 2. die Bezeichnung der belangten Behörde,
 - 3. die Gründe, auf die sich die Behauptung der Rechtswidrigkeit stützt,
 - 4. das Begehren und
@@ -118,10 +117,9 @@ language_status: "official"
 (2) Belangte Behörde ist
 - 1. in den Fällen des Art. 130 Abs. 1 Z 1 B-VG jene Behörde, die den angefochtenen Bescheid erlassen hat,
 - 2. in den Fällen des Art. 130 Abs. 1 Z 2 B-VG jene Behörde, der die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt zuzurechnen ist,
-- 3. in den Fällen des Art. 130 Abs. 1 Z 3 B-VG jene Behörde, die den Bescheid nicht erlassen hat,
-- 4. in den Fällen des Art. 130 Abs. 1 Z 4 B-VG jene Behörde, deren Organ die Weisung erteilt hat, und
-- 5. in den Fällen des Art. 130 Abs. 2 Z 1 B-VG jene Behörde, die das Verhalten gesetzt hat.
-(3) Soweit bei Beschwerden gegen Bescheide gemäß Art. 130 Abs. 1 Z 1 B-VG und gegen Weisungen gemäß Art. 130 Abs. 1 Z 4 B-VG eine Verletzung des Beschwerdeführers in Rechten nicht in Betracht kommt, tritt an die Stelle der Gründe, auf die sich die Behauptung der Rechtswidrigkeit stützt, die Erklärung über den Umfang der Anfechtung.
+- 3. in den Fällen des Art. 130 Abs. 1 Z 3 B-VG jene Behörde, die den Bescheid nicht erlassen hat, und
+- 4. in den Fällen des Art. 130 Abs. 2 Z 1 B-VG jene Behörde, die das Verhalten gesetzt hat.
+(3) Soweit bei Beschwerden gegen Bescheide gemäß Art. 130 Abs. 1 Z 1 B-VG eine Verletzung des Beschwerdeführers in Rechten nicht in Betracht kommt, tritt an die Stelle der Gründe, auf die sich die Behauptung der Rechtswidrigkeit stützt, die Erklärung über den Umfang der Anfechtung.
 (4) Bei Beschwerden gegen die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt gemäß Art. 130 Abs. 1 Z 2 B-VG tritt an die Stelle der Bezeichnung der belangten Behörde, soweit dies zumutbar ist, eine Angabe darüber, welches Organ die Maßnahme gesetzt hat.
 (5) Bei Beschwerden wegen Verletzung der Entscheidungspflicht gemäß Art. 130 Abs. 1 Z 3 B-VG entfallen die Angaben nach Abs. 1 Z 1 bis 3 und 5. Als belangte Behörde ist die Behörde zu bezeichnen, deren Entscheidung in der Rechtssache begehrt wurde. Ferner ist glaubhaft zu machen, dass die Frist zur Erhebung der Säumnisbeschwerde gemäß § 8 Abs. 1 abgelaufen ist.
 
@@ -146,22 +144,21 @@ language_status: "official"
 § 12. Bis zur Vorlage der Beschwerde an das Verwaltungsgericht sind die Schriftsätze bei der belangten Behörde einzubringen. Dies gilt nicht in Rechtssachen gemäß Art. 130 Abs. 1 Z 2 B-VG.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40189038","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 13","id":"NOR40196846","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Aufschiebende Wirkung**
 § 13. (1) Eine rechtzeitig eingebrachte und zulässige Beschwerde gemäß Art. 130 Abs. 1 Z 1 B-VG hat aufschiebende Wirkung.
 (2) Die Behörde kann die aufschiebende Wirkung mit Bescheid ausschließen, wenn nach Abwägung der berührten öffentlichen Interessen und Interessen anderer Parteien der vorzeitige Vollzug des angefochtenen Bescheides oder die Ausübung der durch den angefochtenen Bescheid eingeräumten Berechtigung wegen Gefahr im Verzug dringend geboten ist. Ein solcher Ausspruch ist tunlichst schon in den über die Hauptsache ergehenden Bescheid aufzunehmen.
-(3) Beschwerden gemäß Art. 130 Abs. 1 Z 4 B-VG haben keine aufschiebende Wirkung. Die Behörde hat jedoch auf Antrag des Beschwerdeführers die aufschiebende Wirkung mit Bescheid zuzuerkennen, wenn dem nicht zwingende öffentliche Interessen entgegenstehen und nach Abwägung der berührten öffentlichen Interessen und Interessen anderer Parteien mit der sofortigen Verbindlichkeit der Weisung oder mit dem Andauern des Verhaltens der Behörde für den Beschwerdeführer ein unverhältnismäßiger Nachteil verbunden wäre.
-(4) Die Behörde kann Bescheide gemäß Abs. 2 und 3 von Amts wegen oder auf Antrag einer Partei aufheben oder abändern, wenn sich der maßgebliche Sachverhalt so geändert hat, dass seine neuerliche Beurteilung einen im Hauptinhalt des Spruchs anderslautenden Bescheid zur Folge hätte.
-(5) Die Beschwerde gegen einen Bescheid gemäß Abs. 2 oder 3 hat keine aufschiebende Wirkung. Sofern die Beschwerde nicht als verspätet oder unzulässig zurückzuweisen ist, hat die Behörde dem Verwaltungsgericht die Beschwerde unter Anschluss der Akten des Verfahrens unverzüglich vorzulegen. Das Verwaltungsgericht hat über die Beschwerde ohne weiteres Verfahren unverzüglich zu entscheiden und der Behörde, wenn diese nicht von der Erlassung einer Beschwerdevorentscheidung absieht, die Akten des Verfahrens zurückzustellen.
+(3) Die Behörde kann Bescheide gemäß Abs. 2 von Amts wegen oder auf Antrag einer Partei aufheben oder abändern, wenn sich der maßgebliche Sachverhalt so geändert hat, dass seine neuerliche Beurteilung einen im Hauptinhalt des Spruchs anderslautenden Bescheid zur Folge hätte.
+(4) Die Beschwerde gegen einen Bescheid gemäß Abs. 2 hat keine aufschiebende Wirkung. Sofern die Beschwerde nicht als verspätet oder unzulässig zurückzuweisen ist, hat die Behörde dem Verwaltungsgericht die Beschwerde unter Anschluss der Akten des Verfahrens unverzüglich vorzulegen. Das Verwaltungsgericht hat über die Beschwerde ohne weiteres Verfahren unverzüglich zu entscheiden und der Behörde, wenn diese nicht von der Erlassung einer Beschwerdevorentscheidung absieht, die Akten des Verfahrens zurückzustellen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40147927","since":"2014-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40196847","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Beschwerdevorentscheidung**
 § 14. (1) Im Verfahren über Beschwerden gemäß Art. 130 Abs. 1 Z 1 B-VG steht es der Behörde frei, den angefochtenen Bescheid innerhalb von zwei Monaten aufzuheben, abzuändern oder die Beschwerde zurückzuweisen oder abzuweisen (Beschwerdevorentscheidung). § 27 ist sinngemäß anzuwenden.
 (2) Will die Behörde von der Erlassung einer Beschwerdevorentscheidung absehen, hat sie dem Verwaltungsgericht die Beschwerde unter Anschluss der Akten des Verwaltungsverfahrens vorzulegen.
-(3) Im Verfahren über Beschwerden gemäß Art. 130 Abs. 1 Z 4 B-VG hat die Behörde dem Verwaltungsgericht die Beschwerde unter Anschluss der Akten des Verwaltungsverfahrens vorzulegen.
+(Anm.: Abs. 3 aufgehoben durch Art. 5 Z 11, BGBl. I Nr. 138/2017)
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40153320","since":"2014-01-01","amended_by":"BGBl. I Nr. 122/2013"} -->
@@ -232,12 +229,12 @@ belangte Behörde ist.
 § 23. Das Verwaltungsgericht ist berechtigt, auch Personen, die ihren Aufenthalt (Sitz) außerhalb des Sprengels des Verwaltungsgerichtes haben und deren Erscheinen nötig ist, vorzuladen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40189039","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 24","id":"NOR40196848","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Verhandlung**
 § 24. (1) Das Verwaltungsgericht hat auf Antrag oder, wenn es dies für erforderlich hält, von Amts wegen eine öffentliche mündliche Verhandlung durchzuführen.
 (2) Die Verhandlung kann entfallen, wenn
-- 1. der das vorangegangene Verwaltungsverfahren einleitende Antrag der Partei oder die Beschwerde zurückzuweisen ist oder bereits auf Grund der Aktenlage feststeht, dass der mit Beschwerde angefochtene Bescheid aufzuheben, die angefochtene Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt oder die angefochtene Weisung für rechtswidrig zu erklären ist oder
+- 1. der das vorangegangene Verwaltungsverfahren einleitende Antrag der Partei oder die Beschwerde zurückzuweisen ist oder bereits auf Grund der Aktenlage feststeht, dass der mit Beschwerde angefochtene Bescheid aufzuheben oder die angefochtene Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt für rechtswidrig zu erklären ist oder
 - 2. die Säumnisbeschwerde zurückzuweisen oder abzuweisen ist;
 - 3. wenn die Rechtssache durch einen Rechtspfleger erledigt wird.
 (3) Der Beschwerdeführer hat die Durchführung einer Verhandlung in der Beschwerde oder im Vorlageantrag zu beantragen. Den sonstigen Parteien ist Gelegenheit zu geben, binnen angemessener, zwei Wochen nicht übersteigender Frist einen Antrag auf Durchführung einer Verhandlung zu stellen. Ein Antrag auf Durchführung einer Verhandlung kann nur mit Zustimmung der anderen Parteien zurückgezogen werden.
@@ -274,13 +271,13 @@ belangte Behörde ist.
 (5) Die Abs. 1 bis 4 gelten auch für Beteiligte.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40147940","since":"2014-01-01"} -->
+<!-- {"label":"§ 27","id":"NOR40196849","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Prüfungsumfang**
-§ 27. Soweit das Verwaltungsgericht nicht Rechtswidrigkeit wegen Unzuständigkeit der Behörde gegeben findet, hat es den angefochtenen Bescheid, die angefochtene Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt und die angefochtene Weisung auf Grund der Beschwerde (§ 9 Abs. 1 Z 3 und 4) oder auf Grund der Erklärung über den Umfang der Anfechtung (§ 9 Abs. 3) zu überprüfen.
+§ 27. Soweit das Verwaltungsgericht nicht Rechtswidrigkeit wegen Unzuständigkeit der Behörde gegeben findet, hat es den angefochtenen Bescheid und die angefochtene Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt auf Grund der Beschwerde (§ 9 Abs. 1 Z 3 und 4) oder auf Grund der Erklärung über den Umfang der Anfechtung (§ 9 Abs. 3) zu überprüfen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40147941","since":"2014-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40196850","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **4. Abschnitt**
 **Erkenntnisse und Beschlüsse**
@@ -294,7 +291,7 @@ belangte Behörde ist.
 (5) Hebt das Verwaltungsgericht den angefochtenen Bescheid auf, sind die Behörden verpflichtet, in der betreffenden Rechtssache mit den ihnen zu Gebote stehenden rechtlichen Mitteln unverzüglich den der Rechtsanschauung des Verwaltungsgerichtes entsprechenden Rechtszustand herzustellen.
 (6) Ist im Verfahren wegen Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt gemäß Art. 130 Abs. 1 Z 2 B-VG eine Beschwerde nicht zurückzuweisen oder abzuweisen, so hat das Verwaltungsgericht die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt für rechtswidrig zu erklären und gegebenenfalls aufzuheben. Dauert die für rechtswidrig erklärte Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt noch an, so hat die belangte Behörde unverzüglich den der Rechtsanschauung des Verwaltungsgerichtes entsprechenden Zustand herzustellen.
 (7) Im Verfahren über Beschwerden wegen Verletzung der Entscheidungspflicht gemäß Art. 130 Abs. 1 Z 3 B-VG kann das Verwaltungsgericht sein Erkenntnis vorerst auf die Entscheidung einzelner maßgeblicher Rechtsfragen beschränken und der Behörde auftragen, den versäumten Bescheid unter Zugrundelegung der hiermit festgelegten Rechtsanschauung binnen bestimmter, acht Wochen nicht übersteigender Frist zu erlassen. Kommt die Behörde dem Auftrag nicht nach, so entscheidet das Verwaltungsgericht über die Beschwerde durch Erkenntnis in der Sache selbst, wobei es auch das sonst der Behörde zustehende Ermessen handhabt.
-(8) Durch die Aufhebung der angefochtenen Weisung tritt jener Rechtszustand ein, der vor der Erlassung der Weisung bestanden hat; infolge der Weisung aufgehobene Verordnungen treten jedoch dadurch nicht wieder in Kraft. Die Behörde ist verpflichtet, in dem betreffenden Fall mit den ihr zu Gebote stehenden rechtlichen Mitteln unverzüglich den der Rechtsanschauung des Verwaltungsgerichtes entsprechenden Rechtszustand herzustellen.
+(Anm.: Abs. 8 aufgehoben durch Art. 5 Z 14, BGBl. I Nr. 138/2017)
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40189041","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
@@ -562,13 +559,13 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Beschwer
 § 53. Soweit durch Bundes- oder Landesgesetz nicht anderes bestimmt ist, sind auf Verfahren über Beschwerden wegen Rechtswidrigkeit eines Verhaltens einer Behörde in Vollziehung der Gesetze gemäß Art. 130 Abs. 2 Z 1 B-VG die Bestimmungen über Beschwerden gegen die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt sinngemäß anzuwenden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40147967","since":"2014-01-01"} -->
+<!-- {"label":"§ 54","id":"NOR40196851","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **4. Abschnitt**
 **Vorstellung gegen Erkenntnisse und Beschlüsse des Rechtspflegers**
 § 54. (1) Gegen Erkenntnisse und Beschlüsse des Rechtspflegers (§ 2) kann Vorstellung beim zuständigen Mitglied des Verwaltungsgerichtes erhoben werden.
 (2) Gegen verfahrensleitende Beschlüsse des Rechtspflegers ist eine abgesonderte Vorstellung nicht zulässig. Sie können erst in der Vorstellung gegen das die Rechtssache erledigende Erkenntnis angefochten werden.
-(3) Die Frist zur Erhebung der Vorstellung beträgt zwei Wochen. § 7 Abs. 4 Z 1, 2 und 5 ist sinngemäß anzuwenden.
+(3) Die Frist zur Erhebung der Vorstellung beträgt zwei Wochen. § 7 Abs. 4 Z 1, 2 und 4 ist sinngemäß anzuwenden.
 (4) Jedes Erkenntnis und jeder Beschluss im Sinne des Abs. 1 hat eine Belehrung über die Möglichkeit der Erhebung einer Vorstellung beim zuständigen Mitglied des Verwaltungsgerichtes zu enthalten. Das Verwaltungsgericht hat auf die bei der Einbringung einer solchen Vorstellung einzuhaltenden Fristen hinzuweisen.
 
 ## § 55

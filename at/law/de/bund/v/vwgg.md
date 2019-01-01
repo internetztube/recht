@@ -260,7 +260,7 @@ ist eine Revision wegen Verletzung in Rechten (Art. 133 Abs. 6 Z 1 B-VG) nicht z
 (5) Auf die Beschlüsse der Verwaltungsgerichte sind die für ihre Erkenntnisse geltenden Bestimmungen dieses Paragraphen sinngemäß anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40189079","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 28","id":"NOR40196853","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Inhalt der Revision**
 § 28. (1) Die Revision hat zu enthalten
@@ -271,7 +271,7 @@ ist eine Revision wegen Verletzung in Rechten (Art. 133 Abs. 6 Z 1 B-VG) nicht z
 - 5. die Gründe, auf die sich die Behauptung der Rechtswidrigkeit stützt,
 - 6. ein bestimmtes Begehren,
 - 7. die Angaben, die erforderlich sind, um zu beurteilen, ob die Revision rechtzeitig eingebracht ist.
-(2) Bei Revisionen gegen Erkenntnisse, die nicht wegen Verletzung in Rechten erhoben werden, und bei Revisionen gegen Erkenntnisse über Weisungen gemäß Art. 81a Abs. 4 B-VG tritt an die Stelle der Revisionspunkte die Erklärung über den Umfang der Anfechtung.
+(2) Bei Revisionen gegen Erkenntnisse, die nicht wegen Verletzung in Rechten erhoben werden, tritt an die Stelle der Revisionspunkte die Erklärung über den Umfang der Anfechtung.
 (3) Hat das Verwaltungsgericht im Erkenntnis ausgesprochen, dass die Revision nicht gemäß Art. 133 Abs. 4 B-VG zulässig ist, hat die Revision auch gesondert die Gründe zu enthalten, aus denen entgegen dem Ausspruch des Verwaltungsgerichtes die Revision für zulässig erachtet wird (außerordentliche Revision).
 (4) Der Revision ist eine Ausfertigung, Abschrift oder Kopie des angefochtenen Erkenntnisses anzuschließen, wenn es dem Revisionswerber zugestellt worden ist. Andernfalls ist das Vorliegen der Voraussetzungen des § 25a Abs. 4a letzter Satz oder des § 26 Abs. 2 nachzuweisen.
 (5) Auf die Beschlüsse der Verwaltungsgerichte sind die für ihre Erkenntnisse geltenden Bestimmungen dieses Paragraphen sinngemäß anzuwenden.
