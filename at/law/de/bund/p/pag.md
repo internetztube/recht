@@ -13,11 +13,12 @@ language_status: "official"
 # Patentamtsgebührengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40059708","since":"2005-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40209606","since":"2019-01-01","amended_by":"BGBl. I Nr. 89/2018"} -->
 
 **1. Hauptstück**
 **Ziel- und Begriffsbestimmungen**
-§ 1. Dieses Bundesgesetz regelt die Gebühren und Entgelte, die im Hinblick auf das Patentgesetz 1970, BGBl. Nr. 259, das Patentverträge-Einführungsgesetz, BGBl. Nr. 52/1979, das Gebrauchsmustergesetz, BGBl. Nr. 211/1994, das Schutzzertifikatsgesetz 1996, BGBl. I Nr. 11/1997, das Halbleiterschutzgesetz, BGBl. Nr. 372/1988, das Musterschutzgesetz 1990, BGBl. Nr. 497, und das Markenschutzgesetz 1970, BGBl. Nr. 260, an das Patentamt zu zahlen sind.
+§ 1. (1) Dieses Bundesgesetz regelt die Gebühren und Entgelte, die im Hinblick auf das Patentgesetz 1970, BGBl. Nr. 259, das Patentverträge-Einführungsgesetz, BGBl. Nr. 52/1979, das Gebrauchsmustergesetz, BGBl. Nr. 211/1994, das Schutzzertifikatsgesetz 1996, BGBl. I Nr. 11/1997, das Halbleiterschutzgesetz, BGBl. Nr. 372/1988, das Musterschutzgesetz 1990, BGBl. Nr. 497, und das Markenschutzgesetz 1970, BGBl. Nr. 260, an das Patentamt zu zahlen sind.
+(2) Die gemäß diesem Bundesgesetz und der aufgrund dessen erlassenen Verordnungen jeweils geltenden Gebühren und Entgelte sind inklusive der gemäß der geltenden Fassung des Gebührengesetzes 1957, BGBl. Nr. 267/1957, zu zahlenden Schriftengebühren auf der Website des Patentamtes in leicht zugänglicher und übersichtlicher Form zu veröffentlichen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40113636","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
@@ -36,7 +37,7 @@ language_status: "official"
 - 11. geographische Angaben und Ursprungsbezeichnungen: Geographische Angaben und Ursprungsbezeichnungen gemäß der Verordnung (EG) Nr. 510/2006 zum Schutz von geographischen Angaben und Ursprungsbezeichnungen für Agrarerzeugnisse und Lebensmittel, ABl. Nr. L 93 vom 31. März 2006 S. 12.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40125531","since":"2012-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40209607","since":"2019-01-01","amended_by":"BGBl. I Nr. 89/2018"} -->
 
 **2. Hauptstück**
 **Gebühren**
@@ -45,6 +46,7 @@ language_status: "official"
 **Recherchen- und Prüfungsgebühr, Anspruchsgebühr, Veröffentlichungsgebühr, Einspruchsgebühr**
 § 3. (1) Für die Anmeldung eines Patentes ist eine Recherchen- und Prüfungsgebühr von 280 Euro zu zahlen.
 (2) Enthält eine Patentanmeldung mehr als zehn Patentansprüche, ist zusätzlich zur Recherchen- und Prüfungsgebühr für jeweils zehn weitere Patentansprüche eine Anspruchsgebühr von 100 Euro zu zahlen. Ist die Anzahl der Patentansprüche bei Abschluss der Gesetzmäßigkeitsprüfung höher als im Zeitpunkt der Anmeldung, ist die Anspruchsgebühr neu zu berechnen. Die sich aus dieser Neuberechnung ergebenden Unterschiedsbeträge sind nachzuzahlen.
+(3) Bei elektronischer Anmeldung reduziert sich die Recherchen- und Prüfungsgebühr gemäß Abs. 1 um 20 Euro.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40194907","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
@@ -89,12 +91,13 @@ language_status: "official"
 (3) Die Begünstigung geht nicht auf den Rechtsnachfolger des Begünstigten über. Bei einer Mehrheit von Patentanmeldern dürfen die Begünstigungen nur bewilligt werden, wenn die Voraussetzungen bei sämtlichen Beteiligten zutreffen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40059715","since":"2005-07-01"} -->
+<!-- {"label":"§ 8","id":"NOR40209838","since":"2019-01-01","amended_by":"BGBl. I Nr. 89/2018"} -->
 
 **2. Abschnitt**
 **Patentanmeldungen und Patente aufgrund des EPÜ**
 **Veröffentlichungsgebühren**
-§ 8. Für jede der im Patentverträge-Einführungsgesetz vorgesehene Veröffentlichung einer Übersetzung der Ansprüche einer europäischen Patentanmeldung oder einer Übersetzung einer europäischen Patentschrift oder ihrer Berichtigung ist eine Veröffentlichungsgebühr zu zahlen. Die Veröffentlichungsgebühr beträgt 150 Euro sowie zusätzlich, je nach Zahl der Seiten der eingereichten Übersetzung oder ihrer Berichtigung, ab der 16. Seite für jeweils 15 Seiten 130 Euro.
+§ 8. (1) Für jede der im Patentverträge-Einführungsgesetz vorgesehene Veröffentlichung einer Übersetzung der Ansprüche einer europäischen Patentanmeldung oder einer Übersetzung einer europäischen Patentschrift oder ihrer Berichtigung ist eine Veröffentlichungsgebühr zu zahlen. Die Veröffentlichungsgebühr beträgt 150 Euro sowie zusätzlich, je nach Zahl der Seiten der eingereichten Übersetzung oder ihrer Berichtigung, ab der 16. Seite für jeweils 15 Seiten 130 Euro.
+(2) Bei elektronischer Einreichung reduziert sich die Veröffentlichungsgebühr gemäß Abs. 1 um 20 Euro.
 
 ## § 8a
 <!-- {"label":"§ 8a","id":"NOR40194911","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
@@ -151,15 +154,25 @@ language_status: "official"
 (9) Die Gebühr für eine ergänzende Recherche, die das Patentamt als Internationale Recherchenbehörde erstellt, ist durch Verordnung des Präsidenten des Patentamtes festzulegen. Hierbei ist insbesondere auf Art und Umfang der Recherche Bedacht zu nehmen; die Gebühr darf einen Höchstbetrag gemäß Abs. 1 nicht übersteigen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40113646","since":"2011-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 14","id":"NOR40209609","since":"2019-01-01","amended_by":"BGBl. I Nr. 89/2018"} -->
 
 **4. Abschnitt**
 **Recherchen und Gutachten**
-§ 14. (1) Die Gebühren für den Antrag auf Durchführung einer Recherche und auf Erstattung eines Gutachtens sind durch Verordnung des Präsidenten des Patentamts nach Zustimmung des Bundesministers für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen unter Berücksichtigung des Prinzips der Kostendeckung zu bestimmen, wobei darauf Bedacht zu nehmen ist, ob der Stand der Technik vom Antragsteller bekannt gegeben oder vom Patentamt zu recherchieren ist. Die Verordnung darf nur in Abständen von mindestens zwei Jahren geändert werden.
-(2) Von der Gebühr gemäß Abs. 1 sind 90 % zurückzuzahlen, wenn der Antrag zurückgewiesen oder vor der Erstellung des Gutachtens zurückgezogen worden ist.
+§ 14. (1) Die Gebühren betragen für
+- 1. den Antrag auf Durchführung einer Recherche ............................... 208 Euro,
+- 2. den Antrag auf Erstattung eines Gutachtens,
+wenn der Stand der Technik vom Antragsteller
+bekanntgegeben wird ....................................................................... 208 Euro,
+- 3. den Antrag auf Erstattung eines Gutachtens,
+wenn der Stand der Technik vom Patentamt zu
+recherchieren ist ............................................................................... 313 Euro.
+(2) Von der Gebühr gemäß Abs. 1 Z 1 und 2 sind 160 Euro, von der Gebühr gemäß Abs. 1 Z 3 sind 240 Euro zurückzuzahlen, wenn der Antrag zurückgewiesen oder vor der Erstellung des Gutachtens zurückgezogen worden ist.
+(3) Die Gebühren für den Antrag auf Durchführung einer Recherche und auf Erstattung eines Gutachtens sind durch Verordnung der Präsidentin oder des Präsidenten des Patentamts nach Zustimmung der Bundesministerin oder des Bundesministers für Verkehr, Innovation und Technologie im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen unter Berücksichtigung des Prinzips der Kostendeckung zu bestimmen, wobei darauf Bedacht zu nehmen ist, ob der Stand der Technik vom Antragsteller bekannt gegeben oder vom Patentamt zu recherchieren ist. Die Verordnung darf nur in Abständen von mindestens zwei Jahren geändert werden. Von der Gebühr gemäß der Verordnung der Präsidentin oder des Präsidenten des Patentamtes sind 90 % zurückzuzahlen, wenn der Antrag zurückgewiesen oder vor der Erstellung des Gutachtens zurückgezogen worden ist.
+(4) Solange keine Verordnung der Präsidentin oder des Präsidenten des Patentamtes aufgrund Abs. 3 in Kraft tritt, sind Abs. 1 und 2 weiter anzuwenden.
+(5) Bei elektronischer Antragstellung reduziert sich die Gebühr gemäß Abs. 1 oder 3 um 20 Euro.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40125533","since":"2012-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 15","id":"NOR40209610","since":"2019-01-01","amended_by":"BGBl. I Nr. 89/2018"} -->
 
 **5. Abschnitt**
 **Gebrauchsmusteranmeldungen und Gebrauchsmuster**
@@ -168,6 +181,7 @@ language_status: "official"
 (2) Enthält eine Gebrauchsmusteranmeldung mehr als zehn Ansprüche, ist zusätzlich zur Recherchengebühr für jeweils zehn weitere Ansprüche eine Anspruchsgebühr von 100 Euro zu zahlen. Werden innerhalb der Frist zur Zahlung der Veröffentlichungsgebühr neue Ansprüche vorgelegt und ist die Anzahl der Ansprüche höher als im Zeitpunkt der Anmeldung, ist die Anspruchsgebühr neu zu berechnen. Aus dieser Neuberechnung sich ergebende Unterschiedsbeträge sind nachzuzahlen.
 (3) Für die Veröffentlichung eines Gebrauchsmusters ist eine Veröffentlichungsgebühr von 130 Euro zu zahlen.
 (4) Für die beschleunigte Veröffentlichung und Registrierung eines Gebrauchsmusters ist eine Zuschlagsgebühr von 50 Euro zu zahlen.
+(5) Bei elektronischer Anmeldung reduziert sich die Recherchengebühr gemäß Abs. 1 um 20 Euro.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40113648","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
@@ -217,12 +231,12 @@ language_status: "official"
 § 19. Für die Anmeldung eines Halbleiterschutzrechtes ist eine Gebühr von 250 Euro zu zahlen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40194909","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
+<!-- {"label":"§ 20","id":"NOR40209611","since":"2019-01-01","amended_by":"BGBl. I Nr. 89/2018"} -->
 
 **8. Abschnitt**
 **Musteranmeldungen und Muster**
 **Für die Anmeldung zu zahlende Gebühren**
-§ 20. Für die Anmeldung sind folgende Gebühren zu zahlen:
+§ 20. (1) Für die Anmeldung sind folgende Gebühren zu zahlen:
 - 1. Anmeldegebühr
   - a) für eine Einzelanmeldung 65 Euro,
   - b) für eine Sammelanmeldung 122 Euro,
@@ -232,6 +246,7 @@ der zu zahlenden Anmeldegebühr;
 - 3. Klassengebühr für eine Einzelanmeldung pro Klasse 15 Euro,
 - 4. Lagergebühr für dreidimensionale Muster pro Musterexemplar 80 Euro.
 (Anm.: Z 5 aufgehoben durch Art. 6 Z 5, BGBl. I Nr. 124/2017)
+(2) Bei elektronischer Anmeldung reduziert sich die Anmeldegebühr gemäß Abs. 1 Z 1 um 5 Euro.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40125537","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -280,12 +295,13 @@ der zu zahlenden Anmeldegebühr;
 (2) Die Erneuerungsgebühr kann frühestens ein Jahr vor dem Ende der Schutzdauer und spätestens sechs Monate nach deren Ende eingezahlt werden. Bei jeder Zahlung nach dem Ende der Schutzdauer ist außer der Erneuerungsgebühr ein Zuschlag von 20 vH dieser Gebühr zu zahlen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40125540","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 25","id":"NOR40209613","since":"2019-01-01","amended_by":"BGBl. I Nr. 89/2018"} -->
 
 **10. Abschnitt**
 **Internationale Markenanmeldungen**
 **Inlandsgebühr**
-§ 25. Für den Antrag auf internationale Registrierung einer Marke nach dem Madrider Abkommen über die internationale Registrierung von Marken und dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken ist neben der an das Internationale Büro zu zahlenden Gebühr eine Inlandsgebühr von 135 Euro zu zahlen. Wird die internationale Registrierung sowohl nach dem Madrider Abkommen über die internationale Registrierung von Marken als auch nach dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken beantragt, so ist jedenfalls nur eine Inlandsgebühr zu zahlen.
+§ 25. (1) Für den Antrag auf internationale Registrierung einer Marke nach dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken ist neben der an das Internationale Büro zu zahlenden Gebühr eine Inlandsgebühr von 141 Euro zu zahlen.
+(2) Wird der Antrag gemäß Abs. 1 elektronisch unter Verwendung des „Madrid eFiling“-Systems des Internationalen Büros eingereicht, ist als Teil der an das Internationale Büro zu zahlenden Gebühr eine Inlandsgebühr von 141 Schweizer Franken zu entrichten.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40092104","since":"2007-11-14","amended_by":"BGBl. I Nr. 81/2007"} -->
@@ -314,13 +330,13 @@ der zu zahlenden Anmeldegebühr;
 (4) Alle gezahlten, noch nicht fällig gewordenen Jahresgebühren für Patente, Gebrauchsmuster und Schutzzertifikate, Pauschalgebühren für Gebrauchsmuster und Erneuerungsgebühren für Muster und Marken sind zurückzuzahlen, wenn das Schutzrecht vor Fälligkeit in Wegfall kommt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40194915","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
+<!-- {"label":"§ 28","id":"NOR40209614","since":"2019-01-01","amended_by":"BGBl. I Nr. 89/2018"} -->
 
 **Verfahrensgebühren**
 § 28. (1) Die Gebühren betragen für:
 - 1. den Antrag auf Anberaumung einer mündlichen Verhandlung vor der
 - der Rechtsabteilung oder der Technischen Abteilung 210 Euro,
-- 2. jeden vor der Nichtigkeitsabteilung zu verhandelnden Antrag 450 Euro,
+- 2. jeden vor der Nichtigkeitsabteilung zu verhandelnden Antrag 320 Euro,
 - 3. den Antrag auf Änderung des Namens oder der Firma des
 - Anmelders oder Rechtsinhabers 40 Euro,
 - 4. den Antrag auf Änderung des Anmelders oder Rechtsinhabers, auf
@@ -332,7 +348,7 @@ der zu zahlenden Anmeldegebühr;
 - 6. den Antrag auf Eintragung einer Streitanmerkung 40 Euro,
 - 7. den Antrag auf Weiterbehandlung 150 Euro,
 - 8. den Antrag auf Wiedereinsetzung in den vorigen Stand 220 Euro.
-(2) Die in Abs. 1 festgesetzten Gebühren sind für jede Anmeldung und für jedes Schutzrecht zu zahlen, das Gegenstand des Antrages ist.
+(2) Die in Abs. 1 festgesetzten Gebühren sind für jede Anmeldung und für jedes Schutzrecht zu zahlen, das Gegenstand des Antrages ist. Die in Abs. 1 Z 3 festgesetzte Gebühr ist jedoch nur einmal zu zahlen, wenn mehrere gleichartige Schutzrechte Gegenstand des Antrages sind.
 (3) Wird einem Antrag auf Wiedereinsetzung in den vorigen Stand wegen Versäumung der Zahlung einer Jahresgebühr stattgegeben, so sind inzwischen fällig gewordene Jahresgebühren innerhalb von einem Monat ab Zustellung des Beschlusses ohne Zuschlag zu zahlen.
 (4) Nach rechtskräftiger Entscheidung über eine Wiederaufnahme des Verfahrens sind inzwischen fällig gewordene Jahres- oder Erneuerungsgebühren innerhalb von einem Monat ab Zustellung einer entsprechenden Mitteilung des Patentamtes ohne Zuschlag zu zahlen.
 
@@ -408,9 +424,10 @@ der zu zahlenden Anmeldegebühr;
 (3) Für Erneuerungsgebühren, deren Fälligkeitstag zwar nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 124/2017 liegt, die jedoch vor diesem Inkrafttretensdatum rechtswirksam bewirkt werden, sind die Gebührensätze des § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 anzuwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40152778","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 37","id":"NOR40209615","since":"2019-01-01","amended_by":"BGBl. I Nr. 89/2018"} -->
 
-§ 37. Für Anträge, Beschwerden und Berufungen, die vor dem Inkrafttreten der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013 eingereicht werden, ist § 28 Abs. 1 und 2 in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
+§ 37. (1) Für Anträge, Beschwerden und Berufungen, die vor dem Inkrafttreten der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013 eingereicht werden, ist § 28 Abs. 1 und 2 in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
+(2) Für Anträge, die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 89/2018 eingereicht werden, ist § 28 Abs. 1 Z 2 in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40059745","since":"2005-07-01"} -->
@@ -424,7 +441,7 @@ der zu zahlenden Anmeldegebühr;
 § 39. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40152777","since":"2013-07-12","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 40","id":"NOR40209616","since":"2019-01-01","amended_by":"BGBl. I Nr. 89/2018"} -->
 
 § 40. (1) Dieses Bundesgesetz tritt mit Beginn des siebenten auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 149/2004 folgenden Monats in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
@@ -434,7 +451,7 @@ der zu zahlenden Anmeldegebühr;
 (6) Der 1., 5. und 9. Abschnitt des 2. Hauptstückes des Inhaltsverzeichnisses, § 2 Z 11, § 3 samt Überschrift, § 6 Abs. 1 und 2, § 7 Abs. 1, § 9 Abs. 1 und 2, § 10 Z 1, §§ 11, 12 Z 1, § 13, § 15 samt Überschrift, § 16 Abs. 1, 2, 4 und 5, § 22 samt Überschrift, § 27 Abs. 3, §§ 31, 35 und 36 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 treten am 1. Jänner 2010 in Kraft. Zugleich treten § 23 samt Überschrift und § 31 Abs. 1 in der bisher geltenden Fassung außer Kraft.
 (7) Der neue § 23 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 tritt am 1. Juli 2010 in Kraft.
 (8) §§ 8 und 36 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 treten mit dem Inkrafttreten des Übereinkommens über die Anwendung des Artikels 65 des Übereinkommens über die Erteilung europäischer Patente in Kraft.
-(9) §§ 14 und 41 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 treten am 1. Jänner 2011 in Kraft. Solange keine Verordnung des Präsidenten aufgrund des § 14 in der genannten Fassung in Kraft tritt, ist § 14 in der bisher geltenden Fassung anzuwenden.
+(9) §§ 14 und 41 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2009 treten am 1. Jänner 2011 in Kraft.
 (10) §§ 17, 18 Abs. 1, § 20 Z 1, § 21 Abs. 1, § 22 Abs. 1 Z 2, § 24 Abs. 1, §§ 25, 28 Abs. 1 und § 36a in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten am 1. Jänner 2011 in Kraft.
 (11) § 13 Abs. 1 und 9 in der Fassung des Budgetbegleitgesetzes 2011 tritt am 1. April 2011 in Kraft.
 (12) § 3 Abs. 1, § 15 Abs. 1, § 24 Abs. 1a und 1b sowie § 31 Abs. 3 in der Fassung des Budgetbegleitgesetzes 2011 treten am 1. Jänner 2012 in Kraft.
@@ -442,12 +459,13 @@ der zu zahlenden Anmeldegebühr;
 (14) § 13 Abs. 8, §§ 28 und 37 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"NOR40194918","since":"2017-08-02","amended_by":"BGBl. I Nr. 124/2017"} -->
+<!-- {"label":"§ 40a","id":"NOR40209617","since":"2019-01-01","amended_by":"BGBl. I Nr. 89/2018"} -->
 
 § 40a. (1) § 22 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2016 tritt mit Beginn des zehnten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Gleichzeitig tritt § 34 samt Überschrift außer Kraft.
 (2) § 4 letzter Satz, §§ 8a, 13 Abs. 1, § 20 Z 4, §§ 22, 24 Abs. 1 Z 3, § 28 Abs. 1 Z 5 und § 36b in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Gleichzeitig tritt § 20 Z 5 außer Kraft. § 8a in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 tritt mit dem Inkrafttreten des Übereinkommens über die Anwendung des Artikels 65 des Übereinkommens über die Erteilung europäischer Patente außer Kraft. Solange keine Verordnung des Präsidenten oder der Präsidentin des Patentamts aufgrund des § 13 Abs. 1 in der genannten Fassung in Kraft tritt, ist § 13 Abs. 1 in der bisher geltenden Fassung anzuwenden.
 (3) § 24 Abs. 1 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 tritt mit Beginn des dreizehnten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Gleichzeitig tritt § 24 Abs. 1a und 1b außer Kraft.
 (4) Die Überschrift des 10. Abschnitts des 2. Hauptstücks im Inhaltsverzeichnis, die Überschrift des 10. Abschnitts des 2. Hauptstücks und § 25a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017, treten mit 1. Februar 2019 in Kraft.
+(5) §§ 1 und 3 Abs. 3, §§ 8, 14 und 15 Abs. 5, §§ 20, 25 und 28 Abs. 1 Z 2 und Abs. 2, § 37 sowie § 40 Abs. 9 und § 40a Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2018 treten mit 1. Jänner 2019 in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für Verkehr, Innovation und Technologie betreffend im Bereich des Patentamts zu zahlende Gebühren (Patentamtsgebührenverordnung – PAGV), BGBl. II Nr. 469/2005, zuletzt geändert durch die Verordnung BGBl. II 234/2017, außer Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40113656","since":"2011-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
