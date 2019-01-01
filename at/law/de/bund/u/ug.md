@@ -75,7 +75,7 @@ language_status: "official"
 § 5. Die Universitäten erfüllen ihre Aufgaben gemäß § 3 im Rahmen der Gesetze und Verordnungen weisungsfrei und geben sich ihre Satzung im Rahmen der Gesetze nach Maßgabe des Art. 81c Abs. 1 des Bundes-Verfassungsgesetzes (B-VG), BGBl. Nr. 1/1930, in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2008.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40154627","since":"2013-08-07","amended_by":"BGBl. I Nr. 176/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40211287","since":"2019-01-01","amended_by":"BGBl. I Nr. 3/2019"} -->
 
 **Geltungsbereich**
 § 6. (1) Dieses Bundesgesetz gilt für folgende Universitäten:
@@ -99,7 +99,8 @@ language_status: "official"
 - 18. Universität Mozarteum Salzburg;
 - 19. Universität für Musik und darstellende Kunst Graz;
 - 20. Universität für künstlerische und industrielle Gestaltung Linz;
-- 21. Akademie der bildenden Künste Wien.
+- 21. Akademie der bildenden Künste Wien;
+- 22. Universität für Weiterbildung Krems (Donau-Universität Krems).
 (2) Universitäten werden durch Bundesgesetz errichtet und aufgelassen.
 (3) Zwei oder mehrere Universitäten können durch Bundesgesetz vereinigt werden.
 (4) Eine Initiative zu einer Vereinigung kann auch von zwei oder mehreren Universitäten ausgehen. Auf Basis übereinstimmender Beschlüsse der beteiligten Universitätsräte und Rektorate sowie nach Stellungnahme der jeweiligen Senate kann die Bundesministerin oder der Bundesminister einen entsprechenden Vorschlag zur Änderung des Abs. 1 sowie zur Festlegung der notwendigen weiteren gesetzlichen Regelungen (Vereinigungsrahmenbestimmungen) vorlegen. Eine Vereinigung kann nur mit Beginn einer neuen Leistungsvereinbarungsperiode wirksam werden.
