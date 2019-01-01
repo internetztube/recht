@@ -71,7 +71,7 @@ language_status: "official"
 § 3a. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR40178740","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 3b","id":"NOR40193176","since":"2019-01-01","amended_by":"BGBl. I Nr. 66/2017"} -->
 
 **Umsetzung von Unionsrecht**
 § 3b. Durch dieses Bundesgesetz werden umgesetzt:
@@ -129,7 +129,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40196103","since":"2017-08-02","amended_by":"BGBl. I Nr. 125/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40196102","since":"2019-01-01","amended_by":"BGBl. I Nr. 125/2017"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
@@ -173,7 +173,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 § 6. Die Gleichwertigkeit der Anwartschaft auf Ruhe- und Versorgungsgenüsse mit den Leistungen der Pensions- oder Unfallversicherung im Sinne des § 5 Abs. 1 Z. 3 ist als gegeben anzunehmen, wenn die Anwartschaft auf bundesgesetzlicher oder einer der bundesgesetzlichen Regelung gleichartigen landesgesetzlichen Regelung beruht. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind. Die Gleichwertigkeit ist jedenfalls nicht gegeben, wenn auf die vom Dienstgeber zugesicherten Ruhe- und Versorgungsgenüsse nach den hiefür maßgebenden dienstrechtlichen Bestimmungen Leistungen aus der Pensions- beziehungsweise Unfallversicherung anzurechnen sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40178742","since":"2017-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 7","id":"NOR40193178","since":"2019-01-01","amended_by":"BGBl. I Nr. 66/2017"} -->
 
 **Teilversicherung von im § 4 genannten Personen.**
 § 7. Nur in den nachstehend angeführten Versicherungen sind von den im § 4 genannten Personen auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -973,7 +973,7 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 11,95 €)
 § 32h. Die Krankenversicherungsträger haben gemeinsam die Auswirkungen der Vertragspartner-Regelungen einem Controlling durch eine strukturierte Analyse jedenfalls mit dem Ziel zu unterziehen, eine Vergleichbarkeit der Kennzahlen (Benchmarking) und der verschiedenen Honorierungssysteme, insbesondere hinsichtlich ihrer Anreiz- und Steuerungswirkung zu ermöglichen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40181329","since":"2016-06-14","amended_by":"BGBl. I Nr. 44/2016"} -->
+<!-- {"label":"§ 33","id":"NOR40181325","since":"2019-01-01","amended_by":"BGBl. I Nr. 44/2016"} -->
 
 **ABSCHNITT IV.**
 **Meldungen und Auskunftspflicht.**
@@ -988,17 +988,11 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 11,95 €)
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 139/1997)
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40070792","since":"2007-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 34","id":"NOR40201627","since":"2019-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Meldung von Änderungen.**
 § 34. (1) Die Dienstgeber haben während des Bestandes der Pflichtversicherung jede für diese Versicherung bedeutsame Änderung, insbesondere jede Änderung im Beschäftigungsverhältnis, wie Änderung der Beitragsgrundlage, Unterbrechung und Wiedereintritt des Entgeltanspruches, Wechsel in das neue Abfertigungssystem nach § 47 des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, oder nach vergleichbaren österreichischen Rechtsvorschriften, innerhalb von sieben Tagen dem zuständigen Krankenversicherungsträger zu melden.
 (2) Erfolgt die Abrechnung der Beiträge nach dem Lohnsummenverfahren (§ 58 Abs. 4), so hat der Dienstgeber nach Ablauf eines jedes Beitragszeitraumes mittels elektronischer Datenfernübertragung (§ 41 Abs. 1 und 4) die Gesamtsumme der in diesem Zeitraum gebührenden und darüber hinaus gezahlten Entgelte zu melden (Beitragsnachweisung). Die Frist für die Vorlage der Beitragsnachweisung endet mit dem 15. des Folgemonats. Der beim zuständigen Krankenversicherungsträger oder beim Finanzamt der Betriebsstätte (§ 81 EStG 1988) einzubringende Lohnzettel (§ 84 EStG 1988) hat auch die Summe der allgemeinen Beitragsgrundlagen sowie der Sonderzahlungen und die Adresse der Arbeitsstätte am 31. Dezember bzw. am letzten Beschäftigungstag innerhalb eines Jahres zu enthalten. Die Übermittlung der Lohnzettel hat elektronisch bis Ende Februar des folgenden Kalenderjahres zu erfolgen. Ist dem Dienstgeber bzw. der auszahlenden Stelle die elektronische Übermittlung der Lohnzettel mangels technischer Voraussetzungen unzumutbar, so hat die Übermittlung der Lohnzettel auf dem amtlichen Vordruck bis Ende Jänner des folgenden Kalenderjahres zu erfolgen. Wird das Dienstverhältnis beendet, so hat die Übermittlung des Lohnzettels bis zum Ende des Folgemonats zu erfolgen.
-
-## § 34a
-<!-- {"label":"§ 34a","id":"NOR12093475","since":"1977-01-01"} -->
-
-**Meldungen zur Durchführung eines Jahresausgleiches**
-§ 34a. Zur Durchführung des im § 58a geregelten Jahresausgleiches haben die Dienstgeber (§ 35) der dort bezeichneten Gruppen von Versicherten dem zuständigen Versicherungsträger Meldungen über die Höhe des in den Beitragszeiträumen des abgelaufenen Kalenderjahres von diesen Personen tatsächlich erzielten Arbeitsverdienstes einschließlich der fällig gewordenen Sonderzahlungen bis längstens 31. Jänner des folgenden Kalenderjahres zu erstatten. In den nach § 41 Abs. 3 vom Hauptverband zu erlassenden verbindlichen Richtlinien über Form und Inhalt der Meldungen (Anzeigen, Listen) sind auch Bestimmungen über die vorstehenden Meldungen aufzunehmen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40176636","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
@@ -1107,7 +1101,7 @@ haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie 
 (3) Durch die Krankenordnung sind nähere Regelungen über die Meldungen nach Abs. 1 Z 1 zu treffen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40174071","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 41","id":"NOR40174070","since":"2019-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 **Form der Meldungen**
 § 41. (1) Die Meldungen nach § 33 Abs. 1 und 2 sowie nach § 34 Abs. 1 sind mittels elektronischer Datenfernübertragung in den vom Hauptverband festgelegten einheitlichen Datensätzen (§ 31 Abs. 4 Z 6) zu erstatten.
@@ -1190,7 +1184,7 @@ Der Dienstgeber hat dafür zu sorgen, dass bei seiner Abwesenheit von der Betrie
 § 43a. Der zuständige Krankenversicherungsträger (§ 23 Abs. 1) hat auf Anfrage der Beteiligten im Sinne des § 42 Abs. 1 Z 1 bis 4 schriftlich darüber Auskunft zu geben, ob und inwieweit im einzelnen Fall die Vorschriften über das Melde-, Versicherungs- und Beitragswesen anzuwenden sind. Die Auskunft hat mit Rücksicht auf die Auswirkungen für den Versicherten tunlichst innerhalb der in § 42 Abs. 1 genannten Frist zu erfolgen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40190877","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
+<!-- {"label":"§ 44","id":"NOR40190876","since":"2019-01-01","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **ABSCHNITT V.**
 **Mittel der Sozialversicherung.**
@@ -1239,14 +1233,6 @@ An die Stelle des in den Z 15, 16 und 18 genannten Betrages tritt ab 1. Jänner 
 An die Stelle dieser Beträge treten ab Beginn eines jeden Beitragsjahres (§ 242 Abs. 10) die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
 (7) Im Falle einer abweichenden Vereinbarung der Arbeitszeit gilt das Entgelt für jene Zeiträume als erworben, die der Versicherte eingearbeitet hat. Dies gilt auch dann, wenn bei Durchrechnung der Normalarbeitszeit gemäß § 4 Abs. 4 und 6 des Arbeitszeitgesetzes festgelegt ist, daß der Dienstnehmer nach der jeweils tatsächlich geleisteten Arbeitszeit entlohnt wird.
 (8) Gebührt Versicherten gemäß § 4 Abs. 4 der Arbeitsverdienst für längere Zeiträume als einen Kalendermonat, so ist der im Beitragszeitraum gebührende Arbeitsverdienst durch Teilung des gesamten Arbeitsverdienstes durch die Anzahl der Kalendermonate der Pflichtversicherung auf Grund der Tätigkeit (Leistungserbringung) zu ermitteln. Dabei sind Kalendermonate, die nur zum Teil von der vereinbarten Tätigkeit (Leistung) ausgefüllt werden, als volle Kalendermonate zu zählen.
-
-## § 44a
-<!-- {"label":"§ 44a","id":"NOR12115848","since":"1998-01-01"} -->
-
-**Allgemeine monatliche Beitragsgrundlage für ein geringfügiges Beschäftigungsverhältnis**
-§ 44a. (1) Steht ein Versicherter in einem Kalenderjahr in einem geringfügigen Beschäftigungsverhältnis gemäß § 5 Abs. 2, so ist für dieses eine Jahresbeitragsgrundlage zu bilden. Jahresbeitragsgrundlage ist das im jeweiligen Kalenderjahr aus dem geringfügigen Beschäftigungsverhältnis gebührende Gesamtentgelt mit Ausnahme der Sonderzahlungen.
-(2) Zur Ermittlung der allgemeinen monatlichen Beitragsgrundlage ist die Jahresbeitragsgrundlage gemäß Abs. 1 durch die Anzahl der Monate, in denen das geringfügige Beschäftigungsverhältnis ausgeübt wurde, zu teilen. Der auf Grund dieser Teilung auf einen Kalendermonat entfallende Teil der Jahresbeitragsgrundlage gilt als allgemeine monatliche Beitragsgrundlage und Entgelt im Sinne des § 5 Abs. 2.
-(3) Weist der Versicherte für das geringfügige Beschäftigungsverhältnis bis zum 30. Juni des Kalenderjahres, das dem Jahr der Beitragsgrundlagenbildung gemäß den Abs. 1 und 2 folgt, die tatsächlichen allgemeinen monatlichen Beitragsgrundlagen (Entgelt im Sinne des § 5 Abs. 2) für die einzelnen Kalendermonate nach, so sind diese für die Feststellung der Vollversicherungspflicht und für die Bemessung der Beiträge maßgeblich.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12113450","since":"1997-04-23","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -1365,7 +1351,7 @@ Sofern § 1 Z 10 der Ausländerbeschäftigungsverordnung, BGBl. Nr. 609/1990, an
 (3) Ist die Höhe des geldwerten Vorteils nicht mit Verordnung nach Abs. 2 festgelegt, so ist für MitarbeiterInnenrabatte der geldwerte Vorteil abweichend von Abs. 1 von jenem um übliche Preisnachlässe verminderten Endpreis zu bemessen, zu dem der Dienstgeber Waren oder Dienstleistungen fremden Letztverbraucher/inne/n im allgemeinen Geschäftsverkehr anbietet. Sind die AbnehmerInnen des Dienstgebers keine LetztverbraucherInnen (zum Beispiel Großhandel), so ist der übliche Endpreis des Abgabeortes anzusetzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40190809","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
+<!-- {"label":"§ 51","id":"NOR40211650","since":"2019-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Allgemeine Beiträge für Vollversicherte.**
 § 51. (1) Für vollversicherte Dienstnehmer (Lehrlinge) sowie für die gemäß § 4 Abs. 1 Z 3, 8 und 10 und Abs. 4 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen ist, sofern im folgenden nichts anderes bestimmt wird, als allgemeiner Beitrag zu leisten:
@@ -1407,7 +1393,7 @@ der allgemeinen Beitragsgrundlage.
 (2) Alle für die Beiträge zur Pflichtversicherung in der Pensionsversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
 ## § 51d
-<!-- {"label":"§ 51d","id":"NOR40110950","since":"2009-08-01","amended_by":"BGBl. I Nr. 84/2009"} -->
+<!-- {"label":"§ 51d","id":"NOR40201624","since":"2019-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Zusatzbeitrag für Angehörige**
 § 51d. (1) Für Angehörige (§ 123) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (Pension) zu leisten, für deren Ermittlung § 21 AlVG sinngemäß anzuwenden ist. Der Zusatzbetrag entfällt zur Gänze auf den (die) Versicherte(n).
@@ -1463,7 +1449,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 7,35 €)
 (4) Im Falle des § 47 lit. c hat der Dienstgeber den Beitrag zur Gänze zu entrichten. Er ist berechtigt, unbeschadet der Bestimmungen des § 60 Abs. 1 auch den Unterschiedsbetrag zwischen dem Beitrag, der sich auf Grund der Beitragsgrundlage nach § 47 lit. c und der allgemeinen Beitragsgrundlage nach § 44 ergibt, vom Entgelt in barem abzuziehen.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR40190829","since":"2018-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
+<!-- {"label":"§ 53a","id":"NOR40211043","since":"2019-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Beiträge für Versicherte, die in geringfügigen Beschäftigungsverhältnissen stehen**
 § 53a. (1) Der Dienstgeber hat für alle bei ihm nach § 5 Abs. 2 beschäftigten Personen einen Beitrag zur Unfallversicherung in der Höhe von 1,3 % der allgemeinen Beitragsgrundlage zu leisten.
@@ -1497,7 +1483,7 @@ Abweichend von Abs. 1 ist für DienstnehmerInnen bei Vorliegen der Voraussetzung
 (6) Näheres über die Gewährung der Zuschüsse und der Differenzvergütung sowie deren Abwicklung ist durch Verordnung der Bundesministerin für Gesundheit im Einvernehmen mit dem Bundesminister für Wissenschaft, Forschung und Wirtschaft festzusetzen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40174283","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 54","id":"NOR40174282","since":"2019-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
 
 **Sonderbeiträge.**
 § 54. (1) Von den Sonderzahlungen nach § 49 Abs. 2 sind in der Kranken-, Unfall- und Pensionsversicherung Sonderbeiträge mit dem gleichen Hundertsatz wie für sonstige Bezüge nach § 49 Abs. 1 zu entrichten; hiebei sind die in einem Kalenderjahr fällig werdenden Sonderzahlungen bis zum 60fachen Betrag der für die betreffende Versicherung in Betracht kommenden Höchstbeitragsgrundlage (§ 45 Abs. 1) unter Bedachtnahme auf § 45 Abs. 2 zu berücksichtigen.
@@ -1523,15 +1509,6 @@ wenn eine entsprechende Vereinbarung mit dem den Beitrag einhebenden Versicherun
 **Dauer der Beitragspflicht.**
 § 55. (1) Die allgemeinen Beiträge sind, sofern im folgenden nichts anderes bestimmt wird, für die Dauer der Versicherung zu entrichten.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 140/2002)
-
-## § 56
-<!-- {"label":"§ 56","id":"NOR12093506","since":"1968-01-01"} -->
-
-**Beitragspflicht bei nicht rechtzeitiger Meldung von Änderungen im Beschäftigungsverhältnis.**
-§ 56. (1) Für Versicherte, die vom Dienstgeber nicht oder nicht rechtzeitig abgemeldet werden, sind die allgemeinen Beiträge bis zum Zeitpunkt der schriftlichen Abmeldung durch den Dienstgeber, längstens aber für die Dauer von drei Monaten nach dem Ende der Versicherung, weiter zu entrichten.
-(2) Wird die Herabsetzung des Entgeltes vom Dienstgeber nicht oder nicht rechtzeitig gemeldet, so sind die allgemeinen Beiträge bis zum Zeitpunkt der Meldung oder der sonstigen Feststellung auf Grund der bisherigen Beitragsgrundlage zu entrichten.
-(3) Der Versicherungsträger, bei dem die Beiträge einzuzahlen sind, kann auf die Weiterentrichtung der Beiträge über das Ende der Versicherung hinaus (Abs. 1) oder auf die Entrichtung der bisherigen Beiträge (Abs. 2) zur Gänze oder zum Teil verzichten und bereits entrichtete Beiträge dieser Art zurückerstatten.
-(4) Die Verlängerung der Beitragspflicht bewirkt keine Formalversicherung (§ 21).
 
 ## § 56a
 <!-- {"label":"§ 56a","id":"NOR40188768","since":"2017-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -1573,7 +1550,7 @@ für 2026: 7,68 €)
 (2) Für Versicherte ohne Entgelt, die nach § 138 Abs. 2 vom Anspruch auf Krankengeld ausgeschlossen sind, sind die allgemeinen Beiträge auch für die Dauer einer durch Krankheit hervorgerufenen Arbeitsunfähigkeit weiter zu entrichten.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40193173","since":"2018-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
+<!-- {"label":"§ 58","id":"NOR40211782","since":"2019-01-01","amended_by":"BGBl. I Nr. 8/2019"} -->
 
 **Fälligkeit und Einzahlung der Beiträge; Beitragsvorauszahlung**
 § 58. (1) Die allgemeinen Beiträge sind am letzten Tag des Kalendermonates fällig, in den das Ende des Beitragszeitraumes fällt, sofern die Beiträge nicht gemäß Abs. 4 vom Träger der Krankenversicherung dem Beitragsschuldner vorgeschrieben werden. Die gemäß Abs. 4 vorgeschriebenen Beiträge sind mit Ablauf des zweiten Werktages nach der Aufgabe der Beitragsvorschreibung zur Post bzw. mit dem Zeitpunkt der Zustellung durch Organe des Trägers der Krankenversicherung fällig. Die Satzung kann, sofern sie einen anderen als den im § 44 Abs. 2 erster Satz bezeichneten Beitragszeitraum bestimmt und für den Fall, daß durch Vereinbarung mit dem Dienstgeber ein abweichender Beitragszeitraum festgelegt wird, vorsehen, daß die Beiträge am letzten Tag des Beitragszeitraumes fällig werden. Die Fälligkeit der Sonderbeiträge wird durch die Satzung des Versicherungsträgers geregelt.
@@ -1588,18 +1565,8 @@ gemäß § 4 Abs. 4 für Beitragsnachzahlungen, die auf Grund unwahrer oder mang
 (7) Die Fälligkeit und die Einzahlung der Beiträge für die nur in der Unfallversicherung Teilversicherten mit Ausnahme der gemäß § 7 Z 3 lit. a Teilversicherten werden unter Bedachtnahme auf die besonderen Verhältnisse der in Betracht kommenden Versichertengruppen in der Satzung des Versicherungsträgers geregelt.
 (8) In Fällen geringfügiger Beschäftigungsverhältnisse gemäß § 5 Abs. 2, für die Beitragszeitraum das Kalenderjahr ist, können monatlich Beitragsvorauszahlungen geleistet werden. Die Höhe dieser Beitragsvorauszahlungen ist vom Versicherten bzw. dessen Dienstgeber mit dem Versicherungsträger zu vereinbaren.
 
-## § 58a
-<!-- {"label":"§ 58a","id":"NOR12093510","since":"1988-07-01"} -->
-
-**Durchführung eines Jahresausgleiches bei der Beitragsermittlung**
-§ 58a. (1) Der Hauptverband kann auf Grund von übereinstimmenden Anträgen der gesetzlichen beruflichen Vertretungen der Dienstnehmer und der Dienstgeber (falls solche nicht bestehen, der Berufsvereinigungen) mit Wirksamkeit ab dem Beginn des der Antragstellung folgenden Kalenderjahres feststellen, daß der für die Beitragseinhebung zuständige Versicherungsträger für bestimmte Gruppen von Versicherten zum Zwecke einer gleichmäßigen Verteilung der zur Beitragspflicht herangezogenen Entgeltteile über die Beitragszeiträume eines Kalenderjahres, in denen Versicherungspflicht bestanden hat, von Amts wegen einen Jahresausgleich bis zum 31. März des folgenden Kalenderjahres durchzuführen hat. § 49 Abs. 4 letzter Satz ist entsprechend anzuwenden.
-(2) Die Durchführung des Jahresausgleiches hat nach folgenden Grundsätzen zu erfolgen:
-- 1. Der Berechnung der auf die Versicherten und deren Dienstgeber entfallenden Beiträge sind ohne Rücksicht auf den tatsächlich erzielten Arbeitsverdienst des Versicherten die für die Beitragszeiträume eines Kalenderjahres geltenden Höchstbeitragsgrundlagen (§ 45 Abs. 1) zugrunde zu legen. Für die Berechnung der Sonderbeiträge ist der 60fache Betrag der für die betreffende Versicherung in Betracht kommenden Höchstbeitragsgrundlage heranzuziehen.
-- 2. Beginnt oder endet das Dienstverhältnis eines Versicherten während eines Kalendermonates, ist das 30fache der in diesem Kalendermonat geltenden Höchstbeitragsgrundlage auf die Zahl der Kalendertage in diesem Kalendermonat, in denen Versicherungspflicht bestanden hat, umzulegen; das gleiche gilt, wenn infolge einer durch Krankheit hervorgerufenen gemeldeten Arbeitsunfähigkeit der Entgeltanspruch geendet hat.
-- 3. Der Jahresausgleich ist nach dem Ende des Kalenderjahres bzw. nach Beendigung des Dienstverhältnisses in der Weise durchzuführen, daß der auf Grund des tatsächlich erzielten Entgeltes einschließlich der fällig gewordenen Sonderzahlungen errechnete Durchschnittsbetrag als Beitragsgrundlage gilt. Hiebei ist der Monat mit 30 Kalendertagen anzusetzen. Falls der auf den Kalendertag entfallende Durchschnittsbetrag niedriger ist als die jeweils in Betracht kommende Höchstbeitragsgrundlage, so hat der für die Beitragseinhebung zuständige Versicherungsträger die auf den Differenzbetrag entfallenden Beiträge dem Dienstgeber rückzuerstatten. Der Dienstgeber ist verpflichtet, den hievon auf den Versicherten entfallenden Beitragsteil spätestens bei der auf die Rückerstattung des Beitrages nächstfolgenden Entgeltzahlung in barem auszufolgen.
-
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40185259","since":"2017-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
+<!-- {"label":"§ 59","id":"NOR40172551","since":"2019-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
 **Verzugszinsen.**
 § 59. (1) Werden Beiträge nicht innerhalb von 15 Tagen
@@ -1611,12 +1578,12 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 (4) Die vom Träger der Krankenversicherung eingehobenen Verzugszinsen sind auf die beteiligten Versicherungsträger und sonstigen Stellen schlüsselmäßig nach Maßgabe des auf den einzelnen Versicherungsträger entfallenden Gesamtbeitragsrückstandes am Ende des Vormonates aufzuteilen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40124930","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 60","id":"NOR40172552","since":"2019-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
 **Abzug des Versichertenbeitrages vom Entgelt (auch von Sonderzahlungen).**
 § 60. (1) Der Dienstgeber ist berechtigt, den auf den Versicherten entfallenden Beitragsteil vom Entgelt in barem abzuziehen. Dieses Recht muß bei sonstigem Verlust spätestens bei der auf die Fälligkeit des Beitrages nächstfolgenden Entgeltzahlung ausgeübt werden, es sei denn, daß die nachträgliche Entrichtung der vollen Beiträge oder eines Teiles dieser vom Dienstgeber nicht verschuldet ist. Im Falle der nachträglichen Entrichtung der Beiträge ohne Verschulden des Dienstgebers dürfen dem Versicherten bei einer Entgeltzahlung nicht mehr Beiträge abgezogen werden, als auf zwei Lohnzahlungszeiträume entfallen.
 (2) Besteht das Entgelt in barem ganz oder teilweise aus Leistungen Dritter, so bleibt es der Vereinbarung zwischen dem Versicherten und dem Dienstgeber überlassen, auf welche Weise der Dienstgeber den auf den Versicherten entfallenden Beitragsteil einziehen kann. Die nach den im § 11 Abs. 3 lit. d genannten Vorschriften gebührende Vergütung für Verdienstentgang steht dem aus Leistungen Dritter bestehenden Entgelt gleich.
-(3) Abs. 1 erster Satz gilt entsprechend auch für Sonderbeiträge nach § 54 mit der Maßgabe, daß der auf den Versicherten entfallende Teil des Sonderbeitrages, sofern nicht eine andere Regelung nach § 54 Abs. 2 getroffen worden ist, nur von der Sonderzahlung abgezogen werden darf.
+(3) Abs. 1 erster Satz gilt entsprechend auch für Sonderbeiträge nach § 54 mit der Maßgabe, daß der auf den Versicherten entfallende Teil des Sonderbeitrages nur von der Sonderzahlung abgezogen werden darf.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12093513","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
@@ -1689,7 +1656,7 @@ eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß §
 (10) Die zur Vertretung juristischer Personen oder Personenhandelsgesellschaften (offene Gesellschaft, Kommanditgesellschaft) berufenen Personen und die gesetzlichen Vertreter natürlicher Personen haften im Rahmen ihrer Vertretungsmacht neben den durch sie vertretenen Beitragsschuldnern für die von diesen zu entrichtenden Beiträge insoweit, als die Beiträge infolge schuldhafter Verletzung der den Vertretern auferlegten Pflichten nicht eingebracht werden können. Vermögensverwalter haften, soweit ihre Verwaltung reicht, entsprechend.
 
 ## § 67a
-<!-- {"label":"§ 67a","id":"NOR40174075","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 67a","id":"NOR40174074","since":"2019-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 **Haftung bei Beauftragung zur Erbringung von Bauleistungen**
 § 67a. (1) Wird die Erbringung von Bauleistungen nach § 19 Abs. 1a des Umsatzsteuergesetzes 1994 von einem Unternehmen (Auftrag gebendes Unternehmen) an ein anderes Unternehmen (beauftragtes Unternehmen) ganz oder teilweise weitergegeben, so haftet das Auftrag gebende Unternehmen für alle Beiträge und Umlagen (§ 58 Abs. 6), die das beauftragte Unternehmen an österreichische Krankenversicherungsträger abzuführen hat oder für die es nach dieser Bestimmung haftet, bis zum Höchstausmaß von 20 % des geleisteten Werklohnes, wenn kein Befreiungsgrund nach Abs. 3 vorliegt.
@@ -1727,7 +1694,7 @@ Wird dem Antrag nicht stattgegeben, so ist das Guthaben mit Verbindlichkeiten de
 (13) Ansprüche aus der Haftung der Auftrag gebenden Unternehmen sind im Zivilrechtsweg vor den zur Ausübung der Gerichtsbarkeit in Handelssachen berufenen Gerichten geltend zu machen.
 
 ## § 67b
-<!-- {"label":"§ 67b","id":"NOR40185260","since":"2017-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
+<!-- {"label":"§ 67b","id":"NOR40172554","since":"2019-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
 **Liste der haftungsfreistellenden Unternehmen (HFU-Liste)**
 § 67b. (1) Unternehmen, die insgesamt mindestens drei Jahre lang Bauleistungen nach § 19 Abs. 1a des Umsatzsteuergesetzes 1994 erbracht haben und als DienstgeberInnen nach diesem Bundesgesetz angemeldete DienstnehmerInnen beschäftigen, sind auf schriftlichen Antrag, der an das Dienstleistungszentrum (§ 67c) zu richten ist, vom beitragskontenführenden Krankenversicherungsträger in eine von diesem jeweils tagesaktuell zu führende elektronische HFU-Liste aufzunehmen, wenn sie zum Antragszeitpunkt keine rückständigen Beiträge (§ 59) für Zeiträume bis zu dem der Antragstellung zweitvorangegangenen Kalendermonat aufweisen und keine Beitragsnachweisungen nach § 34 Abs. 2 für diesen Zeitraum ausständig sind; eine förmliche Entscheidung über das Bestehen eines Beitragsrückstandes ist nicht erforderlich. Außer Betracht bleiben dabei Beitragsrückstande, die 10 % der im Kalendermonat vor Antragstellung abzuführenden Beiträge nicht übersteigen, sowie vereinbarungsgemäße Beitragsstundungen und Ratenzahlungen. Über die Versagung der Aufnahme in die HFU-Liste ist das Unternehmen zu verständigen; ein Bescheid ist nur dann zu erlassen, wenn dies das Unternehmen im Fall der Versagung verlangt.
@@ -2113,7 +2080,7 @@ für 2026: 233,60 €)
 (Anm.: Abs. 2 und 3 aufgehoben durch Art. 1 Z 6, BGBl. I Nr. 29/2017)
 
 ## § 79c
-<!-- {"label":"§ 79c","id":"NOR40147008","since":"2016-01-01"} -->
+<!-- {"label":"§ 79c","id":"NOR40280817","since":"2027-01-01","amended_by":"BGBl. I Nr. 88/2026"} -->
 
 **Bericht über die Entwicklung der Versicherungsfälle der geminderten Arbeitsfähigkeit und Erwerbsunfähigkeit**
 § 79c. (1) Der Hauptverband hat bis zum 30. September eines jeden Kalenderjahres, erstmals im Kalenderjahr 2012, über das jeweils vorangegangene Kalenderjahr dem Bundesminister für Arbeit, Soziales und Konsumentenschutz einen Bericht über die Maßnahmen der beruflichen Rehabilitation nach den §§ 253e und 270a dieses Bundesgesetzes, nach § 131 GSVG und nach § 122 BSVG sowie über die Fälle der Invalidität (Erwerbsunfähigkeit) nach § 255 Abs. 3a und 3b dieses Bundesgesetzes, nach § 133 Abs. 2a und 2b GSVG und nach § 124 Abs. 1a und 1b BSVG und einen Bericht zur Entwicklung der Invalidität sowie zur Struktur- und Ergebnisqualität sowie zur Wirksamkeit von medizinischen und beruflichen Maßnahmen der Rehabilitation vorzulegen. Der Bericht hat insbesondere eine Evaluierung der zahlenmäßigen Entwicklung und der finanziellen Auswirkungen der genannten Maßnahmen unter Berücksichtigung des Zieles einer nachhaltigen Senkung des Neuzuganges bei den Pensionen aus den Versicherungsfällen der geminderten Arbeitsfähigkeit und Erwerbsunfähigkeit um 10 % (Ausgangsjahr: 2010) zu enthalten.
@@ -2660,7 +2627,7 @@ mit dem Anpassungsfaktor zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der
 (4) Das Disziplinarverfahren gegen Bedienstete der Versicherungsträger und des Hauptverbandes ist von den Stempel- und Rechtsgebühren befreit.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40174077","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 111","id":"NOR40174076","since":"2019-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 **ABSCHNITT VIII.**
 **Strafbestimmungen.**
@@ -2688,9 +2655,9 @@ sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fal
 (2) In den Verwaltungsstrafverfahren nach den §§ 111, 112 und 112a hat der Versicherungsträger, der die Ordnungswidrigkeit bei der Bezirksverwaltungsbehörde angezeigt hat, Parteistellung und ist berechtigt, gegen Entscheidungen Beschwerde beim Verwaltungsgericht und Revision an den Verwaltungsgerichtshof zu erheben.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR12093590","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
+<!-- {"label":"§ 112","id":"NOR40172557","since":"2019-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
-§ 112. (1) Die Bestimmungen des § 111 sind auf Dienstgeber beziehungsweise deren Bevollmächtigte entsprechend anzuwenden, die der von ihnen nach § 34 Abs. 2 übernommenen Pflicht zur Vorlage von Entgeltlisten nicht oder nicht rechtzeitig nachkommen oder in diesen Listen unwahre Angaben machen oder die die Bestätigung nach § 361 Abs. 3 nicht oder nicht rechtzeitig ausstellen. Die Bestimmungen des § 111 sind auch auf Betriebsinhaber oder deren Beauftragte entsprechend anzuwenden, die das Betreten beziehungsweise Besichtigen des Betriebes (Anstalt, Einrichtung und dergleichen) durch fachkundige Organe der Träger der Unfallversicherung (§ 187 Abs. 2) verweigern.
+§ 112. (1) Die Bestimmungen des § 111 sind auf Dienstgeber beziehungsweise deren Bevollmächtigte entsprechend anzuwenden, die die Bestätigung nach § 361 Abs. 3 nicht oder nicht rechtzeitig ausstellen. Die Bestimmungen des § 111 sind auch auf Betriebsinhaber oder deren Beauftragte entsprechend anzuwenden, die das Betreten beziehungsweise Besichtigen des Betriebes (Anstalt, Einrichtung und dergleichen) durch fachkundige Organe der Träger der Unfallversicherung (§ 187 Abs. 2) verweigern.
 (2) Die Bestimmungen des § 111 sind auch auf andere als die im § 111 bezeichneten Personen bei Verstößen gegen die ihnen auf Grund dieses Bundesgesetzes obliegende Melde-, Anzeige- und Auskunftspflicht anzuwenden.
 (3) Für Geldstrafen, die über einen Bevollmächtigten verhängt werden, haftet der Dienstgeber zur ungeteilten Hand mit dem Bestraften.
 
@@ -2701,20 +2668,20 @@ sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fal
 § 112a. Wer die Auskunfts- oder Einsichtsgewährungspflichten nach § 67a Abs. 8, 8a oder 9 verletzt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe von 1 000 bis 10 000 €, im Wiederholungsfall von 2 000 € bis 20 000 €, zu bestrafen, sofern die Tat weder den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet noch nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40088159","since":"2008-01-01","amended_by":"BGBl. I Nr. 31/2007"} -->
+<!-- {"label":"§ 113","id":"NOR40172558","since":"2019-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
-**Beitragszuschläge.**
-§ 113. (1) Den in § 111 Abs. 1 genannten Personen (Stellen) können Beitragszuschläge vorgeschrieben werden, wenn
-- 1. die Anmeldung zur Pflichtversicherung nicht vor Arbeitsantritt erstattet wurde oder
-- 2. die vollständige Anmeldung zur Pflichtversicherung nach § 33 Abs. 1a Z 2 nicht oder verspätet erstattet wurde oder
-- 3. das Entgelt nicht oder verspätet gemeldet wurde oder
-- 4. ein zu niedriges Entgelt gemeldet wurde.
-(2) Im Fall des Abs. 1 Z 1 setzt sich der Beitragszuschlag nach einer unmittelbaren Betretung im Sinne des § 111a aus zwei Teilbeträgen zusammen, mit denen die Kosten für die gesonderte Bearbeitung und für den Prüfeinsatz pauschal abgegolten werden. Der Teilbetrag für die gesonderte Bearbeitung beläuft sich auf 500 € je nicht vor Arbeitsantritt angemeldeter Person; der Teilbetrag für den Prüfeinsatz beläuft sich auf 800 €. Bei erstmaliger verspäteter Anmeldung mit unbedeutenden Folgen kann der Teilbetrag für die gesonderte Bearbeitung entfallen und der Teilbetrag für den Prüfeinsatz bis auf 400 € herabgesetzt werden. In besonders berücksichtigungswürdigen Fällen kann auch der Teilbetrag für den Prüfeinsatz entfallen.
-(3) In den Fällen des Abs. 1 Z 2 und 3 darf der Beitragszuschlag das Doppelte jener Beiträge nicht überschreiten, die auf die Zeit ab Beginn der Pflichtversicherung bis zur Feststellung des Fehlens der vollständigen Anmeldung oder bis zum Einlangen der verspäteten vollständigen Anmeldung beim Versicherungsträger bzw. bis zur Feststellung des Entgeltes oder bis zum Einlangen der verspäteten Meldung des Entgeltes beim Versicherungsträger entfallen; im Fall des Abs. 1 Z 4 darf der Beitragszuschlag nicht höher sein als das Doppelte des Unterschiedsbetrages zwischen den sich aus dem zu niedrig gemeldeten Entgelt ergebenden und den zu entrichtenden Beiträgen. Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger die wirtschaftlichen Verhältnisse der die Beiträge schuldenden Person und die Art des Meldeverstoßes zu berücksichtigen; der Beitragszuschlag darf jedoch die Höhe der Verzugszinsen nicht unterschreiten, die ohne seine Vorschreibung auf Grund des § 59 Abs. 1 für die nachzuzahlenden Beiträge zu entrichten gewesen wären.
-(4) Werden gesetzlich oder satzungsmäßig festgesetzte oder vereinbarte Fristen für die Vorlage von Versicherungs- oder Abrechnungsunterlagen nicht eingehalten, so kann ein Beitragszuschlag bis zum Zehnfachen der Höchstbeitragsgrundlage (§ 45 Abs. 1) vorgeschrieben werden.
-(5) Der Beitragszuschlag wird vom Versicherungsträger, an den die Meldung zu erstatten ist oder dem die Unterlagen vorzulegen sind, vorgeschrieben; er berührt die Verpflichtung zur Bezahlung der fälligen Beiträge nicht.
-(6) Die nach den Abs. 2 und 3 vorgeschriebenen Beitragszuschläge sind auf die beteiligten Versicherungsträger und sonstigen Stellen schlüsselmäßig nach Maßgabe des auf den einzelnen Versicherungsträger entfallenden Gesamtbeitragsrückstandes am Ende des Vormonates aufzuteilen. Die nach Abs. 4 vorgeschriebenen Beitragszuschläge fließen dem einhebenden Versicherungsträger zu.
-(7) § 83 und § 112 Abs. 3 gelten entsprechend.
+**Beitragszuschläge**
+§ 113. (1) Den in § 111 Abs. 1 genannten Personen (Stellen) können Beitragszuschläge vorgeschrieben werden, wenn die Anmeldung zur Pflichtversicherung nicht vor Arbeitsantritt erstattet wurde.
+(2) Der Beitragszuschlag nach einer unmittelbaren Betretung im Sinne des § 111a setzt sich aus zwei Teilbeträgen zusammen, mit denen die Kosten für die gesonderte Bearbeitung und für den Prüfeinsatz pauschal abgegolten werden. Der Teilbetrag für die gesonderte Bearbeitung beläuft sich auf 400 € je nicht vor Arbeitsantritt angemeldeter Person; der Teilbetrag für den Prüfeinsatz beläuft sich auf 600 €.
+(3) Bei erstmaliger verspäteter Anmeldung mit unbedeutenden Folgen kann der Teilbetrag für die gesonderte Bearbeitung entfallen und der Teilbetrag für den Prüfeinsatz auf bis zu 300 € herabgesetzt werden. In besonders berücksichtigungswürdigen Fällen kann auch der Teilbetrag für den Prüfeinsatz entfallen.
+
+## § 115
+<!-- {"label":"§ 115","id":"NOR40172567","since":"2019-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
+
+**Vorschreibung der Beitrags- und Säumniszuschläge**
+§ 115. (1) Die Beitrags- und Säumniszuschläge werden von jenem Versicherungsträger vorgeschrieben, an den die Meldung zu erstatten ist oder dem die Unterlagen vorzulegen sind; die Verpflichtung zur Zahlung der fälligen Beiträge wird davon nicht berührt.
+(2) Die nach § 113 vorgeschriebenen Beitragszuschläge und die nach § 114 Abs. 2 vorgeschriebenen Säumniszuschläge sind auf die beteiligten Versicherungsträger und sonstigen Stellen schlüsselmäßig nach Maßgabe des auf den einzelnen Versicherungsträger entfallenden Gesamtbeitragsrückstandes am Ende des Vormonats aufzuteilen. Die nach § 114 Abs. 3, 5 und 6 vorgeschriebenen Säumniszuschläge fließen dem einhebenden Versicherungsträger zu.
+(3) Die §§ 83 und 112 Abs. 3 gelten für die Vorschreibung und Eintreibung der Beitrags- und Säumniszuschläge entsprechend.
 
 ## § 116
 <!-- {"label":"§ 116","id":"NOR40190880","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
@@ -2896,7 +2863,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (3) Ist der Rentner (§ 8 Abs. 1 Z. 1) oder ein Angehöriger des Rentners (§ 123) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40190894","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
+<!-- {"label":"§ 125","id":"NOR40190884","since":"2019-01-01","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **Bemessungsgrundlage.**
 § 125. (1) Bemessungsgrundlage für das Krankengeld ist der für die Beitragsermittlung heranzuziehende und auf einen Kalendertag entfallende Arbeitsverdienst, der dem/der Versicherten in jenem Beitragszeitraum (§ 44 Abs. 2) gebührte, der dem Ende des vollen Entgeltanspruches voranging; bei freien Dienstnehmern/Dienstnehmerinnen ist die Bemessungsgrundlage aus dem Durchschnitt der drei letzten Beitragszeiträume zu bilden. Liegen solche Beitragszeiträume nicht vor, so ist der laufende Beitragszeitraum maßgebend. Lohn- und Gehaltserhöhungen auf Grund von Normen kollektiver Rechtsgestaltung sind zu berücksichtigen.
@@ -3473,7 +3440,7 @@ für 2019: 20,31 €)
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 13/1962)
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40229973","since":"2018-01-01","amended_by":"BGBl. I Nr. 158/2020"} -->
+<!-- {"label":"§ 162","id":"NOR40229972","since":"2019-01-01","amended_by":"BGBl. I Nr. 158/2020"} -->
 
 **Wochengeld.**
 § 162. (1) Weiblichen Versicherten gebührt für die letzten acht Wochen vor der voraussichtlichen Entbindung, für den Tag der Entbindung und für die ersten acht Wochen nach der Entbindung ein tägliches Wochengeld. Weibliche Versicherte nach Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen erhalten das Wochengeld nach der Entbindung durch zwölf Wochen. Über die vorstehenden Fristen vor und nach der Entbindung hinaus gebührt das Wochengeld ferner für jenen Zeitraum, während dessen Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem AlVG oder KBGG im Einzelfall bei Dienstnehmerinnen nach § 4 Abs. 2 auf Grund eines fachärztlichen, arbeitsinspektionsärztlichen oder amtsärztlichen, bei Dienstnehmerinnen nach § 4 Abs. 4 auf Grund eines fachärztlichen oder amtsärztlichen Zeugnisses nachgewiesen wird, dass das Leben oder die Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre. Dienstnehmerinnen nach § 4 Abs. 2 und 4 haben weiters für den Zeitraum eines Beschäftigungsverbotes für werdende Mütter nach § 13a Abs. 5 Tabakgesetz Anspruch auf Wochengeld.
@@ -5531,7 +5498,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (2) Unter Berücksichtigung der Auslastung der eigenen Einrichtungen können die Pensionsversicherungsträger auch Angehörigen (§ 123) eines Versicherten oder eines Pensionisten oder Beziehern von Waisenpensionen (§ 260), die an einer körperlichen, geistigen oder psychischen Behinderung leiden, Maßnahmen der Rehabilitation gemäß § 302 Abs. 1 Z. 1 und § 304 gewähren; ihre Gewährung ist an die Voraussetzung geknüpft, daß ohne diese Maßnahmen dem Versicherten (Pensionisten) Auslagen erwachsen würden, die seine wirtschaftlichen Verhältnisse übersteigen.
 
 ## § 302
-<!-- {"label":"§ 302","id":"NOR40191776","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
+<!-- {"label":"§ 302","id":"NOR40211783","since":"2019-01-01","amended_by":"BGBl. I Nr. 8/2019"} -->
 
 **Medizinische Maßnahmen**
 § 302. (1) Die medizinischen Maßnahmen der Rehabilitation umfassen:
@@ -5815,7 +5782,7 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 (2) Der Ersatzanspruch ist ausgeschlossen, wenn er nicht spätestens sechs Monate nach Beendigung der Leistungen bei dem zum Ersatz Verpflichteten geltend gemacht wird. Hat der Ersatzberechtigte ohne sein Verschulden erst nach Ablauf dieser Zeit davon Kenntnis erhalten, daß die Voraussetzungen für einen Ersatzanspruch zutreffen, so kann er noch innerhalb von zwei Wochen nach dem Tage, an dem er diese Kenntnis erlangt hat, den Anspruch geltend machen.
 
 ## § 319a
-<!-- {"label":"§ 319a","id":"NOR40121038","since":"2010-09-01","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 319a","id":"NOR40211087","since":"2019-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Besonderer Pauschbetrag**
 § 319a. (1) Die Ersatzansprüche im Verhältnis zwischen den Gebietskrankenkassen, Betriebskrankenkassen – ausgenommen die Betriebskrankenkasse der Wiener Verkehrsbetriebe – sowie der Versicherungsanstalt für Eisenbahnen und Bergbau, soweit nicht Abs. 6 anzuwenden ist, zu der Allgemeinen Unfallversicherungsanstalt werden durch die Zahlung eines jährlichen Pauschbetrages abgegolten; zwischen diesen Versicherungsträgern sind die Bestimmungen der §§ 315 bis 319 nicht anzuwenden.
@@ -6285,7 +6252,7 @@ Wird ein Mitglied enthoben, ist sein/ihr Stellvertreter für die Dauer eines lau
 (6) Die Mitglieder der Bundesschiedskommission sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden. Der Bundesminister für Gesundheit hat das Recht, sich über alle Gegenstände der Geschäftsführung zu unterrichten.
 
 ## § 347
-<!-- {"label":"§ 347","id":"NOR40178788","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 347","id":"NOR40211110","since":"2019-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Allgemeine Bestimmungen über die Kommissionen.**
 § 347. (1) Für die Vorsitzenden der in den §§ 344 bis 346 genannten Kommissionen ist je ein Stellvertreter/eine Stellvertreterin, für die Mitglieder dieser Kommissionen sind je zwei Stellvertreter/Stellvertreterinnen von den gleichen Organen und auf die gleiche Weise zu bestellen wie jene. Als Mitglieder der Kommissionen können auch Funktionäre und Arbeitnehmer/Arbeitnehmerinnen der jeweiligen gesetzlichen Interessenvertretungen bestellt (entsendet) werden.
@@ -7529,7 +7496,7 @@ zu ermitteln. Alle Berechnungen nach Abs. 1 haben durch den Hauptverband zu erfo
 (4) Die in den §§ 447a und 447b vorgesehenen Beschlüsse der Trägerkonferenz kommen nur dann gültig zustande, wenn dem Beschluss zusätzlich zu den allgemeinen Beschlusserfordernissen (§ 441a Abs. 2) auch eine Mehrheit von zwei Dritteln der anwesenden stimmberechtigten Obmänner der Gebietskrankenkassen (§ 441a Abs. 1 Z 1 lit. d) zugestimmt hat.
 
 ## § 447f
-<!-- {"label":"§ 447f","id":"NOR40190776","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 447f","id":"NOR40211662","since":"2019-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Beiträge der Träger der Sozialversicherung für die Krankenanstaltenfinanzierung; Ausgleichsfonds**
 § 447f. (1) Die Träger der Sozialversicherung leisten an die Landesgesundheitsfonds ab dem Jahr 2008 einen Pauschalbeitrag für Leistungen der Krankenanstalten nach § 148 Z 3. Die Pauschalbeiträge ab dem Jahr 2009 errechnen sich aus dem jeweiligen Jahresbeitrag des Vorjahres, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr gestiegen sind. Mehreinnahmen aus
@@ -7758,7 +7725,7 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 (3) Änderungen der Musterkrankenordnung oder der Krankenordnungen, die durch Änderungen der Rechtslage oder der Vertragslage (§ 338 Abs. 1) erforderlich oder zulässig geworden sind, können rückwirkend mit jenem Zeitpunkt vorgenommen werden, mit dem sich die damit zusammenhängende Rechtslage oder Vertragslage (§ 338 Abs. 1) geändert hat.
 
 ## § 456a
-<!-- {"label":"§ 456a","id":"NOR40061139","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
+<!-- {"label":"§ 456a","id":"NOR40211187","since":"2019-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Geschäftsordnungen der Verwaltungskörper**
 § 456a. (1) Die einzelnen Verwaltungskörper der Versicherungsträger und des Hauptverbandes haben zur Regelung der Vorgangsweise bei der Wahrnehmung der ihnen obliegenden Geschäfte für ihre jeweiligen Zuständigkeitsbereiche Geschäftsordnungen zu beschließen, die insbesondere nähere Bestimmungen über die ordnungsgemäße Einberufung und Abwicklung der Sitzungen (Verhandlungsleitung, Berichterstattung, Antragsrechte, Protokollführung usw.) zu enthalten haben.
@@ -7970,128 +7937,8 @@ Zu diesem Sicherungsbeitrag ist ein Zusatzbeitrag nach § 31 Abs. 3 Z 9 zu leist
 - 5. sonstige auszahlungsrelevante Umstände.
 (3) Verarbeitungen nach Abs. 2 dürfen nur dann durchgeführt werden, wenn das anweisende Kreditinstitut einer Verschwiegenheitspflicht unterliegt.
 
-## § 461
-<!-- {"label":"§ 461","id":"NOR12094039","since":"1974-01-01"} -->
-
-**NEUNTER TEIL.**
-**Sonderbestimmungen.**
-**ABSCHNITT I.**
-**Versicherung der unständig beschäftigten Arbeiter in der Land- und Forstwirtschaft.**
-**Umfang der Versicherung.**
-§ 461. (1) Unständig beschäftigte Arbeiter in der Land- und Forstwirtschaft (§ 27) sind in der Kranken-, Unfall- und Pensionsversicherung nach Maßgabe der Bestimmungen dieses Abschnittes versichert (vollversichert).
-(2) Die Versicherung der unständig beschäftigten Arbeiter nach Abs. 1 wird, soweit in diesem Abschnitt nichts anderes bestimmt wird, in der Kranken- und Unfallversicherung nach den sonstigen Vorschriften über diese Versicherungen, in der Pensionsversicherung nach den sonstigen Vorschriften über die Pensionsversicherung der Arbeiter durchgeführt.
-(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 31/1973)
-
-## § 462
-<!-- {"label":"§ 462","id":"NOR12094040","since":"1962-01-01"} -->
-
-**Begriff des unständig beschäftigten Arbeiters.**
-§ 462. (1) Als unständig beschäftigter Arbeiter gilt, wer als Arbeiter in wechselnder Folge in mehreren Beschäftigungsverhältnissen, sei es bei mehreren Dienstgebern oder bei ein und demselben Dienstgeber, gegen Entgelt kurzfristig beschäftigt ist.
-(2) Kurzfristig ist das einzelne Beschäftigungsverhältnis, wenn es höchstens zwei unmittelbar aufeinanderfolgende Arbeitstage dauert.
-(3) Arbeitstag im Sinne des Abs. 1 und 2 ist jeder Kalendertag, an dem der unständig beschäftigte Arbeiter in einem Beschäftigungsverhältnis mindestens vier Stunden tätig ist.
-(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 13/1962)
-
-## § 464
-<!-- {"label":"§ 464","id":"NOR12094042","since":"1997-01-01"} -->
-
-**Meldungen.**
-§ 464. (1) Jeder gemäß § 462 Abs. 2 kurzfristig beschäftigte Arbeiter hat sich bei Beginn der Pflichtversicherung (§ 10) unverzüglich bei der für ihn örtlich zuständigen Gebietskrankenkasse (Meldestelle) anzumelden.
-(2) Die zuständige Gebietskrankenkasse (Meldestelle) hat dem so Beschäftigten auf dessen Meldung oder von Amts wegen einen Ausweis auszustellen.
-(3) Der Dienstgeber hat in den ihm vom kurzfristig beschäftigten Arbeiter vorzulegenden Ausweis das genaue Datum der Arbeitstage (§ 462 Abs. 3) bei jeder Lohnzahlung einzutragen. Legt der kurzfristig beschäftigte Arbeiter trotz Aufforderung des Dienstgebers keinen Ausweis vor, so hat der Dienstgeber dies der zuständigen Gebietskrankenkasse (Meldestelle) zu melden. Mit der Eintragung in den Ausweis beziehungsweise mit der Meldung im Sinne des zweiten Satzes hat der Dienstgeber die ihm obliegende Meldepflicht erfüllt. Verweigert der Dienstgeber die Eintragung in den Ausweis, so hat der kurzfristig beschäftigte Arbeiter dies der zuständigen Gebietskrankenkasse (Meldestelle) anzuzeigen. Arbeitstage kurzfristig beschäftigter Arbeiter, die in den Ausweis nicht eingetragen sind und von der zuständigen Gebietskrankenkasse nachträglich festgestellt werden, sind von dieser von Amts wegen in den Ausweis einzutragen.
-(4) Der kurzfristig beschäftigte Arbeiter ist verpflichtet, den Ausweis, wenn er mit Eintragungen ausgefüllt oder so beschädigt ist, daß weitere lesbare Eintragungen nicht mehr möglich sind, bei der zuständigen Gebietskrankenkasse (Meldestelle) zum Umtausch einzureichen. Er hat der zuständigen Gebietskrankenkasse oder deren Beauftragten auf Verlangen bei gleichzeitiger Vorlage des Ausweises Auskunft über alle Beschäftigungen zu geben, die in den Ausweis einzutragen sind. Der Verlust des Ausweises ist der zuständigen Gebietskrankenkasse (Meldestelle) unverzüglich anzuzeigen.
-(5) Auf Zuwiderhandlungen der kurzfristig beschäftigten Arbeiter und ihrer Dienstgeber gegen die Vorschriften der Abs. 1 bis 4 sind die für die Unterlassung der Meldungen geltenden Strafbestimmungen der §§ 111 bis 113 entsprechend anzuwenden.
-
-## § 465
-<!-- {"label":"§ 465","id":"NOR12094043","since":"1974-01-01"} -->
-
-**Ausweis.**
-§ 465. Das Nähere über Form, Inhalt, Einziehung und Umtausch des Ausweises ist in den Satzungen der zuständigen Gebietskrankenkasse zu regeln. Das Bundesministerium für soziale Verwaltung kann nach Anhörung des Hauptverbandes bindende Richtlinien hierüber erlassen.
-
-## § 466
-<!-- {"label":"§ 466","id":"NOR40022002","since":"2002-01-01"} -->
-
-**Versicherungsbeiträge.**
-§ 466. (1) Für jeden Arbeitstag, der gemäß § 464 in den Ausweis einzutragen ist, sind vom Dienstgeber Beiträge zu entrichten.
-(2) Der Beitragsberechnung wird ein Tagesarbeitsverdienst zugrunde gelegt, der entweder einheitlich für alle bei einer Gebietskrankenkasse versicherten, kurzfristig beschäftigten Arbeiter oder nach Geschlecht, Altersstufen oder anderen wesentlichen Merkmalen verschieden in den Satzungen der Gebietskrankenkassen festzusetzen ist. Dieser Tagesarbeitsverdienst hat annähernd dem durchschnittlichen Tagesarbeitsverdienst der sonst vollversicherten ungelernten Arbeiter in der Land- und Forstwirtschaft der betreffenden Gruppe bei der in Betracht kommenden Gebietskrankenkasse zu entsprechen.
-(3) Der Dienstgeber ist unbeschadet der Vorschriften des § 51 Abs. 3 Z. 2 und des § 53 berechtigt, die Hälfte des Beitrages bei jeder Lohnzahlung vom Barlohn des kurzfristig beschäftigten Arbeiters abzuziehen. Ist der Abzug bei einer Lohnzahlung unterblieben, so darf er bei einer späteren Lohnzahlung nicht mehr nachgeholt werden.
-(4) Für Arbeitstage kurzfristig beschäftigter Arbeiter, die der Dienstgeber in den ihm vorgelegten Ausweis nicht eingetragen und die die Gebietskrankenkasse nachträglich festgestellt hat, ist ein Zuschlag zum Beitrag einzuheben, der 20 v. H. der nachzuzahlenden Beiträge, mindestens 7 Cent für jeden nicht eingetragenen Arbeitstag beträgt. Dieser Zuschlag ist vom Dienstgeber allein zu tragen.
-(5) Wird nachträglich rechtskräftig festgestellt, daß eine Versicherungspflicht als unständig beschäftigter Arbeiter im Sinne des § 462 in einem Kalendermonat nicht bestanden hat, so ist dem unständig beschäftigten Arbeiter der nach Abs. 3 in Abzug gebrachte Anteil am Beitrag auf dessen Antrag rückzuerstatten. Der Antrag ist innerhalb eines Monates nach Eintritt der Rechtskraft der nachträglichen Feststellung bei der zuständigen Gebietskrankenkasse einzubringen. Die Rückerstattung ist ausgeschlossen, wenn dem kurzfristig beschäftigten Arbeiter in einer Versicherung bereits eine Leistung auf Grund der zu Unrecht entrichteten Beiträge bewilligt worden ist.
-(Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 704/1976)
-
-## § 467
-<!-- {"label":"§ 467","id":"NOR12094045","since":"1962-01-01"} -->
-
-**Abweichende Regelung der Meldungen und Versicherungsbeiträge.**
-§ 467. (1) Auf Antrag des kurzfristig beschäftigten Arbeiters sind die Beiträge fortlaufend für den gesamten Kalendermonat zu berechnen. In solchen Fällen hat der kurzfristig beschäftigte Arbeiter die Beiträge selbst einzuzahlen; es unterbleibt auch die Eintragung in den Ausweis nach § 464 durch die Dienstgeber. Letztere sind jedoch verpflichtet, dem kurzfristig beschäftigten Arbeiter den auf den Dienstgeber entfallenden Beitragsanteil für jeden Arbeitstag auszuzahlen. Der kurzfristig beschäftigte Arbeiter gilt in einem solchen Fall in dem betreffenden Kalendermonat als fortlaufend versichert, wenn er die fällig werdenden Beiträge voll einzahlt.
-(2) Die Begünstigung nach Abs. 1 erlischt, wenn der kurzfristig beschäftigte Arbeiter nacheinander für zwei Beitragsperioden die Beiträge innerhalb der Zahlungsfrist nicht gezahlt hat.
-
-## § 468
-<!-- {"label":"§ 468","id":"NOR40034320","since":"2002-01-01"} -->
-
-**Leistungen aus der Krankenversicherung.**
-§ 468. (1) Der Anspruch auf die gesetzlichen Mindestleistungen der Krankenversicherung entsteht für die nach diesem Abschnitt pflichtversicherten unständig beschäftigten Arbeiter erst nach einer Wartezeit von sechs Wochen innerhalb des Zeitraumes von 26 Wochen, der Anspruch auf die satzungsmäßigen Mehrleistungen der Krankenversicherung nach einer Wartezeit von 26 Wochen innerhalb des Zeitraumes von 52 Wochen unmittelbar vor der Erfüllung der Voraussetzungen für den Anspruch oder nach einer durch die Satzung festzusetzenden längeren Wartezeit innerhalb dieses Zeitraumes. Auf diese Wartezeiten sind alle Zeiten des Bestandes eines Versicherungsverhältnisses nach § 462 sowie alle Zeiten einer sonstigen gesetzlichen Krankenversicherung anzurechnen, sofern sie in die bezeichneten Zeiträume fallen. Die für die Leistungen aus dem Versicherungsfall der Mutterschaft geltende längere Wartezeit bleibt hievon unberührt.
-(2) Krankengeld wird, wenn die Wartezeit nach Abs. 1 erfüllt ist, nur gewährt, wenn der unständig Beschäftigte innerhalb der letzten zwei Kalendermonate vor dem Beginn der mit Arbeitsunfähigkeit verbundenen Erkrankung mindestens 20 anrechenbare Arbeitstage oder innerhalb der letzten 52 Wochen vor diesem Zeitpunkt eine Versicherungszeit von mindestens 26 Wochen aufweist.
-(3) Für die Erfüllung der Wartezeit nach Abs. 1, der Versicherungszeit von 26 Wochen nach Abs. 2 und die Voraussetzungen gemäß § 122 Abs. 2 Z. 2 sind je vier Arbeitstage (§ 462 Abs. 3) als eine Woche und je 15 Arbeitstage als ein Monat zu zählen.
-(4) Die Bestimmungen des Abs. 1 gelten entsprechend auch für die Gewährung der Anstaltspflege.
-(5) Erkrankt der Versicherte infolge eines Arbeitsunfalles, so ist die Erfüllung der Wartezeit nach Abs. 1 und 2 nicht erforderlich.
-(6) Die baren Leistungen der Krankenversicherung werden mit einem Betrag bemessen, der in den Satzungen der Gebietskrankenkassen entweder einheitlich für alle beim Träger der Krankenversicherung versicherten unständig Beschäftigten oder verschieden für einzelne Gruppen unständig Beschäftigter festzusetzen ist (Mitgliederklassen für unständig Beschäftigte). Bei der Bestimmung der Mitgliederklassen ist die Beitragsgrundlage für unständig Beschäftigte (§ 466 Abs. 2) und der erfahrungsmäßige Gesamtdurchschnitt der Arbeitstage aller bei der betreffenden Gebietskrankenkasse versicherten unständig Beschäftigten der in Betracht kommenden Beschäftigtengruppe in einem Kalendermonat zugrunde zu legen.
-
-## § 469
-<!-- {"label":"§ 469","id":"NOR12094047","since":"1956-01-01"} -->
-
-**Leistungen aus der Unfallversicherung.**
-§ 469. Bei der Ermittlung der Bemessungsgrundlage nach der Beitragsgrundlage in der Unfallversicherung sind für pflichtversicherte unständig Beschäftigte die Beitragsgrundlagen gemäß § 466 zu berücksichtigen. Im übrigen sind die Bestimmungen der §§ 178 bis 180 und 182 entsprechend anzuwenden.
-
-## § 470
-<!-- {"label":"§ 470","id":"NOR12115950","since":"2000-01-01"} -->
-
-**Leistungen aus der Pensionsversicherung.**
-§ 470. (1) Jeder Kalendermonat, für den im Ausweis mindestens 15 Arbeitstage (§ 462 Abs. 3) eingetragen sind, zählt als Beitragsmonat der Pflichtversicherung. Sind in einem Kalendermonat weniger als 15 Arbeitstage im Ausweis eingetragen, so werden diese Arbeitstage den Arbeitstagen in einem nachfolgenden Kalendermonat desselben Kalenderjahres zugeschlagen, wenn in diesem Kalendermonat ebenfalls weniger als 15 Arbeitstage eingetragen sind. Dieser Kalendermonat zählt sodann als Beitragsmonat. Der letzte in diesem Kalenderjahr liegende Kalendermonat, in dem auch nach dem Zuzählen von Arbeitstagen aus vorangegangenen Kalendermonaten weniger als 15 Arbeitstage vorliegen, zählt jedenfalls als Beitragsmonat.
-(2) Kalendermonate, für welche die Beiträge nach § 467 Abs. 1 berechnet werden, zählen jedenfalls als Beitragsmonate der Pflichtversicherung.
-(3) Bei der Ermittlung der Beitragsgrundlagen zur Bildung der Bemessungsgrundlage sind die Bestimmungen des § 242 mit der Maßgabe anzuwenden, daß die Summe der Beitragsgrundlagen der Pflichtversicherung (§ 242 Abs. 2 Z 1) aus den in Betracht kommenden Tagesarbeitsverdiensten (§ 466 Abs. 2) gebildet wird.
-
-## § 471
-<!-- {"label":"§ 471","id":"NOR12094049","since":"1974-01-01"} -->
-
-**Meldestellen.**
-§ 471. (1) Die Gemeinden haben als Meldestellen an der Durchführung der Kranken-, Unfall- und Pensionsversicherung der unständig beschäftigten Arbeiter mitzuwirken, insbesondere die Meldungen der unständig beschäftigten Arbeiter entgegenzunehmen und an die zuständigen Gebietskrankenkassen weiterzuleiten, die Ausweise für unständig beschäftigte Arbeiter auszustellen, umzutauschen und der zuständigen Gebietskrankenkasse vorzulegen sowie die Richtigkeit der Eintragungen in den Ausweisen nachzuprüfen. Auf Verlangen der zuständigen Gebietskrankenkassen haben sie Verzeichnisse über die jeweils in ihrem Amtsbereich unständig beschäftigten Arbeiter zu führen und diese Verzeichnisse der zuständigen Gebietskrankenkasse auf deren Verlangen zu übermitteln.
-(2) In Gemeinden mit mehr als 10.000 Einwohnern haben die Gebietskrankenkassen, sofern es die örtlichen Verhältnisse erfordern, zur Durchführung der im Abs. 1 bezeichneten Aufgaben eigene Meldestellen zu errichten. In sonstigen Gemeinden können sie solche eigene Meldestellen errichten. Die Gemeinden haben diese Meldestellen bei der Erfüllung ihrer Aufgaben zu unterstützen.
-
-## § 471a
-<!-- {"label":"§ 471a","id":"NOR12094050","since":"1973-01-01"} -->
-
-**ABSCHNITT Ia**
-**Versicherung fallweise beschäftigter Personen**
-**Umfang der Versicherung**
-§ 471a. (1) Fallweise beschäftigte Personen sind in der Kranken-, Unfall- und Pensionsversicherung nach Maßgabe der Bestimmungen dieses Abschnittes versichert (vollversichert), sofern nicht die Bestimmungen über die Versicherung der unständig beschäftigten Arbeiter in der Land- und Forstwirtschaft (Abschnitt I) anzuwenden sind.
-(2) Die Versicherung der fallweise beschäftigten Personen wird, soweit in diesem Abschnitt nichts anderes bestimmt wird, in der Kranken-, Unfall- und Pensionsversicherung nach den sonstigen Vorschriften über diese Versicherungen durchgeführt.
-
-## § 471b
-<!-- {"label":"§ 471b","id":"NOR12094051","since":"1973-01-01"} -->
-
-**Begriff der fallweise beschäftigten Personen**
-§ 471b. Unter fallweise beschäftigten Personen sind Personen zu verstehen, die in unregelmäßiger Folge tageweise beim selben Dienstgeber beschäftigt werden, wenn die Beschäftigung für eine kürzere Zeit als eine Woche vereinbart ist.
-
-## § 471c
-<!-- {"label":"§ 471c","id":"NOR40190827","since":"2017-01-01"} -->
-
-**Pflichtversicherung**
-§ 471c. Die Pflichtversicherung tritt nur dann ein, wenn das dem Dienstnehmer/der Dienstnehmerin im betreffenden Kalendermonat gebührende Entgelt den nach § 5 Abs. 2 geltenden Betrag übersteigt.
-
-## § 471d
-<!-- {"label":"§ 471d","id":"NOR40088204","since":"2008-01-01"} -->
-
-**Meldungen**
-§ 471d. Durch die Satzung des Trägers der Krankenversicherung kann aus Gründen der Verwaltungsvereinfachung bestimmt werden, daß die Frist für die vollständige Anmeldung nach § 33 Abs. 1a Z 2 und für die Abmeldung fallweise beschäftigter Personen hinsichtlich der innerhalb des Kalendermonates liegenden Beschäftigungstage spätestens mit dem Ersten des nächstfolgenden Kalendermonates beginnt.
-
-## § 471e
-<!-- {"label":"§ 471e","id":"NOR40022003","since":"2002-01-01"} -->
-
-**Beitragsgrundlage**
-§ 471e. Bei fallweise beschäftigten Personen darf die allgemeine Beitragsgrundlage, die innerhalb eines Kalendermonates im Durchschnitt auf jeden Beschäftigungstag dieses Beitragszeitraumes entfällt, die Höchstbeitragsgrundlage nicht überschreiten.
-
 ## § 471f
-<!-- {"label":"§ 471f","id":"NOR40193499","since":"2017-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
+<!-- {"label":"§ 471f","id":"NOR40172563","since":"2019-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
 **ABSCHNITT Ib**
 **Sonderbestimmungen über die Pflichtversicherung bei doppelter oder mehrfacher geringfügiger Beschäftigung nach diesem Bundesgesetz oder dem Dienstleistungsscheckgesetz**
@@ -8099,7 +7946,7 @@ Zu diesem Sicherungsbeitrag ist ein Zusatzbeitrag nach § 31 Abs. 3 Z 9 zu leist
 § 471f. Diese Sonderbestimmungen gelten für Dienstnehmer und ihnen gemäß § 4 Abs. 4 gleichgestellte Personen, ferner für Heimarbeiter und ihnen gleichgestellte Personen sowie für die im § 4 Abs. 1 Z 6 genannten Personen, wenn deren monatliche allgemeine Beitragsgrundlagen (§ 44a) aus zwei oder mehreren geringfügigen Beschäftigungsverhältnissen nach diesem Bundesgesetz oder dem Dienstleistungsscheckgesetz den im § 5 Abs. 2 angeführten Betrag übersteigen bzw. voraussichtlich übersteigen werden (§ 471g).
 
 ## § 471g
-<!-- {"label":"§ 471g","id":"NOR40185263","since":"2017-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
+<!-- {"label":"§ 471g","id":"NOR40172564","since":"2019-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
 **Besondere Formalversicherung**
 § 471g. Hat eine nach Anwendung des § 44a nicht der Vollversicherung unterliegende Person dem Versicherungsträger glaubhaft mitgeteilt, daß ihre monatlichen allgemeinen Beitragsgrundlagen aus zwei oder mehreren geringfügigen Beschäftigungsverhältnissen nach diesem Bundesgesetz oder dem Dienstleistungsscheckgesetz den im § 5 Abs. 2 angeführten Betrag im monatlichen Durchschnitt voraussichtlich übersteigen werden, so besteht ab dem Zeitpunkt, für den erstmals die Beiträge entrichtet worden sind, eine besondere Formalversicherung. § 21 Abs. 2 und 3 sind mit der Maßgabe anzuwenden, daß die besondere Formalversicherung
@@ -8146,7 +7993,7 @@ der Pensionsversicherung der Angestellten oder der knappschaftlichen Pensionsver
 (2) Der Anspruch auf Krankengeld ruht, solange der Versicherte auf Grund gesetzlicher oder vertraglicher Bestimmungen Anspruch auf Weiterleistung von mehr als 50% der Bemessungsgrundlage im Sinne des Abs. 1 vor dem Eintritt der Arbeitsunfähigkeit hat; besteht Anspruch auf Weiterleistung von 50% dieser Bemessungsgrundlage, so ruht das Krankengeld zur Hälfte.
 
 ## § 471m
-<!-- {"label":"§ 471m","id":"NOR40172565","since":"2017-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
+<!-- {"label":"§ 471m","id":"NOR40201629","since":"2019-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Beiträge für Personen, die dem Dienstleistungsscheckgesetz unterliegen**
 § 471m. Bei Personen, die dem Dienstleistungsscheckgesetz unterliegen und bei denen das Entgelt den Betrag nach § 5 Abs. 2 überschreitet, sind die Beiträge auf Grund der vorgelegten Dienstleistungsschecks vom zuständigen Krankenversicherungsträger monatlich vorzuschreiben.
@@ -11301,7 +11148,7 @@ Abweichend von Z 1 ist für die Vervielfachung von Hinterbliebenenpensionen, die
 (5) Der Hauptverband hat die Aufwendungen, die durch die Änderungen der Bestimmungen über die Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege eines behinderten Kindes (§§ 18a Abs. 1 bis 3, 76b Abs. 5a und 77 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2015) bis zum 31. Dezember 2016 entstanden sind, bis zum 31. März 2017 zu evaluieren. Die dafür erforderlichen Daten sind dem Hauptverband von den zuständigen Behörden zu übermitteln. Der Evaluierungsbericht ist dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz vorzulegen.
 
 ## § 689
-<!-- {"label":"§ 689","id":"NOR40201630","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 689","id":"NOR40201631","since":"2019-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 79/2015 (85. Novelle)**
 § 689. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2015 in Kraft:
