@@ -29,21 +29,21 @@ Diese Verordnung regelt die Grundausbildung für die Gemeindebediensteten der En
 Mit der Grundausbildung sollen den Gemeindebediensteten nicht nur im Bereich des Fachwissens, sondern auch im Bereich des Methoden-, Handlungs- und Organisationswissens jene Kenntnisse und Fähigkeiten vermittelt werden, die für den vorgesehenen Aufgabenbereich erforderlich und geeignet sind, die Qualität der Aufgabenerfüllung sicherzustellen. Die Entwicklung der Gemeindebediensteten soll durch die Grundausbildung unterstützt und die persönliche Arbeitszufriedenheit gefördert werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40018128","since":"2016-09-01"} -->
+<!-- {"label":"§ 3","id":"LBG40020506","since":"2019-01-01","amended_by":"LGBl. Nr. 86/2018"} -->
 
 **§ 3**
 **Aufbau der Grundausbildung**
 (1) Die Grundausbildung erfolgt durch praktische Verwendung (Schulung am Arbeitsplatz), durch Selbststudium sowie durch einen Ausbildungslehrgang.
-(2) Die praktische Verwendung hat beim Gemeindeamt oder - in Städten mit eigenem Statut - beim Magistrat, bei einer nachgeordneten Dienststelle der Gemeinde oder bei Einrichtungen im Sinne des § 30 Abs. 1 Bgld. GemBG 2014 zu erfolgen und mindestens eineinhalb Jahre - für Gemeindebedienstete der Entlohnungsgruppen gv3, gv4, c und d mindestens ein Jahr - zu dauern.
+(2) Die praktische Verwendung hat beim Gemeindeamt oder - in Städten mit eigenem Statut - beim Magistrat, bei einer nachgeordneten Dienststelle der Gemeinde oder bei Einrichtungen im Sinne des § 30 Abs. 1 Bgld. GemBG 2014 zu erfolgen und mindestens ein Jahr - für Gemeindebedienstete der Entlohnungsgruppen gv3, gv4, c und d mindestens sechs Monate - zu dauern.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40018129","since":"2016-09-01"} -->
+<!-- {"label":"§ 4","id":"LBG40020507","since":"2019-01-01","amended_by":"LGBl. Nr. 86/2018"} -->
 
 **2. Abschnitt**
 **Ausbildungslehrgang**
 **§ 4**
 **Gegenstände des Ausbildungslehrganges**
-(1) Für den Ausbildungslehrgang sind die in der Anlage angeführten Gegenstände vorzusehen, die in zeitlich getrennten Modulen in der Dauer von jeweils höchstens 24 Unterrichtseinheiten von den Gemeindebediensteten der jeweiligen Verwendungen gemeinsam zu absolvieren sind.
+(1) Für den Ausbildungslehrgang sind die in der Anlage angeführten Gegenstände vorzusehen, die in zeitlich getrennten Modulen in der Dauer von jeweils höchstens drei Tagen von den Gemeindebediensteten der jeweiligen Verwendungen gemeinsam zu absolvieren sind.
 (2) Im Rahmen der Grundausbildung für die Entlohnungsgruppen gv1, gv2, a und b sind die Module 1 bis 14 und im Rahmen der Grundausbildung für die Entlohnungsgruppen gv3, gv4, c und d sind die Module 1 bis 12 verpflichtend im dafür vorgesehenen Ausmaß zu absolvieren.
 (3) Die Module sollen zeitlich so angeboten werden, dass deren Absolvierung in einem Zeitraum von höchstens einem Jahr möglich ist.
 (4) Der Abschluss der praktischen Verwendung gemäß § 3 Abs. 2 ist Voraussetzung für die Absolvierung der Module 1 bis 9.
@@ -58,12 +58,12 @@ Mit der Grundausbildung sollen den Gemeindebediensteten nicht nur im Bereich des
 (3) Die oder der Vorsitzende der Prüfungskommission (§ 16 Abs. 2 Bgld. GemBG 2014) hat für jeden Lehrgang aus der Gruppe der Mitglieder der Prüfungskommission und der Einzelprüferinnen und Einzelprüfer (§ 12) eine Gemeindebedienstete oder einen Gemeindebediensteten als Lehrgangsbetreuerin oder Lehrgangsbetreuer zu nominieren. Diese oder dieser hat die Aufgabe, die Gemeindebediensteten während ihrer Grundausbildung zu unterstützen und zu beraten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40018131","since":"2016-09-01"} -->
+<!-- {"label":"§ 6","id":"LBG40020508","since":"2019-01-01","amended_by":"LGBl. Nr. 86/2018"} -->
 
 **§ 6**
 **Organisation des Ausbildungslehrganges**
 (1) Der Ausbildungslehrgang ist von der Akademie Burgenland GmbH im Einvernehmen mit den Interessensvertretungen der Gemeinden und der Gemeindebediensteten zu veranstalten.
-(2) Pro Kalenderjahr sind je nach Bedarf bis zu zwei Ausbildungslehrgänge zu veranstalten, von denen ein Lehrgang im Jänner und ein Lehrgang im September zu beginnen hat. Die zum Ausbildungslehrgang zugewiesenen Gemeindebediensteten haben jene Module zu besuchen, die im Rahmen ein- und desselben Ausbildungslehrganges angeboten werden. Nur aus zwingenden dienstlichen Gründen oder aus wichtigen persönlichen oder familiären Gründen dürfen einzelne Module des darauf folgenden Ausbildungslehrganges besucht werden.
+(2) Pro Kalenderjahr sind je nach Bedarf bis zu zwei Ausbildungslehrgänge zu veranstalten, von denen ein Lehrgang im März und ein Lehrgang im September zu beginnen hat. Die zum Ausbildungslehrgang zugewiesenen Gemeindebediensteten haben jene Module zu besuchen, die im Rahmen ein- und desselben Ausbildungslehrganges angeboten werden. Nur aus zwingenden dienstlichen Gründen oder aus wichtigen persönlichen oder familiären Gründen dürfen einzelne Module des darauf folgenden Ausbildungslehrganges besucht werden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG40018132","since":"2016-09-01"} -->
@@ -141,7 +141,7 @@ Bezug zu nehmen.
 (2) In gleicher Weise ist von der Landesregierung für die Teilprüfungen gemäß §§ 8 und 9 die erforderliche Anzahl von Einzelprüferinnen oder Einzelprüfern aus dem Stand der Landes- und Gemeindebediensteten zu bestellen. Vortragende beim Ausbildungslehrgang sind dabei vorzugsweise zu berücksichtigen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40018138","since":"2016-09-01"} -->
+<!-- {"label":"§ 13","id":"LBG40020509","since":"2019-01-01","amended_by":"LGBl. Nr. 86/2018"} -->
 
 **4. Abschnitt**
 **Anrechnung auf die Grundausbildung**
@@ -152,7 +152,7 @@ Bezug zu nehmen.
 - 1. Staatsprüfung für den höheren Forstdienst;
 - 2. Richteramts-, Rechtsanwalts- und Notariatsprüfung;
 - 3. Ziviltechnikerprüfung;
-- 4. Lehrgang zur Weiterbildung zur Akademischen Rechnungshofprüferin oder zum Akademischen Rechnungshofprüfer gemäß § 9 des Bundesgesetzes über Fachhochschul-Studiengänge, BGBl. Nr. 340/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2014;
+- 4. Lehrgang zur Weiterbildung zur Akademischen Rechnungshofprüferin oder zum Akademischen Rechnungshofprüfer gemäß § 9 des Bundesgesetzes über Fachhochschul-Studiengänge, BGBl. Nr. 340/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2018 oder der Master of Business Administration (MBA) „Public Auditing“ verliehen durch die Wirtschaftsuniversität Wien;
 - 5. Standesbeamtenprüfung nach dem Standesbeamten-Prüfungsgesetz, LGBl. Nr. 69/1991, in der Fassung des Gesetzes LGBl. Nr. 79/2013.
 
 ## § 14
@@ -165,7 +165,7 @@ Bezug zu nehmen.
 (3) Werden Gemeindebedienstete, die eine Grundausbildung bereits vor dem Inkrafttreten dieser Verordnung erfolgreich abgeschlossen haben (§ 154 Abs. 1 Bgld. GemBG 2014), in die nächsthöhere Entlohnungsgruppe überstellt, entscheidet die oder der Vorsitzende der Prüfungskommission über die Anrechnung der bereits erfolgreich abgelegten Dienstprüfung oder von Teilen dieser Prüfung auf die nach dieser Verordnung abzulegende Prüfung. Bei dieser Entscheidung sind die Grundsätze der Abs. 1 und 2 und des § 13 Abs. 1 zu beachten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40018140","since":"2016-09-01"} -->
+<!-- {"label":"§ 15","id":"LBG40020510","since":"2019-01-01","amended_by":"LGBl. Nr. 86/2018"} -->
 
 **5. Abschnitt**
 **Schlussbestimmungen**
@@ -173,6 +173,7 @@ Bezug zu nehmen.
 **Inkrafttreten**
 (1) Diese Verordnung tritt mit 1. September 2016 in Kraft.
 (2) Inhalte von Grundausbildungen, die vor dem 1. September 2016 begonnen wurden, sind im Sinne der §§ 13 und 14 anzurechnen. Die Grundausbildung ist nach den ab dem 1. September 2016 geltenden Bestimmungen abzuschließen.
+(3) § 3 Abs. 2, § 4 Abs. 1, § 6 Abs. 2 und § 13 Abs. 2 Z 4 in der Fassung der Verordnung LGBl. Nr. 86/2018 treten mit 1. Jänner 2019 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018158","since":"2016-09-01"} -->
