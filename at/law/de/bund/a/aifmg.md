@@ -314,10 +314,10 @@ auftreten. Der AIFM hat wirksame organisatorische und administrative Vorkehrunge
 (2) Ein AIFM hat zu gewährleisten, dass die Anlagestrategie, das Liquiditätsprofil und die Rücknahmegrundsätze eines jeden von ihm verwalteten AIF miteinander konsistent sind.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40163806","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 15","id":"NOR40208807","since":"2019-01-01","amended_by":"BGBl. I Nr. 76/2018"} -->
 
 **Anlagen in Verbriefungspositionen**
-§ 15. Um sektorübergreifende Kohärenz zu gewährleisten und Divergenzen zwischen den Interessen von Firmen, die Kredite in handelbare Wertpapiere umwandeln, und Originatoren im Sinne von Art. 4 Abs. 1 Nr. 13 der Verordnung (EU) Nr. 575/2013, und den Interessen von AIFM, die für Rechnung von AIF in diese Wertpapiere oder andere Finanzinstrumente investieren, zu beseitigen, hat der AIFM diesbezügliche delegierte Rechtsakte einzuhalten.
+§ 15. Ist ein AIFM für einen von ihm verwalteten AIF eine Verbriefung eingegangen, die die Anforderungen der Verordnung (EU) 2017/2402 nicht mehr erfüllt, so hat er im besten Interesse der Anteilinhaber des betreffenden AIF zu handeln und gegebenenfalls Korrekturmaßnahmen zu ergreifen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40153861","since":"2013-07-22"} -->
@@ -1171,7 +1171,7 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 - 6. sonstige Informationen, die wichtig sind, um zu verstehen, wie die Verwaltung und der Vertrieb von AIF durch AIFM in der Union in der Praxis funktioniert.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40204792","since":"2018-08-21","amended_by":"BGBl. I Nr. 67/2018"} -->
+<!-- {"label":"§ 71","id":"NOR40208808","since":"2019-01-01","amended_by":"BGBl. I Nr. 76/2018"} -->
 
 **Verweise und Verordnungen**
 § 71. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
@@ -1198,7 +1198,8 @@ Die FMA als zuständige Behörde hat die ersuchenden zuständigen Behörden übe
 - 20. Verordnung (EU) Nr. 345/2013 über Europäische Risikokapitalfonds, ABl. Nr. L 115 vom 25.04.2013, S. 1, zuletzt geändert durch die Verordnung (EU) 2017/1991, ABl. Nr. L 293 vom 10.11.2017 S. 1;
 - 21. Verordnung (EU) Nr. 346/2013 über Europäische Fonds für soziales Unternehmertum, ABl. Nr. L 115 vom 25.04.2013, S. 18, zuletzt geändert durch die Verordnung (EU) 2017/1991, ABl. Nr. L 293 vom 10.11.2017 S. 1;
 - 22. Verordnung (EU) 2015/760 über europäische langfristige Investmentfonds, ABl. Nr. L 123 vom 19.05.2015, S. 98;
-- 23. Verordnung (EU) 2017/1131 über Geldmarktfonds, ABl. Nr. L 169 vom 30.06.2017 S. 8.
+- 23. Verordnung (EU) 2017/1131 über Geldmarktfonds, ABl. Nr. L 169 vom 30.06.2017 S. 8;
+- 24. Verordnung (EU) 2017/2402 zur Festlegung eines allgemeinen Rahmens für Verbriefungen und zur Schaffung eines spezifischen Rahmens für einfache, transparente und standardisierte Verbriefung und zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 648/2012, ABl. Nr. L 347 vom 28.12.2017 S. 35.
 (3) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 72
