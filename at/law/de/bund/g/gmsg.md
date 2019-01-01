@@ -71,10 +71,10 @@ language_status: "official"
 - 2. teilnehmende Staaten gemäß § 91 Z 2 sind, welche entweder die in § 7 der mehrseitigen Vereinbarung vom 29. Oktober 2014, BGBl. III Nr. 182/2017, über den automatischen Austausch von Informationen über Finanzkonten (OECD-MCAA) geforderten Voraussetzungen erfüllen oder ein anderes bilaterales Übereinkommen abgeschlossen haben. Eine Liste dieser Staaten und Jurisdiktionen findet sich in der Verordnung des Bundesministers für Finanzen zu § 91 Z 2 GMSG über die Liste der teilnehmenden Staaten in der jeweils gültigen Fassung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40205318","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40205324","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Identifikation von meldepflichtigen Konten und Information der zu meldenden Personen**
-§ 5. (1) Zur Durchführung dieses Bundesgesetzes ist jedes meldende Finanzinstitut berechtigt, die in § 3 bzw. § 12 genannten Informationen für alle Kontoinhaber und sonstigen Kunden hinsichtlich aller bestehenden Konten und aller Neukonten zu ermitteln, zu erfassen, zu speichern und zu verarbeiten, unabhängig davon, ob es sich bei dem Kontoinhaber oder dem sonstigen Kunden um eine meldepflichtige Person im Sinne dieses Gesetzes handelt.
+§ 5. (1) Zur Durchführung dieses Bundesgesetzes ist jedes meldende Finanzinstitut verpflichtet, die in § 3 bzw. § 12 genannten Informationen für alle Kontoinhaber und sonstigen Kunden hinsichtlich aller bestehenden Konten und aller Neukonten zu ermitteln, zu erfassen, zu speichern und zu verarbeiten, unabhängig davon, ob es sich bei dem Kontoinhaber oder dem sonstigen Kunden um eine meldepflichtige Person im Sinne dieses Gesetzes handelt.
 (2) Jedes meldende Finanzinstitut teilt vor der erstmaligen Übermittlung der Informationen an das zuständige Finanzamt gemäß § 3 jeder betroffenen Person in allgemeiner Form mit oder macht dieser zugänglich, dass die gemäß diesem Gesetz ermittelten Informationen, soweit aufgrund dieses Bundesgesetzes erforderlich, an das Finanzamt übermittelt werden.
 (3) Jedes meldepflichtige Finanzinstitut hat die gemäß diesem Bundesgesetz übermittelten Informationen 5 Jahre nach Ablauf des Meldezeitraumes, auf den sich diese Informationen beziehen, zu löschen.
 
