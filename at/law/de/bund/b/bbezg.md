@@ -123,7 +123,7 @@ besteht.
 (3) Mit Einverständnis des Präsidenten des Bundesrates ist dessen Dienstwagen auch seinen Stellvertretern für Dienstfahrten in der Bundeshauptstadt zur Verfügung zu stellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40172075","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40211527","since":"2019-01-01","amended_by":"BGBl. I Nr. 4/2019"} -->
 
 **Vergütung der Aufwendungen von Mitgliedern des Nationalrates und des Bundesrates**
 § 10. (1) Den Mitgliedern des Nationalrates und des Bundesrates gebührt für alle Aufwendungen, die ihnen durch die Ausübung des Mandates entstehen (Fahrtkosten, Aufenthaltskosten, Bürokosten einschließlich der Betriebsausgaben und Ausgaben für Mitarbeiter, soweit sie nicht nach dem Parlamentsmitarbeiterinnen- und Parlamentsmitarbeitergesetz, BGBl. Nr. 288/1992, vergütet werden, alle sonstigen Aufwendungen mit Ausnahme allfälliger Bewirtungskosten), eine Vergütung in der Höhe der tatsächlichen Kosten, höchstens aber bis zu 12% von 98,96% des monatlichen Gehalts eines Bundesbeamten des Allgemeinen Verwaltungsdienstes, Verwendungsgruppe A1, Gehaltsstufe 13 je Monat.
@@ -133,15 +133,27 @@ besteht.
 (5) Liegt der Ermittlung der Anreisedauer die Benützung eines Flugzeuges zugrunde, gebührt dem Mitglied des Nationalrates oder des Bundesrates weiters die Vergütung,
 - 1. wenn das Mitglied tatsächlich das Flugzeug benützt, der Kosten dieser Flugzeugbenützung oder,
 - 2. wenn das Mitglied statt dessen einen Schlafwagen benützt, der Kosten des Schlafwagenzuschlages
-für die An- und Rückreise. Von der Vergütung nach den Z 1 und 2 sind 10% als Selbstbehalt abzuziehen. Dieser Selbstbehalt stellt eine Aufwendung im Sinne des Abs. 1 dar.
+für die An- und Rückreise. Von der Vergütung nach den Z 1 und 2 sind 10% als Selbstbehalt abzuziehen. Dieser Selbstbehalt stellt eine Aufwendung im Sinne des Abs. 1 dar. Darüber hinaus gebührt die Vergütung der Kosten einer Bahn-Jahreskarte erster Klasse, wenn mit dieser zumindest sechs Fahrten für die An- oder Rückreise erfolgt sind.
 (6) Die Aufwendungen im Sinne des Abs. 1 sind bei der Parlamentsdirektion spätestens drei Monate nach dem Ende des Kalenderjahres, in dem diese Aufwendungen entstanden sind, geltend zu machen. Verspätet geltend gemachte Aufwendungen sind der Bemessung der Vergütung nicht zugrunde zu legen. Für Aufwendungen, die in offener Frist geltend gemacht werden, ist die Vergütung in der Höhe der geltend gemachten Aufwendungen, höchstens aber bis zu dem auf das Mitglied des Nationalrates oder Bundesrates für das betreffende Kalenderjahr entfallenden Gesamtbetrag auszuzahlen.
 (7) Ändern sich die für die Berechnung maßgebenden Verhältnisse wesentlich und auf Dauer, ist eine Neuberechnung durchzuführen. Das Mitglied des Nationalrates oder des Bundesrates hat derartige Änderungen anzuzeigen.
 (8) Für Mitglieder des Nationalrates oder des Bundesrates, die gleichzeitig Mitglieder der Parlamentarischen Versammlung des Europarates sind, erhöht sich der Betrag nach Abs. 1 um 12 % von 98,96% des monatlichen Gehalts eines Bundesbeamten des Allgemeinen Verwaltungsdienstes, Verwendungsgruppe A1, Gehaltsstufe 13.
 (9) Für Mitglieder des Nationalrates und des Bundesrates, die eine im Behindertenpass (§ 42 Abs. 1 des Bundesbehindertengesetzes, BGBl. Nr. 283/1990, in der geltenden Fassung) ausgewiesene Behinderung im Ausmaß von mindestens 50 % aufweisen, erhöht sich der Betrag nach Abs. 1
-- 1. um 6% von 98,96% des monatlichen Gehalts eines Bundesbeamten des Allgemeinen Verwaltungsdienstes, Verwendungsgruppe A1, Gehaltsstufe 13 bei einer im Behindertenpass ausgewiesenen Behinderung im Ausmaß von 50 bis weniger als 75%,
-- 2. um 12% von 98,96% des monatlichen Gehalts eines Bundesbeamten des Allgemeinen Verwaltungsdienstes, Verwendungsgruppe A1, Gehaltsstufe 13 bei einer im Behindertenpass ausgewiesenen Behinderung im Ausmaß von 75 bis weniger als 100%
-- 3. oder um 18% von 98,96% des monatlichen Gehalts eines Bundesbeamten des Allgemeinen Verwaltungsdienstes, Verwendungsgruppe A1, Gehaltsstufe 13 bei einem im Behindertenpass ausgewiesenen Behinderung im Ausmaß von 100%.
+- 1. um 10% von 98,96% des monatlichen Gehalts eines Bundesbeamten des Allgemeinen Verwaltungsdienstes, Verwendungsgruppe A1, Gehaltsstufe 13 bei einer im Behindertenpass ausgewiesenen Behinderung im Ausmaß von 50 bis weniger als 75%,
+- 2. um 20% von 98,96% des monatlichen Gehalts eines Bundesbeamten des Allgemeinen Verwaltungsdienstes, Verwendungsgruppe A1, Gehaltsstufe 13 bei einer im Behindertenpass ausgewiesenen Behinderung im Ausmaß von 75 bis weniger als 100%
+- 3. oder um 40% von 98,96% des monatlichen Gehalts eines Bundesbeamten des Allgemeinen Verwaltungsdienstes, Verwendungsgruppe A1, Gehaltsstufe 13 bei einem im Behindertenpass ausgewiesenen Behinderung im Ausmaß von 100%.
 (10) Für Aufwendungen parlamentarischer Mitarbeiter im Sinne des Parlamentsmitarbeiterinnen- und Parlamentsmitarbeitergesetzes gebührt eine Vergütung in der Höhe der tatsächlichen Kosten, höchstens aber bis zu 5% von 98,96% des monatlichen Gehalts eines Bundesbeamten des Allgemeinen Verwaltungsdienstes, Verwendungsgruppe A1, Gehaltsstufe 13 je Monat. Für Mitglieder des Nationalrates, denen ein erhöhter Betrag im Sinne der Abs. 2 und 3 gebührt, erhöht sich dieser Betrag um 2,5% des Ausgangsbetrages nach Abs. 1.
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40211528","since":"2019-01-01","amended_by":"BGBl. I Nr. 4/2019"} -->
+
+**Vergütung für Reisen zu Sitzungen von Untersuchungsausschüssen des Nationalrates sowie zu besonderen parlamentarischen Terminen**
+§ 10a. (1) Reisen
+- 1. der Mitglieder des Nationalrates zu Sitzungen von parlamentarischen Untersuchungsausschüssen oder
+- 2. der Mitglieder des Nationalrates und des Bundesrates zu besonderen parlamentarischen Terminen
+werden in Höhe der tatsächlichen Kosten gesondert vergütet.
+(2) Der Präsident des Nationalrates legt nach Beratung in der Präsidialkonferenz fest, für welche parlamentarischen Termine ein Vergütungsanspruch nach Abs. 1 Z 2 besteht.
+(3) Die Vergütung der tatsächlichen Kosten erfolgt von dem in § 10 Abs. 3 bestimmten Anreiseort.
+(4) Bei Zusammenfall von Vergütungsansprüchen nach § 10 und § 10a hat die Vergütung nach § 10 zu erfolgen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12016218","since":"1997-08-01"} -->
@@ -269,7 +281,7 @@ in die vom Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Ve
 - 2. hinsichtlich der übrigen Organe mit Ausnahme des Bundeskanzlers und deren Hinterbliebenen der Bundeskanzler, hinsichtlich des Bundeskanzlers und dessen Hinterbliebenen der Vizekanzler.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40199647","since":"2017-12-29","amended_by":"BGBl. I Nr. 166/2017"} -->
+<!-- {"label":"§ 21","id":"NOR40211529","since":"2019-01-01","amended_by":"BGBl. I Nr. 4/2019"} -->
 
 **Inkrafttreten**
 § 21. (1) Dieses Bundesgesetz tritt mit 1. August 1997 in Kraft.
@@ -291,7 +303,7 @@ in die vom Organ ausgewählte Pensionskasse oder an ein von ihm ausgewähltes Ve
 (14) § 10 Abs. 1, 2, 8, 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2014 treten mit 1. August 2014 in Kraft.
 (15) Der Titel, das Inhaltsverzeichnis, § 6 Abs. 3 Z 1, § 7a samt Überschrift, § 10 Abs. 1, § 15 Abs. 1 und § 24 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2014 treten mit 1. Jänner 2015 in Kraft.
 (16) § 10 Abs. 1 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 65/2015 tritt mit 12. Februar 2015 in Kraft.
-(16) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrages gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, entfällt bis 31. Dezember 2018.
+(17) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrages gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, entfällt bis 31. Dezember 2018.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40060214","since":"2004-12-01","amended_by":"BGBl. I Nr. 142/2004"} -->
