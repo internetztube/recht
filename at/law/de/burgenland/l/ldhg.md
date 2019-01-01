@@ -131,13 +131,13 @@ Bei Stimmengleichheit entscheidet die/der Vorsitzende.
 
 **§ 13**
 **Disziplinarkommission für Landeslehrer für Berufsschulen**
-(1) Zur Ahndung von Dienstpflichtverletzungen gemäß § 69 Landeslehrer-Dienstrechtsgesetz 1984 der Landeslehrer für Berufsschulen - mit Ausnahme der Verhängung der vorläufigen Suspendierung gemäß § 80 Abs. 1 Landeslehrer-Dienstrechtsgesetz 1984 und der Erlassung einer Disziplinarverfügung gemäß § 100 Landeslehrer-Dienstrechtsgesetz 1984 - ist beim Landesschulrat eine Disziplinarkommission einzurichten.
+(1) Zur Ahndung von Dienstpflichtverletzungen gemäß § 69 Landeslehrer-Dienstrechtsgesetz 1984 der Landeslehrer für Berufsschulen - mit Ausnahme der Verhängung der vorläufigen Suspendierung gemäß § 80 Abs. 1 Landeslehrer-Dienstrechtsgesetz 1984 und der Erlassung einer Disziplinarverfügung gemäß § 100 Landeslehrer-Dienstrechtsgesetz 1984 - ist bei der Bildungsdirektion eine Disziplinarkommission einzurichten.
 (2) Der Disziplinarkommission gehören an:
-- a) der Amtsdirektor des Landesschulrates oder sein Vertreter im Amte als Vorsitzender;
-- b) der Landesschulinspektor für Berufsschulen;
-- c) ein vom Landeshauptmann bestellter rechtskundiger Beamter des Amtes des Landesschulrates oder des Amtes der Landesregierung oder dessen in gleicher Weise bestellter Vertreter;
-- d) vier Vertreter der Landeslehrer für Berufsschulen.
-(3) Zur Vertretung der durch eine Pflichtwidrigkeit verletzten dienstlichen Interessen sind vom Landeshauptmann ein rechtskundiger Beamter des Amtes des Landesschulrates oder des Amtes der Landesregierung als Disziplinaranwalt und dessen Stellvertreter zu bestellen.
+- a) eine rechtskundige Bedienstete/ein rechtskundiger Bediensteter der Bildungsdirektion als Vorsitzende/Vorsitzender,
+- b) eine oder ein vom Landeshauptmann bestellte rechtskundige Bedienstete /bestellter rechtskundiger Bediensteter der Bildungsdirektion oder des Amtes der Burgenländischen Landesregierung,
+- c) eine Bedienstete/ein Bediensteter der Schulaufsicht für berufsbildende Pflichtschulen der Bildungsdirektion,
+- d) vier Vertreterinnen/Vertreter der Lehrpersonen für berufsbildende Pflichtschulen.
+(3) Zur Vertretung der durch eine Pflichtwidrigkeit verletzten dienstlichen Interessen sind von der Landeshauptfrau oder vom Landeshauptmann eine rechtskundige Bedienstete oder ein rechtskundiger Bediensteter der Bildungsdirektion oder des Amtes der Landesregierung oder dessen in gleicher Weise bestellter Vertreter als Disziplinaranwältin oder Disziplinaranwalt und dessen Stellvertreter zu bestellen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"LBG40015685","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
@@ -178,3 +178,4 @@ Bei Stimmengleichheit entscheidet die/der Vorsitzende.
 (4) § 7 samt Überschrift in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 7 Abs. 1 und 2, §§ 10, 11, 14 und 15 sowie § 16 Abs. 1 bis 3.
 (5) § 1 Abs. 2, § 2 Abs. 2, § 3 lit. e und f, §§ 6, 6a, 7, 8 Abs. 1 und 2 sowie § 12 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 32/2014 treten mit 1. August 2014 in Kraft; gleichzeitig entfallen §§ 4, 5 und 8 Abs. 3.
 (6) §§ 1, 2, 6, 7, 8 Abs. 1, 2 und 5, § 9 Abs. 1 und 2, § 12 Abs. 1, 2, 3 und § 13 Abs. 1, 2, 3 in der Fassung des Gesetzes LGBl. Nr. 44/2018 treten mit 1. Jänner 2019 in Kraft; gleichzeitig tritt § 3 außer Kraft.
+(7) § 13 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 25/2019 tritt mit 1. Jänner 2019 in Kraft. Verfahren, die vor dem Zeitpunkt des Inkrafttretens dieses Gesetzes bei den nach dem Burgenländischen Landeslehrerinnen und -lehrer Diensthoheitsgesetz 1995 - Bgld. LDHG, LGBl. Nr. 62/1995, in der Fassung des Gesetzes LGBl. Nr. 44/2018, beim Landesschulrat eingerichteten Disziplinarkommissionen anhängig geworden sind, sind nach den vor dem Zeitpunkt des Inkrafttretens dieses Gesetzes in Geltung gestandenen Bestimmungen weiter zu führen.
