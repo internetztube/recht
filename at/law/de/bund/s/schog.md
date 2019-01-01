@@ -439,7 +439,7 @@ Hierüber hat die Bildungsdirektion nach Anhörung des Schulforums und des Schul
 
 **Lehrplan der Neuen Mittelschule**
 § 21b. (1) Im Lehrplan (§ 6) der Neuen Mittelschule sind vorzusehen:
-- 1. als Pflichtgegenstände: Religion, Deutsch, eine Lebende Fremdsprache, Geschichte und Sozialkunde, Geschichte und Politische Bildung, Geographie und Wirtschaftskunde, Mathematik, Biologie und Umweltkunde, Chemie, Physik, Musikerziehung, Bildnerische Erziehung, Technisches und textiles Werken, Bewegung und Sport, Ernährung und Haushalt sowie die für (allfällige) einzelne Schwerpunktbereiche erforderlichen Pflichtgegenstände (wie insbesondere Latein, eine weitere lebende Fremdsprache oder Geometrisches Zeichnen). Die Festlegung des Schwerpunktbereichs für den Bildungsgang erfolgt durch den Schulleiter nach Zustimmung des zuständigen Beamten des Qualitätsmanagements (gemäß § 18 des Bundes- Schulaufsichtsgesetzes, BGBl. Nr. 240/1962) und nach Anhörung des Schulforums. Als Schwerpunktbereiche kommen in Betracht:
+- 1. als Pflichtgegenstände: Religion, Deutsch, eine Lebende Fremdsprache, Geschichte und Sozialkunde, Geschichte und Politische Bildung, Geographie und Wirtschaftskunde, Mathematik, Biologie und Umweltkunde, Chemie, Physik, Musikerziehung, Bildnerische Erziehung, Technisches und textiles Werken, Bewegung und Sport, Ernährung und Haushalt sowie die für (allfällige) einzelne Schwerpunktbereiche erforderlichen Pflichtgegenstände (wie insbesondere Latein, eine weitere lebende Fremdsprache oder Geometrisches Zeichnen). Die Festlegung des Schwerpunktbereichs für den Bildungsgang erfolgt durch den Schulleiter mit Zustimmung der Bildungsdirektion und nach Anhörung des Schulforums. Als Schwerpunktbereiche kommen in Betracht:
   - a) Sprachlicher, humanistischer und geisteswissenschaftlicher Schwerpunktbereich,
   - b) naturwissenschaftlicher und mathematischer Schwerpunktbereich,
   - c) ökonomischer und lebenskundlicher (einschließlich praxisbezogener) Schwerpunktbereich,
@@ -475,7 +475,7 @@ Hierüber hat die Bildungsdirektion nach Anhörung des Schulforums und des Schul
 - 1. als selbstständige Neue Mittelschulen oder
 - 2. als Klassen einer Neuen Mittelschule, die einer Volksschule, einer Sonderschule oder einer Polytechnischen Schule angeschlossen sind, oder
 - 3. als Expositurklassen einer selbstständigen Neuen Mittelschule.
-Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates zu entscheiden.
+Hierüber hat die Bildungsdirektion nach Anhörung des Schulforums und des Schulerhalters zu entscheiden.
 
 ## § 21f
 <!-- {"label":"§ 21f","id":"NOR40197630","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -595,7 +595,7 @@ die im Hinblick auf die Berufsgrundbildung sowie zur Erweiterung und Vertiefung 
 - 1. als selbständige Polytechnische Schulen oder
 - 2. als Klassen von Polytechnischen Schulen, die einer Volksschule, einer Mittelschule oder einer Sonderschule angeschlossen sind, oder
 - 3. als Expositurklassen einer selbständigen Polytechnischen Schule.
-Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulgemeinschaftsausschusses, des Schulerhalters und des Landesschulrates zu entscheiden.
+Hierüber hat die Bildungsdirektion nach Anhörung des Schulgemeinschaftsausschusses und des Schulerhalters zu entscheiden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40197642","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
