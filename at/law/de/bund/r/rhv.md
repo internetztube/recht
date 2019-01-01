@@ -60,15 +60,22 @@ language_status: "official"
   - b) Personen, die von demjenigen, der das Ende der Abfalleigenschaft deklariert hat, ein Recyclingholzprodukt einschließlich einer Eigenanwendung übernommen haben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40139357","since":"2012-05-15"} -->
+<!-- {"label":"§ 4","id":"NOR40205053","since":"2019-01-01","amended_by":"BGBl. II Nr. 178/2018"} -->
 
 **Pflichten des Abfallbesitzers**
-§ 4. (1) Die für ein Recycling in der Holzwerkstoffindustrie vorgesehenen Altholzfraktionen sind am Anfallsort getrennt zu erfassen oder einer nachfolgenden Aufbereitung zu unterziehen.
-(2) Bei Lagerung und Transport ist das für ein Recycling in der Holzwerkstoffindustrie vorgesehene Altholz von sonstigen Althölzern getrennt zu halten.
+§ 4. (1) Altholz gemäß Anhang 1 ist nachweislich einem Recycling zuzuführen. Die Verpflichtung zum Recycling besteht nicht, wenn die dabei entstehenden Kosten im Vergleich zu anderen Verfahren der Abfallbehandlung unverhältnismäßig sind.
+(2) Altholz gemäß Anhang 1 ist am Anfallsort getrennt von Fenstern, Fensterstöcken, Türen, Türstöcken, imprägniertem Holz (zB kyanisiertes oder mit Salzen imprägniertes Holz) und sonstigen behandelten Holzabfällen aus dem Außenbereich (zB Zäune), Munitionskisten, Kabeltrommeln aus Vollholz sowie Brandholz und von sonstigen Abfällen zu erfassen, zu sammeln, zu lagern und zu transportieren. Ist die Trennung am Anfallsort technisch nicht möglich oder mit unverhältnismäßig hohen Kosten verbunden, so hat diese in einer dafür genehmigten Behandlungsanlage zu erfolgen. In diesem Fall ist nachweislich eine Aussortierung der angeführten Abfallfraktionen vor einer eventuellen Zerkleinerung sicherzustellen.
 (3) Eine Vermischung von Altholz, das dem Recycling in der Holzwerkstoffindustrie zugeführt werden soll, ist zulässig, wenn
 - 1. für jeden einzelnen Abfall bereits ein gültiger Beurteilungsnachweis vorliegt oder
-- 2. die Abfälle nachweislich einer Aufbereitung zugeführt werden, in deren Rahmen es zu einer Schadstoffentfrachtung hinsichtlich jener Parameter kommt, bei denen eine Überschreitung der Inputgrenzwerte festgestellt worden ist oder bei denen der begründete Verdacht auf eine solche Überschreitung besteht, sodass nicht durch das Vermischen die Grenzwerte eingehalten werden.
+- 2. unbeschadet § 4 Abs. 2 die Abfälle nachweislich einer Aufbereitung zugeführt werden, in deren Rahmen es zu einer Schadstoffentfrachtung hinsichtlich jener Parameter kommt, bei denen eine Überschreitung der Inputgrenzwerte festgestellt worden ist oder bei denen der begründete Verdacht auf eine solche Überschreitung besteht, sodass nicht durch das Vermischen die Grenzwerte eingehalten werden.
 Durch eine bloße Zerkleinerung oder Trocknung (Konfektionierung) kommt es zu keiner Schadstoffentfrachtung im Sinne der Z 2.
+(4) Von Abs. 1 ausgenommen sind
+- 1. Rinde aus der Be- und Verarbeitung (Schlüssel-Nummer 17101);
+- 2. Holzschleifstäube und -schlämme (Schlüssel-Nummer 17104);
+- 3. Altholz, das nachweislich nicht den Vorgaben gemäß Anhang 2 entspricht. Für die Berechnung der Beurteilungswerte beträgt der Recyclingfaktor vier und die Fußnote 1) in Anhang 2 Kapitel 1.1 gilt nicht. Der Nachweis ist mittels eines Beurteilungsnachweises, welcher sich auf den konkret zu beurteilenden Abfall bezieht, zu führen. Für den Nachweis können auch die Probenahmeplanung, Probenahme und Durchführung der Untersuchungen entsprechend den Vorgaben der Abfallverbrennungsverordnung (AVV), in der Fassung des BGBl. I Nr. 127/2013, verwendet werden. Dieser Nachweis ist vom Abfallbesitzer mindestens sieben Jahre aufzubewahren und auf Verlangen der Behörde vorzulegen;
+- 4. Feinfraktion aus der Aufbereitung von Altholz und
+- 5. Altholz, das aus physikalischen Gründen für ein Recycling nachweislich nicht geeignet ist.
+(5) Altholz, für das das Abfallende gemäß einer Verordnung auf Grundlage des § 5 AWG 2002 deklariert wird, ist von der Verpflichtung zum Recycling gemäß Abs. 1 ausgenommen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40139358","since":"2012-05-15"} -->
@@ -106,7 +113,7 @@ Weiters können in der Abfallinformation der Anfallsort angegeben sowie Fotos de
 (5) Der Behörde muss auf Verlangen Einsicht in die Aufzeichnungen gewährt werden und die Aufzeichnungen müssen auf Verlangen vorgelegt werden. Beurteilungsnachweise und Abfallinformationen müssen mindestens sieben Jahre nach Ablauf der Gültigkeit aufbewahrt werden. Auf Verlangen der Behörde müssen sie vorgelegt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40205054","since":"2018-08-01","amended_by":"BGBl. II Nr. 178/2018"} -->
+<!-- {"label":"§ 7","id":"NOR40205057","since":"2019-01-01","amended_by":"BGBl. II Nr. 178/2018"} -->
 
 **Recyclingverbot**
 § 7. (1) Altholz, das mit halogenorganischen Beschichtungen versehen ist, darf ohne vorherige Entfernung der Beschichtung nicht einem Recycling zugeführt werden.
