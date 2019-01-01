@@ -18,28 +18,23 @@ language_status: "official"
 **Artikel I.**
 (Anm.: Änderung des B-VG, BGBl. Nr. 1/1930.)
 
-## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12006106","since":"1962-07-18"} -->
-
-**Artikel II.**
-(1) Die Bestimmungen des § 8 Abs. 5 lit. f des Übergangsgesetzes vom 1. Oktober 1920 in der Fassung des BGBl. Nr. 368 vom Jahre 1925 stehen der Schaffung von Gemeindeverbänden für Zwecke der Errichtung und Erhaltung von öffentlichen Pflichtschulen, von öffentlichen Schülerheimen und von öffentlichen Kindergärten und Horten nicht entgegen.
-(2) Die Bestimmungen des § 3 Abs. 2 letzter Satz des Finanz-Verfassungsgesetzes 1948, BGBl. Nr. 45, stehen der Umlegung des Bedarfes der im Abs. 1 angeführten Gemeindeverbände nicht entgegen. Die Zuständigkeit zur Regelung der Umlegung des Bedarfes solcher Gemeindeverbände richtet sich je nach dem Zweck des Gemeindeverbandes nach Artikel 14 Abs. 3 lit. b oder c oder nach Artikel 14 Abs. 4 lit. b des Bundes-Verfassungsgesetzes in der Fassung von 1929 und in der Fassung dieses Bundesverfassungsgesetzes.
-
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40154589","since":"2014-08-01","amended_by":"BGBl. I Nr. 164/2013"} -->
+<!-- {"label":"Art. 3","id":"NOR40196826","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Artikel III.**
-Abweichend von den Bestimmungen des Artikels 14 Abs. 2 bis 4 des Bundes-Verfassungsgesetzes in der Fassung von 1929 und in der Fassung dieses Bundesverfassungsgesetzes ist Bundessache die Gesetzgebung und die Vollziehung in den Angelegenheiten des Bundes-Blindenerziehungsinstitutes in Wien, des Bundesinstitutes für Gehörlosenbildung in Wien und der Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich.
+Abweichend von den Bestimmungen des Artikels 14 Abs. 2 bis 4 des Bundes-Verfassungsgesetzes ist Bundessache die Gesetzgebung und die Vollziehung in den Angelegenheiten des Bundes-Blindenerziehungsinstitutes in Wien, des Bundesinstitutes für Gehörlosenbildung in Wien und der Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40154587","since":"2013-08-03","amended_by":"BGBl. I Nr. 164/2013"} -->
+<!-- {"label":"Art. 4","id":"NOR40196827","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Artikel IV.**
-(1) Bis zu einer anderweitigen Regelung durch Bundesgesetz trägt der Bund die Kosten der Besoldung (Aktivitäts- und Pensionsaufwand) der Lehrer für öffentliche Pflichtschulen (Artikel 14 Abs. 2 des Bundes-Verfassungsgesetzes in der Fassung von 1929 und in der Fassung dieses Bundesverfassungsgesetzes), unbeschadet allfälliger gesetzlicher Beitragsleistungen der Länder zum Personalaufwand für diese Lehrer.
+(1) Bis zu einer anderweitigen Regelung durch Bundesgesetz trägt der Bund die Kosten der Besoldung (Aktivitäts- und Pensionsaufwand) der Lehrer für öffentliche Pflichtschulen (Artikel 14 Abs. 2 des Bundes-Verfassungsgesetzes), unbeschadet allfälliger gesetzlicher Beitragsleistungen der Länder zum Personalaufwand für diese Lehrer.
 (2) Solange der Bund ganz oder teilweise für die Kosten der Besoldung der im Abs. 1 genannten Lehrer aufkommt, haben die Länder jährlich einen Dienstpostenplan für diese Lehrer zu erstellen. Hiebei sind die für die Erstellung der Dienstpostenpläne für die Lehrer des Bundes jeweils geltenden Bestimmungen sinngemäß anzuwenden.
 (3) Solange der Bund ganz oder teilweise für die Kosten der Besoldung der im Abs. 1 genannten Lehrer aufkommt, bedürfen der Zustimmung des zuständigen Bundesministeriums im Einvernehmen mit dem Bundesministerium für Finanzen:
-- a) Die gemäß Abs. 2 zu erstellenden Dienstpostenpläne der Länder. Die Zustimmung kann aus dem Grunde einer zu geringen Landesdurchschnittszahl der Schüler je Klasse nicht verweigert werden, wenn sie bei Volksschulen, Hauptschulen, Neuen Mittelschulen, Polytechnischen Schulen und Berufsschulen mindestens 30, bei Sonderschulen mindestens 15 beträgt.
+- a) Die gemäß Abs. 2 zu erstellenden Dienstpostenpläne der Länder. Der Bund legt die Kriterien für seine Zustimmung vorab in Stellenplanrichtlinien fest, die unter Bedachtnahme auf die bestehenden gesetzlichen Grundlagen laufend überprüft und erforderlichenfalls rechtzeitig angepasst werden. Die Zustimmung ist aus dem Grunde einer zu hohen Landesdurchschnittszahl der Schüler je Klasse zu verweigern, wenn sie bei Volksschulen, Hauptschulen, Neuen Mittelschulen und Polytechnischen Schulen den Wert 25, bei Sonderschulen den Wert 13 übersteigt.
 - b) Alle im freien Ermessen liegenden Personalmaßnahmen über die im Abs. 1 genannten Lehrer, die finanzielle Auswirkungen nach sich ziehen. Das zuständige Bundesministerium hat jedoch im Einvernehmen mit dem Bundesministerium für Finanzen jene im freien Ermessen liegenden Personalmaßnahmen festzustellen, die ihrer Geringfügigkeit wegen ohne eine solche Zustimmung getroffen werden können.
+(4) Solange der Bund ganz oder teilweise für die Kosten der Besoldung der im Abs. 1 genannten Lehrer aufkommt, haben sich die Länder bei der Vollziehung gemäß Art. 14 Abs. 2 des Bundes-Verfassungsgesetzes des vom Bund bereitgestellten und betriebenen IT-Verfahrens für das Personalmanagement zu bedienen. Die Länder haben laufend zusätzlich zu den Daten, die für die Besoldung der in Abs. 1 genannten Lehrer erforderlich sind und im IT-Verfahren für das Personalmanagement direkt erfasst werden, Daten zu den Lehrfächerverteilungen dieser Lehrer und zur äußeren Schulorganisation automationsunterstützt zu erfassen und für die Übernahme in das vom Bund bereitgestellte IT-Verfahren für das Personalmanagement zur Verfügung zu stellen. Der Bund kann diese Daten zum Zweck des Budget-, Personal- und Bildungscontrollings uneingeschränkt einsehen und weiter verarbeiten.
+(5) Werden die vom Bund gemäß Abs. 1 zur Kostentragung der Besoldung der Lehrer für öffentliche Pflichtschulen zur Verfügung gestellten Mittel aufgrund des Entfalls von Verminderungen der Unterrichtsverpflichtung ansonsten vorgesehener Schulleitungen an einzelnen Standorten im Rahmen eines Schulclusters nicht ausgeschöpft, können diese für die Tragung der Personalkosten des administrativen und sonstigen pädagogischen Personals im Schuldienst verwendet werden. Die Länder und Gemeinden können sich einer vom Bund im Rahmen der Privatwirtschaftsverwaltung gegründeten Einrichtung zur Bereitstellung administrativen und sonstigen pädagogischen Personals im Schuldienst bedienen; eine Verpflichtung zur Gründung einer solchen Einrichtung besteht für den Bund nicht.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12006110","since":"1962-07-18"} -->
