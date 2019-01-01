@@ -84,12 +84,15 @@ language_status: "official"
 (3) In der Satzung kann der Anspruch des Aktionärs auf Verbriefung seines Anteils ausgeschlossen oder eingeschränkt werden. Eine diesbezügliche Satzungsänderung bedarf außer den Mehrheitserfordernissen gemäß § 146 auch der Zustimmung jedes Aktionärs, dem nicht zumindest ein Anspruch auf Verbriefung seines Anteils in einer Sammelurkunde verbleibt, es sei denn, die betreffenden Aktien sind börsenotiert im Sinn des § 3.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40171422","since":"2015-06-19","amended_by":"BGBl. I Nr. 69/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40208814","since":"2019-01-01","amended_by":"BGBl. I Nr. 76/2018"} -->
 
 **Inhaberaktien**
-§ 10. (1) Aktien können auf Inhaber lauten, wenn die Gesellschaft börsenotiert ist oder wenn die Aktien nach der Satzung zum Handel an einer Börse im Sinn des § 3 zugelassen werden sollen.
-(2) Inhaberaktien dürfen erst nach der vollen Leistung des Ausgabebetrags ausgegeben werden. Sie sind in einer, gegebenenfalls in mehreren Sammelurkunden zu verbriefen. Eine börsenotierte Aktiengesellschaft hat die Sammelurkunde(n) bei einer Wertpapiersammelbank nach § 1 Abs. 3 Depotgesetz zu hinterlegen.
-(3) Vor der Börsenotierung und nach Ablauf eines Jahres seit Beendigung der Börsenotierung der Gesellschaft sind auf Inhaberaktien die Vorschriften über Namensaktien sinngemäß anzuwenden.
+§ 10. (1) Aktien können auf Inhaber lauten, wenn
+- 1. die Gesellschaft börsenotiert im Sinn des § 3 ist,
+- 2. Aktien der Gesellschaft mit deren Wissen über ein multilaterales Handelssystem (MTF) im Sinn des § 1 Z 24 WAG 2018 gehandelt werden, oder
+- 3. die Satzung der Gesellschaft vorsieht, dass eine Börsenotierung (Z 1) oder ein Handel über ein multilaterales Handelssystem (Z 2) beabsichtigt ist.
+(2) Inhaberaktien dürfen erst nach der vollen Leistung des Ausgabebetrags ausgegeben werden. Sie sind in einer, gegebenenfalls in mehreren Sammelurkunden zu verbriefen und bei einer Wertpapiersammelbank nach § 1 Abs. 3 Depotgesetz zu hinterlegen.
+(3) Vor der Zulassung zum Börsehandel beziehungsweise vor der Einbeziehung in ein multilaterales Handelssystem sowie nach Ablauf eines Jahres nach deren Beendigung sind auf Inhaberaktien die Vorschriften über Namensaktien sinngemäß anzuwenden.
 (4) Die Satzung kann bestimmen, dass auf Verlangen eines Aktionärs seine Inhaberaktien in Namensaktien und in den Fällen des Abs. 1 seine Namensaktien in Inhaberaktien umzuwandeln sind.
 
 ## § 10a
@@ -1047,7 +1050,7 @@ Die Begründung muss nicht zugänglich gemacht werden, wenn sie insgesamt mehr a
 (6) Die Gesellschaft haftet nicht für Schäden, die allein aus der Tatsache der Bekanntmachung von Beschlussvorschlägen von Aktionären entstehen.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40130145","since":"2014-01-01","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"§ 111","id":"NOR40208815","since":"2019-01-01","amended_by":"BGBl. I Nr. 76/2018"} -->
 
 **Dritter Unterabschnitt**
 **Teilnahmeberechtigung und Vertretung**
@@ -1056,6 +1059,7 @@ Die Begründung muss nicht zugänglich gemacht werden, wenn sie insgesamt mehr a
 (2) Bei depotverwahrten Inhaberaktien genügt für den Nachweis des Anteilsbesitzes am Nachweisstichtag eine Depotbestätigung gemäß § 10a, die der Gesellschaft spätestens am dritten Werktag vor der Hauptversammlung unter der in der Einberufung hierfür mitgeteilten Adresse zugehen muss, wenn nicht in der Einberufung ein späterer Zeitpunkt festgelegt wird.
 (3) Bei Namensaktien kann in der Einberufung festgelegt werden, dass nur solche Aktionäre zur Teilnahme an der Hauptversammlung berechtigt sind, deren Anmeldung in Textform der Gesellschaft spätestens am dritten Werktag vor der Versammlung unter der in der Einberufung hierfür mitgeteilten Adresse zugeht, wenn nicht in der Einberufung ein späterer Zeitpunkt festgelegt wird. § 10a Abs. 4 und § 114 Abs. 2 gelten sinngemäß.
 (4) Für die elektronische Teilnahme (§ 102 Abs. 3) oder die Abstimmung per Brief (§ 127) kann in der Satzung oder, soweit die Satzung dazu ermächtigt, in der Einberufung eine gesonderte Anmeldung verlangt werden, wobei für das Ende der Anmeldefrist auch ein früherer Zeitpunkt festgelegt werden kann; im Übrigen gilt Abs. 3 sinngemäß.
+(5) Die vorstehenden Absätze gelten sinngemäß für Gesellschaften im Sinn des § 10 Abs. 1 Z 2, soweit deren Satzung nichts anderes bestimmt.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR40130146","since":"2014-01-01","amended_by":"BGBl. I Nr. 53/2011"} -->
@@ -2459,7 +2463,7 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 § 260. Für Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, gelten die §§ 201 bis 211, 260, 274 und 275 UGB sinngemäß, die §§ 268 bis 273 und 276 UGB gelten nicht.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40209520","since":"2018-11-23","amended_by":"BGBl. I Nr. 76/2018"} -->
+<!-- {"label":"§ 262","id":"NOR40209521","since":"2019-01-01","amended_by":"BGBl. I Nr. 76/2018"} -->
 
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
