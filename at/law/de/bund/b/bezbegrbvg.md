@@ -13,7 +13,7 @@ language_status: "official"
 # Bundesverfassungsgesetz über die Begrenzung von Bezügen öffentlicher Funktionäre
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40024571","since":"2002-01-01","amended_by":"BGBl. I Nr. 119/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40196878","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Bezüge**
 § 1. (1) Für Funktionen in Ländern und Gemeinden werden, bezogen auf einen Ausgangsbetrag von 7 418,62 € (monatlicher Bezug eines Mitgliedes des Nationalrates), folgende monatliche Bezüge als Obergrenzen festgelegt:
@@ -23,14 +23,13 @@ language_status: "official"
 - 4. für den Bürgermeister der außer Wien nach der Einwohnerzahl größten österreichischen Stadt 170%,
 - 5. für den Präsidenten des Landtages (wenn kein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) 150%,
 - 6. für einen Klubobmann im Landtag (wenn kein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) 140%,
-- 7. für einen Amtsführenden Präsidenten eines Landesschulrates (des Stadtschulrates für Wien) 120%,
-- 8. für den Präsidenten des Landtages (wenn ein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) 110%,
-- 9. für einen Klubobmann im Landtag (wenn ein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) 100%,
-- 10. für die Stellvertreter des Landtagspräsidenten 100%,
-- 11. für einen Abgeordneten zum Landtag 80%.
+- 7. für den Präsidenten des Landtages (wenn ein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) 110%,
+- 8. für einen Klubobmann im Landtag (wenn ein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) 100%,
+- 9. für die Stellvertreter des Landtagspräsidenten 100%,
+- 10. für einen Abgeordneten zum Landtag 80%.
 (2) Die Landesgesetzgebung hat die Bezüge innerhalb der Obergrenzen des Abs. 1 festzulegen, wobei der Bezug nach quantitativen und qualitativen Kriterien für Länder und Gemeinden abzustufen ist. Der Rechnungshof hat nach Beschlußfassung aller bezügerechtlichen landesgesetzlichen Regelungen allen Landtagen darüber zu berichten, welche bezügerechtlichen Bestimmungen die Länder in Ausführung des ersten Satzes getroffen haben. Dieser Bericht ist auch den Mitgliedern des Nationalrates und des Bundesrates zu übermitteln und zu veröffentlichen.
 (3) Andere als die in Abs. 1 genannten Funktionen in einem Landtag dürfen nicht in unterschiedlicher Höhe abgegolten werden.
-(4) Hätte eine Person gleichzeitig Anspruch auf mehrere Bezüge nach Abs. 1 Z 1 bis 3 und 5 bis 11, gebührt ihr nur der jeweils höchste Bezug.
+(4) Hätte eine Person gleichzeitig Anspruch auf mehrere Bezüge nach Abs. 1 Z 1 bis 3 und 5 bis 10, gebührt ihr nur der jeweils höchste Bezug.
 (5) Die Bezüge gebühren vierzehnmal jährlich.
 
 ## § 2
