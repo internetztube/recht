@@ -64,10 +64,10 @@ ist verboten.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 22/2016)
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40181084","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
+<!-- {"label":"§ 2a","id":"NOR40200907","since":"2019-01-01","amended_by":"BGBl. I Nr. 13/2018"} -->
 
-**Versandhandel mit Tabakerzeugnissen und verwandten Erzeugnissen**
-§ 2a. Der Versandhandel mit Tabakerzeugnissen gemäß § 1 Z 1 sowie von verwandten Erzeugnissen gemäß § 1 Z 1e ist verboten.
+**Verbot des Versandhandels und des Verkaufs an Jugendliche für Tabakerzeugnisse und verwandte Erzeugnisse**
+§ 2a. Der Versandhandel mit Tabakerzeugnissen gemäß § 1 Z 1 sowie von verwandten Erzeugnissen gemäß § 1 Z 1e ist verboten. Ebenso ist der Verkauf dieser Tabakerzeugnisse sowie verwandten Erzeugnisse an Personen, die das 18. Lebensjahr noch nicht vollendet haben, verboten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40181071","since":"2016-05-20","amended_by":"BGBl. I Nr. 22/2016"} -->
