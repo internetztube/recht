@@ -900,12 +900,17 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (2) Entscheidungen der Gerichte, durch die privatrechtliche Vorfragen als Hauptfragen entschieden wurden, sind von der Abgabenbehörde im Sinn des Abs. 1 zu beurteilen. Eine Bindung besteht nur insoweit, als in dem gerichtlichen Verfahren, in dem die Entscheidung ergangen ist, bei der Ermittlung des Sachverhaltes von Amts wegen vorzugehen war.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40145153","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 118","id":"NOR40205334","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **B. Auskunftsbescheid, Forschungsbestätigung**
 **Auskunftsbescheid**
 § 118. (1) Das Finanzamt (Abs. 5) hat auf schriftlichen Antrag (Abs. 4) mit Auskunftsbescheid über die abgabenrechtliche Beurteilung im Zeitpunkt des Antrages noch nicht verwirklichter Sachverhalte (Abs. 2) abzusprechen, wenn daran in Hinblick auf die erheblichen abgabenrechtlichen Auswirkungen ein besonderes Interesse besteht.
-(2) Gegenstand von Auskunftsbescheiden sind Rechtsfragen im Zusammenhang mit Umgründungen, Unternehmensgruppen und Verrechnungspreisen.
+(2) Gegenstand von Auskunftsbescheiden sind Rechtsfragen im Zusammenhang mit
+- 1. Umgründungen,
+- 2. Unternehmensgruppen,
+- 3. dem internationalen Steuerrecht,
+(Anm.: Z 4 tritt mit 1.1.2020 in Kraft)
+- 5. dem Vorliegen von Missbrauch (§ 22).
 (3) Zur Stellung des Antrages (Abs. 1) befugt sind:
 - a) Abgabepflichtige (§ 77),
 - b) Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit für Feststellungen (§§ 185 ff),
@@ -1250,7 +1255,7 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 (2) Auf Prüfungen, die nur den Zweck verfolgen, die Zahlungsfähigkeit eines Abgabepflichtigen und deren voraussichtliche Entwicklung festzustellen, finden die Bestimmungen des § 148 Abs. 3 und die §§ 149 und 150 keine Anwendung.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR40145059","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 148","id":"NOR40205337","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 § 148. (1) Die von der Abgabenbehörde mit der Vornahme von Außenprüfungen beauftragten Organe haben sich zu Beginn der Amtshandlung unaufgefordert über ihre Person auszuweisen und den Auftrag der Abgabenbehörde auf Vornahme der Prüfung (Prüfungsauftrag) vorzuweisen.
 (2) Der Prüfungsauftrag hat den Gegenstand der vorzunehmenden Prüfung zu umschreiben. Soweit es sich nicht um eine unter § 147 Abs. 2 fallende Prüfung handelt, hat der Prüfungsauftrag die den Gegenstand der Prüfung bildenden Abgabenarten und Zeiträume zu bezeichnen.
@@ -1258,6 +1263,14 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 - a) zur Prüfung von Abgabenarten, die in einem früheren Prüfungsauftrag nicht enthalten waren;
 - b) zur Prüfung, ob die Voraussetzungen für eine Wiederaufnahme des Verfahrens (§ 303) gegeben sind;
 - c) im Beschwerdeverfahren auf Veranlassung (§ 269 Abs. 2) des Verwaltungsgerichtes, jedoch nur zur Prüfung der Begründung der Bescheidbeschwerde (§ 250 Abs. 1 lit. d) oder neuer Tatsachen und Beweise (§ 270).
+(3a) Für ein Veranlagungsjahr bzw. – bei nicht zu veranlagenden Abgaben – für ein Kalenderjahr, für das ein Bescheid gemäß § 153c gilt, darf ein Prüfungsauftrag ohne Zustimmung des Abgabepflichtigen nur erteilt werden
+- 1. zur Prüfung von Abgabenarten, die nicht von einem Auftrag zur begleitenden Kontrolle (§ 153f Abs. 3) umfasst waren,
+- 2. aufgrund eines Amts- oder Rechtshilfeersuchens oder einer grenzüberschreitenden Zusammenarbeit nach dem Recht der Europäischen Union,
+- 3. im Zuge einer Gegenberichtigung anlässlich einer Verrechnungspreiskorrektur,
+- 4. zur Überprüfung von Nachrichten im Sinne des § 114 Abs. 1 zweiter Satz,
+- 5. in den Fällen des § 148 Abs. 3 lit. c,
+- 6. in den Fällen des § 99 Abs. 2 FinStrG sowie
+- 7. im Falle einer Selbstanzeige gemäß § 29 FinStrG.
 (4) Gegen den Prüfungsauftrag ist ein abgesondertes Rechtsmittel nicht zulässig.
 (5) Außenprüfungen sind dem Abgabepflichtigen oder seinem Bevollmächtigten tunlichst eine Woche vorher anzukündigen, sofern hiedurch der Prüfungszweck nicht vereitelt wird.
 
@@ -1281,6 +1294,112 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 <!-- {"label":"§ 153","id":"NOR12043927","since":"1962-01-01"} -->
 
 § 153. In Abgabenvorschriften geregelte Befugnisse zu besonderen Prüfungsmaßnahmen bleiben unberührt.
+
+## § 153a
+<!-- {"label":"§ 153a","id":"NOR40205338","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+
+**2a. Begleitende Kontrolle**
+**Merkmale der begleitenden Kontrolle**
+§ 153a. Anstelle einer Außenprüfung gemäß § 147 Abs. 1 ist auf Antrag eine begleitende Kontrolle durchzuführen. Die begleitende Kontrolle kann einen einzelnen Unternehmer oder einen Kontrollverbund umfassen. Während der begleitenden Kontrolle besteht eine erhöhte Offenlegungspflicht nach Maßgabe des § 153f Abs. 1 und ein laufender Kontakt zwischen den Unternehmern und den Organen des Finanzamtes nach Maßgabe des § 153f Abs. 4. Das für die begleitende Kontrolle zuständige Finanzamt hat dem einzelnen Unternehmer oder den Unternehmern des Kontrollverbunds Auskünfte über bereits verwirklichte oder noch nicht verwirklichte Sachverhalte zu erteilen.
+
+## § 153b
+<!-- {"label":"§ 153b","id":"NOR40205339","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+
+**Antrag auf begleitende Kontrolle**
+§ 153b. (1) Einen Antrag auf begleitende Kontrolle kann stellen
+- 1. ein Unternehmer gemäß § 1, 2 oder 3 UGB oder
+- 2. eine Privatstiftung, die alleine oder gemeinsam mit anderen Privatstiftungen mit mehr als 50% des Kapitals und der Stimmrechte an Unternehmern gemäß Z 1 unmittelbar beteiligt ist.
+Voraussetzung ist, dass die Geschäftsleitung, der Sitz oder der Wohnsitz im Inland liegt oder eine inländische Betriebsstätte besteht.
+(2) Der Antrag kann für den Antragsteller und für einige oder alle der mit diesem im Sinne des Abs. 5 verbundenen Unternehmer mit Geschäftsleitung, Sitz oder Betriebsstätte im Inland gestellt werden (Kontrollverbund). Ist einer der Unternehmer des Kontrollverbunds Gruppenträger oder Mitglied einer Unternehmensgruppe im Sinne des § 9 KStG 1988, muss der Antrag alle inländischen Mitglieder und den Gruppenträger der Unternehmensgruppe umfassen.
+(3) Der Antrag ist vom obersten Unternehmer der Beteiligungskette bzw. vom Einfluss ausübenden Unternehmer oder von der Privatstiftung gemäß § 22 Abs. 1 Z 2 PSG im Verfahren FinanzOnline zu stellen. Er ist von den gesetzlichen Vertretern aller im Antrag angeführten Unternehmer im Verfahren FinanzOnline zu bestätigen. Die letzte Bestätigung bestimmt den Zeitpunkt der Antragstellung.
+(4) Der Antrag kann unter folgenden Voraussetzungen gestellt werden:
+- 1. Jeder im Antrag angeführte Unternehmer ist nach dem UGB oder anderen gesetzlichen Vorschriften zur Führung von Büchern verpflichtet oder führt freiwillig Bücher und hat im Inland seine Geschäftsleitung, seinen Sitz, seinen Wohnsitz oder eine Betriebsstätte.
+- 2. Über keinen im Antrag angeführten Unternehmer ist in den fünf Jahren vor der Antragstellung wegen eines in den letzten sieben Jahren vor der Antragstellung vorsätzlich oder grob fahrlässig begangenen Finanzvergehens rechtskräftig eine Strafe oder Verbandsgeldbuße verhängt worden.
+- 3. Mindestens einer der im Antrag angeführten Unternehmer
+  - - hatte in den beiden Wirtschaftsjahren vor der Antragstellung Umsatzerlöse gemäß § 189a Z 5 UGB von mehr als 40 Millionen Euro,
+  - - ist ein Kreditinstitut im Sinne des § 1 Abs. 1 BWG oder eine Zweigstelle eines CRR-Kreditinstitutes aus einem Mitgliedstaat gemäß § 9 BWG oder
+  - - ist ein Versicherungsunternehmen im Sinne des § 5 Z 1 oder ein Rückversicherungsunternehmen im Sinne des § 5 Z 2 des Versicherungsaufsichtsgesetzes 2016, BGBl. I Nr. 34/2015.
+- 4. Es liegt ein Gutachten eines Wirtschaftsprüfers oder Steuerberaters vor, dass jeder im Antrag angeführte Unternehmer ein Steuerkontrollsystem gemäß Abs. 6 eingerichtet hat oder für den Kontrollverbund insgesamt ein Steuerkontrollsystem gemäß Abs. 6 eingerichtet ist.
+(5) Ein verbundener Unternehmer im Sinne des Abs. 2 liegt vor, wenn an diesem entweder eine direkte oder eine indirekte Beteiligung von mehr als 50 % des Kapitals und der Stimmrechte besteht oder wenn eine finanzielle Verbindung im Sinne des § 9 Abs. 4 KStG 1988 mit Bescheid festgestellt worden ist.
+(6) Das Steuerkontrollsystem umfasst die Summe aller Maßnahmen (Prozesse und Prozessschritte), die gewährleisten, dass die Besteuerungsgrundlagen für die jeweilige Abgabenart in der richtigen Höhe ausgewiesen und die darauf entfallenden Steuern termingerecht und in der richtigen Höhe abgeführt werden. Es leitet sich aus der Analyse aller steuerrelevanten Risiken ab und wird an geänderte Rahmenbedingungen laufend angepasst. Die Risikoanalyse, die daraus folgenden Prozesse und Prozessschritte sowie die erforderlichen Kontrollmaßnahmen sind überprüfbar dokumentiert. Die Dokumentation wird laufend aktualisiert.
+(7) Der Bundesminister für Finanzen wird ermächtigt, die Systematik, nach der bei der Erstellung des Gutachtens des Wirtschaftsprüfers oder Steuerberaters über das Steuerkontrollsystem vorzugehen ist und den Aufbau und die erforderlichen Mindestinhalte des Gutachtens des Wirtschaftsprüfers oder Steuerberaters (Abs. 4 Z 4) mit Verordnung festzulegen. Das Gutachten des Wirtschaftsprüfers oder Steuerberaters ist spätestens nach einem Zeitraum von drei Jahren zu erneuern, hat mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel des Wirtschaftsprüfers oder Steuerberaters versehen zu sein und ist im Verfahren FinanzOnline zu übermitteln. Die erstmalige Übermittlung hat gleichzeitig mit der Antragstellung zu erfolgen.
+
+## § 153c
+<!-- {"label":"§ 153c","id":"NOR40205340","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+
+**Prüfung des Antrags auf begleitende Kontrolle**
+§ 153c. (1) Das für den Antragsteller zuständige Finanzamt hat das Vorliegen der Voraussetzungen des § 153b (ausgenommen § 153b Abs. 4 Z 1 und 2) zu prüfen. Sind diese Voraussetzungen erfüllt, ist der Antrag unverzüglich an alle Finanzämter weiterzuleiten, die für die Erhebung der Einkommensteuer oder der Körperschaftsteuer oder die Feststellung von Einkünften (§ 188) eines Unternehmers des Kontrollverbunds zuständig sind. Ist eine dieser Voraussetzungen nicht erfüllt, hat das Finanzamt mit Bescheid den Antrag abzuweisen.
+(2) Das für die Erhebung der Einkommensteuer oder der Körperschaftsteuer oder die Feststellung von Einkünften (§ 188) eines Unternehmers des Kontrollverbunds jeweils zuständige Finanzamt hat das Vorliegen der Voraussetzungen des § 153b Abs. 4 Z 1 und 2 zu prüfen. Ist eine dieser Voraussetzungen nicht erfüllt, hat das Finanzamt das Nichtvorliegen der Voraussetzung bzw. der Voraussetzungen mit Bescheid festzustellen.
+(3) Liegen die Voraussetzungen des Abs. 2 vor, ist eine Außenprüfung (§ 147) des Unternehmers betreffend die in § 153e Abs. 1 aufgezählten Abgabenarten durchzuführen, wenn für die letzten fünf Jahre vor der Antragstellung nicht bereits eine Außenprüfung stattgefunden hat.
+(4) Bei Erfüllung der Voraussetzungen des Abs. 2 hat das Finanzamt nach Abschluss der Außenprüfung (Abs. 3) das Vorliegen der Voraussetzungen für die begleitende Kontrolle mit Bescheid festzustellen, wenn sich der Unternehmer als steuerlich zuverlässig erwiesen hat, andernfalls hat das Finanzamt das Nichtvorliegen der Voraussetzung bzw. der Voraussetzungen mit Bescheid festzustellen. Bei der Prüfung der steuerlichen Zuverlässigkeit sind insbesondere zu berücksichtigen:
+- 1. das Verhalten während der Außenprüfung gemäß Abs. 3 und die Feststellungen dieser Außenprüfung;
+- 2. die Feststellungen der in den letzten fünf Jahren vor der Antragstellung durchgeführten Außenprüfungen;
+- 3. das steuerliche Verhalten in den letzten fünf Jahren vor Antragstellung, insbesondere:
+  - a) die bisherige Befolgung der Offenlegungs-, Wahrheits- und Anzeigepflichten,
+  - b) die Anzahl der verspätet abgegebenen Abgabenerklärungen,
+  - c) die Anzahl der vorgenommenen Schätzung(en) gemäß § 184,
+  - d) die Häufigkeit des Umstandes, dass Abgaben nicht am Fälligkeitstag entrichtetet worden sind, deren Betrag und die Dauer der Säumnis,
+  - e) die Anzahl der Ansuchen um Stundung oder Ratenzahlung,
+  - f) anhängige und noch nicht rechtskräftig abgeschlossene Finanzstrafverfahren,
+  - g) eine Mitteilung eines Verdachts auf Vorliegen eines Scheinunternehmens gemäß § 8 des Sozialbetrugsbekämpfungsgesetzes, BGBl. I Nr. 113/2015,
+  - h) eine deutliche Verbesserung der Selbstkontrolle aus Anlass einer strafrechtlichen Verfolgung.
+Der Bescheid tritt mit der Rechtskraft des Bescheides gemäß § 153d Abs. 1 außer Kraft.
+
+## § 153d
+<!-- {"label":"§ 153d","id":"NOR40205341","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+
+**Wechsel in die begleitende Kontrolle**
+§ 153d. (1) Das für die begleitende Kontrolle zuständige Finanzamt hat unverzüglich nach dem Eintritt der Rechtskraft aller Bescheide gemäß § 153c Abs. 4 den Wechsel jener Unternehmer des Kontrollverbunds, für die das Vorliegen der Voraussetzungen für die begleitende Kontrolle rechtskräftig festgestellt worden ist, in die begleitende Kontrolle zu verfügen. Dieser Bescheid hat den Zeitpunkt zu enthalten, ab dem eine begleitende Kontrolle stattfindet: Das ist bei zu veranlagenden Abgaben der Beginn des der Bescheiderlassung folgenden Veranlagungsjahres, bei allen anderen Abgaben der Beginn des der Bescheiderlassung folgenden Kalenderjahres.
+(2) Der Bescheid ist gegenüber allen Unternehmern des Kontrollverbundes zu erlassen. Mit der Zustellung des Bescheides an den Antragsteller gilt die Zustellung an alle als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
+(3) Soll nach Rechtskraft des Bescheides gemäß Abs. 1 ein weiterer Unternehmer in die begleitende Kontrolle einbezogen werden, hat der ursprüngliche Antragsteller einen Ergänzungsantrag zu stellen. Dabei gelten die §§ 153b, 153c sowie Abs. 1 und 2 sinngemäß.
+
+## § 153e
+<!-- {"label":"§ 153e","id":"NOR40205342","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+
+**Umfang der begleitenden Kontrolle**
+§ 153e. (1) Die begleitende Kontrolle umfasst folgende Abgabenarten:
+- 1. die Einkommensteuer, ausgenommen jene Bereiche, die von der Lohnsteuerprüfung gemäß § 86 EStG 1988 erfasst sind,
+- 2. die Körperschaftsteuer,
+- 3. die Umsatzsteuer,
+- 4. die Kraftfahrzeugsteuer,
+- 5. die Elektrizitätsabgabe,
+- 6. die Erdgasabgabe,
+- 7. die Kohleabgabe,
+- 8. die Energieabgabenvergütung,
+- 9. die Normverbrauchsabgabe,
+- 10. die Werbeabgabe,
+- 11. die Kammerumlage gemäß § 122 Abs. 1 und 2 des Bundesgesetzes über die Kammern der gewerblichen Wirtschaft, BGBl. I Nr. 103/1998 und
+- 12. die Stabilitätsabgabe sowie
+- 13. die Forschungsprämien gemäß § 108c EStG 1988.
+(2) Im Rahmen der begleitenden Kontrolle kann das Finanzamt jederzeit die von der begleitenden Kontrolle umfassten Abgabenarten hinsichtlich der tatsächlichen und rechtlichen Verhältnisse prüfen, die für ihre Erhebung bedeutsam sind.
+
+## § 153f
+<!-- {"label":"§ 153f","id":"NOR40205343","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+
+**Rechte und Pflichten während der begleitenden Kontrolle**
+§ 153f. (1) Ab der Rechtskraft des Bescheides gemäß § 153d Abs. 1 haben die Unternehmer des Kontrollverbunds unbeschadet anderer abgabenrechtlicher Offenlegungspflichten jene Umstände unaufgefordert vor Abgabe der Abgabenerklärungen offenzulegen, hinsichtlich derer ein ernsthaftes Risiko einer abweichenden Beurteilung durch das Finanzamt besteht, wenn sie nicht unwesentliche Auswirkungen auf das steuerliche Ergebnis haben können.
+(2) Ab der Rechtskraft des Bescheides gemäß § 153d Abs. 1 darf eine Außenprüfung gemäß § 147 Abs. 1 ausschließlich nach Maßgabe des § 148 Abs. 3a erfolgen.
+(3) Das Finanzamt hat einheitlich für alle Unternehmer des Kontrollverbunds die mit der Vornahme der begleitenden Kontrolle beauftragten Organe und die den Gegenstand der begleitenden Kontrolle bildenden Abgabenarten (Auftrag zur begleitenden Kontrolle) elektronisch im Verfahren FinanzOnline bekannt zu geben. Der Antragsteller hat den Auftrag zur begleitenden Kontrolle im Namen aller Unternehmer des Kontrollverbunds im Verfahren FinanzOnline zu bestätigen. Gegen den Auftrag zur begleitenden Kontrolle ist ein abgesondertes Rechtsmittel nicht zulässig.
+(4) Während der begleitenden Kontrolle haben zumindest vier Mal pro Kalenderjahr Besprechungen zwischen Vertretern der Unternehmer des Kontrollverbunds sowie Organen des zuständigen Finanzamtes stattzufinden. Über diese Besprechungen sind Niederschriften gemäß § 87 zu erstellen.
+(5) Der Antragsteller hat dafür zu sorgen, dass rechtzeitig vor Ablauf der Frist gemäß § 153b Abs. 7 oder im Fall von wesentlichen Veränderungen des Steuerkontrollsystems das Gutachten des Wirtschaftsprüfers oder Steuerberaters über die Einrichtung erneuert wird und die bzw. das mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel des Wirtschaftsprüfers oder Steuerberaters versehene Gutachten im Verfahren FinanzOnline zu übermitteln. Das neue Gutachten und alle weiteren müssen Aussagen über die Wirksamkeit des Steuerkontrollsystems enthalten. Das Finanzamt hat das Vorliegen und die Plausibilität des Gutachtens regelmäßig zu überprüfen.
+
+## § 153g
+<!-- {"label":"§ 153g","id":"NOR40205344","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+
+**Beendigung der begleitenden Kontrolle**
+§ 153g. (1) Stellen sämtliche Unternehmer des Kontrollverbunds den Antrag, die begleitende Kontrolle zu beenden, hat das Finanzamt einen Bescheid zu erlassen, der die Geltungsdauer des Bescheides gemäß § 153d Abs. 1
+- 1. bei zu veranlagenden Abgaben mit dem letzten veranlagten Jahr,
+- 2. bei allen anderen Abgaben mit dem zuletzt abgelaufenen Kalenderjahr
+beendet.
+(2) Stellt ein einzelner Unternehmer des Kontrollverbunds den Antrag, die begleitende Kontrolle zu beenden, hat das Finanzamt den Bescheid gemäß § 153d Abs. 1 insoweit abzuändern, als die begleitende Kontrolle für den antragstellenden Unternehmer
+- 1. bei zu veranlagenden Abgaben mit dem letzten veranlagten Jahr,
+- 2. bei allen anderen Abgaben mit dem zuletzt abgelaufenen Kalenderjahr
+geendet hat.
+(3) Wenn eines der Erfordernisse des § 153b oder § 153c nicht mehr erfüllt wird oder wenn ein Unternehmer des Kontrollverbundes gegen die Pflichten des § 153f verstoßen hat oder wenn das Gutachten gemäß § 153b Abs. 4 Z 4 nicht (mehr) plausibel ist, kann das Finanzamt den Bescheid gemäß § 153d Abs. 1 insoweit abändern, als die begleitende Kontrolle für den betroffenen Unternehmer
+- 1. bei zu veranlagenden Abgaben mit dem letzten veranlagten Jahr,
+- 2. bei allen anderen Abgaben mit dem zuletzt abgelaufenen Kalenderjahr
+geendet hat.
+(4) Für Gruppenträger und sämtliche inländische Mitglieder einer Unternehmensgruppe im Sinne des § 9 KStG 1988 kann ein Antrag gemäß Abs. 2 nur gemeinsam gestellt werden und eine Abänderung des Bescheides gemäß Abs. 3 nur gemeinsam ergehen.
 
 ## § 154
 <!-- {"label":"§ 154","id":"NOR40104660","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
@@ -1746,10 +1865,10 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (5) In den Fällen, in denen aufgrund der Bestimmungen des Einkommensteuergesetzes 1988 oder des Umgründungssteuergesetzes über die entstandene Einkommen- oder Körperschaftsteuerschuld abgesprochen, aber die Steuerschuld nicht festgesetzt worden ist, verjährt das Recht auf Festsetzung der genannten Abgaben insoweit jedoch spätestens zehn Jahre nach Ablauf des Jahres, in dem das rückwirkende Ereignis eingetreten ist.
 
 ## § 209a
-<!-- {"label":"§ 209a","id":"NOR40189975","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 209a","id":"NOR40205349","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 § 209a. (1) Einer Abgabenfestsetzung, die in einer Beschwerdevorentscheidung oder in einem Erkenntnis zu erfolgen hat, steht der Eintritt der Verjährung nicht entgegen.
-(2) Hängt eine Abgabenfestsetzung unmittelbar oder mittelbar von der Erledigung einer Beschwerde oder eines in Abgabenvorschriften vorgesehenen Antrages (§ 85) ab, so steht der Abgabenfestsetzung der Eintritt der Verjährung nicht entgegen, wenn die Beschwerde oder der Antrag vor diesem Zeitpunkt, wenn ein Antrag auf Aufhebung gemäß § 299 Abs. 1 vor Ablauf der Jahresfrist des § 302 Abs. 1 oder wenn ein Antrag auf Wiederaufnahme des Verfahrens rechtzeitig im Sinn des § 304 eingebracht wurde.
+(2) Hängt eine Abgabenfestsetzung unmittelbar oder mittelbar von der Erledigung einer Beschwerde oder eines in Abgabenvorschriften vorgesehenen Antrages (§ 85) ab, so steht der Abgabenfestsetzung der Eintritt der Verjährung nicht entgegen, wenn die Beschwerde oder der Antrag vor diesem Zeitpunkt eingebracht wird. Die Verjährung steht der Abgabenfestsetzung auch dann nicht entgegen, wenn eine Aufhebung gemäß § 299 Abs. 1 vor Ablauf der Jahresfrist des § 302 Abs. 1 oder wenn eine Wiederaufnahme des Verfahrens gemäß § 303 Abs. 1 vor Ablauf der Frist des § 304 lit. b beantragt oder durchgeführt wird.
 (3) Sofern nicht Abs. 1 oder 2 anzuwenden ist, darf in einem an die Stelle eines früheren Bescheides tretenden Abgabenbescheid, soweit für einen Teil der festzusetzenden Abgabe bereits Verjährung eingetreten ist, vom früheren Bescheid nicht abgewichen werden.
 (4) Abgabenerklärungen gelten als Anträge im Sinn des Abs. 2, wenn die nach Eintritt der Verjährung vorzunehmende Abgabenfestsetzung zu einer Gutschrift führen würde.
 (5) Soweit die Verjährung der Festsetzung einer Abgabe in einem Erkenntnis (§ 279) nicht entgegenstehen würde, steht sie auch nicht der Abgabenfestsetzung in dem Bescheid der Abgabenbehörde entgegen, der den gemäß § 278 oder § 300 aufgehobenen Bescheid ersetzt, wenn dieser Bescheid binnen einem Jahr ab Bekanntgabe (§ 97) des aufhebenden Beschlusses bzw. innerhalb der Frist des § 300 Abs. 1 lit. b ergeht.
@@ -2095,9 +2214,11 @@ Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der
 (Anm.: Abs. 4 bis 6 aufgehoben durch BGBl. I Nr. 142/2000)
 
 ## § 240a
-<!-- {"label":"§ 240a","id":"NOR40166807","since":"2014-12-30","amended_by":"BGBl. I Nr. 105/2014"} -->
+<!-- {"label":"§ 240a","id":"NOR40205374","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
 
-§ 240a. Anträge beschränkt Steuerpflichtiger auf Rückzahlung (Zurückzahlung) oder Erstattung (Rückerstattung) der von Abfuhrpflichtigen einbehaltenen Kapitalertragsteuer sind erst nach Ablauf des Jahres der Einbehaltung zulässig, wenn ihre Rechtsgrundlage § 240 Abs. 3, § 94 Z 2 EStG 1988, § 21 Abs. 1 Z 1a KStG 1988 oder eine Bestimmung eines Doppelbesteuerungsabkommens ist. Dies gilt auch für wegen Vorliegens der Voraussetzungen für die Steuerbefreiung nach § 6 Abs. 1 KStG 1988 gestellte Anträge auf Rückzahlungen an ausländische Einrichtungen im Sinn des § 5 Z 4 des Pensionskassengesetzes – PKG, BGBl. Nr. 281/1990.
+§ 240a. (1) Beschränkt Steuerpflichtige haben vor der Stellung eines Antrags auf Rückzahlung (Zurückzahlung) oder Erstattung (Zurückerstattung) der von Abfuhrpflichtigen einbehaltenen Lohnsteuer, Kapitalertragsteuer oder Abzugsteuer gemäß § 99 EStG auf der Grundlage von § 240 Abs. 3, § 94 Z 2 oder Z 10 oder § 98 oder § 99 EStG 1988, § 21 Abs. 1 Z 1a KStG 1988 oder einer Bestimmung eines Doppelbesteuerungsabkommens eine Vorausmeldung bei dem für die Rückzahlung oder Erstattung zuständigen Finanzamt abzugeben. Die Vorausmeldung ist erst nach Ablauf des Jahres der Einbehaltung zulässig. Die Abgabe der Vorausmeldung hat elektronisch zu erfolgen. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Vorausmeldung mit Verordnung festzulegen.
+(2) Der Antrag auf Rückzahlung (Zurückzahlung) oder Erstattung (Zurückerstattung) kann ausschließlich mittels des mit einer Übermittlungsbestätigung versehenen, unterfertigten und mit der Ansässigkeitsbescheinigung der ausländischen Abgabenverwaltung ergänzten Ausdruckes der Vorausmeldung (Abs. 1) gestellt werden.
+(3) Abs. 1 und 2 gelten auch für Anträge auf Rückzahlung an ausländische Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes – PKG, BGBl. Nr. 281/1990, die sich auf die Steuerbefreiung gemäß § 6 Abs. 1 KStG 1988 stützen.
 
 ## § 241
 <!-- {"label":"§ 241","id":"NOR12044017","since":"1962-01-01"} -->
@@ -2722,9 +2843,11 @@ und die Kenntnis dieser Umstände allein oder in Verbindung mit dem sonstigen Er
 (3) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung die für die Ermessensübung bedeutsamem Umstände zu bestimmen.
 
 ## § 304
-<!-- {"label":"§ 304","id":"NOR40145135","since":"2014-01-01"} -->
+<!-- {"label":"§ 304","id":"NOR40205378","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
 
-§ 304. Nach Eintritt der Verjährung ist eine Wiederaufnahme des Verfahrens nur zulässig, wenn der Wiederaufnahmsantrag vor Eintritt der Verjährung eingebracht ist.
+§ 304. Nach Eintritt der Verjährung ist eine Wiederaufnahme des Verfahrens nur zulässig, wenn sie
+- a) vor Eintritt der Verjährungsfrist beantragt wird, oder
+- b) innerhalb von drei Jahren ab Eintritt der Rechtskraft des das Verfahren abschließenden Bescheides beantragt oder durchgeführt wird.
 
 ## § 305
 <!-- {"label":"§ 305","id":"NOR40145136","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
