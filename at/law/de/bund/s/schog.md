@@ -404,7 +404,7 @@ zu führen.
 - 1. als selbständige Hauptschulen oder
 - 2. als Hauptschulklassen, die einer Volksschule, einer Sonderschule oder einer Polytechnischen Schule angeschlossen sind, oder
 - 3. als Expositurklassen einer selbständigen Hauptschule.
-Hierüber hat die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulforums, des Schulerhalters und des Landesschulrates zu entscheiden.
+Hierüber hat die Bildungsdirektion nach Anhörung des Schulforums und des Schulerhalters zu entscheiden.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40197623","since":"2017-09-16"} -->
