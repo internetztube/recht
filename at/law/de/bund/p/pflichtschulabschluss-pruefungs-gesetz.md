@@ -106,7 +106,7 @@ Andernfalls hat die Gesamtbeurteilung auf „Nicht bestanden“ zu lauten.
 (3) Die Teilprüfungszeugnisse gemäß Abs. 1 sowie das Zeugnis über die Pflichtschulabschluss-Prüfung gemäß Abs. 2 sind entsprechend den Anlagen 1 und 2 zu diesem Bundesgesetz auf dem für öffentliche Schulen vorgesehenen Unterdruckpapier zu gestalten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40141540","since":"2012-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR40197030","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Lehrgänge zur Vorbereitung auf die Pflichtschulabschluss-Prüfung**
 § 8. (1) Auf Antrag einer Einrichtung der Erwachsenenbildung, die vom Bund als Förderungsempfänger anerkannt ist, oder einer öffentlichen Schule im Rahmen der Teilrechtsfähigkeit (Rechtsträger) kann das zuständige Regierungsmitglied einen Lehrgang als zur Vorbereitung auf die Pflichtschulabschluss-Prüfung geeignet anerkennen.
@@ -115,16 +115,16 @@ Andernfalls hat die Gesamtbeurteilung auf „Nicht bestanden“ zu lauten.
 - 2. die Vortragenden sowie die Prüfer und Prüferinnen über den erfolgreichen Abschluss eines facheinschlägigen, zum Unterricht an Hauptschulen, Neuen Mittelschulen, Polytechnischen Schulen oder mittleren und höheren Schulen befähigenden Studiums an einer anerkannten postsekundären Bildungseinrichtung verfügen.
 Als Vortragende in Lehrgängen zur Vorbereitung auf die Pflichtschulabschluss-Prüfung kommen auch Personen in Betracht, welche ein facheinschlägiges Studium an einer anerkannten postsekundären Bildungseinrichtung erfolgreich abgeschlossen haben und über eine zumindest zwölfmonatige Berufserfahrung als Vortragende in der Aus-, Fort- oder Weiterbildung verfügen.
 (3) Die Anerkennung eines Lehrgangs nach Abs. 1 und 2 erfolgt im Hinblick auf den eingereichten Lehr- oder Studienplan für die Dauer von höchstens fünf Jahren und ist bei Änderung oder Neuerlassung desselben neu zu beantragen.
-(4) Die Anerkennung erfolgt durch Bescheid. Vor der Anerkennung ist der örtlich zuständige Landesschulrat bzw. Stadtschulrat für Wien zu hören. Die Anerkennung ist gemeinsam mit dem Lehr- oder Studienplan, der dem anerkannten Lehrgang zu Grunde liegt, durch den Rechtsträger gemäß Abs. 1 auf geeignete Weise kund zu machen.
+(4) Die Anerkennung erfolgt durch Bescheid. Vor der Anerkennung ist die örtlich zuständige Bildungsdirektion zu hören. Die Anerkennung ist gemeinsam mit dem Lehr- oder Studienplan, der dem anerkannten Lehrgang zu Grunde liegt, durch den Rechtsträger gemäß Abs. 1 auf geeignete Weise kund zu machen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40141541","since":"2012-09-01"} -->
+<!-- {"label":"§ 9","id":"NOR40197031","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Prüfungen an Lehrgängen zur Vorbereitung auf die Pflichtschulabschluss-Prüfung**
-§ 9. (1) Die Abschlussprüfungen an anerkannten Lehrgängen gemäß § 8 finden vor einer Prüfungskommission unter der Vorsitzführung eines fachkundigen Experten oder einer fachkundigen Expertin des allgemeinbildenden Pflichtschulwesens statt. Der Rechtsträger des anerkannten Lehrganges hat spätestens drei Monate vor dem voraussichtlichen Prüfungstermin dem Landesschulrat bzw. dem Stadtschulrat für Wien gegenüber die für die Vorsitzführung in Aussicht genommene Person vorzuschlagen. Der Landesschulrat bzw. der Stadtschulrat für Wien hat binnen vier Wochen nach Einlangen des Vorschlages die namhaft gemachte Person oder einen anderen fachkundigen Experten oder eine andere fachkundige Expertin des öffentlichen Pflichtschulwesens mit der Vorsitzführung zu betrauen. Auf Antrag eines Rechtsträgers gemäß § 8 Abs. 1 hat der Landesschulrat bzw. der Stadtschulrat für Wien auch fachkundige Experten oder Expertinnen des öffentlichen Schulwesens als Prüfer oder Prüferinnen beizustellen.
+§ 9. (1) Die Abschlussprüfungen an anerkannten Lehrgängen gemäß § 8 finden vor einer Prüfungskommission unter der Vorsitzführung eines fachkundigen Experten oder einer fachkundigen Expertin des allgemeinbildenden Pflichtschulwesens statt. Der Rechtsträger des anerkannten Lehrganges hat spätestens drei Monate vor dem voraussichtlichen Prüfungstermin der Bildungsdirektion gegenüber die für die Vorsitzführung in Aussicht genommene Person vorzuschlagen. Die Bildungsdirektion hat binnen vier Wochen nach Einlangen des Vorschlages die namhaft gemachte Person oder einen anderen fachkundigen Experten oder eine andere fachkundige Expertin des öffentlichen Pflichtschulwesens mit der Vorsitzführung zu betrauen. Auf Antrag eines Rechtsträgers gemäß § 8 Abs. 1 hat die Bildungsdirektion auch fachkundige Experten oder Expertinnen des öffentlichen Schulwesens als Prüfer oder Prüferinnen beizustellen.
 (2) Der Prüfung ist der Lehr- oder Studienplan des anerkannten Lehrganges zu Grunde zu legen. § 6 Abs. 1 bis 5 findet Anwendung.
 (3) Die Rechtsträger gemäß § 8 Abs. 1 haben gemeinsam mit dem oder der Vorsitzenden unverzüglich, längstens jedoch binnen vier Wochen nach der Bestellung die konkreten Prüfungstermine festzulegen.
-(4) Gleichzeitig mit dem Vorschlag des oder der für die Vorsitzführung in Aussicht genommenen fachkundigen Experten oder Expertin sind dem Landesschulrat bzw. dem Stadtschulrat für Wien die Aufgabenstellungen der schriftlichen Klausurarbeiten zu übermitteln. Findet der Landesschulrat bzw. der Stadtschulrat für Wien die vorgelegten Aufgabenstellungen im Hinblick auf den für das Prüfungsgebiet maßgeblichen Lehrplan und im Hinblick auf die geforderte Gleichwertigkeit ungeeignet, hat er unter Setzung einer angemessenen Frist die Vorlage neuer Aufgabenstellungen zu verlangen. Die Aufgabenstellungen der mündlichen Teilprüfungen sind dem Vorsitzenden am Prüfungstag vor Beginn der Prüfung zur Genehmigung vorzulegen.
+(4) Gleichzeitig mit dem Vorschlag des oder der für die Vorsitzführung in Aussicht genommenen fachkundigen Experten oder Expertin sind der Bildungsdirektion die Aufgabenstellungen der schriftlichen Klausurarbeiten zu übermitteln. Findet die Bildungsdirektion die vorgelegten Aufgabenstellungen im Hinblick auf den für das Prüfungsgebiet maßgeblichen Lehrplan und im Hinblick auf die geforderte Gleichwertigkeit ungeeignet, hat sie unter Setzung einer angemessenen Frist die Vorlage neuer Aufgabenstellungen zu verlangen. Die Aufgabenstellungen der mündlichen Teilprüfungen sind dem Vorsitzenden am Prüfungstag vor Beginn der Prüfung zur Genehmigung vorzulegen.
 (5) Nicht oder mit „Nicht genügend“ beurteilte Abschlussprüfungen dürfen jeweils nach Ablauf zumindest eines Monats drei Mal wiederholt werden.
 (6) Erfolgreich abgelegte Abschlussprüfungen an anerkannten Lehrgängen sind auf Antrag des Prüfungskandidaten oder der Prüfungskandidatin als Teilprüfungen der Pflichtschulabschluss-Prüfung im entsprechenden Prüfungsgebiet anzuerkennen. Die Anerkennung ist nur in dem Maß zulässig, als – auch unter Bedachtnahme auf einen allfälligen Entfall von Prüfungsgebieten gemäß § 3 Abs. 4 und 5 – zumindest eine Teilprüfung gemäß § 3 Abs. 1 vor der zuständigen Prüfungskommission (§ 4) abzulegen ist. Die zum Nachweis der Anerkennung der Abschlussprüfung eingereichten Unterlagen sind zusammen mit den sonstigen Unterlagen für die Pflichtschulabschluss-Prüfung bei der in § 2 Abs. 4 genannten Schule aufzubewahren.
 
@@ -135,13 +135,13 @@ Als Vortragende in Lehrgängen zur Vorbereitung auf die Pflichtschulabschluss-Pr
 § 10. Auf das Verfahren betreffend die Zulassung zu Prüfungen, die Anerkennung von Prüfungen und ein Widerspruch gegen eine nicht bestandene Teilprüfung sind die §§ 70 und 71 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, mit der Maßgabe anzuwenden, dass ein Widerspruch innerhalb von zwei Wochen mit einem begründeten Widerspruchsantrag beim oder bei der Vorsitzenden der Prüfungskommission einzubringen ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40141543","since":"2012-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR40197032","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Abgeltung für die Prüfungstätigkeit**
 § 11. Den Vorsitzenden, den Prüfern und Prüferinnen sowie den Schriftführern und Schriftführerinnen der
 - 1. an öffentlichen Schulen eingerichteten Prüfungskommissionen,
 - 2. an Schulen mit Öffentlichkeitsrecht, deren Lehrer- und Lehrerinnenpersonalaufwand zur Gänze vom Bund getragen wird, und
-- 3. vom Landesschulrat bzw. vom Stadtschulrat für Wien bestellten Vorsitzenden und Prüfern und Prüferinnen
+- 3. von der Bildungsdirektion bestellten Vorsitzenden und Prüfern und Prüferinnen
 gebührt eine Abgeltung gemäß dem Prüfungstaxengesetz – Schulen/Pädagogische Hochschulen, BGBl. Nr. 314/1976, nach Maßgabe der für eine entsprechende Externistenprüfung vorgesehenen Abgeltung.
 
 ## § 12
