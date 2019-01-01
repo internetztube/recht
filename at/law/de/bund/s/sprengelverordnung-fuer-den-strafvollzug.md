@@ -55,11 +55,11 @@ language_status: "official"
 § 5. Ist nach den §§ 3 oder 4 und der Anlage zu dieser Verordnung der Strafvollzug in der Außenstelle eines gerichtlichen Gefangenenhauses durchzuführen, so ist der Vollzug in jenem gerichtlichen Gefangenenhaus einzuleiten, zu dem die Außenstelle gehört.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40189187","since":"2017-01-01","amended_by":"BGBl. II Nr. 435/2016"} -->
+<!-- {"label":"§ 6","id":"NOR40210989","since":"2019-01-01","amended_by":"BGBl. II Nr. 360/2018"} -->
 
 **Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen**
-§ 6. (1) Für die Unterbringung von männlichen zurechnungsunfähigen geistig abnormen Rechtsbrechern (§ 21 Abs. 1 StGB) sind die Justizanstalten Göllersdorf und das Forensische Zentrum Asten (Außenstelle Asten der Justizanstalt Linz), für die Unterbringung von männlichen zurechnungsfähigen geistig abnormen Rechtsbrechern (§ 21 Abs. 2 StGB) ist die Justizanstalt Wien-Mittersteig und für die Unterbringung von entwöhnungsbedürftigen Rechtsbrechern (§ 22 StGB) die Justizanstalt Wien-Favoriten für drogen- und alkoholabhängige Rechtsbrecher eingerichtet.
-(2) Die Unterbringung von weiblichen zurechnungsfähigen geistig abnormen Rechtsbrechern (§ 21 Abs. 2 StGB) ist im Therapeutischen Zentrum Asten zu vollziehen.
+§ 6. (1) Für die Unterbringung von männlichen zurechnungsunfähigen geistig abnormen Rechtsbrechern (§ 21 Abs. 1 StGB) sind die Justizanstalten Göllersdorf und Asten, für die Unterbringung von männlichen zurechnungsfähigen geistig abnormen Rechtsbrechern (§ 21 Abs. 2 StGB) ist die Justizanstalt Wien-Mittersteig und für die Unterbringung von entwöhnungsbedürftigen Rechtsbrechern (§ 22 StGB) die Justizanstalt Wien-Favoriten für drogen- und alkoholabhängige Rechtsbrecher eingerichtet.
+(2) Die Unterbringung von weiblichen zurechnungsfähigen geistig abnormen Rechtsbrechern (§ 21 Abs. 2 StGB) ist in der Justizanstalt Asten zu vollziehen.
 (3) Ob der Vollzug einer der erwähnten oder einer anderen mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme in einer nach Abs. 1 besonders eingerichteten Anstalt, in einer besonderen Abteilung einer allgemeinen Anstalt zum Vollzug von Freiheitsstrafen (§ 8 Abs. 2 StVG) oder in einer öffentlichen Krankenanstalt für Psychiatrie (§ 158 Abs. 4 StVG) durchzuführen ist, wird in allen Fällen, ausgenommen Abs. 2, auf Grund des § 161 StVG vom Bundesministerium für Justiz im Einzelfall angeordnet.
 
 ## § 7
@@ -89,10 +89,10 @@ language_status: "official"
 § 10. Freiheitsstrafen, deren Strafzeit sechs Monate nicht übersteigt, sind an weiblichen Jugendlichen in den nach § 9 Abs. 3 und 4 StVG für Erwachsene zuständigen Gefangenenhäusern der Gerichtshöfe mit der Maßgabe zu vollziehen, dass, soweit die Strafzeit drei Monate übersteigt, an die Stelle aller Gefangenenhäuser im Sprengel des Oberlandesgerichtes Wien die Jugendabteilung der Justizanstalt Schwarzau tritt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40189188","since":"2017-01-01","amended_by":"BGBl. II Nr. 435/2016"} -->
+<!-- {"label":"§ 11","id":"NOR40210990","since":"2019-01-01","amended_by":"BGBl. II Nr. 360/2018"} -->
 
 **Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen**
-§ 11. (1) Die Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 2 StGB ist an männlichen Jugendlichen in der Justizanstalt für Jugendliche Gerasdorf, an weiblichen Jugendlichen im Therapeutischen Zentrum Asten zu vollziehen.
+§ 11. (1) Die Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 2 StGB ist an männlichen Jugendlichen in der Justizanstalt für Jugendliche Gerasdorf, an weiblichen Jugendlichen in der Justizanstalt Asten zu vollziehen.
 (2) Die Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher nach § 22 StGB ist an männlichen Jugendlichen in der Justizanstalt Wien-Favoriten, an weiblichen Jugendlichen in der Jugendabteilung der Justizanstalt Schwarzau zu vollziehen.
 (3) Das Bundesministerium für Justiz hat die Zuständigkeit einer anderen als der nach Abs. 1 oder 2 zuständigen Anstalt anzuordnen, wenn dadurch die Aufgaben des Maßnahmenvollzuges insbesondere wegen der Behandlungsmöglichkeiten, wegen der örtlichen Lage der Anstalt in der Nähe des gewohnten sozialen Nahbereiches des Jugendlichen oder wegen besserer Ausbildungs- oder Arbeitsmöglichkeiten besser wahrgenommen werden können.
 
