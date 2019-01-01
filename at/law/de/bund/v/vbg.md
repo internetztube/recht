@@ -2998,28 +2998,30 @@ Verbleibt der Vertragsbedienstete im Fall einer Betrauung nach Z 1 weiterhin im 
 **Funktionszulage**
 § 73. (1) Dem Vertragsbediensteten der Entlohnungsschemata v und h gebührt eine Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 65 Abs. 4 oder 5 in Verbindung mit § 137 BDG 1979 einer der nachstehend angeführten Bewertungsgruppen zugeordnet ist. Eine solche dauernde Betrauung ist auch in befristeten Dienstverhältnissen und bei Ersatzkräften zulässig. Eine dauernde Betrauung mit einem Arbeitsplatz ist jedoch immer nur dann möglich, wenn keine andere Person mit diesem Arbeitsplatz dauernd betraut ist.
 (2) Die Funktionszulage beträgt für Vertragsbedienstete
-| in der Bewertungs- gruppe |
-| Euro |
-| v1/2 | 481,0 |
-| v1/3 | 601,6 |
-| v1/4 | 1 452,3 |
-| v2/2 | 52,6 |
-| v2/3 | 269,8 |
-| v2/4 | 394,9 |
-| v2/5 | 518,7 |
-| v2/6 | 1 006,0 |
-| v3/2, h1/2 | 38,9 |
-| v3/3, h1/3 | 135,5 |
-| v3/4, h1/4 | 239,5 |
-| v3/5 | 352,8 |
-| v4/2, h2/2 | 42,0 |
-| v4/3, h2/3 | 99,8 |
+| in der |
+| Bewertungs- | Euro |
+| gruppe |
+| v1/2 | 494,3 |
+| v1/3 | 618,2 |
+| v1/4 | 1 492,4 |
+| v2/2 | 54,1 |
+| v2/3 | 277,2 |
+| v2/4 | 405,8 |
+| v2/5 | 533,0 |
+| v2/6 | 1 033,8 |
+| v3/2, h1/2 | 40,0 |
+| v3/3, h1/3 | 139,2 |
+| v3/4, h1/4 | 246,1 |
+| v3/5 | 362,5 |
+| v4/2, h2/2 | 43,2 |
+| v4/3, h2/3 | 102,6 |
 (3) Durch die für die Bewertungsgruppen v1/4 und v2/6 vorgesehene Funktionszulage gelten alle Mehrleistungen des Vertragsbediensteten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
-(3a) Vertragsbedienstete der Bewertungsgruppen v1/4 und v2/6 können bis 31. März 2018 durch schriftliche Erklärung die Anwendbarkeit des Abs. 3 für ein Kalenderjahr ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird.
+(3a) Vertragsbedienstete der Bewertungsgruppen v1/4 und v2/6 können durch schriftliche Erklärung die Anwendbarkeit des Abs. 3 für die Dauer von zwölf Monaten ausschließen. Eine solche schriftliche Erklärung ist rechtsunwirksam, wenn ihr eine Bedingung beigefügt wird. Die Erklärung wird frühestens mit dem Monatsersten des Abgabemonats wirksam. Wird ein späterer Zeitpunkt bestimmt, wird die Erklärung mit dem Monatsersten des genannten Monats wirksam. Durch die Abberufung vom Arbeitsplatz bzw. durch die Beendigung der Betrauung wird der Ausschluss des Abs. 3 jedenfalls mit Ablauf des jeweiligen Kalendermonats beendet.
 (3b) Hat die oder der Vertragsbedienstete eine solche schriftliche Erklärung gemäß Abs. 3a abgegeben, so reduziert sich die Funktionszulage um 30,89%. In diesem Fall ist die Anordnung von Mehrdienstleistungen und allenfalls die Pauschalierung von Überstunden im Ausmaß von bis zu 40 Stunden pro Monat zulässig. Zeiten darüber hinausgehender Diensterbringung sind keine Überstunden und sind ausschließlich im Verhältnis 1:1 in Freizeit auszugleichen.
 (4) Ist ein Vertragsbediensteter des Entlohnungsschemas h einer niedrigeren Entlohnungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Entlohnungsgruppe betraut, gebührt ihm die für diese Funktion in der höheren Entlohnungsgruppe vorgesehene Funktionszulage anstelle der in seiner Entlohnungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, gebührt sie anstelle der in der höheren Entlohnungsgruppe vorgesehenen Funktionszulage.
 (5) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Vertragsbediensteten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt bei der Anwendung der Abs. 1 bis 4 an die Stelle der dauernden Betrauung einer Funktion die Übertragung einer Funktion für einen Zeitraum, der nach Bestätigung der gemäß § 2e zuständigen Personalstelle ein Jahr übersteigen soll.
 (6) Während der Ausbildungsphase am Beginn des Dienstverhältnisses nach § 66 besteht kein Anspruch auf Funktionszulage.
+(7) Wird eine Vertragsbedienstete oder ein Vertragsbediensteter des Entlohnungsschemas v vorübergehend, aber für einen sechs Monate überschreitenden Zeitraum mit einem Arbeitsplatz betraut, der einer höheren Bewertungsgruppe des Entlohnungsschemas v zugeordnet ist, gebührt für die Dauer der vorübergehenden Betrauung die für diese Bewertungsgruppe vorgesehene Funktionszulage. Dies gilt nicht, solange sich die oder der Vertragsbedienstete in der Ausbildungsphase befindet. Ist der vorübergehend ausgeübte Arbeitsplatz einer höheren Entlohnungsgruppe zugeordnet, für die gemäß § 66 Abs. 2 eine längere Ausbildungsphase vorgesehen ist als auf dem bisherigen Arbeitsplatz, ist dabei diese maßgeblich. Im Fall des § 71 Abs. 1a letzter Satz gebührt hingegen für die Dauer dieser Ausbildungsphase die auf dem bisherigen Arbeitsplatz zustehende Funktionszulage weiter.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40213836","since":"2019-01-01","amended_by":"BGBl. I Nr. 32/2019"} -->
@@ -3028,14 +3030,14 @@ Verbleibt der Vertragsbedienstete im Fall einer Betrauung nach Z 1 weiterhin im 
 § 74. (1) Dem Vertragsbediensteten der Bewertungsgruppen v1/5, v1/6 und v1/7 gebührt anstelle des Monatsentgelts nach den §§ 71 oder 72 und einer Funktionszulage ein fixes Monatsentgelt nach Abs. 2.
 (2) Das fixe Monatsentgelt beträgt für Vertragsbedienstete
 - 1. in der Bewertungsgruppe v1/5
-  - a) für die ersten fünf Jahre 8 334,5 €,
-  - b) ab dem sechsten Jahr 8 798,5 €,
+  - a) für die ersten fünf Jahre 8 548,2 €,
+  - b) ab dem sechsten Jahr 9 023,0 €,
 - 2. in der Bewertungsgruppe v1/6
-  - a) für die ersten fünf Jahre 8 884,7 €,
-  - b) ab dem sechsten Jahr 9 348,8 €,
+  - a) für die ersten fünf Jahre 9 111,2 €,
+  - b) ab dem sechsten Jahr 9 586,1 €,
 - 3. in der Bewertungsgruppe v1/7
-  - a) für die ersten fünf Jahre 9 348,8 €,
-  - b) ab dem sechsten Jahr 9 994,6 €.
+  - a) für die ersten fünf Jahre 9 586,1 €,
+  - b) ab dem sechsten Jahr 10 247,0 €.
 Abweichend davon gebührt der oder dem Vertragsbediensteten bei Verwendung als Generalsekretärin oder Generalsekretär gemäß § 7 Abs. 11 BMG oder als Sprecherin der Bundesregierung oder Sprecher der Bundesregierung gemäß Abschnitt A Z 2 des Teiles 2 der Anlage zu § 2 BMG ein fixes Monatsentgelt in der Höhe des Fixgehalts nach § 31 Abs. 2 Z 3 lit. b GehG.
 (3) Auf die Vorrückung in das höhere Fixgehalt der betreffenden Bewertungsgruppe sind
 - 1. § 29c, § 29e Abs. 5 und § 29h Abs. 2 anzuwenden und
@@ -3044,6 +3046,7 @@ Abweichend davon gebührt der oder dem Vertragsbediensteten bei Verwendung als G
   - b) im Bundesdienst außerhalb dieses Entlohnungsschemas in einer Verwendung zurückgelegt worden sind, die der Bewertungsgruppe des Vertragsbediensteten oder höheren Bewertungsgruppe zuzuordnen wäre.
 (4) Durch das fixe Monatsentgelt gelten alle zeitlichen und mengenmäßigen Mehrleistungen des Vertragsbediensteten als abgegolten. 13,65% des fixen Monatsentgelts gelten als Abgeltung für zeitliche Mehrleistungen.
 (5) Wird ein Vertragsbediensteter der Bewertungsgruppe v1/5, v1/6 oder v1/7 in eine andere Entlohnungsgruppe eingestuft, kommt für ihn eine allfällige Ergänzungszulage nach § 15a nicht in Betracht.
+(6) Wird eine Vertragsbedienstete oder ein Vertragsbediensteter des Entlohnungsschemas v vorübergehend, aber für einen sechs Monate überschreitenden Zeitraum mit einem höherwertigen Arbeitsplatz betraut, der der Bewertungsgruppe v1/5, v1/6 oder v1/7 zugeordnet ist, ohne damit gemäß § 68 Abs. 1 betraut zu sein, gebührt für die Dauer der vorübergehenden Betrauung das für den höherwertigen Arbeitsplatz vorgesehene fixe Monatsentgelt. Dies gilt nicht, solange sich die oder der Vertragsbedienstete in der Ausbildungsphase befindet. Ist der vorübergehend ausgeübte Arbeitsplatz einer höheren Entlohnungsgruppe zugeordnet, für die gemäß § 66 Abs. 2 eine längere Ausbildungsphase vorgesehen ist als auf dem bisherigen Arbeitsplatz, ist dabei diese maßgeblich.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR40212527","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
@@ -4062,10 +4065,10 @@ Die Voranstellung nach Abs. 1 ist ferner nicht zulässig, soweit diese Zeiten na
 **Abschnitt IX**
 **Schlussbestimmungen**
 **Sonderverträge und Teuerungszulage**
-§ 95. (1) Das monatliche Sonderentgelt jener Vertragsbediensteten, mit denen vor dem 1. Jänner 2018 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 2018 um 2,33% erhöht, sofern
+§ 95. (1) Das monatliche Sonderentgelt jener Vertragsbediensteten, mit denen vor dem 1. Jänner 2019 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 2019 um 2,33% und danach um den Fixbetrag von 19,5 € erhöht, sofern
 - 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
 - 2. im Sondervertrag die Erhöhung des Sonderentgeltes nicht an andere Anlassfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist.
-(2) Bei teilbeschäftigten Vertragsbediensteten, mit denen vor dem 1. Jänner 2018 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, ist zunächst jenes Sonderentgelt zu ermitteln, das ihnen im Falle der Vollbeschäftigung gebühren würde. Auf dieses Sonderentgelt sind hierauf die im Abs. 1 vorgesehenen Berechnungsvorschriften anzuwenden. Von dem auf diese Weise errechneten Betrag ist schließlich jener Teil zu ermitteln, der sich unter Berücksichtigung des Beschäftigungsausmaßes ergibt. Dieser Teil gilt ab 1. Jänner 2018 als neues Sonderentgelt des teilbeschäftigten Vertragsbediensteten.
+(2) Bei teilbeschäftigten Vertragsbediensteten, mit denen vor dem 1. Jänner 2019 gemäß § 36 ein Sondervertrag abgeschlossen worden ist, ist zunächst jenes Sonderentgelt zu ermitteln, das ihnen im Falle der Vollbeschäftigung gebühren würde. Auf dieses Sonderentgelt sind hierauf die im Abs. 1 vorgesehenen Berechnungsvorschriften anzuwenden. Von dem auf diese Weise errechneten Betrag ist schließlich jener Teil zu ermitteln, der sich unter Berücksichtigung des Beschäftigungsausmaßes ergibt. Dieser Teil gilt ab 1. Jänner 2019 als neues Sonderentgelt des teilbeschäftigten Vertragsbediensteten.
 (3) Sofern es zur Anpassung des Monatsentgeltes und der im § 8a Abs. 1 angeführten Zulagen an geänderte Lebenshaltungskosten notwendig ist, können durch Verordnung der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates Teuerungszulagen gewährt werden. Diese Teuerungszulagen sind in Hundertsätzen festzulegen. Sie können für das Monatsentgelt und die einzelnen im § 8a Abs. 1 angeführten Zulagen auch verschieden hoch festgesetzt werden.
 (4) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles der Bezüge, zu dem sie gewährt werden.
 
