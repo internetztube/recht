@@ -24,12 +24,36 @@ language_status: "official"
 - 5. Sicherheits-VRG: VRG gemäß § 12a Abs. 1 PKG;
 - 6. relevante Parameter: die verwendeten Rechnungszinssätze und rechnungsmäßigen Überschüsse, die verwendete Sterbetafel mitsamt allfälligen Änderungen, die individuelle oder kollektive Berechnungsmethode für die Hinterbliebenenvorsorge, die individuelle oder globale Führung der Schwankungsrückstellung sowie das Verhältnis der Schwankungsrückstellung zur Deckungsrückstellung.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40210162","since":"2019-01-01","amended_by":"BGBl. II Nr. 337/2018"} -->
+
+**Allgemeine Informationen**
+§ 1a. Die Pensionskasse hat den Anwartschafts- und Leistungsberechtigten folgende allgemeine Informationen gemäß § 19 Abs. 2a PKG zur Verfügung zu stellen:
+- 1. Firma und Ort der Hauptverwaltung, Rechtsform, Telefon- und Telefaxnummer, Internet- und E-Mail-Adresse der Pensionskasse sowie einer etwaigen Niederlassung, von der aus der Vertrag verwaltet wird;
+- 2. den Mitgliedstaat, in dem die Pensionskasse zugelassen oder eingetragen ist;
+- 3. die für die Pensionskasse zuständige Aufsichtsbehörde;
+- 4. die Rechte und Pflichten
+  - a) der Pensionskasse,
+  - b) des Arbeitgebers sowie
+  - c) der Anwartschafts- und Leistungsberechtigten;
+- 5. die Grundsätze der Veranlagungspolitik der jeweiligen Veranlagungs- und Risikogemeinschaft;
+- 6. die Art der von den Anwartschafts- und Leistungsberechtigten zu tragenden finanziellen Risiken, insbesondere ob sie Veranlagungsrisiken oder versicherungstechnische Risiken tragen;
+- 7. ob und in welchem Ausmaß eine Garantie durch die Pensionskasse vorgesehen ist;
+- 8. falls keine Garantie vorgesehen ist, eine entsprechende Klarstellung;
+- 9. die Optionen, die gegebenenfalls bei Eintritt des Leistungsfalles offen stehen;
+- 10. die Wahlmöglichkeiten und Modalitäten einer Übertragung gemäß § 5 Abs. 2 des Betriebspensionsgesetzes (BPG), BGBl. Nr. 282/1990 (Beendigung des Arbeitsverhältnisses);
+- 11. die Beschreibung etwaiger Wahlrechte gemäß § 12 Abs. 7 PKG (Wechsel in andere VRG oder Sub-VG) und § 12a PKG (Wechsel in eine Sicherheits-VRG);
+- 12. für Zusagen ohne unbeschränkte Nachschusspflicht des Arbeitgebers gemäß § 5 Z 3 PKG
+  - a) eine Beschreibung der Mechanismen, die Versorgungsansprüche mindern können,
+  - b) eine Darstellung der Performance der jeweiligen VRG oder Sub-VG oder Sicherheits-VRG über die letzten fünf Jahre,
+  - c) die Art der Verwaltungskosten und wie sie bemessen sind.
+
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40185214","since":"2016-12-31","amended_by":"BGBl. II Nr. 196/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40210157","since":"2019-01-01","amended_by":"BGBl. II Nr. 337/2018"} -->
 
 **Jährliche Kontonachricht an die Anwartschaftsberechtigten**
 § 2. (1) Pensionskassen haben gemäß § 19 Abs. 3 PKG die Anwartschaftsberechtigten jährlich zum Bilanzstichtag schriftlich unbeschadet anderer Offenlegungspflichten zu informieren. Diese Information hat insbesondere Folgendes zu enthalten:
-- 1. Name, Anschrift des Sitzes, Rechtsform, Telefon- und Telefaxnummer, Internet- und E-Mail-Adresse der Pensionskasse sowie einer etwaigen Niederlassung, von der aus der Vertrag verwaltet wird;
+- 1. Firma und Ort der Hauptverwaltung, Rechtsform, Telefon- und Telefaxnummer, Internet- und E-Mail-Adresse der Pensionskasse sowie einer etwaigen Niederlassung, von der aus der Vertrag verwaltet wird;
 - 2. Name, Anschrift und Rechtsform des (ehemaligen) Arbeitgebers, mit dem der Pensionskassenvertrag abgeschlossen wurde;
 - 3. Stichtag, auf den sich die Information bezieht;
 - 4. Name, Geschlecht und Geburtsdatum des Anwartschaftsberechtigten;
@@ -48,9 +72,15 @@ language_status: "official"
 - 14. Prognose über die voraussichtliche Höhe der Versorgungsleistungen;
 - 15. Risikopotential und Struktur des Anlageportfolios einschließlich des Hinweises, dass sich die Aufteilung des Vermögens auf verschiedene Anlageklassen, abhängig von der aktuellen Entwicklung des Veranlagungsrisikos, der Beitragsstruktur und der Zahlungsverpflichtungen, ändern kann;
 - 16. durchschnittliche jährliche Wertentwicklung des VRG-Vermögens bezogen auf das Berichtsjahr, sofern verfügbar die letzten drei Jahre und die letzten fünf Jahre sowie ein geeignetes Risikomaß auf der Basis der Wertentwicklung in den letzten fünf Jahren, wobei im Falle einer VRG-Zusammenlegung die jeweiligen Werte der relevanten VRGen zu berücksichtigen sind;
+- 16a. das im Pensionskassenvertrag festgelegte Pensionsalter;
 - 17. für die Pensionskassenzusage relevante Parameter des Geschäftsplanes;
 - 18. Hinweis auf das Bestehen einer Mindestertragsgarantie gemäß § 2 Abs. 2 bis 4 PKG einschließlich des Hinweises, dass es trotz vorhandener Garantie zu Kürzungen der Deckungsrückstellung und somit der Pensionsleistung kommen kann.
 (2) Die Beiträge und Übertragungen gemäß Abs. 1 Z 7 und 8 sind einschließlich Verwaltungskosten und gegebenenfalls Versicherungssteuer anzugeben.
+(2a) Die Anwartschaftsberechtigten sind gemäß dem Schlussteil des § 19 Abs. 3 PKG
+- 1. über etwaige ausübbare Optionen,
+- 2. auf die Möglichkeit einer Anfrage, Informationen gemäß § 25a Abs. 3 PKG (Grundsätze der Veranlagungspolitik) und § 30a Abs. 2 PKG (Jahresabschluss und Lagebericht der Pensionskasse sowie der Rechenschaftsbericht für die jeweilige Veranlagungs- und Risikogemeinschaft) zu erhalten, sowie
+- 3. falls anwendbar, auf die Informationen gemäß § 19b PKG (Information vor einem Wechsel)
+hinzuweisen.
 (3) Durch die Prognose gemäß Abs. 1 Z 14 ist dem Anwartschaftsberechtigten auf Basis der bisher erworbenen Anwartschaft unter Annahme des Gleichbleibens der zuletzt geleisteten Beiträge des Arbeitgebers und des Anwartschaftsberechtigten ein möglichst realistisches Bild der zu erwartenden Pensionsleistung zum kalkulatorischen Pensionsalter entsprechend der Pensionskassenzusage zu geben. Dabei sind die relevanten Parameter der jeweiligen VRG, Sub-VG oder Sicherheits-VRG zu berücksichtigen. Ist der Pensionskasse im Zeitpunkt der Erstellung der Prognose eine wesentliche (zukünftige) Änderung der Beiträge des Arbeitgebers und des Anwartschaftsberechtigten bekannt, kann sie die geänderten Beiträge zur Herstellung der Prognose heranziehen, wobei die Gründe für die geänderte Annahme darzulegen sind. Der Berechnung sind
 - 1. der jeweilige Rechnungszins für die Entwicklung der Deckungsrückstellung sowie
 - 2. eine Ertragsentwicklung
@@ -61,13 +91,14 @@ zu Grunde zu legen. Die Pensionskasse kann darüber hinaus eine Prognoserechnung
 (4) Die Angaben gemäß Abs. 1 Z 15 bis 18 können entfallen, wenn es sich bei der Pensionskassenzusage um eine Leistungszusage mit unbeschränkter Nachschusspflicht des Arbeitgebers handelt. Abweichend zu Abs. 3 ist im Falle einer leistungsorientierten Zusage mit unbeschränkter Nachschusspflicht des Arbeitgebers eine Prognose der zu erwartenden Höhe der Pensionsleistung zu geben.
 (5) Bei beitragsorientierten Zusagen ist darauf hinzuweisen, dass der Anwartschaftsberechtigte das Veranlagungsrisiko trägt. Des Weiteren ist ausdrücklich auf die Möglichkeit des Eintretens von Verlusten beim veranlagten Vermögen hinzuweisen. Bei der Veranlagung von eigenen Beträgen des Anwartschaftsberechtigten haben diese Hinweise jedenfalls zu erfolgen.
 (6) Bei vergangenheitsbezogenen Darstellungen ist auch darauf hinzuweisen, dass bei der Wertentwicklung der Veranlagung nicht von gleichbleibenden Wertsteigerungen ausgegangen werden kann, da sie aufgrund der Veranlagung am Kapitalmarkt in aller Regel Schwankungen unterworfen ist. Ebenso ist darauf hinzuweisen, dass sich die Angaben über die Wertentwicklung der Veranlagung auf vergangene Werte beziehen und die Wertentwicklung in der Vergangenheit keine verlässlichen Rückschlüsse auf die zukünftige Wertentwicklung der Veranlagung zulässt.
+(7) Die Information gemäß Abs. 1 bis 6 hat die Bezeichnung „Leistungs-/Renteninformation“ zu enthalten. Wesentliche Änderungen gegenüber der Information des Vorjahres sind deutlich hervorzuheben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40185215","since":"2016-12-31","amended_by":"BGBl. II Nr. 196/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40210158","since":"2019-01-01","amended_by":"BGBl. II Nr. 337/2018"} -->
 
 **Jährliche Kontonachricht an die Leistungsberechtigten**
-§ 3. (1) Pensionskassen haben gemäß § 19 Abs. 4 PKG die Leistungsberechtigten jährlich zum Bilanzstichtag schriftlich unbeschadet anderer Offenlegungspflichten zu informieren. Diese Information hat insbesondere Folgendes zu enthalten:
-- 1. Name, Anschrift des Sitzes, Rechtsform, Telefon- und Telefaxnummer, Internet- und E-Mail-Adresse der Pensionskasse sowie einer etwaigen Niederlassung, von der aus der Vertrag verwaltet wird;
+§ 3. (1) Pensionskassen haben gemäß § 19 Abs. 4 PKG die Leistungsberechtigten jährlich zum Bilanzstichtag unbeschadet anderer Offenlegungspflichten zu informieren. Diese Information hat insbesondere Folgendes zu enthalten:
+- 1. Firma und Ort der Hauptverwaltung, Rechtsform, Telefon- und Telefaxnummer, Internet- und E-Mail-Adresse der Pensionskasse sowie einer etwaigen Niederlassung, von der aus der Vertrag verwaltet wird;
 - 2. Name, Anschrift und Rechtsform des (ehemaligen) Arbeitgebers, mit dem der Pensionskassenvertrag abgeschlossen wurde;
 - 3. Stichtag, auf den sich die Information bezieht;
 - 4. Name, Geschlecht, Sozialversicherungsnummer und Geburtsdatum des Leistungsberechtigten;
@@ -91,13 +122,21 @@ zu Grunde zu legen. Die Pensionskasse kann darüber hinaus eine Prognoserechnung
 (2) Die Angaben gemäß Abs. 1 Z 15 bis 18 können entfallen, wenn es sich bei der Pensionskassenzusage um eine Leistungszusage mit unbeschränkter Nachschusspflicht des Arbeitgebers handelt.
 (3) Bei beitragsorientierten Zusagen ist darauf hinzuweisen, dass der Leistungsberechtigte das Veranlagungsrisiko trägt. Des Weiteren ist ausdrücklich auf die Möglichkeit des Eintretens von Verlusten beim veranlagten Vermögen hinzuweisen. Bei der Veranlagung von eigenen Beträgen des Leistungsberechtigten haben diese Hinweise jedenfalls zu erfolgen.
 (4) Bei vergangenheitsbezogenen Darstellungen ist auch darauf hinzuweisen, dass bei der Wertentwicklung der Veranlagung nicht von gleichbleibenden Wertsteigerungen ausgegangen werden kann, da sie aufgrund der Veranlagung am Kapitalmarkt in aller Regel Schwankungen unterworfen ist. Ebenso ist darauf hinzuweisen, dass sich die Angaben über die Wertentwicklung der Veranlagung auf vergangene Werte beziehen und die Wertentwicklung in der Vergangenheit keine verlässlichen Rückschlüsse auf die zukünftige Wertentwicklung der Veranlagung zulässt.
+(5) In der Information gemäß Abs. 1 bis 4 sind wesentliche Änderungen gegenüber der Information des Vorjahres deutlich hervorzuheben.
+(6) Die Leistungsberechtigten sind gemäß § 19 Abs. 4 PKG über jede Änderung der Pensionsleistungen zu informieren. In der Information sind die Gründe für die Änderung der Pensionsleistung anzugeben.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40210163","since":"2019-01-01","amended_by":"BGBl. II Nr. 337/2018"} -->
+
+**Information bei Erreichen des im Pensionskassenvertrag festgelegten Pensionsalters**
+§ 3a. Die Pensionskasse hat den Anwartschaftsberechtigten bei Erreichen des im Pensionskassenvertrag festgelegten Pensionsalters oder auf Anfrage über die Auszahlungsoptionen gemäß PKG und BPG zu informieren.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40144411","since":"2013-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40210159","since":"2019-01-01","amended_by":"BGBl. II Nr. 337/2018"} -->
 
 **Information bei Eintritt des Leistungsfalles**
 § 4. Die Information an die Leistungsberechtigten bei Eintritt des Leistungsfalles hat insbesondere Folgendes zu enthalten:
-- 1. Unbeschadet anderer Offenlegungspflichten Firma, Anschrift, Sitz, Telefon- und Telefaxnummer sowie Internet- und E-Mail-Adresse der Pensionskasse sowie einer etwaigen Niederlassung;
+- 1. Firma und Ort der Hauptverwaltung, Rechtsform, Telefon- und Telefaxnummer, Internet- und E-Mail-Adresse der Pensionskasse sowie einer etwaigen Niederlassung, von der aus der Vertrag verwaltet wird;
 - 2. Name, Anschrift und Rechtsform des (ehemaligen) Arbeitgebers mit dem der Pensionskassenvertrag abgeschlossen wurde;
 - 3. Stichtag, auf den sich die Information bezieht;
 - 4. Name, Geschlecht, Sozialversicherungsnummer und Geburtsdatum des Leistungsberechtigten;
@@ -115,7 +154,8 @@ zu Grunde zu legen. Die Pensionskasse kann darüber hinaus eine Prognoserechnung
 - 13. gegebenenfalls im nächsten Geschäftsjahr auszuzahlender Zuschuss zur Pension gemäß § 16a Abs. 4b Z 3 PKG;
 - 14. Grundlagen zur geltenden Steuerregelung der Pension, einschließlich der Grundlagen zur gemeinsamen Versteuerung gemäß § 47 Abs. 4 EStG 1988;
 - 15. Zeitpunkt des Beginns der Pensionszahlung;
-- 16. Pensionszahlungsmodalitäten, insbesondere Anzahl der Zahlungen pro Jahr, Auszahlungstermine, Auszahlungsweise sowie Zeitpunkt und Höhe von Sonderzahlungen.
+- 16. Pensionszahlungsmodalitäten, insbesondere Anzahl der Zahlungen pro Jahr, Auszahlungstermine, Auszahlungsweise sowie Zeitpunkt und Höhe von Sonderzahlungen;
+- 17. Auszahlungsoptionen gemäß PKG und BPG.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40185216","since":"2016-12-31","amended_by":"BGBl. II Nr. 196/2016"} -->
@@ -239,10 +279,28 @@ zu Grunde zu legen. Die Pensionskasse kann darüber hinaus eine Prognoserechnung
 zu Grunde zu legen. Die Pensionskasse kann darüber hinaus eine Prognoserechnung mit einer Ertragsentwicklung basierend auf einem Zinsszenario in Höhe einer von der Pensionskasse angenommenen Ertragserwartung, höchstens jedoch mit dem jeweiligen rechnungsmäßigen Überschuss erstellen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40144418","since":"2013-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40210160","since":"2019-01-01","amended_by":"BGBl. II Nr. 337/2018"} -->
 
 **Gliederung**
-§ 11. Die Informationen gemäß den §§ 5 bis 10 sind in der in § 5 Abs. 1, § 6 Abs. 1, § 7 Abs. 1, § 8 Abs. 1, § 9 Abs. 1 und § 10 Abs.1 vorgesehenen Reihenfolge zu gliedern.
+§ 11. (1) Die Informationen gemäß § 1a und §§ 4 bis 10 sind in der in § 1a, § 4, § 5 Abs. 1, § 6 Abs. 1, § 7 Abs. 1, § 8 Abs. 1, § 9 Abs. 1 und § 10 Abs. 1 vorgesehenen Reihenfolge zu gliedern.
+(2) Die Informationen gemäß § 2 sind in Kategorien in folgender Reihenfolge zu gliedern:
+- 1. Angaben zur Pensionskasse, zum Arbeitgeber und zum Begünstigten (umfasst Informationen gemäß § 2 Abs. 1 Z 1 bis 6);
+- 2. Beitrags- und Kapitalwerte sowie erworbene Ansprüche der Begünstigten (umfasst Informationen gemäß § 2 Abs. 1 Z 7 bis 13);
+- 3. Voraussichtliche Höhe der Versorgungsleistungen (umfasst Informationen gemäß § 2 Abs. 1 Z 14);
+- 4. Performancewerte, Veranlagungsstrategie und Risiken des Begünstigten (umfasst Informationen gemäß § 2 Abs. 1 Z 15 und 16);
+- 5. Relevante Parameter und Vertragsinhalte (umfasst Informationen gemäß § 2 Abs. 1 Z 16a bis 18).
+(3) Die Informationen gemäß § 3 sind in Kategorien in folgender Reihenfolge zu gliedern:
+- 1. Angaben zur Pensionskasse, zum Arbeitgeber und zum Begünstigten (umfasst Informationen gemäß § 3 Abs. 1 Z 1 bis 7);
+- 2. Pensionsleistungen (umfasst Informationen gemäß § 3 Abs. 1 Z 8 bis 11 und 14);
+- 3. Beitrags- und Kapitalwerte (umfasst Informationen gemäß § 3 Abs. 1 Z 12 bis 13);
+- 4. Performancewerte, Veranlagungsstrategie und Risiken des Begünstigten (umfasst Informationen gemäß § 3 Abs. 1 Z 15 bis 16);
+- 5. Relevante Parameter und Vertragsinhalte (umfasst Informationen gemäß § 3 Abs. 1 Z 17 bis 18).
+
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40210164","since":"2019-01-01","amended_by":"BGBl. II Nr. 337/2018"} -->
+
+**Einrichtungen gemäß § 5 Z 4 PKG**
+§ 11a. Einrichtungen gemäß § 5 Z 4 PKG haben die Bestimmungen dieser Verordnung sinngemäß einzuhalten.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40210161","since":"2018-12-18","amended_by":"BGBl. II Nr. 337/2018"} -->
