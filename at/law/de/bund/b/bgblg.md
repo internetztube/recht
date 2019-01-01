@@ -78,11 +78,11 @@ nur für einen beschränkten Kreis von Personen von Interesse und würde die Kun
 kundgemacht werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40139428","since":"2012-06-06","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40211668","since":"2019-01-01","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 **Rechtsinformationssystem des Bundes**
-§ 6. Das Rechtsinformationssystem des Bundes ist eine vom Bundeskanzler betriebene elektronische Datenbank. Es dient
-- 1. der Kundmachung der im Bundesgesetzblatt zu verlautbarenden Rechtsvorschriften (§ 7),
+§ 6. Das Rechtsinformationssystem des Bundes ist eine vom Bundesminister für Digitalisierung und Wirtschaftsstandort bereitgestellte elektronische Datenbank. Es dient
+- 1. der Kundmachung der im Bundesgesetzblatt zu verlautbarenden Rechtsvorschriften (§ 7) durch den Bundeskanzler,
 - 2. einer allfälligen Kundmachung von in einem Landesgesetzblatt zu verlautbarenden Rechtsvorschriften sowie
 - 3. der Information über das Recht der Republik Österreich (§ 13).
 
