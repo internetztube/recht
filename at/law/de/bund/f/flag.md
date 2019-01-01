@@ -168,13 +168,6 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (7) Die Abs. 4 bis 6 gelten sinngemäß für Vollwaisen, die gemäß § 6 Anspruch auf Familienbeihilfe haben.
 (8) Für jedes Kind, das in einem Kalenderjahr das 6. Lebensjahr bereits vollendet hat oder vollendet und das 16. Lebensjahr noch nicht vollendet hat, erhöht sich die Familienbeihilfe für den September dieses Kalenderjahres um 100 €.
 
-## § 8a
-<!-- {"label":"§ 8a","id":"NOR40209074","since":"2018-12-05"} -->
-
-§ 8a. (1) Die Beträge an Familienbeihilfe (§ 8) für Kinder, die sich ständig in einem anderen Mit-gliedstaat der EU oder Hoheitsgebiet einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz aufhalten, sind auf Basis der vom Statistischen Amt der Europäischen Union veröffentlichten vergleichenden Preisniveaus für jeden einzelnen Mitgliedstaat der EU, jede Vertragspartei des Europäischen Wirtschaftsraumes und die Schweiz im Verhältnis zu Österreich zu bestimmen.
-(2) Die Beträge an Familienbeihilfe nach Abs. 1 gelten erstmals ab 1. Jänner 2019 auf Basis der zum Stichtag 1. Juni 2018 zuletzt veröffentlichten Werte nach Abs. 1. Die Beträge sind in der Folge jedes zweite Jahr auf Basis der zum Stichtag 1. Juni des Vorjahres zuletzt veröffentlichten Werte anzupassen.
-(3) Die Bundesministerin für Frauen, Familien und Jugend oder der Bundesminister für Frauen, Familien und Jugend hat gemeinsam mit der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen die Berechnungsgrundlagen und die Beträge nach Abs. 1 und 2 sowie die Beträge nach § 33 Abs. 3 Z 2 EStG 1988 mit Verordnung kundzumachen.
-
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40124755","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
