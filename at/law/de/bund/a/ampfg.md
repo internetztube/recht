@@ -306,15 +306,3 @@ für 2014: 115 €, vgl. BGBl. II Nr. 429/2013)
 (2) Die Hälfte der Einnahmen aus den Pauschalabgeltungen ist der Arbeitsmarktrücklage gemäß § 50 AMSG zuzuführen und für Beihilfen an Unternehmen zur Förderung der Beschäftigung älterer Personen zu verwenden.
 (3) Die Pauschalabgeltung ist in den Monaten März, Juni, September und Oktober als Vorauszahlung jeweils in Höhe eines Viertels des Gesamtbetrages des Vorjahres zu leisten. Die Differenz zwischen der Vorauszahlung und der Abrechnung auf der Grundlage der tatsächlichen abgabepflichtigen Beendigungen ist mit der jeweils nächstfolgenden Vorauszahlung gegen zu rechnen.
 (Anm.: Abs. 4 bis 8 aufgehobhen durch Art. 26 Z 1, BGBl. I Nr. 30/2018)
-
-## § 18
-<!-- {"label":"§ 18","id":"NOR40161701","since":"2014-05-01"} -->
-
-**Evaluierung**
-§ 18. Das Arbeitsmarktservice Österreich hat die Auswirkungen und die Entwicklung der Beihilfen und Maßnahmen für Personen, die das 50. Lebensjahr vollendet haben und länger als 180 Tage beim Arbeitsmarktservice vorgemerkt sind, im Jahr 2016 zu evaluieren und dem Bundesminister für Arbeit, Soziales und Konsumentenschutz über die Ergebnisse zu berichten.
-
-## § 19
-<!-- {"label":"§ 19","id":"NOR40162456","since":"2014-07-01"} -->
-
-**Ausgleich von Forderungen mit dem Hauptverband der österreichischen Sozialversicherungsträger**
-§ 19. Die aus einer Überzahlung des Bundes für Versicherungsbeitragsleistungen für Pensionsvorschussbezieher resultierende Forderung des Bundes an den Hauptverband der österreichischen Sozialversicherungsträger in Höhe von 8 845 783,40 € und die aus der nicht erfolgten Abgeltung von Leistungen der Krankenversicherungsträger für Übergangsgeldbezieher resultierende Forderung des Hauptverbandes der österreichischen Sozialversicherungsträger an den Bund in Höhe von 3 236 345,90 € werden durch eine Zahlung des Hauptverbandes der österreichischen Sozialversicherungsträger an den Bund in Höhe von 5 609 437,50 € ausgeglichen. Damit gelten alle wechselseitigen Forderungen aus dem Vollzug des AlVG für die Jahre 2002 bis 2004 als bereinigt, ungeachtet dessen, ob diese schon geltend gemacht wurden oder nicht. Der Ausgleich erfolgt durch Gegenrechnung im Zuge der Anweisung der Einhebungsvergütung gemäß der Einhebungsverordnung, BGBl. II Nr. 17/1998, in der Fassung der Verordnung BGBl. II Nr. 66/1998, am 1. Oktober 2014.
