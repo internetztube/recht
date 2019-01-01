@@ -13,18 +13,18 @@ language_status: "official"
 # Bildung des Standesamtsverbandes Bezirk Neusiedl am See und Führung als zusammengeschlossenen Standesamts- und Staatsbürgerschaftsverband
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40019729","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2017"} -->
+<!-- {"label":"§ 1","id":"LBG40020369","since":"2019-01-01","amended_by":"LGBl. Nr. 65/2018"} -->
 
 **§ 1**
 (1) Die Gemeinden
 Andau,
-Apetlon
+Apetlon,
 Bruckneudorf,
 Edelstal,
 Frauenkirchen,
 Gattendorf,
 Illmitz,
-Jois
+Jois,
 Mönchhof,
 Neudorf,
 Neusiedl am See,
@@ -33,15 +33,17 @@ Pamhagen,
 Podersdorf am See,
 Potzneusiedl,
 Wallern im Burgenland,
-Weiden am See und
+Weiden am See,
+Winden am See und
 Zurndorf
 werden zur besseren Führung der Verwaltungsgeschäfte bei der Besorgung der den Standesämtern obliegenden Aufgaben zu einem Gemeindeverband (Standesamtsverband) vereinigt.
 (2) Der Standesamtsverband nach Abs. 1 und der kraft gesetzlicher Anordnung des § 47 Abs. 1 des Staatsbürgerschaftsgesetzes 1985, BGBl. Nr. 311/1985, in der Fassung des Gesetzes BGBl. I Nr. 104/2014, gebildete Staatsbürgerschaftsverband werden als zusammengeschlossener Standesamts- und Staatsbürgerschaftsverband (§ 5 Abs. 5 des Personenstandsgesetzes 2013) geführt.
 (3) Der Standesamts- und Staatsbürgerschaftsverband führt die Bezeichnung „Standesamts- und Staatsbürgerschaftsverband Bezirk Neusiedl am See“ und hat seinen Sitz in Neusiedl am See.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40019730","since":"2018-01-01","amended_by":"LGBl. Nr. 74/2017"} -->
+<!-- {"label":"§ 2","id":"LBG40020370","since":"2019-01-01","amended_by":"LGBl. Nr. 65/2018"} -->
 
 **§ 2**
 (1) Diese Verordnung tritt am 1. Jänner 2017 in Kraft.
 (2) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 74/2017 tritt mit 1. Jänner 2018 in Kraft.
+(3) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 65/2018 tritt mit 1. Jänner 2019 in Kraft.
