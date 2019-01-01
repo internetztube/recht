@@ -79,24 +79,24 @@ language_status: "official"
 (4) Bei Wegfall der Voraussetzungen für die Ausnahme von der Besteuerung gemäß Abs. 3 tritt Steuerpflicht ein; hievon hat der Versicherungsnehmer den Versicherer unverzüglich in Kenntnis zu setzen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40143656","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40205270","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Steuerberechnung**
 § 5. (1) Die Steuer wird für jede einzelne Versicherung berechnet. Die Bemessungsgrundlage ist
 - 1. regelmäßig das Versicherungsentgelt;
-- 2. bei der Hagelversicherung und bei der im Betrieb der Landwirtschaft oder Gärtnerei genommenen Versicherung von Glasdeckungen über Bodenerzeugnisse gegen Hagelschaden für jedes Versicherungsjahr die Versicherungssumme;
+- 2. bei Pflanzenversicherungen gegen Elementarschäden (Hagel, Frost und andere ungünstige Witterungsverhältnisse) in der Land- und Forstwirtschaft, einschließlich der Einrichtungen, die dem Schutz dieser Kulturen dienen, und bei Versicherungen von landwirtschaftlichen Nutztieren gegen Krankheiten, Seuchen und Unfälle für jedes Versicherungsjahr die Versicherungssumme;
 - 3. bei Versicherungsverträgen, die gemäß § 59 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung abgeschlossen werden, neben dem Versicherungsentgelt
   - a) der Hubraum bei Krafträdern,
   - b) die Leistung des Verbrennungsmotors (in Kilowatt) bei allen übrigen Kraftfahrzeugen.
 (2) Bei Versicherungen, für die die Steuer vom Versicherungsentgelt und nach dem gleichen Steuersatz zu berechnen ist, darf der Versicherer die Steuer vom Gesamtbetrag der an ihn gezahlten Versicherungsentgelte berechnen, wenn er die Steuer in das Versicherungsentgelt eingerechnet hat. Hat der Versicherer die Steuer in das Versicherungsentgelt nicht eingerechnet, aber in den Geschäftsbüchern das Versicherungsentgelt und die Steuer in einer Summe gebucht, so darf er die Steuer von dem Gesamtbetrag dieser Summen berechnen.
-(3) Für die Hagelversicherung und für die im Betrieb der Landwirtschaft oder Gärtnerei genommene Versicherung von Glasdeckungen über Bodenerzeugnissen gegen Hagelschaden darf das Finanzamt dem Versicherer gestatten, die Steuer von der Gesamtversicherungssumme aller von ihm übernommenen Versicherungen zu berechnen.
+(3) Für Pflanzenversicherungen gegen Elementarschäden (Hagel, Frost und andere ungünstige Witterungsverhältnisse) in der Land- und Forstwirtschaft, einschließlich der Einrichtungen, die dem Schutz dieser Kulturen dienen, und für Versicherungen von landwirtschaftlichen Nutztieren gegen Krankheiten, Seuchen und Unfälle darf das Finanzamt dem Versicherer gestatten, die Steuer von der Gesamtversicherungssumme aller von ihm übernommenen Versicherungen zu berechnen.
 (4) In Fällen, in denen die Feststellung der Unterlagen für die Steuerfestsetzung unverhältnismäßig schwierig sein würde, kann die Berechnung und Entrichtung der Steuer im Pauschverfahren zugelassen werden.
 (5) Für die Steuerberechnung gemäß Abs. 1 Z 3 sind die in der Zulassungsbescheinigung eingetragenen Werte maßgebend. Bei unterschiedlichen Angaben über die Leistung des Verbrennungsmotors ist die kleinere Zahl maßgebend. Ist die Leistung des Verbrennungsmotors nicht in Kilowatt angegeben, hat die Umrechnung gemäß § 64 des Maß- und Eichgesetzes 1950, BGBl. Nr. 152, in der Fassung des Bundesgesetzes BGBl. Nr. 174/1973, zu erfolgen. Bruchteile von Kilowatt sind auf volle Kilowatt aufzurunden. Fehlt eine entsprechende Eintragung, ist bei Krafträdern ein Hubraum von 350 Kubikzentimeter, bei allen übrigen Kraftfahrzeugen eine Leistung des Verbrennungsmotors von 50 Kilowatt anzusetzen.
 (6) Werte in fremder Währung sind zur Berechnung der Steuer nach den für die Umsatzsteuer geltenden Vorschriften umzurechnen.
 (7) (Anm.: aufgehoben durch BGBl. I Nr. 59/2001)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40206265","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40206266","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
 
 **Steuersatz**
 § 6. (1) Die Steuer beträgt:
