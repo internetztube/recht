@@ -58,11 +58,11 @@ language_status: "official"
 (4) Wünschen des Rechtspraktikanten zu der vom Präsidenten des Oberlandesgerichtes und vom Vorsteher des Gerichtes zu treffenden Auswahl soll nach Maßgabe der Erfordernisse der Ausbildung und der dienstlichen Interessen tunlichst entsprochen werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40180939","since":"2017-01-01","amended_by":"BGBl. I Nr. 39/2016"} -->
+<!-- {"label":"§ 6","id":"NOR40211890","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Gestaltung der Ausbildung**
 § 6. (1) Die Ausbildung ist so zu gestalten, daß der Rechtspraktikant durch Mithilfe an der Bearbeitung der bei Gericht vorkommenden Angelegenheiten der Rechtspflege einen möglichst umfassenden Einblick in die richterliche Tätigkeit sowie in die Aufgaben der Geschäftsstelle erhält und die sonstigen gerichtlichen Einrichtungen kennenlernt. Er ist soviel wie möglich zur Ausarbeitung von Entscheidungsentwürfen und zu anderer konzeptiver Vorarbeit heranzuziehen. Er ist – soweit dies mit dem Zweck der Ausbildung vereinbar ist – auch als Schriftführer einzusetzen. Die Verwendung als Schriftführer hat grundsätzlich nicht im bloßen Schreiben nach Ansage zu bestehen.
-(2) Ab dem sechsten Ausbildungsmonat der Gerichtspraxis ist § 10 Abs. 1 RStDG sinngemäß anzuwenden.
+(2) Rechtspraktikantinnen und Rechtspraktikanten können unter sinngemäßer Anwendung des § 10 Abs. 1 RStDG zur Durchführung von Vernehmungen herangezogen werden.
 (3) Rechtspraktikantinnen und Rechtspraktikanten können nach einer fünfmonatigen Ausbildung bei einem Bezirks- und Landesgericht (bzw. bei einer Staatsanwaltschaft) unter sinngemäßer Anwendung dieses Bundesgesetzes auch
 - 1. bei einem Oberlandesgericht,
 - 2. bei einer Oberstaatsanwaltschaft,
@@ -204,11 +204,11 @@ ausgebildet werden.
 § 25. Personen, die an einer ausländischen Hochschule ein rechtswissenschaftliches Studium erfolgreich abgeschlossen haben und der deutschen Sprache so weit mächtig sind, daß sie dem Gang einer Gerichtsverhandlung zu folgen vermögen, können nach Maßgabe der budgetären, personellen und räumlichen Möglichkeiten zur Gerichtspraxis zugelassen werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40152222","since":"2013-09-01","amended_by":"BGBl. I Nr. 119/2013"} -->
+<!-- {"label":"§ 26","id":"NOR40211891","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Amtsbestätigung**
 § 26. (1) Die Rechtspraktikantin oder der Rechtspraktikant hat Anspruch auf eine Amtsbestätigung über die Gerichtspraxis. Die Amtsbestätigung ist nur auf Antrag auszustellen.
-(2) In der Amtsbestätigung ist der wesentliche Inhalt des Ausbildungsausweises und der jeweiligen Beurteilungen hinsichtlich der absolvierten Ausbildungsstationen (§ 8) darzustellen.
+(2) In der Amtsbestätigung ist der wesentliche Inhalt des Ausbildungsausweises hinsichtlich der absolvierten Ausbildungsstationen (§ 8) darzustellen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40180941","since":"2017-01-01","amended_by":"BGBl. I Nr. 39/2016"} -->
