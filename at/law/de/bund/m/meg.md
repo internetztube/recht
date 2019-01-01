@@ -383,11 +383,10 @@ weiterzugeben.
 § 14. Die eichpflichtigen Meßgeräte sind innerhalb bestimmter Fristen zur Nacheichung vorzulegen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40193365","since":"2017-06-20","amended_by":"BGBl. I Nr. 72/2017"} -->
+<!-- {"label":"§ 15","id":"NOR40193382","since":"2019-01-01","amended_by":"BGBl. I Nr. 72/2017"} -->
 
 § 15. Die Nacheichfrist beträgt:
-- 1. ein Jahr
-bei Meßgeräten zur Bestimmung des Wassergehaltes von Getreide,
+(Anm.: Z 1 aufgehoben durch Z 22, BGBl. I Nr. 72/2017)
 - 2. zwei Jahre
 bei allen Meßgeräten, soweit in den Z 1 und Z 3 bis 10 nicht ausdrücklich eine andere Frist festgesetzt ist,
 - 3. drei Jahre
