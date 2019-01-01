@@ -991,9 +991,13 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 11,95 €)
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40201627","since":"2019-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
 
-**Meldung von Änderungen.**
-§ 34. (1) Die Dienstgeber haben während des Bestandes der Pflichtversicherung jede für diese Versicherung bedeutsame Änderung, insbesondere jede Änderung im Beschäftigungsverhältnis, wie Änderung der Beitragsgrundlage, Unterbrechung und Wiedereintritt des Entgeltanspruches, Wechsel in das neue Abfertigungssystem nach § 47 des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, oder nach vergleichbaren österreichischen Rechtsvorschriften, innerhalb von sieben Tagen dem zuständigen Krankenversicherungsträger zu melden.
-(2) Erfolgt die Abrechnung der Beiträge nach dem Lohnsummenverfahren (§ 58 Abs. 4), so hat der Dienstgeber nach Ablauf eines jedes Beitragszeitraumes mittels elektronischer Datenfernübertragung (§ 41 Abs. 1 und 4) die Gesamtsumme der in diesem Zeitraum gebührenden und darüber hinaus gezahlten Entgelte zu melden (Beitragsnachweisung). Die Frist für die Vorlage der Beitragsnachweisung endet mit dem 15. des Folgemonats. Der beim zuständigen Krankenversicherungsträger oder beim Finanzamt der Betriebsstätte (§ 81 EStG 1988) einzubringende Lohnzettel (§ 84 EStG 1988) hat auch die Summe der allgemeinen Beitragsgrundlagen sowie der Sonderzahlungen und die Adresse der Arbeitsstätte am 31. Dezember bzw. am letzten Beschäftigungstag innerhalb eines Jahres zu enthalten. Die Übermittlung der Lohnzettel hat elektronisch bis Ende Februar des folgenden Kalenderjahres zu erfolgen. Ist dem Dienstgeber bzw. der auszahlenden Stelle die elektronische Übermittlung der Lohnzettel mangels technischer Voraussetzungen unzumutbar, so hat die Übermittlung der Lohnzettel auf dem amtlichen Vordruck bis Ende Jänner des folgenden Kalenderjahres zu erfolgen. Wird das Dienstverhältnis beendet, so hat die Übermittlung des Lohnzettels bis zum Ende des Folgemonats zu erfolgen.
+**Meldung von Änderungen und der monatlichen Beitragsgrundlagen**
+§ 34. (1) Die Dienstgeber haben während des Bestandes der Pflichtversicherung jede für diese Versicherung bedeutsame Änderung, die nicht von der Meldung nach Abs. 2 umfasst ist, innerhalb von sieben Tagen dem zuständigen Krankenversicherungsträger zu melden. Jedenfalls zu melden ist der Wechsel des Abfertigungssystems nach § 47 des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes (BMSVG), BGBl. I Nr. 100/2002, oder nach vergleichbaren österreichischen Rechtsvorschriften.
+(2) Die Meldung der monatlichen Beitragsgrundlagen hat nach Ablauf eines jeden Beitragszeitraumes mittels elektronischer Datenfernübertragung (§ 41 Abs. 1 und 4) zu erfolgen; die Frist für die Vorlage der monatlichen Beitragsgrundlagenmeldung endet mit dem 15. des Folgemonats. Wird ein Beschäftigungsverhältnis nach dem 15. des Eintrittsmonats aufgenommen, endet die Frist für die Meldung der monatlichen Beitragsgrundlage mit dem 15. des übernächsten Monats. Dies gilt auch bei Wiedereintritt des Entgeltanspruches nach dem 15. des Wiedereintrittsmonats. Davon abweichend kann für Versicherte nach § 4 Abs. 4 die Meldung der nach § 44 Abs. 8 ermittelten Beitragsgrundlage bis zum 15. des der Entgeltleistung folgenden Kalendermonats erfolgen.
+(3) Werden die monatlichen Beitragsgrundlagen nicht oder nicht vollständig übermittelt, so können bis zu ihrer (vollständigen) Übermittlung die Beitragsgrundlagen des Vormonats fortgeschrieben werden. Liegen solche nicht vor, so ist der Träger der Krankenversicherung berechtigt, die Beitragsgrundlagen unter Heranziehung von Daten anderer Versicherungsverhältnisse beim selben Dienstgeber oder, wenn diese nicht vorliegen, von Daten der Versicherungsverhältnisse bei gleichartigen oder ähnlichen Betrieben festzusetzen.
+(4) Berichtigungen der Beitragsgrundlagen können – wenn die Beiträge nicht durch den Träger der Krankenversicherung nach § 58 Abs. 4 dem Beitragsschuldner/der Beitragsschuldnerin vorgeschrieben werden – innerhalb von zwölf Monaten nach Ablauf des Zeitraumes, für den die Beitragsgrundlagenmeldung gilt, ohne nachteilige Rechtsfolgen vorgenommen werden.
+(5) Werden die Beiträge vom Träger der Krankenversicherung nach § 58 Abs. 4 dem Beitragsschuldner/der Beitragsschuldnerin vorgeschrieben, so ist die monatliche Beitragsgrundlagenmeldung erstmals für jenen Beitragszeitraum, in dem die Beschäftigung aufgenommen wurde, zu übermitteln. In der Folge ist eine monatliche Beitragsgrundlagenmeldung nur dann zu erstatten, wenn eine Änderung der Beitragsgrundlage (§§ 44 und 54) erfolgt. Abweichend von Abs. 2 endet die Frist für die Vorlage der monatlichen Beitragsgrundlagenmeldung mit dem Siebenten des Monats, der dem Monat der Anmeldung zur Pflichtversicherung oder der Änderung der Beitragsgrundlage folgt. Für Versicherte nach § 4 Abs. 4 kann die Meldung der nach § 44 Abs. 8 ermittelten Beitragsgrundlage bis zum Siebenten des der Entgeltleistung folgenden Kalendermonats erfolgen.
+(6) Die Dienstgeber haben die Adresse der Arbeitsstätte am 31. Dezember oder am letzten Beschäftigungstag des Jahres zu melden. Die Meldung hat mittels elektronischer Datenfernübertragung bis Ende Februar des folgenden Kalenderjahres zu erfolgen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40176636","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
@@ -1081,6 +1085,12 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 11,95 €)
 
 **Meldung in der Krankenversicherung der Rentner.**
 § 38. Die Träger der Pensionsversicherung haben alle für den Beginn und das Ende der Krankenversicherung des Rentners maßgebenden Umstände sowie jede für diese Versicherung bedeutsame Änderung dem zuständigen Träger der Krankenversicherung unverzüglich bekanntzugeben.
+
+## § 38a
+<!-- {"label":"§ 38a","id":"NOR40201625","since":"2019-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
+
+**Meldung zur Pflichtversicherung der LeistungsbezieherInnen**
+§ 38a. Für Personen, die auf Grund eines Leistungsbezuges der Pflichtversicherung nach diesem Bundesgesetz unterliegen, haben die meldepflichtigen Stellen alle für den Beginn und das Ende der jeweiligen Pflichtversicherung maßgebenden Umstände sowie jede für diese Pflichtversicherung bedeutsame Änderung dem jeweils zuständigen Träger der Kranken-, Unfall- oder Pensionsversicherung unverzüglich bekanntzugeben.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12093485","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -1397,7 +1407,7 @@ der allgemeinen Beitragsgrundlage.
 <!-- {"label":"§ 51d","id":"NOR40201624","since":"2019-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Zusatzbeitrag für Angehörige**
-§ 51d. (1) Für Angehörige (§ 123) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (Pension) zu leisten, für deren Ermittlung § 21 AlVG sinngemäß anzuwenden ist. Der Zusatzbetrag entfällt zur Gänze auf den (die) Versicherte(n).
+§ 51d. (1) Für Angehörige (§ 123) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (Pension) zu leisten. Der Zusatzbetrag entfällt zur Gänze auf den (die) Versicherte(n).
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, sofern nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden. Der (die) Versicherte schuldet jedoch den Zusatzbeitrag selbst und hat ihn auf seine (ihre) Gefahr und Kosten selbst einzuzahlen. Davon abweichend ist bei Pensionsbeziehern auf Antrag der Zusatzbeitrag von der jeweiligen Pension (Pensionssonderzahlung) einzubehalten und an den zuständigen Krankenversicherungsträger zu überweisen.
 (3) Kein Zusatzbeitrag nach Abs. 1 ist einzuheben
 - 1. für Personen nach § 123 Abs. 2 Z 2 bis 6 sowie Abs. 4 und 7b;
@@ -7997,7 +8007,7 @@ der Pensionsversicherung der Angestellten oder der knappschaftlichen Pensionsver
 <!-- {"label":"§ 471m","id":"NOR40201629","since":"2019-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
 
 **Beiträge für Personen, die dem Dienstleistungsscheckgesetz unterliegen**
-§ 471m. Bei Personen, die dem Dienstleistungsscheckgesetz unterliegen und bei denen das Entgelt den Betrag nach § 5 Abs. 2 überschreitet, sind die Beiträge auf Grund der vorgelegten Dienstleistungsschecks vom zuständigen Krankenversicherungsträger monatlich vorzuschreiben.
+§ 471m. Bei Personen, die dem Dienstleistungsscheckgesetz unterliegen und bei denen das Entgelt den Betrag nach § 5 Abs. 2 überschreitet, sind die Beiträge auf Grund der vorgelegten Dienstleistungsschecks vom zuständigen Krankenversicherungsträger vorzuschreiben.
 
 ## § 472
 <!-- {"label":"§ 472","id":"NOR40206232","since":"2018-07-01"} -->
