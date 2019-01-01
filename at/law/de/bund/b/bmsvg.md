@@ -66,7 +66,7 @@ die in einer BV-Kasse verwalteten Ansprüche eines Anwartschaftsberechtigten; di
 § 5. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40195826","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40190485","since":"2019-01-01","amended_by":"BGBl. I Nr. 30/2017"} -->
 
 **2. Abschnitt**
 **Beitragsrecht**
@@ -156,7 +156,7 @@ ist als Bemessungsgrundlage das für den Kalendermonat vor dem Beschäftigungsve
 § 13. Die Arbeitgeber sowie die Anwartschaftsberechtigten sind verpflichtet, den BV-Kassen über alle für das Vertragsverhältnis und für die Verwaltung der Anwartschaft sowie für die Prüfung von Auszahlungsansprüchen maßgebenden Umstände unverzüglich wahrheitsgemäß Auskunft zu erteilen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40114700","since":"2010-01-01","amended_by":"BGBl. I Nr. 135/2009"} -->
+<!-- {"label":"§ 14","id":"NOR40172688","since":"2019-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
 **4. Abschnitt**
 **Leistungsrecht**
@@ -176,6 +176,8 @@ ist als Bemessungsgrundlage das für den Kalendermonat vor dem Beschäftigungsve
 (5) Bei Beendigung des Arbeitsverhältnisses durch den Tod des Anwartschaftsberechtigten gebührt die Abfertigung unabhängig vom Vorliegen der Voraussetzungen nach Abs. 2 dem Ehegatten oder dem eingetragenen Partner sowie den Kindern (Wahl-, Pflege- und Stiefkinder) des Anwartschaftsberechtigten zu gleichen Teilen, sofern für diese Kinder zum Zeitpunkt des Todes des Anwartschaftsberechtigten Familienbeihilfe gemäß § 2 des Familienlastenausgleichsgesetzes (FLAG), BGBl. Nr. 376/1967 bezogen wird. Die anspruchsberechtigten Personen können nur die Auszahlung der Abfertigung verlangen. Diese haben den Auszahlungsanspruch innerhalb von drei Monaten ab dem Zeitpunkt des Todes des Anwartschaftsberechtigten gegenüber der BV-Kasse schriftlich geltend zu machen. Die Abfertigung ist binnen fünf Werktagen nach dem nächstfolgenden Monatsletzten nach Ablauf dieser Frist an die von der BV-Kasse festgestellten anspruchsberechtigten Personen mit schuldbefreiender Wirkung für die BV-Kasse auszuzahlen. Anspruchsberechtigte Personen, die ihren Anspruch innerhalb der Frist von drei Monaten gegenüber der BV-Kasse nicht geltend gemacht haben, können diesen Anspruch gegenüber dem Ehegatten oder dem eingetragenen Partner oder den Kindern im Sinne des 1. Satzes, an die eine Abfertigung im Sinne des 3. Satzes bereits ausgezahlt wurde, anteilig geltend machen. Melden sich keine anspruchsberechtigten Personen binnen der dreimonatigen Frist, fällt die Abfertigung in die Verlassenschaft gemäß § 531 des Allgemeinen Bürgerlichen Gesetzbuches, JGS. Nr. 946/1811.
 (6) Der Anwartschaftsberechtigte hat die von ihm beabsichtigte Verfügung über die Abfertigung der BV-Kasse schriftlich bekannt zu geben. Darin kann der Anwartschaftsberechtigte die BV-Kasse weiters beauftragen, auch die Verfügungen im Sinne des § 17 Abs. 1 über Abfertigungen aus anderen BV-Kassen zu veranlassen.
 (7) Die BV-Kasse ist verpflichtet, begründete Einwendungen eines Arbeitnehmers im Zusammenhang mit der Beitragsleistung oder dem Abfertigungsanspruch und Urgenzen hinsichtlich von Kontonachrichten zu prüfen und, sofern die Ursache dafür nicht im eigenen Bereich liegt, unverzüglich dem jeweils zuständigen Träger der Krankenversicherung zur Klärung zu übermitteln.
+(8) Hat der/die Anwartschaftsberechtigte insgesamt (bei einem oder mehreren Arbeitgeber/innen) weniger als 36 Beitragsmonate erworben und wurden für diesen/diese seit mindestens zehn Jahren, gerechnet vom Zeitpunkt der letzten Einzahlung eines Beitrages nach diesem Bundesgesetz oder gleichartigen österreichischen Rechtsvorschriften, keine solchen Beiträge geleistet (Zehn-Jahres-Frist) und übersteigen die Anwartschaften zum Zeitpunkt des Ablaufs der Zehn-Jahres-Frist 2,5 vH. der 30-fachen Höchstbeitragsgrundlage gemäß § 108 Abs. 3 ASVG nicht, sind die daraus entstandenen Anwartschaften den Veranlagungserträgen in der jeweiligen BV-Kasse zum letzten Tag des auf den Ablauf der Zehn-Jahres-Frist sechstfolgenden Monats zuzuweisen, falls der/die Anwartschaftsberechtigte nicht vorher eine Auszahlung der Abfertigung als Kapitalbetrag verlangt hat.
+(9) Die Zuweisung der Anwartschaften nach Maßgabe des Abs. 8 setzt voraus, dass der/die Anwartschaftsberechtigte durch die BV-Kasse, bei der die letzte Einzahlung geleistet wurde, nach Ablauf der in § 14 Abs. 4 Z 3 genannten Frist und neuerlich nach Ablauf der in Abs. 8 genannten Zehn-Jahres-Frist in dokumentierbarer Form zur Auszahlung der daraus entstandenen Abfertigungsanwartschaft aufgefordert und zugleich über die in Abs. 8 genannte Rechtsfolge (Zuweisung der betroffenen Anwartschaften nach Ablauf des der 10-Jahres-Frist sechstfolgenden Monats) informiert wurde.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40094096","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
@@ -184,10 +186,10 @@ ist als Bemessungsgrundlage das für den Kalendermonat vor dem Beschäftigungsve
 § 15. Die Höhe der Abfertigung ergibt sich aus der Abfertigungsanwartschaft zum Ende jenes Monats, zu dem ein Anspruch gemäß § 16 fällig geworden ist, einschließlich einer allfälligen Garantieleistung gemäß § 24 bei Verfügung gemäß § 17 Abs. 1 Z 1, 3 und 4, Abs. 2a oder Abs. 3.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40094097","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 16","id":"NOR40172689","since":"2019-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
 **Fälligkeit der Abfertigung**
-§ 16. (1) Die Abfertigung ist am Ende des zweitfolgenden Kalendermonates nach der Geltendmachung des Anspruchs gemäß § 14 Abs. 6 fällig und binnen fünf Werktagen entsprechend der Verfügung des Arbeitnehmers nach § 17 Abs. 1 Z 1, 3 oder 4 zu leisten, wobei die Frist für die Fälligkeit frühestens mit dem Ende des Tages der Beendigung des Arbeitsverhältnisses oder der sich aus § 14 Abs. 4 oder § 17 Abs. 2a erster Satz ergebenden Zeitpunkte zu laufen beginnt. Nach Verfügungen gemäß § 17 Abs. 1 Z 1, 3 und 4 oder Auszahlungen nach § 17 Abs. 3 hervorkommende, noch zu dieser Abfertigungsanwartschaft gehörige Beträge sind als Nachtragszahlung unverzüglich fällig.
+§ 16. (1) Die Abfertigung ist am Ende des zweitfolgenden Kalendermonats nach der Geltendmachung des Anspruchs gemäß § 14 Abs. 6 fällig und binnen fünf Werktagen entsprechend der Verfügung des Arbeitnehmers/der Arbeitnehmerin nach § 17 Abs. 1 Z 1, 3 oder 4 zu leisten, wobei die Frist für die Fälligkeit frühestens mit dem Ende des Tages der Beendigung des Arbeitsverhältnisses oder dem sich aus § 14 Abs. 4 oder § 17 Abs. 2a erster Satz ergebenden Zeitpunkt zu laufen beginnt. Nach Verfügungen gemäß § 17 Abs. 1 Z 1, 3 oder 4 oder Auszahlungen nach § 17 Abs. 3 hervorkommende, noch zu dieser Abfertigungsanwartschaft gehörige Beträge sind als Nachtragszahlung unverzüglich fällig. Änderungen der monatlichen Bemessungsgrundlage innerhalb von zwölf Monaten nach Beendigung des Arbeitsverhältnisses begründen bei einer Verfügung gemäß § 17 Abs. 1 Z 1, 3 oder 4 oder nach Auszahlungen nach § 17 Abs. 3 eine Rückzahlungsverpflichtung des/der Anwartschaftsberechtigten, sofern § 69 ASVG nicht zur Anwendung kommt. Rückzahlungen des/der Anwartschaftsberechtigten, die gemäß § 69 ASVG nicht mehr an den/die Arbeitgeber/in zurückzuzahlen sind, sind den Veranlagungserträgen nach § 14 Abs. 8 zuzuweisen.
 (2) Der Anwartschaftsberechtigte kann die BV-Kasse einmalig anweisen, die Durchführung von Verfügungen nach § 17 Abs. 1 Z 1, 3 oder 4 oder Abs. 2a ein bis sechs ganze Monate nach Fälligkeit vorzunehmen. An eine solche Anweisung ist die BV-Kasse nur dann gebunden, wenn sie spätestens 14 Tage vor Fälligkeit gemäß Abs. 1 bei ihr einlangt. Im Aufschubzeitraum ist die Abfertigung im Rahmen der Veranlagungsgemeinschaft weiter zu veranlagen. Mit dem Ende des letzten vollen Monats des Aufschubzeitraumes ist eine ergänzende Ergebniszuweisung vorzunehmen.
 
 ## § 17
@@ -276,7 +278,7 @@ Bei Übertragung einer Abfertigungsanwartschaft gemäß § 12 Abs. 3 erhöht sic
 (2) Die BV-Kasse kann eine über das Mindestausmaß gemäß Abs. 1 hinausgehende Zinsgarantie gewähren. Dieser Garantiezinssatz muss für alle Anwartschaftsberechtigten gleich sein und darf nur für ein folgendes Geschäftsjahr geändert werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40094108","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 25","id":"NOR40195789","since":"2019-01-01","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Konten**
 § 25. (1) Die BV-Kasse hat für jeden Anwartschaftsberechtigten ein Konto zu führen. Dieses Konto muss alle wesentlichen Daten enthalten und dient der Berechnung des Abfertigungsanspruches.
@@ -306,7 +308,7 @@ zu informieren. Wesentliche Daten sind neben Namen und Sozialversicherungsnummer
 (6) Die Sozialversicherungsträger sowie der Hauptverband der österreichischen Sozialversicherungsträger sind berechtigt, Investitionskosten sowie die laufenden Kosten für anfallende Investitionen für die Erstellung und Adaptierung der Software für die Verwaltung der Daten für die einzelnen BV-Kassen den BV-Kassen in Rechnung zu stellen, sofern vor der Erstellung oder Adaptierung im Einvernehmen mit den BV-Kassen die Notwendigkeit gemäß BMSVG, die Zweckmäßigkeit sowie die Kosten festgestellt und festgelegt wurden. Die BV-Kassen sind verpflichtet, diese festgestellten Kosten im Verhältnis ihrer Marktanteile ab Rechnungslegung binnen einem Monat zu ersetzen. Die einzelnen BV-Kassen können für diese Investitionskosten im Innenverhältnis im Wege der von ihnen gebildeten Plattform oder sonstiger gemeinsamer Einrichtungen die Modalitäten der Aufteilung nach den jeweiligen Marktanteilen festlegen, getrennt für Berechtigte nach dem 1. und 4. Teil sowie nach den Berechtigtengruppen gemäß § 62 Abs. 1 Z 1 bis 6 gesondert festlegen. Die Sozialversicherungsträger haben die notwendigen Daten der Plattform der Betrieblichen Vorsorgekassen zur Verfügung zu stellen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40189859","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 27","id":"NOR40189862","since":"2019-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 **Kooperation**
 § 27. (1) Die BV-Kasse ist verpflichtet, mit zumindest einem Versicherungsunternehmen, das zum Betrieb der Lebensversicherung berechtigt ist, einen Dienstleistungsvertrag abzuschließen. Zweck dieses Dienstleistungsvertrages ist es, die Anwartschaftsberechtigten im Wege der BV-Kasse über die Möglichkeit der Überweisung der Abfertigung an ein Versicherungsunternehmen gemäß § 17 Abs. 1 Z 4 oder gleichartigen österreichischen Rechtsvorschriften zu informieren. Weiters sind die BV-Kassen verpflichtet, auf die Möglichkeit der Überweisung der Abfertigung auf eine Pensionskasse in den Fällen einer bestehenden Anwartschaft im Rahmen eines Pensionskassenvertrages hinzuweisen.
@@ -724,13 +726,13 @@ verlangen.
 § 59. Die BV-Kassen sind auch berechtigt, Beiträge im Sinne des 4. Teiles hereinzunehmen und zu veranlagen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40094141","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 60","id":"NOR40172692","since":"2019-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
 **Konten**
 § 60. (1) Die BV-Kasse hat für jeden Anwartschaftsberechtigten ein Konto zu führen. Dieses Konto muss alle wesentlichen Daten enthalten und dient der Berechnung des Kapitalbetrages aus der Selbständigenvorsorge.
 (2) Der Anwartschaftsberechtigte ist jährlich zum Stand 31. Dezember des vorangegangenen Geschäftsjahres binnen drei Monaten, nachdem die Daten der BV-Kasse vom Hauptverband der österreichischen Sozialversicherungsträger zur Verfügung gestellt wurden, schriftlich über
 - 1. die zum letzten Bilanzstichtag erworbene Anwartschaft aus der Selbständigenvorsorge,
-- 2. die für das Geschäftsjahr vom Anwartschaftsberechtigten geleisteten Beiträge,
+- 2. die im Geschäftsjahr veranlagten Beiträge,
 - 3. die vom Anwartschaftsberechtigten zu tragenden Barauslagen und Verwaltungskosten,
 - 4. die zugewiesenen Veranlagungsergebnisse sowie
 - 5. die insgesamt erworbene Anwartschaft aus der Selbständigenvorsorge
@@ -840,13 +842,13 @@ bei Vorliegen von drei Einzahlungsjahren (36 Beitragsmonate) seit der ersten Bei
 § 68. Die BV-Kassen sind auch berechtigt, Beiträge im Sinne des 5. Teiles hereinzunehmen und zu veranlagen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40094150","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 69","id":"NOR40172693","since":"2019-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
 **Konten**
 § 69. (1) Die BV-Kasse hat für jeden Anwartschaftsberechtigten ein Konto zu führen. Dieses Konto muss alle wesentlichen Daten enthalten und dient der Berechnung des Kapitalbetrages aus der Selbständigenvorsorge.
 (2) Der Anwartschaftsberechtigte ist jährlich zum Stand 31. Dezember des vorangegangenen Geschäftsjahres binnen drei Monaten, nachdem die Daten der BV-Kasse vom Hauptverband der österreichischen Sozialversicherungsträger oder einer Kammer der freien Berufe, wenn eine Zustimmung des Anwartschaftsberechtigten eingeholt wurde, oder durch den Anwartschaftsberechtigten, zur Verfügung gestellt wurden, schriftlich über
 - 1. die zum letzten Bilanzstichtag erworbene Anwartschaft aus der Selbständigenvorsorge,
-- 2. die für das Geschäftsjahr vom Anwartschaftsberechtigten geleisteten Beiträge,
+- 2. die im Geschäftsjahr veranlagten Beiträge,
 - 3. die vom Anwartschaftsberechtigten zu tragenden Barauslagen und Verwaltungskosten,
 - 4. die zugewiesenen Veranlagungsergebnisse sowie
 - 5. die insgesamt erworbene Anwartschaft aus der Selbständigenvorsorge
