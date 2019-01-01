@@ -52,7 +52,7 @@ language_status: "official"
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 20/2006)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40203793","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40203792","since":"2019-01-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **Aufnahme in die Volksschule zu Beginn der Schulpflicht**
 § 6. (1) Die schulpflichtig gewordenen Kinder sind von ihren Eltern oder sonstigen Erziehungsberechtigten zur Schülereinschreibung bei jener Volksschule anzumelden, die sie besuchen sollen. Hiebei sind die Kinder persönlich vorzustellen.
@@ -95,7 +95,7 @@ zu erfolgen. Die Aufnahme schulpflichtiger, jedoch auch gemäß Abs. 2b Z 2 nich
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 75/2013)
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40203796","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 8a","id":"NOR40203795","since":"2019-01-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 § 8a. (1) Schulpflichtige Kinder mit sonderpädagogischem Förderbedarf (§ 8 Abs. 1) sind berechtigt, die allgemeine Schulpflicht entweder in einer für sie geeigneten Sonderschule oder Sonderschulklasse oder in einer den sonderpädagogischen Förderbedarf erfüllenden Volksschule, Hauptschule, Neuen Mittelschule, Polytechnischen Schule, Unterstufe einer allgemein bildenden höheren Schule oder einjährigen Fachschule für wirtschaftliche Berufe zu erfüllen, soweit solche Schulen (Klassen) vorhanden sind und der Schulweg den Kindern zumutbar oder der Schulbesuch auf Grund der mit Zustimmung der Eltern oder sonstigen Erziehungsberechtigten des Kindes erfolgten Unterbringung in einem der Schule angegliederten oder sonst geeigneten Schülerheim möglich ist.
 (2) Der Landesschulrat hat anläßlich der Feststellung des sonderpädagogischen Förderbedarfs sowie bei einem Übertritt in eine Sekundarschule die Eltern oder sonstigen Erziehungsberechtigten über die hinsichtlich der Behinderung bestehenden Fördermöglichkeiten in Sonderschulen und allgemeinen Schulen und den jeweils zweckmäßigsten Schulbesuch zu beraten. Wünschen die Eltern oder sonstigen Erziehungsberechtigten die Aufnahme in eine Volksschule, Hauptschule, Neue Mittelschule, Polytechnische Schule, Unterstufe einer allgemein bildenden höheren Schule oder einjährige Fachschule für wirtschaftliche Berufe, so hat der Landesschulrat zu informieren, an welcher nächstgelegenen allgemeinen Schule dem sonderpädagogischen Förderbedarf entsprochen werden kann.
@@ -107,7 +107,7 @@ zu erfolgen. Die Aufnahme schulpflichtiger, jedoch auch gemäß Abs. 2b Z 2 nich
 § 8b. Schulpflichtige Kinder mit sonderpädagogischem Förderbedarf, die keine Volksschule, Hauptschule, Neue Mittelschule, Polytechnische Schule, Unterstufe einer allgemein bildenden höheren Schule oder einjährige Fachschule für wirtschaftliche Berufe gemäß § 8a besuchen, haben ihre allgemeine Schulpflicht in einer der Behinderung entsprechenden Sonderschule oder Sonderschulklasse zu erfüllen. Abschnitt C bleibt davon unberührt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40163128","since":"2014-08-01","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 9","id":"NOR40197109","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Schulbesuch und Fernbleiben vom Unterricht**
 § 9. (1) Die in eine im § 5 genannte Schule aufgenommenen Schüler haben den Unterricht während der vorgeschriebenen Schulzeit regelmäßig und pünktlich zu besuchen, auch am Unterricht in den unverbindlichen Lehrgegenständen, für die sie zu Beginn des Schuljahres angemeldet wurden, regelmäßig teilzunehmen und sich an den verpflichtend vorgeschriebenen sonstigen Schulveranstaltungen zu beteiligen.
@@ -120,10 +120,10 @@ zu erfolgen. Die Aufnahme schulpflichtiger, jedoch auch gemäß Abs. 2b Z 2 nich
 - 5. Ungangbarkeit des Schulweges oder schlechte Witterung, wenn die Gesundheit des Schülers dadurch gefährdet ist.
 (4) Die Verwendung von Schülern zu häuslichen, landwirtschaftlichen, gewerblichen oder sonstigen Arbeiten sowie die Mitnahme von Schülern auf die Wanderschaft durch Personen, die eine Wanderbeschäftigung ausüben, ist nicht als Rechtfertigungsgrund für eine Verhinderung anzusehen.
 (5) Die Eltern oder sonstigen Erziehungsberechtigten des Kindes haben den Klassenlehrer (Klassenvorstand) oder den Schulleiter von jeder Verhinderung des Schülers ohne Aufschub mündlich oder schriftlich unter Angabe des Grundes zu benachrichtigen. Auf Verlangen des Schulleiters hat die Benachrichtigung jedenfalls schriftlich und bei einer länger als eine Woche dauernden Erkrankung oder Erholungsbedürftigkeit allenfalls unter Vorlage eines ärztlichen Zeugnisses zu erfolgen.
-(6) Im übrigen kann die Erlaubnis zum Fernbleiben aus begründetem Anlaß für einzelne Stunden bis zu einem Tag der Klassenlehrer (Klassenvorstand) und für mehrere Tage bis zu einer Woche der Schulleiter erteilen. Die Entscheidung des Klassenlehrers (Klassenvorstandes) bzw. des Schulleiters ist durch Widerspruch nicht anfechtbar. Für die Erlaubnis zu längerem Fernbleiben ist die zuständige Schulbehörde, für die allgemeinbildenden Praxisschulen gemäß § 33a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der jeweils geltenden Fassung, jedoch der Landesschulrat zuständig.
+(6) Im übrigen kann die Erlaubnis zum Fernbleiben aus begründetem Anlaß für einzelne Stunden bis zu einem Tag der Klassenlehrer (Klassenvorstand) und für mehrere Tage bis zu einer Woche der Schulleiter erteilen. Die Entscheidung des Klassenlehrers (Klassenvorstandes) bzw. des Schulleiters ist durch Widerspruch nicht anfechtbar. Für die Erlaubnis zu längerem Fernbleiben ist die zuständige Schulbehörde, für die allgemeinbildenden Praxisschulen gemäß § 33a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der jeweils geltenden Fassung, jedoch die Bildungsdirektion zuständig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40203799","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40203798","since":"2019-01-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 **C. Erfüllung der allgemeinen Schulpflicht durch Teilnahme an einem gleichwertigen Unterricht**
 **Besuch von Privatschulen ohne Öffentlichkeitsrecht und häuslicher Unterricht**
@@ -143,16 +143,16 @@ zu erfolgen. Die Aufnahme schulpflichtiger, jedoch auch gemäß Abs. 2b Z 2 nich
 (2) Der Abschluß solcher zwischenstaatlicher Vereinbarungen beziehungsweise eine solche Anerkennung darf nur erfolgen, wenn der Unterricht im wesentlichen jenem an einer der im § 5 genannten Schulen gleichkommt. Soweit es sich um die Erfüllung der Schulpflicht durch Kinder österreichischer Staatsbürgerschaft handelt, ist die Erreichung des Lehrzieles einer entsprechenden österreichischen Schule Voraussetzung.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40163131","since":"2014-08-01","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 13","id":"NOR40197130","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Besuch von im Ausland gelegenen Schulen**
-§ 13. (1) Mit Bewilligung des Bezirksschulrates können schulpflichtige Kinder österreichischer Staatsbürgerschaft die allgemeine Schulpflicht auch durch den Besuch von im Ausland gelegenen Schulen erfüllen. Das Ansuchen um die Bewilligung ist von den Eltern oder sonstigen Erziehungsberechtigten des Kindes beim Landesschulrat einzubringen. Die Bewilligung ist jeweils für ein Schuljahr zu erteilen, wenn der Unterricht an der ausländischen Schule jenem an einer der im § 5 genannten Schule mindestens gleichwertig und kein erziehungs- und bildungsmäßiger Nachteil für das Kind anzunehmen ist.
-(2) Schulpflichtige Kinder, die die österreichische Staatsbürgerschaft nicht besitzen, können die allgemeine Schulpflicht ohne Bewilligung durch den Besuch von im Ausland gelegenen Schulen erfüllen. Die Eltern oder sonstigen Erziehungsberechtigten des Kindes haben jedoch den beabsichtigten Besuch einer solchen Schule dem Landesschulrat vor Beginn eines jeden Schuljahres anzuzeigen.
-(3) § 11 Abs. 4 findet sinngemäß Anwendung. Der Landesschulrat hat von einer Prüfung gemäß § 11 Abs. 4 abzusehen, wenn der zureichende Erfolg durch die Vorlage von Zeugnissen öffentlicher oder diesen gleichzuhaltender Schulen glaubhaft gemacht wird.
+§ 13. (1) Mit Bewilligung der Bildungsdirektion können schulpflichtige Kinder österreichischer Staatsbürgerschaft die allgemeine Schulpflicht auch durch den Besuch von im Ausland gelegenen Schulen erfüllen. Das Ansuchen um die Bewilligung ist von den Eltern oder sonstigen Erziehungsberechtigten des Kindes bei der Bildungsdirektion einzubringen. Die Bewilligung ist jeweils für ein Schuljahr zu erteilen, wenn der Unterricht an der ausländischen Schule jenem an einer der im § 5 genannten Schule mindestens gleichwertig und kein erziehungs- und bildungsmäßiger Nachteil für das Kind anzunehmen ist.
+(2) Schulpflichtige Kinder, die die österreichische Staatsbürgerschaft nicht besitzen, können die allgemeine Schulpflicht ohne Bewilligung durch den Besuch von im Ausland gelegenen Schulen erfüllen. Die Eltern oder sonstigen Erziehungsberechtigten des Kindes haben jedoch den beabsichtigten Besuch einer solchen Schule der Bildungsdirektion vor Beginn eines jeden Schuljahres anzuzeigen.
+(3) § 11 Abs. 4 findet sinngemäß Anwendung. Die Bildungsdirektion hat von einer Prüfung gemäß § 11 Abs. 4 abzusehen, wenn der zureichende Erfolg durch die Vorlage von Zeugnissen öffentlicher oder diesen gleichzuhaltender Schulen glaubhaft gemacht wird.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 75/2013)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40197112","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 15","id":"NOR40197131","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **D. Befreiung vom Schulbesuch**
 **Befreiung schulpflichtiger Kinder vom Schulbesuch**
@@ -208,22 +208,22 @@ besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in 
 (3) Berufsschüler, deren Lehrverhältnis oder Ausbildungsverhältnis während eines Schuljahres geendet hat, sind berechtigt, bis zum Ende dieses Schuljahres die Berufsschule zu besuchen, sofern sie nicht die letzte lehrplanmäßig vorgesehene Schulstufe erfolgreich abgeschlossen haben. Ferner sind Lehrlinge, die die Zurücklegung von mindestens der Hälfte der für den Lehrberuf festgesetzten Lehrzeit nachweisen und glaubhaft machen, dass sie einen Lehrvertrag für die für den Lehrberuf festgesetzte Dauer der Lehrzeit nicht abschließen können, berechtigt, die Berufsschule während jener Zeit zu besuchen, während der sie bei einem aufrechten Lehrverhältnis zum Berufsschulbesuch verpflichtet oder im Sinne des ersten Satzes berechtigt wären.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40150713","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 22","id":"NOR40197114","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Erfüllung der Berufsschulpflicht**
 § 22. (1) Die Berufsschulpflicht ist durch den Besuch einer dem Lehrberuf entsprechenden Berufsschule zu erfüllen.
 (2) Unter Berufsschulen im Sinne dieses Abschnittes sind öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Berufsschulen zu verstehen, soweit nicht ausdrücklich anderes bestimmt ist.
-(3) Die Bestimmungen des § 9 Abs. 1 bis 6 über den Schulbesuch und das Fernbleiben vom Unterricht sind sinngemäß mit der Maßgabe anzuwenden, daß bei Anwendung des § 9 Abs. 6 zur Erteilung der Erlaubnis zum Fernbleiben für einzelne Stunden bis zu einem Tag der Schulleiter und darüber hinaus der Landesschulrat zuständig ist.
-(4) Die Berufsschulpflicht kann auch durch den Besuch einer nicht mit dem Öffentlichkeitsrecht ausgestatteten Berufsschule oder einer anderen in- oder ausländischen beruflichen Bildungseinrichtung erfüllt werden, doch ist in diesem Fall der zureichende Erfolg des Unterrichtes durch eine Prüfung über den Jahreslehrstoff am Ende eines jeden Schuljahres an einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Berufsschule nachzuweisen. Der Landesschulrat hat von einer Prüfung abzusehen, wenn der zureichende Erfolg durch die Vorlage von Zeugnissen einer nicht mit dem Öffentlichkeitsrecht ausgestatteten Berufsschule oder einer anderen in- oder ausländischen beruflichen Bildungseinrichtung glaubhaft gemacht wird. Wird ein solcher Nachweis nicht erbracht, so hat der Landesschulrat anzuordnen, daß der Berufsschulpflichtige fernerhin eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Berufsschule zu besuchen hat.
+(3) Die Bestimmungen des § 9 Abs. 1 bis 6 über den Schulbesuch und das Fernbleiben vom Unterricht sind sinngemäß mit der Maßgabe anzuwenden, daß bei Anwendung des § 9 Abs. 6 zur Erteilung der Erlaubnis zum Fernbleiben für einzelne Stunden bis zu einem Tag der Schulleiter und darüber hinaus die Bildungsdirektion zuständig ist.
+(4) Die Berufsschulpflicht kann auch durch den Besuch einer nicht mit dem Öffentlichkeitsrecht ausgestatteten Berufsschule oder einer anderen in- oder ausländischen beruflichen Bildungseinrichtung erfüllt werden, doch ist in diesem Fall der zureichende Erfolg des Unterrichtes durch eine Prüfung über den Jahreslehrstoff am Ende eines jeden Schuljahres an einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Berufsschule nachzuweisen. Die Bildungsdirektion hat von einer Prüfung abzusehen, wenn der zureichende Erfolg durch die Vorlage von Zeugnissen einer nicht mit dem Öffentlichkeitsrecht ausgestatteten Berufsschule oder einer anderen in- oder ausländischen beruflichen Bildungseinrichtung glaubhaft gemacht wird. Wird ein solcher Nachweis nicht erbracht, so hat die Bildungsdirektion anzuordnen, daß der Berufsschulpflichtige fernerhin eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Berufsschule zu besuchen hat.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40150714","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 23","id":"NOR40197115","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Befreiung vom Besuch der Berufsschule**
 § 23. (1) Berufsschulpflichtige sind auf Ansuchen ihrer Eltern oder sonstigen Erziehungsberechtigten, volljährige Berufsschulpflichtige auf eigenes Ansuchen vom Besuch der Berufsschule insoweit zu befreien, als sie einen dem Lehrplan der betreffenden Berufsschule entsprechenden oder gleichwertigen Berufsschulunterricht oder einen mindestens gleichwertigen anderen Unterricht bereits mit Erfolg besucht haben. Die Gleichwertigkeit stellt der Bundesminister für Unterricht und kulturelle angelegenheiten nach Anhören der Landesschulräte (Kollegium) allgemein oder auf Antrag eines Landesschulrates im Einzelfall fest. Die Feststellung der Gleichwertigkeit hat gemäß § 11 Abs. 7 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986 in der jeweils geltenden Fassung, zu erfolgen.
 (2) Außerdem können Berufsschulpflichtige auf Ansuchen ihrer Eltern oder sonstigen Erziehungsberechtigten, volljährige Berufsschulpflichtige auf eigenes Ansuchen aus gesundheitlichen, wirtschaftlichen, sozialen oder sonstigen in ihrer Person liegenden Gründen vom Besuch der Berufsschule ganz oder teilweise, mit oder ohne Verpflichtung zur Ablegung von Prüfungen, befreit werden. Unter wirtschaftlichen Gründen im Sinne dieser Bestimmung sind auch besondere wirtschaftliche Umstände des Betriebes, in dem der Berufsschulpflichtige tätig ist, zu verstehen, wobei jedoch die Befreiung nur bei Schülern von ganzjährigen Berufsschulen zulässig ist und im Laufe eines Schuljahres zwei Unterrichtstage nicht übersteigen darf; in diesem Fall kann das Ansuchen um Befreiung auch vom Lehrberechtigten (Leiter des Ausbildungsbetriebes) gestellt werden.
 (2a) Personen in verkürzten überbetrieblichen Lehrausbildungen im Auftrag des Arbeitsmarktservice gemäß § 30b Abs. 5 des Berufsausbildungsgesetzes sind auf Antrag vom Besuch der Berufsschule zu befreien, wenn berufliche oder sonstige in der Person des Berufsschulpflichtigen gelegenen Gründe dem regelmäßigen Besuch der Berufsschule entgegenstehen.
-(3) Ansuchen um Befreiung vom Besuch der Berufsschule gemäß Abs. 2 sind beim Schulleiter einzubringen. Zuständig zur Entscheidung ist der nach dem Wohnort des Berufsschulpflichtigen, sofern der Berufsschulpflichtige jedoch bereits eine Berufsschule besucht, der nach deren Standort örtlich zuständige Landesschulrat oder in dessen Auftrag der Schulleiter.
+(3) Ansuchen um Befreiung vom Besuch der Berufsschule gemäß Abs. 2 sind beim Schulleiter einzubringen. Zuständig zur Entscheidung ist der nach dem Wohnort des Berufsschulpflichtigen, sofern der Berufsschulpflichtige jedoch bereits eine Berufsschule besucht, die nach deren Standort örtlich zuständige Bildungsdirektion oder in deren Auftrag der Schulleiter.
 (4) Ansuchen um Befreiung vom Besuch der Berufsschule gemäß Abs. 2a sind beim Schulleiter, allenfalls auch über den Leiter der Ausbildungseinrichtung im Zuge der Meldungspflicht gemäß § 24 Abs. 3 erster Satz, einzubringen. Zuständig zur Entscheidung ist der Leiter der Berufsschule, dessen Schulsprengel der Schüler angehört.
 
 ## § 24
@@ -370,7 +370,7 @@ besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in 
 - 4. sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40203808","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40203807","since":"2019-01-01","amended_by":"BGBl. I Nr. 35/2018"} -->
 
 § 31. (1) Soweit Verordnungen auf Grund dieses Bundesgesetzes vom Bundesminister für Bildung, Wissenschaft und Forschung erlassen werden, hat er vorher die Landesschulräte anzuhören. Bei der Erlassung von Verordnungen betreffend die Berufsschulpflicht und den Besuch der Berufsschule hat er im Einvernehmen mit dem Bundesminister für Digitalisierung und Wirtschaftsstandort vorzugehen.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist, soweit nachstehend nicht anderes angeordnet wird, der Bundesminister für Bildung, Wissenschaft und Forschung, hinsichtlich des Abs. 1 zweiter Satz jedoch im Einvernehmen mit dem Bundesminister für Digitalisierung und Wirtschaftsstandort betraut. Mit der Vollziehung des § 24 Abs. 4 ist der Bundesminister für Finanzen betraut.
