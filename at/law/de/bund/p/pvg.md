@@ -871,6 +871,13 @@ ist.
 **Weiterbestand der Mitgliedschaft zu Personalvertretungsorganen hinsichtlich der mit der Bundesministeriengesetz-Novelle 2017 erfolgten Änderungen in der Verwaltung der Anteilsrechte des Bundes an der Bundesimmobilien Ges.m.b.H**
 § 42t. Die Mitgliedschaft zu Personalvertretungsorganen bleibt von den durch die Bundesministeriengesetz-Novelle 2017, BGBl. I Nr. 164/2017, hinsichtlich der Verwaltung der Anteilsrechte des Bundes an der Bundesimmobilien Ges.m.b.H (nunmehriger Abschnitt G (neu) Z 6 des Teiles 2 der Anlage zu § 2 BMG) vorgenommenen Änderungen unberührt. Vor dem Ablauf des Tages der Kundmachung der Dienstrechts-Novelle 2018, BGBl. I Nr. 60/2018, gefasste Beschlüsse von Personalvertretungsorganen bleiben unberührt.
 
+## § 42u
+<!-- {"label":"§ 42u","id":"NOR40211842","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+
+**Übergangsbestimmung anlässlich der Änderung von Aufsichtsbezirken von Arbeitsinspektoraten**
+§ 42u. (1) Die Wahl des Personalvertretungsorgans, welches beim Arbeitsinspektorat für den 2. Aufsichtsbezirk (Wien West-Ost) in seiner ab 1. November 2019 bestehenden Struktur einzurichten ist, erfolgt im Zuge der Bundes-Personalvertretungswahl 2019. Für die Durchführung dieser Wahl gilt die Personalvertretung beim Arbeitsinspektorat für den 2. Aufsichtsbezirk mit der Personalvertretung beim Arbeitsinspektorat für den 4. Aufsichtsbezirk als zusammengefasst im Sinne des § 4 Abs. 1.
+(2) § 24a ist mit der Maßgabe anzuwenden, dass der Dienststellenwahlausschuss vom zuständigen Fachausschuss in sinngemäßer Anwendung der §§ 16 ff zu bestellen ist.
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40164091","since":"2014-09-01","amended_by":"BGBl. I Nr. 58/2014"} -->
 
