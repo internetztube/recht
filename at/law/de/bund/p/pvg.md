@@ -210,10 +210,10 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 - 2. bei der Landespolizeidirektion Wien ein weiterer, und zwar für die der Landespolizeidirektion Wien angehörenden Bediensteten der Sicherheitsverwaltung gemäß § 13 Abs. 1 Z 1 lit. b (Fachausschuss für die Bediensteten der Sicherheitsverwaltung bei der Landespolizeidirektion),
 - 3. beim Bundesamt für Fremdenwesen und Asyl für die Bediensteten des Bundesamts für Fremdenwesen und Asyl sowie der diesem nachgeordneten Dienststellen (Fachausschuss für die Bediensteten des Bundesamts für Fremdenwesen und Asyl),
 - 4. bei jedem Oberlandesgericht einer für die Beamtinnen und Beamten des Allgemeinen Verwaltungsdienstes und die Vertragsbediensteten der Gerichte und Staatsanwaltschaften,
-- 5. bei den Landesschulräten je drei, und zwar je einer für
-  - a) die beim Landesschulrat und den nachgeordneten Dienststellen verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrerinnen oder Bundeslehrer und,Bundeserzieherinnen oder Bundeserzieher
-  - b) die Bundeslehrerinnen oder Bundeslehrer an den dem Landesschulrat unterstehenden allgemeinbildenden Schulen und die Bundeserzieherinnen oder Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schülerinnen oder Schüler dieser Schulen bestimmt sind,
-  - c) die Bundeslehrerinnen oder Bundeslehrer an den dem Landesschulrat unterstehenden berufsbildenden Schulen und die Bundeserzieherinnen oder Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
+- 5. bei den Bildungsdirektionen je drei, und zwar je einer für
+  - a) die bei der Bildungsdirektion und den nachgeordneten Dienststellen verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrerinnen oder Bundeslehrer und,Bundeserzieherinnen oder Bundeserzieher
+  - b) die Bundeslehrerinnen oder Bundeslehrer an den der Bildungsdirektion unterstehenden allgemeinbildenden Schulen und die Bundeserzieherinnen oder Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schülerinnen oder Schüler dieser Schulen bestimmt sind,
+  - c) die Bundeslehrerinnen oder Bundeslehrer an den der Bildungsdirektion unterstehenden berufsbildenden Schulen und die Bundeserzieherinnen oder Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
 - 6. beim Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz je einer
   - a) für die der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH zur dauernden Dienstleistung zugewiesenen Bundesbediensteten,
   - b) für die Bediensteten der Arbeitsinspektorate und
@@ -682,13 +682,13 @@ zu erstatten. Dieser Bericht ist von der Bundesministerin oder dem Bundesminster
   - b) die Fälle, in denen ein Schulcluster allgemein bildende Pflichtschulen verschiedener politischer Bezirke umfasst, der Dienststellenausschuss bei jener Bezirksverwaltungsbehörde zuständig ist, in deren Wirkungsbereich diejenige Pflichtschule liegt, der zum Stichtag der letzten Personalvertretungswahl die meisten wahlberechtigten Landeslehrerinnen und Landeslehrer angehört haben,
 und die Bestimmung des § 4 bezüglich der Bildung mehrerer Personalvertretungen für eine Dienststelle hierbei sinngemäße Anwendung findet, wobei der Sitz der einzelnen Personalvertretungen zu bestimmen ist,
   - c) allgemein bildende Pflichtschulen und Berufsschulen die jeweils zuständigen Zentralausschüsse abweichend von § 13 Abs. 1a selbstständig vorzugehen haben;
-- 2. für die Landeslehrerinnen oder Landeslehrer für allgemeinbildende Pflichtschulen, für die Landeslehrerinnen oder Landeslehrer für Berufsschulen und für die Landeslehrerinnen oder Landeslehrer für land- und forstwirtschaftliche Berufs- und Fachschulen je ein Zentralausschuss bei der Landesregierung zu errichten ist;
-- 3. der Tätigkeitsbereich der Personalvertretung sich auch auf die Schulbehörden des Bundes erstreckt, soweit es sich um Angelegenheiten handelt, in denen den Schulbehörden des Bundes auf Grund gesetzlicher Vorschriften die Vollziehung zukommt;
+- 2. für die Landeslehrerinnen und Landeslehrer für allgemein bildende Pflichtschulen sowie für Landeslehrerinnen und Landeslehrer für Berufsschulen je ein Zentralausschuss bei der Bildungsdirektion und für die Landeslehrerinnen und Landeslehrer für land- und forstwirtschaftliche Berufs- und Fachschulen ein Zentralausschuss bei der Landesregierung zu errichten ist;
+- 3. der Tätigkeitsbereich der Personalvertretung sich auch auf Angelegenheiten der Bundesvollziehung erstreckt, soweit es sich um Angelegenheiten handelt, in denen den Bildungsdirektionen auf Grund gesetzlicher Vorschriften die Vollziehung zukommt;
 - 4. insoweit nach Abschnitt I und IV obersten Bundesorganen (der Personalvertretungsaufsichtsbehörde) Zuständigkeiten zukommen, an deren Stelle soweit es sich nicht um die Erlassung von Verordnungen handelt die Landesregierung tritt;
 - 5. die Erlassung der Wahl- und Geschäftsordnung der Landesregierung obliegt;
 - 6. die Leiterinnen oder Leiter von Schulen in die Zentralausschüsse, die Leiterinnen oder Leiter von allgemeinbildenden Pflichtschulen auch in die Dienststellenausschüsse wählbar sind;
 - 7. Landeslehrerinnen oder Landeslehrer, die nicht an öffentlichen Schulen verwendet werden, nur für den nach ihrer dienstrechtlichen Stellung zuständigen Zentralausschuss, die Lehrerinnen oder Lehrer für allgemeinbildende Pflichtschulen auch für den nach ihrem Dienstort zuständigen Dienststellenausschuss wahlberechtigt sind;
-(Anm.: Z 8 tritt mit 1.1.2019 in Kraft)
+- 8. für an die Bildungsdirektion versetzte Landeslehrerinnen und Landeslehrer der Dienststellenausschuss der Bezirksverwaltungsbehörde zuständig ist, der für die Landeslehrerin oder den Landeslehrer vor ihrer oder seiner Versetzung zuständig war;
 - 9. die Kosten gemäß § 29 Abs. 1 und 2 das Land zu tragen hat.
 
 ## § 42a
