@@ -13,7 +13,7 @@ language_status: "official"
 # Schülervertretungengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40204209","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40204210","since":"2019-01-01","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **1. ABSCHNITT**
 **Allgemeine Bestimmungen**
@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Bei jedem Landesschulrat ist eine Landesschülervertretung, beim Bundesministerium für Bildung, Wissenschaft und Forschung sind eine Bundesschülervertretung und eine Zentrallehranstaltenschülervertretung zu errichten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40204211","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40204212","since":"2019-01-01","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **Aufgaben der überschulischen Schülervertretungen**
 § 2. (1) Der Landesschülervertretung obliegt in Fragen, die Schüler in ihrer Schülereigenschaft betreffen, die Vertretung der Interessen der Schüler der allgemeinbildenden höheren Schulen, der berufsbildenden mittleren und höheren Schulen sowie der Berufsschulen und der Polytechnischen Lehrgänge des betreffenden Landes gegenüber dem Landesschulrat, sonstigen Behörden und dem Landtag. Davon unberührt bleiben die Vertretungsrechte der Erziehungsberechtigten, die Schülermitverwaltung (§ 58 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der jeweils geltenden Fassung) und die Zuständigkeit der Zentrallehranstaltenschülervertretung.
@@ -48,7 +48,7 @@ language_status: "official"
 (2) Die Schülervertretungen haben sich bei der Wahrnehmung der ihnen übertragenen Aufgaben (§§ 2 und 3) von der Aufgabe der österreichischen Schule (§ 2 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der jeweils geltenden Fassung) leiten zu lassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40204214","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40204215","since":"2019-01-01","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 § 4. (1) Die Schülervertretungen sind berechtigt, jeweils in ihrem Zuständigkeitsbereich (§ 2 Abs. 1 bis 3) die zur Erfüllung der ihnen übertragenen Aufgaben (§§ 2 und 3) notwendigen Kontakte mit Schülern an den einzelnen Schulen in der unterrichtsfreien Zeit der besuchten Schüler zu pflegen.
 (2) Der Landesschülervertretung ist auf Eingaben, Vorschläge, Anregungen und Beschwerden an den Landesschulrat von diesem innerhalb von vier Wochen schriftlich zu antworten.
@@ -62,7 +62,7 @@ language_status: "official"
 § 5. Die Mitglieder der Schülervertretungen, Funktionsträger und deren Stellvertreter führen die ihrer Stellung entsprechende Bezeichnung. Schülerinnen führen diese Bezeichnungen in weiblicher Form.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40197176","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40197193","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **2. ABSCHNITT**
 **Mitgliedschaft zu einer Landesschülervertretung**
@@ -93,27 +93,27 @@ language_status: "official"
 - 3. die Mitglieder, die einer Landes-, Bundes- oder Zentrallehranstaltenschülervertretung am Tag der Wahlausschreibung (§ 9 Abs. 1) angehören.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40150814","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 9","id":"NOR40197177","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Wahlausschreibung; Verzeichnis der Wahlberechtigten und der Wählbaren**
 § 9. (1) Die Wahl der Mitglieder und der Ersatzmitglieder ist von der Wahlkommission (§ 10 Abs. 1) unter Bekanntgabe des Wahltages, der Wahlzeit und des Wahlortes spätestens vier Wochen vor dem Wahltag auszuschreiben und den Wahlberechtigten (§ 8 Abs. 1 erster Satz) so rechtzeitig bekanntzugeben, daß ihnen die Verständigung spätestens drei Wochen vor der Wahl zugestellt werden kann.
-(2) Die Wahlkommission hat ein Verzeichnis der am Tag der Wahlausschreibung Wahlberechtigten (§ 8 Abs. 1 erster Satz) und Wählbaren (§ 8 Abs. 2) anzufertigen. Das Wahlverzeichnis ist, gerechnet vom Tag der Wahlausschreibung an, durch mindestens zwei Wochen beim Landesschulrat zur Einsicht aufzulegen. Gleichzeitig ist es allen Schulen der im § 6 Abs. 1 Z 1 bis 3 genannten Schulartbereiche zu übermitteln, die es gleichfalls durch den vorbezeichneten Zeitraum zur Einsicht aufzulegen haben.
+(2) Die Wahlkommission hat ein Verzeichnis der am Tag der Wahlausschreibung Wahlberechtigten (§ 8 Abs. 1 erster Satz) und Wählbaren (§ 8 Abs. 2) anzufertigen. Das Wahlverzeichnis ist, gerechnet vom Tag der Wahlausschreibung an, durch mindestens zwei Wochen bei der Bildungsdirektion zur Einsicht aufzulegen. Gleichzeitig ist es allen Schulen der im § 6 Abs. 1 Z 1 bis 3 genannten Schulartbereiche zu übermitteln, die es gleichfalls durch den vorbezeichneten Zeitraum zur Einsicht aufzulegen haben.
 (3) Gegen die Richtigkeit und die Vollständigkeit des Wahlverzeichnisses kann jeder Wahlberechtigte (§ 8 Abs. 1 erster Satz) und jeder Wählbare (§ 8 Abs. 2) während des Auflagezeitraumes bei der Wahlkommission Einwendungen erheben. Hierüber hat die Wahlkommission innerhalb von drei Tagen nach Beendigung des Auflagezeitraumes zu entscheiden. Gegen die Entscheidung der Wahlkommission ist ein Widerspruch nicht zulässig. Berichtigungen des Wahlverzeichnisses sind in geeigneter Weise kundzumachen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12122934","since":"1990-09-01"} -->
+<!-- {"label":"§ 10","id":"NOR40197178","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Wahlkommission**
-§ 10. (1) Zur Vorbereitung und Durchführung der Wahl ist beim Landesschulrat eine Wahlkommission zu bilden.
-(2) Die Wahlkommission besteht aus drei Mitgliedern, die vom Präsidenten des Landesschulrates aus dem Kreis der Beamten des Landesschulrates zu bestellen sind. Sie hat bei ihrem ersten Zusammentreten aus ihrer Mitte mit einfacher Stimmenmehrheit einen Vorsitzenden zu wählen. Die drei Landesschulsprecher (§ 19 Abs. 1) sind berechtigt, an den Sitzungen der Wahlkommission als Wahlzeugen ohne Stimmrecht teilzunehmen.
+§ 10. (1) Zur Vorbereitung und Durchführung der Wahl ist bei der Bildungsdirektion eine Wahlkommission zu bilden.
+(2) Die Wahlkommission besteht aus drei Mitgliedern, die vom Bildungsdirektor aus dem Kreis der Beamten der Bildungsdirektion zu bestellen sind. Sie hat bei ihrem ersten Zusammentreten aus ihrer Mitte mit einfacher Stimmenmehrheit einen Vorsitzenden zu wählen. Die drei Landesschulsprecher (§ 19 Abs. 1) sind berechtigt, an den Sitzungen der Wahlkommission als Wahlzeugen ohne Stimmrecht teilzunehmen.
 (3) Für jedes Mitglied der Wahlkommission ist ein Ersatzmitglied vorzusehen, das im Fall der Verhinderung des betreffenden Mitgliedes an dessen Stelle zu treten hat. Die Ersatzmitglieder sind in gleicher Weise wie die Mitglieder zu berufen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12122935","since":"1990-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR40197179","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Wählerversammlung und Durchführung der Wahl**
-§ 11. (1) Die Wahlberechtigten und die Wählbaren für die Wahl der Landesschülervertretung haben das Recht, am Wahltag zu einer Wählerversammlung zusammenzutreten, um die Kandidaten für die Wahl besser kennenzulernen. Der Landesschulrat hat hiefür geeignete Räume zur Verfügung zu stellen und die Teilnahmeberechtigten von Ort und Zeit der Wählerversammlung zu verständigen.
-(2) Die Wahl ist geheim. Das Wahlrecht ist persönlich durch Übergabe des in dem Wahlkuvert liegenden Stimmzettels an die Wahlkommission auszuüben. Der Landesschulrat kann durch Verordnung für bestimmte oder alle Schularten verfügen, daß die Stimmabgabe auch an der eigenen Schule und an einer anderen öffentlichen Berufsschule oder mittleren oder höheren Schule zulässig ist, wenn auf diese Weise eine Vereinfachung oder Beschleunigung des Wahlverfahrens oder eine Erleichterung der Stimmabgabe erreicht wird; in dieser Verordnung ist auch die Frist für die Stimmabgabe festzulegen, die nicht länger als eine Woche sein darf.
+§ 11. (1) Die Wahlberechtigten und die Wählbaren für die Wahl der Landesschülervertretung haben das Recht, am Wahltag zu einer Wählerversammlung zusammenzutreten, um die Kandidaten für die Wahl besser kennenzulernen. Die Bildungsdirektion hat hiefür geeignete Räume zur Verfügung zu stellen und die Teilnahmeberechtigten von Ort und Zeit der Wählerversammlung zu verständigen.
+(2) Die Wahl ist geheim. Das Wahlrecht ist persönlich durch Übergabe des in dem Wahlkuvert liegenden Stimmzettels an die Wahlkommission auszuüben. Die Bildungsdirektion kann durch Verordnung für bestimmte oder alle Schularten verfügen, daß die Stimmabgabe auch an der eigenen Schule und an einer anderen öffentlichen Berufsschule oder mittleren oder höheren Schule zulässig ist, wenn auf diese Weise eine Vereinfachung oder Beschleunigung des Wahlverfahrens oder eine Erleichterung der Stimmabgabe erreicht wird; in dieser Verordnung ist auch die Frist für die Stimmabgabe festzulegen, die nicht länger als eine Woche sein darf.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12122936","since":"1990-09-01"} -->
@@ -154,19 +154,19 @@ language_status: "official"
 (2) Wenn infolge gleicher Zahl an Wahlpunkten mehr Wählbare als zu wählen sind als Mitglieder oder Ersatzmitglieder in Betracht kommen, so entscheidet das vom Vorsitzenden der Wahlkommission (§ 10 Abs. 2) zu ziehende Los darüber, wer als Mitglied und wer als Ersatzmitglied gewählt ist. Wenn gewählte Ersatzmitglieder die gleiche Zahl an Wahlpunkten erreicht haben, so entscheidet in gleicher Weise das Los über die Reihenfolge des Eintretens für jene Mitglieder, deren Funktionsdauer während des Schuljahres beendet worden ist (§ 7 Abs. 4).
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12122941","since":"1990-09-01"} -->
+<!-- {"label":"§ 17","id":"NOR40197180","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Beurkundung des Wahlvorganges und Bekanntgabe des Wahlergebnisses**
-§ 17. (1) Über den Wahlvorgang ist eine Niederschrift aufzunehmen, die alles Wesentliche zu enthalten hat, von den Mitgliedern der Wahlkommission zu unterfertigen und mit der Wahlausschreibung, dem Wahlverzeichnis und den abgegebenen Stimmzetteln unter Verschluß beim Landesschulrat aufzubewahren ist. Jeder Wahlberechtigte kann in diese Akten Einsicht nehmen.
-(2) Das Ergebnis der Wahl ist den Gewählten und den Wahlberechtigten in geeigneter Weise mitzuteilen. Darüber hinaus ist es dem Präsidenten des Landesschulrates bekanntzugeben und im Landesschulrat durch Anschlag an der Amtstafel kundzumachen.
+§ 17. (1) Über den Wahlvorgang ist eine Niederschrift aufzunehmen, die alles Wesentliche zu enthalten hat, von den Mitgliedern der Wahlkommission zu unterfertigen und mit der Wahlausschreibung, dem Wahlverzeichnis und den abgegebenen Stimmzetteln unter Verschluß bei der Bildungsdirektion aufzubewahren ist. Jeder Wahlberechtigte kann in diese Akten Einsicht nehmen.
+(2) Das Ergebnis der Wahl ist den Gewählten und den Wahlberechtigten in geeigneter Weise mitzuteilen. Darüber hinaus ist es dem Bildungsdirektor bekanntzugeben und in der Bildungsdirektion durch Anschlag an der Amtstafel kundzumachen.
 (3) Gleichzeitig mit der Mitteilung des Wahlergebnisses sind den Wahlberechtigten die Namen der Landesschulsprecher und deren Stellvertreter der betreffenden Landesschülervertretung bekanntzugeben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40150815","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40197181","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Anfechtung der Wahl**
-§ 18. (1) Die Wahl zu einer Landesschülervertretung kann von jedem Wahlberechtigten innerhalb von zwei Wochen ab der Kundmachung der Wahl durch den Präsidenten des Landesschulrates beim Landesschulrat angefochten werden. Die Anfechtung ist jedoch unzulässig, wenn sie sich auf Gründe stützt, die bereits durch Einwendungen gemäß § 9 Abs. 3 hätten geltend gemacht werden können oder erfolglos geltend gemacht worden sind.
-(2) Über die Anfechtung entscheidet der Landesschulrat.
+§ 18. (1) Die Wahl zu einer Landesschülervertretung kann von jedem Wahlberechtigten innerhalb von zwei Wochen ab der Kundmachung der Wahl durch den Bildungsdirektor bei der Bildungsdirektion angefochten werden. Die Anfechtung ist jedoch unzulässig, wenn sie sich auf Gründe stützt, die bereits durch Einwendungen gemäß § 9 Abs. 3 hätten geltend gemacht werden können oder erfolglos geltend gemacht worden sind.
+(2) Über die Anfechtung entscheidet die Bildungsdirektion.
 (3) Auf Grund der Anfechtung ist die Wahl so weit für ungültig zu erklären, als Bestimmungen über das Wahlverfahren verletzt worden sind und durch diese Rechtswidrigkeit das Wahlergebnis beeinflußt werden konnte.
 
 ## § 19
@@ -234,7 +234,7 @@ language_status: "official"
 § 26. Die Funktionsdauer eines Mitgliedes und eines Ersatzmitgliedes endet durch Zeitablauf, Rücktritt und durch Beendigung des Schulbesuches (§ 33 SchUG). Im letztgenannten Fall durch einen Schulwechsel nur, sofern das Mitglied den bisherigen Schulartbereich (§ 25) verläßt oder den schulbehördlichen Zuständigkeitsbereich wechselt. Das Antreten zur Reifeprüfung, Reife- und Befähigungsprüfung, Befähigungs- oder Abschlußprüfung beendet nicht die Funktionsdauer.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40204219","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
+<!-- {"label":"§ 27","id":"NOR40204220","since":"2019-01-01","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **Anwendung von Bestimmungen des 2. Abschnitts**
 § 27. (1) § 7 Abs. 1, 2 und 4 und die §§ 8 bis 18 sowie § 20 sind mit der Maßgabe anzuwenden, daß an die Stelle der Landesschülervertretung die Zentrallehranstaltenschülervertretung, an die Stelle der im § 6 Abs. 1 Z 1 bis 3 genannten Schulartbereiche die im § 25 genannten Schulartbereiche, an die Stelle des Landesschulrates das Bundesministerium für Bildung, Wissenschaft und Forschung (jedoch in den §§ 11 Abs. 2 und 18 Abs. 2 die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung), an die Stelle des Präsidenten des Landesschulrates die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung sowie an die Stelle des Landesschulsprechers und der Stellvertreter der Zentrallehranstaltensprecher und dessen Stellvertreter treten.
@@ -257,7 +257,7 @@ language_status: "official"
 (3) Die Sitzungen sind nicht öffentlich.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40204222","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
+<!-- {"label":"§ 30","id":"NOR40204225","since":"2019-01-01","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **Einberufung von Sitzungen**
 § 30. (1) Die erste interne Sitzung einer Landesschülervertretung ist vom Präsidenten des Landesschulrates bis spätestens 20. September des jeweiligen Schuljahres einzuberufen. Die erste interne Sitzung der Bundesschülervertretung und die erste interne Sitzung der Zentrallehranstaltenschülervertretung sind von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung bis zum 15. Oktober des jeweiligen Schuljahres einzuberufen.
@@ -273,7 +273,7 @@ language_status: "official"
 (3) Dem Schülerparlament obliegt die Beratung des Bundesschulsprechers oder der Bundesschulsprecherin in allen Angelegenheiten der überschulischen Interessenvertretung von allgemeiner Bedeutung.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40204226","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40204227","since":"2019-01-01","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **Leitung der Sitzungen**
 § 31. (1) Die internen Sitzungen einer Schülervertretung werden von ihrem Vorsitzenden, im Falle der Verhinderung von dessen Stellvertreter, geleitet.
@@ -299,7 +299,7 @@ language_status: "official"
 § 33a. Die Bundesschülervertretung kann jährlich einen Tätigkeitsbericht erstellen und diesen dem Bundesminister für Bildung, Wissenschaft und Forschung übermitteln. In diesem Bericht sind insbesondere die Beschlüsse der Bundesschülervertretung, die Ergebnisse des Schülerparlaments und sonstige Tätigkeiten der überschulischen Schülervertretung darzustellen. Der Bericht ist vom Bundesminister für Bildung, Wissenschaft und Forschung dem Nationalrat vorzulegen und darüber hinaus durch die Bundeschülervertretung in geeigneter Weise zu veröffentlichen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40204228","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
+<!-- {"label":"§ 34","id":"NOR40204229","since":"2019-01-01","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **Einladung von Sachverständigen und Beobachtern**
 § 34. (1) Zu den einzelnen internen und gemeinsamen Sitzungen einer Schülervertretung sowie zu den Bereichsausschüssen können Sachverständige, die einer Schülervertretung als Mitglied nicht angehören, eingeladen werden, wenn dies im Hinblick auf den Beratungsgegenstand zweckmäßig ist, die Finanzierung sichergestellt ist und die Kosten dem Grundsatz der Sparsamkeit und Angemessenheit entsprechen. Über die Einladung von Sachverständigen entscheidet der jeweilige Vorsitzende.
@@ -321,7 +321,7 @@ language_status: "official"
 § 36. Jede Schülervertretung hat unter Anwendung des § 33 eine Geschäftsordnung zu beschließen, die die näheren Bestimmungen über die Geschäftsführung der Schülervertretung und der Bereichsausschüsse zu enthalten hat. Die Geschäftsordnung der Bundesschülervertretung hat auch die Geschäftsführung des Schülerparlaments zu regeln.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40204230","since":"2018-07-13","amended_by":"BGBl. I Nr. 41/2018"} -->
+<!-- {"label":"§ 37","id":"NOR40204231","since":"2019-01-01","amended_by":"BGBl. I Nr. 41/2018"} -->
 
 **Personal- und Sachaufwand**
 § 37. Für die Sacherfordernisse der Schülervertretungen und für die Besorgung ihrer Kanzleigeschäfte ist im Rahmen der Landesschulräte bzw. des Bundesministeriums für Bildung, Wissenschaft und Forschung Vorsorge zu treffen. Die Kosten hat der Bund zu tragen.
