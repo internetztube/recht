@@ -86,6 +86,7 @@ language_status: "official"
 - 9. die Richtlinie 2005/71/EG über ein besonderes Zulassungsverfahren für Drittstaatsangehörige zum Zwecke der wissenschaftlichen Forschung, ABl. Nr. L 289 vom 03.11.2005 S. 15;
 - 10. die Richtlinie 2009/50/EG über die Bedingungen und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hochqualifizierten Beschäftigung, ABl. Nr. L 155 vom 18.06.2009 S. 17;
 - 11. die Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie über ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1;
+- 11a. die Richtlinie 2014/36/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zwecks Beschäftigung als Saisonarbeitnehmer, ABl. Nr. L 94 vom 28.03.2014 S. 375;
 - 12. die Richtlinie 2014/66/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen im Rahmen eines unternehmensinternen Transfers, ABl. Nr. L 157 vom 27.05.2014 S. 1.
 
 ## § 4
@@ -183,7 +184,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
   - c) Personen, die bei der Post- und Telegraphenverwaltung in einem vertraglichen Dienstverhältnis stehen und Teilnehmer am ehemaligen Provisionsfonds für Postboten und ihre Hinterbliebenen, BGBl. Nr. 375/1926, waren, sofern sie in die Provisionsanwartschaft des Bundes rückübernommen wurden;
   - d) die provisionsberechtigten ständigen Forstarbeiter der Österreichischen Bundesforste;
   - e) die RechtsanwaltsanwärterInnen und die angestellten Rechtsanwälte/Rechtsanwältinnen, ausgenommen GesellschafterInnen-GeschäftsführerInnen einer Rechtsanwaltsgesellschaft mit beschränkter Haftung;
-  - f) die im Rahmen einer Verordnung nach § 5 Abs. 1 Z 2 des Ausländerbeschäftigungsgesetzes bewilligt beschäftigten ErntehelferInnen;
+(Anm.: lit. f aufgehoben durch Art. 2 Z 3, BGBl. I Nr. 66/2017)
   - g) die angestellten Geschäftsführer von Ziviltechnikergesellschaften im Sinne des Ziviltechnikerkammergesetzes 1993.
 - 2. in der Unfall- und Pensionsversicherung
   - a) Dienstnehmer hinsichtlich einer Beschäftigung in einem Dienstverhältnis zu einer der im § 5 Abs. 1 Z. 3 lit. a bezeichneten Gebietskörperschaften sowie von solchen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen und Fonds oder zu einem anderen Dienstgeber – ausgenommen die unkündbaren Bediensteten der Versicherungsanstalt öffentlich Bediensteter sowie die Mitglieder von unabhängigen Verwaltungssenaten gemäß § 5 Abs. 1 Z 12 –, wenn
