@@ -13,18 +13,18 @@ language_status: "official"
 # Eingetragene Partnerschaft-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40112702","since":"2010-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40199480","since":"2019-01-01","amended_by":"BGBl. I Nr. 161/2017"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
-§ 1. Dieses Bundesgesetz regelt die Begründung, die Wirkungen und die Auflösung der eingetragenen Partnerschaft gleichgeschlechtlicher Paare (im Folgenden „eingetragene Partnerschaft“).
+§ 1. Dieses Bundesgesetz regelt die Begründung, die Wirkungen und die Auflösung der eingetragenen Partnerschaft (im Folgenden „eingetragene Partnerschaft“).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40112703","since":"2010-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40199481","since":"2019-01-01","amended_by":"BGBl. I Nr. 161/2017"} -->
 
 **Wesen der eingetragenen Partnerschaft**
-§ 2. Eine eingetragene Partnerschaft können nur zwei Personen gleichen Geschlechts begründen (eingetragene Partner). Sie verbinden sich damit zu einer Lebensgemeinschaft auf Dauer mit gegenseitigen Rechten und Pflichten.
+§ 2. Eine eingetragene Partnerschaft können nur zwei Personen begründen (eingetragene Partner). Sie verbinden sich damit zu einer Lebensgemeinschaft auf Dauer mit gegenseitigen Rechten und Pflichten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40112704","since":"2010-01-01"} -->
@@ -40,11 +40,11 @@ language_status: "official"
 § 4. Eine eingetragene Partnerschaft kann begründen, wer volljährig und entscheidungsfähig ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40112706","since":"2010-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40199482","since":"2019-01-01","amended_by":"BGBl. I Nr. 161/2017"} -->
 
 **Begründungshindernisse**
 § 5. (1) Eine eingetragene Partnerschaft darf nicht begründet werden
-- 1. zwischen Personen verschiedenen Geschlechts;
+(Anm.: Z 1 aufgehoben durch VfGH, BGBl. I Nr. 161/2017);
 - 2. mit einer Person, die bereits verheiratet ist oder mit einer anderen Person eine noch aufrechte eingetragene Partnerschaft begründet hat;
 - 3. zwischen Verwandten in gerader Linie und zwischen voll- oder halbbürtigen Geschwistern sowie zwischen einem an Kindesstatt angenommenen Kind und seinen Abkömmlingen einerseits und dem Annehmenden andererseits, solange das durch die Annahme begründete Rechtsverhältnis besteht.
 (2) Das Verbot des Abs. 1 Z 2 steht einer Wiederholung der Begründung der eingetragenen Partnerschaft nicht entgegen, wenn die eingetragenen Partner Zweifel an der Gültigkeit oder dem Fortbestand ihrer eingetragenen Partnerschaft hegen.
