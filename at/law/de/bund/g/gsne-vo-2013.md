@@ -29,11 +29,11 @@ language_status: "official"
 - 4. Entgelt für sonstige Leistungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40199935","since":"2018-01-01","amended_by":"BGBl. II Nr. 399/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40210357","since":"2019-01-01","amended_by":"BGBl. II Nr. 355/2018"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieser Verordnung bezeichnet der Ausdruck
-- 1. „Abrechnungsperiode“ grundsätzlich einen Zeitraum von 365 (bzw. 366) Tagen, sofern eine Leistungsmessung durchgeführt wird, kann ein Zeitraum von einem Monat vereinbart werden;
+- 1. „Abrechnungsperiode“ grundsätzlich einen Zeitraum von 365 (bzw. 366) Tagen, sofern eine Leistungsmessung oder eine Messung mit einem Verbrauchsaufzeichnungsmessgerät gemäß § 2 Z 10 Lastprofilverordnung 2018 durchgeführt wird, kann ein Zeitraum von einem Monat vereinbart werden;
 - 2. „Betriebsvolumen“ das vom Gaszähler gemessene Gasvolumen im Betriebszustand;
 - 3. „dynamisch zuordenbare Kapazitäten (DZK)“ eine Kapazität, die lediglich in Kombination mit spezifizierten Ein- bzw. Ausspeisepunkten als feste Kapazität angeboten werden kann, und eine Nutzung im Zusammenhang mit anderen Ein- bzw. Ausspeisepunkten bzw. dem virtuellen Handelspunkt nur auf unterbrechbarer Basis möglich ist (§ 3 Abs. 2 Z 2 Gas-Marktmodell-Verordnung 2012 (GMMO-VO 2012), BGBl. II Nr. 171/2012);
 - 4. „Einspeiser aus inländischer Produktion“ einen Produzenten von Erdgas aus inländischer Produktion, der dieses in ein Netz einspeist;
@@ -46,7 +46,7 @@ language_status: "official"
 - 11. „Staffel“ jenen Mengenbereich gemäß § 10, der durch einen Mindest- und einen Höchstwert pro Abrechnungsperiode definiert wird. Der Tarif kommt für die gesamte Menge einer Abrechnungsperiode zur Anwendung;
 - 11a. „Standardkapazität“ die Kapazität an den Ein- oder Ausspeisepunkten in das bzw. aus dem Verteilergebiet. Sie setzt sich aus einem festen und einem unterbrechbaren Anteil zusammen, wobei die Verfügbarkeit des festen Anteils dynamisch ist und vom aktuellen Absatz im Verteilergebiet abhängt.
 - 12. „Umrechnungsbrennwert“ der bei der Überführung der bestehenden volumensbasierenden Transportverträge auf energiebasierende Ein- und Ausspeiseverträge zur Ermittlung der Kapazität in kWh/h herangezogene Brennwert in kWh/Nm³ (0 °C). Dieser beträgt für das Marktgebiet Ost 11,19 kWh/Nm³ (0 °C);
-- 13. „Verrechnungsbrennwert“ den bei der Verrechnung an Endverbraucher zur Ermittlung der Energiemenge herangezogenen Brennwert in kWh/Nm3. Dieser beträgt für das Marktgebiet Ost 11,30 kWh/Nm3, für das Marktgebiet Tirol 11,27 kWh/Nm3 und für das Marktgebiet Vorarlberg 11,28 kWh/Nm3. Weicht der vom jeweiligen Verteilergebietsmanager veröffentlichte durchschnittliche Monatswert um mehr als 2 % vom verordneten Verrechnungsbrennwert ab, kommt für diesen Zeitraum der veröffentlichte durchschnittliche Monatswert zur Anwendung;
+- 13. „Verrechnungsbrennwert“ den bei der Verrechnung an Endverbraucher zur Ermittlung der Energiemenge herangezogenen Brennwert in kWh/Nm3. Dieser beträgt für das Marktgebiet Ost 11,30 kWh/Nm3, für das Marktgebiet Tirol 11,26 kWh/Nm3 und für das Marktgebiet Vorarlberg 11,27 kWh/Nm3. Weicht der vom jeweiligen Verteilergebietsmanager veröffentlichte durchschnittliche Monatswert um mehr als 2 % vom verordneten Verrechnungsbrennwert ab, kommt für diesen Zeitraum der veröffentlichte durchschnittliche Monatswert zur Anwendung;
 - 14. „vertraglich vereinbarte Höchstleistung“ den technischen oder, sofern vereinbart den vertraglichen Anschlusswert, der den tatsächlichen Kapazitätsbedürfnissen des Netzzugangsberechtigen zu entsprechen hat. Kurzfristige Änderungen des Nutzungsverhaltens berechtigen nicht zu einer Änderung der vertraglich vereinbarten Höchstleistung;
 - 15. „Zählergröße“ das zum 1. Oktober 2002 nach den OIML-Richtlinien R31 und R32 (G-Reihe) der „International Organisation of Legal Metrology“ festgelegte Maß für den minimalen und maximalen Gasdurchfluss in m³/h;
 - 16. „Zählpunkt“ die Einspeise- bzw. Entnahmestelle, an der eine Gasmenge messtechnisch erfasst und registriert wird. Für jede Kundenanlage ist ein Zählpunkt einzurichten, wobei eine Zusammenfassung mehrerer Kundenanlagen zu einem Zählpunkt nicht zulässig ist. Kann aufgrund des Messbereiches einer bestimmten Zählergröße nicht die gesamte in einer Kundenanlage verbrauchte Gasmenge mit einem Messgerät erfasst werden, sind mehrere Messgeräte in einer Messanlage – mit gleichem Druck und einer Anschlussleitung – zur messtechnischen Verbrauchsabgrenzung zu einem Zählpunkt zusammenzufassen;
@@ -191,7 +191,7 @@ Die Fernleitungs- und Verteilernetzbetreiber sind verpflichtet sich wechselseiti
 Bereiche Burgenland, Kärnten, Niederösterreich, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg und Wien: 0,-- €
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40199940","since":"2018-01-01","amended_by":"BGBl. II Nr. 399/2017"} -->
+<!-- {"label":"§ 10","id":"NOR40210358","since":"2019-01-01","amended_by":"BGBl. II Nr. 355/2018"} -->
 
 **Netznutzungsentgelt für Endverbraucher und Netzbetreiber**
 § 10. (1) Für das von Endverbrauchern sowie von Netzbetreibern innerhalb von Netzbereichen zu entrichtende Netznutzungsentgelt im Verteilernetz gemäß § 73 Abs. 2 GWG 2011 werden Entgelte, bestimmt, die, sofern nicht besonders ausgewiesen, in Cent/kWh pro Zählpunkt für den Arbeitspreis bzw. Cent/kWh/h pro Jahr und pro Zählpunkt für den Leistungspreis oder als Pauschale in Cent/Monat pro Zählpunkt angegeben werden. Für Anlagen, die an die Netzebene 1 angeschlossen sind, gelten die Entgelte der Netzebene 2. Ein Wechsel von Netzebene 3 auf Netzebene 2 für bereits an das Netz angeschlossene Anlagen ist nur zulässig, wenn aufgrund einer für den Betrieb der Anlage notwendigen technischen Änderung nachweislich ein Übergabedruck größer 6 bar erforderlich wird.
@@ -212,29 +212,29 @@ Der fünffache Leistungspreis kommt bei einer kurzfristigen Leistungsüberschrei
 - 2. die Leistungsüberschreitung zwischen dem Endverbraucher und dem Verteilernetzbetreiber auf Basis der Allgemeinen Verteilernetzbedingungen vereinbart wurde,
 - 3. die vereinbarte Höchstleistung pro Zählpunkt größer als 50.000 kWh/h ist sowie
 - 4. die Messwerte dem Verteilernetzbetreiber online zur Verfügung stehen.
-(6c) Auf Antrag sind Anlagen, die Regelreserve auf Stromregelreservemärkten bereitstellen, an Tagen, an denen der Regelzonenführer gemäß § 23 Abs. 2 Z 6 ElWOG 2010 die angebotene Regelenergie abruft, unter sinngemäßer Anwendung des Abs. 6a abzurechnen. Die gemessene höchste stündliche Leistung der Tage, an denen Regelenergie abgerufen wird, ist bei der Ermittlung der monatlich gemessenen Höchstleistung nach Abs. 5 nicht zu berücksichtigen. Das Leistungsentgelt gem. Abs. 5 ist um jene Tage mit Regelenergieabruf anteilig zu reduzieren. Der Regelzonenführer hat dem Gasverteilernetzbetreiber, an dessen Netz die Anlage angeschlossen ist, die für die Verrechnung notwendigen Daten zu übermitteln.
+(6c) Auf Antrag sind Anlagen, die Regelreserve auf Stromregelreservemärkten bereitstellen, an Tagen, an denen der Regelzonenführer gemäß § 23 Abs. 2 Z 6 ElWOG 2010 die angebotene Regelenergie abruft, unter sinngemäßer Anwendung des Abs. 6a abzurechnen. Die gemessene höchste stündliche Leistung der Tage, an denen Regelenergie abgerufen wird, ist bei der Ermittlung der monatlich gemessenen Höchstleistung nach Abs. 5 nicht zu berücksichtigen. Das Leistungsentgelt gem. Abs. 5 ist um jene Tage mit Regelenergieabruf anteilig zu reduzieren. Der Regelreserveanbieter hat dem Gasverteilernetzbetreiber, an dessen Netz die Anlage angeschlossen ist, die für die Verrechnung notwendigen Daten zu übermitteln.
 (7) Weicht die tatsächliche Abrechnungsperiode von einem Zeitraum von 365 bzw. 366 Tagen ab, sind die gemäß Abs. 4 zu durchlaufenden Zonen spezifisch auf die entsprechende Abrechnungsperiode gemäß dem anhand der Lastprofilverordnung ermittelten Lastprofil zu aliquotieren. Bei jeder Änderung der Netznutzungsentgelte ist eine Zonenaliquotierung und, wenn der Zählerstand nicht bekannt ist, eine rechnerische Verbrauchsabgrenzung vorzunehmen. Die Aliquotierung der Zonen sowie die rechnerische Verbrauchsabgrenzung sind bei der Verrechnung transparent und nachvollziehbar darzustellen. Der Netzbetreiber stellt im Internet ein Modell zur Darlegung der Berechnungsmethodik zur Verfügung, anhand dessen die Zonenaliquotierung und die rechnerische Verbrauchsabgrenzung nachvollzogen werden kann. Auf Kundenwunsch sind die Tages- und/oder Monatsverbräuche der letzten Abrechnungsperiode auf Basis der rechnerischen Verbrauchsabgrenzung elektronisch oder in Papierform dem Kunden zur Verfügung zu stellen.
 (8) Für das von Endverbrauchern sowie von Netzbetreibern innerhalb von Netzbereichen zu entrichtende Netznutzungsentgelt im Verteilernetz gemäß § 73 Abs. 2 GWG 2011 werden folgende Entgelte bestimmt:
 - 1. Netznutzungsentgelt für die Netzebene 2:
-/Dokumente/Bundesnormen/NOR40199940/image001.png
-/Dokumente/Bundesnormen/NOR40199940/image002.png
-/Dokumente/Bundesnormen/NOR40199940/image003.png
-/Dokumente/Bundesnormen/NOR40199940/image004.png
-/Dokumente/Bundesnormen/NOR40199940/image005.png
-/Dokumente/Bundesnormen/NOR40199940/image006.png
-/Dokumente/Bundesnormen/NOR40199940/image007.png
-/Dokumente/Bundesnormen/NOR40199940/image008.png
-/Dokumente/Bundesnormen/NOR40199940/image009.png
+/Dokumente/Bundesnormen/NOR40210358/image001.png
+/Dokumente/Bundesnormen/NOR40210358/image002.png
+/Dokumente/Bundesnormen/NOR40210358/image003.png
+/Dokumente/Bundesnormen/NOR40210358/image004.png
+/Dokumente/Bundesnormen/NOR40210358/image005.png
+/Dokumente/Bundesnormen/NOR40210358/image006.png
+/Dokumente/Bundesnormen/NOR40210358/image007.png
+/Dokumente/Bundesnormen/NOR40210358/image008.png
+/Dokumente/Bundesnormen/NOR40210358/image009.png
 - 2. Netznutzungsentgelt für die Netzebene 3:
-/Dokumente/Bundesnormen/NOR40199940/image010.png
-/Dokumente/Bundesnormen/NOR40199940/image011.png
-/Dokumente/Bundesnormen/NOR40199940/image012.png
-/Dokumente/Bundesnormen/NOR40199940/image013.png
-/Dokumente/Bundesnormen/NOR40199940/image014.png
-/Dokumente/Bundesnormen/NOR40199940/image015.png
-/Dokumente/Bundesnormen/NOR40199940/image016.png
-/Dokumente/Bundesnormen/NOR40199940/image017.png
-/Dokumente/Bundesnormen/NOR40199940/image018.png
+/Dokumente/Bundesnormen/NOR40210358/image010.png
+/Dokumente/Bundesnormen/NOR40210358/image011.png
+/Dokumente/Bundesnormen/NOR40210358/image012.png
+/Dokumente/Bundesnormen/NOR40210358/image013.png
+/Dokumente/Bundesnormen/NOR40210358/image014.png
+/Dokumente/Bundesnormen/NOR40210358/image015.png
+/Dokumente/Bundesnormen/NOR40210358/image016.png
+/Dokumente/Bundesnormen/NOR40210358/image017.png
+/Dokumente/Bundesnormen/NOR40210358/image018.png
 - 3. Netznutzungsentgelt für die Netzebenen 2 und 3 für öffentliche Anlagen, die zum Betanken von erdgasbetriebenen Fahrzeugen dienen, in den Netzbereichen Burgenland, Kärnten, Niederösterreich, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg und Wien:
 | a) | Pauschale/Jahr | 2 520,-- €/Jahr |
 | b) | Arbeitspreis: | 0,39 ct/kWh. |
@@ -244,7 +244,7 @@ Der fünffache Leistungspreis kommt bei einer kurzfristigen Leistungsüberschrei
 - 3. bis spätestens zum 15. des Monats für den darauf folgenden Monat bekannt gegeben wird, um 100 % des der Einschränkung entsprechenden, monatlichen Leistungspreises.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40199941","since":"2018-01-01","amended_by":"BGBl. II Nr. 399/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40210359","since":"2019-01-01","amended_by":"BGBl. II Nr. 355/2018"} -->
 
 **Netznutzungsentgelt im Verteilernetz an der Marktgebietsgrenze**
 § 11. (1) Für das Netznutzungsentgelt für die Einspeisung in das bzw. für die Ausspeisung aus dem Verteilernetz an der Marktgebietsgrenze werden gemäß § 73 Abs. 4 GWG 2011 Entgelte bestimmt, die, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Ein- bzw. Ausspeisepunkt angegeben werden. Das Entgelt ist vom Netzbenutzer auch dann zu entrichten, wenn für gebuchte Kapazität nicht oder nur teilweise nominiert wird.
@@ -258,7 +258,7 @@ Der fünffache Leistungspreis kommt bei einer kurzfristigen Leistungsüberschrei
 - 3. Laufen: 8,67
 - 4. Simbach: 9,19
 - 5. Gries am Brenner: 7,51
-- 6. Ruggell: 5,86.
+- 6. Ruggell: 7,80.
 (4) Das Entgelt für unterbrechbare Kapazitäten entspricht grundsätzlich dem Entgelt für die gleiche Leistung für Standardkapazität. Im Falle von Unterbrechungen ist dem Netzbenutzer eine Refundierung zu gewähren. Eine allfällige Refundierung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Das vom Verteilernetzbetreiber zu refundierende Entgelt (ERm) errechnet sich anhand der Formel gemäß Anlage 1.
 (5) Das Netznutzungsentgelt für die Einspeisung in das Verteilernetz an der Marktgebietsgrenze bzw. für die Ausspeisung aus dem Verteilernetz an der Marktgebietsgrenze mit einer Laufzeit von weniger als einem Jahr errechnet sich auf Basis der Entgelte (E) gemäß Abs. 2 und 3 anhand der folgenden Formeln:
 - 1. für Quartalsprodukte: (E/365)*Tageszahl des jeweiligen Quartals*1,1;
@@ -267,11 +267,11 @@ Der fünffache Leistungspreis kommt bei einer kurzfristigen Leistungsüberschrei
 Im Falle von impliziten Allokationen gemäß Art. 2 Abs. 4 der Verordnung (EU) Nr. 2017/459 können niedrigere Faktoren angewendet werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40199942","since":"2018-01-01","amended_by":"BGBl. II Nr. 399/2017"} -->
+<!-- {"label":"§ 12","id":"NOR40210360","since":"2019-01-01","amended_by":"BGBl. II Nr. 355/2018"} -->
 
 **Netznutzungsentgelt im Verteilernetz für Speicherunternehmen**
 § 12. (1) Für das Netznutzungsentgelt für die Ausspeisung aus dem Verteilernetz in Speicheranlagen werden gemäß § 73 Abs. 5 GWG 2011 Entgelte bestimmt, die, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Ausspeisepunkt angegeben werden. Das Entgelt ist auch dann zu entrichten, wenn für gebuchte Kapazität nicht oder nur teilweise nominiert wird.
-(2) Das Netznutzungsentgelt für die Ausspeisung aus dem Verteilernetz in Speicheranlagen wird für Verträge mit einer Laufzeit von einem Jahr einheitlich für das gesamte Verteilergebiet, bezogen auf die vertraglich vereinbarte Leistung für Standardkapazitäten wie folgt bestimmt: 0,50
+(2) Das Netznutzungsentgelt für die Ausspeisung aus dem Verteilernetz in Speicheranlagen wird für Verträge mit einer Laufzeit von einem Jahr einheitlich für das gesamte Verteilergebiet, bezogen auf die vertraglich vereinbarte Leistung für Standardkapazitäten wie folgt bestimmt: 0,44
 (3) Das Entgelt für unterbrechbare Kapazitäten entspricht grundsätzlich dem Entgelt für die gleiche Leistung für Standardkapazität. Im Falle von Unterbrechungen ist dem Speicherunternehmen eine Refundierung zu gewähren. Eine allfällige Refundierung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Das vom Verteilernetzbetreiber zu refundierende Entgelt (ERm) errechnet sich anhand der Formel gemäß Anlage 1.
 (4) Das Netznutzungsentgelt für die grenzüberschreitende Nutzung einer Speicheranlage im Verteilernetz gemäß § 4 Abs. 8 Z 1 wird in Cent/kWh/h pro Tag wie folgt bestimmt: 0,83
 Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Minima der gemäß § 4 Abs. 8 Z 1 ermittelten Kontosaldi der Bilanzgruppen eines Gastages in kWh/h. § 4 Abs. 8 bis 11 gelten sinngemäß.
@@ -279,18 +279,18 @@ Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Minima 
 Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Maxima der gemäß § 4 Abs. 8 Z 2 ermittelten Kontosaldi der Bilanzgruppen eines Gastages in kWh/h. § 4 Abs. 8 bis 11 gelten sinngemäß.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40199943","since":"2018-01-01","amended_by":"BGBl. II Nr. 399/2017"} -->
+<!-- {"label":"§ 13","id":"NOR40210361","since":"2019-01-01","amended_by":"BGBl. II Nr. 355/2018"} -->
 
 **Netznutzungsentgelt im Verteilernetz für Produktion und die Erzeugung von biogenen Gasen**
 § 13. (1) Für das Netznutzungsentgelt für die Einspeisung in das Verteilernetz aus Produktion bzw. aus Erzeugung von biogenen Gasen werden gemäß § 73 Abs. 6 GWG 2011 Entgelte bestimmt, die, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Einspeisepunkt angegeben werden. Das Entgelt ist auch dann zu entrichten, wenn für gebuchte Kapazität nicht oder nur teilweise nominiert wird.
 (2) Das Netznutzungsentgelt für die Einspeisung in das Verteilernetz aus Produktion bzw. aus Erzeugung von biogenen Gasen wird für Verträge mit einer Laufzeit von einem Jahr, bezogen auf die vertraglich vereinbarte Leistung für Standardkapazitäten wie folgt bestimmt:
 - 1. Einspeisung aus Produktion im Netzbereich Niederösterreich: 0,36;
-- 2. Einspeisung aus Produktion im Netzbereich Oberösterreich: 0,32;
-- 3. Einspeisung aus Produktion im Netzbereich Salzburg: 1,09;
+- 2. Einspeisung aus Produktion im Netzbereich Oberösterreich: 0,29;
+- 3. Einspeisung aus Produktion im Netzbereich Salzburg: 1,46;
 - 4. Einspeisung aus Erzeugung von biogenen Gasen in allen Netzbereichen: 0,12.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40199944","since":"2018-01-01","amended_by":"BGBl. II Nr. 399/2017"} -->
+<!-- {"label":"§ 14","id":"NOR40210362","since":"2019-01-01","amended_by":"BGBl. II Nr. 355/2018"} -->
 
 **Kostenwälzung**
 § 14. (1) Die Kosten der Netzebene 1 des jeweiligen Netzbetreibers sind unter Berücksichtigung der Erlöse der Netzebene 1 auf die Netzebene 2 zu überwälzen und werden somit Bestandteil der Kosten der Netzebene 2 für jeden Netzbereich. Die Wälzung der Kosten der Netzebene 1 zur Ermittlung der Kosten der Netzebene 1 je Netzbereich erfolgt nach der Maßgabe von zwei Verfahren gemäß Abs. 2 und 3, wobei die Verfahren im Verhältnis 50:50 gewichtet werden. Die Ausgangsbasis bilden die jeweiligen Kosten der Netzebene 1 eines Netzbereiches, die im Verfahren gemäß § 69 GWG 2011 festgestellt wurden.
@@ -301,14 +301,14 @@ Die Verrechnung des Netznutzungsentgelts erfolgt auf Basis der Summe der Maxima 
 (6) In Marktgebieten ohne Verteilerleitungen der Netzebene 1 finden lediglich die Abs. 4 und 5 Anwendung mit der Maßgabe, dass die Kosten des Verteilergebietsmanagers gemäß § 74 GWG 2011 im Verhältnis 70 % nach transportierter Leistung (Netto-Leistung, kWh/h) und 30 % nach verbrauchter Arbeit (Brutto-Arbeit, kWh) im Netzbereich verteilt werden.
 (7) Die Aufteilung der Kosten gemäß Abs. 1 bis 6 auf die einzelnen Netzbereiche führt zu folgenden Nettozahlungen in TEUR. Die Nettozahlungen sind Jahresbeträge und werden in zwölf gleichen Teilbeträgen monatlich in Rechnung gestellt.
 - 1. Marktgebiet Ost:
-/Dokumente/Bundesnormen/NOR40199944/image001.png
+/Dokumente/Bundesnormen/NOR40210362/image001.png
 - 2. Marktgebiet Tirol:
-  - a) TIGAS-Erdgas Tirol GmbH zahlt an Austrian Gas Grid Management AG: 2.627,2;
-  - b) EVA-Erdgasversorgung Ausserfern GmbH zahlt an Austrian Gas Grid Management AG: 89,7.
-- 3. Marktgebiet Vorarlberg: Die Vorarlberger Energienetze GmbH zahlt an Austrian Gas Grid Management AG: 3.258,2
+  - a) TIGAS-Erdgas Tirol GmbH zahlt an Austrian Gas Grid Management AG: 3.409,3;
+  - b) EVA-Erdgasversorgung Ausserfern GmbH zahlt an Austrian Gas Grid Management AG: 123,7.
+- 3. Marktgebiet Vorarlberg: Die Vorarlberger Energienetze GmbH zahlt an Austrian Gas Grid Management AG: 4.544,2
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40210363","since":"2018-12-21","amended_by":"BGBl. II Nr. 355/2018"} -->
+<!-- {"label":"§ 15","id":"NOR40210367","since":"2019-01-01","amended_by":"BGBl. II Nr. 355/2018"} -->
 
 **Entgelt für Messleistungen**
 § 15. (1) Die gemäß § 77 GWG 2011 festgesetzten Entgelte für Messleistungen sind Höchstpreise, sofern nicht anders ausgewiesen je Monat und gelten für die jeweils eingesetzte Art der Messung, welche die Gasmenge in m3, Nm3 oder kWh erfasst. Soweit Messeinrichtungen von Kunden mit Lastprofilzählern selbst beigestellt werden, ist das Entgelt für Messleistungen entsprechend zu vermindern. Für Geräte im Zusammenhang mit Messleistungen, die nicht in Abs. 6 genannt werden und die im Eigentum des Netzbetreibers stehen, dürfen höchstens 1,5 % des Wertes dieser Geräte je Monat als Entgelt für die Beistellung, den Betrieb und die Eichung der Messgeräte verrechnet werden. Messleistungen sind im Rahmen dieser Höchstpreise aufwandsorientiert zu verrechnen. Ist der Abrechnungszeitraum kürzer oder länger als ein Monat, ist das Messentgelt tageweise zu aliquotieren.
@@ -381,20 +381,20 @@ Für Drehkolbengaszähler welche als intelligentes Messgerät Verwendung finden,
 (4) Nimmt der Netzbetreiber bei der Verrechnung des Netzzutrittsentgelts eine Pauschalierung gemäß § 75 Abs. 2 GWG 2011 für vergleichbare Netzbenutzer vor, sind die zur Anwendung kommenden Pauschalen in geeigneter Form, etwa im Internet, zu veröffentlichen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40199946","since":"2018-01-01","amended_by":"BGBl. II Nr. 399/2017"} -->
+<!-- {"label":"§ 17","id":"NOR40210364","since":"2019-01-01","amended_by":"BGBl. II Nr. 355/2018"} -->
 
 **Ausgleichszahlungen**
 § 17. (1) Die Ausgleichszahlungen werden als Nettozahlungen in TEUR, die Jahresbeträge darstellen, festgelegt und sind in zwölf gleichen Teilbeträgen monatlich zu leisten.
 (2) Für den Netzbereich Kärnten werden folgende Ausgleichszahlungen festgelegt:
-KNG-Kärnten Netz GmbH zahlt an Energie Klagenfurt GmbH: 114,8.
+KNG-Kärnten Netz GmbH zahlt an Energie Klagenfurt GmbH: 136,8.
 (3) Für den Netzbereich Oberösterreich werden folgende Ausgleichszahlungen festgelegt:
-/Dokumente/Bundesnormen/NOR40199946/image001.png
+/Dokumente/Bundesnormen/NOR40210364/image001.png
 (4) Für den Netzbereich Steiermark werden folgende Ausgleichszahlungen festgelegt:
-/Dokumente/Bundesnormen/NOR40199946/image002.png
+/Dokumente/Bundesnormen/NOR40210364/image002.png
 (5) Für den Netzbereich Tirol werden folgende Ausgleichszahlungen festgelegt:
-TIGAS-Erdgas Tirol GmbH zahlt an EVA-Erdgasversorgung Ausserfern GmbH: 975,9.
+TIGAS-Erdgas Tirol GmbH zahlt an EVA-Erdgasversorgung Ausserfern GmbH: 1.010,8.
 (6) Für den Netzbereich Vorarlberg werden folgende Ausgleichszahlungen festgelegt:
-Die Stadtwerke Bregenz GmbH zahlt an Vorarlberger Energienetze GmbH: 288,9.
+Die Stadtwerke Bregenz GmbH zahlt an Vorarlberger Energienetze GmbH: 597,4.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40189072","since":"2017-01-01","amended_by":"BGBl. II Nr. 425/2016"} -->
@@ -421,24 +421,13 @@ Die Stadtwerke Bregenz GmbH zahlt an Vorarlberger Energienetze GmbH: 288,9.
 (2) Die Entgelte gemäß Abs. 1 Z 4 lit. b sind monatlich verrechenbar, Abs. 1 Z 1 bis 3 und Abs. 1 Z 4 lit. c sind jeweils im Anlassfall verrechenbar.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40199947","since":"2018-01-01","amended_by":"BGBl. II Nr. 399/2017"} -->
+<!-- {"label":"§ 19","id":"NOR40210365","since":"2019-01-01","amended_by":"BGBl. II Nr. 355/2018"} -->
 
 **4. Teil**
 **Entgelt für Verteilergebietsmanager**
 **Höhe und Weiterverrechnung des Entgelts für Verteilergebietsmanager**
 § 19. Die zu bezahlenden Anteile am jährlichen Entgelt für den Verteilergebietsmanager werden in TEUR wie folgt bestimmt. Die Entrichtung des Entgelts an den Verteilergebietsmanager erfolgt in zwölf gleichen monatlichen Teilbeträgen:
-- 1. Verteilergebiet Ost:
-  - a) für den Netzbereich Oberösterreich die Netz Oberösterreich GmbH: 2.237,4;
-  - b) für den Netzbereich Niederösterreich die Netz Niederösterreich GmbH: 1.678,4;
-  - c) für den Netzbereich Steiermark die Energienetze Steiermark GmbH: 1.301,8;
-  - d) für den Netzbereich Burgenland die Netz Burgenland GmbH: 226,3;
-  - e) für den Netzbereich Kärnten die KNG- Kärnten Netz GmbH: 228,6;
-  - f) für den Netzbereich Salzburg die Salzburg Netz GmbH: 325,8;
-  - g) für den Netzbereich Wien die Wiener Netze GmbH: 1.976,0.
-- 2. Verteilergebiet Tirol:
-  - a) für den Netzbereich Tirol die TIGAS-Erdgas Tirol GmbH: 486,0.
-- 3. Verteilergebiet Vorarlberg:
-  - a) für den Netzbereich Vorarlberg die Vorarlberger Energienetze GmbH: 326,7.
+/Dokumente/Bundesnormen/NOR40210365/image001.png
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40189074","since":"2017-01-01","amended_by":"BGBl. II Nr. 425/2016"} -->
