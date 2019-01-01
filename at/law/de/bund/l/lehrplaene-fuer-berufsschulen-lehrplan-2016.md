@@ -220,13 +220,13 @@ language_status: "official"
 | Zimmereitechnik | Anlage 165 |
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40186261","since":"2016-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40207717","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Rahmenlehrpläne**
-§ 2. Soweit in einer Anlage ein Rahmen für die Gesamtstundenanzahl oder für die Stundenanzahl eines Unterrichtsgegenstandes festgelegt ist, haben die Landesschulräte gemäß § 6 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, das Stundenausmaß innerhalb dieses Rahmens durch zusätzliche Lehrplanbestimmungen festzulegen. Die Festlegung hat die Bedürfnisse der schulischen Ausbildung im Hinblick auf die betriebliche Ausbildung im betreffenden Bundesland sowie die wirtschaftliche Situation der Region zu berücksichtigen. Hiezu sind Stellungnahmen der Kammer für Arbeiter und Angestellte sowie der Wirtschaftskammer des Landes einzuholen.
+§ 2. Soweit in einer Anlage ein Rahmen für die Gesamtstundenanzahl oder für die Stundenanzahl eines Unterrichtsgegenstandes festgelegt ist, hat die Bildungsdirektion gemäß § 6 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, das Stundenausmaß innerhalb dieses Rahmens durch zusätzliche Lehrplanbestimmungen festzulegen. Die Festlegung hat die Bedürfnisse der schulischen Ausbildung im Hinblick auf die betriebliche Ausbildung im betreffenden Bundesland sowie die wirtschaftliche Situation der Region zu berücksichtigen. Hiezu sind Stellungnahmen der Kammer für Arbeiter und Angestellte sowie der Wirtschaftskammer des Landes einzuholen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40207718","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40207918","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Zusätzliche Lehrplanbestimmungen**
 § 3. (1) Soweit dies nicht bereits durch die in § 1 genannten Rahmenlehrpläne erfolgt, haben die Landesschulräte das Stundenausmaß sowie den Lehrstoff der einzelnen Unterrichtsgegenstände der in § 1 genannten Lehrpläne durch zusätzliche Lehrplanbestimmungen im vorgesehenen Rahmen auf die einzelnen Schulstufen aufzuteilen. Der Lehrstoff ist möglichst auf alle vorgesehenen Schulstufen aufzuteilen und kann näher detailliert werden. Darüber hinaus können auch die in den Bildungs- und Lehraufgaben definierten Lernergebnisse auf die einzelnen Schulstufen aufgeteilt und unter Berücksichtigung der Kompetenzstufen „Wiedergeben“, „Verstehen“, „Anwenden“, „Analysieren und Interpretieren“ sowie „Entwickeln“ näher detailliert werden.
@@ -242,12 +242,12 @@ language_status: "official"
 (10) Die Bildungsdirektion wird ermächtigt, für Schülerinnen und Schüler mit mangelnder Kenntnis der Unterrichtssprache Abweichungen von den Lehrplänen unter Berücksichtigung der sprachlichen Einschränkung, geeigneter Förderungsmöglichkeiten sowie der grundsätzlichen Aufgabe der Berufsschule vorzunehmen. Für den Unterricht im Rahmen von Deutschförderkursen werden die Landesschulräte ermächtigt, festzulegen, dass die Vermittlung der Kenntnis der Unterrichtssprache auf Basis des pädagogisch-didaktischen Konzepts des Pflichtgegenstandes Berufsbezogene Fremdsprache zu erfolgen hat.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40186263","since":"2016-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR40207719","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Verlängerte Lehre und Teilqualifikation gemäß § 8b Abs. 1 und 2 des Berufsausbildungsgesetzes**
-§ 4. (1) Die Landesschulräte werden ermächtigt, zusätzliche Lehrplanbestimmungen für Berufsschülerinnen und Berufsschüler, die gemäß § 8b Abs. 1 und 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, ausgebildet werden, zu erlassen.
+§ 4. (1) Die Bildungsdirektion wird ermächtigt, zusätzliche Lehrplanbestimmungen für Berufsschülerinnen und Berufsschüler, die gemäß § 8b Abs. 1 und 2 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, ausgebildet werden, zu erlassen.
 (2) Für Personen, die gemäß § 8b Abs. 1 des Berufsausbildungsgesetzes ausgebildet werden, findet grundsätzlich der Lehrplan des gewählten Lehrberufes Anwendung. Für Personen, die gemäß § 8b Abs. 2 des Berufsausbildungsgesetzes ausgebildet werden, finden Teile des Lehrplans des gewählten Lehrberufes sowie allenfalls Teile von anderen Lehrplänen Anwendung.
-(3) Im Rahmen der zusätzlichen Lehrplanbestimmungen haben die Landesschulräte unter Bedachtnahme auf die gemäß § 8b Abs. 8 des Berufsausbildungsgesetzes festgelegten Ausbildungsziele und -inhalte sowie auf die persönlichen Fähigkeiten und Bedürfnisse der Berufsschülerinnen und Berufsschüler individuell oder nach Möglichkeit auch generell
+(3) Im Rahmen der zusätzlichen Lehrplanbestimmungen hat die Bildungsdirektion unter Bedachtnahme auf die gemäß § 8b Abs. 8 des Berufsausbildungsgesetzes festgelegten Ausbildungsziele und -inhalte sowie auf die persönlichen Fähigkeiten und Bedürfnisse der Berufsschülerinnen und Berufsschüler individuell oder nach Möglichkeit auch generell
 - 1. die Bildungs- und Lehraufgaben, die Lehrstoffe und das Stundenausmaß in den einzelnen Pflichtgegenständen sowie
 - 2. an Stelle von Pflichtgegenständen verbindliche Übungen unter entsprechender Adaptierung der Bildungs- und Lehraufgaben, der Lehrstoffe und des Stundenausmaßes
 festzulegen. Darüber hinaus können zur Erlangung der festgelegten Ausbildungsziele und -inhalte sowie den persönlichen Fähigkeiten und Bedürfnissen der Schülerinnen und Schüler entsprechend unverbindliche Übungen und Freigegenstände festgelegt werden.
@@ -260,13 +260,13 @@ festzulegen. Darüber hinaus können zur Erlangung der festgelegten Ausbildungsz
 § 5. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40196320","since":"2017-09-01","amended_by":"BGBl. II Nr. 212/2017"} -->
+<!-- {"label":"§ 5a","id":"NOR40207720","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Kundmachung von Verordnungen**
-§ 5a. Die Verordnungen der Landesschulräte auf Grund dieser Verordnung in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung der durchzuführenden Verordnung folgt; sie dürfen jedoch nicht vor der betreffenden durchzuführenden Bestimmung in Kraft gesetzt werden.
+§ 5a. Die Verordnungen der Bildungsdirektion auf Grund dieser Verordnung in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung der durchzuführenden Verordnung folgt; sie dürfen jedoch nicht vor der betreffenden durchzuführenden Bestimmung in Kraft gesetzt werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40207721","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40207919","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Inkrafttreten; Außerkraftreten**
 § 6. (1) Die Landesschulräte werden gemäß § 6 Abs. 1 des Schulorganisationsgesetzes ermächtigt, die in den nachstehenden Absätzen vorgesehenen Inkrafttretenstermine um bis zu einem Jahr zu verschieben, soweit dies aus organisatorischen Gründen (zB aus Gründen der Lehrerinnen- und Lehrerversorgung oder aus räumlichen Gründen) erforderlich ist. Gleichzeitig ist ein in diesem Zusammenhang allenfalls erforderliches Verschieben des Außerkrafttretens von Anlagen gemäß den nachstehenden Absätzen vorzunehmen.
@@ -311,7 +311,7 @@ Siehe die Bekanntmachung BGBl. II Nr. 201/2004 in der geltenden Fassung.
 Siehe die Bekanntmachung BGBl. II Nr. 194/2014 in der geltenden Fassung.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40207722","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 1","id":"NOR40207929","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 1**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -1067,7 +1067,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40207723","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 2","id":"NOR40207930","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 2**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -1874,7 +1874,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40207724","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 3","id":"NOR40207931","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 3**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -2608,7 +2608,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40207725","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 4","id":"NOR40207932","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 4**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -3336,7 +3336,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40207726","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 5","id":"NOR40207933","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 5**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -4050,7 +4050,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40207727","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 6","id":"NOR40207934","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 6**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -4977,7 +4977,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40207728","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 7","id":"NOR40207935","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 7**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -5651,7 +5651,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40207729","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 8","id":"NOR40207936","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 8**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -6458,7 +6458,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40207730","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 9","id":"NOR40207937","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 9**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -7144,7 +7144,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR40207731","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 10","id":"NOR40207938","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 10**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -7907,7 +7907,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 11
-<!-- {"label":"Anl. 11","id":"NOR40207732","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 11","id":"NOR40207939","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 11**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -8612,7 +8612,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 12
-<!-- {"label":"Anl. 12","id":"NOR40207733","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 12","id":"NOR40207940","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 12**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -9369,7 +9369,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 13
-<!-- {"label":"Anl. 13","id":"NOR40207734","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 13","id":"NOR40207941","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 13**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -10085,7 +10085,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 14
-<!-- {"label":"Anl. 14","id":"NOR40207735","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 14","id":"NOR40207942","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 14**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -10896,7 +10896,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 15
-<!-- {"label":"Anl. 15","id":"NOR40207736","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 15","id":"NOR40207943","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 15**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -11620,7 +11620,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 16
-<!-- {"label":"Anl. 16","id":"NOR40207737","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 16","id":"NOR40207944","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 16**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -12306,7 +12306,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 17
-<!-- {"label":"Anl. 17","id":"NOR40207738","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 17","id":"NOR40207945","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 17**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -13089,7 +13089,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 18
-<!-- {"label":"Anl. 18","id":"NOR40207739","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 18","id":"NOR40207946","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 18**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -13856,7 +13856,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 19
-<!-- {"label":"Anl. 19","id":"NOR40207740","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 19","id":"NOR40207947","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 19**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -14633,7 +14633,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 20
-<!-- {"label":"Anl. 20","id":"NOR40207741","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 20","id":"NOR40207948","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 20**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -15409,7 +15409,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 21
-<!-- {"label":"Anl. 21","id":"NOR40207742","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 21","id":"NOR40207949","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 21**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -16189,7 +16189,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 22
-<!-- {"label":"Anl. 22","id":"NOR40207743","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 22","id":"NOR40207950","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 22**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -16925,7 +16925,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 23
-<!-- {"label":"Anl. 23","id":"NOR40207744","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 23","id":"NOR40207951","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 23**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -18391,7 +18391,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 25
-<!-- {"label":"Anl. 25","id":"NOR40207746","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 25","id":"NOR40207952","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 25**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -19122,7 +19122,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 26
-<!-- {"label":"Anl. 26","id":"NOR40207747","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 26","id":"NOR40207953","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 26**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -19874,7 +19874,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 27
-<!-- {"label":"Anl. 27","id":"NOR40207748","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 27","id":"NOR40207954","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 27**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -20594,7 +20594,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 28
-<!-- {"label":"Anl. 28","id":"NOR40207749","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 28","id":"NOR40207955","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 28**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -21421,7 +21421,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 29
-<!-- {"label":"Anl. 29","id":"NOR40207750","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 29","id":"NOR40207956","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 29**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -22248,7 +22248,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 30
-<!-- {"label":"Anl. 30","id":"NOR40207751","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 30","id":"NOR40207957","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 30**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -23038,7 +23038,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 31
-<!-- {"label":"Anl. 31","id":"NOR40207752","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 31","id":"NOR40207958","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 31**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -23746,7 +23746,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 32
-<!-- {"label":"Anl. 32","id":"NOR40207753","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 32","id":"NOR40207959","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 32**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -24852,7 +24852,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 33
-<!-- {"label":"Anl. 33","id":"NOR40207754","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 33","id":"NOR40207960","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 33**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -25788,7 +25788,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 34
-<!-- {"label":"Anl. 34","id":"NOR40207755","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 34","id":"NOR40207961","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 34**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -26575,7 +26575,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 35
-<!-- {"label":"Anl. 35","id":"NOR40207756","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 35","id":"NOR40207962","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 35**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -27362,7 +27362,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 36
-<!-- {"label":"Anl. 36","id":"NOR40207757","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 36","id":"NOR40207963","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 36**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -28083,7 +28083,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 37
-<!-- {"label":"Anl. 37","id":"NOR40207758","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 37","id":"NOR40207964","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 37**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -28818,7 +28818,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 38
-<!-- {"label":"Anl. 38","id":"NOR40207759","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 38","id":"NOR40207965","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 38**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -29585,7 +29585,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 39
-<!-- {"label":"Anl. 39","id":"NOR40207760","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 39","id":"NOR40207966","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 39**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -30290,7 +30290,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 40
-<!-- {"label":"Anl. 40","id":"NOR40207761","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 40","id":"NOR40207967","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 40**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -31023,7 +31023,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 41
-<!-- {"label":"Anl. 41","id":"NOR40207762","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 41","id":"NOR40207968","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 41**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -31798,7 +31798,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 42
-<!-- {"label":"Anl. 42","id":"NOR40207763","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 42","id":"NOR40207969","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 42**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -32529,7 +32529,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 43
-<!-- {"label":"Anl. 43","id":"NOR40207764","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 43","id":"NOR40207970","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 43**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -33214,7 +33214,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 44
-<!-- {"label":"Anl. 44","id":"NOR40207765","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 44","id":"NOR40207971","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 44**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -33910,7 +33910,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 45
-<!-- {"label":"Anl. 45","id":"NOR40207766","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 45","id":"NOR40207972","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 45**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -34572,7 +34572,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 46
-<!-- {"label":"Anl. 46","id":"NOR40207767","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 46","id":"NOR40207973","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 46**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -35305,7 +35305,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 47
-<!-- {"label":"Anl. 47","id":"NOR40207768","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 47","id":"NOR40207974","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 47**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -36269,7 +36269,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 48
-<!-- {"label":"Anl. 48","id":"NOR40207769","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 48","id":"NOR40207975","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 48**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -36964,7 +36964,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 49
-<!-- {"label":"Anl. 49","id":"NOR40207770","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 49","id":"NOR40207976","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 49**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -37658,7 +37658,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 50
-<!-- {"label":"Anl. 50","id":"NOR40207771","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 50","id":"NOR40207977","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 50**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -38412,7 +38412,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 51
-<!-- {"label":"Anl. 51","id":"NOR40207772","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 51","id":"NOR40207978","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 51**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -39131,7 +39131,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 52
-<!-- {"label":"Anl. 52","id":"NOR40207773","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 52","id":"NOR40207979","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 52**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -39861,7 +39861,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 53
-<!-- {"label":"Anl. 53","id":"NOR40207774","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 53","id":"NOR40207980","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 53**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -40526,7 +40526,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 54
-<!-- {"label":"Anl. 54","id":"NOR40207775","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 54","id":"NOR40207981","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 54**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -41191,7 +41191,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 55
-<!-- {"label":"Anl. 55","id":"NOR40207776","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 55","id":"NOR40207982","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 55**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -41856,7 +41856,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 56
-<!-- {"label":"Anl. 56","id":"NOR40207777","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 56","id":"NOR40207983","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 56**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -42694,7 +42694,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 57
-<!-- {"label":"Anl. 57","id":"NOR40207778","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 57","id":"NOR40207984","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 57**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -43405,7 +43405,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 58
-<!-- {"label":"Anl. 58","id":"NOR40207779","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 58","id":"NOR40207985","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 58**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -44189,7 +44189,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 59
-<!-- {"label":"Anl. 59","id":"NOR40207780","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 59","id":"NOR40207986","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 59**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -44945,7 +44945,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 60
-<!-- {"label":"Anl. 60","id":"NOR40207781","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 60","id":"NOR40207987","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 60**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -45652,7 +45652,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 61
-<!-- {"label":"Anl. 61","id":"NOR40207782","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 61","id":"NOR40207988","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 61**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -46359,7 +46359,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 62
-<!-- {"label":"Anl. 62","id":"NOR40207783","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 62","id":"NOR40207989","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 62**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -47132,7 +47132,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 63
-<!-- {"label":"Anl. 63","id":"NOR40207784","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 63","id":"NOR40207990","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 63**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -47885,7 +47885,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 64
-<!-- {"label":"Anl. 64","id":"NOR40207785","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 64","id":"NOR40207991","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 64**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -48917,7 +48917,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 65
-<!-- {"label":"Anl. 65","id":"NOR40207786","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 65","id":"NOR40207992","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 65**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -49659,7 +49659,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 66
-<!-- {"label":"Anl. 66","id":"NOR40207787","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 66","id":"NOR40207993","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 66**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -50463,7 +50463,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 67
-<!-- {"label":"Anl. 67","id":"NOR40207788","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 67","id":"NOR40207994","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 67**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -51175,7 +51175,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 68
-<!-- {"label":"Anl. 68","id":"NOR40207789","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 68","id":"NOR40207995","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 68**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -51973,7 +51973,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 69
-<!-- {"label":"Anl. 69","id":"NOR40207790","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 69","id":"NOR40207996","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 69**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -52640,7 +52640,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 70
-<!-- {"label":"Anl. 70","id":"NOR40207791","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 70","id":"NOR40207997","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 70**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -53354,7 +53354,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 71
-<!-- {"label":"Anl. 71","id":"NOR40207792","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 71","id":"NOR40207998","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 71**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -54254,7 +54254,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 72
-<!-- {"label":"Anl. 72","id":"NOR40207793","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 72","id":"NOR40207999","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 72**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -54954,7 +54954,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 73
-<!-- {"label":"Anl. 73","id":"NOR40207794","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 73","id":"NOR40208000","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 73**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -56057,7 +56057,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 74
-<!-- {"label":"Anl. 74","id":"NOR40207795","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 74","id":"NOR40208001","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 74**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -56846,7 +56846,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 75
-<!-- {"label":"Anl. 75","id":"NOR40207796","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 75","id":"NOR40208002","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 75**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -57603,7 +57603,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 76
-<!-- {"label":"Anl. 76","id":"NOR40207797","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 76","id":"NOR40208003","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 76**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -58364,7 +58364,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 77
-<!-- {"label":"Anl. 77","id":"NOR40207798","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 77","id":"NOR40208004","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 77**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -59065,7 +59065,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 78
-<!-- {"label":"Anl. 78","id":"NOR40207799","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 78","id":"NOR40208005","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 78**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -59982,7 +59982,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 79
-<!-- {"label":"Anl. 79","id":"NOR40207800","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 79","id":"NOR40208006","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 79**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -60670,7 +60670,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 80
-<!-- {"label":"Anl. 80","id":"NOR40207801","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 80","id":"NOR40208007","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 80**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -61658,7 +61658,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 81
-<!-- {"label":"Anl. 81","id":"NOR40207802","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 81","id":"NOR40208008","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 81**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -62504,7 +62504,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 82
-<!-- {"label":"Anl. 82","id":"NOR40207803","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 82","id":"NOR40208009","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 82**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -63192,7 +63192,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 83
-<!-- {"label":"Anl. 83","id":"NOR40207804","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 83","id":"NOR40208010","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 83**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -64009,7 +64009,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 84
-<!-- {"label":"Anl. 84","id":"NOR40207805","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 84","id":"NOR40208011","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 84**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -64872,7 +64872,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 85
-<!-- {"label":"Anl. 85","id":"NOR40207806","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 85","id":"NOR40208012","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 85**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -65566,7 +65566,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 86
-<!-- {"label":"Anl. 86","id":"NOR40207807","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 86","id":"NOR40208013","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 86**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -66255,7 +66255,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 87
-<!-- {"label":"Anl. 87","id":"NOR40207808","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 87","id":"NOR40208014","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 87**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -67051,7 +67051,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 88
-<!-- {"label":"Anl. 88","id":"NOR40207809","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 88","id":"NOR40208015","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 88**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -68225,7 +68225,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 89
-<!-- {"label":"Anl. 89","id":"NOR40207810","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 89","id":"NOR40208016","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 89**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -68935,7 +68935,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 90
-<!-- {"label":"Anl. 90","id":"NOR40207811","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 90","id":"NOR40208017","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 90**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -69640,7 +69640,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 91
-<!-- {"label":"Anl. 91","id":"NOR40207812","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 91","id":"NOR40208018","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 91**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -70345,7 +70345,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 92
-<!-- {"label":"Anl. 92","id":"NOR40207813","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 92","id":"NOR40208019","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 92**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -71086,7 +71086,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 93
-<!-- {"label":"Anl. 93","id":"NOR40207814","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 93","id":"NOR40208020","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 93**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -71826,7 +71826,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 94
-<!-- {"label":"Anl. 94","id":"NOR40207815","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 94","id":"NOR40208021","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 94**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -72568,7 +72568,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 95
-<!-- {"label":"Anl. 95","id":"NOR40207816","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 95","id":"NOR40208022","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 95**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -73277,7 +73277,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 96
-<!-- {"label":"Anl. 96","id":"NOR40207817","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 96","id":"NOR40208023","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 96**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -74751,7 +74751,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 97
-<!-- {"label":"Anl. 97","id":"NOR40207818","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 97","id":"NOR40208024","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 97**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -75445,7 +75445,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 98
-<!-- {"label":"Anl. 98","id":"NOR40207819","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 98","id":"NOR40208025","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 98**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -76330,7 +76330,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 99
-<!-- {"label":"Anl. 99","id":"NOR40207820","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 99","id":"NOR40208026","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 99**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -77082,7 +77082,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 100
-<!-- {"label":"Anl. 100","id":"NOR40207821","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 100","id":"NOR40208027","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 100**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -77818,7 +77818,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 101
-<!-- {"label":"Anl. 101","id":"NOR40207822","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 101","id":"NOR40208028","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 101**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -78604,7 +78604,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 102
-<!-- {"label":"Anl. 102","id":"NOR40207823","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 102","id":"NOR40208029","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 102**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -79286,7 +79286,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 103
-<!-- {"label":"Anl. 103","id":"NOR40207824","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 103","id":"NOR40208030","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 103**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -79970,7 +79970,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 104
-<!-- {"label":"Anl. 104","id":"NOR40207825","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 104","id":"NOR40208031","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 104**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -80716,7 +80716,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 105
-<!-- {"label":"Anl. 105","id":"NOR40207826","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 105","id":"NOR40208032","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 105**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -81430,7 +81430,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 106
-<!-- {"label":"Anl. 106","id":"NOR40207827","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 106","id":"NOR40208033","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 106**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -82113,7 +82113,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 107
-<!-- {"label":"Anl. 107","id":"NOR40207828","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 107","id":"NOR40208034","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 107**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -82897,7 +82897,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 108
-<!-- {"label":"Anl. 108","id":"NOR40207829","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 108","id":"NOR40208035","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 108**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -83602,7 +83602,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 109
-<!-- {"label":"Anl. 109","id":"NOR40207830","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 109","id":"NOR40208036","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 109**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -84311,7 +84311,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 110
-<!-- {"label":"Anl. 110","id":"NOR40207831","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 110","id":"NOR40208037","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 110**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -85020,7 +85020,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 111
-<!-- {"label":"Anl. 111","id":"NOR40207832","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 111","id":"NOR40208038","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 111**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -85797,7 +85797,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 112
-<!-- {"label":"Anl. 112","id":"NOR40207833","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 112","id":"NOR40208039","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 112**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -86639,7 +86639,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 113
-<!-- {"label":"Anl. 113","id":"NOR40207834","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 113","id":"NOR40208040","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 113**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -87339,7 +87339,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 114
-<!-- {"label":"Anl. 114","id":"NOR40207835","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 114","id":"NOR40208041","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 114**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -88069,7 +88069,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 115
-<!-- {"label":"Anl. 115","id":"NOR40207836","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 115","id":"NOR40208042","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 115**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -88752,7 +88752,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 116
-<!-- {"label":"Anl. 116","id":"NOR40207837","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 116","id":"NOR40208043","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 116**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -89548,7 +89548,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 117
-<!-- {"label":"Anl. 117","id":"NOR40207838","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 117","id":"NOR40208044","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 117**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -90364,7 +90364,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 118
-<!-- {"label":"Anl. 118","id":"NOR40207839","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 118","id":"NOR40208045","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 118**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -91024,7 +91024,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 119
-<!-- {"label":"Anl. 119","id":"NOR40207840","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 119","id":"NOR40208046","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 119**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -91730,7 +91730,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 120
-<!-- {"label":"Anl. 120","id":"NOR40207841","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 120","id":"NOR40208047","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 120**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -92528,7 +92528,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 121
-<!-- {"label":"Anl. 121","id":"NOR40207842","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 121","id":"NOR40208048","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 121**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -93323,7 +93323,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 122
-<!-- {"label":"Anl. 122","id":"NOR40207843","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 122","id":"NOR40208049","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 122**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -94058,7 +94058,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 123
-<!-- {"label":"Anl. 123","id":"NOR40207844","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 123","id":"NOR40208050","since":"2019-01-01"} -->
 
 **Anlage 123**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -94092,7 +94092,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Bautechnik“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -94861,7 +94861,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 124
-<!-- {"label":"Anl. 124","id":"NOR40207845","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 124","id":"NOR40208051","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 124**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -95598,7 +95598,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 125
-<!-- {"label":"Anl. 125","id":"NOR40207846","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 125","id":"NOR40208052","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 125**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -96283,7 +96283,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 126
-<!-- {"label":"Anl. 126","id":"NOR40207847","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 126","id":"NOR40208053","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 126**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -96968,7 +96968,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 127
-<!-- {"label":"Anl. 127","id":"NOR40207848","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 127","id":"NOR40208054","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 127**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -97779,7 +97779,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 128
-<!-- {"label":"Anl. 128","id":"NOR40207849","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 128","id":"NOR40208055","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 128**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -98525,7 +98525,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 129
-<!-- {"label":"Anl. 129","id":"NOR40207850","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 129","id":"NOR40208056","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 129**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -99361,7 +99361,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 130
-<!-- {"label":"Anl. 130","id":"NOR40207851","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 130","id":"NOR40208057","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 130**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -100141,7 +100141,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 131
-<!-- {"label":"Anl. 131","id":"NOR40207852","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 131","id":"NOR40208058","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 131**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -100921,7 +100921,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 132
-<!-- {"label":"Anl. 132","id":"NOR40207853","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 132","id":"NOR40208059","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 132**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -101657,7 +101657,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 133
-<!-- {"label":"Anl. 133","id":"NOR40207854","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 133","id":"NOR40208060","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 133**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -102361,7 +102361,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 134
-<!-- {"label":"Anl. 134","id":"NOR40207855","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 134","id":"NOR40208061","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 134**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -103176,7 +103176,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 135
-<!-- {"label":"Anl. 135","id":"NOR40207856","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 135","id":"NOR40208062","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 135**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -103829,7 +103829,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 136
-<!-- {"label":"Anl. 136","id":"NOR40207857","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 136","id":"NOR40208063","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 136**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -104536,7 +104536,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 137
-<!-- {"label":"Anl. 137","id":"NOR40207858","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 137","id":"NOR40208064","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 137**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -105367,7 +105367,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 138
-<!-- {"label":"Anl. 138","id":"NOR40207859","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 138","id":"NOR40208065","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 138**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -106134,7 +106134,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 139
-<!-- {"label":"Anl. 139","id":"NOR40207860","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 139","id":"NOR40208066","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 139**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -106853,7 +106853,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 140
-<!-- {"label":"Anl. 140","id":"NOR40207861","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 140","id":"NOR40208067","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 140**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -107621,7 +107621,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 141
-<!-- {"label":"Anl. 141","id":"NOR40207862","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 141","id":"NOR40208068","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 141**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -108326,7 +108326,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 142
-<!-- {"label":"Anl. 142","id":"NOR40207863","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 142","id":"NOR40208069","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 142**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -109154,7 +109154,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 143
-<!-- {"label":"Anl. 143","id":"NOR40207864","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 143","id":"NOR40208070","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 143**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -109865,7 +109865,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 144
-<!-- {"label":"Anl. 144","id":"NOR40207865","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 144","id":"NOR40208071","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 144**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -110566,7 +110566,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 145
-<!-- {"label":"Anl. 145","id":"NOR40207866","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 145","id":"NOR40208072","since":"2019-01-01"} -->
 
 **Anlage 145**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -110600,7 +110600,7 @@ Gesamtstundenzahl: 3 Schulstufen zu insgesamt 1 260 Unterrichtsstunden (ohne Rel
 Das Stundenausmaß für den Religionsunterricht beträgt an
 - – ganzjährigen und saisonmäßigen Berufsschulen 40 Unterrichtsstunden je Schulstufe bzw. 20 Unterrichtsstunden je halber Schulstufe,
 - – lehrgangsmäßigen Berufsschulen zwei Unterrichtsstunden je Lehrgangswoche.
-Der Landesschulrat kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
+Die Bildungsdirektion kann nach den örtlichen Erfordernissen nach Absprache mit der betreffenden Kirche oder Religionsgesellschaft das Stundenausmaß für den Religionsunterricht an ganzjährigen Berufsschulen bis auf 20 Unterrichtsstunden je Schulstufe herabsetzen.
 Da der betriebswirtschaftliche Unterricht in einem Pflichtgegenstand zusammengefasst ist, sind gemäß § 47 Abs. 3 des Schulorganisationsgesetzes jene Teile dieses Pflichtgegenstandes in zwei Leistungsgruppen zu führen, die durch einen Lehrstoff der Vertiefung ausgewiesen sind. Die als leistungsdifferenziert ausgewiesenen Teile umfassen mindestens 100 Unterrichtsstunden.
 Im Fachunterricht können die Pflichtgegenstände „Tiefbautechnik“ und „Angewandte Mathematik“ in Leistungsgruppen mit vertieftem Bildungsangebot geführt werden, wobei in zumindest einem Pflichtgegenstand zwei Leistungsgruppen vorzusehen sind.
 Für den Kompetenzbereich „Projektpraktikum“ sind im Fachunterricht in Summe mindestens 40 Unterrichtsstunden vorzusehen.
@@ -111383,7 +111383,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 146
-<!-- {"label":"Anl. 146","id":"NOR40207867","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 146","id":"NOR40208073","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 146**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -112219,7 +112219,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 147
-<!-- {"label":"Anl. 147","id":"NOR40207868","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 147","id":"NOR40208074","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 147**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -113004,7 +113004,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 148
-<!-- {"label":"Anl. 148","id":"NOR40207869","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 148","id":"NOR40208075","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 148**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -113832,7 +113832,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 149
-<!-- {"label":"Anl. 149","id":"NOR40207870","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 149","id":"NOR40208076","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 149**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -114570,7 +114570,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 150
-<!-- {"label":"Anl. 150","id":"NOR40207871","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 150","id":"NOR40208077","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 150**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -115397,7 +115397,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 151
-<!-- {"label":"Anl. 151","id":"NOR40207872","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 151","id":"NOR40208078","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 151**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -116202,7 +116202,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 152
-<!-- {"label":"Anl. 152","id":"NOR40207873","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 152","id":"NOR40208079","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 152**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -116976,7 +116976,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 153
-<!-- {"label":"Anl. 153","id":"NOR40207874","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 153","id":"NOR40208080","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 153**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -117654,7 +117654,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 154
-<!-- {"label":"Anl. 154","id":"NOR40207875","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 154","id":"NOR40208081","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 154**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -118389,7 +118389,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 155
-<!-- {"label":"Anl. 155","id":"NOR40207876","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 155","id":"NOR40208082","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 155**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -119252,7 +119252,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 156
-<!-- {"label":"Anl. 156","id":"NOR40207877","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 156","id":"NOR40208083","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 156**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -119991,7 +119991,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 157
-<!-- {"label":"Anl. 157","id":"NOR40207878","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 157","id":"NOR40208084","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 157**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -120697,7 +120697,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 158
-<!-- {"label":"Anl. 158","id":"NOR40207879","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 158","id":"NOR40208085","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 158**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -121413,7 +121413,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 159
-<!-- {"label":"Anl. 159","id":"NOR40207880","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 159","id":"NOR40208086","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 159**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -122111,7 +122111,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 160
-<!-- {"label":"Anl. 160","id":"NOR40207881","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 160","id":"NOR40208087","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 160**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -122851,7 +122851,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 161
-<!-- {"label":"Anl. 161","id":"NOR40207882","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 161","id":"NOR40208088","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 161**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -123541,7 +123541,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 162
-<!-- {"label":"Anl. 162","id":"NOR40207883","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 162","id":"NOR40208089","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 162**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -125113,7 +125113,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 164
-<!-- {"label":"Anl. 164","id":"NOR40207885","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 164","id":"NOR40208090","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 164**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -125866,7 +125866,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 165
-<!-- {"label":"Anl. 165","id":"NOR40207886","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 165","id":"NOR40208091","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 165**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -126643,7 +126643,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 166
-<!-- {"label":"Anl. 166","id":"NOR40207887","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 166","id":"NOR40208092","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 166**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -127331,7 +127331,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 167
-<!-- {"label":"Anl. 167","id":"NOR40207888","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 167","id":"NOR40208093","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 167**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -128037,7 +128037,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 168
-<!-- {"label":"Anl. 168","id":"NOR40207889","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 168","id":"NOR40208094","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 168**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -128819,7 +128819,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 169
-<!-- {"label":"Anl. 169","id":"NOR40207890","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 169","id":"NOR40208095","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 169**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -129520,7 +129520,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 170
-<!-- {"label":"Anl. 170","id":"NOR40207891","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 170","id":"NOR40208096","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 170**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -130198,7 +130198,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 171
-<!-- {"label":"Anl. 171","id":"NOR40207892","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 171","id":"NOR40208097","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 171**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -130972,7 +130972,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 172
-<!-- {"label":"Anl. 172","id":"NOR40207893","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 172","id":"NOR40208098","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 172**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -131856,7 +131856,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 173
-<!-- {"label":"Anl. 173","id":"NOR40207894","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 173","id":"NOR40208099","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 173**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -132574,7 +132574,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 174
-<!-- {"label":"Anl. 174","id":"NOR40207895","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 174","id":"NOR40208100","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 174**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -133298,7 +133298,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 175
-<!-- {"label":"Anl. 175","id":"NOR40207896","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 175","id":"NOR40208101","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 175**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -133989,7 +133989,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 176
-<!-- {"label":"Anl. 176","id":"NOR40207897","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 176","id":"NOR40208102","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 176**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -134682,7 +134682,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 177
-<!-- {"label":"Anl. 177","id":"NOR40207898","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 177","id":"NOR40208103","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 177**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -135371,7 +135371,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 178
-<!-- {"label":"Anl. 178","id":"NOR40207899","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 178","id":"NOR40208104","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 178**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -136099,7 +136099,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 179
-<!-- {"label":"Anl. 179","id":"NOR40207900","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 179","id":"NOR40208105","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 179**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -136880,7 +136880,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 180
-<!-- {"label":"Anl. 180","id":"NOR40207901","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 180","id":"NOR40208106","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 180**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -137597,7 +137597,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 181
-<!-- {"label":"Anl. 181","id":"NOR40207902","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 181","id":"NOR40208107","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 181**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -138352,7 +138352,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 182
-<!-- {"label":"Anl. 182","id":"NOR40207903","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 182","id":"NOR40208108","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 182**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -139072,7 +139072,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 183
-<!-- {"label":"Anl. 183","id":"NOR40207904","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 183","id":"NOR40208109","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 183**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -139785,7 +139785,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 184
-<!-- {"label":"Anl. 184","id":"NOR40207905","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 184","id":"NOR40208110","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 184**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -140496,7 +140496,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 185
-<!-- {"label":"Anl. 185","id":"NOR40207906","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 185","id":"NOR40208111","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 185**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -141278,7 +141278,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 186
-<!-- {"label":"Anl. 186","id":"NOR40207907","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 186","id":"NOR40208112","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 186**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -141968,7 +141968,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 187
-<!-- {"label":"Anl. 187","id":"NOR40207908","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 187","id":"NOR40208113","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 187**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -142690,7 +142690,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 188
-<!-- {"label":"Anl. 188","id":"NOR40207909","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 188","id":"NOR40208114","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 188**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -143391,7 +143391,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 189
-<!-- {"label":"Anl. 189","id":"NOR40207910","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 189","id":"NOR40208115","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 189**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -144086,7 +144086,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 190
-<!-- {"label":"Anl. 190","id":"NOR40207911","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 190","id":"NOR40208116","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 190**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -144779,7 +144779,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 191
-<!-- {"label":"Anl. 191","id":"NOR40207912","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 191","id":"NOR40208117","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 191**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -145559,7 +145559,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 192
-<!-- {"label":"Anl. 192","id":"NOR40207913","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 192","id":"NOR40208118","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 192**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -146276,7 +146276,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 193
-<!-- {"label":"Anl. 193","id":"NOR40207914","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 193","id":"NOR40208119","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 193**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -146992,7 +146992,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 194
-<!-- {"label":"Anl. 194","id":"NOR40207915","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 194","id":"NOR40208120","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 194**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -147717,7 +147717,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 195
-<!-- {"label":"Anl. 195","id":"NOR40207916","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 195","id":"NOR40208121","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 195**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
@@ -148466,7 +148466,7 @@ Pflichtgegenstände des sprachlichen, betriebswirtschaftlichen und des fachtheor
 Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen notwendig sind.
 
 ## Anl. 196
-<!-- {"label":"Anl. 196","id":"NOR40207917","since":"2018-09-12","amended_by":"BGBl. II Nr. 242/2018"} -->
+<!-- {"label":"Anl. 196","id":"NOR40208122","since":"2019-01-01","amended_by":"BGBl. II Nr. 242/2018"} -->
 
 **Anlage 196**
 **RAHMENLEHRPLAN FÜR DEN LEHRBERUF**
