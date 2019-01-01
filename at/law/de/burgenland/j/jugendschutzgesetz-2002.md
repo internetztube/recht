@@ -65,11 +65,11 @@ ihr Alter, zB durch einen Lichtbildausweis, nachzuweisen.
 (3) Begleitpersonen von jungen Menschen, die bei einem Verhalten angetroffen werden, das aufgrund dieses Gesetzes nicht jungen Menschen jeden Alters gestattet ist, haben den mit der Vollziehung dieses Gesetzes betrauten behördlichen Organen ihre Identität, zB durch einen Lichtbildausweis, nachzuweisen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40007507","since":"2007-01-20","amended_by":"LGBl. Nr. 4/2007"} -->
+<!-- {"label":"§ 6","id":"LBG40020466","since":"2019-01-01","amended_by":"LGBl. Nr. 81/2018"} -->
 
 **§ 6**
 **Pflichten der Unternehmer und Veranstalter**
-(1) Unternehmerinnen oder Unternehmer und Veranstalterinnen oder Veranstalter sowie deren Beauftragte haben im Rahmen ihres Betriebs oder ihrer Veranstaltungen dafür zu sorgen, dass die auf ihre Tätigkeiten anwendbaren Bestimmungen dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Verordnungen von jungen Menschen eingehalten werden. Sie haben zu diesem Zwecke auf junge Menschen in zumutbarer Weise einzuwirken. Dies kann insbesondere durch Aufklärung, Feststellung des Alters, Verweigerung des Alkoholausschankes an unter 16-Jährige, Verweigerung des Zutrittes sowie Verweisung aus Räumlichkeiten oder von Grundstücken geschehen.
+(1) Unternehmerinnen oder Unternehmer und Veranstalterinnen oder Veranstalter sowie deren Beauftragte haben im Rahmen ihres Betriebs oder ihrer Veranstaltungen dafür zu sorgen, dass die auf ihre Tätigkeiten anwendbaren Bestimmungen dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Verordnungen von jungen Menschen eingehalten werden. Sie haben zu diesem Zwecke auf junge Menschen in zumutbarer Weise einzuwirken. Dies kann insbesondere durch Aufklärung, Feststellung des Alters, Verweigerung des Alkoholausschankes an unter 16-Jährige, Verweigerung der Abgabe von Tabakwaren und verwandten Erzeugnissen an unter 18-Jährige, Verweigerung des Zutrittes sowie Verweisung aus Räumlichkeiten oder von Grundstücken geschehen.
 (2) Unternehmerinnen oder Unternehmer und Veranstalterinnen oder Veranstalter sowie deren Beauftragte haben auf Beschränkungen, die für den Betrieb oder die Veranstaltung nach diesem Gesetz oder auf Grund dieses Gesetzes erlassenen Verordnungen gelten, deutlich sichtbar hinzuweisen.
 (3) Die Landesregierung kann durch Verordnung bestimmen, welche Hinweise und notwendigen Beschränkungen in Betrieben, Lokalen und Räumlichkeiten oder bei Veranstaltungen im Hinblick auf die Sicherstellung der Einhaltung der Bestimmungen dieses Gesetzes zu erfolgen haben. In dieser Verordnung kann auch festgelegt werden, wie die Unternehmerinnen oder Unternehmer und die Veranstalterinnen oder Veranstalter diese Hinweise anbringen oder sonst in geeigneter Weise verlautbaren müssen.
 
@@ -81,11 +81,11 @@ ihr Alter, zB durch einen Lichtbildausweis, nachzuweisen.
 Unbeschadet der in den §§ 5 und 6 bestehenden Verpflichtungen ist es jedermann verboten, Handlungen oder Unterlassungen zu begehen, welche die Gefahr von Verwahrlosung oder Entwicklungsstörungen bei jungen Menschen herbeiführen können bzw. jungen Menschen die Übertretung der Bestimmungen dieses Gesetzes zu ermöglichen oder sie zu solchen Übertretungen zu veranlassen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40019295","since":"2017-07-01","amended_by":"LGBl. Nr. 37/2017"} -->
+<!-- {"label":"§ 8","id":"LBG40020467","since":"2019-01-01","amended_by":"LGBl. Nr. 81/2018"} -->
 
 **§ 8**
 **Aufenthalt an allgemein zugänglichen Orten und bei öffentlichen Veranstaltungen**
-Der Aufenthalt an allgemein zugänglichen Orten und der Besuch von öffentlichen Veranstaltungen ist jungen Menschen bis zur Vollendung des 14. Lebensjahres nur in der Zeit von 5.00 Uhr bis 22.00 Uhr und bis zur Vollendung des 16. Lebensjahres nur in der Zeit von 5.00 Uhr bis 1.00 Uhr erlaubt. Darüber hinaus dürfen sich junge Menschen bis zur Vollendung des 16. Lebensjahres jeweils nur mit einer Begleitperson an allgemein zugänglichen Orten aufhalten oder öffentliche Veranstaltungen besuchen oder wenn ein rechtfertigender Grund (zB Heimweg) vorliegt.
+Der Aufenthalt an allgemein zugänglichen Orten und der Besuch von öffentlichen Veranstaltungen ist jungen Menschen bis zur Vollendung des 14. Lebensjahres nur in der Zeit von 5.00 Uhr bis 23.00 Uhr und bis zur Vollendung des 16. Lebensjahres nur in der Zeit von 5.00 Uhr bis 1.00 Uhr erlaubt. Darüber hinaus dürfen sich junge Menschen bis zur Vollendung des 16. Lebensjahres jeweils nur mit einer Begleitperson an allgemein zugänglichen Orten aufhalten oder öffentliche Veranstaltungen besuchen oder wenn ein rechtfertigender Grund (zB Heimweg) vorliegt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG40019296","since":"2017-07-01","amended_by":"LGBl. Nr. 37/2017"} -->
@@ -97,11 +97,11 @@ Der Aufenthalt an allgemein zugänglichen Orten und der Besuch von öffentlichen
 (3) Jungen Menschen ist der Zutritt zu Räumlichkeiten, in denen Glücksspielautomaten im Rahmen der Einzelaufstellung aufgestellt sind, verboten. Personen, in deren Räumlichkeiten Glücksspielautomaten im Rahmen der Einzelaufstellung betrieben werden, sind verpflichtet, zu gewährleisten, dass junge Menschen keinen Zutritt zu diesen Räumlichkeiten haben, und in diesem Sinne durch ein Identifikationssystem sicher zu stellen, dass junge Menschen diese Räumlichkeiten nicht betreten können.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40019297","since":"2017-07-01","amended_by":"LGBl. Nr. 37/2017"} -->
+<!-- {"label":"§ 10","id":"LBG40020468","since":"2019-01-01","amended_by":"LGBl. Nr. 81/2018"} -->
 
 **§ 10**
 **Jugendgefährdende Medien, Datenträger, Gegenstände, Dienstleistungen, Veranstaltungen und Handlungen**
-(1) Inhalte von Medien im Sinne des § 1 Abs. 1 Z 1 des Mediengesetzes - MedienG, BGBl. Nr. 314/1981, in der Fassung des Gesetzes BGBl. I Nr. 101/2014, und Datenträgern sowie Gegenstände, Dienstleistungen, Veranstaltungen und Handlungen, die junge Menschen in ihrer Entwicklung gefährden können, dürfen diesen nicht angeboten, vorgeführt, an diese weitergegeben oder sonst zugänglich gemacht werden.
+(1) Inhalte von Medien im Sinne des § 1 Abs. 1 Z 1 des Mediengesetzes - MedienG, BGBl. Nr. 314/1981, in der Fassung des Gesetzes BGBl. I Nr. 32/2018, und Datenträgern sowie Gegenstände, Dienstleistungen, Veranstaltungen und Handlungen, die junge Menschen in ihrer Entwicklung gefährden können, dürfen diesen nicht angeboten, vorgeführt, an diese weitergegeben oder sonst zugänglich gemacht werden.
 (2) Eine Gefährdung im Sinne des Abs. 1 ist insbesondere anzunehmen, wenn die genannten Medien, Datenträger, Gegenstände, Dienstleistungen, Veranstaltungen oder Handlungen
 - 1. kriminelle Handlungen von menschenverachtender Brutalität oder Gewaltdarstellungen verherrlichen,
 - 2. Menschen wegen ihrer Rasse, Hautfarbe, ethnischen Herkunft, ihres Geschlechtes, ihres religiösen Bekenntnisses, ihrer Weltanschauung oder ihrer körperlichen oder geistigen Behinderung diskriminieren oder
@@ -111,20 +111,22 @@ Der Aufenthalt an allgemein zugänglichen Orten und der Besuch von öffentlichen
 (5) Die Landesregierung kann mit Verordnung Medien, Datenträger (zB Abbildungen, Schriften, Filme, Videos, CD, DVD, Disketten oder ähnliche Informationsträger), Gegenstände und Dienstleistungen, die eine Gefährdung im Sinne des Abs. 1 bewirken können, als jugendgefährdend bezeichnen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40019298","since":"2017-07-01","amended_by":"LGBl. Nr. 37/2017"} -->
+<!-- {"label":"§ 11","id":"LBG40020469","since":"2019-01-01","amended_by":"LGBl. Nr. 81/2018"} -->
 
 **§ 11**
 **Alkohol, Tabakwaren und sonstige Rausch- und Suchtmittel**
-(1) Jungen Menschen bis zum vollendeten 16. Lebensjahr ist der Erwerb, der Besitz und der Konsum von
-- 1. alkoholischen Getränken und
-- 2. Erzeugnissen im Sinne des § 1 Z 1 bis 1l sowie Z 8 des Tabak- und Nichtraucherinnen- bzw. Nichtraucherschutzgesetzes - TNRSG, BGBl. Nr. 431/1995, in der Fassung des Gesetzes BGBl. I Nr. 22/2016,
-an allgemein zugänglichen Orten und bei öffentlichen Veranstaltungen verboten. Das Erwerbs- und Besitzverbot gemäß Z 2 umfasst auch die technische Ausrüstung und Nachfüllungen.
-(2) Junge Menschen dürfen Drogen und Stoffe, die geeignet sind, rauschähnliche Zustände, Süchtigkeit, Betäubung oder physische und psychische Erregungszustände hervorzurufen und nicht unter das Suchtmittelgesetz - SMG, BGBl. I Nr. 112/1997, in der Fassung des Gesetzes BGBl. I Nr. 23/2016 fallen, nicht besitzen oder zu sich nehmen. Dies gilt nicht, wenn deren Anwendung über ärztliche Anordnung zu Heilzwecken erfolgt.
-(3) Es ist verboten, jungen Menschen bis zum vollendeten 16. Lebensjahr alkoholische Getränke und Erzeugnisse gemäß Abs. 1 Z 2 einschließlich der technischen Ausrüstung an allgemein zugänglichen Orten und bei öffentlichen Veranstaltungen anzubieten oder an sie abzugeben.
+(1) Jungen Menschen ist
+- 1. bis zum vollendeten 16. Lebensjahr der Erwerb, Besitz und Konsum von alkoholischen Getränken und
+- 2. bis zum vollendeten 18. Lebensjahr der Erwerb, Besitz und Konsum von
+  - a) Getränken, die gebrannten Alkohol beinhalten und mehr als 0,5 Volumenprozent Alkoholgehalt aufweisen, und
+  - b) Erzeugnissen im Sinne des § 1 Z 1 bis 1l sowie Z 8 des Tabak- und Nichtraucherinnen- bzw. Nichtraucherschutzgesetzes - TNRSG, BGBl. Nr. 431/1995, in der Fassung des Gesetzes BGBl. I Nr. 37/2018,
+an allgemein zugänglichen Orten und bei öffentlichen Veranstaltungen verboten. Das Erwerbs- und Besitzverbot gemäß Z 2 lit. b umfasst auch die technische Ausrüstung und Nachfüllungen.
+(2) Junge Menschen dürfen Drogen und Stoffe, die geeignet sind, rauschähnliche Zustände, Süchtigkeit, Betäubung oder physische und psychische Erregungszustände hervorzurufen und nicht unter das Suchtmittelgesetz - SMG, BGBl. I Nr. 112/1997, in der Fassung des Gesetzes BGBl. I Nr. 37/2018 fallen, nicht besitzen oder zu sich nehmen. Dies gilt nicht, wenn deren Anwendung über ärztliche Anordnung zu Heilzwecken erfolgt.
+(3) Es ist verboten, jungen Menschen bis zum vollendeten 16. Lebensjahr alkoholische Getränke und jungen Menschen bis zum vollendeten 18. Lebensjahr alkoholische Getränke gemäß Abs. 1 Z 2 lit. a sowie Erzeugnisse gemäß Abs. 1 Z 2 lit. b einschließlich der technischen Ausrüstung und Nachfüllungen an allgemein zugänglichen Orten und bei öffentlichen Veranstaltungen anzubieten oder an sie abzugeben.
 (4) Abweichend von Abs. 1 und 2 ist der Erwerb und Besitz der genannten Substanzen nicht verboten, wenn der Erwerb oder Besitz Folge eines Testkaufes ist, der durch eine Einrichtung veranlasst wurde, die von der Behörde zur Durchführung solcher Testkäufe ermächtigt worden ist.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40019299","since":"2017-07-01","amended_by":"LGBl. Nr. 37/2017"} -->
+<!-- {"label":"§ 12","id":"LBG40020470","since":"2019-01-01","amended_by":"LGBl. Nr. 81/2018"} -->
 
 **§ 12**
 **Strafen und sonstige Maßnahmen**
@@ -134,10 +136,10 @@ an allgemein zugänglichen Orten und bei öffentlichen Veranstaltungen verboten.
 (4) Junge Menschen ab dem vollendeten 14. Lebensjahr sowie Verheiratete, Zivildiener und Angehörige des Bundesheeres, die das 18. Lebensjahr noch nicht vollendet haben, die eine solche Übertretung (Abs. 1) begehen, sind von den Organen des öffentlichen Sicherheitsdienstes in geeigneter Weise auf die Rechtswidrigkeit ihres Verhaltens aufmerksam zu machen oder bei der jeweiligen Bezirksverwaltungsbehörde anzuzeigen. Die für die Angelegenheiten der Jugendwohlfahrt zuständige Organisationseinheit der Bezirksverwaltungsbehörden hat junge Menschen ab dem vollendeten 14. Lebensjahr sowie Zivildiener und Angehörige des Bundesheeres, die das 18. Lebensjahr noch nicht vollendet haben, gemeinsam mit deren Erziehungsberechtigten zu einem Belehrungs- und Informationsgespräch über den Sinn der Jugendschutzbestimmungen zu laden. Verheiratete, die das 18. Lebensjahr noch nicht vollendet haben, sind zu einem Belehrungs- und Informationsgespräch über den Sinn der Jugendschutzbestimmungen zu laden.
 (5) Wird seitens dieser jungen Menschen sowie der Verheirateten, Zivildiener und Angehörigen des Bundesheeres, die das 18. Lebensjahr noch nicht vollendet haben, ein Belehrungs- und Informationsgespräch über den Sinn der Jugendschutzbestimmungen abgelehnt oder einer zweimaligen nachweislichen Ladung zu diesem Belehrungs- und Informationsgespräch unentschuldigt keine Folge geleistet, sind diese jungen Menschen sowie Verheiratete, Zivildiener und Angehörige des Bundesheeres, die das 18. Lebensjahr noch nicht vollendet haben, mit einer Geldstrafe bis 200 Euro zu bestrafen. Das strafbare Verhalten endet mit der Ablehnung des Belehrungs- und Informationsgesprächs oder mit dem ungenützten Ablauf des zweiten unentschuldigt nicht eingehaltenen Ladungstermins. Eine Ersatzfreiheitsstrafe ist bei diesen jungen Menschen sowie bei Verheirateten, Zivildienern und Angehörigen des Bundesheeres, die das 18. Lebensjahr noch nicht vollendet haben, nicht festzusetzen.
 (6) Der Versuch des Verstoßes gegen dieses Gesetz ist strafbar, ausgenommen der Versuch junger Menschen.
-(7) Nach den Bestimmungen des Verwaltungsstrafgesetzes 1991 - VStG, BGBl. Nr. 52/1991, in der Fassung des Gesetzes BGBl. I Nr. 33/2013, können für verfallen erklärt werden:
+(7) Nach den Bestimmungen des Verwaltungsstrafgesetzes 1991 - VStG, BGBl. Nr. 52/1991, in der Fassung des Gesetzes BGBl. I Nr. 120/2016, können für verfallen erklärt werden:
 - 1. jugendgefährdende Gegenstände und Datenträger, die junge Menschen entgegen den Bestimmungen des § 10 erwerben oder besitzen;
 - 2. alkoholische Getränke und Erzeugnisse gemäß § 11 Abs. 1 Z 2 einschließlich der technischen Ausrüstung, die junge Menschen entgegen einem Verbot gemäß § 11 Abs. 1 erwerben oder besitzen;
-- 3. Drogen und Stoffe, die geeignet sind, rauschähnliche Zustände, Süchtigkeit, Betäubung oder physische und psychische Erregungszustände hervorzurufen und nicht unter das Suchtmittelgesetz - SMG, BGBl. I Nr. 112/1997, in der Fassung des Gesetzes BGBl. I Nr. 23/2016, fallen, die junge Menschen entgegen den Bestimmungen des § 11 Abs. 2 besitzen.
+- 3. Drogen und Stoffe, die geeignet sind, rauschähnliche Zustände, Süchtigkeit, Betäubung oder physische und psychische Erregungszustände hervorzurufen und nicht unter das Suchtmittelgesetz - SMG, BGBl. I Nr. 112/1997, in der Fassung des Gesetzes BGBl. I Nr. 37/2018, fallen, die junge Menschen entgegen den Bestimmungen des § 11 Abs. 2 besitzen.
 (8) Die Geldstrafen fließen dem Land zu und sind für Zwecke der Jugendwohlfahrt zu verwenden.
 
 ## § 13
@@ -159,7 +161,7 @@ an allgemein zugänglichen Orten und bei öffentlichen Veranstaltungen verboten.
 (Anm: entfallen mit LGBl. Nr. 4/2007)
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40019300","since":"2017-07-01","amended_by":"LGBl. Nr. 37/2017"} -->
+<!-- {"label":"§ 15","id":"LBG40020471","since":"2019-01-01","amended_by":"LGBl. Nr. 81/2018"} -->
 
 **§ 15**
 **Schlussbestimmungen**
@@ -169,3 +171,11 @@ an allgemein zugänglichen Orten und bei öffentlichen Veranstaltungen verboten.
 (4) Die Änderung des § 9 Abs. 1 und die Anfügungen der § 9 Abs. 3 und § 11 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 3/2012 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (5) § 12 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft.
 (6) Die Änderungen der §§ 1, 2, 4, 5 Abs. 3, §§ 8, 9 Abs. 1, § 10 Abs. 1 und 2, § 11 Abs. 1 bis 3 und § 12 Abs. 2 und 7 in der Fassung des Gesetzes LGBl. Nr. 37/2017 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
+(7) Die Änderungen des § 6 Abs. 1, §§ 8, 10 Abs. 1, § 11 Abs. 1 bis 3, § 12 Abs. 7 sowie § 16 in der Fassung des Gesetzes LGBl. Nr. 81/2018 treten mit 1. Jänner 2019 in Kraft.
+
+## § 16
+<!-- {"label":"§ 16","id":"LBG40020472","since":"2019-01-01","amended_by":"LGBl. Nr. 81/2018"} -->
+
+**§ 16**
+**Informationsverfahren**
+Das Gesetz LGBl. Nr. 81/2018 wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2018/286/A).
