@@ -2655,12 +2655,12 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (2) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein/eine im gemeinsamen Haushalt lebender/lebende arbeitsfähiger/arbeitsfähige Ehegatte/Ehegattin oder eingetragener Partner/eingetragene Partnerin nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR40125221","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 160","id":"NOR40211378","since":"2019-01-01","amended_by":"BGBl. I Nr. 7/2019"} -->
 
 **Medizinische Maßnahmen**
 § 160. (1) Die medizinischen Maßnahmen der Rehabilitation umfassen:
 - 1. die Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen;
-- 1a. Maßnahmen der ambulanten Rehabilitation;
+- 1a. Maßnahmen der ambulanten Rehabilitation einschließlich der Telerehabilitation;
 - 2. die Gewährung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln einschließlich der notwendigen Änderung, Instandsetzung und Ersatzbeschaffung sowie der Ausbildung im Gebrauch der Hilfsmittel in sinngemäßer Anwendung des § 202 des Allgemeinen Sozialversicherungsgesetzes;
 - 3. die Gewährung ärztlicher Hilfe sowie die Versorgung mit Heilmitteln und Heilbehelfen, wenn diese Leistungen unmittelbar im Anschluß an eine oder im Zusammenhang mit einer der in Z. 1 und 2 genannten Maßnahmen erforderlich sind.
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 412/1996)
