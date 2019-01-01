@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40200890","since":"2018-06-01","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40208799","since":"2019-01-01","amended_by":"BGBl. I Nr. 76/2018"} -->
 
 § 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I,
@@ -44,6 +44,7 @@ language_status: "official"
 - 18. im SFT-Vollzugsgesetz, BGBl. I Nr. 73/2016,
 - 19. im Finanzmarkt-Geldwäschegesetz – FM-GwG, BGBl. I Nr. 118/2016,
 - 20. im PRIIP-Vollzugsgesetz, BGBl. I Nr. 15/2018,
+- 21. im STS-Verbriefungsvollzugsgesetz – STS-VVG, BGBl. I Nr. 76/2018,
 geregelt und der FMA zugewiesen sind.
 (2) Zur Versicherungsaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Versicherungsaufsichtsgesetz 2016 (VAG 2016), BGBl. I Nr. 34/2015,
@@ -55,6 +56,7 @@ geregelt und der FMA zugewiesen sind.
 - 7. im SFT-Vollzugsgesetz, BGBl. I Nr. 73/2016,
 - 8. im FM-GwG,
 - 9. im PRIIP-Vollzugsgesetz,
+- 10. im STS-VVG,
 geregelt und der FMA zugewiesen sind.
 (3) Zur Wertpapieraufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Wertpapieraufsichtsgesetz 2018 – WAG 2018, BGBl. I Nr. 107/2017,
@@ -73,11 +75,13 @@ geregelt und der FMA zugewiesen sind.
 - 14. im FM-GwG,
 - 15. im Referenzwerte-Vollzugsgesetz – RW-VG, BGBl. I Nr. 93/2017,
 - 16. im PRIIP-Vollzugsgesetz,
+- 17. im STS-VVG,
 geregelt und der FMA zugewiesen sind.
 (4) Zur Pensionskassenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Pensionskassengesetz – PKG, BGBl. Nr. 281/1990,
 - 2. im Betriebspensionsgesetz – BPG, BGBl. Nr. 282/1990,
 - 3. im SFT-Vollzugsgesetz, BGBl. I Nr. 73/2016,
+- 4. im STS-VVG,
 geregelt und der FMA zugewiesen sind.
 (5) Wenn die FMA erkennt, dass im Bezug auf einen Rechtsträger gemäß § 1 Finanzmarktstabilitätsgesetz (FinStaG), BGBl. I Nr. 136/2008, die Voraussetzungen des § 1 FinStaG vorliegen könnten, hat sie dies dem Bundesminister für Finanzen umgehend mitzuteilen.
 (6) Unbeschadet § 70 Abs. 1b BWG hat die FMA für jeden der in den Abs. 1 bis 4 angeführten Aufsichtsbereiche jährliche Prüfungsschwerpunkte festzulegen und diese auf ihrer Internetseite zu veröffentlichen; ebenso hat die FMA die gemäß § 70 Abs. 1b Z 4 BWG gemeinsam mit der Oesterreichischen Nationalbank im Rahmen des jährlichen Prüfungsprogramms festgelegten themenmäßigen Prüfungsschwerpunkte auf ihrer Internetseite zu veröffentlichen.
