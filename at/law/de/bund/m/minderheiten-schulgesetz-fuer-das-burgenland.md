@@ -136,11 +136,11 @@ Ferner sind die im Schuljahr 1993/94 im Rahmen von Schulversuchen zweisprachig g
 (4) Die Verpflichtungen gemäß Abs. 1 bis 3 gelten für die öffentlichen Schulen sowie für jene privaten Schulen, für die der Bund den Lehrer-Personalaufwand trägt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12127958","since":"1998-08-19","amended_by":"BGBl. I Nr. 136/1998"} -->
+<!-- {"label":"§ 15","id":"NOR40196875","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **7. Abschnitt**
 **Schulaufsicht**
-§ 15. Beim Landesschulrat für Burgenland ist eine Abteilung für die Angelegenheiten
+§ 15. Bei der Bildungsdirektion für das Burgenland ist eine Abteilung für die Angelegenheiten
 - 1. der Volks- und Hauptschulen sowie der Polytechnischen Schulen mit kroatischer oder ungarischer Unterrichtssprache,
 - 2. des Unterrichtes in kroatischer oder ungarischer Unterrichtssprache an zweisprachigen Volksschulen (Volksschulklassen) und an den Hauptschulabteilungen sowie Abteilungen der Polytechnischen Schulen für den Unterricht in kroatischer oder ungarischer Sprache,
 - 3. der zweisprachigen allgemeinbildenden höheren Schule sowie
