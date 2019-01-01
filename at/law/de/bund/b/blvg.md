@@ -125,16 +125,16 @@ sind Unterrichtsstunden, die stundenplanmäßig um oder nach 18.45 Uhr beginnen,
 vorgesehen ist, hat der zuständige Bundesminister im Einvernehmen mit der Bundesministerin oder dem Bundesminister für öffentlichen Dienst und Sport unter Bedachtnahme auf die Inanspruchnahme des Lehrers bei diesen Lehrveranstaltungen das Ausmaß der Anrechnung auf die Lehrverpflichtung allgemein durch Verordnung oder im Einzelfall zu bestimmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40072850","since":"2007-10-01","amended_by":"BGBl. I Nr. 165/2005"} -->
+<!-- {"label":"§ 7","id":"NOR40197101","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 § 7. (1) Der zuständige Bundesminister hat für Unterrichtsgegenstände, die
 - 1. vom § 2 nicht erfaßt sind oder
 - 2. neu eingeführt werden,
 das Ausmaß der Lehrverpflichtung durch Verordnung festzusetzen. Maßgebend hiefür ist die Belastung des Lehrers im Vergleich zur Belastung mit den im § 2 Abs. 1 genannten Unterrichtsgegenständen.
 (2) Bei Verordnungen gemäß Abs. 1 kann von einer Kundmachung im Bundesgesetzblatt abgesehen werden, wenn Unterrichtsgegenstände
-- 1. im Rahmen schulautonomer Lehrplanbestimmungen oder zusätzlicher Lehrplanbestimmungen der Landesschulräte (§ 6 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962) vorgesehen oder
+- 1. im Rahmen schulautonomer Lehrplanbestimmungen oder zusätzlicher Lehrplanbestimmungen der Bildungsdirektionen (§ 6 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962) vorgesehen oder
 - 2. im Rahmen von Schulversuchen oder Organisationsstatuten (§ 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962) nur an einzelnen Schulen geführt
-werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreffenden Schulen kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Eine Abschrift einer solchen Verordnung ist, sofern die Schule einem Landesschulrat untersteht, überdies im betreffenden Landesschulrat zur Einsicht aufzulegen.
+werden. In diesen Fällen sind solche Verordnungen durch Anschlag in den betreffenden Schulen kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Eine Abschrift einer solchen Verordnung ist, sofern die Schule einer Bildungsdirektion untersteht, überdies in der betreffenden Bildungsdirektion zur Einsicht aufzulegen.
 (3) Bei Verordnungen gemäß Abs. 1 kann von einer Kundmachung im Bundesgesetzblatt abgesehen werden, wenn es sich um Unterrichtsgegenstände handelt, die im Rahmen der Studienpläne als nicht verpflichtend zu inskribierende Lehrveranstaltungen an einzelnen Pädagogischen Hochschulen geführt werden. In diesen Fällen sind solche Verordnungen durch Anschlag in der betreffenden Pädagogischen Hochschule kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Pädagogischen Hochschule in Kraft.
 
 ## § 8
