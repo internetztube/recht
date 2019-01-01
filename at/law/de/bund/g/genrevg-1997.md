@@ -283,6 +283,21 @@ language_status: "official"
 - 7. der Eintritt einer Änderung des Arbeitsumfangs oder der Organisation der Revisionstätigkeit und
 - 8. der Anspruch auf eine gesetzliche Alterspension.
 
+## Art. 1 § 19a
+<!-- {"label":"Art. 1 § 19a","id":"NOR40208418","since":"2019-01-01","amended_by":"BGBl. I Nr. 69/2018"} -->
+
+**Umwandlung von Revisionsverbänden**
+§ 19a. (1) Ein Revisionsverband in der Rechtsform eines Vereins kann in eine Genossenschaft umgewandelt werden.
+(2) Eine der Voraussetzungen einer Umwandlung ist ein Umwandlungsbeschluss der Mitgliederversammlung. Der Umwandlungsbeschluss bedarf, sofern die Statuten keine höheren Anforderungen stellen, einer für eine freiwillige Auflösung des bisherigen Vereins erforderlichen Mehrheit. Im Umwandlungsbeschluss sind die Firma und die weiteren zur Durchführung der Umwandlung erforderlichen Änderungen der Statuten festzusetzen.
+(3) Die von der Mitgliederversammlung beschlossene Umwandlung bedarf der Zustimmung der für die Anerkennung zuständigen Behörde. Die Behörde kann die Zustimmung zur Umwandlung von der Erfüllung von Auflagen abhängig machen.
+(4) Der Betrag der den bisherigen Vereinsmitgliedern pro Kopf zuzuschreibenden Geschäftsanteile darf weder das auf diese entfallende anteilige Eigenkapital des bisherigen Vereins, noch die Summe der von diesen geleisteten Einlagen überschreiten.
+(5) Die Umwandlung wird mit der Eintragung des Revisionsverbandes als Genossenschaft in das Firmenbuch wirksam. Bei der Anmeldung der Genossenschaft zur Eintragung in das Firmenbuch sind vorzulegen:
+- 1. eine Bestätigung des Abschlussprüfers oder der Rechnungsprüfer des Vereins, wonach die Voraussetzungen gemäß Abs. 4 nach Maßgabe des letzten Rechnungsabschlusses erfüllt sind, und
+- 2. die Zustimmung der für die Anerkennung zuständigen Behörde gemäß Abs. 3.
+(6) Der Eintragungsbeschluss ist auch der zuständigen Vereinsbehörde zuzustellen. Mit der Eintragung des Revisionsverbandes als Genossenschaft gilt der Verein als freiwillig aufgelöst. Einer entsprechenden Eintragung im Vereinsregister kommt deklarative Wirkung zu.
+(7) Der Vorstand des Revisionsverbandes hat die Mitglieder von der erfolgten Eintragung unverzüglich zu unterrichten. Vereinsmitglieder, die dem Umwandlungsbeschluss nicht zugestimmt haben, sind berechtigt, innerhalb von sechs Monaten ab Eintragung des Revisionsverbandes in das Firmenbuch ihren Austritt aus dem Revisionsverband zu erklären. Ihre Mitgliedschaft zu dem Revisionsverband gilt mit dem Zeitpunkt der Eintragung des Revisionsverbandes als Genossenschaft in das Firmenbuch als beendet; dies ist bei der Eintragung des Ausscheidens in das Register der Mitglieder der Genossenschaft zu vermerken.
+(8) Wenn ein Revisionsverband, der als Spitzenverband seinerseits keinem Revisionsverband angehört, dies spätestens bei der Anmeldung der Umwandlung zur Eintragung in das Firmenbuch beantragt, gilt er als gemäß § 26 Abs. 1 lit. c von der Verbandspflicht befreit, ohne dass es auf die Voraussetzungen einer Befreiung ankäme. § 26 Abs. 2 gilt entsprechend.
+
 ## Art. 1 § 20
 <!-- {"label":"Art. 1 § 20","id":"NOR12039196","since":"1998-01-01"} -->
 
@@ -333,7 +348,7 @@ language_status: "official"
 (2) Der Revisionsverband hat über das Aufnahmeansuchen binnen acht Wochen schriftlich zu entscheiden; eine Ablehnung des Ansuchens ist zu begründen. Das Ansuchen darf nicht deshalb abgelehnt werden, weil sich die zu gründende Genossenschaft weigert, einem anderen, die Vertretung ihrer Interessen oder die Förderung ihrer Mitglieder bezweckenden Verband oder einer sonstigen derartigen Einrichtung beizutreten, sofern es sich nicht um eine gesetzlich gebotene Einrichtung handelt.
 
 ## Art. 1 § 26
-<!-- {"label":"Art. 1 § 26","id":"NOR12039202","since":"1998-01-01"} -->
+<!-- {"label":"Art. 1 § 26","id":"NOR40208415","since":"2019-01-01","amended_by":"BGBl. I Nr. 69/2018"} -->
 
 **Befreiung von der Verbandspflicht**
 § 26. (1) Das Gericht hat eine zu gründende Genossenschaft oder eine aus einem Revisionsverband ausgeschiedene Genossenschaft auf deren Antrag von der Verbandspflicht zu befreien, wenn
@@ -344,6 +359,7 @@ language_status: "official"
 - 2. nach einer begründeten Wirtschaftlichkeitsprognose sowie auf Grund der persönlichen Verhältnisse der Mitglieder des Vorstands oder, wenn ein solcher noch nicht gewählt worden ist, der Gründer zu erwarten ist, daß die Genossenschaft ihren im Genossenschaftsvertrag vorgesehenen Förderungsauftrag dauerhaft erfüllt.
 (2) Das Gericht hat die Befreiung von der Verbandspflicht von Amts wegen in das Firmenbuch einzutragen. Die Eintragung der Befreiung einer zu gründenden Genossenschaft ist gleichzeitig mit der Eintragung der Genossenschaft in das Firmenbuch vorzunehmen.
 (3) Die Eintragung einer den Gegenstand des Unternehmens betreffenden Änderung des Genossenschaftsvertrags einer Genossenschaft, die von der Verbandspflicht befreit ist, in das Firmenbuch darf vom Gericht nur bewilligt werden, wenn ihr für den Fall der Eintragung der Änderung des Genossenschaftsvertrags die Aufnahme in einen für den geänderten Genossenschaftsvertrag zuständigen Revisionsverband zugesichert worden ist (§ 24) oder wenn die Genossenschaft in sinngemäßer Anwendung des Abs. 1 die Befreiung von der Verbandspflicht auch für den geänderten Genossenschaftsvertrag erwirkt hat.
+(4) Scheidet ein Kreditinstitut aus seinem bisherigen Revisionsverband aus, so bleibt der zuletzt bestellte Revisor so lange weiter Bankprüfer gemäß § 60 BWG, bis es zur Bestellung eines neuen Bankprüfers kommt.
 
 ## Art. 1 § 27
 <!-- {"label":"Art. 1 § 27","id":"NOR12039203","since":"1998-01-01"} -->
