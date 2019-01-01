@@ -71,7 +71,7 @@ language_status: "official"
 (Anm.: Abs. 3 und 4 aufgehoben durch Art. 12 Z 10, BGBl. I Nr. 138/2017)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40196930","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40196931","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Sonderbestimmungen für einzelne Schularten**
 § 5. (1) Für das Werkschulheim, für Schulen, deren Lehrplan Praktika (einschließlich praktischer Unterricht, ausgenommen Ferialpraktika) vorsieht, für die mittleren und höheren Schulen für Berufstätige sowie für die Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich sind die den §§ 2 bis 4 entsprechenden Regelungen durch Verordnung des zuständigen Bundesministers zu treffen, wobei vom Inhalt der genannten Bestimmungen nur insofern abgewichen werden darf, als es im Hinblick auf die besonderen Erfordernisse der betreffenden Schulart zweckmäßig und unter Berücksichtigung des Alters der Schüler vertretbar ist.
@@ -153,11 +153,6 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 **Unterabschnitt C**
 **Gemeinsame Bestimmungen**
 § 11. Die Ausführungsgesetzgebung hat vorzusehen, daß die nach dem Ausführungsgesetz zuständige Behörde zur Erprobung von Schulzeitregelungen an Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) Schulversuche durchführen kann, bei denen von den ausführungsgesetzlichen Bestimmungen über die Unterrichtszeit abgewichen wird. Die Anzahl der Klassen an Pflichtschulen, an denen solche Schulversuche durchgeführt werden, darf 5 vH der Anzahl der Klassen an gleichartigen Pflichtschulen im betreffenden Bundesland nicht übersteigen. Derartige Schulversuche dürfen nur soweit durchgeführt werden, als dadurch in die Vollziehung des Bundes fallende Angelegenheiten nicht berührt werden.
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR40163033","since":"2014-07-10"} -->
-
-§ 12. Vor der Erlassung von Verordnungen auf Grund der Ausführungsgesetze ist der Landesschulrat zu hören. Für die Fälle der §§ 8 Abs. 8 und 10 Abs. 10 kann, wenn die Schulfreierklärung wegen Gefahr in Verzug ohne Aufschub geboten ist, in den Ausführungsgesetzen an Stelle der Anhörung des Landesschulrates auch eine nachträgliche Information des Landesschulrates vorgesehen werden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40074672","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
