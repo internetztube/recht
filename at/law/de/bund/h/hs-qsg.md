@@ -42,7 +42,7 @@ language_status: "official"
 - 4. Zertifizierung ist die formelle Bescheinigung der Konformität des Qualitätsmanagementsystems einer Bildungseinrichtung mit definierten Kriterien und Standards.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40130525","since":"2012-03-01"} -->
+<!-- {"label":"§ 3","id":"NOR40210447","since":"2019-01-01","amended_by":"BGBl. I Nr. 95/2018"} -->
 
 **2. Abschnitt**
 **Einrichtung der Agentur und Organe**
@@ -59,7 +59,8 @@ language_status: "official"
 - 7. Zertifizierung von Bildungseinrichtungen nach Audit;
 - 8. Durchführung von Studien und Systemanalysen, Evaluierungen und Projekten;
 - 9. Information und Beratung zu Fragen der Qualitätssicherung und Qualitätsentwicklung;
-- 10. Internationale Zusammenarbeit im Bereich der Qualitätssicherung.
+- 10. Internationale Zusammenarbeit im Bereich der Qualitätssicherung;
+- 11. Durchführung der Meldeverfahren für Studien ausländischer Bildungseinrichtungen.
 (4) Die Agentur für Qualitätssicherung und Akkreditierung Austria hat sich regelmäßig einer externen Evaluierung nach internationalen Standards zu unterziehen.
 
 ## § 4
@@ -118,7 +119,7 @@ language_status: "official"
 (2) Das Board ist beschlussfähig, wenn mindestens zehn Mitglieder persönlich anwesend sind. Eine Entscheidung kommt nur zu Stande, wenn mindestens acht Mitglieder für einen Antrag gestimmt haben.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40130531","since":"2011-07-30"} -->
+<!-- {"label":"§ 9","id":"NOR40210448","since":"2019-01-01","amended_by":"BGBl. I Nr. 95/2018"} -->
 
 **Aufgaben des Boards und Geschäftsordnung**
 § 9. (1) Dem Board obliegen insbesondere folgende Aufgaben:
@@ -135,7 +136,8 @@ language_status: "official"
 - 11. Ausschreibung und Aufnahme der Geschäftsführerin oder des Geschäftsführers und der stellvertretenden Geschäftsführerin oder des stellvertretenden Geschäftsführers, über die das Board einstimmig zu entscheiden hat. § 14 Abs. 1 und 3 kommen in diesem Fall nicht zur Anwendung;
 - 12. Aufsicht über die akkreditierten Bildungseinrichtungen und Studien hinsichtlich der Akkreditierungsvoraussetzungen;
 - 13. Aufgaben gemäß FHStG und PUG;
-- 14. Internationale Zusammenarbeit im Bereich der Qualitätssicherung.
+- 14. Internationale Zusammenarbeit im Bereich der Qualitätssicherung;
+- 15. Entscheidung über Meldung von Studien ausländischer Bildungseinrichtungen.
 (2) Das Board ist bei der Erfüllung seiner Aufgaben an keine Weisungen gebunden.
 (3) Das Board hat eine Geschäftsordnung zu beschließen, die die Erfüllung der ihm übertragenen Aufgaben, der Aufgaben der Beschwerdekommission und der Geschäftsstelle sowie die Erfüllung der übrigen Aufgaben der Agentur für Qualitätssicherung und Akkreditierung Austria sicherstellt. In der Geschäftsordnung ist auch Näheres über die Organisation der Geschäftsstelle zu regeln.
 
@@ -405,7 +407,7 @@ language_status: "official"
 (4) Um Studierenden einen Studienabschluss gemäß Abs. 3 zu ermöglichen, kann das Board eine einmalig befristete Programmakkreditierung für die betroffenen Studien erteilen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40210450","since":"2018-12-23","amended_by":"BGBl. I Nr. 95/2018"} -->
+<!-- {"label":"§ 27","id":"NOR40210449","since":"2019-01-01","amended_by":"BGBl. I Nr. 95/2018"} -->
 
 **5. Abschnitt**
 **Studien ausländischer Bildungseinrichtungen**
@@ -417,6 +419,39 @@ language_status: "official"
 (5) Sofern ausländische Studien in Zusammenarbeit mit österreichischen Bildungseinrichtungen angeboten werden sollen, benötigen diese vor Aufnahme des Studienbetriebs eine Bestätigung der Agentur für Qualitätssicherung und Akkreditierung Austria, mit der sichergestellt wird, dass die an der österreichischen Bildungseinrichtung angebotenen Leistungen bzw. Anteile an den ausländischen Studien internationalen akademischen Standards entsprechen. Die Bestätigung wird auf der Grundlage einer externen Evaluierung durch die Agentur für Qualitätssicherung und Akkreditierung Austria gemäß internationaler Standards erteilt. § 20 findet auf das Verfahren zur Ausstellung der Bestätigung sinngemäß Anwendung.
 (6) Die Meldestelle hat ein Verzeichnis der gemeldeten Bildungseinrichtungen und Studien zu führen und auf dem neuesten Stand zu halten. Die Bundesministerin oder der Bundesminister ist darüber regelmäßig zu informieren.
 (7) Mit der Aufnahme in das Verzeichnis gemäß Abs. 6 ist keine Feststellung der Gleichwertigkeit mit österreichischen Studien und entsprechenden österreichischen akademischen Graden verbunden. Die Studien und akademischen Grade gelten als solche des Herkunfts- bzw. Sitzstaates der Bildungseinrichtung.
+
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR40210453","since":"2019-01-01","amended_by":"BGBl. I Nr. 95/2018"} -->
+
+**Meldeverfahren für Bildungseinrichtungen aus EU/EWR**
+§ 27a. (1) Bildungseinrichtungen aus Mitgliedstaaten der Europäischen Union (EU) und Staaten des Europäischen Wirtschaftsraums (EWR) haben vor Aufnahme des Studienbetriebs Folgendes vorzulegen:
+- 1. Urkunde über die Anerkennung als postsekundäre Bildungseinrichtung im Sinne des § 51 Abs. 2 Z 1 UG;
+- 2. Urkunden über die Anerkennung des jeweiligen Studiums und der akademischen Grade im Herkunfts- bzw. Sitzstaat;
+- 3. Anführung der in Österreich geplanten Studien samt den Studienplänen, den akademischen Graden sowie österreichischen Kooperationspartnern;
+- 4. Bestätigung der Hochschule, dass das jeweilige Studium, dessen Zugangsbedingungen, Umfang und Anforderungen den entsprechenden Vorgaben im Herkunfts- bzw. Sitzstaat entspricht, insbesondere:
+  - a. Zulassung der Studierenden in Österreich zum Studium nach den Vorgaben im Herkunfts-bzw. Sitzstaat;
+  - b. Anerkennung und Anrechnung von formalen, nicht-formalen und informellen Qualifikationen nach den Vorgaben im Herkunfts- bzw. Sitzstaat;
+- 5. Garantie der Bildungseinrichtung, dass im Falle einer Einstellung des Studienbetriebs in Österreich alle Studierenden ihr Studium beenden können.
+(2) Das Board hat nach Durchführung eines öffentlichen Begutachtungsverfahrens eine Verordnung zu erlassen, in der Festlegungen hinsichtlich der methodischen Verfahrensgrundsätze des Meldeverfahrens zu treffen sind.
+(3) Die Meldestelle hat die vorgelegten Unterlagen zu überprüfen. Sind die Nachweise vollständig, echt und richtig, so ist über das Meldeverfahren positiv zu entscheiden und die Bildungseinrichtung und ihre Studien in das Verzeichnis gemäß § 27 Abs. 6 aufzunehmen.
+(4) Entstehen bei einer Bildungseinrichtung begründete Zweifel an der Bestätigung gemäß Abs. 1 Z 4, hat die Agentur für Qualitätssicherung und Akkreditierung Austria nach Rücksprache mit der Bildungseinrichtung entsprechende Informationen im Herkunfts- bzw. Sitzstaat einzuholen. Kann aufgrund dieser Informationen die Erfüllung der entsprechenden Vorgaben im Herkunfts- bzw. Sitzstaat nicht erbracht werden, ist die Entscheidung über die Meldung zu widerrufen. Die Studienabschlüsse, die ab dem Zeitpunkt des Widerrufs der Entscheidung über die Meldung erfolgen, werden nicht anerkannt.
+
+## § 27b
+<!-- {"label":"§ 27b","id":"NOR40210454","since":"2019-01-01","amended_by":"BGBl. I Nr. 95/2018"} -->
+
+**Meldeverfahren für Bildungseinrichtungen aus Drittstaaten**
+§ 27b. (1) Bildungseinrichtungen aus Drittstaaten haben sich vor Aufnahme des Studienbetriebs einer externen Evaluierung zu unterziehen und Folgendes vorzulegen:
+- 1. Urkunde über die Anerkennung als postsekundäre Bildungseinrichtung im Sinne des § 51 Abs. 2 Z 1 UG;
+- 2. Urkunden über Anerkennung des jeweiligen Studiums und der akademischen Grade im Herkunfts- bzw. Sitzstaat;
+- 3. Anführung der in Österreich geplanten Studien samt den Studienplänen, den akademischen Graden sowie österreichischen Kooperationspartnern;
+- 4. Garantie der Bildungseinrichtung, dass im Falle einer Einstellung des Studienbetriebs in Österreich alle Studierenden ihr Studium beenden können.
+(2) Die externe Evaluierung erfolgt gemäß internationalen Standards durch die Agentur für Qualitätssicherung und Akkreditierung Austria. Die Prüfbereiche der Evaluierung der Bildungseinrichtung umfassen jedenfalls:
+- 1. Qualitätssicherung Studiengang bzw. Institution (Einbindung in das Qualitätsmanagementsystem der Bildungseinrichtung);
+- 2. Sicherung der Leistungsfähigkeit (Finanzierung, Infrastruktur, Personal);
+- 3. Studienorganisation und Information für Studierende (Zulassung zum Studium, Anrechnung und Anerkennung von formalen, nicht-formalen und informellen Qualifikationen, Studienrecht, Qualifikationsniveau des Studiengangs).
+Bei der Durchführung der Evaluierung sind vorhandene Ergebnisse von Verfahren der externen Qualitätssicherung zu berücksichtigen, sofern diese durch eine im EQAR registrierte oder eine andere international anerkannte und unabhängige Qualitätssicherungsagentur durchgeführt wurden und das Verfahren der externen Qualitätssicherung Informationen zum Nachweis der Erfüllung der Prüfbereiche liefert.
+(3) Das Board hat nach Durchführung eines öffentlichen Begutachtungsverfahrens eine Verordnung zu erlassen, in der Festlegungen hinsichtlich der Prüfbereiche und methodischen Verfahrensgrundsätze des Meldeverfahrens zu treffen sind.
+(4) Die Meldestelle hat die vorgelegten Unterlagen zu überprüfen. Sind die Nachweise vollständig, echt und richtig und wird das Evaluierungsverfahren positiv entschieden, sind die Bildungseinrichtung und ihre Studien in das Verzeichnis gemäß § 27 Abs. 6 aufzunehmen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40201947","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
@@ -571,7 +606,7 @@ Soweit erforderlich, ist auch die Verarbeitung besonderer Kategorien personenbez
 § 35a. Soweit keine personenbezogenen Daten gemäß Art. 9 Abs. 1 DSGVO verarbeitet werden, erfüllen die aufgrund von § 30 vorgenommenen Datenverarbeitungen die Voraussetzungen des Art. 35 Abs. 10 DSGVO für einen Entfall der Datenschutz-Folgenabschätzung, sodass insbesondere weder die Agentur für Qualitätssicherung und Akkreditierung Austria noch die zuständigen Bundesministerinnen oder Bundesminister noch die Ombudsstelle für Studierende eine Datenschutz-Folgenabschätzung durchführen müssen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40163010","since":"2014-07-09","amended_by":"BGBl. I Nr. 45/2014"} -->
+<!-- {"label":"§ 36","id":"NOR40210451","since":"2019-01-01","amended_by":"BGBl. I Nr. 95/2018"} -->
 
 **Übergangsbestimmungen**
 § 36. (1) Die erstmalige Nominierung der Mitglieder der Generalversammlung nach § 11 hat bis 1. Oktober 2011 zu erfolgen. Bei Säumigkeit geht die Zuständigkeit zur Nominierung auf die zuständige Bundesministerin oder den zuständigen Bundesminister über.
@@ -580,6 +615,8 @@ Soweit erforderlich, ist auch die Verarbeitung besonderer Kategorien personenbez
 (4) Das Eigentumsrecht des Bundes an beweglichen Vermögen, das am Tag vor dem Inkrafttreten diese Bundesgesetzes dem Fachhochschulrat gemäß FHStG und dem Akkreditierungsrat gemäß UniAkkG zur Nutzung überlassen ist, geht einschließlich aller zugehörenden Rechte und Rechtsverhältnisse, Forderungen und Schulden mit dem Tag des vollen Wirksamwerdens dieses Bundesgesetzes im Wege der Gesamtrechtsfolge auf die Agentur für Qualitätssicherung und Akkreditierung Austria über und ist von dieser in einem Inventarverzeichnis zu erfassen und zu bewerten. Das im Eigentum des Bundes stehende und bisher vom Fachhochschulrat und Akkreditierungsrat verwaltete und genutzte bewegliche Vermögen, einschließlich der Einrichtungen, Rechte und Rechtsverhältnisse, Forderungen und Schulden geht mit Inkrafttreten dieses Bundesgesetzes im Wege der Gesamtrechtsnachfolge in das Eigentum der Agentur für Qualitätssicherung und Akkreditierung Austria über.
 (5) Die Wertansätze für das übergegangene Vermögen sind anlässlich der Eröffnungsbilanz festzulegen, die binnen neun Monaten ab Inkrafttreten dieses Bundesgesetzes zu erstellen ist. Für die Bestimmung der Wertansätze in der Eröffnungsbilanz besteht keine Bindung an die Anschaffungs- und Herstellungskosten. Die Wertansätze der technischen Einrichtungen und Anlagen sind entsprechend ihrer Nutzungsmöglichkeit unter Berücksichtigung des gegenwärtigen Standes der Technik festzulegen. Die Eröffnungsbilanz hat als Anlage eine zusammenfassende Darstellung der Aktiven und Passiven des Fachhochschulrates und des Akkreditierungsrates zu enthalten, die nachvollziehbar und betriebsnotwendig diesem Bereich zuzuordnen sind, und aus der die übergehenden Gläubiger- und Schuldnerpositionen erkennbar sind. Die Anlage hat darüber hinaus alle nicht aus der Bilanz ersichtlichen Vermögenswerte und Haftungen zu enthalten, die zu den übergegangenen Betrieben gehören. Die Wertansätze der Eröffnungsbilanz sind durch eine Wirtschaftsprüferin oder einen Wirtschaftsprüfer zu prüfen und zu bestätigen. Die Bestellung der Abschlussprüferin oder des Abschlussprüfers hat durch die zuständige Bundesministerin oder den zuständigen Bundesminister zu erfolgen.
 (6) Bildungseinrichtungen, die am 1. Juli 2014 Studien im Sinne des § 27 Abs. 5 anbieten, haben bis längstens 31. Dezember 2015 die Bestätigung gemäß § 27 Abs. 5 beizubringen.
+(7) Meldungen und Bestätigungen, die vor dem 31. Dezember 2018 gemäß § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2014 erfolgten oder erteilt wurden, bleiben ab Ausstellung fünf Jahre gültig.
+(8) Für Melde- und Bestätigungsverfahren gemäß § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/2014, die vor dem 31. Dezember 2018 begonnen wurden und am 31. Dezember 2018 nicht abgeschlossen sind, sind die §§ 27, 27a und 27b in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2018 anzuwenden.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40210452","since":"2018-12-23","amended_by":"BGBl. I Nr. 95/2018"} -->
