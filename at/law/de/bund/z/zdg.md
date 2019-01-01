@@ -46,25 +46,30 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 (3) Durch Verordnung des Bundesministers für Inneres können im Einvernehmen mit dem Hauptausschuß des Nationalrates weitere Dienstleistungsgebiete bestimmt werden, die dem Abs. 1 entsprechen und in ihrer Bedeutung den in Abs. 2 genannten Leistungen für die Allgemeinheit gleichkommen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40154843","since":"2013-10-01","amended_by":"BGBl. I Nr. 163/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40211677","since":"2019-01-01","amended_by":"BGBl. I Nr. 107/2018"} -->
 
 § 4. (1) Der Zivildienst ist in Einrichtungen zu leisten, die auf Antrag ihres Rechtsträgers vom Landeshauptmann als Träger des Zivildienstes anerkannt sind. Im Anerkennungsbescheid ist anzugeben,
-- 1. welche Tätigkeiten die Zivildienstpflichtigen bei der Einrichtung zu verrichten haben. Für den Fall des Vorliegens einer Berufsberechtigung in einem der Gebiete des § 3 Abs. 2 und des Einvernehmens zwischen dem Rechtsträger und dem Zivildienstpflichtigen ist auch ein qualifizierter Einsatz zulässig;
+- 1. welche Dienstleistungen die Zivildienstpflichtigen bei der Einrichtung zu verrichten haben. Für den Fall des Vorliegens einer Berufsberechtigung in einem der Gebiete des § 3 Abs. 2 und des Einvernehmens zwischen dem Rechtsträger und dem Zivildienstpflichtigen ist auch ein qualifizierter Einsatz zulässig;
 - 2. wie viele Zivildienstplätze in der Einrichtung zugelassen werden sowie, falls der Rechtsträger dies beantragt, dass diese Zahl für die Dauer von höchstens zwei Monaten um höchstens zwei Plätze überschritten werden darf;
-- 3. welchem Gebiet nach § 3 Abs. 2 der Rechtsträger zuzuordnen ist.
+- 3. welchem Gebiet nach § 3 Abs. 2 die Einrichtung zuzuordnen ist;
+- 4. gegebenenfalls welche Einsatzstellen einer Einrichtung zuzuordnen sind und wie viele Zivildienstplätze diese Einsatzstellen jeweils umfassen;
+- 5. dass eine Beherrschung des Rechtsträgers einer Einrichtung durch eine Gebietskörperschaft vorliegt, wenn die Beherrschungskriterien gemäß § 28 Abs. 3 erfüllt sind.
 (2) In Betracht kommen Einrichtungen
 - 1. des Bundes, der Länder, der Gemeinden und Gemeindeverbände,
 - 2. sonstiger öffentlich-rechtlicher Körperschaften oder
 - 3. sonstiger juristischer Personen, die nicht auf Gewinn berechnet sind und ihre Geschäftsleitung oder ihren Sitz im Inland haben.
 (3) Geeignet ist eine Einrichtung, wenn sie
-- 1. überwiegend einer Tätigkeit im Sinne des § 3 dient und
+- 1. überwiegend der Erbringung von Dienstleistungen der in § 3 Abs. 2 und 3 genannten Gebiete dient und
 - 2. eine dem Wesen des Zivildienstes entsprechende Einschulung, Beschäftigung, Leitung und Betreuung der Zivildienstpflichtigen gewährleistet.
 (4) Die Anerkennung nach Abs. 1 ist vom Landeshauptmann zu widerrufen, wenn
-- 1. dies der Rechtsträger der Einrichtung beantragt,
-- 2. die Einrichtung den in den Abs. 2 und 3 festgelegten Voraussetzungen nicht mehr entspricht,
+- 1. dies der Rechtsträger der Einrichtung beantragt oder
+- 2. die Einrichtung den in den Abs. 2 und 3 festgelegten Voraussetzungen nicht mehr entspricht oder
 - 3. der Rechtsträger der Einrichtung die ihm obliegenden Pflichten nicht erfüllt oder
-- 4. die Einrichtung wiederholt arbeits- und sozialrechtliche Bestimmungen nicht eingehalten hat.
-(5) Die örtliche Zuständigkeit des Landeshauptmannes richtet sich nach dem Sitz der Einrichtung. Bei der Anerkennung zusätzlicher Einrichtungen und Plätze ist auf die bisherige Auslastung der Plätze in der Einrichtung und in dem Bundesland, in dem sich der Sitz der Einrichtung befindet, Bedacht zu nehmen. Bescheide gemäß Abs. 1 sind der Zivildienstserviceagentur zur Kenntnis zu bringen; soweit sie gegen Bestimmungen über die Anerkennung von Einrichtungen nach diesem Paragraphen verstoßen, sind sie nichtig.
+- 4. die Einrichtung wiederholt arbeits- und sozialrechtliche Bestimmungen nicht eingehalten hat oder
+(Anm.: Z 5 tritt mit 1.7.2019 in Kraft)
+- 6. der Rechtsträger für diese Einrichtung drei Jahre lang keine Zivildienstpflichtigen durch Bedarfsanmeldung im Sinne des § 8 Abs. 3 beantragt hat.
+(4a) Der Ausspruch nach Abs. 1 Z 2 kann vom Landeshauptmann von Amts wegen abgeändert werden, wenn im Zuge der behördlichen Überwachung festgestellt wird, dass in den drei vorangegangenen Jahren der angemeldete Bedarf jährlich im Durchschnitt weniger als 70 Prozent der in der Einrichtung zugelassenen Zivildienstplätze beträgt. Die zugelassene Anzahl der Zivildienstplätze kann auf den Durchschnittswert der Bedarfsmeldungen der vorangegangenen drei Jahre abgesenkt werden.
+(5) Die örtliche Zuständigkeit des Landeshauptmannes richtet sich nach dem Sitz der Einrichtung. Vor der Anerkennung zusätzlicher Einrichtungen und Plätze ist die Zivildienstserviceagentur über die bisherige Auslastung der Plätze in der Einrichtung und in dem Bundesland, in dem sich der Sitz der Einrichtung befindet, zu hören. Bei der Anerkennung zusätzlicher Einrichtungen und Plätze ist auf die bisherige Auslastung Bedacht zu nehmen. Bescheide gemäß Abs. 1 sind der Zivildienstserviceagentur zur Kenntnis zu bringen; soweit sie gegen Bestimmungen über die Anerkennung von Einrichtungen nach diesem Paragraphen verstoßen, sind sie vom Bundesminister für Inneres aufzuheben.
 (Anm.: Abs. 5a aufgehoben durch BGBl. I Nr. 83/2010)
 (6) Die Zivildienstserviceagentur hat mindestens einmal jährlich im Amtsblatt zur Wiener Zeitung oder in anderer geeigneter Weise, insbesondere in einem Verlautbarungsblatt für den Zivildienst ein Verzeichnis der als geeignete Träger des Zivildienstes anerkannten Einrichtungen zu veröffentlichen. In das Verzeichnis sind nur solche Einrichtungen aufzunehmen, für die der Rechtsträger der Zivildienstserviceagentur eine Bedarfsanmeldung im Sinne des § 8 Abs. 3 erstattet hat. In das Verzeichnis sind insbesondere der Name des Rechtsträgers und der Einrichtung, die Anzahl der bei der Einrichtung zur Verfügung stehenden Zivildienstplätze und die von den Zivildienstpflichtigen bei der Einrichtung zu erbringenden Tätigkeiten aufzunehmen.
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 71/2003)
@@ -84,13 +89,13 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 (5) Zivildienstpflichtigen, für die nach dem 30. September 2005 eine Feststellung gemäß Abs. 4 getroffen wird, sind der Erwerb und der Besitz von verbotenen Waffen, Kriegsmaterial und genehmigungspflichtigen Schusswaffen sowie das Führen von Schusswaffen für die Dauer von 15 Jahren untersagt. Die Frist beginnt mit Eintritt der Zivildienstpflicht. Für Zwecke der Ausübung der Jagd, für Angehörige traditioneller Schützenvereinigungen sowie für Sportschützen können von der Landespolizeidirektion auf Antrag des Zivildienstpflichtigen in begründeten Fällen mit Bescheid Ausnahmen vom Verbot des Erwerbes und Besitzes genehmigungspflichtiger Waffen und vom Verbot des Führens von Schusswaffen erteilt werden.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40154820","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 5a","id":"NOR40211678","since":"2019-01-01","amended_by":"BGBl. I Nr. 107/2018"} -->
 
 § 5a. (1) Das Recht, eine Zivildiensterklärung abzugeben, ist ausgeschlossen,
-- 1. wenn der Wehrpflichtige wegen einer mit Vorsatz begangenen gerichtlich strafbaren Handlung, bei der Waffengewalt gegen Menschen angewendet oder angedroht wurde oder die im Zusammenhang mit Waffen oder Sprengstoff begangen wurde, zu einer Freiheitsstrafe von mehr als sechs Monaten rechtskräftig verurteilt wurde, es sei denn, daß die Verurteilung getilgt ist oder der Beschränkung der Auskunft aus dem Strafregister unterliegt. Eine Anwendung oder Androhung von Waffengewalt nach dieser Bestimmung liegt vor, wenn dabei eine Waffe im Sinne des § 1 des Waffengesetzes 1996, BGBl. I Nr. 12/1997, oder ein anderes gleichwertiges Mittel verwendet wurde, oder
+- 1. wenn der Wehrpflichtige wegen einer mit Vorsatz begangenen gerichtlich strafbaren Handlung, bei der Waffengewalt gegen Menschen angewendet oder angedroht wurde oder die im Zusammenhang mit Waffen oder Sprengstoff begangen wurde, rechtskräftig verurteilt wurde, es sei denn, daß die Verurteilung getilgt ist oder der Beschränkung der Auskunft aus dem Strafregister unterliegt. Eine Anwendung oder Androhung von Waffengewalt nach dieser Bestimmung liegt vor, wenn dabei eine Waffe im Sinne des § 1 des Waffengesetzes 1996, BGBl. I Nr. 12/1997, oder ein anderes gleichwertiges Mittel verwendet wurde, oder
 - 2. wenn der Wehrpflichtige einem Wachkörper (Art. 78d B-VG) angehört, oder
 - 3. während es gemäß § 1 Abs. 2, § 6 Abs. 6 oder § 76a ruht.
-(2) Ist der Zivildienstwerber nicht ausschließlich wegen einer der im Abs. 1 Z 1 genannten strafbaren Handlungen verurteilt worden, so hat das ordentliche Gericht auf Antrag der Zivildienstserviceagentur mit Beschluß festzustellen, ob auf eine solche strafbare Handlung eine mehr als sechsmonatige Freiheitsstrafe entfallen ist. Gegen diesen Beschluß steht dem Zivildienstwerber und dem Staatsanwalt die binnen zwei Wochen einzubringende Beschwerde an den übergeordneten Gerichtshof zu.
+(Anm.: Abs. 2 aufgehoben durch Z 14, BGBl. I Nr. 107/2018)
 (3) Eine Zivildiensterklärung ist mangelhaft, wenn
 - 1. feststeht, daß der Wehrpflichtige für den Wehrdienst nicht tauglich ist (§ 1 Abs. 1), oder
 - 2. die Zivildiensterklärung unvollständig ist (§ 1 Abs. 1 und 3), oder
@@ -99,12 +104,12 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 (4) Weist eine Zivildiensterklärung Mängel auf, ist mit Bescheid festzustellen (§ 5 Abs. 4), daß die Zivildienstpflicht nicht eingetreten ist. Für unvollständige Zivildiensterklärungen (Abs. 3 Z 2) gilt dies nur, wenn der Wehrpflichtige sie nicht innerhalb einer von der Behörde bestimmten Frist vervollständigt hat.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40202747","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40211696","since":"2019-01-01","amended_by":"BGBl. I Nr. 107/2018"} -->
 
 § 6. (1) Der Zivildienstpflichtige kann die Zivildiensterklärung widerrufen. Hiezu muss er erklären, dass er die Erfüllung der Wehrpflicht nicht mehr aus den in § 1 Abs. 1 genannten Gründen verweigere. Die Widerrufserklärung ist schriftlich oder mündlich bei der Zivildienstserviceagentur oder beim Militärkommando einzubringen. Das Recht, die Widerrufserklärung abzugeben ruht ab dem 15. Tag nach Zustellung eines Zuweisungsbescheides zum Zivildienst bis zu dessen vorzeitiger Beendigung und ist nach vollständiger Ableistung des ordentlichen Zivildienstes ausgeschlossen.
 (2) Mit Einbringung einer Widerrufserklärung gemäß Abs. 1 erlischt die Zivildienstpflicht. Die Zivildienstserviceagentur hat mit Bescheid festzustellen, ob die Zivildienstpflicht erloschen ist.
 (3) Die Zivildienstserviceagentur hat die Zivildienstpflicht aufzuheben, wenn ein Zivildienstpflichtiger
-- 1. wegen einer in § 5a Abs. 1 Z 1 genannten strafbaren Handlung rechtskräftig zu einer Freiheitsstrafe von mehr als sechs Monaten verurteilt worden ist, oder
+- 1. wegen einer in § 5a Abs. 1 Z 1 genannten strafbaren Handlung rechtskräftig verurteilt worden ist, oder
 - 2. einem Wachkörper des Bundes oder einer Gemeinde angehört, oder
 - 3. dem Verbot, verbotene Waffen, Kriegsmaterial und genehmigungspflichtigen Schusswaffen zu erwerben oder zu besitzen oder Schusswaffen zu führen, zuwidergehandelt hat.
 Gemäß Z 3 ist die Zivildienstpflicht nicht aufzuheben, wenn der Erwerb oder Besitz einer verbotenen Waffe, von Kriegsmaterial oder einer genehmigungspflichtigen Schusswaffe den §§ 42 Abs. 2 und 4 sowie 43 Abs. 1 des Waffengesetzes 1996 entsprochen hat.
@@ -127,10 +132,10 @@ zu leisten.
 - 2. als Einsatz gemäß § 8a Abs. 6 zu leisten.
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40141477","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 6b","id":"NOR40211679","since":"2019-01-01","amended_by":"BGBl. I Nr. 107/2018"} -->
 
 **Erlöschen der Zivildienstpflicht nach Ableistung des ordentlichen Zivildienstes**
-§ 6b. (1) Der Zivildienstpflichtige kann nach Ableistung des ordentlichen Zivildienstes einmalig das Erlöschen seiner Zivildienstpflicht beantragen, um Dienst als
+§ 6b. (1) Der Zivildienstpflichtige kann nach Ableistung des ordentlichen Zivildienstes insgesamt zwei Mal das Erlöschen seiner Zivildienstpflicht beantragen, um Dienst als
 - 1. Organ des öffentlichen Sicherheitsdienstes gemäß § 5 Abs. 2 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, oder
 - 2. Bediensteter des rechtskundigen Dienstes beim Bundesamt für Fremdenwesen und Asyl, der gemäß § 58 Abs. 7 des Asylgesetzes 2005, BGBl I Nr. 100/2005, zur Ausübung exekutivdienstlicher Befehls- und Zwangsgewalt ermächtigt ist, oder
 - 3. Soldat, der dem Bundesheer auf Grund eines Dienstverhältnisses oder als Präsenz- oder Ausbildungsdienstleistender angehört, oder
@@ -139,7 +144,7 @@ zu leisten.
 versehen zu können. Dazu muss er glaubhaft machen, dass er Dienst in einer von den Z 1 bis 5 umfassten Verwendungen nur deshalb nicht versehen kann, weil er Zivildienst geleistet hat, und erklären, dass er es nicht mehr aus Gewissensgründen ablehnt, Waffengewalt gegen Menschen anzuwenden.
 (2) Der Antrag ist schriftlich bei der Zivildienstserviceagentur einzubringen und hat die Erklärung nach Abs. 1 zu enthalten. Weiters hat der Zivildienstpflichtige gemäß Abs. 1 Z 1, 2, 4 und 5 eine von der für die zukünftige Verwendung zuständigen personalführenden Stelle gefertigte Erklärung über die Eignung für die Aufnahme in die angestrebte Verwendung vorzulegen.
 (3) Die Zivildienstserviceagentur hat das Erlöschen der Zivildienstpflicht für die Dauer von zwölf Monaten mit Bescheid festzustellen, wenn die in Abs. 1 und 2 angeführten Voraussetzungen vorliegen. Mit Rechtskraft des Bescheides wird der Betreffende wehrpflichtig. Die Zivildienstserviceagentur hat das Militärkommando davon unverzüglich in Kenntnis zu setzen.
-(4) Die tatsächliche Aufnahme in eine der in Abs. 1 Z 1 bis 5 angeführten Verwendungen innerhalb der Frist des Abs. 3 ist der Zivildienstserviceagentur nachzuweisen. Andernfalls wird der Betroffene wieder zivildienstpflichtig. Die Frist des Abs. 3 ist auf Antrag des Betroffenen um bis zu zwölf Monate zu verlängern, wenn die tatsächliche Aufnahme aus Gründen, die der Betroffene nicht zu vertreten hat, nicht erfolgt ist. Die Zivildienstserviceagentur hat mit Bescheid den Beginn der Zivildienstpflicht festzustellen und das Militärkommando davon unverzüglich in Kenntnis zu setzen.
+(4) Die tatsächliche Aufnahme in eine der in Abs. 1 Z 1 bis 5 angeführten Verwendungen innerhalb der Frist des Abs. 3 ist der Zivildienstserviceagentur nachzuweisen. Andernfalls wird der Betroffene wieder zivildienstpflichtig. Die Zivildienstserviceagentur hat mit Bescheid den Beginn der Zivildienstpflicht festzustellen und das Militärkommando davon unverzüglich in Kenntnis zu setzen.
 (5) Von Wehrpflichtigen nach Abs. 3 ist kein Grundwehrdienst zu leisten. Der jeweils zuständige Bundesminister kann durch Verordnung festlegen, wie weit der bereits vollständig abgeleistete ordentliche Zivildienst bei der jeweiligen Ausbildung Berücksichtigung findet, wobei auch eine militärische Ausbildung vorgesehen werden kann.
 
 ## § 7
@@ -155,11 +160,11 @@ versehen zu können. Dazu muss er glaubhaft machen, dass er Dienst in einer von 
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 106/2005)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40202748","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40211680","since":"2019-01-01","amended_by":"BGBl. I Nr. 107/2018"} -->
 
 § 8. (1) Der Zivildienstpflichtige ist von der Zivildienstserviceagentur einer gemäß § 4 anerkannten Einrichtung zur Leistung des ordentlichen Zivildienstes durch Bescheid zuzuweisen. Hierbei ist die Zivildienstserviceagentur ermächtigt, soweit Erfordernisse im Bereich des Rettungswesens, der Sozial- und Behindertenhilfe und der Katastrophenhilfe dies notwendig machen, an Einrichtungen aus diesen Bereichen bevorzugt zuzuweisen.
 (2) Zivildienstpflichtige, die zum ordentlichen Zivildienst zugewiesen werden sollen, haben einen Anspruch darauf, dass der Zuweisungsbescheid von der Zivildienstserviceagentur spätestens sechs Wochen vor dem Tag des vorgesehenen Dienstantrittes genehmigt wird, es sei denn, die Einhaltung dieser Frist wäre nicht mit dem Zweck des Einsatzes vereinbar. Der Bescheid ist unverzüglich mit Zustellnachweis zuzustellen. Die Genehmigung des Zuweisungsbescheides durch die Zivildienstserviceagentur ist bis zu drei Werktage vor dem Tag des vorgesehenen Dienstantritts zulässig, sofern der Zivildienstpflichtige zugestimmt hat und mit der Auszahlung der ihm für den ersten Monat der Dienstleistung gebührenden Pauschalvergütung an dem dem Dienstantritt folgenden Monatsersten einverstanden ist.
-(3) Außer in den Fällen des § 4 Abs. 1 Z 2 dürfen Zivildienstpflichtige der Einrichtung in keiner größeren Anzahl zugewiesen werden, als der Rechtsträger durch Bedarfsanmeldung beantragt. Beabsichtigt ein Rechtsträger eine Ausbildung im Sinne des § 38a Abs. 1 anzubieten oder in Kooperation mit Ausbildungseinrichtungen zu ermöglichen, hat die Bedarfsanmeldung auch anzugeben, wie viele Zivildienstleistende im nächstfolgenden Jahr höchstens ausgebildet werden sollen. Handelt es sich bei dem Rechtsträger um eine Gemeinde, so fällt die Antragstellung in deren eigenen Wirkungsbereich. Die Zivildienstserviceagentur hat den Rechtsträger aufzufordern, innerhalb eines Monats den gesamten Jahresbedarf für das nächstfolgende Jahr bekannt zu geben. Der Rechtsträger kann einen Wunsch auf Zuweisung bestimmter Zivildienstpflichtiger äußern. Dieser Wunsch ist nach Maßgabe der Erfordernisse des Zivildienstes zu berücksichtigen. Teilt ein Rechtsträger der Zivildienstserviceagentur mit, dass er bis auf weiteres während des gesamten Jahres mindestens zwei Drittel der vom Landeshauptmann zugelassenen Zivildienstplätze besetzt haben möchte, so hat die Zivildienstserviceagentur entsprechende Zuweisungen vorzunehmen, soweit nicht Erfordernisse des Zivildienstes entgegenstehen. Während der Geltungsdauer dieser Mitteilung bedarf es keiner weiteren Bedarfsanmeldung durch den Rechtsträger.
+(3) Außer in den Fällen des § 4 Abs. 1 Z 2 dürfen Zivildienstpflichtige der Einrichtung in keiner größeren Anzahl zugewiesen werden, als der Rechtsträger durch Bedarfsanmeldung beantragt. Handelt es sich bei dem Rechtsträger um eine Gemeinde, so fällt die Antragstellung in deren eigenen Wirkungsbereich. Die Zivildienstserviceagentur hat den Rechtsträger aufzufordern, innerhalb eines Monats den gesamten Jahresbedarf für das nächstfolgende Jahr bekannt zu geben. Der Rechtsträger kann einen Wunsch auf Zuweisung bestimmter Zivildienstpflichtiger äußern. Dieser Wunsch ist nach Maßgabe der Erfordernisse des Zivildienstes zu berücksichtigen. Teilt ein Rechtsträger der Zivildienstserviceagentur mit, dass er bis auf weiteres während des gesamten Jahres mindestens zwei Drittel der vom Landeshauptmann zugelassenen Zivildienstplätze besetzt haben möchte, so hat die Zivildienstserviceagentur entsprechende Zuweisungen vorzunehmen, soweit nicht Erfordernisse des Zivildienstes entgegenstehen. Während der Geltungsdauer dieser Mitteilung bedarf es keiner weiteren Bedarfsanmeldung durch den Rechtsträger.
 (4) Auf Antrag eines Rechtsträgers kann die Zivildienstserviceagentur über die Zahl der zuletzt tatsächlich zugewiesenen Zivildienstpflichtigen hinaus Zuweisungen zu diesem Rechtsträger bis zum Ausmaß einer Besetzung aller Plätze vornehmen. Die hiefür zu entrichtende Vergütung richtet sich nach § 28 Abs. 2.
 (5) Einrichtungen, die von einem Streik oder einer Aussperrung betroffen sind, dürfen keine Zivildienstpflichtigen zugewiesen werden.
 (6) Bei der Zuweisung ist darauf Bedacht zu nehmen, dass dadurch weder bestehende Arbeitsplätze gefährdet werden noch Arbeitsuchenden das Finden geeigneter Arbeitsplätze erschwert wird.
@@ -254,14 +259,14 @@ vorgelegt haben.
 (5) Der Zivildienstpflichtige, dessen Zivildienst aufgeschoben wurde, hat den vorzeitigen Wegfall der Voraussetzungen für den Aufschub unverzüglich der Zivildienstserviceagentur mitzuteilen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40154847","since":"2013-10-01","amended_by":"BGBl. I Nr. 163/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40211681","since":"2019-01-01","amended_by":"BGBl. I Nr. 107/2018"} -->
 
 § 15. (1) Beginn und Dauer des ordentlichen Zivildienstes richten sich nach den im Zuweisungsbescheid festgelegten Zeiten (§ 11).
 (2) In die Zeit des ordentlichen Zivildienstes werden nicht eingerechnet:
 - 1. die Zeit einer Haft oder sonstigen behördlichen Anhaltung;
 - 2. die Zeit, während der der Zivildienstpflichtige aus sonstigen Gründen, die er selbst vorsätzlich oder grob fahrlässig verschuldet hat, keinen Zivildienst geleistet hat;
 - 3. die Zeit einer unfall- oder krankheitsbedingten Abwesenheit, wenn die ärztliche Bestätigung nach § 23c Abs. 2 Z 2 dem Vorgesetzen nicht spätestens am siebten Kalendertag nach Beginn der unfall- oder krankheitsbedingten Abwesenheit übermittelt worden ist, obwohl dies dem Zivildienstpflichtigen zumutbar gewesen wäre;
-- 4. die Zeit, in der der Zivildienstpflichtige sich in den Fällen der §§ 19 Abs. 2 und 23c Abs. 3 nicht einer Untersuchung durch einen Amts- oder Vertrauensarzt der Einrichtung unterzogen hat, obwohl ihm dies zumutbar gewesen wäre, bis er der Aufforderung nachkommt oder seinen Dienst wieder in dienstfähiger Verfassung antritt.
+- 4. die Zeit, in der der Zivildienstpflichtige sich in den Fällen der §§ 19 Abs. 2, 23c Abs. 2 Z 3 und Abs. 3 nicht einer Untersuchung durch einen Amts- oder Vertrauensarzt der Einrichtung unterzogen hat, obwohl ihm dies zumutbar gewesen wäre, bis er der Aufforderung nachkommt oder seinen Dienst wieder in dienstfähiger Verfassung antritt.
 (3) Die Zivildienstserviceagentur hat die nach Abs. 2 nicht einrechenbaren Zeiten festzustellen.
 
 ## § 16
@@ -300,18 +305,18 @@ vorgelegt haben.
 (3) Wenn im Falle des § 18 die Voraussetzungen der Z 1, 2 oder 3 vorliegen, eine geeignete andere Einrichtung aber nicht zu finden ist, hat die Zivildienstserviceagentur den Dienst des Zivildienstleistenden zu unterbrechen. Für die verbleibende Dienstzeit hat sobald wie möglich eine weitere Zuweisung zu erfolgen.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40122084","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
+<!-- {"label":"§ 19a","id":"NOR40211682","since":"2019-01-01","amended_by":"BGBl. I Nr. 107/2018"} -->
 
 § 19a. (1) Dienstunfähig ist, wer geistig oder körperlich zu jedem Zivildienst unfähig ist.
-(2) Zivildienstleistende, die durchgehend länger als 18 Tage aus gesundheitlichen Gründen dienstunfähig sind, gelten mit Ablauf des 18. Tages der Dienstunfähigkeit als vorzeitig aus dem Zivildienst entlassen. Auf Antrag hat die Zivildienstserviceagentur den Zeitpunkt der Entlassung festzustellen.
-(3) Ist die angeführte Dienstunfähigkeit auf eine Gesundheitsschädigung infolge des Zivildienstes zurückzuführen, so findet Abs. 1 nur dann Anwendung, wenn der betroffene Zivildienstleistende mit seinem unverzüglichen Ausscheiden aus dem Zivildienst einverstanden ist.
+(2) Zivildienstleistende, die insgesamt 24 Kalendertage aus gesundheitlichen Gründen dienstunfähig sind, gelten mit Ablauf des 24. Kalendertages der Dienstunfähigkeit als vorzeitig aus dem Zivildienst entlassen. Die Zivildienstserviceagentur kann in diesen Fällen eine Untersuchung durch den Amtsarzt veranlassen. Auf Antrag hat die Zivildienstserviceagentur den Zeitpunkt der Entlassung festzustellen.
+(3) Ist die angeführte Dienstunfähigkeit nachweislich auf eine Gesundheitsschädigung infolge des Zivildienstes zurückzuführen, so ist dieser Zeitraum nicht in die Summe gemäß Abs. 2 einzurechnen, es sei denn, der betroffene Zivildienstleistende ist damit einverstanden.
 (4) Für die verbleibende Dienstzeit hat nach Wegfall des Entlassungsgrundes sobald wie möglich eine weitere Zuweisung zu erfolgen.
 (5) Zivildienstpflichtige, die aus dem Zivildienst vorzeitig entlassen worden sind, haben den Wegfall der Voraussetzungen für die vorzeitige Entlassung unverzüglich der Zivildienstserviceagentur mitzuteilen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40122085","since":"2010-11-01","amended_by":"BGBl. I Nr. 83/2010"} -->
+<!-- {"label":"§ 20","id":"NOR40211683","since":"2019-01-01","amended_by":"BGBl. I Nr. 107/2018"} -->
 
-§ 20. In den Verfahren nach diesem Abschnitt kommt dem Zivildienstpflichtigen Parteistellung zu. Der Zuweisungsbescheid gemäß § 8 ist auch dem jeweiligen Rechtsträger zu übermitteln. Über andere behördliche Entscheidungen nach diesem Abschnitt ist der betroffene Rechtsträger zu informieren.
+§ 20. In den Verfahren nach diesem Abschnitt kommt dem Zivildienstpflichtigen Parteistellung zu. Der jeweilige Rechtsträger ist über die Zuweisung und andere behördliche Entscheidungen nach diesem Abschnitt zu informieren.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40202749","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -368,9 +373,10 @@ vorgelegt haben.
 § 23b. Dem Zivildienstleistenden kann vom Vorgesetzten in dringenden Fällen, insbesondere aus familiären oder sonstigen persönlichen Gründen, unbeschadet des Anspruches nach § 23a, eine Dienstfreistellung im unbedingt notwendigen Ausmaß, höchstens jedoch bis zu einer Woche, bewilligt werden.
 
 ## § 23c
-<!-- {"label":"§ 23c","id":"NOR40154848","since":"2013-10-01","amended_by":"BGBl. I Nr. 163/2013"} -->
+<!-- {"label":"§ 23c","id":"NOR40211684","since":"2019-01-01","amended_by":"BGBl. I Nr. 107/2018"} -->
 
 § 23c. (1) Ist ein Zivildienstleistender verhindert, seinen Dienst zu versehen, so hat er die hiefür maßgebenden Gründe unverzüglich seinem Vorgesetzten (§ 38 Abs. 5) oder einer hiefür von der Einrichtung beauftragten Person anzuzeigen und den Grund der Verhinderung in entsprechender Weise glaubhaft zu machen.
+(1a) Liegt eine Gesundheitsschädigung infolge des Zivildienstes im Sinne des § 19a Abs. 3 vor, ist der Zivildienstleistende verpflichtet, dies unverzüglich seinem Vorgesetzten zu melden.
 (2) Im Falle der Dienstverhinderung durch Krankheit ist der Zivildienstleistende verpflichtet,
 - 1. seinem Vorgesetzten den Ort seines Aufenthaltes während der Dienstverhinderung bekanntzugeben und
 - 2. sich spätestens am nächstfolgenden Werktag der Untersuchung durch einen Arzt zu unterziehen und die von ihm ausgestellte Bescheinigung über Art und voraussichtliche Dauer der Erkrankung spätestens am siebten Kalendertag nach Beginn der Dienstverhinderung der Einrichtung zu übermitteln sowie
@@ -645,12 +651,12 @@ zu wählen.
 (8) Der Bundesminister für Inneres hat durch Verordnung nähere Bestimmungen über die Durchführung der Wahl, insbesondere über die Mitwirkung des Rechtsträgers bei dieser (Abs. 7), sowie über die Vorgangsweise und die Abstimmung im Falle einer Abberufung der Vertrauensperson (Stellvertreters) zu erlassen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40154853","since":"2013-10-01","amended_by":"BGBl. I Nr. 163/2013"} -->
+<!-- {"label":"§ 38","id":"NOR40211685","since":"2019-01-01","amended_by":"BGBl. I Nr. 107/2018"} -->
 
 **Abschnitt VI**
 **Pflichten des Rechtsträgers der Einrichtung und seine finanziellen Beziehungen zum Bund sowie Pflichten des Vorgesetzten**
 § 38. (1) Der Rechtsträger der Einrichtung hat zu sorgen, daß die seinen Einrichtungen zugewiesenen Zivildienstleistenden
-- 1. ausreichend über ihre Rechte und Pflichten belehrt werden,
+- 1. nachweislich ausreichend über ihre Rechte und Pflichten belehrt werden,
 - 2. eingeschult und fortgebildet werden, soweit dies für die ordnungsgemäße Leistung des ordentlichen Zivildienstes erforderlich ist und
 - 3. im Falle ihres einvernehmlichen Einsatzes nach Maßgabe ihrer nachgewiesenen Qualifikationen im Sinne des § 4 Abs. 1 Z 1 entsprechend den einschlägigen berufsrechtlichen Bestimmungen einzusetzen.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 28/2000)
@@ -661,17 +667,17 @@ zu wählen.
 (7) Der Bundesminister für Inneres kann die Art, den Umfang und die Dauer der Belehrung und der Einschulung nach Abs. 1 Z 1 und 2 durch Verordnung näher bestimmen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40154854","since":"2013-10-01","amended_by":"BGBl. I Nr. 163/2013"} -->
+<!-- {"label":"§ 39","id":"NOR40211686","since":"2019-01-01","amended_by":"BGBl. I Nr. 107/2018"} -->
 
-§ 39. (1) Der Rechtsträger der Einrichtung ist ~ unbeschadet der Bestimmungen des § 65 ~ verpflichtet,
+§ 39. (1) Der Rechtsträger der Einrichtung ist – unbeschadet der Bestimmungen des § 65 – verpflichtet,
 - 1. unverzüglich die Zivildienstserviceagentur zu verständigen, wenn der Zivildienstleistende die ihm nach den §§ 22, 23 und 23c Abs. 2 Z 2 obliegenden Pflichten vernachlässigt oder wenn die Voraussetzungen für eine Änderung des Zuweisungsbescheides nach den §§ 17 und 18 eintreten,
 - 2. Aufzeichnungen über Dienstabwesenheiten des Zivildienstleistenden in den Fällen der §§ 23a und 23b der Zivildienstserviceagentur zu übermitteln, wenn der ordentliche Zivildienst des Zivildienstleistenden vorzeitig beendet wird,
 - 3. im Falle der Verrichtung von qualifizierten Tätigkeiten durch den Zivildienstleistenden nach § 4 Abs. 1 Z 1 dafür vorzusorgen, dass die Art dieser Tätigkeiten, der Nachweis über die Berufsberechtigung in den Gebieten des § 3 Abs. 2 sowie das Einvernehmen mit dem Zivildienstleistenden schriftlich dokumentiert, für die Dauer eines Jahres aufbewahrt und der Zivildienstserviceagentur übermittelt werden,
 - 4. dafür vorzusorgen, dass der Nachweis einer Ausbildung im Sinne des § 38a Abs. 1 für die Dauer des ordentlichen Zivildienstes durch den Zivildienstleistenden, mindestens jedoch für die Dauer von fünf Jahren, vom Vorgesetzten (§ 38 Abs. 5) aufbewahrt wird. Dem Bundesminister für Inneres und dem Bundesminister für Arbeit, Soziales und Konsumentenschutz sind die Unterlagen und Nachweise innerhalb des Aufbewahrungszeitraumes auf Verlangen zu übermitteln und
 - 5. nach Maßgabe des § 37d Abs. 7 und 8 bei der Wahl der Vertrauensperson (des Stellvertreters) sowie bei der Wahrnehmung der Aufgaben durch diese mitzuwirken.
 (2) Der Vorgesetzte des Zivildienstleistenden (§ 38 Abs. 5) ist verpflichtet, dem Rechtsträger entsprechende Wahrnehmungen zu melden.
-(3) Der Vorgesetzte (§ 38 Abs. 5), der eine Dienstpflichtverletzung eines ihm unterstellten Zivildienstleistenden selbst wahrnimmt oder auf Grund eines vor ihm abgelegten Geständnisses von einer solchen Kenntnis erlangt, ist den anzeigeberechtigten Organen des § 47 Abs. 1 Verwaltungsstrafgesetz 1991 ~ VStG, BGBl. Nr. 52, gleichgestellt.
-(4) Hat der Vorgesetzte begründete Zweifel an der krankheitsbedingten Dienstverhinderung eines Zivildienstleistenden, hat er Beginn und voraussichtliches Ende der Dienstverhinderung jener Bezirksverwaltungsbehörde anzuzeigen, in deren Sprengel sich der Zivildienstleistende aufhält. Die Bezirksverwaltungsbehörde hat sich unverzüglich über die Umstände der Dienstverhinderung Kenntnis zu verschaffen und ~ wenn dies aus besonderen Gründen geboten erscheint ~ für die Untersuchung durch einen Amtsarzt Sorge zu tragen. Übersteigt die Dauer krankheitsbedingter Dienstverhinderungen das Ausmaß von 18 Tagen, hat der Vorgesetzte überdies die Zivildienstserviceagentur zu informieren.
+(3) Der Vorgesetzte (§ 38 Abs. 5), der eine Dienstpflichtverletzung eines ihm unterstellten Zivildienstleistenden selbst wahrnimmt oder auf Grund eines vor ihm abgelegten Geständnisses von einer solchen Kenntnis erlangt, ist den anzeigeberechtigten Organen des § 47 Abs. 1 Verwaltungsstrafgesetz 1991 – VStG, BGBl. Nr. 52, gleichgestellt.
+(4) Hat der Vorgesetzte begründete Zweifel an der krankheitsbedingten Dienstverhinderung eines Zivildienstleistenden, hat er Beginn und voraussichtliches Ende der Dienstverhinderung jener Bezirksverwaltungsbehörde anzuzeigen, in deren Sprengel sich der Zivildienstleistende aufhält. Die Bezirksverwaltungsbehörde hat sich unverzüglich über die Umstände der Dienstverhinderung Kenntnis zu verschaffen und – wenn dies aus besonderen Gründen geboten erscheint – für die Untersuchung durch einen Amtsarzt Sorge zu tragen. Erreicht die Dauer krankheitsbedingter Dienstverhinderungen 24 Kalendertage, hat der Vorgesetzte überdies die Zivildienstserviceagentur unverzüglich zu informieren.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40154855","since":"2013-10-01","amended_by":"BGBl. I Nr. 163/2013"} -->
@@ -969,7 +975,7 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (2) Die in Abs. 1 genannten Wehrpflichtigen sind vom Bundesminister für Landesverteidigung über die neuerliche Möglichkeit der Abgabe einer Zivildiensterklärung rechtzeitig in Kenntnis zu setzen.
 
 ## § 76b
-<!-- {"label":"§ 76b","id":"NOR40202753","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 76b","id":"NOR40211688","since":"2019-01-01","amended_by":"BGBl. I Nr. 107/2018"} -->
 
 § 76b. (1) Für Zivildienstleistende, die ihren Zivildienst vor dem 1. März 1997 antreten, dauert der ordentliche Zivildienst elf Monate. § 23a gilt in diesen Fällen mit der Maßgabe, daß das Ausmaß der Dienstfreistellung eine Woche beträgt.
 (2) § 2 Abs. 2 und 4 zweiter Satz sowie § 76a sind auch auf vor dem 1. Jänner 1997 eingebrachte Zivildiensterklärungen anzuwenden.
@@ -983,6 +989,8 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (10) Auf jene Verfahren betreffend Familienunterhalt, Partnerunterhalt und Wohnkostenbeihilfe, die vor dem 1. Juni 2011 bereits eingeleitet wurden, ist § 34 in der bis zum Ablauf des 31. Mai 2011 geltenden Fassung anzuwenden.
 (11) Mit Ablauf des 31. Dezember 2013 beim Zivildienstbeschwerderat anhängige Verfahren werden ab 1. Jänner 2014 vom Unabhängigen Beirat für Zivildienstbeschwerdeangelegenheiten weitergeführt.
 (12) Soweit das Religionsbekenntnis vor Inkrafttreten des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, automationsunterstützt verarbeitet wurde, ist es umgehend zu löschen.
+(Anm.: Abs. 13 tritt mit 1.7.2019 ind Kraft)
+(14) Für Zivildienstleistende, die ihren Zivildienst vor dem 1. Jänner 2019 angetreten sind, gilt § 19a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2018 mit der Maßgabe, dass Tage der Dienstunfähigkeit vor dem 1. Jänner 2019 in die Dauer einzurechnen sind. Zivildienstleistende, die bereits vor dem 1. Jänner 2019 mindestens 24 Kalendertage aus gesundheitlichen Gründen dienstunfähig waren, gelten mit Ablauf des ersten Kalendertags einer Dienstunfähigkeit nach dem 31. Dezember 2018 gemäß § 19a Abs. 2 als vorzeitig aus dem Zivildienst entlassen.
 
 ## § 76c
 <!-- {"label":"§ 76c","id":"NOR40211689","since":"2018-12-29","amended_by":"BGBl. I Nr. 107/2018"} -->
