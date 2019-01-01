@@ -51,11 +51,11 @@ Anm. 1: siehe dazu § 5 Valorisierungsregel)
 § 4. Jede politische Partei, die Fördermittel nach diesem Bundesgesetz erhält, hat über die Verwendung der Fördermittel Aufzeichnungen zu führen. Die Verwendung ist im ersten Berichtsteil des Rechenschaftsberichts im Sinne des § 5 Parteiengesetz 2012 – PartG, BGBl. I Nr. 56/2012, in einem eigenen Abschnitt nachzuweisen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40201318","since":"2018-01-01","amended_by":"BGBl. I Nr. 25/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40213796","since":"2019-01-01","amended_by":"BGBl. I Nr. 31/2019"} -->
 
 **Valorisierungsregel**
-§ 5. (1) Ab dem Jahr 2015 vermindern oder erhöhen sich die in § 1 Abs. 2 und 3 sowie § 2 Abs. 2 angeführten Beträge in jenem Maß, in dem sich der von der Bundesanstalt „Statistik Österreich“ verlautbarte Verbraucherpreisindex 2010 oder der an seine Stelle tretende Index des Vorjahres verändert, wobei Änderungen solange nicht zu berücksichtigen sind, als sie 5 vH dieser Indexzahl und in der Folge 5 vH der zuletzt für die Valorisierung maßgebenden Indexzahl nicht übersteigen. Bei der Berechnung der neuen Beträge sind Beträge, die 50 Cent nicht übersteigen, auf den nächstniedrigeren ganzen Euro abzurunden und Beträge, die 50 Cent übersteigen, auf den nächsthöheren ganzen Euro aufzurunden. Die neuen Beträge gelten ab dem der Verlautbarung der Indexveränderung durch die Bundesanstalt Statistik Österreich folgenden übernächsten Monatsersten. Der Rechnungshof hat die durch die Valorisierung geänderten Beträge und den Zeitpunkt, in dem deren Änderung wirksam wird, im Bundesgesetzblatt II kundzumachen.
-(2) Für das Jahr 2018 findet Abs. 1 keine Anwendung.
+§ 5. (1) Ab dem Jahr 2019 vermindern oder erhöhen sich der im Einleitungssatz des § 1 Abs. 2, in § 1 Abs. 2 Z 1, in § 1 Abs. 3 sowie der in § 2 Abs. 2 angeführte Betrag jeweils in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2015 oder des an seine Stelle tretenden Index des Vorjahres ergibt.
+(Anm.: Abs. 2 aufgehoben durch Art. 2 Z 2, BGBl. I Nr. 31/2019)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40140627","since":"2012-07-01"} -->
