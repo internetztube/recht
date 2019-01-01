@@ -887,7 +887,7 @@ Rechtsgeschäfte direkt oder indirekt nur auf Grund eines einstimmigen Beschluss
 (5) Werden entgegen Abs. 1, 3 und 4 Organgeschäfte geschlossen, so sind gewährte Kredite und Vorschüsse ohne Rücksicht auf entgegenstehende Vereinbarungen unverzüglich zurückzuzahlen, wenn nicht der einstimmige Beschluß der Geschäftsleiter und die Zustimmung des Aufsichtsrates oder sonst nach Gesetz oder Satzung zuständigen Aufsichtsorganes nachträglich erfolgt. Die Geschäftsleiter und die Mitglieder des Aufsichtsrates oder des sonst nach Gesetz oder Satzung zuständigen Aufsichtsorganes haften persönlich als Gesamtschuldner für die Rückzahlung der Kredite oder Vorschüsse, wenn diese entgegen den Vorschriften der Abs. 1, 3 und 4 mit ihrem Wissen und ohne ihren Widerspruch gewährt werden. Bei einer Schädigung des Kreditinstitutes aus anderen entgegen den Vorschriften der Abs. 1, 3 und 4 mit ihrem Wissen und ohne ihren Widerspruch abgeschlossenen Rechtsgeschäften haften die genannten Personen ebenfalls zur gesamten Hand, wenn nicht der einstimmige Beschluß der Geschäftsleiter und die Zustimmung des Aufsichtsrates oder sonst nach Gesetz oder Satzung zuständigen Aufsichtsorganes nachträglich erfolgt.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40195804","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 28a","id":"NOR40203197","since":"2019-01-01","amended_by":"BGBl. I Nr. 36/2018"} -->
 
 **Besondere Vorschriften für Organe von Kreditinstituten**
 § 28a. (1) Geschäftsleiter (§ 2 Z 1) dürfen frühestens nach Ablauf einer Periode von zwei Jahren nach Beendigung ihrer Funktion als Geschäftsleiter eine Tätigkeit als Vorsitzender des Aufsichtsrates innerhalb desselben Unternehmens aufnehmen, in dem sie zuvor als Geschäftsleiter tätig waren.
@@ -913,6 +913,25 @@ Rechtsgeschäfte direkt oder indirekt nur auf Grund eines einstimmigen Beschluss
   - b) bei Mitgliedern desselben institutsbezogenen Sicherungssystems gemäß Art. 113 Abs. 7 lit. b der Verordnung (EU) Nr. 575/2013 oder
   - c) bei Unternehmen, an denen das Kreditinstitut eine qualifizierte Beteiligung gemäß Art. 4 Abs. 1 Nummer 36 der Verordnung (EU) Nr. 575/2013 hält
 als nur eine Tätigkeit. Tätigkeiten in geschäftsführender Funktion oder als Mitglied eines Aufsichtsrates bei Organisationen, die nicht überwiegend gewerbliche Ziele verfolgen, oder Tätigkeiten als Mitglied eines Aufsichtsrates bei einem Kreditinstitut als Vertreter der Republik Österreich sind bei der Berechnung nicht miteinzubeziehen. Die FMA kann auf Antrag eine Überschreitung dieser Begrenzung um eine Tätigkeit als Mitglied eines Aufsichtsrates genehmigen. Die FMA hat die EBA über derartige Genehmigungen regelmäßig zu informieren.
+(5a) Dem Aufsichtsrat oder dem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan eines Kreditinstituts hat oder haben
+- 1. mindestens ein unabhängiges Mitglied gemäß Abs. 5b,
+- 2. im Falle eines Kreditinstituts von erheblicher Bedeutung gemäß § 5 Abs. 4 oder eines Kreditinstituts, das übertragbare Wertpapiere ausgegeben hat, die zum Handel an einem geregelten Markt gemäß § 1 Z 2 Börsegesetz 2018 zugelassen sind, mindestens zwei unabhängige Mitglieder gemäß Abs. 5b anzugehören.
+Mitglieder der Aufsichtsrates, die gemäß § 110 des Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974, in den Aufsichtsrat entsandt werden, sind für die Erreichung der Mindestanzahl an unabhängigen Mitgliedern gemäß Z 1 und 2 nicht zu berücksichtigen. Die Verpflichtung gemäß Z 1 gilt nicht für Kreditinstitute, deren Anteile zu 100 vH von einem inländischen Kreditinstitut gehalten werden und die weder von erheblicher Bedeutung gemäß § 5 Abs. 4 sind, noch übertragbare Wertpapiere ausgegeben haben, die zum Handel an einem geregelten Markt gemäß § 1 Z 2 Börsegesetz 2018 zugelassen sind.
+(5b) Ein Mitglied des Aufsichtsrats oder des sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgans gilt dann nicht als unabhängig, wenn es
+- 1. in den letzten fünf Jahren Geschäftsleiter des betreffenden Kreditinstituts oder eines Kreditinstituts innerhalb der Gruppe gemäß Abs. 5 Z 5 lit. a sublit. aa, der das betreffende Kreditinstitut angehört, war;
+- 2. ein beherrschender Anteilseigner gemäß Art. 22 Abs. 1 der Richtlinie 2013/34/EU oder ein Vertreter dessen Interessen ist, auch wenn der beherrschende Anteilseigner die Republik Österreich oder eine inländische Körperschaft öffentlichen Rechts ist;
+- 3. eine wesentliche finanzielle oder geschäftliche Beziehung mit dem betreffenden Kreditinstitut hat;
+- 4. ein Angestellter des beherrschenden Anteilseigners gemäß Z 2 ist oder eine andere wesentliche Geschäftsbeziehung mit dem beherrschenden Anteilseigner gemäß Z 2 unterhält;
+- 5. ein Angestellter des betreffenden Kreditinstituts oder eines Unternehmens innerhalb der Gruppe gemäß Abs. 5 Z 5 lit. a sublit. aa, der das betreffende Kreditinstitut angehört, ist, es sei denn,
+  - a) das Mitglied ist nicht Teil des höheren Managements gemäß § 2 Z 1b des betreffenden Kreditinstituts und
+  - b) das Mitglied wurde gemäß § 110 ArbVG in den Aufsichtsrat entsandt;
+- 6. in den letzten drei Jahren Teil des höheren Managements gemäß § 2 Z 1b innerhalb des betreffenden Kreditinstituts oder eines Unternehmens innerhalb der Gruppe gemäß Abs. 5 Z 5 lit. a sublit. aa, der das betreffende Kreditinstitut angehört, war;
+- 7. in den letzten drei Jahren Bankprüfer des betreffenden Kreditinstituts oder eines anderen Unternehmens innerhalb der Gruppe gemäß Abs. 5 Z 5 lit. a sublit. aa, der das betreffende Kreditinstitut angehört, war, oder den Bestätigungsvermerk unterschrieben hat oder in beratender Funktion von wesentlichem Ausmaß für das betreffende Kreditinstitut oder ein anderes Unternehmen innerhalb der Gruppe gemäß Abs. 5 Z 5 lit. a sublit. aa, der das betreffende Kreditinstitut angehört, tätig war;
+- 8. im letzten Jahr ein wesentlicher Vertragspartner des betreffenden Kreditinstituts oder eines Unternehmens innerhalb der Gruppe gemäß Abs. 5 Z 5 lit. a sublit. aa, der das betreffende Kreditinstitut angehört, war oder mit diesem wesentlichen Vertragspartner im letzten Jahr eine wesentliche Geschäftsbeziehung unterhalten hat;
+- 9. zusätzlich zu seiner Vergütung für seine Funktion als Aufsichtsratsmitglied des Kreditinstituts oder aus der finanziellen oder geschäftlichen Beziehung gemäß Z 3 weitere Zahlungen in wesentlicher Höhe oder andere wesentliche Vorteile seitens der Kreditinstituts oder eines Unternehmens innerhalb der Gruppe gemäß Abs. 5 Z 5 lit. a sublit. aa erhält;
+- 10. über einen Zeitraum von mindestens 12 aufeinander folgenden Jahren Geschäftsleiter oder Mitglied des Aufsichtsrats des betreffenden Kreditinstituts war;
+- 11. ein nahes Familienmitglied gemäß § 28 Abs. 1 Z 5 eines Geschäftsleiters des betreffenden Kreditinstituts oder einer Person der Z 1 bis 8 ist.“
+(5c) Das bloße Zutreffen eines der Kriterien von § 28a (5b) auf ein Mitglied des Aufsichtsrats bedeutet noch nicht, dass dieses automatisch als nicht unabhängig betrachtet werden muss. Vielmehr kann das Kreditinstitut der zuständigen Aufsichtsbehörde nachweisen, dass trotz Vorliegens der in § 28a (5b) genannten Kriterien das Mitglied des Aufsichtsrats nach wie vor als unabhängig angesehen werden kann. Diese Möglichkeit besteht nicht für das erste unabhängige Mitglied des Aufsichtsrates; dieses muss alle Kriterien der Unabhängigkeit erfüllen.
 (6) Das Kreditinstitut hat über angemessene personelle und finanzielle Ressourcen zu verfügen, um die Einschulung der Geschäftsleiter und Mitglieder des Aufsichtsrates oder des sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgans in ihr Amt zu erleichtern und deren laufende Schulung sicherzustellen.
 (7) Die FMA hat die Angaben, die gemäß Art. 435 Abs. 2 lit. c der Verordnung (EU) Nr. 575/2013 veröffentlicht werden, zu erheben und diese zu nutzen, um die Methoden zur Förderung der Diversität zu vergleichen. Die FMA hat diese Informationen der EBA zur Verfügung zu stellen.
 
@@ -1192,7 +1211,7 @@ zu informieren, es sei denn, die FMA stimmt aus Gründen des Geschäftsgeheimnis
 (6) Ist für die Erbringung von Bankgeschäften mit dem Kunden die Verwendung von Fernkommunikationsmitteln vereinbart, so kann das Schriftlichkeitserfordernis für die Entbindung vom Bankgeheimnis durch den Kunden gemäß Abs. 2 Z 5 abweichend von § 886 ABGB durch die starke Kundenauthentifizierung gemäß § 4 Z 28 ZaDiG 2018 erfüllt werden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40203198","since":"2018-09-01","amended_by":"BGBl. I Nr. 36/2018"} -->
+<!-- {"label":"§ 39","id":"NOR40203208","since":"2019-01-01","amended_by":"BGBl. I Nr. 36/2018"} -->
 
 **X. Sorgfaltspflichten und Informationsweitergabe zur Verhinderung der Geldwäscherei und Terrorismusfinanzierung**
 **Allgemeine Sorgfaltspflichten**
@@ -1269,7 +1288,7 @@ An der Spitze der Risikomanagementabteilung steht eine Führungskraft, die eigen
 (4) Der Vergütungsausschuss hat zumindest eine Sitzung im Jahr abzuhalten.
 
 ## § 39d
-<!-- {"label":"§ 39d","id":"NOR40198737","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
+<!-- {"label":"§ 39d","id":"NOR40203199","since":"2019-01-01","amended_by":"BGBl. I Nr. 36/2018"} -->
 
 **Risikoausschuss**
 § 39d. (1) In Kreditinstituten jedweder Rechtsform, die von erheblicher Bedeutung im Sinne des § 5 Abs. 4 sind, ist vom Aufsichtsrat oder dem sonst nach Gesetz oder Satzung zuständigen Aufsichtsorgan des Kreditinstitutes ein Risikoausschuss einzurichten.
@@ -1280,6 +1299,7 @@ An der Spitze der Risikomanagementabteilung steht eine Führungskraft, die eigen
 - 4. unbeschadet der Aufgaben des Vergütungsausschusses, ob bei den vom internen Vergütungssystem angebotenen Anreizen das Risiko, das Kapital, die Liquidität und die Wahrscheinlichkeit und der Zeitpunkt von realisierten Gewinnen berücksichtigt werden.
 (3) Die Zusammensetzung des Risikoausschusses hat eine unabhängige und integre Beurteilung der Risikostrategie des Kreditinstitutes zu ermöglichen. Der Risikoausschuss besteht aus mindestens drei Mitgliedern des Aufsichtsrates, die über die zur Überwachung der Umsetzung der Risikostrategie des Kreditinstitutes erforderliche Expertise und Erfahrung verfügen. Vorsitzender des Risikoausschusses darf nicht sein, wer in den letzten drei Jahren Geschäftsleiter oder leitender Angestellter (§ 80 AktG) des betreffenden Kreditinstitutes war oder aus anderen Gründen nicht unabhängig und unbefangen ist. Ein Vertreter der Risikomanagementabteilung (§ 39 Abs. 5) hat an den Sitzungen des Risikoausschusses teilzunehmen und über Risikoarten (§ 39 Abs. 2b) und die Risikolage des Kreditinstitutes zu berichten. Dabei hat er auf riskante Entwicklungen hinzuweisen, die sich auf das Kreditinstitut auswirken oder auswirken könnten.
 (4) Der Risikoausschuss hat zumindest eine Sitzung im Jahr abzuhalten.
+(5) Bei Kreditinstituten, die von der FMA gemäß § 23b oder § 23c als systemrelevantes Institut eingestuft wurden, hat die Mehrheit der Mitglieder und der Vorsitzende des Risikoausschusses unabhängig im Sinne des § 28a Abs. 5b zu sein.
 
 ## § 39e
 <!-- {"label":"§ 39e","id":"NOR40189840","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
@@ -1739,7 +1759,7 @@ ___________________
   - b) die Form der Ausweisung hereingenommener Mündelgeldspareinlagen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40198742","since":"2018-01-03","amended_by":"BGBl. I Nr. 149/2017"} -->
+<!-- {"label":"§ 69","id":"NOR40208819","since":"2019-01-01","amended_by":"BGBl. I Nr. 76/2018"} -->
 
 **XIV. Abschnitt: Aufsicht**
 **Zuständigkeit der FMA**
@@ -2508,7 +2528,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40200738","since":"2018-07-01","amended_by":"BGBl. I Nr. 17/2018"} -->
+<!-- {"label":"§ 98","id":"NOR40203204","since":"2019-01-01","amended_by":"BGBl. I Nr. 36/2018"} -->
 
 § 98. (1) Wer Bankgeschäfte gemäß Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 ohne die erforderliche Berechtigung betreibt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 5 Millionen Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens, soweit sich dieser beziffern lässt, zu bestrafen.
 (1a) Wer andere als die in Abs. 1 angeführten Bankgeschäfte ohne die erforderliche Berechtigung betreibt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 100 000 Euro zu bestrafen.
@@ -2521,7 +2541,7 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 - 5. dem übergeordneten Kreditinstitut nicht alle für die Konsolidierung erforderlichen Auskünfte gemäß § 30 Abs. 7 erteilt;
 - 5a. der Zentralorganisation nicht alle für die Konsolidierung erforderlichen Auskünfte gemäß § 30a Abs. 8 erteilt;
 (Anm.: Z 6 aufgehoben durch BGBl. I Nr. 37/2010)
-- 7. die unverzügliche schriftliche Anzeige von in § 73 Abs. 1 oder in der Verordnung (EU) Nr. 575/2013 genannten Sachverhalten an die FMA unterlässt;
+- 7. die unverzügliche schriftliche Anzeige von in § 73 Abs. 1 und 1b oder in der Verordnung (EU) Nr. 575/2013 genannten Sachverhalten an die FMA unterlässt;
 - 7a. die schriftliche Anzeige über Änderungen in der Zusammensetzung der Mitglieder des Kreditinstitute-Verbundes oder hinsichtlich des Wegfalls der Voraussetzungen gemäß Abs. 1 oder, wenn der Kreditinstitute-Verbund nicht mehr in der Lage ist, den Aufsichtsanforderungen gemäß Abs. 7 zu genügen, gemäß § 30a Abs. 5 BWG unterlässt;
 - 8. die in §§ 74, 74a und 75 vorgesehenen Meldungen der FMA oder der Oesterreichischen Nationalbank wiederholt nicht innerhalb der vorgesehenen Fristen oder wiederholt nicht den gesetzlichen oder durch Verordnung festgelegten Formvorschriften entsprechend oder wiederholt unrichtig oder wiederholt unvollständig vorlegt;
 (Anm.: Z 9 aufgehoben durch BGBl. I Nr. 184/2013)
@@ -3098,6 +3118,12 @@ Zu § 1 Abs. 1 Z 7a: Soweit – ohne Konzessionspflicht gemäß § 4 – der Han
 
 § 103v. Die Funktionsperiode von Staatskommissären und deren Stellvertretern, die zum Zeitpunkt der Kundmachung des Bundesgesetzes BGBl. I Nr. 149/2017 ohne Befristung in ihre Funktionen bei Kreditinstituten bestellt sind, endet mit Ablauf des 31. Dezember 2019; eine befristete Wiederbestellung der betroffenen Personen gemäß den Vorgaben des § 76 Abs. 1 ist zulässig.
 
+## § 103w
+<!-- {"label":"§ 103w","id":"NOR40203207","since":"2019-01-01","amended_by":"BGBl. I Nr. 36/2018"} -->
+
+§ 103w. (1) Auf Aufsichtsräte oder sonst nach dem Gesetz oder Satzung zuständige Aufsichtsorgane von Kreditinstituten, deren personelle Zusammensetzung seit dem Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 36/2018 unverändert geblieben ist, ist § 28a Abs. 5a erst ab dem 1. Juli 2019 oder ab dem Zeitpunkt einer Änderung der personellen Zusammensetzung des Aufsichtsorgans, falls eine solche Änderung noch vor dem 1. Juli 2019 stattfindet, anzuwenden.
+(2) Auf Risikoausschüsse von Kreditinstituten, deren personelle Zusammensetzung seit dem Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 36/2018 unverändert geblieben ist, ist § 39d Abs. 5 erst ab dem 1. Juli 2019 oder ab dem Zeitpunkt einer Änderung der personellen Zusammensetzung des Risikoausschusses, falls eine solche Änderung noch vor dem 1. Juli 2019 stattfindet, anzuwenden.
+
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12052478","since":"1994-01-01"} -->
 
@@ -3105,7 +3131,7 @@ Zu § 1 Abs. 1 Z 7a: Soweit – ohne Konzessionspflicht gemäß § 4 – der Han
 § 104. Die Worte „Bank“ und „öffentlich-rechtliche Kreditanstalt“ werden in allen Bundesgesetzlichen Regelungen durch die Worte „Kreditinstitut“ und „öffentlich-rechtliches Kreditinstitut“ ersetzt.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40203679","since":"2018-09-01","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 105","id":"NOR40203678","since":"2019-01-01","amended_by":"BGBl. I Nr. 37/2018"} -->
 
 **Verweise und Verordnungen**
 § 105. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
