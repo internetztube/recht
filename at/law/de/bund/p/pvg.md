@@ -202,7 +202,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (3) Die Einsichtnahme in einen Personalakt und in mit Hilfe automatisierter Verfahren aufgezeichnete Daten der Bediensteten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung der oder des betroffenen Bediensteten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40211835","since":"2018-09-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40211839","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 **Fachausschüsse**
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
@@ -518,7 +518,7 @@ Als Inlandsreisen im Sinne des ersten Satzes gelten auch Reisen vom Inland zu vo
 (2) Anlässlich der erstmaligen Wahl der Personalvertretungen obliegt die Bestellung der Wahlausschüsse den Leiterinnen oder den Leitern der Dienststellen, bei denen diese Ausschüsse zu bilden sind. Bei der erstmaligen Zusammensetzung der Wahlausschüsse ist davon auszugehen, dass jede für den betreffenden Ausschuss wahlwerbende Gruppe mindestens eine Vertreterin oder einen Vertreter entsenden kann, und zwar auch dann, wenn dadurch die in den §§ 16 Abs. 2, 17 Abs. 1 und 18 Abs. 1 festgelegten Zahlen der Mitglieder der Wahlausschüsse überschritten werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40205953","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 35","id":"NOR40197188","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **ABSCHNITT II**
 **Sonderbestimmungen für Bundeslehrerinnen oder Bundeslehrer**
@@ -528,8 +528,8 @@ Als Inlandsreisen im Sinne des ersten Satzes gelten auch Reisen vom Inland zu vo
 - 2. für den nach ihrem Dienstort zuständigen Fachausschuss, wenn ein solcher für Bundeslehrerinnen oder Bundeslehrer an vergleichbaren Bundesschulen besteht.
 (3) Wenn der betreffende Rechtsträger zustimmt, können diese Bundeslehrerinnen oder Bundeslehrer oder Hochschullehrpersonen auch Vertrauenspersonen an der Schule oder der Einrichtung gemäß § 4 Hochschulgesetz 2005 wählen, der sie zur Dienstleistung zugeteilt sind. Für die Anzahl und die Aufgaben der Vertrauenspersonen gelten die Bestimmungen über den Dienststellenausschuss, für die Wahl der Vertrauenspersonen die Bestimmungen über den Dienststellenwahlausschuss.
 (4) Hat der Rechtsträger der Wahl von Vertrauenspersonen nicht zugestimmt und besteht daher kein Wahlausschuss nach Abs. 3, so obliegen die Aufgaben des Dienststellenwahlausschusses
-- 1. für die Hochschullehrpersonen an Einrichtungen gemäß § 4 Hochschulgesetz 2005 dem entsprechenden Zentralwahlausschuss beim Bundesministerium für Bildung, Wissenschaft und Forschung und
-- 2. für die Bundeslehrerinnen oder Bundeslehrer an Privatschulen dem zuständigen Fachwahlausschuss beim Landesschulrat.
+- 1. für die Hochschullehrpersonen an Einrichtungen gemäß § 4 Hochschulgesetz 2005 dem entsprechenden Zentralwahlausschuss beim Bundesministerium für Bildung und
+- 2. für die Bundeslehrerinnen oder Bundeslehrer an Privatschulen dem zuständigen Fachwahlausschuss bei der Bildungsdirektion.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40205962","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
@@ -672,7 +672,7 @@ zu erstatten. Dieser Bericht ist von der Bundesministerin oder dem Bundesminster
 (3) Beschwerden und Anträge einschließlich der Beilagen an den Verfassungsgerichtshof in Personalvertretungsangelegenheiten nach diesem Bundesgesetz sind von der Entrichtung der Eingabengebühr gemäß § 17a Verfassungsgerichtshofgesetz 1953 – VfGG, BGBl. Nr. 85/1953, in der jeweils geltenden Fassung, befreit.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40197189","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 42","id":"NOR40197198","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **ABSCHNITT V**
 **Sonderbestimmungen für Landeslehrerinnen oder Landeslehrer**
