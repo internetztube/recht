@@ -267,7 +267,7 @@ language_status: "official"
 (5) Die §§ 12 Abs. 1 Z 1,13 Abs. 3 und 5, 18 Abs. 3, 20 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40094013","since":"2008-01-01","amended_by":"BGBl. I Nr. 101/2007"} -->
+<!-- {"label":"Anl. 1","id":"NOR40210597","since":"2019-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Anlage 1**
 | KA-Nr. | PRIKRAF-Krankenanstalten | Adresse | PLZ | Ort |
@@ -315,3 +315,4 @@ language_status: "official"
 | K951 | Sanatorium Liebhartstal | Kollburgg. 6-10 | 1160 | Wien |
 | K954 | Wiener Privatklinik | Pelikangasse 15 | 1090 | Wien |
 | K963 | Privatklinik Döbling | Heiligenstädter Str. 63 | 1190 | Wien |
+| K970 | Privatklinik Währing | Kreuzgasse 17-19 | 1180 | Wien |
