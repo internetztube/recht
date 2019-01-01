@@ -307,7 +307,6 @@ Bei einer wesentlichen Änderung der für diese Beurteilung maßgeblichen Umstä
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40206148","since":"2019-01-01"} -->
 
-**2. Abschnitt: Sicherung des Strafverfahrens und des Strafvollzuges**
 **Festnahme**
 § 35. Die Organe des öffentlichen Sicherheitsdienstes dürfen außer den gesetzlich besonders geregelten Fällen Personen, die auf frischer Tat betreten werden, zum Zweck ihrer Vorführung vor die Behörde festnehmen, wenn
 - 1. der Betretene dem anhaltenden Organ unbekannt ist, sich nicht ausweist und seine Identität auch sonst nicht sofort feststellbar ist oder
@@ -318,7 +317,7 @@ Bei einer wesentlichen Änderung der für diese Beurteilung maßgeblichen Umstä
 <!-- {"label":"§ 36","id":"NOR40205666","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 § 36. (1) Jeder Festgenommene ist unverzüglich der nächsten sachlich zuständigen Behörde zu übergeben oder aber, wenn der Grund der Festnahme schon vorher wegfällt, freizulassen. Die Behörde hat den Angehaltenen unverzüglich zu vernehmen. Hat er von seinem Recht auf Beiziehung eines Verteidigers Gebrauch gemacht, so ist die Vernehmung bis zum Eintreffen des Verteidigers aufzuschieben, es sei denn, dass damit eine erhebliche Gefährdung der Ermittlungen oder eine Beeinträchtigung von Beweismitteln verbunden wäre; eine solche Beschränkung des Rechts auf Beiziehung eines Verteidigers ist schriftlich festzuhalten. Die Anhaltung darf keinesfalls länger als 24 Stunden dauern.
-(2) Bei der Festnahme und Anhaltung ist unter Achtung der Menschenwürde und mit möglichster Schonung der Person vorzugehen. Für die Anhaltung gilt § 53c Abs. 1 und 2 sinngemäß; das Erfordernis genügenden Tageslichtes kann jedoch entfallen, sofern ausreichende künstliche Beleuchtung vorhanden ist.
+(2) Für die Anhaltung gilt § 53c Abs. 1 und 2 sinngemäß; das Erfordernis genügenden Tageslichtes kann jedoch entfallen, sofern ausreichende künstliche Beleuchtung vorhanden ist.
 (3) Dem Festgenommenen ist ohne unnötigen Aufschub zu gestatten, einen Angehörigen (§ 36a AVG) oder eine sonstige Person seines Vertrauens zu verständigen und Kontakt mit einem Verteidiger aufzunehmen und diesen zu bevollmächtigen. Einem Festgenommenen, der nicht österreichischer Staatsbürger ist, ist ferner zu gestatten, die konsularische Vertretung seines Heimatstaates unverzüglich von der Festnahme zu verständigen und mit dieser Kontakt aufzunehmen. Bestehen gegen eine Verständigung durch den Festgenommenen selbst Bedenken, so hat die Behörde die Verständigung vorzunehmen.
 (4) Der Angehaltene darf von Angehörigen (§ 36a AVG), von seinem Verteidiger sowie von den konsularischen Vertretern seines Heimatstaates besucht werden. Für den Brief- und Besuchsverkehr gilt § 53c Abs. 3 bis 5 sinngemäß.
 
@@ -429,7 +428,7 @@ Besondere Ermächtigungen in den Verwaltungsvorschriften bleiben unberührt. § 
 - 11. das Datum der Verkündung.
 (2) Alle Angaben in der Niederschrift sind mit möglichster Kürze abzufassen. Sind die in Abs. 1 Z 2 bis 5 bezeichneten Angaben bereits schriftlich in den Akten niedergelegt, so genügt in der Niederschrift ein kurzer Hinweis auf die bezüglichen Aktenstücke.
 (3) Von der Aufnahme der in Abs. 1 bezeichneten Niederschrift kann abgesehen werden,
-- 1. wenn der Beschuldigte einer nach § 41 Abs. 2 erfolgten Ladung oder einer nach § 42 Abs. 1 Z 2 ergangenen Aufforderung zur Rechtfertigung nicht Folge leistet und das Verfahren ohne Anhören des Beschuldigten durchgeführt wird. In diesem Fall ist ein Aktenvermerk über die Tatsache der erfolgten Ladung oder Aufforderung zur Rechtfertigung aufzunehmen;
+- 1. wenn der Beschuldigte einer nach § 41 Abs. 2 erfolgten Ladung oder einer nach § 42 Abs. 1 Z 2 ergangenen Aufforderung zur Rechtfertigung ungerechtfertigt keine Folge geleistet hat und das Verfahren ohne seine Anhörung durchgeführt wird. In diesem Fall ist ein Aktenvermerk über die Tatsache der erfolgten Ladung oder Aufforderung zur Rechtfertigung aufzunehmen;
 - 2. wenn der Beschuldigte vor der erkennenden oder ersuchten Behörde ein volles Geständnis ablegt und weitere Beweise nicht aufgenommen werden. In diesem Fall sind das Geständnis und der Verhandlungstag schriftlich festzuhalten.
 
 ## § 44a
@@ -579,7 +578,7 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 (3) Ihr Briefverkehr darf nicht beschränkt, sondern nur durch Stichproben überwacht werden. Schriftstücke, die offenbar der Vorbereitung oder Weiterführung strafbarer Handlungen oder deren Verschleierung dienen, sind zurückzuhalten. Geld- oder Paketsendungen sind frei. Pakete sind in Gegenwart des Häftlings zu öffnen. Sachen, die die Sicherheit und Ordnung gefährden können, sind ihm jedoch erst bei der Entlassung auszufolgen, sofern sie nicht wegen ihrer Beschaffenheit vernichtet werden müssen.
 (4) Häftlinge dürfen innerhalb der Amtsstunden Besuche empfangen, soweit dies unter Berücksichtigung der erforderlichen Überwachung ohne Gefährdung der Sicherheit und Ordnung sowie ohne Beeinträchtigung des Dienstbetriebes möglich ist.
 (5) Der Brief- und Besuchsverkehr von Häftlingen mit inländischen Behörden und Rechtsbeiständen sowie mit Organen, die durch für Österreich verbindliche internationale Übereinkommen zum Schutz der Menschenrechte eingerichtet sind, darf weder beschränkt noch inhaltlich überwacht werden. Das gleiche gilt für den Verkehr ausländischer Häftlinge mit konsularischen Vertretern ihres Heimatstaates.
-(6) Die obersten Behörden haben für den Strafvollzug in den Hafträumen der Bezirksverwaltungsbehörden oder Landespolizeidirektionen eine Hausordnung zu erlassen. Darin sind die Rechte und Pflichten der Häftlinge unter Bedachtnahme auf die Aufrechterhaltung der Ordnung sowie unter sinngemäßer Berücksichtigung der sich aus dem Strafvollzugsgesetz ergebenden Grundsätze des Strafvollzuges und der räumlichen und personellen Gegebenheiten zu regeln. Für diese Häftlinge gelten die §§ 76 ff. des Strafvollzugsgesetzes über die Unfallfürsorge sinngemäß. Über die gebührenden Leistungen entscheidet die oberste Behörde.
+(6) Die obersten Behörden haben für den Strafvollzug in den Hafträumen der Bezirksverwaltungsbehörden oder Landespolizeidirektionen eine Hausordnung zu erlassen. Darin sind die Rechte und Pflichten der Häftlinge unter Bedachtnahme auf die Aufrechterhaltung der Ordnung sowie unter sinngemäßer Berücksichtigung der sich aus dem Strafvollzugsgesetz – StVG, BGBl. Nr. 144/1969 ergebenden Grundsätze des Strafvollzuges und der räumlichen und personellen Gegebenheiten zu regeln. Für diese Häftlinge gelten die §§ 76 ff StVG über die Unfallfürsorge sinngemäß. Über die gebührenden Leistungen entscheidet die oberste Behörde.
 
 ## § 53d
 <!-- {"label":"§ 53d","id":"NOR40205653","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
@@ -703,7 +702,7 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 (3) Sind im Zuge des Verwaltungsstrafverfahrens Barauslagen erwachsen (§ 76 AVG), so ist dem Bestraften der Ersatz dieser Auslagen aufzuerlegen, sofern sie nicht durch Verschulden einer anderen Person verursacht sind; der hienach zu ersetzende Betrag ist, wenn tunlich, im Erkenntnis (der Strafverfügung), sonst durch besonderen Bescheid ziffernmäßig festzusetzen. Dies gilt nicht für Gebühren, die dem Dolmetscher und Übersetzer zustehen, der dem Beschuldigten beigestellt wurde.
 (Anm.: Abs. 3a aufgehoben durch BGBl. I Nr. 33/2013)
 (4) Von der Eintreibung der Kostenbeiträge (Abs. 1 und § 54d) und der Barauslagen ist abzusehen, wenn mit Grund angenommen werden darf, daß sie erfolglos wäre.
-(5) Die §§ 14 und 54b Abs. 1 und 1a sind sinngemäß anzuwenden.
+(5) Die §§ 14 und 54b Abs. 1, 1a und 1b sind sinngemäß anzuwenden.
 (6) Wird einem Antrag des Bestraften auf Wiederaufnahme des Strafverfahrens nicht stattgegeben, so gelten hinsichtlich der Verpflichtung zur Tragung der Verfahrenskosten sinngemäß die vorhergehenden Bestimmungen.
 
 ## § 66

@@ -67,7 +67,7 @@ in der jeweils geltenden Fassung nicht berührt.
   - b) gezielte oder nicht verhinderte Anpaarung oder
   - c) das Heranziehen eines bestimmten Tieres zum Decken oder
   - d) durch Anwendung von Techniken der Reproduktionsmedizin;
-(Anm.: Z 15 tritt mit 1.1.2019 in Kraft)
+- 15. Betriebsstätte: Ort, an dem die Haltung von Tieren im Rahmen einer gewerblichen Tätigkeit oder sonstigen wirtschaftlichen Tätigkeit erfolgt, ausgenommen Pflegestellen;
 - 16. sonstige wirtschaftliche Tätigkeit: jede Tätigkeit, die darin besteht, Güter oder Dienstleistungen auf einem bestimmten Markt anzubieten und weder ein Gewerbe noch gewerblich ist, unabhängig davon, ob die Tätigkeit gewinnorientiert oder gemeinnützig ausgeübt wird.
 
 ## § 5

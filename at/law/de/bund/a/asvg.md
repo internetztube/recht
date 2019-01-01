@@ -156,17 +156,20 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 - 10. den Heimarbeitern nach den jeweiligen gesetzlichen Vorschriften über die Heimarbeit gleichgestellte Zwischenmeister (Stückmeister), die als solche in der Gewerblichen Selbständigenkrankenversicherung versichert sind;
 - 11. Präsenz- oder Ausbildungsdienst Leistende nach dem Wehrgesetz 2001, BGBl. I Nr. 146;
 - 12. in einem befristeten öffentlich-rechtlichen Dienstverhältnis ohne Pensionsanwartschaft zu einem Land (zur Gemeinde Wien) stehende Mitglieder eines Landesverwaltungsgerichtes, wenn sie zum Zweck der Ausübung dieser Mitgliedschaft in einem pensionsversicherungsfreien Dienstverhältnis gegen Entfall der Bezüge beurlaubt sind (Karenzurlaub) und die Zeit dieses Karenzurlaubes für den Ruhegenuß wirksam ist;
-- 13. ErntehelferInnen hinsichtlich einer bewilligten Beschäftigung im Rahmen einer Verordnung nach § 5 Abs. 1 Z 2 des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975;
+(Anm.: Z 13 aufgehoben durch Art. 2 Z 2, BGBl. I Nr. 66/2017)
 - 14. Rechtsanwälte hinsichtlich einer Beschäftigung, die die Teilnahme an der Versorgungseinrichtung einer Rechtsanwaltskammer begründet;
 - 15. die nach § 2 Abs. 1 Z 3 FSVG pflichtversicherten ZiviltechnikerInnen;
 - 16. Personen in einem Ausbildungsverhältnis nach § 4 Abs. 1 Z 5, wenn
   - a) sie nach § 8 Abs. 1 Z 2 lit. b in der Pensionsversicherung teilversichert sind,
   - b) ihre Ausbildung im Rahmen eines der Vollversicherung unterliegenden Dienstverhältnisses nach § 25 MABG durchgeführt wird oder
   - c) sie ihre Ausbildung zu einem Pflegeassistenzberuf (§ 82 GuKG) an einer Schule im Sinne des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, oder an einer Privatschule im Sinne des Privatschulgesetzes, BGBl. Nr. 244/1962, absolvieren.
-(2) Ein Beschäftigungsverhältnis gilt als geringfügig, wenn daraus im Kalendermonat kein höheres Entgelt als 425,70 € (Anm.: gemäß BGBl. II Nr. 339/2017 für 2018: 438,05 €) gebührt. An die Stelle dieses Betrages tritt ab Beginn jedes Beitragsjahres (§ 242 Abs. 10) der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
+(2) Ein Beschäftigungsverhältnis gilt als geringfügig, wenn daraus im Kalendermonat kein höheres Entgelt als 425,70 € (Anm. 1) gebührt. An die Stelle dieses Betrages tritt ab Beginn jedes Beitragsjahres (§ 242 Abs. 10) der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (3) Kein geringfügiges Beschäftigungsverhältnis liegt vor, wenn
 - 1. das im Kalendermonat gebührende Entgelt den in Abs. 2 genannten Betrag nur deshalb nicht übersteigt, weil infolge Arbeitsmangels im Betrieb die sonst übliche Zahl von Arbeitsstunden nicht erreicht wird (Kurzarbeit) oder die für mindestens einen Monat oder auf unbestimmte Zeit vereinbarte Beschäftigung im Lauf des betreffenden Kalendermonates begonnen oder geendet hat oder unterbrochen wurde;
 - 2. es sich um eine Beschäftigung als HausbesorgerIn nach dem Hausbesorgergesetz, BGBl. Nr. 16/1970, handelt, außer während der Zeit eines Beschäftigungsverbotes nach den §§ 3 und 5 des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221/1979, oder einer Karenz nach dem MSchG oder dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, oder bei Anspruch auf Wochengeld.
+(_________________
+Anm. 1: gemäß BGBl. II Nr. 339/2017 für 2018: 438,05 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 446,81 €)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12093441","since":"1956-01-01"} -->
@@ -980,13 +983,14 @@ gemäß BGBl. II Nr. 329/2018 für 2019: 11,95 €)
 **Meldungen und Auskunftspflicht.**
 **An- und Abmeldung der Pflichtversicherten.**
 § 33. (1) Die Dienstgeber haben jede von ihnen beschäftigte, nach diesem Bundesgesetz in der Krankenversicherung pflichtversicherte Person (Vollversicherte und Teilversicherte) vor Arbeitsantritt beim zuständigen Krankenversicherungsträger anzumelden und binnen sieben Tagen nach dem Ende der Pflichtversicherung abzumelden. Die An(Ab)meldung durch den Dienstgeber wirkt auch für den Bereich der Unfall- und Pensionsversicherung, soweit die beschäftigte Person in diesen Versicherungen pflichtversichert ist.
-(1a) Der Dienstgeber kann die Anmeldeverpflichtung so erfüllen, dass er in zwei Schritten meldet, und zwar
-- 1. vor Arbeitsantritt die Dienstgeberkontonummer, die Namen und Versicherungsnummern bzw. die Geburtsdaten der beschäftigten Personen sowie Ort und Tag der Beschäftigungsaufnahme (Mindestangaben-Anmeldung) und
-- 2. die noch fehlenden Angaben innerhalb von sieben Tagen ab Beginn der Pflichtversicherung (vollständige Anmeldung).
-(Anm.: Abs. 1b tritt mit 1.1.2019 in Kraft)
+(1a) Der Dienstgeber hat die Anmeldeverpflichtung so zu erfüllen, dass er in zwei Schritten meldet, und zwar
+- 1. vor Arbeitsantritt die Beitragskontonummer, die Namen und Versicherungsnummern bzw. die Geburtsdaten der beschäftigten Personen, den Tag der Beschäftigungsaufnahme sowie das Vorliegen einer Voll- oder Teilversicherung und
+- 2. die noch fehlenden Angaben mit der monatlichen Beitragsgrundlagenmeldung für jenen Beitragszeitraum, in dem die Beschäftigung aufgenommen wurde.
+(1b) Erfolgt die Anmeldung nach Abs. 1a Z 1 nicht mittels elektronischer Datenfernübertragung, so ist die elektronische Übermittlung (§ 41 Abs. 1) – unbeschadet des § 41 Abs. 4 – innerhalb von sieben Tagen ab dem Beginn der Pflichtversicherung nachzuholen.
 (1c) Die Anmeldung durch Unternehmen, die bescheidmäßig als Scheinunternehmen nach § 35a festgestellt wurden, ist unzulässig und gilt nicht als Meldung nach § 41. Die davon betroffenen Personen sind nach § 43 Abs. 4 zur Auskunftserteilung aufzufordern.
 (2) Abs. 1 gilt für die nur in der Unfall- und Pensionsversicherung sowie für die nur in der Unfallversicherung nach § 7 Z 3 lit. a Pflichtversicherten mit der Maßgabe, daß die Meldungen beim Träger der Krankenversicherung, der beim Bestehen einer Krankenversicherung nach diesem Bundesgesetz für sie sachlich und örtlich zuständig wäre, zu erstatten sind.
-(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 139/1997)
+(3) Für Personen, die in unregelmäßiger Folge tageweise beim selben Dienstgeber beschäftigt werden und deren Beschäftigung kürzer als eine Woche vereinbart ist (fallweise beschäftigte Personen), kann der Krankenversicherungsträger in der Satzung bestimmen, dass die Frist für die Anmeldung sowie die Abmeldung hinsichtlich der innerhalb des Kalendermonates liegenden Beschäftigungstage spätestens mit dem Ersten des nächstfolgenden Kalendermonates beginnt, wenn dies der Verwaltungsvereinfachung dient.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 139/1997)
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40201627","since":"2019-01-01","amended_by":"BGBl. I Nr. 30/2018"} -->
@@ -1115,7 +1119,7 @@ haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie 
 <!-- {"label":"§ 41","id":"NOR40174070","since":"2019-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
 
 **Form der Meldungen**
-§ 41. (1) Die Meldungen nach § 33 Abs. 1 und 2 sowie nach § 34 Abs. 1 sind mittels elektronischer Datenfernübertragung in den vom Hauptverband festgelegten einheitlichen Datensätzen (§ 31 Abs. 4 Z 6) zu erstatten.
+§ 41. (1) Die Meldungen nach § 33 Abs. 1 und 2 sowie nach § 34 Abs. 1 und 2 sind mittels elektronischer Datenfernübertragung in den vom Hauptverband festgelegten einheitlichen Datensätzen (§ 31 Abs. 4 Z 6) zu erstatten.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 31/2004 und BGBl. I Nr. 152/2004)
 (3) Das Einlangen der Meldungen ist mittels elektronischer Datenfernübertragung zu bestätigen.
 (4) Meldungen außerhalb elektronischer Datenfernübertragung gelten nur dann als erstattet, wenn sie gemäß den Richtlinien nach § 31 Abs. 5 Z 29 erfolgen. Diese Richtlinien haben für Meldungen durch natürliche Personen im Rahmen von Privathaushalten
@@ -1223,27 +1227,52 @@ Der Dienstgeber hat dafür zu sorgen, dass bei seiner Abwesenheit von der Betrie
   - d) bei Bezug einer Sonderunterstützung nach dem Sonderunterstützungsgesetz oder eines Bildungsteilzeitgeldes oder einer Beihilfe zur Deckung des Lebensunterhaltes (auch in Form eines Fachkräftestipendiums) diese Geldleistung;
 - 14. bei den nach § 8 Abs. 1 Z 2 lit. c pflichtversicherten Bezieher/inne/n von Krankengeld sowie den nach § 8 Abs. 1 Z 1 lit. d pflichtversicherten Bezieher/inne/n von Rehabilitationsgeld das Dreißigfache der Bemessungsgrundlage nach § 125 oder – soweit es sich um Krankengeldbezug von Personen nach § 8 Abs. 1 Z 2 lit. b handelt – das für die jeweilige Leistung nach Z 13 lit. a bis d Geltende oder – soweit es sich um den Krankengeldbezug von Selbstversicherten handelt, die nach § 19a Abs. 6 als Pflichtversicherte gelten – der Betrag nach § 5 Abs. 2,
 - 14a. bei den nach § 8 Abs. 1 Z 2 lit. c pflichtversicherten Bezieher/inne/n von Wiedereingliederungsgeld das Dreißigfache der Bemessungsgrundlage nach § 125 abzüglich des auf Grund der Wiedereingliederungsteilzeit herabgesetzten Entgelts;
-- 15. bei den nach § 8 Abs. 1 Z 2 lit. d sublit. aa pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden 1 350 € (Anm.: gemäß BGBl. II Nr. 391/2016 für das Kalenderjahr 2017: 1 776,70 € und gemäß BGBl. II Nr. 339/2017 für das Kalenderjahr 2018: 1 828,22 €);
+- 15. bei den nach § 8 Abs. 1 Z 2 lit. d sublit. aa pflichtversicherten Präsenz- oder Ausbildungsdienst Leistenden 1 350 € (Anm. 1);
 - 15a. bei den nach § 8 Abs. 1 Z 2 lit. d sublit. bb pflichtversicherten Ausbildungsdienst Leistenden, 133 % des Monatsgeldes, der Dienstgradzulage, der Anerkennungsprämie, der Monatsprämie, der Einsatzvergütung, der Ausbildungsprämie, der Journaldienstvergütung und der Auslandsübungszulage nach dem Heeresgebührengesetz 2001;
-- 16. bei den nach § 8 Abs. 1 Z 2 lit. e pflichtversicherten Zivildienstleistenden 1 350 € (Anm.: für 2017: 1 776,70 € und für 2018: 1 828,22 €);
+- 16. bei den nach § 8 Abs. 1 Z 2 lit. e pflichtversicherten Zivildienstleistenden 1 350 € (Anm. 1);
 - 17. bei den nach § 8 Abs. 1 Z 2 lit. f pflichtversicherten ÜbergangsgeldbezieherInnen das Übergangsgeld;
-- 18. bei den nach § 8 Abs. 1 Z 2 lit. g pflichtversicherten Erziehenden 1 350 € (Anm.: für 2017: 1 776,70 € und für 2018: 1 828,22 €);
+- 18. bei den nach § 8 Abs. 1 Z 2 lit. g pflichtversicherten Erziehenden 1 350 € (Anm. 1);
 - 19. bei den nach § 8 Abs. 1 Z 2 lit. j Pflichtversicherten das aliquote Pflegekarenzgeld sowie die Kinderzuschläge nach § 21c des Bundespflegegeldgesetzes;
 - 19a. bei den nach § 8 Abs. 1 Z 2 lit. k Pflichtversicherten der Familienzeitbonus;
 - 19b. bei den nach § 8 Abs. 1 Z 4a pflichtversicherten Personen der Betrag nach § 5 Abs. 2;
 - 20. bei den nach § 8 Abs. 1 Z 5 Pflichtversicherten das Überbrückungsgeld.
 An die Stelle des in den Z 15, 16 und 18 genannten Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
-(2) Beitragszeitraum ist der Kalendermonat, der einheitlich mit 30 Tagen anzunehmen ist. Bei geringfügigen Beschäftigungsverhältnissen gemäß § 5 Abs. 2 ist Beitragszeitraum das Kalenderjahr. Ausgenommen hievon sind Fälle einer glaubhaft gemachten Vollversicherung bei doppelter oder mehrfacher geringfügiger Beschäftigung sowie einer besonderen Formalversicherung gemäß § 471g, bei denen für den Versicherten Beitragszeitraum der Kalendermonat ist. Aus Gründen der Verwaltungsvereinfachung oder wenn dies zur Sicherung des Beitragseinzuges erforderlich ist, kann die Satzung des Trägers der Krankenversicherung auch längere Beitragszeiträume bis zu einem Vierteljahr bestimmen.
+(2) Beitragszeitraum ist der Kalendermonat, der einheitlich mit 30 Tagen anzunehmen ist.
 (3) Der Versicherungsträger kann nach Anhörung der in Betracht kommenden Interessenvertretungen der Dienstnehmer und der Dienstgeber festsetzen, daß bei bestimmten Gruppen von Versicherten, die üblicherweise Trinkgelder erhalten, diese Trinkgelder der Bemessung der Beiträge pauschaliert zugrunde zu legen sind. Die Festsetzung hat unter Bedachtnahme auf die durchschnittliche Höhe der Trinkgelder, wie sie erfahrungsgemäß den Versicherten in dem betreffenden Erwerbszweig zufließen, zu erfolgen. Bei der Festsetzung ist auf Umstände, die erfahrungsgemäß auf die Höhe der Trinkgelder Einfluß haben (zB regionale Unterschiede, Standort und Größe der Betriebe, Art der Tätigkeit) Bedacht zu nehmen. Derartige Festsetzungen sind im Internet zu verlautbaren und haben sodann verbindliche Wirkung.
 (4) Zur allgemeinen Beitragsgrundlage gehören bei den in einem Ausbildungsverhältnis stehenden Pflichtversicherten (§ 4 Abs. 1 Z 4 und 5) nicht Bezüge im Sinne des § 49 Abs. 3 und 4.
 (5) Die allgemeine Beitragsgrundlage erhöht sich um den Betrag der auf den Versicherten entfallenden Beiträge zu einer nach diesem Bundesgesetz geregelten Versicherung sowie der auf den Versicherten entfallenden Abgaben, soweit diese vom Dienstgeber zur Zahlung übernommen werden.
 (6) Als täglicher Arbeitsverdienst ist anzunehmen:
-- a) bei Pflichtversicherten nach § 4 Abs. 1 Z. 8 und bei Pflichtversicherten nach § 8 Abs. 1 Z 2, die Umschulungsgeld beziehen, der Betrag von 50,07 € (Anm.: für 2017: 71,97 € und für 2018: 74,06 €);
-- b) bei Pflichtversicherten nach § 8 Abs. 1 Z 4 der Betrag von 26,16 € (Anm.: für 2017: 37,59 € und für 2018: 38,68 €);
-- c) bei Pflichtversicherten, die kein Entgelt oder keine Bezüge der im Abs. 1 Z. 2 bezeichneten Art erhalten, der Betrag von 18,60 € (Anm.: für 2017: 26,72 € und für 2018: 27,49 €).
+- a) bei Pflichtversicherten nach § 4 Abs. 1 Z. 8 und bei Pflichtversicherten nach § 8 Abs. 1 Z 2, die Umschulungsgeld beziehen, der Betrag von 50,07 € (Anm. 2);
+- b) bei Pflichtversicherten nach § 8 Abs. 1 Z 4 der Betrag von 26,16 € (Anm. 3);
+- c) bei Pflichtversicherten, die kein Entgelt oder keine Bezüge der im Abs. 1 Z. 2 bezeichneten Art erhalten, der Betrag von 18,60 € (Anm. 4).
 An die Stelle dieser Beträge treten ab Beginn eines jeden Beitragsjahres (§ 242 Abs. 10) die unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
 (7) Im Falle einer abweichenden Vereinbarung der Arbeitszeit gilt das Entgelt für jene Zeiträume als erworben, die der Versicherte eingearbeitet hat. Dies gilt auch dann, wenn bei Durchrechnung der Normalarbeitszeit gemäß § 4 Abs. 4 und 6 des Arbeitszeitgesetzes festgelegt ist, daß der Dienstnehmer nach der jeweils tatsächlich geleisteten Arbeitszeit entlohnt wird.
 (8) Gebührt Versicherten gemäß § 4 Abs. 4 der Arbeitsverdienst für längere Zeiträume als einen Kalendermonat, so ist der im Beitragszeitraum gebührende Arbeitsverdienst durch Teilung des gesamten Arbeitsverdienstes durch die Anzahl der Kalendermonate der Pflichtversicherung auf Grund der Tätigkeit (Leistungserbringung) zu ermitteln. Dabei sind Kalendermonate, die nur zum Teil von der vereinbarten Tätigkeit (Leistung) ausgefüllt werden, als volle Kalendermonate zu zählen.
+(_____________
+Anm. 1: gemäß BGBl. II Nr. 329/2018 für 2019: 1 864,78 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 1 922,59 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 1 986,04 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 2 027,75 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 2 090,61 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 2 163,78 €
+Anm. 2: für 2019: 75,54 €
+für 2020: 77,88 €
+für 2021: 80,45 €
+für 2022: 82,14 €
+für 2023: 84,69 €
+für 2024: 87,65 €
+Anm. 3: für 2019: 39,45 €
+für 2020: 40,67 €
+für 2021: 42,01 €
+für 2022: 42,89 €
+für 2023: 44,22 €
+für 2024: 45,77 €
+Anm. 4: für 2019: 28,04 €
+für 2020: 28,91 €
+für 2021: 29,86 €
+für 2022: 30,49 €
+für 2023: 31,44 €
+für 2024: 32,54 €)
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12113450","since":"1997-04-23","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -1498,7 +1527,7 @@ Abweichend von Abs. 1 ist für DienstnehmerInnen bei Vorliegen der Voraussetzung
 
 **Sonderbeiträge.**
 § 54. (1) Von den Sonderzahlungen nach § 49 Abs. 2 sind in der Kranken-, Unfall- und Pensionsversicherung Sonderbeiträge mit dem gleichen Hundertsatz wie für sonstige Bezüge nach § 49 Abs. 1 zu entrichten; hiebei sind die in einem Kalenderjahr fällig werdenden Sonderzahlungen bis zum 60fachen Betrag der für die betreffende Versicherung in Betracht kommenden Höchstbeitragsgrundlage (§ 45 Abs. 1) unter Bedachtnahme auf § 45 Abs. 2 zu berücksichtigen.
-(2) Der Hauptverband kann mit Zustimmung der zuständigen Interessenvertretungen der Dienstnehmer und Dienstgeber und der zuständigen Krankenversicherungsträger festsetzen, daß die Sonderzahlungen bei bestimmten Gruppen von Versicherten mit einem einheitlichen Hundertsatz der allgemeinen Beitragsgrundlage der Berechnung des Sonderbeitrages zugrunde gelegt werden. § 49 Abs. 4 vorletzter Satz ist entsprechend anzuwenden.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 79/2015)
 (3) Die Bestimmungen der §§ 51 bis 53 über die Aufteilung der allgemeinen Beiträge auf den Versicherten und den Dienstgeber gelten entsprechend für die Sonderbeiträge.
 (4) § 44 Abs. 5 gilt entsprechend.
 (5) Der Pauschalbeitrag nach § 53a ist unter Bedachtnahme auf die Abs. 1, 2 und 4 auch von den Sonderzahlungen zu leisten.
@@ -1584,7 +1613,7 @@ gemäß § 4 Abs. 4 für Beitragsnachzahlungen, die auf Grund unwahrer oder mang
 § 59. (1) Werden Beiträge nicht innerhalb von 15 Tagen
 - 1. nach der Fälligkeit,
 - 2. in den Fällen des § 4 Abs. 4 nach dem Ende des Monats, in dem der Dienstgeber Entgelt leistet,
-eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß § 113 Abs. 1 ein Beitragszuschlag vorgeschrieben wird, Verzugszinsen in einem Hundertsatz der rückständigen Beiträge zu entrichten. Erfolgt die Einzahlung zwar verspätet, aber noch innerhalb von drei Tagen nach Ablauf der 15-Tage-Frist, so bleibt diese Verspätung ohne Rechtsfolgen. Der Hundertsatz berechnet sich jeweils für ein Kalenderjahr aus dem Basiszinssatz (Art. I § 1 Abs. 1 des 1. Euro-Justiz-Begleitgesetzes, BGBl. I Nr. 125/1998) zuzüglich vier Prozentpunkten; dabei ist der Basiszinssatz, der am 31. Oktober eines Kalenderjahres gilt, für das nächste Kalenderjahr maßgebend. Für rückständige Beiträge aus Beitragszeiträumen, die vor dem Zeitpunkt einer Änderung dieses Hundertsatzes liegen, sind die Verzugszinsen, soweit sie zu diesem Zeitpunkt nicht bereits vorgeschrieben sind, mit dem jeweils geänderten Hundertsatz zu berechnen. § 108 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, gilt entsprechend. Für die Berechnung der Verzugszinsen können die rückständigen Beiträge auf den vollen Eurobetrag abgerundet werden.
+eingezahlt, so sind von diesen rückständigen Beiträgen, wenn nicht gemäß § 113 Abs. 1 ein Beitragszuschlag oder gemäß § 114 Abs. 1 ein Säumniszuschlag vorgeschrieben wird, Verzugszinsen in einem Hundertsatz der rückständigen Beiträge zu entrichten. Erfolgt die Einzahlung zwar verspätet, aber noch innerhalb von drei Tagen nach Ablauf der 15-Tage-Frist, so bleibt diese Verspätung ohne Rechtsfolgen. Der Hundertsatz berechnet sich jeweils für ein Kalenderjahr aus dem Basiszinssatz (Art. I § 1 Abs. 1 des 1. Euro-Justiz-Begleitgesetzes, BGBl. I Nr. 125/1998) zuzüglich vier Prozentpunkten; dabei ist der Basiszinssatz, der am 31. Oktober eines Kalenderjahres gilt, für das nächste Kalenderjahr maßgebend. Für rückständige Beiträge aus Beitragszeiträumen, die vor dem Zeitpunkt einer Änderung dieses Hundertsatzes liegen, sind die Verzugszinsen, soweit sie zu diesem Zeitpunkt nicht bereits vorgeschrieben sind, mit dem jeweils geänderten Hundertsatz zu berechnen. § 108 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, gilt entsprechend. Für die Berechnung der Verzugszinsen können die rückständigen Beiträge auf den vollen Eurobetrag abgerundet werden.
 (2) Der zur Entgegennahme der Zahlung berufene Versicherungsträger kann die Verzugszinsen herabsetzen oder nachsehen, wenn durch ihre Einhebung in voller Höhe die wirtschaftlichen Verhältnisse des Beitragsschuldners gefährdet wären. Die Verzugszinsen können überdies nachgesehen werden, wenn es sich um einen kurzfristigen Zahlungsverzug handelt und der Beitragsschuldner ansonsten regelmäßig seine Beitragspflicht erfüllt hat.
 (3) Der im Abs. 1 vorgesehene Zeitraum von 15 Tagen beginnt in den Fällen, in denen die Beiträge vom Träger der Krankenversicherung nach § 58 Abs. 4 oder § 68a Abs. 1 dem Beitragsschuldner vorgeschrieben werden, erst mit Ablauf des zweiten Werktages nach Aufgabe der Beitragsvorschreibung (sie gilt als Zahlungsaufforderung) zur Post; wird die Beitragsvorschreibung durch Organe des Trägers der Krankenversicherung zugestellt, so beginnt die Frist mit dem Zeitpunkt der Zustellung.
 (4) Die vom Träger der Krankenversicherung eingehobenen Verzugszinsen sind auf die beteiligten Versicherungsträger und sonstigen Stellen schlüsselmäßig nach Maßgabe des auf den einzelnen Versicherungsträger entfallenden Gesamtbeitragsrückstandes am Ende des Vormonates aufzuteilen.
@@ -1687,8 +1716,8 @@ des beauftragten Unternehmens und
 (5a) Bei Überweisungen von Haftungsbeträgen durch Auftrag gebende Unternehmen von Personen nach § 67e hat das Dienstleistungszentrum die bei ihm eingelangten Haftungsbeträge an die Sozialversicherungsanstalt der gewerblichen Wirtschaft weiterzuleiten, sofern nicht ein anderer in Betracht kommender Krankenversicherungsträger diese Haftungsbeträge innerhalb von 14 Tagen ab deren Einlangen anfordert.
 (6) Guthaben auf einem Beitragskonto des beauftragten Unternehmens, die sich auf Grund der Überweisung von Haftungsbeträgen nach Abs. 3 Z 2 ergeben, sind auf schriftlichen Antrag, der innerhalb von fünf Jahren ab Einlangen der Zahlung an das Dienstleistungszentrum (§ 67c) zu richten ist, durch den jeweils zuständigen Krankenversicherungsträger auszuzahlen. Dem Antrag ist insbesondere dann nicht stattzugeben, wenn am Letzten des Kalendermonats nach dem Einlangen des Antrages beim Dienstleistungszentrum (§ 67c)
 - 1. nicht alle Beitragskonten nach dem ASVG und GSVG des beauftragten Unternehmens ausgeglichen sind oder
-- 2. eine oder mehrere Beitragsnachweisungen fehlen oder
-- 3. die vorliegenden Beitragsnachweisungen in auffälligem Widerspruch zur Zahl der versicherten Personen stehen, die beim beauftragten Unternehmen beschäftigt sind, oder
+- 2. eine oder mehrere Beitragsgrundlagenmeldungen fehlen oder
+- 3. die vorliegenden Beitragsgrundlagenmeldungen in auffälligem Widerspruch zur Zahl der versicherten Personen stehen, die beim beauftragten Unternehmen beschäftigt sind, oder
 - 4. die Höhe des Werklohnes in auffälligem Widerspruch zur Zahl der versicherten Personen steht, es sei denn, das beauftragte Unternehmen weist nach, dass
   - a) für die Erbringung der Bauleistung nur die entsprechende Zahl von Dienstnehmern und Dienstnehmerinnen notwendig war oder
   - b) ein weiteres Unternehmen ganz oder teilweise mit der Erbringung der Leistungen beauftragt wurde und hinsichtlich dieser Beauftragung ein Haftungsbefreiungsgrund nach Abs. 3 vorliegt oder
@@ -1709,14 +1738,14 @@ Wird dem Antrag nicht stattgegeben, so ist das Guthaben mit Verbindlichkeiten de
 <!-- {"label":"§ 67b","id":"NOR40172554","since":"2019-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
 **Liste der haftungsfreistellenden Unternehmen (HFU-Liste)**
-§ 67b. (1) Unternehmen, die insgesamt mindestens drei Jahre lang Bauleistungen nach § 19 Abs. 1a des Umsatzsteuergesetzes 1994 erbracht haben und als DienstgeberInnen nach diesem Bundesgesetz angemeldete DienstnehmerInnen beschäftigen, sind auf schriftlichen Antrag, der an das Dienstleistungszentrum (§ 67c) zu richten ist, vom beitragskontenführenden Krankenversicherungsträger in eine von diesem jeweils tagesaktuell zu führende elektronische HFU-Liste aufzunehmen, wenn sie zum Antragszeitpunkt keine rückständigen Beiträge (§ 59) für Zeiträume bis zu dem der Antragstellung zweitvorangegangenen Kalendermonat aufweisen und keine Beitragsnachweisungen nach § 34 Abs. 2 für diesen Zeitraum ausständig sind; eine förmliche Entscheidung über das Bestehen eines Beitragsrückstandes ist nicht erforderlich. Außer Betracht bleiben dabei Beitragsrückstande, die 10 % der im Kalendermonat vor Antragstellung abzuführenden Beiträge nicht übersteigen, sowie vereinbarungsgemäße Beitragsstundungen und Ratenzahlungen. Über die Versagung der Aufnahme in die HFU-Liste ist das Unternehmen zu verständigen; ein Bescheid ist nur dann zu erlassen, wenn dies das Unternehmen im Fall der Versagung verlangt.
+§ 67b. (1) Unternehmen, die insgesamt mindestens drei Jahre lang Bauleistungen nach § 19 Abs. 1a des Umsatzsteuergesetzes 1994 erbracht haben und als DienstgeberInnen nach diesem Bundesgesetz angemeldete DienstnehmerInnen beschäftigen, sind auf schriftlichen Antrag, der an das Dienstleistungszentrum (§ 67c) zu richten ist, vom beitragskontenführenden Krankenversicherungsträger in eine von diesem jeweils tagesaktuell zu führende elektronische HFU-Liste aufzunehmen, wenn sie zum Antragszeitpunkt keine rückständigen Beiträge (§ 59) für Zeiträume bis zu dem der Antragstellung zweitvorangegangenen Kalendermonat aufweisen und keine Beitragsgrundlagenmeldungen nach § 34 Abs. 2 für diesen Zeitraum ausständig sind; eine förmliche Entscheidung über das Bestehen eines Beitragsrückstandes ist nicht erforderlich. Außer Betracht bleiben dabei Beitragsrückstande, die 10 % der im Kalendermonat vor Antragstellung abzuführenden Beiträge nicht übersteigen, sowie vereinbarungsgemäße Beitragsstundungen und Ratenzahlungen. Über die Versagung der Aufnahme in die HFU-Liste ist das Unternehmen zu verständigen; ein Bescheid ist nur dann zu erlassen, wenn dies das Unternehmen im Fall der Versagung verlangt.
 (2) Ein in die HFUListe aufgenommenes Unternehmen ist unverzüglich aus dieser Liste zu streichen, wenn die Voraussetzungen für die Aufnahme in die HFUListe nach Abs. 1 nicht mehr zutreffen. Abs. 1 zweiter Satz ist entsprechend anzuwenden. Im Mahnschreiben ist auf die drohende Streichung aus der HFU-Liste hinzuweisen und der Grund dafür anzuführen. Die Streichung darf frühestens fünf Werktage nach Versendung des Mahnschreibens erfolgen. Über die Streichung aus der HFU-Liste ist das Unternehmen zu verständigen; ein Bescheid ist nur dann zu erlassen, wenn dies das Unternehmen verlangt.
 (3) Über den Antrag auf (Wieder)Aufnahme in die HFU-Liste ist innerhalb von acht Wochen ab Antragstellung zu entscheiden. Die Streichung aus der HFU-Liste ist auch dann zulässig, wenn die dafür maßgebenden Umstände im Zeitpunkt der Aufnahme in die Liste bereits vorgelegen sind, dem Krankenversicherungsträger aber nicht bekannt waren.
 (4) Unbeschadet der Abs. 1 und 2 kann die Aufnahme in die HFU-Liste versagt oder ein Unternehmen aus dieser Liste gestrichen werden, wenn schwerwiegende verwaltungsrechtliche oder strafrechtliche Verstöße vorliegen oder zu erwarten ist, dass das Unternehmen seine sozialversicherungsrechtlichen Pflichten als DienstgeberIn nicht erfüllen wird. Bei der Ausübung des Ermessens ist insbesondere Bedacht zu nehmen auf
 - 1. einen DienstnehmerInnenzuwachs um mehr als 200 % gegenüber der durchschnittlichen DienstnehmerInnenzahl des vorangegangenen Kalenderjahres, jedoch um mindestens 20 DienstnehmerInnen;
 - 2. das Aufscheinen des betreffenden Unternehmens in der zentralen Verwaltungsstrafevidenz nach § 28b des Ausländerbeschäftigungsgesetzes;
 - 3. die rechtskräftige Verhängung einer Verwaltungsstrafe nach § 111 über das betreffende Unternehmen, wenn diese nicht länger als drei Jahre zurückliegt;
-- 4. die Verhängung eines Beitragszuschlages nach § 113 über das betreffende Unternehmen in schwerwiegenden Fällen;
+- 4. die Verhängung eines Beitragszuschlages nach § 113 oder eines Säumniszuschlages nach § 114 über das betreffende Unternehmen in besonders schwerwiegenden Fällen;
 - 5. die rechtskräftige Verurteilung des betreffenden Unternehmens nach den §§ 146, 153c, 153d oder 153e des Strafgesetzbuches, wenn diese nicht länger als drei Jahre zurückliegt.
 Handelt es sich beim betreffenden Unternehmen um eine juristische Person oder Personengemeinschaft ohne Rechtspersönlichkeit, so sind diesem im Fall der Z 3 und 5 alle Personen gleichzuhalten, die seinem zur Vertretung berufenen Organ angehören. Bei der Entscheidung über die Versagung der Aufnahme oder die Streichung sind auch die Größe des Unternehmens, die Dauer seiner Tätigkeit in der Baubranche und die Einhaltung der sozialversicherungsrechtlichen DienstgeberInnenpflichten innerhalb eines dreijährigen Beobachtungszeitraumes zu berücksichtigen.
 (5) Die Entscheidung in den Fällen des Abs. 4 obliegt unbeschadet der eigenen Verantwortlichkeit des Vorstandes einem besonderen Vorstandsausschuss des jeweils zuständigen Krankenversicherungsträgers (Haftungsausschuss). Dieser Ausschuss besteht aus vier vom Vorstand zu wählenden Mitgliedern der Generalversammlung; zwei Mitglieder haben der DienstgeberInnengruppe, zwei der DienstnehmerInnengruppe anzugehören. Den Vorsitz im Haftungsausschuss hat ein aus seiner Mitte gewähltes Mitglied zu führen, wobei die Vorsitzführung kalenderhalbjährlich zwischen den Angehörigen der DienstgeberInnen- und der DienstnehmerInnengruppe wechselt. Die §§ 422 bis 425, 438 und 456a sind sinngemäß anzuwenden.
@@ -2638,7 +2667,7 @@ mit dem Anpassungsfaktor zu vervielfachen. Lit. b ist nicht anzuwenden, wenn der
 **Strafbestimmungen.**
 **Verstöße gegen melderechtliche Vorschriften**
 § 111. (1) Ordnungswidrig handelt, wer als Dienstgeber oder sonstige nach § 36 meldepflichtige Person (Stelle) oder nach § 42 Abs. 1 auskunftspflichtige Person oder als bevollmächtigte Person nach § 35 Abs. 3 entgegen den Vorschriften dieses Bundesgesetzes
-- 1. Meldungen oder Anzeigen nicht oder falsch oder nicht rechtzeitig erstattet oder
+- 1. die Anmeldung zur Pflichtversicherung oder Anzeigen nicht oder falsch oder nicht rechtzeitig erstattet oder
 - 2. Meldungsabschriften nicht oder nicht rechtzeitig weitergibt oder
 - 3. Auskünfte nicht oder falsch erteilt oder
 - 4. gehörig ausgewiesene Bedienstete der Versicherungsträger während der Betriebszeiten nicht in Geschäftsbücher, Belege und sonstige Aufzeichnungen, die für das Versicherungsverhältnis bedeutsam sind, einsehen lässt oder
@@ -2909,9 +2938,9 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (1a) Abweichend von Abs. 1 ist bei Personen, bei denen unmittelbar nach dem Ende der Wiedereingliederungsteilzeit nach § 13a AVRAG ein Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit eintritt oder dieser weiterhin vorliegt, ab diesem Zeitpunkt als Bemessungsgrundlage für das Krankengeld die Summe aus dem nach § 13a Abs. 6 AVRAG aliquot zustehenden Entgelt und dem nach § 143d Abs. 3 bezogenen Wiedereingliederungsgeld heranzuziehen.
 (1b) In jenen Fällen, in denen ein Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit nicht unmittelbar nach dem Ende der Wiedereingliederungsteilzeit eintritt, ist der laufende Beitragszeitraum maßgebend, solange noch kein ganzer Beitragsmonat erworben wurde.
 (2) Die Satzung kann bestimmen, daß bei der Ermittlung der Bemessungsgrundlage für einzelne Gruppen von Versicherten, wie zum Beispiel für Beschäftigte bei Dienstgebern, mit denen Vereinbarungen über die Form der Abrechnung der Beiträge getroffen werden, und für ganz oder teilweise nicht nach Zeit entlohnte Dienstnehmer ein anderer Beitragszeitraum als der im Abs. 1 bezeichnete oder daß mehrere dem Versicherungsfall vorangegangene Beitragszeiträume herangezogen werden.
-(3) Die Sonderzahlungen nach § 49 Abs. 2 sind bei der Bemessung der Barleistungen der Krankenversicherung in der Weise zu berücksichtigen, daß die Bemessungsgrundlage nach Abs. 1 und 2 um einen durch die Satzung des Versicherungsträgers allgemein festzusetzenden Hundertsatz erhöht wird; der Hundertsatz kann einheitlich oder gesondert für bestimmte Gruppen von Versicherten unter Bedachtnahme auf den Durchschnittswert der für die Beitragsbemessung heranzuziehenden Sonderzahlungen (§ 54 Abs. 1) festgesetzt werden. Werden jedoch die Sonderzahlungen auf Grund einer Festsetzung gemäß § 54 Abs. 2 mit einem einheitlichen Hundertsatz der allgemeinen Beitragsgrundlage der Berechnung des Sonderbeitrages zugrunde gelegt, so ist die Bemessungsgrundlage nach Abs. 1 oder 2 um den gleichen Hundertsatz zu erhöhen, der der Berechnung des Sonderbeitrages zugrunde gelegt worden ist.
+(3) Die Sonderzahlungen nach § 49 Abs. 2 sind bei der Bemessung der Barleistungen der Krankenversicherung in der Weise zu berücksichtigen, daß die Bemessungsgrundlage nach Abs. 1 und 2 um einen durch die Satzung des Versicherungsträgers allgemein festzusetzenden Hundertsatz erhöht wird; der Hundertsatz kann einheitlich oder gesondert für bestimmte Gruppen von Versicherten unter Bedachtnahme auf den Durchschnittswert der für die Beitragsbemessung heranzuziehenden Sonderzahlungen (§ 54 Abs. 1) festgesetzt werden.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 588/1981)
-(5) Abs. 1 gilt sinngemäß zur Ermittlung der Bemessungsgrundlage für die Barleistungen aus dem Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit in den Fällen des § 58a.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 79/2015)
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR12093605","since":"1968-01-01","amended_by":"BGBl. Nr. 6/1968"} -->
@@ -3495,13 +3524,18 @@ so bleiben diese Zeiten bei der Ermittlung des durchschnittlichen Arbeitsverdien
 - 2. den Bezieherinnen von Kinderbetreuungsgeld in der Höhe des gebührenden, täglichen Kinderbetreuungsgeldes; § 122 Abs. 3 ist nicht anzuwenden, soweit es sich um Geldleistungen (Wochengeld) handelt.
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 53/2016)
 An die Stelle des in der Z 1 genannten Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 6 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
-(4) Die auf die letzten 13 Wochen bzw. auf die letzten drei Kalendermonate entfallenden Sonderzahlungen sind bei der Bemessung des Wochengeldes in der Weise zu berücksichtigen, daß der nach Abs. 3 ermittelte Netto-Arbeitsverdienst um einen durch die Satzung des Versicherungsträgers allgemein festzusetzenden Hundertsatz erhöht wird; der Hundertsatz kann einheitlich oder gesondert für bestimmte Gruppen von Versicherten unter Bedachtnahme auf den Durchschnittswert der Sonderzahlungen festgesetzt werden. Werden jedoch die Sonderzahlungen auf Grund einer Festsetzung gemäß § 54 Abs. 2 mit einem einheitlichen Hundertsatz der allgemeinen Beitragsgrundlage der Berechnung des Sonderbeitrages zugrunde gelegt, so ist der Netto-Arbeitsverdienst um den gleichen Hundertsatz zu erhöhen, der der Berechnung des Sonderbeitrages zugrunde gelegt worden ist.
+(4) Die auf die letzten 13 Wochen bzw. auf die letzten drei Kalendermonate entfallenden Sonderzahlungen sind bei der Bemessung des Wochengeldes in der Weise zu berücksichtigen, daß der nach Abs. 3 ermittelte Netto-Arbeitsverdienst um einen durch die Satzung des Versicherungsträgers allgemein festzusetzenden Hundertsatz erhöht wird; der Hundertsatz kann einheitlich oder gesondert für bestimmte Gruppen von Versicherten unter Bedachtnahme auf den Durchschnittswert der Sonderzahlungen festgesetzt werden.
 (5) Vom Anspruch auf Wochengeld sind ausgeschlossen:
 - 1. Pflichtversicherte, die nach § 138 Abs. 2 lit. a bis e und h vom Anspruch auf Krankengeld ausgeschlossen sind,
 - 2. Selbstversicherte (§ 16),
 - 3. Teilversicherte nach § 8 Abs. 1 Z 1 lit. f außer jene, die aufgrund der dem Kinderbetreuungsgeld-Bezug zugrundeliegenden Entbindung Anspruch auf Wochengeld hatten oder deren Kinderbetreuungsgeld-Bezug eine Inpflegenahme oder Adoption zu Grunde liegt und denen Wochengeld gebührt hätte, wenn an Stelle der Inpflegenahme oder Adoption eine Entbindung stattgefunden hätte.
-(_________________
-Anm. 1: gemäß BGBl. II Nr. 339/2017 für 2018: 9,12 €)
+(_____________
+Anm. 1: gemäß BGBl. II Nr. 329/2018 für 2019: 9,30 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 9,47 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 9,61 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 9,78 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 10,35 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 11,35 €)
 
 ## § 165
 <!-- {"label":"§ 165","id":"NOR40190890","since":"2017-01-19","amended_by":"BGBl. I Nr. 30/2017"} -->
@@ -7981,16 +8015,18 @@ Zu diesem Sicherungsbeitrag ist ein Zusatzbeitrag nach § 31 Abs. 3 Z 9 zu leist
 ## § 471f
 <!-- {"label":"§ 471f","id":"NOR40172563","since":"2019-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
+**NEUNTER TEIL**
+**Sonderbestimmungen**
 **ABSCHNITT Ib**
 **Sonderbestimmungen über die Pflichtversicherung bei doppelter oder mehrfacher geringfügiger Beschäftigung nach diesem Bundesgesetz oder dem Dienstleistungsscheckgesetz**
 **Geltungsbereich**
-§ 471f. Diese Sonderbestimmungen gelten für Dienstnehmer und ihnen gemäß § 4 Abs. 4 gleichgestellte Personen, ferner für Heimarbeiter und ihnen gleichgestellte Personen sowie für die im § 4 Abs. 1 Z 6 genannten Personen, wenn deren monatliche allgemeine Beitragsgrundlagen (§ 44a) aus zwei oder mehreren geringfügigen Beschäftigungsverhältnissen nach diesem Bundesgesetz oder dem Dienstleistungsscheckgesetz den im § 5 Abs. 2 angeführten Betrag übersteigen bzw. voraussichtlich übersteigen werden (§ 471g).
+§ 471f. Diese Sonderbestimmungen gelten für Dienstnehmer und ihnen gemäß § 4 Abs. 4 gleichgestellte Personen, ferner für Heimarbeiter und ihnen gleichgestellte Personen sowie für die im § 4 Abs. 1 Z 6 genannten Personen, wenn deren monatliche allgemeine Beitragsgrundlagen (§ 44 Abs. 2) aus zwei oder mehreren geringfügigen Beschäftigungsverhältnissen nach diesem Bundesgesetz oder dem Dienstleistungsscheckgesetz den im § 5 Abs. 2 angeführten Betrag übersteigen bzw. voraussichtlich übersteigen werden (§ 471g).
 
 ## § 471g
 <!-- {"label":"§ 471g","id":"NOR40172564","since":"2019-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
 **Besondere Formalversicherung**
-§ 471g. Hat eine nach Anwendung des § 44a nicht der Vollversicherung unterliegende Person dem Versicherungsträger glaubhaft mitgeteilt, daß ihre monatlichen allgemeinen Beitragsgrundlagen aus zwei oder mehreren geringfügigen Beschäftigungsverhältnissen nach diesem Bundesgesetz oder dem Dienstleistungsscheckgesetz den im § 5 Abs. 2 angeführten Betrag im monatlichen Durchschnitt voraussichtlich übersteigen werden, so besteht ab dem Zeitpunkt, für den erstmals die Beiträge entrichtet worden sind, eine besondere Formalversicherung. § 21 Abs. 2 und 3 sind mit der Maßgabe anzuwenden, daß die besondere Formalversicherung
+§ 471g. Hat eine nicht der Vollversicherung unterliegende Person dem Versicherungsträger glaubhaft mitgeteilt, daß ihre monatlichen allgemeinen Beitragsgrundlagen aus zwei oder mehreren geringfügigen Beschäftigungsverhältnissen nach diesem Bundesgesetz oder dem Dienstleistungsscheckgesetz den im § 5 Abs. 2 angeführten Betrag im monatlichen Durchschnitt voraussichtlich übersteigen werden, so besteht ab dem Zeitpunkt, für den erstmals die Beiträge entrichtet worden sind, eine besondere Formalversicherung. § 21 Abs. 2 und 3 sind mit der Maßgabe anzuwenden, daß die besondere Formalversicherung
 - 1. auch dann endet, wenn die formalversicherte Person die im ersten Satz genannte Mitteilung widerruft;
 - 2. auch der Pflichtversicherung nach diesem Abschnitt gleichzuhalten ist.
 Die Mitteilung ist einer Meldung gemäß § 56 gleichzuhalten. Für Personen, die mit Dienstleistungsscheck entlohnt werden, endet die besondere Formalversicherung mit Ablauf des ersten Kalendermonates, wenn für zwei aufeinander folgende Kalendermonate kein Dienstleistungsscheck eingelöst wird.
@@ -11297,6 +11333,7 @@ Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Sozi
 (6) Der Hauptverband und die in Betracht kommenden Versicherungsträger haben die technischen Voraussetzungen für die Meldung der monatlichen Beitragsgrundlagen nach den in Abs. 1 Z 2 genannten Bestimmungen bis zum Ablauf des 31. Dezember 2017 zu schaffen.
 (7) Im Kalenderjahr 2018 ist zur Einführung der monatlichen Beitragsgrundlagenmeldung nach den in Abs. 1 Z 2 genannten Bestimmungen vom Hauptverband und den in Betracht kommenden Versicherungsträgern ein Testbetrieb mit Lohnsoftwarehersteller/inne/n sowie ein organisierter Produktionstestbetrieb mit Dienstgebern durchzuführen.
 (8) Auf Meldepflichten, die Beitragszeiträume vor dem 1. Jänner 2019 betreffen, sind die §§ 33, 34, 41, 56, 58 und 113 in der am 31. Dezember 2018 geltenden Fassung weiterhin anzuwenden.
+(9) Für Meldeverstöße gem. § 114 Abs. 1 Z. 2 – 6 im Zeitraum 1. Jänner 2019 – 31. August 2019 werden keine Säumniszuschläge vorgeschrieben.
 
 ## § 690
 <!-- {"label":"§ 690","id":"NOR40178812","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
