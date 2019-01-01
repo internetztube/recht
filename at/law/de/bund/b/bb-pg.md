@@ -53,10 +53,10 @@ Die Bestimmungen dieses Bundesgesetzes treten an die Stelle bisheriger und künf
 (4) Sobald sie nicht mehr benötigt werden, sind nach Abs. 1 übermittelte Daten zu löschen oder zu vernichten.
 
 ## § 1b
-<!-- {"label":"§ 1b","id":"NOR40160120","since":"2013-08-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 1b","id":"NOR40229510","since":"2019-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
 
 **Eingetragene Partnerschaften**
-§ 1b. Folgende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partnerinnen und Partner von Beamtinnen oder Beamten, auf eingetragene Partnerschaften und infolge deren Begründung und Auflösung nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: Die §§ 13 bis 14e, 16, 18, 20, 22, 23, 24, 42, 44, 49 und § 70 Abs. 2.
+§ 1b. Folgende Bestimmungen dieses Bundesgesetzes sind auf eingetragene Partnerinnen und Partner von Beamtinnen oder Beamten, auf eingetragene Partnerschaften und infolge deren Begründung und Auflösung nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009, sinngemäß anzuwenden: Die §§ 13 bis 14e, 15, 16, 18, 20, 22, 23, 24, 42, 44, 49 und § 70 Abs. 2.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40185827","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
