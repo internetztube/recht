@@ -1204,6 +1204,12 @@ erworben werden.
 **Wertpapierleihe**
 § 84. Die Verwaltungsgesellschaft ist, sofern dies die Fondsbestimmungen ausdrücklich vorsehen, innerhalb der Veranlagungsgrenzen dieses Bundesgesetzes berechtigt, Wertpapiere bis zu 30 vH des Fondsvermögens im Rahmen eines anerkannten Wertpapierleihsystems an Dritte befristet unter der Bedingung zu übereignen, dass der Dritte verpflichtet ist, die übereigneten Wertpapiere nach Ablauf einer im vorhinein bestimmten Leihdauer wieder zurückzuübereignen. Das Wertpapierleihsystem muss so beschaffen sein, dass die Rechte der Anteilinhaber ausreichend gesichert sind (Wertpapierleihe). Im Rahmen dieser Berechtigung darf die Verwaltungsgesellschaft für Rechnung eines OGAW eine Ermächtigung gemäß § 8 Depotgesetz erteilen. Die FMA kann mittels Verordnung unter Bedachtnahme auf die europäischen Gepflogenheiten und auf Art. 11 der Richtlinie 2007/16/EG nähere Kriterien im Hinblick auf die Definition, Bezeichnung, Veröffentlichungspflichten, Anlegerinformationen, Mündelsicherheit und Anlagebeschränkungen von Wertpapierleihgeschäften und –systemen festlegen.
 
+## § 84a
+<!-- {"label":"§ 84a","id":"NOR40208806","since":"2019-01-01","amended_by":"BGBl. I Nr. 76/2018"} -->
+
+**Verbriefungen**
+§ 84a. Ist eine Verwaltungsgesellschaft für einen von ihr verwalteten OGAW eine Verbriefung eingegangen, die die Anforderungen der Verordnung (EU) 2017/2402 nicht mehr erfüllt, so hat sie im besten Interesse der Anteilinhaber des betreffenden OGAW zu handeln und gegebenenfalls Korrekturmaßnahmen zu ergreifen.
+
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40163790","since":"2014-12-21","amended_by":"BGBl. I Nr. 70/2014"} -->
 
@@ -2338,7 +2344,7 @@ Die Informationen gemäß Z 2 sind auch dem ESRB im Einklang mit Art. 15 der Ver
 (8) Spezialfonds sind von der FMA gemäß den §§ 143 bis 154 zu beaufsichtigen.
 
 ## § 166
-<!-- {"label":"§ 166","id":"NOR40204830","since":"2018-08-21","amended_by":"BGBl. I Nr. 67/2018"} -->
+<!-- {"label":"§ 166","id":"NOR40208803","since":"2019-01-01","amended_by":"BGBl. I Nr. 76/2018"} -->
 
 **2. Abschnitt**
 **Anderes Sondervermögen**
@@ -2350,7 +2356,7 @@ Die Informationen gemäß Z 2 sind auch dem ESRB im Einklang mit Art. 15 der Ver
 - 5. § 78 Abs. 2 Z 5 ist nicht anwendbar;
 - 6. Anteile an ein und demselben Anderen Sondervermögen gemäß dieser Bestimmung jeweils bis zu 10 vH des Fondsvermögens. Diese Anlagegrenze kann auf 50 vH des Fondsvermögens angehoben werden, sofern dieses Andere Sondervermögen nach seinen Fondsbestimmungen insgesamt höchstens 10 vH des Fondsvermögens in Anteile an Organismen für gemeinsame Anlagen gemäß Z 3 anlegen darf.
 „Andere Sondervermögen“ sind keine OGAWs gemäß Art. 1 Abs. 2 der Richtlinie 2009/65/EG.
-(2) Die in den §§ 66 bis 84 festgelegten Anlagegrenzen finden auf die unter Abs. 1 Z 1 bis 4 und 6 genannten Veranlagungen keine Anwendung.
+(2) Die in den §§ 66 bis 84 festgelegten Anlagegrenzen und § 84a finden auf die unter Abs. 1 Z 1 bis 4 und 6 genannten Veranlagungen keine Anwendung.
 
 ## § 167
 <!-- {"label":"§ 167","id":"NOR40173476","since":"2015-09-01","amended_by":"BGBl. I Nr. 115/2015"} -->
@@ -2688,7 +2694,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 4. Die Herausgabeansprüche gemäß Z 3 verjähren mit Ablauf des 31. Dezember 2032.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40204834","since":"2018-08-21","amended_by":"BGBl. I Nr. 67/2018"} -->
+<!-- {"label":"§ 196","id":"NOR40208804","since":"2019-01-01","amended_by":"BGBl. I Nr. 76/2018"} -->
 
 **Verweise und Verordnungen**
 § 196. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
@@ -2713,7 +2719,8 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 18. Richtlinie 98/26/EG über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und -abrechnungssystemen, ABl. Nr. L 166 vom 11.06.1998 S. 45;
 - 19. Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S. 19, in der Fassung der Richtlinie 2014/95/EU, ABl. Nr. L 330 vom 15.11.2014 S. 1;
 - 20. Delegierte Verordnung (EU) 2016/438 zur Ergänzung der Richtlinie 2009/65/EG in Bezug auf die Pflichten der Verwahrstellen, ABl. Nr. L 78 vom 24.3.2016 S. 11;
-- 21. Verordnung (EU) 2017/1131 vom 14. Juni 2017 über Geldmarktfonds ABl. Nr. L 169 vom 30.06.2017 S. 8.
+- 21. Verordnung (EU) 2017/1131 vom 14. Juni 2017 über Geldmarktfonds ABl. Nr. L 169 vom 30.06.2017 S. 8;
+- 22. Verordnung (EU) 2017/2402 zur Festlegung eines allgemeinen Rahmens für Verbriefungen und zur Schaffung eines spezifischen Rahmens für einfache, transparente und standardisierte Verbriefung und zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 648/2012, ABl. Nr. L 347 vom 28.12.2017 S. 35.
 (3) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 (4) Soweit in anderen Bundesgesetzen auf Bestimmungen des InvFG 1993 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
