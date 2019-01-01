@@ -1018,12 +1018,14 @@ Die Vereinbarung muß urkundlich nachgewiesen werden; eine sonstige Voraussetzun
 (4) Die inländische Gerichtsbarkeit in Eheangelegenheiten und Angelegenheiten eingetragener Partnerschaften ist gegeben, wenn eine der Parteien die österreichische Staatsbürgerschaft hat oder ihren gewöhnlichen Aufenthalt im Inland hat. Für die Anerkennung einer ausländischen Entscheidung über den Bestand einer Ehe oder eingetragenen Partnerschaft ist die inländische Gerichtsbarkeit auch dann gegeben, wenn eine örtliche Zuständigkeit hiefür besteht. Die inländische Gerichtsbarkeit in Angelegenheiten der Auflösung einer eingetragenen Partnerschaft ist für in Österreich eingetragene Partnerschaften jedenfalls gegeben.
 
 ## § 115
-<!-- {"label":"§ 115","id":"NOR12020912","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 115","id":"NOR40216584","since":"2019-01-01","amended_by":"BGBl. I Nr. 61/2019"} -->
 
 **Amortisirung von Urkunden.**
 **§. 115.**
 (1) Aufforderungen zum Zwecke der Amortisirung von Staatsobligationen und der denselben gleichgeachteten Creditpapiere sind bei demjenigen Gerichtshofe erster Instanz zu beantragen, an dessen Amtssitze die bezüglichen Creditbücher geführt werden.
 (2) Für die Amortisirung von abhanden gekommenen Wechseln, sowie von Urkunden, deren Amortisirung sich zufolge gesetzlicher Vorschrift nach Artikel 73 der Wechselordnung zu richten hat, ist das Handelsgericht (Handelssenat des Landesgerichtes) des Zahlungsortes zuständig.
+(2a) Für die Amortisierung von Aktien, Pfandbriefen, Schuldverschreibungen, Dividenden- und Zinsscheinen (Coupons), Sparurkunden, Depotscheinen, Genussscheinen und ähnlichen für den Verkehr bestimmten Wertpapieren, die von Aktiengesellschaften, Kreditinstituten oder Versicherungsunternehmen ausgegeben wurden, ist der Gerichtshof erster Instanz zuständig, in dessen Sprengel sich der Sitz des Unternehmens befindet. Wurde das zu amortisierende Wertpapier von einer Zweigniederlassung selbständig ausgegeben, so kann der Antrag auch bei dem für den Ort der Zweigniederlassung zuständigen Gerichtshof erster Instanz gestellt werden.
+(2b) Für die Amortisierung von Wertpapieren, die von anderen Personen ausgegeben wurden und die entweder auf Überbringer lauten oder denen auf Überbringer lautende Coupons beiliegen, ist der Gerichtshof erster Instanz zuständig, in dessen Sprengel der Ausstellungsort des Wertpapiers, bei mehreren Ausstellungsorten der erstgenannte, liegt. Dies gilt auch dann, wenn diese Wertpapiere nachträglich vinkuliert oder zu Namenspapieren gemacht wurden.
 (3) Der Gerichtsstand zur Einleitung und Bewilligung der Amortisirung aller anderen Urkunden ist nach den darüber erlassenen besonderen Bestimmungen zu beurtheilen.
 (4) In Ermangelung einer anderweitigen Vorschrift ist für das Amortisirungsverfahren und die Bewilligung der Amortisirung das Bezirksgericht zuständig, bei welchem die um Amortisirung ansuchende Partei zur Zeit des Ansuchens ihren allgemeinen Gerichtsstand in Streitsachen hat.
 
