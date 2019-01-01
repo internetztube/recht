@@ -43,7 +43,7 @@ in der jeweils geltenden Fassung nicht berührt.
 - 3. die Haltung von Fischen zu anderen Zwecken als der Fischerei.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40209525","since":"2018-12-22","amended_by":"BGBl. I Nr. 86/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40209532","since":"2019-01-01","amended_by":"BGBl. I Nr. 86/2018"} -->
 
 **Begriffsbestimmungen**
 § 4. Die nachstehenden Begriffe haben in diesem Bundesgesetz jeweils folgende Bedeutung:
@@ -119,7 +119,7 @@ oder Tiere mit Qualzuchtmerkmalen importiert, erwirbt, vermittelt, weitergibt od
 (5) Die Bundesministerin/der Bundesminister für Gesundheit und Frauen hat durch Verordnung das Nähere in Bezug auf Maßnahmen der Ausbildung von Diensthunden hinsichtlich der Sicherheitsexekutive im Einvernehmen mit der Bundesministerin/dem Bundesminister für Inneres und hinsichtlich des Bundesheeres im Einvernehmen mit der Bundesministerin/dem Bundesminister für Landesverteidigung und Sport festzulegen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40055111","since":"2005-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40209526","since":"2019-01-01","amended_by":"BGBl. I Nr. 86/2018"} -->
 
 **Verbot der Tötung**
 § 6. (1) Es ist verboten, Tiere ohne vernünftigen Grund zu töten.
@@ -129,7 +129,9 @@ oder Tiere mit Qualzuchtmerkmalen importiert, erwirbt, vermittelt, weitergibt od
 - 1. für die fachgerechte Tötung von landwirtschaftlichen Nutztieren und von Futtertieren (§ 32),
 - 2. für die fachgerechte Tötung von Tieren im Rahmen der Aus-, Fort- und Weiterbildung gemäß Abs. 3,
 - 3. für die fachgerechte Schädlingsbekämpfung,
-- 4. in Fällen, in denen die rasche Tötung unbedingt erforderlich ist, um dem Tier nicht behebbare Qualen zu ersparen.
+- 4. in Fällen, in denen die rasche Tötung unbedingt erforderlich ist, um dem Tier nicht behebbare Qualen zu ersparen,
+- 5. für die fachgerechte Tötung von Tieren zur Durchführung der Verordnung (EU) Nr. 1143/2014 oder aufgrund landesgesetzlicher Bestimmungen nach Anordnung der zuständigen Behörde durch besonders ausgebildete Personen. Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz kann durch Verordnung nähere Vorschriften über die Art und den Nachweis der Kenntnisse und Fähigkeiten der besonders ausgebildeten Personen erlassen.
+(5) Die rituelle Schlachtung von Tieren außerhalb von gemäß § 32 Abs. 4 zugelassenen Schlachtanlagen oder ohne rechtskräftige Bewilligung gemäß § 32 Abs. 5 ist verboten.“
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40192429","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
@@ -160,12 +162,12 @@ durchgeführt werden. Die Voraussetzungen für die Einbindung von Hilfspersonen 
 § 8. Es ist verboten, ein Tier, für das ein Weiterleben mit nicht behebbaren Qualen verbunden ist, zu einem anderen Zweck als zur unverzüglichen schmerzlosen Tötung weiterzugeben, zu veräußern oder zu erwerben. Der Erwerber hat ein solches Tier unverzüglich schmerzlos zu töten oder töten zu lassen.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40198873","since":"2017-11-11","amended_by":"BGBl. I Nr. 148/2017"} -->
+<!-- {"label":"§ 8a","id":"NOR40209527","since":"2019-01-01","amended_by":"BGBl. I Nr. 86/2018"} -->
 
 **Verkaufsverbot von Tieren**
 § 8a. (1) Das Feilbieten und das Verkaufen von Tieren auf öffentlich zugänglichen Plätzen, soweit dies nicht im Rahmen einer Veranstaltung gemäß § 28 erfolgt, sowie das Feilbieten von Tieren im Umherziehen sind verboten.
 (2) Das öffentliche Feilhalten, Feil- oder Anbieten zum Kauf oder zur Abgabe (Inverkehrbringen) von Tieren ist nur in folgenden Fällen gestattet:
-- 1. im Rahmen einer gemäß § 31 Abs. 1 genehmigten Haltung oder
+- 1. im Rahmen einer gemäß §§ 29 Abs. 1 und 31 Abs. 1 genehmigten Haltung oder
 - 2. durch Züchter, die gemäß § 31 Abs. 4 diese Tätigkeit gemeldet haben, sofern sie nicht auf Grund einer Verordnung von dieser Verpflichtung ausgenommen sind, oder
 - 3. im Rahmen oder zum Zweck der Land- und Forstwirtschaft bzw. von in § 24 Abs. 1 Z 1 genannten Tieren oder
 - 4. die Suche von Interessenten für einzelne, individuell bestimmte Tiere mit einem Alter von mehr als sechs Monaten bzw. für Hunde und Katzen bei denen die bleibenden Eckzähne bereits ausgebildet sind, die nicht bei ihrem bisherigen Halter bleiben können oder dürfen, durch den Halter oder eine gemäß § 30 mit den Pflichten eines Halters betraute Person, Vereinigung oder Institution, wobei bei Hunden nachzuweisen ist, dass diese seit mindestens sechzehn Wochen in der Heimtierdatenbank gemeldet sind.
@@ -483,20 +485,27 @@ Eine Bewilligung der Verwendung oder Mitwirkung kann von der Behörde, in deren 
 (8) Die Ausfolgung von Tieren im Sinne des Abs. 1 an Personen, die ein Eigentumsrecht an diesen Tieren geltend machen, bedarf der Zustimmung der Behörde.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40192449","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 31","id":"NOR40209529","since":"2019-01-01","amended_by":"BGBl. I Nr. 86/2018"} -->
 
 **Haltung von Tieren im Rahmen wirtschaftlicher Tätigkeiten oder zur Zucht oder zum Verkauf**
 § 31. (1) Die Haltung von Tieren im Rahmen einer gewerblichen Tätigkeit (§ 1 der Gewerbeordnung 1994, BGBl. Nr. 194/1994) oder im Rahmen einer sonstigen wirtschaftlichen Tätigkeit, ausgenommen die Haltung von in § 24 Abs. 1 Z 1 genannten Tieren sowie von anderen Haustieren im Rahmen der Land- und Forstwirtschaft, bedarf einer Bewilligung nach § 23.
 (2) In jeder Betriebsstätte, in der Tiere im Rahmen einer gewerblichen oder sonstigen wirtschaftlichen – ausgenommen land- und forstwirtschaftlichen – Tätigkeit gehalten werden, muss eine ausreichende Anzahl von Personen mit Kenntnissen über artgemäße Tierhaltung regelmäßig und dauernd tätig sein. In Tierhandlungen sind diese Personen verpflichtet, Kunden über die tiergerechte Haltung und die erforderlichen Impfungen der zum Verkauf angebotenen Tiere zu beraten sowie über allfällige Bewilligungspflichten zu informieren. Die Erfüllung dieser Verpflichtung muss der Behörde, etwa in Form der Bereithaltung entsprechender Informationsangebote, glaubhaft gemacht werden können. Bei der Abgabe von Hunden oder Katzen ist eine solche Information auch vom Züchter durchzuführen.
 (3) Die Bundesministerin/der Bundesminister für Gesundheit und Frauen hat im Einvernehmen mit der Bundesminsterin/dem Bundesminister für Wissenschaft, Forschung und Wirtschaft unter Bedachtnahme auf die Zielsetzung und die sonstigen Bestimmungen dieses Bundesgesetzes sowie den anerkannten Stand der wissenschaftlichen Erkenntnisse durch Verordnung Vorschriften über die Haltung von Tieren im Rahmen wirtschaftlicher oder gewerblicher, ausgenommen land- und forstwirtschaftlicher Tätigkeiten, insbesondere auch über die von den mit der Tierhaltung beschäftigten Personen nachzuweisende Ausbildung, zu erlassen.
 (4) Sofern die Haltung von Tieren zum Zwecke der Zucht oder des Verkaufs, ausgenommen von in § 24 Abs. 1 Z 1 genannten Tieren im Rahmen der Land- und Forstwirtschaft oder Tieren in Zoos oder Tieren in Zoofachhandlungen, nicht bereits einer Genehmigung nach Abs. 1 bedarf, ist sie vom Halter der Behörde vor Aufnahme der Tätigkeit zu melden. Die Anzeige hat den Namen und die Anschrift des Halters, die Art und Höchstzahl der gehaltenen Tiere sowie den Ort der Haltung zu enthalten. Nähere Bestimmungen sowie Ausnahmen von der Meldepflicht sind durch Verordnung der Bundesministerin/des Bundesministers für Gesundheit und Frauen zu regeln. Wird anlässlich einer Kontrolle festgestellt, dass die Haltungsbedingungen nicht den Anforderungen dieses Gesetzes oder einer aufgrund dieses Gesetzes erlassenen Verordnung entsprechen, hat die Behörde die Setzung entsprechender Maßnahmen innerhalb einer angemessenen Frist vorzuschreiben. Kommt der Halter dem innerhalb der von der Behörde gesetzten Frist nicht nach, hat die Behörde § 23 Abs. 2 und 3 sinngemäß anzuwenden.
-(5) Hunde und Katzen dürfen im Rahmen von Tätigkeiten gemäß Abs. 1 in Zoofachgeschäften und anderen gewerblichen oder wirtschaftlichen Einrichtungen, in denen Tiere angeboten werden, zum Zwecke des Verkaufes nicht ausgestellt werden. In Zoofachgeschäften dürfen Hunde und Katzen zum Zwecke des Verkaufes nur dann gehalten werden, wenn dafür eine behördliche Bewilligung vorliegt. Voraussetzung für die Erteilung dieser Bewilligung ist, dass für diese Zoofachhandlungen ein Betreuungsvertrag mit einem Tierarzt besteht. Dieser Tierarzt ist im Rahmen des Bewilligungsverfahrens der Behörde namhaft zu machen und hat den in der Verordnung angeführten Kriterien zu entsprechen. Nähere Anforderungen, die diese Zoofachhandlungen hinsichtlich der Haltung von Hunden und Katzen zu erfüllen haben, besondere Aufzeichnungspflichten sowie die Aufgaben und Pflichten des Betreuungstierarztes sind durch Verordnung der Bundesministerin/des Bundesministers für Gesundheit und Frauen nach Einholung der Stellungnahme des Tierschutzrates zu regeln.
+(5) Hunde und Katzen dürfen im Rahmen gewerblicher Tätigkeiten gemäß Abs. 1 in Zoofachgeschäften und anderen gewerblichen Einrichtungen, in denen Tiere angeboten werden, zum Zwecke des Verkaufes, der Vermittlung oder sonstiger gewerblicher Tätigkeiten nicht gehalten und ausgestellt werden.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40192464","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 31a","id":"NOR40209530","since":"2019-01-01","amended_by":"BGBl. I Nr. 86/2018"} -->
 
 **Aufnahme, Weitergabe und Vermittlung von Tieren**
-§ 31a. Wer Tiere wiederholt aufnimmt, weitergibt, selbst vermittelt oder für andere vermittelt, ohne eine gemäß § 29 oder gemäß § 31 bewilligte Einrichtung zu sein, muss dies vor Aufnahme der Tätigkeit der Behörde melden. Wird anlässlich einer Kontrolle festgestellt, dass die Haltungsbedingungen nicht den Anforderungen dieses Gesetzes oder einer aufgrund dieses Gesetzes erlassenen Verordnung entsprechen, hat die Behörde die Setzung entsprechender Maßnahmen innerhalb einer angemessenen Frist vorzuschreiben. Kommt der Halter dem innerhalb der von der Behörde gesetzten Frist nicht nach, hat die Behörde § 23 Abs. 2 und 3 sinngemäß anzuwenden.
+§ 31a. (1) Wer Tiere, ausgenommen in § 24 Abs. 1 Z 1 genannte Tiere, wiederholt aufnimmt oder weitergibt, ohne eine gemäß § 29 oder gemäß § 31 bewilligte Einrichtung zu sein, muss dies vor Aufnahme der Tätigkeit der Behörde melden. Wird anlässlich einer Kontrolle festgestellt, dass die Haltungsbedingungen nicht den Anforderungen dieses Gesetzes oder einer aufgrund dieses Gesetzes erlassenen Verordnung entsprechen, hat die Behörde die Setzung entsprechender Maßnahmen innerhalb einer angemessenen Frist vorzuschreiben. Kommt der Halter dem innerhalb der von der Behörde gesetzten Frist nicht nach, hat die Behörde § 23 Abs. 2 und 3 sinngemäß anzuwenden.
+(2) Wer Tiere, ausgenommen jene die in § 24 Abs 1 Z 1 genannt sind, abgibt, hat
+- 1. nachweislich und schriftlich auf deren individuelle Vorgeschichte und erkennbare Eigenschaften hinzuweisen, sofern nicht durch ein anderes Bundesgesetz oder einer Verordnung auf Grund dieses Gesetzes eine andere Kundeninformation vorgeschrieben ist und
+- 2. sicherzustellen, dass Tiere, die im Rahmen der Gewährleistung zurückgenommen werden, in der eigenen oder einer von ihm beauftragten, gemäß § 29 oder § 31 bewilligten Einrichtung oder eines land- und forstwirtschaftlichen Betriebs in Österreich untergebracht werden können.
+(3) Wer, ohne eine Haltung in Österreich zu haben, mit Heimtieren in Österreich handelt oder solche Tiere aus dem Ausland nach Österreich vermittelt, bedarf einer Genehmigung durch die zuständige Behörde gemäß § 23. Diese Bewilligung ist zu erteilen, wenn sichergestellt ist, dass
+- 1. Abs. 2 eingehalten wird,
+- 2. beim Transport und der Verbringung der Tiere die geltenden Tierschutz- und Tierseuchenbestimmungen eingehalten werden und
+- 3. innerhalb der Gewährleistungsfrist durch Versicherung eine allenfalls erforderliche Rückerstattung des Kaufpreises oder der Kosten für eine notwendige Behandlung der Tiere sichergestellt wird.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40192450","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
