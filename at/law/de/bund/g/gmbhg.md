@@ -40,7 +40,7 @@ language_status: "official"
 (2) Wird die Gesellschaft nur durch eine Person errichtet, so wird der Gesellschaftsvertrag durch die Erklärung über die Errichtung der Gesellschaft ersetzt. Auf diese Erklärung sind die Vorschriften über den Gesellschaftsvertrag sinngemäß anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40152064","since":"2013-07-01","amended_by":"BGBl. I Nr. 109/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40208405","since":"2019-01-01","amended_by":"BGBl. I Nr. 71/2018"} -->
 
 **§ 4.**
 (1) Der Gesellschaftsvertrag muß bestimmen:
@@ -49,7 +49,7 @@ language_status: "official"
 - 3. die Höhe des Stammkapitals,
 - 4. den Betrag der von jedem Gesellschafter auf das Stammkapital zu leistenden Einlage (Stammeinlage).
 (2) Bestimmungen, die den Vorschriften dieses Gesetzes widersprechen, dürfen im Gesellschaftsvertrage nicht getroffen werden und haben keine rechtliche Wirkung.
-(3) Der Gesellschaftsvertrag bedarf der Form eines Notariatsakts. Die Unterzeichnung durch Bevollmächtigte setzt eine besondere, auf dieses einzelne Geschäft ausgestellte beglaubigte Vollmacht voraus, die dem Vertrage anzuschließen ist.
+(3) Der Gesellschaftsvertrag bedarf der Form eines Notariatsakts, wobei dieser auch elektronisch unter Nutzung einer elektronischen Kommunikationsmöglichkeit (§ 69b NO) errichtet werden kann. Die Unterzeichnung durch Bevollmächtigte setzt eine besondere, auf dieses einzelne Geschäft ausgestellte beglaubigte Vollmacht voraus, die dem Vertrage anzuschließen ist.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40070209","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
