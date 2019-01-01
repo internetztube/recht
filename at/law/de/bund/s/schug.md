@@ -152,7 +152,7 @@ geben.
 (3) Der Stundenplan ist derart zu erstellen, dass am Ende des Unterrichtsjahres die Erfüllung der lehrplanmäßig vorgesehenen Unterrichtszeiten durch jeden Schüler und jede Schülerin rechnerisch nachvollziehbar ist. Dies hat mit der Maßgabe zu erfolgen, dass sich in den einzelnen Unterrichtsgegenständen durch die Festlegung von Unterrichtsstunden als Unterrichtseinheiten mit weniger oder mehr als 50 Minuten gemäß den Bestimmungen des Schulzeitgesetzes 1985, BGBl. Nr. 77/1985, die Anzahl der Unterrichtseinheiten je Unterrichtswoche für Schülerinnen und Schüler sowie für Lehrpersonen nicht erhöht; über die Unterrichtswoche hinausgehende Blockungen bleiben davon unberührt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40196941","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40196981","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Pflichtgegenstände und verbindliche Übungen**
 § 11. (1) Soweit alternative Pflichtgegenstände vorgesehen sind, haben die Schüler zwischen diesen zu wählen. Die Wahl hat anlässlich der Aufnahme in die Schule oder innerhalb einer vom Schulleiter zu Beginn des 2. Semesters der vorangehenden Schulstufe vorzusehenden Frist von mindestens drei Tagen und längstens einer Woche zu erfolgen. Erfolgt innerhalb dieser Fristen keine Wahl, so hat der Schulleiter dem Schüler nach dessen Anhörung einen der alternativen Pflichtgegenstände zuzuweisen. Die Wahl bzw. die Zuweisung gilt für alle Schulstufen, in welchen der Pflichtgegenstand lehrplanmäßig geführt wird. An der Polytechnischen Schule ist die Frist für die Wahl alternativer Pflichtgegenstände innerhalb der ersten zehn Wochen des Unterrichtsjahres festzulegen und kann der Wahl eine Orientierungsphase von längstens acht Wochen vorgelagert werden.
@@ -738,7 +738,7 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 (8) Auf Ansuchen des Schülers kann der Schulleiter die Verlängerung der Dauer für den Abschluß einer mindestens dreistufigen mittleren oder höheren Schule um ein weiteres Schuljahr bewilligen, wenn der längere Schulbesuch durch Krankheit, Wiederholung einer Schulstufe gemäß § 27 Abs. 2 oder gleichwertige Gründe bedingt ist.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40213099","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 33","id":"NOR40212103","since":"2019-01-01","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Beendigung des Schulbesuches**
 § 33. (1) Ein Schüler hört auf, Schüler einer Schule zu sein, wenn er die lehrplanmäßig letzte Schulstufe abgeschlossen hat. Wenn ein Schüler zur Wiederholung der lehrplanmäßig letzten Schulstufe berechtigt ist (§ 27) und von diesem Recht Gebrauch macht, bleibt er bis zum Abschluß der Wiederholung weiterhin Schüler.
@@ -775,7 +775,7 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 (4) Der zuständige Bundesminister hat für die betreffenden Schularten (Schulformen, Fachrichtungen) nach deren Aufgaben und Lehrplänen sowie unter Bedachtnahme auf die Gleichwertigkeit der Prüfung durch Verordnung nähere Festlegungen über die Prüfungsform zu treffen. Im Fall von Übergangslehrplänen oder -lehrplanabweichungen gemäß § 6 Abs. 1a des Schulorganisationsgesetzes sind erforderlichenfalls entsprechend abgeänderte Prüfungsordnungen zu erlassen und gemäß § 79 an den betroffenen Schulen kundzumachen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40185146","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 35","id":"NOR40196953","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Prüfungskommission**
 § 35. (1) Bei der Vorprüfung gehören den Prüfungskommissionen der einzelnen Prüfungsgebiete als Mitglieder an:
@@ -783,7 +783,7 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 - 2. der Fachvorstand oder, wenn kein Fachvorstand bestellt ist, ein vom Schulleiter zu bestimmender fachkundiger Lehrer und
 - 3. jener Lehrer, der den das jeweilige Prüfungsgebiet bildenden Unterrichtsgegenstand in der betreffenden Klasse unterrichtet hat (Prüfer).
 (2) Bei der Hauptprüfung gehören den Prüfungskommissionen der einzelnen Prüfungsgebiete gemäß § 34 Abs. 3 Z 1 bis 3 als Mitglieder an:
-- 1. der nach der Geschäftsverteilung des Amtes des Landesschulrates zuständige Landesschulinspektor oder ein anderer von der zuständigen Schulbehörde zu bestellender Experte des mittleren bzw. des höheren Schulwesens oder externer Fachexperte als Vorsitzender,
+- 1. der nach der Geschäftsordnung der Bildungsdirektion zuständige Bedienstete der Schulaufsicht oder ein anderer von der zuständigen Schulbehörde zu bestellender Experte des mittleren bzw. des höheren Schulwesens oder externer Fachexperte als Vorsitzender,
 - 2. der Schulleiter oder ein von ihm zu bestellender Abteilungsvorstand oder Lehrer,
 - 3. der Klassenvorstand bzw. der Jahrgangsvorstand oder in berufsbildenden mittleren Schulen bei praktischen Klausurarbeiten der Fachvorstand oder, wenn kein Fachvorstand bestellt ist, ein vom Schulleiter zu bestellender fachkundiger Lehrer oder, wenn es im Hinblick auf die fachlichen Anforderungen des Prüfungsgebietes erforderlich ist, ein vom Schulleiter zu bestellender fachkundiger Lehrer,
 - 4. jener Lehrer, der die abschließende Arbeit gemäß § 34 Abs. 3 Z 1 betreut hat oder der den oder die das jeweilige Prüfungsgebiet der Klausurprüfung oder der mündlichen Prüfung bildenden Unterrichtsgegenstand oder Unterrichtsgegenstände in der betreffenden Klasse unterrichtet hat (Prüfer) und
@@ -892,7 +892,7 @@ Die Bestimmungen des § 36 Abs. 2 Z 1 und 1a sowie Abs. 3 bleiben unberührt.
 (3) Die §§ 35 bis 40 finden auf die Zusatzprüfungen zur Reifeprüfung sinngemäß Anwendung.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40203772","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 41a","id":"NOR40203782","since":"2019-01-01"} -->
 
 **Bundes-Reifeprüfungskommission**
 § 41a. (1) Der zuständige Bundesminister hat eine Bundes-Reifeprüfungskommission einzurichten. Diese hat die Aufgaben, alle zentralen Elemente der abschließenden Prüfung gemäß Abschnitt 8 auf Grundlage von statistischen Auswertungen der Prüfungsergebnisse begleitend zu evaluieren und den zuständigen Bundesminister bezüglich der Abwicklung der Prüfung strategisch zu beraten.
@@ -975,10 +975,10 @@ Die Bestimmungen des § 36 Abs. 2 Z 1 und 1a sowie Abs. 3 bleiben unberührt.
 - c) auf Verlangen der Erziehungsberechtigten, wenn es sich um Randstunden handelt, die Freizeiteinheiten sind.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40150913","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 46","id":"NOR40196958","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Sammlungen in der Schule, Teilnahme an schulfremden Veranstaltungen, schulfremde Werbung**
-§ 46. (1) Sammlungen unter den Schülern in der Schule (einschließlich der Einhebung von Mitgliedsbeiträgen) sind nur mit Bewilligung zulässig. Zur Erteilung der Bewilligung für Sammlungen, die nur unter Schülern der betreffenden Schule durchgeführt werden sollen, ist das Klassen- bzw. Schulforum (§ 63a) bzw. der Schulgemeinschaftsausschuß (§ 64), im übrigen die zuständige Schulbehörde für allgemeinbildende Pflichtschulen der Landesschulrat zuständig. Die Bewilligung darf vom Klassen- und Schulforum bzw. vom Schulgemeinschaftsausschuß insgesamt für höchstens zwei und von der Schulbehörde ebenfalls für höchstens zwei Sammlungen je Schuljahr und Klasse und nur dann erteilt werden, wenn sichergestellt ist, daß kein wie immer gearteter Druck zur Beitragsleistung ausgeübt wird, der Zweck der Sammlung erzieherisch wertvoll ist und mit der Schule im Zusammenhang steht. Dies gilt nicht für Sammlungen, die von den Schülervertretern (§ 59) aus besonderen Anlässen, wie Todesfälle und soziale Hilfsaktionen, beschlossen werden.
+§ 46. (1) Sammlungen unter den Schülern in der Schule (einschließlich der Einhebung von Mitgliedsbeiträgen) sind nur mit Bewilligung zulässig. Zur Erteilung der Bewilligung für Sammlungen, die nur unter Schülern der betreffenden Schule durchgeführt werden sollen, ist das Klassen- bzw. Schulforum (§ 63a) bzw. der Schulgemeinschaftsausschuß (§ 64), im übrigen die zuständige Schulbehörde für allgemeinbildende Pflichtschulen die Bildungsdirektion zuständig. Die Bewilligung darf vom Klassen- und Schulforum bzw. vom Schulgemeinschaftsausschuß insgesamt für höchstens zwei und von der Schulbehörde ebenfalls für höchstens zwei Sammlungen je Schuljahr und Klasse und nur dann erteilt werden, wenn sichergestellt ist, daß kein wie immer gearteter Druck zur Beitragsleistung ausgeübt wird, der Zweck der Sammlung erzieherisch wertvoll ist und mit der Schule im Zusammenhang steht. Dies gilt nicht für Sammlungen, die von den Schülervertretern (§ 59) aus besonderen Anlässen, wie Todesfälle und soziale Hilfsaktionen, beschlossen werden.
 (2) Die Teilnahme von Schülern an Veranstaltungen, die nicht Schulveranstaltungen (§ 13) oder schulbezogene Veranstaltungen (§ 13a) sind, darf in der Schule nur mit Bewilligung organisiert werden. Zur Erteilung der Bewilligung ist das Klassen- bzw. Schulforum bzw. der Schulgemeinschaftsausschuß zuständig. Ferner kann die Bewilligung durch die zuständige Schulbehörde erteilt werden; sofern die Teilnahme von Schülern mehrerer Schulen, für die verschiedene Schulbehörden zuständig sind, organisiert werden soll, kann die Bewilligung von der für alle diese Schulen in Betracht kommenden gemeinsamen Schulbehörde erteilt werden. Die Bewilligung darf nur erteilt werden, wenn sichergestellt ist, daß die Teilnahme der Schüler freiwillig und auf Grund schriftlicher Zustimmungserklärung der Erziehungsberechtigten erfolgt sowie eine Gefährdung der Schüler weder in sittlicher noch in körperlicher Hinsicht zu befürchten ist und der Zweck der Veranstaltung auf andere Weise nicht erreicht werden kann. Die vorstehenden Bestimmungen gelten nicht für die im Religionsunterricht erfolgende Organisation von Schülergottesdiensten sowie religiösen Übungen und Veranstaltungen (§ 2a Abs. 1 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949).
 (3) In der Schule, bei Schulveranstaltungen und bei schulbezogenen Veranstaltungen darf für schulfremde Zwecke nur dann geworben werden, wenn die Erfüllung der Aufgaben der österreichischen Schule (§ 2 des Schulorganisationsgesetzes) hiedurch nicht beeinträchtigt wird.
 
@@ -1481,13 +1481,13 @@ Maßnahmen gemäß Z 1 und 3 bedürfen der Zustimmung der einsichts- und urteils
 § 69. Macht die minderjährige Schülerin oder der minderjährige Schüler von der ihr oder ihm eingeräumten Befugnis zum selbständigen Handeln in den im § 68 angeführten Angelegenheiten keinen Gebrauch, so sind die Erziehungsberechtigten zum Handeln befugt. In den Fällen des § 68, in denen Handlungen der minderjährigen Schülerin oder des minderjährigen Schülers an Fristen gebunden sind, erlischt die Befugnis der Erziehungsberechtigten zum Handeln nach Ablauf von drei Werktagen, gerechnet vom Zeitpunkt des Fristablaufes. Im Falle eines Tätigwerdens der Erziehungsberechtigten gemäß der ihnen im ersten Satz eingeräumten Befugnis sind deren Handlungen ausschlaggebend; dies gilt nicht für die Anmeldung zur Teilnahme am Freigegenstand Religion an Berufsschulen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40151046","since":"2017-09-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 70","id":"NOR40196965","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Verfahren**
-§ 70. (1) Soweit zur Durchführung von Verfahren andere Organe als die Schulbehörden des Bundes berufen sind, finden die allgemeinen Verfahrensbestimmungen des AVG keine Anwendung und sind in den nachstehend angeführten Angelegenheiten die Absätze 2 bis 4 anzuwenden:
+§ 70. (1) Soweit zur Durchführung von Verfahren andere Organe als die Schulbehörden berufen sind, finden die allgemeinen Verfahrensbestimmungen des AVG keine Anwendung und sind in den nachstehend angeführten Angelegenheiten die Absätze 2 bis 4 anzuwenden:
 - a) Aufnahme in die Schule und Übertritt in eine andere Schulart oder eine andere Form oder Fachrichtung einer Schulart (§§ 3 bis 5, 29 bis 31),
 - b) Zulassung zu Aufnahms- und Eignungsprüfungen (§ 6),
-- c) Besuch von Pflichtgegenständen, Freigegenständen, verbindlichen und unverbindlichen Übungen, des Förderunterrichtes sowie des Betreuungsteiles an ganztägigen Schulen (§§ 11, 12, 12a),
+- c) Besuch von Pflichtgegenständen, Freigegenständen, verbindlichen und unverbindlichen Übungen, des Förderunterrichtes, des Betreuungsteils an ganztägigen Schulen, das Überspringen einzelner Unterrichtsgegenstände sowie die zeitweise Teilnahme am Unterricht in einem höheren Semester (§§ 11, 12, 12a, 26b, 26c),
 - d) Festlegung besonderer Lehrplanmaßnahmen für Schüler mit sonderpädagogischem Förderbedarf (§ 17 Abs. 4 lit. b),
 - e) Bestimmung von Beurteilungsgrundlagen gemäß § 18 Abs. 12,
 - f) Stundung von Feststellungsprüfungen (§ 20 Abs. 3),
@@ -1584,10 +1584,10 @@ Wenn eine Einigung über die Beurteilung des Ergebnisses dieser Prüfung nicht z
 (8) Die Abs. 1 bis 7 gelten sinngemäß für den Besuch von Privatschulen mit ausländischem Lehrplan, die das Öffentlichkeitsrecht besitzen, und von Schulen, die auf Grund zwischenstaatlicher Vereinbarungen in Österreich bestehen. Die Nostrifikation kann im Einzelfall oder sofern dies aus Gründen der Verwaltungsvereinfachung zweckmäßig ist durch Verordnung erfolgen. Bei Nostrifikation durch Verordnung kann ein diesbezüglicher Vermerk von der Schule in das betreffende Zeugnis aufgenommen werden.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40019436","since":"2001-07-13","amended_by":"BGBl. I Nr. 78/2001"} -->
+<!-- {"label":"§ 76","id":"NOR40196968","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Ersatzbestätigungen für verlorene Zeugnisse**
-§ 76. (1) Die Ausstellung einer Ersatzbestätigung für ein verlorenes inländisches Zeugnis kann beim örtlich zuständigen Landesschulrat beantragt werden. Die Ausstellung einer Ersatzbestätigung für ein verlorenes ausländisches Zeugnis kann von Personen, die ihren Hauptwohnsitz im Inland haben, beim zuständigen Bundesministerium beantragt werden. Der Antragsteller hat glaubhaft zu machen, daß die Bemühungen um die Wiedererlangung des verlorenen Zeugnisses oder die Ausstellung einer Zweitschrift ohne sein Verschulden ergebnislos geblieben sind.
+§ 76. (1) Die Ausstellung einer Ersatzbestätigung für ein verlorenes inländisches Zeugnis kann bei der örtlich zuständigen Bildungsdirektion beantragt werden. Die Ausstellung einer Ersatzbestätigung für ein verlorenes ausländisches Zeugnis kann von Personen, die ihren Hauptwohnsitz im Inland haben, beim zuständigen Bundesministerium beantragt werden. Der Antragsteller hat glaubhaft zu machen, daß die Bemühungen um die Wiedererlangung des verlorenen Zeugnisses oder die Ausstellung einer Zweitschrift ohne sein Verschulden ergebnislos geblieben sind.
 (2) Dem Ansuchen sind anzuschließen:
 - a) Geburtsurkunde;
 - b) Staatsbürgerschaftsnachweis und Nachweis des Hauptwohnsitzes;
