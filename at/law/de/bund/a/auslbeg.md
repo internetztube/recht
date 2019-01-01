@@ -262,7 +262,7 @@ festlegen. Er hat dabei die allgemeine Lage und Entwicklung des Arbeitsmarktes, 
 sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüllt sind. Die Arbeitsmarktprüfung im Einzelfall entfällt.
 
 ## § 12b
-<!-- {"label":"§ 12b","id":"NOR40193155","since":"2017-10-01","amended_by":"BGBl. I Nr. 66/2017"} -->
+<!-- {"label":"§ 12b","id":"NOR40210444","since":"2019-01-01","amended_by":"BGBl. I Nr. 94/2018"} -->
 
 **Sonstige Schlüsselkräfte und Studienabsolventen**
 § 12b. Ausländer werden zu einer Beschäftigung als Schlüsselkraft zugelassen, wenn sie
@@ -277,11 +277,13 @@ und sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüll
 § 12c. Ausländer werden zu einer Beschäftigung als Schlüsselkraft zugelassen, wenn sie über einen Abschluss eines Studiums an einer tertiären Bildungseinrichtung mit dreijähriger Mindestdauer verfügen, für eine dieser Ausbildung entsprechende Beschäftigung ein Bruttojahresgehalt erhalten, das dem Eineinhalbfachen des von der Bundesanstalt „Statistik Österreich“ zuletzt veröffentlichten durchschnittlichen österreichischen Bruttojahresgehalts von Vollzeitbeschäftigten entspricht, und sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüllt sind.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40127899","since":"2011-07-01","amended_by":"BGBl. I Nr. 25/2011"} -->
+<!-- {"label":"§ 13","id":"NOR40210433","since":"2019-01-01","amended_by":"BGBl. I Nr. 94/2018"} -->
 
 **Fachkräfteverordnung**
-§ 13. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz legt im Falle eines längerfristigen Arbeitskräftebedarfs, der aus dem im Inland verfügbaren Arbeitskräftepotenzial nicht abgedeckt werden kann, zur Sicherung des Wirtschafts- und Beschäftigungsstandortes im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend durch Verordnung für das nächstfolgende Kalenderjahr Mangelberufe fest, in denen Ausländer als Fachkräfte gemäß § 12a zugelassen werden können. Als Mangelberufe kommen Berufe in Betracht, für die pro gemeldeter offener Stelle höchstens 1,5 Arbeitsuchende vorgemerkt (Stellenandrangsziffer) sind. Berufe mit einer Stellenandrangsziffer bis zu 1,8 können berücksichtigt werden, wenn weitere objektivierbare Mangelindikatoren, insbesondere eine erhöhte Ausbildungsaktivität der Betriebe festgestellt werden oder der betreffende Beschäftigungszweig eine überdurchschnittlich steigende Lohnentwicklung aufweist. Die von Arbeitskräfteüberlassern gemäß § 3 Abs. 2 AÜG gemeldeten offenen Stellen sind bei der Ermittlung der Stellenandrangsziffer gesondert auszuweisen.
+§ 13. (1) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz legt im Falle eines längerfristigen Arbeitskräftebedarfs, der aus dem im Inland verfügbaren Arbeitskräftepotenzial nicht abgedeckt werden kann, zur Sicherung des Wirtschafts- und Beschäftigungsstandortes im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort durch Verordnung für das nächstfolgende Kalenderjahr Mangelberufe fest, in denen Ausländer als Fachkräfte gemäß § 12a für eine Beschäftigung im gesamten Bundesgebiet oder in bestimmten Bundesländern zugelassen werden können. Als Mangelberufe kommen Berufe in Betracht, für die bundesweit oder in bestimmten Bundesländern pro gemeldeter offener Stelle höchstens 1,5 Arbeitsuchende vorgemerkt (Stellenandrangsziffer) sind. Berufe mit einer Stellenandrangsziffer bis zu 1,8 können berücksichtigt werden, wenn weitere objektivierbare Mangelindikatoren, insbesondere eine erhöhte Ausbildungsaktivität der Betriebe festgestellt werden oder der betreffende Beschäftigungszweig eine überdurchschnittlich steigende Lohnentwicklung aufweist. Die von Arbeitskräfteüberlassern gemäß § 3 Abs. 2 AÜG gemeldeten offenen Stellen sind bei der Ermittlung der Stellenandrangsziffer gesondert auszuweisen.
 (2) Ein vom Verwaltungsrat des Arbeitsmarktservice Österreich gemäß den Bestimmungen des Arbeitsmarktservicegesetzes, BGBl. I Nr. 313/1994, einzurichtender Ausschuss kann nach Maßgabe des Abs. 1 einvernehmlich Vorschläge für die Festlegung von Mangelberufen erstatten. Wird kein Einvernehmen erzielt, können die Vertreter der Arbeitnehmer und der Arbeitgeber gesonderte Vorschläge erstatten.
+(3) In der Verordnung gemäß Abs. 1 können unter Bedachtnahme auf die Lage und Entwicklung des Arbeitsmarktes Höchstzahlen festgelegt werden. Diese gelten für die Zulassung von Fachkräften in Mangelberufen, die ausschließlich für bestimmte Bundesländer festgelegt wurden.
+(4) Unbeschadet der Regelungen des § 12 kann die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort darüber hinaus im Falle eines anhaltend dringenden Bedarfs an Arbeitskräften in besonders hochqualifizierten Beschäftigungsbereichen durch Verordnung für das nächstfolgende Kalenderjahr festlegen, dass Ausländer mit bestimmten tertiären Ausbildungen in diesen Beschäftigungsbereichen als besonders Hochqualifizierte nach Maßgabe des § 12 und der Anlage A zugelassen werden können, wobei die erforderliche Mindestpunkteanzahl um 5 Punkte herabgesetzt wird.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40149346","since":"2014-01-01","amended_by":"BGBl. I Nr. 72/2013"} -->
@@ -407,7 +409,7 @@ in dem gleichen Unternehmen oder der gleichen Unternehmensgruppe beschäftigt wa
 § 20c. (1) Die Landesgeschäftsstelle des Arbeitsmarktservice Wien (Zentrale Ansprechstelle) hat vor Erteilung eines Aufenthaltsvisums zur Arbeitsuche die gemäß § 24a FPG vorgelegten Dokumente zu prüfen und der Vertretungsbehörde mitzuteilen, ob der Antragsteller die Voraussetzungen des § 12 iVm Anlage A erfüllt.
 
 ## § 20d
-<!-- {"label":"§ 20d","id":"NOR40193159","since":"2017-10-01","amended_by":"BGBl. I Nr. 66/2017"} -->
+<!-- {"label":"§ 20d","id":"NOR40210434","since":"2019-01-01","amended_by":"BGBl. I Nr. 94/2018"} -->
 
 **Zulassungsverfahren für besonders Hochqualifizierte, Fachkräfte, sonstige Schlüsselkräfte, Studienabsolventen und Künstler**
 § 20d. (1) Besonders Hochqualifizierte, Fachkräfte sowie sonstige Schlüsselkräfte und Studienabsolventen haben den Antrag auf eine „Rot-Weiß-Rot – Karte“, Schlüsselkräfte gemäß § 12c den Antrag auf eine „Blaue Karte EU“ und ausländische Künstler den Antrag auf eine „Niederlassungsbewilligung – Künstler“ gemeinsam mit einer schriftlichen Erklärung des Arbeitgebers, die im Antrag angegebenen Beschäftigungsbedingungen einzuhalten, bei der nach dem NAG zuständigen Behörde einzubringen. Der Antrag kann auch vom Arbeitgeber für den Ausländer im Inland eingebracht werden. Die nach dem NAG zuständige Behörde hat den Antrag, sofern er nicht gemäß § 41 Abs. 3 Z 1 oder 2 NAG zurück- oder abzuweisen ist, unverzüglich an die nach dem Betriebssitz des Arbeitgebers zuständige regionale Geschäftsstelle des Arbeitsmarktservice zur Prüfung der jeweiligen Zulassungsvoraussetzungen zu übermitteln. Die regionale Geschäftsstelle hat den Regionalbeirat anzuhören und binnen vier Wochen der nach dem NAG zuständigen Behörde – je nach Antrag – schriftlich zu bestätigen, dass die Voraussetzungen für die Zulassung
@@ -421,6 +423,7 @@ erfüllt sind. Die nach dem NAG zuständige Behörde hat die regionale Geschäft
 (2) Die Zulassung gemäß Abs. 1 gilt für die Beschäftigung bei dem im Antrag angegebenen Arbeitgeber im gesamten Bundesgebiet. Die regionale Geschäftsstelle des Arbeitsmarktservice hat unverzüglich nach Beginn der Beschäftigung die Anmeldung zur Sozialversicherung zu überprüfen. Entspricht diese nicht den für die Zulassung maßgeblichen Voraussetzungen, ist die nach dem NAG zuständige Behörde zu verständigen (§ 28 Abs. 6 NAG). Bei einem Arbeitgeberwechsel vor Erteilung einer „Rot-Weiß-Rot – Karte plus“ (§ 41a NAG) ist Abs. 1 sinngemäß anzuwenden.
 (3) Die Zulassung für eine Beschäftigung auf Arbeitsplätzen in einem von Streik oder Aussperrung betroffenen Betrieb ist zu versagen.
 (4) Für die Zulassung von selbständigen Schlüsselkräften gilt § 24.
+(5) Abweichend von Abs. 2 erster Satz ist die Beschäftigung von Fachkräften gemäß § 12a, die in einem Mangelberuf für bestimmte Bundesländer zugelassen werden, auf Betriebsstätten des Arbeitgebers in diesem Bundesland beschränkt. Die Erbringung von Arbeitsleistungen auf auswärtigen Arbeitsstellen iSd § 2 Abs. 3 des Arbeitsinspektionsgesetzes 1993 (ArbIG), BGBl. 27/1993 (Anm.: richtig: BGBl. Nr. 27/1993) ist zulässig.
 
 ## § 20e
 <!-- {"label":"§ 20e","id":"NOR40193160","since":"2017-10-01","amended_by":"BGBl. I Nr. 66/2017"} -->
@@ -532,13 +535,13 @@ und die nach dem Betriebssitz des Ausländers oder der Ausländerin zuständige 
 (6) Die regionalen Geschäftsstellen des Arbeitsmarktservice haben die Bauarbeiter- Urlaubs- und Abfertigungskasse über Beschäftigungsbewilligungen und EU-Entsendebestätigungen gemäß § 18, welche für die Beschäftigung von Ausländern im Bauwesen erteilt wurden, in Kenntnis zu setzen.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40193164","since":"2017-10-01","amended_by":"BGBl. I Nr. 66/2017"} -->
+<!-- {"label":"§ 27a","id":"NOR40210436","since":"2019-01-01","amended_by":"BGBl. I Nr. 94/2018"} -->
 
 **Datenübermittlung**
 § 27a. (1) Die Geschäftsstellen des Arbeitsmarktservice sind verpflichtet, der zentralen Koordinationsstelle für die Kontrolle der illegalen Beschäftigung nach diesem Bundesgesetz und dem Arbeitsvertragsrechts-Anpassungsgesetz des Bundesministeriums für Finanzen und dem Bundesverwaltungsgericht alle zur Wahrnehmung der in den §§ 26, 27 und 28a AuslBG übertragenen Aufgaben notwendigen persönlichen, auf das Arbeits- und Beschäftigungsverhältnis bezogenen Daten von ausländischen Arbeitnehmern und deren Arbeitgebern automationsunterstützt in einer für die zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung nach diesem Bundesgesetz und dem Arbeitsvertragsrechts-Anpassungsgesetz des Bundesministeriums für Finanzen und das Bundesverwaltungsgericht technisch geeigneten Form kostenlos zu übermitteln.
 (2) Die zentrale Koordinationsstelle für die Kontrolle der illegalen Beschäftigung nach diesem Bundesgesetz und dem Arbeitsvertragsrechts-Anpassungsgesetz des Bundesministeriums für Finanzen ist verpflichtet, den Geschäftsstellen des Arbeitsmarktservice und dem Bundesverwaltungsgericht alle zur Wahrnehmung der nach diesem Bundesgesetz übertragenen Aufgaben notwendigen Daten, die sie im Rahmen von Kontrollen oder bei der Führung der zentralen Verwaltungsstrafevidenz erhoben hat, in einer für das Arbeitsmarktservice und das Bundesverwaltungsgericht technisch geeigneten Form zur Verfügung zu stellen.
 (3) Die nach dem NAG zuständige Behörde hat der Landesgeschäftsstelle des Arbeitsmarktservice zur Erfüllung der ihr gemäß § 30 Abs. 2 des Arbeitsmarktservicegesetzes – AMSG, BGBl. Nr. 313/1994, obliegenden Aufgaben jeweils bis zum 15. eines Monats folgende Daten automationsunterstützt in einer für das Arbeitsmarktservice technisch geeigneten Form kostenlos zu übermitteln:
-- 1. Namen, Geburtsdatum, Geschlecht und Staatsangehörigkeit aller Ausländer, die im Vormonat eine „Rot-Weiß-Rot – Karte“, eine „Blaue Karte EU“, eine „Rot-Weiß-Rot – Karte plus“, eine „Niederlassungsbewilligung – Künstler“ gemäß § 43a NAG, einen Aufenthaltstitel „Familienangehöriger“ oder „Daueraufenthalt – EU“ oder eine Aufenthaltskarte oder Daueraufenthaltskarte für Angehörige eines EWR-Bürgers erhalten haben und
+- 1. Namen, Geburtsdatum, Geschlecht und Staatsangehörigkeit aller Ausländer, die im Vormonat eine „Rot-Weiß-Rot – Karte“, eine „Blaue Karte EU“, eine „Rot-Weiß-Rot – Karte plus“, eine „Niederlassungsbewilligung – Künstler“ gemäß § 43a NAG, einen Aufenthaltstitel „Familienangehöriger“ oder „Daueraufenthalt – EU“ oder eine Aufenthaltskarte oder Daueraufenthaltskarte für Angehörige eines EWR-Bürgers oder eine Aufenthaltsbewilligung als unternehmensintern transferierter Arbeitnehmer (“ICT„) oder eine Aufenthaltsbewilligung als mobiler unternehmensintern transferierter Arbeitnehmer (“mobile ICT„) oder eine Aufenthaltsbewilligung „Familiengemeinschaft“ gemäß § 69 Abs. 3 NAG mit Zugang zum Arbeitsmarkt erhalten haben und
 - 2. die Geltungsdauer des Aufenthaltstitels.
 
 ## § 28
@@ -802,15 +805,15 @@ ________________________________
 (2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40128367","since":"2011-07-01","amended_by":"BGBl. I Nr. 25/2011"} -->
+<!-- {"label":"Anl. 1","id":"NOR40210438","since":"2019-01-01","amended_by":"BGBl. I Nr. 94/2018"} -->
 
 **Anlage A**
 **Zulassungskriterien für besonders Hochqualifizierte gemäß § 12**
 | Kriterien | Punkte |
 | Besondere Qualifikationen bzw. Fähigkeiten | maximal anrechenbare Punkte: 40 |
 | Abschluss eines Studiums an einer tertiären Bildungseinrichtung mit vierjähriger Mindestdauer | 20 |
-| - im Fachgebiet Mathematik, Informatik, Naturwissenschaften oder Technik (MINT-Fächer). | 30 |
-| - mit Habilitation oder gleichwertiger Qualifikation (z. B. PhD) | 40 |
+| – im Fachgebiet Mathematik, Informatik, Naturwissenschaften oder Technik (MINT-Fächer). | 30 |
+| – mit Habilitation oder gleichwertiger Qualifikation (z. B. PhD) | 40 |
 | Letztjähriges Bruttojahresgehalt in einer Führungsposition eines börsennotierten Unternehmens oder eines Unternehmens, für dessen Aktivitäten bzw. Geschäftsfeld eine positive Stellungnahme der zuständigen Außenhandelsstelle vorliegt: |
 | 50 000 bis 60 000 Euro 60 000 bis 70 000 Euro über 70 000 Euro | 20 25 30 |
 | Forschungs- oder Innovationstätigkeit (Patentanmeldungen, Publikationen) | 20 |
@@ -818,7 +821,7 @@ ________________________________
 | Berufserfahrung (ausbildungsadäquat oder in Führungsposition) | maximal anrechenbare Punkte: 20 |
 | Berufserfahrung (pro Jahr) sechsmonatige Berufserfahrung in Österreich | 2 10 |
 | Sprachkenntnisse | maximal anrechenbare Punkte: 10 |
-| Deutsch- oder Englischkenntnisse zur elementaren Sprachverwendung auf einfachstem Niveau oder zur vertieften elementaren Sprachverwendung | 5 10 |
+| Deutsch- oder Englischkenntnisse zur elementaren Sprachverwendung auf einfachstem Niveau (A 1) oder zur vertieften elementaren Sprachverwendung (A 2) | 5 10 |
 | Alter | maximal anrechenbare Punkte: 20 |
 | bis 35 Jahre bis 40 Jahre bis 45 Jahre | 20 15 10 |
 | Studium in Österreich | maximal anrechenbare Punkte: 10 |
@@ -828,7 +831,7 @@ ________________________________
 | erforderliche Mindestpunkteanzahl | 70 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40193169","since":"2017-10-01","amended_by":"BGBl. I Nr. 66/2017"} -->
+<!-- {"label":"Anl. 2","id":"NOR40210439","since":"2019-01-01","amended_by":"BGBl. I Nr. 94/2018"} -->
 
 **Anlage B**
 **Zulassungskriterien für Fachkräfte in Mangelberufen gemäß § 12a**
@@ -840,16 +843,16 @@ ________________________________
 | ausbildungsadäquate Berufserfahrung | maximal anrechenbare Punkte: 20 |
 | Berufserfahrung (pro Jahr) Berufserfahrung in Österreich (pro Jahr) | 2 4 |
 | Sprachkenntnisse Deutsch | maximal anrechenbare Punkte: 15 |
-| Deutschkenntnisse zur elementaren Sprachverwendung auf einfachstem Niveau Deutschkenntnisse zur vertieften elementaren Sprachverwendung Deutschkenntnisse zur selbständigen Sprachverwendung | 5 10 15 |
+| Deutschkenntnisse zur elementaren Sprachverwendung auf einfachstem Niveau (A 1) Deutschkenntnisse zur vertieften elementaren Sprachverwendung (A 2) Deutschkenntnisse zur selbständigen Sprachverwendung (B 1) | 5 10 15 |
 | Sprachkenntnisse Englisch | maximal anrechenbare Punkte: 10 |
-| Englischkenntnisse zur vertieften elementaren Sprachverwendung Englischkenntnisse zur selbständigen Sprachverwendung | 5 10 |
+| Englischkenntnisse zur vertieften elementaren Sprachverwendung (A 2) Englischkenntnisse zur selbständigen Sprachverwendung (B 1) | 5 10 |
 | Alter | maximal anrechenbare Punkte: 15 |
 | bis 30 Jahre bis 40 Jahre | 15 10 |
 | Summe der maximal anrechenbaren Punkte | 90 |
 | erforderliche Mindestpunkteanzahl | 55 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40128369","since":"2011-07-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40210443","since":"2019-01-01","amended_by":"BGBl. I Nr. 94/2018"} -->
 
 **Anlage C**
 **Zulassungskriterien für sonstige Schlüsselkräfte gemäß § 12b Z 1**
@@ -858,17 +861,19 @@ ________________________________
 | abgeschlossene Berufsausbildung oder spezielle Kenntnisse oder Fertigkeiten in beabsichtigter Beschäftigung | 20 |
 | allgemeine Universitätsreife im Sinne des § 64 Abs. 1 des Universitätsgesetzes 2002, BGBl. I Nr. 120 | 25 |
 | Abschluss eines Studiums an einer tertiären Bildungseinrichtung mit dreijähriger Mindestdauer | 30 |
-| ausbildungsadäquate Berufserfahrung | maximal anrechenbare Punkte: 10 |
+| ausbildungsadäquate Berufserfahrung | maximal anrechenbare Punkte: 20 |
 | Berufserfahrung (pro Jahr) Berufserfahrung in Österreich (pro Jahr) | 2 4 |
-| Sprachkenntnisse | maximal anrechenbare Punkte: 15 |
-| Deutschkenntnisse zur elementaren Sprachverwendung auf einfachstem Niveau oder Englischkenntnisse zur selbständigen Sprachverwendung Deutschkenntnisse zur vertieften elementaren Sprachverwendung oder Englischkenntnisse zur vertieften selbständigen Sprachverwendung | 10 15 |
-| Alter | maximal anrechenbare Punkte: 20 |
-| bis 30 Jahre bis 40 Jahre | 20 15 |
-| Summe der maximal anrechenbaren Punkte Zusatzpunkte für Profisportler/innen und Profisporttrainer/innen | 75 20 |
-| erforderliche Mindestpunkteanzahl | 50 |
+| Sprachkenntnisse Deutsch | maximal anrechenbare Punkte: 15 |
+| Deutschkenntnisse zur elementaren Sprachverwendung auf einfachstem Niveau (A 1) Deutschkenntnisse zur vertieften elementaren Sprachverwendung (A 2) Deutschkenntnisse zur selbständigen Sprachverwendung (B 1) | 5 10 15 |
+| Sprachkenntnisse Englisch | maximal anrechenbare Punkte: 10 |
+| Englischkenntnisse zur vertieften elementaren Sprachverwendung (A 2) Englischkenntnisse zur selbständigen Sprachverwendung (B 1) | 5 10 |
+| Alter | maximal anrechenbare Punkte: 15 |
+| bis 30 Jahre bis 40 Jahre | 15 10 |
+| Summe der maximal anrechenbaren Punkte Zusatzpunkte für Profisportler/innen und Profisporttrainer/innen | 90 20 |
+| erforderliche Mindestpunkteanzahl | 55 |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40193172","since":"2017-10-01","amended_by":"BGBl. I Nr. 66/2017"} -->
+<!-- {"label":"Anl. 4","id":"NOR40210441","since":"2019-01-01","amended_by":"BGBl. I Nr. 94/2018"} -->
 
 **Anlage D**
 **Zulassungskriterien für Start-up-GründerInnen gemäß § 24 Abs. 2**
@@ -880,10 +885,10 @@ ________________________________
 | Berufserfahrung | maximal anrechenbare Punkte: 10 |
 | Berufserfahrung (pro Jahr) | 2 |
 | Sprachkenntnisse | maximal anrechenbare Punkte: 15 |
-| Deutschkenntnisse zur vertieften elementaren Sprachverwendung | 5 |
-| Deutschkenntnisse zur selbständigen oder zur vertieften selbständigen Sprachverwendung | 10 |
-| Englischkenntnisse zur vertieften selbständigen Sprachverwendung | 10 |
-| Deutschkenntnisse zur kompetenten Sprachverwendung | 15 |
+| Deutschkenntnisse zur vertieften elementaren Sprachverwendung (A 2) | 5 |
+| Deutschkenntnisse zur selbständigen oder zur vertieften selbständigen Sprachverwendung (B 1 oder B 2) | 10 |
+| Englischkenntnisse zur vertieften selbständigen Sprachverwendung (B 2) | 10 |
+| Deutschkenntnisse zur kompetenten Sprachverwendung (C 1) | 15 |
 | Zusatzpunkte | maximal anrechenbare Punkte: 30 |
 | Zusätzliches nachgewiesenes Kapital in der Höhe von mindestens € 50.000 | 10 |
 | Aufnahme in einem Gründerzentrum oder Förderung durch eine Start-up-Förderstelle in Österreich | 10 |
