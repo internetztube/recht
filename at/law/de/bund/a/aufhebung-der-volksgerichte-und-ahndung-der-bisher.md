@@ -19,14 +19,6 @@ language_status: "official"
 **Zuständigkeit und Verfahrenin den bisher den Volksgerichten zur Aburteilung zugewiesenen Strafsachen.**
 § 1. (Verfassungsbestimmung.) Die Volksgerichte stellen ihre Tätigkeit mit dem Tage des Inkraftretens dieses Bundesgesetzes ein.
 
-## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12025459","since":"1955-12-31"} -->
-
-§ 2. (1) Vom gleichen Tage an sind zur Aburteilung der im Verbotsgesetz 1947 und im Kriegsverbrechergesetz 1947, beide in der Fassung des vorliegenden Bundesgesetzes, unter Strafe gestellten Verbrechen sowie zur Entscheidung über den Verfall (die Einziehung) des Vermögens im selbständigen Verfahren (§ 24 Volksgerichtsverfahrens- und Vermögensverfallsgesetz 1947) an Stelle der Volksgerichte die ordentlichen Gerichte zuständig.
-(2) Die Hauptverhandlung über Anklagen wegen der im Abs. 1 bezeichneten Verbrechen, ausgenommen die Verbrechen des Registrierungsbetruges nach §§ 8 und 20 Abs. 5 Verbotsgesetz 1947 sowie der mißbräuchlichen Bereicherung nach § 6 Kriegsverbrechergesetz 1947, gehört vor das Geschwornengericht. Vor dieses Gericht gehört auch die Hauptverhandlung über Anträge des Anklägers auf Vermögensverfall (Einziehung) im selbständigen Verfahren (§ 24 Volksgerichtsverfahrens- und Vermögensverfallsgesetz 1947), sofern zur Aburteilung desjenigen, dessen Tat mit dem Verfall des Vermögens bedroht ist, das Geschwornengericht zuständig wäre.
-(3) Auf das Strafverfahren wegen der im Abs. 1 angeführten Verbrechen sind die Bestimmungen der Strafprozeßordnung und, soweit es sich um die Beschlagnahme und um den Verfall (die Einziehung) von Vermögen handelt, die Bestimmungen des Volksgerichtsverfahrens- und Vermögensverfallsgesetzes 1947 in der Fassung des vorliegenden Bundesgesetzes anzuwenden.
-(4) Wegen der in den §§ 8 und 20 Abs. 5 des Verbotsgesetzes 1947 und im § 6 des Kriegsverbrechergesetzes 1947 bezeichneten Verbrechen ist das vereinfachte Verfahren bei sonstiger Nichtigkeit des Urteils (§ 281 Z. 3 StPO.) unzulässig.
-
 ## Art. 2 § 6
 <!-- {"label":"Art. 2 § 6","id":"NOR12025463","since":"1955-12-31"} -->
 
@@ -37,25 +29,9 @@ Aufgehoben werden:
 - c) Der § 56 der Verordnung vom 10. März 1947, BGBl. Nr. 64, zur Durchführung des Verbotsgesetzes 1947.
 
 ## Art. 3 § 7
-<!-- {"label":"Art. 3 § 7","id":"NOR12025464","since":"1955-12-31"} -->
+<!-- {"label":"Art. 3 § 7","id":"NOR40213365","since":"2019-01-01","amended_by":"BGBl. I Nr. 61/2018"} -->
 
 **Artikel III.**
 **Übergangsbestimmungen.**
-§ 7. (1) Wenn in gesetzlichen Vorschriften, die durch das vorliegende Bundesgesetz nicht aufgehoben oder ausdrücklich abgeändert werden, Bestimmungen enthalten sind, die sich auf die Volksgerichte beziehen, sind sie auf die an die Stelle der Volksgerichte tretenden ordentlichen Gerichte zu beziehen.
+§ 7. (Anm.: Abs. 1 aufgehoben durch 2. BRBG, BGBl. I Nr. 61/2018)
 (2) (Verfassungsbestimmung.) Das gleiche gilt für verfassungsgesetzliche Vorschriften, in denen Bestimmungen enthalten sind, die sich auf die Volksgerichte beziehen.
-
-## Art. 3 § 8
-<!-- {"label":"Art. 3 § 8","id":"NOR12025465","since":"1955-12-31"} -->
-
-§ 8. (1) Ist am Tage des Inkrafttretens dieses Bundesgesetzes ein Verfahren wegen der im § 2 Abs. 1 bezeichneten Verbrechen oder ein selbständiges Verfahren (§ 24 Volksgerichtsverfahrens- und Vermögensverfallsgesetz 1947) schon eingeleitet, aber noch nicht beendet, und wäre nach dem neuen Recht der Gerichtshof erster Instanz, der bisher als Volksgericht einschritt, örtlich unzuständig (§§ 51, 52, 54 StPO.), so steht das weitere Verfahren wenn eine Anklageschrift bereits eingebracht ist, ohne Rücksicht auf die Bestimmung des § 219 StPO. dem örtlich zuständigen Gerichtshof erster Instanz (Geschwornengericht) zu.
-(2) Ist das Verfahren vor dem Volksgericht durch Urteil oder Einstellung beendet, so steht das weitere Verfahren dem Gerichtshof erster Instanz zu, der als Volksgericht bisher eingeschritten ist.
-(3) Überprüfungen nach dem Überprüfungsgesetz, BGBl. Nr. 4/1946, können bis zum 31. Dezember 1956 angeordnet werden.
-(4) Hebt der Oberste Gerichtshof nach dem Inkrafttreten dieses Bundesgesetzes ein Volksgerichtsurteil nach § 3 des Überprüfungsgesetzes auf, so verweist er die Sache an den örtlich zuständigen, oder wenn er dies für zweckdienlich erachtet, an einen anderen Gerichtshof erster Instanz (Geschwornengericht).
-(5) Ein Verfahren wegen der im § 2 angeführten Verbrechen oder ein selbständiges Verfahren (§ 24 Volksgerichtsverfahrens- und Vermögensverfallsgesetz 1947), das nach den Bestimmungen der §§ 292 und 352 bis 362 StPO. neu durchzuführen ist, steht dem nach den §§ 51, 52, 54 StPO. örtlich zuständigen Gerichtshof erster Instanz (Geschwornengericht) zu.
-
-## Art. 4 § 9
-<!-- {"label":"Art. 4 § 9","id":"NOR12025466","since":"1955-12-31"} -->
-
-**Artikel IV.**
-**Schlußbestimmung.**
-§ 9. Mit der Vollziehung dieses Bundesgesetzes sind die Bundesregierung und die Bundesministerien soweit betraut, als darin Gesetze aufgehoben oder geändert werden, deren Vollziehung ihnen obliegt; im übrigen ist mit der Vollziehung das Bundesministerium für Justiz betraut.
