@@ -235,7 +235,7 @@ der oder des nahen Angehörigen verlangen. Die Rückkehr darf frühestens zwei W
 (3) Der Anspruch des Dienstnehmers auf den verhältnismäßigen Anteil des Ernteertrages wird im Falle einer früheren Auflösung des Dienstverhältnisses zwei Wochen nach Einbringung der Ernte fällig. An Stelle des gebührenden Ernteertrages kann eine entsprechende Vergütung in Geld vereinbart werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40205858","since":"2018-01-08","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 18","id":"NOR40205864","since":"2019-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Anspruch auf Entgeltfortzahlung**
 § 18. (1) Ist der Dienstnehmer nach Antritt des Dienstes durch Krankheit (Unglücksfall) an der Dienstleistung verhindert, ohne dass er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er seinen Anspruch auf das Entgelt bis zur Dauer von sechs Wochen. Der Anspruch auf das Entgelt erhöht sich auf die Dauer von acht Wochen, wenn das Dienstverhältnis fünf Jahre, von zehn Wochen, wenn es 15 Jahre und von zwölf Wochen, wenn es 25 Jahre gedauert hat. Durch jeweils weitere vier Wochen behält der Dienstnehmer den Anspruch auf das halbe Entgelt.
@@ -268,10 +268,10 @@ der oder des nahen Angehörigen verlangen. Die Rückkehr darf frühestens zwei W
 (4) Kommt ein Dienstnehmer einer seiner Verpflichtungen nach Abs. 1 oder 3 nicht nach, so verliert er für die Dauer der Säumnis den Anspruch auf Entgelt. Das gleiche gilt, wenn sich der Dienstnehmer ohne Vorliegen eines wichtigen Grundes der für ihn vorgesehenen ärztlichen Untersuchung beim zuständigen Krankenversicherungsträger nicht unterzieht.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12099434","since":"1980-07-01"} -->
+<!-- {"label":"§ 21","id":"NOR40205859","since":"2019-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
 **Beendigung des Dienstverhältnisses**
-§ 21. Wird der Dienstnehmer während einer Dienstverhinderung gemäß § 18 gekündigt, ohne wichtigen Grund vorzeitig entlassen oder trifft den Dienstgeber ein Verschulden an dem vorzeitigen Austritt des Dienstnehmers, so bleibt der Anspruch auf Fortzahlung des Entgeltes für die nach § 18 Abs. 1 und 5 vorgesehene Dauer bestehen, wenngleich das Dienstverhältnis früher endet.
+§ 21. Wird der Dienstnehmer während einer Dienstverhinderung gemäß § 18 gekündigt, ohne wichtigen Grund vorzeitig entlassen oder trifft den Dienstgeber ein Verschulden an dem vorzeitigen Austritt des Dienstnehmers, so bleibt der Anspruch auf Fortzahlung des Entgeltes für die nach diesem Bundesgesetz vorgesehene Dauer bestehen, wenngleich das Dienstverhältnis früher endet. Der Anspruch auf Entgeltfortzahlung bleibt auch bestehen, wenn das Dienstverhältnis während einer Dienstverhinderung gemäß § 18 Abs. 1, 4 und 5 oder im Hinblick auf eine Dienstverhinderung gemäß § 18 Abs. 1, 4 und 5 einvernehmlich beendet wird.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12099435","since":"1980-07-01"} -->
