@@ -88,7 +88,7 @@ erreicht oder überstiegen wird.
 (4) Betreiber von Handelsplätzen und Rechtsträger, die von der Möglichkeit zur verzögerten Nachhandelstransparenz gemäß Abs. 1 bis 3 Gebrauch machen, haben die Marktteilnehmer und das anlagesuchende Publikum über die Regelungen für eine spätere Veröffentlichung auf geeignete Art, jedenfalls auf ihrer Internetseite zu informieren.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40199728","since":"2018-01-03"} -->
+<!-- {"label":"§ 5","id":"NOR40210126","since":"2019-01-01"} -->
 
 **Ausnahmen von der Nachhandelstransparenz im Hinblick auf Nichteigenkapitalinstrumente**
 § 5. (1) Betreiber eines Handelsplatzes gemäß § 1 Z 26 WAG 2018 können einzelne Nachhandelsinformationen über abgeschlossene Geschäfte im Hinblick auf Nichteigenkapitalinstrumente zeitlich verzögert in Bezug auf den gemäß Art. 10 der Verordnung (EU) Nr. 600/2014 festgelegten Zeitpunkt veröffentlichen, wenn die Voraussetzungen für
@@ -106,7 +106,7 @@ sowie gemäß Art. 8 der Delegierten Verordnung (EU) 2017/583 erfüllt sind und 
 (5) Die zeitlich verzögerte Veröffentlichung gemäß Abs. 1 hat nach Wahl des Handelsplatzbetreibers auf eine der beiden folgenden Arten zu erfolgen:
 - 1. Durch eine zeitlich verzögerte Veröffentlichung des Geschäfts gemäß Art. 8 der Delegierten Verordnung (EU) 2017/583 oder
 - 2. durch eine Veröffentlichung gemäß Art. 11 Abs. 3 Unterabs. 1 Buchstabe b bis d und Unterabs. 2 der Verordnung (EU) Nr. 600/2014 nach Maßgabe des Art. 11 der Delegierten Verordnung (EU) 2017/583.
-(6) Der Anwendungsbereich gemäß Abs. 1 erstreckt sich gemäß Art. 21 Abs. 4 Unterabs. 2 der Verordnung (EU) Nr. 600/2014 auch auf die Pflicht zur Nachhandelstransparenz gemäß Art. 21 Abs. 1 der Verordnung (EU) Nr. 600/2014 für Rechtsträger im Hinblick auf Geschäfte, die außerhalb eines Handelsplatzes abgeschlossen werden. § 4 Abs. 4 ist entsprechend anzuwenden.
+(6) Rechtsträger können im Hinblick auf ihre Pflicht zur Nachhandelstransparenz gemäß Art. 21 Abs. 1 der Verordnung (EU) Nr. 600/2014 vom Recht der zeitlich verzögerten Veröffentlichung gemäß Abs. 1 im Hinblick auf Geschäfte, die außerhalb eines Handelsplatzes abgeschlossen werden, Gebrauch machen, wenn eine der Voraussetzungen gemäß Abs. 1 Z 1 bis 4 vorliegt.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40199729","since":"2018-01-03"} -->
@@ -115,17 +115,17 @@ sowie gemäß Art. 8 der Delegierten Verordnung (EU) 2017/583 erfüllt sind und 
 § 6. Systematische Internalisierer sind nicht verpflichtet, ihren Kunden auf Anfrage Kursofferten für solche Nichteigenkapitalinstrumente anzubieten, die an einem Handelsplatz gehandelt werden und für die kein liquider Markt gemäß Art. 2 Abs. 1 Nr. 17 Buchstabe a der Verordnung (EU) Nr. 600/2014 besteht, wenn eine Pflicht zur Vorhandelstransparenz gemäß § 3 Abs. 1 Z 1 bis 6 für die jeweiligen Nichteigenkapitalinstrumente nicht besteht.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40199730","since":"2018-01-03"} -->
+<!-- {"label":"§ 7","id":"NOR40210127","since":"2019-01-01","amended_by":"BGBl. II Nr. 332/2018"} -->
 
 **3. Abschnitt**
 **Schlussbestimmungen**
 **Verweise**
 § 7. Soweit in dieser Verordnung auf Bundesgesetze oder Unionsrecht verwiesen wird, sind diese in der nachfolgend genannten Fassung anzuwenden:
-- 1. Wertpapieraufsichtsgesetz 2018 – WAG 2018, BGBl. I Nr. 107/2017, in seiner Stammfassung;
-- 2. Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABL. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung ABl. Nr. L 64 vom 10.03.2017 S. 116;
-- 3. Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 15.05.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1;
+- 1. Wertpapieraufsichtsgesetz 2018 – WAG 2018, BGBl. I Nr. 107/2017, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018;
+- 2. Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, zuletzt geändert durch die Richtlinie (EU) 2016/1034, ABL. Nr. L 175 vom 23.06.2016 S. 8, in der Fassung der Berichtigung ABl. Nr. L 278 vom 27.10.2017 S. 56;
+- 3. Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 15.05.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 30.06.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 278 vom 27.10.2017 S. 56;
 - 4. Delegierten Verordnung (EU) 2017/587 zur Ergänzung der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente durch technische Regulierungsstandards mit Transparenzanforderungen für Handelsplätze und Wertpapierfirmen in Bezug auf Aktien, Aktienzertifikate, börsengehandelte Fonds, Zertifikate und andere vergleichbare Finanzinstrumente und mit Ausführungspflichten in Bezug auf bestimmte Aktiengeschäfte an einem Handelsplatz oder über einen systematischen Internalisierer, ABl. Nr. L 87 vom 31.03.2017 S. 387, in der Fassung der Berichtigung ABl. Nr. L 228 vom 02.09.2017 S. 33;
-- 5. Delegierte Verordnung (EU) 2017/583 zur Ergänzung der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente durch technische Regulierungsstandards zu den Transparenzanforderungen für Handelsplätze und Wertpapierfirmen in Bezug auf Anleihen, strukturierte Finanzprodukte, Emissionszertifikate und Derivate, ABl. Nr. L 87 vom 31.03.2017 S. 229.
+- 5. Delegierte Verordnung (EU) 2017/583 zur Ergänzung der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente durch technische Regulierungsstandards zu den Transparenzanforderungen für Handelsplätze und Wertpapierfirmen in Bezug auf Anleihen, strukturierte Finanzprodukte, Emissionszertifikate und Derivate, ABl. Nr. L 87 vom 31.03.2017 S. 229, in der Fassung der Berichtigung ABl. Nr. L 276 vom 26.10.2017 S. 78.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40210128","since":"2018-12-18","amended_by":"BGBl. II Nr. 332/2018"} -->
