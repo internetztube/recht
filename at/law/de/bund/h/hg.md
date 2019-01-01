@@ -190,7 +190,7 @@ wahrzunehmen.
 **Hochschulrat**
 § 12. (1) Der Hochschulrat besteht aus fünf Mitgliedern, die in verantwortungsvollen Positionen in der Gesellschaft, insbesondere der Pädagogik, der (Berufs-)bildung und der Wissenschaft tätig sind oder waren und auf Grund ihrer hervorragenden Kenntnisse und Erfahrungen einen Beitrag zur Erreichung der Ziele und Aufgaben der Pädagogischen Hochschule leisten können. Mitglieder des Hochschulrates sind
 - 1. drei von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zu bestellende Mitglieder,
-- 2. der Amtsführende Präsident bzw. die Amtsführende Präsidentin des Landesschulrates, in dessen bzw. in deren örtlichen Wirkungsbereich die Pädagogische Hochschule ihren Sitz hat,
+- 2. der Bildungsdirektor oder die Bildungsdirektorin der Bildungsdirektion, in dessen örtlichen Wirkungsbereich die Pädagogische Hochschule ihren Sitz hat,
 - 3. ein von der Landesregierung zu bestellendes Mitglied.
 (2) Abweichend von Abs. 1 Z 1 bis 3 sind Mitglieder des Hochschulrates der Hochschule für Agrar- und Umweltpädagogik Wien:
 - 1. drei von der Bundesministerin oder vom Bundesminister für Nachhaltigkeit und Tourismus zu bestellende Mitglieder, von denen jedenfalls eines dem land- und forstwirtschaftlichen Schulwesen anzugehören hat,
