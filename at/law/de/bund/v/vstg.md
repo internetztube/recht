@@ -41,10 +41,11 @@ language_status: "official"
 (2) War der Täter zur Zeit der Tat zwar 14, aber noch nicht 18 Jahre alt (Jugendlicher), so wird sie ihm nicht zugerechnet, wenn er aus besonderen Gründen noch nicht reif genug war, das Unerlaubte der Tat einzusehen oder dieser Einsicht gemäß zu handeln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12063087","since":"1991-02-01"} -->
+<!-- {"label":"§ 5","id":"NOR40205627","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Schuld**
 § 5. (1) Wenn eine Verwaltungsvorschrift über das Verschulden nicht anderes bestimmt, genügt zur Strafbarkeit fahrlässiges Verhalten. Fahrlässigkeit ist bei Zuwiderhandeln gegen ein Verbot oder bei Nichtbefolgung eines Gebotes dann ohne weiteres anzunehmen, wenn zum Tatbestand einer Verwaltungsübertretung der Eintritt eines Schadens oder einer Gefahr nicht gehört und der Täter nicht glaubhaft macht, daß ihn an der Verletzung der Verwaltungsvorschrift kein Verschulden trifft.
+(1a) Abs. 1 zweiter Satz gilt nicht, wenn die Verwaltungsübertretung mit einer Geldstrafe von über 50 000 Euro bedroht ist.
 (2) Unkenntnis der Verwaltungsvorschrift, der der Täter zuwidergehandelt hat, entschuldigt nur dann, wenn sie erwiesenermaßen unverschuldet ist und der Täter das Unerlaubte seines Verhaltens ohne Kenntnis der Verwaltungsvorschrift nicht einsehen konnte.
 
 ## § 6
@@ -103,9 +104,9 @@ language_status: "official"
 § 13. Abgesehen von Organstrafverfügungen ist mindestens eine Geldstrafe von 7 Euro zu verhängen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12063096","since":"1991-02-01"} -->
+<!-- {"label":"§ 14","id":"NOR40205628","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
-§ 14. (1) Geldstrafen dürfen nur insoweit zwangsweise eingebracht werden, als dadurch weder der notwendige Unterhalt des Bestraften und derjenigen, zu deren Unterhalt ihn das Gesetz verpflichtet, noch die Erfüllung der Pflicht, den Schaden gutzumachen, gefährdet wird.
+§ 14. (1) Geldstrafen dürfen nur insoweit eingetrieben werden, als dadurch weder der notwendige Unterhalt des Bestraften und derjenigen, zu deren Unterhalt ihn das Gesetz verpflichtet, noch die Erfüllung der Pflicht, den Schaden gutzumachen, gefährdet wird.
 (2) Mit dem Tod des Bestraften erlischt die Vollstreckbarkeit der Geldstrafe.
 
 ## § 15
@@ -183,27 +184,24 @@ erlitten hat.
 (3) Die Gerichte und Verwaltungsbehörden sind nicht verpflichtet, der Behörde die Begehung einer Verwaltungsübertretung anzuzeigen, wenn die Bedeutung des strafrechtlich geschützten Rechtsgutes und die Intensität seiner Beeinträchtigung durch die Tat gering sind.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40147712","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 26","id":"NOR40205630","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Zuständigkeit**
 § 26. (1) Enthalten die Verwaltungsvorschriften über die sachliche Zuständigkeit keine Bestimmungen, so sind in Verwaltungsstrafsachen die Bezirksverwaltungsbehörden zuständig.
 (2) In Verwaltungsstrafsachen in den Angelegenheiten des sachlichen Wirkungsbereiches der Landespolizeidirektionen ist jedoch im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, die Landespolizeidirektion zuständig.
+(3) Ob und inwieweit die Organe des öffentlichen Sicherheitsdienstes durch Ausübung der in diesem Bundesgesetz geregelten Befugnisse am Strafverfahren mitzuwirken haben, bestimmen die Verwaltungsvorschriften.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40147713","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 27","id":"NOR40205631","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 § 27. (1) Örtlich zuständig ist die Behörde, in deren Sprengel die Verwaltungsübertretung begangen worden ist, auch wenn der zum Tatbestand gehörende Erfolg in einem anderen Sprengel eingetreten ist.
 (2) Ist danach die Zuständigkeit mehrerer Behörden begründet oder ist es ungewiß, in welchem Sprengel die Übertretung begangen worden ist, so ist die Behörde zuständig, die zuerst eine Verfolgungshandlung (§ 32 Abs. 2) vorgenommen hat.
 (2a) Ist die Verwaltungsübertretung nicht im Inland begangen worden, so richtet sich die Zuständigkeit
-- 1. in Verwaltungsstrafsachen, die sich auf den Betrieb eines Unternehmens oder einer sonstigen dauernden Tätigkeit beziehen: zunächst nach dem Ort, an dem das Unternehmen betrieben oder die Tätigkeit ausgeübt wird, dann nach dem Hauptwohnsitz des Beschuldigten, dann nach seinem Aufenthalt;
+- 1. in Verwaltungsstrafsachen, die sich auf den Betrieb eines Unternehmens oder die Ausübung einer sonstigen dauernden Tätigkeit beziehen: zunächst nach dem Ort, an dem das Unternehmen betrieben oder die Tätigkeit ausgeübt wird, dann nach dem Hauptwohnsitz des Beschuldigten, dann nach seinem Aufenthalt;
 - 2. in sonstigen Verwaltungsstrafsachen: zunächst nach dem Hauptwohnsitz des Beschuldigten, dann nach seinem Aufenthalt.
 Wenn keiner dieser Zuständigkeitsgründe in Betracht kommen kann, ist die Behörde zuständig, die zuerst von der Verwaltungsübertretung Kenntnis erlangt (§ 28).
-(3) Die Organe des öffentlichen Sicherheitsdienstes dürfen bei Gefahr im Verzug zur Vornahme unaufschiebbarer Amtshandlungen die Grenzen des Sprengels ihrer Behörde überschreiten, wenn die örtlich zuständige Behörde die notwendigen Maßnahmen nicht rechtzeitig treffen kann und die Amtshandlungen
-- 1. zur Abwehr einer unmittelbar drohenden Gefahr für die Sicherheit von Menschen oder des Eigentums oder
-- 2. zur Aufklärung oder Verhinderung von strafbaren Handlungen, die von Amts wegen zu verfolgen sind, oder
-- 3. zur Festnahme oder Verfolgung einer Person, die aus amtlichem Gewahrsam entwichen ist,
-erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich zuständigen Behörde, in deren Sprengel sie vorgenommen worden sind. Das Organ des öffentlichen Sicherheitsdienstes hat diese Behörde von solchen Amtshandlungen unverzüglich zu benachrichtigen und festgenommene Personen sowie sichergestellte Sachen unverzüglich den zuständigen Organen zu übergeben.
-(4) Organe des öffentlichen Sicherheitsdienstes gelten, wenn sie jemanden vorführen und dabei die Grenzen des Sprengels ihrer Behörde überschreiten, bei dieser Amtshandlung als Organe der sachlich und örtlich zuständigen Behörde.
+(3) Amtshandlungen der Organe des öffentlichen Sicherheitsdienstes gelten, unabhängig davon, wo sie vorgenommen werden, als Amtshandlungen der örtlich zuständigen Behörde.
+(Anm.: Abs. 4 aufgehoben durch Art. 3 Z 7, BGBl. I Nr. 57/2018)
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12063111","since":"1991-02-01"} -->
@@ -222,16 +220,16 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 § 29a. Wenn hiedurch das Verfahren wesentlich vereinfacht oder beschleunigt wird, kann die zuständige Behörde das Strafverfahren oder den Strafvollzug an die sachlich zuständige Behörde übertragen, in deren Sprengel der Beschuldigte seinen Hauptwohnsitz oder Aufenthalt hat. Das Strafverfahren darf nur an eine Behörde im selben Bundesland, der Strafvollzug nur an eine Bezirksverwaltungsbehörde oder Landespolizeidirektion, insoweit diese zugleich Sicherheitsbehörde erster Instanz ist, übertragen werden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40147715","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 30","id":"NOR40205632","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Zusammentreffen verschiedener strafbarer Handlungen**
 § 30. (1) Liegen einem Beschuldigten von verschiedenen Behörden zu ahndende Verwaltungsübertretungen oder eine Verwaltungsübertretung und eine andere von einer Verwaltungsbehörde oder einem Gericht zu ahndende strafbare Handlung zur Last, so sind die strafbaren Handlungen unabhängig voneinander zu verfolgen, und zwar in der Regel auch dann, wenn die strafbaren Handlungen durch ein und dieselbe Tat begangen worden sind.
 (2) Ist aber eine Tat von den Behörden nur zu ahnden, wenn sie nicht den Tatbestand einer in die Zuständigkeit anderer Verwaltungsbehörden oder der Gerichte fallenden strafbaren Handlung bildet, und ist es zweifelhaft, ob diese Voraussetzung erfüllt ist, so hat die Behörde das Strafverfahren auszusetzen, bis über diese Frage von der sonst in Betracht kommenden Verwaltungsbehörde oder vom Gericht rechtskräftig entschieden ist.
-(3) Hat die Behörde vor dieser Entscheidung ein Straferkenntnis erlassen, so darf es vorläufig nicht vollzogen werden. Ergibt sich später, daß das Verwaltungsstrafverfahren nicht hätte durchgeführt werden sollen, so hat die Behörde das Straferkenntnis außer Kraft zu setzen und das Verfahren einzustellen.
+(3) Hat die Behörde vor dieser Entscheidung ein Straferkenntnis erlassen, so darf es vorläufig nicht vollstreckt werden. Ergibt sich später, daß das Verwaltungsstrafverfahren nicht hätte durchgeführt werden sollen, so hat die Behörde das Straferkenntnis außer Kraft zu setzen und das Verfahren einzustellen.
 (4) Die Gerichte und die sonst in Betracht kommenden Verwaltungsbehörden haben eine entgegen Abs. 3 vollstreckte Verwaltungsstrafe auf die von ihnen wegen derselben Tat verhängte Strafe anzurechnen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40147716","since":"2013-07-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 31","id":"NOR40205633","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Verjährung**
 § 31. (1) Die Verfolgung einer Person ist unzulässig, wenn gegen sie binnen einer Frist von einem Jahr keine Verfolgungshandlung (§ 32 Abs. 2) vorgenommen worden ist. Diese Frist ist von dem Zeitpunkt zu berechnen, an dem die strafbare Tätigkeit abgeschlossen worden ist oder das strafbare Verhalten aufgehört hat; ist der zum Tatbestand gehörende Erfolg erst später eingetreten, so läuft die Frist erst von diesem Zeitpunkt.
@@ -243,14 +241,14 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (3) Eine Strafe darf nicht mehr vollstreckt werden, wenn seit ihrer rechtskräftigen Verhängung drei Jahre vergangen sind. In die Verjährungsfrist werden nicht eingerechnet:
 - 1. die Zeit eines Verfahrens vor dem Verwaltungsgerichtshof, vor dem Verfassungsgerichtshof oder vor dem Gerichtshof der Europäischen Union;
 - 2. Zeiten, in denen die Strafvollstreckung unzulässig, ausgesetzt, aufgeschoben oder unterbrochen war;
-- 3. Zeiten, in denen sich der Beschuldigte im Ausland aufgehalten hat.
+- 3. Zeiten, in denen sich der Bestrafte im Ausland aufgehalten hat.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40147717","since":"2013-07-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 32","id":"NOR40205634","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Beschuldigter**
 § 32. (1) Beschuldigter ist die im Verdacht einer Verwaltungsübertretung stehende Person von dem Zeitpunkt der ersten von der Behörde gegen sie gerichteten Verfolgungshandlung bis zum Abschluß der Strafsache. Der Beschuldigte ist Partei im Sinne des AVG.
-(2) Verfolgungshandlung ist jede von einer Behörde gegen eine bestimmte Person als Beschuldigten gerichtete Amtshandlung (Ladung, Vorführungsbefehl, Vernehmung, Ersuchen um Vernehmung, Strafverfügung u. dgl.), und zwar auch dann, wenn die Behörde zu dieser Amtshandlung nicht zuständig war, die Amtshandlung ihr Ziel nicht erreicht oder der Beschuldigte davon keine Kenntnis erlangt hat.
+(2) Verfolgungshandlung ist jede von einer Behörde gegen eine bestimmte Person als Beschuldigten gerichtete Amtshandlung (Ladung, Vorführungsbefehl, Vernehmung, Ersuchen um Vernehmung, Beratung, Strafverfügung u. dgl.), und zwar auch dann, wenn die Behörde zu dieser Amtshandlung nicht zuständig war, die Amtshandlung ihr Ziel nicht erreicht oder der Beschuldigte davon keine Kenntnis erlangt hat.
 (3) Eine Verfolgungshandlung, die gegen einen zur Vertretung nach außen Berufenen (§ 9 Abs. 1) gerichtet ist, gilt auch als Verfolgungshandlung gegen die anderen zur Vertretung nach außen Berufenen und die verantwortlichen Beauftragten. Eine Verfolgungshandlung, die gegen den Unternehmer (§ 9 Abs. 3) gerichtet ist, gilt auch als Verfolgungshandlung gegen die verantwortlichen Beauftragten.
 
 ## § 32a
@@ -266,6 +264,20 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 § 33. (1) Jeder Beschuldigte ist bei Beginn seiner ersten Vernehmung über den Vornamen und den Familiennamen, Tag und Ort der Geburt, die Staatsangehörigkeit, den Personenstand, die Beschäftigung und den Wohnort sowie über die Einkommens- und Vermögensverhältnisse und allfällige Sorgepflichten zu befragen. Sind die Angaben darüber schon in den Akten enthalten, so sind sie dem Beschuldigten zur Anerkennung oder Richtigstellung vorzuhalten.
 (2) Der Beschuldigte ist, erforderlichenfalls unter Beiziehung eines Dolmetschers, in einer für ihn verständlichen Sprache über die gegen ihn erhobenen Anschuldigungen, über das Recht, sich zur Sache zu äußern oder nicht auszusagen, und über das Recht auf Beiziehung eines Verteidigers zu belehren. Der Umstand der Belehrung sowie der Verzicht auf Beiziehung eines Verteidigers sind schriftlich festzuhalten.
 (3) Der Beschuldigte darf zur Beantwortung der an ihn gestellten Fragen nicht gezwungen werden. Er darf nicht durch Zwangsmittel, Drohungen, Versprechungen oder Vorspiegelungen zu Äußerungen genötigt oder bewogen werden. Die Stellung von Fragen, in welchen eine nicht zugestandene Tatsache als bereits zugestanden angenommen wird, ist nicht zulässig. Fragen, wodurch Umstände vorgehalten werden, die erst durch die Antwort festgestellt werden sollen, dürfen erst dann gestellt werden, wenn der Befragte nicht in anderer Weise zu einer Erklärung über dieselben geführt werden konnte; die Fragen sind in solchen Fällen wörtlich in die Niederschrift aufzunehmen. Der Beschuldigte darf nicht durch Zwangsstrafen zur Herausgabe von Tatgegenständen und Beweismitteln verhalten werden.
+
+## § 33a
+<!-- {"label":"§ 33a","id":"NOR40205663","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
+
+**Beratung**
+§ 33a. (1) Stellt die Behörde eine Übertretung fest und sind die Bedeutung des strafrechtlich geschützten Rechtsgutes und die Intensität seiner Beeinträchtigung durch die Tat und das Verschulden des Beschuldigten gering, so hat ihn die Behörde, soweit die Verwaltungsvorschriften nicht anderes bestimmen, mit dem Ziel einer möglichst wirksamen Beendigung des strafbaren Verhaltens oder der strafbaren Tätigkeiten zu beraten und ihn schriftlich unter Angabe der festgestellten Sachverhalte aufzufordern, innerhalb einer angemessenen Frist den den Verwaltungsvorschriften und behördlichen Verfügungen entsprechenden Zustand herzustellen.
+(2) Wird der schriftlichen Aufforderung innerhalb der von der Behörde festgelegten oder erstreckten Frist entsprochen, dann ist die weitere Verfolgung einer Person wegen jener Übertretungen, betreffend welche der den Rechtsvorschriften und behördlichen Verfügungen entsprechende Zustand hergestellt worden ist, unzulässig.
+(3) Die Intensität der Beeinträchtigung des strafrechtlich geschützten Rechtsgutes ist jedenfalls nicht gering, wenn die Übertretung nachteilige Auswirkungen auf Personen oder Sachgüter bewirkt hat oder das Auftreten solcher Auswirkungen bei auch nur kurzem Andauern des strafbaren Verhaltens oder der strafbaren Tätigkeiten zu erwarten ist.
+(4) Die Intensität der Beeinträchtigung des strafrechtlich geschützten Rechtsgutes gilt als gering, wenn geringfügige Abweichungen von technischen Maßen festgestellt wurden und keine der im Abs. 3 genannten Umstände vorliegen.
+(5) Abs. 1 und 2 sind jedenfalls nicht anzuwenden auf
+- 1. Übertretungen von Verwaltungsvorschriften, die zur Strafbarkeit vorsätzliches Verhalten erfordern;
+- 2. Übertretungen, die innerhalb der letzten drei Jahre vor Feststellung der Übertretung bereits Gegenstand einer Beratung und schriftlichen Aufforderung durch die Behörde waren oder zu denen einschlägige noch nicht getilgte Verwaltungsstrafen bei der Behörde aufscheinen;
+- 3. Übertretungen, die Anlass zu in den Verwaltungsvorschriften vorgesehenen einstweiligen Zwangs- und Sicherungsmaßnahmen geben;
+- 4. Übertretungen, für welche die Verwaltungsvorschriften die Maßnahme der Entziehung von Berechtigungen vorsehen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40205636","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
@@ -284,8 +296,16 @@ Bei einer wesentlichen Änderung der für diese Beurteilung maßgeblichen Umstä
 (2) Eine Information der Medien ist nur zulässig, wenn durch ihren Zeitpunkt und Inhalt die Persönlichkeitsrechte der betroffenen Personen, der Grundsatz der Unschuldsvermutung sowie der Anspruch auf ein faires Verfahren nicht verletzt werden.
 (3) Auskünfte sind nicht zu erteilen, soweit schutzwürdige Geheimhaltungsinteressen entgegenstehen oder wenn durch die Auskunft der Zweck des Ermittlungsverfahrens gefährdet wäre.
 
+## § 34b
+<!-- {"label":"§ 34b","id":"NOR40205665","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
+
+**2. Abschnitt**
+**Sicherung der Strafverfolgung und der Strafvollstreckung**
+**Identitätsfeststellung**
+§ 34b. Die Organe des öffentlichen Sicherheitsdienstes sind zur Feststellung der Identität einer Person ermächtigt, wenn diese auf frischer Tat betreten oder unmittelbar danach entweder glaubwürdig der Tatbegehung beschuldigt oder mit Gegenständen betreten wird, die auf ihre Beteiligung an der Tat hinweisen. § 35 Abs. 2 und 3 des Sicherheitspolizeigesetzes – SPG, BGBl. Nr. 566/1991, ist sinngemäß anzuwenden.
+
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12063119","since":"1991-02-01"} -->
+<!-- {"label":"§ 35","id":"NOR40206148","since":"2019-01-01"} -->
 
 **2. Abschnitt: Sicherung des Strafverfahrens und des Strafvollzuges**
 **Festnahme**
@@ -295,7 +315,7 @@ Bei einer wesentlichen Änderung der für diese Beurteilung maßgeblichen Umstä
 - 3. der Betretene trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40205637","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
+<!-- {"label":"§ 36","id":"NOR40205666","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 § 36. (1) Jeder Festgenommene ist unverzüglich der nächsten sachlich zuständigen Behörde zu übergeben oder aber, wenn der Grund der Festnahme schon vorher wegfällt, freizulassen. Die Behörde hat den Angehaltenen unverzüglich zu vernehmen. Hat er von seinem Recht auf Beiziehung eines Verteidigers Gebrauch gemacht, so ist die Vernehmung bis zum Eintreffen des Verteidigers aufzuschieben, es sei denn, dass damit eine erhebliche Gefährdung der Ermittlungen oder eine Beeinträchtigung von Beweismitteln verbunden wäre; eine solche Beschränkung des Rechts auf Beiziehung eines Verteidigers ist schriftlich festzuhalten. Die Anhaltung darf keinesfalls länger als 24 Stunden dauern.
 (2) Bei der Festnahme und Anhaltung ist unter Achtung der Menschenwürde und mit möglichster Schonung der Person vorzugehen. Für die Anhaltung gilt § 53c Abs. 1 und 2 sinngemäß; das Erfordernis genügenden Tageslichtes kann jedoch entfallen, sofern ausreichende künstliche Beleuchtung vorhanden ist.
@@ -324,17 +344,17 @@ Bei einer wesentlichen Änderung der für diese Beurteilung maßgeblichen Umstä
 (6) Für die Verwertung verfallener Sachen gilt § 18, wobei aus der verfallenen Sicherheit zunächst die allenfalls verhängte Geldstrafe und sodann die Kosten des Strafverfahrens sowie die Verwahrungs- und Verwertungskosten zu decken sind. Nach Abzug dieser Posten verbleibende Restbeträge sind dem Beschuldigten auszufolgen. Im Übrigen gelten für die Widmung der verfallenen Sicherheit dieselben Vorschriften wie für Geldstrafen.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR40147721","since":"2013-07-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 37a","id":"NOR40205638","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
-§ 37a. (1) Die Behörde kann besonders geschulte Organe des öffentlichen Sicherheitsdienstes ermächtigen, von Personen, die auf frischer Tat betreten werden, eine vorläufige Sicherheit einzuheben,
+§ 37a. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, von Personen, die auf frischer Tat betreten werden, eine vorläufige Sicherheit einzuheben,
 - 1. wenn die Voraussetzungen des § 35 Z 1 und 2 für eine Festnahme vorliegen oder
 - 2. wenn andernfalls
   - a) die Strafverfolgung oder die Strafvollstreckung erheblich erschwert sein könnte oder
   - b) die Strafverfolgung oder die Strafvollstreckung einen Aufwand verursachen könnte, der gemessen an der Bedeutung des strafrechtlich geschützten Rechtsgutes und der Intensität seiner Beeinträchtigung durch die Tat unverhältnismäßig wäre.
-Besondere Ermächtigungen in den Verwaltungsvorschriften bleiben unberührt. § 50 Abs. 1 letzter Satz, Abs. 3, Abs. 5, Abs. 6 erster Satz sowie Abs. 8 sind sinngemäß anzuwenden.
+Besondere Ermächtigungen in den Verwaltungsvorschriften bleiben unberührt. § 50 Abs. 3, Abs. 5, Abs. 6 erster Satz sowie Abs. 8 sind sinngemäß anzuwenden.
 (2) Die vorläufige Sicherheit darf das Höchstmaß der angedrohten Geldstrafe nicht übersteigen.
-(3) Leistet der Betretene im Fall des Abs. 1 Z 2 die vorläufige Sicherheit nicht, so kann das Organ verwertbare Sachen, die dem Anschein nach dem Betretenen gehören und deren Wert das Höchstmaß der angedrohten Geldstrafe nicht übersteigt, als vorläufige Sicherheit beschlagnahmen. Hiebei ist mit möglichster Schonung der Person vorzugehen.
-(4) Über die vorläufige Sicherheit oder die Beschlagnahme ist sofort eine Bescheinigung auszustellen. Die vorläufige Sicherheit ist der Behörde mit der Anzeige unverzüglich vorzulegen.
+(3) Leistet der Betretene im Fall des Abs. 1 Z 2 die vorläufige Sicherheit nicht, so kann das Organ verwertbare Sachen, die dem Anschein nach dem Betretenen gehören und deren Wert das Höchstmaß der angedrohten Geldstrafe nicht übersteigt, vorläufig sicherstellen.
+(4) Über die vorläufige Sicherheit ist sofort eine Bescheinigung auszustellen. Die vorläufige Sicherheit ist der Behörde mit der Anzeige unverzüglich vorzulegen.
 (5) Die vorläufige Sicherheit wird frei, wenn das Verfahren eingestellt wird oder die gegen den Beschuldigten verhängte Strafe vollzogen ist oder wenn nicht binnen zwölf Monaten gemäß § 37 Abs. 5 der Verfall ausgesprochen wird. § 37 Abs. 4 letzter Satz gilt sinngemäß.
 
 ## § 38
@@ -344,15 +364,21 @@ Besondere Ermächtigungen in den Verwaltungsvorschriften bleiben unberührt. § 
 § 38. Die Angehörigen (§ 36a AVG) des Beschuldigten, die mit seiner Obsorge betrauten Personen, sein Erwachsenenvertreter, sein Vorsorgebevollmächtigter nach Wirksamwerden der Vorsorgevollmacht oder die von ihm in einer dieser Eigenschaften vertretenen Person sind von der Aussagepflicht befreit.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40147722","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 39","id":"NOR40205640","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Beschlagnahme von Verfallsgegenständen**
 § 39. (1) Liegt der Verdacht einer Verwaltungsübertretung vor, für die der Verfall von Gegenständen als Strafe vorgesehen ist, so kann die Behörde zur Sicherung des Verfalles die Beschlagnahme dieser Gegenstände anordnen.
-(2) Bei Gefahr im Verzug können auch die Organe der öffentlichen Aufsicht aus eigener Macht solche Gegenstände vorläufig in Beschlag nehmen. Sie haben darüber dem Betroffenen sofort eine Bescheinigung auszustellen und der Behörde die Anzeige zu erstatten.
+(2) Bei Gefahr im Verzug können auch die Organe der öffentlichen Aufsicht aus eigener Macht solche Gegenstände vorläufig sicherstellen. Sie haben darüber dem Betroffenen sofort eine Bescheinigung auszustellen und der Behörde die Anzeige zu erstatten.
 (3) Die Behörde kann an Stelle der Beschlagnahme den Erlag eines Geldbetrages anordnen, der dem Wert der der Beschlagnahme unterliegenden Sache entspricht.
 (4) Ist die Beschlagnahme anders nicht durchführbar, so können auch dem Verfall nicht unterliegende Behältnisse, in denen sich die mit Beschlag belegten Gegenstände befinden, vorläufig beschlagnahmt werden; sie sind jedoch tunlichst bald zurückzustellen.
 (5) Unterliegen die beschlagnahmten Gegenstände raschem Verderben oder lassen sie sich nur mit unverhältnismäßigen Kosten aufbewahren und ist ihre Aufbewahrung nicht zur Sicherung des Beweises erforderlich, so können sie öffentlich versteigert oder zu dem von der Behörde zu ermittelnden Preis veräußert werden. Der Erlös tritt an die Stelle der veräußerten Gegenstände. Die Veräußerung wegen unverhältnismäßiger Aufbewahrungskosten unterbleibt, wenn rechtzeitig ein zur Deckung dieser Kosten ausreichender Betrag erlegt wird.
 (6) Die Beschwerde beim Verwaltungsgericht gegen einen Bescheid gemäß Abs. 1 oder 3 hat keine aufschiebende Wirkung.
+
+## § 39a
+<!-- {"label":"§ 39a","id":"NOR40205668","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
+
+**Zwangsgewalt**
+§ 39a. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, verhältnismäßigen und angemessenen Zwang anzuwenden, um die ihnen nach den §§ 34b, 35, 37a Abs. 3 und 39 Abs. 2 eingeräumten Befugnisse durchzusetzen. Dabei haben sie unter Achtung der Menschenwürde und mit möglichster Schonung der Person vorzugehen. Für den Waffengebrauch gelten die Bestimmungen des Waffengebrauchsgesetzes 1969, BGBl. Nr. 149/1969.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40205641","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
@@ -363,12 +389,12 @@ Besondere Ermächtigungen in den Verwaltungsvorschriften bleiben unberührt. § 
 (3) Hält sich der Beschuldigte nicht in der Gemeinde auf, in der die Behörde ihren Sitz hat, so kann sie die Vernehmung des Beschuldigten durch die Gemeinde seines Aufenthaltsortes veranlassen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40147723","since":"2013-07-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 41","id":"NOR40205642","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 § 41. (1) Die Ladung (§ 19 AVG) hat zu enthalten:
 - 1. die deutliche Bezeichnung der dem Beschuldigten zur Last gelegten Tat sowie die in Betracht kommende Verwaltungsvorschrift;
 - 2. die Aufforderung, die der Verteidigung dienlichen Tatsachen vorzubringen und die der Verteidigung dienlichen Beweismittel mitzubringen oder der Behörde so rechtzeitig bekannt zu geben, dass sie zur Vernehmung noch herbeigeschafft werden können.
-(2) Die Ladung kann auch die Androhung enthalten, daß das Strafverfahren, wenn der Beschuldigte der Ladung keine Folge leistet, ohne seine Anhörung durchgeführt werden kann. Diese Rechtsfolge kann nur eintreten, wenn sie in der Ladung angedroht und wenn die Ladung dem Beschuldigten zu eigenen Handen zugestellt worden ist.
+(2) Die Ladung kann auch die Androhung enthalten, daß das Strafverfahren, wenn der Beschuldigte der Ladung ungerechtfertigt keine Folge leistet, ohne seine Anhörung durchgeführt werden kann. Diese Rechtsfolge kann nur eintreten, wenn sie in der Ladung angedroht und wenn die Ladung dem Beschuldigten zu eigenen Handen zugestellt worden ist.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12063127","since":"1991-02-01"} -->
@@ -387,7 +413,7 @@ Besondere Ermächtigungen in den Verwaltungsvorschriften bleiben unberührt. § 
 (4) Hat der Beschuldigte bei seiner Vernehmung einen Verteidiger beigezogen, so darf sich dieser an der Vernehmung beteiligen, indem er nach deren Abschluss oder nach thematisch zusammenhängenden Abschnitten ergänzende Fragen an den Beschuldigten richtet oder Erklärungen abgibt. Während der Vernehmung darf sich der Beschuldigte nicht mit dem Verteidiger über die Beantwortung einzelner Fragen beraten.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40205644","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
+<!-- {"label":"§ 44","id":"NOR40205669","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 § 44. (1) Die Niederschrift über den Gang der mündlichen Verhandlung hat zu enthalten:
 - 1. die Behörde;
@@ -446,12 +472,12 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 (3) Wird über einen Soldaten eine Strafe verhängt, so ist davon dem Disziplinarvorgesetzten Mitteilung zu machen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40147728","since":"2013-07-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 47","id":"NOR40205646","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **4. Abschnitt: Abgekürztes Verfahren**
-**Strafverfügungen**
-§ 47. (1) Wenn von einem Gericht, einer Verwaltungsbehörde, einem Organ der öffentlichen Aufsicht oder einer Militärwache auf Grund eigener dienstlicher Wahrnehmung oder eines vor ihnen abgelegten Geständnisses eine Verwaltungsübertretung angezeigt oder wenn das strafbare Verhalten auf Grund von Verkehrsüberwachung mittels bildverarbeitender technischer Einrichtungen festgestellt wird, dann kann die Behörde ohne weiteres Verfahren durch Strafverfügung eine Geldstrafe bis zu 600 Euro festsetzen. In der Strafverfügung kann auch auf den Verfall beschlagnahmter Sachen oder ihres Erlöses erkannt werden, wenn der Wert der beschlagnahmten Sachen 200 Euro nicht übersteigt.
-(2) Die Behörde kann durch Verordnung zur Verfahrensbeschleunigung einzelne Tatbestände von Verwaltungsübertretungen bestimmen, für die sie unter Verwendung automationsunterstützter Datenverarbeitung durch Strafverfügung eine unter Bedachtnahme auf § 19 Abs. 1 in der Verordnung im Vorhinein festgesetzte Geldstrafe bis zu 500 Euro verhängen darf.
+**Strafverfügung**
+§ 47. (1) Wenn von einem Gericht, einer Verwaltungsbehörde, einem Organ der öffentlichen Aufsicht oder einem militärischen Organ im Wachdienst auf Grund eigener dienstlicher Wahrnehmung oder eines vor ihnen abgelegten Geständnisses eine Verwaltungsübertretung angezeigt oder wenn das strafbare Verhalten auf Grund von Verkehrsüberwachung mittels bildverarbeitender technischer Einrichtungen festgestellt wird, dann kann die Behörde ohne weiteres Verfahren durch Strafverfügung eine Geldstrafe bis zu 600 Euro festsetzen. In der Strafverfügung kann auch auf den Verfall beschlagnahmter Sachen oder ihres Erlöses erkannt werden, wenn der Wert der beschlagnahmten Sachen 200 Euro nicht übersteigt.
+(2) Das oberste Organ kann, soweit die Verwaltungsvorschriften nicht anderes bestimmen, durch Verordnung zur Verfahrensbeschleunigung einzelne Tatbestände von Verwaltungsübertretungen bestimmen, für die die Behörde durch Strafverfügung eine unter Bedachtnahme auf § 19 Abs. 1 im Vorhinein festgesetzte Geldstrafe bis zu 500 Euro verhängen darf.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40191005","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
@@ -466,18 +492,18 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 - 7. die Belehrung über den Einspruch (§ 49).
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12065029","since":"1995-07-01","amended_by":"BGBl. Nr. 620/1995"} -->
+<!-- {"label":"§ 49","id":"NOR40205647","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 § 49. (1) Der Beschuldigte kann gegen die Strafverfügung binnen zwei Wochen nach deren Zustellung Einspruch erheben und dabei die seiner Verteidigung dienlichen Beweismittel vorbringen. Der Einspruch kann auch mündlich erhoben werden. Er ist bei der Behörde einzubringen, die die Strafverfügung erlassen hat.
-(2) Wenn der Einspruch rechtzeitig eingebracht wird, dann ist das ordentliche Verfahren einzuleiten. Der Einspruch gilt als Rechtfertigung im Sinne des § 40. Wenn im Einspruch ausdrücklich nur das Ausmaß der verhängten Strafe oder die Entscheidung über die Kosten angefochten wird, dann hat die Behörde, die die Strafverfügung erlassen hat, darüber zu entscheiden. In allen anderen Fällen tritt durch den Einspruch die gesamte Strafverfügung außer Kraft. In dem auf Grund des Einspruches ergehenden Straferkenntnis darf keine höhere Strafe verhängt werden als in der Strafverfügung.
-(3) Wenn ein Einspruch nicht oder nicht rechtzeitig erhoben wird, dann ist die Strafverfügung zu vollstrecken.
+(2) Wenn der Einspruch rechtzeitig eingebracht und nicht binnen zwei Wochen zurückgezogen wird, ist das ordentliche Verfahren einzuleiten. Der Einspruch gilt als Rechtfertigung im Sinne des § 40. Wenn im Einspruch ausdrücklich nur das Ausmaß der verhängten Strafe oder die Entscheidung über die Kosten angefochten wird, dann hat die Behörde, die die Strafverfügung erlassen hat, darüber zu entscheiden. In allen anderen Fällen tritt durch den Einspruch, soweit er nicht binnen zwei Wochen zurückgezogen wird, die gesamte Strafverfügung außer Kraft. In dem auf Grund des Einspruches ergehenden Straferkenntnis darf keine höhere Strafe verhängt werden als in der Strafverfügung.
+(3) Wenn ein Einspruch nicht oder nicht rechtzeitig erhoben oder zurückgezogen wird, ist die Strafverfügung zu vollstrecken.
 
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR40147730","since":"2013-07-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 49a","id":"NOR40205648","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Anonymverfügung**
-§ 49a. (1) Die Behörde kann, soweit die Verwaltungsvorschriften nicht anderes bestimmen, durch Verordnung zur Verfahrensbeschleunigung einzelne Tatbestände von Verwaltungsübertretungen bestimmen, für die sie durch Anonymverfügung eine unter Bedachtnahme auf § 19 Abs. 1 im Vorhinein festgesetzte Geldstrafe bis zu 365 Euro vorschreiben darf.
-(2) Hat die Behörde durch Verordnung gemäß Abs. 1 eine Geldstrafe im Vorhinein festgesetzt und beruht die Anzeige auf der dienstlichen Wahrnehmung eines Organs der öffentlichen Aufsicht oder auf Verkehrsüberwachung mittels bildverarbeitender technischer Einrichtungen, so kann die Behörde die Geldstrafe ohne Festsetzung einer Ersatzstrafe durch Anonymverfügung vorschreiben.
+§ 49a. (1) Das oberste Organ kann, soweit die Verwaltungsvorschriften nicht anderes bestimmen, durch Verordnung zur Verfahrensbeschleunigung einzelne Tatbestände von Verwaltungsübertretungen bestimmen, für die die Behörde durch Anonymverfügung eine unter Bedachtnahme auf § 19 Abs. 1 im Vorhinein festgesetzte Geldstrafe bis zu 365 Euro vorschreiben darf.
+(2) Hat das oberste Organ durch Verordnung gemäß Abs. 1 eine Geldstrafe im Vorhinein festgesetzt und beruht die Anzeige auf der dienstlichen Wahrnehmung eines Organs der öffentlichen Aufsicht oder auf Verkehrsüberwachung mittels bildverarbeitender technischer Einrichtungen, so kann die Behörde die Geldstrafe ohne Festsetzung einer Ersatzfreiheitsstrafe durch Anonymverfügung vorschreiben.
 (3) In der Anonymverfügung müssen angegeben sein:
 - 1. die Behörde, die sie erläßt, und das Datum der Ausfertigung;
 - 2. die Tat, die als erwiesen angenommen ist, ferner die Zeit und der Ort ihrer Begehung;
@@ -486,24 +512,27 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 - 5. die Belehrung über die in Abs. 6 getroffene Regelung.
 (4) Der Anonymverfügung ist ein zur postalischen Einzahlung des Strafbetrages geeigneter Beleg beizugeben. Der Beleg hat eine Identifikationsnummer zu enthalten, die automationsunterstützt gelesen werden kann. § 50 Abs. 5 gilt sinngemäß.
 (5) Die Anonymverfügung ist einer Person zuzustellen, von der die Behörde mit Grund annehmen kann, daß sie oder ein für sie gemäß § 9 verantwortliches Organ den Täter kennt oder leicht feststellen kann.
-(6) Die Anonymverfügung ist keine Verfolgungshandlung. Gegen sie ist kein Rechtsmittel zulässig. Sie wird gegenstandslos, wenn nicht binnen vier Wochen nach Ausfertigung die Einzahlung des Strafbetrages mittels Beleges (Abs. 4) erfolgt. Ist die Anonymverfügung gegenstandslos geworden, so hat die Behörde den Sachverhalt möglichst zu klären und Nachforschungen nach dem unbekannten Täter einzuleiten. Als fristgerechte Einzahlung des Strafbetrages mittels Beleges (Abs. 4) gilt auch die Überweisung des Strafbetrages auf das im Beleg angegebene Konto, wenn der Überweisungsauftrag die automationsunterstützt lesbare, vollständige und richtige Identifikationsnummer des Beleges enthält und der Strafbetrag dem Konto des Überweisungsempfängers fristgerecht gutgeschrieben wird.
+(6) Die Anonymverfügung ist keine Verfolgungshandlung. Gegen sie ist kein Rechtsmittel zulässig. Sie wird gegenstandslos, wenn nicht binnen vier Wochen nach Ausfertigung die Einzahlung des Strafbetrages mittels Beleges (Abs. 4) erfolgt. Ist die Anonymverfügung gegenstandslos geworden, so hat die Behörde den Sachverhalt möglichst zu klären und Nachforschungen nach dem unbekannten Täter einzuleiten. Als fristgerechte Einzahlung des Strafbetrages mittels Beleges (Abs. 4) gilt auch die Überweisung des vorgeschriebenen Strafbetrages oder eines höheren Betrages auf das im Beleg angegebene Konto, wenn der Überweisungsauftrag die automationsunterstützt lesbare, vollständige und richtige Identifikationsnummer des Beleges enthält und der Strafbetrag dem Konto des Überweisungsempfängers fristgerecht gutgeschrieben wird.
 (7) Wird der Strafbetrag mittels Beleges (Abs. 4) fristgerecht eingezahlt, so hat die Behörde von der Ausforschung des unbekannten Täters endgültig Abstand zu nehmen und jede Verfolgungshandlung zu unterlassen.
 (8) Die Anonymverfügung darf weder in amtlichen Auskünften erwähnt noch bei der Strafbemessung im Verwaltungsstrafverfahren berücksichtigt werden. Jede über Abs. 5 und 6 hinausgehende Verknüpfung von Daten mit jenen einer Anonymverfügung im automationsunterstützten Datenverkehr ist unzulässig. Die Daten einer solchen Anonymverfügung sind spätestens sechs Monate nach dem Zeitpunkt, in dem sie gegenstandslos geworden oder die Einzahlung des Strafbetrages erfolgt ist, physisch zu löschen.
 (9) Wird der Strafbetrag nach Ablauf der in Abs. 6 bezeichneten Frist oder nicht mittels Beleges (Abs. 4) bezahlt und weist der Beschuldigte die Zahlung im Zuge des Verwaltungsstrafverfahrens nach, so ist der Strafbetrag zurückzuzahlen oder anzurechnen.
+(10) Wird binnen der in Abs. 6 bezeichneten Frist mittels Beleges (Abs. 4) ein höherer Betrag als der durch die Anonymverfügung vorgeschriebene Strafbetrag eingezahlt, so ist ein Betrag in der Höhe des Differenzbetrages abzüglich zwei Euro zurückzuzahlen; übersteigt dieser Betrag zwei Euro nicht, hat keine Rückzahlung zu erfolgen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40147731","since":"2013-07-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 50","id":"NOR40205649","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Organstrafverfügung**
-§ 50. (1) Die Behörde kann besonders geschulte Organe der öffentlichen Aufsicht ermächtigen, wegen bestimmter von ihnen dienstlich wahrgenommener oder vor ihnen eingestandener Verwaltungsübertretungen mit Organstrafverfügung Geldstrafen einzuheben. Sofern in den Verwaltungsvorschriften für bestimmte Verwaltungsübertretungen der durch eine Organstrafverfügung einzuhebende Höchstbetrag nicht bestimmt ist, hat die Behörde einen einheitlich im Vorhinein festzusetzenden Betrag bis zu 90 Euro zu bestimmen. Wenn die ermächtigende Behörde nicht zugleich Dienstbehörde ist, kann die Ermächtigung nur mit Zustimmung der Dienstbehörde gegeben werden.
+§ 50. (1) Die Behörde kann besonders geschulte Organe der öffentlichen Aufsicht ermächtigen, wegen bestimmter von ihnen dienstlich wahrgenommener oder vor ihnen eingestandener Verwaltungsübertretungen mit Organstrafverfügung Geldstrafen einzuheben. Das oberste Organ kann, soweit die Verwaltungsvorschriften nicht anderes bestimmen, durch Verordnung zur Verfahrensbeschleunigung einzelne Tatbestände von Verwaltungsübertretungen bestimmen, für die durch Organstrafverfügung eine unter Bedachtnahme auf § 19 Abs. 1 im Vorhinein festgesetzte Geldstrafe bis zu 90 Euro eingehoben werden darf.
 (2) Die Behörde kann die Organe (Abs. 1) ferner ermächtigen, dem Beanstandeten einen zur postalischen Einzahlung des Strafbetrages geeigneten Beleg zu übergeben, oder, wenn keine bestimmte Person beanstandet wird, am Tatort zu hinterlassen. Der Beleg hat eine Identifikationsnummer zu enthalten, die automationsunterstützt gelesen werden kann.
-(3) Die Ermächtigung ist in einer dem Organ zu übergebenden Urkunde festzuhalten. Das Organ ist verpflichtet, bei der Amtshandlung diese Urkunde auf Verlangen des Beanstandeten vorzuweisen.
+(3) Die Behörde kann einem Organ (Abs. 1) die Ermächtigung entziehen, wenn sie dies für erforderlich erachtet.
 (4) Eine Organstrafverfügung hat die Tat, die Zeit und den Ort ihrer Begehung, den Strafbetrag und die Behörde, in deren Namen eingeschritten wurde, anzugeben. Falls ein Beleg gemäß Abs. 2 verwendet wird, hat das Organ zusätzlich jene Daten festzuhalten, die für eine allfällige Anzeigenerstattung an die Behörde erforderlich sind.
 (5) Die Gestaltung der für die Organstrafverfügung zu verwendenden Drucksorten, die Art ihrer Ausstellung und die Gebarung mit diesen Drucksorten sowie mit den eingehobenen Strafbeträgen sind durch Verordnung der Bundesregierung zu regeln.
 (5a) Das Organ (Abs. 1) kann von der Einhebung einer Geldstrafe mit Organstrafverfügung absehen, wenn die Bedeutung des strafrechtlich geschützten Rechtsgutes und die Intensität seiner Beeinträchtigung durch die Tat und das Verschulden des Beanstandeten gering sind; eine Anzeige an die Behörde ist in diesem Fall nicht zu erstatten. Das Organ kann jedoch den Beanstandeten in einem solchen Fall in geeigneter Weise auf die Rechtswidrigkeit seines Verhaltens aufmerksam machen.
-(6) Gegen die Organstrafverfügung ist kein Rechtsmittel zulässig. Verweigert der Beanstandete die Zahlung des Strafbetrages oder die Entgegennahme des Beleges (Abs. 2), so ist die Organstrafverfügung gegenstandslos. Die Unterlassung der Einzahlung mittels Beleges (Abs. 2) binnen einer Frist von zwei Wochen gilt als Verweigerung der Zahlung des Strafbetrages; der Lauf der Frist beginnt mit Ablauf des Tages, an dem der Beleg am Tatort hinterlassen oder dem Beanstandeten übergeben wurde. Im Fall der Verweigerung der Zahlung des Strafbetrages oder der Entgegennahme des Beleges (Abs. 2) ist die Anzeige an die Behörde zu erstatten. Als fristgerechte Einzahlung des Strafbetrages mittels Beleges (Abs. 2) gilt auch die Überweisung des Strafbetrages auf das im Beleg angegebene Konto, wenn der Überweisungsauftrag die automationsunterstützt lesbare, vollständige und richtige Identifikationsnummer des Beleges enthält und der Strafbetrag dem Konto des Überweisungsempfängers fristgerecht gutgeschrieben wird.
+(6) Gegen die Organstrafverfügung ist kein Rechtsmittel zulässig. Verweigert der Beanstandete die Zahlung des Strafbetrages oder die Entgegennahme des Beleges (Abs. 2), so ist die Organstrafverfügung gegenstandslos. Die Unterlassung der Einzahlung mittels Beleges (Abs. 2) binnen einer Frist von zwei Wochen gilt als Verweigerung der Zahlung des Strafbetrages; der Lauf der Frist beginnt mit Ablauf des Tages, an dem der Beleg am Tatort hinterlassen oder dem Beanstandeten übergeben wurde. Im Fall der Verweigerung der Zahlung des Strafbetrages oder der Entgegennahme des Beleges (Abs. 2) ist die Anzeige an die Behörde zu erstatten. Als fristgerechte Einzahlung des Strafbetrages mittels Beleges (Abs. 2) gilt auch die Überweisung des einzuhebenden Strafbetrages oder eines höheren Betrages auf das im Beleg angegebene Konto, wenn der Überweisungsauftrag die automationsunterstützt lesbare, vollständige und richtige Identifikationsnummer des Beleges enthält und der Strafbetrag dem Konto des Überweisungsempfängers fristgerecht gutgeschrieben wird.
 (7) Wird der Strafbetrag nach Ablauf der in Abs. 6 bezeichneten Frist oder nicht mittels Beleges (Abs. 2) bezahlt und weist der Beschuldigte die Zahlung im Zuge des Verwaltungsstrafverfahrens nach, so ist der Strafbetrag zurückzuzahlen oder anzurechnen.
+(7a) Wird binnen der in Abs. 6 bezeichneten Frist mittels Beleges (Abs. 2) ein höherer Betrag als der durch die Organstrafverfügung eingehobene Strafbetrag eingezahlt, so ist ein Betrag in der Höhe des Differenzbetrages abzüglich zwei Euro zurückzuzahlen; übersteigt dieser Betrag zwei Euro nicht, hat keine Rückzahlung zu erfolgen.
 (8) Die Behörde kann die Organe (Abs. 1) ermächtigen, dem Beanstandeten zu gestatten, den einzuhebenden Strafbetrag auch in bestimmten fremden Währungen oder mit Scheck oder Kreditkarte zu entrichten. Wird der Strafbetrag mit Kreditkarte entrichtet, so ist der mit dem Kreditkartenunternehmen vereinbarte Abschlag von demjenigen zu tragen, dem die Geldstrafe gewidmet ist.
+(9) Die Organe des öffentlichen Sicherheitsdienstes sind zur Vornahme von Handlungen im Sinne der Abs. 1, 2 und 8 ermächtigt.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40147735","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -513,11 +542,11 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 § 52. Die Wiederaufnahme eines durch Einstellung abgeschlossenen Strafverfahrens ist nur innerhalb der in § 31 Abs. 1 bezeichneten Frist zulässig.
 
 ## § 52a
-<!-- {"label":"§ 52a","id":"NOR40147736","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 52a","id":"NOR40205650","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Abänderung und Aufhebung von Amts wegen**
 § 52a. (1) Von Amts wegen können der Beschwerde beim Verwaltungsgericht nicht mehr unterliegende Bescheide, durch die das Gesetz zum Nachteil des Bestraften offenkundig verletzt worden ist, sowohl von der Behörde als auch in Ausübung des Aufsichtsrechtes von der sachlich in Betracht kommenden Oberbehörde aufgehoben oder abgeändert werden. § 68 Abs. 7 AVG gilt sinngemäß.
-(2) Die Folgen der Bestrafung sind wiedergutzumachen. Soweit dies nicht möglich ist, ist gemäß dem Strafrechtlichen Entschädigungsgesetz 2005 (StEG 2005), BGBl. I Nr. 125/2004, zu entschädigen.
+(2) Die Folgen der Bestrafung sind wiedergutzumachen. Soweit dies nicht möglich ist, ist gemäß dem Strafrechtlichen Entschädigungsgesetz 2005 (StEG 2005), BGBl. I Nr. 125/2004, zu entschädigen. Die Ersatzpflicht trifft jenen Rechtsträger, in dessen Namen die Behörde in der Angelegenheit gehandelt hat.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40147737","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -534,14 +563,15 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 § 53a. Alle Anordnungen und Entscheidungen im Zusammenhang mit dem Vollzug der Freiheitsstrafe obliegen bis zum Strafantritt der Behörde oder jener Behörde, der der Strafvollzug gemäß § 29a übertragen wurde. Mit Strafantritt stehen diese Anordnungen und Entscheidungen, soweit nicht das Vollzugsgericht zuständig ist, der Verwaltungsbehörde zu, der gemäß § 53 der Strafvollzug obliegt (Strafvollzugsbehörde).
 
 ## § 53b
-<!-- {"label":"§ 53b","id":"NOR12065036","since":"1995-07-01","amended_by":"BGBl. Nr. 620/1995"} -->
+<!-- {"label":"§ 53b","id":"NOR40205651","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Einleitung des Vollzuges von Freiheitsstrafen**
 § 53b. (1) Ein Bestrafter auf freiem Fuß, der die Strafe nicht sofort antritt, ist aufzufordern, die Freiheitsstrafe binnen einer bestimmten angemessenen Frist anzutreten.
-(2) Kommt der Bestrafte der Aufforderung zum Strafantritt nicht nach, so ist er zwangsweise vorzuführen. Dies ist ohne vorherige Aufforderung sofort zu veranlassen, wenn die begründete Sorge besteht, daß er sich durch Flucht dem Vollzug der Freiheitsstrafe entziehen werde. Solange eine solche Sorge nicht besteht, ist mit dem Vollzug bis zur Erledigung einer vor dem Verfassungsgerichtshof oder dem Verwaltungsgerichtshof in der Sache anhängigen Beschwerde zuzuwarten. § 36 Abs. 1 zweiter Satz und § 36 Abs. 3 sind anzuwenden.
+(2) Kommt der Bestrafte der Aufforderung zum Strafantritt nicht nach, so ist er zwangsweise vorzuführen. Dies ist ohne vorherige Aufforderung sofort zu veranlassen, wenn die begründete Sorge besteht, daß er sich durch Flucht dem Vollzug der Freiheitsstrafe entziehen werde. § 36 Abs. 1 zweiter Satz und § 36 Abs. 3 sind anzuwenden.
+(3) Wird gegen das Erkenntnis des Verwaltungsgerichtes, mit dem die Freiheitsstrafe verhängt wurde, Revision beim Verwaltungsgerichtshof oder Beschwerde beim Verfassungsgerichtshof erhoben, so ist mit dem Vollzug der Freiheitsstrafe bis zu deren Entscheidung zuzuwarten. Dies gilt nicht, wenn die Voraussetzungen des Abs. 2 zweiter Satz vorliegen.
 
 ## § 53c
-<!-- {"label":"§ 53c","id":"NOR40205652","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
+<!-- {"label":"§ 53c","id":"NOR40205671","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Durchführung des Strafvollzuges**
 § 53c. (1) Häftlinge dürfen ihre eigene Kleidung tragen und sich, ohne dazu verpflichtet zu sein, angemessen beschäftigen. Sie dürfen sich selbst verköstigen, wenn dies nach den verfügbaren Einrichtungen weder die Aufsicht und Ordnung beeinträchtigt noch unverhältnismäßigen Verwaltungsmehraufwand verursacht. Sie sind tunlichst von Häftlingen, die nach anderen Bestimmungen als nach diesem Bundesgesetz angehalten werden, männliche Häftlinge jedenfalls von weiblichen Häftlingen getrennt zu halten.
@@ -552,64 +582,65 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 (6) Die obersten Behörden haben für den Strafvollzug in den Hafträumen der Bezirksverwaltungsbehörden oder Landespolizeidirektionen eine Hausordnung zu erlassen. Darin sind die Rechte und Pflichten der Häftlinge unter Bedachtnahme auf die Aufrechterhaltung der Ordnung sowie unter sinngemäßer Berücksichtigung der sich aus dem Strafvollzugsgesetz ergebenden Grundsätze des Strafvollzuges und der räumlichen und personellen Gegebenheiten zu regeln. Für diese Häftlinge gelten die §§ 76 ff. des Strafvollzugsgesetzes über die Unfallfürsorge sinngemäß. Über die gebührenden Leistungen entscheidet die oberste Behörde.
 
 ## § 53d
-<!-- {"label":"§ 53d","id":"NOR40014494","since":"2001-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
+<!-- {"label":"§ 53d","id":"NOR40205653","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Vollzug in gerichtlichen Gefangenenhäusern und Strafvollzugsanstalten**
 § 53d. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind auf den Vollzug von Freiheitsstrafen in gerichtlichen Gefangenenhäusern oder Strafvollzugsanstalten die Bestimmungen des Strafvollzugsgesetzes über den Vollzug von Freiheitsstrafen, deren Strafzeit achtzehn Monate nicht übersteigt, mit Ausnahme der §§ 31 Abs. 2, 32, 45 Abs. 1, 54 Abs. 3, 115, 127, 128, 132 Abs. 4 und 149 Abs. 1 und 4 sinngemäß anzuwenden, soweit dies nicht zu Anlaß und Dauer der von der Verwaltungsbehörde verhängten Freiheitsstrafe außer Verhältnis steht. Die Entscheidungen des Vollzugsgerichtes stehen dem Einzelrichter zu.
-(2) Soweit Häftlinge eine Arbeitsvergütung zu erhalten haben, ist ihnen diese nach Abzug des Vollzugskostenbeitrages (§ 32 Abs. 2 erster Fall und Abs. 3 des Strafvollzugsgesetzes) zur Gänze als Hausgeld gutzuschreiben.
+(2) Soweit Häftlinge eine Arbeitsvergütung zu erhalten haben, ist ihnen diese nach Abzug des Vollzugskostenbeitrages (§ 32 Abs. 2 erster Fall und Abs. 3 StVG) zur Gänze als Hausgeld gutzuschreiben.
 (3) Wird eine Freiheitsstrafe nach § 53 Abs. 2 in einer Strafvollzugsanstalt vollzogen, so bleiben die im Strafvollzug gewährten Vergünstigungen und Lockerungen auch für den Vollzug der durch eine Verwaltungsbehörde verhängten Freiheitsstrafe aufrecht.
 
 ## § 53e
-<!-- {"label":"§ 53e","id":"NOR12063155","since":"1991-02-01"} -->
+<!-- {"label":"§ 53e","id":"NOR40205654","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Vollzug von Freiheitsstrafen an Jugendlichen**
 § 53e. (1) Jugendliche Häftlinge sind von Erwachsenen zu trennen.
-(2) Auf den Strafvollzug an Jugendlichen in gerichtlichen Gefangenenhäusern oder Strafvollzugsanstalten sind die Bestimmungen des Jugendgerichtsgesetzes 1988, BGBl. Nr. 599, über den Jugendstrafvollzug sinngemäß anzuwenden.
+(2) Auf den Strafvollzug an Jugendlichen in gerichtlichen Gefangenenhäusern oder Strafvollzugsanstalten sind die Bestimmungen des Jugendgerichtsgesetzes 1988, BGBl. Nr. 599/1988, über den Jugendstrafvollzug sinngemäß anzuwenden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40132470","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
+<!-- {"label":"§ 54","id":"NOR40205655","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Unzulässigkeit des Vollzuges von Freiheitsstrafen**
 § 54. (1) An psychisch kranken oder körperlich schwer kranken Personen und an Jugendlichen unter 16 Jahren darf eine Freiheitsstrafe nicht vollzogen werden.
 (2) Der Vollzug der Freiheitsstrafe an einer Bestraften, die schwanger ist oder entbunden hat, ist bis zum Ablauf der achten Woche nach der Entbindung und darüber hinaus so lange auszusetzen, als sich das Kind in ihrer Pflege befindet, höchstens aber bis zum Ablauf eines Jahres nach der Entbindung. Die Freiheitsstrafe kann jedoch vollzogen werden, wenn es die Bestrafte verlangt.
-(3) Auf Verlangen des Standeskörpers ist der Vollzug einer Freiheitsstrafe an Soldaten, die Präsenz- oder Ausbildungsdienst leisten, und im Fall eines Einsatzes des Bundesheeres (§ 2 Abs. 1 des Wehrgesetzes 2001, BGBl. I Nr. 146) oder der unmittelbaren Vorbereitung eines solchen Einsatzes auch an anderen Soldaten auszusetzen. Auf Verlangen der Zivildienstserviceagentur ist auch der Vollzug einer Freiheitsstrafe an Personen, die Zivildienst leisten, auszusetzen.
+(3) Auf Verlangen des Standeskörpers ist der Vollzug einer Freiheitsstrafe an Soldaten, die Präsenz- oder Ausbildungsdienst leisten, und im Fall eines Einsatzes des Bundesheeres (§ 2 Abs. 1 des Wehrgesetzes 2001, BGBl. I Nr. 146/2001) oder der unmittelbaren Vorbereitung eines solchen Einsatzes auch an anderen Soldaten auszusetzen. Auf Verlangen der Zivildienstserviceagentur ist auch der Vollzug einer Freiheitsstrafe an Personen, die Zivildienst leisten, auszusetzen.
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR40132471","since":"2012-01-01","amended_by":"BGBl. I Nr. 100/2011"} -->
+<!-- {"label":"§ 54a","id":"NOR40205656","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Aufschub und Unterbrechung des Strafvollzuges**
 § 54a. (1) Auf Antrag des Bestraften kann aus wichtigem Grund der Strafvollzug aufgeschoben werden, insbesondere wenn
 - 1. durch den sofortigen Vollzug der Freiheitsstrafe die Erwerbsmöglichkeit des Bestraften oder der notwendige Unterhalt der ihm gegenüber gesetzlich unterhaltsberechtigten Personen gefährdet würde oder
 - 2. dringende Angelegenheiten, die Angehörige (§ 36a AVG) betreffen, zu ordnen sind.
 (2) Auf Antrag des Bestraften kann aus wichtigem Grund (Abs. 1) auch die Unterbrechung des Vollzuges der Freiheitsstrafe bewilligt werden. Die Zeit der Unterbrechung des Strafvollzuges ist nicht in die Strafzeit einzurechnen.
-(3) Ein Aufschub oder eine Unterbrechung des Strafvollzuges ist dem Bestraften auf Antrag für die Dauer von mindestens sechs Monaten zu bewilligen, wenn er während der letzten sechs Monate schon ununterbrochen sechs Wochen wegen einer von einer Verwaltungsbehörde verhängten Strafe in Haft war. Besteht jedoch begründete Sorge, dass sich der Bestrafte dem Strafvollzug durch Flucht entziehen werde, so ist der Antrag auf Aufschub oder Unterbrechung des Strafvollzuges abzuweisen, wenn die Umstände, die Anlass zur begründeten Sorge geben, bereits im Zeitpunkt der Entscheidung über den Antrag vorliegen.
-(4) Der Aufschub oder die Unterbrechung des Vollzuges der Freiheitsstrafe ist zu widerrufen, wenn begründete Sorge besteht, daß sich der Bestrafte dem Strafvollzug durch Flucht entziehen werde.
+(3) Der Strafvollzug ist auf Antrag oder von Amts wegen für die Dauer von mindestens sechs Monaten aufzuschieben oder zu unterbrechen, wenn der Bestrafte während der letzten sechs Monate schon ununterbrochen sechs Wochen wegen einer von einer Verwaltungsbehörde verhängten Strafe in Haft war und dem Strafvollzug nicht ausdrücklich zustimmt.
+(4) Liegen die Voraussetzungen des § 53b Abs. 2 zweiter Satz vor, darf der Aufschub oder die Unterbrechung des Strafvollzuges nicht bewilligt werden oder ist dessen bzw. deren Bewilligung von Amts wegen zu widerrufen.
 
 ## § 54b
-<!-- {"label":"§ 54b","id":"NOR40147739","since":"2013-07-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 54b","id":"NOR40205657","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Vollstreckung von Geldstrafen**
 § 54b. (1) Rechtskräftig verhängte Geldstrafen oder sonstige in Geld bemessene Unrechtsfolgen sind binnen zwei Wochen nach Eintritt der Rechtskraft zu bezahlen. Erfolgt binnen dieser Frist keine Zahlung, kann sie unter Setzung einer angemessenen Frist von höchstens zwei Wochen eingemahnt werden. Nach Ablauf dieser Frist ist die Unrechtsfolge zu vollstrecken. Ist mit Grund anzunehmen, dass der Bestrafte zur Zahlung nicht bereit ist oder die Unrechtsfolge uneinbringlich ist, hat keine Mahnung zu erfolgen und ist sofort zu vollstrecken oder nach Abs. 2 vorzugehen.
 (1a) Im Fall einer Mahnung gemäß Abs. 1 ist ein pauschalierter Kostenbeitrag in der Höhe von fünf Euro zu entrichten. Der Kostenbeitrag fließt der Gebietskörperschaft zu, die den Aufwand der Behörde zu tragen hat.
+(1b) Als Grundlage für die Einbringung der vollstreckbar gewordenen Mahngebühr ist ein Rückstandsausweis auszufertigen, der den Namen und die Anschrift des Bestraften, den pauschalierten Kostenbeitrag und den Vermerk zu enthalten hat, dass der Kostenbeitrag vollstreckbar geworden ist. Der Rückstandsausweis ist Exekutionstitel im Sinne des § 1 der Exekutionsordnung, RGBl. Nr. 79/1896.
 (2) Soweit eine Geldstrafe uneinbringlich ist oder dies mit Grund anzunehmen ist, ist die dem ausstehenden Betrag entsprechende Ersatzfreiheitsstrafe zu vollziehen. Der Vollzug der Ersatzfreiheitsstrafe hat zu unterbleiben, soweit die ausstehende Geldstrafe erlegt wird. Darauf ist in der Aufforderung zum Strafantritt hinzuweisen.
-(3) Einem Bestraften, dem aus wirtschaftlichen Gründen die unverzügliche Zahlung nicht zuzumuten ist, hat die Behörde auf Antrag einen angemessenen Aufschub oder Teilzahlung zu bewilligen. Die Entrichtung der Geldstrafe in Teilbeträgen darf nur mit der Maßgabe gestattet werden, dass alle noch aushaftenden Teilbeträge sofort fällig werden, wenn der Bestrafte mit mindestens zwei Ratenzahlungen in Verzug ist.
+(3) Einem Bestraften, dem aus wirtschaftlichen Gründen die unverzügliche Zahlung nicht zuzumuten ist, hat die Behörde auf Antrag einen angemessenen Aufschub oder Teilzahlung zu bewilligen, wodurch die Strafvollstreckung aufgeschoben wird. Die Entrichtung der Geldstrafe in Teilbeträgen darf nur mit der Maßgabe gestattet werden, dass alle noch aushaftenden Teilbeträge sofort fällig werden, wenn der Bestrafte mit mindestens zwei Ratenzahlungen in Verzug ist.
 
 ## § 54d
-<!-- {"label":"§ 54d","id":"NOR40007764","since":"1997-01-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 54d","id":"NOR40205658","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Kosten des Vollzuges von Freiheitsstrafen**
 § 54d. (1) Den Aufwand für den Vollzug von Freiheitsstrafen hat jene Gebietskörperschaft zu tragen, die Rechtsträger jener Einrichtung ist, in der die Freiheitsstrafen vollzogen werden.
-(2) Außer dem Fall des § 53d Abs. 2 haben Häftlinge für jeden Hafttag einen Beitrag zu den Kosten des Vollzuges in der im § 32 Abs. 2 zweiter Fall des Strafvollzugsgesetzes vorgesehenen Höhe zu leisten. Eine solche Verpflichtung entfällt für jeden Tag, an dem der Häftling im Interesse einer Gebietskörperschaft nützliche Arbeit leistet, oder soweit ihn daran, dass er keine solche Arbeit leistet, weder ein vorsätzliches noch ein grob fahrlässiges Verschulden trifft.
+(2) Außer dem Fall des § 53d Abs. 2 haben Häftlinge für jeden Hafttag einen Beitrag zu den Kosten des Vollzuges in der im § 32 Abs. 2 zweiter Fall StVG vorgesehenen Höhe zu leisten. Eine solche Verpflichtung entfällt für jeden Tag, an dem der Häftling im Interesse einer Gebietskörperschaft nützliche Arbeit leistet, oder soweit ihn daran, dass er keine solche Arbeit leistet, weder ein vorsätzliches noch ein grob fahrlässiges Verschulden trifft.
 (3) Der Kostenbeitrag ist nach Beendigung des Vollzuges durch Bescheid, im Fall des Vollzuges in einem gerichtlichen Gefangenenhaus oder einer Strafvollzugsanstalt durch Bescheid des Vollzugsgerichtes vorzuschreiben, wenn er nicht ohne weiteres geleistet wird oder offenkundig uneinbringlich ist. Der Kostenbeitrag ist nach den Bestimmungen des VVG über die Einbringung von Geldleistungen, im Fall der Vorschreibung durch das Vollzugsgericht nach den für die Einbringung gerichtlich festgesetzter Kostenbeiträge geltenden Bestimmungen einzutreiben.
 (4) Die Kostenbeiträge fließen der Gebietskörperschaft zu, die gemäß Abs. 1 den Aufwand für den Strafvollzug zu tragen hatte. Dieser sind uneinbringliche Kostenbeiträge von jener Gebietskörperschaft zu refundieren, in deren Vollzugsbereich die Freiheitsstrafe verhängt wurde.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40147740","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 55","id":"NOR40205659","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **IV. Teil: Straftilgung, besondere Verfahrensvorschriften, Verfahrenskosten**
 **Tilgung der Strafe**
 § 55. (1) Ein wegen einer Verwaltungsübertretung verhängtes Straferkenntnis zieht, sofern gesetzlich nicht anderes bestimmt ist, keinerlei Straffolgen nach sich und gilt mit Ablauf von fünf Jahren nach Eintritt der Rechtskraft als getilgt.
-(2) Getilgte Verwaltungsstrafen dürfen in amtlichen Leumundszeugnissen oder Auskünften für Zwecke eines Strafverfahrens nicht erwähnt und bei der Strafbemessung im Verwaltungsstrafverfahren nicht berücksichtigt werden.
+(2) Getilgte Verwaltungsstrafen dürfen in amtlichen Auskünften für Zwecke eines Strafverfahrens nicht erwähnt und bei der Strafbemessung im Verwaltungsstrafverfahren nicht berücksichtigt werden.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40147741","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -664,7 +695,7 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 § 63. (Entfällt; Art. III Abs. 2 der Kundmachung)
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40205661","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
+<!-- {"label":"§ 64","id":"NOR40205672","since":"2019-01-01","amended_by":"BGBl. I Nr. 57/2018"} -->
 
 **Kosten des Strafverfahrens**
 § 64. (1) In jedem Straferkenntnis ist auszusprechen, daß der Bestrafte einen Beitrag zu den Kosten des Strafverfahrens zu leisten hat.
