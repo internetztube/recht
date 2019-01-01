@@ -899,7 +899,7 @@ Die Bestimmungen des § 36 Abs. 2 Z 1 und 1a sowie Abs. 3 bleiben unberührt.
 (2) Die Bundes-Reifeprüfungskommission besteht aus 13 Mitgliedern, die jährlich zu entsenden sind. Diese sind:
 - – der zuständige Bundesminister oder ein von ihm namhaft zu machender Vertreter als Vorsitzender,
 - – ein Mitglied, das vom zuständigen Bundesminister zu bestellen ist als stellvertretender Vorsitzender,
-- – alternierend je zwei amtsführende Präsidenten der Landesschulräte bzw. des Stadtschulrates für Wien, die durch den zuständigen Bundesminister zu bestellen sind,
+- – alternierend je zwei Bildungsdirektoren, die durch den zuständigen Bundesminister zu bestellen sind,
 - – drei Experten der Fachdidaktik aus dem universitären Bereich Österreichs, welche durch den zuständigen Bundesminister zu entsenden sind,
 - – ein Mitglied, das vom zuständigen Bundesminister aus dem Verwaltungsbereich „Wissenschaft und Forschung“ des Bundesministeriums für Bildung, Wissenschaft und Forschung zu bestellen ist,
 - – ein Mitglied, das von der Universitätskonferenz zu entsenden ist,
