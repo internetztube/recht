@@ -100,10 +100,9 @@ Fassung vorgegebenen Höchstgrenzen vereinbart werden.
 § 12. Die der Fachkraft nach diesem Bundesgesetz zustehenden Rechte können durch Vertrag oder Normen der kollektiven Rechtsgestaltung zum Nachteil der Fachkraft nicht verändert werden. Für die Fachkraft günstigere bestehende oder abzuschließende Regelungen sind zulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40155247","since":"2013-08-09","amended_by":"BGBl. I Nr. 187/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40209080","since":"2019-01-01","amended_by":"BGBl. I Nr. 83/2018"} -->
 
-§ 13. (1) Fachkräfte und die mit ihnen im gemeinsamen Haushalt lebenden Familienmitglieder, sofern diese Personen österreichische Staatsbürger oder diesen durch das Recht der Europäischen Union gleich gestellte Personen sind, werden während der Dauer der Vorbereitung und des Einsatzes hinsichtlich des Anspruches auf Leistungen aus dem Ausgleichsfonds für Familienbeihilfen und auf den Kinderabsetzbetrag gemäß § 33 Abs. 3 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, in der jeweils geltenden Fassung so behandelt, als ob sie sich im Einsatzland nicht ständig aufhielten.
-(2) Die Fachkräfte unterliegen hinsichtlich ihrer Einkünfte aus dem Einsatzvertrag den Bestimmungen des § 3 Abs. 1 Z 11 EStG 1988, BGBl. Nr. 400, in der jeweils geltenden Fassung.
+§ 13. Die Fachkräfte unterliegen hinsichtlich ihrer Einkünfte aus dem Einsatzvertrag den Bestimmungen des § 3 Abs. 1 Z 11 EStG 1988, BGBl. Nr. 400, in der jeweils geltenden Fassung.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40155248","since":"2013-08-09","amended_by":"BGBl. I Nr. 187/2013"} -->
