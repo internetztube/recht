@@ -151,7 +151,7 @@ eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nic
 (3) In den Fällen des Abs. 1 und 2 sind, soweit § 24 Abs. 10 nicht anderes bestimmt, Zeiten früherer befristeter und allfälliger unbefristeter Dienstverhältnisse zu einer inländischen Gebietskörperschaft, einer Eignungsausbildung nach den §§ 2b bis 2d VBG in der bis zum Ablauf des 31. Dezember 2003 geltenden Fassung sowie eines Verwaltungspraktikums gemäß Abschnitt Ia für Ansprüche zu berücksichtigen, die sich nach der Dauer des Dienstverhältnisses richten, wenn
 - 1. zwischen der Beendigung eines solchen Dienst- oder Ausbildungsverhältnisses und der Aufnahme jeweils nicht mehr als zehn Wochen verstrichen sind und
 - 2. das jeweilige Dienst- oder Ausbildungsverhältnis durch Zeitablauf oder durch Kündigung seitens des Dienstgebers geendet hat.
-(4) Übersteigt die gesamte Dienstzeit der mit einem Vertragsbediensteten zu Vertretungszwecken aufeinanderfolgend eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis.
+(4) Übersteigt die gesamte Dienstzeit eines oder mehrerer mit einem Vertragsbediensteten zu Vertretungszwecken eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis.
 (5) Die Abs. 1 bis 4 sind abweichend vom § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
 ## § 4b
