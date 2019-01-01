@@ -95,6 +95,86 @@ language_status: "official"
 | 5.8 | – | Mitwirken beim Kontrollieren und Zuordnen von Lieferscheinen | Kontrollieren und Zuordnen von Lieferscheinen |
 | 5.9 | Grundkenntnisse der Abrechnungssoftware (und deren Einsatzmöglichkeiten wie Mengenermittlung/Massen-ermittlung, Leistungsbeschreibung, Ausschreibungs- Leistungsverzeichnis, Preisspiegel, Auftrags-LV, Abrechnungs-LV, Bauabrechnung, Baukostenermittlung, Kostenüberwachung, Baukosten-controlling) | Kenntnis der Abrechnungssoftware (und deren Einsatzmöglichkeiten wie Mengenermittlung/Massenermittlung, Leistungsbeschreibung, Ausschreibungs-LV, Preisspiegel, Auftrags-LV, Abrechnungs-LV, Bauabrechnung, Baukostenermittlung, Kostenüberwachung, Baukostencontrolling) |
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40204482","since":"2019-01-01"} -->
+
+**Lehrabschlussprüfung**
+**Gliederung**
+§ 4. (1) Die Lehrabschlussprüfung gliedert sich in eine theoretische und in eine praktische Prüfung.
+(2) Die theoretische Prüfung umfasst die Gegenstände Bautechnik und Angewandte Mathematik.
+(3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat/die Prüfungskandidatin das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
+(4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40204483","since":"2019-01-01"} -->
+
+**Theoretische Prüfung**
+**Allgemeine Bestimmungen**
+§ 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüfungskandidaten/Prüfungskandidatinnen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufes möglich ist. Die theoretische Prüfung kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
+(2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
+(3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/Prüfungskandidatinnen anlässlich der Aufgabenstellung getrennt zu erläutern.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40204484","since":"2019-01-01"} -->
+
+**Bautechnik**
+§ 6. (1) Die Prüfung hat die stichwortartige Beantwortung von Aufgaben aus sämtlichen nachstehenden Bereichen zu umfassen:
+- 1. Werkstoffe, Baustoffe und Hilfsstoffe,
+- 2. Arbeits- und Fertigungsverfahren,
+- 3. Arbeits- und Bauablauf,
+- 4. Baukonstruktion,
+- 5. Bauabrechnung.
+(2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich fünf Aufgaben zu stellen.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40204485","since":"2019-01-01"} -->
+
+**Angewandte Mathematik**
+§ 7. (1) Die Prüfung hat die Beantwortung von Aufgaben aus sämtlichen nachstehenden Bereichen zu umfassen:
+- 1. Längen- und Flächenberechnung,
+- 2. Volums- und Masseberechnung,
+- 3. Materialbedarfsberechnung,
+- 4. einfache trigonometrische Berechnungen (Winkelfunktionen)
+- 5. bauphysikalische Berechnungen.
+(2) Das Verwenden von Rechenbehelfen, Tabellen und Formeln ist zulässig.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40204486","since":"2019-01-01"} -->
+
+**Praktische Prüfung**
+**Prüfarbeit**
+§ 8. (1) Die Prüfung ist nach Angabe der Prüfungskommission in Form der Bearbeitung eines betrieblichen Arbeitsauftrages durchzuführen und hat folgende Arbeiten zu umfassen:
+- 1. Erstellen eines einfachen Leistungsverzeichnisses,
+- 2. Abrechnen eines einfachen Bauvorhabens mittels Abrechnungssoftware.
+Die einzelnen Schritte bei der Ausführung der Aufgabe sind händisch oder rechnergestützt zu dokumentieren. Die Prüfungskommission kann dem Prüfungskandidaten/der Prüfungskandidatin anlässlich der Aufgabenstellung entsprechende Unterlagen zur Verfügung stellen.
+(2) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung und die Anforderungen der Berufspraxis jedem Prüfungskandidaten/jeder Prüfungskandidatin eine Aufgabe zu stellen, die in der Regel in fünf Stunden ausgeführt werden kann. Hierbei ist der Arbeit gemäß Abs. 1 lit. a eine Dauer von zwei Stunden und der Arbeit gemäß Abs. 1 lit. b eine Dauer von drei Stunden zu Grunde zu legen.
+(3) Die Prüfung ist nach sechs Stunden zu beenden.
+(4) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. korrekte und vollständige Erstellung des Leistungsverzeichnisses,
+- 2. korrekte Massenermittlung,
+- 3. korrekte Abrechnung,
+- 4. fachgerechte Arbeitsweise.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40204487","since":"2019-01-01"} -->
+
+**Fachgespräch**
+§ 9. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
+(2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüfungskandidaten/der Prüfungskandidatin festzustellen. Der Prüfungskandidat/die Prüfungskandidatin hat fachbezogene Probleme und deren Lösungen darzustellen, die für den Auftrag relevanten fachlichen Hintergründe aufzuzeigen und die Vorgehensweise bei der Ausführung des Auftrags zu begründen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen und Problemen zu führen.
+(3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis des Prüfungskandidaten/der Prüfungskandidatin zu entsprechen. Hierbei sind Demonstrationsobjekte oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sind mit einzubeziehen.
+(4) Das Fachgespräch soll für jeden Prüfungskandidaten/jede Prüfungskandidatin 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40204488","since":"2019-01-01"} -->
+
+**Wiederholungsprüfung**
+§ 10. (1) Die Lehrabschlussprüfung kann wiederholt werden.
+(2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40204489","since":"2018-06-01"} -->
 
