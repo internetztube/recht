@@ -13,14 +13,14 @@ language_status: "official"
 # Übertragung von Aufgaben gemäß § 7 Abs. 2 des BHG 2013
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40200328","since":"2018-03-01"} -->
+<!-- {"label":"§ 1","id":"NOR40211266","since":"2019-01-01","amended_by":"BGBl. II Nr. 359/2018"} -->
 
 § 1. Die in § 7 Abs. 2 des BHG 2013 genannten Aufgaben werden folgenden Organen und Leiterinnen oder Leitern von Organisationseinheiten in der UG 13 übertragen und diese zu haushaltsführenden Stellen im Sinne des § 7 Abs. 1 Z 2 BHG 2013 bestimmt:
 - 1. der Präsident oder die Präsidentin des Obersten Gerichtshofs;
 - 2. die Präsidenten oder Präsidentinnen der Oberlandesgerichte;
 - 3. der Präsident oder die Präsidentin des Bundesverwaltungsgerichts;
 - 4. der Leiter oder die Leiterin der Datenschutzbehörde;
-- 5. die Justizanstalten Wien-Josefstadt, Korneuburg, Krems, St. Pölten, Wr. Neustadt, Eisenstadt, Linz, Ried, Wels, Salzburg, Graz-Jakomini, Leoben, Klagenfurt, Innsbruck, Feldkirch, Wien-Favoriten, Wien-Mittersteig, Gerasdorf, Göllersdorf, Wien-Simmering, Stein, Schwarzau, Hirtenberg, Sonnberg, Garsten, Suben und Graz-Karlau.
+- 5. die Justizanstalten Wien-Josefstadt, Korneuburg, Krems, St. Pölten, Wr. Neustadt, Eisenstadt, Linz, Ried, Forensisches Zentrum Asten, Wels, Salzburg, Graz-Jakomini, Leoben, Klagenfurt, Innsbruck, Feldkirch, Wien-Favoriten, Wien-Mittersteig, Gerasdorf, Göllersdorf, Wien-Simmering, Stein, Schwarzau, Hirtenberg, Sonnberg, Garsten, Suben und Graz-Karlau.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40200329","since":"2018-03-01"} -->
