@@ -133,6 +133,100 @@ language_status: "official"
 | 7.25 | – | – | Herstellen von Teil- und Vollverblendungen |
 | 7.26 | – | Kenntnis der Herstellung von kombiniertem Zahnersatz | Mitarbeiten beim Herstellen von kombiniertem Zahnersatz |
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40204628","since":"2019-01-01"} -->
+
+**Lehrabschlussprüfung**
+**Gliederung**
+§ 4. (1) Die Lehrabschlussprüfung gliedert sich in eine theoretische und praktische Prüfung.
+(2) Die theoretische Prüfung umfasst die Gegenstände Anatomie, Prothetik und Technologie.
+(3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat/die Prüfungskandidatin die letzte Klasse der fachlichen Berufsschule positiv absolviert oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
+(4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40204629","since":"2019-01-01"} -->
+
+**Theoretische Prüfung**
+**Allgemeine Bestimmungen**
+§ 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
+(2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
+(3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/den Prüfungskandidatinnen anlässlich der Aufgabenstellung getrennt zu erläutern.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40204630","since":"2019-01-01"} -->
+
+**Anatomie**
+§ 6. (1) Die Prüfung hat Aufgaben aus sämtlichen nachstehenden Bereichen zu umfassen:
+- 1. Anatomie des Kauorgans (zB Schädel, Gewebe des Kopfes, Kauapparat, Zähne, Kopfmuskulatur, Drüsen und Mund),
+- 2. Physiologie des Kauorgans (zB Schädel, Gewebe des Kopfes, Kauapparat, Zähne, Kopfmuskulatur, Drüsen und Mund),
+- 3. Pathologie des Kiefers und der Zähne,
+- 4. Statik, Dynamik und Okklusion von Zähnen in Hinblick auf zahntechnische Arbeiten.
+(2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich vier Aufgaben zu stellen.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40204631","since":"2019-01-01"} -->
+
+**Prothetik**
+§ 7. (1) Die Prüfung hat Aufgaben aus sämtlichen nachstehenden Bereichen zu umfassen:
+- 1. Herausnehmbarer Zahnersatz,
+- 2. festsitzender Zahnersatz,
+- 3. Ästhetik und Farbenlehre.
+(2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich vier Aufgaben zu stellen.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40204632","since":"2019-01-01"} -->
+
+**Technologie**
+§ 8. (1) Die Prüfung hat Aufgaben aus sämtlichen nachstehenden Bereichen zu umfassen:
+- 1. Arbeitsplanung und Arbeitsvorbereitung,
+- 2. Qualitätskontrolle, Arbeitssicherheit und Hygiene,
+- 3. Werkstoffkunde: Eigenschaften und Verarbeitung in der Zahntechnik genutzter Werkstoffe,
+- 4. Maschinenkunde: Werkzeuge, Geräte, Apparate, Maschinen und Einrichtungen.
+(2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich vier Aufgaben zu stellen.
+(3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
+(4) Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40204633","since":"2019-01-01"} -->
+
+**Praktische Prüfung**
+**Allgemeine Bestimmungen**
+§ 9. Die Praktische Prüfung hat an aufeinanderfolgenden Tagen stattzufinden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40204634","since":"2019-01-01"} -->
+
+**Prüfarbeit**
+§ 10. (1) Die Prüfung hat nach Angabe der Prüfungskommission die Bearbeitung eines betrieblichen Arbeitsauftrags zu umfassen.
+(2) Die Aufgabe hat sich auf die Herstellung eines Zahnersatzes und/oder von kieferorthopädischen Geräten unter Einschluss von Arbeitsplanung, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, allenfalls erforderliche Maßnahmen zum Umweltschutz und Maßnahmen der Qualitätskontrolle zu erstrecken. Die einzelnen Schritte bei der Ausführung der Aufgabe sind von Hand oder rechnergestützt zu dokumentieren. Die Prüfungskommission kann dem Prüfungskandidaten/der Prüfungskandidatin anlässlich der Aufgabenstellung hiefür entsprechende Unterlagen zur Verfügung stellen.
+(3) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung, die Anforderungen der Berufspraxis und den Tätigkeitsbereich des Lehrbetriebes jedem Prüfungskandidaten/jeder Prüfungskandidatin eine Aufgabe zu stellen, die in der Regel in 16 Arbeitsstunden durchgeführt werden kann.
+(4) Die Prüfarbeit ist nach 18 Arbeitsstunden zu beenden.
+(5) Für die Bewertung der Prüfarbeit sind folgende Kriterien maßgebend:
+- 1. Passgenauigkeit,
+- 2. Ästhetik,
+- 3. Form und Funktion,
+- 4. technische Verwertbarkeit.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40204635","since":"2019-01-01"} -->
+
+**Fachgespräch**
+§ 11. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
+(2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüfungskandidaten/der Prüfungskandidatin festzustellen. Der Prüfungskandidat/die Prüfungskandidatin hat fachbezogene Aufgabenstellungen und deren Lösungen darzustellen, die für den Auftrag relevanten fachlichen Hintergründe aufzuzeigen und die Vorgehensweise bei der Ausführung des Auftrags zu begründen.
+(3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis des Prüfungskandidaten/der Prüfungskandidatin zu entsprechen. Hierbei können Demonstrationsobjekte herangezogen werden. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutz- und Entsorgungsmaßnahmen sind mit einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemlösungen zu führen.
+(4) Das Fachgespräch soll für jeden Prüfungskandidaten/jede Prüfungskandidatin 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40204636","since":"2019-01-01"} -->
+
+**Wiederholungsprüfung**
+§ 12. (1) Die Lehrabschlussprüfung kann wiederholt werden.
+(2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40204637","since":"2018-06-01"} -->
 
