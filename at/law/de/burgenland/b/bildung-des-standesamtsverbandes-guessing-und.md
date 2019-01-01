@@ -13,7 +13,7 @@ language_status: "official"
 # Bildung des Standesamtsverbandes Güssing und Führung als zusammengeschlossenen Standesamts- und Staatsbürgerschaftsverband
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40017633","since":"2016-01-01"} -->
+<!-- {"label":"§ 1","id":"LBG40020371","since":"2019-01-01","amended_by":"LGBl. Nr. 68/2018"} -->
 
 **§ 1**
 (1) Die Gemeinden
@@ -30,6 +30,7 @@ Heiligenbrunn,
 Heugraben,
 Inzenhof,
 Kleinmürbisch,
+Kukmirn,
 Moschendorf,
 Neuberg im Burgenland,
 Neustift bei Güssing,
@@ -47,7 +48,8 @@ werden zur besseren Führung der Verwaltungsgeschäfte bei der Besorgung der den
 (3) Der Standesamts- und Staatsbürgerschaftsverband führt die Bezeichnung „Standesamts- und Staatsbürgerschaftsverband Güssing“ und hat seinen Sitz in Güssing.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40017634","since":"2016-01-01"} -->
+<!-- {"label":"§ 2","id":"LBG40020372","since":"2019-01-01","amended_by":"LGBl. Nr. 68/2018"} -->
 
 **§ 2**
-Diese Verordnung tritt am 1. Jänner 2016 in Kraft.
+(1) Diese Verordnung tritt am 1. Jänner 2016 in Kraft.
+(2) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 68/2018 tritt mit 1. Jänner 2019 in Kraft.
